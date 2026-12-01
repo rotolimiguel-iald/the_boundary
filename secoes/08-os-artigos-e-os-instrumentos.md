@@ -25,7 +25,7 @@ O Artigo A, O Custo Geométrico do Zero Absoluto: haja luz, toma α CODATA [KNOW
 ### 1. `README.md` — bytes 24.252–26.878
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `fc4a5015b1f707fd26a16813a3544bacca21c5dea2cb684a96e44c7a644562e3` (computed now; this file is not in the seal map) · of this excerpt: `bc2642a25ac0a2432e5ada8a0f994040f706c60295ebf80d963b534c19712934`
+- sha256 of the file: `669b7806d4e6372673b6e8a89f27d174e1bc6d3590f9e5278fbee7e1f316feba` (computed now; this file is not in the seal map) · of this excerpt: `bc2642a25ac0a2432e5ada8a0f994040f706c60295ebf80d963b534c19712934`
 - status · estatuto: [REAL — index of the v368 mirror]
 - why · por quê: The canonical table of the three articles (A, B, C): for each, the canonical file, the PDF/TeX route and the door; current in v368.
 
@@ -76,7 +76,7 @@ POA com honestidade (inclusive nulos) e reconhece a abertura angular como
 ### 3. `README.md` — bytes 22.382–23.040
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `fc4a5015b1f707fd26a16813a3544bacca21c5dea2cb684a96e44c7a644562e3` (computed now; this file is not in the seal map) · of this excerpt: `d4b5442a4f948cb0fc0af81ef02f73ae57c7246ec7f5cf338a4af1863829923e`
+- sha256 of the file: `669b7806d4e6372673b6e8a89f27d174e1bc6d3590f9e5278fbee7e1f316feba` (computed now; this file is not in the seal map) · of this excerpt: `d4b5442a4f948cb0fc0af81ef02f73ae57c7246ec7f5cf338a4af1863829923e`
 - status · estatuto: [REAL — three commands, v368]
 - why · por quê: How Article C (um.py) is fetched, checked by hash and run; also covers HTTP Range and GitHub not rendering files above 5 MB (the raw URL serves the whole file).
 

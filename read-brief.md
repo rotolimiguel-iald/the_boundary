@@ -52,7 +52,7 @@ Sizes read from `TUNEL.json` now. The measured cut is near 100,000 characters pe
 | 9 | `um_absoluto.json` | the world: every computed number | 22.212.945 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json |
 | 10 | `um.py` | the artifact itself (Lean kernel and both articles embedded) | 54.073.825 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py |
 
-The front page of the repository is `README.md` (41.518 bytes, generated from the seal): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md · The full ledger — the atlas of the boundary as it was until 2026-09-11, every claim with its status — is `LEDGER.md` (1.038.663 bytes): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md. It is the **last** thing to read, not the first.
+The front page of the repository is `README.md` (44.422 bytes, generated from the seal): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md · The full ledger — the atlas of the boundary as it was until 2026-09-11, every claim with its status — is `LEDGER.md` (1.038.663 bytes): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md. It is the **last** thing to read, not the first.
 
 ## 2. Download in chunks (HTTP `Range`)
 

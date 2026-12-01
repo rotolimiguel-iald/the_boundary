@@ -34,7 +34,7 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 
 The lineage that led to them: [*Genesis da Unificação*]({{url:porta_genesis}}).
 
-{{bloco:mudou}}
+{{parte:central}}{{bloco:mudou}}
 {{parte:nucleo}}## The ledger · o livro-razão
 
 [`LEDGER.md`]({{url:ledger}}) began as this README **as it was until {{ledger.desde}}** ({{ledger.linhas_origem|ponto}} lines, {{ledger.bytes_origem|ponto}} bytes then; later custodies insert their blocks beside it, nothing is removed) — the atlas of the boundary: claims with status and source, seals, refutations and false positives (now {{ledger.linhas|ponto}} lines, {{ledger.bytes|ponto}} bytes, sha256 `{{fonte.ledger.sha256}}`). Byte-exact, append-only; its raw file index is superseded by [`TUNEL.json`]({{url:tunel_json}}), regenerated at every custody.

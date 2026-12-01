@@ -4,7 +4,7 @@
   "titulo": "tools",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-01T13:19:58Z",
+  "gerado_utc": "2026-12-01T14:58:38Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -21,7 +21,7 @@
       "caminho": "tools/readme_pinado",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/PORTA.json",
-      "total_arquivos": 8
+      "total_arquivos": 9
     }
   ],
   "canonico_url": null,
@@ -120,7 +120,7 @@
     }
   ],
   "total_arquivos_nesta_pasta": 9,
-  "total_arquivos_com_subpastas": 17,
+  "total_arquivos_com_subpastas": 18,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools",
   "rodape": "gerado por script de git ls-files em 2026-12-01 -- nao editar a mao"
 }

@@ -22,7 +22,7 @@
   "versao_da_pedra": "v371"
  },
  "regra": "NOT_FALSIFIED nunca e CONFIRMED. Fechar a arquitetura matematica interna nao e gravidade quantica confirmada. beta_TGL = alpha*sqrt(e) e CONSTANTE, nunca literal no codigo: e computada em runtime.",
- "n_arquivos": 4464,
+ "n_arquivos": 4465,
  "aliases_ausentes": [],
  "aliases": {
   "um.py": {
@@ -127,8 +127,8 @@
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
    "o_que_e": "O atlas da fronteira",
-   "sha256_16": "fc4a5015b1f707fd",
-   "bytes": 41518
+   "sha256_16": "669b7806d4e63726",
+   "bytes": 44422
   },
   "llms": {
    "path": "llms.txt",
@@ -1438,8 +1438,8 @@
   {
    "path": "PINO_README.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-   "bytes": 2374,
-   "sha256_16": "d85dd4bb8413e024",
+   "bytes": 2458,
+   "sha256_16": "2e1686d5ecd231c4",
    "papel": "resultado selado"
   },
   {
@@ -1452,8 +1452,8 @@
   {
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-   "bytes": 41518,
-   "sha256_16": "fc4a5015b1f707fd",
+   "bytes": 44422,
+   "sha256_16": "669b7806d4e63726",
    "papel": "documento"
   },
   {
@@ -31203,14 +31203,14 @@
    "path": "read-brief.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/read-brief.md",
    "bytes": 24938,
-   "sha256_16": "9dc6e0fd0831abe9",
+   "sha256_16": "88694dd8110713dc",
    "papel": "documento"
   },
   {
    "path": "secoes/01-o-um-absoluto.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/01-o-um-absoluto.md",
    "bytes": 13005,
-   "sha256_16": "ae39dc34f53f193f",
+   "sha256_16": "97c1e8e9c6efdddc",
    "papel": "documento"
   },
   {
@@ -31252,14 +31252,14 @@
    "path": "secoes/07-o-programa-um-py.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/07-o-programa-um-py.md",
    "bytes": 12258,
-   "sha256_16": "65fb4f6b29bde486",
+   "sha256_16": "589eb3c3a31a4d81",
    "papel": "documento"
   },
   {
    "path": "secoes/08-os-artigos-e-os-instrumentos.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/08-os-artigos-e-os-instrumentos.md",
    "bytes": 13150,
-   "sha256_16": "3e233f9e838f702b",
+   "sha256_16": "bcce7b772ef76a5b",
    "papel": "documento"
   },
   {
@@ -31354,6 +31354,13 @@
    "papel": "documento"
   },
   {
+   "path": "tools/readme_pinado/readme_partes/central.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/central.md",
+   "bytes": 2904,
+   "sha256_16": "47c40ecd538bd346",
+   "papel": "documento"
+  },
+  {
    "path": "tools/readme_pinado/readme_partes/citar.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/citar.md",
    "bytes": 1130,
@@ -31384,8 +31391,8 @@
   {
    "path": "tools/readme_pinado/readme_template.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_template.md",
-   "bytes": 3309,
-   "sha256_16": "8438d4bac2e162d2",
+   "bytes": 3326,
+   "sha256_16": "94b04a380b2b41e1",
    "papel": "documento"
   },
   {
