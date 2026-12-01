@@ -1,6 +1,6 @@
 # The Boundary — Theory of Luminodynamic Gravitation (TGL)
 
-<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 43ce6084e58b338b · pino PINO_README.json · não editar à mão -->
+<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 00b47e780427b6a7 · pino PINO_README.json · não editar à mão -->
 
 > **PRIMORDIAL · seal v416** (2026-12-01 07:16:22) `[REAL — read by script]` · `um.py` sha256 `087b2b3881d097a2bbe89d30ab1bbee42e6e41cdd7adc56f283426a09895c157` · kernel 2129 files / 50229 terms, ladder 22008/22008, in the trio · gate `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` · four degrees unchanged, beside (row 10)
 
