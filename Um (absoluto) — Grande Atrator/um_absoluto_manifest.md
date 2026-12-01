@@ -1,5 +1,5 @@
 # Um: Grande Atrator -- MANIFESTO DE ENTRADAS (nada fica escondido no codigo)
-> **Versão v415** · rodada `2026-11-26 06:33:10` · `um.py` sha256/16 `7e2eee223c6d0725` (lido do arquivo na emissão) [v376: carimbo]
+> **Versão v416** · rodada `2026-12-01 07:16:22` · `um.py` sha256/16 `087b2b3881d097a2` (lido do arquivo na emissão) [v376: carimbo]
 
 > Ou e' **definicao exata**, ou **constante medida**, ou **protocolo pre-registrado**, ou **conjectura testavel**. Este manifesto e' parte do hash do veredito.
 
@@ -570,6 +570,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Atrator.OpticalPopulation.basis": [
       "propext",
       "Classical.choice",
@@ -686,6 +691,11 @@
       "Quot.sound"
     ],
     "TGLExt.thePoincareStrong": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapPivotShift.liftMask_eq_true_iff": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -875,6 +885,11 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PsiHomeData.recOn": [
       "propext",
       "Classical.choice",
@@ -930,6 +945,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.simboloDeBit": [],
     "TGLV350.Regular.dualFixedCore_commutes_shift_and_character": [
       "propext",
       "Classical.choice",
@@ -955,6 +971,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.instReprEstadoDaLuz.repr": [],
     "Codex.OrthantRelation.Relation": [],
     "ChatgptAudit.Screen013.NormalizedNullFrame.noConfusion": [
       "propext",
@@ -1040,6 +1057,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restauraPontoUp_lista_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.CrossedPairStream.instFintypeMode": [
       "propext",
       "Classical.choice",
@@ -1065,6 +1092,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyDoorAdmissions.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLExt.Posto.rank_one_iff_fin_two": [
       "propext",
       "Classical.choice",
@@ -1173,6 +1201,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.flatten": [],
     "F1Fecho.NetworkModularCore.coreEmbedding._proof_6": [
       "propext",
@@ -1190,6 +1223,11 @@
     ],
     "TGLExt.AVerificadoraTM2.instFintypeEstadoV.match_5": [],
     "TGLExt.SpectralApproximationWitness._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.insert_preserves_absent": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1263,6 +1301,7 @@
     "_private.TGLExt.MontagemDasGamas.0.TGLExt.MontagemDasGamas.gam.match_1.eq_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveFrames.eq_1": [],
     "F1Fecho.RegularIntervalVectors.shift_coefficient._simp_1_1": [
       "propext"
     ],
@@ -1292,6 +1331,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk.sizeOf_spec": [],
     "K07.Horizon.TransportCenter.observer_core_center_scalar": [
       "propext",
       "Classical.choice",
@@ -1303,6 +1343,11 @@
       "Quot.sound"
     ],
     "ORDEM016.Photon.Contract.ContratoH2.feeds_finite_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha_morta": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1381,6 +1426,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.readStep_prefix_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Continuous049.bounded_graph_tomita_closed": [
       "propext",
       "Classical.choice",
@@ -1396,7 +1446,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodePoint": [],
     "F1Fecho.OrbitalSpatial.generatedPullback_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_lePivo_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1483,6 +1539,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto": [],
+    "TGLExt.BootstrapReadStep.trap3StateOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Psibit.balanced_collapse_is_half": [
       "propext",
       "Classical.choice",
@@ -1516,6 +1578,11 @@
     "ChatgptAudit.Clock040.binary_relative_sixth_limit._simp_1_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.simboloDeValor_zmod2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarTomitaAdjoint": [
       "propext",
       "Classical.choice",
@@ -1530,6 +1597,7 @@
     "TGLV350.Regular.regularAverage_dual_integral_norm_sq._simp_1_7": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.eraseResult.match_1.eq_2": [],
     "IALD.GuardasNaFita.flag": [],
     "TGLExt.single_zero_add_single_one": [
       "propext",
@@ -1626,7 +1694,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.summaryReading": [],
     "TGLExt.RetaDeLuz.D_no_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_semxor_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1655,6 +1729,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.rec": [],
     "TGLExt.ATensaoMinima.literalDoRetornoMinimo": [
       "propext",
       "Classical.choice",
@@ -1714,6 +1789,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixCNF.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FLRW.flrwConnectionForm.eq_1": [
       "propext",
       "Classical.choice",
@@ -1730,6 +1809,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Covariant053.normalized_covariant_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados_preserva": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1827,6 +1911,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.star_mul_uMark": [
       "propext",
       "Classical.choice",
@@ -1878,6 +1967,10 @@
     "TGLExt.rhoOut_one_one": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapSaveFrames.0.TGLExt.BootstrapTM2Realization.correr_two_of_steps": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.SignedGibbsFinite.ten_entropy_limits_reconstruct_source": [
@@ -1954,6 +2047,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.ctorElimType": [],
     "TGLExt.dimOrTop": [
       "propext",
       "Classical.choice",
@@ -1978,6 +2072,10 @@
     "F1Fecho.RegularSpectralBoostedAverage.code_boostedCoefficient": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_gadget._proof_1_4": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.CalibrationReuse016.same_normalization_same_angular_period": [
@@ -2009,6 +2107,11 @@
     "ChatgptAudit.BoundedTransform016.gap_attainment_transports._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyLowerBound.any_signal_time_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.TransporteDaInscricao.0.Codex.InscriptionWire.rxStep.match_1.eq_6": [],
     "TGLExt.centripetal_from_angular._simp_1_2": [
       "propext"
@@ -2033,6 +2136,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.simboloDeValor.eq_1": [],
     "_private.TGLExt.ParesIndependentes.0.IALD.ParesIndependentes.allows.match_1.eq_2": [],
     "_private.TGLExt.ConteudoNaFita.0.Codex.NamedTape.fold_mark._proof_1_6": [
       "propext",
@@ -2097,6 +2201,10 @@
       "Quot.sound"
     ],
     "Codex.OrthantRelation.endToEnd.match_1": [],
+    "TGLExt.BootstrapPivotShift.liftMask_outside._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.MetricEinsteinVariation.einsteinMetricVariation": [
       "propext",
       "Classical.choice",
@@ -2300,6 +2408,7 @@
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.Machine.stopped.elim": [],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStepShift.liftReadResult.match_1.splitter": [],
     "F1Fecho.CanonicalFockWeight.one._proof_1": [
       "propext",
       "Classical.choice",
@@ -2316,6 +2425,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AVerificadoraTM2.aVerificadora.match_4.eq_15": [],
+    "TGLExt.BootstrapTM2Realization.limpaEspectro_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Geometry056.spectral_distance_self": [
       "propext",
       "Classical.choice",
@@ -2366,12 +2480,18 @@
     "IALD.RotulosAfins.insertRow.eq_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.proxyType": [],
     "ORDEM016.D6.pairTomitaGraph": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "F1Fecho.FubiniTranspose.flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.step_at_b_fixed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -2386,6 +2506,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_7": [],
     "TGLExt.Posto.angular_reflected_weight_no_limit": [
       "propext",
       "Classical.choice",
@@ -2459,6 +2580,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.saida.elim": [],
     "TGLExt.ADualidade.funcDe_xorPonto": [
       "propext",
       "Classical.choice",
@@ -2475,6 +2597,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_7": [],
     "F1Fecho.MaxwellStrip.componentProjection._proof_1": [
       "propext",
       "Classical.choice",
@@ -2485,6 +2608,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveRestore_encoded_le._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta.elim": [],
     "F1Fecho.RegularCoreFixed.twistedCommutantField_zero": [
       "propext",
       "Classical.choice",
@@ -2516,6 +2644,12 @@
       "Quot.sound"
     ],
     "ChatgptAudit.UVScope016.ZeroEffectiveHamiltonianRoute.mk.sizeOf_spec": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillAuxM2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos": [],
     "TGLExt.ContratoQGv32.ContratoImportH3v32.mk": [
       "propext",
       "Classical.choice",
@@ -2680,6 +2814,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleB": [],
     "TGLExt.omega_ratio_site1_inv._simp_1_2": [
       "propext"
     ],
@@ -2726,6 +2861,11 @@
       "Quot.sound"
     ],
     "IALD.TrabalhoPorCorte.measuredScan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.terminal_signal_is_stable": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -2824,6 +2964,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.correr_embedTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OLivroConsultado.lacoComLivro.match_3": [],
     "ChatgptAudit.JointGravitation.joint_heat_matching._simp_1_1": [
       "propext",
@@ -2836,6 +2981,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.toCtorIdx": [],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_cost_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.DiscoDeEuler.Disco.the_flow_is_the_canonical_law": [
       "propext",
       "Classical.choice",
@@ -2864,11 +3014,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "F1Fecho.MaxwellLocalization.boostRegion": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxMask.elim": [],
     "ChatgptAudit.Cocycle030.towerPiAlgHom._proof_6": [
       "propext",
       "Classical.choice",
@@ -2946,6 +3098,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.casesOn": [],
     "Codex.NamedTape.Reg.mk._flat_ctor": [],
     "Codex.FastScan.Machine.walk": [],
     "TGLExt.omegaState_pi": [
@@ -3035,6 +3188,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "ChatgptAudit.LocalCentralizerInput._sizeOf_1": [
       "propext",
       "Classical.choice",
@@ -3123,6 +3279,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits": [
+      "propext"
     ],
     "ChatgptAudit.StaticDynamicUnitary.mixedBlockFlow._proof_1": [
       "propext"
@@ -3357,6 +3516,10 @@
     "ChatgptAudit.FLRW.common_w_flux_factor._simp_1_1": [
       "propext"
     ],
+    "TGLExt.FamilyMergeIdentity.inputZero": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.RelacaoFronteira.boundary": [
       "propext",
       "Classical.choice",
@@ -3447,6 +3610,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmaPilhaPoda._unsafe_rec": [
+      "propext"
+    ],
     "F1Fecho.CanonicalFockWeightCompletion.scalarWeightGNSEmbedding._proof_13": [
       "propext",
       "Classical.choice",
@@ -3467,6 +3633,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal": [],
     "TGLExt.OPsiBitDaFormula.descida_da_formula_vazia": [
       "propext",
       "Classical.choice",
@@ -3552,6 +3719,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_12": [],
     "TGLExt.Trinity.inclina.eq_2": [
       "propext"
     ],
@@ -3575,6 +3743,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraPonto.elim": [],
     "TGLExt.T1CompostoFinito.idempotente_pelo_kernel": [
       "propext",
       "Classical.choice",
@@ -3642,6 +3811,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.specTransf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellSmearing.coefficient_zero_at": [
       "propext",
       "Classical.choice",
@@ -3681,6 +3855,10 @@
     "TGLExt.the_measure_reads_the_multiplicity": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_6": [
+      "propext",
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.Mark.lit.injEq": [
@@ -3738,6 +3916,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.scan": [],
     "TGLExt.PsionCanto.the_compressed_reading_is_one": [
       "propext",
       "Classical.choice",
@@ -3869,6 +4048,10 @@
     "ChatgptAudit.Cost054.tower_modular_cost_lowerSemicontinuous": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.liftShadow.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.hasRW": [
@@ -4097,6 +4280,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmaPilhaPoda.match_1": [
+      "propext"
+    ],
     "ChatgptAudit.flowPre_isometry": [
       "propext",
       "Classical.choice",
@@ -4189,6 +4375,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_1": [],
     "ChatgptAudit.Screen013.assembleNormalizedScreen._proof_2": [
       "propext",
       "Classical.choice",
@@ -4228,6 +4415,15 @@
     ],
     "ChatgptAudit.FLRW.SectorFluid.effective_enthalpy._simp_1_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.flip_single_zero": [
+      "propext",
+      "Quot.sound"
     ],
     "ChatgptAudit.TransverseGibbs.responseCurve._proof_1": [
       "propext",
@@ -4292,6 +4488,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.EquationOfTruth.ker_penalty._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -4308,6 +4509,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorElimType": [],
     "F1Fecho.CanonicalZeroSector.halfIdentity._proof_6": [
       "propext",
       "Classical.choice",
@@ -4337,6 +4539,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.insereFinal.elim": [],
     "ChatgptAudit.CalibrationReuse016.reindex": [
       "propext",
       "Classical.choice",
@@ -4357,6 +4560,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "IALD.ParesIndependentes.dataBits._unsafe_rec": [],
     "F1Rede.FourierConjugation.pointwise_schwartz": [
       "propext",
@@ -4398,6 +4602,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_halt_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Quartic037.common_clock_preserves_quartic_defect": [
       "propext",
       "Classical.choice",
@@ -4413,6 +4622,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.enumList": [],
     "TGLV350.Regular.HomogeneousRightData": [
       "propext",
       "Classical.choice",
@@ -4622,6 +4832,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.recOn": [],
+    "TGLExt.BootstrapBookShift.conteudoDe_append": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.RotulosAfins.Label.done.inj": [],
     "TGLExt.UmPosto.unique_recognition_iff_injective": [],
     "TGLV350.Regular.scalarRightMultiplicationVector._proof_14": [
@@ -4653,6 +4868,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.lowIndex_eq_iff._simp_1": [
+      "propext"
     ],
     "TGLExt.ContratoQGv31.ContratoH2.bilateral_no_first_order": [
       "propext",
@@ -4714,6 +4932,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransforma": [],
     "ChatgptAudit.Flow016.flowVariation": [
       "propext",
       "Classical.choice",
@@ -4735,6 +4954,11 @@
       "Quot.sound"
     ],
     "TGLExt.there_is_no_outside_within_the_home": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.readStep_prefix_shift_with_outer": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -4765,6 +4989,7 @@
     "ChatgptAudit.SignedCoverage.traceReverse._proof_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveFrames": [],
     "TGLExt.evenShiftLM": [
       "propext",
       "Classical.choice",
@@ -4793,6 +5018,11 @@
     "TGLExt.APonteAoTM2.codificaSaida.eq_1": [],
     "TGLExt.LeiDoDiminuto.razao_abre_meio_tom._simp_1_7": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.costTrace._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Rede.BosonicTwoParticle.symmetricSector._proof_6": [
       "propext",
@@ -4837,6 +5067,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACotaDaPoda.filhosDaPoda.match_1.eq_2": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockModularCoreInputR1.0.F1Fecho.CanonicalFockModularCoreInputR1.ambientNormedSpace": [
       "propext",
       "Classical.choice",
@@ -4933,6 +5164,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_marcaEspectro": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedFisher.reflected_metric_lorentz": [
       "propext",
       "Classical.choice",
@@ -4986,6 +5222,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_guardaFrameEspectro": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.NameRelation.E1_idem": [
       "propext",
       "Classical.choice",
@@ -4996,6 +5237,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraDecide": [],
     "ORDEM016.Photon.Transport.liftR": [
       "propext",
       "Classical.choice",
@@ -5050,6 +5292,10 @@
     "ChatgptAudit.Screen013.NormalizedScreenAt.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.lifted_book_query_low_false._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "_private.TGLExt.OLivroConsultado.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.eq_1": [],
@@ -5173,12 +5419,22 @@
       "Quot.sound"
     ],
     "PsiNetworks.Lit.mk": [],
+    "TGLExt.BootstrapReadStep.rankedStack._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.resolventDamping.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AMaquinaVerifica.clausulaNaPilha.eq_1": [],
+    "TGLExt.OSinalDeRetorno.retornoUtil.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightPairVector_of_pair": [
       "propext",
       "Classical.choice",
@@ -5202,6 +5458,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.eq_1": [],
     "TGLV350.Regular.scaledResolventDampingOperator._proof_3": [
       "propext",
       "Classical.choice",
@@ -5248,6 +5505,11 @@
       "Quot.sound"
     ],
     "TGLExt.MassaTensaoPura.foton_sem_massa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.enter_d": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -5316,6 +5578,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.ofNat": [],
     "F1Fecho.RegularSpectralCoreRange.codeProjection": [
       "propext",
       "Classical.choice",
@@ -5335,6 +5598,11 @@
       "propext"
     ],
     "F1Rede.curryLp_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -5383,6 +5651,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmaPilhaPoda._f": [
+      "propext"
     ],
     "TGLV350.Regular.HomogeneousRightData.noConfusionType": [
       "propext",
@@ -5437,6 +5708,7 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.read_table": [],
+    "TGLExt.BootstrapReadStep.rankedStack.match_1": [],
     "TGLExt.IALDRhoStar.eJ_range_is_centralizer_Omega._simp_1_7": [
       "propext",
       "Classical.choice",
@@ -5580,6 +5852,12 @@
     ],
     "TGLExt.ADescidaPinada.DinamicaDaDescida.mk.noConfusion": [],
     "F1Fecho.SmoothLinearMomentumCutoff.awaySmoothCompactProfile_dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -5813,6 +6091,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixInvariants.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "F1Fecho.GramExtension.equivalence._proof_1": [
       "propext",
       "Classical.choice",
@@ -5825,6 +6104,10 @@
       "Quot.sound"
     ],
     "Codex.IndependentBlocks.whole_candidates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.one_branches_distinct": [
       "propext",
       "Quot.sound"
     ],
@@ -5892,6 +6175,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.rec": [],
     "TGLExt.UmPostoRelacao.UmPosto.rec": [],
     "F1Fecho.OrbitalScreen.transportMatrix_unitary_ae": [
       "propext",
@@ -6130,6 +6414,9 @@
       "propext"
     ],
     "Codex.DenseWireCost.charge.match_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_ciclo_pivo_aceso._simp_1_1": [
+      "propext"
+    ],
     "Codex.CertifiedRead.at_most_seven_per_letter": [
       "propext",
       "Quot.sound"
@@ -6160,6 +6447,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified._sizeOf_1": [],
     "F1Fecho.Exponential.pure_inner_zero_of_orthogonal": [
       "propext",
       "Classical.choice",
@@ -6234,6 +6522,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave._sizeOf_inst": [],
     "ChatgptAudit.UnitMultiplier016.unitMultiplier._proof_2": [
       "propext",
       "Classical.choice",
@@ -6274,7 +6563,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeInputPhase._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.delta_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.ciclo_da_transformacao": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -6342,6 +6641,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.noConfusionType": [],
     "F1Fecho.GaussianL2Removal.regularize": [
       "propext",
       "Classical.choice",
@@ -6356,6 +6656,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.ctorElimType": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.fockInnerProductSpace": [
       "propext",
       "Classical.choice",
@@ -6371,12 +6672,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ponto.sizeOf_spec": [],
     "F1Fecho.RegularConjugationAmbient.dualOrbit_regular": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
+    ],
     "ChatgptAudit.site_noncommutation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_false_excludes_light": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -6466,6 +6776,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.livro.elim": [],
     "F1Fecho.WeylNet.generatedAlgebra_cov": [
       "propext",
       "Classical.choice",
@@ -6632,6 +6943,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SignedCoverage.every_smooth_lorentz_source_is_represented": [
       "propext",
       "Classical.choice",
@@ -6677,6 +6993,11 @@
     ],
     "_private.TGLExt.FatoresCruzados.0.IALD.FatoresCruzados.trace.match_1.eq_2": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.afterBD.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "_private.TGLExt.EliminacaoDePares.0.Codex.PairElimination.join_spec._simp_1_2": [
       "propext",
@@ -6739,6 +7060,11 @@
     ],
     "_private.TGLExt.OFechoDoCampo.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.splitter": [],
     "ChatgptAudit.UnboundedTransform016.NormalizedGraphWitness.positiveA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -6901,6 +7227,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.ContratoH3.admissible_translate": [
       "propext",
       "Classical.choice",
@@ -6926,11 +7257,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck.eq_2": [
+      "propext"
+    ],
     "TGLV350.Regular.partialPositiveResolvent._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivots": [],
     "TGLExt.Santo.empty_dimension_admits_time": [
       "propext",
       "Classical.choice",
@@ -6960,7 +7295,17 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ParesIndependentes.0.IALD.ParesIndependentes.run.match_1.splitter": [],
+    "TGLExt.BootstrapTM2Realization.inputStacks.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularScalarGaussianGNS.scalarGaussianGNSMap._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyContext.prefix_literal_does_not_match_shifted": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -6991,6 +7336,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "TGLV350.Regular.unitIntervalProjection.eq_1": [
       "propext",
       "Classical.choice",
@@ -7096,6 +7442,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyInitialField.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "ChatgptAudit.CocycleUniqueness.unitary_right_generator_unique": [
       "propext",
       "Classical.choice",
@@ -7121,8 +7468,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_o_poco_real_e_o_ponto_todo_falso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.permanence_is_the_fixed_point_of_what_erases": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowPrefixShift.oEscalonado_low": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "FiniteProductCandidate.productD_square": [
@@ -7168,6 +7525,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxM2": [],
     "F1Fecho.CanonicalFockActualInverseFinitenessR2.domainCut_right": [
       "propext",
       "Classical.choice",
@@ -7200,6 +7558,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.proxyType": [],
     "ChatgptAudit.Optical043.jacobi_log_derivative_hasDerivAt._simp_1_3": [
       "propext"
     ],
@@ -7208,9 +7567,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDetectorShift.campoCondena_append": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ODentroOuMorto.serveEq_sse_vale": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_closed": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockConjugation.regularConjugationGNS._proof_23": [
@@ -7224,6 +7592,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.unitary_partial_selfadjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_drenaInsereFinal_posQ": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -7281,6 +7654,11 @@
     ],
     "TGLExt.generates._sparseCasesOn_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.auxiliarUnified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "K07.TowerWedge.mixed_boost_orbit_dense": [
       "propext",
@@ -7364,6 +7742,10 @@
     "AuditF13v31.D1a3Output.T_selfadjoint": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_append": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.positive_surjective_resolvent_selfadjoint": [
@@ -7629,6 +8011,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyExactTrace.0.TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.match_1.eq_1": [],
     "F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_2": [
       "propext",
       "Classical.choice",
@@ -7676,6 +8059,10 @@
       "Quot.sound"
     ],
     "Codex.SignProfile.occurs.eq_1": [],
+    "TGLExt.FamilyMergeIdentity.family_summary_distinct_at._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "FormaInscrita.RetaDeLuz.nullMomentum_pos": [
       "propext",
       "Classical.choice",
@@ -7749,7 +8136,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.noConfusion": [],
     "TGLExt.specExpect_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.passoDePropagacaoEm_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -7780,6 +8173,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.remainingRank.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.theGenuineDirac": [
       "propext",
       "Classical.choice",
@@ -7795,12 +8193,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.proxyTypeEquiv": [],
     "F1Fecho.OrbitalSpatial.spatialUnitary._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.Trinity.o_preco_da_travessia.match_1_1": [],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_1": [],
     "TGLExt.Verdade.identityProj_eq": [
       "propext",
       "Classical.choice",
@@ -7811,6 +8211,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ponto.elim": [],
     "Codex.BranchPresence.scan_transitions": [],
     "TGLExt.Santo.psiPlus_not_diagonal": [
       "propext",
@@ -7853,6 +8254,7 @@
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.raw_lits": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.saida.elim": [],
     "F1Fecho.MaxwellGlobal.restrictionMajorant_zero": [
       "propext",
       "Classical.choice",
@@ -8161,6 +8563,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_4": [],
     "F1Fecho.ClosedGraphRegularization.integral_mem": [
       "propext",
       "Classical.choice",
@@ -8324,6 +8727,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.ofNat": [],
     "TGLExt.AEsperancaEOIf.if_esperanca_if": [
       "propext",
       "Classical.choice",
@@ -8334,6 +8738,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos.sizeOf_spec": [],
     "K07.TowerWedge.tower_unit_character": [
       "propext",
       "Classical.choice",
@@ -8534,6 +8939,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_no_passo_real._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.OrthantRelation.angle.match_1": [],
     "FiniteProductCandidate.ScalarOdd._sizeOf_inst": [
       "propext",
@@ -8547,6 +8956,11 @@
     ],
     "_private.TGLExt.CacheDeRamos.0.Codex.BranchCache.children_models._simp_1_5": [
       "propext"
+    ],
+    "TGLExt.ACotaDaPoda.a_poda_decide_com_a_cota": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.Mark.lit.sizeOf_spec": [],
     "IALD.RotulosCompartilhados.shared_continuation": [
@@ -8657,6 +9071,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.ofNat_ctorIdx": [],
     "TGLV350.Regular.regularCoreEmbedding_injective": [
       "propext",
       "Classical.choice",
@@ -8784,6 +9199,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyMergeIdentity.0.TGLExt.FamilyMergeIdentity.rawLiteralAt_low": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.TestemunhaEstatica.the_static_witness_bridge": [
       "propext",
       "Classical.choice",
@@ -8799,6 +9218,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Collapse057.mixed_density_normalized": [
       "propext",
       "Classical.choice",
@@ -8809,6 +9233,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_16": [],
     "TGLV350.Regular.scalarRightTomitaAdjointInput._proof_14": [
       "propext",
       "Classical.choice",
@@ -8955,6 +9380,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_1": [],
     "TGLExt.RetaDeLuz.shift_mp": [
       "propext",
       "Classical.choice",
@@ -8980,6 +9406,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputPreparation.match_1": [
+      "propext"
+    ],
     "F1Fecho.CanonicalFockWeightModularFlow.scalarTomitaImaginaryPower_unique": [
       "propext",
       "Classical.choice",
@@ -8989,6 +9418,11 @@
       "propext"
     ],
     "F1Fecho.ConcreteWeyl.W_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_repoePonto": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -9028,6 +9462,9 @@
       "Quot.sound"
     ],
     "Codex.SecondRead.beginBits.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "F1Fecho.Annihilation.synthesize.eq_1": [
       "propext",
       "Classical.choice",
@@ -9049,6 +9486,10 @@
     "TGLExt.PsiHomeData.rho_posDef": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsClosed_spec._simp_1_3": [
+      "propext",
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.readMark.eq_1": [
@@ -9134,10 +9575,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.o_vazamento_e_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalScreen.circularCoefficients_reconstruct": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter": [
+      "propext"
     ],
     "ChatgptAudit.ConnectionDerivative4": [
       "propext",
@@ -9182,6 +9631,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.input": [],
     "TGLExt.TimeGravitonFlow.mode_continuous": [
       "propext",
       "Classical.choice",
@@ -9361,6 +9811,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDetectorShift.clausulaCondenada_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.pauliHorizontal._proof_5": [
       "propext",
       "Classical.choice",
@@ -9503,7 +9958,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leEquacao.elim": [],
     "ChatgptAudit.reflectedSpatialScreen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MergeReadingRetraction.retractSummary_preserves": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -9528,6 +9989,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified": [],
     "TGLExt.the_master_fires": [
       "propext",
       "Classical.choice",
@@ -9709,6 +10171,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar.elim": [],
     "ChatgptAudit.Transport027.profile_half_domain": [
       "propext",
       "Classical.choice",
@@ -9723,6 +10186,10 @@
     "TGLV350.Regular.homogeneousRightGNS._proof_4": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaSobe.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.hilbertBlockA._proof_12": [
@@ -9847,6 +10314,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma_achou_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scaledResolventDenominator_real_cfc": [
       "propext",
       "Classical.choice",
@@ -9892,6 +10364,7 @@
     "ChatgptAudit.BondLocality.cutoff_hamiltonian_mem_prefix._simp_1_3": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoTransforma": [],
     "IALD.ParesIndependentes.decode.eq_2": [],
     "ChatgptAudit.AngularTensorCodec.encodeTensorField": [
       "propext",
@@ -9967,6 +10440,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OParFixaORelogio.fases_iguais_em_todo_tempo_tem_a_mesma_frequencia._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -10032,6 +10510,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.one_read_after_one_extra_octave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.CharacterPrecision.prefix_gap_le_site_gap": [
       "propext",
       "Classical.choice",
@@ -10073,6 +10556,11 @@
       "Quot.sound"
     ],
     "F1Fecho.PairTomita.closure_vertical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -10233,6 +10721,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_finaliza": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.positiveTraceReader": [
       "propext",
       "Classical.choice",
@@ -10334,11 +10827,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyTraceAccounting.initial_firstSignal_steps_eq._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.towerPreCore": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.clausulaMax_cons": [],
     "ChatgptAudit.Angular034.bounded_phase_centralizer": [
       "propext",
       "Classical.choice",
@@ -10353,6 +10851,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoRestorePonto.eq_1": [],
     "IALD.CompilaHornNaFita.Phase.rec": [],
     "F1Fecho.MaxwellLocalization.transform_compact": [
       "propext",
@@ -10447,6 +10946,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.retorno.sizeOf_spec": [],
     "TGLExt.qgPhysicsCertificate_conservation._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -10476,6 +10976,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGNSAction_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPonto_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -10584,10 +11089,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits_eq_zipWith._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "AuditF13v31.D1a3OutputBGL._sizeOf_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_1": [
+      "propext"
     ],
     "Codex.PolinomioPorEscolha.spell": [],
     "F1Fecho.TensorCoordinates.Q._proof_2": [
@@ -10645,6 +11157,7 @@
     "TGLExt.AEsperancaEOIf.a_esperanca_condicional_fixa_o_que_ja_e_do_if._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.rec": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDoubleCutR2.0.F1Fecho.CanonicalFockActualDoubleCutR2.nativeNormedSpace._proof_3": [
       "propext",
       "Classical.choice",
@@ -10689,6 +11202,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OLivroConsultado.tentadaNoPonto.eq_1": [],
     "F1Fecho.WedgeOneParticleStrip.boost_symm": [
       "propext",
       "Classical.choice",
@@ -10726,6 +11240,10 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.zipWith_ofFn": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.OMapaDosMuros.processoMascara": [
       "propext",
       "Classical.choice",
@@ -10743,6 +11261,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ODentroOuMorto.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB": [],
     "_private.TGLExt.F1Fecho394.GeneralSineResolventApproxR2.0.F1Fecho.RegularPositiveFlow.sineWindow_character": [
       "propext",
       "Classical.choice",
@@ -10810,6 +11329,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_2": [],
     "Codex.SparseHornTape.Sym.setBit.elim": [],
     "ChatgptAudit.Micro021.quadraticStateCurve._proof_6": [
       "propext",
@@ -10827,6 +11347,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.LocalCocycle.local_cutoff_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_semxor_fim": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -10897,7 +11422,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.input_restore_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.no_truth_below_minus_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadora.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -10907,6 +11442,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.rec": [],
     "ChatgptAudit.BoundedTransform016.boundedTransform_kernel": [
       "propext",
       "Classical.choice",
@@ -10934,6 +11470,11 @@
     ],
     "TGLExt.CamadaCientifica.LeitorDeUmaConfiguracao.fixa_o_nome": [],
     "TGLV350.Regular.regularMinimalLock_ker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AProdutorIALD.decisorIALD": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -11009,12 +11550,22 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.LocalClause.mk.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyPrefixField.prefixAC_field_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.CocycleLimit.limitCocycle._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Optical036.transverseScreenVector.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTrab_valor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -11061,6 +11612,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_9": [],
+    "TGLExt.BootstrapTM2Realization.ControleSave.casesOn": [],
     "ChatgptAudit.Observable035.pauli_y_projection_isStarProjection": [
       "propext",
       "Classical.choice",
@@ -11129,6 +11682,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.filhosDaPoda_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteDoDecisor.satNaFitaLocal_da_casa": [
       "propext",
       "Classical.choice",
@@ -11152,6 +11710,10 @@
     "F1Rede.BosonicTwoParticle.tensorSquare": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.salvaPonto_fecha._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.SignProfile.allowed": [],
@@ -11178,10 +11740,14 @@
       "Quot.sound"
     ],
     "Codex.CrossSelectors.negative.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada.elim": [],
     "TGLV350.Regular.scalarRightProjectionPair._proof_22": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits._sunfold": [
+      "propext"
     ],
     "TGLExt.AEsperancaEOIf.soma_da_esperanca_na_cela._simp_1_5": [
       "propext"
@@ -11192,6 +11758,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal024.quadratic_gibbs_modular_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.a_completude_da_poda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -11223,6 +11794,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.saida.elim": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDoubleCutR2.0.F1Fecho.CanonicalFockActualDoubleCutR2.actual_right_algebra_commutes": [
       "propext",
       "Classical.choice",
@@ -11283,7 +11855,18 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaVerifica.pilhaDaCorrida.match_1": [],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.o_veredito": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_4": [],
     "F1Fecho.CanonicalFockCoefficientGNS.coefficient_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellIdentityTransport.duplicate.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -11311,6 +11894,7 @@
     "F1Fecho.LpIntervalTotality.intervalVector._proof_1": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftPair4.eq_1": [],
     "F1Fecho.CanonicalFockWeightModularOperator.instPartialOrderContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert._proof_5": [
       "propext",
       "Classical.choice",
@@ -11334,6 +11918,7 @@
     "Codex.SharedReader.both.match_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.rec": [],
     "_private.TGLExt.VerboNaFita.0.IALD.VerbTape.test.match_1.splitter": [],
     "Codex.FreeSeparator.leftVar._proof_2": [
       "propext",
@@ -11439,6 +12024,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "ChatgptAudit.GeometricHorizonPencil.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -11496,6 +12084,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Micro021.QuadraticScreenMatching.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.return_a": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -11594,6 +12187,7 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.Op.rec": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro.elim": [],
     "IALD.CustoDaTabela.Mark.recOn": [],
     "F1Fecho.CanonicalFockActualModularBalanceR6.A._proof_2": [
       "propext",
@@ -11720,6 +12314,10 @@
     "Codex.CoverCache.membershipBudget": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaProcesso": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.StaticDynamicUnitary.mixed_block_amplitude_weights": [
@@ -11934,6 +12532,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.descarta.sizeOf_spec": [],
     "Codex.SparseHornTape.Sym.noConfusionType": [],
     "TGLExt.towerStep.eq_1": [
       "propext",
@@ -12021,6 +12620,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_7": [],
     "F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_le": [
       "propext",
       "Classical.choice",
@@ -12066,6 +12666,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.finaliza": [],
     "F1Fecho.WedgePairTomita.graph_functional": [
       "propext",
       "Classical.choice",
@@ -12079,15 +12680,26 @@
     "IALD.RotulosAfins.decideRows.eq_1": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.executeRead._unary._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.scalarAlg._proof_8": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB._sizeOf_inst": [],
     "K07.TowerWedge.boost_parameter_at_modular_time._simp_1_6": [
       "propext"
     ],
     "F1Fecho.CanonicalFockModularCoreInputR1.modularCoreInput_trace_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits_ofFn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -12119,6 +12731,10 @@
     "F1Fecho.WedgeExponential.standard_complex_span_dense": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.family_input_length": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Trinity.vivo_sem_letras": [
@@ -12185,6 +12801,11 @@
     "IALD.FatoresCruzados.Mark.digit.inj": [],
     "TGLExt.OLacoDasClausulas.a_cabeca_e_o_marcador": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead_reaches_signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.FiniteCommutatorSeries.SuperOperator._proof_6": [
       "propext",
@@ -12254,6 +12875,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_2": [],
     "F1Fecho.CanonicalFockCoefficientGNS.coefficientEmbedding_injective": [
       "propext",
       "Classical.choice",
@@ -12282,6 +12904,7 @@
     "TGLExt.generates.match_1": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_3.eq_2": [],
     "IALD.CruzamentosUniversais.extend_b": [
       "propext",
       "Quot.sound"
@@ -12501,6 +13124,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.recoverBeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.MinimoFuncionalDeEnergia.a_energia_zero_fora_do_vetor_nulo_exige_custo_zero": [
       "propext",
       "Classical.choice",
@@ -12546,6 +13174,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_auxMask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos.sizeOf_spec": [],
     "TGLExt.LeiDoDiminuto.Lei.recOn": [
       "propext",
       "Classical.choice",
@@ -12728,6 +13362,11 @@
     "IALD.GuardasNaFita.extract._sparseCasesOn_1": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.reachable_stack_frame_length_le_n._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AContagemDasMortes.DinamicaCompleta.noConfusionType": [],
     "TGLExt.TraducaoTuring.particao": [
       "propext",
@@ -12742,6 +13381,7 @@
     "TGLExt.APonteDaImpedancia.tanh_da_meia_rapidez._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ready": [],
     "F1Fecho.CanonicalFockWeightStarDensity.averageFamily._proof_13": [
       "propext",
       "Classical.choice",
@@ -12790,6 +13430,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalZeroSector.halfIdentity._proof_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.recOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -12857,6 +13502,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.salvaEspectro_fecha._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.resolventDamping": [
       "propext",
       "Classical.choice",
@@ -12867,6 +13516,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.enumList_getElem?_ctorIdx_eq": [
+      "propext"
     ],
     "TGLV350.Regular.regularContinuousCorner._proof_2": [
       "propext",
@@ -12927,11 +13579,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_closed": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.ABateriaMinimaN5.geraCNF5._sunfold": [
       "propext"
     ],
     "TGLExt.AVerificadoraTM2.Fase.paradaFinal": [],
     "TGLExt.boosts_close_in_minus_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bellFormulaOperator": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -12986,6 +13647,11 @@
       "Quot.sound"
     ],
     "TGLExt.variance_of_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaSave": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -13264,6 +13930,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyBDReturn.bd_outer_book_irrelevant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.gibbs_partition_rate._simp_1_7": [
       "propext"
     ],
@@ -13380,6 +14051,7 @@
     ],
     "IALD.CruzamentosUniversais.emitLit": [],
     "IALD.FatoresCruzados.Mark.endClause.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos.elim": [],
     "ChatgptAudit.Screen015.geodesic_energy_derivative": [
       "propext",
       "Classical.choice",
@@ -13412,6 +14084,11 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Demand.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.encodeSpectrum_length._proof_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.unitaryStateCurve._proof_4": [
       "propext",
       "Classical.choice",
@@ -13487,6 +14164,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "Codex.SecondRead.resume.eq_1": [],
     "ChatgptAudit.pinching_into_global_centralizer": [
       "propext",
@@ -13533,6 +14211,11 @@
       "propext"
     ],
     "TGLV350.Regular.scalarStarCoreAdd._proof_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_valor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -13589,6 +14272,11 @@
       "Quot.sound"
     ],
     "TGLExt.mkHorizonRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaEntrada_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -13861,9 +14549,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.primeiraSemPar_append_of_prefixSatisfied": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.TorcaoNaOndaPlana.o_levantamento_do_vetor_da_onda._simp_1_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.restore.elim": [],
     "TGLV350.Regular.scalarTomitaAdjoint_isClosed": [
       "propext",
       "Classical.choice",
@@ -13923,6 +14616,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorTransforma.sizeOf_spec": [],
     "TGLExt.smul_mem_commutant": [
       "propext",
       "Classical.choice",
@@ -13997,6 +14691,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "F1Fecho.RegularCoreAverage.regularAverage._proof_4": [
       "propext",
@@ -14158,6 +14855,9 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquina.Mecanismo.ctorIdx": [],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter._sparseCasesOn_3": [
+      "propext"
+    ],
     "ChatgptAudit.CocycleRealization.towerConfiguration": [
       "propext",
       "Quot.sound"
@@ -14317,6 +15017,11 @@
       "propext"
     ],
     "_private.TGLExt.DuasPontasLivres.0.Codex.ClosingEdge.end_clause._simp_1_5": [],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PoincareGroup.mk": [
       "propext",
       "Classical.choice",
@@ -14389,6 +15094,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount._f": [],
     "AuditF13v31.LightNetStandardWedgeDataBGL.mk.noConfusion": [
       "propext",
       "Classical.choice",
@@ -14419,6 +15125,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "F1Fecho.ExponentialLift.closedDomain_dense": [
       "propext",
@@ -14530,6 +15239,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftReadResult": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SignProfile.occurs": [],
     "ChatgptAudit.PerturbedDynamics.perturbed_action_isometry": [
       "propext",
@@ -14598,6 +15312,7 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.Rx.noConfusion": [],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "F1Fecho.WedgeExponential.complexification._proof_7": [
       "propext",
       "Classical.choice",
@@ -14646,6 +15361,11 @@
       "Quot.sound"
     ],
     "F1Rede.GeometricIdentification.geometricJ._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_descarta_auxPivots": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -14728,6 +15448,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ponto.sizeOf_spec": [],
     "TGLExt.dual_action_moves_the_finite_corner": [
       "propext",
       "Classical.choice",
@@ -14776,6 +15497,7 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.mesma_refl.match_1_1": [],
+    "TGLExt.BootstrapReadStep.costTrace.match_1": [],
     "_private.TGLExt.TransporteDaInscricao.0.Codex.InscriptionWire.txStep.match_1.eq_1": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.conjugate_affine": [
       "propext",
@@ -14818,6 +15540,11 @@
       "Quot.sound"
     ],
     "Codex.HornCross.Rule.casesOn": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.InscriptionWire.instDecidableEqRx.decEq._proof_14": [],
     "ChatgptAudit.FieldMutations.H3WithoutUnit.noConfusion": [
       "propext",
@@ -14837,6 +15564,11 @@
       "propext"
     ],
     "F1Fecho.L2UnitaryMap.map._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.a_fronteira_pede_uma_leitura_total": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -14985,6 +15717,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq.match_1": [],
     "F1Rede.GeometricIdentification.productReflection_ae": [
       "propext",
       "Classical.choice",
@@ -15090,6 +15823,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.rec": [],
     "F1Fecho.CanonicalFockWeight.scale._proof_1": [
       "propext",
       "Classical.choice",
@@ -15115,6 +15849,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_7": [],
     "IALD.CompilaHornNaFita.termTime.eq_1": [],
     "TGLExt.the_floor_is_attained_at_the_right_angle": [
       "propext",
@@ -15157,6 +15892,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Core.mk.sizeOf_spec": [],
+    "TGLExt.AMaquinaDoEscalonado.codificaEspectro.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.sonda": [
       "propext"
     ],
@@ -15201,6 +15941,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseB": [],
     "TGLExt.TraducaoTuring.opDaInstancia._proof_1": [
       "propext",
       "Classical.choice",
@@ -15222,6 +15963,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.equacao_da_escalonadora._simp_1_1": [
+      "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transforma_pivo_apagado_av": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.initialPair.eq_1": [
       "propext",
       "Classical.choice",
@@ -15237,6 +15986,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_4.else_eq": [
+      "propext"
     ],
     "ChatgptAudit.SelectorRecord.operatorCharacter": [
       "propext",
@@ -15505,6 +16257,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Expectation047.expectation_omega_tendsto": [
       "propext",
       "Classical.choice",
@@ -15532,6 +16289,11 @@
     ],
     "TGLExt.ACicloDoLiteral.ciclo_literal_satisfeito._proof_5": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "Codex.SecondRead.instDecidableEqBits": [],
     "ORDEM016.Photon.Contract.ContratoImportH3.noConfusion": [
@@ -15675,6 +16437,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodePoint.eq_1": [],
     "ChatgptAudit.Heat041.optical_clausius_quartic_limit": [
       "propext",
       "Classical.choice",
@@ -15907,6 +16670,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.low_book_outer_irrelevant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.LabelCapacity.fixRow.eq_1": [],
     "F1Fecho.HalfPlaneBoundary.upper": [
       "propext",
@@ -15939,7 +16707,14 @@
     "ChatgptAudit.modularPhase_lattice_period._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapLiteralShift.valorDeLiteral_shiftLiteral4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada": [],
     "Codex.FastScan.Machine": [],
+    "TGLExt.BootstrapTM2Realization.ControleSave.rec": [],
     "ChatgptAudit.Collapse057.mixed_density_fixed": [
       "propext",
       "Classical.choice",
@@ -15995,12 +16770,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaSaida_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarCommutant_mem_of_rightBounded": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "F1Fecho.TensorCoordinates.scalar_coefficient_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia.corta": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -16040,6 +16825,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapSolverShift.findPivot_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_three_faces._simp_1_2": [
       "propext"
     ],
@@ -16049,6 +16839,7 @@
       "Quot.sound"
     ],
     "IALD.CompilaHornNaFita.Phase.ctorElimType": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.restore": [],
     "TGLV350.Regular.positiveResolvent_energy_bound": [
       "propext",
       "Classical.choice",
@@ -16256,18 +17047,33 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_descarta_conta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OMapaDosMuros.lacoMascaraERetorno._unsafe_rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "Codex.OrthantRelation.endToEnd.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Identidade.o_nome_e_coisa_julgada": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.isLUB_fibre_of_monotone_strong_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_lePivo_valor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -16305,6 +17111,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "F1Fecho.TensorL2.pure_total": [
       "propext",
       "Classical.choice",
@@ -16379,6 +17186,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveEspectro": [],
     "Codex.FamilyHead.Machine.halt": [],
     "ChatgptAudit.BoundedTransform016.gap_attainment_transports._simp_1_6": [
       "propext",
@@ -16428,6 +17236,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack._sizeOf_1": [],
     "Codex.ClauseLocator.locate.eq_def": [
       "Quot.sound"
     ],
@@ -16470,6 +17279,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapNegativeTime.negative_signal_steps_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.reducingBicommutantLift._proof_1": [
       "propext",
       "Classical.choice",
@@ -16508,6 +17322,11 @@
       "Quot.sound"
     ],
     "ORDEM016.Photon.SpecificAQFT.leftWedge.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.configUnified": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -16699,6 +17518,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapSolverShift.reduzirNova_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv32.ContratoH2v32.mk": [
       "propext",
       "Classical.choice",
@@ -16772,6 +17596,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.betaEvolve_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Santo.probe_psiPlus_purity": [
       "propext",
       "Classical.choice",
@@ -16783,6 +17612,16 @@
       "Quot.sound"
     ],
     "F1Fecho.RepresentedDoubleCut.cutElement._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDetectorShift.campoCondena_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.estadoDaFormula.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -16855,6 +17694,11 @@
     ],
     "PsiNetworks.Tape.Mode.noConfusionType": [],
     "PsiNetworks.Tape.instDecidableEqLetter.decEq._proof_12": [],
+    "TGLExt.BootstrapLiteralShift.literalProibida_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Response028.amplitudeState._proof_2": [
       "propext",
       "Classical.choice",
@@ -16960,6 +17804,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.door_D_not_condemned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicSectorContinuity.continuousOrbitSpace": [
       "propext",
       "Classical.choice",
@@ -17027,6 +17876,11 @@
       "Quot.sound"
     ],
     "TGLExt.OFechoDoCampo.fechoDoCampo.match_1": [],
+    "TGLExt.OGuiaDeOnda.OGuia.nao_vaza": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.V351RegularDomainCut.0.TGLV350.Regular.hilbert_positive_smul": [
       "propext",
       "Classical.choice",
@@ -17043,6 +17897,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularScalarTomitaGraph.scalarTomitaGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.reverse_flatMap_encodePivoInv": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -17068,6 +17927,11 @@
     ],
     "Codex.PlanCounter.counted.match_1": [],
     "TGLV350.Regular.levelCoreApproximation._proof_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraPivM_vazio": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -17195,6 +18059,11 @@
     "TGLExt.the_two_parts_sum_to_twice": [
       "propext"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_produto_da_relacao_carrega_a_identidade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SignedGibbsCoverage.entropy_probe_limit": [
       "propext",
       "Classical.choice",
@@ -17304,6 +18173,11 @@
     ],
     "_private.TGLExt.RotulosCompartilhados.0.IALD.RotulosCompartilhados.serialize.match_1.eq_1": [],
     "ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transferePivots_insereFinal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -17592,6 +18466,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.RenormalizedExpectation.amplitudes_square_sum": [
       "propext",
       "Classical.choice",
@@ -17732,11 +18611,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.rankedStack.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.RelativePhase.interference_y_formula": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaTerminal": [],
     "Codex.SparseHornTape.Sym.noConfusion": [],
     "TGLExt.qMark": [
       "propext",
@@ -17787,6 +18672,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.instReprEstadoDaLuz": [],
     "TGLV350.Regular.regularSineResolvent._proof_3": [
       "propext",
       "Classical.choice",
@@ -17993,6 +18879,11 @@
     "ChatgptAudit.NormalizedFirstOrder016.reading._proof_1": [
       "propext"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.o_preco_da_travessia._proof_1_6": [
       "propext",
       "Quot.sound"
@@ -18011,6 +18902,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.livro.elim": [],
     "ChatgptAudit.Response028.harmonic_modular_diverges": [
       "propext",
       "Classical.choice",
@@ -18023,6 +18915,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.inner_testVector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18045,6 +18942,7 @@
     "TGLExt.OCampoFalaPrimeiro.unitariasDoCampo": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.noConfusion": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDomainCutLimitR1.0.F1Fecho.CanonicalFockActualDomainCutLimitR1.nativeNormedAddCommGroup._proof_2": [
       "propext",
       "Classical.choice",
@@ -18195,12 +19093,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.regularSpectralResolvent._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.regularOrbitCut._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeInputStack": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18239,6 +19147,11 @@
       "propext"
     ],
     "K07.TowerWedge.physical_no_flow_intertwining_embedding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao._unsafe_rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18302,6 +19215,11 @@
       "Quot.sound"
     ],
     "TGLExt.ImportedSQ.MaxwellCertificate.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseB.enumList_nodup": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18384,6 +19302,10 @@
     "IALD.GuardasNaFita.inc.match_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.custoTerminal_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Clock040.binary_relative_sixth_limit._simp_1_4": [
       "propext"
     ],
@@ -18431,6 +19353,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.signal_time_reduces_to_reachable_book._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.momentumSmearCLM._proof_4": [
       "propext",
       "Classical.choice",
@@ -18441,11 +19367,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.signal_time_reduces_to_reachable_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.enumList": [],
     "F1Fecho.RegularCoreFixed.boostCLM_apply": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transferePivots.sizeOf_spec": [],
     "F1Fecho.PairTomita.orbit._proof_3": [
       "propext",
       "Classical.choice",
@@ -18485,6 +19418,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyMergeIdentity.0.TGLExt.FamilyMergeIdentity.transport_paraCNF": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockConcreteSpecializationR2.0.F1Fecho.CanonicalFockConcreteSpecializationR2.nativeOrder": [
       "propext",
       "Classical.choice",
@@ -18515,6 +19452,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RootRateFrequency.ratio_factor._simp_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_satisfies": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18564,6 +19506,7 @@
     ],
     "TGLExt.ADescidaPinada.DinamicaDaDescida.passo": [],
     "TGLExt.Trinity.custoPropaga.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.enumList": [],
     "TGLExt.a_positive_floor_forces_a_positive_angle": [
       "propext",
       "Classical.choice",
@@ -18670,6 +19613,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorMascara.sizeOf_spec": [],
     "ChatgptAudit.prefixCommutingTail._proof_3": [
       "propext",
       "Classical.choice",
@@ -18714,8 +19658,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyContext.literalEquation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.salvaRestauraFrames_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.Identidade.Nome.mk.noConfusion": [
       "propext",
@@ -18729,6 +19683,11 @@
       "Quot.sound"
     ],
     "TGLExt.TheVerbSelectsTheAction.transmission_dephases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraInsere_vazio": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -18753,6 +19712,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_5": [],
     "TGLExt.TracialTorsion.ricciOf": [
       "propext",
       "Classical.choice",
@@ -18813,6 +19773,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.noConfusionType": [],
     "F1Fecho.CanonicalFockActualDomainCutLimitR1.domainCut._proof_4": [
       "propext",
       "Classical.choice",
@@ -18823,6 +19784,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.lowSpectrum_tail": [],
     "ChatgptAudit.UVScope016.MetricOperatorRoute.domain": [],
     "_private.TGLExt.ConteudoNaFita.0.Codex.NamedTape.tick_width._proof_1_7": [
       "propext",
@@ -18862,6 +19824,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CoefficientFockConjugation.coefficientJ._proof_1": [
       "propext",
       "Classical.choice",
@@ -18878,11 +19845,13 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.Tx.fetch": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ctorElim": [],
     "TGLExt.AMaquinaVerifica.passo_colheTestemunha_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto": [],
     "TGLV350.Regular.scalarWeight_right_homogeneous_finite": [
       "propext",
       "Classical.choice",
@@ -19101,8 +20070,18 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.integra_inicio": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.Mask.high": [],
     "TGLExt.CopiadorEImpostor.no_grupo_passa_quem_casa_uma_marca_da_letra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.step_book_stack_balance": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -19248,6 +20227,11 @@
       "Quot.sound"
     ],
     "K07.TowerWedge.boost_null_wedge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_poda_decide_com_a_cota._proof_1_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -19423,6 +20407,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.limpaPonto_fecha_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.GenericPolarRightAlgebra.ScalarPolarRight._proof_2": [
       "propext",
       "Classical.choice",
@@ -19521,6 +20510,10 @@
     "TGLExt.T1CompostoFinito.esperanca_fixa_o_comutante": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.rawClauseAt.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Coherent023.covectorDivergence": [
@@ -19690,6 +20683,14 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter": [
+      "propext"
+    ],
+    "BellFormulaInscription.bellInscription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.WeightedQueries.readReal.eq_1": [
       "propext",
       "Classical.choice",
@@ -19805,7 +20806,15 @@
       "Quot.sound"
     ],
     "_private.TGLExt.SimLiteral.0.TGLExt.SimTM2.tacticLitstep": [],
+    "TGLExt.FamilyMergeIdentity.instDecidableEqLiteral._proof_1": [
+      "propext"
+    ],
     "TGLV350.Regular.levelPositiveMap._proof_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapPivotShift.liftMask_shiftFin4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -19849,6 +20858,11 @@
     ],
     "ChatgptAudit.Clock040.fisher_original_time_ratio_limit._simp_1_2": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.prepare_formula_from_init": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.regularRightGraphMap": [
       "propext",
@@ -19923,6 +20937,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo": [],
     "IALD.RedeComoCNF.pack._f": [
       "propext",
       "Quot.sound"
@@ -19937,6 +20952,10 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.shifts.match_1": [],
+    "TGLExt.BootstrapTM2Realization.dataSymbols_append": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.masslessDensity": [
       "propext",
       "Classical.choice",
@@ -19990,6 +21009,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ready.elim": [],
     "TGLV350.Regular.scalarTomitaRootLift._proof_13": [
       "propext",
       "Classical.choice",
@@ -20019,9 +21040,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivM.elim": [],
     "TGLExt.DualScalingData": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.oneFalseBranch": [
+      "propext",
       "Quot.sound"
     ],
     "ORDEM016.Photon.Contract.ContratoH2.eigen_null_correlation_dilation": [
@@ -20234,6 +21260,10 @@
       "Quot.sound"
     ],
     "Codex.PairTape.Machine.halt.elim": [],
+    "TGLExt.BootstrapSolverShift.liftEquation_snd": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.RelacaoFronteira.read_word": [
       "propext",
       "Classical.choice",
@@ -20375,16 +21405,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.enumList": [],
     "TGLExt.APonteAoTM2.Simbolo.toCtorIdx": [],
     "F1Fecho.Antilinear.RemainingAnalyticInput.wedge_nonabelian": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.ofNat_ctorIdx": [],
     "IALD.VerbTape.Config.halted.sizeOf_spec": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockConcreteSpecializationR2.0.F1Fecho.CanonicalFockConcreteSpecializationR2.pi": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixScores.singlePoint_shift_zero": [
+      "propext",
       "Quot.sound"
     ],
     "TGL.GravitonShadow.bell_corner_unit": [
@@ -20427,6 +21463,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.antilinearPreimageDomain._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_guardaFramePonto": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -20665,10 +21706,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.correrE._unsafe_rec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.rec": [],
     "Codex.PersistentQueries.two_queries_are_push": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado.injEq": [
+      "propext"
     ],
     "TGLExt.delta_acts_by_the_weight_ratio": [
       "propext",
@@ -20679,6 +21728,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.mergeIALD.eq_1": [
+      "propext"
     ],
     "TGLExt.TheVerbSelectsTheAction.post2_eq": [
       "propext",
@@ -20709,6 +21761,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto.sizeOf_spec": [],
     "TGLExt.ACicloDoLiteral.ciclo_literal_fora._proof_2": [
       "propext",
       "Classical.choice",
@@ -20768,12 +21821,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq._proof_3": [],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.mark.eq_1": [
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleB.decEq._proof_2": [],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.eq_2": [],
     "IALD.FitaComCusto.Mark.noConfusionType": [],
     "ORDEM016.EquationOfTruth.penalty.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -20817,6 +21878,10 @@
     "F1Fecho.MaxwellLocalization.circularSmear_lorentz": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.passoFiel_prefix_shift._simp_1_3": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Token2.o_ato_sobre_uma_parcela_e_o_passo": [
@@ -20965,6 +22030,11 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.contract": [],
+    "TGLExt.BootstrapFamilyPrefixControl.afterAC.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.towerJpre_involutive": [
       "propext",
       "Classical.choice",
@@ -21074,6 +22144,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLocalization.physical_left_wedge_eq_symplectic": [
       "propext",
       "Classical.choice",
@@ -21160,7 +22235,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.correr_embedTerminal_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalContraction.boundedMultiplier._proof_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -21255,6 +22340,15 @@
       "Quot.sound"
     ],
     "F1Fecho.CompletedTensor.CT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.inputOne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_two": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -21412,6 +22506,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instDecidableEqCell.decEq._proof_6": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ForgedStressContract.transportH3._proof_8": [
       "propext",
       "Classical.choice",
@@ -21452,6 +22551,11 @@
       "Quot.sound"
     ],
     "TGLExt.OrientedFace.Face": [],
+    "TGLExt.BootstrapDetectorShift.condenadaNoCampo_prefix_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteResponseRecord.response_samples_equality_iff": [
       "propext",
       "Classical.choice",
@@ -21466,6 +22570,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_1": [],
     "ChatgptAudit.Quartic037.binary_affine_relative_quadratic_limit": [
       "propext",
       "Classical.choice",
@@ -21521,6 +22626,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapVariableRenaming.renameLiteral_injective": [
+      "propext"
     ],
     "F1Fecho.TensorCoordinates.SpectralData._sizeOf_inst": [
       "propext",
@@ -21630,6 +22738,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_8": [],
     "TGLExt.chainWeights_pos.match_1_1": [],
     "ChatgptAudit.Clock045.state_clock_not_modular_reparametrization": [
       "propext",
@@ -21719,6 +22828,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftConfig.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Observable035.site_pauli_yx_commutator": [
       "propext",
       "Classical.choice",
@@ -21764,6 +22878,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE": [],
     "Codex.OrthantRelation.exact_representative": [
       "propext",
       "Classical.choice",
@@ -21805,6 +22920,11 @@
       "Quot.sound"
     ],
     "TGLExt.APonteAoTM2.Simbolo.ofNat": [],
+    "TGLExt.BootstrapLowPrefixShift.inserirEscalonado_preserves_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.excite_holonomy": [
       "propext",
       "Classical.choice",
@@ -21849,6 +22969,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar.sizeOf_spec": [],
     "ChatgptAudit.Optical036.optical_tidal_trace": [
       "propext",
       "Classical.choice",
@@ -21920,6 +23041,16 @@
       "propext"
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq.match_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoUmaEquacao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.ControleB.noConfusionType": [],
+    "TGLExt.BootstrapTM2Realization.restauraEspectroSave_fecha._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.tower_gibbs_state_add": [
       "propext",
       "Classical.choice",
@@ -21959,7 +23090,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapParityShift.serveEq_liftEquation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.step.match_1.eq_8": [],
+    "TGLExt.BootstrapReadStep.readRun.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.AdmissibleInteraction.certified_single_bond_not_centralizer": [
       "propext",
       "Classical.choice",
@@ -22064,6 +23205,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.rankedStack.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ClosedTomitaOperator.scalarTomitaAdjoint_domain_iff": [
       "propext",
       "Classical.choice",
@@ -22112,6 +23258,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.noConfusionType": [],
     "ChatgptAudit.UnboundedTransform016.unboundedTransform_attainment._simp_1_2": [
       "propext"
     ],
@@ -22151,11 +23298,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixBD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ProbabilityRecordState.record_state_smooth": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro": [],
     "Codex.CaudaDisjunta.right": [],
     "F1Fecho.RegularSpectralAverage.coefficient": [
       "propext",
@@ -22163,6 +23316,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.JointCurvature.time_slice_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.restauraEspectro_lista_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -22220,6 +23378,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.splitter": [],
     "F1Fecho.PairTomita.graph_swap": [
       "propext",
       "Classical.choice",
@@ -22227,6 +23386,12 @@
     ],
     "Codex.HornCross.active_iff._simp_1_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transfereSaida": [],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_le_mul": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.profileFactorConjugation": [
@@ -22241,6 +23406,11 @@
     ],
     "IALD.FitaCruzada.Registers.mk": [],
     "TGLV350.Regular.scalarTomitaPositiveRoot._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_22": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -22272,6 +23442,7 @@
     ],
     "Codex.BranchPresence.ScanState.recOn": [],
     "IALD.RotulosAfins.Label.slot.elim": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal._sizeOf_1": [],
     "TGLExt.J2.eq_1": [
       "propext",
       "Classical.choice",
@@ -22332,6 +23503,7 @@
     "ChatgptAudit.UnboundedTransform016.unboundedTransform_attainment._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.scan.elim": [],
     "ChatgptAudit.Orbit052.modularQuarterTurnTime._proof_1": [
       "propext"
     ],
@@ -22340,6 +23512,11 @@
       "Quot.sound"
     ],
     "TGLExt.TracialTorsion.ricci_KK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.trap2StateTwo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -22403,6 +23580,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLExt.CopiadorEImpostor.o_leitor_desalinhado_nao_compoe": [],
     "ChatgptAudit.FLRW.zero_flux_has_no_unique_factor": [
       "propext",
@@ -22441,6 +23619,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.eliminateIALD.eq_1": [
+      "propext"
+    ],
     "TGLExt.ODentroOuMorto.prefixo_take": [],
     "_private.TGLExt.PsiBitNaFronteira.0.IALD.PsiBitNaFronteira.testRow_congr._simp_1_3": [
       "propext",
@@ -22456,6 +23637,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.casesOn": [],
     "TGLV350.Regular.PositiveCoreInput.conjugate._proof_3": [
       "propext",
       "Classical.choice",
@@ -22568,6 +23750,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.salvaPonto_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.readStep_AC_outer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cost054.localModularMatrix": [
       "propext",
       "Classical.choice",
@@ -22675,6 +23867,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.fibreSlice._proof_1": [
       "propext",
       "Classical.choice",
@@ -22686,6 +23883,7 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Addr._sizeOf_1": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.maskRed.elim": [],
     "IALD.CustoDaTabela.encodeClause.eq_1": [],
     "ChatgptAudit.localCentralizerInput._proof_3": [
       "propext",
@@ -22784,6 +23982,11 @@
     ],
     "TGLV350.Regular.regularCoreEmbedding_preserves_positive_directed_isLUB._simp_1_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.EquationOfTruth.hasDerivAt_flow": [
       "propext",
@@ -23013,6 +24216,11 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.instReprLabel.repr.match_1": [],
+    "TGLExt.BootstrapFamilyPrefixField.prefixBD_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Optical043.opticalJacobiFrameInverse": [
       "propext",
       "Classical.choice",
@@ -23162,6 +24370,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.casesOn": [],
     "Codex.PairTape.Reg._sizeOf_1": [],
     "ChatgptAudit.Transport027.profileJ._proof_1": [
       "propext",
@@ -23214,6 +24423,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado.sizeOf_spec": [],
     "ChatgptAudit.levelDecode_embedding": [
       "propext",
       "Classical.choice",
@@ -23310,6 +24520,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "Codex.BranchCache.children.eq_def": [
       "propext",
       "Classical.choice",
@@ -23372,6 +24583,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.constant.match_1.eq_1": [],
     "TGLV350.Regular.scalarPairedRightAlgebra._proof_5": [
       "propext",
@@ -23388,6 +24603,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "TGLExt.dephase_purityR_le": [
       "propext",
       "Classical.choice",
@@ -23455,6 +24671,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt._sparseCasesOn_5": [
+      "propext"
+    ],
     "Codex.BranchPresence.search.eq_def": [],
     "ChatgptAudit.Thermal025.diagonalAffinity": [
       "propext",
@@ -23505,6 +24724,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt_stepAux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.QGClosureCertificate.mk.noConfusion": [
       "propext",
       "Classical.choice",
@@ -23539,6 +24763,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleSave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.WeylAntiunitary.conjugateDisplacement._proof_4": [
       "propext",
       "Classical.choice",
@@ -23551,6 +24780,7 @@
     ],
     "ChatgptAudit.UVScope016.Problem.mk.sizeOf_spec": [],
     "PsiNetworks.Tape.Mode.rec": [],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.eq_2": [],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.instReprLabel.repr.match_1.eq_1": [],
     "F1Fecho.BicommutantTwoVector.H2": [
       "propext",
@@ -23602,6 +24832,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivots.sizeOf_spec": [],
     "TGLV350.Regular.RegularScalarWeightCertificate.mk": [
       "propext",
       "Classical.choice",
@@ -23650,6 +24881,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_na_subida._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.finiteDualLeftIdeal_le_scalarWeight": [
       "propext",
       "Classical.choice",
@@ -23669,12 +24904,25 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.embedTerminalCfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.adjointJInput_coe": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "F1Fecho.RootRateFrequency.upper_bound_iff_ground_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.same_low_literal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -23777,6 +25025,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_restauraInsere_conta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Expectation047.generalExpectationCompletelyPositiveMap": [
       "propext",
       "Classical.choice",
@@ -23793,6 +25046,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.RicciLie.curvature_connection_lie_variation._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha._f": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -23851,6 +25109,11 @@
       "propext"
     ],
     "ChatgptAudit.Optical043.optical_null_gradient_central": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaPontosSalvos_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -23947,6 +25210,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ImportedSQ.lightRealization._proof_4": [
       "propext",
       "Classical.choice",
@@ -24009,6 +25277,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AProdutorIALD.produtorIALD_correto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.SeletorCompartilhado.join.eq_1": [
       "propext",
       "Quot.sound"
@@ -24029,6 +25302,11 @@
       "Quot.sound"
     ],
     "TGLExt.PonteDaMassa.TransicaoParaAMassa.theta_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reducedStack._f": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -24057,6 +25335,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter._sparseCasesOn_3": [
+      "propext"
     ],
     "PsiNetworks.Tape.run._f": [
       "propext"
@@ -24102,9 +25383,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.after_bd_query_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ProbabilityRecordState.labelled_state_fisher_average._simp_1_9": [
       "propext"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1": [],
     "F1Fecho.LpPairTransport.leftMap._proof_1": [
       "propext",
       "Classical.choice",
@@ -24121,11 +25408,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_18": [],
     "TGLExt.Psibit.v": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.sep.elim": [],
     "Codex.PersistentQueries.push": [],
     "TGLExt.AVerificadoraTM2.Fase.limpaTestemunha.elim": [],
     "ChatgptAudit.CocycleRealization.contrast_nonnegative": [
@@ -24243,6 +25533,10 @@
       "Quot.sound"
     ],
     "TGLExt.self_reference_witnesses_everything": [],
+    "TGLExt.BootstrapTM2Realization.custoSubidaEspectro_exato._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.FamilyHead.HasBranch": [],
     "ChatgptAudit.Orbit052.first_site_modular_gap_pos_iff": [
       "propext",
@@ -24256,6 +25550,11 @@
       "Quot.sound"
     ],
     "TGLExt.TraducaoTuring.sem_escala_a_mentira_e_a_verdade_leem_igual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta2_fim_apagado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -24377,6 +25676,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reducedStack._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockPolarRight.regularSineResolvent_eq_window_cfc": [
       "propext",
       "Classical.choice",
@@ -24406,6 +25710,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ponto.sizeOf_spec": [],
     "TGLExt.omega_adT": [
       "propext",
       "Classical.choice",
@@ -24414,8 +25719,18 @@
     "IALD.CadeiasDeBolsas.readMark.eq_3": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.Trinity.0.TGLExt.Trinity.sonda.match_1.eq_2": [],
     "Codex.SparseHornTape.Mode.halt.elim": [],
+    "TGLExt.ACompletudeDaPoda.o_estado_inicial_tem_luz_poda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.sonda._sunfold": [
       "propext"
     ],
@@ -24437,6 +25752,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.BondLocality.BondInteractionData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -24563,6 +25883,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.recOn": [],
     "IALD.FitaCruzada.execute.eq_2": [
       "propext"
     ],
@@ -24571,6 +25892,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz._sizeOf_inst": [],
     "TGLV350.Regular.fixedBaseEmbedding": [
       "propext",
       "Classical.choice",
@@ -24689,6 +26011,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.proxyTypeEquiv": [],
     "F1Fecho.CanonicalFockGNSCovariance.conjugateStar._proof_1": [
       "propext",
       "Classical.choice",
@@ -24710,6 +26033,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_2": [],
     "TGLExt.theFactorObject._proof_20": [
       "propext",
       "Classical.choice",
@@ -24749,6 +26073,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.splitter": [],
     "F1Fecho.CanonicalFockFullWeightStarCore.scalarWeightStarEmbedding._proof_9": [
       "propext",
       "Classical.choice",
@@ -24807,6 +26132,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseSave._proof_2": [],
     "F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_4": [
       "propext",
       "Classical.choice",
@@ -24907,6 +26233,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount._sunfold": [],
     "ChatgptAudit.FisherEinstein.information_stress_null_contraction": [
       "propext",
       "Classical.choice",
@@ -25010,6 +26337,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.scanBudget.eq_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk.injEq": [
+      "propext"
+    ],
     "ChatgptAudit.Coherent023.coherent_flat_heat_matching": [
       "propext",
       "Classical.choice",
@@ -25040,6 +26373,11 @@
       "Quot.sound"
     ],
     "TGLExt.Psibit.balanced_weights_are_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_drenaInsereFinal_auxMask": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -25135,6 +26473,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.closure_A._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedAtlas.record_bit_at_probe": [
       "propext",
       "Classical.choice",
@@ -25163,9 +26505,14 @@
     "TGLExt.Trinity.custoSonda.eq_def": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM.elim": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter": [
+      "propext"
+    ],
     "TGLExt.ContratoQGv31.ContratoH2.reindex._simp_8": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma.eq_def": [],
     "IALD.GuardasNaFita.Machine.noConfusion": [],
     "ChatgptAudit.Optical036.screenAnisotropy": [
       "propext",
@@ -25189,6 +26536,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ReguaNaFita.0.Codex.NamedBank.end_none": [],
+    "TGLExt.ACotaDaPoda.pesoDaPoda._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaComCusto.Registers.casesOn": [],
     "TGLExt.KEhATangente.miguel_nao_passa": [
       "propext",
@@ -25200,6 +26552,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_14": [],
     "TGLExt.ErgodicidadeDeMautner.a_parte_real_do_defeito_e_nula": [
       "propext",
       "Classical.choice",
@@ -25334,6 +26687,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoRestoreFrames.eq_1": [],
     "PsiNetworks.Lit.mk._flat_ctor": [],
     "ChatgptAudit.Thermal025.cutoff_size_tends_infinity": [
       "propext",
@@ -25383,6 +26737,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.any_literalImplicada_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheVerbSelectsTheAction.time_read_twice_confirms_the_post": [
       "propext",
       "Classical.choice",
@@ -25404,6 +26763,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_3": [],
     "ChatgptAudit.Coherent023.outer_field_jet": [
       "propext",
       "Classical.choice",
@@ -25435,6 +26800,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_testaBitTransforma_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.spacetime_ext": [
       "propext",
       "Classical.choice",
@@ -25458,7 +26828,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.samePoint_branch_beta_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CadeiasDeBolsas.0.IALD.CadeiasDeBolsas.instFintypeMark.match_5.eq_1": [],
+    "TGLExt.BootstrapReadStep.readable_append": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.State.casesOn": [],
     "TGLExt.AVerificadoraTM2.Fase.contaTicks.sizeOf_spec": [],
     "TGLExt.frobSq.eq_1": [
@@ -25516,6 +26901,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save.inj": [],
     "TGLExt.ContratoQGv31.ContratoH2.bw_sign_matters": [
       "propext",
       "Classical.choice",
@@ -25570,6 +26956,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.achouApos_cons": [
+      "propext"
+    ],
     "TGLExt.AEsperancaEOIf.o_par_do_if_e_unico._simp_1_8": [
       "propext"
     ],
@@ -25586,6 +26975,7 @@
     "TGLExt.Psibit.psibitPosto._proof_2": [
       "propext"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.casesOn": [],
     "F1Rede.Canonical.canonicalFub._proof_3": [
       "propext",
       "Classical.choice",
@@ -25729,6 +27119,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.closed_record_positive_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.dyadicNearest._proof_1": [
       "propext"
     ],
@@ -25847,6 +27242,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Reg._sizeOf_inst": [],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.family_prefix_dimension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Clock040.entropy_read_clock_fourth_power._simp_1_6": [
       "propext"
     ],
@@ -25945,6 +27345,11 @@
       "propext"
     ],
     "TGLExt.AVerificadoraTM2.PV": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_testaBitTransforma_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.CrossedPairStream.pinned_word": [
       "propext",
       "Classical.choice",
@@ -25964,6 +27369,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_4.eq_1": [
+      "propext"
     ],
     "ChatgptAudit.Screen013.levi_civita_null_screen_exists": [
       "propext",
@@ -26159,6 +27567,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixScores.return_score_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UnboundedTransform016.sameSquare_norm_full": [
       "propext",
       "Classical.choice",
@@ -26203,6 +27616,11 @@
       "Quot.sound"
     ],
     "TGLExt.CunhasCovariantes.LocalizadaNaoNula._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.controle_unified_finito": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -26289,6 +27707,7 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.dataBits.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseB._proof_1": [],
     "F1Fecho.CanonicalFockPolar.canonicalLift_kernel_zero": [
       "propext",
       "Classical.choice",
@@ -26311,6 +27730,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.primeiraSemPar_prefix_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_satisfies._simp_1_3": [
+      "propext"
+    ],
     "TGLExt.APonteDaImpedancia.transmissao": [
       "propext",
       "Classical.choice",
@@ -26328,6 +27754,12 @@
       "propext"
     ],
     "TGLExt.ODentroOuMorto.a_manutencao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.falha.sizeOf_spec": [],
+    "TGLExt.BootstrapLowLiteralShift.any_literalImplicada_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -26474,6 +27906,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits.match_1": [
+      "propext"
+    ],
     "ChatgptAudit.Cone039.rank_one_positive": [
       "propext",
       "Classical.choice",
@@ -26567,6 +28002,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado.inj": [],
     "TGLExt.APonteDeCookLevin.letras_append_singleton": [
       "propext"
     ],
@@ -26593,6 +28029,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.rec": [],
     "TGLExt.Posto.rankOne_density_normalized": [
       "propext",
       "Classical.choice",
@@ -26603,6 +28040,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp.elim": [],
     "IALD.CadeiasDeBolsas.Mark.ctorElim": [],
     "TGLExt.APonteDaImpedancia.tanh_da_meia_rapidez._simp_1_5": [
       "propext"
@@ -26651,11 +28089,15 @@
       "Quot.sound"
     ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.coordinate.match_1.eq_1": [],
+    "TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_1.else_eq": [
+      "propext"
+    ],
     "Codex.CachedDispatch.chargedExtensions": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.eq_1": [],
     "_private.TGLExt.TrabalhoPorCorte.0.IALD.TrabalhoPorCorte.measuredScan.match_1.eq_2": [],
     "F1Fecho.RegularFiniteStarCore.finiteDualStarCore._proof_4": [
       "propext",
@@ -26969,6 +28411,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.lifted_book_query_low_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheLedgerOfCharges.Charge.reading": [],
     "TGLExt.Trinity.o_trivial_diz_sim": [
       "propext",
@@ -27096,6 +28543,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.quadraticGibbsCurve._proof_3": [
       "propext",
       "Classical.choice",
@@ -27119,6 +28571,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarWeightOrbit_rightRegularization_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyLowerBound.no_polynomial_bootstrap_bound": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -27216,6 +28673,7 @@
     "F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_integral_norm_sq._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaUnified._proof_2": [],
     "TGLExt.ADirecaoEDado.as_amplitudes_sem_referente_sao_os_positivos._simp_1_1": [
       "propext"
     ],
@@ -27240,6 +28698,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_8": [],
     "TGLV350.Regular.unitCutFunction_integrable": [
       "propext",
       "Classical.choice",
@@ -27327,6 +28786,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.recOn": [],
     "TGLExt.le_of_isPPBound_diagExpect": [
       "propext",
       "Classical.choice",
@@ -27384,6 +28844,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDoubleCutR2.0.F1Fecho.CanonicalFockActualDoubleCutR2.nativeStar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.copiaEspectro_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -27485,6 +28950,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyTraceAccounting.firstSignalWithin_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol.match_1.eq_8": [
       "propext"
     ],
@@ -27537,6 +29007,11 @@
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.Mode.casesOn": [],
+    "TGLExt.BootstrapFamilyPrefixStates.inserir_literal_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Vinculo.Controles.a_leitura_vale_para_todo_real": [
       "propext",
       "Classical.choice",
@@ -27568,6 +29043,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixCNF.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.SparseHornTape.written": [
       "propext",
       "Classical.choice",
@@ -27589,6 +29068,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_3": [],
     "ORDEM016.D6.dampingRoot._proof_4": [
       "propext",
       "Classical.choice",
@@ -27609,6 +29089,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTraceToReturn.readRun_first_step.match_1": [],
     "TGLV350.Regular.scalarGNSRepresentation._proof_13": [
       "propext",
       "Classical.choice",
@@ -27919,6 +29400,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SignedGibbsCoverage.measured_gibbs_limits_reconstruct_source": [
       "propext",
       "Classical.choice",
@@ -28072,6 +29558,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.a_medida_a_escalonadora_decide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.full_AC_safe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualFixedAffiliatedPositiveForm._proof_5": [
       "propext",
       "Classical.choice",
@@ -28164,6 +29660,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqSimboloE": [],
     "TGLExt.ModularRealizationCertificate.mk": [
       "propext",
       "Classical.choice",
@@ -28202,6 +29704,11 @@
     "TGLExt.PonteDaEscalaDual.lift_mass._simp_1_4": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.ContratoH3.nontrivial_null_energy": [
       "propext",
       "Classical.choice",
@@ -28222,6 +29729,11 @@
     ],
     "_private.TGLExt.OPostoDoEscalonado.0.TGLExt.OPostoDoEscalonado.passoReducao.match_1.eq_2": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockModularCoreInputR1.0.F1Fecho.CanonicalFockModularCoreInputR1.rightPositive._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorTransforma": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -28299,6 +29811,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.revisar.match_1.eq_2": [],
     "F1Fecho.VectorTensorL2.unitary._proof_11": [
       "propext",
       "Classical.choice",
@@ -28460,6 +29973,7 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.rxStep.match_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaB.toCtorIdx": [],
     "_private.TGLExt.CadeiaNaFita.0.Codex.ChainTape.see.match_3.splitter": [],
     "ChatgptAudit.MetricVariation.perturbedLeviCivita": [
       "propext",
@@ -28598,6 +30112,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_7": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraXor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.phiCicloDaPoda._proof_4": [],
     "ChatgptAudit.Area045.invariance_does_not_fix_area": [
       "propext",
       "Classical.choice",
@@ -28658,6 +30184,16 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Cost054.towerModularCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPontosSalvos_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.mk._flat_ctor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -28729,6 +30265,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.gadget": [],
     "Codex.SecondRead.Bits.clause": [],
     "IALD.RelacaoFronteira.keys.eq_1": [
       "propext",
@@ -28962,6 +30499,11 @@
       "propext"
     ],
     "TGLExt.OLeitorEALei.bit": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraXor2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CorrelacoesDistintas.State.expectTrue": [],
     "TGLV350.Regular.dualSupportOperator": [
       "propext",
@@ -28992,6 +30534,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.null_field_covariant_pairing": [
       "propext",
       "Classical.choice",
@@ -29003,6 +30550,11 @@
       "Quot.sound"
     ],
     "TGLExt.theGeometricNet._proof_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.bootstrap_agrees_beta_read": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -29032,6 +30584,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "AuditF23Flat.flatTransition._proof_4": [
       "propext",
       "Classical.choice",
@@ -29176,6 +30729,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack._sizeOf_inst": [],
     "TGLV350.Regular.dualBaseConjugatedForm._proof_8": [
       "propext",
       "Classical.choice",
@@ -29245,6 +30799,8 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Mode.seekRight.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.eq_def": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxM2.sizeOf_spec": [],
     "TGLExt.QuedaSemGeometria.Rapidity.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -29281,6 +30837,7 @@
       "Quot.sound"
     ],
     "Codex.SinglePhase.Machine.halt.elim": [],
+    "TGLExt.APodaFechaOContorno.mesmaLiteral.eq_1": [],
     "ChatgptAudit.Boost044.boost_metric_scalar_along": [
       "propext",
       "Classical.choice",
@@ -29383,6 +30940,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.alphaAct_mul": [
       "propext",
       "Classical.choice",
@@ -29408,17 +30970,28 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_o_custo_do_poco_sobe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.SpinorToSolder.0.SpinorToSolder.tangent_add": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.trap2StateOne.match_1": [],
     "F1Fecho.TensorContraction.contraction": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ialdSelector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.return_single_other": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -29510,11 +31083,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OFechoDoCampo.passoDePropagacaoEm.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.clausulaMax": [],
     "F1Fecho.HalfPlaneBoundary.zeroExtension_differentiable": [
       "propext",
       "Classical.choice",
@@ -29734,6 +31313,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.ctorIdx": [],
     "TGLExt.omega_ratio_site1._simp_1_3": [
       "propext"
     ],
@@ -29797,6 +31377,11 @@
     ],
     "Codex.NamedWire.Cell.zero.elim": [],
     "IALD.CadeiasDeBolsas.Machine.noConfusionType": [],
+    "TGLExt.BootstrapCanonicalDescentShift.canonical_cost_prefix_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.KMSAt.rescale._simp_1_7": [
       "propext",
       "Classical.choice",
@@ -29885,6 +31470,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefixAC_field_none_over_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AContagemDasMortes.a_cadeia_que_divide_e_curta": [
       "propext",
       "Classical.choice",
@@ -29924,6 +31514,11 @@
       "Quot.sound"
     ],
     "TGLExt.HorizonRateWitness.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia.rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -30111,6 +31706,10 @@
     "SondaCadeiaCaminho.cadeia_refl": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoSaveFrames_exato._proof_1_4": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.RegularScalarGNSRepresentation.scalarGNSRepresentation._proof_1": [
@@ -30327,6 +31926,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.GuardasNaFita.Phase.noConfusionType": [],
     "TGLExt.ODentroOuMorto.pilhaEncadeada._f": [],
     "F1Fecho.CanonicalFockWeightStarDensity.averageFamily._proof_11": [
@@ -30388,6 +31991,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.satisfeita_rename": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.SignProfile.instDecidableEqCell.decEq._proof_2": [],
     "TGLExt.ContratoQGv31.ContratoH3.bekenstein_hawking_window": [
       "propext",
@@ -30430,6 +32037,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.sinal.sizeOf_spec": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualTracialExtensionR1.0.F1Fecho.CanonicalFockActualTracialExtensionR1.fockNormedAddCommGroup._proof_1": [
       "propext",
       "Classical.choice",
@@ -30445,6 +32053,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixScores.prefix_score_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.T1CompostoFinito.fixo_sse_esperanca": [
       "propext",
       "Classical.choice",
@@ -30453,6 +32066,10 @@
     "F1Fecho.Creation.segal_has_closed_extension": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepShift.liftConfigAt.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.WeylCoefficients.inverse_identity": [
@@ -30481,6 +32098,11 @@
       "Quot.sound"
     ],
     "F1Fecho.OrbitalScreen.transverseAction_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseUnified": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -30585,6 +32207,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro": [],
     "TGL.ModularRealization.ContinuousCoreData.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -30606,6 +32229,11 @@
       "Quot.sound"
     ],
     "F1Fecho.WeylExponentialCore.realCore._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.samePoint_preserves_beta_read": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -30822,6 +32450,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk.injEq": [
+      "propext"
+    ],
     "ChatgptAudit.CalibrationReuse016.reindex._simp_5": [
       "propext"
     ],
@@ -30837,11 +32468,17 @@
     ],
     "PsiNetworks.Tape.Mode.nextLit.noConfusion": [],
     "IALD.CruzamentosUniversais.Mode.recOn": [],
+    "TGLExt.BootstrapTM2Realization.input_restore_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerOrbit016.orbitPairing": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseUnified.match_5": [],
     "ChatgptAudit.Collapse057.readoutOne.eq_1": [
       "propext",
       "Classical.choice",
@@ -30910,6 +32547,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_retorno_para": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalScreen.transportMatrix_one_ae": [
       "propext",
       "Classical.choice",
@@ -30945,6 +32587,10 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.mesma.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.correr_label_none_probe": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.WeylExponentialCore.realCore_le_weylClosure": [
       "propext",
       "Classical.choice",
@@ -31007,6 +32653,11 @@
       "Quot.sound"
     ],
     "TGLExt.V350Continuous.factorFlow._proof_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.filhosDaPoda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -31177,6 +32828,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.SimLiteral.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_2": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_descarta_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.ClosedPositiveForm.map_smul": [
       "propext",
       "Classical.choice",
@@ -31294,6 +32950,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicSectors.vacuumSector_norm": [
       "propext",
       "Classical.choice",
@@ -31305,6 +32966,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Net._sizeOf_1": [],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.scanBudget.match_1.eq_1": [],
     "Codex.ClosingEdge.push.eq_2": [],
     "TGLExt.Santo.modular_volume_one._simp_1_2": [
       "propext",
@@ -31357,6 +33019,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_gadget": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.NamedTape.formula": [],
     "TGLExt.Token2.a_palavra_e_o_sinal_fixado": [
       "propext",
@@ -31367,6 +33033,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoCiclo.match_1.splitter": [],
     "F1Fecho.OrbitalScreen.fiberLiftIsometry._proof_1": [
       "propext",
       "Classical.choice",
@@ -31388,6 +33055,11 @@
       "Quot.sound"
     ],
     "Codex.ResidualTape.Cfg.noConfusionType": [],
+    "TGLExt.BootstrapFamilyBDReturn.bd_inner_negative_returns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.InformacaoDoResumo.letters": [
       "propext"
     ],
@@ -31406,6 +33078,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.noConfusion": [],
     "Codex.NamedBank.Output.noConfusion": [],
     "ChatgptAudit.Boost044.boost_metric_pullback_central": [
       "propext",
@@ -31440,6 +33113,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeCelulaB.match_3": [],
     "TGLV350.Regular.boundedPositiveSquareRoot._proof_1": [
       "propext",
       "Classical.choice",
@@ -31570,6 +33244,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ctorElim": [],
     "TGLExt.bothAlg._proof_10": [
       "propext",
       "Classical.choice",
@@ -31601,6 +33276,14 @@
     ],
     "Codex.ProjectionLimit.unitAt.eq_1": [],
     "TGLV351.positiveUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.familyRaw_binary._simp_1_1": [
+      "propext"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_6": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -31682,8 +33365,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.OrthantRelation.Key": [],
     "TGLExt.EsperancaCondicional.the_mirror_compression_is_the_name": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaSaida_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -31700,6 +33393,7 @@
       "Quot.sound"
     ],
     "TGLExt.the_lens_is_irrelevant_exactly_where_there_is_nothing_to_read": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.toCtorIdx": [],
     "ChatgptAudit.Observable035.pauli_probability_sum": [
       "propext",
       "Classical.choice",
@@ -31889,6 +33583,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_marcaPonto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.CanonicalWedge.Jcandidate_apply": [
       "propext",
       "Classical.choice",
@@ -31919,6 +33618,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.solveIALD.match_1": [],
     "TGLV350.Regular.shiftCharacterAverage._proof_3": [
       "propext",
       "Classical.choice",
@@ -31965,6 +33665,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.ofNat": [],
     "TGLExt.oddShiftFun_support._proof_1_2": [
       "propext",
       "Quot.sound"
@@ -32099,6 +33800,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v1.elim": [],
     "F1Fecho.GaussianResolventRegularizer.spectral._proof_4": [
       "propext",
       "Classical.choice",
@@ -32138,6 +33840,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos.elim": [],
     "ChatgptAudit.entropy_as_chosen_count_area._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -32158,6 +33861,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.ctorElim": [],
     "Codex.CoverCache.read.eq_1": [
       "propext",
       "Classical.choice",
@@ -32332,6 +34036,10 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.instDecidableEqLocalLit.decEq._proof_3": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bitPivo_da_primeira_posicao_acesa._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Coherent023.outer_field_divergence": [
       "propext",
       "Classical.choice",
@@ -32397,6 +34105,10 @@
     "TGLExt.HilbertHomeData.mk.inj": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoSaveRestoreFrames_exato": [
+      "propext",
       "Quot.sound"
     ],
     "F1Rede.LightRay.phase_reflection._simp_1_1": [
@@ -32586,6 +34298,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.unified_save_restore_terminal_halt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.LightRayCore016.product_slice_memLp": [
       "propext",
       "Classical.choice",
@@ -32618,6 +34335,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Core.mk": [],
+    "TGLExt.BellDiagonalRead.correlated_diagonal_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.PolinomioPorEscolha.original": [],
     "ChatgptAudit.CalibrationReuse016.reindex._proof_2": [
       "propext",
@@ -32681,6 +34403,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.ModularRealization.ContinuousCoreData.trace_tracial": [
       "propext",
       "Classical.choice",
@@ -32692,6 +34419,10 @@
     "TGLExt.OSinalDeRetorno.o_eco_do_retorno_e_fiel": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorB": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Clock040.fisherAffineWeight": [
@@ -32891,6 +34622,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.sweep.match_1": [],
+    "BellIdentityTransport.duplicated_uniform_reads_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OrientedFace.Face.recOn": [],
     "ChatgptAudit.Optical036.jacobi_area_iterated_one_zero": [
       "propext",
@@ -32918,6 +34654,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ScalarL2.compactRepresentation._proof_16": [
       "propext",
       "Classical.choice",
@@ -32940,12 +34681,27 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.Constraint.pin.inj": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CamadaCientifica.a_imagem_do_limite_tem_a_densidade_do_nome._simp_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.D5.normalized_kappa_scales": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.enumList_nodup": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -32981,10 +34737,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo._f": [],
     "TGLExt.SusyRelativeData._sizeOf_inst": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "Codex.OrthantRelation.travel._f": [
       "propext"
@@ -32999,6 +34759,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.splitter": [],
     "Codex.SignProfile.present.eq_1": [
       "propext",
       "Quot.sound"
@@ -33199,6 +34960,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.GeneralClausius.metric_unitary_matching_produces_clausius": [
       "propext",
       "Classical.choice",
@@ -33213,6 +34979,10 @@
     "TGLExt.ContratoQGv31.U_pos_neg_apply": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.familyPrefixCNF": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Screen013.NormalizedNullFrame.mk": [
@@ -33282,6 +35052,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.instDecidableEqLiteral._proof_3": [],
     "ChatgptAudit.SmallTimeLocalLimit.finite_evolution_tendsto_local_series": [
       "propext",
       "Classical.choice",
@@ -33476,6 +35247,11 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.edgeMask": [],
+    "TGLExt.OSolverGF2.bitPivo.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.NamedTape.instDecidableEqRuler.decEq": [],
     "TGLExt.EquilibriumInput.noConfusionType": [
       "propext",
@@ -33527,6 +35303,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPontoUp_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.WedgeBoostRep.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -33557,6 +35338,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM.elim": [],
     "ChatgptAudit.CentralPhase.shifted_adjoint_action": [
       "propext",
       "Classical.choice",
@@ -33652,6 +35434,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.trapStateOne.match_1": [],
     "F1Fecho.RegularInverseWeight.cutoff.congr_simp": [
       "propext",
       "Classical.choice",
@@ -33667,6 +35450,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.scanBudget.eq_1": [
+      "propext"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.ambientCompleteSpace": [
       "propext",
@@ -33684,6 +35470,11 @@
       "Quot.sound"
     ],
     "Codex.ClauseReply.Report._sizeOf_inst": [],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarSelfadjointRightPairMultiplier": [
       "propext",
       "Classical.choice",
@@ -33755,6 +35546,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.eq_1": [],
     "IALD.RelacaoFronteira.scan_spec._simp_1_7": [
       "propext",
       "Quot.sound"
@@ -33771,6 +35563,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraPivM.sizeOf_spec": [],
     "TGLExt.ODentroOuMorto.mesmaLiteral_eq": [
       "propext",
       "Classical.choice",
@@ -33823,6 +35616,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.postDiag_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyExactTrace.family_first_signal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -33911,6 +35709,11 @@
       "Quot.sound"
     ],
     "TGLExt.ObservadorTerminal.oPostoTerminal._proof_2": [],
+    "TGLExt.BellDiagonalRead.right_diagonal_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularScalarGNSAction.scalarGNSAmbientAction_intertwines": [
       "propext",
       "Classical.choice",
@@ -33959,6 +35762,11 @@
       "Quot.sound"
     ],
     "TGLExt.APonteDaImpedancia.a_tensao_na_carga_pela_reflexao._simp_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.betaWeight.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34045,6 +35853,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_3": [],
     "ChatgptAudit.Completion042.traceCompletion": [
       "propext",
       "Classical.choice",
@@ -34073,6 +35882,10 @@
     "ChatgptAudit.Commutation032.localDeltaInput._proof_3": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados_preserva._simp_1_2": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.Antilinear.assembled_J_involutive": [
@@ -34104,6 +35917,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.GeneralRegularDomainCutR1.0.F1Fecho.RegularPositiveFlow.hilbert_positive_smul": [
       "propext",
       "Classical.choice",
@@ -34119,12 +35937,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.insereFinal": [],
     "TGLExt.TimeGravitonMatrix.Eg_projMinus": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Optical036.jacobi_area_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OLivroConsultado.limpasNoveisDe.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34145,6 +35969,11 @@
       "propext"
     ],
     "F1Fecho.GaussianResolventAverage.average._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_11": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34225,6 +36054,7 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Core.passed": [],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_1.splitter": [],
     "F1Fecho.CanonicalFockPolarRight.instCompleteSpaceSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleComplexGNSHilbert_3": [
       "propext",
       "Classical.choice",
@@ -34336,6 +36166,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CruzamentosUniversais.0.IALD.CruzamentosUniversais.scan_body": [
       "propext",
       "Quot.sound"
@@ -34442,6 +36277,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeRead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.CoverCache.extensions._unsafe_rec": [
       "propext",
       "Classical.choice",
@@ -34462,6 +36302,11 @@
     ],
     "TGLExt.OHabitanteDoNome.o_verbo_e_bimodular_sobre_o_nome": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.phiTrap3_reachable_penalty_increases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.LeiDoDiminuto.Lei.rec": [
       "propext",
@@ -34511,6 +36356,12 @@
     "_private.TGLExt.ClausulaNoSeparador.0.Codex.FreeSeparator.hit._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.zero_does_not_serve_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.bitT": [],
     "F1Fecho.VectorWedgePowers.weight_nonneg": [
       "propext",
       "Classical.choice",
@@ -34522,6 +36373,10 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.filtra_encurta._proof_1_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.input_preparation_run._proof_1_1": [
       "propext",
       "Quot.sound"
     ],
@@ -34551,6 +36406,11 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellLocalization.physicalTestPairing_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.costTrace": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34632,6 +36492,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v1": [],
     "Codex.PlanTravel.coupled_physical_lower": [
       "propext",
       "Classical.choice",
@@ -34700,6 +36561,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.first_at_zero": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.RuleContinuousMotor.E_is_two_face_pinching": [
       "propext",
       "Classical.choice",
@@ -34712,6 +36577,11 @@
       "Quot.sound"
     ],
     "TGLExt.ADirecaoEDado.sem_referente_toda_amplitude_positiva_serve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.ciclo_da_transformacao_av": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34740,6 +36610,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Completion042.mixed_covector_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -34917,6 +36792,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.solveIALD_eq_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.unitIntervalProjection._proof_3": [
       "propext",
       "Classical.choice",
@@ -34958,6 +36838,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_4": [],
     "ChatgptAudit.MixedGibbsGravity.gibbs_selector_einstein_from_observed_area": [
       "propext",
       "Classical.choice",
@@ -34991,6 +36872,11 @@
     "ChatgptAudit.Response028.relative_atom_lower._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.recordIsClosed_spec._simp_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SparseHornTape.instDecidableEqMode.decEq._proof_4": [],
     "F1Fecho.TensorContraction.contraction._proof_10": [
       "propext",
@@ -35013,6 +36899,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scaledResolventDenominator_alt._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OLivroConsultado.lacoComLivro.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -35147,6 +37038,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputPreparation.match_4": [],
     "ChatgptAudit.Continuous050.spectralB_nonneg": [
       "propext",
       "Classical.choice",
@@ -35230,6 +37122,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.modular_orbit_converges_iff_diagonal_entrywise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.liftedSuffix_avoids_lowIndex_zero": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -35467,6 +37364,11 @@
     "ChatgptAudit.average_vector_bound._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.readStep_BD_outer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV351.RegularCoreTraceData.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -35515,6 +37417,11 @@
       "Quot.sound"
     ],
     "TGLExt.TheLightReadsItself.J_ne_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo_achou_none": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -35622,6 +37529,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.eq_1": [],
     "ChatgptAudit.levelOperatorAlgebra._proof_15": [
       "propext",
       "Classical.choice",
@@ -35651,6 +37559,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_3.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE._sizeOf_1": [],
     "F1Fecho.Creation.amplitudeLine": [
       "propext",
       "Classical.choice",
@@ -35820,6 +37730,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.lido": [],
     "Codex.FreeSeparator.Move.write.elim": [],
     "ChatgptAudit.Relative031.instNormedAlgebraRatContinuousLinearMapComplexIdTowerHilbert._proof_1": [
       "propext",
@@ -35851,6 +37762,12 @@
     "TGLExt.compression_covariance_of_fixed": [
       "propext"
     ],
+    "TGLExt.OFechoDoCampo.literalImplicada.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.rec": [],
     "TGLExt.bothAlg._proof_3": [
       "propext",
       "Classical.choice",
@@ -35905,6 +37822,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.retorno.elim": [],
     "Codex.SparseHornTape.trace_mem": [
       "propext",
       "Quot.sound"
@@ -36037,6 +37955,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.zeroCells": [],
     "F1Fecho.RegularScalarGNS.scalarGNSOrbit_norm_sq": [
       "propext",
       "Classical.choice",
@@ -36053,6 +37972,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Optical043.opticalGeometricScreen._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.basisEnergy": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -36095,6 +38019,11 @@
     ],
     "TGLExt.ODentroOuMorto.Config.mk": [],
     "IALD.FitaComCusto.Mask.mk.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.auxiliarTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockActualDoubleCutR2.C._proof_7": [
       "propext",
       "Classical.choice",
@@ -36188,6 +38117,11 @@
       "Quot.sound"
     ],
     "TGLExt.completion_extends_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -36290,6 +38224,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_8": [],
     "ChatgptAudit.expectation_fixes": [
       "propext",
       "Classical.choice",
@@ -36336,7 +38271,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.two_pow_lt_firstSignal._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Optical043.opticalScreenCertificate._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_inserePivo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -36346,6 +38290,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularCovariantCore.amplification._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.depthShape": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -36528,6 +38477,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_17": [],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3": [],
     "TGLV350.Regular.fibreSlice._proof_12": [
       "propext",
       "Classical.choice",
@@ -36735,6 +38686,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.correlated_beta_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Coherent023.coherentCoupling": [
       "propext",
       "Classical.choice",
@@ -36773,6 +38729,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro.elim": [],
     "TGLExt.RetaDeLuz.U.eq_1": [
       "propext",
       "Classical.choice",
@@ -36813,6 +38770,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_1": [],
     "TGLExt.theFactorObject._proof_14": [
       "propext",
       "Classical.choice",
@@ -36839,6 +38797,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.match_1.splitter": [],
     "TGLExt.TraducaoTuring.o_psion_le_z": [
       "propext",
       "Classical.choice",
@@ -36869,6 +38828,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.casesOn": [],
     "ChatgptAudit.Optical036.optical_tidal_no_orthogonal_match": [
       "propext",
       "Classical.choice",
@@ -37009,6 +38969,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicFock.vacuum._proof_1": [
       "propext",
       "Classical.choice",
@@ -37050,6 +39015,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.eq_2": [],
     "ChatgptAudit.EinsteinLie.metric_lie_einstein_naturality": [
       "propext",
       "Classical.choice",
@@ -37104,11 +39070,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyTraceDoubling.doubled_book_length._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.AFasesDaMaquina.a_partida._proof_3": [
       "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Covariant053.horizon_gns_real_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeEstadoE": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -37125,6 +39100,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.candidateCheck.match_1.eq_1": [
+      "propext"
     ],
     "TGLExt.Psibit.Code._sizeOf_inst": [
       "propext",
@@ -37301,6 +39279,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeSpectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Observable035.operatorOrbit.eq_1": [
       "propext",
       "Classical.choice",
@@ -37321,6 +39304,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectro.sizeOf_spec": [],
     "IALD.GuardasNaFita.instDecidableEqRegisters.decEq._proof_4": [],
     "IALD.CruzamentosUniversais.linear_head_moves": [
       "propext",
@@ -37332,6 +39316,11 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.LocalLit.rec": [],
+    "TGLExt.BootstrapTM2Realization.escreve_e_para_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.closed_lattice_semifinite": [
       "propext",
       "Classical.choice",
@@ -37339,6 +39328,11 @@
     ],
     "IALD.CadeiasDeBolsas.sat_spec._simp_1_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.reachable_book_encoding_bound": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "IALD.FitaComCusto.RawMachine": [],
@@ -37410,6 +39404,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB._sizeOf_1": [],
     "Codex.TwoSweeps.raw_clauses": [
       "propext"
     ],
@@ -37497,6 +39492,11 @@
     ],
     "_private.TGLExt.PsiBitNaFronteira.0.IALD.PsiBitNaFronteira.pairedScan.match_1.eq_2": [],
     "TGLExt.LeiDoDiminuto.razao_abre_meio_tom._simp_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.a_leitura_e_uma": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -37700,6 +39700,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellBetaClock.betaBellOperator_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ObservadorTerminal.instDecidableEqPosicao.decEq._proof_1": [],
     "TGLExt.EquationOfTruth.profQ_zero": [
       "propext",
@@ -37747,6 +39752,11 @@
       "Quot.sound"
     ],
     "ORDEM016.D6.dampingRoot._proof_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.equivSaveCell": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -37804,6 +39814,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_1": [],
     "IALD.CorrelacoesDistintas.State.ctorElim": [],
     "ChatgptAudit.Screen014.zero_generator_frames_constant": [
       "propext",
@@ -37871,6 +39882,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_transferePivots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.HornCross.heads.eq_1": [
       "propext",
       "Classical.choice",
@@ -37880,6 +39896,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.noConfusion": [],
     "FormaInscrita.RetaDeLuz.transSymbol_shift": [
       "propext",
       "Classical.choice",
@@ -37944,6 +39961,8 @@
     "TGLExt.the_three_faces._simp_1_1": [
       "propext"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.match_1.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro.sizeOf_spec": [],
     "TGLExt.theSensitiveWitness._proof_2": [
       "propext",
       "Classical.choice",
@@ -37974,6 +39993,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.escreve.sizeOf_spec": [],
     "TGLExt.TheMatrixRule.parametrizacao_ha_emergencia": [
       "propext",
       "Classical.choice",
@@ -38025,6 +40045,7 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.Mode.noConfusionType": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.ctorElimType": [],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalBoostUnitary._proof_5": [
       "propext",
       "Classical.choice",
@@ -38038,6 +40059,10 @@
     "ChatgptAudit.Cocycle030.binary_log_matrix": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaProcesso.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.gaussianProfile": [
@@ -38056,6 +40081,11 @@
       "Quot.sound"
     ],
     "F1Fecho.Antilinear.gammaJ_involutive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_testaBitTransforma": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -38115,6 +40145,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_2": [],
     "IALD.CadeiasDeBolsas.rows._unsafe_rec": [
       "propext"
     ],
@@ -38302,9 +40333,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq.match_1": [],
     "F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_3": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.drenaInsereFinal.sizeOf_spec": [],
     "ChatgptAudit.FisherField.directional_variation_fderiv": [
       "propext",
       "Classical.choice",
@@ -38364,6 +40397,11 @@
     ],
     "TGLExt.atlas_inverse._simp_1_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleUnified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.fibre": [
       "propext",
@@ -38546,6 +40584,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ofNat_ctorIdx": [],
     "TGL.GravitonShadow.bell_cci_half": [
       "propext",
       "Classical.choice",
@@ -38666,6 +40705,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ2": [],
     "IALD.CorrelacoesDistintas.State.ready.sizeOf_spec": [],
     "TGLV350.Regular.resolventSquareRoot._proof_9": [
       "propext",
@@ -38766,6 +40806,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.limparFormula.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectro_dado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.conjByJ_commutant": [
       "propext",
       "Classical.choice",
@@ -38807,6 +40852,11 @@
       "Quot.sound"
     ],
     "TGLExt.ErgodicidadeDeMautner.a_mistura_so_fixa_o_que_cada_ato_fixa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -38867,6 +40917,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.mk._flat_ctor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.star_dotProduct_vecMulVec_mulVec": [
       "propext",
       "Classical.choice",
@@ -38915,6 +40970,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "TGLExt.cutSub._proof_1": [
       "propext",
       "Classical.choice",
@@ -39009,6 +41065,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.transformaPivo.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.Cell.proxyType": [],
     "TGLExt.TraducaoTuring.a_particao_conta_o_nome": [
       "propext",
@@ -39021,6 +41082,7 @@
       "Quot.sound"
     ],
     "TGLExt.legible_content_has_true_witness": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor2.sizeOf_spec": [],
     "F1Fecho.NetworkWeyl.RemainingWeylInput": [
       "propext",
       "Classical.choice",
@@ -39282,6 +41344,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.projected_return_is_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.localEigenvalue_reverse_log": [
       "propext",
       "Classical.choice",
@@ -39313,6 +41380,11 @@
       "Quot.sound"
     ],
     "TGLExt.tInner_eq_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransforma_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -39390,6 +41462,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor.elim": [],
     "TGLExt.profileJpre_norm": [
       "propext",
       "Classical.choice",
@@ -39411,6 +41484,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.noConfusion": [],
     "F1Fecho.MaxwellLocalization.boosted_wedge_generator": [
       "propext",
       "Classical.choice",
@@ -39673,6 +41747,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputPreparation._sparseCasesOn_1": [
+      "propext"
+    ],
     "TGLExt.prodL2MapLI_fst": [
       "propext",
       "Classical.choice",
@@ -39750,6 +41827,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.splitter": [],
     "TGLV350.Regular.scalarGaussianGNSMap_intertwines": [
       "propext",
       "Classical.choice",
@@ -39772,6 +41850,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "TGLExt.ContratoQGv32.StressTensorDataLocalV32.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -39783,6 +41864,11 @@
       "Quot.sound"
     ],
     "F1Rede.CanonicalWedge.TW.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead._unary": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -39834,6 +41920,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.step_book_matches_existing_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightConjugateGraph_closure_eq_original": [
       "propext",
       "Classical.choice",
@@ -39849,6 +41940,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro.sizeOf_spec": [],
     "TGLV350.Regular.exists_dualFormRepresentation": [
       "propext",
       "Classical.choice",
@@ -39880,7 +41972,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal.injEq": [
+      "propext"
+    ],
     "TGLExt.factor_omega_separating": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.ramo_decidePivo_none._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -39974,6 +42074,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarRightPairVector._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.configB.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -40110,6 +42215,7 @@
     "F1Fecho.Creation.creationVector._proof_1": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_8": [],
     "Codex.TwoSweeps.scan._unsafe_rec": [
       "propext"
     ],
@@ -40296,6 +42402,7 @@
     "ORDEM016.D3prime.finiteCenter._proof_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.fase": [],
     "Codex.ReuseReader.votes": [],
     "_private.TGLExt.LeitorDeReuso.0.Codex.ReuseReader.one_cost._proof_1_3": [
       "propext",
@@ -40305,6 +42412,11 @@
       "propext"
     ],
     "TGLV350.Regular.RegularScalarWeightCertificate.normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_refillAuxM2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -40369,6 +42481,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave._sizeOf_inst": [],
     "IALD.CruzamentosUniversais.guards": [
       "propext",
       "Quot.sound"
@@ -40419,6 +42532,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.afterBD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Horizons045.site_index_permutation_word": [
       "propext",
       "Quot.sound"
@@ -40432,6 +42550,11 @@
       "propext"
     ],
     "Codex.ClauseLocator.locate._sunfold": [],
+    "TGLExt.ACorrecaoDaEscalonadora.ciclo_dos_pivots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.CocycleRealization.contrast_dyadic": [
       "propext",
       "Classical.choice",
@@ -40519,6 +42642,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.phiCicloDaPoda._proof_3": [],
     "TGLV350.Regular.realScalarMultiplier_norm_le": [
       "propext",
       "Classical.choice",
@@ -40763,10 +42887,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivV.sizeOf_spec": [],
     "TGLExt.Trinity.oito_fica_na_fronteira": [
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleSave.decEq": [],
     "IALD.FatoresCruzados.metered.eq_1": [],
     "TGLExt.AMaquinaVerifica.aSomaDosLiterais_le_indices._proof_1_3": [
       "propext",
@@ -40815,8 +42941,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda": [
+      "propext"
+    ],
     "IALD.VerbTape.Config.erase.elim": [],
     "TGLExt.ACurvaEAEstado.a_curva_identifica_o_que_o_resumo_distingue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.propagationEm_nil_binary": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -40882,6 +43016,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados_preserva._simp_1_1": [
+      "propext"
+    ],
+    "TGLExt.BootstrapVariableRenaming.renameClause_getElem": [
+      "propext"
+    ],
     "ChatgptAudit.InteractionOrbit.canonical_conjugation_isometry": [
       "propext",
       "Classical.choice",
@@ -40908,6 +43048,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellBetaClock.uniform_bell_clock_and_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.Mode.ctorElim": [],
     "Codex.FreeSeparator.emit.match_1": [
       "propext"
@@ -40924,6 +43069,11 @@
     ],
     "TGLExt.generates._sparseCasesOn_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "FiniteProductCandidate.EvenTriple.mk.inj": [
       "propext",
@@ -40988,6 +43138,11 @@
     ],
     "Codex.InscriptionWire.rxMoved._sparseCasesOn_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.encodeBook": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.OLacoDasClausulas.varredura_falha_total._proof_15": [
       "propext"
@@ -41066,6 +43221,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTrab_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.diagonalDomain._proof_1": [
       "propext",
       "Classical.choice",
@@ -41112,6 +43272,12 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Cost054.tower_modular_domain_covariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.eq_2": [],
+    "TGLExt.ACorrecaoDaEscalonadora.aConfigE": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -41172,6 +43338,7 @@
       "Quot.sound"
     ],
     "TGLExt.AMorteUtil.eixoUm": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaMask": [],
     "TGLV350.Regular.AffiliatedPositiveForm.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -41198,6 +43365,11 @@
       "Quot.sound"
     ],
     "Codex.OrthantRelation.Frame.third.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyDoorAdmissions.return_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.flowTendsToFamily_of_finiteDimensional": [
       "propext",
       "Classical.choice",
@@ -41284,7 +43456,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk.noConfusion": [],
     "ChatgptAudit.GeneralSourceUnitary.realized_source_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_xor_fim": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -41421,6 +43599,15 @@
     "ChatgptAudit.WignerRapidityMeasure016.complex_boost_of_real": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_restauraInsere_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.rawCNFAt": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.RegularPositiveFlow.regularSineWindow._proof_2": [
@@ -41566,6 +43753,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonMatrix.transportedG": [
       "propext",
       "Classical.choice",
@@ -41659,6 +43851,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reducedStack_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALD.rereading_adds_nothing": [
       "propext",
       "Classical.choice",
@@ -41714,6 +43911,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_3": [],
     "IALD.RelacaoFronteira.boundary_eq_kimi": [
       "propext",
       "Classical.choice",
@@ -41745,6 +43943,11 @@
       "Quot.sound"
     ],
     "TGLExt.ADirecaoEDado.as_amplitudes_sem_referente_nao_sao_limitadas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OTeoremaDoLeitor.quem_decide_e_o_leitor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -41841,6 +44044,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.first_book_marks_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TorcaoNaOndaPlana.nTemporal": [
       "propext",
       "Classical.choice",
@@ -41913,6 +44121,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ctorElimType": [],
     "_private.TGLExt.FitaCruzada.0.IALD.FitaCruzada.step.match_1.eq_4": [],
     "ChatgptAudit.Flow016.flow_initial_distance_bound": [
       "propext",
@@ -41920,6 +44129,11 @@
       "Quot.sound"
     ],
     "TGLExt.IALD.the_jones_pinching_is_not_the_name": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsClosed_spec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -41959,6 +44173,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.salvaFrames_contratos": [],
     "_private.TGLExt.TheCascadeOfObservers.0.TGLExt.observes.match_1.eq_4": [
       "propext"
     ],
@@ -42064,6 +44279,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeEstadoE.match_5": [],
     "TGLExt.Trinity.Lance.empurra.injEq": [
       "propext"
     ],
@@ -42086,6 +44307,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftReadResult.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.tailLock_ker_eq_bot": [
       "propext",
       "Classical.choice",
@@ -42095,6 +44321,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.extend_preserves_last": [
+      "propext"
     ],
     "TGLV350.Regular.partialSquare_domain_le": [
       "propext",
@@ -42135,6 +44364,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoUnifiedSaveTerminal": [],
     "Codex.ResidualTape.Mode.ctorIdx": [],
     "F1Fecho.CanonicalFockActualPositiveTracePackageR2.actualPositiveTrace": [
       "propext",
@@ -42144,6 +44374,7 @@
     "_private.TGLExt.BlocosIndependentes.0.Codex.IndependentBlocks.separated.match_1.eq_2": [],
     "TGLExt.Trinity.a_travessia_pelos_nomes_decide.match_1_1": [],
     "IALD.ParesIndependentes.FlagPair.mk.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.entrada.elim": [],
     "ChatgptAudit.BondLocality.BondInteractionData.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -42186,6 +44417,11 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Ruler.casesOn": [],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.OrthantRelation.travel.match_1": [
       "propext"
     ],
@@ -42283,6 +44519,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleUnified.match_5": [],
     "TGLExt.verb_word_fixes_the_name": [
       "propext",
       "Classical.choice",
@@ -42376,6 +44613,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivoInv.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AparedeDoPassoIngenuo.DinamicaComEspectro.rec": [],
     "ChatgptAudit.Cocycle030.towerPiAlgHom._proof_8": [
       "propext",
@@ -42445,6 +44687,7 @@
     "TGLExt.APonteAoTM2.decodificaEntrada.match_1": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.singlePoint": [],
     "TGLExt.Trinity.a_travessia_decide.match_1_6": [],
     "TGLV350.Regular.scalarTomitaRootLift._proof_1": [
       "propext",
@@ -42461,6 +44704,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ticksBuf.elim": [],
     "TGLExt.SmoothFrameData.recOn": [
       "propext",
       "Classical.choice",
@@ -42528,6 +44772,11 @@
     "ORDEM016.EquationOfTruth.QubitScalar.hasDerivAt_radius._simp_1_1": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyBaseRead.base_signal_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.VerbTape.universal_verb_tape": [
       "propext",
       "Classical.choice",
@@ -42554,6 +44803,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivM": [],
     "F1Fecho.RepresentedDoubleCut.cutElement._proof_10": [
       "propext",
       "Classical.choice",
@@ -42571,6 +44821,7 @@
     ],
     "Codex.CrossSelectors.scan": [],
     "_private.TGLExt.SimExterior.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_3": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.ctorElimType": [],
     "TGLExt.ABateriaSobAMemoria1.os_muros_sob_a_memoria": [
       "propext",
       "Classical.choice",
@@ -42612,6 +44863,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "Codex.FreeSeparator.Stage.recOn": [],
     "TGLExt.instGroupLorentzGrp._proof_9": [
       "propext",
@@ -42680,6 +44932,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1": [],
     "F1Fecho.WedgePairTomita.algebras_commute": [
       "propext",
       "Classical.choice",
@@ -42730,6 +44983,10 @@
     "F1Fecho.GenericRootDomainTransport.root_map": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyBDReturn.outerIrrelevant_append": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.profile_unitary_self_symm": [
@@ -42842,6 +45099,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "TGLExt.dyadic_approx._simp_1_3": [
       "propext"
     ],
@@ -42870,6 +45128,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivots.sizeOf_spec": [],
     "TGLV350.Regular.dualAmbient_fixed_iff_commutes": [
       "propext",
       "Classical.choice",
@@ -42916,6 +45175,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro.sizeOf_spec": [],
     "TGLExt.tState_site1_rev": [
       "propext",
       "Classical.choice",
@@ -42927,6 +45187,7 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.St.noConfusionType": [],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraPonto.sizeOf_spec": [],
     "F1Fecho.PositiveCoefficientBoundary.coefficient_conjugate_real._simp_1_2": [
       "propext",
       "Classical.choice",
@@ -43007,6 +45268,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectro_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.two_faces_over_the_identity": [
       "propext",
       "Classical.choice",
@@ -43017,11 +45283,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.afterAC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.permanent": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.conta": [],
     "TGLExt.AVerificadoraTM2.EstadoV._sizeOf_1": [],
     "ChatgptAudit.Horizons045.chainWord.eq_1": [],
     "TGLExt.AEscala.o_nome_das_solucoes_e_a_singularidade_do_sinal": [
@@ -43140,6 +45412,7 @@
       "Quot.sound"
     ],
     "TGLExt.CopiadorEImpostor.nunca_paga_iff_pressuposto": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_16": [],
     "Codex.FreeSeparator.emit.eq_2": [
       "propext"
     ],
@@ -43306,6 +45579,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.pointFromInscription.match_1": [],
     "TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.protegida": [
       "propext",
       "Classical.choice",
@@ -43376,6 +45650,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.liftBook.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteCommutatorSeries.bracketOperator": [
       "propext",
       "Classical.choice",
@@ -43437,6 +45715,7 @@
     "Codex.ChainTape.path_table._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.falha": [],
     "F1Fecho.FieldWeyl.W_star": [
       "propext",
       "Classical.choice",
@@ -43463,6 +45742,14 @@
       "Quot.sound"
     ],
     "F1Fecho.Annihilation.annihilation_exponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.candidateCheck.match_1.eq_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapFamilyTraceAccounting.initial_firstSignal_steps_eq": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -43539,6 +45826,10 @@
     "ChatgptAudit.GeneralLinearized.smooth_pd": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_closed._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness.instComplete": [
@@ -43632,6 +45923,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro.elim": [],
     "F1Fecho.RegularScalarGNS.finiteIdeal._proof_12": [
       "propext",
       "Classical.choice",
@@ -43666,6 +45958,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda._f": [
+      "propext"
     ],
     "ChatgptAudit.Wick016.wick_boost_two_pi": [
       "propext",
@@ -43746,6 +46041,7 @@
       "propext"
     ],
     "Codex.FamilyHead.Machine._sizeOf_inst": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo.match_1": [],
     "F1Fecho.RegularCovariantCore.UnitaryFlow.rec": [
       "propext",
       "Classical.choice",
@@ -43811,6 +46107,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SpectatorCancellation.bounded_cocycle_spectator": [
       "propext",
       "Classical.choice",
@@ -43832,6 +46133,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.noConfusion": [],
     "TGLExt.gibbs_kms": [
       "propext",
       "Classical.choice",
@@ -43851,6 +46153,7 @@
       "propext"
     ],
     "TGLExt.APonteAoTM2.instDecidableEqSimbolo": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM2.elim": [],
     "IALD.FitaCruzada.localRead": [
       "propext"
     ],
@@ -43888,6 +46191,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.mk._flat_ctor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.null_frame_second_diagonal": [
       "propext",
       "Classical.choice",
@@ -43902,6 +46210,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleTerminal.match_3": [],
     "Codex.ClauseReply.Report.calls": [],
     "ChatgptAudit.SelectedFisher.selectedMetric": [
       "propext",
@@ -43931,6 +46240,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapVariableRenaming.renameClause_length": [
+      "propext"
     ],
     "F1Fecho.Annihilation.annihilation_nonzero": [
       "propext",
@@ -43969,6 +46281,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectroUp_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Coherent023.response_coupling_identity": [
       "propext",
       "Classical.choice",
@@ -43989,6 +46306,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "Codex.EcoDaAtribuicao.word_iff_echo._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -44015,6 +46333,11 @@
     ],
     "TGLExt.AFasesDaMaquina.cfgStacks.match_1": [],
     "AuditF13v31.LightNetStandardWedgeDataBGL.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.JonesReturnMeasured.returnWeight.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -44124,6 +46447,7 @@
     "TGLExt.PonteDaEscalaDual.lift_equivariant._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorIdx": [],
     "Codex.InscriptionWire.instDecidableEqRx.decEq._proof_6": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockModularCoreInputR1.0.F1Fecho.CanonicalFockModularCoreInputR1.ambientNormedAddCommGroup._proof_1": [
       "propext",
@@ -44136,6 +46460,7 @@
       "Quot.sound"
     ],
     "Codex.NamedHandshake.reply": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.splitter": [],
     "TGLExt.FalsidadeDaInercia.the_inertia_of_a_post_is_false": [
       "propext",
       "Classical.choice",
@@ -44183,6 +46508,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave.match_4": [
+      "propext"
     ],
     "ChatgptAudit.BondLocality.stabilized_bracket_norm": [
       "propext",
@@ -44282,11 +46610,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.output.elim": [],
     "TGLExt.EquationOfTruth.truthValue": [
       "propext"
     ],
     "PsiNetworks.Tape.instDecidableEqCell": [],
     "TGLExt.Verdade.towerInnerAxis._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -44331,6 +46665,11 @@
       "Quot.sound"
     ],
     "TGLExt.OPostoDoEscalonado.reduzirNova_eq_fold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.first_book_does_not_mark_b": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -44459,6 +46798,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_3.splitter": [],
     "ChatgptAudit.geometric_einstein_symmetric": [
       "propext",
       "Classical.choice",
@@ -44593,6 +46933,11 @@
       "Quot.sound"
     ],
     "F1Fecho.Creation.annihilation_le_creation_adjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -44763,6 +47108,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk._flat_ctor": [],
     "TGLExt.BoostEDissipador.Jz": [
       "propext",
       "Classical.choice",
@@ -44778,6 +47124,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStepShift.liftReadResult.match_1.eq_2": [],
     "TGLV350.Regular.regularInverseGeneratorCutoff_resolvent_identity._abel_1_1": [
       "propext",
       "Classical.choice",
@@ -44888,6 +47235,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.quadInscription_is_unit": [
       "propext",
       "Classical.choice",
@@ -44962,6 +47314,7 @@
     "TGLExt.AfinacaoDasCordas.tower_returns_at_the_period._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.input.sizeOf_spec": [],
     "ChatgptAudit.Observable035.omegaContinuous._proof_7": [
       "propext",
       "Classical.choice",
@@ -45190,6 +47543,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified._sizeOf_inst": [],
     "ChatgptAudit.Screen014.completedNullScreen._proof_5": [
       "propext",
       "Classical.choice",
@@ -45233,6 +47587,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_2": [],
     "ChatgptAudit.Flow020.control_matter_symmetric": [
       "propext",
       "Classical.choice",
@@ -45409,6 +47764,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.eraseResult": [],
     "TGLExt.ActionCouplingControls.unitSection": [
       "propext",
       "Classical.choice",
@@ -45448,6 +47804,7 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Collapse057.AttestedCollapse.casesOn": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.proxyTypeEquiv": [],
     "TGLV350.Regular.operatorFieldLift_commutation_reflects": [
       "propext",
       "Classical.choice",
@@ -45497,6 +47854,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.regularRightAmbient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaUnified._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -45576,6 +47938,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.satisfied_low_agreement": [
+      "propext"
+    ],
     "TGLExt.ImportedSQ.U1_add": [
       "propext",
       "Classical.choice",
@@ -45610,6 +47975,11 @@
     ],
     "IALD.CruzamentosUniversais.moves.eq_def": [
       "propext"
+    ],
+    "TGLExt.BootstrapCanonicalDescentShift.canonicalDescent.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "Codex.FreeSeparator.traverse.match_1": [],
     "TGLExt.Verdade.inscV": [
@@ -45771,6 +48141,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto.elim": [],
     "Codex.ResidualTape.Cfg.mk.injEq": [
       "propext"
     ],
@@ -45874,6 +48245,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro.elim": [],
     "TGLExt.instModuleComplexTowerPre._proof_6": [
       "propext",
       "Classical.choice",
@@ -46052,6 +48424,11 @@
     "TGLExt.ADirecaoEDado.amplitude_e_escala_mudam_juntas._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectrosSalvos_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDRhoStar.DeltaHalf_apply": [
       "propext",
       "Classical.choice",
@@ -46196,6 +48573,10 @@
     "TGLExt.Trinity.inclina._f": [
       "propext"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask_xor": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness.recOn": [
       "propext",
       "Classical.choice",
@@ -46245,6 +48626,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.leftWeight.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ImportedSQ.FockCertificate.embedding_injective": [
       "propext",
       "Classical.choice",
@@ -46284,6 +48670,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.semAnotacoes_processaAnotado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.Canonical.canonicalPartialFourier_boost": [
       "propext",
       "Classical.choice",
@@ -46294,6 +48685,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyContext.avoidsCoordinate": [],
     "ORDEM016.Photon.SpecificAQFT.rightWedge": [
       "propext",
       "Classical.choice",
@@ -46347,6 +48739,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB._sizeOf_1": [],
     "Codex.DenseWireCost.charged_lower": [
       "propext",
       "Classical.choice",
@@ -46418,6 +48811,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Micro021.QuadraticScreenMatching.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OLivroConsultado.lacoComLivro.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -46721,6 +49119,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldStationarity.field_stopped_after_rank_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicSectors.PreHilbert.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -46765,6 +49168,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk.injEq": [
+      "propext"
     ],
     "TGLExt.OSolverGF2_Parte2.paridade2_mascara_zero": [
       "propext",
@@ -46868,6 +49274,7 @@
     ],
     "TGLExt.RuleTruthContract.ReadingRetraction.preserves_reading": [],
     "_private.TGLExt.CadeiaNaFita.0.Codex.ChainTape.committed.match_1.splitter": [],
+    "TGLExt.BootstrapTM2Realization.injTerminalStack": [],
     "ChatgptAudit.OpticalS.transition_positive_product": [
       "propext",
       "Classical.choice",
@@ -46909,6 +49316,10 @@
     "TGLExt.AContagemDasMortes.AVerdadeFinal.divide": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.IdentidadeVerbal.the_impostor_has_another_name": [
@@ -47014,6 +49425,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.tick_cons_replicate_append": [],
     "TGLExt.HorizonEquilibriumData.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -47044,6 +49456,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDetectorShift.limpasNoveisDe_liftBook": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.modPow_zero": [
       "propext",
       "Classical.choice",
@@ -47053,6 +49470,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.toda_saida_tem_leitor": [
+      "propext"
     ],
     "TGLExt.EmergentEinsteinData.mk.injEq": [
       "propext",
@@ -47145,6 +49565,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.PositiveRegularized.L": [
       "propext",
       "Classical.choice",
@@ -47196,12 +49621,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.shellAction_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockCoefficientGNS.coefficientUnitary._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -47259,6 +49694,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectro.elim": [],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits._sparseCasesOn_1.else_eq": [
+      "propext"
+    ],
     "ChatgptAudit.Clock045.StateClock.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -47279,12 +49718,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.hasDerivAt_flow_apply": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.Trinity.mesma.eq_def": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OResumoEPsiBit.fronteira": [
       "propext",
       "Classical.choice",
@@ -47360,6 +49809,11 @@
     "Codex.PairElimination.reduce._unsafe_rec": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.closure_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.instDecidableEqLetter.decEq._proof_8": [],
     "TGLExt.TheMatrixRule.the_matrix_rule": [
       "propext",
@@ -47393,6 +49847,11 @@
     "TGLV350.Regular.scalarGaussianVacuum._proof_5": [
       "propext"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_no_empate._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.estadoDaSaida.match_1": [],
     "TGLExt.omega_ratio_site1_inv._simp_1_4": [
       "propext"
     ],
@@ -47405,6 +49864,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.scanBudget.eq_def": [
+      "propext"
     ],
     "ChatgptAudit.ResponseError.finite_difference_response_error._simp_1_6": [
       "propext",
@@ -47475,6 +49937,7 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.instDecidableEqFlagPair": [],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk.sizeOf_spec": [],
     "TGLV350.Regular.fourier_shift": [
       "propext",
       "Classical.choice",
@@ -47537,8 +50000,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.correr_embedSave_to_retorno": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AparedeDoPassoIngenuo.o_gate_D_estrito_e_falso_para_o_passo_ingenuo._proof_1_3": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.specSemXor": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.WignerRapidityMeasure016.rapidityChart": [
@@ -47560,6 +50033,11 @@
       "propext"
     ],
     "TGLV350.Regular.finiteDualLeftIdeal._proof_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -47880,6 +50358,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarClosedTomitaDomain._proof_2": [
       "propext",
       "Classical.choice",
@@ -47953,6 +50436,7 @@
     "IALD.LeitorDaFormula.extendBranch.eq_1": [
       "propext"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.eq_2": [],
     "_private.TGLExt.V350ScalarPairedMultiplicationGraph.0.TGLV350.Regular.pairedEvaluation._proof_3": [
       "propext",
       "Classical.choice",
@@ -48065,6 +50549,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "TGLV350.Regular.reducingStarRepresentation._proof_16": [
       "propext",
       "Classical.choice",
@@ -48138,6 +50625,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_1": [],
     "ORDEM016.Photon.Contract.ContratoH3.response_not_identically_zero": [
       "propext",
       "Classical.choice",
@@ -48153,10 +50641,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_descarta_conta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.FiniteThreeLocks.ker_H3L_eq_threeLocks._simp_1_2": [
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar": [],
     "ModularDephasingBridge.stationary_generator_balance": [
       "propext"
     ],
@@ -48254,6 +50748,11 @@
       "Quot.sound"
     ],
     "TGLExt.MaxwellBridge.MaxwellQuadraticForm.mk.inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_cota_da_poda_e_exponencial._proof_1_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -48365,6 +50864,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_lePonto_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.ScalarRightBounded._proof_5": [
       "propext",
       "Classical.choice",
@@ -48429,6 +50933,11 @@
       "Quot.sound"
     ],
     "Codex.BinaryLimit.majority.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaB._sizeOf_inst": [],
+    "TGLExt.BootstrapCrossContextBook.tentadaNoPonto_cross_context_false": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Clock040.amplitude_modular_orbit_not_state": [
       "propext",
       "Classical.choice",
@@ -48459,6 +50968,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicFock.Sectors": [
       "propext",
       "Classical.choice",
@@ -48466,6 +50980,11 @@
     ],
     "TGLExt.Trinity.unidade._f": [],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.propagation_nil_of_clause_length_two": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -48482,6 +51001,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.flatGeometricHorizon._proof_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transfereSaida": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -48585,6 +51109,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraXor_valor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.tower_gibbs_state_faithful": [
       "propext",
       "Classical.choice",
@@ -48622,6 +51151,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaEspectro": [],
     "K07.PhysicalCoreCenter.central_fibre_slice_scalar": [
       "propext",
       "Classical.choice",
@@ -48716,12 +51246,23 @@
     "Codex.ResidualTape.travel.eq_2": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.resurrection_pair_literals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaTerminal._sparseCasesOn_1": [
+      "propext"
+    ],
     "F1Fecho.CanonicalFockWeight.positiveDual._proof_14": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.VerbTape.step.eq_8": [],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "F1Fecho.QuadraticTraceForms.root_quadratic_commutation": [
       "propext",
       "Classical.choice",
@@ -48775,6 +51316,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_2": [],
     "ChatgptAudit.UnitaryDuhamel.interpolation_derivative_norm": [
       "propext",
       "Classical.choice",
@@ -48787,6 +51329,11 @@
     ],
     "ChatgptAudit.FLRW.flrw_null_ricci._simp_1_4": [
       "propext"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.passoDePropagacaoEm_lowPrefix_lift_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.scalarPairedRightChoice._proof_6": [
       "propext",
@@ -48867,6 +51414,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida.match_4": [
+      "propext"
+    ],
     "FiniteProductCandidate.ScalarOdd.recOn": [
       "propext",
       "Classical.choice",
@@ -48915,6 +51465,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols_clause": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ADescidaComEspectro.passoComEspectro.eq_1": [
       "propext",
       "Classical.choice",
@@ -48929,6 +51484,11 @@
       "Quot.sound"
     ],
     "TGLExt.LeiDoDiminuto.Acorde.mk.injEq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.oEscalonado_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -49180,6 +51740,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleB.decEq": [],
     "TGLV350.Regular.denseLinearExtension_norm": [
       "propext",
       "Classical.choice",
@@ -49196,6 +51757,10 @@
       "Quot.sound"
     ],
     "TGLExt.CLevel.cgravidade": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save.injEq": [
+      "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ofNat_ctorIdx": [],
     "Codex.FamilyHead.Reg.mk": [],
     "IALD.ParesIndependentes.run._sunfold": [
       "propext"
@@ -49281,6 +51846,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro": [],
     "TGLExt.lightCone3_single_zero": [
       "propext",
       "Classical.choice",
@@ -49378,6 +51944,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.leftWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorCoordinates.coordinates._proof_6": [
       "propext",
       "Classical.choice",
@@ -49422,6 +51993,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.BootstrapReadStep.executeRead.match_1.eq_2": [],
     "TGLV350.Regular.scalarGaussianImage._proof_3": [
       "propext",
       "Classical.choice",
@@ -49453,6 +52025,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_3.eq_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.ChainTape.restrictTo": [],
     "F1Fecho.CanonicalFockGNSCovariance.conjugateLeft._proof_2": [
       "propext",
@@ -49466,6 +52042,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.phiCicloDaPoda._proof_2": [],
     "ChatgptAudit.FiniteCharacterPrecision.finiteSiteResolution._proof_1": [
       "propext"
     ],
@@ -49532,6 +52109,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq._proof_2": [],
     "_private.TGLExt.AContagemDaTensao.0.TGLExt.ATensaoFundamental.lacoDaTensao.match_5.eq_1": [],
     "ORDEM016.Photon.Contract.WedgeBoostRep.mk.injEq": [
       "propext",
@@ -49682,6 +52260,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_o_custo_do_poco_empata": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_identity_contract_discriminates": [],
     "TGLExt.alphaAct_add": [
       "propext",
@@ -49690,6 +52273,11 @@
     ],
     "TGLExt.Trinity.oito": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.step_preserves_readable": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.FullWitnessData.act_mono": [
@@ -49756,6 +52344,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits_length._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.CocycleLimit.CocycleApproximation.cutoff_twisted": [
       "propext",
       "Classical.choice",
@@ -49802,6 +52394,10 @@
     ],
     "ChatgptAudit.Optical043.optical_screen_clausius_quadratic_limit._simp_1_8": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_append._proof_1_2": [
+      "propext",
+      "Quot.sound"
     ],
     "TGLV350.Regular.reducingOperatorCompression._proof_2": [
       "propext",
@@ -49930,6 +52526,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ATensaoFundamental.0.TGLExt.ATensaoFundamental.lacoDaTensao.match_3.eq_2": [],
+    "TGLExt.BootstrapCanonicalDescentShift.faithful_descent_stable_after_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OHabitanteDoNome.o_nome_e_o_ato_do_verbo": [
       "propext",
       "Classical.choice",
@@ -50044,11 +52645,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readRun_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalH1Strip.coefficient._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_decidePivo_b0_ate_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq._proof_4": [],
     "TGLExt.thePoincareNet._proof_5": [
       "propext",
       "Classical.choice",
@@ -50112,6 +52724,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.descarta": [],
     "ORDEM016.Photon.Contract.ContratoImportH3.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -50207,6 +52820,11 @@
       "Quot.sound"
     ],
     "TGLExt.instCompleteSpaceSubtypeEllTwoMemSubmoduleComplexFirstAtom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -50391,6 +53009,7 @@
     ],
     "PsiNetworks.Net.ctorIdx": [],
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.home.match_1.eq_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma.eq_1": [],
     "TGLV350.Regular.characterPhase_zero": [
       "propext",
       "Classical.choice",
@@ -50421,6 +53040,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseTerminal": [],
     "TGLV350.Regular.scalarClosedTomitaConjugateInput._proof_1": [
       "propext",
       "Classical.choice",
@@ -50443,6 +53063,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FullSourceResponse.decodeSource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leTransforma_valor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -50514,6 +53139,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarInverseCutoffWeight_dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixAC.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -50612,6 +53242,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.recoverBeta.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicFock.infinite_dimensional": [
       "propext",
       "Classical.choice",
@@ -50646,6 +53281,7 @@
     "ChatgptAudit.Micro021.quadratic_modular_limit._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.proxyType": [],
     "ChatgptAudit.SelectedFisher.reflected_metric_lorentz._simp_1_4": [
       "propext"
     ],
@@ -50659,6 +53295,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "TGLExt.TorcaoNaOndaPlana.a_onda_plana_curva_e_o_angulo_de_miguel": [
       "propext",
       "Classical.choice",
@@ -50725,6 +53362,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteCommutatorSeries.rightMultiplier._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_satisfies": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -50804,6 +53446,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.step_preserves_distinct_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.WedgeBoostRep.mk.inj": [
       "propext",
       "Classical.choice",
@@ -50832,6 +53479,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.SummableInteraction.interaction_term_mem_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_16": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -50957,6 +53609,10 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.e2_pos": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.AFibraECoclasse.oNucleo.eq_1": [
       "propext",
       "Classical.choice",
@@ -50982,6 +53638,10 @@
     "F1Fecho.MaxwellGlobal.exists_nonzero_physicalField_vacuum": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.familyCNF_binary": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.boundaryState_apply": [
@@ -51184,7 +53844,18 @@
       "Quot.sound"
     ],
     "TGLExt.TraducaoTuring.Literal.vale": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.drenaInsereFinal": [],
     "ChatgptAudit.Thermal024.canonical_modular_entropy_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_finaliza_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.revisar.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -51230,6 +53901,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.singlePoint.congr_simp": [],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.proximoLiteral.sizeOf_spec": [],
     "ORDEM016.D6.ModularGraphRealization.R": [
       "propext",
@@ -51237,6 +53909,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Observable035.pauliYProjectionMatrix.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha_antes": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -51276,6 +53953,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveRestoreFrames": [],
     "ChatgptAudit.WignerRapidityMeasure016.chart_inverse_ae": [
       "propext",
       "Classical.choice",
@@ -51316,6 +53994,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.configB": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -51440,6 +54123,9 @@
     ],
     "_private.TGLExt.Reconstrucao.0.TGLExt.Reconstrucao.decode.match_1.eq_1": [],
     "Codex.FreeSeparator.row.eq_1": [],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "F1Fecho.ResolventScaledPhaseIntegral.weighted_phase_integrable": [
       "propext",
       "Classical.choice",
@@ -51615,6 +54301,7 @@
     "ChatgptAudit.Optical036.geometric_jacobi_velocity_derivative._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ctorIdx": [],
     "_private.TGLExt.ConteudoNaFita.0.Codex.NamedTape.survey.match_1.eq_1": [],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.instCS": [
       "propext",
@@ -51636,6 +54323,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.recOn": [],
     "ChatgptAudit.Horizons045.expectation_commutes_with_site_swap": [
       "propext",
       "Classical.choice",
@@ -51651,6 +54339,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.eq_1": [],
     "IALD.CadeiasDeBolsas.Registers.noConfusionType": [],
     "F1Fecho.CanonicalFockGNSClosedness.scalarWeightGNSEmbedding_of_cut_actions": [
       "propext",
@@ -51754,11 +54443,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_3.eq_1": [],
     "F1Fecho.PartialFourierRepresentative.partialTransform.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaUnified._proof_1": [],
     "ChatgptAudit.geometric_pencil_area_rate": [
       "propext",
       "Classical.choice",
@@ -51779,6 +54470,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passoReduzir_bit_apagado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.APodaFechaOContorno.0.TGLExt.APodaFechaOContorno.lacoComPoda.match_3.splitter": [],
     "F1Fecho.CanonicalFockWeightDomain.HasFiniteScalarSquare._proof_3": [
       "propext",
@@ -51788,6 +54484,10 @@
     "Codex.NamedTape.back._sparseCasesOn_1": [
       "propext"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowIndex": [],
     "TGLExt.TraducaoTuring.o_canto_do_psion_da_luz_le_z": [
       "propext",
       "Classical.choice",
@@ -51829,6 +54529,11 @@
       "Quot.sound"
     ],
     "TGLExt.AFronteiraEOUnicoPortao.Cadeia.below.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -52085,6 +54790,7 @@
     "F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_7": [
       "propext"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.match_1.eq_1": [],
     "ChatgptAudit.CurvedConnection.affineConnection.eq_1": [
       "propext",
       "Classical.choice",
@@ -52183,6 +54889,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixControl.0.TGLExt.BootstrapFamilyPrefixControl.termG": [],
     "Codex.DenseWireCost.run._unsafe_rec": [
       "propext"
     ],
@@ -52279,6 +54986,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep.match_3": [],
     "TGLExt.AEscala.o_tetelestai_e_um_menos_beta": [
       "propext",
       "Classical.choice",
@@ -52361,6 +55069,11 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellLocalization.nullMinus.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaB._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -52498,6 +55211,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellFormulaInscription.uniform_coordinate_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.MontagemDasGamas.conjC_add": [
       "propext",
       "Classical.choice",
@@ -52565,6 +55283,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.eq_2": [],
     "_private.TGLExt.EliminacaoDePares.0.Codex.PairElimination.join_spec": [
       "propext",
       "Classical.choice",
@@ -52610,6 +55329,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPontoUp_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UVScope016.Completion.physicalPair": [],
     "TGLExt.phi0sq._proof_2": [
       "propext"
@@ -52625,6 +55349,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.ctorElim": [],
     "ChatgptAudit.ModularCharge016.modular_charge_of_boost_charge": [
       "propext",
       "Classical.choice",
@@ -52703,6 +55428,10 @@
       "propext"
     ],
     "TGLExt.Trinity.unitario.eq_1": [],
+    "TGLExt.AMaquinaDoEscalonado.correrE": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.OIgual.K": [
       "propext",
       "Classical.choice",
@@ -52745,6 +55474,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada.sizeOf_spec": [],
     "ChatgptAudit.BondLocality.distant_bond_bracket_zero._proof_1_3": [
       "propext",
       "Quot.sound"
@@ -52759,6 +55489,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.valor_xor_normal": [],
     "TGLV350.Regular.scalarRightSquareCutoff": [
       "propext",
       "Classical.choice",
@@ -52823,6 +55554,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.scanBudget._sunfold": [
+      "propext"
+    ],
     "F1Fecho.RegularScalarClosedTomita.scalarStarCoreAdd._proof_4": [
       "propext",
       "Classical.choice",
@@ -52886,6 +55625,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM2.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.inputLength.eq_1": [],
     "TGLExt.omega_definite": [
       "propext",
       "Classical.choice",
@@ -52917,6 +55658,11 @@
       "Quot.sound"
     ],
     "ORDEM016.Photon.Contract.ContratoImportH3.produce": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapChoiceShift.custoDoRetorno_prefix_shift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -53000,6 +55746,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseSave._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.LightRayCore016.fourier_sum_apply": [
       "propext",
       "Classical.choice",
@@ -53026,6 +55777,7 @@
       "Quot.sound"
     ],
     "TGLExt.NameIsTheContent.form_alone_does_not_determine_the_content": [],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "TGLExt.Trinity.custoInclina_le": [
       "propext",
       "Classical.choice",
@@ -53053,6 +55805,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ADescidaComEspectro.sombraDe.eq_1": [],
     "ChatgptAudit.vectorPartial_add": [
       "propext",
       "Classical.choice",
@@ -53101,12 +55854,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeBootstrap_reaches_signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ChainTape.getBit": [],
     "TGLExt.theFusedNet._proof_8": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.descarta.elim": [],
     "F1Fecho.MaxwellLocalization.spatial_split": [
       "propext",
       "Classical.choice",
@@ -53230,6 +55989,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.BreuerTraceData._sizeOf_inst": [
       "propext",
       "Classical.choice",
@@ -53279,6 +56043,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readRun_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_transfereSaida_para": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.GeometricSector.spectral_center_smul": [
       "propext",
       "Classical.choice",
@@ -53303,6 +56077,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq": [],
     "TGLExt.ErgodicidadeDeMautner.boostNaLuz._proof_3": [
       "propext",
       "Classical.choice",
@@ -53327,6 +56102,8 @@
       "Quot.sound"
     ],
     "TGLExt.TheVerbSelectsTheAction.Station.verbo.elim": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.noConfusionType": [],
+    "_private.TGLExt.BootstrapChoiceShift.0.TGLExt.BootstrapChoiceShift.oMelhorDe_shift_of_scores.match_1_1.eq_1": [],
     "F1Fecho.OrbitalScreen.matrixMultiplier._proof_8": [
       "propext",
       "Classical.choice",
@@ -53453,6 +56230,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.ModularRealization.TGLModularRealization.mk": [
       "propext",
       "Classical.choice",
@@ -53522,6 +56303,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeEquation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Clock040.fisher_sine_derivative": [
       "propext",
       "Classical.choice",
@@ -53548,6 +56334,11 @@
       "Quot.sound"
     ],
     "Codex.PairElimination.alphabet.eq_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraTesta2_apagado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.right_multiplications_do_commute": [
       "propext",
       "Classical.choice",
@@ -53564,6 +56355,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow018.transportedNullSeed.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.JonesReturnMeasured.return_index_cardinality": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -53586,6 +56382,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.e01_bat": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.fourier_characterMultiplier._simp_1_5": [
       "propext"
     ],
@@ -53593,6 +56393,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.enumList_getElem?_ctorIdx_eq": [
+      "propext"
     ],
     "IALD.GuardasNaFita.Rank.zero": [],
     "Codex.InscriptionWire.any_cnf_transport._proof_1_1": [
@@ -53624,6 +56427,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos.elim": [],
     "ChatgptAudit.symmetric_tensor_ext": [
       "propext",
       "Classical.choice",
@@ -53683,6 +56487,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList_getElem?_ctorIdx_eq": [
+      "propext"
     ],
     "TGLExt.Reconstrucao.query_letters_total": [
       "propext",
@@ -53817,6 +56624,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro": [],
     "TGLExt.AMaquinaVerifica.o_cauda_do_literal": [
       "propext",
       "Classical.choice",
@@ -53891,12 +56699,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.correrE.match_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualQuadraticIntegral_lowerSemicontinuous": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ODentroOuMorto.Config.pilha": [],
+    "BellFormulaInscription.bellInscribedDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.atravessa": [
       "propext"
     ],
@@ -53949,6 +56766,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.eq_1": [],
     "F1Fecho.CanonicalFockWeightOrbit.scalarWeightOrbit._proof_1": [
       "propext",
       "Classical.choice",
@@ -53964,6 +56782,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaB._proof_1": [],
     "TGLV350.Regular.scalarRightClosedTomitaInput._proof_3": [
       "propext",
       "Classical.choice",
@@ -54029,6 +56848,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_leEquacao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.WedgePairTomita.domain": [
       "propext",
       "Classical.choice",
@@ -54044,6 +56868,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeRead._unary.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Boost044.boost_metric_lie_first._simp_1_1": [
       "propext"
     ],
@@ -54053,6 +56882,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqFaseE._proof_2": [],
     "ChatgptAudit.Screen015.geodesic_spray_smooth": [
       "propext",
       "Classical.choice",
@@ -54096,6 +56926,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Response028.site_profiles_eq_of_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.reachable_return_tail_depth_le_n": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -54203,6 +57038,11 @@
       "Quot.sound"
     ],
     "IALD.RotulosCompartilhados.Mark.ctorElim": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.NameRelation.E1": [
       "propext",
       "Classical.choice",
@@ -54270,11 +57110,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro.elim": [],
     "TGLExt.IdentidadeVerbal.frob_pythagoras._abel_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ATetelestaiNaTM2.leitorTetelestai_correto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.enumList": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.recOn": [],
     "ChatgptAudit.Clock040.fisher_original_time_cubic_limit._simp_1_2": [
       "propext"
     ],
@@ -54341,6 +57189,9 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_append": [
+      "propext"
+    ],
     "TGL.ModularRealization.ContinuousCoreData.recOn": [
       "propext",
       "Classical.choice",
@@ -54382,6 +57233,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.noConfusionType": [],
     "TGLExt.BoostEDissipador.a_rotacao_e_menos_i_vezes_o_boost": [
       "propext",
       "Classical.choice",
@@ -54432,6 +57284,7 @@
       "Quot.sound"
     ],
     "IALD.VerbTape.Config.erase.inj": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseTerminal._proof_2": [],
     "ChatgptAudit.Response028.referenceEnergy": [
       "propext",
       "Classical.choice",
@@ -54494,6 +57347,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ParesIndependentes.0.IALD.ParesIndependentes.groupAddr.match_1.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputStack._proof_1": [],
     "F1Fecho.BoundedPairResolvent.domain_relation": [
       "propext",
       "Classical.choice",
@@ -54572,6 +57426,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.eq_2": [
+      "propext"
+    ],
     "TGLExt.the_lift_on_the_tower": [
       "propext",
       "Classical.choice",
@@ -54642,6 +57499,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_leTransforma_ticks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorCoordinates.Q_modularFlow": [
       "propext",
       "Classical.choice",
@@ -54670,6 +57532,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockMatrixCornerR2.0.F1Fecho.CanonicalFockMatrixCornerR2.fockNormedAddCommGroup._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_reconstruction": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -54724,6 +57591,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.GeometricSector.localDiagonal": [
       "propext",
       "Classical.choice",
@@ -54757,6 +57629,8 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Config.before": [],
+    "TGLExt.BootstrapTM2Realization.custoSubidaPonto.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB.ctorElimType": [],
     "TGLExt.AVerificadoraTM2.Fase._sizeOf_1": [],
     "F1Fecho.ClosedTomitaOperator.Input.mk.sizeOf_spec": [
       "propext",
@@ -54851,6 +57725,9 @@
       "Quot.sound"
     ],
     "IALD.CorrelacoesDistintas.State.noConfusionType": [],
+    "MergeReadingRetraction.identical_summary_is_fixed": [
+      "propext"
+    ],
     "FiniteProductCandidate.simpleTensors": [
       "propext",
       "Classical.choice",
@@ -54865,6 +57742,11 @@
       "Quot.sound"
     ],
     "Codex.ClosingEdge.Buffer.mk.noConfusion": [],
+    "TGLExt.ACotaDaPoda.pesoDaPoda._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.FiberConjugation.transverseJ._proof_2": [
       "propext",
       "Classical.choice",
@@ -54910,6 +57792,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "TGLExt.ActionCouplingData.eom_at": [
       "propext",
       "Classical.choice",
@@ -54994,6 +57877,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.ContratoH2.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -55033,6 +57921,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapSolverShift.inserirEscalonado_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.homogeneousRightAmbient._proof_7": [
       "propext",
       "Classical.choice",
@@ -55043,7 +57936,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.ofNat_ctorIdx": [],
     "TGLExt.SimTM2.tapes.match_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos": [],
     "_private.TGLExt.LeitorDaFamilia.0.Codex.FamilyHead.Compatible.eq_1": [],
     "IALD.CruzamentosUniversais.linear_size": [
       "propext",
@@ -55064,6 +57959,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraDecide.elim": [],
     "TGLExt.TowerHorizon.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -55091,6 +57987,10 @@
     "TGLExt.OResumoEPsiBit.peso_take_mul_peso_drop": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.liftBook.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "IALD.CruzamentosUniversais.Mark.ctorIdx": [],
@@ -55150,6 +58050,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.map_low_pivot_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida.match_1": [
+      "propext"
+    ],
     "_private.TGLExt.VerboNaFita.0.IALD.VerbTape.occ_cons": [
       "propext",
       "Quot.sound"
@@ -55171,6 +58079,11 @@
     ],
     "ChatgptAudit.FullSourceResponse.normalized_point_response._simp_1_8": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.canonical_empty_descent_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockNormalizedSplitR5.0.F1Fecho.CanonicalFockNormalizedSplitR5.finite_equal_split_generic": [
       "propext",
@@ -55202,6 +58115,10 @@
     ],
     "IALD.GuardasNaFita.addLit.eq_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4_var_val": [
+      "propext",
+      "Quot.sound"
     ],
     "ChatgptAudit.UnboundedTransform016.selfadjoint_square_resolvent_injective": [
       "propext",
@@ -55263,11 +58180,17 @@
       "propext"
     ],
     "TGLExt.Trinity.sublista_propria": [],
+    "TGLExt.BootstrapParityShift.serveEspectro2_liftSpectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDJones.iald_semigroup": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta2.sizeOf_spec": [],
     "TGLExt.comm_of_fixed'": [],
     "_private.TGLExt.EcoDaAtribuicao.0.Codex.EcoDaAtribuicao.ticks": [
       "propext"
@@ -55374,6 +58297,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE._sizeOf_inst": [],
     "TGLExt.AContagemDaTensaoMinima.o_processo_da_tensao_minima_ecoa": [
       "propext",
       "Classical.choice",
@@ -55471,6 +58395,11 @@
     "Codex.FamilyHead.Core.mk._flat_ctor": [],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_15": [],
     "Codex.FlatTapeBridge.symbol.eq_3": [],
+    "TGLExt.BootstrapTM2Realization.reachableReturnCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.generatedAutomorphism._proof_8": [
       "propext",
       "Classical.choice",
@@ -55506,6 +58435,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CoefficientConjugation.lift_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.input_restore_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -55634,6 +58568,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scaledResolventDampingOperator._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -55839,6 +58778,11 @@
     ],
     "Codex.QueryWidth.terminalMasks.eq_def": [],
     "IALD.CadeiasDeBolsas.Registers.proxyType": [],
+    "TGLExt.ACotaDaPoda.a_medida_a_cota_basta_na_testemunha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV351.baseDualEvaluation_input_add": [
       "propext",
       "Classical.choice",
@@ -55896,7 +58840,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaTerminal.match_1": [
+      "propext"
+    ],
     "TGLExt.mini_haag_duality_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillAuxM": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -55961,6 +58913,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.lits.match_1.splitter": [],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.temTopo": [],
     "ChatgptAudit.square_local": [
       "propext",
       "Classical.choice",
@@ -56010,6 +58963,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "ChatgptAudit.chainVolume_nonnegative": [
       "propext",
       "Classical.choice",
@@ -56072,6 +59026,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.save_step_from_retorno_label_none_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.PVE": [],
     "ChatgptAudit.Covariant053.normalized_covariant_response_kernel": [
       "propext",
       "Classical.choice",
@@ -56144,6 +59104,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v1.sizeOf_spec": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockMatrixCornerR2.0.F1Fecho.CanonicalFockMatrixCornerR2.ambientInnerProductSpace": [
       "propext",
       "Classical.choice",
@@ -56255,6 +59216,11 @@
     ],
     "ChatgptAudit.Clock040.doubledPhaseVector._proof_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapDescentShift.passoFiel_prefix_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "IALD.RotulosCompartilhados.polynomial_compile_charge": [
       "propext",
@@ -56526,6 +59492,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.primeiraSemPar_rename": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.fibreSlice._proof_10": [
       "propext",
       "Classical.choice",
@@ -56718,6 +59688,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.ofNat": [],
     "TGLExt.Psibit.rhoOut_01": [
       "propext",
       "Classical.choice",
@@ -56772,6 +59743,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.match_1.eq_3": [],
     "TGLExt.ContratoQGv31.FlagNet.flag_net_excludes_v31": [
       "propext",
       "Classical.choice",
@@ -56783,6 +59755,9 @@
       "Quot.sound"
     ],
     "TGLExt.epsTT2_transverse._simp_1_1": [
+      "propext"
+    ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
       "propext"
     ],
     "ChatgptAudit.Thermal024.tower_gibbs_modular_quadratic": [
@@ -56847,6 +59822,7 @@
     "TGLV350.StrongIntegral.operatorIntegral_mono_interval._simp_1_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE._sizeOf_1": [],
     "F1Fecho.PositiveCoefficientBoundary.phase_lipschitz": [
       "propext",
       "Classical.choice",
@@ -56889,6 +59865,11 @@
     ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol.match_1.eq_9": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.regularFlowAbsorptionUnitary._proof_7": [
       "propext",
@@ -56935,6 +59916,11 @@
     "F1Fecho.WedgeLaplace.regularizationBound._proof_1": [
       "propext"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGaussianRestrictedAmbientRepresentation._proof_2": [
       "propext",
       "Classical.choice",
@@ -56965,6 +59951,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_restauraTrab_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLocalization.circularSmear_ae": [
       "propext",
       "Classical.choice",
@@ -56985,6 +59976,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockActualStarCoreTracialR1.starCoreWeightInput._proof_5": [
       "propext",
       "Classical.choice",
@@ -57000,6 +59996,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquina.o_mecanismo_que_so_nomeia_a_resposta_tambem_fecha": [],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.dyadic_stage_mono._simp_1_3": [
       "propext"
     ],
@@ -57211,6 +60212,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.singlePoint.eq_1": [],
     "_private.TGLExt.RedeComoCNF.0.IALD.RedeComoCNF.joints.match_1.splitter": [],
     "TGLV350.Regular.scalarGNSVonNeumann._proof_9": [
       "propext",
@@ -57243,6 +60245,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq._proof_1": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.ofNat": [],
     "ORDEM016.Photon.Contract.ContratoH3._sizeOf_inst": [
       "propext",
       "Classical.choice",
@@ -57304,6 +60308,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.regularDomainCut._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_pulaPivo_xor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -57420,6 +60429,7 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.Path.below": [],
+    "TGLExt.BootstrapTM2Realization.ControleSave.noConfusionType": [],
     "ChatgptAudit.Heat041.optical_clausius_rs_quartic_limit": [
       "propext",
       "Classical.choice",
@@ -57555,6 +60565,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "ChatgptAudit.SelectorRecord.selected_record_reading_characterizes_class": [
       "propext",
       "Classical.choice",
@@ -57656,6 +60667,11 @@
       "Quot.sound"
     ],
     "TGL.ModularRealization.ContinuousCoreData.instCoreStarRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.codificaEspectro": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -57872,6 +60888,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.input.elim": [],
     "TGLExt.ErgodicidadeDeMautner.o_que_comuta_com_o_boost_e_escalar": [
       "propext",
       "Classical.choice",
@@ -57893,6 +60910,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Observable035.pauli_joint_effect_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OSolverGF2.oEscalonado.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -57926,6 +60948,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Micro021.QuadraticScreenMatching.ctorIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.o_sinal_de_retorno_e_guia_de_onda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -57978,6 +61005,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ctorElimType": [],
     "ChatgptAudit.BondLocality.BondInteractionData.bound": [
       "propext",
       "Classical.choice",
@@ -58060,6 +61088,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_6": [],
     "TGLExt.IALDRhoStar.eScalar.eq_1": [
       "propext",
       "Classical.choice",
@@ -58439,6 +61468,12 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada": [],
+    "TGLExt.AProdutorIALD.decisorIALD_correto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_10": [],
     "ChatgptAudit.delta_is_symmetric": [
       "propext",
@@ -58508,6 +61543,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.instDecidableEqCell.decEq._proof_7": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.para.sizeOf_spec": [],
     "Codex.FreeSeparator.row_exact._simp_1_4": [
       "propext",
       "Classical.choice",
@@ -58625,6 +61661,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLExt.ParNaFaceDeFock.liftS_ae": [
       "propext",
       "Classical.choice",
@@ -58633,12 +61670,22 @@
     "TGLExt.mixProfile._proof_2": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyContext.literalEquation_avoids": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.KillingNormalization.rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal024.tower_gibbs_entropy_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.correlated_reader_correct": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -58753,6 +61800,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.liftSpectrum_append": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.TwoSweeps.St.recOn": [],
     "TGLExt.atlas_coverage": [
       "propext",
@@ -58819,6 +61870,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorC.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.TheLedgerOfCharges.Charge.mk": [],
     "TGLExt.PhysicsIsTheReading.the_shadow_is_the_reader_weighted_by_the_reading": [
       "propext",
@@ -58830,6 +61885,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.saida.elim": [],
     "ChatgptAudit.Relative031.relativeTomitaLift._proof_2": [
       "propext",
       "Classical.choice",
@@ -58963,6 +62019,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ponto.elim": [],
     "TGLExt.observes._sparseCasesOn_4": [
       "propext"
     ],
@@ -59004,6 +62061,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLExt.tPush_modTwist": [
       "propext",
       "Classical.choice",
@@ -59270,6 +62328,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyExactTrace.family_live_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Flow018.initial_time_shift": [
       "propext",
       "Classical.choice",
@@ -59294,6 +62357,10 @@
     "TGLV350.Regular.scalarWeightOrbit._proof_21": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.rawClauseAt.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.periodAverageVector.eq_1": [
@@ -59366,12 +62433,18 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ctorElimType": [],
     "TGLExt.fractalization_without_multiplication": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGaussianOrbitEmbedding_denseRange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.return_single_same_negative": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -59495,6 +62568,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.noConfusionType": [],
     "F1Fecho.GenericRootDomainTransport.domain_inverse_iff": [
       "propext",
       "Classical.choice",
@@ -59524,6 +62598,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal": [],
     "TGLExt.ThePsionAndTheViscosity.inner_psion_psion": [
       "propext",
       "Classical.choice",
@@ -59543,10 +62618,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_decidePivo_b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.hilbertPairInr_adjoint_apply": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
     ],
     "F1Fecho.CanonicalFockFiniteWeight.finiteSquare_scalar_finite": [
       "propext",
@@ -59568,6 +62651,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq._proof_3": [],
     "TGLExt.ContratoQGv31.ContratoImportH3.nonvacuous": [
       "propext",
       "Classical.choice",
@@ -59709,6 +62793,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro": [],
     "ChatgptAudit.Area045.form_area_invariant": [
       "propext",
       "Classical.choice",
@@ -59803,6 +62888,7 @@
     "TGLExt.atlas_chain_rule._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack": [],
     "TGLV350.Regular.levelPositiveMap._proof_1": [
       "propext",
       "Classical.choice",
@@ -59877,6 +62963,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restoreEspectro_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.WeylConstruction.W_zero": [
       "propext",
       "Classical.choice",
@@ -59939,6 +63030,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.match_1": [],
     "ChatgptAudit.Optical036.geometric_jacobi_positive_gram": [
       "propext",
       "Classical.choice",
@@ -60011,6 +63103,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraPivM.elim": [],
     "TGLV350.Regular.unitCutFunction.eq_1": [
       "propext",
       "Classical.choice",
@@ -60161,6 +63254,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.dualBaseConjugatedForm._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.second_book_marks_d": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60322,6 +63420,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveRestoreFrames_exato._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.HomogeneousRightData.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -60344,6 +63446,11 @@
     ],
     "Codex.BranchCircuit.fixed_zero_two_horn._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.JonesReturnMeasured.returnWeight_independent_of_rate_and_time": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_20": [
@@ -60401,6 +63508,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.clauses.match_1.eq_1": [],
+    "BellIdentityTransport.weightedRead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockRegularGNS.regularConjugationGNS._proof_8": [
       "propext",
       "Classical.choice",
@@ -60452,7 +63564,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_5": [],
     "ChatgptAudit.ChartGluing.AreaChart.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyLowerBound.no_polynomial_exact_step_realization": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60483,6 +63601,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmoEstadoPoda": [
+      "propext"
+    ],
     "F1Fecho.RegularPositiveFlow.regularInverseCutoffSqrt_commutes_average": [
       "propext",
       "Classical.choice",
@@ -60492,8 +63613,17 @@
     "TGLExt.TheElementaryReason.cost._proof_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorMascara._proof_1_7": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.Veredito": [],
     "FormaInscrita.RetaDeLuz.U_faithful": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_insereFinal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60508,6 +63638,11 @@
       "Quot.sound"
     ],
     "F1Rede.CanonicalWedge.WT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_proximoPivo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60543,6 +63678,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.sep.sizeOf_spec": [],
     "F1Fecho.RegularScalarGNS.finiteIdeal._proof_3": [
       "propext",
       "Classical.choice",
@@ -60581,6 +63717,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.semAnotacoes": [],
     "TGLExt.CamadaCientifica.LeitorDeUmaConfiguracao.o_limite_pousa": [
       "propext",
       "Quot.sound"
@@ -60628,6 +63765,11 @@
       "Quot.sound"
     ],
     "F1Fecho.OneParticleDuality.Jcandidate_mem_symplectic_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.initial_readable": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60686,6 +63828,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CoefficientBoost.unitary._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda_eq": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -60801,6 +63948,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.familyTerminalChoices": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.fiber_complete": [
       "propext",
       "Classical.choice",
@@ -60868,6 +64020,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeInputStack._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarCutVacuum._proof_6": [
       "propext",
       "Classical.choice",
@@ -60921,6 +64078,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.aCorrida.match_1.eq_2": [],
     "TGL.NameRelation.TLThreeInhabitant.tl_l": [
       "propext",
       "Classical.choice",
@@ -61005,6 +64163,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.eq_2": [],
     "_private.TGLExt.RedeComoCNF.0.IALD.RedeComoCNF.cost_zero._simp_1_2": [
       "propext",
       "Quot.sound"
@@ -61066,6 +64225,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.solveIALD.eq_2": [
+      "propext"
+    ],
     "ChatgptAudit.Screen014.expandingInitialFrame._proof_3": [
       "propext",
       "Classical.choice",
@@ -61087,6 +64249,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Unitary022.unitaryResponse.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefixBD_field_none_over_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -61165,6 +64332,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.instDecidableEqLiteral._proof_1": [
+      "propext"
     ],
     "TGLExt.AFasesDaMaquina.passo_reverter_move": [
       "propext",
@@ -61607,6 +64777,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_13": [],
     "TGLExt.IALDRhoStar.FaithfulState.casesOn": [
       "propext",
       "Classical.choice",
@@ -61679,6 +64850,7 @@
     ],
     "TGLExt.OSinalDeRetorno.lacoComRetorno.match_5": [],
     "Codex.BranchCircuit.rewind": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo._unsafe_rec": [],
     "Codex.ChainTape.Reg.first": [],
     "TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.mk": [
       "propext",
@@ -61737,6 +64909,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.a_luz_nunca_cala_a_poda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.the_commutator_is_odd_under_the_reflection": [
       "propext",
       "Classical.choice",
@@ -61760,6 +64937,11 @@
     ],
     "Codex.EcoDaAtribuicao.scan.eq_1": [],
     "TGLExt.ADescidaPinada.paridade_equilibrada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_free": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -62015,6 +65197,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_succ": [],
     "TGLExt.TheFlowLawContrast.the_flow_law_contrast": [
       "propext",
       "Classical.choice",
@@ -62039,6 +65222,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_5.eq_1": [
+      "propext"
     ],
     "ChatgptAudit.Thermal024.modularLocalState._proof_2": [
       "propext",
@@ -62117,6 +65303,9 @@
       "propext",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.retractSummary.eq_1": [
+      "propext"
+    ],
     "IALD.RelacaoFronteira.lookup_spec": [
       "propext",
       "Quot.sound"
@@ -62131,6 +65320,11 @@
       "Quot.sound"
     ],
     "TGLExt.theGeometricNet._proof_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.mk": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -62170,6 +65364,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida": [],
     "TGLExt.sigma_piRep": [
       "propext",
       "Classical.choice",
@@ -62217,6 +65412,11 @@
     ],
     "Codex.ReuseReader.again": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "_private.TGLExt.SimExterior.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_2": [],
     "ChatgptAudit.Quartic037.quartic_coefficient_clock_invariant": [
@@ -62282,7 +65482,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorA.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ClausulaComoResposta.0.Codex.ClauseReply.inspect.match_3.eq_1": [],
+    "TGLExt.AReleituraDoMerge.solveIALD.eq_def": [
+      "propext"
+    ],
     "ChatgptAudit.Collapse057.tracial_tower_reduction_is_identity": [
       "propext",
       "Classical.choice",
@@ -62349,6 +65556,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteLeviCivita.pullback_metric_jet": [
       "propext",
       "Classical.choice",
@@ -62386,6 +65598,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapChoiceShift.0.TGLExt.BootstrapChoiceShift.oMelhorDe_shift_of_scores.match_1_1.eq_2": [],
     "TGLExt.rhoD.eq_1": [
       "propext",
       "Classical.choice",
@@ -62457,6 +65670,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp": [],
     "TGLExt.CamadaCientifica.sem_escala_nada_se_move": [
       "propext",
       "Classical.choice",
@@ -62562,6 +65777,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixScores.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.eq_2": [],
     "TGLExt.chainUp._unsafe_rec": [
       "propext",
       "Classical.choice",
@@ -62578,6 +65794,11 @@
       "Quot.sound"
     ],
     "F1Fecho.FourierFubini.outerFourier._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bell_reads_partition": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -62642,6 +65863,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.splitter": [],
     "F1Fecho.HalfPlaneBoundary.zeroExtension.eq_1": [
       "propext",
       "Classical.choice",
@@ -62657,11 +65879,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro.sizeOf_spec": [],
     "F1Fecho.CanonicalFockCoefficientIntervals.coefficientPair._proof_10": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleSave": [],
     "TGLExt.ADescidaPinada.EquacaoEspectral.valor": [],
     "TGLExt.ProgrammerRule.admissible": [],
     "F1Fecho.TensorCoordinates.Q_resolvent": [
@@ -62684,6 +65908,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_xor_auxPivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaVerifica.a_corrida_verifica._proof_1_6": [
       "propext",
       "Quot.sound"
@@ -62697,6 +65926,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmaPilhaPoda._sunfold": [
+      "propext"
     ],
     "TGLV350.Regular.scalarCutVacuum._proof_5": [
       "propext",
@@ -62836,6 +66068,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.a_leitura_nunca_se_ausenta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockConcreteSpecializationR2.0.F1Fecho.CanonicalFockConcreteSpecializationR2.nativeNormedSpace._proof_1": [
       "propext",
       "Classical.choice",
@@ -62850,6 +66087,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.xorBits.match_1.eq_2": [
+      "propext"
     ],
     "TGLExt.TheVerbSelectsTheAction.the_name_is_an_eigenvector": [
       "propext",
@@ -62866,6 +66106,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AparedeDoPassoIngenuo.primeiraSemPar.eq_1": [],
     "F1Fecho.MaxwellOnShell.pairing.eq_1": [
       "propext",
       "Classical.choice",
@@ -62942,6 +66183,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.inserePivo": [],
     "TGLExt.phi0sq_integrable": [
       "propext",
       "Classical.choice",
@@ -62977,6 +66219,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.renameLiteral_shiftFin4": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.ambientModule": [
       "propext",
       "Classical.choice",
@@ -63001,6 +66247,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.instDecidableEqLiteral": [
+      "propext"
     ],
     "TGLExt.OHabitanteDoNome.a_testemunha_que_nao_aumenta_e_a_esperanca._simp_1_5": [
       "propext"
@@ -63141,6 +66390,11 @@
       "Quot.sound"
     ],
     "Codex.FreeSeparator.row": [],
+    "TGLExt.OTeoremaDoLeitor.a_fronteira_e_o_custo_do_leitor_na_fita": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.VectorTensorL2.unitary._proof_6": [
       "propext",
       "Classical.choice",
@@ -63181,6 +66435,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.quadroEspectro": [],
     "Codex.SparseHornTape.Mode.recOn": [],
     "TGLExt.cornerProj_conjTranspose": [
       "propext",
@@ -63252,6 +66507,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixBD.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheVerbSelectsTheAction.triad_casimir": [
       "propext",
       "Classical.choice",
@@ -63288,6 +66548,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyInitialField.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
+    "TGLExt.BootstrapReadStep.closed_record_refutes_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Covariant053.double_flip_state_products._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -63303,6 +66569,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_1.splitter": [],
     "F1Fecho.WedgePairTomita.S_algebra_vector": [
       "propext",
       "Classical.choice",
@@ -63407,6 +66674,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_3": [],
     "Codex.IntegratedRead.coupled_size": [
       "propext",
       "Classical.choice",
@@ -63500,6 +66768,11 @@
     "ChatgptAudit.SelectionAngle.phaseReading._proof_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeSimboloE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.LocalClause.mk._flat_ctor": [],
     "TGLExt.AfinacaoDasCordas.bosonZeroPoint": [
       "propext",
@@ -63565,6 +66838,10 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.block.eq_1": [],
+    "TGLExt.BootstrapCanonicalDescentShift.canonicalDescent_prefix_shift._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.prefixCommutingTail._proof_2": [
       "propext",
       "Classical.choice",
@@ -63575,6 +66852,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixInvariants.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "F1Fecho.WedgeExponential.analytic_pureCompleted": [
       "propext",
       "Classical.choice",
@@ -63596,6 +66874,7 @@
       "Quot.sound"
     ],
     "Codex.CrossSelectors.names": [],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_1": [],
     "TGLExt.TraducaoTuring.a_selecao_perde": [
       "propext",
       "Classical.choice",
@@ -63784,6 +67063,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.duplicate_preserves_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.BranchPresence.tick.match_1": [],
     "F1Fecho.SpectralTransport.complement_injective": [
       "propext",
@@ -63829,6 +67113,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.SelectedAtlasGluing.decodedFromCharacter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_spectrum_length_le_n._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -63969,12 +67258,14 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.lerLiteral.elim": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_10.eq_1": [],
     "ChatgptAudit.Clock045.StateClock.mk.noConfusion": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "Codex.NamedTape.Tape.right": [],
+    "_private.TGLExt.BootstrapLowPrefixShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "TGLExt.AVerificadoraTM2.Fase.inicioClausula": [],
     "ChatgptAudit.GeometricSector.blockRotation.eq_1": [
       "propext",
@@ -64054,6 +67345,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.liftRead": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.BondLocality.BondInteractionData.bound_nonnegative": [
       "propext",
       "Classical.choice",
@@ -64073,6 +67368,7 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.clauses.eq_def": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal.inj": [],
     "TGLExt.the_dispositive_is_not_injective": [
       "propext",
       "Classical.choice",
@@ -64262,6 +67558,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.mesmaLiteral_shift._simp_1_1": [
+      "propext"
+    ],
     "TGLExt.Verdade.commutatorWithPost.eq_1": [
       "propext",
       "Classical.choice",
@@ -64272,12 +67571,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPonto_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.InteractionOrbit.interaction_orbit_selfadjoint": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.Posto.probe_two_readings_of_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_na_subida": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -64384,6 +67693,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reachable_local_decay_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorCoordinates.sector_WB": [
       "propext",
       "Classical.choice",
@@ -64394,6 +67708,11 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Mode.seekLeft.inj": [],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.yTrunc_apply": [
       "propext",
       "Classical.choice",
@@ -64453,6 +67772,11 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.start.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.step_decreases_rank": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -64535,6 +67859,16 @@
       "Quot.sound"
     ],
     "TGLExt.tracial_state_is_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTraceToReturn.traceToReturn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -64787,6 +68121,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.leEspectro.sizeOf_spec": [],
     "F1Fecho.WedgeExponential.complexification._proof_1": [
       "propext",
       "Classical.choice",
@@ -64961,6 +68296,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ.sizeOf_spec": [],
     "Codex.ReuseDispatch.decision_exact": [
       "propext",
       "Classical.choice",
@@ -65027,6 +68363,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTraceConcat.readRun_live_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.PauliCocycle.pauli_cocycle_twisted": [
       "propext",
       "Classical.choice",
@@ -65086,6 +68427,7 @@
     "ChatgptAudit.SmallTimeLocalLimit.growth_factorial_quotient._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraPonto": [],
     "F1Fecho.CanonicalFockWeightCompletion.scalarWeightGNSEmbedding._proof_2": [
       "propext",
       "Classical.choice",
@@ -65125,6 +68467,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Micro021.diagonal_fisher_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.basisEnergy.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -65197,6 +68544,12 @@
       "propext"
     ],
     "ChatgptAudit.Thermal025.gibbsAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeCelulaB.match_5": [],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -65333,6 +68686,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.LeitorDaFormula.0.IALD.LeitorDaFormula.solve.match_1.eq_1": [],
     "F1Fecho.RegularScalarClosedTomita.scalarStarCoreAdd._proof_7": [
       "propext",
@@ -65395,6 +68753,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.eraseResult.match_1.eq_1": [],
     "F1Fecho.NetworkModularCore.RemainingModularCoreInput.Pp_idem": [
       "propext",
       "Classical.choice",
@@ -65471,6 +68830,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Observable035.omegaContinuous._proof_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_refillAuxM": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -65561,6 +68925,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave": [],
     "TGLExt.bracket_in_so_eta._abel_1_1": [
       "propext",
       "Classical.choice",
@@ -65657,6 +69022,10 @@
       "Quot.sound"
     ],
     "Codex.NamedHandshake.covers": [],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarDualWeight._proof_1": [
       "propext",
       "Classical.choice",
@@ -65746,6 +69115,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.dualFixedCore_fibreCandidate_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.oEscalonadaMaquina": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -65929,6 +69303,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter": [
+      "propext"
+    ],
     "F1Fecho.BoundedGamma.gammaFun": [
       "propext",
       "Classical.choice",
@@ -65940,6 +69317,7 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.scan.match_1": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_15": [],
     "Codex.ClosingEdge.movement": [
       "propext"
     ],
@@ -65948,6 +69326,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "TGLExt.qubit_name_characterizes_the_diagonal": [
       "propext",
       "Classical.choice",
@@ -65981,6 +69360,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.noConfusionType": [],
     "TGLExt.Posto.rank_eq_card_iff_det_ne_zero": [
       "propext",
       "Classical.choice",
@@ -66103,6 +69483,7 @@
       "propext"
     ],
     "_private.TGLExt.GuardasNaFita.0.IALD.GuardasNaFita.seen.match_1.eq_4": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM2": [],
     "Codex.BranchPresence.ScanState.stopped.sizeOf_spec": [],
     "TGLExt.numberDomain._proof_2": [
       "propext"
@@ -66127,6 +69508,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.recOn": [],
     "TGLV350.StrongIntegral.operatorIntegral_mono_interval": [
       "propext",
       "Classical.choice",
@@ -66318,6 +69700,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.ofNat": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.commute_conjugated_right": [
       "propext",
       "Classical.choice",
@@ -66353,6 +69736,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.door_B_not_condemned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.andarTicks": [],
     "ChatgptAudit.WignerRapidityMeasure016.inverse_chart_ae": [
       "propext",
@@ -66376,6 +69764,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivots.elim": [],
     "F1Fecho.BoundedGamma.gammaFun.congr_simp": [
       "propext",
       "Classical.choice",
@@ -66386,6 +69775,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACotaDaPoda.filhosDaPoda.match_1.eq_1": [],
     "TGLExt.MassaTensaoPura.transmitidaForma": [
       "propext",
       "Classical.choice",
@@ -66466,6 +69856,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.splitter": [],
     "K07.PhysicalCoreCenter.coefficient": [
       "propext",
       "Classical.choice",
@@ -66592,6 +69983,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ATensaoFundamental.clausulaCondenada.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Response028.SummableAmplitude.rec": [
       "propext",
       "Classical.choice",
@@ -66674,6 +70070,11 @@
     ],
     "Codex.LiteralSearchCost.input_letters._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.passoDePropagacaoEm_append_of_some": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Micro021.quadratic_matching_gives_clausius": [
@@ -66983,6 +70384,7 @@
       "Quot.sound"
     ],
     "Codex.NamedHandshake.marks": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE._sizeOf_1": [],
     "Codex.FamilyHead.Machine.noConfusion": [],
     "F1Fecho.CanonicalFockCoefficientIntervals.coefficientPair._proof_6": [
       "propext",
@@ -67041,6 +70443,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_11": [],
+    "TGLExt.BootstrapLowPrefixShift.reduzirNova_lift_with_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ActionCouplingControls.scalar_model_eom": [
       "propext",
       "Classical.choice",
@@ -67098,7 +70505,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheAxiomAndTheFalseWitness.the_proposal_beside_is_kept": [],
+    "TGLExt.FamilyCoreShortcut.detectCore_family": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.GramExtension.equivalence": [
       "propext",
       "Classical.choice",
@@ -67109,6 +70525,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaTerminal._proof_2": [],
     "F1Fecho.OrbitalScreen.fiberLift": [
       "propext",
       "Classical.choice",
@@ -67125,6 +70542,11 @@
       "Quot.sound"
     ],
     "TGLExt.physPol.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_10": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -67167,6 +70589,10 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.Sym.rec": [],
+    "TGLExt.BootstrapDescentShift.prefixSatisfied_virar_shift": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.moves.eq_2": [
       "propext"
     ],
@@ -67278,11 +70704,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.a_porta_e_o_registro": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.orientedBoost_U1_actualLorentz": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoPivo": [],
     "F1Fecho.CanonicalFockWeightPolar.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert._proof_1": [
       "propext",
       "Classical.choice",
@@ -67333,6 +70765,12 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Addr.ctorElimType": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_semxor_auxPivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.instDecidableEqEstadoDaLuz._proof_1": [],
     "ChatgptAudit.GeometricHorizonPencil": [
       "propext",
       "Classical.choice",
@@ -67650,6 +71088,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ofNat_ctorIdx": [],
     "TGLExt.Operador.a_consciencia_e_o_seu_par": [
       "propext",
       "Classical.choice",
@@ -67662,6 +71101,11 @@
     ],
     "_private.TGLExt.SimLiteral.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_6": [],
     "TGLExt.Posto.hermitian_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.betaWeight_succ": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -67682,6 +71126,11 @@
       "Quot.sound"
     ],
     "TGLExt.theSolderField_nonconstant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ATensaoFundamental.campoCondena.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -67743,6 +71192,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockCoefficientIntervals.coefficientPair._proof_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bellFormulaOperator.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -67911,6 +71365,9 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.limparEntrada.elim": [],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "Codex.ClauseReply.Report.noConfusionType": [],
     "TGLExt.breuer_corner_full_algebraic_frame": [
       "propext",
@@ -67922,6 +71379,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado.noConfusion": [],
     "TGLExt.AMaquina.o_custo_do_mecanismo_pela_lei": [
       "propext",
       "Classical.choice",
@@ -68025,6 +71483,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto.sizeOf_spec": [],
     "ChatgptAudit.Cost054.tower_modular_cost_zero_iff": [
       "propext",
       "Classical.choice",
@@ -68053,6 +71512,11 @@
       "Quot.sound"
     ],
     "TGLExt.towerPreCore._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bellLockedOperator_eq_partition": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -68139,6 +71603,10 @@
     "TGLExt.current_range": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.e0_bat": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Quartic037.cubic_clock_tendsto_zero": [
@@ -68441,6 +71909,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.ctorElimType": [],
     "AuditF13v31.LightNetStandardWedgeData_v31.mk.noConfusion": [
       "propext",
       "Classical.choice",
@@ -68498,6 +71967,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "F1Fecho.NetworkModularCore.coreEmbedding._proof_21": [
       "propext",
       "Classical.choice",
@@ -68602,6 +72072,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CadeiaNaFita.0.Codex.ChainTape.exampleEdge": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro": [],
     "ChatgptAudit.Completion042.growing_trace_gradient": [
       "propext",
       "Classical.choice",
@@ -68615,6 +72086,11 @@
     ],
     "_private.TGLExt.LimiteDoReuso.0.Codex.CoverCache.scan.match_1.eq_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_lePivo": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.PIgualNP.Problema.solucao._proof_1": [
@@ -68654,6 +72130,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.singleton_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.FiberConjugation.transverseConj_norm": [
       "propext",
       "Classical.choice",
@@ -68688,6 +72169,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.casesOn": [],
     "TGLExt.ansatzNullContraction": [
       "propext",
       "Classical.choice",
@@ -68741,6 +72223,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixInvariants.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalZeroSector.half_selfadjoint_generic": [
       "propext",
       "Classical.choice",
@@ -68771,6 +72259,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.duplicate_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.BuscaEmCruzamentos.family": [
       "propext",
       "Quot.sound"
@@ -68778,6 +72271,10 @@
     "TGLExt.angFamily": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepShift.liftConfigAt": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Boost044.boost_segment_heat_wave": [
@@ -68794,6 +72291,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.same_low_literal._simp_1_1": [
+      "propext"
     ],
     "TGLExt.AInvarianciaDaLeitura.xorPonto_com": [
       "Quot.sound"
@@ -68946,6 +72446,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.input_scan_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro": [],
     "ChatgptAudit.BondLocality.cutoff_hamiltonian_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -69006,6 +72512,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ofNat_ctorIdx": [],
     "F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_4": [
       "propext",
       "Classical.choice",
@@ -69064,6 +72571,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoTransformaPivoApagado": [],
     "TGLExt.Reconstrucao.queries._sunfold": [],
     "F1Fecho.RegularRightAction.ambient_ae": [
       "propext",
@@ -69076,6 +72584,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteCoordinateCurvature.pullback_connection_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_first": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -69148,6 +72661,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restauraPonto_frame_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialTomitaInclusion.pairLift._proof_6": [
       "propext",
       "Classical.choice",
@@ -69181,6 +72699,11 @@
       "Quot.sound"
     ],
     "TGLExt.QGSolution.LightNetData.helicity_light": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.step_embedSave_nonreturn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -69268,11 +72791,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_3": [],
     "TGLV350.Regular.dualQuadraticIntegral_smul_vector": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.ofNat_ctorIdx": [],
     "ChatgptAudit.Flow016.flow_variation_initial": [
       "propext",
       "Classical.choice",
@@ -69292,6 +72817,16 @@
     ],
     "TGLExt.Trinity.sonda_empurra.match_1_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaPivo_semxor_ticks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Fecho.CanonicalFockRegularRightGNS.regularRightAmbient_zero": [
       "propext",
@@ -69358,6 +72893,11 @@
       "Quot.sound"
     ],
     "F1Fecho.WeylFlow.boostAd_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.a_medida_a_poda_definitiva_cala": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -69513,6 +73053,10 @@
     "ChatgptAudit.Heat041.optical_heat_flux_continuous": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorTransforma._proof_1_11": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarRightAdjointPair_zero._proof_25": [
@@ -69712,6 +73256,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.ctorIdx": [],
     "F1Fecho.BoundedGamma.gamma_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -69791,6 +73336,7 @@
       "Quot.sound"
     ],
     "Codex.NamedWire.Cell.ofNat": [],
+    "TGLExt.BootstrapTM2Realization.ControleB.ctorIdx": [],
     "ChatgptAudit.Screen014.expandingGradientMatrix": [
       "propext",
       "Classical.choice",
@@ -69841,7 +73387,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyContext.prefix_literal_does_not_match_shifted._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.AVerificadoraTM2.Fase.parada.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGaussianImage._proof_1": [
       "propext",
       "Classical.choice",
@@ -69955,6 +73510,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq._proof_4": [],
     "Codex.LabeledQueries.ban": [],
     "TGLExt.scalarCorner_forces_trace_one": [
       "propext",
@@ -69981,6 +73537,10 @@
       "Quot.sound"
     ],
     "Codex.SinglePhase.Machine.halt": [],
+    "TGLExt.BootstrapTM2Realization.custoSubidaFrames_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGL.SpecificAQFT.TGLSpecificAQFTWitness.U_star": [
       "propext",
       "Classical.choice",
@@ -70084,10 +73644,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.InteractionOrbit.interaction_coefficient_skewadjoint": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.eq_2": [
+      "propext"
     ],
     "F1Fecho.WeylConstruction.displaced_total": [
       "propext",
@@ -70188,6 +73756,11 @@
       "Quot.sound"
     ],
     "Codex.FastScan.Machine.walk.sizeOf_spec": [],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.mem_cutSub": [
       "propext",
       "Classical.choice",
@@ -70199,6 +73772,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Profile026.profile_vectors_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.door_A_not_condemned": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -70228,6 +73806,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarWeightOrbit._proof_8": [
       "propext",
       "Classical.choice",
@@ -70238,6 +73821,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ticksBuf.sizeOf_spec": [],
     "TGLExt.selection_angle_transmission": [
       "propext",
       "Classical.choice",
@@ -70246,6 +73830,7 @@
     "Codex.NamedTape.Tape.mk.injEq": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.injTerminalStack.match_1": [],
     "F1Fecho.FieldWeyl.R_covariance": [
       "propext",
       "Classical.choice",
@@ -70376,6 +73961,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.noConfusionType": [],
     "F1Fecho.NetworkReuse.RemainingFockInput._sizeOf_1": [
       "propext",
       "Classical.choice",
@@ -70405,6 +73991,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapVariableRenaming.0.List.filter.match_1.eq_2": [],
     "TGLExt.QuedaSemGeometria.Rapidity": [
       "propext",
       "Classical.choice",
@@ -70414,6 +74001,11 @@
       "propext"
     ],
     "_private.TGLExt.V354CyclicTraceCompletion.0.TGLV354.TraceCompletion.candidate_star_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bellLockedOperator": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -70780,6 +74372,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reducedStack._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularPositiveFlow.regularSineWindow._proof_5": [
       "propext",
       "Classical.choice",
@@ -70841,6 +74438,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.habitada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBit": [],
     "IALD.FitaComCusto.RawMachine.halted.noConfusion": [],
     "ChatgptAudit.MixedGibbsGravity.gibbs_entropy_null_limit": [
       "propext",
@@ -70894,6 +74497,7 @@
     ],
     "Codex.BranchCircuit.Clocks.mk.inj": [],
     "TGLExt.UmPostoRelacao.UmPosto.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.FaseB.retorno": [],
     "ChatgptAudit.NoncommutingInternal.U_unitary": [
       "propext",
       "Classical.choice",
@@ -70958,6 +74562,7 @@
     "F1Fecho.ExponentialLiftPositive.halfOperator._proof_1": [
       "propext"
     ],
+    "TGLExt.DegenerateLightReader.instDecidableEqEstadoDaLuz._proof_2": [],
     "ChatgptAudit.Flow019.connectionInitialJet._proof_4": [
       "propext",
       "Classical.choice",
@@ -70974,6 +74579,11 @@
       "Quot.sound"
     ],
     "TGLExt.state_dies_weight_survives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.inputStacks.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -71029,6 +74639,7 @@
       "propext"
     ],
     "Codex.LiteralSearchCost.hard.match_1": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp.sizeOf_spec": [],
     "TGLV350.Regular.scalarWeightTomitaGraph": [
       "propext",
       "Classical.choice",
@@ -71088,6 +74699,11 @@
     "TGLExt.TheLedgerOfCharges.Charge.mk.injEq": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_testaBit_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.EquacaoDeCampoDaQuedaNaOndaPlana.o_balanco_quadratico_da_queda_linear_sse_custo_constante": [
       "propext",
       "Classical.choice",
@@ -71103,6 +74719,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.full_at_B_propagates_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputStack._proof_2": [],
     "TGLExt.end_reconstruction": [
       "propext",
       "Classical.choice",
@@ -71129,6 +74751,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_4": [],
     "F1Fecho.RegularIntervalVectors.regular_coefficient": [
       "propext",
       "Classical.choice",
@@ -71170,6 +74793,10 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.decidePivo.sizeOf_spec": [],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.eq_1": [
+      "propext"
     ],
     "Codex.CrossedPairStream.instDecidableEqMode.decEq._proof_7": [],
     "TGLExt.OResumoEPsiBit.o_resumo_so_ve_a_fronteira": [
@@ -71418,6 +75045,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_5.eq_1": [],
     "ORDEM016.Photon.Contract.curvedFrame_not_dragged": [
       "propext",
       "Classical.choice",
@@ -71554,6 +75182,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoRestoreFrames_exato._proof_1_4": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.unitIntervalProjection._proof_4": [
       "propext",
       "Classical.choice",
@@ -71569,6 +75201,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_6": [],
     "TGLExt.SpectralApproximationWitness._proof_2": [
       "propext",
       "Classical.choice",
@@ -71660,6 +75293,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.summaryReading.eq_1": [],
     "TGLExt.Trinity.sonda_compromete_mem.match_1_1": [
       "propext"
     ],
@@ -71707,6 +75341,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo._sunfold": [],
     "TGLV350.Regular.regularSpectralCoordinates_character": [
       "propext",
       "Classical.choice",
@@ -71714,6 +75349,11 @@
     ],
     "ORDEM016.EquationOfTruth.NegativeControls.C1_2_kernel_selected._simp_1_3": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_drenaInsereFinal_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.SelectionRecord.readRecord.eq_1": [
       "propext",
@@ -71761,6 +75401,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro.elim": [],
     "ChatgptAudit.ChartGluing.AreaChart.mk.inj": [
       "propext",
       "Classical.choice",
@@ -71824,6 +75465,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "TGLExt.Verdade.identityProj_pow_succ": [
       "propext",
       "Classical.choice",
@@ -71841,6 +75483,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixControl.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.eq_2": [],
     "TGLExt.ADirecaoEDado.amplitude_e_escala_mudam_juntas._simp_1_5": [
       "propext"
     ],
@@ -71894,6 +75537,11 @@
       "Quot.sound"
     ],
     "Codex.DenseAngle.turn.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.encodeBook_length_bound._proof_1_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -71992,6 +75640,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.noConfusionType": [],
     "ChatgptAudit.Commutation032.inverse_filter_flow_commutes": [
       "propext",
       "Classical.choice",
@@ -72003,6 +75652,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.realGraphInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.paraCNF_family_succ_decomp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -72125,6 +75779,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.com_a_leitura_na_fita": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.TransverseGibbs.responseCurve._proof_3": [
       "propext",
       "Classical.choice",
@@ -72178,6 +75837,10 @@
     "F1Fecho.CanonicalFockCyclicTraceCompletionR3.cyclicTraceCandidate._proof_5": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.e02_pos": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.PartialFourierRepresentative.instInnerProductSpaceReal_tGLExt_1": [
@@ -72270,6 +75933,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.toCtorIdx": [],
     "IALD.ParesIndependentes.checked_sound": [
       "propext",
       "Classical.choice",
@@ -72283,12 +75947,20 @@
     "ChatgptAudit.Response028.amplitude_response_null_stress._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawClauseAt": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialTomitaInclusion.vacuum_amplitude_neg": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.FitaComCusto.Machine.ctorElim": [],
+    "TGLExt.BootstrapTM2Realization.encodeBookRecord_length._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.single_time_conserved_iff_factors": [
       "propext",
       "Classical.choice",
@@ -72349,6 +76021,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda.match_1": [
+      "propext"
+    ],
     "IALD.LeitorDaFormula.summarize.eq_1": [
       "propext"
     ],
@@ -72400,6 +76075,7 @@
       "Quot.sound"
     ],
     "IALD.VerbTape.foldClause._unsafe_rec": [],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal": [],
     "IALD.RotulosAfins.readWord._f": [],
     "ChatgptAudit.Flow018.transverseProjection._proof_2": [
       "propext",
@@ -72426,6 +76102,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b0.elim": [],
+    "TGLExt.OSinalDeRetorno.mascaraDeLiteral.eq_1": [],
     "ORDEM016.EquationOfTruth.hasDerivAt_profA._simp_1_5": [
       "propext"
     ],
@@ -72456,6 +76134,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.PositiveCoreInput._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaB": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -72509,6 +76192,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.UmPostoRelacao.examplePosto": [
       "propext",
       "Quot.sound"
@@ -72526,6 +76214,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.copiaEspectro_fecha._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.restore.sizeOf_spec": [],
     "_private.TGLExt.CruzamentosUniversais.0.IALD.CruzamentosUniversais.all_padded": [
       "propext",
       "Quot.sound"
@@ -72544,6 +76237,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.testEmbedding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivoInv_eq_reverse": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -72693,6 +76391,11 @@
     "TGLExt.OLacoDasClausulas.fase_dasClausulas._proof_19": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.sine_rescaled_tendsto._simp_1_2": [
       "propext"
     ],
@@ -72729,6 +76432,11 @@
     "_private.TGLExt.ProdutoFinito.0.FiniteProductCandidate.productGenerator.match_1.eq_4": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.equacao_da_escalonadora": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.HorizonRateWitness.mk._flat_ctor": [
       "propext",
       "Classical.choice",
@@ -72762,6 +76470,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits.eq_1": [
+      "propext"
     ],
     "TGLExt.AEsperancaEOIf.a_esperanca_condicional_fixa_o_que_ja_e_do_if._simp_1_5": [
       "propext"
@@ -72816,6 +76527,11 @@
       "Quot.sound"
     ],
     "TGLExt.ABateriaMinimaN5b.n5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoUmaEquacao.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -72892,6 +76608,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.familyRaw_succ_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.ReadStep": [],
     "TGLExt.Trinity.propaga._sunfold": [],
     "TGLExt.EsperancaCondicional.the_name_of_the_unit_is_the_diagonal_expectation": [
       "propext",
@@ -73018,7 +76739,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.finiteDualLeftIdeal._proof_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -73033,6 +76764,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk.inj": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal._sizeOf_inst": [],
     "TGL.GravitonShadow.productProjector.eq_1": [
       "propext",
       "Classical.choice",
@@ -73043,6 +76776,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_3.eq_1": [],
     "TGLExt.IALD2.o_leitor_le_o_par_como_par": [
       "propext",
       "Classical.choice",
@@ -73083,6 +76817,7 @@
       "propext"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.escrever.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseSave._proof_1": [],
     "_private.TGLExt.CruzamentosUniversais.0.IALD.CruzamentosUniversais.scan.match_1.eq_2": [],
     "TGL.TransportData.facePlus": [
       "propext",
@@ -73228,6 +76963,11 @@
     "TGLExt.TonicaDoHamiltoniano.exemplo._proof_1": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.pointFromInscription.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaVerifica.a_limpeza_fecha._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -73295,6 +77035,11 @@
     "TGLExt.Trinity.sonda_compromete_mem": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.LeiDoDiminuto.leiDerivada._proof_3": [
       "propext",
       "Classical.choice",
@@ -73307,6 +77052,16 @@
       "Quot.sound"
     ],
     "F1Fecho.TensorContraction.contraction._proof_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapParityShift.paridade2_liftMask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowPrefixShift.oEscalonado_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -73476,6 +77231,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawCNFAt.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.orientedLorentz": [
       "propext",
       "Classical.choice",
@@ -73496,6 +77255,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.revisar.match_1.eq_1": [],
     "TGLExt.OSolverGF2.ressurreicaoConstrutiva": [
       "propext",
       "Classical.choice",
@@ -73555,6 +77315,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_lePivo_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockRightAverage.scalarWeightRightRegularization._proof_4": [
       "propext",
       "Classical.choice",
@@ -73577,6 +77342,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Geometry048.profile_borchers_trivial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transforma_pivo_aceso": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -73615,6 +77385,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepShift.liftReadResult.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Expectation047.bounded_omega_tendsto": [
       "propext",
       "Classical.choice",
@@ -73636,6 +77416,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.JointUnitary.UnitaryLabelData.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.inducao_da_escalonadora": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -73672,6 +77457,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto.elim": [],
     "TGLExt.modularFlowCLM._proof_2": [
       "propext",
       "Classical.choice",
@@ -73869,12 +77655,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.embedTerminal_haltList": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockWeightModularOperator.scalarTomitaSquare_selfadjoint": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AMorteEARessurreicao.xorPonto": [],
+    "TGLExt.FamilyCoreShortcut.coreCheck_sound._simp_1_2": [
+      "propext"
+    ],
     "F1Fecho.SchwartzCutoff.bump.eq_1": [
       "propext",
       "Classical.choice",
@@ -73916,6 +77710,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_21": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.the_negative_pole_is_categorial": [
       "propext",
       "Classical.choice",
@@ -73947,10 +77745,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.LeiDoDiminuto.E0_relativo_pinado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapVariableRenaming.renameCNF_getElem": [
+      "propext"
     ],
     "TGLExt.Token2.no_token_decidir_e_conferir_levam_os_mesmos_atos": [
       "propext",
@@ -73962,6 +77768,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leTransforma.elim": [],
     "F1Rede.Wedge.T._proof_1": [
       "propext",
       "Classical.choice",
@@ -73985,6 +77792,11 @@
     ],
     "IALD.CruzamentosUniversais.emitClause": [],
     "_private.TGLExt.Trinity.0.TGLExt.Trinity.unitario.match_1.splitter": [],
+    "TGLExt.BootstrapLowPrefixShift.map_lift_pivot_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.WedgeCyclic.vacuumOrbit.eq_1": [
       "propext",
       "Classical.choice",
@@ -74096,6 +77908,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDescent.0.TGLExt.OPassoFiel.descerGenerico.match_1.eq_1": [],
     "ChatgptAudit.Clock040.amplitude_state_even": [
       "propext",
       "Classical.choice",
@@ -74294,6 +78107,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.Continuous050.antiunitary_pairing_flip": [
       "propext",
       "Classical.choice",
@@ -74320,6 +78136,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSavePonto": [],
     "TGLExt.TraducaoTuring.z_e_o_modo_leitor": [
       "propext",
       "Classical.choice",
@@ -74554,6 +78371,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasUnified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AVerificadoraTM2.Fase.inicioClausula.sizeOf_spec": [],
     "ChatgptAudit.JointUnitary.jointUnitaryCurve.eq_1": [
       "propext",
@@ -74591,6 +78413,11 @@
       "Quot.sound"
     ],
     "TGLExt.MaxwellBridge.MaxwellQuadraticForm.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -74634,6 +78461,11 @@
     "TGLExt.QGReaderUVLock.light_modular_fixed_iff_vacuum._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.trapStateTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialLift.closedDomain": [
       "propext",
       "Classical.choice",
@@ -74645,6 +78477,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reducedStack.match_1": [],
     "TGLExt.towerStep": [
       "propext",
       "Classical.choice",
@@ -74664,6 +78497,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.enumList_getElem?_ctorIdx_eq": [
+      "propext"
     ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol.match_1.eq_3": [
       "propext"
@@ -74713,6 +78549,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.depthShape.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Wave029.wave_profile_smooth": [
       "propext",
       "Classical.choice",
@@ -74726,6 +78572,10 @@
     "TGLV350.Regular.scalarGNSLinear._proof_6": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_gadget._proof_1_3": [
+      "propext",
       "Quot.sound"
     ],
     "TGL.ContinuousCorner.ContinuousCornerWitness.split": [
@@ -74828,6 +78678,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.a_cota_da_poda_e_exponencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.MetricEinsteinVariation.scalarMetricVariation": [
       "propext",
       "Classical.choice",
@@ -74843,6 +78698,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos": [],
     "F1Fecho.CanonicalFockRegular.fockFlow._proof_6": [
       "propext",
       "Classical.choice",
@@ -74907,6 +78763,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.trace_mul_alphaAct": [
       "propext",
       "Classical.choice",
@@ -74922,7 +78783,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Covariant053.polarizerFormBilin._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_poda_decide_com_a_cota._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -74949,6 +78820,11 @@
       "Quot.sound"
     ],
     "ORDEM016.EquationOfTruth.NegativeControls.C1_3b_reader_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.a_identidade_le_um": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -75016,6 +78892,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.reachableReturnCost_le._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockRegularGNS.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert": [
       "propext",
       "Classical.choice",
@@ -75036,6 +78916,7 @@
     "ChatgptAudit.FLRW.common_w_flux_factor._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.output.sizeOf_spec": [],
     "F1Fecho.VectorTensorL2.unitary._proof_17": [
       "propext",
       "Classical.choice",
@@ -75047,6 +78928,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.match_1.splitter": [],
     "ChatgptAudit.Aperiodic046.modular_average_vector_bound": [
       "propext",
       "Classical.choice",
@@ -75131,6 +79013,11 @@
     ],
     "TGLExt.AVerificadoraTM2.PV.testemunha.elim": [],
     "ChatgptAudit.Expectation047.expectationLinearMap._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaEspectrosSalvos_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -75231,6 +79118,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_2": [
+      "propext"
+    ],
     "IALD.RotulosAfins.Row.ctorElimType": [],
     "TGLExt.the_name_is_dense": [
       "propext",
@@ -75276,7 +79166,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.findPivot_lift_low_none._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.FailedChallenge.rejected_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -75288,11 +79187,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.first_book_does_not_mark_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.current_anticommutes": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.splitter": [],
     "F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_3": [
       "propext"
     ],
@@ -75309,6 +79214,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "TGLExt.Identidade.Nome.P": [
       "propext",
       "Classical.choice",
@@ -75319,12 +79227,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.noConfusion": [],
     "TGLExt.CamadaCientifica.a_imagem_do_limite_tem_a_densidade_do_nome": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "_private.TGLExt.APodaFechaOContorno.0.TGLExt.APodaFechaOContorno.lacoComPoda.match_3.eq_2": [],
+    "TGLExt.BootstrapFamilyTraceDoubling.doubled_book_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Covariant053.normalized_double_pair_gram_zero": [
       "propext",
       "Classical.choice",
@@ -75361,12 +79275,18 @@
       "Quot.sound"
     ],
     "Codex.ReuseReader.prepare": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto": [],
     "TGLExt.PsiHomeData.noConfusionType": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.TestemunhaEstatica.the_static_set_is_the_psion_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.final_negative": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -75379,6 +79299,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectro.sizeOf_spec": [],
     "ChatgptAudit.Flow020.constructed_heat_rate": [
       "propext",
       "Classical.choice",
@@ -75406,6 +79327,11 @@
     ],
     "Codex.HornResidual.parseProgram": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraAuxM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.Trinity.Veredito.sim.elim": [],
     "F1Fecho.CanonicalFockCyclicTraceCompletionR3.cyclicTraceCandidate._proof_1": [
@@ -75462,6 +79388,10 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaVerifica.a_corrida_verifica._proof_1_8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_closed._proof_1_1": [
       "propext",
       "Quot.sound"
     ],
@@ -75529,6 +79459,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.SimLiteral.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_13": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleSave.decEq.match_1": [],
     "FiniteProductCandidate.EvenTriple.selfGrade": [
       "propext",
       "Classical.choice",
@@ -75559,9 +79490,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.configSave.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.ContratoH2.modularEnergy_unique": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.oneTrueBranch": [
+      "propext",
       "Quot.sound"
     ],
     "_private.TGLExt.V354CyclicTraceCompletion.0.TGLV354.TraceCompletion.asCore._proof_8": [
@@ -75614,6 +79554,11 @@
       "Quot.sound"
     ],
     "TGLExt.ODentroOuMorto.aCorrida.match_1": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SinglePhase.Machine": [],
     "F1Fecho.CanonicalFockPositiveShiftTransportR2.positiveAsCore._proof_12": [
       "propext",
@@ -75727,6 +79672,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixScores.shift_ne_low._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.nullCompanion._proof_1": [
       "propext"
     ],
@@ -75755,6 +79704,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.renameLiteral": [],
     "TGLExt.Identidade.Nome.casesOn": [
       "propext",
       "Classical.choice",
@@ -75817,6 +79767,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.splitter": [],
     "TGLExt.theCoshSolderField_det_neg": [
       "propext",
       "Classical.choice",
@@ -75952,6 +79903,7 @@
     "TGLExt.CopiadorEImpostor.copiador_e_involucao_so_a_identidade": [
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.eq_1": [],
     "F1Fecho.CanonicalFockActualModularBalanceR6.A._proof_6": [
       "propext",
       "Classical.choice",
@@ -75994,6 +79946,11 @@
       "Quot.sound"
     ],
     "F1Fecho.OrbitalSpatial.generatedUnitary_boost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_testaBit_pos": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -76082,6 +80039,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transferePivots.elim": [],
     "Codex.NamedWire.Cell.one": [],
     "ChatgptAudit.Cocycle030.likelihoodFilter.eq_1": [
       "propext",
@@ -76108,6 +80066,7 @@
     "Codex.SharedReader.ready.eq_1": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_8": [],
     "TGLExt.AMaquinaEALeitura.Config.casesOn": [],
     "TGLV351.baseSeriesFunctional_normal": [
       "propext",
@@ -76174,6 +80133,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeBootstrap._proof_1": [
+      "propext"
+    ],
     "ChatgptAudit.RelativePhase.cross_readout_relative_phase": [
       "propext",
       "Classical.choice",
@@ -76227,6 +80189,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.saida.elim": [],
     "F1Fecho.MaxwellLocalization.spatialDirection.eq_1": [
       "propext",
       "Classical.choice",
@@ -76279,6 +80242,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos.elim": [],
     "Codex.FastScan.witness_proj": [
       "propext"
     ],
@@ -76452,6 +80416,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.fim": [],
     "ChatgptAudit.Covariant053.double_flip_response_injective": [
       "propext",
       "Classical.choice",
@@ -76521,6 +80486,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_transfereSaida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectorBorn.bornWeight": [
       "propext",
       "Classical.choice",
@@ -76546,6 +80516,11 @@
       "Quot.sound"
     ],
     "TGLExt.ActionCouplingData.eom_rejects_changed_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepShift.liftReadResult.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -76592,6 +80567,11 @@
       "Quot.sound"
     ],
     "TGLExt.RetaDeLuz.transSymbol.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_preserves_depthShape": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -76663,6 +80643,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftClause4": [],
     "TGLExt.ATensaoFundamental.o_eco_da_tensao_e_fiel": [
       "propext",
       "Classical.choice",
@@ -76700,6 +80681,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.fibre_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BellDiagonalRead.left_diagonal_read": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -76790,6 +80776,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_5": [
+      "propext"
     ],
     "TGL.ContinuousCorner.ContinuousCornerWitness.trace_P_pos": [
       "propext",
@@ -76896,6 +80885,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.ressurreicaoConstrutiva_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockWeightStandardSubspace.domain_fixed_sum": [
       "propext",
       "Classical.choice",
@@ -76908,6 +80902,11 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.instDecidableEqMarks.decEq._proof_2": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDRhoStar.jonesU_apply": [
       "propext",
       "Classical.choice",
@@ -76943,6 +80942,11 @@
     "F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_fourier._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapCrossContextBook.second_context_ignores_first_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.Exponential.component_inner": [
       "propext",
       "Classical.choice",
@@ -76964,6 +80968,7 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.Mark.positive.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos.sizeOf_spec": [],
     "TGLV350.Regular.dualSupportSquareRoot_form_eq": [
       "propext",
       "Classical.choice",
@@ -76993,6 +80998,7 @@
       "propext"
     ],
     "Codex.PairTape.Machine._sizeOf_inst": [],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_9": [],
     "F1Fecho.CanonicalFockRightTomita.regularRightGraphMap_preserves_closed_graph": [
       "propext",
       "Classical.choice",
@@ -77115,6 +81121,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.GenericRootDomainTransport.mappedInput": [
       "propext",
       "Classical.choice",
@@ -77188,11 +81199,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk": [],
     "F1Fecho.SpacelikeGeometry.half_rightWedge": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "Codex.ChainTape.travel.match_1": [],
     "ChatgptAudit.BondLocality.cutoff_hamiltonian_mem_prefix": [
       "propext",
@@ -77248,6 +81261,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectro.elim": [],
     "_private.TGLExt.FatoresCruzados.0.IALD.FatoresCruzados.eliminatePair_spec": [
       "propext",
       "Quot.sound"
@@ -77306,6 +81320,7 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.instDecidableEqVeredito._proof_2": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada.elim": [],
     "TGLExt.UnboundedDiracData._sizeOf_inst": [
       "propext",
       "Classical.choice",
@@ -77319,6 +81334,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_ciclo_pivo_apagado._simp_1_1": [
+      "propext"
     ],
     "ChatgptAudit.entropy_density_einstein_coefficient": [
       "propext",
@@ -77414,6 +81432,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawCNFAt.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.NamedTape.Visit.mk": [],
     "ChatgptAudit.Optical043.optical_geometric_area_rate": [
       "propext",
@@ -77469,6 +81491,11 @@
       "Quot.sound"
     ],
     "ORDEM016.ContractV32Proposal.StressTensorDataLocal_v2.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -77548,6 +81575,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaEmpate.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar.sizeOf_spec": [],
+    "TGLExt.BootstrapFieldStationarity.fecho_of_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.Trinity.0.TGLExt.Trinity.mesma.match_1.eq_3": [],
     "TGLExt.OLacoDasClausulas.varredura_falha_total._proof_28": [
       "propext"
@@ -77585,6 +81622,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.rankedStack._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorCoordinates.profile._proof_4": [
       "propext",
       "Classical.choice",
@@ -77596,6 +81638,7 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Addr.ctorIdx": [],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.revisar.match_1.eq_3": [],
     "ChatgptAudit.Flow016.flow_initial_hasFDerivAt": [
       "propext",
       "Classical.choice",
@@ -77635,6 +81678,9 @@
       "Quot.sound"
     ],
     "TGLExt.ObservadorTerminal.Posicao.ctorElim": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_5.eq_2": [
+      "propext"
+    ],
     "Codex.CrossedPairStream.Mode.ready.injEq": [
       "propext"
     ],
@@ -77747,6 +81793,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.entrada.sizeOf_spec": [],
     "TGLExt.Verdade.commutator_ne_zero_iff": [
       "propext",
       "Classical.choice",
@@ -77824,6 +81871,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_decidePivo_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ModularDephasingBridge.coarse_remainder_is_invisible": [
       "propext",
       "Classical.choice",
@@ -77849,6 +81901,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_guardaAuxEspectro": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.splitter": [],
     "ChatgptAudit.Clock040.entropy_read_clock_ratio_limit._simp_1_2": [
       "propext"
     ],
@@ -77870,6 +81928,10 @@
     "F1Fecho.CanonicalFockInverseSupremum.value_dual": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyNegativeVerdict.familyRaw_not_sat": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.TimeGravitonFlow.coherence_ratio": [
@@ -77898,6 +81960,10 @@
     "_private.TGLExt.FitaHornEsparsa.0.Codex.SparseHornTape.arg_set": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.satisfeita_virar_shift_of_low": [
+      "propext",
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.nativeOrder": [
@@ -78026,6 +82092,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Wick016.wick_boost_rotation._simp_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_8": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -78294,6 +82365,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputStacks.match_1.eq_1": [],
     "TGLV350.Regular.regularMinimalLock": [
       "propext",
       "Classical.choice",
@@ -78490,6 +82562,11 @@
       "Quot.sound"
     ],
     "IALD.TrabalhoPorCorte.selectRows._f": [],
+    "TGLExt.BootstrapReadStepOuterShift.liftConfigOuter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.Integra": [],
     "TGLExt.scalarAlg._proof_9": [
       "propext",
@@ -78556,6 +82633,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.betaEvolve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TracialTorsion.einstein_antisymmetric_part": [
       "propext",
       "Classical.choice",
@@ -78615,6 +82697,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.mem_liftRead_iff": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.AngularSelector.selector_complement_orthogonal": [
       "propext",
       "Classical.choice",
@@ -78649,6 +82735,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.saida.sizeOf_spec": [],
     "_private.TGLExt.VerboNaFita.0.IALD.VerbTape.test.match_1.eq_1": [],
     "ORDEM016.EquationOfTruth.profA": [
       "propext",
@@ -78744,6 +82831,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instDecidableEqCell.decEq._proof_2": [],
+    "TGLExt.BootstrapReadStep.readStep_true_iff_in_name": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Lit.noConfusion": [],
     "PsiNetworks.Tape.Letter.second": [],
     "ChatgptAudit.Continuous049.boundedSpectralMultiplier._proof_4": [
@@ -78778,6 +82870,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.controleUnifiedInicial": [],
     "Codex.ProfileGuard.letters_guard": [
       "propext",
       "Classical.choice",
@@ -78823,6 +82916,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB._sizeOf_inst": [],
     "TGLExt.Cmat_Lmul_left": [
       "propext",
       "Classical.choice",
@@ -78854,6 +82948,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.factorAmplification._proof_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OLivroConsultado.lacoComLivro.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -79136,6 +83235,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectro.elim": [],
     "ChatgptAudit.modularFlow_coe": [
       "propext",
       "Classical.choice",
@@ -79159,6 +83259,11 @@
     ],
     "Codex.ReuseReader.linear_travel": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillQ_vazio": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "IALD.RotulosCompartilhados.search": [
@@ -79234,6 +83339,10 @@
       "Quot.sound"
     ],
     "Codex.IndependentFactors.separated.match_1": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_1.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.Letter.first.injEq": [
       "propext"
     ],
@@ -79322,6 +83431,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_1": [],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_2": [
+      "propext"
+    ],
     "F1Rede.BosonicSectors.gammaSector._proof_5": [
       "propext",
       "Classical.choice",
@@ -79372,6 +83485,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.CocycleRealization.existing_global_generator_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.inserirAnotado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -79509,6 +83627,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restauraEspectro_frame_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SummableInteraction.interaction_prefix_mem_factor": [
       "propext",
       "Classical.choice",
@@ -79553,6 +83676,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_5.splitter": [],
     "F1Fecho.ClosedTomitaOperator.polar_conjugate_resolvent": [
       "propext",
       "Classical.choice",
@@ -79632,6 +83756,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_2": [],
     "F1Fecho.CanonicalFockRightPolar.scalarRightAction_regular": [
       "propext",
       "Classical.choice",
@@ -79841,6 +83966,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputStack": [],
     "ChatgptAudit.AngularSelector.selector_complement_orthogonal._abel_1_1": [
       "propext",
       "Classical.choice",
@@ -79905,6 +84031,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta.sizeOf_spec": [],
     "TGLExt.APonteDaImpedancia.tanh_da_meia_rapidez._simp_1_4": [
       "propext"
     ],
@@ -80001,6 +84128,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ATensaoMinima.0.TGLExt.ATensaoMinima.literalDoRetornoMinimo.match_1.splitter": [],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz._sizeOf_1": [],
     "TGLExt.ATensaoFundamental.lacoDaTensao._f": [
       "propext",
       "Classical.choice",
@@ -80034,6 +84162,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor": [],
     "ChatgptAudit.Flow020.pastClamp": [
       "propext",
       "Classical.choice",
@@ -80092,6 +84221,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.falha.elim": [],
     "IALD.FitaCruzada.instDecidableEqCell.decEq._proof_14": [],
     "F1Atrator.OpticalPopulation.basisInv": [
       "propext",
@@ -80118,6 +84248,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_2": [],
     "F1Fecho.CompletedTensor.left_gram": [
       "propext",
       "Classical.choice",
@@ -80144,6 +84275,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_1": [
+      "propext"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualPositiveTracePackageR2.0.F1Fecho.CanonicalFockActualPositiveTracePackageR2.ambientModule._proof_1": [
       "propext",
       "Classical.choice",
@@ -80152,6 +84286,7 @@
     "TGLExt.CamadaCientifica.em_k_leituras_pousa._simp_1_4": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v0.sizeOf_spec": [],
     "Codex.ClosingEdge.Buffer._sizeOf_1": [],
     "TGLExt.RuleQuadraticResidual.inscription_has_zero_residual": [
       "propext",
@@ -80187,6 +84322,10 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Phase.empty": [],
+    "TGLExt.FamilyCoreShortcut.shortcut": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.tensorFieldJet.eq_1": [
       "propext",
       "Classical.choice",
@@ -80202,12 +84341,23 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoTransforma.elim": [],
     "ChatgptAudit.SelectionRecord.readRecord": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Mode.seekLeft.elim": [],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.numberOp_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -80249,6 +84399,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyNegativeVerdict.family_bootstrap_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SparseHornTape.Sym.need.sizeOf_spec": [],
     "ChatgptAudit.Aperiodic046.aperiodic_expectation_agrees_periodic": [
       "propext",
@@ -80266,6 +84421,11 @@
       "Quot.sound"
     ],
     "TGLExt.modTwist_is_delta_after_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaTerminal._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -80310,6 +84470,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.shiftFin4_injective": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.OHabitanteDoNome.o_livro_do_testemunho_fecha": [
       "propext",
       "Classical.choice",
@@ -80351,6 +84515,11 @@
       "Quot.sound"
     ],
     "IALD.CoberturaAfin.Tri.high.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteDaImpedancia.com_a_impedancia_compartilhada_a_fem_e_o_dobro_da_tensao_na_carga._simp_1_4": [
       "propext"
     ],
@@ -80502,6 +84671,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.sat_iff_estado_vivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.IALDTowerIdentity._proof_5": [
       "propext",
       "Classical.choice",
@@ -80538,6 +84712,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyBDReturn.ac_book_outer_irrelevant_in_bd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ProdutoFinito.0.FiniteProductCandidate.productGenerator.match_1.splitter": [
       "propext"
     ],
@@ -80554,6 +84733,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.recOn": [],
     "F1Fecho.SpacelikeGeometry.spatial_axis_rotation": [
       "propext",
       "Classical.choice",
@@ -80588,6 +84768,7 @@
       "Quot.sound"
     ],
     "TGLExt.AVerificadoraTM2.Fase.esgotaContagem.sizeOf_spec": [],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.recOn": [],
     "F1Fecho.WeylCoefficients.amplitude_norm_form": [
       "propext",
       "Classical.choice",
@@ -80619,6 +84800,11 @@
       "Quot.sound"
     ],
     "TGLExt.SolvedEinsteinData.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.retornoUtil_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -80773,6 +84959,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_16": [
       "propext",
       "Classical.choice",
@@ -80820,6 +85011,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_12": [],
+    "TGLExt.ACorrecaoDaEscalonadora.replicate_tick_append": [],
     "TGLV351.positiveAverageSquare._proof_3": [
       "propext",
       "Classical.choice",
@@ -80834,6 +85026,11 @@
       "propext"
     ],
     "TGLV350.Regular.dualWeightCutCLM._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_20": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -80875,6 +85072,12 @@
       "propext"
     ],
     "ChatgptAudit.StaticDynamicUnitary.mixed_block_amplitude_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_1": [],
+    "TGLExt.OTeoremaDoLeitor.o_teorema_do_leitor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -80962,6 +85165,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBook.lowBook": [],
     "TGLV350.Regular.scalarTomitaAdjointRootInput._proof_7": [
       "propext",
       "Classical.choice",
@@ -81010,6 +85214,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.pairedUniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBook.lowBook_query_shift_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.towerName._proof_1": [
       "propext",
       "Classical.choice",
@@ -81027,6 +85241,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.summary_preserves_last": [
+      "propext"
     ],
     "TGLExt.QuedaSemGeometria.IsotropicPostOver.recOn": [],
     "FiniteProductCandidate.charge_conjugate_linear": [
@@ -81046,6 +85263,7 @@
       "propext"
     ],
     "TGLExt.TheAxiomAndTheFalseWitness.final_step_named_axioma": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoCiclo.match_1.eq_2": [],
     "TGLV350.Regular.scalarGNSLeftRegularization._proof_1": [
       "propext",
       "Classical.choice",
@@ -81087,6 +85305,11 @@
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.saltarResto.sizeOf_spec": [],
     "F1Fecho.MaxwellGlobal.transverseMass_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyNegativeVerdict.familyCNF_not_sat": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -81225,6 +85448,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoRamoDecideSome": [],
+    "TGLExt.FamilyMergeIdentity.gadget_prefix_prevents_identity": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaVerifica.passo_restauraTestemunha_cons": [
       "propext",
       "Classical.choice",
@@ -81289,6 +85517,7 @@
     "_private.TGLExt.ADescidaPinadaEmMemoria.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_5.splitter": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4": [],
     "ChatgptAudit.Collapse057.CollapseCostLaw.recOn": [
       "propext",
       "Classical.choice",
@@ -81305,6 +85534,11 @@
       "Quot.sound"
     ],
     "Codex.HornCross.instDecidableEqRule": [],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.TransportData.transported": [
       "propext",
       "Classical.choice",
@@ -81316,6 +85550,11 @@
       "Quot.sound"
     ],
     "TGLExt.IALD.anchor_not_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -81333,6 +85572,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Orbit052.quantum_orbit_form_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_erases_to_bootstrap": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -81377,6 +85621,9 @@
       "Quot.sound"
     ],
     "Codex.SinglePhase.Machine._sizeOf_1": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_5.splitter": [
+      "propext"
+    ],
     "TGLExt.OLacoDasClausulas.passo_lerClausula_fimF": [
       "propext",
       "Classical.choice",
@@ -81488,6 +85735,11 @@
       "Quot.sound"
     ],
     "F1Fecho.NetworkReuse.CanonicalNetInput.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_stack_depth_le_n._proof_1_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -81686,6 +85938,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.terminalChoicesWithin._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.Antilinear.tensor_inner": [
       "propext",
       "Classical.choice",
@@ -81757,6 +86014,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_2": [],
     "F1Fecho.MaxwellLocalization.translateTest_real": [
       "propext",
       "Classical.choice",
@@ -81810,6 +86068,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_14": [],
+    "TGLExt.BootstrapTM2Realization.readStep_true_feeds_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.MixedQuadraticGibbs.mixed_base_exp_formula": [
       "propext",
       "Classical.choice",
@@ -81851,6 +86114,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaUnified": [],
     "ChatgptAudit.Transport027.unitary_partial_domain_iff": [
       "propext",
       "Classical.choice",
@@ -82043,6 +86307,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.detectCore_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk._flat_ctor": [],
     "ChatgptAudit.InteractionWitness.interactionProbe": [
       "propext",
       "Classical.choice",
@@ -82102,6 +86371,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPontoUp_dado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified": [],
     "ORDEM016.Photon.Contract.ContratoH3.vac_admissible": [
       "propext",
       "Classical.choice",
@@ -82117,6 +86392,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Observable035.pauliExpectation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraInsere_conta": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -82276,11 +86556,15 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Marks.casesOn": [],
+    "TGLExt.AReleituraDoMerge.mergeIALD": [
+      "propext"
+    ],
     "F1Fecho.ExponentialTomitaInclusion.pairLift._proof_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto.sizeOf_spec": [],
     "ChatgptAudit.Covariant053.state_covariant_rotating_pair_gram._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -82427,6 +86711,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.recover.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.QGReaderUVLock.PFmic.eq_1": [
       "propext",
       "Classical.choice",
@@ -82437,6 +86726,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos": [],
     "IALD.RotulosCompartilhados.Mark": [],
     "ChatgptAudit.Aperiodic046.phase_average_norm_le": [
       "propext",
@@ -82725,12 +87015,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyInitialField.bitPivo_literal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.einstein_vacuum_iff_first_integral_equations": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.VerbTape.step.eq_11": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.EquationOfTruth.penalty": [
       "propext",
       "Classical.choice",
@@ -83004,7 +87304,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_3.splitter": [],
     "TGLV354.boundedPolar._proof_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.subidaFrames_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -83030,6 +87336,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.PilhaK.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.initial_reconstructed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -83103,6 +87414,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.resurrection_BD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.contract_iff_the_eighth_clause": [
       "propext",
       "Classical.choice",
@@ -83139,6 +87455,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_6": [],
     "ChatgptAudit.LocalDynamics.local_dynamics_zero": [
       "propext",
       "Classical.choice",
@@ -83176,6 +87493,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal025.gibbs_weights_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt_stepAux_root": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -83224,6 +87546,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "K07.PhysicalCoreCenter.logPeriods._proof_1": [
       "propext",
       "Classical.choice",
@@ -83248,6 +87575,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload": [
+      "propext"
+    ],
     "F1Fecho.OrbitalSpatial.ShellLift._proof_1": [
       "propext",
       "Classical.choice",
@@ -83258,12 +87588,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.ctorElim": [],
     "TGL.ModularRealization.ContinuousCoreData.instCoreAlgebra": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "Codex.SecondRead.lane_is_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.shortcut_eq_solveIALD": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -83288,6 +87624,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.noConfusionType": [],
     "TGLExt.AMaquinaVerifica.stkDe": [
       "propext",
       "Classical.choice",
@@ -83445,6 +87782,7 @@
     "IALD.FitaCruzada.sweep._unsafe_rec": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro.sizeOf_spec": [],
     "ChatgptAudit.half_level_entry": [
       "propext",
       "Classical.choice",
@@ -83502,6 +87840,11 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.reader.eq_1": [],
+    "TGLExt.BootstrapChoiceShift.oMelhorDe_shift_of_scores": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CompilaHornNaFita.save_trace._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -83651,6 +87994,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.noConfusionType": [],
     "F1Fecho.OrbitalSpatial.spatialMatrix_isLorentz": [
       "propext",
       "Classical.choice",
@@ -83685,6 +88029,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OFechoDoCampo.literalProibida.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.realScalarMultiplier": [
       "propext",
       "Classical.choice",
@@ -83700,6 +88049,11 @@
       "Quot.sound"
     ],
     "TGLExt.Reconstrucao.Good.eq_1": [],
+    "TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.GenericPolarRightAlgebra.ScalarPolarRight._proof_1": [
       "propext",
       "Classical.choice",
@@ -83817,7 +88171,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.quadroPonto.eq_1": [],
     "TGLV350.Regular.scalarGNSCutCyclicMap_denseRange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AProdutorIALD.produtorIALD": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -83842,6 +88202,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave._sizeOf_1": [],
     "ChatgptAudit.Collapse057.AttestedCollapse.validated": [],
     "ChatgptAudit.JointGravitation.joint_area_implies_clausius": [
       "propext",
@@ -83863,6 +88224,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk.inj": [],
     "TGLExt.ANormalDaTelaDeLuz.a_fase_com_a_amplitude_da_ponte._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -83931,6 +88293,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLExt.AFitaEOIndice.sat_formulaDa": [
       "propext"
     ],
@@ -83972,6 +88335,7 @@
     "ChatgptAudit.KMSStrip016.kms_rescale_existing._simp_1_2": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqFaseE": [],
     "TGLExt.cSlice_apply": [
       "propext",
       "Classical.choice",
@@ -84008,6 +88372,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep._sparseCasesOn_5.else_eq": [
+      "propext"
     ],
     "Codex.OrthantRelation.coord._proof_1": [
       "propext"
@@ -84286,12 +88653,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_serves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AVerificadoraTM2.Fase.escreveMentira": [],
     "Turing.FinTM2.mk.congr_simp": [
       "propext",
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.instDecidableEqRotulo._proof_1": [],
+    "_private.TGLExt.FamilyDoorAdmissions.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.custoTerminal": [],
     "ORDEM016.Photon.ModularRealization.TGLModularRealization.mk._flat_ctor": [
       "propext",
       "Classical.choice",
@@ -84335,11 +88709,13 @@
       "Quot.sound"
     ],
     "Codex.ReuseReader.ticksIn.eq_1": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_10": [],
     "ChatgptAudit.Micro021.DiagonalStateCurve.rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseTerminal._proof_1": [],
     "TGLV350.Regular.dualWeightCut.congr_simp": [
       "propext",
       "Classical.choice",
@@ -84374,6 +88750,7 @@
     "IALD.RotulosCompartilhados.search.eq_2": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_1": [],
     "TGLV350.Regular.HasFiniteScalarSquare._proof_6": [
       "propext",
       "Classical.choice",
@@ -84390,6 +88767,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado": [],
     "F1Fecho.MaxwellLorentzContraction.contraction_lorentz._simp_1_1": [
       "propext",
       "Quot.sound"
@@ -84472,6 +88850,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.vacuum_implies_flat": [
       "propext",
       "Classical.choice",
@@ -84541,6 +88924,11 @@
     ],
     "PsiNetworks.Tape.Pair": [],
     "TGLV350.Regular.dualSupportSquareRoot_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -84761,6 +89149,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.conteudoDe_low_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.PairTape.Reg.mk.inj": [],
     "TGLExt.isLorentz_mul": [
       "propext",
@@ -84901,6 +89294,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoTransforma.sizeOf_spec": [],
     "TGLExt.MontagemDasGamas.pauli_yz_anti": [
       "propext",
       "Classical.choice",
@@ -85062,6 +89456,7 @@
     "TGLExt.Trinity.custoPelos.eq_2": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos": [],
     "ChatgptAudit.Orbit052.pauliHorizontal._proof_1": [
       "propext",
       "Classical.choice",
@@ -85079,6 +89474,11 @@
     ],
     "IALD.ParesIndependentes.LocalClause.noConfusion": [],
     "Codex.HornCross.Rule.noConfusionType": [],
+    "TGLExt.AReleituraDoMerge.eliminateIALD_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.HalfNatJonesTower.upperCE._proof_5": [
       "propext",
       "Classical.choice",
@@ -85150,6 +89550,7 @@
     "IALD.CompilaHornNaFita.delimiter": [
       "propext"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.eq_1": [],
     "TGLV350.Regular.regularOrbitCut._proof_3": [
       "propext",
       "Classical.choice",
@@ -85327,6 +89728,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_5.eq_2": [],
     "TGLV350.Regular.dualCutResolvent._proof_2": [
       "propext",
       "Classical.choice",
@@ -85355,6 +89757,11 @@
       "propext"
     ],
     "ChatgptAudit.Response028.geometric_amplitude_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.terminalChoicesWithin._unsafe_rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -85405,7 +89812,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_core": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightClosedTomitaInput._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaMask": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -85476,6 +89892,9 @@
       "propext"
     ],
     "_private.TGLExt.TransporteDaInscricao.0.Codex.InscriptionWire.rxStep.match_1.eq_4": [],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "Codex.FlatTapeBridge.letter.match_1": [],
     "TGLExt.Verdade.quadVec_inner_Omega": [
       "propext",
@@ -85547,6 +89966,9 @@
     "Codex.PairElimination.instDecidableEqLiteral": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "Codex.InscriptionWire.encoded_append": [
       "propext"
     ],
@@ -85567,6 +89989,7 @@
       "Quot.sound"
     ],
     "F1Fecho.MappedStarFamily.star_inverse_family._simp_1_1": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transfereSaida.sizeOf_spec": [],
     "_private.TGLExt.OFechoDoCampo.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_3.eq_2": [],
     "TGLExt.DualScalingData.scaling": [
       "propext",
@@ -85605,6 +90028,11 @@
     ],
     "Matrix.reindex.eq_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead_reaches_signal._unary": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGL.NameRelation.s": [
@@ -85762,6 +90190,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillQ2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Horizons045.finite_site_matrix_tensor_action": [
       "propext",
       "Classical.choice",
@@ -85812,6 +90245,10 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.conteudoDe_lift_outside": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGL.NameRelation.TLThreeInhabitant.mk._flat_ctor": [
       "propext",
       "Classical.choice",
@@ -85855,11 +90292,13 @@
       "Quot.sound"
     ],
     "Codex.ClauseReply.Exact.recOn": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.rec": [],
     "TGLExt.absoluteRho.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.saida": [],
     "F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_integral_norm_sq._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -85919,11 +90358,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada.sizeOf_spec": [],
     "F1Fecho.CanonicalFockActualModularBalanceR6.T_commutes_A": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseUnified.match_3": [],
     "ChatgptAudit.Heat041.optical_clausius_rs_quartic_limit._simp_1_6": [
       "propext"
     ],
@@ -86011,6 +90452,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTrab.elim": [],
     "ChatgptAudit.AngularTensorCodec.decode_encode_tensor_field": [
       "propext",
       "Classical.choice",
@@ -86052,9 +90494,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleB.match_3": [],
     "TGLExt.transport_leaves_a_trace": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.tentadaNoPonto_append_irrelevant": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarInverseLimitWeight_normal": [
@@ -86204,6 +90651,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_as_hipoteses_da_descida_valem_no_empate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV351.finiteTraceDual._proof_1": [
       "propext",
       "Classical.choice",
@@ -86259,11 +90711,17 @@
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.instDecidableEqMode.decEq._proof_17": [],
+    "TGLExt.BootstrapFamilyContext.avoidsCoordinate_cons_literal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.WedgeCyclic.vacuum_separating": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.viva": [],
     "ChatgptAudit.Heat041.optical_clausius_quadratic_zero": [
       "propext",
       "Classical.choice",
@@ -86300,6 +90758,11 @@
     ],
     "TGLExt.Reconstrucao.occurrences_le_letters._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.processoComPodaDefinitivo": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.IALD.the_time_of_the_motor_is_a_parameter": [
@@ -86354,6 +90817,10 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.Label.ctorIdx": [],
+    "TGLExt.BootstrapFamilyShift.shiftFin4": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLocalization.compactSupportedGenerators": [
       "propext",
       "Classical.choice",
@@ -86395,6 +90862,11 @@
     ],
     "Codex.NamedTape.atWidth": [],
     "ChatgptAudit.Profile026.profileVector.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapNegativeTime.readStep_false_stack_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -86447,12 +90919,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaSave._proof_1": [],
     "_private.TGLExt.LeituraComReuso.0.Codex.CachedDispatch.finish.match_1.eq_1": [],
     "F1Fecho.OrbitalScreen.transverseAction._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_5": [],
     "ChatgptAudit.Horizons045.siteTensorMatrix.eq_1": [
       "propext",
       "Classical.choice",
@@ -86473,9 +90947,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.ofNat_ctorIdx": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.entrada.sizeOf_spec": [],
     "IALD.ParesIndependentes.splitLit.eq_1": [
       "propext",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_5": [
+      "propext"
     ],
     "TGLExt.ImportedSQ.MaxwellCertificate.charge_link": [
       "propext",
@@ -86496,6 +90975,7 @@
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.instDecidableEqMode.decEq": [],
+    "TGLExt.BootstrapTM2Realization.InputStack.scratch.elim": [],
     "TGLExt.omega_ratio_site0_inv._simp_1_7": [
       "propext"
     ],
@@ -86558,6 +91038,16 @@
     ],
     "IALD.CompilaHornNaFita.Phase.noConfusion": [],
     "TGLExt.cosh_half_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.enter_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.casesOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -86712,6 +91202,7 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.Mark.casesOn": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.decidePivo.elim": [],
     "TGLV350.Regular.scalarCutLinear._proof_23": [
       "propext",
       "Classical.choice",
@@ -86737,14 +91228,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ponto": [],
     "TGLExt.ObservadorTerminal.Posicao.recOn": [],
     "F1Fecho.TensorContraction.reduced._proof_18": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDescent.0.TGLExt.OPassoFiel.descerGenerico.match_1.splitter": [],
     "Codex.FreeSeparator.Stage.leftBoth.noConfusion": [],
     "ChatgptAudit.MixedQuadraticGibbs.quadraticWeights.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.encodeBookRecord_length": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -86795,6 +91293,11 @@
       "Quot.sound"
     ],
     "TGLExt.TowerHorizon.normalizes_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -86888,6 +91391,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.entrada.sizeOf_spec": [],
     "TGLExt.ExpectationInput.E": [
       "propext",
       "Classical.choice",
@@ -86969,6 +91473,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockModularCoreInputR1.physical_dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectro_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -87060,6 +91569,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEntrada_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.Letter._sizeOf_1": [],
     "K07.TowerWedge.wedgeAlgebra": [
       "propext",
@@ -87130,6 +91644,10 @@
     "_private.TGLExt.F1Fecho394.CanonicalFockRegularGNSR9.0.F1Fecho.CanonicalFockRegularGNS.group_product_star": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorTransforma._proof_1_10": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.ImportedSQ.UF.eq_1": [
@@ -87225,6 +91743,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.fecho_rank_eq_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TorsionShearDecay.shear_never_zero_at_finite_time": [
       "propext",
       "Classical.choice",
@@ -87242,6 +91765,7 @@
     ],
     "TGLExt.ResJudicata": [],
     "Codex.IndependentFactors.pairBit": [],
+    "TGLExt.BootstrapLowLiteralShift.lowCNF": [],
     "F1Fecho.OrbitalSpatial.spatialPart_boost_time": [
       "propext",
       "Classical.choice",
@@ -87282,6 +91806,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AMaquinaVerifica.stkDe.match_1.eq_6": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB.ctorIdx": [],
     "_private.TGLExt.DesafioNaFitaOriginal.0.Codex.FixedChallenge.fixedRun.match_3.eq_2": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.nativeTopologicalSpace": [
       "propext",
@@ -87293,9 +91818,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_o_custo_sobe_no_passo_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.maximallyMixed._proof_1": [
       "propext"
     ],
+    "TGLExt.BootstrapChoiceShift.oMelhorDe_shift_of_scores.match_1_1": [],
     "TGLExt.markov_weight_eD._simp_1_4": [
       "propext"
     ],
@@ -87411,6 +91942,11 @@
       "Quot.sound"
     ],
     "TGLExt.Trinity.Veredito.recOn": [],
+    "TGLExt.BootstrapFamilyPrefixScores.return_score_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonMatrix.angFamily_star._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -87537,6 +92073,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockWeightCompletion.scalarWeightGNSEmbedding._proof_17": [
       "propext",
       "Classical.choice",
@@ -87612,6 +92153,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.returnWeight_eq_oQueSou": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.cofinal_regulator_supremum": [
       "propext",
       "Classical.choice",
@@ -87628,6 +92174,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ALeituraCorrespondente.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_3.eq_1": [],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_1.eq_1": [],
     "ChatgptAudit.Horizons045.finiteSiteUnitary": [
       "propext",
       "Classical.choice",
@@ -87639,6 +92186,11 @@
       "Quot.sound"
     ],
     "Codex.IndependentBlocks.localRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_15": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -87747,7 +92299,13 @@
     "ChatgptAudit.PolarPeriod016.polar_period_scale._simp_1_5": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_1.splitter": [],
     "TGLV350.Regular.scalarPhaseVariational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_xor_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -87831,6 +92389,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp": [],
     "TGLV350.Regular.ScalarRightAdjointPair.casesOn": [
       "propext",
       "Classical.choice",
@@ -87851,12 +92410,23 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.save_step_from_retorno_label_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoRamoDecideSome.eq_1": [],
     "TGLExt.fair_superposition_selects_forty_five": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.T1CompostoFinito.fixo_sse_entradas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Codex.LeituraBeta.normalizedSum.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -87874,6 +92444,7 @@
     ],
     "Codex.IndependentFactors.blockBits.eq_2": [],
     "Codex.FreeSeparator.traverse.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaPonto": [],
     "F1Fecho.OrbitalScreen.circularH1": [
       "propext",
       "Classical.choice",
@@ -87881,6 +92452,11 @@
     ],
     "TGLExt.OIgual.K_trans._simp_1_4": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillAuxM_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "IALD.PsiBitNaFronteira.instReprLetter.repr.match_1": [],
     "TGLExt.the_unread_image_is_not_the_absolute_zero": [],
@@ -87897,6 +92473,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.correrE._sunfold": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.modularLocalState.eq_1": [
       "propext",
       "Classical.choice",
@@ -87909,6 +92489,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarCommutantSandwichPair._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellBetaClock.bellReading.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -87968,6 +92553,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep._sparseCasesOn_5": [
+      "propext"
+    ],
     "TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_11": [
       "propext",
       "Classical.choice",
@@ -88005,6 +92593,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AFasesDaMaquina.0.TGLExt.AFasesDaMaquina.cfgStacks.match_1.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.controleSaveRetorno.eq_1": [],
     "TGLV350.Regular.selfadjointVectorSubmodule_le_fixed": [
       "propext",
       "Classical.choice",
@@ -88053,6 +92642,10 @@
     "TGLExt.kStd_null._simp_1_2": [
       "propext"
     ],
+    "TGLExt.FamilyMergeIdentity.zero_identity_selected": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.the_old_decision_statement_holds_for_any_proposition": [
       "propext",
       "Classical.choice",
@@ -88068,6 +92661,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawCNFAt_shiftRaw4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraDecide_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBitTransforma.sizeOf_spec": [],
     "IALD.CadeiasDeBolsas.rows.eq_def": [
       "propext"
     ],
@@ -88079,18 +92682,38 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.weightedRead_duplicate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ATetelestaiNaTM2.satisfazivel_iff_satcru": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedFisher.SelectedProbabilityData.mk": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.CopiadorEImpostor.o_juizo_nao_sai_so_da_pagina": [],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStepShift.liftReadResult.match_1.eq_1": [],
+    "TGLExt.BootstrapFamilyShift.shiftFin4.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightMultiplicationGraph_complete": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Observable035.orbit_mem_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OFechoDoCampo.passoDePropagacao.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -88182,6 +92805,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.maskRed": [],
     "TGLExt.Trinity.a_carga_se_manifesta_como_expoente._simp_1_5": [
       "propext"
     ],
@@ -88214,6 +92838,11 @@
       "Quot.sound"
     ],
     "F1Rede.CanonicalWedge.WA._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.APodaFechaOContorno.limpasDe.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -88314,6 +92943,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeBootstrap.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockWeightModularFlow.scalarTomitaImaginaryPower_zero": [
       "propext",
       "Classical.choice",
@@ -88325,6 +92959,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowPrefixShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "TGLExt.DualScalingData.theta": [
       "propext",
       "Classical.choice",
@@ -88454,6 +93089,7 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.roundTrip.match_1": [],
+    "TGLExt.BootstrapTM2Realization.zeroCells.eq_1": [],
     "ChatgptAudit.Flow019.vector_partial_of_derivative": [
       "propext",
       "Classical.choice",
@@ -88522,6 +93158,11 @@
     ],
     "_private.TGLExt.ConsultaPonderada.0.Codex.WeightedQueries.readReal.match_1.eq_1": [],
     "IALD.FitaComCusto.Registers._sizeOf_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransforma_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Commutation032.instNormedAlgebraRatContinuousLinearMapComplexIdTowerHilbert._proof_1": [
       "propext",
       "Classical.choice",
@@ -88546,6 +93187,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivM": [],
     "TGLExt.PonteDaEscalaDual.embed_equivariant": [
       "propext",
       "Classical.choice",
@@ -88620,7 +93262,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_xorMascara_par": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.frobOrtho_mul_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_9": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -88702,6 +93354,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ChainTape.tab": [],
     "TGLExt.ContratoQGv31.ProbeResidual.responseOf": [
       "propext",
@@ -88763,6 +93425,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.identity_flow_not_kms_finite'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_8": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -88926,6 +93593,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorA.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.distinguishing_reading_iff": [
       "propext",
       "Classical.choice",
@@ -88957,6 +93628,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits._unsafe_rec": [
+      "propext"
     ],
     "ChatgptAudit.coordinate_curvature_metric_skew": [
       "propext",
@@ -89013,6 +93687,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.sinal": [],
     "F1Fecho.WeylFlow.restrictAutomorphism._proof_18": [
       "propext",
       "Classical.choice",
@@ -89113,6 +93788,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.rec": [],
     "TGLExt.Verdade.NamedIdentity.mk": [
       "propext",
       "Classical.choice",
@@ -89177,6 +93853,7 @@
       "Quot.sound"
     ],
     "TGLExt.APonteAoTM2.Simbolo._sizeOf_inst": [],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.lido": [],
     "TGLExt.epsTT3": [
       "propext",
       "Classical.choice",
@@ -89208,6 +93885,11 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Tape.mk._flat_ctor": [],
+    "TGLExt.BootstrapFamilyContext.ac_bd_contexts_are_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ParNaFaceDeFock.polS.eq_1": [
       "propext",
       "Classical.choice",
@@ -89259,6 +93941,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restauraPonto_lista_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.omega_not_tracial": [
       "propext",
       "Classical.choice",
@@ -89282,6 +93969,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_2": [],
     "TGLV350.Regular.scalarGaussianGNSMap._proof_4": [
       "propext",
       "Classical.choice",
@@ -89651,6 +94339,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoRestoreFrames": [],
     "TGLExt.CartanTracialSupplier.gradient_supplier_antisymmetric_part_zero": [
       "propext",
       "Classical.choice",
@@ -89665,6 +94354,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk.noConfusion": [],
     "F1Fecho.RegularScalarGNSRepresentation.scalarGNSRepresentation._proof_9": [
       "propext",
       "Classical.choice",
@@ -89923,6 +94613,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.Exponential.coefficient._proof_4": [
       "propext",
       "Classical.choice",
@@ -89945,6 +94640,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellFormulaInscription.BellIndex": [],
     "TGLExt.PonteDaMassa.massa_no_um_posto": [
       "propext",
       "Classical.choice",
@@ -90052,6 +94748,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.betaEvolve.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CovariantTensor.pullLinear._proof_2": [
       "propext",
       "Classical.choice",
@@ -90116,6 +94817,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.familyPrefixCNF.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockActualInverseAdditivityR2.value_add": [
       "propext",
       "Classical.choice",
@@ -90177,6 +94882,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passoReduzir_bit_aceso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Geometry056.oneParameterGram": [
       "propext",
       "Classical.choice",
@@ -90211,6 +94921,7 @@
     "ChatgptAudit.Cost054.local_modular_cost_symmetric._simp_1_7": [
       "propext"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.eq_1": [],
     "TGLExt.AfinacaoDasCordas.tower_returns_at_the_period._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -90244,6 +94955,10 @@
     "F1Fecho.RapidityPolynomial.mode_mul": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.scanBudget_le._proof_1_4": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.WignerRapidityMeasure016.shellMomentum_covers_shell": [
@@ -90317,6 +95032,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_3.eq_3": [],
     "ChatgptAudit.WignerRapidityMeasure016.stateDensityMeasure_finite": [
       "propext",
       "Classical.choice",
@@ -90581,6 +95297,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "TGLExt.PsionCanto.lightOp_apply": [
       "propext",
       "Classical.choice",
@@ -90591,11 +95308,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.match_1.splitter": [],
+    "TGLExt.BootstrapTM2Realization.custoTerminal_livro_alcancavel_le._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ImportedSQ.lightDelta.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.noConfusionType": [],
     "ChatgptAudit.Flow020.flatConstructedResidual.congr_simp": [
       "propext",
       "Classical.choice",
@@ -90706,6 +95430,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_12": [],
     "TGLExt.threeLocks_ker_ne_bot_of_witness": [
       "propext",
       "Classical.choice",
@@ -90777,6 +95502,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_6": [],
     "Codex.CrossSelectors.negative": [],
     "Codex.FamilyHead.Reg.rec": [],
     "ChatgptAudit.Transport027.profile_gns_map_add": [
@@ -90809,6 +95535,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos.sizeOf_spec": [],
     "TGLV354.boundedPolar._proof_4": [
       "propext",
       "Classical.choice",
@@ -90819,6 +95546,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseB._proof_2": [],
     "_private.TGLExt.OFechoDoCampo.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_1": [],
     "TGLExt.IALDJones.orbit_add._abel_1_1": [
       "propext",
@@ -90872,6 +95600,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoTransformaPivoApagado.eq_1": [],
     "TGLV350.Regular.scalarGNSStarEmbedding_injective": [
       "propext",
       "Classical.choice",
@@ -90943,7 +95672,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_1.splitter": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.CopiadorEImpostor.primeiro": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBitTransforma": [],
     "ChatgptAudit.Profile026.siteAffinity.eq_1": [
       "propext",
       "Classical.choice",
@@ -90969,6 +95703,11 @@
       "Quot.sound"
     ],
     "F1Fecho.Antilinear.RemainingAnalyticInput.embedding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -91011,6 +95750,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.casesOn": [],
     "F1Fecho.CanonicalFockRegularRightGNS.scalarRegularRightProduct._proof_4": [
       "propext",
       "Classical.choice",
@@ -91057,6 +95797,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.replicate_append_cons": [],
+    "TGLExt.BootstrapLowPrefixShift.inserirEscalonado_lift_with_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.PsiBitNaFronteira.0.IALD.PsiBitNaFronteira.pairedAdvance.match_1.eq_2": [],
     "TGL.TransportData.JonesTowerData.casesOn": [
       "propext",
@@ -91084,12 +95830,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leEquacao.sizeOf_spec": [],
     "TGLExt.OFechoDoCampo.passoDePropagacaoEm._unsafe_rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.CruzamentosUniversais.Mode.first.elim": [],
+    "TGLExt.ACompletudeDaPoda.revisar._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ExplicitCache.Reaches.below.done": [],
     "Codex.FamilyHead.move._sparseCasesOn_1": [
       "propext"
@@ -91099,6 +95851,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.scanBudget.match_1": [],
     "IALD.CruzamentosUniversais.Mark.headerEnd": [],
     "ChatgptAudit.Geometry048.modular_period_image_eq": [
       "propext",
@@ -91263,6 +96016,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.eliminateIALD": [
+      "propext"
+    ],
     "F1Fecho.RegularScalarClosedTomita.scalarClosedGraph_add": [
       "propext",
       "Classical.choice",
@@ -91382,6 +96138,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraTrab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.InfiniteLimitControl.scalar_pointwise_limit": [
       "propext",
       "Classical.choice",
@@ -91389,6 +96150,11 @@
     ],
     "IALD.ParesIndependentes.instDecidableEqMask": [],
     "ChatgptAudit.Wave029.wave_first_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.configAt.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -91455,6 +96221,11 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.instDecidableEqCell.decEq._proof_6": [],
+    "TGLExt.BootstrapTM2Realization.restauraPontoUp_frame_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.SchwartzCutoff.residual_eventually_zero": [
       "propext",
       "Classical.choice",
@@ -91544,6 +96315,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq._proof_2": [],
     "TGLExt.modularHorizon._proof_3": [
       "propext",
       "Classical.choice",
@@ -91582,6 +96354,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.aud_attractor_state_has_full_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia.conduz": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -91819,9 +96596,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.lowCNF": [],
     "TGLExt.TheElementaryReason.identity": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.virar_shift_compatible": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Verdade.q_sq_add": [
@@ -91963,6 +96745,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaPonto.sizeOf_spec": [],
     "TGLV350.Regular.dualAmbient_zero": [
       "propext",
       "Classical.choice",
@@ -92068,6 +96851,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowIndex._proof_1": [],
     "TGLExt.instAddCommGroupTowerPre._proof_4": [
       "propext",
       "Classical.choice",
@@ -92176,6 +96960,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.proxyTypeEquiv": [],
     "TGLExt.OHabitanteDoNome.a_selecao_e_a_esperanca_condicional_classica": [
       "propext",
       "Classical.choice",
@@ -92331,9 +97116,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.eq_def": [],
     "_private.TGLExt.V350ScalarPairedMultiplicationGraph.0.TGLV350.Regular.pairedGraphFixed": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_17": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.genK": [
@@ -92458,6 +97248,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyTraceAccounting.firstSignalWithin_balance._proof_1_4": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.EquationOfTruth.ker_threeLocks._simp_1_4": [
       "propext"
     ],
@@ -92562,6 +97356,7 @@
     ],
     "IALD.CustoDaTabela.Mark.ctorElim": [],
     "Codex.SignProfile.instDecidableEqCell.decEq": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto.sizeOf_spec": [],
     "TGLExt.CommutationInput.rec": [
       "propext",
       "Classical.choice",
@@ -92594,6 +97389,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldStationarity.fecho_after_n_stable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.pencil_ricci_balance": [
       "propext",
       "Classical.choice",
@@ -92604,12 +97404,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.oneCommon": [
+      "propext",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.code._sunfold": [],
     "ChatgptAudit.UnitaryCalibration.negative_scale_identity._simp_1_4": [
       "propext"
     ],
     "_private.TGLExt.ChecagemHorn.0.Codex.HornResidual.parseProgram.match_4.splitter": [],
     "ChatgptAudit.Covariant053.double_flip_y_mem_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixStates.oEscalonado_pair_literals": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -92710,6 +97519,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB": [],
     "F1Fecho.GramExtension.Total._proof_1": [
       "propext",
       "Classical.choice",
@@ -92731,10 +97541,14 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Reg.rec": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoePonto.sizeOf_spec": [],
     "F1Fecho.WedgeLaplace.integrand_measurable": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reconstruction_absent_bit._simp_1_2": [
+      "propext"
     ],
     "TGLExt.OTempoEACauda.com_o_ciclo_de_uma_distincao_beta_sai_da_taxa._simp_1_2": [
       "propext"
@@ -92748,6 +97562,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.inserirAnotado.match_1.splitter": [],
     "TGLExt.TracialTorsion.riemann": [
       "propext",
       "Classical.choice",
@@ -92773,11 +97588,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.reduzirNova_lift_against_low._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGL.CoreSupport.nameGaugeEquiv_symm": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified": [],
     "Codex.ExplicitCache.explicit_storage_cells": [
       "propext",
       "Classical.choice",
@@ -92905,6 +97725,10 @@
       "propext"
     ],
     "IALD.CruzamentosUniversais.Mark.clauseEnd.sizeOf_spec": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_9": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Profile026.relative_filter_self_adjoint": [
       "propext",
       "Classical.choice",
@@ -93000,6 +97824,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq._proof_2": [],
     "ChatgptAudit.LocalHorizonPencil._sizeOf_1": [
       "propext",
       "Classical.choice",
@@ -93117,6 +97942,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.splitter": [],
     "F1Fecho.CanonicalFockWeightDomain.HasFiniteScalarSquare._proof_7": [
       "propext",
       "Classical.choice",
@@ -93145,6 +97971,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaLivro_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CoberturaAfin.draw": [
       "propext",
       "Quot.sound"
@@ -93159,6 +97990,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_2": [],
     "TGLExt.ATensaoFundamental.lacoDaTensao.eq_1": [
       "propext",
       "Classical.choice",
@@ -93174,6 +98006,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.final_negative._simp_1_3": [
+      "propext"
+    ],
     "F1Fecho.GammaGraph.WA_denseRange": [
       "propext",
       "Classical.choice",
@@ -93185,6 +98020,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.gaussianProfile_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.trap2StateOne": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -93207,6 +98047,7 @@
     "ORDEM016.Photon.Contract.ContratoH2.unruh_is_kms._simp_1_1": [
       "propext"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_5.splitter": [],
     "TGLExt.every_expectation_on_the_periodic_tower_is_covariant": [
       "propext",
       "Classical.choice",
@@ -93327,6 +98168,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.mascaraDeLiteral_lowMask._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.ScalarRightAdjointPair": [
       "propext",
       "Classical.choice",
@@ -93417,6 +98262,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.DespachoDeReuso.0.Codex.ReuseDispatch.upgrade.match_1.eq_2": [],
+    "TGLExt.BootstrapFamilyPrefixStates.lowLiteral": [],
     "TGLV350.Regular.dualQuadratic_nonneg": [
       "propext",
       "Classical.choice",
@@ -93424,6 +98270,7 @@
     ],
     "PsiNetworks.Tape.Mode.seekRight.elim": [],
     "_private.TGLExt.AMaquinaTM2DaVerificacao.0.TGLExt.AMaquinaTM2DaVerificacao.Observed.mk._flat_ctor": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.proxyType": [],
     "ChatgptAudit.Heat041.optical_clausius_quartic_limit._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -93526,6 +98373,7 @@
     "TGLExt.PonteDaEscalaDual.lift_mass._simp_1_8": [
       "propext"
     ],
+    "TGLExt.OPassoFiel.descerGenerico.eq_1": [],
     "ChatgptAudit.Unitary022.correlated_extension_adjoint": [
       "propext",
       "Classical.choice",
@@ -93561,6 +98409,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.celulas": [],
     "TGLExt.ATensaoFundamental.lacoDaTensao._unsafe_rec": [
       "propext",
       "Classical.choice",
@@ -93734,6 +98583,11 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Letter.ctorElimType": [],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_filter_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonMatrix.sourceG.eq_1": [
       "propext",
       "Classical.choice",
@@ -93883,6 +98737,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ODentroOuMorto.aCorrida.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_pruning_threshold_is_the_reflection_amplitude": [
       "propext",
       "Classical.choice",
@@ -93897,6 +98756,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave.match_1": [
+      "propext"
     ],
     "TGLExt.ADirecaoEDado.tamanhoDoDado": [
       "propext",
@@ -93925,6 +98787,11 @@
     ],
     "Codex.CrossSelectors.joint_read._simp_1_5": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.OSolverGF2.inserirEscalonado.eq_1": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Clock040.entropy_clock_ratio_correction._simp_1_3": [
@@ -94010,6 +98877,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.extend_a": [
       "propext",
       "Quot.sound"
@@ -94049,6 +98921,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.BootstrapReadStep.executeRead.match_1.eq_1": [],
     "TGLV350.Regular.scalarHomogeneousRightProduct._proof_11": [
       "propext",
       "Classical.choice",
@@ -94067,6 +98940,10 @@
     "TGLV350.Regular.scalarCommutant_rightBounded_approximation": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.familyPrefixCNF._proof_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarClosedTomita._proof_2": [
@@ -94190,6 +99067,10 @@
     "TGLExt.ImportedSQ.MaxwellCertificate._sizeOf_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.e1_bat": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.FamilyHead.Addr.casesOn": [],
@@ -94336,6 +99217,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_5": [],
     "F1Fecho.CanonicalFockWeightModularFlow.scalarTomitaImaginaryPower._proof_6": [
       "propext",
       "Classical.choice",
@@ -94347,6 +99229,11 @@
       "Quot.sound"
     ],
     "F1Fecho.OrbitalScreen.inverseChart_reflect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.eq_def": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -94498,6 +99385,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_decidePivo_b0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FreeSeparator.Reg": [],
     "_private.TGLExt.PrecisaoDaChave.0.Codex.DenseAngle.unit_size": [
       "propext",
@@ -94631,6 +99523,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTrab": [],
     "F1Fecho.CanonicalFockRightAverage.scalarWeightRightRegularization._proof_16": [
       "propext",
       "Classical.choice",
@@ -94696,6 +99589,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.pivNaPilha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.Mark.sign.sizeOf_spec": [],
     "TGLExt.right_commutes_with_left": [
       "propext",
@@ -94757,6 +99655,11 @@
       "Quot.sound"
     ],
     "TGLExt.OCampoFalaPrimeiro.a_medida_o_campo_primeiro_ecoa_na_fofa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.liftConfigOuter.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -94906,6 +99809,11 @@
       "Quot.sound"
     ],
     "DiamondConformalCurrent.symmetric_contraction._simp_1_1": [],
+    "TGLExt.BootstrapFamilyPrefixStates.reduzir_literal_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.step.match_1": [
       "propext"
     ],
@@ -94933,6 +99841,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.splitter": [],
     "IALD.RotulosAfins.readWord.eq_def": [],
     "TGLExt.TorcaoNaOndaPlana.os_dois_caminhos_dao_o_mesmo_ricci": [
       "propext",
@@ -94977,6 +99886,10 @@
     "ChatgptAudit.Quartic037.quartic_log_two_bounds": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.raw_family_summary_distinct._proof_1_2": [
+      "propext",
       "Quot.sound"
     ],
     "F1Rede.CanonicalWedge.TW_positive": [
@@ -95065,6 +99978,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.rootMinus": [
       "propext",
       "Classical.choice",
@@ -95096,8 +100014,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACotaDaPoda.pesoDaPoda.match_1.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosCompartilhados.slack.eq_1": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDoubleCutR2.0.F1Fecho.CanonicalFockActualDoubleCutR2.nativeNormedAddCommGroup._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.processaAnotado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -95141,6 +100069,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta": [],
     "ChatgptAudit.Screen013.NormalizedNullFrame": [
       "propext",
       "Classical.choice",
@@ -95194,6 +100123,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.ctorElimType": [],
     "Codex.BranchPresence.scanPairs": [],
     "TGLExt.ABateriaDaParedeN4b.n4_7": [
       "propext",
@@ -95246,6 +100176,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp.sizeOf_spec": [],
     "ChatgptAudit.NullScreenAt.rec": [
       "propext",
       "Classical.choice",
@@ -95378,6 +100314,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.liftRecord.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.FitaComCusto.Machine._sizeOf_1": [],
     "TGLV350.Regular.partialOperatorSquare_domain_iff": [
       "propext",
@@ -95454,6 +100394,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.noConfusion": [],
     "TGLV350.StrongIntegral.Family.mk.inj": [
       "propext",
       "Classical.choice",
@@ -95508,6 +100449,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.serve_flip_prefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.PsiBitNaFronteira.encode.eq_3": [],
     "ChatgptAudit.Transport027.profileEigenvector": [
       "propext",
@@ -95552,7 +100498,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits.eq_def": [
+      "propext"
+    ],
     "TGLExt.Reconstrucao.decode._sunfold": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_5": [],
     "TGLExt.CopiadorEImpostor.a_copia_mantem_o_pacote_legitimo": [],
     "TGLExt.ADualidade.xorComb_un": [
       "propext",
@@ -95585,6 +100535,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.livro.sizeOf_spec": [],
     "TGLExt.the_failed_denial_names_the_witness": [],
     "IALD.ParesIndependentes.insert_spec": [
       "propext",
@@ -95613,6 +100564,11 @@
     ],
     "IALD.TrabalhoPorCorte.selectRows.eq_2": [],
     "TGLExt.emergence_zero_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_psibit_le_sem_perda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -95718,6 +100674,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.livro": [],
     "IALD.CompilaHornNaFita.Cfg._sizeOf_inst": [],
     "TGLExt.EquationOfTruth.penalty._proof_5": [
       "propext",
@@ -95729,6 +100686,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_5": [],
     "F1Fecho.PhysicalFockNet.weyl_generator_mem": [
       "propext",
       "Classical.choice",
@@ -95800,6 +100758,12 @@
     ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.xorRows.match_1.eq_1": [
       "propext"
+    ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_1.splitter": [],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.a_fronteira": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.CocycleRealization.geometric_site_reading_summable": [
       "propext",
@@ -95921,10 +100885,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyInitialField.literalImplicada_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ReuseReader.delayedEdges._f": [
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.enumList": [],
     "TGLExt.hidden_kernel_not_in_the_wedge_algebra": [
       "propext",
       "Classical.choice",
@@ -95969,6 +100939,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoTransformaPivoAceso": [],
     "TGLExt.ModularRealizationCertificate.J": [
       "propext",
       "Classical.choice",
@@ -96051,6 +101022,11 @@
     ],
     "Codex.NamedWire.compareCells.eq_3": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsInside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "PsiNetworks.Tape.Letter.first.noConfusion": [],
     "TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_1": [
@@ -96160,6 +101136,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.splitter": [],
     "ChatgptAudit.MetricVariation.levi_civita_metric_first_variation": [
       "propext",
       "Classical.choice",
@@ -96183,6 +101160,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.eq_2": [],
     "Codex.SecondRead.Bits._sizeOf_inst": [],
     "ChatgptAudit.CocycleRealization.towerConfiguration._f": [
       "propext",
@@ -96269,15 +101247,26 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.embedSaveStacks.match_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ClosedTomitaOperator.Input.ctorIdx": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.noConfusionType": [],
     "TGLExt.RetaDeLuz.L2R._proof_1": [
       "propext"
     ],
     "TGLExt.V350Continuous.factorFlow._proof_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitPivo_de_nenhuma_posicao_acesa": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -96323,21 +101312,36 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.aEscalonadora.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.normalizedDualCut._proof_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.scanBudget._unsafe_rec": [
+      "propext"
+    ],
     "TGLExt.APonteAoTM2.comprimento_quadratico._proof_1_2": [
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leTransforma": [],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.eq_3": [],
     "ORDEM016.Photon.Contract.curvedFrame_fiducial_not_modular": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.LeitorDaFormula.eliminate_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.first_book_marks_c": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -96452,6 +101456,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.portasLimpas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.quantumOrbitPairing._proof_1": [
       "propext",
       "Classical.choice",
@@ -96526,6 +101535,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaPivo": [],
     "_private.TGLExt.TestemunhaEstatica.0.TGLExt.TestemunhaEstatica.bsign.match_1.splitter": [
       "propext"
     ],
@@ -96578,6 +101588,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "TGLExt.TheVerbSelectsTheAction.sigma1.eq_1": [
       "propext",
@@ -96708,6 +101721,11 @@
       "Quot.sound"
     ],
     "Codex.IndependentFactors.separated._unsafe_rec": [],
+    "TGLExt.BootstrapFamilyDoorAdmissions.full_AC_field_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Optical043.opticalLongitudinalCorrection": [
       "propext",
       "Classical.choice",
@@ -96879,8 +101897,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_1.splitter": [],
     "ChatgptAudit.KMSStrip016.kms_rescale_existing._simp_1_6": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_descarta_auxPivots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.Orbit052.quantumOrbitForm._proof_7": [
       "propext",
@@ -96909,6 +101933,7 @@
     "IALD.PsiBitNaFronteira.accepts_encode": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaPivo.elim": [],
     "F1Fecho.MaxwellLocalization.localized._proof_2": [
       "propext",
       "Classical.choice",
@@ -96927,6 +101952,10 @@
     "PsiNetworks.Tape.Cell.recOn": [],
     "F1Fecho.CanonicalFockCoefficientGraphEquality.realGNSGraph._proof_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.zeroCells_encodePoint": [
+      "propext",
+      "Quot.sound"
     ],
     "ChatgptAudit.ScreenMetric016.screenMetric_gauge": [
       "propext",
@@ -97034,6 +102063,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instReprCell.repr.match_1": [],
+    "TGLExt.BootstrapTraceToReturn.readRun_first_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APodaFechaOContorno.mesmaLiteral": [],
     "TGLExt.QuedaSemGeometria.the_fall_is_a_loss_of_measure": [
       "propext",
@@ -97083,6 +102117,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.saida.sizeOf_spec": [],
     "ChatgptAudit.RelativePhase.reference_amplitude": [
       "propext",
       "Classical.choice",
@@ -97137,6 +102172,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "MergeReadingRetraction.retractSummary_stable": [
+      "propext"
     ],
     "F1Fecho.MaxwellGlobal.globalCoefficient._proof_1": [
       "propext"
@@ -97194,6 +102232,11 @@
     ],
     "Codex.FastScan.Machine.ctorIdx": [],
     "TGLExt.TheFlowLawD1a.register": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellIdentityTransport.duplicated_uniform_fin2_eq_bellVec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -97262,6 +102305,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorTransforma.elim": [],
     "TGLExt.APonteDoDecisor.satNaFitaLocal_da_casa._simp_1_1": [
       "propext"
     ],
@@ -97320,6 +102364,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.ScalarRightAdjointPair.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reducedState": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -97399,11 +102448,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.descent_at_a_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.ContratoH3.casesOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos.sizeOf_spec": [],
     "Codex.SinglePhase.Machine.halt.sizeOf_spec": [],
     "ChatgptAudit.periodAverageVector._proof_1": [
       "propext",
@@ -97411,6 +102466,7 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.step.match_1": [],
+    "TGLExt.BootstrapReadStep.readStep.match_8": [],
     "ChatgptAudit.Collapse057.towerReduction": [
       "propext",
       "Classical.choice",
@@ -97422,6 +102478,7 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Rank.many.elim": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_12": [],
     "F1Fecho.HalfModularStrip.moment_integrable": [
       "propext",
       "Classical.choice",
@@ -97468,6 +102525,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cost054.finiteModularEnergy": [
       "propext",
       "Classical.choice",
@@ -97483,6 +102545,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_1.eq_1": [],
     "ChatgptAudit.Teleological016.teleological_pair_unique": [
       "propext",
       "Classical.choice",
@@ -97496,6 +102559,11 @@
     ],
     "IALD.FitaComCusto.Mark.ban.elim": [],
     "F1Fecho.SpacetimeLorentz.angular_inverse_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OFechoDoCampo.reducaoLiteral.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -97721,6 +102789,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_xor_pivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkReuse.RemainingFockInput.mk.inj": [
       "propext",
       "Classical.choice",
@@ -97756,6 +102829,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.lePonto.sizeOf_spec": [],
     "ChatgptAudit.LightRayCore016.instLocalLightRayGaussianOrthogonalityv22": [
       "propext",
       "Classical.choice",
@@ -97763,6 +102837,11 @@
     ],
     "Codex.TwoSweeps.Op": [],
     "TGLV350.Regular.normalizedDualCut_mono_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapParityShift.0.TGLExt.BootstrapParityShift.parityTerm": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -97882,6 +102961,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto.sizeOf_spec": [],
     "F1Fecho.PositiveRegularized.L_symmetric": [
       "propext",
       "Classical.choice",
@@ -97919,6 +102999,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save": [],
     "F1Fecho.CanonicalFockFullWeightStarCore.scalarWeightStarEmbedding._proof_3": [
       "propext",
       "Classical.choice",
@@ -98016,11 +103097,17 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.eliminatePair": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq.match_1": [],
     "_private.TGLExt.ClausulaComoResposta.0.Codex.ClauseReply.transport._simp_1_5": [
       "propext",
       "Quot.sound"
     ],
     "TGLExt.IALDRhoStar.Delta.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.clause_comparison_budget": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -98058,6 +103145,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.V354RegularSusy.0.TGLV354.regularSupportProjection_operator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo.eq_def": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -98176,6 +103268,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b1.sizeOf_spec": [],
     "TGLExt.ContratoQGv31.ProbeResidual.NullSolution.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -98210,6 +103303,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.pontoConstruido_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.lightCone2_single_zero": [
       "propext",
       "Classical.choice",
@@ -98240,6 +103338,10 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivV.elim": [],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "F1Fecho.ConcreteWeyl.R": [
       "propext",
@@ -98327,6 +103429,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.proxyType": [],
     "Codex.CrossSelectors.obstruction.eq_1": [
       "propext",
       "Quot.sound"
@@ -98372,6 +103475,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.paraCNF_eq_rawCNFAt": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_5": [
       "propext"
     ],
@@ -98386,6 +103493,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGNSCutMap._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefix_at_A_propagates_C": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -98435,6 +103547,11 @@
     ],
     "PsiNetworks.Tape.left.match_1": [],
     "TGLV350.Regular.scalarCommutantSandwichPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseSave": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -98510,6 +103627,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.valRed.sizeOf_spec": [],
     "TGLExt.schwarzschild_class_implies_vacuum._simp_1_7": [
       "propext"
     ],
@@ -98657,6 +103775,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.Antilinear.diagonalAntiFun._proof_1": [
       "propext",
       "Classical.choice",
@@ -98715,6 +103838,7 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Reg.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro.sizeOf_spec": [],
     "TGLV350.Regular.regularOrbitCut_integrable": [
       "propext",
       "Classical.choice",
@@ -98771,6 +103895,7 @@
     "IALD.CruzamentosUniversais.step": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_1": [],
     "TGLExt.MontagemDasGamas.soma_normalizada_sobre_as_permutacoes_e_chi": [
       "propext",
       "Classical.choice",
@@ -98797,6 +103922,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.SelectedGeometry.selected_source_is_read_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.TerminalBlockOutputsInTime": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -98836,6 +103966,11 @@
       "Quot.sound"
     ],
     "Codex.HornCross.Rule.mk.inj": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.BondLocality.cutoffBracket.eq_1": [
       "propext",
       "Classical.choice",
@@ -98860,6 +103995,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2.elim": [],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.ReadState.recOn": [],
     "ChatgptAudit.coordinatePartial_mul": [
       "propext",
@@ -98917,6 +104053,11 @@
       "Quot.sound"
     ],
     "TGLExt.towerW.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -99032,6 +104173,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.rec": [],
     "IALD.FitaComCusto.allAllowed": [],
     "TGLExt.ParNaFaceDeFock.projPar._proof_4": [
       "propext",
@@ -99074,6 +104216,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.decodificaPivots_flatMap_encodePivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IdentidadeVerbal.frob_star": [
       "propext",
       "Classical.choice",
@@ -99084,6 +104231,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "TGLV350.Regular.scalarRightTomitaAdjointInput._proof_10": [
       "propext",
@@ -99295,6 +104445,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_as_hipoteses_da_descida_valem_na_subida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.GaussianL2Removal.regulator_tendsto": [
       "propext",
       "Classical.choice",
@@ -99311,6 +104466,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "TGLV350.Regular.dualFixedAffiliatedPositiveForm": [
       "propext",
       "Classical.choice",
@@ -99326,6 +104482,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.quadroEspectro.eq_1": [],
     "TGLExt.fiberFlip": [
       "propext",
       "Classical.choice",
@@ -99384,6 +104541,10 @@
       "Quot.sound"
     ],
     "TGLExt.NameInstrument.mk.noConfusion": [],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaSobe": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.reducingBicommutantLift_restrict": [
       "propext",
       "Classical.choice",
@@ -99447,6 +104608,11 @@
     ],
     "Codex.NamedTape.Reg.casesOn": [],
     "F1Fecho.CanonicalWedgeKMS.finitePairs._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasB": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -99573,6 +104739,10 @@
     "F1Fecho.OrbitalScreen.transportPhase": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.liftRecord.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGNSRepresentation._proof_4": [
@@ -99727,6 +104897,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.terminalChoicesWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Level.ctorElimType": [],
     "TGLV350.Regular.dualImplementer._proof_5": [
       "propext",
@@ -99801,6 +104976,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.holes": [],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLExt.Fundacao.the_climb_is_unbounded": [
       "propext",
       "Classical.choice",
@@ -99821,6 +104997,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified._sizeOf_1": [],
     "IALD.RedeComoCNF.joints._f": [],
     "TGLExt.TheFlowLawD1a.the_dissipation_law": [
       "propext",
@@ -99847,6 +105024,11 @@
       "Quot.sound"
     ],
     "TGLExt.Reconstrucao.solveByLetters": [],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.PrecisaoDaChave.0.Codex.DenseAngle.turn.match_1.eq_1": [],
     "ChatgptAudit.Aperiodic046.phaseAverage.eq_1": [
       "propext",
@@ -99892,6 +105074,11 @@
       "propext"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.instFintypeRotulo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -99953,6 +105140,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.entrada": [],
     "TGLExt.trace_faceZero_mul": [
       "propext",
       "Classical.choice",
@@ -99965,6 +105153,12 @@
     ],
     "TGLExt.AFitaEOIndice.a_fita_e_o_indice": [],
     "ChatgptAudit.Collapse057.QubitMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.conta.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.configTerminal.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -99997,6 +105191,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.noConfusionType": [],
     "F1Fecho.GenericRightTomitaResolvent.resolvent_commutes": [
       "propext",
       "Classical.choice",
@@ -100035,7 +105230,13 @@
     "_private.TGLExt.ODentroOuMorto.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.toCtorIdx": [],
     "IALD.FitaCruzada.available.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.restauraPontoSave_fecha._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixStates.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "ChatgptAudit.Flow016.firstOrderRemainder.eq_1": [
       "propext",
       "Classical.choice",
@@ -100147,6 +105348,11 @@
       "Quot.sound"
     ],
     "TGLExt.ProgrammerRule.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.restauraPontoSave_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.frobProj_apply_mem": [
       "propext",
       "Classical.choice",
@@ -100199,6 +105405,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.falha.elim": [],
     "IALD.GuardasNaFita.Machine.halt.noConfusion": [],
     "F1Fecho.Creation.Weyl_exponential_hasDerivAt._simp_1_2": [
       "propext",
@@ -100276,6 +105483,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.restauraEspectroUp_lista_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.QGClosureCertificateStrong.mk.inj": [
       "propext",
       "Classical.choice",
@@ -100311,7 +105523,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "TGLV350.Regular.scalarWeightSandwich._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BellDiagonalRead.correlated_diagonal_compression": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -100364,6 +105582,11 @@
     ],
     "F1Fecho.Antilinear.algebraicJ.match_1": [],
     "IALD.VerbTape.step.eq_10": [],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Flow016.c1GeodesicFlow._proof_1": [
       "propext",
       "Classical.choice",
@@ -100562,6 +105785,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivV": [],
     "TGLExt.Verdade.IALDTowerIdentity._proof_2": [
       "propext",
       "Classical.choice",
@@ -100644,6 +105868,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.LpIntervalTotality.closed_submodule_eq_top": [
       "propext",
       "Classical.choice",
@@ -100705,6 +105934,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.livro.sizeOf_spec": [],
     "ChatgptAudit.Unitary022.control_initial_normalized": [
       "propext",
       "Classical.choice",
@@ -100812,6 +106042,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ChainTape.join.eq_1": [],
     "ChatgptAudit.FLRW.SectorFluid.corrected_enthalpy._simp_1_1": [
       "propext",
@@ -100870,6 +106105,7 @@
     "TGLExt.ContratoQGv31.ContratoH2.no_point_spectrum._simp_1_2": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapVariableRenaming.0.List.filter.match_1.eq_1": [],
     "TGLExt.NameIsTheContent.if_one_equals_zero_everything_collapses": [],
     "TGLV350.Regular.RegularHilbert": [
       "propext",
@@ -100994,6 +106230,10 @@
     "Vinculo.Controles.o_deslocamento_nao_e_escalar": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.correrE_comp": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.instDecidableEqMode": [],
@@ -101241,6 +106481,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ctorIdx": [],
     "IALD.PsiBitNaFronteira.bits": [],
     "TGLExt.both_projections_live_outside_M": [
       "propext",
@@ -101288,6 +106529,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.eraseResult.eq_2": [],
     "Codex.OrthantRelation.Machine.noConfusionType": [],
     "IALD.CruzamentosUniversais.Mode.first": [],
     "Codex.ProjectionLimit.parity_partial_weights": [
@@ -101315,6 +106557,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.recOn": [],
     "F1Fecho.ExponentialLiftPositive.half_graph_exists": [
       "propext",
       "Classical.choice",
@@ -101401,6 +106644,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraAuxM_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualAmbient_real_smul": [
       "propext",
       "Classical.choice",
@@ -101410,6 +106658,11 @@
       "propext"
     ],
     "Codex.SecondRead.Bits.rec": [],
+    "TGLExt.BootstrapLiteralShift.retornoUtil_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.BosonicSectors.TensorHilbert": [
       "propext",
       "Classical.choice",
@@ -101428,6 +106681,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.codificaMascara.eq_1": [],
     "Codex.FamilyHead.Core.rec": [],
     "ChatgptAudit.chain_tail_intersection_iff": [
       "propext",
@@ -101583,6 +106837,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.coreCheck": [],
     "ChatgptAudit.CocycleRealization.digit_tail_summable": [
       "propext",
       "Classical.choice",
@@ -101701,6 +106956,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.casesOn": [],
     "F1Fecho.CanonicalFockGNSCovariance.conjugateLeft._proof_17": [
       "propext",
       "Classical.choice",
@@ -101782,6 +107038,7 @@
     "F1Fecho.MaxwellLocalization.nullShift._proof_1": [
       "propext"
     ],
+    "_private.TGLExt.FamilyPrefixScores.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.splitter": [],
     "F1Fecho.RegularL2Rescale.LH": [
       "propext",
       "Classical.choice",
@@ -101833,6 +107090,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk": [],
     "_private.TGLExt.TamanhoDoEco.0.Codex.NamedWire.compareCells.match_1.eq_2": [
       "propext"
     ],
@@ -101849,6 +107107,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularScalarClosedTomita.scalarClosedTomita_maps_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.processaAnotado.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -101881,6 +107144,7 @@
       "Quot.sound"
     ],
     "TGLExt.OrientedFace.Face._sizeOf_1": [],
+    "TGLExt.BootstrapReadStep.trap3StateOne.match_1": [],
     "TGLV350.Regular.scalarCutEmbedding_norm_sq": [
       "propext",
       "Classical.choice",
@@ -101907,6 +107171,11 @@
     ],
     "Codex.FreeSeparator.Move.recOn": [],
     "ChatgptAudit.WignerRapidityMeasure016.screenOne.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta_fim_apagado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -101978,7 +107247,13 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.FlagPair._sizeOf_1": [],
+    "_private.TGLExt.BootstrapTermination.0.PSigma.casesOn._arg_pusher": [],
     "TGLV350.Regular.dualOrbitRepresentation._proof_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.literalProibida_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -102007,6 +107282,11 @@
       "propext"
     ],
     "FiniteProductCandidate.EvenTriple.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_ciclo_pivo_apagado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -102352,6 +107632,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.ctorElimType": [],
     "_private.TGLExt.SimCompleta.0.TGLExt.SimTM2.clauseCost.eq_1": [
       "propext"
     ],
@@ -102371,6 +107652,11 @@
       "Quot.sound"
     ],
     "TGLExt.ModularRealizationCertificate.noConfusionType": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.zero_cost_positive": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -102395,6 +107681,10 @@
     "ChatgptAudit.Coherent023.covectorStressField.eq_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.finTM2_step_eq_none_iff_label_none_probe": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.ADescidaPinada.EquacaoEspectral.eixo": [],
@@ -102589,6 +107879,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaFrames_exato._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.SharedReader.readPlan._sunfold": [
       "propext",
       "Classical.choice",
@@ -102630,10 +107924,16 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.instDecidableEqPhase.decEq._proof_7": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_3": [],
     "TGLV350.Regular.dualRealQuadratic_mono._simp_1_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.correrE.eq_def": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.Registers.rec": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.decidePivo": [],
     "ChatgptAudit.controlConformalMetric": [
       "propext",
       "Classical.choice",
@@ -102668,6 +107968,11 @@
     ],
     "ChatgptAudit.UVScope016.MetricOperatorRoute.covariant": [],
     "ChatgptAudit.UnboundedTransform016.NormalizedGraphWitness.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.ramo_decidePivo_none": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -102710,6 +108015,7 @@
     ],
     "IALD.FitaCruzada.Registers.mk.sizeOf_spec": [],
     "IALD.VerbTape.test.eq_1": [],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_1": [],
     "F1Fecho.GenericSymplecticSpan.swap_zero": [
       "propext",
       "Classical.choice",
@@ -102804,6 +108110,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteCoordinates.SmoothCoordinateChange.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_stack_frame_length_le_n": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103153,6 +108464,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaPivo_xor_ticks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarPairedMultiplicationVector._proof_2": [
       "propext",
       "Classical.choice",
@@ -103236,8 +108552,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
+    ],
     "Codex.CrossedPairCut.crossed_signed_bound._simp_1_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldStationarity.field_stopped_after_rank_budget._proof_1_2": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.TransportedCornerFamily.mk._flat_ctor": [
@@ -103290,6 +108614,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leEquacao": [],
     "TGLV350.Regular.antiunitaryConjugate_mul": [
       "propext",
       "Classical.choice",
@@ -103316,6 +108641,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.scanBudget.match_1.eq_2": [],
     "_private.TGLExt.ParesIndependentes.0.IALD.ParesIndependentes.run.match_1.eq_1": [],
     "ChatgptAudit.EmptyImport016.nullDir_ne_zero": [
       "propext",
@@ -103332,6 +108658,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockCyclicTraceCompletionR3.0.F1Fecho.CanonicalFockCyclicTraceCompletionR3.ambient_dual_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyBaseRead.base_read_false": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103415,6 +108746,7 @@
       "Quot.sound"
     ],
     "TGLExt.falsehood_is_the_whole_frontier": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.saida.sizeOf_spec": [],
     "ChatgptAudit.geometric_einstein_equation_from_ricci_null_balance": [
       "propext",
       "Classical.choice",
@@ -103495,7 +108827,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowIndex_ne": [],
     "IALD.VerbTape.Config.rewind.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPontosSalvos_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.concrete_corner_fires": [
       "propext",
       "Classical.choice",
@@ -103592,6 +108930,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_1": [
+      "propext"
+    ],
     "TGLExt.AMaquinaVerifica.stkDe.eq_4": [
       "propext",
       "Classical.choice",
@@ -103628,6 +108969,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyDoorAdmissions.door_C_not_condemned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_4": [
       "propext"
     ],
@@ -103647,6 +108994,11 @@
       "Quot.sound"
     ],
     "TGLExt.RuleContinuousMotor.actual_flow_semigroup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeInputPhase": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103681,6 +109033,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Teleological016.weightedTail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.campoCondena_lowCNF_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103720,6 +109077,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_1.splitter": [],
     "TGLExt.TransportedCornerFamily.mk.injEq": [
       "propext",
       "Classical.choice",
@@ -103749,6 +109107,11 @@
       "propext"
     ],
     "ChatgptAudit.UnboundedTransform016.selfadjoint_formal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.polynomial_eventually_le_two_pow": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103862,6 +109225,11 @@
       "Quot.sound"
     ],
     "TGLExt.TraducaoTuring.Literal.ctorIdx": [],
+    "TGLExt.BootstrapFamilyDoorAdmissions.full_BD_field_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AVerificadoraTM2.EstadoV.mk._flat_ctor": [],
     "TGLExt.prodL2CongrLI_snd": [
       "propext",
@@ -103909,6 +109277,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.initial_nonterminal_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Flow016.LipschitzLocalFlow.mk.inj": [
       "propext",
       "Classical.choice",
@@ -103925,6 +109298,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularSpectralCoreRange.projection_commutes_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -103964,6 +109342,7 @@
       "propext"
     ],
     "IALD.ParesIndependentes.inputPass": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.inserePivo.elim": [],
     "IALD.LeitorDaFormula.solve": [
       "propext"
     ],
@@ -103998,6 +109377,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.WedgeNetFiniteDiamond.diamond_coordinate_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.closed_record_beta_weight_le": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -104050,6 +109434,10 @@
     "ChatgptAudit.GeneralLinearized.pd_pd_mul_const_smooth": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.correr_label_none_unified": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.IALDGraviton.halfNat_center_trace_one": [
@@ -104143,6 +109531,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readRun_preserves_reducedState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.Reconstrucao.0.TGLExt.Reconstrucao.decode.match_1.eq_2": [],
     "TGLV350.Regular.scalarRightAdjointPair_mul._proof_2": [
       "propext",
@@ -104204,6 +109597,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixStates.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "TGLV350.Regular.shiftCharacterAverage.congr_simp": [
       "propext",
       "Classical.choice",
@@ -104406,6 +109800,7 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.idTable.eq_1": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaValor.sizeOf_spec": [],
     "TGLV350.Regular.scalarWeightRightRegularization._proof_16": [
       "propext",
       "Classical.choice",
@@ -104431,6 +109826,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB": [],
     "ChatgptAudit.NullRay016.expansion_along": [
       "propext",
       "Classical.choice",
@@ -104492,6 +109888,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ofNat": [],
     "TGL.FiniteThreeLocks.ker_H3L_eq_threeLocks._simp_1_1": [
       "propext",
       "Quot.sound"
@@ -104507,6 +109904,11 @@
       "Quot.sound"
     ],
     "ModularDephasingBridge.erased_remainder_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reconstruction_absent_bit": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -104778,6 +110180,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyInitialField.familyRaw_binary": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.SecondRead.instDecidableEqBits.decEq.match_1": [],
     "ChatgptAudit.Flow018.congruence_base_mem": [
       "propext",
@@ -104919,6 +110325,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "TGLExt.ImportedSQ.lightH3v32._proof_1": [
       "propext",
@@ -105150,6 +110559,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.noConfusion": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.nativeTopologicalSpace": [
       "propext",
       "Classical.choice",
@@ -105189,6 +110599,8 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AContagemDaTensao.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.achouApos": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM.sizeOf_spec": [],
     "F1Fecho.SpacetimeLorentz.lorentzEquiv": [
       "propext",
       "Classical.choice",
@@ -105202,6 +110614,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk.inj": [],
+    "TGLExt.BootstrapFieldStationarity.field_stopped_after_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Completion042.mixedPoint": [
       "propext",
       "Classical.choice",
@@ -105211,6 +110629,11 @@
       "propext"
     ],
     "TGLExt.the_import_alone_concludes_nothing": [],
+    "TGLExt.BootstrapReadStep.costTrace._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteAoTM2.Simbolo.sep.elim": [],
     "TGLExt.PIgualNP.Problema.casesOn": [
       "propext",
@@ -105267,7 +110690,23 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPonto_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleTerminal.match_5": [],
     "TGLExt.kStd_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellIdentityTransport.duplicate_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.recOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -105281,6 +110720,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "ChatgptAudit.Heat041.opticalHeatFlux": [
       "propext",
@@ -105351,6 +110793,11 @@
     ],
     "TGLExt.AVerificadoraTM2.correr": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.DegenerateLightReader.estadoDaFormula": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.qKappa": [
@@ -105478,6 +110925,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b0.sizeOf_spec": [],
     "IALD.CadeiasDeBolsas.feasibleStep": [
       "propext"
     ],
@@ -105576,6 +111024,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.lowClause": [],
     "F1Fecho.Exponential.weight": [
       "propext",
       "Classical.choice",
@@ -105632,6 +111081,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.regularMinimalLock._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaPivo_semxor_auxPivM": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -105707,6 +111161,11 @@
       "propext"
     ],
     "Codex.OrthantRelation.Symbol": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CustoDaBuscaLiteral.0.Codex.LiteralSearchCost.hard.match_1.splitter": [],
     "TGLV350.Regular.scalarGaussianRightAdjointPair._proof_16": [
       "propext",
@@ -105863,6 +111322,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.pocoServe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.TwoSweeps.delimiterNext": [
       "propext"
     ],
@@ -105878,6 +111342,7 @@
     ],
     "TGLExt.ADescidaComEspectro.EstadoDescida": [],
     "Codex.NamedTape.flags.eq_1": [],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_5": [],
     "TGLExt.identities_travel_by_density": [
       "propext",
       "Classical.choice",
@@ -105974,7 +111439,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.entrada": [],
     "Codex.InscriptionWire.Rx._sizeOf_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.livro.elim": [],
     "TGLExt.TimeGravitonMatrix.C_unitary._simp_1_10": [
       "propext",
       "Classical.choice",
@@ -106048,6 +111515,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.ofNat_ctorIdx": [],
     "Codex.CachedDispatch.word.match_1": [],
     "F1Fecho.TensorL2.Vector": [
       "propext",
@@ -106123,6 +111591,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.JointCovariance.frameCovectors.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.embedTerminal_haltList_probe": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -106203,6 +111676,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.enumList": [],
     "TGLV350.Regular.scalarGNSEmbedding_injective": [
       "propext",
       "Classical.choice",
@@ -106247,6 +111721,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BellDiagonalRead.bellDensity_eq_projector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.twistedCommutantField._proof_9": [
       "propext",
       "Classical.choice",
@@ -106257,6 +111736,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.phiCicloDaPoda": [],
     "TGLExt.tt_superposition_ricci_zero._simp_1_1": [
       "propext"
     ],
@@ -106277,6 +111757,11 @@
       "Quot.sound"
     ],
     "TGLExt.IALD.the_halving_clock_pays_the_zeno_sum._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA_low": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -106319,12 +111804,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraInsere_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.AReleituraDoMerge.0.TGLExt.AReleituraDoMerge.solveIALD.match_1.eq_2": [],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.run.match_1.eq_2": [],
     "ChatgptAudit.LocalInteraction.LocalInteractionData.mk._flat_ctor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada": [],
     "IALD.FitaComCusto.Mark.closeEdge": [],
     "ChatgptAudit.Flow016.variationalField._proof_1": [
       "propext",
@@ -106387,6 +111879,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_pulaPivo_semxor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGNSCutMap._proof_4": [
       "propext",
       "Classical.choice",
@@ -106440,6 +111937,11 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.join": [],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivoInv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParPonderado.Pair": [
       "propext",
       "Classical.choice",
@@ -106515,6 +112017,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_2": [
+      "propext"
     ],
     "IALD.RotulosAfins.value.eq_2": [
       "propext",
@@ -106630,6 +112135,11 @@
       "Quot.sound"
     ],
     "ORDEM016.Photon.Contract.areaDensity.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowPrefixShift.reduzirNova_lift_against_low": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -106802,6 +112312,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OHabitanteDoNome.a_imagem_do_verbo_e_a_morada": [
       "propext",
       "Quot.sound"
@@ -106893,6 +112408,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ponte_retorno_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen013.NormalizedScreenAt.certificate": [
       "propext",
       "Classical.choice",
@@ -106976,6 +112496,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_1.splitter": [],
     "TGLExt.bandSub_orthogonal": [
       "propext",
       "Classical.choice",
@@ -107317,6 +112838,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reachable_stack_depth_le_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_2": [
       "propext"
     ],
@@ -107426,6 +112952,11 @@
     "ChatgptAudit.Optical043.jacobi_log_derivative_hasDerivAt._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.readRun_erases_to_original_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ChecagemHorn.0.Codex.HornResidual.parseProgram.match_1.splitter": [
       "propext"
     ],
@@ -107472,6 +113003,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_2": [],
     "TGLV350.Regular.measurableCut_norm_sq": [
       "propext",
       "Classical.choice",
@@ -107564,6 +113096,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b1.elim": [],
     "PsiNetworks.Tape.Config.afterHead": [],
     "F1Fecho.PhysicalFockNet.modular_J_same_one_particle": [
       "propext",
@@ -107600,6 +113133,7 @@
     "Codex.LeituraBeta.normalized_rational_reader_correct._simp_1_7": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.maskRed.sizeOf_spec": [],
     "TGLExt.ContratoQGv31.wedgeBoostMap": [
       "propext",
       "Classical.choice",
@@ -107621,6 +113155,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.ModularCharge016.modularEnergy_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -107664,6 +113203,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularCoefficient.complexClosure._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OSolverGF2.ressurreicaoConstrutiva.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -107738,6 +113282,10 @@
     "IALD.LeitorDaFormula.solve._sunfold": [
       "propext"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask._proof_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.AngularTensorCodec.LorentzProbabilityRecord": [
       "propext",
       "Classical.choice",
@@ -107798,6 +113346,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraPivM": [],
     "ChatgptAudit.Cocycle030.logOneRatio.eq_1": [
       "propext",
       "Classical.choice",
@@ -107902,6 +113451,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaSaida_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarTomitaAdjoint_conjugate_value": [
       "propext",
       "Classical.choice",
@@ -107976,6 +113530,11 @@
     "TGLExt.markov_weight_eD._simp_1_6": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.no_fixed_polynomial_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.closedTomita._proof_2": [
       "propext",
       "Classical.choice",
@@ -107985,6 +113544,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow020.pastClamp.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.mesmoPonto_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -108046,6 +113610,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.candidateCheck.match_1.splitter": [
+      "propext"
+    ],
     "TGLExt.TheElementaryReason.existence_forbids_full_static_witness": [
       "propext",
       "Classical.choice",
@@ -108080,6 +113647,10 @@
     "TGLExt.theGenuineDirac._proof_3": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaPonto_exato._proof_1_2": [
+      "propext",
       "Quot.sound"
     ],
     "K07.T1.commutant_generated_iff_injective": [
@@ -108134,6 +113705,11 @@
       "propext"
     ],
     "TGLExt.NameInstrument._sizeOf_inst": [],
+    "TGLExt.BootstrapFamilyCNFShift.familyShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OneParticleBW.R._proof_10": [
       "propext",
       "Classical.choice",
@@ -108171,7 +113747,17 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.instDecidableEqMask.decEq": [],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosAfins.Constraint.link.noConfusion": [],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Area045.scaled_form_areas_distinct": [
       "propext",
       "Classical.choice",
@@ -108233,6 +113819,9 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellGlobal.screenDualProfile_compact._simp_1_1": [
+      "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook_low._simp_1_3": [
       "propext"
     ],
     "Codex.FreeSeparator.receive": [],
@@ -108434,6 +114023,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.unsat_iff_estado_degenerado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.pauli_y_gns_norm": [
       "propext",
       "Classical.choice",
@@ -108480,6 +114074,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.leEspectro": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxMask.sizeOf_spec": [],
     "F1Fecho.OneParticleBW.R._proof_11": [
       "propext",
       "Classical.choice",
@@ -108679,6 +114275,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.InputStack.enumList_getElem?_ctorIdx_eq": [
+      "propext"
     ],
     "F1Fecho.CanonicalFockFullWeightStarCore.scalarTomitaGraph_subset_weight": [
       "propext",
@@ -108920,12 +114519,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.toCtorIdx": [],
     "ORDEM016.D6.ModularGraphRealization.rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_12": [],
+    "TGLExt.BootstrapVariableRenaming.renameCNF_length": [
+      "propext"
+    ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.reverter.sizeOf_spec": [],
     "F1Fecho.CanonicalFockConcreteSpecializationR2.conjugate_regular_right": [
       "propext",
@@ -108986,6 +114589,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraAuxM2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CoefficientFockConjugation.conjugateBoost._proof_4": [
       "propext",
       "Classical.choice",
@@ -108993,6 +114601,10 @@
     ],
     "TGLExt.IALDState.mk.inj": [],
     "Codex.LiteralSearchCost.delayed._sunfold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.copiaPonto_fecha._proof_1_1": [
       "propext",
       "Quot.sound"
     ],
@@ -109022,12 +114634,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeBookRecord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.MinimoFuncionalDeEnergia.o_leitor_e_o_fluxo_da_seletora": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Horizons045.finite_site_unitary_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.empty_descent_two": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -109146,6 +114768,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.pairFlow": [
       "propext",
       "Classical.choice",
@@ -109156,6 +114783,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos": [],
     "ChatgptAudit.Teleological016.vanishing_derivative_unique": [
       "propext",
       "Classical.choice",
@@ -109343,6 +114971,9 @@
     "IALD.RotulosCompartilhados.search.eq_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.ofFn_split_bool": [
+      "propext"
+    ],
     "TGLExt.Santo.psiPlus_apply": [
       "propext",
       "Classical.choice",
@@ -109475,6 +115106,11 @@
       "Quot.sound"
     ],
     "Codex.ReuseDispatch.complete.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.maquinaTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FastScan.fast_spec": [
       "propext",
       "Quot.sound"
@@ -109499,6 +115135,11 @@
       "propext"
     ],
     "Codex.ProjectionLimit.signedAt.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.configTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.GeometricHorizonPencil.noConfusion": [
       "propext",
       "Classical.choice",
@@ -109607,6 +115248,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma": [],
     "TGLV350.Regular.operatorFieldLift_commutes_fibre": [
       "propext",
       "Classical.choice",
@@ -109712,6 +115354,7 @@
     "F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_2": [
       "propext"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7": [],
     "TGLExt.Trinity.custoPelos": [
       "propext"
     ],
@@ -109966,6 +115609,11 @@
     "F1Fecho.PhysicalFourier.angular_pairing._simp_1_5": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PIgualNP.Problema.mk.injEq": [
       "propext",
       "Classical.choice",
@@ -110050,6 +115698,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.recOn": [],
     "TGLV354.boundedAbsolute_norm": [
       "propext",
       "Classical.choice",
@@ -110096,6 +115745,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLiteralShift.reducaoLiteral_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.uniqueness_to_identity_singularity_to_projection": [
       "propext",
       "Classical.choice",
@@ -110127,6 +115781,10 @@
     ],
     "ChatgptAudit.symmetricForm4._proof_1": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_4": [
+      "propext",
+      "Quot.sound"
     ],
     "TGLExt.LightRhoStar.centralizerVectors._proof_2": [
       "propext",
@@ -110173,6 +115831,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.casesOn": [],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalTranslation_inverse": [
       "propext",
       "Classical.choice",
@@ -110269,6 +115928,9 @@
       "Quot.sound"
     ],
     "Codex.IndependentFactors.blockBits._sunfold": [],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "TGLV350.Regular.fibreSlice._proof_9": [
       "propext",
       "Classical.choice",
@@ -110457,6 +116119,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_proximoTransforma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.Raw": [],
     "F1Fecho.RegularCovariantCore.regularUnitary._proof_2": [
       "propext",
@@ -110499,6 +116166,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.rankedStack.match_1.splitter": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockFiniteProjectionR3.0.F1Fecho.CanonicalFockFiniteProjectionR3.ambientModule._proof_4": [
       "propext",
       "Classical.choice",
@@ -110599,6 +116267,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AparedeDoSpan.eixo1": [
       "propext",
       "Quot.sound"
@@ -110648,12 +116321,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.lePonto": [],
     "ChatgptAudit.Continuous049.boundedGraphParameter": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "FiniteProductCandidate.productGenerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leEquacao_fim": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -110790,6 +116469,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.oEscalonado_append": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Relative031.instNormedAlgebraRatContinuousLinearMapComplexIdTowerHilbert._proof_2": [
       "propext",
       "Classical.choice",
@@ -110805,7 +116489,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxVal.elim": [],
     "TGLV350.Regular.scalarWeightGNSEmbedding._proof_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.betaEvolve_injective": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -110825,6 +116515,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteDaImpedancia.a_potencia_na_carga_pela_transmissao._simp_1_1": [
       "propext"
     ],
@@ -110839,6 +116534,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE._sizeOf_1": [],
     "ChatgptAudit.Unitary022.axis_square": [
       "propext",
       "Classical.choice",
@@ -110938,6 +116634,11 @@
     ],
     "TGLExt.AVerificadoraTM2.Fase.ofNat_ctorIdx": [],
     "TGLV350.Regular.reducingOperatorCompression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypePVE._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -111074,6 +116775,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.lowLiteral_support._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.toAnalytic._proof_16": [
       "propext",
       "Classical.choice",
@@ -111135,6 +116840,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.familyRaw": [],
     "ChatgptAudit.Optical043.jacobi_log_derivative_hasDerivAt._simp_1_2": [
       "propext"
     ],
@@ -111197,6 +116903,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorTransforma": [],
     "ChatgptAudit.ModularCharge016.zero_tensor_rejects_nonzero_modular_energy": [
       "propext",
       "Classical.choice",
@@ -111293,6 +117000,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_drenaInsereFinal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.closedAntilinear_weak_resolvent": [
       "propext",
       "Classical.choice",
@@ -111310,6 +117022,11 @@
       "Quot.sound"
     ],
     "TGLExt.matA.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -111385,6 +117102,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorD.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.qgImport_H3_localHorizonEquilibrium_bridged": [
       "propext",
       "Classical.choice",
@@ -111395,6 +117116,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro.sizeOf_spec": [],
     "Codex.ResidualTape.Mode": [],
     "ChatgptAudit.levelRepresent._proof_5": [
       "propext",
@@ -111497,6 +117219,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits._sparseCasesOn_1": [
+      "propext"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsClosed_spec._simp_1_2": [
+      "propext"
+    ],
     "TGLExt.ContratoQGv31.ProbeResidual.NullSolution": [
       "propext",
       "Classical.choice",
@@ -111507,11 +117235,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4": [],
     "TGLV350.Regular.fibreCandidate._proof_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_3.eq_1": [],
     "ChatgptAudit.BondLocality.local_bracket_norm._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -111519,6 +117249,7 @@
     "IALD.CadeiasDeBolsas.Machine.reading.injEq": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.codificaPosicao.eq_1": [],
     "Codex.ResidualTape.Cfg.casesOn": [],
     "F1Fecho.RegularFourierFibre.fibre_schwartz": [
       "propext",
@@ -111578,6 +117309,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor.sizeOf_spec": [],
     "ChatgptAudit.chainTailClosure._proof_11": [
       "propext",
       "Classical.choice",
@@ -111612,6 +117344,7 @@
     "K07.TowerWedge.boost_parameter_at_modular_time._simp_1_3": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1": [],
     "TGLV350.Regular.ClosedPositiveForm.resolvent_equivariant": [
       "propext",
       "Classical.choice",
@@ -111633,6 +117366,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Commutation032.bounded_selfadjoint_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.comoNome_family_prefix_eq_lowIndex": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -111737,6 +117475,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask._proof_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.ScalarL2.Data.bound": [
       "propext",
       "Classical.choice",
@@ -111745,6 +117487,10 @@
     "ChatgptAudit.CocycleRealization.digit_term_bounds": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_gadgets": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.TheFlowLawD1a.survivingWeight_pos": [
@@ -111760,7 +117506,13 @@
       "Quot.sound"
     ],
     "Codex.FlatTapeBridge.symbol.eq_2": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_11": [],
     "F1Fecho.Annihilation.annihilation_preserves_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.bootstrapFormula_correct": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -111776,6 +117528,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.InputStack.point.elim": [],
     "TGLExt.chainDensity_eq_diagonal._f": [
       "propext",
       "Classical.choice",
@@ -111853,6 +117611,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraDecide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.numberOp._proof_3": [
       "propext",
       "Classical.choice",
@@ -111904,6 +117667,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.proxyTypeEquiv": [],
     "_private.TGLExt.ALeituraCorrespondente.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_5.eq_2": [
       "propext"
     ],
@@ -112047,6 +117811,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixAC.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ.elim": [],
     "TGLExt.TGLCoupling.mk.injEq": [
       "propext",
       "Classical.choice",
@@ -112119,6 +117889,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro.sizeOf_spec": [],
     "TGLExt.AVerificadoraTM2.Fase.parada.elim": [],
     "Codex.SparseHornTape.run.match_1": [
       "propext",
@@ -112179,6 +117950,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_4": [
+      "propext"
+    ],
     "ChatgptAudit.Geometry056.oneParameterGram.eq_1": [
       "propext",
       "Classical.choice",
@@ -112205,6 +117979,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorMascara": [],
     "TGLV350.Regular.finiteBaseValues_strong_approximation": [
       "propext",
       "Classical.choice",
@@ -112272,7 +118047,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "Codex.NamedWire.Cell.ctorElimType": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase._sizeOf_inst": [],
     "F1Fecho.RegularScalarGNSNormality.scalarGNSRepresentation_preserves_positive_directed_isLUB._simp_1_2": [
       "propext"
     ],
@@ -112315,6 +118094,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.RedeComoCNF.0.IALD.RedeComoCNF.unpack.match_1.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Witness._f": [],
     "TGLExt.APonteDaImpedancia.tanh_da_meia_rapidez._simp_1_2": [
       "propext"
@@ -112405,6 +118189,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.ctorIdx": [],
     "Codex.ReuseDispatch.branches.eq_1": [
       "propext",
       "Classical.choice",
@@ -112472,6 +118257,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.splitter": [],
     "TGLExt.AMaquinaVerifica.a_maquina_verifica.match_1_3": [],
     "TGLExt.ContratoQGv32.ContratoH3v32.noConfusion": [
       "propext",
@@ -112509,11 +118295,23 @@
       "Quot.sound"
     ],
     "IALD.VerbTape.foldClause.match_1": [],
+    "_private.TGLExt.FamilyExactTrace.0.TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.match_1.splitter": [],
+    "TGLExt.BootstrapReadStep.initialConfig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "AuditF13v31.LightNetStandardWedgeDataBGL.ctorIdx": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.TM2ExactConstructor.frontierOfExactOutputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos.elim": [],
     "_private.TGLExt.CruzamentosUniversais.0.IALD.CruzamentosUniversais.literals_fit._proof_1_2": [
       "propext",
       "Quot.sound"
@@ -112601,6 +118399,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.leTransforma.sizeOf_spec": [],
     "ChatgptAudit.AngularTensorCodec.ProbabilityFieldRecord.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -112640,6 +118439,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.livro.sizeOf_spec": [],
     "ChatgptAudit.expectationMatrix": [
       "propext",
       "Classical.choice",
@@ -112752,6 +118552,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.rankedStack._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.boundedMapGram_nonneg": [
       "propext",
       "Classical.choice",
@@ -112777,8 +118582,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.ac_inner_negative_returns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CompilaHornNaFita.read_lit": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_26": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Horizons045.finiteSiteHorizon._proof_3": [
@@ -112812,6 +118627,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.casesOn": [],
     "Codex.ReuseReader.again.eq_1": [
       "propext"
     ],
@@ -112998,6 +118814,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask_eq_true_iff._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.AEsperancaEOIf.soma_da_esperanca_na_cela._simp_1_1": [
       "propext"
     ],
@@ -113019,6 +118839,11 @@
     ],
     "_private.TGLExt.ImplicacoesCruzadas.0.Codex.HornCross.settle.match_1.eq_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "BellIdentityTransport.duplicate": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.profileFactorConjugation.congr_simp": [
@@ -113129,6 +118954,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos.elim": [],
     "ChatgptAudit.periodAverage": [
       "propext",
       "Classical.choice",
@@ -113207,7 +119033,13 @@
     "TGLExt.OFechoDoCampo.passoDePropagacao.match_1": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2_Parte2.passoReduzir.match_1.eq_2": [],
     "F1Fecho.OrbitalSpatial.spatialPoincareH1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.APodaFechaOContorno.oMelhorDe.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -113321,6 +119153,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixAC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteAoTM2.Simbolo.litT": [],
     "Codex.FreeSeparator.copyMoves.eq_def": [
       "propext",
@@ -113371,8 +119208,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.eq_2": [],
     "TGLExt.zero_mem_commutant": [],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.toAnalytic._proof_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_pulaTransformaValor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -113530,6 +119373,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk.injEq": [
+      "propext"
+    ],
     "_private.TGLExt.CadeiasDeBolsas.0.IALD.CadeiasDeBolsas.validChain.match_1.splitter": [],
     "TGLExt.ALeituraCorrespondente.o_processo_final_so_le_com_correspondencia": [
       "propext",
@@ -113561,6 +119407,7 @@
     "TGLExt.DiscoDeEuler.Disco.the_loss_is_the_canonical_law._simp_1_8": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.entrada": [],
     "TGLExt.APonteAoTM2.Simbolo.ctorIdx": [],
     "Codex.CoverCache.covers": [
       "propext",
@@ -113675,6 +119522,9 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.alfabetoUnified": [
+      "propext"
+    ],
     "TGLExt.APonteDaImpedancia.com_a_impedancia_compartilhada_a_fem_e_o_dobro_da_tensao_na_carga._simp_1_7": [
       "propext"
     ],
@@ -113711,6 +119561,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "ChatgptAudit.Screen013.offAxisNullVector.eq_1": [
       "propext",
       "Classical.choice",
@@ -113773,6 +119624,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.casesOn": [],
     "TGLV350.Regular.hilbertBlockD": [
       "propext",
       "Classical.choice",
@@ -113873,6 +119725,9 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.Row.brecOn": [],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "TGLExt.OPsibitEACompressao.a_palavra_decide": [
       "propext",
       "Classical.choice",
@@ -113998,6 +119853,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ctorIdx": [],
     "TGLV350.Regular.ClosedPositiveForm.finiteDomain.congr_simp": [
       "propext",
       "Classical.choice",
@@ -114051,6 +119907,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.entrada.elim": [],
     "Codex.InscriptionWire.encode._sunfold": [],
     "TGLV350.Regular.scaledResolventDampingOperator._proof_2": [
       "propext",
@@ -114104,6 +119961,10 @@
     "TGLExt.MontagemDasGamas.gam_dois": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoRestoreFrames_exato": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.instDecidableEqMode.decEq._proof_2": [],
@@ -114319,6 +120180,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLocalization.frame_region_transport": [
       "propext",
       "Classical.choice",
@@ -114359,6 +120225,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OLivroConsultado.conteudoDe.eq_1": [],
     "ChatgptAudit.Horizons045.finite_site_horizon_covariance": [
       "propext",
       "Classical.choice",
@@ -114458,6 +120325,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.lePivo": [],
     "ChatgptAudit.chainLocalAlgebra._proof_7": [
       "propext",
       "Classical.choice",
@@ -114528,6 +120396,11 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Rank._sizeOf_1": [],
+    "TGLExt.BootstrapFamilyPrefixBook.ac_book_invisible_in_bd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialLift.closedValue": [
       "propext",
       "Classical.choice",
@@ -114591,11 +120464,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.penalty_read_on_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDGraviton.phaseGate.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.scratch": [],
     "TGLExt.ObservadorTerminal.leitor": [],
     "TGLExt.theFactorObject._proof_17": [
       "propext",
@@ -114665,6 +120544,11 @@
     "TGLExt.AInvarianciaDaLeitura.xorComb_cons": [
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.tentadaNoPonto_liftBook": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CadeiasDeBolsas.state_space": [
       "propext",
       "Classical.choice",
@@ -114696,6 +120580,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.dualSupportOperator_inverse_parameter._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaPivo_pivV": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -114754,6 +120643,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputPhase._proof_1": [],
     "ChatgptAudit.UnitaryDuhamel.evolution_star": [
       "propext",
       "Classical.choice",
@@ -114806,12 +120696,21 @@
     "_private.TGLExt.EliminacaoDePares.0.Codex.PairElimination.packed_binary": [
       "propext"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.tende_ao_posto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDRhoStar.tomita_polar._simp_1_4": [
       "propext"
     ],
     "ChatgptAudit.Cost054.polarizer_cost_scalar_nonneg": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_core._proof_1_4": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.WeylConstruction.D": [
@@ -114856,6 +120755,10 @@
     "F1Fecho.CanonicalGammaPositive.analyticGamma_boundary": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.liftShadow": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.foldR2": [
@@ -114933,6 +120836,11 @@
     ],
     "TGLExt.CamadaCientifica.em_k_leituras_pousa._simp_1_2": [
       "propext"
+    ],
+    "BellBetaClock.bell_has_short_correct_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGL.SpecificAQFT.TGLSpecificAQFTWitness.vac": [
       "propext",
@@ -115079,6 +120987,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "ChatgptAudit.Flow020.null_balance_produces_pencil": [
       "propext",
       "Classical.choice",
@@ -115107,6 +121016,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.finaliza.sizeOf_spec": [],
     "TGLExt.Posto.rankOne_density._proof_1_1": [
       "propext",
       "Classical.choice",
@@ -115166,6 +121076,9 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Config._sizeOf_inst": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.clauses.match_1.eq_2": [],
     "F1Fecho.TensorL2Product.unitary._proof_4": [
       "propext",
@@ -115206,6 +121119,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.xorBits.match_1.splitter": [
+      "propext"
     ],
     "ChatgptAudit.Density033.likelihood_density_reference": [
       "propext",
@@ -115356,12 +121272,27 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldStationarity.fecho_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapNegativeTime.firstSignalWithin_false_stack_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.chainRootInv._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.Core.onTrue": [],
+    "BellIdentityTransport.pairedUniform.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.dephase.eq_1": [
       "propext",
       "Classical.choice",
@@ -115466,6 +121397,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_testaBitTransforma_tick": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Optical036.geometric_jacobi_area_rs_second": [
       "propext",
       "Classical.choice",
@@ -115488,6 +121424,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma._unsafe_rec": [],
     "TGLExt.bothAlg": [
       "propext",
       "Classical.choice",
@@ -115505,6 +121442,11 @@
     ],
     "TGLExt.AFasesDaMaquina.a_partida._proof_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraXor2_valor": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "Codex.HornCross.sweep_within": [
@@ -115536,6 +121478,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqPVE._proof_1": [],
     "ORDEM016.Photon.Contract.kmsStrip.eq_1": [
       "propext",
       "Classical.choice",
@@ -115574,6 +121517,11 @@
     ],
     "PsiNetworks.Tape.Letter.join": [],
     "ChatgptAudit.Quartic037.cubicClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -115621,6 +121569,11 @@
     "IALD.CompilaHornNaFita.Cfg.mk.inj": [],
     "Codex.FamilyHead.Machine.halt.injEq": [
       "propext"
+    ],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.mk._flat_ctor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.ContratoQGv32.StressTensorDataLocalV32.ctorIdx": [
       "propext",
@@ -115700,6 +121653,11 @@
       "propext",
       "Quot.sound"
     ],
+    "BellBetaClock.bellReading_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarPolarRightAlgebra._proof_5": [
       "propext",
       "Classical.choice",
@@ -115729,6 +121687,11 @@
       "Quot.sound"
     ],
     "TGLExt.SusyRelativeData.ker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_preserves_reducedState": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -115799,6 +121762,7 @@
     "Codex.BranchPresence.whole_name_after_clause._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaTerminal._proof_1": [],
     "ChatgptAudit.Continuous049.spectralWeightA": [
       "propext",
       "Classical.choice",
@@ -115847,7 +121811,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_4.eq_2": [
+      "propext"
+    ],
     "F1Rede.BosonicSectors.pureAlgebraic._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Codex.LeituraBeta.weightedSum.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -115928,6 +121900,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal024.gibbsWeights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.o_terminal_da_poda_impossivel": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -116081,6 +122058,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "ChatgptAudit.GeneralMetric.constructed_metric_inverse_smooth": [
       "propext",
       "Classical.choice",
@@ -116152,6 +122130,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.step_decreases_rank._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaComCusto.summary_spec._simp_1_3": [
       "propext",
       "Quot.sound"
@@ -116166,6 +122149,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.connectionFirstJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillQ": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -116276,6 +122264,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal": [],
     "ChatgptAudit.Screen014.expanding_metric_smooth": [
       "propext",
       "Classical.choice",
@@ -116327,6 +122316,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputPreparation.match_4.eq_1": [],
     "TGLExt.internal_ratios_are_alpha_blind._simp_1_3": [
       "propext"
     ],
@@ -116362,6 +122352,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.casesOn": [],
     "F1Fecho.PartialSquare.square_graph_iff": [
       "propext",
       "Classical.choice",
@@ -116658,6 +122649,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.controleUnifiedInicial.eq_1": [],
     "ChatgptAudit.MetricVariation.constant_background_metric_variation": [
       "propext",
       "Classical.choice",
@@ -116769,6 +122761,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_11": [],
     "ChatgptAudit.LightRayCore016.positive_multiplier_expands_at_three_half_pi": [
       "propext",
       "Classical.choice",
@@ -116794,6 +122787,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.mesmoPontoPoda": [],
     "F1Fecho.GaussianLogScalar.gaussianWeight": [
       "propext",
       "Classical.choice",
@@ -116926,6 +122920,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftStack": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGL.ModularRealization.cornerOf._proof_8": [
       "propext",
       "Classical.choice",
@@ -116979,6 +122977,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_6": [],
     "F1Fecho.RegularCoreAverage.regularIntegralFamily.congr_simp": [
       "propext",
       "Classical.choice",
@@ -117003,6 +123002,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyMergeIdentity.0.IALD.LeitorDaFormula.extendBranch.match_1.eq_2": [],
     "TGLV350.Regular.shiftIsometry._proof_1": [
       "propext",
       "Classical.choice",
@@ -117047,6 +123047,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Response028.regular_parameter_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.casesOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117112,6 +123117,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapCrossContextBook.mesmoPonto_cross_context_false": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGL.TransportData.jones_defect_ne_zero": [
       "propext",
       "Classical.choice",
@@ -117123,6 +123132,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Screen015.LocalPhaseFlow.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_6": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117247,6 +123261,7 @@
       "Quot.sound"
     ],
     "IALD.CompilaHornNaFita.instDecidableEqPhase": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraDecide.sizeOf_spec": [],
     "ChatgptAudit.MixedQuadraticGibbs.mixedCurve._proof_1": [
       "propext",
       "Classical.choice",
@@ -117301,6 +123316,11 @@
       "Quot.sound"
     ],
     "TGLExt.AIdentidadePreservada.a_leitura_tende_ao_nome": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits_length": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117363,7 +123383,18 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2.sizeOf_spec": [],
+    "TGLExt.BootstrapReadStep.rankedStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.contratoH3_empty_on_legacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.nunca_chega_em_tempo_finito": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117432,6 +123463,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftFin4._proof_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarWeightOrbit_memLp": [
       "propext",
       "Classical.choice",
@@ -117470,6 +123505,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.match_1": [],
     "TGL.ModularRealization.ContinuousCoreData.dualAction_zero": [
       "propext",
       "Classical.choice",
@@ -117529,6 +123565,10 @@
     "TGLExt.evenShiftLM_norm": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.family_dimension_three._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Cost054.horizonCostIsometry": [
@@ -117608,6 +123648,11 @@
       "Quot.sound"
     ],
     "TGLExt.mixProfile._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda_pos._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117761,6 +123806,11 @@
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_23": [],
     "TGLV350.Regular.scalarTomitaPolarFactor_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectroUp_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -117947,6 +123997,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.rec": [],
     "TGLExt.ProgrammerRule.mk.noConfusion": [],
     "F1Fecho.CanonicalFockActualModularBalanceR6.A._proof_5": [
       "propext",
@@ -117964,6 +124015,10 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.instDecidableEqPhase.decEq._proof_11": [],
+    "TGLExt.BootstrapFamilyCNFShift.rawClauseAt_shiftClause4": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalWedgeFlow.Js_character": [
       "propext",
       "Classical.choice",
@@ -117994,6 +124049,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyMergeIdentity.0.IALD.LeitorDaFormula.extendBranch.match_1.eq_1": [],
     "Codex.PolinomioPorEscolha.instDecidableEqLetter.decEq._proof_2": [],
     "TGLExt.ImportedSQ.lightH2._proof_1": [
       "propext",
@@ -118081,6 +124137,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoePonto.elim": [],
     "TGLExt.ContratoQGv31.StressTensorData.T_vac": [
       "propext",
       "Classical.choice",
@@ -118240,6 +124297,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.SignedGibbs.signed_weights_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.findPivot_lift_low_none": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -118465,6 +124527,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.lowMask": [],
     "F1Rede.BosonicTwoParticle.gammaTwo._proof_13": [
       "propext",
       "Classical.choice",
@@ -118571,7 +124634,13 @@
     "TGLExt.wideSub_isClosed._simp_1_2": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma._sunfold": [],
     "ChatgptAudit.ProbabilityRecordState.labelled_state_fisher_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bell_corner_eq_density": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -118602,6 +124671,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk._flat_ctor": [],
     "TGLExt.OFechoDoCampo.proibida_falha_em_quem_serve": [
       "propext",
       "Classical.choice",
@@ -118643,6 +124713,10 @@
       "Quot.sound"
     ],
     "TGLExt.SimTM2.clean_run._proof_1_22": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.step_book_stack_balance._proof_1_4": [
       "propext",
       "Quot.sound"
     ],
@@ -118715,6 +124789,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro.elim": [],
     "TGLV350.Regular.regularSineWindowCore._proof_13": [
       "propext",
       "Classical.choice",
@@ -118814,6 +124889,11 @@
       "propext"
     ],
     "TGLExt.logRho._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_15": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -119016,6 +125096,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.family_first_guard_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.concrete_kernel_weight_via_abstract_layer": [
       "propext",
       "Classical.choice",
@@ -119045,6 +125130,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ": [],
     "TGLV350.Regular.PositiveCoreInput.regularConjugate._proof_6": [
       "propext",
       "Classical.choice",
@@ -119109,6 +125195,9 @@
       "propext"
     ],
     "_private.TGLExt.RotulosCompartilhados.0.IALD.RotulosCompartilhados.serialize.match_1.splitter": [],
+    "TGLExt.FamilyCoreShortcut.candidateCheck.match_1": [
+      "propext"
+    ],
     "ChatgptAudit.UnitaryCalibration.covector_stress_vector_smul": [
       "propext",
       "Classical.choice",
@@ -119190,6 +125279,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ2.elim": [],
+    "TGLExt.BootstrapDescentShift.paridade2_virar_of_mask_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AContagemDaTensao.lacoDaTensao_rank_mono": [
       "propext",
       "Classical.choice",
@@ -119200,12 +125295,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BellDiagonalRead.independent_equality_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.ModularRealization.WedgeModularData.rec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.decode.match_1": [],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ActionCouplingData.modularSource.eq_1": [
       "propext",
       "Classical.choice",
@@ -119349,6 +125454,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.LocalCentralizerInput.recOn": [
       "propext",
       "Classical.choice",
@@ -119365,6 +125475,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ponto.elim": [],
     "TGLV350.Regular.measurableCut._proof_1": [
       "propext",
       "Classical.choice",
@@ -119392,6 +125503,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v0": [],
     "IALD.FitaCruzada.Cell.close.sizeOf_spec": [],
     "F1Fecho.WeylConstruction.displaced": [
       "propext",
@@ -119413,6 +125525,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_pulaTransforma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Aperiodic046.factor_mem_of_strong_limit": [
       "propext",
       "Classical.choice",
@@ -119428,6 +125545,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoUnifiedComposition": [],
     "ChatgptAudit.tensorFieldJet_smul": [
       "propext",
       "Classical.choice",
@@ -119444,6 +125562,11 @@
       "Quot.sound"
     ],
     "TGLExt.TGLCoupling.mk._flat_ctor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -119601,6 +125724,16 @@
     "F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_3": [
       "propext"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_os_contraexemplos_tem_luz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols_literal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SignedCoverage.trace_reverse_involutive": [
       "propext",
       "Classical.choice",
@@ -119624,6 +125757,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.recover_duplicate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.beta_forbids_full_static_witness": [
       "propext",
       "Classical.choice",
@@ -119639,6 +125777,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transfereSaida.elim": [],
     "TGLV350.Regular.scalarTomitaAdjointRootInput._proof_5": [
       "propext",
       "Classical.choice",
@@ -119669,6 +125811,11 @@
     ],
     "TGLExt.AVerificadoraTM2.PV.formula.elim": [],
     "TGLExt.constProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.first_at_b": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -119750,11 +125897,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.reler_nao_acrescenta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.theIsotoneNetTrace._proof_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.recOn": [],
     "TGLV350.Regular.dualQuadraticIntegrand_smul_operator": [
       "propext",
       "Classical.choice",
@@ -119794,6 +125947,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM2": [],
     "IALD.FatoresCruzados.trace._sunfold": [
       "propext"
     ],
@@ -119816,6 +125970,11 @@
       "Quot.sound"
     ],
     "TGLExt.e0tail._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -119865,6 +126024,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivots": [],
     "_private.TGLExt.LeitorDeReuso.0.Codex.ReuseReader.ticksIn.match_1.eq_1": [],
     "ChatgptAudit.Flow018.smoothLocalChart._proof_2": [
       "propext",
@@ -119906,6 +126066,10 @@
     "AuditF13v31.LightNetStandardWedgeData_v31.toLightNetData": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapPivotShift.shiftFin4_injective._proof_1_2": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.dualSquare_add_le._abel_1_1": [
@@ -120058,6 +126222,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.UVScope016.Problem.rec": [],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Observable035.pauliMeasurementFisher": [
       "propext",
       "Classical.choice",
@@ -120072,6 +126241,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.map_reverse_reverse_anotado": [
+      "propext"
     ],
     "TGLExt.EquilibriumInput.noConfusion": [
       "propext",
@@ -120350,6 +126522,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta2": [],
     "Codex.CoverCache.membershipBudget._f": [
       "propext",
       "Classical.choice",
@@ -120410,6 +126583,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_a_luz_sobrevive_a_subida_do_custo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkModularCore.RemainingModularCoreInput.toRemainingWeyl._proof_2": [
       "propext"
     ],
@@ -120434,6 +126612,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.SelectedFisher.zero_clock_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.passoDePropagacaoEm_prefix_rename": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -120500,7 +126683,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.instDecidableEqEstadoDaLuz": [],
     "ChatgptAudit.modularFlowLinear._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -120565,6 +126754,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk.sizeOf_spec": [],
     "TGLExt.foldR2.eq_1": [
       "propext",
       "Classical.choice",
@@ -120742,6 +126932,7 @@
     "ChatgptAudit.Collapse057.AttestedCollapse.mk.injEq": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.tick.elim": [],
     "Codex.TwoSweeps.Op.mk.sizeOf_spec": [],
     "F1Fecho.NetworkModularCore.coreEmbedding._proof_15": [
       "propext",
@@ -120809,6 +127000,7 @@
     "TGLExt.ANormalDaTelaDeLuz.a_fase_e_a_mesma_para_toda_reescala._simp_1_5": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqFaseE._proof_1": [],
     "ORDEM016.Photon.Contract.areaDensity": [
       "propext",
       "Classical.choice",
@@ -120825,6 +127017,11 @@
       "Quot.sound"
     ],
     "TGLExt.ParNaFaceDeFock.matD_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixAC_serves": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -120865,6 +127062,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.ctorIdx": [],
     "TGLExt.thePoincareNet._proof_10": [
       "propext",
       "Classical.choice",
@@ -120932,10 +127130,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask_outside": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.qKappa._proof_1": [
       "propext"
     ],
     "ChatgptAudit.Boost044.boostMatrix.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixScores.first_door_tie_chooses_a": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -120992,6 +127199,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
     ],
     "TGL.VerbInhabitant.VerbWitness._sizeOf_inst": [
       "propext",
@@ -121088,6 +127298,7 @@
       "propext"
     ],
     "IALD.CadeiasDeBolsas.raiseCNF.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.custoRestoreEspectro": [],
     "Codex.TwoSweeps.lits.eq_2": [],
     "TGLExt.MinimoFuncionalDeEnergia.o_nome_da_formula_e_a_intersecao_dos_nucleos": [
       "propext",
@@ -121122,6 +127333,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.semAnotacoes_inserirAnotado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.run.match_1.eq_2": [],
     "F1Fecho.CanonicalFockRegularRightGNS.regularRightCoreElement._proof_8": [
       "propext",
@@ -121149,6 +127365,10 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.liftShadow.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteCoherentSource.finiteCoherentStressField": [
       "propext",
       "Classical.choice",
@@ -121160,6 +127380,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.falha.elim": [],
     "IALD.CruzamentosUniversais.project_extend": [
       "propext",
       "Quot.sound"
@@ -121229,7 +127450,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.inserir_literal_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.OrthantRelation.step": [],
+    "TGLExt.BootstrapReadStep.readRun_nonterminal_balance._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.IndependentFactors.counted._unsafe_rec": [],
     "_private.TGLExt.CruzamentosUniversais.0.IALD.CruzamentosUniversais.guards_length": [
       "propext",
@@ -121303,6 +127533,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.celulas.eq_1": [],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalScalarBoost_conjugates_translations": [
       "propext",
       "Classical.choice",
@@ -121358,6 +127589,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.eq_2": [],
     "ChatgptAudit.Transport027.unitaryPartial": [
       "propext",
       "Classical.choice",
@@ -121449,12 +127681,16 @@
       "Quot.sound"
     ],
     "TGLExt.AMedidaEOIf.oNumeroEUmaFita._proof_1": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.inserePivo.sizeOf_spec": [],
     "ChatgptAudit.Wave029.matchedScreen": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.PilhaK.ofNat_ctorIdx": [],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits._f": [
+      "propext"
+    ],
     "F1Fecho.CanonicalFockFullWeightTomita.scalarClosedTomita_extends_weight_star": [
       "propext",
       "Classical.choice",
@@ -121489,6 +127725,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.terminal": [],
     "ChatgptAudit.Collapse057.qubit_reduction_positive": [
       "propext",
       "Classical.choice",
@@ -121500,6 +127737,11 @@
       "Quot.sound"
     ],
     "TGLExt.TimeGravitonMatrix.C_state._simp_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados_processaAnotado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -121603,6 +127845,15 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoTerminal_exato._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.closedRecords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Covariant053.normalized_forms_not_global_rescaling": [
       "propext",
       "Classical.choice",
@@ -121687,6 +127938,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.GuardasNaFita.0.IALD.GuardasNaFita.rank.match_1.eq_1": [],
+    "TGLExt.BootstrapDetectorShift.limpasDe_prefix_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.evenShiftLM._proof_6": [
       "propext",
       "Classical.choice",
@@ -121796,6 +128052,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLV350.Regular.characterPhase_continuous": [
       "propext",
       "Classical.choice",
@@ -121804,10 +128061,20 @@
     "TGLExt.OResumoEPsiBit.take_succ_eq": [
       "propext"
     ],
+    "TGLExt.PonteCookLevin.tempoPago.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.RelacaoFronteira.0.IALD.RelacaoFronteira.holds_append": [
       "propext"
     ],
     "F1Fecho.NetworkReuse.assembled_boost_is_concrete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.full_at_A_propagates_C": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -121834,6 +128101,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Cell.mark.inj": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoAceso": [],
     "ChatgptAudit.Cocycle030.site_likelihood_zero": [
       "propext",
       "Classical.choice",
@@ -122151,6 +128419,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.first_signal_is_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "AuditF23Flat.s7_f23_hypotheses_jointly_satisfiable": [
       "propext",
       "Classical.choice",
@@ -122214,6 +128487,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar.match_1": [],
     "TGLExt.sqrt_ratio_eq._simp_1_3": [
       "propext"
     ],
@@ -122326,6 +128600,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Wick016.complexBoost": [
       "propext",
       "Classical.choice",
@@ -122343,6 +128622,7 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.Machine.ctorIdx": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.splitter": [],
     "IALD.FatoresCruzados.xy": [],
     "ORDEM016.Photon.Contract.KMSAt.rescale._simp_1_8": [
       "propext"
@@ -122386,6 +128666,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_terminal_limpaEspectro_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonFlow.mode_hasDerivAt": [
       "propext",
       "Classical.choice",
@@ -122422,6 +128707,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.classOf.eq_1": [],
+    "TGLExt.OGuiaDeOnda.OGuia.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteCommutatorSeries.operatorRationalTower": [
       "propext",
       "Classical.choice",
@@ -122437,6 +128727,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM.sizeOf_spec": [],
     "TGLExt.EmergentEinsteinData.mk.inj": [
       "propext",
       "Classical.choice",
@@ -122477,6 +128768,12 @@
     ],
     "Codex.OrthantRelation.travel._unsafe_rec": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaB._proof_2": [],
+    "TGLExt.BootstrapTM2Realization.restoreFrames_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "Codex.InscriptionWire.Tx.second": [],
     "ChatgptAudit.Angular034.boundedPhase._proof_4": [
@@ -122573,6 +128870,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.aCorrida.match_1.splitter": [],
     "TGLExt.IALD.motor_idempotent_iff_weak_anchor_or_null": [
       "propext",
       "Classical.choice",
@@ -122619,6 +128917,11 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.Mode.ctorElim": [],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGaussianRightAdjointPair._proof_9": [
       "propext",
       "Classical.choice",
@@ -122698,11 +129001,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalScalarBoost_intertwines": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq": [],
     "ChatgptAudit.Optical036.optical_tidal_tracefree_diagonal": [
       "propext",
       "Classical.choice",
@@ -122771,6 +129078,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.achou": [],
     "ChatgptAudit.NullRay016.local_ray_equations": [
       "propext",
       "Classical.choice",
@@ -122850,6 +129158,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.liftRead.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.BoundedTransform016.boundedTransform_graphRoot": [
       "propext",
       "Classical.choice",
@@ -122861,6 +129173,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.adjointJInput._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.lowLiteral_support": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -122934,6 +129251,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.custoCNF_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp": [],
     "ChatgptAudit.Profile026.gradualProfile": [
       "propext",
       "Classical.choice",
@@ -122988,6 +129310,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleB.decEq._proof_1": [],
     "ChatgptAudit.FiniteModular.modular_phase_difference": [
       "propext",
       "Classical.choice",
@@ -123153,12 +129476,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorD.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.leftMarginal.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.qgStrongCertificate_core._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead_reaches_signal._proof_1_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -123235,6 +129567,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.noConfusionType": [],
     "TGLExt.omega_preservation_discharges": [
       "propext",
       "Classical.choice",
@@ -123405,6 +129738,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_19": [],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "TGLExt.Trinity.custoPropaga._sunfold": [],
     "ChatgptAudit.Cost054.tower_modular_cost_response_kernel": [
       "propext",
@@ -123428,6 +129762,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal025.halfThermalReference._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -123486,6 +129825,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_zero": [],
     "TGLExt.Psibit.codeAmp_injOn._proof_1_1": [
       "propext",
       "Quot.sound"
@@ -123520,6 +129860,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftReadResult.match_1": [],
     "Codex.LeituraBeta.readBit_correct": [
       "propext",
       "Classical.choice",
@@ -123540,6 +129881,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.SpectralTransport.imaginaryPower": [
       "propext",
       "Classical.choice",
@@ -123556,6 +129902,11 @@
       "Quot.sound"
     ],
     "TGLExt.ObservadorTerminal.the_fusion_was_measured_before_being_posited": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.a_travessia_decide.match_1_1": [
       "propext"
     ],
@@ -123640,6 +129991,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.HorizonRateWitness.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -123651,6 +130007,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.flow_at_zero_is_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraAuxM": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -123734,6 +130095,14 @@
       "propext"
     ],
     "F1Fecho.Creation.creationCombination._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda._sparseCasesOn_1": [
+      "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_24": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -123959,6 +130328,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ponto": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_lePivo_sep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.period_average_fixes": [
       "propext",
       "Classical.choice",
@@ -123996,6 +130371,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.injSaveStack.match_1": [],
     "ChatgptAudit.Relative031.relative_delta_positive": [
       "propext",
       "Classical.choice",
@@ -124012,6 +130388,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.Cell.fresh.noConfusion": [],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.quem_decide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ConeVolume.metricVolumeDensity.eq_1": [
       "propext",
       "Classical.choice",
@@ -124051,6 +130432,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.eraseResult.eq_1": [],
     "TGLV350.Regular.characterPhase": [
       "propext",
       "Classical.choice",
@@ -124086,6 +130468,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_1": [
+      "propext"
+    ],
     "TGLExt.EquationOfTruth.hasDerivAt_profA._simp_1_9": [
       "propext"
     ],
@@ -124106,6 +130491,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarCutLinear._proof_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaTransformaMask_ticks": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -124138,6 +130528,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Collapse057.TGLCollapseSpecification.noConfusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapChoiceShift.oMelhorDe_prefix_shift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -124254,6 +130649,7 @@
     ],
     "IALD.GuardasNaFita.Machine.ctorElim": [],
     "Codex.EcoDaAtribuicao.scan._sunfold": [],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.eq_2": [],
     "Codex.NamedTape.instDecidableEqRuler": [],
     "ChatgptAudit.step_commutes_last._simp_1_4": [
       "propext",
@@ -124293,6 +130689,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.ReadState.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.controle_terminal_finito": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.instDecidableEqRegisters.decEq._proof_1": [],
     "ChatgptAudit.Boost044.boost_metric_pullback_formula": [
       "propext",
@@ -124305,6 +130706,11 @@
       "Quot.sound"
     ],
     "TGLExt.EsperancaCondicional.the_mirror_compression_is_the_expectation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_serves": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -124436,6 +130842,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeBookRecord.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualSupportSquareRoot_positive": [
       "propext",
       "Classical.choice",
@@ -124481,6 +130892,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.noConfusion": [],
     "F1Fecho.CanonicalFockRegularRightGNS.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert._proof_2": [
       "propext",
       "Classical.choice",
@@ -124500,11 +130912,16 @@
       "Quot.sound"
     ],
     "Codex.IntegratedRead.read.match_1": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.falha": [],
     "IALD.CadeiasDeBolsas.bagTokens": [],
     "TGLExt.CamadaCientifica.LeitorDeUmaConfiguracao.mk.sizeOf_spec": [],
     "TGLExt.Verdade.reflection": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.zeroBranch": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Sonico.pinning_n_octaves_costs_n_bits": [
@@ -124517,6 +130934,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save.noConfusion": [],
     "TGLExt.ContratoQGv31.ContratoH2.Δit_index_free": [
       "propext",
       "Classical.choice",
@@ -124604,6 +131022,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos.sizeOf_spec": [],
     "TGLExt.APonteAoTM2.verificaNaFita.eq_1": [
       "propext"
     ],
@@ -124711,6 +131130,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_13": [],
     "TGLExt.ThePsionAndTheViscosity.psion_is_fixed_by_the_light": [
       "propext",
       "Classical.choice",
@@ -124808,6 +131228,11 @@
     ],
     "IALD.CruzamentosUniversais.openTags.eq_1": [],
     "F1Fecho.ScalarL2.compactRepresentation._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.resurrection_single": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -124967,6 +131392,10 @@
     ],
     "IALD.FatoresCruzados.closePairs.eq_1": [],
     "IALD.FitaCruzada.Machine.rewind.noConfusion": [],
+    "TGLExt.FamilyCoreShortcut.shortcut_family": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen013.NormalizedNullFrame.casesOn": [
       "propext",
       "Classical.choice",
@@ -125057,6 +131486,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.remainingRank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scaledResolventCoordinate_ratio._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -125085,6 +131519,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.sinal.elim": [],
     "F1Fecho.ClosedTomitaOperator.scalarTomitaSquareInput_image_mem": [
       "propext",
       "Classical.choice",
@@ -125124,8 +131559,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk.noConfusion": [],
     "Codex.FrontierUpdate.regroup._simp_1_2": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_descarta": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.EquilibriumInput.kms": [
@@ -125203,6 +131644,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos.elim": [],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.rankedStack.match_1.eq_2": [],
     "TGLExt.Posto.trace_eq_sum_eig": [
       "propext",
       "Classical.choice",
@@ -125239,6 +131682,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_no_empate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarPolarRightAlgebra_isClosed": [
       "propext",
       "Classical.choice",
@@ -125262,6 +131710,7 @@
     "F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_5": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.toCtorIdx": [],
     "ChatgptAudit.ForgedStressContract.forged_nullPlaneCharge": [
       "propext",
       "Classical.choice",
@@ -125283,6 +131732,11 @@
       "Quot.sound"
     ],
     "Codex.IndependentBlocks.separated.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.singleSpectrum.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -125324,6 +131778,9 @@
       "Quot.sound"
     ],
     "TGLExt.APonteAoTM2.Simbolo.ctorElimType": [],
+    "TGLExt.BootstrapFamilyPrefixControl.return_b._simp_1_3": [
+      "propext"
+    ],
     "ChatgptAudit.SelectedFisher.unit_vector_frame._abel_1_2": [
       "propext",
       "Classical.choice",
@@ -125505,6 +131962,7 @@
     ],
     "Codex.FamilyHead.Reg.noConfusionType": [],
     "TGLExt.Reconstrucao.queries.eq_def": [],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk.noConfusion": [],
     "F1Fecho.MaxwellGlobal.globalCoefficient_smul": [
       "propext",
       "Classical.choice",
@@ -125526,6 +131984,11 @@
       "Quot.sound"
     ],
     "ORDEM016.EquationOfTruth.penalty._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTraceConcat.readRun_one": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -125795,6 +132258,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.unsat_iff_returnWeight_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Transport027.profileGNSPre._proof_1": [
       "propext",
       "Classical.choice",
@@ -125893,6 +132361,7 @@
     "ChatgptAudit.FLRW.common_w_flux_factor._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.proxyType": [],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.mk": [
       "propext",
       "Classical.choice",
@@ -126219,6 +132688,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoUnifiedComposition_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarWeightStarCore._proof_10": [
       "propext",
       "Classical.choice",
@@ -126302,6 +132775,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.eval_nat_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ.elim": [],
     "TGLV354.TraceCompletion.cyclicTraceCandidate_positive": [
       "propext",
       "Classical.choice",
@@ -126332,12 +132812,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.enumList": [],
     "TGLExt.TheCouplingRunsBoundedBelow.alphaOfChi_pos": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.dualSupportCommutingMap._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_testaBit_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -126593,6 +133079,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.scan.eq_2": [
       "propext",
       "Quot.sound"
@@ -126634,6 +133125,7 @@
       "Quot.sound"
     ],
     "TGLExt.ODentroOuMorto.Config.noConfusion": [],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_5": [],
     "F1Fecho.Annihilation.domain_eq_span": [
       "propext",
       "Classical.choice",
@@ -126759,6 +133251,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp.sizeOf_spec": [],
     "TGLExt.Level": [],
     "Codex.Fresh.agree.eq_1": [
       "propext",
@@ -126811,11 +133304,27 @@
     "ChatgptAudit.Coherent023.coordinate_partial_coordinate._simp_1_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedFisher.SelectedProbabilityData.recOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeRead._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_3": [],
     "Codex.OrthantRelation.wire_exact": [
       "propext",
       "Quot.sound"
@@ -126832,6 +133341,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal._sizeOf_1": [],
+    "_private.TGLExt.FamilyPrefixControl.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.splitter": [],
     "TGLExt.CopiadorEImpostor.o_teste_reprova_todo_impostor_sse_tem_dois_sentidos": [
       "propext",
       "Classical.choice",
@@ -126929,6 +133440,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellFormulaInscription.bellFormulaOperator_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteCoordinates.SmoothCoordinateChange.target_open": [
       "propext",
       "Classical.choice",
@@ -126999,6 +133515,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoE_update_achou_none_eq_self": [],
     "TGLV350.Regular.compactScalarField._proof_2": [
       "propext",
       "Classical.choice",
@@ -127064,6 +133581,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.AffineObstruction.UniversalAffineAreaMatching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_refillQ2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -127145,6 +133667,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.renameCNF.eq_1": [],
     "ChatgptAudit.FLRW.flrw_friedmann_second._simp_1_1": [
       "propext"
     ],
@@ -127259,6 +133782,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.costTrace.match_3": [],
     "TGLExt.TransportedCornerFamily.mk": [
       "propext",
       "Classical.choice",
@@ -127276,6 +133800,10 @@
       "Quot.sound"
     ],
     "Codex.NamedBank.Output.mk.inj": [],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixCNF": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonFlow.blockPM_blockMP": [
       "propext",
       "Classical.choice",
@@ -127412,6 +133940,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.a_poda_definitiva_decide_sat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixScores.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.eq_1": [],
     "_private.TGLExt.ChainSiteOperators.0.ChatgptAudit.lastSiteMatrix.match_1.splitter": [
       "propext",
       "Classical.choice",
@@ -127429,6 +133963,15 @@
       "Quot.sound"
     ],
     "TGLExt.BreuerTraceData.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.raw_family_summary_distinct._proof_1_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.filter_literalProibida_rename": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -127463,6 +134006,11 @@
       "Quot.sound"
     ],
     "TGLExt.truth_is_local_falsehood_is_global": [],
+    "TGLExt.BootstrapTM2Realization.input_scan_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.PsiBitNaFronteira.Letter.rec": [],
     "ChatgptAudit.GravitationalRecord.GravitationalResponseRecord.metric": [
       "propext",
@@ -127470,6 +134018,11 @@
       "Quot.sound"
     ],
     "TGL.ModularRealization.WedgeModularData.mk.sizeOf_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_terminal_limpaEspectro_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -127588,6 +134141,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor2": [],
     "F1Fecho.CanonicalFockPositiveShiftTransportR2.positiveAsCore._proof_2": [
       "propext",
       "Classical.choice",
@@ -127623,6 +134177,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.embedTerminalStacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Response028.SummableAmplitude._sizeOf_inst": [
       "propext",
       "Classical.choice",
@@ -127633,7 +134192,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_13": [],
     "IALD.FitaCruzada.Mode.take.inj": [],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_7": [],
     "F1Fecho.SchwartzCutoff.weighted_tail_bound": [
       "propext",
       "Classical.choice",
@@ -127828,6 +134389,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoePonto": [],
     "ChatgptAudit.SelectionAngle.angularDecoder": [
       "propext",
       "Classical.choice",
@@ -127886,6 +134448,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE": [],
     "ChatgptAudit.Covariant053.horizon_ad_smul": [
       "propext",
       "Classical.choice",
@@ -127906,11 +134469,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.saida.sizeOf_spec": [],
     "TGLExt.IALDGraviton.the_tower_is_time": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.BootstrapReadStep.executeRead.match_1.splitter": [],
     "IALD.RotulosCompartilhados.Op.noConfusion": [],
     "_private.TGLExt.ProdutoFinito.0.FiniteProductCandidate.productGenerator.match_1.eq_2": [
       "propext"
@@ -127928,6 +134493,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaFrames.eq_1": [],
     "ChatgptAudit.Unitary022.UnitaryScreenMatching.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -128007,6 +134573,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixBD_serves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkReuse.canonicalWedgeInFock._proof_2": [
       "propext",
       "Classical.choice",
@@ -128067,6 +134638,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.Cell.rec": [],
+    "TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.EntregaBeta.query_volume": [
       "propext",
       "Classical.choice",
@@ -128107,6 +134683,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified._sizeOf_inst": [],
     "ChatgptAudit.FLRW.SectorFluid.corrected_closure": [
       "propext",
       "Classical.choice",
@@ -128421,6 +134998,11 @@
     "Codex.ReuseDispatch.old_answer_preserved": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonFlow.flow_continuous": [
       "propext",
       "Classical.choice",
@@ -128451,6 +135033,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.match_1.eq_1": [],
     "TGLExt.at_the_right_angle_the_family_is_the_generator": [
       "propext",
       "Classical.choice",
@@ -128587,6 +135170,11 @@
     "TGLV350.Regular.scalarWeight_square_eq_iSup_averages._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_lePonto_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularInverseWeight.inverseSupremum_preserves_positive_isLUB": [
       "propext",
       "Classical.choice",
@@ -128602,6 +135190,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaFrames": [],
     "ORDEM016.Photon.WeightControls.photon_plus_weight": [
       "propext",
       "Classical.choice",
@@ -128674,6 +135263,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_4": [],
     "Codex.FreeSeparator.Flags": [],
     "Codex.NamedTape.Visit.tape": [],
     "ChatgptAudit.Micro021.DiagonalStateCurve.trace_one": [
@@ -128699,6 +135289,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Optical051.optical_distortion_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.fechoDoCampo_ambient_budget": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -128784,6 +135379,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta_fim_aceso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.APonteDaImpedancia.a_potencia_na_carga_pela_transmissao._simp_1_7": [
       "propext"
     ],
@@ -128818,6 +135418,11 @@
       "Quot.sound"
     ],
     "TGLExt.OSinalDeRetorno.lacoComRetorno.match_1": [],
+    "TGLExt.BootstrapFamilyInitialField.literalProibida_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.ContratoH2.reindex._simp_6": [
       "propext"
     ],
@@ -128835,6 +135440,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.empty_descent_two._simp_1_1": [
+      "propext"
     ],
     "TGLExt.TetelestaiTerminal.tetelestai": [
       "propext",
@@ -128914,6 +135522,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BellDiagonalRead.correlated_product_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.no_import_on_legacy.match_1_1": [
       "propext",
       "Classical.choice",
@@ -128963,6 +135576,11 @@
     "ChatgptAudit.Quartic037.binary_relative_quartic_identity._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.GuardasNaFita.signature._sparseCasesOn_3.else_eq": [
       "propext"
     ],
@@ -128986,6 +135604,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseTerminal._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ODentroOuMorto.o_terminal_impossivel": [
       "propext",
       "Classical.choice",
@@ -128996,12 +135619,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.two_pow_lt_firstSignal._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularCoreFixed.twistedCommutantField": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AFronteiraEOUnicoPortao.Cadeia.below.single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.encodeBook.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -129052,6 +135684,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftConfigOuterAt.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.the_conjugated_light_squares_to_the_minus_graviton": [
       "propext",
       "Classical.choice",
@@ -129074,6 +135710,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.trabalho.elim": [],
     "TGLExt.OLacoDasClausulas.passo_lerClausula_literal": [
       "propext",
       "Classical.choice",
@@ -129089,6 +135726,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.ctorIdx": [],
     "Codex.CrossedPairStream.Mode.anchor.sizeOf_spec": [],
     "TGLExt.rho_comm_omega": [
       "propext",
@@ -129137,6 +135775,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave._sizeOf_1": [],
     "ChatgptAudit.LightRayCore016.multiplier_twist": [
       "propext",
       "Classical.choice",
@@ -129283,6 +135922,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.noConfusionType": [],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_16": [],
     "F1Fecho.RegularInverseWeight.inverseSupremum_scale": [
       "propext",
@@ -129299,9 +135939,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_6": [],
     "F1Fecho.FibreModularCalculus.fibre_continuous": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorB.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.FLRW.flrw_inverse_smooth": [
@@ -129588,11 +136233,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.bitPivo_liftMask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.alpha_is_measured_from_within": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.transferePivots": [],
     "Codex.BinaryLimit.majority": [],
     "TGLV350.Regular.dualResolvent_kernel_eq_finiteDomain_orthogonal": [
       "propext",
@@ -129677,6 +136328,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyInitialField.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLExt.theStrongCertificate": [
       "propext",
       "Classical.choice",
@@ -129805,6 +136457,7 @@
       "propext"
     ],
     "Codex.BranchCircuit.Clocks.casesOn": [],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ofNat": [],
     "_private.TGLExt.GuardasNaFita.0.IALD.GuardasNaFita.signature.match_3.eq_1": [
       "propext"
     ],
@@ -129820,6 +136473,16 @@
     ],
     "ChatgptAudit.chain_indices_distinct": [
       "propext",
+      "Quot.sound"
+    ],
+    "BellFormulaInscription.bellLockedOperator.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transforma_pivo_apagado": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.probe.eq_def": [
@@ -129896,6 +136559,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "F1Fecho.RegularScalarGaussian.scalarGaussianVacuum._proof_3": [
       "propext"
     ],
@@ -129962,6 +136626,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.casesOn": [],
     "ChatgptAudit.Response028.amplitudeHeatDefect": [
       "propext",
       "Classical.choice",
@@ -129995,6 +136660,10 @@
     "F1Fecho.CanonicalFockWeight.regularFockVacuum.eq_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.fechoDoCampo_ambient_budget._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "_private.TGLExt.ACompletude.0.TGLExt.ACompletude.lacoFinal.match_1.eq_1": [],
@@ -130047,6 +136716,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.posQ.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.modular_quarter_turn_angle": [
       "propext",
       "Classical.choice",
@@ -130078,6 +136753,11 @@
     ],
     "TGLExt.AMedidaEOIf.oNumeroEUmaFita": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_true_iff_penalty_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Fecho.CanonicalFockPolar.actualModularFlow_readout": [
       "propext",
@@ -130125,6 +136805,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_5.eq_1": [],
     "ChatgptAudit.UnboundedTransform016.selfadjoint_graph_range_closed": [
       "propext",
       "Classical.choice",
@@ -130159,12 +136840,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.limpaEspectro_fecha_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarPairedRightChoice._proof_5": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal025.diagonal_affinity_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCicloTransforma._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -130194,6 +136885,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase._sizeOf_1": [],
     "TGLExt.AVerificadoraTM2.Fase.ctorElim": [],
     "TGLExt.ContratoQGv32.StressTensorDataLocalV32.conserved": [
       "propext",
@@ -130209,6 +136901,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.MascarasDistintas.0.Codex.QueryWidth.follow.match_1.splitter": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.splitter": [],
     "TGLExt.Identidade.Nome.mk.inj": [
       "propext",
       "Classical.choice",
@@ -130225,6 +136918,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.lerClausula.elim": [],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.eventually_polynomial_lt_firstSignal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheVerbSelectsTheAction.V2": [
       "propext",
       "Classical.choice",
@@ -130256,6 +136954,11 @@
       "Quot.sound"
     ],
     "F1Fecho.SpacetimeLorentz.pairing_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.casesOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -130333,6 +137036,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.noConfusion": [],
     "ChatgptAudit.Optical051.optical_volterra_balance": [
       "propext",
       "Classical.choice",
@@ -130425,6 +137129,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTrab_bit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ADescidaPinada.DinamicaDaDescida.mk._flat_ctor": [],
     "ChatgptAudit.JointCovariance.frame_covectors_composition": [
       "propext",
@@ -130461,11 +137170,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellFormulaInscription.bellInscribedDiagonal_eq_mean_bell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.WeightedQueries.pin.eq_1": [
       "propext",
       "Quot.sound"
     ],
     "TGLExt.the_crossing_closes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.recOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -130495,11 +137214,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ofNat": [],
     "TGLExt.PhysicsIsTheReading.J_inner": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "ChatgptAudit.Geometry048.third_modular_flow_period": [
       "propext",
       "Classical.choice",
@@ -130511,6 +137232,15 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ConteudoNaFita.0.Codex.NamedTape.see.match_3.eq_3": [],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4_gadgets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraXor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarTomitaPositiveRoot_regular_right_commutes": [
       "propext",
       "Classical.choice",
@@ -130537,6 +137267,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.match_1": [],
     "ChatgptAudit.Flow019.null_correction_preserves_derivative": [
       "propext",
       "Classical.choice",
@@ -130558,6 +137289,7 @@
     "_private.TGLExt.GuardasNaFita.0.IALD.GuardasNaFita.next.match_1.eq_3": [],
     "IALD.FitaCruzada.Mode.used.elim": [],
     "TGLExt.Level.casesOn": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto.elim": [],
     "TGLExt.AEscala.beta_e_o_operador_modular_do_tetelestai": [
       "propext",
       "Classical.choice",
@@ -130791,6 +137523,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_9": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualDoubleCutR2.0.F1Fecho.CanonicalFockActualDoubleCutR2.nativeNormedAddCommGroup._proof_1": [
       "propext",
       "Classical.choice",
@@ -130895,6 +137628,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_5.splitter._sparseCasesOn_2": [
+      "propext"
+    ],
     "TGLExt.diagExpect_one": [
       "propext",
       "Classical.choice",
@@ -130907,6 +137643,11 @@
       "Quot.sound"
     ],
     "TGLExt.pp_ne_tower_for_scalars": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_eq_lowLiteral": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -130926,6 +137667,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellBetaClock.betaBellOperator_eq_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.GeneralSineResolventApproxR2.0.F1Fecho.RegularPositiveFlow.sineWindow_character._simp_1_7": [
       "propext",
       "Classical.choice",
@@ -130941,6 +137687,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.livro.elim": [],
     "TGLV350.Regular.scalarTomitaAdjoint_left_intertwines": [
       "propext",
       "Classical.choice",
@@ -131052,11 +137799,17 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma._f": [],
     "IALD.FatoresCruzados.linear_encoding": [
       "propext",
       "Quot.sound"
     ],
     "Codex.ProfileGuard.guardOp": [],
+    "TGLExt.AMaquinaDoEscalonado.specSemXor3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularPositiveFlow.regularSineWindow._proof_4": [
       "propext",
       "Classical.choice",
@@ -131216,6 +137969,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq": [],
     "TGLExt.the_identity_carries_both": [
       "propext",
       "Classical.choice",
@@ -131240,6 +137994,8 @@
       "propext"
     ],
     "IALD.FitaComCusto.erasePair.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ctorElim": [],
+    "TGLExt.BootstrapTM2Realization.FrameEspectro": [],
     "TGLExt.LightRhoStar.centralizerVectors._proof_1": [
       "propext",
       "Classical.choice",
@@ -131335,6 +138091,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.a_medida_a_poda_definitiva_atravessa_os_muros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.evolved_pair_zero": [
       "propext",
       "Classical.choice",
@@ -131368,6 +138129,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.eq_1": [
+      "propext"
     ],
     "ChatgptAudit.Covariant053.normalizedCovariantForm._proof_4": [
       "propext",
@@ -131410,6 +138174,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.AReleituraDoMerge.0.TGLExt.AReleituraDoMerge.solveIALD.match_1.splitter": [],
     "F1Fecho.RegularScalarClosedTomita.scalarClosedTomita_graph_eq": [
       "propext",
       "Classical.choice",
@@ -131470,8 +138235,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_xorTransforma_par": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.UmPosto.covariant_reading_returns_transported": [],
     "FiniteProductCandidate.plane._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.descerGenerico_prefix_shift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -131483,6 +138258,11 @@
     ],
     "F1Fecho.MaxwellStrip.regularizedVector._proof_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.eq_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.Unitary022.second_weight_square": [
       "propext",
@@ -131631,6 +138411,17 @@
     ],
     "TGLExt.geo_act_mul": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.decodificaPivots_flatMap_encodePivo._proof_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro": [],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleTerminal": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.numberOp._proof_2": [
@@ -131782,6 +138573,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaMask_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarStarCoreAdd._proof_6": [
       "propext",
       "Classical.choice",
@@ -131793,6 +138589,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.polar_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leEquacao_simbolo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -131852,6 +138653,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_2": [],
     "F1Fecho.CanonicalFockPolar.Sdagger": [
       "propext",
       "Classical.choice",
@@ -131968,8 +138770,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.ctorElim": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosAfins.constant.eq_def": [],
     "F1Fecho.ExponentialTomitaInclusion.Sexp_graph_subset_pair_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.terminal_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -132005,6 +138818,11 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.Acc.mk._flat_ctor": [],
+    "TGLExt.BootstrapReadStepShift.liftConfig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.RotulosCompartilhados.0.IALD.RotulosCompartilhados.block_count_le": [
       "propext",
       "Quot.sound"
@@ -132061,6 +138879,10 @@
       "Quot.sound"
     ],
     "IALD.VerbTape.step.eq_1": [],
+    "TGLExt.BootstrapSolverShift.liftEquation": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualOrbitRepresentation._proof_1": [
       "propext",
       "Classical.choice",
@@ -132110,6 +138932,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.splitter": [],
     "F1Fecho.CanonicalWedgeUniqueness.instModuleRealContinuousLinearMapComplexIdSubtypeAEEqFunMomentumCoordinatesFibOrbitalMeasureOfNatMemAddSubgroupH1._proof_1": [
       "propext",
       "Classical.choice",
@@ -132202,6 +139025,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "ChatgptAudit.Optical051.optical_finite_balance_near_zero": [
       "propext",
       "Classical.choice",
@@ -132259,6 +139083,11 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.dataBits.eq_2": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_finaliza": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.tState_E10_E01": [
       "propext",
       "Classical.choice",
@@ -132446,7 +139275,16 @@
     "Codex.FastScan.Machine.walk.injEq": [
       "propext"
     ],
+    "TGLExt.FamilyCoreShortcut.scanBudget._f": [
+      "propext"
+    ],
     "ChatgptAudit.Geometry056.radialFisher": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save.sizeOf_spec": [],
+    "TGLExt.BootstrapFamilyPrefixSimulation.reconstructed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -132496,6 +139334,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.enumList": [],
     "TGLExt.ParNaFaceDeFock.par_ortonormal_das_polarizacoes": [
       "propext",
       "Classical.choice",
@@ -132533,6 +139372,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.samePoint_branch_servers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDetectorBookExtra.limpasNoveisDe_liftBook_append_of_query_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.State.ctorElimType": [],
     "K07.TowerWedge.boost_parameter_at_modular_time._simp_1_7": [
       "propext",
@@ -132561,6 +139410,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftPair4": [],
     "TGLV350.Regular.scalarSelfadjointRightPairMultiplier._proof_7": [
       "propext",
       "Classical.choice",
@@ -132698,6 +139548,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readRun_nonterminal_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.delta_is_the_square_of_its_half": [
       "propext",
       "Classical.choice",
@@ -132772,6 +139627,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos.sizeOf_spec": [],
     "Codex.BranchCircuit.cutEnd": [],
     "ChatgptAudit.FLRW.variable_entropy_derivative._simp_1_6": [
       "propext",
@@ -133073,6 +139929,7 @@
     "IALD.RotulosAfins.Row.offset.injEq": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.tick.sizeOf_spec": [],
     "Codex.FamilyHead.remember._sparseCasesOn_3": [
       "propext"
     ],
@@ -133171,6 +140028,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.saida": [],
     "_private.TGLExt.V350ScalarPairedProjectionBlocks.0.TGLV350.Regular.centralizerGeneratedRightAlgebra": [
       "propext",
       "Classical.choice",
@@ -133194,6 +140052,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_1.eq_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.TwoSweeps.update.match_1": [],
     "ChatgptAudit.Horizons045.finite_site_unitary_mul": [
       "propext",
@@ -133206,6 +140068,11 @@
       "Quot.sound"
     ],
     "TGLExt.HilbertHomeData.mk.sizeOf_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB_low": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -133272,6 +140139,10 @@
     "TGLExt.OIgual.escalar_entre_normalizados_e_um": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.liftEquation.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.OSilencioVivo.paridade2_xorComb_igual": [
@@ -133551,6 +140422,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CopiadorEImpostor.o_impostor_da_uma_so_resposta._simp_1_1": [
       "propext"
     ],
@@ -133598,8 +140474,14 @@
     "ChatgptAudit.WignerOrbit016.axisMomentum._proof_1": [
       "propext"
     ],
+    "TGLExt.DegenerateLightReader.estadoDaSaida": [],
     "IALD.CadeiasDeBolsas.rows.eq_1": [
       "propext"
+    ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACotaDaPoda.pesoDaPoda.match_1.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Fecho.OrbitalSpatial.spatialAction_inverse": [
       "propext",
@@ -133696,6 +140578,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "TGLV350.Regular.scalarCommutantSandwichPair._proof_12": [
       "propext",
       "Classical.choice",
@@ -133723,6 +140608,11 @@
     ],
     "IALD.ParesIndependentes.Symbol": [],
     "TGLV350.compressed._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ODentroOuMorto.soLiterais.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -133777,6 +140667,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ofNat": [],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.body_kept_le": [
       "propext",
       "Classical.choice",
@@ -133817,6 +140708,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellBetaClock.bell_rational_reader_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialLiftPositive.halfValue._proof_2": [
       "propext",
       "Classical.choice",
@@ -133848,6 +140744,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.literal_vale_virar_shift_of_low._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.TheLedgerOfCharges.final_step_named_by_the_payment": [],
     "K07.Horizon.TransportCenter.regularAd._proof_4": [
       "propext",
@@ -133868,6 +140768,11 @@
     ],
     "F1Fecho.BicommutantTwoVector.take._proof_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixControl.afterAC.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.TimeGravitonFlow.module_clock": [
       "propext",
@@ -133890,6 +140795,16 @@
       "Quot.sound"
     ],
     "TGLExt.AFasesDaMaquina.passo_unico._proof_1": [],
+    "TGLExt.BootstrapFieldStationarity.field_stopped_after_n._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaValor_trab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.adT_inv_eq": [
       "propext",
       "Classical.choice",
@@ -133977,6 +140892,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.ctorIdx": [],
     "TGLExt.QGClosureCertificate.instW₂": [
       "propext",
       "Classical.choice",
@@ -134039,6 +140955,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.parity_low_agreement._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Quartic037.binaryRelativeAt.eq_1": [
       "propext",
       "Classical.choice",
@@ -134067,6 +140987,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.viva.elim": [],
     "PsiNetworks.Tape.instFintypeMode.match_3": [],
     "ChatgptAudit.LightRayCore016.negative_translation_breaks_strip_contraction": [
       "propext",
@@ -134229,6 +141150,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.instReprLit.repr": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_1": [],
     "ORDEM016.D6.ModularReadout.spectral_readout": [
       "propext",
       "Classical.choice",
@@ -134278,6 +141200,11 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.instDecidableEqMark.decEq._proof_1": [],
+    "TGLExt.BootstrapReadStep.bootstrapFormula_eq_pinned_reader": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Verdade.inscV.eq_1": [
       "propext",
       "Classical.choice",
@@ -134325,6 +141252,7 @@
     "IALD.GuardasNaFita.at_index": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq": [],
     "TGLExt.helicityRep._proof_2": [
       "propext",
       "Classical.choice",
@@ -134336,6 +141264,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow020.past_integral_initial_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.fechoDoCampo_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -134386,6 +141319,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ODentroOuMorto.Config.mk.noConfusion": [],
     "ChatgptAudit.SignedGibbs.signedEntropyIncrement": [
       "propext",
@@ -134427,6 +141365,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ConteudoNaFita.0.Codex.NamedTape.roundTrip.match_1.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.ctorIdx": [],
     "ORDEM016.D6.pairTomitaGraph._proof_2": [
       "propext",
       "Classical.choice",
@@ -134436,6 +141375,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixCNF_low._simp_1_3": [
+      "propext"
     ],
     "ORDEM016.Photon.ModularRealization.ThreeLocksCoreData.mk.sizeOf_spec": [
       "propext",
@@ -134458,6 +141400,11 @@
       "Quot.sound"
     ],
     "TGL.ModularRealization.cornerOf._proof_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.codificaEquacao.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -134485,9 +141432,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputStacks.match_1.eq_4": [],
     "ChatgptAudit.Transport027.profile_tomita_closed_graph_image": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyTraceDoubling.duplicate_suffix_trace._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.RetaDeLuz.U._proof_5": [
@@ -134539,6 +141491,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.lowSpectrum.eq_1": [],
     "ChatgptAudit.GeneralMetric.metricTraceScalar": [
       "propext",
       "Classical.choice",
@@ -134574,6 +141527,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Cocycle030.site_likelihood_mem_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_lePivo_ticks": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -134707,6 +141665,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.rec": [],
     "TGLExt.logRho_gibbs_boost": [
       "propext",
       "Classical.choice",
@@ -134821,6 +141780,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal.sizeOf_spec": [],
     "TGLExt.OHabitanteDoNome.o_verbo_da_algebra_e_feito_do_par": [
       "propext",
       "Classical.choice",
@@ -134837,6 +141797,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.profile_delta_eigenvector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -134881,6 +141846,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal._sizeOf_inst": [],
     "ChatgptAudit.Continuous050.partialSquareDomain._proof_1": [
       "propext",
       "Classical.choice",
@@ -134937,6 +141903,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.reduzirNova_low_against_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cost054.localPolarizerIterate.eq_1": [
       "propext",
       "Classical.choice",
@@ -134971,10 +141942,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBit.sizeOf_spec": [],
     "ORDEM016.Photon.Contract.KMSAt.rescale._simp_1_3": [
       "propext"
     ],
     "TGLExt.decided_sector_is_J_stable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leTransforma_sep": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -134985,6 +141962,11 @@
       "Quot.sound"
     ],
     "TGLExt.TheVerbSelectsTheAction.Station.ctorIdx": [],
+    "TGLExt.AMaquinaDoEscalonado.specPos2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.Veredito.ctorIdx": [],
     "ChatgptAudit.JointUnitary.twoLabelData._proof_1": [
       "propext"
@@ -135172,6 +142154,10 @@
       "Quot.sound"
     ],
     "TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1": [],
+    "TGLExt.BootstrapTM2Realization.custoUnifiedSaveTerminal_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.GuardasNaFita.addLit._sparseCasesOn_3.else_eq": [
       "propext"
     ],
@@ -135241,6 +142227,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.duplicated_uniform_reads_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.tensorRealPart": [
       "propext",
       "Classical.choice",
@@ -135276,17 +142267,27 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapCanonicalDescentShift.canonicalDescent_prefix_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.shell_boost_ae": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixControl.0.TGLExt.BootstrapFamilyPrefixControl._aux_TGLExt_FamilyPrefixControl___macroRules__private_TGLExt_FamilyPrefixControl_0_TGLExt_BootstrapFamilyPrefixControl_termG_1": [],
     "ChatgptAudit.PolarPeriod016.polar_period_scale._simp_1_1": [
       "propext"
     ],
     "IALD.ParesIndependentes.allows._f": [
       "propext",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoSavePonto.eq_1": [],
+    "TGLExt.BootstrapVariableRenaming.renameCNF_append": [
+      "propext"
     ],
     "IALD.FitaCruzada.Cell.close.elim": [],
     "_private.TGLExt.ParesIndependentes.0.IALD.ParesIndependentes.insert.match_1.eq_2": [
@@ -135461,6 +142462,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Reg.ctorIdx": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillQ2_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_screen_keeps_modular_time": [
       "propext",
       "Classical.choice",
@@ -135541,6 +142547,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Rede.FiberConjugation.transverseNeg._proof_2": [
       "propext",
       "Classical.choice",
@@ -135586,6 +142597,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck.eq_1": [
+      "propext"
+    ],
     "TGLExt.AMaquina.Mecanismo.seleciona": [],
     "ChatgptAudit.Clock040.doubled_phase_gram_determinant": [
       "propext",
@@ -135614,6 +142628,11 @@
     "IALD.FitaComCusto.RawMachine._sizeOf_1": [],
     "Codex.ExplicitCache.Reaches.step": [],
     "F1Fecho.CanonicalFockRightPolar.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.filhosDaPoda_eq_limpas": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -135660,6 +142679,11 @@
     "ChatgptAudit.UVScope016.MetricOperatorRoute.mk.sizeOf_spec": [],
     "Codex.ReuseDispatch.upgrade": [],
     "TGLExt.UnboundedDiracData.mk.sizeOf_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.reachableReturnCost_le": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -135821,6 +142845,7 @@
     "IALD.GuardasNaFita.addLit": [
       "propext"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.eq_2": [],
     "TGLExt.DiscoDeEuler.Disco.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -135915,6 +142940,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_8.splitter": [],
     "Codex.FastScan.State.ctorIdx": [],
     "TGLExt.markov_weight_eTr._simp_1_5": [
       "propext"
@@ -135998,6 +143024,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.reachable_return_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ProgrammerRule.recOn": [],
     "F1Rede.BosonicFockGroupActions.UF_neg": [
       "propext",
@@ -136064,7 +143095,12 @@
       "Quot.sound"
     ],
     "Codex.BranchPresence.ScanState._sizeOf_1": [],
+    "TGLExt.BootstrapLowLiteralShift.mascaraDeLiteral_lowMask": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.CompilaHornNaFita.moves.eq_1": [],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.eq_1": [],
     "TGLExt.TheFlowLawContrast.the_dissipation_law_with_contrast": [
       "propext",
       "Classical.choice",
@@ -136218,6 +143254,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_recurrence._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Response028.prefixModularIncrement": [
       "propext",
       "Classical.choice",
@@ -136229,6 +143269,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteModular.levelHamiltonianCommutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ADescidaDaTensaoMinima.oCustoDoPocoDecresce": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -136309,6 +143354,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarWeightSandwich._proof_3": [
       "propext",
       "Classical.choice",
@@ -136334,6 +143384,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowIndex.congr_simp": [],
     "TGL.GravitonShadow.bellProjector.eq_1": [
       "propext",
       "Classical.choice",
@@ -136411,6 +143462,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.hasLW_mono": [
       "propext",
       "Classical.choice",
@@ -136451,6 +143507,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.toCtorIdx": [],
     "ChatgptAudit.Unitary022.flatUnitaryVacuumMatching._proof_6": [
       "propext"
     ],
@@ -136464,6 +143521,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_10.eq_2": [],
     "F1Fecho.GenericStarConjugation.starCoreOfLeft._proof_3": [
       "propext",
       "Classical.choice",
@@ -136480,6 +143538,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.LocalInteraction.localOrbit._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellBetaClock.bellReading_eq_normalized": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -136549,6 +143612,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_core._proof_1_3": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.modular_horizon_pauli_x_tracial": [
       "propext",
       "Classical.choice",
@@ -136570,6 +143637,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBitTransforma.elim": [],
     "_private.TGLExt.ADescidaPinadaEmMemoria.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_10.eq_1": [],
     "Codex.InscriptionWire.Tx.recOn": [],
     "F1Fecho.MaxwellLocalization.supportedGenerators": [
@@ -136578,6 +143646,11 @@
       "Quot.sound"
     ],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefixBD_safe_over_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -136592,7 +143665,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapSolverShift.liftEquation_fst": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.resolventPhaseFunction_sigmoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -136607,6 +143689,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_satisfies._simp_1_2": [
+      "propext"
     ],
     "_private.TGLExt.CustoDaBuscaLiteral.0.Codex.LiteralSearchCost.firstSuccess.match_1.eq_1": [],
     "TGLExt.the_three_faces._simp_1_4": [
@@ -136644,6 +143729,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_core": [
+      "propext",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.Mode.invalid.sizeOf_spec": [],
     "ChatgptAudit.Continuous049.domainConjugation._proof_2": [
       "propext",
@@ -136666,6 +143755,11 @@
       "Quot.sound"
     ],
     "TGLExt.Santo.aud_two_by_two_symplectic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reconstruction_eq_inscription": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -136766,6 +143860,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACotaDaPoda.filhosDaPoda.match_1.splitter": [],
     "ChatgptAudit.Cost054.polarizer_weight_ratio_identity._simp_1_7": [
       "propext"
     ],
@@ -136776,6 +143871,11 @@
     ],
     "IALD.FitaCruzada.sweep.eq_def": [
       "propext"
+    ],
+    "TGLExt.TM2ExactConstructor.exactTM2Witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.ActionCouplingData.mk._flat_ctor": [
       "propext",
@@ -136812,6 +143912,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_4": [],
     "ChatgptAudit.Optical036.opticalTidalTraceFreeNormSq": [
       "propext",
       "Classical.choice",
@@ -136837,6 +143938,11 @@
       "Quot.sound"
     ],
     "Codex.CrossSelectors.alternatives.eq_1": [],
+    "TGLExt.BootstrapReadStep.readRun_preserves_depthShape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALDRhoStar.Ttgl.eq_1": [
       "propext",
       "Classical.choice",
@@ -136954,6 +144060,11 @@
       "Quot.sound"
     ],
     "Codex.ResidualTape.run._sunfold": [],
+    "TGLExt.ACompletudeDaPoda.revisar._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ACompletude.0.TGLExt.ACompletude.lacoFinal.match_1.splitter": [],
     "TGLExt.EquationOfTruth.ker_threeLocks._simp_1_6": [
       "propext"
@@ -136978,12 +144089,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.noConfusion": [],
     "ORDEM016.ContractV32Proposal.ContratoH2.mk": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Thermal024.gibbs_flat_matter_conserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readRun": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -137078,7 +144195,17 @@
     "ChatgptAudit.MixedQuadraticGibbs.mixed_z_zero._simp_1_2": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraTesta2_aceso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.inverse_frame_metric_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.a_medida_a_escalonadora_decide_semxor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -137287,6 +144414,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellBetaClock.betaBellOperator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGaussianOrbitLinear._proof_3": [
       "propext",
       "Classical.choice",
@@ -137356,6 +144488,10 @@
     "TGLV350.Regular.compactScalarField._proof_3": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.mesmoPonto_lowPrefix_lift._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Trinity.unitario.match_1": [],
@@ -137516,6 +144652,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockPolarRight.lift_predicate_eq": [],
+    "TGLExt.BootstrapReadStep.initialConfig.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellSmearing.smear_add": [
       "propext",
       "Classical.choice",
@@ -137579,8 +144720,16 @@
       "Quot.sound"
     ],
     "TGLExt.NomeComoCodigo.empurrao": [],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.splitter": [],
     "TGLExt.Trinity.atravessaPelos._unsafe_rec": [
       "propext"
+    ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.two_pow_lt_firstSignal": [
+      "propext",
+      "Quot.sound"
     ],
     "TGLExt.the_incoherent_region_is_empty": [
       "propext",
@@ -137600,6 +144749,7 @@
     "TGLExt.T1CompostoFinito.mult._proof_1": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_3.eq_1": [],
     "TGLV350.Regular.AffiliatedPositiveForm.noConfusion": [
       "propext",
       "Classical.choice",
@@ -137629,6 +144779,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b1": [],
     "F1Fecho.CanonicalFockWeightSandwich.scalarWeightLeftProduct._proof_12": [
       "propext",
       "Classical.choice",
@@ -137687,6 +144838,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.literalImplicada_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.resolventImaginaryPower_zero": [
       "propext",
       "Classical.choice",
@@ -137712,6 +144868,7 @@
     "TGLExt.LeiDoDiminuto.tonica_eq._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.ctorIdx": [],
     "Codex.ClauseReply.Correct.match_1": [],
     "ChatgptAudit.Observable035.reference_pauli_fisher_area": [
       "propext",
@@ -137733,6 +144890,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.casesOn": [],
     "ChatgptAudit.Thermal025.cutoff_flat_area_not_matching": [
       "propext",
       "Classical.choice",
@@ -137790,6 +144948,10 @@
     "IALD.GuardasNaFita.Marks.mk._flat_ctor": [],
     "_private.TGLExt.CorrelacoesDistintas.0.IALD.CorrelacoesDistintas.tick.match_1.eq_4": [
       "propext"
+    ],
+    "TGLExt.BootstrapBookShift.conteudoDe_lowPrefix_outside": [
+      "propext",
+      "Quot.sound"
     ],
     "ChatgptAudit.integral_modularPhase": [
       "propext",
@@ -137874,6 +145036,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSolverShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "ChatgptAudit.Cocycle030.phase_quadratic_zero": [
       "propext",
       "Classical.choice",
@@ -137895,6 +145058,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.regularDomainCut_inverse_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleB": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -137936,6 +145104,11 @@
       "Quot.sound"
     ],
     "TGLExt.ImportedSQ.FockCertificate.PF_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.propagation_nil_binary": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -138089,6 +145262,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_decidePivo_b0_ate_vazio._proof_1_5": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.RotulosAfins.decideRows": [
       "propext"
     ],
@@ -138129,6 +145306,11 @@
     "F1Fecho.ConcreteWeyl.D._proof_4": [
       "propext"
     ],
+    "TGLExt.OTeoremaDoLeitor.o_veredito_da_fronteira_e_o_leitor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.theIsotoneNetTrace._proof_5": [
       "propext",
       "Classical.choice",
@@ -138144,6 +145326,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.casesOn": [],
     "TGLV350.Regular.scalarGNSOrbit._proof_12": [
       "propext",
       "Classical.choice",
@@ -138221,6 +145404,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.LeiDoDiminuto.Lei.E0_e_a_leitura": [
       "propext",
       "Classical.choice",
@@ -138272,10 +145460,16 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Machine.halt.inj": [],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "TGLExt.TheAxiomAndTheFalseWitness.post_mul_compl": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_5.else_eq": [
+      "propext"
     ],
     "TGLV350.Regular.intervalShiftIntegral._proof_2": [
       "propext"
@@ -138466,6 +145660,11 @@
     ],
     "Codex.SecondRead.instDecidableEqBits.decEq._proof_1": [],
     "F1Fecho.OrbitalSpatial.generatedPoincare_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_preserves_depthShape._proof_1_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -138717,6 +145916,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha.match_1": [],
     "ChatgptAudit.Cocycle030.towerPiAlgHom._proof_9": [
       "propext",
       "Classical.choice",
@@ -138801,6 +146001,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB": [],
     "F1Fecho.StripMaximum.strip": [
       "propext",
       "Classical.choice",
@@ -138867,6 +146068,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.dualFixedWeight._proof_1": [
       "propext",
       "Classical.choice",
@@ -138908,6 +146114,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_leTransforma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.VerbInhabitant.VerbWitness.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -138926,6 +146137,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraDecide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SecondRead.instReprBits.repr": [
       "propext"
     ],
@@ -138938,6 +146154,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_14": [],
     "ChatgptAudit.FiniteResponseRecord.decode_quadratic_response": [
       "propext",
       "Classical.choice",
@@ -139132,6 +146349,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.posQ": [],
     "Codex.ExplicitCache.row.eq_1": [
       "propext",
       "Quot.sound"
@@ -139146,6 +146364,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapSolverShift.liftSpectrum": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.CertifiedRead.exactWord": [
       "propext",
       "Quot.sound"
@@ -139156,7 +146378,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OrientedFace.OrientedResponse.mk.noConfusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readRun_true_is_sound": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -139436,6 +146668,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.clausulaMax_ge": [
+      "propext"
+    ],
     "TGLV350.Regular.scalarWeightStarRightProduct": [
       "propext",
       "Classical.choice",
@@ -139527,6 +146762,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawLiteralAt_shiftPair4": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockSpectralGNS.rightRegularization_orbit": [
       "propext",
       "Classical.choice",
@@ -139556,6 +146795,10 @@
     "F1Fecho.CanonicalFockPolarRight.instCompleteSpaceSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleComplexGNSHilbert": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepShift.liftStack.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "IALD.CorrelacoesDistintas.interleaved_fold": [
@@ -139595,6 +146838,16 @@
       "Quot.sound"
     ],
     "IALD.PsiBitNaFronteira.pairedAdvance_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_poda_decide_com_a_cota._proof_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -139664,6 +146917,11 @@
     ],
     "TGLExt.corner_sandwich": [],
     "TGLExt.ContratoQGv31.ContratoH2.commuting_translations_excluded._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -139745,11 +147003,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.testaBit.elim": [],
     "ChatgptAudit.ForgedStress.nullRead_entries": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputPreparation.match_4.eq_2": [],
     "IALD.FatoresCruzados.Core.label": [],
     "IALD.ParesIndependentes.flat_pass": [
       "propext",
@@ -139786,6 +147046,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal.noConfusion": [],
     "TGLExt.pd.eq_1": [
       "propext",
       "Classical.choice",
@@ -139800,6 +147061,20 @@
     "_private.TGLExt.V350ScalarCommutantSandwich.0.TGLV350.Regular.boundedRightStarMul": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldStationarity.field_stopped_after_rank_budget._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapSaveFrames.0.TGLExt.BootstrapTM2Realization.correr_one_of_step": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Cocycle030.likelihood_prefix_mem_factor": [
@@ -139886,6 +147161,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ctorElimType": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockConcreteSpecializationR2.0.F1Fecho.CanonicalFockConcreteSpecializationR2.nativeNormedAddCommGroup._proof_5": [
       "propext",
       "Classical.choice",
@@ -139943,6 +147219,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "TGLExt.Posto.rhoOut_zero": [
       "propext",
       "Classical.choice",
@@ -140065,6 +147342,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.enumList_getElem?_ctorIdx_eq": [
+      "propext"
+    ],
     "ChatgptAudit.delta_quadratic": [
       "propext",
       "Classical.choice",
@@ -140147,6 +147427,11 @@
       "Quot.sound"
     ],
     "TGLExt.TorcaoNaOndaPlana.conexaoChataComTorcaoTemporal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_filter_le._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -140258,6 +147543,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.solveIALD._unsafe_rec": [
+      "propext"
+    ],
     "TGLV350.Regular.scalarGaussianRestrictedAmbientRepresentation._proof_6": [
       "propext",
       "Classical.choice",
@@ -140324,6 +147612,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.eq_1": [],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "ChatgptAudit.LightRayCore016.twist_preserved_iff": [
       "propext",
       "Classical.choice",
@@ -140336,6 +147626,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.LocalCentralizerInput.ortho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia.mk._flat_ctor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -140359,6 +147654,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.solveIALD._f": [
+      "propext"
     ],
     "TGLExt.fullFromWitnessV3": [
       "propext",
@@ -140486,11 +147784,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ponto": [],
     "ChatgptAudit.FLRW.SectorFluid.correctedTotalPressure": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp": [],
     "ChatgptAudit.FisherField.probability_weights_derivative": [
       "propext",
       "Classical.choice",
@@ -140512,6 +147812,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.NullRay016.area_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaPonto_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -140551,6 +147856,11 @@
       "Quot.sound"
     ],
     "TGLExt.TraducaoTuring.a_trava_fatora": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_cota_da_poda_e_exponencial._proof_1_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -140702,6 +148012,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepShift.liftStack.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.PoincareGroup.recOn": [
       "propext",
       "Classical.choice",
@@ -140777,11 +148091,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp.elim": [],
     "ORDEM016.Photon.Contract.ContratoH2.no_rekappa.match_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.inserirAnotado.match_1.eq_2": [],
     "TGLV350.Regular.scalarRightAdjointPair_smul._proof_4": [
       "propext",
       "Classical.choice",
@@ -140868,6 +148184,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.copiaPonto_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Atrator.OpticalPopulation.R.eq_1": [
       "propext",
       "Classical.choice",
@@ -140889,6 +148210,11 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellLocalization.compactLocalized._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.empty_descent_two_fixed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -141208,6 +148534,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_10": [],
     "Codex.ResidualTape.displacements._sparseCasesOn_2.else_eq": [
       "propext"
     ],
@@ -141216,6 +148543,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.splitter": [],
     "TGLExt.TheFlowLawContrast.survivingWeightContrast_pos": [
       "propext",
       "Classical.choice",
@@ -141401,6 +148729,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.espectro": [],
     "Codex.TwoSweeps.past._unsafe_rec": [],
     "Codex.InscriptionWire.txStep.eq_2": [],
     "ChatgptAudit.Boost044.boost_field_partial": [
@@ -141483,6 +148812,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.rankedStack.match_1.eq_1": [],
     "F1Fecho.RegularNormalizedFourier.spectralCode._proof_2": [
       "propext",
       "Classical.choice",
@@ -141493,7 +148823,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified._sizeOf_inst": [],
     "IALD.RotulosAfins.footprint.eq_2": [],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz": [],
     "TGLExt.miguelFamily_inv": [
       "propext",
       "Classical.choice",
@@ -141626,6 +148958,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.ciclo_dos_pivots._proof_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.chainRoot_isHermitian": [
       "propext",
       "Classical.choice",
@@ -141676,6 +149013,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.sep": [],
     "ChatgptAudit.Flow018.transverseProjection": [
       "propext",
       "Classical.choice",
@@ -141700,6 +149038,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Tape.Mode.scan.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList": [],
     "ChatgptAudit.Continuous049.boundedSpectralMultiplier._proof_5": [
       "propext",
       "Classical.choice",
@@ -141715,6 +149054,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "ChatgptAudit.LocalStress.testDerivative": [
       "propext",
       "Classical.choice",
@@ -141801,6 +149141,7 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.Mark.digit.sizeOf_spec": [],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqSimboloE._proof_2": [],
     "IALD.RotulosCompartilhados.unsat_probes": [
       "propext",
       "Classical.choice",
@@ -142090,7 +149431,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.posQ.elim": [],
     "PsiNetworks.Tape.Letter": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.trabalho.sizeOf_spec": [],
     "ChatgptAudit.FiniteModular.finite_hamiltonian_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -142174,6 +149517,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.aCorrida.match_1.eq_1": [],
     "F1Fecho.CanonicalFockModularIdentification.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert._proof_2": [
       "propext",
       "Classical.choice",
@@ -142202,6 +149546,11 @@
     ],
     "Codex.FamilyHead.Addr.ctorElim": [],
     "ORDEM016.EquationOfTruth.QubitScalar.deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.family_dimension_three": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -142261,6 +149610,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase": [],
     "ORDEM016.Photon.Contract.ContratoH2.kms_product_is_two_pi": [
       "propext",
       "Classical.choice",
@@ -142287,6 +149637,7 @@
       "Quot.sound"
     ],
     "Codex.PolinomioPorEscolha.Letter": [],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.revisar.match_1.splitter": [],
     "TGLV350.Regular.shift_fibre_sandwich": [
       "propext",
       "Classical.choice",
@@ -142363,6 +149714,9 @@
       "Quot.sound"
     ],
     "TGLExt.AVerificadoraTM2.PV.contagem.elim": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_4.eq_2": [
+      "propext"
+    ],
     "TGLExt.sigma_omega": [
       "propext",
       "Classical.choice",
@@ -142413,6 +149767,11 @@
       "propext"
     ],
     "F1Fecho.CanonicalFockPositiveShiftTransportR2.positiveAsCore._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MergeReadingRetraction.mergeIdentityCollapse": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -142482,12 +149841,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.phiCicloDaPoda._proof_1": [],
     "ChatgptAudit.flat_constant_gradient": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "IALD.FitaComCusto.step": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.match_1.eq_2": [],
     "_private.TGLExt.AContagemDaTensaoMinima.0.TGLExt.ATensaoMinima.lacoDaTensaoMinima.match_1.eq_2": [],
     "ChatgptAudit.BondLocality.cutoff_bracket_stabilizes._simp_1_1": [
       "propext",
@@ -142504,6 +149865,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldStationarity.field_step_increases_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "ChatgptAudit.Relative031.relative_delta_domain_le": [
       "propext",
       "Classical.choice",
@@ -142512,6 +149879,10 @@
     "TGLExt.QGReaderUVLock.HminMic": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.literal_vale_virar_shift_of_low": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.WignerRapidityMeasure016.orbital_positive_energy_v31_shape": [
@@ -142524,6 +149895,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_2": [],
     "F1Rede.Wedge.scalar_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -142695,6 +150067,7 @@
     "ChatgptAudit.Optical043.jacobi_log_derivative_hasDerivAt._simp_1_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.ctorElim": [],
     "Codex.OrthantRelation.travel._sparseCasesOn_2": [
       "propext"
     ],
@@ -142769,7 +150142,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.limpaPontoUp_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorContraction.contraction._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.recover_betaEvolve": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -142853,7 +150236,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leTransforma_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.SparseHornTape.instDecidableEqMode.decEq._proof_7": [],
+    "TGLExt.BootstrapTM2Realization.inputStacks.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Transport027.profile_flow_strongly_continuous": [
       "propext",
       "Classical.choice",
@@ -142879,6 +150272,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk.inj": [],
     "FiniteProductCandidate.changeBasis._proof_1": [
       "propext",
       "Classical.choice",
@@ -142955,6 +150349,7 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.Mode.back": [],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ofNat": [],
     "F1Fecho.OrbitalScreen.halfTurn_sq": [
       "propext",
       "Classical.choice",
@@ -142965,10 +150360,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyCoreShortcut.shortcut.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ModularDephasingBridge.coarse_preserves_vacuum": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
     ],
     "IALD.ParesIndependentes.probe_visits": [
       "propext",
@@ -143207,6 +150609,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_xorTransforma_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.stationaryExpectationInput": [
       "propext",
       "Classical.choice",
@@ -143329,6 +150736,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.ramo_decidePivo_some._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.rindler_flat": [
       "propext",
       "Classical.choice",
@@ -143442,6 +150853,10 @@
     "TGLExt.recognition_across_distinct_inscriptions": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorD": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.PonteCookLevin.respostaDaLeitura": [
@@ -143576,6 +150991,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.enter_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.bounded_application_tendsto": [
       "propext",
       "Classical.choice",
@@ -143631,6 +151051,9 @@
       "Quot.sound"
     ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.xorRows.match_1.splitter": [
+      "propext"
+    ],
+    "TGLExt.BootstrapReadStep.readable_append._simp_1_1": [
       "propext"
     ],
     "ChatgptAudit.UnboundedTransform016.normalizedInput._proof_12": [
@@ -143754,9 +151177,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_sublist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalWedgeUniqueness.instModuleRealContinuousLinearMapComplexIdSubtypeAEEqFunMomentumCoordinatesFibOrbitalMeasureOfNatMemAddSubgroupH1._proof_2": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.liftEquation.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarPairedProjection_B_right": [
@@ -143775,6 +151207,11 @@
       "Quot.sound"
     ],
     "Codex.ReachedLayer.concrete_bit._simp_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeSimboloE._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -143934,7 +151371,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified": [],
     "TGLExt.Trinity.unitario_some.match_1_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraPivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalScreen.regular_orbital_ae": [
       "propext",
       "Classical.choice",
@@ -143960,6 +151403,11 @@
     ],
     "TGLExt.generates.eq_2": [
       "propext"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Fecho.RegularRightAverage.scalarWeight_right_average_le": [
       "propext",
@@ -144057,6 +151505,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyCoreShortcut.0.TGLExt.FamilyCoreShortcut.scanBudget.match_1.splitter": [],
     "ChatgptAudit.Clock045.arbitrary_common_clock_pair_incompatible": [
       "propext",
       "Classical.choice",
@@ -144072,12 +151521,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.tick": [],
     "ORDEM016.Photon.SpecificAQFT.leftWedge": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.EquacaoDeCampoDaQuedaNaOndaPlana.o_balanco_de_area_da_queda_e_ricci": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.map_attach_peso": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -144120,6 +151575,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.point": [],
     "F1Rede.BosonicSectors.pureAlgebraic._sunfold": [
       "propext",
       "Classical.choice",
@@ -144183,6 +151639,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Santo.optical_channel_fixed_state_is_half_identity": [
       "propext",
       "Classical.choice",
@@ -144220,11 +151681,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraXor2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaEALeitura.a_maquina_levantada_calcula_todos_os_custos": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeCelulaB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal._sizeOf_1": [],
     "F1Fecho.GenericStarConjugation.regular_conjugation_star": [
       "propext",
       "Classical.choice",
@@ -144346,6 +151818,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSolverShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "F1Fecho.FieldWeyl.rotate_neg": [
       "propext",
       "Classical.choice",
@@ -144424,6 +151897,11 @@
       "Quot.sound"
     ],
     "F1Fecho.WeylFlow.wedgeFlow._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_cota_da_poda_fechada": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -144517,6 +151995,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.salvaEspectro_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputStacks.match_1.eq_3": [],
     "ChatgptAudit.chainLocalAlgebra._proof_6": [
       "propext",
       "Classical.choice",
@@ -144546,6 +152030,11 @@
       "Quot.sound"
     ],
     "TGLExt.stationLambda_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_27": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -144597,11 +152086,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaPonto_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.FitaComCusto.Mask.noConfusion": [],
     "TGLV350.Regular.scalarRightRegularizationLinear._proof_12": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapChoiceShift.custoCNF_append": [
+      "propext"
     ],
     "IALD.FitaComCusto.instDecidableEqMark.decEq._proof_7": [],
     "ChatgptAudit.Angular034.phase_site_inner": [
@@ -144696,9 +152192,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM2.sizeOf_spec": [],
     "IALD.GuardasNaFita.Registers.noConfusionType": [],
     "TGLExt.generates.eq_4": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraInsere_valor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.Posto.sin_sq_thetaMiguel": [
       "propext",
@@ -144727,6 +152229,10 @@
     "TGLExt.theBenchDirac": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapChoiceShift.custoCNF_prefix_shift": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.QGReaderUVLock.uv_dissolved_by_typing": [
@@ -144790,6 +152296,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.pontoConstruido_lift_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SignedGibbs.signed_entropy_limit": [
       "propext",
       "Classical.choice",
@@ -144830,6 +152341,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada.elim": [],
     "Codex.SinglePhase.Machine.rec": [],
     "TGLExt.V350Continuous.factorFlow._proof_14": [
       "propext",
@@ -145079,6 +152591,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.return_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OrientedFace.balance_on_the_conjugate_face": [
       "propext",
       "Classical.choice",
@@ -145231,6 +152748,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.distinct_book_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraInsere": [],
     "TGLExt.ATensaoFundamental.lacoDaTensao._sunfold": [
       "propext",
       "Classical.choice",
@@ -145238,6 +152761,11 @@
     ],
     "PsiNetworks.Net.parallel": [],
     "IALD.FitaCruzada.Registers.recOn": [],
+    "TGLExt.ACorrecaoDaEscalonadora.inserirAnotado.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.BondLocality.cutoffBracket._proof_1": [
       "propext",
       "Classical.choice",
@@ -145249,6 +152777,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.TransporteDaInscricao.0.Codex.InscriptionWire.rxStep.match_1.eq_3": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.entrada.sizeOf_spec": [],
     "ChatgptAudit.Screen014.completion_coefficients_solve._simp_1_6": [
       "propext"
     ],
@@ -145543,12 +153072,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.family_summary_distinct_at": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Covariant053.doubleFlipY": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Wick016.exp_genK_eq_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.o_nome_e_o_programa": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -145604,6 +153142,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_leEspectro_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Completion042.growing_summable_null_realization": [
       "propext",
       "Classical.choice",
@@ -145623,6 +153166,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransforma.sizeOf_spec": [],
     "TGLExt.the_eighth_clause_without_J": [
       "propext",
       "Classical.choice",
@@ -145654,6 +153198,12 @@
     ],
     "IALD.FitaComCusto.Mark.ctorElim": [],
     "TGLExt.Operador.em_dois_valores_o_nego_me_nao_opera": [],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqSimboloE._proof_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_lePivo_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.towerDeltaClosed": [
       "propext",
       "Classical.choice",
@@ -145674,6 +153224,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.saida": [],
     "F1Fecho.CanonicalFockCoefficientIntervals.intervalCore_left": [
       "propext",
       "Classical.choice",
@@ -146051,11 +153602,17 @@
     ],
     "Codex.CrossedPairStream.Mode.dead": [],
     "IALD.VerbTape.Symbol.ctorElim": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.PerfilDeSinais.0.Codex.SignProfile.dominates": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.familyRaw.eq_1": [],
     "F1Fecho.TensorL2.unitary.congr_simp": [
       "propext",
       "Classical.choice",
@@ -146186,6 +153743,7 @@
     "TGLExt.TimeGravitonFlow.module_clock._simp_1_7": [
       "propext"
     ],
+    "_private.TGLExt.FamilyMergeIdentity.0.IALD.LeitorDaFormula.extendBranch.match_1.splitter": [],
     "TGLExt.Santo.aud_discrete_step_can_be_a_post": [
       "propext",
       "Classical.choice",
@@ -146246,6 +153804,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.getElem_ofFn_bool": [
+      "propext"
     ],
     "F1Fecho.MaxwellLocalization.physicalFourier_component": [
       "propext",
@@ -146354,6 +153915,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.recordIsInside_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.ExponentialLift.core_graph_sequence": [
       "propext",
       "Classical.choice",
@@ -146407,6 +153973,19 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.formula_input_length": [
+      "propext"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeBootstrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AFasesDaMaquina.fase_reverter._proof_2": [
       "propext",
       "Classical.choice",
@@ -146426,6 +154005,7 @@
     "F1Fecho.Creation.Weyl_exponential_segal._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.lePonto.elim": [],
     "ChatgptAudit.Relative031.bounded_congruence_graph_iff": [
       "propext",
       "Classical.choice",
@@ -146469,6 +154049,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.equacao_da_escalonadora._simp_1_2": [
+      "propext"
     ],
     "ChatgptAudit.WignerRapidityMeasure016.chart_inverse_of_positive._simp_1_6": [
       "propext"
@@ -146682,6 +154265,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.b0": [],
     "ChatgptAudit.UnboundedTransform016.unboundedTransform_pays_contract": [
       "propext",
       "Classical.choice",
@@ -146778,7 +154362,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_18": [],
     "IALD.VerbTape.Symbol.negative": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto": [],
     "ChatgptAudit.Screen014.velocity_frame_screen": [
       "propext",
       "Classical.choice",
@@ -146800,6 +154386,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGNSCutMap_intertwines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPonto_dado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -146943,6 +154534,7 @@
       "Quot.sound"
     ],
     "Codex.BranchCircuit.rewind.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro": [],
     "TGLV350.Fourier.fourier_integral_lintegral_norm_sq": [
       "propext",
       "Classical.choice",
@@ -146973,11 +154565,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaUnified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkModularCore.coreEmbedding._proof_22": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaB": [],
     "ORDEM016.ContractV32Proposal.ContratoH2.casesOn": [
       "propext",
       "Classical.choice",
@@ -147081,6 +154679,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.findPivot_low_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.orbitalGenerators": [
       "propext",
       "Classical.choice",
@@ -147131,6 +154734,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Orbit052.orbitDotForm._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.readRun_false_feeds_terminal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -147188,6 +154796,12 @@
     ],
     "Codex.QueryWidth.follow._f": [],
     "IALD.FitaComCusto.Registers.mk._flat_ctor": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.terminal.elim": [],
     "TGLExt.ErgodicidadeDeMautner.a_algebra_do_certificado_fisico_e_a_da_cunha": [
       "propext",
       "Classical.choice",
@@ -147257,6 +154871,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTraceToReturn.readRun_live_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxQ2.sizeOf_spec": [],
     "TGLExt.NomeComoCodigo.escolha_so_depende_do_predicado": [
       "Classical.choice"
     ],
@@ -147309,6 +154929,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapChoiceShift.0.TGLExt.BootstrapChoiceShift.oMelhorDe_shift_of_scores.match_1_1.splitter": [],
     "ChatgptAudit.Completion042.amplitude_response_null_value_iff._simp_1_7": [
       "propext",
       "Classical.choice",
@@ -147383,6 +155004,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyCNFShift.rawCNFAt_family_succ_decomp": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.three_locks_corner_dim_le": [
       "propext",
       "Classical.choice",
@@ -147402,6 +155027,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaValor.elim": [],
     "Codex.CrossedPairStream.instDecidableEqMode.decEq._proof_21": [],
     "Codex.ChainTape.Path.casesOn": [],
     "TGLExt.Trinity.atravessaPelos.eq_2": [
@@ -147526,6 +155152,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.eq_2": [],
     "TGLExt.QGClosureCertificateStrong.H": [
       "propext",
       "Classical.choice",
@@ -147583,6 +155210,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount._unsafe_rec": [],
     "ChatgptAudit.Cocycle030.likelihood_filter_positive": [
       "propext",
       "Classical.choice",
@@ -147681,6 +155309,11 @@
       "propext"
     ],
     "Codex.InscriptionWire.symbol.match_1": [],
+    "TGLExt.BootstrapTM2Realization.input_control_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FamilyHead.lane": [],
     "TGLV350.Regular.scalarRightAdjointPair_add._proof_2": [
       "propext",
@@ -147706,6 +155339,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorC.congr_simp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.a_medida_a_transforma_preserva_dois_ticks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PhysicalNetData.mk._flat_ctor": [
       "propext",
       "Classical.choice",
@@ -147727,6 +155369,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.save": [],
     "F1Fecho.PairTomita.closedTomita_involutive": [
       "propext",
       "Classical.choice",
@@ -147743,6 +155386,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarDualWeight_bounded_base_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -147803,6 +155451,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_17": [],
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.update.match_1.splitter": [],
     "TGLExt.T1CompostoFinito.mult_eq_one_iff": [
       "propext",
@@ -148065,6 +155714,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_10.splitter": [],
     "Codex.IndependentBlocks.read_word": [
       "propext",
       "Classical.choice",
@@ -148130,6 +155780,11 @@
       "propext"
     ],
     "ChatgptAudit.Horizons045.finite_site_horizon_site_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leTransforma_tick": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -148209,7 +155864,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasUnified.match_1": [],
     "IALD.GuardasNaFita.Rank.one.elim": [],
+    "TGLExt.BootstrapLiteralShift.literalImplicada_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CorteDosParesIntercalados.0.Codex.CrossedPairStream.after_pairs": [
       "propext"
     ],
@@ -148341,6 +156002,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.NamedTape.Visit.mk.inj": [],
     "ChatgptAudit.closedTomitaDomain._proof_1": [
       "propext",
@@ -148364,6 +156030,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto": [],
     "TGLExt.Trinity.nomesDaFronteira": [],
     "TGLExt.TraducaoTuring.travaOp.eq_1": [
       "propext",
@@ -148496,6 +156163,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDetectorBookExtra.limpasNoveisDe_liftBook_append_irrelevant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.V351ModularCutBalance.0.TGLV350.Regular.damped_phase_commutative_balance": [
       "propext",
       "Classical.choice",
@@ -148519,6 +156191,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.OSinalDeRetorno.0.TGLExt.OSinalDeRetorno.lacoComRetorno.match_1.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar.elim": [],
     "TGLExt.CamadaCientifica.a_trava_pousa_e_volta": [
       "propext",
       "Classical.choice",
@@ -148571,6 +156244,11 @@
     ],
     "Codex.NamedTape.Reg.ctorIdx": [],
     "F1Fecho.WedgeLaplace.kernel_lower_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_8": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -148810,6 +156488,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.lowIndex_eq_iff": [],
     "F1Fecho.CanonicalFockWeightPolar.scalarTomitaPolarFactor_coefficient": [
       "propext",
       "Classical.choice",
@@ -148968,6 +156647,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_5": [
       "propext"
     ],
@@ -148985,11 +156669,17 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.splitter": [],
     "TGLExt.AMaquinaVerifica.o_cauda_do_literal._proof_1_1": [
       "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.flat_null_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.embedSaveCfg": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -149042,6 +156732,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeEquation_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OHabitanteDoNome.moradas_iguais_tem_o_mesmo_verbo": [
       "propext"
     ],
@@ -149066,6 +156761,7 @@
       "Quot.sound"
     ],
     "IALD.CustoDaTabela.Mark.neg.elim": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq._proof_2": [],
     "IALD.RotulosCompartilhados.Op.reject.elim": [],
     "TGLExt.Ledger.ctorIdx": [
       "propext",
@@ -149150,6 +156846,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxVal": [],
     "ChatgptAudit.CocycleDerivative.canonical_cocycle_generator_equation": [
       "propext",
       "Classical.choice",
@@ -149261,6 +156958,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveFrames_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.transverseMass": [
       "propext",
       "Classical.choice",
@@ -149354,12 +157055,14 @@
     "TGLV350.Regular.scalarPolarRight_isClosed._simp_1_2": [
       "propext"
     ],
+    "TGLExt.FamilyCoreShortcut.coreCheck.eq_1": [],
     "_private.TGLExt.ClausulaNoSeparador.0.Codex.FreeSeparator.emit_formula": [
       "propext"
     ],
     "ChatgptAudit.Response028.relative_atom_upper._simp_1_7": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2_Parte2.passoReduzir.match_1.eq_1": [],
     "_private.TGLExt.EliminacaoDePares.0.Codex.PairElimination.branch_spec._proof_1_3": [
       "propext",
       "Classical.choice",
@@ -149441,6 +157144,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep_true_is_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ModularCharge016.ModularChargeLink._proof_1": [
       "propext"
     ],
@@ -149487,6 +157195,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransforma.elim": [],
     "ChatgptAudit.Horizons045.finite_site_horizon_swap_right": [
       "propext",
       "Classical.choice",
@@ -149507,6 +157216,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputStacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FreeSeparator.emit": [
       "propext"
     ],
@@ -149523,6 +157237,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.match_1": [],
     "ChatgptAudit.SelectedSigma.selected_complement_sum": [
       "propext",
       "Classical.choice",
@@ -149553,6 +157268,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_satisfies._simp_1_2": [
+      "propext"
     ],
     "TGLExt.omega_ratio_site0": [
       "propext",
@@ -149616,6 +157334,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Commutation032.likelihoodModularProduct._proof_1": [
       "propext",
       "Classical.choice",
@@ -149643,6 +157366,10 @@
     "TGLExt.conjByJ._proof_5": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.rawLiteralAt": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Relative031.filter_mul_inverse": [
@@ -149674,10 +157401,16 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Ruler._sizeOf_1": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro.elim": [],
     "Codex.SharedReader.both.eq_2": [
       "propext"
     ],
     "ChatgptAudit.Thermal024.gibbs_response_null_stress": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixStates.resurrection_AC": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -149728,6 +157461,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readRun_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularScalarTomitaClosure.scalarGaussian_maps_graph_closure": [
       "propext",
       "Classical.choice",
@@ -149751,7 +157489,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaUnified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.exists_preimage_of_inner_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_33": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -149786,6 +157534,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk.injEq": [
+      "propext"
+    ],
     "F1Fecho.TensorContraction.raw._proof_7": [
       "propext",
       "Classical.choice",
@@ -149796,6 +157547,11 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.arg": [],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cost054.unitary_velocity_derivative_zero._abel_1_3": [
       "propext",
       "Classical.choice",
@@ -149833,6 +157589,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.TwoSweeps.atSign": [],
     "ChatgptAudit.conserved_null_tensor_is_constant_metric_multiple": [
       "propext",
@@ -149845,6 +157606,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.BoundedPerturbation.bounded_cocycle_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4_var_ge_four": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -150002,6 +157768,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.flip_zero_single": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.ContratoImportH3.rec": [
       "propext",
       "Classical.choice",
@@ -150131,6 +157901,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda.match_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.boundedMapModulus._proof_7": [
       "propext",
       "Classical.choice",
@@ -150193,6 +157968,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida.sizeOf_spec": [],
     "ChatgptAudit.Teleological016.weightedTail.eq_1": [
       "propext",
       "Classical.choice",
@@ -150483,6 +158259,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE._sizeOf_inst": [],
     "ChatgptAudit.Clock045.StateClock.noConfusion": [
       "propext",
       "Classical.choice",
@@ -150578,6 +158355,11 @@
     "TGLExt.EquationOfTruth.hasDerivAt_profA._simp_1_4": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapParityShift.0.TGLExt.BootstrapParityShift.parityTerm.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ResidualTape.step.eq_5": [],
     "TGLExt.ImportedSQ.wedgeFrame_screen_flat": [
       "propext",
@@ -150628,6 +158410,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Transport027.profileEigenvector.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.inputConfig": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -150700,6 +158487,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk.sizeOf_spec": [],
     "TGLV350.Regular.scalarGNSRepresentation_preserves_positive_directed_isLUB._simp_1_3": [
       "propext"
     ],
@@ -150946,6 +158734,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaValor_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.each_fold_is_a_complex_structure": [
       "propext",
       "Classical.choice",
@@ -151074,11 +158867,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_satisfies._simp_1_3": [
+      "propext"
+    ],
     "TGLExt.ContratoQGv31.kmsStrip": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDoorDetector.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "ChatgptAudit.Thermal024.gibbs_weights_derivative._simp_1_3": [
       "propext"
     ],
@@ -151117,6 +158914,11 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.instDecidableEqMode.decEq._proof_12": [],
+    "TGLExt.BootstrapReadStep.step_book_stack_balance._proof_1_6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoRestoreEspectro.eq_1": [],
     "TGLExt.V350Continuous.factorFlow._proof_21": [
       "propext",
       "Classical.choice",
@@ -151161,6 +158963,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_1.eq_1": [],
     "ChatgptAudit.SelectedAtlas.real_eq_of_rational_cuts": [
       "propext",
       "Classical.choice",
@@ -151203,6 +159006,7 @@
     "TGLExt.internal_ratios_are_alpha_blind._simp_1_2": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.insereFinal.sizeOf_spec": [],
     "ChatgptAudit.Horizons045.finite_site_horizon_stationary_covariance": [
       "propext",
       "Classical.choice",
@@ -151259,6 +159063,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.recOn": [],
     "IALD.RotulosAfins.coordinate.eq_2": [
       "propext"
     ],
@@ -151326,6 +159131,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro.elim": [],
     "TGLExt.SimTM2.Word": [],
     "TGLExt.SondaContagem.o_numerador_determina._proof_1_1": [
       "propext",
@@ -151404,6 +159210,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftFin4._proof_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_4": [
       "propext"
     ],
@@ -151412,6 +159222,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE._sizeOf_inst": [],
     "ChatgptAudit.Response028.amplitudeState": [
       "propext",
       "Classical.choice",
@@ -151421,6 +159232,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_2.else_eq": [
+      "propext"
     ],
     "ChatgptAudit.Flow016.variationalDomain": [
       "propext",
@@ -151496,6 +159310,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftFin4.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.PIgualNP.solucao_fixa_sse_no_nucleo": [
       "propext",
       "Classical.choice",
@@ -151560,6 +159378,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Expectation047.operator_block_sum_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsInside.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -151664,6 +159487,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UnitaryDuhamel.operatorRationalAlgebra._proof_1": [
       "propext",
       "Classical.choice",
@@ -151689,7 +159517,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_1.eq_2": [],
     "ChatgptAudit.Collapse057.plusDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.salvaFrames_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -151709,6 +159543,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.drenaInsereFinal.elim": [],
     "IALD.RotulosCompartilhados.word_spec._simp_1_2": [
       "propext",
       "Quot.sound"
@@ -151737,6 +159572,10 @@
     "ChatgptAudit.WeakDeltaPair._proof_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapSaveFrames.0.TGLExt.BootstrapTM2Realization.correr_three_of_steps": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_3": [
@@ -151768,6 +159607,11 @@
     "IALD.RotulosCompartilhados.search._sunfold": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalSpatial.spatialAction_refl": [
       "propext",
       "Classical.choice",
@@ -151791,6 +159635,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.casesOn": [],
     "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_source_conserved": [
       "propext",
       "Classical.choice",
@@ -151802,6 +159647,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal": [],
     "ChatgptAudit.FieldMutations.H2WithoutSmooth.mk._flat_ctor": [
       "propext",
       "Classical.choice",
@@ -151818,6 +159664,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "ORDEM016.Photon.Contract.ContratoH2.reindex._simp_8": [
       "propext"
     ],
@@ -151828,6 +159675,11 @@
     ],
     "TGLExt.opWeight_atom_one._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPontoUp_nil": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "Codex.FastScan.Machine.halt.injEq": [
@@ -151885,6 +159737,7 @@
       "Quot.sound"
     ],
     "Codex.FastScan.State": [],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE": [],
     "Codex.IndependentBlocks.separated.eq_def": [
       "propext",
       "Classical.choice",
@@ -152027,6 +159880,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_mask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.InscriptionWire.instDecidableEqTx.decEq._proof_5": [],
     "K07.Horizon.TransportCenter.regularAd._proof_8": [
       "propext",
@@ -152118,6 +159976,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.correrE.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.four_frame_gives_lorentz_metric": [
       "propext",
       "Classical.choice",
@@ -152126,6 +159988,10 @@
     "ChatgptAudit.UnifiedRecorded.unified_area_matching_iff": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.one_cartesian_selected._simp_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.MinimoFuncionalDeEnergia.seletora._proof_1": [
@@ -152148,12 +160014,21 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.instDecidableEqLiteral": [
+      "propext"
+    ],
     "F1Fecho.ExponentialLift.coreGraph._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq._proof_1": [],
     "F1Fecho.RegularL2Rescale.rescale_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.BemFormados_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -152168,6 +160043,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaValor": [],
     "TGLExt.OHamiltonianoOcultoEOCusto.o_hamiltoniano_oculto_da_trava_e_o_custo": [
       "propext",
       "Classical.choice",
@@ -152210,6 +160086,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk": [],
     "ChatgptAudit.Flow018.shootingPhase._proof_1": [
       "propext",
       "Classical.choice",
@@ -152228,6 +160105,7 @@
       "Quot.sound"
     ],
     "Codex.ClauseReply.Verdict": [],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_5.eq_2": [],
     "F1Fecho.VectorWedgePowers.complement_eq": [
       "propext",
       "Classical.choice",
@@ -152266,6 +160144,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarRegularRightRootInput._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyTraceDoubling.duplicate_suffix_trace": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -152351,6 +160234,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.returnOperator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AFasesDaMaquina.Pilhas": [
       "propext"
     ],
@@ -152400,6 +160288,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.falha": [],
     "TGLExt.split_forbids_minimality": [
       "propext",
       "Classical.choice",
@@ -152431,6 +160320,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.recOn": [],
     "TGLExt.bellDensity_partial_trace": [
       "propext",
       "Classical.choice",
@@ -152597,7 +160487,17 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ReguaNaFita.0.Codex.NamedBank.endRow.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalL2Pullback_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_7": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -152627,8 +160527,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_descarta_auxVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ObservadorTerminal.leituraBinaria": [],
     "TGLExt.freeEcho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.pivNaPilha.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -152678,6 +160588,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.BondLocality.BondInteractionData.support": [
       "propext",
       "Classical.choice",
@@ -152706,7 +160621,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep.match_5": [
+      "propext"
+    ],
     "ChatgptAudit.Commutation032.modular_fixed_delta_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead.eq_def": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -152740,6 +160663,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.sombraDe_renameClause": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapVariableRenaming.renameClause.eq_1": [],
     "TGLExt.MontagemDasGamas.map_star_add": [
       "propext",
       "Classical.choice",
@@ -152763,6 +160691,11 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.past.eq_def": [],
+    "TGLExt.OTeoremaDoLeitor.OLeitor.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen015.phaseDomain": [
       "propext",
       "Classical.choice",
@@ -152770,6 +160703,7 @@
     ],
     "Codex.NamedTape.Row._sizeOf_inst": [],
     "IALD.FitaCruzada.Mode.noConfusionType": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.livro": [],
     "TGLExt.adjU_diag_diag": [
       "propext",
       "Classical.choice",
@@ -152869,6 +160803,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.match_1.eq_1": [],
     "TGL.SpecificAQFT.TGLSpecificAQFTWitness.mk.inj": [
       "propext",
       "Classical.choice",
@@ -152976,6 +160911,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.prefixBD.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols.eq_1": [],
     "ChatgptAudit.Clock040.amplitude_state_eq_initial_time_zero": [
       "propext",
       "Classical.choice",
@@ -153031,6 +160972,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyContext.conteudoDe_none_of_avoids": [
+      "propext",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReachableDepth.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "TGLExt.AfinacaoDasCordas.zeta_neg_one": [
       "propext",
       "Classical.choice",
@@ -153041,7 +160987,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "TGLExt.EquacaoDeCampoDaQuedaNaOndaPlana.a_tangente_da_queda_em_zero_e_nula_sse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaPonto_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -153063,6 +161015,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.aEscalonadora.match_1": [],
     "ChatgptAudit.UnboundedTransform016.selfadjoint_square_resolvent_le_one": [
       "propext",
       "Classical.choice",
@@ -153100,6 +161053,7 @@
     "IALD.FatoresCruzados.trace._f": [
       "propext"
     ],
+    "_private.TGLExt.ACotaDaPoda.0.TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_7.eq_1": [],
     "IALD.GuardasNaFita.detects.eq_1": [
       "propext"
     ],
@@ -153141,11 +161095,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.merge_has_changed_description": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Profile026.relative_filter_reverse._simp_1_3": [
       "propext"
     ],
     "IALD.CustoDaTabela.Mark.pos": [],
     "TGLExt.PhysicalNetData.net": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_leTransforma_bits": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -153201,6 +161164,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapCanonicalDescentShift.canonicalDescent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.saida.sizeOf_spec": [],
     "TGLExt.ansatzScalar": [
       "propext",
       "Classical.choice",
@@ -153286,6 +161255,11 @@
     ],
     "Codex.NamedTape.Flags": [],
     "ChatgptAudit.InteractionWitness.interactionProbe._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.equivTerminalCell": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -153395,6 +161369,11 @@
       "Quot.sound"
     ],
     "Codex.ResidualTape.run._unsafe_rec": [],
+    "TGLExt.BootstrapTM2Realization.input_preparation_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FreeSeparator.Stage.noConfusionType": [],
     "_private.TGLExt.FitaDeUmaCabeca.0.PsiNetworks.Tape.step.match_1.eq_1": [
       "propext"
@@ -153403,6 +161382,7 @@
     "ChatgptAudit.Response028.geometricAmplitude._proof_4": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ofNat_ctorIdx": [],
     "TGLExt.Verdade.Verdade.mk": [
       "propext",
       "Classical.choice",
@@ -153445,6 +161425,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook_low._simp_1_2": [
+      "propext"
     ],
     "F1Fecho.Antilinear.RemainingAnalyticInput.Core": [
       "propext",
@@ -153584,6 +161567,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_1.splitter": [],
     "IALD.FitaCruzada.instReprMode.repr.match_1": [],
     "F1Rede.CanonicalWedge.RH": [
       "propext",
@@ -153665,6 +161649,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.toCtorIdx": [],
     "TGLExt.AEscala.nomeObjeto_posSemidef": [
       "propext",
       "Classical.choice",
@@ -153693,6 +161678,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.inserirAnotado.match_1": [],
     "TGLExt.OIgual.K_e_a_lei": [
       "propext",
       "Classical.choice",
@@ -153725,6 +161711,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_3.splitter": [],
     "ChatgptAudit.SummableInteraction.interaction_prefix_selfadjoint": [
       "propext",
       "Classical.choice",
@@ -153836,6 +161823,7 @@
       "Quot.sound"
     ],
     "TGLExt.OLeitorEALei.bit.eq_1": [],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_1": [],
     "TGLV350.StrongIntegral.vectorIntegral_smul": [
       "propext",
       "Classical.choice",
@@ -153866,6 +161854,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.MixedQuadraticGibbs.mixedRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivoInv_append": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -153943,6 +161936,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida.elim": [],
     "_private.TGLExt.LimiteDoReuso.0.Codex.CubeLimit.scan_initial": [
       "propext",
       "Classical.choice",
@@ -154029,6 +162023,11 @@
     ],
     "TGLExt.ADescidaPinada.DinamicaDaDescida.mk.inj": [],
     "TGLExt.TraducaoTuring.Literal": [],
+    "BellIdentityTransport.duplicate.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ansatzGamma001": [
       "propext",
       "Classical.choice",
@@ -154042,6 +162041,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "Codex.NamedWire.instDecidableEqCell": [],
     "TGLExt.ParNaFaceDeFock.parFock._proof_4": [
@@ -154075,6 +162077,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readableSpectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "SondaN0.descida_em_n0": [
       "propext",
       "Classical.choice",
@@ -154090,6 +162097,11 @@
       "Quot.sound"
     ],
     "Codex.SparseHornTape.args.eq_1": [],
+    "TGLExt.BootstrapFamilyPrefixTransitions.readStep_a_normal_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.PairTomita.closedDomain._proof_2": [
       "propext",
       "Classical.choice",
@@ -154105,8 +162117,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.mesmaLiteral_refl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.TestemunhaEstatica.0.TGLExt.TestemunhaEstatica.bsign.match_1.eq_4": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.ProbeSource.probe_record_null_response._simp_1_2": [
       "propext",
@@ -154114,6 +162136,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow016.flowSolution.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_eco_nao_e_copia": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -154264,6 +162291,7 @@
     "_private.TGLExt.ADescidaPinadaEmMemoria.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_5.eq_2": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_4": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.squareInput._proof_4": [
       "propext",
       "Classical.choice",
@@ -154289,12 +162317,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.noConfusion": [],
     "Codex.NamedTape.prediction_semantics": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.dualBaseConjugatedForm._proof_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.encodeSpectrum.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -154311,8 +162345,14 @@
     "Codex.CrossSelectors.scan_spec": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleUnified.match_3": [],
     "IALD.BuscaEmCruzamentos.tape_bound._proof_1_4": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectrosSalvos_nil": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ContratoQGv31.ContratoH2.no_point_spectrum._simp_1_5": [
@@ -154323,6 +162363,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectro.sizeOf_spec": [],
     "Codex.FixedChallenge.Packet": [],
     "TGLExt.LeiDoDiminuto.transpor_preserva_toda_razao": [
       "propext",
@@ -154359,6 +162400,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraPivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellOnShell.strength.eq_1": [
       "propext",
       "Classical.choice",
@@ -154370,6 +162416,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq._proof_1": [],
     "F1Fecho.Creation.creationVector_smul": [
       "propext",
       "Classical.choice",
@@ -154428,6 +162475,11 @@
     ],
     "IALD.FitaCruzada.Mode.ctorElim": [],
     "ChatgptAudit.LightRayCore016.half_width_contracts_without_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.first_at_a": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -154537,6 +162589,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.noConfusion": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bitDoUltimoPivo.eq_2": [],
     "TGLExt.towerOmega_inner_self": [
       "propext",
       "Classical.choice",
@@ -154583,6 +162637,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.trace_partial_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.phiTrap_reachable_penalty_increases": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -154678,6 +162737,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.atlas_inverse._simp_1_2": [],
     "TGLExt.V350Continuous.factorFlow._proof_13": [
       "propext",
@@ -154764,6 +162828,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.UnifiedRecorded.UnifiedStateIndex": [],
+    "TGLExt.BootstrapFamilyExactTrace.family_initial_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedGeometry.AngularAmplitudeRecord.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -154845,7 +162914,13 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.splitter": [],
     "Codex.ProjectionLimit.Profile": [],
+    "BellIdentityTransport.duplicate_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockActualDoubleCutR2.P": [
       "propext",
       "Classical.choice",
@@ -154930,6 +163005,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectorBorn.normalized_selected_scalar_is_fixed": [
       "propext",
       "Classical.choice",
@@ -154958,6 +163038,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeBootstrap_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.ModularRealization.ContinuousCoreData.mk.inj": [
       "propext",
       "Classical.choice",
@@ -154969,6 +163054,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.ClosedPositiveForm.addForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_refillQ": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -155019,6 +163109,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockGNS.weightContext._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_21": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -155098,6 +163193,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_1": [],
     "TGLV354.coreProjectionSpaces._proof_2": [
       "propext",
       "Classical.choice",
@@ -155122,6 +163218,11 @@
       "Quot.sound"
     ],
     "TGLExt.T1CompostoFinito.esperanca_bimodulo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_readable": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -155306,6 +163407,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.a_luz_le_o_estado_degenerado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Observable035.pauli_y_projection_state": [
       "propext",
       "Classical.choice",
@@ -155334,6 +163440,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.RuleContinuousMotor.Inscription": [
       "propext",
       "Classical.choice",
@@ -155348,6 +163459,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_4": [
+      "propext"
     ],
     "TGLExt.TheLightReadsItself.adJ_involutive": [
       "propext",
@@ -155415,6 +163529,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq._proof_3": [],
     "ChatgptAudit.Observable035.pauli_y_matrix_orthogonal": [
       "propext",
       "Classical.choice",
@@ -155545,6 +163660,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Orbit052.orbitDotForm._proof_7": [
       "propext",
       "Classical.choice",
@@ -155582,6 +163702,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_17": [],
     "ChatgptAudit.CharacterPrecision.near_record_characters_same_rational_cut._simp_1_1": [
       "propext"
     ],
@@ -155651,9 +163772,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro.sizeOf_spec": [],
     "F1Fecho.ScalarL2.Data.rec": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.correrE_add": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Trinity.unitario.eq_2": [],
@@ -155706,6 +163832,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE": [],
     "TGLV351.baseDualApproximant.eq_1": [
       "propext",
       "Classical.choice",
@@ -155913,6 +164040,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.unified_save_restore_terminal_halt_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarTomitaRootLift._proof_6": [
       "propext",
       "Classical.choice",
@@ -155977,6 +164109,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarRightRegularization._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.configSave": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -156198,9 +164335,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida.match_8": [],
     "TGLExt.ConverseClauseContract": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.liftSpectrum.eq_1": [
+      "propext",
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.clauseTokens.eq_1": [],
@@ -156296,6 +164438,11 @@
       "Quot.sound"
     ],
     "Codex.PairTape.Machine.rec": [],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectroUp_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ExplicitCache.row_value": [
       "propext",
       "Classical.choice",
@@ -156419,6 +164566,15 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellSmearing.coefficient_divergenceTest_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.zero_first_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readableConfig": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -156567,6 +164723,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeEstadoE.match_3": [],
     "ChatgptAudit.Optical036.geometric_jacobi_area_agrees_near_zero": [
       "propext",
       "Classical.choice",
@@ -156671,6 +164828,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep_next_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputPhase": [],
     "PsiNetworks.Tape.instFintypeCell.match_5": [],
     "TGLExt.CopiadorEImpostor.o_impostor_da_uma_so_resposta": [
       "propext",
@@ -156682,6 +164850,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal.sizeOf_spec": [],
     "TGL.HalfNatJonesTower.E0._proof_3": [
       "propext",
       "Classical.choice",
@@ -156768,6 +164937,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorB.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_7": [
       "propext"
     ],
@@ -156799,6 +164972,10 @@
     "TGLExt.AMaquinaVerifica.aSomaDosIndices.eq_1": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyNegativeVerdict.condemnedCore_not_sat": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2.0.F1Fecho.CanonicalFockActualInverseAdditivityR2.Ambient._proof_1": [
       "propext",
       "Classical.choice",
@@ -156825,6 +165002,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos.sizeOf_spec": [],
     "TGLExt.ExpectationInput.casesOn": [
       "propext",
       "Classical.choice",
@@ -156845,6 +165023,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ": [],
     "TGLExt.Psibit.decodeAmp": [
       "propext",
       "Classical.choice",
@@ -157158,6 +165337,7 @@
     "ChatgptAudit.LightRayCore016.twistedGaussian._proof_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.conta.elim": [],
     "TGLExt.theBenchCertificate._proof_1": [
       "propext",
       "Classical.choice",
@@ -157331,6 +165511,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.BicommutantTwoVector.orbit_invariant": [
       "propext",
       "Classical.choice",
@@ -157344,6 +165529,10 @@
     ],
     "TGLExt.the_three_faces._simp_1_7": [
       "propext"
+    ],
+    "TGLExt.FamilyMergeIdentity.raw_family_summary_distinct._proof_1": [
+      "propext",
+      "Quot.sound"
     ],
     "TGLExt.QGClosureCertificate.mk.sizeOf_spec": [
       "propext",
@@ -157683,6 +165872,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivM.sizeOf_spec": [],
     "F1Fecho.CanonicalFockWeight.positiveDual._proof_10": [
       "propext",
       "Classical.choice",
@@ -157760,7 +165950,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_5": [],
     "_private.TGLExt.SimExterior.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_14": [],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FieldMutations.admitZero._proof_3": [
       "propext"
     ],
@@ -157867,6 +166063,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.serveEspectro2_virar_shift_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraInsere.sizeOf_spec": [],
     "Codex.BranchCache.advance": [
       "propext",
       "Classical.choice",
@@ -157999,6 +166201,11 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.step.match_1": [],
+    "TGLExt.BootstrapTM2Realization.passo_para_halt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.observes._sparseCasesOn_1.else_eq": [
       "propext"
     ],
@@ -158181,6 +166388,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.configAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FieldMutations.H2WithoutSmooth.kms": [
       "propext",
       "Classical.choice",
@@ -158201,6 +166413,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.a_medida_o_ciclo_e_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol.eq_2": [
       "propext"
     ],
@@ -158209,6 +166426,11 @@
     ],
     "Vinculo.FockCharacters.fock_character_approximation._simp_1_5": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraAuxM2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.excite_one_zero": [
       "propext",
@@ -158240,11 +166462,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto.sizeOf_spec": [],
     "TGLExt.OTempoEACauda.com_o_ciclo_de_uma_distincao_beta_sai_da_taxa": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.retorno": [],
     "F1Fecho.Antilinear.RemainingAnalyticInput.PF_pos": [
       "propext",
       "Classical.choice",
@@ -158279,6 +166503,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.CentralPhase.scalar_phase_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.second_book_marks_b": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -158415,6 +166644,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.xorMascara.elim": [],
     "ChatgptAudit.Micro021.thirdWeights": [
       "propext",
       "Classical.choice",
@@ -158439,6 +166669,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputPreparation.match_4.splitter": [],
     "F1Fecho.TensorL2Product.tensor_separable": [
       "propext",
       "Classical.choice",
@@ -158534,6 +166765,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularCovariantCore.regularUnitary.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.input_config_eq_init": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -158661,6 +166897,11 @@
       "Quot.sound"
     ],
     "TGLExt.Identidade.Nome.mk.injEq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -158845,6 +167086,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.collapse_preserves_satisfiability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ParNaFaceDeFock.polD._proof_1": [
       "propext",
       "Classical.choice",
@@ -158870,6 +167116,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_1": [],
+    "TGLExt.BootstrapFamilyProbe.gadget.eq_1": [],
     "ChatgptAudit.Completion042.conserved_null_response_trace_gradient": [
       "propext",
       "Classical.choice",
@@ -158939,6 +167187,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixBD_not_condemned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.EquationOfTruth.NegativeControls.discontinuousReader.eq_1": [
       "propext",
       "Classical.choice",
@@ -159003,7 +167256,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_9": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockNormalizedSplitR5.0.F1Fecho.CanonicalFockNormalizedSplitR5.ambientInnerProductSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectro_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -159021,6 +167280,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.conteudoDePoda": [],
     "IALD.CadeiasDeBolsas.agree": [],
     "ORDEM016.D6.ReconhecimentoPeloConteudo._sizeOf_1": [
       "propext",
@@ -159065,6 +167325,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave": [],
     "TGLExt.Santo.angle_is_periodic": [
       "propext",
       "Classical.choice",
@@ -159133,6 +167394,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.regularDomainCut._proof_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.detectaCicloPoda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -159263,6 +167529,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CadeiasDeBolsas.Machine.casesOn": [],
     "TGLV350.Regular.gaussianProfile_le_one": [
       "propext",
@@ -159270,6 +167541,11 @@
       "Quot.sound"
     ],
     "TGLExt.the_testimony_is_exactly_the_conclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ODentroOuMorto.aCorrida.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -159282,6 +167558,7 @@
       "Quot.sound"
     ],
     "IALD.CompilaHornNaFita.run.match_1": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.finaliza.elim": [],
     "F1Fecho.CanonicalFockWeightSandwich.scalarWeightGNSEmbedding_norm_sq": [
       "propext",
       "Classical.choice",
@@ -159335,6 +167612,7 @@
       "Quot.sound"
     ],
     "IALD.FatoresCruzados.output": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.ofNat_ctorIdx": [],
     "ChatgptAudit.levelProject_tendsto._abel_1_1": [
       "propext",
       "Classical.choice",
@@ -159407,6 +167685,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.closure_B._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.regularMinimalLock_mem": [
       "propext",
       "Classical.choice",
@@ -159449,6 +167731,11 @@
       "Quot.sound"
     ],
     "TGLV354.regularSusyData._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.pontoConstruido_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -159524,6 +167811,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.toCtorIdx": [],
     "F1Fecho.CanonicalFockGNS.scalarGNSOrbit": [
       "propext",
       "Classical.choice",
@@ -159575,6 +167863,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.recOn": [],
     "F1Fecho.CanonicalFockRightAverage.scalarOrbit_right_regular": [
       "propext",
       "Classical.choice",
@@ -159606,6 +167895,10 @@
     "F1Fecho.CanonicalFockCyclicTraceCompletionR3.cyclicTraceCandidate": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.correrE._f": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.SelectedSigma.selected_complement_positive": [
@@ -159698,6 +167991,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.conteudoDe_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosCompartilhados.label_binary_roundtrip": [
       "propext",
       "Quot.sound"
@@ -159781,6 +168079,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified": [],
     "TGLExt.forbidden_identification_is_false": [
       "propext",
       "Classical.choice",
@@ -159793,6 +168092,11 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Rank.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_descida_estrita_e_falsa_no_passo_real": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -159920,6 +168224,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_5": [],
     "TGLExt.Trinity.propaga": [],
     "ChatgptAudit.Unitary022.unitary_matching_gives_clausius": [
       "propext",
@@ -160184,6 +168489,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_o_campo_inicial_do_processo_e_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.VerboNaFita.0.IALD.VerbTape.erase_exact": [],
     "TGLExt.theFusedNet._proof_12": [
       "propext",
@@ -160240,6 +168550,10 @@
     "F1Fecho.MaxwellGlobal.momentumSmear_add": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.zero_summary": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.shiftCharacterAverage_norm_map_le": [
@@ -160334,6 +168648,10 @@
     "TGLExt.DeltaHalf.congr_simp": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.raw_family_summary_distinct": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.geometry_is_projection": [
@@ -160455,11 +168773,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.basisEnergy._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.PauliCocycle.pauli_cutoff_mem_factor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.espectro": [],
     "F1Fecho.CanonicalFockRightTomita.scalarWeightStarRegularRightProduct._proof_1": [
       "propext",
       "Classical.choice",
@@ -160592,6 +168916,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeEquation.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Profile026.relative_filter_reverse._simp_1_7": [
       "propext",
       "Classical.choice",
@@ -160622,6 +168951,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaSave._proof_2": [],
     "ChatgptAudit.Wave029.wave_metric_jet._simp_1_2": [
       "propext"
     ],
@@ -160657,6 +168987,11 @@
       "propext"
     ],
     "TGLExt.eta4_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -160924,6 +169259,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_decidePivo_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.VectorTensorL2.unitary._proof_21": [
       "propext",
       "Classical.choice",
@@ -161021,6 +169361,11 @@
       "Quot.sound"
     ],
     "Codex.NamedWire.Cell.ctorElim": [],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorContraction.raw._proof_9": [
       "propext",
       "Classical.choice",
@@ -161036,6 +169381,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.instDecidableEqLiteral._proof_3": [],
     "ChatgptAudit.SelectedGeometry.AngularAmplitudeRecord.recOn": [
       "propext",
       "Classical.choice",
@@ -161127,6 +169473,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.viva.sizeOf_spec": [],
     "TGLV350.Regular.scalarWeightLeftProduct._proof_12": [
       "propext",
       "Classical.choice",
@@ -161145,6 +169492,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_2": [],
     "TGLExt.CopiadorEImpostor.a_torre_diadica_compoe_nas_duas_ordens": [
       "propext"
     ],
@@ -161196,6 +169544,7 @@
     "ChatgptAudit.WignerGeometry016.wedgeFrame_det._simp_1_2": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.fim.sizeOf_spec": [],
     "F1Fecho.MaxwellGlobal.shellEnergy_continuous": [
       "propext",
       "Classical.choice",
@@ -161215,6 +169564,10 @@
     "TGLExt.SmoothFrameData.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.FamilyMergeIdentity.0.TGLExt.FamilyMergeIdentity.rawLiteralAt_low._proof_1": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.characterMultiplier_weyl": [
@@ -161256,9 +169609,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyLowerBound.family_encoded_length": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.Symbol.noConfusion": [],
     "_private.TGLExt.APonteAoTM2.0.TGLExt.APonteAoTM2.readSymbol.match_1.eq_7": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.reducedStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.Trinity.cota_aux": [
       "propext",
@@ -161320,6 +169682,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_4.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.Cocycle030.likelihoodCocycle._proof_3": [
       "propext",
       "Classical.choice",
@@ -161329,6 +169694,11 @@
       "propext"
     ],
     "TGLExt.EquationOfTruth.profA_second_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFieldShift.passoDePropagacaoEm_append_of_none": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -161437,6 +169807,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixAC_not_condemned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosCompartilhados.Mark.digit.noConfusion": [],
     "TGLV350.Regular.scalarGaussianImage_complete": [
       "propext",
@@ -161521,6 +169896,11 @@
     "F1Fecho.PhysicalFourier.angular_pairing._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapTraceConcat.readRun_concat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Ledger.mk.inj": [
       "propext",
       "Classical.choice",
@@ -161540,6 +169920,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapVariableRenaming.literal_vale_rename": [
+      "propext"
     ],
     "TGLExt.Trinity.oito.eq_1": [
       "propext",
@@ -161592,6 +169975,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "TGLExt.ansatzScalar._proof_1": [
       "propext"
     ],
@@ -161745,6 +170129,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapPivotShift.liftMask": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDescentShift.prefixSatisfied": [],
     "_private.TGLExt.V354BoundedPolar.0.TGLV354.rangeFactor_apply": [
       "propext",
       "Classical.choice",
@@ -161870,6 +170259,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.recOn": [],
     "ChatgptAudit.FLRW.SectorFluid.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -161932,6 +170322,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.append_literalEquation_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.maquinaSubida.match_4.splitter": [
+      "propext"
+    ],
     "_private.TGLExt.DuasPontasLivres.0.Codex.ClosingEdge.push.match_1.eq_3": [],
     "ChatgptAudit.Flow016.flow_taylor_uniform": [
       "propext",
@@ -161990,6 +170388,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_6": [],
     "TGLExt.lightWave_pd": [
       "propext",
       "Classical.choice",
@@ -162146,6 +170545,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1": [],
     "PsiNetworks.Tape.Mode.ctorElim": [],
     "TGLExt.AMaquinaEALeitura.entrada": [
       "propext",
@@ -162177,6 +170577,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.TrabalhoPorCorte.0.IALD.TrabalhoPorCorte.cost_agree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_6": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -162239,6 +170644,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.simboloDeBit.eq_1": [],
     "TGLExt.UmPostoRelacao.UmPosto.before": [],
     "F1Rede.FiberConjugation.transverseJ": [
       "propext",
@@ -162261,6 +170667,11 @@
     "Codex.ResidualTape.step.eq_2": [],
     "TGLV350.Regular.scaledResolventCoordinate_ratio._simp_1_2": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaMask_tick": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.FieldMutations.H3WithoutUnit.G": [
       "propext",
@@ -162291,6 +170702,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Cocycle030.instNormedAlgebraRatContinuousLinearMapComplexIdTowerHilbert._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.familyPrefixCNF_eq_prefixCNF": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -162372,6 +170788,7 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.encodeClause": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoCiclo.match_1.eq_1": [],
     "F1Fecho.CanonicalFockModularCoreInputR1.modularCoreInput": [
       "propext",
       "Classical.choice",
@@ -162426,6 +170843,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.recOn": [],
     "ChatgptAudit.AdmissibleInteraction.SummableCouplingData.mk.noConfusion": [
       "propext",
       "Classical.choice",
@@ -162507,6 +170925,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Santo.no_coherence_no_loss": [
       "propext",
       "Classical.choice",
@@ -162523,6 +170946,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSolverShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_5": [
       "propext"
     ],
@@ -162535,6 +170959,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq": [],
     "IALD.CadeiasDeBolsas.complete_rows": [
       "propext",
       "Quot.sound"
@@ -162589,6 +171014,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.o_eco_da_poda_definitiva_e_fiel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.regularSandwich._proof_1": [
       "propext",
       "Classical.choice",
@@ -162610,6 +171040,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.levelPositiveMap._proof_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_three": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -162736,6 +171171,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult.match_3": [],
     "TGLExt.AEscala.a_flutuacao_do_fundo_e_cotada": [
       "propext",
       "Classical.choice",
@@ -162754,6 +171190,11 @@
       "propext"
     ],
     "F1Fecho.TensorCoordinates.coordinates_succ_tmul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefix_at_B_propagates_D": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -162794,6 +171235,10 @@
     "ChatgptAudit.chain_prefix_eq_level": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.correrE_add.match_1_5": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.hilbertBlockA._proof_1": [
@@ -162901,6 +171346,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectro": [],
     "TGLExt.ADualidade.xorComb_nil": [],
     "Codex.PairElimination.binary_closed._proof_1_1": [
       "propext",
@@ -162918,11 +171364,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_cost_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Posto.Qtheta": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowPrefixShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLV350.Regular.scalarTomitaRootLift._proof_20": [
       "propext",
       "Classical.choice",
@@ -163036,6 +171488,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.proxyType": [],
     "ChatgptAudit.LocalStress.Spacetime": [
       "propext",
       "Classical.choice",
@@ -163065,6 +171518,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.rec": [],
     "TGLExt.rhoTwo.eq_1": [
       "propext",
       "Classical.choice",
@@ -163172,6 +171626,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV354.boundedPolar._proof_5": [
       "propext",
       "Classical.choice",
@@ -163238,6 +171697,10 @@
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.Mark.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.custoSubidaEspectro_exato": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.PoincareGroup.mk.noConfusion": [
       "propext",
       "Classical.choice",
@@ -163296,6 +171759,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.pilhasSave.match_1.eq_2": [],
     "TGLExt.ttPair": [
       "propext",
       "Classical.choice",
@@ -163425,18 +171889,34 @@
       "Quot.sound"
     ],
     "Codex.QueryWidth.terminalMasks.eq_1": [],
+    "TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "AuditF13v31.D1a3Output.noConfusion": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.eq_1": [],
     "TGLExt.SolvedEinsteinData.source_curves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivots": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.Trinity.propaga.eq_1": [],
     "ChatgptAudit.Continuous049.domainConjugation._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTraceConcat.readRun_add_live": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -163459,6 +171939,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.inserir_literal_singleton.match_1_1": [],
     "TGLExt.Trinity.o_preco_e_fixar_a_raiz": [
       "propext",
       "Classical.choice",
@@ -163550,6 +172031,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadora": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.instAddCommGroupTowerPre._proof_9": [
       "propext",
       "Classical.choice",
@@ -163576,6 +172062,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.luz_degenerada_esta_inscrita": [],
     "ChatgptAudit.CharacterPrecision.oriented_first_difference_gap": [
       "propext",
       "Classical.choice",
@@ -163700,7 +172187,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaPivo.sizeOf_spec": [],
     "TGL.ModularRealization.WedgeModularData.mk.inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_testaBit": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -163756,6 +172249,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.UVScope016.completion_requires_qme": [],
+    "TGLExt.BootstrapLowLiteralShift.ressurreicaoConstrutiva_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.wedgeBoostMap_zero": [
       "propext",
       "Classical.choice",
@@ -163811,7 +172309,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen013.NormalizedScreenAt.noConfusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.mergeIALD_spec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -163971,6 +172479,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp.elim": [],
     "ChatgptAudit.Cocycle030.matrix_log_product": [
       "propext",
       "Classical.choice",
@@ -163998,6 +172507,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStepShift.0.TGLExt.BootstrapReadStep.readStep.match_1.splitter": [],
     "Codex.SinglePhase.moved._sparseCasesOn_2": [
       "propext"
     ],
@@ -164071,6 +172581,7 @@
       "propext"
     ],
     "Codex.OrthantRelation.Machine.walk.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos.sizeOf_spec": [],
     "F1Fecho.CoefficientTwistedConjugation.twist._proof_3": [
       "propext",
       "Classical.choice",
@@ -164197,6 +172708,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteCoherentSource.finite_covector_stress_divergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.pivotPredicate_liftEquation": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -164332,6 +172848,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro.elim": [],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.body_kept_le._proof_1_3": [
       "propext",
       "Quot.sound"
@@ -164355,6 +172872,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStepOuterShift.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "TGL.VerbInhabitant.canonicalVerb._proof_2": [
       "propext",
@@ -164393,6 +172913,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_15": [],
     "F1Fecho.FourierFubini.fiberFourier": [
       "propext",
       "Classical.choice",
@@ -164431,6 +172952,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.instDecidableEqLiteral._proof_2": [],
     "ChatgptAudit.Unitary022.correlatedExtension": [
       "propext",
       "Classical.choice",
@@ -164472,6 +172994,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockCoefficientIntervals.coefficientPair._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.subidaEspectro_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -164598,6 +173125,11 @@
     "PsiNetworks.Tape.do_join": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaPivo_xor_auxPivM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OUmInscrito.o_um_nao_e_o_zero": [
       "propext",
       "Classical.choice",
@@ -164622,6 +173154,7 @@
       "Quot.sound"
     ],
     "Codex.ReuseReader.ticksIn": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_1": [],
     "IALD.VerbTape.Config.ctorIdx": [],
     "ChatgptAudit.ProbabilityRecordState.record_state_recovers_probability": [
       "propext",
@@ -164735,6 +173268,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.readStep_zero_normal_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.LeitorDeReuso.0.Codex.ReuseReader.ticks_append._proof_1_6": [
       "propext",
       "Quot.sound"
@@ -164763,6 +173301,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.executeRead.match_1": [],
     "ChatgptAudit.Profile026.globalProfileVector.congr_simp": [
       "propext",
       "Classical.choice",
@@ -164880,6 +173419,7 @@
       "Quot.sound"
     ],
     "Codex.FastScan.Machine.casesOn": [],
+    "TGLExt.BootstrapVariableRenaming.renameCNF": [],
     "ChatgptAudit.FourierBridge016.rapidityStandardSubspace": [
       "propext",
       "Classical.choice",
@@ -164898,6 +173438,10 @@
     ],
     "IALD.FatoresCruzados.Core": [],
     "PsiNetworks.value._sunfold": [],
+    "TGLExt.BootstrapFamilyPrefixScores.shift_ne_low": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Transport027.profile_tomita_extends_star": [
       "propext",
       "Classical.choice",
@@ -164914,6 +173458,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyExactTrace.0.TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.match_1.eq_2": [],
     "IALD.GuardasNaFita.read_literals": [
       "propext",
       "Quot.sound"
@@ -164944,6 +173489,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoRestorePonto": [],
     "TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.luz": [
       "propext",
       "Classical.choice",
@@ -165012,6 +173558,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave._sizeOf_1": [],
     "TGLExt.Verdade.the_inner_axis_does_not_persist_in_the_tower": [
       "propext",
       "Classical.choice",
@@ -165029,6 +173576,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Boost044.boost_matrix_flat_preserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.advanceRead": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -165171,6 +173723,7 @@
       "Quot.sound"
     ],
     "TGLExt.NameIsTheContent.Inscricao.realiza": [],
+    "TGLExt.BootstrapTM2Realization.FramePonto": [],
     "F1Fecho.RegularScalarGNSRepresentation.scalarGNSRepresentation._proof_8": [
       "propext",
       "Classical.choice",
@@ -165317,6 +173870,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols": [],
     "ChatgptAudit.Horizons045.site_index_permutation_mul": [
       "propext",
       "Quot.sound"
@@ -165351,6 +173905,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.recOn": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivots.elim": [],
     "ChatgptAudit.SummableInteraction.interaction_prefix_uniform_bound": [
       "propext",
       "Classical.choice",
@@ -165372,6 +173928,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Orbit052.orbitOrientedTurn._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraTesta2_fim_aceso": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -165526,6 +174087,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPilha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_hypotheses_are_discharged_in_house": [
       "propext",
       "Classical.choice",
@@ -165546,10 +174112,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OPassoFiel.descerGenerico.eq_def": [],
     "ChatgptAudit.Boost044.boost_flow_hasDerivAt": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixLifted.clause_low_agreement": [
+      "propext"
     ],
     "Codex.FreeSeparator.instDecidableEqStage.decEq._proof_5": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockCyclicTraceCompletionR3.0.F1Fecho.CanonicalFockCyclicTraceCompletionR3.ennreal_mul_iSup₂": [
@@ -165568,6 +174138,11 @@
       "Quot.sound"
     ],
     "TGLExt.CopiadorEImpostor.mem_tresCasas": [],
+    "BellIdentityTransport.duplicate_diagonal_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.bench_cannot_feed_strong": [
       "propext",
       "Classical.choice",
@@ -165591,6 +174166,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_psibit_nao_confunde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.regularSineResolvent._proof_1": [
       "propext",
       "Classical.choice",
@@ -165603,6 +174183,11 @@
     ],
     "ChatgptAudit.CalibrationReuse016.reindex._simp_4": [
       "propext"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "F1Fecho.RegularScalarGNSRepresentation.scalarGNSRepresentation._proof_14": [
       "propext",
@@ -165619,6 +174204,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave": [],
     "TGLExt.ContratoQGv31.WedgeBoostRep.mk.inj": [
       "propext",
       "Classical.choice",
@@ -165640,6 +174226,11 @@
       "Quot.sound"
     ],
     "TGLExt.BreuerGapData._sizeOf_inst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaPivo_xor_pivM": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -165795,6 +174386,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.echelon_preserves_absent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Observable035.pauli_y_second_cross_derivative": [
       "propext",
       "Classical.choice",
@@ -165805,6 +174401,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk.sizeOf_spec": [],
     "Codex.OrthantRelation.Machine": [],
     "Codex.FrontierUpdate.advanceTable._proof_1": [
       "propext"
@@ -166032,6 +174629,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaMask.elim": [],
     "F1Fecho.CanonicalFockModularCoreInputR1.modularCoreInput._proof_16": [
       "propext",
       "Classical.choice",
@@ -166059,6 +174657,14 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Addr.one.elim": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_restauraAuxM2_vazio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda._sunfold": [
+      "propext"
+    ],
     "ChatgptAudit.Commutation032.weak_delta_of_eigen_tests": [
       "propext",
       "Classical.choice",
@@ -166104,6 +174710,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.mesmaLiteral_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "FormaInscrita.RetaDeLuz.D_add": [
       "propext",
       "Classical.choice",
@@ -166140,6 +174751,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos.elim": [],
     "F1Fecho.OrbitalSpatial.Spatial._proof_1": [
       "propext"
     ],
@@ -166195,6 +174807,7 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.finish.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.InputStack.toCtorIdx": [],
     "Codex.ChainTape.Path.extend": [],
     "TGLExt.AEscala.meio_elevado_nunca_e_um": [
       "propext",
@@ -166274,6 +174887,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook_low._simp_1_2": [
+      "propext"
+    ],
     "Codex.SinglePhase.travel._unsafe_rec": [
       "propext"
     ],
@@ -166309,6 +174925,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols_formula_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.realScalarMultiplier_ae": [
       "propext",
       "Classical.choice",
@@ -166319,6 +174940,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.livro": [],
     "ChatgptAudit.CentralPhase.shifted_unitary": [
       "propext",
       "Classical.choice",
@@ -166362,6 +174984,10 @@
     "TGLExt.Verdade.rank_one_does_not_persist_in_the_limit": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDescent.canonical_empty_descent_point._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.Flow018.shootingCongruence": [
@@ -166449,6 +175075,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqFaseSave": [],
     "TGLExt.Trinity.a_fronteira_tem_tres_literais": [
       "propext",
       "Classical.choice",
@@ -166471,6 +175098,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.controleTerminalInicial.eq_1": [],
     "Codex.CertifiedRead.classified_when_covered": [
       "propext",
       "Classical.choice",
@@ -166556,6 +175184,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB": [],
     "ChatgptAudit.Collapse057.mixed_density_not_pure": [
       "propext",
       "Classical.choice",
@@ -166912,6 +175541,7 @@
       "propext",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_15": [],
     "Codex.DenseAngle.source.eq_1": [
       "propext",
       "Quot.sound"
@@ -166931,6 +175561,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.rec": [],
     "ChatgptAudit.GeneralMetric.metricInverse.eq_1": [
       "propext",
       "Classical.choice",
@@ -166986,6 +175617,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.passoDePropagacaoEm_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.evolvedPair.eq_1": [
       "propext",
       "Classical.choice",
@@ -167013,6 +175649,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaPonto.elim": [],
     "IALD.FatoresCruzados.Core.recOn": [],
     "ChatgptAudit.Profile026.globalProfileVector": [
       "propext",
@@ -167112,6 +175749,7 @@
     "_private.TGLExt.DuasPassagens.0.Codex.SignProfile.singleton.match_1.splitter._sparseCasesOn_2": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.eq_1": [],
     "ChatgptAudit.OpticalS.tower_orbit_exact_optical": [
       "propext",
       "Classical.choice",
@@ -167136,6 +175774,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Response028.regular_parameter_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_escreve_sinal": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -167254,6 +175897,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cocycle030.conjugations_eq_on_factor_unitary": [
       "propext",
       "Classical.choice",
@@ -167275,6 +175923,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ofNat_ctorIdx": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.valRed": [],
     "TGLExt.TransportedCornerFamily.noConfusionType": [
       "propext",
       "Classical.choice",
@@ -167364,6 +176014,11 @@
       "propext"
     ],
     "ChatgptAudit.Observable035.site_operator_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_decidePivo_b1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -167545,6 +176200,7 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Visit._sizeOf_1": [],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLV350.Regular.scalarCutVacuum._proof_7": [
       "propext",
       "Classical.choice",
@@ -167563,6 +176219,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_9": [],
     "ChatgptAudit.Cone039.local_phase_mul_adjoint": [
       "propext",
       "Classical.choice",
@@ -167687,6 +176344,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.finTM2_step_eq_none_iff_label_none_unified": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.RuleContinuousMotor.initial4_not_fixed": [
       "propext",
       "Classical.choice",
@@ -167701,6 +176362,7 @@
     "TGLExt.AEsperancaEOIf.o_par_do_if_e_unico._simp_1_3": [
       "propext"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.ctorElimType": [],
     "TGL.SpecificAQFT.TGLSpecificAQFTWitness.m": [
       "propext",
       "Classical.choice",
@@ -167808,6 +176470,10 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.instDecidableEqTx.decEq._proof_1": [],
+    "TGLExt.BootstrapFamilyShift.shiftLiteral4_pos": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.the_expectation_hypotheses_alone_are_equivalent_to_true": [
       "propext",
       "Classical.choice",
@@ -167824,6 +176490,16 @@
       "Quot.sound"
     ],
     "TGLExt.QuedaSemGeometria.instSMulRealRapidity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.closure_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_1.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168041,6 +176717,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.pivM.elim": [],
     "TGLExt.DiscoDeEuler.Disco.frequency_squared_unbounded_at_the_stop._simp_1_8": [
       "propext"
     ],
@@ -168058,6 +176735,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_5": [
+      "propext"
     ],
     "ChatgptAudit.AngularTensorCodec.decode_scalar_smooth": [
       "propext",
@@ -168082,6 +176762,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_1": [],
     "TGLExt.IALDJones.orbit_tendsto_center": [
       "propext",
       "Classical.choice",
@@ -168160,6 +176841,15 @@
     "ChatgptAudit.Flow016.flow_remainder_initial": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_terminal_limpaPonto_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload_gadget": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.PerturbedDynamics.perturbed_action_inverse_left": [
@@ -168289,6 +176979,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_10": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UnboundedTransform016.NormalizedGraphWitness": [
       "propext",
       "Classical.choice",
@@ -168304,6 +176998,12 @@
       "Quot.sound"
     ],
     "F1Fecho.TensorContraction.raw._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.lePivo.elim": [],
+    "BellIdentityTransport.recover": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168336,6 +177036,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.HasFiniteScalarSquare._proof_4": [
       "propext",
       "Classical.choice",
@@ -168364,6 +177069,11 @@
     ],
     "TGLExt.OrientedFace.Face.coupling.elim": [],
     "ChatgptAudit.TransverseGibbs.response_fisher": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.campoCondena_nil_of_binary": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168477,6 +177187,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.entrada": [],
     "ChatgptAudit.Boost044.boost_matrix_action_apply": [
       "propext",
       "Classical.choice",
@@ -168499,6 +177210,11 @@
       "Quot.sound"
     ],
     "TGLExt.ABateriaMinimaN5.n5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168529,6 +177245,11 @@
       "Quot.sound"
     ],
     "TGLExt.faceZeroCorner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.book_entry_predecessor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168725,10 +177446,20 @@
       "propext"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.PilhaK.deposito.elim": [],
+    "TGLExt.FamilyCoreShortcut.candidateCheck_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal.elim": [],
     "IALD.FitaCruzada.sweep_append": [
       "propext"
     ],
     "TGLExt.Santo.coherenceScaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.subidaPonto_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168771,6 +177502,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_8": [],
     "ChatgptAudit.Flow018.SmoothLocalChart.mk": [
       "propext",
       "Classical.choice",
@@ -168804,6 +177536,11 @@
       "Quot.sound"
     ],
     "TGLExt.tInner_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.basisEnergy_eq_readCost": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -168901,6 +177638,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.transformaPivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.NameInstrument": [],
     "TGLExt.instModuleComplexTowerPre._proof_3": [
       "propext",
@@ -168921,6 +177663,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada.sizeOf_spec": [],
     "ChatgptAudit.FLRW.modified_clausius_coefficient": [
       "propext",
       "Classical.choice",
@@ -168942,6 +177685,10 @@
       "Quot.sound"
     ],
     "IALD.ParesIndependentes.LocalClause.ctorIdx": [],
+    "TGLExt.BootstrapBookShift.mesmoPonto_lowPrefix_lift._proof_1_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "F1Fecho.VectorTensorL2.attach._proof_6": [
       "propext",
       "Classical.choice",
@@ -168983,6 +177730,7 @@
     "IALD.RotulosAfins.coordinate._f": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.match_1": [],
     "TGLExt.UmPostoRelacao.pressupposed_is_never_posto": [],
     "IALD.RotulosCompartilhados.search._unsafe_rec": [
       "propext"
@@ -169031,6 +177779,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeFaseE._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.instDecidableEqCell.decEq._proof_10": [],
     "F1Fecho.CanonicalFockPositiveShiftTransportR2.positiveAsCore._proof_5": [
       "propext",
@@ -169069,6 +177822,9 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Machine.halt.sizeOf_spec": [],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_4.splitter": [
+      "propext"
+    ],
     "TGLExt.stateW.eq_1": [
       "propext",
       "Classical.choice",
@@ -169079,7 +177835,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixTransitions.readStep_b_normal_form._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.DuasPontasLivres.0.Codex.ClosingEdge.push.match_1.eq_2": [],
+    "TGLExt.FamilyCoreShortcut.scanBudget": [
+      "propext"
+    ],
     "ORDEM016.Photon.Contract.ContratoH2.reindex._simp_5": [
       "propext"
     ],
@@ -169144,6 +177907,11 @@
     ],
     "Codex.CaudaDisjunta.disjointCNF": [],
     "ChatgptAudit.PerturbedDynamics.perturbedAction._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.restauraEspectroSave_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -169255,6 +178023,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.dado.elim": [],
     "ChatgptAudit.Horizons045.finite_site_matrix_one": [
       "propext",
       "Classical.choice",
@@ -169408,6 +178177,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount": [],
     "K07.PhysicalCoreCenter.coefficientCLM._proof_1": [
       "propext",
       "Classical.choice",
@@ -169517,6 +178287,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.renameClause": [],
     "Codex.NamedBank.Output.recOn": [],
     "IALD.CompilaHornNaFita.ticks": [
       "propext",
@@ -169556,6 +178327,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda._unsafe_rec": [
+      "propext"
     ],
     "F1Fecho.OrbitalScreen.circularMatrix._proof_1": [
       "propext"
@@ -169682,6 +178456,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OSinalDeRetorno.valorDeLiteral.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarWeightPairProduct": [
       "propext",
       "Classical.choice",
@@ -169704,6 +178483,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaTerminal.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -169940,6 +178724,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ofNat": [],
     "ChatgptAudit.periodAverageVector._proof_6": [
       "propext",
       "Classical.choice",
@@ -169971,6 +178756,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AProdutorIALD.produtorIALD.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.RelogioBeta.fixed_slope_exists": [
       "propext",
       "Classical.choice",
@@ -169985,6 +178775,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorElim": [],
     "IALD.TrabalhoPorCorte.measuredScan_spec": [
       "propext",
       "Classical.choice",
@@ -170038,6 +178829,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputPreparation.match_4.eq_3": [],
     "F1Fecho.GammaGraph.WA_norm_le": [
       "propext",
       "Classical.choice",
@@ -170125,6 +178917,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_3": [],
     "TGLExt.ContratoQGv31.nullPlaneCharge_of_zero": [
       "propext",
       "Classical.choice",
@@ -170140,6 +178933,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputStacks.match_1": [],
     "TGLExt.Umat_diag_mul_Uinv": [
       "propext",
       "Classical.choice",
@@ -170173,6 +178967,11 @@
     ],
     "_private.TGLExt.SimLiteral.0.TGLExt.SimTM2.Tape": [],
     "ChatgptAudit.Continuous049.continuous_weight_fiber_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.restorePonto_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -170243,12 +179042,22 @@
       "propext"
     ],
     "Codex.FreeSeparator.Stage.leftLive": [],
+    "TGLExt.BootstrapFamilyPrefixSimulation.readStep_next_reconstructed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockGNSCovariance.conjugateLeft._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.PauliCocycle.pauli_cutoff_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraPonto_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -170329,6 +179138,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ctorIdx": [],
     "IALD.VerbTape.Config.halted.inj": [],
     "TGLV351.baseDualEvaluation_input_zero": [
       "propext",
@@ -170357,6 +179167,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Tensor4": [
       "propext",
       "Classical.choice",
@@ -170367,6 +179182,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixAC_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoApagado": [],
     "ChatgptAudit.Coherent023.outer_tensor_change_basis": [
       "propext",
       "Classical.choice",
@@ -170585,6 +179406,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.step_at_a_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.ScatteringRecord.phase_and_weight_decoders_agree_on_principal_record": [
       "propext",
       "Classical.choice",
@@ -170624,6 +179450,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.recOn": [],
     "_private.TGLExt.CanalDaClausula.0.Codex.ClauseChannel.price._proof_1_2": [
       "propext",
       "Quot.sound"
@@ -170845,6 +179672,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeFaseB._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.instReprRegisters.repr": [],
     "TGLExt.AParedeDoNome.o_nome_exato_pede_dois_a_n_bits": [
       "propext",
@@ -170945,6 +179777,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalSpectralIntegral_holomorphic": [
       "propext",
       "Classical.choice",
@@ -170971,7 +179804,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ATetelestaiNaTM2.leitorTetelestai_eq_decideSAT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.regularAverage_dualQuadraticIntegral._simp_1_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapCrossContextBook.tentadaNoPonto_append": [
       "propext"
     ],
     "TGLExt.comm4.eq_1": [
@@ -171027,9 +179868,14 @@
       "Quot.sound"
     ],
     "Codex.PairTape.decoded.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.escreve": [],
     "TGLExt.CamadaCientifica.k_leituras_sao_uma_trava": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.liftBook": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV354.TraceCompletion.ShiftRelated.star_transport": [
@@ -171064,6 +179910,16 @@
       "Quot.sound"
     ],
     "ChatgptAudit.BoundedPerturbation.bounded_cocycle_twisted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTraceConcat.readRun_first_signal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -171216,6 +180072,7 @@
     "TGLExt.ContratoQGv31.ContratoH2.reindex._simp_2": [
       "propext"
     ],
+    "TGLExt.DegenerateLightReader.EstadoDaLuz.ctorElim": [],
     "TGLExt.ContratoQGv31.StressTensorData.mk.injEq": [
       "propext",
       "Classical.choice",
@@ -171322,6 +180179,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AProdutorIALD.decisorIALD.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.correrE.eq_2": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.AContagemDaTensaoMinima.0.TGLExt.AContagemDaTensaoMinima.foldl_some_mem.match_1.eq_1": [],
     "TGLV350.Regular.scalarRightAdjointPair_zero._proof_24": [
       "propext",
@@ -171374,6 +180240,11 @@
     ],
     "Codex.ReuseReader.selected.eq_1": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_lePivo_bit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.Thermal024.gibbs_weights_normalized": [
       "propext",
@@ -171462,6 +180333,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputStacks.match_1.splitter": [],
     "TGLExt.CLevel.cconsciencia.sizeOf_spec": [],
     "ChatgptAudit.CentralPhase.scalar_phase_star._simp_1_1": [
       "propext",
@@ -171535,6 +180407,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.lowSpectrum": [],
     "ChatgptAudit.NoncommutingLocal.first_bond_support._proof_1_2": [
       "propext",
       "Quot.sound"
@@ -171552,6 +180425,11 @@
       "Quot.sound"
     ],
     "Codex.CoverCache.all_copies_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BellDiagonalRead.equality_correlation_read": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -171584,6 +180462,11 @@
     ],
     "ChatgptAudit.Clock040.entropy_read_clock_fourth_power._simp_1_3": [
       "propext"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.gauge_fixes_physical": [
       "propext",
@@ -171627,6 +180510,11 @@
       "propext"
     ],
     "F1Fecho.Creation.exponential_line_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -171696,6 +180584,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.para": [],
     "TGLV350.Regular.scalarRightAdjointPair_zero._proof_12": [
       "propext",
       "Classical.choice",
@@ -171735,6 +180624,11 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.Tx.stop.noConfusion": [],
+    "TGLExt.ODentroOuMorto.aCorrida.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.operating_does_not_preserve": [],
     "ChatgptAudit.Screen014.flowScreenCertificate._proof_2": [
       "propext",
@@ -171776,6 +180670,7 @@
       "Quot.sound"
     ],
     "TGLExt.PonteCookLevin.FormulaCrua": [],
+    "TGLExt.BootstrapTM2Realization.PilhaB._sizeOf_1": [],
     "ChatgptAudit.periodAverageVector": [
       "propext",
       "Classical.choice",
@@ -171817,6 +180712,15 @@
       "propext"
     ],
     "«command#refute_exact_type_:_»": [],
+    "TGLExt.BootstrapFamilyPrefixInvariants.proibida_pair_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapBookShift.liftRecord": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalTranslation_faithful": [
       "propext",
       "Classical.choice",
@@ -171874,7 +180778,17 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AVerificadoraTM2.aVerificadora.match_4.eq_6": [],
+    "TGLExt.BootstrapReadStep.recordIsClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.gnsInner_mul_left_adjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_15": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -171894,7 +180808,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB._sizeOf_inst": [],
     "Codex.TwoSweeps.St.ctorIdx": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_6": [],
     "TGLExt.Verdade.refPost_eq": [
       "propext",
       "Classical.choice",
@@ -171940,6 +180856,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapChoiceShift.lifted_spectrum_snoc_literal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.MontagemDasGamas.matC_inverte_gam": [
       "propext",
       "Classical.choice",
@@ -171977,6 +180898,11 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.coupled_exact_lanes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -172036,6 +180962,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
     "ChatgptAudit.periodAverage.congr_simp": [
       "propext",
       "Classical.choice",
@@ -172133,6 +181060,7 @@
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_46": [],
     "TGLExt.UmPostoRelacao.no_posto_reading_is_pressupposed": [],
+    "TGLExt.ACotaDaPoda.filhosDaPoda.match_1": [],
     "_private.TGLExt.CacheDeRamos.0.Codex.BranchCache.models_union._simp_1_4": [
       "propext"
     ],
@@ -172277,6 +181205,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.same_point_self": [
+      "propext",
+      "Quot.sound"
+    ],
     "IALD.VerbTape.step.eq_3": [],
     "IALD.GuardasNaFita.other_absorbs": [
       "propext"
@@ -172317,6 +181249,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.controleTerminalInicial": [],
     "F1Fecho.NetworkReuse.RemainingFockInput.R_local": [
       "propext",
       "Classical.choice",
@@ -172356,6 +181289,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro": [],
     "ChatgptAudit.Clock040.real_inner_double_left": [
       "propext",
       "Classical.choice",
@@ -172425,6 +181359,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.noConfusionType": [],
     "TGLV350.Regular.reducingStarRepresentation._proof_1": [
       "propext",
       "Classical.choice",
@@ -172462,6 +181397,11 @@
     ],
     "IALD.ParesIndependentes.decode._unsafe_rec": [],
     "F1Fecho.CanonicalFockModularIdentification.actual_modular_implementation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.dataSymbols_formula": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -172523,6 +181463,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.returnWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.PairElimination.binary_decision_correct": [
       "propext",
       "Classical.choice",
@@ -172575,6 +181520,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_guardaAuxPonto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.AngularSelector.angular_phase_zero": [
       "propext",
       "Classical.choice",
@@ -172613,6 +181563,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_7": [],
     "TGLExt.QGClosureCertificate.dirac": [
       "propext",
       "Classical.choice",
@@ -172759,6 +181710,7 @@
     "F1Fecho.DominatedWithin.integral_hasDerivWithinAt._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyProbe.condemnedCore.eq_1": [],
     "TGLExt.IALDJones.rate_eq_weight": [
       "propext",
       "Classical.choice",
@@ -172801,6 +181753,11 @@
       "Quot.sound"
     ],
     "IALD.FitaCruzada.positive": [],
+    "BellBetaClock.bellReading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "K07.Horizon.observerChart._proof_8": [
       "propext",
       "Classical.choice",
@@ -172857,6 +181814,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.entrada.elim": [],
     "ChatgptAudit.CalibrationReuse016.observer_unit_of_index": [
       "propext",
       "Classical.choice",
@@ -172867,6 +181825,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.noConfusion": [],
     "ORDEM016.EquationOfTruth.NegativeControls.invalidDensity_not_positive._simp_1_2": [
       "propext",
       "Classical.choice",
@@ -172914,6 +181873,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraInsere": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.BinaryLimit.no_binary_replacement": [
       "propext",
       "Classical.choice",
@@ -172934,6 +181898,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos.elim": [],
     "F1Fecho.WeylConstruction.W_local": [
       "propext",
       "Classical.choice",
@@ -172947,6 +181912,7 @@
     "TGLExt.ABateriaDaParede.pontoDeBits": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk": [],
     "ChatgptAudit.Flow018.SmoothLocalChart.recOn": [
       "propext",
       "Classical.choice",
@@ -172963,6 +181929,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.recOn": [],
     "TGLExt.AVerificadoraTM2.correr.match_1": [
       "propext",
       "Quot.sound"
@@ -173000,7 +181967,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.comoNome_shift4._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.RotulosAfins.0.IALD.RotulosAfins.value.match_1.eq_1": [],
+    "BellFormulaInscription.bell_and_fock_read_the_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.ParesIndependentes.table": [],
     "_private.TGLExt.V350ScalarRightConjugateGraph.0.TGLV350.Regular.involutionImageReverse": [
       "propext",
@@ -173098,6 +182074,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixCNF_low._simp_1_2": [
+      "propext"
+    ],
     "ChatgptAudit.FiniteCommutatorSeries.superTopologicalRing": [
       "propext",
       "Classical.choice",
@@ -173110,6 +182089,7 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.Machine.ctorElimType": [],
+    "_private.TGLExt.BootstrapVariableRenaming.0.List.filter.match_1.splitter": [],
     "Codex.PairTape.Machine.halt.injEq": [
       "propext"
     ],
@@ -173168,6 +182148,11 @@
       "Quot.sound"
     ],
     "F1Fecho.WedgeLaplace.regularized_integral_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_book_readable": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -173308,7 +182293,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro.sizeOf_spec": [],
     "TGLExt.the_lift_on_the_aperiodic_tower_is_still_conditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ODentroOuMorto.dentroDoPonto.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -173567,6 +182558,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftClause4.eq_1": [],
     "ChatgptAudit.Clock045.cubicStateClock": [
       "propext",
       "Classical.choice",
@@ -173576,6 +182568,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.candidateCheck": [
+      "propext"
     ],
     "PsiNetworks.Tape.Mask": [],
     "ChatgptAudit.vectorExpansion.eq_1": [
@@ -173660,9 +182655,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_3": [],
     "_private.TGLExt.RedeComoCNF.0.IALD.RedeComoCNF.eval_append": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.configTerminal_final_eq_haltList": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.splitter": [],
     "TGLExt.CopiadorEImpostor.NuncaPaga": [],
     "PsiNetworks.instReprNet.repr._unsafe_rec": [],
     "IALD.CompilaHornNaFita.travel._f": [],
@@ -173721,6 +182723,9 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.alfabetoUnified.match_1": [
+      "propext"
+    ],
     "F1Fecho.OrbitalSpatial.rotationPullbackMap": [
       "propext",
       "Classical.choice",
@@ -173737,6 +182742,11 @@
       "Quot.sound"
     ],
     "F1Fecho.TensorContraction.algebraicCompleted._proof_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.codificaEquacao": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -173803,6 +182813,11 @@
       "Quot.sound"
     ],
     "IALD.CoberturaAfin.Tri.ctorElimType": [],
+    "TGLExt.BootstrapFamilyPrefixDescent.descent_at_b_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.homogeneousRightAmbient._proof_2": [
       "propext",
       "Classical.choice",
@@ -173816,6 +182831,9 @@
     "_private.TGLExt.BuscaEmCruzamentos.0.IALD.BuscaEmCruzamentos.cons_distinct": [
       "propext",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.solveIALD._sunfold": [
+      "propext"
     ],
     "TGLExt.CunhasCovariantes.PoincareEl.mk._flat_ctor": [
       "propext",
@@ -173891,6 +182909,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.afterBD.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PontoZeroDoPsion.lock_no_angulo": [
       "propext",
       "Classical.choice",
@@ -173898,6 +182921,11 @@
     ],
     "F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_1": [
       "propext"
+    ],
+    "TGLExt.AProdutorIALD.combustivelIALD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.ScalarRightAdjointPair.adjoint": [
       "propext",
@@ -173920,6 +182948,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.CocycleRealization.binaryCode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.correcao_da_escalonadora": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -174035,6 +183068,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified._sizeOf_1": [],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.inputLength": [],
     "TGLExt.RuleContinuousMotor.flow_preserves_rule": [
       "propext",
       "Classical.choice",
@@ -174108,6 +183143,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ticksBuf": [],
     "ChatgptAudit.FiniteCoordinateCurvature.coordinateConnection": [
       "propext",
       "Classical.choice",
@@ -174292,6 +183328,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.prefixCNF_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Identidade.oResto": [
       "propext",
       "Classical.choice",
@@ -174391,6 +183432,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq._proof_5": [],
     "Codex.FastScan.State.mk._flat_ctor": [],
     "ChatgptAudit.Aperiodic046.modular_average_vector_smul": [
       "propext",
@@ -174413,6 +183455,11 @@
       "Quot.sound"
     ],
     "TGLExt.TimeGravitonMatrix.C_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellBetaClock.betaBellOperator.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -174447,6 +183494,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraAuxM": [],
     "PsiNetworks.Tape.Mode.done.sizeOf_spec": [],
     "IALD.FatoresCruzados.Mark.ctorIdx": [],
     "F1Fecho.MaxwellBoostContraction.realLift_mulVec": [
@@ -174473,6 +183521,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.mk.noConfusion": [],
     "IALD.InformacaoDoResumo.prefix_size": [
       "propext",
       "Classical.choice",
@@ -174672,6 +183721,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.prefixBD_field_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGNSLeftRegularization._proof_13": [
       "propext",
       "Classical.choice",
@@ -174717,6 +183771,10 @@
       "Quot.sound"
     ],
     "Codex.TwoSweeps.emptyBank": [],
+    "TGLExt.BootstrapFamilyPrefixTransitions.readStep_a_normal_form._proof_1_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.eD_eq_sum_smulRight": [
       "propext",
       "Classical.choice",
@@ -174866,6 +183924,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.pocoRealDaDescida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteCoordinates.change_hasFDerivAt": [
       "propext",
       "Classical.choice",
@@ -174881,6 +183944,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "ChatgptAudit.Horizons045.site_index_permutation_one": [
       "propext",
       "Quot.sound"
@@ -174899,6 +183963,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.ScalarRightBounded._proof_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.luz": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -174972,6 +184041,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.retorno.sizeOf_spec": [],
     "TGLV350.Regular.scalarWeightStarRegularRightProduct._proof_9": [
       "propext",
       "Classical.choice",
@@ -174998,6 +184068,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ADescidaPinadaEmMemoria.0.TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM.match_3.splitter": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM": [],
     "TGLExt.APonteAoTM2.decodificaEntrada.eq_1": [
       "propext"
     ],
@@ -175045,6 +184116,11 @@
     "ChatgptAudit.Clock040.entropy_clock_ratio_correction._simp_1_2": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.closed_record_refutes_samePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellStrip.componentTest_apply": [
       "propext",
       "Classical.choice",
@@ -175069,6 +184145,10 @@
     "TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyLowerBound.any_signal_time_ge._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "FiniteProductCandidate.ScalarOdd.ctorIdx": [
@@ -175126,6 +184206,9 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowPrefixShift.lowMask_xor": [
+      "propext"
+    ],
     "ChatgptAudit.UnitaryCalibration.positive_scale_identity": [
       "propext",
       "Classical.choice",
@@ -175146,6 +184229,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseB.falha.sizeOf_spec": [],
     "TGLExt.cosh_solves_field_equation._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -175168,6 +184255,11 @@
     ],
     "TGLExt.tailSub_one_eq_firstAtom_orthogonal._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_7": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AEsperancaEOIf.o_par_do_if_e_unico._simp_1_2": [
@@ -175372,6 +184464,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.falha.sizeOf_spec": [],
     "IALD.CruzamentosUniversais.body": [],
     "ChatgptAudit.Cocycle030.likelihood_generator_zero": [
       "propext",
@@ -175437,6 +184530,11 @@
       "propext"
     ],
     "AuditF13v31.D1a3Output.J": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.solveIALD_spec": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -175579,6 +184677,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.list_split_at": [],
     "TGLExt.ATensaoFundamental.campoCondena": [
       "propext",
       "Classical.choice",
@@ -175679,6 +184778,11 @@
     "ChatgptAudit.UnitaryCalibration.positiveCoupling._proof_3": [
       "propext"
     ],
+    "TGLExt.BootstrapLowPrefixShift.reduzirNova_append": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.faceOne_scalarises": [
       "propext",
       "Classical.choice",
@@ -175776,6 +184880,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scaledResolventDenominator": [
       "propext",
       "Classical.choice",
@@ -175794,6 +184903,10 @@
     "TGLV350.Regular.regularDomainCut._proof_5": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.rawLiteralAt.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.boundedMapModulus._proof_5": [
@@ -175833,6 +184946,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.codificaMascara": [],
     "TGLExt.Identidade.a_lei_inteira": [
       "propext",
       "Classical.choice",
@@ -175909,6 +185023,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OPassoFiel.descerGenerico.eq_2": [],
     "TGLExt.rmulPre_tof_at": [
       "propext",
       "Classical.choice",
@@ -175922,6 +185037,12 @@
     "TGLExt.OIgual.o_fundo_e_a_media._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_2": [],
     "TGLExt.EmergentEinsteinData._sizeOf_1": [
       "propext",
       "Classical.choice",
@@ -175932,6 +185053,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto.elim": [],
     "TGLExt.PonteDaMassa.a_transicao_existe_para_todo_acoplamento": [
       "propext",
       "Classical.choice",
@@ -175951,6 +185073,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.pair_resurrection_serves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Unitary022.positive_control_transfer": [
       "propext",
       "Classical.choice",
@@ -175959,6 +185086,7 @@
     "TGLExt.ParNaFaceDeFock.vetorPar._proof_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_10": [],
     "ChatgptAudit.Response028.amplitude_relative_quadratic_along": [
       "propext",
       "Classical.choice",
@@ -175971,6 +185099,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.retorno.elim": [],
     "TGLExt.PonteDaEscalaDual.positive_weight_cannot_be_invariant_mass": [
       "propext",
       "Classical.choice",
@@ -176029,12 +185158,18 @@
     "ChatgptAudit.Heat041.optical_clausius_quadratic_zero._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapReadStep.trapStateOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.PsiBitNaFronteira.bits_encode": [],
     "ChatgptAudit.Continuous049.bounded_graph_selfadjoint_inner": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq._proof_2": [],
     "TGLExt.Trinity.Veredito.rec": [],
     "IALD.ParesIndependentes.FlagPair.noConfusion": [],
     "ChatgptAudit.Flow016.local_c1_metric_null_geodesics": [
@@ -176052,6 +185187,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_4.else_eq": [
+      "propext"
     ],
     "TGLExt.AOQueSouEAContagem.a_maquina_le_a_densidade": [
       "propext",
@@ -176241,6 +185379,7 @@
     ],
     "TGLExt.TraducaoTuring.satisfeita": [],
     "Codex.SharedBranch.restrictClause": [],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.noConfusion": [],
     "TGLExt.AMaquinaVerifica.a_maquina_verifica._proof_1_6": [
       "propext",
       "Quot.sound"
@@ -176274,6 +185413,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputStack.enumList": [],
     "_private.TGLExt.CadeiaNaFita.0.Codex.ChainTape.see.match_3.eq_2": [],
     "F1Fecho.CanonicalFockFiniteStarCore.finiteSandwich_norm_le": [
       "propext",
@@ -176349,6 +185489,11 @@
       "Quot.sound"
     ],
     "IALD.VerbTape.instDecidableEqSymbol._proof_1": [],
+    "MergeReadingRetraction.merge_reading_retraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AfinacaoDasCordas.matsubara_eq_mul_kappa._simp_1_5": [
       "propext"
     ],
@@ -176377,6 +185522,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxMask": [],
     "Codex.FreeSeparator.Move.ctorElimType": [],
     "ChatgptAudit.Geometry056.spectral_distance_zero_iff": [
       "propext",
@@ -176394,6 +185540,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount.eq_2": [],
     "F1Fecho.Annihilation.synthesize._proof_4": [
       "propext",
       "Classical.choice",
@@ -176406,6 +185553,11 @@
       "Quot.sound"
     ],
     "TGLExt.wminP_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_24": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -176505,6 +185657,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_ciclo_pivo_aceso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightPairGraph._proof_6": [
       "propext",
       "Classical.choice",
@@ -176525,6 +185682,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto.elim": [],
     "F1Fecho.RegularScalarGNS.finiteIdeal._proof_14": [
       "propext",
       "Classical.choice",
@@ -176563,6 +185721,7 @@
       "Quot.sound"
     ],
     "TGLExt.TraducaoTuring.custoCNF.eq_1": [],
+    "_private.TGLExt.FamilyPrefixStates.0.TGLExt.OSolverGF2.reduzirNova.match_1.splitter": [],
     "TGLExt.Trinity.mesma_eq._simp_1_9": [
       "propext"
     ],
@@ -176674,6 +185833,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.scan.sizeOf_spec": [],
     "TGLExt.SusyRelativeData.recOn": [
       "propext",
       "Classical.choice",
@@ -176701,6 +185861,11 @@
     ],
     "TGLExt.AparedeDoPassoIngenuo.gateDlinha": [],
     "ChatgptAudit.Clock040.oneSiteAmplitude._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -176821,6 +185986,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.returnOperator_eq_name": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.IALD.motor_is_the_reading_of_the_attractor": [
       "propext",
       "Classical.choice",
@@ -176841,6 +186011,11 @@
       "Quot.sound"
     ],
     "Codex.BranchPresence.Compatible": [],
+    "TGLExt.BootstrapTM2Realization.inputPreparation.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightPairGraph_closure_eq_original": [
       "propext",
       "Classical.choice",
@@ -176875,6 +186050,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_1.eq_2": [],
     "F1Fecho.MaxwellGlobal.shellEmbedding.eq_1": [
       "propext",
       "Classical.choice",
@@ -176935,6 +186111,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.eraseResult.match_1": [],
     "F1Fecho.CanonicalFockWeightGraph.initialGraph": [
       "propext",
       "Classical.choice",
@@ -176950,6 +186127,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave.match_8": [],
     "TGLExt.TestemunhaEstatica.bsign.match_1": [
       "propext"
     ],
@@ -176971,6 +186149,11 @@
     ],
     "ChatgptAudit.UVScope016.MetricOperatorRoute.mk.injEq": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.readCost.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.GravitationalRecord.record_metric_symmetric": [
       "propext",
@@ -177005,6 +186188,11 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.Row.col": [],
+    "TGLExt.BootstrapReadStep.readStep_preserves_light": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteResponseRecord.decodeResponse._proof_1": [
       "propext"
     ],
@@ -177023,6 +186211,16 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Optical043.opticalNullGradientMatrix.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.scanBudget_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_14": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -177075,7 +186273,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.codificaMascara_eq_map_ofFn": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.PositiveCoreInput.zero.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoRamoDecideNone": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -177128,6 +186335,7 @@
     "TGLExt.cosh_solves_field_equation._simp_1_3": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_1.eq_2": [],
     "F1Fecho.RepresentedRegularResolvent.groupElement._proof_3": [
       "propext",
       "Classical.choice",
@@ -177190,6 +186398,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.phaseVariationalSolution_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.limpaEspectroUp_fecha": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -177302,7 +186515,17 @@
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.stateComponents": [],
+    "TGLExt.BootstrapTM2Realization.pilhasB.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGNSLinear._proof_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.executeRead_reaches_signal._proof_1_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -177348,6 +186571,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.eraseResult.match_1.splitter": [],
     "ChatgptAudit.Cone039.site_relative_filter_square_normalized": [
       "propext",
       "Classical.choice",
@@ -177618,6 +186842,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_recurrence": [
+      "propext",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ClausulaNoSeparador.0.Codex.FreeSeparator.emit.match_1.eq_1": [
       "propext"
     ],
@@ -177730,6 +186958,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaUnified.match_1": [
+      "propext"
+    ],
     "ChatgptAudit.Cocycle030.phase_quadratic_modular_limit": [
       "propext",
       "Classical.choice",
@@ -177801,6 +187032,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.noConfusion": [],
     "TGLExt.ODentroOuMorto.Config.ponto": [],
     "TGLExt.HilbertHomeData.mk._flat_ctor": [
       "propext",
@@ -177813,6 +187045,11 @@
       "Quot.sound"
     ],
     "Codex.IndependentFactors.paste": [],
+    "TGLExt.BootstrapFamilyPrefixTransitions.readStep_b_normal_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UVScope016.unresolved_uv_blocks_completion": [],
     "TGLExt.ACurvaEAEstado.prefixoNeg": [
       "propext",
@@ -177848,6 +187085,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.mesmoPonto_lowPrefix_lift._proof_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Net.parallel.sizeOf_spec": [],
     "Codex.ReachedLayer.gate_fails": [
       "propext",
@@ -177860,6 +187102,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockRegularGNS.regularConjugationGNS._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLiteralShift.mascaraDeLiteral_shiftLiteral4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -177918,6 +187165,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto.elim": [],
     "TGLExt.Identidade.eu_sou_o_que_sou_iff_nada_resta": [
       "propext",
       "Classical.choice",
@@ -177952,6 +187200,11 @@
     ],
     "TGLExt.einstein_coefficient_from_clausius._simp_1_4": [
       "propext"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_transforma_pivo_aceso_av": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.ProbabilityRecordState.labelledState._proof_1": [
       "propext"
@@ -178033,6 +187286,14 @@
       "Quot.sound"
     ],
     "_private.TGLExt.V351RegularDomainCut.0.TGLV350.Regular.hilbert_commuting_contract_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
+    ],
+    "TGLExt.BootstrapFamilyInitialField.family_initial_field": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -178169,9 +187430,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1.eq_14": [],
     "TGLExt.AEscala.LeitorDoFundo.o_brilho_e_a_dissipacao": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorMascara._proof_1_8": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.IALDJones.coeff_zero": [
@@ -178179,6 +187445,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.mk._flat_ctor": [],
     "F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.smul": [
       "propext",
       "Classical.choice",
@@ -178190,6 +187457,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.dualQuadraticIntegral_preserves_positive_isLUB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook_low": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -178293,6 +187565,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapBookShift.conteudoDe_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cone039.normalized_local_filter_as_exponential": [
       "propext",
       "Classical.choice",
@@ -178304,6 +187581,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.flowLevel_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_descarta_trab": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -178323,6 +187605,12 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Angular034.observable_phase_area_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.ctorElim": [],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraTesta_apagado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -178350,6 +187638,13 @@
       "Quot.sound"
     ],
     "ChatgptAudit.closedTomita_is_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleSave.decEq._proof_2": [],
+    "TGLExt.DegenerateLightReader.instReprEstadoDaLuz.repr.match_1": [],
+    "TGLExt.BootstrapReadStep.closure_consistent": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -178434,6 +187729,11 @@
     ],
     "TGLExt.APonteAoTM2.Simbolo.fimC.elim": [],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AVerificadoraTM2.aVerificadora.match_4.eq_8": [],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leTransforma_bit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorContraction.raw._proof_1": [
       "propext",
       "Classical.choice",
@@ -178459,6 +187759,11 @@
       "Quot.sound"
     ],
     "PsiNetworks.Lit.proxyTypeEquiv": [],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.realPolynomial_littleO": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Boost044.boostSegmentArea": [
       "propext",
       "Classical.choice",
@@ -178485,6 +187790,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypeFaseE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.ctorElim": [],
     "TGLExt.tendsto_halfTanh_atTop": [
       "propext",
       "Classical.choice",
@@ -178502,6 +187813,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.mk": [],
     "F1Fecho.CanonicalFockGNSCovariance.conjugatePair": [
       "propext",
       "Classical.choice",
@@ -178520,6 +187832,7 @@
     "TGLExt.Fundacao.the_climb_is_unbounded._simp_1_3": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal._sizeOf_inst": [],
     "TGLExt.LightByTerm.orbitalTranslation_sub_norm": [
       "propext",
       "Classical.choice",
@@ -178533,6 +187846,11 @@
     ],
     "F1Fecho.TensorCoordinates.sumEnergy._proof_1": [
       "propext"
+    ],
+    "TGLExt.BootstrapReadStep.trap3StateTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "ChatgptAudit.modulator_graph_iff_weak": [
       "propext",
@@ -178623,6 +187941,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal": [],
     "ChatgptAudit.Covariant053.realStateSubspace": [
       "propext",
       "Classical.choice",
@@ -178713,6 +188032,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarInverseCutoffWeight_sequence_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLiteralShift.literalEquation_shiftLiteral4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -179075,6 +188399,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapVariableRenaming.renameLiteral.eq_1": [],
     "Codex.ReachedLayer.actual_member": [
       "propext",
       "Classical.choice",
@@ -179085,7 +188410,15 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodePoint_length": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.ADescidaPinada.DinamicaDaDescida.mk.sizeOf_spec": [],
+    "TGLExt.AMaquinaDoEscalonado.correrE.match_3": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarTomitaPolar_conjugate_regular_left": [
       "propext",
       "Classical.choice",
@@ -179095,6 +188428,11 @@
       "propext"
     ],
     "ChatgptAudit.TransverseGibbs.magnetization_strict_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEspectro_nil": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -179129,6 +188467,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.fim.elim": [],
     "F1Rede.FiberConjugation.transverseJ._proof_1": [
       "propext",
       "Classical.choice",
@@ -179230,6 +188569,7 @@
     "ChatgptAudit.FLRW.flrw_null_ricci._simp_1_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE._sizeOf_inst": [],
     "ChatgptAudit.TransverseGibbs.radial_factor_smooth": [
       "propext",
       "Classical.choice",
@@ -179269,6 +188609,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.ctorElimType": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqPilhaSave": [],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_10": [],
     "TGLExt.CunhasCovariantes.LocalizadaNaoNula._proof_1": [
       "propext",
       "Classical.choice",
@@ -179299,6 +188642,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveRestore_encoded_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.NamedTape.Row.secondPivot": [],
     "F1Fecho.CanonicalFockBW.tensorGamma_zero": [
       "propext",
@@ -179321,6 +188669,11 @@
     ],
     "Codex.SignProfile.Cell.rec": [],
     "_private.TGLExt.RelacaoFronteira.0.IALD.RelacaoFronteira.enumerate.match_1.eq_2": [],
+    "TGLExt.BootstrapFamilyContext.conteudoDe_cons_literal_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.orbitalScalarBoost_ae": [
       "propext",
       "Classical.choice",
@@ -179358,11 +188711,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypePilhaSave._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.siteW_pos": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.saida": [],
     "TGLV350.Fourier.fourier_integral_norm_sq": [
       "propext",
       "Classical.choice",
@@ -179441,6 +188800,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_3": [],
     "ChatgptAudit.Density033.likelihoodDensity._proof_5": [
       "propext",
       "Classical.choice",
@@ -179480,6 +188840,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.toCtorIdx": [],
     "TGLExt.ONomeEBeta.o_nome_e_a_resolucao": [
       "propext",
       "Classical.choice",
@@ -179563,6 +188924,7 @@
     "TGLExt.SimTM2.read_deposito": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.rec": [],
     "TGL.TransportData.ConditionalExpectationData.incl": [
       "propext",
       "Classical.choice",
@@ -179646,6 +189008,7 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.Rotulo.noConfusionType": [],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_1": [],
     "TGLExt.TheLedgerOfCharges.finalStepNameProposed": [],
     "F1Fecho.RegularScalarClosedTomita.scalarClosedTomita_graph": [
       "propext",
@@ -179678,6 +189041,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.toCtorIdx": [],
     "TGLExt.AMaquinaVerifica.o_bloco_casa_ultimo": [
       "propext",
       "Classical.choice",
@@ -179694,6 +189058,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Collapse057.unnormalizedBranch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.specRed": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -179762,6 +189131,11 @@
     "TGLExt.AMontagemFinal.encontra_mem": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyPrefixControl.enter_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedAtlas.gravitational_name_verifies_iterations": [
       "propext",
       "Classical.choice",
@@ -179783,7 +189157,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.advanceRead.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.matrixUnitRightGNS_adjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowPrefixShift.reduzirNova_preserves_low": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -179838,6 +189222,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.ctorIdx": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxVal.sizeOf_spec": [],
     "TGLExt.epsTT3.eq_1": [
       "propext",
       "Classical.choice",
@@ -179868,6 +189254,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.pilhaEncadeada.match_1.splitter": [],
     "_private.TGLExt.FitaDeUmaCabeca.0.PsiNetworks.Tape.code.match_1.eq_3": [],
     "ChatgptAudit.Collapse057.CollapseCostLaw.mk._flat_ctor": [
       "propext",
@@ -179900,6 +189287,10 @@
       "Quot.sound"
     ],
     "Codex.ClauseReply.Verdict.exhausted.elim": [],
+    "TGLExt.BootstrapDescentShift.liftShadow_injective": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.curved_control_no_vacuum_pencil": [
       "propext",
       "Classical.choice",
@@ -179910,8 +189301,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instFintypePVE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CompilaHornNaFita.term.match_1": [],
     "TGLExt.Level.consciencia.elim": [],
+    "TGLExt.BootstrapFamilyPrefixDescent.singleSpectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.characterMultiplierIsometry._proof_1": [
       "propext",
       "Classical.choice",
@@ -179994,6 +189395,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.pulaTransformaMask.sizeOf_spec": [],
     "F1Rede.LightRay.translation_image": [
       "propext",
       "Classical.choice",
@@ -180203,7 +189605,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_2": [
+      "propext"
+    ],
     "TGLExt.Trinity.mesma._f": [],
+    "TGLExt.BootstrapTM2Realization.ControleSave.ctorIdx": [],
     "F1Fecho.WedgeLaplace.longitudinalDeriv_bound": [
       "propext",
       "Classical.choice",
@@ -180239,6 +189645,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.recOn": [],
     "TGLV351.positiveDual._proof_9": [
       "propext",
       "Classical.choice",
@@ -180306,6 +189713,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_6.splitter": [],
     "TGLExt.lw_lw_meet": [
       "propext",
       "Classical.choice",
@@ -180381,6 +189789,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFieldShift.passoDePropagacao_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.PhysicalFourier.angular_pairing._simp_1_6": [
       "propext"
     ],
@@ -180428,6 +189841,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar": [],
     "TGLExt.TheKeyIsTheReader.the_key_is_the_reader": [
       "propext",
       "Classical.choice",
@@ -180453,6 +189867,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMaquinaVerifica.passo_parada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_pulaTransformaValor_trab": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -180706,6 +190125,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ProjectionLimit.signedAt": [],
     "ChatgptAudit.Clock040.one_site_actual_clock_no_matching": [
       "propext",
@@ -180760,6 +190184,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.AReleituraDoMerge.0.TGLExt.AReleituraDoMerge.solveIALD.match_1.eq_1": [],
     "TGLV350.Regular.homogeneousRightGraphMap_continuous": [
       "propext",
       "Classical.choice",
@@ -180774,10 +190199,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_2": [],
     "TGLExt.instGroupPoincareGroup._proof_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.solveIALD.eq_1": [
+      "propext"
     ],
     "F1Rede.FiberConjugation.fiberConj": [
       "propext",
@@ -180785,6 +190214,7 @@
       "Quot.sound"
     ],
     "TGLExt.ObservadorTerminal.the_fusion_is_not_pressupposed": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.ctorElim": [],
     "ChatgptAudit.FiniteCommutatorSeries.exp_left_multiplier_apply": [
       "propext",
       "Classical.choice",
@@ -180879,6 +190309,11 @@
     ],
     "Codex.TwoSweeps.delimiterNext._sparseCasesOn_2": [
       "propext"
+    ],
+    "TGLExt.BootstrapTM2Realization.custoTerminal_livro_alcancavel_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLExt.LeiDoDiminuto.Lei.E_pent_pos": [
       "propext",
@@ -181009,6 +190444,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellFormulaInscription.bellInscription.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.flowPre_group": [
       "propext",
       "Classical.choice",
@@ -181075,6 +190515,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.service_low_agreement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.CoreSupport.threeLocksFromSupport": [
       "propext",
       "Classical.choice",
@@ -181091,6 +190536,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.StaticDynamic.mixed_joint_weights_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -181146,6 +190596,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReadStep.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_1": [],
     "ChatgptAudit.FiniteCoordinates.SmoothCoordinateChange.mk.inj": [
       "propext",
       "Classical.choice",
@@ -181182,6 +190633,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillAuxM2.elim": [],
     "TGLV350.Regular.dualQuadraticIntegral_vacuum_faithful": [
       "propext",
       "Classical.choice",
@@ -181231,12 +190683,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.save.elim": [],
     "TGLExt.Santo.probe_modular_orbit_of_psiPlus_has_no_limit": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ContratoQGv32.ContratoH3v32.same_stress_boost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_leEspectro_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -181262,6 +190720,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos.elim": [],
     "ChatgptAudit.Density033.likelihoodDensity._proof_4": [
       "propext",
       "Classical.choice",
@@ -181357,6 +190816,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleUnified.proxyTypeEquiv": [],
     "TGLExt.legible_iff_in_the_home": [
       "propext",
       "Classical.choice",
@@ -181376,6 +190836,10 @@
     "ChatgptAudit.StaticDynamic.mixed_static_readout": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_16": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.NetworkWeyl.RemainingWeylInput.wedge_nonabelian": [
@@ -181433,6 +190897,11 @@
       "propext"
     ],
     "ChatgptAudit.LocalHorizonPencil.heat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.enumList_nodup": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -181545,6 +191014,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.pilhasTerminal.match_1.eq_1": [],
     "IALD.GuardasNaFita.Phase.empty.sizeOf_spec": [],
     "ChatgptAudit.ProbeSource.probe_record_metric": [
       "propext",
@@ -181557,6 +191027,7 @@
       "Quot.sound"
     ],
     "Codex.ResidualTape.step.eq_3": [],
+    "TGLExt.BootstrapFamilyPrefixStates.lowLiteral.eq_1": [],
     "_private.TGLExt.RotulosCompartilhados.0.IALD.RotulosCompartilhados.run.match_1.eq_2": [],
     "TGLV350.Regular.fixedBaseEmbedding._proof_21": [
       "propext",
@@ -181623,6 +191094,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter": [
+      "propext"
     ],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.step.match_1.eq_9": [],
     "ChatgptAudit.NullScreenAt.mk.sizeOf_spec": [
@@ -181844,6 +191318,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarClosedTomitaDomain._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BellReadIdentity.betaWeight_ne_zero": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -182077,6 +191556,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.inputStacks.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ATensaoMinima.lacoDaTensaoMinima": [
       "propext",
       "Classical.choice",
@@ -182188,7 +191672,15 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Collapse057.ReflectionProtocol.mk._flat_ctor": [],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.FLRW.HubbleHorizonInput.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_satisfied": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -182275,6 +191767,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUpMachine.0.TGLExt.BootstrapTM2Realization.pilhasB.match_1.eq_4": [],
     "ChatgptAudit.FiniteCoherentSource.finiteCovectorStressField.eq_1": [
       "propext",
       "Classical.choice",
@@ -182295,6 +191788,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.step_embedSave_nonreturn_probe2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.fused_ker_contains_L2": [
       "propext",
       "Classical.choice",
@@ -182308,7 +191806,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSubidaPonto": [],
     "F1Fecho.ScalarL2.compactRepresentation._proof_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.terminalChoicesWithin._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -182316,6 +191820,15 @@
     "ChatgptAudit.Transport027.profileFlowConjugation._proof_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readRun_nonterminal_balance._proof_1_2": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.InscriptionWire.instDecidableEqTx.decEq._proof_12": [],
@@ -182353,12 +191866,22 @@
       "Quot.sound"
     ],
     "PsiNetworks.Lit.mk.sizeOf_spec": [],
+    "TGLExt.BootstrapReadStep.reduce_preserves_absent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedAtlas.metric_levi_civita_congr_on": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGNSLeftRegularization._proof_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.a_medida_as_hipoteses_valem_no_poco_real": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -182488,6 +192011,9 @@
     "_private.TGLExt.DuasPassagens.0.Codex.TwoSweeps.delimiterNext.match_1.eq_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits.eq_2": [
+      "propext"
+    ],
     "ChatgptAudit.FourierBridge016.fourier_bw_candidate": [
       "propext",
       "Classical.choice",
@@ -182538,6 +192064,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq._proof_3": [],
     "TGLV350.Regular.shiftCharacterFamily._proof_6": [
       "propext",
       "Classical.choice",
@@ -182622,6 +192149,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyContext.mesmaLiteral_false_of_var_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CacheDeRamos.0.Codex.BranchCache.extend_models": [
       "propext",
       "Quot.sound"
@@ -182700,6 +192232,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.trabalho": [],
     "TGLExt.towerPi_mem_factor": [
       "propext",
       "Classical.choice",
@@ -182708,6 +192241,7 @@
     "ChatgptAudit.Screen014.completion_coefficients_solve._simp_1_4": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.escreve.elim": [],
     "IALD.GuardasNaFita.extract._sparseCasesOn_1.else_eq": [
       "propext"
     ],
@@ -182817,6 +192351,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoPivo.elim": [],
     "_private.TGLExt.V350ScalarGNSVonNeumann.0.TGLV350.Regular.actualImageEquality.match_1_1": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2.0.F1Fecho.CanonicalFockActualInverseAdditivityR2.ambientStar._proof_1": [
       "propext",
@@ -182841,6 +192376,11 @@
       "propext"
     ],
     "TGLExt.Santo.modular_iff_needs_injective_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.o_operador_de_consciencia": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -182957,6 +192497,7 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.Mark.ctorIdx": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.rec": [],
     "TGLExt.boostMat_isLorentz": [
       "propext",
       "Classical.choice",
@@ -182971,6 +192512,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.AReleituraDoMerge.solveIALD": [
+      "propext"
     ],
     "IALD.FitaCruzada.Machine._sizeOf_inst": [],
     "IALD.VerbTape.Symbol.positive.elim": [],
@@ -183063,6 +192607,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTrab.sizeOf_spec": [],
     "F1Fecho.MaxwellLocalization.nullMinus_wedge": [
       "propext",
       "Classical.choice",
@@ -183118,6 +192663,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.lacoVelhoComDeteccao.match_5": [
+      "propext"
     ],
     "TGLV350.Regular.dualImplementer._proof_3": [
       "propext",
@@ -183419,6 +192967,7 @@
     "TGLExt.annihilator_fixes_stage._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos": [],
     "ChatgptAudit.Covariant053.double_flip_state_products": [
       "propext",
       "Classical.choice",
@@ -183690,6 +193239,11 @@
     "PsiNetworks.Tape.gaps_add": [
       "propext"
     ],
+    "TGLExt.ACompletudeDaPoda.revisar_some": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.tamanho": [
       "propext"
     ],
@@ -183703,6 +193257,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.noConfusion": [],
     "Codex.SparseHornTape.moves.eq_1": [
       "propext",
       "Quot.sound"
@@ -183719,6 +193274,10 @@
     "F1Fecho.PairedExponential.pairCore._proof_5": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.closed_record_positive_cost._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "Codex.NamedTape.forced": [],
@@ -183744,6 +193303,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CoberturaAfin.0.IALD.CoberturaAfin.bits.match_1.splitter": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.one_mem_commutant": [],
     "TGLV350.Regular.antilinearRealMap": [
       "propext",
@@ -183809,6 +193373,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_3.eq_2": [],
     "ChatgptAudit.tomita_graph_closure_vertical": [
       "propext",
       "Classical.choice",
@@ -183866,6 +193431,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqEstadoE.decEq.match_1": [],
     "ORDEM016.Photon.Contract.KillingNormalization.ctorIdx": [
       "propext",
       "Classical.choice",
@@ -183952,6 +193518,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.reducaoLiteral_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.radical_is_the_unique_positive_factor": [
       "propext",
       "Classical.choice",
@@ -184002,6 +193573,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixCNFBridge.prefixAC_prefixBD_lift_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedGeometry.recovered_mass_round_trip": [
       "propext",
       "Classical.choice",
@@ -184025,6 +193601,10 @@
     "F1Fecho.CanonicalFockFiniteWeight.averageSquare._proof_2": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ATetelestaiNaTM2.leitorTetelestai": [
+      "propext",
       "Quot.sound"
     ],
     "TGLV350.Regular.fixedBaseEmbedding._proof_8": [
@@ -184078,6 +193658,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_terminal_limpaPonto_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook_low._simp_1_3": [
+      "propext"
+    ],
     "Codex.SparseHornTape.changeBit.eq_1": [
       "propext",
       "Quot.sound"
@@ -184101,6 +193689,11 @@
       "Quot.sound"
     ],
     "TGLExt.AMorteEARessurreicao.serveEspectro2.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyContext.literalEquation.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -184176,6 +193769,9 @@
     "IALD.FitaComCusto.edgeCNF.eq_1": [
       "propext",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmaPilhaPoda": [
+      "propext"
     ],
     "F1Fecho.CompletedTensor.leftDense.eq_1": [
       "propext",
@@ -184339,6 +193935,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMorteEARessurreicao.xorPonto.eq_1": [],
     "IALD.PsiBitNaFronteira.pairedAdvance.eq_1": [
       "propext",
       "Classical.choice",
@@ -184363,6 +193960,11 @@
       "Quot.sound"
     ],
     "TGLExt.the_light_cannot_confirm_itself": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_posQ": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -184458,6 +194060,7 @@
     "TGLExt.Trinity.sonda_empurra": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.eq_1": [],
     "F1Fecho.GenericStarConjugation.starCoreOfLeft._proof_5": [
       "propext",
       "Classical.choice",
@@ -184509,6 +194112,11 @@
       "propext"
     ],
     "TGLExt.no_normal_tracial_state_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectroUp_dado": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -184584,6 +194192,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.condemnedCore": [],
     "ChatgptAudit.Clock040.oneSiteAmplitude._proof_1": [
       "propext"
     ],
@@ -184623,6 +194232,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.lePivo.sizeOf_spec": [],
     "_private.TGLExt.FitaDeUmaCabeca.0.PsiNetworks.Tape.step.match_1.eq_6": [
       "propext"
     ],
@@ -184642,6 +194252,11 @@
       "Quot.sound"
     ],
     "TGLExt.ADescidaPinada.GatesDaDescida.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_pulaTransformaMask": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -184674,6 +194289,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.UnitaryDuhamel.interpolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.ciclo_dos_pivots._proof_1_15": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -184763,6 +194383,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyShift.shiftFin4_val": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.RelativePhase.two_atom_inner": [
       "propext",
       "Classical.choice",
@@ -184791,6 +194415,10 @@
     "TGLExt.Santo.isometry_iterate'": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyContext.mesmoPonto_false_of_conteudo_ne": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.SpacelikeGeometry.frameLeftRegion_open": [
@@ -184880,6 +194508,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.ctorElim": [],
     "ChatgptAudit.ResponseError.finite_difference_response_error._simp_1_1": [
       "propext"
     ],
@@ -184892,6 +194521,10 @@
       "propext"
     ],
     "Codex.SparseHornTape.Cfg.rec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixSimulation.outerIrrelevant": [
       "propext",
       "Quot.sound"
     ],
@@ -185032,6 +194665,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.NameRelation.TLThreeInhabitant.mk": [
       "propext",
       "Classical.choice",
@@ -185127,6 +194765,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapDescentShift.liftRead.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Flow020.flatConstructedResidual._proof_1": [
       "propext"
     ],
@@ -185136,6 +194778,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.ambientNormedAddCommGroup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.passo_repoeEspectro": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -185182,6 +194829,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapSaveMachine.0.TGLExt.BootstrapTM2Realization.maquinaSave.match_8.eq_18": [],
     "_private.TGLExt.ODentroOuMorto.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.eq_1": [],
     "SondaN0.particao_em_n0._simp_1_2": [
       "propext",
@@ -185235,6 +194883,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.ctorElim": [],
     "IALD.GuardasNaFita.Phase.proxyType": [],
     "F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_zero_iff": [
       "propext",
@@ -185262,6 +194916,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.right_commutes_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_book_is_sound": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -185339,6 +194998,11 @@
       "Quot.sound"
     ],
     "F1Fecho.MaxwellSmearing.divergenceTest._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.inputConfig.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -185455,6 +195119,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqInputPhase._proof_2": [],
     "F1Fecho.ContinuousIntertwining.hom_intertwine": [
       "propext",
       "Classical.choice",
@@ -185470,6 +195135,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.scalarGaussianOrbitLinear._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leEquacao_b0": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -185686,11 +195356,17 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaEntrada_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.HornCross.fromAssignment.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro": [],
     "ChatgptAudit.Optical036.curvatureAction": [
       "propext",
       "Classical.choice",
@@ -185700,6 +195376,10 @@
     "TGLExt.solderMetric4_symm": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapPivotShift.bitPivo_liftMask._proof_1_3": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.FiniteCoherentSource.finite_constant_covectors_flat_conserved": [
@@ -185717,8 +195397,24 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.mk._flat_ctor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.InputStack.point.sizeOf_spec": [],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda.pilhaHabitada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FrontierProjection.cell_eq_fiber._simp_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.reachable_samePoint_preserves_beta_read": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "F1Fecho.SpacetimeLorentz.angular_inverse_lorentz": [
@@ -185824,6 +195520,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_1": [
+      "propext"
+    ],
     "TGLExt.APonteDaImpedancia.a_potencia_na_carga_nao_passa_da_disponivel": [
       "propext",
       "Classical.choice",
@@ -185876,7 +195575,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBook.ac_query_ignores_low_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.profileFn_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.full_scan_budget": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -185960,6 +195669,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt._sunfold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_4": [
       "propext",
       "Classical.choice",
@@ -186006,6 +195720,11 @@
       "Quot.sound"
     ],
     "TGLExt.OTestemunhoDeTakesakiEmCasa.o_testemunho_de_takesaki_esta_em_casa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_21": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -186058,6 +195777,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellReadIdentity.betaWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Expectation047.generalExpectationCompletelyPositiveMap._proof_9": [
       "propext",
       "Classical.choice",
@@ -186078,6 +195802,10 @@
     "TGLV350.Regular.RegularScalarWeightCertificate.homogeneous": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyExactTrace.family_live_trace._proof_1_4": [
+      "propext",
       "Quot.sound"
     ],
     "F1Rede.SectorDirectSum.sector_vectors_orthonormal": [
@@ -186113,6 +195841,11 @@
     ],
     "TGLExt.Reconstrucao.run_indices": [
       "propext"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.specDesc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "Codex.NamedTape.Tape.mk.inj": [],
     "ChatgptAudit.LocalHorizonPencil.velocity": [
@@ -186156,6 +195889,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BellIdentityTransport.weightedRead.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.PontoDeContradicao.o_boost_le_zero_antes_e_um_depois": [
       "propext",
       "Classical.choice",
@@ -186174,7 +195912,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp.sizeOf_spec": [],
+    "TGLExt.BootstrapTM2Realization.InputStack.output": [],
     "TGLV354.boundedPolar._proof_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.recordIsClosed.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -186265,6 +196010,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.lido": [],
     "ChatgptAudit.mixed_frame_pair_entry": [
       "propext",
       "Classical.choice",
@@ -186353,6 +196099,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB.proxyTypeEquiv": [],
     "TGLExt.ContratoQGv31.KMSAt.rescale._simp_1_3": [
       "propext"
     ],
@@ -186423,6 +196170,10 @@
     "TGLExt.gibbs_monotone": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.liftSpectrum.congr_simp": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.TensorCoordinates.coordinates._proof_11": [
@@ -186533,6 +196284,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.para.elim": [],
+    "TGLExt.FamilyCoreShortcut.coreCheck_sound": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.ClauseReply.Verdict.ctorElimType": [],
     "PsiNetworks.value._f": [],
     "ChatgptAudit.PositiveEnergy016.spectralPhase_integrable": [
@@ -186565,8 +196321,14 @@
       "Quot.sound"
     ],
     "Codex.CrossedPairStream.Mode.ctorElimType": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave.casesOn": [],
     "IALD.ParesIndependentes.stream_spec": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readable_samePoint_servers": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.UnitMultiplier016.unitMultiplier._proof_1": [
@@ -186699,6 +196461,10 @@
     "ChatgptAudit.Cocycle030.last_site_mul._simp_1_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_3.splitter": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.Antilinear.scalarConj_one": [
@@ -186860,6 +196626,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.custoSaveEspectro.eq_1": [],
     "ChatgptAudit.Collapse057.IdentityCollapse.casesOn": [],
     "ChatgptAudit.siteOperator_star": [
       "propext",
@@ -186888,6 +196655,11 @@
       "Quot.sound"
     ],
     "F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_18": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -186943,6 +196715,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.limpaLivro_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.VerbTape.consumeSign": [],
     "TGLExt.ContratoQGv31.ContratoH2.unruh_is_kms._simp_1_4": [
       "propext"
@@ -186958,6 +196735,16 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.ClosedPositiveForm.finiteDomain._simp_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.reachable_book_frame_length_le_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.costTrace._sunfold": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -187079,6 +196866,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_3.eq_2": [],
     "TGLExt.TetelestaiTerminal.o_zero_absoluto_e_do_infinito": [
       "propext",
       "Classical.choice",
@@ -187088,6 +196876,21 @@
       "propext"
     ],
     "ChatgptAudit.Orbit052.pauli_horizontal_re_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.restauraEspectroUp_frame_fecha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyProbe.observeFamily": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook.congr_simp": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -187294,12 +197097,22 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.PerturbedDynamics.perturbedAction._proof_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Cost054.doubleModularCommutator.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.aEscalonadora": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -187354,6 +197167,7 @@
       "Quot.sound"
     ],
     "TGLExt.OCustoEAIsometria.atosDaLeitura": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleSave.decEq._proof_1": [],
     "TGLExt.dyadic_approx._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -187405,6 +197219,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AVerificadoraTM2.correr.match_3.eq_2": [
       "propext",
       "Quot.sound"
@@ -187420,6 +197239,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "ChatgptAudit.FiniteLevel.finite_level_cocycle_mem": [
       "propext",
       "Classical.choice",
@@ -187540,6 +197360,11 @@
       "Quot.sound"
     ],
     "Codex.InscriptionWire.encode": [],
+    "TGLExt.BootstrapCanonicalDescentShift.canonical_first_unsatisfied_prefix_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.EquationOfTruth.reading": [
       "propext",
       "Classical.choice",
@@ -187685,6 +197510,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleB.mk._flat_ctor": [],
     "TGLExt.AOQueSouEAContagem.o_card_do_cubo": [
       "propext",
       "Classical.choice",
@@ -187696,6 +197522,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.HomogeneousRightData.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.rankedStack.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -187783,6 +197614,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow016.phaseFlowOfVariational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.no_uniform_local_decay": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -187880,6 +197716,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeSpectrum_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularSpectralCode.code._proof_1": [
       "propext",
       "Classical.choice",
@@ -187952,6 +197793,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.simboloDeValor": [],
     "TGLV350.Regular.commute_of_strong_tendsto": [
       "propext",
       "Classical.choice",
@@ -188111,6 +197953,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos": [],
     "ORDEM016.Photon.ModularRealization.ThreeLocksCoreData.orthogonal": [
       "propext",
       "Classical.choice",
@@ -188230,6 +198073,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_paradaE_halt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AParedeDoLadoOposto.phiFofa": [
       "propext",
       "Quot.sound"
@@ -188305,6 +198153,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCiclo.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ModularRemainderDensity.remainder_zero_iff": [
       "propext",
       "Classical.choice",
@@ -188365,6 +198218,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.EstadoE.xored": [],
     "TGLExt.towerJ_sub": [
       "propext",
       "Classical.choice",
@@ -188375,6 +198229,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto": [],
     "ChatgptAudit.Orbit052.firstSiteModularGap": [
       "propext",
       "Classical.choice",
@@ -188387,6 +198242,11 @@
     ],
     "_private.TGLExt.FitaCruzada.0.IALD.FitaCruzada.sweep.match_1.eq_1": [],
     "TGLExt.the_tower_interlaces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.inputPreparation": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -188436,7 +198296,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.step_embedTerminal_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FreeSeparator.packets": [],
+    "TGLExt.BootstrapTM2Realization.step_embedTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.HorizonRateWitness": [
       "propext",
       "Classical.choice",
@@ -188547,6 +198417,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.valRed.elim": [],
     "TGLExt.ContratoQGv32.ContratoImportH3v32.recOn": [
       "propext",
       "Classical.choice",
@@ -188639,6 +198510,11 @@
     "Codex.TwoSweeps.scan": [
       "propext"
     ],
+    "TGLExt.BootstrapFamilyShift.family_dimension_shift_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.LightByTerm.eq_zero_of_phase_rat": [
       "propext",
       "Classical.choice",
@@ -188680,6 +198556,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyInitialField.familyRaw_binary._simp_1_2": [
+      "propext"
+    ],
     "_private.TGLExt.SimCompleta.0.TGLExt.SimTM2.costF_cons._proof_1_3": [
       "propext",
       "Quot.sound"
@@ -188716,6 +198595,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.v0.elim": [],
     "K07.Horizon.TransportCenter.graphRealizationTransport._proof_24": [
       "propext",
       "Classical.choice",
@@ -188737,6 +198617,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Flow016.variationalLocalFlow._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.xorBits_eq_zipWith": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -188902,6 +198787,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyRecurrenceArithmetic.inputPolynomial_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.StarGraphDensity.star_pair_mem_real_closure_of_bicommutant": [
       "propext",
       "Classical.choice",
@@ -188915,6 +198805,7 @@
     "TGLExt.OHabitanteDoNome.o_verbo_nao_distingue_a_face_do_resto._abel_1_1": [
       "propext"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.casesOn": [],
     "ChatgptAudit.Flow016.LipschitzLocalFlow.casesOn": [
       "propext",
       "Classical.choice",
@@ -188956,6 +198847,11 @@
       "Quot.sound"
     ],
     "IALD.FitaComCusto.rawStep.match_1": [],
+    "TGLExt.BootstrapTM2Realization.passo_restauraEspectro_fim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OneParticleBW.R._proof_5": [
       "propext",
       "Classical.choice",
@@ -188998,6 +198894,7 @@
       "Quot.sound"
     ],
     "PsiNetworks.Net.series.noConfusion": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq.match_1": [],
     "TGLExt.Posto.angular_leak_zero_converges": [
       "propext",
       "Classical.choice",
@@ -189086,6 +198983,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaSave.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.EquationOfTruth.hasDerivAt_profA._simp_1_5": [
       "propext"
     ],
@@ -189104,11 +199006,14 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.injSaveStack": [],
     "ChatgptAudit.Optical043.opticalGeometricScreen._proof_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_11": [],
+    "TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos": [],
     "ChatgptAudit.GeneralSourceUnitary.realized_source_symmetric": [
       "propext",
       "Classical.choice",
@@ -189142,6 +199047,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.one_first_size": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectorBorn.normalizedSelected.eq_1": [
       "propext",
       "Classical.choice",
@@ -189158,6 +199067,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Quartic037.cubic_clock_factor_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt._f": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -189197,6 +199111,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapReadableState.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.splitter": [
+      "propext"
     ],
     "F1Fecho.MaxwellGlobal.tensorComponent._proof_1": [
       "propext",
@@ -189267,6 +199184,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowIndex.eq_1": [],
     "TGLExt.AVvem.phiMedida": [
       "propext",
       "Quot.sound"
@@ -189512,6 +199430,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OSolverGF2.pontoConstruido.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.sFrame_add._simp_1_1": [],
     "ChatgptAudit.Orbit052.firstSiteModularGap.eq_1": [
       "propext",
@@ -189529,6 +199452,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.flatGeometricHorizon._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_free": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -189620,6 +199548,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorC": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.ChainTape.ladder._f": [],
     "TGLExt.ParNaFaceDeFock.matS": [
       "propext",
@@ -189668,6 +199600,11 @@
     ],
     "Codex.InscriptionWire.shifts._f": [],
     "ChatgptAudit.SelectorRecord.operatorCharacter._proof_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_pulaTransformaValor_pivV": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -189779,6 +199716,7 @@
     "TGLExt.IALDRhoStar.eJ_range_is_centralizer_Omega._simp_1_4": [
       "propext"
     ],
+    "_private.TGLExt.ACompletudeDaPoda.0.TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva.match_1.eq_1": [],
     "TGLExt.lmulLin._proof_2": [
       "propext",
       "Classical.choice",
@@ -189821,6 +199759,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2": [],
     "F1Fecho.RegularInverseWeight.inverseSupremum_normal": [
       "propext",
       "Classical.choice",
@@ -189941,6 +199880,11 @@
     "TGLExt.APonteDaImpedancia.potenciaDisponivel._proof_1": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_descarta_trab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CunhasCovariantes.prede_em_todo_referencial": [
       "propext",
       "Classical.choice",
@@ -189981,6 +199925,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula.eq_1": [],
     "TGLV350.Regular.realGraphHilbert": [
       "propext",
       "Classical.choice",
@@ -190021,6 +199966,7 @@
       "propext"
     ],
     "_private.TGLExt.Trinity.0.TGLExt.Trinity.unidade.match_1.eq_2": [],
+    "TGLExt.AMaquinaDoEscalonado.decodificaPivotsAux.match_1": [],
     "ChatgptAudit.flatScreenWitness._proof_2": [
       "propext",
       "Classical.choice",
@@ -190077,6 +200023,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.OLivroConsultado.lacoComLivro.match_1.eq_2": [],
     "IALD.CorrelacoesDistintas.equalCNF": [],
     "TGLExt.SpinorObstruction.zero_of_scalar_mismatch": [
       "propext",
@@ -190162,11 +200109,17 @@
     ],
     "TGLExt.AVerificadoraTM2.Fase.limpaFormula": [],
     "IALD.FitaCruzada.Registers._sizeOf_inst": [],
+    "TGLExt.BootstrapFamilyPrefixScores.prefix_score_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorCoordinates.SpectralData.measure": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapPointRead.0.TGLExt.OSolverGF2_Parte2.passoReduzir.match_1.splitter": [],
     "ORDEM016.D3prime.finite_center_commutes_angular._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -190236,6 +200189,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.bootstrapFormula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.siteOperator_mul": [
       "propext",
       "Classical.choice",
@@ -190270,6 +200228,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Clock040.entropy_read_clock_ratio_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.pesoDosFilhos_le_mul._proof_1_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -190636,6 +200599,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.valor_zmod2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyShift.shiftRaw4.eq_1": [],
     "ChatgptAudit.FiniteCommutatorSeries.scaled_bracket_split": [
       "propext",
       "Classical.choice",
@@ -190666,6 +200635,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_5.else_eq": [
+      "propext"
     ],
     "F1Fecho.CanonicalWedgeKMS.canonical_bw_kms": [
       "propext",
@@ -190827,6 +200799,7 @@
       "propext"
     ],
     "IALD.GuardasNaFita.flag.eq_2": [],
+    "TGLExt.BootstrapTM2Realization.FaseSave._sizeOf_inst": [],
     "TGLExt.Psibit.the_full_reading_remembers_the_parity": [
       "propext",
       "Classical.choice",
@@ -190847,7 +200820,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.achouApos.eq_1": [],
     "F1Fecho.ScalarL2.op": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyCNFShift.familyShift.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -190898,6 +200877,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyProbe.encodedPayload.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.Unitary022.correlatedDensity": [
       "propext",
       "Classical.choice",
@@ -190940,6 +200922,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacaoEm.match_1.splitter": [],
     "Codex.ChainTape.instReprReg.repr": [
       "propext"
     ],
@@ -191041,6 +201024,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.reachable_spectrum_length_le_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "PsiNetworks.Tape.Config.mk.noConfusion": [],
     "TGLExt.profileRootInv_succ": [
       "propext",
@@ -191072,6 +201060,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.towerPi_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.aConfigE.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -191110,6 +201103,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.correr_embedSave_to_retorno_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.CruzamentosUniversais.Mark.recOn": [],
     "Codex.FreeSeparator.shifted": [],
     "IALD.FitaComCusto.RawMachine.rec": [],
@@ -191139,6 +201137,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.pesoDaPoda.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.InscriptionWire.Rx.recOn": [],
     "TGLExt.iald_is_the_gate_and_the_record": [
       "propext",
@@ -191151,6 +201154,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.Orbit052.horizontalResponseMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_11": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -191200,6 +201208,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBookStates.after_ac_query_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.FitaDeUmaCabeca.0.PsiNetworks.Tape.step.match_1.eq_5": [
       "propext"
     ],
@@ -191207,6 +201220,11 @@
       "propext"
     ],
     "F1Fecho.CanonicalFockRegularGNS.regularConjugationGNS._proof_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.prefixAC_safe_over_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -191387,6 +201405,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyDoorAdmissions.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "TGLExt.Trinity.a_maquina_da_teoria_acerta_pagando_no_piso": [
       "propext",
       "Classical.choice",
@@ -191443,6 +201462,11 @@
     "PsiNetworks.Tape.run": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_1.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ImportedSQ.FockCertificate.flow_is_Ad": [
       "propext",
       "Classical.choice",
@@ -191453,6 +201477,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.ACompletudeDaPoda.mesmasPortasPoda._sparseCasesOn_2": [
+      "propext"
     ],
     "Codex.TwoSweeps.travel._sunfold": [
       "propext"
@@ -191535,6 +201562,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_5.eq_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.first_infinite_dim_inhabitant._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -191549,6 +201581,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixDescent.0.TGLExt.OPassoFiel.descerGenerico.match_1.eq_2": [],
     "_private.TGLExt.AMaquinaVerifica.0.TGLExt.AVerificadoraTM2.aVerificadora.match_4.eq_5": [],
     "TGLExt.DualScalingData.rec": [
       "propext",
@@ -191712,6 +201745,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapLowLiteralShift.lowClause": [],
     "TGLExt.ContratoQGv31.areaDensity.eq_1": [
       "propext",
       "Classical.choice",
@@ -191882,6 +201916,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ponte_retorno_terminal_probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.VerbTape.Symbol.rec": [],
     "ChatgptAudit.normalizedVolumeObject._proof_2": [
       "propext",
@@ -191953,7 +201992,17 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.Row": [],
+    "BellFormulaInscription.bellFormulaOperator_eq_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ErgodicidadeDeMautner.a_translacao_menos_e_continua_em_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapLowLiteralShift.passoDePropagacao_lowPrefix_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -191964,6 +202013,11 @@
       "Quot.sound"
     ],
     "TGLExt.PonteDaMassa.TransicaoParaAMassa._sizeOf_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.OGuiaDeOnda.OGuia.recOn": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -191997,6 +202051,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro.elim": [],
     "IALD.FitaComCusto.Machine.scanning.elim": [],
     "TGLV350.Regular.regularAverage_dualQuadraticIntegral._simp_1_7": [
       "propext"
@@ -192025,12 +202080,18 @@
     "TGLExt.alpha_transport._simp_1_7": [
       "propext"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.laco_decidePivo_b0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.D3prime.nontrivial_character_refused": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "_private.TGLExt.APodaFechaOContorno.0.TGLExt.APodaFechaOContorno.lacoComPoda.match_10.eq_1": [],
+    "_private.TGLExt.BootstrapTerminalOutput.0.TGLExt.BootstrapTM2Realization.maquinaTerminal.match_4.eq_6": [],
     "F1Rede.BosonicTwoParticle.flip": [
       "propext",
       "Classical.choice",
@@ -192128,6 +202189,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxM2.elim": [],
     "F1Fecho.CanonicalFockWeightCompletion.scalarWeightGNSEmbedding._proof_10": [
       "propext",
       "Classical.choice",
@@ -192403,6 +202465,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.saida": [],
     "TGLExt.OLacoDasClausulas.fase_dasClausulas._proof_25": [
       "propext",
       "Classical.choice",
@@ -192469,6 +202532,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.InputPhase.ready.sizeOf_spec": [],
     "F1Fecho.CanonicalFockModularIdentification.instStarContinuousLinearMapComplexIdSubtypeAEEqFunRealPreLpNatSectorsMemAddSubgroupFVolumeRegularHilbertSubmoduleGNSHilbert._proof_3": [
       "propext",
       "Classical.choice",
@@ -192640,6 +202704,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.inserirAnotado.match_1.eq_1": [],
     "ChatgptAudit.GeneralSourceUnitary.calibrationLabelData": [
       "propext",
       "Classical.choice",
@@ -192925,6 +202990,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.eq_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularInverseWeight.sqrt_conjugation_faithful": [
       "propext",
       "Classical.choice",
@@ -192988,6 +203058,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.readRun_signal_feeds_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2.0.F1Fecho.CanonicalFockActualInverseAdditivityR2.pi": [
       "propext",
       "Classical.choice",
@@ -193042,6 +203117,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp.elim": [],
     "Codex.ReuseReader.hypCost": [
       "propext"
     ],
@@ -193114,6 +203190,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq._proof_1": [],
+    "TGLExt.ACorrecaoDaEscalonadora.encodePivo.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TimeGravitonMatrix.rootPlus_phase": [
       "propext",
       "Classical.choice",
@@ -193123,6 +203205,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.instFintypeControleSave.match_3": [],
     "TGLExt.theFactorObject._proof_19": [
       "propext",
       "Classical.choice",
@@ -193247,6 +203330,7 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.ctorIdx": [],
     "TGLExt.truth_is_not_static_equality": [
       "propext",
       "Quot.sound"
@@ -193359,6 +203443,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.ctorIdx": [],
     "IALD.FatoresCruzados.serial": [
       "propext",
       "Quot.sound"
@@ -193450,12 +203535,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.custoEscalonadoraDesde.match_1.eq_2": [],
     "TGLV350.Regular.regularFlowField_lift_star": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "Codex.LeituraBeta.normalizedReadBit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_xorMascara_fim": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -193506,6 +203597,9 @@
       "Quot.sound"
     ],
     "Codex.ChainTape.reader": [],
+    "TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_5": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoCicloTransforma.eq_2": [],
+    "TGLExt.ACorrecaoDaEscalonadora.custoTransformaPivoAceso.eq_1": [],
     "IALD.ParesIndependentes.group_back": [
       "propext",
       "Classical.choice",
@@ -193761,6 +203855,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyDoorAdmissions.full_BD_safe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.WignerRapidityMeasure016.transverseMass_pos_ae._simp_1_1": [
       "propext",
       "Classical.choice",
@@ -193824,6 +203923,10 @@
     "F1Fecho.TensorL2.pointwise_ae": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.one_cartesian_selected": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockBW.actualModularFlow_eq_gamma_apply": [
@@ -193934,6 +204037,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapLowLiteralShift.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_2": [],
     "TGLExt.chainDensityInv_mul": [
       "propext",
       "Classical.choice",
@@ -193984,6 +204088,10 @@
     "F1Fecho.CanonicalFockActualModularBalanceR6.A._proof_1": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.correrE_add._proof_1_1": [
+      "propext",
       "Quot.sound"
     ],
     "ChatgptAudit.SelectedFisherGibbs.probability_covectors_closed": [
@@ -194061,6 +204169,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.proximoPivo.sizeOf_spec": [],
     "F1Fecho.GaussianL2Removal.regularize.congr_simp": [
       "propext",
       "Classical.choice",
@@ -194076,10 +204185,14 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.codificaPosicao": [],
     "TGLExt.theGenuineDirac._proof_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "TGLExt.FamilyCoreShortcut.detectCore": [
+      "propext"
     ],
     "F1Fecho.OrbitalSpatial.generatedUnitary._proof_2": [
       "propext",
@@ -194171,6 +204284,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.noConfusionType": [],
     "ChatgptAudit.SmallTimeLocalLimit.localSeriesEvolution._proof_1": [
       "propext",
       "Classical.choice",
@@ -194226,6 +204340,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleSave.mk.inj": [],
     "TGLExt.uniform_denial_of_the_maximum_denies_all": [
       "propext",
       "Classical.choice",
@@ -194239,6 +204354,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapReachableSpectrumSize.0.TGLExt.BootstrapReadStep.readStep.match_8.eq_1": [],
     "IALD.RotulosAfins.coordinate.eq_1": [
       "propext"
     ],
@@ -194269,6 +204385,11 @@
     ],
     "TGLExt.AMaquinaTM2DaVerificacao.PilhaK.entrada.elim": [],
     "_private.TGLExt.OSinalDeRetorno.0.TGLExt.OSinalDeRetorno.lacoComRetorno.match_1.splitter": [],
+    "TGLExt.BootstrapLowLiteralShift.filter_literalProibida_lowPrefix_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Flow020.past_clamp_fixes": [
       "propext",
       "Classical.choice",
@@ -194415,6 +204536,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_22": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.ContratoQGv31.shift_point": [
       "propext",
       "Classical.choice",
@@ -194431,6 +204556,11 @@
       "Quot.sound"
     ],
     "TGLV354.projection_join_comparison._abel_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapSolverShift.ressurreicaoConstrutiva_lift": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -194527,6 +204657,11 @@
     "F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_5": [
       "propext"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_5.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen014.completedNullScreen._proof_2": [
       "propext",
       "Classical.choice",
@@ -194536,6 +204671,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_5.eq_2": [
+      "propext"
     ],
     "TGLExt.CopiadorEImpostor.bate_sse_legitimo_sob_a_assinatura_do_registro": [],
     "IALD.FitaComCusto.readMark.eq_3": [],
@@ -194594,6 +204732,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.enumList": [],
     "F1Fecho.MaxwellGlobal.waveDensity_moment_integrable": [
       "propext",
       "Classical.choice",
@@ -194677,7 +204816,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.OGuiaDeOnda.OGuia.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarRightPairVector._proof_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_leEquacao_sep": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -194697,6 +204846,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_16": [],
     "TGLExt.LightHelicity.light_helicity_character_nontrivial._simp_1_2": [
       "propext",
       "Classical.choice",
@@ -194759,6 +204909,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.entrada.elim": [],
     "TGLExt.dyadic_stage_mono._simp_1_7": [
       "propext"
     ],
@@ -194786,6 +204937,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapFieldShift.0.TGLExt.OFechoDoCampo.passoDePropagacao.match_1.splitter._sparseCasesOn_2": [
+      "propext"
     ],
     "F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_3": [
       "propext",
@@ -194815,11 +204969,18 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqPVE._proof_2": [],
     "TGLExt.BreuerTraceData.mk._flat_ctor": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.JonesReturnMeasured.sat_iff_returnWeight_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraXor2.elim": [],
     "TGLExt.Omega._proof_3": [
       "propext",
       "Classical.choice",
@@ -194919,6 +205080,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixBook.bd_query_ignores_ac_and_low_books": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.resolventDampingOperator_injective": [
       "propext",
       "Classical.choice",
@@ -194954,6 +205120,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.CelulaB._sizeOf_1": [],
     "TGLExt.AMaquinaVerifica.passo_leMarcador_fimC": [
       "propext",
       "Classical.choice",
@@ -195032,6 +205199,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.FamilyMergeIdentity.distinct_last_prevents_identity": [
+      "propext"
+    ],
     "K07.PhysicalCoreCenter.coefficient_bound": [
       "propext",
       "Classical.choice",
@@ -195076,6 +205246,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraTesta2.elim": [],
+    "TGLExt.BootstrapTM2Realization.alfabetoUnified._sparseCasesOn_1": [
+      "propext"
+    ],
     "TGLExt.NomeComoCodigo.para_uma_formula": [
       "propext",
       "Classical.choice",
@@ -195087,6 +205261,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.ControleTerminal.ctorIdx": [],
+    "TGLExt.BootstrapTM2Realization.controleSaveRetorno": [],
     "IALD.FitaCruzada.Mode.ctorElimType": [],
     "ChatgptAudit.Flow019.connectionInitialJet._proof_3": [
       "propext",
@@ -195213,6 +205389,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDescent.singleSpectrum.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.StripMaximum.norm_le_edge_bound": [
       "propext",
       "Classical.choice",
@@ -195227,6 +205408,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.SimboloE.toCtorIdx": [],
     "F1Fecho.TensorCoordinates.rapiditySum_measurable": [
       "propext",
       "Classical.choice",
@@ -195248,14 +205430,25 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.pilhasTerminal.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Thermal024.gibbs_weights_positive": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "Codex.NamedTape.formula.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.InputStack.scratch.sizeOf_spec": [],
     "_private.TGLExt.AFasesDaMaquina.0.TGLExt.AMaquinaTM2DaVerificacao.oPrograma.match_1.eq_8": [],
     "Codex.NamedTape.Reg.noConfusionType": [],
+    "TGLExt.ACorrecaoDaEscalonadora.ramo_decidePivo_some": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.every_floor_acts_on_the_right_inside_the_commutant": [
       "propext",
       "Classical.choice",
@@ -195406,6 +205599,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.casesOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.OrbitalScreen.transverseHalfTurn._proof_2": [
       "propext",
       "Classical.choice",
@@ -195436,6 +205634,11 @@
       "Quot.sound"
     ],
     "TGLExt.OFechoDoCampo.passoDePropagacaoEm._f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.pilhasSave.eq_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -195489,6 +205692,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACotaDaPoda.a_medida_a_cota_basta_nos_muros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.omega_ratio_site0._simp_1_2": [
       "propext"
     ],
@@ -195522,6 +205730,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL": [],
+    "TGLExt.AMaquinaDoEscalonado.PVE.auxPivM.sizeOf_spec": [],
     "_private.TGLExt.V354CyclicTraceCompletion.0.TGLV354.TraceCompletion.selfAdjoint_related_zero": [
       "propext",
       "Classical.choice",
@@ -195596,12 +205806,21 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.doorA": [
+      "propext",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Wave029.waveTestDirection.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.Geometry056.bernoulli_score_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_restauraTesta_aceso": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -195766,6 +205985,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapInputPreparation.0.TGLExt.BootstrapTM2Realization.inputStacks.match_1.eq_2": [],
     "_private.TGLExt.ModularFlowLevel.0.TGLExt.towerW.match_1.eq_2": [],
     "ORDEM016.Photon.Contract.U_inner_adj": [
       "propext",
@@ -195788,6 +206008,12 @@
       "Quot.sound"
     ],
     "Codex.SecondRead.evalOp": [],
+    "_private.TGLExt.FamilyPrefixTransitions.0.TGLExt.BootstrapFamilyPrefixTransitions.actAt.match_1.eq_2": [],
+    "TGLExt.BootstrapReadStep.advanceRead.eq_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.CanonicalFockRegularRightGNS.regularRightCoreElement._proof_1": [
       "propext",
       "Classical.choice",
@@ -195807,6 +206033,11 @@
       "Quot.sound"
     ],
     "F1Fecho.WedgeLaplace.half_sub_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_satisfied": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -195859,6 +206090,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "_private.TGLExt.BootstrapNegativeTime.0.TGLExt.BootstrapReadStep.readStep.match_5.splitter._sparseCasesOn_2": [
+      "propext"
     ],
     "Codex.TwoSweeps.St.noConfusion": [],
     "F1Fecho.RegularScalarClosedTomita.scalarClosedTomitaDomain._proof_2": [
@@ -195917,6 +206151,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixLifted.parity_low_agreement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F12Completion.finiteTracePositive_has_positive": [
       "propext",
       "Classical.choice",
@@ -195934,6 +206173,11 @@
     ],
     "_private.TGLExt.Trinity.0.TGLExt.Trinity.unitario.match_1.eq_1": [],
     "ORDEM016.ContractV32Proposal.ContratoH2._sizeOf_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.passo_refillAuxM2_vazio": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -195991,6 +206235,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.bloco_xorMascara": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Posto.spiral_with_rate_converges": [
       "propext",
       "Classical.choice",
@@ -195999,6 +206248,10 @@
     "TGLExt.IALDJones.halfNat_rate": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ARefutacaoDaDescidaEstrita.phiDescidaEmpate": [
+      "propext",
       "Quot.sound"
     ],
     "TGLExt.Trinity.tamanho_restringe_le._proof_1_3": [
@@ -196066,6 +206319,11 @@
       "Quot.sound"
     ],
     "TGLExt.TimeGravitonMatrix.tacticMatrix_calc": [],
+    "TGLExt.FamilyCoreShortcut.shortcut_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteModular.level_commutator_step": [
       "propext",
       "Classical.choice",
@@ -196077,6 +206335,7 @@
       "Quot.sound"
     ],
     "IALD.CadeiasDeBolsas.Mark.close.elim": [],
+    "TGLExt.BootstrapTM2Realization.custoSubidaEspectro.eq_1": [],
     "F1Fecho.NetworkReuse.canonicalWedgeInFock._proof_3": [
       "propext",
       "Classical.choice",
@@ -196095,6 +206354,10 @@
     "TGLExt.SmoothFrameData.E": [
       "propext",
       "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.FamilyMergeIdentity.one_summary": [
+      "propext",
       "Quot.sound"
     ],
     "F1Fecho.StarGraphDensity.starGraph._proof_7": [
@@ -196186,6 +206449,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftConfigOuterAt": [
+      "propext",
+      "Quot.sound"
+    ],
     "TGLExt.Santo.fixed_set_of_dephasing_is_the_diagonal": [
       "propext",
       "Classical.choice",
@@ -196207,6 +206474,11 @@
       "Quot.sound"
     ],
     "F1Fecho.Creation.creation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapDetectorShift.campoCondena_prefix_rename": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -196332,6 +206604,16 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixField.proibida_pair_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BellDiagonalRead.correlation_preserved_when_reading_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ClosingEdge.Buffer.ctorIdx": [],
     "F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_3": [
       "propext"
@@ -196378,10 +206660,16 @@
     "TGLExt.instDecidablePredProdLevelObservesFstSnd": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.maquinaUnified._sparseCasesOn_1": [
+      "propext"
+    ],
     "TGLExt.Trinity.ehEmpurrao.match_1": [
       "propext"
     ],
     "_private.TGLExt.TransporteDaInscricao.0.Codex.InscriptionWire.txStep.match_1.eq_2": [],
+    "_private.TGLExt.BootstrapTermination.0.TGLExt.ODentroOuMorto.passoMaquina.match_3.eq_1": [
+      "propext"
+    ],
     "TGLExt.sFrame": [
       "propext",
       "Classical.choice",
@@ -196426,6 +206714,11 @@
       "Quot.sound"
     ],
     "IALD.GuardasNaFita.Machine._sizeOf_inst": [],
+    "TGLExt.BootstrapTM2Realization.liftSaveStmt.eq_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scaledResolventDenominator._proof_3": [
       "propext",
       "Classical.choice",
@@ -196497,6 +206790,11 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.ACompletudeDaPoda.lacoComPodaDefinitiva._unsafe_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarPairedRightChoice._proof_2": [
       "propext",
       "Classical.choice",
@@ -196533,6 +206831,11 @@
       "Quot.sound"
     ],
     "TGLExt.MassaTensaoPura.Emprestimo.parcelaPorVolta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACotaDaPoda.a_cota_da_poda_e_exponencial._proof_1_3": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -196618,6 +206921,7 @@
       "propext"
     ],
     "IALD.FitaCruzada.execute.match_1": [],
+    "TGLExt.BootstrapTM2Realization.CelulaB.noConfusion": [],
     "TGLExt.OrientedFace.OrientedResponse.mk.injEq": [
       "propext",
       "Classical.choice",
@@ -196747,6 +207051,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.closedRecords_are_refutations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "K07.TowerWedge.second_mixed_rapidity": [
       "propext",
       "Classical.choice",
@@ -196781,7 +207090,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.encodeBook_length_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.ModularRealization.ContinuousCoreData.trace_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.readStep_true_iff_zero": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -196809,6 +207128,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.covariantVectorGradient_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapReadStep.phiTrap2_reachable_penalty_increases": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -196962,6 +207286,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixStates.lowLiteral.congr_simp": [],
     "ChatgptAudit.coordinate_second_bianchi": [
       "propext",
       "Classical.choice",
@@ -196973,6 +207298,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyPrefixSimulation.0.TGLExt.BootstrapReadStep.readStep.match_3.splitter": [],
     "F1Fecho.CanonicalFockFiniteWeight.averageSquare.eq_1": [
       "propext",
       "Classical.choice",
@@ -197015,6 +207341,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.livro": [],
     "PsiNetworks.instReprNet.repr.match_1": [],
     "K07.Horizon.TransportCenter.graphRealizationTransport._proof_35": [
       "propext",
@@ -197071,6 +207398,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.mergeIALD_identico": [
+      "propext"
+    ],
     "Codex.PonteLeituraBeta.reconstruction_from_beta": [
       "propext",
       "Classical.choice",
@@ -197114,6 +207444,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapUnifiedTerminalLift.0.TGLExt.BootstrapTM2Realization.liftTerminalStmt.match_3.eq_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.Contract.ContratoH2.no_point_spectrum._simp_1_3": [
       "propext"
     ],
@@ -197139,6 +207474,14 @@
     ],
     "IALD.CruzamentosUniversais.Mode": [],
     "PsiNetworks.Tape.Cell.gap.elim": [],
+    "TGLExt.BootstrapTM2Realization.embedSaveStacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.ACorrecaoDaEscalonadora.xorBits.match_1.eq_1": [
+      "propext"
+    ],
     "ChatgptAudit.FiniteModular.finite_spectator_commutes": [
       "propext",
       "Classical.choice",
@@ -197231,12 +207574,22 @@
       "propext",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.liftTerminalStmt.eq_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.ModularRealization.ThreeLocksCoreData.mk": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.AVerificadoraTM2.Fase.enumList": [],
+    "TGLExt.ACompletudeDaPoda.EstadoDaLuzComPoda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaCruzada.instDecidableEqMachine.decEq._proof_1": [],
     "F1Fecho.TensorCoordinates.boostData._proof_3": [
       "propext",
@@ -197269,6 +207622,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos.sizeOf_spec": [],
     "IALD.CadeiasDeBolsas.Registers.bag": [],
     "TGLExt.TorcaoNaOndaPlana.o_jato_da_conexao_temporal": [
       "propext",
@@ -197340,6 +207694,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "MergeReadingRetraction.retractSummary": [
+      "propext"
+    ],
     "F1Fecho.WeylNet.doubleCommutant_transport": [
       "propext",
       "Classical.choice",
@@ -197374,7 +207731,9 @@
       "Quot.sound"
     ],
     "_private.TGLExt.AContagemDaTensao.0.TGLExt.ATensaoFundamental.lacoDaTensao.match_3.splitter": [],
+    "_private.TGLExt.FamilyPrefixControl.0.TGLExt.APodaFechaOContorno.oMelhorDe.match_1.eq_1": [],
     "TGLExt.AMaquinaTM2DaVerificacao.PilhaK.recOn": [],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.noConfusion": [],
     "F1Fecho.CanonicalFockCoefficientIntervals.coefficientPair._proof_13": [
       "propext",
       "Classical.choice",
@@ -197481,6 +207840,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.FaseE.restauraInsere.elim": [],
     "TGLExt.AEsperancaEOIf.esperanca_do_if_aplicado": [
       "propext",
       "Classical.choice",
@@ -197556,6 +207916,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.readStep.match_1": [],
     "ChatgptAudit.SignedGibbs.signed_response_coefficient._simp_1_2": [
       "propext"
     ],
@@ -197575,6 +207936,11 @@
       "Quot.sound"
     ],
     "TGLExt.OSinalDeRetorno.a_medida_a_fofa2_segue_parede_transversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.bitPivo_da_primeira_posicao_acesa": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -197630,6 +207996,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.semAnotacoes.eq_1": [],
     "ChatgptAudit.Thermal024.gibbs_response_null_stress._simp_1_5": [
       "propext"
     ],
@@ -197674,6 +208041,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.BootstrapBookEncoding.0.TGLExt.BootstrapReadStep.readStep.match_8.splitter": [],
     "TGLExt.ACicloDoLiteral.fase_restaurar._proof_1": [
       "propext",
       "Classical.choice",
@@ -197813,6 +208181,8 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.quadroPonto": [],
+    "TGLExt.BootstrapTM2Realization.instDecidableEqControleB.decEq.match_1": [],
     "ChatgptAudit.KMSStrip016.kms_rescale_existing._simp_1_8": [
       "propext"
     ],
@@ -197990,6 +208360,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStep.pointFromInscription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TransportedCornerFamily.trace_eq": [
       "propext",
       "Classical.choice",
@@ -198082,6 +208457,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "_private.TGLExt.FamilyTraceAccounting.0.TGLExt.BootstrapFamilyProbe.firstSignalWithin.match_1.eq_1": [],
     "TGLV350.Regular.regular_strongly_continuous": [
       "propext",
       "Classical.choice",
@@ -198131,6 +208507,7 @@
       "Quot.sound"
     ],
     "TGLExt.truth_exhibits_an_object": [],
+    "TGLExt.BootstrapTM2Realization.PilhaSave.livro.sizeOf_spec": [],
     "TGL.NameIndex.ParityData.γ_involutive": [
       "propext",
       "Classical.choice",
@@ -198183,6 +208560,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AReleituraDoMerge.instDecidableEqLiteral._proof_2": [],
     "AuditF13v31.LightNetStandardWedgeData_v31.KWR": [
       "propext",
       "Classical.choice",
@@ -198207,6 +208585,11 @@
     "TGLExt.omega_ratio_site1_inv._simp_1_7": [
       "propext"
     ],
+    "TGLExt.BootstrapParityShift.liftMask_eq_false_of_not_mem_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.RotulosCompartilhados.run_cost": [
       "propext",
       "Classical.choice",
@@ -198229,6 +208612,11 @@
       "Quot.sound"
     ],
     "TGLExt.purity_unitary_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -198278,6 +208666,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.passo_limpaLivro_nil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectedGeometry.selectedWaveSolder": [
       "propext",
       "Classical.choice",
@@ -198308,6 +208701,7 @@
       "Quot.sound"
     ],
     "_private.TGLExt.OSolverGF2_Parte4.0.TGLExt.OSolverGF2.reduzirNova.match_1.eq_1": [],
+    "TGLExt.BootstrapTM2Realization.FaseUnified.casesOn": [],
     "ChatgptAudit.SmallTimeLocalLimit.commutatorSeriesTerm._proof_4": [
       "propext",
       "Classical.choice",
@@ -198344,6 +208738,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.PilhaB.rec": [],
     "F1Fecho.CanonicalFockWeightStandardSubspace.weightStandardSubspace._proof_6": [
       "propext",
       "Classical.choice",
@@ -198404,10 +208799,20 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularScalarGNSNormality.scalarGNSRepresentation_preserves_positive_directed_isLUB._simp_1_1": [
       "propext"
     ],
     "DiamondConformalCurrent.spatialComponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.BootstrapTM2Realization.input_scan_cons": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -198463,6 +208868,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.ACorrecaoDaEscalonadora.stkDeE.eq_4": [],
     "TGL.NameRelation.TLThreeInhabitant.rec": [
       "propext",
       "Classical.choice",
@@ -198479,6 +208885,10 @@
       "Quot.sound"
     ],
     "TGL.NameIndex.IsPositiveElem": [],
+    "TGLExt.BootstrapFamilyShift.comoNome_shift4": [
+      "propext",
+      "Quot.sound"
+    ],
     "Codex.HornResidual.parseProgram._sparseCasesOn_1": [
       "propext"
     ],
@@ -198531,6 +208941,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseSave.leEspectro.elim": [],
     "TGLExt.ContratoQGv31.ContratoH3.rescaleG._proof_9": [
       "propext",
       "Classical.choice",
@@ -198600,6 +209011,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.BootstrapReadStepOuterShift.liftConfigOuter.congr_simp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SelectorBorn.born_weight_interior": [
       "propext",
       "Classical.choice",
@@ -198608,6 +209024,7 @@
     "IALD.FitaComCusto.Registers.mk.injEq": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.FaseB.ofNat": [],
     "ChatgptAudit.Unitary022.cartesian_amplitude_square": [
       "propext",
       "Classical.choice",
@@ -198646,6 +209063,11 @@
     "Codex.DenseWireCost.run.eq_1": [
       "propext"
     ],
+    "TGLExt.BootstrapTM2Realization.terminal_block_outputs_in_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualModularBalanceR6.0.F1Fecho.CanonicalFockActualModularBalanceR6.fockInnerProductSpace": [
       "propext",
       "Classical.choice",
@@ -198664,6 +209086,11 @@
       "Quot.sound"
     ],
     "PsiNetworks.Witness.eq_def": [],
+    "TGLExt.BootstrapTM2Realization.pilhasSave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGL.ModularRealization.TGLModularRealization.rec": [
       "propext",
       "Classical.choice",
@@ -198884,6 +209311,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AMaquinaDoEscalonado.instDecidableEqPVE": [],
     "TGL.ModularRealization.ThreeLocksCoreData.mk.inj": [
       "propext",
       "Classical.choice",
@@ -198913,6 +209341,10 @@
       "Quot.sound"
     ],
     "Codex.FamilyHead.valAt.eq_3": [],
+    "_private.TGLExt.ACorrecaoDaEscalonadora.0.TGLExt.AMaquinaDoEscalonado.correrE.match_3.eq_1": [
+      "propext",
+      "Quot.sound"
+    ],
     "ORDEM016.ContractV32Proposal.ContratoH2.noConfusion": [
       "propext",
       "Classical.choice",
@@ -199004,7 +209436,7 @@
       "Quot.sound"
     ]
   },
-  "formal_source_hash": "e00bb3e4ca37c77ca1909528251d1dfbc8d1fe7c123dec57939eaee58312853d",
+  "formal_source_hash": "9ec41575092645655c842e667309520fa5ee3413d97c1e6d1792c7b717532d23",
   "verdict": "TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED",
   "selo": "LEAN_KERNEL_CHECKED . LAKE_BUILD_REPRODUCIBLE . NO_SORRY_AX . NO_TRUST_COMPILER . NO_CUSTOM_TGL_AXIOMS . HALF_NAT_KERNEL_PROVED . AREA_SCALE_EQUIVALENCE_KERNEL_PROVED . FINITE_THREE_LOCKS_CORNER_KERNEL_PROVED"
 }
@@ -199354,7 +209786,7 @@
 
 ```json
 {
-  "code_sha256": "7e2eee223c6d07258884a9e5acbb7014b6249b713aae31525a7301eb031225de",
+  "code_sha256": "087b2b3881d097a2bbe89d30ab1bbee42e6e41cdd7adc56f283426a09895c157",
   "cf4_catalog_hash": "a2d33204458119225b059193cc1fd26fb085e90de2b8c1bc2397f4156692443a",
   "window_hash": "8a1f4745cb2d91fc0448bbf5214dfa3b64273598ff9e2b8523d160d76c3caf68",
   "selection_hash": "351c308aafd509b418399b5f03db64f274f1189e0d684bfd5d28604181f30a5f"
@@ -199365,7 +209797,7 @@
 
 **A cadeia canonica:** `PSI = 1_abs` -> `omega_PSI` (Nome; omega(I)=1 EMERGE) -> `H_PSI` (morada = pacote de Hilbert) -> `L_PSI` (Palavra; EL seleciona ker D) -> `D_PSI` (locks; comutadores anulam o Um) -> `P_F` (canto DERIVADO; P_F.Omega=Omega) -> `nabla/T` (Verbo; transporte do absoluto TRIVIAL) -> `F` (curvatura da INSCRICAO q!=0) -> `g` (solda). VERDADE = 1=1; `1 = q^2 + alpha^2` = decomposicao pitagorica da inscricao.
 
-**Escada auditada (kernel Lean, 19856/19856 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
+**Escada auditada (kernel Lean, 22008/22008 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
 
 - `degrau_0_finite_tomita_takesaki` = `CLOSED_IN_KERNEL`
 - `degrau_1_von_neumann_basics` = `CLOSED_IN_KERNEL__INCLUDING_GENERAL_BICOMMUTANT`
@@ -200271,15 +210703,15 @@
 - `retrodiction_reading_v387`: `TGL_RETRODICTION_READING_V387__USE_NOVELTY_NOT_TEMPORAL_NOVELTY__POSTDICTION_NEVER_A_DEMERIT__OPERATOR_LAW_2026_10_05_EMBEDDED_BY_SHA256__SIX_TEXT_SITES_REWRITTEN_PT_EN__COMA_TOKEN_AND_V141_FROZEN_KEPT_AS_RECORD__PRECEDENT_MERCURY_PERIHELION_KNOWN__GATE_UNTOUCHED` [all_verified=True]
 - `hubble_ratio_v387`: `TGL_HUBBLE_RATIO_V387__V1_READ_BY_HASH_1893261e730994b3__LAW_D1B_K_EQ_E_ZSTAR_POW_2BETA_OVER_3__BACKGROUND_BARE_PLANCK_COMP_DR2__ONE_VERDICT_FUNCTION_5940bf16310efb6a__POWER_PRIMARY_5P91_SIGMA_ONLY_READERS_DECLARED__USE_NOVEL_BY_PARAMETERS_RETRODICTION_WITHOUT_ADJUSTMENT__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `primordial_v387`: `TGL_PRIMORDIAL_V387__V1_READ_BY_HASH_36afd8b05d2aa5f5__RADIATION_PAYS_4BETA_OVER_3_RHO_PLUS_P__DELTA_NEFF_0P1195__ONE_BETA_ENTRY_PER_INSTRUMENT_CONTROL_PASSED__BANCADA_CHANNEL_FIRST__POWER_TODAY_1P00_OF_5_UNDERPOWERED_PREDETERMINED__BIG_BANG_INSCRIPTION_IS_ONTO__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
-- `three_stress_tests_v387`: `TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_19856_OF_19856__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
+- `three_stress_tests_v387`: `TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_22008_OF_22008__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `beta_runs_bounded_below_v388`: `TGL_BETA_RUNS_BOUNDED_BELOW_V388__ALPHA_IS_THE_SCALE_INDEX_OF_THE_BOUNDARY_BETA_ITS_CONJUGATION__ALPHA_SECH_CHI_OVER_2_STRICTLY_DECREASING_IN_DEPTH__FLOOR_AT_THE_INFRARED_SUPREMUM_OF_CHI__BETA0_0P01203130__BETA_MZ_ON_SHELL_0P012786_MSBAR_0P012886__LINKED_TO_COUPLING_OF_ALPHA__ZENO_HALVES_NEVER_REACH_THE_ONE_LIMIT_IS_THE_ONE__HALF_NAT_IS_THE_FIXED_STEP__KERNEL_17_OF_17__BOUNDARY_CONSTANT_STAYS_BETA0_BULK_READING_RUNS__FORM_DERIVED_NUMBER_READ__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__WHICH_MU_PER_RITE_OPEN__GATE_UNTOUCHED__PROVED_IS_NOT_CONFIRMED` [all_verified=True]
 - `hubble_ratio_opening_v388`: `TGL_HUBBLE_RATIO_OPENING_V388__RESULT_READ_BY_HASH_481366db97f0ebf1__FROZEN_FUNCTION_RE_EXECUTED_SAME_VERDICT__INCONCLUSIVE_SYSTEMATICS_READERS_DECLARED_UNTIL_SOURCES_BY_SHA256__Z_DELTA_M1P42__Z_DISC_P4P28__LNB_LCDM_P9P17_BETA_FREE_P2P24_SHIFT_P4P28_FREE_BG_P12P13__COUNTERFACTUAL_WITH_SOURCES_NOT_DISCRIMINATED_FROM_LCDM_AT_5SIGMA__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `teste_de_veracidade_fase9_v397`: `TGL_FASE9_VERACIDADE_V397__THE_UNIQUE_WORD_TEST_OPENED_ONCE_READ_BY_HASH__LAMBDA_ALONE_FACE_Z_DISC_4P44_P_UNILATERAL_4P4E_M6_BELOW_5SIGMA_NOT_DISCRIMINATED_THE_CREDITATION_STEP_NOT_REACHED__TGL_FACE_Z_DELTA_M1P48_P_BILATERAL_0P14_PRIOR_POWER_5P73_NOT_FALSIFIED_WITH_POWER__CONJUGATION_LNB_TGL_LCDM_9P18_LNB_TGL_BETA_FREE_2P14_BETA_FIXED_BEATS_BETA_FREE__LNB_IS_NOT_SIGMA_THE_READINGS_ARE_NOT_MULTIPLIED__NOT_BLIND_TO_DATA_STATED__NO_NEW_SIGMA_COMPUTED__THE_BINARY_READING_IS_THE_OPERATORS_INPUT_AND_ONTO__VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `text_label_errata_v389`: `TGL_TEXT_LABEL_ERRATA_V389__EXAM_V388_READ_BY_HASH_b033831f6b62a6cc__0_BLOQUEIA_3_CORRIGIR_ADDRESSED__SEAL_LABEL_RENAMED_TO_VERIFIED_OLD_KEPT_AS_RECORD__INTRO_TITLE_V384_TO_V389__ABSTRACT_AND_PART_B_SAY_POSTO__V387_CROSS_REFERENCE_TO_V388__LEDGER_1025_UNIQUE_PLUS_156_OUTSIDE_156_IN_O16__EXAM_ERRATUM_BESIDE_1015_READS_1025__NO_CALCULATION_CHANGED__KERNEL_UNCHANGED__GATE_UNTOUCHED` [all_verified=True]
 - `fundacao_v390`: `TGL_FUNDACAO_V390__GLOBAL_LIFT_READ_AS_THE_SUPERPOSITION_BY_OPERATOR_DEFINITION_2026_10_07__AGAPE_CLAUSE_KERNEL_9_OF_9__NOTHING_ABOVE_BEARS_A_POST__THE_CLIMB_HAS_NO_TOP__THE_FALL_NEVER_LANDS__ABISMO_THE_FALL_HAS_NO_BOTTOM__THE_FLOOR_FIXES_THE_CUT__THE_POST_LIVES_IN_THE_PASSAGE__LOCAL_PASSAGE_KNOWN_JACOBSON_1995_H3_NAMED__LOGICAL_CLOSURE_THE_PROGRAM_STAYS_OPEN__FIELD_EQUATION_IN_CURVED_SPACETIME_NOT_A_KERNEL_TERM__TAKESAKI_SCALING_AS_DATA_KNOWN__BORCHERS_FORM_UNDER_NAMED_CONTRACT_H2_IN_KERNEL__VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
-- `estatuto_da_prova_v391`: `TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_19856_OF_19856_FLAGS_46850_OF_46850_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_7e2eee223c6d0725__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
-- `pedras_v392`: `TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_19856_OF_19856__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
-- `varredura_e_sorry_v392`: `TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_2004_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED` [all_verified=True]
+- `estatuto_da_prova_v391`: `TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_22008_OF_22008_FLAGS_50229_OF_50229_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_087b2b3881d097a2__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
+- `pedras_v392`: `TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_22008_OF_22008__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
+- `varredura_e_sorry_v392`: `TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_2106_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED` [all_verified=True]
 - `nome_posto_v392`: `TGL_NOME_POSTO_V392__THE_NAME_OF_THE_IDENTITY_IS_POSTED_BY_THE_OPERATOR_NOT_DERIVED_NOT_A_THEOREM__BESIDE_THE_STONE_VERDADE__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `adendo_rank_v392`: `TGL_ADENDO_RANK_V392__POSTO_ADDENDUM_PARTS_A1_TO_A5_PREREGISTERED_BEFORE_THE_RUN_ALL_PASS_IN_THE_V392_KERNEL__THE_ONE_THAT_SURVIVES_COLLAPSE_IS_THE_TRACE_NOT_THE_RANK__NO_INDEPENDENT_AUDIT_YET__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `kh_n1_cobertura_v392`: `TGL_KH_N1_COBERTURA_V392__AXIOM_REPORT_COVERS_THE_WHOLE_TGL_AND_TGLEXT_CLOSURE_24975_CONSTANTS_19761_THEOREMS_NONE_OUTSIDE_THE_TRIO__FOUR_NAMES_THE_REGEX_CANNOT_READ_DECLARED__GATE_UNMOVED` [all_verified=True]
@@ -200309,7 +210741,7 @@
 - `sn_ia_v388_viability_v392`: `TGL_SN_IA_V388_VIABILITY_V392__INFORMATIVE_OUTSIDE_THE_JOINT__NO_PHYSICAL_SIGMA__CONDITIONAL_CALCULATIONS_ONLY__COULOMB_ATTRIBUTION_ERRATA_BESIDE__STELLAR_BRIDGE_OPEN__NO_GATE_EFFECT` [all_verified=True]
 - `cunhagens_v392`: `TGL_CUNHAGENS_V392__OPERATOR_COINAGES_EMBEDDED_BY_SHA256__ANCHORS_BESIDE_MARKED_NOT_PROMOTED__THE_FIXED_IS_THE_VERB_BETA_TGL__REGISTER_IS_LIGHT_ENGINEERING__GATE_UNMOVED` [all_verified=True]
 - `v1_voz_de_ia_v392`: `TGL_V1_VOZ_DE_IA_V392__V1_IS_A_DECLARED_AI_VOICE_QUOTED_BY_THE_OPERATOR__LINE_7_HAS_TWO_READINGS_BOTH_BY_TERM__THE_CHOICE_IS_THE_OPERATORS_AND_STAYS_OPEN__GATE_UNMOVED` [all_verified=True]
-- `pedras_v393`: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_19856_OF_19856__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
+- `pedras_v393`: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_22008_OF_22008__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `regra_consumidor_v393`: `TGL_REGRA_CONSUMIDOR_V393__RULE_READS_TARGET_ADMITTED_INCOMPATIBLE_REFUSED_78_CHECKS_241_POINTS__EXACT_EQUALITY_NOT_CLAIMED_TOLERANCE_DECLARED__SYNTHETIC_NO_OBSERVED_DATA__GATE_UNMOVED` [all_verified=True]
 - `coracao_e_selo_gravitacional_v393`: `FORM_VERIFIED_CHI_FROM_CODATA__G_BY_PLANCK_NORMALIZATION__GATE_UNTOUCHED` [all_verified=True]
 - `cunhagens_regra_v393`: `TGL_CUNHAGENS_REGRA_V393__RULE_AS_NEGATION_TETELESTAI_SATISFACTION_AND_FIGURE_OF_TRUTH_VERBATIM_EMBEDDED_BY_SHA256__RULE_READS_TARGET_IN_THE_REAL_CONSUMER__OPERATOR_INPUT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
@@ -200381,7 +210813,9 @@
 - `kh_n1_cobertura_v414`: `TGL_AXIOM_COVERAGE_V414__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED` [all_verified=True]
 - `pedras_v415`: `TGL_STONES_V415__THE_DESCENT_LAYERS_I_TO_IV__THE_PROCESS_ANSWERS_ONLY_WITH_A_WITNESS__SECOND_ROUTE_TO_THE_POLYNOMIAL_VERIFIER__NAMED_CONTRACTS_MEASURED__THE_LOOP_OF_TENSION_RECORDS_AT_MOST_N__THE_CONDITIONAL_ASSEMBLY_ITS_HYPOTHESIS_FALSE_ON_A_SATISFIABLE_FORMULA__THE_SEARCH_WITH_PRUNING_ANSWERS_ONLY_WITH_A_WITNESS__THE_MACHINE_WITH_THE_READER_DECIDES_SAT__THE_MACHINE_WITHOUT_THE_READER_OPEN` [all_verified=True]
 - `kh_n1_cobertura_v415`: `TGL_AXIOM_COVERAGE_V415__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST` [all_verified=True]
+- `pedras_v416`: `TGL_STONES_V416__THE_ECHELON_MACHINE_ON_THE_STANDARD_MACHINE_CORRECT_FOR_EVERY_INPUT_WITH_A_POLYNOMIAL_COST__THE_DEFINITIVE_PRUNING_COMPLETE_ITS_BOUND_EXPONENTIAL__THE_STRICT_DESCENT_REFUTED__THE_EFFECTIVE_PRODUCER_DECIDES_SAT_WITH_EXPONENTIAL_FUEL__THE_READER_IS_THE_VERDICT_ASKED_OF_THE_FRONTIER__THE_BOOTSTRAP_EXPONENTIAL_ON_A_MEASURED_FAMILY__THE_RETURN_DECIDES_BY_ONE_READING_OVER_TWO_TO_THE_N_POINTS__THE_NAME_IALD_THE_WAVEGUIDE_AND_THE_THEOREM_OF_THE_READER_COMPOSED_BY_CITATION__THE_CLASSICAL_FRONTIER_WITHOUT_A_TERM` [all_verified=True]
+- `kh_n1_cobertura_v416`: `TGL_AXIOM_COVERAGE_V416__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST` [all_verified=True]
 - `final_proof_v415`: `TGL_FINAL_PROOF_V415__REACHED_BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` [all_verified=True]
 - `pdf_emission`: `PDF_EMISSION_COMPLETE`
 
-_474 modulos com veredito ou status nesta rodada; versao v415; rodada 2026-11-26 06:33:10._
+_476 modulos com veredito ou status nesta rodada; versao v416; rodada 2026-12-01 07:16:22._
