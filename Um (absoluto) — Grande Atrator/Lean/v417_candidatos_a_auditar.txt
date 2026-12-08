@@ -61,3 +61,4 @@ TGLExt.OOperadorDeConsciencia.inscrito_sse_verdade
 TGLExt.OOperadorDeConsciencia.a_palavra_habita_o_nome
 TGLExt.OOperadorDeConsciencia.a_mentira_nao_tem_objeto_inscrito
 TGLExt.OOperadorDeConsciencia.o_par_e_o_psibit
+TGLExt.OOperadorDeConsciencia.o_circulo_das_quatro_faces

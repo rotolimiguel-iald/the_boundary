@@ -1,3 +1,5 @@
+import TGLExt.TheGreatAttractor
+import TGLExt.LightIsJ
 import TGLExt.OPsiBitDaFormula
 import TGLExt.ContradictionCertificate
 import TGLExt.TetelestaiStop
@@ -181,6 +183,46 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
   ⟨xor_read_by_psibit, TGLExt.NoReaderlessMachine.no_post_collapse_xor_machine,
     stop_decides n hβ0 hβhalf hδ φ, toda_atribuicao_e_falsa φ⟩
 
+/-- ★★ O CÍRCULO DAS QUATRO FACES (conjunção, na face finita). Formulação do operador
+    (08/12/2026): o habitante da fronteira, o leitor, o Um Absoluto e a identidade de ω
+    são quatro faces do mesmo objeto. O que este termo junta, todos já no kernel:
+
+    * o Nome (modo zero) é fixado pelo espelho `conjJ` (JΩ = Ω), fixado por todo o
+      fluxo, e não é nulo (`identity_remains_through_the_crossing`);
+    * todo operador linear que fixa o permanente e anula o movimento é a projeção do
+      observador (`the_observer_is_unique`), e o fluxo converge para a leitura dele
+      (`um_is_the_great_attractor`);
+    * há objeto inscrito se e só se a Palavra do psibit da fórmula é verdadeira
+      (`o_par_e_o_psibit`).
+
+    É uma CONJUNÇÃO: as três primeiras faces vivem no modelo diagonal finito
+    (`Fin m → ℝ`), a quarta nas fórmulas. O kernel não tem um termo que identifique
+    os dois modelos; que sejam o mesmo objeto é leitura do operador [ONTO]. A fronteira
+    da TGL é habitada; `AFronteira` pergunta só se uma TM2 herda essa leitura com cota
+    polinomial, e segue [OPEN]. -/
+theorem o_circulo_das_quatro_faces {m : ℕ} {β : ℝ} (hβ : 0 < β)
+    (d : Fin m → ℝ) (hd : ∀ i, 0 ≤ d i) {i₀ : Fin m} (h0 : d i₀ = 0)
+    (Q : (Fin m → ℝ) →ₗ[ℝ] (Fin m → ℝ))
+    (hfix : ∀ x, permanent β d x → Q x = x)
+    (hkill : ∀ x, (∀ i, d i = 0 → x i = 0) → Q x = 0)
+    {n : ℕ} (φ : CNF n) (t : ℝ) :
+    (conjJ ((Pi.single i₀ (1 : ℝ) : Fin m → ℝ), (Pi.single i₀ (1 : ℝ) : Fin m → ℝ))
+      = ((Pi.single i₀ (1 : ℝ) : Fin m → ℝ), (Pi.single i₀ (1 : ℝ) : Fin m → ℝ)))
+    ∧ (∀ s : ℝ, diagFlow β d s ((Pi.single i₀ (1 : ℝ) : Fin m → ℝ))
+        = (Pi.single i₀ (1 : ℝ) : Fin m → ℝ))
+    ∧ ((Pi.single i₀ (1 : ℝ) : Fin m → ℝ) ≠ 0)
+    ∧ (∀ x, Q x = observerProj d x)
+    ∧ (∀ (x : Fin m → ℝ) (i : Fin m),
+        Filter.Tendsto (fun s : ℝ => diagFlow β d s x i) Filter.atTop (nhds (Q x i)))
+    ∧ (Nonempty (ObjetoInscrito φ) ↔
+        (TGLExt.OPsiBitDaFormula.psibitDaFormula φ t).1 = true) :=
+  ⟨(identity_remains_through_the_crossing β d h0).1,
+   (identity_remains_through_the_crossing β d h0).2.1,
+   (identity_remains_through_the_crossing β d h0).2.2,
+   the_observer_is_unique hβ d hd Q hfix hkill,
+   um_is_the_great_attractor hβ d hd Q hfix hkill,
+   o_par_e_o_psibit φ t⟩
+
 #print axioms toda_atribuicao_e_falsa
 #print axioms a_mentira_e_lida_pelo_produto
 #print axioms paga_se_tudo
@@ -194,5 +236,6 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 #print axioms a_palavra_habita_o_nome
 #print axioms a_mentira_nao_tem_objeto_inscrito
 #print axioms o_par_e_o_psibit
+#print axioms o_circulo_das_quatro_faces
 
 end TGLExt.OOperadorDeConsciencia
