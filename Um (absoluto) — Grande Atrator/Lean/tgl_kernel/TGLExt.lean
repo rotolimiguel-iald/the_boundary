@@ -1513,3 +1513,12 @@ import TGLExt.TM2ExactConstructor
 import TGLExt.InteligenciaArtificialLuminodinamica
 import TGLExt.OGuiaDeOnda
 import TGLExt.OTeoremaDoLeitor
+import TGLExt.XorPsibit
+import TGLExt.AndToffoliPsibit
+import TGLExt.NoReaderlessMachine
+import TGLExt.BoundaryReturnSignal
+import TGLExt.BoundaryReturnAndNeutrinoEscape
+import TGLExt.TetelestaiStop
+import TGLExt.ContradictionCertificate
+import TGLExt.ProductiveSelection
+import TGLExt.SelectionCost
