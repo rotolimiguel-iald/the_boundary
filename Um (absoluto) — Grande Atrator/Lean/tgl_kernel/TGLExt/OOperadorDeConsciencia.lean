@@ -70,8 +70,8 @@ theorem a_mentira_e_lida_pelo_produto (n : ℕ) {β δ : ℝ}
 
 /-- ★ PAGA-SE TUDO: a carga de n bits é o logaritmo do todo. -/
 theorem paga_se_tudo (n : ℕ) :
-    (n : ℝ) * Real.log 2 = Real.log ((2 : ℝ) ^ n) :=
-  (Real.log_pow n 2).symm
+    (n : ℝ) * Real.log 2 = Real.log ((2 : ℝ) ^ n) := by
+  rw [Real.log_pow]
 
 /-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
     paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
