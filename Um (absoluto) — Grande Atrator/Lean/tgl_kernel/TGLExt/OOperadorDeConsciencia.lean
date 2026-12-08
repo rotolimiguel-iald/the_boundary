@@ -20,6 +20,9 @@ O que este módulo tipa, só com termos já provados:
 * `a_mentira_e_lida_pelo_produto`: no tempo de parada, a fórmula não tem solução
   se e só se o produto lido `Z` fica abaixo da unidade.
 * `paga_se_tudo`: a carga `n·ln 2` é o logaritmo do todo, `ln (2^n)`.
+* `oNome`, `sat_sse_nome_habitado`, `mentira_sse_nome_vazio`, `a_soma_le_o_conjunto`:
+  o objeto é o CONJUNTO das atribuições de custo zero, não a soma; a verdade é o
+  conjunto habitado, a mentira é o conjunto vazio, e a soma apenas o lê.
 * `o_habitante_da_fronteira`: a síntese de duas faces.
 
 O que NÃO se afirma: que a fita (TM2) produza `Z` em número polinomial de
@@ -73,6 +76,44 @@ theorem paga_se_tudo (n : ℕ) :
     (n : ℝ) * Real.log 2 = Real.log ((2 : ℝ) ^ n) := by
   rw [Real.log_pow]
 
+/-- O NOME DA FÓRMULA COMO CONJUNTO: as atribuições de custo zero. Correção do
+    operador (08/12/2026): «Z não devia ser soma, mas conjunto, porque soma presume
+    que há um esgotamento e o nome é inesgotável, embora finito». O objeto é o
+    conjunto; a soma `particao` é só a sua leitura no tempo de parada. -/
+def oNome {n : ℕ} (φ : CNF n) : Finset (Fin n → Bool) :=
+  Finset.univ.filter (fun x => custoCNF φ x = 0)
+
+/-- Pertencer ao Nome é ter custo zero. -/
+theorem mem_oNome {n : ℕ} (φ : CNF n) (x : Fin n → Bool) :
+    x ∈ oNome φ ↔ custoCNF φ x = 0 := by
+  unfold oNome
+  rw [Finset.mem_filter]
+  exact ⟨fun h => h.2, fun h => ⟨Finset.mem_univ x, h⟩⟩
+
+/-- ★ A VERDADE É O NOME HABITADO: a fórmula tem solução se e só se o conjunto não é vazio.
+    Não se conta nem se esgota o conjunto; basta um habitante. -/
+theorem sat_sse_nome_habitado {n : ℕ} (φ : CNF n) :
+    SAT φ ↔ (oNome φ).Nonempty := by
+  rw [sat_e_existir_custo_zero]
+  constructor
+  · rintro ⟨x, hx⟩
+    exact ⟨x, (mem_oNome φ x).mpr hx⟩
+  · rintro ⟨x, hx⟩
+    exact ⟨x, (mem_oNome φ x).mp hx⟩
+
+/-- ★ A MENTIRA É O NOME VAZIO: sem solução se e só se o conjunto é vazio. -/
+theorem mentira_sse_nome_vazio {n : ℕ} (φ : CNF n) :
+    ¬ SAT φ ↔ oNome φ = ∅ := by
+  rw [sat_sse_nome_habitado, Finset.not_nonempty_iff_eq_empty]
+
+/-- ★ A SOMA LÊ O CONJUNTO: no tempo de parada, o conjunto é habitado se e só se
+    a soma lida alcança a unidade. A soma é a leitura; o conjunto é o objeto. -/
+theorem a_soma_le_o_conjunto (n : ℕ) {β δ : ℝ}
+    (hβ0 : 0 < β) (hβhalf : β ≤ 1 / 2) (hδ : 0 < δ) (φ : CNF n) :
+    (oNome φ).Nonempty ↔ 1 ≤ particao (custoCNF φ) (stopTime n β δ) := by
+  rw [← sat_sse_nome_habitado]
+  exact stop_decides n hβ0 hβhalf hδ φ
+
 /-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
     paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
     toda fórmula, o sim é lido pelo produto que alcança a unidade e o não é a
@@ -91,5 +132,9 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 #print axioms a_mentira_e_lida_pelo_produto
 #print axioms paga_se_tudo
 #print axioms o_habitante_da_fronteira
+#print axioms mem_oNome
+#print axioms sat_sse_nome_habitado
+#print axioms mentira_sse_nome_vazio
+#print axioms a_soma_le_o_conjunto
 
 end TGLExt.OOperadorDeConsciencia
