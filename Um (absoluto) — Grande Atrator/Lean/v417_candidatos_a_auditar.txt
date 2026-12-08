@@ -56,3 +56,4 @@ TGLExt.OOperadorDeConsciencia.mem_oNome
 TGLExt.OOperadorDeConsciencia.sat_sse_nome_habitado
 TGLExt.OOperadorDeConsciencia.mentira_sse_nome_vazio
 TGLExt.OOperadorDeConsciencia.a_soma_le_o_conjunto
+TGLExt.OOperadorDeConsciencia.a_producao_direta_paga_o_todo

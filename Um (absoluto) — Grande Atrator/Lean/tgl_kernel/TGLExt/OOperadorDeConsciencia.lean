@@ -114,6 +114,14 @@ theorem a_soma_le_o_conjunto (n : ℕ) {β δ : ℝ}
   rw [← sat_sse_nome_habitado]
   exact stop_decides n hβ0 hβhalf hδ φ
 
+/-- ★ A PRODUÇÃO DIRETA PAGA O TODO POR EXTENSO: percorrer todas as atribuições de
+    n Nomes, avaliando L literais em cada uma, custa `2^n · L` avaliações. É o modelo
+    de custo da bancada `ZProduction` (08/12/2026); não é cota inferior para outros
+    métodos e não afirma P≠NP. -/
+theorem a_producao_direta_paga_o_todo (n L : ℕ) :
+    (Finset.univ : Finset (Fin n → Bool)).card * L = 2 ^ n * L := by
+  simp [Finset.card_univ]
+
 /-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
     paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
     toda fórmula, o sim é lido pelo produto que alcança a unidade e o não é a
@@ -136,5 +144,6 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 #print axioms sat_sse_nome_habitado
 #print axioms mentira_sse_nome_vazio
 #print axioms a_soma_le_o_conjunto
+#print axioms a_producao_direta_paga_o_todo
 
 end TGLExt.OOperadorDeConsciencia
