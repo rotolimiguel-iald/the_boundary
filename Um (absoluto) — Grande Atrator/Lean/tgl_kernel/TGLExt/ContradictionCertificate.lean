@@ -15,7 +15,7 @@ set_option autoImplicit false
 
 namespace TGLExt.ContradictionCertificate
 
-open TGLExt TGLExt.AContagemEACarga
+open TGLExt TGLExt.TraducaoTuring TGLExt.AContagemEACarga
 
 /-- Um observador inscrito no ponto de contradição: toda atribuição falha. -/
 structure ContradictionCertificate {n : ℕ} (φ : CNF n) where

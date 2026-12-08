@@ -59,6 +59,7 @@ theorem contraction_bound {X : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
   | succ k ih =>
       calc
         costAt L (k + 1) ≤ (1 - L.beta) * costAt L k := L.contracts k
+        _ = costAt L k * (1 - L.beta) := by ring
         _ ≤ (costAt L 0 * (1 - L.beta) ^ k) * (1 - L.beta) := by
           apply mul_le_mul_of_nonneg_right ih
           linarith [L.beta_lt_one]

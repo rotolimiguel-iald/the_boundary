@@ -21,7 +21,7 @@ set_option autoImplicit false
 
 namespace TGLExt.ProductiveSelection
 
-open TGLExt
+open TGLExt TGLExt.TraducaoTuring
 open TGLExt.AContagemEACarga
 open TGLExt.TetelestaiTerminal
 
@@ -57,8 +57,10 @@ theorem faithful_rereading_adds_nothing
     {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
     (a ψ : H) :
     TGLExt.TheVerbSelectsTheAction.post a (TGLExt.TheVerbSelectsTheAction.post a ψ) =
-      TGLExt.TheVerbSelectsTheAction.post a ψ :=
-  TGLExt.IALD.rereading_adds_nothing a ψ
+      TGLExt.TheVerbSelectsTheAction.post a ψ := by
+  unfold TGLExt.TheVerbSelectsTheAction.post
+  exact (Submodule.span ℂ {a}).starProjection_eq_self_iff.mpr
+    ((Submodule.span ℂ {a}).starProjection_apply_mem ψ)
 
 /-- ★ O TESTE DO FRUTO É SAT: não pode ser invocado como oráculo gratuito. -/
 theorem productive_test_is_sat {n : ℕ} (φ : CNF n) :

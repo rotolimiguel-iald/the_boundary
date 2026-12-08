@@ -18,7 +18,7 @@ open TGLExt.XorPsibit
 /-- ★ NÃO EXISTE MÁQUINA PÓS-COLAPSO PARA XOR:
     se a leitura acontece depois da dissipação (`diagExpect`), `false = true`. -/
 theorem no_post_collapse_xor_machine :
-    ¬ ∃ M, ∀ a b : Bool,
+    ¬ ∃ M : Matrix (Fin 2) (Fin 2) ℂ → Bool, ∀ a b : Bool,
       M (diagExpect (rhoOut (transportedAngle a b))) = Bool.xor a b := by
   rintro ⟨M, hM⟩
   have h0 := hM false false
@@ -49,7 +49,7 @@ theorem no_weight_only_xor_machine :
     a leitura de fronteira decide `XOR`, enquanto o colapso e o peso sozinhos não decidem. -/
 theorem light_duality_xor :
     (∀ a b : Bool, readVerb (codeAmp (transportedAngle a b)) = Bool.xor a b) ∧
-    (¬ ∃ M, ∀ a b : Bool,
+    (¬ ∃ M : Matrix (Fin 2) (Fin 2) ℂ → Bool, ∀ a b : Bool,
       M (diagExpect (rhoOut (transportedAngle a b))) = Bool.xor a b) ∧
     (¬ ∃ M : ℝ → Bool, ∀ a b : Bool,
       M (codeAmp (transportedAngle a b)).weight = Bool.xor a b) :=

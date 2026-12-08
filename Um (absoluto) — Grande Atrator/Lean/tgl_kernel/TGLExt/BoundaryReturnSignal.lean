@@ -73,7 +73,7 @@ theorem boundary_weight_is_half (a b : Bool) :
 /-- ★ SEM LEITOR A CONDIÇÃO DE CONTORNO DESAPARECE:
     o colapso diagonal (`diagExpect`) apaga a distinção entre `verdadeiro` e `falso`. -/
 theorem collapse_erases_boundary_condition :
-    ¬ ∃ M, ∀ a b : Bool,
+    ¬ ∃ M : Matrix (Fin 2) (Fin 2) ℂ → BoundaryVerdict, ∀ a b : Bool,
       M (diagExpect (rhoOut (transportedAngle a b))) = boundaryRead a b := by
   rintro ⟨M, hM⟩
   have h0 := hM false false

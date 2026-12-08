@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 namespace TGLExt.TetelestaiStop
 
-open TGLExt
+open TGLExt TGLExt.TraducaoTuring
 open TGLExt.AEscala
 open TGLExt.AContagemEACarga
 open TGLExt.OTempoEACauda
