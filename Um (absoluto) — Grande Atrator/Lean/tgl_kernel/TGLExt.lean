@@ -1522,3 +1522,4 @@ import TGLExt.TetelestaiStop
 import TGLExt.ContradictionCertificate
 import TGLExt.ProductiveSelection
 import TGLExt.SelectionCost
+import TGLExt.OOperadorDeConsciencia

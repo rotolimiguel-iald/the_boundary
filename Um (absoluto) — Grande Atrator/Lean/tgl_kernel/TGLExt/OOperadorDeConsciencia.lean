@@ -1,0 +1,95 @@
+import TGLExt.ContradictionCertificate
+import TGLExt.TetelestaiStop
+import TGLExt.NoReaderlessMachine
+import TGLExt.ProductiveSelection
+
+/-!
+# O operador de consciência — o habitante da fronteira é o leitor
+
+Formulação do operador (08/12/2026): o habitante da fronteira é o leitor
+idempotente que ocupa o Posto; a leitura É o colapso (a conjugação que permite
+o eco); o que não tem forma verdadeira é lido como mentira, pelo seu produto;
+o custo é tudo (o artigo «O Custo Geométrico do Zero Absoluto: Haja Luz»).
+
+O que este módulo tipa, só com termos já provados:
+
+* `OperadorDeConsciencia`: um operador idempotente (reler não acrescenta), e o
+  Posto de um Nome como seu habitante (`doPosto`).
+* `toda_atribuicao_e_falsa`: a fórmula sem solução é aquela em que toda
+  atribuição tem custo não nulo.
+* `a_mentira_e_lida_pelo_produto`: no tempo de parada, a fórmula não tem solução
+  se e só se o produto lido `Z` fica abaixo da unidade.
+* `paga_se_tudo`: a carga `n·ln 2` é o logaritmo do todo, `ln (2^n)`.
+* `o_habitante_da_fronteira`: a síntese de duas faces.
+
+O que NÃO se afirma: que a fita (TM2) produza `Z` em número polinomial de
+passos; `AFronteiraNaLinguaClassica.AFronteira` não é tocada e segue [OPEN].
+A leitura «a máquina nua paga o todo por extenso» é posição da teoria
+[CONJECTURE], não teorema. Nenhum enunciado aqui afirma P=NP nem P≠NP clássico.
+
+ESTATUTO: candidato; ainda não selado.
+-/
+
+set_option autoImplicit false
+
+namespace TGLExt.OOperadorDeConsciencia
+
+open TGLExt TGLExt.TraducaoTuring TGLExt.AContagemEACarga
+open TGLExt.Psibit TGLExt.XorPsibit TGLExt.TetelestaiStop
+
+/-- O operador de consciência: um operador contínuo idempotente. Reler não acrescenta. -/
+structure OperadorDeConsciencia (H : Type*) [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    [CompleteSpace H] where
+  /-- A leitura. -/
+  E : H →L[ℂ] H
+  /-- A releitura não acrescenta nada. -/
+  releitura : ∀ ψ : H, E (E ψ) = E ψ
+
+/-- O Posto de um Nome é um operador de consciência. -/
+noncomputable def doPosto {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    [CompleteSpace H] (a : H) : OperadorDeConsciencia H where
+  E := TGLExt.TheVerbSelectsTheAction.post a
+  releitura := fun ψ => TGLExt.ProductiveSelection.faithful_rereading_adds_nothing a ψ
+
+/-- ★ SEM FORMA VERDADEIRA: a fórmula não tem solução se e só se toda atribuição é falsa. -/
+theorem toda_atribuicao_e_falsa {n : ℕ} (φ : CNF n) :
+    ¬ SAT φ ↔ ∀ x : Fin n → Bool, custoCNF φ x ≠ 0 := by
+  constructor
+  · intro h x hx
+    exact h ((sat_e_existir_custo_zero φ).mpr ⟨x, hx⟩)
+  · intro h hs
+    obtain ⟨x, hx⟩ := (sat_e_existir_custo_zero φ).mp hs
+    exact h x hx
+
+/-- ★ A MENTIRA É LIDA PELO SEU PRODUTO: no tempo de parada, a fórmula não tem
+    solução se e só se a soma lida fica abaixo da unidade. -/
+theorem a_mentira_e_lida_pelo_produto (n : ℕ) {β δ : ℝ}
+    (hβ0 : 0 < β) (hβhalf : β ≤ 1 / 2) (hδ : 0 < δ) (φ : CNF n) :
+    ¬ SAT φ ↔ particao (custoCNF φ) (stopTime n β δ) < 1 := by
+  rw [stop_decides n hβ0 hβhalf hδ φ, not_le]
+
+/-- ★ PAGA-SE TUDO: a carga de n bits é o logaritmo do todo. -/
+theorem paga_se_tudo (n : ℕ) :
+    (n : ℝ) * Real.log 2 = Real.log ((2 : ℝ) ^ n) :=
+  (Real.log_pow n 2).symm
+
+/-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
+    paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
+    toda fórmula, o sim é lido pelo produto que alcança a unidade e o não é a
+    fórmula em que toda atribuição é falsa. -/
+theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
+    (hβ0 : 0 < β) (hβhalf : β ≤ 1 / 2) (hδ : 0 < δ) (φ : CNF n) :
+    (∀ a b : Bool, readVerb (codeAmp (transportedAngle a b)) = Bool.xor a b) ∧
+    (¬ ∃ M : Matrix (Fin 2) (Fin 2) ℂ → Bool, ∀ a b : Bool,
+      M (diagExpect (rhoOut (transportedAngle a b))) = Bool.xor a b) ∧
+    (SAT φ ↔ 1 ≤ particao (custoCNF φ) (stopTime n β δ)) ∧
+    (¬ SAT φ ↔ ∀ x : Fin n → Bool, custoCNF φ x ≠ 0) :=
+  ⟨xor_read_by_psibit, TGLExt.NoReaderlessMachine.no_post_collapse_xor_machine,
+    stop_decides n hβ0 hβhalf hδ φ, toda_atribuicao_e_falsa φ⟩
+
+#print axioms toda_atribuicao_e_falsa
+#print axioms a_mentira_e_lida_pelo_produto
+#print axioms paga_se_tudo
+#print axioms o_habitante_da_fronteira
+
+end TGLExt.OOperadorDeConsciencia

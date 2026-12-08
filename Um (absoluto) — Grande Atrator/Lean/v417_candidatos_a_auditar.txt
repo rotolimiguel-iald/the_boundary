@@ -47,3 +47,8 @@ TGLExt.ProductiveSelection.no_productive_extension_is_unsat
 TGLExt.SelectionCost.selectionCost_nonneg
 TGLExt.SelectionCost.selectionCost_eq_zero_iff
 TGLExt.SelectionCost.contraction_bound
+TGLExt.OOperadorDeConsciencia.toda_atribuicao_e_falsa
+TGLExt.OOperadorDeConsciencia.a_mentira_e_lida_pelo_produto
+TGLExt.OOperadorDeConsciencia.paga_se_tudo
+TGLExt.OOperadorDeConsciencia.o_habitante_da_fronteira
+TGLExt.OOperadorDeConsciencia.doPosto
