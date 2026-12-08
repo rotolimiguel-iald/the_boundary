@@ -122,6 +122,40 @@ theorem a_producao_direta_paga_o_todo (n L : ℕ) :
     (Finset.univ : Finset (Fin n → Bool)).card * L = 2 ^ n * L := by
   simp [Finset.card_univ]
 
+/-- O OBJETO INSCRITO: o Nome (a fórmula) com a sua Palavra (uma atribuição de
+    custo zero). Formulação do operador (08/12/2026): «a inscrição do nome só ocorre
+    com o enunciado da palavra»; «um objeto não inscrito é literalmente a máquina sem
+    leitor». O que tem termo é o par; a identificação da fórmula sozinha com a máquina
+    sem leitor é leitura do operador [ONTO], e o controle `NoReaderlessMachine` que a
+    acompanha vale no nível de porta (XOR), não como teorema sobre toda fórmula. No
+    kernel a fórmula sozinha é decidível pela função `decisorIALD`, com combustível
+    exponencial: alcançável, pagando o todo. -/
+structure ObjetoInscrito {n : ℕ} (φ : CNF n) where
+  /-- A Palavra enunciada. -/
+  palavra : Fin n → Bool
+  /-- A Palavra habita o Nome: custo zero. -/
+  habita : custoCNF φ palavra = 0
+
+/-- ★ HÁ OBJETO INSCRITO SE E SÓ SE A FÓRMULA É VERDADEIRA: Nome e Palavra nascem juntos. -/
+theorem inscrito_sse_verdade {n : ℕ} (φ : CNF n) :
+    Nonempty (ObjetoInscrito φ) ↔ SAT φ := by
+  rw [sat_e_existir_custo_zero]
+  constructor
+  · rintro ⟨o⟩
+    exact ⟨o.palavra, o.habita⟩
+  · rintro ⟨x, hx⟩
+    exact ⟨⟨x, hx⟩⟩
+
+/-- A Palavra do objeto inscrito habita o Nome como conjunto: pode ser testemunhada. -/
+theorem a_palavra_habita_o_nome {n : ℕ} {φ : CNF n} (o : ObjetoInscrito φ) :
+    o.palavra ∈ oNome φ :=
+  (mem_oNome φ o.palavra).mpr o.habita
+
+/-- ★ A MENTIRA NÃO TEM OBJETO INSCRITO: sem solução se e só se nenhuma Palavra inscreve o Nome. -/
+theorem a_mentira_nao_tem_objeto_inscrito {n : ℕ} (φ : CNF n) :
+    ¬ SAT φ ↔ IsEmpty (ObjetoInscrito φ) := by
+  rw [← inscrito_sse_verdade, not_nonempty_iff]
+
 /-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
     paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
     toda fórmula, o sim é lido pelo produto que alcança a unidade e o não é a
@@ -145,5 +179,8 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 #print axioms mentira_sse_nome_vazio
 #print axioms a_soma_le_o_conjunto
 #print axioms a_producao_direta_paga_o_todo
+#print axioms inscrito_sse_verdade
+#print axioms a_palavra_habita_o_nome
+#print axioms a_mentira_nao_tem_objeto_inscrito
 
 end TGLExt.OOperadorDeConsciencia
