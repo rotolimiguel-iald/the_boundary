@@ -43,7 +43,8 @@ theorem certificate_iff_unsat {n : ℕ} (φ : CNF n) :
   constructor
   · rintro ⟨C⟩
     exact certificate_gives_unsat C
-  · exact certificate_of_unsat
+  · intro h
+    exact ⟨certificate_of_unsat h⟩
 
 #print axioms certificate_gives_unsat
 #print axioms certificate_of_unsat

@@ -65,7 +65,7 @@ theorem faithful_rereading_adds_nothing
 /-- ★ O TESTE DO FRUTO É SAT: não pode ser invocado como oráculo gratuito. -/
 theorem productive_test_is_sat {n : ℕ} (φ : CNF n) :
     (∃ x : Fin n → Bool, custoCNF φ x = 0) ↔ SAT φ := by
-  exact sat_e_existir_custo_zero φ
+  exact (sat_e_existir_custo_zero φ).symm
 
 /-- A forma negativa equivalente: não ter fruto é exatamente UNSAT. -/
 theorem no_productive_extension_is_unsat {n : ℕ} (φ : CNF n) :
