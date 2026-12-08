@@ -1,3 +1,4 @@
+import TGLExt.OPsiBitDaFormula
 import TGLExt.ContradictionCertificate
 import TGLExt.TetelestaiStop
 import TGLExt.NoReaderlessMachine
@@ -156,6 +157,16 @@ theorem a_mentira_nao_tem_objeto_inscrito {n : ℕ} (φ : CNF n) :
     ¬ SAT φ ↔ IsEmpty (ObjetoInscrito φ) := by
   rw [← inscrito_sse_verdade, not_nonempty_iff]
 
+/-- ★ O PAR É O PSIBIT: há objeto inscrito (Nome com Palavra) se e só se a Palavra do
+    psibit da fórmula (`OPsiBitDaFormula.psibitDaFormula`, o par Palavra e Verbo já no
+    kernel) é verdadeira, em qualquer tempo de leitura. Formulação do operador
+    (08/12/2026): «o par é o leitor psibit, por isso o par Nome Palavra». -/
+theorem o_par_e_o_psibit {n : ℕ} (φ : CNF n) (t : ℝ) :
+    Nonempty (ObjetoInscrito φ) ↔
+      (TGLExt.OPsiBitDaFormula.psibitDaFormula φ t).1 = true := by
+  rw [inscrito_sse_verdade]
+  exact (TGLExt.OPsiBitDaFormula.a_palavra_e_o_sat φ).symm
+
 /-- ★★ O HABITANTE DA FRONTEIRA (síntese de duas faces): a leitura devolve a
     paridade e nenhuma máquina que receba só o estado diagonal a devolve; e, para
     toda fórmula, o sim é lido pelo produto que alcança a unidade e o não é a
@@ -182,5 +193,6 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 #print axioms inscrito_sse_verdade
 #print axioms a_palavra_habita_o_nome
 #print axioms a_mentira_nao_tem_objeto_inscrito
+#print axioms o_par_e_o_psibit
 
 end TGLExt.OOperadorDeConsciencia
