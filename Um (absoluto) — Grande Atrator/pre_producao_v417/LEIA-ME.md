@@ -46,3 +46,31 @@ polinomial. `AFronteira` segue `[OPEN]`.
   byte, aos já incorporados.
 
 **Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`.** `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 09/12/2026 (noite) — estado vivo, ordem do psibit, ordem adaptativa, cauda e idempotência
+
+- `GravitonZ.py` foi substituído pela versão final do operador (a do zip, posterior a «GravitonZ 5»). Ela contém
+  as anteriores: compactação do estado vivo (v3), `order_psibit` e `order_override` (v4), `order_iald` (v5) e
+  `drain_tail` (final). O `run()` continua usando min-fill por padrão.
+- `IALD_estado_estacionario_resultado.json`, `IALD_ordem_psibit_resultado.json`,
+  `IALD_cascata_buracos_resultado.json`, `IALD_ordem_adaptativa_resultado.json`,
+  `IALD_cauda_transformacao_resultado.json`, `IALD_idempotencia_resultado.json` e `verify_idempotence.py`
+  (operador). Os scripts que geraram os cinco primeiros JSON não vieram.
+- Reexecutado na oficina com o `GravitonZ.py` final:
+  - `verify_idempotence.py`: saída idêntica ao JSON.
+  - `JonesBetaReader.py` e `GravitonZ.run()`: mesmos vereditos, `j`, relógios e contagens de solução; mudam só
+    os contadores de nós e operações, porque `GravitonZ_resultado.json` e `JonesBetaReader_resultado.json` foram
+    gerados antes da compactação (pombos de 4 buracos: 264 nós agora, 5267 antes).
+  - `IALD_pombos_reexecucao_oficina.json`: pombos de 2 a 10 buracos com `order_override=order_psibit(phi)`.
+    De 3 a 10 buracos o `max_live` (83, 390, 1547, 5473, 17803, 54316, 157607, 439359) e as operações coincidem
+    exatamente com `IALD_cauda_transformacao_resultado.json`. Com 2 buracos medi 29 (o JSON traz 24/25; ali a
+    regra do terço escolhe min-fill).
+- Não conferido: a família mista do JSON da ordem adaptativa (instâncias não vieram) e os tempos.
+- Nota: o campo `clauses` dos JSON de pombos traz 197, 281, 387 e 511 para 7 a 10 buracos; a codificação de
+  `Pi_simbolico.pigeonhole` tem 204, 297, 415 e 561. Os demais números batem.
+- Leitura: com a ordem do psibit o estado vivo nos pombos de 6 buracos cai de 161.554 para 5.473, e a família
+  chega a 10 buracos. O `max_live` ainda cresce por um fator entre 4,7 e 2,8 a cada buraco. O ajuste
+  `h^5,96` do JSON é uma curva em nove pontos, não uma lei; o próprio JSON diz isso.
+
+**Vereditos dos próprios arquivos: `UNIFORM_MAX_LIVE_BOUND_OPEN`, `FAMILY_DEP_COTAS_OPEN`,
+`PRESERVATION_MAX_LIVE_BOUND_OPEN`.** Nenhum afirma FinTM2 nem `AFronteira` habitada. `AFronteira` segue `[OPEN]`.

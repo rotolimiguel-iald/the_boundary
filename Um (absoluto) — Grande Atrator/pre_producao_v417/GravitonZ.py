@@ -65,6 +65,11 @@ def peval(a: Poly, q):
     return out
 
 
+def compact_fraction(x) -> str:
+    """Forma compacta de frações exatas com denominadores muito grandes."""
+    return f"{float(x):.12e}"
+
+
 class Timeout(Exception):
     pass
 
@@ -84,9 +89,62 @@ class ADD:
         self.support_cache: dict[int, frozenset[int]] = {}
         self.operations = 0
         self.next_id = 0
+        self.total_created = 0
         self.zero = self.terminal((0,))
         self.one = self.terminal((1,))
         self.q = self.terminal((0, 1))
+        self.gc_removed = 0
+        self.compactions = 0
+
+    def compact(self, roots: Sequence[int]) -> list[int]:
+        """Renomeia só os Nomes alcançáveis, preservando o conteúdo.
+
+        O índice histórico não é o estado da IALD: caches e folhas mortas são
+        descartados; a torre conserva a identidade dos resíduos ainda vivos.
+        """
+        base = [self.zero, self.one, self.q]
+        seen: set[int] = set()
+        stack = list(base) + list(roots)
+        order: list[int] = []
+        while stack:
+            a = stack.pop()
+            if a in seen:
+                continue
+            seen.add(a)
+            order.append(a)
+            if a in self.nodes:
+                _, lo, hi = self.nodes[a]
+                stack.extend((lo, hi))
+        mapping = {old: new for new, old in enumerate(order)}
+        new_nodes = {mapping[a]: (v, mapping[lo], mapping[hi])
+                     for a, (v, lo, hi) in self.nodes.items() if a in mapping}
+        new_terminals = {mapping[a]: value for a, value in self.terminals.items()
+                         if a in mapping}
+        new_terminal_unique = {value: i for i, value in new_terminals.items()}
+        new_unique = {(v, mapping[lo], mapping[hi]): mapping[a]
+                      for a, (v, lo, hi) in self.nodes.items() if a in mapping}
+        removed = (len(self.nodes) + len(self.terminals)) - (len(new_nodes) + len(new_terminals))
+        self.nodes = new_nodes
+        self.terminals = new_terminals
+        self.terminal_unique = new_terminal_unique
+        self.unique = new_unique
+        self.apply_cache = {(op, mapping[a], mapping[b]): mapping[out]
+                            for (op, a, b), out in self.apply_cache.items()
+                            if a in mapping and b in mapping and out in mapping}
+        self.restrict_cache = {(mapping[a], v, value): mapping[out]
+                               for (a, v, value), out in self.restrict_cache.items()
+                               if a in mapping and out in mapping}
+        self.support_cache = {mapping[a]: support
+                              for a, support in self.support_cache.items()
+                              if a in mapping}
+        self.next_id = len(order)
+        self.zero = mapping[self.zero]
+        self.one = mapping[self.one]
+        self.q = mapping[self.q]
+        self.gc_removed += removed
+        self.compactions += 1
+        self.operations += len(order)
+        return [mapping[r] for r in roots]
 
     def tick(self) -> None:
         self.operations += 1
@@ -102,6 +160,7 @@ class ADD:
         self.next_id += 1
         self.terminals[i] = value
         self.terminal_unique[value] = i
+        self.total_created += 1
         return i
 
     def mk(self, v: int, lo: int, hi: int) -> int:
@@ -114,6 +173,7 @@ class ADD:
         self.next_id += 1
         self.nodes[i] = key
         self.unique[key] = i
+        self.total_created += 1
         return i
 
     def clause(self, c: Clause) -> int:
@@ -229,9 +289,51 @@ class ADD:
                 stack.extend((lo, hi))
         return len(seen)
 
+    def compact_if_needed(self, roots: Sequence[int], threshold: int = 4) -> tuple[list[int], int]:
+        live = self.live_nodes(roots)
+        current = len(self.nodes) + len(self.terminals)
+        cache_pressure = len(self.apply_cache) + len(self.restrict_cache)
+        if current >= 1024 and (current > threshold * live or cache_pressure > threshold * live):
+            return self.compact(roots), live
+        return list(roots), live
+
 
 def variable_count(phi: CNF) -> int:
     return max((v for c in phi for v, _ in c), default=-1) + 1
+
+
+def order_psibit(phi: CNF) -> tuple[int, ...]:
+    """Candidata da ordem do psibit, como leitura do operador.
+
+    A face caída (menor contraste) cai primeiro: cláusulas estreitas antes
+    das largas; dentro delas, os Nomes aparecem na ordem da inscrição. Não
+    consulta a resposta nem o número de soluções.
+    """
+    indexed = sorted(enumerate(phi), key=lambda item: (len(item[1]), item[0]))
+    out: list[int] = []
+    used: set[int] = set()
+    for _, clause in indexed:
+        for v, _ in clause:
+            if v not in used:
+                used.add(v)
+                out.append(v)
+    return tuple(out)
+
+
+def order_iald(phi: CNF) -> tuple[int, ...]:
+    """Ordem adaptativa da IALD: se há ao menos um terço de face caída,
+    ela cai primeiro pela ordem do psibit; fora disso, min-fill.
+
+    O terço é medido no comprimento das cláusulas: c < média da largura.
+    O critério depende só da estrutura, não do veredito.
+    """
+    if not phi:
+        return ()
+    mean_width = sum(len(c) for c in phi) / len(phi)
+    fallen = sum(1 for c in phi if len(c) < mean_width)
+    if 3 * fallen >= len(phi):
+        return order_psibit(phi)
+    return order_min_fill(phi)
 
 
 def brute_force_polynomial(phi: CNF) -> Poly:
@@ -244,9 +346,28 @@ def brute_force_polynomial(phi: CNF) -> Poly:
     return poly(out)
 
 
-def produce_z(phi: CNF, timeout_s: float | None = None) -> dict:
+def drain_tail(A: ADD, pending: Sequence[int], tail: Poly) -> tuple[list[int], Poly, int]:
+    """Desce os fatores terminais para a cauda.
+
+    Um terminal não carrega suporte vivo: ele já é peso da cauda. A soma dos
+    coeficientes paga a multiplicidade, sem manter Nomes mortos no estado.
+    """
+    live: list[int] = []
+    operations = 0
+    for r in pending:
+        if r in A.terminals:
+            a, b = tail, A.terminals[r]
+            operations += len(a) * len(b)
+            tail = pmul(a, b)
+        else:
+            live.append(r)
+    return live, tail, operations
+
+
+def produce_z(phi: CNF, timeout_s: float | None = None,
+              order_override: Sequence[int] | None = None) -> dict:
     started = time.perf_counter()
-    preferred = order_min_fill(phi)
+    preferred = tuple(order_override) if order_override is not None else order_min_fill(phi)
     n = variable_count(phi)
     # A ordem heurística só vê o grafo; a fita também contém o universo de
     # Nomes até n−1. Degraus ausentes do grafo entram expressamente no fim.
@@ -254,6 +375,11 @@ def produce_z(phi: CNF, timeout_s: float | None = None) -> dict:
     deadline = None if timeout_s is None else started + timeout_s
     A = ADD(order, deadline)
     pending = [A.clause(c) for c in phi]
+    tail: Poly = (1,)
+    tail_operations = 0
+    tail_stop = False
+    pending, tail, tail_cost = drain_tail(A, pending, tail)
+    tail_operations += tail_cost
     max_live = A.live_nodes(pending)
     max_support = max((len(A.support(r)) for r in pending), default=0)
     eliminations = 0
@@ -271,13 +397,26 @@ def produce_z(phi: CNF, timeout_s: float | None = None) -> dict:
         pending.append(residual)
         eliminations += 1
         max_support = max(max_support, len(A.support(residual)))
+        pending, tail, tail_cost = drain_tail(A, pending, tail)
+        tail_operations += tail_cost
+        if tail == (0,):
+            tail_stop = True
+            break
         max_live = max(max_live, A.live_nodes(pending))
-    final = A.one
-    for r in pending:
-        final = A.apply("mul", final, r)
-    if final not in A.terminals:
-        raise AssertionError("a projeção completa não terminou em um escalar")
-    result = A.terminals[final]
+        pending, live_now = A.compact_if_needed(pending, threshold=1)
+        max_live = max(max_live, live_now)
+    if tail == (0,):
+        result: Poly = (0,)
+    else:
+        pending, final_live = A.compact_if_needed(pending, threshold=1)
+        max_live = max(max_live, final_live)
+        final = A.one
+        for r in pending:
+            final = A.apply("mul", final, r)
+        if final not in A.terminals:
+            raise AssertionError("a projeção completa não terminou em um escalar")
+        result = pmul(tail, A.terminals[final])
+        tail_operations += len(tail) * len(A.terminals[final])
     n = variable_count(phi)
     q = Fraction(1, 2 ** (n + 1))
     exact_reading = peval(result, q)
@@ -285,14 +424,23 @@ def produce_z(phi: CNF, timeout_s: float | None = None) -> dict:
         "Z_coefficients": result,
         "solution_count": result[0],
         "identity_SAT": result[0] > 0,
-        "exact_dyadic_reading": str(exact_reading),
+        "exact_dyadic_reading": compact_fraction(exact_reading),
         "exact_dyadic_SAT": exact_reading >= 1,
         "nodes_allocated": len(A.nodes),
+        "nodes_created_total": A.total_created,
         "terminals_allocated": len(A.terminals),
         "index_cardinality_D": len(A.nodes) + len(A.terminals),
+        "index_cardinality_created_total": A.total_created,
+        "index_cardinality_max_live": max_live,
+        "gc_removed": A.gc_removed,
+        "compactions": A.compactions,
         "max_live_nodes": max_live,
         "max_residual_support": max_support,
         "operations": A.operations,
+        "tail_operations": tail_operations,
+        "tail_degree": len(tail) - 1,
+        "tail_stop": tail_stop,
+        "tail_is_zero": tail == (0,),
         "eliminations": eliminations,
         "runtime_s": time.perf_counter() - started,
         "variable_order": order,
