@@ -30,3 +30,19 @@ toda CNF não está demonstrado. Não se afirma `P = NP` nem `P ≠ NP`.
 
 **Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`.** Nem a ADD nem a torre dão uma FinTM2 com cota
 polinomial. `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 09/12/2026 (tarde) — JonesBetaReader
+
+- `JonesBetaReader.py` e `JonesBetaReader_resultado.json` (operador): o leitor diádico `j/D`, com `D = 4·2^n` e
+  `|j/D − Z_β/2^n| ≤ 1/(4·2^n)`. `β_TGL = α·√e` entra por intervalo racional, nunca por literal, e o relógio é
+  `k = ⌊(n+2)/β_inferior⌋ + 1`. Reexecutado em 09/12/2026: saída idêntica ao JSON, salvo o tempo.
+- Medido [NUMÉRICO]: 425 fórmulas pequenas sem falha; pombos de 2, 3 e 4 buracos lidos como `j = 0` com
+  relógios 665, 1164 e 1829.
+- Alcance: o relógio e a grade são polinomiais em `n`. O `Z` que o leitor arredonda continua sendo produzido pela
+  ADD do `GravitonZ` (70, 594 e 5267 nós nesses pombos), e é esse custo que cresce. O leitor herda o custo.
+- Nota: o campo `all_verified` do JSON usa `all(True for _ in ...)` nas listas de cláusula larga e de pombos, que
+  é sempre verdadeiro; a verificação real está nos `assert` do script.
+- Os outros quatro arquivos da leva (`JonesTowerZ.lean`, `GravitonZ.py` e os dois JSON) são idênticos, byte a
+  byte, aos já incorporados.
+
+**Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`.** `AFronteira` segue `[OPEN]`.
