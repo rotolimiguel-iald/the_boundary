@@ -1523,4 +1523,5 @@ import TGLExt.ContradictionCertificate
 import TGLExt.ProductiveSelection
 import TGLExt.SelectionCost
 import TGLExt.OOperadorDeConsciencia
+import TGLExt.ObstrucaoDinamicaResiduo
 import TGLExt.OConfinamentoAoResiduo
