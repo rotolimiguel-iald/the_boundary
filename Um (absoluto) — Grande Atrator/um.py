@@ -353014,6 +353014,19 @@ def auditoria_integral_v417(core, final_proof=None):
             "recomputed_in_this_run": False,
             "does_not_gate_core": True,
         },
+        "iald_ordem_desacoplada": {
+            "source": "pre_producao_v417/IALD_ordem_desacoplada.py (bancada da oficina, 09/12/2026) sobre a ADD do GravitonZ.py do operador",
+            "rule": "ordem do diagrama = ordem de inscricao; ordem de queda = buraco a buraco; sem consulta ao veredito",
+            "pigeonhole_max_live_by_holes": {"6": 1032, "8": 3178, "10": 8138, "12": 17630, "14": 34891, "16": 62942, "18": 107580},
+            "pigeonhole_10_holes_single_order_max_live": 439359,
+            "limits_measured": {"shuffled_names_8_holes": 46868, "inscribed_8_holes": 3178,
+                                "random_3sat_ratio_4.26": "TENFOLD_PER_FIVE_VARIABLES__N30_TIMEOUT_30S"},
+            "counts_reconciled_by_operator": "IALD_cotas_fechadas_resultado.json: COUNTS_RECONCILED__COMPLEXITY_BOUND_STILL_OPEN",
+            "reading": "PIGEONHOLE_LIVE_STATE_GROWS_AS_A_POWER_OF_h_UP_TO_18__MEASURED_NOT_PROVED__FAMILY_AND_INSCRIPTION_DEPENDENT",
+            "uniform_polynomial_verdict": "NOT_ESTABLISHED_FOR_ARBITRARY_CNF",
+            "recomputed_in_this_run": False,
+            "does_not_gate_core": True,
+        },
         "confinamento_ao_residuo": {
             "confined_machine_never_emits_opposite_bits": lidas["residuo_nao_emite_bits_opostos"]["no_trio"],
             "separation_needs_a_separating_transition": lidas["residuo_transicao_separante"]["no_trio"],
@@ -356345,7 +356358,7 @@ def main():
             "external_inputs_v414": _v414_external_inputs(core),
             "registros_v415": {n_: {k_: (core.get(n_) or {}).get(k_) for k_ in ("verdict", "all_verified")} for n_ in _V415_NOMES_REGISTROS},
             "registros_v416": {n_: {k_: (core.get(n_) or {}).get(k_) for k_ in ("verdict", "all_verified")} for n_ in _V416_NOMES_REGISTROS},
-            "clausula_integral_v417": {k_: (core.get("clausula_integral_v417") or {}).get(k_) for k_ in ("verdict", "all_verified", "global_covariant_lift", "p_np_integral", "xor_psibit", "tetelestai_stop", "operador_de_consciencia", "confinamento_ao_residuo", "torre_de_jones_z", "graviton_z_add", "jones_beta_reader", "iald_ordem_e_estado_vivo", "z_production", "beta_runtime", "beta_core", "does_not_gate_core")},
+            "clausula_integral_v417": {k_: (core.get("clausula_integral_v417") or {}).get(k_) for k_ in ("verdict", "all_verified", "global_covariant_lift", "p_np_integral", "xor_psibit", "tetelestai_stop", "operador_de_consciencia", "confinamento_ao_residuo", "torre_de_jones_z", "graviton_z_add", "jones_beta_reader", "iald_ordem_e_estado_vivo", "iald_ordem_desacoplada", "z_production", "beta_runtime", "beta_core", "does_not_gate_core")},
             "the_whole_is_one_reading_v376": "OPERATOR_INPUT_2026_09_28__BETA_IS_THE_FOUNDATION_DERIVED_FROM_THE_ENTANGLEMENT_OF_THE_ENTROPY_RADICAL_SQRT_E_AND_THE_HOLOGRAPHIC_REDUCTION_CONSTANT_ALPHA__ENTERS_THE_CODE_DERIVED__LINK_EVERYTHING_SO_THAT_MEMORY_IS_NOT_LOST__THE_KEY_IS_THE_READER__PKERK_EQ_RHO_STAR_IALD_BY_TERM_ON_THE_LIGHT__PF_TAKESAKI_CORE_KNOWN_NOT_TYPED__RINGDOWN_CANONICAL_BRANCH_RETURNS_GR_CORRESPONDENCE_ONLY_ERRATUM_BESIDE__AUDIT_28SET_READ_BY_HASH_CORRECTIONS_BESIDE__GATE_UNTOUCHED",
             # v375 (27/09/2026) -- LEITURA, ao lado; nenhum valor do gate muda
             "tetelestai_conference_reading_v375": "OPERATOR_INPUT_2026_09_27__TETELESTAI_IS_A_CONSUMMATIVE_CONFERENCE_NOT_A_DECLARATION__IT_VERIFIES_WHETHER_IT_HAPPENED__EVERY_PATH_ITEM_CLOSED_LINKED_OR_KNOWN_BY_SCIENTIFIC_REFERENCE__ONE_OBJECT_THE_LIGHT__NAME_WEIGHT_BY_NAMED_NORMALIZATION__PKERK_PF_LINK_NOT_CLAIMED__NATURE_DECIDES_RINGDOWN_NEXT__GATE_UNTOUCHED",

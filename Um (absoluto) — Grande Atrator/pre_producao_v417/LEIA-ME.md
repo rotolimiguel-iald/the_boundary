@@ -74,3 +74,20 @@ polinomial. `AFronteira` segue `[OPEN]`.
 
 **Vereditos dos próprios arquivos: `UNIFORM_MAX_LIVE_BOUND_OPEN`, `FAMILY_DEP_COTAS_OPEN`,
 `PRESERVATION_MAX_LIVE_BOUND_OPEN`.** Nenhum afirma FinTM2 nem `AFronteira` habitada. `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 09/12/2026 (fim da noite) — contadores reconciliados e ordem desacoplada
+
+- `IALD_cotas_fechadas_resultado.json` (operador): reconcilia os contadores e corrige o campo `clauses` dos
+  relatórios anteriores (204, 297, 415, 561 para 7 a 10 buracos). Veredito dele:
+  `COUNTS_RECONCILED__COMPLEXITY_BOUND_STILL_OPEN`. Fecha a contagem, não a cota de complexidade.
+- `IALD_ordem_desacoplada.py` e `IALD_ordem_desacoplada_resultado.json` (**oficina, Claude**): no `GravitonZ` a
+  mesma ordem serve para a queda dos Nomes e para os níveis da ADD. Separando as duas (diagrama na ordem de
+  inscrição, queda buraco a buraco), o estado vivo dos pombos de 10 buracos cai de 439.359 para 8.138 e a família
+  chega a 18 buracos (107.580) em minutos. A razão por buraco desce de 1,56 (10 buracos) para 1,30 (18 buracos),
+  o que é crescimento em potência de `h`, não por fator constante.
+- O que limita o alcance, medido na mesma bancada: com os Nomes dos pombos embaralhados o ganho se perde
+  (8 buracos: 46.868 contra 3.178); no 3-SAT aleatório (razão 4,26) o estado vivo cresce cerca de dez vezes a
+  cada cinco variáveis com qualquer das ordens, e n = 30 não conclui em 30 s.
+
+**Veredito: medido, não provado; vale para a família dos pombos como inscrita, não para toda CNF.**
+`NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.
