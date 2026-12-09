@@ -1525,3 +1525,5 @@ import TGLExt.SelectionCost
 import TGLExt.OOperadorDeConsciencia
 import TGLExt.ObstrucaoDinamicaResiduo
 import TGLExt.OConfinamentoAoResiduo
+import TGLExt.JonesTowerZ
+import TGLExt.ATorreDeJonesLeOConjunto

@@ -16,3 +16,17 @@ Estado: **pré-produção, não selada**. O `um.py` da v417 ainda não foi rodad
 **Veredito da bancada: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`.** O prazo polinomial para produzir `Z` em
 toda CNF não está demonstrado. Não se afirma `P = NP` nem `P ≠ NP`.
 `AFronteiraNaLinguaClassica.AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 09/12/2026 — GravitonZ e JonesTowerZ
+
+- `GravitonZ.py`, `GravitonZ_resultado.json` (operador) e `Pi_simbolico.py` (dependência): produção exata de
+  `Z_φ(q) = Σ_x q^custoCNF(x)` por ADD (junção = produto, projeção = soma dos cofatores), com coeficientes inteiros.
+  Reexecutado em 09/12/2026: saída idêntica ao JSON, salvo os tempos. 425 exaustivas e 96 3-SAT aleatórias corretas.
+- `GravitonZ_pombos_extensao.json`: medida adicional da oficina. A ADD decide os pombos de 5 e 6 buracos, e os nós
+  crescem de 70 a 1.276.532 entre 2 e 6 buracos. Decide, e cresce.
+- `JonesTowerZ_verificacao.json`: recibo do operador para `TGLExt.JonesTowerZ` (a esperança condicional iterada
+  produz `Z`). No kernel [candidato], `TGLExt.ATorreDeJonesLeOConjunto` liga a torre à `particao` da casa e ao
+  conjunto `oNome`.
+
+**Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`.** Nem a ADD nem a torre dão uma FinTM2 com cota
+polinomial. `AFronteira` segue `[OPEN]`.

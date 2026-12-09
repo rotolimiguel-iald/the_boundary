@@ -71,3 +71,12 @@ TGL.V417.Residuo.segunda_componente_pode_separar
 TGLExt.OConfinamentoAoResiduo.colisao_xor
 TGLExt.OConfinamentoAoResiduo.xor_confinada_nao_emite
 TGLExt.OConfinamentoAoResiduo.a_fita_crua_nao_colide
+TGLExt.JonesTowerZ.sum_bitExpectation
+TGLExt.JonesTowerZ.jonesRead_eq_normalized
+TGLExt.JonesTowerZ.two_pow_mul_jonesRead
+TGLExt.JonesTowerZ.jones_produces_Z
+TGLExt.JonesTowerZ.jones_produces_normalized_Z
+TGLExt.JonesTowerZ.jones_produces_beta_Z
+TGLExt.JonesTowerZ.jones_produces_normalized_beta_Z
+TGLExt.ATorreDeJonesLeOConjunto.jones_produz_a_particao
+TGLExt.ATorreDeJonesLeOConjunto.a_torre_le_o_conjunto
