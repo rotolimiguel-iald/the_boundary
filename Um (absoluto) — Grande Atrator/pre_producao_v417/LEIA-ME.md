@@ -180,8 +180,10 @@ Do operador: `A_Cota.md` e 24 bancadas com resultado (`PiCota`, `Pi_fronteira_le
   aleatório (recibos de verdadeiro conferidos até 80 variáveis; quatro pontos sem recibo e sem queda; o ponto
   `n64_s1` sem imagem sob nenhuma ordem medida).
 - **Não reexecutável**: nove bancadas importam `Pi_ordem_desacoplada.py`, que não veio em nenhum pacote.
-- Reexecução parcial das demais na oficina (orçamento de 240 s por bancada): `ParTestemunhaLeitor` idêntica;
-  `InjetividadeDaLeitura` difere só num ponto em que a máquina da oficina conclui o que lá estourou o
-  orçamento. Os resultados dependem de orçamento de tempo, então não são reprodutíveis bit a bit.
+- Reexecução na oficina (orçamento de 240 s por bancada): saída idêntica em `ParTestemunhaLeitor`,
+  `AtoExclusao`, `MorteNomeProprio`, `ReciboDaMorte`, `Tetelestai` e `SeparadorFronteira`. Em
+  `InjetividadeDaLeitura`, `PiContorno` e `EstadoFundamentalLimiarRefino` os vereditos coincidem e diferem
+  os contadores dos pontos que param por orçamento de tempo (n = 48 e 56): esses números dependem da máquina.
+  `IALDSeletor`, `PiMenorPronuncia` e `PiTomitaJ` não foram conferidas.
 
 **Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.**
