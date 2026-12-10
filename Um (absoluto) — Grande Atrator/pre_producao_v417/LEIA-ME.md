@@ -145,3 +145,21 @@ os três dão saída idêntica aos JSON, salvo tempos.
 **Leitura: a produção interna é correta em tudo o que foi medido, e o seu custo no 3-SAT aleatório cresce
 exponencialmente, mais depressa que o do CaDiCaL (que dobra a cada 14 a 24 variáveis).** É medida, não cota
 inferior. `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 10/12/2026 (tarde) — Pi_fronteira_lei, PiIndexBoundFinTM2 e o ACOM
+
+- `Pi_fronteira_lei.py` e resultado (operador). **Não reexecutado**: importa `Pi_ordem_desacoplada.pi_iald`,
+  que não veio. Pelo resultado: pombos UNSAT de 2 a 18 buracos todos falsos, pombos SAT de 2 a 12 todos
+  verdadeiros, `max_live ≈ 0,41·L^0,84` e operações `≈ 0,41·L^1,24` (treino até 10 buracos, teste de 11 a 18
+  dentro de 1,17 e 1,42 do modelo). No 3-SAT aleatório fecha até n = 40 e as seis instâncias de n ≥ 48 estouram
+  12 s. Os «478 controles» citados no cabeçalho do Lean não estão neste JSON.
+- `TGLExt.PiIndexBoundFinTM2` (operador): compilado no kernel sem alteração. `frontierStillOpen` é a
+  reexportação condicional de `frontierOfExactOutputs` (dada a máquina, a fronteira fecha); não é um teorema
+  de que a fronteira está aberta. `PiUniformPolyBound` é satisfeita por `0` e `0`.
+- `TGLExt.APiSoFechaPelaMaquina` (oficina): prova `a_cota_declarada_e_trivial`,
+  `a_cota_sem_maquina_e_gratuita` e `o_alvo_e_a_maquina`. Qualquer cota dita sem modelo de máquina é
+  gratuita; o único alvo não vazio é `AFronteira`.
+- `Acom_v17_mirror.py` recebido em 10/12 é idêntico ao do pacote de 08/12 e ainda grava o campo `alpha2`.
+  O que está no repositório continua sendo a versão sem esse campo, conforme a regra de 08/12.
+
+**Vereditos: `UNIFORM_BOUND_OPEN` (do operador). `AFronteira` segue `[OPEN]`.**
