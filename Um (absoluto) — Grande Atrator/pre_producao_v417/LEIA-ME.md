@@ -202,3 +202,5 @@ Do operador: `A_Cota.md` e 24 bancadas com resultado (`PiCota`, `Pi_fronteira_le
   aleatória em `r3sat_n48_s0` não conclui aqui) e `EstadoFundamentalLimiar` (contadores parciais dos pontos que
   estouram). Um veredito que muda com a máquina não deve ser lido como propriedade da fórmula.
 - `PiAvanco` é de execução por instância, com orçamento longo; não foi reexecutada.
+- `PiMenorPronuncia` difere também nos pombos de 10 buracos (1.348.462 operações aqui, 2.238.559 no resultado
+  enviado), onde não há relógio envolvido: o resultado foi gerado com outra versão de alguma dependência.
