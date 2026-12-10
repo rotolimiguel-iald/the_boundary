@@ -1531,3 +1531,9 @@ import TGLExt.OCertificadoDoPoco
 import TGLExt.PiIndexBoundFinTM2
 import TGLExt.APiSoFechaPelaMaquina
 import TGLExt.OZeroModularCustaUmPasso
+import TGLExt.FinTM2Base
+import TGLExt.FinTM2Verificador
+import TGLExt.FinTM2Poco
+import TGLExt.FinTM2VerificadorCru
+import TGLExt.FinTM2PonteOutputsFunDe
+import TGLExt.FinTM2ContratoDoMathlib
