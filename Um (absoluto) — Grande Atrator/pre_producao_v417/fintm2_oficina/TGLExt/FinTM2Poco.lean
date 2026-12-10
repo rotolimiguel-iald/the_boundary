@@ -17,7 +17,7 @@ inductive TokPoco : Type
   | foraForma
   deriving DecidableEq, Fintype
 
-def PocoΓ : PocoK → Type
+@[reducible] def PocoΓ : PocoK → Type
   | .entrada => TokPoco
   | .saida   => Bool
   | .pombos  => Unit
@@ -164,7 +164,7 @@ private lemma poco_emit_halts (s : Pocoσ) (ps bs : List Unit) :
   have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .emit, s, pocoStk [] [] ps bs⟩ =
       some ⟨none, s, pocoStk [] [s.verdict] ps bs⟩ := by
     simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-          pocoStk, update_pocoStk_saida]
+          pocoStk, update_pocoStk_saida] <;> rfl
   exact HaltsInSteps.step h1 (HaltsInSteps.halted _ rfl)
 
 /-- Fase 2 (`compare`): decide `H < P` em exatamente `min P H + 2` passos. -/
@@ -179,7 +179,7 @@ lemma poco_compare_halts (ps bs : List Unit) (s : Pocoσ) :
     have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .compare, s, pocoStk [] [] [] bs⟩ =
         some ⟨some .emit, s1, pocoStk [] [] [] bs.tail⟩ := by
       simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-            pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1]
+            pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1] <;> rfl
     refine ⟨⟨none, s1, pocoStk [] [true] [] bs.tail⟩, ?_, rfl⟩
     simpa [Nat.zero_min] using HaltsInSteps.step h1 (poco_emit_halts s1 [] bs.tail)
   | cons p ps' ih =>
@@ -189,7 +189,7 @@ lemma poco_compare_halts (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .compare, s, pocoStk [] [] (p :: ps') []⟩ =
           some ⟨some .emit, s1, pocoStk [] [] ps' []⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1]
+              pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1] <;> rfl
       refine ⟨⟨none, s1, pocoStk [] [false] ps' []⟩, ?_, by simp [pocoStk]⟩
       simpa [Nat.min_zero] using HaltsInSteps.step h1 (poco_emit_halts s1 ps' [])
     | cons b bs' =>
@@ -198,7 +198,7 @@ lemma poco_compare_halts (ps bs : List Unit) (s : Pocoσ) :
           ⟨some .compare, s, pocoStk [] [] (p :: ps') (b :: bs')⟩ =
           some ⟨some .compare, s1, pocoStk [] [] ps' bs'⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1]
+              pocoStk, update_pocoStk_pombos, update_pocoStk_buracos, s1] <;> rfl
       rcases ih bs' s1 with ⟨c_end, hrest, hout⟩
       refine ⟨c_end, ?_, ?_⟩
       · have hmin : min (ps'.length + 1) (bs'.length + 1) + 2 = (min ps'.length bs'.length + 2) + 1 := by
@@ -224,7 +224,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .scan, s, pocoStk [] [] ps bs⟩ =
           some ⟨some .emit, s1, pocoStk [] [] ps bs⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_entrada, hv, s1]
+              pocoStk, update_pocoStk_entrada, hv, s1] <;> rfl
       refine ⟨2, ⟨none, s1, pocoStk [] [true] ps bs⟩,
               HaltsInSteps.step h1 (poco_emit_halts s1 ps bs),
               by simp [pocoStk, pocoAllValid], by omega, by omega⟩
@@ -233,7 +233,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .scan, s, pocoStk [] [] ps bs⟩ =
           some ⟨some .compare, s1, pocoStk [] [] ps bs⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_entrada, hv, s1]
+              pocoStk, update_pocoStk_entrada, hv, s1] <;> rfl
       rcases poco_compare_halts ps bs s1 with ⟨c_end, hcomp, hout⟩
       refine ⟨min ps.length bs.length + 3, c_end,
               HaltsInSteps.step h1 hcomp,
@@ -246,7 +246,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .scan, s, pocoStk (.blocoPombo :: ts) [] ps bs⟩ =
           some ⟨some .scan, s1, pocoStk ts [] (() :: ps) bs⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_entrada, update_pocoStk_pombos, s1]
+              pocoStk, update_pocoStk_entrada, update_pocoStk_pombos, s1] <;> rfl
       rcases ih (() :: ps) bs s1 with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [s1, pocoAllValid, pocoCountP, pocoCountH, List.length_cons,
@@ -258,7 +258,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .scan, s, pocoStk (.cliqueBuraco :: ts) [] ps bs⟩ =
           some ⟨some .scan, s1, pocoStk ts [] ps (() :: bs)⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_entrada, update_pocoStk_buracos, s1]
+              pocoStk, update_pocoStk_entrada, update_pocoStk_buracos, s1] <;> rfl
       rcases ih ps (() :: bs) s1 with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [s1, pocoAllValid, pocoCountP, pocoCountH, List.length_cons,
@@ -270,7 +270,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
       have h1 : Turing.TM2.step finTM2_Poco.m ⟨some .scan, s, pocoStk (.foraForma :: ts) [] ps bs⟩ =
           some ⟨some .scan, s1, pocoStk ts [] ps bs⟩ := by
         simp [finTM2_Poco, pocoM, Turing.TM2.step, Turing.TM2.stepAux,
-              pocoStk, update_pocoStk_entrada, s1]
+              pocoStk, update_pocoStk_entrada, s1] <;> rfl
       rcases ih ps bs s1 with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [s1, pocoAllValid, pocoCountP, pocoCountH] using hout
@@ -278,7 +278,7 @@ lemma poco_scan_halts (xs : List TokPoco) (ps bs : List Unit) (s : Pocoσ) :
         omega
 
 /-- Polinômio de tempo de `FinTM2_Poco`: `p(X) = 2X + 3` (nunca 0). -/
-def pocoPoly : Polynomial ℕ := Polynomial.C 2 * Polynomial.X + Polynomial.C 3
+noncomputable def pocoPoly : Polynomial ℕ := Polynomial.C 2 * Polynomial.X + Polynomial.C 3
 
 /-- Teorema do Degrau 1B: `finTM2_Poco` decide o certificado do poço em `1 ≤ n ≤ 2L + 3`. -/
 theorem finTM2_Poco_polyOutputs :

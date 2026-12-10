@@ -63,7 +63,7 @@ def TokCru.ofBool (b : Bool) : TokCru :=
   if b then .wBitT else .wBitF
 
 /-- Alfabeto por pilha. -/
-def CruΓ : CruK → Type
+@[reducible] def CruΓ : CruK → Type
   | .entrada => TokCru
   | .saida   => Bool
   | .wit     => Bool
@@ -252,7 +252,7 @@ private lemma cru_emit_halts (xs : List TokCru) (w wr : List Bool) (u : List Uni
   have h1 : Turing.TM2.step finTM2_VerificadorCru.m ⟨some .emit, s, cruStk xs [] w wr u⟩ =
       some ⟨none, s, cruStk xs [s.allSat] w wr u⟩ := by
     simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-          cruStk, update_cruStk_saida]
+          cruStk, update_cruStk_saida] <;> rfl
   exact HaltsInSteps.step h1 (HaltsInSteps.halted _ rfl)
 
 /-- Fase `.restore`: transfere `wr` sobre `w` em exatamente `wr.length + 1` passos, chegando a `.scan`. -/
@@ -270,7 +270,7 @@ lemma cru_restore_reaches_scan (wr w : List Bool) (xs : List TokCru) (u : List U
     have h1 : Turing.TM2.step finTM2_VerificadorCru.m ⟨some .restore, s, cruStk xs [] w [] u⟩ =
         some ⟨some .scan, s1, cruStk xs [] w [] u⟩ := by
       simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-            cruStk, update_cruStk_witRev, s1]
+            cruStk, update_cruStk_witRev, s1] <;> rfl
     exact ⟨s1, StepsN.step h1 (StepsN.refl _), rfl, rfl⟩
   | cons b wr' ih =>
     let s1 : Cruσ := { s with curBit := some b }
@@ -278,7 +278,7 @@ lemma cru_restore_reaches_scan (wr w : List Bool) (xs : List TokCru) (u : List U
         ⟨some .restore, s, cruStk xs [] w (b :: wr') u⟩ =
         some ⟨some .restore, s1, cruStk xs [] (b :: w) wr' u⟩ := by
       simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-            cruStk, update_cruStk_witRev, update_cruStk_wit, s1]
+            cruStk, update_cruStk_witRev, update_cruStk_wit, s1] <;> rfl
     rcases ih (b :: w) s1 with ⟨s_end, hrest, hc, ha⟩
     refine ⟨s_end, ?_, hc, ha⟩
     simpa [List.length_cons, List.reverseAux] using StepsN.step h1 hrest
@@ -301,7 +301,7 @@ lemma cru_lookup_reaches_restore (u : List Unit) (w wr : List Bool) (xs : List T
       have h1 : Turing.TM2.step finTM2_VerificadorCru.m ⟨some .lookup, s, cruStk xs [] [] wr []⟩ =
           some ⟨some .restore, s1, cruStk xs [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_idx, update_cruStk_wit, s1]
+              cruStk, update_cruStk_idx, update_cruStk_wit, s1] <;> rfl
       exact ⟨s1, [], wr, StepsN.step h1 (StepsN.refl _), rfl, by simp, by simp [evalLitUpdate, s1]⟩
     | cons b w' =>
       let s1 : Cruσ :=
@@ -310,7 +310,7 @@ lemma cru_lookup_reaches_restore (u : List Unit) (w wr : List Bool) (xs : List T
           ⟨some .lookup, s, cruStk xs [] (b :: w') wr []⟩ =
           some ⟨some .restore, s1, cruStk xs [] w' (b :: wr) []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_idx, update_cruStk_wit, update_cruStk_witRev, s1]
+              cruStk, update_cruStk_idx, update_cruStk_wit, update_cruStk_witRev, s1] <;> rfl
       exact ⟨s1, w', b :: wr, StepsN.step h1 (StepsN.refl _), rfl,
         by simp [List.length_cons]; omega, by simp [evalLitUpdate, s1]⟩
   | cons _ u' ih =>
@@ -321,7 +321,7 @@ lemma cru_lookup_reaches_restore (u : List Unit) (w wr : List Bool) (xs : List T
           ⟨some .lookup, s, cruStk xs [] [] wr (() :: u')⟩ =
           some ⟨some .lookup, s1, cruStk xs [] [] wr u'⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_idx, update_cruStk_wit, s1]
+              cruStk, update_cruStk_idx, update_cruStk_wit, s1] <;> rfl
       rcases ih [] wr s1 with ⟨s_end, w_end, wr_end, hrest, hrev, hlen, heval⟩
       refine ⟨s_end, w_end, wr_end, ?_, hrev, hlen, ?_⟩
       · simpa [List.length_cons] using StepsN.step h1 hrest
@@ -332,7 +332,7 @@ lemma cru_lookup_reaches_restore (u : List Unit) (w wr : List Bool) (xs : List T
           ⟨some .lookup, s, cruStk xs [] (b :: w') wr (() :: u')⟩ =
           some ⟨some .lookup, s1, cruStk xs [] w' (b :: wr) u'⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_idx, update_cruStk_wit, update_cruStk_witRev, s1]
+              cruStk, update_cruStk_idx, update_cruStk_wit, update_cruStk_witRev, s1] <;> rfl
       rcases ih w' (b :: wr) s1 with ⟨s_end, w_end, wr_end, hrest, hrev, hlen, heval⟩
       refine ⟨s_end, w_end, wr_end, ?_, ?_, ?_, ?_⟩
       · simpa [List.length_cons] using StepsN.step h1 hrest
@@ -354,7 +354,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
     have h1 : Turing.TM2.step finTM2_VerificadorCru.m ⟨some .scan, s, cruStk [] [] w [] u⟩ =
         some ⟨some .emit, s1, cruStk [] [] w [] u⟩ := by
       simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-            cruStk, update_cruStk_entrada, s1]
+            cruStk, update_cruStk_entrada, s1] <;> rfl
     exact ⟨2, ⟨none, s1, cruStk [] [s1.allSat] w [] u⟩,
       HaltsInSteps.step h1 (cru_emit_halts [] w [] u s1),
       by simp [cruStk, cruScanSpec, s1], by omega, by omega⟩
@@ -368,7 +368,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.tick :: ts) [] w [] u⟩ =
           some ⟨some .scan, s1, cruStk ts [] w [] (() :: u)⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, update_cruStk_idx, s1]
+              cruStk, update_cruStk_entrada, update_cruStk_idx, s1] <;> rfl
       rcases ih (() :: u) s1 with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [cruScanSpec, List.length_cons, s1] using hout
@@ -380,7 +380,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.litPos :: ts) [] w [] u⟩ =
           some ⟨some .lookup, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       rcases cru_lookup_reaches_restore u w [] ts s1 with
         ⟨s2, w2, wr2, hlook, hrev, hlen, heval⟩
       rcases cru_restore_reaches_scan wr2 w2 ts [] s2 with
@@ -409,7 +409,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.litNeg :: ts) [] w [] u⟩ =
           some ⟨some .lookup, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       rcases cru_lookup_reaches_restore u w [] ts s1 with
         ⟨s2, w2, wr2, hlook, hrev, hlen, heval⟩
       rcases cru_restore_reaches_scan wr2 w2 ts [] s2 with
@@ -439,7 +439,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.fimClaus :: ts) [] w [] u⟩ =
           some ⟨some .scan, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       rcases ih u s1 with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [cruScanSpec, s1] using hout
@@ -451,7 +451,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.wBitF :: ts) [] w [] u⟩ =
           some ⟨some .emit, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
         by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
@@ -461,7 +461,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.wBitT :: ts) [] w [] u⟩ =
           some ⟨some .emit, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
         by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
@@ -471,7 +471,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
           ⟨some .scan, s, cruStk (.sep :: ts) [] w [] u⟩ =
           some ⟨some .emit, s1, cruStk ts [] w [] u⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
         by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
@@ -490,7 +490,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
     have h1 : Turing.TM2.step finTM2_VerificadorCru.m ⟨some .loadW, s, cruStk [] [] [] wr []⟩ =
         some ⟨some .emit, s1, cruStk [] [] [] wr []⟩ := by
       simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-            cruStk, update_cruStk_entrada, s1]
+            cruStk, update_cruStk_entrada, s1] <;> rfl
     exact ⟨2, ⟨none, s1, cruStk [] [false] [] wr []⟩,
       HaltsInSteps.step h1 (cru_emit_halts [] [] wr [] s1),
       by simp [cruStk, cruLoadSpec], by omega, by omega⟩
@@ -502,7 +502,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.wBitF :: ts) [] [] wr []⟩ =
           some ⟨some .loadW, s1, cruStk ts [] [] (false :: wr) []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, update_cruStk_witRev, s1]
+              cruStk, update_cruStk_entrada, update_cruStk_witRev, s1] <;> rfl
       rcases ih (false :: wr) s1 hc ha with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [cruLoadSpec] using hout
@@ -519,7 +519,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.wBitT :: ts) [] [] wr []⟩ =
           some ⟨some .loadW, s1, cruStk ts [] [] (true :: wr) []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, update_cruStk_witRev, s1]
+              cruStk, update_cruStk_entrada, update_cruStk_witRev, s1] <;> rfl
       rcases ih (true :: wr) s1 hc ha with ⟨n, c_end, hrest, hout, _, hle⟩
       refine ⟨n + 1, c_end, HaltsInSteps.step h1 hrest, ?_, by omega, ?_⟩
       · simpa [cruLoadSpec] using hout
@@ -536,7 +536,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.sep :: ts) [] [] wr []⟩ =
           some ⟨some .restore, s1, cruStk ts [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       rcases cru_restore_reaches_scan wr [] ts [] s1 with ⟨s2, hrev, hc2, ha2⟩
       have hrev_eq : wr.reverseAux [] = wr.reverse := rfl
       rw [hrev_eq] at hrev
@@ -557,7 +557,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.tick :: ts) [] [] wr []⟩ =
           some ⟨some .emit, s1, cruStk ts [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] [] wr []⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts [] wr [] s1),
         by simp [cruStk, cruLoadSpec], by omega, by omega⟩
@@ -567,7 +567,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.litPos :: ts) [] [] wr []⟩ =
           some ⟨some .emit, s1, cruStk ts [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] [] wr []⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts [] wr [] s1),
         by simp [cruStk, cruLoadSpec], by omega, by omega⟩
@@ -577,7 +577,7 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.litNeg :: ts) [] [] wr []⟩ =
           some ⟨some .emit, s1, cruStk ts [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] [] wr []⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts [] wr [] s1),
         by simp [cruStk, cruLoadSpec], by omega, by omega⟩
@@ -587,13 +587,13 @@ lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
           ⟨some .loadW, s, cruStk (.fimClaus :: ts) [] [] wr []⟩ =
           some ⟨some .emit, s1, cruStk ts [] [] wr []⟩ := by
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
-              cruStk, update_cruStk_entrada, s1]
+              cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] [] wr []⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts [] wr [] s1),
         by simp [cruStk, cruLoadSpec], by omega, by omega⟩
 
 /-- Polinômio de tempo de `FinTM2_VerificadorCru`: `p(X) = X² + 4X + 4` (nunca 0). -/
-def cruPoly : Polynomial ℕ :=
+noncomputable def cruPoly : Polynomial ℕ :=
   Polynomial.X ^ 2 + Polynomial.C 4 * Polynomial.X + Polynomial.C 4
 
 /-- Teorema do Degrau 2: `finTM2_VerificadorCru` decide `(w, φ)` cru em `1 ≤ n ≤ L² + 4L + 4`. -/

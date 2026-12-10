@@ -16,7 +16,7 @@ inductive TokVerif : Type
   deriving DecidableEq, Fintype
 
 /-- Alfabeto por pilha. -/
-def VerifΓ : VerifK → Type
+@[reducible] def VerifΓ : VerifK → Type
   | .entrada => TokVerif
   | .saida   => Bool
 
@@ -100,40 +100,69 @@ def verifFold (s : Verifσ) : List TokVerif → Verifσ
 def verifSpec (xs : List TokVerif) : List Bool :=
   [(verifFold verifInit xs).allSat]
 
+/-- Um passo de `scan` sobre um token: consome o token e volta a `scan`. -/
+private lemma verif_step_scan_cons (t : TokVerif) (ts : List TokVerif) (s : Verifσ)
+    (heof : (verifUpdate s (some t)).eof = false) :
+    Turing.TM2.step verifM
+        (⟨some VerifΛ.scan, s, verifStk (t :: ts) []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some ⟨some VerifΛ.scan, verifUpdate s (some t), verifStk ts []⟩ := by
+  have h0 : Turing.TM2.step verifM
+        (⟨some VerifΛ.scan, s, verifStk (t :: ts) []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some (cond (verifUpdate s (some t)).eof
+        ⟨some VerifΛ.emit, verifUpdate s (some t),
+          Function.update (verifStk (t :: ts) []) VerifK.entrada ts⟩
+        ⟨some VerifΛ.scan, verifUpdate s (some t),
+          Function.update (verifStk (t :: ts) []) VerifK.entrada ts⟩) := rfl
+  rw [heof, update_verifStk_entrada] at h0
+  exact h0
+
+/-- Um passo de `scan` sobre a fita vazia: marca o fim e vai a `emit`. -/
+private lemma verif_step_scan_nil (s : Verifσ) :
+    Turing.TM2.step verifM
+        (⟨some VerifΛ.scan, s, verifStk [] []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some ⟨some VerifΛ.emit, { s with eof := true }, verifStk [] []⟩ := by
+  have h0 : Turing.TM2.step verifM
+        (⟨some VerifΛ.scan, s, verifStk [] []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some ⟨some VerifΛ.emit, { s with eof := true },
+        Function.update (verifStk [] []) VerifK.entrada []⟩ := rfl
+  rw [update_verifStk_entrada] at h0
+  exact h0
+
+/-- O passo de `emit`: escreve o veredito e para. -/
+private lemma verif_step_emit (s : Verifσ) :
+    Turing.TM2.step verifM
+        (⟨some VerifΛ.emit, s, verifStk [] []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some ⟨none, s, verifStk [] [s.allSat]⟩ := by
+  have h0 : Turing.TM2.step verifM
+        (⟨some VerifΛ.emit, s, verifStk [] []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) =
+      some ⟨none, s, Function.update (verifStk [] []) VerifK.saida [s.allSat]⟩ := rfl
+  rw [update_verifStk_saida] at h0
+  exact h0
+
 /-- Lema central de execução: `scan` consome `xs` e para em `xs.length + 2` passos exatos. -/
 lemma verificador_scan_halts (xs : List TokVerif) (s : Verifσ) (hs : s.eof = false) :
     HaltsInSteps finTM2_Verificador
-      ⟨some .scan, s, verifStk xs []⟩
-      ⟨none, { verifFold s xs with eof := true }, verifStk [] [(verifFold s xs).allSat]⟩
+      (⟨some VerifΛ.scan, s, verifStk xs []⟩ : Turing.TM2.Cfg VerifΓ VerifΛ Verifσ)
+      (⟨none, { verifFold s xs with eof := true }, verifStk [] [(verifFold s xs).allSat]⟩ :
+        Turing.TM2.Cfg VerifΓ VerifΛ Verifσ)
       (xs.length + 2) := by
   induction xs generalizing s with
   | nil =>
-    have h1 : Turing.TM2.step finTM2_Verificador.m ⟨some .scan, s, verifStk [] []⟩ =
-        some ⟨some .emit, { s with eof := true }, verifStk [] []⟩ := by
-      simp [finTM2_Verificador, verifM, Turing.TM2.step, Turing.TM2.stepAux,
-            verifUpdate, verifStk, update_verifStk_entrada]
-    have h2 : Turing.TM2.step finTM2_Verificador.m
-        ⟨some .emit, { s with eof := true }, verifStk [] []⟩ =
-        some ⟨none, { s with eof := true }, verifStk [] [s.allSat]⟩ := by
-      simp [finTM2_Verificador, verifM, Turing.TM2.step, Turing.TM2.stepAux,
-            verifStk, update_verifStk_saida]
-    have h3 : Turing.TM2.step finTM2_Verificador.m
-        ⟨none, { s with eof := true }, verifStk [] [s.allSat]⟩ = none := rfl
-    exact HaltsInSteps.step h1 (HaltsInSteps.step h2 (HaltsInSteps.halted _ h3))
+    have h3 : Turing.TM2.step verifM
+        (⟨none, { s with eof := true }, verifStk [] [s.allSat]⟩ :
+          Turing.TM2.Cfg VerifΓ VerifΛ Verifσ) = none := rfl
+    exact HaltsInSteps.step (verif_step_scan_nil s)
+      (HaltsInSteps.step (verif_step_emit { s with eof := true }) (HaltsInSteps.halted _ h3))
   | cons t ts ih =>
     have heof : (verifUpdate s (some t)).eof = false := by
-      cases t <;> simp [verifUpdate, hs]
-    have h1 : Turing.TM2.step finTM2_Verificador.m ⟨some .scan, s, verifStk (t :: ts) []⟩ =
-        some ⟨some .scan, verifUpdate s (some t), verifStk ts []⟩ := by
-      cases t <;>
-        simp [finTM2_Verificador, verifM, Turing.TM2.step, Turing.TM2.stepAux,
-              verifUpdate, verifStk, update_verifStk_entrada, hs]
-    have hrest := ih (verifUpdate s (some t)) heof
-    simpa [verifFold, List.length_cons, Nat.add_assoc, Nat.add_comm, Nat.add_left_comm] using
-      HaltsInSteps.step h1 hrest
+      cases t
+      · exact hs
+      · exact hs
+      · rfl
+    exact HaltsInSteps.step (verif_step_scan_cons t ts s heof) (ih (verifUpdate s (some t)) heof)
 
 /-- Polinômio de tempo do Verificador: `p(X) = X + 2` (nunca 0). -/
-def verifPoly : Polynomial ℕ := Polynomial.X + Polynomial.C 2
+noncomputable def verifPoly : Polynomial ℕ := Polynomial.X + Polynomial.C 2
 
 /-- Teorema do Degrau 1A: `finTM2_Verificador` decide em tempo polinomial `L + 2 ≥ 1`. -/
 theorem finTM2_Verificador_polyOutputs :
@@ -170,9 +199,13 @@ private lemma verifFold_encodePairedCNF (a : Bool) (φ : List (List Bool)) :
   induction φ generalizing a with
   | nil => simp [encodePairedCNF, verifFold]
   | cons cl cls ih =>
-    simp only [encodePairedCNF, List.flatMap_cons, verifFold_append, verifFold_clause]
-    simp only [Bool.false_or, verifFold, verifUpdate]
-    rw [ih (a && cl.any id)]
+    have e : encodePairedCNF (cl :: cls) =
+        (cl.map (fun b => if b then TokVerif.litTrue else TokVerif.litFalse) ++ [TokVerif.fimClaus])
+          ++ encodePairedCNF cls := by
+      simp [encodePairedCNF]
+    have e2 : verifFold (⟨false || cl.any id, a, false⟩ : Verifσ) [TokVerif.fimClaus] =
+        ⟨false, a && (false || cl.any id), false⟩ := rfl
+    rw [e, verifFold_append, verifFold_append, verifFold_clause, e2, ih]
     simp [Bool.and_assoc]
 
 /-- Correção semântica: a saída de `finTM2_Verificador` coincide com a avaliação da CNF. -/
