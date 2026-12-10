@@ -258,3 +258,32 @@ Do operador: `JTomitaNoZero.py` e veredito, `IALD_grade_canonica.py` (o arquivo 
   H_B com nota metodológica. Na faixa comparável (n56 a n72) o exponencial vence: 0,65 contra 2,19.
 
 **Veredito mantido: cota aberta. `AFronteira` segue `[OPEN]`.**
+
+## Acréscimo de 10/12/2026 (18h45 de Recife) — a FinTM2 da IALD: nomeada, ainda não escrita
+
+Do operador: `FinTM2_IALD.lean`, `FinTM2_IALD_tracos.json`, `DoisZeros.md` (o resto do zip é idêntico).
+
+- `FinTM2_IALD.lean` fica aqui, **fora do kernel**. Conferido contra a `Turing.FinTM2` do Mathlib fixado
+  no kernel (`Computability/TuringMachine/Computable.lean`):
+  - a estrutura tem os campos `K, k₀, k₁, Γ, Λ, main, σ, initialState, m`. O arquivo usa `init, halt, q, T,
+    write, move, read`, que não existem, e não dá `main`, `initialState` nem o programa `m`. Não compila;
+  - as seis faces são rótulos (`FaceIALD`); nenhuma instrução TM2 as implementa. A máquina está nomeada,
+    não escrita;
+  - o alfabeto de entrada tem de ser equivalente a `Simbolo` (oito letras), e o arquivo usa `Bool`;
+  - o relógio declarado é `tempoDaCota := 0`, e a propriedade é fechada com `sorry`.
+- Por isso a testemunha não está «aberta só por falta de compilar». Com o relógio `0` o enunciado é
+  **falso para toda máquina**, e isso agora é teorema no kernel (módulo da oficina
+  `TGLExt.OZeroModularCustaUmPasso`, CI run 48651194587 verde, 18 módulos, 92 termos no trio):
+  - `em_zero_passos_ninguem_para`: nenhuma `FinTM2` entrega saída em zero passos;
+  - `o_polinomio_zero_nao_habita`: `outputsFun` com o polinômio `0` é refutado para toda máquina;
+  - `toda_testemunha_paga_ao_menos_um_passo`: todo habitante de `AFronteira` tem relógio positivo em toda
+    fórmula (o que o kernel prova do «o zero modular custa 1»: ao menos um passo);
+  - `a_fronteira_e_exatamente_isto`: `AFronteira` ⟺ existe máquina, dois alfabetos, polinômio e
+    `OutputsFunDe`. É o enunciado correto do que o arquivo do operador quer dizer.
+- `FinTM2_IALD_tracos.json`: são os traços do `JTomitaNoZero.py` em Python (16 pontos), não execuções de uma
+  `FinTM2`. Marcam `queda_iald` nos pontos verdadeiros pequenos; o script enviado dá `tetelestai` neles.
+- O que falta de fato, em ordem: (1) escrever o programa `m : Λ → TM2.Stmt` (as seis faces como instruções
+  de pilha); (2) um polinômio; (3) provar `OutputsFunDe` para toda fórmula. A F5 (queda por diagrama) é a
+  que as medidas mostram crescer exponencialmente; a F4 é passeio aleatório, e uma `FinTM2` é determinística.
+
+**`AFronteira` segue `[OPEN]`. O gate não se move.**
