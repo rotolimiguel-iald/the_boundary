@@ -312,7 +312,7 @@ lemma cru_lookup_reaches_restore (u : List Unit) (w wr : List Bool) (xs : List T
         simp [finTM2_VerificadorCru, cruM, Turing.TM2.step, Turing.TM2.stepAux,
               cruStk, update_cruStk_idx, update_cruStk_wit, update_cruStk_witRev, s1] <;> rfl
       exact ⟨s1, w', b :: wr, StepsN.step h1 (StepsN.refl _), rfl,
-        by simp [List.length_cons]; omega, by simp [evalLitUpdate, s1]⟩
+        by simp [List.length_cons] <;> omega, by simp [evalLitUpdate, s1]⟩
   | cons _ u' ih =>
     cases w with
     | nil =>
@@ -454,7 +454,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
               cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
-        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
+        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons] <;> omega⟩
     | wBitT =>
       let s1 : Cruσ := { s with curTok := some .wBitT, allSat := false }
       have h1 : Turing.TM2.step finTM2_VerificadorCru.m
@@ -464,7 +464,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
               cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
-        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
+        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons] <;> omega⟩
     | sep =>
       let s1 : Cruσ := { s with curTok := some .sep, allSat := false }
       have h1 : Turing.TM2.step finTM2_VerificadorCru.m
@@ -474,7 +474,7 @@ lemma cru_scan_halts (xs : List TokCru) (w : List Bool) (u : List Unit) (s : Cru
               cruStk, update_cruStk_entrada, s1] <;> rfl
       exact ⟨2, ⟨none, s1, cruStk ts [false] w [] u⟩,
         HaltsInSteps.step h1 (cru_emit_halts ts w [] u s1),
-        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons]; omega⟩
+        by simp [cruStk, cruScanSpec], by omega, by simp [List.length_cons] <;> omega⟩
 
 /-- Fase `.loadW` + `.restore` + `.scan`: execução integral em `O(L²)`. -/
 lemma cru_loadW_halts (xs : List TokCru) (wr : List Bool) (s : Cruσ)
@@ -654,7 +654,8 @@ private lemma cruLoadSpec_wBits (w wr : List Bool) (rest : List TokCru) :
   induction w generalizing wr with
   | nil => rfl
   | cons b bs ih =>
-    cases b <;> simpa [TokCru.ofBool, cruLoadSpec, List.reverseAux] using ih (b :: wr)
+    have h := ih (b :: wr)
+    cases b <;> simpa [TokCru.ofBool, cruLoadSpec, List.reverseAux] using h
 
 private lemma cruScanSpec_ticks (w : List Bool) (k idxLen : ℕ) (c a : Bool) (rest : List TokCru) :
     cruScanSpec w idxLen c a (List.replicate k .tick ++ rest) =
@@ -670,19 +671,26 @@ private lemma cruScanSpec_lit (w : List Bool) (lit : RawLit) (c a : Bool) (rest 
     cruScanSpec w 0 c a (encodeRawLit lit ++ rest) =
       cruScanSpec w 0 (c || evalRawLit w lit) (a && decide (lit.1 < w.length)) rest := by
   rcases lit with ⟨k, pol⟩
-  simp only [encodeRawLit, List.append_assoc, cruScanSpec_ticks, Nat.zero_add]
+  have e : encodeRawLit (k, pol) ++ rest =
+      List.replicate k TokCru.tick ++ ((if pol then TokCru.litPos else TokCru.litNeg) :: rest) := by
+    simp [encodeRawLit]
+  have key : ∀ p : Bool,
+      cruScanSpec w k c a ((if p then TokCru.litPos else TokCru.litNeg) :: rest) =
+        cruScanSpec w 0 (evalLitUpdate w k p c a).1 (evalLitUpdate w k p c a).2 rest := by
+    intro p; cases p <;> rfl
+  rw [e, cruScanSpec_ticks, Nat.zero_add, key]
   have hlt := getElem?_isSome_iff_lt w k
-  cases pol <;>
-    simp only [List.cons_append, List.nil_append, cruScanSpec, evalLitUpdate, evalRawLit] <;>
-    cases h : w[k]? with
-    | none =>
-      rw [h] at hlt
-      simp only [Option.isSome_none] at hlt
-      simp [← hlt]
-    | some b =>
-      rw [h] at hlt
-      simp only [Option.isSome_some] at hlt
-      simp [← hlt]
+  cases h : w[k]? with
+  | none =>
+    have h1 : evalLitUpdate w k pol c a = (c, false) := by simp [evalLitUpdate, h]
+    have h2 : evalRawLit w (k, pol) = false := by simp [evalRawLit, h]
+    have h3 : decide (k < w.length) = false := by rw [← hlt, h] <;> rfl
+    rw [h1, h2, h3]; simp
+  | some b =>
+    have h1 : evalLitUpdate w k pol c a = (c || (b == pol), a) := by simp [evalLitUpdate, h]
+    have h2 : evalRawLit w (k, pol) = (b == pol) := by simp [evalRawLit, h]
+    have h3 : decide (k < w.length) = true := by rw [← hlt, h] <;> rfl
+    rw [h1, h2, h3]; simp
 
 private lemma cruScanSpec_clause_lits (w : List Bool) (cl : RawClause)
     (c a : Bool) (rest : List TokCru) :
@@ -710,8 +718,9 @@ private lemma cruScanSpec_cnf (w : List Bool) (φ : RawCNF) (a : Bool) :
   induction φ generalizing a with
   | nil => simp [encodeRawCNF, cruScanSpec, allVarsInBounds]
   | cons cl cls ih =>
-    simp only [encodeRawCNF, List.flatMap_cons, cruScanSpec_clause]
-    rw [ih]
+    have e : encodeRawCNF (cl :: cls) = encodeRawClause cl ++ encodeRawCNF cls := by
+      simp [encodeRawCNF]
+    rw [e, cruScanSpec_clause, ih]
     simp only [allVarsInBounds, List.all_cons]
     generalize cl.all (fun lit => decide (lit.1 < w.length)) = b1
     generalize cl.any (evalRawLit w) = b2
