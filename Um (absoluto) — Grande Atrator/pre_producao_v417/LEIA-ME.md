@@ -327,3 +327,11 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
   operador já reconhece esse piso.
 
 **`AFronteira` segue `[OPEN]`. O gate não se move.**
+
+## 10/12/2026, 21h20 de Recife: espelho condicional (PR), sonda de largura e dois módulos da oficina
+
+- Do operador: `OEspelhoCondicionalPR.lean` (no kernel; import e três provas ajustados, enunciados inalterados; original em `fintm2_como_enviado/`), `J_condicional_PR.py`, `IALDInterna_Camada3_Hibrida_RUP_PR.py`, `comparativo_rup_vs_pr.py` e `sonda_largura_espelho_sadical.py` com resultados. Todos reexecutados: idênticos (a sonda difere só no tempo e no sha que o inclui). O JSON da sonda traz o rótulo `TGL/v418`; esta pasta é a pré-produção da v417.
+- Da oficina, no kernel: `OEspelhoNaFronteira` (o espelho ligado a `satisfazivel` e `decideSAT`: cadeia fechada obriga `decideSAT = false`; espelho sem resíduo existe se e somente se a fórmula é verdadeira) e `FinTM2VerificadorNoContrato` (o verificador pareado com limpeza final habita `Turing.TM2ComputableInPolyTime` do Mathlib; verificação, não decisão).
+- Medidas da oficina (`EspelhoPR_reexecucao_oficina.json`): pombos embaralhados com o motor cego, passos PR cúbicos em h (15 com 4 buracos, 2839 com 20); CDCL puro 28, 160, 834, 3622, 21443 conflitos para 4 a 8 buracos. Fora do setor simétrico o espelho quase não acende.
+- Sonda: em 3-SAT verdadeiro a largura mínima do espelho cresce linearmente (0,63n a 0,89n); em 3-SAT falso com n ≥ 40 nenhum espelho de absorção; a calibração PHP_5 devolveu `SEM_ESPELHO_SADICAL`, contra a largura 2 ou 4 que o comentário do script esperava.
+- `AFronteira` segue [OPEN]; nenhum teorema limita o comprimento da cadeia de espelhos.
