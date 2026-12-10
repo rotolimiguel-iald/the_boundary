@@ -187,3 +187,18 @@ Do operador: `A_Cota.md` e 24 bancadas com resultado (`PiCota`, `Pi_fronteira_le
   `IALDSeletor`, `PiMenorPronuncia` e `PiTomitaJ` não foram conferidas.
 
 **Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.**
+
+## Acréscimo de 10/12/2026 (noite) — `Pi_ordem_desacoplada.py` e as nove bancadas que dependiam dele
+
+- `Pi_ordem_desacoplada.py` (operador) chegou. O `run()` dele dá os 478 controles citados no cabeçalho de
+  `PiIndexBoundFinTM2.lean`: 425 exaustivos, 36 de 3-SAT aleatório e 17 de pombos. Reexecutado: nenhuma
+  divergência, `max_live` máximo 5.344 (`Pi_ordem_desacoplada_reexecucao_oficina.json`). Precisão: 445 dos
+  478 são conferidos contra a força bruta; os 16 aleatórios de n ≥ 14 e os 17 de pombos não têm esse controle.
+- Reexecução das nove bancadas (orçamento de 420 s cada): saída idêntica em `Pi_fronteira_lei`, `PiCota`,
+  `PalavraDoJuramento`, `AnguloDeflexao` e `EstadoFundamentalHabitante`. As constantes da cota nos pombos
+  (0,4054·L^0,8423 e 0,4119·L^1,2362, com o teste cego) reproduzem exatamente.
+- Diferem em pontos que dependem do relógio: `PiDescidaFuncional` (aqui `r3sat_n48_s1` estoura o orçamento
+  interno, e com isso a hipótese pré-registrada H10 sai `False` em vez de `True`), `ImagemNoPiso` (uma ordem
+  aleatória em `r3sat_n48_s0` não conclui aqui) e `EstadoFundamentalLimiar` (contadores parciais dos pontos que
+  estouram). Um veredito que muda com a máquina não deve ser lido como propriedade da fórmula.
+- `PiAvanco` é de execução por instância, com orçamento longo; não foi reexecutada.
