@@ -46,11 +46,7 @@ inductive CruK : Type
   | wit
   | witRev
   | idx
-  deriving DecidableEq
-
-instance : Fintype CruK :=
-  ⟨⟨[.entrada, .saida, .wit, .witRev, .idx], by decide⟩,
-    by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Alfabeto da fita de entrada para `(w, φ)` cru com índices unários. -/
 inductive TokCru : Type
@@ -61,11 +57,7 @@ inductive TokCru : Type
   | litPos
   | litNeg
   | fimClaus
-  deriving DecidableEq
-
-instance : Fintype TokCru :=
-  ⟨⟨[.wBitF, .wBitT, .sep, .tick, .litPos, .litNeg, .fimClaus], by decide⟩,
-    by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 def TokCru.ofBool (b : Bool) : TokCru :=
   if b then .wBitT else .wBitF
@@ -85,11 +77,7 @@ inductive CruΛ : Type
   | scan
   | lookup
   | emit
-  deriving DecidableEq
-
-instance : Fintype CruΛ :=
-  ⟨⟨[.loadW, .restore, .scan, .lookup, .emit], by decide⟩,
-    by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Estado interno finito de `FinTM2_VerificadorCru`. -/
 structure Cruσ : Type where
@@ -168,7 +156,7 @@ def cruM : CruΛ → Turing.TM2.Stmt CruΓ CruΛ Cruσ
       Turing.TM2.Stmt.push .saida (fun s => s.allSat) Turing.TM2.Stmt.halt
 
 /-- Instância real de `Turing.FinTM2` do Mathlib para o Verificador Cru `(w, φ)`. -/
-def finTM2_VerificadorCru : Turing.FinTM2 where
+@[reducible] def finTM2_VerificadorCru : Turing.FinTM2 where
   K := CruK
   k₀ := .entrada
   k₁ := .saida
@@ -178,6 +166,7 @@ def finTM2_VerificadorCru : Turing.FinTM2 where
   σ := Cruσ
   initialState := cruInit
   m := cruM
+  Γk₀Fin := inferInstanceAs (Fintype TokCru)
 
 /-!
 ## 2. Construtor de pilhas e lemas de atualização

@@ -8,20 +8,14 @@ inductive PocoK : Type
   | saida
   | pombos
   | buracos
-  deriving DecidableEq
-
-instance : Fintype PocoK :=
-  ⟨⟨[.entrada, .saida, .pombos, .buracos], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Alfabeto da fita do contorno de `J` para o certificado do poço. -/
 inductive TokPoco : Type
   | blocoPombo
   | cliqueBuraco
   | foraForma
-  deriving DecidableEq
-
-instance : Fintype TokPoco :=
-  ⟨⟨[.blocoPombo, .cliqueBuraco, .foraForma], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 def PocoΓ : PocoK → Type
   | .entrada => TokPoco
@@ -34,20 +28,14 @@ inductive PocoΛ : Type
   | scan
   | compare
   | emit
-  deriving DecidableEq
-
-instance : Fintype PocoΛ :=
-  ⟨⟨[.scan, .compare, .emit], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 inductive ScanTag : Type
   | pombo
   | buraco
   | fora
   | fim
-  deriving DecidableEq
-
-instance : Fintype ScanTag :=
-  ⟨⟨[.pombo, .buraco, .fora, .fim], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 structure Pocoσ : Type where
   valid     : Bool
@@ -100,7 +88,7 @@ def pocoM : PocoΛ → Turing.TM2.Stmt PocoΓ PocoΛ Pocoσ
       Turing.TM2.Stmt.push .saida (fun s => s.verdict) Turing.TM2.Stmt.halt
 
 /-- Instância real de `Turing.FinTM2` do Mathlib para o Certificado do Poço. -/
-def finTM2_Poco : Turing.FinTM2 where
+@[reducible] def finTM2_Poco : Turing.FinTM2 where
   K := PocoK
   k₀ := .entrada
   k₁ := .saida
@@ -110,6 +98,7 @@ def finTM2_Poco : Turing.FinTM2 where
   σ := Pocoσ
   initialState := pocoInit
   m := pocoM
+  Γk₀Fin := inferInstanceAs (Fintype TokPoco)
 
 def pocoStk (xs : List TokPoco) (out : List Bool) (ps bs : List Unit) :
     ∀ k : PocoK, List (PocoΓ k)

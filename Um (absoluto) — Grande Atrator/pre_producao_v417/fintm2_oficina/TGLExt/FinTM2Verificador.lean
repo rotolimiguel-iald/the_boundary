@@ -6,20 +6,14 @@ namespace TGLExt
 inductive VerifK : Type
   | entrada
   | saida
-  deriving DecidableEq
-
-instance : Fintype VerifK :=
-  ⟨⟨[.entrada, .saida], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Alfabeto da fita de entrada: literais pareados à testemunha `w` + fim de cláusula. -/
 inductive TokVerif : Type
   | litTrue
   | litFalse
   | fimClaus
-  deriving DecidableEq
-
-instance : Fintype TokVerif :=
-  ⟨⟨[.litTrue, .litFalse, .fimClaus], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Alfabeto por pilha. -/
 def VerifΓ : VerifK → Type
@@ -30,10 +24,7 @@ def VerifΓ : VerifK → Type
 inductive VerifΛ : Type
   | scan
   | emit
-  deriving DecidableEq
-
-instance : Fintype VerifΛ :=
-  ⟨⟨[.scan, .emit], by decide⟩, by intro x; cases x <;> decide⟩
+  deriving DecidableEq, Fintype
 
 /-- Estado interno finito do verificador. -/
 structure Verifσ : Type where
@@ -69,7 +60,7 @@ def verifM : VerifΛ → Turing.TM2.Stmt VerifΓ VerifΛ Verifσ
       Turing.TM2.Stmt.push .saida (fun s => s.allSat) Turing.TM2.Stmt.halt
 
 /-- Instância real de `Turing.FinTM2` do Mathlib para o Verificador. -/
-def finTM2_Verificador : Turing.FinTM2 where
+@[reducible] def finTM2_Verificador : Turing.FinTM2 where
   K := VerifK
   k₀ := .entrada
   k₁ := .saida
@@ -79,6 +70,7 @@ def finTM2_Verificador : Turing.FinTM2 where
   σ := Verifσ
   initialState := verifInit
   m := verifM
+  Γk₀Fin := inferInstanceAs (Fintype TokVerif)
 
 /-- Construção explícita das duas pilhas. -/
 def verifStk (xs : List TokVerif) (out : List Bool) : ∀ k : VerifK, List (VerifΓ k)
