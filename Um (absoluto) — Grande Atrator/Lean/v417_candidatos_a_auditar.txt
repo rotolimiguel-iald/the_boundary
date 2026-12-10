@@ -82,3 +82,7 @@ TGLExt.ATorreDeJonesLeOConjunto.jones_produz_a_particao
 TGLExt.ATorreDeJonesLeOConjunto.a_torre_le_o_conjunto
 TGLExt.OCertificadoDoPoco.o_poco_mata
 TGLExt.OCertificadoDoPoco.o_poco_mata_a_formula
+TGLExt.PiIndexBoundFinTM2.frontierStillOpen
+TGLExt.APiSoFechaPelaMaquina.a_cota_declarada_e_trivial
+TGLExt.APiSoFechaPelaMaquina.a_cota_sem_maquina_e_gratuita
+TGLExt.APiSoFechaPelaMaquina.o_alvo_e_a_maquina
