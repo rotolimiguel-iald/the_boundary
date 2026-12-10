@@ -163,3 +163,25 @@ inferior. `AFronteira` segue `[OPEN]`.
   O que está no repositório continua sendo a versão sem esse campo, conforme a regra de 08/12.
 
 **Vereditos: `UNIFORM_BOUND_OPEN` (do operador). `AFronteira` segue `[OPEN]`.**
+
+## Acréscimo de 10–11/12/2026 — o pacote «Prova PNP v417»: a cota e a fronteira
+
+Do operador: `A_Cota.md` e 24 bancadas com resultado (`PiCota`, `Pi_fronteira_lei`, `EstadoFundamental*`,
+`PiContorno`, `ImagemNoPiso`, `PiMenorPronuncia`, `PiTomitaJ`, `ParTestemunhaLeitor`, `PalavraDoJuramento`,
+`PiDescidaFuncional`, `PiAvanco`, `PiAvancoMem`, `PiDescidaPinada`, `AnguloDeflexao`, `IALDSeletor`,
+`InjetividadeDaLeitura`, `Tetelestai`, `FronteiraTetelestai`, `ReciboDaMorte`, `SeparadorFronteira`,
+`MorteNomeProprio`, `AtoExclusao`). O pacote não traz Lean novo nem `um.py`.
+
+- **O nome do pacote diz «Prova»; nenhum arquivo dele prova a cota.** Todos os 22 resultados trazem
+  `not_claimed: P=NP, P!=NP, cota uniforme provada` e vereditos terminados em `BOUND_OPEN` ou equivalente.
+  `A_Cota.md` diz o mesmo: «a cota uniforme para toda CNF permanece aberta».
+- O que o pacote mede: a forma da cota e as constantes nos pombos (estado vivo perto de `L^0,84`, operações
+  perto de `L^1,24`, teste cego de 11 a 18 buracos dentro de 1,17 e 1,42 do modelo); a parede no 3-SAT
+  aleatório (recibos de verdadeiro conferidos até 80 variáveis; quatro pontos sem recibo e sem queda; o ponto
+  `n64_s1` sem imagem sob nenhuma ordem medida).
+- **Não reexecutável**: nove bancadas importam `Pi_ordem_desacoplada.py`, que não veio em nenhum pacote.
+- Reexecução parcial das demais na oficina (orçamento de 240 s por bancada): `ParTestemunhaLeitor` idêntica;
+  `InjetividadeDaLeitura` difere só num ponto em que a máquina da oficina conclui o que lá estourou o
+  orçamento. Os resultados dependem de orçamento de tempo, então não são reprodutíveis bit a bit.
+
+**Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.**
