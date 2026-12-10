@@ -107,3 +107,9 @@ TGLExt.outputsFunDe_finTM2_VerificadorCru
 TGLExt.haltsInSteps_itera
 TGLExt.initCfg_eq_initList
 TGLExt.saida_no_contrato_do_mathlib
+TGLExt.bcpConflict_sound
+TGLExt.rup_sound
+TGLExt.espelho_nao_e_copia
+TGLExt.espelho_preserva_sat
+TGLExt.cadeia_espelhos_implica_unsat
+TGLExt.espelho_corta_solucoes_preservando_o_um
