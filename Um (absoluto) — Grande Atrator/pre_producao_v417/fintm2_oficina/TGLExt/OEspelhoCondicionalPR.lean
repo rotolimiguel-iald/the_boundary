@@ -198,7 +198,8 @@ theorem espelho_preserva_sat {φ : PRCNF} {C : PRClause} {ω : PAssign}
     cases hC : evalPRClause τ C with
     | true =>
       refine ⟨τ, ?_⟩
-      simp [evalPRCNF, hC, hφ]
+      show (evalPRClause τ C && evalPRCNF τ φ) = true
+      rw [hC, hφ] <;> rfl
     | false =>
       have hcond : evalPRCNF τ (condBranch φ C) = true := by
         rw [evalPRCNF, List.all_eq_true]
@@ -217,8 +218,9 @@ theorem espelho_preserva_sat {φ : PRCNF} {C : PRClause} {ω : PAssign}
       refine ⟨override τ ω, ?_⟩
       rw [evalPRCNF, List.all_eq_true]
       intro c hc
-      rcases List.mem_cons.mp hc with rfl | hmem
-      · exact evalPRClause_override_of_satBy τ ω C hE.inverte_paridade
+      rcases List.mem_cons.mp hc with hcC | hmem
+      · rw [hcC]
+        exact evalPRClause_override_of_satBy τ ω C hE.inverte_paridade
       · rcases hE.fecha_fronteira c hmem with hsat | hrup
         · exact evalPRClause_override_of_satBy τ ω c hsat
         · exact evalPRClause_override_of_reduce τ ω c (rup_sound hrup τ hcond)
@@ -252,7 +254,8 @@ theorem cadeia_espelhos_implica_unsat {φ : PRCNF} (h : CadeiaEspelhos φ) :
     apply ih
     refine ⟨τ, ?_⟩
     have hC := rup_sound hrup τ hφ
-    simp [evalPRCNF, hC, hφ]
+    show (evalPRClause τ _ && evalPRCNF τ _) = true
+    rw [hC, hφ] <;> rfl
   | passo_espelho hE _ ih =>
     intro hsat
     exact ih ((espelho_preserva_sat hE).mp hsat)
