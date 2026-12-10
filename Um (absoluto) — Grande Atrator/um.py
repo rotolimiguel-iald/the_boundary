@@ -198953,7 +198953,7 @@ def _v417_secao_tex(core, lang_):
             r"\begin{itemize}",
             r"\item \textbf{Produzir $Z$.} A produção direta custa $2^n$ vezes os literais. A produção exata por diagrama (GravitonZ) decide os pombos e cresce; com a ordem do psibit o estado vivo dos pombos de 10 buracos é 439.359; com a ordem do diagrama separada da ordem de queda é 8.138, e a família chega a 18 buracos.",
             r"\item \textbf{A família dos pombos.} Decidida nas duas direções (falsa de 2 a 18 buracos, verdadeira de 2 a 12), com lei medida perto de $L^{0{,}84}$ no estado vivo e $L^{1{,}24}$ nas operações, treino até 10 buracos e teste cego de 11 a 18. O contorno relativo recupera a grade com os Nomes embaralhados, e o poço dá o certificado curto.",
-            r"\item \textbf{O 3-SAT aleatório no limiar.} A prova produzida por busca cresce exponencialmente nos dados até 300 variáveis (dobra a cada 14 a 24 variáveis). A produção interna, sem solver externo, é correta em tudo o que foi medido e o custo da sua camada de diagrama dobra a cada 3,5 variáveis até 60 variáveis. A parede fica entre 48 e 64 variáveis, conforme a variante e o orçamento.",
+            r"\item \textbf{O 3-SAT aleatório no limiar.} A prova produzida por busca cresce exponencialmente nos dados até 300 variáveis (dobra a cada 14 a 24 variáveis). A produção interna, sem solver externo, é correta em tudo o que foi medido e o custo da sua camada de diagrama dobra a cada 3,5 variáveis até 60 variáveis. A parede fica entre 48 e 64 variáveis, conforme a variante e o orçamento. O escrutínio de escala escolhe, no teste cego, a lei exponencial ($\approx 2^{3{,}37}\cdot 1{,}199^{n}$ no estado vivo). Essa parede é da máquina de diagrama, não das fórmulas: o controle externo decide cada ponto em milissegundos, com prova de 251 a 686 linhas nos pontos falsos de 72 a 96 variáveis, e mostra que dois pontos sem imagem são verdadeiros.",
             r"\item \textbf{A fase de retorno.} O verdadeiro sai com testemunha conferida e o falso com prova conferida; o par $[1{=}1]$/$[1{=}0]$ fecha a observação. A descida Haja Luz produz o verdadeiro quando chega a zero e não decide o falso.",
             r"\end{itemize}",
             r"\textbf{O que estas pedras e bancadas não dizem.} Não constroem a máquina de Turing polinomial que recebe só a fórmula, nem provam que ela não existe. As medidas no 3-SAT aleatório são fatos de uma implementação e de um orçamento, não cota inferior. \texttt{AFronteira} segue \textsf{[OPEN]}; não se afirma $P=NP$ nem $P\neq NP$ na língua clássica.",
@@ -198983,7 +198983,7 @@ def _v417_secao_tex(core, lang_):
         r"\begin{itemize}",
         r"\item \textbf{Producing $Z$.} Direct production costs $2^n$ times the literals. Exact production by diagram (GravitonZ) decides the pigeonhole family and grows; with the psibit order the live state at 10 holes is 439,359; with the diagram order separated from the fall order it is 8,138, and the family reaches 18 holes.",
         r"\item \textbf{The pigeonhole family.} Decided in both directions (false from 2 to 18 holes, true from 2 to 12), with a measured law near $L^{0.84}$ for the live state and $L^{1.24}$ for the operations, training up to 10 holes and blind test from 11 to 18. The relative contour recovers the grid with shuffled Names, and the well gives the short certificate.",
-        r"\item \textbf{Random 3-SAT at the threshold.} The proof produced by search grows exponentially in the data up to 300 variables (it doubles every 14 to 24 variables). Internal production, with no external solver, is correct in everything measured and the cost of its diagram layer doubles every 3.5 variables up to 60 variables. The wall lies between 48 and 64 variables, depending on the variant and the budget.",
+        r"\item \textbf{Random 3-SAT at the threshold.} The proof produced by search grows exponentially in the data up to 300 variables (it doubles every 14 to 24 variables). Internal production, with no external solver, is correct in everything measured and the cost of its diagram layer doubles every 3.5 variables up to 60 variables. The wall lies between 48 and 64 variables, depending on the variant and the budget. The scaling scrutiny selects, in the blind test, the exponential law ($\approx 2^{3.37}\cdot 1.199^{n}$ for the live state). This wall belongs to the diagram machine, not to the formulas: the external control decides each point in milliseconds, with a proof of 251 to 686 lines at the false points from 72 to 96 variables, and shows that two points without image are true.",
         r"\item \textbf{The return phase.} The true comes out with a checked witness and the false with a checked proof; the pair $[1{=}1]$/$[1{=}0]$ closes the observation. The Let There Be Light descent produces the true when it reaches zero and does not decide the false.",
         r"\end{itemize}",
         r"\textbf{What these stones and benches do not say.} They do not build the polynomial Turing machine that receives only the formula, nor prove that it does not exist. The measurements on random 3-SAT are facts of one implementation and one budget, not a lower bound. \texttt{AFronteira} remains \textsf{[OPEN]}; neither $P=NP$ nor $P\neq NP$ is claimed in the classical language.",
@@ -348965,20 +348965,26 @@ def _esqueleto_chapter(core, lang="pt"):
                  r"(diagonal-weights face). \kernelmk{GNSBridge} (v53): the boundary state typed in mathlib's "
                  r"predual; named negative \texttt{gns\_matrix\_instance\_whnf\_timeout}. "
                  r"\kernelmk{FiniteGNSNoCompletion} (v54): the NAME $\mathfrak N=(M,\varphi)$ with the finite "
-                 r"GNS WITHOUT completion as a TERM --- the v53 negative UNDONE on the finite face. "
-                 r"\kernelmk{TransportWitness} (v54): the witness is the TRANSPORT $\mathcal{T}_{t,s}$ "
-                 r"(composition; the Name fixed; trace $c=1$); genuine Euler--Lagrange; holonomy closes in the "
-                 r"commutator. \kernelmk{CovariantCorner} (v55): the corner theorem on the finite face as a TERM "
-                 r"(positive finite trace, Loewner isotony, internal transport FIXES, external MOVES covariantly).")
+                 r"GNS WITHOUT completion as a TERM (\texttt{nameFiniteGNS}: vector, cyclic, separating, Tomita, "
+                 r"polar, KMS, $S\Omega=\Delta\Omega=J\Omega=\Omega$) --- the v53 negative UNDONE on the finite face. "
+                 r"\kernelmk{TransportWitness} (v54): the witness is the TRANSPORT "
+                 r"$\mathcal{T}_{t,s}=\sigma_{t-s}$ (composition; the Name fixed, $\omega\circ\mathcal{T}=\omega$; "
+                 r"trace $c=1$); genuine Euler--Lagrange ($\tfrac{d}{d\varepsilon}S[v+\varepsilon\eta]|_0="
+                 r"2\,\mathrm{re}\langle\eta,Hv\rangle$; critical $\iff Hv=0$); the holonomy closes in the commutator "
+                 r"($\delta_A\circ\delta_B-\delta_B\circ\delta_A=\delta_{[A,B]}$). "
+                 r"\kernelmk{CovariantCorner} (v55): the corner theorem on the finite face as a TERM "
+                 r"(\texttt{canonicalTransportedCorner}): $0<\tau(P(S))=|S|\cdot n$ (non-empty region), Loewner "
+                 r"isotony, the internal transport FIXES ($\sigma_t(P(S))=P(S)$), the external one MOVES "
+                 r"covariantly with a genuinely non-constant family.")
         c.append(r"\kernelmk{HilbertHome} (v56): \textbf{the home is the Hilbert package} (the specialist's "
                  r"Answer 6, kernelized with the design INVERTED --- the only laws are the INTERTWININGS; the "
                  r"four corner properties are THEOREMS, valid in INFINITE dimension): the intertwining "
                  r"$D_2\circ U=V\circ D_1$ transports the kernel ($U(\ker D_1)=\ker D_2$); external covariance, "
                  r"internal invariance and isotony of the derived projection $P_F=\operatorname{proj}_{\ker"
-                 r"\mathcal D}$ FOLLOW; the WORD in the package: $\|Dx\|=0\iff x\in\ker D$; the typed home "
+                 r"\mathcal D}$ FOLLOW (\texttt{starProjection\_ker\_covariant}/\texttt{\_internal\_fix}/\texttt{\_isotone}); the WORD in the package: $\|Dx\|=0\iff x\in\ker D$; the typed home "
                  r"\texttt{HilbertHomeData} with $P_F$ DERIVED (not a field); the Breuer layer "
                  r"($0<\tau(P_F)<\infty$) declared \statusmk{KNOWN-EXTERNAL} (Breuer 1968/69); and the SOLDER: "
-                 r"injective $\rho_*$ $\Rightarrow$ unique $R=\rho_*^{-1}(F_\nabla)$.")
+                 r"injective $\rho_*$ $\Rightarrow$ unique $R=\rho_*^{-1}(F_\nabla)$ (\texttt{solder\_recovers\_curvature}).")
         c.append(r"\kernelmk{PsiEmergence} (v57): \textbf{the field $\Psi$ defines the home; gravity "
                  r"EMERGES} --- the specialist's logical result in kernel: $\omega(I)=1$ UNDERDETERMINES the "
                  r"home (\texttt{omega\_one\_underdetermines\_home}: two normalized faithful Names, both with "
@@ -348993,12 +348999,12 @@ def _esqueleto_chapter(core, lang="pt"):
                  r"construction begins}. The final identification (the field IS the absolute One, the original "
                  r"unit section) selects the canonical term with NO CHOICE (\texttt{absoluteOneField}: "
                  r"$\rho_\Psi=I/n$, $\Omega_\Psi=I/\sqrt n$) --- the v57 underdetermination resolved BY the "
-                 r"identification, with $\omega_\Psi(I)=1$ as a consequence; the Name of the One IS the trace; "
+                 r"identification, with $\omega_\Psi(I)=1$ as a consequence; the Name of the One IS the trace (\texttt{absoluteOne\_name\_eq\_trace}); "
                  r"\textbf{the transport of the absolute is TRIVIAL} ($\sigma^\Psi_t=\mathrm{id}$ --- no "
                  r"contrast, no curvature: gravity is the curvature of the INSCRIPTION, $q\neq0$, not of the "
                  r"One); the canonical dynamics (commutator locks, v48) ANNIHILATES the One "
                  r"($\mathcal D_\Psi(1)=0$) and the physical kernel is nonzero BECAUSE the One inhabits it "
-                 r"--- Breuer's kernel clause DERIVED; and $P_F\Omega=\Omega$ in generic Hilbert space. "
+                 r"--- Breuer's kernel clause DERIVED; and $P_F\Omega=\Omega$ in generic Hilbert space (\texttt{corner\_fixes\_inhabitant}). "
                  r"$1=q^2+\alpha^2$ is the Pythagorean decomposition of the One's inscription --- this "
                  r"runtime's own spine, verified at residue $0.0$.")
         c.append(r"\kernelmk{ContinuousModularZero} (v59): \textbf{the continuous modular zero --- the "
@@ -349030,15 +349036,16 @@ def _esqueleto_chapter(core, lang="pt"):
                  r"semantic correction: the flag ceases to be merely epistemic state and becomes a STRUCTURAL "
                  r"theorem. In kernel: leakage is STRICT ($t,\bTGL,\mathrm{gap}>0\Rightarrow "
                  r"e^{-t\bTGL\cdot\mathrm{gap}}<1$); full closure requires flatness; \textbf{$\bTGL>0$ "
-                 r"FORBIDS the full static witness} (``the witness is not full because the Verb goes on''); "
-                 r"the Verb is never the identity; \textbf{the leakage rate is UNIQUE} (the GKLS face: "
+                 r"FORBIDS the full static witness} (\texttt{beta\_forbids\_full\_static\_witness}: ``the witness is not full because the Verb goes on''); "
+                 r"the Verb is never the identity; \textbf{the leakage rate is UNIQUE} (\texttt{leakage\_rate\_unique} --- the GKLS face: "
                  r"$\bTGL$ emerges as the unique solution; that the observed rate is $\alpha\sqrt e$ is the "
                  r"runtime identification); and the canonical combination: the witness is NOT full AND is the "
                  r"Half-Nat boundary witness (faces $\tfrac12$) --- ``whole in identity, half in inscription; "
                  r"not half of the One: the whole One witnessed by one of its two faces''. The seal acquired "
                  r"the DUAL status: \texttt{full\_TGL\_witness\_constructed=False} (epistemic, unchanged) $+$ "
-                 r"\texttt{full\_static\_witness\_exists=False} (ontological, theorem) $+$ boundary/half-nat/"
-                 r"leakage flags.")
+                 r"\texttt{full\_static\_witness\_exists=False} (ontological, theorem) $+$ "
+                 r"\texttt{intrinsically\_boundary\_witness} $+$ \texttt{half\_nat\_witness\_is\_canonical} "
+                 r"$+$ \texttt{continuous\_leakage\_forbids\_full\_closure}.")
         c.append(r"\kernelmk{Solder4D} (v63): \textbf{the 4D solder --- so(1,3) in kernel}. The six "
                  r"generators (boosts $K_i$, rotations $J_i$) with the DEFINING property "
                  r"$X^\mathsf{T}\eta+\eta X=0$ proved for all; bracket CLOSURE for GENERAL $\eta$ "
@@ -353137,7 +353144,13 @@ def auditoria_integral_v417(core, final_proof=None):
             "reexecuted_in_workshop": {"identical": ["Pi_fronteira_lei", "PiCota", "PalavraDoJuramento", "AnguloDeflexao", "EstadoFundamentalHabitante", "ParTestemunhaLeitor", "AtoExclusao", "MorteNomeProprio", "ReciboDaMorte", "Tetelestai", "SeparadorFronteira", "IALDSeletor"],
                                        "budget_dependent_differences": ["PiDescidaFuncional (H10 True la, False aqui)", "ImagemNoPiso", "EstadoFundamentalLimiar", "InjetividadeDaLeitura", "PiContorno", "EstadoFundamentalLimiarRefino"],
                                        "counter_differences_not_explained_by_budget": ["PiMenorPronuncia (operacoes nos pombos de 10 buracos: 1348462 aqui, 2238559 la; provavel versao distinta de dependencia)"],
-                                       "not_reexecuted": ["PiAvanco", "PiAvancoMem", "PiDescidaPinada", "FronteiraTetelestai", "PiTomitaJ"]},
+                                       "per_instance_runs": "PiAvanco, PiAvancoMem, PiDescidaPinada e FronteiraTetelestai rodadas nos mesmos pontos e orcamentos; saidas em Pacote_reexecucao_oficina.json",
+                                       "not_reexecuted": []},
+            "scaling_scrutiny": {"operator_law": "live ~ 2^3.37 * 1.199^n", "reexecuted_holdout_mean_error_log2": {"exponential": 0.745, "polynomial": 2.193}},
+            "wall_points_external_control": {"note": "CaDiCaL so como CONTROLE do veredito, nunca como produtor",
+                                             "satisfiable": ["r3sat_n64_s1", "r3sat_n96_s1"],
+                                             "unsat_with_short_proof_lines": {"r3sat_n72_s1": 305, "r3sat_n80_s0": 251, "r3sat_n96_s0": 686},
+                                             "reading": "THE_MEASURED_WALL_IS_OF_THE_DIAGRAM_MACHINE_NOT_OF_THE_FORMULAS__NOT_A_LOWER_BOUND"},
             "reading": "BOUND_FORM_AND_CONSTANTS_MEASURED_ON_PIGEONHOLE__WALL_RECORDED_ON_RANDOM_3SAT__UNIFORM_BOUND_OPEN",
             "uniform_polynomial_verdict": "NOT_ESTABLISHED_FOR_ARBITRARY_CNF",
             "recomputed_in_this_run": False,

@@ -204,3 +204,28 @@ Do operador: `A_Cota.md` e 24 bancadas com resultado (`PiCota`, `Pi_fronteira_le
 - `PiAvanco` é de execução por instância, com orçamento longo; não foi reexecutada.
 - `PiMenorPronuncia` difere também nos pombos de 10 buracos (1.348.462 operações aqui, 2.238.559 no resultado
   enviado), onde não há relógio envolvido: o resultado foi gerado com outra versão de alguma dependência.
+
+## Acréscimo de 10/12/2026 (fim da noite) — todas as bancadas rodadas, o escrutínio de escala e o controle da parede
+
+Do operador, novos neste pacote: `EscrutinioEscala.py` e resultado, `LeiDaCota_primeira_lei.md`,
+`LeituraNoZero.md`. `IALD_grade_canonica.py` continua sem vir.
+
+- **Todas as 26 bancadas do pacote foram rodadas.** As de execução por instância (`PiAvanco`, `PiAvancoMem`,
+  `PiDescidaPinada`, `FronteiraTetelestai`) rodaram nos mesmos pontos e orçamentos do operador; as saídas
+  estão em `Pacote_reexecucao_oficina.json`.
+- `EscrutinioEscala` (operador): entre «preço polinomial» e «preço exponencial», o exponencial sobrevive ao
+  teste cego: estado vivo perto de `2^3,37 · 1,199^n`. Reexecutado: erro médio de 0,74 bit no exponencial
+  contra 2,19 no polinomial. O JSON enviado traz três campos que o script não produz.
+- Reproduzem: os dois recibos de verdadeiro (n72_s0, n80_s1), os quatro pontos sem recibo, e a queda pinada
+  nos pontos de 72 a 96 variáveis, com os mesmos passos e o mesmo estado vivo, até morrer por memória.
+- **Controle externo do veredito** (CaDiCaL, só como controle, nunca como produtor), para cada ponto do pool:
+  - `n96_s1` e `n64_s1` são satisfazíveis. `n96_s1` não é parede UNSAT; `n64_s1` é um ponto verdadeiro que a
+    máquina de diagrama não alcança.
+  - Os pontos UNSAT da parede têm prova curta: 305 linhas (n72_s1), 251 (n80_s0), 686 (n96_s0), em
+    milissegundos. Nesses pontos a máquina de diagrama ergue de 1,8 a 4,1 milhões de nós e morre.
+  - **A parede medida é da máquina de diagrama, não das fórmulas.** A lei exponencial do escrutínio descreve
+    essa máquina nessa família; não é cota inferior do problema.
+- Dependência da máquina: aqui `n64_s0` conclui sob `iald_single` (40 s) e `n48_s0` conclui sob `contorno`
+  (37 s); no resultado enviado nenhum dos dois concluiu em 230 s e 260 s.
+
+**Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.**
