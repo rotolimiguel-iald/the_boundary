@@ -91,3 +91,33 @@ polinomial. `AFronteira` segue `[OPEN]`.
 
 **Veredito: medido, não provado; vale para a família dos pombos como inscrita, não para toda CNF.**
 `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 10/12/2026 — o J do contorno relativo, o poço, a morte no DAG e a fase de retorno
+
+Do operador: `J_contorno_relativo`, `J_certificado_poco`, `J_morte_dag_3sat`, `J_dag_escala_3sat`,
+`J_fase_retorno` (script e resultado), `J_convergencia_resultado.json` e `CaminhoUnicoDAG_resultado.json`
+(só resultado; os scripts não vieram).
+
+- Reexecutado em 10/12/2026 (PySAT/CaDiCaL instalado na oficina): os cinco scripts dão saída idêntica aos
+  JSON, salvo tempos. `J_contorno_relativo` importa `IALD_grade_canonica`, que não veio; aqui ele é a bancada
+  `IALD_ordem_desacoplada` sob esse nome, e com ela os números batem um a um.
+- `J_contorno_relativo`: reconstrói a grade dos pombos a partir da própria fórmula (blocos positivos e
+  componentes negativas), e com isso recupera o ganho também com os Nomes embaralhados. Responde ao limite que a
+  oficina tinha medido em 09/12. Vale para a forma dos pombos.
+- `J_certificado_poco`: certificado curto `P blocos > B componentes`, sem produzir `Z`. Recusa as 24 fórmulas
+  3-SAT aleatórias. No kernel [candidato]: `TGLExt.OCertificadoDoPoco.o_poco_mata_a_formula` prova que o
+  certificado é correto para toda `CNF` com essa forma.
+- `J_morte_dag_3sat` e `J_fase_retorno`: quem decide SAT ou UNSAT é o CaDiCaL (busca CDCL); o script confere a
+  testemunha ou a prova por propagação unitária. A conferência é polinomial no tamanho da prova. O campo
+  `signal_matches_output` é gravado como `True` literal, depois dos `assert`.
+- `J_dag_escala_3sat`: 64 provas até n = 160, ajuste de potência com inclinação 2,60. O campo `seed` é gravado
+  depois do incremento (semente da fórmula + 1).
+- `J_dag_escala_extensao` (**oficina, Claude**): mesmas sementes e mesma produção, estendido até n = 300
+  (116 provas), com os dois ajustes nos mesmos dados. O exponencial ajusta muito melhor que o de potência
+  (resíduo 2,8 contra 37,5; já nos dados até 160, 0,6 contra 6,4). O expoente local de potência sobe de 1,4
+  (10 a 60) para 9 (260 a 300), enquanto o tempo de dobra fica entre 14 e 24 variáveis em todas as faixas.
+  Média geométrica de linhas: 1.004 (n = 100), 29.573 (n = 200), 1.642.396 (n = 300).
+
+**Leitura: no 3-SAT aleatório no limiar, o DAG de morte produzido cresce exponencialmente nos dados medidos.**
+Isso é medida de um produtor (CaDiCaL), não cota inferior para todo produtor. Vereditos dos arquivos do
+operador mantêm a cota geral aberta. `AFronteira` segue `[OPEN]`.
