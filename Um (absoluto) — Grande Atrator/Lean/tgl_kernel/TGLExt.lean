@@ -1527,3 +1527,4 @@ import TGLExt.ObstrucaoDinamicaResiduo
 import TGLExt.OConfinamentoAoResiduo
 import TGLExt.JonesTowerZ
 import TGLExt.ATorreDeJonesLeOConjunto
+import TGLExt.OCertificadoDoPoco

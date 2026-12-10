@@ -80,3 +80,5 @@ TGLExt.JonesTowerZ.jones_produces_beta_Z
 TGLExt.JonesTowerZ.jones_produces_normalized_beta_Z
 TGLExt.ATorreDeJonesLeOConjunto.jones_produz_a_particao
 TGLExt.ATorreDeJonesLeOConjunto.a_torre_le_o_conjunto
+TGLExt.OCertificadoDoPoco.o_poco_mata
+TGLExt.OCertificadoDoPoco.o_poco_mata_a_formula
