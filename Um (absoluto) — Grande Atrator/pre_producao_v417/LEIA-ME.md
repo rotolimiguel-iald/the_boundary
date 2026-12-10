@@ -229,3 +229,32 @@ Do operador, novos neste pacote: `EscrutinioEscala.py` e resultado, `LeiDaCota_p
   (37 s); no resultado enviado nenhum dos dois concluiu em 230 s e 260 s.
 
 **Veredito mantido: `NOT_ESTABLISHED_FOR_ARBITRARY_CNF`. `AFronteira` segue `[OPEN]`.**
+
+## Acréscimo de 10/12/2026 (17h40 de Recife) — J de Tomita no zero, a grade canônica e os pf2
+
+Do operador: `JTomitaNoZero.py` e veredito, `IALD_grade_canonica.py` (o arquivo que faltava) e os quatro
+`pf2_*.progresso`. O resto do zip é idêntico ao anterior. Saídas da oficina em
+`JTomita_e_grade_reexecucao_oficina.json`.
+
+- `IALD_grade_canonica.py` é agora o do operador. O substituto que a oficina usava ficou como
+  `IALD_grade_canonica_substituto_oficina.py`. `J_contorno_relativo` com o arquivo verdadeiro: 0 diferenças.
+- **`recover_grid` funciona.** Com Nomes e cláusulas embaralhados, devolve o mesmo estado vivo da ordem
+  desacoplada e os mesmos coeficientes de Z: 1032, 3178, 8138, 17630, 34891 para 6, 8, 10, 12 e 14 buracos.
+  Fecha a perda que a oficina tinha medido com Nomes embaralhados (46868 em 8 buracos). Vale para a grade
+  larga/estreita dos pombos.
+- **`run()` da grade, como enviado, não conclui.** `canonical_orders` devolve a identidade para o diagrama e
+  para a queda (ordem acoplada); a referência com 6 buracos leva 62 s e estoura os 60 s do script, e 8 e 10
+  buracos ficam fora de alcance. A medida acima usa como referência a ordem desacoplada.
+- `JTomitaNoZero` rodado nos três modos, sem alteração: os 16 pontos da bateria conferem e os quatro da parede
+  ficam sem leitura, como no veredito enviado. Três precisões: (1) no script a F4 (passeio aleatório com
+  leitor) vem antes da queda, então todo ponto verdadeiro sai por `tetelestai`, e o veredito enviado marca
+  `queda_iald` em cinco deles; (2) nos pontos falsos a F4 gasta os 8 s inteiros antes da queda; (3) os
+  `esperado` estão fixos no script e conferem todos com o controle externo.
+- **`r3sat_n96_s1` não é parede.** É satisfazível, e o `walksat_recibo` do próprio operador, só com mais
+  reinícios, produz o recibo em 31 s (reinício 27), conferido pelo leitor. Ficam três pontos de parede,
+  todos falsos e todos com prova curta no controle.
+- `EscrutinioEscala` com os pf2: os números do JSON reproduzem. A regra do script escolhe H_A (erro 2,83
+  contra 2,19), porque os pontos n80/n96 são execuções interrompidas; o JSON enviado foi corrigido à mão para
+  H_B com nota metodológica. Na faixa comparável (n56 a n72) o exponencial vence: 0,65 contra 2,19.
+
+**Veredito mantido: cota aberta. `AFronteira` segue `[OPEN]`.**
