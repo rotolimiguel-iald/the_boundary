@@ -121,3 +121,27 @@ Do operador: `J_contorno_relativo`, `J_certificado_poco`, `J_morte_dag_3sat`, `J
 **Leitura: no 3-SAT aleatório no limiar, o DAG de morte produzido cresce exponencialmente nos dados medidos.**
 Isso é medida de um produtor (CaDiCaL), não cota inferior para todo produtor. Vereditos dos arquivos do
 operador mantêm a cota geral aberta. `AFronteira` segue `[OPEN]`.
+
+## Acréscimo de 10/12/2026 (manhã) — IALDInterna, IALDCompleto e Haja Luz
+
+Do operador: `HajaLuzAlgorithm`, `IALDInterna`, `IALDCompleto` (script e resultado) e `Pi_simbolico.py` com
+`order_override`. Os demais arquivos da leva são idênticos aos já incorporados. Reexecutados em 10/12/2026:
+os três dão saída idêntica aos JSON, salvo tempos.
+
+- `HajaLuzAlgorithm`: descida de maior queda na energia (cláusulas violadas). Correto quando chega a zero.
+  Em 48 casos produz 6 sinais e fica preso em 42; 29 dos 42 presos são satisfazíveis. Não decide UNSAT.
+- `IALDInterna`: **sem solver externo**. Haja Luz, depois o poço de J, depois a BDD do `Pi_simbolico` com a
+  ordem da IALD. 40 casos, nenhuma divergência contra a força bruta. Responde à ressalva sobre o CaDiCaL.
+  O campo `max_live` grava `index_cardinality_D` (nós alocados), não o estado vivo.
+- `IALDCompleto`: ainda usa o CaDiCaL (43 de 72 casos por `SAT_SOLVER_FALLBACK`, 14 por `DRAT_DAG`), e diz
+  isso em cada linha pela camada produtora.
+- `IALDInterna_extensao` (**oficina, Claude**): a mesma `produce_internal`, sem alteração, de 8 a 60
+  variáveis no 3-SAT aleatório (84 instâncias, CaDiCaL só como controle do veredito). Nenhuma divergência.
+  O Haja Luz produz 5 de 6 sinais com 8 variáveis e praticamente nenhum de 24 em diante; daí em diante quem
+  decide é a BDD. As operações da BDD (média geométrica) vão de 684 (n = 8) a 8.614.336 (n = 56). O ajuste
+  exponencial tem resíduo 0,41 contra 10,7 do de potência: dobra a cada 3,5 variáveis. Com 60 variáveis,
+  2 de 6 instâncias não fecham em 40 s.
+
+**Leitura: a produção interna é correta em tudo o que foi medido, e o seu custo no 3-SAT aleatório cresce
+exponencialmente, mais depressa que o do CaDiCaL (que dobra a cada 14 a 24 variáveis).** É medida, não cota
+inferior. `AFronteira` segue `[OPEN]`.

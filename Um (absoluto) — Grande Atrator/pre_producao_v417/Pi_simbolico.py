@@ -150,9 +150,10 @@ def brute_force_sat(phi: CNF) -> bool:
     return False
 
 
-def pi_symbolic(phi: CNF, trace: bool = False) -> dict:
+def pi_symbolic(phi: CNF, trace: bool = False,
+                order_override: Sequence[int] | None = None) -> dict:
     t0 = time.perf_counter()
-    order = order_min_fill(phi)
+    order = tuple(order_override) if order_override is not None else order_min_fill(phi)
     B = BDD(order)
     pending = []
     for c in phi:
