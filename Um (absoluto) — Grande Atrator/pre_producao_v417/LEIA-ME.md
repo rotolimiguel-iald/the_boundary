@@ -287,3 +287,43 @@ Do operador: `FinTM2_IALD.lean`, `FinTM2_IALD_tracos.json`, `DoisZeros.md` (o re
   que as medidas mostram crescer exponencialmente; a F4 é passeio aleatório, e uma `FinTM2` é determinística.
 
 **`AFronteira` segue `[OPEN]`. O gate não se move.**
+
+## Acréscimo de 10/12/2026 (20h15 de Recife) — as máquinas FinTM2 escritas e a Camada 3
+
+Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2VerificadorCru`,
+`FinTM2PonteOutputsFunDe` (originais em `fintm2_como_enviado/`), `IALDInterna_Camada3_DAG_RUP.py`,
+`BateriaCDCL_vs_anterior.json`, `RELATORIO_v417_camada3_fintm2.md`.
+
+**No kernel (CI run 48664932579 verde: 24 módulos candidatos, 109 termos no trio, zero `sorry`).**
+
+- Os cinco módulos do operador entraram em `TGLExt`, com os ajustes necessários para compilar: campo `M`
+  trocado por `m` (o nome no Mathlib fixado); recorte da cópia do Verificador que vinha colada no topo do
+  `FinTM2Poco`; `Fintype` derivado; máquinas e alfabetos marcados redutíveis; instância do alfabeto de
+  entrada; passos fechados por redução definicional (o `simp` enviado parava antes); polinômios
+  `noncomputable`; três lemas de especificação do Verificador Cru reescritos; dois alfabetos
+  acrescentados a `outputsFun_integral_aberta`. Enunciados e programas das máquinas não mudaram.
+- O que as máquinas são: verificador de CNF já pareada com a testemunha (`L + 2` passos), contador do poço
+  (`2L + 3`), verificador de `(w, φ)` cru com índices unários (`L² + 4L + 4`). São máquinas de verdade,
+  com programa `TM2.Stmt` e cota provada. Todas recebem a testemunha ou o contorno já classificado;
+  nenhuma decide SAT sem testemunha.
+- Módulo da oficina `TGLExt.FinTM2ContratoDoMathlib`: a execução `HaltsInSteps` do operador é a iteração do
+  Mathlib (`haltsInSteps_itera`), a configuração inicial é a mesma (`initCfg_eq_initList`) e terminar em
+  `haltList` dá o contrato `TM2OutputsInTime` (`saida_no_contrato_do_mathlib`).
+- Diferença que fica: `PolyOutputs`/`TGLExt.OutputsFunDe` do operador não é o contrato que `AFronteira`
+  pede. Não exige terminar em `haltList` (registrador no estado inicial, pilhas de trabalho vazias), e as
+  três máquinas terminam com o registrador alterado. O nome `TGLExt.OutputsFunDe` é diferente de
+  `TGLExt.OZeroModularCustaUmPasso.OutputsFunDe`, que é o contrato do Mathlib.
+- Projeto de compilação rápida em `fintm2_oficina/` com o workflow `oficina-fintm2` (só nesta branch;
+  retirar antes de fundir).
+
+**Camada 3 (reexecutada, `Camada3_reexecucao_oficina.json`).**
+
+- `--selftest` e `--parede` idênticos ao relatório, com os mesmos sha256. Pool inteiro (22 pontos): zero
+  divergência contra o controle externo. Os quatro pontos de parede fecham sem solver externo.
+- É um CDCL próprio (1-UIP, EVSIDS, reinícios de Luby) com verificador RUP independente. Quem decide é o
+  CDCL.
+- Escala, medida da oficina na mesma família: média geométrica do DAG ativo nas UNSAT de 41 (n=50), 94,
+  286, 811, 2594, 7406 e 12462 (n=200). Dobra a cada 18 variáveis, aproximadamente. O relatório do
+  operador já reconhece esse piso.
+
+**`AFronteira` segue `[OPEN]`. O gate não se move.**
