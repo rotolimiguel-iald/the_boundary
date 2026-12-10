@@ -1538,3 +1538,5 @@ import TGLExt.FinTM2VerificadorCru
 import TGLExt.FinTM2PonteOutputsFunDe
 import TGLExt.FinTM2ContratoDoMathlib
 import TGLExt.OEspelhoCondicionalPR
+import TGLExt.OEspelhoNaFronteira
+import TGLExt.FinTM2VerificadorNoContrato
