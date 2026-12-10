@@ -1530,3 +1530,4 @@ import TGLExt.ATorreDeJonesLeOConjunto
 import TGLExt.OCertificadoDoPoco
 import TGLExt.PiIndexBoundFinTM2
 import TGLExt.APiSoFechaPelaMaquina
+import TGLExt.OZeroModularCustaUmPasso
