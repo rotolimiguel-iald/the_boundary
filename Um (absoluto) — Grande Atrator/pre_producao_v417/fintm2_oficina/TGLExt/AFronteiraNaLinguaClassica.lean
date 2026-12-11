@@ -42,4 +42,7 @@ def satisfazivel (f : List (List (ℕ × Bool))) : Prop := ∃ bs : List Bool, v
 open Classical in
 noncomputable def decideSAT (f : List (List (ℕ × Bool))) : Bool := decide (satisfazivel f)
 
+def AFronteira : Prop :=
+  Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida decideSAT)
+
 end TGLExt.AFronteiraNaLinguaClassica
