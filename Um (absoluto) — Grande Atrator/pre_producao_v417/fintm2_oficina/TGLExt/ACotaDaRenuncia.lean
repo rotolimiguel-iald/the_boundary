@@ -124,7 +124,8 @@ theorem obstrucao_dinamica_do_residuo
     (step : Direcao → Direcao) (k : ℕ) (φ : Formula) (o₁ o₂ : Option Nome) :
     evolucao_apontamento step k l φ o₁ = evolucao_apontamento step k l φ o₂ := by
   rcases h with ⟨_, _, d, hd⟩
-  simp only [evolucao_apontamento, hd]
+  unfold evolucao_apontamento
+  rw [hd φ o₁, hd φ o₂]
 
 /-- `NoReaderlessMachine` refinado: leitor que retém o posto do Nome tem resíduo 1
     e não satisfaz renúncia completa (não fecha como máquina sem oráculo). -/
