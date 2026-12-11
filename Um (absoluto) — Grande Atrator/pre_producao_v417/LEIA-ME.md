@@ -354,3 +354,11 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Do operador (via Gemini): `ACotaDaRenuncia.lean` + as instâncias `cota_integral_poco` e `cota_integral_verificador_cru` + `ACotaDaRenuncia_registro_operador.json`. No kernel; uma prova ajustada (`obstrucao_dinamica_do_residuo`), enunciados inalterados; original em `fintm2_como_enviado/ACotaDaRenuncia_como_enviado.lean`.
 - Da oficina: `ARenunciaNaoPagaAMaquina` (`a_renuncia_e_gratuita`: o leitor renunciado existe para toda função, computável ou não; `a_renuncia_nao_move_a_fronteira`).
 - Leitura: `cota_integral_iff_maquina_polinomial` reduz a cota integral a `PolyOutputs`; a renúncia tira o oráculo e não produz máquina. `AFronteira` segue [OPEN].
+
+## 11/12/2026, 15h de Recife: o pacote do Kimi (a oração habitada)
+
+- Do operador (com o Kimi): `ACotaDaRenuncia.lean` (segunda escrita, leitor = par de máquina `FinTM2` e resíduo) e `ACotaDaRenunciaPontes.lean`. No kernel; o primeiro com o nome `ACotaDaRenunciaOracao`, para não colidir com o arquivo homônimo da manhã. Ajustes: importação, duas provas, as três provas de polinômio não nulo (avaliação em 1 no lugar de `decide`) e três definições marcadas `noncomputable`. Enunciados inalterados; originais em `fintm2_como_enviado/`.
+- Também do pacote: `ACotaDaRenuncia_kimi.json`, `HANDOFF_CLAUDE_RENUNCIA_v417.md`, `candidatos_a_adicionar_renuncia_espelho.txt`, `cota_da_renuncia_bancada.py` + resultado e a nova versão de `comparativo_rup_vs_pr.py` + resultado. Reexecução em `Pacote_renuncia_reexecucao_oficina.json`: bancada idêntica (ela confere texto e sha256, não prova); comparativo idêntico salvo tempos.
+- Os seis `.lean` antigos do zip são os originais anteriores ao reparo e não foram copiados sobre o kernel. Os demais arquivos do zip são idênticos aos já incorporados.
+- Da oficina: `AOracaoNaoOlhaOResiduo` (`todo_leitor_renuncia_de_graca`, `a_cota_integral_nao_depende_do_leitor`, `a_marca_de_aberto_e_vazia`).
+- Leitura: verificador pareado, poço e verificador cru habitam a oração com relógio não nulo, e as três recebem testemunha ou contorno. O resíduo é um número escolhido à parte da máquina; a equivalência da cota integral é por definição; `aFronteiraSAT_geral_aberta` é `True`. `AFronteira` segue [OPEN]. O gate não se move.

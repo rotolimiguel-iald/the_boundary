@@ -72,7 +72,9 @@ def run():
            "AFronteira": "OPEN", "rows": rows}
     # resumo: PR acendeu? reduziu conflitos?
     acendeu = [r["label"] for r in rows
-               if (r["HIBRIDO"]["passos_pr"] or 0) > 0]
+               if (r["HIBRIDO"]["passos_pr"] or 0) > 0
+               or (r["HIBRIDO"]["passos_pr_fortalecimento"] or 0) > 0
+               or (r["HIBRIDO"]["passos_pr_cubo"] or 0) > 0]
     reduziu = [r["label"] for r in rows
                if r["HIBRIDO"]["conflitos"] < r["RUP"]["conflitos"]]
     out["resumo"] = {
