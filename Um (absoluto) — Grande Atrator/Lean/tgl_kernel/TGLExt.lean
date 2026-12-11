@@ -1545,3 +1545,6 @@ import TGLExt.OQueSeparaDaFronteira
 import TGLExt.ACotaDaRenuncia
 import TGLExt.ACotaDaRenunciaInstancias
 import TGLExt.ARenunciaNaoPagaAMaquina
+import TGLExt.ACotaDaRenunciaOracao
+import TGLExt.ACotaDaRenunciaPontes
+import TGLExt.AOracaoNaoOlhaOResiduo
