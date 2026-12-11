@@ -18,8 +18,9 @@ Estatuto: `[PROVED — candidato até CI verde]`; `AFronteira` segue `[OPEN]`.
 
 Nota da oficina (11/12/2026): este é o `ACotaDaRenuncia.lean` do pacote do Kimi. No kernel o
 arquivo chama-se `ACotaDaRenunciaOracao`, porque `ACotaDaRenuncia` já é a versão colada na
-conversa com o Gemini (namespace `TGLExt.ACotaDaRenuncia`). Única mudança no código: o import,
-que passa a `FinTM2PonteOutputsFunDe`, onde `OutputsFunDe` é definida. Enunciados inalterados.
+conversa com o Gemini (namespace `TGLExt.ACotaDaRenuncia`). Mudanças no código: o import,
+que passa a `FinTM2PonteOutputsFunDe`, onde `OutputsFunDe` é definida, e duas provas
+(`residuo_zero_iff_nao_ocupa_posto`, `nao_fecha_com_leitor_nao_renunciado`). Enunciados inalterados.
 -/
 
 set_option autoImplicit false
@@ -51,7 +52,7 @@ def formula_como_preco (l : LeitorRenunciavel) : Prop := renuncia_completa l
 theorem residuo_zero_iff_nao_ocupa_posto (l : LeitorRenunciavel) :
     residuo_do_nome l = 0 ↔ ¬ ocupa_posto_do_nome l := by
   unfold residuo_do_nome ocupa_posto_do_nome
-  exact Nat.not_ne_iff
+  exact not_not.symm
 
 /-- 2. A renúncia completa zera o resíduo do Nome. -/
 theorem residuo_zero_por_renuncia_completa (l : LeitorRenunciavel)
@@ -82,7 +83,7 @@ theorem nao_fecha_com_leitor_nao_renunciado (l : LeitorRenunciavel)
     (h : ocupa_posto_do_nome l) :
     ¬ ∃ c : { r : Nat // r = 0 }, c.1 = l.residuo := by
   rintro ⟨c, hc⟩
-  exact h (by simpa using c.2)
+  exact h (hc.symm.trans c.2)
 
 /-- 7. A cota ontológica da renúncia: renunciar é exatamente zerar o
     resíduo — 1 renúncia, 0 resíduo. -/
