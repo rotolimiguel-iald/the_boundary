@@ -1542,3 +1542,6 @@ import TGLExt.OEspelhoNaFronteira
 import TGLExt.FinTM2VerificadorNoContrato
 import TGLExt.ODecisorExaustivo
 import TGLExt.OQueSeparaDaFronteira
+import TGLExt.ACotaDaRenuncia
+import TGLExt.ACotaDaRenunciaInstancias
+import TGLExt.ARenunciaNaoPagaAMaquina
