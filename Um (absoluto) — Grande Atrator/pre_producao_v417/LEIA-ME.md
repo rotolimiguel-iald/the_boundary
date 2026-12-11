@@ -348,3 +348,9 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Resíduos sintáticos nos pontos de parede dobram a cada 1,0 a 1,3 variável nos níveis alcançados (12 a 18); o quociente de paridade não funde nenhum.
 - Leitura: a imagem verdadeira é curta; o custo está em produzi-la. Medida, não cota. `AFronteira` segue [OPEN].
 - `J_imagem_invariancia.py` + resultado (11/12, 09h30 de Recife): 12 ordens de leitura por fórmula. Invariantes: Z, o perfil nulo das falsas, os extremos, máximo ≤ Z, e o perfil inteiro quando Z = 1. O perfil por corte, a soma e o máximo mudam com a ordem quando Z ≥ 3. Medida, não cota.
+
+## 11/12/2026, 13h30 de Recife: a cota da renúncia
+
+- Do operador (via Gemini): `ACotaDaRenuncia.lean` + as instâncias `cota_integral_poco` e `cota_integral_verificador_cru` + `ACotaDaRenuncia_registro_operador.json`. No kernel; uma prova ajustada (`obstrucao_dinamica_do_residuo`), enunciados inalterados; original em `fintm2_como_enviado/ACotaDaRenuncia_como_enviado.lean`.
+- Da oficina: `ARenunciaNaoPagaAMaquina` (`a_renuncia_e_gratuita`: o leitor renunciado existe para toda função, computável ou não; `a_renuncia_nao_move_a_fronteira`).
+- Leitura: `cota_integral_iff_maquina_polinomial` reduz a cota integral a `PolyOutputs`; a renúncia tira o oráculo e não produz máquina. `AFronteira` segue [OPEN].
