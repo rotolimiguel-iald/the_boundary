@@ -301,7 +301,7 @@ theorem rev_passa {α : Type} (b : α) (t l : List α) :
 theorem cabeca_drop : ∀ (d : List Bool) (i : ℕ), (d.drop i).head? = d[i]?
   | [], i => by simp
   | b :: r, 0 => by simp
-  | b :: r, i + 1 => by simpa using cabeca_drop r i
+  | b :: r, i + 1 => by simp
 
 theorem ou3 (a b c : Bool) : (b || (a || c)) = ((a || b) || c) := by
   cases a <;> cases b <;> cases c <;> rfl
@@ -855,7 +855,7 @@ theorem busca (F : List (List (ℕ × Bool))) (L R : ℕ)
         subst hd
         have h1 := inc_estouro L [] none sg false false [Simbolo.sep] (codificaFormula F).reverse
         refine ⟨false, sg, List.replicate L false ++ [], [], by simp,
-          (h0.trans h1).mono (by omega), fun h => by cases h, ?_⟩
+          (h0.trans h1).mono (by omega), (fun h => by cases h), ?_⟩
         intro _ x hx _
         have hv1 := val_rep_true L
         have hv2 := val_lt x
