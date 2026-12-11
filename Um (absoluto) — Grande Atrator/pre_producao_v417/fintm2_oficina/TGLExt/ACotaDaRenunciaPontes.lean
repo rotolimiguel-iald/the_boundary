@@ -28,7 +28,7 @@ structure HabitanteDaOracao where
   nao_zero : p ≠ 0
 
 /-- Habitação da oração no Verificador: `p(X) = X + 2`, `1 ≤ n ≤ L + 2`. -/
-def oracao_habitada_verificador : HabitanteDaOracao :=
+noncomputable def oracao_habitada_verificador : HabitanteDaOracao :=
   { tm := finTM2_Verificador
     spec := verifSpec
     p := verifPoly
@@ -39,7 +39,7 @@ def oracao_habitada_verificador : HabitanteDaOracao :=
       norm_num [verifPoly] at h1 }
 
 /-- Habitação da oração no Poço: `p(X) = 2X + 3`, `1 ≤ n ≤ 2L + 3`. -/
-def oracao_habitada_poco : HabitanteDaOracao :=
+noncomputable def oracao_habitada_poco : HabitanteDaOracao :=
   { tm := finTM2_Poco
     spec := pocoSpec
     p := pocoPoly
@@ -51,7 +51,7 @@ def oracao_habitada_poco : HabitanteDaOracao :=
 
 /-- Habitação da oração no Verificador Cru: `p(X) = X² + 4X + 4`,
     `1 ≤ n ≤ L² + 4L + 4`. -/
-def oracao_habitada_verificador_cru : HabitanteDaOracao :=
+noncomputable def oracao_habitada_verificador_cru : HabitanteDaOracao :=
   { tm := finTM2_VerificadorCru
     spec := cruSpec
     p := cruPoly

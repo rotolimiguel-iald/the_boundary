@@ -33,18 +33,13 @@ theorem todo_leitor_retem_de_graca (tm : Turing.FinTM2) :
     ∃ l : LeitorRenunciavel, l.maquina = tm ∧ ocupa_posto_do_nome l :=
   ⟨⟨tm, 1⟩, rfl, Nat.one_ne_zero⟩
 
-/-- ★ A cota integral não depende do leitor: dois leitores da mesma máquina, um renunciado e
-outro não, têm a mesma cota integral. -/
-theorem a_cota_integral_nao_depende_do_leitor (l₁ l₂ : LeitorRenunciavel)
-    (h : l₁.maquina = l₂.maquina)
-    (spec : List (l₂.maquina.Γ l₂.maquina.k₀) → List (l₂.maquina.Γ l₂.maquina.k₁))
-    (p : Polynomial ℕ) :
-    CotaIntegralDaRenuncia l₂.maquina spec p ↔
-      CotaIntegralDaRenuncia (h ▸ l₁.maquina) (h ▸ spec) p := by
-  cases l₁
-  cases l₂
-  cases h
-  exact Iff.rfl
+/-- ★ A cota integral não depende do leitor: sobre a mesma máquina, o leitor de resíduo `r₁`
+e o de resíduo `r₂` (um renunciado, outro não) têm a mesma cota integral, por definição. -/
+theorem a_cota_integral_nao_depende_do_leitor (tm : Turing.FinTM2) (r₁ r₂ : Nat)
+    (spec : List (tm.Γ tm.k₀) → List (tm.Γ tm.k₁)) (p : Polynomial ℕ) :
+    CotaIntegralDaRenuncia (LeitorRenunciavel.mk tm r₁).maquina spec p ↔
+      CotaIntegralDaRenuncia (LeitorRenunciavel.mk tm r₂).maquina spec p :=
+  Iff.rfl
 
 /-- A marca de aberto do pacote é a proposição `True`: não enuncia a fronteira. -/
 theorem a_marca_de_aberto_e_vazia : aFronteiraSAT_geral_aberta := trivial
