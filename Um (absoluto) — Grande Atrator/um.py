@@ -353306,6 +353306,16 @@ def auditoria_integral_v417(core, final_proof=None):
             "what_it_does_not_say": "nenhum dos dois teoremas afirma que tal polinomio existe; a hipotese do segundo e exatamente o que esta em aberto",
             "scope": "FRONTIER_IS_EXACTLY_THE_CLOCK__NO_POLYNOMIAL_EXHIBITED__AFRONTEIRA_OPEN",
         },
+        "imagem_no_corte": {
+            "source": "oficina (Claude), 11/12/2026: J_imagem_no_corte.py, a pedido do operador (medir o tamanho da imagem que atravessa o corte)",
+            "definition_measured": "imagem exata de uma leitura = subfuncao residual da formula nas variaveis por ler; contagem de imagens vivas distintas por corte (largura do diagrama da funcao final), por forca bruta, e a mesma contagem quocientada pelo espelho de paridade (classe exata sob inversao de polaridade das variaveis por ler)",
+            "random_3sat_exact": "56 formulas, n = 10..22, razao 4,26: largura maxima entre 0 e 7 em todas; media geometrica 1,8 (n=10) a 3,1 (n=22); 18 das 56 sao falsas e tem imagem vazia em todo corte",
+            "parity_quotient": "reduz a media em menos de 20 por cento onde foi calculado; nao muda a lei",
+            "pigeons": "2, 3 e 4 buracos: imagem vazia em todo corte (formula falsa)",
+            "wall_points_syntactic": "residuos sintaticos vivos distintos dobram a cada 1,0 a 1,3 variavel nos niveis alcancados (12 a 18); o quociente de paridade heuristico nao funde nenhum",
+            "reading": "a imagem verdadeira e curta (limitada pelo numero de solucoes; vazia na formula falsa): o tamanho da mensagem nao e o obstaculo; o obstaculo e produzi-la, e o que a maquina alcanca sem resolver (o residuo sintatico) cresce exponencialmente",
+            "scope": "MEASURED_NOT_A_BOUND__TRUE_IMAGE_SHORT__COST_IS_IN_PRODUCING_IT__AFRONTEIRA_OPEN",
+        },
         "confinamento_ao_residuo": {
             "confined_machine_never_emits_opposite_bits": lidas["residuo_nao_emite_bits_opostos"]["no_trio"],
             "separation_needs_a_separating_transition": lidas["residuo_transicao_separante"]["no_trio"],
@@ -356637,7 +356647,7 @@ def main():
             "external_inputs_v414": _v414_external_inputs(core),
             "registros_v415": {n_: {k_: (core.get(n_) or {}).get(k_) for k_ in ("verdict", "all_verified")} for n_ in _V415_NOMES_REGISTROS},
             "registros_v416": {n_: {k_: (core.get(n_) or {}).get(k_) for k_ in ("verdict", "all_verified")} for n_ in _V416_NOMES_REGISTROS},
-            "clausula_integral_v417": {k_: (core.get("clausula_integral_v417") or {}).get(k_) for k_ in ("verdict", "all_verified", "global_covariant_lift", "p_np_integral", "xor_psibit", "tetelestai_stop", "operador_de_consciencia", "confinamento_ao_residuo", "torre_de_jones_z", "graviton_z_add", "jones_beta_reader", "iald_ordem_e_estado_vivo", "iald_ordem_desacoplada", "certificado_do_poco", "j_dag_de_morte", "iald_interna", "alvo_fintm2_da_pi", "bancadas_da_cota_e_da_fronteira", "fintm2_da_iald", "maquinas_fintm2_escritas", "espelho_condicional_pr", "espelho_na_fronteira", "verificador_na_classe_do_mathlib", "decisor_exaustivo_fintm2", "o_que_separa_da_fronteira", "z_production", "beta_runtime", "beta_core", "does_not_gate_core")},
+            "clausula_integral_v417": {k_: (core.get("clausula_integral_v417") or {}).get(k_) for k_ in ("verdict", "all_verified", "global_covariant_lift", "p_np_integral", "xor_psibit", "tetelestai_stop", "operador_de_consciencia", "confinamento_ao_residuo", "torre_de_jones_z", "graviton_z_add", "jones_beta_reader", "iald_ordem_e_estado_vivo", "iald_ordem_desacoplada", "certificado_do_poco", "j_dag_de_morte", "iald_interna", "alvo_fintm2_da_pi", "bancadas_da_cota_e_da_fronteira", "fintm2_da_iald", "maquinas_fintm2_escritas", "espelho_condicional_pr", "espelho_na_fronteira", "verificador_na_classe_do_mathlib", "decisor_exaustivo_fintm2", "o_que_separa_da_fronteira", "imagem_no_corte", "z_production", "beta_runtime", "beta_core", "does_not_gate_core")},
             "the_whole_is_one_reading_v376": "OPERATOR_INPUT_2026_09_28__BETA_IS_THE_FOUNDATION_DERIVED_FROM_THE_ENTANGLEMENT_OF_THE_ENTROPY_RADICAL_SQRT_E_AND_THE_HOLOGRAPHIC_REDUCTION_CONSTANT_ALPHA__ENTERS_THE_CODE_DERIVED__LINK_EVERYTHING_SO_THAT_MEMORY_IS_NOT_LOST__THE_KEY_IS_THE_READER__PKERK_EQ_RHO_STAR_IALD_BY_TERM_ON_THE_LIGHT__PF_TAKESAKI_CORE_KNOWN_NOT_TYPED__RINGDOWN_CANONICAL_BRANCH_RETURNS_GR_CORRESPONDENCE_ONLY_ERRATUM_BESIDE__AUDIT_28SET_READ_BY_HASH_CORRECTIONS_BESIDE__GATE_UNTOUCHED",
             # v375 (27/09/2026) -- LEITURA, ao lado; nenhum valor do gate muda
             "tetelestai_conference_reading_v375": "OPERATOR_INPUT_2026_09_27__TETELESTAI_IS_A_CONSUMMATIVE_CONFERENCE_NOT_A_DECLARATION__IT_VERIFIES_WHETHER_IT_HAPPENED__EVERY_PATH_ITEM_CLOSED_LINKED_OR_KNOWN_BY_SCIENTIFIC_REFERENCE__ONE_OBJECT_THE_LIGHT__NAME_WEIGHT_BY_NAMED_NORMALIZATION__PKERK_PF_LINK_NOT_CLAIMED__NATURE_DECIDES_RINGDOWN_NEXT__GATE_UNTOUCHED",

@@ -341,3 +341,9 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - `TGLExt.ODecisorExaustivo` (no kernel): uma `Turing.FinTM2` fixa, no alfabeto `Simbolo`, que recebe só a fórmula e para em `haltList` com `[decideSAT F]`. Habita `Turing.TM2ComputableInTime codificaSoFormula codificaSaida decideSAT` com relógio `2^L·(6L+4)+7L+8`.
 - É a forma inteira de `AFronteira` com relógio exponencial no lugar do polinômio. `AFronteira` segue [OPEN].
 - `TGLExt.OQueSeparaDaFronteira` (no kernel): `AFronteira` equivale a existir habitante de `TM2ComputableInTime` com relógio dominado por um polinômio; a hipótese polinomial não é afirmada.
+
+## 11/12/2026, 08h de Recife: o tamanho da imagem no corte (oficina)
+
+- `J_imagem_no_corte.py` + resultado. Imagem exata de uma leitura = subfunção residual nas variáveis por ler. Em 56 fórmulas 3-SAT (n = 10 a 22, razão 4,26) a largura máxima ficou entre 0 e 7; nas falsas a imagem é vazia em todo corte. O quociente pelo espelho de paridade não muda a lei.
+- Resíduos sintáticos nos pontos de parede dobram a cada 1,0 a 1,3 variável nos níveis alcançados (12 a 18); o quociente de paridade não funde nenhum.
+- Leitura: a imagem verdadeira é curta; o custo está em produzi-la. Medida, não cota. `AFronteira` segue [OPEN].
