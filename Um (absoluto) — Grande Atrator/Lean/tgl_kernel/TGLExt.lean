@@ -1541,3 +1541,4 @@ import TGLExt.OEspelhoCondicionalPR
 import TGLExt.OEspelhoNaFronteira
 import TGLExt.FinTM2VerificadorNoContrato
 import TGLExt.ODecisorExaustivo
+import TGLExt.OQueSeparaDaFronteira

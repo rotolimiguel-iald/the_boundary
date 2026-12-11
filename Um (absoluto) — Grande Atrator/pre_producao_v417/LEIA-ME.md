@@ -340,3 +340,4 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 
 - `TGLExt.ODecisorExaustivo` (no kernel): uma `Turing.FinTM2` fixa, no alfabeto `Simbolo`, que recebe só a fórmula e para em `haltList` com `[decideSAT F]`. Habita `Turing.TM2ComputableInTime codificaSoFormula codificaSaida decideSAT` com relógio `2^L·(6L+4)+7L+8`.
 - É a forma inteira de `AFronteira` com relógio exponencial no lugar do polinômio. `AFronteira` segue [OPEN].
+- `TGLExt.OQueSeparaDaFronteira` (no kernel): `AFronteira` equivale a existir habitante de `TM2ComputableInTime` com relógio dominado por um polinômio; a hipótese polinomial não é afirmada.
