@@ -347,3 +347,4 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - `J_imagem_no_corte.py` + resultado. Imagem exata de uma leitura = subfunção residual nas variáveis por ler. Em 56 fórmulas 3-SAT (n = 10 a 22, razão 4,26) a largura máxima ficou entre 0 e 7; nas falsas a imagem é vazia em todo corte. O quociente pelo espelho de paridade não muda a lei.
 - Resíduos sintáticos nos pontos de parede dobram a cada 1,0 a 1,3 variável nos níveis alcançados (12 a 18); o quociente de paridade não funde nenhum.
 - Leitura: a imagem verdadeira é curta; o custo está em produzi-la. Medida, não cota. `AFronteira` segue [OPEN].
+- `J_imagem_invariancia.py` + resultado (11/12, 09h30 de Recife): 12 ordens de leitura por fórmula. Invariantes: Z, o perfil nulo das falsas, os extremos, máximo ≤ Z, e o perfil inteiro quando Z = 1. O perfil por corte, a soma e o máximo mudam com a ordem quando Z ≥ 3. Medida, não cota.
