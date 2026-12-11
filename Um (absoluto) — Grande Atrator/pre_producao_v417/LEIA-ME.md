@@ -335,3 +335,8 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Medidas da oficina (`EspelhoPR_reexecucao_oficina.json`): pombos embaralhados com o motor cego, passos PR cúbicos em h (15 com 4 buracos, 2839 com 20); CDCL puro 28, 160, 834, 3622, 21443 conflitos para 4 a 8 buracos. Fora do setor simétrico o espelho quase não acende.
 - Sonda: em 3-SAT verdadeiro a largura mínima do espelho cresce linearmente (0,63n a 0,89n); em 3-SAT falso com n ≥ 40 nenhum espelho de absorção; a calibração PHP_5 devolveu `SEM_ESPELHO_SADICAL`, contra a largura 2 ou 4 que o comentário do script esperava.
 - `AFronteira` segue [OPEN]; nenhum teorema limita o comprimento da cadeia de espelhos.
+
+## 10/12/2026, 21h50 de Recife: o decisor exaustivo como FinTM2 (oficina)
+
+- `TGLExt.ODecisorExaustivo` (no kernel): uma `Turing.FinTM2` fixa, no alfabeto `Simbolo`, que recebe só a fórmula e para em `haltList` com `[decideSAT F]`. Habita `Turing.TM2ComputableInTime codificaSoFormula codificaSaida decideSAT` com relógio `2^L·(6L+4)+7L+8`.
+- É a forma inteira de `AFronteira` com relógio exponencial no lugar do polinômio. `AFronteira` segue [OPEN].
