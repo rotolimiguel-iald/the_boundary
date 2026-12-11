@@ -122,3 +122,12 @@ TGLExt.OEspelhoNaFronteira.na_face_falsa_nao_ha_espelho_sem_residuo
 TGLExt.verificadorLimpo_scan_halts
 TGLExt.verificadorLimpo_saida
 TGLExt.o_verificador_esta_na_classe_do_mathlib
+TGLExt.ODecisorExaustivo.varredura
+TGLExt.ODecisorExaustivo.busca
+TGLExt.ODecisorExaustivo.completa
+TGLExt.ODecisorExaustivo.execucao
+TGLExt.ODecisorExaustivo.decisor_saida
+TGLExt.ODecisorExaustivo.o_decisor_exaustivo_existe
+TGLExt.ODecisorExaustivo.decideSAT_e_tm2_computavel
+TGLExt.ODecisorExaustivo.o_relogio_do_decisor
+TGLExt.ODecisorExaustivo.o_relogio_passa_de_dois_a_L

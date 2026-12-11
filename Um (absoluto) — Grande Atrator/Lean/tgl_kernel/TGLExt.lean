@@ -1540,3 +1540,4 @@ import TGLExt.FinTM2ContratoDoMathlib
 import TGLExt.OEspelhoCondicionalPR
 import TGLExt.OEspelhoNaFronteira
 import TGLExt.FinTM2VerificadorNoContrato
+import TGLExt.ODecisorExaustivo
