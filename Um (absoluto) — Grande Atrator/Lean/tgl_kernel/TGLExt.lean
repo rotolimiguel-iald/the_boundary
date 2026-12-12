@@ -1551,3 +1551,5 @@ import TGLExt.AOracaoNaoOlhaOResiduo
 import TGLExt.FinTM2_IALD_Geral
 import TGLExt.AMaquinaGeralEOPoco
 import TGLExt.OSentidoConstroiONome
+import TGLExt.AOracaoEConjugacaoNoComutante
+import TGLExt.OEspelhoPreservaOSentido
