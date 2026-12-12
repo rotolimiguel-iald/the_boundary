@@ -377,3 +377,9 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Da oficina, no kernel: `AOracaoEConjugacaoNoComutante` (toda conjugação, a forma de `x ↦ JxJ`, é bijetora, preserva o Um, leva comutante em comutante e, por ser anti-linear, não é a identidade) e `OEspelhoPreservaOSentido` (nas fórmulas: o espelho de paridade é bijeção, o Nome conjugado lê a fórmula conjugada, `decideSAT` é invariante).
 - Bijetora ou injetiva: as duas leis valem nos dois sentidos da seta; o sentido, como mapa das fórmulas nos dois valores, é sobrejetor e não injetor; o Nome não é único. Bijetora é a conjugação.
 - Fora do kernel: que a fronteira seja fator III₁ com tal `J` (teoria modular, ausente do Mathlib). Nenhuma contagem de passos. Kernel candidato: 40 módulos, 190 termos. `AFronteira` segue [OPEN].
+
+## 12/12/2026, 21h de Recife: XOR como derivada e integral
+
+- Da oficina, no kernel: `OXorEDerivadaEIntegral`. Teorema fundamental discreto sobre 𝔽₂ (`derivada_da_soma`, `soma_da_derivada` com a borda `g 0`); a porta `(a, b) ↦ (a, a ⊕ b)` com matriz `M`, `M² = I`.
+- Correções ao texto recebido: integral e derivada não são a mesma operação; a diferença de Boole é nilpotente; `M` comuta com a conjugação do bit lido e não com a dos dois bits. O `J` usado é o espelho de paridade; a identificação com o `J` modular é analogia.
+- Kernel candidato: 41 módulos, 201 termos. `AFronteira` segue [OPEN].
