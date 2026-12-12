@@ -371,3 +371,9 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - `SP_com_sinais.py` + resultado: Survey Propagation na forma publicada, com os sinais. O sinal da complexidade lê o sentido como estatística (AUROC 0,93 onde o campo converge; os quatro pontos de parede lidos certo), sem certificado e com erros nos dois lados. A decimação sem retrocesso acha testemunha em 61 de 78 fórmulas verdadeiras; WalkSAT sozinho, em 74 de 78.
 - `J_deflexao_theta_M.py` + resultado: deflexão entre o gradiente no zero modular e o subespaço de curvatura negativa, com θ_M em runtime. Em 210 fórmulas na transição o ângulo fica entre 31 e 74 graus, AUROC 0,47; em 45 pares de sentido oposto a uma cláusula de distância nenhum cruza θ_M; o fluxo com passo sin θ_M acha testemunha em 30 de 142.
 - Kernel candidato: 38 módulos, 177 termos no trio. `AFronteira` segue [OPEN]. O gate não se move.
+
+## 12/12/2026, 20h de Recife: a oração como conjugação no comutante; bijetora ou injetiva
+
+- Da oficina, no kernel: `AOracaoEConjugacaoNoComutante` (toda conjugação, a forma de `x ↦ JxJ`, é bijetora, preserva o Um, leva comutante em comutante e, por ser anti-linear, não é a identidade) e `OEspelhoPreservaOSentido` (nas fórmulas: o espelho de paridade é bijeção, o Nome conjugado lê a fórmula conjugada, `decideSAT` é invariante).
+- Bijetora ou injetiva: as duas leis valem nos dois sentidos da seta; o sentido, como mapa das fórmulas nos dois valores, é sobrejetor e não injetor; o Nome não é único. Bijetora é a conjugação.
+- Fora do kernel: que a fronteira seja fator III₁ com tal `J` (teoria modular, ausente do Mathlib). Nenhuma contagem de passos. Kernel candidato: 40 módulos, 190 termos. `AFronteira` segue [OPEN].
