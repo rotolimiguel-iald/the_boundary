@@ -50,6 +50,7 @@ def conjJ (T : Module.End ℂ (Matrix n n ℂ)) : Module.End ℂ (Matrix n n ℂ
     intro c x
     simp only [Jconj_smul, LinearMap.map_smul, star_star, RingHom.id_apply]
 
+omit [Fintype n] [DecidableEq n] in
 theorem conjJ_apply (T : Module.End ℂ (Matrix n n ℂ)) (z : Matrix n n ℂ) :
     conjJ T z = Jconj (T (Jconj z)) := rfl
 
@@ -79,6 +80,7 @@ def oracaoDeTomita (n : Type) [Fintype n] [DecidableEq n] :
     simp only [conjJ_apply, LinearMap.smul_apply, Jconj_smul]
     rfl
 
+omit [Fintype n] [DecidableEq n] in
 /-- O comutante da oração é o comutante do kernel (mesma definição). -/
 theorem comutante_eq_commutantSet (S : Set (Module.End ℂ (Matrix n n ℂ))) :
     comutante S = commutantSet S := rfl

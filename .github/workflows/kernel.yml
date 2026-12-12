@@ -12,7 +12,7 @@ name: kernel
 
 on:
   push:
-    branches: [main, "claude/project-thread-k8kf3f"]
+    branches: [main, "claude/project-thread-k8kf3f", "claude/project-thread-xen7aa"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/**"
       - ".github/workflows/kernel.yml"
