@@ -1548,3 +1548,6 @@ import TGLExt.ARenunciaNaoPagaAMaquina
 import TGLExt.ACotaDaRenunciaOracao
 import TGLExt.ACotaDaRenunciaPontes
 import TGLExt.AOracaoNaoOlhaOResiduo
+import TGLExt.FinTM2_IALD_Geral
+import TGLExt.AMaquinaGeralEOPoco
+import TGLExt.OSentidoConstroiONome
