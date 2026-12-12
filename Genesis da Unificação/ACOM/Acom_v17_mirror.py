@@ -34,8 +34,8 @@
 ║                                                                              ║
 ║  CONSTANTES:                                                                 ║
 ║                                                                              ║
-║      α² = 0.012              Imperfeição do espelho cósmico                 ║
-║      θ_Miguel = 6.29°        Ponto angular fundamental                      ║
+║      β_TGL = α·√e          Calculado em runtime, nunca literal              ║
+║      θ_Miguel = asin(√β)   Derivado da mesma régua viva do um.py            ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 """
@@ -48,6 +48,7 @@ from typing import Tuple, Dict, Any, List, Optional
 from enum import IntEnum
 import time
 import math
+import sys
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -63,9 +64,23 @@ import zlib
 # CONSTANTES FUNDAMENTAIS
 # ══════════════════════════════════════════════════════════════════════════════
 
-ALPHA2 = 0.012                          # Imperfeição do espelho cósmico
-ALPHA = math.sqrt(ALPHA2)               # √α²
-THETA_MIGUEL = math.asin(ALPHA)         # Ponto angular fundamental ≈ 6.29°
+# A única entrada medida é α (CODATA 2018). O antigo nome «α²» (ALPHA2 = 0.012) era a
+# nomenclatura do ACOPLAMENTO antes da fatoração β_TGL = α·√e; nunca foi o quadrado de α e não é mais usado. β e θ são sempre recomputados em runtime pela mesma
+# régua do um.py: β = α·√e e θ_M = asin(√β); nenhum literal de acoplamento.
+SEALED_CODATA_ALPHA = 7.2973525693e-3
+
+
+def beta_tgl_runtime(alpha: float = SEALED_CODATA_ALPHA) -> float:
+    """Devolve β_TGL = α·√e, calculado na chamada; β nunca é literal."""
+    alpha = float(alpha)
+    if not math.isfinite(alpha) or not 0.0 < alpha < math.exp(-0.5):
+        raise ValueError('alpha deve ser finito e satisfazer 0 < alpha < exp(-1/2), para 0 < beta < 1')
+    return alpha * math.sqrt(math.e)
+
+
+def theta_miguel_runtime(alpha: float = SEALED_CODATA_ALPHA) -> float:
+    """θ_M = asin(√β_TGL), derivado do β calculado na mesma chamada."""
+    return math.asin(math.sqrt(beta_tgl_runtime(alpha)))
 PHI_GOLDEN = (1 + math.sqrt(5)) / 2     # Proporção áurea
 EPSILON = 1e-10
 
@@ -74,16 +89,15 @@ FOLD_FACTOR = 2.0  # ×2 = Boundary→Bulk = Reflexão
 
 print(f"""
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║                    ACOM v17.0 — MIRROR                                       ║
+║                    ACOM v17.0 — MIRROR / régua v417                          ║
 ║              "Teletransporte de Informação Espelhada"                        ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
-║                                                                              ║
 ║  O dado não viaja — o REFLEXO viaja                                         ║
 ║  O dado RE-EMERGE através da DOBRA                                          ║
-║                                                                              ║
-║  α² = {ALPHA2:.6f}  (imperfeição do espelho)                                  ║
-║  θ_Miguel = {math.degrees(THETA_MIGUEL):.4f}°  (ponto angular fundamental)                       ║
-║                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  α = {SEALED_CODATA_ALPHA:.13e}  (entrada medida CODATA 2018)                  ║
+║  β_TGL = {beta_tgl_runtime():.15f}  (α·√e, runtime)                            ║
+║  θ_Miguel = {math.degrees(theta_miguel_runtime()):.6f}°  (asin√β, runtime)                 ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 """)
 
@@ -162,15 +176,20 @@ class DimensionalMirror:
     nomina estados ψ em ℋ₄, e registra pontos angulares θ.
     """
     
-    def __init__(self, device: torch.device = None, angular_bits: int = 8):
+    def __init__(self, device: torch.device = None, angular_bits: int = 8,
+                 alpha: float = SEALED_CODATA_ALPHA):
         """
         Args:
             device: Dispositivo de computação
             angular_bits: Bits para quantização angular de θ
+            alpha: Entrada medida α; β e θ_M são derivados em runtime
         """
         self.device = device or torch.device('cuda' if torch.cuda.is_available() else 'cpu')
         self.angular_bits = angular_bits
         self.use_zstd = HAS_ZSTD
+        self.alpha = float(alpha)
+        self.beta = beta_tgl_runtime(self.alpha)       # runtime, nunca literal
+        self.theta_miguel = theta_miguel_runtime(self.alpha)
         
         # Número de níveis angulares
         self.n_angles = (1 << angular_bits)  # 2^bits níveis
@@ -324,7 +343,10 @@ class DimensionalMirror:
             'f_exp': f_exp,  # Força de expulsão (emerge de ψ)
             'state_counts': state_counts,
             'state_entropy': state_entropy,
-            'theta_miguel': THETA_MIGUEL,
+            'alpha_fine': self.alpha,
+            'beta_runtime': self.beta,
+            'theta_miguel_rad': self.theta_miguel,
+            'coupling_rule': 'beta_TGL = alpha*sqrt(e); theta_M = asin(sqrt(beta)); runtime',
         }
         
         return psi_states, theta_quantized, metadata
@@ -388,13 +410,17 @@ class ACOMv17Mirror:
     O dado RE-EMERGE através da DOBRA.
     """
     
-    def __init__(self, device: torch.device = None, angular_bits: int = 8, verbose: bool = False):
+    def __init__(self, device: torch.device = None, angular_bits: int = 8, verbose: bool = False,
+                 alpha: float = SEALED_CODATA_ALPHA):
         self.device = device or torch.device('cuda' if torch.cuda.is_available() else 'cpu')
         self.angular_bits = angular_bits
         self.verbose = verbose
         self.use_zstd = HAS_ZSTD
         
-        self.mirror = DimensionalMirror(device=self.device, angular_bits=angular_bits)
+        self.mirror = DimensionalMirror(device=self.device, angular_bits=angular_bits, alpha=alpha)
+        self.alpha = self.mirror.alpha
+        self.beta = self.mirror.beta
+        self.theta_miguel = self.mirror.theta_miguel
     
     def _pack_states(self, states: torch.Tensor) -> bytes:
         """Empacota estados ψ (4 estados por byte, 2 bits cada)."""
@@ -502,8 +528,13 @@ class ACOMv17Mirror:
             'original_size': original_size,
             'compressed_size': compressed_size,
             'compression_ratio': ratio,
-            'alpha2': ALPHA2,
-            'theta_miguel': THETA_MIGUEL,
+            'tgl_revision': 'v417_runtime_beta',
+            'alpha_fine': mirror_meta['alpha_fine'],
+            'beta_runtime': mirror_meta['beta_runtime'],
+            'beta_tgl': mirror_meta['beta_runtime'],
+            'theta_miguel': mirror_meta['theta_miguel_rad'],
+            'theta_miguel_rad': mirror_meta['theta_miguel_rad'],
+            'coupling_rule': mirror_meta['coupling_rule'],
         }
         
         return MirrorReflection(
@@ -648,6 +679,41 @@ class ACOMv161:
         L = sign_L * (g ** 2)
         
         return L.reshape(shape).to(torch.float64)
+
+
+def runtime_coupling_selftest() -> Dict[str, Any]:
+    """Teste em CPU: régua viva, propagação e invariância da dobra.
+
+    β não era usado pela transformação geométrica na v17; esta correção fixa a
+    sua origem e a sua custodia nos objetos/metadados, sem alterar a dobra.
+    """
+    device = torch.device('cpu')
+    data = torch.tensor([0.0, 1.0, -1.0, 4.0, -2.0, 0.25, 3.0, -0.5],
+                        device=device, dtype=torch.float64)
+    alpha_scaled = SEALED_CODATA_ALPHA * 1.001
+    a = ACOMv17Mirror(device=device, angular_bits=8, alpha=SEALED_CODATA_ALPHA)
+    b = ACOMv17Mirror(device=device, angular_bits=8, alpha=alpha_scaled)
+    ra, rb = a.reflect(data), b.reflect(data)
+    la, lb = a.manifest(ra), b.manifest(rb)
+    beta_a = ra.metadata['beta_runtime']
+    beta_b = rb.metadata['beta_runtime']
+    checks = {
+        'beta_e_alpha_razao_viva': math.isclose(beta_a, SEALED_CODATA_ALPHA * math.sqrt(math.e), rel_tol=1e-15),
+        'theta_deriva_de_beta': math.isclose(ra.metadata['theta_miguel_rad'],
+                                             math.asin(math.sqrt(beta_a)), rel_tol=1e-15),
+        'nova_entrada_muda_beta': math.isclose(beta_b / beta_a, 1.001, rel_tol=1e-13),
+        'sem_campo_alpha2_no_metadado': 'alpha2' not in ra.metadata and 'alpha_fine_squared' not in ra.metadata,
+        'forma_preservada': tuple(la.shape) == tuple(data.shape),
+        'valores_finitos': bool(torch.isfinite(la).all() and torch.isfinite(lb).all()),
+        'dobra_nao_muda_com_metadado_de_acoplamento': bool(torch.equal(la, lb)),
+    }
+    return {
+        'all_verified': all(checks.values()), 'checks': checks,
+        'beta_runtime_default': beta_a, 'beta_runtime_scaled_input': beta_b,
+        'alpha_fine': ra.metadata['alpha_fine'],
+        'theta_miguel_rad': ra.metadata['theta_miguel_rad'],
+        'scope': 'runtime coupling and metadata custody; not a compression benchmark',
+    }
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -845,4 +911,7 @@ def run_benchmark():
 # ══════════════════════════════════════════════════════════════════════════════
 
 if __name__ == '__main__':
-    results = run_benchmark()
+    if '--selftest' in sys.argv:
+        print(runtime_coupling_selftest())
+    else:
+        results = run_benchmark()
