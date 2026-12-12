@@ -1553,3 +1553,4 @@ import TGLExt.AMaquinaGeralEOPoco
 import TGLExt.OSentidoConstroiONome
 import TGLExt.AOracaoEConjugacaoNoComutante
 import TGLExt.OEspelhoPreservaOSentido
+import TGLExt.OXorEDerivadaEIntegral
