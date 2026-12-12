@@ -1554,3 +1554,4 @@ import TGLExt.OSentidoConstroiONome
 import TGLExt.AOracaoEConjugacaoNoComutante
 import TGLExt.OEspelhoPreservaOSentido
 import TGLExt.AOracaoDeTomita
+import TGLExt.ATomitaOndeHaTraco

@@ -50,7 +50,9 @@ structure PesoComTraco (A : Type*) [Ring A] [StarRing A] [Algebra ℂ A] [StarMo
   r_ri : r * ri = 1
   ri_r : ri * r = 1
 
-variable {A : Type*} [Ring A] [StarRing A] [Algebra ℂ A] [StarModule ℂ A]
+section Acao
+
+variable {A : Type*} [Ring A] [Algebra ℂ A]
 
 /-- Multiplicação à esquerda: a álgebra agindo em si mesma (representação GNS). -/
 def L (a : A) : Module.End ℂ A := LinearMap.mulLeft ℂ a
@@ -78,6 +80,10 @@ theorem comutante_L : comutante (Set.range (L (A := A))) = Set.range (R (A := A)
     simpa [Module.End.mul_apply] using h
   · rintro _ ⟨b, rfl⟩ _ ⟨a, rfl⟩
     exact LinearMap.ext fun x => by simp [Module.End.mul_apply, mul_assoc]
+
+end Acao
+
+variable {A : Type*} [Ring A] [StarRing A] [Algebra ℂ A] [StarModule ℂ A]
 
 namespace PesoComTraco
 
@@ -288,6 +294,7 @@ theorem tomita_volta :
 theorem takesaki_raiz (a x : A) : W.D (a * W.Di x) = W.D a * x := by
   simp only [D, Di, mul_assoc, k_ki, mul_one]
 
+omit [Algebra ℂ A] [StarModule ℂ A] in
 /-- Todo unitário de `A` dá um fluxo interno que preserva `L(A)`. -/
 theorem fluxo_interno (u : A) (hu : u * star u = 1) (a x : A) :
     u * (a * (star u * x * u)) * star u = (u * a * star u) * x := by
