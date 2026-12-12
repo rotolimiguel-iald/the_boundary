@@ -362,3 +362,12 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Os seis `.lean` antigos do zip são os originais anteriores ao reparo e não foram copiados sobre o kernel. Os demais arquivos do zip são idênticos aos já incorporados.
 - Da oficina: `AOracaoNaoOlhaOResiduo` (`todo_leitor_renuncia_de_graca`, `a_cota_integral_nao_depende_do_leitor`, `a_marca_de_aberto_e_vazia`).
 - Leitura: verificador pareado, poço e verificador cru habitam a oração com relógio não nulo, e as três recebem testemunha ou contorno. O resíduo é um número escolhido à parte da máquina; a equivalência da cota integral é por definição; `aFronteiraSAT_geral_aberta` é `True`. `AFronteira` segue [OPEN]. O gate não se move.
+
+## 12/12/2026, 12h de Recife: o sentido, o campo e a máquina geral
+
+- Do operador (com o Kimi): `FinTM2_IALD_Geral.lean`, `SurveyPropagation.py` + resultado e `espectro_gradiente_negativo_resultado.json` (sem o script). Reexecução em `Pacote_sentido_reexecucao_oficina.json`: o SP do pacote sai idêntico; o espectro não é reexecutável.
+- `FinTM2_IALD_Geral` no kernel com reparos declarados no cabeçalho (campo `m`; `outputsFun_IALD_geral` não tipava e recebeu a codificação `cod` como parâmetro). Original em `fintm2_como_enviado/`.
+- Da oficina, no kernel: `AMaquinaGeralEOPoco` (a máquina geral é a do poço; se decidisse SAT por uma codificação, o sentido já estaria na codificação) e `OSentidoConstroiONome` (autoredutibilidade: `n` perguntas ao sentido escrevem a testemunha).
+- `SP_com_sinais.py` + resultado: Survey Propagation na forma publicada, com os sinais. O sinal da complexidade lê o sentido como estatística (AUROC 0,93 onde o campo converge; os quatro pontos de parede lidos certo), sem certificado e com erros nos dois lados. A decimação sem retrocesso acha testemunha em 61 de 78 fórmulas verdadeiras; WalkSAT sozinho, em 74 de 78.
+- `J_deflexao_theta_M.py` + resultado: deflexão entre o gradiente no zero modular e o subespaço de curvatura negativa, com θ_M em runtime. Em 210 fórmulas na transição o ângulo fica entre 31 e 74 graus, AUROC 0,47; em 45 pares de sentido oposto a uma cláusula de distância nenhum cruza θ_M; o fluxo com passo sin θ_M acha testemunha em 30 de 142.
+- Kernel candidato: 38 módulos, 177 termos no trio. `AFronteira` segue [OPEN]. O gate não se move.
