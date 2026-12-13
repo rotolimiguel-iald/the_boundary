@@ -37,3 +37,31 @@ jobs:
             lake build "$m" >/dev/null 2>&1 && echo "RESULT $m OK" || { echo "RESULT $m FAIL"; rc=1; }
           done
           exit $rc
+      - name: Audit the axioms of the Tomita candidates (workshop)
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/pre_producao_v417/tomita_oficina"
+        run: |
+          { echo "import TGLExt.AOracaoDeTomita"; echo "import TGLExt.ATomitaOndeHaTraco"; echo "import TGLExt.ADensidadeMoraNaAlgebra"; echo; sed 's/^/#print axioms /' candidatos_tomita.txt; } > AuditTomita.lean
+          lake env lean AuditTomita.lean > audit_tomita.txt 2>&1 || { echo "lake env lean FAILED"; tail -50 audit_tomita.txt; exit 1; }
+          python3 - <<'PY'
+          import re, sys
+          want = [l.strip() for l in open("candidatos_tomita.txt", encoding="utf-8") if l.strip()]
+          txt = open("audit_tomita.txt", encoding="utf-8", errors="replace").read()
+          TRIO = {"propext", "Classical.choice", "Quot.sound"}
+          got = {}
+          for m in re.finditer(r"'(.+?)' depends on axioms: \[([^\]]*)\]", txt):
+              got[m.group(1)] = [a.strip() for a in m.group(2).split(",") if a.strip()]
+          for m in re.finditer(r"'(.+?)' does not depend on any axioms", txt):
+              got[m.group(1)] = []
+          missing = sorted(set(want) - set(got))
+          dirty = {k: v for k, v in got.items() if not set(v) <= TRIO}
+          errors = [l for l in txt.splitlines() if re.match(r"^\S+\.lean:\d+:\d+: error", l) or "unknown constant" in l or "unknown identifier" in l]
+          print("candidates ........", len(want))
+          print("audited here ......", len(got))
+          print("missing ...........", missing)
+          print("outside the trio ..", dirty)
+          print("lean errors .......", errors[:5])
+          ok = not missing and not dirty and not errors
+          print("VERDICT:", "TOMITA_CANDIDATES_AXIOMS_IN_THE_TRIO" if ok else "FAILED")
+          sys.exit(0 if ok else 1)
+          PY
