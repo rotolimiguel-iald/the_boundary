@@ -45,7 +45,7 @@ theorem raiz_mem (M : StarSubalgebra ℂ (Matrix n n ℂ)) {a : Matrix n n ℂ} 
     (hpos : 0 ≤ a) : CFC.sqrt a ∈ M := by
   haveI : IsClosed (M : Set (Matrix n n ℂ)) := subalgebra_fechada M
   rw [CFC.sqrt_eq_real_sqrt a hpos]
-  exact cfc_mem (𝕜' := ℂ) Real.sqrt ha
+  exact cfcₙ_mem (𝕜' := ℂ) Real.sqrt ha
 
 /-- A inversa de um elemento positivo-definido de `M` está em `M`. -/
 theorem inversa_mem (M : StarSubalgebra ℂ (Matrix n n ℂ)) {a : Matrix n n ℂ} (ha : a ∈ M)
