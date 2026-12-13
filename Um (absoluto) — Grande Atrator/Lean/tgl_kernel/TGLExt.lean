@@ -1556,3 +1556,4 @@ import TGLExt.OEspelhoPreservaOSentido
 import TGLExt.AOracaoDeTomita
 import TGLExt.ATomitaOndeHaTraco
 import TGLExt.OXorEDerivadaEIntegral
+import TGLExt.ADensidadeMoraNaAlgebra
