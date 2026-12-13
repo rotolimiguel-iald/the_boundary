@@ -1559,3 +1559,5 @@ import TGLExt.OXorEDerivadaEIntegral
 import TGLExt.ADensidadeMoraNaAlgebra
 import TGLExt.ARaizDaDensidadeMoraNaAlgebra
 import TGLExt.ADensidadeDoEstadoFielEPositiva
+import TGLExt.OTransporteDaOracao
+import TGLExt.ATomitaFinitoGeral
