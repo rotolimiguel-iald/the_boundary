@@ -1555,3 +1555,4 @@ import TGLExt.AOracaoEConjugacaoNoComutante
 import TGLExt.OEspelhoPreservaOSentido
 import TGLExt.AOracaoDeTomita
 import TGLExt.ATomitaOndeHaTraco
+import TGLExt.OXorEDerivadaEIntegral
