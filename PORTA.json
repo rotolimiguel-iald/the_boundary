@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.24718254",
-  "gerado_utc": "2026-12-01T14:58:38Z",
+  "gerado_utc": "2026-12-13T22:06:51Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -106,6 +106,16 @@
       "canonico_url": null,
       "comando": null,
       "total_arquivos": 1
+    },
+    {
+      "nome": "LEITURA",
+      "id": "LEITURA",
+      "titulo": "LEITURA",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.json",
+      "canonico_url": null,
+      "comando": null,
+      "total_arquivos": 276
     },
     {
       "nome": "cache",
@@ -246,8 +256,8 @@
       "papel": "resultado selado",
       "descricao": "O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-      "sha256_16": "2e1686d5ecd231c4",
-      "bytes": 2458
+      "sha256_16": "58547415f33b6125",
+      "bytes": 2595
     },
     {
       "nome": "PRIMORDIAL.json",
@@ -262,8 +272,8 @@
       "papel": "documento",
       "descricao": "A PAGINA DE FRENTE, gerada por script (tools/custodia_g1/readme_pinado.py a partir de PRIMORDIAL.json, pinado por PINO_README.json; antes tools/gerar_readme_frente.py, 11/09/2026): o selo, reproduzir em tres comandos, as portas, os tres artigos, a ordem de leitura, abstract, citar, licenca, autor -- <= 40 KB; o atlas completo esta em LEDGER.md",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-      "sha256_16": "669b7806d4e63726",
-      "bytes": 44422
+      "sha256_16": "158c66c5cc00ff55",
+      "bytes": 70868
     },
     {
       "nome": "REGISTRO_FASE9_V2.md",
@@ -429,6 +439,114 @@
       "pasta": "Genesis da Unificação/Validacao_cosmologica",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.json",
+      "total_arquivos": 11
+    },
+    {
+      "pasta": "LEITURA",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.json",
+      "total_arquivos": 276
+    },
+    {
+      "pasta": "LEITURA/avancos",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.json",
+      "total_arquivos": 9
+    },
+    {
+      "pasta": "LEITURA/teoremas",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.json",
+      "total_arquivos": 150
+    },
+    {
+      "pasta": "LEITURA/teoremas/enunciados",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.json",
+      "total_arquivos": 138
+    },
+    {
+      "pasta": "LEITURA/teoremas/modulos",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.json",
+      "total_arquivos": 11
+    },
+    {
+      "pasta": "LEITURA/textos",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.json",
+      "total_arquivos": 115
+    },
+    {
+      "pasta": "LEITURA/textos/artigo_a_tex",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/PORTA.json",
+      "total_arquivos": 4
+    },
+    {
+      "pasta": "LEITURA/textos/artigo_b_tex",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_b_tex/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_b_tex/PORTA.json",
+      "total_arquivos": 2
+    },
+    {
+      "pasta": "LEITURA/textos/artigo_en",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/PORTA.json",
+      "total_arquivos": 18
+    },
+    {
+      "pasta": "LEITURA/textos/artigo_pt",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/PORTA.json",
+      "total_arquivos": 17
+    },
+    {
+      "pasta": "LEITURA/textos/arvore",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/PORTA.json",
+      "total_arquivos": 2
+    },
+    {
+      "pasta": "LEITURA/textos/atlas",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/PORTA.json",
+      "total_arquivos": 31
+    },
+    {
+      "pasta": "LEITURA/textos/estado",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/PORTA.json",
+      "total_arquivos": 5
+    },
+    {
+      "pasta": "LEITURA/textos/fatoracao",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/PORTA.json",
+      "total_arquivos": 2
+    },
+    {
+      "pasta": "LEITURA/textos/forma_canonica",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/PORTA.json",
+      "total_arquivos": 5
+    },
+    {
+      "pasta": "LEITURA/textos/ledger",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/PORTA.json",
+      "total_arquivos": 14
+    },
+    {
+      "pasta": "LEITURA/textos/rito_stdout",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/PORTA.json",
+      "total_arquivos": 4
+    },
+    {
+      "pasta": "LEITURA/textos/selo",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.json",
       "total_arquivos": 11
     },
     {
@@ -1914,6 +2032,6 @@
       "total_arquivos": 8
     }
   ],
-  "total_arquivos": 4465,
-  "rodape": "gerado por script de git ls-files em 2026-12-01 -- nao editar a mao"
+  "total_arquivos": 4741,
+  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
 }

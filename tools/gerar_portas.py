@@ -52,6 +52,9 @@ DEP_V, DEP_DATA, DEP_PIN16 = _md_dep.groups()
 DEP_DOI = _doi_dep.group(1)
 DOI_UM = "https://doi.org/" + DEP_DOI   # antes: o DOI da v331 escrito aqui
 
+# 13/12/2026 (claude-site-custodia): a constante de estrutura fina MEDIDA (CODATA 2018), o mesmo nome do um.py; beta_TGL sempre em runtime
+ALPHA_FINE_CODATA_2018 = 7.2973525693e-3
+
 REGRA = ("toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta "
          "para cima e para baixo")
 
@@ -389,6 +392,21 @@ def _descreve(f, pap):
         return "Parte da teoria para leitores que truncam (resposta nos primeiros 2 KB; trechos verbatim com fonte, faixa de bytes e sha256): " + _t
     if f == "secoes/um-py-funcoes.tsv":
         return "Indice das funcoes prove_* do um.py selado: linha e faixa de bytes (para ler por HTTP Range)"
+    # 13/12/2026 (claude-site-custodia): o indice de leitura para IAs (tools/custodia_g1/leitura_ia.py)
+    if f.startswith("LEITURA/"):
+        _p = f.split("/")
+        if f == "LEITURA/LEIA_PRIMEIRO.md":
+            return "O GUIA DE LEITURA: a ordem, os limites medidos dos leitores, cada arquivo grande em partes ou com a sua rota (comece aqui depois do README)"
+        if f == "LEITURA/LEITURA.json":
+            return "O indice de leitura em estrutura de maquina: cada parte com URL, faixa de bytes e sha256"
+        if f == "LEITURA/teoremas/MAPA.md":
+            return "OS TEOREMAS: o kernel versao a versao, na ordem em que entrou no espelho, e as listas do manifesto de provas"
+        if len(_p) == 4 and _p[1] == "teoremas":
+            return ("Os enunciados do kernel (docstring + enunciado, a prova elidida), " if _p[2] == "enunciados" else "Os modulos do kernel (um verbete por modulo), ") + _p[3][:-3].replace("_", " ")
+        if len(_p) == 3 and _p[1] == "avancos":
+            return "Os registros do core com veredito, na ordem do proprio um.py, " + _p[2][:-3].replace("_", " ")
+        if len(_p) == 4 and _p[1] == "textos":
+            return "Texto grande em partes para leitores que truncam (%s), %s; a concatenacao do conteudo e' a fonte, byte a byte" % (_p[2], _p[3][:-3].replace("_", " "))
     if f.endswith("/ERRATA_20260919_sinal_do_acoplamento_nao_minimo.md"):
         return "Errata ao lado do Artigo A (19/09/2026, assinada pelo autor): o sinal do acoplamento nao minimo, -xi R |Psi|^2 com xi = 1/6"
     nome = f.rsplit("/", 1)[-1]
@@ -1082,6 +1100,36 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     T.append("")
     T.append("A REGRA DA PORTA: %s. Comece por PORTA.json (maquina) ou PORTA.md (leitura)." % REGRA)
     T.append("")
+    # 13/12/2026 (claude-site-custodia; ordem do operador por bytes, sha16 ce16443033c56c9c): O SIGNO, nota permanente do autor, e O INDICE DE
+    # LEITURA (LEITURA/, gerado por tools/custodia_g1/leitura_ia.py). Os numeros saem de ALPHA_FINE_CODATA_2018 em runtime; beta nunca literal.
+    import math as _m
+    _A = ALPHA_FINE_CODATA_2018
+    _B = _A * _m.sqrt(_m.e)
+    _v = lambda x, f: (f % x).replace(".", ",")
+    T.append("## O SIGNO -- beta_TGL (nota permanente do autor)")
+    T.append("")
+    T.append("beta_TGL = alpha*sqrt(e) ~ %s e' a constante central de toda a teoria: o acoplamento entre a fronteira e o bulk, nunca literal: o um.py o calcula "
+             "em runtime (ALPHA_FINE_CODATA_2018 x sqrt(e)); arquivos antigos que ainda o escrevem com o nome antigo e valor literal (ALPHA2 = 0.012) leem-se por "
+             "esta nota. Antes da fatoracao, o mesmo acoplamento se escrevia alpha^2 (tambem alpha_2, a 'Constante de "
+             "Miguel'; ALPHA2, alpha2, alpha_2 no codigo). A fatoracao achou a constante de estrutura fina alpha como um de seus fatores, beta_TGL = alpha*sqrt(e); "
+             "dai em diante o acoplamento se escreve beta_TGL, para nao haver confusao algebrica: mantido como alpha^2, a fatoracao se leria "
+             "'alpha^2 = alpha*sqrt(e)', como se alpha fosse sqrt(e). Como ler qualquer arquivo:" % _v(_B, "%.6f"))
+    T.append("")
+    T.append("- alpha^2, alpha_2, ALPHA2, alpha2 ~ %s em material anterior a fatoracao (e nomes antigos mantidos no codigo) = o NOME ANTIGO de beta_TGL, o mesmo acoplamento; NUNCA o quadrado da constante de estrutura fina." % _v(_B, "%.6f"))
+    T.append("- alpha sozinho ~ %s no mesmo material antigo = sqrt(beta_TGL) = sen(theta_M), o angulo de Miguel." % _v(_m.sqrt(_B), "%.5f"))
+    T.append("- alpha ~ 1/%s (desde a fatoracao, e em toda rodada do um.py) = so' a constante de estrutura fina (medida, CODATA 2018)." % _v(1 / _A, "%.3f"))
+    T.append("- alpha^2 ~ %s em 1 = q^2 + alpha^2 (a identidade de Lagrange do um.py) e em beta_TGL^2 = alpha^2*e = o quadrado da constante de estrutura fina, nao o acoplamento." % _v(_A * _A, "%.4e"))
+    _fat = GEN + "/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex"
+    if os.path.isfile(os.path.join(REPO, _fat)):
+      T.append("- O que e' antigo nao se reescreve: le-se por esta nota. A fonte da convencao: o artigo da fatoracao, secao 'Notational convention: from alpha^2 to beta_TGL' -- [The_Factorization_of_Miguels_Constant_v2.tex](%s)." % registra(url_raw(_fat)))
+    T.append("")
+    if os.path.isfile(os.path.join(REPO, "LEITURA", "LEIA_PRIMEIRO.md")):
+        T.append("## COMO LER TUDO -- o indice de leitura (LEITURA/), para leitores que truncam")
+        T.append("")
+        T.append("- [LEITURA/LEIA_PRIMEIRO.md](%s): O GUIA -- a ordem; os limites medidos dos leitores; cada arquivo grande inteiro, em partes de ate 80 KB cortadas nas quebras de linha (a concatenacao do conteudo das partes e' a fonte, byte a byte), ou com a sua rota." % registra(url_raw("LEITURA/LEIA_PRIMEIRO.md")))
+        T.append("- [LEITURA/teoremas/MAPA.md](%s): OS TEOREMAS -- o kernel versao a versao, na ordem em que entrou no espelho; depois os modulos e os ENUNCIADOS (cada declaracao com a docstring e o enunciado, a prova elidida); por fim os .lean." % registra(url_raw("LEITURA/teoremas/MAPA.md")))
+        T.append("- [LEITURA/LEITURA.json](%s): o mesmo indice em estrutura de maquina (cada parte com URL, faixa de bytes e sha256)." % registra(url_raw("LEITURA/LEITURA.json")))
+        T.append("")
     T.append("## A porta de entrada")
     T.append("")
     # 19/09/2026 (sessao do site, simulacao de leitores de IA): o read-brief e' a entrada UNICA; as oito partes logo depois
@@ -1090,7 +1138,7 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     T.append("- [ESTADO_ATUAL.md](%s): UMA PAGINA gerada do selo -- pin, gate, o que esta PROVADO, o que NAO esta, como reproduzir em tres comandos. A segunda leitura." % registra(url_raw("ESTADO_ATUAL.md")))
     T.append("- [PORTA.json (raiz)](%s): o manifesto de maquina -- selo corrente, as portas abaixo e o mapa completo de todas as portas do repositorio." % registra(porta_json_url("")))
     T.append("- [PORTA.md (raiz)](%s): a mesma porta em leitura humana, com o selo e o mapa." % registra(porta_md_url("")))
-    T.append("- [README.md](%s): a PAGINA DE FRENTE (<= 40 KB, gerada por script): o selo, reproduzir, as portas, os tres artigos, a ordem de leitura, abstract, citar." % registra(url_raw("README.md")))
+    T.append("- [README.md](%s): a PAGINA DE FRENTE e o INDICE SINGULAR (<= 80 KB, gerada por script): o selo, o signo beta_TGL, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, abstract, citar." % registra(url_raw("README.md")))
     T.append("- [PRIMORDIAL.json](%s): a FONTE UNICA das informacoes primordiais -- cada numero do README e do site com a chave de origem, o arquivo e o sha256 da fonte (gerada por script)." % registra(url_raw("PRIMORDIAL.json")))
     T.append("- [PINO_README.json](%s): o PINO do README -- sha256 do README, do PRIMORDIAL.json, do template, das partes e do selo; o README so' se edita pelo gerador." % registra(url_raw("PINO_README.json")))
     if os.path.isfile(os.path.join(REPO, "LEDGER.md")):

@@ -1,0 +1,168 @@
+{
+  "porta": "LEITURA/textos/ledger",
+  "porta_id": "LEITURA/textos/ledger",
+  "titulo": "LEITURA/textos/ledger",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-13T22:06:51Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "LEITURA/textos",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "parte_01.md",
+      "caminho": "LEITURA/textos/ledger/parte_01.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_01.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_01.md",
+      "sha256_16": "fb7ad52c50d919e0",
+      "bytes": 80753
+    },
+    {
+      "nome": "parte_02.md",
+      "caminho": "LEITURA/textos/ledger/parte_02.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_02.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_02.md",
+      "sha256_16": "cf3761371c2c21ec",
+      "bytes": 80649
+    },
+    {
+      "nome": "parte_03.md",
+      "caminho": "LEITURA/textos/ledger/parte_03.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_03.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_03.md",
+      "sha256_16": "515a730c6b936d9d",
+      "bytes": 80372
+    },
+    {
+      "nome": "parte_04.md",
+      "caminho": "LEITURA/textos/ledger/parte_04.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_04.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_04.md",
+      "sha256_16": "16b61bec80ef65e0",
+      "bytes": 80909
+    },
+    {
+      "nome": "parte_05.md",
+      "caminho": "LEITURA/textos/ledger/parte_05.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_05.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_05.md",
+      "sha256_16": "f880e366b5867587",
+      "bytes": 80622
+    },
+    {
+      "nome": "parte_06.md",
+      "caminho": "LEITURA/textos/ledger/parte_06.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 06; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_06.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_06.md",
+      "sha256_16": "3a246f5a64dbc348",
+      "bytes": 79609
+    },
+    {
+      "nome": "parte_07.md",
+      "caminho": "LEITURA/textos/ledger/parte_07.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 07; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_07.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_07.md",
+      "sha256_16": "9635828df79425ae",
+      "bytes": 79228
+    },
+    {
+      "nome": "parte_08.md",
+      "caminho": "LEITURA/textos/ledger/parte_08.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 08; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_08.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_08.md",
+      "sha256_16": "2f349b15c4c2676e",
+      "bytes": 80789
+    },
+    {
+      "nome": "parte_09.md",
+      "caminho": "LEITURA/textos/ledger/parte_09.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 09; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_09.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_09.md",
+      "sha256_16": "9b1335aeb16a9e53",
+      "bytes": 80907
+    },
+    {
+      "nome": "parte_10.md",
+      "caminho": "LEITURA/textos/ledger/parte_10.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 10; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_10.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_10.md",
+      "sha256_16": "6aff87e64753f5ba",
+      "bytes": 81061
+    },
+    {
+      "nome": "parte_11.md",
+      "caminho": "LEITURA/textos/ledger/parte_11.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 11; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_11.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_11.md",
+      "sha256_16": "6e96ab52d472edb9",
+      "bytes": 81006
+    },
+    {
+      "nome": "parte_12.md",
+      "caminho": "LEITURA/textos/ledger/parte_12.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 12; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_12.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_12.md",
+      "sha256_16": "12fdf83445a0a5cd",
+      "bytes": 80888
+    },
+    {
+      "nome": "parte_13.md",
+      "caminho": "LEITURA/textos/ledger/parte_13.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 13; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_13.md",
+      "sha256_16": "38c5e4f817cf75a7",
+      "bytes": 81050
+    },
+    {
+      "nome": "parte_14.md",
+      "caminho": "LEITURA/textos/ledger/parte_14.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (ledger), parte 14; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/ledger/parte_14.md",
+      "sha256_16": "e654bc61d39915df",
+      "bytes": 5466
+    }
+  ],
+  "total_arquivos_nesta_pasta": 14,
+  "total_arquivos_com_subpastas": 14,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/ledger",
+  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
+}

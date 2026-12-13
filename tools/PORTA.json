@@ -4,7 +4,7 @@
   "titulo": "tools",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-01T14:58:38Z",
+  "gerado_utc": "2026-12-13T22:06:51Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -65,8 +65,8 @@
       "descricao": "Codigo executavel",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_portas.py",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/gerar_portas.py",
-      "sha256_16": "082006772cd4da0f",
-      "bytes": 106737
+      "sha256_16": "14580c2711bdcd63",
+      "bytes": 111850
     },
     {
       "nome": "gerar_readme_frente.py",
@@ -122,5 +122,5 @@
   "total_arquivos_nesta_pasta": 9,
   "total_arquivos_com_subpastas": 18,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools",
-  "rodape": "gerado por script de git ls-files em 2026-12-01 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
 }
