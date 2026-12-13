@@ -1558,3 +1558,4 @@ import TGLExt.ATomitaOndeHaTraco
 import TGLExt.OXorEDerivadaEIntegral
 import TGLExt.ADensidadeMoraNaAlgebra
 import TGLExt.ARaizDaDensidadeMoraNaAlgebra
+import TGLExt.ADensidadeDoEstadoFielEPositiva
