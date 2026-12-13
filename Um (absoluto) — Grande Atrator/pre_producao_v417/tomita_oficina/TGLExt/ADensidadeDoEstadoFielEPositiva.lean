@@ -80,10 +80,10 @@ theorem a_densidade_do_estado_fiel_e_positiva (M : StarSubalgebra ℂ (Matrix n 
     exact (Matrix.isUnit_iff_isUnit_det h).mpr (Matrix.isUnit_det_of_right_inverse hy')
   · exfalso
     rw [injective_iff_map_eq_zero] at hinj
-    push_neg at hinj
-    obtain ⟨x, hx0, hxne⟩ := hinj
+    obtain ⟨x, hx⟩ := not_forall.mp hinj
+    obtain ⟨hx0, hxne⟩ := Classical.not_imp.mp hx
     have hx' : h * (x : Matrix n n ℂ) = 0 := congrArg Subtype.val hx0
-    have hmem : (x : Matrix n n ℂ)ᴴ ∈ M := M.star_mem x.2
+    have hmem : (x : Matrix n n ℂ)ᴴ ∈ M := star_mem (s := M) x.2
     have hne : (x : Matrix n n ℂ)ᴴ ≠ 0 := by
       intro e
       apply hxne
@@ -100,19 +100,19 @@ theorem a_densidade_do_estado_fiel_e_positiva (M : StarSubalgebra ℂ (Matrix n 
 theorem tomita_do_estado_fiel (M : StarSubalgebra ℂ (Matrix n n ℂ))
     (φ : Module.Dual ℂ (Subalgebra.toSubmodule M.toSubalgebra))
     (hφ : ∀ x : Subalgebra.toSubmodule M.toSubalgebra,
-      φ ⟨(x : Matrix n n ℂ)ᴴ, M.star_mem x.2⟩ = star (φ x))
+      φ ⟨(x : Matrix n n ℂ)ᴴ, star_mem (s := M) x.2⟩ = star (φ x))
     (hfiel : ∀ x : Subalgebra.toSubmodule M.toSubalgebra, x ≠ 0 →
       0 < (φ ⟨(x : Matrix n n ℂ)ᴴ * (x : Matrix n n ℂ),
-        M.mul_mem (M.star_mem x.2) x.2⟩).re) :
+        M.mul_mem (star_mem (s := M) x.2) x.2⟩).re) :
     ∃ (h : Matrix n n ℂ) (hM : h ∈ M) (hh : h.PosDef),
       (∀ x : Subalgebra.toSubmodule M.toSubalgebra,
         φ x = (h * (x : Matrix n n ℂ)).trace) ∧
       (pesoDaSubalgebra M h hM hh).oracao.conj '' Set.range (L (A := M)) =
         comutante (Set.range (L (A := M))) := by
   obtain ⟨h, hh, -⟩ := a_densidade_mora_na_algebra
-    (Subalgebra.toSubmodule M.toSubalgebra) (fun x hx => M.star_mem hx) φ
+    (Subalgebra.toSubmodule M.toSubalgebra) (fun x hx => star_mem (s := M) hx) φ
   have hherm : (h : Matrix n n ℂ)ᴴ = h :=
-    a_densidade_e_hermitiana _ (fun x hx => M.star_mem hx) φ hφ h hh
+    a_densidade_e_hermitiana _ (fun x hx => star_mem (s := M) hx) φ hφ h hh
   have hpd : (h : Matrix n n ℂ).PosDef := by
     apply a_densidade_do_estado_fiel_e_positiva M h.2 hherm
     intro x hx hne
