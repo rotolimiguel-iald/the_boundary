@@ -56,7 +56,6 @@ theorem fixaC_length : ∀ C : List (ℕ × Bool), (fixaC C).length ≤ C.length
   | [] => by
       have e : fixaC ([] : List (ℕ × Bool)) = [] := rfl
       rw [e]
-      exact Nat.le_refl _
   | (0, s) :: C => by
       have e : fixaC ((0, s) :: C) = fixaC C := rfl
       have ih := fixaC_length C
