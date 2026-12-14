@@ -7,6 +7,7 @@ on:
     branches: ["claude/project-thread-k8kf3f"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARegraDeBooleNoPsibit.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ACaudaContaOsFalsos.lean"
       - ".github/workflows/oficina_boole.yml"
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.ARegraDeBooleNoPsibit"
+          build-args: "TGLExt.ACaudaContaOsFalsos"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -34,19 +35,21 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.ARegraDeBooleNoPsibit
+          import TGLExt.ACaudaContaOsFalsos
           #print axioms TGLExt.ARegraDeBooleNoPsibit.bit_se_reparte
           #print axioms TGLExt.ARegraDeBooleNoPsibit.a_regra_de_boole_le_o_sentido
           #print axioms TGLExt.ARegraDeBooleNoPsibit.folhas_eq
           #print axioms TGLExt.ARegraDeBooleNoPsibit.apagamentos_eq
           #print axioms TGLExt.ARegraDeBooleNoPsibit.o_ou_apaga
           #print axioms TGLExt.ARegraDeBooleNoPsibit.o_ou_nao_se_desfaz_com_um_bit
+          #print axioms TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_conta_os_falsos
+          #print axioms TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_pode_ser_o_todo
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "6" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_BOOLE_6_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "8" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_BOOLE_E_CAUDA_8_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
