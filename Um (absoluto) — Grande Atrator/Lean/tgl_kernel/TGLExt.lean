@@ -1674,4 +1674,3 @@ import TGLExt.ColumnCoverObstruction
 import TGLExt.ColumnCoverPipeline
 import TGLExt.ProjectedWidthRun
 import TGLExt.PublicCookLevin
-import TGLExt.OVacuoNaCunhaTransformada
