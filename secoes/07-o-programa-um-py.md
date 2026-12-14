@@ -83,7 +83,7 @@ FORMALIZACAO POR KERNEL [v22 -- o Python NAO prova; o kernel do Lean prova]:
 ### 3. `Um (absoluto) — Grande Atrator/PORTA.md` — bytes 2.722–3.205
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/PORTA.md
-- sha256 of the file: `76940fa2478869abbf32033caccaddaf5c77022702723593478cb200ceb0d44c` (computed now; this file is not in the seal map) · of this excerpt: `ac10e0507fa4704f6f4ac2a7711968dd82a15d54ade45f6558e67dd3fe156320`
+- sha256 of the file: `9c1d855cac3a1ad28c0c92316c7818fd915a0082f950d73f020d8dc0e91e8ed3` (computed now; this file is not in the seal map) · of this excerpt: `ac10e0507fa4704f6f4ac2a7711968dd82a15d54ade45f6558e67dd3fe156320`
 - status · estatuto: [REAL] porta do Artigo C gerada por script
 - why · por quê: Os comandos de execução e as dependências: Python 3 + numpy; elan/Lean 4 v4.31.0 + lake (sem eles, FORMAL_CHECKER_UNAVAILABLE, fail-closed); pdflatex opcional.
 
@@ -103,7 +103,7 @@ Dependencias: Python 3 + numpy (obrigatorio) | elan/Lean 4 v4.31.0 + lake (para 
 ### 4. `README.md` — bytes 26.915–27.573
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `bf00b2ed859bc6cb6ca1f95f0844b3fd4055966acd9a55b69e6df76943bf0bde` (computed now; this file is not in the seal map) · of this excerpt: `05bf479e851c52c86694fc79dcef51c49ae16fdd9510a5426065d681dfa3bbf8`
+- sha256 of the file: `048aeac4f90e0adfb7c3211cd03623cc1c0945d40bee7a26b52f91b67d968d26` (computed now; this file is not in the seal map) · of this excerpt: `05bf479e851c52c86694fc79dcef51c49ae16fdd9510a5426065d681dfa3bbf8`
 - status · estatuto: [REAL — three commands] README do espelho
 - why · por quê: Os três comandos de reprodução (curl, sha256sum, echo 1 | python um.py), a leitura por Range, o limite de renderização do GitHub e a necessidade de clonar para os ritos lerem ../cache.
 

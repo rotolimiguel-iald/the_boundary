@@ -1,24 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this artifact, cite the sealed version by its DOI and its sha256 pin. The DOI below resolves to the deposited v416, byte-identical to the v416 seal; the concept DOI 10.5281/zenodo.20999494 always resolves to the latest version. A later seal in the repository head is marked in ESTADO_ATUAL.md; a new Zenodo version is the operator's act."
+message: "If you use this artifact, cite the sealed version by its DOI and its sha256 pin. The DOI below resolves to the deposited v417, byte-identical to the v417 seal; the concept DOI 10.5281/zenodo.20999494 always resolves to the latest version. A later seal in the repository head is marked in ESTADO_ATUAL.md; a new Zenodo version is the operator's act."
 title: "Um: Absoluto — the sealed closure of the Theory of Luminodynamic Gravitation (TGL); um.py, one self-contained file"
 type: dataset
 authors:
   - family-names: "Miguel"
     given-names: "Luiz Antonio Rotoli"
     orcid: "https://orcid.org/0009-0005-1114-6106"
-version: "v416"
-date-released: "2026-12-01"
-doi: "10.5281/zenodo.24718254"
+version: "v417"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25188940"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24718254"
-    description: "Zenodo deposit of v416, deposited 2026-12-01 (byte-identical to the seal: um.py sha256 087b2b3881d097a2…; the 14 deposited files matched by md5, read from the public record, all 14 to the Nós)"
+    value: "10.5281/zenodo.25188940"
+    description: "Zenodo deposit of v417, deposited 2026-12-14 (byte-identical to the seal: um.py sha256 702baa7a6266896c…; the 16 deposited files matched by md5, read from the public record: 14 to the Nós and 2 doors to the folder «Um (absoluto) — Grande Atrator» of the repository (the two doors as of commit ce50073c))"
   - type: doi
     value: "10.5281/zenodo.20999494"
     description: "Zenodo concept DOI (all versions of Um: Absoluto; always resolves to the latest version)"
   - type: doi
+    value: "10.5281/zenodo.24718254"
+    description: "the previous Zenodo version: v416, deposited 2026-12-01 (um.py sha256 087b2b3881d097a2…)"
+  - type: doi
     value: "10.5281/zenodo.24559707"
-    description: "the previous Zenodo version: v415, deposited 2026-11-26 (um.py sha256 7e2eee223c6d0725…)"
+    description: "an earlier Zenodo version: v415, deposited 2026-11-26 (um.py sha256 7e2eee223c6d0725…)"
   - type: doi
     value: "10.5281/zenodo.24417552"
     description: "an earlier Zenodo version: v413, deposited 2026-11-21 (um.py sha256 c2e67bf2657a063e…)"
@@ -45,10 +48,10 @@ identifiers:
     description: "an earlier Zenodo version: v331, deposited 2026-09-08 (um.py sha256 e1b74a907c403538…)"
   - type: url
     value: "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md"
-    description: "the current seal of the repository, one page, regenerated at every custody (v417 on 2026-12-14; the Zenodo deposit holds v416)"
+    description: "the current seal of the repository, one page, regenerated at every custody (v417 on 2026-12-14; the Zenodo deposit holds v417)"
   - type: other
     value: "sha256:702baa7a6266896cab835010489e93805dd6bc5fb6cfb713ac65bfe1c5bc13d3"
-    description: "the pin of um.py at v417, the repository head (66,797,984 bytes; sealed 2026-12-14 01:07:51); the Zenodo deposit 10.5281/zenodo.24718254 holds v416 (087b2b3881d097a2…)"
+    description: "the pin of um.py at v417, the repository head (66,797,984 bytes; sealed 2026-12-14 01:07:51); the Zenodo deposit 10.5281/zenodo.25188940 holds v417 (702baa7a6266896c…, the same pin)"
   - type: url
     value: "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"
     description: "um.py, direct raw URL (GitHub refuses to render files above 5 MB; the raw route serves it whole, byte-exact)"
@@ -69,9 +72,9 @@ keywords:
   - "beta = alpha sqrt e"
 abstract: >
   One self-contained Python file, um.py, whose only runtime input is the digit 1. It derives the chain beta =
-  alpha*sqrt(e), materializes and builds an embedded Lean 4 + mathlib kernel (at v416: ladder of 22008/22008
-  theorems clean, 50229 audited declarations, axioms in {propext, Classical.choice, Quot.sound}, zero sorry;
-  the previous deposit, v415, had a ladder of 19856/19856 and 46850 audited declarations), runs the
+  alpha*sqrt(e), materializes and builds an embedded Lean 4 + mathlib kernel (at v417: ladder of 25011/25011
+  theorems clean, 101670 audited declarations, axioms in {propext, Classical.choice, Quot.sound}, zero sorry;
+  the previous deposit, v416, had a ladder of 22008/22008 and 50229 audited declarations), runs the
   pre-registered rites of nature, and emits its own bilingual article (PT/EN, PDF and TXT). Quantum gravity is
   PROVED as a logical closure (validity: kernel, pre-registered rites and the GPU system count together);
   confirmation by outside observers (creditation) is refused. What nature answered in the Hubble ratio: a
