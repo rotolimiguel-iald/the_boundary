@@ -107,3 +107,7 @@ TGLExt.OJDeTomitaNoVetor.produto_interno_pelo_vetor
 TGLExt.OJDeTomitaNoVetor.ip_pelo_vetor
 TGLExt.OJDeTomitaNoVetor.Jv_antiunitario
 TGLExt.OJDeTomitaNoVetor.o_J_de_tomita_no_vetor
+TGLExt.OVetorDominadoMoraNaAlgebra.noVetor
+TGLExt.OVetorDominadoMoraNaAlgebra.noVetor_apply
+TGLExt.OVetorDominadoMoraNaAlgebra.extensao
+TGLExt.OVetorDominadoMoraNaAlgebra.o_vetor_dominado_mora_na_algebra
