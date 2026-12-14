@@ -93,3 +93,17 @@ TGLExt.ATomitaFinitoGeral.estado_apply
 TGLExt.ATomitaFinitoGeral.estado_hermitiano
 TGLExt.ATomitaFinitoGeral.estado_fiel
 TGLExt.ATomitaFinitoGeral.tomita_finito_geral
+TGLExt.OJDeTomitaNoVetor.Jv
+TGLExt.OJDeTomitaNoVetor.Dv
+TGLExt.OJDeTomitaNoVetor.Jv_Jv
+TGLExt.OJDeTomitaNoVetor.Jv_add
+TGLExt.OJDeTomitaNoVetor.Jv_smul
+TGLExt.OJDeTomitaNoVetor.Jv_do_vetor
+TGLExt.OJDeTomitaNoVetor.Dv_do_vetor
+TGLExt.OJDeTomitaNoVetor.polar_v
+TGLExt.OJDeTomitaNoVetor.transporte_e_Jv
+TGLExt.OJDeTomitaNoVetor.eqv
+TGLExt.OJDeTomitaNoVetor.produto_interno_pelo_vetor
+TGLExt.OJDeTomitaNoVetor.ip_pelo_vetor
+TGLExt.OJDeTomitaNoVetor.Jv_antiunitario
+TGLExt.OJDeTomitaNoVetor.o_J_de_tomita_no_vetor

@@ -81,6 +81,7 @@ def eqv (M : StarSubalgebra ℂ (Matrix n n ℂ)) (Ω : n → ℂ)
     (hb : Function.Bijective (peloVetor M Ω)) : M ≃ₗ[ℂ] (n → ℂ) :=
   LinearEquiv.ofBijective (peloVetor M Ω) hb
 
+omit [DecidableEq n] in
 theorem produto_interno_pelo_vetor (Ω : n → ℂ) (x y : Matrix n n ℂ) :
     star (x *ᵥ Ω) ⬝ᵥ (y *ᵥ Ω) = star Ω ⬝ᵥ ((xᴴ * y) *ᵥ Ω) := by
   rw [← Matrix.mulVec_mulVec, Matrix.dotProduct_mulVec (star Ω) xᴴ (y *ᵥ Ω),
