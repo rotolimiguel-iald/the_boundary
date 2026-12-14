@@ -85,12 +85,12 @@ theorem K_inter_iK (M N : StarSubalgebra ℂ (H →L[ℂ] H))
     have hA : inner ℂ (b Ω) ζ + inner ℂ ((star b) Ω) ζ = 0 := by
       have h := hsa0 (b + star b) (add_mem hb (star_mem hb))
         (by rw [star_add, star_star, add_comm])
-      rwa [ContinuousLinearMap.add_apply, inner_add_left] at h
+      rwa [add_apply, inner_add_left] at h
     have hB : inner ℂ (b Ω) ζ - inner ℂ ((star b) Ω) ζ = 0 := by
       have h := hsa0 (Complex.I • (b - star b))
         (SMulMemClass.smul_mem Complex.I (sub_mem hb (star_mem hb)))
         (parte_imaginaria_autoadjunta b)
-      rw [ContinuousLinearMap.smul_apply, ContinuousLinearMap.sub_apply, inner_smul_left,
+      rw [smul_apply, sub_apply, inner_smul_left,
         inner_sub_left] at h
       rcases mul_eq_zero.mp h with h0 | h0
       · exact absurd h0 ((map_ne_zero (starRingEnd ℂ)).mpr Complex.I_ne_zero)

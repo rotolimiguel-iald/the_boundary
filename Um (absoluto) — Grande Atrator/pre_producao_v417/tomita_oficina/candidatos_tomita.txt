@@ -118,3 +118,9 @@ TGLExt.OSubespacoRealDoPar.pareamento_real
 TGLExt.OSubespacoRealDoPar.pareamento_real_no_fecho
 TGLExt.OSubespacoRealDoPar.K_inter_iK
 TGLExt.OSubespacoRealDoPar.K_mais_iK_denso
+TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado
+TGLExt.OEsqueletoDasDuasProjecoes.D_troca
+TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P
+TGLExt.OEsqueletoDasDuasProjecoes.J_troca_P
+TGLExt.OEsqueletoDasDuasProjecoes.J_troca_Q
+TGLExt.OEsqueletoDasDuasProjecoes.J_troca_R
