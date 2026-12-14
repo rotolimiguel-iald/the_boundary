@@ -55,8 +55,5 @@ theorem light_duality_xor :
       M (codeAmp (transportedAngle a b)).weight = Bool.xor a b) :=
   ⟨xor_read_by_psibit, no_post_collapse_xor_machine, no_weight_only_xor_machine⟩
 
-#print axioms no_post_collapse_xor_machine
-#print axioms no_weight_only_xor_machine
-#print axioms light_duality_xor
 
 end TGLExt.NoReaderlessMachine

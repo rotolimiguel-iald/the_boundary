@@ -12,7 +12,7 @@ Formaliza a definição canônica de Espelho (parábola do braço direito):
    um literal de `C` (`clauseSatBy ω C`).
 2. Fecha o resíduo de fronteira (`fecha_fronteira`): toda cláusula tocada que não
    fica satisfeita em `ω` é absorvida por propagação unitária (BCP) sob `φ ∧ ¬C`.
-3. Preserva o invariante do Operador (`espelho_preserva_sat`): `SAT φ ↔ SAT (C :: φ)`,
+3. Preserva o invariante (`espelho_preserva_sat`): `SAT φ ↔ SAT (C :: φ)`,
    mesmo cortando soluções reais de `φ` (`espelho_corta_solucoes_preservando_o_um`).
 4. Cadeia fechada (`cadeia_espelhos_implica_unsat`): se uma sequência de passos
    RUP e Espelhos Condicionais deriva `[]`, então `¬ SAT φ`.

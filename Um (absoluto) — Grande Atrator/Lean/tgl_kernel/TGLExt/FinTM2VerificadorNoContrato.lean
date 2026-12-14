@@ -2,9 +2,9 @@ import TGLExt.FinTM2Verificador
 import TGLExt.FinTM2ContratoDoMathlib
 
 /-!
-# O verificador no contrato exato do Mathlib (oficina, 10/12/2026)
+# O verificador no contrato exato do Mathlib
 
-`FinTM2Verificador` (operador) para com o registrador alterado; por isso cumpre
+`FinTM2Verificador` para com o registrador alterado; por isso cumpre
 `PolyOutputs`, mas não o contrato do Mathlib, que pede a configuração final `haltList`
 (rótulo `none`, registrador no estado inicial, só a pilha de saída ocupada).
 

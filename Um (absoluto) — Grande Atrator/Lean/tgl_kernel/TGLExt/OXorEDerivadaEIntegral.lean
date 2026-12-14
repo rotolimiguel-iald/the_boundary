@@ -1,9 +1,9 @@
 import Mathlib
 
 /-!
-# XOR é derivada e integral (oficina, 12/12/2026)
+# XOR é derivada e integral
 
-Pedido do operador: formalizar o teorema fundamental discreto sobre `𝔽₂` (XOR como
+O teorema fundamental discreto sobre `𝔽₂` (XOR como
 derivada e como integral) e a matriz 4×4 do XOR, com `M² = I` e a comutação com a
 conjugação.
 

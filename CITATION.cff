@@ -45,10 +45,10 @@ identifiers:
     description: "an earlier Zenodo version: v331, deposited 2026-09-08 (um.py sha256 e1b74a907c403538…)"
   - type: url
     value: "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md"
-    description: "the current seal of the repository, one page, regenerated at every custody (v416 on 2026-12-01; the Zenodo deposit holds v416)"
+    description: "the current seal of the repository, one page, regenerated at every custody (v417 on 2026-12-14; the Zenodo deposit holds v416)"
   - type: other
-    value: "sha256:087b2b3881d097a2bbe89d30ab1bbee42e6e41cdd7adc56f283426a09895c157"
-    description: "the pin of um.py at v416, the repository head (54,073,825 bytes; sealed 2026-12-01 07:16:22); the Zenodo deposit 10.5281/zenodo.24718254 holds v416 (087b2b3881d097a2…, the same pin)"
+    value: "sha256:702baa7a6266896cab835010489e93805dd6bc5fb6cfb713ac65bfe1c5bc13d3"
+    description: "the pin of um.py at v417, the repository head (66,797,984 bytes; sealed 2026-12-14 01:07:51); the Zenodo deposit 10.5281/zenodo.24718254 holds v416 (087b2b3881d097a2…)"
   - type: url
     value: "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"
     description: "um.py, direct raw URL (GitHub refuses to render files above 5 MB; the raw route serves it whole, byte-exact)"

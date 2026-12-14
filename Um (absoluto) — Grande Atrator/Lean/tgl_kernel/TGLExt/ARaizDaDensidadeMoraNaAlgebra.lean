@@ -2,7 +2,7 @@ import TGLExt.FiniteTomita
 import TGLExt.ATomitaOndeHaTraco
 
 /-!
-# A raiz da densidade mora na álgebra (13/12/2026)
+# A raiz da densidade mora na álgebra
 
 Segunda metade da pedra entre `ATomitaOndeHaTraco` e a álgebra de von Neumann de dimensão
 finita geral. Para uma subálgebra-* `M` de `Mₙ(ℂ)`:

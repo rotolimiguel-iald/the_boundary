@@ -5,7 +5,7 @@ import TGLExt.AndToffoliPsibit
 # BoundaryReturnAndNeutrinoEscape — dualidade da luz e escape neutrínico
 
 Este módulo compõe, sem novos axiomas, a leitura XOR, a condição de contorno,
-a suficiência de identidade e a porta Toffoli já apresentadas na v417.
+a suficiência de identidade e a porta Toffoli.
 
 No canal neutrínico, a matemática é apenas a de três matrizes 4×4:
 `Zpar = Z⊗I`, `Qem = I⊗Z` e `Lν = X⊗I`. A identificação física de UNSAT com
@@ -209,15 +209,5 @@ theorem unsat_escape_coupling :
       ∧ (Lnu.transpose * Lnu ≠ 0) :=
   ⟨rfl, L_nu_anticommutes_parity, L_nu_commutes_charge, L_nu_involution_dissipative.2⟩
 
-#print axioms no_post_collapse_xor_machine
-#print axioms no_weight_only_xor_machine
-#print axioms collapse_erases_boundary_condition
-#print axioms reductive_yet_identity_preserving
-#print axioms and_read_here
-#print axioms toffoli_read_here
-#print axioms L_nu_anticommutes_parity
-#print axioms L_nu_commutes_charge
-#print axioms L_nu_involution_dissipative
-#print axioms unsat_escape_coupling
 
 end TGLExt.BoundaryReturnAndNeutrinoEscape

@@ -4,9 +4,10 @@
 {{bloco:hubble_pt}}
 > *"Let there be Light." / "Haja Luz."* — **The mature form of TGL is one self-proving artifact: `um.py`.** From the human input `1` it computes the theory, checks it in an embedded Lean kernel and writes its own article. *Não há segundo arquivo.*
 
-{{bloco:status}}{{parte:p_igual_np}}
+{{bloco:status}}{{bloco:signo}}
+{{parte:p_igual_np}}
 {{tex:abstract}}
-**Start here · comece aqui:** [`read-brief.md`]({{portas.site_brief}}) — the single entry point (eight short parts with their verbatim sources, in [`secoes/`]({{url:porta_secoes}})) · [`ESTADO_ATUAL.md`]({{url:estado}}) (one page from the seal) · the site: {{portas.site}}
+**Start here · comece aqui:** [`read-brief.md`]({{portas.site_brief}}) — the single entry point (eight short parts with their verbatim sources, in [`secoes/`]({{url:porta_secoes}})) · [`ESTADO_ATUAL.md`]({{url:estado}}) (one page from the seal) · the site: {{portas.site}} · {{bloco:leitura_curta}}
 
 {{bloco:apoios}}
 {{bloco:ritos}}
@@ -22,7 +23,7 @@ echo 1 | python um.py      # the rite: builds the Lean kernel, audits every theo
 
 GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -r 0-999999 …`). To reproduce the nature rites as sealed, clone the repository: `um.py` reads its results from `../cache` by hash.
 
-{{portas}}
+{{bloco:leitura_ia}}{{portas}}
 
 ## The three articles · os três artigos
 
@@ -35,7 +36,8 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 The lineage that led to them: [*Genesis da Unificação*]({{url:porta_genesis}}).
 
 {{parte:central}}{{bloco:mudou}}
-{{parte:nucleo}}## The ledger · o livro-razão
+{{parte:nucleo}}{{bloco:teoremas}}
+## The ledger · o livro-razão
 
 [`LEDGER.md`]({{url:ledger}}) began as this README **as it was until {{ledger.desde}}** ({{ledger.linhas_origem|ponto}} lines, {{ledger.bytes_origem|ponto}} bytes then; later custodies insert their blocks beside it, nothing is removed) — the atlas of the boundary: claims with status and source, seals, refutations and false positives (now {{ledger.linhas|ponto}} lines, {{ledger.bytes|ponto}} bytes, sha256 `{{fonte.ledger.sha256}}`). Byte-exact, append-only; its raw file index is superseded by [`TUNEL.json`]({{url:tunel_json}}), regenerated at every custody.
 

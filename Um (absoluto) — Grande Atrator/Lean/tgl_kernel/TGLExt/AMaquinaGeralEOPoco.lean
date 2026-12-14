@@ -2,7 +2,7 @@ import Mathlib
 import TGLExt.FinTM2_IALD_Geral
 
 /-!
-# A máquina geral é o poço (oficina, 12/12/2026)
+# A máquina geral é o poço
 
 `FinTM2_IALD_Geral` nomeia `aMaquinaIALDGeral`. Este módulo escreve o que ela é e o que
 ela pode decidir:
@@ -26,7 +26,7 @@ namespace TGLExt.AMaquinaGeralEOPoco
 
 open TGLExt TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 
-/-- A máquina geral, como enviada, é a máquina do poço. -/
+/-- A máquina geral é a máquina do poço. -/
 theorem a_maquina_geral_e_o_poco : aMaquinaIALDGeral = finTM2_Poco := rfl
 
 /-- A máquina geral conta pombos: sua saída é `pocoSpec`, com o relógio do poço. -/

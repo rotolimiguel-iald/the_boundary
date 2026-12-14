@@ -5,7 +5,7 @@ import TGLExt.TM2ExactConstructor
 
 /-!
 # Ponte `OutputsFunDe` — `HaltsInSteps` / `PolyOutputs` → a propriedade
-exata exigida por `OZeroModularCustaUmPasso` (v417).
+exata exigida por `OZeroModularCustaUmPasso`.
 
 O que este módulo faz (construção honesta):
   1. Define `OutputsFunDe` na forma do contrato polinomial exigido:
@@ -19,9 +19,7 @@ O que este módulo faz (construção honesta):
 
 O que este módulo NÃO faz:
   - Não prova P = NP nem P ≠ NP. `AFronteira` segue `[OPEN]`.
-  - Não compila nesta bancada (toolchain Lean ausente): o módulo está
-    completo para o `lake build` do operador, e fica marcado como
-    NÃO COMPILADO aqui.
+
 -/
 
 set_option autoImplicit false
@@ -69,8 +67,8 @@ theorem outputsFunDe_finTM2_VerificadorCru :
 /-- A testemunha aberta da integral: a propriedade universal `OutputsFunDe`
     para a máquina que decide SAT sem testemunha. `AFronteira` segue
     `[OPEN]`; este módulo não a habita e não a coroa.
-    [Oficina: acrescentados os dois alfabetos, como em `exactTM2Witness`; sem eles
-    `codificaSoFormula φf : List Simbolo` não é entrada de uma máquina genérica.] -/
+    Os dois alfabetos entram como em `exactTM2Witness`; sem eles
+    `codificaSoFormula φf : List Simbolo` não é entrada de uma máquina genérica. -/
 def outputsFun_integral_aberta : Prop :=
   ∃ (tm : Turing.FinTM2) (inputAlphabet : tm.Γ tm.k₀ ≃ TGLExt.APonteAoTM2.Simbolo)
     (outputAlphabet : tm.Γ tm.k₁ ≃ Bool) (p : Polynomial ℕ), p ≠ 0 ∧

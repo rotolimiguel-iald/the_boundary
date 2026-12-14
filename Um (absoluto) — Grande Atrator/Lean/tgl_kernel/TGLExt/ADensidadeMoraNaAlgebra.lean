@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# A densidade mora na álgebra (13/12/2026)
+# A densidade mora na álgebra
 
 Primeira metade da pedra que falta entre `ATomitaOndeHaTraco` e a álgebra de von Neumann
 de dimensão finita geral. Para um subespaço `M` de `Mₙ(ℂ)` fechado pela estrela (em

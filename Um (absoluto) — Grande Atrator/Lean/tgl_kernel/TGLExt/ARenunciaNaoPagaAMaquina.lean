@@ -3,9 +3,9 @@ import TGLExt.ACotaDaRenuncia
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# A renúncia é gratuita; a máquina é que se paga (oficina, 11/12/2026)
+# A renúncia é gratuita; a máquina é que se paga
 
-`ACotaDaRenuncia` (operador) define o leitor renunciado e a `CotaIntegralDaRenuncia`, e prova
+`ACotaDaRenuncia` define o leitor renunciado e a `CotaIntegralDaRenuncia`, e prova
 `cota_integral_iff_maquina_polinomial`. Este módulo deixa escrito no kernel o que essa
 equivalência contém, para que ninguém a tome por elo:
 

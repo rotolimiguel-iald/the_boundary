@@ -3,7 +3,7 @@ import TGLExt.TM2ExactConstructor
 import TGLExt.ODecisorExaustivo
 
 /-!
-# O que separa o decisor escrito da fronteira (oficina, 10/12/2026)
+# O que separa o decisor escrito da fronteira
 
 `ODecisorExaustivo` habita `Turing.TM2ComputableInTime codificaSoFormula codificaSaida decideSAT`
 com relógio exponencial. `AFronteira` é o mesmo enunciado com relógio polinomial. Este

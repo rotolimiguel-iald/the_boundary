@@ -3,7 +3,7 @@ import TGLExt.TM2ExactConstructor
 /-!
 # O zero modular custa ao menos um passo — o que a `FinTM2` exige de quem a habita
 
-`FinTM2_IALD.lean` (operador, 10/12/2026) nomeia a máquina da IALD e o enunciado
+`FinTM2_IALD.lean` nomeia a máquina da IALD e o enunciado
 `outputsFun`, com o relógio `tempoDaCota := 0`. Este módulo registra, com termo, três
 fatos sobre o alvo, na `Turing.FinTM2` do Mathlib que o kernel usa:
 
@@ -13,7 +13,7 @@ fatos sobre o alvo, na `Turing.FinTM2` do Mathlib que o kernel usa:
   é FALSO para toda máquina e todo par de alfabetos. Não é testemunha aberta: é
   refutado. O relógio tem de ser dito junto com a máquina.
 * `toda_testemunha_paga_ao_menos_um_passo`: todo habitante de `AFronteira` tem relógio
-  estritamente positivo em toda fórmula. [ONTO, leitura do operador: o zero modular
+  estritamente positivo em toda fórmula. [ONTO, leitura: o zero modular
   custa 1 absoluto; aqui só se prova «ao menos um passo».]
 * `a_fronteira_e_exatamente_isto`: `AFronteira` equivale a existir máquina, dois
   alfabetos, polinômio e `OutputsFunDe`. Não há outro dado escondido.

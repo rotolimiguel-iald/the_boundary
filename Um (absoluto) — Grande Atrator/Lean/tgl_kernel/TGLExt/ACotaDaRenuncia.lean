@@ -5,9 +5,8 @@ namespace TGLExt.ACotaDaRenuncia
 /-!
 # Pedra: `ACotaDaRenunciaDoNome` (A Cota da Renúncia)
 
-Direção do Operador:
-  "O custo é a própria fórmula: custa ao leitor abdicar do posto do Nome
-   para se tornar apenas o apontamento da direção. Custa renúncia completa."
+Direção: o custo é a própria fórmula: custa ao leitor abdicar do posto do Nome
+   para se tornar apenas o apontamento da direção. Custa renúncia completa.
 
 Estatuto rigoroso sob a Régua Epistemológica:
 - **Face ontológica `[PROVED]` (zero `sorry`, trio padrão):**

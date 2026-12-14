@@ -2,10 +2,10 @@ import Mathlib
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O espelho preserva o sentido; bijetora ou injetiva (oficina, 12/12/2026)
+# O espelho preserva o sentido; bijetora ou injetiva
 
-Pergunta do operador: «A TGL é bijetora: 1=1=V, 1=0=F. Será que está assim em P=NP? Ou só
-injetiva?» Este módulo responde sobre as fórmulas da fronteira, e põe nelas a conjugação
+A pergunta: a TGL é bijetora (1=1=V, 1=0=F); está assim em P=NP, ou só
+injetiva? Este módulo responde sobre as fórmulas da fronteira, e põe nelas a conjugação
 (o espelho de paridade: troca o sinal de todo literal; no Nome, troca toda letra).
 
 Bijetora ou injetiva:

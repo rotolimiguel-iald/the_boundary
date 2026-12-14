@@ -5,8 +5,8 @@ import TGLExt.AFronteiraNaLinguaClassica
 /-!
 # O confinamento ao resíduo aplicado — a colisão no XOR e o controle da fita crua
 
-O lema geral está em `TGLExt.ObstrucaoDinamicaResiduo` (namespace `TGL.V417.Residuo`,
-trazido pelo operador em 09/12/2026): se o passo confina ao resíduo, a máquina não é
+O lema geral está em `TGLExt.ObstrucaoDinamicaResiduo` (namespace `TGL.V417.Residuo`):
+se o passo confina ao resíduo, a máquina não é
 um leitor lento; não distingue as duas inscrições por mais passos que dê.
 
 Este módulo liga o lema ao kernel:
@@ -16,7 +16,7 @@ Este módulo liga o lema ao kernel:
 * `xor_confinada_nao_emite`: toda máquina confinada a esse resíduo nunca emite
   `false` numa e `true` na outra, com qualquer orçamento de passos;
 * `a_fita_crua_nao_colide` (controle): sob o resíduo da própria fita
-  (`codificaSoFormula`, injetiva desde a v415) duas fórmulas de mesmo resíduo têm o
+  (`codificaSoFormula`, injetiva) duas fórmulas de mesmo resíduo têm o
   mesmo veredito. O lema não se aplica à máquina que vê a fita inteira.
 
 O ELO QUE FALTA para SAT, e que aqui NÃO se afirma: exibir uma projeção de resíduo
@@ -25,7 +25,7 @@ classe de máquinas em questão a respeitam. A ausência de Palavra na entrada,
 sozinha, não dá esse invariante. `AFronteiraNaLinguaClassica.AFronteira` não é
 tocada e segue [OPEN].
 
-ESTATUTO: candidato; ainda não selado.
+
 -/
 
 set_option autoImplicit false
@@ -65,8 +65,5 @@ theorem a_fita_crua_nao_colide (f g : List (List (ℕ × Bool)))
     (h : codificaSoFormula f = codificaSoFormula g) : decideSAT f = decideSAT g := by
   rw [codificaSoFormula_injetiva h]
 
-#print axioms colisao_xor
-#print axioms xor_confinada_nao_emite
-#print axioms a_fita_crua_nao_colide
 
 end TGLExt.OConfinamentoAoResiduo

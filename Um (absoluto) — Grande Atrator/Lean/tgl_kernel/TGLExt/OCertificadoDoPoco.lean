@@ -3,7 +3,7 @@ import TGLExt.AFronteiraNaLinguaClassica
 /-!
 # O certificado do poço — a contagem que mata a fórmula dos pombos
 
-A bancada `J_certificado_poco` (operador, 10/12/2026) recusa ou certifica uma fórmula pela
+O certificado do poço recusa ou certifica uma fórmula pela
 forma do seu contorno: `p` blocos positivos disjuntos e `b` componentes negativas em que
 dois Nomes da mesma componente nunca valem juntos. Se `b < p`, a fórmula morre.
 

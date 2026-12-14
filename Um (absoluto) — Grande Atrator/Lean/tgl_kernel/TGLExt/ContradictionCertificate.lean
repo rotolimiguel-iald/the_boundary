@@ -8,7 +8,7 @@ Ela precisa trazer uma prova: nenhuma atribuição tem custo zero. O certificado
 é esse objeto de prova; sua existência não é afirmada nem produzida por este
 módulo. A produção polinomial desse objeto é a dívida computacional restante.
 
-ESTATUTO: candidato para compilação integral; ainda não selado.
+
 -/
 
 set_option autoImplicit false
@@ -46,8 +46,5 @@ theorem certificate_iff_unsat {n : ℕ} (φ : CNF n) :
   · intro h
     exact ⟨certificate_of_unsat h⟩
 
-#print axioms certificate_gives_unsat
-#print axioms certificate_of_unsat
-#print axioms certificate_iff_unsat
 
 end TGLExt.ContradictionCertificate

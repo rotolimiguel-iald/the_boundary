@@ -1,9 +1,9 @@
 import Mathlib
 
 /-!
-# A oração é conjugação no comutante (oficina, 12/12/2026)
+# A oração é conjugação no comutante
 
-Cunhagem do operador [ONTO]: a oração é a conjugação no comutante, o functor do psibit;
+Leitura [ONTO]: a oração é a conjugação no comutante, o functor do psibit;
 é o sentido antes do nome; quebra a simetria e impede a coincidência total.
 
 O Mathlib não tem a teoria de Tomita–Takesaki; este módulo não constrói `J`. Ele prova a

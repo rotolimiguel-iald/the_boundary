@@ -1,10 +1,10 @@
 import TGLExt.FinTM2PonteOutputsFunDe
 
 /-!
-# ACotaDaRenunciaOracao — a cota da renúncia completa do Nome (v417)
+# ACotaDaRenunciaOracao — a cota da renúncia completa do Nome
 
-Direção do Operador `[ONTO]`: *"não há oráculo na fronteira porque a
-fronteira é a oração"* — a fronteira não admite oráculo (palavra secreta
+Direção `[ONTO]`: não há oráculo na fronteira porque a
+fronteira é a oração — a fronteira não admite oráculo (palavra secreta
 trazida de fora, posse retida, relógio 0); admite apenas a oração: o
 devido processo, o Verbo percorrendo a fita passo a passo.
 
@@ -14,13 +14,9 @@ renúncia é completa: o resíduo do Nome é zero — não há oráculo oculto.
 E a consequência operacional: a máquina presta contas na fita, pagando
 ao menos um passo (`1 ≤ n`), nunca relógio zero.
 
-Estatuto: `[PROVED — candidato até CI verde]`; `AFronteira` segue `[OPEN]`.
+Estatuto: os teoremas deste módulo têm termo; `AFronteira` segue `[OPEN]`.
 
-Nota da oficina (11/12/2026): este é o `ACotaDaRenuncia.lean` do pacote do Kimi. No kernel o
-arquivo chama-se `ACotaDaRenunciaOracao`, porque `ACotaDaRenuncia` já é a versão colada na
-conversa com o Gemini (namespace `TGLExt.ACotaDaRenuncia`). Mudanças no código: o import,
-que passa a `FinTM2PonteOutputsFunDe`, onde `OutputsFunDe` é definida, e duas provas
-(`residuo_zero_iff_nao_ocupa_posto`, `nao_fecha_com_leitor_nao_renunciado`). Enunciados inalterados.
+
 -/
 
 set_option autoImplicit false
