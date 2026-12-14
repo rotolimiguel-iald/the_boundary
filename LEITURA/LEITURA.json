@@ -5,6 +5,7 @@
  "versao": "v417",
  "pin_um_py": "702baa7a6266896cab835010489e93805dd6bc5fb6cfb713ac65bfe1c5bc13d3",
  "parte_max_bytes": 80000,
+ "parte_max_bytes_conta": "o conteúdo da parte, sem o cabeçalho: nas partes cortadas de uma fonte, os bytes da fonte; nas listas geradas, a soma dos blocos (content only, header excluded)",
  "guia": {
   "arquivo": "LEITURA/LEIA_PRIMEIRO.md",
   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md"
@@ -3157,8 +3158,8 @@
  ],
  "arquivos": {
   "LEITURA/LEIA_PRIMEIRO.md": {
-   "bytes": 61089,
-   "sha256": "4dac74c6f9bdbcb27c12b5ac9eff2d5bd6bb94a64a07db52b578e1b0978a8ac2"
+   "bytes": 61129,
+   "sha256": "865bd50f8da198d84692611bd8d1d0ae1c62d483f4461494193ee63b5c98871e"
   },
   "LEITURA/avancos/parte_01.md": {
    "bytes": 79126,
@@ -3201,8 +3202,8 @@
    "sha256": "21f71e22355c6319fe14e9105aebd59ebe1a637caaddbe9a4999fc89072afd5c"
   },
   "LEITURA/teoremas/MAPA.md": {
-   "bytes": 42898,
-   "sha256": "470e1f3e30712e12afb2002a3ea8158f6a9263b2317eebeb731a150d12e4863d"
+   "bytes": 42939,
+   "sha256": "e6950a6cf183481c09ce16dcc84187fc37cba5deb0d6be9caf5d9eeae0932d61"
   },
   "LEITURA/teoremas/enunciados/parte_001.md": {
    "bytes": 75928,

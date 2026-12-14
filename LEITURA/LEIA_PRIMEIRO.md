@@ -1,7 +1,7 @@
 <!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # How to read all of it · como ler tudo
 
-**For AI readers and for people.** This repository is read through raw URLs: every link below is absolute, percent-encoded and generated from `git ls-files` — never guess a folder name. Every file that a chat reader cannot take whole is either **cut in parts** here (each part ≤ 80,000 bytes, cut at line breaks, with its byte range and the sha256 of the source) or given its **route**. *Para leitores de IA e pessoas: tudo por URL raw; o que não cabe numa leitura está cortado em partes ou tem a sua rota.*
+**For AI readers and for people.** This repository is read through raw URLs: every link below is absolute, percent-encoded and generated from `git ls-files` — never guess a folder name. Every file that a chat reader cannot take whole is either **cut in parts** here (each part carries ≤ 80,000 bytes of content, cut at line breaks, after a short header with its byte range and the sha256 of the source) or given its **route**. *Para leitores de IA e pessoas: tudo por URL raw; o que não cabe numa leitura está cortado em partes ou tem a sua rota.*
 
 ## The limits of readers, measured · os limites medidos
 

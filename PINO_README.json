@@ -50,7 +50,7 @@
  },
  "leitura_ia": {
   "arquivo": "LEITURA/LEITURA.json",
-  "sha256": "dfb4ec3d0f0e73d7e566e742d9d456922d729b3eac972ccf7c4dbe607baabe06"
+  "sha256": "bdd4881716e6faf840a505ba75a70f34a4c9969416f21f75ed6f1718acd97f75"
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
  "registro_fase9_v2": {
@@ -58,5 +58,5 @@
   "bytes": 2384,
   "sha256": "7905758d4d8004a43251bc736a261cb50bcbfee52bad71a2a1e16a64bf947405"
  },
- "gerado_utc": "2026-12-14T07:08:19Z"
+ "gerado_utc": "2026-12-14T11:30:38Z"
 }
