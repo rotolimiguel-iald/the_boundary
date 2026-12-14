@@ -143,9 +143,15 @@ theorem energia_cons (C : List (ℕ × Bool)) (f : List (List (ℕ × Bool))) (x
     energia f x ≤ energia (C :: f) x ∧ energia (C :: f) x ≤ energia f x + 1 := by
   unfold energia
   by_cases h : (!(C.any fun p => (x[p.1]? == some p.2))) = true
-  · rw [List.filter_cons_of_pos (p := fun C => !(C.any fun p => (x[p.1]? == some p.2))) h, List.length_cons]
+  · have e : List.filter (fun D : List (ℕ × Bool) => !(D.any fun p => (x[p.1]? == some p.2))) (C :: f) =
+        C :: List.filter (fun D : List (ℕ × Bool) => !(D.any fun p => (x[p.1]? == some p.2))) f :=
+      List.filter_cons_of_pos h
+    rw [e, List.length_cons]
     omega
-  · rw [List.filter_cons_of_neg (p := fun C => !(C.any fun p => (x[p.1]? == some p.2))) h]
+  · have e : List.filter (fun D : List (ℕ × Bool) => !(D.any fun p => (x[p.1]? == some p.2))) (C :: f) =
+        List.filter (fun D : List (ℕ × Bool) => !(D.any fun p => (x[p.1]? == some p.2))) f :=
+      List.filter_cons_of_neg h
+    rw [e]
     omega
 
 /-- ★ Cada cláusula levanta o chão no máximo um degrau, e nunca o baixa. -/
