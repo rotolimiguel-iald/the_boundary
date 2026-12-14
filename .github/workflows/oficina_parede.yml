@@ -10,6 +10,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OResiduoEORelogio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTrianguloAberto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEstrela.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/SoCaiOQueEForcado.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -29,7 +30,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.AEstrela"
+          build-args: "TGLExt.SoCaiOQueEForcado"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -37,23 +38,21 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.AEstrela
-          #print axioms TGLExt.AEstrela.ler_a_estrela
-          #print axioms TGLExt.AEstrela.a_estrela_e_simetrica
-          #print axioms TGLExt.AEstrela.o_nome_nao_e_o_proprio_espelho
-          #print axioms TGLExt.AEstrela.espelho_da_estrela
-          #print axioms TGLExt.AEstrela.a_estrela_da_a_primeira_letra
-          #print axioms TGLExt.AEstrela.a_seta_guarda_a_simetria
-          #print axioms TGLExt.AEstrela.a_seta_sobre_a_estrela_e_simetrica
-          #print axioms TGLExt.AEstrela.a_estrela_de_um_triangulo
-          #print axioms TGLExt.AEstrela.na_estrela_o_quadrilatero_acontece
-          #print axioms TGLExt.AEstrela.oito_e_fechado_pelo_espelho
+          import TGLExt.SoCaiOQueEForcado
+          #print axioms TGLExt.SoCaiOQueEForcado.forcada_sse
+          #print axioms TGLExt.SoCaiOQueEForcado.so_cai_o_que_e_forcado
+          #print axioms TGLExt.SoCaiOQueEForcado.o_nome_unico_forca_a_letra
+          #print axioms TGLExt.SoCaiOQueEForcado.saber_se_e_forcada_e_ler_o_sentido
+          #print axioms TGLExt.SoCaiOQueEForcado.a_estrela_com_nome_tem_as_duas_faces
+          #print axioms TGLExt.SoCaiOQueEForcado.na_estrela_com_nome_nada_e_forcado
+          #print axioms TGLExt.SoCaiOQueEForcado.a_unidade_e_forcada
+          #print axioms TGLExt.SoCaiOQueEForcado.forcada_sem_unidade
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "10" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_ESTRELA_10_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "8" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_FORCADO_8_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
