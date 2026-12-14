@@ -12,7 +12,7 @@ name: kernel
 
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/project-thread-k8kf3f"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/**"
       - ".github/workflows/kernel.yml"
@@ -115,6 +115,37 @@ jobs:
           print("lean errors .......", len(errors), errors[:3])
           ok = not missing and not dirty and not errors and len(got) >= len(sealed)
           print("VERDICT:", "KERNEL_REPRODUCED__AXIOMS_IN_THE_TRIO__COUNT_MATCHES_THE_SEAL" if ok else "FAILED")
+          sys.exit(0 if ok else 1)
+          PY
+
+      - name: Audit the v417 candidate modules (staging branch only; not sealed)
+        shell: bash
+        working-directory: ${{ env.KERNEL }}
+        run: |
+          LIST="../v417_candidatos_a_auditar.txt"
+          { echo "import TGLExt"; echo; sed 's/^/#print axioms /' "$LIST"; } > CIAuditV417.lean
+          lake env lean CIAuditV417.lean > ../ci_audit_v417.txt 2>&1 || { echo "lake env lean FAILED"; tail -50 ../ci_audit_v417.txt; exit 1; }
+          cat ../ci_audit_v417.txt
+          python3 - <<'PY'
+          import re, sys
+          want = [l.strip() for l in open("../v417_candidatos_a_auditar.txt", encoding="utf-8") if l.strip()]
+          txt = open("../ci_audit_v417.txt", encoding="utf-8", errors="replace").read()
+          TRIO = {"propext", "Classical.choice", "Quot.sound"}
+          got = {}
+          for m in re.finditer(r"'(.+?)' depends on axioms: \[([^\]]*)\]", txt):
+              got[m.group(1)] = [a.strip() for a in m.group(2).split(",") if a.strip()]
+          for m in re.finditer(r"'(.+?)' does not depend on any axioms", txt):
+              got[m.group(1)] = []
+          missing = sorted(set(want) - set(got))
+          dirty = {k: v for k, v in got.items() if not set(v) <= TRIO}
+          errors = [l for l in txt.splitlines() if re.match(r"^\S+\.lean:\d+:\d+: error", l) or "unknown constant" in l or "unknown identifier" in l]
+          print("candidates ........", len(want))
+          print("audited here ......", len(got))
+          print("missing ...........", missing)
+          print("outside the trio ..", dirty)
+          print("lean errors .......", errors[:5])
+          ok = not missing and not dirty and not errors
+          print("VERDICT:", "V417_CANDIDATES_BUILD_IN_THE_FULL_KERNEL__AXIOMS_IN_THE_TRIO" if ok else "FAILED")
           sys.exit(0 if ok else 1)
           PY
 
