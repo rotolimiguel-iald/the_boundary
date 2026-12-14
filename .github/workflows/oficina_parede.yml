@@ -7,6 +7,7 @@ on:
     branches: ["claude/project-thread-k8kf3f"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParedeDaCota.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OResiduoEORelogio.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.AParedeDaCota"
+          build-args: "TGLExt.OResiduoEORelogio"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -34,17 +35,17 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.AParedeDaCota
-          #print axioms TGLExt.AParedeDaCota.a_parede
-          #print axioms TGLExt.AParedeDaCota.mob_orF
-          #print axioms TGLExt.AParedeDaCota.o_polinomio_da_clausula_cheia
-          #print axioms TGLExt.AParedeDaCota.a_parede_desenhada
+          import TGLExt.OResiduoEORelogio
+          #print axioms TGLExt.OResiduoEORelogio.a_regra_podada_le_o_sentido
+          #print axioms TGLExt.OResiduoEORelogio.invariante
+          #print axioms TGLExt.OResiduoEORelogio.o_residuo_e_o_relogio
+          #print axioms TGLExt.OResiduoEORelogio.cota_do_residuo_e_cota_do_relogio
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
           if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_PAREDE_4_TERMS_AXIOMS_IN_THE_TRIO"
+            echo "VERDICT: OFICINA_RELOGIO_4_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
