@@ -1,0 +1,50 @@
+# Oficina (staging, fora do selo): compila SO o modulo candidato AParedeDaCota e as suas
+# dependencias. Retirar antes de fundir na main.
+name: oficina-parede
+
+on:
+  push:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParedeDaCota.lean"
+      - ".github/workflows/oficina_parede.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the candidate module and what it imports
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.AParedeDaCota"
+          test: false
+          lint: false
+      - name: Audit the axioms of the candidate terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.AParedeDaCota
+          #print axioms TGLExt.AParedeDaCota.a_parede
+          #print axioms TGLExt.AParedeDaCota.mob_orF
+          #print axioms TGLExt.AParedeDaCota.o_polinomio_da_clausula_cheia
+          #print axioms TGLExt.AParedeDaCota.a_parede_desenhada
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_PAREDE_4_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
