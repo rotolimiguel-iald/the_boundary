@@ -58,8 +58,8 @@ theorem inner_compl (x : E) :
 /-- Quem é morto pelas duas projeções é zero. -/
 theorem zero_se_as_duas_matam (hsup : (K ⊔ L)ᗮ = ⊥) (x : E)
     (hP : K.starProjection x = 0) (hQ : L.starProjection x = 0) : x = 0 := by
-  have hK : x ∈ Kᗮ := Submodule.starProjection_apply_eq_zero_iff.mp hP
-  have hL : x ∈ Lᗮ := Submodule.starProjection_apply_eq_zero_iff.mp hQ
+  have hK : x ∈ Kᗮ := (K.starProjection_apply_eq_zero_iff).mp hP
+  have hL : x ∈ Lᗮ := (L.starProjection_apply_eq_zero_iff).mp hQ
   have hx : x ∈ (K ⊔ L)ᗮ := by
     rw [← Submodule.inf_orthogonal]
     exact Submodule.mem_inf.mpr ⟨hK, hL⟩
