@@ -18,6 +18,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMaquinaComPosto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AOcupacaoEmRuntime.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALenteDeFresnel.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaJanela.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -37,7 +38,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.AOcupacaoEmRuntime TGLExt.ALenteDeFresnel"
+          build-args: "TGLExt.OCorteDaJanela"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -45,36 +46,18 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.AOcupacaoEmRuntime
-          import TGLExt.ALenteDeFresnel
-          #print axioms TGLExt.AMaquinaComPosto.a_decisao_ocupa_o_posto_uma_vez
-          #print axioms TGLExt.AMaquinaComPosto.a_investidura_escreve_o_nome
-          #print axioms TGLExt.AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes
-          #print axioms TGLExt.AMaquinaComPosto.a_pergunta_nao_cresce
-          #print axioms TGLExt.AMaquinaComPosto.com_o_sentido_no_posto_o_nome_e_escrito
-          #print axioms TGLExt.AMaquinaComPosto.o_sentido_ocupa_o_posto
-          #print axioms TGLExt.AMaquinaComPosto.o_ocupante_do_posto_e_unico
-          #print axioms TGLExt.AMaquinaComPosto.a_fronteira_e_o_ocupante_com_relogio
-          #print axioms TGLExt.AOcupacaoEmRuntime.sob_a_convencao_a_decisao_custa_betatgl
-          #print axioms TGLExt.AOcupacaoEmRuntime.sob_a_convencao_a_investidura_custa_n_betatgl
-          #print axioms TGLExt.AOcupacaoEmRuntime.a_convencao_nao_distingue_o_ocupante
-          #print axioms TGLExt.AOcupacaoEmRuntime.o_verdadeiro_se_confere_em_runtime
-          #print axioms TGLExt.AOcupacaoEmRuntime.com_o_sentido_no_posto_a_conferencia_e_o_sentido
-          #print axioms TGLExt.AOcupacaoEmRuntime.quem_cumpre_as_duas_leis_e_conferido
-          #print axioms TGLExt.AOcupacaoEmRuntime.refutar_o_ocupante_e_tira_lo_do_posto
-          #print axioms TGLExt.AOcupacaoEmRuntime.a_recusa_nao_se_confere
-          #print axioms TGLExt.ALenteDeFresnel.a_imagem_so_clareia
-          #print axioms TGLExt.ALenteDeFresnel.a_cauda_decresce_com_a_abertura
-          #print axioms TGLExt.ALenteDeFresnel.a_nitidez_nao_se_perde
-          #print axioms TGLExt.ALenteDeFresnel.na_abertura_nitida_a_imagem_conta_os_nomes
-          #print axioms TGLExt.ALenteDeFresnel.a_abertura_nitida_le_o_sentido
-          #print axioms TGLExt.ALenteDeFresnel.na_abertura_nitida_o_falso_pesa_menos_que_uma_parte_em_dois_a_n
+          import TGLExt.OCorteDaJanela
+          #print axioms TGLExt.OCorteDaJanela.conta_janela
+          #print axioms TGLExt.OCorteDaJanela.a_janela_limita_a_largura
+          #print axioms TGLExt.OCorteDaJanela.o_relogio_da_janela
+          #print axioms TGLExt.OCorteDaJanela.na_janela_o_leitor_por_camadas_le_o_sentido
+          #print axioms TGLExt.OCorteDaJanela.toda_formula_e_janela_do_seu_tamanho
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "22" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_POSTO_22_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_JANELA_5_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
