@@ -124,3 +124,11 @@ TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P
 TGLExt.OEsqueletoDasDuasProjecoes.J_troca_P
 TGLExt.OEsqueletoDasDuasProjecoes.J_troca_Q
 TGLExt.OEsqueletoDasDuasProjecoes.J_troca_R
+TGLExt.AsDuasProjecoesReais.quadrados_nulos
+TGLExt.AsDuasProjecoesReais.inner_proj
+TGLExt.AsDuasProjecoesReais.inner_compl
+TGLExt.AsDuasProjecoesReais.zero_se_as_duas_matam
+TGLExt.AsDuasProjecoesReais.R_injetivo
+TGLExt.AsDuasProjecoesReais.dois_menos_R_injetivo
+TGLExt.AsDuasProjecoesReais.D_injetivo
+TGLExt.AsDuasProjecoesReais.D_cancelavel
