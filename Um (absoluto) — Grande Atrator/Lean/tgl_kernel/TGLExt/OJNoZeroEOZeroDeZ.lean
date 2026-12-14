@@ -203,4 +203,45 @@ theorem o_bit_do_sentido_e_o_zero_de_Z (f : List (List (ℕ × Bool))) (n : ℕ)
       exact hs (h.mpr hne)
     simp [decideSAT, hs, hz]
 
+/-! ## 3. Os dois zeros
+
+Palavras do operador (14/12/2026): «tem um zero que o nome não habita, que é o zero absoluto.
+Justamente essa lei dá o gradiente negativo. O zero absoluto não é habitado em tempo finito.»
+Aqui: o zero absoluto é o coeficiente constante nulo. Nele toda leitura tem energia positiva,
+e toda fórmula está num dos dois zeros e nunca nos dois. O que NÃO está aqui: critério de
+parada. Quem procura o Nome para quando o acha; no zero absoluto a procura não acha em tempo
+nenhum, e só a enumeração inteira (`2^n`) autoriza dizer «falso». -/
+
+/-- O zero absoluto: nenhuma leitura de `n` letras cumpre a fórmula. -/
+def zeroAbsoluto (f : List (List (ℕ × Bool))) (n : ℕ) : Prop := coefZ f n 0 = 0
+
+/-- No zero absoluto toda leitura tem energia positiva: o Nome não o habita. -/
+theorem o_zero_absoluto_nao_tem_nome (f : List (List (ℕ × Bool))) (n : ℕ) :
+    zeroAbsoluto f n ↔ ∀ x : List Bool, x.length = n → 0 < energia f x := by
+  unfold zeroAbsoluto
+  constructor
+  · intro h x hl
+    by_contra hx
+    have h0 : energia f x = 0 := Nat.eq_zero_of_not_pos hx
+    exact (o_zero_de_Z_conta_os_nomes f n).mpr ⟨x, hl, (energia_zero f x).mp h0⟩ h
+  · intro h
+    by_contra hne
+    obtain ⟨x, hl, hv⟩ := (o_zero_de_Z_conta_os_nomes f n).mp hne
+    have hpos := h x hl
+    rw [(energia_zero f x).mpr hv] at hpos
+    exact Nat.lt_irrefl 0 hpos
+
+/-- Os dois zeros: toda fórmula sobre as `n` primeiras variáveis ou tem Nome (zero modular
+habitado) ou está no zero absoluto, e nunca as duas coisas. -/
+theorem os_dois_zeros (f : List (List (ℕ × Bool))) (n : ℕ)
+    (hlim : ∀ C ∈ f, ∀ p ∈ C, p.1 < n) :
+    (satisfazivel f ∧ ¬ zeroAbsoluto f n) ∨ (¬ satisfazivel f ∧ zeroAbsoluto f n) := by
+  have h := o_sentido_e_o_zero_de_Z f n hlim
+  by_cases hs : satisfazivel f
+  · exact Or.inl ⟨hs, h.mp hs⟩
+  · refine Or.inr ⟨hs, ?_⟩
+    unfold zeroAbsoluto
+    by_contra hne
+    exact hs (h.mpr hne)
+
 end TGLExt.OJNoZeroEOZeroDeZ

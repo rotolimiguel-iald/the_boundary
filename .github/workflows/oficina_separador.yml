@@ -49,12 +49,14 @@ jobs:
           #print axioms TGLExt.OJNoZeroEOZeroDeZ.o_zero_de_Z_conta_os_nomes
           #print axioms TGLExt.OJNoZeroEOZeroDeZ.o_sentido_e_o_zero_de_Z
           #print axioms TGLExt.OJNoZeroEOZeroDeZ.o_bit_do_sentido_e_o_zero_de_Z
+          #print axioms TGLExt.OJNoZeroEOZeroDeZ.o_zero_absoluto_nao_tem_nome
+          #print axioms TGLExt.OJNoZeroEOZeroDeZ.os_dois_zeros
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "13" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_SEPARADOR_E_ZERO_13_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "15" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_SEPARADOR_E_ZERO_15_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
