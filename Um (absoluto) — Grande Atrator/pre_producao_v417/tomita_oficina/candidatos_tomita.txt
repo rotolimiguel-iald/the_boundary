@@ -132,3 +132,8 @@ TGLExt.AsDuasProjecoesReais.R_injetivo
 TGLExt.AsDuasProjecoesReais.dois_menos_R_injetivo
 TGLExt.AsDuasProjecoesReais.D_injetivo
 TGLExt.AsDuasProjecoesReais.D_cancelavel
+TGLExt.AEstruturaComplexaDasProjecoes.Q_idempotente
+TGLExt.AEstruturaComplexaDasProjecoes.i_comuta_R
+TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D
+TGLExt.AEstruturaComplexaDasProjecoes.quadrado_comuta
+TGLExt.AEstruturaComplexaDasProjecoes.Q_e_menos_UPU
