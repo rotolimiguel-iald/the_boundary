@@ -62,6 +62,7 @@ theorem o_resolvente_e_consequencia (w : List Bool) (i : ℕ) (C D : Cl)
         refine ⟨hq, ?_⟩
         show (!(q.1 == i && q.2 == false)) = true
         rw [eq_false_of_ne_true h2]
+        rfl
       exact List.any_eq_true.mpr ⟨q, hm, hqw⟩
   · left
     have hm : p ∈ tira i true C := by
@@ -69,6 +70,7 @@ theorem o_resolvente_e_consequencia (w : List Bool) (i : ℕ) (C D : Cl)
       refine ⟨hp, ?_⟩
       show (!(p.1 == i && p.2 == true)) = true
       rw [eq_false_of_ne_true h1]
+      rfl
     exact List.any_eq_true.mpr ⟨p, hm, hpw⟩
 
 theorem a_largura_do_resolvente (i : ℕ) (C D : Cl) :
