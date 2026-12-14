@@ -15,6 +15,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OChaoDoEspectro.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OMeioNatPorLetra.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTetoDoCorte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMaquinaComPosto.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -34,7 +35,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OTetoDoCorte"
+          build-args: "TGLExt.AMaquinaComPosto"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -42,19 +43,21 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OTetoDoCorte
-          #print axioms TGLExt.OTetoDoCorte.o_leitor_por_camadas_le_o_sentido
-          #print axioms TGLExt.OTetoDoCorte.a_camada_cabe_no_corte
-          #print axioms TGLExt.OTetoDoCorte.o_relogio_cabe_na_largura
-          #print axioms TGLExt.OTetoDoCorte.a_largura_nao_passa_do_corte
-          #print axioms TGLExt.OTetoDoCorte.residuo_vivo
-          #print axioms TGLExt.OTetoDoCorte.tem_nome_sse_camada
+          import TGLExt.AMaquinaComPosto
+          #print axioms TGLExt.AMaquinaComPosto.a_decisao_ocupa_o_posto_uma_vez
+          #print axioms TGLExt.AMaquinaComPosto.a_investidura_escreve_o_nome
+          #print axioms TGLExt.AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes
+          #print axioms TGLExt.AMaquinaComPosto.a_pergunta_nao_cresce
+          #print axioms TGLExt.AMaquinaComPosto.com_o_sentido_no_posto_o_nome_e_escrito
+          #print axioms TGLExt.AMaquinaComPosto.o_sentido_ocupa_o_posto
+          #print axioms TGLExt.AMaquinaComPosto.o_ocupante_do_posto_e_unico
+          #print axioms TGLExt.AMaquinaComPosto.a_fronteira_e_o_ocupante_com_relogio
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "6" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_TETO_6_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "8" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_POSTO_8_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
