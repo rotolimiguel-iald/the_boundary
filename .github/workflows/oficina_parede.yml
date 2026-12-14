@@ -9,6 +9,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParedeDaCota.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OResiduoEORelogio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTrianguloAberto.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEstrela.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -28,7 +29,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OTrianguloAberto"
+          build-args: "TGLExt.AEstrela"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -36,26 +37,23 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OTrianguloAberto
-          #print axioms TGLExt.OTrianguloAberto.o_triangulo_perde_um_lado
-          #print axioms TGLExt.OTrianguloAberto.a_face_que_cai
-          #print axioms TGLExt.OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas
-          #print axioms TGLExt.OTrianguloAberto.a_seta_preserva_o_sentido
-          #print axioms TGLExt.OTrianguloAberto.largura_da_seta
-          #print axioms TGLExt.OTrianguloAberto.o_triangulo_aberto_se_fecha
-          #print axioms TGLExt.OTrianguloAberto.o_triangulo_fechado_vira_quadrilatero
-          #print axioms TGLExt.OTrianguloAberto.o_quadrilatero_acontece
-          #print axioms TGLExt.OTrianguloAberto.os_triangulos_abertos_sao_poucos
-          #print axioms TGLExt.OTrianguloAberto.a_regra_da_seta_le_o_sentido
-          #print axioms TGLExt.OTrianguloAberto.o_relogio_do_triangulo_aberto
-          #print axioms TGLExt.OTrianguloAberto.oito_nao_tem_nome
-          #print axioms TGLExt.OTrianguloAberto.em_oito_nenhuma_face_cai_sozinha
+          import TGLExt.AEstrela
+          #print axioms TGLExt.AEstrela.ler_a_estrela
+          #print axioms TGLExt.AEstrela.a_estrela_e_simetrica
+          #print axioms TGLExt.AEstrela.o_nome_nao_e_o_proprio_espelho
+          #print axioms TGLExt.AEstrela.espelho_da_estrela
+          #print axioms TGLExt.AEstrela.a_estrela_da_a_primeira_letra
+          #print axioms TGLExt.AEstrela.a_seta_guarda_a_simetria
+          #print axioms TGLExt.AEstrela.a_seta_sobre_a_estrela_e_simetrica
+          #print axioms TGLExt.AEstrela.a_estrela_de_um_triangulo
+          #print axioms TGLExt.AEstrela.na_estrela_o_quadrilatero_acontece
+          #print axioms TGLExt.AEstrela.oito_e_fechado_pelo_espelho
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "13" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_TRIANGULO_13_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "10" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_ESTRELA_10_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
