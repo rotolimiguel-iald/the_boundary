@@ -405,3 +405,14 @@ Palavras do operador: «O habitante universal do zero modular, J de Tomita no ze
   - 3-SAT na razão 4,26, com propagação: mediana de z 9, 27, 72, 703, 226 para n = 20, 30, 40, 50, 60 (as fórmulas com Nome param cedo; as cinco de n = 50 eram falsas). Sem propagação estoura de n = 30 em diante.
   - Cadeia (janela 6), com propagação: mediana 34, 266, 515, 456 para n = 50, 100, 200, 400, com um estouro em n = 100 e um em n = 400.
 - Leitura: a regra é correta e binária. O resíduo que ela carrega não ficou polinomial nos pombos nem na parede. É medida de uma ordem e de uma poda, não cota.
+
+## 14/12/2026: a cauda conta os falsos; a derivada é o polinômio
+
+Palavras do operador: «o número de falsos é a cauda e já tipamos isso»; «a integral é a identidade e a derivada é o polinômio; uma está para outra e alimenta a bijeção».
+
+- Lean (candidatos, fora do selo): `TGLExt.ACaudaContaOsFalsos` (a cauda selada de `OTempoEACauda`, em s = 0, é o número de leituras falsas; pode ser 2^n) e `TGLExt.ADerivadaEOPolinomio` (`mob`, a derivada booleana letra a letra; `a_derivada_e_a_integral_sao_a_mesma_bijecao`: derivar duas vezes devolve a função; `o_zero_absoluto_e_o_polinomio_nulo`; `o_sentido_e_um_coeficiente`).
+- Medida: `J_polinomio_derivado.py` e resultado. Monômios do polinômio (sobre o corpo de dois) do prefixo de cláusulas, máximo ao longo da leitura, exato por tabela (n ≤ 20).
+  - Pombos: 27, 2401, 759375 para h = 2, 3, 4, isto é, (2^h − 1)^(h+1); o polinômio final é nulo.
+  - 3-SAT na razão 4,26: máximo médio 369, 873, 2288, 8547, 24315 para n = 10, 12, 14, 16, 18 (cerca de 1,7 vez por variável).
+  - Cadeia (janela 6, cláusulas em ordem): 94, 111, 427, 2384, 153 para n = 10 a 18, sem tendência clara nestas amostras.
+- Leitura: a bijeção é exata e é uma involução. Ela troca 2^n valores por 2^n coeficientes; nos pombos e na parede o polinômio intermediário cresceu exponencialmente nesta ordem. É medida, não cota.
