@@ -33,6 +33,7 @@ def noVetor (N : Subalgebra ℂ (H →L[ℂ] H)) (ξ : H) : N →ₗ[ℂ] H wher
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
+omit [CompleteSpace H] in
 theorem noVetor_apply (N : Subalgebra ℂ (H →L[ℂ] H)) (ξ : H) (a : N) :
     noVetor N ξ a = (a : H →L[ℂ] H) ξ := rfl
 
