@@ -21,6 +21,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaJanela.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoComoProjecao.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoTruncado.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoCompleto.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -40,7 +41,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFechoTruncado"
+          build-args: "TGLExt.OFechoCompleto"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -48,18 +49,17 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OFechoTruncado
-          #print axioms TGLExt.OFechoTruncado.o_resolvente_e_consequencia
-          #print axioms TGLExt.OFechoTruncado.a_largura_do_resolvente
-          #print axioms TGLExt.OFechoTruncado.o_passo_guarda_as_leituras
-          #print axioms TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido
-          #print axioms TGLExt.OFechoTruncado.o_fecho_truncado_e_correto
+          import TGLExt.OFechoCompleto
+          #print axioms TGLExt.OFechoCompleto.um_passo
+          #print axioms TGLExt.OFechoCompleto.o_saturado_sem_vazia_tem_leitura
+          #print axioms TGLExt.OFechoCompleto.o_fecho_e_completo_onde_nao_corta
+          #print axioms TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_TRUNCADO_5_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_COMPLETO_4_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
