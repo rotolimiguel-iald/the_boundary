@@ -14,6 +14,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ONomeProprio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OChaoDoEspectro.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OMeioNatPorLetra.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTetoDoCorte.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -33,7 +34,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OChaoDoEspectro TGLExt.OMeioNatPorLetra"
+          build-args: "TGLExt.OTetoDoCorte"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -41,26 +42,19 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OChaoDoEspectro
-          import TGLExt.OMeioNatPorLetra
-          #print axioms TGLExt.OChaoDoEspectro.o_chao_esta_abaixo_de_toda_leitura
-          #print axioms TGLExt.OChaoDoEspectro.o_chao_nao_passa_do_numero_de_clausulas
-          #print axioms TGLExt.OChaoDoEspectro.o_chao_e_atingido
-          #print axioms TGLExt.OChaoDoEspectro.o_chao_e_zero_sse_tem_nome
-          #print axioms TGLExt.OChaoDoEspectro.o_bit_do_sentido_e_o_chao
-          #print axioms TGLExt.OChaoDoEspectro.o_zero_absoluto_e_o_chao_levantado
-          #print axioms TGLExt.OChaoDoEspectro.cada_clausula_levanta_o_chao_no_maximo_um_degrau
-          #print axioms TGLExt.OMeioNatPorLetra.meio_nat_e_menos_que_ln_dois
-          #print axioms TGLExt.OMeioNatPorLetra.o_que_sobra_por_letra
-          #print axioms TGLExt.OMeioNatPorLetra.o_preco_por_letra
-          #print axioms TGLExt.OMeioNatPorLetra.meio_nat_por_letra_nao_fecha
-          #print axioms TGLExt.OMeioNatPorLetra.ha_custo_que_meio_nat_nao_paga
+          import TGLExt.OTetoDoCorte
+          #print axioms TGLExt.OTetoDoCorte.o_leitor_por_camadas_le_o_sentido
+          #print axioms TGLExt.OTetoDoCorte.a_camada_cabe_no_corte
+          #print axioms TGLExt.OTetoDoCorte.o_relogio_cabe_na_largura
+          #print axioms TGLExt.OTetoDoCorte.a_largura_nao_passa_do_corte
+          #print axioms TGLExt.OTetoDoCorte.residuo_vivo
+          #print axioms TGLExt.OTetoDoCorte.tem_nome_sse_camada
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "12" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_CHAO_E_MEIO_NAT_12_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "6" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_TETO_6_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
