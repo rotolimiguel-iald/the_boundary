@@ -31,8 +31,8 @@ local notation "Fm" => List (List (ℕ × Bool))
 /-- A cláusula sem a letra `i` no sinal `b`. -/
 def tira (i : ℕ) (b : Bool) (C : Cl) : Cl := C.filter fun p => !(p.1 == i && p.2 == b)
 
-/-- O resolvente de `C` e `D` na letra `i`. -/
-def resolvente (i : ℕ) (C D : Cl) : Cl := tira i true C ++ tira i false D
+/-- O resolvente de `C` e `D` na letra `i`, sem letra repetida. -/
+def resolvente (i : ℕ) (C D : Cl) : Cl := (tira i true C ++ tira i false D).dedup
 
 /-- ★ O resolvente é consequência. -/
 theorem o_resolvente_e_consequencia (w : List Bool) (i : ℕ) (C D : Cl)
@@ -42,8 +42,6 @@ theorem o_resolvente_e_consequencia (w : List Bool) (i : ℕ) (C D : Cl)
   obtain ⟨q, hq, hqw⟩ := List.any_eq_true.mp hD
   have hpw' : w[p.1]? = some p.2 := beq_iff_eq.mp hpw
   have hqw' : w[q.1]? = some q.2 := beq_iff_eq.mp hqw
-  show ((tira i true C ++ tira i false D).any fun p => (w[p.1]? == some p.2)) = true
-  rw [List.any_append, Bool.or_eq_true]
   by_cases h1 : (p.1 == i && p.2 == true) = true
   · by_cases h2 : (q.1 == i && q.2 == false) = true
     · exfalso
@@ -56,29 +54,32 @@ theorem o_resolvente_e_consequencia (w : List Bool) (i : ℕ) (C D : Cl)
       rw [e1, e2] at hpw'
       rw [e3, e4, hpw'] at hqw'
       simp at hqw'
-    · right
-      have hm : q ∈ tira i false D := by
+    · have hm : q ∈ tira i false D := by
         apply List.mem_filter.mpr
         refine ⟨hq, ?_⟩
         show (!(q.1 == i && q.2 == false)) = true
         rw [eq_false_of_ne_true h2]
         rfl
-      exact List.any_eq_true.mpr ⟨q, hm, hqw⟩
-  · left
-    have hm : p ∈ tira i true C := by
+      have hr : q ∈ resolvente i C D :=
+        List.mem_dedup.mpr (List.mem_append_right _ hm)
+      exact List.any_eq_true.mpr ⟨q, hr, hqw⟩
+  · have hm : p ∈ tira i true C := by
       apply List.mem_filter.mpr
       refine ⟨hp, ?_⟩
       show (!(p.1 == i && p.2 == true)) = true
       rw [eq_false_of_ne_true h1]
       rfl
-    exact List.any_eq_true.mpr ⟨p, hm, hpw⟩
+    have hr : p ∈ resolvente i C D :=
+      List.mem_dedup.mpr (List.mem_append_left _ hm)
+    exact List.any_eq_true.mpr ⟨p, hr, hpw⟩
 
 theorem a_largura_do_resolvente (i : ℕ) (C D : Cl) :
     (resolvente i C D).length ≤ C.length + D.length := by
   have h1 : (tira i true C).length ≤ C.length := List.length_filter_le _ C
   have h2 : (tira i false D).length ≤ D.length := List.length_filter_le _ D
-  show (tira i true C ++ tira i false D).length ≤ C.length + D.length
-  rw [List.length_append]
+  have h3 : (resolvente i C D).length ≤ (tira i true C ++ tira i false D).length :=
+    (List.dedup_sublist _).length_le
+  rw [List.length_append] at h3
   omega
 
 /-- Todos os resolventes, nas letras de `0` a `n − 1`. -/
