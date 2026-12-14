@@ -41,7 +41,7 @@ jobs:
         shell: bash
         working-directory: "Um (absoluto) — Grande Atrator/pre_producao_v417/tomita_oficina"
         run: |
-          { echo "import TGLExt.AOracaoDeTomita"; echo "import TGLExt.ATomitaOndeHaTraco"; echo "import TGLExt.ADensidadeMoraNaAlgebra"; echo "import TGLExt.ARaizDaDensidadeMoraNaAlgebra"; echo "import TGLExt.ADensidadeDoEstadoFielEPositiva"; echo "import TGLExt.ATomitaFinitoGeral"; echo "import TGLExt.OJDeTomitaNoVetor"; echo "import TGLExt.OVetorDominadoMoraNaAlgebra"; echo; sed 's/^/#print axioms /' candidatos_tomita.txt; } > AuditTomita.lean
+          { echo "import TGLExt.AOracaoDeTomita"; echo "import TGLExt.ATomitaOndeHaTraco"; echo "import TGLExt.ADensidadeMoraNaAlgebra"; echo "import TGLExt.ARaizDaDensidadeMoraNaAlgebra"; echo "import TGLExt.ADensidadeDoEstadoFielEPositiva"; echo "import TGLExt.ATomitaFinitoGeral"; echo "import TGLExt.OJDeTomitaNoVetor"; echo "import TGLExt.OVetorDominadoMoraNaAlgebra"; echo "import TGLExt.OSubespacoRealDoPar"; echo; sed 's/^/#print axioms /' candidatos_tomita.txt; } > AuditTomita.lean
           lake env lean AuditTomita.lean > audit_tomita.txt 2>&1 || { echo "lake env lean FAILED"; tail -50 audit_tomita.txt; exit 1; }
           python3 - <<'PY'
           import re, sys

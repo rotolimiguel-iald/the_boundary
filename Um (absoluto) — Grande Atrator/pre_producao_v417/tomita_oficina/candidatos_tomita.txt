@@ -111,3 +111,10 @@ TGLExt.OVetorDominadoMoraNaAlgebra.noVetor
 TGLExt.OVetorDominadoMoraNaAlgebra.noVetor_apply
 TGLExt.OVetorDominadoMoraNaAlgebra.extensao
 TGLExt.OVetorDominadoMoraNaAlgebra.o_vetor_dominado_mora_na_algebra
+TGLExt.OSubespacoRealDoPar.K
+TGLExt.OSubespacoRealDoPar.estrela_de_I
+TGLExt.OSubespacoRealDoPar.parte_imaginaria_autoadjunta
+TGLExt.OSubespacoRealDoPar.pareamento_real
+TGLExt.OSubespacoRealDoPar.pareamento_real_no_fecho
+TGLExt.OSubespacoRealDoPar.K_inter_iK
+TGLExt.OSubespacoRealDoPar.K_mais_iK_denso
