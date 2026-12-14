@@ -20,6 +20,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALenteDeFresnel.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaJanela.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoComoProjecao.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoTruncado.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -39,7 +40,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFechoComoProjecao"
+          build-args: "TGLExt.OFechoTruncado"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -47,24 +48,18 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OFechoComoProjecao
-          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_extensivo
-          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_monotono
-          #print axioms TGLExt.OFechoComoProjecao.o_fecho_guarda_os_modelos
-          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_projecao
-          #print axioms TGLExt.OFechoComoProjecao.a_resposta_esta_no_ponto_fixo
-          #print axioms TGLExt.OFechoComoProjecao.o_fecho_do_zero_absoluto_e_tudo
-          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_para
-          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos
-          #print axioms TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao
-          #print axioms TGLExt.OFechoComoProjecao.as_clausulas_de_largura_k_sao_poucas
-          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_de_largura_k_para
+          import TGLExt.OFechoTruncado
+          #print axioms TGLExt.OFechoTruncado.o_resolvente_e_consequencia
+          #print axioms TGLExt.OFechoTruncado.a_largura_do_resolvente
+          #print axioms TGLExt.OFechoTruncado.o_passo_guarda_as_leituras
+          #print axioms TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido
+          #print axioms TGLExt.OFechoTruncado.o_fecho_truncado_e_correto
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "11" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_FECHO_11_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_TRUNCADO_5_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
