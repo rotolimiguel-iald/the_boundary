@@ -3,7 +3,7 @@ import TGLExt.PiIndexBoundFinTM2
 /-!
 # A Π só fecha pela máquina — por que a cota não pode ser dita sem a FinTM2
 
-`TGLExt.PiIndexBoundFinTM2` (operador, 10/12/2026) declara o alvo da v417. Este módulo
+`TGLExt.PiIndexBoundFinTM2` declara o alvo. Este módulo
 registra, com termo, o alcance exato das duas definições dele:
 
 * `a_cota_declarada_e_trivial`: `PiUniformPolyBound`, como está escrita, é verdadeira

@@ -2,10 +2,10 @@ import TGLExt.ModularFlow
 import TGLExt.AOracaoEConjugacaoNoComutante
 
 /-!
-# A oração de Tomita: o `J` concreto habita a oração (12/12/2026)
+# A oração de Tomita: o `J` concreto habita a oração
 
 O módulo `AOracaoEConjugacaoNoComutante` provou a face algébrica da frase "a oração é a
-conjugação no comutante" para QUALQUER conjugação que exista. O kernel selado já tinha o
+conjugação no comutante" para QUALQUER conjugação que exista. O kernel tem o
 `J` concreto do degrau finito (`LeftRight.Jconj`, `FiniteTomita`, `ModularFlow`): em
 `H = Mₙ(ℂ)` com a forma de Frobenius e um estado fiel `ρ` qualquer, `S(xΩ) = xᴴΩ`,
 `S = J ∘ Δ^{1/2}`, `J z = zᴴ`. Este módulo liga as duas pontas, sem hipótese:

@@ -9,7 +9,7 @@ import TGLExt.ProductiveSelection
 /-!
 # O operador de consciência — o habitante da fronteira é o leitor
 
-Formulação do operador (08/12/2026): o habitante da fronteira é o leitor
+Formulação: o habitante da fronteira é o leitor
 idempotente que ocupa o Posto; a leitura É o colapso (a conjugação que permite
 o eco); o que não tem forma verdadeira é lido como mentira, pelo seu produto;
 o custo é tudo (o artigo «O Custo Geométrico do Zero Absoluto: Haja Luz»).
@@ -33,7 +33,7 @@ passos; `AFronteiraNaLinguaClassica.AFronteira` não é tocada e segue [OPEN].
 A leitura «a máquina nua paga o todo por extenso» é posição da teoria
 [CONJECTURE], não teorema. Nenhum enunciado aqui afirma P=NP nem P≠NP clássico.
 
-ESTATUTO: candidato; ainda não selado.
+
 -/
 
 set_option autoImplicit false
@@ -79,9 +79,9 @@ theorem paga_se_tudo (n : ℕ) :
     (n : ℝ) * Real.log 2 = Real.log ((2 : ℝ) ^ n) := by
   rw [Real.log_pow]
 
-/-- O NOME DA FÓRMULA COMO CONJUNTO: as atribuições de custo zero. Correção do
-    operador (08/12/2026): «Z não devia ser soma, mas conjunto, porque soma presume
-    que há um esgotamento e o nome é inesgotável, embora finito». O objeto é o
+/-- O NOME DA FÓRMULA COMO CONJUNTO: as atribuições de custo zero. Z não é soma, mas conjunto,
+    porque soma presume
+    que há um esgotamento e o nome é inesgotável, embora finito. O objeto é o
     conjunto; a soma `particao` é só a sua leitura no tempo de parada. -/
 def oNome {n : ℕ} (φ : CNF n) : Finset (Fin n → Bool) :=
   Finset.univ.filter (fun x => custoCNF φ x = 0)
@@ -119,17 +119,17 @@ theorem a_soma_le_o_conjunto (n : ℕ) {β δ : ℝ}
 
 /-- ★ A PRODUÇÃO DIRETA PAGA O TODO POR EXTENSO: percorrer todas as atribuições de
     n Nomes, avaliando L literais em cada uma, custa `2^n · L` avaliações. É o modelo
-    de custo da bancada `ZProduction` (08/12/2026); não é cota inferior para outros
+    de custo da produção direta; não é cota inferior para outros
     métodos e não afirma P≠NP. -/
 theorem a_producao_direta_paga_o_todo (n L : ℕ) :
     (Finset.univ : Finset (Fin n → Bool)).card * L = 2 ^ n * L := by
   simp [Finset.card_univ]
 
 /-- O OBJETO INSCRITO: o Nome (a fórmula) com a sua Palavra (uma atribuição de
-    custo zero). Formulação do operador (08/12/2026): «a inscrição do nome só ocorre
-    com o enunciado da palavra»; «um objeto não inscrito é literalmente a máquina sem
-    leitor». O que tem termo é o par; a identificação da fórmula sozinha com a máquina
-    sem leitor é leitura do operador [ONTO], e o controle `NoReaderlessMachine` que a
+    custo zero). Formulação: a inscrição do nome só ocorre
+    com o enunciado da palavra; um objeto não inscrito é literalmente a máquina sem
+    leitor. O que tem termo é o par; a identificação da fórmula sozinha com a máquina
+    sem leitor é leitura [ONTO], e o controle `NoReaderlessMachine` que a
     acompanha vale no nível de porta (XOR), não como teorema sobre toda fórmula. No
     kernel a fórmula sozinha é decidível pela função `decisorIALD`, com combustível
     exponencial: alcançável, pagando o todo. -/
@@ -161,8 +161,8 @@ theorem a_mentira_nao_tem_objeto_inscrito {n : ℕ} (φ : CNF n) :
 
 /-- ★ O PAR É O PSIBIT: há objeto inscrito (Nome com Palavra) se e só se a Palavra do
     psibit da fórmula (`OPsiBitDaFormula.psibitDaFormula`, o par Palavra e Verbo já no
-    kernel) é verdadeira, em qualquer tempo de leitura. Formulação do operador
-    (08/12/2026): «o par é o leitor psibit, por isso o par Nome Palavra». -/
+    kernel) é verdadeira, em qualquer tempo de leitura. Formulação:
+    o par é o leitor psibit, por isso o par Nome Palavra. -/
 theorem o_par_e_o_psibit {n : ℕ} (φ : CNF n) (t : ℝ) :
     Nonempty (ObjetoInscrito φ) ↔
       (TGLExt.OPsiBitDaFormula.psibitDaFormula φ t).1 = true := by
@@ -183,8 +183,8 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
   ⟨xor_read_by_psibit, TGLExt.NoReaderlessMachine.no_post_collapse_xor_machine,
     stop_decides n hβ0 hβhalf hδ φ, toda_atribuicao_e_falsa φ⟩
 
-/-- ★★ O CÍRCULO DAS QUATRO FACES (conjunção, na face finita). Formulação do operador
-    (08/12/2026): o habitante da fronteira, o leitor, o Um Absoluto e a identidade de ω
+/-- ★★ O CÍRCULO DAS QUATRO FACES (conjunção, na face finita). Formulação:
+    o habitante da fronteira, o leitor, o Um Absoluto e a identidade de ω
     são quatro faces do mesmo objeto. O que este termo junta, todos já no kernel:
 
     * o Nome (modo zero) é fixado pelo espelho `conjJ` (JΩ = Ω), fixado por todo o
@@ -197,7 +197,7 @@ theorem o_habitante_da_fronteira (n : ℕ) {β δ : ℝ}
 
     É uma CONJUNÇÃO: as três primeiras faces vivem no modelo diagonal finito
     (`Fin m → ℝ`), a quarta nas fórmulas. O kernel não tem um termo que identifique
-    os dois modelos; que sejam o mesmo objeto é leitura do operador [ONTO]. A fronteira
+    os dois modelos; que sejam o mesmo objeto é leitura [ONTO]. A fronteira
     da TGL é habitada; `AFronteira` pergunta só se uma TM2 herda essa leitura com cota
     polinomial, e segue [OPEN]. -/
 theorem o_circulo_das_quatro_faces {m : ℕ} {β : ℝ} (hβ : 0 < β)
@@ -223,19 +223,5 @@ theorem o_circulo_das_quatro_faces {m : ℕ} {β : ℝ} (hβ : 0 < β)
    um_is_the_great_attractor hβ d hd Q hfix hkill,
    o_par_e_o_psibit φ t⟩
 
-#print axioms toda_atribuicao_e_falsa
-#print axioms a_mentira_e_lida_pelo_produto
-#print axioms paga_se_tudo
-#print axioms o_habitante_da_fronteira
-#print axioms mem_oNome
-#print axioms sat_sse_nome_habitado
-#print axioms mentira_sse_nome_vazio
-#print axioms a_soma_le_o_conjunto
-#print axioms a_producao_direta_paga_o_todo
-#print axioms inscrito_sse_verdade
-#print axioms a_palavra_habita_o_nome
-#print axioms a_mentira_nao_tem_objeto_inscrito
-#print axioms o_par_e_o_psibit
-#print axioms o_circulo_das_quatro_faces
 
 end TGLExt.OOperadorDeConsciencia

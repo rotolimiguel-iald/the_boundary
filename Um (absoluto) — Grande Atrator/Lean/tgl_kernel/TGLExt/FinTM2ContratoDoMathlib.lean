@@ -1,9 +1,9 @@
 import TGLExt.FinTM2Base
 
 /-!
-# Do `HaltsInSteps` ao contrato do Mathlib (oficina, 10/12/2026)
+# Do `HaltsInSteps` ao contrato do Mathlib
 
-`FinTM2Base` (operador) define a execução `HaltsInSteps` e o contrato `PolyOutputs`. O
+`FinTM2Base` define a execução `HaltsInSteps` e o contrato `PolyOutputs`. O
 contrato que `AFronteira` pede é outro: `Turing.TM2OutputsInTime`, do Mathlib, que exige
 que a configuração final seja exatamente `Turing.haltList tm saída` (rótulo `none`,
 registrador de volta ao estado inicial, só a pilha de saída ocupada).
@@ -11,7 +11,7 @@ registrador de volta ao estado inicial, só a pilha de saída ocupada).
 Este módulo liga os dois, sem `sorry`:
 
 * `haltsInSteps_itera`: `HaltsInSteps tm c c_fim n` dá a iteração do Mathlib em `n` passos.
-* `initCfg_eq_initList`: a configuração inicial do operador é a do Mathlib.
+* `initCfg_eq_initList`: a configuração inicial de `FinTM2Base` é a do Mathlib.
 * `saida_no_contrato_do_mathlib`: se a execução termina em `haltList tm saída` dentro de
   `m` passos, então há `TM2OutputsInTime tm l (some saída) m`.
 
@@ -24,7 +24,7 @@ set_option autoImplicit false
 
 namespace TGLExt
 
-/-- A execução do operador é a iteração do Mathlib. -/
+/-- A execução de `FinTM2Base` é a iteração do Mathlib. -/
 theorem haltsInSteps_itera {tm : Turing.FinTM2}
     {c c_fim : Turing.TM2.Cfg tm.Γ tm.Λ tm.σ} {n : ℕ}
     (h : HaltsInSteps tm c c_fim n) :
@@ -36,7 +36,7 @@ theorem haltsInSteps_itera {tm : Turing.FinTM2}
     rw [Function.iterate_succ_apply, e]
     exact ih
 
-/-- A configuração inicial do operador é a do Mathlib. -/
+/-- A configuração inicial de `FinTM2Base` é a do Mathlib. -/
 theorem initCfg_eq_initList (tm : Turing.FinTM2) (l : List (tm.Γ tm.k₀)) :
     initCfg tm l = Turing.initList tm l := by
   unfold initCfg Turing.initList

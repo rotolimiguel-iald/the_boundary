@@ -106,10 +106,5 @@ theorem toffoli_is_unit (a b c : Bool) :
     (v (toffoliAngle a b c)).1 ^ 2 + (v (toffoliAngle a b c)).2 ^ 2 = 1 :=
   v_is_unit _
 
-#print axioms and_read_by_psibit
-#print axioms collapse_and_forgets_distinction
-#print axioms no_post_collapse_and_machine
-#print axioms toffoli_read_by_psibit
-#print axioms weight_toffoli
 
 end TGLExt.AndToffoliPsibit

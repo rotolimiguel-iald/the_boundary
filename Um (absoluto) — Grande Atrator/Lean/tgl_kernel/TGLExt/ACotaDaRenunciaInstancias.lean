@@ -2,7 +2,7 @@ import TGLExt.ACotaDaRenuncia
 import TGLExt.FinTM2Poco
 import TGLExt.FinTM2VerificadorCru
 
-/-! Instâncias da Cota Integral da Renúncia nas máquinas reais (operador, 11/12/2026). -/
+/-! Instâncias da Cota Integral da Renúncia nas máquinas reais. -/
 
 namespace TGLExt
 

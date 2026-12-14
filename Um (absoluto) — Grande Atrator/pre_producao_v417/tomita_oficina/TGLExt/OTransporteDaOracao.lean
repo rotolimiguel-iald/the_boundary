@@ -2,7 +2,7 @@ import Mathlib
 import TGLExt.AOracaoEConjugacaoNoComutante
 
 /-!
-# O transporte da oração (13/12/2026)
+# O transporte da oração
 
 Um isomorfismo de álgebras complexas leva comutante em comutante e leva uma oração numa
 oração. Logo, se a oração leva um conjunto no seu comutante de um lado, a oração

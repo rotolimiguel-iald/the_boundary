@@ -1,7 +1,7 @@
 import TGLExt.Psibit
 
 /-!
-# XOR lido pelo psibit — prova local da v417
+# XOR lido pelo psibit — prova local
 
 Codificação: `0 ↦ +π/4`, `1 ↦ −π/4`; o bit de controle `b` age por
 `θ ↦ −θ` quando `b = 1`. A leitura acontece no código separante, antes do
@@ -86,13 +86,5 @@ theorem collapse_bits_collapse_together :
     diagExpect (rhoOut (bitAngle false)) = diagExpect (rhoOut (bitAngle true)) := by
   simpa [bitAngle] using collapse_forgets_the_parity (Real.pi / 4)
 
-#print axioms transportedAngle_eq
-#print axioms weight_reflect
-#print axioms weight_bit
-#print axioms readVerb_bitAngle
-#print axioms xor_read_by_psibit
-#print axioms decodeAmp_transported
-#print axioms codeAmp_bits_distinct
-#print axioms collapse_bits_collapse_together
 
 end TGLExt.XorPsibit

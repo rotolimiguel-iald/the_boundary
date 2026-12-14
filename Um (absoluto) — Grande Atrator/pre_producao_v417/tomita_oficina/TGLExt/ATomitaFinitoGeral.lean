@@ -2,7 +2,7 @@ import TGLExt.ADensidadeDoEstadoFielEPositiva
 import TGLExt.OTransporteDaOracao
 
 /-!
-# Tomita finito geral (13/12/2026)
+# Tomita finito geral
 
 O teorema do comutante de Tomita para um par `(M, Ω)` QUALQUER em dimensão finita: `M` é
 uma subálgebra-* de `Mₙ(ℂ)` agindo em `ℂⁿ`, e `Ω ∈ ℂⁿ` é cíclico (`MΩ = ℂⁿ`) e separador

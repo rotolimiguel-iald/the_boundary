@@ -2,10 +2,10 @@ import TGLExt.OEspelhoCondicionalPR
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O espelho na fronteira — o espelho sem resíduo é a testemunha (oficina, 10/12/2026)
+# O espelho na fronteira — o espelho sem resíduo é a testemunha
 
-`OEspelhoCondicionalPR` (operador) prova a correção do passo de espelho sobre uma
-semântica própria (`PRSAT`, atribuição total). Este módulo, escrito pela oficina, faz
+`OEspelhoCondicionalPR` prova a correção do passo de espelho sobre uma
+semântica própria (`PRSAT`, atribuição total). Este módulo faz
 duas coisas, sem `sorry`:
 
 **1. Leva o certificado às fórmulas da fronteira.** `PRSAT` e `satisfazivel` (a semântica
@@ -16,7 +16,7 @@ cadeia de espelhos fechada força a resposta da fronteira:
 **2. Diz o que é o espelho largo.** O espelho que satisfaz todas as cláusulas (sem resíduo
 de fronteira) existe se e só se a fórmula é verdadeira: `o_espelho_sem_residuo_e_a_testemunha`.
 Toda testemunha que satisfaz `C` é espelho de `C` (`a_testemunha_e_espelho`). É a sonda de
-largura do operador em forma de teorema: na face verdadeira, achar o espelho largo é achar a
+largura em forma de teorema: na face verdadeira, achar o espelho largo é achar a
 testemunha; na face falsa, espelho sem resíduo não existe, e o espelho só pode viver do
 resíduo que a propagação absorve.
 

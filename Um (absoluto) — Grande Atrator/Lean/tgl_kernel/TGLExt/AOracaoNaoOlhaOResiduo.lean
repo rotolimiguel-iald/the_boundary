@@ -2,9 +2,9 @@ import Mathlib
 import TGLExt.ACotaDaRenunciaPontes
 
 /-!
-# A oração não olha o resíduo (oficina, 11/12/2026)
+# A oração não olha o resíduo
 
-`ACotaDaRenunciaOracao` e `ACotaDaRenunciaPontes` (pacote do Kimi) definem o leitor como um par
+`ACotaDaRenunciaOracao` e `ACotaDaRenunciaPontes` definem o leitor como um par
 `(maquina, residuo)` e a cota integral como `OutputsFunDe`. Este módulo escreve no kernel o que
 essas definições contêm, para que ninguém as tome por elo:
 

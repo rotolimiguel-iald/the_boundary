@@ -2,9 +2,9 @@ import Mathlib
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O sentido constrói o Nome (oficina, 12/12/2026)
+# O sentido constrói o Nome
 
-Cunhagem do operador [ONTO]: decidir toda CNF é só reconhecer o sentido, para onde a fita
+Leitura [ONTO]: decidir toda CNF é só reconhecer o sentido, para onde a fita
 corre; o sentido de um bit já carrega o Nome inteiro dobrado dentro dele.
 
 Este módulo prova a face clássica dessa frase (a autoredutibilidade de SAT) sobre as

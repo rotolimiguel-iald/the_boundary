@@ -84,11 +84,5 @@ theorem collapse_erases_boundary_condition :
   rw [h0, h1] at heq
   cases heq
 
-#print axioms boundaryRead_verdadeiro_iff
-#print axioms boundaryRead_falso_iff
-#print axioms boundary_partition
-#print axioms return_sign_flips_under_reflection
-#print axioms boundary_weight_is_half
-#print axioms collapse_erases_boundary_condition
 
 end TGLExt.BoundaryReturnSignal

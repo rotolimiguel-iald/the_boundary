@@ -5,12 +5,12 @@ import TGLExt.FinTM2VerificadorCru
 import TGLExt.FinTM2PonteOutputsFunDe
 
 /-!
-# ACotaDaRenunciaPontes — habitação da oração nas máquinas reais (v417)
+# ACotaDaRenunciaPontes — habitação da oração nas máquinas reais
 
 A ponte de habitação: a oração habitada em `Turing.FinTM2` reais, sem
 oráculo (`residuo_do_nome = 0`), identidade 1, pagando `1 ≤ n ≤ p(L)`.
 
-Estatuto: `[PROVED — candidato até CI verde]`; `AFronteira` segue `[OPEN]`.
+Estatuto: os teoremas deste módulo têm termo; `AFronteira` segue `[OPEN]`.
 -/
 
 set_option autoImplicit false

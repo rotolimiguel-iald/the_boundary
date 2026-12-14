@@ -4,7 +4,7 @@
   "titulo": "tools/readme_pinado/readme_partes",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-01T14:58:38Z",
+  "gerado_utc": "2026-12-14T11:31:43Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "tools/readme_pinado",
@@ -87,8 +87,8 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/nucleo.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/nucleo.md",
-      "sha256_16": "094eee65e5418214",
-      "bytes": 6092
+      "sha256_16": "f073dd4993b4bc34",
+      "bytes": 6351
     },
     {
       "nome": "p_igual_np.md",
@@ -104,5 +104,5 @@
   "total_arquivos_nesta_pasta": 8,
   "total_arquivos_com_subpastas": 8,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools/readme_pinado/readme_partes",
-  "rodape": "gerado por script de git ls-files em 2026-12-01 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
 }

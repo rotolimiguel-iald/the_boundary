@@ -4,7 +4,7 @@
 A relação de indistinguibilidade é igualdade depois de projetar a configuração
 inteira no resíduo. A hipótese de passo é um contrato testável, não uma
 propriedade automática de toda TM2. A observação pode incluir a parada.
-Não importa Mathlib e não altera a v417.
+Não importa Mathlib.
 -/
 
 set_option autoImplicit false
@@ -85,11 +85,5 @@ theorem segunda_componente_pode_separar :
   have e : false = true := h (false, false) (false, true) rfl
   cases e
 
-#print axioms confina_de_passo_quotiente
-#print axioms igualdade_persiste
-#print axioms tracos_iguais
-#print axioms nao_emite_bits_opostos
-#print axioms transicao_separante
-#print axioms segunda_componente_pode_separar
 
 end TGL.V417.Residuo

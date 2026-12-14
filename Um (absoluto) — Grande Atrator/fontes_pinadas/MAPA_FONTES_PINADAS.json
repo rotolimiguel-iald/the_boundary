@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-01T09:56:12-03:00",
- "um_py_pin": "087b2b3881d097a2bbe89d30ab1bbee42e6e41cdd7adc56f283426a09895c157",
+ "gerado_em": "2026-12-14T03:59:26-03:00",
+ "um_py_pin": "702baa7a6266896cab835010489e93805dd6bc5fb6cfb713ac65bfe1c5bc13d3",
  "leia": "O um.py relê cada fonte pelo caminho absoluto em caminho_exigido_pelo_um_py e confere sha256 e bytes; para reproduzir os registros (v392 em diante) em outra máquina, copie cada arquivo de caminho_no_espelho para esse caminho. Sem isso o registro diz NOT_SEALED_THIS_RUN (fail-closed), por desenho.",
- "n_fontes": 629,
- "n_publicadas": 628,
+ "n_fontes": 631,
+ "n_publicadas": 630,
  "fontes": [
   {
    "dicionario": "_V392_FONTES",
@@ -6290,7 +6290,26 @@
    "sha256": "daa7a11b2320fa87cad66cae36288216298f56276311916ed2261999412988fa",
    "bytes": 270,
    "publicado": true,
+   "ja_no_espelho": true,
    "caminho_no_espelho": "Um (absoluto) — Grande Atrator/fontes_pinadas/Central de Patentes/work/cadeia_de_selo/v416/kernel/KH_N1_v416.json"
+  },
+  {
+   "dicionario": "_V417_FONTES",
+   "chave": "bancadas_v417",
+   "caminho_exigido_pelo_um_py": "C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v417\\bancadas\\BANCADAS_v417.json",
+   "sha256": "122ccfb27df0ba3e336ece87e3dbe4480139bcb1c4e5dc1549ab645c0c0e057f",
+   "bytes": 31041,
+   "publicado": true,
+   "caminho_no_espelho": "Um (absoluto) — Grande Atrator/fontes_pinadas/Central de Patentes/work/cadeia_de_selo/v417/bancadas/BANCADAS_v417.json"
+  },
+  {
+   "dicionario": "_V417_FONTES",
+   "chave": "kh_n1_v417",
+   "caminho_exigido_pelo_um_py": "C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v417\\kernel\\KH_N1_v417.json",
+   "sha256": "77350c7450e97ae97eabf83979960023c7bcb24645fc5ff316162c40e988261e",
+   "bytes": 326,
+   "publicado": true,
+   "caminho_no_espelho": "Um (absoluto) — Grande Atrator/fontes_pinadas/Central de Patentes/work/cadeia_de_selo/v417/kernel/KH_N1_v417.json"
   }
  ]
 }

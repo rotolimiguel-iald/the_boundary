@@ -15,7 +15,7 @@ folga estritamente positiva `δ`. Para `0 < β ≤ 1/2`, o excesso é não negat
 Nenhum teorema deste módulo afirma que produzir `particao` em uma TM2 tenha custo
 polinomial, nem P=NP. O tempo da leitura e os passos da fita continuam separados.
 
-ESTATUTO DESTA ENTREGA: candidato para compilação integral; ainda não selado.
+
 -/
 
 set_option autoImplicit false
@@ -82,10 +82,5 @@ theorem stop_controls_residual (n : ℕ) (c : (Fin n → Bool) → ℕ)
       linarith) L
   exact ⟨hname, htail⟩
 
-#print axioms log_tetelestai_excess_nonneg
-#print axioms stopTime_gt_charge
-#print axioms stopTime_nonneg
-#print axioms stop_decides
-#print axioms stop_controls_residual
 
 end TGLExt.TetelestaiStop

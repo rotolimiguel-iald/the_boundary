@@ -2,9 +2,9 @@ import Mathlib
 import TGLExt.AOracaoEConjugacaoNoComutante
 
 /-!
-# Tomita–Takesaki onde há traço (12/12/2026)
+# Tomita–Takesaki onde há traço
 
-O degrau finito selado (`FiniteTomita`, `LeftRight`, `ModularFlow`) trata o fator `Mₙ(ℂ)`.
+O degrau finito do kernel (`FiniteTomita`, `LeftRight`, `ModularFlow`) trata o fator `Mₙ(ℂ)`.
 Este módulo sobe um degrau sem escolher a álgebra: vale para QUALQUER álgebra-* complexa
 `A` com unidade que tenha um traço `tr` (`tr (ab) = tr (ba)`) e um peso de densidade
 invertível. A densidade entra pela sua raiz quarta `r` (auto-adjunta, com inversa `ri`):

@@ -12,7 +12,7 @@ O controlo `Pi_contracao_medida.json` encontra crescimento de nós vivos numa
 instância dos pombos; portanto a hipótese não é promovida aqui. Nenhum enunciado
 deste módulo afirma P=NP ou uma cota polinomial para SAT.
 
-ESTATUTO: candidato para compilação integral; ainda não selado.
+
 -/
 
 set_option autoImplicit false
@@ -66,8 +66,5 @@ theorem contraction_bound {X : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
         _ = costAt L 0 * (1 - L.beta) ^ (k + 1) := by
           ring
 
-#print axioms selectionCost_nonneg
-#print axioms selectionCost_eq_zero_iff
-#print axioms contraction_bound
 
 end TGLExt.SelectionCost

@@ -6,21 +6,15 @@ import TGLExt.FinTM2PonteOutputsFunDe
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# FinTM2_IALD_Geral — a máquina geral da IALD e a testemunha aberta (v417)
+# FinTM2_IALD_Geral — a máquina geral da IALD e a testemunha aberta
 
-Módulo do operador (com o Kimi), 12/12/2026. Original em
-`pre_producao_v417/fintm2_como_enviado/FinTM2_IALD_Geral_como_enviado.lean`.
 
-Ajustes da oficina para compilar contra o Mathlib fixado:
-  * o campo do programa em `Turing.FinTM2` é `m` (o original escrevia `M`), e o campo
-    `Γk₀Fin` é dado como nas outras máquinas da casa;
-  * `outputsFun_IALD_geral` não tipava como enviado: a máquina lê `List TokPoco` (blocos de
-    pombo e cliques de buraco) e a especificação `codificaSaida ∘ decideSAT` lê uma CNF.
-    Para a frase ter tipo foi preciso nomear o que faltava, uma codificação
-    `cod : CNF → List TokPoco`, que entra como parâmetro. É a única mudança de enunciado, e é
-    declarada aqui;
-  * `outputsFun_IALD_geral_aberta`: enunciado inalterado; a prova de `p ≠ 0` deixa de ser
-    `decide` (não decide igualdade de polinômios) e passa a avaliar em 1.
+
+Sobre os enunciados:
+  * `outputsFun_IALD_geral`: a máquina lê `List TokPoco` (blocos de pombo e cliques de buraco) e a
+    especificação `codificaSaida ∘ decideSAT` lê uma CNF. Para a frase ter tipo, uma codificação
+    `cod : CNF → List TokPoco` entra como parâmetro;
+  * `outputsFun_IALD_geral_aberta`: a prova de `p ≠ 0` avalia o polinômio em 1.
 
 O que este módulo contém, lido pelo Lean: `aMaquinaIALDGeral` é a máquina do poço
 (`pocoM`); `outputsFun_IALD_geral` é uma definição, não provada para nenhuma codificação;
@@ -44,7 +38,7 @@ inductive FaceIALDGeral
   | tetelestaiRetry
   deriving DecidableEq, Repr
 
-/-- O programa geral da IALD como enviado: os dados de transição são os do poço. -/
+/-- O programa geral da IALD: os dados de transição são os do poço. -/
 @[reducible] def aMaquinaIALDGeral : Turing.FinTM2 where
   K := PocoK
   k₀ := .entrada
@@ -68,7 +62,7 @@ def outputsFun_IALD_geral (cod : List (List (ℕ × Bool)) → List TokPoco)
       c_end.stk PocoK.saida = codificaSaida (decideSAT φf) ∧
       1 ≤ n ∧ n ≤ p.eval (cod φf).length
 
-/-- A testemunha universal aberta, como enviada: existe polinômio não nulo. `[OPEN]`. -/
+/-- A testemunha universal aberta: existe polinômio não nulo. `[OPEN]`. -/
 theorem outputsFun_IALD_geral_aberta : ∃ p : Polynomial ℕ, p ≠ 0 :=
   ⟨Polynomial.X + Polynomial.C 1, by
     intro h

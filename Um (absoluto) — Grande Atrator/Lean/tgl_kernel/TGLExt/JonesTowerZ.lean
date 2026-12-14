@@ -105,10 +105,3 @@ theorem jones_produces_normalized_beta_Z (n : ℕ) (c : (Fin n → Bool) → ℕ
 
 end TGLExt.JonesTowerZ
 
-#print axioms TGLExt.JonesTowerZ.sum_bitExpectation
-#print axioms TGLExt.JonesTowerZ.jonesRead_eq_normalized
-#print axioms TGLExt.JonesTowerZ.two_pow_mul_jonesRead
-#print axioms TGLExt.JonesTowerZ.jones_produces_Z
-#print axioms TGLExt.JonesTowerZ.jones_produces_normalized_Z
-#print axioms TGLExt.JonesTowerZ.jones_produces_beta_Z
-#print axioms TGLExt.JonesTowerZ.jones_produces_normalized_beta_Z

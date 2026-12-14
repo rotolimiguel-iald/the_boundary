@@ -2,7 +2,7 @@ import Mathlib
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O decisor exaustivo, escrito como `FinTM2` no alfabeto da casa (oficina, 10/12/2026)
+# O decisor exaustivo, escrito como `FinTM2` no alfabeto da casa
 
 `AFronteira` pede `Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida decideSAT`.
 Este módulo escreve a máquina inteira que cumpre TUDO o que a fronteira pede, menos o

@@ -13,7 +13,7 @@ O teorema `productive_test_is_sat` impede a circularidade oculta: quando o
 exatamente SAT. Uma prova polinomial precisa fornecer a implementação desse
 teste, não apenas nomear a regra.
 
-ESTATUTO: candidato para compilação integral; ainda não selado. Nenhuma
+Nenhuma
 alegação de P=NP ou P!=NP é feita aqui.
 -/
 
@@ -72,11 +72,5 @@ theorem no_productive_extension_is_unsat {n : ℕ} (φ : CNF n) :
     (¬ ∃ x : Fin n → Bool, custoCNF φ x = 0) ↔ ¬ SAT φ := by
   rw [productive_test_is_sat]
 
-#print axioms keeps_every_productive
-#print axioms prunes_only_unproductive
-#print axioms retained_is_productive
-#print axioms faithful_rereading_adds_nothing
-#print axioms productive_test_is_sat
-#print axioms no_productive_extension_is_unsat
 
 end TGLExt.ProductiveSelection

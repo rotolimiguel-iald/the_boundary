@@ -2,7 +2,7 @@ import TGLExt.ADensidadeMoraNaAlgebra
 import TGLExt.ARaizDaDensidadeMoraNaAlgebra
 
 /-!
-# A densidade do estado fiel é positiva (13/12/2026)
+# A densidade do estado fiel é positiva
 
 Fecha a hipótese que `ARaizDaDensidadeMoraNaAlgebra.tomita_na_subalgebra` ainda carregava.
 Para uma subálgebra-* `M` de `Mₙ(ℂ)` e uma densidade hermitiana `h ∈ M` cujo funcional
