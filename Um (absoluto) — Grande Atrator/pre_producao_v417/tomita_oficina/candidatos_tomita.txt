@@ -137,3 +137,7 @@ TGLExt.AEstruturaComplexaDasProjecoes.i_comuta_R
 TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D
 TGLExt.AEstruturaComplexaDasProjecoes.quadrado_comuta
 TGLExt.AEstruturaComplexaDasProjecoes.Q_e_menos_UPU
+TGLExt.APolarDoAntilinear.imagem_densa
+TGLExt.APolarDoAntilinear.polar_com_modulo
+TGLExt.APolarDoAntilinear.norma_da_raiz
+TGLExt.APolarDoAntilinear.a_polar_do_antilinear
