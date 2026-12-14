@@ -19,6 +19,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AOcupacaoEmRuntime.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALenteDeFresnel.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaJanela.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoComoProjecao.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -38,7 +39,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OCorteDaJanela"
+          build-args: "TGLExt.OFechoComoProjecao"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -46,18 +47,24 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OCorteDaJanela
-          #print axioms TGLExt.OCorteDaJanela.conta_janela
-          #print axioms TGLExt.OCorteDaJanela.a_janela_limita_a_largura
-          #print axioms TGLExt.OCorteDaJanela.o_relogio_da_janela
-          #print axioms TGLExt.OCorteDaJanela.na_janela_o_leitor_por_camadas_le_o_sentido
-          #print axioms TGLExt.OCorteDaJanela.toda_formula_e_janela_do_seu_tamanho
+          import TGLExt.OFechoComoProjecao
+          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_extensivo
+          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_monotono
+          #print axioms TGLExt.OFechoComoProjecao.o_fecho_guarda_os_modelos
+          #print axioms TGLExt.OFechoComoProjecao.o_fecho_e_projecao
+          #print axioms TGLExt.OFechoComoProjecao.a_resposta_esta_no_ponto_fixo
+          #print axioms TGLExt.OFechoComoProjecao.o_fecho_do_zero_absoluto_e_tudo
+          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_para
+          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos
+          #print axioms TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao
+          #print axioms TGLExt.OFechoComoProjecao.as_clausulas_de_largura_k_sao_poucas
+          #print axioms TGLExt.OFechoComoProjecao.a_sucessao_de_largura_k_para
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_JANELA_5_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "11" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_FECHO_11_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
