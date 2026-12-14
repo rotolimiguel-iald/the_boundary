@@ -87,7 +87,7 @@ theorem a_polar_do_antilinear (G : H →L[ℂ] H) (hG : 0 ≤ G) (hinj : Functio
     ContinuousLinearMap.isSelfAdjoint_iff'.mp (IsSelfAdjoint.of_nonneg hT0)
   have hGx : ∀ x, G x = CFC.sqrt G (CFC.sqrt G x) := fun x =>
     congrFun (congrArg DFunLike.coe hTT.symm) x
-  have hinjT : Function.Injective (CFC.sqrt G) := by
+  have hinjT : Function.Injective (CFC.sqrt G : H →L[ℂ] H) := by
     intro x y hxy
     apply hinj
     rw [hGx x, hGx y, hxy]
