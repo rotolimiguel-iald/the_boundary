@@ -970,19 +970,19 @@
    "como": "git"
   },
   "custodia.commit_espelho": {
-   "valor": "5498c338e90f0860a70ed98662050a89da14c0ec",
+   "valor": "70b6fb001d45aa8cb06ddd43d3ab5c2efa6b4d0f",
    "fonte": "git_espelho",
    "chave": "git log -1 --grep='^custodia(vNNN)'",
    "como": "git"
   },
   "custodia.versao_do_commit": {
-   "valor": "v416",
+   "valor": "v417",
    "fonte": "git_espelho",
    "chave": "assunto do commit",
    "como": "regex"
   },
   "custodia.data_do_commit": {
-   "valor": "2026-12-01",
+   "valor": "2026-12-14",
    "fonte": "git_espelho",
    "chave": "data do commit",
    "como": "git"
