@@ -383,3 +383,14 @@ Do operador: `FinTM2Base`, `FinTM2Verificador`, `FinTM2Poco`, `FinTM2Verificador
 - Da oficina, no kernel: `OXorEDerivadaEIntegral`. Teorema fundamental discreto sobre 𝔽₂ (`derivada_da_soma`, `soma_da_derivada` com a borda `g 0`); a porta `(a, b) ↦ (a, a ⊕ b)` com matriz `M`, `M² = I`.
 - Correções ao texto recebido: integral e derivada não são a mesma operação; a diferença de Boole é nilpotente; `M` comuta com a conjugação do bit lido e não com a dos dois bits. O `J` usado é o espelho de paridade; a identificação com o `J` modular é analogia.
 - Kernel candidato: 41 módulos, 201 termos. `AFronteira` segue [OPEN].
+
+## 14/12/2026: o separador do grafo como operação
+
+Palavras do operador: «isso é uma operação, não é ontologia, porque é o separador do grafo».
+
+- Lean (candidato, fora do selo): `TGLExt.OSeparadorDoGrafo`. `o_separador_reparte_o_sentido`: `A ++ B` é satisfazível se e somente se os dois lados têm leituras que concordam no separador. `sem_separador_o_sentido_e_produto` e `o_bit_do_sentido_e_o_produto`: sem variável partilhada, o sentido do todo é o produto.
+- Medida: `J_separador_do_grafo.py` e `J_separador_do_grafo_resultado.json`. Largura de árvore do grafo primal, cota inferior (MMD+) e superior (grau mínimo).
+  - 3-SAT aleatório na razão 4,26: inferior 19, 27, 32, 37, 45, 52 e superior 35, 69, 103, 137, 208, 277 para n = 50, 100, 150, 200, 300, 400. A superior fica em 0,69 n; a inferior cresce sem parar.
+  - Pombos com h buracos (h = 3 a 12): inferior 2h − 1, superior de 7 a 103.
+  - Controle em cadeia (cláusulas numa janela de 6 variáveis): 5, constante, para n de 50 a 400.
+- Leitura: a operação é exata e custa 2^k leituras para um separador de k variáveis. Onde o separador é limitado (cadeia) ela é polinomial. Na parede do 3-SAT e nos pombos o separador cresce com n. É medida da largura do grafo, não cota inferior para SAT: outra operação pode não passar pelo separador.
