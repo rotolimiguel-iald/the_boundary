@@ -1,0 +1,238 @@
+{
+  "porta": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev",
+  "porta_id": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev",
+  "titulo": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-14T07:04:46Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "B10_Parse.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_Parse.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B10_Parse",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_Parse.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_Parse.lean",
+      "sha256_16": "751268e2c8762605",
+      "bytes": 16467
+    },
+    {
+      "nome": "B10_ParsePhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_ParsePhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B10_ParsePhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_ParsePhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B10_ParsePhase.lean",
+      "sha256_16": "423f0ec64ffe6f36",
+      "bytes": 51379
+    },
+    {
+      "nome": "B11_CopyOut.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B11_CopyOut.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B11_CopyOut",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B11_CopyOut.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B11_CopyOut.lean",
+      "sha256_16": "790aef6069479983",
+      "bytes": 9374
+    },
+    {
+      "nome": "B12_Bounds.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B12_Bounds.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B12_Bounds",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B12_Bounds.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B12_Bounds.lean",
+      "sha256_16": "caa18138244cb5b2",
+      "bytes": 25307
+    },
+    {
+      "nome": "B13_OutputsFun.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B13_OutputsFun.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B13_OutputsFun",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B13_OutputsFun.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B13_OutputsFun.lean",
+      "sha256_16": "2935782eea2537ac",
+      "bytes": 18076
+    },
+    {
+      "nome": "B1_Machine.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Machine.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B1_Machine",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Machine.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Machine.lean",
+      "sha256_16": "081dccc559f7f03c",
+      "bytes": 3990
+    },
+    {
+      "nome": "B1_Prog.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Prog.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B1_Prog",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Prog.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Prog.lean",
+      "sha256_16": "979c6c24efae8040",
+      "bytes": 32880
+    },
+    {
+      "nome": "B1_Steps.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Steps.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B1_Steps",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Steps.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B1_Steps.lean",
+      "sha256_16": "6c57c63fcfc56b5f",
+      "bytes": 12433
+    },
+    {
+      "nome": "B2_Reduce.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B2_Reduce.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B2_Reduce",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B2_Reduce.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B2_Reduce.lean",
+      "sha256_16": "bdc23bdcdac14fbb",
+      "bytes": 10930
+    },
+    {
+      "nome": "B3_ConstEmit.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstEmit.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B3_ConstEmit",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstEmit.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstEmit.lean",
+      "sha256_16": "9df2e1626fadaa79",
+      "bytes": 14586
+    },
+    {
+      "nome": "B3_ConstPhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstPhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B3_ConstPhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstPhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B3_ConstPhase.lean",
+      "sha256_16": "841d81881abb6670",
+      "bytes": 16004
+    },
+    {
+      "nome": "B4_Park.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B4_Park.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B4_Park",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B4_Park.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B4_Park.lean",
+      "sha256_16": "591b77658fef0e0c",
+      "bytes": 15507
+    },
+    {
+      "nome": "B5_NotEmit.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotEmit.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B5_NotEmit",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotEmit.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotEmit.lean",
+      "sha256_16": "663d4f355602e75f",
+      "bytes": 26841
+    },
+    {
+      "nome": "B5_NotPhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotPhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B5_NotPhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotPhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B5_NotPhase.lean",
+      "sha256_16": "ae41ac1346747e40",
+      "bytes": 15297
+    },
+    {
+      "nome": "B6_AndEmit.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndEmit.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B6_AndEmit",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndEmit.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndEmit.lean",
+      "sha256_16": "c372213e21bb7592",
+      "bytes": 11766
+    },
+    {
+      "nome": "B6_AndPhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndPhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B6_AndPhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndPhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B6_AndPhase.lean",
+      "sha256_16": "d79519391520a18b",
+      "bytes": 23990
+    },
+    {
+      "nome": "B7_OrEmit.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrEmit.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B7_OrEmit",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrEmit.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrEmit.lean",
+      "sha256_16": "2c48e812a4861585",
+      "bytes": 11693
+    },
+    {
+      "nome": "B7_OrPhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrPhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B7_OrPhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrPhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B7_OrPhase.lean",
+      "sha256_16": "ef2f747ede3b752e",
+      "bytes": 23883
+    },
+    {
+      "nome": "B8_IffEmit.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffEmit.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B8_IffEmit",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffEmit.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffEmit.lean",
+      "sha256_16": "461f373f19cc3434",
+      "bytes": 21034
+    },
+    {
+      "nome": "B8_IffPhase.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffPhase.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B8_IffPhase",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffPhase.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B8_IffPhase.lean",
+      "sha256_16": "d1f8dc4b5500fda3",
+      "bytes": 43189
+    },
+    {
+      "nome": "B9_Junk.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B9_Junk.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): B9_Junk",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B9_Junk.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev/B9_Junk.lean",
+      "sha256_16": "23bca72202102799",
+      "bytes": 27357
+    }
+  ],
+  "total_arquivos_nesta_pasta": 21,
+  "total_arquivos_com_subpastas": 21,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/Dev",
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
+}

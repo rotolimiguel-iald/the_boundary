@@ -1,10 +1,10 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `ESTADO_ATUAL.md` — part 3 of 5 · parte 3 de 5
 
 One page from the seal · uma página do selo
 
-- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 362311 bytes, sha256 `3d29054ef2662e48ce9581d7f57d785d9d4d24b2d453ee0b6c6411b6d38dadd8`
-- this part · esta parte: bytes [159344, 239023) of the source · da fonte
+- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 371180 bytes, sha256 `8adb41cc63bbfe69deca74fdfb007c8727355a7e2c3c155c29eda89945586fc5`
+- this part · esta parte: bytes [159424, 239103) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 

@@ -401,6 +401,15 @@ def _descreve(f, pap):
             return "O indice de leitura em estrutura de maquina: cada parte com URL, faixa de bytes e sha256"
         if f == "LEITURA/teoremas/MAPA.md":
             return "OS TEOREMAS: o kernel versao a versao, na ordem em que entrou no espelho, e as listas do manifesto de provas"
+        if len(_p) == 4 and _p[1] == "teoremas" and _p[2] == "terceiros":
+            try:   # 14/12/2026 (claude-site-custodia): os nomes das bibliotecas vem do indice de leitura, nunca digitados aqui
+                with open(os.path.join(REPO, "LEITURA", "LEITURA.json"), encoding="utf-8") as _fh:
+                    _libs = [_b["rotulo"].split(" (")[0] for _b in json.load(_fh)["teoremas"]["terceiros"]["bibliotecas"]]
+            except (OSError, ValueError, KeyError, TypeError):
+                _libs = []
+            return (("Biblioteca publica de terceiros embutida no kernel" if len(_libs) == 1 else "Bibliotecas publicas de terceiros embutidas no kernel")
+                    + " (%snao sao teoremas da casa; com a referencia a origem), um verbete por modulo, " % ((", ".join(_libs) + "; ") if _libs else "")
+                    + _p[3][:-3].replace("_", " "))
         if len(_p) == 4 and _p[1] == "teoremas":
             return ("Os enunciados do kernel (docstring + enunciado, a prova elidida), " if _p[2] == "enunciados" else "Os modulos do kernel (um verbete por modulo), ") + _p[3][:-3].replace("_", " ")
         if len(_p) == 3 and _p[1] == "avancos":

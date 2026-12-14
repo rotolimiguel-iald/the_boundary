@@ -1,14 +1,29 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `um_absoluto_selo.json` — part 9 of 11 · parte 9 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 825567 bytes, sha256 `2a37171a27d27e8592ee66b0683bd11b6fec7881daa4d15dd27d33c3e0851e44`
-- this part · esta parte: bytes [638716, 718716) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 828802 bytes, sha256 `10aedc217a947fe715a32d691817aa0eea21dff9d1ed853abb1011830c4ef24e`
+- this part · esta parte: bytes [638720, 718712) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_08.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_10.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+      },
+      {
+        "cache": "tlm_memo/707a0dc35481e4241de37764c38460dfcf91587bfbfe9f70037013d757ffe7a2.npy",
+        "bytes": 2572944,
+        "sha256": "abc941bbeb4bef793ec952fa1ee562125914b51e2b7c731dc49ab060189489e6",
+        "read_as": "output"
+      },
+      {
+        "cache": "tlm_memo/712e6fa414118eb92ca100c135153200d6d93e07cc3d089b2230cdbd9f003f1a.npy",
+        "bytes": 2572944,
+        "sha256": "2f66e04a51cd6df0b91e01ffb6578b2d3cc3acabd10fdc641c5524b897007519",
+        "read_as": "output"
+      },
+      {
+        "cache": "tlm_memo/71514e729e5af748d37c3b31f6bbf275f94d6673893d7c7889d40e0321db33f8.npy",
         "bytes": 2572944,
         "sha256": "e41bce46c44c200b07c184d1a7953f1bf897394dc9e17abb2d90d96647953bae",
         "read_as": "output"
@@ -1384,6 +1399,12 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       },
       {
+        "source": "bancadas_v417",
+        "sha256": "122ccfb27df0ba3e336ece87e3dbe4480139bcb1c4e5dc1549ab645c0c0e057f",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
         "source": "bundle_v406",
         "sha256": "de4453e27118df5cd6fec432c5d6f6d3d8e7823a4ec1f7c47e55049e7642a355",
         "read_as": "reread",
@@ -2010,29 +2031,3 @@ The seal: every sha256, the gate · o selo
       {
         "source": "g3_adendo_r3_md",
         "sha256": "ff2c30a3ce19268d4738dfa836257599fd1baeb0468d669a2cd007c5bfa90de6",
-        "read_as": "reread",
-        "detail": "ok"
-      },
-      {
-        "source": "g3_anterior_selo",
-        "sha256": "95061f18c7102248ebd00c9414f1ef0dadcf08cefc1bec00bf046d778b38070a",
-        "read_as": "reread",
-        "detail": "ok"
-      },
-      {
-        "source": "g3_atr_ad1_res",
-        "sha256": "b1ca34fdf846e3dbe32886b0ddb1a7daf0fee26c7c1169de245072330d4599e0",
-        "read_as": "reread",
-        "detail": "ok"
-      },
-      {
-        "source": "g3_atr_afim",
-        "sha256": "c6c55e9d79bcb456a92a4fa1df278a857e1100bb41e6848e8e6cc99ce307a8ca",
-        "read_as": "reread",
-        "detail": "ok"
-      },
-      {
-        "source": "g3_atr_prereg_ad1",
-        "sha256": "724b3e7b1b3bc73ed32ea3c637513a918c508a627fe983a30407ed5750ef10be",
-        "read_as": "reread",
-        "detail": "ok"

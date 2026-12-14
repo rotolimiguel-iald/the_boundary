@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/arvore",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-13T22:06:51Z",
+  "gerado_utc": "2026-12-14T07:04:46Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,8 +27,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (arvore), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/arvore/parte_01.md",
-      "sha256_16": "9df8d7b38eabc8ca",
-      "bytes": 79412
+      "sha256_16": "13f80f2bc88a3875",
+      "bytes": 79265
     },
     {
       "nome": "parte_02.md",
@@ -37,12 +37,12 @@
       "descricao": "Texto grande em partes para leitores que truncam (arvore), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/arvore/parte_02.md",
-      "sha256_16": "5f30cc5e21cba280",
-      "bytes": 45143
+      "sha256_16": "09c599584bd1cf32",
+      "bytes": 53284
     }
   ],
   "total_arquivos_nesta_pasta": 2,
   "total_arquivos_com_subpastas": 2,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/arvore",
-  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
 }

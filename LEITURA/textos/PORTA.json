@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-13T22:06:51Z",
+  "gerado_utc": "2026-12-14T07:04:46Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA",
@@ -35,14 +35,14 @@
       "caminho": "LEITURA/textos/artigo_en",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/PORTA.json",
-      "total_arquivos": 18
+      "total_arquivos": 19
     },
     {
       "nome": "artigo_pt",
       "caminho": "LEITURA/textos/artigo_pt",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/PORTA.json",
-      "total_arquivos": 17
+      "total_arquivos": 18
     },
     {
       "nome": "arvore",
@@ -99,6 +99,13 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.json",
       "total_arquivos": 11
+    },
+    {
+      "nome": "texto_publico",
+      "caminho": "LEITURA/textos/texto_publico",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/PORTA.json",
+      "total_arquivos": 2
     }
   ],
   "canonico_url": null,
@@ -106,7 +113,7 @@
   "dependencias": null,
   "arquivos": [],
   "total_arquivos_nesta_pasta": 0,
-  "total_arquivos_com_subpastas": 115,
+  "total_arquivos_com_subpastas": 119,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos",
-  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
 }

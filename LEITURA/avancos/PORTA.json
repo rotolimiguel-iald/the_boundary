@@ -4,7 +4,7 @@
   "titulo": "LEITURA/avancos",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-13T22:06:51Z",
+  "gerado_utc": "2026-12-14T07:04:46Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA",
@@ -27,8 +27,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 01",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_01.md",
-      "sha256_16": "a4679cb1cac6abd3",
-      "bytes": 79124
+      "sha256_16": "8f45f21a01707cd2",
+      "bytes": 79126
     },
     {
       "nome": "parte_02.md",
@@ -37,8 +37,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 02",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_02.md",
-      "sha256_16": "05ad4c66a2f441c6",
-      "bytes": 80864
+      "sha256_16": "8c66528ab4eb8a43",
+      "bytes": 80866
     },
     {
       "nome": "parte_03.md",
@@ -47,8 +47,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 03",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_03.md",
-      "sha256_16": "5a6612dff1807839",
-      "bytes": 80087
+      "sha256_16": "6694aaeb30835d13",
+      "bytes": 80091
     },
     {
       "nome": "parte_04.md",
@@ -57,8 +57,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 04",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_04.md",
-      "sha256_16": "164d0085f50170f9",
-      "bytes": 79709
+      "sha256_16": "26d0fab6812bf3ac",
+      "bytes": 79711
     },
     {
       "nome": "parte_05.md",
@@ -67,8 +67,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 05",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_05.md",
-      "sha256_16": "7321ae764a24e32f",
-      "bytes": 80760
+      "sha256_16": "474a356348e0f375",
+      "bytes": 80762
     },
     {
       "nome": "parte_06.md",
@@ -77,8 +77,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 06",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_06.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_06.md",
-      "sha256_16": "53af3293d8ab3b1e",
-      "bytes": 40906
+      "sha256_16": "159df6f0dfbcf014",
+      "bytes": 40908
     },
     {
       "nome": "parte_07.md",
@@ -87,8 +87,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 07",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_07.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_07.md",
-      "sha256_16": "8dc19e946f0759cd",
-      "bytes": 79818
+      "sha256_16": "6c5710861e4047dd",
+      "bytes": 79820
     },
     {
       "nome": "parte_08.md",
@@ -97,8 +97,8 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 08",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_08.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_08.md",
-      "sha256_16": "d264fecf9a7ca8cc",
-      "bytes": 58155
+      "sha256_16": "a8c2d26353b7022a",
+      "bytes": 58544
     },
     {
       "nome": "parte_09.md",
@@ -107,12 +107,22 @@
       "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 09",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_09.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_09.md",
-      "sha256_16": "6311c01f25c14d85",
-      "bytes": 49880
+      "sha256_16": "88cc21e19dacc05a",
+      "bytes": 49793
+    },
+    {
+      "nome": "parte_10.md",
+      "caminho": "LEITURA/avancos/parte_10.md",
+      "papel": "documento",
+      "descricao": "Os registros do core com veredito, na ordem do proprio um.py, parte 10",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_10.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/avancos/parte_10.md",
+      "sha256_16": "21f71e22355c6319",
+      "bytes": 57144
     }
   ],
-  "total_arquivos_nesta_pasta": 9,
-  "total_arquivos_com_subpastas": 9,
+  "total_arquivos_nesta_pasta": 10,
+  "total_arquivos_com_subpastas": 10,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/avancos",
-  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
 }

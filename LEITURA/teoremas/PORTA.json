@@ -4,7 +4,7 @@
   "titulo": "LEITURA/teoremas",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-13T22:06:51Z",
+  "gerado_utc": "2026-12-14T07:04:46Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA",
@@ -21,7 +21,7 @@
       "caminho": "LEITURA/teoremas/enunciados",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.json",
-      "total_arquivos": 138
+      "total_arquivos": 147
     },
     {
       "nome": "modulos",
@@ -29,6 +29,13 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.json",
       "total_arquivos": 11
+    },
+    {
+      "nome": "terceiros",
+      "caminho": "LEITURA/teoremas/terceiros",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/PORTA.json",
+      "total_arquivos": 6
     }
   ],
   "canonico_url": null,
@@ -42,12 +49,12 @@
       "descricao": "OS TEOREMAS: o kernel versao a versao, na ordem em que entrou no espelho, e as listas do manifesto de provas",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/MAPA.md",
-      "sha256_16": "cf0242f7db3f9134",
-      "bytes": 40069
+      "sha256_16": "470e1f3e30712e12",
+      "bytes": 42898
     }
   ],
   "total_arquivos_nesta_pasta": 1,
-  "total_arquivos_com_subpastas": 150,
+  "total_arquivos_com_subpastas": 165,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas",
-  "rodape": "gerado por script de git ls-files em 2026-12-13 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
 }

@@ -1,4 +1,4 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `paper_PT.tex` — part 4 of 4 · parte 4 de 4
 
 Article A, LaTeX source · artigo A, fonte

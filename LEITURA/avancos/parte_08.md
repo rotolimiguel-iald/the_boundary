@@ -1,5 +1,5 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
-# The registers of the core, in um.py's own order · os registros do core — part 8 of 9 · parte 8 de 9
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+# The registers of the core, in um.py's own order · os registros do core — part 8 of 10 · parte 8 de 10
 
 Every register of `um_absoluto.json` that carries a verdict, in the order in which um.py writes them: the verdict string, the status as written, and, where the register has them, what it says, what it does not say and its limits. Read from the core of the seal; nothing typed. NOT_FALSIFIED nunca é CONFIRMED. · Os registros com veredito, na ordem do próprio um.py.
 
@@ -346,11 +346,11 @@ Every register of `um_absoluto.json` that carries a verdict, in the order in whi
 
 ### `arquivo_unico_v414` · v414
 
-- verdict · veredito: `TGL_SINGLE_FILE_V414__FORMAL_HASH_COUNTS_ONLY_THE_EMBEDDED__PILLAR_COMPUTED_THIS_RUN__EXTERNAL_INPUTS_CHECKED_BEFORE__THE_SEAL_SHOWN_ONLY_AFTER_THE_SELFTEST_AND_BOTH_WITNESSES__GATE_UNMOVED`
+- verdict · veredito: `TGL_SINGLE_FILE_V414__FORMAL_HASH_COUNTS_ONLY_THE_EMBEDDED__PILLAR_COMPUTED_THIS_RUN_OR_REUSED_BY_ITS_KEY__EXTERNAL_INPUTS_CHECKED_BEFORE__THE_SEAL_SHOWN_ONLY_AFTER_THE_SELFTEST_OF_THE_RUN_OR_INHERITED_AND_BOTH_WITNESSES__GATE_UNMOVED`
 - status · estatuto: [REAL — lido do rito; as cópias externas dos insumos são conferidas por sha256]
 - says · diz:
   - [REAL] O programa é um arquivo único. O código e o kernel saem dele, e o hash formal conta só o que ele embute: um arquivo .lean, lakefile.toml, lean-toolchain, README.md ou lake-manifest.json alheio na árvore formal, fora da pasta de compilação, é listado e não conta.
-  - [REAL] A rodada confere por sha256 as cópias externas dos insumos pinados; alguns desses bytes também estão embutidos no programa, como os do teste H0DN. O rastreio do caminho principal, com o Lean e a GPU substituídos por dublês, achou 696 caminhos de fora da pasta. São conferidas por sha256 antes do cálculo 695 delas, com o dado do cache e o que fica ao lado do programa; a exceção é o cache de fontes do sistema gráfico, que não é entrada da teoria. O selo registra, de cada caminho conferido, o estado antes do cálculo e o papel previsto; depois do cálculo, lista o cache por papel e as fontes à parte. As saídas pinadas de uma rodada anterior são postas de lado antes do cálculo, e o selo só aparece com o autoteste aprovado, o programa pinado, as 13 saídas do contrato produzidas nesta rodada (a forma canônica anterior é lida como entrada e reemitida) e as duas testemunhas conferidas nos bytes da própria rodada.
+  - [REAL] A rodada confere por sha256 as cópias externas dos insumos pinados; alguns desses bytes também estão embutidos no programa, como os do teste H0DN. O rastreio do caminho principal, com o Lean e a GPU substituídos por dublês, achou 696 caminhos de fora da pasta. São conferidas por sha256 antes do cálculo 695 delas, com o dado do cache e o que fica ao lado do programa; a exceção é o cache de fontes do sistema gráfico, que não é entrada da teoria. O selo registra, de cada caminho conferido, o estado antes do cálculo e o papel previsto; depois do cálculo, lista o cache por papel e as fontes à parte. As saídas pinadas de uma rodada anterior são postas de lado antes do cálculo, e o selo só aparece com o autoteste aprovado nesta rodada, ou herdado da rodada completa selada da versão-base quando a fonte da auditoria e os arquivos de que ela depende são os mesmos (o selo diz qual dos dois), o programa pinado, as 13 saídas do contrato produzidas nesta rodada (a forma canônica anterior é lida como entrada e reemitida) e as duas testemunhas conferidas nos bytes da própria rodada.
   - [REAL] O programa não lê chave publicada. Para quem não roda o programa, quem lê a chave custodiada é a interface do Um.
 - does not say · não diz:
   - que um terceiro consiga adquirir todo o dado externo
@@ -360,6 +360,7 @@ Every register of `um_absoluto.json` that carries a verdict, in the order in whi
   - [REAL] o programa não lê chave publicada; quem a lê, para quem não roda o programa, é a interface
   - [REAL] a segunda testemunha não acrescenta sigilo nem resistência independente do SHA-256
   - [REAL] a conferência antes do cálculo e a lista depois dele não provam que cada entrada foi consumida
+  - [REAL] numa rodada que reaproveita ritos pela chave, o selo lista cada rito reaproveitado e o modo do pilar; num computador sem o selo da versão-base o autoteste roda
 
 ### `kh_n1_cobertura_v414` · v414
 

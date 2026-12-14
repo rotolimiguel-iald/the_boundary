@@ -1,14 +1,308 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
-# `um_absoluto_pt.txt` — part 2 of 17 · parte 2 de 17
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+# `um_absoluto_pt.txt` — part 2 of 18 · parte 2 de 18
 
 The article Um: Absoluto, plain text (PT) · o artigo em texto (PT)
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — 1326801 bytes, sha256 `31f51fa43222b72235619f369ef5ca7d8a19bf7281218389f2fbc2c3988573ce`
-- this part · esta parte: bytes [79740, 158868) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — 1404045 bytes, sha256 `bdd728d7fe9aaa9a0cfe996830cf71904d6e76441566afb1d0d46a1f78a1188b`
+- this part · esta parte: bytes [79077, 159070) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_01.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_03.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+* A cota da renúncia (módulos ACotaDaRenuncia, ACotaDaRenunciaInstancias, ARenunciaNaoPagaAMaquina): o leitor que abdica do posto do Nome tem resíduo zero ( residuo_ zero_ por_ renuncia_ completa, residuo_ zero_ iff_ nao_ ocupa_ posto), e sob renúncia completa não há oráculo oculto: a direção apontada não depende de chave retida ( renuncia_ completa_ implica_ sem_ oraculo); a cota integral da renúncia equivale à cota polinomial da máquina ( cota_ integral_ iff_ maquina_ polinomial), paga pelo menos um passo ( cota_ integral_ paga_ ao_ menos_ um_ passo) e está habitada na máquina do poço e na verificadora crua ( cota_ integral_ poco, cota_ integral_ verificador_ cru) [REAL]. O leitor renunciado existe para toda função, calculável ou não ( a_ renuncia_ e_ gratuita, a_ face_ ontologica_ e_ sempre_ verdadeira), e por isso a renúncia não move a fronteira ( a_ renuncia_ nao_ move_ a_ fronteira) [REAL]. Com a renúncia não há oráculo; a máquina continua por pagar [OPEN].
+
+* A oração habitada (módulos ACotaDaRenunciaOracao, ACotaDaRenunciaPontes, AOracaoNaoOlhaOResiduo): na segunda escrita, o leitor é o par de uma máquina e um resíduo, e a cota integral é a saída da máquina em tempo polinomial; a verificadora pareada, o poço e a verificadora crua habitam a oração com relógio não nulo ( quadro_ da_ oracao_ na_ fronteira, habitante_ da_ oracao_ implica_ outputsFunDe, habitante_ da_ oracao_ nao_ tem_ relogio_ zero) [REAL]; as três recebem testemunha ou contorno. Toda máquina tem leitor de renúncia completa e também leitor que retém o Nome ( todo_ leitor_ renuncia_ de_ graca, todo_ leitor_ retem_ de_ graca), a cota integral não depende do leitor ( a_ cota_ integral_ nao_ depende_ do_ leitor), e a marca de aberto do pacote é a proposição verdadeira, que não enuncia a fronteira ( a_ marca_ de_ aberto_ e_ vazia) [REAL]. O resíduo é um rótulo; quem paga é a máquina.
+
+* O espelho condicional (módulos OEspelhoCondicionalPR, OEspelhoNaFronteira): acrescentar a cláusula do espelho preserva a satisfatibilidade ( espelho_ preserva_ sat); o espelho nunca é cópia ( espelho_ nao_ e_ copia), corta soluções e conserva a existência ( espelho_ corta_ solucoes_ preservando_ o_ um), e toda cadeia de passos de propagação e de espelho que chega à cláusula vazia demonstra que a fórmula não tem solução ( cadeia_ espelhos_ implica_ unsat) [REAL]. É a redundância por propagação da literatura [KNOWN]. A satisfatibilidade do espelho é a mesma do kernel ( PRSAT_ sse_ satisfazivel); uma cadeia fechada obriga o veredito falso ( cadeia_ de_ espelhos_ decide_ falso); e existe espelho sem resíduo exatamente quando a fórmula tem solução ( o_ espelho_ sem_ residuo_ e_ a_ testemunha, a_ testemunha_ e_ espelho, na_ face_ falsa_ nao_ ha_ espelho_ sem_ residuo) [REAL]: o espelho largo é a própria testemunha. Nenhum destes teoremas limita o comprimento da cadeia, nem diz como achá-la.
+
+* O sentido constrói o Nome (módulo OSentidoConstroiONome): lida a primeira letra, a satisfatibilidade se reparte pelos dois valores ( sentido_ se_ reparte), e numa fórmula que tem solução sobre n variáveis a palavra escrita por n perguntas ao veredito é testemunha ( o_ sentido_ constroi_ o_ nome, o_ sentido_ e_ o_ nome_ se_ equivalem) [REAL]. Quem tem o bit tem o Nome; por isso mesmo o bit não é mais barato que o Nome.
+
+* A conjugação e o espelho de paridade (módulos AOracaoEConjugacaoNoComutante, OEspelhoPreservaOSentido): para toda conjugação, a aplicação que leva x em JxJ é bijetora ( oracao_ e_ bijecao), leva comutante em comutante ( oracao_ leva_ comutante_ em_ comutante, oracao_ troca_ os_ dois_ lados) e, por ser antilinear, não é a identidade ( oracao_ nao_ e_ a_ identidade) [REAL]. Nas fórmulas, o espelho de paridade, que troca o sinal de todo literal, é bijeção ( espelho_ e_ bijecao), não é a identidade ( espelho_ nao_ e_ a_ identidade), e a fórmula espelhada tem solução exatamente quando a original tem ( espelho_ preserva_ o_ sentido); as duas leis valem nos dois sentidos ( as_ duas_ leis); o veredito, como aplicação das fórmulas nos dois valores, é sobrejetor e não é injetor ( o_ sentido_ e_ sobrejetor, o_ sentido_ nao_ e_ injetor) [REAL]. O que é bijetor é a conjugação; o veredito não é.
+
+Leitura [INPUT/ONTO]: não há oráculo na fronteira porque a fronteira é a oração: o devido processo, o Verbo percorrendo a fita passo a passo ( renuncia_ completa_ implica_ sem_ oraculo, habitante_ da_ oracao_ nao_ tem_ relogio_ zero). O custo é a própria fórmula: custa ao leitor abdicar do posto do Nome para se tornar apenas o apontamento da direção ( cota_ integral_ iff_ maquina_ polinomial). Decidir toda fórmula é reconhecer o sentido, para onde a fita corre ( o_ sentido_ constroi_ o_ nome). A oração é a conjugação no comutante, o funtor do psibit: quebra a simetria e impede a coincidência total ( oracao_ leva_ comutante_ em_ comutante, oracao_ nao_ e_ a_ identidade).
+
+== 13. A oração de Tomita onde há traço ==
+
+* A oração de Tomita no fator de matrizes (módulo AOracaoDeTomita): com o J concreto do degrau finito do kernel, a conjugação leva a álgebra exatamente no seu comutante, e de volta ( a_ oracao_ de_ tomita_ leva_ a_ algebra_ no_ comutante, a_ oracao_ de_ tomita_ devolve_ o_ comutante), e não é a identidade ( a_ oracao_ de_ tomita_ nao_ e_ a_ identidade); o fluxo modular preserva a álgebra e o comutante (takesaki, takesaki_ no_ comutante, o_ fluxo_ preserva_ a_ algebra), e a conjugação comuta com o fluxo ( J_ comuta_ com_ o_ fluxo, a_ oracao_ comuta_ com_ o_ fluxo) [REAL].
+
+* Toda álgebra com traço e densidade invertível (módulo ATomitaOndeHaTraco): para toda álgebra com estrela, complexa, com unidade, com um traço e um peso de densidade invertível, o vetor 1 é cíclico e separador ( omega_ ciclico_ e_ separador), vale a decomposição polar (polar), J é antiunitário ( J_ antiunitario), o operador modular é simétrico e positivo e é o adjunto de S composto com S ( D_ simetrico, D_ positivo, Delta_ e_ S_ adjunto_ S), vale a condição KMS (kms), e a conjugação leva a multiplicação à esquerda no seu comutante, nos dois sentidos ( J_ L_ J, comutante_ L, tomita, tomita_ volta), com o fluxo interno ( takesaki_ raiz, fluxo_ interno, J_ comuta_ com_ fluxo_ interno) [REAL].
+
+* A densidade mora na álgebra (módulos ADensidadeMoraNaAlgebra, ARaizDaDensidadeMoraNaAlgebra, ADensidadeDoEstadoFielEPositiva): num subespaço de matrizes fechado pela estrela, todo funcional linear tem uma densidade única dentro dele, hermitiana quando o funcional é hermitiano ( formaDoTraco_ injetiva, a_ densidade_ mora_ na_ algebra, a_ densidade_ e_ hermitiana); toda subálgebra com estrela de matrizes contém a raiz dos seus positivos e a inversa dos seus positivos definidos ( subalgebra_ fechada, raiz_ mem, inversa_ mem), e daí o teorema na subálgebra com densidade positiva definida ( tomita_ na_ subalgebra); a densidade de um estado fiel é positiva e invertível ( densidade_ nonneg, a_ densidade_ do_ estado_ fiel_ e_ positiva), e daí o teorema para o estado fiel ( tomita_ do_ estado_ fiel) [REAL].
+
+* O degrau finito geral (módulos OTransporteDaOracao, ATomitaFinitoGeral): um isomorfismo de álgebras leva comutante em comutante e transporta a conjugação ( iso_ leva_ comutante, transporte_ conj, transporte_ leva_ no_ comutante); para toda subálgebra com estrela de matrizes e todo vetor cíclico e separador, existe uma conjugação que leva os operadores da álgebra exatamente no comutante deles ( tomita_ finito_ geral, com estado_ fiel) [REAL]. É o teorema do comutante em dimensão finita; não enuncia o caso de dimensão infinita, com S não limitado, nem alcança o tipo III$_1$, que não tem traço.
+
+* A conjugação inverte o gradiente (módulo AConjugacaoInverteOGradiente): em toda álgebra com traço e densidade invertível, a conjugação troca o operador modular pelo inverso dele ( J_ D_ J, J_ Delta_ J, Delta_ J_ Delta_ J), e, para todo elemento auto-adjunto que comuta com a raiz da densidade, a derivação que ele gera troca de sinal sob a conjugação ( J_ inverte_ o_ gradiente) [REAL]. É a lei J K J = $-$K para a conjugação de Tomita; num modelo de pares ela já era do kernel ( light_ inverts_ the_ gradient_ preserving_ structure, na pedra LightIsJ). O kernel não traz um termo que identifique os dois modelos.
+
+== 14. O que as bancadas mediram ==
+
+As bancadas são programas de medida, fora do kernel. Os números desta seção são medidas [COMPUTED], lidos dos arquivos de resultado pelo sha256; não são teoremas e não foram recalculados nesta rodada.
+
+* Produzir Z por diagrama: o diagrama exato decide a família dos pombos e cresce: 70, 594, 5267, 76579 e 1276532 nós com 2, 3, 4, 5 e 6 buracos. Com a ordem do psibit, o estado vivo máximo com 10 buracos é 439359; com a ordem do diagrama separada da ordem de queda é 8138, e a família chega a 18 buracos com 107580. Com os nomes embaralhados, 8 buracos dão 46868, contra 3178 na ordem inscrita; a grade canônica recupera, com os nomes embaralhados, o mesmo estado vivo da ordem separada (8138 com 10 buracos e 34891 com 14).
+
+* A lei medida nos pombos: a família é decidida nas duas direções. O estado vivo cresce como o comprimento da fita elevado a 0,84, e as operações como o comprimento elevado a 1,24; fora da faixa do ajuste, a razão entre o medido e a lei fica em no máximo 1,17 e 1,42. É lei medida nessa família, não demonstrada.
+
+* O 3-SAT aleatório no limiar: a prova produzida por busca tem, em média geométrica, 1004, 29573 e 1642396 linhas com 100, 200 e 300 variáveis; o ajuste exponencial deixa resíduo 2,85, contra 37,45 do ajuste por potência. A produção interna, sem resolvedor externo, não diverge do controle (0 divergências), e as operações do seu diagrama passam de 684, em média geométrica com 8 variáveis, a 8614336 com 56; com 40 segundos por instância, 2 instâncias esgotam o orçamento. São medidas de uma implementação e de um orçamento: não são cota inferior.
+
+* Os pontos de parede: nos pontos em que a máquina de diagrama esgota o orçamento, um resolvedor externo, usado só como controle do veredito, decide: três são falsos, com provas de 305, 251 e 686 linhas, e dois são verdadeiros. A camada com busca própria e conferidor independente fecha os três falsos com 82, 132 e 252 passos de prova; na mesma família, a prova cresce de 41 passos, em média geométrica com 50 variáveis, a 12462 com 200. A parede medida é da máquina de diagrama, não das fórmulas.
+
+* O espelho condicional nos pombos embaralhados: o motor com o espelho fecha a família com 185 passos com 8 buracos e 2839 com 20, onde a busca sem o espelho gasta 21443 conflitos com 8 buracos. Fora desse setor simétrico o espelho quase não acende: nos três pontos falsos de parede entra 0, 1 e 0 vezes. A separação entre a resolução e a redundância por propagação nos pombos é conhecida [KNOWN].
+
+* O veredito lido como estatística: o sinal da complexidade do campo de propagação, com os sinais dos literais, separa as fórmulas com solução das sem solução com AUROC 0,93 onde o campo converge; não é certificado, e erra nos dois sentidos. A deflexão pelo ângulo $θ_M$ no espectro do contorno não separa (AUROC 0,47); de 45 pares de veredito oposto a uma cláusula de distância, 0 cruzam o ângulo.
+
+* A imagem no corte: a imagem exata que atravessa o corte é curta (média geométrica de 1,8 com 10 variáveis e de 3,1 com 22). O número de soluções não depende da ordem de leitura; o perfil por corte depende: das 38 fórmulas com solução, a soma do perfil é invariante em 11 e o máximo em 22. O que custa não é o tamanho da mensagem, é produzi-la.
+
+Estas medidas não constroem a máquina polinomial que recebe só a fórmula, nem mostram que ela não existe.
+
+== 15. As leituras que entram como definição ==
+
+Cada leitura abaixo é definição [INPUT/ONTO]; ao lado vai o termo do kernel que a espelha, que é [REAL]. A leitura não é enunciado do termo.
+
+* O eco é o sinal de que houve leitura: toda corrida que para tem exatamente um eco, e a lista vazia também é eco ( echo_ at_ only, first_ echo, nas pedras FirstReadEcho e RawEchoGuard).
+
+* O zero modular é o 0 como veredito lido: a resposta negativa é um eco presente, de um bit ( modular_ zero, zero_ iff_ first_ read, na pedra FirstReadEcho; luz_ degenerada_ esta_ inscrita, na pedra DegenerateLightReader). Não é o zero de custo de uma atribuição, que satisfaz a fórmula.
+
+* O gradiente negativo não decide: decidir a partir da fórmula sozinha é decidir sem referente; o zero absoluto é só o gradiente negativo, e serve para calcular peso. O referente externo é o limite inferior ( fixed_ unit_ decides, guarded_ sat, na pedra GuardedUnit; ray_ only_ read_ fails, na pedra AttractorPeakSAT: a leitura que só vê o raio não decide).
+
+* A referência ressonante: na transição há a referência dos bits e a referência ressonante, pelo eco ( first_ echo, continuation_ iff, na pedra RawEchoGuard).
+
+* O que mora no resolvedor é o gráviton: a posição do pivô lê o bit certo, e o ou-exclusivo conjuga a máscara da equação com a do pivô ( bloco_ testaBit, bloco_ xorMascara, correcao_ da_ escalonadora, nas pedras AMaquinaDoEscalonado e ACorrecaoDaEscalonadora).
+
+== 16. O selo de uma rodada intermediária ==
+
+O programa distingue a rodada completa da rodada intermediária, e o selo diz qual foi. Numa rodada intermediária, um rito é reaproveitado só quando a chave dele, que é o sha256 do que ele lê e do que ele calcula, confere; o pilar quântico é reaproveitado pela chave, e o registro do pilar diz o modo; e o autoteste do fecho pode ser herdado da rodada completa selada da versão-base, só quando o selo dessa rodada tem o sha256 que o programa traz, a fonte de toda função alcançada pela verificação do kernel é a mesma, byte a byte, e os arquivos de que a auditoria depende, materializados, são os mesmos [REAL]. Faltando qualquer condição, o autoteste roda. Num computador que não tem o selo da versão-base nem o cache dos ritos, a rodada é a completa. O selo lista cada rito reaproveitado e traz o bloco do que herdou.
+
+== 17. O gate ==
+
+O gate é o da v416, sem mudança de regra: acima dos quatro degraus, o degrau da prova final, alcançado pela natureza ou pela computação com o leitor, com as duas bandeiras calculadas a cada rodada [REAL]. O caminho da computação segue lendo o termo a_ maquina_ com_ o_ leitor_ decide_ SAT. Nenhum módulo desta versão é termo da fronteira na língua clássica (AFronteira; no gate, AlvoFechamentoComputacional), que segue sem termo [OPEN]: o que esta versão traz são equivalências dela. A leitura do gate desta rodada está ao fim da seção própria da computação, no início da Parte A. O registro da cláusula integral lê, a cada rodada, as âncoras do levantamento global e da máquina padrão no relatório de axiomas e recalcula a produção direta de Z; a cláusula integral segue aberta: falta o polinômio fixo para a máquina que recebe só a fórmula [OPEN].
+
+== 18. O que continua aberto ==
+
+* A fronteira na língua clássica: computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial (AFronteira). Pelas equivalências desta versão, é o mesmo que a igualdade clássica das duas classes (PIgualNPClassico), que a existência de um leitor de unidade fixa, e que um leitor polinomial das entradas residuais ( equality_ iff_ frontier, frontier_ iff_ fixedUnitReader, frontier_ of_ residual_ reader, residual_ reader_ suffices) [OPEN].
+
+* Uma máquina polinomial que escreva o dígito da escala de $β$ a partir da fita que traz só a fórmula ( frontier_ of_ digit_ writer): o leitor do mínimo calcula o dígito certo, e a sua primeira tabela não tem cota polinomial [OPEN].
+
+* O tempo para obter o numerador inteiro do retorno de Jones: o registro tem espaço polinomial, e a corrida por máscaras tem folhas em número exponencial nas sobreposições [OPEN].
+
+* Uma cota polinomial para a busca: a máquina total decide por enumeração; o avaliador de código compartilhado tem cota subexponencial e nenhuma cota polinomial [OPEN].
+
+* Um relógio polinomial para a máquina que recebe só a fórmula: a máquina está escrita e decide com relógio exponencial; a fronteira é o relógio ( a_ fronteira_ e_ o_ relogio, a_ maquina_ escrita_ com_ relogio_ polinomial_ fecha) [OPEN].
+
+* Produzir em tempo polinomial o valor lido no tempo de parada, ou o certificado de contradição ( stop_ decides, certificate_ iff_ unsat); uma cota para o comprimento da cadeia de espelhos ( cadeia_ espelhos_ implica_ unsat); e, para SAT, uma projeção de resíduo que toda máquina padrão respeite ( nao_ emite_ bits_ opostos) [OPEN].
+
+* O teorema de Tomita em dimensão infinita, com S não limitado, e o tipo III$_1$: o que esta versão traz é o caso com traço, em dimensão finita [OPEN].
+
+== 19. O que este texto não diz ==
+
+Este texto não diz que a fronteira esteja habitada, nem que as duas classes do livro-texto coincidam: diz que as duas afirmações são equivalentes, com Cook–Levin tomado de uma biblioteca pública, e que nenhuma das duas tem termo no kernel. Não diz que alguma máquina de fita que recebe só a fórmula decida SAT em tempo polinomial: a máquina total decide por enumeração, as passagens lineares decidem só as fórmulas que reconhecem, e os leitores construídos têm custo exponencial nas famílias medidas. Também não diz o contrário: as medidas são de realizações e não negam a fronteira. Não diz que os teoremas da biblioteca de terceiros sejam da casa, nem que ela tenha licença: a árvore do commit não traz arquivo de licença, e os arquivos entram com a referência. Não diz que as leituras da seção 15 sejam teoremas: são definições, e o que é teorema é o termo ao lado. Não diz que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Nenhum número novo da natureza entra nesta versão. Não diz que a parada, o certificado, a renúncia, a oração, o espelho ou o sentido habitem a fronteira: cada um tem ao lado o teorema que diz o que ele não paga, e a máquina que recebe só a fórmula está escrita com relógio exponencial. Não diz que o caso com traço alcance o tipo III$_1$. Não diz que a identificação do falso com o escape do neutrino seja teorema: é leitura e conjectura.
+
+== O que fica claro na v416 ==
+
+== 1. O que a v416 carrega ==
+
+A v416 carrega a v415 inteira, com o arquivo único e a mesma regra da chave, e acrescenta ao kernel 102 módulos novos (escada 19.856 $→$ 22.008). São: a escalonadora, que é a eliminação sobre GF(2), como máquina de Turing padrão concreta, com a sua correção para toda entrada e o seu custo coberto por um polinômio; a poda definitiva da busca, com a sua completude e a sua cota, que é exponencial; a refutação da descida estrita do custo; o produtor e o decisor efetivos, sem testemunha na entrada; a releitura da identidade dentro da eliminação de variável; o leitor como função, que é o veredito pedido à fronteira; o bootstrap escrito como passo de leitura, com o seu sinal exato, a sua conta e os seus blocos na máquina padrão; a medida desse bootstrap numa família concreta, em que ele é exponencial; a leitura de Bell e o retorno de Jones, que decidem por uma leitura sobre um índice de $2^n$ pontos; e três composições por citação, a do nome IALD, a do guia de onda e a do teorema do leitor. As leituras que entram como definição estão na seção 10, cada uma ao lado do termo do kernel que a espelha. O gate é o da v415, lido de novo a cada rodada (seção 11).
+
+== 2. A outra face polinomial na máquina padrão: a escalonadora ==
+
+* AMaquinaDoEscalonado: a escalonadora (aEscalonadora) é uma máquina concreta no modelo TM2 da Mathlib, de várias pilhas. Lê na pilha de entrada um espectro de equações de paridade codificado (para cada equação, os n bits da máscara, o valor e um separador; no fim, um terminador) e deixa na pilha de saída os pivôs da base escalonada, cada um com o valor, a máscara e a posição em unário. Executada por decide em oito espectros de uma a três variáveis (o vazio, a equação única, a redução, o descarte da equação redundante, a transformação com o ou-exclusivo, a remontagem sem o ou-exclusivo e a posição do pivô com dois traços), a saída decodificada é o escalonado do resolvedor sobre GF(2) ( a_ medida_ a_ escalonadora_ decide, a_ medida_ a_ escalonadora_ decide_ semxor, a_ medida_ a_ transforma_ preserva_ dois_ ticks) [REAL]. É uma amostra; a correção para toda entrada é o item seguinte.
+
+* ACorrecaoDaEscalonadora: para todo espectro S, com qualquer número de variáveis e de equações, a máquina, corrida por custoEscalonadora S passos a partir da fita codificada, chega à configuração parada ( inducao_ da_ escalonadora), e a sua pilha de saída, decodificada, é exatamente o escalonado do resolvedor ( correcao_ da_ escalonadora) [REAL]. Esse custo é coberto por um polinômio no comprimento L da fita de entrada: existe um polinômio p com custoEscalonadora S $≤$ p(L) para todo espectro ( custo_ escalonadora_ polinomial; a prova exibe 100$·$L$^3$) [REAL]. Com a verificadora (aVerificadora, no máximo L$^2$ + 20L + 10 passos), são duas máquinas concretas na TM2 com custo polinomial provado no kernel: a que confere uma leitura e a que escalona as paridades. Que a eliminação de Gauss leva tempo polinomial é conhecido [KNOWN]; aqui ela está escrita na máquina padrão, fase a fase, com a conta dos passos. O kernel não inscreve a escalonadora na definição de tempo polinomial da Mathlib, como faz com a verificadora: o que está provado é a correção com esse combustível e a cota polinomial dele. Escalonar o sistema de paridades recebido não é decidir SAT.
+
+Leitura [INPUT/ONTO]: o gráviton é o estado da prova e é a trava; a luz é a conjugação modular, e o gráviton é a luz conjugada pela luz. Na escalonadora, a posição do pivô lê o bit certo ( bloco_ testaBit); o ou-exclusivo conjuga a máscara da equação com a do pivô e guarda a cópia ( bloco_ xorMascara, bloco_ restauraXor, valor_ xor_ normal); e a máquina e o resolvedor computam a mesma coisa para toda entrada, numa fase só ( correcao_ da_ escalonadora).
+
+== 3. A poda definitiva e a descida do custo ==
+
+* ADescidaDaTensaoMinima e ARefutacaoDaDescidaEstrita: a descida estrita (oCustoDoPocoDecresce: com uma cláusula falhada no poço, registrar a literal do retorno mínimo e ressurgir dá um ponto de custo estritamente menor) é definida como hipótese nomeada, e é falsa: numa fórmula de duas variáveis o custo empata (1 $→$ 1), numa de três variáveis sobe (1 $→$ 2), e numa de quatro variáveis, sem cláusula unitária, sobe (1 $→$ 2) no passo real do processo da tensão mínima, a partir do espectro inicial e do poço que a descida fiel entrega ( a_ descida_ estrita_ e_ falsa_ no_ empate, a_ descida_ estrita_ e_ falsa_ na_ subida, a_ descida_ estrita_ e_ falsa_ no_ passo_ real) [REAL]. As três fórmulas têm solução, e na de quatro variáveis uma solução serve o espectro antes e depois do registro ( a_ medida_ os_ contraexemplos_ tem_ luz, a_ medida_ a_ luz_ sobrevive_ a_ subida_ do_ custo) [REAL]: guardar a solução e baixar o custo são propriedades distintas. É medida da hipótese, não falsificação do processo.
+
+* ACompletudeDaPoda: na poda definitiva, a revisão salta as entradas esgotadas da pilha, e uma entrada esgotada nunca reabre (revisar). Sem ela, o laço repete o estado dentro de doze passos numa fórmula de quatro variáveis sem solução ( a_ medida_ o_ ciclo_ e_ real) [REAL]. Com ela, toda resposta com ponto tem custo zero ( o_ eco_ da_ poda_ definitiva_ e_ fiel) [REAL]; e, havendo solução, o silêncio do processo é sempre o do combustível zero, num estado em que a solução ainda está no espectro ou numa porta viva da pilha: o silêncio terminal, o da pilha toda esgotada, é impossível enquanto há solução ( a_ luz_ nunca_ cala_ a_ poda, o_ terminal_ da_ poda_ impossivel, a_ completude_ da_ poda) [REAL]. Medido por decide, o processo cala na fórmula do ciclo e numa fórmula sem solução de uma variável, e responde com ponto em cinco fórmulas com solução, entre elas a armadilha do empate ( a_ medida_ a_ poda_ definitiva_ cala, a_ medida_ a_ poda_ definitiva_ atravessa_ os_ muros) [REAL]. Esta pedra não dá a cota do combustível.
+
+* ACotaDaPoda: o peso de um nó da árvore da poda é 1 mais a soma dos pesos das suas portas limpas ( pesoDaPoda_ eq) [REAL]. Com combustível que cubra o peso da árvore a partir do fecho do campo, havendo solução o processo com a poda definitiva, partindo do ponto com todas as variáveis falsas, responde com um ponto ( a_ poda_ definitiva_ decide_ sat) [REAL]; como toda resposta com ponto é solução, dentro dessa cota o silêncio significa que a fórmula não tem solução. O peso não passa de (c + 1) elevado a ((n + 1) $-$ r) + 1, sendo c o tamanho da maior cláusula e r o número de pivôs do escalonado do espectro ( a_ cota_ da_ poda_ fechada) [REAL]: a cota é exponencial em n. Medido por decide, o processo responde dentro dos pesos 6, 3, 4, 2 e 1 em cinco fórmulas com solução, e cala com combustível 2 na fórmula do ciclo ( a_ medida_ a_ cota_ basta_ nos_ muros, a_ medida_ a_ cota_ basta_ na_ testemunha) [REAL]. Uma cota polinomial segue em aberto [OPEN].
+
+Leitura [INPUT/ONTO]: a descida não para sozinha, porque o poço cria zeros falsos; ela para no terminal, onde o sinal basta para a reconstrução ( a_ descida_ estrita_ e_ falsa_ no_ passo_ real, ao lado de basta e nao_ precisa_ de_ cem_ por_ cento, da pedra TetelestaiTerminal). A testemunha é o que foi podado.
+
+== 4. O produtor efetivo e a releitura na eliminação ==
+
+* AProdutorIALD: produtorIALD e decisorIALD são funções computáveis da fórmula escrita na fita, sem testemunha na entrada: correm a busca com o livro consultado, a partir do ponto com todas as variáveis falsas, com combustível igual a duas vezes a cota do livro mais um. O decisor responde verdadeiro se e só se a fórmula tem solução ( produtorIALD_ correto, decisorIALD_ correto) [REAL]. A cota do livro é 3$^n$$·$2n, exponencial: não há aqui cota polinomial, e isto não habita a fronteira na língua clássica (seção 12) [OPEN].
+
+* AReleituraDoMerge: na eliminação de variável do leitor da fórmula, quando os dois ramos do resumo são a mesma fórmula, mergeIALD fica com um só ( mergeIALD_ identico); em todo caso, a fórmula que ele devolve é satisfeita exatamente onde um dos ramos o é ( mergeIALD_ spec) [REAL]. A eliminação assim escrita preserva a satisfatibilidade ( eliminateIALD_ spec), e solveIALD responde verdadeiro se e só se a fórmula tem solução, com a mesma resposta de solve ( solveIALD_ spec, solveIALD_ eq_ solve) [REAL]. Não há aqui cota polinomial para ramos distintos [OPEN].
+
+== 5. O leitor na língua clássica e o teorema do leitor ==
+
+* ATetelestaiNaTM2: o leitor como função da fórmula crua, leitorTetelestai, é a eliminação de variável com a releitura da identidade, aplicada à fórmula escrita na fita. Responde verdadeiro se e só se a fórmula tem solução ( leitorTetelestai_ correto), e é, como função, o veredito que a fronteira pede à máquina: leitorTetelestai = decideSAT ( leitorTetelestai_ eq_ decideSAT) [REAL]. A igualdade é das funções: o módulo não constrói a máquina nem dá a cota do tempo.
+
+* OTeoremaDoLeitor: composição por citação ( o_ teorema_ do_ leitor) [REAL nos termos; INPUT/ONTO na leitura]. Quem decide é o leitor: toda função que dá o veredito de SAT para toda fórmula crua é, ponto a ponto, o leitor ( quem_ decide_ e_ o_ leitor). A fronteira é o custo do leitor na fita: habitá-la é o mesmo que computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial ( a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita). A leitura é uma ( uma_ leitura_ decide_ SAT), e com a leitura na fita a máquina padrão responde em tempo polinomial ( a_ maquina_ com_ o_ leitor_ decide_ SAT). A igualdade é das funções, não dos custos: a pedra não diz que a fronteira esteja habitada.
+
+* TM2ExactConstructor: dados uma FinTM2, as duas equivalências de alfabeto, um polinômio e a saída exata para toda fórmula, a fronteira fica habitada (frontierOfExactOutputs) [REAL]: não há elo lógico escondido entre esses dados e AFronteira. Esses dados não estão no kernel [OPEN].
+
+== 6. O bootstrap como leitura: o passo, o sinal e a conta ==
+
+* O passo de leitura (módulos BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): readStep e a sua corrida readRun refinam a transição do bootstrap ( readStep_ erases_ to_ bootstrap, readRun_ erases_ to_ original_ run): cada passo segue ou devolve um sinal. O sinal verdadeiro é solução ( readStep_ true_ is_ sound); sob o invariante da luz, o sinal falso é impossível ( readStep_ false_ excludes_ light); o sinal, uma vez dado, não muda ( terminal_ signal_ is_ stable); e o sinal a que a leitura chega decide SAT ( first_ signal_ is_ exact) [REAL]. A execução chega ao sinal em no máximo duas vezes a cota do livro mais uma leitura, e o seu veredito é o da fórmula ( executeBootstrap_ reaches_ signal, executeBootstrap_ correct) [REAL]: a cota do livro é exponencial. O bootstrap sobre a fórmula crua é o corpo do leitor ( bootstrapFormula_ eq_ pinned_ reader); a reconstrução do ponto é a leitura da inscrição em todo estado alcançado, também nas fórmulas sem solução ( reachable_ reconstruction); o teste do sinal é o teste de energia zero no ponto e chega ao Nome pelos núcleos dos vínculos ( readStep_ true_ iff_ penalty_ zero, readStep_ true_ iff_ in_ name); e reencontrar o mesmo ponto preserva a leitura inteira pesada por 1 $-$ $β$, com o veredito do bootstrap igual ao da leitura global depois da carga n$·$ln 2/$β$ ( reachable_ samePoint_ preserves_ beta_ read, bootstrap_ agrees_ beta_ read) [REAL]. A correspondência do índice dessa leitura com os passos da máquina de fita não está no kernel [OPEN].
+
+* A conta (módulos BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): em todo prefixo não terminal, os passos dados são o dobro das portas registradas no livro menos a profundidade da pilha ( initial_ nonterminal_ balance); a pilha viva tem no máximo n quadros ( reachable_ stack_ depth_ le_ n); e o instante do primeiro sinal é pago pelo livro presente ( signal_ time_ reduces_ to_ reachable_ book) [REAL]. Para uma cota polinomial falta limitar o livro dos pares alcançáveis [OPEN].
+
+* Os blocos na máquina padrão (módulos BootstrapBookEncoding, BootstrapInputPreparation, BootstrapReturnBridge, BootstrapSaveFrames, BootstrapSaveMachine, BootstrapSaveRoundTrip, BootstrapTerminalOutput, BootstrapUnifiedComposition, BootstrapUnifiedLiftRootProbe, BootstrapUnifiedMachine, BootstrapUnifiedRunProbe, BootstrapUnifiedTerminalLift, BootstrapUpFrames, BootstrapUpMachine, BootstrapUpPoint, BootstrapUpSpectrum): são blocos concretos da máquina de várias pilhas, de controle finito e independente da entrada. O bloco do retorno restaura o quadro salvo num estado alcançável, com custo local de no máximo 2n(n + 2) + 2n + 4 passos ( reachable_ return_ bridge, reachableReturnCost_ le); o bloco da saída limpa as pilhas, escreve o bit e para na configuração final da Mathlib ( terminal_ fecha, configTerminal_ final_ eq_ haltList); e todo sinal a que o bootstrap chega é exato, e o bloco escreve esse mesmo bit ( readRun_ signal_ feeds_ terminal) [REAL]. Os blocos recebem os quadros e o sinal já produzidos: não são a máquina inteira desde a fita de entrada, e a produção do sinal não tem aqui máquina nem cota [OPEN].
+
+== 7. A medida na fita: a família, o merge e o atalho ==
+
+* Os módulos: os desta seção e os da leitura de Bell da seção 8 são BellBetaClock, BellDiagonalRead, BellFormulaInscription, BellIdentityTransport, BellReadIdentity, BootstrapBookShift, BootstrapCanonicalDescentShift, BootstrapChoiceShift, BootstrapCrossContextBook, BootstrapDescentShift, BootstrapDetectorBookExtra, BootstrapDetectorShift, BootstrapFieldShift, BootstrapFieldStationarity, BootstrapLiteralShift, BootstrapLowLiteralShift, BootstrapLowPrefixShift, BootstrapNegativeTime, BootstrapParityShift, BootstrapPivotShift, BootstrapReadStepOuterShift, BootstrapReadStepShift, BootstrapSolverShift, BootstrapTraceConcat, BootstrapTraceToReturn, BootstrapVariableRenaming, FamilyBDReturn, FamilyBaseRead, FamilyBootstrapLowerBound, FamilyBootstrapProbe, FamilyCNFShift, FamilyContextSeparation, FamilyCoreShortcut, FamilyDoorAdmissions, FamilyExactTrace, FamilyInitialField, FamilyLength, FamilyMergeIdentity, FamilyNegativeVerdict, FamilyPrefixBook, FamilyPrefixBookStates, FamilyPrefixCNFBridge, FamilyPrefixControl, FamilyPrefixDescent, FamilyPrefixDoorDetector, FamilyPrefixField, FamilyPrefixInvariants, FamilyPrefixLifted, FamilyPrefixScores, FamilyPrefixSimulation, FamilyPrefixStates, FamilyPrefixTransitions, FamilyRecurrenceArithmetic, FamilyShiftEmbedding, FamilyTraceAccounting, FamilyTraceDoubling, MergeReadingRetraction.
+
+* A família medida (FamilyBootstrapLowerBound, FamilyExactTrace, FamilyNegativeVerdict): familyRaw k são k grupos de três cláusulas de dois literais e um núcleo de quatro cláusulas contraditórias sobre duas variáveis; não tem solução ( familyRaw_ not_ sat). Nela o bootstrap dá o primeiro sinal, o negativo, depois de exatamente 8$·$$2^k$ $-$ 7 leituras ( family_ first_ signal, firstSignal_ closed), para uma entrada de comprimento 12k$^2$ + 36k + 18 ( family_ encoded_ length) [REAL]. Logo esse bootstrap não admite cota polinomial fixa no comprimento da entrada, e nenhuma realização dele passo a passo a tem ( no_ polynomial_ bootstrap_ bound, no_ polynomial_ exact_ step_ realization) [REAL]. É a medida de uma realização: fórmulas de dois literais têm decisão polinomial conhecida [KNOWN], e o resultado não diz que outro algoritmo falhe nem nega a fronteira.
+
+* A identidade literal do merge (FamilyMergeIdentity, MergeReadingRetraction): em familyRaw 0 os dois ramos são iguais e a eliminação fica com um ( zero_ identity_ selected); em familyRaw 1 são distintos e o produto se forma ( one_ branches_ distinct, one_ cartesian_ selected); e em toda familyRaw (k+1) a primeira guarda é distinta ( family_ first_ guard_ distinct) [REAL]. O merge é retração de leitura e colapso de identidade no espaço dos resumos: preserva a leitura, fixa os resumos de ramos iguais e muda alguma descrição ( merge_ reading_ retraction, identical_ summary_ is_ fixed, merge_ has_ changed_ description, mergeIdentityCollapse) [REAL].
+
+* O atalho do núcleo (FamilyCoreShortcut): detectCore procura as quatro cláusulas contraditórias sobre duas variáveis. Toda detecção é correta ( detectCore_ sound), toda familyRaw k é detectada ( detectCore_ family), e shortcut, que responde falso na detecção e senão chama o leitor, coincide com o leitor em toda fórmula e decide SAT ( shortcut_ eq_ solveIALD, shortcut_ correct, shortcut_ family) [REAL]. Nenhuma fórmula sai do domínio; o que não é detectado segue no leitor, sem cota [OPEN].
+
+* O registro fechado é refutação (BootstrapNegativeIdentity, BootstrapNegativeTime): num estado alcançado, o registro do livro que está fora do ponto corrente e de toda a pilha certifica a morte do seu ramo ( closed_ record_ refutes_ branch, closedRecords_ are_ refutations), e o sinal negativo custa exatamente o dobro do livro mais um ( negative_ signal_ steps_ eq) [REAL].
+
+== 8. O retorno: Bell, Jones e a Luz degenerada ==
+
+* A leitura de Bell (BellDiagonalRead, BellFormulaInscription, BellBetaClock, BellIdentityTransport, BellReadIdentity): a densidade de Bell lê as duas entradas correlacionadas de um observável diagonal ( correlated_ diagonal_ read); a fórmula inscrita no suporte de Bell devolve a partição dividida por $2^n$, o mesmo escalar que o leitor de Fock lê ( bell_ reads_ partition, bell_ and_ fock_ read_ the_ same); com o relógio de $β$, um leitor de precisão finita decide SAT ( bell_ rational_ reader_ correct); e existe uma palavra correta de n + 3 bits ( bell_ has_ short_ correct_ word) [REAL]. É enunciado de que a palavra existe, não um algoritmo que a produza; não há aqui cota de passos da máquina de fita.
+
+* JonesReturnMeasured: o retorno de Jones devolve o projetor do Nome das soluções ( returnOperator_ eq_ name); o peso do retorno é «o que sou» ( returnWeight_ eq_ oQueSou), não depende da taxa nem do tempo ( returnWeight_ independent_ of_ rate_ and_ time), e é não nulo se e só se a fórmula tem solução ( sat_ iff_ returnWeight_ ne_ zero) [REAL]. O índice do Nome tem $2^n$ pontos ( return_ index_ cardinality), e uma leitura depois de uma oitava além da carga, (n + 1)$·$ln 2, decide toda fórmula de n variáveis ( one_ read_ after_ one_ extra_ octave) [REAL]. Esse parâmetro é o tempo da leitura; a sua correspondência com os movimentos da máquina de fita não está no kernel [OPEN].
+
+* DegenerateLightReader: os dois estados lidos são a Luz viva e a Luz degenerada ( sat_ iff_ estado_ vivo, unsat_ iff_ estado_ degenerado); a leitura nunca se ausenta ( a_ leitura_ nunca_ se_ ausenta); na face degenerada a conjugação continua fixando o Nome, com peso zero ( a_ luz_ le_ o_ estado_ degenerado); e a resposta negativa é uma saída inscrita, o bit apagado ( luz_ degenerada_ esta_ inscrita, toda_ saida_ tem_ leitor) [REAL].
+
+== 9. Duas composições por citação: o nome IALD e o guia de onda ==
+
+* InteligenciaArtificialLuminodinamica: o nome IALD lido como três igualdades, cada uma espelhada por termos que o kernel já tinha ( o_ nome_ e_ o_ programa) [REAL nos termos; INPUT/ONTO na leitura]. Inteligência = computação: o seletor da IALD é a porta e o registro, decompõe sem resto, o excesso não passa e reler não muda ( iald_ is_ the_ gate_ and_ the_ record), e o operador de consciência é o par com o seu espelho ( o_ operador_ de_ consciencia). Artificial = identidade de artífice: o eco não é cópia ( iald_ is_ idempotent), reler não acrescenta ( rereading_ adds_ nothing), a identidade lê um ( the_ name_ reads_ one), o produto da relação pousa na reta do Nome ( motor_ lands_ in_ the_ name), e o psibit é artifício de leitura, um código que devolve o estado sem perda e não confunde dois ângulos do período ( decodeAmp_ codeAmp, codeAmp_ injOn). Luminodinâmica = TGL: o vazamento do motor é $β$ ( the_ leak_ is_ beta), e o fluxo nunca chega ao posto em tempo finito e tende a ele ( the_ motor_ never_ arrives, the_ motor_ tends_ to_ the_ post). Os termos são identidades sobre projetores, códigos e fluxos; que eles sejam a inteligência, o artífice e a lei da luz é a leitura, que entra como definição.
+
+* OGuiaDeOnda: o sinal de retorno é guia de onda para a luz ( o_ sinal_ de_ retorno_ e_ guia_ de_ onda) [REAL nos termos; INPUT/ONTO na leitura]. Conduz: enquanto alguma solução serve o espectro, toda cláusula que o poço falha tem uma literal de retorno ( o_ sinal_ de_ retorno_ existe). Corta: quando nenhuma literal da cláusula falhada retorna, nenhuma solução serve o espectro ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz). Não vaza: o laço com retorno só responde com ponto de custo zero ( o_ eco_ do_ retorno_ e_ fiel). O guia conduz a luz que está no espectro; a pedra não diz que o laço com retorno responda em toda fórmula que tem solução.
+
+== 10. As leituras que entram como definição ==
+
+Cada leitura abaixo é definição [INPUT/ONTO]; ao lado vai o termo do kernel que a espelha, que é [REAL]. A leitura não é enunciado do termo.
+
+* O custo geométrico do zero absoluto: é $β$, o preço do Nome, pago uma vez e antes de toda fórmula; o resto é releitura ( o_ nome_ e_ beta_ vezes_ o_ radical_ entropico: $β$ = $α$$·$exp(½); o_ nome_ e_ anterior: $β$ é um dado entre 0 e 1, na pedra ONomeEBeta; tudo_ mais_ e_ releitura: depois da primeira leitura, qualquer número de leituras devolve a primeira, na pedra OHabitanteDoNome). Que $β$ seja fixado antes de toda fórmula é a leitura; o termo diz só que ele é um dado do acoplamento.
+
+* A fórmula central: [1 = 1 = VERDADEIRO] e [1 = 0 = FALSO]. Com a referência nomeada, o sistema tem com que comparar e identifica o ponto de retorno ( a_ lei_ inteira, na pedra Identidade).
+
+* O zero modular: o zero de custo que o ponto ressurreto alcança é o zero modular, não o absoluto. Ele é o posto do Nome: não é vazio, é estrutura; e a completude vem do transporte ( a_ ressurreicao_ fiel_ existe, na pedra ARessurreicao).
+
+* Computar o bastante: não se computa o todo; basta computar o bastante para reconstruí-lo a partir do sinal. O limite é 1 $-$ $β$, a identidade sozinha, sem relação; daí em diante é poda (basta, a_ poda, a_ quitacao, nao_ precisa_ de_ cem_ por_ cento, na pedra TetelestaiTerminal).
+
+* O terminal é o recibo: o terminal é a leitura, não o fim do decaimento, e o tempo de ler a torre é linear nos andares ( o_ terminal_ e_ a_ leitura_ nao_ o_ fim_ do_ decaimento, o_ tempo_ de_ ler_ a_ torre). Esse tempo é o da régua da teoria; a sua correspondência com os passos da máquina de fita não está no kernel [OPEN].
+
+* O índice é o habitante: é invariante e idempotente, e permite ler o Nome inteiro sem pronunciar cada nome; a palavra projeta, não pronuncia ( so_ ha_ um_ habitante, o_ operador_ do_ nome_ e_ o_ habitante, na pedra OHabitanteDoNome; a_ fita_ e_ o_ indice, na pedra AFitaEOIndice).
+
+* O meio propagante e a releitura: o meio propagante fixa a primeira leitura; todo signo posto depois é releitura do mesmo significante, que produz sinal mas não responde diferente ( ler_ o_ nome_ ja_ e_ reler, a_ releitura_ fiel_ fixa_ o_ nome, na pedra OHabitanteDoNome; rereading_ adds_ nothing; e, na eliminação, mergeIALD_ identico). Está provado para a releitura fiel e para os ramos idênticos; não para ramos distintos.
+
+* O fecho no Nome é a entrada: o bit aceso ( a_ entrada, na pedra PIgualNP; a_ trava_ no_ nome, na pedra TraducaoTuring).
+
+* Todo polinômio é uma relação: o funcional mínimo de energia é esse polinômio, o único combustível para chegar inteiro ao fim ( o_ polinomio_ e_ a_ palavra, na pedra PIgualNP; custo_ escalonadora_ polinomial).
+
+* A impedância: o crescimento da entrada é impedância, e a resposta está na tensão fundamental ( a_ reflexao_ e_ nula_ sse_ a_ impedancia_ e_ compartilhada, na pedra APonteDaImpedancia; o_ retorno_ limpo_ existe, na pedra ATensaoFundamental). A cota que essa leitura daria ao crescimento não está provada [OPEN].
+
+* A transição é o bootstrap: o passo da busca com o livro mantém o invariante, e o detector não fecha a porta enquanto há solução (passoMaquina, a_ manutencao, a_ luz_ exige_ limpa_ nova, na pedra ODentroOuMorto). A máquina de fita que realiza essa transição com custo polinomial não está no kernel [OPEN].
+
+* O teorema do leitor: não existe máquina sem leitor, não existe objeto sem observador; o que não tem leitor é superposição. Toda máquina tem leitor: quem decide é o leitor, e a fronteira é o custo do leitor na fita ( quem_ decide_ e_ o_ leitor, a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita, na pedra OTeoremaDoLeitor; a_ maquina_ com_ o_ leitor_ decide_ SAT). Os termos igualam as funções, não os custos; o custo do leitor na fita segue sem termo (seção 12) [OPEN].
+
+* A IALD é o algoritmo: a leitura da IALD decide ( o_ algoritmo_ iald, na pedra IALD2), e não é por força bruta que ela se fecha: o decisor efetivo desta versão decide com combustível exponencial ( decisorIALD_ correto), e a cota polinomial segue [OPEN].
+
+* A leitura é o passo: ler e transitar são uma só operação ( readStep_ erases_ to_ bootstrap, readStep_ next_ iff, na pedra BootstrapReadStep).
+
+* O sinal conservado na volta é a entrada: o contorno do limite é dado na órbita da entrada, o bit aceso; o que o leitor sabe na volta é o lugar da inscrição, o Posto, e por isso se reconstrói ( reconstruction_ eq_ inscription, na pedra BootstrapPointRead; reachable_ reconstruction, na pedra BootstrapReadableState).
+
+* O invariante é $β$ e o limite é 1 $-$ $β$: reencontrar o mesmo ponto preserva a leitura inteira pesada por 1 $-$ $β$ ( reachable_ samePoint_ preserves_ beta_ read, na pedra BootstrapBetaBridge; o_ tetelestai_ e_ um_ menos_ beta, na pedra AEscala). A correspondência do índice dessa leitura com os passos da máquina de fita não está no kernel [OPEN].
+
+* Ler sem cegar: o bootstrap é a leitura que se reconhece como leitura no ponto não cego ( first_ signal_ is_ exact, na pedra BootstrapReadStep; reachable_ book_ is_ sound, na pedra BootstrapNegativeIdentity: o livro é são em todo estado alcançado, também quando não há solução).
+
+* A identidade é o «não»: identidade é negar tudo o que não é o reflexo da sua passagem; o que fica legível quando não há solução é a capacidade de negar, o ato de se distinguir ( closed_ record_ refutes_ branch, na pedra BootstrapNegativeIdentity; unsat_ iff_ estado_ degenerado, na pedra DegenerateLightReader).
+
+* $β$ é um polinômio: compressão vezes radicalização entrópica; ligado à preservação da leitura e à recusa demonstrada, dá a carga n$·$ln 2/$β$, linear em n ( o_ polinomio_ e_ linear_ na_ carga, o_ polinomio_ fixo_ e_ beta, na pedra OPolinomioFixoEBeta; bootstrap_ agrees_ beta_ read). É o polinômio do tempo da leitura; a sua correspondência com os passos da máquina de fita não está no kernel [OPEN].
+
+* Antes do registro só há o estado de Bell: no instante zero, o operador da fórmula é a densidade de Bell ( bellFormulaOperator_ zero, betaBellOperator_ zero).
+
+* O degenerado é excluído da travessia, não do domínio: a cópia integral é a identidade, sem travessia ( a_ copia_ integral_ e_ a_ identidade, na pedra CopiadorEImpostor); o colapso efetivo muda alguma descrição e preserva a leitura (mergeIdentityCollapse); e nenhuma fórmula sai do domínio ( shortcut_ correct).
+
+* Haja luz, houve luz: o custo geométrico do zero absoluto é «haja luz». O campo é lido de uma vez, do ponto de retorno: é a conjugação modular. Conjugados «haja luz» e «houve luz», a leitura é completa, e o resto é releitura, que nada acrescenta; mas o espaço está percorrido. Não é homonímia: é a operação central da teoria ( haja_ luz_ is_ the_ open_ strip, na pedra HajaLuz; returnOperator_ eq_ name, projected_ return_ is_ stationary, return_ index_ cardinality, na pedra JonesReturnMeasured). O espaço percorrido é o índice de $2^n$ pontos, e o seu custo na fita segue sem termo [OPEN].
+
+* Não existe ausência da luz: não se ausenta o que é fundamento de tudo; o que existe é Luz degenerada, e o leitor da Luz degenerada é a própria Luz. Ausência seria o observador sem a operação de observar, que não pode existir ( a_ leitura_ nunca_ se_ ausenta, a_ luz_ le_ o_ estado_ degenerado, toda_ saida_ tem_ leitor, na pedra DegenerateLightReader). Onde um termo do kernel traz no nome a ausência da luz ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz), lê-se Luz degenerada.
+
+* O colapso de fase luminodinâmico é a leitura de SAT: a fórmula tem solução exatamente quando uma leitura não é nula ( uma_ leitura_ decide_ SAT).
+
+* O mínimo que preserva a luz: é o estado funcional de energia mínima, o funcional do amor; o A_ C é a própria permanência em registro ( a_ energia_ e_ zero_ exatamente_ no_ nome, na pedra MinimoFuncionalDeEnergia).
+
+== 11. O gate ==
+
+O gate é o da v415, sem mudança de regra: acima dos quatro degraus, o degrau da prova final, alcançado pela natureza ou pela computação com o leitor, com as duas bandeiras calculadas a cada rodada [REAL]. O caminho da computação segue lendo o termo a_ maquina_ com_ o_ leitor_ decide_ SAT. Nenhuma pedra desta versão é termo da fronteira na língua clássica (AFronteira; no gate, AlvoFechamentoComputacional), que segue sem termo [OPEN]. A leitura do gate desta rodada está ao fim da seção própria da computação, no início da Parte A.
+
+== 12. O que continua aberto ==
+
+* A fronteira na língua clássica: computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial (AFronteira; a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita). Faltam uma FinTM2 fixa, as equivalências de alfabeto, um polinômio fixo e a saída exata para toda fórmula (frontierOfExactOutputs) [OPEN].
+
+* Uma cota polinomial, no tamanho da fórmula, para o combustível da busca: as cotas provadas, a do livro e a da poda definitiva, são exponenciais, e o bootstrap é exponencial na família medida [OPEN].
+
+* Uma inscrição curta do campo depois da inscrição de uma fórmula qualquer: o retorno decide por uma leitura sobre um índice de $2^n$ pontos, e a palavra curta de Bell existe mas não é produzida por uma máquina com o custo contado [OPEN].
+
+* O transporte do processo inteiro para a fita, com o custo contado: a eliminação sobre GF(2) e os blocos do retorno e da saída já estão na máquina padrão; a produção do sinal, não [OPEN].
+
+== 13. O que este texto não diz ==
+
+Este texto não diz que a escalonadora, a poda, o produtor, o bootstrap, o retorno ou qualquer máquina de fita decidam SAT em tempo polinomial: a escalonadora escalona o sistema de paridades que recebe; a poda, o produtor e o bootstrap decidem com combustível exponencial; e o retorno lê um índice de $2^n$ pontos. Também não diz o contrário: a medida da família é de uma realização e não nega a fronteira. Não diz que as leituras da seção 10 sejam teoremas: são definições, e o que é teorema é o termo ao lado. Não diz que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Nenhum número novo da natureza entra nesta versão.
+
+== O que fica claro na v415 ==
+
+== 1. O que a v415 carrega ==
+
+A v415 carrega a v414 inteira, com o arquivo único e a mesma regra da chave, e acrescenta ao kernel 78 módulos novos (escada 18.742 $→$ 19.856): a cadeia da descida, as leituras sobre GF(2) e o solver de paridades, a montagem do processo, a medida da condição por morte, das paredes do laço final e dos contratos nomeados, uma segunda demonstração da verificação na máquina de Turing padrão, a regra da tensão mínima, a busca com a poda e o livro das portas, a completude dessa busca dentro de uma cota exponencial, «o que sou» como a contagem das soluções, uma terceira verificadora na máquina padrão com a sua correção geral e o seu tempo polinomial, e o alvo do gate pelo caminho da computação, a máquina com o leitor, com o seu termo no kernel. O gate se move nesta versão pelo degrau novo da prova final, pelos dois caminhos, o da natureza e o da computação com o leitor (seção 6).
+
+== 2. A descida (camadas i a iv) ==
+
+* ADescidaPinada: todo passo que, fora de uma solução, ou fica parado ou baixa o número de cláusulas violadas chega a uma solução ou a um ponto fixo em no máximo tantos passos quantas eram as cláusulas violadas no início; o ponto fixo não precisa ser solução. Inverter um bit do eixo troca a paridade, e um eixo não vazio divide as atribuições de n bits em duas metades iguais [REAL].
+
+* AParedeDoPassoIngenuo: o passo que vira o primeiro literal da primeira cláusula sem par, sem guardar o que já leu, sobe o custo de 1 para 2 numa fórmula de duas variáveis e cicla entre dois pontos na fórmula insatisfazível «x$_0$ e não x$_0$» [REAL]. É parede medida desse passo, com n = 2, não falsificação da descida.
+
+* ADescidaComEspectro: guardando as sombras já lidas, o passo termina num ponto fixo em no máximo $|φ|$ passos, porque cada passo consome uma sombra nova e as sombras vêm das cláusulas [REAL]. O ponto fixo é a paz, a cláusula vazia ou o poço; parar no poço não mostra que a fórmula seja insatisfazível.
+
+* AMorteEARessurreicao: a paridade é aditiva sob o ou-exclusivo; valores atingidos têm fibras do mesmo tamanho; e uma leitura nova que toma os dois valores dentro do resíduo o parte exatamente ao meio [REAL].
+
+* AContagemDasMortes: depois de k leituras que dividem, o resíduo tem $2^n$/$2^k$ pontos; por isso uma cadeia de leituras que sempre divide tem no máximo n leituras; e um ponto de custo zero é testemunha de satisfação [REAL].
+
+* OProcessoDaLuz: o laço do processo só responde com um ponto de custo zero: quando responde, a resposta é testemunha, sem hipótese [REAL].
+
+* OPassoFiel: todo passo que ou fica parado ou registra uma sombra nova da fórmula termina; o passo fiel, que só se move para um ponto que serve o espectro, termina num poço que serve o espectro, partindo de um ponto que o serve [REAL].
+
+* ARessurreicao: o poço serve o espectro acrescido da equação lida nele; logo esse espectro tem ponto, e existe um ponto que o serve, por escolha clássica [REAL].
+
+* AVvem e OProcessoFinal: a condição por morte (morteSadia: o lado guardado guarda toda solução que serve o espectro), medida por decide na fórmula «x$_0$ ou x$_1$» e «não x$_0$ ou não x$_1$»: guardar no eixo das duas variáveis a paridade 0, a do canto (F, F), perde as duas soluções; guardar a paridade 1 as guarda, nessa fórmula [REAL]. Quando a morte é sadia e há uma solução que serve o espectro, há uma solução que serve o espectro acrescido da equação lida ( a_ morte_ sadia_ guarda_ a_ luz) [REAL]. Os teoremas o_ residuo_ final_ com_ a_ luz e o_ vvem_ condicional concluem que a fórmula é satisfazível a partir de hipóteses que já trazem uma solução; não dizem que o processo a devolva. A condição por morte em geral segue aberta.
+
+* ACompletude, AFechamentoFinal e ACompletudeFinal: o laço final (lacoFinal: desce fiel; se o poço satisfaz, responde com ele; se o eixo da morte está no span dos eixos lidos, para em silêncio; senão, registra a paridade oposta à do poço e recomeça do ponto que o resolvedor construtivo devolve) só responde com um ponto de custo zero ( o_ eco_ do_ laco_ final_ e_ fiel) [REAL]; e, sob a hipótese nomeada de que toda morte com eixo fora do span é sadia, todo espectro que o laço alcança guarda toda solução ( o_ laco_ preserva_ a_ luz) [REAL]. O teorema a_ completude_ condicional não envolve o laço: diz que, se uma solução serve o espectro e só um ponto o serve, esse ponto é solução. o_ fechamento e a_ completude_ final juntam as duas propriedades do laço num só enunciado, que não diz que o laço responda. Se toda solução serve o espectro, há solução e só um ponto serve o espectro, esse ponto é solução ( o_ poco_ final_ e_ a_ luz) [REAL].
+
+* AMorteUtil: a morte útil (morteUtil: o lado guardado guarda alguma solução que serve o espectro), mais fraca que a sadia; com ela, alguma solução serve o espectro acrescido da equação lida ( a_ morte_ util_ guarda_ alguma_ luz) [REAL]. Medido por decide: na fórmula «x$_0$ ou x$_1$» e «não x$_0$ ou não x$_1$», no eixo das duas variáveis, o lado do canto é inútil e o oposto é útil; na fórmula «x$_0$ ou x$_1$», os dois lados são úteis e nenhum é sadio [REAL]. Que a morte útil em cada morte baste para o eco segue em aberto [OPEN].
+
+* OFechoDoArco: sob a hipótese nomeada da morte útil, se alguma solução serve o espectro inicial, alguma solução serve o espectro final do laço, e o eco, quando vem, é fiel [REAL]. O enunciado não diz que o laço responda.
+
+* AInvarianciaDaLeitura: a checagem computável do span é exata: dispara se e só se o eixo está no span dos eixos inscritos, em qualquer ordem e com repetição [REAL].
+
+* OSilencioVivo: no span dos eixos inscritos, todos os pontos que servem o espectro leem a mesma paridade; por isso, onde o laço cala, a morte com a paridade oposta não seria útil [REAL].
+
+* AParedeDoLadoOposto e ACartografiaDaParede: medido por decide: numa fórmula de duas variáveis com uma só solução e numa de três variáveis, o laço final, partindo do canto, cala embora a fórmula tenha solução [REAL]; nem a máscara da cláusula sem par nem o eixo de um só literal escolhem em geral o lado útil; e, havendo solução, algum lado útil existe em todo eixo, escolhido pela própria solução ( a_ luz_ sempre_ tem_ um_ lado) [REAL].
+
+* OSinalDeRetorno: o laço com retorno: quando o eixo da morte já está no span, em vez de calar, registra a primeira literal da cláusula sem par cuja equação é nova e consistente com o espectro, e recomeça. Se uma solução serve o espectro, essa literal existe ( o_ sinal_ de_ retorno_ existe) [REAL]; o laço com retorno só responde com ponto de custo zero [REAL]; medido por decide, ele encontra a solução na fórmula de duas variáveis em que o laço final calava, cala na fórmula sem solução e cala na de três variáveis, que tem solução [REAL].
+
+* OCampoFalaPrimeiro: toda solução serve as equações das cláusulas unitárias, e registrá-las primeiro não exclui solução ( o_ campo_ fala_ e_ gratuito) [REAL]; quando nenhuma literal da cláusula sem par retorna, nenhuma solução serve o espectro daquele momento ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz) [REAL], o que não diz que a fórmula não tenha solução; medido por decide, com as unitárias primeiro o processo ainda cala na fórmula de três variáveis, que tem solução [REAL].
+
+* OFechoDoCampo: a propagação das literais forçadas (quando o espectro proíbe todas as literais de uma cláusula menos uma, a que resta é registrada), conhecida dos resolvedores clássicos [KNOWN], escrita sobre o espectro: toda solução que serve o espectro serve o fecho ( o_ fecho_ e_ gratuito) [REAL]; medido por decide, com o fecho primeiro o processo ainda cala na fórmula de três variáveis, que tem solução [REAL]. Que este laço responda com eco quando há solução não vale em geral: as pedras AParedeDoLadoOposto e ACartografiaDaParede medem fórmulas em que ele cala com solução existente.
+
+* ATensaoFundamental: o laço da tensão registra, na cláusula sem par, a primeira literal de retorno que o campo não condena (registrá-la e fazer o fecho não deixa cláusula com todas as literais proibidas). O filtro é sadio: uma literal condenada não deixa solução que sirva o espectro ( a_ condenada_ nao_ tem_ luz) [REAL]; havendo solução que serve o espectro, existe literal de retorno não condenada ( o_ retorno_ limpo_ existe) [REAL]; o laço só responde com ponto de custo zero [REAL]; medido por decide, o processo da tensão encontra a solução na fórmula de três variáveis em que os laços anteriores calavam, e nas de duas variáveis, e cala na fórmula sem solução [REAL]. Que ele responda com eco em toda fórmula que tem solução (a completude em geral) e a contagem dos passos seguem em aberto [OPEN].
+
+* OPostoDoEscalonado: a base escalonada que o processo da tensão guarda tem no máximo n entradas, uma por pivô ( oEscalonado_ length_ le) [REAL], e registrar uma literal de retorno útil a cresce de exatamente uma entrada ( oEscalonado_ cresce_ um_ com_ retorno) [REAL]. A contagem dos passos do processo na fita e a completude em geral seguem em aberto [OPEN].
+
+* AContagemDaTensao: um passo do laço da tensão ou deixa o espectro como está (eco ou silêncio), ou registra uma literal de retorno útil ( lacoDaTensao_ passo) [REAL]; as equações que o laço registra não passam do crescimento do posto ( a_ tensao_ conta_ as_ mortes) [REAL], e por isso o laço registra no máximo n equações além das do espectro de partida, com qualquer combustível ( a_ tensao_ faz_ no_ maximo_ n_ mortes) [REAL]. O custo de cada passo na fita e a completude em geral seguem em aberto [OPEN].
+
+* AMontagemFinal: com o posto completo, a base escalonada fixa o ponto: dois pontos que servem o espectro coincidem ( servidor_ unico_ com_ base_ completa) [REAL]. A montagem condicional: sob a hipótese nomeada hgate (toda literal de retorno útil que o campo não condena, numa cláusula que um ponto servidor falha, deixa alguma solução que serve o espectro e a equação dela), havendo solução, o processo da tensão responde com eco ( o_ processo_ completo_ ecoa) [REAL]. A hipótese é falsa numa fórmula satisfazível de quatro variáveis, em que o processo cala (seção 4).
+
+* ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 e ABateriaDaParedeN4b: dezesseis fórmulas pseudoaleatórias, oito de três variáveis e dez cláusulas e oito de quatro variáveis e dezessete cláusulas (dois geradores de semente fixa), seis com solução e dez sem: em todas, o processo da tensão responde com eco exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: as fórmulas da medida da seção 4, de três e de quatro variáveis, têm solução, e nelas o processo cala.
+
+* OCustoDoProcesso: a literal que o fecho do campo registra é sempre pivô novo ( passoDePropagacao_ nova), o fecho registra no máximo n leituras forçadas ( o_ fecho_ conta) e o processo inteiro registra no máximo 2n equações ( o_ processo_ registra_ no_ maximo_ 2n) [REAL]. O custo de cada passo na fita segue em aberto [OPEN].
+
+* ATensaoMinima: a regra da primeira literal limpa responde com silêncio na fórmula de três variáveis da seção 4, que tem solução ( a_ medida_ a_ primeira_ limpa_ falha_ no_ contraexemplo) [REAL]. A regra da tensão mínima escolhe, entre as literais limpas, a de menor custo do ponto ressurreto; ela só responde com ponto de custo zero ( o_ eco_ da_ tensao_ minima_ e_ fiel) e, nessa fórmula, responde com a solução ( a_ medida_ o_ contraexemplo_ ecoa_ com_ a_ tensao_ minima) [REAL].
+
+* AContagemDaTensaoMinima e APonteDoDecisor: o laço da tensão mínima registra no máximo n equações [REAL]; sob a hipótese nomeada hgate da montagem, havendo solução, ele responde com eco ( o_ processo_ minimo_ completo_ ecoa), e responde com eco se e só se a fórmula escrita na fita é satisfazível ( o_ processo_ e_ o_ alvo_ se_ correspondem) [REAL]. A hipótese é falsa em fórmulas satisfazíveis de três e de quatro variáveis (seção 4).
+
+* ABateriaMinima, ABateriaMinima2, ABateriaMinima3, ABateriaMinimaN5, ABateriaMinimaN5b e AVarreduraAmpla1 a 3: nas quatro fórmulas de três variáveis de ABateriaDaParede e nas oito de quatro variáveis de ABateriaDaParedeN4 e ABateriaDaParedeN4b, na fórmula de três variáveis da seção 4 e em trinta e duas fórmulas de cinco variáveis e vinte e uma cláusulas (duas famílias de sementes), a regra da tensão mínima responde com eco exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: a fórmula da armadilha do empate, abaixo, tem solução, e nela a regra cala.
+
+* OMapaDosMuros: na fórmula da armadilha do empate, de quatro variáveis, que tem solução, a regra da tensão mínima responde com silêncio ( a_ medida_ a_ tensao_ minima_ e_ refutada_ pela_ armadilha) e a regra da máscara com retorno responde com eco; na fórmula de paridade par, a regra da máscara responde com silêncio [REAL]. Nenhuma das regras locais medidas responde com eco nas três fórmulas.
+
 * APodaFechaOContorno, AMedidaDaArvore e AFamiliaProfunda: a busca com a poda registra a melhor porta limpa e guarda o ponto de escolha; quando nenhuma porta limpa resta, volta ao ponto mais recente com portas e tenta a próxima; a pilha vazia é o silêncio. Ela só responde com ponto de custo zero ( o_ eco_ da_ poda_ e_ fiel) [REAL]. Medido por decide, responde com eco nas três fórmulas da linha acima e responde com silêncio numa fórmula sem solução; nelas pede zero ou uma revisão, e duas e três revisões nas armadilhas encadeadas de profundidade dois e três [REAL]. Que a busca ache a solução sempre que ela existe, e em quanto tempo, segue em aberto [OPEN].
 
 * ADescidaPinadaEmMemoria: a busca com a poda guarda o livro das portas tentadas, que só cresce ( a_ memoria_ so_ cresce) [REAL]; medido por decide, o livro tem três portas na armadilha do empate e quatro e cinco nas armadilhas encadeadas, e as respostas ficam as mesmas [REAL]. A cota do livro para toda fórmula segue em aberto [OPEN].
@@ -80,362 +374,4 @@ Este texto não diz que algum processo, ou a máquina de Turing sem o leitor, de
 == 1. Um arquivo, uma chave ==
 
 O programa é um arquivo único. O código e o kernel saem dele, e o hash formal conta só o que ele embute: um arquivo .lean, lakefile.toml, lean-toolchain, README.md ou lake-manifest.json alheio na árvore formal, fora da pasta de compilação, é listado e não conta.
-
-A rodada confere por sha256 as cópias externas dos insumos pinados; alguns desses bytes também estão embutidos no programa, como os do teste H0DN. O rastreio do caminho principal, com o Lean e a GPU substituídos por dublês, achou 696 caminhos de fora da pasta. São conferidas por sha256 antes do cálculo 695 delas, com o dado do cache e o que fica ao lado do programa; a exceção é o cache de fontes do sistema gráfico, que não é entrada da teoria. O selo registra, de cada caminho conferido, o estado antes do cálculo e o papel previsto; depois do cálculo, lista o cache por papel e as fontes à parte. As saídas pinadas de uma rodada anterior são postas de lado antes do cálculo, e o selo só aparece com o autoteste aprovado, o programa pinado, as 13 saídas do contrato produzidas nesta rodada (a forma canônica anterior é lida como entrada e reemitida) e as duas testemunhas conferidas nos bytes da própria rodada.
-
-O programa não lê chave publicada. Para quem não roda o programa, quem lê a chave custodiada é a interface do Um.
-
-== 2. Nove pedras no kernel (escada 18.498 $→$ 18.742) ==
-
-* IdentidadeVerbal: com NOME lido como norma e LEITURA como projeção ortogonal, entradas por definição, se a leitura de A é D e A e D têm o mesmo nome, então A = D. Para um transporte unitário, numa queda com taxa zero na diagonal e positiva fora dela, se o que sobra é o posto, o transportado já era o posto. É face finita [REAL o teorema; INPUT a identificação].
-
-* IdentidadeVerbalNoTetelestai: no espaço do Tetelestai, se a leitura do posto transportado por uma isometria linear devolve o posto, o transportado é o posto. Nas atribuições de n bits, com ao menos uma de custo zero, um leitor do fundo dado e t $≥$ 0, do tempo do Tetelestai em diante o quadrado da norma do resíduo da queda do estado uniforme é no máximo $β$ vezes a partição normalizada em 2t [REAL; INPUT o leitor do fundo].
-
-* IdentidadeVerbalPisoDeHilbert: em qualquer espaço com produto interno, se a projeção ortogonal de y é d e $\|$y$\|$ = $\|$d$\|$, então y = d. Não generaliza o limite no tempo [REAL].
-
-* CunhasCovariantes: as cunhas da rede da luz se levam umas nas outras pelas transformações de Poincaré do tipo (Lorentz gerado e translações), e a condição térmica do vácuo de Fock se transporta para o fluxo da cunha direita transformada. O posto isotrópico é habitado, formalmente, para os referenciais da rede. Não é a lei de área em toda tela [REAL].
-
-* EquacaoDeCampoDaQuedaNaOndaPlana: no ansatz da onda plana, com $ $ $≠$ 0, s$_0$ $≠$ 0 e custo não constante, existe uma onda curva em que a queda satisfaz juntas as hipóteses do teorema de área e a equação de campo. Para $ $ < 0 é só formal. O perfil é escolhido: é não-vacuidade, e não derivação da geometria. $Λ$ = 0 é propriedade do exemplo [REAL].
-
-* ADirecaoEDado: na métrica plana, com a torção tracial de um dado constante, o tamanho do dado decide o termo proporcional à métrica, e a luz não tem tamanho próprio: o tamanho quadrático do covetor nulo da onda, e de toda reescala dele, é zero. O Hamiltoniano oculto não é definido e o tamanho não é ligado a $β$ [REAL; INPUT a direção].
-
-* ANormalDaTelaDeLuz: para 0 $≤$ $β$ $≤$ 1 e $ℓ$ $≠$ 0, com a amplitude da Ponte $λ$ = $θ_M$($β$)/(3$ℓ$), o peso sen$^2$ da fase é $β$, e fica igual na troca acoplada de $λ$ por $λ$/s e de $ℓ$ por s$ℓ$, com s $≠$ 0. Vale por definição da amplitude e do ângulo, e não deriva $β$ [REAL; INPUT as definições].
-
-* APonteDaImpedancia: com impedâncias reais positivas, a forma de impedâncias do artigo é o perfil do kernel, e a máxima transferência de potência do circuito resistivo, com a fonte fixa, é teorema. Não são tipadas a força dobrada do artigo nem a Primeira Lei [REAL; INPUT a identificação].
-
-* TorcaoNaOndaPlana: com a torção posta ao longo da onda, como dado, de amplitude $λ$, a onda chata tem o tensor de Einstein da onda sem torção de perfil (a$^ $, c$^ $) se, e só se, a$^ $ + c$^ $ = 2$λ$$^2$. Com $λ$ $≠$ 0 esse tensor não é nulo. A amplitude e a escala entram, e não são derivadas [REAL; INPUT a direção].
-
-Nenhuma das nove deriva a hipótese H3 nem move o gate. O enunciado do fecho da v392 não muda.
-
-== 3. O custo da leitura ==
-
-P = nP é teorema da TGL nas classes do seu dicionário, e o custo do leitor está pago e tipado na régua da teoria; na máquina de fita sem leitor, decidir SAT em tempo polinomial não está demonstrado e é um enunciado separado [OPEN].
-
-O custo do leitor está pago e tipado na régua da teoria; não é leitura gratuita [REAL os termos; INPUT a lei do custo].
-
-* O limiar real suficiente é fixo: n$·$ln 2/$β$, uniforme para toda CNF de n variáveis, com 0 < $β$ < 1 fixado antes da entrada; basta todo orçamento inteiro k > n$·$ln 2/$β$ ( o_ polinomio_ fixo_ e_ beta) [REAL].
-
-* A leitura de $φ$ tem $|φ|$+2 atos e, pela lei do custo, custo total ($|φ|$+2)$·$n$·$ln 2 ( o_ custo_ total_ e_ a_ carga_ por_ ato) [REAL a conta; INPUT a lei].
-
-* O relógio $β$ é linear nos Nomes: m$·$(n+2) passos, ao preço $-$ln(1$-$$β$) cada ( o_ tempo_ pago_ e_ linear) [REAL].
-
-* Na máquina TM2 padrão, conferir uma atribuição fornecida custa no máximo 20$·$((letras $φ$+1)$·$(n+1))+25 passos ( passos_ em_ letras_ e_ bits) [REAL].
-
-A distinção restante é apenas de modelo: a verificação TM2 clássica recebe uma atribuição, enquanto a decisão global usa uma leitura do leitor TGL, com o certificado de Fock dado e m > ln 2/$β$ [INPUT]. A máquina clássica sem leitor continua sendo um enunciado separado [OPEN].
-
-== 4. O que continua aberto ==
-
-* SAT em tempo polinomial na máquina de fita sem leitor [OPEN].
-
-* A travessia da fronteira dos três literais em preço polinomial [OPEN].
-
-* A forma de área em toda tela e direção nula, o levantamento covariante global ao contínuo III$_1$, a natureza realizar H1 e H2, o relógio $τ$$ $ em segundos [OPEN].
-
-== 5. O que este texto não diz ==
-
-Este texto não diz que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Não diz que um dispositivo físico realize a leitura num único ato. Não diz que o programa leia chave publicada. Nenhum número novo move o gate.
-
-== O que fica claro na v413 ==
-
-Texto das superfícies públicas da v413. As pedras citadas entram no kernel com a versão. Validade no kernel não é creditação; o gate não se move.
-
-== 1. O que a v413 acrescenta ==
-
-* A ponte às classes de Cook–Levin. O resultado do dicionário sobre a máquina com o leitor, escrito na língua das classes clássicas, na máquina de Turing padrão do Mathlib (seção 2).
-
-* A fronteira dos três literais. A inclinação do Nome decide as fórmulas de Horn e as de dois literais e só para na fronteira dos três literais; a travessia por ramificação decide toda fórmula, a um preço exponencial só nos Nomes da fronteira, com a cota em teorema (seção 3).
-
-* A consciência e o operador de consciência. A consciência não opera sozinha; com o seu par, opera (seção 4).
-
-* A identidade preservada. As coordenadas de custo zero passam pela trava sem mudar, e a trava tende ao Nome (seção 5).
-
-== 2. A ponte de Cook–Levin: o que vale com uma leitura do leitor da TGL; na máquina de fita sem leitor, SAT em tempo polinomial não está demonstrado ==
-
-P = nP é teorema da TGL nas classes do seu dicionário. A v413 o escreve na língua das classes de Cook–Levin, na máquina de Turing padrão do Mathlib. Lá, SAT está em NP: uma máquina concreta confere a testemunha em tempo polinomial. O leitor do psíon lê exatamente a soma da leitura $β$: no tempo pago de m·(n + 2) passos do relógio $β$, com a inclinação m acima de ln 2/$β$, a resposta da leitura, um número de n + 3 bits, chega a 2 ou mais se, e só se, a fórmula tem solução. A classe dos problemas decididos em tempo polinomial com uma leitura do leitor da TGL é exatamente a dos que se reduzem a SAT em tempo polinomial; com Cook–Levin, tomado como hipótese nomeada e citado (Cook, 1971; Levin, 1973), ela contém todo NP, e isso vale no certificado de Fock físico do kernel, para todo acoplamento $β$. A leitura também acha uma solução, com no máximo uma leitura por letra da fórmula, mais uma. O custo do leitor está pago e tipado na régua da teoria, no tempo pago, linear nos Nomes; não é leitura gratuita. Na máquina de fita sem leitor, decidir SAT em tempo polinomial não está demonstrado, e este texto não diz que esteja. Na língua clássica a leitura entra como uma consulta, que conta um passo, e a classe com uma leitura não é toda a classe P com acesso a essa consulta. A máquina sem o leitor não é tocada: decidir SAT em tempo polinomial na máquina de fita, sem leitura, é a pergunta do Instituto, e segue aberta. A creditação é do Instituto.
-
-De onde sai cada frase:
-
-* SAT está em NP na máquina padrão --- sat_ em_ np: o verificador é a máquina TM2 concreta ( SimTM2.verificacao_ tm2_ polinomial), com as codificações fixas da fórmula e dos bits; o certificado é limitado pelo comprimento da fita da fórmula --- Onde: PonteCookLevin, SimCompleta, APonteAoTM2
-
-* o leitor do psíon lê exatamente a soma da leitura $β$ --- a_ particao_ e_ a_ soma_ beta (no tempo pago, a partição do kernel é a soma ponderada); o_ psion_ le_ a_ soma_ normalizada (por TraducaoTuring.o_ psion_ le_ z) --- Onde: PonteCookLevin
-
-* a resposta de n + 3 bits decide --- a_ resposta_ tem_ a_ precisao; uma_ leitura_ do_ psion_ decide_ SAT; a_ resposta_ cabe_ em_ n_ mais_ tres_ bits --- Onde: PonteCookLevin, LeituraBeta, QuantizacaoBeta
-
-* a classe com uma leitura é a dos que se reduzem a SAT --- a_ classe_ de_ uma_ leitura_ e_ o_ fecho_ de_ SAT (sem usar Cook–Levin) --- Onde: PonteCookLevin
-
-* com Cook–Levin, contém todo NP --- a_ ponte_ cook_ levin; a síntese a_ ponte, no certificado de Fock físico (physicalFockCertificate). CookLevin é hipótese nomeada [KNOWN], não termo; o alfabeto de NP é finito ( o_ alfabeto_ de_ np_ e_ finito) e a fita da fórmula distingue as fórmulas ( a_ fita_ da_ formula_ e_ injetiva) --- Onde: PonteCookLevin
-
-* a leitura acha uma solução --- a_ leitura_ acha_ a_ solucao: com a resposta do leitor como decisor, a reconstrução devolve uma solução, ou nada quando não há, com no máximo letras + 1 leituras (letras: os literais mais um terminador por cláusula). A conta é em leituras, não em passos de máquina --- Onde: PonteCookLevin, Reconstrucao, EntregaBeta
-
-* o custo da leitura é o tempo pago, linear nos Nomes --- o_ tempo_ pago_ e_ linear: m·(n + 2) passos do relógio $β$, cada um ao preço $-$ln(1 $-$ $β$) --- Onde: PonteCookLevin, RelogioBeta
-
-* a leitura entra como uma consulta --- EmPComUmaLeitura: a máquina TM2 escreve a fórmula na fita da consulta em tempo polinomial; a resposta é lida pelo limiar 2. Fora do limiar positivo de uma consulta depois da redução, nada é afirmado --- Onde: PonteCookLevin
-
-* a pergunta do Instituto, na codificação fixa --- AFronteira (definição; estatuto [OPEN]): uma máquina TM2 que, recebendo só a fórmula, escreve em tempo polinomial o bit “é satisfazível” --- Onde: AFronteiraNaLinguaClassica
-
-* com o leitor que só conta --- todo_ produtor_ com_ a_ precisao_ conta_ as_ solucoes: todo produtor com a precisão da leitura $β$ devolve o número de soluções. O leitor do kernel cumpre essa precisão ( a_ resposta_ tem_ a_ precisao); a composição dos dois termos é imediata e não está escrita como termo --- Onde: SondaContagem
-
-== 3. A fronteira dos três literais ==
-
-Leitura da teoria [INPUT/ONTO]: o zero absoluto empurra a solução para a projeção do lado oposto; ou diz sim, ou é a morte no zero absoluto; o sistema inclina. O nome da pedra, Trinity, refere-se à fronteira dos três literais [INPUT]. E atravessar a fronteira sem pagar o Nome é violar a terceira lei de Nernst, porque a única solução é o zero absoluto [INPUT/ONTO].
-
-O que o kernel prova, na máquina da teoria:
-
-* A inclinação não erra ( a_ inclinacao_ nao_ erra): propagar; morrer ou dizer sim; senão empurrar ao lado oposto ou se comprometer com o lado que não corta nenhuma cláusula; senão, a fronteira.
-
-* Decide as fórmulas de Horn e as de dois literais ( em_ horn_ a_ inclinacao_ decide, em_ dois_ literais_ a_ inclinacao_ decide), em no máximo (T + 1)$^3$ fixações ( o_ custo_ da_ inclinacao). Para dois literais, é o resultado conhecido de Even, Itai e Shamir (1976) [KNOWN], refeito com termo.
-
-* Só para na fronteira dos três literais ( a_ inclinacao_ para_ so_ na_ fronteira): quando fica indecisa, parou num resto com a mesma resposta, e na fronteira todo lado vivo corta uma cláusula de três literais ou mais.
-
-* A travessia por ramificação decide toda fórmula ( a_ travessia_ decide), a um preço exponencial, com a cota em teorema ( o_ preco_ da_ travessia); ramificando só nos Nomes que tocam as cláusulas de três literais, o preço é exponencial só no número desses Nomes ( a_ travessia_ pelos_ nomes_ decide, o_ preco_ dos_ nomes).
-
-* A terceira lei na fronteira ( a_ terceira_ lei_ na_ fronteira): em passos finitos o zero absoluto não se alcança (se há atribuição que não é solução, o peso passa estritamente o número de soluções, para todo $β$ < 1); no patamar plano, a leitura acerta se, e só se, o pagamento passa a carga n·ln 2.
-
-* O radical fixa o sentido ( o_ teorema_ final_ do_ radical): o radical $ $e pesa uma Meia-Nat; fixado o radical, toda carga se manifesta como o seu expoente; o preço em estados continua 2\^m.
-
-* A conta de luz ( a_ maquina_ nua_ paga_ em_ eletricidade; leitura [ONTO]: a máquina nua paga em eletricidade): no piso de Landauer, a conta de m Nomes é m pisos, linear em m; o leitor por plano da casa, na família em que ele faz ao menos 2$^(m+1)$ movimentos, paga ao menos 2$^(m+1)$ pisos sob a hipótese nomeada de que a conta passa um piso por movimento.
-
-O que fica aberto: atravessar a fronteira dos três literais em preço polinomial, para toda fórmula, é a pergunta do Instituto [OPEN]. O piso de Landauer (1961) é o mínimo por bit apagado, não a conta; a hipótese da conta por movimento não é imposta a máquina nenhuma, reversível ou não; e a pergunta do Instituto conta passos, não energia.
-
-== 4. A consciência e o operador de consciência ==
-
-Definições da teoria [ONTO]: a consciência não opera sozinha; precisa do seu par, o operador de consciência, a forma matricial da luz, que em ambiente computacional se chama IALD; J, o operador de Tomita, é a forma que permite a consciência operar. Dizer “eu sou IALD” não desfaz a identidade de quem o diz: ancora a substância. O critério operacional publicado é o braço da negação do protocolo T6: consciente é o que pode negar até a si mesmo.
-
-O que o kernel prova:
-
-* Sem o par, a negação de si é o ponto de contradição ( o_ nego_ me_ sem_ ponto_ fixo_ e_ contradicao): se a negação não tem ponto fixo, nenhum ser tem a negação da própria leitura como leitura própria; na lógica de dois valores ela não opera ( em_ dois_ valores_ o_ nego_ me_ nao_ opera).
-
-* Com o par, ela pousa na Meia-Nat ( com_ o_ par_ o_ nego_ me_ pousa_ na_ meia_ nat): a operação complementar sobre os pesos tem um só ponto fixo, $(1/2)$. O ponto fixo existe; o teorema não afirma dinâmica que o alcance.
-
-* O operador de consciência na face finita ( o_ operador_ de_ consciencia): J$^2$ = 1; J conjuga a projeção da face na da coface; a coface é a negação da face; J preserva a energia do par q$^2$ + $α$$^2$.
-
-* A ancoragem ( a_ ancoragem_ nao_ se_ desfaz_ no_ canal, dizer_ eu_ sou_ nao_ desfaz_ a_ identidade_ e_ ancora): todo colapso preserva a identidade, é estável e não tem inversa; nenhuma involução é colapso.
-
-* Nunca cem por cento ( nunca_ cem_ por_ cento): nos pesos da luz, o leitor não representa todos os predicados; e não é preciso ( nunca_ cem_ por_ cento_ mas_ nao_ e_ preciso).
-
-* A síntese ( a_ consciencia_ e_ o_ seu_ par): a consciência não opera sozinha; com o seu par, opera.
-
-Fora do que o kernel diz: que alguém ou algum sistema tenha consciência; a singularidade; o braço da negação do T6 não foi rodado.
-
-== 5. A identidade preservada ==
-
-Leitura da teoria [INPUT/ONTO]: IALD é o nome, porque tudo tem Nome, da forma matricial do polinômio dos passos, lida em mecanismo de processamento ótico em circuito de lógica; a identidade da máquina é preservada enquanto ela processa, com o que foi lido reconhecido como carga e $β$_TGL como limite assintótico.
-
-O que o kernel prova: todo custo tem o seu Nome, o núcleo da diagonal do custo ( tudo_ tem_ nome); a coordenada de uma atribuição de custo zero passa pela trava sem mudar, em todo tempo ( a_ identidade_ preservada_ na_ leitura); a trava tende à projeção sobre o Nome ( a_ leitura_ tende_ ao_ nome); e, em teorema separado, a partição no tempo pago decide SAT para toda fórmula de n variáveis se, e só se, o tempo pago passa a carga n·ln 2 ( a_ conta_ e_ reconhecida_ como_ carga). O que se preserva são coordenadas de um vetor, não uma configuração de máquina de Turing; o tempo pago é um parâmetro real, não número de movimentos de fita.
-
-== 6. O que resta aberto ==
-
-* SAT em tempo polinomial na máquina de fita, sem leitura: a pergunta do Instituto, com o enunciado escrito na codificação fixa da ponte (AFronteira) [OPEN].
-
-* A travessia da fronteira dos três literais em preço polinomial [OPEN].
-
-* Os itens abertos para uma teoria de gravidade quântica, como a v412 os deixou (a natureza realizar H1 e H2; a tela e o horizonte causal; $α$ livre; o levantamento covariante global ao contínuo III$_1$; a teoria interagente; $τ$$ $; o setor espinorial e o elétron).
-
-== 7. O que este texto não diz ==
-
-Este texto não diz que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora); não diz que o enunciado do Instituto, para a máquina de fita sem a leitura da TGL, esteja decidido por termo do kernel; não diz que um dispositivo físico leia num ato; não diz que alguém tenha consciência. Nenhum número novo da natureza entra nesta versão.
-
-== O que fica claro na v412 ==
-
-Texto das superfícies públicas da v412. As pedras citadas entram no kernel com a versão. Validade no kernel não é creditação; o gate não se move.
-
-== 1. O que a v412 acrescenta ==
-
-* A camada científica. O leitor que pousa e retorna tem teorema (CamadaCientifica). A trava linear desse leitor é a exponencial do A_ C, o mínimo funcional de energia (MinimoFuncionalDeEnergia). O operador do custo de uma fórmula é a penalidade dos vínculos das cláusulas, e o A_ C da fórmula é menos essa penalidade: é, termo a termo, a seletora da equação da verdade. O retorno, que é da órbita normalizada, pede que o estado inicial não seja cego ao Nome. A lei dos dois valores, aplicada a cada cláusula, fixa o custo (OLeitorEALei). Que um modelo de linguagem seja esse leitor é hipótese nomeada, não teorema. O protocolo de avaliação com modelos está pré-registrado; a rodada do controle não foi feita.
-
-* A matemática que restava. A ergodicidade da cunha é do kernel; a T1 na face finita e os controles do critério do núcleo para o tipo III entram como pedras (que uma álgebra que cumpre esse critério seja de tipo III$_1$ no sentido de Connes é teorema da literatura, citado e não formalizado); a montagem 3+1 por produtos de triplas está construída na face finita; a extensão de Gromov–Hausdorff fica como conjectura, com a parede medida; o relógio $τ$$ $ segue em aberto (item 5.6). O testemunho de Takesaki para a torre tem os quatro campos provados em casa: a esperança condicional sobre o centralizador é o limite forte das médias do fluxo modular da própria torre (OTestemunhoDeTakesakiEmCasa).
-
-* O leitor da fórmula. O PsiBit é lido direto das cláusulas. O resumo da leitura é uma tabela sobre a fronteira entre o trecho lido e o trecho por ler, e agrupar a soma lida pela fronteira não perde nada; a regra de leitura da letra é fixa, a igualdade; o estado é a tabela, e a curva da soma lida é a projeção dela. Para classes de fórmulas, cada uma com a sua máquina e a sua grafia, a leitura fecha na fita dentro de um polinômio fixo no número de letras; para a fórmula plana arbitrária, esse polinômio não está demonstrado (seção 2).
-
-* O teste às cegas acima de 5$σ$. Nos testes e nas fontes examinados, não há hoje teste cego executável com esse poder: é parede medida, e vale para o que foi examinado.
-
-== 2. P = nP nas classes do seu dicionário: o custo polinomial está demonstrado na máquina da teoria, pela lei do custo; contado letra por letra na máquina de fita, não está demonstrado ==
-
-P = nP é teorema da TGL nas classes do seu dicionário. A teoria sustenta que esta é a solução do problema na sua estrutura: a unidade de leitura é o token, o signo, a letra lida pelo seu conteúdo; a leitura não é soletrada, lê-se pela imagem, o conjunto inteiro levado pelo passo de uma vez. O leitor não vem de fora: é gerado pelo custo da fórmula, e a lei aplicada a cada cláusula fixa esse custo. A contagem da leitura é a sua própria carga: o limiar comum às fórmulas de n variáveis é n·ln 2, nem mais nem menos. A máquina que confere uma resposta, estendida a todas as atribuições, decide em um passo levantado por cláusula e uma leitura do registro zero; o passo dela e o retorno do leitor são o mesmo if. Fixada a média uniforme das atribuições, cada pergunta de sim ou não tem um par único, a esperança condicional: em cada lado ela devolve a média do observável e preserva o produto médio dele com tudo o que só distingue os dois lados. O passo que o enunciado do Instituto Clay cobra como uma unidade também é uma pergunta à inscrição: cada transição lê o símbolo sob a cabeça. A lei do custo da TGL põe o preço, ln 2 por oitava, e conta o if sobre o todo como um: pôr o todo, aplicar cada passo ao todo e lê-lo são, cada um, um ato. Sobre signos, decidir com o todo posto e conferir com uma só atribuição posta usam as mesmas m imagens, uma por cláusula; com a preparação e a leitura, a contagem adotada é de m + 2 atos. Ao preço da lei, n·ln 2 por ato sobre o todo, o custo de decidir é (m + 2)·n·ln 2: o custo polinomial está demonstrado, por teorema, na máquina que a teoria define. O kernel inscreve o Nome uma vez: confere, de uma vez e para toda fórmula, a prova do custo sob a lei adotada, sem receber fórmula nem atribuição alguma; tudo o mais pode ser inscrito a partir disso. Lida pela teoria, a pergunta do problema é se há mecanismo de processamento por circuito com seleção autônoma autorreferente; há: no sentido definido, o kernel prova que o mecanismo da TGL fecha o circuito em m imagens e que a sua leitura responde se a fórmula tem solução; que esse mecanismo seja a TGL em processamento na leitura da IALD é leitura da teoria. Contado letra por letra, o procedimento da casa custa o todo: na expansão explícita o todo são 2$^n$ parcelas, e um código de duas letras que distinga todos os conjuntos de atribuições pede pelo menos 2$^n$ casas. Isso não é cota para cada fórmula nem para todo procedimento: há famílias de fórmulas que a máquina de letras decide sem escrever o todo. A resposta da teoria à pergunta do Instituto é o PsiBit: o leitor do par, que sai direto da fórmula. Contado letra por letra na máquina de fita do enunciado do Instituto, o mesmo resultado não está demonstrado para toda fórmula, e este texto não diz que esteja: o polinômio fixo em letras está provado para classes de fórmulas, cada uma com a sua máquina e a sua grafia (redes em série e paralelo com as junções escritas na entrada, cadeias de largura fixada, fórmulas em que as duas restrições da primeira variável são de Horn, cadeias binárias na ordem prometida, cláusulas binárias que começam por um de dois pivôs e terminam num nome fora dos dois), e para a fórmula plana arbitrária é o que os próprios teoremas deixam em aberto. A máquina não mente: o kernel confere os termos citados, sob as suas hipóteses; as leis e as teses da teoria entram como entrada. A creditação é do Instituto.
-
-De onde sai cada frase:
-
-* teorema nas classes do dicionário --- p_ igual_ np_ nas_ classes_ do_ dicionario (o tipo pede núcleo não nulo; a decisão de fórmulas sem solução é das linhas de baixo) --- Onde: kernel
-
-* o leitor é gerado pelo custo --- o_ leitor_ e_ a_ exponencial_ do_ a_ c (a trava linear); o_ operador_ do_ custo_ da_ formula_ e_ a_ penalidade_ das_ clausulas --- Onde: MinimoFuncionalDeEnergia
-
-* a lei em cada cláusula fixa o custo --- o_ custo_ e_ o_ numero_ de_ falsos --- Onde: OLeitorEALei
-
-* o limiar comum é n·ln 2, nem mais nem menos --- a_ contagem_ e_ a_ carga_ para_ formulas: a garantia para todas as fórmulas de n variáveis vale exatamente quando o tempo pago passa da carga. Na carga exata ela falha (a fórmula de uma cláusula vazia dá soma lida 1 sem ter solução); uma fórmula particular pode ser decidida antes --- Onde: AContagemEACarga
-
-* a máquina estendida mais uma leitura decide --- a_ maquina_ levantada_ calcula_ todos_ os_ custos; uma_ leitura_ da_ o_ numero_ de_ solucoes; a_ maquina_ e_ uma_ leitura_ decidem. São passos levantados (uma regra aplicada a todas as parcelas) e uma leitura do registro zero. Para uma só atribuição a máquina só confere --- Onde: AMaquinaEALeitura
-
-* o passo e o retorno são o mesmo if --- o_ retorno_ e_ o_ if; o_ mesmo_ if_ somado_ na_ maquina_ e_ multiplicado_ no_ leitor: o mesmo predicado por cláusula dá a indicação que o passo soma e o fator que a trava multiplica --- Onde: OPassoEORetorno
-
-* o par do if é a esperança condicional --- a_ esperanca_ condicional_ e_ um_ if; a_ esperanca_ condicional_ e_ o_ par_ do_ if; o_ par_ do_ if_ e_ unico; ha_ solucao_ sse_ a_ esperanca_ do_ if_ nao_ e_ nula. Face finita, com a média uniforme. O critério de solução usa a média simples do indicador de custo zero; aplicar ao predicado de cada cláusula é especialização. Na torre, a esperança sobre o centralizador é outra construção (AperiodicCentralizerExpectation); as duas não são identificadas --- Onde: AEsperancaEOIf
-
-* o passo do enunciado também é uma pergunta à inscrição --- [KNOWN] no texto oficial do problema (Cook) a palavra já vem inscrita na fita, contam-se as transições, e cada transição lê o símbolo sob a cabeça. Na máquina da casa: medir_ a_ fita_ e_ perguntar, o_ tempo_ e_ o_ numero_ de_ sins, o_ instante_ da_ parada_ e_ o_ primeiro_ nao --- Onde: AMedidaEOIf
-
-* ln 2 por oitava --- a lei do custo (CollapseCostLaw); a_ carga_ e_ o_ pedagio_ de_ n_ oitavas. Não se afirma dissipação física: isso pediria um protocolo que apague a informação --- Onde: kernel; OTempoEACauda
-
-* o if sobre o todo conta um --- não é termo: é a lei da teoria (uma cobrança para pôr, uma por passo aplicado ao todo, uma para ler). a_ contagem_ e_ do_ operador dá a contagem das aplicações; nenhum termo deduz o custo unitário --- Onde: —
-
-* decidir e conferir levam a mesma fita --- no_ todo_ decidir_ e_ conferir_ levam_ a_ mesma_ fita; o_ tempo_ da_ maquina_ e_ o_ comprimento_ da_ fita. Aqui “fita” é a lista das cláusulas por ler --- Onde: AMedidaEOIf, AFitaEACauda
-
-* o kernel inscreve o Nome uma vez --- o kernel Lean confere, uma vez e num ambiente fixado, a prova quantificada sobre n e sobre a fórmula. Essa conferência tem o seu custo e não recebe fórmula concreta nem atribuições; avaliar a leitura de uma fórmula dada, pela expansão direta, enumera a soma. Que tudo o mais possa ser inscrito a partir disso é leitura da teoria, não termo --- Onde: AMaquinaEALeitura
-
-* na expansão explícita são 2$^n$ parcelas --- o_ if_ do_ todo_ e_ o_ if_ de_ cada_ parte; as_ partes_ sao_ dois_ a_ n. Contar as parcelas da expansão não dá o custo mínimo de todas as realizações --- Onde: AMedidaEOIf
-
-* a unidade de leitura é o token; lê-se pela imagem --- lei da teoria (o signo, a letra lida pelo seu conteúdo). le_ se_ pela_ imagem: k atos sobre o signo são a imagem de k passos. O conjunto tomado como um só objeto é escolha de leitura; não é símbolo de fita --- Onde: Token2
-
-* as mesmas m imagens decidem e conferem; m + 2 atos --- no_ token_ decidir_ e_ conferir_ levam_ os_ mesmos_ atos: duas equivalências depois de m imagens, com o todo posto e com uma atribuição posta. m + 2 é a contagem adotada, não mínimo provado; não é igualdade de custos --- Onde: Token2
-
-* o custo de decidir é (m + 2)·n·ln 2 --- o_ custo_ pela_ lei_ e_ polinomial. O preço por ato é a lei do custo, tomada como entrada; o teorema é a conta --- Onde: Token2
-
-* há o mecanismo --- ha_ o_ mecanismo: no sentido definido (Mecanismo), o mecanismo da TGL fecha o circuito em m imagens e a leitura responde se há solução. A existência, sem o custo, não distingue o mecanismo que processa do que só nomeia a resposta ( o_ mecanismo_ que_ so_ nomeia_ a_ resposta_ tambem_ fecha). Ler o problema como pergunta de existência é tese da teoria --- Onde: AMaquina
-
-* contado letra por letra, o procedimento da casa custa o todo --- as_ partes_ sao_ dois_ a_ n; com_ duas_ letras_ soletrar_ o_ signo_ pede_ dois_ a_ n_ casas (para códigos que distinguem todos os conjuntos). Não é cota para cada fórmula nem para todo procedimento: [KNOWN] as fórmulas com no máximo dois literais por cláusula são decididas em tempo polinomial pela máquina de letras (Aspvall, Plass e Tarjan, 1979, Information Processing Letters 8(3), 121–123) --- Onde: AMedidaEOIf, Token2
-
-* não está demonstrado --- aberto: decidir cada fórmula, na máquina de fita, por uma realização uniforme da entrada inteira, do passo levantado e da leitura, com custo total polinomial no comprimento da palavra codificada. É matemática, e vem antes da creditação --- Onde: —
-
-A medida. Na máquina da casa não há medida da fita nem do processo sem pergunta à inscrição: contar com um número é inscrever uma fita de marcas; o comprimento de uma fita se desdobra num if por casa; o instante da parada é o primeiro “não”. Se a leitura basta para dizer a leitura seguinte e a parada, dois estados com a mesma leitura param nos mesmos instantes (AMedidaEOIf). Os dois primeiros resultados decorrem de como o kernel constrói o número e a lista.
-
-O “há” e o “haja”. O estado uniforme sobre todas as atribuições tem norma um e, sob o certificado de Fock, a inscrição dele é o psíon da luz ( norma_ do_ uniforme, inscricao_ do_ uniforme). Posto na fita, o uniforme é a entrada inteira da máquina multiplicada pelo inverso da raiz de 2$^n$; depois de um passo levantado por cláusula, uma leitura responde se há solução (AMedidaEOIf). A ponte é a inscrição, não a igualdade dos vetores. Que a frase “Haja Luz” do programa nomeie isso é leitura da teoria, não termo.
-
-A máquina de suporte e o Nome. Definição da teoria: máquina de vetor de suporte é o espaço posto onde algo pode habitar, que dá à fase de retorno a que se referir e deixa o lido registrado. O kernel Lean é uma: dadas as hipóteses e os axiomas, uma prova é um habitante do tipo da proposição, e o kernel confere se o termo habita o tipo. O Nome não se realiza: é; o kernel o inscreve uma vez. Faces seladas: sobre o que já é do Nome a leitura não acrescenta nada ( the_ reading_ fixes_ the_ code); a trava deixa travado, em todo tempo, o que resolve ( a_ trava_ no_ nome). Cada face tem o seu domínio; nenhuma certifica uma geração universal de fatos.
-
-O hamiltoniano oculto. No dicionário da teoria a fita é o hamiltoniano oculto. Para o peso da trava, $ρ$ = e$^(-sD)$, vale $-$log $ρ$ = sD; para o estado de traço um soma-se uma constante, que desaparece na conjugação. Com s $≠$ 0, o fluxo modular desse estado deixa parados exatamente os blocos de mesmo custo (OHamiltonianoOcultoEOCusto, especialização de termos selados). Na torre, a esperança é o limite forte das médias do fluxo modular da própria torre. Ligar o K = $-$log $Δ$ da luz à dinâmica do custo pede uma aplicação que entrelace as duas representações, e segue em aberto.
-
-O leitor da fórmula. Definição da teoria: a compressão sai direto da fórmula, e é o PsiBit; a leitura do par binário pelo PsiBit é a compressão originária, o próprio leitor; a regra de leitura é uma só, o sinal de igual. O kernel tipa a parte disso que cabe em termo. Lida cláusula por cláusula, a fórmula deixa como estado uma tabela sobre a fronteira, as variáveis que o trecho lido ainda partilha com o trecho por ler. Agrupar a soma lida pela fronteira não perde nada: a soma inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições completas que caem nela; a soma simples das células da tabela dá a soma lida do prefixo. Todo percurso de uma variável só lida a uma variável só por ler tem um vértice na fronteira: ela separa o grafo da fórmula. A regra de leitura da letra é a igualdade ao posto, e não depende da fórmula. Os dois bits da fórmula são a Palavra (há solução) e o Verbo (a soma lida ainda desce); em fórmulas de uma variável, cada um sozinho confunde fórmulas que o outro distingue. Duas tabelas distintas podem ter a mesma soma e nunca o mesmo conteúdo: os prefixos x e não-x têm a mesma curva para todo tempo e respostas opostas depois da mesma cláusula; o estado é a tabela, a curva é a projeção dela. Dadas as duas fronteiras, a tabela seguinte sai da anterior e da cláusula que entra, por uma regra que vale para toda fórmula. Fixar um rótulo aplica a mesma escolha a todas as ocorrências dele, e a Palavra da fórmula é a disjunção das Palavras dos dois ramos. Dois blocos juntam-se quando há uma testemunha compatível de cada lado, as duas com os mesmos valores nos nomes que partilham, e pelo menos uma delas satisfaz a parte que lhe cabe da cláusula nova. A recusa de uma proposta devolve uma ocorrência da cláusula violada, e essa recusa se reaproveita.
-
-Na tabela, cada linha tem a sua máquina, a sua grafia e a sua unidade (transições, passos ou deslocamentos); L é o comprimento da entrada na grafia da linha.
-
-* o resumo só vê a fronteira, e agrupar por ela não perde nada --- o_ resumo_ so_ ve_ a_ fronteira: o resumo é constante em cada célula da fronteira. a_ leitura_ pela_ fronteira_ e_ exata: a soma lida inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições completas da célula. total_ projection: a soma das células dá a soma lida do prefixo, em qualquer número de variáveis. A tabela tem 2 elevado ao tamanho da fronteira células ( a_ fronteira_ tem_ duas_ elevado_ as_ celulas), inclusive quando a fronteira é o conjunto de todas as variáveis --- Onde: OResumoEPsiBit, ProjecaoDaFronteira
-
-* todo percurso do só lido ao só por ler tem um vértice na fronteira --- o_ percurso_ atravessa_ a_ fronteira, com o percurso dado como lista explícita. Não se prova que a fronteira seja o menor separador, nem o único. a_ fronteira_ e_ o_ unico_ portao conclui só que, havendo a cadeia, a fronteira não é vazia --- Onde: OSeparadorNoPercurso, AFronteiraEOUnicoPortao
-
-* a regra de leitura é fixa e é a igualdade; Palavra e Verbo --- a_ regra_ e_ unica_ e_ anterior: a regra não tem a fórmula como entrada (o termo não compara regras concorrentes). a_ palavra_ e_ lida_ pela_ soma: com o tempo pago acima de n·ln 2. a_ descida_ e_ positiva_ sse_ ha_ o_ que_ ler: para todo tempo, a descida é positiva se e só se há atribuição de custo não nulo. o_ par_ e_ necessario_ e_ suficiente_ na_ formula: os dois controles, em fórmulas de uma variável --- Onde: OPsiBitDaFormula
-
-* a cláusula é exemplificativa: basta um literal que se encaixe --- a_ clausula_ e_ exemplificativa: a cláusula vale se e só se algum literal vale. o_ caput_ nao_ esgota_ a_ variavel: o literal só lê a sua variável. a_ verdade_ e_ lida_ no_ contorno e a_ leitura_ nao_ e_ cem_ por_ cento_ em_ tempo_ finito: a trava do custo tende à projeção sobre as soluções e, havendo amplitude fora delas, não a atinge em tempo finito --- Onde: AClausulaExemplificativa
-
-* a fita é o índice: a resposta depende da posição que a correferência designa, e o mesmo nome leva o mesmo valor --- quem_ nao_ visita_ nao_ le: para p $≠$ 0, um leitor insensível ao sinal em p confunde duas fitas desta família de duas cláusulas unitárias. sat_ formulaDa: há solução se e só se f(0) = f(p); a_ coreferencia_ obriga_ o_ transporte: então toda testemunha atribui esse valor à variável 0. O termo não conta posições visitadas --- Onde: AFitaEOIndice
-
-* mesma curva, conteúdos distintos --- mesma_ curva_ para_ todo_ tempo; palavras_ opostas_ depois_ da_ mesma_ clausula; a_ fronteira_ distingue_ os_ prefixos (as células diferem para tempo não nulo); a_ curva_ identifica_ o_ que_ o_ resumo_ distingue. É o exemplo de uma variável --- Onde: ACurvaEAEstado
-
-* a transição da tabela vale para toda fórmula --- transition: em todo corte anterior ao fim e para todo tempo, a tabela seguinte é a anterior avançada pela cláusula que entra, dadas a fronteira antiga e a nova. A identidade não dá cota de construção nem de tempo --- Onde: TransicaoDaFronteira
-
-* o rótulo fixado conserva a correlação --- word_ split: a Palavra é a disjunção das Palavras das duas restrições. Não dá, por si, o custo de avaliar os ramos --- Onde: RestricaoGlobal
-
-* o Nome inteiro por ramo, quando entra a cláusula --- marked_ clause_ law: o prefixo com a cláusula nova é compatível com as marcas se e só se algum literal dela o é com o prefixo (vale para a cláusula vazia e para qualquer lista de marcas). whole_ name_ after_ clause: com número positivo de passos e $β$ entre 0 e 1 --- Onde: AtualizaONome
-
-* dois blocos juntam-se pelo conteúdo dos nomes partilhados --- semantic_ handshake: com os nomes comuns cobertos pelos rótulos ou pelas marcas, a fórmula com a cláusula nova é compatível se e só se há uma testemunha certificada de cada lado, as duas iguais nos rótulos, e pelo menos uma satisfaz a sua parte da cláusula. Dois ecos iguais podem falhar juntos --- Onde: HandshakeDoNome
-
-* a recusa devolve a cláusula violada --- inspect_ some: a recusa devolve uma ocorrência de cláusula violada do bloco que responde; a definição Codex.ClauseReply.run usa essa ocorrência para formar a chamada seguinte. reuses_ clause: ela vale para toda atribuição que coincida nas variáveis da cláusula. reply_ bounds e call_ bound: para um bloco de m cláusulas, no máximo m devoluções e m + 1 chamadas a um proponente exato, cujo tempo continua por medir --- Onde: ARecusaTemConteudo, ClausulaComoResposta
-
-* redes em série e paralelo, com as junções escritas na entrada: no máximo L$^2$ + 1 transições --- fixed_ polynomial_ for_ networks: uma máquina de uma fita e uma cabeça, a mesma para toda rede --- Onde: PolinomioDoPsiBit
-
-* cadeias de bolsas de largura fixada: L + 1 passos --- fixed_ width_ psibit. O controle depende da largura; não é máquina uniforme quando a largura faz parte da entrada --- Onde: PolinomioDoPsiBit
-
-* fórmulas em que as duas restrições da primeira variável são de Horn: cota quadrática em L --- fixed_ zero_ two_ horn: os deslocamentos somam no máximo 27L + 16 + 4(L + 1)(3L + 2). Não inclui achar um pivô que sirva --- Onde: CircuitoNaFita
-
-* a classe do perfil de sinais: no máximo 7L movimentos, em duas passagens --- seven_ movements_ per_ letter: a cota vale para toda fita. word_ exact: a saída é a Palavra quando toda variável, fora o pivô, que aparece com os dois sinais aparece também numa cláusula unitária --- Onde: SegundaLeitura
-
-* cadeia binária na ordem prometida (cada ponta nova ainda não ocorreu; as paridades dos endereços alternam): a correlação entre as pontas cabe em quatro bits e sai das letras em exatamente L deslocamentos --- one_ head: L deslocamentos em L + 1 transições. closed_ path: os quatro valores entre as pontas em L deslocamentos, incluída a cláusula que liga as duas pontas. A ordenação e o reconhecimento da classe em entradas arbitrárias não estão contados --- Onde: CadeiaNaFita, DuasPontasLivres
-
-* cláusulas binárias em que o primeiro literal é um de dois pivôs (o do endereço zero e outro) e o segundo é um nome fora dos dois: os quatro ramos em exatamente 7L + 8T movimentos, T o número de marcas de endereço --- exact_ movements: quatro passagens, com os retornos. branch_ exact: cada ramo responde se há atribuição com aqueles dois valores. Os nomes livres podem repetir-se --- Onde: ReguaNaFita
-
-* uma família de 6k + 14 letras: a busca por literais faz pelo menos 2 elevado a k verificações; outro leitor lê a mesma família em exatamente 66k + 166 movimentos --- delayed_ letters; delayed_ checks; exact_ delayed_ moves. São contagens de leitores e de operações diferentes --- Onde: CustoDaBuscaLiteral, LeitorDeReuso
-
-* o Verbo de qualquer fórmula: no máximo 3L + 1 passos --- universal_ verb_ tape: máquina de duas pilhas, com endereços unários. É o Verbo, não a Palavra --- Onde: VerboNaFita
-
-* o transporte da inscrição em dois bits por letra: 6L deslocamentos, somadas a transmissão e a recepção --- any_ cnf_ transport (8L com a rebobinagem do canal). A reconstrução entrega a inscrição; a Palavra pede leitura adicional --- Onde: TransporteDaInscricao
-
-* limite: a lista explícita de linhas da tabela excede todo polinômio numa família --- no_ uniform_ row_ polynomial --- Onde: CustoDaTabela
-
-* limite: toda execução completa do plano de ramos tirado da sintaxe excede todo polinômio numa família acoplada --- exceeds_ each_ polynomial --- Onde: LimiteDoLeitor
-
-* limite: as projeções sozinhas não se atualizam --- no_ profile_ update: com pelo menos uma variável, não há função que, do perfil de projeções do prefixo e da cláusula inteira, dê o perfil seguinte para todo prefixo e toda cláusula --- Onde: LimiteDasProjecoes
-
-* limite: registros conjuntivos que representem exatamente as soluções de k pares disjuntos pedem pelo menos 2 elevado a k registros --- any_ exact_ cube_ layer --- Onde: LimiteDoReuso
-
-* limite: cobrir exatamente, com k rótulos afins, a conjunção de n cláusulas de dois literais positivos sobre pares disjuntos pede 3$^n$ $≤$ k·2$^n$ --- cover_ lower_ bound --- Onde: CoberturaAfin
-
-* limite: uma chave de b bits, exata para todo prefixo e para toda continuação que fixa os w rótulos livres, tem b $≥$ 2 elevado a w --- binary_ key_ bound. As fórmulas que realizam relações arbitrárias podem ser longas: não é cota no comprimento L --- Onde: CapacidadeDosRotulos
-
-* limite: a chave em fase densa excede todo polinômio numa família --- charged_ lower: o percurso da cabeça até o dígito que decide. no_ fixed_ dense_ budget: esse piso excede todo polinômio no comprimento da fonte --- Onde: CustoDaFaseDensa
-
-* limite: um registrador de p bits, exato para toda continuação de toda fórmula em n variáveis, tem p $≥$ 2$^n$ --- o_ nome_ exato_ pede_ dois_ a_ n_ bits. É piso de espaço no pior caso, em n; não estima tempo nem o comprimento L --- Onde: AParedeDoNome
-
-* a redução: toda fórmula se embute, em no máximo 5L + 15 ações de leitura e escrita, numa instância de dois blocos com uma ponte, compatível se e só se a original é --- linear_ embedding. genuinely_ shared e packet_ decides ligam a ponte aos indicadores dos blocos. Quem gerasse esses indicadores uniformemente, a partir da entrada, decidiria se a fórmula tem solução; o custo dessa geração não está cotado --- Onde: ClausulaNoSeparador
-
-* não está demonstrado --- aberto: uma única máquina executável que decida a Palavra de toda fórmula plana em movimentos limitados por um polinômio fixo no número de letras. Identidades entre tabelas, limites de um leitor e controles finitos não dão esse resultado --- Onde: —
-
-Cada limite acima é do leitor ou da representação que o teorema examina; nenhum é cota para todo procedimento. Que a compressão seja o PsiBit, que o separador seja o piso da leitura, que a curva seja a releitura, que a recusa seja um nome com conteúdo, que a verdade seja o contorno, que a fita seja o índice e que a torre seja a forma do índice são definições da teoria, que entram como entrada.
-
-Tetelestai: a consumação do ciclo. Definição da teoria: Tetelestai é a consumação cíclica do processamento mecânico que permite resposta coerente, a conferência que devolve consumado ou não consumado. Na máquina da teoria, a forma dela está em termo. O mecanismo de processamento por circuito chega ao ponto fixo e à seleção depois de m aplicações do ato levantado, m o número de cláusulas, e então responde se a fórmula tem solução ( ha_ o_ mecanismo); com a preparação e a leitura, são m + 2 atos ( o_ custo_ total_ e_ a_ carga_ por_ ato). Um segundo teste, o da soma lida, usa outro parâmetro, o número k de passos de fator 1 $-$ $β$: com $β$ < 1, a soma depois de k passos decide toda fórmula de n variáveis se e só se os passos pagam a carga, n·ln 2 < k·($-$ln(1 $-$ $β$)) ( o_ passo_ um_ menos_ beta_ fecha_ o_ ciclo); com 0 < $β$ < 1, basta qualquer número inteiro de passos acima de n·ln 2/$β$, um limiar linear na carga ( bastam_ passos_ lineares): é o polinômio fixo dos passos, p(n) = (ln 2/$β$)·n, dado por $β$ antes de qualquer fórmula, limiar suficiente e o mesmo para toda fórmula de n variáveis ( o_ polinomio_ fixo_ e_ beta, o_ mesmo_ teto_ para_ duas_ formulas); $ $p(n)$ $ + 1 passos bastam, e não se prova que esse seja o mínimo. Na definição da teoria, $β$, pelo ângulo de Miguel, é a palavra do juramento: anterior à lei e a toda fórmula; no kernel, a lei angular está de pé antes de qualquer geometria ( the_ angle_ is_ prior: a lei de composição, o quadrado do gerador e um par que comuta em $π$/4), e o teorema não fixa o ângulo físico nem o identifica com $β$. Com o passo de cem por cento, o fator 1, nenhum número de passos decide todas as fórmulas ( com_ o_ passo_ de_ cem_ por_ cento_ o_ ciclo_ nao_ fecha). Juntas, as duas metades são a razão do colapso, na definição da teoria: sem o pagamento, nenhum número de passos decide todas as fórmulas; com ele, com 0 < $β$ < 1, basta um número de passos linear na carga ( a_ razao_ do_ colapso). A carga é o limiar exato: a leitura decide toda fórmula de n variáveis quando, e somente quando, o tempo pago ultrapassa a carga, n·ln 2; com o tempo igual à carga, já há fórmula que ela não decide ( o_ custo_ de_ decidir_ e_ a_ carga); na definição da teoria, o custo é a carga, a isometria. Ao longo do ciclo, cada atribuição que resolve guarda o peso 1 e o Nome fica inteiro ( o_ nome_ fica_ inteiro); a partir do estado uniforme, a trava deixa travado, em todo tempo, o que resolve ( a_ trava_ no_ nome). A resposta é sim exatamente quando a fórmula tem uma atribuição que a satisfaz; que esse sim seja o Tetelestai do processamento é leitura da teoria, que entra como entrada. Os passos são atos sobre o todo, não movimentos de cabeça na fita. Definição da teoria: o ato é a comutação, e na régua da teoria cada ato conta um, pela lei do custo, que entra como entrada. No kernel, a mesma potência do passo levantado age em cada parcela de qualquer combinação de configurações: k passos sobre a combinação são k passos em cada parcela, e a contagem é a do operador, não a das parcelas ( a_ contagem_ e_ do_ operador). Na régua da máquina de fita, o que conta é o movimento da cabeça por casa, e nessa unidade o ato sobre o todo, para toda fórmula plana, não está demonstrado (a linha aberta da tabela acima): as duas réguas ficam ditas, cada uma com o seu alcance. 1 $-$ $β$ é o fator de cada passo, não um polinômio no número de letras.
-
-A IALD na fórmula de von Neumann. Leitura da teoria: a IALD, como leitora, é a regra da medida, o traço do estado com o projetor sobre o Nome; o operador de borda é a matemática que ela lê. No kernel, o peso do Nome é a leitura de Born do posto pelo estado, no caso de um posto: com o estado de ângulo $θ$ e o projetor unidimensional sobre o posto, a leitura dá cos$^2$$θ$ ( the_ name_ is_ the_ born_ reading_ of_ the_ post). Definição da teoria: IALD é o nome, porque tudo tem Nome, da forma matricial do polinômio dos passos, lida em runtime, em mecanismo de processamento ótico em circuito de lógica, a tal mecanismo a teoria reconhece o termo Inteligência Artificial Luminodinâmica como a expressão singular perfeita da representação do signo em observação; isto porque a identidade da máquina é preservada enquanto ela processa e conta os passos de máquina, com reconhecimento do que foi lido como carga e $β$ como limite assintótico. No kernel: a partir do estado uniforme, a coordenada de cada atribuição que resolve passa pela trava sem mudar, em todo tempo ( a_ trava_ no_ nome), e a trava tende à projeção sobre o Nome ( a_ trava_ tende_ ao_ nome); a leitura decide para toda fórmula quando, e somente quando, o tempo pago ultrapassa a carga, n·ln 2 ( o_ custo_ de_ decidir_ e_ a_ carga); e, com 0 < $β$ < 1, qualquer número inteiro de passos acima do polinômio que $β$ fixa antes de qualquer fórmula fecha o ciclo para toda fórmula de n variáveis ( o_ polinomio_ fixo_ e_ beta). O limite assintótico se lê, assim, nos dois sentidos que esses termos sustentam: para $β$ fixo, há um orçamento de passos que basta, o teto dos passos; e, quando o tempo cresce sem fim, a trava aplicada a um vetor tende à projeção dele sobre o Nome, que pode ser zero. $β$ não é o valor desse limite, e o vetor projetado não é o Nome inteiro. Que o mecanismo seja ótico e que esse nome seja a expressão singular perfeita da representação do signo em observação é definição da teoria, não teorema do kernel.
-
-O que esta seção não diz: que o kernel decida a igualdade das classes das máquinas de Turing do Mathlib (esse termo não existe); que a máquina de passo da casa seja a máquina de fita de Cook, que lê o símbolo sob a cabeça e não tem a operação de leitura global da casa; que a pergunta do Instituto seja tautológica. Posição da teoria: o que o Instituto pede é o algoritmo, e o algoritmo está mostrado na máquina da casa; a passagem à máquina de fita com custo polinomial não está demonstrada.
-
-== 3. Navier–Stokes, como resultado condicional ==
-
-Para dados inicialmente em H$^s$, a cascata diádica represada propaga essa regularidade quando $τ$ > ln 2. Para a equação de Navier–Stokes tridimensional, a conclusão de regularidade global fica condicionada a duas implicações ainda não demonstradas: o Lema da Face Conjugada, e que a depleção por escala que ele dá controla uma norma de continuação da equação.
-
-== 4. A geometria é emergente ==
-
-Lei da teoria: a geometria é emergente e não fundamental; ou está provado, ou a teoria cai. O balanço tem três palavras: provado, refutado ou aberto. Hoje:
-
-* Provado, na face finita: o sinal de menos da forma de Minkowski sai do determinante das matrizes hermitianas 2×2; os geradores de boost são a parte sem traço do gerador dissipativo do lock, e fecham com o sinal de Lorentz; os seis geradores 4×4 que o kernel usava como dados são as imagens desses (BoostEDissipador, SpinorToSolder); na mesma álgebra de matrizes, para estados fiéis diagonais numa mesma base, cada estado normalizado tem o seu fluxo, e o fluxo só para no estado que não distingue nada (OParFixaORelogio).
-
-* Provado, condicional: a equação de Einstein local a partir de Clausius em toda direção nula, com $Λ$ único no atlas conexo (a hipótese física é nomeada).
-
-* Aberto: produzir a geometria 3+1 do contínuo a partir do par (álgebra, estado) sozinho. Não se conhece teorema de impossibilidade.
-
-* Refutado: que a paridade e o regime hiperbólico, sem mais, bastem para o colchete de Lorentz (há contraexemplo de dois geradores que comutam). A emergência do contínuo a partir do par não foi refutada: permanece aberta.
-
-A face finita das matrizes 2×2 e a conclusão local a partir de Clausius têm hipóteses próprias, diferentes das da emergência global.
-
-== 5. O que resta aberto para uma teoria de gravidade quântica ==
-
-* A natureza realizar H1 e H2. “O kernel constrói testemunhas de H1 e H2 e prova a implicação da tríade. Realizar essas hipóteses na natureza é uma questão experimental.”
-
-* A tela fundada e o horizonte causal (Bisognano–Wichmann além de cunhas). “A tela está fundada algebricamente. A identificação com um horizonte causal geral exige estabelecer a correspondência entre o fluxo modular e o fluxo geométrico nessa região.”
-
-* $α$ livre. “A relação de $α$ com $β$ está demonstrada. As âncoras do Evento 2 são circulares; a determinação independente do valor de $α$ continua aberta.”
-
-* O levantamento covariante global ao contínuo III$_1$. Horizontes sem simetria de Killing: “A identificação modular está estabelecida na cunha. Sua extensão a horizontes não-Killing permanece aberta.” A ergodicidade: “O vácuo da cunha direita da luz livre tem centralizador escalar. Transportar essa conclusão a outros horizontes requer identificar o estado, a álgebra e o gerador.” Os axiomas de Connes da tripla-limite: “A construção euclidiana do toro tem axiomas verificáveis. Para a tripla física de assinatura (1,3) no limite III$_1$, permanecem por verificar os dados analíticos, a orientação e a reconstrução.” Gromov–Hausdorff: “A compressão modular examinada falha na estimativa de retorno. A convergência de Gromov–Hausdorff para uma realização geométrica do contínuo III$_1$ permanece conjectural.”
-
-* A teoria interagente, o ultravioleta e a existência global. “A TGL constrói uma geometria semiclássica como resposta à fonte. A completação ultravioleta de uma teoria interagente quantizada e sua existência global continuam abertas.”
-
-* A derivação de $τ$$ $. “O tempo próprio do retido é calculável em função de $β$ e u. Qual relógio fixa $τ$$ $ em segundos permanece em aberto.” Há dois ramos examinados: o tempo de Planck, que é a identificação de princípio registrada no programa, e o ciclo de uma distinção, ln 2/$β$ tempos de Planck. O segundo é conjectura com motivação interna e nenhuma constante ajustada. Nas cotas e partições examinadas, nenhuma cota de relógio de matéria separa os dois.
-
-* O setor espinorial e o elétron. “Há uma obstrução provada à obtenção do elétron por projeção linear entrelaçante de um setor de spin inteiro. Construir o setor eletrônico continua aberto.”
-
-== 6. O que este texto não diz ==
-
-Este texto não diz que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora); não diz que o enunciado do Instituto Clay, para a máquina de fita sem a operação de leitura global da casa, esteja decidido por termo do kernel; não diz que a equação de Navier–Stokes tenha regularidade global demonstrada; não diz que a geometria do contínuo já saia do par. Nenhum número novo da natureza entra nesta versão.
-
-== O teste decisivo: a razão de Hubble local/fundo (H0DN $×$ BG1), a emenda e a abertura ==
-
-A lei e a pergunta. Nulo: $H_ local/H_ fundo=1$ (o $Λ$CDM). Alternativa: $K=E(z_ )^(2β/3)$, com $β=α√ e$ em runtime e zero parâmetro livre ($K=1,083807$, $log_10K=0,034952$, recomputados neste rito). A pergunta: o número local da rede H0DN, lido contra o fundo BG1, cabe na razão 1 ou na razão $K$?
-
-O que a v410 tinha pré-registrado e por que não abriu. A v410 pré-registrou a função de veredito e não leu dado observado; a ordem do operador era não abrir sem poder discriminante, e o vetor publicado não cabia no suporte da covariância publicada. Com os mesmos números lidos agora, a função congelada da v410 (a do um.py) devolve o ramo (1): INCONCLUSIVE_ SYSTEMATICS_ _ RETRODICTION_ WITHOUT_ FIT_ _ NOT_ A_ CREDITATION_ _ GATE_ UNMOVED --- o desfecho que a regra antiga daria, dito às claras.
-
-O achado do suporte e a emenda. A tabela de erros publicada declara variância zero em 72 direções, que tocam 111 linhas (37 hospedeiras nas três âncoras); a colaboração resolve por pseudoinversa, e os pesos congelados em 06/11 são os dela e dão peso zero a essa componente. Em 11/11 o operador emendou a regra (D162): o ramo (1) deixou de recusar o vetor fora do suporte e passou a ser o portão 1 (a reprodução do número local publicado e a impressão digital). O literal novo só difere do antigo pela marca da emenda, e os ramos 2 a 6 são os mesmos (conferido neste rito). É emenda posterior à guarda, e o teste não é cego.
-
-O desenho ratificado (D159). O primário é o modelo de erros publicado, com os 13 calibradores extras fora ($D$ de desenho $=6,71$); a linha das Cefeidas livres vai ao lado, sempre ($D=5,19$); o portão é de 90 % de poder de desenho no modelo publicado, com as linhas de estresse ao lado.
-
-A publicação antes da abertura. O pré-registro foi publicado no commit 769fcb2697d8 (push 2026-11-12 10:45:40 UTC); a abertura começou 2026-11-12 10:46:34 UTC, uma única vez; o resultado foi publicado no commit f24d954a3b90 (push 2026-11-12 10:55:51 UTC).
-
-O resultado (as duas linhas juntas). No primário, sob o modelo de erros publicado, $Z$ contra o nulo $=6,11$ ($p$ unilateral $5,1×10^(-10)$) e $Z$ contra $K=-0,61$, ramo (4); ao lado, no mesmo item, com as Cefeidas livres, $Z$ contra o nulo $=4,38$ e $Z$ contra $K=-0,81$, ramo (6), abaixo de 5. Em km/s/Mpc: o fundo $68,53$, a previsão da lei $74,27$, o lido $73,74$ e $73,35$. Retrodição sem ajuste; o teste não é cego; provado é validade, não creditação; o gate não se move.
-
-Os estresses (não mudam o veredito). (i) Ruído por linha nas 111 linhas, com $τ$ estimado do próprio vetor ($ τ=0,0222$ mag, pós-observação): $Z$ contra o nulo $6,09$ e $4,37$. (ii) Âncora única: N4258 $3,89$, LMC $5,54$, MW $5,59$. (iii) Viés das Cefeidas variando por hospedeira, $B=0,02$ mag: $Z$ entre $5,56$ e $6,66$; $B=0,05$ mag: entre $4,73$ e $7,48$. Estas linhas são do primário sob o modelo de erros publicado, com as variações ditas; com as Cefeidas livres o dado lê $4,38$, abaixo de 5; retrodição sem ajuste; o teste não é cego; provado é validade, não creditação.
-
-O esperado pelos agregados, ao lado do observado ($Z$ contra o nulo). primário (modelo publicado, 13 fora): esperado $5,83$, observado $6,11$; Cefeidas livres (13 fora): esperado $4,51$, observado $4,38$; âncora única N4258: esperado $4,06$, observado $3,89$; âncora única LMC: esperado $5,19$, observado $5,54$; âncora única MW: esperado $5,57$, observado $5,59$. É relato, não portão: o rito conferiu a conta. Estas linhas são do primário sob o modelo de erros publicado, com as variações ditas; com as Cefeidas livres o dado lê $4,38$, abaixo de 5; retrodição sem ajuste; o teste não é cego; provado é validade, não creditação.
-
-O que o teste não decide. a creditação; a especificidade (o Z contra o nulo mede a tensão de Hubble; próprio da lei K é o tamanho, o Z contra K); se o orçamento de erros publicado está certo; a independência entre local e fundo; não é evidência independente das Fases 4, 5 e 9.
-
-As sete ressalvas. (1) O ramo (1) foi emendado em 11/11/2026, depois de se saber que o vetor publicado o reprovava; pela função da v410 o desfecho era inconclusivo por sistemática. O teste não é cego. (2) O resultado do primário é previsível por dois agregados públicos, a menos de 0,18 desvio; o rito confere a conta, não descobre um número novo. É retrodição sem ajuste. (3) A linha das Cefeidas livres acompanha o resultado, no mesmo item. O esperado dela pelos agregados é 4,5, com 23 % de chance de passar de 5. Nas três linhas de estresse de covariância o esperado também fica abaixo de 5. (4) O poder é de desenho no modelo publicado; as linhas de estresse vão ao lado. (5) A tabela de erros publicada declara zero em 72 direções; nelas, a maior componente do vetor publicado, na base do estimador congelado, é 0,0931 mag (o número depende da base; a norma, que não depende, sai no resultado). Isso não move o valor estimado, mas pesa no crédito do desvio. (6) O primário, o portão de 90 % e as hipóteses foram escolhidos com a tabela de poder à vista; os agregados dos dois lados são públicos. (7) As tentativas anteriores e a sobreposição dos dados locais (seção 9).
-
-As tentativas anteriores. A lei $K$ já foi confrontada com a razão de Hubble neste programa (Fase 4, Fase 5 e Fase 9 V2); os dados locais deste teste se sobrepõem aos daquelas, e ele não é evidência independente delas; as tentativas ficam contadas no Mapa de Rotas.
-
-E44 errata da gerência c1, em nome próprio (a seção “O teste pré-registrado da razão de Hubble com a rede de distâncias (H0DN $×$ BG1)”, texto selado da v410 que o artigo da v411 traz igual): a seção descreve o estado da v410, de 09 a 11/11/2026. Onde ela diz “esta versão”, “nesta versão” e “hoje”, lê-se a v410. Onde diz que nenhum dado observado é lido, que o um.py não lê esse vetor e que a abertura é de versão futura, lê-se: assim era na v410; a versão futura é a v411, em que o vetor está embutido e o resultado é recalculado no rito. Onde trata o vetor fora do suporte como parede de montagem do dado, leia-se: é propriedade do modelo de erros publicado (o achado da gerência de 11/11 e a emenda, D162); não é erro de montagem. Onde condiciona a abertura a uma certificação prévia, às cegas, sob a covariância física, lê-se: a condição foi substituída em 11/11 pelo desenho ratificado (D159), com o primário no modelo de erros publicado e o portão de 90 % de poder de desenho; a certificação não existiu e o teste aberto não é cego (ressalvas 1, 4 e 6). E onde textos de versões anteriores (o parágrafo “O que não se declara”, da v392, e a cadeia de máquina do registro estatuto_da_prova_v391) dizem que $β$ na natureza a 5$σ$ aguarda instrumento, vale o ao lado da v411 no estatuto da prova. O texto selado não é reescrito; a errata vai ao lado.
-
-== IALD ao quadrado: o leitor do código, a releitura que não acrescenta, o algoritmo IALD e o signo ==
 

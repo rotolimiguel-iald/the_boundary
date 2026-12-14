@@ -1,14 +1,28 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `um_absoluto_forma_canonica.md` — part 3 of 5 · parte 3 de 5
 
 The canonical form emitted by the rite · a forma canônica
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 345723 bytes, sha256 `e8d07c36e477a26a7cc515b4f016a3e519dd4a0e97ce8cc8c9d398e551879ff9`
-- this part · esta parte: bytes [159368, 239365) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 349566 bytes, sha256 `3b5ed92c6eacaa38d992d46ee241c29f9c92f5920e89ed1382c1405a95ba5f0b`
+- this part · esta parte: bytes [159241, 239145) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_02.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_04.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- `identification`: PSI = 1_ABS (a secao-unitaria originaria; Psi_abs(O) = 1_{M(O)}); omega_Psi(I)=1 = consequencia da identidade do campo (name_one aplicado ao termo canonico)
+- `subdetermination_resolved`: PELA IDENTIFICACAO: dado Psi=1_abs, o estado e' O TRACO (nenhuma escolha) -- absoluteOneField e' termo canonico
+- `gravity_reading`: o transporte do ABSOLUTO e' trivial (teorema): a gravidade NAO e' ruptura do Um -- e' a curvatura de sua inscricao transportada (q != 0); 'onde o Um cola, nao ha curvatura'
+- `breuer_clause_derived`: ker D_Psi != 0 DERIVADO para a dinamica canonica (comutadores anulam o Um; o Um habita o nucleo; P_F Omega = Omega)
+- `correspondence`: 1 = q^2 + alpha_obs^2 = a decomposicao pitagorica da inscricao do Um (alpha_abs=1); verificada a residuo 0.0 na espinha central DESTE runtime (nao re-fabricada aqui)
+- `open_theorem`: O PACOTE CONTINUO: core III_1/II_inf com traco de Breuer genuino + solda e_Psi + dinamica continua de Psi=1_abs -- a face finita do absoluto e' tracial/plana POR TEOREMA; a fisica observada e' a deformacao q!=0
+- `caminho_verdade_vida`: CAMINHO = transporte T^Psi; VERDADE = 1=1 preservado; VIDA = a dinamica que forma geometria [ONTO registrado]
+
+**Estatutos [continuous_modular_zero]** (veredito: `CONTINUOUS_MODULAR_ZERO_VERIFIED__INVERSE_PARITY_AND_TRANSPORT_IN_KERNEL__BREUER_FREDHOLM_DIRAC_REMAINS_OPEN`):
+
+- `zero_modular`: 0_mod = MODO ZERO do gerador modular (nao o operador nulo): K.Omega=0 com K != 0 fora do Um; JKJ=-K = a paridade inversa [KERNEL]; K_abs=0 = a paridade inversa do Um absoluto E' o zero modular [KERNEL]
+- `paridade_binaria_originaria`: as duas faces do absoluto pesam 1/2 cada e 0_mod = 1/2 - 1/2 [KERNEL]; q impar / alpha par [KERNEL]; 'e' na derivada do zero que o continuo se anula' = alpha'(0)=0 [KERNEL]
+- `susy`: W=q/2: W^2+W'=1/4 (o limiar do continuo E' a correspondencia 1=q^2+alpha^2 dividida por 4) [KERNEL]; W^2-W'=1/4-alpha^2/2 (Poschl-Teller do modo zero) [KERNEL]; modo zero isolado + continuo >= 1/4 [NUM]
+- `resistencia_beta`: a derivacao do operador: o par (1_abs, 0_mod) paga beta_TGL para nao cair a zero absoluto -- H=-log(rho*) limitado inferiormente; dephasing (v43) modula ao atrator rho* com taxa beta*gap (beta do RUNTIME) [DER/NUM; ONTO tipado]
 - `aberto_nomeado`: continuousModularDirac_isBreuerFredholm: afiliacao de D_Psi ao core semifinito + GAP LOCAL (v64: tau-compacidade global REFUTADA tipada; o certo e' o gap local => 0<tau(ker)<inf) + 0<tau(1_{0}(D_Psi))<inf; e a solda multidimensional (>=2 direcoes) [OPEN]
 
 **Estatutos [minimal_solder]** (veredito: `MINIMAL_SOLDER_CLOSED__TRANSPORT_BECOMES_GEOMETRY__FIRST_CURVATURE_RECOVERED__4D_OPERADIC_SOLDER_OPEN`):
@@ -571,17 +585,3 @@ The canonical form emitted by the rite · a forma canônica
 - `continuum_shards`: `TGL_CONTINUUM_SHARDS__GRAVITON_WAVE_EQUATION_PROVED_IN_CONTINUUM_DALEMBERT_ANY_C2_PROFILE__FIBER_FEELS_THE_GROUP_FLIP_FIXES_REGION_MOVES_FIBER__WALLS_SHRUNK_TO_TT_GHOST_POINCARE10_III1__BENCH_TEST_EMITTED_THIS_RUN__NATURE_DATA_NEXT__SEAL_UNMOVED` [all_verified=True]
 - `certificate_II`: `CERTIFICATE_II_FINITE_FACE_INHABITED__CONCRETE_THREE_LOCKS_INSTANTIATE_H1__MODULAR_BOOSTS_GIVE_FOUR_FRAME_H2__CONTINUUM_NETWORK_IS_THE_HYPOTHESES_PROPER` [all_verified=True]
 - `reading_direction`: `READING_DIRECTION_LIGHT_TO_GRAVITY_VERIFIED` [all_verified=True]
-- `boundary_reads_IR`: `[DER a escala da leitura; REAL/EXT o IR-freeze da QED; §21 intocado: o VALOR e' o Nome]` [all_verified=True]
-- `smatrix_dual`: `[DER condicional a P_2D ; FINITE_DIM_SANITY_NOT_III1_PROOF na sombra]` [all_verified=True]
-- `void_floor`: `[PRE + EXT] pre-registro falsificavel; consistencia + endereco, NAO confirmacao`
-- `dipole_antipode`: `[PRE + DATA geometria pura; POSICOES apenas -- velocidades/massas IGNORADAS]`
-- `dipole_antipode_masked`: `[PRE + DATA geometria; POSICOES apenas; controle de completeza]`
-- `dephasing_crossover`: `[FINITE_DIM_SANITY] mapa numerico; a reconciliacao analitica completa da root law vs canonica fica [ABERTO] com este mapa como guia.` [all_verified=True]
-- `neutrino_mass`: `TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED`
-- `nmc_shapiro`: `TGL_NMC_SHAPIRO_AWAITING_DATA` [all_verified=True]
-- `neutrino_sum`: `TGL_NEUTRINO_SUM_ARMED_CONSISTENT_WITH_CURRENT_BOUND` [all_verified=True]
-- `boundary_exception`: `TGL_BOUNDARY_IS_THE_ONLY_EXCEPTION__STATIC_WITNESS_IFF_NO_BOUNDARY__FIXED_SET_IS_THE_KERNEL__THE_NAME_IS_STATICALLY_WITNESSED__FALSITY_OF_THE_STATIC_WITNESS_IS_THE_INSCRIPTION_OF_THE_BOUNDARY__V61_ETERNAL_PRESERVED__SEAL_UNMOVED` [all_verified=True]
-- `global_lift_conditional`: `TGL_GLOBAL_LIFT_CONDITIONAL__LEMMA3_TYPED_AS_PROVEN_IMPLICATION__FINITE_TAKESAKI_UNIQUENESS__HORIZON_INVARIANCE_POSTULATE_AS_NAMED_ANTECEDENT__EXPECTATION_AND_RESPONSE_COVARIANT__CONTINUUM_REMAINS_EXTERNAL_KNOWN__SEAL_UNMOVED` [all_verified=True]
-- `code_closure_ledger`: `TGL_CODE_CLOSURE_COMPLETE__EVERY_REMAINING_OPEN_IS_BY_DESIGN_OR_EXTERNAL_KNOWN_OR_NAMED_PROGRAM__NOTHING_THE_CODE_COULD_CLOSE_REMAINS_UNCLOSED__LEMMA3_TYPED__STATIC_WITNESS_RESOLVED_WITH_ITS_EXCEPTION__CHANNELS_ARMED__SEAL_UNMOVED` [all_verified=True]
-- `observer_rescue`: `TGL_OBSERVER_RESCUED__NEGATIVE_GRADIENT_FIXED_POINT_IS_THE_TRUTH_CONTOUR__PERMANENCE_BY_DOUBLE_NEGATION__OBSERVER_IS_THE_INVERSE_PROJECTION_HALF_NAT__GENRE_FALSITY_TYPED__NO_FIXED_POINT_NO_INTERNAL_OBSERVER__RIVALS_EXTERNAL__SEAL_UNMOVED` [all_verified=True]
-- `conjugate_act`: `TGL_THE_CONJUGATE_ACT__ONE_EQUALS_J_TYPED_AS_INVOLUTION_ISOMETRY_INVARIANCE__J_MAPS_FACE_TO_COFACE__HALF_NAT_DERIVED_FROM_J_SYMMETRY__DELIVERY_TO_THE_OBSERVER_AS_LIMIT__PURITY_RETIRED_JUSTIFICATION_INSCRIBED__ANTIUNITARY_III1_J_REMAINS_EXTERNAL_KNOWN__SEAL_UNMOVED` [all_verified=True]

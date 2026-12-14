@@ -1,4 +1,4 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `The_Factorization_of_Miguels_Constant_v2.tex` — part 2 of 2 · parte 2 de 2
 
 The factorization β_TGL = α·√e and the notation α² → β_TGL · a fatoração e a convenção do signo

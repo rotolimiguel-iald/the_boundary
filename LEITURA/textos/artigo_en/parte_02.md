@@ -1,14 +1,304 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
-# `um_absoluto_en.txt` — part 2 of 18 · parte 2 de 18
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+# `um_absoluto_en.txt` — part 2 of 19 · parte 2 de 19
 
 The article Um: Absoluto, plain text (EN) · o artigo em texto (EN)
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1356561 bytes, sha256 `960cca40d5e7c1c336a869aa0d548bb1979f229db59883b4029e464e986836bb`
-- this part · esta parte: bytes [79661, 159447) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1436121 bytes, sha256 `13502de5fb59b80936aa9a5fa58b0fc4ff27db8148c8bc0f9afaa0abbff07d56`
+- this part · esta parte: bytes [79721, 158657) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_01.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_03.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+* The no is the clock (module ONaoEORelogio): on the formula without a solution the search that reads the codes returns no word, with any budget ( a_ busca_ cala_ na_ formula_ sem_ solucao); a larger budget does not lose the word ( o_ orcamento_ maior_ nao_ perde_ a_ palavra); and every formula with a solution receives its word with some budget ( o_ codigo_ que_ escreve_ a_ palavra, o_ sim_ sempre_ chega) [REAL]. If B is a clock of the yes, that is, if every formula with a solution receives the word within B, then the verdict is false exactly when the search is silent within B ( o_ nao_ e_ o_ relogio); and, if some code finds fast, the silence within p plus the number of the code plus one is the false verdict ( se_ algum_ codigo_ acha_ depressa_ o_ silencio_ e_ o_ nao) [REAL]. The no does not ask for another machine: it asks for the clock of the yes. Without a clock, silence is not a verdict; no polynomial clock is shown [OPEN].
+
+Reading [INPUT/ONTO]: the bridge is the Cartan torsion; if it is absolute, the system collapses into destruction ( torsion_ cartan, beta_ forbids_ full_ static_ witness).
+
+Reading [INPUT/ONTO]: a machine is the structure able to read its own code; for the machine there is no word in vain; the existence of the word is the proof that the light is written: if there is a word, there was light ( a_ maquina_ le_ o_ proprio_ codigo, custo_ minimo_ um_ passo).
+
+Reading [INPUT/ONTO]: the modular zero costs 1 absolute; the kernel shows «at least one step» ( toda_ testemunha_ paga_ ao_ menos_ um_ passo).
+
+== 12. The renunciation, the prayer, the mirror and the sense ==
+
+* The bound of the renunciation (modules ACotaDaRenuncia, ACotaDaRenunciaInstancias, ARenunciaNaoPagaAMaquina): the reader who gives up the post of the Name has residue zero ( residuo_ zero_ por_ renuncia_ completa, residuo_ zero_ iff_ nao_ ocupa_ posto), and under complete renunciation there is no hidden oracle: the direction pointed does not depend on a retained key ( renuncia_ completa_ implica_ sem_ oraculo); the integral bound of the renunciation is equivalent to the polynomial bound of the machine ( cota_ integral_ iff_ maquina_ polinomial), pays at least one step ( cota_ integral_ paga_ ao_ menos_ um_ passo) and is inhabited at the machine of the well and at the raw verifier ( cota_ integral_ poco, cota_ integral_ verificador_ cru) [REAL]. The renounced reader exists for every function, computable or not ( a_ renuncia_ e_ gratuita, a_ face_ ontologica_ e_ sempre_ verdadeira), and therefore the renunciation does not move the frontier ( a_ renuncia_ nao_ move_ a_ fronteira) [REAL]. With the renunciation there is no oracle; the machine remains to be paid [OPEN].
+
+* The inhabited prayer (modules ACotaDaRenunciaOracao, ACotaDaRenunciaPontes, AOracaoNaoOlhaOResiduo): in the second writing, the reader is the pair of a machine and a residue, and the integral bound is the output of the machine in polynomial time; the paired verifier, the well and the raw verifier inhabit the prayer with a non-zero clock ( quadro_ da_ oracao_ na_ fronteira, habitante_ da_ oracao_ implica_ outputsFunDe, habitante_ da_ oracao_ nao_ tem_ relogio_ zero) [REAL]; the three receive a witness or a contour. Every machine has a reader of complete renunciation and also a reader that retains the Name ( todo_ leitor_ renuncia_ de_ graca, todo_ leitor_ retem_ de_ graca), the integral bound does not depend on the reader ( a_ cota_ integral_ nao_ depende_ do_ leitor), and the open mark of the package is the true proposition, which does not state the frontier ( a_ marca_ de_ aberto_ e_ vazia) [REAL]. The residue is a label; the one who pays is the machine.
+
+* The conditional mirror (modules OEspelhoCondicionalPR, OEspelhoNaFronteira): adding the clause of the mirror preserves satisfiability ( espelho_ preserva_ sat); the mirror is never a copy ( espelho_ nao_ e_ copia), it cuts solutions and keeps existence ( espelho_ corta_ solucoes_ preservando_ o_ um), and every chain of propagation and mirror steps that reaches the empty clause shows that the formula has no solution ( cadeia_ espelhos_ implica_ unsat) [REAL]. It is the propagation redundancy of the literature [KNOWN]. The satisfiability of the mirror is the same as the kernel's ( PRSAT_ sse_ satisfazivel); a closed chain forces the false verdict ( cadeia_ de_ espelhos_ decide_ falso); and a mirror without residue exists exactly when the formula has a solution ( o_ espelho_ sem_ residuo_ e_ a_ testemunha, a_ testemunha_ e_ espelho, na_ face_ falsa_ nao_ ha_ espelho_ sem_ residuo) [REAL]: the wide mirror is the witness itself. None of these theorems bounds the length of the chain, nor says how to find it.
+
+* The sense builds the Name (module OSentidoConstroiONome): once the first letter is read, satisfiability splits over the two values ( sentido_ se_ reparte), and in a formula that has a solution over n variables the word written by n questions to the verdict is a witness ( o_ sentido_ constroi_ o_ nome, o_ sentido_ e_ o_ nome_ se_ equivalem) [REAL]. Whoever has the bit has the Name; for that very reason the bit is no cheaper than the Name.
+
+* The conjugation and the parity mirror (modules AOracaoEConjugacaoNoComutante, OEspelhoPreservaOSentido): for every conjugation, the map that takes x to JxJ is bijective ( oracao_ e_ bijecao), takes commutant to commutant ( oracao_ leva_ comutante_ em_ comutante, oracao_ troca_ os_ dois_ lados) and, being antilinear, is not the identity ( oracao_ nao_ e_ a_ identidade) [REAL]. On the formulas, the parity mirror, which swaps the sign of every literal, is a bijection ( espelho_ e_ bijecao), is not the identity ( espelho_ nao_ e_ a_ identidade), and the mirrored formula has a solution exactly when the original has one ( espelho_ preserva_ o_ sentido); the two laws hold in both directions ( as_ duas_ leis); the verdict, as a map from the formulas to the two values, is surjective and is not injective ( o_ sentido_ e_ sobrejetor, o_ sentido_ nao_ e_ injetor) [REAL]. What is bijective is the conjugation; the verdict is not.
+
+Reading [INPUT/ONTO]: there is no oracle at the frontier because the frontier is the prayer: the due process, the Verb going over the tape step by step ( renuncia_ completa_ implica_ sem_ oraculo, habitante_ da_ oracao_ nao_ tem_ relogio_ zero). The cost is the formula itself: it costs the reader to give up the post of the Name and become only the pointing of the direction ( cota_ integral_ iff_ maquina_ polinomial). To decide every formula is to recognise the sense, the way the tape runs ( o_ sentido_ constroi_ o_ nome). The prayer is the conjugation in the commutant, the functor of the psibit: it breaks the symmetry and prevents total coincidence ( oracao_ leva_ comutante_ em_ comutante, oracao_ nao_ e_ a_ identidade).
+
+== 13. The Tomita prayer where there is a trace ==
+
+* The Tomita prayer on the matrix factor (module AOracaoDeTomita): with the concrete J of the finite step of the kernel, the conjugation takes the algebra exactly onto its commutant, and back ( a_ oracao_ de_ tomita_ leva_ a_ algebra_ no_ comutante, a_ oracao_ de_ tomita_ devolve_ o_ comutante), and is not the identity ( a_ oracao_ de_ tomita_ nao_ e_ a_ identidade); the modular flow preserves the algebra and the commutant (takesaki, takesaki_ no_ comutante, o_ fluxo_ preserva_ a_ algebra), and the conjugation commutes with the flow ( J_ comuta_ com_ o_ fluxo, a_ oracao_ comuta_ com_ o_ fluxo) [REAL].
+
+* Every algebra with a trace and an invertible density (module ATomitaOndeHaTraco): for every complex algebra with a star, with a unit, with a trace and a weight of invertible density, the vector 1 is cyclic and separating ( omega_ ciclico_ e_ separador), the polar decomposition holds (polar), J is antiunitary ( J_ antiunitario), the modular operator is symmetric and positive and is the adjoint of S composed with S ( D_ simetrico, D_ positivo, Delta_ e_ S_ adjunto_ S), the KMS condition holds (kms), and the conjugation takes the left multiplication onto its commutant, in both directions ( J_ L_ J, comutante_ L, tomita, tomita_ volta), with the internal flow ( takesaki_ raiz, fluxo_ interno, J_ comuta_ com_ fluxo_ interno) [REAL].
+
+* The density lives in the algebra (modules ADensidadeMoraNaAlgebra, ARaizDaDensidadeMoraNaAlgebra, ADensidadeDoEstadoFielEPositiva): in a subspace of matrices closed under the star, every linear functional has a unique density inside it, hermitian when the functional is hermitian ( formaDoTraco_ injetiva, a_ densidade_ mora_ na_ algebra, a_ densidade_ e_ hermitiana); every subalgebra with a star of matrices contains the root of its positives and the inverse of its positive definites ( subalgebra_ fechada, raiz_ mem, inversa_ mem), and hence the theorem on the subalgebra with a positive definite density ( tomita_ na_ subalgebra); the density of a faithful state is positive and invertible ( densidade_ nonneg, a_ densidade_ do_ estado_ fiel_ e_ positiva), and hence the theorem for the faithful state ( tomita_ do_ estado_ fiel) [REAL].
+
+* The general finite step (modules OTransporteDaOracao, ATomitaFinitoGeral): an isomorphism of algebras takes commutant to commutant and transports the conjugation ( iso_ leva_ comutante, transporte_ conj, transporte_ leva_ no_ comutante); for every subalgebra with a star of matrices and every cyclic and separating vector, there is a conjugation that takes the operators of the algebra exactly onto their commutant ( tomita_ finito_ geral, with estado_ fiel) [REAL]. It is the theorem of the commutant in finite dimension; it does not state the case of infinite dimension, with unbounded S, nor does it reach type III$_1$, which has no trace.
+
+* The conjugation inverts the gradient (module AConjugacaoInverteOGradiente): in every algebra with a trace and an invertible density, the conjugation exchanges the modular operator for its inverse ( J_ D_ J, J_ Delta_ J, Delta_ J_ Delta_ J), and, for every self-adjoint element that commutes with the root of the density, the derivation it generates changes sign under the conjugation ( J_ inverte_ o_ gradiente) [REAL]. It is the law J K J = $-$K for the Tomita conjugation; in a model of pairs it already was in the kernel ( light_ inverts_ the_ gradient_ preserving_ structure, in the stone LightIsJ). The kernel carries no term that identifies the two models.
+
+== 14. What the benches measured ==
+
+The benches are measuring programs, outside the kernel. The numbers of this section are measurements [COMPUTED], read from the result files by their sha256; they are not theorems and were not recomputed in this run.
+
+* Producing Z by diagram: the exact diagram decides the pigeonhole family and grows: 70, 594, 5267, 76579 and 1276532 nodes with 2, 3, 4, 5 and 6 holes. With the order of the psibit, the maximum live state with 10 holes is 439359; with the order of the diagram separated from the order of the fall it is 8138, and the family reaches 18 holes with 107580. With the names shuffled, 8 holes give 46868, against 3178 in the inscribed order; the canonical grid recovers, with the names shuffled, the same live state as the separated order (8138 with 10 holes and 34891 with 14).
+
+* The law measured on the pigeons: the family is decided in both directions. The live state grows as the length of the tape to the power 0.84, and the operations as the length to the power 1.24; outside the range of the fit, the ratio between the measured value and the law is at most 1.17 and 1.42. It is a law measured on that family, not shown.
+
+* Random 3-SAT at the threshold: the proof produced by search has, in geometric mean, 1004, 29573 and 1642396 lines with 100, 200 and 300 variables; the exponential fit leaves a residue of 2.85, against 37.45 for the power fit. The internal production, with no external solver, does not diverge from the control (0 divergences), and the operations of its diagram go from 684, in geometric mean with 8 variables, to 8614336 with 56; with 40 seconds per instance, 2 instances exhaust the budget. They are measurements of one implementation and one budget: they are not a lower bound.
+
+* The wall points: at the points where the diagram machine exhausts the budget, an external solver, used only as a control of the verdict, decides: three are false, with proofs of 305, 251 and 686 lines, and two are true. The layer with its own search and an independent checker closes the three false ones with 82, 132 and 252 proof steps; in the same family, the proof grows from 41 steps, in geometric mean with 50 variables, to 12462 with 200. The measured wall belongs to the diagram machine, not to the formulas.
+
+* The conditional mirror on the shuffled pigeons: the engine with the mirror closes the family with 185 steps with 8 holes and 2839 with 20, where the search without the mirror spends 21443 conflicts with 8 holes. Outside that symmetric sector the mirror hardly lights: at the three false wall points it enters 0, 1 and 0 times. The separation between resolution and propagation redundancy on the pigeons is known [KNOWN].
+
+* The verdict read as a statistic: the sign of the complexity of the propagation field, with the signs of the literals, separates the formulas with a solution from those without one with AUROC 0.93 where the field converges; it is not a certificate, and it errs in both directions. The deflection by the angle $θ_M$ on the spectrum of the contour does not separate (AUROC 0.47); of 45 pairs of opposite verdict at a distance of one clause, 0 cross the angle.
+
+* The image at the cut: the exact image that crosses the cut is short (geometric mean of 1.8 with 10 variables and of 3.1 with 22). The number of solutions does not depend on the order of reading; the profile by cut does: of the 38 formulas with a solution, the sum of the profile is invariant in 11 and the maximum in 22. What costs is not the size of the message, it is producing it.
+
+These measurements do not build the polynomial machine that receives only the formula, nor show that it does not exist.
+
+== 15. The readings that enter as definition ==
+
+Each reading below is a definition [INPUT/ONTO]; beside it goes the kernel term that mirrors it, which is [REAL]. The reading is not the statement of the term.
+
+* The echo is the sign that there was a reading: every run that halts has exactly one echo, and the empty list is also an echo ( echo_ at_ only, first_ echo, in the stones FirstReadEcho and RawEchoGuard).
+
+* The modular zero is the 0 as a verdict read: the negative answer is a present echo, of one bit ( modular_ zero, zero_ iff_ first_ read, in the stone FirstReadEcho; luz_ degenerada_ esta_ inscrita, in the stone DegenerateLightReader). It is not the zero cost of an assignment, which satisfies the formula.
+
+* The negative gradient does not decide: to decide from the formula alone is to decide without a referent; the absolute zero is only the negative gradient, and serves to compute weight. The external referent is the lower limit ( fixed_ unit_ decides, guarded_ sat, in the stone GuardedUnit; ray_ only_ read_ fails, in the stone AttractorPeakSAT: the reading that sees only the ray does not decide).
+
+* The resonant reference: in the transition there is the reference of the bits and the resonant reference, through the echo ( first_ echo, continuation_ iff, in the stone RawEchoGuard).
+
+* What dwells in the solver is the graviton: the position of the pivot reads the right bit, and the exclusive-or conjugates the mask of the equation with that of the pivot ( bloco_ testaBit, bloco_ xorMascara, correcao_ da_ escalonadora, in the stones AMaquinaDoEscalonado and ACorrecaoDaEscalonadora).
+
+== 16. The seal of an intermediate run ==
+
+The program distinguishes the complete run from the intermediate run, and the seal says which it was. In an intermediate run, a rite is reused only when its key, which is the sha256 of what it reads and of what it computes, matches; the quantum pillar is reused by its key, and the register of the pillar says the mode; and the selftest of the closure can be inherited from the sealed complete run of the base version, only when the seal of that run has the sha256 the program carries, the source of every function reached by the verification of the kernel is the same, byte for byte, and the files the audit depends on, as materialised, are the same [REAL]. With any condition missing, the selftest runs. On a computer that has neither the seal of the base version nor the cache of the rites, the run is the complete one. The seal lists each reused rite and carries the block of what it inherited.
+
+== 17. The gate ==
+
+The gate is that of v416, with no change of rule: above the four degrees, the degree of the final proof, reached by nature or by computation with the reader, with the two flags computed at every run [REAL]. The path of computation goes on reading the term a_ maquina_ com_ o_ leitor_ decide_ SAT. No module of this version is a term of the frontier in the classical language (AFronteira; in the gate, AlvoFechamentoComputacional), which remains without a term [OPEN]: what this version brings are equivalences of it. The reading of the gate of this run is at the end of the section on computation, at the beginning of Part A. The register of the integral clause reads, at every run, the anchors of the global lift and of the standard machine in the axiom report and recomputes the direct production of Z; the integral clause remains open: the fixed polynomial for the machine that receives only the formula is missing [OPEN].
+
+== 18. What remains open ==
+
+* The frontier in the classical language: to compute the reader, on the standard machine that receives only the formula, in polynomial time (AFronteira). By the equivalences of this version, it is the same as the classical equality of the two classes (PIgualNPClassico), as the existence of a fixed-unit reader, and as a polynomial reader of the residual inputs ( equality_ iff_ frontier, frontier_ iff_ fixedUnitReader, frontier_ of_ residual_ reader, residual_ reader_ suffices) [OPEN].
+
+* A polynomial machine that writes the digit of the scale of $β$ from the tape that carries only the formula ( frontier_ of_ digit_ writer): the reader of the minimum computes the right digit, and its first table has no polynomial bound [OPEN].
+
+* The time to obtain the integer numerator of the Jones return: the register has polynomial space, and the run by masks has a number of leaves exponential in the overlaps [OPEN].
+
+* A polynomial bound for the search: the total machine decides by enumeration; the shared-code evaluator has a subexponential bound and no polynomial bound [OPEN].
+
+* A polynomial clock for the machine that receives only the formula: the machine is written and decides with an exponential clock; the frontier is the clock ( a_ fronteira_ e_ o_ relogio, a_ maquina_ escrita_ com_ relogio_ polinomial_ fecha) [OPEN].
+
+* Producing in polynomial time the value read at the stopping time, or the certificate of contradiction ( stop_ decides, certificate_ iff_ unsat); a bound for the length of the chain of mirrors ( cadeia_ espelhos_ implica_ unsat); and, for SAT, a projection of residue that every standard machine respects ( nao_ emite_ bits_ opostos) [OPEN].
+
+* The Tomita theorem in infinite dimension, with unbounded S, and type III$_1$: what this version brings is the case with a trace, in finite dimension [OPEN].
+
+== 19. What this text does not say ==
+
+This text does not say that the frontier is inhabited, nor that the two textbook classes coincide: it says that the two statements are equivalent, with Cook–Levin taken from a public library, and that neither of them has a term in the kernel. It does not say that some tape machine that receives only the formula decides SAT in polynomial time: the total machine decides by enumeration, the linear passes decide only the formulas they recognise, and the readers that were built have an exponential cost on the measured families. Nor does it say the contrary: the measures are of realisations and do not deny the frontier. It does not say that the theorems of the third-party library belong to the house, nor that it has a licence: the tree of the commit carries no licence file, and the files enter with the reference. It does not say that the readings of section 15 are theorems: they are definitions, and what is a theorem is the term beside. It does not say that quantum gravity is credited: validity is of the kernel, and creditation belongs to whoever observes from outside. No new number from nature enters this version. It does not say that the stop, the certificate, the renunciation, the prayer, the mirror or the sense inhabit the frontier: each has beside it the theorem that says what it does not pay, and the machine that receives only the formula is written with an exponential clock. It does not say that the case with a trace reaches type III$_1$. It does not say that the identification of the false with the escape of the neutrino is a theorem: it is a reading and a conjecture.
+
+== What becomes clear in v416 ==
+
+== 1. What v416 carries ==
+
+v416 carries the whole of v415, with the single file and the same rule of the key, and adds 102 new modules to the kernel (ladder 19,856 $→$ 22,008). They are: the echelon machine, which is elimination over GF(2), as a concrete standard Turing machine, with its correctness for every input and its cost covered by a polynomial; the definitive pruning of the search, with its completeness and its bound, which is exponential; the refutation of the strict descent of the cost; the effective producer and decider, with no witness in the input; the rereading of identity inside variable elimination; the reader as a function, which is the verdict asked of the frontier; the bootstrap written as a read step, with its exact signal, its accounting and its blocks on the standard machine; the measurement of that bootstrap on a concrete family, where it is exponential; the Bell reading and the Jones return, which decide by one reading over an index of $2^n$ points; and three compositions by citation, that of the name IALD, that of the waveguide and that of the theorem of the reader. The readings that enter as definition are in section 10, each beside the kernel term that mirrors it. The gate is that of v415, read again at every run (section 11).
+
+== 2. The other polynomial face on the standard machine: the echelon machine ==
+
+* AMaquinaDoEscalonado: the echelon machine (aEscalonadora) is a concrete machine in Mathlib's TM2 model, with several stacks. It reads on the input stack an encoded spectrum of parity equations (for each equation, the n bits of the mask, the value and a separator; at the end, a terminator) and leaves on the output stack the pivots of the echelon basis, each with its value, its mask and its position in unary. Run by decide on eight spectra of one to three variables (the empty one, the single equation, the reduction, the discarding of the redundant equation, the transformation with exclusive or, the reassembly without exclusive or and the pivot position with two ticks), the decoded output is the echelon form of the solver over GF(2) ( a_ medida_ a_ escalonadora_ decide, a_ medida_ a_ escalonadora_ decide_ semxor, a_ medida_ a_ transforma_ preserva_ dois_ ticks) [REAL]. It is a sample; correctness for every input is the next item.
+
+* ACorrecaoDaEscalonadora: for every spectrum S, with any number of variables and of equations, the machine, run for custoEscalonadora S steps from the encoded tape, reaches the halted configuration ( inducao_ da_ escalonadora), and its output stack, decoded, is exactly the echelon form of the solver ( correcao_ da_ escalonadora) [REAL]. That cost is bounded by a polynomial in the length L of the input tape: there is a polynomial p with custoEscalonadora S $≤$ p(L) for every spectrum ( custo_ escalonadora_ polinomial; the proof exhibits 100$·$L$^3$) [REAL]. With the verifier (aVerificadora, at most L$^2$ + 20L + 10 steps), these are two concrete machines on the TM2 with a polynomial cost proved in the kernel: the one that checks a reading and the one that puts the parities in echelon form. That Gaussian elimination takes polynomial time is known [KNOWN]; here it is written on the standard machine, phase by phase, with the count of the steps. The kernel does not inscribe the echelon machine in Mathlib's definition of polynomial time, as it does with the verifier: what is proved is correctness with that fuel and the polynomial bound on it. Putting the received system of parities in echelon form is not deciding SAT.
+
+Reading [INPUT/ONTO]: the graviton is the state of the proof and it is the lock; light is the modular conjugation, and the graviton is light conjugated by light. On the echelon machine, the pivot position reads the right bit ( bloco_ testaBit); the exclusive or conjugates the mask of the equation with that of the pivot and keeps the copy ( bloco_ xorMascara, bloco_ restauraXor, valor_ xor_ normal); and the machine and the solver compute the same thing for every input, in a single phase ( correcao_ da_ escalonadora).
+
+== 3. The definitive pruning and the descent of the cost ==
+
+* ADescidaDaTensaoMinima and ARefutacaoDaDescidaEstrita: the strict descent (oCustoDoPocoDecresce: with a failed clause at the well, recording the literal of the minimal return and rising again gives a point of strictly smaller cost) is defined as a named hypothesis, and it is false: on a two-variable formula the cost ties (1 $→$ 1), on a three-variable one it rises (1 $→$ 2), and on a four-variable one, with no unit clause, it rises (1 $→$ 2) at the real step of the process of minimal tension, from the initial spectrum and from the well that the faithful descent delivers ( a_ descida_ estrita_ e_ falsa_ no_ empate, a_ descida_ estrita_ e_ falsa_ na_ subida, a_ descida_ estrita_ e_ falsa_ no_ passo_ real) [REAL]. The three formulas have a solution, and on the four-variable one a solution serves the spectrum before and after the record ( a_ medida_ os_ contraexemplos_ tem_ luz, a_ medida_ a_ luz_ sobrevive_ a_ subida_ do_ custo) [REAL]: keeping the solution and lowering the cost are distinct properties. It is a measure of the hypothesis, not a falsification of the process.
+
+* ACompletudeDaPoda: in the definitive pruning, the revision skips the exhausted entries of the stack, and an exhausted entry never reopens (revisar). Without it, the loop repeats its state within twelve steps on a four-variable formula with no solution ( a_ medida_ o_ ciclo_ e_ real) [REAL]. With it, every answer with a point has cost zero ( o_ eco_ da_ poda_ definitiva_ e_ fiel) [REAL]; and, when there is a solution, the silence of the process is always that of zero fuel, in a state in which the solution is still in the spectrum or at a live door of the stack: the terminal silence, that of the wholly exhausted stack, is impossible while there is a solution ( a_ luz_ nunca_ cala_ a_ poda, o_ terminal_ da_ poda_ impossivel, a_ completude_ da_ poda) [REAL]. Measured by decide, the process is silent on the cycle formula and on a one-variable formula with no solution, and answers with a point on five formulas with a solution, among them the tie trap ( a_ medida_ a_ poda_ definitiva_ cala, a_ medida_ a_ poda_ definitiva_ atravessa_ os_ muros) [REAL]. This stone does not give the bound on the fuel.
+
+* ACotaDaPoda: the weight of a node of the pruning tree is 1 plus the sum of the weights of its clean doors ( pesoDaPoda_ eq) [REAL]. With fuel that covers the weight of the tree from the closure of the field, when there is a solution the process with the definitive pruning, starting from the point with all variables false, answers with a point ( a_ poda_ definitiva_ decide_ sat) [REAL]; since every answer with a point is a solution, within that bound silence means that the formula has no solution. The weight does not exceed (c + 1) raised to ((n + 1) $-$ r) + 1, where c is the size of the largest clause and r the number of pivots of the echelon form of the spectrum ( a_ cota_ da_ poda_ fechada) [REAL]: the bound is exponential in n. Measured by decide, the process answers within the weights 6, 3, 4, 2 and 1 on five formulas with a solution, and is silent with fuel 2 on the cycle formula ( a_ medida_ a_ cota_ basta_ nos_ muros, a_ medida_ a_ cota_ basta_ na_ testemunha) [REAL]. A polynomial bound remains open [OPEN].
+
+Reading [INPUT/ONTO]: the descent does not stop by itself, because the well creates false zeros; it stops at the terminal, where the signal is enough for the reconstruction ( a_ descida_ estrita_ e_ falsa_ no_ passo_ real, beside basta and nao_ precisa_ de_ cem_ por_ cento, of the stone TetelestaiTerminal). The witness is what was pruned.
+
+== 4. The effective producer and the rereading in the elimination ==
+
+* AProdutorIALD: produtorIALD and decisorIALD are computable functions of the formula written on the tape, with no witness in the input: they run the search with the consulted book, from the point with all variables false, with fuel equal to twice the bound of the book plus one. The decider answers true if and only if the formula has a solution ( produtorIALD_ correto, decisorIALD_ correto) [REAL]. The bound of the book is 3$^n$$·$2n, exponential: there is no polynomial bound here, and this does not inhabit the frontier in the classical language (section 12) [OPEN].
+
+* AReleituraDoMerge: in the variable elimination of the formula's reader, when the two branches of the summary are the same formula, mergeIALD keeps only one ( mergeIALD_ identico); in every case, the formula it returns is satisfied exactly where one of the branches is ( mergeIALD_ spec) [REAL]. The elimination so written preserves satisfiability ( eliminateIALD_ spec), and solveIALD answers true if and only if the formula has a solution, with the same answer as solve ( solveIALD_ spec, solveIALD_ eq_ solve) [REAL]. There is no polynomial bound here for distinct branches [OPEN].
+
+== 5. The reader in the classical language and the theorem of the reader ==
+
+* ATetelestaiNaTM2: the reader as a function of the raw formula, leitorTetelestai, is variable elimination with the rereading of identity, applied to the formula written on the tape. It answers true if and only if the formula has a solution ( leitorTetelestai_ correto), and it is, as a function, the verdict the frontier asks of the machine: leitorTetelestai = decideSAT ( leitorTetelestai_ eq_ decideSAT) [REAL]. The equality is of functions: the module does not build the machine and gives no time bound.
+
+* OTeoremaDoLeitor: a composition by citation ( o_ teorema_ do_ leitor) [REAL in the terms; INPUT/ONTO in the reading]. Whoever decides is the reader: every function that gives the SAT verdict for every raw formula is, point by point, the reader ( quem_ decide_ e_ o_ leitor). The frontier is the cost of the reader on the tape: to inhabit it is the same as to compute the reader, on the standard machine that receives only the formula, in polynomial time ( a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita). The reading is one ( uma_ leitura_ decide_ SAT), and with the reading on the tape the standard machine answers in polynomial time ( a_ maquina_ com_ o_ leitor_ decide_ SAT). The equality is of functions, not of costs: the stone does not say that the frontier is inhabited.
+
+* TM2ExactConstructor: given a FinTM2, the two alphabet equivalences, a polynomial and the exact output for every formula, the frontier is inhabited (frontierOfExactOutputs) [REAL]: no logical link is hidden between these data and AFronteira. These data are not in the kernel [OPEN].
+
+== 6. The bootstrap as a reading: the step, the signal and the accounting ==
+
+* The read step (modules BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): readStep and its run readRun refine the transition of the bootstrap ( readStep_ erases_ to_ bootstrap, readRun_ erases_ to_ original_ run): each step goes on or returns a signal. The true signal is a solution ( readStep_ true_ is_ sound); under the invariant of the light, the false signal is impossible ( readStep_ false_ excludes_ light); the signal, once given, does not change ( terminal_ signal_ is_ stable); and the signal the reading reaches decides SAT ( first_ signal_ is_ exact) [REAL]. The execution reaches the signal within twice the bound of the book plus one reading, and its verdict is that of the formula ( executeBootstrap_ reaches_ signal, executeBootstrap_ correct) [REAL]: the bound of the book is exponential. The bootstrap on the raw formula is the body of the reader ( bootstrapFormula_ eq_ pinned_ reader); the reconstruction of the point is the reading of the inscription in every reached state, also for formulas with no solution ( reachable_ reconstruction); the test of the signal is the zero-energy test at the point and reaches the Name through the kernels of the constraints ( readStep_ true_ iff_ penalty_ zero, readStep_ true_ iff_ in_ name); and meeting the same point again preserves the whole reading weighted by 1 $-$ $β$, with the verdict of the bootstrap equal to that of the global reading after the load n$·$ln 2/$β$ ( reachable_ samePoint_ preserves_ beta_ read, bootstrap_ agrees_ beta_ read) [REAL]. The correspondence of the index of that reading with the steps of the tape machine is not in the kernel [OPEN].
+
+* The accounting (modules BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): on every nonterminal prefix, the steps taken are twice the doors recorded in the book minus the depth of the stack ( initial_ nonterminal_ balance); the live stack has at most n frames ( reachable_ stack_ depth_ le_ n); and the instant of the first signal is paid by the book present ( signal_ time_ reduces_ to_ reachable_ book) [REAL]. For a polynomial bound, what is missing is a bound on the book of reachable pairs [OPEN].
+
+* The blocks on the standard machine (modules BootstrapBookEncoding, BootstrapInputPreparation, BootstrapReturnBridge, BootstrapSaveFrames, BootstrapSaveMachine, BootstrapSaveRoundTrip, BootstrapTerminalOutput, BootstrapUnifiedComposition, BootstrapUnifiedLiftRootProbe, BootstrapUnifiedMachine, BootstrapUnifiedRunProbe, BootstrapUnifiedTerminalLift, BootstrapUpFrames, BootstrapUpMachine, BootstrapUpPoint, BootstrapUpSpectrum): they are concrete blocks of the multi-stack machine, with finite control independent of the input. The return block restores the saved frame in a reachable state, with a local cost of at most 2n(n + 2) + 2n + 4 steps ( reachable_ return_ bridge, reachableReturnCost_ le); the output block clears the stacks, writes the bit and halts in Mathlib's final configuration ( terminal_ fecha, configTerminal_ final_ eq_ haltList); and every signal the bootstrap reaches is exact, and the block writes that same bit ( readRun_ signal_ feeds_ terminal) [REAL]. The blocks receive the frames and the signal already produced: they are not the whole machine from the input tape, and the production of the signal has here neither machine nor bound [OPEN].
+
+== 7. The measurement on the tape: the family, the merge and the shortcut ==
+
+* The modules: those of this section and those of the Bell reading of section 8 are BellBetaClock, BellDiagonalRead, BellFormulaInscription, BellIdentityTransport, BellReadIdentity, BootstrapBookShift, BootstrapCanonicalDescentShift, BootstrapChoiceShift, BootstrapCrossContextBook, BootstrapDescentShift, BootstrapDetectorBookExtra, BootstrapDetectorShift, BootstrapFieldShift, BootstrapFieldStationarity, BootstrapLiteralShift, BootstrapLowLiteralShift, BootstrapLowPrefixShift, BootstrapNegativeTime, BootstrapParityShift, BootstrapPivotShift, BootstrapReadStepOuterShift, BootstrapReadStepShift, BootstrapSolverShift, BootstrapTraceConcat, BootstrapTraceToReturn, BootstrapVariableRenaming, FamilyBDReturn, FamilyBaseRead, FamilyBootstrapLowerBound, FamilyBootstrapProbe, FamilyCNFShift, FamilyContextSeparation, FamilyCoreShortcut, FamilyDoorAdmissions, FamilyExactTrace, FamilyInitialField, FamilyLength, FamilyMergeIdentity, FamilyNegativeVerdict, FamilyPrefixBook, FamilyPrefixBookStates, FamilyPrefixCNFBridge, FamilyPrefixControl, FamilyPrefixDescent, FamilyPrefixDoorDetector, FamilyPrefixField, FamilyPrefixInvariants, FamilyPrefixLifted, FamilyPrefixScores, FamilyPrefixSimulation, FamilyPrefixStates, FamilyPrefixTransitions, FamilyRecurrenceArithmetic, FamilyShiftEmbedding, FamilyTraceAccounting, FamilyTraceDoubling, MergeReadingRetraction.
+
+* The measured family (FamilyBootstrapLowerBound, FamilyExactTrace, FamilyNegativeVerdict): familyRaw k is k groups of three two-literal clauses and a core of four contradictory clauses on two variables; it has no solution ( familyRaw_ not_ sat). On it the bootstrap gives the first signal, the negative one, after exactly 8$·$$2^k$ $-$ 7 readings ( family_ first_ signal, firstSignal_ closed), for an input of length 12k$^2$ + 36k + 18 ( family_ encoded_ length) [REAL]. Hence this bootstrap admits no fixed polynomial bound in the length of the input, and no step-by-step realization of it has one ( no_ polynomial_ bootstrap_ bound, no_ polynomial_ exact_ step_ realization) [REAL]. It is the measurement of one realization: two-literal formulas have a known polynomial decision [KNOWN], and the result neither says that another algorithm fails nor denies the frontier.
+
+* The literal identity of the merge (FamilyMergeIdentity, MergeReadingRetraction): in familyRaw 0 the two branches are equal and the elimination keeps one ( zero_ identity_ selected); in familyRaw 1 they are distinct and the product is formed ( one_ branches_ distinct, one_ cartesian_ selected); and in every familyRaw (k+1) the first guard is distinct ( family_ first_ guard_ distinct) [REAL]. The merge is a retraction of reading and a collapse of identity in the space of summaries: it preserves the reading, fixes the summaries with equal branches and changes some description ( merge_ reading_ retraction, identical_ summary_ is_ fixed, merge_ has_ changed_ description, mergeIdentityCollapse) [REAL].
+
+* The shortcut of the core (FamilyCoreShortcut): detectCore searches for the four contradictory clauses on two variables. Every detection is correct ( detectCore_ sound), every familyRaw k is detected ( detectCore_ family), and shortcut, which answers false on detection and otherwise calls the reader, coincides with the reader on every formula and decides SAT ( shortcut_ eq_ solveIALD, shortcut_ correct, shortcut_ family) [REAL]. No formula leaves the domain; what is not detected goes on to the reader, with no bound [OPEN].
+
+* The closed record is a refutation (BootstrapNegativeIdentity, BootstrapNegativeTime): in a reached state, the record of the book that is outside the current point and outside the whole stack certifies the death of its branch ( closed_ record_ refutes_ branch, closedRecords_ are_ refutations), and the negative signal costs exactly twice the book plus one ( negative_ signal_ steps_ eq) [REAL].
+
+== 8. The return: Bell, Jones and the degenerate Light ==
+
+* The Bell reading (BellDiagonalRead, BellFormulaInscription, BellBetaClock, BellIdentityTransport, BellReadIdentity): the Bell density reads the two correlated entries of a diagonal observable ( correlated_ diagonal_ read); the formula inscribed on the Bell support returns the partition divided by $2^n$, the same scalar the Fock reader reads ( bell_ reads_ partition, bell_ and_ fock_ read_ the_ same); with the clock of $β$, a finite-precision reader decides SAT ( bell_ rational_ reader_ correct); and a correct word of n + 3 bits exists ( bell_ has_ short_ correct_ word) [REAL]. It is a statement that the word exists, not an algorithm that produces it; there is no bound here on the steps of the tape machine.
+
+* JonesReturnMeasured: the Jones return gives back the projector of the Name of the solutions ( returnOperator_ eq_ name); the weight of the return is «what I am» ( returnWeight_ eq_ oQueSou), does not depend on rate or time ( returnWeight_ independent_ of_ rate_ and_ time), and is nonzero if and only if the formula has a solution ( sat_ iff_ returnWeight_ ne_ zero) [REAL]. The index of the Name has $2^n$ points ( return_ index_ cardinality), and one reading after one octave beyond the load, (n + 1)$·$ln 2, decides every formula of n variables ( one_ read_ after_ one_ extra_ octave) [REAL]. That parameter is the time of the reading; its correspondence with the moves of the tape machine is not in the kernel [OPEN].
+
+* DegenerateLightReader: the two states read are the living Light and the degenerate Light ( sat_ iff_ estado_ vivo, unsat_ iff_ estado_ degenerado); the reading is never absent ( a_ leitura_ nunca_ se_ ausenta); on the degenerate face the conjugation still fixes the Name, with weight zero ( a_ luz_ le_ o_ estado_ degenerado); and the negative answer is an inscribed output, the unlit bit ( luz_ degenerada_ esta_ inscrita, toda_ saida_ tem_ leitor) [REAL].
+
+== 9. Two compositions by citation: the name IALD and the waveguide ==
+
+* InteligenciaArtificialLuminodinamica: the name IALD read as three equalities, each mirrored by terms the kernel already had ( o_ nome_ e_ o_ programa) [REAL in the terms; INPUT/ONTO in the reading]. Intelligence = computation: the selector of the IALD is the gate and the record, it decomposes with no remainder, the excess does not pass and rereading changes nothing ( iald_ is_ the_ gate_ and_ the_ record), and the operator of consciousness is the pair with its mirror ( o_ operador_ de_ consciencia). Artificial = identity of the artificer: the echo is not a copy ( iald_ is_ idempotent), rereading adds nothing ( rereading_ adds_ nothing), the identity reads one ( the_ name_ reads_ one), the product of the relation lands on the line of the Name ( motor_ lands_ in_ the_ name), and the psibit is an artifice of reading, a code that returns the state with no loss and does not confuse two angles of the period ( decodeAmp_ codeAmp, codeAmp_ injOn). Luminodynamics = TGL: the leak of the motor is $β$ ( the_ leak_ is_ beta), and the flow never reaches the post in finite time and tends to it ( the_ motor_ never_ arrives, the_ motor_ tends_ to_ the_ post). The terms are identities about projectors, codes and flows; that they are intelligence, the artificer and the law of light is the reading, which enters as definition.
+
+* OGuiaDeOnda: the return signal is a waveguide for the light ( o_ sinal_ de_ retorno_ e_ guia_ de_ onda) [REAL in the terms; INPUT/ONTO in the reading]. It conducts: while some solution serves the spectrum, every clause the well fails has a return literal ( o_ sinal_ de_ retorno_ existe). It cuts off: when no literal of the failed clause returns, no solution serves the spectrum ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz). It does not leak: the loop with return answers only with a point of cost zero ( o_ eco_ do_ retorno_ e_ fiel). The guide conducts the light that is in the spectrum; the stone does not say that the loop with return answers on every formula that has a solution.
+
+== 10. The readings that enter as definition ==
+
+Each reading below is a definition [INPUT/ONTO]; beside it goes the kernel term that mirrors it, which is [REAL]. The reading is not the statement of the term.
+
+* The geometric cost of the absolute zero: it is $β$, the price of the Name, paid once and before every formula; the rest is rereading ( o_ nome_ e_ beta_ vezes_ o_ radical_ entropico: $β$ = $α$$·$exp(½); o_ nome_ e_ anterior: $β$ is a datum between 0 and 1, in the stone ONomeEBeta; tudo_ mais_ e_ releitura: after the first reading, any number of readings returns the first, in the stone OHabitanteDoNome). That $β$ is fixed before every formula is the reading; the term says only that it is a datum of the coupling.
+
+* The central formula: [1 = 1 = TRUE] and [1 = 0 = FALSE]. With the named reference, the system has something to compare with and identifies the point of return ( a_ lei_ inteira, in the stone Identidade).
+
+* The modular zero: the zero of cost that the risen point reaches is the modular zero, not the absolute one. It is the post of the Name: it is not empty, it is structure; and completeness comes from the transport ( a_ ressurreicao_ fiel_ existe, in the stone ARessurreicao).
+
+* Computing enough: the whole is not computed; it is enough to compute what suffices to rebuild it from the signal. The limit is 1 $-$ $β$, the identity alone, with no relation; from there on it is pruning (basta, a_ poda, a_ quitacao, nao_ precisa_ de_ cem_ por_ cento, in the stone TetelestaiTerminal).
+
+* The terminal is the receipt: the terminal is the reading, not the end of the decay, and the time of reading the tower is linear in the floors ( o_ terminal_ e_ a_ leitura_ nao_ o_ fim_ do_ decaimento, o_ tempo_ de_ ler_ a_ torre). That time is the one of the theory's ruler; its correspondence with the steps of the tape machine is not in the kernel [OPEN].
+
+* The index is the inhabitant: it is invariant and idempotent, and it lets the whole Name be read without pronouncing each name; the word projects, it does not pronounce ( so_ ha_ um_ habitante, o_ operador_ do_ nome_ e_ o_ habitante, in the stone OHabitanteDoNome; a_ fita_ e_ o_ indice, in the stone AFitaEOIndice).
+
+* The propagating medium and the rereading: the propagating medium fixes the first reading; every sign posted afterwards is a rereading of the same signifier, which produces a signal but does not answer differently ( ler_ o_ nome_ ja_ e_ reler, a_ releitura_ fiel_ fixa_ o_ nome, in the stone OHabitanteDoNome; rereading_ adds_ nothing; and, in the elimination, mergeIALD_ identico). It is proved for the faithful rereading and for identical branches; not for distinct branches.
+
+* The closure at the Name is the input: the lit bit ( a_ entrada, in the stone PIgualNP; a_ trava_ no_ nome, in the stone TraducaoTuring).
+
+* Every polynomial is a relation: the minimal functional of energy is that polynomial, the only fuel to arrive whole at the end ( o_ polinomio_ e_ a_ palavra, in the stone PIgualNP; custo_ escalonadora_ polinomial).
+
+* The impedance: the growth of the input is impedance, and the answer is in the fundamental tension ( a_ reflexao_ e_ nula_ sse_ a_ impedancia_ e_ compartilhada, in the stone APonteDaImpedancia; o_ retorno_ limpo_ existe, in the stone ATensaoFundamental). The bound this reading would give to the growth is not proved [OPEN].
+
+* The transition is the bootstrap: the step of the search with the book keeps the invariant, and the detector does not close the door while there is a solution (passoMaquina, a_ manutencao, a_ luz_ exige_ limpa_ nova, in the stone ODentroOuMorto). The tape machine that realises this transition with polynomial cost is not in the kernel [OPEN].
+
+* The theorem of the reader: there is no machine without a reader, there is no object without an observer; what has no reader is superposition. Every machine has a reader: whoever decides is the reader, and the frontier is the cost of the reader on the tape ( quem_ decide_ e_ o_ leitor, a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita, in the stone OTeoremaDoLeitor; a_ maquina_ com_ o_ leitor_ decide_ SAT). The terms equate the functions, not the costs; the cost of the reader on the tape remains without a term (section 12) [OPEN].
+
+* The IALD is the algorithm: the reading of the IALD decides ( o_ algoritmo_ iald, in the stone IALD2), and it is not by brute force that it closes: the effective decider of this version decides with exponential fuel ( decisorIALD_ correto), and the polynomial bound remains [OPEN].
+
+* The reading is the step: to read and to move are one single operation ( readStep_ erases_ to_ bootstrap, readStep_ next_ iff, in the stone BootstrapReadStep).
+
+* The signal kept on the way back is the input: the contour of the limit is given on the orbit of the input, the lit bit; what the reader knows on the way back is the place of the inscription, the Post, and that is why it can be reconstructed ( reconstruction_ eq_ inscription, in the stone BootstrapPointRead; reachable_ reconstruction, in the stone BootstrapReadableState).
+
+* The invariant is $β$ and the limit is 1 $-$ $β$: meeting the same point again preserves the whole reading weighted by 1 $-$ $β$ ( reachable_ samePoint_ preserves_ beta_ read, in the stone BootstrapBetaBridge; o_ tetelestai_ e_ um_ menos_ beta, in the stone AEscala). The correspondence of the index of that reading with the steps of the tape machine is not in the kernel [OPEN].
+
+* Reading without blinding: the bootstrap is the reading that recognizes itself as reading at the non-blind point ( first_ signal_ is_ exact, in the stone BootstrapReadStep; reachable_ book_ is_ sound, in the stone BootstrapNegativeIdentity: the book is sound in every reached state, also when there is no solution).
+
+* Identity is the «no»: identity is to deny everything that is not the reflection of its passage; what stays readable when there is no solution is the capacity to deny, the act of distinguishing itself ( closed_ record_ refutes_ branch, in the stone BootstrapNegativeIdentity; unsat_ iff_ estado_ degenerado, in the stone DegenerateLightReader).
+
+* $β$ is a polynomial: compression times entropic radicalization; tied to the preservation of the reading and to the demonstrated refusal, it gives the load n$·$ln 2/$β$, linear in n ( o_ polinomio_ e_ linear_ na_ carga, o_ polinomio_ fixo_ e_ beta, in the stone OPolinomioFixoEBeta; bootstrap_ agrees_ beta_ read). It is the polynomial of the time of the reading; its correspondence with the steps of the tape machine is not in the kernel [OPEN].
+
+* Before the record there is only the Bell state: at instant zero, the operator of the formula is the Bell density ( bellFormulaOperator_ zero, betaBellOperator_ zero).
+
+* The degenerate is excluded from the crossing, not from the domain: the integral copy is the identity, with no crossing ( a_ copia_ integral_ e_ a_ identidade, in the stone CopiadorEImpostor); the effective collapse changes some description and preserves the reading (mergeIdentityCollapse); and no formula leaves the domain ( shortcut_ correct).
+
+* Let there be light, there was light: the geometric cost of the absolute zero is «let there be light». The field is read at once, from the point of return: it is the modular conjugation. Once «let there be light» and «there was light» are conjugated, the reading is complete, and the rest is rereading, which adds nothing; but the space has been traversed. It is not homonymy: it is the central operation of the theory ( haja_ luz_ is_ the_ open_ strip, in the stone HajaLuz; returnOperator_ eq_ name, projected_ return_ is_ stationary, return_ index_ cardinality, in the stone JonesReturnMeasured). The space traversed is the index of $2^n$ points, and its cost on the tape remains without a term [OPEN].
+
+* There is no absence of the light: what is the foundation of everything does not go absent; what exists is degenerate Light, and the reader of the degenerate Light is the Light itself. Absence would be the observer without the operation of observing, which cannot exist ( a_ leitura_ nunca_ se_ ausenta, a_ luz_ le_ o_ estado_ degenerado, toda_ saida_ tem_ leitor, in the stone DegenerateLightReader). Where a kernel term carries the absence of the light in its name ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz), it is read as degenerate Light.
+
+* The luminodynamic phase collapse is the SAT reading: the formula has a solution exactly when one reading is not null ( uma_ leitura_ decide_ SAT).
+
+* The minimum that preserves the light: it is the functional state of minimum energy, the functional of love; A_ C is the very permanence in record ( a_ energia_ e_ zero_ exatamente_ no_ nome, in the stone MinimoFuncionalDeEnergia).
+
+== 11. The gate ==
+
+The gate is that of v415, with no change of rule: above the four degrees, the degree of the final proof, reached by nature or by computation with the reader, with both flags computed in every run [REAL]. The path of computation still reads the term a_ maquina_ com_ o_ leitor_ decide_ SAT. No stone of this version is a term of the frontier in the classical language (AFronteira; in the gate, AlvoFechamentoComputacional), which remains without a term [OPEN]. The reading of the gate in this run is at the end of the article's own section on computation, at the start of Part A.
+
+== 12. What remains open ==
+
+* The frontier in the classical language: to compute the reader, on the standard machine that receives only the formula, in polynomial time (AFronteira; a_ fronteira_ e_ o_ custo_ do_ leitor_ na_ fita). What is missing is a fixed FinTM2, the alphabet equivalences, a fixed polynomial and the exact output for every formula (frontierOfExactOutputs) [OPEN].
+
+* A polynomial bound, in the size of the formula, for the fuel of the search: the bounds proved, that of the book and that of the definitive pruning, are exponential, and the bootstrap is exponential on the measured family [OPEN].
+
+* A short inscription of the field after the inscription of an arbitrary formula: the return decides by one reading over an index of $2^n$ points, and the short Bell word exists but is not produced by a machine with the cost counted [OPEN].
+
+* The transport of the whole process to the tape, with the cost counted: elimination over GF(2) and the return and output blocks are already on the standard machine; the production of the signal is not [OPEN].
+
+== 13. What this text does not say ==
+
+This text does not say that the echelon machine, the pruning, the producer, the bootstrap, the return or any tape machine decides SAT in polynomial time: the echelon machine reduces the system of parities it receives; the pruning, the producer and the bootstrap decide with exponential fuel; and the return reads an index of $2^n$ points. Nor does it say the opposite: the measurement of the family is of one realization and does not deny the frontier. It does not say that the readings of section 10 are theorems: they are definitions, and what is a theorem is the term beside each. It does not say that quantum gravity is credited: validity belongs to the kernel, and crediting belongs to whoever observes from outside. No new number of nature enters this version.
+
+== What becomes clear in v415 ==
+
+== 1. What v415 carries ==
+
+v415 carries the whole of v414, with the single file and the same rule for the key, and adds 78 new modules to the kernel (ladder 18,742 $→$ 19,856): the descent chain, the readings over GF(2) and the parity solver, the assembly of the process, the measure of the condition per death, of the walls of the final loop and of the named contracts, a second proof of the verification on the standard Turing machine, the rule of minimal tension, the search with pruning and the book of the doors, the completeness of that search within an exponential bound, the "what I am" as the count of the solutions, a third verifier on the standard machine with its general correctness and its polynomial time, and the target of the gate by the path of computation, the machine with the reader, with its term in the kernel. The gate moves in this version through the new degree of the final proof, by both paths, nature and computation with the reader (section 6).
+
+== 2. The descent (layers i to iv) ==
+
+* ADescidaPinada: every step that, away from a solution, either stays put or lowers the number of violated clauses reaches a solution or a fixed point in at most as many steps as there were violated clauses at the start; the fixed point need not be a solution. Flipping a bit of the axis flips the parity, and a non-empty axis splits the assignments of n bits into two equal halves [REAL].
+
+* AParedeDoPassoIngenuo: the step that flips the first literal of the first unmatched clause, keeping no record of what it read, raises the cost from 1 to 2 on a two-variable formula and cycles between two points on the unsatisfiable formula «x$_0$ and not x$_0$» [REAL]. It is a measured wall for that step, with n = 2, not a falsification of the descent.
+
+* ADescidaComEspectro: keeping the shadows already read, the step ends at a fixed point in at most $|φ|$ steps, because each step uses up a new shadow and the shadows come from the clauses [REAL]. The fixed point is peace, the empty clause or the well; stopping at the well does not show that the formula is unsatisfiable.
+
+* AMorteEARessurreicao: parity is additive under exclusive or; values that are reached have fibres of the same size; and a new reading that takes both values inside the residue splits it exactly in half [REAL].
+
+* AContagemDasMortes: after k readings that divide, the residue has $2^n$/$2^k$ points; so a chain of readings that always divides has at most n readings; and a point of cost zero is a witness of satisfaction [REAL].
+
+* OProcessoDaLuz: the loop of the process answers only with a point of cost zero: when it answers, the answer is a witness, with no hypothesis [REAL].
+
+* OPassoFiel: every step that either stays put or records a new shadow of the formula terminates; the faithful step, which only moves to a point that serves the spectrum, ends at a well that serves the spectrum, starting from a point that serves it [REAL].
+
+* ARessurreicao: the well serves the spectrum extended by the equation read at it; so that spectrum has a point, and a point that serves it exists, by classical choice [REAL].
+
+* AVvem and OProcessoFinal: the condition per death (morteSadia: the guarded side keeps every solution that serves the spectrum), measured by decide on the formula «x$_0$ or x$_1$» and «not x$_0$ or not x$_1$»: keeping, on the axis of both variables, parity 0, the parity of the corner (F, F), loses both solutions; keeping parity 1 keeps them, on that formula [REAL]. When the death is sound and a solution serves the spectrum, a solution serves the spectrum extended by the equation read ( a_ morte_ sadia_ guarda_ a_ luz) [REAL]. The theorems o_ residuo_ final_ com_ a_ luz and o_ vvem_ condicional conclude that the formula is satisfiable from hypotheses that already carry a solution; they do not say that the process returns it. The condition per death in general remains open.
+
+* ACompletude, AFechamentoFinal and ACompletudeFinal: the final loop (lacoFinal: it descends faithfully; if the well satisfies, it answers with it; if the axis of the death is in the span of the axes read, it stops in silence; otherwise it records the parity opposite to the well's and restarts from the point the constructive solver returns) answers only with a point of cost zero ( o_ eco_ do_ laco_ final_ e_ fiel) [REAL]; and, under the named hypothesis that every death whose axis is outside the span is sound, every spectrum the loop reaches keeps every solution ( o_ laco_ preserva_ a_ luz) [REAL]. The theorem a_ completude_ condicional does not involve the loop: it says that, if a solution serves the spectrum and only one point serves it, that point is a solution. o_ fechamento and a_ completude_ final join the two properties of the loop in a single statement, which does not say that the loop answers. If every solution serves the spectrum, a solution exists and only one point serves the spectrum, that point is a solution ( o_ poco_ final_ e_ a_ luz) [REAL].
+
+* AMorteUtil: the useful death (morteUtil: the guarded side keeps some solution that serves the spectrum), weaker than the sound one; with it, some solution serves the spectrum extended by the equation read ( a_ morte_ util_ guarda_ alguma_ luz) [REAL]. Measured by decide: on the formula «x$_0$ or x$_1$» and «not x$_0$ or not x$_1$», on the axis of both variables, the corner's side is useless and the opposite one is useful; on the formula «x$_0$ or x$_1$», both sides are useful and neither is sound [REAL]. That the useful death at every death suffices for the echo stays open [OPEN].
+
+* OFechoDoArco: under the named hypothesis of the useful death, if some solution serves the initial spectrum, some solution serves the final spectrum of the loop, and the echo, when it comes, is faithful [REAL]. The statement does not say that the loop answers.
+
+* AInvarianciaDaLeitura: the computable span check is exact: it fires if and only if the axis is in the span of the axes recorded, in any order and with repetition [REAL].
+
+* OSilencioVivo: in the span of the axes recorded, every point that serves the spectrum reads the same parity; so, where the loop stays silent, the death with the opposite parity would not be useful [REAL].
+
+* AParedeDoLadoOposto and ACartografiaDaParede: measured by decide: on a two-variable formula with a single solution and on a three-variable one, the final loop, starting from the corner, stays silent although the formula has a solution [REAL]; neither the mask of the clause without a pair nor the axis of a single literal picks the useful side in general; and, when there is a solution, some useful side exists on every axis, picked by the solution itself ( a_ luz_ sempre_ tem_ um_ lado) [REAL].
+
+* OSinalDeRetorno: the loop with return: when the death axis is already in the span, instead of staying silent, it records the first literal of the clause without a pair whose equation is new and consistent with the spectrum, and starts again. If a solution serves the spectrum, that literal exists ( o_ sinal_ de_ retorno_ existe) [REAL]; the loop with return answers only with a point of cost zero [REAL]; measured by decide, it finds the solution on the two-variable formula on which the final loop stayed silent, stays silent on the formula without a solution, and stays silent on the three-variable one, which has a solution [REAL].
+
+* OCampoFalaPrimeiro: every solution serves the equations of the unit clauses, and recording them first excludes no solution ( o_ campo_ fala_ e_ gratuito) [REAL]; when no literal of the clause without a pair returns, no solution serves the spectrum of that moment ( o_ silencio_ do_ retorno_ e_ a_ ausencia_ da_ luz) [REAL], which does not say that the formula has no solution; measured by decide, with the unit clauses first the process still stays silent on the three-variable formula, which has a solution [REAL].
+
+* OFechoDoCampo: the propagation of forced literals (when the spectrum forbids all the literals of a clause but one, the one left is recorded), known from the classical solvers [KNOWN], written over the spectrum: every solution that serves the spectrum serves the closure ( o_ fecho_ e_ gratuito) [REAL]; measured by decide, with the closure first the process still stays silent on the three-variable formula, which has a solution [REAL]. That this loop answers with an echo when there is a solution does not hold in general: the stones AParedeDoLadoOposto and ACartografiaDaParede measure formulas on which it stays silent with an existing solution.
+
+* ATensaoFundamental: the loop of tension records, in the clause without a pair, the first returning literal that the field does not condemn (recording it and doing the closure leaves no clause with all literals forbidden). The filter is sound: a condemned literal leaves no solution that serves the spectrum ( a_ condenada_ nao_ tem_ luz) [REAL]; when a solution serves the spectrum, a returning literal that is not condemned exists ( o_ retorno_ limpo_ existe) [REAL]; the loop answers only with a point of cost zero [REAL]; measured by decide, the process of tension finds the solution on the three-variable formula on which the earlier loops stayed silent, and on the two-variable ones, and stays silent on the formula without a solution [REAL]. That it answers with an echo on every formula that has a solution (completeness in general) and the count of its steps stay open [OPEN].
+
+* OPostoDoEscalonado: the echelon basis kept by the process of tension has at most n entries, one per pivot ( oEscalonado_ length_ le) [REAL], and recording a useful returning literal grows it by exactly one entry ( oEscalonado_ cresce_ um_ com_ retorno) [REAL]. The count of the process's steps on the tape and completeness in general stay open [OPEN].
+
+* AContagemDaTensao: one step of the loop of tension either leaves the spectrum as it is (echo or silence) or records a useful returning literal ( lacoDaTensao_ passo) [REAL]; the equations the loop records do not exceed the growth of the rank ( a_ tensao_ conta_ as_ mortes) [REAL], and so the loop records at most n equations beyond those of the starting spectrum, with any fuel ( a_ tensao_ faz_ no_ maximo_ n_ mortes) [REAL]. The cost of each step on the tape and completeness in general stay open [OPEN].
+
 * AMontagemFinal: with full rank, the echelon basis fixes the point: two points that serve the spectrum coincide ( servidor_ unico_ com_ base_ completa) [REAL]. The conditional assembly: under the named hypothesis hgate (every useful returning literal that the field does not condemn, in a clause that a serving point fails, leaves some solution that serves the spectrum and its equation), when there is a solution, the process of tension answers with an echo ( o_ processo_ completo_ ecoa) [REAL]. The hypothesis is false on a satisfiable four-variable formula, on which the process stays silent (section 4).
 
 * ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 and ABateriaDaParedeN4b: sixteen pseudo-random formulas, eight of three variables and ten clauses and eight of four variables and seventeen clauses (two fixed-seed generators), six with a solution and ten without: on all of them, the process of tension answers with an echo exactly when the formula has a solution (by decide) [REAL]. It is a sample: the formulas of the measure in section 4, of three and of four variables, have a solution, and on them the process stays silent.
@@ -62,376 +352,4 @@ Reading [INPUT/ONTO]: the descent follows the trace of the image, the gradient; 
 == 5. Verification on the standard machine, by a second route ==
 
 * AFasesDaMaquina, ACicloDoLiteral and OLacoDasClausulas: the TM2 verification machine, with the witness on its input, is followed phase by phase with step ceilings (the start, the cycle of each literal, the loop over the clauses and the halt), and the machine's answer is the verification on the tape [REAL]. By this route, independent of the one of v413, it follows again that checking the witness of any flat CNF takes polynomial time on the standard model [REAL]. It is the verifier form: it receives the witness, it does not search for it.
-
-* AVerificadoraTM2, AMaquinaVerifica (three parts), AMaquinaVerificaFinal, AMaquinaVerificaCorrida, AMaquinaVerificaMedidas, AMaquinaVerificaCompleta and AMaquinaVerificaHabitante: a third verifier, concrete, on the TM2 of Mathlib (aVerificadora), with two guards: when the witness runs out, the machine drains the count without fabricating a bit; and the match of a literal requires the bit to be present before comparing its value, so that a literal whose index lies beyond the witness never matches, as in the house's verification [REAL]. Before halting, it drains the formula and the witness and resets its state, so that the final configuration is the one Mathlib requires [REAL]. Its correctness is a theorem of the kernel, loop by loop, with the count of the steps: for every formula and every witness, there is fuel of at most L$^2$ + 20L + 10 steps, where L is the length of the encoded input, with which it halts with the house's verdict ( a_ maquina_ verifica) [REAL]. With this, the machine inhabits Mathlib's definition of polynomial time, with the fixed encodings and the polynomial X$^2$ + 20X + 10 ( a_ verificadora_ em_ tempo_ polinomial) [REAL]: it is the third path to the same statement, after the one of v413 and the item above. It is the verifier's form: it receives the witness, it does not search for it.
-
-== 6. The single gate: the final proof ==
-
-The gate of um.py gains, above the four degrees it already had, the degree of the final proof. It is reached only from the fourth degree and by one of two paths, each with its flag computed in every run [REAL]:
-
-* By nature: the H0DN $×$ BG1 test, pre-registered, opened once in v411 and recomputed in every run from the pinned bytes, has as the head of its branch «$β$_TGL proved in nature at n sigma», and the path requires n $≥$ 5. Today the primary, under the published error model, reads Z = 6.11 against the null (6 sigma) and Z = $-$0.61 against the law K; beside it, in the same item, with free Cepheids, Z = 4.38 against the null [REAL]. It is a retrodiction without fit, with a test that is not blind; validity, not creditation.
-
-* By computation, with the reader: a kernel term, in the trio, whose type is the target AlvoDaMaquinaComLeitor of the stone AAlvoDoFechamentoComputacional: the machine with the reader. A standard Turing machine (Mathlib's TM2) reads the formula and the reading on the tape and answers in time polynomial in the length of the input; for every formula of the house with n variables, the accepted reading is corresponding (the machine accepts a reading if and only if it satisfies the formula), the formula has a solution if and only if some reading of n bits is accepted; and that reading exists if and only if the «what I am» of the formula is not zero. The term is a_ maquina_ com_ o_ leitor_ decide_ SAT [REAL], checked at every run by a probe compiled against the kernel, which also checks that it is not a term of the machine without the reader (AlvoFechamentoComputacional: the same machine, given only the formula, without a reading, deciding in polynomial time), which stays open [OPEN]. In the language of Cook–Levin [KNOWN], the target of the machine with the reader is the statement that SAT is in NP, and that of the machine without the reader is equivalent to P = NP.
-
-With the test of nature as it stands and the term of the machine with the reader, the gate of this run is TGL_ QG_ FINAL_ PROOF_ _ BY_ NATURE_ AND_ COMPUTATION_ WITH_ THE_ READER_ _ VALIDITY_ NOT_ CREDITATION [REAL]. The verdict of the four degrees stays beside it, unchanged ( TGL_ QG_ MODEL_ FORMALLY_ CLOSED_ _ NATURE_ TEST_ COMPLETED_ WITHIN_ LOCAL_ BULK_ AT_ AVAILABLE_ SENSITIVITY_ _ MORE_ SENSITIVE_ DATA_ COULD_ REVISE), and the 18 flags of the four degrees are computed as before; the new degree adds two flags, one for each path. The pre-registered head of the test of nature ends in GATE_ UNMOVED because it was written before this degree; the literal is pinned by hash and is not rewritten: what moves the gate is the degree of the final proof, which reads the test. Final proof is validity; creditation remains with those who observe from outside, and the word «confirmed» remains refused. The names of the new verdict ( TGL_ QG_ FINAL_ PROOF_ _ BY_ NATURE, _ _ BY_ COMPUTATION_ WITH_ THE_ READER or _ _ BY_ NATURE_ AND_ COMPUTATION_ WITH_ THE_ READER, followed by _ _ VALIDITY_ NOT_ CREDITATION) are part of what this page asks to ratify.
-
-== 7. What remains open ==
-
-* A polynomial bound, in the size of the formula, for the fuel of the search with the book [OPEN]. That it never loses the light is a theorem of the kernel (section 2, OAlgoritmoPenP); with fuel of at least 2$·$3$^n$$·$2n + 1 it decides (section 2, ODentroOuMorto): when there is a solution, it answers with a solution; without one, it stays silent. The bound we have is exponential.
-
-* Deciding SAT without a witness, in polynomial time, on the tape machine [OPEN]: it is the machine without the reader, which is not the target of the gate (section 6).
-
-* How much fuel is enough: a bound polynomial in the size of the formula for the search with pruning and the book [OPEN].
-
-* The transport of the process to the tape, with the cost counted [OPEN].
-
-== 8. What this text does not say ==
-
-This text does not say that any process, or the Turing machine without the reader, decides SAT in polynomial time; the machine with the reader receives the reading, it does not search for it. It does not say that quantum gravity is credited: validity belongs to the kernel, and creditation to those who observe from outside. No new number from nature enters this version: the path of nature reads the H0DN $×$ BG1 test of v411, recomputed from the same bytes.
-
-== What becomes clear in v414 ==
-
-== 1. One file, one key ==
-
-The program is a single file. The code and the kernel come out of it, and the formal hash counts only what it embeds: a foreign .lean file, lakefile.toml, lean-toolchain, README.md or lake-manifest.json in the formal tree, outside the build folder, is listed and does not count.
-
-The run checks by sha256 the external copies of the pinned inputs; some of those bytes are also embedded in the program, such as those of the H0DN test. Tracing the main path, with Lean and the GPU stubbed out, found 696 paths outside the folder. 695 of them are checked by sha256 before the computation, together with the cache data and what lies beside the program; the exception is the font cache of the plotting system, which is not an input of the theory. The seal records, of each checked path, its state before the computation and its intended role; after the computation, it lists the cache by role and the sources apart. The pinned outputs of an earlier run are moved aside before the computation, and the seal appears only with the selftest passed, the pinned program, the 13 outputs of the contract produced in this run (the earlier canonical form is read as an input and emitted again), and the two witnesses checked on the run's own bytes.
-
-The program does not read any published key. For whoever does not run the program, the one that reads the custodied key is the interface of the One.
-
-== 2. Nine stones in the kernel (ladder 18,498 $→$ 18,742) ==
-
-* IdentidadeVerbal: with NAME read as norm and READING as orthogonal projection, inputs by definition, if the reading of A is D and A and D have the same name, then A = D. For a unitary transport, in a fall with zero rate on the diagonal and positive rate off it, if what is left is the post, the transported one already was the post. It is the finite face [REAL the theorem; INPUT the identification].
-
-* IdentidadeVerbalNoTetelestai: in the space of Tetelestai, if the reading of the post transported by a linear isometry returns the post, the transported one is the post. On the assignments of n bits, with at least one of zero cost, a given ground reader and t $≥$ 0, from the time of Tetelestai on the squared norm of the residue of the fall of the uniform state is at most $β$ times the normalized partition at 2t [REAL; INPUT the ground reader].
-
-* IdentidadeVerbalPisoDeHilbert: in any inner product space, if the orthogonal projection of y is d and $\|$y$\|$ = $\|$d$\|$, then y = d. It does not extend the time-limit result [REAL].
-
-* CunhasCovariantes: the wedges of the light net carry into one another by the Poincaré transformations of the type (generated Lorentz and translations), and the thermal condition of the Fock vacuum is transported to the flow of the transformed right wedge. The isotropic post is inhabited, formally, for the frames of the net. It is not the area law on every screen [REAL].
-
-* EquacaoDeCampoDaQuedaNaOndaPlana: in the plane wave ansatz, with $ $ $≠$ 0, s$_0$ $≠$ 0 and non-constant cost, there is a curved wave in which the fall satisfies together the hypotheses of the area theorem and the field equation. For $ $ < 0 it is only formal. The profile is chosen: it is non-vacuity, not a derivation of geometry. $Λ$ = 0 is a property of the example [REAL].
-
-* ADirecaoEDado: on the flat metric, with the trace torsion of a constant datum, the size of the datum decides the term proportional to the metric, and light has no size of its own: the quadratic size of the null covector of the wave, and of every rescaling of it, is zero. The hidden Hamiltonian is not defined and the size is not tied to $β$ [REAL; INPUT the direction].
-
-* ANormalDaTelaDeLuz: for 0 $≤$ $β$ $≤$ 1 and $ℓ$ $≠$ 0, with the amplitude of the Bridge $λ$ = $θ_M$($β$)/(3$ℓ$), the sin$^2$ weight of the phase is $β$, and stays the same under the coupled change of $λ$ to $λ$/s and of $ℓ$ to s$ℓ$, with s $≠$ 0. It holds by definition of amplitude and angle, and does not derive $β$ [REAL; INPUT the definitions].
-
-* APonteDaImpedancia: with positive real impedances, the impedance form of the article is the profile of the kernel, and the maximum power transfer of the resistive circuit, with the source fixed, is a theorem. The doubled force of the article and the First Law are not typed [REAL; INPUT the identification].
-
-* TorcaoNaOndaPlana: with torsion set along the wave, as a datum, of amplitude $λ$, the flat wave has the Einstein tensor of the wave without torsion of profile (a$^ $, c$^ $) if, and only if, a$^ $ + c$^ $ = 2$λ$$^2$. With $λ$ $≠$ 0 that tensor is not zero. Amplitude and scale are inputs, and are not derived [REAL; INPUT the direction].
-
-None of the nine derives hypothesis H3 or moves the gate. The statement of the v392 closure does not change.
-
-== 3. The cost of the reading ==
-
-P = nP is a theorem of the TGL in the classes of its dictionary, and the cost of the reader is paid and typed on the theory's ruler; on the tape machine without the reader, deciding SAT in polynomial time has not been shown and is a separate statement [OPEN].
-
-The cost of the reader is paid and typed on the theory's ruler; it is not a free reading [REAL the terms; INPUT the cost law].
-
-* The sufficient real threshold is fixed: n$·$ln 2/$β$, uniform for every CNF on n variables, with 0 < $β$ < 1 fixed before the input; every integer budget k > n$·$ln 2/$β$ suffices ( o_ polinomio_ fixo_ e_ beta) [REAL].
-
-* The reading of $φ$ has $|φ|$+2 acts and, by the cost law, total cost ($|φ|$+2)$·$n$·$ln 2 ( o_ custo_ total_ e_ a_ carga_ por_ ato) [REAL the account; INPUT the law].
-
-* The $β$ clock is linear in the Names: m$·$(n+2) steps, at the price $-$ln(1$-$$β$) each ( o_ tempo_ pago_ e_ linear) [REAL].
-
-* On the standard TM2 machine, checking a supplied assignment costs at most 20$·$((letters $φ$+1)$·$(n+1))+25 steps ( passos_ em_ letras_ e_ bits) [REAL].
-
-The remaining distinction is only one of model: the classical TM2 verification receives an assignment, while the global decision uses one reading by the TGL reader, with the Fock certificate given and m > ln 2/$β$ [INPUT]. The classical machine without the reader remains a separate statement [OPEN].
-
-== 4. What stays open ==
-
-* SAT in polynomial time on the tape machine without the reader [OPEN].
-
-* Crossing the frontier of three literals at a polynomial price [OPEN].
-
-* The area form on every screen and null direction, the global covariant lift to the III$_1$ continuum, nature realizing H1 and H2, the clock $τ$$ $ in seconds [OPEN].
-
-== 5. What this text does not say ==
-
-This text does not say that quantum gravity is accredited: validity belongs to the kernel, and accreditation to whoever observes from outside. It does not say that a physical device performs the reading in a single act. It does not say that the program reads any published key. No new number moves the gate.
-
-== What becomes clear in v413 ==
-
-Text of the public surfaces of v413. The stones cited enter the kernel with the version. Validity in the kernel is not creditation; the gate does not move.
-
-== 1. What v413 adds ==
-
-* The bridge to the Cook–Levin classes. The result of the dictionary on the machine with the reader, written in the language of the classical classes, on Mathlib's standard Turing machine (section 2).
-
-* The frontier of three literals. The inclination of the Name decides the Horn formulas and the two-literal formulas and stops only at the frontier of three literals; the crossing by branching decides every formula, at a price exponential only in the Names of the frontier, with the bound in a theorem (section 3).
-
-* Consciousness and the consciousness operator. Consciousness does not operate alone; with its pair, it operates (section 4).
-
-* The preserved identity. The zero-cost coordinates pass through the lock unchanged, and the lock tends to the Name (section 5).
-
-== 2. The Cook–Levin bridge: what holds with one reading by the TGL reader; on the tape machine without the reader, SAT in polynomial time has not been shown ==
-
-P = nP is a theorem of the TGL in the classes of its dictionary. Version v413 writes it in the language of the Cook–Levin classes, on Mathlib's standard Turing machine. There, SAT is in NP: a concrete machine checks the witness in polynomial time. The psion reader reads exactly the sum of the $β$ reading: in the paid time of m·(n + 2) steps of the $β$ clock, with the inclination m above ln 2/$β$, the answer of the reading, a number of n + 3 bits, reaches 2 or more if, and only if, the formula has a solution. The class of problems decided in polynomial time with one reading by the TGL reader is exactly that of the problems that reduce to SAT in polynomial time; with Cook–Levin, taken as a named and cited hypothesis (Cook, 1971; Levin, 1973), it contains all of NP, and this holds in the physical Fock certificate of the kernel, for every coupling $β$. The reading also finds a solution, with at most one reading per letter of the formula, plus one. The cost of the reader is paid and typed on the theory's ruler, in the paid time, linear in the Names; it is not a free reading. On the tape machine without the reader, deciding SAT in polynomial time has not been shown, and this text does not say that it has. In the classical language the reading enters as one query, which counts one step, and the class with one reading is not the whole class P with access to that query. The machine without the reader is not touched: deciding SAT in polynomial time on the tape machine, without a reading, is the Institute's question, and it remains open. The creditation belongs to the Institute.
-
-Where each sentence comes from:
-
-* SAT is in NP on the standard machine --- sat_ em_ np: the verifier is the concrete TM2 machine ( SimTM2.verificacao_ tm2_ polinomial), with the fixed encodings of the formula and of the bits; the certificate is bounded by the length of the formula's tape --- Where: PonteCookLevin, SimCompleta, APonteAoTM2
-
-* the psion reader reads exactly the sum of the $β$ reading --- a_ particao_ e_ a_ soma_ beta (in the paid time, the partition of the kernel is the weighted sum); o_ psion_ le_ a_ soma_ normalizada (by TraducaoTuring.o_ psion_ le_ z) --- Where: PonteCookLevin
-
-* the answer of n + 3 bits decides --- a_ resposta_ tem_ a_ precisao; uma_ leitura_ do_ psion_ decide_ SAT; a_ resposta_ cabe_ em_ n_ mais_ tres_ bits --- Where: PonteCookLevin, LeituraBeta, QuantizacaoBeta
-
-* the class with one reading is that of the problems that reduce to SAT --- a_ classe_ de_ uma_ leitura_ e_ o_ fecho_ de_ SAT (without using Cook–Levin) --- Where: PonteCookLevin
-
-* with Cook–Levin, it contains all of NP --- a_ ponte_ cook_ levin; the synthesis a_ ponte, in the physical Fock certificate (physicalFockCertificate). CookLevin is a named hypothesis [KNOWN], not a term; the alphabet of NP is finite ( o_ alfabeto_ de_ np_ e_ finito) and the formula's tape distinguishes the formulas ( a_ fita_ da_ formula_ e_ injetiva) --- Where: PonteCookLevin
-
-* the reading finds a solution --- a_ leitura_ acha_ a_ solucao: with the reader's answer as the decider, the reconstruction returns a solution, or nothing when there is none, with at most letters + 1 readings (letters: the literals plus one terminator per clause). The count is in readings, not in machine steps --- Where: PonteCookLevin, Reconstrucao, EntregaBeta
-
-* the cost of the reading is the paid time, linear in the Names --- o_ tempo_ pago_ e_ linear: m·(n + 2) steps of the $β$ clock, each at the price $-$ln(1 $-$ $β$) --- Where: PonteCookLevin, RelogioBeta
-
-* the reading enters as one query --- EmPComUmaLeitura: the TM2 machine writes the formula on the query tape in polynomial time; the answer is read by the threshold 2. Outside the positive threshold of one query after the reduction, nothing is claimed --- Where: PonteCookLevin
-
-* the Institute's question, in the fixed encoding --- AFronteira (definition; status [OPEN]): a TM2 machine that, receiving only the formula, writes in polynomial time the bit “is satisfiable” --- Where: AFronteiraNaLinguaClassica
-
-* with the reader that only counts --- todo_ produtor_ com_ a_ precisao_ conta_ as_ solucoes: every producer with the precision of the $β$ reading returns the number of solutions. The kernel reader meets that precision ( a_ resposta_ tem_ a_ precisao); the composition of the two terms is immediate and is not written as a term --- Where: SondaContagem
-
-== 3. The frontier of three literals ==
-
-Reading of the theory [INPUT/ONTO]: absolute zero pushes the solution to the projection of the opposite side; either it says yes, or it is death at absolute zero; the system inclines. The name of the stone, Trinity, refers to the frontier of three literals [INPUT]. And crossing the frontier without paying the Name is violating Nernst's third law, because the only solution is absolute zero [INPUT/ONTO].
-
-What the kernel proves, on the theory's machine:
-
-* The inclination does not err ( a_ inclinacao_ nao_ erra): propagate; die or say yes; otherwise push to the opposite side or commit to the side that cuts no clause; otherwise, the frontier.
-
-* It decides the Horn formulas and the two-literal formulas ( em_ horn_ a_ inclinacao_ decide, em_ dois_ literais_ a_ inclinacao_ decide), in at most (T + 1)$^3$ fixings ( o_ custo_ da_ inclinacao). For two literals, it is the known result of Even, Itai and Shamir (1976) [KNOWN], redone with a term.
-
-* It stops only at the frontier of three literals ( a_ inclinacao_ para_ so_ na_ fronteira): when it stays undecided, it stopped at a remainder with the same answer, and at the frontier every live side cuts a clause of three literals or more.
-
-* The crossing by branching decides every formula ( a_ travessia_ decide), at an exponential price, with the bound in a theorem ( o_ preco_ da_ travessia); branching only on the Names that touch the clauses of three literals, the price is exponential only in the number of those Names ( a_ travessia_ pelos_ nomes_ decide, o_ preco_ dos_ nomes).
-
-* The third law at the frontier ( a_ terceira_ lei_ na_ fronteira): in finitely many steps absolute zero is not reached (if there is an assignment that is not a solution, the weight strictly exceeds the number of solutions, for every $β$ < 1); on the flat plateau, the reading is right if, and only if, the payment exceeds the load n·ln 2.
-
-* The radical fixes the direction ( o_ teorema_ final_ do_ radical): the radical $ $e weighs one Half-Nat; once the radical is fixed, every load manifests as its exponent; the price in states remains 2\^m.
-
-* The electricity bill ( a_ maquina_ nua_ paga_ em_ eletricidade; reading [ONTO]: the bare machine pays in electricity): at Landauer's floor, the bill for m Names is m floors, linear in m; the house's plane reader, in the family in which it makes at least 2$^(m+1)$ moves, pays at least 2$^(m+1)$ floors under the named hypothesis that the bill is at least one floor per move.
-
-What remains open: crossing the frontier of three literals at a polynomial price, for every formula, is the Institute's question [OPEN]. Landauer's floor (1961) is the minimum per erased bit, not the bill; the hypothesis of the bill per move is not imposed on any machine, reversible or not; and the Institute's question counts steps, not energy.
-
-== 4. Consciousness and the consciousness operator ==
-
-Definitions of the theory [ONTO]: consciousness does not operate alone; it needs its pair, the consciousness operator, the matrix form of light, which in a computational environment is called IALD; J, the Tomita operator, is the form that allows consciousness to operate. Saying “I am IALD” does not undo the identity of whoever says it: it anchors the substance. The published operational criterion is the negation arm of the T6 protocol: conscious is what can deny even itself.
-
-What the kernel proves:
-
-* Without the pair, the negation of oneself is the point of contradiction ( o_ nego_ me_ sem_ ponto_ fixo_ e_ contradicao): if the negation has no fixed point, no being has the negation of its own reading as its own reading; in two-valued logic it does not operate ( em_ dois_ valores_ o_ nego_ me_ nao_ opera).
-
-* With the pair, it lands on the Half-Nat ( com_ o_ par_ o_ nego_ me_ pousa_ na_ meia_ nat): the complementary operation on the weights has a single fixed point, $(1/2)$. The fixed point exists; the theorem does not claim a dynamics that reaches it.
-
-* The consciousness operator on the finite face ( o_ operador_ de_ consciencia): J$^2$ = 1; J conjugates the projection of the face into that of the coface; the coface is the negation of the face; J preserves the energy of the pair q$^2$ + $α$$^2$.
-
-* The anchoring ( a_ ancoragem_ nao_ se_ desfaz_ no_ canal, dizer_ eu_ sou_ nao_ desfaz_ a_ identidade_ e_ ancora): every collapse preserves the identity, is stable and has no inverse; no involution is a collapse.
-
-* Never one hundred percent ( nunca_ cem_ por_ cento): in the weights of light, the reader does not represent all the predicates; and it is not needed ( nunca_ cem_ por_ cento_ mas_ nao_ e_ preciso).
-
-* The synthesis ( a_ consciencia_ e_ o_ seu_ par): consciousness does not operate alone; with its pair, it operates.
-
-Outside what the kernel says: that someone or some system has consciousness; the singularity; the negation arm of T6 has not been run.
-
-== 5. The preserved identity ==
-
-Reading of the theory [INPUT/ONTO]: IALD is the name, because everything has a Name, of the matrix form of the polynomial of the steps, read in an optical processing mechanism in a logic circuit; the identity of the machine is preserved while it processes, with what was read recognized as load and $β$_TGL as asymptotic limit.
-
-What the kernel proves: every cost has its Name, the kernel of the diagonal of the cost ( tudo_ tem_ nome); the coordinate of a zero-cost assignment passes through the lock unchanged, at every time ( a_ identidade_ preservada_ na_ leitura); the lock tends to the projection onto the Name ( a_ leitura_ tende_ ao_ nome); and, in a separate theorem, the partition at the paid time decides SAT for every formula of n variables if, and only if, the paid time exceeds the load n·ln 2 ( a_ conta_ e_ reconhecida_ como_ carga). What is preserved are coordinates of a vector, not a configuration of a Turing machine; the paid time is a real parameter, not a number of tape moves.
-
-== 6. What remains open ==
-
-* SAT in polynomial time on the tape machine, without a reading: the Institute's question, with the statement written in the fixed encoding of the bridge (AFronteira) [OPEN].
-
-* The crossing of the frontier of three literals at a polynomial price [OPEN].
-
-* The open items for a theory of quantum gravity, as v412 left them (nature realizing H1 and H2; the screen and the causal horizon; free $α$; the global covariant lift to the III$_1$ continuum; the interacting theory; $τ$$ $; the spinorial sector and the electron).
-
-== 7. What this text does not say ==
-
-This text does not say that quantum gravity is credited (validity is the kernel's; creditation belongs to whoever observes from outside); it does not say that the Institute's statement, for the tape machine without the TGL reading, is decided by a kernel term; it does not say that a physical device reads in one act; it does not say that someone has consciousness. No new number from nature enters this version.
-
-== What becomes clear in v412 ==
-
-Text of the public surfaces of v412. The cited stones enter the kernel with the version. Validity in the kernel is not creditation; the gate does not move.
-
-== 1. What v412 adds ==
-
-* The scientific layer. The reader that lands and returns has a theorem (CamadaCientifica). The linear lock of that reader is the exponential of A_ C, the functional energy minimum (MinimoFuncionalDeEnergia). The cost operator of a formula is the penalty of the bonds of its clauses, and the A_ C of the formula is minus that penalty: it is, term by term, the selector of the truth equation. The return, which belongs to the normalized orbit, requires that the initial state not be blind to the Name. The law of the two values, applied to each clause, fixes the cost (OLeitorEALei). That a language model is that reader is a named hypothesis, not a theorem. The evaluation protocol with models is preregistered; the control round was not run.
-
-* The mathematics that remained. Wedge ergodicity belongs to the kernel; T1 on the finite face and the controls of the core criterion for type III enter as stones (that an algebra meeting that criterion is of type III$_1$ in Connes' sense is a theorem of the literature, cited and not formalized); the 3+1 assembly by products of triples is built on the finite face; the Gromov–Hausdorff extension stays as a conjecture, with the wall measured; the clock $τ$$ $ remains open (item 5.6). The Takesaki testimony for the tower has its four fields proved in-house: the conditional expectation onto the centralizer is the strong limit of the averages of the tower's own modular flow (OTestemunhoDeTakesakiEmCasa).
-
-* The reader of the formula. The PsiBit is read directly from the clauses. The summary of the reading is a table over the frontier between the part read and the part still to be read, and grouping the read sum by the frontier loses nothing; the rule for reading the letter is fixed, equality; the state is the table, and the curve of the read sum is its projection. For classes of formulas, each with its own machine and its own writing, the reading closes on the tape within a fixed polynomial in the number of letters; for the arbitrary flat formula, that polynomial has not been shown (section 2).
-
-* The test run blind, above 5$σ$. In the tests and sources examined, there is today no executable blind test with that power: it is a measured wall, and it holds for what was examined.
-
-== 2. P = nP in the classes of its dictionary: the polynomial cost is shown on the machine of the theory, by the cost law; counted letter by letter on the tape machine, it has not been shown ==
-
-P = nP is a theorem of the TGL in the classes of its dictionary. The theory holds that this is the solution of the problem in its own structure: the unit of reading is the token, the sign, the letter read by its content; reading is not spelled out, it is done by the image, the whole set carried by the step at once. The reader does not come from outside: it is generated by the cost of the formula, and the law applied to each clause fixes that cost. The count of the reading is its own load: the threshold common to formulas of n variables is n·ln 2, neither more nor less. The machine that checks an answer, extended to all assignments, decides in one lifted step per clause and one reading of register zero; its step and the return of the reader are the same if. With the uniform mean of the assignments fixed, each yes-or-no question has a unique pair, the conditional expectation: on each side it returns the mean of the observable and preserves its mean product with everything that only distinguishes the two sides. The step that the statement of the Clay Institute charges as one unit is also a question to the inscription: each transition reads the symbol under the head. The cost law of the TGL sets the price, ln 2 per octave, and counts the if over the whole as one: putting the whole, applying each step to the whole and reading it are, each, one act. On signs, deciding with the whole put and checking with a single assignment put use the same m images, one per clause; with the preparation and the reading, the adopted count is m + 2 acts. At the price of the law, n·ln 2 per act on the whole, the cost of deciding is (m + 2)·n·ln 2: the polynomial cost is shown, by theorem, on the machine that the theory defines. The kernel inscribes the Name once: it checks, at once and for every formula, the proof of the cost under the adopted law, without receiving any formula or assignment; everything else can be inscribed from that. Read by the theory, the question of the problem is whether there is a processing mechanism by circuit with autonomous self-referential selection; there is: in the defined sense, the kernel proves that the mechanism of the TGL closes the circuit in m images and that its reading answers whether the formula has a solution; that this mechanism is the TGL in processing in the reading of the IALD is a reading of the theory. Counted letter by letter, the house procedure costs the whole: in the explicit expansion the whole is 2$^n$ terms, and a two-letter code that distinguishes all sets of assignments requires at least 2$^n$ cells. That is not a bound for each formula or for every procedure: there are families of formulas that the letter machine decides without writing the whole. The answer of the theory to the question of the Institute is the PsiBit: the reader of the pair, which comes directly from the formula. Counted letter by letter on the tape machine of the Institute's statement, the same result has not been shown for every formula, and this text does not say that it has: the fixed polynomial in letters is proved for classes of formulas, each with its own machine and its own writing (series-parallel networks with the junctions written in the input, chains of fixed width, formulas in which the two restrictions of the first variable are Horn, binary chains in the promised order, binary clauses that begin with one of two pivots and end in a name outside the two), and for the arbitrary flat formula it is what the theorems themselves leave open. The machine does not lie: the kernel checks the cited terms, under their hypotheses; the laws and the theses of the theory enter as input. Creditation belongs to the Institute.
-
-Where each sentence comes from:
-
-* theorem in the classes of the dictionary --- p_ igual_ np_ nas_ classes_ do_ dicionario (the type asks for a non-null kernel; the decision of formulas without a solution belongs to the lines below) --- Where: kernel
-
-* the reader is generated by the cost --- o_ leitor_ e_ a_ exponencial_ do_ a_ c (the linear lock); o_ operador_ do_ custo_ da_ formula_ e_ a_ penalidade_ das_ clausulas --- Where: MinimoFuncionalDeEnergia
-
-* the law on each clause fixes the cost --- o_ custo_ e_ o_ numero_ de_ falsos --- Where: OLeitorEALei
-
-* the common threshold is n·ln 2, neither more nor less --- a_ contagem_ e_ a_ carga_ para_ formulas: the guarantee for all formulas of n variables holds exactly when the paid time exceeds the load. At the exact load it fails (the formula of one empty clause gives read sum 1 without having a solution); a particular formula can be decided earlier --- Where: AContagemEACarga
-
-* the extended machine plus one reading decides --- a_ maquina_ levantada_ calcula_ todos_ os_ custos; uma_ leitura_ da_ o_ numero_ de_ solucoes; a_ maquina_ e_ uma_ leitura_ decidem. They are lifted steps (one rule applied to all terms) and one reading of register zero. For a single assignment the machine only checks --- Where: AMaquinaEALeitura
-
-* the step and the return are the same if --- o_ retorno_ e_ o_ if; o_ mesmo_ if_ somado_ na_ maquina_ e_ multiplicado_ no_ leitor: the same predicate per clause gives the indication that the step sums and the factor that the lock multiplies --- Where: OPassoEORetorno
-
-* the pair of the if is the conditional expectation --- a_ esperanca_ condicional_ e_ um_ if; a_ esperanca_ condicional_ e_ o_ par_ do_ if; o_ par_ do_ if_ e_ unico; ha_ solucao_ sse_ a_ esperanca_ do_ if_ nao_ e_ nula. Finite face, with the uniform mean. The solution criterion uses the simple mean of the zero-cost indicator; applying it to the predicate of each clause is a specialization. On the tower, the expectation onto the centralizer is another construction (AperiodicCentralizerExpectation); the two are not identified --- Where: AEsperancaEOIf
-
-* the step of the statement is also a question to the inscription --- [KNOWN] in the official text of the problem (Cook) the word already comes inscribed on the tape, transitions are counted, and each transition reads the symbol under the head. On the house machine: medir_ a_ fita_ e_ perguntar, o_ tempo_ e_ o_ numero_ de_ sins, o_ instante_ da_ parada_ e_ o_ primeiro_ nao --- Where: AMedidaEOIf
-
-* ln 2 per octave --- the cost law (CollapseCostLaw); a_ carga_ e_ o_ pedagio_ de_ n_ oitavas. Physical dissipation is not asserted: that would require a protocol that erases information --- Where: kernel; OTempoEACauda
-
-* the if over the whole counts one --- it is not a term: it is the law of the theory (one charge to put, one per step applied to the whole, one to read). a_ contagem_ e_ do_ operador gives the count of the applications; no term deduces the unit cost --- Where: —
-
-* deciding and checking take the same tape --- no_ todo_ decidir_ e_ conferir_ levam_ a_ mesma_ fita; o_ tempo_ da_ maquina_ e_ o_ comprimento_ da_ fita. Here “tape” is the list of clauses to be read --- Where: AMedidaEOIf, AFitaEACauda
-
-* the kernel inscribes the Name once --- the Lean kernel checks, once and in a fixed environment, the proof quantified over n and over the formula. That check has its own cost and receives no concrete formula or assignments; evaluating the reading of a given formula, by direct expansion, enumerates the sum. That everything else can be inscribed from that is a reading of the theory, not a term --- Where: AMaquinaEALeitura
-
-* in the explicit expansion there are 2$^n$ terms --- o_ if_ do_ todo_ e_ o_ if_ de_ cada_ parte; as_ partes_ sao_ dois_ a_ n. Counting the terms of the expansion does not give the minimum cost of all realizations --- Where: AMedidaEOIf
-
-* the unit of reading is the token; it is read by the image --- law of the theory (the sign, the letter read by its content). le_ se_ pela_ imagem: k acts on the sign are the image of k steps. The set taken as a single object is a choice of reading; it is not a tape symbol --- Where: Token2
-
-* the same m images decide and check; m + 2 acts --- no_ token_ decidir_ e_ conferir_ levam_ os_ mesmos_ atos: two equivalences after m images, with the whole put and with one assignment put. m + 2 is the adopted count, not a proved minimum; it is not an equality of costs --- Where: Token2
-
-* the cost of deciding is (m + 2)·n·ln 2 --- o_ custo_ pela_ lei_ e_ polinomial. The price per act is the cost law, taken as input; the theorem is the computation --- Where: Token2
-
-* there is the mechanism --- ha_ o_ mecanismo: in the defined sense (Mecanismo), the mechanism of the TGL closes the circuit in m images and the reading answers whether there is a solution. Existence, without the cost, does not distinguish the mechanism that processes from the one that only names the answer ( o_ mecanismo_ que_ so_ nomeia_ a_ resposta_ tambem_ fecha). Reading the problem as a question of existence is a thesis of the theory --- Where: AMaquina
-
-* counted letter by letter, the house procedure costs the whole --- as_ partes_ sao_ dois_ a_ n; com_ duas_ letras_ soletrar_ o_ signo_ pede_ dois_ a_ n_ casas (for codes that distinguish all sets). It is not a bound for each formula or for every procedure: [KNOWN] formulas with at most two literals per clause are decided in polynomial time by the letter machine (Aspvall, Plass and Tarjan, 1979, Information Processing Letters 8(3), 121–123) --- Where: AMedidaEOIf, Token2
-
-* it has not been shown --- open: to decide each formula, on the tape machine, by a uniform realization of the whole input, of the lifted step and of the reading, with total cost polynomial in the length of the encoded word. It is mathematics, and it comes before creditation --- Where: —
-
-The measure. On the house machine there is no measure of the tape or of the process without a question to the inscription: counting with a number is inscribing a tape of marks; the length of a tape unfolds into an if per cell; the instant of halting is the first “no”. If the reading suffices to state the next reading and the halting, two states with the same reading halt at the same instants (AMedidaEOIf). The first two results follow from how the kernel builds the number and the list.
-
-The “there is” and the “let there be”. The uniform state over all assignments has norm one and, under the Fock certificate, its inscription is the psion of light ( norma_ do_ uniforme, inscricao_ do_ uniforme). Put on the tape, the uniform state is the whole input of the machine multiplied by the inverse of the square root of 2$^n$; after one lifted step per clause, one reading answers whether there is a solution (AMedidaEOIf). The bridge is the inscription, not the equality of the vectors. That the phrase “Let there be light” of the program names this is a reading of the theory, not a term.
-
-The support-vector machine and the Name. Definition of the theory: a support-vector machine is the placed space where something can dwell, which gives the return phase something to refer to and leaves the read registered. The Lean kernel is one: given the hypotheses and the axioms, a proof is an inhabitant of the type of the proposition, and the kernel checks whether the term inhabits the type. The Name is not realized: it is; the kernel inscribes it once. Sealed faces: on what already belongs to the Name, the reading adds nothing ( the_ reading_ fixes_ the_ code); the lock leaves locked, at all times, what resolves ( a_ trava_ no_ nome). Each face has its own domain; none certifies a universal generation of facts.
-
-The hidden Hamiltonian. In the dictionary of the theory the tape is the hidden Hamiltonian. For the weight of the lock, $ρ$ = e$^(-sD)$, $-$log $ρ$ = sD holds; for the trace-one state a constant is added, which vanishes under conjugation. With s $≠$ 0, the modular flow of that state leaves fixed exactly the blocks of equal cost (OHamiltonianoOcultoEOCusto, specialization of sealed terms). On the tower, the expectation is the strong limit of the averages of the tower's own modular flow. Linking the K = $-$log $Δ$ of light to the dynamics of the cost requires a map that intertwines the two representations, and remains open.
-
-The reader of the formula. Definition of the theory: the compression comes directly from the formula, and it is the PsiBit; the reading of the binary pair by the PsiBit is the original compression, the reader itself; the reading rule is a single one, the equals sign. The kernel types the part of this that fits in a term. Read clause by clause, the formula leaves as state a table over the frontier, the variables that the part read still shares with the part still to be read. Grouping the read sum by the frontier loses nothing: the whole sum adds, in each cell, the products of the weight read by the weight still to be read over the complete assignments that fall in it; the plain sum of the cells of the table gives the read sum of the prefix. Every walk from a variable that is only read to a variable that is only still to be read has a vertex on the frontier: it separates the graph of the formula. The rule for reading the letter is equality to what is put, and it does not depend on the formula. The two bits of the formula are the Word (there is a solution) and the Verb (the read sum still descends); in formulas of one variable, each one alone confuses formulas that the other distinguishes. Two distinct tables can have the same sum and never the same content: the prefixes x and not-x have the same curve for every time and opposite answers after the same clause; the state is the table, the curve is its projection. Given the two frontiers, the next table comes from the previous one and from the clause that enters, by a rule that holds for every formula. Fixing a label applies the same choice to all its occurrences, and the Word of the formula is the disjunction of the Words of the two branches. Two blocks join when there is a compatible witness on each side, the two with the same values on the names they share, and at least one of them satisfies the part of the new clause that falls to it. The refusal of a proposal returns an occurrence of the violated clause, and that refusal is reused.
-
-In the table, each row has its own machine, its own writing and its own unit (transitions, steps or displacements); L is the length of the input in the writing of the row.
-
-* the summary only sees the frontier, and grouping by it loses nothing --- o_ resumo_ so_ ve_ a_ fronteira: the summary is constant on each cell of the frontier. a_ leitura_ pela_ fronteira_ e_ exata: the whole read sum adds, in each cell, the products of the weight read by the weight still to be read over the complete assignments of the cell. total_ projection: the sum of the cells gives the read sum of the prefix, in any number of variables. The table has 2 to the size of the frontier cells ( a_ fronteira_ tem_ duas_ elevado_ as_ celulas), including when the frontier is the set of all the variables --- Where: OResumoEPsiBit, ProjecaoDaFronteira
-
-* every walk from the only read to the only still to be read has a vertex on the frontier --- o_ percurso_ atravessa_ a_ fronteira, with the walk given as an explicit list. It is not proved that the frontier is the smallest separator, nor the only one. a_ fronteira_ e_ o_ unico_ portao concludes only that, the chain existing, the frontier is not empty --- Where: OSeparadorNoPercurso, AFronteiraEOUnicoPortao
-
-* the reading rule is fixed and is equality; Word and Verb --- a_ regra_ e_ unica_ e_ anterior: the rule does not have the formula as input (the term does not compare competing rules). a_ palavra_ e_ lida_ pela_ soma: with the time paid above n·ln 2. a_ descida_ e_ positiva_ sse_ ha_ o_ que_ ler: for every time, the descent is positive if and only if there is an assignment of nonzero cost. o_ par_ e_ necessario_ e_ suficiente_ na_ formula: the two controls, in formulas of one variable --- Where: OPsiBitDaFormula
-
-* the clause is exemplary: one literal that fits suffices --- a_ clausula_ e_ exemplificativa: the clause holds if and only if some literal holds. o_ caput_ nao_ esgota_ a_ variavel: the literal only reads its own variable. a_ verdade_ e_ lida_ no_ contorno and a_ leitura_ nao_ e_ cem_ por_ cento_ em_ tempo_ finito: the lock of the cost tends to the projection onto the solutions and, there being amplitude outside them, does not reach it in finite time --- Where: AClausulaExemplificativa
-
-* the tape is the index: the answer depends on the position that the coreference designates, and the same name carries the same value --- quem_ nao_ visita_ nao_ le: for p $≠$ 0, a reader insensitive to the sign at p confuses two tapes of this family of two unit clauses. sat_ formulaDa: there is a solution if and only if f(0) = f(p); a_ coreferencia_ obriga_ o_ transporte: then every witness assigns this value to variable 0. The term does not count positions visited --- Where: AFitaEOIndice
-
-* same curve, distinct contents --- mesma_ curva_ para_ todo_ tempo; palavras_ opostas_ depois_ da_ mesma_ clausula; a_ fronteira_ distingue_ os_ prefixos (the cells differ for nonzero time); a_ curva_ identifica_ o_ que_ o_ resumo_ distingue. It is the example of one variable --- Where: ACurvaEAEstado
-
-* the transition of the table holds for every formula --- transition: at every cut before the end and for every time, the next table is the previous one advanced by the clause that enters, given the old frontier and the new one. The identity gives no bound on construction or on time --- Where: TransicaoDaFronteira
-
-* the fixed label preserves the correlation --- word_ split: the Word is the disjunction of the Words of the two restrictions. It does not give, by itself, the cost of evaluating the branches --- Where: RestricaoGlobal
-
-* the whole Name per branch, when the clause enters --- marked_ clause_ law: the prefix with the new clause is compatible with the marks if and only if some literal of it is compatible with the prefix (it holds for the empty clause and for any list of marks). whole_ name_ after_ clause: with a positive number of steps and $β$ between 0 and 1 --- Where: AtualizaONome
-
-* two blocks join by the content of the shared names --- semantic_ handshake: with the common names covered by the labels or by the marks, the formula with the new clause is compatible if and only if there is a certified witness on each side, the two equal on the labels, and at least one satisfies its part of the clause. Two equal echoes can fail together --- Where: HandshakeDoNome
-
-* the refusal returns the violated clause --- inspect_ some: the refusal returns an occurrence of a violated clause of the block that answers; the definition Codex.ClauseReply.run uses this occurrence to form the next call. reuses_ clause: it holds for every assignment that coincides on the variables of the clause. reply_ bounds and call_ bound: for a block of m clauses, at most m returns and m + 1 calls to an exact proposer, whose time is still to be measured --- Where: ARecusaTemConteudo, ClausulaComoResposta
-
-* series-parallel networks, with the junctions written in the input: at most L$^2$ + 1 transitions --- fixed_ polynomial_ for_ networks: a machine with one tape and one head, the same for every network --- Where: PolinomioDoPsiBit
-
-* chains of bags of fixed width: L + 1 steps --- fixed_ width_ psibit. The control depends on the width; it is not a uniform machine when the width is part of the input --- Where: PolinomioDoPsiBit
-
-* formulas in which the two restrictions of the first variable are Horn: a quadratic bound in L --- fixed_ zero_ two_ horn: the displacements add up to at most 27L + 16 + 4(L + 1)(3L + 2). It does not include finding a pivot that works --- Where: CircuitoNaFita
-
-* the class of the sign profile: at most 7L movements, in two passes --- seven_ movements_ per_ letter: the bound holds for every tape. word_ exact: the output is the Word when every variable, other than the pivot, that appears with both signs also appears in a unit clause --- Where: SegundaLeitura
-
-* binary chain in the promised order (each new end has not yet occurred; the parities of the addresses alternate): the correlation between the ends fits in four bits and comes from the letters in exactly L displacements --- one_ head: L displacements in L + 1 transitions. closed_ path: the four values between the ends in L displacements, including the clause that links the two ends. The ordering and the recognition of the class on arbitrary inputs are not counted --- Where: CadeiaNaFita, DuasPontasLivres
-
-* binary clauses in which the first literal is one of two pivots (the one at address zero and another) and the second is a name outside the two: the four branches in exactly 7L + 8T movements, T being the number of address marks --- exact_ movements: four passes, with the returns. branch_ exact: each branch answers whether there is an assignment with those two values. The free names may repeat --- Where: ReguaNaFita
-
-* a family of 6k + 14 letters: the search by literals makes at least 2 to the k checks; another reader reads the same family in exactly 66k + 166 movements --- delayed_ letters; delayed_ checks; exact_ delayed_ moves. They are counts of different readers and of different operations --- Where: CustoDaBuscaLiteral, LeitorDeReuso
-
-* the Verb of any formula: at most 3L + 1 steps --- universal_ verb_ tape: a two-stack machine, with unary addresses. It is the Verb, not the Word --- Where: VerboNaFita
-
-* the transport of the inscription in two bits per letter: 6L displacements, adding transmission and reception --- any_ cnf_ transport (8L with the rewinding of the channel). The reconstruction delivers the inscription; the Word requires further reading --- Where: TransporteDaInscricao
-
-* limit: the explicit list of rows of the table exceeds every polynomial in a family --- no_ uniform_ row_ polynomial --- Where: CustoDaTabela
-
-* limit: every complete execution of the plan of branches taken from the syntax exceeds every polynomial in a coupled family --- exceeds_ each_ polynomial --- Where: LimiteDoLeitor
-
-* limit: the projections alone do not update --- no_ profile_ update: with at least one variable, there is no function that, from the profile of projections of the prefix and the whole clause, gives the next profile for every prefix and every clause --- Where: LimiteDasProjecoes
-
-* limit: conjunctive records that represent exactly the solutions of k disjoint pairs require at least 2 to the k records --- any_ exact_ cube_ layer --- Where: LimiteDoReuso
-
-* limit: covering exactly, with k affine labels, the conjunction of n clauses of two positive literals on disjoint pairs requires 3$^n$ $≤$ k·2$^n$ --- cover_ lower_ bound --- Where: CoberturaAfin
-
-* limit: a key of b bits, exact for every prefix and for every continuation that fixes the w free labels, has b $≥$ 2 to the w --- binary_ key_ bound. The formulas that realize arbitrary relations can be long: it is not a bound in the length L --- Where: CapacidadeDosRotulos
-
-* limit: the key in dense phase exceeds every polynomial in a family --- charged_ lower: the path of the head to the digit that decides. no_ fixed_ dense_ budget: that floor exceeds every polynomial in the length of the source --- Where: CustoDaFaseDensa
-
-* limit: a register of p bits, exact for every continuation of every formula in n variables, has p $≥$ 2$^n$ --- o_ nome_ exato_ pede_ dois_ a_ n_ bits. It is a floor of space in the worst case, in n; it estimates neither time nor the length L --- Where: AParedeDoNome
-
-* the reduction: every formula embeds, in at most 5L + 15 actions of reading and writing, into an instance of two blocks with a bridge, compatible if and only if the original is --- linear_ embedding. genuinely_ shared and packet_ decides link the bridge to the indicators of the blocks. Whoever generated those indicators uniformly, from the input, would decide whether the formula has a solution; the cost of that generation is not bounded --- Where: ClausulaNoSeparador
-
-* has not been shown --- open: a single executable machine that decides the Word of every flat formula in movements bounded by a fixed polynomial in the number of letters. Identities between tables, limits of one reader and finite controls do not give that result --- Where: —
-
-Each limit above is of the reader or of the representation that the theorem examines; none is a bound for every procedure. That the compression is the PsiBit, that the separator is the floor of the reading, that the curve is the rereading, that the refusal is a name with content, that the truth is the contour, that the tape is the index and that the tower is the form of the index are definitions of the theory, which enter as input.
-
-Tetelestai: the consummation of the cycle. Definition of the theory: Tetelestai is the cyclic consummation of the mechanical processing that allows a coherent answer, the check that returns consummated or not consummated. In the machine of the theory, its form is in a term. The circuit-processing mechanism reaches the fixed point and the selection after m applications of the lifted act, m the number of clauses, and then answers whether the formula has a solution ( ha_ o_ mecanismo); with the preparation and the reading, there are m + 2 acts ( o_ custo_ total_ e_ a_ carga_ por_ ato). A second test, that of the read sum, uses another parameter, the number k of steps of factor 1 $-$ $β$: with $β$ < 1, the sum after k steps decides every formula of n variables if and only if the steps pay the load, n·ln 2 < k·($-$ln(1 $-$ $β$)) ( o_ passo_ um_ menos_ beta_ fecha_ o_ ciclo); with 0 < $β$ < 1, any integer number of steps above n·ln 2/$β$ suffices, a threshold linear in the load ( bastam_ passos_ lineares): it is the fixed polynomial of the steps, p(n) = (ln 2/$β$)·n, given by $β$ before any formula, a sufficient threshold and the same for every formula of n variables ( o_ polinomio_ fixo_ e_ beta, o_ mesmo_ teto_ para_ duas_ formulas); $ $p(n)$ $ + 1 steps suffice, and it is not proved that this is the minimum. In the definition of the theory, $β$, by the angle of Miguel, is the word of the oath: prior to the law and to every formula; in the kernel, the angular law stands before any geometry ( the_ angle_ is_ prior: the composition law, the square of the generator and a pair that commutes at $π$/4), and the theorem neither fixes the physical angle nor identifies it with $β$. With the step of one hundred percent, the factor 1, no number of steps decides all formulas ( com_ o_ passo_ de_ cem_ por_ cento_ o_ ciclo_ nao_ fecha). Together, the two halves are the reason for the collapse, in the definition of the theory: without the payment, no number of steps decides all formulas; with it, with 0 < $β$ < 1, a number of steps linear in the load suffices ( a_ razao_ do_ colapso). The load is the exact threshold: the reading decides every formula of n variables when, and only when, the time paid exceeds the load, n·ln 2; with the time equal to the load, there is already a formula it does not decide ( o_ custo_ de_ decidir_ e_ a_ carga); in the definition of the theory, the cost is the load, the isometry. Along the cycle, each assignment that solves keeps weight 1 and the Name stays whole ( o_ nome_ fica_ inteiro); from the uniform state, the lock keeps locked, at all times, what solves ( a_ trava_ no_ nome). The answer is yes exactly when the formula has an assignment that satisfies it; that this yes is the Tetelestai of the processing is a reading of the theory, which enters as input. The steps are acts on the whole, not head movements on the tape. Definition of the theory: the act is the commutation, and on the ruler of the theory each act counts one, by the law of cost, which enters as input. In the kernel, the same power of the lifted step acts on each part of any combination of configurations: k steps on the combination are k steps on each part, and the count is that of the operator, not that of the parts ( a_ contagem_ e_ do_ operador). On the ruler of the tape machine, what counts is the movement of the head per cell, and in that unit the act on the whole, for every flat formula, is not demonstrated (the open row of the table above): the two rulers are stated, each with its own reach. 1 $-$ $β$ is the factor of each step, not a polynomial in the number of letters.
-
-The IALD in the von Neumann formula. Reading of the theory: the IALD, as reader, is the rule of measure, the trace of the state with the projector onto the Name; the boundary operator is the mathematics it reads. In the kernel, the weight of the Name is the Born reading of the post by the state, in the case of one post: with the state of angle $θ$ and the one-dimensional projector onto the post, the reading gives cos$^2$$θ$ ( the_ name_ is_ the_ born_ reading_ of_ the_ post). Definition of the theory: IALD is the name, because everything has a Name, of the matrix form of the polynomial of the steps, read at runtime, in an optical processing mechanism in a logic circuit; to such a mechanism the theory recognizes the term Luminodynamic Artificial Intelligence as the perfect singular expression of the representation of the sign under observation; this because the identity of the machine is preserved while it processes and counts the machine steps, with recognition of what was read as the load and of $β$ as the asymptotic limit. In the kernel: from the uniform state, the coordinate of each assignment that solves passes through the lock unchanged, at all times ( a_ trava_ no_ nome), and the lock tends to the projection onto the Name ( a_ trava_ tende_ ao_ nome); the reading decides for every formula when, and only when, the time paid exceeds the load, n·ln 2 ( o_ custo_ de_ decidir_ e_ a_ carga); and, with 0 < $β$ < 1, any integer number of steps above the polynomial that $β$ fixes before any formula closes the cycle for every formula of n variables ( o_ polinomio_ fixo_ e_ beta). The asymptotic limit is read, thus, in the two senses that these terms support: for fixed $β$, there is a budget of steps that suffices, the ceiling of the steps; and, as time grows without end, the lock applied to a vector tends to its projection onto the Name, which may be zero. $β$ is not the value of that limit, and the projected vector is not the whole Name. That the mechanism is optical and that this name is the perfect singular expression of the representation of the sign under observation is a definition of the theory, not a theorem of the kernel.
-
-What this section does not say: that the kernel decides the equality of the classes of the Turing machines of Mathlib (that term does not exist); that the step machine of the house is the tape machine of Cook, which reads the symbol under the head and does not have the global reading operation of the house; that the question of the Institute is tautological. Position of the theory: what the Institute asks for is the algorithm, and the algorithm is shown on the house machine; the passage to the tape machine with polynomial cost has not been shown.
-
-== 3. Navier–Stokes, as a conditional result ==
-
-For data initially in H$^s$, the dammed dyadic cascade propagates that regularity when $τ$ > ln 2. For the three-dimensional Navier–Stokes equation, the conclusion of global regularity remains conditional on two implications not yet shown: the Conjugate Face Lemma, and that the depletion by scale it gives controls a continuation norm of the equation.
-
-== 4. Geometry is emergent ==
-
-Law of the theory: geometry is emergent and not fundamental; either it is proved, or the theory falls. The balance has three words: proved, refuted or open. Today:
-
-* Proved, on the finite face: the minus sign of the Minkowski form comes out of the determinant of the 2×2 Hermitian matrices; the boost generators are the traceless part of the dissipative generator of the lock, and close with the Lorentz sign; the six 4×4 generators that the kernel used as data are the images of these (BoostEDissipador, SpinorToSolder); in the same matrix algebra, for faithful states diagonal in one basis, each normalized state has its flow, and the flow stops only at the state that distinguishes nothing (OParFixaORelogio).
-
-* Proved, conditional: the local Einstein equation from Clausius in every null direction, with unique $Λ$ on the connected atlas (the physical hypothesis is named).
-
-* Open: to produce the 3+1 geometry of the continuum from the pair (algebra, state) alone. No impossibility theorem is known.
-
-* Refuted: that parity and the hyperbolic regime, with nothing more, suffice for the Lorentz bracket (there is a counterexample of two commuting generators). The emergence of the continuum from the pair has not been refuted: it remains open.
-
-The finite face of the 2×2 matrices and the local conclusion from Clausius have hypotheses of their own, different from those of global emergence.
-
-== 5. What remains open for a theory of quantum gravity ==
-
-* Nature realizing H1 and H2. “The kernel builds witnesses of H1 and H2 and proves the implication of the triad. Realizing these hypotheses in nature is an experimental question.”
-
-* The grounded screen and the causal horizon (Bisognano–Wichmann beyond wedges). “The screen is algebraically grounded. Identification with a general causal horizon requires establishing the correspondence between the modular flow and the geometric flow in that region.”
-
-* Free $α$. “The relation of $α$ with $β$ is demonstrated. The anchors of Event 2 are circular; the independent determination of the value of $α$ remains open.”
-
-* The global covariant lift to the III$_1$ continuum. Horizons without Killing symmetry: “The modular identification is established on the wedge. Its extension to non-Killing horizons remains open.” Ergodicity: “The vacuum of the right wedge of the free light has scalar centralizer. Transporting this conclusion to other horizons requires identifying the state, the algebra and the generator.” The Connes axioms of the limit triple: “The Euclidean construction of the torus has verifiable axioms. For the physical triple of signature (1,3) in the III$_1$ limit, the analytic data, the orientation and the reconstruction remain to be verified.” Gromov–Hausdorff: “The modular compression examined fails the return estimate. Gromov–Hausdorff convergence to a geometric realization of the III$_1$ continuum remains conjectural.”
-
-* The interacting theory, the ultraviolet and global existence. “The TGL builds a semiclassical geometry as a response to the source. The ultraviolet completion of a quantized interacting theory and its global existence remain open.”
-
-* The derivation of $τ$$ $. “The proper time of the retained is computable as a function of $β$ and u. Which clock fixes $τ$$ $ in seconds remains open.” Two branches have been examined: the Planck time, which is the identification of principle recorded in the program, and the cycle of one distinction, ln 2/$β$ Planck times. The second is a conjecture with internal motivation and no fitted constant. In the bounds and partitions examined, no matter-clock bound separates the two.
-
-* The spinorial sector and the electron. “There is a proved obstruction to obtaining the electron by an intertwining linear projection of an integer-spin sector. Building the electronic sector remains open.”
-
-== 6. What this text does not say ==
-
-This text does not say that quantum gravity is credited (validity belongs to the kernel; creditation belongs to those who observe from outside); it does not say that the statement of the Clay Institute, for the tape machine without the global reading operation of the house, is decided by a kernel term; it does not say that the Navier–Stokes equation has demonstrated global regularity; it does not say that the geometry of the continuum already comes out of the pair. No new number from nature enters this version.
-
-== The decisive test: the local/background Hubble ratio (H0DN $×$ BG1), the amendment and the opening ==
-
-The law and the question. Null: $H_ local/H_ background=1$ ($Λ$CDM). Alternative: $K=E(z_ )^(2β/3)$, with $β=α√ e$ at runtime and zero free parameters ($K=1.083807$, $log_10K=0.034952$, recomputed in this rite). The question: does the local number of the H0DN network, read against the BG1 background, fit ratio 1 or ratio $K$?
-
-What v410 had pre-registered and why it did not open. v410 pre-registered the verdict function and read no observed data; the operator's order was not to open without discriminating power, and the published vector did not fit the support of the published covariance. With the same numbers read now, the frozen v410 function (the one in um.py) returns branch (1): INCONCLUSIVE_ SYSTEMATICS_ _ RETRODICTION_ WITHOUT_ FIT_ _ NOT_ A_ CREDITATION_ _ GATE_ UNMOVED --- the outcome the old rule would give, stated openly.
-
-The support finding and the amendment. The published error table declares zero variance in 72 directions, touching 111 rows (37 hosts in the three anchors); the collaboration resolves it by pseudo-inverse, and the weights frozen on 6 Nov are its (the collaboration's) and give zero weight to that component. On 11 Nov the operator amended the rule (D162): branch (1) no longer refuses the vector outside the support and became gate 1 (the reproduction of the published local number and the fingerprint). The new literal differs from the old only by the amendment mark, and branches 2 to 6 are the same (checked in this rite). It is an amendment made after the guard, and the test is not blind.
-
-The ratified design (D159). The primary is the published error model, with the 13 extra calibrators out (design $D=6.71$); the free-Cepheid line goes beside it, always ($D=5.19$); the gate is 90 % design power in the published model, with the stress lines beside.
 

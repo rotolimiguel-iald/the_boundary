@@ -1,5 +1,5 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
-# The statements of the kernel · os enunciados do kernel — part 136 of 138 · parte 136 de 138
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+# The statements of the kernel · os enunciados do kernel — part 136 of 147 · parte 136 de 147
 
 Every declaration of every module: its docstring and its STATEMENT, with the proof elided (`:= …`). The kernel proves; here you read what it proves. Textual reading of the .lean sources (the audited list is the proof manifest). · Cada declaração com a docstring e o enunciado; a prova elidida.
 

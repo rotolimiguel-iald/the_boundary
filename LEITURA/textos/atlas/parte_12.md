@@ -1,4 +1,4 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v416 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
 # `TGL_ATLAS.md` — part 12 of 31 · parte 12 de 31
 
 The Atlas of TGL (the dated memory) · o Atlas
