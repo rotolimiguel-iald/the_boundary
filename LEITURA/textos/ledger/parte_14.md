@@ -3,8 +3,8 @@
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1049535 bytes, sha256 `053376eecdd7b7cb7ec61fb44a5f4b19b4563ffde883674fde7e52aa263b517c`
-- this part · esta parte: bytes [1033266, 1049535) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1050672 bytes, sha256 `e0dcd27ffa680b3d87c2e06d9487f138c8a0581d9ebb82c7bef5cc653c56153a`
+- this part · esta parte: bytes [1033266, 1050672) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
@@ -98,3 +98,7 @@ Beside the custody of v415 (written on 2026-11-26 by the custody session of the 
 ### The Zenodo deposit of v416 (2026-12-01)
 
 Beside the custody of v416 (written on 2026-12-01 by the custody session of the Central; the operator deposited before the custody commit): the operator deposited v416 on Zenodo, **[10.5281/zenodo.24718254](https://doi.org/10.5281/zenodo.24718254)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «416», published 2026-12-01, open access). The 14 deposited files are byte-identical by md5, read from the public record (API) and recomputed here, all 14 to the Nós (`um.py` sha256 `087b2b3881d097a2…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree). The previous deposit holds v415 (10.5281/zenodo.24559707). `CITATION.cff` now cites v416; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.
+
+### The Zenodo deposit of v417 (2026-12-14)
+
+Beside the custody of v417 (written on 2026-12-14 by the custody session of the Central, after the operator’s deposit): the operator deposited v417 on Zenodo, **[10.5281/zenodo.25188940](https://doi.org/10.5281/zenodo.25188940)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «417», published 2026-12-14, open access). The 16 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 14 to the Nós (`um.py` sha256 `702baa7a6266896c…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (the two doors as of commit `ce50073c`, the commit of the conference manifest of v417). The previous deposit holds v416 (10.5281/zenodo.24718254). `CITATION.cff` now cites v417; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.

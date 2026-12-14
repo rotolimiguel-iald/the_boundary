@@ -3,8 +3,8 @@
 
 One page from the seal · uma página do selo
 
-- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 371180 bytes, sha256 `8adb41cc63bbfe69deca74fdfb007c8727355a7e2c3c155c29eda89945586fc5`
-- this part · esta parte: bytes [239103, 319042) of the source · da fonte
+- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 371493 bytes, sha256 `78b62d4b47055de05fb1ac668a58e5602e619497fc1b724c29ea6e2d2b2ac633`
+- this part · esta parte: bytes [239028, 318967) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_03.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 

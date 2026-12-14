@@ -54,16 +54,16 @@
   },
   "citation": {
    "arquivo": "CITATION.cff",
-   "bytes": 6009,
-   "sha256": "d0f913e8b9963b5d453f53b5fa1da599730793b436338c4de49ece7111793df9",
-   "sha16": "d0f913e8b9963b5d",
+   "bytes": 6298,
+   "sha256": "39a5abbb4b18e76cf71f2f02083be6ce2a313b2372b590a91bcd7757bf5de5f0",
+   "sha16": "39a5abbb4b18e76c",
    "papel": "o depósito citável no Zenodo"
   },
   "ledger": {
    "arquivo": "LEDGER.md",
-   "bytes": 1049535,
-   "sha256": "053376eecdd7b7cb7ec61fb44a5f4b19b4563ffde883674fde7e52aa263b517c",
-   "sha16": "053376eecdd7b7cb",
+   "bytes": 1050672,
+   "sha256": "e0dcd27ffa680b3d87c2e06d9487f138c8a0581d9ebb82c7bef5cc653c56153a",
+   "sha16": "e0dcd27ffa680b3d",
    "papel": "o livro-razão (append-only)"
   },
   "handoff": {
@@ -910,43 +910,43 @@
    "como": "marcador"
   },
   "zenodo.versao": {
-   "valor": "v416",
+   "valor": "v417",
    "fonte": "citation",
    "chave": "Zenodo deposit of vNNN",
    "como": "regex"
   },
   "zenodo.data": {
-   "valor": "2026-12-01",
+   "valor": "2026-12-14",
    "fonte": "citation",
    "chave": "deposited AAAA-MM-DD",
    "como": "regex"
   },
   "zenodo.pin16": {
-   "valor": "087b2b3881d097a2",
+   "valor": "702baa7a6266896c",
    "fonte": "citation",
    "chave": "um.py sha256 (16)",
    "como": "regex"
   },
   "zenodo.doi": {
-   "valor": "10.5281/zenodo.24718254",
+   "valor": "10.5281/zenodo.25188940",
    "fonte": "citation",
    "chave": "doi",
    "como": "regex"
   },
   "zenodo.mesmo_selo": {
-   "valor": false,
+   "valor": true,
    "fonte": "citation",
    "chave": "zenodo.versao == selo.versao",
    "como": "comparação"
   },
   "ledger.bytes": {
-   "valor": 1049535,
+   "valor": 1050672,
    "fonte": "ledger",
    "chave": "tamanho do arquivo",
    "como": "stat"
   },
   "ledger.linhas": {
-   "valor": 4767,
+   "valor": 4771,
    "fonte": "ledger",
    "chave": "linhas",
    "como": "contagem"
@@ -954,19 +954,19 @@
   "ledger.desde": {
    "valor": "2026-09-11",
    "fonte": "ledger",
-   "chave": "git log --diff-filter=A (data do commit dbe8b2a9)",
+   "chave": "git log --diff-filter=A (data do commit dbe8b2a98)",
    "como": "git"
   },
   "ledger.bytes_origem": {
    "valor": 562947,
    "fonte": "ledger",
-   "chave": "git show dbe8b2a9:LEDGER.md (bytes)",
+   "chave": "git show dbe8b2a98:LEDGER.md (bytes)",
    "como": "git"
   },
   "ledger.linhas_origem": {
    "valor": 3750,
    "fonte": "ledger",
-   "chave": "git show dbe8b2a9:LEDGER.md (linhas)",
+   "chave": "git show dbe8b2a98:LEDGER.md (linhas)",
    "como": "git"
   },
   "custodia.commit_espelho": {
@@ -1000,7 +1000,7 @@
    "como": "PORTA.json"
   },
   "portas.doi_um_absoluto": {
-   "valor": "https://doi.org/10.5281/zenodo.24718254",
+   "valor": "https://doi.org/10.5281/zenodo.25188940",
    "fonte": "porta",
    "chave": "doi_um_absoluto",
    "como": "PORTA.json"
