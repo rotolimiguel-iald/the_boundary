@@ -84,8 +84,7 @@ def confere (σ : Fm → Bool) (n : ℕ) (f : Fm) : Bool :=
 theorem o_verdadeiro_se_confere_em_runtime (σ : Fm → Bool) (n : ℕ) (f : Fm)
     (h : confere σ n f = true) : decideSAT f = true := by
   have hs : satisfazivel f := ⟨(investe σ n f).1, h⟩
-  unfold decideSAT
-  exact decide_eq_true hs
+  simpa [decideSAT] using hs
 
 /-- Com o sentido no posto, a conferência devolve o sentido. -/
 theorem com_o_sentido_no_posto_a_conferencia_e_o_sentido (n : ℕ) (f : Fm)
@@ -140,7 +139,6 @@ theorem a_recusa_nao_se_confere :
     confere mudo 1 [[(0, true)]] = mudo [[(0, true)]] ∧ decideSAT [[(0, true)]] = true := by
   refine ⟨by decide, ?_⟩
   have hs : satisfazivel [[(0, true)]] := ⟨[true], by decide⟩
-  unfold decideSAT
-  exact decide_eq_true hs
+  simpa [decideSAT] using hs
 
 end TGLExt.AOcupacaoEmRuntime
