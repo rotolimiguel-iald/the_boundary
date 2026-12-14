@@ -394,3 +394,14 @@ Palavras do operador: «isso é uma operação, não é ontologia, porque é o s
   - Pombos com h buracos (h = 3 a 12): inferior 2h − 1, superior de 7 a 103.
   - Controle em cadeia (cláusulas numa janela de 6 variáveis): 5, constante, para n de 50 a 400.
 - Leitura: a operação é exata e custa 2^k leituras para um separador de k variáveis. Onde o separador é limitado (cadeia) ela é polinomial. Na parede do 3-SAT e nos pombos o separador cresce com n. É medida da largura do grafo, não cota inferior para SAT: outra operação pode não passar pelo separador.
+
+## 14/12/2026: o J no zero, os dois zeros e a regra de Boole no psibit
+
+Palavras do operador: «O habitante universal do zero modular, J de Tomita no zero para toda CNF em polinomial»; «tem um zero que o nome não habita, que é o zero absoluto»; «esse critério é o do comutante, é do psibit, binário segundo a regra de Boole, custando um bit o apagamento do falso e leitura dele como resíduo (z)».
+
+- Lean (candidatos, fora do selo): `TGLExt.OJNoZeroEOZeroDeZ` (o J de toda CNF é universal e não lê o sentido; o sentido é o coeficiente constante de Z; os dois zeros) e `TGLExt.ARegraDeBooleNoPsibit` (`a_regra_de_boole_le_o_sentido`: a árvore binária lê `decideSAT` sem testemunha; `apagamentos_eq`: 2^n − 1 OUs; `o_ou_nao_se_desfaz_com_um_bit`).
+- Medida: `J_residuo_de_boole.py` e resultado. z = ramos falsos apagados pela regra podada, na ordem das variáveis, com teto de 30000 nós.
+  - Pombos, com propagação de unidade: z = 9, 52, 375, 3246 para h = 3, 4, 5, 6; h = 7 estoura o teto. Sem propagação: 99, 783, 7203, depois estoura.
+  - 3-SAT na razão 4,26, com propagação: mediana de z 9, 27, 72, 703, 226 para n = 20, 30, 40, 50, 60 (as fórmulas com Nome param cedo; as cinco de n = 50 eram falsas). Sem propagação estoura de n = 30 em diante.
+  - Cadeia (janela 6), com propagação: mediana 34, 266, 515, 456 para n = 50, 100, 200, 400, com um estouro em n = 100 e um em n = 400.
+- Leitura: a regra é correta e binária. O resíduo que ela carrega não ficou polinomial nos pombos nem na parede. É medida de uma ordem e de uma poda, não cota.
