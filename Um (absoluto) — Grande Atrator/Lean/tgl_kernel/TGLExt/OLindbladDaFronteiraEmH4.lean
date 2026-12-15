@@ -128,7 +128,7 @@ theorem o_gerador_por_entrada (betatgl : ℝ) (k : ι → ℝ) (hb : 0 ≤ betat
   have hbb : ((Real.sqrt betatgl : ℝ) : ℂ) * ((Real.sqrt betatgl : ℝ) : ℂ) = (betatgl : ℂ) := by
     rw [← Complex.ofReal_mul, Real.mul_self_sqrt hb]
   simp only [gerador, salto_adjunto]
-  simp only [salto, diagonal_mul_diagonal, sub_apply, smul_apply, add_apply, diagonal_mul,
+  simp only [salto, diagonal_mul_diagonal, Matrix.sub_apply, Matrix.smul_apply, Matrix.add_apply, diagonal_mul,
     mul_diagonal, smul_eq_mul]
   push_cast
   linear_combination
@@ -209,7 +209,7 @@ theorem a_jurisdicao_em_H4_e_a_palavra (betatgl : ℝ) (h : Bool → ℝ) (hb : 
     (hh : ∀ a, 0 ≤ h a) (hne : h false ≠ h true)
     (ρ : Matrix (Bool × Bool) (Bool × Bool) ℂ) :
     gerador betatgl (kDaBorda h) ρ = 0 ↔ ∀ p q, p.1 ≠ q.1 → ρ p q = 0 := by
-  rw [o_atrator_e_a_jurisdicao betatgl _ hb (fun p => hh p.1)]
+  rw [o_atrator_e_a_jurisdicao betatgl (kDaBorda h) hb (fun p => hh p.1)]
   constructor
   · intro H p q hpq
     apply H
@@ -242,7 +242,7 @@ theorem o_passo_sem_salto_e_o_que_o_salto_devolve (betatgl : ℝ) (k : ι → �
     ∧ semSalto betatgl k ρ p p + (salto betatgl k * ρ * (salto betatgl k)ᴴ) p p = ρ p p := by
   have hLL := (o_salto_e_a_raiz betatgl k hb hk).2.2
   have h1 : semSalto betatgl k ρ p p = ((1 - betatgl * k p : ℝ) : ℂ) * ρ p p := by
-    simp only [semSalto, hLL, K, sub_apply, smul_apply, add_apply, smul_mul_assoc,
+    simp only [semSalto, hLL, K, Matrix.sub_apply, Matrix.smul_apply, Matrix.add_apply, smul_mul_assoc,
       mul_smul_comm, diagonal_mul, mul_diagonal, smul_eq_mul]
     push_cast
     ring
@@ -266,6 +266,7 @@ theorem o_passo_sem_salto_e_o_que_o_salto_devolve (betatgl : ℝ) (k : ι → �
 /-- O indicador de um conjunto de estados (a cláusula violada), como gerador modular. -/
 def ind (S : ι → Bool) : ι → ℝ := fun p => if S p then 1 else 0
 
+omit [Fintype ι] [DecidableEq ι] in
 theorem ind_nonneg (S : ι → Bool) (p : ι) : 0 ≤ ind S p := by
   unfold ind; split_ifs <;> norm_num
 
@@ -300,7 +301,7 @@ theorem o_passo_por_entrada (betatgl : ℝ) (k : ι → ℝ) (hb : 0 ≤ betatgl
     (ρ : Matrix ι ι ℂ) (p q : ι) :
     passo betatgl k ρ p q
       = ((1 - betatgl / 2 * (Real.sqrt (k p) - Real.sqrt (k q)) ^ 2 : ℝ) : ℂ) * ρ p q := by
-  rw [passo, add_apply, o_gerador_por_entrada betatgl k hb]
+  rw [passo, Matrix.add_apply, o_gerador_por_entrada betatgl k hb]
   push_cast
   ring
 
@@ -311,6 +312,7 @@ theorem o_passo_preserva_o_traco (betatgl : ℝ) (k : ι → ℝ) (hb : 0 ≤ be
 /-- `K = 2Q`, com `Q` o projetor de `S`. -/
 def doisQ (S : ι → Bool) : ι → ℝ := fun p => 2 * ind S p
 
+omit [Fintype ι] [DecidableEq ι] in
 theorem o_vao (S : ι → Bool) (p q : ι) :
     (Real.sqrt (doisQ S p) - Real.sqrt (doisQ S q)) ^ 2 = if S p = S q then 0 else 2 := by
   have h2 : Real.sqrt 2 ^ 2 = 2 := Real.sq_sqrt (by norm_num)
@@ -350,7 +352,7 @@ def Q (S : ι → Bool) : Matrix ι ι ℂ := diagonal fun p => if S p then 1 el
 theorem Q_adjunto (S : ι → Bool) : (Q S)ᴴ = Q S := by
   ext p q
   by_cases h : p = q
-  · subst h; simp [Q, conjTranspose_apply]; split_ifs <;> simp
+  · subst h; simp [Q, conjTranspose_apply]
   · simp [Q, conjTranspose_apply, h, Ne.symm h]
 
 /-- A forma de Kraus do passo: `(1 − betatgl) ρ + betatgl (Q ρ Qᴴ + Q' ρ Q'ᴴ)`. -/
@@ -361,8 +363,10 @@ theorem a_forma_de_kraus (betatgl : ℝ) (S : ι → Bool) (hb : 0 ≤ betatgl)
         + (betatgl : ℝ) • (Q S * ρ * (Q S)ᴴ + Q (fun p => !S p) * ρ * (Q (fun p => !S p))ᴴ) := by
   ext p q
   rw [o_passo_do_projetor betatgl S hb, Q_adjunto, Q_adjunto]
-  simp only [add_apply, smul_apply, Q, diagonal_mul, mul_diagonal, Complex.real_smul]
-  cases hp : S p <;> cases hq : S q <;> simp <;> push_cast <;> ring
+  simp only [Matrix.add_apply, Matrix.smul_apply, Q, diagonal_mul, mul_diagonal, Complex.real_smul]
+  rcases Bool.eq_false_or_eq_true (S p) with hp | hp <;>
+    rcases Bool.eq_false_or_eq_true (S q) with hq | hq <;>
+    simp [hp, hq] <;> (try push_cast) <;> (try ring)
 
 /-- Os operadores de Kraus somam um: `(1 − betatgl) + betatgl (QᴴQ + Q'ᴴQ') = 1`. -/
 theorem os_operadores_de_kraus_somam_um (betatgl : ℝ) (S : ι → Bool) :
@@ -372,9 +376,10 @@ theorem os_operadores_de_kraus_somam_um (betatgl : ℝ) (S : ι → Bool) :
   ext p q
   by_cases h : p = q
   · subst h
-    simp only [add_apply, smul_apply, Q, diagonal_mul_diagonal, diagonal_apply_eq, one_apply_eq,
+    simp only [Matrix.add_apply, Matrix.smul_apply, Q, diagonal_mul_diagonal, diagonal_apply_eq, one_apply_eq,
       Complex.real_smul]
-    cases hp : S p <;> simp <;> push_cast <;> ring
+    rcases Bool.eq_false_or_eq_true (S p) with hp | hp <;> simp [hp] <;> (try push_cast) <;>
+      (try ring)
   · simp [Q, diagonal_mul_diagonal, h]
 
 /-- ★ Com `0 ≤ betatgl ≤ 1`, o passo leva positivo em positivo. -/
