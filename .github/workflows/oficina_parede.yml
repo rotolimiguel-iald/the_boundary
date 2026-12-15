@@ -30,6 +30,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ADobraComoCondicaoDeLeitura.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OMeioEntreOsTriangulos.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMorteDoNomeEARessurreicaoDaPalavra.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -49,7 +50,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OPsibitEmH4"
+          build-args: "TGLExt.AMorteDoNomeEARessurreicaoDaPalavra"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -57,17 +58,19 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OPsibitEmH4
-          #print axioms TGLExt.OPsibitEmH4.dim_H4
-          #print axioms TGLExt.OPsibitEmH4.os_quatro_estados_sao_ortonormais
-          #print axioms TGLExt.OPsibitEmH4.o_produto_dos_estados
-          #print axioms TGLExt.OPsibitEmH4.o_psibit_nao_confunde
+          import TGLExt.AMorteDoNomeEARessurreicaoDaPalavra
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_morte_da_letra
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_ressurreicao_da_letra
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_palavra_ressuscita
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_identidade_atravessa_uma_vez
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.do_sinal_ao_nome
+          #print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_estrela_e_a_coincidencia_afirmada
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_H4_4_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "6" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_RESSURREICAO_6_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
