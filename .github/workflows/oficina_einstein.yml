@@ -10,6 +10,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFluxoModularEOImpulso.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConjugacaoTrocaACunhaPelaOposta.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AInclusaoModularMeioLateral.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPostoDoCorte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaIgualdadeNaFita.lean"
       - ".github/workflows/oficina_einstein.yml"
   workflow_dispatch:
 
@@ -28,7 +30,7 @@ jobs:
         shell: bash
         run: |
           cd "$KERNEL/TGLExt"
-          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean; then
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean OPostoDoCorte.lean OCorteDaIgualdadeNaFita.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build only the candidate modules and what they import
@@ -37,7 +39,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral"
+          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral TGLExt.OPostoDoCorte TGLExt.OCorteDaIgualdadeNaFita"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -120,6 +122,40 @@ jobs:
           echo "audited here ...... $n"
           if [ "$n" = "8" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audith.txt; then
             echo "VERDICT: OFICINA_EINSTEIN_H_8_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the cut-rank modules
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditP.lean <<'L'
+          import TGLExt.OCorteDaIgualdadeNaFita
+          #print axioms TGLExt.OPostoDoCorte.o_corte_fatora_pelo_leitor
+          #print axioms TGLExt.OPostoDoCorte.o_leitor_paga_o_posto
+          #print axioms TGLExt.OPostoDoCorte.o_posto_da_igualdade
+          #print axioms TGLExt.OPostoDoCorte.o_leitor_da_igualdade_paga_tudo
+          #print axioms TGLExt.OPostoDoCorte.o_sinal_produto_tem_posto_um
+          #print axioms TGLExt.OPostoDoCorte.reagrupa
+          #print axioms TGLExt.OPostoDoCorte.o_mesmo_nome
+          #print axioms TGLExt.OPostoDoCorte.o_posto_e_relativo_ao_corte
+          #print axioms TGLExt.OPostoDoCorte.separante_sse_posto_cheio
+          #print axioms TGLExt.OPostoDoCorte.ciclico_sse_posto_cheio
+          #print axioms TGLExt.OPostoDoCorte.o_vetor_da_igualdade_e_ciclico_e_separante
+          #print axioms TGLExt.OPostoDoCorte.o_adjunto_no_vetor_do_corte
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_resto_e_a_igualdade
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.a_matriz_do_corte_da_formula
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_posto_do_corte_da_formula
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_leitor_de_ordem_fixa_paga_o_posto
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_vetor_do_corte_da_formula_e_ciclico_e_separante
+          L
+          lake env lean OficinaAuditP.lean | tee auditp.txt
+          n=$(grep -c "depends on axioms" auditp.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" auditp.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditp.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_P_17_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
