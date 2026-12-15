@@ -54,7 +54,7 @@
   "unit": "F1.FECHO_PR1_418_14DEZ",
   "route": "kernel.fecho_pr1_v418_14dez",
   "deposit": {
-    "path": "C:\\Users\\rotol\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_193357_fecho_pr1_v418.md",
+    "path": "C:\\Users\\<usuario>\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_193357_fecho_pr1_v418.md",
     "sha256": "53825adf4d36f56d51d0cdeb27f6d51b6be3540ddcc81ba51367a1aedd106d5b"
   }
 }

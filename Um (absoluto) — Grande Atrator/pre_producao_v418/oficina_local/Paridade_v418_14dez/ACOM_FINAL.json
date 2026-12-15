@@ -54,7 +54,7 @@
   "unit": "F1.PARIDADE_CNF_418_14DEZ",
   "route": "kernel.paridade_cnf_v418_14dez",
   "deposit": {
-    "path": "C:\\Users\\rotol\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_195537_paridade_cnf_v418.md",
+    "path": "C:\\Users\\<usuario>\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_195537_paridade_cnf_v418.md",
     "sha256": "67012c6c04a183823e92e1f512325ea82d48443e16a39b4d765f6bbdea93e42f"
   }
 }

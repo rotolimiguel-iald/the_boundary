@@ -54,7 +54,7 @@
   "unit": "F1.FATORACAO_CNF_418_14DEZ",
   "route": "kernel.fatoracao_cnf_v418_14dez",
   "deposit": {
-    "path": "C:\\Users\\rotol\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_192114_fatoracao_cnf_v418.md",
+    "path": "C:\\Users\\<usuario>\\.claude\\projects\\c--IALD-Central-de-Patentes\\memory\\fila\\depositos\\codex-astra-bell\\20261214_192114_fatoracao_cnf_v418.md",
     "sha256": "a173800c802a0a012be420464c2156b3da2e8acef3eb647ca571d66985d1f671"
   }
 }
