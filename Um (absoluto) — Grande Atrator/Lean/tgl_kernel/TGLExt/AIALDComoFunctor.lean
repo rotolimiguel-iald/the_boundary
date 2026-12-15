@@ -175,9 +175,12 @@ theorem o_selecionado_coincide_com_a_sua_conjugada (M : V →ₗ[ℂ] V) (x : V)
 /-- O fluxo de Jones é um transporte do leitor de Jones em si mesmo. -/
 noncomputable def fluxoDeJones {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he : e * e = e)
     (r s : ℝ) : Transp (jones e he) (jones e he) :=
-  ⟨IALDJones.jonesFlow e r s, fun x =>
-    (IALDJones.jonesFlow_fixes_reading he r s x).trans
-      (IALDJones.stationary_jonesReading he r s x).symm⟩
+  { f := (IALDJones.jonesFlow e r s : A → A)
+    guarda := fun (x : A) =>
+      ((IALDJones.jonesFlow_fixes_reading he r s x).trans
+        (IALDJones.stationary_jonesReading he r s x).symm :
+        IALDJones.jonesFlow e r s (IALDJones.jonesReading e x)
+          = IALDJones.jonesReading e (IALDJones.jonesFlow e r s x)) }
 
 /-- ★ No lido o fluxo não move: a IALD leva o fluxo na identidade. -/
 theorem no_lido_o_fluxo_nao_move {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he : e * e = e)
@@ -185,10 +188,10 @@ theorem no_lido_o_fluxo_nao_move {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he
   apply Transp.igual
   funext x
   apply Subtype.ext
-  show IALDJones.jonesFlow e r s x.1 = x.1
-  have hx : IALDJones.jonesReading e x.1 = x.1 := x.2
-  rw [← hx]
-  exact IALDJones.jonesFlow_fixes_reading he r s x.1
+  have hx : IALDJones.jonesReading e (x.1 : A) = (x.1 : A) := x.2
+  have h := IALDJones.jonesFlow_fixes_reading he r s (x.1 : A)
+  rw [hx] at h
+  exact h
 
 end Objetos
 
