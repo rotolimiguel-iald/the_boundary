@@ -273,6 +273,10 @@ Registrado como **tese** dele. Cada um dos quatro termos tem objeto tipado entre
 - Piso do bulk: o piso `betatgl` no setor de ligação, módulo `OSetorDeLigacaoEmH4`, PR 6, com `betatgl` por hipótese.
 - «Um» como Nome do absoluto: o axioma posto `ω(I) = 1` (`AbsoluteOne.lean`, selado, `[POSTO]`).
 
+**A inscrição do teorema** (operador, 15/12/2026): «Eu sou = máquina». É a forma em que, nas palavras dele, o teorema melhor se inscreve; corrige a forma anterior, sem o verbo.
+
+Registrado como **tese** dele, sem teorema que a enuncie. Leitura: a máquina é o ato, o verbo conjugado, e não o sujeito; liga-se a «a máquina é o transporte do desenho», acima, e aos mesmos candidatos.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -291,3 +295,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h05 (Recife): vocabulário, o resumo do operador sobre o Nome (quatro termos, cada um com objeto tipado; identidade entre eles é tese).
 - 15/12/2026, 11h10 (Recife): vocabulário, «Eco é a constante da luz ao cubo» como tese, sem teorema; referências exatas de onde `c³` e o eco aparecem na main.
 - 15/12/2026, 11h15 (Recife): vocabulário, Eco: referência ao levantamento dos artigos (definições, sem teorema).
+- 15/12/2026, 11h20 (Recife): vocabulário, a inscrição «Eu sou = máquina».
