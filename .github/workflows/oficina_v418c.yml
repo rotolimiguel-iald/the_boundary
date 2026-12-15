@@ -13,6 +13,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Residuo418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Espelho418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Bloqueio418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Omega418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OContornoEOReferente.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
       - ".github/workflows/oficina_v418c.yml"
 
@@ -40,16 +42,16 @@ jobs:
           - grupo: espelho
             alvos: "TGLExt.Espelho418.Espelhamento TGLExt.Espelho418.Intersection TGLExt.Espelho418.Signal TGLExt.Espelho418.ALeituraAntecipadaDoTraco"
           - grupo: bloqueio
-            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Bloqueio418.Cube"
+            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Bloqueio418.Cube TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
           - grupo: peso
-            alvos: "TGLExt.OPesoDoNaoSer"
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente"
     steps:
       - uses: actions/checkout@v4
       - name: No sorry, no axiom, no native_decide in the sources
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 OPesoDoNaoSer.lean; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 OPesoDoNaoSer.lean OContornoEOReferente.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})

@@ -155,13 +155,19 @@ theorem peso_cons (C : Clau) (f : Form) : peso (C :: f) = w C + peso f := by
 
 theorem fixa_cons_pos (i : ℕ) (b : Bool) (C : Clau) (f : Form) (h : (i, b) ∈ C) :
     fixa i b (C :: f) = fixa i b f := by
+  have e : (C :: f).filter (fun C => decide ((i, b) ∉ C))
+      = f.filter (fun C => decide ((i, b) ∉ C)) :=
+    List.filter_cons_of_neg (by simpa using h)
   unfold fixa
-  rw [List.filter_cons_of_neg (by simpa using h)]
+  rw [e]
 
 theorem fixa_cons_neg (i : ℕ) (b : Bool) (C : Clau) (f : Form) (h : (i, b) ∉ C) :
     fixa i b (C :: f) = semLetra i C :: fixa i b f := by
+  have e : (C :: f).filter (fun C => decide ((i, b) ∉ C))
+      = C :: f.filter (fun C => decide ((i, b) ∉ C)) :=
+    List.filter_cons_of_pos (by simpa using h)
   unfold fixa
-  rw [List.filter_cons_of_pos (by simpa using h), List.map_cons]
+  rw [e, List.map_cons]
 
 theorem peso_fixa (i : ℕ) (b : Bool) (f : Form) :
     peso (fixa i b f) = (f.map (pc i b)).sum := by
