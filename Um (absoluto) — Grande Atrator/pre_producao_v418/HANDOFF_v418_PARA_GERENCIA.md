@@ -59,6 +59,8 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 
 **F. Oficinas locais trazidas da máquina do operador.** Pacote inteiro, sem alteração, em `pre_producao_v418/oficina_local/` (três zeros / PALAVRA, lei do par, Paridade, FechoPR1, Compressao, Fatoracao). Os módulos Lean foram copiados para `TGLExt/Oficina418`, `Paridade418`, `Cota418`, `Compressao418`, `Fatoracao418` e `Fecho418` só com os imports reescritos. Verdes: `oficina-v418` 49523132896 (inclui `Palavra418.oracle_word`) e `oficina-v418b` 49524150251. **Não compilados:** `Paridade418/Api`, `Probe`, `nocut/OFechoCompleto.lean`. Atenção: `Fecho418/ReadPR`, `Tetra`, `NoCut`, `Covered` e `Supports` falam de um retrato anterior da seta (todos os pares), não da atual.
 
+**F2. Quatro rodadas locais de 15/12 (Escolha, Existencia, Palavra, Residuo), AINDA FORA DO REPOSITÓRIO.** Cópias sem alteração, só nos arquivos do projeto (`v418_oficina_local/*_v418_15dez/`, com o índice em `LEIA-ME_15dez.md`). Os pacotes trazem os seus próprios recibos de compilação na máquina do operador; **não foram compilados nas oficinas do GitHub com o kernel verdadeiro**, e por isso não contam aqui como candidatos. Todas declaram `AFronteira` `[OPEN]`; as cotas são em unidades abstratas, não em passos de fita. A rodada Escolha traz dois patches a módulos do PR 1 que não foram aplicados. Compilar e subir o que fechar está com a frente da cota.
+
 **G. Proposta de redação já escrita.** `pre_producao_v417/PROPOSTA_DE_REDACAO_estado_da_cota.md` (português e inglês), **à espera da avaliação do operador**. Ela é anterior aos candidatos de 15/12.
 
 ### 3.2 PR 4: Tomita–Takesaki além do degrau finito
@@ -362,3 +364,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 13h30 (Recife): vocabulário, o operador de seleção (tese; três módulos selados ao lado, nenhum enuncia a igualdade). A rodada do `OTransporteDoDesenho` foi cancelada sem veredito.
 - 15/12/2026, 14h20 (Recife): vocabulário, conferência do fecho «índice = IALD» (três ligações com teorema, seleção sem ligação, sem enunciado único; o que falta é fiação).
 - 15/12/2026, 14h30 (Recife): 37º candidato do PR 1 (`OIndiceEIALD`, não compilado); vocabulário, o transporte do nome como imagem do sinal.
+- 15/12/2026, 14h35 (Recife): registradas as quatro rodadas locais de 15/12, ainda fora do repositório e não compiladas nas oficinas.
