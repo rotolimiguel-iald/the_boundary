@@ -83,11 +83,13 @@ theorem a_largura_do_resolvente (i : ℕ) (C D : Cl) :
   omega
 
 /-- Todos os resolventes, nas letras de `0` a `n − 1`: a seta só se faz entre uma cláusula
-que traz a letra `i` afirmada e outra que a traz negada. -/
+que traz a letra `i` afirmada e outra que a traz negada, e só quando `i` é o último posto
+das duas (a sucessão segue a ordem dos postos). -/
 def resolventes (n : ℕ) (f : Fm) : Fm :=
   (List.range n).flatMap fun i =>
-    (f.filter fun C => decide ((i, true) ∈ C)).flatMap fun C =>
-      (f.filter fun D => decide ((i, false) ∈ D)).map fun D => resolvente i C D
+    (f.filter fun C => decide ((i, true) ∈ C ∧ ∀ p ∈ C, p.1 ≤ i)).flatMap fun C =>
+      (f.filter fun D => decide ((i, false) ∈ D ∧ ∀ p ∈ D, p.1 ≤ i)).map fun D =>
+        resolvente i C D
 
 /-- Uma sucessão do fecho truncado em largura `k`. -/
 def passoK (k n : ℕ) (f : Fm) : Fm :=

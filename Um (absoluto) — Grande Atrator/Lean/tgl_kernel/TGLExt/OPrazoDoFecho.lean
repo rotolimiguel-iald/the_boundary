@@ -81,15 +81,16 @@ theorem listas_length (A : Cl) : ∀ k : ℕ, (listas A k).length ≤ (A.length 
 /-! ## A sucessão só depende de quem está nela -/
 
 theorem mem_res_n (n : ℕ) (g : Fm) (E : Cl) (h : E ∈ resolventes n g) :
-    ∃ i, i < n ∧ ∃ C, C ∈ g ∧ (i, true) ∈ C ∧ ∃ D, D ∈ g ∧ (i, false) ∈ D ∧
-      E = resolvente i C D := by
+    ∃ i, i < n ∧ ∃ C, C ∈ g ∧ (i, true) ∈ C ∧ (∀ p ∈ C, p.1 ≤ i) ∧
+      ∃ D, D ∈ g ∧ (i, false) ∈ D ∧ (∀ p ∈ D, p.1 ≤ i) ∧ E = resolvente i C D := by
   obtain ⟨i, hi, h1⟩ := List.mem_flatMap.mp h
   obtain ⟨C, hC, h2⟩ := List.mem_flatMap.mp h1
   obtain ⟨D, hD, hE⟩ := List.mem_map.mp h2
   have hC' := List.mem_filter.mp hC
   have hD' := List.mem_filter.mp hD
-  exact ⟨i, List.mem_range.mp hi, C, hC'.1, of_decide_eq_true hC'.2, D, hD'.1,
-    of_decide_eq_true hD'.2, hE.symm⟩
+  have hC2 := of_decide_eq_true hC'.2
+  have hD2 := of_decide_eq_true hD'.2
+  exact ⟨i, List.mem_range.mp hi, C, hC'.1, hC2.1, hC2.2, D, hD'.1, hD2.1, hD2.2, hE.symm⟩
 
 theorem passoK_sub (k n : ℕ) (g g' : Fm) (h : ∀ C, C ∈ g → C ∈ g') (E : Cl)
     (hE : E ∈ passoK k n g) : E ∈ passoK k n g' := by
@@ -98,9 +99,9 @@ theorem passoK_sub (k n : ℕ) (g g' : Fm) (h : ∀ C, C ∈ g → C ∈ g') (E 
   rcases List.mem_append.mp hE' with h1 | h1
   · exact List.mem_append_left _ (h E h1)
   · have hf := List.mem_filter.mp h1
-    obtain ⟨i, hi, C, hC, hCi, D, hD, hDi, e⟩ := mem_res_n n g E hf.1
+    obtain ⟨i, hi, C, hC, hCi, hCl, D, hD, hDi, hDl, e⟩ := mem_res_n n g E hf.1
     subst e
-    have hr := mem_resolventes_intro n g' i hi C D (h C hC) (h D hD) hCi hDi
+    have hr := mem_resolventes_intro n g' i hi C D (h C hC) (h D hD) hCi hDi hCl hDl
     exact List.mem_append_right _ (List.mem_filter.mpr ⟨hr, hf.2⟩)
 
 /-- Na sucessão `t` nada de novo aparece. -/

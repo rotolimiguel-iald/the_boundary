@@ -86,7 +86,7 @@ theorem no_triangulo_aberto_o_truncamento_nao_corta (n : ℕ) (f : Fm)
     (hw : ∀ C ∈ f, C.length ≤ 2) :
     ∀ t : ℕ, ∀ E ∈ resolventes n (sucK 2 n t f), E.length ≤ 2 := by
   intro t E hE
-  obtain ⟨i, _, C, hC, hCi, D, hD, hDi, e⟩ := mem_res_n n (sucK 2 n t f) E hE
+  obtain ⟨i, _, C, hC, hCi, _, D, hD, hDi, _, e⟩ := mem_res_n n (sucK 2 n t f) E hE
   have hl := dois_lados_na_sucessao n f hw t
   rw [e]
   exact a_seta_de_dois_lados_tem_dois_lados i C D (hl C hC) (hl D hD) hCi hDi
