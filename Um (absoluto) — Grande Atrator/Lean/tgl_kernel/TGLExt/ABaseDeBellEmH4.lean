@@ -132,16 +132,21 @@ def sg (s : Bool) : ℂ := if s then -1 else 1
 noncomputable def bell (i : Bool × Bool) : H4 :=
   r • (ket (false, i.1) + sg i.2 • ket (true, !i.1))
 
+theorem inner_comb (k1 k2 k3 k4 : H4) (a b : ℂ) :
+    ⟪r • (k1 + a • k2), r • (k3 + b • k4)⟫_ℂ
+      = r * r * (⟪k1, k3⟫_ℂ + b * ⟪k1, k4⟫_ℂ + conj a * ⟪k2, k3⟫_ℂ
+          + conj a * b * ⟪k2, k4⟫_ℂ) := by
+  simp only [inner_add_left, inner_add_right, inner_smul_left, inner_smul_right, conj_r]
+  ring
+
 theorem o_produto_dos_bell (i j : Bool × Bool) :
     ⟪bell i, bell j⟫_ℂ = if i = j then (1 : ℂ) else 0 := by
-  have h2 : r * (r * (1 + 1)) = 1 := by
-    have := r_mul_r
-    linear_combination 2 * this
   rcases i with ⟨c, s⟩
   rcases j with ⟨c', s'⟩
-  cases c <;> cases s <;> cases c' <;> cases s' <;>
-    simp [bell, sg, inner_add_left, inner_add_right, inner_smul_left, inner_smul_right,
-      o_produto_dos_estados, conj_r, h2]
+  unfold bell
+  rw [inner_comb]
+  simp only [o_produto_dos_estados]
+  cases c <;> cases s <;> cases c' <;> cases s' <;> simp [sg, r_mul_r] <;> norm_num
 
 /-- ★ A base de Bell é ortonormal. -/
 theorem a_base_de_bell_e_ortonormal : Orthonormal ℂ bell :=
@@ -188,8 +193,8 @@ theorem o_bell_e_lido_pela_paridade_e_pelo_espelho (i : Bool × Bool) :
     paridade (bell i) = eP i • bell i ∧ espelho (bell i) = sg i.2 • bell i := by
   rcases i with ⟨c, s⟩
   refine ⟨?_, ?_⟩
-  · have h := fun p => (os_kets_sao_autovetores p).2.2
-    cases c <;> simp [bell, eP, map_add, map_smul, h, par, sL, sV, smul_comm]
+  · ext ⟨a, b⟩
+    cases c <;> cases a <;> cases b <;> simp [bell, eP, paridade, par, sL, sV, ket] <;> try ring
   · cases c <;> cases s <;>
       simp [bell, sg, map_add, map_smul, o_espelho_no_ket, add_comm]
 
