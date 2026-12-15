@@ -52,7 +52,7 @@ jobs:
             echo "import TGLExt.OLeitorAosParesEOPsibit"
             echo "import TGLExt.OPsibitDaOrbitaEmH4"
             echo "import TGLExt.OPassoEOLindblad"
-            echo "import TGLExt.OGravitonDoKernelNoAtrator TGLExt.OTracoDosBlocosDisjuntos"
+            echo "import TGLExt.OGravitonDoKernelNoAtrator"
             for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4 OPassoEOLindblad OGravitonDoKernelNoAtrator OTracoDosBlocosDisjuntos; do
               grep -oE "^theorem [A-Za-z0-9_'.]+" "TGLExt/$m.lean" | awk -v m="$m" '{print "#print axioms TGLExt." m "." $2}'
             done
