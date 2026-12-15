@@ -186,7 +186,7 @@ theorem diag_sim (s : Bool × Bool → ℤ) (x y : H4) :
     ⟪diag s x, y⟫_ℂ = ⟪x, diag s y⟫_ℂ := by
   simp only [PiLp.inner_apply, diag_apply]
   refine Finset.sum_congr rfl fun p _ => ?_
-  simp [mul_left_comm, mul_comm]
+  first | (simp; done) | (simp; ring)
 
 /-- ★ A paridade é uma involução autoadjunta: `P² = 1` e `⟪P x, y⟫ = ⟪x, P y⟫`. -/
 theorem a_paridade_e_involucao_autoadjunta :
@@ -278,7 +278,8 @@ theorem o_operador_da_palavra_atinge_os_quatro (p : Bool × Bool) :
   refine ⟨if a then -1 else 1, if b then 1 else -1, ?_, ?_, ?_⟩
   · cases a <;> simp
   · cases b <;> simp
-  · cases a <;> cases b <;> simp [W, bits]
+  · have h1 : ¬ ((1 : ℝ) < 0) := by norm_num
+    cases a <;> cases b <;> simp [W, bits, h1]
 
 /-! ## 6. A fixação do Verbo à Palavra -/
 
@@ -308,9 +309,10 @@ theorem a_fixacao_guarda_a_palavra_e_a_paridade (betatgl g : ℝ) (h0 : 0 < beta
     · simp only [recon]; push_cast
       constructor
       · intro h
+        exfalso
         have : 0 < g ^ 2 * (1 + betatgl * (q : ℝ)) := mul_pos hg2 hq'
         nlinarith
-      · intro h; omega
+      · intro h; exact absurd h (by decide)
   refine ⟨key s pi hs hp, ?_⟩
   intro h
   have hss : s = s' := by
