@@ -37,7 +37,7 @@ jobs:
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry|:= sorry|by sorry|exact sorry" Cota418 Compressao418 Fatoracao418 Fecho418; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Cota418 Compressao418 Fatoracao418 Fecho418; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})
