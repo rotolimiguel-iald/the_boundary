@@ -70,8 +70,8 @@ theorem a_clausula_de_janela_e_curta (w : ℕ) :
       have hnd2 : ((p0 :: T).map fun q : ℕ × Bool => (q.1 + w - (p0.1 + 1), q.2)).Nodup := by
         apply List.Nodup.map_on _ hnd
         intro x hx y hy hxy
-        have h1 : x.1 + w - (p0.1 + 1) = y.1 + w - (p0.1 + 1) := congrArg Prod.fst hxy
-        have h2 : x.2 = y.2 := congrArg Prod.snd hxy
+        have h1 : x.1 + w - (p0.1 + 1) = y.1 + w - (p0.1 + 1) := (Prod.mk.inj hxy).1
+        have h2 : x.2 = y.2 := (Prod.mk.inj hxy).2
         have hx0 := hj x hx p0 hmem0
         have hy0 := hj y hy p0 hmem0
         have h3 : x.1 = y.1 := by omega
@@ -81,6 +81,7 @@ theorem a_clausula_de_janela_e_curta (w : ℕ) :
         intro r hr
         obtain ⟨q, hq, e⟩ := List.mem_map.mp hr
         have hq0 := hj p0 hmem0 q hq
+        have hpp := hj p0 hmem0 p0 hmem0
         have hlt : q.1 + w - (p0.1 + 1) < 2 * w := by omega
         have hm := mem_lits (2 * w) (q.1 + w - (p0.1 + 1)) q.2 hlt
         rw [← e]
