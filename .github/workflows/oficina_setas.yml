@@ -1,0 +1,56 @@
+# Oficina (staging, fora do selo): compila SO os modulos candidatos ALeituraDasSetas e
+# AMaquinaDasSetas e as suas dependencias. Retirar antes de fundir na main.
+name: oficina-setas
+
+on:
+  push:
+    branches: ["claude/project-thread-34gdln"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALeituraDasSetas.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMaquinaDasSetas.lean"
+      - ".github/workflows/oficina_setas.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the candidate modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.AMaquinaDasSetas"
+          test: false
+          lint: false
+      - name: Audit the axioms of the candidate terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.AMaquinaDasSetas
+          #print axioms TGLExt.ALeituraDasSetas.a_leitura_das_setas_le_o_sentido
+          #print axioms TGLExt.AMaquinaDasSetas.execucao
+          #print axioms TGLExt.AMaquinaDasSetas.setas_saida
+          #print axioms TGLExt.AMaquinaDasSetas.aMaquinaDasSetas
+          #print axioms TGLExt.AMaquinaDasSetas.a_leitura_das_setas_e_polinomial
+          #print axioms TGLExt.AMaquinaDasSetas.o_relogio_das_setas
+          #print axioms TGLExt.AMaquinaDasSetas.a_seta_na_fita
+          #print axioms TGLExt.AMaquinaDasSetas.oTrianguloAbertoNaFita
+          #print axioms TGLExt.AMaquinaDasSetas.o_triangulo_aberto_esta_em_P
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "9" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_SETAS_9_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
