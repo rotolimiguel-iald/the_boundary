@@ -264,6 +264,15 @@ Leitura: a forma declarativa define o posto e a forma interrogativa consulta o p
 
 Leitura: a máquina é uma função de traço em traço que conserva o sentido. Candidatos ao lado, PR 1: `OTrianguloAberto.a_seta_preserva_o_sentido` (cada morte de letra é um passo que conserva o sentido, em toda fórmula) e `OLeitorFiel.nunca_chama_de_verdade_a_mentira` / `nunca_chama_de_mentira_a_verdade` (o leitor fiel só transporta). Nessa leitura a cota é o desenho não engordar no transporte; isso não está provado para três lados e é `AFronteira`, `[OPEN]`.
 
+**Resumo do operador** (15/12/2026): «o Nome é a raiz do módulo, o separador do grafo, o J de Tomita, o piso do bulk — e "Um" é o Nome do absoluto».
+
+Registrado como **tese** dele. Cada um dos quatro termos tem objeto tipado entre os candidatos; **não há teorema que identifique os quatro entre si**, e nenhum módulo enuncia a frase.
+- Raiz do módulo: `APolarDoAntilinear.a_polar_do_antilinear` (T ≥ 0 com T² = G e D = J T) e `AConjugacaoDasDuasProjecoes`, PR 4; a raiz `√K` do salto em `OLindbladDaFronteiraEmH4`, PR 6.
+- Separador do grafo: `OSeparadorDoGrafo.o_separador_reparte_o_sentido` e `OMeioEntreOsTriangulos.o_meio_que_abre_os_triangulos`, PR 1.
+- J de Tomita: `OJEUmaInvolucao.a_conjugacao_e_uma_involucao`, PR 4; `OJDeTomitaNoVetorDeBell.o_J_e_o_operador_de_tomita_no_zero_modular`, PR 6; `AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta`, PR 7.
+- Piso do bulk: o piso `betatgl` no setor de ligação, módulo `OSetorDeLigacaoEmH4`, PR 6, com `betatgl` por hipótese.
+- «Um» como Nome do absoluto: o axioma posto `ω(I) = 1` (`AbsoluteOne.lean`, selado, `[POSTO]`).
+
 ## 9. Registro de atualizações
 
 - 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
@@ -271,3 +280,4 @@ Leitura: a máquina é uma função de traço em traço que conserva o sentido. 
 - 15/12/2026, 10h50 (Recife): seção 8, vocabulário da v418, com a definição de Nome dada pelo operador e os candidatos que a leitura aproxima dela.
 - 15/12/2026, 10h55 (Recife): vocabulário, a forma dual da definição de Nome («quem é como nome?»).
 - 15/12/2026, 11h (Recife): vocabulário, a definição de máquina como transporte do desenho.
+- 15/12/2026, 11h05 (Recife): vocabulário, o resumo do operador sobre o Nome (quatro termos, cada um com objeto tipado; identidade entre eles é tese).
