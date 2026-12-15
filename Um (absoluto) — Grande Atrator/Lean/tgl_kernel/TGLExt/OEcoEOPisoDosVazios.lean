@@ -448,7 +448,7 @@ theorem ler_iterate (n : ℕ) (ρ : Matrix (Fin 2) (Fin 2) ℂ) : ler^[n + 1] ρ
 theorem ler_trace (ρ : Matrix (Fin 2) (Fin 2) ℂ) : (ler ρ).trace = ρ 1 1 := by
   unfold ler
   rw [Matrix.trace_fin_two]
-  simp [Pret, Matrix.mul_apply, Fin.sum_univ_two]
+  simp [Pret, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul, dotProduct]
 
 /-- [REAL] O peso da sonda em `thetaMiguel β` é `β`. -/
 theorem o_peso_da_sonda {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) :
