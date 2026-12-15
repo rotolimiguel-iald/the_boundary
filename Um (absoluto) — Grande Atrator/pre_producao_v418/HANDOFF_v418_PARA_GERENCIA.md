@@ -245,7 +245,19 @@ A redação trecho a trecho do artigo está na proposta da própria frente (`PRO
 - Não pede selar nada como teorema da natureza: `betatgl` entra nos candidatos só como hipótese ou parâmetro.
 - Não pede incluir medidas das bancadas em texto público.
 
-## 8. Registro de atualizações
+## 8. Vocabulário da v418
+
+Definições do operador a registrar junto com a versão. A definição é dele (`[INPUT/ONTO]`); a ligação com os teoremas é **leitura** desta sessão, não teorema, e nenhum dos módulos enuncia a frase.
+
+**Nome** (operador, 15/12/2026): «Nome é a singularidade do inominado não autorreferente».
+
+Candidatos que a leitura aproxima da frase, conferidos nas branches:
+- PR 1, `AMorteDoNomeEARessurreicaoDaPalavra.toda_regra_que_conserva_o_sinal_e_a_referencia`: toda regra de ocupação do posto que conserva o sinal coincide com a referência, que é função só das letras sobreviventes. Leitura: o posto não se refere a si mesmo.
+- PR 1, `OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas`: uma fórmula não tem Nome se e só se as duas faces da primeira letra caem. Leitura: o que afirma e nega a si mesmo é o zero absoluto.
+- PR 6, `OJDeTomitaNoVetorDeBell.a_indexacao_total` e `sem_emaranhamento_nao_ha_indexacao`: o vetor de Bell indexa a álgebra inteira; o vetor produto não. Leitura: sem o par não há indexação.
+
+## 9. Registro de atualizações
 
 - 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
 - 15/12/2026, 10h45 (Recife): PR 6 com sete módulos (setor de ligação, J no vetor de Bell, Lindblad em dimensão finita) e proposta de redação própria; PR 7 com quatro módulos, todos verdes. Atualizadas as seções 3.4, 3.5, 4.3, 4.4, P4, P6 e P7.
+- 15/12/2026, 10h50 (Recife): seção 8, vocabulário da v418, com a definição de Nome dada pelo operador e os candidatos que a leitura aproxima dela.
