@@ -12,6 +12,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PalavraCNF418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Residuo418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Espelho418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Bloqueio418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
       - ".github/workflows/oficina_v418c.yml"
 
@@ -38,6 +39,8 @@ jobs:
             alvos: "TGLExt.Residuo418.ActualSteps TGLExt.Residuo418.Basin TGLExt.Residuo418.Cases TGLExt.Residuo418.ClockStar TGLExt.Residuo418.Cut TGLExt.Residuo418.Diagonal TGLExt.Residuo418.Fee TGLExt.Residuo418.Fold TGLExt.Residuo418.Guard TGLExt.Residuo418.Join TGLExt.Residuo418.Limit TGLExt.Residuo418.Meeting TGLExt.Residuo418.Mirror TGLExt.Residuo418.NoTable TGLExt.Residuo418.Orient TGLExt.Residuo418.Pair TGLExt.Residuo418.Peel TGLExt.Residuo418.Projected TGLExt.Residuo418.Quick TGLExt.Residuo418.Reader TGLExt.Residuo418.Returns TGLExt.Residuo418.Schedule TGLExt.Residuo418.Space TGLExt.Residuo418.Stable TGLExt.Residuo418.Tail TGLExt.Residuo418.Two "
           - grupo: espelho
             alvos: "TGLExt.Espelho418.Espelhamento TGLExt.Espelho418.Intersection TGLExt.Espelho418.Signal TGLExt.Espelho418.ALeituraAntecipadaDoTraco"
+          - grupo: bloqueio
+            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Bloqueio418.Cube"
           - grupo: peso
             alvos: "TGLExt.OPesoDoNaoSer"
     steps:
@@ -46,7 +49,7 @@ jobs:
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 OPesoDoNaoSer.lean; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 OPesoDoNaoSer.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})
