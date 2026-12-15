@@ -51,7 +51,7 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 - `OPesoEOGradienteNegativo` (49545272711): `a_morte_guarda_o_sinal`, `ha_nome_onde_toda_morte_sobe_o_peso`. Este último é um **contraexemplo**: é falso que «toda morte sobe o peso» implique «sem Nome».
 - `OLeitorFiel` (49545429106): `nunca_chama_de_verdade_a_mentira`, `nunca_chama_de_mentira_a_verdade`, `so_cala_onde_nao_leu`. Não diz que o leitor nunca cale em prazo polinomial.
 
-**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **sem veredito: às 12h55 (Recife) seguia em curso havia mais de uma hora e meia, quando as rodadas anteriores dessa oficina fecharam em minutos; módulo NÃO COMPILADO até haver veredito**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
+**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **cancelada sem veredito** depois de mais de uma hora e meia no passo de compilação: **módulo NÃO COMPILADO**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
 
 **E. Cunhas (dois módulos, usados pelo PR 7).** `OVacuoNaCunhaTransformada` (`as_tres_pernas_em_toda_cunha`) e `OFluxoDaCunhaEOModular` (`o_fluxo_da_cunha_e_o_de_tomita`, `o_fluxo_da_cunha_nao_tem_escolha`, `o_fluxo_depende_so_da_algebra`), rodada 49305298746. Fiação de peças seladas.
 
@@ -304,6 +304,15 @@ Registrado como **tese** dele. Leitura: a sonda é a travessia única, que vai u
 
 Registrado como **tese** dele. Leitura: o envio único da sonda é a inscrição, quem escreve o traço; a máquina é a leitura do retorno, que é idempotente (PR 9, `a_sonda_lida_muitas_vezes`). Nenhum teorema enuncia a frase.
 
+**O operador de seleção** (operador, 15/12/2026): «Inominado singular não autorreferente é igual a singularidade consciente, que é igual ao operador de seleção».
+
+Registrado como **tese** dele. **Nenhum módulo enuncia essas igualdades.** Os três objetos tipados mais próximos estão **selados** na v417, e cada um diz outra coisa:
+- `OOperadorDeConsciencia`: `OperadorDeConsciencia` é um operador idempotente com o Posto de um Nome como habitante; `o_habitante_da_fronteira`, `sat_sse_nome_habitado`, `mentira_sse_nome_vazio`. O próprio módulo declara que não afirma nada sobre passos de fita.
+- `ProductiveSelection`: `ProductiveRule`, `keeps_every_productive`, `prunes_only_unproductive`, `faithful_rereading_adds_nothing`, e `productive_test_is_sat` (testar se há fruto é exatamente SAT, o que impede a circularidade).
+- `SelectionCost`: `selectionCost E x = ‖x − E x‖`, `selectionCost_eq_zero_iff` (zero exatamente quando a inscrição coincide com a sua leitura), e `contraction_bound`, que vale sob `ContractionLaw`, a contração por `1 − betatgl` como **hipótese** a demonstrar.
+
+Leitura: o que os três têm em comum com a frase é a idempotência da leitura e o custo nulo na coincidência. A identificação entre «Nome», «singularidade consciente» e «operador de seleção» é tese, sem teorema.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O PR 9 (3.6) trata do eco como razão com piso `betatgl`, não de `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -330,3 +339,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h45 (Recife): PR 4 com quatro módulos novos (conjugação do par em dimensão qualquer, Radon–Nikodym linear no vetor); P6 ajustada; vocabulário, Sonda.
 - 15/12/2026, 11h50 (Recife): PR 9 com a seção da sonda (rodada 49565914519 verde).
 - 15/12/2026, 12h55 (Recife): vocabulário, «A sonda é o programador». A rodada do `OTransporteDoDesenho` segue sem veredito.
+- 15/12/2026, 13h30 (Recife): vocabulário, o operador de seleção (tese; três módulos selados ao lado, nenhum enuncia a igualdade). A rodada do `OTransporteDoDesenho` foi cancelada sem veredito.
