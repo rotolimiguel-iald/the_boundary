@@ -60,7 +60,13 @@ theorem o_corte_fatora_pelo_leitor (F : X → Y → Bool) (afterLeft : X → S)
     (finish : S → Y → Bool) (correct : ∀ u v, finish (afterLeft u) v = F u v) :
     matrizDoCorte F = entrada afterLeft * matrizDoCorte finish := by
   ext u v
-  simp [matrizDoCorte, entrada, Matrix.mul_apply, correct]
+  simp only [matrizDoCorte, entrada, Matrix.mul_apply, Matrix.of_apply]
+  rw [Finset.sum_eq_single (afterLeft u)]
+  · simp [correct]
+  · intro s _ hs
+    simp [Ne.symm hs]
+  · intro h
+    exact absurd (Finset.mem_univ _) h
 
 /-- ★ O LEITOR PAGA O POSTO: para todo sinal e todo leitor correto de ordem fixa, o posto da
     matriz do corte é no máximo o número de estados do leitor. -/
@@ -145,8 +151,10 @@ theorem o_posto_e_relativo_ao_corte :
         2 ^ (Fintype.card I₁ + Fintype.card I₂) ∧
       (matrizDoCorte (igualPares (I₁ := I₁) (I₂ := I₂))).rank ≤ 1 := by
   constructor
-  · have h := o_posto_da_igualdade (X := I₁ ⊕ I₂ → Bool)
-    simpa [igualPalavras] using h
+  · have e : (igualPalavras (I₁ := I₁) (I₂ := I₂)) = fun u v => decide (u = v) := rfl
+    have h := o_posto_da_igualdade (X := I₁ ⊕ I₂ → Bool)
+    rw [e]
+    simpa using h
   · exact o_sinal_produto_tem_posto_um _ _
 
 end DoisCortes
