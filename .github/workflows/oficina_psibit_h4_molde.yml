@@ -63,7 +63,7 @@ jobs:
           sed -i 's/^          //' /tmp/stub/TGLExt/*.lean
           LP=$(lake env printenv LEAN_PATH)
           for m in CorrelacoesDistintas Psibit; do
-            LEAN_PATH="$LP" lean -o /tmp/stub/build/TGLExt/$m.olean /tmp/stub/TGLExt/$m.lean
+            LEAN_PATH="$LP" lean --root=/tmp/stub -o /tmp/stub/build/TGLExt/$m.olean /tmp/stub/TGLExt/$m.lean
           done
           rc=0
           for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4; do
