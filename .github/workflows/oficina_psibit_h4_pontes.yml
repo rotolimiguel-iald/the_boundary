@@ -9,6 +9,10 @@ on:
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OLeitorAosParesEOPsibit.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitDaOrbitaEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPassoEOLindblad.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGravitonDoKernelNoAtrator.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGravitonEAImagemDaLeitura.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSemigrupoDeLindbladDaFronteira.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParidadeDoPsibitEmH4.lean"
       - ".github/workflows/oficina_psibit_h4_pontes.yml"
 
@@ -29,14 +33,14 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OLeitorAosParesEOPsibit TGLExt.OPsibitDaOrbitaEmH4"
+          build-args: "TGLExt.OLeitorAosParesEOPsibit TGLExt.OPsibitDaOrbitaEmH4 TGLExt.OPassoEOLindblad TGLExt.OGravitonDoKernelNoAtrator"
           test: false
           lint: false
       - name: No sorry, no axiom, no native_decide in the sources
         shell: bash
         run: |
           cd "$KERNEL/TGLExt"
-          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" OLeitorAosParesEOPsibit.lean OPsibitDaOrbitaEmH4.lean | grep -v "Sem sorry, sem axiom"; then
+          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" OLeitorAosParesEOPsibit.lean OPsibitDaOrbitaEmH4.lean OPassoEOLindblad.lean OGravitonDoKernelNoAtrator.lean | grep -v "Sem sorry, sem axiom"; then
             echo "VERDICT: FAIL (source filter)"; exit 1
           fi
       - name: Audit the axioms of every theorem of the bridge modules
@@ -46,7 +50,9 @@ jobs:
           {
             echo "import TGLExt.OLeitorAosParesEOPsibit"
             echo "import TGLExt.OPsibitDaOrbitaEmH4"
-            for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4; do
+            echo "import TGLExt.OPassoEOLindblad"
+            echo "import TGLExt.OGravitonDoKernelNoAtrator"
+            for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4 OPassoEOLindblad OGravitonDoKernelNoAtrator; do
               grep -oE "^theorem [A-Za-z0-9_'.]+" "TGLExt/$m.lean" | awk -v m="$m" '{print "#print axioms TGLExt." m "." $2}'
             done
           } > OficinaAudit.lean
