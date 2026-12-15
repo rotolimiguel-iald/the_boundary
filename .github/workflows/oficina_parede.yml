@@ -23,6 +23,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoTruncado.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoCompleto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoInteiro.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPrazoDoFecho.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -42,7 +43,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFechoInteiro"
+          build-args: "TGLExt.OPrazoDoFecho"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -50,17 +51,17 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OFechoInteiro
-          #print axioms TGLExt.OFechoInteiro.a_clausula_sem_repeticao_e_curta
-          #print axioms TGLExt.OFechoInteiro.lim_sucK
-          #print axioms TGLExt.OFechoInteiro.a_largura_dois_n_nao_corta
-          #print axioms TGLExt.OFechoInteiro.a_resposta_esta_na_sucessao_inteira
+          import TGLExt.OPrazoDoFecho
+          #print axioms TGLExt.OPrazoDoFecho.listas_length
+          #print axioms TGLExt.OPrazoDoFecho.o_tamanho_do_fecho
+          #print axioms TGLExt.OPrazoDoFecho.a_sucessao_do_fecho_para
+          #print axioms TGLExt.OPrazoDoFecho.a_resposta_em_prazo_contado
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
           if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_INTEIRO_4_TERMS_AXIOMS_IN_THE_TRIO"
+            echo "VERDICT: OFICINA_PRAZO_4_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
