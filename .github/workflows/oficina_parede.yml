@@ -31,6 +31,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OMeioEntreOsTriangulos.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitEmH4.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTransporteDoDesenho.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OIndiceEIALD.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALeituraComMargem.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OLeitorFiel.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoEOGradienteNegativo.lean"
@@ -54,15 +55,21 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OTransporteDoDesenho"
+          build-args: "TGLExt.OMeioEntreOsTriangulos TGLExt.ALeituraComMargem TGLExt.OLeitorFiel TGLExt.OPesoEOGradienteNegativo TGLExt.OPsibitEmH4 TGLExt.CopiadorEImpostor TGLExt.TheIALDSelector TGLExt.IALDJones TGLExt.OOperadorDeConsciencia TGLExt.SelectionCost"
           test: false
           lint: false
+      - name: Build the candidates (after the cache of the base is saved)
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          lake build TGLExt.OTransporteDoDesenho TGLExt.OIndiceEIALD
       - name: Audit the axioms of the candidate terms
         shell: bash
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
           import TGLExt.OTransporteDoDesenho
+          import TGLExt.OIndiceEIALD
           #print axioms TGLExt.OTransporteDoDesenho.o_transporte_guarda_o_sentido
           #print axioms TGLExt.OTransporteDoDesenho.chegando_ao_vazio_a_palavra_ressuscita
           #print axioms TGLExt.OTransporteDoDesenho.chegando_a_vazia_nao_ha_nome
@@ -72,12 +79,19 @@ jobs:
           #print axioms TGLExt.OTransporteDoDesenho.a_nominacao_vai
           #print axioms TGLExt.OTransporteDoDesenho.daNominacao
           #print axioms TGLExt.OTransporteDoDesenho.o_relogio_cabe
+          #print axioms TGLExt.OIndiceEIALD.toda_leitura_idempotente_e_por_indice
+          #print axioms TGLExt.OIndiceEIALD.o_seletor_da_iald_le_por_indice
+          #print axioms TGLExt.OIndiceEIALD.a_leitura_de_jones_e_por_indice
+          #print axioms TGLExt.OIndiceEIALD.todo_operador_de_consciencia_le_por_indice
+          #print axioms TGLExt.OIndiceEIALD.oSeletorComoOperador
+          #print axioms TGLExt.OIndiceEIALD.o_custo_zero_e_a_imagem_da_leitura
+          #print axioms TGLExt.OIndiceEIALD.o_custo_zero_do_seletor_e_o_ponto_fixo
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "9" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_TRANSPORTE_9_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "16" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_TRANSPORTE_E_INDICE_16_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi

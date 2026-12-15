@@ -172,7 +172,9 @@ def relogio (cadeia : List Fm) : ℕ := (cadeia.map List.length).sum
 
 theorem o_relogio_cabe (P : ℕ) : ∀ cadeia : List Fm, (∀ g ∈ cadeia, g.length ≤ P) →
     relogio cadeia ≤ cadeia.length * P
-  | [], _ => Nat.le_refl 0
+  | [], _ => by
+      show 0 ≤ _
+      exact Nat.zero_le _
   | g :: resto, h => by
       have ih := o_relogio_cabe P resto (fun g' hg' => h g' (List.mem_cons_of_mem _ hg'))
       have h0 := h g List.mem_cons_self
