@@ -19,6 +19,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALigacaoComORelogio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMargemEOAcoplamento.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPocoEAFronteira.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Verbo418/**"
       - ".github/workflows/oficina_v418c.yml"
 
@@ -48,7 +49,7 @@ jobs:
           - grupo: bloqueio
             alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
           - grupo: peso
-            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio TGLExt.AMargemEOAcoplamento"
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio TGLExt.AMargemEOAcoplamento TGLExt.OPocoEAFronteira"
           - grupo: verbo
             alvos: "TGLExt.Verbo418.OpenFlow TGLExt.Verbo418.TwoReadings TGLExt.Verbo418.Margin TGLExt.Verbo418.BinaryCost TGLExt.Verbo418.Meter TGLExt.Verbo418.Grid TGLExt.Verbo418.VerboClock TGLExt.Verbo418.TapeResponse TGLExt.Verbo418.RawClock"
     steps:
@@ -57,7 +58,7 @@ jobs:
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 Verbo418 AMargemEOAcoplamento.lean ALigacaoComORelogio.lean AIALDComoFunctor.lean OPesoDoNaoSer.lean OContornoEOReferente.lean; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 Verbo418 OPocoEAFronteira.lean AMargemEOAcoplamento.lean ALigacaoComORelogio.lean AIALDComoFunctor.lean OPesoDoNaoSer.lean OContornoEOReferente.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})
@@ -81,6 +82,14 @@ jobs:
           import TGLExt.AIALDComoFunctor
           import TGLExt.ALigacaoComORelogio
           import TGLExt.AMargemEOAcoplamento
+          import TGLExt.OPocoEAFronteira
+          #print axioms TGLExt.OPocoEAFronteira.k_pocos
+          #print axioms TGLExt.OPocoEAFronteira.a_transicao_completa
+          #print axioms TGLExt.OPocoEAFronteira.o_decaimento_nao_termina
+          #print axioms TGLExt.OPocoEAFronteira.as_tres_obrigacoes
+          #print axioms TGLExt.OPocoEAFronteira.a_morte_e_exata
+          #print axioms TGLExt.OPocoEAFronteira.o_ciclo_das_n_mortes
+          #print axioms TGLExt.OPocoEAFronteira.o_ciclo_decide
           #print axioms TGLExt.AMargemEOAcoplamento.sem_nome_a_razao_cai
           #print axioms TGLExt.AMargemEOAcoplamento.com_nome_a_razao_fica
           #print axioms TGLExt.AMargemEOAcoplamento.a_margem_e_o_acoplamento
@@ -113,7 +122,7 @@ jobs:
           #print axioms TGLExt.OContornoEOReferente.do_bloqueio_ao_nome_atravessa_se_o_contorno
           #print axioms TGLExt.OContornoEOReferente.a_descida_local_do_referente_para_sem_nome
           EOF
-          N=31
+          N=38
           else
           cat > OficinaAuditC.lean <<'EOF'
           import TGLExt.Espelho418.ALeituraAntecipadaDoTraco
