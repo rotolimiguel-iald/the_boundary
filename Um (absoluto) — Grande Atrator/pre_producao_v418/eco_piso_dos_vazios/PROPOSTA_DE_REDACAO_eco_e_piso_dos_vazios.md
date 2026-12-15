@@ -94,6 +94,30 @@ Fala do operador: «Somente se algo tentou sair, porque é o estado super satura
 
 ---
 
+## E. A sonda (acréscimo de 15/12/2026, depois da fala do operador)
+
+Fala do operador: «o código originário da máquina é buscar, ou seja, sonda.»
+
+### Português
+
+1. A sonda é um envio pela fronteira seguido da leitura do canal de retorno.
+2. Ler o retorno é uma projeção, e projeção é idempotente: reler não muda nada (teorema `ler_idem`).
+3. Por isso a sonda lida muitas vezes devolve sempre o mesmo peso, `betatgl` (teorema `a_sonda_lida_muitas_vezes`).
+4. O peso `betatgl` elevado a `n` só aparece quando o retorno é reenviado pela fronteira; o ricochete é reenvio, não releitura.
+5. Que a sonda faça um só envio é definição, não teorema: a unicidade da travessia passou da hipótese para a definição de máquina, não foi derivada.
+6. Continua hipótese: que a evacuação de um vazio seja uma sonda, que o canal seja a matriz-S em `thetaMiguel`, e que a densidade se leia como peso desse canal.
+
+### English
+
+1. The probe is one send through the boundary followed by the reading of the return channel.
+2. Reading the return is a projection, and a projection is idempotent: reading again changes nothing (theorem `ler_idem`).
+3. That is why the probe read many times always returns the same weight, `betatgl` (theorem `a_sonda_lida_muitas_vezes`).
+4. The weight `betatgl` raised to `n` appears only when the return is sent again through the boundary; the rebound is a re-send, not a re-reading.
+5. That the probe makes a single send is a definition, not a theorem: the uniqueness of the crossing moved from the hypothesis to the definition of the machine; it was not derived.
+6. It remains a hypothesis: that the evacuation of a void is a probe, that the channel is the S-matrix at `thetaMiguel`, and that density reads as the weight of that channel.
+
+---
+
 ## C. O que fica aberto (parede declarada)
 
 1. Derivar a `HipoteseDaTravessiaUnica` de algo já selado: por que a evacuação de um vazio seria uma travessia do canal `S(thetaMiguel)`, e por que densidade de matéria se leria como peso desse canal.
