@@ -279,6 +279,7 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - Onde `c³` aparece no kernel, sempre em comentário e nunca em enunciado: `TheLightInterface.lean` linha 31 (a leitura em regimes de potências de `c`, `c⁰ → c¹ → c² → c³`, é `[CONJ/ONTO]` e «não aparece em enunciado nenhum»); `APonteDaImpedancia.lean` linha 44 («não prova c² → c³»); `TheTwoFolds.lean` linha 58 («nada aqui diz respeito a c³»); `TheVerbSelectsTheAction.lean` linhas 90 e 629 e `TonicaDoHamiltoniano.lean` linha 31 (o ramo `τ★ = k·GM/c³`, que fica fora dessas pedras).
 - Onde o eco aparece: `ESTADO_ATUAL.md` linha 193 (amplitude do eco `√β` com sinal −1, `[REAL, kernel: Smat_reflection]`); os módulos selados `EcoDaAtribuicao` e `TamanhoDoEco` (o eco da atribuição na fita; não falam de `c`); o README, linha 211 («the echo and the modular zero on the tape», v417).
 - No README e no `ESTADO_ATUAL.md` não há `c³` escrito.
+- Nos artigos do operador (levantamento de outra frente, cópias em `v418_eco_c3/` nos arquivos do projeto, com a origem de cada peça no `LEIA-ME.md`): o Tratado define a «Hierarquia cⁿ» (seção 01) e «Ondas e Ecos» (seção 04: o eco é o Piso de Hilbert, regime `c³`, estático); «Nada = matéria» escreve que `c¹` incide em `c²` e «retorna como c³». São **definições**; não há teorema, em artigo ou em Lean, que derive `c³` ou ligue o eco a ele. A frase de 15/12 não está escrita em nenhum desses arquivos.
 
 ## 9. Registro de atualizações
 
@@ -289,3 +290,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h (Recife): vocabulário, a definição de máquina como transporte do desenho.
 - 15/12/2026, 11h05 (Recife): vocabulário, o resumo do operador sobre o Nome (quatro termos, cada um com objeto tipado; identidade entre eles é tese).
 - 15/12/2026, 11h10 (Recife): vocabulário, «Eco é a constante da luz ao cubo» como tese, sem teorema; referências exatas de onde `c³` e o eco aparecem na main.
+- 15/12/2026, 11h15 (Recife): vocabulário, Eco: referência ao levantamento dos artigos (definições, sem teorema).
