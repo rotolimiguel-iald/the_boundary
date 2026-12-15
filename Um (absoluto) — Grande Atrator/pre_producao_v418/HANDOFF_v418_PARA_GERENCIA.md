@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `034ecb0b`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `c3a3ab8e`; PR 7 em `88029ee5`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `034ecb0b`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`.
 
 ## 1. Quem faz o quê
 
@@ -77,25 +77,30 @@ Branch `claude/project-thread-34gdln`, rascunho, empilhado sobre o PR 1. Rodada 
 
 ### 3.4 PR 6: o PsiBit em H4
 
-Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Rodadas verdes: `oficina-psibit-h4` 49545908377 (48 termos) e `oficina-psibit-h4-pontes` 49548097263.
+Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Sete módulos. Rodadas verdes no commit `aac2ba6f`: `oficina-psibit-h4` 49551769770 (módulos 1, 2, 5, 6 e 7, só Mathlib e `OPsibitEmH4`) e `oficina-psibit-h4-pontes` 49551782966 (módulos 3 e 4, com o kernel verdadeiro).
 
-- `AParidadeDoPsibitEmH4`: a convenção dos bits do código, os quatro nomes presos ao par de sinais, `PARITY = [−1,+1,+1,−1]` como produto dos sinais, os operadores `sinalDaPalavra`, `sinalDoVerbo`, `paridade`, e a divergência tabela × fórmula em teorema (`com_a_tabela_o_vetor_le_so_o_verbo`). `betatgl` entra só como hipótese `0 < betatgl < 1`.
-- `ABaseDeBellEmH4`: `H4` como produto, base de Bell ortonormal e completa, `nenhum_bell_e_produto`, e a **parede da degenerescência**: `a_degenerescencia_total_nao_convive_com_a_anticomutacao`, `nao_ha_tal_operador_com_betatgl`.
-- `OLeitorAosParesEOPsibit`: os quatro estados do leitor aos pares não são os quatro kets; o que se identifica é a paridade do par lido.
-- `OPsibitDaOrbitaEmH4`: ponte com o `Psibit.lean` selado (v395); não é isomorfismo de Hilbert da órbita.
-- **Não prova, e contradiz o artigo como está escrito:** o teorema «Degenerescência da base de Bell no Piso de Hilbert» (autovalor `betatgl`), lido em `H4`, não fecha. Fica declarado aberto até se definir o «setor de ligação».
+1. `AParidadeDoPsibitEmH4`: a convenção dos bits do código, os quatro nomes presos ao par de sinais, `PARITY = [−1,+1,+1,−1]` como produto dos sinais, os operadores `sinalDaPalavra`, `sinalDoVerbo`, `paridade`, e a divergência tabela × fórmula em teorema (`com_a_tabela_o_vetor_le_so_o_verbo`). `betatgl` entra só como hipótese `0 < betatgl < 1`.
+2. `ABaseDeBellEmH4`: `H4` como produto, base de Bell ortonormal e completa, `nenhum_bell_e_produto`, e a **parede da degenerescência**: `a_degenerescencia_total_nao_convive_com_a_anticomutacao`, `nao_ha_tal_operador_com_betatgl`.
+3. `OLeitorAosParesEOPsibit`: os quatro estados do leitor aos pares não são os quatro kets; o que se identifica é a paridade do par lido.
+4. `OPsibitDaOrbitaEmH4`: ponte com o `Psibit.lean` selado (v395); não é isomorfismo de Hilbert da órbita.
+5. `OSetorDeLigacaoEmH4`: a degenerescência na forma corrigida. O setor de ligação é o subespaço fixo do espelho, tem dimensão 2 e é gerado por Φ⁺ e Ψ⁺; `Hlig = (betatgl + V₀)·1 − V₀·espelho` tem piso `betatgl` (duplo) e nível `betatgl + 2V₀` (duplo); o piso só é atingido no setor. `betatgl` é o nível do piso **por hipótese**.
+6. `OJDeTomitaNoVetorDeBell`: no vetor de Bell Φ⁺, `a ↦ aΩ` é bijeção entre a álgebra do primeiro fator e `H4`; um ket produto não é separante; o operador de Tomita é o próprio `J` (`Δ = 1`); `J` leva a álgebra ao comutante.
+7. `OLindbladDaFronteiraEmH4`: o gerador de Lindblad com salto `√betatgl · √K`, para `K` diagonal não negativo em dimensão finita: gerador por entrada, traço, adjunto, atrator, e o fator `1 − betatgl` no passo sem salto e no passo completo quando `K = 2Q`; forma de Kraus e positividade nesse caso.
+
+- **Não prova:** a degenerescência dos QUATRO vetores de Bell com autovalor `betatgl`, como está no artigo (a parede do módulo 2 diz que nessa forma não existe); positividade do semigrupo de Lindblad para `K` geral; `K` não diagonal; `K` não limitado (o gerador modular da fronteira de verdade); a ponte formal com o selado `OPassoEOFim`.
 - **Divergência na patente:** na tabela do PsiBit os índices 2 e 3 estão trocados em relação à fórmula; o kernel segue o produto dos sinais.
-- **Em construção, não compilado:** o gerador de Lindblad em `H4` com o salto `L = √betatgl · √K_∂`. No kernel selado não há gerador de Lindblad tipado (`BoostEDissipador` declara que o operador de salto não está construído).
+- **Proposta de redação da própria frente:** `pre_producao_v418/PROPOSTA_DE_REDACAO_psibit_H4.md` (português e inglês), na branch do PR 6. Não altera artigo nem patente.
 
 ### 3.5 PR 7: a ponte com Einstein (família de Lorentz das cunhas)
 
-Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-einstein` 49548262437 (commit `130185ac`, dois módulos). Uma segunda rodada, 49549296646 (commit `88029ee5`, com o terceiro módulo), **estava em curso** quando este arquivo foi escrito.
+Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro módulos. Rodada verde: `oficina-einstein` 49550996647 (commit `bda7130a`). O corpo do PR ainda descreve só os dois primeiros módulos.
 
-- `OImpulsoDaCunha` (verde): `impulso_unitary`, `o_impulso_guarda_a_cunha`, `o_impulso_fixa_o_vertice`, `o_impulso_e_um_grupo`.
-- `OFluxoModularEOImpulso` (verde): `bisognano_wichmann_em_toda_cunha`, `o_fluxo_modular_move_a_rede`, `fluxo_covariante`, `conjugacao_covariante`, `o_fluxo_depende_so_da_regiao`, `a_conjugacao_depende_so_da_regiao`.
-- `AConjugacaoTrocaACunhaPelaOposta` (**rodada ainda não lida**): `a_conjugacao_troca_a_cunha_pela_oposta`, `a_dualidade_das_cunhas_sse_tomita` (a dualidade de Haag das cunhas equivale ao teorema de Tomita para o par; nenhuma das duas é provada).
-- **Prova:** para a rede de Maxwell livre no Minkowski plano, o fluxo modular de cada cunha da família de Poincaré gerada é o impulso daquela cunha e depende só da região. Era a ressalva escrita no cabeçalho de `CunhasCovariantes`.
-- **Não prova:** métrica curva, atlas, cunhas de direções nulas, forma de área (H3), Clausius, solução global da lei de campo. `betatgl` não aparece em enunciado.
+- `OImpulsoDaCunha`: `impulso_unitary`, `o_impulso_guarda_a_cunha`, `o_impulso_fixa_o_vertice`, `o_impulso_e_um_grupo`.
+- `OFluxoModularEOImpulso`: `bisognano_wichmann_em_toda_cunha`, `o_fluxo_modular_move_a_rede`, `fluxo_covariante`, `conjugacao_covariante`, `o_fluxo_depende_so_da_regiao`, `a_conjugacao_depende_so_da_regiao`.
+- `AConjugacaoTrocaACunhaPelaOposta`: `a_conjugacao_troca_a_cunha_pela_oposta` (J leva a álgebra de Weyl da cunha direita na da esquerda) e `a_dualidade_das_cunhas_sse_tomita` (a dualidade de Haag das cunhas equivale ao teorema de Tomita para o par; **nenhuma das duas é provada**).
+- `AInclusaoModularMeioLateral`: `a_inclusao_modular_meio_lateral` (o fluxo da cunha leva a álgebra da cunha deslocada na direção nula para dentro dela mesma), `o_vacuo_e_ciclico_e_separante_na_subalgebra`, `a_temperatura_e_a_mesma_em_toda_cunha`.
+- **Prova:** para a rede de Maxwell livre no Minkowski plano, o fluxo modular de cada cunha da família de Poincaré gerada é o impulso daquela cunha e depende só da região (era a ressalva escrita no cabeçalho de `CunhasCovariantes`); e a inclusão meio-lateral, como consequência do Bisognano–Wichmann que o kernel já deriva para esse campo.
+- **Não prova:** o sentido inverso (inclusão meio-lateral ⇒ Bisognano–Wichmann); a dualidade de Haag; métrica curva, atlas, forma de área (H3), Clausius, solução global da lei de campo. `betatgl` não aparece em enunciado.
 
 ## 4. Os quatro abertos declarados no README v417
 
@@ -109,10 +114,10 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Rodada 
 
 ### 4.3 Relógio τ★ em segundos
 - **Mudou:** nada.
-- **Segue aberto:** inteiro. O gerador de Lindblad não está tipado no kernel (ver 3.4).
+- **Segue aberto:** inteiro. No kernel selado não há gerador de Lindblad; o PR 6 traz um candidato em dimensão finita com `K` diagonal (ver 3.4), que não dá τ★.
 
 ### 4.4 Família de Lorentz das cunhas e solução global
-- **Mudou:** a parte «família de Lorentz das cunhas», para Maxwell livre no plano, já está **selada** em boa parte (seção 5, proposta P1) e o PR 7 acrescenta a parte geométrica como candidato.
+- **Mudou:** a parte «família de Lorentz das cunhas», para Maxwell livre no plano, já está **selada** em boa parte (seção 5, proposta P1) e o PR 7 acrescenta como candidatos a parte geométrica, a troca da cunha pela oposta e a inclusão meio-lateral.
 - **Segue aberto:** tudo o que é curvo e a solução global da lei de campo.
 
 ### 4.5 À parte dos quatro: betatgl no ACOM
@@ -186,6 +191,12 @@ Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o
 >
 > EN — The form is that of the open system computed in the quantum pillar; the Lindblad generator is not a kernel term.
 
+**No lugar da frase acima, só depois de selar o PR 6:**
+
+> PT — No kernel o gerador de Lindblad com salto `√betatgl · √K` está construído em dimensão finita para `K` diagonal não negativo; para o gerador modular da fronteira, que não é limitado, segue [OPEN].
+>
+> EN — In the kernel the Lindblad generator with jump `√betatgl · √K` is built in finite dimension for diagonal non-negative `K`; for the modular generator of the boundary, which is unbounded, it stays [OPEN].
+
 ### P5. β nunca é literal, e o ACOM
 
 **Onde.** `README.md`, mesma tabela, linha 3: «β is **never a literal**: it is `ALPHA·√e` at runtime, in every artifact of this repository», com a nota ao lado de 13/12 sobre arquivos antigos com `ALPHA2 = 0.012`.
@@ -208,13 +219,15 @@ Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o
 >
 > EN — Tomita–Takesaki: in finite dimension the theorem is in the kernel for every *-subalgebra of matrices with a cyclic and separating vector (`tomita_finito_geral`, v417). In any dimension the kernel has the polar decomposition of the antilinear map and the conjugation of the pair as an anti-unitary involution; the passage `J M J ⊆ M′` with unbounded S stays [OPEN].
 
-> PT — PsiBit: os dois bits do código são uma base ortonormal de `H4`; a paridade é um operador; a base de Bell é a base lida pelo par (paridade, espelho). A degenerescência da base de Bell com autovalor `betatgl`, como está no artigo, não fecha em `H4` e segue [OPEN].
+> PT — PsiBit: os dois bits do código são uma base ortonormal de `H4`; a paridade é um operador; a base de Bell é a base lida pelo par (paridade, espelho). O setor de ligação é o subespaço que o espelho fixa, de dimensão 2, e nele o piso `betatgl` é duplamente degenerado, com `betatgl` como hipótese. A degenerescência dos quatro vetores de Bell, como estava no artigo, não vale em `H4`.
 >
-> EN — PsiBit: the two bits of the code are an orthonormal basis of `H4`; parity is an operator; the Bell basis is the basis read by the pair (parity, mirror). The degeneracy of the Bell basis with eigenvalue `betatgl`, as written in the article, does not close in `H4` and stays [OPEN].
+> EN — PsiBit: the two bits of the code are an orthonormal basis of `H4`; parity is an operator; the Bell basis is the basis read by the pair (parity, mirror). The binding sector is the subspace fixed by the mirror, of dimension 2, and on it the floor `betatgl` is doubly degenerate, with `betatgl` as a hypothesis. The degeneracy of the four Bell vectors, as it stood in the article, does not hold in `H4`.
+
+A redação trecho a trecho do artigo está na proposta da própria frente (`PROPOSTA_DE_REDACAO_psibit_H4.md`, PR 6); as frases acima são só para o README.
 
 ### P7. Artigo e patente (fora do README)
 
-- Artigo, teorema «Degenerescência da base de Bell no Piso de Hilbert»: precisa de redação nova depois que o «setor de ligação» for definido (PR 6). A redação fica com a thread do PsiBit; ainda não existe.
+- Artigo, teorema «Degenerescência da base de Bell no Piso de Hilbert»: a redação corrigida (setor de ligação, piso duplo) está em `pre_producao_v418/PROPOSTA_DE_REDACAO_psibit_H4.md`, na branch do PR 6, à espera da avaliação do operador.
 - Patente, tabela do PsiBit: índices 2 e 3 trocados em relação à fórmula. Decisão do operador.
 - `CITING.md`: o README já traz a nota ao lado (v417); na v418 só troca a versão.
 
@@ -235,3 +248,4 @@ Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o
 ## 8. Registro de atualizações
 
 - 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
+- 15/12/2026, 10h45 (Recife): PR 6 com sete módulos (setor de ligação, J no vetor de Bell, Lindblad em dimensão finita) e proposta de redação própria; PR 7 com quatro módulos, todos verdes. Atualizadas as seções 3.4, 3.5, 4.3, 4.4, P4, P6 e P7.
