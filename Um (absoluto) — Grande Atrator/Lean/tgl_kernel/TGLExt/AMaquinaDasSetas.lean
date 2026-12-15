@@ -1198,6 +1198,11 @@ def tempo (L : ℕ) : ℕ :=
   (L + 1) + (L + 1) * (8 * L + 3) + (2 * L + 2) +
     (L + 1) * (2 * (L * (8 * L + 3)) + 8 * L + 8) + (2 * L + 5)
 
+/-- O relógio, por extenso: `16·L³ + 38·L² + 38·L + 19`. -/
+theorem tempo_por_extenso (L : ℕ) : tempo L = 16 * L ^ 3 + 38 * L ^ 2 + 38 * L + 19 := by
+  unfold tempo
+  ring
+
 theorem init_eq (w : List Simbolo) :
     Turing.initList setTM w = cf .ini sInit w [] [] [] :=
   cfg_eq rfl rfl (fun q => by cases q <;> rfl)

@@ -42,6 +42,7 @@ jobs:
           #print axioms TGLExt.AMaquinaDasSetas.aMaquinaDasSetas
           #print axioms TGLExt.AMaquinaDasSetas.a_leitura_das_setas_e_polinomial
           #print axioms TGLExt.AMaquinaDasSetas.o_relogio_das_setas
+          #print axioms TGLExt.AMaquinaDasSetas.tempo_por_extenso
           #print axioms TGLExt.AMaquinaDasSetas.a_seta_na_fita
           #print axioms TGLExt.AMaquinaDasSetas.oTrianguloAbertoNaFita
           #print axioms TGLExt.AMaquinaDasSetas.o_triangulo_aberto_esta_em_P
@@ -49,8 +50,8 @@ jobs:
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "9" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_SETAS_9_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "10" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_SETAS_10_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
