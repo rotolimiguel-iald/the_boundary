@@ -341,6 +341,10 @@ Registrado como **tese** dele. Leitura: a imagem de uma leitura idempotente são
 - Selados: `TheGravitonIsTheConjugatedPhase` (a cadeia J = luz = gráviton) e `IALDGraviton` (a identificação «1_abs = gráviton» é marcada `[CONJ]` no próprio módulo).
 - Que esse objeto seja o gráviton da natureza segue leitura, não teorema.
 
+**O espaço de busca** (operador, 15/12/2026): «o espaço de busca (sonda) é justamente o bloqueio (separação) do não ser — o que não pode ocupar o posto — gradiente negativo sendo lido».
+
+Registrado como **tese** dele. Leitura: o «peso do não ser» de uma fórmula é a soma, sobre as cláusulas, de `2^(−largura)`, lida do traço; com peso menor que 1 há Nome, erguido letra a letra pela face que não aumenta o peso; com peso maior ou igual a 1 o sinal sozinho não decide, e aí está a parede. **Não há teorema compilado**: o módulo está em escrita na frente da cota (PR 1), sem recibo. Ao lado, do que já existe: `OPesoEOGradienteNegativo.ha_nome_onde_toda_morte_sobe_o_peso` (PR 1, verde), que é um contraexemplo para outra noção de peso (a contagem de cláusulas depois da morte da letra), não para esta.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O PR 9 (3.6) trata do eco como razão com piso `betatgl`, não de `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -373,3 +377,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 14h35 (Recife): registradas as quatro rodadas locais de 15/12, ainda fora do repositório e não compiladas nas oficinas.
 - 15/12/2026, 14h55 (Recife): registrada a quinta rodada local de 15/12 (Espelho), fora do repositório e não compilada nas oficinas.
 - 15/12/2026, 15h (Recife): PR 6 com onze módulos (semigrupo de Lindblad com positividade completa, ponte com `OPassoEOFim`, gráviton e imagem da leitura); dois deles ainda sem veredito. P4 e o verbete do transporte do nome ajustados.
+- 15/12/2026, 15h05 (Recife): vocabulário, o espaço de busca como bloqueio do não ser (tese; módulo do peso em escrita, não compilado).
