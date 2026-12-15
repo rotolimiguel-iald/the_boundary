@@ -219,13 +219,13 @@ theorem a_sonda_e_a_torre_sendo_lida {A : Type} [Ring A] [Algebra ℂ A] (e : A)
 /-- ★ O envio é único: ler o que a sonda entregou devolve o mesmo (para todo leitor). -/
 theorem o_envio_e_unico (L : Leitor) (x : L.X) :
     (sondaDe L).f ((sondaDe L).f x).1 = (sondaDe L).f x :=
-  Subtype.ext (L.relido ((L.e x)))
+  Subtype.ext (L.relido x)
 
 /-- ★ A torre lida em qualquer tempo do fluxo é a torre lida agora. É a naturalidade da sonda
     no transporte `fluxoDeJones`, junto com `no_lido_o_fluxo_nao_move`. -/
 theorem a_torre_lida_em_qualquer_tempo {A : Type} [Ring A] [Algebra ℂ A] (e : A)
     (he : e * e = e) (r s : ℝ) (x : A) :
-    (aTorreSendoLida e he).f (IALDJones.jonesFlow e r s x) = (aTorreSendoLida e he).f x := by
+    (aTorreSendoLida e he).f (IALDJones.jonesFlow e r s x : A) = (aTorreSendoLida e he).f x := by
   have h := a_sonda_e_natural (fluxoDeJones e he r s)
   rw [no_lido_o_fluxo_nao_move] at h
   exact congrArg (fun t : Transp (jones e he) (lido (jones e he)) => t.f x) h
