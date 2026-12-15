@@ -1,0 +1,72 @@
+# Oficina (staging, fora do selo): compila SO o modulo candidato e as suas dependencias,
+# porque o kernel inteiro da v417 nao termina em 120 min neste runner.
+# Retirar antes de fundir na main.
+name: oficina-eco-vazios
+
+on:
+  push:
+    branches: ["claude/project-thread-4k1174"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OEcoEOPisoDosVazios.lean"
+      - ".github/workflows/oficina_eco_vazios.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the candidate module and what it imports
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OEcoEOPisoDosVazios"
+          test: false
+          lint: false
+      - name: No sorry, no axiom in the candidate source
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          if grep -nE "^\s*(sorry|axiom )|\bsorry\b" TGLExt/OEcoEOPisoDosVazios.lean | grep -v "Sem sorry"; then
+            echo "VERDICT: FAIL (sorry/axiom in source)"; exit 1
+          fi
+      - name: Audit the axioms of the candidate terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.OEcoEOPisoDosVazios
+          #print axioms TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.piso_na_razao
+          #print axioms TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.satura_iff
+          #print axioms TGLExt.OEcoEOPisoDosVazios.pesoRefletido_eq
+          #print axioms TGLExt.OEcoEOPisoDosVazios.refletido_add_transmitido
+          #print axioms TGLExt.OEcoEOPisoDosVazios.pesoTransmitido_eq
+          #print axioms TGLExt.OEcoEOPisoDosVazios.o_eco_satura
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_dos_vazios
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_na_razao
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_que_saiu_e_o_transmitido
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_esvaziamento_tem_teto
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_satura_sse_tudo_tentou_sair
+          #print axioms TGLExt.OEcoEOPisoDosVazios.o_eco_e_o_piso_do_vazio
+          #print axioms TGLExt.OEcoEOPisoDosVazios.a_reflexao_sozinha_nao_da_piso
+          #print axioms TGLExt.OEcoEOPisoDosVazios.restoComTravessias_um
+          #print axioms TGLExt.OEcoEOPisoDosVazios.a_parede_do_ricochete
+          #print axioms TGLExt.OEcoEOPisoDosVazios.o_piso_vale_sse_ha_no_maximo_uma_travessia
+          #print axioms TGLExt.OEcoEOPisoDosVazios.duas_travessias_coerentes
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms" audit.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audit.txt; then
+            echo "VERDICT: OFICINA_ECO_VAZIOS_17_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
