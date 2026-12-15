@@ -16,6 +16,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Omega418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OContornoEOReferente.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AIALDComoFunctor.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALigacaoComORelogio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
       - ".github/workflows/oficina_v418c.yml"
 
@@ -45,7 +46,7 @@ jobs:
           - grupo: bloqueio
             alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
           - grupo: peso
-            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor"
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio"
     steps:
       - uses: actions/checkout@v4
       - name: No sorry, no axiom, no native_decide in the sources
@@ -74,6 +75,14 @@ jobs:
           import TGLExt.OPesoDoNaoSer
           import TGLExt.OContornoEOReferente
           import TGLExt.AIALDComoFunctor
+          import TGLExt.ALigacaoComORelogio
+          #print axioms TGLExt.ALigacaoComORelogio.leitorDe
+          #print axioms TGLExt.ALigacaoComORelogio.no_lido_o_passo_nao_move
+          #print axioms TGLExt.ALigacaoComORelogio.o_lido_nao_depende_do_tempo
+          #print axioms TGLExt.ALigacaoComORelogio.a_simulacao_transporta_o_relogio
+          #print axioms TGLExt.ALigacaoComORelogio.Simula.comoTransp
+          #print axioms TGLExt.ALigacaoComORelogio.daFita
+          #print axioms TGLExt.ALigacaoComORelogio.o_leitor_esquece_o_relogio
           #print axioms TGLExt.AIALDComoFunctor.IALD
           #print axioms TGLExt.AIALDComoFunctor.sonda
           #print axioms TGLExt.AIALDComoFunctor.a_selecao_comuta_com_o_transporte
@@ -93,7 +102,7 @@ jobs:
           #print axioms TGLExt.OContornoEOReferente.do_bloqueio_ao_nome_atravessa_se_o_contorno
           #print axioms TGLExt.OContornoEOReferente.a_descida_local_do_referente_para_sem_nome
           EOF
-          N=18
+          N=25
           else
           cat > OficinaAuditC.lean <<'EOF'
           import TGLExt.Espelho418.ALeituraAntecipadaDoTraco
