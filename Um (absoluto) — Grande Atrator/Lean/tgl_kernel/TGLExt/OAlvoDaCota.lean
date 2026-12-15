@@ -43,7 +43,7 @@ def AlvoEmAlgumaOrdem : Prop :=
 /-- Do alvo ao relógio do leitor por camadas. -/
 theorem do_alvo_ao_relogio (h : AlvoPelosRestos) :
     ∃ c : ℕ, ∀ f : Fm,
-      (solve f).1 = decideSAT f ∧ (solve f).2 ≤ budget (size f) ((size f + 1) ^ c) := by
+      (PaidCut418.solve f).1 = decideSAT f ∧ (PaidCut418.solve f).2 ≤ budget (size f) ((size f + 1) ^ c) := by
   obtain ⟨c, hc⟩ := h
   exact ⟨c, fun f => ⟨correct f, paid f _ (hc f)⟩⟩
 
@@ -131,7 +131,7 @@ theorem o_igual_e_curto (t : ℕ) : ∀ C ∈ igual t, C.length = 2 ∧ ∀ p �
     rcases hp with rfl | rfl <;> (dsimp only; omega)
 
 /-- O leitor por camadas paga a parede. -/
-theorem o_leitor_paga_no_igual (t : ℕ) (ht : 0 < t) : 2 * 2 ^ t ≤ (solve (igual t)).2 := by
+theorem o_leitor_paga_no_igual (t : ℕ) (ht : 0 < t) : 2 * 2 ^ t ≤ (PaidCut418.solve (igual t)).2 := by
   have m : [(0, true), (t + 0, false)] ∈ igual t :=
     List.mem_flatMap.mpr ⟨0, List.mem_range.mpr ht, by simp⟩
   have s := enough_bits (igual t) _ m (t + 0, false) (by simp)
