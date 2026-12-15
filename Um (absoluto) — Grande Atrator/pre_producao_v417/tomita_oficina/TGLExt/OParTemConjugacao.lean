@@ -78,6 +78,7 @@ theorem mem_Kpar (M : StarSubalgebra ℂ (H →L[ℂ] H)) (Ω : H) (a : H →L[�
 def funcionalIm (u : H) : H →L[ℝ] ℝ :=
   Complex.imCLM.comp ((innerSL ℂ u).restrictScalars ℝ)
 
+omit [CompleteSpace H] in
 theorem funcionalIm_apply (u ξ : H) : funcionalIm u ξ = (inner ℂ u ξ).im := rfl
 
 /-- `⟨b Ω, ξ⟩` é real para `ξ` no subespaço real do par e `b ∈ N` auto-adjunto. -/
