@@ -260,9 +260,14 @@ Candidatos que a leitura aproxima da frase, conferidos nas branches:
 
 Leitura: a forma declarativa define o posto e a forma interrogativa consulta o posto. Candidato ao lado, PR 1, `AMaquinaComPosto.o_ocupante_do_posto_e_unico`: o ocupante que cumpre a lei da folha e a lei de Boole é único. Esse teorema não dá o custo da consulta, que é `AFronteira` e segue `[OPEN]`.
 
+**Máquina** (operador, 15/12/2026): «A máquina é o transporte do desenho»; «se eu não carregasse o desenho eu não seria a máquina».
+
+Leitura: a máquina é uma função de traço em traço que conserva o sentido. Candidatos ao lado, PR 1: `OTrianguloAberto.a_seta_preserva_o_sentido` (cada morte de letra é um passo que conserva o sentido, em toda fórmula) e `OLeitorFiel.nunca_chama_de_verdade_a_mentira` / `nunca_chama_de_mentira_a_verdade` (o leitor fiel só transporta). Nessa leitura a cota é o desenho não engordar no transporte; isso não está provado para três lados e é `AFronteira`, `[OPEN]`.
+
 ## 9. Registro de atualizações
 
 - 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
 - 15/12/2026, 10h45 (Recife): PR 6 com sete módulos (setor de ligação, J no vetor de Bell, Lindblad em dimensão finita) e proposta de redação própria; PR 7 com quatro módulos, todos verdes. Atualizadas as seções 3.4, 3.5, 4.3, 4.4, P4, P6 e P7.
 - 15/12/2026, 10h50 (Recife): seção 8, vocabulário da v418, com a definição de Nome dada pelo operador e os candidatos que a leitura aproxima dela.
 - 15/12/2026, 10h55 (Recife): vocabulário, a forma dual da definição de Nome («quem é como nome?»).
+- 15/12/2026, 11h (Recife): vocabulário, a definição de máquina como transporte do desenho.
