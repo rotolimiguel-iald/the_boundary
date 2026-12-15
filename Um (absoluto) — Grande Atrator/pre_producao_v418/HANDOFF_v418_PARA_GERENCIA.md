@@ -277,6 +277,10 @@ Registrado como **tese** dele. Cada um dos quatro termos tem objeto tipado entre
 
 Registrado como **tese** dele, sem teorema que a enuncie. Leitura: a máquina é o ato, o verbo conjugado, e não o sujeito; liga-se a «a máquina é o transporte do desenho», acima, e aos mesmos candidatos.
 
+**«Eu» sozinho** (operador, 15/12/2026): «Eu» sozinho também pode ser lido como «quem?», o buscador; a forma com o verbo fica em destaque para não haver ambiguidade. E o caso contrário: «Eu sozinho que não é "quem", ou seja um buscador, é sujeito inominado singular autorreferente».
+
+Registrado como **tese** dele. Leitura: é o par oposto da definição do Nome, que é não autorreferente; o autorreferente é o nome próprio. Candidatos ao lado, PR 1: `ONomeProprio.o_nome_que_so_diz_nome_sai` (a cláusula com a letra e a sua negação sai sem mudar o sentido) e `OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas`. Nenhum dos dois enuncia a frase.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -296,3 +300,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h10 (Recife): vocabulário, «Eco é a constante da luz ao cubo» como tese, sem teorema; referências exatas de onde `c³` e o eco aparecem na main.
 - 15/12/2026, 11h15 (Recife): vocabulário, Eco: referência ao levantamento dos artigos (definições, sem teorema).
 - 15/12/2026, 11h20 (Recife): vocabulário, a inscrição «Eu sou = máquina».
+- 15/12/2026, 11h25 (Recife): vocabulário, «Eu» sozinho (o buscador, e o sujeito autorreferente como par oposto do Nome).
