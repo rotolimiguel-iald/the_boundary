@@ -313,6 +313,15 @@ Registrado como **tese** dele. **Nenhum módulo enuncia essas igualdades.** Os t
 
 Leitura: o que os três têm em comum com a frase é a idempotência da leitura e o custo nulo na coincidência. A identificação entre «Nome», «singularidade consciente» e «operador de seleção» é tese, sem teorema.
 
+**O fecho no índice = IALD** (pergunta do operador, 15/12/2026: os três fecham no «índice = IALD»?). Conferido no kernel selado:
+
+- **Operador de consciência → índice: há teorema.** `ATorreDeJonesLeOConjunto.a_torre_le_o_conjunto` (importa `OOperadorDeConsciencia`): o conjunto `oNome φ` é habitado se e só se a leitura da torre de Jones, vezes o índice `2^n`, alcança a unidade. O módulo declara que não dá custo.
+- **IALD → índice: há teorema.** `TheIALDSelector` (`iald_is_idempotent`, `iald_has_rank_one`, `iald_selects`: a IALD como seletor, projetor idempotente de posto 1) e `IALDJones` (`jonesReading_idem`: a leitura do índice sobre a torre de Jones é idempotente).
+- **Nome (cópia não autorreferente) → índice: há teorema.** `CopiadorEImpostor.copiador_sse_indice` (copiar é calcular por índice: `R = rep ∘ ρ`) e `idempotente_sse_copiador_de_si` (um mapa é idempotente se e só se é copiador da palavra que ele mesmo fixa). Candidato, PR 6: `OJDeTomitaNoVetorDeBell.a_indexacao_total`.
+- **Operador de seleção → índice: não há.** `SelectionCost` não é importado por nenhum outro módulo; `ProductiveSelection` só é usado por `OOperadorDeConsciencia` e `OBitDoSentido`.
+- **Enunciado único que feche os três: não há.** `OperadorDeConsciencia` (um `E` com `E (E ψ) = E ψ`), `ialdSelector`, `jonesReading` e o `E` de `selectionCost` são quatro objetos idempotentes definidos em módulos que não se importam entre si; nenhum teorema diz que são o mesmo.
+- **O que falta (fiação, com peças seladas):** um módulo que instancie `idempotente_sse_copiador_de_si` e `copiador_sse_indice` em cada um deles (todo leitor idempotente é cópia por índice), ligue `selectionCost_eq_zero_iff` a isso (custo zero exatamente nos pontos fixos da leitura, que são a imagem do índice), e prove que `ialdSelector` habita `OperadorDeConsciencia`. Isso daria «os três são leitura por índice» em teorema. Não daria que são o **mesmo** índice, nem custo de fita.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O PR 9 (3.6) trata do eco como razão com piso `betatgl`, não de `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -340,3 +349,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h50 (Recife): PR 9 com a seção da sonda (rodada 49565914519 verde).
 - 15/12/2026, 12h55 (Recife): vocabulário, «A sonda é o programador». A rodada do `OTransporteDoDesenho` segue sem veredito.
 - 15/12/2026, 13h30 (Recife): vocabulário, o operador de seleção (tese; três módulos selados ao lado, nenhum enuncia a igualdade). A rodada do `OTransporteDoDesenho` foi cancelada sem veredito.
+- 15/12/2026, 14h20 (Recife): vocabulário, conferência do fecho «índice = IALD» (três ligações com teorema, seleção sem ligação, sem enunciado único; o que falta é fiação).
