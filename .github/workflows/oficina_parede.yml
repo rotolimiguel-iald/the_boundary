@@ -27,6 +27,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ODoisLadosEmPrazo.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoDaJanela.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTerceiroLadoNaoFecha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ADobraComoCondicaoDeLeitura.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -46,7 +47,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFechoDaJanela TGLExt.OTerceiroLadoNaoFecha"
+          build-args: "TGLExt.ADobraComoCondicaoDeLeitura"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -54,28 +55,18 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OFechoDaJanela
-          import TGLExt.OTerceiroLadoNaoFecha
-          #print axioms TGLExt.OFechoTruncado.o_fecho_truncado_e_correto
-          #print axioms TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao
-          #print axioms TGLExt.OFechoInteiro.a_resposta_esta_na_sucessao_inteira
-          #print axioms TGLExt.OPrazoDoFecho.a_resposta_em_prazo_contado
-          #print axioms TGLExt.ODoisLadosEmPrazo.o_triangulo_aberto_em_prazo_contado
-          #print axioms TGLExt.OFechoDaJanela.a_seta_guarda_a_janela
-          #print axioms TGLExt.OFechoDaJanela.a_clausula_de_janela_e_curta
-          #print axioms TGLExt.OFechoDaJanela.a_janela_em_prazo_contado
-          #print axioms TGLExt.OFechoDaJanela.no_terceiro_lado_a_seta_tem_quatro
-          #print axioms TGLExt.OFechoDaJanela.no_terceiro_lado_o_truncamento_corta
-          #print axioms TGLExt.OTerceiroLadoNaoFecha.tetra_sem_nome
-          #print axioms TGLExt.OTerceiroLadoNaoFecha.a_cerca_e_fechada
-          #print axioms TGLExt.OTerceiroLadoNaoFecha.o_terceiro_lado_nao_fecha_na_largura_tres
-          #print axioms TGLExt.OTerceiroLadoNaoFecha.na_largura_tres_a_reciproca_falha
+          import TGLExt.ADobraComoCondicaoDeLeitura
+          #print axioms TGLExt.ADobraComoCondicaoDeLeitura.toda_seta_nasce_de_uma_dobra
+          #print axioms TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_a_sucessao_e_a_inscricao
+          #print axioms TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_o_nome_esta_escrito
+          #print axioms TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_ha_nome
+          #print axioms TGLExt.ADobraComoCondicaoDeLeitura.sem_nome_ha_dobra
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "14" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_JANELA_E_TERCEIRO_LADO_14_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_DOBRA_5_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
