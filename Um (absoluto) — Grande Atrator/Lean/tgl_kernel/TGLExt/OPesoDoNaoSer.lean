@@ -276,7 +276,7 @@ theorem ergue_le : ∀ (k i : ℕ) (f : Form) (u : List Bool), u.length = i →
       have hn' : ∀ D ∈ fixa u.length (face u.length f) f, (D.map Prod.fst).Nodup := by
         intro D hD
         obtain ⟨C, hC, _, rfl⟩ := mem_fixa _ _ _ _ hD
-        have hs : semLetra u.length C <+ C := by
+        have hs : List.Sublist (semLetra u.length C) C := by
           unfold semLetra
           first
             | exact List.filter_sublist
