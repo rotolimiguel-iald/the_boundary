@@ -267,7 +267,7 @@ theorem a_projecao_real_cai_no_intervalo (M : VonNeumannAlgebra H) (Ω : H)
     le_of_forall_pos_le_add (fun e he => by rw [zero_add]; exact key e he)
   have hξ0 : ξ = 0 := by
     have h1 : ‖ξ‖ ^ 2 = 0 := le_antisymm h0 (sq_nonneg _)
-    exact norm_eq_zero.mp (pow_eq_zero_iff (two_ne_zero)).mp h1
+    exact norm_eq_zero.mp ((pow_eq_zero_iff two_ne_zero).mp h1)
   have hpv : p - v = 0 := by rw [← hξdef]; exact hξ0
   rw [sub_eq_zero.mp hpv]
   exact hv
