@@ -63,9 +63,9 @@ theorem smul_mem_vN (M : VonNeumannAlgebra H) (c : ℂ) (h : H →L[ℂ] H) (hh 
 
 theorem estrela_real (r : ℝ) (a : H →L[ℂ] H) (hsa : star a = a) :
     star ((r : ℂ) • a) = (r : ℂ) • a := by
-  first
-    | (rw [star_smul, hsa]; congr 1; exact Complex.conj_ofReal r)
-    | simp [star_smul, hsa]
+  rw [star_smul, hsa]
+  congr 1
+  exact Complex.conj_ofReal r
 
 theorem troca (M : VonNeumannAlgebra H) (b : H →L[ℂ] H) (hb : b ∈ M.commutant)
     (h : H →L[ℂ] H) (hh : h ∈ M) (v : H) : b (h v) = h (b v) := by
@@ -193,12 +193,14 @@ theorem aproxima (M : VonNeumannAlgebra H) (Ω ξ : H)
   obtain ⟨x, hx, hsx, rfl⟩ := hspan w hw
   exact ⟨x, hx, hsx, by rw [← dist_eq_norm]; exact hdist⟩
 
+omit [CompleteSpace H] in
 theorem re_le (u a b : H) :
     (inner ℂ u a).re ≤ (inner ℂ u b).re + ‖u‖ * ‖a - b‖ := by
   have h : (inner ℂ u (a - b)).re ≤ ‖u‖ * ‖a - b‖ := re_inner_le_norm (𝕜 := ℂ) u (a - b)
   rw [inner_sub_right, Complex.sub_re] at h
   linarith
 
+omit [CompleteSpace H] in
 theorem re_sim (u w : H) : (inner ℂ u w).re = (inner ℂ w u).re :=
   inner_re_symm (𝕜 := ℂ) u w
 
