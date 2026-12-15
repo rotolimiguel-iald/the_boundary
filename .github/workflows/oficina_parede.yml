@@ -29,6 +29,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTerceiroLadoNaoFecha.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ADobraComoCondicaoDeLeitura.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OMeioEntreOsTriangulos.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitEmH4.lean"
       - ".github/workflows/oficina_parede.yml"
 
 permissions:
@@ -48,7 +49,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OMeioEntreOsTriangulos"
+          build-args: "TGLExt.OPsibitEmH4"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -56,18 +57,17 @@ jobs:
         run: |
           cd "$KERNEL"
           cat > OficinaAudit.lean <<'L'
-          import TGLExt.OMeioEntreOsTriangulos
-          #print axioms TGLExt.OMeioEntreOsTriangulos.as_ocupacoes_sao_duas_a_s
-          #print axioms TGLExt.OMeioEntreOsTriangulos.no_meio_ocupado_as_leituras_coincidem
-          #print axioms TGLExt.OMeioEntreOsTriangulos.com_o_meio
-          #print axioms TGLExt.OMeioEntreOsTriangulos.a_decisao_pelo_meio
-          #print axioms TGLExt.OMeioEntreOsTriangulos.o_meio_que_abre_os_triangulos
+          import TGLExt.OPsibitEmH4
+          #print axioms TGLExt.OPsibitEmH4.dim_H4
+          #print axioms TGLExt.OPsibitEmH4.os_quatro_estados_sao_ortonormais
+          #print axioms TGLExt.OPsibitEmH4.o_produto_dos_estados
+          #print axioms TGLExt.OPsibitEmH4.o_psibit_nao_confunde
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "5" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
-            echo "VERDICT: OFICINA_MEIO_5_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "4" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_H4_4_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
