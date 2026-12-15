@@ -43,6 +43,15 @@ set_option autoImplicit false
    igual para QUALQUER número `n ≥ 1` de travessias, logo o princípio força a saída mas não
    fixa que a travessia é única. A hipótese continua com nome.
 
+7. **A sonda** (§7; fala do operador de 15/12/2026: «o código originário da máquina é
+   buscar, ou seja, sonda»): `sonda θ` = UM envio pela fronteira (`rhoOut`, já selado) e a
+   LEITURA do canal de retorno (`ler`, uma projeção). O ganho matemático é um só e é
+   pequeno: ler é idempotente (`ler_idem`), logo a sonda lida muitas vezes devolve o MESMO
+   peso `β` (`a_sonda_lida_muitas_vezes`), enquanto reenviar o retorno pela fronteira
+   devolve `βⁿ` (`a_parede_do_ricochete`). O `β^n` vem de REENVIAR, nunca de reler.
+   ⚠ Que a sonda faça UM envio é DEFINIÇÃO, não teorema: nesse ponto a unicidade da
+   travessia mudou de lugar (da hipótese para a definição de máquina), não foi derivada.
+
 ## ⚠ O que este arquivo NÃO faz
 
 * **Não deriva a hipótese.** Que a evacuação de um vazio cósmico seja UMA travessia do canal
@@ -403,6 +412,63 @@ theorem a_supersaturacao_nao_conta_as_travessias {β : ℝ} (h0 : 0 < β) (h1 : 
       simp at h
   · intro h
     nlinarith [mul_pos (sub_pos.mpr hp) h]
+
+/-! ## 7. A sonda: um envio, uma leitura do retorno -/
+
+open Matrix in
+/-- [DEF] O PROJETOR DO CANAL DE RETORNO: `|1⟩⟨1|`, o modo `e2` da matriz-S. -/
+def Pret : Matrix (Fin 2) (Fin 2) ℂ := !![0, 0; 0, 1]
+
+/-- [DEF] LER O RETORNO: projetar o estado no canal de retorno, `P·ρ·P`. -/
+def ler (ρ : Matrix (Fin 2) (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ := Pret * ρ * Pret
+
+/-- [DEF] A SONDA no ângulo `θ`: UM envio pela fronteira (`rhoOut θ = S·E₀₀·Sᴴ`, selado em
+    `SMatrix`) seguido da leitura do retorno. O «um envio» é definição. -/
+def sonda (θ : ℝ) : Matrix (Fin 2) (Fin 2) ℂ := ler (rhoOut θ)
+
+/-- [REAL] O projetor do retorno é idempotente: `P·P = P`. -/
+theorem Pret_mul_Pret : Pret * Pret = Pret := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Pret, Matrix.mul_apply, Fin.sum_univ_two]
+
+/-- [REAL] ★ LER É IDEMPOTENTE: reler o retorno não muda nada. -/
+theorem ler_idem (ρ : Matrix (Fin 2) (Fin 2) ℂ) : ler (ler ρ) = ler ρ := by
+  unfold ler
+  rw [show Pret * (Pret * ρ * Pret) * Pret = (Pret * Pret) * ρ * (Pret * Pret) by
+    simp only [Matrix.mul_assoc], Pret_mul_Pret]
+
+/-- [REAL] Ler `n + 1` vezes é ler uma vez. -/
+theorem ler_iterate (n : ℕ) (ρ : Matrix (Fin 2) (Fin 2) ℂ) : ler^[n + 1] ρ = ler ρ := by
+  induction n with
+  | zero => rfl
+  | succ k ih => rw [Function.iterate_succ_apply', ih, ler_idem]
+
+/-- [REAL] O peso lido é a entrada do canal de retorno: `Tr (P·ρ·P) = ρ₁₁`. -/
+theorem ler_trace (ρ : Matrix (Fin 2) (Fin 2) ℂ) : (ler ρ).trace = ρ 1 1 := by
+  unfold ler
+  rw [Matrix.trace_fin_two]
+  simp [Pret, Matrix.mul_apply, Fin.sum_univ_two]
+
+/-- [REAL] O peso da sonda em `thetaMiguel β` é `β`. -/
+theorem o_peso_da_sonda {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) :
+    (sonda (thetaMiguel β)).trace = (β : ℂ) := by
+  unfold sonda
+  rw [ler_trace, rhoOut_one_one, sin_thetaMiguel h0 h1, ← Complex.ofReal_pow,
+    Real.sq_sqrt h0]
+
+/-- [REAL] O peso refletido usado no `retorno` da hipótese É o peso da sonda. -/
+theorem pesoRefletido_e_o_peso_da_sonda {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) :
+    ((pesoRefletido β : ℝ) : ℂ) = (sonda (thetaMiguel β)).trace := by
+  rw [o_peso_da_sonda h0 h1, pesoRefletido_eq h0 h1]
+
+/-- [REAL] ★★ A SONDA LIDA MUITAS VEZES É A MESMA SONDA: um envio e `n + 1` leituras do
+    retorno devolvem sempre o peso `β`. Compare com `a_parede_do_ricochete`: reenviar o
+    retorno `n` vezes devolve `βⁿ`. O ricochete é reenvio, não releitura. -/
+theorem a_sonda_lida_muitas_vezes {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) (n : ℕ) :
+    (ler^[n + 1] (rhoOut (thetaMiguel β))).trace = (β : ℂ) := by
+  rw [ler_iterate]
+  exact o_peso_da_sonda h0 h1
 
 end
 
