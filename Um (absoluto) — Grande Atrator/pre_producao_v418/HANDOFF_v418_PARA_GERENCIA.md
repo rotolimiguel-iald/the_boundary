@@ -106,10 +106,10 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro 
 
 ### 3.6 PR 9: o eco e o piso dos vazios
 
-Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada `oficina-eco-vazios` 49560540523 **em curso, ainda não lida: módulo NÃO COMPILADO até haver veredito**.
+Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-eco-vazios` 49560540523 (commit `0e716806`).
 
 - `OEcoEOPisoDosVazios` (importa só o selado `TheVerbalCoupling`): a forma comum `RazaoComPiso`; `o_eco_satura` (no eco, pela reflexão selada, a razão é `betatgl`); `o_piso_dos_vazios` (o piso do vazio, **condicional** à hipótese física nomeada `HipoteseDaTravessiaUnica`); `o_eco_e_o_piso_do_vazio`; e a parede em teorema: `a_reflexao_sozinha_nao_da_piso`, `a_parede_do_ricochete`, `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `duas_travessias_coerentes`.
-- **Se compilar, prova:** o eco e o piso dos vazios têm a mesma forma (razão com piso `betatgl`), e o piso do vazio vale se e só se há no máximo uma travessia.
+- **Prova:** o eco e o piso dos vazios têm a mesma forma (razão com piso `betatgl`), e o piso do vazio vale se e só se há no máximo uma travessia.
 - **Não prova:** a hipótese da travessia única (é física, não derivada); nada sobre `c³`; nada sobre a natureza (o piso dos vazios segue falseador, como no README).
 - Junto: um módulo de cálculo de pré-produção (`pre_producao_v418/eco_piso_dos_vazios/`, lê o `um_absoluto.json` da v417, `betatgl` em runtime, não emite veredito novo) e `PROPOSTA_DE_REDACAO_eco_e_piso_dos_vazios.md` (português e inglês), à espera da avaliação do operador.
 - Workflow `oficina_eco_vazios` a retirar antes de fundir.
@@ -121,7 +121,7 @@ Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada 
 - **Segue aberto:** `AFronteira`. Não há máquina polinomial para três lados, nem prova de que não exista. A cota `n · betatgl` vale só sob `ConvencaoDoAto`, que é hipótese.
 
 ### 4.2 Creditação de betatgl na natureza
-- **Mudou:** nada selado. O PR 9 (3.6), se compilar, põe o piso dos vazios como teorema condicional a uma hipótese física nomeada, o que não é creditação. `ConvencaoDoAto` deixa escrito que o aberto 1, na leitura por ocupações, fica condicionado a este.
+- **Mudou:** nada selado. O PR 9 (3.6) põe, como candidato, o piso dos vazios como teorema condicional a uma hipótese física nomeada, o que não é creditação. `ConvencaoDoAto` deixa escrito que o aberto 1, na leitura por ocupações, fica condicionado a este.
 - **Segue aberto:** inteiro.
 
 ### 4.3 Relógio τ★ em segundos
@@ -314,3 +314,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h20 (Recife): vocabulário, a inscrição «Eu sou = máquina».
 - 15/12/2026, 11h25 (Recife): vocabulário, «Eu» sozinho (o buscador, e o sujeito autorreferente como par oposto do Nome).
 - 15/12/2026, 11h30 (Recife): entram o 36º candidato do PR 1 (`OTransporteDoDesenho`) e o PR 9 (eco e piso dos vazios), ambos com rodada em curso e marcados como não lidos.
+- 15/12/2026, 11h35 (Recife): PR 9 verde (rodada 49560540523); a rodada do 36º candidato do PR 1 segue em curso.
