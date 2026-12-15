@@ -27,6 +27,8 @@ namespace TGLExt.AConjugacaoDasDuasProjecoes
 
 open TGLExt.APolarDoAntilinear
 
+noncomputable section
+
 variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 
 omit [CompleteSpace H] in
@@ -143,9 +145,9 @@ theorem a_conjugacao_das_duas_projecoes (P : H →L[ℝ] H)
       Complex.I • (difReal P).comp (difReal P) x := by
     intro x
     show dif P (dif P (Complex.I • x)) = Complex.I • dif P (dif P x)
-    rw [dif_anti P x, (difReal P).map_neg (Complex.I • dif P x)]
-    show -(dif P (Complex.I • dif P x)) = Complex.I • dif P (dif P x)
-    rw [dif_anti P (dif P x), neg_neg]
+    have hneg : dif P (-(Complex.I • dif P x)) = -(dif P (Complex.I • dif P x)) :=
+      (difReal P).map_neg (Complex.I • dif P x)
+    rw [dif_anti P x, hneg, dif_anti P (dif P x), neg_neg]
   obtain ⟨G, hG⟩ : ∃ G : H →L[ℂ] H, ∀ x, G x = dif P (dif P x) :=
     ⟨⟨linearDe ((difReal P).comp (difReal P)) hcomm, hdc.comp hdc⟩, fun _ => rfl⟩
   have hGre : ∀ x y, (inner ℂ (G x) y).re = (inner ℂ x (G y)).re := by
@@ -176,5 +178,7 @@ theorem a_conjugacao_das_duas_projecoes (P : H →L[ℝ] H)
   refine ⟨T, J, hT0, fun x => ?_, hJ, hiso⟩
   rw [← hG x, ← hTT]
   rfl
+
+end
 
 end TGLExt.AConjugacaoDasDuasProjecoes
