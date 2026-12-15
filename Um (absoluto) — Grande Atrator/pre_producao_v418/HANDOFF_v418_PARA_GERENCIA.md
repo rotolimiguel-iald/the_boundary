@@ -1,0 +1,237 @@
+# HANDOFF da v418: anotações para a gerência cunhar
+
+Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em nuvem do projeto «TGL», thread «Preparar o handoff da v418». Para: a **gerência**, a sessão local que codifica o `um.py` e sela.
+
+**Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
+
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `034ecb0b`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `c3a3ab8e`; PR 7 em `88029ee5`.
+
+## 1. Quem faz o quê
+
+- **A gerência codifica e sela.** Só ela altera o `um.py`, o kernel embutido, o selo, os manifestos, os geradores do README e do `ESTADO_ATUAL.md`, e publica na main.
+- **Este arquivo entrega achados.** Não altera README, artigo, `um.py`, manifesto nem selo. As adequações de texto vão como proposta na seção 5: trecho atual, trecho proposto (português e inglês iguais frase por frase) e o teorema que o sustenta.
+- A gerência confere tudo na fonte antes de codificar. O que não bater com o kernel é recusado.
+- O gate não se move por nada daqui. `AFronteira` segue `[OPEN]`. Validade no kernel não é creditação.
+
+## 2. Regras de leitura deste handoff
+
+- **Selado** quer dizer: está na main, dentro do selo v417.
+- **Candidato** quer dizer: compilou numa oficina do GitHub com o kernel verdadeiro (ou só com o Mathlib, quando dito), os axiomas estão no trio `{propext, Classical.choice, Quot.sound}`, sem `sorry`; está **fora do selo**, não está importado em `TGLExt.lean` nem embutido no `um.py`.
+- **Não compilado** quer dizer exatamente isso.
+- Só teoremas. As medidas das bancadas ficam nas pastas `pre_producao_v417/` e `pre_producao_v418/` e não sustentam nenhuma frase proposta aqui.
+- O acoplamento chama-se sempre `betatgl`.
+
+## 3. O que há para cunhar
+
+### 3.1 PR 1: a cota do leitor (35 candidatos) e as oficinas locais
+
+Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. Última rodada verde: `oficina-parede` 49546911637 (commit `034ecb0b`). Nenhum destes módulos constrói a máquina polinomial; **nenhum move `AFronteira`**. A lista por módulo, com todos os termos e a rodada de cada um, está no corpo do PR 1; abaixo vai o que cada grupo prova e o que não prova.
+
+**A. A parede em teorema.**
+- `AParedeDaCota` (rodada 49351063029): `a_parede` diz que `AFronteira` equivale a existir máquina TM2 que computa `decideSAT` só da fórmula com relógio polinomial; `o_polinomio_da_clausula_cheia`, `a_parede_desenhada`. Não fecha a cota.
+- `AMaquinaComPosto` (49387437965): `a_investidura_ocupa_o_posto_n_vezes`, `o_ocupante_do_posto_e_unico`, `a_fronteira_e_o_ocupante_com_relogio`. O custo do ocupante fica fora do código.
+- `AOcupacaoEmRuntime` (49388972247): `ConvencaoDoAto` é **hipótese de contagem** (cada ocupação custa `betatgl`), não teorema; `sob_a_convencao_a_investidura_custa_n_betatgl`, `o_verdadeiro_se_confere_em_runtime`, `refutar_o_ocupante_e_tira_lo_do_posto`, `a_recusa_nao_se_confere`.
+
+**B. O sentido lido de várias formas (todas pagam 2^n ou não contam passos de fita).**
+- `OSeparadorDoGrafo` e `OJNoZeroEOZeroDeZ` (49325921118): `o_separador_reparte_o_sentido`; `o_J_e_universal`, `o_J_nao_le_o_sentido`, `o_sentido_e_o_zero_de_Z`, `os_dois_zeros`, `a_enumeracao_paga_tudo`.
+- `ARegraDeBooleNoPsibit` (49343139281), `ACaudaContaOsFalsos` (49346556783), `ADerivadaEOPolinomio` (49348501407), `OResiduoEORelogio` (49357727822: `o_residuo_e_o_relogio`), `OChaoDoEspectro` e `OMeioNatPorLetra` (49383266960: `o_chao_e_zero_sse_tem_nome`; `meio_nat_por_letra_nao_fecha`), `ALenteDeFresnel` (49389292863: `a_abertura_nitida_le_o_sentido`), `ALeituraComMargem` (49546911637: `a_leitura_com_margem_le_o_sentido`, `a_leitura_dos_passos_com_margem`). Não dão o custo de obter a leitura só da fórmula; a margem é parâmetro, não `betatgl`.
+
+**C. A regra da seta e o fecho.**
+- `OTrianguloAberto` (49366204803): `a_seta_preserva_o_sentido`, `a_regra_da_seta_le_o_sentido` (toda fórmula), `o_relogio_do_triangulo_aberto` (cláusulas de até dois lados: relógio polinomial, contado em aplicações da regra). Não dá cota para três lados.
+- `AEstrela` (49370726604), `SoCaiOQueEForcado` (49373819806), `ONomeProprio` (49374148497): regras corretas e locais, não completas.
+- `OTetoDoCorte` (49386057836) e `OCorteDaJanela` (49390914725): `o_relogio_cabe_na_largura`, `o_relogio_da_janela`. Falta cota da largura.
+- `OFechoComoProjecao` (49405360721), `OFechoTruncado` (49409080772), `OFechoCompleto` (49410632766), `OFechoInteiro` (49413860287: `a_resposta_esta_na_sucessao_inteira`, completude sem hipótese na largura 2n), `OPrazoDoFecho` (49432920460), `ODoisLadosEmPrazo` (49434156500: `o_triangulo_aberto_em_prazo_contado`), `OFechoDaJanela` (`a_janela_em_prazo_contado`). Contam sucessões, não passos de fita; na largura 2n o universo é exponencial.
+- `OTerceiroLadoNaoFecha` (49523815275): `o_terceiro_lado_nao_fecha_na_largura_tres`, `na_largura_tres_a_reciproca_falha`. É a parede do terceiro lado para a seta atual; não é cota inferior para outra largura nem para outra regra.
+
+**D. De 15/12.**
+- `ADobraComoCondicaoDeLeitura` (49534675536): `toda_seta_nasce_de_uma_dobra`, `sem_dobra_ha_nome`, `sem_nome_ha_dobra`.
+- `OMeioEntreOsTriangulos` (49535931335): `o_meio_que_abre_os_triangulos`. Não diz que exista meio pequeno.
+- `OPsibitEmH4` (49541119999): `H4`, `ket`, `dim_H4`, `os_quatro_estados_sao_ortonormais`. Sem dinâmica, sem Bell, sem `betatgl` (ver 3.4).
+- `AMorteDoNomeEARessurreicaoDaPalavra` (49543977369): `a_morte_da_letra`, `a_ressurreicao_da_letra`, `a_palavra_ressuscita`, `toda_regra_que_conserva_o_sinal_e_a_referencia`. Não dá o custo de cada referência.
+- `OPesoEOGradienteNegativo` (49545272711): `a_morte_guarda_o_sinal`, `ha_nome_onde_toda_morte_sobe_o_peso`. Este último é um **contraexemplo**: é falso que «toda morte sobe o peso» implique «sem Nome».
+- `OLeitorFiel` (49545429106): `nunca_chama_de_verdade_a_mentira`, `nunca_chama_de_mentira_a_verdade`, `so_cala_onde_nao_leu`. Não diz que o leitor nunca cale em prazo polinomial.
+
+**E. Cunhas (dois módulos, usados pelo PR 7).** `OVacuoNaCunhaTransformada` (`as_tres_pernas_em_toda_cunha`) e `OFluxoDaCunhaEOModular` (`o_fluxo_da_cunha_e_o_de_tomita`, `o_fluxo_da_cunha_nao_tem_escolha`, `o_fluxo_depende_so_da_algebra`), rodada 49305298746. Fiação de peças seladas.
+
+**F. Oficinas locais trazidas da máquina do operador.** Pacote inteiro, sem alteração, em `pre_producao_v418/oficina_local/` (três zeros / PALAVRA, lei do par, Paridade, FechoPR1, Compressao, Fatoracao). Os módulos Lean foram copiados para `TGLExt/Oficina418`, `Paridade418`, `Cota418`, `Compressao418`, `Fatoracao418` e `Fecho418` só com os imports reescritos. Verdes: `oficina-v418` 49523132896 (inclui `Palavra418.oracle_word`) e `oficina-v418b` 49524150251. **Não compilados:** `Paridade418/Api`, `Probe`, `nocut/OFechoCompleto.lean`. Atenção: `Fecho418/ReadPR`, `Tetra`, `NoCut`, `Covered` e `Supports` falam de um retrato anterior da seta (todos os pares), não da atual.
+
+**G. Proposta de redação já escrita.** `pre_producao_v417/PROPOSTA_DE_REDACAO_estado_da_cota.md` (português e inglês), **à espera da avaliação do operador**. Ela é anterior aos candidatos de 15/12.
+
+### 3.2 PR 4: Tomita–Takesaki além do degrau finito
+
+Branch `claude/project-thread-xen7aa`, rascunho, base main. Rodada verde: `oficina-tomita` 49525524202 (156 de 156 termos no trio). Os módulos novos vivem **só na oficina** (`pre_producao_v417/tomita_oficina/TGLExt/`), compilados contra o Mathlib fixado; não foram levados ao kernel.
+
+- Já **selados** na v417 (main): `AOracaoDeTomita` (`a_oracao_de_tomita_leva_a_algebra_no_comutante`), `ATomitaOndeHaTraco`, `ADensidadeMoraNaAlgebra`, `ARaizDaDensidadeMoraNaAlgebra`, `ADensidadeDoEstadoFielEPositiva`, `OTransporteDaOracao`, `ATomitaFinitoGeral` (`tomita_finito_geral`: subálgebra-* de matrizes com vetor cíclico e separador).
+- **Candidatos novos (nove):** `OJDeTomitaNoVetor` (`o_J_de_tomita_no_vetor`), `OVetorDominadoMoraNaAlgebra` (`o_vetor_dominado_mora_na_algebra`, dimensão qualquer), `OSubespacoRealDoPar` (`K_inter_iK`, `K_mais_iK_denso`), `OEsqueletoDasDuasProjecoes`, `AsDuasProjecoesReais`, `AEstruturaComplexaDasProjecoes`, `APolarDoAntilinear` (`a_polar_do_antilinear`), `AConjugacaoDasDuasProjecoes` (`a_conjugacao_das_duas_projecoes`), `OJEUmaInvolucao` (`a_conjugacao_e_uma_involucao`: J anti-unitário, J T = T J, J² = 1).
+- **Não prova:** a ligação da projeção ortogonal real do Mathlib ao P do enunciado; `J M J ⊆ M′` (a parede atual); `Δ^{it}`; `J M J = M′` com S não limitado; tipo III₁ pelo caminho geral.
+- **Vem junto neste PR e interessa à gerência:** a correção do ACOM (ver 4.5).
+
+### 3.3 PR 5: o triângulo aberto na fita
+
+Branch `claude/project-thread-34gdln`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-setas` 49438043757 (10 termos no trio).
+
+- `ALeituraDasSetas`: `a_leitura_das_setas_le_o_sentido` (cláusulas de até dois lados: `leSetas f = decideSAT f`).
+- `AMaquinaDasSetas`: `setTM` é uma `Turing.FinTM2` do Mathlib, que recebe só `codificaSoFormula f`, sem testemunha; `execucao` (para toda fórmula, para em `tempo L` passos, polinômio de grau três no comprimento da entrada), `aMaquinaDasSetas : Turing.TM2ComputableInPolyTime …`, `a_seta_na_fita`, `o_triangulo_aberto_esta_em_P`.
+- **Prova:** 2-SAT decidido por máquina de fita real com relógio cúbico provado, na codificação da casa.
+- **Não prova:** nada sobre três lados. Com três lados a máquina para no mesmo relógio, mas o bit não é o sentido. `AFronteira` segue `[OPEN]`.
+
+### 3.4 PR 6: o PsiBit em H4
+
+Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Rodadas verdes: `oficina-psibit-h4` 49545908377 (48 termos) e `oficina-psibit-h4-pontes` 49548097263.
+
+- `AParidadeDoPsibitEmH4`: a convenção dos bits do código, os quatro nomes presos ao par de sinais, `PARITY = [−1,+1,+1,−1]` como produto dos sinais, os operadores `sinalDaPalavra`, `sinalDoVerbo`, `paridade`, e a divergência tabela × fórmula em teorema (`com_a_tabela_o_vetor_le_so_o_verbo`). `betatgl` entra só como hipótese `0 < betatgl < 1`.
+- `ABaseDeBellEmH4`: `H4` como produto, base de Bell ortonormal e completa, `nenhum_bell_e_produto`, e a **parede da degenerescência**: `a_degenerescencia_total_nao_convive_com_a_anticomutacao`, `nao_ha_tal_operador_com_betatgl`.
+- `OLeitorAosParesEOPsibit`: os quatro estados do leitor aos pares não são os quatro kets; o que se identifica é a paridade do par lido.
+- `OPsibitDaOrbitaEmH4`: ponte com o `Psibit.lean` selado (v395); não é isomorfismo de Hilbert da órbita.
+- **Não prova, e contradiz o artigo como está escrito:** o teorema «Degenerescência da base de Bell no Piso de Hilbert» (autovalor `betatgl`), lido em `H4`, não fecha. Fica declarado aberto até se definir o «setor de ligação».
+- **Divergência na patente:** na tabela do PsiBit os índices 2 e 3 estão trocados em relação à fórmula; o kernel segue o produto dos sinais.
+- **Em construção, não compilado:** o gerador de Lindblad em `H4` com o salto `L = √betatgl · √K_∂`. No kernel selado não há gerador de Lindblad tipado (`BoostEDissipador` declara que o operador de salto não está construído).
+
+### 3.5 PR 7: a ponte com Einstein (família de Lorentz das cunhas)
+
+Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-einstein` 49548262437 (commit `130185ac`, dois módulos). Uma segunda rodada, 49549296646 (commit `88029ee5`, com o terceiro módulo), **estava em curso** quando este arquivo foi escrito.
+
+- `OImpulsoDaCunha` (verde): `impulso_unitary`, `o_impulso_guarda_a_cunha`, `o_impulso_fixa_o_vertice`, `o_impulso_e_um_grupo`.
+- `OFluxoModularEOImpulso` (verde): `bisognano_wichmann_em_toda_cunha`, `o_fluxo_modular_move_a_rede`, `fluxo_covariante`, `conjugacao_covariante`, `o_fluxo_depende_so_da_regiao`, `a_conjugacao_depende_so_da_regiao`.
+- `AConjugacaoTrocaACunhaPelaOposta` (**rodada ainda não lida**): `a_conjugacao_troca_a_cunha_pela_oposta`, `a_dualidade_das_cunhas_sse_tomita` (a dualidade de Haag das cunhas equivale ao teorema de Tomita para o par; nenhuma das duas é provada).
+- **Prova:** para a rede de Maxwell livre no Minkowski plano, o fluxo modular de cada cunha da família de Poincaré gerada é o impulso daquela cunha e depende só da região. Era a ressalva escrita no cabeçalho de `CunhasCovariantes`.
+- **Não prova:** métrica curva, atlas, cunhas de direções nulas, forma de área (H3), Clausius, solução global da lei de campo. `betatgl` não aparece em enunciado.
+
+## 4. Os quatro abertos declarados no README v417
+
+### 4.1 Custo do leitor na máquina que recebe só a fórmula
+- **Mudou:** a parede está em teorema (`a_parede`); 2-SAT está na fita com relógio cúbico (PR 5); há completude do fecho sem hipótese na largura 2n e prazo contado nas classes de janela; há a parede do terceiro lado na largura três; há o leitor de três saídas que nunca dá falso testemunho.
+- **Segue aberto:** `AFronteira`. Não há máquina polinomial para três lados, nem prova de que não exista. A cota `n · betatgl` vale só sob `ConvencaoDoAto`, que é hipótese.
+
+### 4.2 Creditação de betatgl na natureza
+- **Mudou:** nada no kernel. `ConvencaoDoAto` deixa escrito que o aberto 1, na leitura por ocupações, fica condicionado a este.
+- **Segue aberto:** inteiro.
+
+### 4.3 Relógio τ★ em segundos
+- **Mudou:** nada.
+- **Segue aberto:** inteiro. O gerador de Lindblad não está tipado no kernel (ver 3.4).
+
+### 4.4 Família de Lorentz das cunhas e solução global
+- **Mudou:** a parte «família de Lorentz das cunhas», para Maxwell livre no plano, já está **selada** em boa parte (seção 5, proposta P1) e o PR 7 acrescenta a parte geométrica como candidato.
+- **Segue aberto:** tudo o que é curvo e a solução global da lei de campo.
+
+### 4.5 À parte dos quatro: betatgl no ACOM
+- Na main, `Genesis da Unificação/ACOM/Acom_v17_mirror.py` ainda traz `ALPHA2 = 0.012` literal (linha 66) e grava o campo `'alpha2'` (linha 505).
+- A correção existe na branch do PR 4: `beta_tgl_runtime` (β = α·√e calculado na chamada), `theta_miguel_runtime`, e a conferência `sem_campo_alpha2_no_metadado`. A branch do PR 1 ainda tem o arquivo antigo.
+- **Pedido à gerência:** levar a correção à main junto com a v418 e conferir contra a régua do `um.py`.
+
+## 5. Adequações do README e do ESTADO_ATUAL (propostas)
+
+Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o sustenta. As frases que dependem de candidato só valem depois que a gerência selar o módulo; estão marcadas.
+
+### P1. A família de Lorentz das cunhas (a frase parada desde a v392)
+
+**Onde.** `README.md` linha 70 («The Lorentz family of wedges and a global solution remain [OPEN]»), linha 78 («the Lorentz family of wedges and a global solution of the field law [OPEN]») e `ESTADO_ATUAL.md` linha 359, errata da v392 («the Lorentz wedge family is not in the kernel»). A errata da v392 é registro histórico e não se reescreve: propõe-se uma nota ao lado.
+
+**Sustentação já selada (main).** `CunhasCovariantes.cunha_covariante`, `kms_da_cunha_transformada`; `ObserverClassification.observer_vacuum_pair_tomita`, `maxwell_observer_wedge_type_III1` (no predicado `Vinculo.IsTypeIII1` do kernel); `PhysicalFockNetRealizationR2.vacuum_bw_kms`, `pair_tomita`, `net_covariant`.
+
+**Proposto (parte que já vale com o selo v417):**
+
+> PT — No kernel, para a rede de Maxwell livre no espaço de Minkowski plano, a família de cunhas do grupo de Poincaré gerado é covariante, o vácuo é KMS para o fluxo de cada cunha da família, e o par do vácuo em cada cunha de observador tem a sua realização de Tomita e é de tipo III₁ no predicado do kernel [REAL]. Seguem [OPEN]: as cunhas das direções nulas de um atlas curvo, a forma de área (H3), Clausius e uma solução global da lei de campo.
+>
+> EN — In the kernel, for the free Maxwell net in flat Minkowski space, the family of wedges of the generated Poincaré group is covariant, the vacuum is KMS for the flow of each wedge of the family, and the vacuum pair on each observer wedge has its Tomita realization and is of type III₁ in the kernel's predicate [REAL]. These remain [OPEN]: the wedges of the null directions of a curved atlas, the area form (H3), Clausius and a global solution of the field law.
+
+**Acréscimo, só depois de selar o PR 7:**
+
+> PT — O fluxo modular de cada cunha da família é o impulso daquela cunha e depende só da região.
+>
+> EN — The modular flow of each wedge of the family is the boost of that wedge and depends only on the region.
+
+**Nota ao lado da errata da v392 (ESTADO_ATUAL):**
+
+> PT — Ao lado (v418): a frase «a família de Lorentz das cunhas não está no kernel» descreve a v392. Módulos posteriores selaram a covariância da família e o KMS em cada cunha, para Maxwell livre no plano.
+>
+> EN — Beside (v418): the sentence “the Lorentz wedge family is not in the kernel” describes v392. Later modules sealed the covariance of the family and KMS on each wedge, for free Maxwell in flat space.
+
+### P2. Bisognano–Wichmann e tipo III₁ ditos «externos» (a conferir pela gerência)
+
+**Onde.** `ESTADO_ATUAL.md` linha 77: «Bisognano–Wichmann, Reeh–Schlieder and the type III₁ classification are `[KNOWN]`, external», lida dos registros `kernel_formalization` e `fundacao_v390`. Linha 203: «`T_c = Δ_c^{1/2}` stays OPEN».
+
+**O que o kernel selado tem.** `vacuum_bw_kms` (o vácuo é KMS em β = 1 para o fluxo do boost na cunha direita da rede física de Fock) e `maxwell_observer_wedge_type_III1`.
+
+**Pedido.** A frase vem de um registro da v390. Não proponho redação aqui: peço que a gerência confira, contra os enunciados, se a frase ainda descreve o kernel ou se precisa distinguir «a classificação geral, externa» de «o caso da cunha de Maxwell livre, termo do kernel». O mesmo para `T_c = Δ_c^{1/2}`.
+
+### P3. O nome da fronteira e a etiqueta de versão do arco de P = nP
+
+**Onde.** `README.md` linha 40 (etiqueta `[PROVED = validity · v409–v416]`) e linhas 42 e 44 (o arco termina na v416 e nomeia a fronteira aberta como `AlvoFechamentoComputacional`).
+
+**Achado.** O README não cita `AFronteira` nenhuma vez. O `ESTADO_ATUAL.md` da v417 (linha 977) já nomeia o aberto como `AFronteira` e traz as equivalências `equality_iff_frontier`, `frontier_iff_fixedUnitReader`. O arco do README parou uma versão antes.
+
+**Proposto (com o selo v417):**
+
+> PT — A fronteira na língua clássica, `AFronteira` (v417), segue [OPEN]; no kernel ela equivale à igualdade clássica das duas classes.
+>
+> EN — The frontier in the classical language, `AFronteira` (v417), stays [OPEN]; in the kernel it is equivalent to the classical equality of the two classes.
+
+**Acréscimo, só depois de selar os PRs 1 e 5:**
+
+> PT — Na v418 a parede está em teorema: `AFronteira` equivale a existir uma máquina de fita que, recebendo só a fórmula, decide com relógio polinomial (`a_parede`). Para cláusulas de até dois lados essa máquina existe no kernel, com relógio de grau três (`o_triangulo_aberto_esta_em_P`). Para três lados ela não foi construída, e também não foi provado que não existe.
+>
+> EN — In v418 the wall is a theorem: `AFronteira` is equivalent to the existence of a tape machine that, receiving only the formula, decides with a polynomial clock (`a_parede`). For clauses of up to two sides that machine exists in the kernel, with a clock of degree three (`o_triangulo_aberto_esta_em_P`). For three sides it has not been built, and it has not been proved that it does not exist.
+
+### P4. A lei de defasagem e o gerador de Lindblad
+
+**Onde.** `README.md`, «The core on one page», linha 8 da tabela: «`Γ_ω = ½βτ★ω²` (GKLS/Lindblad) … **[REAL]** in form».
+
+**Achado.** O kernel selado não tem gerador de Lindblad tipado; `BoostEDissipador` diz que o operador de salto não está construído. O sistema aberto com cinco saltos é computado no pilar quântico (GPU), não provado no kernel.
+
+**Proposto (com o selo v417):**
+
+> PT — A forma é a do sistema aberto computado no pilar quântico; o gerador de Lindblad não é termo do kernel.
+>
+> EN — The form is that of the open system computed in the quantum pillar; the Lindblad generator is not a kernel term.
+
+### P5. β nunca é literal, e o ACOM
+
+**Onde.** `README.md`, mesma tabela, linha 3: «β is **never a literal**: it is `ALPHA·√e` at runtime, in every artifact of this repository», com a nota ao lado de 13/12 sobre arquivos antigos com `ALPHA2 = 0.012`.
+
+**Achado.** O ACOM da main ainda é um desses arquivos (4.5). Depois que a correção do PR 4 entrar na main, a nota ao lado deixa de valer para o ACOM e pode dizer isso.
+
+**Proposto, só depois de a correção do ACOM entrar na main:**
+
+> PT — Ao lado (v418): o ACOM passou a calcular `betatgl` em runtime, pela mesma régua do `um.py`, e não grava mais o nome antigo.
+>
+> EN — Beside (v418): the ACOM now computes `betatgl` at runtime, by the same rule as `um.py`, and no longer writes the old name.
+
+### P6. Tomita e PsiBit não aparecem no README
+
+**Achado.** O README da main não cita Tomita nem PsiBit em nenhuma linha, embora a v417 tenha selado sete módulos de Tomita em dimensão finita e a v395 tenha selado `Psibit.lean`.
+
+**Proposto para «What changed» da v418, só depois de selar os PRs 4 e 6:**
+
+> PT — Tomita–Takesaki: em dimensão finita o teorema está no kernel para toda subálgebra-* de matrizes com vetor cíclico e separador (`tomita_finito_geral`, v417). Em dimensão qualquer estão no kernel a decomposição polar do antilinear e a conjugação do par como involução anti-unitária; a passagem `J M J ⊆ M′` com S não limitado segue [OPEN].
+>
+> EN — Tomita–Takesaki: in finite dimension the theorem is in the kernel for every *-subalgebra of matrices with a cyclic and separating vector (`tomita_finito_geral`, v417). In any dimension the kernel has the polar decomposition of the antilinear map and the conjugation of the pair as an anti-unitary involution; the passage `J M J ⊆ M′` with unbounded S stays [OPEN].
+
+> PT — PsiBit: os dois bits do código são uma base ortonormal de `H4`; a paridade é um operador; a base de Bell é a base lida pelo par (paridade, espelho). A degenerescência da base de Bell com autovalor `betatgl`, como está no artigo, não fecha em `H4` e segue [OPEN].
+>
+> EN — PsiBit: the two bits of the code are an orthonormal basis of `H4`; parity is an operator; the Bell basis is the basis read by the pair (parity, mirror). The degeneracy of the Bell basis with eigenvalue `betatgl`, as written in the article, does not close in `H4` and stays [OPEN].
+
+### P7. Artigo e patente (fora do README)
+
+- Artigo, teorema «Degenerescência da base de Bell no Piso de Hilbert»: precisa de redação nova depois que o «setor de ligação» for definido (PR 6). A redação fica com a thread do PsiBit; ainda não existe.
+- Patente, tabela do PsiBit: índices 2 e 3 trocados em relação à fórmula. Decisão do operador.
+- `CITING.md`: o README já traz a nota ao lado (v417); na v418 só troca a versão.
+
+## 6. Limpeza antes de fundir na main
+
+1. **Workflows de oficina a retirar.** PR 1: `oficina_boole`, `oficina_cunhas`, `oficina_parede`, `oficina_separador`, `oficina_v418`, `oficina_v418b`. PR 4: `oficina_tomita`, `oficina_fintm2`, e a pasta `tomita_oficina/`. PR 5: `oficina_setas`. PR 6: `oficina_psibit_h4`, `oficina_psibit_h4_pontes`. PR 7: `oficina_einstein`.
+2. **Caminho local do operador.** Nos quatro `ACOM_FINAL.json` do PR 1 o caminho já foi trocado por `<usuario>`, mas segue no histórico da branch. Na main, a busca literal por `C:\Users\rotol` encontra 39 arquivos (outras grafias do mesmo caminho: 14 arquivos com `Users/rotol`). **Decisão do operador pendente:** limpar ou não o histórico e os arquivos da main.
+3. **Ordem de fusão.** Os PRs 5, 6 e 7 estão empilhados sobre a branch do PR 1; o PR 4 tem base na main. A ordem é decisão da gerência e do operador.
+4. **Auditoria do kernel inteiro.** O workflow `kernel` tem sido cancelado aos 120 minutos desde a v417; os candidatos foram conferidos módulo a módulo nas oficinas. A rodada completa, do zero, é da gerência.
+5. **Oficinas locais.** Decidir se `Fecho418/*` (que fala da seta antiga) entra, é refeito para a seta atual ou fica só como registro.
+
+## 7. O que este handoff não pede
+
+- Não pede mover o gate nem mudar o estatuto de `AFronteira`.
+- Não pede selar nada como teorema da natureza: `betatgl` entra nos candidatos só como hipótese ou parâmetro.
+- Não pede incluir medidas das bancadas em texto público.
+
+## 8. Registro de atualizações
+
+- 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
