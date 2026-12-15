@@ -60,13 +60,18 @@ jobs:
           #print axioms TGLExt.OEcoEOPisoDosVazios.a_parede_do_ricochete
           #print axioms TGLExt.OEcoEOPisoDosVazios.o_piso_vale_sse_ha_no_maximo_uma_travessia
           #print axioms TGLExt.OEcoEOPisoDosVazios.duas_travessias_coerentes
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.ha_vazio_sse_algo_tentou_sair
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_vazio_supersatura_o_indistinto
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.todo_vazio_difere_do_indistinto
+          #print axioms TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_vazio_nunca_e_o_zero_absoluto
+          #print axioms TGLExt.OEcoEOPisoDosVazios.a_supersaturacao_nao_conta_as_travessias
           L
           lake env lean OficinaAudit.lean | tee audit.txt
           n=$(grep -c "depends on axioms" audit.txt || true)
           bad=$(grep -E "sorryAx|trustCompiler" audit.txt || true)
           echo "audited here ...... $n"
-          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audit.txt; then
-            echo "VERDICT: OFICINA_ECO_VAZIOS_17_TERMS_AXIOMS_IN_THE_TRIO"
+          if [ "$n" = "22" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audit.txt; then
+            echo "VERDICT: OFICINA_ECO_VAZIOS_22_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi

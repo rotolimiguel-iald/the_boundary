@@ -1,4 +1,5 @@
 import TGLExt.TheVerbalCoupling
+import TGLExt.TheSupersaturation
 
 set_option autoImplicit false
 
@@ -30,6 +31,17 @@ set_option autoImplicit false
    * `duas_travessias_coerentes`: duas travessias coerentes refletem `4β(1−β)`, que também
      não é `β`.
    Logo o piso dos vazios pede o eco como retorno ÚNICO, não como sinal que ricocheteia.
+
+6. **A supersaturação** (§6; fala do operador de 15/12/2026: «somente se algo tentou sair,
+   porque é o estado supersaturado que a TGL não admite»): com o `Supersaturated` já selado
+   em `TheSupersaturation`, a restrição «ser vazio» supersatura a configuração indistinta
+   (nada saiu, resto = média); há vazio se e só se algo tentou sair
+   (`ha_vazio_sse_algo_tentou_sair`); todo vazio difere do indistinto
+   (`todo_vazio_difere_do_indistinto`); e o vazio nunca é o zero absoluto
+   (`o_vazio_nunca_e_o_zero_absoluto`). O QUE FALTA entre o princípio e a hipótese fica em
+   teorema: `a_supersaturacao_nao_conta_as_travessias` — «há vazio ↔ algo tentou sair» vale
+   igual para QUALQUER número `n ≥ 1` de travessias, logo o princípio força a saída mas não
+   fixa que a travessia é única. A hipótese continua com nome.
 
 ## ⚠ O que este arquivo NÃO faz
 
@@ -308,6 +320,89 @@ theorem duas_travessias_coerentes {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) :
   calc (2 * Real.sin (thetaMiguel β) * Real.cos (thetaMiguel β)) ^ 2
       = 4 * Real.sin (thetaMiguel β) ^ 2 * Real.cos (thetaMiguel β) ^ 2 := by ring
     _ = 4 * β * (1 - β) := by rw [hs, hc]
+
+/-! ## 6. A supersaturação: só há vazio se algo tentou sair -/
+
+namespace HipoteseDaTravessiaUnica
+
+variable {β : ℝ}
+
+/-- [DEF] SER VAZIO: o resto está estritamente abaixo da média. -/
+def EVazio (H : HipoteseDaTravessiaUnica β) : Prop := H.resto < H.media
+
+/-- [DEF] A CONFIGURAÇÃO INDISTINTA: nada tentou sair, o resto é a própria média. É a fase
+    em que não há vazio nenhum para ler. -/
+def indistinto (β m : ℝ) (hm : 0 < m) : HipoteseDaTravessiaUnica β where
+  media := m
+  media_pos := hm
+  fica := m
+  sai := 0
+  fica_nonneg := hm.le
+  sai_nonneg := le_rfl
+  conserva := add_zero m
+  resto := m
+  retorno := by rw [mul_zero, add_zero]
+
+/-- [REAL, CONDICIONAL] ★★ HÁ VAZIO SE E SÓ SE ALGO TENTOU SAIR (para `β < 1`):
+    `ρ_v < ρ̄ ↔ 0 < sai`. -/
+theorem ha_vazio_sse_algo_tentou_sair (h0 : 0 ≤ β) (h1 : β < 1)
+    (H : HipoteseDaTravessiaUnica β) : H.EVazio ↔ 0 < H.sai := by
+  unfold EVazio
+  have h := H.o_que_saiu_e_o_transmitido h0 h1.le
+  rw [pesoTransmitido_eq h0 h1.le] at h
+  have hp : 0 < 1 - β := sub_pos.mpr h1
+  constructor
+  · intro hv
+    have hpos : 0 < (1 - β) * H.sai := by linarith
+    rcases lt_or_eq_of_le H.sai_nonneg with hs | hs
+    · exact hs
+    · rw [← hs, mul_zero] at hpos
+      exact absurd hpos (lt_irrefl 0)
+  · intro hs
+    have hpos : 0 < (1 - β) * H.sai := mul_pos hp hs
+    linarith
+
+/-- [REAL] ★ «SER VAZIO» SUPERSATURA O INDISTINTO (no sentido selado de
+    `TGLExt.Supersaturated`): a configuração em que nada saiu não satisfaz a restrição. -/
+theorem o_vazio_supersatura_o_indistinto (β m : ℝ) (hm : 0 < m) :
+    Supersaturated (fun H : HipoteseDaTravessiaUnica β => H.EVazio) (indistinto β m hm) := by
+  show ¬ (m < m)
+  exact lt_irrefl m
+
+/-- [REAL] ★★ TODO VAZIO DIFERE DO INDISTINTO: é `supersaturation_forces_the_instance`
+    lido aqui. A instância (o vazio) é forçada a diferir da fase em que nada saiu. -/
+theorem todo_vazio_difere_do_indistinto (H : HipoteseDaTravessiaUnica β) (hv : H.EVazio)
+    (m : ℝ) (hm : 0 < m) : H ≠ indistinto β m hm :=
+  supersaturation_forces_the_instance _ _ H (o_vazio_supersatura_o_indistinto β m hm) hv
+
+/-- [REAL, CONDICIONAL] ★ O VAZIO NUNCA É O ZERO ABSOLUTO: para `0 < β`, `0 < ρ_v`. O
+    outro extremo também não é admitido: o piso impede o esvaziamento total. -/
+theorem o_vazio_nunca_e_o_zero_absoluto (h0 : 0 < β) (h1 : β ≤ 1)
+    (H : HipoteseDaTravessiaUnica β) : 0 < H.resto :=
+  lt_of_lt_of_le (mul_pos h0 H.media_pos) (H.o_piso_dos_vazios h0.le h1)
+
+end HipoteseDaTravessiaUnica
+
+/-- [REAL] ★★★ A SUPERSATURAÇÃO NÃO CONTA AS TRAVESSIAS. Para `0 < β < 1` e QUALQUER
+    `n ≥ 1`: na família das `n` travessias, «há vazio ↔ algo tentou sair» vale do mesmo
+    jeito. Logo o princípio «só há vazio se algo tentou sair» é satisfeito tanto pela
+    travessia única quanto pelo ricochete: ele força a saída, mas NÃO deriva que a
+    travessia é única. É exatamente o que falta entre o princípio e a hipótese. -/
+theorem a_supersaturacao_nao_conta_as_travessias {β : ℝ} (h0 : 0 < β) (h1 : β < 1)
+    {n : ℕ} (hn : 1 ≤ n) {media fica sai : ℝ} (hs : 0 ≤ sai) (hc : fica + sai = media) :
+    restoComTravessias β n fica sai < media ↔ 0 < sai := by
+  unfold restoComTravessias
+  rw [pesoRefletido_eq h0.le h1.le, ← hc]
+  have hp : β ^ n < 1 :=
+    lt_of_le_of_lt (by simpa using pow_le_pow_of_le_one h0.le h1.le hn) h1
+  constructor
+  · intro h
+    rcases lt_or_eq_of_le hs with h' | h'
+    · exact h'
+    · rw [← h'] at h
+      simp at h
+  · intro h
+    nlinarith [mul_pos (sub_pos.mpr hp) h]
 
 end
 
