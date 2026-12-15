@@ -43,7 +43,7 @@ permissions:
 jobs:
   build-one:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
       KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
     steps:
