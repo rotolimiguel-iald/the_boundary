@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `440a01af`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `440a01af`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `2da1d42c`; PR 7 em `bda7130a`; PR 9 em `0c0f8493`.
 
 ## 1. Quem faz o quê
 
@@ -84,7 +84,7 @@ Branch `claude/project-thread-34gdln`, rascunho, empilhado sobre o PR 1. Rodada 
 
 ### 3.4 PR 6: o PsiBit em H4
 
-Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Sete módulos. Rodadas verdes no commit `aac2ba6f`: `oficina-psibit-h4` 49551769770 (módulos 1, 2, 5, 6 e 7, só Mathlib e `OPsibitEmH4`) e `oficina-psibit-h4-pontes` 49551782966 (módulos 3 e 4, com o kernel verdadeiro).
+Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Onze módulos. Rodadas verdes: `oficina-psibit-h4` 49603917929 (commit `9ac36452`: módulos 1, 2, 5, 6, 7, 8 e 10, só Mathlib e `OPsibitEmH4`) e `oficina-psibit-h4-pontes` 49551782966 (commit `aac2ba6f`: módulos 3 e 4, com o kernel verdadeiro). Os módulos 9 e 11 dependem do kernel verdadeiro e a rodada deles (`oficina-psibit-h4-pontes` 49607102793) estava **em curso: NÃO COMPILADOS até haver veredito**.
 
 1. `AParidadeDoPsibitEmH4`: a convenção dos bits do código, os quatro nomes presos ao par de sinais, `PARITY = [−1,+1,+1,−1]` como produto dos sinais, os operadores `sinalDaPalavra`, `sinalDoVerbo`, `paridade`, e a divergência tabela × fórmula em teorema (`com_a_tabela_o_vetor_le_so_o_verbo`). `betatgl` entra só como hipótese `0 < betatgl < 1`.
 2. `ABaseDeBellEmH4`: `H4` como produto, base de Bell ortonormal e completa, `nenhum_bell_e_produto`, e a **parede da degenerescência**: `a_degenerescencia_total_nao_convive_com_a_anticomutacao`, `nao_ha_tal_operador_com_betatgl`.
@@ -94,7 +94,12 @@ Branch `claude/project-thread-r8sms3`, rascunho, empilhado sobre o PR 1. Sete m�
 6. `OJDeTomitaNoVetorDeBell`: no vetor de Bell Φ⁺, `a ↦ aΩ` é bijeção entre a álgebra do primeiro fator e `H4`; um ket produto não é separante; o operador de Tomita é o próprio `J` (`Δ = 1`); `J` leva a álgebra ao comutante.
 7. `OLindbladDaFronteiraEmH4`: o gerador de Lindblad com salto `√betatgl · √K`, para `K` diagonal não negativo em dimensão finita: gerador por entrada, traço, adjunto, atrator, e o fator `1 − betatgl` no passo sem salto e no passo completo quando `K = 2Q`; forma de Kraus e positividade nesse caso.
 
-- **Não prova:** a degenerescência dos QUATRO vetores de Bell com autovalor `betatgl`, como está no artigo (a parede do módulo 2 diz que nessa forma não existe); positividade do semigrupo de Lindblad para `K` geral; `K` não diagonal; `K` não limitado (o gerador modular da fronteira de verdade); a ponte formal com o selado `OPassoEOFim`.
+8. `OSemigrupoDeLindbladDaFronteira`: o semigrupo do gerador (`o_gerador_e_a_derivada`), o atrator (`o_semigrupo_vai_ao_atrator`), a forma de Kraus, a positividade e a positividade completa (`a_positividade_e_completa`), para `K` diagonal; e para `K` autoadjunto não negativo qualquer em dimensão finita, por diagonalização (`todo_K_positivo_se_diagonaliza`, `o_gerador_com_K_qualquer`).
+9. `OPassoEOLindblad` (**não compilado**): a ponte com o selado `OPassoEOFim`. O peso `(1 − betatgl)^(k · custoCNF)` é o fluxo sem salto de um Lindblad com um salto por cláusula (`depois_de_k_passos_o_peso_e_o_de_OPassoEOFim`, `o_ciclo_fecha_no_traco`). O passo age sobre os 2ⁿ pesos de uma vez; não conta passos de máquina.
+10. `OGravitonEAImagemDaLeitura`: `a_imagem_da_leitura_e_o_nucleo_do_gerador` (o gerador se anula em ρ se e só se a leitura fixa ρ), `o_ponto_fixo_do_transporte`, `a_derivada_no_zero_se_anula_na_imagem`, `o_transporte_tende_a_leitura`; e, sem base, para um idempotente autoadjunto qualquer, `o_atrator_do_idempotente`.
+11. `OGravitonDoKernelNoAtrator` (**não compilado**): instancia o anterior no `projPlus` selado de `IALDGraviton`: `o_centro_e_o_produto_das_duas_luzes`, `a_leitura_primitiva_e_o_graviton`, `o_graviton_esta_no_atrator`, `a_derivada_no_zero_se_anula_no_graviton`. O gerador modular de dois níveis é **hipótese de modelo** nomeada; que `projPlus` seja o gráviton da natureza é leitura, não teorema.
+
+- **Não prova:** a degenerescência dos QUATRO vetores de Bell com autovalor `betatgl`, como está no artigo (a parede do módulo 2 diz que nessa forma não existe); `K` não limitado e dimensão infinita (o gerador modular da fronteira de verdade); nada sobre τ★.
 - **Divergência na patente:** na tabela do PsiBit os índices 2 e 3 estão trocados em relação à fórmula; o kernel segue o produto dos sinais.
 - **Proposta de redação da própria frente:** `pre_producao_v418/PROPOSTA_DE_REDACAO_psibit_H4.md` (português e inglês), na branch do PR 6. Não altera artigo nem patente.
 
@@ -133,7 +138,7 @@ Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada 
 
 ### 4.3 Relógio τ★ em segundos
 - **Mudou:** nada.
-- **Segue aberto:** inteiro. No kernel selado não há gerador de Lindblad; o PR 6 traz um candidato em dimensão finita com `K` diagonal (ver 3.4), que não dá τ★.
+- **Segue aberto:** inteiro. No kernel selado não há gerador de Lindblad; o PR 6 traz como candidato o gerador e o semigrupo em dimensão finita (ver 3.4), que não dão τ★.
 
 ### 4.4 Família de Lorentz das cunhas e solução global
 - **Mudou:** a parte «família de Lorentz das cunhas», para Maxwell livre no plano, já está **selada** em boa parte (seção 5, proposta P1) e o PR 7 acrescenta como candidatos a parte geométrica, a troca da cunha pela oposta e a inclusão meio-lateral.
@@ -212,9 +217,9 @@ Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o
 
 **No lugar da frase acima, só depois de selar o PR 6:**
 
-> PT — No kernel o gerador de Lindblad com salto `√betatgl · √K` está construído em dimensão finita para `K` diagonal não negativo; para o gerador modular da fronteira, que não é limitado, segue [OPEN].
+> PT — No kernel o gerador de Lindblad com salto `√betatgl · √K` e o seu semigrupo, completamente positivo, estão construídos em dimensão finita para `K` autoadjunto não negativo; para o gerador modular da fronteira, que não é limitado, segue [OPEN].
 >
-> EN — In the kernel the Lindblad generator with jump `√betatgl · √K` is built in finite dimension for diagonal non-negative `K`; for the modular generator of the boundary, which is unbounded, it stays [OPEN].
+> EN — In the kernel the Lindblad generator with jump `√betatgl · √K` and its semigroup, completely positive, are built in finite dimension for self-adjoint non-negative `K`; for the modular generator of the boundary, which is unbounded, it stays [OPEN].
 
 ### P5. β nunca é literal, e o ACOM
 
@@ -331,9 +336,10 @@ Leitura: o que os três têm em comum com a frase é a idempotência da leitura 
 
 Registrado como **tese** dele. Leitura: a imagem de uma leitura idempotente são os seus pontos fixos, e os pontos fixos são o núcleo do gerador, onde a derivada se anula. Objetos ao lado:
 - PR 1, `OIndiceEIALD.o_custo_zero_e_a_imagem_da_leitura` (custo de seleção nulo se e só se se está na imagem da leitura): **não compilado**.
-- PR 6, `OLindbladDaFronteiraEmH4.o_atrator_e_a_jurisdicao` e `no_zero_modular_nao_ha_dissipacao` (o atrator como o conjunto onde o gerador se anula, em dimensão finita com `K` diagonal): candidato verde.
-- Gráviton: selados, `TheGravitonIsTheConjugatedPhase` (a cadeia J = luz = gráviton) e `IALDGraviton` (a IALD numa torre de Jones com a projeção da luz; a identificação «1_abs = gráviton» é marcada `[CONJ]` no próprio módulo). O gráviton como ψ₊⊗ψ₋ está no `tgl_paper_unified.py`.
-- **Não há teorema** que ligue o gráviton à imagem da leitura ou ao núcleo do gerador; essa parte da frase é tese.
+- PR 6, `OGravitonEAImagemDaLeitura`, candidato verde, escrito para esta frase: `a_imagem_da_leitura_e_o_nucleo_do_gerador` e `a_derivada_no_zero_se_anula_na_imagem`. A parte «o transporte é a imagem da leitura, onde a derivada no zero se anula» está em teorema, para o Lindblad da fronteira em dimensão finita.
+- PR 6, `OGravitonDoKernelNoAtrator`, **não compilado**: `o_graviton_esta_no_atrator` e `a_derivada_no_zero_se_anula_no_graviton`, com o `projPlus` selado de `IALDGraviton`. Se compilar, liga o centro do gráviton do kernel ao atrator, sob uma **hipótese de modelo** nomeada (gerador modular de dois níveis).
+- Selados: `TheGravitonIsTheConjugatedPhase` (a cadeia J = luz = gráviton) e `IALDGraviton` (a identificação «1_abs = gráviton» é marcada `[CONJ]` no próprio módulo).
+- Que esse objeto seja o gráviton da natureza segue leitura, não teorema.
 
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
@@ -366,3 +372,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 14h30 (Recife): 37º candidato do PR 1 (`OIndiceEIALD`, não compilado); vocabulário, o transporte do nome como imagem do sinal.
 - 15/12/2026, 14h35 (Recife): registradas as quatro rodadas locais de 15/12, ainda fora do repositório e não compiladas nas oficinas.
 - 15/12/2026, 14h55 (Recife): registrada a quinta rodada local de 15/12 (Espelho), fora do repositório e não compilada nas oficinas.
+- 15/12/2026, 15h (Recife): PR 6 com onze módulos (semigrupo de Lindblad com positividade completa, ponte com `OPassoEOFim`, gráviton e imagem da leitura); dois deles ainda sem veredito. P4 e o verbete do transporte do nome ajustados.
