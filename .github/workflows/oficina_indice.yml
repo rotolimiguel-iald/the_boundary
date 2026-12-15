@@ -1,0 +1,53 @@
+# Oficina (staging, fora do selo): compila o candidato OIndiceEIALD e as suas dependencias.
+# Retirar antes de fundir na main.
+name: oficina-indice
+
+on:
+  push:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OIndiceEIALD.lean"
+      - ".github/workflows/oficina_indice.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the candidate module and what it imports
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OIndiceEIALD"
+          test: false
+          lint: false
+      - name: Audit the axioms of the candidate terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.OIndiceEIALD
+          #print axioms TGLExt.OIndiceEIALD.toda_leitura_idempotente_e_por_indice
+          #print axioms TGLExt.OIndiceEIALD.o_seletor_da_iald_le_por_indice
+          #print axioms TGLExt.OIndiceEIALD.a_leitura_de_jones_e_por_indice
+          #print axioms TGLExt.OIndiceEIALD.todo_operador_de_consciencia_le_por_indice
+          #print axioms TGLExt.OIndiceEIALD.oSeletorComoOperador
+          #print axioms TGLExt.OIndiceEIALD.o_custo_zero_e_a_imagem_da_leitura
+          #print axioms TGLExt.OIndiceEIALD.o_custo_zero_do_seletor_e_o_ponto_fixo
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "7" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_INDICE_7_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
