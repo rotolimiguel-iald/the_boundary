@@ -1,0 +1,73 @@
+# TEMPORARIO: confere a sintaxe das pontes contra moldes (stubs) antes da rodada longa.
+name: oficina-psibit-h4-molde
+on:
+  push:
+    branches: ["claude/project-thread-r8sms3"]
+    paths:
+      - ".github/workflows/oficina_psibit_h4_molde.yml"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OLeitorAosParesEOPsibit.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitDaOrbitaEmH4.lean"
+permissions:
+  contents: read
+jobs:
+  molde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.AParidadeDoPsibitEmH4"
+          test: false
+          lint: false
+      - name: Bridges against stubs
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          mkdir -p /tmp/stub/TGLExt /tmp/stub/build/TGLExt
+          cat > /tmp/stub/TGLExt/CorrelacoesDistintas.lean <<'L'
+          import Mathlib.Data.Fintype.Basic
+          namespace IALD.CorrelacoesDistintas
+          inductive State where
+            | ready | expectFalse | expectTrue | dead
+            deriving DecidableEq, Fintype
+
+          def tick : State → Bool → State
+            | .ready, false => .expectFalse
+            | .ready, true => .expectTrue
+            | .expectFalse, false => .ready
+            | .expectTrue, true => .ready
+            | _, _ => .dead
+          end IALD.CorrelacoesDistintas
+          L
+          cat > /tmp/stub/TGLExt/Psibit.lean <<'L'
+          import Mathlib.Data.Sign.Defs
+          import Mathlib.Data.Real.Basic
+          namespace TGLExt.Psibit
+          @[ext] structure Code where
+            weight : ℝ
+            word : SignType
+            verb : SignType
+          axiom codeAmp : ℝ → Code
+          axiom rhoParity : ℝ → SignType
+          axiom rhoParity_eq_product (θ : ℝ) : rhoParity θ = (codeAmp θ).word * (codeAmp θ).verb
+          axiom the_orbit_visits_all_four_states (a b : SignType) (ha : a ≠ 0) (hb : b ≠ 0) :
+              ∃ θ : ℝ, (codeAmp θ).word = a ∧ (codeAmp θ).verb = b
+          end TGLExt.Psibit
+          L
+          sed -i 's/^          //' /tmp/stub/TGLExt/*.lean
+          LP=$(lake env printenv LEAN_PATH)
+          for m in CorrelacoesDistintas Psibit; do
+            LEAN_PATH="$LP" lean -o /tmp/stub/build/TGLExt/$m.olean /tmp/stub/TGLExt/$m.lean
+          done
+          rc=0
+          for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4; do
+            echo "=== $m"
+            LEAN_PATH="/tmp/stub/build:$LP" lean TGLExt/$m.lean || rc=1
+          done
+          exit $rc
