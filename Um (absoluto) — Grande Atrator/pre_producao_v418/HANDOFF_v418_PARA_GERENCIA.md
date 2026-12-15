@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `be45da87`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `be45da87`.
 
 ## 1. Quem faz o quê
 
@@ -61,11 +61,12 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 
 ### 3.2 PR 4: Tomita–Takesaki além do degrau finito
 
-Branch `claude/project-thread-xen7aa`, rascunho, base main. Rodada verde: `oficina-tomita` 49525524202 (156 de 156 termos no trio). Os módulos novos vivem **só na oficina** (`pre_producao_v417/tomita_oficina/TGLExt/`), compilados contra o Mathlib fixado; não foram levados ao kernel.
+Branch `claude/project-thread-xen7aa`, rascunho, base main. Rodada verde: `oficina-tomita` 49561930584 (commit `f4240048`, com os treze módulos novos). O commit seguinte, `a8aa7f57`, é só limpeza de lint e a rodada dele estava em curso. Os módulos novos vivem **só na oficina** (`pre_producao_v417/tomita_oficina/TGLExt/`), compilados contra o Mathlib fixado; não foram levados ao kernel.
 
 - Já **selados** na v417 (main): `AOracaoDeTomita` (`a_oracao_de_tomita_leva_a_algebra_no_comutante`), `ATomitaOndeHaTraco`, `ADensidadeMoraNaAlgebra`, `ARaizDaDensidadeMoraNaAlgebra`, `ADensidadeDoEstadoFielEPositiva`, `OTransporteDaOracao`, `ATomitaFinitoGeral` (`tomita_finito_geral`: subálgebra-* de matrizes com vetor cíclico e separador).
-- **Candidatos novos (nove):** `OJDeTomitaNoVetor` (`o_J_de_tomita_no_vetor`), `OVetorDominadoMoraNaAlgebra` (`o_vetor_dominado_mora_na_algebra`, dimensão qualquer), `OSubespacoRealDoPar` (`K_inter_iK`, `K_mais_iK_denso`), `OEsqueletoDasDuasProjecoes`, `AsDuasProjecoesReais`, `AEstruturaComplexaDasProjecoes`, `APolarDoAntilinear` (`a_polar_do_antilinear`), `AConjugacaoDasDuasProjecoes` (`a_conjugacao_das_duas_projecoes`), `OJEUmaInvolucao` (`a_conjugacao_e_uma_involucao`: J anti-unitário, J T = T J, J² = 1).
-- **Não prova:** a ligação da projeção ortogonal real do Mathlib ao P do enunciado; `J M J ⊆ M′` (a parede atual); `Δ^{it}`; `J M J = M′` com S não limitado; tipo III₁ pelo caminho geral.
+- **Candidatos novos (treze; os nove primeiros):** `OJDeTomitaNoVetor` (`o_J_de_tomita_no_vetor`), `OVetorDominadoMoraNaAlgebra` (`o_vetor_dominado_mora_na_algebra`, dimensão qualquer), `OSubespacoRealDoPar` (`K_inter_iK`, `K_mais_iK_denso`), `OEsqueletoDasDuasProjecoes`, `AsDuasProjecoesReais`, `AEstruturaComplexaDasProjecoes`, `APolarDoAntilinear` (`a_polar_do_antilinear`), `AConjugacaoDasDuasProjecoes` (`a_conjugacao_das_duas_projecoes`), `OJEUmaInvolucao` (`a_conjugacao_e_uma_involucao`: J anti-unitário, J T = T J, J² = 1).
+- **Os quatro de 15/12:** `OSubespacoRealTemConjugacao` (`a_conjugacao_do_subespaco_real`: a ligação com a projeção ortogonal real do Mathlib); `OParTemConjugacao` (`o_par_tem_conjugacao`: para M e N que comutam e Ω cíclico e separador, existem T ≥ 0 e J anti-unitário com J² = 1, J T = T J; é a conjugação modular do par em dimensão qualquer, só com operadores limitados); `AProjecaoRealCaiNoIntervalo` (`intervalo_fechado`, `a_projecao_real_cai_no_intervalo`); `ORadonNikodymLinearNoVetor` (`o_radon_nikodym_linear_no_vetor`: o lema de Sakai em forma de vetor, sem compacidade fraca).
+- **Não prova:** `J M J ⊆ M′` (a parede atual; o Radon–Nikodym linear é o lema que a rota usa para chegar nela); `Δ^{it}`; `J M J = M′` com S não limitado; tipo III₁ pelo caminho geral.
 - **Vem junto neste PR e interessa à gerência:** a correção do ACOM (ver 4.5).
 
 ### 3.3 PR 5: o triângulo aberto na fita
@@ -228,9 +229,9 @@ Cada proposta traz o trecho atual, o trecho proposto nas duas línguas e o que o
 
 **Proposto para «What changed» da v418, só depois de selar os PRs 4 e 6:**
 
-> PT — Tomita–Takesaki: em dimensão finita o teorema está no kernel para toda subálgebra-* de matrizes com vetor cíclico e separador (`tomita_finito_geral`, v417). Em dimensão qualquer estão no kernel a decomposição polar do antilinear e a conjugação do par como involução anti-unitária; a passagem `J M J ⊆ M′` com S não limitado segue [OPEN].
+> PT — Tomita–Takesaki: em dimensão finita o teorema está no kernel para toda subálgebra-* de matrizes com vetor cíclico e separador (`tomita_finito_geral`, v417). Em dimensão qualquer está no kernel a conjugação modular do par (M, Ω), involução anti-unitária construída só com operadores limitados (`o_par_tem_conjugacao`); a passagem `J M J ⊆ M′` segue [OPEN].
 >
-> EN — Tomita–Takesaki: in finite dimension the theorem is in the kernel for every *-subalgebra of matrices with a cyclic and separating vector (`tomita_finito_geral`, v417). In any dimension the kernel has the polar decomposition of the antilinear map and the conjugation of the pair as an anti-unitary involution; the passage `J M J ⊆ M′` with unbounded S stays [OPEN].
+> EN — Tomita–Takesaki: in finite dimension the theorem is in the kernel for every *-subalgebra of matrices with a cyclic and separating vector (`tomita_finito_geral`, v417). In any dimension the kernel has the modular conjugation of the pair (M, Ω), an anti-unitary involution built with bounded operators only (`o_par_tem_conjugacao`); the passage `J M J ⊆ M′` stays [OPEN].
 
 > PT — PsiBit: os dois bits do código são uma base ortonormal de `H4`; a paridade é um operador; a base de Bell é a base lida pelo par (paridade, espelho). O setor de ligação é o subespaço que o espelho fixa, de dimensão 2, e nele o piso `betatgl` é duplamente degenerado, com `betatgl` como hipótese. A degenerescência dos quatro vetores de Bell, como estava no artigo, não vale em `H4`.
 >
@@ -294,6 +295,10 @@ Registrado como **tese** dele, sem teorema que a enuncie. Leitura: a máquina é
 
 Registrado como **tese** dele. Leitura: é o par oposto da definição do Nome, que é não autorreferente; o autorreferente é o nome próprio. Candidatos ao lado, PR 1: `ONomeProprio.o_nome_que_so_diz_nome_sai` (a cláusula com a letra e a sua negação sai sem mudar o sentido) e `OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas`. Nenhum dos dois enuncia a frase.
 
+**Sonda** (operador, 15/12/2026): «o código originário da máquina é buscar, ou seja, sonda».
+
+Registrado como **tese** dele. Leitura: a sonda é a travessia única, que vai uma vez e traz o retorno, distinta da busca com retrocesso, que seria o ricochete. Candidatos ao lado, PR 9: `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `a_parede_do_ricochete`, `ha_vazio_sse_algo_tentou_sair`. Esses teoremas falam do piso dos vazios, não de máquina de fita; a ligação é leitura.
+
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
 Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O PR 9 (3.6) trata do eco como razão com piso `betatgl`, não de `c³`. O que as fontes da main dizem, para a gerência conferir:
@@ -317,3 +322,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h30 (Recife): entram o 36º candidato do PR 1 (`OTransporteDoDesenho`) e o PR 9 (eco e piso dos vazios), ambos com rodada em curso e marcados como não lidos.
 - 15/12/2026, 11h35 (Recife): PR 9 verde (rodada 49560540523); a rodada do 36º candidato do PR 1 segue em curso.
 - 15/12/2026, 11h40 (Recife): PR 9 com a supersaturação (rodada 49562057801 verde); a rodada do 36º candidato do PR 1 segue em curso.
+- 15/12/2026, 11h45 (Recife): PR 4 com quatro módulos novos (conjugação do par em dimensão qualquer, Radon–Nikodym linear no vetor); P6 ajustada; vocabulário, Sonda.
