@@ -1,4 +1,4 @@
-# Oficina (staging, fora do selo): compila a rodada «Espelho» (Espelhamento.lean) contra o
+# Oficina (staging, fora do selo): compila a rodada «Espelho» (EspelhamentoNoKernel.lean) contra o
 # kernel verdadeiro e os modulos dos PRs 1, 6 e 9. Retirar antes de fundir na main.
 name: oficina-psibit-h4-espelho
 
@@ -17,7 +17,7 @@ permissions:
 jobs:
   build-one:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     env:
       KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
     steps:
@@ -28,14 +28,14 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.Espelho418.Espelhamento"
+          build-args: "TGLExt.Espelho418.EspelhamentoNoKernel"
           test: false
           lint: false
       - name: No sorry, no axiom, no native_decide in the source
         shell: bash
         run: |
           cd "$KERNEL/TGLExt/Espelho418"
-          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" Espelhamento.lean; then
+          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" EspelhamentoNoKernel.lean; then
             echo "VERDICT: FAIL (source filter)"; exit 1
           fi
       - name: Audit the axioms of every theorem of the mirror module
@@ -43,8 +43,8 @@ jobs:
         run: |
           cd "$KERNEL"
           {
-            echo "import TGLExt.Espelho418.Espelhamento"
-            grep -oE "^theorem [A-Za-z0-9_'.]+" TGLExt/Espelho418/Espelhamento.lean | awk '{print "#print axioms Mirror418." $2}'
+            echo "import TGLExt.Espelho418.EspelhamentoNoKernel"
+            grep -oE "^theorem [A-Za-z0-9_'.]+" TGLExt/Espelho418/EspelhamentoNoKernel.lean | awk '{print "#print axioms Mirror418." $2}'
           } > OficinaAudit.lean
           want=$(grep -c "#print axioms" OficinaAudit.lean)
           lake env lean OficinaAudit.lean | tee audit.txt

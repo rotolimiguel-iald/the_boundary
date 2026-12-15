@@ -1,28 +1,6 @@
-import TGLExt.OPsibitEmH4
-import TGLExt.AParidadeDoPsibitEmH4
-import TGLExt.ABaseDeBellEmH4
-import TGLExt.OSetorDeLigacaoEmH4
-import TGLExt.OJDeTomitaNoVetorDeBell
-import TGLExt.OLindbladDaFronteiraEmH4
-import TGLExt.OSemigrupoDeLindbladDaFronteira
-import TGLExt.OPassoEOLindblad
-import TGLExt.OGravitonEAImagemDaLeitura
-import TGLExt.OGravitonDoKernelNoAtrator
-import TGLExt.OPassoEOFim
-import TGLExt.IALDGraviton
-import TGLExt.TheGravitonIsTheConjugatedPhase
-import TGLExt.OEcoEOPisoDosVazios
+import TGLExt.Espelho418.NewPR
+import TGLExt.Espelho418.ProbePR
 import TGLExt.OIndiceEIALD
-import TGLExt.SelectionCost
-
-/-!
-# Espelhamento (oficina local do operador, rodada «Espelho» de 15/12/2026)
-
-Corpo como veio de `Espelho_v418_15dez/Espelhamento.lean` (ChatGPT, bancada local), com duas
-mudanças só: os imports dos feixes locais (`NewPR`, `ProbePR`, `IndexPR`) foram trocados pelos
-módulos verdadeiros do kernel e dos PRs 1, 6 e 9, e as linhas `#print axioms` do fim foram
-retiradas (a auditoria é feita pela oficina do GitHub). Nada aqui move `AFronteira` ([OPEN]).
--/
 
 set_option autoImplicit false
 namespace Mirror418
@@ -802,3 +780,92 @@ theorem single_is_already_stationary (a b : ℝ) (hne : a ≠ b) :
 
 end
 end Mirror418
+
+#print axioms Mirror418.entry
+#print axioms Mirror418.lift_faithful
+#print axioms Mirror418.lift_adjoint
+#print axioms Mirror418.primitive_pair
+#print axioms Mirror418.primitive_ladder
+#print axioms Mirror418.J_keeps_the_pair
+#print axioms Mirror418.mirror_completes
+#print axioms Mirror418.single_not_fixed
+#print axioms Mirror418.mirror_mate_unique
+#print axioms Mirror418.balanced_iff
+#print axioms Mirror418.unique_completion
+#print axioms Mirror418.square_is_not_the_mixed_pair
+#print axioms Mirror418.primitive_and_phase_generate
+#print axioms Mirror418.read_formula
+#print axioms Mirror418.read_lands
+#print axioms Mirror418.read_fixed
+#print axioms Mirror418.reread
+#print axioms Mirror418.read_invariant
+#print axioms Mirror418.necessary_reader
+#print axioms Mirror418.index_of_the_signal
+#print axioms Mirror418.cost_iff_image
+#print axioms Mirror418.cost_iff_bound
+#print axioms Mirror418.image_iff_floor
+#print axioms Mirror418.read_many
+#print axioms Mirror418.fixed_line
+#print axioms Mirror418.blocks_idem
+#print axioms Mirror418.actual_image
+#print axioms Mirror418.pure_criterion
+#print axioms Mirror418.support_bell
+#print axioms Mirror418.bell_criterion
+#print axioms Mirror418.word_test
+#print axioms Mirror418.parity_forced
+#print axioms Mirror418.no_diagonal_selector
+#print axioms Mirror418.all_superpositions
+#print axioms Mirror418.decay_of_the_cross_term
+#print axioms Mirror418.jump_from_word
+#print axioms Mirror418.keep_from_mirror
+#print axioms Mirror418.complete
+#print axioms Mirror418.transfer_positive
+#print axioms Mirror418.transfer_trace
+#print axioms Mirror418.transfer_entry
+#print axioms Mirror418.supported_after
+#print axioms Mirror418.transfer_fixed
+#print axioms Mirror418.transfer_idempotent
+#print axioms Mirror418.driver_formula
+#print axioms Mirror418.stationary_image
+#print axioms Mirror418.bound_support
+#print axioms Mirror418.stationary_iff_bound
+#print axioms Mirror418.restore_is_twice
+#print axioms Mirror418.restore_again
+#print axioms Mirror418.full_signal
+#print axioms Mirror418.only_trace_iff
+#print axioms Mirror418.return_signal
+#print axioms Mirror418.repeated_return
+#print axioms Mirror418.probe_to_pair
+#print axioms Mirror418.probe_to_Bell
+#print axioms Mirror418.probe_cost
+#print axioms Mirror418.probe_reread
+#print axioms Mirror418.primitive_coefficient
+#print axioms Mirror418.coherence_value
+#print axioms Mirror418.signal_sum_value
+#print axioms Mirror418.step_and_end
+#print axioms Mirror418.discriminant
+#print axioms Mirror418.same_coordinates
+#print axioms Mirror418.lift_one
+#print axioms Mirror418.lift_add
+#print axioms Mirror418.lift_scale
+#print axioms Mirror418.complement
+#print axioms Mirror418.mirror_is_the_other_corner
+#print axioms Mirror418.silent_iff_reading
+#print axioms Mirror418.balanced_at_rest
+#print axioms Mirror418.sum_of_weights
+#print axioms Mirror418.scalar_reading
+#print axioms Mirror418.intersection
+#print axioms Mirror418.return_weights
+#print axioms Mirror418.returns_are_balanced
+#print axioms Mirror418.probe_convergence
+#print axioms Mirror418.same_reading
+#print axioms Mirror418.same_clock
+#print axioms Mirror418.separate_channel
+#print axioms Mirror418.no_second_jump
+#print axioms Mirror418.lift_sub
+#print axioms Mirror418.read_during_flow
+#print axioms Mirror418.finite_signal
+#print axioms Mirror418.nonzero_return_differs
+#print axioms Mirror418.raw_flow_not_at_limit
+#print axioms Mirror418.after_both_readings
+#print axioms Mirror418.single_is_already_stationary

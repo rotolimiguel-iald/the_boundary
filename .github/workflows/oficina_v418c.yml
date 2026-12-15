@@ -1,0 +1,67 @@
+# Oficina (staging, fora do selo): compila, por grupo, as quatro rodadas locais de 15/12
+# (Escolha, Existencia, Palavra, Residuo), com os imports apontando para os modulos atuais do
+# PR 1. Retirar antes de fundir.
+name: oficina-v418c
+
+on:
+  push:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Escolha418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Existencia418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PalavraCNF418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Residuo418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Espelho418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Bloqueio418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Omega418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OContornoEOReferente.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
+      - ".github/workflows/oficina_v418c.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-group:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - grupo: escolha
+            alvos: "TGLExt.Escolha418.BasePR TGLExt.Escolha418.BoundedReader TGLExt.Escolha418.Chain TGLExt.Escolha418.Clipped TGLExt.Escolha418.Convergence TGLExt.Escolha418.CorePR TGLExt.Escolha418.LinearDeadline TGLExt.Escolha418.Peak TGLExt.Escolha418.RawVolume TGLExt.Escolha418.Reader TGLExt.Escolha418.Recover TGLExt.Escolha418.Recovery TGLExt.Escolha418.Relay "
+          - grupo: existencia
+            alvos: "TGLExt.Existencia418.AllOrders TGLExt.Existencia418.Auxiliar TGLExt.Existencia418.Chain TGLExt.Existencia418.ChainCore TGLExt.Existencia418.Charge TGLExt.Existencia418.Decide TGLExt.Existencia418.DenseWall TGLExt.Existencia418.Execute TGLExt.Existencia418.Latest TGLExt.Existencia418.Link TGLExt.Existencia418.Local TGLExt.Existencia418.Look TGLExt.Existencia418.Multiplicity TGLExt.Existencia418.Narrow TGLExt.Existencia418.Padded TGLExt.Existencia418.Plan TGLExt.Existencia418.Probe TGLExt.Existencia418.Reflect TGLExt.Existencia418.Route TGLExt.Existencia418.Tape TGLExt.Existencia418.Three TGLExt.Existencia418.Transfer TGLExt.Existencia418.Window "
+          - grupo: existencia_retratos
+            alvos: "TGLExt.Existencia418.Limits.Chain TGLExt.Existencia418.Limits.ChainCore TGLExt.Existencia418.Limits.ReadDeadline TGLExt.Existencia418.Pr.AuditPaid TGLExt.Existencia418.Pr.Multiplicity TGLExt.Existencia418.Joint"
+          - grupo: palavra
+            alvos: "TGLExt.PalavraCNF418.Agree TGLExt.PalavraCNF418.Budget TGLExt.PalavraCNF418.Check TGLExt.PalavraCNF418.Choice TGLExt.PalavraCNF418.Delivery TGLExt.PalavraCNF418.Forced TGLExt.PalavraCNF418.Lift TGLExt.PalavraCNF418.MessageBound TGLExt.PalavraCNF418.Pieces TGLExt.PalavraCNF418.Post TGLExt.PalavraCNF418.Priority TGLExt.PalavraCNF418.Reference TGLExt.PalavraCNF418.Selectors TGLExt.PalavraCNF418.Shield TGLExt.PalavraCNF418.StarBridge TGLExt.PalavraCNF418.UnitaryPair TGLExt.PalavraCNF418.Updated TGLExt.PalavraCNF418.Wire "
+          - grupo: residuo
+            alvos: "TGLExt.Residuo418.ActualSteps TGLExt.Residuo418.Basin TGLExt.Residuo418.Cases TGLExt.Residuo418.ClockStar TGLExt.Residuo418.Cut TGLExt.Residuo418.Diagonal TGLExt.Residuo418.Fee TGLExt.Residuo418.Fold TGLExt.Residuo418.Guard TGLExt.Residuo418.Join TGLExt.Residuo418.Limit TGLExt.Residuo418.Meeting TGLExt.Residuo418.Mirror TGLExt.Residuo418.NoTable TGLExt.Residuo418.Orient TGLExt.Residuo418.Pair TGLExt.Residuo418.Peel TGLExt.Residuo418.Projected TGLExt.Residuo418.Quick TGLExt.Residuo418.Reader TGLExt.Residuo418.Returns TGLExt.Residuo418.Schedule TGLExt.Residuo418.Space TGLExt.Residuo418.Stable TGLExt.Residuo418.Tail TGLExt.Residuo418.Two "
+          - grupo: espelho
+            alvos: "TGLExt.Espelho418.Espelhamento TGLExt.Espelho418.Intersection TGLExt.Espelho418.Signal TGLExt.Espelho418.ALeituraAntecipadaDoTraco"
+          - grupo: bloqueio
+            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Bloqueio418.Cube TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
+          - grupo: peso
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente"
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 OPesoDoNaoSer.lean OContornoEOReferente.lean; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Build the group (${{ matrix.grupo }})
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ matrix.alvos }}
+          test: false
+          lint: false
+      - name: Verdict
+        run: echo "VERDICT OFICINA_V418C_${{ matrix.grupo }}_BUILT"
