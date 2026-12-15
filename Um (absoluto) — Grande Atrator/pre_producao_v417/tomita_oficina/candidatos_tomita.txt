@@ -152,3 +152,5 @@ TGLExt.AConjugacaoDasDuasProjecoes.difReal
 TGLExt.AConjugacaoDasDuasProjecoes.dif_anti
 TGLExt.AConjugacaoDasDuasProjecoes.dif_sim
 TGLExt.AConjugacaoDasDuasProjecoes.a_conjugacao_das_duas_projecoes
+TGLExt.OJEUmaInvolucao.J_e_involucao
+TGLExt.OJEUmaInvolucao.a_conjugacao_e_uma_involucao
