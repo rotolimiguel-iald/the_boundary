@@ -61,11 +61,11 @@ noncomputable def dir (b : M2) : H4 →ₗ[ℂ] H4 where
 /-- O vetor: `Ω = Φ⁺`. -/
 noncomputable def Ω : H4 := bell (false, false)
 
-theorem Ω_apply (i j : Bool) : Ω (i, j) = if i = j then r else 0 := by
+theorem Omega_apply (i j : Bool) : Ω (i, j) = if i = j then r else 0 := by
   cases i <;> cases j <;> simp [Ω, bell, sg, ket]
 
-theorem esq_Ω (a : M2) (i j : Bool) : esq a Ω (i, j) = r * a i j := by
-  cases j <;> simp [Ω_apply, mul_comm]
+theorem esq_Omega (a : M2) (i j : Bool) : esq a Ω (i, j) = r * a i j := by
+  cases j <;> simp [Omega_apply, mul_comm]
 
 /-- O J: conjugação com troca dos dois fatores. -/
 noncomputable def J (x : H4) : H4 := WithLp.toLp 2 (fun p => conj (x (p.2, p.1)))
@@ -86,13 +86,13 @@ theorem o_J_e_antiunitario (x y : H4) : ⟪J x, J y⟫_ℂ = ⟪y, x⟫_ℂ := b
 
 theorem o_J_fixa_o_vetor : J Ω = Ω := by
   ext ⟨i, j⟩
-  cases i <;> cases j <;> simp [Ω_apply, conj_r]
+  cases i <;> cases j <;> simp [Omega_apply, conj_r]
 
 /-- ★ No vetor de Bell o operador de Tomita é o próprio J: `J (a Ω) = aᴴ Ω`. -/
 theorem o_J_e_o_operador_de_tomita_no_zero_modular (a : M2) :
     J (esq a Ω) = esq a.conjTranspose Ω := by
   ext ⟨i, j⟩
-  rw [J_apply, esq_Ω, esq_Ω]
+  rw [J_apply, esq_Omega, esq_Omega]
   simp [conj_r, Matrix.conjTranspose_apply]
 
 theorem norma_J (x : H4) : ‖J x‖ = ‖x‖ := by
@@ -115,13 +115,13 @@ theorem a_indexacao_total : Function.Bijective (fun a : M2 => esq a Ω) := by
     have h2 : esq a Ω (i, j) = esq b Ω (i, j) := by
       have := congrArg (fun x : H4 => x (i, j)) h
       exact this
-    rw [esq_Ω, esq_Ω] at h2
+    rw [esq_Omega, esq_Omega] at h2
     exact mul_left_cancel₀ hr h2
   · intro x
     refine ⟨Matrix.of (fun i j => r⁻¹ * x (i, j)), ?_⟩
     ext ⟨i, j⟩
     show esq _ Ω (i, j) = x (i, j)
-    rw [esq_Ω]
+    rw [esq_Omega]
     simp [hr]
 
 /-- ★ Sem emaranhamento não há indexação: o ket produto não é separante. -/
