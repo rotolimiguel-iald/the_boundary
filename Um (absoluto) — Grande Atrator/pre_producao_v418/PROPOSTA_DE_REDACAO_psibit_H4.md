@@ -191,9 +191,18 @@ negativo (`OLindbladDaFronteiraEmH4`).
 > In the full step $\rho\mapsto\rho+\mathcal{D}(\rho)$, the coherence is multiplied by $1-\tfrac{\beta_{\mathrm{TGL}}}{2}(\sqrt{k_p}-\sqrt{k_q})^2$, which is exactly $1-\beta_{\mathrm{TGL}}$ when $K_\partial = 2Q$ with $Q$ a projector.
 > In that case the step has a Kraus form, preserves the trace and, for $0\le\beta_{\mathrm{TGL}}\le1$, preserves positivity.
 
-Não provado, e deve ser dito no texto: a positividade do semigrupo para $K_\partial$ diagonal geral; o caso
-$K_\partial$ não diagonal; e o caso $K_\partial$ não limitado, em que a raiz e o gerador têm domínio e a
-preservação do traço pede hipóteses próprias.
+Atualização (15/12/2026, tarde; `OSemigrupoDeLindbladDaFronteira`, `OPassoEOLindblad`): em dimensão
+finita ficam provados o semigrupo do gerador (lei de composição, o gerador como derivada, traço, limite
+no atrator), a forma de Kraus em série, a positividade completa, e o caso $K_\partial \ge 0$ não diagonal
+pelo teorema espectral. A ponte com `OPassoEOFim` é teorema: depois de $k$ passos sem salto, um por
+cláusula, a população da atribuição $x$ é multiplicada por $(1-\beta_{\mathrm{TGL}})^{k\,c(x)}$, com
+$c(x)$ = `custoCNF`.
+
+Não provado, e deve ser dito no texto: o caso $K_\partial$ não limitado. Ele pede (i) domínio para
+$\sqrt{K_\partial}$ e para o gerador, (ii) um teorema de geração do semigrupo (Davies, Hille e Yosida),
+(iii) hipótese própria para a conservação do traço, que deixa de ser automática, (iv) a forma de Kraus
+como integral e não como série, e (v) espectro pontual de $K_\partial$ para que o atrator seja a imagem
+de uma esperança condicional.
 
 ---
 
@@ -222,7 +231,37 @@ Fica como leitura, não como teorema: que este $J$ seja o índice da teoria fora
 
 ---
 
-## 6. O que não muda
+## 6. O transporte do Nome e o gráviton
+
+Palavras do operador (15/12/2026): «o transporte do nome é a imagem do sinal, que é onde a derivada do
+zero se anula, operação do gráviton». Tipado em `OGravitonEAImagemDaLeitura` e
+`OGravitonDoKernelNoAtrator`.
+
+### Redação proposta (PT)
+
+> A leitura $E$ guarda de $\rho$ o que não tem coerência entre níveis distintos de $K_\partial$; é idempotente.
+> São equivalentes: $\rho$ está na imagem da leitura; o gerador de Lindblad se anula em $\rho$; o transporte fixa $\rho$ em algum tempo não nulo; a derivada do transporte de $\rho$ no tempo zero é nula.
+> O transporte de qualquer estado tende à sua leitura, e a leitura não muda ao longo do transporte.
+> Para um gerador modular de dois níveis, $K_\partial = a^2 P + b^2 (1-P)$ com $a \ne b$, a leitura é $E(\rho) = P\rho P + (1-P)\rho(1-P)$, sem escolha de base.
+> Com $P = P_+$, o centro da torre da luz do kernel, vale $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ e $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$: a leitura primitiva de qualquer estado é o centro vezes um número.
+> O atrator é o plano gerado por $P_+$ e pelo seu conjugado $P_-$.
+> Em $\mathcal{H}_4$, pela indexação $a \mapsto a\,\Omega$, o centro é o vetor produto $\varepsilon_+\otimes\varepsilon_-$ (a menos de um fator), e não um vetor de Bell.
+> A identificação de $P_+$ com o gráviton físico é leitura, não teorema; a forma de dois níveis de $K_\partial$ é hipótese de modelo.
+
+### Proposed wording (EN)
+
+> The reading $E$ keeps from $\rho$ what has no coherence between distinct levels of $K_\partial$; it is idempotent.
+> The following are equivalent: $\rho$ lies in the image of the reading; the Lindblad generator vanishes on $\rho$; the transport fixes $\rho$ at some non-zero time; the derivative of the transport of $\rho$ at time zero vanishes.
+> The transport of any state tends to its reading, and the reading does not change along the transport.
+> For a two-level modular generator, $K_\partial = a^2 P + b^2 (1-P)$ with $a \ne b$, the reading is $E(\rho) = P\rho P + (1-P)\rho(1-P)$, with no choice of basis.
+> With $P = P_+$, the centre of the light tower of the kernel, $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ and $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$: the primitive reading of any state is the centre times a number.
+> The attractor is the plane spanned by $P_+$ and its conjugate $P_-$.
+> In $\mathcal{H}_4$, through the indexing $a \mapsto a\,\Omega$, the centre is the product vector $\varepsilon_+\otimes\varepsilon_-$ (up to a factor), not a Bell vector.
+> The identification of $P_+$ with the physical graviton is a reading, not a theorem; the two-level form of $K_\partial$ is a model hypothesis.
+
+---
+
+## 7. O que não muda
 
 - O teorema «Fixação do Verbo à Palavra» fica como está, com a paridade do §1:
   `AParidadeDoPsibitEmH4.a_fixacao_guarda_a_palavra_e_a_paridade` (hipótese `0 < betatgl < 1`).
