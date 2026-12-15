@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `8ef33b9f`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
 
 ## 1. Quem faz o quê
 
@@ -51,7 +51,7 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 - `OPesoEOGradienteNegativo` (49545272711): `a_morte_guarda_o_sinal`, `ha_nome_onde_toda_morte_sobe_o_peso`. Este último é um **contraexemplo**: é falso que «toda morte sobe o peso» implique «sem Nome».
 - `OLeitorFiel` (49545429106): `nunca_chama_de_verdade_a_mentira`, `nunca_chama_de_mentira_a_verdade`, `so_cala_onde_nao_leu`. Não diz que o leitor nunca cale em prazo polinomial.
 
-**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **cancelada sem veredito** depois de mais de uma hora e meia no passo de compilação: **módulo NÃO COMPILADO**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
+**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **cancelada sem veredito** (o cache de build sumiu e o fecho de imports recompila o kernel; o limite da oficina foi alargado no commit `8ef33b9f`); nova rodada 49584100571 **em curso: módulo NÃO COMPILADO até haver veredito**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
 
 **E. Cunhas (dois módulos, usados pelo PR 7).** `OVacuoNaCunhaTransformada` (`as_tres_pernas_em_toda_cunha`) e `OFluxoDaCunhaEOModular` (`o_fluxo_da_cunha_e_o_de_tomita`, `o_fluxo_da_cunha_nao_tem_escolha`, `o_fluxo_depende_so_da_algebra`), rodada 49305298746. Fiação de peças seladas.
 
