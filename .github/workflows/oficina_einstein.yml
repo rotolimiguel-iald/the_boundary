@@ -1,0 +1,73 @@
+# Oficina (staging, fora do selo): compila SO os modulos candidatos da familia de Lorentz das
+# cunhas e as suas dependencias. Retirar antes de fundir na main.
+name: oficina-einstein
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OImpulsoDaCunha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFluxoModularEOImpulso.lean"
+      - ".github/workflows/oficina_einstein.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "$KERNEL/TGLExt"
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Build only the candidate modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OFluxoModularEOImpulso"
+          test: false
+          lint: false
+      - name: Audit the axioms of the candidate terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.OFluxoModularEOImpulso
+          #print axioms TGLExt.OImpulsoDaCunha.impulso
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_entrelaca
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_unitary
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_region
+          #print axioms TGLExt.OImpulsoDaCunha.boost_guarda_a_cunha_direita
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_guarda_a_cunha
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_fixa_o_vertice
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_e_um_grupo
+          #print axioms TGLExt.OFluxoModularEOImpulso.fluxo_e_impulso
+          #print axioms TGLExt.OFluxoModularEOImpulso.bisognano_wichmann_em_toda_cunha
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_move_a_rede
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_guarda_a_algebra_da_cunha
+          #print axioms TGLExt.OFluxoModularEOImpulso.fluxo_covariante
+          #print axioms TGLExt.OFluxoModularEOImpulso.conjugacao_covariante
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_depende_so_da_regiao
+          #print axioms TGLExt.OFluxoModularEOImpulso.a_conjugacao_depende_so_da_regiao
+          #print axioms TGLExt.OFluxoModularEOImpulso.quem_guarda_a_cunha_comuta_com_o_relogio
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms" audit.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audit.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_17_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
