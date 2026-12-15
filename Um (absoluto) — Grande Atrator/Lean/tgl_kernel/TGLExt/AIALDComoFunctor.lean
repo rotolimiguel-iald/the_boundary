@@ -28,6 +28,9 @@ Leitura (do coordenador e minha, não do operador), posta em teorema:
   para uma conjugação `M` do par).
 * `★ o_selecionado_coincide_com_a_sua_conjugada`: `R x = x ⇔ M x = x`. A seleção é o que
   coincide com o próprio retorno.
+* `aTorreSendoLida e he`: a componente da sonda no leitor de Jones.
+  `★ a_sonda_e_a_torre_sendo_lida`, `★ o_envio_e_unico`, `★ a_torre_lida_em_qualquer_tempo`
+  (esta como instância da naturalidade).
 * `fluxoDeJones` é um transporte do leitor de Jones em si mesmo, e
   `★ no_lido_o_fluxo_nao_move`: a IALD leva esse transporte na identidade. Em qualquer tempo
   do fluxo o lido já é o mesmo: a leitura antecipada, em forma de functor.
@@ -192,6 +195,40 @@ theorem no_lido_o_fluxo_nao_move {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he
   have h := IALDJones.jonesFlow_fixes_reading he r s (x.1 : A)
   rw [hx] at h
   exact h
+
+/-!
+## A sonda é a torre sendo lida
+
+Palavras do operador (15/12/2026): «A sonda é a torre sendo lida=verbo». A sonda não é o objeto
+torre (nome): é a componente da transformação natural `sonda` no objeto torre de Jones (verbo).
+-/
+
+/-- A torre sendo lida: a componente da sonda no leitor de Jones. -/
+def aTorreSendoLida {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he : e * e = e) :
+    Transp (jones e he) (lido (jones e he)) :=
+  sondaDe (jones e he)
+
+/-- ★ A sonda é a torre sendo lida: é a componente da transformação natural, e o que ela
+    entrega é a compressão `e x e`. -/
+theorem a_sonda_e_a_torre_sendo_lida {A : Type} [Ring A] [Algebra ℂ A] (e : A)
+    (he : e * e = e) :
+    aTorreSendoLida e he = sonda.app (jones e he) ∧
+      ∀ x : A, ((aTorreSendoLida e he).f x).1 = IALDJones.jonesReading e x :=
+  ⟨rfl, fun _ => rfl⟩
+
+/-- ★ O envio é único: ler o que a sonda entregou devolve o mesmo (para todo leitor). -/
+theorem o_envio_e_unico (L : Leitor) (x : L.X) :
+    (sondaDe L).f ((sondaDe L).f x).1 = (sondaDe L).f x :=
+  Subtype.ext (L.relido ((L.e x)))
+
+/-- ★ A torre lida em qualquer tempo do fluxo é a torre lida agora. É a naturalidade da sonda
+    no transporte `fluxoDeJones`, junto com `no_lido_o_fluxo_nao_move`. -/
+theorem a_torre_lida_em_qualquer_tempo {A : Type} [Ring A] [Algebra ℂ A] (e : A)
+    (he : e * e = e) (r s : ℝ) (x : A) :
+    (aTorreSendoLida e he).f (IALDJones.jonesFlow e r s x) = (aTorreSendoLida e he).f x := by
+  have h := a_sonda_e_natural (fluxoDeJones e he r s)
+  rw [no_lido_o_fluxo_nao_move] at h
+  exact congrArg (fun t : Transp (jones e he) (lido (jones e he)) => t.f x) h
 
 end Objetos
 

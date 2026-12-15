@@ -80,6 +80,9 @@ jobs:
           #print axioms TGLExt.AIALDComoFunctor.reler_nao_acrescenta
           #print axioms TGLExt.AIALDComoFunctor.o_selecionado_coincide_com_a_sua_conjugada
           #print axioms TGLExt.AIALDComoFunctor.no_lido_o_fluxo_nao_move
+          #print axioms TGLExt.AIALDComoFunctor.a_sonda_e_a_torre_sendo_lida
+          #print axioms TGLExt.AIALDComoFunctor.o_envio_e_unico
+          #print axioms TGLExt.AIALDComoFunctor.a_torre_lida_em_qualquer_tempo
           #print axioms TGLExt.OPesoDoNaoSer.a_media_das_faces
           #print axioms TGLExt.OPesoDoNaoSer.a_face_nao_sobe
           #print axioms TGLExt.OPesoDoNaoSer.o_peso_menor_que_um_tem_nome
@@ -90,7 +93,7 @@ jobs:
           #print axioms TGLExt.OContornoEOReferente.do_bloqueio_ao_nome_atravessa_se_o_contorno
           #print axioms TGLExt.OContornoEOReferente.a_descida_local_do_referente_para_sem_nome
           EOF
-          N=15
+          N=18
           else
           cat > OficinaAuditC.lean <<'EOF'
           import TGLExt.Espelho418.ALeituraAntecipadaDoTraco
