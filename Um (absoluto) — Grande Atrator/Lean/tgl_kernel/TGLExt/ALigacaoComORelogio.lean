@@ -179,9 +179,9 @@ theorem a_contagem_paga (k n : ℕ)
 
 /-- ★ A parede: o leitor esquece o relógio. -/
 theorem o_leitor_esquece_o_relogio :
-    (∀ x, atoUnico.e x = contagem.e x) ∧
-    (∀ x, atoUnico.p (atoUnico.p^[1] x) = atoUnico.p^[1] x) ∧
-    (∀ k n, contagem.p (contagem.p^[n] k) = contagem.p^[n] k → k ≤ n) :=
+    (∀ x : ℕ, atoUnico.e x = contagem.e x) ∧
+    (∀ x : ℕ, atoUnico.p (atoUnico.p^[1] x) = atoUnico.p^[1] x) ∧
+    (∀ k n : ℕ, contagem.p (contagem.p^[n] k) = contagem.p^[n] k → k ≤ n) :=
   ⟨a_mesma_leitura, fun _ => rfl, a_contagem_paga⟩
 
 end TGLExt.ALigacaoComORelogio
