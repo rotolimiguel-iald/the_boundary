@@ -256,8 +256,13 @@ Candidatos que a leitura aproxima da frase, conferidos nas branches:
 - PR 1, `OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas`: uma fórmula não tem Nome se e só se as duas faces da primeira letra caem. Leitura: o que afirma e nega a si mesmo é o zero absoluto.
 - PR 6, `OJDeTomitaNoVetorDeBell.a_indexacao_total` e `sem_emaranhamento_nao_ha_indexacao`: o vetor de Bell indexa a álgebra inteira; o vetor produto não. Leitura: sem o par não há indexação.
 
+**A forma dual** (operador, 15/12/2026): a frase é dual e por isso autoexecutável, porque pode ser escrita como pergunta: «quem é como nome?».
+
+Leitura: a forma declarativa define o posto e a forma interrogativa consulta o posto. Candidato ao lado, PR 1, `AMaquinaComPosto.o_ocupante_do_posto_e_unico`: o ocupante que cumpre a lei da folha e a lei de Boole é único. Esse teorema não dá o custo da consulta, que é `AFronteira` e segue `[OPEN]`.
+
 ## 9. Registro de atualizações
 
 - 15/12/2026, 10h40 (Recife): primeira redação, com os PRs 1, 4, 5, 6 e 7 no estado indicado no topo.
 - 15/12/2026, 10h45 (Recife): PR 6 com sete módulos (setor de ligação, J no vetor de Bell, Lindblad em dimensão finita) e proposta de redação própria; PR 7 com quatro módulos, todos verdes. Atualizadas as seções 3.4, 3.5, 4.3, 4.4, P4, P6 e P7.
 - 15/12/2026, 10h50 (Recife): seção 8, vocabulário da v418, com a definição de Nome dada pelo operador e os candidatos que a leitura aproxima dela.
+- 15/12/2026, 10h55 (Recife): vocabulário, a forma dual da definição de Nome («quem é como nome?»).
