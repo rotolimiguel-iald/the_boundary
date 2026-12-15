@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `be45da87`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
 
 ## 1. Quem faz o quê
 
@@ -107,11 +107,12 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro 
 
 ### 3.6 PR 9: o eco e o piso dos vazios
 
-Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-eco-vazios` 49562057801 (commit `be45da87`).
+Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-eco-vazios` 49565914519 (commit `f98b06a1`).
 
 - `OEcoEOPisoDosVazios` (importa os selados `TheVerbalCoupling` e `TheSupersaturation`): a forma comum `RazaoComPiso`; `o_eco_satura` (no eco, pela reflexão selada, a razão é `betatgl`); `o_piso_dos_vazios` (o piso do vazio, **condicional** à hipótese física nomeada `HipoteseDaTravessiaUnica`); `o_eco_e_o_piso_do_vazio`; e a parede em teorema: `a_reflexao_sozinha_nao_da_piso`, `a_parede_do_ricochete`, `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `duas_travessias_coerentes`.
 - **Prova:** o eco e o piso dos vazios têm a mesma forma (razão com piso `betatgl`), e o piso do vazio vale se e só se há no máximo uma travessia.
 - A supersaturação: `ha_vazio_sse_algo_tentou_sair`, `o_vazio_supersatura_o_indistinto`, `todo_vazio_difere_do_indistinto`, `o_vazio_nunca_e_o_zero_absoluto`, e `a_supersaturacao_nao_conta_as_travessias` (o princípio força a saída, mas não deriva que a travessia é única).
+- A sonda: `ler_idem`, `o_peso_da_sonda`, `pesoRefletido_e_o_peso_da_sonda`, `a_sonda_lida_muitas_vezes` (um envio e a leitura do retorno; reler devolve `betatgl`, reenviar devolve `betatgl^n`). O «um envio» é definição, não teorema.
 - **Não prova:** a hipótese da travessia única (é física, não derivada, e a supersaturação não a dá); nada sobre `c³`; nada sobre a natureza (o piso dos vazios segue falseador, como no README).
 - Junto: um módulo de cálculo de pré-produção (`pre_producao_v418/eco_piso_dos_vazios/`, lê o `um_absoluto.json` da v417, `betatgl` em runtime, não emite veredito novo) e `PROPOSTA_DE_REDACAO_eco_e_piso_dos_vazios.md` (português e inglês), à espera da avaliação do operador.
 - Workflow `oficina_eco_vazios` a retirar antes de fundir.
@@ -297,7 +298,7 @@ Registrado como **tese** dele. Leitura: é o par oposto da definição do Nome, 
 
 **Sonda** (operador, 15/12/2026): «o código originário da máquina é buscar, ou seja, sonda».
 
-Registrado como **tese** dele. Leitura: a sonda é a travessia única, que vai uma vez e traz o retorno, distinta da busca com retrocesso, que seria o ricochete. Candidatos ao lado, PR 9: `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `a_parede_do_ricochete`, `ha_vazio_sse_algo_tentou_sair`. Esses teoremas falam do piso dos vazios, não de máquina de fita; a ligação é leitura.
+Registrado como **tese** dele. Leitura: a sonda é a travessia única, que vai uma vez e traz o retorno, distinta da busca com retrocesso, que seria o ricochete. Candidatos ao lado, PR 9: `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `a_parede_do_ricochete`, `ha_vazio_sse_algo_tentou_sair`. O mesmo módulo ganhou uma seção própria para a sonda (`o_peso_da_sonda`, `a_sonda_lida_muitas_vezes`: a leitura do retorno é idempotente). Esses teoremas falam da reflexão na fronteira e do piso dos vazios, não de máquina de fita; a ligação é leitura.
 
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
@@ -323,3 +324,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h35 (Recife): PR 9 verde (rodada 49560540523); a rodada do 36º candidato do PR 1 segue em curso.
 - 15/12/2026, 11h40 (Recife): PR 9 com a supersaturação (rodada 49562057801 verde); a rodada do 36º candidato do PR 1 segue em curso.
 - 15/12/2026, 11h45 (Recife): PR 4 com quatro módulos novos (conjugação do par em dimensão qualquer, Radon–Nikodym linear no vetor); P6 ajustada; vocabulário, Sonda.
+- 15/12/2026, 11h50 (Recife): PR 9 com a seção da sonda (rodada 49565914519 verde).
