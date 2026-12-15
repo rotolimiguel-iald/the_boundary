@@ -82,9 +82,12 @@ theorem a_largura_do_resolvente (i : ℕ) (C D : Cl) :
   rw [List.length_append] at h3
   omega
 
-/-- Todos os resolventes, nas letras de `0` a `n − 1`. -/
+/-- Todos os resolventes, nas letras de `0` a `n − 1`: a seta só se faz entre uma cláusula
+que traz a letra `i` afirmada e outra que a traz negada. -/
 def resolventes (n : ℕ) (f : Fm) : Fm :=
-  (List.range n).flatMap fun i => f.flatMap fun C => f.map fun D => resolvente i C D
+  (List.range n).flatMap fun i =>
+    (f.filter fun C => decide ((i, true) ∈ C)).flatMap fun C =>
+      (f.filter fun D => decide ((i, false) ∈ D)).map fun D => resolvente i C D
 
 /-- Uma sucessão do fecho truncado em largura `k`. -/
 def passoK (k n : ℕ) (f : Fm) : Fm :=
@@ -99,7 +102,7 @@ theorem mem_resolventes (n : ℕ) (f : Fm) (E : Cl) (h : E ∈ resolventes n f) 
   obtain ⟨i, _, hi⟩ := List.mem_flatMap.mp h
   obtain ⟨C, hC, hC2⟩ := List.mem_flatMap.mp hi
   obtain ⟨D, hD, hE⟩ := List.mem_map.mp hC2
-  exact ⟨i, C, D, hC, hD, hE.symm⟩
+  exact ⟨i, C, D, (List.mem_filter.mp hC).1, (List.mem_filter.mp hD).1, hE.symm⟩
 
 /-- Uma sucessão não ganha nem perde leitura. -/
 theorem o_passo_guarda_as_leituras (k n : ℕ) (f : Fm) (w : List Bool) :

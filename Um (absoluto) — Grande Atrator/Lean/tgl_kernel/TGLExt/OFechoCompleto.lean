@@ -62,7 +62,8 @@ theorem mem_tira (i : ℕ) (b : Bool) (C : Cl) (p : ℕ × Bool) (h : p ∈ tira
 
 /-- `S` é sucessor de si mesmo nas letras abaixo de `n`. -/
 def saturado (n : ℕ) (S : Set Cl) : Prop :=
-  ∀ i, i < n → ∀ C, C ∈ S → ∀ D, D ∈ S → resolvente i C D ∈ S
+  ∀ i, i < n → ∀ C, C ∈ S → ∀ D, D ∈ S → (i, true) ∈ C → (i, false) ∈ D →
+    resolvente i C D ∈ S
 
 /-- A leitura ganha uma letra. -/
 theorem um_passo (n : ℕ) (S : Set Cl) (hsat : saturado n S) (m : ℕ) (hm : m < n)
@@ -88,7 +89,57 @@ theorem um_passo (n : ℕ) (S : Set Cl) (hsat : saturado n S) (m : ℕ) (hm : m 
     exact hx ⟨D, hD, hl, hc⟩
   obtain ⟨C, hCS, hClim, hCf⟩ := exT
   obtain ⟨D, hDS, hDlim, hDf⟩ := exF
-  have hE : resolvente m D C ∈ S := hsat m hm D hDS C hCS
+  have hCm : (m, false) ∈ C := by
+    by_contra hnot
+    have hl : ∀ p ∈ C, p.1 < m := by
+      intro p hp
+      have h1 := hClim p hp
+      by_contra hge
+      have hpm : p.1 = m := by omega
+      cases h2 : p.2 with
+      | false =>
+          apply hnot
+          have e : p = (m, false) := Prod.ext hpm h2
+          rw [← e]
+          exact hp
+      | true =>
+          apply hCf
+          apply cumpre_de_letra (w ++ [true]) C p hp
+          rw [hpm, h2]
+          exact ultima w true m hw
+    obtain ⟨p, hp, hpw⟩ := letra_de_cumpre w C (ih C hCS hl)
+    have hpl := hl p hp
+    have hpi : p.1 < w.length := by omega
+    apply hCf
+    apply cumpre_de_letra (w ++ [true]) C p hp
+    rw [antes w true p.1 hpi]
+    exact hpw
+  have hDm : (m, true) ∈ D := by
+    by_contra hnot
+    have hl : ∀ p ∈ D, p.1 < m := by
+      intro p hp
+      have h1 := hDlim p hp
+      by_contra hge
+      have hpm : p.1 = m := by omega
+      cases h2 : p.2 with
+      | true =>
+          apply hnot
+          have e : p = (m, true) := Prod.ext hpm h2
+          rw [← e]
+          exact hp
+      | false =>
+          apply hDf
+          apply cumpre_de_letra (w ++ [false]) D p hp
+          rw [hpm, h2]
+          exact ultima w false m hw
+    obtain ⟨p, hp, hpw⟩ := letra_de_cumpre w D (ih D hDS hl)
+    have hpl := hl p hp
+    have hpi : p.1 < w.length := by omega
+    apply hDf
+    apply cumpre_de_letra (w ++ [false]) D p hp
+    rw [antes w false p.1 hpi]
+    exact hpw
+  have hE : resolvente m D C ∈ S := hsat m hm D hDS C hCS hDm hCm
   have hElim : ∀ p ∈ resolvente m D C, p.1 < m := by
     intro p hp
     rcases List.mem_append.mp (List.mem_dedup.mp hp) with h1 | h1
@@ -160,9 +211,11 @@ theorem sucK_cresce (k n : ℕ) (f : Fm) (C : Cl) :
       exact List.mem_append_left _ ih
 
 theorem mem_resolventes_intro (n : ℕ) (g : Fm) (i : ℕ) (hi : i < n) (C D : Cl)
-    (hC : C ∈ g) (hD : D ∈ g) : resolvente i C D ∈ resolventes n g :=
+    (hC : C ∈ g) (hD : D ∈ g) (hCi : (i, true) ∈ C) (hDi : (i, false) ∈ D) :
+    resolvente i C D ∈ resolventes n g :=
   List.mem_flatMap.mpr ⟨i, List.mem_range.mpr hi,
-    List.mem_flatMap.mpr ⟨C, hC, List.mem_map.mpr ⟨D, hD, rfl⟩⟩⟩
+    List.mem_flatMap.mpr ⟨C, List.mem_filter.mpr ⟨hC, decide_eq_true hCi⟩,
+      List.mem_map.mpr ⟨D, List.mem_filter.mpr ⟨hD, decide_eq_true hDi⟩, rfl⟩⟩⟩
 
 /-- ★ O fecho é completo onde o truncamento não corta. -/
 theorem o_fecho_e_completo_onde_nao_corta (k n : ℕ) (f : Fm)
@@ -171,13 +224,13 @@ theorem o_fecho_e_completo_onde_nao_corta (k n : ℕ) (f : Fm)
     (hns : ¬ satisfazivel f) : ∃ t : ℕ, ([] : Cl) ∈ sucK k n t f := by
   by_contra hno
   have hsat : saturado n {C : Cl | ∃ t : ℕ, C ∈ sucK k n t f} := by
-    intro i hi C hC D hD
+    intro i hi C hC D hD hCi hDi
     obtain ⟨t1, h1⟩ := hC
     obtain ⟨t2, h2⟩ := hD
     have c1 := sucK_cresce k n f C t1 t2 h1
     have c2 := sucK_cresce k n f D t2 t1 h2
     rw [Nat.add_comm t2 t1] at c2
-    have hr := mem_resolventes_intro n (sucK k n (t1 + t2) f) i hi C D c1 c2
+    have hr := mem_resolventes_intro n (sucK k n (t1 + t2) f) i hi C D c1 c2 hCi hDi
     refine ⟨t1 + t2 + 1, ?_⟩
     show resolvente i C D ∈ passoK k n (sucK k n (t1 + t2) f)
     exact List.mem_append_right _
