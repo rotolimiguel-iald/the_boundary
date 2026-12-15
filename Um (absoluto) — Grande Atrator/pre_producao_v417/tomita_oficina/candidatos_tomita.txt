@@ -157,3 +157,10 @@ TGLExt.OJEUmaInvolucao.a_conjugacao_e_uma_involucao
 TGLExt.OSubespacoRealTemConjugacao.proj_simetrica
 TGLExt.OSubespacoRealTemConjugacao.dif_injetivo
 TGLExt.OSubespacoRealTemConjugacao.a_conjugacao_do_subespaco_real
+TGLExt.OParTemConjugacao.zero_nos_autoadjuntos
+TGLExt.OParTemConjugacao.Kpar
+TGLExt.OParTemConjugacao.mem_Kpar
+TGLExt.OParTemConjugacao.funcionalIm
+TGLExt.OParTemConjugacao.funcionalIm_apply
+TGLExt.OParTemConjugacao.im_zero_em_Kpar
+TGLExt.OParTemConjugacao.o_par_tem_conjugacao

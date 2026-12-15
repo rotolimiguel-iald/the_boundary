@@ -34,11 +34,13 @@ attribute [local instance] InnerProductSpace.complexToReal
 
 variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 
+omit [CompleteSpace H] in
 /-- A projeção real é simétrica na leitura real. -/
 theorem proj_simetrica (K : Submodule ℝ H) [K.HasOrthogonalProjection] (x y : H) :
     (inner ℂ (K.starProjection x) y).re = (inner ℂ x (K.starProjection y)).re :=
   K.inner_starProjection_left_eq_right x y
 
+omit [CompleteSpace H] in
 /-- Em posição padrão, `D = P - Q` é injetivo. -/
 theorem dif_injetivo (K : Submodule ℝ H) [K.HasOrthogonalProjection]
     (hinf : ∀ ζ : H, ζ ∈ K → Complex.I • ζ ∈ K → ζ = 0)
