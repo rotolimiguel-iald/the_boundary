@@ -1,0 +1,59 @@
+# Oficina (staging, fora do selo): compila SO os modulos candidatos do psibit em H4 e o que
+# eles importam. Retirar antes de fundir na main.
+name: oficina-psibit-h4
+
+on:
+  push:
+    branches: ["claude/project-thread-r8sms3"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParidadeDoPsibitEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ABaseDeBellEmH4.lean"
+      - ".github/workflows/oficina_psibit_h4.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the candidate modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.ABaseDeBellEmH4"
+          test: false
+          lint: false
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "$KERNEL/TGLExt"
+          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" AParidadeDoPsibitEmH4.lean ABaseDeBellEmH4.lean | grep -v "Sem sorry, sem axiom"; then
+            echo "VERDICT: FAIL (source filter)"; exit 1
+          fi
+      - name: Audit the axioms of every theorem of the candidate modules
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          {
+            echo "import TGLExt.ABaseDeBellEmH4"
+            for m in AParidadeDoPsibitEmH4 ABaseDeBellEmH4; do
+              grep -oE "^theorem [A-Za-z0-9_'.]+" "TGLExt/$m.lean" | awk -v m="$m" '{print "#print axioms TGLExt." m "." $2}'
+            done
+          } > OficinaAudit.lean
+          want=$(grep -c "#print axioms" OficinaAudit.lean)
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n of $want"
+          if [ "$n" = "$want" ] && ! grep -E "sorryAx|trustCompiler|ofReduceBool" audit.txt; then
+            echo "VERDICT: OFICINA_PSIBIT_H4_${n}_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
