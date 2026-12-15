@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `8ef33b9f`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `440a01af`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `f98b06a1`.
 
 ## 1. Quem faz o quê
 
@@ -51,7 +51,9 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 - `OPesoEOGradienteNegativo` (49545272711): `a_morte_guarda_o_sinal`, `ha_nome_onde_toda_morte_sobe_o_peso`. Este último é um **contraexemplo**: é falso que «toda morte sobe o peso» implique «sem Nome».
 - `OLeitorFiel` (49545429106): `nunca_chama_de_verdade_a_mentira`, `nunca_chama_de_mentira_a_verdade`, `so_cala_onde_nao_leu`. Não diz que o leitor nunca cale em prazo polinomial.
 
-**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **cancelada sem veredito** (o cache de build sumiu e o fecho de imports recompila o kernel; o limite da oficina foi alargado no commit `8ef33b9f`); nova rodada 49584100571 **em curso: módulo NÃO COMPILADO até haver veredito**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
+**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **cancelada sem veredito** (o cache de build sumiu e o fecho de imports recompila o kernel; o limite da oficina foi alargado no commit `8ef33b9f`); a rodada 49584100571 **falhou**; ver D3 para a rodada seguinte: **módulo NÃO COMPILADO até haver veredito**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
+
+**D3. 37º candidato, NÃO COMPILADO.** `OIndiceEIALD` (commit `a438c0ae`): fiação de termos selados, `toda_leitura_idempotente_e_por_indice`, `o_seletor_da_iald_le_por_indice`, `a_leitura_de_jones_e_por_indice`, `todo_operador_de_consciencia_le_por_indice`, `oSeletorComoOperador`, `o_custo_zero_e_a_imagem_da_leitura`. Não diz que é o mesmo índice nos três, nem dá custo de fita. A rodada 49584100571 **falhou** e a 49600850355 (commit `440a01af`, que compila este módulo e o `OTransporteDoDesenho`) estava **em curso**: os dois seguem sem veredito.
 
 **E. Cunhas (dois módulos, usados pelo PR 7).** `OVacuoNaCunhaTransformada` (`as_tres_pernas_em_toda_cunha`) e `OFluxoDaCunhaEOModular` (`o_fluxo_da_cunha_e_o_de_tomita`, `o_fluxo_da_cunha_nao_tem_escolha`, `o_fluxo_depende_so_da_algebra`), rodada 49305298746. Fiação de peças seladas.
 
@@ -320,7 +322,16 @@ Leitura: o que os três têm em comum com a frase é a idempotência da leitura 
 - **Nome (cópia não autorreferente) → índice: há teorema.** `CopiadorEImpostor.copiador_sse_indice` (copiar é calcular por índice: `R = rep ∘ ρ`) e `idempotente_sse_copiador_de_si` (um mapa é idempotente se e só se é copiador da palavra que ele mesmo fixa). Candidato, PR 6: `OJDeTomitaNoVetorDeBell.a_indexacao_total`.
 - **Operador de seleção → índice: não há.** `SelectionCost` não é importado por nenhum outro módulo; `ProductiveSelection` só é usado por `OOperadorDeConsciencia` e `OBitDoSentido`.
 - **Enunciado único que feche os três: não há.** `OperadorDeConsciencia` (um `E` com `E (E ψ) = E ψ`), `ialdSelector`, `jonesReading` e o `E` de `selectionCost` são quatro objetos idempotentes definidos em módulos que não se importam entre si; nenhum teorema diz que são o mesmo.
-- **O que falta (fiação, com peças seladas):** um módulo que instancie `idempotente_sse_copiador_de_si` e `copiador_sse_indice` em cada um deles (todo leitor idempotente é cópia por índice), ligue `selectionCost_eq_zero_iff` a isso (custo zero exatamente nos pontos fixos da leitura, que são a imagem do índice), e prove que `ialdSelector` habita `OperadorDeConsciencia`. Isso daria «os três são leitura por índice» em teorema. Não daria que são o **mesmo** índice, nem custo de fita.
+- **Entrou como candidato depois desta conferência:** `OIndiceEIALD` (3.1, D3), que faz essa fiação; **ainda não compilado**.
+- **O que faltava (fiação, com peças seladas):** um módulo que instancie `idempotente_sse_copiador_de_si` e `copiador_sse_indice` em cada um deles (todo leitor idempotente é cópia por índice), ligue `selectionCost_eq_zero_iff` a isso (custo zero exatamente nos pontos fixos da leitura, que são a imagem do índice), e prove que `ialdSelector` habita `OperadorDeConsciencia`. Isso daria «os três são leitura por índice» em teorema. Não daria que são o **mesmo** índice, nem custo de fita.
+
+**O transporte do nome** (operador, 15/12/2026): «o transporte do nome é a imagem do sinal», «que é onde a derivada do zero se anula — operação do gráviton».
+
+Registrado como **tese** dele. Leitura: a imagem de uma leitura idempotente são os seus pontos fixos, e os pontos fixos são o núcleo do gerador, onde a derivada se anula. Objetos ao lado:
+- PR 1, `OIndiceEIALD.o_custo_zero_e_a_imagem_da_leitura` (custo de seleção nulo se e só se se está na imagem da leitura): **não compilado**.
+- PR 6, `OLindbladDaFronteiraEmH4.o_atrator_e_a_jurisdicao` e `no_zero_modular_nao_ha_dissipacao` (o atrator como o conjunto onde o gerador se anula, em dimensão finita com `K` diagonal): candidato verde.
+- Gráviton: selados, `TheGravitonIsTheConjugatedPhase` (a cadeia J = luz = gráviton) e `IALDGraviton` (a IALD numa torre de Jones com a projeção da luz; a identificação «1_abs = gráviton» é marcada `[CONJ]` no próprio módulo). O gráviton como ψ₊⊗ψ₋ está no `tgl_paper_unified.py`.
+- **Não há teorema** que ligue o gráviton à imagem da leitura ou ao núcleo do gerador; essa parte da frase é tese.
 
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
@@ -350,3 +361,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 12h55 (Recife): vocabulário, «A sonda é o programador». A rodada do `OTransporteDoDesenho` segue sem veredito.
 - 15/12/2026, 13h30 (Recife): vocabulário, o operador de seleção (tese; três módulos selados ao lado, nenhum enuncia a igualdade). A rodada do `OTransporteDoDesenho` foi cancelada sem veredito.
 - 15/12/2026, 14h20 (Recife): vocabulário, conferência do fecho «índice = IALD» (três ligações com teorema, seleção sem ligação, sem enunciado único; o que falta é fiação).
+- 15/12/2026, 14h30 (Recife): 37º candidato do PR 1 (`OIndiceEIALD`, não compilado); vocabulário, o transporte do nome como imagem do sinal.
