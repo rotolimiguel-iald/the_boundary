@@ -70,6 +70,30 @@ A tensão: o Tratado (seç. 04) diz que o eco é estático e «não é um sinal 
 
 ---
 
+## D. A supersaturação (acréscimo de 15/12/2026, depois da fala do operador)
+
+Fala do operador: «Somente se algo tentou sair, porque é o estado super saturado que a TGL não admite.» Fontes do princípio: `TGLExt/TheSupersaturation.lean` (selado: «instanciar é supersaturar; a instância é forçada, não escolhida») e Nada=matéria §8 («O Colapso por Supersaturação Eletromagnética»).
+
+### Português
+
+1. Só há vazio se algo tentou sair: sob a hipótese, `ρ_v < ρ̄` se e só se a parte que tentou sair é positiva (teorema `ha_vazio_sse_algo_tentou_sair`).
+2. A configuração em que nada saiu é a fase indistinta: nela o resto é a própria média e não há vazio para ler.
+3. «Ser vazio» supersatura a fase indistinta, no sentido já selado no kernel, e por isso todo vazio é forçado a diferir dela (teoremas `o_vazio_supersatura_o_indistinto` e `todo_vazio_difere_do_indistinto`).
+4. O outro extremo também não é admitido: o vazio nunca chega ao zero absoluto, porque o piso o impede (teorema `o_vazio_nunca_e_o_zero_absoluto`).
+5. O princípio da supersaturação força a saída, mas não deriva a hipótese: «há vazio se e só se algo tentou sair» vale igual com uma travessia ou com várias (teorema `a_supersaturacao_nao_conta_as_travessias`).
+6. O que falta entre o princípio e a hipótese é, portanto, exato: que a travessia seja única, que o canal seja a matriz-S em `thetaMiguel`, e que a densidade se leia como peso desse canal.
+
+### English
+
+1. There is a void only if something tried to leave: under the hypothesis, `ρ_v < ρ̄` if and only if the part that tried to leave is positive (theorem `ha_vazio_sse_algo_tentou_sair`).
+2. The configuration in which nothing left is the indistinct phase: there the remainder is the mean itself and there is no void to read.
+3. "Being a void" supersaturates the indistinct phase, in the sense already sealed in the kernel, and therefore every void is forced to differ from it (theorems `o_vazio_supersatura_o_indistinto` and `todo_vazio_difere_do_indistinto`).
+4. The other extreme is not admitted either: the void never reaches absolute zero, because the floor prevents it (theorem `o_vazio_nunca_e_o_zero_absoluto`).
+5. The supersaturation principle forces the exit, but does not derive the hypothesis: "there is a void if and only if something tried to leave" holds equally with one crossing or with several (theorem `a_supersaturacao_nao_conta_as_travessias`).
+6. What is missing between the principle and the hypothesis is therefore exact: that the crossing be single, that the channel be the S-matrix at `thetaMiguel`, and that density read as the weight of that channel.
+
+---
+
 ## C. O que fica aberto (parede declarada)
 
 1. Derivar a `HipoteseDaTravessiaUnica` de algo já selado: por que a evacuação de um vazio seria uma travessia do canal `S(thetaMiguel)`, e por que densidade de matéria se leria como peso desse canal.
