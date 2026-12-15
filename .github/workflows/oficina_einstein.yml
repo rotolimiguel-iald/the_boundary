@@ -9,6 +9,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OImpulsoDaCunha.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFluxoModularEOImpulso.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConjugacaoTrocaACunhaPelaOposta.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AInclusaoModularMeioLateral.lean"
       - ".github/workflows/oficina_einstein.yml"
   workflow_dispatch:
 
@@ -27,7 +28,7 @@ jobs:
         shell: bash
         run: |
           cd "$KERNEL/TGLExt"
-          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean; then
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build only the candidate modules and what they import
@@ -36,7 +37,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta"
+          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -94,6 +95,31 @@ jobs:
           echo "audited here ...... $n"
           if [ "$n" = "7" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditj.txt; then
             echo "VERDICT: OFICINA_EINSTEIN_J_7_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the half-sided inclusion module
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditH.lean <<'L'
+          import TGLExt.AInclusaoModularMeioLateral
+          #print axioms TGLExt.AInclusaoModularMeioLateral.cunhaNula_iff
+          #print axioms TGLExt.AInclusaoModularMeioLateral.boost_da_cunhaNula
+          #print axioms TGLExt.AInclusaoModularMeioLateral.o_fluxo_padrao_move_a_rede
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_subalgebra_esta_na_cunha
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_inclusao_modular_meio_lateral
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_inclusao_no_parametro_de_tomita
+          #print axioms TGLExt.AInclusaoModularMeioLateral.o_vacuo_e_ciclico_e_separante_na_subalgebra
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_temperatura_e_a_mesma_em_toda_cunha
+          L
+          lake env lean OficinaAuditH.lean | tee audith.txt
+          n=$(grep -c "depends on axioms" audith.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" audith.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "8" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audith.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_H_8_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
