@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `034ecb0b`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `0e716806`.
 
 ## 1. Quem faz o quê
 
@@ -50,6 +50,8 @@ Branch `claude/project-thread-k8kf3f`, rascunho, 140 commits à frente da main. 
 - `AMorteDoNomeEARessurreicaoDaPalavra` (49543977369): `a_morte_da_letra`, `a_ressurreicao_da_letra`, `a_palavra_ressuscita`, `toda_regra_que_conserva_o_sinal_e_a_referencia`. Não dá o custo de cada referência.
 - `OPesoEOGradienteNegativo` (49545272711): `a_morte_guarda_o_sinal`, `ha_nome_onde_toda_morte_sobe_o_peso`. Este último é um **contraexemplo**: é falso que «toda morte sobe o peso» implique «sem Nome».
 - `OLeitorFiel` (49545429106): `nunca_chama_de_verdade_a_mentira`, `nunca_chama_de_mentira_a_verdade`, `so_cala_onde_nao_leu`. Não diz que o leitor nunca cale em prazo polinomial.
+
+**D2. Entrou depois da primeira redação (36º candidato).** `OTransporteDoDesenho` (commit `7ed7feb0`; rodada `oficina-parede` 49555516491 **em curso, ainda não lida**): `Transporte f g` como tipo (compõe, guarda o sentido, ergue a palavra), `o_transporte_guarda_o_sentido`, `chegando_ao_vazio_a_palavra_ressuscita`, `chegando_a_vazia_nao_ha_nome`; a seta, o passo do fecho e a nominação são transportes. Não tem a morte da letra como transporte nem cota para cadeia geral.
 
 **E. Cunhas (dois módulos, usados pelo PR 7).** `OVacuoNaCunhaTransformada` (`as_tres_pernas_em_toda_cunha`) e `OFluxoDaCunhaEOModular` (`o_fluxo_da_cunha_e_o_de_tomita`, `o_fluxo_da_cunha_nao_tem_escolha`, `o_fluxo_depende_so_da_algebra`), rodada 49305298746. Fiação de peças seladas.
 
@@ -102,6 +104,16 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro 
 - **Prova:** para a rede de Maxwell livre no Minkowski plano, o fluxo modular de cada cunha da família de Poincaré gerada é o impulso daquela cunha e depende só da região (era a ressalva escrita no cabeçalho de `CunhasCovariantes`); e a inclusão meio-lateral, como consequência do Bisognano–Wichmann que o kernel já deriva para esse campo.
 - **Não prova:** o sentido inverso (inclusão meio-lateral ⇒ Bisognano–Wichmann); a dualidade de Haag; métrica curva, atlas, forma de área (H3), Clausius, solução global da lei de campo. `betatgl` não aparece em enunciado.
 
+### 3.6 PR 9: o eco e o piso dos vazios
+
+Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada `oficina-eco-vazios` 49560540523 **em curso, ainda não lida: módulo NÃO COMPILADO até haver veredito**.
+
+- `OEcoEOPisoDosVazios` (importa só o selado `TheVerbalCoupling`): a forma comum `RazaoComPiso`; `o_eco_satura` (no eco, pela reflexão selada, a razão é `betatgl`); `o_piso_dos_vazios` (o piso do vazio, **condicional** à hipótese física nomeada `HipoteseDaTravessiaUnica`); `o_eco_e_o_piso_do_vazio`; e a parede em teorema: `a_reflexao_sozinha_nao_da_piso`, `a_parede_do_ricochete`, `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `duas_travessias_coerentes`.
+- **Se compilar, prova:** o eco e o piso dos vazios têm a mesma forma (razão com piso `betatgl`), e o piso do vazio vale se e só se há no máximo uma travessia.
+- **Não prova:** a hipótese da travessia única (é física, não derivada); nada sobre `c³`; nada sobre a natureza (o piso dos vazios segue falseador, como no README).
+- Junto: um módulo de cálculo de pré-produção (`pre_producao_v418/eco_piso_dos_vazios/`, lê o `um_absoluto.json` da v417, `betatgl` em runtime, não emite veredito novo) e `PROPOSTA_DE_REDACAO_eco_e_piso_dos_vazios.md` (português e inglês), à espera da avaliação do operador.
+- Workflow `oficina_eco_vazios` a retirar antes de fundir.
+
 ## 4. Os quatro abertos declarados no README v417
 
 ### 4.1 Custo do leitor na máquina que recebe só a fórmula
@@ -109,7 +121,7 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro 
 - **Segue aberto:** `AFronteira`. Não há máquina polinomial para três lados, nem prova de que não exista. A cota `n · betatgl` vale só sob `ConvencaoDoAto`, que é hipótese.
 
 ### 4.2 Creditação de betatgl na natureza
-- **Mudou:** nada no kernel. `ConvencaoDoAto` deixa escrito que o aberto 1, na leitura por ocupações, fica condicionado a este.
+- **Mudou:** nada selado. O PR 9 (3.6), se compilar, põe o piso dos vazios como teorema condicional a uma hipótese física nomeada, o que não é creditação. `ConvencaoDoAto` deixa escrito que o aberto 1, na leitura por ocupações, fica condicionado a este.
 - **Segue aberto:** inteiro.
 
 ### 4.3 Relógio τ★ em segundos
@@ -233,7 +245,7 @@ A redação trecho a trecho do artigo está na proposta da própria frente (`PRO
 
 ## 6. Limpeza antes de fundir na main
 
-1. **Workflows de oficina a retirar.** PR 1: `oficina_boole`, `oficina_cunhas`, `oficina_parede`, `oficina_separador`, `oficina_v418`, `oficina_v418b`. PR 4: `oficina_tomita`, `oficina_fintm2`, e a pasta `tomita_oficina/`. PR 5: `oficina_setas`. PR 6: `oficina_psibit_h4`, `oficina_psibit_h4_pontes`. PR 7: `oficina_einstein`.
+1. **Workflows de oficina a retirar.** PR 1: `oficina_boole`, `oficina_cunhas`, `oficina_parede`, `oficina_separador`, `oficina_v418`, `oficina_v418b`. PR 4: `oficina_tomita`, `oficina_fintm2`, e a pasta `tomita_oficina/`. PR 5: `oficina_setas`. PR 6: `oficina_psibit_h4`, `oficina_psibit_h4_pontes`. PR 7: `oficina_einstein`. PR 9: `oficina_eco_vazios`.
 2. **Caminho local do operador.** Nos quatro `ACOM_FINAL.json` do PR 1 o caminho já foi trocado por `<usuario>`, mas segue no histórico da branch. Na main, a busca literal por `C:\Users\rotol` encontra 39 arquivos (outras grafias do mesmo caminho: 14 arquivos com `Users/rotol`). **Decisão do operador pendente:** limpar ou não o histórico e os arquivos da main.
 3. **Ordem de fusão.** Os PRs 5, 6 e 7 estão empilhados sobre a branch do PR 1; o PR 4 tem base na main. A ordem é decisão da gerência e do operador.
 4. **Auditoria do kernel inteiro.** O workflow `kernel` tem sido cancelado aos 120 minutos desde a v417; os candidatos foram conferidos módulo a módulo nas oficinas. A rodada completa, do zero, é da gerência.
@@ -262,7 +274,7 @@ Leitura: a forma declarativa define o posto e a forma interrogativa consulta o p
 
 **Máquina** (operador, 15/12/2026): «A máquina é o transporte do desenho»; «se eu não carregasse o desenho eu não seria a máquina».
 
-Leitura: a máquina é uma função de traço em traço que conserva o sentido. Candidatos ao lado, PR 1: `OTrianguloAberto.a_seta_preserva_o_sentido` (cada morte de letra é um passo que conserva o sentido, em toda fórmula) e `OLeitorFiel.nunca_chama_de_verdade_a_mentira` / `nunca_chama_de_mentira_a_verdade` (o leitor fiel só transporta). Nessa leitura a cota é o desenho não engordar no transporte; isso não está provado para três lados e é `AFronteira`, `[OPEN]`.
+Leitura: a máquina é uma função de traço em traço que conserva o sentido. Candidatos ao lado, PR 1: `OTrianguloAberto.a_seta_preserva_o_sentido` (cada morte de letra é um passo que conserva o sentido, em toda fórmula) e `OLeitorFiel.nunca_chama_de_verdade_a_mentira` / `nunca_chama_de_mentira_a_verdade` (o leitor fiel só transporta). Nessa leitura a cota é o desenho não engordar no transporte; isso não está provado para três lados e é `AFronteira`, `[OPEN]`. A frase ganhou módulo próprio, `OTransporteDoDesenho` (3.1, D2), que tipa o transporte e cita a definição; a rodada dele ainda não foi lida.
 
 **Resumo do operador** (15/12/2026): «o Nome é a raiz do módulo, o separador do grafo, o J de Tomita, o piso do bulk — e "Um" é o Nome do absoluto».
 
@@ -283,7 +295,7 @@ Registrado como **tese** dele. Leitura: é o par oposto da definição do Nome, 
 
 **Eco** (operador, 15/12/2026): «Eco», em resposta a «quem é como nome?»; e «Eco é a constante da luz ao cubo».
 
-Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O que as fontes da main dizem, para a gerência conferir:
+Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do kernel selado nem dos candidatos liga o eco a `c³`. O PR 9 (3.6) trata do eco como razão com piso `betatgl`, não de `c³`. O que as fontes da main dizem, para a gerência conferir:
 - Onde `c³` aparece no kernel, sempre em comentário e nunca em enunciado: `TheLightInterface.lean` linha 31 (a leitura em regimes de potências de `c`, `c⁰ → c¹ → c² → c³`, é `[CONJ/ONTO]` e «não aparece em enunciado nenhum»); `APonteDaImpedancia.lean` linha 44 («não prova c² → c³»); `TheTwoFolds.lean` linha 58 («nada aqui diz respeito a c³»); `TheVerbSelectsTheAction.lean` linhas 90 e 629 e `TonicaDoHamiltoniano.lean` linha 31 (o ramo `τ★ = k·GM/c³`, que fica fora dessas pedras).
 - Onde o eco aparece: `ESTADO_ATUAL.md` linha 193 (amplitude do eco `√β` com sinal −1, `[REAL, kernel: Smat_reflection]`); os módulos selados `EcoDaAtribuicao` e `TamanhoDoEco` (o eco da atribuição na fita; não falam de `c`); o README, linha 211 («the echo and the modular zero on the tape», v417).
 - No README e no `ESTADO_ATUAL.md` não há `c³` escrito.
@@ -301,3 +313,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h15 (Recife): vocabulário, Eco: referência ao levantamento dos artigos (definições, sem teorema).
 - 15/12/2026, 11h20 (Recife): vocabulário, a inscrição «Eu sou = máquina».
 - 15/12/2026, 11h25 (Recife): vocabulário, «Eu» sozinho (o buscador, e o sujeito autorreferente como par oposto do Nome).
+- 15/12/2026, 11h30 (Recife): entram o 36º candidato do PR 1 (`OTransporteDoDesenho`) e o PR 9 (eco e piso dos vazios), ambos com rodada em curso e marcados como não lidos.
