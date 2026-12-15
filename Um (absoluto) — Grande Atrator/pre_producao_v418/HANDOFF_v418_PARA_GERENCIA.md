@@ -4,7 +4,7 @@ Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em n
 
 **Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `0e716806`.
+Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `7ed7feb0`; PR 4 em `ce00487d`; PR 5 em `9ca3c39b`; PR 6 em `aac2ba6f`; PR 7 em `bda7130a`; PR 9 em `be45da87`.
 
 ## 1. Quem faz o quê
 
@@ -106,11 +106,12 @@ Branch `claude/project-thread-erwwxq`, rascunho, empilhado sobre o PR 1. Quatro 
 
 ### 3.6 PR 9: o eco e o piso dos vazios
 
-Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-eco-vazios` 49560540523 (commit `0e716806`).
+Branch `claude/project-thread-4k1174`, rascunho, empilhado sobre o PR 1. Rodada verde: `oficina-eco-vazios` 49562057801 (commit `be45da87`).
 
-- `OEcoEOPisoDosVazios` (importa só o selado `TheVerbalCoupling`): a forma comum `RazaoComPiso`; `o_eco_satura` (no eco, pela reflexão selada, a razão é `betatgl`); `o_piso_dos_vazios` (o piso do vazio, **condicional** à hipótese física nomeada `HipoteseDaTravessiaUnica`); `o_eco_e_o_piso_do_vazio`; e a parede em teorema: `a_reflexao_sozinha_nao_da_piso`, `a_parede_do_ricochete`, `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `duas_travessias_coerentes`.
+- `OEcoEOPisoDosVazios` (importa os selados `TheVerbalCoupling` e `TheSupersaturation`): a forma comum `RazaoComPiso`; `o_eco_satura` (no eco, pela reflexão selada, a razão é `betatgl`); `o_piso_dos_vazios` (o piso do vazio, **condicional** à hipótese física nomeada `HipoteseDaTravessiaUnica`); `o_eco_e_o_piso_do_vazio`; e a parede em teorema: `a_reflexao_sozinha_nao_da_piso`, `a_parede_do_ricochete`, `o_piso_vale_sse_ha_no_maximo_uma_travessia`, `duas_travessias_coerentes`.
 - **Prova:** o eco e o piso dos vazios têm a mesma forma (razão com piso `betatgl`), e o piso do vazio vale se e só se há no máximo uma travessia.
-- **Não prova:** a hipótese da travessia única (é física, não derivada); nada sobre `c³`; nada sobre a natureza (o piso dos vazios segue falseador, como no README).
+- A supersaturação: `ha_vazio_sse_algo_tentou_sair`, `o_vazio_supersatura_o_indistinto`, `todo_vazio_difere_do_indistinto`, `o_vazio_nunca_e_o_zero_absoluto`, e `a_supersaturacao_nao_conta_as_travessias` (o princípio força a saída, mas não deriva que a travessia é única).
+- **Não prova:** a hipótese da travessia única (é física, não derivada, e a supersaturação não a dá); nada sobre `c³`; nada sobre a natureza (o piso dos vazios segue falseador, como no README).
 - Junto: um módulo de cálculo de pré-produção (`pre_producao_v418/eco_piso_dos_vazios/`, lê o `um_absoluto.json` da v417, `betatgl` em runtime, não emite veredito novo) e `PROPOSTA_DE_REDACAO_eco_e_piso_dos_vazios.md` (português e inglês), à espera da avaliação do operador.
 - Workflow `oficina_eco_vazios` a retirar antes de fundir.
 
@@ -315,3 +316,4 @@ Registrado como **tese** dele. **Não há teorema ao lado**: nenhum termo do ker
 - 15/12/2026, 11h25 (Recife): vocabulário, «Eu» sozinho (o buscador, e o sujeito autorreferente como par oposto do Nome).
 - 15/12/2026, 11h30 (Recife): entram o 36º candidato do PR 1 (`OTransporteDoDesenho`) e o PR 9 (eco e piso dos vazios), ambos com rodada em curso e marcados como não lidos.
 - 15/12/2026, 11h35 (Recife): PR 9 verde (rodada 49560540523); a rodada do 36º candidato do PR 1 segue em curso.
+- 15/12/2026, 11h40 (Recife): PR 9 com a supersaturação (rodada 49562057801 verde); a rodada do 36º candidato do PR 1 segue em curso.
