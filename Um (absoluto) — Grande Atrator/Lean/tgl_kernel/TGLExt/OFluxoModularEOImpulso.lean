@@ -135,9 +135,7 @@ theorem conjugacao_covariante (h : PoincareEl) (w : Frame) (x : F1Rede.BosonicFo
         (conjugacaoDaCunha w.toEl ((F1Rede.BosonicFock.gamma h.unitary).symm x)) := by
   unfold conjugacaoDaCunha
   rw [gamma_smul]
-  first
-    | rfl
-    | simp only [LinearIsometryEquiv.trans_apply, LinearIsometryEquiv.symm_trans]
+  rfl
 
 /-! ## O fluxo e a conjugação são da região -/
 

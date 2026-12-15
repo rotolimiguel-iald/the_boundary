@@ -99,14 +99,14 @@ theorem espelho_mul (x y : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) 
 
 theorem espelhoInv_espelho (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
     espelhoInv (espelho x) = x := by
-  ext v
+  refine ContinuousLinearMap.ext (fun v => ?_)
   show canonicalFockJ.symm (canonicalFockJ (x (canonicalFockJ.symm (canonicalFockJ.symm.symm v)))) =
     x v
   simp
 
 theorem espelho_espelhoInv (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
     espelho (espelhoInv x) = x := by
-  ext v
+  refine ContinuousLinearMap.ext (fun v => ?_)
   show canonicalFockJ (canonicalFockJ.symm (x (canonicalFockJ.symm.symm (canonicalFockJ.symm v)))) =
     x v
   simp
@@ -114,7 +114,7 @@ theorem espelho_espelhoInv (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFoc
 /-- O espelho leva o operador de Weyl de `f` no de `−j f` (`j` a conjugação de uma partícula). -/
 theorem espelho_W (f : H1) :
     espelho (F1Fecho.FieldWeyl.W f) = F1Fecho.FieldWeyl.W (-(Jcandidate f)) := by
-  ext v
+  refine ContinuousLinearMap.ext (fun v => ?_)
   have h : canonicalFockJ (F1Fecho.FieldWeyl.W f (canonicalFockJ.symm v)) =
       F1Fecho.FieldWeyl.W (-(Jcandidate f)) (canonicalFockJ (canonicalFockJ.symm v)) :=
     F1Fecho.WeylAntiunitary.field_intertwining Jcandidate Jcandidate_involutive f
