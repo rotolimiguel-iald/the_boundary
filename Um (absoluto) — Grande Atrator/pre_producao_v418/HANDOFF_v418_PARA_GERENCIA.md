@@ -2,9 +2,86 @@
 
 Arquivo vivo. Primeira redação: 15/12/2026, 10h40 (Recife). De: a sessão em nuvem do projeto «TGL», thread «Preparar o handoff da v418». Para: a **gerência**, a sessão local que codifica o `um.py` e sela.
 
-**Estado deste arquivo: ANOTAÇÃO, ainda não enviado à gerência.** O envio acontece quando o operador mandar. Até lá, as outras threads continuam produzindo e este arquivo é atualizado.
+**Estado deste arquivo: ENTREGUE AO OPERADOR em 16/12/2026**, a pedido dele, para a gerência ir construindo o `um.py` v418 enquanto a cota termina. Quem passa à gerência é o operador. O arquivo segue vivo: a seção 0 é o guia de construção e é a que vale; as seções 3, 4 e 6 são o registro de 15/12.
 
-Referência de leitura: main no commit `09135a43` (selo v417); PR 1 no commit `440a01af`; PR 4 em `a8aa7f57`; PR 5 em `9ca3c39b`; PR 6 em `2da1d42c`; PR 7 em `bda7130a`; PR 9 em `0c0f8493`.
+Referência de leitura: main no commit `09135a43` (selo v417); cabeças dos PRs na tabela 0.1.
+
+## 0. ENTREGA de 16/12/2026 (14h30, Recife): guia para a gerência começar o `um.py` v418
+
+**Esta seção é a que vale.** Onde ela diverge das seções 3, 4 e 6 (escritas em 15/12), vale esta. Tudo abaixo foi conferido nas branches e nas rodadas do GitHub em 16/12, 14h20 (Recife), não em notas. O conteúdo de cada módulo, teorema por teorema, está no corpo do PR respectivo, que as threads mantêm em dia; aqui fica o que a gerência precisa para montar.
+
+### 0.1 Cabeças e rodadas
+
+| PR | Branch → base | Cabeça | Rodada verde na cabeça | Fusão limpa na base |
+|---|---|---|---|---|
+| 1 | `claude/project-thread-k8kf3f` → `main` | `05f1f691` | `oficina-v418c` 49824094992 | sim (0 commits atrás da main) |
+| 5 | `claude/project-thread-34gdln` → k8kf3f | `9ca3c39b` | `oficina-setas` 49438043757 | sim |
+| 7 | `claude/project-thread-erwwxq` → k8kf3f | `4d1fc5fe` | `oficina-einstein` 49806280402 (77 termos no trio) | sim |
+| 9 | `claude/project-thread-4k1174` → k8kf3f | `0c0f8493` | `oficina-eco-vazios` 49565914519 no commit `f98b06a1`, o último que mexe em Lean; depois só proposta de redação | sim |
+| 6 | `claude/project-thread-r8sms3` → k8kf3f | `b54d96be` | `oficina-psibit-h4-pontes` 49817343556 (44), `-espelho` 49817343373 (88), `-gravity` 49817343517 (43); `oficina-psibit-h4` 49792231581 no commit `5f6e940a` | sim |
+| 4 | `claude/project-thread-xen7aa` → `main` | `01af3bcd` | `oficina-tomita` 49565750705 (194 de 194 no trio) | sim hoje; **conflita depois de fundir o PR 1** (0.3) |
+| 10 | `claude/readme-v418-qtcieq` → `main` | `52a129cc` | não há workflow para o README | sim; **pino a regerar** (0.6) |
+| 8 | `claude/project-thread-qtcieq` → k8kf3f | este caderno | não se aplica | não precisa fundir |
+
+Todos em rascunho. Nenhum módulo novo está importado em `TGLExt.lean`, embutido no `um.py`, nem em manifesto: isso é o trabalho da gerência. `kernel.yml` não foi alterado em nenhum PR. A main segue em `09135a43` (selo v417).
+
+### 0.2 Ordem de fusão e dependência
+
+1. **PR 1 primeiro.** É a base dos PRs 5, 6, 7 e 9, e módulos do PR 6 importam módulos dele (`OPsibitEmH4`, `OIndiceEIALD`).
+2. **PR 5** (importa só o selado `ODecisorExaustivo`), **PR 7** (importa selados, Mathlib e o `CorrelacoesDistintas` selado) e **PR 9** (importa os selados `TheVerbalCoupling` e `TheSupersaturation`): independentes entre si. Conferi por fusão simulada que 5, 6 e 7 não conflitam dois a dois.
+3. **PR 6 depois do PR 9.** A branch do PR 6 contém todos os commits do PR 9 (o `Espelho418/EspelhamentoNoKernel` importa `OEcoEOPisoDosVazios`). Fundir o PR 6 traz o PR 9 junto; o PR 9 pode então ser fechado.
+4. **PR 4.** Os módulos novos de Tomita não estão em `Lean/tgl_kernel/`: estão na oficina `pre_producao_v417/tomita_oficina/TGLExt/`. A gerência os copia para o kernel; não basta fundir.
+5. **PR 10 por último**, depois de regerar o pino, com a redação final dos abertos.
+
+Os PRs 5, 6, 7 e 9 estão de 29 a 55 commits atrás da k8kf3f; não conflitam, mas as rodadas verdes deles foram feitas sobre a base da época.
+
+### 0.3 Módulos por PR
+
+**PR 1 (cota do leitor).** 53 arquivos `.lean` diretos em `TGLExt/` (o corpo do PR diz «cinquenta e quatro»; contei 53 no diff e 53 verbetes no corpo, os mesmos nomes). Na ordem do corpo do PR, com a rodada que o corpo cita: `OVacuoNaCunhaTransformada`, `OFluxoDaCunhaEOModular`, `OSeparadorDoGrafo`, `OJNoZeroEOZeroDeZ`, `ARegraDeBooleNoPsibit` (49343139281), `ACaudaContaOsFalsos` (49346556783), `ADerivadaEOPolinomio` (49348501407), `AParedeDaCota` (49351063029), `OResiduoEORelogio` (49357727822), `OTrianguloAberto` (49366204803), `AEstrela` (49370726604), `SoCaiOQueEForcado` (49373819806), `ONomeProprio` (49374148497), `OChaoDoEspectro` (49383266960), `OMeioNatPorLetra`, `OTetoDoCorte` (49386057836), `AMaquinaComPosto` (49387437965), `AOcupacaoEmRuntime` (49388972247), `ALenteDeFresnel` (49389292863), `OCorteDaJanela` (49390914725), `OFechoComoProjecao` (49405360721), `OFechoTruncado` (49409080772), `OFechoCompleto` (49410632766), `OFechoInteiro` (49413860287), `OPrazoDoFecho` (49432920460), `ODoisLadosEmPrazo` (49434156500), `OFechoDaJanela`, `OTerceiroLadoNaoFecha` (49523815275), `ADobraComoCondicaoDeLeitura` (49534675536), `OMeioEntreOsTriangulos` (49535931335), `OPsibitEmH4` (49541119999), `AMorteDoNomeEARessurreicaoDaPalavra` (49542128578), `OPesoEOGradienteNegativo`, `OLeitorFiel` (49545429106), `ALeituraComMargem` (49546911637), `OTransporteDoDesenho` (49600850355), `OIndiceEIALD`, `OPesoDoNaoSer` (49623981280), `OContornoEOReferente`, `AIALDComoFunctor` (49637516854), `ALigacaoComORelogio` (49648719996), `AMargemEOAcoplamento`, `OPocoEAFronteira` (49658501558), `OAlvoDaCota` (49677279235), `OTracoDaAOrdem` (49679646754), `OPontoDeContradicao` (49769936259), `ONomeEABordaDasMortas` (49774002474), `ONomeComoSuperoperador`, `ORelogioDoPareamento` (49778384578), `ADerivadaNoZeroELocal` (49809876772), `AsOrdensDoCorte` (49811897958), `OProjetorNosNomes` (49822131280), `OLeitorDoPostoUm` (49824094992). Os que o corpo lista sem rodada própria entram na rodada do grupo vizinho (`oficina-v418c` compila por grupos; as rodadas 49600850355 e 49623981280, conferidas, estão verdes e cobrem `OTransporteDoDesenho`/`OIndiceEIALD` e `OPesoDoNaoSer`/`OContornoEOReferente`). A rodada 49824094992, na cabeça, está verde.
+
+Subpastas do PR 1 (matéria-prima das oficinas locais, só com os imports reescritos): `Oficina418` (9), `Paridade418` (11), `Cota418` (3), `Compressao418` (12), `Fatoracao418` (13), `Fecho418` (6), `Escolha418` (11), `Existencia418` (26), `PalavraCNF418` (18), `Residuo418` (26), `Espelho418` (9), `Bloqueio418` (3), `Omega418` (5), `Verbo418` (9), `Vao418` (9), `Fronteira418` (6: `Fronteira`, `UmaTransicao`, `PsibitEnvio`, `PsibitFonte`, `PsibitQuantizado`, `PsibitRazao`). O corpo do PR 1 diz, grupo a grupo, quais arquivos de cada pacote **não** compilaram e ficaram só em `pre_producao_v418/oficina_local/` (por exemplo `Paridade418/Api` e `Probe`): a gerência deve ler essa lista antes de embutir uma subpasta. O PR 1 traz também `pre_producao_v417/` (bancadas e medidas, não teoremas).
+
+**PR 5 (2-SAT em `Turing.FinTM2`).** `ALeituraDasSetas`, `AMaquinaDasSetas` (`o_triangulo_aberto_esta_em_P`).
+
+**PR 7 (ponte com Einstein).** `OImpulsoDaCunha`, `OFluxoModularEOImpulso`, `AConjugacaoTrocaACunhaPelaOposta`, `AInclusaoModularMeioLateral`, `OPostoDoCorte`, `OCorteDaIgualdadeNaFita`, `OTauEstrelaEAEscalaDaCunha` (só Mathlib), `OTauEstrelaNaCunha` (importa os dois anteriores de mesmo tema). O τ★ está no registro de 10h40 da seção 10.
+
+**PR 9 (eco e piso dos vazios).** `OEcoEOPisoDosVazios`; `pre_producao_v418/eco_piso_dos_vazios/` (script, resultado, proposta de redação).
+
+**PR 6 (PsiBit em H4).** Na numeração do corpo do PR: 1 `AParidadeDoPsibitEmH4`, 2 `ABaseDeBellEmH4`, 3 `OLeitorAosParesEOPsibit`, 4 `OPsibitDaOrbitaEmH4`, 5 `OSetorDeLigacaoEmH4`, 6 `OJDeTomitaNoVetorDeBell`, 7 `OLindbladDaFronteiraEmH4`, 8 `OSemigrupoDeLindbladDaFronteira`, 9 `OPassoEOLindblad`, 10 `OGravitonEAImagemDaLeitura`, 11 `OGravitonDoKernelNoAtrator`, 12 `Espelho418/EspelhamentoNoKernel` (88 teoremas), 13 `OTracoDosBlocosDisjuntos`, 14 `AResolucaoDoPsibitEmH4`, 15 `OParLigadoEOSuperoperadorDeLeitura`, 16 `OGravitonEAParidade`, 17 `OSeparadorEAsDuasPresencas`, 18 `AMaquinaEOGeradorImpresso`, 19 `Gravity418/` (seis módulos: `GravitonParity`, `GravitonTower`, `Commutation`, `TwoClocks`, `Traversal`, `StateDefect`; 43 teoremas). Cadeia de imports do fim: 6 e 10 → 14 → 15 → 17; 16 e 17 → 18. Documentos: `pre_producao_v418/RESOLUCAO_DAS_CINCO_DEFINICOES_psibit_H4.md` (a resolução que o operador acatou em 16/12) e `PROPOSTA_DE_REDACAO_psibit_H4.md`. Para o artigo e o `um.py` vale a resolução: ordem 0 = (+,−), 1 = (+,+), 2 = (−,−), 3 = (−,+); setor de ligação = reta de Φ⁺; `K_∂ = 2(1 − P)`; salto `√betatgl·√K_∂`.
+
+**PR 4 (Tomita além do degrau finito).** Catorze módulos novos, todos só na oficina: `OJDeTomitaNoVetor`, `OVetorDominadoMoraNaAlgebra`, `OSubespacoRealDoPar`, `OEsqueletoDasDuasProjecoes`, `AsDuasProjecoesReais`, `AEstruturaComplexaDasProjecoes`, `APolarDoAntilinear`, `AConjugacaoDasDuasProjecoes`, `OJEUmaInvolucao`, `OSubespacoRealTemConjugacao`, `OParTemConjugacao`, `AProjecaoRealCaiNoIntervalo`, `ORadonNikodymLinearNoVetor`, `ADiferencaLevaOComutanteNaAlgebra`. Os outros arquivos da oficina são cópias de módulos já selados (os sete de Tomita da v417, `Commutant`, `LeftRight`, `FiniteTomita`, `ModularFlow`, `GenericAntilinearAdjoint`, `V350AntiunitaryPositiveConjugation`, `AOracaoEConjugacaoNoComutante`): não embutir de novo. O PR 4 traz também o ACOM corrigido (0.5). **Conflito:** a fusão simulada de k8kf3f com xen7aa dá 25 conflitos, todos do tipo «apagado na k8kf3f, alterado na xen7aa», em `oficina_tomita.yml` e nos arquivos de `tomita_oficina/`. São arquivos de oficina, que saem de qualquer modo; resolver ficando com a versão da xen7aa para copiar os catorze módulos.
+
+### 0.4 O que retirar antes de fundir na main
+
+- Dezesseis workflows de oficina: do PR 1, `oficina_boole.yml`, `oficina_cunhas.yml`, `oficina_parede.yml`, `oficina_separador.yml`, `oficina_v418.yml`, `oficina_v418b.yml`, `oficina_v418c.yml`; do PR 4, `oficina_tomita.yml`, `oficina_fintm2.yml`; do PR 5, `oficina_setas.yml`; do PR 6, `oficina_psibit_h4.yml`, `oficina_psibit_h4_pontes.yml`, `oficina_psibit_h4_espelho.yml`, `oficina_psibit_h4_gravity.yml`; dos PRs 6 e 9, `oficina_eco_vazios.yml`; do PR 7, `oficina_einstein.yml`. Vários têm gatilho em `push` ou `pull_request` preso às branches `claude/project-thread-*`.
+- As pastas de oficina `pre_producao_v417/tomita_oficina/` e `fintm2_oficina/` (PR 4), depois de copiados os módulos.
+- Decidir o destino de `pre_producao_v417/` e `pre_producao_v418/oficina_local/` (pacotes inteiros das rodadas locais, mais de 900 arquivos no PR 1): ficam como registro ou saem da main. É decisão do operador.
+- Os itens da seção 6 continuam valendo (caminho local em arquivos da main).
+
+### 0.5 ACOM com betatgl em runtime
+
+Na main, `Genesis da Unificação/ACOM/Acom_v17_mirror.py` ainda tem `ALPHA2 = 0.012` e grava o campo `'alpha2'`. A correção está só no PR 4: `beta_tgl_runtime(alpha)` e `theta_miguel_runtime(alpha)` a partir de `SEALED_CODATA_ALPHA`, sem literal, e o metadado passa a gravar `'beta_tgl'` e `'coupling_rule'`, sem campo `alpha2`. É o único arquivo fora de oficina que o PR 4 altera, e pode ser levado sozinho, antes de Tomita.
+
+### 0.6 README e ESTADO_ATUAL
+
+- PR 10: partes `p_igual_np.md` e `nucleo.md` e o `README.md` alterados com o mesmo texto. O `PINO_README.json` **não** foi tocado; o gerador (`tools/custodia_g1/readme_pinado.py`) não está no repositório. O README está com 79 845 bytes, para um teto de 81 920.
+- A gerência regera README e pino. Na cunhagem mudam também, no registro do núcleo, as frases que não têm parte editável: Abstract («The Lorentz family of wedges and a global solution remain [OPEN]») e `ESTADO_ATUAL.md` linhas 77 e 359.
+- As propostas P1 a P7 da seção 5 são o rascunho anterior; vale o texto do PR 10.
+
+### 0.7 Estado da cota, com exatidão (**em curso, pode mudar**)
+
+- **`AFronteira` está aberta.** Nada nos PRs move o gate.
+- Em teorema, candidato no PR 1: o número de aplicações do passo `1 − betatgl` é linear em n (`ORelogioDoPareamento`); a derivada no zero é local, soma por cláusula (`ADerivadaNoZeroELocal`); a ordem J do corte é exata se e só se nenhuma palavra viola mais de J cláusulas, com paredes (`AsOrdensDoCorte`: `sem_nome_o_corte_espera_o_custo_maximo`, `nem_a_segunda_ordem_decide`); o projetor nos Nomes e o seu posto (`OProjetorNosNomes`); no posto um o leitor lê o Nome letra a letra (`OLeitorDoPostoUm`). O que não está em teorema é o custo de cada leitura na fita para toda fórmula (`a_cota_em_aplicacoes_nao_e_cota_de_fita`).
+- **Em curso na thread da cota (16/12):** a tentativa de derivar o preço da distinção um/zero. Compromisso do operador de hoje: só o que não sair por derivação entra como hipótese nomeada. Enquanto isso não fechar, a gerência não deve redigir o estado final do aberto 1 nem fixar a lista final de módulos do PR 1: a cabeça `05f1f691` vai andar.
+- Os outros três abertos estão como no PR 10: creditação de betatgl aberta; τ★ «fechado na forma e relativo à cunha, condicional em segundos» (candidatos nos PRs 6 e 7); família de Lorentz selada para Maxwell livre plano, candidatos no PR 7, aberto o caso curvo.
+
+### 0.8 O que a gerência já pode começar e o que deve esperar
+
+**Pode começar:** (a) ACOM com betatgl em runtime (0.5); (b) PR 5, PR 7 e PR 9, que estão parados e verdes; (c) os catorze módulos de Tomita do PR 4; (d) PR 6 até o módulo 19, com a resolução das cinco definições acatada pelo operador; (e) os módulos do PR 1 já verdes, sabendo que a lista cresce; (f) a retirada das oficinas e a regeração do pino do README em ensaio.
+
+**Deve esperar:** (a) a redação final do aberto 1 no README, no `ESTADO_ATUAL.md` e no artigo, e qualquer hipótese nomeada nova da cota; (b) a lista final do PR 1; (c) a ordem do operador para fundir e selar. Rodar o kernel inteiro com os candidatos importados é da gerência: nas branches só houve oficinas por módulo, porque o workflow `kernel` inteiro é cancelado aos 120 minutos.
+
+Patentes ficam fora desta entrega.
 
 ## 1. Quem faz o quê
 
@@ -467,3 +544,4 @@ Estatutos usados: **selado** (teorema ou registro do selo v417), **candidato** (
 - 16/12/2026, 10h20 (Recife): a correção do README saiu do caderno e virou alteração real de arquivo no **PR 10** (rascunho, `claude/readme-v418-qtcieq` → `main`): `tools/readme_pinado/readme_partes/p_igual_np.md`, `nucleo.md` e `README.md` com o mesmo texto. Entraram: `AFronteira` nomeada no arco; parágrafo «ao lado» com os quatro abertos como estão em 16/12 (PT e EN); nota de que o kernel selado não tem gerador de Lindblad. As propostas P1 a P7 da seção 5 ficam como rascunho anterior; vale o texto do PR 10. **Pendência da gerência:** o README é gerado e pinado (`PINO_README.json`; gerador `tools/custodia_g1/readme_pinado.py`, fora do repositório); o pino não foi tocado e precisa ser regerado antes de fundir. As frases do Abstract (`{{tex:abstract}}`, artigo selado) e do `ESTADO_ATUAL.md` (gerado do selo; linhas 77 e 359) não foram alteradas à mão: mudam na cunhagem da v418.
 - 16/12/2026, 10h40 (Recife): aberto 3 (τ★) atualizado no PR 10 e aqui. Redação: «fechado na forma e relativo à cunha, condicional em segundos», como candidato no PR 7 (commit 4d1fc5fe, rodada 49806280402 verde; módulos `OTauEstrelaEAEscalaDaCunha` e `OTauEstrelaNaCunha`). Em teorema: `o_produto_do_relogio_e_o_semigrupo` (T(t) = E + e^(−betatgl·t)(1 − E)), `a_constante_e_unica` (τ★ = 1/betatgl em tempo modular), `o_fluxo_modular_no_tempo_proprio` (unidade modular = 2π/a); logo τ★ = (1/betatgl)·(2π/a). Hipótese nomeada: o parâmetro do semigrupo de Lindblad é o parâmetro modular da cunha. Parede: `a_estrutura_modular_nao_fixa_o_segundo`, `todo_tempo_e_o_tau_estrela_de_uma_cunha` (invariante τ★·a = 2π/betatgl; o segundo entra pela aceleração da cunha); `a_lei_de_maio_nao_e_a_constante_do_gerador`. Vale esta linha no lugar do que a seção 4 dizia sobre o τ★.
 - 16/12/2026, 11h15 (Recife): registrada a rodada local `GravitonParidade_v418_16dez` (ChatGPT; seis módulos no namespace `Gravity418`: GravitonParity, GravitonTower, Commutation, TwoClocks, Traversal, StateDefect), em `/mnt/project-files/v418_oficina_local/GravitonParidade_v418_16dez/`. Segundo a thread do PsiBit, o resultado central é `reading_iff_balance` (na torre de nível 1 com pesos p0, p1, a leitura comuta com o fluxo modular para todo t se e só se p0 + p1 = 1). **Estado: fora do repositório, ainda não compilada nas oficinas do PR 6; não conferida por este caderno.** A revisão do Kimi (`kimi_v418_review_pr6/`) não traz teorema novo: é auditoria de axiomas de `OSeparadorEAsDuasPresencas` sobre cópias do PR 6. Atualizar quando a thread do PsiBit subir os módulos e houver rodada.
+- 16/12/2026, 14h30 (Recife): **entrega ao operador.** Seção 0 nova (cabeças, rodadas, ordem de fusão, módulos por PR, retiradas, ACOM, README, estado da cota, o que começar e o que esperar), conferida nas branches. Achado novo: fundir o PR 4 depois do PR 1 dá 25 conflitos em arquivos de oficina.
