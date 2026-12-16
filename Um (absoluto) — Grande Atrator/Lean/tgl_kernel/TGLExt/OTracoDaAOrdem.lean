@@ -46,7 +46,7 @@ theorem a_parede_do_conjunto_enganador {α : Type} [Fintype α] (f : Fm) (k : �
     intro a b e
     have t := diag b
     rw [accepts_iff, res_append] at t ⊢
-    rw [← stable (res f (left a)), e, stable]
+    rw [← PaidCut418.stable (res f (left a)), e, PaidCut418.stable]
     exact t
   have inj : Function.Injective code := by
     intro i j h
@@ -175,19 +175,19 @@ theorem res_do_morto : ∀ u : List Bool, res ([[]] : Fm) u = [[]]
   | _ :: u => res_do_morto u
 
 theorem norm_do_morto : norm ([[]] : Fm) = [[]] := by
-  unfold norm
+  unfold TGLExt.OTetoDoCorte.norm
   split <;> rfl
 
 theorem norm_com_vazia (g : Fm) : norm ([] :: g) = [[]] := by
   have h : temVazia ([] :: g) = true := decide_eq_true List.mem_cons_self
-  unfold norm
+  unfold TGLExt.OTetoDoCorte.norm
   rw [if_pos h]
 
 theorem morre (g : Fm) (u : List Bool) : norm (res ([] :: g) u) = [[]] := by
-  rw [← stable, norm_com_vazia, res_do_morto, norm_do_morto]
+  rw [← PaidCut418.stable, norm_com_vazia, res_do_morto, norm_do_morto]
 
 theorem norm_ou (g : Fm) : norm g = g ∨ norm g = [[]] := by
-  unfold norm
+  unfold TGLExt.OTetoDoCorte.norm
   split
   · exact Or.inr rfl
   · exact Or.inl rfl
