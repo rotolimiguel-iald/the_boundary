@@ -133,7 +133,7 @@ porque os textos do operador fixam o setor de ligação na reta do par (redaçã
 > Nenhum operador é degenerado nos quatro vetores de Bell e, ao mesmo tempo, anticomuta com um operador não nulo, salvo com autovalor zero.
 
 > **Observação (o espelho).** O subespaço fixo da troca $\psi_+\leftrightarrow\psi_-$ nos dois fatores tem dimensão dois e é gerado por $|\Phi^+\rangle$ e $|\Psi^+\rangle$.
-> A paridade separa esses dois vetores, e o par ligado é o de paridade $+1$.
+> A paridade separa esses dois vetores, e o par ligado é o dos bits iguais (o «=»; na convenção dos sinais, paridade $-1$).
 
 ### Adopted wording (EN)
 
@@ -144,7 +144,7 @@ porque os textos do operador fixam o setor de ligação na reta do par (redaçã
 > No operator is degenerate on the four Bell vectors and, at the same time, anticommutes with a non-zero operator, except with eigenvalue zero.
 
 > **Remark (the mirror).** The fixed subspace of the exchange $\psi_+\leftrightarrow\psi_-$ on the two factors has dimension two and is spanned by $|\Phi^+\rangle$ and $|\Psi^+\rangle$.
-> The parity separates these two vectors, and the bound pair is the one of parity $+1$.
+> The parity separates these two vectors, and the bound pair is the one with equal bits (the “=”; in the sign convention, parity $-1$).
 
 Teoremas: `AResolucaoDoPsibitEmH4.a_trava_aterra_o_par`, `a_trava_guarda_os_outros_tres`,
 `o_vinculo_e_trifasico_com_aterramento`, `a_trava_so_se_anula_na_reta_do_par`;
@@ -286,6 +286,31 @@ zero se anula, operação do gráviton». Tipado em `OGravitonEAImagemDaLeitura`
 > With $P_+$, the centre of the light tower of the kernel, $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ and $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$; in $\mathcal{H}_4$, through the indexing $a \mapsto a\,\Omega$, $P_+$ is the product vector $\varepsilon_+\otimes\varepsilon_-$ (up to a factor): it is the face of one psion, the phase, and not the graviton.
 > The phase and its mirror add up to the pair: neither face is fixed by the mirror, the sum is.
 > The identification of the bound pair with the physical graviton is a reading, not a theorem.
+
+### Redação adotada em 16/12/2026: o gráviton e a paridade (PT)
+
+Palavras do operador: «O gráviton é o operador de paridade ("=")… o próprio habitante da esperança condicional, porque ele conjuga o fluxo modular no infinito»; «não existe paridade sozinha. A paridade exige a presença dos dois lados e a observação enquanto a travessia».
+
+> Seja $\Pi$ a paridade e $S$ o espelho (troca dos dois lados) em $\mathcal{H}_4$; os dois comutam.
+> O «=» é o projetor sobre os bits iguais, $Q_= = \tfrac12(\mathbb{1}-\Pi)$, e a leitura pelo «=» é a média pela paridade, $E_=(\rho) = \tfrac12(\rho + \Pi\rho\Pi)$; o transporte de dois níveis sobre o «=» tende a ela.
+> O par ligado é o «=» com os dois lados presentes: $P = Q_=\cdot\tfrac12(\mathbb{1}+S) = \tfrac14(\mathbb{1}-\Pi)(\mathbb{1}+S)$.
+> O reflexo do par é $M = \tfrac12\,(S - \Pi - \Pi S - \mathbb{1})$, e dentro do «=» ele é o espelho: $Q_= M = Q_= S$.
+> Todo vetor que a paridade lê como «=» e o espelho deixa fixo está no par.
+> A paridade sem o espelho não é o reflexo do par, e a leitura do «=» não determina a leitura do par: $|00\rangle\langle00|$ passa inteiro pelo «=» e não passa pelo par.
+
+### Wording adopted on 16/12/2026: the graviton and the parity (EN)
+
+> Let $\Pi$ be the parity and $S$ the mirror (exchange of the two sides) on $\mathcal{H}_4$; the two commute.
+> The “=” is the projector onto equal bits, $Q_= = \tfrac12(\mathbb{1}-\Pi)$, and the reading by “=” is the average over the parity, $E_=(\rho) = \tfrac12(\rho + \Pi\rho\Pi)$; the two-level transport on “=” tends to it.
+> The bound pair is the “=” with both sides present: $P = Q_=\cdot\tfrac12(\mathbb{1}+S) = \tfrac14(\mathbb{1}-\Pi)(\mathbb{1}+S)$.
+> The reflection of the pair is $M = \tfrac12\,(S - \Pi - \Pi S - \mathbb{1})$, and inside “=” it is the mirror: $Q_= M = Q_= S$.
+> Every vector that the parity reads as “=” and the mirror leaves fixed lies in the pair.
+> The parity without the mirror is not the reflection of the pair, and the reading by “=” does not determine the reading of the pair: $|00\rangle\langle00|$ passes whole through “=” and does not pass through the pair.
+
+Teoremas (`OGravitonEAParidade`): `o_igual_e_a_paridade`, `a_leitura_do_igual_e_a_media_pela_paridade`,
+`a_paridade_conjuga_o_fluxo_no_infinito`, `o_par_e_o_igual_mais_o_espelho`,
+`o_reflexo_do_par_pela_paridade_e_pelo_espelho`, `no_igual_o_reflexo_do_par_e_o_espelho`,
+`o_fixo_comum_esta_no_par`, `a_paridade_nao_e_o_reflexo_do_par`, `a_paridade_sozinha_nao_le_o_par`.
 
 ---
 
