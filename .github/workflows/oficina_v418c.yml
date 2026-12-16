@@ -57,7 +57,7 @@ jobs:
           - grupo: verbo
             alvos: "TGLExt.Verbo418.OpenFlow TGLExt.Verbo418.TwoReadings TGLExt.Verbo418.Margin TGLExt.Verbo418.BinaryCost TGLExt.Verbo418.Meter TGLExt.Verbo418.Grid TGLExt.Verbo418.VerboClock TGLExt.Verbo418.TapeResponse TGLExt.Verbo418.RawClock"
           - grupo: vao
-            alvos: "TGLExt.Vao418.Gain TGLExt.Vao418.Response TGLExt.Vao418.Jumps TGLExt.Vao418.ReadBeta TGLExt.Vao418.Adaptive TGLExt.Vao418.Sieve TGLExt.Vao418.Stable TGLExt.Vao418.Digital TGLExt.Vao418.SharpPR TGLExt.Fronteira418.Fronteira TGLExt.Fronteira418.UmaTransicao TGLExt.Fronteira418.PsibitFonte"
+            alvos: "TGLExt.Vao418.Gain TGLExt.Vao418.Response TGLExt.Vao418.Jumps TGLExt.Vao418.ReadBeta TGLExt.Vao418.Adaptive TGLExt.Vao418.Sieve TGLExt.Vao418.Stable TGLExt.Vao418.Digital TGLExt.Vao418.SharpPR TGLExt.Fronteira418.Fronteira TGLExt.Fronteira418.UmaTransicao TGLExt.Fronteira418.PsibitFonte TGLExt.Fronteira418.PsibitEnvio TGLExt.Fronteira418.PsibitQuantizado TGLExt.Fronteira418.PsibitRazao"
           - grupo: alvo
             alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem"
     steps:
