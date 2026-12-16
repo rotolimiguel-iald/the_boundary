@@ -12,6 +12,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AInclusaoModularMeioLateral.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPostoDoCorte.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaIgualdadeNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTauEstrelaEAEscalaDaCunha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTauEstrelaNaCunha.lean"
       - ".github/workflows/oficina_einstein.yml"
   workflow_dispatch:
 
@@ -30,7 +32,7 @@ jobs:
         shell: bash
         run: |
           cd "$KERNEL/TGLExt"
-          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean OPostoDoCorte.lean OCorteDaIgualdadeNaFita.lean; then
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean OPostoDoCorte.lean OCorteDaIgualdadeNaFita.lean OTauEstrelaEAEscalaDaCunha.lean OTauEstrelaNaCunha.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build only the candidate modules and what they import
@@ -39,7 +41,7 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral TGLExt.OPostoDoCorte TGLExt.OCorteDaIgualdadeNaFita"
+          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral TGLExt.OPostoDoCorte TGLExt.OCorteDaIgualdadeNaFita TGLExt.OTauEstrelaNaCunha"
           test: false
           lint: false
       - name: Audit the axioms of the candidate terms
@@ -156,6 +158,51 @@ jobs:
           echo "audited here ...... $n"
           if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditp.txt; then
             echo "VERDICT: OFICINA_EINSTEIN_P_17_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the tau-star modules
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditT.lean <<'L'
+          import TGLExt.OTauEstrelaNaCunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_add
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_derivada_no_zero_e_a_taxa
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.T_zero
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_produto_do_relogio_e_o_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_semigrupo_e_o_gerador_impresso
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.os_fixos_do_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_unico_inverso_e_o_relogio_ao_contrario
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_inverso_nao_e_contracao
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_encolhe_o_que_a_leitura_anula
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_constante_e_unica
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_e_o_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_taxa_do_passo_cobre_a_do_gerador
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_linha_de_mundo_e_a_orbita_do_impulso
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_velocidade_e_unitaria
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_tempo_proprio_do_parametro_modular
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_fecha_o_residuo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_invariante_de_tau_estrela
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_e_relativo_a_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_estrutura_modular_nao_fixa_o_segundo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.todo_tempo_e_o_tau_estrela_de_uma_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_defasagem_na_escala_da_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_escala_no_horizonte
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_no_horizonte
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_e_o_desvio_ao_quadrado
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_tem_a_escala_da_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_nao_e_a_constante_do_gerador
+          #print axioms TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_no_tempo_proprio
+          #print axioms TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_em_tau_estrela
+          L
+          lake env lean OficinaAuditT.lean | tee auditt.txt
+          n=$(grep -c "depends on axioms" auditt.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" auditt.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "28" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditt.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_T_28_TERMS_AXIOMS_IN_THE_TRIO"
           else
             echo "VERDICT: FAIL"; exit 1
           fi
