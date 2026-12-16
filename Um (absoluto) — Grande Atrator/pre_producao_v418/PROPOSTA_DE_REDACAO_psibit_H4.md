@@ -1,4 +1,8 @@
-# Proposta de redação: o PsiBit em H4 (15/12/2026)
+# Proposta de redação: o PsiBit em H4 (15/12/2026; redação adotada em 16/12/2026)
+
+Em 16/12/2026 o operador acatou a resolução das cinco definições (`RESOLUCAO_DAS_CINCO_DEFINICOES_psibit_H4.md`).
+Os §§ 3, 4 e 6 abaixo trazem a redação segundo essa resolução. As patentes não entram nesta rodada, por ordem dele:
+a divergência de numeração pede só revisão tópica, a fazer depois.
 
 Este arquivo é uma PROPOSTA. Não altera artigo, tratado nem patente. Adotar o texto é decisão do operador.
 Cada trecho vem em português e em inglês, frase por frase iguais. Ao lado de cada afirmação está o teorema
@@ -10,8 +14,7 @@ Trechos afetados:
 - «Nada=matéria» §5.5 (`secao_5_5_lagrangiana_palavra.tex`): Teorema «Equivalência L ↔ Ŵ», Teorema
   «Degenerescência da base de Bell no Piso de Hilbert», Corolário «Distinção entre Piso e Base de Bell»,
   elementos da POVM, frase final da seção.
-- Patente ACOM Mirror (tabela l.257–259, reivindicação 2, docstring do código): só a numeração dos estados
-  2 e 3. A decisão sobre a patente é jurídica e é do operador; aqui só se descreve a divergência.
+- Patentes: fora desta rodada (ordem do operador, 16/12/2026).
 
 ---
 
@@ -102,7 +105,8 @@ autovalor $\lambda$ de um operador, o operador é $\lambda\cdot 1$
 nulo, então $\lambda = 0$ (`a_degenerescencia_total_nao_convive_com_a_anticomutacao`,
 `nao_ha_tal_operador_com_betatgl`).
 
-A forma que fecha (`OSetorDeLigacaoEmH4`):
+Uma forma que fecha, tipada em 15/12 (`OSetorDeLigacaoEmH4`), e que em 16/12 passou a observação lateral,
+porque os textos do operador fixam o setor de ligação na reta do par (redação adotada abaixo):
 
 - O Hamiltoniano de ligação $-V_0(|\psi_+\rangle\langle\psi_-| + |\psi_-\rangle\langle\psi_+|)$ é a troca
   $+\leftrightarrow-$; nos dois fatores de $\mathcal{H}_4$ a troca é o espelho.
@@ -120,38 +124,38 @@ A forma que fecha (`OSetorDeLigacaoEmH4`):
 
 `betatgl` entra como o nível do piso por hipótese do modelo. O teorema não deriva o valor.
 
-### Redação proposta (PT)
+### Redação adotada (PT)
 
-> **Teorema (Degenerescência do setor de ligação no Piso de Hilbert).** Seja $\hat{S}$ o operador de troca $\psi_+\leftrightarrow\psi_-$ nos dois fatores de $\mathcal{H}_4$, e seja $\hat{H} = (\beta_{\mathrm{TGL}} + V_0)\,\mathbb{1} - V_0\,\hat{S}$, com $V_0 > 0$.
-> Então o espectro de $\hat{H}$ é limitado inferiormente por $\beta_{\mathrm{TGL}}$.
-> O nível $\beta_{\mathrm{TGL}}$ é duplamente degenerado, e o seu subespaço é o setor de ligação, gerado por $|\Phi^+\rangle$ e $|\Psi^+\rangle$.
-> O nível $\beta_{\mathrm{TGL}} + 2V_0$ é duplamente degenerado, gerado por $|\Phi^-\rangle$ e $|\Psi^-\rangle$.
-> O sinal de um único fator anticomuta com $\hat{S}$ e leva um nível ao outro; a paridade do par comuta com $\hat{S}$ e separa os dois vetores de cada nível.
-> A base de Bell é a base em que o par (paridade, troca) não deixa degenerescência.
+> **Teorema (O vínculo do par ligado no Piso de Hilbert).** Seja $\Omega = |\Phi^+\rangle$ o par ligado em $\mathcal{H}_4$, $P = |\Omega\rangle\langle\Omega|$ o seu projetor, e $\hat{H}_{\mathrm{lig}} = \beta_{\mathrm{TGL}}\,(\mathbb{1} - P)$.
+> Então $\hat{H}_{\mathrm{lig}}\,\Omega = 0$ e $\hat{H}_{\mathrm{lig}}$ vale $\beta_{\mathrm{TGL}}$ nos outros três vetores de Bell.
+> O vínculo tem quatro estados, um aterrado e três no nível $\beta_{\mathrm{TGL}}$ (taxas $(0, g, g, g)$, trifásico com aterramento).
+> O setor de ligação é a reta do par: $\hat{H}_{\mathrm{lig}}\,x = 0$ se e só se $x$ é múltiplo de $\Omega$.
+> Nenhum operador é degenerado nos quatro vetores de Bell e, ao mesmo tempo, anticomuta com um operador não nulo, salvo com autovalor zero.
 
-> **Corolário (Piso e base de Bell).** O Piso de Hilbert é o número $\beta_{\mathrm{TGL}}$, nível do estado fundamental.
-> O alojamento do estado fundamental é o setor de ligação, de dimensão dois, e não a base de Bell inteira.
-> A base de Bell diagonaliza $\hat{H}$ e a paridade ao mesmo tempo.
+> **Observação (o espelho).** O subespaço fixo da troca $\psi_+\leftrightarrow\psi_-$ nos dois fatores tem dimensão dois e é gerado por $|\Phi^+\rangle$ e $|\Psi^+\rangle$.
+> A paridade separa esses dois vetores, e o par ligado é o de paridade $+1$.
 
-### Proposed wording (EN)
+### Adopted wording (EN)
 
-> **Theorem (Degeneracy of the bonding sector at the Hilbert Floor).** Let $\hat{S}$ be the exchange operator $\psi_+\leftrightarrow\psi_-$ on the two factors of $\mathcal{H}_4$, and let $\hat{H} = (\beta_{\mathrm{TGL}} + V_0)\,\mathbb{1} - V_0\,\hat{S}$, with $V_0 > 0$.
-> Then the spectrum of $\hat{H}$ is bounded below by $\beta_{\mathrm{TGL}}$.
-> The level $\beta_{\mathrm{TGL}}$ is doubly degenerate, and its subspace is the bonding sector, spanned by $|\Phi^+\rangle$ and $|\Psi^+\rangle$.
-> The level $\beta_{\mathrm{TGL}} + 2V_0$ is doubly degenerate, spanned by $|\Phi^-\rangle$ and $|\Psi^-\rangle$.
-> The sign of a single factor anticommutes with $\hat{S}$ and takes one level to the other; the parity of the pair commutes with $\hat{S}$ and separates the two vectors of each level.
-> The Bell basis is the basis in which the pair (parity, exchange) leaves no degeneracy.
+> **Theorem (The lock of the bound pair at the Hilbert Floor).** Let $\Omega = |\Phi^+\rangle$ be the bound pair in $\mathcal{H}_4$, $P = |\Omega\rangle\langle\Omega|$ its projector, and $\hat{H}_{\mathrm{lig}} = \beta_{\mathrm{TGL}}\,(\mathbb{1} - P)$.
+> Then $\hat{H}_{\mathrm{lig}}\,\Omega = 0$ and $\hat{H}_{\mathrm{lig}}$ equals $\beta_{\mathrm{TGL}}$ on the other three Bell vectors.
+> The lock has four states, one grounded and three at the level $\beta_{\mathrm{TGL}}$ (rates $(0, g, g, g)$, three-phase with grounding).
+> The bonding sector is the line of the pair: $\hat{H}_{\mathrm{lig}}\,x = 0$ if and only if $x$ is a multiple of $\Omega$.
+> No operator is degenerate on the four Bell vectors and, at the same time, anticommutes with a non-zero operator, except with eigenvalue zero.
 
-> **Corollary (Floor and Bell basis).** The Hilbert Floor is the number $\beta_{\mathrm{TGL}}$, the level of the ground state.
-> The housing of the ground state is the bonding sector, of dimension two, and not the whole Bell basis.
-> The Bell basis diagonalizes $\hat{H}$ and the parity at the same time.
+> **Remark (the mirror).** The fixed subspace of the exchange $\psi_+\leftrightarrow\psi_-$ on the two factors has dimension two and is spanned by $|\Phi^+\rangle$ and $|\Psi^+\rangle$.
+> The parity separates these two vectors, and the bound pair is the one of parity $+1$.
+
+Teoremas: `AResolucaoDoPsibitEmH4.a_trava_aterra_o_par`, `a_trava_guarda_os_outros_tres`,
+`o_vinculo_e_trifasico_com_aterramento`, `a_trava_so_se_anula_na_reta_do_par`;
+`ABaseDeBellEmH4.nao_ha_tal_operador_com_betatgl`; `OSetorDeLigacaoEmH4` (observação).
 
 Consequências para o resto da §5.5, a decidir pelo operador:
 
 - «os quatro vértices Bell são degenerados sob $\hat H_{\mathrm{lig}}$» (§ da quebra de degenerescência)
-  passa a «os dois vértices do setor de ligação, $\Phi^+$ e $\Psi^+$, são degenerados»; a conjectura do
+  passa a «os três vértices fora do par ligado são degenerados no nível $\beta_{\mathrm{TGL}}$»; a conjectura do
   termo $\lambda\,\hat P_{\mathrm{ASCEND}}$ continua fazendo sentido, agora como quebra de uma
-  degenerescência dupla.
+  degenerescência tripla.
 - A predição «pesos não treinados ocupam os quatro vértices com $p_i \approx 0{,}25$» não decorre do teorema
   corrigido; é uma hipótese separada sobre o estado, e deve ser dita como tal.
 - «consome o custo `betatgl` do canal (Teorema da degenerescência)»: o teorema corrigido dá `betatgl` como
@@ -190,6 +194,29 @@ negativo (`OLindbladDaFronteiraEmH4`).
 > In the no-jump part, the population of the level $k_p$ is multiplied by $1-\beta_{\mathrm{TGL}}\,k_p$ per step, and the jump term returns $\beta_{\mathrm{TGL}}\,k_p$; with one jump per violated clause the weight is $(1-\beta_{\mathrm{TGL}})^{c}$, with $c$ the number of violated clauses, and the Name ($c=0$) stays whole.
 > In the full step $\rho\mapsto\rho+\mathcal{D}(\rho)$, the coherence is multiplied by $1-\tfrac{\beta_{\mathrm{TGL}}}{2}(\sqrt{k_p}-\sqrt{k_q})^2$, which is exactly $1-\beta_{\mathrm{TGL}}$ when $K_\partial = 2Q$ with $Q$ a projector.
 > In that case the step has a Kraus form, preserves the trace and, for $0\le\beta_{\mathrm{TGL}}\le1$, preserves positivity.
+
+### Redação adotada em 16/12/2026: o gerador do par (PT)
+
+> O gerador modular da fronteira sobre o par ligado é $K_\partial = 2\,(\mathbb{1} - P) = \mathbb{1} - M$, com $M = 2P - \mathbb{1}$ o reflexo em torno do par.
+> O passo devolve a leitura inteira e o resto com o fator $1-\beta_{\mathrm{TGL}}$: $\rho + \mathcal{D}(\rho) = E(\rho) + (1-\beta_{\mathrm{TGL}})\,(\rho - E(\rho))$, e o traço não muda.
+> Entre os geradores $c\,(\mathbb{1}-P)$, só $c = 2$ devolve o sinal com tamanho $1-\beta_{\mathrm{TGL}}$.
+> A leitura é a média da dobra, $E(\rho) = \tfrac12\,(\rho + M\rho M)$, e o passo é a mistura $(1-\tfrac{\beta_{\mathrm{TGL}}}{2})\,\rho + \tfrac{\beta_{\mathrm{TGL}}}{2}\,M\rho M$.
+> A leitura é uma esperança condicional: idempotente, unital, positiva, guarda o traço, e os seus pontos fixos são exatamente os operadores que comutam com $P$.
+> Com $\beta_{\mathrm{TGL}} \neq 1$ o passo só coincide com a leitura onde não havia coerência a apagar: fora daí fica a marca da travessia.
+
+### Wording adopted on 16/12/2026: the generator of the pair (EN)
+
+> The modular generator of the boundary on the bound pair is $K_\partial = 2\,(\mathbb{1} - P) = \mathbb{1} - M$, with $M = 2P - \mathbb{1}$ the reflection about the pair.
+> The step returns the reading whole and the rest with the factor $1-\beta_{\mathrm{TGL}}$: $\rho + \mathcal{D}(\rho) = E(\rho) + (1-\beta_{\mathrm{TGL}})\,(\rho - E(\rho))$, and the trace does not change.
+> Among the generators $c\,(\mathbb{1}-P)$, only $c = 2$ returns the signal with size $1-\beta_{\mathrm{TGL}}$.
+> The reading is the average of the fold, $E(\rho) = \tfrac12\,(\rho + M\rho M)$, and the step is the mixture $(1-\tfrac{\beta_{\mathrm{TGL}}}{2})\,\rho + \tfrac{\beta_{\mathrm{TGL}}}{2}\,M\rho M$.
+> The reading is a conditional expectation: idempotent, unital, positive, trace preserving, and its fixed points are exactly the operators that commute with $P$.
+> With $\beta_{\mathrm{TGL}} \neq 1$ the step coincides with the reading only where there was no coherence to erase: elsewhere the mark of the crossing remains.
+
+Teoremas: `AResolucaoDoPsibitEmH4.o_passo_devolve_o_inteiro_possivel`, `o_passo_volta_inteiro`;
+`OParLigadoEOSuperoperadorDeLeitura.K_e_um_menos_o_reflexo`, `o_fator_dois_e_forcado`,
+`a_leitura_e_a_media_da_dobra`, `o_passo_e_mistura_com_o_reflexo`, `a_leitura_fixa_o_que_comuta`,
+`a_leitura_e_positiva`, `o_passo_guarda_a_marca`.
 
 Atualização (15/12/2026, tarde; `OSemigrupoDeLindbladDaFronteira`, `OPassoEOLindblad`): em dimensão
 finita ficam provados o semigrupo do gerador (lei de composição, o gerador como derivada, traço, limite
@@ -233,39 +260,32 @@ Fica como leitura, não como teorema: que este $J$ seja o índice da teoria fora
 
 ## 6. O transporte do Nome e o gráviton
 
-> **Atualização de 16/12/2026.** A leitura dos textos do operador sobre o psibit e o psíon
-> (`RESOLUCAO_DAS_CINCO_DEFINICOES_psibit_H4.md`, módulo `TGLExt.AResolucaoDoPsibitEmH4`) corrige esta seção
-> em três pontos. O gráviton é o par ligado emaranhado Φ⁺ (fase mais retorno de fase), não o vetor produto;
-> o que abaixo se chama «centro do gráviton» (`projPlus`, vetor ε₊⊗ε₋) é a face de um psíon, a fase.
-> O setor de ligação é a reta do par (um estado aterrado, três no piso betatgl), e não o plano fixo do espelho do §3.
-> O gerador é `K_∂ = 2(1 − P)`, com `P` o projetor do par: o passo devolve a leitura inteira e o resto com `1 − betatgl`.
-> O fator 2 (a dobra) é hipótese nomeada. Onde esta seção e a resolução diferem, vale a resolução.
-
 Palavras do operador (15/12/2026): «o transporte do nome é a imagem do sinal, que é onde a derivada do
 zero se anula, operação do gráviton». Tipado em `OGravitonEAImagemDaLeitura` e
-`OGravitonDoKernelNoAtrator`.
+`OGravitonDoKernelNoAtrator`; o par e as duas faces em `Mirror418.mirror_completes` e `single_not_fixed`
+(`Espelho418/EspelhamentoNoKernel`).
 
-### Redação proposta (PT)
+### Redação adotada (PT)
 
 > A leitura $E$ guarda de $\rho$ o que não tem coerência entre níveis distintos de $K_\partial$; é idempotente.
 > São equivalentes: $\rho$ está na imagem da leitura; o gerador de Lindblad se anula em $\rho$; o transporte fixa $\rho$ em algum tempo não nulo; a derivada do transporte de $\rho$ no tempo zero é nula.
 > O transporte de qualquer estado tende à sua leitura, e a leitura não muda ao longo do transporte.
 > Para um gerador modular de dois níveis, $K_\partial = a^2 P + b^2 (1-P)$ com $a \ne b$, a leitura é $E(\rho) = P\rho P + (1-P)\rho(1-P)$, sem escolha de base.
-> Com $P = P_+$, o centro da torre da luz do kernel, vale $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ e $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$: a leitura primitiva de qualquer estado é o centro vezes um número.
-> O atrator é o plano gerado por $P_+$ e pelo seu conjugado $P_-$.
-> Em $\mathcal{H}_4$, pela indexação $a \mapsto a\,\Omega$, o centro é o vetor produto $\varepsilon_+\otimes\varepsilon_-$ (a menos de um fator), e não um vetor de Bell.
-> A identificação de $P_+$ com o gráviton físico é leitura, não teorema; a forma de dois níveis de $K_\partial$ é hipótese de modelo.
+> O gráviton é o par ligado emaranhado $\Omega = |\Phi^+\rangle$: fase mais retorno de fase.
+> Com $P_+$, o centro da torre da luz do kernel, vale $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ e $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$; em $\mathcal{H}_4$, pela indexação $a \mapsto a\,\Omega$, $P_+$ é o vetor produto $\varepsilon_+\otimes\varepsilon_-$ (a menos de um fator): é a face de um psíon, a fase, e não o gráviton.
+> A fase e o seu espelho somam o par: nenhuma das duas faces é fixa pelo espelho, a soma é.
+> A identificação do par ligado com o gráviton físico é leitura, não teorema.
 
-### Proposed wording (EN)
+### Adopted wording (EN)
 
 > The reading $E$ keeps from $\rho$ what has no coherence between distinct levels of $K_\partial$; it is idempotent.
 > The following are equivalent: $\rho$ lies in the image of the reading; the Lindblad generator vanishes on $\rho$; the transport fixes $\rho$ at some non-zero time; the derivative of the transport of $\rho$ at time zero vanishes.
 > The transport of any state tends to its reading, and the reading does not change along the transport.
 > For a two-level modular generator, $K_\partial = a^2 P + b^2 (1-P)$ with $a \ne b$, the reading is $E(\rho) = P\rho P + (1-P)\rho(1-P)$, with no choice of basis.
-> With $P = P_+$, the centre of the light tower of the kernel, $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ and $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$: the primitive reading of any state is the centre times a number.
-> The attractor is the plane spanned by $P_+$ and its conjugate $P_-$.
-> In $\mathcal{H}_4$, through the indexing $a \mapsto a\,\Omega$, the centre is the product vector $\varepsilon_+\otimes\varepsilon_-$ (up to a factor), not a Bell vector.
-> The identification of $P_+$ with the physical graviton is a reading, not a theorem; the two-level form of $K_\partial$ is a model hypothesis.
+> The graviton is the entangled bound pair $\Omega = |\Phi^+\rangle$: phase plus return of phase.
+> With $P_+$, the centre of the light tower of the kernel, $P_+ = \tfrac12\,\varepsilon_+\varepsilon_-^{\mathsf T}$ and $P_+\rho P_+ = \mathrm{tr}(P_+\rho)\,P_+$; in $\mathcal{H}_4$, through the indexing $a \mapsto a\,\Omega$, $P_+$ is the product vector $\varepsilon_+\otimes\varepsilon_-$ (up to a factor): it is the face of one psion, the phase, and not the graviton.
+> The phase and its mirror add up to the pair: neither face is fixed by the mirror, the sum is.
+> The identification of the bound pair with the physical graviton is a reading, not a theorem.
 
 ---
 

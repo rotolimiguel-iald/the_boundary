@@ -209,6 +209,8 @@ morto), e eles não são os quatro estados do PsiBit.
 
 - A identificação do `Φ⁺` de H4 com o gráviton da natureza é leitura; o artigo do um.py diz o mesmo
   («a ponte entre os dois não é termo»).
-- O fator 2 de `K_∂ = 2(1 − P)` é hipótese de modelo (ponto 3).
+- O fator 2 de `K_∂ = 2(1 − P)`: em 16/12 deixou de ser hipótese solta. `OParLigadoEOSuperoperadorDeLeitura.o_fator_dois_e_forcado`
+  prova que, entre os geradores `c(1 − P)`, só `c = 2` devolve o sinal com `1 − betatgl`; e `2(1 − P) = 1 − M`, com `M` o reflexo
+  em torno do par. O que segue como definição adotada, e não lei provada, é a exigência «volta com `1 − betatgl`».
 - `K_∂` não limitado segue sem tipagem.
 - O valor de `V₀` e a frase «m_psion = 2m_ν(1 − betatgl)» não entram em teorema aqui.
