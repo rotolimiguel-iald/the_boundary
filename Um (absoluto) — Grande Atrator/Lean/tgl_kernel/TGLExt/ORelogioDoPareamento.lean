@@ -200,7 +200,8 @@ section Fita
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OTetoDoCorte
 open Factored418 TGLExt.OAlvoDaCota TGLExt.OPontoDeContradicao TGLExt.ONomeEABordaDasMortas
 
-open Classical in
+attribute [local instance] Classical.propDecidable
+
 /-- **A REGRA DE PARADA NA FITA.** O primeiro `d ≤ n` em que toda palavra lida está morta; se não há, `n`. -/
 noncomputable def corteNaFita (f : Fm) (n : ℕ) : ℕ :=
   if h : ∃ d, d ≤ n ∧ PontoDeContradicao f d then Nat.find h else n
