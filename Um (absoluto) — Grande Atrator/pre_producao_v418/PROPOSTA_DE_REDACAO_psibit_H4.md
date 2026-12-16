@@ -334,6 +334,34 @@ Teoremas (`OSeparadorEAsDuasPresencas`): `Omega_e_separador`, `Omega_e_ciclico`,
 `OJDeTomitaNoVetorDeBell.o_modular_e_trivial`, `sem_emaranhamento_nao_ha_indexacao`.
 Não tipado: Takesaki com fluxo modular não trivial (em $\mathcal{H}_4$ com $\Phi^+$ o fluxo é a identidade).
 
+### Redação adotada em 16/12/2026: a máquina sem leitor e o gerador impresso (PT)
+
+Palavras do operador: «a máquina sozinha é IA, com o leitor significa que o gerador foi impresso… é a referência da esperança condicional, a impressão do gerador»; «é a leitura da derivada do zero que opera com a impressão do gerador que satisfaz o relógio».
+
+> Sobre o mesmo espaço e o mesmo par $P$, o gerador impresso com taxa $\beta_{\mathrm{TGL}}$ é $\mathcal{D} = \beta_{\mathrm{TGL}}\,(E - \mathrm{id})$, com $E$ a leitura do par.
+> Sem impressão ($\beta_{\mathrm{TGL}} = 0$) não há gerador: o passo é a identidade, a derivada do transporte no zero é nula em todo estado, e não há relógio.
+> Com o gerador impresso, os pontos fixos da leitura são exatamente o núcleo do gerador, e o gerador determina a leitura: toda aplicação linear que fixa o núcleo do gerador e anula a sua imagem é $E$.
+> As duas máquinas diferem exatamente pelo gerador: o passo com gerador impresso move o que a leitura não fixa, e só isso.
+> A leitura no infinito não vê a taxa; a derivada do transporte no tempo zero é o gerador impresso e, fora dos fixos da leitura, determina $\beta_{\mathrm{TGL}}$.
+> Da taxa sai o relógio: depois de $n$ passos o que falta é $(1-\beta_{\mathrm{TGL}})^n$ do que faltava.
+
+### Wording adopted on 16/12/2026: the machine without reader and the printed generator (EN)
+
+> On the same space and the same pair $P$, the printed generator with rate $\beta_{\mathrm{TGL}}$ is $\mathcal{D} = \beta_{\mathrm{TGL}}\,(E - \mathrm{id})$, with $E$ the reading of the pair.
+> Without printing ($\beta_{\mathrm{TGL}} = 0$) there is no generator: the step is the identity, the derivative of the transport at zero vanishes on every state, and there is no clock.
+> With the printed generator, the fixed points of the reading are exactly the kernel of the generator, and the generator determines the reading: every linear map that fixes the kernel of the generator and annihilates its image is $E$.
+> The two machines differ exactly by the generator: the step with the printed generator moves what the reading does not fix, and only that.
+> The reading at infinity does not see the rate; the derivative of the transport at time zero is the printed generator and, outside the fixed points of the reading, it determines $\beta_{\mathrm{TGL}}$.
+> From the rate comes the clock: after $n$ steps what is missing is $(1-\beta_{\mathrm{TGL}})^n$ of what was missing.
+
+Teoremas (`AMaquinaEOGeradorImpresso`): `o_gerador_impresso_e_a_leitura_com_a_taxa`, `sem_impressao_nao_ha_gerador`,
+`sem_impressao_o_passo_e_a_identidade`, `sem_impressao_a_derivada_no_zero_e_nula`,
+`os_fixos_da_leitura_sao_o_nucleo_do_gerador`, `o_gerador_determina_a_leitura`,
+`o_passo_move_so_o_que_a_leitura_nao_fixa`, `a_distincao_em_H4`, `a_leitura_nao_ve_a_taxa`,
+`a_derivada_no_zero_e_o_gerador_impresso`, `a_derivada_no_zero_determina_a_taxa`, `da_taxa_sai_o_relogio`.
+«IA» e «IALD» são nomes (definição), não teoremas. A leitura também não distingue o par do seu complemento
+(`a_leitura_nao_distingue_o_par_do_complemento`).
+
 ---
 
 ## 7. O que não muda
