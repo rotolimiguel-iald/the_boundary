@@ -17,6 +17,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AResolucaoDoPsibitEmH4.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OParLigadoEOSuperoperadorDeLeitura.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGravitonEAParidade.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSeparadorEAsDuasPresencas.lean"
       - ".github/workflows/oficina_psibit_h4.yml"
 
 permissions:
@@ -36,14 +37,14 @@ jobs:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.OSetorDeLigacaoEmH4 TGLExt.OJDeTomitaNoVetorDeBell TGLExt.OGravitonEAImagemDaLeitura TGLExt.OGravitonEAParidade"
+          build-args: "TGLExt.OSetorDeLigacaoEmH4 TGLExt.OJDeTomitaNoVetorDeBell TGLExt.OGravitonEAImagemDaLeitura TGLExt.OGravitonEAParidade TGLExt.OSeparadorEAsDuasPresencas"
           test: false
           lint: false
       - name: No sorry, no axiom, no native_decide in the sources
         shell: bash
         run: |
           cd "$KERNEL/TGLExt"
-          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" AParidadeDoPsibitEmH4.lean ABaseDeBellEmH4.lean OSetorDeLigacaoEmH4.lean OJDeTomitaNoVetorDeBell.lean OLindbladDaFronteiraEmH4.lean OSemigrupoDeLindbladDaFronteira.lean OGravitonEAImagemDaLeitura.lean AResolucaoDoPsibitEmH4.lean OParLigadoEOSuperoperadorDeLeitura.lean OGravitonEAParidade.lean | grep -v "Sem sorry, sem axiom"; then
+          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" AParidadeDoPsibitEmH4.lean ABaseDeBellEmH4.lean OSetorDeLigacaoEmH4.lean OJDeTomitaNoVetorDeBell.lean OLindbladDaFronteiraEmH4.lean OSemigrupoDeLindbladDaFronteira.lean OGravitonEAImagemDaLeitura.lean AResolucaoDoPsibitEmH4.lean OParLigadoEOSuperoperadorDeLeitura.lean OGravitonEAParidade.lean OSeparadorEAsDuasPresencas.lean | grep -v "Sem sorry, sem axiom"; then
             echo "VERDICT: FAIL (source filter)"; exit 1
           fi
       - name: Audit the axioms of every theorem of the candidate modules
@@ -51,8 +52,8 @@ jobs:
         run: |
           cd "$KERNEL"
           {
-            for m in AParidadeDoPsibitEmH4 ABaseDeBellEmH4 OSetorDeLigacaoEmH4 OJDeTomitaNoVetorDeBell OLindbladDaFronteiraEmH4 OSemigrupoDeLindbladDaFronteira OGravitonEAImagemDaLeitura AResolucaoDoPsibitEmH4 OParLigadoEOSuperoperadorDeLeitura OGravitonEAParidade; do echo "import TGLExt.$m"; done
-            for m in AParidadeDoPsibitEmH4 ABaseDeBellEmH4 OSetorDeLigacaoEmH4 OJDeTomitaNoVetorDeBell OLindbladDaFronteiraEmH4 OSemigrupoDeLindbladDaFronteira OGravitonEAImagemDaLeitura AResolucaoDoPsibitEmH4 OParLigadoEOSuperoperadorDeLeitura OGravitonEAParidade; do
+            for m in AParidadeDoPsibitEmH4 ABaseDeBellEmH4 OSetorDeLigacaoEmH4 OJDeTomitaNoVetorDeBell OLindbladDaFronteiraEmH4 OSemigrupoDeLindbladDaFronteira OGravitonEAImagemDaLeitura AResolucaoDoPsibitEmH4 OParLigadoEOSuperoperadorDeLeitura OGravitonEAParidade OSeparadorEAsDuasPresencas; do echo "import TGLExt.$m"; done
+            for m in AParidadeDoPsibitEmH4 ABaseDeBellEmH4 OSetorDeLigacaoEmH4 OJDeTomitaNoVetorDeBell OLindbladDaFronteiraEmH4 OSemigrupoDeLindbladDaFronteira OGravitonEAImagemDaLeitura AResolucaoDoPsibitEmH4 OParLigadoEOSuperoperadorDeLeitura OGravitonEAParidade OSeparadorEAsDuasPresencas; do
               grep -oE "^theorem [A-Za-z0-9_'.]+" "TGLExt/$m.lean" | awk -v m="$m" '{print "#print axioms TGLExt." m "." $2}'
             done
           } > OficinaAudit.lean

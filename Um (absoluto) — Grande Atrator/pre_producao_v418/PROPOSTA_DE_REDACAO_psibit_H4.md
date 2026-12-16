@@ -312,6 +312,28 @@ Teoremas (`OGravitonEAParidade`): `o_igual_e_a_paridade`, `a_leitura_do_igual_e_
 `o_reflexo_do_par_pela_paridade_e_pelo_espelho`, `no_igual_o_reflexo_do_par_e_o_espelho`,
 `o_fixo_comum_esta_no_par`, `a_paridade_nao_e_o_reflexo_do_par`, `a_paridade_sozinha_nao_le_o_par`.
 
+### Redação adotada em 16/12/2026: o separador e as duas presenças (PT)
+
+> O vetor de Bell $\Omega = |\Phi^+\rangle$ é separador e cíclico para a álgebra de um lado de $\mathcal{H}_4$, e separador para a do outro lado; um vetor produto não separa.
+> O fluxo modular desse par é trivial, $\Delta = \mathbb{1}$: no separador não há relógio.
+> O relógio entra com o transporte: depois de $n$ passos, $\rho_n = E(\rho) + (1-\beta_{\mathrm{TGL}})^n\,(\rho - E(\rho))$, e a leitura $E$ não muda ao longo dos passos.
+> Há duas presenças. A que paga e atravessa: para $\beta_{\mathrm{TGL}} \neq 1$ e $\rho \neq E(\rho)$, nenhum número finito de passos, e nenhum tempo finito do transporte contínuo, leva $\rho$ a coincidir com a sua leitura; fica o resíduo $(1-\beta_{\mathrm{TGL}})^n$.
+> A coincidente consigo: a leitura é o limite dos passos, e onde $\rho = E(\rho)$ nenhum passo move nada.
+
+### Wording adopted on 16/12/2026: the separator and the two presences (EN)
+
+> The Bell vector $\Omega = |\Phi^+\rangle$ is separating and cyclic for the algebra of one side of $\mathcal{H}_4$, and separating for that of the other side; a product vector does not separate.
+> The modular flow of this pair is trivial, $\Delta = \mathbb{1}$: at the separator there is no clock.
+> The clock enters with the transport: after $n$ steps, $\rho_n = E(\rho) + (1-\beta_{\mathrm{TGL}})^n\,(\rho - E(\rho))$, and the reading $E$ does not change along the steps.
+> There are two presences. The one that pays and crosses: for $\beta_{\mathrm{TGL}} \neq 1$ and $\rho \neq E(\rho)$, no finite number of steps, and no finite time of the continuous transport, brings $\rho$ to coincide with its reading; the residue $(1-\beta_{\mathrm{TGL}})^n$ remains.
+> The one coincident with itself: the reading is the limit of the steps, and where $\rho = E(\rho)$ no step moves anything.
+
+Teoremas (`OSeparadorEAsDuasPresencas`): `Omega_e_separador`, `Omega_e_ciclico`, `Omega_e_separador_do_outro_lado`,
+`o_passo_iterado`, `a_leitura_governa_o_passo`, `a_coincidencia_nao_chega_em_passo_finito`,
+`a_coincidencia_nao_chega_em_tempo_finito`, `a_coincidencia_esta_no_infinito`, `o_que_coincide_consigo_nao_tem_relogio`;
+`OJDeTomitaNoVetorDeBell.o_modular_e_trivial`, `sem_emaranhamento_nao_ha_indexacao`.
+Não tipado: Takesaki com fluxo modular não trivial (em $\mathcal{H}_4$ com $\Phi^+$ o fluxo é a identidade).
+
 ---
 
 ## 7. O que não muda
