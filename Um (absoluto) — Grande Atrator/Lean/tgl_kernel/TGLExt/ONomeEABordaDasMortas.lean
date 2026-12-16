@@ -88,7 +88,7 @@ theorem todo_traco_tem_borda (f : Fm) (n : ℕ) (hlim : ∀ C ∈ f, ∀ p ∈ C
   · exact Or.inl h
   · right
     unfold PontoDeContradicao at h
-    obtain ⟨u, hu⟩ := _root_.not_forall.mp h
+    obtain ⟨u, hu⟩ := Classical.not_forall.mp h
     obtain ⟨hl, hm⟩ := _root_.not_imp.mp hu
     subst hl
     have acc := (o_nome_e_a_palavra_que_nao_morre f u hlim).mpr hm
