@@ -201,7 +201,9 @@ theorem a_energia_do_estado_e_o_a_c (φ : CNF n) (s : ℝ) (k : ℕ) :
   unfold numer
   refine Finset.sum_congr rfl (fun x _ => ?_)
   congr 1
-  simp [estado] <;> ring
+  simp [estado]
+  ring_nf
+  exact Even.pow_abs ⟨k * custoCNF φ x, by ring⟩ s
 
 end Selado
 
