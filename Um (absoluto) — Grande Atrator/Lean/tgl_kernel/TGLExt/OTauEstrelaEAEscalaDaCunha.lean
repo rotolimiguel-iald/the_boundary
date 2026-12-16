@@ -80,7 +80,7 @@ theorem residuo_add (betatgl s t : ℝ) :
 theorem residuo_lt_one {betatgl t : ℝ} (hb : 0 < betatgl) (ht : 0 < t) :
     residuo betatgl t < 1 := by
   unfold residuo
-  rw [Real.exp_lt_one]
+  rw [Real.exp_lt_one_iff]
   have := mul_pos hb ht
   linarith
 
