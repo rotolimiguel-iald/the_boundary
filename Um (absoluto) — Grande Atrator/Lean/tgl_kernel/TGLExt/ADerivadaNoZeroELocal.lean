@@ -80,7 +80,8 @@ theorem escolhe (x : Assignment n) : ∀ (φ : CNF n) (j : ℕ),
         simp [viol, h]
       have z : (φ.sublistsLen j).countP (fun _ : CNF n => false) = 0 :=
         List.countP_eq_zero.mpr (by simp)
-      rw [e, z, if_pos h, Nat.add_zero, Nat.add_zero, escolhe x φ (j + 1)]
+      rw [e, z, if_pos h]
+      simpa using escolhe x φ (j + 1)
     · have h' : satisfeita C x = false := by simpa using h
       have e : ((fun s => viol s x) ∘ List.cons C) = fun s : CNF n => viol s x := by
         funext s
