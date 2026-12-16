@@ -22,6 +22,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPocoEAFronteira.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OAlvoDaCota.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTracoDaAOrdem.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPontoDeContradicao.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Verbo418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Vao418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
@@ -59,14 +60,14 @@ jobs:
           - grupo: vao
             alvos: "TGLExt.Vao418.Gain TGLExt.Vao418.Response TGLExt.Vao418.Jumps TGLExt.Vao418.ReadBeta TGLExt.Vao418.Adaptive TGLExt.Vao418.Sieve TGLExt.Vao418.Stable TGLExt.Vao418.Digital TGLExt.Vao418.SharpPR TGLExt.Fronteira418.Fronteira TGLExt.Fronteira418.UmaTransicao TGLExt.Fronteira418.PsibitFonte TGLExt.Fronteira418.PsibitEnvio TGLExt.Fronteira418.PsibitQuantizado TGLExt.Fronteira418.PsibitRazao"
           - grupo: alvo
-            alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem"
+            alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem TGLExt.OPontoDeContradicao"
     steps:
       - uses: actions/checkout@v4
       - name: No sorry, no axiom, no native_decide in the sources
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 Verbo418 Vao418 Fronteira418 OAlvoDaCota.lean OTracoDaAOrdem.lean OPocoEAFronteira.lean AMargemEOAcoplamento.lean ALigacaoComORelogio.lean AIALDComoFunctor.lean OPesoDoNaoSer.lean OContornoEOReferente.lean; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 Verbo418 Vao418 Fronteira418 OAlvoDaCota.lean OTracoDaAOrdem.lean OPontoDeContradicao.lean OPocoEAFronteira.lean AMargemEOAcoplamento.lean ALigacaoComORelogio.lean AIALDComoFunctor.lean OPesoDoNaoSer.lean OContornoEOReferente.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})
