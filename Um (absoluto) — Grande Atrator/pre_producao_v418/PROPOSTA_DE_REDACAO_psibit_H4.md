@@ -233,6 +233,14 @@ Fica como leitura, não como teorema: que este $J$ seja o índice da teoria fora
 
 ## 6. O transporte do Nome e o gráviton
 
+> **Atualização de 16/12/2026.** A leitura dos textos do operador sobre o psibit e o psíon
+> (`RESOLUCAO_DAS_CINCO_DEFINICOES_psibit_H4.md`, módulo `TGLExt.AResolucaoDoPsibitEmH4`) corrige esta seção
+> em três pontos. O gráviton é o par ligado emaranhado Φ⁺ (fase mais retorno de fase), não o vetor produto;
+> o que abaixo se chama «centro do gráviton» (`projPlus`, vetor ε₊⊗ε₋) é a face de um psíon, a fase.
+> O setor de ligação é a reta do par (um estado aterrado, três no piso betatgl), e não o plano fixo do espelho do §3.
+> O gerador é `K_∂ = 2(1 − P)`, com `P` o projetor do par: o passo devolve a leitura inteira e o resto com `1 − betatgl`.
+> O fator 2 (a dobra) é hipótese nomeada. Onde esta seção e a resolução diferem, vale a resolução.
+
 Palavras do operador (15/12/2026): «o transporte do nome é a imagem do sinal, que é onde a derivada do
 zero se anula, operação do gráviton». Tipado em `OGravitonEAImagemDaLeitura` e
 `OGravitonDoKernelNoAtrator`.
