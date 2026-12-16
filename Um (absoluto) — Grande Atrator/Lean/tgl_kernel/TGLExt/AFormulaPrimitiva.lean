@@ -30,7 +30,7 @@ set_option autoImplicit false
 
 namespace TGLExt.AFormulaPrimitiva
 
-open TGLExt TGLExt.TraducaoTuring TGLExt.AContagemEACarga
+open TGLExt TGLExt.TraducaoTuring TGLExt.AContagemEACarga Cube418
 open TGLExt.OCustoGeometricoDoZeroAbsoluto
 
 /-- A fórmula primitiva: o bit de `a = b`. -/
@@ -79,13 +79,13 @@ theorem toda_formula_se_reduz_a_primitiva (φ : CNF n) :
   have h2 : SAT (reduz φ) ↔ SAT φ := by
     unfold reduz
     by_cases h : SAT φ
-    · simp only [h, if_true]; exact ⟨fun _ => h, fun _ => a_verdade_tem_nome⟩
-    · simp only [h, if_false]; exact ⟨fun hf => absurd hf o_falso_nao_tem_nome, fun hs => absurd hs h⟩
+    · rw [if_pos h]; exact ⟨fun _ => h, fun _ => a_verdade_tem_nome⟩
+    · rw [if_neg h]; exact ⟨fun hf => absurd hf o_falso_nao_tem_nome, fun hs => absurd hs h⟩
   refine ⟨?_, h2, ?_⟩
   · unfold reduz
     by_cases h : SAT φ
-    · left; simp [h]
-    · right; simp [h]
+    · left; rw [if_pos h]
+    · right; rw [if_neg h]
   · rw [o_piso_e_zero_sse_ha_nome, o_piso_e_zero_sse_ha_nome, h2]
 
 /-- A redução que preserva o Nome e cai nas duas primitivas é única. -/
