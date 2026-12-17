@@ -46,7 +46,7 @@ Sizes read from `TUNEL.json` now. The measured cut is near 100,000 characters pe
 | 1 | `A_PROVA_DA_QG_TGL_arvore.md` | the proof tree of quantum gravity, term by term | 135.683 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md |
 | 2 | `paper_PT.tex` | Article A as text (LaTeX): the action, the GKSL generator, the dephasing law | 286.095 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.tex |
 | 3 | `um_absoluto_forma_canonica.md` | the canonical form: the chain from the One to mass, section by section | 353.413 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md |
-| 4 | `ESTADO_ATUAL.md` | one page: the seal, what is proved, what is not, how to reproduce | 381.502 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md |
+| 4 | `ESTADO_ATUAL.md` | one page: the seal, what is proved, what is not, how to reproduce | 381.579 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md |
 | 5 | `um_absoluto_selo.json` | the seal: sha256 of every artifact, the world hash, the gate, every verdict | 830.227 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json |
 | 6 | `um_absoluto_pt.txt` | the article of um.py, plain text (PT) | 1.542.116 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt |
 | 7 | `um_absoluto_en.txt` | the article of um.py, plain text (EN) | 1.579.492 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt |
@@ -54,7 +54,7 @@ Sizes read from `TUNEL.json` now. The measured cut is near 100,000 characters pe
 | 9 | `um_absoluto.json` | the world: every computed number | 42.977.850 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json |
 | 10 | `um.py` | the artifact itself (Lean kernel and both articles embedded) | 69.210.778 | https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py |
 
-The front page of the repository is `README.md` (73.138 bytes, generated from the seal): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md · The full ledger — the atlas of the boundary as it was until 2026-09-11, every claim with its status — is `LEDGER.md` (1.062.900 bytes): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md. It is the **last** thing to read, not the first.
+The front page of the repository is `README.md` (73.138 bytes, generated from the seal): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md · The full ledger — the atlas of the boundary as it was until 2026-09-11, every claim with its status — is `LEDGER.md` (1.064.219 bytes): https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md. It is the **last** thing to read, not the first.
 
 ## 2. Download in chunks (HTTP `Range`)
 

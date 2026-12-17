@@ -54,16 +54,16 @@
   },
   "citation": {
    "arquivo": "CITATION.cff",
-   "bytes": 6458,
-   "sha256": "e546e7300ee187884befb36fa117ff9fa468b1144b6d0dc0be1442d8d14d0dde",
-   "sha16": "e546e7300ee18788",
+   "bytes": 6565,
+   "sha256": "c628e86af0460a32078144d68d051e7aef83df0776c0cf0a8dfb55fdabc64edf",
+   "sha16": "c628e86af0460a32",
    "papel": "o depósito citável no Zenodo"
   },
   "ledger": {
    "arquivo": "LEDGER.md",
-   "bytes": 1062900,
-   "sha256": "674938297bbb8340c9c7119cf6637e522d1188f4465aa5896d80df9812dc9d23",
-   "sha16": "674938297bbb8340",
+   "bytes": 1064219,
+   "sha256": "78ff41ba2f55d9d02b5ba1ebee6df19f1b6e07aae17006456226a27dff44f24c",
+   "sha16": "78ff41ba2f55d9d0",
    "papel": "o livro-razão (append-only)"
   },
   "handoff": {
@@ -940,13 +940,13 @@
    "como": "comparação"
   },
   "ledger.bytes": {
-   "valor": 1062900,
+   "valor": 1064219,
    "fonte": "ledger",
    "chave": "tamanho do arquivo",
    "como": "stat"
   },
   "ledger.linhas": {
-   "valor": 4794,
+   "valor": 4798,
    "fonte": "ledger",
    "chave": "linhas",
    "como": "contagem"

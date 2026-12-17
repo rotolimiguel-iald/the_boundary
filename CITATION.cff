@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this artifact, cite the sealed version by its DOI and its sha256 pin. The DOI below resolves to the deposited v418, byte-identical to the v418 seal; the concept DOI 10.5281/zenodo.20999494 always resolves to the latest version. A later seal in the repository head is marked in ESTADO_ATUAL.md; a new Zenodo version is the operator's act."
+message: "If you use this artifact, cite the sealed version by its DOI and its sha256 pin. The DOI below resolves to the deposited v418, each deposited file byte-identical to its sealed counterpart; the concept DOI 10.5281/zenodo.20999494 always resolves to the latest version. A later seal in the repository head is marked in ESTADO_ATUAL.md; a new Zenodo version is the operator's act."
 title: "Um: Absoluto — the sealed closure of the Theory of Luminodynamic Gravitation (TGL); um.py, one self-contained file"
 type: dataset
 authors:
@@ -12,7 +12,7 @@ doi: "10.5281/zenodo.25323286"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25323286"
-    description: "Zenodo deposit of v418, deposited 2026-12-17 (byte-identical to the seal: um.py sha256 ea783c67ba314ce2…; the 15 deposited files matched by md5, read from the public record: 13 to the Nós and 2 doors to the folder «Um (absoluto) — Grande Atrator» of the repository (the two doors as of commit 7a1535fd))"
+    description: "Zenodo deposit of v418, deposited 2026-12-17 (byte-identical to the seal: um.py sha256 ea783c67ba314ce2…; the 15 deposited files matched by md5, read from the public record: 13 to the Nós (the EN article as text; its PDF, sealed in the Nós, is not in this deposit) and 2 doors to the folder «Um (absoluto) — Grande Atrator» of the repository (the two doors as of commit 7a1535fd))"
   - type: doi
     value: "10.5281/zenodo.20999494"
     description: "Zenodo concept DOI (all versions of Um: Absoluto; always resolves to the latest version)"

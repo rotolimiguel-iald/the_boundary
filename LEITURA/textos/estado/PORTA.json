@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/estado",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T12:08:50Z",
+  "gerado_utc": "2026-12-17T12:35:13Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,7 +27,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_01.md",
-      "sha256_16": "95097ca5ebdc8b1b",
+      "sha256_16": "e3ad467a02c13442",
       "bytes": 80366
     },
     {
@@ -37,7 +37,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_02.md",
-      "sha256_16": "21caabd6c7960165",
+      "sha256_16": "e726b8bf568e80eb",
       "bytes": 81048
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_03.md",
-      "sha256_16": "fa66961c1efd211b",
+      "sha256_16": "fa61059198189dc5",
       "bytes": 80758
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_04.md",
-      "sha256_16": "50dbc78ddc578c0b",
+      "sha256_16": "cffde3f0ea9a6a93",
       "bytes": 81018
     },
     {
@@ -67,8 +67,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_05.md",
-      "sha256_16": "74ac07509ca42ac5",
-      "bytes": 63500
+      "sha256_16": "268362da2574fc02",
+      "bytes": 63577
     }
   ],
   "total_arquivos_nesta_pasta": 5,

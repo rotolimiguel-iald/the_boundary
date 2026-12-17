@@ -85,7 +85,7 @@ Versão sem H3: `TGLExt.emergence_reduced_to_named_hypotheses` (trio).
 ### 3. `ESTADO_ATUAL.md` — bytes 46.199–49.258
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md
-- sha256 of the file: `4c3e49a6c53ee3ef08c0a567a75953964cc34cbb39cfcae0af87cdfa8ec57721` (computed now; this file is not in the seal map) · of this excerpt: `07d22be803e54823bac292a9eb4d22a25d78b84d26e4d22ceaf1269abf8adc80` · line endings shown as LF
+- sha256 of the file: `7601e8382f2fa923cbd62d671f6e2a04aaf20da32661138996eaa339a882b5f6` (computed now; this file is not in the seal map) · of this excerpt: `07d22be803e54823bac292a9eb4d22a25d78b84d26e4d22ceaf1269abf8adc80` · line endings shown as LF
 - status · estatuto: [OPEN / KNOWN / nature]
 - why · por quê: (13/11/2026, tarde: o título da seção mudou; o marcador de início é o título novo.) O começo da seção: a leitura com a régua e o P2, que traz o resultado do teste H0DN × BG1 com as suas obrigações, inteiro neste trecho. (13/11/2026: o trecho 3 de antes, acima de 4000 B, dividido em dois contíguos; decisão da gerência c1.)
 
@@ -99,7 +99,7 @@ Versão sem H3: `TGLExt.emergence_reduced_to_named_hypotheses` (trio).
 ### 4. `ESTADO_ATUAL.md` — bytes 49.258–51.392
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md
-- sha256 of the file: `4c3e49a6c53ee3ef08c0a567a75953964cc34cbb39cfcae0af87cdfa8ec57721` (computed now; this file is not in the seal map) · of this excerpt: `d325232b1a413099a226dfbc20c0e34156147586493f8a9f6798251fbcfe25df` · line endings shown as LF
+- sha256 of the file: `7601e8382f2fa923cbd62d671f6e2a04aaf20da32661138996eaa339a882b5f6` (computed now; this file is not in the seal map) · of this excerpt: `d325232b1a413099a226dfbc20c0e34156147586493f8a9f6798251fbcfe25df` · line endings shown as LF
 - status · estatuto: [OPEN / KNOWN / nature]
 - why · por quê: A continuação da seção: H1/H2 na natureza, a identificação física da tela, α, a matemática fora da mathlib, os negativos honestos e as seis folhas, com a nota de linhagem H1–H3 → H1/H2. (13/11/2026: a segunda metade do trecho 3 de antes, contígua à primeira.)
 
