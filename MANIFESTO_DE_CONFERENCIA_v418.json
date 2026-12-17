@@ -1,0 +1,224 @@
+{
+ "esquema": "iald.um.conferencia/1",
+ "versao": "v418",
+ "doi": null,
+ "ancora": {
+  "tipo": "selo",
+  "regra": "sem depósito ainda: a âncora é o commit imutável do espelho e o pino do selo"
+ },
+ "um_py": {
+  "sha256": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
+  "bytes": 69210778,
+  "caminho": "Um (absoluto) — Grande Atrator/um.py",
+  "urls": [
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py",
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"
+  ]
+ },
+ "selo": {
+  "sha256": "8eaa853d70a997db0328452a0cf97f84029f9e2b299f0596db1f0608398119d9",
+  "bytes": 830227,
+  "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_selo.json",
+  "urls": [
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json",
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json"
+  ]
+ },
+ "core": {
+  "sha256": "f12ef8cf5e4353aefd1ca53030eb1f883ab61aa92934d7c25faa9947e0005645",
+  "bytes": 42977850,
+  "caminho": "Um (absoluto) — Grande Atrator/um_absoluto.json",
+  "urls": [
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json",
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json"
+  ]
+ },
+ "sidecar_acom": {
+  "id": "um_absoluto_selo_acom_json",
+  "arquivo": "um_absoluto_selo_acom.json",
+  "dominio": "custodia",
+  "descricao": "a segunda testemunha ACOM do selo (gerada pelo um.py após o selo; não está no mapa do selo)",
+  "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_selo_acom.json",
+  "bytes": 15175,
+  "sha256": "9aeaf45ee49abebcf530dd6eca232cc3c8294e485f693d8ed67ebeae9a5c14da",
+  "pinado_no_selo": false,
+  "urls": [
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo_acom.json",
+   "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo_acom.json"
+  ]
+ },
+ "artefatos": [
+  {
+   "id": "um_absoluto_manifest_md",
+   "arquivo": "um_absoluto_manifest.md",
+   "dominio": "custodia",
+   "descricao": "o manifesto da rodada",
+   "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_manifest.md",
+   "bytes": 13169419,
+   "sha256": "8c36f744889335e5821808f5a177b1d54e57b55f0156bfd10b0f52605bdf3b72",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_manifest.md",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_manifest.md"
+   ]
+  },
+  {
+   "id": "um_absoluto_forma_canonica_md",
+   "arquivo": "um_absoluto_forma_canonica.md",
+   "dominio": "custodia",
+   "descricao": "a forma canônica",
+   "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md",
+   "bytes": 353413,
+   "sha256": "83f9733ba5874f3758c7aa811e3c9212fbd15053914b7da95d42d2b532f2d688",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md"
+   ]
+  },
+  {
+   "id": "um_absoluto_pt_tex",
+   "arquivo": "um_absoluto_pt.tex",
+   "dominio": "custodia",
+   "descricao": "a fonte LaTeX do artigo (PT)",
+   "caminho": "Um (absoluto) — Grande Atrator/fontes_tex/um_absoluto_pt.tex",
+   "bytes": 1869078,
+   "sha256": "70db62555ef4a6b8a97da374df7d40e5a7ec5f2931d88a354ceec51c44ff0cfb",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_pt.tex",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_pt.tex"
+   ]
+  },
+  {
+   "id": "um_absoluto_en_tex",
+   "arquivo": "um_absoluto_en.tex",
+   "dominio": "custodia",
+   "descricao": "a fonte LaTeX do artigo (EN)",
+   "caminho": "Um (absoluto) — Grande Atrator/fontes_tex/um_absoluto_en.tex",
+   "bytes": 1898937,
+   "sha256": "381beeb3bc3ee431edaa34e3d908e6d4c31ac6d53b5672bd1b1b70d03f7f7945",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_en.tex",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_en.tex"
+   ]
+  },
+  {
+   "id": "um_absoluto_pt_pdf",
+   "arquivo": "um_absoluto_pt.pdf",
+   "dominio": "custodia",
+   "descricao": "o artigo em português",
+   "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_pt.pdf",
+   "bytes": 3355369,
+   "sha256": "37cec1a48d555f595a642464bf703da67d05fa548ee4cd2bf0bf265ff173aa1b",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.pdf"
+   ]
+  },
+  {
+   "id": "um_absoluto_en_pdf",
+   "arquivo": "um_absoluto_en.pdf",
+   "dominio": "custodia",
+   "descricao": "o artigo em inglês",
+   "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_en.pdf",
+   "bytes": 3364469,
+   "sha256": "d92ea5b797a2e4bb7f4a2a232a40068a4e63adbb7e0de0a70c0ad54fb916ce19",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.pdf"
+   ]
+  },
+  {
+   "id": "fig_escada_qg_pdf",
+   "arquivo": "fig_escada_qg.pdf",
+   "dominio": "computacional",
+   "descricao": "figura: a escada da QG",
+   "caminho": "Um (absoluto) — Grande Atrator/figuras/fig_escada_qg.pdf",
+   "bytes": 35608,
+   "sha256": "2db77df0a9e85c5418501cf0de361b704447bd40d909bac8a387628444fb4ac8",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_escada_qg.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_escada_qg.pdf"
+   ]
+  },
+  {
+   "id": "fig_banda_beta_pdf",
+   "arquivo": "fig_banda_beta.pdf",
+   "dominio": "cosmologico",
+   "descricao": "figura: a banda de β",
+   "caminho": "Um (absoluto) — Grande Atrator/figuras/fig_banda_beta.pdf",
+   "bytes": 27719,
+   "sha256": "dd953f1e75f445a112963fc9b036299f63ed6dcdf4a16d8c0382b490fd6fad1b",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_banda_beta.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_banda_beta.pdf"
+   ]
+  },
+  {
+   "id": "fig_piso_vazios_pdf",
+   "arquivo": "fig_piso_vazios.pdf",
+   "dominio": "cosmologico",
+   "descricao": "figura: o piso dos vazios",
+   "caminho": "Um (absoluto) — Grande Atrator/figuras/fig_piso_vazios.pdf",
+   "bytes": 21839,
+   "sha256": "c6e8260ceff24114d2a9248889fa87832009ef6390f5f8a6dceb3ed3bf155be1",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_piso_vazios.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_piso_vazios.pdf"
+   ]
+  },
+  {
+   "id": "fig_cadeia_inscricao_pdf",
+   "arquivo": "fig_cadeia_inscricao.pdf",
+   "dominio": "custodia",
+   "descricao": "figura: a cadeia da inscrição",
+   "caminho": "Um (absoluto) — Grande Atrator/figuras/fig_cadeia_inscricao.pdf",
+   "bytes": 29962,
+   "sha256": "7ccc2c0a41da34a2442e1c853b4778d174329ec9d8dd739e4f41cb999883d068",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_cadeia_inscricao.pdf",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_cadeia_inscricao.pdf"
+   ]
+  },
+  {
+   "id": "tgl_kernel_proof_manifest_json",
+   "arquivo": "tgl_kernel_proof_manifest.json",
+   "dominio": "computacional",
+   "descricao": "o manifesto formal do kernel Lean",
+   "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel_proof_manifest.json",
+   "bytes": 13700369,
+   "sha256": "460e4c95196788c9565568da2ec306fef5478ee80ddb0f45a819aba20e6764b5",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json"
+   ]
+  },
+  {
+   "id": "um_absoluto_pilar_quantico_json",
+   "arquivo": "um_absoluto_pilar_quantico.json",
+   "dominio": "computacional",
+   "descricao": "o pilar quântico (GPU)",
+   "caminho": "Um (absoluto) — Grande Atrator/um_absoluto_pilar_quantico.json",
+   "bytes": 29886,
+   "sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+   "pinado_no_selo": true,
+   "urls": [
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/02743152d02eb61d1666a3c1b0ef15129bbc6680/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pilar_quantico.json",
+    "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pilar_quantico.json"
+   ]
+  }
+ ],
+ "commit_the_boundary": "02743152d02eb61d1666a3c1b0ef15129bbc6680",
+ "gerado_por": "tools/custodia_g1/conferencia.py (a custódia)",
+ "publicado_em": "2026-12-17T06:37:12-03:00",
+ "honestidade": "conferir prova que os bytes publicados são os selados; não é rodar o um.py, não move o gate e NOT_FALSIFIED não é CONFIRMED"
+}
