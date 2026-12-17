@@ -1,14 +1,26 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
 # `um_absoluto_selo.json` — part 10 of 11 · parte 10 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 828802 bytes, sha256 `10aedc217a947fe715a32d691817aa0eea21dff9d1ed853abb1011830c4ef24e`
-- this part · esta parte: bytes [718712, 798515) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 830227 bytes, sha256 `8eaa853d70a997db0328452a0cf97f84029f9e2b299f0596db1f0608398119d9`
+- this part · esta parte: bytes [718610, 798375) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_09.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_11.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
+        "source": "g3_adendo_r3_json",
+        "sha256": "c23c1bcfa52c1962a30bedf5f9b442abe20c19458c2a24a0cde25cc5c33cc683",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
+        "source": "g3_adendo_r3_md",
+        "sha256": "ff2c30a3ce19268d4738dfa836257599fd1baeb0468d669a2cd007c5bfa90de6",
         "read_as": "reread",
         "detail": "ok"
       },
@@ -745,6 +757,12 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       },
       {
+        "source": "kh_n1_v418",
+        "sha256": "5a9ae092d96b812412ab1e497b54204b0d89fd7637eb23025f2077d3011025ee",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
         "source": "leitor_do_codigo_r1_06nov",
         "sha256": "f02501c6d744ad19efedc108cda3397e0c83f6d737d801649f6a82ba65e5655c",
         "read_as": "reread",
@@ -1441,9 +1459,9 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       }
     ],
-    "cache_aggregate_sha256": "1a8c14f4534d800ab37d1ba4a24ee5f5c145735bebf8764d367ca27b63a2640c",
+    "cache_aggregate_sha256": "94268aba17b054e740f483e60b668acef51ac219258e1f51903093c6747518d2",
     "n_cache": 608,
-    "n_sources": 366,
+    "n_sources": 367,
     "consumption_not_traced": true,
     "verdict": "EXTERNAL_INPUTS_LISTED__CHECKED_BY_SHA256__SOME_BYTES_ALSO_EMBEDDED"
   },
@@ -1486,6 +1504,16 @@ The seal: every sha256, the gate · o selo
     },
     "bancadas_v417": {
       "verdict": "TGL_BENCHES_V417__MEASUREMENTS_READ_FROM_THE_COMMITTED_RESULT_FILES_BY_SHA256__NOT_THEOREMS__NOT_RECOMPUTED_IN_THE_RITE__NO_POLYNOMIAL_BOUND_STATED__GATE_UNMOVED",
+      "all_verified": true
+    }
+  },
+  "registros_v418": {
+    "pedras_v418": {
+      "verdict": "TGL_STONES_V418__THE_WALL_OF_THE_READER_BOUND_IN_A_THEOREM__CLAUSES_OF_TWO_SIDES_DECIDED_ON_THE_TAPE_WITH_A_CUBIC_CLOCK__THE_CLOSURE_AS_A_PROJECTION_AND_THE_WALL_OF_THE_THIRD_SIDE__THE_STEP_ONE_MINUS_BETA_WITH_ITS_STOPPING_RULE_AND_NO_TAPE_COST__THE_FLOOR_OF_THE_ENERGY_COST_OF_THE_STEP_IN_BETA__THE_MODULAR_FLOW_OF_EVERY_WEDGE_OF_FREE_MAXWELL_IN_FLAT_SPACE_IS_ITS_BOOST__TAU_STAR_RELATIVE_TO_THE_WEDGE__THE_VOID_FLOOR_CONDITIONAL_ON_A_NAMED_PHYSICAL_HYPOTHESIS__THE_PSIBIT_THE_BOUNDARY_LINDBLAD_AND_THE_GRAVITON_IN_FINITE_DIMENSION__STONES_OF_THE_TOMITA_TAKESAKI_ROUTE_WITH_BOUNDED_OPERATORS__THE_CLASSICAL_FRONTIER_WITHOUT_A_TERM__GATE_UNMOVED",
+      "all_verified": true
+    },
+    "kh_n1_cobertura_v418": {
+      "verdict": "TGL_AXIOM_COVERAGE_V418__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED",
       "all_verified": true
     }
   },
@@ -1563,7 +1591,7 @@ The seal: every sha256, the gate · o selo
   "interface_is_light_verdict": "INTERFACE_IS_LIGHT_VERIFIED",
   "form_equals_content_status": "VERIFIED",
   "canonical_markers_status": "VERIFIED",
-  "formal_source_hash": "acee1ba0bfaf6e24a865794aa3e9aecc4309ab64827b5531ff715e9a66adeddc",
+  "formal_source_hash": "c0db0c67d9370f37dfeafd1a096d54f158a3493d96edf82b5855574696343374",
   "coma_external_falsification": {
     "verdict": "COMA_BLIND_DISTANCE_NOT_IDENTIFIABLE",
     "mode": "report",
@@ -1579,7 +1607,7 @@ The seal: every sha256, the gate · o selo
   "coma_dephasing": {
     "verdict": "COMA_DEPHASING_PREDICTION_LOCKED_AWAITING_REVEAL",
     "D_L_TGL_Mpc": 101.90278629474811,
-    "prediction_hash": "3f951c7374109864e2904a5e2590fcb71c6f7a3dd0cae1c93e7b8f8efb7e5492",
+    "prediction_hash": "527df19d4e55d80b53572b2b54c8497108dfe52a0f6f38eb2f4cc7e49d02a134",
     "does_not_gate_core": true
   },
   "final_verdict_machine": {
@@ -1678,9 +1706,3 @@ The seal: every sha256, the gate · o selo
   "bicommutant_boundary": "VON_NEUMANN_BICOMMUTANT_THEOREM_IS_NOT_PROVED_HERE_AND_MATHLIB_DOES_NOT_CARRY_IT_AS_A_THEOREM__ALGEBRAIC_FACE_PROVED__TOPOLOGICAL_FACE_IS_THE_REMAINING_FOLD__IDENTIFIED_IN_THIS_KERNEL_AS_THE_TARGET_CONTRIBUTION",
   "profile_witness_linear": "ADDITIVITY_AND_ANTILINEARITY_REPROVED_OVER_THE_CORRECTED_DENSITY__PREREQUISITES_OF_THE_EXTENSION__WITHOUT_ADDITIVITY_NO_PRESERVATION_OF_DIFFERENCES_AND_WITHOUT_THAT_NO_UNIFORM_CONTINUITY",
   "witness_on_the_boundary": "THE_AUTHORISED_FOLD_IS_PERFORMED__THE_WITNESS_EXISTS_ON_THE_HILBERT_SPACE_OF_THE_FACTOR__INVOLUTIVE_ON_THE_WHOLE_COMPLETION__THE_VACUUM_OF_THE_NAME_IS_FIXED_THERE__AND_IT_IS_THE_TOWER_CONJUGATION_ON_THE_DENSE_SUBSPACE",
-  "topological_face_is_the_torus": "THE_REMAINING_FACE_IS_A_TORUS__THE_PERSISTING_CHANNEL_LIVES_ON_A_CIRCLE__TWO_CHANNELS_ON_THE_PRODUCT__AND_CLOSURE_IS_NOT_ENUMERATION__A_COUNTABLE_SET_CAN_HAVE_AN_UNCOUNTABLE_CLOSURE__BY_SIZE_NOT_BY_EFFORT",
-  "boundary_duality": "J_PI_A_J_EQUALS_RHO_OF_THE_CONJUGATE_ON_THE_WHOLE_HILBERT_SPACE__PROVED_BY_TRANSPORT_BY_DENSITY__BOTH_SIDES_CONTINUOUS_AND_AGREEING_ON_THE_DENSE_SUBSPACE__THE_CONJUGATE_OF_A_LEFT_ACTION_COMMUTES_WITH_EVERY_LEFT_ACTION_IN_OPERATORS",
-  "what_remains_is_one_thing": "ONLY_THE_EXTENSION_FROM_GENERATORS_TO_THE_BICOMMUTANT_REMAINS__THE_VON_NEUMANN_THEOREM_THE_LIBRARY_DOES_NOT_CARRY__ALREADY_IDENTIFIED_IN_THIS_KERNEL_AS_THE_TARGET_CONTRIBUTION__EVERYTHING_ELSE_ON_THIS_ITEM_IS_PAID",
-  "bicommutant_without_von_neumann": "THE_EARLIER_RECORD_WAS_WRONG__THE_STEP_IS_PURELY_ALGEBRAIC__CONJUGATION_BY_THE_WITNESS_IS_MULTIPLICATIVE_BECAUSE_ANTILINEARITY_ACTS_ON_SCALARS_AND_THE_INVOLUTION_CANCELS_IN_THE_MIDDLE__A_MULTIPLICATIVE_INVOLUTIVE_BIJECTION_CARRIES_COMMUTANTS_TO_COMMUTANTS__GENERATORS_IN_THE_COMMUTANT_IMPLIES_THE_WHOLE_BICOMMUTANT_IN_THE_COMMUTANT",
-  "what_remains_is_instantiation": "WHAT_REMAINS_FOR_THE_CLAUSE_IS_INSTANTIATION_NOT_DISCOVERY__EXHIBIT_CONJUGATION_BY_THE_WITNESS_AS_A_MULTIPLICATIVE_INVOLUTIVE_MAP_OF_CONTINUOUS_OPERATORS__CONSTRUCTION_WORK",
-  "density_is_transport": "DENSITY_IS_THE_GEOMETRY_MEASURING_LIGHT_IN_TRANSPORT__NOT_BEING_FIXED_IS_NOT_THE_SAME_AS_NOT_BEING_MEASURABLE__THE_MEASURED_STRICTLY_CONTAINS_THE_FIXED__IT_IS_MEASURED_PRECISELY_BECAUSE_IT_IS_PASSING",

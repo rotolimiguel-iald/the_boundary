@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 2 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 4 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 2 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-2 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/texto_publico
+4 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/texto_publico
 
 **DOCUMENTO**
 
@@ -30,7 +30,9 @@ Pasta do repositorio the_boundary com 2 arquivo(s) rastreado(s).
 |---|---|---|
 | `parte_01.md` | Texto grande em partes para leitores que truncam (texto_publico), parte 01; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_01.md) |
 | `parte_02.md` | Texto grande em partes para leitores que truncam (texto_publico), parte 02; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_02.md) |
+| `parte_03.md` | Texto grande em partes para leitores que truncam (texto_publico), parte 03; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_03.md) |
+| `parte_04.md` | Texto grande em partes para leitores que truncam (texto_publico), parte 04; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_04.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-14 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-17 -- nao editar a mao

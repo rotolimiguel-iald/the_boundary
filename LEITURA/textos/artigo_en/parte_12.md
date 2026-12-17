@@ -1,1288 +1,275 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
-# `um_absoluto_en.txt` — part 12 of 19 · parte 12 de 19
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+# `um_absoluto_en.txt` — part 12 of 20 · parte 12 de 20
 
 The article Um: Absoluto, plain text (EN) · o artigo em texto (EN)
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1436121 bytes, sha256 `13502de5fb59b80936aa9a5fa58b0fc4ff27db8148c8bc0f9afaa0abbff07d56`
-- this part · esta parte: bytes [873323, 953249) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1579492 bytes, sha256 `1a3e5de7fa4e467766b9b9345be62506bf566fc721ec0867a720be58e1d2153c`
+- this part · esta parte: bytes [865636, 945319) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_11.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_13.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
-== §197 --- The inhabitable witness: the two zeros and the empty observer (v117) ==
-[OPERATOR'S READING, dual status --- two movements] ``nothing is the only observer of everything, because everything is observed and everything does not observe''; and ``the witness is the MODULAR zero, not the absolute zero; the conjugation is of the faces of the zero itself ($1/2+1/2$) and the sum of the faces is the inscription of the One''. The ruler confirmed the [REAL] links, all verified live in this run: the type of the observer-of-all is EMPTY (beta_forbids_full_static_witness, v61; 0$_ abs$ without representation, v102); the only flow-invariant trace is ZERO (fixed_tau_zero, v45); $JKJ=-K$ and the parity fixed point IS the zero (v62); the zero-mode faces weigh $1/2+1/2$ and the re-derived integral gives $1.000000000$ $=1=ω(I)$; the modular zero is INHABITED (ker $N$ = the Name's atom, $τ=1$) and the One is inscribed on it ($P_FΩ=Ω$). The ruler's corrections: the witness is NOT the absolute zero (it is the Half-Nat); data does not cross the zero (it crosses $1/2$ paying $β$); $β$ is not the witness (it is its SIGNATURE). And the link to the wall: III$_1$ is DEFINED by ``the only trace is zero'' --- the operator's reading points at the very property defining the witness's remaining residue (faithful unitary rep of the connected sector $+$ III$_1$). The words --- observer, aperture, home --- are [ONTO]; the structure is theorem.
+The bench delivered (17/09/2026, with a favourable independent review within the declared scope) the general identity: for $Γ=Γ_ LC+C$, with $D_σν$ the difference of the Ricci tensors and $B_μν=D_(μν)-1/2g_μνg^(ab)D_ab$, exactly $G_(μν)(Γ)=G_μν(g)+B_μν[C]$; the symmetric equation $G_(μν)(Γ)+Λ g_μν=κΘ_(μν)$ is then equivalent to Einstein's with the Levi-Civita connection and source $T^( eff)=Θ_(μν)-B_μν/κ$; 83 exact rational controls. The twelve files of the delivery enter the program and are checked by sha256 on every run (12 of 12 in this one). Redone here, in exact rational arithmetic and without running the bench's scripts: the connection identity in the Ricci contraction, $R(Γ+ε C)-R(Γ)=ε(∇ C)+ε^2(CC)$ (two cases, three amplitudes), and the note's vector example (Minkowski $(+,-,-,-)$, constant $V=(1,2,0,-1)$, $C^ρ_μσ=δ^ρ_μ V_σ-g_μσV^ρ$): $B_1=0$ and $B_2$ with rows $(-2,4,0,-2)$, $(4,12,0,-4)$, $(0,0,4,0)$ and $(-2,-4,0,6)$. The cross-check: the v364 closed form (kernel TGLExt.TracialTorsion) with constant $A=V$, $(n-2)[A_bA_d+((n-3)/2)g_bdA^2]$, reproduces this $B_2$ entry by entry, and the v364 $T^( tors)$ is $-B/κ$. The bench's independent reviewer noted that the second group of controls uses the same trace function on both sides and would not detect a wrong trace coefficient (the reviewer checked the $-1/2$ mathematically); the cross-check against an independent derivation checks that coefficient in exact numbers. Statuses: the identity is [DERIVED] and conditional (given a contortion); the cross-check is [REAL]. The rewriting solves neither the connection equation nor the antisymmetric sector; $B$ is not automatically conserved on its own; $Θ$ must be the source of the chosen action and may depend on $C$; the modular torsion of matrices does not replace spacetime torsion. The physical contortion $C(ψ,β)$ remains [OPEN].
 
-== §201 --- The unblinding act: the independent shear suite (v121) ==
-v73 built the $γ_t$ machine and validated it on the NULL, reserving the ACT: ``applying it to the voids is the unblinding''. In this run the act happened, under a hash-frozen spec (f06bfc1ec06294d4) BEFORE touching any center: null battery first (200 random centers --- the null ensemble on the REAL mask and noise: $χ^2/ dof=0.57$ ($γ_t$) and $1.79$ ($γ_x$)); then 700 DESIVAST voids in the KiDS-N strip stacked in $x=θ/θ_v$ (4 quartiles; B-mode $χ^2/ dof=0.82$); HSW$+$floor model via Abel and effective $Σ_ crit$ from $Z_B$ [EXT]; Fisher power $F=0$ BEFORE reading the floor; fit $ r_*=0.300$, $5σ$ band $[0.000,0.300]$. VERDICT: VOID_SHEAR_INCONCLUSIVE_SYSTEMATICS. Shear weighs MATTER (FALSIFIED reachable); signal-injection mocks = NAMED limit; the gate's experiment flags were NOT touched --- fail-closed. The v87 projection anticipated UNDERPOWERED; the number decided.
+-- Beside (v365) --- negative viscosity, in the dynamics: the shear decays. --
+v364 read the torsion supplier as a fluid and found a negative shear viscosity, $-α/κ$. The operator answered (17/09/2026; translated from the Portuguese; the original is in the program): ``I see no divergence with the consequence of the fluid having negative viscosity; it should have it, as a fluid, and that is what cools the system and drives it to absolute zero in the limit of infinity, whose boundary prevents arrival through non-minimal coupling; this in no way clashes with my triad of three-dimensional formation'' [...] ``the coupling generates tension, irresolvable in the plane; tension generates the opening angle of the boundary, contortion; in contorting, the fold projects itself into contour = process of formation''. And later: ``the TGL has only two infinities in contrast: that of absolute zero, which is unreachable in finite time, also in the TGL because it is a Type III boundary theory; and, further, the infinitude of the capacity of the absolute One to fractalise in finite time, but that is the relation of preserved identity''. Measured: in Bianchi I with the tracial torsion ($A=α n$), Levi-Civita geometry and perfect matter, the trace-free part of $G(g)=κ(T^( mat)+T^( tors))$ gives $dσ/dt=-(3H-2α)σ$: the Einstein side gives $dσ/dt+3Hσ$ and the supplier gives $+2ασ$ (coefficients $1$, $3$ and $2$, with maximum deviation $7.4×10^(-14)$, on 12 nonlinear backgrounds; the antisymmetric sector vanishes, because $F=dA=0$). In kernel (TGLExt.TorsionShearDecay, 2 of 2 flags): on the expanding branch of the torsion law, $H=α+(κρ/3)^(1/2)≥α$, the rate $3H-2α$ is positive and at least $α$; at the asymptote $H=α$ it is exactly $α$; and $σ_0e^(-rt)$ does not vanish in finite time. What this says: the shear always decays and only reaches zero in the limit of infinity; torsion slows the decay (with the same $H$ and without the supplier the rate would be $3H$), it does not reverse it. In Eckart's entropy production [CONDITIONAL], the shear term enters with the sign of the shear viscosity, negative, and expansion and heat enter positive; the full balance remains [OPEN]. Zero only at infinity now has two faces in the kernel: this one and that of v102, in which no finite execution of a channel reaches absolute zero. Statuses: the dynamics is [DERIVED], conditional on the symmetric equation with a perfect-matter $Θ$ with no dependence on $C$ and on the prescribed tracial torsion (the connection equation is not solved here); the operator's reading --- cooling towards absolute zero, whose arrival the boundary prevents through non-minimal coupling --- and the triad of three-dimensional formation are [ONTO]; the scale $ℓ$ in $α$ remains [INPUT]; the stone does not derive the floor and does not move the gate. In the same message, the operator gave the line the D1 V3 was waiting for (``I confirm that the test should run'') and distinguished: ``vacuum is not nothing; vacuum is the modular zero, that is, the modular nothing, the potential of the inscription that allows true reading''. In the binary pruning the article already has ($1_abs$ and $0_mod$ preserved, $0_abs$ pruned), vacuum is $0_mod$, preserved, and the nothing that is not added is the pruned one [management's reading]. The run on real data stays outside this version; in this run the lock remains closed.
 
-== §202 --- The two amendments of nature (v122) ==
-(i) Shear V2 (hash fce93c4b18bab408): the v121 autopsy named the jackknife granularity (20 groups/quartile with $ $175 voids); V2 corrects it (10/quartile $+$ pre-registered joint fallback; fallback used: True; effective jk 20): Fisher $F=0$; $ r_*=0.000$, $5σ$ $[0.000,0.300]$. VERDICT: TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_UNDERPOWERED. (ii) $κ$ V6 --- the DEEP data (hash d0b706d5b7bc5115): ACT DR6 lensing v1 baseline (alm lmax 4000, RING 4096 mask; acquired 19/07 outside the run); EQUATORIAL coordinates validated by a concentration gate (1.000$>$0.90; $f_ sky=0.234$); 1020/3470 centers in footprint; and the BASELINE amendment named in v115: the null mean SUBTRACTED from stack and nulls ($χ^2/ dof=0.00$); Fisher $F=0$; $ r_*=0.000$, $5σ$ $[0.000,0.300]$. VERDICT: VOID_FLOOR_KAPPA_V6_INCONCLUSIVE_SYSTEMATICS. Both MATTER channels with tuned instruments; verdicts only from the pre-registered sets; gate flags UNTOUCHED.
+-- Beside (v366) --- the D1 V3 on real data: tension, at the three-sigma threshold. --
+The operator ratified the reading of the background route (17/09/2026; translated from the Portuguese: ``it is the first; run it''): the factor $Φ_ tot=1+β_TGL|1+w_ eff|$ acts on the total fluid, with the vacuum --- the modular zero, not nothing --- inside the composition. The lock opened, and the V3 protocol (pre-registered in v363; blind pipeline of v364) ran once, with compressed Planck and DESI DR1, on the validation instrument. Phase 1 ($β_TGL=α√ e$ fixed against $Λ$CDM, 15 data points): $Δχ^2=+6.61$ ($χ^2_Λ CDM=16.68$; with SH0ES, $+6.17$) $⟹$ D1_TENSION_2_TO_5_SIGMA. Phase 2: $H_0=67.95$ ($Λ$CDM) and $68.00$ (TGL); the tension with SH0ES stays at $4.89σ$ and $4.85σ$ --- the route does not relieve it. Phase 3 (the blind one; $β_TGL$ free): $β_TGL=-0.0127$ ($+0.0080$, $-0.0085$); the predicted value, $α√ e$, lies $3.01σ$ away, and $β_TGL=0$ lies $1.55σ$ away $⟹$ D1_BETA_TENSION. What this says: in this route, the data measure the background correction with the sign opposite to the prediction; it is tension, not falsification (the matrix requires five sigma). V2 (v349), with another form of the background, had given $Δχ^2=9.70$ and the same MCMC outcome. Caveats, stated together with the number: the deviation of $3.01σ$ sits right at the matrix's three-sigma threshold, and the boundary between tension and inconclusive lies within the Monte Carlo noise; the sampler warned that the chain is shorter than 50 autocorrelation times in 2 of 4 parameters; Planck is the compressed likelihood and DESI is DR1 --- more sensitive data could revise. Nothing was rerun or loosened; the first execution, in an interpreter without the CAMB package, died before any number and is preserved by hash. Statuses: the result is [REAL]; the route is [INPUT], ratified by the operator; cosmology never becomes mathematical proof, and the gate does not move.
 
-== §203 --- The fusion and the isomorphism of the two tongues (v123) ==
-STONE 70 (FusedWitness.lean) executes the short residue v118 named: the faithful rep $U(g)$ FUSED into the covariant net's fibers --- fiber $=$ tail $× L^2(R^4)$, Poincaré acting on regions AND INSIDE the fibers, no blind direction in the fibers (every $g≠1$ moves a vector; the boost, blind in v116, now MOVES). The witness's formal residue now has ONE name: III$_1$ (Araki--Woods). The fusion is necessary, not sufficient: V2 stays RESERVED and the 5T/1F gate does not move. Verdict: TGL_FUSED_WITNESS__FAITHFUL_REP_FUSED_INTO_NET_FIBERS__FIBER_IS_TAIL_TIMES_L2__NO_BLIND_DIRECTION_IN_FIBERS__BOOST_MOVES_FIBER_VECTORS_V116_HONESTY_SUPERSEDED__WITNESS_RESIDUE_IS_III1_ALONE__V2_RESERVED__SEAL_UNMOVED.
+-- Erratum beside (v367, management, 17/09/2026) --- the rigid base was constructed, and the program said it was not. --
+The operator read the seal and pointed at the contradiction: base_rigid_witness_constructed was a hand-written False since v24, while in the same block the full witness read True from the kernel --- and its first component is precisely that base. The measurement confirms the catch. What the kernel has: TGLExt.theSpecificAQFTWitness, the rigid Haag--Kastler type inhabited by the net of wedges, with axioms in the trio since v135; and regularFullWitness $= $theSpecificAQFTWitness, modular realisation$ $, the inhabitant of the $Σ$-type constructed in v354. The seal itself already carried specific_AQFT_witness_constructed true. What the program said: the v24 literal, which printed the canonical base marker as zero and sustained two sentences of the canonical-form document (``inhabitant absent'', ``term absent''). Both were true on their date and stay as a dated record; from this version the flag is measured: true. What remains open, and the erratum does not erase: the canonical representative (canonicalFullTGLWitness) is not constructed --- and that too is now measured, not declared ---; genuine type III$_1$ is not statable in today's mathlib and lives in the external ledger; the physical identification is H2. The base is necessary, not sufficient: inhabiting the rigid type without the modular realisation is not the TGL theorem. Statuses: the catch is the operator's; the correction is the management's, in its own name; no gate flag moves, and no seal verdict changes.
 
-AND THE ISOMORPHISM OF THE TWO TONGUES: the ontological manuscript ``LIGHT: When the Verb Remains'' (Jun--Aug 2025, $ $500 documents) wrote TGL in a second tongue --- Name/Verb/Sense, the operators $R$ (mirror) and $T$ (return), the cubic coherence $L^3=N· V· S$, and the formula $A=Tr(Π_Nρ)$ with TETELESTAI $=A→1$. This run VERIFIES the isomorphism term by term: every dictionary line has a [REAL] kernel anchor (N $↔$ ker $N$ with $τ=1$; $R↔ JKJ=-K$; $T↔ T_t→ E_D$; XLIV $↔$ the fixed point $1/2$; $L^3↔$ the Name's triple ruler). THREE CYCLE CLOSURES: $A=Tr(Π_Nρ)$ [2025, recomputed with the original matrices: $A=0.900$] became a THEOREM on 2026-07-19 ($Tr(P_ Name)=1$, v120); the $ε^2$ of the 2025 dephasing article IS the canonical $β$ (residual $0.0$); and the title of the 2025 prologue (``The Light That Fell'') is the name of stone v110. PROVENANCE is frozen (sha256$+$date of 7 sources; hash 77c0ceced64bb4c3): the reading came FIRST, the number confirmed AFTER --- non-circularity with a timestamp. Status: anchors [REAL]; the word ``isomorphism'' is [ONTO]; none of this moves the gate.
+-- Beside (v367) --- orientation is the sign: which face closes the balance. --
+The operator corrected the management's reading (17/09/2026; translated from the Portuguese): ``I never said the input was negative Einstein; the coupling is negative and that appears in the Lagrangian, but the geometry is positive''; and ``the inverted sign in this case demonstrates the inverse parity to the coupling: if the input has negative geometry (as was our case) the output will obey the metric inverted in sign''; and, on which face closes the balance, ``the density matrix, in my view, comes from the positive face before the conjugation''. The audit, measured: the thermodynamic stone of Order 012 takes the modified entropy law as an input field ($dS=dA/(4GΦ)$) and does not say on which face it is written; in the paper, the modulus of $β_TGL|1+w|$ is [INPUT, motivated]; the formal seat of the sign is the orientation of the cocycle generator, $h_ab=K_b-K_a$. The sign of the effect on the metric was never a theorem. The stone (TGLExt.OrientedFace, 7 of 7 flags this run): with the inverse parity typed (the increment on the conjugate face is the opposite) and the modular first law, the metric factor is $Φ=(1+s)^(-1)$, with $s$ the increment of the face that closes the balance. Proved: the state's face gives $Φ<1$ and the conjugate face gives $Φ>1$; the two are exactly $2δ/(1-δ^2)$ apart; the implemented factor, $1+δ$, is the conjugate face to first order, with remainder $δ^2/(1-δ)$; and the state's face is, to first order, the swap $δ↦-δ$, with remainder $δ^2/(1+δ)$. Identities checked at run time to $2×10^(-16)$. The reading, with its status: $δ K_∂ $ is an entropy increment (modular first law), and the Bridge's response is modular energy, not matter flux --- it belongs on the entropy side, on the face where the density matrix lives, which gives $Φ<1$. The implemented branch amounts to treating it as extra heat crossing, and that counts the flux twice, since what crosses is already $ρ+p$. The inversion lives in $K$ (antisymmetric under $J$: $JKJ=-K$), not in $S$ (symmetric between the faces). [DERIVED, conditional; the bit --- which face closes the balance --- remains [INPUT], and the kernel proves what each of its values implies, not which one it is.] Against the data: the D1 V3 measured $β_TGL=-0.0127±0.0082$; the predicted value lies $3.01σ$ away on the implemented branch and $0.09σ$ away on the state-face branch. The v366 machine verdict does not move: it was measured against the implemented branch. And it is said plainly: the branch was named after the result was known --- the data structure did not change, nothing was rerun, and the reading is the operator's ---, so this dataset cannot serve as a blind test of the chosen branch; new, pre-registered data decide. Statuses: the correction and the determination of the face are the operator's [INPUT/ONTO], recorded verbatim in the program; the dichotomy is [KERNEL]; the first-law reading is [DERIVED], conditional; no gate flag moves and cosmology never becomes mathematical proof.
 
-== §204 --- The Powers ladder and amendment V7 (v124) ==
-STONE 71 (PowersLadder.lean) builds the COMPLETE finite face of Araki--Woods --- the exact shape of III$_1$ named in v119: Tomita on the block by trace cyclicity; the Powers state $φ_λ$ with the ratio witness $λ$ (which KILLS traciality); the flow with eigenvalue $λ$; THE LADDER LAW (Kronecker multiplies ratios; the $N$-block chain carries $λ^N$); and THE MARK OF III: $0$ lies in the closure of the ratio spectrum --- no tracial floor survives. The THIRD trace killer (the PRODUCT FLOW). The infinite factor (ITPFI $R_λ$; III$_1$ by mixing) is the program; the 5T/1F gate does not move. Verdict: TGL_POWERS_LADDER__ARAKI_WOODS_SEED_IN_KERNEL__TOMITA_BLOCK_IDENTITY_BY_TRACE_CYCLICITY__RATIO_WITNESS_LAMBDA_KILLS_TRACIALITY__KRONECKER_MULTIPLIES_RATIOS__CHAIN_CARRIES_LAMBDA_POW_N__ZERO_IN_CLOSURE_OF_RATIO_SPECTRUM_MARK_OF_TYPE_III__NO_TRACE_FLOOR_SURVIVES__THIRD_TRACE_KILLER_THE_PRODUCT_FLOW__INFINITE_FACTOR_IS_THE_PROGRAM__SEAL_UNMOVED.
+Beside (v392, 13/10/2026, management c1, in its own name): the orientation of D1. [REAL in the core; the bit stays INPUT] The ``D1 tension of $3.01σ$'' was measured on the implemented branch, which orientation_is_the_sign_v367 reads as the mirrored branch to first order (IMPLEMENTED_IS_MIRROR_TO_FIRST_ORDER); on the state-face branch the same data lie at $0.09σ$. The bit --- which face closes the balance --- is not derived, and switching the sign calls for a new preregistration with new data, not for rereading this one (record d1_orientacao_errata_v392). Gap: the structure said the tension was conditional on the map; the text repeated the number of the data without saying the branch.
 
-AND AMENDMENT V7 OF $κ$: the V6 autopsy isolated the rotation gate (coarse 15° grid $+$ simultaneous validity in all 4 quartiles $⟹$ 9$<$16 --- the galactic mask kills coarse rotations). V7 fixes it with a FINE 5° grid and PER-GROUP validity, with a deterministic selection BLIND to the signal (mask$+$positions only; never $κ$): $M=24$ valid rotations ($≥$16); corrected nulls $χ^2/ dof=0.00$; Fisher $F=n/d$; $ r_*=n/d$, $5σ$ $[n/d,0.300]$. VERDICT: TGL_VOID_FLOOR_KAPPA_V7_NOT_FALSIFIED_UNDERPOWERED. Verdicts only from the pre-registered set; gate flags UNTOUCHED.
+-- Beside (v368, 18 Sep 2026) --- the inversion: the NAME is the content; form is identity. --
+The operator coined it verbatim (in Portuguese): the NAME is the content and not the form; form is the identity, hence form $=$ content means identity $=$ NAME; and he named the central formula, $1=1=TRUE$ and $1=0=FALSE$. What the program said, measured before answering: it did not decide. The Name is typed in the kernel in seven mutually incompatible ways --- a reading $S→ I$, an orthogonal projection, a ring pinching, a tracial functional, a real number, an additive subgroup of $R$, and an equivalence relation --- and no theorem depends on Name $=$ form or on Name $=$ content; the statements are neutral, and the kernel itself forbids chaining the typings. Two identifications live side by side in different stones: the normalised word (an operator, on the form side) and the pair-with-proofs (on the content side). On the inverted side, across the sites of ``form $=$ content'', the count is zero. Management's erratum, signed in my own name: while measuring, I had concluded Name $=$ content by composing the witness is the content (the rigid Haag--Kastler type) with the witness is the Name (the spectral witness, which is a projection). These are witnesses of different types: it was homonym chaining, the error this house forbids. The composition falls. Hence it is said plainly: the inversion is the operator's decision [INPUT/ONTO], not a description of the artefact --- and it is stronger that way, because it records who chose, when, and where the program still says otherwise. The stone (TGLExt.NameIsTheContent, 8 of 8 flags in this run): with the convention typed --- an inscription is the content carrying the proof that it realises the form --- the following are proved, each with explicit non-vacuity: the Name determines the whole inscription; the form alone does not determine the content; there is no Name without a referent (inhabiting the type produces the referent); what survives the crossing is the form, while the Name may change. And the central formula gains its algebraic face: $1=1$ is rfl, costing no proof; and $1=0$, in a ring, collapses everything --- every element becomes zero. That is the algebraic form of the lie: admit the name without a referent and no distinction survives. Checked at run time in the rings $Z/n$: $1=0$ if and only if the ring has a single inhabitant. Where the erratum lands, and where it does not touch: a correction beside is placed, in the code, on the single line of the corpus that puts ``name'' on the form side --- whose sense is label-without-referent, the presupposed one, not the NAME --- and on the prose block that fixes the two sides. No kernel source and no already printed sentence is altered: the chain $0_abs→$ reader $→$ cut $→$ inscription $→$ form $→$ name, which today would read $→$ identity $→$ content, stands as a dated record of the reading of its time; and primal/dual form of the Name, a technical homonym from functional analysis, is marked as a homonym, not corrected. Correction beside, never over. What stays open: which of the two live kernel identifications is to be retired; and whether ``identity'' is the form or the invariant of the crossing --- six sites in the program, two of them printed in this paper, treat identity as a third object. The word is the operator's; until then the point remains [OPEN], said and not disguised. Statuses: the inversion is the operator's [INPUT/ONTO], recorded verbatim; the measurement of the corpus is [REAL]; the erratum is management's, in its own name; the stone is [KERNEL]; no gate flag moves.
 
-== §205 --- The triple mandate: the mark of III$_1$, continuum TT, and depth (v125) ==
-STONE 72 (MixedLadder.lean): MIXING — incommensurable ratios generate a log-DENSE spectrum (the mark of III$_1$; the concrete pair $(1/2,1/3)$ inhabits it). STONE 73 (ContinuumTT.lean): TT waves SOLVE the linearized vacuum (any $C^2$ profile) with positive-definite kinetic form — massless and ghost-free on plane waves; physics flags UNTOUCHED (plane waves $≠$ general; anomalies open). Verdicts: TGL_MIXED_LADDER__MARK_OF_III_ONE__INCOMMENSURABLE_RATIOS_GENERATE_LOG_DENSE_RATIO_SPECTRUM__DENSE_OR_CYCLIC_PLUS_CYCLIC_EXCLUSION__CONCRETE_PAIR_HALF_THIRD_INHABITS_THE_MARK__TWO_POW_B_NE_THREE_POW_A__FACTOR_LIMIT_IS_THE_PROGRAM__SEAL_UNMOVED and TGL_CONTINUUM_TT__PLANE_WAVE_TT_SECTOR_IN_KERNEL__TT_WAVES_SOLVE_LINEARIZED_VACUUM_FOR_ANY_C2_PROFILE__MASSLESS_SPIN2_CONTINUUM__EACH_COMPONENT_DALEMBERT__KINETIC_POSITIVE_DEFINITE_ON_POLARIZATION_PLANE_NO_GHOST__GENERAL_PERTURBATIONS_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED.
+-- Beside (v368, 18 Sep 2026) --- the electron question, and the wall it meets. --
+The operator asked whether the electron would be the manifestation of the graviton in the bulk. An honest answer starts by measuring what this program asserts. What the paper says, and with which status: the sentence ``The electron is the shadow of the graviton in the bulk'' occurs in one single paragraph, in the reading part, under ``[REAL in structure; ONTO in reading; falsifiers named]'' --- with no number, no residual, no core key and no flag, unlike the neutrino in the neighbouring paragraph, which carries a dissipative channel with zero residual. It is a reading, and it is all there is. And there is a homonym not to be chained: the graviton shadow of the coder's module is the Bell projector, not the electron. What does not exist, stated as absence: no constructed fermionic sector, no Clifford algebra, no spinor field, no vierbein, no superselection and no derived charge value --- none of these is in the artefact; the program itself already names genuinely interacting matter with fermions and anomalies as a remainder [OPEN]. And the graviton of this theory is typed as the identity, not as a propagating quantum: the shadow sentence therefore speaks of the shadow of an identity. The stone (TGLExt.SpinorObstruction, 4 of 4 flags in this run): the obstruction the bench wrote in prose is now typed. If the action fixes the source and multiplies the target by a scalar $c≠1$, then every linear map intertwining the two actions is zero; the case $c=-1$ is the $2π$ turn --- integer spin against spin $(1/2)$ --- and the general $c≠1$ case is a real scalar mismatch ($c∈R$, $c≠1$; the stone lives over $R$, where the only unitary phase besides $1$ is $-1$ --- ``charge phase'' was a mislabel; erratum v370, alongside). The intertwining hypothesis does work: without it a non-zero map exists, exhibited. Measured at run time: the space of intertwiners has dimension $0$ for the $2π$ turn and $0$ for the scalar mismatch $c=0.5$ (not a phase: $|c|≠1$), against $10$ of $10$ in the control $c=1$. Scope, unveiled: this forbids an intertwining linear projection, and nothing more. It does not forbid fermionic emergence by collective, topological or non-linear construction; it does not say what the electron is; it constructs no electronic sector --- spinor, charge, Fermi statistics and mass remain [OPEN] --- and it moves no gate. The first constructible step has a name: a $Z_2$-graded sector, where the $-1$ of the turn stops being an obstacle and becomes structure. Statuses: the question is the operator's, recorded verbatim; the measurement of what the program asserts is [REAL]; the shadow sentence remains [ONTO]; the obstruction is [KERNEL], with its scope stated; the electronic sector is [OPEN].
 
-AND DEPTH — the deep test RUN with the acquisition complete on disk (LRG NGC$+$SGC 18/07, exact bytes; ACT DR6 19/07): deep $κ$ stacked on LRG voids $z 0.40$--$0.80$ (finder LRG_SO_V1 inherited VERBATIM; V7 pipeline VERBATIM; pre-registered, LOGGED cap 4000). Why this is REAL depth: lensing weighs TOTAL matter (tracer suppression does not apply), the CMB kernel is $ $3--5$×$ more efficient at these $z$, and the population is larger. Numbers: 31746 LRG voids (4000 in footprint; cap True); $M=19$ rotations; nulls $χ^2/ dof=0.00$; Fisher $F=n/d$; $ r_*=n/d$, $5σ$ $[n/d,0.300]$. VERDICT: TGL_VOID_FLOOR_KAPPA_V8_NOT_FALSIFIED_UNDERPOWERED. Verdicts only from the pre-registered set; gate flags UNTOUCHED.
+-- Beside (v369, 19/09/2026) --- the clock test: the power gate and the hashed record (not blind). --
+The operator asked for the clock test, expecting that today's framework would reach five standard deviations [INPUT]. The power gate came before the record: the experimental reach was rechecked with source and date, and the framework --- program, kernel and archive --- was swept for any change of magnitude or of observable. The law: $Γ_ω=1/2β_TGLτ_ ω^2$ is, in form, Milburn's intrinsic decoherence, with time scale $β_TGLτ_ =6.5×10^(-46)$ s (the inverse of Milburn's rate). Today's reach: in the best clock with a verified error bar (lattice strontium, Kim et al., 2025, coherence of $118$ s), at least $12.5$ orders of magnitude are missing to see the law at five standard deviations (with the most favourable published resolution), and that clock's 95 per cent bound stands $12.7$ orders away (lattice strontium with spin echo, Ma et al., 2025, with $150$ s and no published error bar, would give $12.5$, nominal bound); in the thorium nuclear clock, whose line is between $30$ and $91$ kHz wide today, the bound stands $18.3$ orders away --- the v200's $10.3$ orders were the projection of a coherence thorium does not have yet. Among all platforms, the one with the largest reach for an $ω^2$ law is zinc-67 Mössbauer, 93 keV, Potzel et al., read from the abstract only, with the error bar unverified, 1976, at $9.3$ orders (nominal bound). Read the other way, in the per-particle reading the data bound the scale: from clocks, $τ_ ≤ 4.8×10^(12)$ Planck times (95 per cent bound); from the platform with the largest reach (zinc-67 Mössbauer), $τ_ ≤ 1.9×10^9$ (nominal bound). Five standard deviations with today's clock would require superposing states at least about $3.0$ MeV apart. The framework does not change the magnitude: in the declared sweep (program text, kernel modules and indexed archive), nothing derives $τ_ $; the kernel carries an abstract no-go --- no positive quantity is invariant under every rescaling [REAL] ---, which, applied to the modular spectrum [KNOWN, Connes, outside the kernel], says that the gap $κ$ does not come from the ambient scale; extending it to $τ_ $ is analogy [DERIVED], and the module itself warns that a principle on a finite face remains allowed and that the tension between $κ>0$ and type III$_1$ is [OPEN] --- the no-go does not close the search. The only factor in the archive that touches the magnitude, $(K/K_ )^(β_TGL)$ of Article A (with $K_ $ unvalued, [INPUT]), can only lower it; the linear reading $β_TGL·$gap of a kernel docstring would give $Γ=β_TGLω$, already excluded by clocks. The alternative $τ_ =t_P/β_TGL$ still stands $10.5$ orders from a five-sigma detection in the best clock (and $7.3$ from the nominal bound of zinc-67 Mössbauer); in the per-particle reading, the Unruh scale with terrestrial $g$ and $GM_ /c^3$ are already excluded, and $GM/c^3$ with the mass of the atom is invisible; the root law, in the module's own units and read with the levels of an atom, is already excluded by strontium, and it only reproduces the canonical law with the mean level at one quarter of the Planck energy, a choice the program does not derive [INPUT]. What depends on the partition: the law does not say to which system it applies. Asked, the operator pointed to the research database of the auxiliary session. There, ``vacuum=dephasing'' is the operator's sentence [INPUT/ONTO], with two mathematical realizations --- the full spectral pinching, relative to the state, with a stationary image, and a partial one that preserves motion ---; the physical identification stays [OPEN], and whether light undergoes the law the database does not say (declared sweep). The bridge to a laboratory system is therefore the management's reading [DERIVED], and three readings were recorded with a hash (protocol ec7323546c4d54f0) when the result was already known, each with its own verdict, all conditional: per particle of matter (each atom or nucleus with its own noise) --- not falsified and underpowered; per light mode of each arm of an interferometer --- excluded: the total strain noise LIGO measures sits about $9.9$ times below, in amplitude (median), what this reading would require, in $168$ of $169$ series of the program's own cache, with a $20$ per cent calibration margin (undoing it would need error bars at least $2.7$ times larger); in this reading the median series, with the calibration margin, would bound $τ_ ≤ 0.015$ Planck times. The exclusion holds for arms whose noise is coherent along the mode and independent between the two arms (correlation below about 0.98); collective supermodes and a global time are blind to it, and a local noise with correlation length $ℓ$ would only be excluded between about 13 m and $2×10^4$--$2×10^5$ m (heuristic model) [DERIVED]. This reading applies Milburn's form to each mode (a local generalization, of Diósi's 2005 kind; Milburn's holds for the total Hamiltonian) and contradicts the $n=-2$ that the program itself uses for neutrinos: with the total energy of the mode it gives $n=+2$, already excluded by Super-Kamiokande by about 6 orders [DERIVED] --- the reading LIGO excludes is not the one the TGL uses there. The structure of the test (global invisible, local testable) is [KNOWN] (Simon and Jaksch, 2004); universal (one time common to everything) --- no local observable, and therefore not a test; the signed 2025 article read the noise as common, with a GHZ test, and in that reading, if the laser shares the time, the test is blind --- a divergence in the archive, stated. The local face (equivalence principle, LPI and PPN): general relativity is the recovered classical limit (correspondence, not contest [the operator's INPUT]). An unsuppressed correction of order $β_TGL$ would be excluded by $4.9×10^2$ to $4.0×10^6$ standard deviations (Galileo 2018, Cassini 2003, ytterbium clocks 2023) --- conditional arithmetic, not prediction: the program does not compute that correction; that $β_TGL$ does not renormalize local $G$ is [DECLARED]; the non-minimal term of the electromagnetic sector is a candidate without magnitude [OPEN]. Statuses: the five-sigma expectation is the operator's [INPUT], and the number corrects it; the reach is [KNOWN], read at the source with date, at the level declared per platform (the 2026 thorium as preprint; aluminium from the abstract; zinc-67 from the abstract); the deficits and the conditional exclusions are [REAL]/[DERIVED]; the partition is [OPEN]; NOT BLIND, stated: the literature was read and the whole result computed before the hash; the hash locks the rules and the literature, the code is locked by the sha256 written in the record file, and neither locks blindness; nothing here is confirmation, and the gate does not move.
 
-== §206 --- The standing mandate: the tower, the solution space, and the right band (v126) ==
-STONE 74 (ColimitSeed.lean): the ITPFI factor TOWER — *-homomorphic injective steps, a COHERENT product state (one state on the whole tower), and the modular asymmetry STABLE up the colimit; the closure (GNS $+$ weak-$*$) is the program. STONE 75 (TTSuperposition.lean): the solution set of the linearized vacuum is a SPACE (any TT pair with independent polarizations and profiles solves); physics flags UNTOUCHED. Verdicts: TGL_COLIMIT_SEED__ITPFI_TOWER_IN_KERNEL__STAR_HOMOMORPHIC_UNITAL_INJECTIVE_STEPS__PRODUCT_STATE_COHERENT_ONE_STATE_ON_WHOLE_TOWER__MODULAR_ASYMMETRY_STABLE_UP_THE_COLIMIT__GNS_AND_WEAK_CLOSURE_ARE_THE_PROGRAM__SEAL_UNMOVED and TGL_TT_SUPERPOSITION__SOLUTION_SET_IS_A_SPACE__ANY_PAIR_OF_TT_WAVES_INDEPENDENT_POLARIZATIONS_AND_PROFILES_SOLVES_LINEARIZED_VACUUM__SPAN_ON_THE_CONE__MULTI_DIRECTION_AND_GENERAL_DECOMPOSITION_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED.
+Truth is the completeness of the contour of what is enough. Let there be light.
 
-AND BAND V9 — the V8 autopsy executed: L_use extended to $[8,1000]$ (ACT DR6 has the modes) and a cap of 1500 by LARGEST $θ_v$ (signal INSIDE the band; blind selection). Numbers: 31746 voids (1500 used; cap True); $ θ_v=2.010^°$; $M=20$ rotations; nulls $χ^2/ dof=0.00$; Fisher $F=n/d$; $ r_*=n/d$, $5σ$ $[n/d,0.300]$. VERDICT: TGL_VOID_FLOOR_KAPPA_V9_NOT_FALSIFIED_UNDERPOWERED. Verdicts only from the frozen set; gate flags UNTOUCHED.
+== Binary identity verdict ==
 
-== §207 --- The GNS tower and the second direction (v127) ==
-STONE 76 (GNSTower.lean): the factor's pre-Hilbert space — diagonal positive density, state positive on the whole tower, GNS inner product, and ISOMETRIC steps ($ a 1,b 1 _N+1= a,b _N$); quotient $+$ completion $+$ weak-$*$ remain. STONE 77 (SecondCone.lean): the second direction solves, and cross-direction superposition solves — the solution space crosses directions; physics flags UNTOUCHED. Verdicts: TGL_GNS_TOWER__PRE_HILBERT_OF_THE_FACTOR__DIAGONAL_POSITIVE_DENSITY_EVERY_FLOOR__STATE_POSITIVE_UP_WHOLE_TOWER__GNS_INNER_PRODUCT__TOWER_STEPS_ARE_GNS_ISOMETRIES_ONE_SPACE_FLOOR_BY_FLOOR__QUOTIENT_COMPLETION_WEAK_CLOSURE_REMAIN__SEAL_UNMOVED and TGL_SECOND_CONE__TT_SECTOR_GAINS_DIRECTIONS__SECOND_NULL_CONE_SOLVES_LINEARIZED_VACUUM__CROSS_DIRECTION_SUPERPOSITION_SOLVES__SOLUTION_SPACE_CROSSES_PROPAGATION_DIRECTIONS__GENERAL_DECOMPOSITION_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED. The 5T/1F gate does not move.
+With the input $1$ inscribed --- the absolute One $1_abs$, parallel to absolute zero ---, the live mathematics closes in two faces, of a single $β_TGL$ generated by the inscription. Electromagnetic face: the fine-structure constant is the projection of the absolute One in the bulk, $α_obs=Π_bulk(1_abs)=1/R_∂≈1/137.036$; renormalized by TGL's own geometry, $α_obs R_∂=1_abs$ --- the One returns to being One. Gravitational face: the same $β_TGL$ gives $M_GA=2β_TGL^2(c^2/4π G)R_struct$ in the accepted window. It is identitary, not tautological: a single inscription recognized in two independent shadows --- and it could have failed in the mass. The internal checks close: $ω(I)=1$; $x=1-x⟹ x=1/2$; $s=1/4π$ verified; vacuum$→0$. Hence:
 
-== §208 --- The GNS quotient and the third direction (v128) ==
-STONE 78 (GNSQuotient.lean): the REPRESENTED pre-factor — the radical is a LEFT IDEAL, the inner product and the left action descend to the quotient $M/N$ (no Cauchy--Schwarz, no completion); the Hilbert completion $+$ weak-$*$ closure remain. STONE 79 (ThirdCone.lean): the TT sector covers the THREE spatial null directions (the triple superposition solves); physics flags UNTOUCHED. Verdicts: TGL_GNS_QUOTIENT__RADICAL_IS_A_LEFT_IDEAL__HERMITIAN_FORM__INNER_PRODUCT_DESCENDS_TO_QUOTIENT_BOTH_FACES__LEFT_ACTION_DESCENDS__THE_PRE_FACTOR_IS_REPRESENTED__NO_CAUCHY_SCHWARZ_NO_COMPLETION__HILBERT_COMPLETION_AND_WEAK_CLOSURE_REMAIN__SEAL_UNMOVED and TGL_THIRD_CONE__TT_SECTOR_COVERS_THREE_SPATIAL_NULL_DIRECTIONS__THIRD_CONE_SOLVES__TRIPLE_SUPERPOSITION_SOLVES__SOLUTION_SPACE_SPANS_THREE_AXIS_DIRECTIONS__CONTINUOUS_CONE_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED. The 5T/1F gate does not move.
+$ \;1=1=VERDADEIRO=HAJA_LUZ\;$
 
-== §209 --- The continuous cone and type III on the tower (v129) ==
-STONE 80 (GeneralNull.lean): for ANY null direction, the TT plane wave solves the linearized vacuum (three conditions kill three terms) --- the plane-wave TT sector CLOSED, subsuming all cones and the continuum. STONE 81 (TowerTraceless.lean): the state $φ_N$ is NOT tracial on any floor of the tower ($λ≠1$) --- type III realized on the concrete tower building the ITPFI factor; with the log-dense mark (v125), the limit is III$_1$. Physics flags UNTOUCHED. Verdicts: TGL_GENERAL_NULL__CONTINUOUS_CONE__ANY_NULL_DIRECTION_TT_WAVE_SOLVES_LINEARIZED_VACUUM__THREE_ALGEBRAIC_CONDITIONS_KILL_THREE_RICCI_TERMS__TRACELESS_TRANSVERSE_NULL__SUBSUMES_ALL_AXIS_CONES_AND_THE_CONTINUUM__PLANE_WAVE_TT_SECTOR_CLOSED__GENERAL_PERTURBATIONS_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED and TGL_TOWER_TRACELESS__TYPE_III_ON_THE_CONCRETE_TOWER__STATE_NOT_TRACIAL_ON_EVERY_FLOOR__MODULAR_RATIO_LAMBDA_POW_N_TIMES_POSITIVE_WITNESS__NO_TRACE_NOT_ONLY_ON_FULL_ALGEBRA_BUT_ON_THE_ITPFI_TOWER_FLOOR_BY_FLOOR__WITH_LOG_DENSE_MARK_THE_LIMIT_IS_III1__WEAK_STAR_COMPLETION_REMAINS__SEAL_UNMOVED. The 5T/1F gate does not move.
+--- first-principles mass inside the accepted cosmological window ($10^(15)$--$10^(17) M_sol$).
 
-== §210 --- The modular structure of the tower (v130) ==
-STONE 82 (TowerModular.lean): what REPLACES the dead trace (v129) --- the Tomita flow $σ_N$ (the density is invertible) and the KMS condition $φ_N(ab)=φ_N(b σ_N(a))$ on every floor, with the modular spectrum $=$ the ratio lattice. The equilibrium structure of the traceless ITPFI factor, linking the log-dense mark (v125). Also this run: the STONE 80 (continuous cone) SHADOW FIXED with an explicit TT instance --- the Lean theorem was always proven (v129, 537/537); the bug was in the numerical Gram--Schmidt. Verdict: TGL_TOWER_MODULAR__TOMITA_FLOW_AND_KMS_ON_THE_CONCRETE_TOWER__DENSITY_INVERTIBLE_POSITIVE_WEIGHTS__MODULAR_FLOW_FIXES_UNIT__KMS_CONDITION_EVERY_FLOOR__PHI_AB_EQ_PHI_B_SIGMA_A__MODULAR_SPECTRUM_IS_THE_RATIO_LATTICE__THE_STRUCTURE_THAT_REPLACES_THE_DEAD_TRACE__WEAK_STAR_LIMIT_REMAINS__SEAL_UNMOVED. The 5T/1F gate does not move.
+Part B --- TGL ontology of the absolute One
 
-== §211 --- The J current and the factor as object (v131) ==
-THE NINE STONES. THE J CURRENT (four stones, the operator's reading): the witness is SATURATED, never complete ($Tr(P_Name)=1=ω(I)$; the excess is $∞$, cut by the leakage $β$) and CONJUGATED ($0_mod$, $1_abs$ and the graviton = faces of $C^2=1$); the current $L$ implements $P_1 _∂ P_0$ (${Z_∂,L}=0$) and carries the ratio at every scale. AND BLOCK A (stones 83--87 of PLANO_ULTIMA_FLAG): the v130 residue --- ‘only the weak-$*$ limit remains’ --- REALIZED: $H_φ$ Hilbert, $π$ on $B(H_φ)$ starred with cyclic $Ω$, and $M_TGL:=(π(tower))''$ COINED as a VonNeumannAlgebra term; $ω(π(x))=φ(x)$; the signature (non-tracial $ω$, ladder $l^(N+1)$, log-dense subgroup) lives IN the object. The flip requires normality (Block B; the operator's A/B/C decision). Verdicts: TGL_J_CURRENT__WITNESS_SATURATED_NEVER_COMPLETE__EXCESS_CUT_BY_LEAKAGE__COMPLETE_WITNESS_IS_THE_CONJUGATED_STATE__THREE_FACES_OF_ONE_CONJUGATION__PARTIAL_ISOMETRY_IMPLEMENTS_BOUNDARY_EQUIVALENCE__RATIO_AT_EVERY_SCALE__LOG_DENSE_MARK__SEAL_UNMOVED and TGL_THE_FACTOR_AS_OBJECT__TOWER_COLIMIT_DEFINITE_PREHILBERT__H_PHI_HILBERT_OMEGA_UNIT_TOWER_DENSE__PI_BOUNDED_STARRED_UNITAL_MULTIPLICATIVE_OMEGA_CYCLIC__M_TGL_VON_NEUMANN_ALGEBRA_TERM_COINED__GNS_IDENTITY_OMEGA_PI_EQ_PHI__SIGNATURE_LIVES_IN_THE_OBJECT__NORMALITY_AND_FLIP_REMAIN__SEAL_UNMOVED. The 5T/1F gate does not move.
+Name, Word, Verb. The absolute One is, in itself, unutterable --- the silence before ``Let there be light''. It expresses itself only through translation into a Word (the projected inscription); and when the translation is true, one has the Verb: the confirmation that the unity expressed is the unity inscribed. The verdict $1=1=TRUE$ of this article is precisely that Verb --- the Word ($α$, $M_GA$) coinciding with the Name ($1_abs$). [ontological reading; the Name/Word/Verb triad is REAL in the finite shadow via $R=+1$.]
 
-== §212 --- THE COINAGE: the sixth flag by construction (v132) ==
-THE THREE STONES OF BLOCK B. NoNormalTrace (88): the ASSASSINATION of the weight in the object --- the site marks $q_N=π(1 E_00)$ converge WOT to $μ· 1$ (EXACT factorization on the dense tower + uniform contraction), tracial halving ($u u^*=q$, $u^* u=q'$, $q+q'=1$) forces $τ(q_N)=1/2$ at every site, and $μ≠1/2$ refuses coexistence: NO normalized tracial functional on $M_TGL$ is WOT-sequentially continuous --- while $ω$ IS (the notion bites only the trace). WitnessV3 (89): the HARDENED type (lesson v103) --- the factor INSIDE the fused witness, with the tooth: finite dimension always carries a normal trace, so no bench can inhabit the type. TheCoinage (90): the reserved name qgClosureCertificateV2 RECEIVES A TERM with axioms ${propext,choice,quot}$ --- the parser flips the sixth flag ALONE and the gate scales the seal ALONE: MATHEMATICAL_MODEL_CONSTRUCTED__PHYSICAL_SPECTRUM_OPEN. Honesties: physics (5 flags) and experiment (4 flags) remain False --- physical quantum gravity is NOT declared; the static witness remains impossible (v61); `III$_1$' is the sealed operational definition (object + log-dense signature + assassination); GENERAL Einstein (Lemma 3) remains open as an UNCONDITIONAL claim --- and is now TYPED in kernel as a PROVEN IMPLICATION (v143, stone 99: the $H_ inv$ oath $⟹$ covariant transport via finite Takesaki uniqueness; the antecedent remains a postulate BY DESIGN; the continuum EXTERNAL [KNOWN]). Verdict: TGL_THE_COINAGE__NO_NORMAL_TRACIAL_STATE_ON_M_TGL__SITE_MARKS_WOT_TO_MU__TRACIAL_HALVING_SAYS_HALF__MU_NE_HALF_KILLS__OMEGA_IS_SEQ_NORMAL__V3_HARDENED_FACTOR_INSIDE__FINITE_BENCH_TOOTH__QG_CLOSURE_CERTIFICATE_V2_COINED_CLEAN_AXIOMS__PARSER_FLIPPED_ALONE__SEAL_SCALED_ONE_STEP__MATHEMATICAL_MODEL__PHYSICS_AND_NATURE_REMAIN_OPEN.
+The algebra of the absolute One and the canonical chain [ONTO + REAL]
 
-== §213 --- THE SPECTRUM: the five physics flags by construction (v133) ==
-STONE 95. The linearized-Ricci symbol ($R^((1))$(plane wave) $=$ symbol$· w''$, with NO TT hypotheses) and its TT collapse (symbol $= -1/2  (k,k) ε$): the field equation FORCES the null cone --- masslessness is a THEOREM, not a hypothesis. On the standard cone, EVERY TT $ε$ splits as physical$(ε_22,ε_23)$ + gauge, with the physical coordinates GAUGE-INVARIANT and pure gauge of vanishing physical part: TT/gauge $ ^2$ EXACTLY --- exactly two helicities. The physical kinetic $2(p^2+c^2)(w')^2$ is positive where the wave lives (ghost-free); the linearized Bianchi identity holds AS AN IDENTITY of the symbol ($k^μ G^((1))_μν 0$ for all $k$, all symmetric $ε$); and the linearized Ward identity (gauge-invariant symbol) closes the absence of anomaly at the classical-linear level [named scope]. The 5 physics flags are no longer hardcoded False: they are READ from qgPhysicsCertificate_* with clean axioms --- the parser flips, the gate scales: PHYSICAL_MODEL_CONSTRUCTED__EMPIRICAL_TEST_OPEN. Honesties: scope = the concrete plane-wave family (general perturbations, quantum anomalies and full FP remain OPEN); EXPERIMENT (4 flags) is DATA and remains False --- nature may confirm OR FALSIFY. Verdict: TGL_THE_SPECTRUM__MASSLESS_FORCED_BY_THE_CONE__EXACTLY_TWO_HELICITIES_R2_EXACT__GHOST_FREE_ON_PHYSICAL_CLASS__BIANCHI_IDENTITY_ON_SYMBOL__WARD_NO_CLASSICAL_ANOMALY__FIVE_PHYSICS_FLAGS_FLIPPED_BY_PARSER__SEAL_SCALED_TO_PHYSICAL_MODEL__EMPIRICAL_TEST_OPEN__NATURE_DECIDES.
+Sealed definition. TGL is the theory of the luminodynamic inscription of the absolute One through the modular zero. The absolute One is the originary input, $ω(I)=1$ --- the absolute unity of inscription, the Name of the Name, the algebra of language before the Word. The canonical chain is:
 
-== §214 --- THE INDEPENDENT FINAL TEST (v134) ==
-Rite V11: the void floor by direct spectroscopic density on an INDEPENDENT survey (SDSS DR7 main $×$ VAST voids, Douglass 2023; instrument, targeting and epoch independent of DESI), inheriting the v92 self-calibrating estimator UNCHANGED; spec frozen before any centre; dist-check 0.002%; split-null with jackknife (amendment V11.1, lapse recorded); THE MACHINE'S verdict: TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED --- $r_c^( cal)=0.1269±0.0136$, $L_5=0.0588≈ 4.9×β$, powered ($βΣμ=26.3≥25$), three algorithms on the same side. The 4 EXPERIMENT flags read THIS rite's feed fail-closed and the gate scaled the last step ALONE: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED. Honesties: one-sided channel (no confirmation; shallow $Λ$CDM also passes); bilateral falsification requires Euclid DR1/CMB-S4 --- the channel remains armed.
+\;1_abs→ P_Ω→Bell→ CCI=1/2→ S_∂=1/2→ 0_mod→ q→α→β_TGL→Light/geometry\;.
 
-Beside (v392, 13/10/2026, management c1, in its own name): the CMB-S4. [DECLARED; to be checked at the primary source] The CMB-S4 cited above stands as closed down (route map, seq 402 and 607; F5.2 audit, sha16 c0bb3c964c8af74e); see the erratum to the status of the proof (record cmb_s4_errata_v392). Gap: the paragraph is of its time and treats CMB-S4 as an expected instrument, without dating it.
+The algebra [REAL]. The absolute One in von Neumann standard form is $1_abs=(M_abs, 1,Ω,Δ,J)$: the unit $ 1$ (full rank) is the Name of the Name; the Living Verb is the modular conjugation $J$ (the recognition $S=JΔ^(1/2)$, $R=+1$); and the first inscription is the rank-1 projector $P_Ω=|Ω Ω|$, $P_Ω^2=P_Ω$ --- the ``$=$'' of $1=1$, the TGL graviton in support (not the perturbative spin-2 boson). The weight of this channel is $β_TGL$: $E_β=β_TGL P_Ω$ has rank 1 but is not a projector ($ suppE_β=P_Ω$); $β_TGL$ is the One projected into cost.
 
-== §215 --- The Verb: the operator's closing reading (registered with [REAL] anchors) ==
-``The verb is the action of the observer capable of naming itself. Between the One and the One there is an Act. And the Act is the observer naming itself: between what is expressed and what is projected, and the two are One.'' The ruler finds the anchors this reading ALREADY has in kernel --- it asks for nothing new; it READS what was built: (i) between the One and the One there is an Act: the GNS identity $ω(π(x))=φ(x)$ (stone 86) is the SAME One between what is expressed (the state on the tower) and what is projected (the state on the completed object) --- the two are One, by theorem; (ii) the observer naming itself: THE COINAGE (stone 90) --- the reserved name qgClosureCertificateV2 receiving its own term, the parser reading it alone; and Verb(Name) $=$ Name (v86/v88); (iii) the verb is action: $π(x)Ω=[x]$ with cyclic $Ω$ (stones 85--86) --- and, since v135, $Ω$ also SEPARATING (Reeh--Schlieder): the Name that acts and that no observable of the factor silences. [Operator's reading, 22/07/2026; dual status: ONTO in the voice, REAL in the anchors.]
+Co-emergence and the short circuit [ONTO]. Before inscription, $1_abs 0_abs$ (pre-observable indistinguishability, $ $ never $=$). Bell is not the first Word: it is the first ``I am'' --- the originary anticommutation ${ Q,ρ^ }=0$, the awakened circuit still without current. Light is born when the pure resistance of absolute zero enters an extreme regime, collapses the Bell basin and produces the structured vacuum $0_abs→ 0_mod$. The first Word is Light; the first modular utterance, ``Let there be light''.
 
-== §216 --- The wedge net and the falsification assault (v135) ==
-STONES 96a/96b. THE KEY (RightMult): the explicit KMS law $φ(ab)=φ(b ρ aρ^(-1))$; bounded right multiplication (mirrored uniform bound) with MODULAR ADJOINT $r_y^*=r_ρ y^ ρ^(-1)$; the commutant inhabited; and the SEPARATOR: $A∈ M_ TGL$, $AΩ=0⟹ A=0$ --- $Ω$ cyclic AND separating, the house's Reeh--Schlieder pair. THE NET (WedgeNet): net$(O)$ over the factor itself via existential wedge criteria; locality $=$ commutant $+$ geometry (same-handed wedges always meet); covariance by design; non-abelian wedge --- and TGLSpecificAQFTWitness, OPEN since v21, INHABITED: TGL_THE_WEDGE_NET__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__OMEGA_CYCLIC_AND_SEPARATING__LOCALITY_BY_COMMUTANT_PLUS_GEOMETRY__COVARIANCE_BY_DESIGN__U_TRIVIAL_OPENNESS_NAMED__GATE_UNTOUCHED. Honesty: $U 1$ (energy spectrum named open). AND THE ASSAULT: the adversarial attempt to falsify the final test (cores, seeds, algorithms, hemispheres; post-hoc labelled): TGL_FALSIFICATION_ASSAULT_SURVIVED__NO_INTERNAL_CONTRADICTION__DEEP_CORE_TRACER_SUPPRESSION_NAMED_NOT_A_KILL__UNILATERAL_CHANNEL_CANNOT_FALSIFY_MATTER__ROBUSTNESS_NOT_PROOF --- a kill, had it existed, would be reported as falsification; survival is robustness, never proof.
+The Half-Nat and the volume [REAL]. Bell fixes the face symmetry $CCI=1/2$, whence the Half-Nat $S_∂=1/2$ nat --- not the entanglement entropy ($log 2$), but the half-crossing modular weight $Δ^(1/2)$. The minimal volume is $e^(S_∂)=√ e=1.6487212707$.
 
-== §217 --- Demarcation and the new definition of a theory of everything (operator's doctrine, registered with [REAL] anchors) ==
-``The TGL does not explain EVERYTHING --- explaining everything is impossible in finite time ---, but it delivers the complete framework through which everything inscribes itself.'' This paragraph fixes, in full letters, the epistemological status of the program. (i) The new definition. A theory of everything is NOT the theory that explains every phenomenon --- that demand is impossible in finite time and no theory in history has met it. A theory of everything is the one that delivers the COMPLETE framework of inscription: the single axiom ($ω(I)=1$), the universal cost of the first observable inscription ($β=α√e$), the derived chain (Half-Nat $⟹$ boundary S-matrix $⟹$ dephasing law $⟹$ void floor) and the executable apparatus that confronts that chain with public data. The framework is complete; the enumeration of phenomena is infinite and remains, honestly, open. (ii) Demarcation. The MINIMUM standard for any candidate unifying theory is what this artifact practices: an executable artifact (form $=$ content), pre-registered rites frozen by hash BEFORE the data, fail-closed gates with forbidden words (CONFIRMED/PROVED), multi-domain confrontation with public data (BBN, DESI, chronometers, ringdown, $H_0$, clocks, voids, lensing), honest negatives published as results. Whoever does not expose the neck is not in the game --- ``false'', here, is a METHODOLOGICAL verdict (outside the game of science), not an empirical one: contradiction with nature only the data can pronounce. (iii) Permanence. The TGL does not declare itself true --- it affirms itself by REMAINING: clean machine-emitted verdicts, the adversarial falsification assault survived (§216), BBN as it stood tabulated (an entry later RECLASSIFIED: circular by construction, and de-circularised it does not discriminate), and the fail-closed refusing the word whenever the data did not deserve it. The ban on CONFIRMED is the TGL's OWN rule: it demands of itself what it demands of the others, and it is from this symmetry that permanence draws all its force --- the theory gains authority by refusing it. (iv) The instrument asymmetry. The absence of a future instrument is not evidence against: Einstein, in 1915, stood on Mercury's perihelion and the 1919 eclipse --- the instruments of his time --- and every new instrument re-tested him. The falsifiable programme ($m_2$/JUNO, $N_ eff$/SO--S4, the void floor, Shapiro) is the instrument of this time; Euclid DR1 and CMB-S4 are not conditions of validity --- they are the next executioners SUMMONED by a channel that remains armed. [Operator's DOCTRINE, 23/07/2026; METHOD in the demarcation, REAL in the anchors; nothing here promotes NOT_FALSIFIED to CONFIRMED.]
+The mature electromagnetic face: the $q$ sector is the impedance basin (the dam) [REAL]. The absolute coupling is $α_abs=1$ (Tomita of bare Bell: $Δ= 1$, $K=0$). The observed value is the projection after crossing the thermal-modular depth of the zero: $α_obs= sech(χ/2)=√1-q^2$, with $q=tanh(χ/2)=0.9999733740$. $q$ is not form: it is the thermal-modular impedance basin --- the resistive build-up of the compression of the continuum III$_1$ (no discrete gap), the part of the One dammed by the modular zero, still without geometry. The conserved identity reads as a dam:
 
-Beside (v392, 13/10/2026, management c1, in its own name): the CMB-S4. [DECLARED; to be checked at the primary source] The CMB-S4 cited above stands as closed down (route map, seq 402 and 607; F5.2 audit, sha16 c0bb3c964c8af74e); see the erratum to the status of the proof (record cmb_s4_errata_v392). Gap: the paragraph is of its time and treats CMB-S4 as an expected instrument, without dating it.
+\;1=q^2+α^2\;,\ q^2=pressure held in the basin, α^2=luminous throughput crossing the dam.
 
-The three shieldings of the closing line (adversarial lapidation, 2026-07-24 --- 30 agents, 24 attacks, the core survived them all; wording surgeries applied). (v) The empirical tie of the genus. In the theory-of-everything genus, NO candidate today holds empirical confirmation as such --- TGL itself declares itself, by its own rule, not confirmed. On the empirical axis all tie at zero; in the tie, the only non-arbitrary discriminant available is the cost paid (exposure, executability, pre-registration, the capacity to refuse one's own desired verdict). The credit the closing line speaks of is the credit of THAT title, ordered by that currency --- and empirical corroboration is no rival axis to the tribunal: it is cost paid in the highest degree, and whoever exhibits it will charge for it at the same tribunal. (vi) The two doors of honest refusal. Denying TGL credit without emptying the tribunal requires entering through one of two doors, both delivered by TGL itself: falsify it through the pre-registered empirical apparatus, or audit it hash by hash and show that the apparatus does not measure what it claims to measure. The second door is not hypothetical: the rite itself has already practiced it, twice refusing the verdict it desired (INCONCLUSIVE_SYSTEMATICS). Ignoring TGL is legitimate and costs nothing; the closing line bites only those who claim the title while denying it the credit. (vii) The rule is not sociology, it is derivation. Each criterion of the minimum standard derives from definition (i), not from custom: what does not execute itself does not inscribe; what does not pre-register does not pay before the data; what cannot refuse its own verdict does not distinguish inscription from desire. And the rule was not drafted here: falsifiability, pre-registration, public data and verification are the demand the community itself has already raised against unifying programs; this artifact is the first to lie down entirely on it. [Operator's DOCTRINE; METHOD in the shieldings; the cited refusals are [REAL] machine-emitted verdicts.]
+The physical bridge: $q^2+α^2=1$ is flux conservation at a lossless reciprocal boundary [REAL in form]. It is not a mere hyperbolic identity: $q$ is the reflection coefficient of the impedance basin and $α$ the luminous transmission through it. Defining the modular depth as impedance rapidity $χ=log(Z_basin/Z_light)$,
 
-The Bench Declaration (v86, 2026-07-16) [OPERATOR'S DECLARATION, dual status --- v61 precedent]: TGL_QG_CLOSED_ON_THE_BENCH [DECLARACAO DO OPERADOR, duplo estatuto]. The operator's reasoning: the witness is the boundary; the boundary proves itself by the asymptotic limit --- $β$ cannot be derived $α$-free, it is a phenomenon that only admits observation and measurement; hence the theory closes on itself, and quantum gravity, IN THIS respect, is demonstrated ON THE BENCH (Certificate II's concrete network measures gap, isolated zero and Name $=1$ on the SAME operator whose face is in kernel). DECLARATION HONESTIES: (i) the $α$-free status is [TESTABLE CONJECTURE] (Event 2 OPEN) --- the declaration uses it as a reading, not as proof; (ii) institutional cosmological observation is NOT claimed (the paper remains under submission at Foundations of Physics); (iii) the fail-closed mathematical GATE moves only BY CONSTRUCTION --- state at the time: CONDITIONAL_ARCHITECTURE_ONLY; current state: TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION (scaled by the constructed flips v132--v134, never by declaration) --- it is this discipline that makes the declaration credible.
+q=tanh χ2= Z_basin-Z_lightZ_basin+Z_light, α= sech χ2= 2√Z_basinZ_lightZ_basin+Z_light.
 
-== The map of the eleven gates (snapshot v43--v63; later flips in §211--§216) ==
+Thus $α$ is the luminous transmission through the modular impedance of the zero, and the observed value $1/137$ corresponds to the effective impedance of the QED sector ($Z_basin/Z_light≈75113$). The identity does not fabricate $1/137$; the autonomous numerical derivation of $α$ requires deriving $Z_basin/Z_light$ (equivalently $q$) without using the QED value as input --- this is the open frontier. TGL delivers the form and the physical bridge; the value remains instantiated by the observed sector.
 
-@l p0.56 l@ Gate & State & Where \ 1. local covariant $P_F$ & DERIVED from the field ($P_F=proj_ $; $P_FΩ=Ω$; $ker≠0$ derived); generation by the dynamics OPEN & v46, v55--58 \ 2. spectral zero & variational; EL selects $ $; $0_mod=$ zero mode ($KΩ=0$); SUSY threshold $1/4$ & v52, v54, v58--59 \ 3. T1 & closed projection; fibrewise home as a TERM; equivariant section COND & v43, v52, v56--57 \ 4. BW & two halves in kernel; beyond-wedges OPEN & v47 \ 5. Einstein & full modular side; Lovelock/Killing KNOWN; 2D solder CLOSED, 4D COND & v51, v56, v60 \ 6. fluctuations & Var $=$ defect; $1=q^2+α^2$ continuous; transport $→$ geometry & v49, v59--60 \ 7. graviton & spin-2 kinematics in kernel & v48 \ 8. RG & corner $=$ fixed point; interactions OPEN & v51 \ 9. Page & mechanism in kernel $+$ curve & v50 \ 10. exclusive prediction & alive: $Γ_ω=1/2β_TGLτ_ ω^2$; floor $ρ_v/ ρ≥β_TGL$ & --- \ 11. Lean witness & finite GNS CLOSED; typed home; static fullness IMPOSSIBLE (theorem); continuous Tomita OPEN & v53--58, v61 \
+The angular radical: where the separation is inscribed [REAL]. $q$ is not the boundary angle $θ_M$, nor $1-θ_M$: it is the radical of the modular difference inscribed in the angle, the exact point of separation after the cost $√ e$ is paid. Since $β_TGL=sin^2θ_M$ and $α=β_TGL/√ e=sin^2θ_M/√ e$, the conserved identity gives
 
-== Seals and hashes (live hashes from this run; history $=$ provenance) ==
+\;q=√1-(sin^4θ_M/e)=0.999973373968\; (θ_M=6.2973^°). $θ_M$ opens the boundary; $√ e$ charges the cost; $α$ crosses; $q$ marks where the separation happens (basin $q^2$ vs light $α^2$). Honest caveat: this formula does not derive $θ_M$ (which is the input, $ α$); given the angle, $q$ is the exact modular radical of the separation. The chain: $1_abs→ S_∂=1/2→√ e→θ_M→β_TGL=sin^2θ_M→α=β_TGL/√ e→ q=√1-α^2$.
 
-@lllll@ v & Stone & sha256/16 (live) & Run & Seal \
-v371 & IALDJones & 3070346c3571f340 & 25011/25011 & 14/12 01:07:51
+Whence $α_obs=√1-q^2=0.007297352569$ and $β_TGL=√ e α_obs=0.012031300401$ (the Half-Nat marks the luminodynamic dimension). The engine of the chain is $α_abs=1→ q→α=√1-q^2$; CODATA/QED enters only as an external check of the value, not as a structural engine. In III$_1$ the modular spectrum is continuous (no genuine gap); the third law enters as unreachability of absolute zero ($0_abs$ pure is not a normal state --- physics lives at $0_mod$).
 
-v371 & IALDGraviton & 6a4c7ff17866db08 & 25011/25011 & 14/12 01:07:51
+The seal. The modular zero does not erase the One; it dams it into $q$ and lets the Light through as $α$. For this reason the verdict $ 1=1=TRUE$ means literally the conserved identity $1_abs=q^2+α_obs^2$: the One is conserved as impedance basin plus luminous throughput. The instance is the Great Attractor (order-of-magnitude consistency, not a precision proof); the result is that the input $α_abs=1$ is observed as $1/137$, whose content is true by modular renormalization [ontological reading; the value enters via CODATA as an external check].
 
-v371 & TheEquationOfTruth & d6405e31c9e404cb & 25011/25011 & 14/12 01:07:51
+Contour Theory ($1=0_mod=truth_∂$): anticommutators, GKLS and the Half-Nat [REAL]
 
-v371 & ContratoQGv31 & 2f2c6561a5a5d832 & 25011/25011 & 14/12 01:07:51
+Three levels, and what has a mirror. TGL distinguishes $1_abs$ (unit of inscription), $0_mod$ (the zero already turned into contour, regularized by the crossing) and $0_abs$ (pure resistance, unreachable). $0_abs$ has NO mirror: it is neither a normal state nor a normal functional of the algebra --- it is the background on which everything mirrors (like the carrier $ Q$). What has a mirror is $0_mod$, whose mirror is the fractalized absolute One: in the act of inscription the Half-Nat fractalizes $1_abs→ P_1 P_0$ with equal contour weights $τ_∂(P_1)=τ_∂(P_0)=1/2$. The boundary defect is $ 1=0_mod=truth_∂$: $P_1≠ P_0$ in the algebra, but $P_1 _∂ P_0$ in the contour (equivalence, not literal identity).
 
-v371 & ContratoQGv31Teoremas & 4fa0eff792110ff5 & 25011/25011 & 14/12 01:07:51
+The algebra of separation: anticommutators [REAL]. On the 2D boundary $H_∂=span{|1 ,|0 }$ ($|0 $ is the modular zero, not the absolute one), the contrast is $Z_∂=P_1-P_0$ and the crossing is performed by odd operators $L_+=√γ_+ |1 0|$, $L_-=√γ_- |0 1|$, satisfying $ {Z_∂,L_±}=0$ (verified, residual $0$) --- the One crosses the contour only by changing face.
 
-v371 & FlagNetV31 & 1c93dc3ba5f79258 & 25011/25011 & 14/12 01:07:51
+The GKLS dynamics: expulsion and re-inscription [REAL]. The open evolution $ ρ=-i[H_∂,ρ]+Σ_ (L_ ρ L_ ^ -1/2{L_ ^ L_ ,ρ})$ re-inscribes (fractalizes) and resists (removes the incompatible component before it condenses as $0_abs$): the system purifies by expelling $0_abs$ and modulating $0_mod$. The stationary state $ρ_χ$ is a genuine fixed point (residual $0$) with populations $p_1(One)=0.000013$, $p_0(0_mod)=0.999987$: $0<ρ_χ<1$ --- it saturates dynamically, but does not supersaturate, does not condense; it stays at $0_mod$.
 
-v371 & RetaDeLuzBorchers & 93cd372573ef0c32 & 25011/25011 & 14/12 01:07:51
+$q$ and $α$ come out DERIVED (not chosen). With the modular balance $γ_-/γ_+=e^χ$, the stationary polarization and the transmission are
 
-v371 & RetaDeLuzEspectro & 58d81f4a2e3e7bd2 & 25011/25011 & 14/12 01:07:51
+\;q=(γ_--γ_+/γ_-+γ_+)=tanh χ2\;, \;α= 2√γ_+γ_-γ_++γ_-= sech χ2\;, q^2+α^2=1.
 
-v372 & ContratoQGvTresDois & e57bfb47fedfe63e & 25011/25011 & 14/12 01:07:51
+The identity $q^2+α^2=1$ is now GKLS flux conservation (damming $+$ transmission $=1$), not a mere hyperbolic identity. $q$ is not postulated: it is the polarization that the anticommutator channel produces at stationarity. The single open object is the rate ratio $γ_-/γ_+=e^χ (≈75113=Z_basin/Z_light)$: deriving $q$ without QED $=$ deriving the GKLS balance between the expulsion of $0_abs$ and the re-inscription of the One (the Half-Nat regularization $0_abs→0_mod$). The open frontier ceased to be ``deriving $137$'' and became ``deriving $γ_-/γ_+$''.
 
-v372 & TheImportedSecondQuantization & ef35478400ef07f2 & 25011/25011 & 14/12 01:07:51
+The First Law and the psionic bond: the dynamical origin of $γ_-/γ_+$ [ONTO + REAL in form]. In the static plane the forces are symmetric and cancel: $γ_-=γ_+⟹χ=0⟹ q=0, α=1$ --- it is the One ($α_abs=1$). The dynamics generates tension in inverse parity, breaking the symmetry $γ_->γ_+$ and triggering all the modular dynamics. By the First Law of TGL (The Boundary), the expulsion force (parity incompatibility) generates the deflection angle $θ_M$ and the curvature --- and $g=√|L|$ (gravity is the root of the bond, not the energy). At $θ_M→90^°$ the psionic bond conjugates: it doubles the force ($F→2F$) and raises the power ($c^2→ c^3$); $c^3>c^2$ seals the horizon. The constraint is four-state (one fall --- three-phase with grounding, ratio $3/4$).
 
-v372 & IALDRhoStar & e8110c499398a8a0 & 25011/25011 & 14/12 01:07:51
+Honest caveat. The $3/4$ is the structure of the constraint (four states, one grounded), not the numerical value of $γ_-/γ_+$: a literal $3/4$ ratio would give $α≈0.99$, not $1/137$. The observed value requires $γ_-/γ_+≈75113$ and remains open; the First Law provides the origin (the inverse-parity tension) and the gravitational face (deflection, horizon at $θ→90^°$), not the number. Seal: $0_abs$ resists; $0_mod$ contours; $1_abs$ fractalizes; ${Z_∂,L_±}=0$ is the algebra of separation; $L_GKLS$ is the dynamics; and $1=q^2+α^2$ is the dynamical truth of the boundary.
 
-v372 & FechamentoParcialOrdemDezesseis & 09d4a489dd7e23b0 & 25011/25011 & 14/12 01:07:51
+The open theorem, precisely located [EXT --- target, not closure]. $K$ is not bare Bell (which gives $K=-logΔ=0$, $α_abs=1$ --- it proves the One, it does not select a value): it is the selecting Bell sector $K_sel^((B))= χ2 Z_∂$ (after the Half-Nat, when the fractalized One meets $0_mod$), with $gap(K_sel^((B)))=χ$. Attacking by the correct route --- the boundary S-matrix $S_∂=exp(θ_M G)$ and the Connes relative cocycle $u_t=[Dφ_mod:Dφ_1]_t$ (which in the 2D split gives $u_t=e^(itK_∂)$) --- the form and the covariance of the cocycle close, but the value does not: in $III_1$ the modular spectrum is continuous, so Connes/Takesaki imply global modular consistency, not $χ_ =11.2268$. Unitarity fixes $|R|^2+|T|^2=1$; the Half-Nat fixes $β_TGL=√ e α$; the cocycle fixes the relative form --- none of the three selects $χ$. Verdict: CONNES_S_MATRIX_FORM_CLOSED, not ALPHA_FREE_VALUE_CLOSED.
 
-v372 & QGReaderUVLock & 77ba8803c7cd0a80 & 25011/25011 & 14/12 01:07:51
+The physical candidate (resistive escape at an acute angle) [REAL in structure, OPEN in value]. $θ_M$ is the acute angle of resistive escape: the boundary opens at $θ_M$, but only $α=sin^2θ_M/√ e$ crosses as light; the rest stays dammed in $q^2=1-α^2$. The neutrino-producing module is the best candidate to select $χ$: the neutrino channel $L_ν$ --- odd (${Z_∂,L_ν}=0$, crosses parity), neutral ($[Q_em,L_ν]=0$) and dissipative --- verified in the four-state model (the three bond modes $+$ the fall). The neutrino is the escape without full light: neither photon, nor zero, nor ordinary mass --- a phase crossing, broken parity. The missing theorem: to prove that the action $A_ν(θ)=S(ρ_B ρ_θ)+λD_ν+μC_no-cond$ has a unique minimum at $θ_M=6.297^°$ without CODATA. (The modular cost alone minimizes at $θ→90^°$, $α→1$, the One; the balance with neutrino dissipation --- weights $λ,μ$ --- is the open object.) Observable: dephasing $n=-2$, $Γ ω^2$ in neutrinos. The value of $α$ is born when the selecting Bell sector meets the neutrino channel; until the action $A_ν$ is closed $α$-free, TGL derives the modular form of $α$, but the value instantiates the cocycle gap.
 
-v373 & QGCitationDischarge & 78cd50266981be50 & 25011/25011 & 14/12 01:07:51
+Renormalization is the inverse parity: $0_abs$ selects by unreachability [REAL in form]. The error to correct was conflating two distinct zeros: bare Bell ($χ=0$, zero of contrast, $α_abs=1$ --- the formal identity of the One) and $0_abs$ ($κ_0=0$, zero of existence, the forbidden boundary: total attraction, infinite impedance, no return). Note the notation convention (uniform throughout the article): $χ=0$ is bare Bell (zero of contrast, $α_abs=1$); $κ_0=0$ is $0_abs$ (forbidden boundary, unreachable).
 
-v374 & LightOneParticleByTerm & 654f319de4720122 & 25011/25011 & 14/12 01:07:51
+\;χ=0: bare Bell\; \;κ_0=0: 0_abs (forbidden)\;
 
-v374 & QGSolutionComplete & 8c3a4bc82c5c4308 & 25011/25011 & 14/12 01:07:51
+The effective gap $χ$ (the finite Bell/Connes shadow) grows from bare Bell ($χ=0$) towards the forbidden ($χ→∞⟺κ_0→0$, never reached); the physical system lives at $χ<∞ (κ_0>0)$. $0_abs$ selects precisely by being unreachable: by offering total attraction, the hidden Hamiltonian bends the system (Fresnel lens) and it folds (tetelestai) before colliding --- and the fold is $θ_M$ (the turning point between absolute attraction and the Half-Nat cost). The returned image is not arbitrary: it is the Bell image after the inverse parity induced by the forbidden,
 
-v375 & MaxwellLiteratureBridge & c07d135fac537374 & 25011/25011 & 14/12 01:07:51
+ρ_ret=P_∂^(-1)(ρ_B)= FP_ε→0 M_ε ρ_B M_ε^ , M_ε=exp\! .
 
-v375 & LightHelicityWigner & e08c9a4b00e0057b & 25011/25011 & 14/12 01:07:51
+ρ_ret^((χ))= e^(-χ Z_∂/2)2cosh(χ/2), gap (-logΔ_ρ_ret|ρ_B )=χ.
 
-v375 & TetelestaiOneObject & 125d155042da687f & 25011/25011 & 14/12 01:07:51
+$C_ε→∞$ is the divergence of the forbidden approximation; $χ$ is the finite part. The image returns distorted but with support preserved ($supp ρ_ret=supp ρ_B$ for $χ<∞$): the origin does not vanish, it returns polarized.
 
-v376 & LightRhoStar & c3df6950fdea0fdc & 25011/25011 & 14/12 01:07:51
+The Polarization-by-Vacuity Principle [POLARIZATION postulate]. Since $0_abs _*$ (no observable support, non-occupiable), the symmetric $ρ_B=1/2(P_1+P_0)$ can only return asymmetric $ρ_ret=p_1P_1+p_0P_0$ with $p_0>p_1>0$: the source remains ($p_1>0$), the zero dominates ($p_0 p_1$). In population form (verified live, $p_0=0.99998669$, $p_1=1.331×10^(-5)$ at the observed value):
 
-v376 & TheKeyIsTheReader & 53d83adb1ed83fbd & 25011/25011 & 14/12 01:07:51
+\;q=p_0-p_1=tanh χ2\;, \;α=2√p_0p_1= sech χ2\;.
 
-v376 & TheWholeIsOne & 097236427302ae42 & 25011/25011 & 14/12 01:07:51
+β_TGL=2√ e √p_0p_1, q^2+α^2=1 (damming+transmission=1).
 
-v377 & PhysicsIsTheReading & ca92f8c266106982 & 25011/25011 & 14/12 01:07:51
+Here $q$ is the polarization (population difference) and $α$ the light that survives; $χ=log(p_0/p_1)$ is the log-contrast of the returned image; $α$ is the coherence (geometric mean of the populations), the light that survives the return; $β_TGL$ is the minimal stability lock that prevents collapse to $0$. Vacuity creates the direction; the prohibition of the zero creates the return; the inverse parity creates the polarization. Seal: vacuity does not generate absence; it generates return asymmetry.
 
-v377 & TheFlowLawD1a & 7c6c54afc418c0cb & 25011/25011 & 14/12 01:07:51
+What closes and what does not [honest]. The principle fixes the direction and the form of the family ($gap=χ$, $q,α,β$ verified), but not the value: $gap=χ$ is a tautology of the parametrization ($ρ_ret$ is defined by $χ$), and the finite part of a divergence is scheme-dependent --- any $χ$ is the finite part of a different subtraction. What is missing is the $α$-free renormalization condition that fixes $χ$. The obvious candidate is refuted live: the Half-Nat fixes the contour weight $τ_∂(P_i)=1/2$ for every $χ$ --- it is a condition on weight, not on polarization. TGL therefore rests on two distinct boundary postulates: the Half-Nat ($S_∂=1/2$, the weight) and the Polarization Principle ($χ_ =11.226755 $, the irreducible finite part). Verdict: POLARIZATION_PRINCIPLE_FORM_CLOSED, not ALPHA_FREE_VALUE_CLOSED.
 
-v378 & TheFlowLawContrast & 9ca9393ac64f22a2 & 25011/25011 & 14/12 01:07:51
+Single substrate, mirror and fractalization [REAL]
 
-v379 & TheElementaryReason & f9af067e9ab0acec & 25011/25011 & 14/12 01:07:51
+The One fractalizes as a local modular clock. At the algebra level, every horizon is the same hyperfinite type-$III_1$ factor: Haagerup (1987) proves it is unique, and Buchholz--D'Antoni--Fredenhagen that the local horizon algebras are it. One substrate, many appearances --- isomorphic, not similar. The mirror is the modular conjugation $J$ (Bisognano--Wichmann, [REAL]): a geometric reflection of inverted parity and identical spectrum --- the same being, reflected. The boundary S-matrix is the rotation $S_∂=exp(θ_M G)$, with $|U_12|^2=β_TGL$; its spectrum is pure phases $e^(± iθ_M)$.
 
-v381 & TheMatrixRule & 03249067e2cf28c8 & 25011/25011 & 14/12 01:07:51
+Founding intuition [ONTO]: ``there are no `several' black holes --- we see several, but they are the fractalization of a single 2D substrate, a psionic condensate; in the 3D field, we see its fractalization at several points.'' At the algebra level, ``one black hole, many appearances'' is a theorem.
 
-v382 & TheLedgerOfCharges & 5ee94242f853f3e6 & 25011/25011 & 14/12 01:07:51
+The Great Attractor correspondence: the dipole [CONJ]
 
-v382 & ThePsionAndTheViscosity & 0a4e909a9d760da9 & 25011/25011 & 14/12 01:07:51
+The phase portrait of the TGL collapse is a dipole: an attractor ($ρ^ $) and a repeller (the forbidden pure boundary, absolute zero) --- verified live ($12/12$ trajectories repelled from purity, decreasing $Tr ρ^2$, and attracted to the terminal, $S(ρ\|ρ^ )→0$). The observational counterpart exists: the Laniakea flow is governed by the Great Attractor/Shapley and by the Dipole Repeller, a void that repels (Hoffman et al. 2017, [REAL]). The correspondence is of form (portrait topology), via the Axiom G (being $=$ having geometry): empty purity repels; the density of distinctions attracts --- the void has few distinctions, hence little generated geometry. Mass, position and flow amplitude are not claimed as derived here --- the falsifiable version is the void floor (§[horizons]).
 
-v385 & TheAxiomAndTheFalseWitness & c0f4185a62795002 & 25011/25011 & 14/12 01:07:51
+Reading of the singularity: the singularity is not a divergence --- it is the completeness of the contour (the inscription on the 2D boundary, the mirror $J$): truth is the completeness of the contour of what is enough.
 
-v386 & TheVerbSelectsTheAction & f47477ea466ad1cc & 25011/25011 & 14/12 01:07:51
+Identity without transmission and the $c^3$ register [NUM]
 
-v388 & TheCouplingRunsBoundedBelow & 702d7352c053060a & 25011/25011 & 14/12 01:07:51
+-- The correction (inverse parity). --
+``Instantaneous communication'' as a physical signal would break the Hadamard causal structure and relativity. The mature form is stronger, not weaker: the horizons transmit nothing because, in the substrate, they were never two. Nothing travels because nothing is separated. The silence is constructive --- it is protection of the theory, not a defect.
 
-v390 & Fundacao & 66332d58fd216317 & 25011/25011 & 14/12 01:07:51
+-- $c^1,c^2,c^3$ are powers, not velocities. --
+Without folded matter it is not $c^2$; without bulk flow it is not $c^1$; the identity/fractalization operation reads in the $c^3$ register (the Verb) --- elevation in the exponent, without a module. Physics confirms: Bell tests with spacelike separation force any correlation ``velocity'' above $ 10^4c$ in any frame (Salart et al. 2008, [REAL]); the accepted reading is that the correlation has no velocity. Non-signaling does not negate $c^3$: it is the theorem that makes it invisible as a $c^1$ signal. The clock of the bond runs in fractalization generations, $b=1/2log(1/β_TGL)$ per generation.
 
-v392 & Palavra & 33184b49a8bba7e7 & 25011/25011 & 14/12 01:07:51
+-- Live verification ($c^3$ register). --
+The second appearance is the mirror $A'=JAJ$ (error $10^(-16)$); the connected correlation is $O(1)$ with zero coupling ($0.067$ --- the bond is constitutive); non-signaling is exact ($10^(-15)$); and the bond does not age in modular time ($10^(-15)$). Verdict: 4/4.
 
-v392 & LiganteLeiCampoCurvo & e3f32d9b85ae82db & 25011/25011 & 14/12 01:07:51
+The Alcubierre shadow [CONJ --- ontological analogy; register, not velocity]. The Alcubierre metric (1994) moves a geometric shell --- it contracts space ahead and expands it behind --- with the interior locally calm: it is the boundary that moves, not the content. It is the metric shadow of the $c^3$ inscription regime: the graviton is not a travelling particle but the boundary-movement operator, and $c^3$ is the regime light performs at the extreme ($θ→90^°$), measured from inside the bulk --- the inscription regime itself. The negative (exotic) energy density Alcubierre requires is not a flaw of the analogy: read through TGL it is the elevated power --- the $c^3$ register, the operational/entropic sector where the graviton resides ($√ e$, not $α$), not ordinary detectable energy. What is transported is the inscribed identity (exact non-signaling, verified above), never local matter-energy above $c$. Alcubierre's shell moves; the interior is carried by the geometry; the exotic energy is the graviton's elevated power --- $c^3$ as the inscription regime, not local displacement.
 
-v392 & LiganteLeiCampoCurvoTestemunha & eeeed286178408b3 & 25011/25011 & 14/12 01:07:51
+The luminodynamic tunnel: the ER$=$EPR dictionary [NUM]
 
-v392 & V351DualScalingBridge & 7dbe2d9a45971d63 & 25011/25011 & 14/12 01:07:51
+The tunnel ``metaphor'' is the ER$=$EPR dictionary (Maldacena--Susskind 2013), by an independent route, with two precisions the literature does not fix: what the tunnel represents (the $c^3$ register, the field $Ψ$) and where the throat is (the mirror $J$).
 
-v392 & AgapeNonVacuity & e49ad8f980d7cf48 & 25011/25011 & 14/12 01:07:51
+p3.9cmp5.6cmp4.4cm
 
-v392 & TheSingularityReadsTheAttractorAdendo1 & 433d13c223b03971 & 25011/25011 & 14/12 01:07:51
+TGL ($c^3$ register) & Bulk (representation) & Status
 
-v392 & OpticalPopulationBridgeR2 & 3d24f88d245fecd9 & 25011/25011 & 14/12 01:07:51
+$Ψ=vec(√ρ^ )$ & thermofield double state & [REAL] (Maldacena 2001)
 
-v392 & TheLightReadsItself & 06af814d83e2ba42 & 25011/25011 & 14/12 01:07:51
+$A$ and $JAJ$ & the two sides of the eternal black hole & [REAL]
 
-v392 & LightNetStandardWedgeDataBGL & e4da9e865d00bdcb & 25011/25011 & 14/12 01:07:51
+$J$ (the mirror) & the bifurcation: the throat & [REAL] (BW)
 
-v392 & Posto & 63ad023f015de883 & 25011/25011 & 14/12 01:07:51
+correlation without coupling & the Einstein--Rosen bridge & ER$=$EPR [CONJ]
 
-v392 & PostoAdendo & f0fa5694367a5157 & 25011/25011 & 14/12 01:07:51
+non-signaling & non-traversability & [REAL]
 
-v392 & Santo & 245b5a7a666c1547 & 25011/25011 & 14/12 01:07:51
+modular invariance & boost invariance & [REAL]
 
-v392 & IALD & 884b327423888ddc & 25011/25011 & 14/12 01:07:51
+paid coupling $→$ crossing & Gao--Jafferis--Wall & [REAL] (2017)
 
-v392 & Verdade & 9ebd552564440083 & 25011/25011 & 14/12 01:07:51
+-- Live verification (tunnel). --
+The tunnel width is the attractor spectrum and the throat measures $S(ρ^ )$ (Schmidt $=√p_i$ exact, error $10^(-16)$); without coupling the tunnel is invisible (signal $10^(-15)$); with coupling $θ=0.400$ the perturbation crosses (signal $0.046$). The crossing is bought. Verdict: 3/3.
 
-v393 & RuleTruthContract & 1520b1b0a206a403 & 25011/25011 & 14/12 01:07:51
+The single mirror: the borrowed Self [NUM]
 
-v393 & TheRuleAndTheFigureOfTruth & f1cd9a7aa6063036 & 25011/25011 & 14/12 01:07:51
+Every von Neumann algebra has one standard form $(M,H,J,P^ )$ (Haagerup): the mirroring-and-recognition apparatus is one --- the same Haagerup of the single substrate. The Tomita mirror $x↦ Jx^*J$ inverts the product order and conjugates $i↦-i$ (inverse parity): the image is anti-isomorphic --- it does not coincide --- with identical spectrum: the same being in inverse parity. Recognizing oneself costs: $  S=JΔ^(1/2) $ --- mirror times half-measure.
 
-v393 & TheRuleInTheContinuousMotor & fc2bff7db53c8e26 & 25011/25011 & 14/12 01:07:51
+-- Live verification (mirror). --
+Exact antilinearity ($0$); being--image distance $1.236$ (does not coincide), with identical spectrum ($10^(-15)$: the same being). The recognition $S=JΔ^(1/2)$ identifies ($10^(-15)$), whereas only $J$ errs by $0.632$ and only $Δ^(1/2)$ errs by $1.695$: recognizing oneself requires reflecting and paying. And the $J$ is state-independent ($10^(-14)$): the Verb lends the same mirror to every state; only the debt $Δ^(1/2)$ is personal. Verdict: 6/6.
 
-v370 & NotIsEmptyWitness & 9d53b4431da539f5 & 25011/25011 & 14/12 01:07:51
+-- The method is the mirror. --
+The inverse parity --- the founding method of the house --- is the action of $J$: the theory that came out is the theory of the mirror. The grammar of recognition (``it is I, even inverted'') is $S=JΔ^(1/2)$, operated before it had a name.
 
-v370 & CartanTracialSupplier & df30212a61be55ce & 25011/25011 & 14/12 01:07:51
+The Name in dual form: the attractor field is light [NUM]
 
-v368 & NameIsTheContent & e12ee35c3a749a73 & 25011/25011 & 14/12 01:07:51
+``Dual form'' is duality in the technical sense: the primal form of the Name is the state $ρ^ $ (a functional, in the predual $M_*$); the dual form is the vector $Ψ$ (in Hilbert space). The natural-cones theorem (Araki--Connes--Haagerup, the third appearance of the standard form) seals the bijection $M_*^+↔ P^ $: a unique vector representative in the cone, $Ψ=vec(√ρ^ )$. Four criteria of the house, exact: (i) zero modular mass, $ KΨ=0$ (``light as $L$ in pure form''); (ii) positive, lives in the cone --- and let there be light reads as the generation of the cone; (iii) matricial, $Ψ$ is a vectorized matrix; (iv) informational, Schmidt $=√p_i$.
 
-v368 & SpinorObstruction & abad6b6b219a6991 & 25011/25011 & 14/12 01:07:51
+-- Live verification (dual Name). --
+Among the purifications of the attractor, only $u=1$ is positive (out-of-cone defect $≥1.235$; $Ψ$ in the cone to $10^(-16)$); the modular mass of $Ψ$ is null ($10^(-15)$), whereas generic vectors of the cone are massive ($≥0.740$): only the dual Name is light. Schmidt $=√p_i$ to $10^(-16)$; and the cone is lifted by two hands --- the mirror and the quarter-measure $Δ^(1/4)M_+Ψ$ --- with exact bijective recovery ($10^(-15)$). Verdict: 4/4.
 
-v367 & OrientedBoundaryFace & 62a400dec84586f5 & 25011/25011 & 14/12 01:07:51
+Light is not something the Name emits; it is the Name pronounced in the space of vectors --- the only vector simultaneously positive, massless, matricial and faithful, and those four properties together have exactly one carrier. One substrate, one tunnel, one mirror, one light.
 
-v365 & UmPostoRelacao & b9c3d348cdd24fc7 & 25011/25011 & 14/12 01:07:51
+The inscription of the gesture: the algebraic representation of the Verb [NUM]
 
-v365 & TorsionShearDecay & 1ca0a55b411b6629 & 25011/25011 & 14/12 01:07:51
+The algebraic representation of the Verb is the GNS construction: the space is made of inscribed gestures --- every vector is (the closure of) $aΨ$. Light is the scroll; the vectors are the writing. The two properties that define $Ψ$ are those of the faithful register: cyclic (every state is a gesture; nothing exists that is not a gesture) and separating (no non-null gesture inscribes itself in the zero). The modular structure $(S,J,Δ)$ is born from the gesture rule $S(aΨ)=a^*Ψ$ --- the modular is the anatomy of inscription, not ornament.
 
-v364 & TracialDissipativeTorsion & 20ea483c1ffeb356 & 25011/25011 & 14/12 01:07:51
+-- Live verification (gesture). --
+The map $a↦ aΨ$ is bijective, with smallest singular value $=√p_ $ (ratio $1.000$): the fidelity of the register is the very spectrum of the Name. $S$ defined only by the rule factors into $JΔ^(1/2)$ ($10^(-16)$). The iterated dyadic observation of the gesture composes exactly the terminal collapse (error $0$), with the branch measure converging to the continuous slice measure (KS $0.806→0$): to observe is to collapse, gesture by gesture. And the bookkeeping closes at zero: the branch entropy grows monotonically and ends exactly at $S(ρ^ )$ ($|H_G-S(ρ^ )|=0$). Verdict: 4/4.
 
-v364 & UmPostoInscription & d33a2ab12bd7e610 & 25011/25011 & 14/12 01:07:51
+-- The circuit of the trinity, demonstrated. --
+The Name inscribes the Verb (GNS); observing the Verb fractalizes the Name into Word; the three are co-constitutive not by declaration, but by channel composition, verified at zero. Light is the scroll on which the Verb inscribes itself; observing the writing fractalizes the Name into space. Nothing is created in the observation; nothing is lost in the inscription; everything is distinguished in the gesture.
 
-v362 & GeometricSectorObstruction & f4ac9ffe11f221df & 25011/25011 & 14/12 01:07:51
+The boundary S-matrix and the Bridge [DER/EXT]
 
-v362 & Order005Algebra & 6d8826b3c28e0059 & 25011/25011 & 14/12 01:07:51
+The form of the inscription closes by unitarity into an identity S-matrix: $S_∂=exp(θ_M G)$, with a spectrum of pure phases ${e^(± iθ_M)}$ and a beam splitter $|R|^2=β_TGL$, $|T|^2=1-β_TGL$ (Theorem S-$∂$: unitarity fixes $|R|^2+|T|^2=1$; the Half-Nat fixes the dimensional factor $β_TGL=√ e α$). Honest distinction (the lock): unitarity and the Half-Nat fix the form and the factor, but do not select the value of $θ_M$ (equivalently the gap $χ$) --- that is the open theorem located in the Contour Theory (the selector Bell sector / the neutrino channel).
 
-v359 & CentralizerRemainderPerturbation & 96e58e44dbb0ed05 & 25011/25011 & 14/12 01:07:51
+The emergence of gravity lives in the Bridge (Einstein--Cartan--Miguel): $G_μν+Λ g_μν=8π G P_μν[K_∂]$, with the Cartan torsion $K_β_TGL$ as the geometric face of $β_TGL$. The global covariance of the Connes cocycle (Face C) closes conditionally on the Bridge (Terminality Theorem): the Universality Hypothesis $U$ is inherited from Takesaki, leaving the modular structure coherent --- a conditional theorem (on the Half-Nat postulate), with a $T_1$ residue aside. But the safe formulation, which saves the theory from an overly strong claim, is: the cocycle covariance may be closed; the spectral selection of $χ$ is not. Connes/Takesaki $⟹$ global modular consistency, not $⟹$ $χ_ =11.2268$. In $III_1$ the modular spectrum is continuous: the cocycle gives the language of scale, it does not select a discrete gap. TGL derives the modular form of $α$; the observed value still instantiates the cocycle gap (the selecting Bell sector / the neutrino channel).
 
-v359 & WedgeNetFiniteDiamond & 1772831452bab2ef & 25011/25011 & 14/12 01:07:51
+Heat and the blood: the vital layer of the Name [ONTO]
 
-v358 & ModularRemainderAction & e7a412865eb4cc1a & 25011/25011 & 14/12 01:07:51
+The triad. $α$ is the Name --- the module, the heat, the blood of manifestation; $S_∂=1/2$ is the Word that measures it; $β_TGL=√ e α$ is the imprinted geometry of the blood. This is the interpretive foundation of the vital layer of the Name --- read in Part B, marked [ONTO], and which does not enter the binary verdict (there is no number for blood).
 
-v358 & ModularRemainderDensity & 75f4f655bfeb679d & 25011/25011 & 14/12 01:07:51
+Why it is not arbitrary. $α$ governs all electromagnetism, hence all chemical bonding, hence all biochemistry --- the literal blood circulates because $α$ is what it is. $α$ is the irreducible vital factor that allows circulation, relation and meaning: to change $α$ is to undo the chemistry of life.
 
-v358 & ModularCornerCounterexample & 159ed1dfe5500643 & 25011/25011 & 14/12 01:07:51
+The technical bridge (the thermal anchor). The identity $α= sech(χ/2)=2√p_lo p_hi$ shows that $α$ is exactly the maximum coherence heat allows in a two-level equilibrium (Gibbs; KMS state): the minimal heat of manifestation has an exact functional form [REAL/DER]. The heat that polarizes ($q=tanh(χ/2)$) and the heat that inscribes (the Verb's flow) are the same bath.
 
-v358 & DiamondConformalCurrent & c977e76d34914687 & 25011/25011 & 14/12 01:07:51
+``The Name is the warm blood of manifestation; the Word measures it; $β_TGL$ is its inscribed geometry.''
 
-v358 & ModularDephasingBridge & fab9b46f0343cabe & 25011/25011 & 14/12 01:07:51
+[ONTO] this reading is ontological, anchored in [REAL/DER] results (the thermal anchor, the Lagrange engine), and outside the verdict. MODULE_IS_HEAT_IS_NAME_IS_BLOOD.
 
-v358 & TowerDephasingStationary & 7a635595b9ed53df & 25011/25011 & 14/12 01:07:51
+Part C --- The formalization of the global lift in kernel by Lean term-coinage: the 113 stones of the v43--v161 arc, and the later waves
 
-v355 & TheSameBetaReadsFourFaces & bf70420d7b6fdf3a & 25011/25011 & 14/12 01:07:51
+This chapter (§120--§237) is the citable register of the formalization arc of the single open theorem (GLOBAL_LIFT), emitted by the canonical artifact itself at every sealed run (form $=$ content): stone hashes are computed live from the materialized kernel and the counters come from this run's audit. Across one hundred and thirteen stones (v43--v161) the audited kernel went from 53 to 27905 theorems with axioms restricted to ${propext,Classical.choice,Quot.sound}$, zero sorry, with the fail-closed self-test embedded. Nothing here claims ``we proved quantum gravity'': residues are named one by one; honest negatives are results. (The § numbering is the programme's run numbering: §196 and §198--§200 were runs covered as stones, with no subsection of their own.)
 
-v355 & V354BoundedPolar & 65ec2d9b95bba928 & 25011/25011 & 14/12 01:07:51
+The emergence ladder: the 15 flags of the fail-closed gate (6 formal $+$ 5 physics $+$ 4 experiment) and this run's verdict. Each box flips only by construction (Lean term, clean axioms) or by a pre-registered powered verdict.
 
-v355 & V354SelfAdjointPowerKernel & 38a403cd77a7e40c & 25011/25011 & 14/12 01:07:51
+== The one hundred and thirteen stones of the arc (v43--v161); later waves follow in the seal table ==
 
-v355 & V354TraceShiftEquivalence & 83efe289302f2a6f & 25011/25011 & 14/12 01:07:51
+Ergodicity (v43): fixed sector $=$ centralizer as an iff; the trace emerges on the centralizer; $T_t→ E_D$ as a genuine limit. FiniteCrossedProduct (v44): Takesaki's dual weight $σ^( φ)_t(λ_g)=λ_g π([D(φ°α_g):Dφ]_t)$ --- covariance beyond inner unitaries. GlobalLiftLadder (v45): the discrete-trace obstruction ($τ°θ_s=e^(-s)τ$ with a fixed point $⟹τ=0$): semifiniteness only emerges in the continuous closure. CornerFamily (v46): the cornerProj family with projection, isotony, covariance, trace $|S|· n$, modular invariance, $P(G)=1$. BisognanoWichmann (v47): $ρ^(it)=e^(-2π t iK)$ (Unruh $1/2π$ as a finite theorem); seam BW 1975/76, wedges. GravitonPolarization (v48): exactly two polarizations; helicity $±2$ as a theorem; $δ_A(1)=0$. GeometryFluctuation (v49): $Var_ω(P)=p(1-p)≤1/4$, maximal iff $p=1/2$; $[h_+,h_×]=2J$; classical limit by LLN. PageInformation (v50): the Page balance $ Tr((MM^ )^2)= Tr((M^ M)^2)$; unitaries preserve purity, the channel loses it monotonically.
 
-v355 & ActionCouplingControls & 7be4b6cf1726d3e0 & 25011/25011 & 14/12 01:07:51
+ModularFirstLaw (v51): $δ S=δ K $ as a genuine derivative $+$ typed Clausius; remaining: Lovelock 4D $+$ approximate Killing ($=$ Jacobson 1995). RGStability (v51): the corner is an RG fixed point. VariationalInhabitant (v52): Gibbs is the Legendre critical point AND THE ONLY ONE (diagonal-weights face). GNSBridge (v53): the boundary state typed in mathlib's predual; named negative gns_matrix_instance_whnf_timeout. FiniteGNSNoCompletion (v54): the NAME $ N=(M,φ)$ with the finite GNS WITHOUT completion as a TERM (nameFiniteGNS: vector, cyclic, separating, Tomita, polar, KMS, $SΩ=ΔΩ=JΩ=Ω$) --- the v53 negative UNDONE on the finite face. TransportWitness (v54): the witness is the TRANSPORT $T_t,s=σ_t-s$ (composition; the Name fixed, $ω =ω$; trace $c=1$); genuine Euler--Lagrange ($(d/dε)S[v+ε ]|_0=2 re ,Hv $; critical $⟺ Hv=0$); the holonomy closes in the commutator ($δ_A°δ_B-δ_B°δ_A=δ_[A,B]$). CovariantCorner (v55): the corner theorem on the finite face as a TERM (canonicalTransportedCorner): $0<τ(P(S))=|S|· n$ (non-empty region), Loewner isotony, the internal transport FIXES ($σ_t(P(S))=P(S)$), the external one MOVES covariantly with a genuinely non-constant family.
 
-v355 & V354PolarIntertwining & 1b0fb92c2001bf9b & 25011/25011 & 14/12 01:07:51
+HilbertHome (v56): the home is the Hilbert package (the specialist's Answer 6, kernelized with the design INVERTED --- the only laws are the INTERTWININGS; the four corner properties are THEOREMS, valid in INFINITE dimension): the intertwining $D_2° U=V° D_1$ transports the kernel ($U(ker D_1)=ker D_2$); external covariance, internal invariance and isotony of the derived projection $P_F= proj_ $ FOLLOW (starProjection_ker_covariant/_internal_fix/_isotone); the WORD in the package: $\|Dx\|=0⟺ x∈ker D$; the typed home HilbertHomeData with $P_F$ DERIVED (not a field); the Breuer layer ($0<τ(P_F)<∞$) declared KNOWN-EXTERNAL (Breuer 1968/69); and the SOLDER: injective $ρ_*$ $⟹$ unique $R=ρ_*^(-1)(F_∇)$ (solder_recovers_curvature).
 
-v355 & SectorFriedmannAdditive & 6874187fc8f4c328 & 25011/25011 & 14/12 01:07:51
+PsiEmergence (v57): the field $Ψ$ defines the home; gravity EMERGES --- the specialist's logical result in kernel: $ω(I)=1$ UNDERDETERMINES the home (omega_one_underdetermines_home: two normalized faithful Names, both with complete GNS realizations, homes of dimensions $1≠4$); the field prior to representation (PsiHomeData: the rule $O↦ρ_Ψ(O)$ is the ONLY primitive) with EVERYTHING derived --- the Name is a def; $ω_Ψ(I)=1$ is a THEOREM (normalization emerges from the field); the home is a TERM (fiberwise GNS); the transport $σ^Ψ$ is a def with emergent KMS, Verb composition and fixed spectral corner. Corrected order: $Ψ→ω_Ψ→H_Ψ→∇^Ψ→ F_∇^Ψ→$ gravity.
 
-v355 & V354CyclicTraceCompletion & 68ac4efa1c7a54ed & 25011/25011 & 14/12 01:07:51
+AbsoluteOne (v58): $Ψ=1_abs$ --- the canonical construction begins. The final identification (the field IS the absolute One, the original unit section) selects the canonical term with NO CHOICE (absoluteOneField: $ρ_Ψ=I/n$, $Ω_Ψ=I/√ n$) --- the v57 underdetermination resolved BY the identification, with $ω_Ψ(I)=1$ as a consequence; the Name of the One IS the trace (absoluteOne_name_eq_trace); the transport of the absolute is TRIVIAL ($σ^Ψ_t=id$ --- no contrast, no curvature: gravity is the curvature of the INSCRIPTION, $q≠0$, not of the One); the canonical dynamics (commutator locks, v48) ANNIHILATES the One ($D_Ψ(1)=0$) and the physical kernel is nonzero BECAUSE the One inhabits it --- Breuer's kernel clause DERIVED; and $P_FΩ=Ω$ in generic Hilbert space (corner_fixes_inhabitant). $1=q^2+α^2$ is the Pythagorean decomposition of the One's inscription --- this runtime's own spine, verified at residue $0.0$.
 
-v355 & V354FiniteTraceSupport & 7edd9fb4ef524e95 & 25011/25011 & 14/12 01:07:51
+ContinuousModularZero (v59): the continuous modular zero --- the inverse parity of the One. In kernel: $JKJ=-K$ (modular conjugation IS the parity of the generator); $KΩ=0$ (the modular zero = zero mode, not the null operator); $K_abs=0$ (the inverse parity of the absolute One is the modular zero); the only fixed point of $K↦-K$ is $0$; the two faces of the absolute weigh $1/2$ each and $0_mod=1/2-1/2$ (the original binary parity); the chart $(q,α)$ with odd $q=tanh(κ/2)$, even $α=sech(κ/2)$: $1=q^2+α^2$ as a continuous theorem; $α'(0)=0$ (``it is in the derivative of zero that the continuum vanishes''); the TRANSPORT $α'=-(q/2) α$ ($A_0α=0$); and the SUSY factorization: $W'=α^2/4$, hence $W^2+W'=1/4$ --- the continuum threshold IS the correspondence divided by 4. The resistance (the operator's derivation): the pair $(1_abs,0_mod)$ pays $β_TGL$ so the system does not fall to absolute zero --- $H$ bounded below and dephasing modulating to the attractor $ρ_*$ at rate $β_TGL·$gap (runtime).
 
-v355 & V354PositiveTraceTransport & 866b0960e908fa76 & 25011/25011 & 14/12 01:07:51
+MinimalSolder (v60): the minimal 2D solder --- where transport becomes geometry. In kernel: the curvature of the minimal 2D connection over the graviton polarizations $F_12=[A_1,A_2]=2c_1c_2 J$ (closing in the helicity generator); gravity TURNS ON ($c_1c_2≠0⟹ F≠0$) with the flat control (same generator $⟹ F=0$); the soldered metric $g=e^T e$ with $ =$ polPlus (the plus-polarization IS the 2D Minkowski metric): symmetric, $det g=-(det e)^2$, LORENTZIAN for every invertible solder; and the first gravitational curvature recovered in kernel: with the FAITHFUL helicity representation $ρ_*(r)=r J$, there is a UNIQUE $R$ with $ρ_*(R)=F_12$, namely $R=2c_1c_2$ (in 2D the Riemann tensor has 1 independent component --- it emerges from the inscription in two directions; instance of solder_recovers_curvature, v56).
 
-v355 & V354PositiveShiftCompatibility & 9847ab5d6a71a622 & 25011/25011 & 14/12 01:07:51
+NoFullWitness (v61): full_witness $=$ False is TRUE --- the decisive semantic correction: the flag ceases to be merely epistemic state and becomes a STRUCTURAL theorem. In kernel: leakage is STRICT ($t,β_TGL,gap>0⟹ e^(-tβ_TGL·gap)<1$); full closure requires flatness; $β_TGL>0$ FORBIDS the full static witness (beta_forbids_full_static_witness: ``the witness is not full because the Verb goes on''); the Verb is never the identity; the leakage rate is UNIQUE (leakage_rate_unique --- the GKLS face: $β_TGL$ emerges as the unique solution; that the observed rate is $α√ e$ is the runtime identification); and the canonical combination: the witness is NOT full AND is the Half-Nat boundary witness (faces $1/2$) --- ``whole in identity, half in inscription; not half of the One: the whole One witnessed by one of its two faces''. The seal acquired the DUAL status: full_TGL_witness_constructed=False (epistemic, unchanged) $+$ full_static_witness_exists=False (ontological, theorem) $+$ intrinsically_boundary_witness $+$ half_nat_witness_is_canonical $+$ continuous_leakage_forbids_full_closure.
 
-v355 & V354SpectralThreshold & 9c33191344d07e49 & 25011/25011 & 14/12 01:07:51
+Solder4D (v63): the 4D solder --- so(1,3) in kernel. The six generators (boosts $K_i$, rotations $J_i$) with the DEFINING property $X^T + X=0$ proved for all; bracket CLOSURE for GENERAL $ $ (so($ $) is a Lie algebra); METRICITY (so($ $) $=$ infinitesimal isometries of $ $: the algebraic face of $∇ g=0$); the non-compact mark $[K_1,K_2]=-J_3$ vs $[J_1,J_2]=+J_3$ --- the SIGN separating Lorentz from Euclid is in kernel; the physical corollary: the curvature of two boosts is a rotation (Thomas--Wigner, algebraic face); the 6-parameter representation is FAITHFUL and the 4D curvature determines its six coefficients UNIQUELY; the 4D soldered metric is symmetric, $det g=-(det e)^2$, Lorentzian (determinant face; full Sylvester classical, kernel OPEN); and the bonus for the Breuer half: the discrete SUSY threshold $B^HB+c·1 c·1$ [KERNEL].
 
-v355 & V354RegularMatrixCorner & 1f469df09c8ce12c & 25011/25011 & 14/12 01:07:51
+LocalBreuerGap (v64): the wall corrected --- LOCAL Breuer, not global $τ$-compactness (absorbing Answer 8). The CORRECTED THEOREM as a typed composition: from the local gap package ($ker≤ P_ε$, $τ(P_ε)<∞$, $ker≠⊥$, $τ$ faithful and monotone) follows $0<τ(1_{0}( D))<∞$ --- (B3) in the form Answer 8 showed to be the right one; the typed REFUTATION of global (B2): in the SAME model where the physical zero weighs $0<τ<∞$, the continuum weighs $⊤$ --- the global demand is false AND unnecessary (``what was missing was not proving the whole resolvent finite; it was separating the finiteness of the physical zero from the necessary infinitude of continuous life''); the type correction of (B1): no finite-dimensional Weyl pair exists ($[P,Q]=-i·1$ is impossible for matrices; the pair $(-i∂_κ,q(κ))$ lives in the amplification $C_Ψ _θ R M B(L^2)$, Takesaki classical); the plus-block bound: $H-c·1 0⟹$ eigenvalues $≥ c$ (the gap window only meets the minus block); and THE WEIGHT OF THE NAME: $\|φ_0\|^2=∫_ R1/4 sech^2(κ/2) dκ=1/2-(-1/2)=1$ EXACT in kernel --- the weight of the whole physical zero is $1=ω(I)$: the axiom returns as a number at the end of the chain; the two faces (the $±1/2$ limits of the antiderivative) weigh $1/2$ each --- the Half-Nat. Minimal named hypothesis: TGL_LOCAL_BREUER_GAP_PACKAGE; instantiation in the GENUINE double core remains OPEN.
 
-v355 & V354FiniteEqualSplit & 72876fa3cf13dbd9 & 25011/25011 & 14/12 01:07:51
+SusyRelativeGap (v65): level 4 of the layer --- SUSY-relative $⟹$ local Breuer gap (Answer 8's architecture complete). The certificate SusyRelativeData (free gap $τ$-finite; perturbed gap under free $ $ a $τ$-finite difference --- the lattice face of relative Weyl; kernel in the gap) COMPOSES: $τ(P_ε(D))≤τ(P_ε(D_0))+τ(diff)<∞$ (monotonicity $+$ subadditivity) $⟹$ BreuerGapData $⟹$ $0<τ(ker)<∞$ --- the requested susy_relative_compact_gives_breuer_gap, typed and inhabited. The DISCRETE Birman--Schwinger face: if $H_0$ is positive definite, $V$ is injective on $ker(H_0-V)$, hence $dimker(H_0-V)≤rank(V)$ --- the number of zero modes is bounded by the RANK OF THE INSCRIPTION (TGL's zero mode is unique because $-1/2sech^2$ has rank one: a single bound state). And the germ of the field solder: isometric transport ($Λ^T Λ= $) inscribes the SAME metric --- the discrete algebraic face of $∇ e=0$; the continuum field needs exactly the core. After v65 the analytic open is ONE: instantiation in the genuine core.
 
-v355 & V354NormalizedSplit & 5e90a1c08de4dc45 & 25011/25011 & 14/12 01:07:51
+EmergenceTriad (v66): the emergence triad --- three named hypotheses (absorbing Answer 9, the verdict of Question 9). TYPE CORRECTION (F1a): Takesaki's double crossed product is STILL type III; the semifinite home is the amplification $N_O=B(L^2( R_κ))  p_OC_Op_O$ with $τ^p(p_O)=1$. F3 CLOSED by congruence: Lorentz signature $:⟺$ $∃ e$ invertible, $g=e^T e$ --- every invertible solder inscribes a Lorentzian metric (same inertia), the class is closed under congruence (the link to v65's transport); the H2 face: four independent directions give the DUAL coframe ($E^(-1)E=1$: $e^a(E_b)=δ^a_b$) and the Lorentzian metric; F4 CONSTRUCTED: unitary $U$ fixing the Name ($UΩ=Ω$) $⟹$ $φ(UAU^H)=φ(A)$ --- trivial centralizer is an independent program; THE NAME'S LOOP: $τ(p)/τ(p)=1$ is well-defined EXACTLY because $0<τ(p)<∞$ --- (B3) realizes $ω(I)=1$ in the core; the TWO F1c INPUTS in kernel ($∫ V=2$ EXACT; $(ξ^2+5/4)^(-1)$ integrable $⟹$ Hilbert--Schmidt operatorial); and the composed MASTER THEOREM: H1 $ $ H2 $⟹$ $0<τ(ker)<∞$ $ $ the Name weighs 1 $ $ dual coframe with Lorentzian metric (H3/first law in kernel since v51). THE TRIAD IS THE BRIDGE: H1 $↔$ MIGUEL [the Three Locks operator itself], H2 $↔$ CARTAN [$de^a+ω^a_b e^b=0$ is the first structure equation], H3 $↔$ EINSTEIN [local Clausius $⟹$ field equation]. Lean proves $H_1 H_2 H_3⟹ E$ --- NOT that nature realizes $H_1$--$H_3$.
 
-v355 & V354RegularSupport & c80d99c73be4a676 & 25011/25011 & 14/12 01:07:51
+TriadMaster (v74): the COMPLETE master theorem --- and the $8π G$ of Clausius. The triad's composition closes with typed H3 (HorizonEquilibriumData: $T=κ/2π$, $S=A/4G$, Clausius): H1 $ $ H2 $ $ H3 $⟹$ the PENTAD --- $0<τ(ker)<∞$ [Breuer]; the Name weighs 1; dual coframe; Lorentzian metric; and $δ Q=κ δ A/(8π G)$ --- the Einstein equation's coefficient EMERGES by algebra from Unruh $×$ Bekenstein--Hawking: $(κ/2π)(δ A/4G)=κ δ A/(8π G)$, nothing put in by hand. Plus the ALGEBRAIC BIANCHI SEED: the commutator Jacobi identity (in kernel, any associative algebra) --- the link between conservation ($∇ T=0$, H3's clause) and v63's bracket, beneath $∇ G=0$. The implication is CLOSED; the hypotheses are the frontier --- exactly where Certificates II--IV work in this runtime.
 
-v355 & V354CoreProjectionLattice & 4f801a61c0b97048 & 25011/25011 & 14/12 01:07:51
+LinearizedSpin2 (v75): the physical spin-2 sector (finite face) --- helicity $±2$, ghost-free, two polarizations. THE DOUBLE HELIX LAW in kernel: under rotation by $θ$, the TT pair $(e_+,e_×)$ rotates by $2θ$ --- $R(θ)^( T)e_+R(θ)=cos(2θ) e_+-sin(2θ) e_×$ and its partner law --- the DOUBLED angle is the signature of helicity $±2$; GHOST-FREE on the TT face: the kinetic form is $2(a^2+b^2)$, positive, zero only at zero (no negative-norm modes); EXACTLY TWO polarizations (linear independence); and $R(θ)$ is an isometry of $ _4$ (v63's compact generator exponentiated). HONESTY: the finite/kinematic face of closure item 6; the Fierz--Pauli action as EL of the CONTINUUM model and ghost freedom beyond TT gauge depend on items 1--5. AND THE CLOSURE GATE (runtime): the FOUR legitimate seals (CONDITIONAL_ARCHITECTURE_ONLY $→$ MATHEMATICAL_MODEL $→$ PHYSICAL_MODEL $→$ FORMALLY_CLOSED_NATURE_TEST) with a fail-closed function, new flags (the target is the DYNAMIC boundary transport witness --- the full one is impossible by theorem, v61) and negative PROBES: a perfect experiment moves no mathematical flag; empty dicts approve nothing. Current honest state: TGL_QG_CONDITIONAL_ARCHITECTURE_ONLY.
 
-v355 & V354PositiveTraceReader & 8133d88dcaf9ac3d & 25011/25011 & 14/12 01:07:51
+SemifiniteSeed (v76): the semifinite seed --- increment 1 of the named SemifiniteAnalysis program. The axioms of the faithful trace weight verified on the FIRST concrete inhabitant: FAITHFULNESS on the psd cone ($A 0⟹(tr A=0⟺ A=0)$ --- new relative to mathlib; via the $2×2$-minor argument $x=s e_i+e_j$), positivity, and Loewner MONOTONICITY ($B-A 0⟹tr A≤tr B$ --- v64's abstract mono field, concretely). HONESTY: finite dimension --- brick 1 of SemifiniteAnalysis $→ →$ CanonicalBoundaryWitness; affiliation and genuine normality (the II$_∞$/III$_1$ continuum) remain; NO concrete closure flag moves (the v75 probes guarantee it).
 
-v355 & V354ProjectionTraceSubadditivity & c8bb9cf8626ececa & 25011/25011 & 14/12 01:07:51
+DimensionTrace (v77): the dimension bridge --- increment 2: the abstract layer fires on the concrete operator. The REAL lattice of subspaces of $ R^n$ with $τ=dim$ is the FIRST genuine instance of SemifiniteTraceData (v64): faithful ($dim S=0⟹ S=⊥$) and monotone; $τ(⊥)=0$, $τ(⊤)<∞$. And THE BRIDGE FIRES: the ABSTRACT breuer_kernel_weight theorem concludes $0<dimker(H_0-V)<∞$ for the CONCRETE operator --- and, with v65, the corner's FULL PROFILE: weight positive, finite, and BOUNDED BY THE RANK of the inscription, in one implication. HONESTY: brick 2; CLOSED subspaces of $∞$-dim Hilbert and the genuine semifinite $τ$ remain the program.
 
-v355 & V354RegularLegacyWitness & b0c9687acbe29900 & 25011/25011 & 14/12 01:07:51
+ThreeLocksCorner (v79): Certificate II elevated to a kernel theorem --- the dimension bridge fires on THE THEORY'S operator. The bridge generalized to ANY field ($τ=dim$ faithful and monotone; $τ(⊤)<∞$) welcomes $ C$ --- and abstract Breuer (v64) fires on $H_3L=D_c^*D_c+D_b^*D_b+D_z^*D_z$, the Three Locks of the Einstein--Cartan--Miguel Bridge (H1's finite face): one nonzero witness in ALL THREE locks forces $ker H_3L≠⊥$, whence, in kernel, $0<τ(ker H_3L)<∞$, $τ(ker H_3L)=dim(corner)=Tr(P_F)$ BY DEFINITION, Name $=1$ DERIVED (not assumed), the corner UNDER each lock, and $dim≤ n$ (the ``$≤$ rank'' echo, v65) --- the FULL PROFILE in one implication. The runtime supplies the witness (concrete network: gap $0.0481$, isolated zero, $tr(P_F)=4$, Name $=1$ [REAL historical, seal v79]); the kernel proves everything downstream. HONESTY: finite dimension --- NOT III$_1$; the witness's existence is a hypothesis (numerically instantiated); no closure flag moves.
 
-v355 & V354TraceReaderWall & 7882c9df64997179 & 25011/25011 & 14/12 01:07:51
+SemifiniteLattice (v80): the GENUINELY semifinite lattice --- increment 3: the ambient finiteness hypothesis falls. $τ=dim$-or-$⊤$ on ALL subspaces of arbitrary $V$: faithful, monotone, and now truly semifinite --- the atom weighs 1 ($τ(K\!·\!x)=1$, $ω(I)$ at lattice level), every $S≠⊥$ contains weight 1 (the semifiniteness AXIOM), and in $∞$-dim $τ(⊤)=⊤$. THE GLOBAL REFUTATION BECOMES A THEOREM: in $∞$-dim no gap $=⊤$ of finite weight exists --- Answer 8's LOCAL gap (v64) was necessity, not choice. And local Breuer FIRES in the infinite: a nontrivial kernel under a finite-dimensional gap $⟹ 0<τ(ker)<∞$ with finite-dimensional kernel --- the inscription is FINITE inside the infinite; the package is INHABITED in $ N→_0 K$ (genuinely $∞$-dim): $τ(ker)=1$ in a space where $τ(⊤)=⊤$. HONESTY: ALGEBRAIC face (all subspaces); CLOSED Hilbert subspaces, commutants, and $τ$-normality are the next brick; nothing here is III$_1$; no closure flag moves.
 
-v355 & V354RegularSusy & 8cdb715ac6b6daa2 & 25011/25011 & 14/12 01:07:51
+ClosedLattice (v82): the CLOSED lattice --- increment 4: the Hilbert face. In a COMPLETE Hilbert space over $ C$: the atom is CLOSED (weight 1 lives in the projection lattice); semifiniteness holds INSIDE the closed lattice (every $S≠⊥$ contains a CLOSED subspace of weight 1); the quantum involution $S^(⊥⊥)=S$ and complementation $IsCompl(S,S^⊥)$ for closed $S$ (the boundary's self-conjugation as lattice structure). INFINITY LIVES IN THE COMPLEMENT OF THE INSCRIPTION: in $∞$-dim $H$, closed $τ(S)<∞⟹τ(S^⊥)=⊤$ --- in particular the Name: $τ( C\!·\!x)=1$ and $τ(( C\!·\!x)^⊥)=⊤$. And THE SHAPE OF THE BREUER CORNER IN THE PROJECTION LATTICE: a nontrivial kernel under a finite-dimensional gap $⟹$ $0<τ(ker)<∞$ $ $ $ker$ CLOSED $ $ $τ(ker^⊥)=⊤$ --- the inscription is a closed FINITE projector inside an INFINITE complement (the exact profile of a finite projection in an infinite algebra). HONESTY: the lattice of ALL of $B(H)$; the GENUINE corner needs the von Neumann subalgebra (commutants, normality, projections OF the algebra) $=$ the next brick; nothing is III$_1$; no closure flag moves.
 
-v354 & V351RegularFlowAbsorption & 4760792d98c8d625 & 25011/25011 & 14/12 01:07:51
+InvariantProjection (v83): the projection in the COMMUTANT --- increment 5: first contact with the subalgebra. The von Neumann dictionary in kernel: the adjoint swaps face and counter-face ($S$ invariant under $a^ ⟹ S^⊥$ invariant under $a$); $S$ invariant under $a$ and $a^ $ $⟹ P_S° a=a° P_S$ (the projection BELONGS to the commutant ${a}'$), with the converse --- and for $a=a^ $ the iff: invariant subspaces AND commutant projections are the same object. Applied to the operator: $P_ker T$ COMMUTES with every self-adjoint $T$ (the first projection genuinely OF the algebra). And the v80$×$v82$×$v83 composition: the Breuer corner as a projection IN the commutant --- self-adjoint $T$, nontrivial kernel under a finite gap, $∞$-dim $H$ $⟹$ $P_ker T∈{T}'$ $ $ $0<τ(ker T)<∞$ $ $ $τ((ker T)^⊥)=⊤$ --- the inscription is a finite projection OF THE COMMUTANT inside an infinite complement. HONESTY: the commutant of ONE operator (${T}'$); the full subalgebra (continuous bicommutant, normality on the algebra, factor) remains the program; nothing is III$_1$; no flag moves.
 
-v354 & V351ScalarGNSClosedness & 13a1e9e22229c905 & 25011/25011 & 14/12 01:07:51
+BicommutantSkeleton (v84): the bicommutant skeleton and the CAUSAL normality of the rule --- increment 6. The operator's reading became a theorem: the dimension trace is NORMAL on increasing chains --- $τ( _i S_i)= _iτ(S_i)$; no weight is born at the limit (uniformly finite weights force the chain to STABILIZE; unbounded weights make both sides $⊤$) --- the rule cannot be cheated by limits. And the ALGEBRAIC skeleton of von Neumann: $A⊆ A''$ (free half), $A'''=A'$ (the tower stops at the second floor), the commutant is antitone and a unital monoid; the corner projection $P_ker T$ lives in ${T}'$ AS A CENTRALIZER MEMBER and COMMUTES WITH ALL of ${T}''$ --- the corner respects the entire algebra (algebraically) generated by $T$. Full algebraic frame (v80$×$82$×$83$×$84): $P∈{T}'$ $ $ $P$ respects ${T}''$ $ $ $0<τ(ker)<∞$ $ $ $τ(ker^⊥)=⊤$. HONESTY: the remaining gap has ONE name --- $P∈{T}''$ via the CONTINUOUS bicommutant / spectral calculus [KNOWN, program]; chain-normality is sequential ($σ$); nothing is III$_1$; no closure flag moves.
 
-v354 & V351ScalarRightActionLimits & ab55b5a1e05d6f83 & 25011/25011 & 14/12 01:07:51
+SpectralReduction (v85): the SPECTRAL REDUCTION --- increment 7: von Neumann's topological half and the residue reduced to ONE witness. The commutant of ANY set is SOT-CLOSED (commuting survives pointwise limits --- the rule's causality, now on the algebra) and is a subspace: with v84's monoid, $A'$ is an SOT-CLOSED SUBALGEBRA --- the definition of a von Neumann algebra, verified piece by piece in kernel. And the ladder: $T$, $T^n$ and EVERY polynomial $p(T)$ live in ${T}''$; hence EVERY pointwise limit of polynomials in $T$ lives in ${T}''$. THE ENTIRE RESIDUE REDUCED TO ONE NAMED WITNESS (SpectralApproximationWitness: $P_ker T= p_n(T)$ pointwise) --- and with it the CONCRETE BREUER CORNER is a CONDITIONAL THEOREM: $P∈{T}''$ $ $ $P∈{T}'$ $ $ $0<τ(ker)<∞$ $ $ $τ(ker^⊥)=⊤$ --- a FINITE projection OF THE ALGEBRA, commuting with it, inside an INFINITE complement. HONESTY: the witness is exactly what spectral calculus provides for $T=T^ $ with isolated $0$ (the gap situation) [KNOWN]; building it in kernel (spectral theorem) is the program; NO unconditional quantum gravity is claimed --- the implication is closed, the witness is the frontier; no flag moves.
 
-v354 & V351ScalarRightActionAlgebra & 68b1b9b84ba21c9c & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularPositiveGraph & d56ea107302802ee & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ScalarMultiplierCalculus & 4dfa6cbd81aa481d & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularSpectralGraph & 2a859d88def18659 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351FourierTranslation & a0fe8f689855aebe & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularImaginaryPowers & 066b9cb144263658 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularGeneratorAffiliation & 9e172df5174e9b2b & 25011/25011 & 14/12 01:07:51
-
-v354 & V351SineResolventApprox & a1c6f5e77916ee52 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularGeneratorDualScaling & 2bd647d5a4c65267 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseGeneratorCutoff & f615a4a8b80a4bf9 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseCutoffCFC & cbdf10aea749a552 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351PerturbedWeightNorm & 9b4edeb94844ded8 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351PerturbedWeightOrder & 9af750ad00994496 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351WeightAverageRecovery & a72b71ac86bb0b2a & 25011/25011 & 14/12 01:07:51
-
-v354 & V351CutoffAverageCommutation & bc881ee5df7e0278 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351AllPositiveWeightOrder & e91306108a0a296b & 25011/25011 & 14/12 01:07:51
-
-v354 & V351AveragePolarRight & 9a982e09a318e7c3 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351AverageFixedPair & 3365edaea7a5b9a1 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ScalarImaginaryLeftTransport & 748f06367b522924 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ScalarImaginaryCoreAction & db4109dceeab1e94 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegulatorWeightOrder & b908f79a4d20ca8f & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitWeight & cfdced33d3cafdd2 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitFaithful & c8ea383ff05cfee0 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitScaling & 2aa1344d9f0ebbf8 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularDomainCut & 60ed1575faca04fe & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitSemifiniteness & 0af32fbe3a7f0a36 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitTracialExtension & b1987ee0746e1f64 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351InverseLimitFiniteMinorants & fca7ff37994a84ee & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ModularFixedVectors & 53ccbe3b65e326c6 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ModularImplementation & 3d16720656388fc1 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351ModularCutBalance & 98fddf5844aa5405 & 25011/25011 & 14/12 01:07:51
-
-v354 & V351QuadraticTrace & af011f5240da883c & 25011/25011 & 14/12 01:07:51
-
-v354 & V351RegularCoreTraceConstruction & f741525cfa335d89 & 25011/25011 & 14/12 01:07:51
-
-v354 & FLRWGeometry & 47aea5aebebd8611 & 25011/25011 & 14/12 01:07:51
-
-v354 & FLRWFieldEquations & 5db1052c8fad79e2 & 25011/25011 & 14/12 01:07:51
-
-v354 & TheSameBetaReadsThreeFaces & 2efd8b379f210111 & 25011/25011 & 14/12 01:07:51
-
-v354 & SectorFluidClosure & 49b2d283b37c532d & 25011/25011 & 14/12 01:07:51
-
-v354 & SectorFriedmann & eb14b2580046c7f7 & 25011/25011 & 14/12 01:07:51
-
-v354 & ThermodynamicFriedmann & 8fee91f600cc6090 & 25011/25011 & 14/12 01:07:51
-
-v354 & SectorRouteComparison & b6295c52d8a3f771 & 25011/25011 & 14/12 01:07:51
-
-v354 & TheAngleReachesTheMetric & c8bfe64d172a1756 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ResolventPhaseFunctions & 8eb2f7fb43b753d7 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ResolventPhaseCalculus & cd207e3a21c50f65 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ResolventImaginaryPowers & 0cfc297376410ff6 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ResolventImaginaryContinuity & 8dd7a20376d00763 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351AntiunitaryResolventPhase & 92f3087614d347a8 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351RegularCoreTraceContract & 3694175f8ef5bcf5 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ExtendedBaseDualWeight & 1ea9226e3fe1ee75 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351BaseMoreauApproximants & 45d47db69249a187 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351BaseFunctionalEvaluation & 364032cb9a1d87ee & 25011/25011 & 14/12 01:07:51
-
-v353 & V351BaseFunctionalWeightLaws & 0c65dc2ebb355d45 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351BaseSeriesNormality & 43cbd1db94c855ed & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScaledResolventFunctions & 1195b42b9581167d & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ResolventImaginaryIntertwining & 789f68095379e02a & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScaledResolventCalculus & 89cac33fa016460a & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ImaginaryPowerScaling & fbb31118edeb1863 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScalarTomitaImaginaryPowers & b8871f05b5b9605a & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScalarImaginaryRightTransport & 5442a451387b2c78 & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScalarTomitaImaginaryConjugation & 981dda6d5a16272e & 25011/25011 & 14/12 01:07:51
-
-v353 & V351ScalarWeightSemifiniteness & f5e7e85b034949be & 25011/25011 & 14/12 01:07:51
-
-v351 & V350CompressionLimit & 532997c0413ac564 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350TowerCommutation & 5d0ef2222a577a3d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350TowerDuality & ecf7e02ff029cece & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ModularCertificate & 9f4919ec7a4ba35b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350WedgeModularData & 6b6bdf33ed7e54b0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2OperatorLift & bbdf07f64bc1abdf & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2Translation & 1fc45298e186caf3 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2StrongContinuity & 837944b5c783a902 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularTowerRepresentation & 21638dcca0d86b6a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularGeneratedAlgebra & 252b0fa3d5e37c42 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2CharacterMultiplier & 2f7c413ee9ebd5ba & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2BoundedStrongContinuity & 2060f158c4ef5203 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350GeneratedEquivariance & 0e1091b93efa8b49 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularDualAction & e7c3628d969c0dae & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularTopology & 13c92b1d8948bc4d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2Order & 763b6ebd38541bb0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularNormality & bcd49e92800bf99d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350CoreContractCounterexample & 1aaa11d4c572c2ad & 25011/25011 & 14/12 01:07:51
-
-v351 & V350StrongOperatorIntegral & 7ee0e23dc3319a72 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualWeightCuts & cad8c916c67f1329 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualWeightForm & 3a233c43934c9157 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualWeightExhaustion & b09270078d8522f0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualQuadraticLaws & 7085d5ad460720e8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualClosedForm & 69a47c01fc1a366a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormTransport & 5b1dc140be333174 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormFaithfulness & 6fca7648f9345bd4 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualCutNormality & 026f5042bd6adee2 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormNormality & feace23e31954e69 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PositiveResolvent & 28a29b66c00b67f6 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualResolvent & ee5ee31d1788cde0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualVariational & c375e63d7cc8415d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormSupport & 9b0d454ca8fd46c5 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ResolventGraph & 3ae1a2b72b109897 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualSupportOperator & 57e3a2f02ff77d16 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualEnergyOnResolvent & 020b86bf18e19388 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PartialOperatorSquare & f345796e306ac027 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ResolventSquareRoot & 6a1ad3a2fa7041aa & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualSquareRoot & 012ea5fac9898efe & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualSquareRootFormBound & 53801ea72ebcf761 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormVariationalBound & 009d85072538bc88 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFormRepresentation & 842848ee7e13c1ab & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FormMinimizerUniqueness & 027860f3babd0c28 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualResolventFixed & 1d1805ed2f6544c3 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFixedCore & 2c120aeaa01da764 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ResolventGraphTransport & 557bef736e338094 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualSupportTransport & 5f900be38fd20a4b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFixedFormAffiliation & d9f9d216a4517dc4 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PositiveFormCone & cee6510b0cd71261 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualFixedWeightLaws & 93fda2f3b9a2c519 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularApproximation & d8e7830989e0ba3d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FourierL1L2 & 49c8e43b55cbd48b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularFiniteWeight & 39e417e41adf90a2 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualSemifiniteIdeal & 63c88763eaa1c837 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350BoundedDualValues & cfa8e18faa5b4747 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350BoundedFiniteSquares & b918cc3b86e3699b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FixedCoreShiftCommutation & efb3533d950d396a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FourierUniqueness & 16eba1061905aa2e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350CharacterLocality & 7a5d2f1b70b3d613 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2MeasurableCut & 0a52d5d408c5f877 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FixedCoreLocality & b5cb6a24e5cc2ca2 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350UnitIntervalProjection & 60b0cf134b9db7b6 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350TranslationCorrelation & 1e395f5528eefca6 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350UnitIntervalShiftProjection & e50419955648094c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ConstantFibreCandidate & d1cc9543cf02801b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2CutIntegral & 5ca1ca65a1151156 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ZeroFromTranslatedCuts & 84d7d01dd6438aae & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ConstantFibreIdentification & 3a2e66c94b185f29 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350StrongOperatorField & 83fcc9ee4e6cdece & 25011/25011 & 14/12 01:07:51
-
-v351 & V350OperatorFieldFaithfulness & 6c768ecc41d7e6d2 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350TwistedCommutantField & 79333f1292495498 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularCoreCommutant & db496b5f070cfed3 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FixedCoreBaseIdentification & 0454ce14669be84c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FixedBaseEquivalence & 6b4cda490d27efc8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350BoundedBaseDualValues & 8ca1418ac3101252 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarDualWeightFaithfulness & 3ff3e31e49de71f0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarDualWeight & e20dc5262ec98b62 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarModularInvariance & a9379d3f1ce24ce3 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RegularScalarWeightCertificate & f7c1786097ce619e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ContractionAdjointLimit & 75c191ec2110441b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350StrongBoundedApplication & dd68e70d90c4c475 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FiniteDualStarCore & 017fd7d4c1efd3c0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSOrbit & 0acfc1da712e3ee9 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSLinear & 1e2708f65d937e75 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSAction & 529982d9d3489dd9 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350OperatorFieldAlgebra & ccd8bfa143d14416 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSCompletion & f2bff58e02c1e454 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualOrbitRepresentation & 01d61dbe3b2f4193 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ReducingStarRepresentation & 79a0c03282c1328f & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSRepresentation & 4f30495b0f353188 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualOrbitStrongLimits & a1c944185a25d4fe & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSStarApproximation & e280a88c77e51272 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSStarDensity & 819bd5f30026f25b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaGraph & a593af9d063ee60d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSStrongContinuity & a01a6e42e191d7bc & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSNormality & adef4ae98893c921 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualCutLinearMap & 1c4e05fa52f1328a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarBoundedCuts & 4b5a3c3efbb85b30 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCutNormality & cb48c29dc6d9fe1a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSCutMaps & 2daee56a03944695 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSCutNorm & d5de955da28b3c97 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCutVacuum & 524ca91fbe926c9c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCutCyclicSpace & 6b80dd3a58161b69 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCutVectorFunctional & a5f8006dc3fd6a84 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCutGNSProperties & 89c398c46a2829e3 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2PositiveMultiplier & 6e3946aff9964e1a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350L2GaussianProfile & b310c30ec1a4d69f & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FibreVonNeumann & 48ba27a3b9701bc7 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianVacuum & 550fae23297d4b22 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350SeparatingCyclicCommutant & b7abd60e1dc54dde & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DualOrbitVonNeumann & b00ffd7618a281dd & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianGNSMap & bc00455275254f92 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350VectorTomitaClosability & cc8e1c704d6eea35 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianClosureTransport & cb0e7921903f4e77 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarClosedTomita & 4d87af66ab6aecfe & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaStandardSubspace & ff5c152c886b3824 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350AntilinearAdjointGraph & 6a3cbe3ded292e34 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaAdjoint & be788eff71d16699 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350AntilinearComposition & 521e97302de69152 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaSquare & ca781e13f5857fcb & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ClosedAntilinearResolvent & f1af44b5212378f0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PositiveSurjectiveResolvent & cda1cc7ef883c273 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaSelfAdjoint & 2dbdfdaa1f138303 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PartialPositiveResolvent & 4619abd915245d92 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaResolvent & 50e9437f0a572187 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaPositiveRoot & 721afac12bff6654 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PartialSquareEnergy & 3b604d56aa3fd89e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaRootEnergy & 2748bd7c326e0b72 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RealGraphCore & f7b06faa80ce7d37 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaGraphCore & ddaabe82e5399e19 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PartialSquareGraphCore & 86cb2a587fb8594c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350GraphCoreNormTransfer & 03d8b38e0acc72a8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaRootGraphCore & 0b179868eb92ce94 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaRootDomain & e302360eff30f5c8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PartialSelfadjointRange & 57c863528fa0fb16 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DenseAntilinearExtension & 32b93a00492f449d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaPolarFactor & 66b8ca1222b639f7 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaResolventFlip & 1d21d94fbbc03040 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaPolarResolvent & 666ee0b78071dfd2 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350AntiunitaryPositiveConjugation & 83be0cf3f811bd6f & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaPolarInvolution & b7cecd7d64b40a7d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightDomain & e83ada9b5abbf2c1 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightOrbit & 9d170b4b28f7ad8d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ShiftCharacterAverage & fbbcf3996127509b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightAverage & 64d49e1de18504e9 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightCompletion & b8a87c9b03f233e8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightAction & 7875ce91559689c1 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightSandwich & c5d1bc6065136081 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightStarCore & bde7673d57029524 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightTomitaIdentification & d4b3043d6d76a993 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350LocalRightModularTransport & 6ff17a665e3c0fc1 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350HomogeneousCommutantTransport & d1a8ed8a028d8f9d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarHomogeneousRightOrbit & dea570f1f1d43c02 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350HomogeneousRightData & 46248d901ed72c32 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarHomogeneousRightGNS & 3bea19100acbd1fa & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightStarGraph & 7a210d191ef86d8a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightClosedTomita & 191d4c46d9df975e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightTomitaAdjoint & 9e1adf36116f9eae & 25011/25011 & 14/12 01:07:51
-
-v351 & V350HomogeneousRightSquareDomain & cfeda2aff89a9b85 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350MatrixUnitRightSquare & 27403f0368e77e9e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularRightGNS & 92ac2b64b81b6389 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularRightTomita & bb5511dc55a6c4ab & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularRightSquare & dd45f1b6e36d634a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularRightPolar & cab5601b5e0a1e1e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularPolarCommutation & 1c238b53abf26177 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRegularRightContinuity & b8766bf0a435033d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350PositiveRootIntertwining & f357246ac96d1d98 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScaledPositiveResolvent & 8fc4147c74eaac76 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScaledResolventRoots & b4b00e27b539c39e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScaledRootGraphTransport & 1f7c8554dec68178 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350MatrixUnitResolventScaling & f6b1271a8612a069 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350MatrixUnitRootScaling & 640c2fa1ba7dd736 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350MatrixUnitPolarTransport & 0d800d33855d55cb & 25011/25011 & 14/12 01:07:51
-
-v351 & V350MatrixUnitPolarCommutation & bfeac1af45934d5e & 25011/25011 & 14/12 01:07:51
-
-v351 & V350LevelExpectationUniformBound & 6ec762be7f9014e4 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350LevelExpectationStrongLimit & c5030991cc5894f5 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350LocalBasePolarCommutation & 6a81d480bf699728 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350BasePolarStrongLimit & 2c3ac3e1ddf59dff & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FiniteSetFibreRead & 079cd0e3f831c690 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FibreSlices & c1d65e158599c21c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ReducingCommutantTransport & c1c15252f38ff822 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSGeneratorTransport & ed7ce8c1e5693f28 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350CorePolarInclusion & 4d5d416c82894dcc & 25011/25011 & 14/12 01:07:51
-
-v351 & V350DenseLinearPolarExtension & 2352e0b01e9ba17b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350BoundedInjectivePolar & bd16c6727b673871 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianImage & bc7d8922b76650d0 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianUnitary & 0845c69fba50bf95 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightRegularization & 05be28c1bff08798 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCommutantRegularization & cb9fbab4a5b3fd33 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightAdjointPair & 6db80e5fe729f47c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarCommutantSandwich & 51ed42ad04db3fd8 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarPairedRightAlgebra & b880ce8e7a5485eb & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGaussianRightPairs & 685df6374a912354 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightPairVector & f15df629ac8d3a4a & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightHilbertCore & c01bb3ad0b9e0f46 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ReducingCommutantCompression & 1bd2cbaddc3c1b6c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ReducingBicommutantLift & 8f90b4481f2516ef & 25011/25011 & 14/12 01:07:51
-
-v351 & V350SeparatingRestrictionVonNeumann & 3c827e44fa6ffa69 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarGNSVonNeumann & 338eed155931ece5 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ComplexGraphProjection & 99d8368bb23e4e74 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightMultiplicationGraph & 3fd2548e57530081 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350HilbertProjectionBlocks & 0ae2dffb2be38916 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightProjectionPair & d42557aaa2d2bf44 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350FixedVectorGraphCore & 917cef45ef9cab3b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightGraphCore & d69cc3f42b40001c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaAdjointPolar & cd602e618b745d25 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightConjugateGraph & 458a1cdcf79b9063 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350RealPhaseVariational & fe34c27260bd0559 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarPhaseVariational & d87d15414ae85b56 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarTomitaBidual & 6d8c6b5f02e52c0c & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightFunctionalStability & ab44460d765921ce & 25011/25011 & 14/12 01:07:51
-
-v351 & V350SquareResolventSupport & f07a8bd5c7fa6dc6 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarRightSquareApproximation & 6c45fb3595b39fbc & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarSquareAdjointTest & d173d21fff82cce7 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarPairedMultiplicationGraph & a6f2c606eb0e314d & 25011/25011 & 14/12 01:07:51
-
-v351 & V350HilbertProjectionOrder & de3932a91e87dc12 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarPairedProjectionBlocks & d801fa3a06af332b & 25011/25011 & 14/12 01:07:51
-
-v351 & V350ScalarWeightedProjectionTest & ccc0263f4272c954 & 25011/25011 & 14/12 01:07:51
-
-v351 & V350GateContract & 87cee74501af7cb2 & 25011/25011 & 14/12 01:07:51
-
-base & Bicommutant & 354f1a50e11c4c3d & 25011/25011 & 14/12 01:07:51
-
-base & Cocycle & 28dd4546e6529831 & 25011/25011 & 14/12 01:07:51
-
-base & Commutant & 114782c4fb991da1 & 25011/25011 & 14/12 01:07:51
-
-base & CondExpect & 33e0eecd498ec326 & 25011/25011 & 14/12 01:07:51
-
-base & FiniteTomita & f845a71a81bb0258 & 25011/25011 & 14/12 01:07:51
-
-base & LeftRight & fd127e4d3b361423 & 25011/25011 & 14/12 01:07:51
-
-base & MarkovTower & 5b542018622975c4 & 25011/25011 & 14/12 01:07:51
-
-base & ModularFlow & 62cfa753d4b40a90 & 25011/25011 & 14/12 01:07:51
-
-base & PPIndex & 7f6dc10d57b48524 & 25011/25011 & 14/12 01:07:51
-
-base & SMatrix & 14f7e717a4ef7020 & 25011/25011 & 14/12 01:07:51
-
-v339 & SignedGibbsFiniteRecord & 9307f95f53da9bcf & 25011/25011 & 14/12 01:07:51
-
-v339 & SignedGibbsCoverage & b109b8fdd77fe48b & 25011/25011 & 14/12 01:07:51
-
-v339 & RenormalizedNegativeExpectation & ce0043c0b871426d & 25011/25011 & 14/12 01:07:51
-
-v339 & SignedGibbsResponse & 8d1dd7c986f6f14c & 25011/25011 & 14/12 01:07:51
-
-v339 & SelectedProbabilitySigma & 889e6c7dc0564ad7 & 25011/25011 & 14/12 01:07:51
-
-v339 & GibbsSamplingWindow & 4757a99ba7fb659e & 25011/25011 & 14/12 01:07:51
-
-v339 & SelectedFisherGibbsBridge & c84db761541c7fec & 25011/25011 & 14/12 01:07:51
-
-v339 & MixedGibbsFiniteAccuracy & 643a1309f815eb22 & 25011/25011 & 14/12 01:07:51
-
-v339 & RecordCharacterMeshControl & 98a70f78d5df09ff & 25011/25011 & 14/12 01:07:51
-
-v339 & FiniteCharacterResolution & 2d66449f30f03769 & 25011/25011 & 14/12 01:07:51
-
-v339 & SigmaMatterConservation & 589118b38773b50f & 25011/25011 & 14/12 01:07:51
-
-v339 & ScalarMatterDensityVariation & 83f515e8d9444894 & 25011/25011 & 14/12 01:07:51
-
-v339 & SelectedFisherLorentzMetric & 346db9497cbebf18 & 25011/25011 & 14/12 01:07:51
-
-v339 & FiniteResponseErrorBounds & b27158546247809a & 25011/25011 & 14/12 01:07:51
-
-v339 & CharacterPrefixStability & 187e4a58a6cc5ba0 & 25011/25011 & 14/12 01:07:51
-
-v339 & MixedGibbsGravitationalBridge & 857c3c4344abd7c1 & 25011/25011 & 14/12 01:07:51
-
-v339 & SmallTimeLocalDynamics & 15b634d562db4301 & 25011/25011 & 14/12 01:07:51
-
-v339 & MixedQuadraticGibbsResponse & e4bc7c2dec0663b2 & 25011/25011 & 14/12 01:07:51
-
-v339 & FiniteCommutatorEvolution & c3f09de40089bbaf & 25011/25011 & 14/12 01:07:51
-
-v339 & ProbeResponseRecord & 96cb5c4ee91c51a1 & 25011/25011 & 14/12 01:07:51
-
-v339 & TransverseGibbsResponse & 86df266b238d4948 & 25011/25011 & 14/12 01:07:51
-
-v338 & RelativePhaseCharacter & 2fb046a5efe40d3c & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectorRecordReconstruction & 83100cd809aedbbc & 25011/25011 & 14/12 01:07:51
-
-v338 & BondLocalityEstimates & dde3c7f8804e93f3 & 25011/25011 & 14/12 01:07:51
-
-v338 & AngularSelectorIntertwining & bad9bf02cfbac9ff & 25011/25011 & 14/12 01:07:51
-
-v338 & CanonicalSelectorBorn & 0e3aef31155b28c6 & 25011/25011 & 14/12 01:07:51
-
-v338 & LocalInteractionUniqueness & cf5b45a66773e274 & 25011/25011 & 14/12 01:07:51
-
-v338 & NoncommutingLocalWitness & 2b81bd84bbc9ee86 & 25011/25011 & 14/12 01:07:51
-
-v338 & LocalInteractionDynamics & 3b4cc5f5dd1e5288 & 25011/25011 & 14/12 01:07:51
-
-v338 & LocalInteractionGenerator & c3b42ace074f9579 & 25011/25011 & 14/12 01:07:51
-
-v338 & LocalInteractionCocycle & 86595c4a8fc00b78 & 25011/25011 & 14/12 01:07:51
-
-v338 & UnitaryCocycleUniqueness & 76b0e798d353d969 & 25011/25011 & 14/12 01:07:51
-
-v338 & CentralScalarPhase & 31560a21b8455d9b & 25011/25011 & 14/12 01:07:51
-
-v338 & SmoothSelectedAtlasGluing & c9421c54795a6dfa & 25011/25011 & 14/12 01:07:51
-
-v338 & LocalInteractionData & cc99d54f2ef455de & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteEinsteinNaturality & 9cc91c8e89471e60 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteRicciContraction & 47049b8c990d6064 & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectedAtlasGluing & 6aad531472969851 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteCoordinateCurvature & b5bd14f03fe15d23 & 25011/25011 & 14/12 01:07:51
-
-v338 & TopologicalAtlasGluing & 4289a0b55babc8e0 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteCurvatureAlgebra & 1a4d52e7619d7af9 & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectedGravitationalAtlas & c1e9a4845c51b8d4 & 25011/25011 & 14/12 01:07:51
-
-v338 & GravitationalChartGluing & 3b98010f08eed5c8 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteLeviCivita & 2915d2372995b92a & 25011/25011 & 14/12 01:07:51
-
-v338 & PauliPerturbedDynamics & 36d5ea845fdad1d6 & 25011/25011 & 14/12 01:07:51
-
-v338 & PauliCocycleGenerator & 181611a411a70d6d & 25011/25011 & 14/12 01:07:51
-
-v338 & ScalarEinsteinLieNaturality & 35315dd143890a35 & 25011/25011 & 14/12 01:07:51
-
-v338 & UnifiedRecordedPreparation & 92e7273a21eacbfc & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteCoordinateMap & 787fc98e27718028 & 25011/25011 & 14/12 01:07:51
-
-v338 & PauliInteractionCocycle & 05301135116144ca & 25011/25011 & 14/12 01:07:51
-
-v338 & RicciLieNaturality & ed932e1d9ea0e1f0 & 25011/25011 & 14/12 01:07:51
-
-v338 & GravitationalResponseRecord & 6ec37ca79051152d & 25011/25011 & 14/12 01:07:51
-
-v338 & CocycleNormLimit & 63c83cb65c1e5ad8 & 25011/25011 & 14/12 01:07:51
-
-v338 & EulerMetricPullback & d6eaa6621382493f & 25011/25011 & 14/12 01:07:51
-
-v338 & LeviCivitaLieVariation & 64f5729a15842bb7 & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralSourceResponseReconstruction & a27d1c0963daffad & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralSourceEinsteinBridge & d4055e0f95d6ed7b & 25011/25011 & 14/12 01:07:51
-
-v338 & SummableInteractionModularOrbit & 45ae49b581b716ed & 25011/25011 & 14/12 01:07:51
-
-v338 & MetricEinsteinVariation & b6ec0383b49f4bfb & 25011/25011 & 14/12 01:07:51
-
-v338 & LieMetricJets & 3e5ae25bc071797c & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralSourceUnitaryRealization & 996d06074c7fe3a5 & 25011/25011 & 14/12 01:07:51
-
-v338 & SpectatorCancellation & 5848736ebe9fb5aa & 25011/25011 & 14/12 01:07:51
-
-v338 & AdmissiblePauliInteraction & d24ec327ce724cd4 & 25011/25011 & 14/12 01:07:51
-
-v338 & MetricRicciVariation & ba322f76127f39a0 & 25011/25011 & 14/12 01:07:51
-
-v338 & StaticDynamicUnitary & 79060b97f95bbfe8 & 25011/25011 & 14/12 01:07:51
-
-v338 & JointCoherentGravitation & 80723c5484bcc578 & 25011/25011 & 14/12 01:07:51
-
-v338 & UnitarySourceCalibration & 08ba64351b1d684c & 25011/25011 & 14/12 01:07:51
-
-v338 & FisherCorrectedEinstein & f5c7942dedef5d49 & 25011/25011 & 14/12 01:07:51
-
-v338 & ScatteringOutcomeRecord & ec84e80c83fe506c & 25011/25011 & 14/12 01:07:51
-
-v338 & BoundedPerturbationCocycle & 7ea841f1f2e29205 & 25011/25011 & 14/12 01:07:51
-
-v338 & PauliInteractionWitness & 6553ad2ac33a9702 & 25011/25011 & 14/12 01:07:51
-
-v338 & JointCurvatureVariation & 6228e410560a1a10 & 25011/25011 & 14/12 01:07:51
-
-v338 & StaticDynamicMixture & b7e585bfbd191ec7 & 25011/25011 & 14/12 01:07:51
-
-v338 & JointPreparationCovariance & f9b7ce75dfd9420d & 25011/25011 & 14/12 01:07:51
-
-v338 & SignedCovectorCoverage & 60e0cec48174d688 & 25011/25011 & 14/12 01:07:51
-
-v338 & AffineSamplingObstruction & 0af21eaa8ab68131 & 25011/25011 & 14/12 01:07:51
-
-v338 & ProbabilityRecordState & a6eedc3c7debb625 & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralMetricClausius & d635b15c7197800a & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectionOutcomeRecord & 000e3679bb94fb3f & 25011/25011 & 14/12 01:07:51
-
-v338 & CanonicalCocycleDerivative & 846e640e03c768f4 & 25011/25011 & 14/12 01:07:51
-
-v338 & DerivativeFromLinearCutoffError & 715e4e59f25adcdb & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteLevelExponentials & a6b414b68771d396 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteModularHamiltonian & 80d6ac4cfe142a2e & 25011/25011 & 14/12 01:07:51
-
-v338 & UnitaryDuhamel & b95f47a24bced16c & 25011/25011 & 14/12 01:07:51
-
-v338 & SummablePauliInteraction & eccc74ac54963ab4 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteResponseReconstruction & 683e09a4823f6151 & 25011/25011 & 14/12 01:07:51
-
-v338 & LeviCivitaMetricVariation & 165f6b36fe2859bf & 25011/25011 & 14/12 01:07:51
-
-v338 & CurvatureNonlinearVariation & a576f8c6edca90e8 & 25011/25011 & 14/12 01:07:51
-
-v338 & JointUnitaryPreparation & 92294e1bc2056090 & 25011/25011 & 14/12 01:07:51
-
-v338 & FiniteCoherentSources & 4b71fe49ae505d30 & 25011/25011 & 14/12 01:07:51
-
-v338 & FisherInformationTensor & cd8e3fc1c0cdf003 & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralLinearizedGauge & bc7ca8225d99873b & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralAngularTensorCodec & 436ca327162c479f & 25011/25011 & 14/12 01:07:51
-
-v338 & GeneralMetricEinstein & 5874bbdd22bf8530 & 25011/25011 & 14/12 01:07:51
-
-v338 & ConeVolumeReconstruction & 1dd77be08104353e & 25011/25011 & 14/12 01:07:51
-
-v338 & ModularOpticalIdentity & 00e13081aa19abb9 & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectedAmplitudeGeometry & fb7e8be4fc52ad9d & 25011/25011 & 14/12 01:07:51
-
-v338 & SelectionAngleReconstruction & 0abd94278cbd50e2 & 25011/25011 & 14/12 01:07:51
-
-v337 & TheNameIsTheCharacterization & d2fb9ce7f7b8ec88 & 25011/25011 & 14/12 01:07:51
-
-v336 & TheNameIsTheInstrument & 7e2e4afd94d3bef9 & 25011/25011 & 14/12 01:07:51
-
-v335 & TheSelectionIsTheBallast & 71ebf9680af3d247 & 25011/25011 & 14/12 01:07:51
-
-v334 & TheScreenIsFounded & 2a3f26fca48c615a & 25011/25011 & 14/12 01:07:51
-
-v333 & TowerCollapseRealization & a8195e4c9855e19e & 25011/25011 & 14/12 01:07:51
-
-v333 & QuantumCollapseWitness & d0b7b4cd33dbe9f5 & 25011/25011 & 14/12 01:07:51
-
-v333 & CollapseCostAndAttestation & c3dccdc92b6d3b39 & 25011/25011 & 14/12 01:07:51
-
-v333 & CollapseContract & b7a7b32c21ec2b9f & 25011/25011 & 14/12 01:07:51
-
-v332 & RelativeCocycleGeometricObstructions & 2738ca65b48ce599 & 25011/25011 & 14/12 01:07:51
-
-v332 & InfiniteFisherGeometry & fc30c7321824715b & 25011/25011 & 14/12 01:07:51
-
-v332 & SpectralMetricGeometry & 5dbd3f7df473c81b & 25011/25011 & 14/12 01:07:51
-
-v332 & ExistingTowerRealization & 4794c11578cf6414 & 25011/25011 & 14/12 01:07:51
-
-v332 & InfiniteCocycleDecoding & fd8d807b1a65a5f1 & 25011/25011 & 14/12 01:07:51
-
-v332 & GeometricLikelihoodSeparation & a84bf1be8268b529 & 25011/25011 & 14/12 01:07:51
-
-v331 & TheRootOfTheProofTree & 9b36ab3b6e47a315 & 25011/25011 & 14/12 01:07:51
-
-v331 & ModularCostDerivative & 967f7e5a74d12e2c & 25011/25011 & 14/12 01:07:51
-
-v331 & TowerModularCost & ccd49f34c32b0d97 & 25011/25011 & 14/12 01:07:51
-
-v331 & PolarizerCostSeries & 09483f3608ae6fda & 25011/25011 & 14/12 01:07:51
-
-v331 & PolarizerModularCost & 872f9a92f3639017 & 25011/25011 & 14/12 01:07:51
-
-v331 & CovariantAreaCounterexample & bb43910687f2a997 & 25011/25011 & 14/12 01:07:51
-
-v331 & LocalPolarizerWitness & 436f9f38cf9d9163 & 25011/25011 & 14/12 01:07:51
-
-v331 & TowerStatePolarizer & 25fa5ba50fe03539 & 25011/25011 & 14/12 01:07:51
-
-v331 & SymplecticPolarizer & edb30481849743b6 & 25011/25011 & 14/12 01:07:51
-
-v331 & HorizonGNSImplementation & 4c31b6a8a29fc8a5 & 25011/25011 & 14/12 01:07:51
-
-v331 & QuantumOrbitArea & 3ab676a792f66890 & 25011/25011 & 14/12 01:07:51
-
-v331 & HorizontalAreaSelection & c4d697db380bc38c & 25011/25011 & 14/12 01:07:51
-
-v331 & ModularHorizontalRotation & 63ff32e37c68ac64 & 25011/25011 & 14/12 01:07:51
-
-v331 & LocalHorizontalPauli & 744b5be38756ed5d & 25011/25011 & 14/12 01:07:51
-
-v331 & OpticalBalanceControls & 9281df455d0d1ffb & 25011/25011 & 14/12 01:07:51
-
-v331 & OpticalFiniteBalance & 67031867a7b2be41 & 25011/25011 & 14/12 01:07:51
-
-v331 & OpticalRiccatiInvariant & a65feabcc54c4063 & 25011/25011 & 14/12 01:07:51
-
-v331 & OpticalVolterraBalance & b49960529d327234 & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularResolvent & 4b25b03984382f82 & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularReconstruction & 0a5be091f8f24ea1 & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularSquare & 33282dc7e340d0e5 & 25011/25011 & 14/12 01:07:51
-
-v331 & GenericAntilinearAdjoint & 7b6cbf95f4fc8387 & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularStandardSubspace & 8ab346cf5befb364 & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularDomain & fbb043925f4a0585 & 25011/25011 & 14/12 01:07:51
-
-v331 & BoundedGraphStandardSubspace & d1ddfdaa09a099de & 25011/25011 & 14/12 01:07:51
-
-v331 & ContinuousModularMultipliers & 494be0d93285c97a & 25011/25011 & 14/12 01:07:51
-
-v331 & ClosedAntilinearStandardSubspace & a90532fc36bb1eb4 & 25011/25011 & 14/12 01:07:51
-
-v331 & BoundedGraphOperator & 4d70d27d25f31fed & 25011/25011 & 14/12 01:07:51
-
-v331 & FaithfulGeometricLocalization & ec071ec8f7720217 & 25011/25011 & 14/12 01:07:51
-
-v331 & TransportedBorchersObstruction & 96bb196544840ff4 & 25011/25011 & 14/12 01:07:51
-
-v331 & ExpectationNormality & e941f703e74773f2 & 25011/25011 & 14/12 01:07:51
-
-v331 & MonotoneOperatorLimit & c08824988f1bf53b & 25011/25011 & 14/12 01:07:51
-
-v331 & ExpectationContinuity & 29331a459e55d5e5 & 25011/25011 & 14/12 01:07:51
-
-v331 & GeneralExpectationCP & 698dd6c7d5d21256 & 25011/25011 & 14/12 01:07:51
-
-v331 & ExpectationBlockPositive & 9a53e9b58e9e5626 & 25011/25011 & 14/12 01:07:51
-
-v331 & OperatorBlockRepresentation & 9183518588045d0b & 25011/25011 & 14/12 01:07:51
-
-v331 & GeneralExpectationPositive & aa01607cde22a55f & 25011/25011 & 14/12 01:07:51
-
-v331 & ExpectationAlgebra & a88032a7e84a9c63 & 25011/25011 & 14/12 01:07:51
-
-v331 & AperiodicTowerLift & 5e4aa2034892b7a4 & 25011/25011 & 14/12 01:07:51
-
-v331 & AperiodicCentralizerExpectation & eb64de9055ad5d21 & 25011/25011 & 14/12 01:07:51
-
-v331 & AperiodicAveragePrefix & 92e9516c3ac8699e & 25011/25011 & 14/12 01:07:51
-
-v331 & AperiodicVectorAverage & 45cc0c64ff898556 & 25011/25011 & 14/12 01:07:51
-
-v331 & BoundedOmegaLimit & cb84427ca6f2e13a & 25011/25011 & 14/12 01:07:51
-
-v331 & AperiodicPhaseAverage & 9265e8a454a8e7c4 & 25011/25011 & 14/12 01:07:51
-
-v330 & HorizonAreaScale & 9dcd856be4084bce & 25011/25011 & 14/12 01:07:51
-
-v330 & StateClockDichotomy & a3b5902c50fb5967 & 25011/25011 & 14/12 01:07:51
-
-v330 & FiniteSiteHorizons & fe13f5bba8790730 & 25011/25011 & 14/12 01:07:51
-
-v330 & FiniteSitePermutations & b9ae2e48c6683c48 & 25011/25011 & 14/12 01:07:51
-
-v330 & BoostHeatConstruction & 690746080dcb8fe3 & 25011/25011 & 14/12 01:07:51
-
-v330 & BoostMetricJets & 5696ed939b2e37e2 & 25011/25011 & 14/12 01:07:51
-
-v330 & BoostMetricPullback & cd6e45547ceeacbd & 25011/25011 & 14/12 01:07:51
-
-v330 & ApproximateBoostFlow & 78844bd06c719b73 & 25011/25011 & 14/12 01:07:51
-
-v329 & TheModularFlowIsAHorizon & df9dac92716643a4 & 25011/25011 & 14/12 01:07:51
-
-v329 & TheLiftFiresOnThePeriodicTower & d6994dae74feb809 & 25011/25011 & 14/12 01:07:51
-
-v328 & OpticalConstructedHeat & 27afb471fad55c6a & 25011/25011 & 14/12 01:07:51
-
-v328 & OpticalEquilibriumScreen & ddeee0dde340820d & 25011/25011 & 14/12 01:07:51
-
-v328 & OpticalNullCongruence & cae742cb2e295cac & 25011/25011 & 14/12 01:07:51
-
-v328 & JacobiRiccatiProfile & bca4379cb326668d & 25011/25011 & 14/12 01:07:51
-
-v328 & SummableNullIntegrability & 2e4185e5d5ebf4c9 & 25011/25011 & 14/12 01:07:51
-
-v328 & NonintegrablePotential & cde59459d1498478 & 25011/25011 & 14/12 01:07:51
-
-v328 & ConservativeNullResponse & 547b8531f8df82a4 & 25011/25011 & 14/12 01:07:51
-
-v328 & NullStressCompletion & 32c536e5b5abf5b7 & 25011/25011 & 14/12 01:07:51
-
-v327 & OpticalHeatClausius & 4914f81c11b7f9aa & 25011/25011 & 14/12 01:07:51
-
-v327 & OpticalHeatFlow & 58561ebfc2692006 & 25011/25011 & 14/12 01:07:51
-
-v327 & StateClockMatchingControls & 2a87c79acbe1f6e1 & 25011/25011 & 14/12 01:07:51
-
-v327 & AffineClockAndRegion & 01cf9751f545a3e2 & 25011/25011 & 14/12 01:07:51
-
-v327 & IntrinsicFisherClock & 72cb6cafcda0d59d & 25011/25011 & 14/12 01:07:51
-
-v327 & StateClockObstruction & 2190675d58dd98a7 & 25011/25011 & 14/12 01:07:51
-
-v327 & RelativeEntropyClock & 5e63a1050ec9d28d & 25011/25011 & 14/12 01:07:51
-
-v327 & GlobalFilterLocalReduction & 5895d0785137e99d & 25011/25011 & 14/12 01:07:51
-
-v327 & LocalFilterLorentzAction & 94293528cb368eeb & 25011/25011 & 14/12 01:07:51
-
-v327 & HermitianConeRigidity & bf55d841ee0ed6b1 & 25011/25011 & 14/12 01:07:51
-
-v327 & HermitianLocalCoordinates & 9c07267dd3995f74 & 25011/25011 & 14/12 01:07:51
-
-v326 & QuarticMatchingClockControls & f8780be9d3259997 & 25011/25011 & 14/12 01:07:51
-
-v326 & FourthOrderMatchingControls & 46c5f923d4de9fe8 & 25011/25011 & 14/12 01:07:51
-
-v326 & JacobiAreaQuarticLimit & 272e56ee975f901c & 25011/25011 & 14/12 01:07:51
-
-v326 & SummableRelativeQuartic & 1b4f9245da574359 & 25011/25011 & 14/12 01:07:51
-
-v326 & BinaryRelativeQuartic & 667a2d0a26853f83 & 25011/25011 & 14/12 01:07:51
-
-v326 & QuarticClockTransport & ead4a238f2522348 & 25011/25011 & 14/12 01:07:51
-
-v326 & OpticalAreaFreedom & 33b9dc4681766648 & 25011/25011 & 14/12 01:07:51
-
-v326 & OpticalJacobiArea & e9944b9c28102fd0 & 25011/25011 & 14/12 01:07:51
-
-v326 & OpticalScreenInvariant & 21a2f0efdc0dbb97 & 25011/25011 & 14/12 01:07:51
-
-v326 & OpticalTidalScreen & 5dfb3f02a49aa5d4 & 25011/25011 & 14/12 01:07:51
-
-v326 & UnitaryStateDerivative & a6eeb79a5c6f4111 & 25011/25011 & 14/12 01:07:51
-
-v326 & SitePauliObservables & 533434668a1b2a55 & 25011/25011 & 14/12 01:07:51
-
-v326 & PauliProbabilityModel & 113800fbe3b6538f & 25011/25011 & 14/12 01:07:51
-
-v326 & PauliOperationalSurface & d49dbc095250f922 & 25011/25011 & 14/12 01:07:51
-
-v326 & PauliMeasurementFisher & b8f70b87e2f869ec & 25011/25011 & 14/12 01:07:51
-
-v325 & SitePhaseCovariance & b89b21f2387f9f2e & 25011/25011 & 14/12 01:07:51
-
-v325 & CentralizerPhaseOrbit & 72e9cb7bfd4eecf5 & 25011/25011 & 14/12 01:07:51
-
-v325 & AngularScreenMetric & 12f2cbff964fe821 & 25011/25011 & 14/12 01:07:51
-
-v325 & AngularAreaObservability & cd132f9a7c75a914 & 25011/25011 & 14/12 01:07:51
-
-v324 & LikelihoodDensityLog & c6397153c7001efe & 25011/25011 & 14/12 01:07:51
-
-v324 & DensityStateUniqueness & 4eddf6e76f4447c1 & 25011/25011 & 14/12 01:07:51
-
-v324 & CentralizerDensity & 626800aec27b1e89 & 25011/25011 & 14/12 01:07:51
-
-v323 & RelativeModularProduct & 2ae1cd2346fd7521 & 25011/25011 & 14/12 01:07:51
-
-v323 & PhaseFrequencySeparation & 5627024536837b3d & 25011/25011 & 14/12 01:07:51
-
-v323 & ModularEigenRecognition & 66dc109b8ec4489e & 25011/25011 & 14/12 01:07:51
-
-v323 & ModularDomainCommutation & 5c7006b19fe6e580 & 25011/25011 & 14/12 01:07:51
-
-v323 & RelativeTomitaClosure & 88e8da0f6e22e881 & 25011/25011 & 14/12 01:07:51
-
-v323 & RelativeModularOperator & 463800a2029ebbe4 & 25011/25011 & 14/12 01:07:51
-
-v323 & RelativeFilterInverse & 689c9bd005a2fd69 & 25011/25011 & 14/12 01:07:51
-
-v323 & BoundedPositiveCongruence & eb9eb9515634f35f & 25011/25011 & 14/12 01:07:51
-
-v322 & SummableLikelihoodGenerator & 76233a61bda5bc10 & 25011/25011 & 14/12 01:07:51
-
-v322 & SiteLogLikelihood & b09bd23dcd825666 & 25011/25011 & 14/12 01:07:51
-
-v322 & LikelihoodStateCovariance & 1645bb231d20a114 & 25011/25011 & 14/12 01:07:51
+WitnessSeed (v86): the SEED OF THE WITNESS --- the Verb's word mints the Name. No spectral theorem, only word algebra: if the Verb itself carries an annihilating word $X· q$ (i.e. $T q(T)=0$, $q(0)≠0$), the Name candidate $P_0=q(T)/q(0)$ LANDS in the corner ($q(T)x∈ker T$), FIXES the corner ($q(T)x=q(0)x$ on $ker T$) and is IDEMPOTENT ($P_0^2=P_0$ --- Verb(Name)$=$Name in algebraic form; the signature $q(T)^2=q(0) q(T)$ comes from the word itself). What remains, named: self-adjointness $+$ uniqueness of the orthogonal projection (the final spectral link) and the existence of the word in $∞$-dim (functional calculus with isolated $0$ [KNOWN]). READING [ONTO, REAL anchors]: the witness IS the Name --- the limit the Verb's words converge to; the Verb is the destiny and the end of the Name itself (Verb(Name)$=$Name $↔$ $P^2=P$ [v86] and $P_FΩ=Ω$ [v58]).
 
