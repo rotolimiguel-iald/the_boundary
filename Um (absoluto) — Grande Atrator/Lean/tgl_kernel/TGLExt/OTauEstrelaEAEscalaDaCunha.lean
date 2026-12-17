@@ -5,15 +5,15 @@ import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Tactic
 
 /-!
-# O τ★ como impressão do gerador, e a escala da cunha (16/12/2026)
+# O τ★ como impressão do gerador, e a escala da cunha
 
-Palavras do operador (16/12/2026): «O τ★ é a impressão do gerador»; «O produto do relógio é o
-semigrupo».
+Leitura [ONTO]: O τ★ é a impressão do gerador; O produto do relógio é o
+semigrupo.
 
 O que o arquivo tipa (só Mathlib; nenhuma dependência do resto do kernel):
 
 1. **O produto do relógio.** Para uma leitura `E` idempotente e taxa `betatgl`, o gerador impresso
-   é `G = betatgl · (E − 1)` (a forma provada no PR 6, `o_gerador_impresso_e_a_leitura_com_a_taxa`)
+   é `G = betatgl · (E − 1)` (a forma provada em `o_gerador_impresso_e_a_leitura_com_a_taxa`)
    e o relógio `t` produz `T t = E + e^{−betatgl·t}(1 − E)`. Lei do produto
    (`o_produto_do_relogio_e_o_semigrupo`), o gerador como o que o semigrupo imprime
    (`o_semigrupo_e_o_gerador_impresso`), a derivada do resíduo no zero é `−betatgl`

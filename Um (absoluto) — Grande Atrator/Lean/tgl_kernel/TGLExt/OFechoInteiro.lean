@@ -2,7 +2,7 @@ import Mathlib.Data.List.Perm.Subperm
 import TGLExt.OFechoCompleto
 
 /-!
-# O fecho inteiro (candidato, 14/12/2026)
+# O fecho inteiro
 
 `OFechoCompleto` deixou uma hipótese: o truncamento não corta. Aqui ela é provada para a
 largura `2n`: sobre `n` letras, uma cláusula sem letra repetida tem no máximo `2n` letras.

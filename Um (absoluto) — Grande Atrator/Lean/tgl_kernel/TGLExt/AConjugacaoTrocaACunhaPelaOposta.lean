@@ -9,7 +9,7 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# A conjugação modular troca a cunha pela oposta (candidato v418, 15/12/2026)
+# A conjugação modular troca a cunha pela oposta
 
 A conjugação `J` do par (álgebra da cunha direita, vácuo), que o kernel identifica como a
 conjugação de Tomita desse par (`pair_tomita`), age GEOMETRICAMENTE sobre a álgebra: leva a álgebra

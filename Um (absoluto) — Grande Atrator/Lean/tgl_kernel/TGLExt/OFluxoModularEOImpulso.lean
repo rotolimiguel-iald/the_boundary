@@ -5,10 +5,9 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# O fluxo modular de cada cunha é o impulso dela (candidato v418, 15/12/2026)
+# O fluxo modular de cada cunha é o impulso dela
 
-Bisognano–Wichmann para a FAMÍLIA de cunhas, com as peças seladas e as do PR 1
-(`OFluxoDaCunhaEOModular`: o fluxo conjugado é o de Tomita da cunha transformada, e é único) e a
+Bisognano–Wichmann para a FAMÍLIA de cunhas, com as peças do kernel (`OFluxoDaCunhaEOModular`: o fluxo conjugado é o de Tomita da cunha transformada, e é único) e a
 parte geométrica de `OImpulsoDaCunha` (o boost conjugado é o unitário de um elemento de Poincaré
 que guarda a cunha).
 

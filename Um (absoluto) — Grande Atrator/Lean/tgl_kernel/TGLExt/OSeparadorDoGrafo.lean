@@ -2,10 +2,10 @@ import Mathlib
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O separador do grafo é uma operação (candidato, 14/12/2026)
+# O separador do grafo é uma operação
 
-Palavras do operador (14/12/2026): «isso é uma operação, não é ontologia, porque é o
-separador do grafo».
+Leitura [ONTO]: isso é uma operação, não é ontologia, porque é o
+separador do grafo.
 
 A fórmula `A ++ B` é um grafo de cláusulas e variáveis. O separador é o conjunto das
 variáveis que os dois lados partilham. Este módulo tipa a operação sobre as fórmulas da

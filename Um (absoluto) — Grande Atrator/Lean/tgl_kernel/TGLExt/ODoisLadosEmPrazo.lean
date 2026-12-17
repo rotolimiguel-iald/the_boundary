@@ -1,7 +1,7 @@
 import TGLExt.OPrazoDoFecho
 
 /-!
-# O triângulo aberto em prazo contado (candidato, 15/12/2026)
+# O triângulo aberto em prazo contado
 
 A hipótese «o truncamento não corta» de `OPrazoDoFecho` é provada aqui para as cláusulas de
 dois lados: a seta entre duas cláusulas de largura até 2 tem largura até 2.

@@ -1,7 +1,7 @@
 import TGLExt.OTetoDoCorte
 
 /-!
-A counted reader for the PR. Its measured unit is the generation of a child
+A counted reader. Its measured unit is the generation of a child
 or the comparison of two residual records. The units are distinct from TM2 steps.
 The clock counts the rejected comparisons as well as the successful ones.
 -/
@@ -267,25 +267,3 @@ theorem pays_crossing {α : Type} [Fintype α] (f : Fm) (k : ℕ) (hk : k < size
 end
 end PaidCut418
 
-#print axioms PaidCut418.size_mass
-#print axioms PaidCut418.enough_bits
-#print axioms PaidCut418.short_clause
-#print axioms PaidCut418.short_child
-#print axioms PaidCut418.short_prefix
-#print axioms PaidCut418.record_size
-#print axioms PaidCut418.lookup_spec
-#print axioms PaidCut418.filter_spec
-#print axioms PaidCut418.children_count
-#print axioms PaidCut418.advance_paid
-#print axioms PaidCut418.run_spec
-#print axioms PaidCut418.correct
-#print axioms PaidCut418.run_paid
-#print axioms PaidCut418.paid
-#print axioms PaidCut418.log_width
-#print axioms PaidCut418.unconditional
-#print axioms PaidCut418.stable
-#print axioms PaidCut418.accepts_iff
-#print axioms PaidCut418.crossing
-#print axioms PaidCut418.generated_size
-#print axioms PaidCut418.pays_layer
-#print axioms PaidCut418.pays_crossing

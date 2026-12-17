@@ -1,11 +1,11 @@
 import TGLExt.ARegraDeBooleNoPsibit
 
 /-!
-# O resíduo é o relógio (candidato, 14/12/2026)
+# O resíduo é o relógio
 
-Palavras do operador (14/12/2026): «O que resta agora é tão somente o relógio. A instância
+Leitura [ONTO]: O que resta agora é tão somente o relógio. A instância
 é o traço, a linha é a fita, o código é a máquina e a expressão é a luz; o resíduo é o
-relógio.»
+relógio.
 
 Este módulo tipa a frase para a regra de Boole com poda, sobre toda fórmula.
 

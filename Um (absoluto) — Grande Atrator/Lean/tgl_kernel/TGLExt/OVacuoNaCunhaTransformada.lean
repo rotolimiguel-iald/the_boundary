@@ -5,7 +5,7 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# O vácuo é cíclico e separante em toda cunha transformada (candidato, 14/12/2026)
+# O vácuo é cíclico e separante em toda cunha transformada
 
 `CunhasCovariantes` prova que o vácuo é KMS (β = 1) para o fluxo da cunha transformada e
 declara, na sua régua, o que falta para identificar esse fluxo com o grupo modular: «exigiria

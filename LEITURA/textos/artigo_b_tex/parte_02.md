@@ -1,4 +1,4 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
 # `A Ponte Einstein Cartan Miguel.tex` — part 2 of 2 · parte 2 de 2
 
 Article B, LaTeX source · artigo B, fonte

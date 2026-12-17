@@ -4,7 +4,7 @@ import TGLExt.OPostoDoCorte
 set_option autoImplicit false
 
 /-!
-# O corte da fórmula da igualdade é o vetor do traço (candidato v418, 15/12/2026)
+# O corte da fórmula da igualdade é o vetor do traço
 
 Instância de `OPostoDoCorte` na fórmula `equalCNF n` de `CorrelacoesDistintas` (2n cláusulas de
 dois literais, «a palavra da direita coincide com a da esquerda»).

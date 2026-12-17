@@ -2,7 +2,7 @@ import TGLExt.OFluxoModularEOImpulso
 import TGLExt.OTauEstrelaEAEscalaDaCunha
 
 /-!
-# τ★ na cunha: o fluxo modular lido em tempo próprio (16/12/2026)
+# τ★ na cunha: o fluxo modular lido em tempo próprio
 
 Liga a escala de `OTauEstrelaEAEscalaDaCunha` ao fluxo de Tomita da cunha do kernel
 (`OFluxoModularEOImpulso.fluxo_e_impulso`: o fluxo em `t` é o impulso de rapidez `2πt`).

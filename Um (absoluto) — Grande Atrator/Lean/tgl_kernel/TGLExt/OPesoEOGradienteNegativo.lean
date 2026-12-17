@@ -1,7 +1,7 @@
 import TGLExt.OFechoTruncado
 
 /-!
-# O peso e o gradiente negativo (candidato, 15/12/2026)
+# O peso e o gradiente negativo
 
 A morte da letra `i` (`morre i f`) tira da fórmula as cláusulas em que a letra aparece e
 inscreve todas as setas entre as que a afirmam e as que a negam. O peso é contado de três

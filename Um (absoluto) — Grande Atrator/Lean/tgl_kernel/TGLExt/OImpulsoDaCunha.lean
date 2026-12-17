@@ -7,7 +7,7 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# O impulso de cada cunha é um elemento de Poincaré (candidato v418, 15/12/2026)
+# O impulso de cada cunha é um elemento de Poincaré
 
 `CunhasCovariantes` define o boost da cunha transformada por conjugação, `U(g) B0(s) U(g)⁻¹`, e
 declara na sua régua: «`fluxoDaCunha g` é "da cunha" por definição (conjugação): não se prova

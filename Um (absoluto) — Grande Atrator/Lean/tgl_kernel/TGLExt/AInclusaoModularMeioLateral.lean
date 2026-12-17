@@ -7,7 +7,7 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# A inclusão modular meio-lateral da cunha (candidato v418, 15/12/2026)
+# A inclusão modular meio-lateral da cunha
 
 `QuedaSemGeometria` registra que Bisognano–Wichmann «não é de graça (ou se assume, ou se deriva
 da inclusão modular meio-lateral, que o kernel declara ABERTA)». Na rede de Maxwell livre o
@@ -26,7 +26,7 @@ seu horizonte futuro.
 * `a_inclusao_no_parametro_de_tomita`: no parâmetro do fluxo de Tomita do kernel
   (`pair_tomita`: `t ↦ Γ(B0(−2πt))`), isso vale para todo `t ≤ 0`.
 * `o_vacuo_e_ciclico_e_separante_na_subalgebra`: o vácuo é cíclico e separante para a álgebra de
-  `cunhaNula l` (por `OVacuoNaCunhaTransformada`, PR 1).
+  `cunhaNula l` (por `OVacuoNaCunhaTransformada`).
 * `a_temperatura_e_a_mesma_em_toda_cunha`: em toda cunha da família o vácuo é KMS a β = 1 para
   o fluxo `t ↦ Γ(U(impulso g (2πt)))`, o impulso geométrico dessa cunha.
 

@@ -7,7 +7,7 @@ set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 
 /-!
-# O posto do corte: a fita cortada é um par (álgebra, vetor) (candidato v418, 15/12/2026)
+# O posto do corte: a fita cortada é um par (álgebra, vetor)
 
 Ponte, na face finita, entre o corte da fita e o par de Tomita. Um sinal `F : X → Y → Bool`
 (letras lidas à esquerda, letras por ler à direita) é uma matriz 0/1, `matrizDoCorte F`. Lida

@@ -2,11 +2,11 @@ import Mathlib.Data.Real.Basic
 import TGLExt.AMaquinaComPosto
 
 /-!
-# A ocupação em runtime (candidato, 14/12/2026)
+# A ocupação em runtime
 
-Palavras do operador (14/12/2026): «Exatamente é esse custo 1 é betatgl a taxa de acoplamento
-da fronteira autoconjugada.» E: «Mas a leitura é runtime refutar destrói o próprio programa e
-isso é TGL.»
+Leitura [ONTO]: esse custo 1 é β_TGL, a taxa de acoplamento
+da fronteira autoconjugada. A leitura é runtime: refutar destrói o próprio programa, e
+isso é TGL.
 
 Este módulo separa duas coisas.
 
