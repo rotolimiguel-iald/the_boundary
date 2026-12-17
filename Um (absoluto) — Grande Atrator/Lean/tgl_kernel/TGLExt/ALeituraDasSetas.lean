@@ -1,7 +1,7 @@
 import TGLExt.ODecisorExaustivo
 
 /-!
-# A leitura das setas (candidato, 15/12/2026)
+# A leitura das setas
 
 O triângulo aberto é a cláusula de dois lados, e uma cláusula de dois lados é uma seta: se um
 lado cai, o outro fica obrigado. Este módulo escreve a leitura que só segue setas, sem colar

@@ -1,13 +1,13 @@
 import TGLExt.OResiduoEORelogio
 
 /-!
-# O triângulo aberto (candidato, 14/12/2026)
+# O triângulo aberto
 
-Palavras do operador (14/12/2026): «a solução é triangular. Mas se a menor expressão
+Leitura [ONTO]: a solução é triangular. Mas se a menor expressão
 geométrica é triangular, o que acontece se ele perde um traço? Então seria um triângulo
-aberto, perdendo um de seus lados, 1/3 […] é o sentido antes da geometria.» E depois: «um
+aberto, perdendo um de seus lados, 1/3 […] é o sentido antes da geometria. Um
 nome invocando o sentido dele mesmo em autorreferência […] é o nome querendo ser ocupado
-pelo zero absoluto. E é essa face que cai.»
+pelo zero absoluto. E é essa face que cai.
 
 Este módulo tipa as duas frases sobre as fórmulas da casa.
 

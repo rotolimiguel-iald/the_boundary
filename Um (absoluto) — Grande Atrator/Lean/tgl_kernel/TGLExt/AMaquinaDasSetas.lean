@@ -1,7 +1,7 @@
 import TGLExt.ALeituraDasSetas
 
 /-!
-# A máquina das setas (candidato, 15/12/2026)
+# A máquina das setas
 
 A leitura das setas (`TGLExt.ALeituraDasSetas`) escrita como `Turing.FinTM2` do Mathlib, no
 alfabeto da casa, recebendo SÓ a fórmula (`codificaSoFormula`), sem testemunha e sem oráculo.

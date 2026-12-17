@@ -1,14 +1,74 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
 # `LEDGER.md` — part 13 of 14 · parte 13 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1050672 bytes, sha256 `e0dcd27ffa680b3d87c2e06d9487f138c8a0581d9ebb82c7bef5cc653c56153a`
-- this part · esta parte: bytes [954336, 1033266) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1061685 bytes, sha256 `27bd21ee41e565809244970e6a3d78bfb0c6ce46e0735ba31b16824ebd9eae68`
+- this part · esta parte: bytes [952191, 1032046) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_12.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- [`Um (absoluto) — Grande Atrator/cache/coma_blind/coma_dephasing_prediction.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/cache/coma_blind/coma_dephasing_prediction.json)
+- [`Um (absoluto) — Grande Atrator/cache/coma_blind/coma_distance_reveal.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/cache/coma_blind/coma_distance_reveal.json)
+- [`Um (absoluto) — Grande Atrator/figuras/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/PORTA.json)
+- [`Um (absoluto) — Grande Atrator/figuras/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/PORTA.md)
+- [`Um (absoluto) — Grande Atrator/figuras/fig_banda_beta.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_banda_beta.pdf)
+- [`Um (absoluto) — Grande Atrator/figuras/fig_cadeia_inscricao.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_cadeia_inscricao.pdf)
+- [`Um (absoluto) — Grande Atrator/figuras/fig_escada_qg.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_escada_qg.pdf)
+- [`Um (absoluto) — Grande Atrator/figuras/fig_piso_vazios.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras/fig_piso_vazios.pdf)
+- [`Um (absoluto) — Grande Atrator/fontes_tex/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/PORTA.json)
+- [`Um (absoluto) — Grande Atrator/fontes_tex/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/PORTA.md)
+- [`Um (absoluto) — Grande Atrator/fontes_tex/um_absoluto_en.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_en.tex)
+- [`Um (absoluto) — Grande Atrator/fontes_tex/um_absoluto_pt.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex/um_absoluto_pt.tex)
+- [`Um (absoluto) — Grande Atrator/memoria/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria/PORTA.json)
+- [`Um (absoluto) — Grande Atrator/memoria/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria/PORTA.md)
+- [`Um (absoluto) — Grande Atrator/memoria/TGL_ATLAS.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria/TGL_ATLAS.md)
+- [`Um (absoluto) — Grande Atrator/memoria/TGL_INDICE_VIVO.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria/TGL_INDICE_VIVO.md)
+- [`Um (absoluto) — Grande Atrator/one_input.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/one_input.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/PORTA.json)
+- [`Um (absoluto) — Grande Atrator/rodadas/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/PORTA.md)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v206_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v206_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v212_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v212_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v213_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v213_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v214_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v214_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v215_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v215_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v216_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v216_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v217_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v217_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v218_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v218_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v219_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v219_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v220_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v220_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v221_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v221_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v222_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v222_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v223_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v223_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v224_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v224_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v225_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v225_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v226_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v226_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v227_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v227_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v228_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v228_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v229_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v229_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v230_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v230_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v231_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v231_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v232_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v232_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v233_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v233_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v234_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v234_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v235_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v235_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v236_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v236_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v237_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v237_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v238_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v238_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v239_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v239_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v240_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v240_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v241_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v241_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v242_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v242_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v243_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v243_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v244_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v244_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v245_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v245_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v246_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v246_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v247_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v247_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v248_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v248_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v249_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v249_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v250_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v250_stdout.txt)
+- [`Um (absoluto) — Grande Atrator/rodadas/rodada_v250b_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v250b_stdout.txt)
 - [`Um (absoluto) — Grande Atrator/rodadas/rodada_v251_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v251_stdout.txt)
 - [`Um (absoluto) — Grande Atrator/rodadas/rodada_v252_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v252_stdout.txt)
 - [`Um (absoluto) — Grande Atrator/rodadas/rodada_v253_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v253_stdout.txt)
@@ -323,70 +383,3 @@ The ledger, append-only · o livro-razão
 - [`cache/gw/RINGDOWN_DEPHASING_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/RINGDOWN_DEPHASING_V1_RESULT.json)
 - [`cache/gw/RINGDOWN_DEPHASING_V2_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/RINGDOWN_DEPHASING_V2_RESULT.json)
 - [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt)
-- [`pipelines/eco_ancorado_v1/d1_camb_diagnostico.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_diagnostico.py)
-- [`pipelines/eco_ancorado_v1/d1_camb_run.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run.py)
-- [`pipelines/eco_ancorado_v1/d1_camb_run_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run_v2.py)
-- [`pipelines/eco_ancorado_v1/d1_camb_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_v1_full.log)
-- [`pipelines/eco_ancorado_v1/d1_camb_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_v2_full.log)
-- [`pipelines/eco_ancorado_v1/echo_anchored_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_full.log)
-- [`pipelines/eco_ancorado_v1/echo_anchored_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_v1.py)
-- [`pipelines/eco_ancorado_v1/echo_anchored_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_v2.py)
-- [`pipelines/eco_ancorado_v1/echo_pe_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v1.py)
-- [`pipelines/eco_ancorado_v1/echo_pe_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v1_full.log)
-- [`pipelines/eco_ancorado_v1/echo_pe_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v2.py)
-- [`pipelines/eco_ancorado_v1/echo_pe_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v2_full.log)
-- [`pipelines/eco_ancorado_v1/echo_search_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_search_v1.py)
-- [`pipelines/eco_ancorado_v1/echo_search_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_search_v1_full.log)
-- [`pipelines/eco_ancorado_v1/extract_gw_echo_windows_v341.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/extract_gw_echo_windows_v341.py)
-- [`pipelines/eco_ancorado_v1/extract_gw_windows_v340.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/extract_gw_windows_v340.py)
-- [`pipelines/eco_ancorado_v1/h2_reproduction_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/h2_reproduction_v1.py)
-- [`pipelines/eco_ancorado_v1/h2_reproduction_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/h2_reproduction_v1_full.log)
-- [`pipelines/eco_ancorado_v1/preregistro_v347_evidencia.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/preregistro_v347_evidencia.json)
-- [`pipelines/eco_ancorado_v1/ringdown_dephasing_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_dephasing_v1.py)
-- [`pipelines/eco_ancorado_v1/ringdown_dephasing_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_dephasing_v2.py)
-- [`pipelines/eco_ancorado_v1/ringdown_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_v1_full.log)
-- [`pipelines/eco_ancorado_v1/ringdown_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_v2_full.log)
-- [`pipelines/eco_ancorado_v1/rite_d1_camb_v349.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_d1_camb_v349.py)
-- [`pipelines/eco_ancorado_v1/rite_echo_pe_v347.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_echo_pe_v347.py)
-- [`pipelines/eco_ancorado_v1/rite_echo_search_v348.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_echo_search_v348.py)
-- [`pipelines/eco_ancorado_v1/rite_h2_v350.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_h2_v350.py)
-- [`pipelines/eco_ancorado_v1/rite_ringdown_v346.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_ringdown_v346.py)
-- [`pipelines/eco_ancorado_v1/smoke_v347_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v347_result.json)
-- [`pipelines/eco_ancorado_v1/smoke_v347_result_V1only.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v347_result_V1only.json)
-- [`pipelines/eco_ancorado_v1/smoke_v348_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v348_prereg.json)
-- [`pipelines/eco_ancorado_v1/smoke_v349_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_prereg.json)
-- [`pipelines/eco_ancorado_v1/smoke_v349_prereg_v2.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_prereg_v2.json)
-- [`pipelines/eco_ancorado_v1/smoke_v349_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_result.json)
-- [`pipelines/eco_ancorado_v1/smoke_v350_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v350_prereg.json)
-- [`pipelines/eco_ancorado_v1/smoke_v350_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v350_result.json)
-- [`pipelines/eco_ancorado_v1/tgl_camb_worker_v2fix.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/tgl_camb_worker_v2fix.py)
-- [`pipelines/eco_ancorado_v1/verify_wheels_pypi.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/verify_wheels_pypi.py)
-- [`pipelines/eco_ancorado_v1/wsl_setup_lal.sh`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/wsl_setup_lal.sh)
-- [`tools/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/PORTA.json)
-- [`tools/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/PORTA.md)
-- [`tools/gerar_estado_atual.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_estado_atual.py)
-- [`tools/gerar_portas.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_portas.py)
-- [`tools/guarda_do_selo.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/guarda_do_selo.py)
-- [`tools/guarda_do_site.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/guarda_do_site.py)
-- [`tools/pos_push.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/pos_push.py)
-- [`tools/verificar_portas.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/verificar_portas.py)
-
-
-### The Zenodo deposit of v401 (2026-10-25)
-
-Beside the custody of v401 (written on 2026-10-25 by the session a7 of the Central, after the operator’s deposit): the operator deposited v401 on Zenodo, **[10.5281/zenodo.23649800](https://doi.org/10.5281/zenodo.23649800)** (concept DOI 10.5281/zenodo.20999494, all versions). The 15 deposited files are byte-identical by md5, read from the public record: 13 to the Nós (`um.py` sha256 `1925cb691e933ae8…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the custody commit of this repository. The previous deposit holds v392 (10.5281/zenodo.23366324). `CITATION.cff` now cites v401; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
-
-### Erratum beside the ledger (2026-11-03): the DOI of Article 2 (A Ponte)
-
-This ledger cites `10.5281/zenodo.20999495` 3 times above (the line of the independent deposits, the BibTeX entry `Miguel2026Ponte` and its copies), and the README of this mirror did the same up to commit `ff882f81`. DataCite registers that DOI as **«Um: Grande Atrator»** (created 2026-06-28). The DOI of *A Ponte Einstein–Cartan–Miguel* is **`10.5281/zenodo.20630106`** («Nada pode ser puro, desde que seja mentira, porque nada é puro — A Ponte Einstein–Cartan–Miguel», registered 2026-06-10). Measured on DataCite on 2026-11-03 by the management session (c1) after the LAR manager found it through the orchestrator; the house already carried this erratum in the Atlas and in the memory `zenodo-um-absoluto` since 2026-09-16, and the site was corrected on 2026-09-19. On 2026-11-03 the sources of the generators were corrected (`tools/readme_pinado/readme_partes/citar.md`, `tools/gerar_portas.py`); the README and the portals follow from the regeneration. The sealed artifacts of the version «Um (absoluto) — Grande Atrator» keep the old string; this erratum stands beside them. The mentions above are kept as record: the ledger is not rewritten.
-
-### The Zenodo deposit of v409 (2026-11-08)
-
-Beside the custody of v409 (written on 2026-11-08 by the custody session of the Central, after the operator’s deposit): the operator deposited v409 on Zenodo, **[10.5281/zenodo.24053883](https://doi.org/10.5281/zenodo.24053883)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «v 409», published 2026-11-08, open access). The 15 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 13 to the Nós (`um.py` sha256 `53284ba461ecd940…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (`PORTA.md` as of commit `1c76ad4a`, `PORTA.json` as of commit `9036b439`: the JSON changed with the README commit of the same day). The previous deposit holds v401 (10.5281/zenodo.23649800). `CITATION.cff` now cites v409; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
-
-### The Zenodo deposit of v411 (2026-11-13)
-
-Beside the custody of v411 (written on 2026-11-13 by the custody session of the Central, after the operator’s deposit): the operator deposited v411 on Zenodo, **[10.5281/zenodo.24196546](https://doi.org/10.5281/zenodo.24196546)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «411», published 2026-11-13, open access). The 15 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 13 to the Nós (`um.py` sha256 `1203b1f9202020d6…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (`PORTA.md` as of commit `dc61e0c0`, `PORTA.json` as of commit `dc61e0c0`: the custody commit of v411). The previous deposit holds v409 (10.5281/zenodo.24053883). `CITATION.cff` now cites v411; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
-
-### The showcase revised: the statement of the H0DN × BG1 result and the README core (2026-11-13)
-

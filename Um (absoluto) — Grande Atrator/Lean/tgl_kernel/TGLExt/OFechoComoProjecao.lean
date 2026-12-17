@@ -5,11 +5,11 @@ import Mathlib.Data.Set.Basic
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O fecho como projeção (candidato, 14/12/2026)
+# O fecho como projeção
 
-Palavras do operador (14/12/2026): «Inscrita uma fórmula há uma projeção sobre si mesma de
+Leitura [ONTO]: Inscrita uma fórmula há uma projeção sobre si mesma de
 ordem sucessória (leitura) e isso é a resposta; a leitura da projeção (matriz) inscrita como
-sucessora de si mesma».
+sucessora de si mesma.
 
 ## 1. A projeção
 
