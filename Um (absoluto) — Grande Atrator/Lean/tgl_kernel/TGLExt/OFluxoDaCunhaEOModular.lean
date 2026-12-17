@@ -6,7 +6,7 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1600000
 
 /-!
-# O fluxo da cunha transformada é o fluxo de Tomita dela (candidato, 14/12/2026)
+# O fluxo da cunha transformada é o fluxo de Tomita dela
 
 `CunhasCovariantes` declara na sua régua: o KMS da cunha transformada «não é a identificação
 do fluxo com o grupo modular da cunha transformada». O kernel já tem essa identificação para

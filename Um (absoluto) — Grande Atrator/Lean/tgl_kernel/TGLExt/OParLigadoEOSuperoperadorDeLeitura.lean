@@ -1,13 +1,13 @@
 import TGLExt.AResolucaoDoPsibitEmH4
 
 /-!
-# O par ligado e o superoperador de leitura; o fator 2 do gerador (16/12/2026)
+# O par ligado e o superoperador de leitura; o fator 2 do gerador
 
 Dois abertos da resolução das cinco definições (`AResolucaoDoPsibitEmH4`) saem aqui em teorema.
 
 **O fator 2 deixa de ser hipótese solta.** Com `K_∂ = c (1 − P)` e o salto `√betatgl · √K_∂`,
 o passo devolve a leitura inteira e o resto com fator `1 − c·betatgl/2` (`o_passo_com_fator`).
-Exigir que o sinal volte com tamanho `1 − betatgl` (palavras do operador, 16/12) força `c = 2`
+Exigir que o sinal volte com tamanho `1 − betatgl` força `c = 2`
 (`o_fator_dois_e_forcado`), desde que `betatgl ≠ 0` e que haja coerência a apagar.
 E o 2 tem nome: `2 (1 − P) = 1 − M`, com `M = 2P − 1` o reflexo em torno do par
 (`K_e_um_menos_o_reflexo`), involução autoadjunta.

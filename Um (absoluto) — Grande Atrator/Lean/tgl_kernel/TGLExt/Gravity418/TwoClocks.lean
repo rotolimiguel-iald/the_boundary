@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Gravity418.GravitonTower
 import TGLExt.OGravitonEAParidade
 import TGLExt.OSeparadorEAsDuasPresencas
@@ -93,7 +93,3 @@ theorem finite_observation {β ε : ℝ} (hb : 0 < β) (h1 : β < 1)
 
 end Gravity418
 end
-#print axioms Gravity418.orbit_limit_fixed
-#print axioms Gravity418.pair_covariance
-#print axioms Gravity418.infinite_time_iff
-#print axioms Gravity418.finite_observation

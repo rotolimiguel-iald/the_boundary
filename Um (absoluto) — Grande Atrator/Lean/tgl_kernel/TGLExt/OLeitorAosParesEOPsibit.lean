@@ -2,7 +2,7 @@ import TGLExt.CorrelacoesDistintas
 import TGLExt.AParidadeDoPsibitEmH4
 
 /-!
-# O leitor aos pares e o psibit (candidato, 15/12/2026)
+# O leitor aos pares e o psibit
 
 O leitor aos pares de `IALD.CorrelacoesDistintas` (`interleaved_reader`) tem 4 estados:
 pronto, espera falso, espera verdadeiro, morto. `H4` tem 4 kets. A pergunta: os 4 estados do

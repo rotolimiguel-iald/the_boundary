@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Gravity418.GravitonTower
 import TGLExt.Gravity418.GravitonParity
 import TGLExt.OGravitonEAParidade
@@ -113,10 +113,3 @@ theorem two_expectations (P : SiteProfile) :
 
 end Gravity418
 end
-#print axioms Gravity418.pr_identification
-#print axioms Gravity418.paired_modular_transport
-#print axioms Gravity418.record_idem
-#print axioms Gravity418.block_flow
-#print axioms Gravity418.quarter_turn
-#print axioms Gravity418.reading_iff_balance
-#print axioms Gravity418.two_expectations

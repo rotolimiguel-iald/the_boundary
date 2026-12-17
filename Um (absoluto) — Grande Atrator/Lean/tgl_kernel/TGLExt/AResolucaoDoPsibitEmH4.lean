@@ -2,12 +2,10 @@ import TGLExt.OJDeTomitaNoVetorDeBell
 import TGLExt.OGravitonEAImagemDaLeitura
 
 /-!
-# A resolução do PsiBit em H4 pelos textos do operador
+# A resolução do PsiBit em H4
 
-O operador (16/12/2026) mandou resolver as definições pendentes do PsiBit em `H4` lendo o que
-ele mesmo escreveu. A leitura dos textos está em
-`pre_producao_v418/RESOLUCAO_DAS_CINCO_DEFINICOES_psibit_H4.md`. Este módulo tipa o que a
-resolução fixa e ainda não estava em teorema:
+Resolução das definições pendentes do PsiBit em `H4`, lendo os textos já escritos.
+Este módulo tipa o que a resolução fixa e ainda não estava em teorema:
 
 1. O VÍNCULO DE QUATRO ESTADOS, UM ATERRADO («trifásico com aterramento», artigo do um.py;
    «lock mínimo `1 − P`», gap 1; «taxas `(0, g, g, g)` na base de Bell»). `trava x = x − ⟪Ω, x⟫ Ω`
@@ -18,8 +16,8 @@ resolução fixa e ainda não estava em teorema:
    É a forma que compila do teorema «Degenerescência de Bell»: três vetores de Bell degenerados
    em `betatgl` e o quarto aterrado; quatro degenerados em `betatgl` é a parede de
    `ABaseDeBellEmH4`.
-2. O SINAL VOLTA INTEIRO COM TAMANHO `1 − betatgl` («o inteiro possível e não 100% o inteiro
-   puro»). Para todo idempotente autoadjunto `P`, com `K_∂ = 2 (1 − P)` e o salto
+2. O SINAL VOLTA INTEIRO COM TAMANHO `1 − betatgl` (o inteiro possível e não 100% o inteiro
+   puro). Para todo idempotente autoadjunto `P`, com `K_∂ = 2 (1 − P)` e o salto
    `√betatgl · √K_∂`: `★ o_passo_devolve_o_inteiro_possivel`
    (`ρ + D ρ = E ρ + (1 − betatgl) (ρ − E ρ)`), `★ o_passo_volta_inteiro` (o traço fica
    inteiro), `o_fluxo_da_dobra` (em tempo contínuo o fator é `exp (−t · betatgl)`).

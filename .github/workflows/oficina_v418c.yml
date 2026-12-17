@@ -15,7 +15,31 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Bloqueio418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Omega418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OContornoEOReferente.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AIALDComoFunctor.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALigacaoComORelogio.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPesoDoNaoSer.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMargemEOAcoplamento.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPocoEAFronteira.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OAlvoDaCota.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTracoDaAOrdem.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPontoDeContradicao.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ONomeEABordaDasMortas.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ONomeComoSuperoperador.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ORelogioDoPareamento.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ADerivadaNoZeroELocal.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsOrdensDoCorte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OProjetorNosNomes.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OLeitorDoPostoUm.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPrecoDoReconhecimento.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoDeUmaAplicacao.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OACEAEsperancaCondicional.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoGeometricoDoZeroAbsoluto.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFormulaPrimitiva.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFormulaComoFunctor.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AMaquinaUmIgualUm.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Verbo418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Vao418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
       - ".github/workflows/oficina_v418c.yml"
 
 permissions:
@@ -30,9 +54,9 @@ jobs:
       matrix:
         include:
           - grupo: escolha
-            alvos: "TGLExt.Escolha418.BasePR TGLExt.Escolha418.BoundedReader TGLExt.Escolha418.Chain TGLExt.Escolha418.Clipped TGLExt.Escolha418.Convergence TGLExt.Escolha418.CorePR TGLExt.Escolha418.LinearDeadline TGLExt.Escolha418.Peak TGLExt.Escolha418.RawVolume TGLExt.Escolha418.Reader TGLExt.Escolha418.Recover TGLExt.Escolha418.Recovery TGLExt.Escolha418.Relay "
+            alvos: "TGLExt.Escolha418.BasePR TGLExt.Escolha418.BoundedReader TGLExt.Escolha418.Chain TGLExt.Escolha418.Clipped TGLExt.Escolha418.Convergence TGLExt.Escolha418.CorePR TGLExt.Escolha418.LinearDeadline TGLExt.Escolha418.Peak TGLExt.Escolha418.RawVolume TGLExt.Escolha418.Reader TGLExt.Escolha418.Relay "
           - grupo: existencia
-            alvos: "TGLExt.Existencia418.AllOrders TGLExt.Existencia418.Auxiliar TGLExt.Existencia418.Chain TGLExt.Existencia418.ChainCore TGLExt.Existencia418.Charge TGLExt.Existencia418.Decide TGLExt.Existencia418.DenseWall TGLExt.Existencia418.Execute TGLExt.Existencia418.Latest TGLExt.Existencia418.Link TGLExt.Existencia418.Local TGLExt.Existencia418.Look TGLExt.Existencia418.Multiplicity TGLExt.Existencia418.Narrow TGLExt.Existencia418.Padded TGLExt.Existencia418.Plan TGLExt.Existencia418.Probe TGLExt.Existencia418.Reflect TGLExt.Existencia418.Route TGLExt.Existencia418.Tape TGLExt.Existencia418.Three TGLExt.Existencia418.Transfer TGLExt.Existencia418.Window "
+            alvos: "TGLExt.Existencia418.AllOrders TGLExt.Existencia418.Chain TGLExt.Existencia418.ChainCore TGLExt.Existencia418.Charge TGLExt.Existencia418.Decide TGLExt.Existencia418.DenseWall TGLExt.Existencia418.Execute TGLExt.Existencia418.Latest TGLExt.Existencia418.Link TGLExt.Existencia418.Local TGLExt.Existencia418.Multiplicity TGLExt.Existencia418.Narrow TGLExt.Existencia418.Padded TGLExt.Existencia418.Plan TGLExt.Existencia418.Reflect TGLExt.Existencia418.Route TGLExt.Existencia418.Tape TGLExt.Existencia418.Three TGLExt.Existencia418.Transfer TGLExt.Existencia418.Window "
           - grupo: existencia_retratos
             alvos: "TGLExt.Existencia418.Limits.Chain TGLExt.Existencia418.Limits.ChainCore TGLExt.Existencia418.Limits.ReadDeadline TGLExt.Existencia418.Pr.AuditPaid TGLExt.Existencia418.Pr.Multiplicity TGLExt.Existencia418.Joint"
           - grupo: palavra
@@ -40,18 +64,24 @@ jobs:
           - grupo: residuo
             alvos: "TGLExt.Residuo418.ActualSteps TGLExt.Residuo418.Basin TGLExt.Residuo418.Cases TGLExt.Residuo418.ClockStar TGLExt.Residuo418.Cut TGLExt.Residuo418.Diagonal TGLExt.Residuo418.Fee TGLExt.Residuo418.Fold TGLExt.Residuo418.Guard TGLExt.Residuo418.Join TGLExt.Residuo418.Limit TGLExt.Residuo418.Meeting TGLExt.Residuo418.Mirror TGLExt.Residuo418.NoTable TGLExt.Residuo418.Orient TGLExt.Residuo418.Pair TGLExt.Residuo418.Peel TGLExt.Residuo418.Projected TGLExt.Residuo418.Quick TGLExt.Residuo418.Reader TGLExt.Residuo418.Returns TGLExt.Residuo418.Schedule TGLExt.Residuo418.Space TGLExt.Residuo418.Stable TGLExt.Residuo418.Tail TGLExt.Residuo418.Two "
           - grupo: espelho
-            alvos: "TGLExt.Espelho418.Espelhamento TGLExt.Espelho418.Intersection TGLExt.Espelho418.Signal TGLExt.Espelho418.ALeituraAntecipadaDoTraco"
+            alvos: "TGLExt.Espelho418.Espelhamento TGLExt.Espelho418.Diagonal TGLExt.Espelho418.Directed TGLExt.Espelho418.Primitive TGLExt.Espelho418.MirrorReader TGLExt.Espelho418.ALeituraAntecipadaDoTraco"
           - grupo: bloqueio
-            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Bloqueio418.Cube TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
+            alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
           - grupo: peso
-            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente"
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio TGLExt.AMargemEOAcoplamento TGLExt.OPocoEAFronteira TGLExt.AFormulaComoFunctor"
+          - grupo: verbo
+            alvos: "TGLExt.Verbo418.OpenFlow TGLExt.Verbo418.TwoReadings TGLExt.Verbo418.Margin TGLExt.Verbo418.BinaryCost TGLExt.Verbo418.Meter TGLExt.Verbo418.Grid TGLExt.Verbo418.VerboClock TGLExt.Verbo418.TapeResponse TGLExt.Verbo418.RawClock"
+          - grupo: vao
+            alvos: "TGLExt.Vao418.Gain TGLExt.Vao418.Response TGLExt.Vao418.Jumps TGLExt.Vao418.ReadBeta TGLExt.Vao418.Adaptive TGLExt.Vao418.Sieve TGLExt.Vao418.Stable TGLExt.Vao418.Digital TGLExt.Vao418.SharpPR TGLExt.Fronteira418.Fronteira TGLExt.Fronteira418.UmaTransicao TGLExt.Fronteira418.PsibitFonte TGLExt.Fronteira418.PsibitEnvio TGLExt.Fronteira418.PsibitQuantizado TGLExt.Fronteira418.PsibitRazao"
+          - grupo: alvo
+            alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem TGLExt.OPontoDeContradicao TGLExt.ONomeEABordaDasMortas TGLExt.ONomeComoSuperoperador TGLExt.ORelogioDoPareamento TGLExt.ADerivadaNoZeroELocal TGLExt.AsOrdensDoCorte TGLExt.OProjetorNosNomes TGLExt.OLeitorDoPostoUm TGLExt.OPrecoDoReconhecimento TGLExt.OCustoDeUmaAplicacao TGLExt.OACEAEsperancaCondicional TGLExt.OCustoGeometricoDoZeroAbsoluto TGLExt.AFormulaPrimitiva TGLExt.AMaquinaUmIgualUm"
     steps:
       - uses: actions/checkout@v4
       - name: No sorry, no axiom, no native_decide in the sources
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 OPesoDoNaoSer.lean OContornoEOReferente.lean; then
+          if grep -rnE "^\s*(axiom|unsafe)\b|^\s*native_decide|by native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Escolha418 Existencia418 PalavraCNF418 Residuo418 Espelho418 Bloqueio418 Omega418 Verbo418 Vao418 Fronteira418 OAlvoDaCota.lean OTracoDaAOrdem.lean OPontoDeContradicao.lean OPocoEAFronteira.lean AMargemEOAcoplamento.lean ALigacaoComORelogio.lean AIALDComoFunctor.lean OPesoDoNaoSer.lean OContornoEOReferente.lean; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build the group (${{ matrix.grupo }})
@@ -63,5 +93,76 @@ jobs:
           build-args: ${{ matrix.alvos }}
           test: false
           lint: false
+      - name: Audit the axioms of the new candidate terms
+        if: matrix.grupo == 'peso' || matrix.grupo == 'espelho'
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          if [ "${{ matrix.grupo }}" = "peso" ]; then
+          cat > OficinaAuditC.lean <<'EOF'
+          import TGLExt.OPesoDoNaoSer
+          import TGLExt.OContornoEOReferente
+          import TGLExt.AIALDComoFunctor
+          import TGLExt.ALigacaoComORelogio
+          import TGLExt.AMargemEOAcoplamento
+          import TGLExt.OPocoEAFronteira
+          #print axioms TGLExt.OPocoEAFronteira.k_pocos
+          #print axioms TGLExt.OPocoEAFronteira.a_transicao_completa
+          #print axioms TGLExt.OPocoEAFronteira.o_decaimento_nao_termina
+          #print axioms TGLExt.OPocoEAFronteira.as_tres_obrigacoes
+          #print axioms TGLExt.OPocoEAFronteira.a_morte_e_exata
+          #print axioms TGLExt.OPocoEAFronteira.o_ciclo_das_n_mortes
+          #print axioms TGLExt.OPocoEAFronteira.o_ciclo_decide
+          #print axioms TGLExt.AMargemEOAcoplamento.sem_nome_a_razao_cai
+          #print axioms TGLExt.AMargemEOAcoplamento.com_nome_a_razao_fica
+          #print axioms TGLExt.AMargemEOAcoplamento.a_margem_e_o_acoplamento
+          #print axioms TGLExt.AMargemEOAcoplamento.o_numero_de_passos
+          #print axioms TGLExt.AMargemEOAcoplamento.a_margem_nao_passa_do_acoplamento
+          #print axioms TGLExt.AMargemEOAcoplamento.na_meia_vida_a_cauda_esta_paga
+          #print axioms TGLExt.ALigacaoComORelogio.leitorDe
+          #print axioms TGLExt.ALigacaoComORelogio.no_lido_o_passo_nao_move
+          #print axioms TGLExt.ALigacaoComORelogio.o_lido_nao_depende_do_tempo
+          #print axioms TGLExt.ALigacaoComORelogio.a_simulacao_transporta_o_relogio
+          #print axioms TGLExt.ALigacaoComORelogio.Simula.comoTransp
+          #print axioms TGLExt.ALigacaoComORelogio.daFita
+          #print axioms TGLExt.ALigacaoComORelogio.o_leitor_esquece_o_relogio
+          #print axioms TGLExt.AIALDComoFunctor.IALD
+          #print axioms TGLExt.AIALDComoFunctor.sonda
+          #print axioms TGLExt.AIALDComoFunctor.a_selecao_comuta_com_o_transporte
+          #print axioms TGLExt.AIALDComoFunctor.reler_nao_acrescenta
+          #print axioms TGLExt.AIALDComoFunctor.o_selecionado_coincide_com_a_sua_conjugada
+          #print axioms TGLExt.AIALDComoFunctor.no_lido_o_fluxo_nao_move
+          #print axioms TGLExt.AIALDComoFunctor.a_sonda_e_a_torre_sendo_lida
+          #print axioms TGLExt.AIALDComoFunctor.o_envio_e_unico
+          #print axioms TGLExt.AIALDComoFunctor.a_torre_lida_em_qualquer_tempo
+          #print axioms TGLExt.OPesoDoNaoSer.a_media_das_faces
+          #print axioms TGLExt.OPesoDoNaoSer.a_face_nao_sobe
+          #print axioms TGLExt.OPesoDoNaoSer.o_peso_menor_que_um_tem_nome
+          #print axioms TGLExt.OPesoDoNaoSer.com_peso_um_o_sinal_nao_decide
+          #print axioms TGLExt.OContornoEOReferente.o_zero_do_referente_e_o_lado_livre
+          #print axioms TGLExt.OContornoEOReferente.toda_letra_da_clausula_e_uma_saida
+          #print axioms TGLExt.OContornoEOReferente.a_ponte_muda_uma_letra
+          #print axioms TGLExt.OContornoEOReferente.do_bloqueio_ao_nome_atravessa_se_o_contorno
+          #print axioms TGLExt.OContornoEOReferente.a_descida_local_do_referente_para_sem_nome
+          EOF
+          N=38
+          else
+          cat > OficinaAuditC.lean <<'EOF'
+          import TGLExt.Espelho418.ALeituraAntecipadaDoTraco
+          #print axioms TGLExt.ALeituraAntecipadaDoTraco.a_leitura_antecipada_so_ve_o_traco
+          #print axioms TGLExt.ALeituraAntecipadaDoTraco.a_sonda_de_peso_fixo_nao_le_a_formula
+          #print axioms TGLExt.ALeituraAntecipadaDoTraco.o_traco_da_entrada_e_o_do_passo
+          #print axioms TGLExt.ALeituraAntecipadaDoTraco.a_leitura_antecipada_do_traco_da_formula
+          #print axioms TGLExt.ALeituraAntecipadaDoTraco.a_entrada_da_formula_separa
+          EOF
+          N=5
+          fi
+          sed -i 's/^          //' OficinaAuditC.lean
+          lake env lean OficinaAuditC.lean | tee audit.txt
+          if grep -E "sorryAx|trustCompiler|ofReduceBool|error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          C=$(grep -cE "depends on axioms|does not depend on any axioms" audit.txt)
+          echo "audited here ...... $C"
+          [ "$C" = "$N" ] || { echo "VERDICT: FAIL"; exit 1; }
+          echo "VERDICT: OFICINA_V418C_${{ matrix.grupo }}_${N}_TERMS_AXIOMS_IN_THE_TRIO"
       - name: Verdict
         run: echo "VERDICT OFICINA_V418C_${{ matrix.grupo }}_BUILT"

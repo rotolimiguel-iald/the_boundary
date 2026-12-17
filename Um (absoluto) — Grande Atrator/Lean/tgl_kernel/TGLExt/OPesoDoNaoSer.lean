@@ -2,10 +2,10 @@ import TGLExt.OFechoCompleto
 import Mathlib.Tactic
 
 /-!
-# O peso do não ser e o gradiente negativo lido (candidato, 15/12/2026)
+# O peso do não ser e o gradiente negativo lido
 
-Palavras do operador (15/12/2026): «o espaço de busca (sonda) é justamente o bloqueio
-(separação) do não ser - o que não pode ocupar o posto - gradiente negativo sendo lido».
+Leitura [ONTO]: o espaço de busca (sonda) é justamente o bloqueio
+(separação) do não ser - o que não pode ocupar o posto - gradiente negativo sendo lido.
 
 Cada cláusula bloqueia as palavras que a negam. Sem letra repetida, uma cláusula de largura `l`
 bloqueia a fração `2^(−l)` das palavras. O peso do não ser é a soma dessas frações, um número
@@ -276,7 +276,7 @@ theorem ergue_le : ∀ (k i : ℕ) (f : Form) (u : List Bool), u.length = i →
       have hn' : ∀ D ∈ fixa u.length (face u.length f) f, (D.map Prod.fst).Nodup := by
         intro D hD
         obtain ⟨C, hC, _, rfl⟩ := mem_fixa _ _ _ _ hD
-        have hs : semLetra u.length C <+ C := by
+        have hs : List.Sublist (semLetra u.length C) C := by
           unfold semLetra
           first
             | exact List.filter_sublist

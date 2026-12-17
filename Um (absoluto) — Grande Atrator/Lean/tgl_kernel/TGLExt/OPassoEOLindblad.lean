@@ -2,9 +2,9 @@ import TGLExt.OPassoEOFim
 import TGLExt.OLindbladDaFronteiraEmH4
 
 /-!
-# O passo `1 − betatgl` de `OPassoEOFim` é o fluxo sem salto do Lindblad da fronteira (candidato, 15/12/2026)
+# O passo `1 − betatgl` de `OPassoEOFim` é o fluxo sem salto do Lindblad da fronteira
 
-A ponte formal que faltava entre `OPassoEOFim` (o peso `(1 − β)^(k · custoCNF φ x)`) e
+A ponte formal entre `OPassoEOFim` (o peso `(1 − β)^(k · custoCNF φ x)`) e
 `OLindbladDaFronteiraEmH4` (o salto `√betatgl · √K`).
 
 O sistema: os estados são as atribuições `Fin n → Bool`. Cada cláusula `C` da fórmula dá um

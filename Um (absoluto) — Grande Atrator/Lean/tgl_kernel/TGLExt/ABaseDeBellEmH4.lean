@@ -1,7 +1,7 @@
 import TGLExt.AParidadeDoPsibitEmH4
 
 /-!
-# A base de Bell em H4 = ℂ² ⊗ ℂ² (candidato, 15/12/2026)
+# A base de Bell em H4 = ℂ² ⊗ ℂ²
 
 Continua `OPsibitEmH4` e `AParidadeDoPsibitEmH4`.
 

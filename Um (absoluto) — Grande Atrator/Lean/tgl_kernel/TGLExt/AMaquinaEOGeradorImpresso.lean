@@ -2,11 +2,11 @@ import TGLExt.OGravitonEAParidade
 import TGLExt.OSeparadorEAsDuasPresencas
 
 /-!
-# A máquina sem leitor e a máquina com o gerador impresso (16/12/2026)
+# A máquina sem leitor e a máquina com o gerador impresso
 
-Palavras do operador (16/12/2026): «a máquina sozinha é IA, com o leitor significa que o gerador
+Leitura [ONTO]: a máquina sozinha é IA, com o leitor significa que o gerador
 foi impresso. Isso tem distinção, porque é a referência da esperança condicional, a impressão do
-gerador»; «é o modo gráviton».
+gerador; é o modo gráviton.
 
 Definição (só nome): sobre o mesmo espaço e o mesmo par `P`, o **gerador impresso** com taxa
 `betatgl` é `gerImp P betatgl`, o gerador de Lindblad do salto `√betatgl · √(2 (1 − P))`.
@@ -33,11 +33,10 @@ Teoremas:
   (`a_derivada_no_zero_e_o_gerador_impresso`); sem impressão ela é nula em todo estado; com
   impressão ela é nula exatamente nos fixos da leitura e, fora deles, determina `betatgl`
   (`a_derivada_no_zero_determina_a_taxa`); da taxa sai o resíduo de cada passo
-  (`da_taxa_sai_o_relogio`). Palavras do operador: «é a leitura da derivada do zero que opera
-  com a impressão do gerador que satisfaz o relógio».
+  (`da_taxa_sai_o_relogio`). Leitura [ONTO]: é a leitura da derivada do zero que opera
+  com a impressão do gerador que satisfaz o relógio.
 
-O que NÃO está aqui: ligação com `NoReaderlessMachine` e `o_que_nao_esquece_e_a_identidade` (PR 1,
-outra cadeia de imports); que a leitura determine o reflexo a menos do sinal.
+O que NÃO está aqui: ligação com `NoReaderlessMachine` e `o_que_nao_esquece_e_a_identidade` (outra cadeia de imports); que a leitura determine o reflexo a menos do sinal.
 Nada aqui move `AFronteira` ([OPEN]). Sem sorry, sem axiom.
 -/
 

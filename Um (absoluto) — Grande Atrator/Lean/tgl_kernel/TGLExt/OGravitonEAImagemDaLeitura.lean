@@ -5,9 +5,9 @@ import TGLExt.OSemigrupoDeLindbladDaFronteira
 /-!
 # O transporte do Nome é a imagem do sinal
 
-Palavras do operador (15/12/2026): «o transporte do nome é a imagem do sinal», «que é onde a
-derivada do zero se anula, operação do gráviton», «é o espelhamento necessário da leitura
-primitiva».
+Leitura [ONTO]: o transporte do nome é a imagem do sinal, que é onde a
+derivada do zero se anula, operação do gráviton, é o espelhamento necessário da leitura
+primitiva.
 
 O que este módulo prova, com o gerador de Lindblad de salto `√betatgl · √K_∂`
 (`OLindbladDaFronteiraEmH4`) e o seu semigrupo (`OSemigrupoDeLindbladDaFronteira`):

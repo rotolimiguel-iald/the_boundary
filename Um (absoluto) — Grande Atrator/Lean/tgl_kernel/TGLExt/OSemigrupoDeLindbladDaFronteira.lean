@@ -5,7 +5,7 @@ import Mathlib.Analysis.Matrix.PosDef
 import TGLExt.OLindbladDaFronteiraEmH4
 
 /-!
-# O semigrupo de Lindblad da fronteira: positividade completa e `K` não diagonal (candidato, 15/12/2026)
+# O semigrupo de Lindblad da fronteira: positividade completa e `K` não diagonal
 
 Continua `OLindbladDaFronteiraEmH4` (o salto `√betatgl · √K`, o gerador e o passo). Lá ficou
 declarado em falta: a positividade do semigrupo para `K` geral e o caso `K` não diagonal.

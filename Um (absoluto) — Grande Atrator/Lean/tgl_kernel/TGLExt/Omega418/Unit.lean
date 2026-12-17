@@ -116,15 +116,3 @@ theorem unit_name (φ : CNF n) (h : -deriv (normalized φ) 0 = 1) :
 end
 end Omega418
 
-#print axioms Omega418.starts_at_one
-#print axioms Omega418.first_loss
-#print axioms Omega418.single_loss
-#print axioms Omega418.double_loss
-#print axioms Omega418.second_loss
-#print axioms Omega418.unit_iff
-#print axioms Omega418.centered
-#print axioms Omega418.flat_iff
-#print axioms Omega418.operator_iff
-#print axioms Omega418.unit_identity
-#print axioms Omega418.unit_no_name
-#print axioms Omega418.unit_name

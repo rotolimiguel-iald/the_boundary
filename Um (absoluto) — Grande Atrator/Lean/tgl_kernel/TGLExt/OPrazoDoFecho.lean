@@ -4,7 +4,7 @@ import Mathlib.Tactic.Linarith
 import TGLExt.OFechoInteiro
 
 /-!
-# O prazo do fecho (candidato, 15/12/2026)
+# O prazo do fecho
 
 `OFechoCompleto` e `OFechoInteiro` dizem que a resposta aparece em ALGUMA sucessão. Aqui a
 sucessão ganha prazo contado.

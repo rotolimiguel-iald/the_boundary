@@ -2,9 +2,9 @@ import Mathlib.LinearAlgebra.Matrix.PosDef
 import TGLExt.ABaseDeBellEmH4
 
 /-!
-# O gerador de Lindblad da fronteira, em dimensão finita e sobre H4 (candidato, 15/12/2026)
+# O gerador de Lindblad da fronteira, em dimensão finita e sobre H4
 
-Definição do operador (15/12/2026): o operador de Lindblad da teoria é
+Definição: o operador de Lindblad da teoria é
 `𝓛 = √betatgl · √K_∂`, com `K_∂` o gerador modular da fronteira; ele dá a dissipação
 irreversível que colapsa o sistema para um atrator identificável (a «jurisdição»).
 

@@ -1,14 +1,14 @@
 import TGLExt.OParLigadoEOSuperoperadorDeLeitura
 
 /-!
-# O separador no estado de Bell e as duas presenças (16/12/2026)
+# O separador no estado de Bell e as duas presenças
 
-Palavras do operador (16/12/2026): «antes da paridade, o que existe é simplesmente o separador no
+Leitura [ONTO]: antes da paridade, o que existe é simplesmente o separador no
 estado de Bell… uma vez que o estado de Bell é conjugado no fluxo modular, o relógio passa a
 estar presente. E a esperança condicional governa o fluxo modular… O que se tem no estado de Bell
 são duas presenças. Uma possível de pagar o custo e atravessar após o salto de Davies, e outra
 coincidente consigo, presente somente no infinito. Inalcançável, portanto, em tempo finito. Sem
-relógio».
+relógio.
 
 1. **O separador.** `Ω = Φ⁺` é separador e cíclico para a álgebra de um lado, e separador para
    a do outro lado (`Omega_e_separador`, `Omega_e_ciclico`, `Omega_e_separador_do_outro_lado`).

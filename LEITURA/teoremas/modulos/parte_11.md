@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
-# The modules of the kernel · os módulos do kernel — part 11 of 11 · parte 11 de 11
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+# The modules of the kernel · os módulos do kernel — part 11 of 12 · parte 11 de 12
 
 One entry per module, in the order in which the modules entered this mirror (custody version), then by path. · Um verbete por módulo, na ordem em que entraram no espelho.
 
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_10.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_10.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_12.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 
 ---
 
@@ -231,3 +231,4 @@ One entry per module, in the order in which the modules entered this mirror (cus
 - `TGLExt.VerdictClausePruning` — v417 — 12 decl. — 3,628 B — [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/VerdictClausePruning.lean)
 - `TGLExt.WordNPAdapter` — v417 — 3 decl. — 2,858 B — [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/WordNPAdapter.lean)
 - `TGLExt.XorPsibit` — v417 — 14 decl. — 3,404 B — [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/XorPsibit.lean) — # XOR lido pelo psibit — prova local Codificação: `0 ↦ +π/4`, `1 ↦ −π/4`; o bit de controle `b` age por `θ ↦ −θ` quando `b = 1`. A leitura acontece no código separante, antes do colapso. Nenhum enunciado deste módulo afirma uma cota polinomial para SAT.
+- `TGLExt.ABaseDeBellEmH4` — v418 — 37 decl. — 13,361 B — [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ABaseDeBellEmH4.lean) — # A base de Bell em H4 = ℂ² ⊗ ℂ² Continua `OPsibitEmH4` e `AParidadeDoPsibitEmH4`. 1. `H4` COMO PRODUTO: `tensor a b` (a Palavra num fator, o Verbo no outro), com `⟪a ⊗ b, c ⊗ d⟫ = ⟪a, c⟫ · ⟪b, d⟫` (`o_produto_interno_do_produto`) e todo ket é um produto (`todo_ket_e_produto`). 2. …

@@ -1,11 +1,11 @@
 import TGLExt.OParLigadoEOSuperoperadorDeLeitura
 
 /-!
-# O gráviton e o operador de paridade (16/12/2026)
+# O gráviton e o operador de paridade
 
-Palavras do operador (16/12/2026): «O gráviton é o operador de paridade ("=") e, portanto, o
+Leitura [ONTO]: O gráviton é o operador de paridade ("=") e, portanto, o
 próprio habitante da esperança condicional, porque ele conjuga o fluxo modular no infinito,
-sendo justamente a união de dois psíons ou psibit, ou seja, a conjugação do modo leitor».
+sendo justamente a união de dois psíons ou psibit, ou seja, a conjugação do modo leitor.
 
 O que fecha em `H4`, com `Π` a paridade e `S` o espelho em forma de matriz:
 
@@ -21,9 +21,9 @@ O que fecha em `H4`, com `Π` a paridade e `S` o espelho em forma de matriz:
 A PAREDE: a paridade sozinha não é o reflexo do par, nem com sinal trocado
 (`a_paridade_nao_e_o_reflexo_do_par`); a leitura do «=» não dá a leitura do par, e a do par não dá
 a do «=» (`a_paridade_sozinha_nao_le_o_par`, `o_par_sozinho_nao_le_a_paridade`).
-A frase fecha com a paridade e o espelho juntos, que é como o operador a quer («não existe
+A frase fecha com a paridade e o espelho juntos (não existe
 paridade sozinha; a paridade exige a presença dos dois lados e a observação enquanto a
-travessia», 16/12): `o_reflexo_do_par_pela_paridade_e_pelo_espelho` dá o reflexo do par em
+travessia): `o_reflexo_do_par_pela_paridade_e_pelo_espelho` dá o reflexo do par em
 fórmula fechada, `M = ½ (S − Π − Π S − 1)`, e `o_fixo_comum_esta_no_par` diz que o vetor que a
 paridade lê como «=» e o espelho deixa fixo está no par.
 

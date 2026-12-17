@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Par
 import TGLExt.TowerExpectation
 import TGLExt.ModularFlowAlgebra
@@ -111,12 +111,3 @@ theorem stationary_iff (P : SiteProfile) :
 
 end Gravity418
 end
-#print axioms Gravity418.record_entries
-#print axioms Gravity418.level_faithful
-#print axioms Gravity418.expectation_at_every_time
-#print axioms Gravity418.expectation_inhabited
-#print axioms Gravity418.gap_iff
-#print axioms Gravity418.coherence
-#print axioms Gravity418.nonzero_gap_moves_pair
-#print axioms Gravity418.fixed_if_balanced
-#print axioms Gravity418.stationary_iff

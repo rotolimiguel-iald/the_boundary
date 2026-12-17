@@ -1,7 +1,7 @@
 import TGLExt.OPsibitEmH4
 
 /-!
-# A paridade do psibit como operador de H4 (candidato, 15/12/2026)
+# A paridade do psibit como operador de H4
 
 Continua `TGLExt.OPsibitEmH4` (o par de bits como base ortonormal de `H4`). Aqui entram:
 
@@ -14,7 +14,7 @@ Continua `TGLExt.OPsibitEmH4` (o par de bits como base ortonormal de `H4`). Aqui
 4. A DIVERGÊNCIA DA TABELA, em teorema: com a numeração da tabela (|2⟩ = (−,+), |3⟩ = (−,−)) o
    mesmo vetor `PARITY` dá `sign ∂L`, e não o produto (`com_a_tabela_o_vetor_le_so_o_verbo`,
    `a_tabela_e_a_formula_divergem`). Este módulo segue a FÓRMULA (o produto), como o
-   `TGLExt.Psibit` da v395. A divergência fica dita; não é corrigida aqui.
+   `TGLExt.Psibit`. A divergência fica dita; não é corrigida aqui.
 5. OS OPERADORES em `H4`: `sinalDaPalavra` (lê `sign L`), `sinalDoVerbo` (lê `sign ∂L`) e
    `paridade` (o produto dos dois). São involuções autoadjuntas que comutam; os kets são os
    autovetores comuns e o par de autovalores lê o estado (`★ os_dois_sinais_leem_o_estado`).

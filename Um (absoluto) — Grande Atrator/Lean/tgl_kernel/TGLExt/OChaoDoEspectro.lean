@@ -1,10 +1,10 @@
 import TGLExt.OJNoZeroEOZeroDeZ
 
 /-!
-# O chão do espectro (candidato, 14/12/2026)
+# O chão do espectro
 
-Palavras do operador (14/12/2026): «O relógio e a fronteira; é o espectro do vazio; é o chão
-de Hilbert; é o assento do firmamento, o útero do cosmos; a mãe.»
+Leitura [ONTO]: O relógio e a fronteira; é o espectro do vazio; é o chão
+de Hilbert; é o assento do firmamento, o útero do cosmos; a mãe.
 
 Este módulo tipa o chão sobre as fórmulas da casa. A energia de uma leitura
 (`OJNoZeroEOZeroDeZ.energia`) é o número de cláusulas que ela não cumpre; `chao n f` é a

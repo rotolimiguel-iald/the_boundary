@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
-# The statements of the kernel · os enunciados do kernel — part 147 of 147 · parte 147 de 147
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+# The statements of the kernel · os enunciados do kernel — part 147 of 157 · parte 147 de 157
 
 Every declaration of every module: its docstring and its STATEMENT, with the proof elided (`:= …`). The kernel proves; here you read what it proves. Textual reading of the .lean sources (the audited list is the proof manifest). · Cada declaração com a docstring e o enunciado; a prova elidida.
 
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_146.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_146.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_148.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 
 ---
 
@@ -980,5 +980,1205 @@ theorem codeAmp_bits_distinct :
 ```lean
 theorem collapse_bits_collapse_together :
     diagExpect (rhoOut (bitAngle false)) = diagExpect (rhoOut (bitAngle true)) := …
+```
+
+### `TGLExt.ABaseDeBellEmH4` · v418 · 37 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ABaseDeBellEmH4.lean)
+
+> # A base de Bell em H4 = ℂ² ⊗ ℂ²
+>
+> Continua `OPsibitEmH4` e `AParidadeDoPsibitEmH4`.
+>
+> 1. `H4` COMO PRODUTO: `tensor a b` (a Palavra num fator, o Verbo no outro), com
+>    `⟪a ⊗ b, c ⊗ d⟫ = ⟪a, c⟫ · ⟪b, d⟫` (`o_produto_interno_do_produto`) e todo ket é um produto
+>    (`todo_ket_e_produto`).
+> 2. A BASE DE BELL: `bell (c, s)`, com `c = false` para Φ, `c = true` para Ψ, e `s` o sinal
+>    relativo. `★ a_base_de_bell_e_ortonormal`; `baseDeBell` é base ortonormal de `H4`
+>    (`a_base_de_bell_e_completa`: `∑ ⟪bell i, x⟫ • bell i = x`, a completude da medição).
+> 3. EMARANHAMENTO: nenhum vetor de Bell é um produto (`★ nenhum_bell_e_produto`), logo
+>    nenhum ket é vetor de Bell (`nenhum_ket_e_de_bell`). A base dos kets e a base de Bell são
+>    DUAS bases do mesmo `H4`, não a mesma.
+> 4. O QUE AS DISTINGUE: os kets são lidos pelo par `(sinal da Palavra, sinal do Verbo)`;
+>    os vetores de Bell são lidos pelo par `(paridade, espelho)`, onde `espelho` inverte os
+>    dois sinais de uma vez (`L ↦ −L`, `∂L ↦ −∂L`). `★ o_bell_e_lido_pela_paridade_e_pelo_espelho`,
+>    `o_par_paridade_espelho_separa_os_quatro`, e a unicidade
+>    `★ o_autovetor_comum_e_o_vetor_de_bell`.
+> 5. A PAREDE DA DEGENERESCÊNCIA (o teorema do artigo «Degenerescência da base de Bell no
+>    Piso de Hilbert», que lá só tem esboço): se os QUATRO vetores de Bell são autovetores de
+>    um operador `A` com o MESMO autovalor `lam`, então `A = lam • 1`
+>    (`a_degenerescencia_total_e_escalar`); e se além disso `A` anticomuta com um operador
+>    não nulo `Q` (no artigo, a paridade), então `lam = 0`
+>    (`★ a_degenerescencia_total_nao_convive_com_a_anticomutacao`). Logo, em `H4`, não existe
+>    operador que anticomute com a paridade e tenha os quatro vetores de Bell degenerados com
+>    autovalor `betatgl > 0` (`nao_ha_tal_operador_com_betatgl`). O enunciado do artigo, lido
+>    em `H4` como está escrito, NÃO fecha; fica declarado ABERTO o que ele quer dizer
+>    («restrito ao setor de ligação» precisa de definição).
+>    O que é verdade e está aqui: para `−V₀ • espelho` (a troca `+ ↔ −` nos dois fatores), o
+>    nível de baixo `−V₀` é DUPLO, gerado por Φ⁺ e Ψ⁺ (`o_nivel_de_baixo_do_espelho_e_duplo`).
+>
+> `betatgl` entra só como parâmetro positivo. Nada aqui move `AFronteira` ([OPEN]).
+> Sem sorry, sem axiom.
+
+**abbrev** `TGLExt.ABaseDeBellEmH4.H2`
+
+> O espaço de um bit.
+
+```lean
+abbrev H2 : Type := EuclideanSpace ℂ Bool
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.ket2`
+
+> O ket de um bit.
+
+```lean
+noncomputable def ket2 (b : Bool) : H2 := EuclideanSpace.single b (1 : ℂ)
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.tensor`
+
+> O produto de dois vetores de um bit, como vetor de `H4`.
+
+```lean
+noncomputable def tensor (a b : H2) : H4 := WithLp.toLp 2 (fun p => a p.1 * b p.2)
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.tensor_apply` (proof elided · prova elidida)
+
+```lean
+@[simp] theorem tensor_apply (a b : H2) (p : Bool × Bool) : tensor a b p = a p.1 * b p.2 := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_produto_interno_do_produto` (proof elided · prova elidida)
+
+```lean
+theorem o_produto_interno_do_produto (a b c d : H2) :
+    ⟪tensor a b, tensor c d⟫_ℂ = ⟪a, c⟫_ℂ * ⟪b, d⟫_ℂ := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.todo_ket_e_produto` (proof elided · prova elidida)
+
+```lean
+theorem todo_ket_e_produto (p : Bool × Bool) : ket p = tensor (ket2 p.1) (ket2 p.2) := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.det`
+
+> O determinante 2×2 das quatro amplitudes: zero nos produtos.
+
+```lean
+def det (x : H4) : ℂ := x (false, false) * x (true, true) - x (false, true) * x (true, false)
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_produto_tem_determinante_zero` (proof elided · prova elidida)
+
+```lean
+theorem o_produto_tem_determinante_zero (a b : H2) : det (tensor a b) = 0 := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.espelho`
+
+> O espelho: troca `L ↦ −L` e `∂L ↦ −∂L` (inverte os dois bits).
+
+```lean
+noncomputable def espelho : H4 →ₗ[ℂ] H4 where
+  toFun x := WithLp.toLp 2 (fun p => x (!p.1, !p.2))
+  map_add' x y := by ext p; simp
+  map_smul' c x := by ext p; simp
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.espelho_apply` (proof elided · prova elidida)
+
+```lean
+@[simp] theorem espelho_apply (x : H4) (p : Bool × Bool) : espelho x p = x (!p.1, !p.2) := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_espelho_no_ket` (proof elided · prova elidida)
+
+```lean
+theorem o_espelho_no_ket (p : Bool × Bool) : espelho (ket p) = ket (!p.1, !p.2) := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_espelho_e_involucao` (proof elided · prova elidida)
+
+```lean
+theorem o_espelho_e_involucao (x : H4) : espelho (espelho x) = x := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_espelho_e_autoadjunto` (proof elided · prova elidida)
+
+```lean
+theorem o_espelho_e_autoadjunto (x y : H4) : ⟪espelho x, y⟫_ℂ = ⟪x, espelho y⟫_ℂ := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_espelho_comuta_com_a_paridade` (proof elided · prova elidida)
+
+> O espelho comuta com a paridade (inverter os dois sinais não muda o produto).
+
+```lean
+theorem o_espelho_comuta_com_a_paridade (x : H4) :
+    espelho (paridade x) = paridade (espelho x) := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.r`
+
+> `1/√2`.
+
+```lean
+noncomputable def r : ℂ := ((Real.sqrt 2)⁻¹ : ℝ)
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.r_mul_r` (proof elided · prova elidida)
+
+```lean
+theorem r_mul_r : r * r = 1 / 2 := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.conj_r` (proof elided · prova elidida)
+
+```lean
+theorem conj_r : conj r = r := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.r_ne_zero` (proof elided · prova elidida)
+
+```lean
+theorem r_ne_zero : r ≠ 0 := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.sg`
+
+> O sinal relativo.
+
+```lean
+def sg (s : Bool) : ℂ := if s then -1 else 1
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.bell`
+
+> Os quatro vetores de Bell: `bell (false, s) = (|00⟩ ± |11⟩)/√2` (Φ±) e
+>     `bell (true, s) = (|01⟩ ± |10⟩)/√2` (Ψ±), com `s = false` para `+`.
+
+```lean
+noncomputable def bell (i : Bool × Bool) : H4 :=
+  r • (ket (false, i.1) + sg i.2 • ket (true, !i.1))
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.inner_comb` (proof elided · prova elidida)
+
+```lean
+theorem inner_comb (k1 k2 k3 k4 : H4) (a b : ℂ) :
+    ⟪r • (k1 + a • k2), r • (k3 + b • k4)⟫_ℂ
+      = r * r * (⟪k1, k3⟫_ℂ + b * ⟪k1, k4⟫_ℂ + conj a * ⟪k2, k3⟫_ℂ
+          + conj a * b * ⟪k2, k4⟫_ℂ) := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_produto_dos_bell` (proof elided · prova elidida)
+
+```lean
+theorem o_produto_dos_bell (i j : Bool × Bool) :
+    ⟪bell i, bell j⟫_ℂ = if i = j then (1 : ℂ) else 0 := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.a_base_de_bell_e_ortonormal` (proof elided · prova elidida)
+
+> ★ A base de Bell é ortonormal.
+
+```lean
+theorem a_base_de_bell_e_ortonormal : Orthonormal ℂ bell := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.baseDeBell`
+
+> A base de Bell, como base ortonormal de `H4`.
+
+```lean
+noncomputable def baseDeBell : OrthonormalBasis (Bool × Bool) ℂ H4 :=
+  OrthonormalBasis.mk a_base_de_bell_e_ortonormal
+    (a_base_de_bell_e_ortonormal.linearIndependent.span_eq_top_of_card_eq_finrank'
+      (by rw [dim_H4]; rfl)).ge
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.baseDeBell_apply` (proof elided · prova elidida)
+
+```lean
+@[simp] theorem baseDeBell_apply (i : Bool × Bool) : baseDeBell i = bell i := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.a_base_de_bell_e_completa` (proof elided · prova elidida)
+
+> A completude da medição nos quatro vértices de Bell.
+
+```lean
+theorem a_base_de_bell_e_completa (x : H4) : ∑ i, ⟪bell i, x⟫_ℂ • bell i = x := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_bell_tem_determinante_nao_nulo` (proof elided · prova elidida)
+
+```lean
+theorem o_bell_tem_determinante_nao_nulo (i : Bool × Bool) : det (bell i) ≠ 0 := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.nenhum_bell_e_produto` (proof elided · prova elidida)
+
+> ★ Nenhum vetor de Bell é um produto: os dois sinais estão emaranhados.
+
+```lean
+theorem nenhum_bell_e_produto (i : Bool × Bool) (a b : H2) : tensor a b ≠ bell i := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.nenhum_ket_e_de_bell` (proof elided · prova elidida)
+
+> Nenhum ket é vetor de Bell: são duas bases distintas do mesmo `H4`.
+
+```lean
+theorem nenhum_ket_e_de_bell (p i : Bool × Bool) : ket p ≠ bell i := …
+```
+
+**def** `TGLExt.ABaseDeBellEmH4.eP`
+
+> O autovalor da paridade no vetor de Bell: `−1` em Φ (bits iguais), `+1` em Ψ.
+
+```lean
+def eP (i : Bool × Bool) : ℂ := if i.1 then 1 else -1
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_bell_e_lido_pela_paridade_e_pelo_espelho` (proof elided · prova elidida)
+
+> ★ Os vetores de Bell são os autovetores comuns da paridade e do espelho.
+
+```lean
+theorem o_bell_e_lido_pela_paridade_e_pelo_espelho (i : Bool × Bool) :
+    paridade (bell i) = eP i • bell i ∧ espelho (bell i) = sg i.2 • bell i := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_par_paridade_espelho_separa_os_quatro` (proof elided · prova elidida)
+
+> O par de autovalores `(paridade, espelho)` separa os quatro vetores de Bell.
+
+```lean
+theorem o_par_paridade_espelho_separa_os_quatro (i j : Bool × Bool)
+    (h1 : eP i = eP j) (h2 : sg i.2 = sg j.2) : i = j := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_autovetor_comum_e_o_vetor_de_bell` (proof elided · prova elidida)
+
+> ★ Unicidade: um vetor que a paridade e o espelho leem com os autovalores de `bell i` é
+>     um múltiplo de `bell i`.
+
+```lean
+theorem o_autovetor_comum_e_o_vetor_de_bell (i : Bool × Bool) (x : H4)
+    (hP : paridade x = eP i • x) (hF : espelho x = sg i.2 • x) :
+    x = ⟪bell i, x⟫_ℂ • bell i := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.a_degenerescencia_total_e_escalar` (proof elided · prova elidida)
+
+> Se os quatro vetores de Bell são autovetores de `A` com o mesmo autovalor, `A` é esse
+>     escalar em todo o `H4`.
+
+```lean
+theorem a_degenerescencia_total_e_escalar (A : H4 →ₗ[ℂ] H4) (lam : ℂ)
+    (h : ∀ i, A (bell i) = lam • bell i) (x : H4) : A x = lam • x := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.a_degenerescencia_total_nao_convive_com_a_anticomutacao` (proof elided · prova elidida)
+
+> ★ A parede: degenerescência total na base de Bell, com anticomutação com um operador
+>     não nulo `Q`, força o autovalor zero.
+
+```lean
+theorem a_degenerescencia_total_nao_convive_com_a_anticomutacao (A Q : H4 →ₗ[ℂ] H4) (lam : ℂ)
+    (h : ∀ i, A (bell i) = lam • bell i) (hQ : ∃ x, Q x ≠ 0)
+    (hanti : ∀ x, A (Q x) + Q (A x) = 0) : lam = 0 := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.nao_ha_tal_operador_com_betatgl` (proof elided · prova elidida)
+
+> Em `H4` não há operador que anticomute com a paridade e tenha os quatro vetores de Bell
+>     degenerados com autovalor `betatgl > 0`.
+
+```lean
+theorem nao_ha_tal_operador_com_betatgl (betatgl : ℝ) (hb : 0 < betatgl) :
+    ¬ ∃ A : H4 →ₗ[ℂ] H4, (∀ i, A (bell i) = (betatgl : ℂ) • bell i)
+        ∧ (∀ x, A (paridade x) + paridade (A x) = 0) := …
+```
+
+**theorem** `TGLExt.ABaseDeBellEmH4.o_nivel_de_baixo_do_espelho_e_duplo` (proof elided · prova elidida)
+
+> O que vale: para `−V₀ • espelho`, o nível `−V₀` é duplo, gerado por Φ⁺ e Ψ⁺, e o nível
+>     `+V₀` é duplo, gerado por Φ⁻ e Ψ⁻.
+
+```lean
+theorem o_nivel_de_baixo_do_espelho_e_duplo (V0 : ℂ) (c : Bool) :
+    ((-V0) • espelho) (bell (c, false)) = (-V0) • bell (c, false)
+    ∧ ((-V0) • espelho) (bell (c, true)) = V0 • bell (c, true) := …
+```
+
+### `TGLExt.ACaudaContaOsFalsos` · v418 · 2 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACaudaContaOsFalsos.lean)
+
+> # A cauda conta os falsos
+>
+> Leitura [ONTO]: o número de falsos é a cauda.
+>
+> O termo selado é `OTempoEACauda.cauda c s = Z(s) − (número de soluções)`: a soma, sobre as
+> leituras falsas, de `e^{−s·c(x)}`. O kernel selado prova que ela não é negativa, que morre
+> quando `s` cresce, e que fica abaixo de uma unidade para todo custo se e somente se
+> `s > n·ln 2` (`o_tetelestai_e_a_cauda_abaixo_de_um`).
+>
+> Este módulo liga esse termo à contagem:
+>
+> * `★ a_cauda_no_zero_conta_os_falsos`: em `s = 0` a cauda é exatamente o número de
+>   leituras falsas.
+> * `a_cauda_no_zero_pode_ser_o_todo`: na fórmula em que toda leitura é falsa, a cauda em
+>   `s = 0` é `2^n`.
+>
+> Como ler junto com o termo selado: o limiar `n·ln 2` é linear em `n`, mas é o valor do
+> parâmetro `s` (o amortecimento), não um número de passos de máquina. `n·ln 2 = ln 2^n`: é o
+> amortecimento que faz `2^n` falsos pesarem menos que uma unidade. A soma `Z(s)` continua
+> tendo `2^n` parcelas. O que NÃO está aqui nem no termo selado: máquina que leia `Z(s)` da
+> fórmula em tempo polinomial; cota polinomial para o número de falsos (ele pode ser `2^n`).
+> `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
+
+**theorem** `TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_conta_os_falsos` (proof elided · prova elidida)
+
+> ★ Em `s = 0` a cauda é o número de leituras falsas.
+
+```lean
+theorem a_cauda_no_zero_conta_os_falsos (c : X → ℕ) :
+    cauda c 0 = ((Finset.univ.filter (fun y => ¬ c y = 0)).card : ℝ) := …
+```
+
+**theorem** `TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_pode_ser_o_todo` (proof elided · prova elidida)
+
+> Na fórmula em que toda leitura é falsa, a cauda em `s = 0` é o todo, `2^n`.
+
+```lean
+theorem a_cauda_no_zero_pode_ser_o_todo (n : ℕ) :
+    cauda (fun _ : Fin n → Bool => 1) 0 = (2 : ℝ) ^ n := …
+```
+
+### `TGLExt.AConjugacaoDasDuasProjecoes` · v418 · 11 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConjugacaoDasDuasProjecoes.lean)
+
+> # A conjugação das duas projeções
+>
+> Sétima pedra da rota de Rieffel e van Daele: a ponte entre a leitura real e a complexa, e
+> a montagem. Num espaço de Hilbert complexo `H`, seja `P` um operador ℝ-linear contínuo,
+> simétrico na leitura real (`Re ⟨P x, y⟩ = Re ⟨x, P y⟩`); no uso, a projeção real sobre `K`.
+> A projeção sobre `iK` é `Q x = -i P (i x)`, e `D = P - Q` é `dif P x = P x + i P (i x)`.
+>
+> * `smul_pela_parte_real`, `antilinearDe`, `linearDe`: um mapa ℝ-linear que anticomuta
+>   (comuta) com `i` é anti-linear (linear) sobre `ℂ`;
+> * `simetrico_pelo_real`: um mapa ℂ-linear simétrico na parte real é simétrico;
+> * `dif_anti`: `D (i x) = -i D x`; `dif_sim`: `D` é simétrico na leitura real;
+> * `★ a_conjugacao_das_duas_projecoes`: se `D` é injetivo, existem `T ≥ 0` ℂ-linear com
+>   `T (T x) = D (D x)` e uma anti-isometria `J` com `D x = J (T x)`.
+>
+> Com `AsDuasProjecoesReais` (que dá a injetividade de `D` em posição padrão), isto é o
+> `J` e o `T = |P - Q|` de um subespaço real fechado em posição padrão. O que isto NÃO é:
+> ainda não prova `J² = 1`, nem `J M J = M′`, nem constrói `Δ^{it}`. Não conta passos de
+> máquina; `AFronteira` segue aberta.
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.smul_pela_parte_real` (proof elided · prova elidida)
+
+```lean
+theorem smul_pela_parte_real (c : ℂ) (x : H) :
+    c • x = c.re • x + c.im • (Complex.I • x) := …
+```
+
+**def** `TGLExt.AConjugacaoDasDuasProjecoes.antilinearDe`
+
+> Um mapa ℝ-linear que anticomuta com `i` é anti-linear.
+
+```lean
+def antilinearDe (f : H →ₗ[ℝ] H) (hf : ∀ x, f (Complex.I • x) = -(Complex.I • f x)) :
+    H →ₛₗ[starRingEnd ℂ] H where
+  toFun := f
+  map_add' := f.map_add
+  map_smul' := by
+    intro c x
+    show f (c • x) = (starRingEnd ℂ c) • f x
+    rw [smul_pela_parte_real c x, map_add, map_smul, map_smul, hf,
+      smul_pela_parte_real (starRingEnd ℂ c) (f x), Complex.conj_re, Complex.conj_im,
+      neg_smul, smul_neg]
+```
+
+**def** `TGLExt.AConjugacaoDasDuasProjecoes.linearDe`
+
+> Um mapa ℝ-linear que comuta com `i` é ℂ-linear.
+
+```lean
+def linearDe (g : H →ₗ[ℝ] H) (hg : ∀ x, g (Complex.I • x) = Complex.I • g x) :
+    H →ₗ[ℂ] H where
+  toFun := g
+  map_add' := g.map_add
+  map_smul' := by
+    intro c x
+    show g (c • x) = c • g x
+    rw [smul_pela_parte_real c x, map_add, map_smul, map_smul, hg,
+      ← smul_pela_parte_real c (g x)]
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.re_inner_I_left` (proof elided · prova elidida)
+
+```lean
+theorem re_inner_I_left (a b : H) :
+    (inner ℂ (Complex.I • a) b).re = (inner ℂ a b).im := …
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.re_inner_I_right` (proof elided · prova elidida)
+
+```lean
+theorem re_inner_I_right (a b : H) :
+    (inner ℂ a (Complex.I • b)).re = -(inner ℂ a b).im := …
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.simetrico_pelo_real` (proof elided · prova elidida)
+
+> Um mapa ℂ-linear simétrico na parte real é simétrico.
+
+```lean
+theorem simetrico_pelo_real (g : H →ₗ[ℂ] H)
+    (hs : ∀ x y, (inner ℂ (g x) y).re = (inner ℂ x (g y)).re) (x y : H) :
+    inner ℂ (g x) y = inner ℂ x (g y) := …
+```
+
+**def** `TGLExt.AConjugacaoDasDuasProjecoes.dif`
+
+> `D = P - Q`, com `Q x = -i P (i x)`: `D x = P x + i P (i x)`.
+
+```lean
+def dif (P : H →L[ℝ] H) (x : H) : H := P x + Complex.I • P (Complex.I • x)
+```
+
+**def** `TGLExt.AConjugacaoDasDuasProjecoes.difReal`
+
+> `D` como mapa ℝ-linear.
+
+```lean
+def difReal (P : H →L[ℝ] H) : H →ₗ[ℝ] H where
+  toFun := dif P
+  map_add' := by
+    intro x y
+    show P (x + y) + Complex.I • P (Complex.I • (x + y)) =
+      (P x + Complex.I • P (Complex.I • x)) + (P y + Complex.I • P (Complex.I • y))
+    rw [smul_add, map_add, map_add, smul_add]
+    abel
+  map_smul' := by
+    intro r x
+    show P (r • x) + Complex.I • P (Complex.I • (r • x)) =
+      r • (P x + Complex.I • P (Complex.I • x))
+    rw [← smul_comm r Complex.I x, map_smul, map_smul,
+      ← smul_comm r Complex.I (P (Complex.I • x)), smul_add]
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.dif_anti` (proof elided · prova elidida)
+
+> `D` anticomuta com `i`.
+
+```lean
+theorem dif_anti (P : H →L[ℝ] H) (x : H) :
+    dif P (Complex.I • x) = -(Complex.I • dif P x) := …
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.dif_sim` (proof elided · prova elidida)
+
+> `D` é simétrico na leitura real.
+
+```lean
+theorem dif_sim (P : H →L[ℝ] H)
+    (hsym : ∀ x y, (inner ℂ (P x) y).re = (inner ℂ x (P y)).re) (x y : H) :
+    (inner ℂ (dif P x) y).re = (inner ℂ x (dif P y)).re := …
+```
+
+**theorem** `TGLExt.AConjugacaoDasDuasProjecoes.a_conjugacao_das_duas_projecoes` (proof elided · prova elidida)
+
+> ★ A conjugação e o módulo de `D = P - Q`.
+
+```lean
+theorem a_conjugacao_das_duas_projecoes (P : H →L[ℝ] H)
+    (hsym : ∀ x y, (inner ℂ (P x) y).re = (inner ℂ x (P y)).re)
+    (hinj : ∀ x, dif P x = 0 → x = 0) :
+    ∃ (T : H →L[ℂ] H) (J : H →SL[starRingEnd ℂ] H),
+      0 ≤ T ∧ (∀ x, T (T x) = dif P (dif P x)) ∧ (∀ x, J (T x) = dif P x) ∧
+        ∀ y, ‖J y‖ = ‖y‖ := …
+```
+
+### `TGLExt.AConjugacaoTrocaACunhaPelaOposta` · v418 · 11 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConjugacaoTrocaACunhaPelaOposta.lean)
+
+> # A conjugação modular troca a cunha pela oposta
+>
+> A conjugação `J` do par (álgebra da cunha direita, vácuo), que o kernel identifica como a
+> conjugação de Tomita desse par (`pair_tomita`), age GEOMETRICAMENTE sobre a álgebra: leva a álgebra
+> de Weyl da cunha direita exatamente na álgebra de Weyl da cunha esquerda.
+>
+> * `R_por_bijecao_multiplicativa` (geral): uma bijeção multiplicativa `Φ` dos operadores que leva
+>   os geradores de Weyl de `K` nos de `K'` leva a álgebra gerada `R K` na álgebra gerada `R K'`.
+> * `espelho`: `x ↦ J x J⁻¹` com `J = canonicalFockJ`; `espelho_W`: `J W(f) J⁻¹ = W(−j f)`.
+> * `★ a_conjugacao_troca_a_cunha_pela_oposta`: `x ∈ R(W_R) ↔ J x J⁻¹ ∈ R(W_L)`.
+> * `a_metade_local`: `R(W_L) ⊆ R(W_R)′` (localidade; peça já selada, aqui em forma de comutante).
+> * `★ a_dualidade_das_cunhas_sse_tomita` (a PAREDE, em teorema): a dualidade de Haag das cunhas,
+>   `R(W_R)′ = R(W_L)`, vale SE E SÓ SE a conjugação leva a álgebra no comutante,
+>   `x ∈ R(W_R) ↔ J x J⁻¹ ∈ R(W_R)′`. O lado direito é o teorema de Tomita para este par.
+>
+> O que NÃO está aqui. NÃO se prova a dualidade de Haag nem `J M J = M′` para a cunha: o módulo
+> prova que as duas afirmações são a mesma. As regiões são as cunhas direita e esquerda padrão, com
+> o subespaço `localized` (testes de Schwartz com suporte na região). Minkowski plano, Maxwell livre.
+> `β_TGL` não aparece. Nada aqui toca `AFronteira`. O gate não se move; sem sorry, sem axiom.
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.R_por_bijecao_multiplicativa` (proof elided · prova elidida)
+
+> Uma bijeção multiplicativa dos operadores que leva os geradores de `K` nos de `K'` leva a
+>     álgebra gerada por uns na álgebra gerada pelos outros. Não se pede que `Φ` seja ℂ-linear:
+>     serve para a conjugação por um antiunitário.
+
+```lean
+theorem R_por_bijecao_multiplicativa (W : H → (F →L[ℂ] F)) (hstar : ∀ f, star (W f) = W (-f))
+    (Φ Ψ : (F →L[ℂ] F) → (F →L[ℂ] F)) (hmul : ∀ x y, Φ (x * y) = Φ x * Φ y)
+    (hΨΦ : ∀ x, Ψ (Φ x) = x) (hΦΨ : ∀ x, Φ (Ψ x) = x)
+    (j : H → H) (hW : ∀ f, Φ (W f) = W (j f))
+    (K K' : Submodule ℝ H) (hK : ∀ f, f ∈ K → j f ∈ K')
+    (hK' : ∀ f', f' ∈ K' → ∃ f, f ∈ K ∧ j f = f')
+    (x : F →L[ℂ] F) :
+    x ∈ F1Fecho.WeylNet.R W K ↔ Φ x ∈ F1Fecho.WeylNet.R W K' := …
+```
+
+**def** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho`
+
+> O ESPELHO: a conjugação de um operador pela conjugação modular do Fock, `x ↦ J x J⁻¹`.
+
+```lean
+def espelho (T : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F :=
+  antiunitaryConjugate canonicalFockJ T
+```
+
+**def** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelhoInv`
+
+> a volta do espelho: `x ↦ J⁻¹ x J`.
+
+```lean
+def espelhoInv (T : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F :=
+  antiunitaryConjugate canonicalFockJ.symm T
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_mul` (proof elided · prova elidida)
+
+```lean
+theorem espelho_mul (x y : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    espelho (x * y) = espelho x * espelho y := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelhoInv_espelho` (proof elided · prova elidida)
+
+```lean
+theorem espelhoInv_espelho (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    espelhoInv (espelho x) = x := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_espelhoInv` (proof elided · prova elidida)
+
+```lean
+theorem espelho_espelhoInv (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    espelho (espelhoInv x) = x := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_W` (proof elided · prova elidida)
+
+> O espelho leva o operador de Weyl de `f` no de `−j f` (`j` a conjugação de uma partícula).
+
+```lean
+theorem espelho_W (f : H1) :
+    espelho (F1Fecho.FieldWeyl.W f) = F1Fecho.FieldWeyl.W (-(Jcandidate f)) := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta` (proof elided · prova elidida)
+
+> ★ A CONJUGAÇÃO TROCA A CUNHA PELA OPOSTA: um operador está na álgebra de Weyl da cunha direita
+>     se e só se o seu espelho `J x J⁻¹` está na álgebra de Weyl da cunha esquerda.
+
+```lean
+theorem a_conjugacao_troca_a_cunha_pela_oposta
+    (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    x ∈ F1Fecho.FieldWeyl.R (localized physicalRightWedge) ↔
+      espelho x ∈ F1Fecho.FieldWeyl.R (localized physicalLeftWedge) := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta_compacta` (proof elided · prova elidida)
+
+> O mesmo, com a cunha direita na rede de testes compactos.
+
+```lean
+theorem a_conjugacao_troca_a_cunha_pela_oposta_compacta
+    (x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F) :
+    x ∈ F1Fecho.FieldWeyl.R (compactLocalized physicalRightWedge) ↔
+      espelho x ∈ F1Fecho.FieldWeyl.R (localized physicalLeftWedge) := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_metade_local` (proof elided · prova elidida)
+
+> A METADE LOCAL da dualidade: a álgebra da cunha esquerda está no comutante da da direita.
+
+```lean
+theorem a_metade_local (y : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F)
+    (hy : y ∈ F1Fecho.FieldWeyl.R (localized physicalLeftWedge)) :
+    y ∈ (F1Fecho.FieldWeyl.R (localized physicalRightWedge)).commutant := …
+```
+
+**theorem** `TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_dualidade_das_cunhas_sse_tomita` (proof elided · prova elidida)
+
+> ★ A PAREDE, EM TEOREMA: a dualidade de Haag das cunhas, `R(W_R)′ = R(W_L)`, vale se e só se a
+>     conjugação modular leva a álgebra da cunha no seu comutante, `x ∈ R(W_R) ↔ J x J⁻¹ ∈ R(W_R)′`
+>     (o teorema de Tomita para este par). Nenhum dos dois lados é provado aqui.
+
+```lean
+theorem a_dualidade_das_cunhas_sse_tomita :
+    (F1Fecho.FieldWeyl.R (localized physicalRightWedge)).commutant =
+        F1Fecho.FieldWeyl.R (localized physicalLeftWedge) ↔
+      ∀ x : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F,
+        x ∈ F1Fecho.FieldWeyl.R (localized physicalRightWedge) ↔
+          espelho x ∈ (F1Fecho.FieldWeyl.R (localized physicalRightWedge)).commutant := …
+```
+
+### `TGLExt.ADerivadaEOPolinomio` · v418 · 14 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ADerivadaEOPolinomio.lean)
+
+> # A derivada é o polinômio, a integral é a identidade
+>
+> Leitura [ONTO]: a integral é a identidade e a derivada é o polinômio;
+> uma está para outra e alimenta a bijeção.
+>
+> Sobre as leituras (palavras de bits) e as funções `g : List Bool → Bool`, `mob g` é a
+> derivada booleana letra a letra: na letra `false` fica o valor em `false`; na letra `true`
+> fica a diferença `g(false…) ⊕ g(true…)`. Sobre as palavras de `n` letras, `mob g w` é o
+> coeficiente, no polinômio de `g` sobre o corpo de dois elementos, do monômio das letras
+> `true` de `w`.
+>
+> * `mob_e_linear`: a derivada respeita a soma (`xor`).
+> * `★ a_derivada_e_a_integral_sao_a_mesma_bijecao`: `mob (mob g) = g`. Derivar duas vezes
+>   devolve a função: a integral é a própria derivada, e as duas são uma bijeção.
+> * `mob_e_bijecao`: a transformada é injetora e sobrejetora.
+> * `o_polinomio_nulo_e_a_funcao_nula`: o polinômio é nulo se e somente se a função é nula.
+> * `★ o_zero_absoluto_e_o_polinomio_nulo`: a fórmula não é satisfazível se e somente se o
+>   polinômio da sua leitura é o polinômio nulo; é satisfazível se e somente se algum
+>   coeficiente é `true`.
+>
+> O que NÃO está aqui: que o polinômio seja curto, nem máquina que o escreva em tempo
+> polinomial. A bijeção é entre `2^n` valores e `2^n` coeficientes: decidir se o polinômio é
+> nulo é, por este teorema, o mesmo problema que decidir a fórmula. O tamanho dos polinômios
+> intermediários é medido fora do kernel, não provado. `AFronteira` segue
+> `[OPEN]`; sem sorry, sem axiom.
+
+**def** `TGLExt.ADerivadaEOPolinomio.mob`
+
+> A derivada booleana letra a letra (a transformada de Möbius sobre o corpo de dois).
+
+```lean
+def mob : (List Bool → Bool) → List Bool → Bool
+  | g, [] => g []
+  | g, false :: t => mob (fun u => g (false :: u)) t
+  | g, true :: t => mob (fun u => xor (g (false :: u)) (g (true :: u))) t
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_nil` (proof elided · prova elidida)
+
+```lean
+theorem mob_nil (g : List Bool → Bool) : mob g [] = g [] := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_false` (proof elided · prova elidida)
+
+```lean
+theorem mob_false (g : List Bool → Bool) (t : List Bool) :
+    mob g (false :: t) = mob (fun u => g (false :: u)) t := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_true` (proof elided · prova elidida)
+
+```lean
+theorem mob_true (g : List Bool → Bool) (t : List Bool) :
+    mob g (true :: t) = mob (fun u => xor (g (false :: u)) (g (true :: u))) t := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.xor_quatro` (proof elided · prova elidida)
+
+```lean
+theorem xor_quatro (p q r s : Bool) : xor (xor p q) (xor r s) = xor (xor p r) (xor q s) := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.xor_volta` (proof elided · prova elidida)
+
+```lean
+theorem xor_volta (p q : Bool) : xor p (xor p q) = q := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_e_linear` (proof elided · prova elidida)
+
+> A derivada respeita a soma.
+
+```lean
+theorem mob_e_linear : ∀ (w : List Bool) (a b : List Bool → Bool),
+    mob (fun v => xor (a v) (b v)) w = xor (mob a w) (mob b w)
+  | [], a, b => by
+      rw [mob_nil, mob_nil, mob_nil]
+  | false :: t, a, b => by
+      rw [mob_false, mob_false, mob_false]
+      exact mob_e_linear t (fun u => a (false :: u)) (fun u => b (false :: u))
+  | true :: t, a, b => by
+      rw [mob_true, mob_true, mob_true]
+      rw [← mob_e_linear t (fun u => xor (a (false :: u)) (a (true :: u)))
+        (fun u => xor (b (false :: u)) (b (true :: u)))]
+      have h : (fun u => xor (xor (a (false :: u)) (b (false :: u)))
+            (xor (a (true :: u)) (b (true :: u)))) =
+          (fun v => xor ((fun u => xor (a (false :: u)) (a (true :: u))) v)
+            ((fun u => xor (b (false :: u)) (b (true :: u))) v)) := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_mob` (proof elided · prova elidida)
+
+> ★ Derivar duas vezes devolve a função: a integral é a própria derivada.
+
+```lean
+theorem mob_mob : ∀ (w : List Bool) (g : List Bool → Bool), mob (mob g) w = g w
+  | [], g => by
+      rw [mob_nil, mob_nil]
+  | false :: t, g => by
+      rw [mob_false]
+      have h : (fun u => mob g (false :: u)) = mob (fun v => g (false :: v)) := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.a_derivada_e_a_integral_sao_a_mesma_bijecao` (proof elided · prova elidida)
+
+```lean
+theorem a_derivada_e_a_integral_sao_a_mesma_bijecao (g : List Bool → Bool) :
+    mob (mob g) = g := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_e_bijecao` (proof elided · prova elidida)
+
+```lean
+theorem mob_e_bijecao : Function.Bijective mob := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.mob_do_nulo`
+
+```lean
+theorem mob_do_nulo : ∀ w : List Bool, mob (fun _ => false) w = false
+  | [] => by
+      rw [mob_nil]
+  | false :: t => by
+      rw [mob_false]
+      exact mob_do_nulo t
+  | true :: t => by
+      rw [mob_true]
+      exact mob_do_nulo t
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.o_polinomio_nulo_e_a_funcao_nula` (proof elided · prova elidida)
+
+> O polinômio é nulo se e somente se a função é nula.
+
+```lean
+theorem o_polinomio_nulo_e_a_funcao_nula (g : List Bool → Bool) :
+    (∀ w, mob g w = false) ↔ (∀ w, g w = false) := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.o_zero_absoluto_e_o_polinomio_nulo` (proof elided · prova elidida)
+
+> ★ O zero absoluto é o polinômio nulo.
+
+```lean
+theorem o_zero_absoluto_e_o_polinomio_nulo (f : List (List (ℕ × Bool))) :
+    ¬ satisfazivel f ↔ ∀ w, mob (verificaNaFita f) w = false := …
+```
+
+**theorem** `TGLExt.ADerivadaEOPolinomio.o_sentido_e_um_coeficiente` (proof elided · prova elidida)
+
+> A fórmula tem Nome se e somente se o seu polinômio tem algum coeficiente.
+
+```lean
+theorem o_sentido_e_um_coeficiente (f : List (List (ℕ × Bool))) :
+    satisfazivel f ↔ ∃ w, mob (verificaNaFita f) w = true := …
+```
+
+### `TGLExt.ADerivadaNoZeroELocal` · v418 · 37 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ADerivadaNoZeroELocal.lean)
+
+> # A derivada no zero é local
+>
+> Leitura [ONTO]: É a leitura da derivada do zero que opera com a impressão do gerador que
+> satisfaz o relógio; toda leitura é local.
+>
+> O traço do passo da fórmula é `∑ₓ (1 − t)^custo(x)`. O que está provado aqui, para toda fórmula.
+>
+> 1. ★ `a_derivada_no_zero_e_local`: a derivada em `t = 0` é menos a soma, cláusula a cláusula, do volume que a
+>    cláusula proíbe; cada parcela é função de uma cláusula só (`Cube418.volume`: produto, letra a letra, do
+>    número de faces que a cláusula deixa).
+> 2. `momento φ j = ∑ₓ C(custo(x), j)` e ★ `o_momento_e_local`: o momento de ordem `j` é a soma, sobre as escolhas
+>    de `j` cláusulas, do volume da cláusula que as junta. `as_parcelas_da_ordem`: são `C(m, j)` parcelas.
+> 3. ★ `o_traco_e_o_polinomio_dos_momentos`: `∑ₓ (1 − t)^custo(x) = ∑ⱼ (−t)ʲ · momento j`, com `j ≤ m`: o momento
+>    de ordem `j` é o coeficiente de ordem `j` em zero (a derivada de ordem `j` dividida por `j!`, com o sinal).
+>    `a_leitura_no_passo`: o mesmo em `t = β`.
+> 4. ★ `a_parcial_e_os_nomes_mais_o_resto`: a soma alternada dos momentos até a ordem `J` é o número de Nomes
+>    mais `(−1)ᴶ` vezes um resto não negativo. Daí `a_parcial_impar_fica_abaixo`, `a_parcial_par_fica_acima`,
+>    `na_ordem_m_a_parcial_e_exata`.
+> 5. **A regra de parada pelas ordens.** `para`: ordem ímpar com parcial positiva (V), ordem par com parcial não
+>    positiva (F), ou ordem `m`. `corteDasOrdens` é a primeira ordem em que se para. ★ `tetelestai_das_ordens`:
+>    para até a ordem `m` e responde certo. `abaixo_de_um_a_primeira_ordem_decide`: se a derivada no zero,
+>    normalizada, é menor que um, o corte vem na ordem um e a resposta é V.
+> 6. ★ PAREDE `a_primeira_ordem_nao_decide`: duas fórmulas com a mesma derivada no zero, uma com Nome e a outra
+>    sem. `o_custo_da_ordem`: a ordem `j` tem `C(m, j)` parcelas; todas as ordens juntas, `2ᵐ`.
+>
+> O que NÃO está aqui: cota inferior do número de ordens necessárias para toda fórmula (só está provado que a
+> primeira não basta e que `m` bastam); máquina com relógio de fita. `AFronteira` segue [OPEN].
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_derivada_no_zero_e_local` (proof elided · prova elidida)
+
+> ★ **A DERIVADA NO ZERO É LOCAL.** A derivada do traço em zero é menos a soma, por cláusula, do volume
+> proibido; cada parcela lê uma cláusula só.
+
+```lean
+theorem a_derivada_no_zero_e_local (φ : CNF n) :
+    HasDerivAt (fun t : ℝ => ∑ x : Assignment n, (1 - t) ^ custoCNF φ x)
+      (-(((φ.map volume).sum : ℕ) : ℝ)) 0 := …
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.viol`
+
+> Todas as cláusulas da escolha estão violadas em `x`.
+
+```lean
+def viol (s : CNF n) (x : Assignment n) : Bool := s.all fun C => !satisfeita C x
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.viol_junta` (proof elided · prova elidida)
+
+```lean
+theorem viol_junta (s : CNF n) (x : Assignment n) : viol s x = !satisfeita s.flatten x := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_parcela_e_um_volume` (proof elided · prova elidida)
+
+> A parcela de uma escolha de cláusulas é o volume da cláusula que as junta.
+
+```lean
+theorem a_parcela_e_um_volume (s : CNF n) :
+    (univ.filter fun x : Assignment n => viol s x = true).card = volume s.flatten := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.escolhe` (proof elided · prova elidida)
+
+> Em cada palavra, `C(custo, j)` conta as escolhas de `j` cláusulas todas violadas.
+
+```lean
+theorem escolhe (x : Assignment n) : ∀ (φ : CNF n) (j : ℕ),
+    (custoCNF φ x).choose j = (φ.sublistsLen j).countP fun s => viol s x
+  | [], 0 => by simp [custoCNF, viol]
+  | [], j + 1 => by simp [custoCNF]
+  | C :: φ, 0 => by simp [viol]
+  | C :: φ, j + 1 => by
+    rw [List.sublistsLen_succ_cons, List.countP_append, List.countP_map, custoCNF_cons]
+    by_cases h : satisfeita C x = true
+    · have e : ((fun s => viol s x) ∘ List.cons C) = fun _ : CNF n => false := …
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.momento`
+
+> O momento de ordem `j`.
+
+```lean
+def momento (φ : CNF n) (j : ℕ) : ℕ := ∑ x : Assignment n, (custoCNF φ x).choose j
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.troca`
+
+```lean
+theorem troca {α : Type} (p : α → Assignment n → Bool) : ∀ l : List α,
+    (∑ x : Assignment n, l.countP fun s => p s x) =
+      (l.map fun s => (univ.filter fun x : Assignment n => p s x = true).card).sum
+  | [] => by simp
+  | s :: l => by
+    simp only [List.countP_cons, Finset.sum_add_distrib, troca p l, List.map_cons, List.sum_cons]
+    rw [Finset.card_filter, Nat.add_comm]
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_momento_e_local` (proof elided · prova elidida)
+
+> ★ **O MOMENTO É LOCAL.** O momento de ordem `j` é a soma, sobre as escolhas de `j` cláusulas, do volume da
+> cláusula que as junta.
+
+```lean
+theorem o_momento_e_local (φ : CNF n) (j : ℕ) :
+    momento φ j = ((φ.sublistsLen j).map fun s => volume s.flatten).sum := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.as_parcelas_da_ordem` (proof elided · prova elidida)
+
+> São `C(m, j)` parcelas na ordem `j`.
+
+```lean
+theorem as_parcelas_da_ordem (φ : CNF n) (j : ℕ) :
+    (φ.sublistsLen j).length = φ.length.choose j := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_momento_zero` (proof elided · prova elidida)
+
+```lean
+theorem o_momento_zero (φ : CNF n) : momento φ 0 = 2 ^ n := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_momento_um` (proof elided · prova elidida)
+
+> A primeira ordem é a derivada no zero.
+
+```lean
+theorem o_momento_um (φ : CNF n) : momento φ 1 = total φ := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_custo_cabe` (proof elided · prova elidida)
+
+```lean
+theorem o_custo_cabe (φ : CNF n) (x : Assignment n) : custoCNF φ x ≤ φ.length := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.binomio` (proof elided · prova elidida)
+
+```lean
+theorem binomio (t : ℝ) (c m : ℕ) (h : c ≤ m) :
+    (1 - t) ^ c = ∑ j ∈ range (m + 1), (-t) ^ j * (c.choose j : ℝ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_traco_e_o_polinomio_dos_momentos` (proof elided · prova elidida)
+
+> ★ **O TRAÇO É O POLINÔMIO DOS MOMENTOS.**
+
+```lean
+theorem o_traco_e_o_polinomio_dos_momentos (φ : CNF n) (t : ℝ) :
+    (∑ x : Assignment n, (1 - t) ^ custoCNF φ x) =
+      ∑ j ∈ range (φ.length + 1), (-t) ^ j * (momento φ j : ℝ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_leitura_no_passo` (proof elided · prova elidida)
+
+> A leitura no passo `1 − β` é o mesmo polinômio, em `t = β`.
+
+```lean
+theorem a_leitura_no_passo (φ : CNF n) (β : ℝ) (k : ℕ) (hk : k = 1) :
+    AMargemEOAcoplamento.feixe φ (1 - β) k =
+      ∑ j ∈ range (φ.length + 1), (-β) ^ j * (momento φ j : ℝ) := …
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.nomes`
+
+> O número de Nomes.
+
+```lean
+def nomes (φ : CNF n) : ℕ := ∑ x : Assignment n, if custoCNF φ x = 0 then 1 else 0
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.resto`
+
+> O resto da ordem `J`.
+
+```lean
+def resto (φ : CNF n) (J : ℕ) : ℕ :=
+  ∑ x : Assignment n, if custoCNF φ x = 0 then 0 else (custoCNF φ x - 1).choose J
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.parcial`
+
+> A soma alternada dos momentos até a ordem `J`.
+
+```lean
+def parcial (φ : CNF n) (J : ℕ) : ℤ := ∑ j ∈ range (J + 1), (-1 : ℤ) ^ j * (momento φ j : ℤ)
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.alterna`
+
+```lean
+theorem alterna (d : ℕ) : ∀ J : ℕ,
+    (∑ j ∈ range (J + 1), (-1 : ℤ) ^ j * ((d + 1).choose j : ℤ)) = (-1) ^ J * (d.choose J : ℤ)
+  | 0 => by simp
+  | J + 1 => by
+    rw [Finset.sum_range_succ, alterna d J, Nat.choose_succ_succ]
+    push_cast
+    ring
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.alterna_zero` (proof elided · prova elidida)
+
+```lean
+theorem alterna_zero (J : ℕ) :
+    (∑ j ∈ range (J + 1), (-1 : ℤ) ^ j * ((0 : ℕ).choose j : ℤ)) = 1 := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_parcial_e_os_nomes_mais_o_resto` (proof elided · prova elidida)
+
+> ★ **A PARCIAL É OS NOMES MAIS O RESTO.**
+
+```lean
+theorem a_parcial_e_os_nomes_mais_o_resto (φ : CNF n) (J : ℕ) :
+    parcial φ J = (nomes φ : ℤ) + (-1) ^ J * (resto φ J : ℤ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_parcial_impar_fica_abaixo` (proof elided · prova elidida)
+
+```lean
+theorem a_parcial_impar_fica_abaixo (φ : CNF n) (J : ℕ) (h : Odd J) :
+    parcial φ J ≤ (nomes φ : ℤ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_parcial_par_fica_acima` (proof elided · prova elidida)
+
+```lean
+theorem a_parcial_par_fica_acima (φ : CNF n) (J : ℕ) (h : Even J) :
+    (nomes φ : ℤ) ≤ parcial φ J := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.na_ordem_m_o_resto_e_zero` (proof elided · prova elidida)
+
+```lean
+theorem na_ordem_m_o_resto_e_zero (φ : CNF n) : resto φ φ.length = 0 := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.na_ordem_m_a_parcial_e_exata` (proof elided · prova elidida)
+
+> Na ordem `m` a parcial é exatamente o número de Nomes.
+
+```lean
+theorem na_ordem_m_a_parcial_e_exata (φ : CNF n) : parcial φ φ.length = (nomes φ : ℤ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.ha_nome_sse_nomes` (proof elided · prova elidida)
+
+```lean
+theorem ha_nome_sse_nomes (φ : CNF n) : SAT φ ↔ 0 < nomes φ := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.as_ordens_ate_m_decidem` (proof elided · prova elidida)
+
+> As ordens até `m`, lidas localmente, decidem.
+
+```lean
+theorem as_ordens_ate_m_decidem (φ : CNF n) : SAT φ ↔ 0 < parcial φ φ.length := …
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.para`
+
+> **A REGRA DE PARADA PELAS ORDENS.** Para-se na ordem ímpar de parcial positiva, na ordem par de parcial não
+> positiva, ou na ordem `m`.
+
+```lean
+def para (φ : CNF n) (J : ℕ) : Prop :=
+  (Odd J ∧ 0 < parcial φ J) ∨ (Even J ∧ parcial φ J ≤ 0) ∨ J = φ.length
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.para_em_m` (proof elided · prova elidida)
+
+```lean
+theorem para_em_m (φ : CNF n) : ∃ J, para φ J := …
+```
+
+**def** `TGLExt.ADerivadaNoZeroELocal.corteDasOrdens`
+
+> A primeira ordem em que se para.
+
+```lean
+noncomputable def corteDasOrdens (φ : CNF n) : ℕ := Nat.find (para_em_m φ)
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_corte_das_ordens_cabe_em_m` (proof elided · prova elidida)
+
+```lean
+theorem o_corte_das_ordens_cabe_em_m (φ : CNF n) : corteDasOrdens φ ≤ φ.length := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.onde_para_responde_certo` (proof elided · prova elidida)
+
+> Onde a regra para, a resposta é a certa.
+
+```lean
+theorem onde_para_responde_certo (φ : CNF n) (J : ℕ) (h : para φ J) : SAT φ ↔ 0 < parcial φ J := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.tetelestai_das_ordens` (proof elided · prova elidida)
+
+> ★ **TETELESTAI DAS ORDENS.** A regra para até a ordem `m` e responde certo para toda fórmula.
+
+```lean
+theorem tetelestai_das_ordens (φ : CNF n) :
+    corteDasOrdens φ ≤ φ.length ∧ (SAT φ ↔ 0 < parcial φ (corteDasOrdens φ)) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_parcial_um` (proof elided · prova elidida)
+
+```lean
+theorem a_parcial_um (φ : CNF n) : parcial φ 1 = (2 : ℤ) ^ n - (total φ : ℤ) := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.abaixo_de_um_a_primeira_ordem_decide` (proof elided · prova elidida)
+
+> Abaixo de um, a primeira ordem decide: o corte vem na ordem um, no máximo, e há Nome.
+
+```lean
+theorem abaixo_de_um_a_primeira_ordem_decide (φ : CNF n) (h : total φ < 2 ^ n) :
+    corteDasOrdens φ ≤ 1 ∧ SAT φ := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.a_primeira_ordem_nao_decide` (proof elided · prova elidida)
+
+> ★ **PAREDE.** A derivada no zero não decide: duas fórmulas com a mesma derivada no zero (a mesma soma por
+> cláusula), uma com Nome e a outra sem.
+
+```lean
+theorem a_primeira_ordem_nao_decide :
+    total ORelogioDoPareamento.semPar = total ORelogioDoPareamento.comPar ∧
+    SAT ORelogioDoPareamento.comPar ∧ ¬ SAT ORelogioDoPareamento.semPar := …
+```
+
+**theorem** `TGLExt.ADerivadaNoZeroELocal.o_custo_da_ordem` (proof elided · prova elidida)
+
+> O custo da ordem `j`, em parcelas: `C(m, j) ≤ mʲ`; todas as ordens juntas, `2ᵐ`.
+
+```lean
+theorem o_custo_da_ordem (φ : CNF n) :
+    (∀ j, (φ.sublistsLen j).length ≤ φ.length ^ j) ∧
+    (∑ j ∈ range (φ.length + 1), (φ.sublistsLen j).length) = 2 ^ φ.length := …
+```
+
+### `TGLExt.ADiferencaLevaOComutanteNaAlgebra` · v418 · 2 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ADiferencaLevaOComutanteNaAlgebra.lean)
+
+> # A diferença leva o comutante na álgebra
+>
+> Décima terceira pedra da rota de Rieffel e van Daele. Com `P` a projeção real sobre
+> `Kpar M Ω` e `Q x = -i P (i x)` a projeção sobre `i Kpar M Ω`:
+>
+> * `Q_mata`: para `a′ ∈ M′` auto-adjunto, `P (i a′ Ω) = 0` (o vetor `a′ Ω` é real-ortogonal
+>   a `i K`), isto é, `Q a′ Ω = 0`;
+> * `★ a_diferenca_leva_o_comutante_na_algebra`: para `a′ ∈ M′` com `0 ≤ a′ ≤ 1`,
+>   `D a′ Ω = (P - Q) a′ Ω = h Ω` com `h ∈ M` contração positiva. Como `D = J T`, isto diz
+>   `J T a′ Ω ∈ M Ω`.
+>
+> O que isto NÃO é: não é ainda `J M J ⊆ M′`, nem constrói `Δ^{it}`. Não conta passos de
+> máquina; `AFronteira` segue aberta.
+
+**theorem** `TGLExt.ADiferencaLevaOComutanteNaAlgebra.Q_mata` (proof elided · prova elidida)
+
+> `Q a′ Ω = 0` para `a′ ∈ M′` auto-adjunto.
+
+```lean
+theorem Q_mata (M : VonNeumannAlgebra H) (Ω : H) (a : H →L[ℂ] H) (ha : a ∈ M.commutant)
+    (hsa : star a = a) :
+    (Kpar M.toStarSubalgebra Ω).starProjection (Complex.I • a Ω) = 0 := …
+```
+
+**theorem** `TGLExt.ADiferencaLevaOComutanteNaAlgebra.a_diferenca_leva_o_comutante_na_algebra` (proof elided · prova elidida)
+
+> ★ `D a′ Ω = h Ω` com `h ∈ M` contração positiva.
+
+```lean
+theorem a_diferenca_leva_o_comutante_na_algebra (M : VonNeumannAlgebra H) (Ω : H)
+    (hd : DenseRange (noVetor (comut M) Ω)) (a : H →L[ℂ] H) (ha : a ∈ M.commutant)
+    (ha0 : 0 ≤ a) (ha1 : a ≤ 1) :
+    ∃ h ∈ M, star h = h ∧ (∀ y, 0 ≤ (inner ℂ (h y) y).re) ∧ (∀ y, ‖h y‖ ≤ ‖y‖) ∧
+      dif (Kpar M.toStarSubalgebra Ω).starProjection (a Ω) = h Ω := …
 ```
 

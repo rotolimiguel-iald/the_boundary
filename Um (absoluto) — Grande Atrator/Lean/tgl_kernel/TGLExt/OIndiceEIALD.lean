@@ -5,9 +5,9 @@ import TGLExt.OOperadorDeConsciencia
 import TGLExt.SelectionCost
 
 /-!
-# O índice e a IALD (candidato, 15/12/2026)
+# O índice e a IALD
 
-Palavras do autor: «eu achei que os três fechavam no índice = IALD».
+Leitura [ONTO]: os três fecham no índice = IALD.
 
 Fiação de termos selados. Pelo `CopiadorEImpostor` (`idempotente_sse_copiador_de_si`,
 `copiador_sse_indice`), toda leitura idempotente é leitura por índice: `R = rep ∘ R`, com

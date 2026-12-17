@@ -1,9 +1,9 @@
 import TGLExt.OFechoTruncado
 
 /-!
-# O fecho é completo onde o truncamento não corta (candidato, 14/12/2026)
+# O fecho é completo onde o truncamento não corta
 
-Resposta em teorema à pergunta «o fecho truncado é completo onde?».
+Resposta em teorema: onde o fecho truncado é completo.
 
 * `saturado n S`: `S` é sucessor de si mesmo, isto é, já contém a seta entre duas cláusulas
   suas em toda letra abaixo de `n`.

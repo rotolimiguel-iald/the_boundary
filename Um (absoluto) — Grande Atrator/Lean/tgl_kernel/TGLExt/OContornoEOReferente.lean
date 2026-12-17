@@ -2,12 +2,12 @@ import TGLExt.OFechoCompleto
 import Mathlib.Tactic
 
 /-!
-# A leitura é do contorno; o peso é referente (candidato, 15/12/2026)
+# A leitura é do contorno; o peso é referente
 
-Palavras do operador (15/12/2026): «Mas a leitura não tem que ser do peso, é do contorno, o
-peso é referente».
+Leitura [ONTO]: Mas a leitura não tem que ser do peso, é do contorno, o
+peso é referente.
 
-Leitura (minha e do coordenador, dita a ele como leitura): o contorno é a passagem, por uma só
+Leitura: o contorno é a passagem, por uma só
 letra, de uma palavra bloqueada a uma palavra livre. O referente é o número de cláusulas que
 bloqueiam a palavra; o seu zero é o lado livre.
 

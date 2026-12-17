@@ -5,8 +5,8 @@ import TGLExt.OGravitonEAImagemDaLeitura
 /-!
 # O gráviton do kernel no atrator de Lindblad
 
-Palavras do operador (15/12/2026): «o transporte do nome é a imagem do sinal, que é onde a
-derivada do zero se anula, operação do gráviton».
+Leitura [ONTO]: o transporte do nome é a imagem do sinal, que é onde a
+derivada do zero se anula, operação do gráviton.
 
 O kernel selado já tem o centro do gráviton: `projPlus`, que é
 `¼ · (ε₊⊗ε₊)(ε₋⊗ε₋)` (`IALDGraviton.projPlus_stationed_is_the_helicity_ladder`), e a leitura

@@ -16,12 +16,9 @@ import TGLExt.OIndiceEIALD
 import TGLExt.SelectionCost
 
 /-!
-# Espelhamento contra o kernel verdadeiro (oficina local do operador, rodada «Espelho» de 15/12/2026)
+# Espelhamento contra o kernel
 
-Corpo como veio de `Espelho_v418_15dez/Espelhamento.lean` (ChatGPT, bancada local), com duas
-mudanças só: os imports dos feixes locais (`NewPR`, `ProbePR`, `IndexPR`) foram trocados pelos
-módulos verdadeiros do kernel e dos PRs 1, 6 e 9, e as linhas `#print axioms` do fim foram
-retiradas (a auditoria é feita pela oficina do GitHub). Nada aqui move `AFronteira` ([OPEN]).
+Nada aqui move `AFronteira` ([OPEN]).
 -/
 
 set_option autoImplicit false

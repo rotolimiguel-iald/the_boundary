@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Gravity418.Commutation
 set_option autoImplicit false
 set_option maxHeartbeats 2400000
@@ -73,7 +73,3 @@ theorem expectation_limit_after_transport (P : SiteProfile) (t : ℝ)
 
 end Gravity418
 end
-#print axioms Gravity418.complementary_balance
-#print axioms Gravity418.genuine_flow
-#print axioms Gravity418.during_traversal
-#print axioms Gravity418.expectation_limit_after_transport

@@ -2,12 +2,11 @@ import TGLExt.AParedeDaCota
 import TGLExt.OTrianguloAberto
 
 /-!
-# A máquina com posto (candidato, 14/12/2026)
+# A máquina com posto
 
-Palavras do operador (14/12/2026): «Não há relógio em P, senão o ângulo, a abertura; o passo
-é puro. […] O ato seria o input.» E: «Eu não estou dizendo que ele não possa ser conjugado
-em tipagem e nem que ele não seja polinomial, porque ele é justamente nome. Nome é esse
-posto que pode ser ocupado dessa função.»
+Leitura [ONTO]: Não há relógio em P, senão o ângulo, a abertura; o passo
+é puro. […] O ato seria o input, e ele é
+justamente nome: nome é esse posto que pode ser ocupado dessa função.
 
 Este módulo tipa o posto. O código é fixo e tem um lugar, `σ`, que uma função das fórmulas
 ocupa. O relógio do código conta ocupações do posto.

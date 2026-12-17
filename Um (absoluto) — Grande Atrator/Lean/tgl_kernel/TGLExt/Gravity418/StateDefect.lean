@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Gravity418.Traversal
 import TGLExt.Gravity418.TwoClocks
 set_option autoImplicit false
@@ -97,12 +97,3 @@ theorem one_test_and_flow (P : SiteProfile) :
 
 end Gravity418
 end
-#print axioms Gravity418.sum_four
-#print axioms Gravity418.product_four
-#print axioms Gravity418.state_four
-#print axioms Gravity418.read_diagonal
-#print axioms Gravity418.state_defect
-#print axioms Gravity418.one_test
-#print axioms Gravity418.preserves_iff_balance
-#print axioms Gravity418.during_state
-#print axioms Gravity418.one_test_and_flow

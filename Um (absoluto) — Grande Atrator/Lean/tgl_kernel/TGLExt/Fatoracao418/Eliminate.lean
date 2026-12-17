@@ -208,16 +208,3 @@ theorem paid_raw (f : Fm) :
 
 end Factored418
 
-#print axioms Factored418.fixed_partition
-#print axioms Factored418.pairs_ok
-#print axioms Factored418.project_iff
-#print axioms Factored418.preserves
-#print axioms Factored418.lowers
-#print axioms Factored418.run_ok
-#print axioms Factored418.correct
-#print axioms Factored418.rows_count
-#print axioms Factored418.partition_bound
-#print axioms Factored418.nonexpanding
-#print axioms Factored418.stable_paid
-#print axioms Factored418.paid
-#print axioms Factored418.paid_raw

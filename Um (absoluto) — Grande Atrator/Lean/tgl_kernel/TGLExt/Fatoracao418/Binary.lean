@@ -150,16 +150,3 @@ theorem all_binary (f : Fm) (h : Binary f) :
   · exact Nat.le_add_left _ _
 end Factored418
 
-#print axioms Factored418.shift_length
-#print axioms Factored418.drop_length
-#print axioms Factored418.short_side
-#print axioms Factored418.binary_closed
-#print axioms Factored418.letters_length
-#print axioms Factored418.letters_cover
-#print axioms Factored418.book_length
-#print axioms Factored418.book_covers
-#print axioms Factored418.short_projection
-#print axioms Factored418.step_bound
-#print axioms Factored418.binary_cost
-#print axioms Factored418.input_rows
-#print axioms Factored418.all_binary

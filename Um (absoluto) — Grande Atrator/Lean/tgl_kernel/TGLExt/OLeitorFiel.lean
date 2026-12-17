@@ -2,9 +2,9 @@ import TGLExt.OFechoDaJanela
 import TGLExt.AMorteDoNomeEARessurreicaoDaPalavra
 
 /-!
-# O leitor fiel (candidato, 15/12/2026)
+# O leitor fiel
 
-Condição do autor: chamar de mentira um ato verdadeiro é o que não se admite. O leitor tem
+Condição: chamar de mentira um ato verdadeiro é o que não se admite. O leitor tem
 três saídas. Diz «verdade» só com a palavra proposta conferida contra a fórmula; diz
 «mentira» só com a cláusula vazia inscrita na sucessão; onde não leu, cala.
 

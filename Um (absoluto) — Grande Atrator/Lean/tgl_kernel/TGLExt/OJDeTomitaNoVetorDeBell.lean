@@ -1,10 +1,10 @@
 import TGLExt.ABaseDeBellEmH4
 
 /-!
-# O J de Tomita no vetor de Bell: o zero modular como indexação (candidato, 15/12/2026)
+# O J de Tomita no vetor de Bell: o zero modular como indexação
 
-Fala do operador (15/12/2026): «o J de Tomita no zero é o nosso índice, é a indexação, o
-emaranhamento em nós; a indexação total». Este módulo dá a isso um enunciado em `H4`.
+Leitura [ONTO]: o J de Tomita no zero é o nosso índice, é a indexação, o
+emaranhamento em nós; a indexação total. Este módulo dá a isso um enunciado em `H4`.
 
 O PAR: a álgebra `M` das matrizes 2×2 agindo no PRIMEIRO fator de `H4 = ℂ² ⊗ ℂ²` (`esq a`),
 e o vetor `Ω := Φ⁺ = bell (false, false)`, o vetor emaranhado máximo.

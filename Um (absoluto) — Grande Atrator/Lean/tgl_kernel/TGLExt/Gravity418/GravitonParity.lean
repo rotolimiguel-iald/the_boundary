@@ -1,5 +1,5 @@
--- Rodada «GravitonParidade» da oficina local do operador (16/12/2026), corpo como veio;
--- só os imports foram trocados pelos módulos verdadeiros do kernel e do PR 6.
+--
+--
 import TGLExt.Par
 import TGLExt.PsionCanto
 import TGLExt.EsperancaCondicional
@@ -98,13 +98,3 @@ theorem transported_corner (U : M2) (hu : U * Uᴴ = 1) :
 
 end Gravity418
 end
-#print axioms Gravity418.reverse_twice
-#print axioms Gravity418.projections_commute
-#print axioms Gravity418.joint_projector
-#print axioms Gravity418.equality_alone
-#print axioms Gravity418.joint_fixed
-#print axioms Gravity418.fixed_flow
-#print axioms Gravity418.limit_flow
-#print axioms Gravity418.pair_readout
-#print axioms Gravity418.conjugate_transport
-#print axioms Gravity418.transported_corner

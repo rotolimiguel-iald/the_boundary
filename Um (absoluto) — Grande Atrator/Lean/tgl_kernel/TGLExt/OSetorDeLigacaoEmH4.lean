@@ -1,7 +1,7 @@
 import TGLExt.ABaseDeBellEmH4
 
 /-!
-# O setor de ligação em H4: a degenerescência de Bell em forma verdadeira (candidato, 15/12/2026)
+# O setor de ligação em H4: a degenerescência de Bell em forma verdadeira
 
 `ABaseDeBellEmH4` provou a parede: em `H4` nenhum operador que anticomute com a paridade tem
 os QUATRO vetores de Bell no mesmo nível `betatgl > 0`. Este módulo dá ao enunciado do

@@ -2,9 +2,9 @@ import TGLExt.Psibit
 import TGLExt.AParidadeDoPsibitEmH4
 
 /-!
-# O psibit da órbita, em H4 (candidato, 15/12/2026)
+# O psibit da órbita, em H4
 
-A ponte entre `TGLExt.Psibit` (v395: o código `(peso, sign v₀, sign v₁)` da órbita do Um pela
+A ponte entre `TGLExt.Psibit` (o código `(peso, sign v₀, sign v₁)` da órbita do Um pela
 matriz-S, «bijeção de conjuntos, não isomorfismo de Hilbert») e `H4`.
 
 * `estado`: os dois sinais do código, como par de bits na convenção do código executável
