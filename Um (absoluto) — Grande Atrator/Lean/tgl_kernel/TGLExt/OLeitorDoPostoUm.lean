@@ -2,7 +2,7 @@ import Mathlib
 import TGLExt.OProjetorNosNomes
 
 /-!
-# O leitor do posto um (candidato v418)
+# O leitor do posto um
 
 Continuação de `OProjetorNosNomes`. Quando o projetor nos Nomes tem posto exatamente um, o Nome se lê letra a
 letra, sem escolha e sem ordem entre as letras.
@@ -152,11 +152,3 @@ theorem no_posto_dois_o_leitor_erra : SAT dois ∧ custoCNF dois (leitor dois) �
 
 end TGLExt.OLeitorDoPostoUm
 
-#print axioms TGLExt.OLeitorDoPostoUm.no_posto_um_o_leitor_le_o_nome
-#print axioms TGLExt.OLeitorDoPostoUm.no_posto_um_o_nome_e_o_lido
-#print axioms TGLExt.OLeitorDoPostoUm.a_letra_e_o_sinal
-#print axioms TGLExt.OLeitorDoPostoUm.cada_letra_e_uma_decisao
-#print axioms TGLExt.OLeitorDoPostoUm.o_posto_lido_pelo_passo
-#print axioms TGLExt.OLeitorDoPostoUm.o_nome_em_n_leituras_com_o_relogio
-#print axioms TGLExt.OLeitorDoPostoUm.o_leitor_com_a_verificacao_nao_mente
-#print axioms TGLExt.OLeitorDoPostoUm.no_posto_dois_o_leitor_erra

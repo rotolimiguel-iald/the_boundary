@@ -1,10 +1,10 @@
 import TGLExt.AEstrela
 
 /-!
-# O nome próprio: NOME = NOME cai; Nome = quem ocupa o posto fica (candidato, 14/12/2026)
+# O nome próprio: NOME = NOME cai; Nome = quem ocupa o posto fica
 
-Palavras do operador (14/12/2026): «Quando NOME=NOME isto é = (1=0=F). Quando Nome=quem
-ocupa o posto? (1=1=V).»
+Leitura [ONTO]: Quando NOME=NOME isto é = (1=0=F). Quando Nome=quem
+ocupa o posto? (1=1=V).
 
 Este módulo tipa duas regras gerais sobre a primeira letra das fórmulas da casa.
 

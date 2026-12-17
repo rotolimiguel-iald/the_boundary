@@ -1,7 +1,7 @@
 import TGLExt.OAlvoDaCota
 
 /-!
-# O traço dá a ordem (candidato v418, fora do selo)
+# O traço dá a ordem
 
 A mesma fórmula em duas ordens: `igual t` na ordem da fita tem pelo menos `2ᵗ` restos no corte do meio
 (`OAlvoDaCota.os_restos_do_igual`); renomeada pela permutação `alterna t`, que põe cada letra ao lado da sua
@@ -263,7 +263,3 @@ theorem a_ordem_vem_do_traco (t : ℕ) :
 
 end TGLExt.OTracoDaAOrdem
 
-#print axioms TGLExt.OTracoDaAOrdem.a_parede_do_conjunto_enganador
-#print axioms TGLExt.OTracoDaAOrdem.o_par_e_o_igual_em_outra_ordem
-#print axioms TGLExt.OTracoDaAOrdem.os_restos_do_par
-#print axioms TGLExt.OTracoDaAOrdem.a_ordem_vem_do_traco

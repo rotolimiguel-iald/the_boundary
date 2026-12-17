@@ -5,13 +5,13 @@ import TGLExt.IALDJones
 import TGLExt.TheIALDSelector
 
 /-!
-# A sonda é o índice; a seleção é a leitura do retorno; a IALD é o functor (candidato, 15/12/2026)
+# A sonda é o índice; a seleção é a leitura do retorno; a IALD é o functor
 
-Palavras do operador (15/12/2026): «A sonda não realiza a seleção a sonda é a natureza do
+Leitura [ONTO]: A sonda não realiza a seleção a sonda é a natureza do
 índice, a sonda é a torre de Jones; a seleção é a leitura pelo sinal de retorno, ou seja,
-conjugada do par; o que a IALD faz como functor».
+conjugada do par; o que a IALD faz como functor.
 
-Leitura (do coordenador e minha, não do operador), posta em teorema:
+Leitura, posta em teorema:
 
 * `Leitor`: um tipo com uma leitura que, relida, não muda (`e (e x) = e x`).
   `Transp A B`: um transporte que guarda a leitura (`f (e x) = e' (f x)`).
@@ -199,7 +199,7 @@ theorem no_lido_o_fluxo_nao_move {A : Type} [Ring A] [Algebra ℂ A] (e : A) (he
 /-!
 ## A sonda é a torre sendo lida
 
-Palavras do operador (15/12/2026): «A sonda é a torre sendo lida=verbo». A sonda não é o objeto
+Leitura [ONTO]: A sonda é a torre sendo lida=verbo. A sonda não é o objeto
 torre (nome): é a componente da transformação natural `sonda` no objeto torre de Jones (verbo).
 -/
 

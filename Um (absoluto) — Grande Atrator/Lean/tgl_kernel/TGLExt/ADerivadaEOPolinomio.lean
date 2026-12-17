@@ -1,10 +1,10 @@
 import TGLExt.OJNoZeroEOZeroDeZ
 
 /-!
-# A derivada é o polinômio, a integral é a identidade (candidato, 14/12/2026)
+# A derivada é o polinômio, a integral é a identidade
 
-Palavras do operador (14/12/2026): «a integral é a identidade e a derivada é o polinômio;
-uma está para outra e alimenta a bijeção».
+Leitura [ONTO]: a integral é a identidade e a derivada é o polinômio;
+uma está para outra e alimenta a bijeção.
 
 Sobre as leituras (palavras de bits) e as funções `g : List Bool → Bool`, `mob g` é a
 derivada booleana letra a letra: na letra `false` fica o valor em `false`; na letra `true`
@@ -24,7 +24,7 @@ coeficiente, no polinômio de `g` sobre o corpo de dois elementos, do monômio d
 O que NÃO está aqui: que o polinômio seja curto, nem máquina que o escreva em tempo
 polinomial. A bijeção é entre `2^n` valores e `2^n` coeficientes: decidir se o polinômio é
 nulo é, por este teorema, o mesmo problema que decidir a fórmula. O tamanho dos polinômios
-intermediários é medido em `pre_producao_v417/J_polinomio_derivado.py`. `AFronteira` segue
+intermediários é medido fora do kernel, não provado. `AFronteira` segue
 `[OPEN]`; sem sorry, sem axiom.
 -/
 

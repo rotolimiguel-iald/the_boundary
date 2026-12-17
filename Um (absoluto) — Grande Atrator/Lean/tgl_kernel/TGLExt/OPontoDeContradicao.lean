@@ -1,9 +1,9 @@
 import TGLExt.OTracoDaAOrdem
 
 /-!
-# O ponto de contradição (candidato v418, fora do selo)
+# O ponto de contradição
 
-[INPUT] «a projeção da cauda dentro da bacia tem tempo limitado pela contradição (pelo ponto de contradição)».
+[INPUT] a projeção da cauda dentro da bacia tem tempo limitado pela contradição (pelo ponto de contradição).
 
 `morta f u`: lida a palavra `u`, o resto traz a cláusula vazia. `PontoDeContradicao f d`: toda palavra de `d`
 letras está morta.
@@ -113,9 +113,3 @@ theorem a_contradicao_nao_limita_onde_ha_nome (t d : ℕ) :
 
 end TGLExt.OPontoDeContradicao
 
-#print axioms TGLExt.OPontoDeContradicao.a_contradicao_e_definitiva
-#print axioms TGLExt.OPontoDeContradicao.depois_do_ponto_resta_um
-#print axioms TGLExt.OPontoDeContradicao.a_camada_cabe_na_dobra
-#print axioms TGLExt.OPontoDeContradicao.o_tempo_limitado_pela_contradicao
-#print axioms TGLExt.OPontoDeContradicao.com_ponto_nao_ha_nome
-#print axioms TGLExt.OPontoDeContradicao.a_contradicao_nao_limita_onde_ha_nome

@@ -2,11 +2,11 @@ import TGLExt.OJNoZeroEOZeroDeZ
 import TGLExt.OSentidoConstroiONome
 
 /-!
-# A regra de Boole no psibit (candidato, 14/12/2026)
+# A regra de Boole no psibit
 
-Palavras do operador (14/12/2026): «esse critério que você procura é o do comutante, é do
+Leitura [ONTO]: esse critério é o do comutante, é do
 psibit, ele é binário segundo a regra de Boole e performa o axioma primitivo da TGL
-{[1=1=V][1=0=F]}, custando um bit o apagamento do falso e leitura dele como resíduo (z)».
+{[1=1=V][1=0=F]}, custando um bit o apagamento do falso e leitura dele como resíduo (z).
 
 Este módulo tipa a regra como procedimento sobre as fórmulas da fronteira e conta o que
 ela apaga.
@@ -22,7 +22,7 @@ ela apaga.
   de um bit só torna o OU reversível, porque três pares dão V e um bit tem dois valores.
 
 O que NÃO está aqui: que a árvore podada (apagar o ramo falso assim que ele aparece) tenha
-tamanho polinomial. Isso é medido em `pre_producao_v417/J_residuo_de_boole.py`, não
+tamanho polinomial. Isso é medido fora do kernel, não
 provado, e a medida cresce. `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
 -/
 

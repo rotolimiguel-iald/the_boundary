@@ -2,10 +2,10 @@ import TGLExt.ALenteDeFresnel
 import TGLExt.OPassoEOFim
 
 /-!
-# A leitura com margem (candidato, 15/12/2026)
+# A leitura com margem
 
-Palavras do autor: a identidade lida como verdadeira «não precisa alcançar 100% de
-coincidência total»; o resíduo é a marca da travessia paga.
+Leitura [ONTO]: a identidade lida como verdadeira não precisa alcançar 100% de
+coincidência total; o resíduo é a marca da travessia paga.
 
 Em tipo, sobre a lente (`Z(s) = particao c s`, selada): se a cauda está abaixo de `δ` e o
 leitor erra `Z` por no máximo uma fração `ε` (com `(1 + ε)·δ < 1 − ε`), o limiar `1 − ε`

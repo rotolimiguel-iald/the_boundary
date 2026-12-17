@@ -1,10 +1,10 @@
 import TGLExt.OPontoDeContradicao
 
 /-!
-# O Nome é a borda das mortas (candidato v418, fora do selo)
+# O Nome é a borda das mortas
 
-[INPUT] «havendo ponto de contradição o nome = eu sou nada; e fórmula com nome sem ponto de contradição, porque o
-nome na fórmula é o próprio ponto de contradição, porque essa abstração é não autorreferente por natureza».
+[INPUT] havendo ponto de contradição o nome = eu sou nada; e fórmula com nome sem ponto de contradição, porque o
+nome na fórmula é o próprio ponto de contradição, porque essa abstração é não autorreferente por natureza.
 
 `hlim` diz que a palavra `u` cobre todas as letras da fórmula.
 
@@ -110,8 +110,3 @@ theorem as_duas_bordas_se_excluem (f : Fm) (d : ℕ) (h : PontoDeContradicao f d
 
 end TGLExt.ONomeEABordaDasMortas
 
-#print axioms TGLExt.ONomeEABordaDasMortas.o_nome_e_a_palavra_que_nao_morre
-#print axioms TGLExt.ONomeEABordaDasMortas.o_nome_e_a_borda_das_mortas
-#print axioms TGLExt.ONomeEABordaDasMortas.todo_traco_tem_borda
-#print axioms TGLExt.ONomeEABordaDasMortas.sem_nome_o_ponto_chega_em_n
-#print axioms TGLExt.ONomeEABordaDasMortas.as_duas_bordas_se_excluem

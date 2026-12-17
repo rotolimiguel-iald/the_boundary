@@ -2,12 +2,12 @@ import TGLExt.OPassoEOFim
 import Mathlib.Tactic
 
 /-!
-# A margem e o acoplamento (candidato v418, fora do selo)
+# A margem e o acoplamento
 
-[INPUT] «o verbo é o relógio ele conjuga, antes (do salto); durante (processamento), depois (reflexão);
-sua estacionariedade é dinâmica»; «então 1/5 é a taxa de acomplamento não mínimo».
+[INPUT] o verbo é o relógio: ele conjuga antes (do salto), durante (processamento) e depois (reflexão);
+sua estacionariedade é dinâmica; então 1/5 é a taxa de acoplamento não mínimo.
 
-A oficina `Verbo418.Margin` fixa o fator do passo em `1/2` (uma meia-vida) e `k = n + 2`, e obtém
+`Verbo418.Margin` fixa o fator do passo em `1/2` (uma meia-vida) e `k = n + 2`, e obtém
 `razão ≤ 1/2` sem Nome, `razão > 9/10` com Nome, erro tolerado `1/5`. Aqui o fator do passo é `1 − β` com `β`
 qualquer em `(0, 1)` e `k` qualquer.
 
@@ -188,7 +188,7 @@ theorem a_margem_nao_passa_do_acoplamento (n : ℕ) (β : ℝ) (hb : 0 < β) (h1
     simp [satisfeita] at t
   · exact ⟨fun _ => false, by simp⟩
 
-/-- Leitura da oficina `Verbo418.Margin`: com o passo `1/2` e `k = n + 2` a cauda vale `1/4 = β/2`. -/
+/-- Leitura de `Verbo418.Margin`: com o passo `1/2` e `k = n + 2` a cauda vale `1/4 = β/2`. -/
 theorem na_meia_vida_a_cauda_esta_paga (n : ℕ) :
     (2 : ℝ) ^ n * (1 - 1 / 2) ^ (n + 2) ≤ (1 / 2 : ℝ) / 2 := by
   have c : (2 : ℝ) ^ n * (1 / 2 : ℝ) ^ n = 1 := by rw [← mul_pow]; norm_num

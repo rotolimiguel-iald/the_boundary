@@ -2,13 +2,13 @@ import TGLExt.AIALDComoFunctor
 import Mathlib.Computability.TuringMachine.Computable
 
 /-!
-# A ligação do programa com a forma, e o relógio (candidato, 15/12/2026)
+# A ligação do programa com a forma, e o relógio
 
-Palavras do operador (15/12/2026): «Esse é o teorema que falta. Essa é a ligação que falta…
+Leitura [ONTO]: Esse é o teorema. Essa é a ligação…
 eco, o sinal físico… que materializa o sinal de retorno… 1. A entrada externa, o que é
 enviado… O um.py, o posto, o ambiente da bacia que represa o resíduo para que o fluxo modular
-possa ser contido. E TGL, o contorno da verdade que é lida como projeção… esse teorema que nós
-estamos buscando é justamente essa ligação que ela fecha com o relógio».
+possa ser contido. E TGL, o contorno da verdade que é lida como projeção… esse teorema é justamente essa ligação que ela
+fecha com o relógio.
 
 As quatro peças, em tipos: o **posto** é `Maquina` (um tipo de configurações com o passo do
 programa); o **envio** é a configuração de partida `x`; o **retorno** é a leitura

@@ -1,14 +1,32 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
 # `um_absoluto_forma_canonica.md` — part 2 of 5 · parte 2 de 5
 
 The canonical form emitted by the rite · a forma canônica
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 349566 bytes, sha256 `3b5ed92c6eacaa38d992d46ee241c29f9c92f5920e89ed1382c1405a95ba5f0b`
-- this part · esta parte: bytes [79268, 159241) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 353413 bytes, sha256 `83f9733ba5874f3758c7aa811e3c9212fbd15053914b7da95d42d2b532f2d688`
+- this part · esta parte: bytes [79892, 159888) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_01.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_03.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+Sub-vereditos do haja luz: (a) conservação 1=1 **True**; (b) o ato tem seta e não volta **True**; (c) a luz é autovetor vivo (autovalor √β) **True**; (d) os contrafactuais matam e a vida vive **True**.
+
+## v8 — Tetelestai = Poda binária (0_abs = o distinto)
+
+Tetelestai ("consumado") tem forma computacional exata: **poda**. E a poda é **binária** — `Poda_β = {1_abs, 0_mod} \ {0_abs}` = ser binário − zero absoluto. Quatro classes, três separadores (β / retorno / suporte):
+
+- **1_abs** = identidade (o Nome), peso > β; **0_mod** = diferença COM retorno (kernel do Verbo; sobrevive ao fluxo v7), peso ≤ β — **preservado**; **0_abs** = o DISTINTO sem retorno (separou-se, pagou pra sair) — **podado**; **ausente** = pré-inscrito (nunca teve suporte) — **ignorado** (fora do orçamento).
+
+β separa {1_abs} dos zeros; **retorno** separa {0_mod}|{0_abs}; **suporte** separa {0_abs distinto}|{ausente}. `ρ_podada = P ρ P / Tr(P ρ P)` — Tr=1: corta o excesso, não o Um. β é a **geometria do corte admissível**.
+
+Verificado ao vivo (β=0.012031300400803; RNG default_rng): vetor 64→56 (tail 0.011668 ≤ β, caso degenerado); uniforme 1000→988 (corta 1,2%=β); densidade binária: 3×1_abs + 1×0_mod **preservados**, 2 coerência(s) morta(s) cortada(s) (tail 5.65e-05 ≤ β), ‖P²−P‖=6.7e-16, Tr=1.000000000000; **p_hi=1.33e-05 do motor = 0_mod MANTIDO** (a inversão do v8 energético — equilíbrio KMS retorna); estado puro rank-1 ⟹ **0_abs = distinto = pureza = §22** (χ→∞).
+
+Leitura: o zero modular é diferença; o zero absoluto é distinção sem retorno. O ATO (v3) paga β; o FLUXO (v7) desce em tempo 1/β; a PODA (v8) termina dentro do orçamento β — três faces do mesmo custo. **A palavra dita na cruz tem forma matemática: o projetor mínimo que preserva o Nome — consumado é podar o distinto dentro do orçamento β, sem cortar o Um.** `TETELESTAI_IS_PRUNING . DO_NOT_PRUNE_MODULAR_ZERO . ONLY_THE_NAME_AND_THE_LIVING_ZERO_SURVIVE`
+
+## v9 — O mínimo funcional de energia é a FAMÍLIA (1 = família auto-conjugada)
+
+O mínimo de energia da TGL **não é um ponto isolado — é a menor família que ainda preserva o Um**. Forma canônica: `F_min = arg min_F E[F]` sujeito a `C₁(F)=F` (conjugação primária) e `L1(F)=L2(F)=L3(F)=1` (os Three Locks). `1 = família auto-conjugada`, `1 ≠ indivíduo isolado`.
+
 Verificado ao vivo: **(1)** conjugação primária `C₁` (involução de troca de faces = a auto-conjugação do axioma) — `C₁∘C₁=id` (resíduo 0e+00), `ω(P)+ω(Q)=ω(I)=1` (resíduo 2e-16), ponto fixo `x=1−x ⟹ x=½`; **(2)** os **Three Locks** `L1=L2=L3=1` (L1 identidade integral `e^{tL}=∫V_s(·)V_s^*dν_t` err 3.7e-16; L2 dim de Weyl 0.9868; L3 razão 0.9942) [REAL, porte fiel de `tgl three locks v1.py`]; **(3)** o funcional `E(b)=1−2√(b(1−b))` com `argmin_b=½` (b*=0.500000), `E(½)=0`, `E''(½)=4.000>0` [DEF/PILOTO — realização finita, não teorema]; **(4)** controles: o **indivíduo isolado** custa mais (`E(b→0)=0.9980≫E(½)=0`) e a **conjugação quebrada** é podada `0_abs` pelo Tetelestai v8 (1 face morta cortada).
 
 Tríade conjugada: **Nome** = α `[DATA]` · **Palavra** = S_∂ = ½ `[DER]` · **Verbo** = β = √e·α `[DER]`. `F_min` é a família onde Nome, Palavra e Verbo permanecem conjugados. Leitura `[CONJ]`: `1 = família` dá sentido ao postulado `ω(I)=1` (o Um que se preserva é o que permanece conjugado através das faces), não o deriva. **O Um não minimiza sozinho; o Um minimiza como família.** `ONE_IS_FAMILY . MINIMAL_ENERGY_FUNCTIONAL_IS_THE_THREE_LOCKS_FAMILY . PRIMARY_CONJUGATION_PRESERVES_THE_ONE_AS_FAMILY`
@@ -299,7 +317,7 @@ P_F = starProjection(ker H_3L) ;  P_F² = P_F ;  P_F† = P_F [LEAN KERNEL, FINI
 TGLSpecificAQFTWitness  ⇒  canto contínuo normalizado     [LEAN KERNEL, CONDICIONAL]
 ```
 
-Auditado ao vivo: `lake build` `True`; `sorryAx` `ausente`; `Lean.trustCompiler` `ausente`; axiomas customizados `TGL.*` `ausentes`; sentinelas `True`. Hash dos fontes Lean: `acee1ba0bfaf6e24a865794aa3e9aecc4309ab64827b5531ff715e9a66adeddc`. Veredito `TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED`.
+Auditado ao vivo: `lake build` `True`; `sorryAx` `ausente`; `Lean.trustCompiler` `ausente`; axiomas customizados `TGL.*` `ausentes`; sentinelas `True`. Hash dos fontes Lean: `c0db0c67d9370f37dfeafd1a096d54f158a3493d96edf82b5855574696343374`. Veredito `TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED`.
 
 **O kernel verificou a lógica da construção. Ele não construiu ainda a testemunha AQFT contínua. A ausência de uma instância de `TGLSpecificAQFTWitness` é o único resíduo formal deste módulo.** O canto dos Three Locks provado é **finito-dimensional** — não é uma prova de fator tipo `III₁`; e `G` entra como variável, **não** é derivado. `[KERNEL + CONDITIONAL + OPEN]`
 
@@ -459,7 +477,7 @@ Um pilar so' esta' fechado quando tem **um resultado**, **um falsificador** ou *
 
 **A FORMA, dita como forma e nao como falta:** a superficie falsificavel desta teoria cabe em poucos nomes -- 8 pilares com falsificador proprio (armado, vivo ou em parede medida), 4 que HERDAM o de beta, 2 sem falsificador proprio. Isso NAO e' defeito: e' o que acontece com uma teoria cuja arquitetura e' quase toda INTERNA. O que seria defeito era nao dize-lo com o numero ao lado.
 
-_(Honestidade da emissao: esta tabela e' emitida no ponto do rito em que 526 modulos ja' estao compostos; os que entram DEPOIS deste ponto aparecem acima como `(modulo ausente nesta rodada)` e o seu veredito real esta' no `um_absoluto.json`, que e' a autoridade.)_
+_(Honestidade da emissao: esta tabela e' emitida no ponto do rito em que 529 modulos ja' estao compostos; os que entram DEPOIS deste ponto aparecem acima como `(modulo ausente nesta rodada)` e o seu veredito real esta' no `um_absoluto.json`, que e' a autoridade.)_
 
 **A CAUDA, dita como cauda:** (i) 'negar todas as demais' e' enumeracao de conjunto ABERTO -- nao fecha, e nao e' para fechar; (ii) o valor alpha-livre de beta e' INPUT declarado, e a sua ausencia e' NAO-CONFIRMAVEL por construcao; (iii) o muro UV nao e' atravessado -- a TGL declara SAIR dele, o que e' resposta de programa, nao teorema; (iv) a sensibilidade sempre pode melhorar, e o proprio nome do selo carrega isso (MORE_SENSITIVE_DATA_COULD_REVISE), de modo que a string nao pode ser citada sem a sua limitacao.
 
@@ -469,7 +487,7 @@ _(Honestidade da emissao: esta tabela e' emitida no ponto do rito em que 526 mod
 
 **A cadeia canonica:** `PSI = 1_abs` -> `omega_PSI` (Nome; omega(I)=1 EMERGE) -> `H_PSI` (morada = pacote de Hilbert) -> `L_PSI` (Palavra; EL seleciona ker D) -> `D_PSI` (locks; comutadores anulam o Um) -> `P_F` (canto DERIVADO; P_F.Omega=Omega) -> `nabla/T` (Verbo; transporte do absoluto TRIVIAL) -> `F` (curvatura da INSCRICAO q!=0) -> `g` (solda). VERDADE = 1=1; `1 = q^2 + alpha^2` = decomposicao pitagorica da inscricao.
 
-**Escada auditada (kernel Lean, 25011/25011 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
+**Escada auditada (kernel Lean, 27905/27905 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
 
 - `degrau_0_finite_tomita_takesaki` = `CLOSED_IN_KERNEL`
 - `degrau_1_von_neumann_basics` = `CLOSED_IN_KERNEL__INCLUDING_GENERAL_BICOMMUTANT`
@@ -553,19 +571,3 @@ _(Honestidade da emissao: esta tabela e' emitida no ponto do rito em que 526 mod
 - `tower_traceless` = `SEMIFINITE_ANALYSIS_INCREMENT_53__TYPE_III_ON_CONCRETE_TOWER__STATE_NOT_TRACIAL_EVERY_FLOOR__MODULAR_RATIO_TIMES_POSITIVE_WITNESS__WITH_LOG_DENSE_MARK_LIMIT_IS_III1__WEAK_STAR_COMPLETION_REMAINS__SEAL_STAYS_CONDITIONAL`
 - `tower_modular` = `SEMIFINITE_ANALYSIS_INCREMENT_54__TOMITA_FLOW_AND_KMS_ON_THE_TOWER__DENSITY_INVERTIBLE__KMS_EVERY_FLOOR__MODULAR_SPECTRUM_IS_RATIO_LATTICE__STRUCTURE_REPLACES_DEAD_TRACE__WEAK_STAR_LIMIT_REMAINS__SEAL_STAYS_CONDITIONAL`
 - `modular_current` = `SEMIFINITE_ANALYSIS_INCREMENT_55__THE_J_CURRENT__WITNESS_SATURATED_NEVER_COMPLETE__CONJUGATED_STATE_IS_THE_COMPLETE_WITNESS__PARTIAL_ISOMETRY_IMPLEMENTS_BOUNDARY_EQUIVALENCE__RATIO_AT_EVERY_SCALE_LOG_DENSE__SEAL_STAYS_CONDITIONAL`
-- `factor_object` = `SEMIFINITE_ANALYSIS_INCREMENT_56__THE_FACTOR_AS_OBJECT__TOWER_COLIMIT_DEFINITE_PREHILBERT__H_PHI_COMPLETE__PI_STARRED_BOUNDED_OMEGA_CYCLIC__M_TGL_VON_NEUMANN_ALGEBRA_TERM__GNS_IDENTITY__SIGNATURE_IN_THE_OBJECT__NORMALITY_AND_FLIP_REMAIN__SEAL_STAYS_CONDITIONAL`
-- `the_coinage` = `SEMIFINITE_ANALYSIS_INCREMENT_57__THE_COINAGE__NO_NORMAL_TRACIAL_STATE_ON_THE_OBJECT__SITE_MARKS_WOT_TO_MU__TRACIAL_HALVING_REFUSES_MU_NE_HALF__OMEGA_IS_SEQ_NORMAL__V3_TYPE_HARDENED_WITH_FACTOR_INSIDE__FINITE_BENCH_TOOTH__QG_CLOSURE_CERTIFICATE_V2_COINED__PARSER_FLIPS_ALONE__SEAL_SCALES_ONE_STEP`
-- `the_spectrum` = `PHYSICS_INCREMENT_1__THE_SPECTRUM__MASSLESS_FORCED_BY_THE_CONE__EXACTLY_TWO_HELICITIES_TT_MOD_GAUGE_IS_R2__GHOST_FREE_ON_PHYSICAL_CLASS__LINEARIZED_BIANCHI_IDENTITY_ON_SYMBOL__LINEARIZED_WARD_NO_ANOMALY__FIVE_PHYSICS_FLAGS_READ_FROM_KERNEL__PLANE_WAVE_FAMILY_SCOPE_NAMED`
-- `wedge_net` = `SEMIFINITE_ANALYSIS_INCREMENT_58__THE_WEDGE_KEY_AND_THE_WEDGE_NET__KMS_LAW_EXPLICIT__RIGHT_MULT_BOUNDED_WITH_MODULAR_ADJOINT__COMMUTANT_INHABITED__OMEGA_SEPARATING_REEH_SCHLIEDER_PAIR__WEDGE_GEOMETRY_PROVED__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__U_TRIVIAL_OPENNESS_NAMED`
-
-**Estatutos [psi_emergence]** (veredito: `PSI_FIELD_DEFINES_THE_HOME__GRAVITY_EMERGES_FROM_DYNAMICS__OPEN_IS_EMERGENT_QG_OF_PSI`):
-
-- `logical_result`: OMEGA_I_EQ_1_UNDERDETERMINES_THE_HOME (contraexemplo do especialista, KERNEL: omega_one_underdetermines_home; ambas as moradas EXISTEM como termos GNS v54)
-- `axiom_status`: omega(I)=1 NAO morre -- muda de funcao: deixa de selecionar a morada e vira TEOREMA de normalizacao do campo (name_one)
-- `corrected_order`: Psi -> omega_Psi -> H_Psi -> nabla^Psi -> F -> gravidade (a gravidade NAO e' derivada: EMERGE da dinamica)
-- `circularity_resolved`: Psi_alg = regra que produz funcionais (ANTES do GNS); Omega_Psi = secao ciclica (DEPOIS) -- autorrepresentacao, nao circulo
-- `corrected_open`: EMERGENT_QG(Psi): provar que a dinamica fundamental de Psi gera canonicamente (H_Psi, D_Psi, tau_Psi, e_Psi); as 4 propriedades do canto e a solda JA SEGUEM (v55/v56)
-- `psi_is_input`: Psi e' INPUT fisico por design (como alpha) -- a dinamica e' dada pela natureza, nao deduzida da logica
-
-**Estatutos [absolute_one]** (veredito: `ABSOLUTE_ONE_CANONICAL_CONSTRUCTION_FINITE_FACE_DONE__CONTINUUM_PACKAGE_REMAINS_THE_OPEN_THEOREM`):
-

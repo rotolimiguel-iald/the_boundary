@@ -1,7 +1,7 @@
 import TGLExt.OTetoDoCorte
 
 /-!
-# O corte da janela (candidato, 14/12/2026)
+# O corte da janela
 
 Uma classe geral de fórmulas em que a largura do corte está provada limitada, e por isso o
 relógio do leitor por camadas (`OTetoDoCorte.relogio`) tem cota.

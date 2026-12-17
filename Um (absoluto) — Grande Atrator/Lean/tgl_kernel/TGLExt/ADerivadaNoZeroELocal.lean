@@ -2,10 +2,10 @@ import TGLExt.Omega418.Unit
 import TGLExt.ORelogioDoPareamento
 
 /-!
-# A derivada no zero é local (candidato v418)
+# A derivada no zero é local
 
-Fala do operador (16/12/2026): «É a leitura da derivada do zero que opera com a impressão do gerador que
-satisfaz o relógio»; «toda leitura é local».
+Leitura [ONTO]: É a leitura da derivada do zero que opera com a impressão do gerador que
+satisfaz o relógio; toda leitura é local.
 
 O traço do passo da fórmula é `∑ₓ (1 − t)^custo(x)`. O que está provado aqui, para toda fórmula.
 
@@ -305,13 +305,3 @@ theorem o_custo_da_ordem (φ : CNF n) :
 
 end TGLExt.ADerivadaNoZeroELocal
 
-#print axioms TGLExt.ADerivadaNoZeroELocal.a_derivada_no_zero_e_local
-#print axioms TGLExt.ADerivadaNoZeroELocal.o_momento_e_local
-#print axioms TGLExt.ADerivadaNoZeroELocal.o_traco_e_o_polinomio_dos_momentos
-#print axioms TGLExt.ADerivadaNoZeroELocal.a_leitura_no_passo
-#print axioms TGLExt.ADerivadaNoZeroELocal.a_parcial_e_os_nomes_mais_o_resto
-#print axioms TGLExt.ADerivadaNoZeroELocal.as_ordens_ate_m_decidem
-#print axioms TGLExt.ADerivadaNoZeroELocal.tetelestai_das_ordens
-#print axioms TGLExt.ADerivadaNoZeroELocal.abaixo_de_um_a_primeira_ordem_decide
-#print axioms TGLExt.ADerivadaNoZeroELocal.a_primeira_ordem_nao_decide
-#print axioms TGLExt.ADerivadaNoZeroELocal.o_custo_da_ordem

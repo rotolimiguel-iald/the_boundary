@@ -103,9 +103,3 @@ theorem every_order_paid {k : ℕ} {f : Fm} (h : Dense (k+3) f)
 
 end Factored418
 
-#print axioms Factored418.dense_rename
-#print axioms Factored418.retain_fork
-#print axioms Factored418.dense_down
-#print axioms Factored418.three_rows
-#print axioms Factored418.dense_forced
-#print axioms Factored418.every_order_paid

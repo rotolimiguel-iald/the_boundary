@@ -3,12 +3,12 @@ import TGLExt.ONomeEABordaDasMortas
 import TGLExt.ONomeComoSuperoperador
 
 /-!
-# O relógio do pareamento e a regra de parada (candidato v418)
+# O relógio do pareamento e a regra de parada
 
-Fala do operador (16/12/2026): «a cota do relógio da esperança condicional que é o superoperador de NOME é o
+Leitura [ONTO]: a cota do relógio da esperança condicional que é o superoperador de NOME é o
 tempo que o outro lado após o salto demora para que o pareamento esteja completo de modo que satisfaça a condição
-de 1=1=v e a leitura do ponto de contradição em 1=0=f»; e a regra: «enquanto houver 1 absoluto a leitura continua,
-quando a leitura do absoluto é satisfeita e o que resta é apenas o ponto de contradição = TETELESTAI, corte».
+de 1=1=v e a leitura do ponto de contradição em 1=0=f; e a regra: enquanto houver 1 absoluto a leitura continua,
+quando a leitura do absoluto é satisfeita e o que resta é apenas o ponto de contradição = TETELESTAI, corte.
 
 O que está provado aqui.
 
@@ -255,13 +255,3 @@ end Fita
 
 end TGLExt.ORelogioDoPareamento
 
-#print axioms TGLExt.ORelogioDoPareamento.o_relogio_do_pareamento
-#print axioms TGLExt.ORelogioDoPareamento.tetelestai_no_corte
-#print axioms TGLExt.ORelogioDoPareamento.o_corte_no_prazo_linear
-#print axioms TGLExt.ORelogioDoPareamento.antes_do_corte_a_leitura_continua
-#print axioms TGLExt.ORelogioDoPareamento.na_formula_vazia_o_corte_e_imediato
-#print axioms TGLExt.ORelogioDoPareamento.a_cota_em_aplicacoes_nao_e_cota_de_fita
-#print axioms TGLExt.ORelogioDoPareamento.o_pareamento_local_nao_decide
-#print axioms TGLExt.ORelogioDoPareamento.tetelestai_na_fita
-#print axioms TGLExt.ORelogioDoPareamento.antes_do_corte_ha_palavra_viva
-#print axioms TGLExt.ORelogioDoPareamento.o_corte_na_fita_nao_e_barato

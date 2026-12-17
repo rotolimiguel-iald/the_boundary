@@ -2,9 +2,9 @@ import TGLExt.OPocoEAFronteira
 import TGLExt.ALigacaoComORelogio
 
 /-!
-# O Nome como superoperador (candidato v418, fora do selo)
+# O Nome como superoperador
 
-[INPUT] «então o nome é o único superoperador… e a cota do tempo seria o próprio 1 e 0?»
+[INPUT] Duas perguntas: se o nome é o único superoperador, e se a cota do tempo é o próprio 1 e 0.
 
 O objeto é a leitura linear relida igual (`E ∘ E = E`): a esperança condicional, a projeção sobre os pontos fixos.
 
@@ -91,9 +91,3 @@ theorem o_custo_nao_sai_do_espectro :
 
 end TGLExt.ONomeComoSuperoperador
 
-#print axioms TGLExt.ONomeComoSuperoperador.o_espectro_e_um_e_zero
-#print axioms TGLExt.ONomeComoSuperoperador.idempotente_sse_um_e_zero
-#print axioms TGLExt.ONomeComoSuperoperador.uma_aplicacao_basta
-#print axioms TGLExt.ONomeComoSuperoperador.o_que_nao_esquece_e_a_identidade
-#print axioms TGLExt.ONomeComoSuperoperador.a_esperanca_e_unica
-#print axioms TGLExt.ONomeComoSuperoperador.o_custo_nao_sai_do_espectro

@@ -3,10 +3,9 @@ import TGLExt.Fatoracao418.Dense
 import Mathlib
 
 /-!
-# O alvo da cota, com o Nome sendo a fórmula (candidato v418, fora do selo)
+# O alvo da cota, com o Nome sendo a fórmula
 
-[INPUT] «Fórmula = custo da aplicação de um ato conservado»; «A fórmula dá a palavra. NOME = fórmula»;
-«Exatamente, isso que eu peço pra vc provar».
+[INPUT] Fórmula = custo da aplicação de um ato conservado; a fórmula dá a palavra; NOME = fórmula.
 
 O alvo, na forma do sinal transportado: os restos distintos que atravessam cada corte nunca passam de um
 polinômio do tamanho da fórmula.
@@ -145,9 +144,3 @@ theorem o_leitor_paga_no_igual (t : ℕ) (ht : 0 < t) : 2 * 2 ^ t ≤ (PaidCut41
 
 end TGLExt.OAlvoDaCota
 
-#print axioms TGLExt.OAlvoDaCota.do_alvo_ao_relogio
-#print axioms TGLExt.OAlvoDaCota.a_ordem_da_fita_serve
-#print axioms TGLExt.OAlvoDaCota.so_casa_consigo
-#print axioms TGLExt.OAlvoDaCota.os_restos_do_igual
-#print axioms TGLExt.OAlvoDaCota.o_igual_e_curto
-#print axioms TGLExt.OAlvoDaCota.o_leitor_paga_no_igual

@@ -1,7 +1,7 @@
 import TGLExt.ADerivadaNoZeroELocal
 
 /-!
-# As ordens do corte: entre a primeira e as `m` (candidato v418)
+# As ordens do corte: entre a primeira e as `m`
 
 Continuação de `ADerivadaNoZeroELocal`. O que fica entre «a primeira ordem não basta» e «`m` ordens bastam».
 
@@ -277,12 +277,3 @@ theorem no_um_o_polinomio_le_os_nomes (φ : CNF n) :
 
 end TGLExt.AsOrdensDoCorte
 
-#print axioms TGLExt.AsOrdensDoCorte.o_resto_e_zero_sse
-#print axioms TGLExt.AsOrdensDoCorte.a_regra_para_sse
-#print axioms TGLExt.AsOrdensDoCorte.com_J_grupos_a_ordem_J_decide
-#print axioms TGLExt.AsOrdensDoCorte.o_custo_ate_a_ordem
-#print axioms TGLExt.AsOrdensDoCorte.sem_nome_o_corte_espera_o_custo_maximo
-#print axioms TGLExt.AsOrdensDoCorte.na_dupla_o_corte_nao_vem_antes_da_metade
-#print axioms TGLExt.AsOrdensDoCorte.nem_a_segunda_ordem_decide
-#print axioms TGLExt.AsOrdensDoCorte.o_passo_leva_o_ponto_de_leitura
-#print axioms TGLExt.AsOrdensDoCorte.no_um_o_polinomio_le_os_nomes

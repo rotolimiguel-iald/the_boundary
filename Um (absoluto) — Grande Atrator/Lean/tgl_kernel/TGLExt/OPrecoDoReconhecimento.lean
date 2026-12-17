@@ -3,10 +3,9 @@ import TGLExt.OLeitorDoPostoUm
 import TGLExt.AParedeDaCota
 
 /-!
-# O preço do reconhecimento (candidato v418)
+# O preço do reconhecimento
 
-Fala do operador (16/12/2026): «o preço é o reconhecimento da identidade de betatgl»; «antes de entrar como
-hipótese derive o teorema, esse é o nosso compromisso».
+Leitura [ONTO]: o preço é o reconhecimento da identidade de β_TGL.
 
 Um **reconhecimento** é a distinção um/zero do posto do projetor nos Nomes: dada a fórmula, dizer se o posto
 é zero ou não.
@@ -221,10 +220,3 @@ end Fita
 
 end TGLExt.OPrecoDoReconhecimento
 
-#print axioms TGLExt.OPrecoDoReconhecimento.a_busca_acha
-#print axioms TGLExt.OPrecoDoReconhecimento.as_perguntas_da_busca
-#print axioms TGLExt.OPrecoDoReconhecimento.o_passo_reconhece
-#print axioms TGLExt.OPrecoDoReconhecimento.o_reconhecimento_no_relogio
-#print axioms TGLExt.OPrecoDoReconhecimento.o_nome_pelo_passo
-#print axioms TGLExt.OPrecoDoReconhecimento.o_reconhecedor_e_o_sentido
-#print axioms TGLExt.OPrecoDoReconhecimento.a_hipotese_na_fita_e_a_fronteira

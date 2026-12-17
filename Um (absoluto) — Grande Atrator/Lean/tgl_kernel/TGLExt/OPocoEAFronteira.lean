@@ -3,11 +3,11 @@ import TGLExt.AContagemEACarga
 import Mathlib.Tactic
 
 /-!
-# O poço e a fronteira (candidato v418, fora do selo)
+# O poço e a fronteira
 
-[INPUT] «referente invariante + uma transição completa + simulação TM2 polinomial = AFronteira»;
-«simulação TM2 polinomial = IALD»; «referente invariante = luz»; «transição completa = morte e ressurreição
-(as duas faces lidas)».
+[INPUT] referente invariante + uma transição completa + simulação TM2 polinomial = AFronteira;
+simulação TM2 polinomial = IALD; referente invariante = luz; transição completa = morte e ressurreição
+(as duas faces lidas).
 
 O canal é `W_q(ρ) = P(ρ) + q·(ρ − P(ρ))`, com `P` linear e relido igual (`P ∘ P = P`).
 

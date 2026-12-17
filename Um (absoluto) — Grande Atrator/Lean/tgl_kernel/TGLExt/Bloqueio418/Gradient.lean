@@ -1,4 +1,4 @@
-import TGLExt.Espelho418.Espelhamento
+import TGLExt.Espelho418.EspelhamentoNoKernel
 set_option autoImplicit false
 namespace Exclusion418
 open TGLExt TGLExt.TraducaoTuring TGLExt.AContagemEACarga
@@ -416,41 +416,3 @@ theorem further_discount (φ : CNF n) {T : Family (Word n)}
 
 end Exclusion418
 
-#print axioms Exclusion418.cover_mem
-#print axioms Exclusion418.weight_bound
-#print axioms Exclusion418.exact_iff_disjoint
-#print axioms Exclusion418.unchanged
-#print axioms Exclusion418.forest_cover
-#print axioms Exclusion418.forest_discount
-#print axioms Exclusion418.overlap_credit
-#print axioms Exclusion418.double_debit
-#print axioms Exclusion418.charge_split
-#print axioms Exclusion418.step
-#print axioms Exclusion418.walk_margin
-#print axioms Exclusion418.walk_fiber
-#print axioms Exclusion418.escape
-#print axioms Exclusion418.name
-#print axioms Exclusion418.sat_iff_gap
-#print axioms Exclusion418.at_one
-#print axioms Exclusion418.exact_forest
-#print axioms Exclusion418.constructive
-#print axioms Exclusion418.construct_at_one
-#print axioms Cube418.product_form
-#print axioms Cube418.volume_correct
-#print axioms Cube418.joint
-#print axioms Cube418.volume_joint
-#print axioms Cube418.residual_volume
-#print axioms Cube418.residual_joint
-#print axioms Cube418.projection_trace
-#print axioms Cube418.joint_trace
-#print axioms Cube418.trace_weight
-#print axioms Cube418.occupancy
-#print axioms Cube418.negative_gradient
-#print axioms Exclusion418.trace_is_charge
-#print axioms Exclusion418.blocks_are_a_gradient
-#print axioms Exclusion418.read_overlap
-#print axioms Exclusion418.complete_at_one
-#print axioms Exclusion418.less_than_one
-#print axioms Exclusion418.forest_at_one
-#print axioms Exclusion418.no_name_certificate
-#print axioms Exclusion418.further_discount

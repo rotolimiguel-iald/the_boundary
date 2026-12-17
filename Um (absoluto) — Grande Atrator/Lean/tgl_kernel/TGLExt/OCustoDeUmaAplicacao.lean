@@ -3,9 +3,9 @@ import TGLExt.OPrecoDoReconhecimento
 import TGLExt.MinimoFuncionalDeEnergia
 
 /-!
-# O custo de uma aplicação do passo e o funcional A_C (candidato v418)
+# O custo de uma aplicação do passo e o funcional A_C
 
-Fala do operador (16/12/2026): «o custo de uma aplicação do passo é o funcional mínimo de energia (A_C)».
+Leitura [ONTO]: o custo de uma aplicação do passo é o funcional mínimo de energia (A_C).
 
 O objeto já está no kernel selado: `MinimoFuncionalDeEnergia`. Lá, `A_C = −H` (`seletora`), com `H` o operador
 do custo da fórmula; `H` é a soma dos vínculos, um por cláusula
@@ -209,12 +209,3 @@ end Selado
 
 end TGLExt.OCustoDeUmaAplicacao
 
-#print axioms TGLExt.OCustoDeUmaAplicacao.no_estado_inicial_a_energia_e_local
-#print axioms TGLExt.OCustoDeUmaAplicacao.a_energia_cabe_em_m
-#print axioms TGLExt.OCustoDeUmaAplicacao.o_passo_tira_no_maximo_beta_vezes_a_energia
-#print axioms TGLExt.OCustoDeUmaAplicacao.sem_nome_a_energia_nao_desce_de_um
-#print axioms TGLExt.OCustoDeUmaAplicacao.com_nome_a_energia_cai
-#print axioms TGLExt.OCustoDeUmaAplicacao.a_energia_decide
-#print axioms TGLExt.OCustoDeUmaAplicacao.o_custo_total_em_energia
-#print axioms TGLExt.OCustoDeUmaAplicacao.a_energia_local_nao_decide
-#print axioms TGLExt.OCustoDeUmaAplicacao.a_energia_do_estado_e_o_a_c

@@ -1,7 +1,7 @@
 import TGLExt.OFechoComoProjecao
 
 /-!
-# O fecho truncado (candidato, 14/12/2026)
+# O fecho truncado
 
 O operador concreto da sucessão de `OFechoComoProjecao`: a seta entre duas cláusulas (o
 resolvente), aplicada a todos os pares, guardando só o que tem largura até `k`.

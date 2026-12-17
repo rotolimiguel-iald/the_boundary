@@ -2,10 +2,10 @@ import Mathlib
 import TGLExt.AsOrdensDoCorte
 
 /-!
-# O projetor nos Nomes e o caso de posto um (candidato v418)
+# O projetor nos Nomes e o caso de posto um
 
-Fala do operador (16/12/2026): «é o projetor de rank 1»; «esse é o meu um absoluto e já distinguimos se ele é
-um ou zero podendo ser o espectro dos dois».
+Leitura [ONTO]: é o projetor de posto 1; esse é o um absoluto, e o que se distingue é se ele é
+um ou zero, podendo ser o espectro dos dois.
 
 A decisão, na fita, é: o posto do projetor nos Nomes da fórmula é zero ou não.
 
@@ -204,13 +204,3 @@ theorem na_palavra_escrita_o_corte_so_vem_em_m (w : Assignment n) :
 
 end TGLExt.OProjetorNosNomes
 
-#print axioms TGLExt.OProjetorNosNomes.o_projetor_e_idempotente
-#print axioms TGLExt.OProjetorNosNomes.o_posto_do_projetor
-#print axioms TGLExt.OProjetorNosNomes.ha_nome_sse_o_posto_nao_e_zero
-#print axioms TGLExt.OProjetorNosNomes.o_passo_converge_ao_projetor
-#print axioms TGLExt.OProjetorNosNomes.o_posto_mais_a_derivada_cobrem_o_cubo
-#print axioms TGLExt.OProjetorNosNomes.o_posto_se_reparte_pela_letra
-#print axioms TGLExt.OProjetorNosNomes.a_palavra_inteira_tem_posto_um_ou_zero
-#print axioms TGLExt.OProjetorNosNomes.o_posto_e_a_soma_das_folhas
-#print axioms TGLExt.OProjetorNosNomes.no_posto_um_o_corte_espera_o_custo_maximo
-#print axioms TGLExt.OProjetorNosNomes.na_palavra_escrita_o_corte_so_vem_em_m

@@ -1,8 +1,8 @@
 {
  "worker": "TGL_QUANTUM_PILLAR_WORKER_V1",
  "mode": "run",
- "run_id": "5237e10ed5414bb885061fbdaf84aaff",
- "started": "2026-12-13 21:32:23",
+ "run_id": "896597bf64ac4e9e9e896dd697af71da",
+ "started": "2026-12-16 21:32:26",
  "worker_sha256": "0c9ba7fd45e78317a915bb718b11127a0dae9872e48ab430f0600b74ca26452f",
  "status_statement": "[COMPUTED] -- calculo do sistema aberto da teoria; NAO e' medicao; o gate nao muda",
  "spec_sha256": "ff19731097e01aabfccc709b370578bd9d7a5ccadc877752b2ab5c13c20d39aa",
@@ -99,11 +99,11 @@
   "all_ok": true
  },
  "phase_seconds": {
-  "T3": 98.2,
-  "T2": 1918.1,
-  "T1": 2128.2,
-  "T4": 3156.9,
-  "D128": 664.2
+  "T3": 112.8,
+  "T2": 2583.3,
+  "T1": 2902.3,
+  "T4": 4185.8,
+  "D128": 906.7
  },
  "T3": {
   "d8": {
@@ -1221,7 +1221,7 @@
    "gap_rel_min": 2.337076927216884e-07
   }
  },
- "cpuref_sha256": "e372ccb6a82218668fbdefd07c41e3a3af6f1f55f582d36394cb02f740cc6a2f",
+ "cpuref_sha256": "7f70b2f7e66e6ae6a4c4dcd224a87c4b7dd6106a85333e082ee5afa6ed56ff21",
  "cpuref_compare": {
   "read": 392,
   "compared": 392,
@@ -1243,7 +1243,7 @@
   "meta_ok": true,
   "child_rc": 0,
   "ok": true,
-  "cpu_seconds": 91.0194034576416
+  "cpu_seconds": 114.62466740608215
  },
  "details_sha256": "72a4caf515b9ce1377b0cefa3a99fea94961738cd864b2d014b4975997299617",
  "D128": {
@@ -1251,7 +1251,7 @@
   "nc": 3,
   "gamma_diss": 1.0,
   "started": true,
-  "spectrum_s": 507.6934702396393,
+  "spectrum_s": 738.0692703723907,
   "status": "UNIQUE",
   "n0": 1,
   "gap": 0.0009064219840595463,
@@ -1259,7 +1259,7 @@
   "scale": 46.02583021999028,
   "max_re": -8.863859566342879e-15,
   "zero_mode_ok": true,
-  "steady_state_s": 7.142714738845825,
+  "steady_state_s": 7.292053699493408,
   "ss_res_rel": 4.327565414935823e-16,
   "ss_min_eig": 4.840314461068792e-07,
   "cci": 0.13938651363060603,
@@ -1282,11 +1282,11 @@
    "max_rise": -0.00010639147696522855,
    "steps": 5000,
    "dt": 0.002,
-   "s": 148.8821849822998
+   "s": 160.82356071472168
   },
   "ran": true,
   "status_code": "RAN"
  },
- "finished": "2026-12-13 23:45:13",
+ "finished": "2026-12-17 00:30:43",
  "verdict": "TGL_QUANTUM_PILLAR_V1__FIVE_JUMP_GKLS__ATTRACTOR_UNIQUE_ALL_672_ON_THE_GRID__T1_INSTRUMENT_RECOVERS_INJECTED_LAW_BLIND__CONTROLS_FAILED_AS_REQUIRED__IDENTITIES_HOLD__STRESS_21100_INSTANCES_21100_UNIQUE_ALL_IDENTITIES_CHECKED_IN_21100__NAME_IN_CORE_12_OF_12_ON_THE_GRID__FOLDS_WINDOW_6_OF_12_ON_THE_GRID__D128_UNIQUE__CPU_REFERENCE_AGREES__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED"
 }

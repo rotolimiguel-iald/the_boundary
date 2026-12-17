@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/estado",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-14T13:57:49Z",
+  "gerado_utc": "2026-12-17T09:33:41Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,8 +27,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_01.md",
-      "sha256_16": "182e663a0255fb47",
-      "bytes": 80352
+      "sha256_16": "7f40499d268b7e40",
+      "bytes": 80427
     },
     {
       "nome": "parte_02.md",
@@ -37,7 +37,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_02.md",
-      "sha256_16": "5855982d274169e9",
+      "sha256_16": "7b0813363cbba2ae",
       "bytes": 81048
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_03.md",
-      "sha256_16": "9eacde60bb7b3e42",
+      "sha256_16": "3e57894b0f5e6988",
       "bytes": 80758
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_04.md",
-      "sha256_16": "c7304248d9a6da10",
+      "sha256_16": "9dd1f9a884d8b2e8",
       "bytes": 81018
     },
     {
@@ -67,12 +67,12 @@
       "descricao": "Texto grande em partes para leitores que truncam (estado), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/estado/parte_05.md",
-      "sha256_16": "98b451622eb7a4c9",
-      "bytes": 53505
+      "sha256_16": "732525e3bb79cef6",
+      "bytes": 63112
     }
   ],
   "total_arquivos_nesta_pasta": 5,
   "total_arquivos_com_subpastas": 5,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/estado",
-  "rodape": "gerado por script de git ls-files em 2026-12-14 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
 }

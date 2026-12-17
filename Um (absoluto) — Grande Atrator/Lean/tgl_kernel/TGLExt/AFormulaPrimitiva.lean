@@ -4,9 +4,9 @@ import TGLExt.OCustoGeometricoDoZeroAbsoluto
 /-!
 # A fórmula primitiva {[1=1=V][1=0=F]} e a leitura do piso
 
-Candidato da v418, fora do selo. Operador (16/12/2026): «Ler o piso na fita em prazo polinomial é ler esta
+Leitura [ONTO]: Ler o piso na fita em prazo polinomial é ler esta
 fórmula como sendo primitiva {[1=1=Verdadeiro][1=0=falso]}; essa é a fórmula primitiva que possibilita a
-existência». Regra dele: derivar antes de supor.
+existência.
 
 **Derivado.**
 
@@ -125,10 +125,3 @@ end Fita
 
 end TGLExt.AFormulaPrimitiva
 
-#print axioms TGLExt.AFormulaPrimitiva.a_formula_primitiva
-#print axioms TGLExt.AFormulaPrimitiva.a_primitiva_nao_acrescenta
-#print axioms TGLExt.AFormulaPrimitiva.o_piso_do_falso
-#print axioms TGLExt.AFormulaPrimitiva.toda_formula_se_reduz_a_primitiva
-#print axioms TGLExt.AFormulaPrimitiva.a_reducao_e_unica
-#print axioms TGLExt.AFormulaPrimitiva.o_piso_lido_pela_primitiva
-#print axioms TGLExt.AFormulaPrimitiva.a_leitura_pela_primitiva_na_fita_e_a_fronteira

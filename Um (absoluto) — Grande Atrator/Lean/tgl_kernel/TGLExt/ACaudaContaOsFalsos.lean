@@ -2,9 +2,9 @@ import TGLExt.OTempoEACauda
 import TGLExt.ARegraDeBooleNoPsibit
 
 /-!
-# A cauda conta os falsos (candidato, 14/12/2026)
+# A cauda conta os falsos
 
-Palavras do operador (14/12/2026): «o número de falsos é a cauda e já tipamos isso».
+Leitura [ONTO]: o número de falsos é a cauda.
 
 O termo selado é `OTempoEACauda.cauda c s = Z(s) − (número de soluções)`: a soma, sobre as
 leituras falsas, de `e^{−s·c(x)}`. O kernel selado prova que ela não é negativa, que morre

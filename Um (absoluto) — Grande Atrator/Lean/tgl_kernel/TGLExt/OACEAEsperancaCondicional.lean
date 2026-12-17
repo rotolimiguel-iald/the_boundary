@@ -2,9 +2,9 @@ import Mathlib
 import TGLExt.OCustoDeUmaAplicacao
 
 /-!
-# O A_C e a esperança condicional (candidato v418)
+# O A_C e a esperança condicional
 
-Fala do operador (16/12/2026): «então o funcional mínimo de energia é o operador da esperança condicional».
+Leitura [ONTO]: então o funcional mínimo de energia é o operador da esperança condicional.
 
 `H` é o operador do custo (`A_C = −H`, kernel selado `MinimoFuncionalDeEnergia`); `E` é a esperança condicional,
 o projetor nos Nomes (`OProjetorNosNomes.projetor`). Os dois são diagonais na mesma base; os enunciados abaixo
@@ -133,10 +133,3 @@ theorem fora_da_identificacao_a_energia_local_erra :
 
 end TGLExt.OACEAEsperancaCondicional
 
-#print axioms TGLExt.OACEAEsperancaCondicional.o_a_c_anula_a_esperanca
-#print axioms TGLExt.OACEAEsperancaCondicional.o_passo_tende_a_esperanca
-#print axioms TGLExt.OACEAEsperancaCondicional.a_identificacao_exata
-#print axioms TGLExt.OACEAEsperancaCondicional.onde_o_a_c_e_a_esperanca_a_energia_local_decide
-#print axioms TGLExt.OACEAEsperancaCondicional.num_grupo_so_a_derivada_no_zero_decide
-#print axioms TGLExt.OACEAEsperancaCondicional.a_esperanca_e_polinomio_do_custo
-#print axioms TGLExt.OACEAEsperancaCondicional.fora_da_identificacao_a_energia_local_erra

@@ -1,10 +1,10 @@
 import TGLExt.OTempoEACauda
 
 /-!
-# Meio nat por letra (candidato, 14/12/2026)
+# Meio nat por letra
 
-Palavras do operador (14/12/2026): «=eusou?»; «Custa sacrificar o verdadeiro eu sou=oque
-sou»; «Sim, é meio-nat».
+Leitura [ONTO]: o preço da letra é sacrificar o verdadeiro eu sou = o que
+sou, e é meio nat.
 
 Este módulo confronta o preço de meio nat por letra com o termo selado
 `OTempoEACauda.o_tetelestai_e_a_cauda_abaixo_de_um` (a cauda fica abaixo de um para todo

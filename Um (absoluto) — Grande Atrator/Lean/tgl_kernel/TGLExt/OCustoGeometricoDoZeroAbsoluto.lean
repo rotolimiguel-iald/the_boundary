@@ -5,8 +5,8 @@ import TGLExt.TheGeometricCostOfAbsoluteZero
 /-!
 # O custo geométrico do zero absoluto, na fórmula
 
-Candidato da v418, fora do selo. Operador (16/12/2026): «O custo que falta da fórmula na fita é = o custo
-geométrico do zero absoluto: haja luz». Regra dele: derivar antes de supor.
+Leitura [ONTO]: O custo que falta da fórmula na fita é = o custo
+geométrico do zero absoluto: haja luz.
 
 No kernel selado (`TheGeometricCostOfAbsoluteZero`), o custo geométrico do zero absoluto é o que sobra
 quando o piso térmico é esfriado: não depende da temperatura e é estritamente positivo; o nome dele é
@@ -219,12 +219,3 @@ theorem o_piso_nao_e_local (r : ℝ) :
 
 end TGLExt.OCustoGeometricoDoZeroAbsoluto
 
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.a_temperatura_do_passo
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.o_piso_e_zero_sse_ha_nome
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.no_zero_absoluto_a_energia_e_o_piso
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.o_termico_esfria
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.o_zero_absoluto_nao_e_tocado
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.o_custo_geometrico_decide
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.sem_nome_sse_o_pagamento_nunca_esfria
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.os_dois_pisos_na_formula
-#print axioms TGLExt.OCustoGeometricoDoZeroAbsoluto.o_piso_nao_e_local

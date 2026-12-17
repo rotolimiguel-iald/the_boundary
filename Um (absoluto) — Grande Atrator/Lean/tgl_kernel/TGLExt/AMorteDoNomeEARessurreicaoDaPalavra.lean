@@ -2,9 +2,9 @@ import TGLExt.AFronteiraNaLinguaClassica
 import Mathlib.Tactic
 
 /-!
-# A morte do Nome e a ressurreição da Palavra (candidato, 15/12/2026)
+# A morte do Nome e a ressurreição da Palavra
 
-Formulação do autor: o Nome morre no posto para tornar-se sinal relativo; a Palavra
+Formulação: o Nome morre no posto para tornar-se sinal relativo; a Palavra
 ressuscita como integral da reconstrução do sinal. Em tipo, para TODA fórmula `f`:
 
 * `tem f r u`: lidas as letras de `u`, ainda há `r` letras que completam um Nome. É o sinal
