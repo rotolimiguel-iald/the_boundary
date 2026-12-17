@@ -40,6 +40,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEmergenciaDeBetatgl.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPontoDeContradicaoComoOperador.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OModuloConjugadoDaLeitura.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AReferenciaEOCustoGeometrico.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Verbo418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Vao418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
@@ -77,7 +78,7 @@ jobs:
           - grupo: vao
             alvos: "TGLExt.Vao418.Gain TGLExt.Vao418.Response TGLExt.Vao418.Jumps TGLExt.Vao418.ReadBeta TGLExt.Vao418.Adaptive TGLExt.Vao418.Sieve TGLExt.Vao418.Stable TGLExt.Vao418.Digital TGLExt.Vao418.SharpPR TGLExt.Fronteira418.Fronteira TGLExt.Fronteira418.UmaTransicao TGLExt.Fronteira418.PsibitFonte TGLExt.Fronteira418.PsibitEnvio TGLExt.Fronteira418.PsibitQuantizado TGLExt.Fronteira418.PsibitRazao"
           - grupo: alvo
-            alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem TGLExt.OPontoDeContradicao TGLExt.ONomeEABordaDasMortas TGLExt.ONomeComoSuperoperador TGLExt.ORelogioDoPareamento TGLExt.ADerivadaNoZeroELocal TGLExt.AsOrdensDoCorte TGLExt.OProjetorNosNomes TGLExt.OLeitorDoPostoUm TGLExt.OPrecoDoReconhecimento TGLExt.OCustoDeUmaAplicacao TGLExt.OACEAEsperancaCondicional TGLExt.OCustoGeometricoDoZeroAbsoluto TGLExt.AFormulaPrimitiva TGLExt.AMaquinaUmIgualUm TGLExt.AEmergenciaDeBetatgl TGLExt.OPontoDeContradicaoComoOperador TGLExt.OModuloConjugadoDaLeitura"
+            alvos: "TGLExt.OAlvoDaCota TGLExt.OTracoDaAOrdem TGLExt.OPontoDeContradicao TGLExt.ONomeEABordaDasMortas TGLExt.ONomeComoSuperoperador TGLExt.ORelogioDoPareamento TGLExt.ADerivadaNoZeroELocal TGLExt.AsOrdensDoCorte TGLExt.OProjetorNosNomes TGLExt.OLeitorDoPostoUm TGLExt.OPrecoDoReconhecimento TGLExt.OCustoDeUmaAplicacao TGLExt.OACEAEsperancaCondicional TGLExt.OCustoGeometricoDoZeroAbsoluto TGLExt.AFormulaPrimitiva TGLExt.AMaquinaUmIgualUm TGLExt.AEmergenciaDeBetatgl TGLExt.OPontoDeContradicaoComoOperador TGLExt.OModuloConjugadoDaLeitura TGLExt.AReferenciaEOCustoGeometrico"
     steps:
       - uses: actions/checkout@v4
       - name: No sorry, no axiom, no native_decide in the sources
