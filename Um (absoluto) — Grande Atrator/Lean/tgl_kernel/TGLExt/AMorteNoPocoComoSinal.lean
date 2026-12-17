@@ -22,6 +22,12 @@ afirmam e as que só a negam (as que a têm nas duas faces valem sempre e saem).
 3. ★ `o_veredito_da_ultima_morte`: há Nome se e só se, depois das `n` mortes, não resta cláusula. A morte
    letra a letra realiza o bit do bootstrap (`OBootstrapDoBrilho`) em `n` mortes.
 
+4. ★ `a_morte_e_a_projecao` e ★ `o_custo_morto_e_o_minimo`: a morte da letra é a projeção por extremo: o
+   custo morto em `x` é zero se e só se o mínimo do custo sobre as duas faces da letra é zero. É a
+   eliminação de uma variável por mínimo, a operação da transformada de Legendre–Fenchel e do dual de
+   Lagrange (operador: «Transformada de Legendre, dualidade de Lagrange»), aqui na versão booleana; o
+   conjugado convexo não está tipado.
+
 **Onde custa.** ★ `o_tamanho_da_morte`: o número de cláusulas depois de uma morte é o das que não têm a letra
 mais o PRODUTO das que só a afirmam pelas que só a negam. O relógio conta `n` mortes; o preço de cada morte é
 o tamanho que ela herda, e o produto pode compor-se de morte em morte. `toda_morte_pode_subir_o_peso`
@@ -121,7 +127,7 @@ theorem a_morte_guarda_o_nome (i : Fin n) (φ : CNF n) (x : Assignment n)
 /-- ★ **A LETRA MORTA SE REERGUE.** -/
 theorem a_letra_morta_se_reergue (i : Fin n) (φ : CNF n) (x : Assignment n)
     (h : ∀ E ∈ morte i φ, satisfeita E x = true) :
-    ∃ y : Assignment n, ∀ C ∈ φ, satisfeita C y = true := by
+    ∃ b : Bool, ∀ C ∈ φ, satisfeita C (Function.update x i b) = true := by
   have fora : ∀ C ∈ φ, afirma i C = false → nega i C = false → ∀ b : Bool,
       satisfeita C (Function.update x i b) = true := by
     intro C hC ha hn b
@@ -141,7 +147,7 @@ theorem a_letra_morta_se_reergue (i : Fin n) (φ : CNF n) (x : Assignment n)
       simp only [Bool.and_eq_true, beq_iff_eq, Bool.not_eq_eq_eq_not, Bool.not_true] at hv
       exact (sat_iff C _).mpr ⟨l, hl, by rw [hv.1, Function.update_self, hb, hv.2]⟩
   by_cases hall : ∀ D ∈ φ, nega i D = true → afirma i D = false → satisfeita (tira i D) x = true
-  · refine ⟨Function.update x i true, fun C hC => ?_⟩
+  · refine ⟨true, fun C hC => ?_⟩
     cases ha : afirma i C
     · cases hn : nega i C
       · exact fora C hC ha hn true
@@ -151,7 +157,7 @@ theorem a_letra_morta_se_reergue (i : Fin n) (φ : CNF n) (x : Assignment n)
   · push_neg at hall
     obtain ⟨D, hD, hDn, hDa, hDx⟩ := hall
     have hDx' : satisfeita (tira i D) x = false := by simpa using hDx
-    refine ⟨Function.update x i false, fun C hC => ?_⟩
+    refine ⟨false, fun C hC => ?_⟩
     cases hn : nega i C
     · cases ha : afirma i C
       · exact fora C hC ha hn false
@@ -173,7 +179,28 @@ theorem a_morte_e_fiel (i : Fin n) (φ : CNF n) : SAT φ ↔ SAT (morte i φ) :=
   · rintro ⟨x, hx⟩
     exact ⟨x, a_morte_guarda_o_nome i φ x hx⟩
   · rintro ⟨x, hx⟩
-    exact a_letra_morta_se_reergue i φ x hx
+    obtain ⟨b, hb⟩ := a_letra_morta_se_reergue i φ x hx
+    exact ⟨_, hb⟩
+
+/-- ★ **A MORTE É A PROJEÇÃO POR EXTREMO NA LETRA.** Uma palavra passa depois da morte se e só se alguma das
+duas faces da letra passa antes. -/
+theorem a_morte_e_a_projecao (i : Fin n) (φ : CNF n) (x : Assignment n) :
+    (∀ E ∈ morte i φ, satisfeita E x = true) ↔
+      ∃ b : Bool, ∀ C ∈ φ, satisfeita C (Function.update x i b) = true := by
+  constructor
+  · exact a_letra_morta_se_reergue i φ x
+  · rintro ⟨b, hb⟩ E hE
+    have t := transfere i E (a_morte_apaga_a_letra i φ E hE) _ (x i) (a_morte_guarda_o_nome i φ _ hb E hE)
+    rwa [Function.update_idem, Function.update_eq_self] at t
+
+/-- ★ **O CUSTO MORTO É O MÍNIMO NA LETRA** (a eliminação da variável por mínimo, a operação da
+transformada de Legendre–Fenchel e do dual de Lagrange, aqui na versão booleana). -/
+theorem o_custo_morto_e_o_minimo (i : Fin n) (φ : CNF n) (x : Assignment n) :
+    custoCNF (morte i φ) x = 0 ↔
+      min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) = 0 := by
+  rw [custoCNF_zero_sse, a_morte_e_a_projecao, Nat.min_eq_zero_iff, custoCNF_zero_sse,
+    custoCNF_zero_sse, Bool.exists_bool]
+  exact or_comm
 
 /-- As mortes, uma por letra da lista. -/
 def mortes : List (Fin n) → CNF n → CNF n
@@ -275,3 +302,5 @@ end TGLExt.AMorteNoPocoComoSinal
 #print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_realiza_o_bit
 #print axioms TGLExt.AMorteNoPocoComoSinal.o_tamanho_da_morte
 #print axioms TGLExt.AMorteNoPocoComoSinal.toda_morte_pode_subir_o_peso
+#print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_e_a_projecao
+#print axioms TGLExt.AMorteNoPocoComoSinal.o_custo_morto_e_o_minimo
