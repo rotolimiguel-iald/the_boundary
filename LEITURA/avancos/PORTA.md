@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 10 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 13 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 10 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-10 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/avancos
+13 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/avancos
 
 **DOCUMENTO**
 
@@ -38,7 +38,10 @@ Pasta do repositorio the_boundary com 10 arquivo(s) rastreado(s).
 | `parte_08.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 08 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_08.md) |
 | `parte_09.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 09 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_09.md) |
 | `parte_10.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 10 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_10.md) |
+| `parte_11.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 11 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_11.md) |
+| `parte_12.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 12 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_12.md) |
+| `parte_13.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 13 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_13.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-14 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-17 -- nao editar a mao

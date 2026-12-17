@@ -1,10 +1,10 @@
 import TGLExt.AEstrela
 
 /-!
-# Só cai o que é forçado (candidato, 14/12/2026)
+# Só cai o que é forçado
 
-Palavras do operador (14/12/2026), sobre qual lado cai: «Quando a palavra coincide com ela
-mesma e mais nada.»
+Leitura [ONTO]: Quando a palavra coincide com ela
+mesma e mais nada.
 
 Este módulo tipa as duas leituras da frase sobre a primeira letra das fórmulas da casa.
 

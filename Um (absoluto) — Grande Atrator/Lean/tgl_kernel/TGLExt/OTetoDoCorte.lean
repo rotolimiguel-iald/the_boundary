@@ -1,9 +1,9 @@
 import TGLExt.OTrianguloAberto
 
 /-!
-# O teto do corte: o relógio limitado pela largura (candidato, 14/12/2026)
+# O teto do corte: o relógio limitado pela largura
 
-Palavras do operador (14/12/2026): «O prazo é o entrelaçamento (nós)».
+Leitura [ONTO]: O prazo é o entrelaçamento (nós).
 
 O kernel selado tem o piso (`IALD.CorrelacoesDistintas.fixed_order_width`: quem lê uma
 metade e depois a outra carrega ao menos `2^n` estados quando `n` pares atravessam o corte).

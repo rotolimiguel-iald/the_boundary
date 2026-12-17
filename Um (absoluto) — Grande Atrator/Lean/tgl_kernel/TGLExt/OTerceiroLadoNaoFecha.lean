@@ -1,11 +1,10 @@
 import TGLExt.OPrazoDoFecho
 
 /-!
-# O terceiro lado não fecha na largura três (candidato, 15/12/2026)
+# O terceiro lado não fecha na largura três
 
 A parede em forma de teorema. O tetraedro de carga ímpar (seis letras, dezesseis cláusulas
-de três lados; exemplo da oficina local `FechoPR1_v418_14dez`, módulo `Tetra`, de onde vêm
-`vertex`, `tetra`, `checkBit` e a prova de `tetra_unsat`) não tem Nome, e a sucessão de
+de três lados) não tem Nome, e a sucessão de
 largura três, com a seta do `OFechoTruncado` no estado atual (só entre cláusula que afirma e
 cláusula que nega a letra, no último posto das duas), nunca inscreve a cláusula vazia.
 
@@ -19,8 +18,7 @@ cláusula que nega a letra, no último posto das duas), nunca inscreve a cláusu
 * `na_largura_tres_a_reciproca_falha`: a recíproca de `o_fecho_truncado_e_correto` é falsa
   para `k = 3`.
 
-O que NÃO está aqui: cota inferior para larguras maiores ou para outra regra (a regra de
-paridade lê este mesmo exemplo numa rodada); nada sobre toda máquina. `AFronteira` segue
+O que NÃO está aqui: cota inferior para larguras maiores ou para outra regra (a regra de paridade lê este mesmo exemplo numa passada); nada sobre toda máquina. `AFronteira` segue
 `[OPEN]`; sem sorry, sem axiom.
 -/
 

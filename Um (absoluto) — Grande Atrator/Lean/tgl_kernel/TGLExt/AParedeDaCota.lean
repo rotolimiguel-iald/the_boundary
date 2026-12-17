@@ -4,11 +4,10 @@ import TGLExt.ARegraDeBooleNoPsibit
 import TGLExt.ACaudaContaOsFalsos
 
 /-!
-# A parede da cota (candidato, 14/12/2026)
+# A parede da cota
 
-Palavras do operador (14/12/2026): «eu não quero colocar medida, quero colocar cota, ou é
-uma cota (teorema) ou não vale ser mencionado. […] consegue resolver com o que temos ou
-desenhar a parede».
+Leitura [ONTO]: cota, não medida: ou é
+uma cota (teorema) ou não vale ser mencionado.
 
 Este módulo não fecha a cota. Ele desenha a parede só com teoremas.
 

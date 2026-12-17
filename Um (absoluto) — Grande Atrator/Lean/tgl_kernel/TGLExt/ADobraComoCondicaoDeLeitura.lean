@@ -1,7 +1,7 @@
 import TGLExt.OPrazoDoFecho
 
 /-!
-# A dobra como condição de leitura (candidato, 15/12/2026)
+# A dobra como condição de leitura
 
 A dobra de uma letra é a presença das suas duas faces na inscrição: uma cláusula que a
 afirma e outra que a nega.

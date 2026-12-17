@@ -1,7 +1,7 @@
 import TGLExt.ODoisLadosEmPrazo
 
 /-!
-# O meio entre os triângulos abertos (candidato, 15/12/2026)
+# O meio entre os triângulos abertos
 
 Um meio é uma lista `S` de letras. Ocupá-lo é escolher uma face para cada letra (`ocup S`,
 `2 ^ |S|` ocupações). Ocupado o meio por `τ`, a fórmula se reduz (`reduz τ f`: saem as

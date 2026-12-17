@@ -2,10 +2,10 @@ import TGLExt.OTrianguloAberto
 import TGLExt.OEspelhoPreservaOSentido
 
 /-!
-# A estrela: o triângulo e o seu espelho (candidato, 14/12/2026)
+# A estrela: o triângulo e o seu espelho
 
-Palavras do operador (14/12/2026): «o triângulo fechado, não é um, são dois, como a estrela
-de Israel, é a projeção sobre si mesma no ângulo oposto; fixada sob betatgl.»
+Leitura [ONTO]: o triângulo fechado, não é um, são dois, como a estrela
+de Israel, é a projeção sobre si mesma no ângulo oposto; fixada sob betatgl.
 
 Este módulo tipa a estrela sobre as fórmulas da casa: `estrela f` é `f` junto com o seu
 espelho (`OEspelhoPreservaOSentido.espelho`: todas as letras de todas as cláusulas trocadas).

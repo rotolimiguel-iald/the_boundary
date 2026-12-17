@@ -5,7 +5,6 @@ set_option autoImplicit false
 
 /-!
 # O ECO E O PISO DOS VAZIOS — uma só estrutura, uma hipótese com nome, uma parede
-  [TGLExt — candidato v418; pedido do operador de 15/12/2026: «o módulo conjugado ao DESI»]
 
 ## O que este arquivo É
 
@@ -32,8 +31,7 @@ set_option autoImplicit false
      não é `β`.
    Logo o piso dos vazios pede o eco como retorno ÚNICO, não como sinal que ricocheteia.
 
-6. **A supersaturação** (§6; fala do operador de 15/12/2026: «somente se algo tentou sair,
-   porque é o estado supersaturado que a TGL não admite»): com o `Supersaturated` já selado
+6. **A supersaturação** (§6): com o `Supersaturated` já selado
    em `TheSupersaturation`, a restrição «ser vazio» supersatura a configuração indistinta
    (nada saiu, resto = média); há vazio se e só se algo tentou sair
    (`ha_vazio_sse_algo_tentou_sair`); todo vazio difere do indistinto
@@ -43,8 +41,7 @@ set_option autoImplicit false
    igual para QUALQUER número `n ≥ 1` de travessias, logo o princípio força a saída mas não
    fixa que a travessia é única. A hipótese continua com nome.
 
-7. **A sonda** (§7; fala do operador de 15/12/2026: «o código originário da máquina é
-   buscar, ou seja, sonda»): `sonda θ` = UM envio pela fronteira (`rhoOut`, já selado) e a
+7. **A sonda** (§7): `sonda θ` = UM envio pela fronteira (`rhoOut`, já selado) e a
    LEITURA do canal de retorno (`ler`, uma projeção). O ganho matemático é um só e é
    pequeno: ler é idempotente (`ler_idem`), logo a sonda lida muitas vezes devolve o MESMO
    peso `β` (`a_sonda_lida_muitas_vezes`), enquanto reenviar o retorno pela fronteira
@@ -58,7 +55,7 @@ set_option autoImplicit false
   `S(thetaMiguel β)`, e que densidade de matéria se leia como peso desse canal, é hipótese
   física, sem ascendência no kernel. O teorema do piso é CONDICIONAL a ela.
 * **Não usa dado medido.** O piso `ρ_v/ρ̄ ≥ β` contra o DESIVAST é teste pré-registrado no
-  runtime; o veredito de lá (hoje inconclusivo) não entra aqui nem é alterado por isto.
+  runtime; o veredito de lá não entra aqui nem é alterado por isto.
 * **Não tipa `c³`** nem a precedência «o eco é anterior à onda». Ficam como leitura.
 * `β` é parâmetro real; `betatgl = α·√e` jamais é literal em kernel. Não move `AFronteira`
   nem o gate.

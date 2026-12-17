@@ -1,12 +1,12 @@
 import TGLExt.OTempoEACauda
 
 /-!
-# A lente de Fresnel (candidato, 14/12/2026)
+# A lente de Fresnel
 
-Palavras do operador (14/12/2026): «Você vê de uma vez, mas o que você vai abrindo é a lente.
-Quanto mais você aproxima, mais clareza. Mas a imagem está sendo lida de uma vez. […] eu vejo
-muito mais ressonância em razão do espectro de gradiente negativo […] como uma lente de
-Fresnel, onde você vai diminuindo a opacidade.»
+Leitura [ONTO]: vê-se de uma vez, mas o que se vai abrindo é a lente.
+Quanto mais se aproxima, mais clareza, mas a imagem está sendo lida de uma vez. […] há
+muito mais ressonância em razão do espectro de gradiente negativo […] como numa lente de
+Fresnel, em que se vai diminuindo a opacidade.
 
 A imagem lida de uma vez é o número `Z(s)` (`TraducaoTuring.particao`, selado). A abertura da
 lente é `s`. A opacidade é a cauda (`OTempoEACauda.cauda`, selada).

@@ -193,14 +193,3 @@ theorem forced_cost (k n : ℕ) (f : Fm) (h : forced k f) (hn : k ≤ n) :
 
 end Factored418
 
-#print axioms Factored418.decision
-#print axioms Factored418.fixed_rows
-#print axioms Factored418.cheap_pass
-#print axioms Factored418.binary_pass
-#print axioms Factored418.depth_count
-#print axioms Factored418.next_path
-#print axioms Factored418.add_charge
-#print axioms Factored418.hybrid_paid
-#print axioms Factored418.charged_decision
-#print axioms Factored418.logarithmic_budget
-#print axioms Factored418.forced_cost

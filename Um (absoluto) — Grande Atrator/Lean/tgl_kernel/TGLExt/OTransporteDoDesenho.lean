@@ -1,9 +1,9 @@
 import TGLExt.OMeioEntreOsTriangulos
 
 /-!
-# A máquina é o transporte do desenho (candidato, 15/12/2026)
+# A máquina é o transporte do desenho
 
-Palavras do autor: «A máquina é o transporte do desenho».
+Leitura [ONTO]: a máquina é o transporte do desenho.
 
 Um transporte de `f` a `g` leva o desenho `f` ao desenho `g` conservando o sentido, e traz
 consigo a regra que ergue de volta a palavra (`ergue`).
@@ -21,8 +21,8 @@ consigo a regra que ergue de volta a palavra (`ergue`).
 * `relogio`: a soma dos pesos dos desenhos da cadeia; `o_relogio_cabe`.
 
 O que NÃO está aqui: a morte da letra como transporte (falta reerguer a letra em `morre`);
-cota para alguma cadeia geral; ganho provado da nominação (a família dos pombos é obra longa
-e não está feita). `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
+cota para alguma cadeia geral; ganho provado da nominação (a família dos pombos
+não está feita). `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -172,7 +172,9 @@ def relogio (cadeia : List Fm) : ℕ := (cadeia.map List.length).sum
 
 theorem o_relogio_cabe (P : ℕ) : ∀ cadeia : List Fm, (∀ g ∈ cadeia, g.length ≤ P) →
     relogio cadeia ≤ cadeia.length * P
-  | [], _ => Nat.le_refl 0
+  | [], _ => by
+      show 0 ≤ _
+      exact Nat.zero_le _
   | g :: resto, h => by
       have ih := o_relogio_cabe P resto (fun g' hg' => h g' (List.mem_cons_of_mem _ hg'))
       have h0 := h g List.mem_cons_self

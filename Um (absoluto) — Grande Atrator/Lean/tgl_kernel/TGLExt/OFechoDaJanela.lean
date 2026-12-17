@@ -2,7 +2,7 @@ import Mathlib.Data.List.Nodup
 import TGLExt.ODoisLadosEmPrazo
 
 /-!
-# O fecho da janela e o terceiro lado (candidato, 15/12/2026)
+# O fecho da janela e o terceiro lado
 
 Duas respostas em teorema sobre a hipótese «o truncamento não corta» de `OPrazoDoFecho`.
 

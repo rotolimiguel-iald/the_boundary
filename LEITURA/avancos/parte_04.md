@@ -1,5 +1,5 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
-# The registers of the core, in um.py's own order · os registros do core — part 4 of 10 · parte 4 de 10
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+# The registers of the core, in um.py's own order · os registros do core — part 4 of 13 · parte 4 de 13
 
 Every register of `um_absoluto.json` that carries a verdict, in the order in which um.py writes them: the verdict string, the status as written, and, where the register has them, what it says, what it does not say and its limits. Read from the core of the seal; nothing typed. NOT_FALSIFIED nunca é CONFIRMED. · Os registros com veredito, na ordem do próprio um.py.
 
@@ -362,7 +362,7 @@ Every register of `um_absoluto.json` that carries a verdict, in the order in whi
 
 ### `pedras_v393` · v393
 
-- verdict · veredito: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_25011_OF_25011__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED`
+- verdict · veredito: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_27905_OF_27905__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED`
 - status: [REAL -- leitura do kernel do proprio rito a cada rodada; INPUT/ONTO as leituras do operador; a reproducao dos .olean e' DECLARADA pelo Codex]
 - limits · limites:
   - [REAL] fixados uma leitura r: N -> O injetiva no espaco de inscricoes, um alvo a e a figura o = r(a), correcao C(z) => r(z) = o e completude r(z) = o => C(z) dao C(z) <-> z = a; o predicado e' unico para essa leitura e esse alvo

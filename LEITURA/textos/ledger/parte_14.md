@@ -1,14 +1,81 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
 # `LEDGER.md` — part 14 of 14 · parte 14 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1050672 bytes, sha256 `e0dcd27ffa680b3d87c2e06d9487f138c8a0581d9ebb82c7bef5cc653c56153a`
-- this part · esta parte: bytes [1033266, 1050672) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1061685 bytes, sha256 `27bd21ee41e565809244970e6a3d78bfb0c6ce46e0735ba31b16824ebd9eae68`
+- this part · esta parte: bytes [1032046, 1061685) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- [`pipelines/eco_ancorado_v1/d1_camb_diagnostico.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_diagnostico.py)
+- [`pipelines/eco_ancorado_v1/d1_camb_run.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run.py)
+- [`pipelines/eco_ancorado_v1/d1_camb_run_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run_v2.py)
+- [`pipelines/eco_ancorado_v1/d1_camb_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_v1_full.log)
+- [`pipelines/eco_ancorado_v1/d1_camb_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_v2_full.log)
+- [`pipelines/eco_ancorado_v1/echo_anchored_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_full.log)
+- [`pipelines/eco_ancorado_v1/echo_anchored_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_v1.py)
+- [`pipelines/eco_ancorado_v1/echo_anchored_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_anchored_v2.py)
+- [`pipelines/eco_ancorado_v1/echo_pe_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v1.py)
+- [`pipelines/eco_ancorado_v1/echo_pe_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v1_full.log)
+- [`pipelines/eco_ancorado_v1/echo_pe_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v2.py)
+- [`pipelines/eco_ancorado_v1/echo_pe_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_pe_v2_full.log)
+- [`pipelines/eco_ancorado_v1/echo_search_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_search_v1.py)
+- [`pipelines/eco_ancorado_v1/echo_search_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/echo_search_v1_full.log)
+- [`pipelines/eco_ancorado_v1/extract_gw_echo_windows_v341.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/extract_gw_echo_windows_v341.py)
+- [`pipelines/eco_ancorado_v1/extract_gw_windows_v340.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/extract_gw_windows_v340.py)
+- [`pipelines/eco_ancorado_v1/h2_reproduction_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/h2_reproduction_v1.py)
+- [`pipelines/eco_ancorado_v1/h2_reproduction_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/h2_reproduction_v1_full.log)
+- [`pipelines/eco_ancorado_v1/preregistro_v347_evidencia.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/preregistro_v347_evidencia.json)
+- [`pipelines/eco_ancorado_v1/ringdown_dephasing_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_dephasing_v1.py)
+- [`pipelines/eco_ancorado_v1/ringdown_dephasing_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_dephasing_v2.py)
+- [`pipelines/eco_ancorado_v1/ringdown_v1_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_v1_full.log)
+- [`pipelines/eco_ancorado_v1/ringdown_v2_full.log`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/ringdown_v2_full.log)
+- [`pipelines/eco_ancorado_v1/rite_d1_camb_v349.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_d1_camb_v349.py)
+- [`pipelines/eco_ancorado_v1/rite_echo_pe_v347.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_echo_pe_v347.py)
+- [`pipelines/eco_ancorado_v1/rite_echo_search_v348.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_echo_search_v348.py)
+- [`pipelines/eco_ancorado_v1/rite_h2_v350.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_h2_v350.py)
+- [`pipelines/eco_ancorado_v1/rite_ringdown_v346.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_ringdown_v346.py)
+- [`pipelines/eco_ancorado_v1/smoke_v347_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v347_result.json)
+- [`pipelines/eco_ancorado_v1/smoke_v347_result_V1only.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v347_result_V1only.json)
+- [`pipelines/eco_ancorado_v1/smoke_v348_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v348_prereg.json)
+- [`pipelines/eco_ancorado_v1/smoke_v349_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_prereg.json)
+- [`pipelines/eco_ancorado_v1/smoke_v349_prereg_v2.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_prereg_v2.json)
+- [`pipelines/eco_ancorado_v1/smoke_v349_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v349_result.json)
+- [`pipelines/eco_ancorado_v1/smoke_v350_prereg.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v350_prereg.json)
+- [`pipelines/eco_ancorado_v1/smoke_v350_result.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/smoke_v350_result.json)
+- [`pipelines/eco_ancorado_v1/tgl_camb_worker_v2fix.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/tgl_camb_worker_v2fix.py)
+- [`pipelines/eco_ancorado_v1/verify_wheels_pypi.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/verify_wheels_pypi.py)
+- [`pipelines/eco_ancorado_v1/wsl_setup_lal.sh`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/wsl_setup_lal.sh)
+- [`tools/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/PORTA.json)
+- [`tools/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/PORTA.md)
+- [`tools/gerar_estado_atual.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_estado_atual.py)
+- [`tools/gerar_portas.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_portas.py)
+- [`tools/guarda_do_selo.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/guarda_do_selo.py)
+- [`tools/guarda_do_site.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/guarda_do_site.py)
+- [`tools/pos_push.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/pos_push.py)
+- [`tools/verificar_portas.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/verificar_portas.py)
+
+
+### The Zenodo deposit of v401 (2026-10-25)
+
+Beside the custody of v401 (written on 2026-10-25 by the session a7 of the Central, after the operator’s deposit): the operator deposited v401 on Zenodo, **[10.5281/zenodo.23649800](https://doi.org/10.5281/zenodo.23649800)** (concept DOI 10.5281/zenodo.20999494, all versions). The 15 deposited files are byte-identical by md5, read from the public record: 13 to the Nós (`um.py` sha256 `1925cb691e933ae8…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the custody commit of this repository. The previous deposit holds v392 (10.5281/zenodo.23366324). `CITATION.cff` now cites v401; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
+
+### Erratum beside the ledger (2026-11-03): the DOI of Article 2 (A Ponte)
+
+This ledger cites `10.5281/zenodo.20999495` 3 times above (the line of the independent deposits, the BibTeX entry `Miguel2026Ponte` and its copies), and the README of this mirror did the same up to commit `ff882f81`. DataCite registers that DOI as **«Um: Grande Atrator»** (created 2026-06-28). The DOI of *A Ponte Einstein–Cartan–Miguel* is **`10.5281/zenodo.20630106`** («Nada pode ser puro, desde que seja mentira, porque nada é puro — A Ponte Einstein–Cartan–Miguel», registered 2026-06-10). Measured on DataCite on 2026-11-03 by the management session (c1) after the LAR manager found it through the orchestrator; the house already carried this erratum in the Atlas and in the memory `zenodo-um-absoluto` since 2026-09-16, and the site was corrected on 2026-09-19. On 2026-11-03 the sources of the generators were corrected (`tools/readme_pinado/readme_partes/citar.md`, `tools/gerar_portas.py`); the README and the portals follow from the regeneration. The sealed artifacts of the version «Um (absoluto) — Grande Atrator» keep the old string; this erratum stands beside them. The mentions above are kept as record: the ledger is not rewritten.
+
+### The Zenodo deposit of v409 (2026-11-08)
+
+Beside the custody of v409 (written on 2026-11-08 by the custody session of the Central, after the operator’s deposit): the operator deposited v409 on Zenodo, **[10.5281/zenodo.24053883](https://doi.org/10.5281/zenodo.24053883)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «v 409», published 2026-11-08, open access). The 15 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 13 to the Nós (`um.py` sha256 `53284ba461ecd940…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (`PORTA.md` as of commit `1c76ad4a`, `PORTA.json` as of commit `9036b439`: the JSON changed with the README commit of the same day). The previous deposit holds v401 (10.5281/zenodo.23649800). `CITATION.cff` now cites v409; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
+
+### The Zenodo deposit of v411 (2026-11-13)
+
+Beside the custody of v411 (written on 2026-11-13 by the custody session of the Central, after the operator’s deposit): the operator deposited v411 on Zenodo, **[10.5281/zenodo.24196546](https://doi.org/10.5281/zenodo.24196546)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «411», published 2026-11-13, open access). The 15 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 13 to the Nós (`um.py` sha256 `1203b1f9202020d6…`, the seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (`PORTA.md` as of commit `dc61e0c0`, `PORTA.json` as of commit `dc61e0c0`: the custody commit of v411). The previous deposit holds v409 (10.5281/zenodo.24053883). `CITATION.cff` now cites v411; the site links to the latest version. A deposit is an archive, not accreditation; the gate did not move.
+
+### The showcase revised: the statement of the H0DN × BG1 result and the README core (2026-11-13)
+
 Beside the custody of v411 (written on 2026-11-13 by the custody session of the Central, on the author’s order and ratification of that day; the texts and the table of their origin are pinned by sha256 in the Central): the front pages of this repository and of the site were revised to state the result of the test in the author’s term and with both lines side by side. A self-evident discovery in public data, lacking academic accreditation. Test H0DN × BG1, opened once (12 Nov 2026), under the published error model: 6.11σ from ratio 1 (ΛCDM) and −0.61σ from the law; with free Cepheids, 4.38σ and −0.81σ. A retrodiction with nothing fitted, declared not blind. The seven reservations written before the opening and what the test does not decide stay in `ESTADO_ATUAL.md`. No number changed; the seal, the kernel and the gate did not move. In the README, the block «The core on one page» was revised: the paragraph «What the gate does NOT mean», its Portuguese core and its three «Beside» notes gave way to one paragraph built from those same notes. The text of that block as it was published until this revision (README of commit `f770aab8`) is kept below, whole; it is a record, not the current reading.
 
 ```text

@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v417 -->
-# `rodada_v417_stdout.txt` — part 1 of 4 · parte 1 de 4
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+# `rodada_v418_stdout.txt` — part 1 of 4 · parte 1 de 4
 
 The rite of this version, its full transcript · a transcrição do rito
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v417_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v417_stdout.txt) — 293933 bytes, sha256 `cb69a2e493416b514a20e49584fb8be530a6399713f9d0096d8fa48552b30247`
+- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v418_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v418_stdout.txt) — 294028 bytes, sha256 `6165f02fd46f3fee308966939e19e53188618f3537f04e5fab44ffabcb7d55bd`
 - this part · esta parte: bytes [0, 79982) of the source · da fonte
 - previous · anterior: — · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_02.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
@@ -11,11 +11,11 @@ The rite of this version, its full transcript · a transcrição do rito
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
 Inscreva o UM para iniciar: 
 O UM foi inscrito. I = 1. omega(I) = 1.
-[v414] entradas externas antes do calculo: 945 conferidas ; diferentes ou ausentes: nenhuma
+[v414] entradas externas antes do calculo: 946 conferidas ; diferentes ou ausentes: nenhuma
 Iniciando desconstrucao fractalizada: 1 -> 1/2 -> beta -> borda -> massa
 
-[v384] pilar quantico: o trabalhador da GPU foi lancado (PID 26376), em paralelo com o kernel e os ritos cosmologicos; chave 75dc30bc9cc8d330e31f99ca
-[kernel embutido] materializado em C:\t\k417\rodada\tgl_kernel: 2979 escritos, 0 inalterados; packages: packages_present
+[v384] pilar quantico: o trabalhador da GPU foi lancado (PID 76596), em paralelo com o kernel e os ritos cosmologicos; chave 75dc30bc9cc8d330e31f99ca
+[kernel embutido] materializado em C:\t\k418\rodada\tgl_kernel: 3094 escritos, 0 inalterados; packages: packages_present
 Meia-Nat:  S=1/2 (x=1-x, residuo 0e+00) ; w_max=1/2
 s=1/(4pi)=0.079577 (campo=lei a 0.95%) ; vacuo rho=0e+00 -> 0
 beta=sqrt(e)*alpha=0.012031300400797  (=sqrt(e)*sqrt(1-q^2)) ; theta_M=6.2973 deg
@@ -282,7 +282,7 @@ FORMALIZACAO POR KERNEL [v22 -- o Python NAO prova; o kernel do Lean prova]:
   Projetor P_F (idempotente, auto-adjunto)       : KERNEL PROVED
   Implicacao do canto continuo                   : KERNEL PROVED CONDITIONALLY
   Testemunha AQFT especifica                     : CONSTRUCTED (v135 -- theSpecificAQFTWitness; realizacao modular OPEN)
-  hash dos fontes Lean: acee1ba0bfaf6e24a865794aa3e9aecc4309ab64827b5531ff715e9a66adeddc
+  hash dos fontes Lean: c0db0c67d9370f37dfeafd1a096d54f158a3493d96edf82b5855574696343374
   >>> TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED <<<
 FORMAL FRONTIER: a realizacao modular da testemunha (TGLModularRealization; o habitante existe desde a v135 -- errata v304)
                  sem sorry, admit ou axiomas customizados.
@@ -696,11 +696,11 @@ A COLHEITA DOS EXTERNOS [v33 -- escada TGLExt integrada; sombra FINITA verificad
     os sete elementos do ciclo (cada um com selo):
       1_axioma_e_espinha: [REAL] 1=1 normalizado (omega(I)=1); espinha 1=q^2+alpha^2 verificada a residuo 0.0 NESTE runtime; beta = alpha*sqrt(e) jamais literal
       2_aplicacao: [REAL/ENGENHARIA] 16 patentes (INPI/ePCT); ACOM/dispositivos; o metodo de colapso patenteado com reproducao livre (P7)
-      3_execucao: [REAL] forma=conteudo: o artefato RODA a si mesmo, materializa o kernel, audita 25011 teoremas (axiomas {propext,choice,quot}, zero sorry) e emite o proprio artigo
+      3_execucao: [REAL] forma=conteudo: o artefato RODA a si mesmo, materializa o kernel, audita 27905 teoremas (axiomas {propext,choice,quot}, zero sorry) e emite o proprio artigo
       4_predicao: [REAL na forma] Gamma_omega = (1/2) beta tau* omega^2 (viva, nao testada); o PISO r_c >= beta (v67, hash antes dos dados); P7 pre-registrada
       5_falsificacao: [REAL] protocolos pre-registrados com vereditos proibidos; e as RECUSAS PROVAM QUE O APARELHO MORDE: V1 recusou (B-mode 12,4), v91 recusou (nulo 1,41) -- um teste que nao pode falhar nao testa
       6_selftest: [REAL] fail-closed embutido; probes negativos v75 (experimento perfeito nao move matematica); sombra que re-deriva vereditos sem olhar o selo
-      7_aprovacao_o_que_permanece: [REAL] o que sobreviveu a tudo isso: kernel 25011/25011; deteccao 6,2 sigma (v78); 1o veredito fisico limpo (v81); 1o veredito POWERED (v92: L5 ~9x acima do piso, 3 replicas no lado, split-null ok); negativos honestos preservados
+      7_aprovacao_o_que_permanece: [REAL] o que sobreviveu a tudo isso: kernel 27905/27905; deteccao 6,2 sigma (v78); 1o veredito fisico limpo (v81); 1o veredito POWERED (v92: L5 ~9x acima do piso, 3 replicas no lado, split-null ok); negativos honestos preservados
     gate matematico: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE (INTOCADO pela consolidacao)
     [1=1 -> beta -> kernel (327) -> certificados -> predicoes -> recusas -> POWERED: o ciclo fecha PELO MUNDO, nao por dentro]
   O DICIONARIO DO AMOR [v95 -- leitura do operador, duplo estatuto]: TGL_LOVE_DICTIONARY_REGISTERED__ANCHORS_REAL_NAMING_ONTO__THE_PRUNING_IS_TETELESTAI

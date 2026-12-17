@@ -2,12 +2,12 @@ import TGLExt.OSeparadorDoGrafo
 import TGLExt.AOracaoDeTomita
 
 /-!
-# O J no zero e o zero de Z (candidato, 14/12/2026)
+# O J no zero e o zero de Z
 
-Palavras do operador (14/12/2026): «O habitante universal do zero modular, J de Tomita no
-zero para toda CNF em polinomial, é o que precisa ser construído agora no módulo».
+Leitura [ONTO]: O habitante universal do zero modular, J de Tomita no
+zero para toda CNF em polinomial, é o que precisa ser construído.
 
-Este módulo constrói o que dessa frase se constrói hoje, e diz onde ela para.
+Este módulo constrói o que dessa frase se constrói, e diz onde ela para.
 
 1. **O J de toda CNF existe e é universal.** A oração de Tomita do kernel
    (`AOracaoDeTomita.oracaoDeTomita`, `z ↦ zᴴ` na forma padrão) não recebe a densidade: o
@@ -24,7 +24,7 @@ Este módulo constrói o que dessa frase se constrói hoje, e diz onde ela para.
 3. **O que a leitura por enumeração paga.** `a_enumeracao_paga_tudo`: as leituras de `n`
    letras são `2^n`.
 
-O que NÃO está aqui, e é exatamente o pedido: uma máquina que, recebendo só a fórmula,
+O que NÃO está aqui: uma máquina que, recebendo só a fórmula,
 devolva o coeficiente constante de Z (ou só se ele é zero) em tempo polinomial. O J é
 universal e barato; o que custa é saber se o zero está habitado. Esse habitante é
 `AFronteira` (`OQueSeparaDaFronteira.a_fronteira_e_o_relogio`), que segue `[OPEN]`. O
@@ -205,8 +205,8 @@ theorem o_bit_do_sentido_e_o_zero_de_Z (f : List (List (ℕ × Bool))) (n : ℕ)
 
 /-! ## 3. Os dois zeros
 
-Palavras do operador (14/12/2026): «tem um zero que o nome não habita, que é o zero absoluto.
-Justamente essa lei dá o gradiente negativo. O zero absoluto não é habitado em tempo finito.»
+Leitura [ONTO]: tem um zero que o nome não habita, que é o zero absoluto.
+Justamente essa lei dá o gradiente negativo. O zero absoluto não é habitado em tempo finito.
 Aqui: o zero absoluto é o coeficiente constante nulo. Nele toda leitura tem energia positiva,
 e toda fórmula está num dos dois zeros e nunca nos dois. O que NÃO está aqui: critério de
 parada. Quem procura o Nome para quando o acha; no zero absoluto a procura não acha em tempo

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
-# O psibit em H4 (candidato, 15/12/2026)
+# O psibit em H4
 
 O artigo define `PsiBit(L) = (sign L, sign ∂L)` e diz «4 estados ortonormais, 2 bits». Aqui
 isso fica em tipo: `H4` é o espaço de Hilbert complexo sobre o par de bits, de dimensão 4, e
