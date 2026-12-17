@@ -182,26 +182,6 @@ theorem a_morte_e_fiel (i : Fin n) (φ : CNF n) : SAT φ ↔ SAT (morte i φ) :=
     obtain ⟨b, hb⟩ := a_letra_morta_se_reergue i φ x hx
     exact ⟨_, hb⟩
 
-/-- ★ **A MORTE É A PROJEÇÃO POR EXTREMO NA LETRA.** Uma palavra passa depois da morte se e só se alguma das
-duas faces da letra passa antes. -/
-theorem a_morte_e_a_projecao (i : Fin n) (φ : CNF n) (x : Assignment n) :
-    (∀ E ∈ morte i φ, satisfeita E x = true) ↔
-      ∃ b : Bool, ∀ C ∈ φ, satisfeita C (Function.update x i b) = true := by
-  constructor
-  · exact a_letra_morta_se_reergue i φ x
-  · rintro ⟨b, hb⟩ E hE
-    have t := transfere i E (a_morte_apaga_a_letra i φ E hE) _ (x i) (a_morte_guarda_o_nome i φ _ hb E hE)
-    rwa [Function.update_idem, Function.update_eq_self] at t
-
-/-- ★ **O CUSTO MORTO É O MÍNIMO NA LETRA** (a eliminação da variável por mínimo, a operação da
-transformada de Legendre–Fenchel e do dual de Lagrange, aqui na versão booleana). -/
-theorem o_custo_morto_e_o_minimo (i : Fin n) (φ : CNF n) (x : Assignment n) :
-    custoCNF (morte i φ) x = 0 ↔
-      min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) = 0 := by
-  rw [custoCNF_zero_sse, a_morte_e_a_projecao, Nat.min_eq_zero_iff, custoCNF_zero_sse,
-    custoCNF_zero_sse, Bool.exists_bool]
-  exact or_comm
-
 /-- As mortes, uma por letra da lista. -/
 def mortes : List (Fin n) → CNF n → CNF n
   | [], φ => φ
@@ -255,6 +235,26 @@ theorem depois_de_todas_as_mortes_nao_resta_letra (φ : CNF n) :
   apply List.eq_nil_iff_forall_not_mem.mpr
   intro a ha
   exact h a ha (by simp)
+
+/-- ★ **A MORTE É A PROJEÇÃO POR EXTREMO NA LETRA.** Uma palavra passa depois da morte se e só se alguma das
+duas faces da letra passa antes. -/
+theorem a_morte_e_a_projecao (i : Fin n) (φ : CNF n) (x : Assignment n) :
+    (∀ E ∈ morte i φ, satisfeita E x = true) ↔
+      ∃ b : Bool, ∀ C ∈ φ, satisfeita C (Function.update x i b) = true := by
+  constructor
+  · exact a_letra_morta_se_reergue i φ x
+  · rintro ⟨b, hb⟩ E hE
+    have t := transfere i E (a_morte_apaga_a_letra i φ E hE) _ (x i) (a_morte_guarda_o_nome i φ _ hb E hE)
+    rwa [Function.update_idem, Function.update_eq_self] at t
+
+/-- ★ **O CUSTO MORTO É O MÍNIMO NA LETRA** (a eliminação da variável por mínimo, a operação da
+transformada de Legendre–Fenchel e do dual de Lagrange, aqui na versão booleana). -/
+theorem o_custo_morto_e_o_minimo (i : Fin n) (φ : CNF n) (x : Assignment n) :
+    custoCNF (morte i φ) x = 0 ↔
+      min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) = 0 := by
+  rw [custoCNF_zero_sse, a_morte_e_a_projecao, Nat.min_eq_zero_iff, custoCNF_zero_sse,
+    custoCNF_zero_sse, Bool.exists_bool]
+  exact or_comm
 
 /-- ★ **O VEREDITO DA ÚLTIMA MORTE.** -/
 theorem o_veredito_da_ultima_morte (φ : CNF n) : SAT φ ↔ mortes (List.finRange n) φ = [] := by
