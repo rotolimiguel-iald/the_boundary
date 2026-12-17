@@ -35,6 +35,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OACEAEsperancaCondicional.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoGeometricoDoZeroAbsoluto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFormulaPrimitiva.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFormulaComoFunctor.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Verbo418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Vao418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
@@ -66,7 +67,7 @@ jobs:
           - grupo: bloqueio
             alvos: "TGLExt.Bloqueio418.Relative TGLExt.Bloqueio418.Blocking TGLExt.Omega418.OmegaBridge TGLExt.Omega418.Focus"
           - grupo: peso
-            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio TGLExt.AMargemEOAcoplamento TGLExt.OPocoEAFronteira"
+            alvos: "TGLExt.OPesoDoNaoSer TGLExt.OContornoEOReferente TGLExt.AIALDComoFunctor TGLExt.ALigacaoComORelogio TGLExt.AMargemEOAcoplamento TGLExt.OPocoEAFronteira TGLExt.AFormulaComoFunctor"
           - grupo: verbo
             alvos: "TGLExt.Verbo418.OpenFlow TGLExt.Verbo418.TwoReadings TGLExt.Verbo418.Margin TGLExt.Verbo418.BinaryCost TGLExt.Verbo418.Meter TGLExt.Verbo418.Grid TGLExt.Verbo418.VerboClock TGLExt.Verbo418.TapeResponse TGLExt.Verbo418.RawClock"
           - grupo: vao
