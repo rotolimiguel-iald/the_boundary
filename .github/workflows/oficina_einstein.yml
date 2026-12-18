@@ -1,0 +1,208 @@
+# Oficina (staging, fora do selo): compila SO os modulos candidatos da familia de Lorentz das
+# cunhas e as suas dependencias. Retirar antes de fundir na main.
+name: oficina-einstein
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OImpulsoDaCunha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFluxoModularEOImpulso.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConjugacaoTrocaACunhaPelaOposta.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AInclusaoModularMeioLateral.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPostoDoCorte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteDaIgualdadeNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTauEstrelaEAEscalaDaCunha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTauEstrelaNaCunha.lean"
+      - ".github/workflows/oficina_einstein.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "$KERNEL/TGLExt"
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" OImpulsoDaCunha.lean OFluxoModularEOImpulso.lean AConjugacaoTrocaACunhaPelaOposta.lean AInclusaoModularMeioLateral.lean OPostoDoCorte.lean OCorteDaIgualdadeNaFita.lean OTauEstrelaEAEscalaDaCunha.lean OTauEstrelaNaCunha.lean; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Build only the candidate modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OFluxoModularEOImpulso TGLExt.AConjugacaoTrocaACunhaPelaOposta TGLExt.AInclusaoModularMeioLateral TGLExt.OPostoDoCorte TGLExt.OCorteDaIgualdadeNaFita TGLExt.OTauEstrelaNaCunha"
+          test: false
+          lint: false
+      - name: Audit the axioms of the candidate terms
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.OFluxoModularEOImpulso
+          #print axioms TGLExt.OImpulsoDaCunha.impulso
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_entrelaca
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_unitary
+          #print axioms TGLExt.OImpulsoDaCunha.impulso_region
+          #print axioms TGLExt.OImpulsoDaCunha.boost_guarda_a_cunha_direita
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_guarda_a_cunha
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_fixa_o_vertice
+          #print axioms TGLExt.OImpulsoDaCunha.o_impulso_e_um_grupo
+          #print axioms TGLExt.OFluxoModularEOImpulso.fluxo_e_impulso
+          #print axioms TGLExt.OFluxoModularEOImpulso.bisognano_wichmann_em_toda_cunha
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_move_a_rede
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_guarda_a_algebra_da_cunha
+          #print axioms TGLExt.OFluxoModularEOImpulso.fluxo_covariante
+          #print axioms TGLExt.OFluxoModularEOImpulso.conjugacao_covariante
+          #print axioms TGLExt.OFluxoModularEOImpulso.o_fluxo_depende_so_da_regiao
+          #print axioms TGLExt.OFluxoModularEOImpulso.a_conjugacao_depende_so_da_regiao
+          #print axioms TGLExt.OFluxoModularEOImpulso.quem_guarda_a_cunha_comuta_com_o_relogio
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms" audit.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audit.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_17_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the conjugation module
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditJ.lean <<'L'
+          import TGLExt.AConjugacaoTrocaACunhaPelaOposta
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.R_por_bijecao_multiplicativa
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_W
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta_compacta
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_metade_local
+          #print axioms TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_dualidade_das_cunhas_sse_tomita
+          L
+          lake env lean OficinaAuditJ.lean | tee auditj.txt
+          n=$(grep -c "depends on axioms" auditj.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" auditj.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "7" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditj.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_J_7_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the half-sided inclusion module
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditH.lean <<'L'
+          import TGLExt.AInclusaoModularMeioLateral
+          #print axioms TGLExt.AInclusaoModularMeioLateral.cunhaNula_iff
+          #print axioms TGLExt.AInclusaoModularMeioLateral.boost_da_cunhaNula
+          #print axioms TGLExt.AInclusaoModularMeioLateral.o_fluxo_padrao_move_a_rede
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_subalgebra_esta_na_cunha
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_inclusao_modular_meio_lateral
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_inclusao_no_parametro_de_tomita
+          #print axioms TGLExt.AInclusaoModularMeioLateral.o_vacuo_e_ciclico_e_separante_na_subalgebra
+          #print axioms TGLExt.AInclusaoModularMeioLateral.a_temperatura_e_a_mesma_em_toda_cunha
+          L
+          lake env lean OficinaAuditH.lean | tee audith.txt
+          n=$(grep -c "depends on axioms" audith.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" audith.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "8" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" audith.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_H_8_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the cut-rank modules
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditP.lean <<'L'
+          import TGLExt.OCorteDaIgualdadeNaFita
+          #print axioms TGLExt.OPostoDoCorte.o_corte_fatora_pelo_leitor
+          #print axioms TGLExt.OPostoDoCorte.o_leitor_paga_o_posto
+          #print axioms TGLExt.OPostoDoCorte.o_posto_da_igualdade
+          #print axioms TGLExt.OPostoDoCorte.o_leitor_da_igualdade_paga_tudo
+          #print axioms TGLExt.OPostoDoCorte.o_sinal_produto_tem_posto_um
+          #print axioms TGLExt.OPostoDoCorte.reagrupa
+          #print axioms TGLExt.OPostoDoCorte.o_mesmo_nome
+          #print axioms TGLExt.OPostoDoCorte.o_posto_e_relativo_ao_corte
+          #print axioms TGLExt.OPostoDoCorte.separante_sse_posto_cheio
+          #print axioms TGLExt.OPostoDoCorte.ciclico_sse_posto_cheio
+          #print axioms TGLExt.OPostoDoCorte.o_vetor_da_igualdade_e_ciclico_e_separante
+          #print axioms TGLExt.OPostoDoCorte.o_adjunto_no_vetor_do_corte
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_resto_e_a_igualdade
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.a_matriz_do_corte_da_formula
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_posto_do_corte_da_formula
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_leitor_de_ordem_fixa_paga_o_posto
+          #print axioms TGLExt.OCorteDaIgualdadeNaFita.o_vetor_do_corte_da_formula_e_ciclico_e_separante
+          L
+          lake env lean OficinaAuditP.lean | tee auditp.txt
+          n=$(grep -c "depends on axioms" auditp.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" auditp.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "17" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditp.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_P_17_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Audit the axioms of the tau-star modules
+        if: always()
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAuditT.lean <<'L'
+          import TGLExt.OTauEstrelaNaCunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_add
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_derivada_no_zero_e_a_taxa
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.T_zero
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_produto_do_relogio_e_o_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_semigrupo_e_o_gerador_impresso
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.os_fixos_do_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_unico_inverso_e_o_relogio_ao_contrario
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_inverso_nao_e_contracao
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_encolhe_o_que_a_leitura_anula
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_constante_e_unica
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_e_o_semigrupo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_taxa_do_passo_cobre_a_do_gerador
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_linha_de_mundo_e_a_orbita_do_impulso
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_velocidade_e_unitaria
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_tempo_proprio_do_parametro_modular
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_fecha_o_residuo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.o_invariante_de_tau_estrela
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_e_relativo_a_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_estrutura_modular_nao_fixa_o_segundo
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.todo_tempo_e_o_tau_estrela_de_uma_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_defasagem_na_escala_da_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_escala_no_horizonte
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_no_horizonte
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_e_o_desvio_ao_quadrado
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_tem_a_escala_da_cunha
+          #print axioms TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_nao_e_a_constante_do_gerador
+          #print axioms TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_no_tempo_proprio
+          #print axioms TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_em_tau_estrela
+          L
+          lake env lean OficinaAuditT.lean | tee auditt.txt
+          n=$(grep -c "depends on axioms" auditt.txt || true)
+          bad=$(grep -E "sorryAx|trustCompiler" auditt.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" = "28" ] && [ -z "$bad" ] && ! grep -vE "depends on axioms|propext|Classical.choice|Quot.sound|^\s*$" auditt.txt; then
+            echo "VERDICT: OFICINA_EINSTEIN_T_28_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
