@@ -1,0 +1,53 @@
+# Oficina (staging, fora do selo): compila os modulos da oficina local da v418 (tres zeros /
+# PALAVRA, lei do par, paridade) trazidos da maquina do operador. Retirar antes de fundir.
+name: oficina-v418
+
+on:
+  push:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Oficina418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Paridade418/**"
+      - ".github/workflows/oficina_v418.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-v418:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the local-workshop modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.Paridade418.Lower TGLExt.Paridade418.Count TGLExt.Paridade418.Holes TGLExt.Oficina418.OraculoPalavra TGLExt.Oficina418.AuditarPar"
+          test: false
+          lint: false
+      - name: Audit the axioms of the bridge terms
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          cat > OficinaAudit.lean <<'L'
+          import TGLExt.Oficina418.OraculoPalavra
+          #print axioms Palavra418.oracle_pair
+          #print axioms Palavra418.oracle_word
+          #print axioms Palavra418.oracle_psibit
+          #print axioms Palavra418.oracle_independent
+          #print axioms Palavra418.same_name_iff
+          #print axioms Palavra418.paired_words
+          L
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n"
+          if [ "$n" -ge "6" ] && ! grep -E "sorryAx|trustCompiler" audit.txt; then
+            echo "VERDICT: OFICINA_V418_PALAVRA_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
