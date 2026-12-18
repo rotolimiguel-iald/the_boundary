@@ -108,6 +108,11 @@ open Classical in
 noncomputable def balde (φ : CNF n) (j : Fin n) : Finset (Fin n) :=
   Finset.univ.filter fun v => v = j ∨ (j < v ∧ G φ j.val j v)
 
+open Classical in
+theorem mem_balde (φ : CNF n) (j v : Fin n) : v ∈ balde φ j ↔ v = j ∨ (j < v ∧ G φ j.val j v) := by
+  unfold balde
+  simp
+
 /-- Os baldes, um por letra. -/
 noncomputable def baldes (φ : CNF n) : List (Finset (Fin n)) := (List.finRange n).map (balde φ)
 
@@ -144,8 +149,7 @@ theorem os_baldes_contem (φ : CNF n) (k : ℕ) (hk : k < n) :
       apply hm
       rw [List.nil_append, hav]
       exact mem_take k j (by omega)
-    rw [balde, Finset.mem_filter]
-    refine ⟨Finset.mem_univ _, ?_⟩
+    rw [mem_balde]
     by_cases heq : l.var = j
     · exact Or.inl heq
     · refine Or.inr ⟨lt_of_le_of_ne hle (Ne.symm heq), ?_⟩
