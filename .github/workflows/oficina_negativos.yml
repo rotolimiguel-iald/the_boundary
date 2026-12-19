@@ -55,9 +55,9 @@ jobs:
         working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
         run: |
           D=TGLExt/Fronteira418
-          PRIV=$(for m in $MODS; do grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" | awk '{print $3}'; done | sort -u | paste -sd'|')
+          PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
           echo "import TGLExt.Fronteira418.NegativosReset" > OficinaAuditNeg.lean
-          for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean"; done \
+          for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean" || true; done \
             | grep -vE "Fronteira418\.(${PRIV})\$" >> OficinaAuditNeg.lean
           N=$(grep -c "^#print axioms" OficinaAuditNeg.lean)
           lake env lean OficinaAuditNeg.lean | tee audit.txt
