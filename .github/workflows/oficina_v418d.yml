@@ -1,0 +1,92 @@
+# Oficina (staging, fora do selo): compila as tres rodadas do Kimi de 15-16/12/2026 que ainda
+# nao estavam no PR 1 (Envio, TM2Ativa, Pareamento), copiadas de C:\IALD\Artigo\Chatgpt com os
+# imports locais apontando para os modulos atuais (Fronteira418, Residuo418, Fatoracao418,
+# Cota418, AMargemEOAcoplamento, ALigacaoComORelogio). Roda no PR empilhado sobre o PR 1, para
+# usar o cache de build da branch base. Retirar antes de fundir.
+name: oficina-v418d
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Envio418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2Ativa418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Pareamento418/**"
+      - ".github/workflows/oficina_v418d.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  ENVIO: Packet Pulse Robust ClockBridge Bank Scope
+  TM2ATIVA: >-
+    Cells MassBound Machine Search Survey Capacity Reader Lower Family Early Checkpoints
+    Criterion Bench Twins Barrier
+  PAREAMENTO: >-
+    Split Layers Network Pairing Pruning AllCuts RatioGuard DigitalGuard Projector ClockPR
+    AuditPR PhysicalStop Tetelestai Pay Compare Integrated
+
+jobs:
+  rodadas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
+          F=""
+          for m in $ENVIO; do F="$F Envio418/$m.lean"; done
+          for m in $TM2ATIVA; do F="$F TM2Ativa418/$m.lean"; done
+          for m in $PAREAMENTO; do F="$F Pareamento418/$m.lean"; done
+          for f in $F; do test -f "$f" || { echo "missing $f"; exit 1; }; done
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $F; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Targets
+        id: alvos
+        shell: bash
+        run: |
+          A=""
+          for m in $ENVIO; do A="$A TGLExt.Envio418.$m"; done
+          for m in $TM2ATIVA; do A="$A TGLExt.TM2Ativa418.$m"; done
+          for m in $PAREAMENTO; do A="$A TGLExt.Pareamento418.$m"; done
+          echo "alvos=$A" >> "$GITHUB_OUTPUT"
+      - name: Build the three rounds
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ steps.alvos.outputs.alvos }}
+          test: false
+          lint: false
+      - name: Audit the axioms of every public term the modules print, group by group
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          T="(propext|Classical\.choice|Quot\.sound)"
+          TOTAL=0
+          for G in Envio418:ENVIO TM2Ativa418:TM2ATIVA Pareamento418:PAREAMENTO; do
+            D=${G%%:*}; V=${G##*:}; MODS=${!V}
+            PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "TGLExt/$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
+            A="OficinaAudit_$D.lean"
+            : > "$A"
+            for m in $MODS; do echo "import TGLExt.$D.$m" >> "$A"; done
+            for m in $MODS; do grep -h "^#print axioms" "TGLExt/$D/$m.lean" || true; done \
+              | { if [ -n "$PRIV" ]; then grep -vE "\.(${PRIV})\$"; else cat; fi; } >> "$A"
+            N=$(grep -c "^#print axioms" "$A")
+            echo "=== $D: $N terms"
+            lake env lean "$A" | tee "audit_$D.txt"
+            if grep -E "sorryAx|trustCompiler|ofReduceBool|error" "audit_$D.txt"; then echo "VERDICT: FAIL ($D)"; exit 1; fi
+            if grep "depends on axioms" "audit_$D.txt" | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
+              echo "VERDICT: FAIL (axiom outside the trio, $D)"; exit 1
+            fi
+            C=$(grep -cE "depends on axioms|does not depend on any axioms" "audit_$D.txt")
+            echo "$D printed $N audited $C"
+            [ "$C" = "$N" ] || { echo "VERDICT: FAIL ($D)"; exit 1; }
+            TOTAL=$((TOTAL + N))
+          done
+          echo "VERDICT: OFICINA_V418D_${TOTAL}_TERMS_AXIOMS_IN_THE_TRIO"
