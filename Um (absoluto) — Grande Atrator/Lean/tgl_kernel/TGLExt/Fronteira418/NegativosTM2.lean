@@ -50,7 +50,7 @@ inductive NegLabel : Type
   | modU (fase : ModTickLabel) | modV (fase : ModTickLabel)
   | cmpU | cmpV
   | emiteU0 | emiteU | emiteUTick | emiteV0 | emiteV | emiteVTick | emiteFim
-  | descartaU | descartaV
+  | descartaU | descartaV | limpaResiduoU | limpaResiduoV
   | finalF | finalSep | limpaFinalCntU | limpaFinalCntV | limpaFinalBase
   | fim | invalido
   deriving DecidableEq, Fintype
@@ -98,7 +98,7 @@ def negM : NegLabel → Turing.TM2.Stmt NegΓ NegLabel Negσ
         (.branch (fun s => decide (s.cur = some .tick))
           (.goto (fun _ => .incCurU))
           (.branch (fun s => decide (s.cur = some .sep))
-            (.goto (fun _ => .esperaV)) (.goto (fun _ => .fim))))
+            (.goto (fun _ => .esperaV)) (.goto (fun _ => .finalF))))
   | .incCurU => .push .curU (fun _ => ()) (.goto (fun _ => .modU .inicio))
   | .esperaV =>
       .pop .entrada negInput
@@ -136,6 +136,14 @@ def negM : NegLabel → Turing.TM2.Stmt NegΓ NegLabel Negσ
   | .descartaV =>
       .pop .curV negTest
         (.branch (fun s => s.test) (.goto (fun _ => .descartaV))
+          (.goto (fun _ => .limpaResiduoU)))
+  | .limpaResiduoU =>
+      .pop .resU negTest
+        (.branch (fun s => s.test) (.goto (fun _ => .limpaResiduoU))
+          (.goto (fun _ => .limpaResiduoV)))
+  | .limpaResiduoV =>
+      .pop .resV negTest
+        (.branch (fun s => s.test) (.goto (fun _ => .limpaResiduoV))
           (.goto (fun _ => .limpaCntU)))
   | .finalF => .push .saida (fun _ => .fimF) (.goto (fun _ => .finalSep))
   | .finalSep => .push .saida (fun _ => .sep) (.goto (fun _ => .limpaFinalCntU))
