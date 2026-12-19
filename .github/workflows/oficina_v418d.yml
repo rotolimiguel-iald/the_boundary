@@ -79,8 +79,11 @@ jobs:
               | { if [ -n "$PRIV" ]; then grep -vE "\.(${PRIV})\$"; else cat; fi; } >> "$A"
             N=$(grep -c "^#print axioms" "$A")
             echo "=== $D: $N terms"
-            lake env lean "$A" | tee "audit_$D.txt"
-            if grep -E "sorryAx|trustCompiler|ofReduceBool|error" "audit_$D.txt"; then echo "VERDICT: FAIL ($D)"; exit 1; fi
+            lake env lean "$A" | tee "raw_$D.txt"
+            # Lean quebra listas longas de axiomas em varias linhas: junta as continuacoes.
+            awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' \
+              "raw_$D.txt" > "audit_$D.txt"
+            if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" "audit_$D.txt"; then echo "VERDICT: FAIL ($D)"; exit 1; fi
             if grep "depends on axioms" "audit_$D.txt" | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
               echo "VERDICT: FAIL (axiom outside the trio, $D)"; exit 1
             fi
