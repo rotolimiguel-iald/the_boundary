@@ -239,7 +239,8 @@ theorem busca_clausulas_ini (Cs : List (List (ℕ × Bool))) (R : List Simbolo) 
     congr 1
     have hb : buscaComecaNeg C = true ∨ buscaComecaNeg C = false := by
       cases buscaComecaNeg C <;> simp
-    rcases hb with hb | hb <;> simp [hb] <;> omega
+    rcases hb with hb | hb <;> simp [hb]
+    omega
 
 /-- A primeira cláusula, quando não começa por `litF`. -/
 theorem busca_primeira (C : List (ℕ × Bool)) (hC : buscaComecaNeg C = false)
@@ -259,7 +260,8 @@ theorem busca_primeira (C : List (ℕ × Bool)) (hC : buscaComecaNeg C = false)
       refine ⟨ht.1.trans (hl.1.trans ?_), ht.2.trans hl.2⟩
       show buscaConta .ini R (p + 1 + 0) (b + 1 + C.length + 0) =
         buscaConta .ini R (p + 1) (b + (C.length + 1))
-      congr 1 <;> omega
+      congr 1
+      omega
 
 /-! ## A leitura da fórmula PHP -/
 
@@ -274,7 +276,9 @@ theorem buscaComecaNeg_negativo (p b : ℕ) :
   simp only [negativosPHPSerial, aFormulaNaFita, negativosPHP, List.mem_map,
     List.mem_filterMap] at hC
   obtain ⟨D, ⟨uv, _, huv⟩, rfl⟩ := hC
-  split_ifs at huv <;> (try cases huv) <;> rfl
+  split_ifs at huv
+  try cases huv
+  rfl
 
 theorem busca_fim (P B : ℕ) :
     buscaConta .ini ([Simbolo.fimF] ++ ([Simbolo.sep] ++ codificaBits [])) P B = (P, B) := rfl
@@ -304,7 +308,8 @@ theorem busca_na_fita_PHP (p b : ℕ) (hp : 1 ≤ p) :
     simp [buscaComecaNeg_negativo (q + 1) b C hC]
   have hlen : (blocoPHPSerial b 0).length = b := by simp [blocoPHPSerial]
   rw [hc1, hc2, hlen]
-  ext <;> simp <;> omega
+  ext <;> simp
+  omega
 
 /-- Com `b < p`, o par lido é o da fórmula. -/
 theorem buscaPar_PHP (p b : ℕ) (h : b < p) :
