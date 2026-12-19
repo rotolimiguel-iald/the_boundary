@@ -1,0 +1,70 @@
+# Oficina (staging, fora do selo): modulos meus sobre a cadeia dos pombos (19/12/2026):
+# leitura de (p, b) na fita por contagem linear e montagem do reconhecedor PHP dependendo so da
+# maquina dos negativos. Roda no PR empilhado sobre o PR 1. Retirar antes de fundir.
+name: oficina-pombos-na-fita
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418/**"
+      - ".github/workflows/oficina_pombos_na_fita.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  MODS: >-
+    Busca Reconhecedor
+
+jobs:
+  pombos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418"
+          for m in $MODS; do test -f "$m.lean" || { echo "missing $m"; exit 1; }; done
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $(for m in $MODS; do echo "$m.lean"; done); then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Targets
+        id: alvos
+        shell: bash
+        run: echo "alvos=$(for m in $MODS; do printf 'TGLExt.PombosNaFita418.%s ' "$m"; done)" >> "$GITHUB_OUTPUT"
+      - name: Build
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ steps.alvos.outputs.alvos }}
+          test: false
+          lint: false
+      - name: Audit the axioms of every public term the modules print
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          D=TGLExt/PombosNaFita418
+          T="(propext|Classical\.choice|Quot\.sound)"
+          PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
+          : > OficinaAuditPombos.lean
+          for m in $MODS; do echo "import TGLExt.PombosNaFita418.$m" >> OficinaAuditPombos.lean; done
+          for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean" || true; done \
+            | { if [ -n "$PRIV" ]; then grep -vE "\.(${PRIV})\$"; else cat; fi; } >> OficinaAuditPombos.lean
+          N=$(grep -c "^#print axioms" OficinaAuditPombos.lean)
+          lake env lean OficinaAuditPombos.lean | tee raw.txt
+          awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' raw.txt > audit.txt
+          if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          if grep "depends on axioms" audit.txt | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
+            echo "VERDICT: FAIL (axiom outside the trio)"; exit 1
+          fi
+          C=$(grep -cE "depends on axioms|does not depend on any axioms" audit.txt)
+          echo "printed here ...... $N"
+          echo "audited here ...... $C"
+          [ "$C" = "$N" ] || { echo "VERDICT: FAIL"; exit 1; }
+          echo "VERDICT: OFICINA_POMBOS_NA_FITA_${N}_TERMS_AXIOMS_IN_THE_TRIO"
