@@ -16,7 +16,7 @@ permissions:
 
 env:
   MODS: >-
-    Busca
+    Busca Reconhecedor
 
 jobs:
   pombos:
