@@ -1,0 +1,76 @@
+# Oficina (staging, fora do selo): a ponte entre o corte do PsiBit em H4 e a constante da luz
+# (19/12/2026). Dois módulos: AConstanteDaLuzEOCorte (só Mathlib e o boost de
+# OTauEstrelaEAEscalaDaCunha) e OCorteEmH4EALuz (sobre OSeparadorEAsDuasPresencas e
+# TheLightInterface). Roda no PR empilhado sobre o PR 1, para usar o cache de build da branch
+# base. Retirar antes de fundir.
+name: oficina-luz-h4
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConstanteDaLuzEOCorte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCorteEmH4EALuz.lean"
+      - ".github/workflows/oficina_luz_h4.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  luz:
+    strategy:
+      fail-fast: false
+      matrix:
+        mods: ["AConstanteDaLuzEOCorte", "AConstanteDaLuzEOCorte OCorteEmH4EALuz"]
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the sources
+        shell: bash
+        env:
+          MODS: ${{ matrix.mods }}
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
+          for m in $MODS; do test -f "$m.lean" || { echo "missing $m"; exit 1; }; done
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $(for m in $MODS; do echo "$m.lean"; done); then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Targets
+        id: alvos
+        shell: bash
+        env:
+          MODS: ${{ matrix.mods }}
+        run: echo "alvos=$(for m in $MODS; do printf 'TGLExt.%s ' "$m"; done)" >> "$GITHUB_OUTPUT"
+      - name: Build
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ steps.alvos.outputs.alvos }}
+          test: false
+          lint: false
+      - name: Audit the axioms of every term the modules print
+        shell: bash
+        env:
+          MODS: ${{ matrix.mods }}
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          T="(propext|Classical\.choice|Quot\.sound)"
+          A=OficinaAuditLuz.lean
+          : > "$A"
+          for m in $MODS; do echo "import TGLExt.$m" >> "$A"; done
+          for m in $MODS; do grep -h "^#print axioms" "TGLExt/$m.lean" || true; done >> "$A"
+          N=$(grep -c "^#print axioms" "$A")
+          lake env lean "$A" | tee raw.txt
+          awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' raw.txt > audit.txt
+          if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          if grep "depends on axioms" audit.txt | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
+            echo "VERDICT: FAIL (axiom outside the trio)"; exit 1
+          fi
+          C=$(grep -cE "depends on axioms|does not depend on any axioms" audit.txt)
+          echo "printed $N audited $C"
+          [ "$C" = "$N" ] || { echo "VERDICT: FAIL"; exit 1; }
+          echo "VERDICT: OFICINA_LUZ_H4_${N}_TERMS_AXIOMS_IN_THE_TRIO"
