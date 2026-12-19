@@ -1,0 +1,73 @@
+# Oficina (staging, fora do selo): compila a cadeia dos pombos do operador (19/12/2026), de
+# PombosNoPoco a NegativosTM2/NegativosReset, copiada de Fronteira_v418_15dez com os imports
+# locais apontando para TGLExt.Fronteira418. Roda no PR empilhado sobre o PR 1, para usar o
+# cache de build da branch base. Retirar antes de fundir.
+name: oficina-negativos
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
+      - ".github/workflows/oficina_negativos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  MODS: >-
+    PombosNoPoco PombosReconhecimento PombosPHP PombosDetector PombosCusto PombosTradutor
+    PombosEscritorTM2 PocoContratoTM2 ListaIgualdadeTM2 PombosPipelineTM2 PombosRelogioProduto
+    PombosSerial PombosPositivosTM2 PombosPositivosCota PombosNegativosSerial PombosMontagem
+    PombosModuloTick PombosComparacao ParesUnariosTM2 ParesUnariosCota PombosParesPipeline
+    NegativosTM2 NegativosReset
+
+jobs:
+  negativos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418"
+          for m in $MODS; do test -f "$m.lean" || { echo "missing $m"; exit 1; }; done
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $(for m in $MODS; do echo "$m.lean"; done); then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Targets
+        id: alvos
+        shell: bash
+        run: echo "alvos=$(for m in $MODS; do printf 'TGLExt.Fronteira418.%s ' "$m"; done)" >> "$GITHUB_OUTPUT"
+      - name: Build the chain
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ steps.alvos.outputs.alvos }}
+          test: false
+          lint: false
+      - name: Audit the axioms of every public term the modules print
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          D=TGLExt/Fronteira418
+          PRIV=$(for m in $MODS; do grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" | awk '{print $3}'; done | sort -u | paste -sd'|')
+          echo "import TGLExt.Fronteira418.NegativosReset" > OficinaAuditNeg.lean
+          for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean"; done \
+            | grep -vE "Fronteira418\.(${PRIV})\$" >> OficinaAuditNeg.lean
+          N=$(grep -c "^#print axioms" OficinaAuditNeg.lean)
+          lake env lean OficinaAuditNeg.lean | tee audit.txt
+          if grep -E "sorryAx|trustCompiler|ofReduceBool|error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          T="(propext|Classical\.choice|Quot\.sound)"
+          if grep "depends on axioms" audit.txt | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
+            echo "VERDICT: FAIL (axiom outside the trio)"; exit 1
+          fi
+          C=$(grep -cE "depends on axioms|does not depend on any axioms" audit.txt)
+          echo "printed here ...... $N"
+          echo "audited here ...... $C"
+          [ "$C" = "$N" ] || { echo "VERDICT: FAIL"; exit 1; }
+          echo "VERDICT: OFICINA_NEGATIVOS_${N}_TERMS_AXIOMS_IN_THE_TRIO"
