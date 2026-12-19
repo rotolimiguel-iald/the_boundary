@@ -134,9 +134,9 @@ noncomputable def somaDeEinstein (c u v : ℝ) : ℝ := (u + v) / (1 + u * v / c
 theorem a_luz_absorve {c v : ℝ} (hc : c ≠ 0) (hv : c + v ≠ 0) : somaDeEinstein c c v = c := by
   unfold somaDeEinstein
   have hd : 1 + c * v / c ^ 2 = (c + v) / c := by
-    field_simp <;> ring
+    field_simp
   rw [hd]
-  field_simp <;> ring
+  field_simp
 
 /-! ## 3. A velocidade do corte e o retorno do eco -/
 
@@ -153,31 +153,35 @@ noncomputable def retornoDoEco (c v : ℝ) : ℝ := (c - v) / (c + v)
 theorem o_retorno_e_o_que_o_corte_deixa {c v : ℝ} (hv : c + v ≠ 0) :
     retornoDoEco c v = 1 - corteDaVelocidade c v := by
   unfold retornoDoEco corteDaVelocidade
-  field_simp <;> ring
+  field_simp
+  ring
 
 theorem a_velocidade_do_corte_desfaz_o_corte {c v : ℝ} (hc : c ≠ 0) (hv : c + v ≠ 0) :
     velocidadeDoCorte c (corteDaVelocidade c v) = v := by
   unfold velocidadeDoCorte corteDaVelocidade
   have h2 : 2 - 2 * v / (c + v) = 2 * c / (c + v) := by
-    field_simp <;> ring
+    field_simp
+    ring
   rw [h2]
-  field_simp <;> ring
+  field_simp
 
 theorem o_corte_desfaz_a_velocidade_do_corte {c β : ℝ} (hc : c ≠ 0) (hβ : β ≠ 2) :
     corteDaVelocidade c (velocidadeDoCorte c β) = β := by
   have h2 : (2 : ℝ) - β ≠ 0 := sub_ne_zero.mpr (Ne.symm hβ)
   unfold velocidadeDoCorte corteDaVelocidade
   have h3 : c + c * β / (2 - β) = 2 * c / (2 - β) := by
-    field_simp <;> ring
+    field_simp
+    ring
   rw [h3]
-  field_simp <;> ring
+  field_simp
 
 theorem c_mais_a_velocidade_do_corte {c β : ℝ} (hc : c ≠ 0) (hβ : β ≠ 2) :
     c + velocidadeDoCorte c β ≠ 0 := by
   have h2 : (2 : ℝ) - β ≠ 0 := sub_ne_zero.mpr (Ne.symm hβ)
   unfold velocidadeDoCorte
   have h3 : c + c * β / (2 - β) = 2 * c / (2 - β) := by
-    field_simp <;> ring
+    field_simp
+    ring
   rw [h3]
   exact div_ne_zero (mul_ne_zero two_ne_zero hc) h2
 
@@ -211,7 +215,8 @@ theorem o_corte_compoe_como_a_soma_de_einstein {c β γ : ℝ} (hc : c ≠ 0) (h
   have h4 : 1 + velocidadeDoCorte c β * velocidadeDoCorte c γ / c ^ 2
       = 2 * (1 + (1 - β) * (1 - γ)) / ((2 - β) * (2 - γ)) := by
     unfold velocidadeDoCorte
-    field_simp <;> ring
+    field_simp
+    ring
   have e : (2 : ℝ) - somaDoCorte β γ = 1 + (1 - β) * (1 - γ) := by
     unfold somaDoCorte
     ring
@@ -220,7 +225,8 @@ theorem o_corte_compoe_como_a_soma_de_einstein {c β γ : ℝ} (hc : c ≠ 0) (h
   unfold velocidadeDoCorte
   rw [e]
   unfold somaDoCorte
-  field_simp <;> ring
+  field_simp
+  ring
 
 /-- ★★ O corte inteiro vai na luz. -/
 theorem o_inteiro_vai_na_luz (c : ℝ) : velocidadeDoCorte c 1 = c := by
@@ -301,10 +307,10 @@ theorem o_retorno_do_eco_e_ida_e_volta {c : ℝ} (hc : c ≠ 0) (s : ℝ) :
   have hk : c / Real.cosh s ≠ 0 := div_ne_zero hc hch
   have e1 : c - c * Real.tanh s = c / Real.cosh s * (Real.cosh s - Real.sinh s) := by
     rw [Real.tanh_eq_sinh_div_cosh]
-    field_simp <;> ring
+    field_simp
   have e2 : c + c * Real.tanh s = c / Real.cosh s * (Real.cosh s + Real.sinh s) := by
     rw [Real.tanh_eq_sinh_div_cosh]
-    field_simp <;> ring
+    field_simp
   unfold retornoDoEco
   rw [e1, e2, mul_div_mul_left _ _ hk, Real.cosh_sub_sinh, Real.cosh_add_sinh, div_eq_mul_inv,
     ← Real.exp_neg]
@@ -335,7 +341,7 @@ theorem a_velocidade_do_corte_e_a_tangente_da_rapidez {c β : ℝ} (hc : c ≠ 0
     have e : c + c * Real.tanh (rapidezDoCorte β)
         = c * (Real.exp (rapidezDoCorte β) / Real.cosh (rapidezDoCorte β)) := by
       rw [Real.tanh_eq_sinh_div_cosh, ← Real.cosh_add_sinh]
-      field_simp <;> ring
+      field_simp
     rw [e]
     exact mul_ne_zero hc (div_ne_zero (Real.exp_ne_zero _) hch)
   have hr : retornoDoEco c (c * Real.tanh (rapidezDoCorte β)) = 1 - β := by
@@ -378,7 +384,7 @@ theorem a_luz_esta_dentro_de_betatgl {q ε hbar : ℝ} (hε : ε ≠ 0) (hh : hb
       acoplamentoPelaLuz q ε hbar d * d = q ^ 2 / (4 * Real.pi * ε * hbar) * Real.exp (1 / 2) := by
     intro d hd
     unfold acoplamentoPelaLuz
-    field_simp <;> ring
+    field_simp
   exact ⟨key c hc, by rw [key c hc, key c' hc']⟩
 
 /-! ## 6. A parede -/
@@ -391,10 +397,10 @@ theorem mudar_a_unidade_e_escalar {c c' : ℝ} (hc : c ≠ 0) (hc' : c' ≠ 0) {
   have h2 : (2 : ℝ) - β ≠ 0 := sub_ne_zero.mpr (Ne.symm hβ)
   constructor
   · unfold velocidadeDoCorte
-    field_simp <;> ring
+    field_simp
   · unfold somaDeEinstein
     have hd : 1 + c' / c * u * (c' / c * v) / c' ^ 2 = 1 + u * v / c ^ 2 := by
-      field_simp <;> ring
+      field_simp
     rw [hd, ← mul_add, mul_div_assoc]
 
 /-- ★★★ PAREDE: O VALOR DE `c` NÃO SAI DO CORTE. Para quaisquer `c, c′ ≠ 0`: a conjugação vale
