@@ -21,7 +21,7 @@ env:
     PombosEscritorTM2 PocoContratoTM2 ListaIgualdadeTM2 PombosPipelineTM2 PombosRelogioProduto
     PombosSerial PombosPositivosTM2 PombosPositivosCota PombosNegativosSerial PombosMontagem
     PombosModuloTick PombosComparacao ParesUnariosTM2 ParesUnariosCota PombosParesPipeline
-    NegativosTM2 NegativosReset NegativosCopia
+    NegativosTM2 NegativosReset NegativosCopia NegativosModulo
 
 jobs:
   negativos:
@@ -56,12 +56,13 @@ jobs:
         run: |
           D=TGLExt/Fronteira418
           PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
-          echo "import TGLExt.Fronteira418.NegativosCopia" > OficinaAuditNeg.lean
+          echo "import TGLExt.Fronteira418.NegativosModulo" > OficinaAuditNeg.lean
           for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean" || true; done \
             | grep -vE "Fronteira418\.(${PRIV})\$" >> OficinaAuditNeg.lean
           N=$(grep -c "^#print axioms" OficinaAuditNeg.lean)
-          lake env lean OficinaAuditNeg.lean | tee audit.txt
-          if grep -E "sorryAx|trustCompiler|ofReduceBool|error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          lake env lean OficinaAuditNeg.lean | tee raw.txt
+          awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' raw.txt > audit.txt
+          if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
           T="(propext|Classical\.choice|Quot\.sound)"
           if grep "depends on axioms" audit.txt | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
             echo "VERDICT: FAIL (axiom outside the trio)"; exit 1
