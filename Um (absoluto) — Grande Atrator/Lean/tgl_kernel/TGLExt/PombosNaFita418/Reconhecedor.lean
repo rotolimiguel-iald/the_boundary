@@ -255,9 +255,9 @@ theorem reconhecedor_correto (f : List (List (ℕ × Bool))) :
     exact absurd (hr.symm.trans h3) (by decide)
   | true =>
     obtain ⟨p, b, hbp, he⟩ := dados_de_reconhecePHP f hr
-    apply decide_eq_true
-    subst he
-    simp [buscaPar_PHP p b hbp]
+    have hq : buscaPar f = (p, b) := (congrArg buscaPar he).symm.trans (buscaPar_PHP p b hbp)
+    exact decide_eq_true (he.symm.trans
+      (congrArg (fun q : ℕ × ℕ => aFormulaNaFita (phpCNF q.1 q.2)) hq.symm))
 
 /-- ★★ O reconhecedor PHP na fita, no contrato polinomial do Mathlib, dada a máquina
 dos negativos. -/
