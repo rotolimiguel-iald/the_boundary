@@ -200,19 +200,19 @@ theorem digito_herm (h : Fin 2 → ℝ) : (digito h)ᴴ = digito h := by
   rw [digito, Matrix.diagonal_conjTranspose]
   congr 1
   funext i
-  simp
+  simp only [Pi.star_apply, Complex.star_def, Complex.conj_ofReal]
 
 theorem digitoInv_herm (h : Fin 2 → ℝ) : (digitoInv h)ᴴ = digitoInv h := by
   rw [digitoInv, Matrix.diagonal_conjTranspose]
   congr 1
   funext i
-  simp
+  simp only [Pi.star_apply, Complex.star_def, Complex.conj_ofReal]
 
 theorem hamDiag_herm (h : Fin 2 → ℝ) : (hamDiag h)ᴴ = hamDiag h := by
   rw [hamDiag, Matrix.diagonal_conjTranspose]
   congr 1
   funext i
-  simp
+  simp only [Pi.star_apply, Complex.star_def, Complex.conj_ofReal]
 
 /-- O módulo entrada por entrada: (|S| ξ)ᵢⱼ = e^{−(hᵢ − hⱼ)/2} ξᵢⱼ. -/
 theorem moduloDe_apply (h : Fin 2 → ℝ) (ξ : H) (i j : Fin 2) :
@@ -433,6 +433,23 @@ def matZ : H := !![1, 0; 0, -1]
 /-- X (a troca de uma letra). -/
 def matX : H := !![0, 1; 1, 0]
 
+@[simp] theorem matZ_00 : matZ 0 0 = 1 := by simp [matZ]
+@[simp] theorem matZ_01 : matZ 0 1 = 0 := by simp [matZ]
+@[simp] theorem matZ_10 : matZ 1 0 = 0 := by simp [matZ]
+@[simp] theorem matZ_11 : matZ 1 1 = -1 := by simp [matZ]
+@[simp] theorem matX_00 : matX 0 0 = 0 := by simp [matX]
+@[simp] theorem matX_01 : matX 0 1 = 1 := by simp [matX]
+@[simp] theorem matX_10 : matX 1 0 = 1 := by simp [matX]
+@[simp] theorem matX_11 : matX 1 1 = 0 := by simp [matX]
+
+@[simp] theorem matZ_herm : matZᴴ = matZ := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [matZ]
+
+@[simp] theorem matX_herm : matXᴴ = matX := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [matX]
+
 /-- A álgebra gerada pelo sinal da palavra: as diagonais (ℂ ⊕ ℂ, o espaço de dois pontos). -/
 def algSinal : Set H := {a | a 0 1 = 0 ∧ a 1 0 = 0}
 
@@ -462,28 +479,29 @@ def reflexoNome (ξ : H) : H := (2 : ℂ) • projNome ξ - ξ
 
 theorem paridade_involucao (ξ : H) : paridade (paridade ξ) = ξ := by
   ext i j
-  fin_cases i <;> fin_cases j <;> simp [paridade, matZ, Matrix.mul_apply, Fin.sum_univ_two]
+  fin_cases i <;> fin_cases j <;>
+    simp [paridade, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 theorem paridade_auto_adjunta : AutoAdjunto paridade := by
   intro ξ η
-  simp [ip, paridade, matZ, Matrix.trace_fin_two, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+  simp [ip, paridade, Matrix.trace_fin_two, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 theorem paridade_comuta_com_o_sinal (a : H) (ha : a ∈ algSinal) (ξ : H) :
     paridade (opL a ξ) = opL a (paridade ξ) := by
   obtain ⟨h01, h10⟩ := ha
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [paridade, opL, matZ, Matrix.mul_apply, Fin.sum_univ_two, h01, h10] <;> ring
+    simp [paridade, opL, Matrix.mul_apply, Fin.sum_univ_two, h01, h10, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 theorem paridade_anticomuta_com_o_dirac (m : ℝ) (ξ : H) :
     paridade (diracSinal m ξ) = -diracSinal m (paridade ξ) := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [paridade, diracSinal, matZ, matX, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+    simp [paridade, diracSinal, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 theorem diracSinal_auto_adjunto (m : ℝ) : AutoAdjunto (diracSinal m) := by
   intro ξ η
-  simp [ip, diracSinal, matX, Matrix.trace_fin_two, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+  simp [ip, diracSinal, Matrix.trace_fin_two, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 theorem primeira_ordem_diracSinal (A : Set H) (m : ℝ) : PrimeiraOrdem A (diracSinal m) := by
   intro a _ b _ ξ
@@ -496,10 +514,10 @@ theorem sinais_do_sinal (m : ℝ) : SinaisPar (diracSinal m) paridade 1 1 1 := b
   refine ⟨⟨fun ξ => by simp [opJ], fun ξ => ?_⟩, fun ξ => ?_⟩
   · ext i j
     fin_cases i <;> fin_cases j <;>
-      simp [opJ, diracSinal, matX, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+      simp [opJ, diracSinal, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
   · ext i j
     fin_cases i <;> fin_cases j <;>
-      simp [opJ, paridade, matZ, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+      simp [opJ, paridade, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 /-- ★★ O TRIPLO DO SINAL (A = diagonais, H = H4, D = m(X⊗1 + 1⊗X), J = espelho, γ = paridade do PsiBit) é real, par,
     de KO-dimensão 0, e só 0. -/
@@ -519,10 +537,8 @@ theorem a_paridade_e_o_produto_dos_dois_sinais :
     ∧ (∀ ξ, sinalVerbo ξ = -opJ (sinalPalavra (opJ ξ)))
     ∧ (∀ ξ, paridade ξ = sinalPalavra (sinalVerbo ξ)) := by
   refine ⟨by simp [algSinal, matZ], fun ξ => ?_, fun ξ => ?_⟩
-  · have hZ : matZᴴ = matZ := by
-      ext i j
-      fin_cases i <;> fin_cases j <;> simp [matZ]
-    simp only [sinalVerbo, sinalPalavra, opJ, Matrix.conjTranspose_mul, Matrix.conjTranspose_conjTranspose, hZ]
+  · simp only [sinalVerbo, sinalPalavra, opJ, Matrix.conjTranspose_mul, Matrix.conjTranspose_conjTranspose,
+      matZ_herm]
   · simp only [paridade, sinalPalavra, sinalVerbo, Matrix.mul_neg, Matrix.mul_assoc]
 
 /-- ★ O QUADRADO DO DIRAC É A DOBRA DO ESPELHO: D² = 2m²(1 + X⊗X). -/
@@ -530,15 +546,15 @@ theorem o_quadrado_do_dirac_e_a_dobra_do_espelho (m : ℝ) (ξ : H) :
     diracSinal m (diracSinal m ξ) = ((2 * m ^ 2 : ℝ) : ℂ) • (ξ + espelho ξ) := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [diracSinal, espelho, matX, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+    simp [diracSinal, espelho, Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 /-- ★★ O NOME SAI DO QUADRADO DO DIRAC: no lado igual (paridade −1), D² = 4m²·|Φ⁺⟩⟨Φ⁺|. -/
 theorem o_nome_sai_do_quadrado_do_dirac (m : ℝ) (ξ : H) :
     diracSinal m (diracSinal m (ladoIgual ξ)) = ((4 * m ^ 2 : ℝ) : ℂ) • projNome ξ := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [diracSinal, ladoIgual, paridade, projNome, matX, matZ, Matrix.trace_fin_two,
-      Matrix.mul_apply, Fin.sum_univ_two] <;> ring
+    simp [diracSinal, ladoIgual, paridade, projNome, Matrix.trace_fin_two,
+      Matrix.mul_apply, Fin.sum_univ_two, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 /-! ## 5. A inversão que gera a projeção, e a assinatura (1, 3) -/
 
