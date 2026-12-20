@@ -20,7 +20,7 @@ seja só texto.
 | 4 | PHP exponencial | a fórmula está tipada; Haken [KNOWN] fora do kernel | `PHP_insatisfativel`, `a_diagonal_muda_o_sentido` |
 | 5 | CotaIntegral exponencial | refutada como enunciada | `conjecturaCotaPolinomial_falsa` |
 | 6 | Mínimos KKT múltiplos | corrigido | `eusounadaEresiduoZero`, `ponteComDecideSAT` |
-| 7 | Gap espectral (KMS/GKLS) | o gap é `betatgl`; o custo é o projetor | `gerador_no_complemento`, `o_projetor_le_o_nome` |
+| 7 | Gap espectral (KMS/GKLS) | o gap é `betatgl`; o sinal negativo apaga o que não é Nome; o custo é o projetor | `gerador_no_complemento`, `o_sinal_negativo_apaga_o_que_nao_e_nome`, `o_fluxo_da_lagrangiana_deixa_so_os_nomes`, `o_projetor_le_o_nome` |
 
 Sem sorry, sem axioma novo.
 -/
@@ -89,7 +89,7 @@ def bloqueios : List Bloqueio := [
     oQueFalta := "nada no gap; o custo é escrever o projetor, que lê o Nome",
     equivalencia := "gap = betatgl em todo n",
     resolvivel := true,
-    teorema := "gerador_anula_os_nomes, gerador_no_complemento, o_projetor_le_o_nome" } ]
+    teorema := "gerador_no_complemento, o_sinal_negativo_apaga_o_que_nao_e_nome, o_fluxo_da_lagrangiana_deixa_so_os_nomes, o_projetor_le_o_nome" } ]
 
 /-- Contagem: seis bloqueios fechados em teorema, um [OPEN]. -/
 theorem contagemBloqueios :

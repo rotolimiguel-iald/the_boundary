@@ -1,4 +1,6 @@
 import TGLExt.Fronteira418.QWEN.ALagrangianaDaTGL
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Conexão KMS/GKLS (QWEN, 20/12/2026): o gerador da TGL na fórmula
@@ -14,6 +16,23 @@ gerador da TGL na fórmula, `G = β_TGL (P − 1)`, com `P` o projetor nos Nomes
 * `gapEspectralPolinomial_vale`: o enunciado do Qwen (`gap ≥ 1/p(n)`) vale, com `p` constante.
 * parede ★ `o_projetor_le_o_nome`: `P 1 ≠ 0` se e só se há Nome. O que custa não é o gap: é escrever `P`,
   isto é, ler o Nome; na fita isso é `AFronteira` (`a_lagrangiana_na_fita_e_a_fronteira`).
+
+## O sinal negativo do acoplamento (20/12, pergunta do operador)
+
+Na `lagrangiana` do Qwen o acoplamento não age: ela é `+H` (o custo que se minimiza) e `β_TGL` só aparece
+como cota. O sinal entra aqui, em três teoremas:
+
+* ★ `a_seletora_anula_so_os_nomes`: `A_C = −H` (`seletoraDaFormula`, o `MinimoFuncionalDeEnergia.seletora`
+  do kernel na base computacional), com `H(x) = L(x, 0)` (`lagrangiana_sem_multiplicadores`);
+  `A_C v = 0 ↔ P v = v`.
+* ★ `passo_iterado`: o passo `v ↦ v + G v` aplicado `k` vezes é `P v + (1 − β_TGL)ᵏ (v − P v)`;
+  `o_sinal_negativo_apaga_o_que_nao_e_nome`: o limite é `P v`.
+* ★ `fluxo_iterado`, `o_fluxo_da_lagrangiana_deixa_so_os_nomes`: o fluxo da própria Lagrangiana com o sinal,
+  `v x ↦ (1 − β_TGL)^{L(x, 0)} v x` (isto é, `exp(−s L)` com `e^{−s} = 1 − β_TGL`), aplicado `k` vezes, tende a
+  `P v`: fora dos Nomes `L ≥ 1` e o peso cai pelo menos como `(1 − β_TGL)ᵏ`. Este passo não usa `P`.
+
+O sinal faz a sua função: apaga o que não é Nome. Ler o limite numa palavra continua sendo ler o Nome
+(`o_projetor_le_o_nome`); na fita, `AFronteira` [OPEN].
 
 O enunciado vazio `gapPolinomial_implica_P_NP : … → True` do original não foi trazido.
 
@@ -129,6 +148,134 @@ theorem o_projetor_le_o_nome {n : ℕ} (φ : Formula n) :
     rw [if_pos ((lagrangiana_eq_zero_iff φ x _ fun _ => le_refl 0).mpr hx)] at h2
     exact one_ne_zero h2
 
+/-! ## O sinal negativo do acoplamento -/
+
+theorem projetorNomes_pos {n : ℕ} (φ : Formula n) (v : espacoHilbert n) (x : Fin n → Bool)
+    (h : lagrangiana φ x (fun _ => 0) = 0) : projetorNomes φ v x = v x := by
+  unfold projetorNomes
+  exact if_pos h
+
+theorem projetorNomes_neg {n : ℕ} (φ : Formula n) (v : espacoHilbert n) (x : Fin n → Bool)
+    (h : ¬ lagrangiana φ x (fun _ => 0) = 0) : projetorNomes φ v x = 0 := by
+  unfold projetorNomes
+  exact if_neg h
+
+/-- Sem multiplicadores a Lagrangiana é a energia: `L(x, 0) = Σⱼ cⱼ(x)`. -/
+theorem lagrangiana_sem_multiplicadores {n : ℕ} (φ : Formula n) (x : Fin n → Bool) :
+    lagrangiana φ x (fun _ => 0) = ∑ j, custoClausula φ j x := by
+  simp [lagrangiana, termo, termoAbstrato]
+
+theorem hamiltoniano_eq_zero_iff {n : ℕ} (φ : Formula n) (x : Fin n → Bool) :
+    Hamiltoniano φ x = 0 ↔ lagrangiana φ x (fun _ => 0) = 0 := by
+  rw [lagrangiana_sem_multiplicadores]
+  unfold Hamiltoniano
+  exact Complex.ofReal_eq_zero
+
+/-- A seletora da fórmula: `A_C = −H`, o A_C do kernel na base computacional. -/
+noncomputable def seletoraDaFormula {n : ℕ} (φ : Formula n) (v : espacoHilbert n) : espacoHilbert n :=
+  fun x => -(Hamiltoniano φ x) * v x
+
+/-- ★ `A_C v = 0` se e só se `v` mora nos Nomes (`P v = v`). -/
+theorem a_seletora_anula_so_os_nomes {n : ℕ} (φ : Formula n) (v : espacoHilbert n) :
+    seletoraDaFormula φ v = 0 ↔ projetorNomes φ v = v := by
+  constructor
+  · intro h
+    funext x
+    have hx : -(Hamiltoniano φ x) * v x = 0 := congrFun h x
+    by_cases hL : lagrangiana φ x (fun _ => 0) = 0
+    · exact projetorNomes_pos φ v x hL
+    · rw [projetorNomes_neg φ v x hL]
+      have hH : Hamiltoniano φ x ≠ 0 := fun h0 => hL ((hamiltoniano_eq_zero_iff φ x).mp h0)
+      rcases mul_eq_zero.mp hx with h1 | h1
+      · exact absurd (neg_eq_zero.mp h1) hH
+      · exact h1.symm
+  · intro h
+    funext x
+    show -(Hamiltoniano φ x) * v x = 0
+    by_cases hL : lagrangiana φ x (fun _ => 0) = 0
+    · rw [(hamiltoniano_eq_zero_iff φ x).mpr hL, neg_zero, zero_mul]
+    · have hx := congrFun h x
+      rw [projetorNomes_neg φ v x hL] at hx
+      rw [← hx, mul_zero]
+
+/-- O passo do gerador: `v ↦ v + G v`. -/
+noncomputable def passo (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (v : espacoHilbert n) :
+    espacoHilbert n :=
+  v + geradorTGL c φ v
+
+/-- ★ `k` passos: `P v + (1 − β_TGL)ᵏ (v − P v)`. -/
+theorem passo_iterado (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (v : espacoHilbert n) (k : ℕ) :
+    (passo c φ)^[k] v =
+      projetorNomes φ v + (((1 - β_TGL c) ^ k : ℝ) : ℂ) • (v - projetorNomes φ v) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Function.iterate_succ_apply', ih]
+    funext x
+    by_cases h : lagrangiana φ x (fun _ => 0) = 0
+    · simp only [passo, geradorTGL, Pi.add_apply, Pi.smul_apply, Pi.sub_apply, smul_eq_mul,
+        projetorNomes_pos φ _ x h]
+      push_cast
+      ring
+    · simp only [passo, geradorTGL, Pi.add_apply, Pi.smul_apply, Pi.sub_apply, smul_eq_mul,
+        projetorNomes_neg φ _ x h]
+      push_cast
+      ring
+
+/-- ★ O sinal negativo apaga o que não é Nome: os passos tendem a `P v`. -/
+theorem o_sinal_negativo_apaga_o_que_nao_e_nome (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n)
+    (v : espacoHilbert n) (x : Fin n → Bool) :
+    Filter.Tendsto (fun k : ℕ => (passo c φ)^[k] v x) Filter.atTop (nhds (projetorNomes φ v x)) := by
+  have hβ0 := β_TGL_pos c
+  have hβ1 := β_TGL_lt_one c
+  have hr : Filter.Tendsto (fun k : ℕ => (1 - β_TGL c) ^ k) Filter.atTop (nhds 0) :=
+    tendsto_pow_atTop_nhds_zero_of_lt_one (by linarith) (by linarith)
+  have hc := (Complex.continuous_ofReal.tendsto 0).comp hr
+  have hlim := (hc.mul_const (v x - projetorNomes φ v x)).const_add (projetorNomes φ v x)
+  simp only [Complex.ofReal_zero, zero_mul, add_zero] at hlim
+  refine hlim.congr fun k => ?_
+  simp [passo_iterado]
+
+/-- O fluxo da Lagrangiana com o sinal: `v x ↦ (1 − β_TGL)^{L(x,0)} v x`, isto é, `exp(−s L)` com
+`e^{−s} = 1 − β_TGL`. Cada cláusula violada tira um fator `1 − β_TGL`; não usa `P`. -/
+noncomputable def fluxo (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (v : espacoHilbert n) :
+    espacoHilbert n :=
+  fun x => (((1 - β_TGL c) ^ lagrangiana φ x (fun _ => 0) : ℝ) : ℂ) * v x
+
+theorem fluxo_iterado (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (v : espacoHilbert n) (k : ℕ)
+    (x : Fin n → Bool) :
+    (fluxo c φ)^[k] v x = (((1 - β_TGL c) ^ lagrangiana φ x (fun _ => 0) : ℝ) : ℂ) ^ k * v x := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Function.iterate_succ_apply']
+    show (((1 - β_TGL c) ^ lagrangiana φ x (fun _ => 0) : ℝ) : ℂ) * (fluxo c φ)^[k] v x = _
+    rw [ih]
+    ring
+
+/-- ★ O fluxo da Lagrangiana deixa só os Nomes: `fluxoᵏ v → P v`. -/
+theorem o_fluxo_da_lagrangiana_deixa_so_os_nomes (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n)
+    (v : espacoHilbert n) (x : Fin n → Bool) :
+    Filter.Tendsto (fun k : ℕ => (fluxo c φ)^[k] v x) Filter.atTop (nhds (projetorNomes φ v x)) := by
+  have hβ0 := β_TGL_pos c
+  have hβ1 := β_TGL_lt_one c
+  simp only [fluxo_iterado]
+  by_cases h : lagrangiana φ x (fun _ => 0) = 0
+  · rw [projetorNomes_pos φ v x h, h, Real.rpow_zero, Complex.ofReal_one]
+    simp only [one_pow, one_mul]
+    exact tendsto_const_nhds
+  · rw [projetorNomes_neg φ v x h]
+    have hL : 0 < lagrangiana φ x (fun _ => 0) :=
+      lt_of_le_of_ne (lagrangiana_nonneg φ x _ fun _ => le_refl 0) (Ne.symm h)
+    have hr : Filter.Tendsto (fun k : ℕ => ((1 - β_TGL c) ^ lagrangiana φ x (fun _ => 0)) ^ k)
+        Filter.atTop (nhds 0) :=
+      tendsto_pow_atTop_nhds_zero_of_lt_one (Real.rpow_nonneg (by linarith) _)
+        (Real.rpow_lt_one (by linarith) (by linarith) hL)
+    have hc := ((Complex.continuous_ofReal.tendsto 0).comp hr).mul_const (v x)
+    simp only [Complex.ofReal_zero, zero_mul] at hc
+    refine hc.congr fun k => ?_
+    simp
+
 end Fronteira418.QWEN
 
 #print axioms Fronteira418.QWEN.projetor_idempotente
@@ -137,3 +284,12 @@ end Fronteira418.QWEN
 #print axioms Fronteira418.QWEN.gerador_no_complemento
 #print axioms Fronteira418.QWEN.gapEspectralPolinomial_vale
 #print axioms Fronteira418.QWEN.o_projetor_le_o_nome
+#print axioms Fronteira418.QWEN.projetorNomes_pos
+#print axioms Fronteira418.QWEN.projetorNomes_neg
+#print axioms Fronteira418.QWEN.lagrangiana_sem_multiplicadores
+#print axioms Fronteira418.QWEN.hamiltoniano_eq_zero_iff
+#print axioms Fronteira418.QWEN.a_seletora_anula_so_os_nomes
+#print axioms Fronteira418.QWEN.passo_iterado
+#print axioms Fronteira418.QWEN.o_sinal_negativo_apaga_o_que_nao_e_nome
+#print axioms Fronteira418.QWEN.fluxo_iterado
+#print axioms Fronteira418.QWEN.o_fluxo_da_lagrangiana_deixa_so_os_nomes
