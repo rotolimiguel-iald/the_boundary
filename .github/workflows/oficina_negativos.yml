@@ -9,6 +9,7 @@ on:
     branches: ["claude/project-thread-k8kf3f"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
+      - "!Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/QWEN/**"
       - ".github/workflows/oficina_negativos.yml"
   workflow_dispatch:
 
