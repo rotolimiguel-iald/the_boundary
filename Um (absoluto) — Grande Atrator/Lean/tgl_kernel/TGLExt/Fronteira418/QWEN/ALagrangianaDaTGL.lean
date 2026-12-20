@@ -132,7 +132,10 @@ theorem custoClausula_mem {n : ℕ} (φ : Formula n) (j : Fin φ.length) (x : Fi
 
 theorem custoClausula_naoNegativo {n : ℕ} (φ : Formula n) (j : Fin φ.length) (x : Fin n → Bool) :
     0 ≤ custoClausula φ j x := by
-  rcases custoClausula_mem φ j x with h | h <;> rw [h] <;> norm_num
+  rcases custoClausula_mem φ j x with h | h
+  · rw [h]
+  · rw [h]
+    norm_num
 
 /-- O termo da cláusula `j`: `cⱼ(x)(1 + μⱼ cⱼ(x))`. -/
 noncomputable def termo {n : ℕ} (φ : Formula n) (x : Fin n → Bool) (μ : Fin φ.length → ℝ)
@@ -365,7 +368,8 @@ theorem ponteComDecideSAT_enunciado_original_falha :
   obtain ⟨p, hp⟩ := h.mpr formulaUnitaria_tem_nome
   have hk := hp (fun _ => true) (fun _ => ((p (1 + formulaUnitaria.length) : ℕ) : ℝ) + 1)
     (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by positivity)
-  simp [formulaUnitaria] at hk <;> linarith
+  simp [formulaUnitaria] at hk
+  linarith
 
 /-- A conjectura da cota polinomial (de `ConstantesTGL`), com a condição de otimalidade escrita: as
 condições KKT. -/
@@ -380,7 +384,8 @@ theorem conjecturaCotaPolinomial_falsa : ¬ ConjecturaCotaPolinomial := by
   have hk := hp 1 formulaUnitaria formulaUnitaria_tem_nome (fun _ => true)
     (fun _ => ((p (1 + formulaUnitaria.length) : ℕ) : ℝ) + 1)
     (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by positivity)
-  simp [CotaIntegralDaRenuncia, formulaUnitaria] at hk <;> linarith
+  simp [CotaIntegralDaRenuncia, formulaUnitaria] at hk
+  linarith
 
 /-! ## «Eu sou nada» e o resíduo zero -/
 

@@ -64,7 +64,7 @@ theorem decideSAT_false_iff {n : ℕ} (φ : Formula n) :
   constructor
   · intro h x
     by_contra hx
-    push_neg at hx
+    push Not at hx
     have hs : decideSAT φ = true :=
       (decideSAT_true_iff φ).mpr ⟨x, fun C hC => by simpa using hx C hC⟩
     rw [h] at hs
