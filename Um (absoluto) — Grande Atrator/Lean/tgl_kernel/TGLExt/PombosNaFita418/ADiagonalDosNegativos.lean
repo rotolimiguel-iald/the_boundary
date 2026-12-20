@@ -51,10 +51,9 @@ theorem o_primeiro_bloco_esta_na_formula (p b : ℕ) (hp : 1 ≤ p) :
 /-- ★ Com pelo menos um pombo, a fórmula é sem Nome para todo número de buracos. -/
 theorem php_sem_nome_para_todo_b (p b : ℕ) (hp : 1 ≤ p) :
     decideSAT (aFormulaNaFita (phpCNF p b)) = false := by
-  unfold decideSAT satisfazivel
-  apply decide_eq_false
-  intro h
-  obtain ⟨bs, hbs⟩ := h
+  unfold decideSAT
+  simp only [decide_eq_false_iff_not]
+  rintro ⟨bs, hbs⟩
   unfold verificaNaFita at hbs
   rw [List.all_eq_true] at hbs
   have h0 := hbs _ (o_primeiro_bloco_esta_na_formula p b hp)
@@ -83,8 +82,8 @@ theorem um_pombo_num_buraco : decideSAT (aFormulaNaFita (phpCNF 1 1)) = false :=
 
 /-- Sem a diagonal, `[[x₀]]` tem Nome. -/
 theorem sem_a_diagonal_um_pombo_cabe : decideSAT [[(0, true)]] = true := by
-  unfold decideSAT satisfazivel
-  apply decide_eq_true
+  unfold decideSAT
+  simp only [decide_eq_true_eq]
   exact ⟨[true], rfl⟩
 
 end Fronteira418
