@@ -25,7 +25,7 @@ env:
     NegativosResiduos NegativosProcessaPar NegativosModuloV NegativosLeituraU NegativosLeituraV
     NegativosCicloPar NegativosCorrente NegativosFinal NegativosCota NegativosPrefixo NegativosValida
     NegativosEntradaPHP NegativosPHP NegativosParser NegativosParserPHP NegativosParserComp
-    PombosFechamento
+    PombosFechamento ParedeEstrela PesoEstrela
 
 jobs:
   negativos:
