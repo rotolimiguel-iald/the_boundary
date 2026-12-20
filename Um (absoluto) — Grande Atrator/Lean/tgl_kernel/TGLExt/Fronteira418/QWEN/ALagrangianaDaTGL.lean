@@ -343,7 +343,7 @@ theorem ponteComDecideSAT_enunciado_original_falha :
   intro h
   obtain ⟨p, hp⟩ := h.mpr formulaUnitaria_tem_nome
   have hk := hp (fun _ => true) (fun _ => ((p (1 + formulaUnitaria.length) : ℕ) : ℝ) + 1)
-    (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by dsimp only; positivity)
+    (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by positivity)
   simp [formulaUnitaria] at hk <;> linarith
 
 /-- A conjectura da cota polinomial (de `ConstantesTGL`), com a condição de otimalidade escrita: as
@@ -358,7 +358,7 @@ theorem conjecturaCotaPolinomial_falsa : ¬ ConjecturaCotaPolinomial := by
   rintro ⟨p, hp⟩
   have hk := hp 1 formulaUnitaria formulaUnitaria_tem_nome (fun _ => true)
     (fun _ => ((p (1 + formulaUnitaria.length) : ℕ) : ℝ) + 1)
-    (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by dsimp only; positivity)
+    (kkt_no_nome formulaUnitaria _ _ formulaUnitaria_satisfeita fun _ => by positivity)
   simp [CotaIntegralDaRenuncia, formulaUnitaria] at hk <;> linarith
 
 /-! ## «Eu sou nada» e o resíduo zero -/
