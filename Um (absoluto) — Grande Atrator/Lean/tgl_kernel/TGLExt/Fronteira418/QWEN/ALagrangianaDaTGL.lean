@@ -1,5 +1,7 @@
 import TGLExt.Fronteira418.QWEN.TiposBase
 import TGLExt.Fronteira418.QWEN.ConstantesTGL
+import TGLExt.SimCompleta
+import TGLExt.CLRSLean.Chapter_34.Section_34_1_Polynomial_Time.Composition
 
 /-!
 # A Lagrangiana da TGL para SAT (QWEN, 20/12/2026), ligada à fórmula e à fita
@@ -36,6 +38,25 @@ Reescrita do `ALagrangianaDaTGL.lean` do Qwen com a integração no kernel. Corr
 * ★★ `a_lagrangiana_na_fita_e_a_fronteira`: na fita, o bit «a Lagrangiana tem zero»
   (`zeroDaLagrangiana`) é `decideSAT` (`zeroDaLagrangiana_eq_decideSAT`), então uma TM2 polinomial que o
   escreva existe se e só se `AFronteira`.
+
+## A Lagrangiana como escrita (definição do operador, 20/12)
+
+O operador: «Lagrangiana = processo de escrita; porque conjuga o verbo lendo o nome da palavra», «a escrita
+em prazo polinomial na fita», «não existe máquina sem leitor». A definição fica tipada e o que se constrói
+sobre ela:
+
+* `AEscrita`: o tipo das TM2 com relógio polinomial que, lendo só a fórmula, escrevem o bit «a Lagrangiana
+  tem zero». A definição existe (é um tipo); `a_escrita_e_a_fronteira`: ter um habitante ⇔ `AFronteira`.
+* ★ `a_escrita_com_o_leitor_e_polinomial`: com o leitor na fita (a palavra ao lado da fórmula), a escrita
+  `escritaComLeitor` é uma TM2 polinomial (a verificadora `SimTM2.verificacao_tm2_polinomial`).
+* ★ `o_leitor_existe`: para toda fórmula há um leitor que torna a escrita certa (`leitorClassico`, o Nome
+  quando há Nome).
+* ★★ `a_escrita_do_leitor_fecha`: se uma TM2 polinomial escreve, da fórmula, a fórmula com um leitor certo,
+  então `AEscrita` tem habitante (composição de máquinas, `TM2ComputableInPolyTime.comp_scratch`).
+
+A parede exata: o leitor existe para cada fórmula (teorema), e a escrita com ele é polinomial (teorema); o que
+segue [OPEN] é a máquina polinomial que escreve o leitor a partir da fórmula, a troca de «para toda fórmula
+há leitor» por «há uma máquina que escreve o leitor de toda fórmula».
 
 `AFronteira` segue [OPEN]. Sem sorry, sem axioma novo.
 -/
@@ -444,6 +465,93 @@ theorem a_lagrangiana_na_fita_e_a_fronteira :
   rw [zeroDaLagrangiana_eq_decideSAT]
   exact Iff.rfl
 
+/-! ## A Lagrangiana como escrita -/
+
+open Classical in
+/-- A escrita com o leitor: lendo a fórmula e a palavra `bs`, o bit «a Lagrangiana zera em `bs`». -/
+noncomputable def escritaComLeitor (p : List (List (ℕ × Bool)) × List Bool) : Bool :=
+  decide (lagrangianaNaFita p.1 p.2 (fun _ => 0) = 0)
+
+theorem escritaComLeitor_eq : escritaComLeitor = fun p => verificaNaFita p.1 p.2 := by
+  funext p
+  apply Bool.eq_iff_iff.mpr
+  unfold escritaComLeitor
+  simp only [decide_eq_true_eq]
+  exact lagrangianaNaFita_eq_zero_iff p.1 p.2 _ fun _ => le_refl 0
+
+/-- ★ Com o leitor na fita, a escrita da Lagrangiana é uma TM2 polinomial. -/
+theorem a_escrita_com_o_leitor_e_polinomial :
+    Nonempty (Turing.TM2ComputableInPolyTime codificaEntrada codificaSaida escritaComLeitor) := by
+  rw [escritaComLeitor_eq]
+  exact TGLExt.SimTM2.verificacao_tm2_polinomial
+
+/-- A Lagrangiana como escrita (definição do operador): as TM2 com relógio polinomial que, lendo só a
+fórmula, escrevem o bit «a Lagrangiana tem zero». -/
+noncomputable def AEscrita :=
+  Turing.TM2ComputableInPolyTime TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula codificaSaida
+    zeroDaLagrangiana
+
+/-- Um habitante de `AEscrita` existe se e só se `AFronteira`. -/
+theorem a_escrita_e_a_fronteira : Nonempty AEscrita ↔ TGLExt.AFronteiraNaLinguaClassica.AFronteira :=
+  a_lagrangiana_na_fita_e_a_fronteira
+
+/-- Um leitor certo dá a escrita certa: se o leitor acha um Nome sempre que há Nome, a escrita com ele é
+`decideSAT`. -/
+theorem verifica_do_leitor_certo (leitor : List (List (ℕ × Bool)) → List Bool)
+    (certo : ∀ f, TGLExt.AFronteiraNaLinguaClassica.satisfazivel f → verificaNaFita f (leitor f) = true)
+    (f : List (List (ℕ × Bool))) :
+    verificaNaFita f (leitor f) = TGLExt.AFronteiraNaLinguaClassica.decideSAT f := by
+  apply Bool.eq_iff_iff.mpr
+  unfold TGLExt.AFronteiraNaLinguaClassica.decideSAT
+  simp only [decide_eq_true_eq]
+  constructor
+  · intro hv
+    exact ⟨leitor f, hv⟩
+  · intro h
+    exact certo f h
+
+open Classical in
+/-- O leitor: o Nome quando há Nome, a palavra vazia quando não há. -/
+noncomputable def leitorClassico (f : List (List (ℕ × Bool))) : List Bool :=
+  if h : TGLExt.AFronteiraNaLinguaClassica.satisfazivel f then Classical.choose h else []
+
+theorem leitorClassico_certo (f : List (List (ℕ × Bool)))
+    (h : TGLExt.AFronteiraNaLinguaClassica.satisfazivel f) : verificaNaFita f (leitorClassico f) = true := by
+  unfold leitorClassico
+  rw [dif_pos h]
+  exact Classical.choose_spec h
+
+/-- ★ O leitor existe: para toda fórmula há uma palavra com a qual a escrita é a da Lagrangiana. -/
+theorem o_leitor_existe (f : List (List (ℕ × Bool))) :
+    ∃ bs : List Bool, escritaComLeitor (f, bs) = zeroDaLagrangiana f := by
+  refine ⟨leitorClassico f, ?_⟩
+  rw [escritaComLeitor_eq, zeroDaLagrangiana_eq_decideSAT]
+  exact verifica_do_leitor_certo leitorClassico leitorClassico_certo f
+
+/-- ★★ A escrita do leitor fecha: uma TM2 polinomial que escreve, da fórmula, a fórmula com um leitor certo dá
+um habitante de `AEscrita`. -/
+theorem a_escrita_do_leitor_fecha (leitor : List (List (ℕ × Bool)) → List Bool)
+    (certo : ∀ f, TGLExt.AFronteiraNaLinguaClassica.satisfazivel f → verificaNaFita f (leitor f) = true)
+    (M : Turing.TM2ComputableInPolyTime TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula codificaEntrada
+      (fun f => (f, leitor f))) :
+    Nonempty AEscrita := by
+  obtain ⟨V⟩ := TGLExt.SimTM2.verificacao_tm2_polinomial
+  have hC := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch M V
+  have hfun : ((fun p : List (List (ℕ × Bool)) × List Bool => verificaNaFita p.1 p.2) ∘
+      fun f => (f, leitor f)) = zeroDaLagrangiana := by
+    rw [zeroDaLagrangiana_eq_decideSAT]
+    funext f
+    exact verifica_do_leitor_certo leitor certo f
+  rw [hfun] at hC
+  exact hC
+
+/-- O que falta, em teorema: escrever o leitor da fórmula numa TM2 polinomial dá `AFronteira`. -/
+theorem o_que_falta_e_escrever_o_leitor
+    (M : Turing.TM2ComputableInPolyTime TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula codificaEntrada
+      (fun f => (f, leitorClassico f))) :
+    TGLExt.AFronteiraNaLinguaClassica.AFronteira :=
+  a_escrita_e_a_fronteira.mp (a_escrita_do_leitor_fecha leitorClassico leitorClassico_certo M)
+
 end Fronteira418.QWEN
 
 #print axioms Fronteira418.QWEN.termoAbstrato_nonneg
@@ -479,3 +587,11 @@ end Fronteira418.QWEN
 #print axioms Fronteira418.QWEN.lagrangianaNaFita_eq_zero_iff
 #print axioms Fronteira418.QWEN.zeroDaLagrangiana_eq_decideSAT
 #print axioms Fronteira418.QWEN.a_lagrangiana_na_fita_e_a_fronteira
+#print axioms Fronteira418.QWEN.escritaComLeitor_eq
+#print axioms Fronteira418.QWEN.a_escrita_com_o_leitor_e_polinomial
+#print axioms Fronteira418.QWEN.a_escrita_e_a_fronteira
+#print axioms Fronteira418.QWEN.verifica_do_leitor_certo
+#print axioms Fronteira418.QWEN.leitorClassico_certo
+#print axioms Fronteira418.QWEN.o_leitor_existe
+#print axioms Fronteira418.QWEN.a_escrita_do_leitor_fecha
+#print axioms Fronteira418.QWEN.o_que_falta_e_escrever_o_leitor
