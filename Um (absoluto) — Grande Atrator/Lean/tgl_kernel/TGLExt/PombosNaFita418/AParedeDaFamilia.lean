@@ -90,11 +90,14 @@ theorem a_parede_das_familias :
         outputsFun := M.outputsFun }
     let N := Classical.choice (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch M'
       Turing.TM2Comp.notComputableInPolyTime)
-    refine ⟨Bool.not ∘ decideSAT, ⟨{ tm := N.tm
-                                      inputAlphabet := N.inputAlphabet
-                                      outputAlphabet := N.outputAlphabet
-                                      time := N.time
-                                      outputsFun := N.outputsFun }⟩, ?_, ?_⟩
+    let K : Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida
+        (Bool.not ∘ decideSAT) :=
+      { tm := N.tm
+        inputAlphabet := N.inputAlphabet
+        outputAlphabet := N.outputAlphabet
+        time := N.time
+        outputsFun := N.outputsFun }
+    refine ⟨Bool.not ∘ decideSAT, ⟨K⟩, ?_, ?_⟩
     · intro f h
       simpa [Function.comp_def] using h
     · intro f h
