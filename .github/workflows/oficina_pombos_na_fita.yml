@@ -16,7 +16,7 @@ permissions:
 
 env:
   MODS: >-
-    Busca Reconhecedor Fechamento AParedeDaFamilia
+    Busca Reconhecedor Fechamento AParedeDaFamilia ADiagonalDosNegativos
 
 jobs:
   pombos:
