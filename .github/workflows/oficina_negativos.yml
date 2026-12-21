@@ -26,7 +26,7 @@ env:
     NegativosResiduos NegativosProcessaPar NegativosModuloV NegativosLeituraU NegativosLeituraV
     NegativosCicloPar NegativosCorrente NegativosFinal NegativosCota NegativosPrefixo NegativosValida
     NegativosEntradaPHP NegativosPHP NegativosParser NegativosParserPHP NegativosParserComp
-    PombosFechamento ParedeEstrela PesoEstrela ParedeEusounada EusounadaCorrigida ComputabilidadeDoSentido PonteDecisorEscritor IteracaoDoSentido RodadaDoSentido ConsultaComEstado ColetaDoSentido SeletorBool SeletorLista SelecaoEntreMaquinas FixaOnTape FiltrosDaResposta GuardaResposta ColetaOnTape LoopEmbed LoopMachine LoopRun LoopBound NomePorIteracao EscritaDoLeitorNaFita
+    PombosFechamento ParedeEstrela PesoEstrela ParedeEusounada EusounadaCorrigida ComputabilidadeDoSentido PonteDecisorEscritor IteracaoDoSentido RodadaDoSentido ConsultaComEstado ColetaDoSentido SeletorBool SeletorLista SelecaoEntreMaquinas FixaOnTape FiltrosDaResposta GuardaResposta ColetaOnTape LoopEmbed LoopMachine LoopRun LoopBound NomePorIteracao EscritaDoLeitorNaFita NCompleto EquivalenciaDaRodada
 
 jobs:
   negativos:

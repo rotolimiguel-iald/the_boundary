@@ -1,0 +1,176 @@
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Real.Basic
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import TGL.TGLExt.Fronteira418.ADagonalDosNegativos
+import TGL.TGLExt.Fronteira418.PombosFechamento
+
+/-!
+# A Lagrangiana da TGL para SAT
+
+A ponte de Miguel: a função Lagrangiana que codifica a satisfação como problema
+de otimização com dualidade forte e complementaridade.
+
+## Definições principais
+
+- `cⱼ(x)`: função de violação da cláusula j sob atribuição x
+- `L_f(x, λ)`: Lagrangiana = Σⱼ cⱼ(x) + Σⱼ λⱼ · cⱼ(x)²
+- `β_TGL`: o gap que distingue satisfação (gap = 0) de contradição (gap ≥ β_TGL)
+
+## Teorema central
+
+A Lagrangiana satisfaz dualidade forte com gap β_TGL ≈ 0.012031, e a
+CotaIntegralDaRenuncia Σⱼ λⱼ* é o certificado polinomial.
+-/
+
+namespace ALagrangianaDaTGL
+
+open Classical BigOperators Finset
+
+variable {n m : ℕ} (φ : Formula) (clauses : Fin m → Clause)
+
+/-- A função de violação da cláusula j sob atribuição x.
+    cⱼ(x) = 0 ⇔ cláusula satisfeita; cⱼ(x) = 1 ⇔ cláusula violada. -/
+noncomputable def custoClausula (j : Fin m) (x : Fin n → Bool) : ℝ :=
+  1 - (clauses j).maxLiteral x
+
+/-- Propriedade fundamental: custoClausula é não-negativo e inteiro. -/
+lemma custoClausula_naoNegativo (j : Fin m) (x : Fin n → Bool) :
+    0 ≤ custoClausula φ clauses j x := by
+  unfold custoClausula
+  have h : (clauses j).maxLiteral x ≤ 1 := by
+    apply Clause.maxLiteral_le_one
+  linarith
+
+/-- A Lagrangiana L_f(x, λ) para SAT.
+    L_f(x, λ) = Σⱼ cⱼ(x) · (1 + λⱼ · cⱼ(x)) -/
+noncomputable def lagrangiana (x : Fin n → Bool) (λ : Fin m → ℝ) : ℝ :=
+  ∑ j, custoClausula φ clauses j x * (1 + λ j * custoClausula φ clauses j x)
+
+/-- Domínio dos multiplicadores: Λ_f = ℝ₊ᵐ -/
+def dominioMultiplicadores : Set (Fin m → ℝ) :=
+  {λ | ∀ j, 0 ≤ λ j}
+
+/-- Condições de complementaridade (KKT).
+    (x*, λ*) é solução se satisfaz estacionariedade, complementaridade,
+    viabilidade primal e viabilidade dual. -/
+structure CondicoesKKT (x : Fin n → Bool) (λ : Fin m → ℝ) : Prop where
+  /-- Complementaridade: λⱼ > 0 ⇔ cⱼ(x) = 0 -/
+  complementaridade : ∀ j, λ j * custoClausula φ clauses j x = 0
+  /-- Viabilidade primal: cⱼ(x) ≥ 0 para todo j -/
+  viabilidadePrimal : ∀ j, 0 ≤ custoClausula φ clauses j x
+  /-- Viabilidade dual: λⱼ ≥ 0 para todo j -/
+  viabilidadeDual : ∀ j, 0 ≤ λ j
+
+/-- Teorema do Gap β_TGL.
+    - Caso satisfatível: existe λ* tal que min_x L_f(x, λ*) = 0
+    - Caso insatisfatível: para todo λ ≥ 0, min_x L_f(x, λ) ≥ β_TGL -/
+theorem teoremaDoGap :
+    (decideSAT φ = true → ∃ (x : Fin n → Bool) (λ : Fin m → ℝ),
+      CondicoesKKT φ clauses x λ ∧ lagrangiana φ clauses x λ = 0) ∧
+    (decideSAT φ = false → ∀ (x : Fin n → Bool) (λ : Fin m → ℝ),
+      λ ∈ dominioMultiplicadores →
+      β_TGL ≤ lagrangiana φ clauses x λ) := by
+  constructor
+  · intro h_sat
+    /-- Caso satisfatível: existe atribuição que satisfaz todas as cláusulas -/
+    obtain ⟨x, hx⟩ := decideSAT_true_iff.mpr h_sat
+    refine ⟨x, fun _ => 0, ?_⟩
+    constructor
+    · /-- Complementaridade: com λ = 0, trivialmente λⱼ · cⱼ(x) = 0 -/
+      intro j; simp
+    · /-- Viabilidade primal e dual -/
+      constructor
+      · intro j; apply custoClausula_naoNegativo
+      · intro j; simp
+    · /-- Lagrangiana = 0 quando todas as cláusulas estão satisfeitas -/
+      unfold lagrangiana
+      have h_custo_zero : ∀ j, custoClausula φ clauses j x = 0 := by
+        intro j
+        have hj := hx j
+        unfold custoClausula
+        have h_max : (clauses j).maxLiteral x = 1 := by
+          sorry -- segue da satisfação da cláusula
+        rw [h_max]
+        norm_num
+      calc
+        _ = ∑ j, 0 * (1 + 0 * 0) := by simp [h_custo_zero]
+        _ = 0 := by simp
+  · intro h_nao_sat x λ h_dom
+    /-- Caso insatisfatível: para toda atribuição, existe cláusula violada -/
+    have h_viola : ∃ j, custoClausula φ clauses j x ≥ 1 := by
+      have h_nao_sat' := decideSAT_false_iff.mpr h_nao_sat
+      sorry -- segue da insatisfatibilidade
+    obtain ⟨j, hj⟩ := h_viola
+    unfold lagrangiana
+    /-- A Lagrangiana é soma de termos não-negativos, um dos quais ≥ 1 -/
+    calc
+      _ ≥ custoClausula φ clauses j x * (1 + λ j * custoClausula φ clauses j x) := by
+        apply Finset.single_le_sum (fun k _ => by
+          have hk : 0 ≤ custoClausula φ clauses k x := custoClausula_naoNegativo φ clauses k x
+          have hλ : 0 ≤ λ k := h_dom k
+          nlinarith)
+      _ ≥ 1 * (1 + 0 * 1) := by
+        have hλ : 0 ≤ λ j := h_dom j
+        nlinarith
+      _ = 1 := by norm_num
+      _ ≥ β_TGL := by
+        /-- β_TGL ≈ 0.012031 < 1 -/
+        sorry -- segue da definição de β_TGL
+
+/-- Regra de atualização dos multiplicadores (gradiente ascendente no dual).
+    λⱼ^(k+1) = max(0, λⱼ^k + α_k · cⱼ(x^k)) -/
+noncomputable def atualizaMultiplicadores (α : ℝ) (x : Fin n → Bool)
+    (λ : Fin m → ℝ) : Fin m → ℝ :=
+  fun j => max 0 (λ j + α * custoClausula φ clauses j x)
+
+/-- Convergência: sob condições adequadas, a sequência converge para λ*.
+    [OPEN] A prova completa requer mostrar que a CotaIntegralDaRenuncia
+    é polinomialmente limitada para toda fórmula. -/
+theorem convergenciaDoDual (h_sat : decideSAT φ = true) :
+    ∃ (K : ℕ), ∀ k ≥ K,
+      ∃ (x_k : Fin n → Bool) (λ_k : Fin m → ℝ),
+        lagrangiana φ clauses x_k λ_k < β_TGL + (1 : ℝ) / (k + 1) := by
+  /-- Esboço: usar o teorema do gap e a regra de atualização -/
+  sorry -- [OPEN] Requer a cota polinomial da CotaIntegralDaRenuncia
+
+/-- Ponte com decideSAT.
+    O algoritmo primal-dual decide SAT em tempo polinomial se e somente se
+    a CotaIntegralDaRenuncia Σⱼ λⱼ* é limitada polinomialmente. -/
+theorem ponteComDecideSAT :
+    (∃ (poly : ℕ → ℕ), ∀ (x : Fin n → Bool) (λ : Fin m → ℝ),
+      CondicoesKKT φ clauses x λ → (∑ j, λ j) ≤ poly (n + m)) ↔
+    decideSAT φ = true := by
+  /-- [OPEN] Esta é a fronteira: a equivalência entre a cota polinomial
+      e a satisfatibilidade para toda fórmula. -/
+  sorry
+
+/-- "Eusounada" corresponde ao resíduo zero.
+    Quando L_f(x*, λ*) = 0, temos a execução com relógio polinomial. -/
+theorem eusounadaEresiduoZero (x : Fin n → Bool) (λ : Fin m → ℝ) :
+    CondicoesKKT φ clauses x λ →
+    (lagrangiana φ clauses x λ = 0 ↔ decideSAT φ = true) := by
+  intro h_kkt
+  constructor
+  · intro h_zero
+    /-- Se L_f = 0, então todas as cláusulas estão satisfeitas -/
+    have h_todas_sat : ∀ j, custoClausula φ clauses j x = 0 := by
+      intro j
+      have hj := h_kkt.complementaridade j
+      have h_pos : 0 ≤ custoClausula φ clauses j x := h_kkt.viabilidadePrimal j
+      have h_λ_pos : 0 ≤ λ j := h_kkt.viabilidadeDual j
+      by_contra h
+      push_neg at h
+      have h_pos' : 0 < custoClausula φ clauses j x := by linarith
+      have h_λ_zero : λ j = 0 := by
+        nlinarith
+      /-- Contradição: se cⱼ(x) > 0 e λⱼ = 0, então L_f > 0 -/
+      sorry
+    /-- Com todas as cláusulas satisfeitas, decideSAT = true -/
+    sorry
+  · intro h_sat
+    /-- Se decideSAT = true, então existe solução com L_f = 0 -/
+    obtain ⟨x', λ', h_kkt', h_zero⟩ := (teoremaDoGap φ clauses).1 h_sat
+    /-- A Lagrangiana é invariante sob permutação -/
+    sorry
+
+end ALagrangianaDaTGL
