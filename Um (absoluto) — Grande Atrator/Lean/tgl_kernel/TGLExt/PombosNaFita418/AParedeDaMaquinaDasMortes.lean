@@ -466,7 +466,8 @@ theorem clausula_curta (b : ℕ) (hb : 1 ≤ b) : ∀ C ∈ aEntradaDosPombos b,
   rcases List.mem_append.mp hD with h | h
   · obtain ⟨i, hi⟩ := List.mem_ofFn.mp h
     subst hi
-    simp only [Fronteira418.blocoPHP, List.length_ofFn] <;> omega
+    simp only [Fronteira418.blocoPHP, List.length_ofFn]
+    omega
   · obtain ⟨uv, _, e⟩ := List.mem_filterMap.mp h
     try dsimp only at e
     split at e
@@ -521,16 +522,15 @@ theorem a_maior_rodada_nao_e_polinomial (c : ℕ) :
   have hA : 20 * c + 2 + 1 ≤ (20 * c + 2) * (20 * c + 2) := by
     have := Nat.mul_le_mul (le_refl (20 * c + 2)) hb2
     omega
+  have hA20 : (20 * c + 2 + 1) ^ 10 ≤ (20 * c + 2) ^ 20 :=
+    calc (20 * c + 2 + 1) ^ 10 ≤ ((20 * c + 2) * (20 * c + 2)) ^ 10 := Nat.pow_le_pow_left hA 10
+      _ = (20 * c + 2) ^ 20 := by ring
   have hc1 : (codificaSoFormula (aEntradaDosPombos (20 * c + 2))).length ^ c ≤
       (20 * c + 2) ^ (20 * c) :=
     calc (codificaSoFormula (aEntradaDosPombos (20 * c + 2))).length ^ c
         ≤ ((20 * c + 2 + 1) ^ 10) ^ c := Nat.pow_le_pow_left (hL.trans h8) c
-      _ ≤ (((20 * c + 2) * (20 * c + 2)) ^ 10) ^ c :=
-          Nat.pow_le_pow_left (Nat.pow_le_pow_left hA 10) c
-      _ = (20 * c + 2) ^ (20 * c) := by
-          first
-            | ring
-            | rw [show ((20 * c + 2) * (20 * c + 2)) ^ 10 = (20 * c + 2) ^ 20 by ring, ← pow_mul]
+      _ ≤ ((20 * c + 2) ^ 20) ^ c := Nat.pow_le_pow_left hA20 c
+      _ = (20 * c + 2) ^ (20 * c) := (pow_mul (20 * c + 2) 20 c).symm
   have hc2 : (20 * c + 2) ^ (20 * c) < (20 * c + 2) ^ (20 * c + 2) := by
     first
       | exact Nat.pow_lt_pow_right (by omega) (by omega)
