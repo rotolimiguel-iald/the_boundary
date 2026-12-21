@@ -181,6 +181,7 @@ theorem toda_palavra_sse_sem_nome (f : List (List (ℕ × Bool))) :
 fronteira. -/
 theorem a_tautologia_do_espelho (f : List (List (ℕ × Bool))) :
     aceitaTodaPalavra (espelhoDoCodigo f) = !decideSAT f := by
+  classical
   cases h : decideSAT f
   · unfold decideSAT at h
     have hns : ¬ satisfazivel f := decide_eq_false_iff_not.mp h
@@ -352,8 +353,9 @@ theorem a_contradicao_nao_tem_nome : decideSAT [[(0, true)], [(0, false)]] = fal
 
 /-- A fórmula `x₀` tem Nome. -/
 theorem a_letra_tem_nome : decideSAT [[(0, true)]] = true := by
+  classical
   unfold decideSAT
-  rw [decide_eq_true_iff]
+  simp only [decide_eq_true_eq]
   exact ⟨[true], rfl⟩
 
 /-- ★ **PAREDE: O CRITÉRIO DO ESPELHO NÃO DECIDE.** O critério vale no código espelhado de `x₀`
