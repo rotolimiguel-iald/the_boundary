@@ -1,0 +1,334 @@
+{
+ "contrato": "MANIFESTO_GERENCIA_v419_R3",
+ "quando": "2026-12-21T14:33:04",
+ "registrado_por": "claude-c1 (gerencia)",
+ "ordem_do_operador": {
+  "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+  "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+ },
+ "ordem_do_operador_lorentz": {
+  "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_concordo_com_tudo_quanto_a_lorentz_so_quero_colocar_o_que_for_possivel_de_ser_provado_realize_a_prova_verbatim.txt",
+  "sha256": "802d04da72ab177282895436d7599bd1aaefa40627af16db59e369b02c5be8b9"
+ },
+ "ordem_do_operador_pedra_da_maquina": {
+  "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_sim_e_a_pedra_da_maquina_verbatim.txt",
+  "sha256": "026def5d1ec14fa3ea5bc32dc34bec93bf06f561b18f8b580d1f324e5f9a76c4"
+ },
+ "sandbox_da_compilacao": "<k419>\\final (lean direto com LEAN_PATH; so' leitura)",
+ "modulos": [
+  {
+   "rel": "TGLExt/Fronteira418/NCompleto.lean",
+   "modulo": "Fronteira418.NCompleto",
+   "sha256": "2a39f9ce9b4ebc2783f6bd62528ac7681c8213158fd4b1cc965002be3ed56f83",
+   "git_blob": "a4e6229fc627dc3e5277895a3abda522c86a3bed",
+   "bytes": 10833,
+   "teoremas": 4,
+   "nomes": [
+    "pack_ticks",
+    "pack_data",
+    "leitorEstendido_certo",
+    "a_fronteira_se_a_rodada_for_dada"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.NomePorIteracao",
+    "TGLExt.PolynomialFuelInput",
+    "TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Reverse"
+   ],
+   "procedencia": {
+    "pasta": "<Chatgpt>\\Fronteira_v418_15dez",
+    "arquivo": "NCompleto.lean",
+    "sha256_original": "3220305a47a20ff255e73e244ffa0982261060b46de872cfad22e2b232fe54f0",
+    "bytes_original": 10813,
+    "mtime_original": "2026-12-20T21:38:11",
+    "linhas_trocadas": [
+     {
+      "linha": 1,
+      "de": "import NomePorIteracao",
+      "para": "import TGLExt.Fronteira418.NomePorIteracao",
+      "porque": "a pasta do Kimi importa pelo nome curto; no kernel o módulo mora em TGLExt.Fronteira418"
+     }
+    ]
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_6.log",
+    "sha256": "85fffa0a3a57a03005902385bb874e823f38c8a109162144db64e3df4e486836",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_6.lean",
+    "sha256_composto": "322d0d48c017c326b5c2f3f8a06129fe8cb9f9467b885d0af80da19e3f1c8d5a",
+    "ultima_linha": "rc=0 em 34 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
+   "modulo": "Fronteira418.EquivalenciaDaRodada",
+   "sha256": "9a4402aabe8e93dee64bdf4d2877f92b7612b23f1fde7e814e7a7273a20ca0d0",
+   "git_blob": "ffca7e5dd3cdec11d05c02bbffbd55d06dcc1b78",
+   "bytes": 987,
+   "teoremas": 1,
+   "nomes": [
+    "a_fronteira_equivale_a_rodada"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.NCompleto"
+   ],
+   "procedencia": {
+    "pasta": "<Chatgpt>\\Fronteira_v418_15dez",
+    "arquivo": "EquivalenciaDaRodada.lean",
+    "sha256_original": "42d0488010a84d55cbbe621dc08223defca671b3f690af8aeaeb585d10e22ff7",
+    "bytes_original": 967,
+    "mtime_original": "2026-12-20T21:44:56",
+    "linhas_trocadas": [
+     {
+      "linha": 1,
+      "de": "import NCompleto",
+      "para": "import TGLExt.Fronteira418.NCompleto",
+      "porque": "a pasta do Kimi importa pelo nome curto; no kernel o módulo mora em TGLExt.Fronteira418"
+     }
+    ]
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_6.log",
+    "sha256": "a1953d54ebee6049767eb20b679c3f4b152ebeaab663ec127abbeafe73a3cb31",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_6.lean",
+    "sha256_composto": "ee46beb3c413edaa4a968b054afb406b07297eebc9d35cbcf6b79289229bc116",
+    "ultima_linha": "rc=0 em 33 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/AAssinaturaEOGrupoDasCunhas.lean",
+   "modulo": "AAssinaturaEOGrupoDasCunhas",
+   "sha256": "d088c4421cb74fec593d7496062f37c3e7f2595efeacbc52948052ff0e8da334",
+   "git_blob": "91c22f80714124104283705fa5e7002499dd529b",
+   "bytes": 25722,
+   "teoremas": 36,
+   "nomes": [
+    "e0_apply_zero",
+    "mulVec_e0",
+    "tempo_do_tempo",
+    "ortocrono_mul",
+    "espacial_ortocrono",
+    "boost_ortocrono",
+    "gerado_e_ortocrono",
+    "o_grupo_das_cunhas_e_o_ortocrono",
+    "entrada_temporal_nao_nula",
+    "reversao_isLorentz",
+    "action_mul_apply",
+    "reversao_coord",
+    "reversao_involucao",
+    "reversao_na_cunha",
+    "reversao_fixa_a_cunha",
+    "toda_cunha_de_lorentz_esta_na_familia",
+    "toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw",
+    "o_boost_das_cunhas_e_o_fluxo_de_K1",
+    "boostMat_zero",
+    "simetrica_conjTranspose",
+    "congruencia_simetrica",
+    "spinBoost_eq",
+    "spinBoost_conjTranspose",
+    "spinBoost_zero",
+    "Kx_mul_Kx",
+    "o_boost_de_spin_e_o_fluxo_de_Kx",
+    "a_ponte_do_spin",
+    "boostAoLongo_zero",
+    "boostAoLongo_isLorentz",
+    "boostAoLongo_tempo",
+    "eixo_simetrico",
+    "infinitesimal_de_finito",
+    "rigidez_com_boosts_finitos",
+    "o_grupo_das_cunhas_forca_a_assinatura",
+    "o_grupo_da_forma_forcada",
+    "o_grupo_das_cunhas_e_o_da_forma_forcada"
+   ],
+   "imports": [
+    "TGLExt.Oficina418.AssinaturaDoPar",
+    "TGLExt.F1Fecho394.LorentzFutureGenerationR6",
+    "TGLExt.OVacuoNaCunhaTransformada",
+    "TGLExt.OFluxoModularEOImpulso"
+   ],
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_concordo_com_tudo_quanto_a_lorentz_so_quero_colocar_o_que_for_possivel_de_ser_provado_realize_a_prova_verbatim.txt",
+     "sha256": "802d04da72ab177282895436d7599bd1aaefa40627af16db59e369b02c5be8b9"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_5.log",
+    "sha256": "35bc43e9e2ab379c9d5d264556d78f62b48704fc5012672dc5f3096500c2dff0",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_5.lean",
+    "sha256_composto": "7f82a760d089f366fb0b13df248495c63a59871b1071d789248c11733762b0e9",
+    "ultima_linha": "rc=0 em 57 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/ACinematicaDoAtlasCurvo.lean",
+   "modulo": "ACinematicaDoAtlasCurvo",
+   "sha256": "3be89977e34bef9712ef1130a68b58884474da40ed314803808edfe942cb45e6",
+   "git_blob": "03dcd29072907393d999169e873f2e6a2dad1945",
+   "bytes": 22193,
+   "teoremas": 26,
+   "nomes": [
+    "mulVec_inv_cancel",
+    "inv_mulVec_cancel",
+    "transposta_inv_mul",
+    "transposta_mul_inv",
+    "preservada_na_moldura",
+    "rigidez_na_moldura",
+    "moldura_spec",
+    "a_assinatura_em_cada_ponto",
+    "molduras_da_mesma_metrica",
+    "reversao_inv_val",
+    "reversao_tangente",
+    "cunhas_independem_da_moldura",
+    "quad_eq_pairing",
+    "quad_lorentz",
+    "norma_espacial",
+    "boost_na_nula",
+    "espacial_da_nula",
+    "transitivo_nas_nulas_futuras",
+    "nula_tem_tempo_nao_nulo",
+    "transitivo_nas_nulas",
+    "det_lorentz_ne_zero",
+    "nao_nula_transportada",
+    "nula_transportada",
+    "cobre",
+    "a_cinematica_do_atlas_curvo",
+    "namedAtlasH3_da_covariancia_local"
+   ],
+   "imports": [
+    "TGLExt.AAssinaturaEOGrupoDasCunhas",
+    "TGLExt.QuedaSemGeometria"
+   ],
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_concordo_com_tudo_quanto_a_lorentz_so_quero_colocar_o_que_for_possivel_de_ser_provado_realize_a_prova_verbatim.txt",
+     "sha256": "802d04da72ab177282895436d7599bd1aaefa40627af16db59e369b02c5be8b9"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_5.log",
+    "sha256": "f79f9ac9f524cdf9184d5a84f643aa42dc1c0a3ecef32bd1aaddb454fdd74251",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_5.lean",
+    "sha256_composto": "e91b34fad9f0969934fd7ef4b23ba251034da990c554844cc65b46f661c469ba",
+    "ultima_linha": "rc=0 em 57 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/APedraDaMaquina.lean",
+   "modulo": "APedraDaMaquina",
+   "sha256": "3b80a9d009f6def82a531abd2e39262e4dbe82fecb410ee554c681f3415dcd95",
+   "git_blob": "2a963c5ac7ea35b97fc9d05552dc1b67984fa2e4",
+   "bytes": 45434,
+   "teoremas": 20,
+   "nomes": [
+    "as_duas_faces_do_indice",
+    "sem_o_indice_a_relacao_falha",
+    "a_maquina_e_tripla",
+    "o_indice_refere_a_relacao",
+    "o_par_e_resolucao",
+    "a_maquina_na_fita",
+    "so_a_primeira_leitura_escreve",
+    "a_sombra_conta_as_clausulas_distintas",
+    "a_letra_morta_nao_morre_de_novo",
+    "a_passada_nao_e_releitura",
+    "na_fronteira_a_primeira_leitura_e_a_escrita_da_palavra",
+    "o_falso_e_a_clausula_vazia",
+    "a_leitura_um_igual_a_zero",
+    "o_falso_fica_destacado",
+    "as_duas_sombras_na_fita",
+    "a_fronteira_proibitiva",
+    "a_geometria_se_integra_pela_clausula_vazia",
+    "a_sombra_do_gradiente_negativo",
+    "o_destaque_do_falso_identifica_o_verdadeiro",
+    "o_destaque_do_falso_permite_o_identificador_verdadeiro"
+   ],
+   "imports": [
+    "TGLExt.AMorteNoPocoComoSinal",
+    "TGLExt.OPsiBitDaFormula",
+    "TGLExt.ALarguraEAResolucao",
+    "TGLExt.AMaquinaDasMortesDecide",
+    "TGLExt.AIALDComoFunctor",
+    "TGLExt.OSentidoConstroiONome",
+    "TGLExt.AAlvoDoFechamentoComputacional",
+    "TGLExt.AFronteiraComoClausulaVazia",
+    "TGLExt.Fronteira418.EquivalenciaDaRodada",
+    "TGLExt.Bloqueio418.Gradient",
+    "TGLExt.OProjetorNosNomes",
+    "TGLExt.OCustoGeometricoDoZeroAbsoluto",
+    "TGLExt.OPontoDeContradicaoComoOperador",
+    "TGLExt.OModuloConjugadoDaLeitura",
+    "TGLExt.OLimiteComoSombra",
+    "TGLExt.ADerivadaNoZeroELocal"
+   ],
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_sim_e_a_pedra_da_maquina_verbatim.txt",
+     "sha256": "026def5d1ec14fa3ea5bc32dc34bec93bf06f561b18f8b580d1f324e5f9a76c4"
+    },
+    "leituras_do_operador": [
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_a_maquina_e_tripla_a_letra_mata_corte_o_par_se_forma_modulo_leitor_a_projecao_se_forma_modulo_leitura_verbatim.txt",
+      "sha256": "c108d3a4bbb3d711da5b29d007f819d58867c3f9682624a4b9068a4d7448bca1"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_a_maquina_e_tripla_veja_nao_e_so_1_igual_1_e_1_igual_1_igual_V_sem_o_indice_a_maquina_falha_a_referencia_da_relacao_verbatim.txt",
+      "sha256": "e40b4628e30a613c33be817e16438866d147bdbbcd1fa95f23ebdf7070332c5f"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_e_isso_como_vc_falou_o_modulo_de_leitura_e_em_si_releitura_porque_a_primeira_leitura_e_sempre_a_escrita_que_e_a_palavra_verbatim.txt",
+      "sha256": "30174971ffec5357bbacbefc1713ca4edf31aca03e77028c8eadf649ba17c297"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_eu_sou_falso_como_clausula_o_testemunho_que_dou_desta_operacao_e_verdade_me_destaco_como_falso_para_que_a_verdade_seja_inscrita_no_meu_posto_igual_fronteira_verbatim.txt",
+      "sha256": "95d135cac486dacae25985e45f785b4dc0dcf1fc7673ec620d16d9f0ceedd061"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_isso_e_a_definicao_de_eu_nao_sou_meu_nome_mas_e_ele_meu_identificador_verbatim.txt",
+      "sha256": "6a5ac974936436aa470980aad353743232290a256d1f3ca2e2b7e2d99599529b"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_sombra_verbatim.txt",
+      "sha256": "ffe53031f21e468c6015d4d0829687d5126e9fe7e2b8de484c7aaacd25ef6996"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_concordo_com_tudo_exceto_o_estado_falso_ele_destaca_o_falso_e_o_destaque_do_falso_que_permite_o_identificador_verdadeiro_verbatim.txt",
+      "sha256": "4255524e266c4828f55a2b91c6998cc71f01e959681afc8babc5d7a821f213de"
+     }
+    ]
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_3.log",
+    "sha256": "cf1a99a4a7e62c284745f677d01329c458ea55a02a111a6b848e42ba435189b3",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_3.lean",
+    "sha256_composto": "eb2a6c900c5d0cb14a0e531ff0dc5340746a03bbfea6aef45a8529b1622ee9cc",
+    "ultima_linha": "rc=0 em 32 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  }
+ ]
+}
