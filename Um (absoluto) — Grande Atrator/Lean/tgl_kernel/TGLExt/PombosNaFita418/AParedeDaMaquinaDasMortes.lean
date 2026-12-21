@@ -531,10 +531,8 @@ theorem a_maior_rodada_nao_e_polinomial (c : ℕ) :
         ≤ ((20 * c + 2 + 1) ^ 10) ^ c := Nat.pow_le_pow_left (hL.trans h8) c
       _ ≤ ((20 * c + 2) ^ 20) ^ c := Nat.pow_le_pow_left hA20 c
       _ = (20 * c + 2) ^ (20 * c) := (pow_mul (20 * c + 2) 20 c).symm
-  have hc2 : (20 * c + 2) ^ (20 * c) < (20 * c + 2) ^ (20 * c + 2) := by
-    first
-      | exact Nat.pow_lt_pow_right (by omega) (by omega)
-      | exact pow_lt_pow_right₀ (by omega) (by omega)
+  have hc2 : (20 * c + 2) ^ (20 * c) < (20 * c + 2) ^ (20 * c + 2) :=
+    Nat.pow_lt_pow_right (by omega) (by omega)
   exact lt_of_lt_of_le (lt_of_le_of_lt hc1 hc2) (a_rodada_dos_pombos (20 * c + 2))
 
 /-- Corolário: nenhum expoente `c` cota todas as rodadas da máquina por `L^c` na casa dos pombos. -/
