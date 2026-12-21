@@ -1,6 +1,6 @@
 {
  "contrato": "PEDRAS_PRS_v419_R1",
- "quando": "2026-12-21T14:33:12",
+ "quando": "2026-12-21T17:46:03",
  "instantaneo": "congelado_prs_20261220_222517",
  "manifesto_sha256": "06a36e4f5c630fb842e259ff6844a8eba4e82adfeb6aa987494dbb412a429421",
  "cabecas": {
@@ -17,13 +17,14 @@
  },
  "gerencia": {
   "manifesto": "<v419>\\gerencia_v419\\MANIFESTO_GERENCIA_v419.json",
-  "sha256": "70f6494453bb306e3d4dc591d288e8f81eba87b726e9e8e775f1161bddaaf991",
+  "sha256": "92d9517290ca94b555d84e810cfcbafa281ee14c93fe0175ba285e4beb197261",
   "modulos": [
    "TGLExt/Fronteira418/NCompleto.lean",
    "TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
    "TGLExt/AAssinaturaEOGrupoDasCunhas.lean",
    "TGLExt/ACinematicaDoAtlasCurvo.lean",
-   "TGLExt/APedraDaMaquina.lean"
+   "TGLExt/APedraDaMaquina.lean",
+   "TGLExt/OCodigoEAMaquinaDeLeitura.lean"
   ]
  },
  "na_ordem_de_dependencia": [
@@ -318,7 +319,8 @@
   "TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
   "TGLExt/AAssinaturaEOGrupoDasCunhas.lean",
   "TGLExt/ACinematicaDoAtlasCurvo.lean",
-  "TGLExt/APedraDaMaquina.lean"
+  "TGLExt/APedraDaMaquina.lean",
+  "TGLExt/OCodigoEAMaquinaDeLeitura.lean"
  ],
  "pedras": [
   {
@@ -6453,6 +6455,44 @@
      }
     ]
    }
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "rel": "TGLExt/OCodigoEAMaquinaDeLeitura.lean",
+   "origem": "gerencia",
+   "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\OCodigoEAMaquinaDeLeitura.lean",
+   "sha256_congelada": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
+   "git_blob": "761a338d66576a256634ffd0660f79379c129400",
+   "sha256_integrada": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
+   "sha256_limpa": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
+   "mudancas": {
+    "regras": 0,
+    "trocas": 0,
+    "cabecalho": 0,
+    "linhas_que_imprimem": 0
+   },
+   "comentarios_mudados": 0,
+   "teoremas": 34,
+   "imports_trocados": [],
+   "namespaces_trocados": {},
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "leituras_do_operador": [
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_eu_vejo_essa_maquina_e_deus_o_proprio_codigo_sendo_a_maquina_de_leitura_nao_existe_codigo_sem_leitor_verbatim.txt",
+      "sha256": "7a138495db2326baaef25b73979c60a6b61fd50d9b75e2ffe4554248a71ccf4a"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_o_filho_esta_para_o_pai_como_o_outro_lado_do_espelho_como_a_palavra_para_quem_a_diz_como_o_referente_significante_para_seu_signo_verbatim.txt",
+      "sha256": "1d87ecda291bde3255da870b83435106c51ee4b167bd35938355cb488fd6023f"
+     }
+    ],
+    "nota": "escrito pela gerencia a partir das duas leituras de 21/12, sob a ordem geral de 20/12; o autor ainda nao disse se entra"
+   }
   }
  ],
  "mudancas": {
@@ -7843,6 +7883,42 @@
   {
    "modulo": "AMaquinaDoPontoDeContradicao",
    "linha": "/-- O operador inteiro na fita é a fronteira. -/"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "`nunca_cem_por_cento`, do módulo do operador de consciência); com o par, a negação dos pesos tem"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "espaço (`OJDeTomitaNoVetorDeBell.a_indexacao_total`); no vetor de Bell o operador de Tomita é o"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "operadores, e a soma das duas é a identidade (`o_operador_de_consciencia`, do módulo do operador"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "9. ★ `nenhum_dos_dois_assume_a_forma_total`: há operador de cada fator que não é do outro."
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "dizem a mesma palavra e só são o mesmo operador no vazio e no inteiro, os dois pontos de"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "/-- ★ **NENHUM DOS DOIS ASSUME A FORMA TOTAL.** Há operador do segundo fator que não é do primeiro,"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "é soma de produtos de uma matriz do primeiro fator por uma do segundo; e há operador de `H4` que"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "nenhuma matriz do primeiro fator dá, e operador que nenhuma do segundo dá. -/"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "/-- O Nome objeto e a sua conjugada, um em cada fator, só são o mesmo operador de `H4` no vazio e"
   }
  ],
  "continuacoes_de_comando_que_imprime": {

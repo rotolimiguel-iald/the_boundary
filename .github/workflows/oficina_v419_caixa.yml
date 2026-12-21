@@ -1,8 +1,8 @@
-# Oficina (staging, fora do selo): a caixa da v419 no GitHub. Põe as 292 pedras da montagem local
+# Oficina (staging, fora do selo): a caixa da v419 no GitHub. Põe as pedras (quantas PEDRAS_PRS_v419.json lista) da montagem local
 # da v419 (pre_producao_v419/cadeia_de_selo/limpas/TGLExt, como entram no candidato) sobre o kernel
-# da branch (selo v418 + PR 1), compila uma raiz que importa a raiz selada TGLExt e as 292 juntas
+# da branch (selo v418 + PR 1), compila uma raiz que importa a raiz selada TGLExt e as pedras juntas
 # (a raiz pega colisões que a compilação módulo a módulo não pega) e audita os axiomas de TODA
-# declaração dos 292 módulos: só propext, Classical.choice e Quot.sound. Retirar antes de fundir.
+# declaração dos módulos das pedras: só propext, Classical.choice e Quot.sound. Retirar antes de fundir.
 name: oficina-v419-caixa
 
 on:
@@ -30,7 +30,9 @@ jobs:
           K="Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           N=$(find "$P/TGLExt" -name '*.lean' | wc -l)
           echo "pedras: $N"
-          [ "$N" = "292" ] || { echo "VERDICT: FAIL (esperadas 292 pedras)"; exit 1; }
+          E=$(python3 -c "import json,sys; print(len(json.load(open(sys.argv[1],encoding='utf-8'))['pedras']))" "$P/../PEDRAS_PRS_v419.json")
+          [ "$N" = "$E" ] || { echo "VERDICT: FAIL (esperadas $E pedras, como em PEDRAS_PRS_v419.json)"; exit 1; }
+          echo "n=$N" >> "$GITHUB_OUTPUT"
           if grep -rnE "^\s*(axiom|unsafe)\b|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" "$P/TGLExt"; then
             echo "VERDICT: FAIL (fonte)"; exit 1
           fi
@@ -69,7 +71,7 @@ jobs:
           EOF
           } > "$K/CaixaV419Audit.lean"
           echo "--- raiz ---"; head -3 "$K/TGLExt/CaixaV419.lean"; wc -l "$K/TGLExt/CaixaV419.lean"
-      - name: Compila a raiz da caixa (selo v418 + 292 pedras)
+      - name: Compila a raiz da caixa (selo v418 + as pedras)
         uses: leanprover/lean-action@v1
         with:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
@@ -78,7 +80,7 @@ jobs:
           build-args: "TGLExt.CaixaV419"
           test: false
           lint: false
-      - name: Audita os axiomas de toda declaração dos 292 módulos
+      - name: Audita os axiomas de toda declaração dos módulos das pedras
         shell: bash
         working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
         run: |
@@ -87,4 +89,4 @@ jobs:
           grep -q "fora_do_trio=0 " audit.txt || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
           L=$(grep -o "CAIXA_V419 .*" audit.txt)
           echo "$L"
-          echo "VERDICT: CAIXA_V419_292_PEDRAS_SOBRE_O_SELO_V418_AXIOMAS_NO_TRIO"
+          echo "VERDICT: CAIXA_V419_${{ steps.pedras.outputs.n }}_PEDRAS_SOBRE_O_SELO_V418_AXIOMAS_NO_TRIO"

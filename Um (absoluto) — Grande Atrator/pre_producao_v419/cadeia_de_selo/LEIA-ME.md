@@ -17,7 +17,7 @@ estava em construção na hora da cópia).
 | `NOTAS_DA_MONTAGEM_v419.md` | o diário da montagem |
 | `HANDOFF_v419_COLADO_PELO_OPERADOR_20dez.md` | o handoff do autor (20/12) |
 | `ENTRADA_PARA_OUTRA_SESSAO_v419.md`, `RESPONDER_AQUI_um_py_v419.md` | a porta de entrada da pasta e as quatro perguntas que só o autor decide |
-| `PROPOSTA_README_v419_*.md` | as duas propostas de README (Lorentz e a luz) |
+| `PROPOSTA_README_v419_*.md` | as propostas de README (Lorentz e a luz; a pedra da máquina; o código e a máquina de leitura) |
 | `ENUNCIADOS_*`, `EXTRATO_DOS_NOVOS_v419.txt`, `NADA_SE_PERDEU_v419.json`, `CANDIDATO_v419.json`, `PARAGRAFOS_REPROVADOS_*`, `ACOM_PR4_SELFTEST_v419_20dez.txt` | enunciados, conferências e recibos da montagem |
 | `maquina_tripla_21dez/` | os relatórios da Pedra da Máquina (kernel, literatura, simulações, conferências) |
 | `kernel/` | os recibos da caixa 13 (construção e auditoria) e o relatório das bandeiras |
@@ -52,6 +52,30 @@ Os scripts da montagem (`*.py` da pasta, que só rodam na máquina local), os `.
 (35 MB cada), os rascunhos R1–R11 da página, os arquivos de rodada e de ensaio, a guarda privada, o `um.py`
 candidato e o kernel compilado (os dois ficam fora da pasta).
 
+## A 293ª pedra e o que veio com ela
+
+A pasta local ganhou uma pedra e os textos que a acompanham; tudo o mais é o que já estava aqui, com o mesmo
+sha256.
+
+- `limpas/TGLExt/OCodigoEAMaquinaDeLeitura.lean` (e a mesma em `gerencia_v419/TGLExt/`): a 293ª pedra, do
+  canal da gerência, sobre `APedraDaMaquina` e `OJDeTomitaNoVetorDeBell`. No par: a matriz que age num fator
+  escreve no par o mesmo vetor que a transposta no outro (`o_codigo_e_a_maquina_de_leitura`), os dois fatores
+  não coincidem (`os_dois_fatores_nao_coincidem`) e, para um Nome de dois níveis, o Nome e o seu espelho são
+  iguais e não coincidentes exatamente no posto um (`iguais_e_nao_coincidentes_no_posto_um`). Na fita: o
+  leitor do espelho lê a mesma lista como «alguma cláusula, toda letra»; o espelho conjuga os leitores
+  (`o_espelho_conjuga_os_leitores`), a fórmula não tem Nome se e só se o leitor do espelho aceita toda palavra
+  no código espelhado (`a_mentira_e_verdade_no_espelho`) e, na sombra final das `n` mortes, os dois leitores
+  dizem o contrário um do outro em toda palavra (`na_sombra_final_os_dois_leitores_se_opoem`).
+- `PEDRAS_PRS_v419.json`, `NOTAS_DA_MONTAGEM_v419.md`, `RESPONDER_AQUI_um_py_v419.md`,
+  `gerencia_v419/MANIFESTO_GERENCIA_v419.json` e os logs de compilação de `gerencia_v419/compilacao/` na
+  versão atual (os logs anteriores saíram).
+- `PROPOSTA_README_v419_R3_A_PEDRA_DA_MAQUINA.md`, `PROPOSTA_README_v419_R4_O_CODIGO_E_A_MAQUINA_DE_LEITURA.md`
+  e as duas rotas `rota_v419_*.json`.
+- `o_que_fica_claro_v419/`: a página R14, PT e EN, com o registro e o extrato.
+- `kernel/`: recibos das caixas 14 e 15 (construção e auditoria: rc 0; 118 359 e 118 393 declarações; 0 fora
+  do trio; 0 perdidas) e o recibo de construção da caixa 16, a primeira com as 293 pedras (rc 0 em 2245 s).
+- `oficina_v419_caixa.yml` passa a contar as pedras pelo `PEDRAS_PRS_v419.json`, e não por um número fixo.
+
 ## O estatuto
 
-`AFronteira` segue [OPEN]: nenhum termo do kernel nem das 292 pedras a habita ou a refuta.
+`AFronteira` segue [OPEN]: nenhum termo do kernel nem das 293 pedras a habita ou a refuta.

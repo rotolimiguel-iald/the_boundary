@@ -1,4 +1,4 @@
-# compilar_gerencia_v419.py | modulo AAssinaturaEOGrupoDasCunhas | arquivo composto AAssinaturaEOGrupoDasCunhas_compilar_5.lean | sha256 7f82a760d089f366fb0b13df248495c63a59871b1071d789248c11733762b0e9 | inline: [] | prints acrescentados: 36
+# compilar_gerencia_v419.py | modulo AAssinaturaEOGrupoDasCunhas | arquivo composto AAssinaturaEOGrupoDasCunhas_compilar_10.lean | sha256 7f82a760d089f366fb0b13df248495c63a59871b1071d789248c11733762b0e9 | inline: [] | prints acrescentados: 36
 'TGLExt.AAssinaturaEOGrupoDasCunhas.e0_apply_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.AAssinaturaEOGrupoDasCunhas.mulVec_e0' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.AAssinaturaEOGrupoDasCunhas.tempo_do_tempo' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -53,4 +53,4 @@
 'TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_e_o_da_forma_forcada' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-rc=0 em 57 s
+rc=0 em 61 s

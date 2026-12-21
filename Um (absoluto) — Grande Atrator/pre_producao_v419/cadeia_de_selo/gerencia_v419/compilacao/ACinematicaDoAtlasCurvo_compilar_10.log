@@ -1,4 +1,4 @@
-# compilar_gerencia_v419.py | modulo ACinematicaDoAtlasCurvo | arquivo composto ACinematicaDoAtlasCurvo_compilar_5.lean | sha256 e91b34fad9f0969934fd7ef4b23ba251034da990c554844cc65b46f661c469ba | inline: ['AAssinaturaEOGrupoDasCunhas'] | prints acrescentados: 26
+# compilar_gerencia_v419.py | modulo ACinematicaDoAtlasCurvo | arquivo composto ACinematicaDoAtlasCurvo_compilar_10.lean | sha256 e91b34fad9f0969934fd7ef4b23ba251034da990c554844cc65b46f661c469ba | inline: ['AAssinaturaEOGrupoDasCunhas'] | prints acrescentados: 26
 'TGLExt.ACinematicaDoAtlasCurvo.mulVec_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.ACinematicaDoAtlasCurvo.inv_mulVec_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.ACinematicaDoAtlasCurvo.transposta_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -27,4 +27,4 @@
 'TGLExt.ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-rc=0 em 57 s
+rc=0 em 60 s

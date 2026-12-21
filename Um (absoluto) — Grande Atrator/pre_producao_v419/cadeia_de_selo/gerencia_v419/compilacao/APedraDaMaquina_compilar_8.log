@@ -1,4 +1,4 @@
-# compilar_gerencia_v419.py | modulo APedraDaMaquina | arquivo composto APedraDaMaquina_compilar_3.lean | sha256 eb2a6c900c5d0cb14a0e531ff0dc5340746a03bbfea6aef45a8529b1622ee9cc | inline: ['Fronteira418.EquivalenciaDaRodada'] | prints acrescentados: 20
+# compilar_gerencia_v419.py | modulo APedraDaMaquina | arquivo composto APedraDaMaquina_compilar_8.lean | sha256 eb2a6c900c5d0cb14a0e531ff0dc5340746a03bbfea6aef45a8529b1622ee9cc | inline: ['Fronteira418.EquivalenciaDaRodada'] | prints acrescentados: 20
 'Fronteira418.a_fronteira_equivale_a_rodada' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.APedraDaMaquina.as_duas_faces_do_indice' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TGLExt.APedraDaMaquina.sem_o_indice_a_relacao_falha' depends on axioms: [propext, Classical.choice, Quot.sound]
