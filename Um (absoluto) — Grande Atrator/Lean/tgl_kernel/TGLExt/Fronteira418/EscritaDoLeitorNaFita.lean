@@ -100,7 +100,7 @@ theorem marcas_da_formula (f : FormulaCrua) :
       f.flatMap codificaClausula ++ [Simbolo.fimF, Simbolo.sep] := by
     simp [codificaSoFormula, codificaEntrada, codificaFormula, codificaBits]
   rw [e, List.filter_append, hA]
-  simp [nomesDaFita, codificaFormula, marcaDeRodada, List.filter_cons]
+  simp [nomesDaFita, codificaFormula, marcaDeRodada]
 
 /-- O número de marcas do pacote. -/
 theorem marcas_empacotadas (M : DecisorCompleto) (l : List Simbolo) :
@@ -111,8 +111,9 @@ theorem marcas_empacotadas (M : DecisorCompleto) (l : List Simbolo) :
     unfold ticks at ih ⊢
     rw [List.flatMap_cons, List.filter_append, List.length_append, ih]
     by_cases h : marcaDeRodada x = true
-    · simp [emitPack, h, List.filter_cons] <;> omega
-    · simp [emitPack, h, List.filter_cons] <;> omega
+    · simp [emitPack, h]
+      omega
+    · simp [emitPack, h]
 
 /-- Os dados do pacote, lidos pelo controlador, são a entrada da primeira rodada. -/
 theorem dados_empacotados (M : DecisorCompleto) (l : List Simbolo) :
@@ -188,11 +189,7 @@ noncomputable def corre (M : DecisorCompleto) (f : FormulaCrua) :
 theorem mapa_identidade (M : DecisorCompleto)
     (l : List (Option (Sum Simbolo (M.tm.Γ M.tm.k₁)))) :
     List.map (Equiv.refl ((maquinaDoLaco M).Γ (maquinaDoLaco M).k₀)).invFun l = l := by
-  first
-    | exact List.map_id l
-    | (induction l with
-        | nil => rfl
-        | cons x l ih => exact congrArg (List.cons x) ih)
+  exact List.map_id l
 
 /-- ★ O laço de `nomesDaFita f` rodadas é uma máquina polinomial. -/
 noncomputable def laco (M : DecisorCompleto) :
@@ -203,10 +200,8 @@ noncomputable def laco (M : DecisorCompleto) :
   outputAlphabet := M.outputAlphabet
   time := tempoDoLaco M
   outputsFun f := by
-    first
-      | (erw [mapa_identidade M (empacota M f)]; exact corre M f)
-      | (convert corre M f using 2; exact mapa_identidade M _)
-      | simpa [Turing.TM2OutputsInTime] using corre M f
+    erw [mapa_identidade M (empacota M f)]
+    exact corre M f
 
 /-! ## 3. Os bits do laço são o leitor -/
 
