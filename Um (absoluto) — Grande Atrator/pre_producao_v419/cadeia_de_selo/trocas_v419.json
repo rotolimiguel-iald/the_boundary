@@ -253,6 +253,18 @@
     "rodada"
    ],
    "porque": "a rodada da autorreducao (o nome do modulo e `a_fronteira_equivale_a_rodada`)"
+  },
+  "PombosNaFita418.AParedeDaMaquinaDasMortes": {
+   "palavras": [
+    "rodada"
+   ],
+   "porque": "a rodada da maquina das mortes (`AMaquinaDasMortesNaFita.rodada`), cujo tamanho o modulo mede na casa dos pombos"
+  },
+  "PombosNaFita418.OsPassosDaMaquinaDasMortes": {
+   "palavras": [
+    "rodada"
+   ],
+   "porque": "a rodada da maquina das mortes (`AMaquinaDasMortesNaFita.rodada`), cuja lista o modulo cota pelos passos da maquina"
   }
  },
  "trocas": {

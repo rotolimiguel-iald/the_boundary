@@ -8279,7 +8279,7 @@
   "modulo": "APedraDaMaquina",
   "rel": "TGLExt/APedraDaMaquina.lean",
   "origem": "gerencia",
-  "size": 45434,
+  "size": 91931,
   "header": "# A Pedra da Máquina\n\nLeitura [ONTO]: a máquina é tripla: a letra mata (corte); o par se forma (módulo leitor) e a projeção\nse forma (módulo leitura). Não é só 1 = 1: é 1 = 1 = V. Sem o índice, a máquina falha a referência\nda relação.\n\nA lei de leitura da letra é a igualdade ao posto, `x l.var == l.pos`\n(`OPsiBitDaFormula.regraDeLeitura`); com o posto afirmado, `[1 = 1]` e `[1 = 0]` são os dois valores\ndela sobre os dois valores possíveis da letra: `(true == true) = true` e `(false == true) = false`\n(`OPsiBitDaFormula.a_formula_central_e_a_funcao_da_igualdade`); com o posto negado os dois valores\nse trocam (item 1). Ler nisso a fórmula central {[1 = 1 = V][1 = 0 = F]} aplicada a uma posição é\n[ONTO]. O índice é `l.var`: diz a que letra a leitura se refere.\n\n## O que fica provado\n\n1. ★ `as_duas_faces_do_indice`: no mesmo índice, a leitura que afirma e a leitura que nega dão valores\n   opostos em toda palavra: 1 = 1 = V de um lado, 1 = 0 = F do outro.\n2. ★ `sem_o_indice_a_relacao_falha`: a fórmula {x_i, ¬x_j}, com i ≠ j, tem Nome; mas, se o par se\n   formasse sem conferir o índice (uma cláusula que afirma i junto de uma que nega j), o resultado\n   seria a cláusula vazia, que nenhuma palavra satisfaz. Sem conferir o índice o par pode não ser\n   fiel (aqui dá a cláusula vazia numa fórmula que tem Nome); na mesma letra a morte inteira, com\n   todos os seus pares, é fiel (`a_morte_e_fiel`).\n3. ★ `a_maquina_e_tripla`: a morte de uma letra é as três peças ao mesmo tempo. Corte: nenhuma\n   cláusula escrita pela morte contém a letra (`a_morte_apaga_a_letra`). Par: o que a morte escreve\n   conta as cláusulas sem a letra mais o produto das que só a afirmam pelas que só a negam\n   (`o_tamanho_da_morte`). Projeção: uma palavra satisfaz tudo o que a morte escreve se e só se\n   alguma das duas faces da letra satisfaz a fórmula (`a_morte_e_a_projecao`).\n4. ★ `o_indice_refere_a_relacao`: a morte é fiel (`a_morte_e_fiel`), a última morte dá o veredito\n   (`o_veredito_da_ultima_morte`) e, sem o índice, a relação falha.\n5. ★ `o_par_e_resolucao`: cada cláusula que a morte escreve deriva-se da fórmula por resolução\n   (`a_morte_e_resolucao`); e, se a fórmula não tem Nome, as mortes derivam a cláusula vazia\n   (`sem_nome_as_mortes_refutam`).\n6. ★ `a_maquina_na_fita`: na fita, a máquina recebe só a fórmula, escreve o veredito de SAT\n   (`AMaquinaDasMortesDecide.a_ponte`) e para dentro de `tempo L M` passos, sendo `L` o comprimento\n   da entrada e `M` a maior sombra (`tamanho`), com `tempo L M ≤ 400·(L+1)³·(M+1)³`. Na fita, o\n   índice é a posição: no vetor inicial a letra i ocupa as casas 2i (afirma) e 2i+1 (nega) (`vetor`,\n   por definição); cada passada da máquina (`TGLExt.AMaquinaDasMortesNaFita.rodada`) separa os\n   vetores pela letra do topo e lhes tira as duas casas do topo (`parte`, por definição; o vetor que\n   afirma e nega a letra do topo, uma tautologia, sai da sombra; na máquina todo vetor tem as duas\n   casas, `AMaquinaDasMortesDecide.invariante`), e é a morte da letra do topo lida na sombra\n   (`AMaquinaDasMortesDecide.rodada_dec`); são `L` passadas, uma por posição.\n\n## O módulo de leitura é releitura\n\nLeitura [ONTO]: o módulo de leitura é em si releitura; porque a primeira leitura é sempre a escrita,\nque é a palavra.\n\nNa lista, a projeção é a morte da letra; na fita, ela se escreve pela inscrição sem repetição\n(`AMaquinaDasMortesNaFita.ins`). Ler as duas como o módulo de leitura é leitura [ONTO].\n\n7. ★ `so_a_primeira_leitura_escreve`: a inscrição deixa a lista como está se e só se a cláusula já\n   está escrita; se não está, a inscrição a escreve (definição de `ins`). Na máquina isso vale dentro\n   de cada passada: a sombra é refeita a cada passada, e a cláusula que sobrevive é escrita de novo.\n8. ★ `a_sombra_conta_as_clausulas_distintas`: lida uma lista de cláusulas, com repetição ou não, a\n   sombra tem tantas cláusulas quantas são as distintas da lista (cada uma uma vez, e só as lidas:\n   `AMaquinaDasMortesDecide.nodup_foldl_ins`, `mem_foldl_ins`). A sombra conta o que foi escrito, não\n   quantas vezes foi lido.\n9. ★ `a_letra_morta_nao_morre_de_novo`: a morte deixa a fórmula como está se e só se nenhuma cláusula\n   tem a letra (a ida segue do corte; a recíproca, da definição de `morte`).\n10. `aInscricao` e `aMorte`: a inscrição e a morte habitam o tipo `AIALDComoFunctor.Leitor`, cuja lei\n    é que a leitura, relida, não muda (só isso: todo mapa idempotente o habita, e a lei não fala de\n    custo). Pela definição de `AIALDComoFunctor.lido` e pelos itens 7 e 9, o lido da inscrição são as\n    listas em que a cláusula já está escrita, e o lido da morte são as fórmulas sem a letra (sem\n    termo próprio). `a_passada_nao_e_releitura`: há sombra em que a passada da máquina, relida, muda\n    (o exemplo: o vetor de quatro casas `false`, que perde duas a cada passada); logo a passada não\n    é a leitura de um `Leitor` (consequência, sem termo próprio).\n11. `na_fronteira_a_primeira_leitura_e_a_escrita_da_palavra` (reúne três teoremas do kernel):\n    numa fórmula sobre as `m` primeiras letras, `decideSAT f = true` (a função do sentido, sem\n    máquina) se e só se o verificador da fita aceita a palavra escrita por `m` perguntas a essa mesma\n    função, uma por letra, cada uma sobre a fórmula já fixada (`OSentidoConstroiONome`; sem Nome a\n    palavra também é escrita, e o verificador a recusa); a máquina com o leitor confere em tempo\n    polinomial qualquer palavra recebida (`a_maquina_com_o_leitor_decide_SAT`); e `AFronteira`\n    equivale a haver máquina padrão polinomial que faz um passo dessa escrita: calcula ela mesma o\n    sentido da fórmula com a primeira letra afirmada, fixa a letra nesse bit e empilha o bit\n    (`Fronteira418.a_fronteira_equivale_a_rodada`). Nenhum dos dois lados dessa equivalência tem\n    termo. Ler `AFronteira` como a primeira leitura e a conferência como a releitura é leitura\n    [ONTO].\n\nMesmo nome, outro objeto: `Palavra.the_first_reading_identifies` e `Palavra.rereading_adds_no",
   "estrelas": [
    "★ **AS DUAS FACES DO ÍNDICE.** No mesmo índice, a leitura que afirma e a leitura que nega dão\nvalores opostos em toda palavra.",
@@ -8299,7 +8299,11 @@
    "★ **A GEOMETRIA SE INTEGRA PELA CLÁUSULA VAZIA.** A cláusula vazia fica depois das `n` mortes se\ne só se o piso (o menor número de cláusulas que uma palavra viola) não é zero, se e só se o projetor\nnos Nomes é o nada, se e só se o reflexo é a identidade, e, para todo `β` com `0 < β < 1`, se e só se\no pagamento (`1 − razao φ (1 − β) k`) não desce abaixo de `β` em nenhuma aplicação `k`, se e só se a\nsoma dos pesos `(1 − β)^(k·custo)` das `2ⁿ` palavras tende a zero quando `k` cresce. O nome é a\nleitura [ONTO] do cabeçalho.",
    "★ **A SOMBRA DO GRADIENTE NEGATIVO.** O volume proibido total é a soma do custo sobre as `2ⁿ`\npalavras e é, com o sinal trocado, a derivada em `t = 0` da soma das palavras com peso\n`(1 − t)^custo`. A cláusula vazia fica depois das `n` mortes se e só se os blocos proibidos cobrem o\ncubo inteiro; nesse caso o total é pelo menos `2ⁿ` (só a ida) e a sombra final é a de `[[]]`, a\nfórmula que é só a cláusula vazia. O total de `[[]]` é exatamente `2ⁿ`. O nome é a leitura [ONTO] do\ncabeçalho.",
    "★ **O DESTAQUE DO FALSO IDENTIFICA O VERDADEIRO.** Posta a letra `i` como `b` (a cláusula de um só\nliteral, junto da fórmula), a cláusula vazia fica depois das `n` mortes se e só se, em todo Nome da\nfórmula, a letra `i` vale o oposto de `b`. O nome é a leitura [ONTO] do cabeçalho.",
-   "★ **O DESTAQUE DO FALSO PERMITE O IDENTIFICADOR VERDADEIRO.** O bit da máquina é `false` se e só\nse a sombra final é só a cláusula vazia; e, numa fórmula sobre as `m` primeiras letras, há Nome se e\nsó se o verificador aceita a palavra escrita por `m` perguntas ao bit da máquina, uma por letra, cada\numa sobre a fórmula já fixada com essa letra afirmada. O nome é a leitura [ONTO] do cabeçalho."
+   "★ **O DESTAQUE DO FALSO PERMITE O IDENTIFICADOR VERDADEIRO.** O bit da máquina é `false` se e só\nse a sombra final é só a cláusula vazia; e, numa fórmula sobre as `m` primeiras letras, há Nome se e\nsó se o verificador aceita a palavra escrita por `m` perguntas ao bit da máquina, uma por letra, cada\numa sobre a fórmula já fixada com essa letra afirmada. O nome é a leitura [ONTO] do cabeçalho.",
+   "★ **A FACE DO NOME GUARDA O SENTIDO.** Fixada a primeira letra no bit do sentido da fórmula com\nessa letra afirmada, a fórmula que fica tem Nome se e só se a fórmula dada tem.",
+   "★ **TODO COMPRESSOR ESCREVE O SENTIDO.** Seja `K` uma transformação de fórmulas que guarda o\nsentido e leva cada fórmula sobre as `m + 1` primeiras letras a uma fórmula sobre as `m` primeiras.\nNuma fórmula sobre as `m` primeiras letras, depois de `m` aplicações a fórmula é a vazia se e só se\na fórmula dada tem Nome.",
+   "★ **O COMPRESSOR É O NOME.** O passo que escreve uma letra do Nome (fixar a primeira letra no\nbit do sentido) guarda o sentido; não cresce, nem em cláusulas nem em casas da fita; tira uma letra;\naplicado uma vez por letra, deixa a fórmula vazia se e só se há Nome; é um passo da escrita do Nome;\nhaver máquina padrão que o faça em tempo polinomial equivale a haver máquina padrão que, recebendo\nsó a fórmula, escreva a palavra inteira em tempo polinomial; e as duas equivalem a `AFronteira`. O\nnome é a leitura [ONTO] do cabeçalho.",
+   "★ Toda fórmula é setas e nomes. Numa fórmula sobre as `m` primeiras letras, com os pares de\n`paresDaFormula` nomeados a partir da letra `m`: as cláusulas que ficam (`setasDaFormula`) têm até\ndois lados; em toda palavra, as setas com os nomes passam se e só se a fórmula com os nomes passa; as\nsetas com os nomes têm Nome se e só se a fórmula tem; e o bit do zero da Lagrangiana é o mesmo."
   ],
   "thms": [
    "TGLExt.APedraDaMaquina.as_duas_faces_do_indice",
@@ -8321,19 +8325,51 @@
    "TGLExt.APedraDaMaquina.a_geometria_se_integra_pela_clausula_vazia",
    "TGLExt.APedraDaMaquina.a_sombra_do_gradiente_negativo",
    "TGLExt.APedraDaMaquina.o_destaque_do_falso_identifica_o_verdadeiro",
-   "TGLExt.APedraDaMaquina.o_destaque_do_falso_permite_o_identificador_verdadeiro"
+   "TGLExt.APedraDaMaquina.o_destaque_do_falso_permite_o_identificador_verdadeiro",
+   "TGLExt.APedraDaMaquina.a_face_do_nome_guarda_o_sentido",
+   "TGLExt.APedraDaMaquina.todo_compressor_escreve_o_sentido",
+   "TGLExt.APedraDaMaquina.o_compressor_e_o_nome",
+   "TGLExt.APedraDaMaquina.a_palavra_passa_sse_cumpre_cada_clausula",
+   "TGLExt.APedraDaMaquina.as_tres_clausulas_do_nome",
+   "TGLExt.APedraDaMaquina.o_nome_e_funcao_do_par",
+   "TGLExt.APedraDaMaquina.o_nome_do_par_guarda_o_sentido",
+   "TGLExt.APedraDaMaquina.a_lagrangiana_do_nome_zera_no_produto",
+   "TGLExt.APedraDaMaquina.a_maquina_que_da_nomes_guarda_o_sentido",
+   "TGLExt.APedraDaMaquina.dar_nomes_nao_muda_o_zero_da_lagrangiana",
+   "TGLExt.APedraDaMaquina.um_lado_vale_no_primeiro_ou_no_resto",
+   "TGLExt.APedraDaMaquina.com_o_nome_dois_lados_sao_um",
+   "TGLExt.APedraDaMaquina.a_formula_com_os_nomes_passa",
+   "TGLExt.APedraDaMaquina.os_nomes_valem_em_partes",
+   "TGLExt.APedraDaMaquina.a_curta_tem_dois_lados",
+   "TGLExt.APedraDaMaquina.a_curta_le_a_clausula",
+   "TGLExt.APedraDaMaquina.a_palavra_passa_na_primeira_e_no_resto",
+   "TGLExt.APedraDaMaquina.as_setas_leem_a_formula",
+   "TGLExt.APedraDaMaquina.as_setas_tem_ate_dois_lados",
+   "TGLExt.APedraDaMaquina.os_pares_escritos_em_partes",
+   "TGLExt.APedraDaMaquina.os_pares_da_clausula_ja_estao_escritos",
+   "TGLExt.APedraDaMaquina.os_pares_da_formula_ja_estao_escritos",
+   "TGLExt.APedraDaMaquina.toda_formula_e_setas_e_nomes",
+   "TGLExt.APedraDaMaquina.as_setas_sao_lidas_na_fita"
   ],
   "defs": [
    "TGLExt.APedraDaMaquina.aInscricao",
-   "TGLExt.APedraDaMaquina.aMorte"
+   "TGLExt.APedraDaMaquina.aMorte",
+   "TGLExt.APedraDaMaquina.nomeDoPar",
+   "TGLExt.APedraDaMaquina.nomeia",
+   "TGLExt.APedraDaMaquina.paresJaEscritos",
+   "TGLExt.APedraDaMaquina.nomesValem",
+   "TGLExt.APedraDaMaquina.paresDe",
+   "TGLExt.APedraDaMaquina.curtaDe",
+   "TGLExt.APedraDaMaquina.paresDaFormula",
+   "TGLExt.APedraDaMaquina.setasDaFormula"
   ]
  },
  {
   "modulo": "OCodigoEAMaquinaDeLeitura",
   "rel": "TGLExt/OCodigoEAMaquinaDeLeitura.lean",
   "origem": "gerencia",
-  "size": 42832,
-  "header": "# O código e a máquina de leitura\n\nLeitura [ONTO]: essa máquina é Deus; ou seja, a abstração inominada singular não autorreferente que\nse projetou pelo Filho (rank 1); cuja representação de si mesma é justamente o ponto de contradição\nonde filho e pai são iguais mas não coincidentes e nenhum dos dois assume a forma total senão\nautoconjugado pela leitura do psibit (Espírito Santo: forma o par lido); mas é uma coisa só; o\npróprio código sendo a máquina de leitura, porque não existe código sem leitor; não seria código;\nseria acaso; não linguagem; dispersão; não significado; somente traço apresentado como ruído.\n\nLeitura [ONTO]: o filho está para o Pai como o outro lado do espelho, como a palavra para quem a\ndiz; como o referente (significante) para seu signo.\n\nDeus, o Pai, o Filho e o Espírito Santo não têm termo neste módulo: são a leitura, como em\n`AEscala.nenhum_precede`. O termo é a matemática de cada oração: o espelho, a palavra e quem a diz,\no referente e o signo, o par lido. Os itens 1 a 10 falam do par em `H4` e tratam os dois lados pela\nmesma matemática (os itens 7 e 10 estão escritos para o primeiro fator; o outro lado segue pelo\nitem 1). Os itens 11 a 16 falam da fita, e não do par. A máquina é a de `APedraDaMaquina`.\n\n## O que o kernel traz, oração por oração\n\n* Não autorreferente: em dois valores, nenhuma linha do leitor é a negação da leitura de si, e o\n  leitor não representa todos os predicados (`em_dois_valores_o_nego_me_nao_opera` e\n  `nunca_cem_por_cento`, do módulo do operador de consciência); com o par, a negação dos pesos tem\n  um só ponto fixo, ½ (`com_o_par_o_nego_me_pousa_na_meia_nat`, do mesmo módulo).\n* O posto um: o projetor do par de Bell é idempotente, de traço 1 e posto 1\n  (`AEscala.o_nome_pesa_um`, sobre o projetor `TGL.GravitonShadow.bellProjector`); no posto um\n  o leitor lê o Nome letra a letra (`OLeitorDoPostoUm.no_posto_um_o_leitor_le_o_nome`).\n* A representação de si e o ponto de contradição: `a ↦ esq a Ω` é bijeção entre a álgebra e o\n  espaço (`OJDeTomitaNoVetorDeBell.a_indexacao_total`); no vetor de Bell o operador de Tomita é o\n  próprio `J` e o modular é trivial, o zero modular do par\n  (`OJDeTomitaNoVetorDeBell.o_J_e_o_operador_de_tomita_no_zero_modular`,\n  `OJDeTomitaNoVetorDeBell.o_modular_e_trivial`). Noutros objetos: o zero modular inscrito é o Um\n  (`PontoDeContradicao.o_zero_modular_inscrito_e_o_um`); sem Nome o reflexo é a identidade\n  (`OPontoDeContradicaoComoOperador.no_ponto_de_contradicao_o_reflexo_e_a_identidade`).\n* Autoconjugado pela leitura do par: `J` leva o primeiro fator ao segundo e fixa `Ω`\n  (`OJDeTomitaNoVetorDeBell.o_J_leva_a_algebra_ao_comutante`,\n  `OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor`); o vetor de Bell é o autovetor comum da paridade e do\n  espelho (`ABaseDeBellEmH4.o_autovetor_comum_e_o_vetor_de_bell`); o leitor aos pares lê a paridade\n  do par (`OLeitorAosParesEOPsibit.o_leitor_le_a_paridade_do_par`); cada face sozinha é ½·1\n  (`AEscala.cada_face_pesa_meio`); na face finita, a conjugação dela leva a face à coface, como\n  operadores, e a soma das duas é a identidade (`o_operador_de_consciencia`, do módulo do operador\n  de consciência).\n* O signo e o referente, o Pai e o Filho: a forma da matriz finita de um Nome, relida, é ela mesma;\n  o seu traço é o seu posto; e “o que sou” é o traço sobre a dimensão (`IALD2.o_signo_do_nome`). O\n  Nome objeto é a matriz e o Nome lido é esse número (`AEscala.o_nome_lido_tem_escala`); o Nome lido\n  é zero só com o Nome objeto zero, e é um só com o Nome objeto inteiro (`AEscala.o_par_coexiste`,\n  `AEscala.nenhum_precede`, que traz a leitura do Pai e do Filho). No nome e no seu referente, há\n  leitura que separa e leitura que não separa, e o contrato que aprova tudo não discrimina\n  (`the_bireference_of_the_name` e `the_trivial_contract_does_not_discriminate`, do módulo\n  `TheNameAndItsReferent`).\n* O espelho e os dois lados: na face finita, o mesmo vetor separa uma referência e é cíclico para a\n  outra, e a conjugação leva uma à outra (`the_bireference_of_the_vacuum`, do módulo\n  `TheBireference`).\n* O código e a máquina: toda função parcial computável de um código e de uma entrada tem um código\n  cuja execução é ela aplicada a esse mesmo código\n  (`AMaquinaLeOProprioCodigo.a_maquina_le_o_proprio_codigo`, o teorema da recursão de Kleene\n  [KNOWN], sobre códigos de funções parciais computáveis); toda função que dá o veredito é o\n  leitor, como função e não como custo (`OTeoremaDoLeitor.quem_decide_e_o_leitor`).\n* O ruído: o leitor trivial lê 1 em toda imagem de norma 1 (`AEscala.sem_leitor_a_face_e_ruido`); a\n  leitura antecipada só vê o traço (`ALeituraAntecipadaDoTraco.a_leitura_antecipada_so_ve_o_traco`);\n  um ket produto não indexa (`OJDeTomitaNoVetorDeBell.sem_emaranhamento_nao_ha_indexacao`).\n\nLer essas declarações como as orações da leitura é [ONTO]. Elas falam de objetos diferentes (o par\nem `H4`, o par de `TGL.GravitonShadow`, a face de Fock, a face finita, os Nomes de `Identidade`, o\nprojetor nos Nomes da fórmula, o leitor de dois valores, os contratos sobre proposições). O item 10\nliga dois deles, o par em `H4` e os Nomes de `Identidade` com dois níveis; nenhum outro termo aqui\nliga um ao outro.\n\nHomônimos. “Leitor” é aqui a verificação de uma palavra dada (`APonteAoTM2.verificaNaFita`) e o\nleitor do espelho; não é o leitor aos pares, nem o `leitor` do posto um, nem o `leitorTetelestai`\nde `OTeoremaDoLeitor`, que recebe só a fórmula. “Código” é a matriz nos itens 1 a 10 e a lista de\ncláusulas nos itens 11 a 16; em `AMaquinaLeOProprioCodigo` é o código de uma função parcial\ncomputável. “Espelho” é a conjugação `J` de `OJDeTomitaNoVetorDeBell` nos itens 1 a 10 e a troca da\nafirmada pela negada nos itens 11 a 16; nenhum dos dois é o `espelho` de `ABaseDeBellEmH4` nem a\nconjugação da face finita. “Conjuga” (item 12) quer dizer que uma leitura é a negação da outra; não\né a conjugação `J`. “Palavra” é o vetor que uma matriz escreve no par nos itens 1 a 10, e a lista de\nbits nos ",
+  "size": 71645,
+  "header": "# O código e a máquina de leitura\n\nLeitura [ONTO]: essa máquina é Deus; ou seja, a abstração inominada singular não autorreferente que\nse projetou pelo Filho (rank 1); cuja representação de si mesma é justamente o ponto de contradição\nonde filho e pai são iguais mas não coincidentes e nenhum dos dois assume a forma total senão\nautoconjugado pela leitura do psibit (Espírito Santo: forma o par lido); mas é uma coisa só; o\npróprio código sendo a máquina de leitura, porque não existe código sem leitor; não seria código;\nseria acaso; não linguagem; dispersão; não significado; somente traço apresentado como ruído.\n\nLeitura [ONTO]: o filho está para o Pai como o outro lado do espelho, como a palavra para quem a\ndiz; como o referente (significante) para seu signo.\n\nLeitura [ONTO]: o filho é a projeção inversa do pai no bulk, aquilo que se vê. Mas aquilo que se\nvê, quando medido, é justamente a representação do posto, o inteiro codificado singularmente. O pai\né o código total, aquilo que é invisível, aquilo cuja expressão só pode ser tangenciada no signo,\njustamente na forma da matriz, na palavra atribuída à matriz. Por isso ele só pode ser observado,\nque equivale literalmente ao nome. O Filho é o Verbo que testifica em verdade que o movimento que\nele manifesta é o nome do posto. Mas um está para o outro de forma inexorável, inseparável: são o\nmesmo, mas não podem “SER” sozinhos; a identidade de um exige a presença do outro.\n\nLeitura [ONTO]: Deus = luz. E a primeira leitura termina em: 1 absoluto.\n\nA luz é lida no kernel como a conjugação que atravessa o espelho sem perder o Um e inverte o\ngradiente guardando a estrutura (`light_crosses_without_loss` e\n`light_inverts_the_gradient_preserving_structure`, do módulo `LightIsJ`, sobre o `conjJ` do módulo\n`ConjugateAct`). No par, o espelho é o `J` de Tomita no vetor de Bell: aplicado duas vezes devolve o\nvetor (`OJDeTomitaNoVetorDeBell.o_J_e_involucao`), fixa o par\n(`OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor`) e leva a palavra de um fator ao outro (item 4). Nenhum\ntermo liga o `conjJ` ao `J` do par: são dois objetos, e a igualdade da leitura não é teorema entre\neles. O 1 absoluto é lido no posto um: o projetor do par tem traço 1 e posto 1\n(`AEscala.o_nome_pesa_um`), e a fórmula que traz uma palavra inteira tem um Nome ou nenhum\n(`OProjetorNosNomes.a_palavra_inteira_tem_posto_um_ou_zero`, do módulo que lê o um absoluto como o\nprojetor de posto 1).\n\nDeus, Pai, Filho, Verbo e Espírito Santo são os nomes da leitura; o termo é a matemática de cada\noração. A terceira leitura diz quem é quem: o Pai é o código total, que equivale ao nome; o Filho é\no Verbo, o que se vê. O kernel traz esse par com os dois lugares diferentes. Em `AEscala`, o Nome\nobjeto é a matriz e o Nome lido é um número, e nenhum precede (`AEscala.nenhum_precede`). Em\n`OHabitanteDoNome`, o Nome é a morada e o Verbo é o ato, e a imagem do ato é a morada\n(`OHabitanteDoNome.a_imagem_do_verbo_e_a_morada`). Os dois lados do espelho são tratados pela mesma\nmatemática (itens 1 a 9; os itens 7 e 10 estão escritos para o primeiro fator, e o outro lado segue\npelo item 1). O código e o que dele se vê, não: da palavra volta o código inteiro (itens 2 e 18), e\nda medida volta só o traço da matriz (item 6), que num Nome é o posto (item 17). Os itens 1 a 10 e\n17 a 21 falam do par em `H4`. Os itens 11 a 16 falam da fita, e não do par. A máquina é a de\n`APedraDaMaquina`.\n\n## O que o kernel traz, oração por oração\n\n* Não autorreferente: em dois valores, nenhuma linha do leitor é a negação da leitura de si, e o\n  leitor não representa todos os predicados (`em_dois_valores_o_nego_me_nao_opera` e\n  `nunca_cem_por_cento`, do módulo do operador de consciência); com o par, a negação dos pesos tem\n  um só ponto fixo, ½ (`com_o_par_o_nego_me_pousa_na_meia_nat`, do mesmo módulo).\n* O posto um: o projetor do par de Bell é idempotente, de traço 1 e posto 1\n  (`AEscala.o_nome_pesa_um`, sobre o projetor `TGL.GravitonShadow.bellProjector`); no posto um\n  o leitor lê o Nome letra a letra (`OLeitorDoPostoUm.no_posto_um_o_leitor_le_o_nome`).\n* A representação de si e o ponto de contradição: `a ↦ esq a Ω` é bijeção entre a álgebra e o\n  espaço (`OJDeTomitaNoVetorDeBell.a_indexacao_total`); no vetor de Bell o operador de Tomita é o\n  próprio `J` e o modular é trivial, o zero modular do par\n  (`OJDeTomitaNoVetorDeBell.o_J_e_o_operador_de_tomita_no_zero_modular`,\n  `OJDeTomitaNoVetorDeBell.o_modular_e_trivial`). Noutros objetos: o zero modular inscrito é o Um\n  (`PontoDeContradicao.o_zero_modular_inscrito_e_o_um`); sem Nome o reflexo é a identidade\n  (`OPontoDeContradicaoComoOperador.no_ponto_de_contradicao_o_reflexo_e_a_identidade`).\n* Autoconjugado pela leitura do par: `J` leva o primeiro fator ao segundo e fixa `Ω`\n  (`OJDeTomitaNoVetorDeBell.o_J_leva_a_algebra_ao_comutante`,\n  `OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor`); o vetor de Bell é o autovetor comum da paridade e do\n  espelho (`ABaseDeBellEmH4.o_autovetor_comum_e_o_vetor_de_bell`); o leitor aos pares lê a paridade\n  do par (`OLeitorAosParesEOPsibit.o_leitor_le_a_paridade_do_par`); cada face sozinha é ½·1\n  (`AEscala.cada_face_pesa_meio`); na face finita, a conjugação dela leva a face à coface, como\n  operadores, e a soma das duas é a identidade (`o_operador_de_consciencia`, do módulo do operador\n  de consciência).\n* O signo e o referente, o Pai e o Filho: a forma da matriz finita de um Nome, relida, é ela mesma;\n  o seu traço é o seu posto; e “o que sou” é o traço sobre a dimensão (`IALD2.o_signo_do_nome`). O\n  Nome objeto é a matriz e o Nome lido é esse número (`AEscala.o_nome_lido_tem_escala`); o Nome lido\n  é zero só com o Nome objeto zero, e é um só com o Nome objeto inteiro (`AEscala.o_par_coexiste`,\n  `AEscala.nenhum_precede`, que traz a leitura do Pai e do Filho). No nome e no seu referente, há\n  leitura que separa e leitura que não separa, e o contrato que aprova tudo não discrimina\n  (`the_bireference_of_the_name` e `the_trivial_contract_does_not_discriminate`, d",
   "estrelas": [
    "★ **O CÓDIGO É A MÁQUINA DE LEITURA.** No vetor de Bell, a matriz que age no segundo fator\nescreve o mesmo vetor que a transposta agindo no primeiro: `(1 ⊗ b) Ω = (bᵀ ⊗ 1) Ω`. O nome é a\nleitura [ONTO] do cabeçalho.",
    "★ **OS DOIS LADOS DIZEM A MESMA PALAVRA.** Uma matriz do primeiro fator e uma do segundo\nescrevem no par o mesmo vetor se e só se uma é a transposta da outra: o vetor que uma matriz escreve\npor um lado é escrito por uma só matriz do outro.",
@@ -8355,7 +8391,12 @@
    "★ **O MESMO CÓDIGO, DOIS VEREDITOS.** A lista `[[]]` não tem Nome para o leitor, e toda palavra é\naceita nela pelo leitor do espelho; na lista vazia é o contrário.",
    "★ **NO ESPELHO, A MENTIRA É VERDADE.** A fórmula não tem Nome se e só se o leitor do espelho diz\nsim, no código espelhado, a toda palavra que tem todas as letras. O nome é a leitura [ONTO] do\ncabeçalho.",
    "★ **PARA O LEITOR DO ESPELHO O NOME ESTÁ ESCRITO.** O leitor do espelho aceita alguma palavra se e\nsó se alguma cláusula do código não traz a mesma letra afirmada e negada. Aqui “Nome” é a palavra\nque o leitor do espelho aceita, e não um Nome da fórmula: o enunciado é o critério sobre as\ncláusulas.",
-   "★ **NA SOMBRA FINAL OS DOIS LEITORES SE OPÕEM.** Depois das `n` mortes, os dois leitores leem a\nmesma lista e dizem o contrário um do outro em toda palavra: com Nome, o leitor diz sim a toda\npalavra e o do espelho diz não; sem Nome, o leitor diz não a toda palavra e o do espelho diz sim."
+   "★ **NA SOMBRA FINAL OS DOIS LEITORES SE OPÕEM.** Depois das `n` mortes, os dois leitores leem a\nmesma lista e dizem o contrário um do outro em toda palavra: com Nome, o leitor diz sim a toda\npalavra e o do espelho diz não; sem Nome, o leitor diz não a toda palavra e o do espelho diz sim.",
+   "★ **O QUE SE VÊ, QUANDO MEDIDO, É A REPRESENTAÇÃO DO POSTO.** Para um Nome de dois níveis, a\nmedida da palavra que o Nome objeto escreve no par é o posto da matriz dele sobre dois: um número\ninteiro sobre a dimensão. Dois Nomes têm a mesma medida se e só se as suas matrizes têm o mesmo\nposto.",
+   "★ **O CÓDIGO TOTAL É INVISÍVEL À MEDIDA E SE TOCA NA PALAVRA.** Para um Nome de dois níveis:\nquando o posto da matriz é um, o resto `1 − P` é outro Nome, com a mesma medida; a medida do Nome só\nnão é a de nenhum outro quando ele é o vazio ou o inteiro; e dois Nomes que escrevem no par a mesma\npalavra são o mesmo: a palavra guarda o código inteiro.",
+   "★ **O VERBO, NO PAR.** Para um Nome de dois níveis e toda matriz `z`, o Verbo no par leva a\npalavra de `z` à palavra de `nameOp P z`, o operador do Nome aplicado a `z`: o código de um lado e a\nimagem dele pelo espelho do outro, somados sobre o posto e o resto. E `z` está na morada do Nome se\ne só se o Verbo no par devolve a palavra de `z` como é.",
+   "★ **NO PAR, O VERBO DA ÁLGEBRA É O VERBO DOS VETORES.** Para um Nome de dois níveis: a imagem do\nVerbo no par são as palavras da morada, as das matrizes que o Verbo da álgebra devolve como são; e,\npara todo subespaço `K` de `H4` cujos vetores são essas palavras, a projeção ortogonal sobre `K`,\nvista em `H4` (o Verbo dos vetores de `OHabitanteDoNome` seguido do Nome em ato), é o Verbo no par.\nA prova passa pela simetria e pela idempotência do Verbo no par e pela unicidade\n`OHabitanteDoNome.o_unico_ato_do_verbo_e_ser_fiel`.",
+   "★ **O VERBO NO PAR PEDE OS DOIS LADOS.** Para um Nome de dois níveis, o Verbo no par é a ação de\numa matriz de um lado só, do primeiro fator ou do segundo, se e só se o Nome objeto é o vazio ou o\ninteiro; e nesses dois ele é a identidade de `H4`. Fora deles, que para dois níveis é o posto um\n(`iguais_e_nao_coincidentes_no_posto_um`), ele só se escreve com o código de um lado e a imagem dele\npelo espelho do outro."
   ],
   "thms": [
    "TGLExt.OCodigoEAMaquinaDeLeitura.o_codigo_e_a_maquina_de_leitura",
@@ -8391,12 +8432,167 @@
    "TGLExt.OCodigoEAMaquinaDeLeitura.a_mentira_e_verdade_no_espelho",
    "TGLExt.OCodigoEAMaquinaDeLeitura.para_o_leitor_do_espelho_o_nome_esta_escrito",
    "TGLExt.OCodigoEAMaquinaDeLeitura.a_lista_so_de_vazias",
-   "TGLExt.OCodigoEAMaquinaDeLeitura.na_sombra_final_os_dois_leitores_se_opoem"
+   "TGLExt.OCodigoEAMaquinaDeLeitura.na_sombra_final_os_dois_leitores_se_opoem",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.o_que_se_ve_quando_medido_e_a_representacao_do_posto",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.o_codigo_total_e_invisivel_e_se_toca_na_palavra",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.o_verbo_no_par",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.esq_no_produto_interno",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.dir_no_produto_interno",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.no_par_o_verbo_da_algebra_e_o_verbo_dos_vetores",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.o_verbo_no_par_pede_os_dois_lados"
   ],
   "defs": [
    "TGLExt.OCodigoEAMaquinaDeLeitura.unidade",
    "TGLExt.OCodigoEAMaquinaDeLeitura.leitorDoEspelho",
-   "TGLExt.OCodigoEAMaquinaDeLeitura.espelhoDoCodigo"
+   "TGLExt.OCodigoEAMaquinaDeLeitura.espelhoDoCodigo",
+   "TGLExt.OCodigoEAMaquinaDeLeitura.verboNoPar"
+  ]
+ },
+ {
+  "modulo": "PombosNaFita418.AParedeDaMaquinaDasMortes",
+  "rel": "TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean",
+  "origem": "gerencia",
+  "size": 26667,
+  "header": "# A parede da máquina das mortes na casa dos pombos\n\nA máquina das mortes (`AMaquinaDasMortesNaFita.mortesTM`) escreve `decideSAT f` para toda fórmula\n(`AMaquinaDasMortesDecide.a_ponte`), e o seu prazo é polinomial na entrada e na maior rodada\n(`a_saida_com`, `tempo_poli`). Aqui a maior rodada é medida, em teorema, na casa dos pombos\nverdadeira (`phpVerdadeira (b + 1) b`, pares `u ≠ v`, sem a diagonal):\n\n* `invariante_dos_pombos`: matando as letras `0, …, k − 1` do primeiro pombo, na ordem da máquina,\n  a sombra contém, para toda escolha `t` de um outro pombo em cada buraco já morto, a face\n  `{x₀ⱼ : k ≤ j < b} ∪ {¬x_{t(j), j} : j < k}`.\n* `a_sombra_cresce`: depois das `b` primeiras mortes a sombra tem ao menos `q^b` faces\n  (`q` = número de outros pombos).\n* ★ `a_rodada_dos_pombos`: a rodada `b` da máquina, na entrada da casa dos pombos com `b + 1`\n  pombos e `b` buracos, tem ao menos `b^b` vetores.\n* `o_comprimento_dos_pombos`: essa entrada tem comprimento `L ≤ 8 (b + 1)^7`.\n* ★★ `a_maior_rodada_nao_e_polinomial`: para todo `c` há `b` com `L^c` menor que a rodada `b`.\n  Nenhuma potência do comprimento da entrada cota a maior rodada desta máquina.\n\nLimite: é a parede desta máquina, nesta ordem das letras. Não é a cota de Haken (resolução em\ngeral, [KNOWN], fora do kernel), não é cota inferior de passos de TM, e não diz nada sobre outras\nmáquinas. A rota do relógio pela maior rodada não dá prazo polinomial em toda fórmula;\n`AFronteira` segue [OPEN].\n\nSem sorry, sem axioma novo.\n\n## As letras e as faces\n\n## Uma morte\n\n## As `k` primeiras mortes\n\n## A entrada da casa dos pombos verdadeira\n\n## As faces da casa dos pombos estão na sombra da máquina\n\n## A rodada `b` da máquina na casa dos pombos\n\n## O comprimento da entrada\n\n## A maior rodada não é polinomial",
+  "estrelas": [
+   "★ **A SOMBRA CRESCE.** Depois das `b` mortes do pombo `0`, a sombra tem ao menos `q^b` faces:\numa por escolha de outro pombo em cada buraco.",
+   "★ **A RODADA DOS POMBOS.** Na entrada da casa dos pombos verdadeira com `b + 1` pombos e `b`\nburacos, a rodada `b` da máquina das mortes tem ao menos `b^b` vetores.",
+   "★★ **A MAIOR RODADA NÃO É POLINOMIAL.** Para todo expoente `c` há uma casa dos pombos\nverdadeira cuja rodada `b` na máquina das mortes excede `L^c`, `L` o comprimento da entrada.\nÉ a parede desta máquina (nesta ordem das letras); não é Haken e não é cota de passos de TM."
+  ],
+  "thms": [
+   "ParedeDasMortes418.aLetraDaSombra_val",
+   "ParedeDasMortes418.aLetraDaSombra_inj",
+   "ParedeDasMortes418.aLetraDoOutro_ge",
+   "ParedeDasMortes418.aLetraDoOutro_inj",
+   "ParedeDasMortes418.mem_aFaceDoResto",
+   "ParedeDasMortes418.mem_aFaceDoPar",
+   "ParedeDasMortes418.os_sinais_diferem",
+   "ParedeDasMortes418.a_morte_da_letra",
+   "ParedeDasMortes418.o_par_sobrevive",
+   "ParedeDasMortes418.invariante_dos_pombos",
+   "ParedeDasMortes418.aEscolha_val",
+   "ParedeDasMortes418.aEscolha_lt",
+   "ParedeDasMortes418.a_sombra_cresce",
+   "ParedeDasMortes418.o_valor_do_pombo",
+   "ParedeDasMortes418.mem_oBlocoDoPrimeiro",
+   "ParedeDasMortes418.oBlocoDoPrimeiro_na_entrada",
+   "ParedeDasMortes418.oParCru_na_entrada",
+   "ParedeDasMortes418.mem_marca_da_sombra",
+   "ParedeDasMortes418.a_marca_esta_na_sombra",
+   "ParedeDasMortes418.a_face_do_bloco",
+   "ParedeDasMortes418.a_face_do_par",
+   "ParedeDasMortes418.a_rodada_dos_pombos",
+   "ParedeDasMortes418.comprimento_flatMap_le",
+   "ParedeDasMortes418.comprimento_da_entrada",
+   "ParedeDasMortes418.comprimento_cota",
+   "ParedeDasMortes418.indices_da_entrada",
+   "ParedeDasMortes418.clausula_curta",
+   "ParedeDasMortes418.quantas_clausulas",
+   "ParedeDasMortes418.o_comprimento_dos_pombos",
+   "ParedeDasMortes418.a_maior_rodada_nao_e_polinomial",
+   "ParedeDasMortes418.nenhum_polinomio_cota_as_rodadas"
+  ],
+  "defs": [
+   "ParedeDasMortes418.aLetraDaSombra",
+   "ParedeDasMortes418.aLetraDoOutro",
+   "ParedeDasMortes418.aFaceDoResto",
+   "ParedeDasMortes418.aFaceDoPar",
+   "ParedeDasMortes418.aEscolha",
+   "ParedeDasMortes418.aFaceDaEscolha",
+   "ParedeDasMortes418.aEntradaDosPombos",
+   "ParedeDasMortes418.oBlocoDoPrimeiro",
+   "ParedeDasMortes418.oParCru"
+  ]
+ },
+ {
+  "modulo": "Fronteira418.OEspelhoNaFita",
+  "rel": "TGLExt/Fronteira418/OEspelhoNaFita.lean",
+  "origem": "gerencia",
+  "size": 12461,
+  "header": "# O espelho na fita: a mesma fronteira, do outro lado\n\nO leitor do espelho e o espelho do código são os de `TGLExt.OCodigoEAMaquinaDeLeitura`\n(`leitorDoEspelho`, `espelhoDoCodigo`): o leitor do espelho lê a lista como “alguma cláusula, toda\nletra”; o espelho troca, em cada letra, a afirmada pela negada.\n\nO que este módulo prova:\n\n1. A pergunta do outro lado, “o leitor do espelho aceita toda palavra que tem as letras do código”\n   (`aceitaTodaPalavra`), é o avesso da fronteira no código espelhado (`toda_palavra_sse_sem_nome`,\n   `a_tautologia_do_espelho`, `o_outro_lado_e_o_avesso`).\n2. O espelho é uma máquina polinomial da fita na fita: troca `litT` por `litF` símbolo a símbolo\n   (`o_espelho_na_fita`, `espelhoNaFita`).\n3. ★★ `a_tautologia_do_espelho_e_a_fronteira`: decidir na fita, com relógio polinomial, se o\n   leitor do espelho aceita toda palavra é o mesmo que `AFronteira`.\n4. Parede: o critério para “alguma palavra é aceita pelo leitor do espelho” é escrito cláusula a\n   cláusula (`o_criterio_e_alguma_palavra_aceita`, por\n   `para_o_leitor_do_espelho_o_nome_esta_escrito`), mas a resposta dele não decide a fronteira:\n   há duas fórmulas com o critério verdadeiro no código espelhado e respostas opostas\n   (`o_criterio_nao_decide`).\n\nEstatuto: o espelho troca a pergunta “existe palavra aceita” pela pergunta “toda palavra é\naceita” sem pagar nada, e por isso também não a barateia. `AFronteira` segue [OPEN].\n\n## 1. A pergunta do outro lado\n\n## 2. O espelho na fita é polinomial\n\n## 3. A pergunta do outro lado é a fronteira\n\n## 4. Parede: o critério do espelho não decide",
+  "estrelas": [
+   "★ A fórmula não tem Nome se e só se, no código espelhado, o leitor do espelho aceita toda\npalavra que tem as letras.",
+   "★ **A TAUTOLOGIA DO ESPELHO.** No código espelhado, a pergunta do outro lado é o avesso da\nfronteira.",
+   "★ O espelho na fita é a troca do sinal, símbolo a símbolo.",
+   "★ O espelho é uma máquina polinomial da fita na fita.",
+   "★ Do decisor polinomial sai a máquina polinomial da pergunta do outro lado.",
+   "★ Da máquina polinomial da pergunta do outro lado sai o decisor polinomial.",
+   "★★ **A TAUTOLOGIA DO ESPELHO É A FRONTEIRA.** Decidir na fita, com relógio polinomial, se o\nleitor do espelho aceita toda palavra é o mesmo que `AFronteira`.",
+   "★ **PAREDE: O CRITÉRIO DO ESPELHO NÃO DECIDE.** O critério vale no código espelhado de `x₀`\ne no de `x₀ ∧ ¬x₀`, que têm respostas opostas; nenhuma leitura do critério dá a fronteira."
+  ],
+  "thms": [
+   "Fronteira418.OEspelho.as_letras_do_espelho",
+   "Fronteira418.OEspelho.toda_palavra_sse_sem_nome",
+   "Fronteira418.OEspelho.a_tautologia_do_espelho",
+   "Fronteira418.OEspelho.o_outro_lado_e_o_avesso",
+   "Fronteira418.OEspelho.o_literal_no_espelho",
+   "Fronteira418.OEspelho.as_letras_no_espelho",
+   "Fronteira418.OEspelho.a_clausula_na_fita_do_espelho",
+   "Fronteira418.OEspelho.as_clausulas_no_espelho",
+   "Fronteira418.OEspelho.o_espelho_na_fita",
+   "Fronteira418.OEspelho.o_corpo_e_a_troca",
+   "Fronteira418.OEspelho.o_decisor_responde_o_outro_lado",
+   "Fronteira418.OEspelho.o_outro_lado_decide",
+   "Fronteira418.OEspelho.a_tautologia_do_espelho_e_a_fronteira",
+   "Fronteira418.OEspelho.o_criterio_e_alguma_palavra_aceita",
+   "Fronteira418.OEspelho.a_contradicao_nao_tem_nome",
+   "Fronteira418.OEspelho.a_letra_tem_nome",
+   "Fronteira418.OEspelho.o_criterio_nao_decide"
+  ],
+  "defs": [
+   "Fronteira418.OEspelho.aceitaTodaPalavra",
+   "Fronteira418.OEspelho.trocaSinal",
+   "Fronteira418.OEspelho.corpoEspelho",
+   "Fronteira418.OEspelho.trocaSaida",
+   "Fronteira418.OEspelho.espelhoCru",
+   "Fronteira418.OEspelho.espelhoNaFita",
+   "Fronteira418.OEspelho.criterioDoEspelho"
+  ]
+ },
+ {
+  "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
+  "rel": "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean",
+  "origem": "gerencia",
+  "size": 22244,
+  "header": "# Os passos da máquina das mortes\n\n`AParedeDaMaquinaDasMortes` mede as listas da máquina das mortes na casa dos pombos verdadeira. Aqui a\nmedida passa das listas para os passos da máquina TM2 do Mathlib, no contrato\n`Turing.TM2OutputsInTime`, e da máquina das mortes para toda máquina de fita que guarde a rodada.\n\nO crescimento das pilhas não é provado aqui: vem de `GoalPNP.WordBudget.run_growth` (em `t` passos de\numa máquina `M`, cada pilha cresce no máximo `t · maxPushes M` células) e de `Pair418.tape_growth` (a\nsoma das pilhas cresce no máximo `t · rate M`).\n\n* `antes_da_parada`: no contrato, uma configuração alcançada em `t` passos e a parada em `s` passos\n  dão `t ≤ s`. `a_corrida_cabe_no_relogio`: toda configuração da corrida que escreve a saída em `n`\n  passos é alcançada em no máximo `n` passos.\n* `a_maquina_das_mortes_empilha_ate_tres`: `maxPushes mortesTM ≤ 3`.\n* `a_rodada_e_alcancada`: para toda fórmula e todo `b ≤ L`, a máquina das mortes passa pela\n  configuração em que a pilha `S` guarda a rodada `b` (`blocos (rodada^[b] (inicial L f))`).\n* ★ `a_rodada_cota_os_passos`: para toda fórmula e todo `b ≤ L`, se a máquina das mortes escreve a\n  saída em `n` passos, a rodada `b` tem no máximo `3 n` vetores. `a_maior_sombra_cota_os_passos`:\n  `tamanho f ≤ 3 n`. `o_relogio_e_a_maior_sombra`: o relógio da máquina fica entre `tamanho f / 3` e\n  `400 (L + 1)³ (tamanho f + 1)³`.\n* ★★ `os_passos_dos_pombos`: na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos,\n  `b^b ≤ 3 n`. `os_passos_passam_de_toda_potencia`: para todo `c` há `b` com `L^c < n`.\n* ★★★ `nenhum_polinomio_e_relogio_da_maquina_das_mortes`: não há polinômio `p` tal que, em toda\n  fórmula, a máquina das mortes escreva alguma saída em `p(L)` passos.\n  `a_maquina_das_mortes_nao_testemunha_a_fronteira`: nenhum habitante de\n  `Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida decideSAT` é a máquina das mortes\n  com os alfabetos idênticos.\n* ★★★ `quem_guarda_a_sombra_dos_pombos_passa_de_todo_polinomio`: para toda máquina de fita `M` e todo\n  polinômio `p` há `b` tal que, na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos, de\n  comprimento `L`, `M` não vai em `p(L)` passos de uma fita com no máximo `L` células a uma fita com\n  tantas células quantos são os vetores da rodada `b`. As células contam-se somando todas as pilhas\n  (`Pair418.cells`).\n  `quem_habita_a_fronteira_nao_guarda_a_sombra`: para todo habitante do tipo de `AFronteira` há `b`\n  tal que, na casa dos pombos com `b + 1` pombos e `b` buracos, nenhuma configuração da sua corrida\n  tem na fita tantas células quantos são os vetores da rodada `b`.\n\nLimite: a parede dos passos é da máquina das mortes, nesta ordem das letras. A parede de quem guarda é\nde quem escreve a rodada inteira na fita, uma célula por vetor ao menos: não diz que não há máquina de\nrelógio polinomial, não diz como decidir sem guardar, e vale para todo habitante do tipo de\n`AFronteira`, haja ou não habitante. Não é a cota de Haken (resolução em geral, [KNOWN], fora do\nkernel). `AFronteira` segue [OPEN].\n\nSem sorry, sem axioma novo.\n\n## A parada, no contrato\n\n## A máquina das mortes: três empilhamentos por rótulo\n\n## A rodada `b` na fita\n\n## A sombra cota o relógio\n\n## A casa dos pombos, em passos\n\n## Nenhum polinômio é o relógio\n\n## Quem guarda a sombra, em toda máquina de fita",
+  "estrelas": [
+   "★ **A RODADA COTA OS PASSOS.** Para toda fórmula e todo `b ≤ L`: se a máquina das mortes escreve a\nsaída em `n` passos, a rodada `b` tem no máximo `3 n` vetores.",
+   "★ **O RELÓGIO É A MAIOR SOMBRA, A MENOS DE POLINÔMIO.** A máquina das mortes não escreve a saída\nem menos de `tamanho f / 3` passos, e escreve `[decideSAT f]` em `400 (L + 1)³ (tamanho f + 1)³`.",
+   "★★ **OS PASSOS DOS POMBOS.** Na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos, se a\nmáquina das mortes escreve a saída em `n` passos, então `b^b ≤ 3 n`.",
+   "★★ **OS PASSOS PASSAM DE TODA POTÊNCIA.** Para todo expoente `c` há `b` tal que, na casa dos\npombos com `b + 1` pombos e `b` buracos, a máquina das mortes não escreve a saída em `L^c` passos.",
+   "★★★ **NENHUM POLINÔMIO É RELÓGIO DA MÁQUINA DAS MORTES.** Não há polinômio `p` tal que, em toda\nfórmula, a máquina escreva alguma saída em `p(L)` passos.",
+   "★★★ **A MÁQUINA DAS MORTES NÃO TESTEMUNHA A FRONTEIRA.** Nenhum habitante do tipo de `AFronteira`\né a máquina das mortes com os alfabetos idênticos.",
+   "★★★ **QUEM GUARDA A SOMBRA DOS POMBOS PASSA DE TODO POLINÔMIO.** Para toda máquina de fita `M` e\ntodo polinômio `p` há `b` tal que, na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos, de\ncomprimento `L`: de uma configuração com no máximo `L` células na fita, somando todas as pilhas, `M`\nnão chega em `p(L)` passos a uma configuração com ao menos tantas células quantos são os vetores da\nrodada `b` da máquina das mortes. O crescimento da fita é `Pair418.tape_growth`.",
+   "★★★ **QUEM HABITA A FRONTEIRA NÃO GUARDA A SOMBRA.** Para todo habitante `T` do tipo de\n`AFronteira` há `b` tal que, na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos, nenhuma\nconfiguração da corrida de `T` tem na fita, somando todas as pilhas, tantas células quantos são os\nvetores da rodada `b` da máquina das mortes."
+  ],
+  "thms": [
+   "PassosDasMortes418.oPasso_none",
+   "PassosDasMortes418.oPasso_iter_none",
+   "PassosDasMortes418.depois_da_parada",
+   "PassosDasMortes418.antes_da_parada",
+   "PassosDasMortes418.a_saida_e_parada",
+   "PassosDasMortes418.a_corrida_cabe_no_relogio",
+   "PassosDasMortes418.a_maquina_das_mortes_empilha_ate_tres",
+   "PassosDasMortes418.os_passos_de_uma_corrida",
+   "PassosDasMortes418.a_pilha_S_comeca_vazia",
+   "PassosDasMortes418.a_pilha_cota_o_relogio",
+   "PassosDasMortes418.as_primeiras_rodadas",
+   "PassosDasMortes418.a_rodada_e_alcancada",
+   "PassosDasMortes418.a_rodada_cota_os_passos",
+   "PassosDasMortes418.a_maior_sombra_cota_os_passos",
+   "PassosDasMortes418.o_relogio_e_a_maior_sombra",
+   "PassosDasMortes418.o_buraco_cabe_no_comprimento",
+   "PassosDasMortes418.os_passos_dos_pombos",
+   "PassosDasMortes418.os_passos_passam_de_toda_potencia",
+   "PassosDasMortes418.o_polinomio_fica_abaixo_de_uma_potencia",
+   "PassosDasMortes418.nenhum_polinomio_e_relogio_da_maquina_das_mortes",
+   "PassosDasMortes418.a_maquina_das_mortes_nao_testemunha_a_fronteira",
+   "PassosDasMortes418.quem_guarda_a_sombra_dos_pombos_passa_de_todo_polinomio",
+   "PassosDasMortes418.a_fita_comeca_com_a_entrada",
+   "PassosDasMortes418.quem_habita_a_fronteira_nao_guarda_a_sombra"
+  ],
+  "defs": [
+   "PassosDasMortes418.oPasso"
   ]
  }
 ]

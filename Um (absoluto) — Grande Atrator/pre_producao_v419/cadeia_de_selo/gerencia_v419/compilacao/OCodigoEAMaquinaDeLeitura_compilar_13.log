@@ -1,4 +1,4 @@
-# compilar_gerencia_v419.py | modulo OCodigoEAMaquinaDeLeitura | arquivo composto OCodigoEAMaquinaDeLeitura_compilar_5.lean | sha256 865bc8f23d6ffa587553a8d65cf588c35ddf8d41537891691b223b5e2dee348e | inline: ['APedraDaMaquina'] | prints acrescentados: 34
+# compilar_gerencia_v419.py | modulo OCodigoEAMaquinaDeLeitura | arquivo composto OCodigoEAMaquinaDeLeitura_compilar_13.lean | sha256 8056fe18a6f6daacd89729fb356ca2ffdffd6dd71f2e8e5c36bbfe1ec681de5d | inline: ['APedraDaMaquina'] | prints acrescentados: 41
 'TGLExt.OCodigoEAMaquinaDeLeitura.o_codigo_e_a_maquina_de_leitura' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
@@ -69,4 +69,19 @@
 'TGLExt.OCodigoEAMaquinaDeLeitura.na_sombra_final_os_dois_leitores_se_opoem' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-rc=0 em 37 s
+'TGLExt.OCodigoEAMaquinaDeLeitura.o_que_se_ve_quando_medido_e_a_representacao_do_posto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.o_codigo_total_e_invisivel_e_se_toca_na_palavra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.o_verbo_no_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.esq_no_produto_interno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.dir_no_produto_interno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.no_par_o_verbo_da_algebra_e_o_verbo_dos_vetores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.OCodigoEAMaquinaDeLeitura.o_verbo_no_par_pede_os_dois_lados' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+rc=0 em 25 s

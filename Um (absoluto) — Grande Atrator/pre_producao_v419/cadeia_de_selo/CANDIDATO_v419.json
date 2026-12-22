@@ -1,22 +1,22 @@
 {
- "quando": "2026-12-21T04:17:37",
- "gerador_sha256": "087610a1b2c42ddbd9a38292f9d568e546e4fc67263cbfdcf127408a61a31d8d",
+ "quando": "2026-12-22T01:29:20",
+ "gerador_sha256": "8d09bdcc1cc29732f06c89dd701b7b37325a405c88167d41b397826ce96ecbe7",
  "base_sha256": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
  "base_versao": "v418",
- "sha256": "5174935363f89af73c5637311ee2f5757cd22d4f0712090300b1bf100981a8d4",
- "bytes": 73191866,
+ "sha256": "689c4e41fe815473033a91688eb0f78a39b5d564b914bf23e9aff3848a233cc0",
+ "bytes": 73771640,
  "candidato": "<k419>\\candidato\\um.py",
- "hash_formal_previsto": "d0d9cd6d202831fc0df4d52a2f65259468fc67090fe08b6c0e74b4f8b67801dd",
+ "hash_formal_previsto": "e1e0f5dd55672d79655ea75d6f1fd991a515415c602a132d1670d5db96cc912d",
  "lake_manifest_sha256": "31a94eb76a8370ae8d75999ccec510f1ef7b994e369beebee2a3ea0088eee235",
- "entradas_do_hash": 3383,
+ "entradas_do_hash": 3390,
  "escada": [
   27905,
-  34697
+  35009
  ],
- "n_bandeiras": 6792,
+ "n_bandeiras": 7104,
  "cobertura": {
-  "decl": 118231,
-  "thm": 79478,
+  "decl": 118716,
+  "thm": 79851,
   "fora_do_trio": 0
  },
  "expected_ladder_literais": 30,
@@ -332,11 +332,18 @@
   "Fronteira418.QWEN.PombosFechamento",
   "Fronteira418.QWEN.MapaDeBloqueios",
   "Fronteira418.NCompleto",
-  "Fronteira418.EquivalenciaDaRodada"
+  "Fronteira418.EquivalenciaDaRodada",
+  "AAssinaturaEOGrupoDasCunhas",
+  "ACinematicaDoAtlasCurvo",
+  "APedraDaMaquina",
+  "OCodigoEAMaquinaDeLeitura",
+  "PombosNaFita418.AParedeDaMaquinaDasMortes",
+  "Fronteira418.OEspelhoNaFita",
+  "PombosNaFita418.OsPassosDaMaquinaDasMortes"
  ],
  "n_terceiros": 0,
  "novas_de_terceiros": 0,
- "novas_da_casa": 12516,
+ "novas_da_casa": 13001,
  "mudou_so": [
   "UM_VERSION",
   "_EMBEDDED_KERNEL_FILES",
@@ -345,10 +352,13 @@
   "_V411_SPECS",
   "_V414_INPUTS",
   "_V414_SPECS",
+  "_V415_PNP",
+  "_V415_PNP_MD",
   "_V416_BASE",
   "_V417_BASE",
   "_V417_INHERITED",
   "_V418_SPECS",
+  "_v415_resumo_tex",
   "_v415_topo_ao_corpo",
   "build_en",
   "build_pt",
@@ -370,22 +380,28 @@
  "pinos_avaliados": 224,
  "literal_da_escada_velha_que_ficou": [
   [
-   284149,
+   286421,
    "'valor': 27905},"
   ],
   [
-   285319,
+   287898,
    "'valor': 27905},"
   ]
  ],
  "paginas": {
-  "pt": "305f0fe65db8878c807a72a225dcb2bbd542f8683437f188dfd6e5d5e6137222",
-  "en": "6b297ee65370d355f4ecc14ee63009a3babb477a7ef5db118030848eb10017a6"
+  "pt": "391cfde64b0f65f912d0501ec9cbabd3074a8710f4da647b6bbcb0cc9b4b5007",
+  "en": "74ee7c67064dedbe85565d52ab95102cfdf33313a4595c697496ad54e7959e5f"
  },
- "n_remendos": 53,
+ "n_remendos": 61,
  "remendos": [
   "article_en",
   "article_pt",
+  "artigo_0",
+  "artigo_1",
+  "artigo_2",
+  "artigo_3",
+  "artigo_4",
+  "artigo_5",
   "base_included_data",
   "expected_ladder",
   "flags",
@@ -397,6 +413,8 @@
   "ladder",
   "ledger",
   "main_registers",
+  "pnp_dados",
+  "pnp_md_dados",
   "root_pin",
   "runtime_v419",
   "seal",
@@ -418,24 +436,24 @@
   ]
  ],
  "paginas_p_igual_np": {
-  "pt": "ed40ee518aaf74dbcc8e69e9c2dad9fe09e067bce76d69346dfa7a29c7bb2e41",
-  "en": "3f9c95748064589cb9934cf19730fdae739fdfd7866f4a8f7b00c37c189f708b"
+  "pt": "b6e0f5a694cfa24e50b722362e68c90c8bea3ab58b152db7ad7c283351724427",
+  "en": "7e3da84c9bc853cf5562165d911620826baa0ecd594c4ebfed69078d716684c6"
  },
  "p_igual_np_diferenca": {
   "pt": {
    "linhas_antes": 34,
-   "linhas_agora": 34,
-   "saem": 0,
-   "entram": 0
+   "linhas_agora": 35,
+   "saem": 4,
+   "entram": 5
   },
   "en": {
    "linhas_antes": 34,
-   "linhas_agora": 34,
-   "saem": 0,
-   "entram": 0
+   "linhas_agora": 35,
+   "saem": 4,
+   "entram": 5
   }
  },
- "pedras_v419_sha256": "18621b0089a2a55654997262d36db670ad23100b59a30b9c9fb0c9718422dfad",
+ "pedras_v419_sha256": "8c6bf45dd39272488f21d76388b36b5717728d8f64a88b9559cf0ce9e81c5d4b",
  "entradas_repinadas_na_base_selada": {
   "um_absoluto_forma_canonica.md": {
    "de": [
@@ -461,8 +479,8 @@
   }
  },
  "recibos_do_sandbox": {
-  "build": "RECIBO_KERNEL_CANDIDATO_v419_20261221_030149.json",
-  "audit": "RECIBO_AUDIT_CANDIDATO_v419_20261221_030149.json"
+  "build": "RECIBO_KERNEL_CANDIDATO_v419_20261222_003250.json",
+  "audit": "RECIBO_AUDIT_CANDIDATO_v419_20261222_003250.json"
  },
  "heranca_do_autoteste": {
   "estado_no_selo": "FAIL_CLOSED_SELFTEST_INHERITED_FROM_SEALED_V418",
@@ -513,7 +531,7 @@
  },
  "modulos_que_enunciam_a_fronteira_sem_hipotese": [],
  "arquivos_do_kernel_que_enunciam_a_fronteira_sem_hipotese": [],
- "n_arquivos_lean_procurados": 3379,
+ "n_arquivos_lean_procurados": 3386,
  "regra_f43_estreitada": {
   "nomes": [
    "TGLExt.Oficina418.OraculoPalavra",
@@ -529,8 +547,8 @@
    "o4"
   ]
  },
- "trocas_do_artigo": 0,
- "trocas_do_artigo_sha256": null,
+ "trocas_do_artigo": 6,
+ "trocas_do_artigo_sha256": "73a67ffd5af6edbcd2d7ded60a9b5e012036730fecd9529583b083c77c91ebd0",
  "mudancas_de_proposito_em_registros_herdados": [
   {
    "o_que": "os literais 'expected_ladder' dos registros herdados (30), a escada do contrato H0DN e o pino da raiz TGLExt.lean",
@@ -539,8 +557,8 @@
     "af9a136befca2053"
    ],
    "para": [
-    34697,
-    "c01b331c257c52ec"
+    35009,
+    "d95463eef69bbcb9"
    ],
    "porque": "a escada e a raiz crescem com os módulos desta versão"
   },
@@ -563,8 +581,8 @@
     "c0db0c67d9370f37"
    ],
    "para": [
-    3383,
-    "d0d9cd6d202831fc"
+    3390,
+    "e1e0f5dd55672d79"
    ],
    "porque": "o registro diz «exatamente as embutidas»: repino ao kernel desta versão"
   },
@@ -573,6 +591,80 @@
    "de": "igual / igual / tamanho_igual",
    "para": "maior_igual / maior_igual / tamanho_maior_igual",
    "porque": "a cobertura cresce com os módulos desta versão; o registro da v418 passa a dizer «não menos que»"
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "O caso \"\n            r\"curvo, com as cunhas das direções nulas de um atlas, e uma solução global da lei de campo seguem \\textsf{[OPEN]}.\",",
+   "para": "A própria assinatura de Lorentz é forçada: uma forma bilinear real nas quatro coordenadas do bloco hermitiano de dois níveis, \"\n            r\"invariante pelos t",
+   "porque": "o kernel desta versão prova a assinatura forçada, o grupo das cunhas e a cinemática do atlas curvo em cada ponto; o que segue aberto é a covariância local do predicado de Clausius, a dinâmica do caso curvo e a solução global",
+   "sustenta": [
+    "ThreeBoostRigidity.rigidity",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_e_o_ortocrono",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_forca_a_assinatura",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw",
+    "TGLExt.ACinematicaDoAtlasCurvo.a_assinatura_em_cada_ponto",
+    "TGLExt.ACinematicaDoAtlasCurvo.cunhas_independem_da_moldura",
+    "TGLExt.ACinematicaDoAtlasCurvo.transitivo_nas_nulas",
+    "TGLExt.ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local"
+   ]
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "The curved case, with the wedges of the null directions of an atlas, and a global solution of the field \"\n            r\"law remain \\textsf{[OPEN]}.\",",
+   "para": "The Lorentz signature itself is forced: a real bilinear form on the four coordinates of the Hermitian two-level block, \"\n            r\"invariant under the three",
+   "porque": "the kernel of this version proves the forced signature, the group of the wedges and the kinematics of the curved atlas at each point; what stays open is the local covariance of the Clausius predicate, the dynamics of the curved case and the global solution",
+   "sustenta": [
+    "ThreeBoostRigidity.rigidity",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_e_o_ortocrono",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_forca_a_assinatura",
+    "TGLExt.AAssinaturaEOGrupoDasCunhas.toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw",
+    "TGLExt.ACinematicaDoAtlasCurvo.a_assinatura_em_cada_ponto",
+    "TGLExt.ACinematicaDoAtlasCurvo.cunhas_independem_da_moldura",
+    "TGLExt.ACinematicaDoAtlasCurvo.transitivo_nas_nulas",
+    "TGLExt.ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local"
+   ]
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "o custo do leitor na máquina de fita que recebe só a fórmula; o \"",
+   "para": "um custo polinomial do leitor, no comprimento da fórmula codificada, na máquina de fita que recebe só a fórmula (\\texttt{AFronteira}); o \"",
+   "porque": "a máquina das mortes recebe só a fórmula e tem custo demonstrado, polinomial no comprimento e na maior sombra; o que segue aberto é um custo polinomial no comprimento",
+   "sustenta": [
+    "TGLExt.AMaquinaDasMortesNaFita.execucao",
+    "TGLExt.AMaquinaDasMortesNaFita.tempo_poli",
+    "TGLExt.AMaquinaDasMortesDecide.a_ponte"
+   ]
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "the cost of the reader on the tape machine that receives only the \"\n            r\"formula; the clock",
+   "para": "a polynomial cost of the reader, in the length of the encoded formula, on the tape machine that receives only the \"\n            r\"formula (\\texttt{AFronteira});",
+   "porque": "the machine of the deaths receives only the formula and has a shown cost, polynomial in the length and in the largest shadow; what stays open is a cost polynomial in the length",
+   "sustenta": [
+    "TGLExt.AMaquinaDasMortesNaFita.execucao",
+    "TGLExt.AMaquinaDasMortesNaFita.tempo_poli",
+    "TGLExt.AMaquinaDasMortesDecide.a_ponte"
+   ]
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "as cunhas de um atlas curvo e uma solução global da lei de campo \\textsf{[OPEN]}. \"",
+   "para": "a covariância local do predicado de Clausius, a dinâmica de um atlas curvo e uma solução global da lei de campo \\textsf{[OPEN]}. \"",
+   "porque": "a cinemática das cunhas de um atlas curvo é teorema em cada ponto; o que segue aberto é a covariância local do predicado de Clausius e a dinâmica",
+   "sustenta": [
+    "TGLExt.ACinematicaDoAtlasCurvo.a_cinematica_do_atlas_curvo",
+    "TGLExt.ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local"
+   ]
+  },
+  {
+   "o_que": "frase do artigo herdado, em _v415_resumo_tex",
+   "de": "the wedges of a curved atlas and a global solution of the field law \"",
+   "para": "the local covariance of the Clausius predicate, the dynamics of a curved atlas and a global solution of the field law \"",
+   "porque": "the kinematics of the wedges of a curved atlas is a theorem at each point; what stays open is the local covariance of the Clausius predicate and the dynamics",
+   "sustenta": [
+    "TGLExt.ACinematicaDoAtlasCurvo.a_cinematica_do_atlas_curvo",
+    "TGLExt.ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local"
+   ]
   },
   {
    "o_que": "quantum_pillar_reuse_v386: o veredito quando o pilar e' calculado de novo",

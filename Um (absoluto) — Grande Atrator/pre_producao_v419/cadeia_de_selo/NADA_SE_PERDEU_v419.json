@@ -1,7 +1,7 @@
 {
- "candidato_sha256": "5174935363f89af73c5637311ee2f5757cd22d4f0712090300b1bf100981a8d4",
- "audit": "audit_v419_20261221_030149.log",
- "audit_sha256": "25eca79c7c1008ab3440b327c16d5f5e7c0edb0bf1e7f28396a4d287e6541f23",
+ "candidato_sha256": "689c4e41fe815473033a91688eb0f78a39b5d564b914bf23e9aff3848a233cc0",
+ "audit": "audit_v419_20261222_003250.log",
+ "audit_sha256": "4fdf8f17d348ec7ddc6af3d1081dc2d46231b55a5d46ded6439c2021f3087e39",
  "por_pedra": [
   {
    "modulo": "AConstanteDaLuzEOCorte",
@@ -2314,14 +2314,70 @@
    "no_audit_no_trio": 1,
    "com_bandeira": 1,
    "bandeira_no_candidato": 1
+  },
+  {
+   "modulo": "AAssinaturaEOGrupoDasCunhas",
+   "teoremas_na_fonte_congelada": 36,
+   "privados": 0,
+   "no_audit_no_trio": 36,
+   "com_bandeira": 36,
+   "bandeira_no_candidato": 36
+  },
+  {
+   "modulo": "ACinematicaDoAtlasCurvo",
+   "teoremas_na_fonte_congelada": 26,
+   "privados": 0,
+   "no_audit_no_trio": 26,
+   "com_bandeira": 26,
+   "bandeira_no_candidato": 26
+  },
+  {
+   "modulo": "APedraDaMaquina",
+   "teoremas_na_fonte_congelada": 44,
+   "privados": 0,
+   "no_audit_no_trio": 44,
+   "com_bandeira": 44,
+   "bandeira_no_candidato": 44
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "teoremas_na_fonte_congelada": 41,
+   "privados": 0,
+   "no_audit_no_trio": 41,
+   "com_bandeira": 41,
+   "bandeira_no_candidato": 41
+  },
+  {
+   "modulo": "PombosNaFita418.AParedeDaMaquinaDasMortes",
+   "teoremas_na_fonte_congelada": 31,
+   "privados": 0,
+   "no_audit_no_trio": 31,
+   "com_bandeira": 31,
+   "bandeira_no_candidato": 31
+  },
+  {
+   "modulo": "Fronteira418.OEspelhoNaFita",
+   "teoremas_na_fonte_congelada": 17,
+   "privados": 0,
+   "no_audit_no_trio": 17,
+   "com_bandeira": 17,
+   "bandeira_no_candidato": 17
+  },
+  {
+   "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
+   "teoremas_na_fonte_congelada": 24,
+   "privados": 0,
+   "no_audit_no_trio": 24,
+   "com_bandeira": 24,
+   "bandeira_no_candidato": 24
   }
  ],
  "total": {
-  "teoremas_na_fonte_congelada": 2823,
+  "teoremas_na_fonte_congelada": 3042,
   "privados": 138,
-  "no_audit_no_trio": 2823,
-  "com_bandeira": 2685,
-  "bandeira_no_candidato": 2685
+  "no_audit_no_trio": 3042,
+  "com_bandeira": 2904,
+  "bandeira_no_candidato": 2904
  },
  "terceiros": {
   "arquivos": 0,

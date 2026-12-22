@@ -1,6 +1,6 @@
 {
  "contrato": "PEDRAS_PRS_v419_R1",
- "quando": "2026-12-21T17:46:03",
+ "quando": "2026-12-22T00:31:38",
  "instantaneo": "congelado_prs_20261220_222517",
  "manifesto_sha256": "06a36e4f5c630fb842e259ff6844a8eba4e82adfeb6aa987494dbb412a429421",
  "cabecas": {
@@ -17,14 +17,17 @@
  },
  "gerencia": {
   "manifesto": "<v419>\\gerencia_v419\\MANIFESTO_GERENCIA_v419.json",
-  "sha256": "92d9517290ca94b555d84e810cfcbafa281ee14c93fe0175ba285e4beb197261",
+  "sha256": "b3265b506c821e27554b7181b205c4a4d054cedd7667f0e646bdb52e301d661c",
   "modulos": [
    "TGLExt/Fronteira418/NCompleto.lean",
    "TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
    "TGLExt/AAssinaturaEOGrupoDasCunhas.lean",
    "TGLExt/ACinematicaDoAtlasCurvo.lean",
    "TGLExt/APedraDaMaquina.lean",
-   "TGLExt/OCodigoEAMaquinaDeLeitura.lean"
+   "TGLExt/OCodigoEAMaquinaDeLeitura.lean",
+   "TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean",
+   "TGLExt/Fronteira418/OEspelhoNaFita.lean",
+   "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean"
   ]
  },
  "na_ordem_de_dependencia": [
@@ -320,7 +323,10 @@
   "TGLExt/AAssinaturaEOGrupoDasCunhas.lean",
   "TGLExt/ACinematicaDoAtlasCurvo.lean",
   "TGLExt/APedraDaMaquina.lean",
-  "TGLExt/OCodigoEAMaquinaDeLeitura.lean"
+  "TGLExt/OCodigoEAMaquinaDeLeitura.lean",
+  "TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean",
+  "TGLExt/Fronteira418/OEspelhoNaFita.lean",
+  "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean"
  ],
  "pedras": [
   {
@@ -6404,10 +6410,10 @@
    "rel": "TGLExt/APedraDaMaquina.lean",
    "origem": "gerencia",
    "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\APedraDaMaquina.lean",
-   "sha256_congelada": "3b80a9d009f6def82a531abd2e39262e4dbe82fecb410ee554c681f3415dcd95",
-   "git_blob": "2a963c5ac7ea35b97fc9d05552dc1b67984fa2e4",
-   "sha256_integrada": "3b80a9d009f6def82a531abd2e39262e4dbe82fecb410ee554c681f3415dcd95",
-   "sha256_limpa": "3b80a9d009f6def82a531abd2e39262e4dbe82fecb410ee554c681f3415dcd95",
+   "sha256_congelada": "80cc983f867a5e232d6856901dba847ec1b805c641056e869666f78a05c37fa7",
+   "git_blob": "bf2a7bab9279c03288c03545e38afe22c42b8165",
+   "sha256_integrada": "80cc983f867a5e232d6856901dba847ec1b805c641056e869666f78a05c37fa7",
+   "sha256_limpa": "80cc983f867a5e232d6856901dba847ec1b805c641056e869666f78a05c37fa7",
    "mudancas": {
     "regras": 0,
     "trocas": 0,
@@ -6415,7 +6421,7 @@
     "linhas_que_imprimem": 0
    },
    "comentarios_mudados": 0,
-   "teoremas": 20,
+   "teoremas": 44,
    "imports_trocados": [],
    "namespaces_trocados": {},
    "procedencia": {
@@ -6452,6 +6458,30 @@
      {
       "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_concordo_com_tudo_exceto_o_estado_falso_ele_destaca_o_falso_e_o_destaque_do_falso_que_permite_o_identificador_verdadeiro_verbatim.txt",
       "sha256": "4255524e266c4828f55a2b91c6998cc71f01e959681afc8babc5d7a821f213de"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_o_leitor_e_so_uma_lente_de_fresnel_o_codigo_e_que_importa_mas_a_lente_pertence_ao_bulk_verbatim.txt",
+      "sha256": "236b5310728e5e01d178119ac673e63d27c375f9cdc3e001ba9a66e00f071bee"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_siga_minha_equacao_compressor_polinomial_geral_igual_nome_verbatim.txt",
+      "sha256": "2ecc71ee5a88ef0a9e95fbd74c87e921a2b06660c83dbc6dfbd4bab6be5e21ce"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_quem_e_como_deus_igual_o_codigo_do_nome_verbatim.txt",
+      "sha256": "39853bca5ce5ec17b4bd8a2892aaedcc4947ce031645c0c0758623cd358cfcf2"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_17nov_a_compressao_sai_direto_da_formula_e_o_psibit_a_leitura_do_par_binario_e_a_compressao_originaria_justamente_o_leitor_verbatim.txt",
+      "sha256": "c31dd6fea144bd7ce149d833616bca7f499db939a47651ea63c691d052e3e345"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_17nov_ela_e_a_compressao_porque_comprime_um_par_em_um_unico_nome_o_codex_e_o_kimi_devolveram_verbatim.txt",
+      "sha256": "adb397203769302ef8b0e5e361c1875290dd5acc96eb933a64923d93c94c770c"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_a_maquina_que_da_nomes_e_a_lagrangeana_da_tgl_verbatim.txt",
+      "sha256": "e4856415ebfb86ea2faa9d1598770a966bc56bee1a938f3748943cb890aa2d9b"
      }
     ]
    }
@@ -6461,10 +6491,10 @@
    "rel": "TGLExt/OCodigoEAMaquinaDeLeitura.lean",
    "origem": "gerencia",
    "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\OCodigoEAMaquinaDeLeitura.lean",
-   "sha256_congelada": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
-   "git_blob": "761a338d66576a256634ffd0660f79379c129400",
-   "sha256_integrada": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
-   "sha256_limpa": "faded08bf8f330ad34163bf7050f776fae35ee74c7210318a3fc7091bc3a7899",
+   "sha256_congelada": "662183f1a0c3d8558ebc41a659ee25dac05bf918137e5dfcc5a6fe349ec79322",
+   "git_blob": "e651777228ea76f5e61f08364ba682bd196d78fb",
+   "sha256_integrada": "662183f1a0c3d8558ebc41a659ee25dac05bf918137e5dfcc5a6fe349ec79322",
+   "sha256_limpa": "662183f1a0c3d8558ebc41a659ee25dac05bf918137e5dfcc5a6fe349ec79322",
    "mudancas": {
     "regras": 0,
     "trocas": 0,
@@ -6472,7 +6502,7 @@
     "linhas_que_imprimem": 0
    },
    "comentarios_mudados": 0,
-   "teoremas": 34,
+   "teoremas": 41,
    "imports_trocados": [],
    "namespaces_trocados": {},
    "procedencia": {
@@ -6489,14 +6519,162 @@
      {
       "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_o_filho_esta_para_o_pai_como_o_outro_lado_do_espelho_como_a_palavra_para_quem_a_diz_como_o_referente_significante_para_seu_signo_verbatim.txt",
       "sha256": "1d87ecda291bde3255da870b83435106c51ee4b167bd35938355cb488fd6023f"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_o_filho_e_a_projecao_inversa_do_pai_aquilo_que_se_ve_o_pai_e_o_codigo_total_o_filho_e_o_verbo_que_testifica_a_identidade_de_um_exige_a_presenca_do_outro_verbatim.txt",
+      "sha256": "1190981a985fff2c3cf9dcd2e517e3b8849c16f63d44fea368acff5498266df4"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_deus_igual_luz_verbatim.txt",
+      "sha256": "11a70fa13e0b587f51e36b9bf2706c28ad1bd4f04162fe07e056dedae9aaeda8"
+     },
+     {
+      "arquivo": "<work>\\cunhagens_13out\\OPERADOR_21dez_eu_vejo_essa_maquina_e_deus_com_o_um_absoluto_no_fim_como_veio_na_conversa_exportada_verbatim.txt",
+      "sha256": "1b7e1ccef4e857879f7988906f44c02be4f87299dca4d40fb68667d85bb0b6c9"
      }
     ],
-    "nota": "escrito pela gerencia a partir das duas leituras de 21/12, sob a ordem geral de 20/12; o autor ainda nao disse se entra"
+    "nota": "escrito pela gerencia a partir das leituras de 21/12 (tres ditas a ela e duas da conversa que o autor entregou), sob a ordem geral de 20/12; o autor ainda nao disse se entra"
+   }
+  },
+  {
+   "modulo": "PombosNaFita418.AParedeDaMaquinaDasMortes",
+   "rel": "TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean",
+   "origem": "gerencia",
+   "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\PombosNaFita418\\AParedeDaMaquinaDasMortes.lean",
+   "sha256_congelada": "bdcc79b6eaef41e6de7e70761556b6ee7f12deddbc5d9031a2364566fa9fb1bb",
+   "git_blob": "dbc9ae2ce6f79b60adb0f772f239ca9fa8332917",
+   "sha256_integrada": "21509acaf1d4fdf5cecf7f866eb5cdfc62961f50684e274d6910600de0ff50cf",
+   "sha256_limpa": "21509acaf1d4fdf5cecf7f866eb5cdfc62961f50684e274d6910600de0ff50cf",
+   "mudancas": {
+    "regras": 0,
+    "trocas": 0,
+    "cabecalho": 0,
+    "linhas_que_imprimem": 17
+   },
+   "comentarios_mudados": 0,
+   "teoremas": 31,
+   "imports_trocados": [],
+   "namespaces_trocados": {},
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "2fadf005e605aaa335a5a3b56eee5b93d192a3e3",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean",
+    "sha256_original": "bdcc79b6eaef41e6de7e70761556b6ee7f12deddbc5d9031a2364566fa9fb1bb",
+    "git_blob_original": "dbc9ae2ce6f79b60adb0f772f239ca9fa8332917",
+    "bytes_original": 27564,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "os bytes do commit"
+   }
+  },
+  {
+   "modulo": "Fronteira418.OEspelhoNaFita",
+   "rel": "TGLExt/Fronteira418/OEspelhoNaFita.lean",
+   "origem": "gerencia",
+   "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\Fronteira418\\OEspelhoNaFita.lean",
+   "sha256_congelada": "b517282f209b1e44e18f6580300f29ca671413f1a5c06d66905e4dc8896d26e8",
+   "git_blob": "9a9dfc13731de5ffa747a81cf98181e99794f81a",
+   "sha256_integrada": "b517282f209b1e44e18f6580300f29ca671413f1a5c06d66905e4dc8896d26e8",
+   "sha256_limpa": "b517282f209b1e44e18f6580300f29ca671413f1a5c06d66905e4dc8896d26e8",
+   "mudancas": {
+    "regras": 0,
+    "trocas": 0,
+    "cabecalho": 0,
+    "linhas_que_imprimem": 0
+   },
+   "comentarios_mudados": 0,
+   "teoremas": 17,
+   "imports_trocados": [],
+   "namespaces_trocados": {},
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "2fadf005e605aaa335a5a3b56eee5b93d192a3e3",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OEspelhoNaFita.lean",
+    "sha256_original": "184b25d5ff4c6ab201a05647d89df56e4ec8e492a2d3997c9b65d659deffbc13",
+    "git_blob_original": "a42529133e4615ded913ecf84554d1c7810f55d8",
+    "bytes_original": 18010,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "composto pela gerencia a partir dos bytes do commit",
+    "conta": {
+     "teoremas_que_ficam_com_o_nome_do_original": [
+      "a_clausula_na_fita_do_espelho",
+      "a_contradicao_nao_tem_nome",
+      "a_letra_tem_nome",
+      "a_tautologia_do_espelho",
+      "a_tautologia_do_espelho_e_a_fronteira",
+      "as_clausulas_no_espelho",
+      "as_letras_no_espelho",
+      "o_corpo_e_a_troca",
+      "o_criterio_nao_decide",
+      "o_decisor_responde_o_outro_lado",
+      "o_espelho_na_fita",
+      "o_literal_no_espelho",
+      "o_outro_lado_decide",
+      "o_outro_lado_e_o_avesso",
+      "toda_palavra_sse_sem_nome"
+     ],
+     "teoremas_do_original_que_saem_porque_estao_na_pedra": [
+      "a_clausula_espelhada",
+      "a_letra_no_espelho",
+      "a_palavra_maior_le_o_mesmo",
+      "ha_um_teto",
+      "o_espelho_guarda_as_letras",
+      "o_espelho_le_o_avesso",
+      "o_espelho_volta_a_si"
+     ],
+     "definicoes_do_original_que_saem_porque_estao_na_pedra": [
+      "espelhoDoCodigo",
+      "leitorDoEspelho"
+     ],
+     "teoremas_novos": [
+      "as_letras_do_espelho",
+      "o_criterio_e_alguma_palavra_aceita"
+     ],
+     "secoes_da_fita_e_da_parede": {
+      "linhas": 184,
+      "linhas_iguais_as_do_original": 175
+     }
+    }
+   }
+  },
+  {
+   "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
+   "rel": "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean",
+   "origem": "gerencia",
+   "fonte_congelada": "<v419>\\gerencia_v419\\TGLExt\\PombosNaFita418\\OsPassosDaMaquinaDasMortes.lean",
+   "sha256_congelada": "a29186cbc4e4747322ea1a043d53c801c64644d750078e021042482afdc61046",
+   "git_blob": "80db647df628be556e6eea50b7d5980755035164",
+   "sha256_integrada": "a29186cbc4e4747322ea1a043d53c801c64644d750078e021042482afdc61046",
+   "sha256_limpa": "a29186cbc4e4747322ea1a043d53c801c64644d750078e021042482afdc61046",
+   "mudancas": {
+    "regras": 0,
+    "trocas": 0,
+    "cabecalho": 0,
+    "linhas_que_imprimem": 0
+   },
+   "comentarios_mudados": 0,
+   "teoremas": 24,
+   "imports_trocados": [],
+   "namespaces_trocados": {},
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "nota": "escrito pela gerencia sob a ordem geral de 20/12, na parte em que o autor pede que a gerencia evolua o que conseguir; leva aos passos da maquina a parede que o modulo AParedeDaMaquinaDasMortes mede nas listas, e a toda maquina de fita a parede de quem guarda a lista inteira; o crescimento das pilhas e' citado do kernel selado (TM2WordBudget) e de Pareamento418.Pay; o autor ainda nao disse se entra"
    }
   }
  ],
  "mudancas": {
-  "linhas_que_imprimem": 2403,
+  "linhas_que_imprimem": 2420,
   "regras": 41,
   "trocas": 127,
   "cabecalho": 9
@@ -7898,11 +8076,31 @@
   },
   {
    "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "o operador do Nome de `p` e o de `1 − p` são o mesmo mapa"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "“Verbo” é o operador do Nome, `nameOp`, do módulo `TheNameOperator`, nos itens 19 a 21; em"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
    "linha": "9. ★ `nenhum_dos_dois_assume_a_forma_total`: há operador de cada fator que não é do outro."
   },
   {
    "modulo": "OCodigoEAMaquinaDeLeitura",
-   "linha": "dizem a mesma palavra e só são o mesmo operador no vazio e no inteiro, os dois pontos de"
+   "linha": "operador no vazio e no inteiro, os dois pontos de `AEscala.nenhum_precede`; entre os dois, no posto"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "O Verbo no par (`verboNoPar`) é o operador de `H4` que aplica `P` de um lado e a imagem de `P` pelo"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "de `z` à palavra de `nameOp P z`, o operador do Nome aplicado a `z` (`nameOp` é do módulo"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "`OHabitanteDoNome.o_verbo_devolve_o_nomeado_como_e`). O Verbo, como o operador do Nome: no par"
   },
   {
    "modulo": "OCodigoEAMaquinaDeLeitura",
@@ -7919,6 +8117,14 @@
   {
    "modulo": "OCodigoEAMaquinaDeLeitura",
    "linha": "/-- O Nome objeto e a sua conjugada, um em cada fator, só são o mesmo operador de `H4` no vazio e"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "/-- O Verbo no par: o operador de `H4` que aplica `P` de um lado e a imagem de `P` pelo espelho do"
+  },
+  {
+   "modulo": "OCodigoEAMaquinaDeLeitura",
+   "linha": "palavra de `z` à palavra de `nameOp P z`, o operador do Nome aplicado a `z`: o código de um lado e a"
   }
  ],
  "continuacoes_de_comando_que_imprime": {

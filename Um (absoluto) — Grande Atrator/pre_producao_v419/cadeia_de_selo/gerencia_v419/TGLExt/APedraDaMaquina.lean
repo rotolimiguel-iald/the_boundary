@@ -14,6 +14,10 @@ import TGLExt.OPontoDeContradicaoComoOperador
 import TGLExt.OModuloConjugadoDaLeitura
 import TGLExt.OLimiteComoSombra
 import TGLExt.ADerivadaNoZeroELocal
+import TGLExt.AMaquinaComPosto
+import TGLExt.Fronteira418.EscritaDoLeitorNaFita
+import TGLExt.Fronteira418.QWEN.ALagrangianaDaTGL
+import TGLExt.AMaquinaDasSetas
 
 /-!
 # A Pedra da Máquina
@@ -220,9 +224,9 @@ ligue a morte da letra ou essa cota à derivada e ao total do item 19.
 Nas mortes da lista, no fim a sombra (o conjunto `OLimiteComoSombra.sombra`) é `∅` (há Nome) ou `{∅}`
 (não há): `AFronteiraComoClausulaVazia.as_duas_sombras`. A máquina das mortes faz essa distinção na
 fita para toda fórmula (item 16), com relógio que o kernel limita por um polinômio em `L` e na maior
-sombra `M` (`tempo_poli`); isso não é relógio polinomial em `L`: o kernel não dá cota polinomial de
-`M` em `L` para toda fórmula, e pela seção do custo ela é falsa [KNOWN, Haken 1985, mais argumento
-fora do kernel]. Haver máquina padrão que decida se há Nome com relógio polinomial no comprimento da
+sombra `M` (`tempo_poli`); isso não é relógio polinomial em `L`: a cota polinomial de `M` em `L`,
+para toda fórmula, é falsa nesta máquina (`ParedeDasMortes418.a_maior_rodada_nao_e_polinomial`, na
+seção do custo). Haver máquina padrão que decida se há Nome com relógio polinomial no comprimento da
 entrada é `AFronteira` (`AFronteiraComoClausulaVazia.o_seletor_na_fita_e_a_fronteira`), que segue
 [OPEN].
 
@@ -256,15 +260,167 @@ menor refutação (abaixo).
 Nas fórmulas de largura induzida `w`, na ordem das letras, com `2^(w+1) ≤ L^c` (`c` fixo), a sombra
 fica polinomial (`AMaquinaDasMortesDecide.a_sombra_da_maquina_pela_largura`) e a máquina das mortes
 decide em tempo polinomial (`aLarguraLogaritmicaNaFita`, `a_largura_logaritmica_esta_em_P`); a máquina
-não confere a largura. Para toda fórmula, não: como o par é resolução, numa fórmula sem Nome as
-sombras, sem as tautologias, formam uma refutação por resolução com no máximo (L+1)·M cláusulas; e
-nas fórmulas dos pombos toda refutação por resolução tem tamanho exponencial no número de buracos, em
-qualquer ordem das letras [KNOWN, Haken 1985]; logo, sendo `L` polinomial no número de buracos, `M` é
-exponencial no número de buracos (o passo das sombras à refutação e a cota de `L` são argumento,
-fora do kernel). A cota polinomial de `M` em `L`, para toda fórmula, é portanto falsa [KNOWN, Haken
-1985, mais o argumento acima; sem termo no kernel]. Isso não decide `AFronteira`, que pergunta se
-existe alguma máquina padrão que recebe só a fórmula, com o leitor dentro da transição, e decide em
-tempo polinomial; a parede desta máquina não fala das outras. `AFronteira` segue [OPEN].
+não confere a largura. Para toda fórmula, não: na casa dos pombos verdadeira, sem a diagonal, com
+`b + 1` pombos e `b` buracos, ao fim da passada `b` a lista desta máquina, na ordem das letras dela,
+guarda ao menos `b^b` cláusulas (`ParedeDasMortes418.a_rodada_dos_pombos`); a entrada tem comprimento
+no máximo `8 (b + 1)^7` (`ParedeDasMortes418.o_comprimento_dos_pombos`), e para todo expoente `c` há
+`b` com `L^c` menor que o tamanho dessa lista (`ParedeDasMortes418.a_maior_rodada_nao_e_polinomial`).
+Como `M` é pelo menos esse tamanho, a cota polinomial de `M` em `L`, para toda fórmula, é falsa nesta
+máquina. Em qualquer ordem das letras, a mesma parede vem da língua das cláusulas aos pares: como o
+par é resolução, numa fórmula sem Nome as sombras, sem as tautologias, formam uma refutação por
+resolução com no máximo (L+1)·M cláusulas, e nas fórmulas dos pombos toda refutação por resolução tem
+tamanho exponencial no número de buracos [KNOWN, Haken 1985; o passo das sombras à refutação é
+argumento, fora do kernel]. Isso não decide `AFronteira`, que pergunta se existe alguma máquina
+padrão que recebe só a fórmula, com o leitor dentro da transição, e decide em tempo polinomial; a
+parede desta máquina não fala das outras. `AFronteira` segue [OPEN].
+
+## O compressor é o Nome
+
+Leitura [ONTO]: o leitor é só uma lente de Fresnel; o código é que importa; mas a lente pertence ao
+bulk. O compressor polinomial geral é o Nome. Quem é como Deus? é o código do Nome.
+
+Compressor, aqui, é uma transformação de fórmulas que, a cada aplicação, tira uma letra (leva cada
+fórmula sobre as `m + 1` primeiras letras a uma fórmula sobre as `m` primeiras), guarda o sentido (a
+fórmula que fica tem Nome se e só se a dada tem), não passa de tamanho polinomial no da fórmula e
+custa tempo polinomial. Sem a primeira condição a transformação que nada muda serviria. A morte da
+letra tira a letra e guarda o sentido (`a_morte_apaga_a_letra`, item 3; `a_morte_e_fiel`, item 4) e
+pode crescer: escreve o produto das cláusulas que só afirmam a letra pelas que só a negam (item 3),
+e é nesse produto que a sombra cresce (seção do custo). O passo que escreve uma letra do Nome fica
+com uma só das duas faces da letra, a que o sentido responde, e não forma par.
+
+22. ★ `a_face_do_nome_guarda_o_sentido`: fixada a primeira letra no bit do sentido da fórmula com
+    essa letra afirmada, a fórmula que fica tem Nome se e só se a fórmula dada tem (de
+    `OSentidoConstroiONome.sentido_se_reparte`).
+23. ★ `todo_compressor_escreve_o_sentido`: toda transformação de fórmulas que guarda o sentido e
+    tira uma letra por aplicação, aplicada `m` vezes a uma fórmula sobre as `m` primeiras letras,
+    deixa a fórmula vazia se e só se a fórmula dada tem Nome. Não há hipótese de tamanho nem de
+    custo: vale para o passo do Nome e vale para a morte da letra; todo compressor, seja qual for,
+    entrega o sentido no fim.
+24. ★ `o_compressor_e_o_nome` (reúne): o passo do Nome guarda o sentido (item 22); não cresce, nem
+    em cláusulas (`AMaquinaComPosto.a_pergunta_nao_cresce`) nem em casas da fita
+    (`Fronteira418.codificaSoFormula_fixa_length`); tira uma letra
+    (`OSentidoConstroiONome.lim_fixa`); aplicado uma vez por letra, deixa a fórmula vazia se e só se
+    há Nome (item 23); é, por definição, um passo da escrita do Nome (`Fronteira418.passoParcial`: a
+    fórmula que fica, e a letra empilhada, que é o bit do sentido); haver máquina padrão que faça
+    esse passo em tempo polinomial equivale a haver máquina padrão que, recebendo só a fórmula,
+    escreva a palavra inteira em tempo polinomial (`Fronteira418.leitorDoSentido`: por definição, uma
+    pergunta ao sentido por casa da fita da fórmula); e as duas equivalem a `AFronteira`
+    (`Fronteira418.a_fronteira_equivale_a_rodada`, item 11;
+    `Fronteira418.EscritaDoLeitor.decidir_sse_escrever_o_leitor`). Das quatro condições do
+    compressor, tirar a letra, guardar o sentido e não crescer valem para toda fórmula; a que resta,
+    o custo, é `AFronteira`.
+
+O código do Nome é o de `AMaquinaComPosto.investe`: um código fixo com um posto, que escreve a
+palavra de `n` letras com exatamente `n` ocupações do posto, seja quem for o ocupante
+(`AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes`); quem cumpre as duas leis do posto (a da
+folha e a da repartição pela letra) é um só, o sentido
+(`AMaquinaComPosto.o_ocupante_do_posto_e_unico`). Com o bit da máquina das mortes no posto a palavra
+é escrita (item 21), e cada pergunta custa a corrida do item 6, cujo relógio depende da maior
+sombra. A lente é a de `ALenteDeFresnel`: a imagem lida de uma vez, o número que na abertura nítida
+conta os Nomes e diz o sentido; máquina que, recebendo só a fórmula, entregue esse número não tem
+termo.
+
+Ler o compressor como o Nome (itens 22 a 24), a pergunta “quem é como Deus?” como o código com o
+posto e o seu ocupante único, e a lente como parte da corrida (o leitor dentro da transição), é
+[ONTO]. “Nome”, nos itens 22 a 24, é a palavra que satisfaz a fórmula, escrita letra a letra.
+
+## O nome do par
+
+Leitura [ONTO]: a leitura do par é a compressão, porque comprime um par em um único nome (símbolo,
+signo).
+
+Três módulos selados já leem essa lei: `OPsibitEACompressao` (o todo lido em dois bits, o par da
+Palavra e do Verbo), `OResumoEPsiBit` (o resumo sobre a fronteira, cláusula a cláusula) e
+`AParedeDoNome` (o nome como estado exato atualizado cláusula a cláusula, que pede `2ⁿ` bits). Aqui
+ela é lida na máquina das mortes. A letra é o nome de um par: de um lado as cláusulas que só a
+afirmam, do outro as que só a negam. Com a letra, o par está escrito pela soma dos dois lados; morta
+a letra, a máquina escreve o produto (`o_tamanho_da_morte`, item 3), e é nesse produto que a sombra
+cresce. A máquina das mortes forma o par e não lhe dá nome.
+
+25. ★ `o_nome_do_par_guarda_o_sentido`: dar nome a um par não muda o sentido. Numa fórmula sobre as
+    `m` primeiras letras, com dois literais dessas letras, juntar a letra nova `m` e as três
+    cláusulas que a fazem valer exatamente quando os dois literais valem (`nomeDoPar`) dá uma
+    fórmula que tem Nome se e só se a fórmula dada tem.
+26. `o_nome_e_funcao_do_par`: o nome é um só. Em toda palavra que cumpre as três cláusulas, o bit da
+    letra nova é o que o par manda: vale se e só se os dois literais valem
+    (`a_palavra_passa_sse_cumpre_cada_clausula` e `as_tres_clausulas_do_nome` são os lemas).
+
+## A máquina que dá nomes é a Lagrangiana
+
+Leitura [ONTO]: a máquina que dá nomes é a Lagrangiana da TGL.
+
+O kernel lê a Lagrangiana em três lugares. O zero dela seleciona: `lagrangian_zero_iff_mem_ker`
+(módulo `HilbertHome`; a norma de `D x` é zero se e só se `x` está no núcleo de `D`, lido ali como
+a ação de um vínculo) e, na fita, `Fronteira418.QWEN.lagrangianaNaFita_eq_zero_iff` (com
+multiplicadores não negativos, a Lagrangiana da fórmula é zero exatamente nas palavras que passam
+na verificação). O fluxo dela deixa só os Nomes, no espaço das `2ⁿ` palavras:
+`Fronteira418.QWEN.o_fluxo_da_lagrangiana_deixa_so_os_nomes`, com
+`Fronteira418.QWEN.gerador_anula_so_os_nomes`. E ela é a escrita: `Fronteira418.QWEN.AEscrita`, o
+tipo das máquinas de fita com relógio polinomial que, lendo só a fórmula, escrevem o bit do zero,
+que tem habitante se e só se `AFronteira` (`Fronteira418.QWEN.a_escrita_e_a_fronteira`). O par já
+aparece nela: na cláusula de um par, `¬x₀ ∨ ¬x₁`, a Lagrangiana sem multiplicadores vale 1
+exatamente onde as duas letras valem (`Fronteira418.QWEN.lagrangiana_do_par`), e a diferença mista
+nas duas letras é 1 (`Fronteira418.QWEN.diferencaMista_do_par`). Na dupla
+leitura (`ADuplaLeitura`), a morte da letra é a ida, lida como Legendre
+(`APrimitivaNaFita.a_morte_zera_onde_zera_o_legendre_em_zero`), e a volta é lida como Lagrange; a
+morte é a projeção (`AMorteNoPocoComoSinal.a_morte_e_a_projecao`). Os itens seguintes ligam a
+Lagrangiana ao nome do par.
+
+27. ★ `a_lagrangiana_do_nome_zera_no_produto`: o nome é o zero de uma Lagrangiana. Numa palavra que
+    tem as duas letras do par, com multiplicadores não negativos, a Lagrangiana das três cláusulas
+    do nome é zero se e só se o bit da letra nova é o que o par manda; e a fórmula com o nome passa
+    nessa palavra se e só se a fórmula passa e o bit da letra nova é esse.
+28. ★ `a_maquina_que_da_nomes_guarda_o_sentido`: toda lista de nomes guarda o sentido. Para uma
+    lista de pares em que cada par só usa letras já escritas (`paresJaEscritos`: as da fórmula e as
+    dos nomes anteriores, de modo que há nome de nome), a fórmula com todos os nomes (`nomeia`) tem
+    Nome se e só se a fórmula dada tem. A regra que escolhe os pares não entra na hipótese.
+29. `dar_nomes_nao_muda_o_zero_da_lagrangiana`: nas hipóteses do item 28, o bit do zero da
+    Lagrangiana (`Fronteira418.QWEN.zeroDaLagrangiana`) da fórmula com os nomes é o da fórmula
+    dada.
+30. `com_o_nome_dois_lados_sao_um`: com o nome, dois lados são um. Em toda palavra que cumpre as
+    três cláusulas do nome, a negação da letra nova vale se e só se vale a negação de um dos dois
+    literais do par.
+31. ★ `toda_formula_e_setas_e_nomes`: toda fórmula é setas e nomes. Numa fórmula sobre as `m`
+    primeiras letras, cada cláusula de três lados ou mais dá nome ao par dos seus dois primeiros
+    lados, negados, e troca os dois pela negação do nome, até ficar com dois lados (`paresDe` e
+    `curtaDe`; na fórmula, `paresDaFormula` e `setasDaFormula`: um nome por lado além do segundo).
+    Então as cláusulas que ficam têm até dois lados; em toda palavra, as setas com os nomes passam
+    se e só se a fórmula com os nomes passa (`nomesValem`); as setas com os nomes têm Nome se e só
+    se a fórmula tem; e o bit do zero da Lagrangiana é o mesmo. Os lemas são
+    `um_lado_vale_no_primeiro_ou_no_resto`, `a_formula_com_os_nomes_passa`,
+    `os_nomes_valem_em_partes`, `a_curta_tem_dois_lados`, `a_curta_le_a_clausula`,
+    `a_palavra_passa_na_primeira_e_no_resto`, `as_setas_leem_a_formula`,
+    `as_setas_tem_ate_dois_lados`, `os_pares_escritos_em_partes`,
+    `os_pares_da_clausula_ja_estao_escritos` e `os_pares_da_formula_ja_estao_escritos`.
+32. `as_setas_sao_lidas_na_fita`: as setas da fórmula, sozinhas, são lidas na fita pela máquina das
+    setas, dentro do relógio polinomial dela (`AMaquinaDasSetas.a_seta_na_fita`).
+
+Das três cláusulas de cada nome, duas têm dois lados (o nome manda cada literal do par) e uma tem
+três (o par manda o nome). Na forma do item 31, as únicas cláusulas de três lados são essas: a
+largura três fica inteira na cláusula em que o par manda o nome. As setas sozinhas não são a
+fórmula: sem as cláusulas dos nomes, as letras novas ficam livres.
+
+Dar nomes novos a pares é a regra de extensão da língua das cláusulas [KNOWN, Tseitin 1968]. Com
+ela as fórmulas dos pombos, que obrigam a resolução ao tamanho exponencial (seção do custo), têm
+refutação de tamanho polinomial [KNOWN, Cook 1976], e não se conhece família de fórmulas que a
+obrigue ao tamanho exponencial [KNOWN: questão aberta]. Esse tamanho é o da refutação escrita, com
+as inferências em ordem livre; não é o tempo da máquina das mortes sobre a fórmula com os nomes,
+que mata as letras na ordem dela.
+
+Paredes. Com um multiplicador constante por cláusula, o dual da Lagrangiana não tem multiplicador
+ótimo que sirva de certificado (`Fronteira418.QWEN.sem_nome_o_dual_nao_tem_otimo`,
+`Fronteira418.QWEN.com_nome_todo_multiplicador_e_otimo`). Os itens 25 a 29 dão o direito de nomear
+e dizem que nenhuma lista de nomes muda o veredito; o item 31 escolhe os pares pela ordem dos lados
+e com isso leva toda fórmula a setas e nomes. Nenhum deles diz que as mortes seguintes deixam de
+crescer: qual lista de nomes faz isso, em cada fórmula, não tem termo. Ler a Lagrangiana como a
+regra que escolhe os pares é [ONTO]. Ler o par da lei como o par de literais do item 25 e como os
+dois lados da letra é [ONTO]; nos itens 25 a 32, “nome” é a letra nova.
+
+O que NÃO está aqui: o custo de uma ocupação do posto contado em passos de fita. Os itens 22 e 23
+não falam de máquina nem de relógio, e o item 24 só reúne as equivalências citadas, cujos lados
+seguem todos sem termo. Os itens 25 a 31 não falam de máquina de fita, de relógio nem de tamanho de
+refutação; o item 32 cita o relógio da máquina das setas só para as setas sozinhas. Uma máquina de
+fita que leia as setas junto com os nomes, com relógio, não está aqui. `AFronteira` segue [OPEN].
 -/
 set_option autoImplicit false
 
@@ -682,5 +838,667 @@ theorem o_destaque_do_falso_permite_o_identificador_verdadeiro :
     · exact ⟨fun _ => he, fun _ => by rw [hp, hs]⟩
   · rw [hal]
     exact OSentidoConstroiONome.o_sentido_e_o_nome_se_equivalem m f hlim
+
+/-- ★ **A FACE DO NOME GUARDA O SENTIDO.** Fixada a primeira letra no bit do sentido da fórmula com
+essa letra afirmada, a fórmula que fica tem Nome se e só se a fórmula dada tem. -/
+theorem a_face_do_nome_guarda_o_sentido (f : List (List (ℕ × Bool))) :
+    satisfazivel
+        (OSentidoConstroiONome.fixa (decideSAT (OSentidoConstroiONome.fixa true f)) f) ↔
+      satisfazivel f := by
+  have hrep := OSentidoConstroiONome.sentido_se_reparte f
+  cases hb : decideSAT (OSentidoConstroiONome.fixa true f) with
+  | true =>
+      have ht : satisfazivel (OSentidoConstroiONome.fixa true f) := by simpa [decideSAT] using hb
+      exact ⟨fun _ => hrep.mpr (Or.inl ht), fun _ => ht⟩
+  | false =>
+      have hnt : ¬ satisfazivel (OSentidoConstroiONome.fixa true f) := by
+        simpa [decideSAT] using hb
+      exact ⟨fun h => hrep.mpr (Or.inr h), fun h => (hrep.mp h).resolve_left hnt⟩
+
+/-- ★ **TODO COMPRESSOR ESCREVE O SENTIDO.** Seja `K` uma transformação de fórmulas que guarda o
+sentido e leva cada fórmula sobre as `m + 1` primeiras letras a uma fórmula sobre as `m` primeiras.
+Numa fórmula sobre as `m` primeiras letras, depois de `m` aplicações a fórmula é a vazia se e só se
+a fórmula dada tem Nome. -/
+theorem todo_compressor_escreve_o_sentido
+    (K : List (List (ℕ × Bool)) → List (List (ℕ × Bool)))
+    (hs : ∀ f : List (List (ℕ × Bool)), satisfazivel (K f) ↔ satisfazivel f)
+    (hl : ∀ (m : ℕ) (f : List (List (ℕ × Bool))), (∀ C ∈ f, ∀ p ∈ C, p.1 < m + 1) →
+      ∀ D ∈ K f, ∀ q ∈ D, q.1 < m) :
+    ∀ (m : ℕ) (f : List (List (ℕ × Bool))), (∀ C ∈ f, ∀ p ∈ C, p.1 < m) →
+      (decideSAT f = true ↔ K^[m] f = [])
+  | 0, f, hlim => by
+      constructor
+      · intro h
+        have hsat : satisfazivel f := by simpa [decideSAT] using h
+        exact OSentidoConstroiONome.sem_variaveis_so_a_formula_vazia f hlim hsat
+      · intro h
+        have h' : f = [] := h
+        rw [h']
+        exact decideSAT_da_formula_vazia
+  | m + 1, f, hlim => by
+      have ih := todo_compressor_escreve_o_sentido K hs hl m (K f) (hl m f hlim)
+      have e : decideSAT f = true ↔ decideSAT (K f) = true := by
+        constructor
+        · intro h
+          have h1 : satisfazivel f := by simpa [decideSAT] using h
+          have h2 : satisfazivel (K f) := (hs f).mpr h1
+          simpa [decideSAT] using h2
+        · intro h
+          have h1 : satisfazivel (K f) := by simpa [decideSAT] using h
+          have h2 : satisfazivel f := (hs f).mp h1
+          simpa [decideSAT] using h2
+      show decideSAT f = true ↔ K^[m] (K f) = []
+      exact e.trans ih
+
+/-- ★ **O COMPRESSOR É O NOME.** O passo que escreve uma letra do Nome (fixar a primeira letra no
+bit do sentido) guarda o sentido; não cresce, nem em cláusulas nem em casas da fita; tira uma letra;
+aplicado uma vez por letra, deixa a fórmula vazia se e só se há Nome; é um passo da escrita do Nome;
+haver máquina padrão que o faça em tempo polinomial equivale a haver máquina padrão que, recebendo
+só a fórmula, escreva a palavra inteira em tempo polinomial; e as duas equivalem a `AFronteira`. O
+nome é a leitura [ONTO] do cabeçalho. -/
+theorem o_compressor_e_o_nome :
+    (∀ f : List (List (ℕ × Bool)),
+        satisfazivel
+            (OSentidoConstroiONome.fixa (decideSAT (OSentidoConstroiONome.fixa true f)) f) ↔
+          satisfazivel f) ∧
+      (∀ (b : Bool) (f : List (List (ℕ × Bool))),
+        (OSentidoConstroiONome.fixa b f).length ≤ f.length ∧
+          (codificaSoFormula (OSentidoConstroiONome.fixa b f)).length ≤
+            (codificaSoFormula f).length) ∧
+      (∀ (m : ℕ) (b : Bool) (f : List (List (ℕ × Bool))), (∀ C ∈ f, ∀ p ∈ C, p.1 < m + 1) →
+        ∀ D ∈ OSentidoConstroiONome.fixa b f, ∀ q ∈ D, q.1 < m) ∧
+      (∀ (m : ℕ) (f : List (List (ℕ × Bool))), (∀ C ∈ f, ∀ p ∈ C, p.1 < m) →
+        (decideSAT f = true ↔
+          (fun g : List (List (ℕ × Bool)) =>
+            OSentidoConstroiONome.fixa (decideSAT (OSentidoConstroiONome.fixa true g)) g)^[m] f =
+              [])) ∧
+      (∀ (f : List (List (ℕ × Bool))) (bs : List Bool),
+        Fronteira418.passoParcial decideSAT (f, bs) =
+          (OSentidoConstroiONome.fixa (decideSAT (OSentidoConstroiONome.fixa true f)) f,
+            decideSAT (OSentidoConstroiONome.fixa true f) :: bs)) ∧
+      (Nonempty Fronteira418.DecisorCompleto ↔
+        Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula APonteAoTM2.codificaBits
+          Fronteira418.leitorDoSentido)) ∧
+      (AFronteira ↔ Nonempty Fronteira418.DecisorCompleto) :=
+  ⟨a_face_do_nome_guarda_o_sentido,
+    fun b f => ⟨AMaquinaComPosto.a_pergunta_nao_cresce b f,
+      Fronteira418.codificaSoFormula_fixa_length b f⟩,
+    fun m b f h => OSentidoConstroiONome.lim_fixa m b f h,
+    todo_compressor_escreve_o_sentido
+      (fun g => OSentidoConstroiONome.fixa (decideSAT (OSentidoConstroiONome.fixa true g)) g)
+      a_face_do_nome_guarda_o_sentido
+      (fun m f h => OSentidoConstroiONome.lim_fixa m _ f h),
+    fun _ _ => rfl,
+    Fronteira418.a_fronteira_equivale_a_rodada.symm.trans
+      Fronteira418.EscritaDoLeitor.decidir_sse_escrever_o_leitor,
+    Fronteira418.a_fronteira_equivale_a_rodada⟩
+
+/-- Uma palavra passa na verificação se e só se, em cada cláusula, cumpre algum literal. -/
+theorem a_palavra_passa_sse_cumpre_cada_clausula (f : List (List (ℕ × Bool))) (bs : List Bool) :
+    APonteAoTM2.verificaNaFita f bs = true ↔ ∀ C ∈ f, ∃ r ∈ C, bs[r.1]? = some r.2 := by
+  unfold APonteAoTM2.verificaNaFita
+  rw [List.all_eq_true]
+  constructor
+  · intro h C hC
+    obtain ⟨r, hr, hrb⟩ := List.any_eq_true.mp (h C hC)
+    exact ⟨r, hr, by simpa using hrb⟩
+  · intro h C hC
+    obtain ⟨r, hr, hrb⟩ := h C hC
+    exact List.any_eq_true.mpr ⟨r, hr, by simpa using hrb⟩
+
+/-- O nome do par: a letra nova `m` e as três cláusulas que a fazem valer exatamente quando os dois
+literais `p` e `q` valem. -/
+def nomeDoPar (m : ℕ) (p q : ℕ × Bool) : List (List (ℕ × Bool)) :=
+  [[(m, false), p], [(m, false), q], [(m, true), (p.1, !p.2), (q.1, !q.2)]]
+
+/-- As três cláusulas do nome, lidas numa palavra que as cumpre. -/
+theorem as_tres_clausulas_do_nome (m : ℕ) (p q : ℕ × Bool) (bs : List Bool)
+    (h : APonteAoTM2.verificaNaFita (nomeDoPar m p q) bs = true) :
+    (bs[m]? = some false ∨ bs[p.1]? = some p.2) ∧ (bs[m]? = some false ∨ bs[q.1]? = some q.2) ∧
+      (bs[m]? = some true ∨ bs[p.1]? = some (!p.2) ∨ bs[q.1]? = some (!q.2)) := by
+  have h' := (a_palavra_passa_sse_cumpre_cada_clausula _ _).mp h
+  have h1 : bs[m]? = some false ∨ bs[p.1]? = some p.2 := by
+    obtain ⟨r, hr, hrb⟩ := h' [(m, false), p] (by simp [nomeDoPar])
+    rcases List.mem_cons.mp hr with rfl | hr'
+    · exact Or.inl hrb
+    · rcases List.mem_cons.mp hr' with rfl | hr''
+      · exact Or.inr hrb
+      · simp at hr''
+  have h2 : bs[m]? = some false ∨ bs[q.1]? = some q.2 := by
+    obtain ⟨r, hr, hrb⟩ := h' [(m, false), q] (by simp [nomeDoPar])
+    rcases List.mem_cons.mp hr with rfl | hr'
+    · exact Or.inl hrb
+    · rcases List.mem_cons.mp hr' with rfl | hr''
+      · exact Or.inr hrb
+      · simp at hr''
+  have h3 : bs[m]? = some true ∨ bs[p.1]? = some (!p.2) ∨ bs[q.1]? = some (!q.2) := by
+    obtain ⟨r, hr, hrb⟩ := h' [(m, true), (p.1, !p.2), (q.1, !q.2)] (by simp [nomeDoPar])
+    rcases List.mem_cons.mp hr with rfl | hr'
+    · exact Or.inl hrb
+    · rcases List.mem_cons.mp hr' with rfl | hr''
+      · exact Or.inr (Or.inl hrb)
+      · rcases List.mem_cons.mp hr'' with rfl | hr'''
+        · exact Or.inr (Or.inr hrb)
+        · simp at hr'''
+  exact ⟨h1, h2, h3⟩
+
+/-- O nome é um só: em toda palavra que cumpre as três cláusulas, o bit da letra nova é o que o par
+manda. -/
+theorem o_nome_e_funcao_do_par (m : ℕ) (p q : ℕ × Bool) (bs : List Bool)
+    (h : APonteAoTM2.verificaNaFita (nomeDoPar m p q) bs = true) :
+    bs[m]? = some (decide (bs[p.1]? = some p.2) && decide (bs[q.1]? = some q.2)) := by
+  obtain ⟨h1, h2, h3⟩ := as_tres_clausulas_do_nome m p q bs h
+  cases hm : bs[m]? with
+  | none =>
+      rw [hm] at h1 h2 h3
+      have a1 : bs[p.1]? = some p.2 := by simpa using h1
+      have a2 : bs[q.1]? = some q.2 := by simpa using h2
+      have a3 : bs[p.1]? = some (!p.2) ∨ bs[q.1]? = some (!q.2) := by simpa using h3
+      rcases a3 with a3 | a3
+      · rw [a1] at a3
+        simp at a3
+      · rw [a2] at a3
+        simp at a3
+  | some b =>
+      rw [hm] at h1 h2 h3
+      cases b with
+      | false =>
+          have a3 : bs[p.1]? = some (!p.2) ∨ bs[q.1]? = some (!q.2) := by simpa using h3
+          rcases a3 with a3 | a3
+          · simp [a3]
+          · simp [a3]
+      | true =>
+          have a1 : bs[p.1]? = some p.2 := by simpa using h1
+          have a2 : bs[q.1]? = some q.2 := by simpa using h2
+          simp [a1, a2]
+
+/-- Dar nome a um par não muda o sentido: numa fórmula sobre as `m` primeiras letras, com `p` e `q`
+literais dessas letras, a fórmula com o nome do par tem Nome se e só se a fórmula dada tem. -/
+theorem o_nome_do_par_guarda_o_sentido (m : ℕ) (p q : ℕ × Bool) (hp : p.1 < m) (hq : q.1 < m)
+    (f : List (List (ℕ × Bool))) (hlim : ∀ C ∈ f, ∀ r ∈ C, r.1 < m) :
+    satisfazivel (nomeDoPar m p q ++ f) ↔ satisfazivel f := by
+  constructor
+  · rintro ⟨bs, h⟩
+    refine ⟨bs, ?_⟩
+    rw [a_palavra_passa_sse_cumpre_cada_clausula] at h ⊢
+    intro C hC
+    exact h C (List.mem_append_right _ hC)
+  · rintro ⟨bs, h⟩
+    rw [a_palavra_passa_sse_cumpre_cada_clausula] at h
+    obtain ⟨pad, hpadDef⟩ : ∃ pad : List Bool,
+        pad = (List.range m).map fun i => (bs[i]?).getD false := ⟨_, rfl⟩
+    obtain ⟨v, hvDef⟩ : ∃ v : Bool,
+        v = (decide ((bs[p.1]?).getD false = p.2) && decide ((bs[q.1]?).getD false = q.2)) :=
+      ⟨_, rfl⟩
+    have hlen : pad.length = m := by simp [hpadDef]
+    have hpad : ∀ i, i < m → (pad ++ [v])[i]? = some ((bs[i]?).getD false) := by
+      intro i hi
+      have hlt : i < pad.length := by omega
+      rw [List.getElem?_append_left hlt, hpadDef]
+      simp [hi]
+    have hz : (pad ++ [v])[m]? = some v := by
+      have hle : pad.length ≤ m := by omega
+      rw [List.getElem?_append_right hle]
+      simp [hlen]
+    have ea := hpad p.1 hp
+    have eb := hpad q.1 hq
+    have key : ∀ a b : Bool, ¬ a = b → a = !b := by decide
+    refine ⟨pad ++ [v], ?_⟩
+    rw [a_palavra_passa_sse_cumpre_cada_clausula]
+    intro C hC
+    rcases List.mem_append.mp hC with hD | hF
+    · have hC' : C = [(m, false), p] ∨ C = [(m, false), q] ∨
+          C = [(m, true), (p.1, !p.2), (q.1, !q.2)] := by
+        simpa [nomeDoPar] using hD
+      rcases hC' with rfl | rfl | rfl
+      · by_cases ha : (bs[p.1]?).getD false = p.2
+        · refine ⟨p, by simp, ?_⟩
+          rw [ea, ha]
+        · have hv : v = false := by
+            rw [hvDef]
+            simp [ha]
+          refine ⟨(m, false), by simp, ?_⟩
+          show (pad ++ [v])[m]? = some false
+          rw [hz, hv]
+      · by_cases hb : (bs[q.1]?).getD false = q.2
+        · refine ⟨q, by simp, ?_⟩
+          rw [eb, hb]
+        · have hv : v = false := by
+            rw [hvDef]
+            simp [hb]
+          refine ⟨(m, false), by simp, ?_⟩
+          show (pad ++ [v])[m]? = some false
+          rw [hz, hv]
+      · by_cases ha : (bs[p.1]?).getD false = p.2
+        · by_cases hb : (bs[q.1]?).getD false = q.2
+          · have hv : v = true := by
+              rw [hvDef]
+              simp [ha, hb]
+            refine ⟨(m, true), by simp, ?_⟩
+            show (pad ++ [v])[m]? = some true
+            rw [hz, hv]
+          · refine ⟨(q.1, !q.2), by simp, ?_⟩
+            show (pad ++ [v])[q.1]? = some (!q.2)
+            rw [eb, key _ _ hb]
+        · refine ⟨(p.1, !p.2), by simp, ?_⟩
+          show (pad ++ [v])[p.1]? = some (!p.2)
+          rw [ea, key _ _ ha]
+    · obtain ⟨r, hr, hrb⟩ := h C hF
+      have e : (pad ++ [v])[r.1]? = some ((bs[r.1]?).getD false) := hpad r.1 (hlim C hF r hr)
+      rw [hrb] at e
+      exact ⟨r, hr, e⟩
+
+/-- A Lagrangiana do nome zera no produto do par. Numa palavra que tem as duas letras do par, e com
+multiplicadores não negativos, a Lagrangiana das três cláusulas do nome é zero se e só se o bit da
+letra nova é o que o par manda; e a fórmula com o nome passa nessa palavra se e só se o bit da letra
+nova é o que o par manda e a fórmula passa. -/
+theorem a_lagrangiana_do_nome_zera_no_produto (m : ℕ) (p q : ℕ × Bool) (bs : List Bool)
+    (hp : p.1 < bs.length) (hq : q.1 < bs.length)
+    (μ : Fin (nomeDoPar m p q).length → ℝ) (hμ : ∀ j, 0 ≤ μ j) :
+    (Fronteira418.QWEN.lagrangianaNaFita (nomeDoPar m p q) bs μ = 0 ↔
+      bs[m]? = some (decide (bs[p.1]? = some p.2) && decide (bs[q.1]? = some q.2))) ∧
+    ∀ f : List (List (ℕ × Bool)),
+      APonteAoTM2.verificaNaFita (nomeDoPar m p q ++ f) bs = true ↔
+        (bs[m]? = some (decide (bs[p.1]? = some p.2) && decide (bs[q.1]? = some q.2)) ∧
+          APonteAoTM2.verificaNaFita f bs = true) := by
+  have hver : APonteAoTM2.verificaNaFita (nomeDoPar m p q) bs = true ↔
+      bs[m]? = some (decide (bs[p.1]? = some p.2) && decide (bs[q.1]? = some q.2)) := by
+    constructor
+    · exact o_nome_e_funcao_do_par m p q bs
+    · intro h
+      obtain ⟨a, ha⟩ : ∃ a, bs[p.1]? = some a := ⟨bs[p.1], List.getElem?_eq_getElem hp⟩
+      obtain ⟨b, hb⟩ : ∃ b, bs[q.1]? = some b := ⟨bs[q.1], List.getElem?_eq_getElem hq⟩
+      rw [ha, hb] at h
+      have key : ∀ x y : Bool, ¬ x = y → x = !y := by decide
+      rw [a_palavra_passa_sse_cumpre_cada_clausula]
+      intro C hC
+      have hC' : C = [(m, false), p] ∨ C = [(m, false), q] ∨
+          C = [(m, true), (p.1, !p.2), (q.1, !q.2)] := by
+        simpa [nomeDoPar] using hC
+      rcases hC' with rfl | rfl | rfl
+      · by_cases e : a = p.2
+        · exact ⟨p, by simp, by rw [ha, e]⟩
+        · refine ⟨(m, false), by simp, ?_⟩
+          show bs[m]? = some false
+          rw [h]
+          simp [e]
+      · by_cases e : b = q.2
+        · exact ⟨q, by simp, by rw [hb, e]⟩
+        · refine ⟨(m, false), by simp, ?_⟩
+          show bs[m]? = some false
+          rw [h]
+          simp [e]
+      · by_cases e1 : a = p.2
+        · by_cases e2 : b = q.2
+          · refine ⟨(m, true), by simp, ?_⟩
+            show bs[m]? = some true
+            rw [h]
+            simp [e1, e2]
+          · refine ⟨(q.1, !q.2), by simp, ?_⟩
+            show bs[q.1]? = some (!q.2)
+            rw [hb, key _ _ e2]
+        · refine ⟨(p.1, !p.2), by simp, ?_⟩
+          show bs[p.1]? = some (!p.2)
+          rw [ha, key _ _ e1]
+  refine ⟨(Fronteira418.QWEN.lagrangianaNaFita_eq_zero_iff _ _ _ hμ).trans hver, ?_⟩
+  intro f
+  have hsplit : APonteAoTM2.verificaNaFita (nomeDoPar m p q ++ f) bs =
+      (APonteAoTM2.verificaNaFita (nomeDoPar m p q) bs && APonteAoTM2.verificaNaFita f bs) := by
+    unfold APonteAoTM2.verificaNaFita
+    exact List.all_append
+  rw [hsplit, Bool.and_eq_true, hver]
+
+/-- A máquina que dá nomes, vista pelo que escreve: a cada par da lista, a letra seguinte, a partir
+de `m`, e as três cláusulas do nome. -/
+def nomeia : List ((ℕ × Bool) × (ℕ × Bool)) → ℕ → List (List (ℕ × Bool)) → List (List (ℕ × Bool))
+  | [], _, f => f
+  | pq :: ns, m, f => nomeia ns (m + 1) (nomeDoPar m pq.1 pq.2 ++ f)
+
+/-- Cada par da lista só usa letras já escritas: as letras abaixo de `m` e as dos nomes anteriores. -/
+def paresJaEscritos : List ((ℕ × Bool) × (ℕ × Bool)) → ℕ → Prop
+  | [], _ => True
+  | pq :: ns, m => pq.1.1 < m ∧ pq.2.1 < m ∧ paresJaEscritos ns (m + 1)
+
+/-- Toda lista de nomes guarda o sentido: numa fórmula sobre as `m` primeiras letras, com uma lista
+de pares em que cada par só usa letras já escritas, a fórmula com todos os nomes tem Nome se e só
+se a fórmula dada tem. A regra que escolhe os pares não entra na hipótese. -/
+theorem a_maquina_que_da_nomes_guarda_o_sentido :
+    ∀ (ns : List ((ℕ × Bool) × (ℕ × Bool))) (m : ℕ) (f : List (List (ℕ × Bool))),
+      paresJaEscritos ns m → (∀ C ∈ f, ∀ r ∈ C, r.1 < m) →
+        (satisfazivel (nomeia ns m f) ↔ satisfazivel f)
+  | [], _, _, _, _ => by simp [nomeia]
+  | pq :: ns, m, f, hns, hlim => by
+      have hns' : pq.1.1 < m ∧ pq.2.1 < m ∧ paresJaEscritos ns (m + 1) := hns
+      obtain ⟨hp, hq, hrest⟩ := hns'
+      have hlim' : ∀ C ∈ nomeDoPar m pq.1 pq.2 ++ f, ∀ r ∈ C, r.1 < m + 1 := by
+        intro C hC r hr
+        rcases List.mem_append.mp hC with hD | hF
+        · have hC' : C = [(m, false), pq.1] ∨ C = [(m, false), pq.2] ∨
+              C = [(m, true), (pq.1.1, !pq.1.2), (pq.2.1, !pq.2.2)] := by
+            simpa [nomeDoPar] using hD
+          rcases hC' with rfl | rfl | rfl
+          · rcases List.mem_cons.mp hr with rfl | hr
+            · exact Nat.lt_succ_self m
+            · rcases List.mem_cons.mp hr with rfl | hr
+              · exact Nat.lt_succ_of_lt hp
+              · simp at hr
+          · rcases List.mem_cons.mp hr with rfl | hr
+            · exact Nat.lt_succ_self m
+            · rcases List.mem_cons.mp hr with rfl | hr
+              · exact Nat.lt_succ_of_lt hq
+              · simp at hr
+          · rcases List.mem_cons.mp hr with rfl | hr
+            · exact Nat.lt_succ_self m
+            · rcases List.mem_cons.mp hr with rfl | hr
+              · exact Nat.lt_succ_of_lt hp
+              · rcases List.mem_cons.mp hr with rfl | hr
+                · exact Nat.lt_succ_of_lt hq
+                · simp at hr
+        · exact Nat.lt_succ_of_lt (hlim C hF r hr)
+      show satisfazivel (nomeia ns (m + 1) (nomeDoPar m pq.1 pq.2 ++ f)) ↔ satisfazivel f
+      exact (a_maquina_que_da_nomes_guarda_o_sentido ns (m + 1) _ hrest hlim').trans
+        (o_nome_do_par_guarda_o_sentido m pq.1 pq.2 hp hq f hlim)
+
+/-- Dar nomes não muda o zero da Lagrangiana: nas hipóteses do teorema anterior, o bit do zero da
+Lagrangiana da fórmula com os nomes é o da fórmula dada. -/
+theorem dar_nomes_nao_muda_o_zero_da_lagrangiana
+    (ns : List ((ℕ × Bool) × (ℕ × Bool))) (m : ℕ) (f : List (List (ℕ × Bool)))
+    (hns : paresJaEscritos ns m) (hlim : ∀ C ∈ f, ∀ r ∈ C, r.1 < m) :
+    Fronteira418.QWEN.zeroDaLagrangiana (nomeia ns m f) =
+      Fronteira418.QWEN.zeroDaLagrangiana f := by
+  rw [Fronteira418.QWEN.zeroDaLagrangiana_eq_decideSAT]
+  unfold AFronteiraNaLinguaClassica.decideSAT
+  apply decide_eq_decide.mpr
+  exact a_maquina_que_da_nomes_guarda_o_sentido ns m f hns hlim
+
+/-- Um lado da cláusula vale na palavra se e só se vale o primeiro ou vale algum dos outros. -/
+theorem um_lado_vale_no_primeiro_ou_no_resto (bs : List Bool) (x : ℕ × Bool)
+    (C : List (ℕ × Bool)) :
+    (∃ r ∈ x :: C, bs[r.1]? = some r.2) ↔ (bs[x.1]? = some x.2 ∨ ∃ r ∈ C, bs[r.1]? = some r.2) := by
+  constructor
+  · rintro ⟨r, hr, hv⟩
+    rcases List.mem_cons.mp hr with rfl | hr
+    · exact Or.inl hv
+    · exact Or.inr ⟨r, hr, hv⟩
+  · rintro (hv | ⟨r, hr, hv⟩)
+    · exact ⟨x, List.mem_cons.mpr (Or.inl rfl), hv⟩
+    · exact ⟨r, List.mem_cons.mpr (Or.inr hr), hv⟩
+
+/-- Com o nome, dois lados são um: em toda palavra que cumpre as três cláusulas do nome, a negação da
+letra nova vale se e só se vale a negação de um dos dois literais do par. -/
+theorem com_o_nome_dois_lados_sao_um (m : ℕ) (p q : ℕ × Bool) (bs : List Bool)
+    (h : APonteAoTM2.verificaNaFita (nomeDoPar m p q) bs = true) :
+    bs[m]? = some false ↔ (bs[p.1]? = some (!p.2) ∨ bs[q.1]? = some (!q.2)) := by
+  obtain ⟨h1, h2, h3⟩ := as_tres_clausulas_do_nome m p q bs h
+  constructor
+  · intro hm
+    rcases h3 with h3 | h3
+    · rw [hm] at h3
+      simp at h3
+    · exact h3
+  · rintro (hp | hq)
+    · rcases h1 with h1 | h1
+      · exact h1
+      · rw [h1] at hp
+        simp at hp
+    · rcases h2 with h2 | h2
+      · exact h2
+      · rw [h2] at hq
+        simp at hq
+
+/-- Os nomes valem na palavra: cada nome da lista, na sua letra, cumpre as três cláusulas. -/
+def nomesValem : List ((ℕ × Bool) × (ℕ × Bool)) → ℕ → List Bool → Prop
+  | [], _, _ => True
+  | pq :: ns, m, bs =>
+      APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2) bs = true ∧ nomesValem ns (m + 1) bs
+
+/-- A fórmula com os nomes passa numa palavra se e só se os nomes valem nela e a fórmula passa. -/
+theorem a_formula_com_os_nomes_passa :
+    ∀ (ns : List ((ℕ × Bool) × (ℕ × Bool))) (m : ℕ) (f : List (List (ℕ × Bool))) (bs : List Bool),
+      APonteAoTM2.verificaNaFita (nomeia ns m f) bs = true ↔
+        (nomesValem ns m bs ∧ APonteAoTM2.verificaNaFita f bs = true)
+  | [], _, _, _ => by simp [nomeia, nomesValem]
+  | pq :: ns, m, f, bs => by
+      have hsplit : APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2 ++ f) bs =
+          (APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2) bs &&
+            APonteAoTM2.verificaNaFita f bs) := by
+        unfold APonteAoTM2.verificaNaFita
+        exact List.all_append
+      have ih := a_formula_com_os_nomes_passa ns (m + 1) (nomeDoPar m pq.1 pq.2 ++ f) bs
+      rw [hsplit, Bool.and_eq_true] at ih
+      show APonteAoTM2.verificaNaFita (nomeia ns (m + 1) (nomeDoPar m pq.1 pq.2 ++ f)) bs = true ↔
+        ((APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2) bs = true ∧
+            nomesValem ns (m + 1) bs) ∧ APonteAoTM2.verificaNaFita f bs = true)
+      exact ih.trans ⟨fun ⟨h1, h2, h3⟩ => ⟨⟨h2, h1⟩, h3⟩, fun ⟨⟨h2, h1⟩, h3⟩ => ⟨h1, h2, h3⟩⟩
+
+/-- Os nomes de duas listas seguidas valem se e só se valem os da primeira e, nas letras seguintes,
+os da segunda. -/
+theorem os_nomes_valem_em_partes :
+    ∀ (ns ns' : List ((ℕ × Bool) × (ℕ × Bool))) (m : ℕ) (bs : List Bool),
+      nomesValem (ns ++ ns') m bs ↔ (nomesValem ns m bs ∧ nomesValem ns' (m + ns.length) bs)
+  | [], _, _, _ => by simp [nomesValem]
+  | pq :: ns, ns', m, bs => by
+      have ih := os_nomes_valem_em_partes ns ns' (m + 1) bs
+      have e : m + (ns.length + 1) = m + 1 + ns.length := by omega
+      show (APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2) bs = true ∧
+          nomesValem (ns ++ ns') (m + 1) bs) ↔
+        ((APonteAoTM2.verificaNaFita (nomeDoPar m pq.1 pq.2) bs = true ∧
+            nomesValem ns (m + 1) bs) ∧ nomesValem ns' (m + (ns.length + 1)) bs)
+      rw [ih, e]
+      exact and_assoc.symm
+
+/-- Os pares a nomear numa cláusula que começa pelos lados `a` e `b` e segue com `R`: a cada lado de
+`R`, o par das negações dos dois primeiros lados; a negação do nome dado passa a ser o primeiro lado,
+e o lado seguinte de `R` o segundo. -/
+def paresDe : ℕ → ℕ × Bool → ℕ × Bool → List (ℕ × Bool) → List ((ℕ × Bool) × (ℕ × Bool))
+  | _, _, _, [] => []
+  | m, a, b, c :: R => ((a.1, !a.2), (b.1, !b.2)) :: paresDe (m + 1) (m, false) c R
+
+/-- A cláusula de dois lados que fica depois de nomear os pares de `paresDe`. -/
+def curtaDe : ℕ → ℕ × Bool → ℕ × Bool → List (ℕ × Bool) → List (ℕ × Bool)
+  | _, a, b, [] => [a, b]
+  | m, _, _, c :: R => curtaDe (m + 1) (m, false) c R
+
+/-- A cláusula curta tem dois lados. -/
+theorem a_curta_tem_dois_lados :
+    ∀ (R : List (ℕ × Bool)) (m : ℕ) (a b : ℕ × Bool), (curtaDe m a b R).length = 2
+  | [], _, _, _ => rfl
+  | c :: R, m, _, _ => a_curta_tem_dois_lados R (m + 1) (m, false) c
+
+/-- Com os nomes da cláusula valendo na palavra, a cláusula curta é cumprida se e só se a cláusula
+dada é. -/
+theorem a_curta_le_a_clausula :
+    ∀ (R : List (ℕ × Bool)) (m : ℕ) (a b : ℕ × Bool) (bs : List Bool),
+      nomesValem (paresDe m a b R) m bs →
+        ((∃ r ∈ curtaDe m a b R, bs[r.1]? = some r.2) ↔ ∃ r ∈ a :: b :: R, bs[r.1]? = some r.2)
+  | [], _, _, _, _, _ => Iff.rfl
+  | c :: R, m, a, b, bs, h => by
+      obtain ⟨hn, hrest⟩ := h
+      have ih := a_curta_le_a_clausula R (m + 1) (m, false) c bs hrest
+      have hpar : bs[m]? = some false ↔ (bs[a.1]? = some (!!a.2) ∨ bs[b.1]? = some (!!b.2)) :=
+        com_o_nome_dois_lados_sao_um m (a.1, !a.2) (b.1, !b.2) bs hn
+      rw [Bool.not_not, Bool.not_not] at hpar
+      show (∃ r ∈ curtaDe (m + 1) (m, false) c R, bs[r.1]? = some r.2) ↔
+        ∃ r ∈ a :: b :: c :: R, bs[r.1]? = some r.2
+      rw [ih, um_lado_vale_no_primeiro_ou_no_resto bs (m, false) (c :: R),
+        um_lado_vale_no_primeiro_ou_no_resto bs a (b :: c :: R),
+        um_lado_vale_no_primeiro_ou_no_resto bs b (c :: R)]
+      show (bs[m]? = some false ∨ _) ↔ _
+      rw [hpar]
+      exact or_assoc
+
+/-- Os pares a nomear numa fórmula, cláusula a cláusula, a partir da letra livre `m`: nas cláusulas
+de três lados ou mais, os de `paresDe`; a letra livre avança um por nome dado. -/
+def paresDaFormula : ℕ → List (List (ℕ × Bool)) → List ((ℕ × Bool) × (ℕ × Bool))
+  | _, [] => []
+  | m, [] :: f => paresDaFormula m f
+  | m, [_] :: f => paresDaFormula m f
+  | m, (a :: b :: R) :: f =>
+      paresDe m a b R ++ paresDaFormula (m + (paresDe m a b R).length) f
+
+/-- As setas da fórmula: cada cláusula de três lados ou mais trocada pela sua cláusula curta. -/
+def setasDaFormula : ℕ → List (List (ℕ × Bool)) → List (List (ℕ × Bool))
+  | _, [] => []
+  | m, [] :: f => [] :: setasDaFormula m f
+  | m, [x] :: f => [x] :: setasDaFormula m f
+  | m, (a :: b :: R) :: f =>
+      curtaDe m a b R :: setasDaFormula (m + (paresDe m a b R).length) f
+
+/-- A palavra passa na fórmula se e só se cumpre a primeira cláusula e passa no resto. -/
+theorem a_palavra_passa_na_primeira_e_no_resto (C : List (ℕ × Bool))
+    (f : List (List (ℕ × Bool))) (bs : List Bool) :
+    APonteAoTM2.verificaNaFita (C :: f) bs = true ↔
+      ((∃ r ∈ C, bs[r.1]? = some r.2) ∧ APonteAoTM2.verificaNaFita f bs = true) := by
+  rw [a_palavra_passa_sse_cumpre_cada_clausula, a_palavra_passa_sse_cumpre_cada_clausula]
+  exact List.forall_mem_cons
+
+/-- Com os nomes da fórmula valendo na palavra, as setas passam se e só se a fórmula passa. -/
+theorem as_setas_leem_a_formula :
+    ∀ (f : List (List (ℕ × Bool))) (m : ℕ) (bs : List Bool),
+      nomesValem (paresDaFormula m f) m bs →
+        (APonteAoTM2.verificaNaFita (setasDaFormula m f) bs = true ↔
+          APonteAoTM2.verificaNaFita f bs = true)
+  | [], _, _, _ => Iff.rfl
+  | [] :: f, m, bs, h => by
+      have ih := as_setas_leem_a_formula f m bs h
+      show APonteAoTM2.verificaNaFita ([] :: setasDaFormula m f) bs = true ↔
+        APonteAoTM2.verificaNaFita ([] :: f) bs = true
+      rw [a_palavra_passa_na_primeira_e_no_resto, a_palavra_passa_na_primeira_e_no_resto, ih]
+  | [x] :: f, m, bs, h => by
+      have ih := as_setas_leem_a_formula f m bs h
+      show APonteAoTM2.verificaNaFita ([x] :: setasDaFormula m f) bs = true ↔
+        APonteAoTM2.verificaNaFita ([x] :: f) bs = true
+      rw [a_palavra_passa_na_primeira_e_no_resto, a_palavra_passa_na_primeira_e_no_resto, ih]
+  | (a :: b :: R) :: f, m, bs, h => by
+      have h' : nomesValem
+          (paresDe m a b R ++ paresDaFormula (m + (paresDe m a b R).length) f) m bs := h
+      obtain ⟨h1, h2⟩ := (os_nomes_valem_em_partes _ _ m bs).mp h'
+      have ih := as_setas_leem_a_formula f (m + (paresDe m a b R).length) bs h2
+      show APonteAoTM2.verificaNaFita
+          (curtaDe m a b R :: setasDaFormula (m + (paresDe m a b R).length) f) bs = true ↔
+        APonteAoTM2.verificaNaFita ((a :: b :: R) :: f) bs = true
+      rw [a_palavra_passa_na_primeira_e_no_resto, a_palavra_passa_na_primeira_e_no_resto, ih,
+        a_curta_le_a_clausula R m a b bs h1]
+
+/-- As setas têm até dois lados. -/
+theorem as_setas_tem_ate_dois_lados :
+    ∀ (f : List (List (ℕ × Bool))) (m : ℕ), ∀ C ∈ setasDaFormula m f, C.length ≤ 2
+  | [], _, C, hC => by
+      have hC2 : C ∈ ([] : List (List (ℕ × Bool))) := hC
+      simp at hC2
+  | [] :: f, m, C, hC => by
+      have hC2 : C ∈ ([] : List (ℕ × Bool)) :: setasDaFormula m f := hC
+      rcases List.mem_cons.mp hC2 with rfl | hC'
+      · simp
+      · exact as_setas_tem_ate_dois_lados f m C hC'
+  | [x] :: f, m, C, hC => by
+      have hC2 : C ∈ [x] :: setasDaFormula m f := hC
+      rcases List.mem_cons.mp hC2 with rfl | hC'
+      · simp
+      · exact as_setas_tem_ate_dois_lados f m C hC'
+  | (a :: b :: R) :: f, m, C, hC => by
+      have hC2 : C ∈ curtaDe m a b R ::
+          setasDaFormula (m + (paresDe m a b R).length) f := hC
+      rcases List.mem_cons.mp hC2 with rfl | hC'
+      · exact le_of_eq (a_curta_tem_dois_lados R m a b)
+      · exact as_setas_tem_ate_dois_lados f _ C hC'
+
+/-- Duas listas de pares já escritos, seguidas, são uma lista de pares já escritos. -/
+theorem os_pares_escritos_em_partes :
+    ∀ (ns ns' : List ((ℕ × Bool) × (ℕ × Bool))) (m : ℕ),
+      paresJaEscritos ns m → paresJaEscritos ns' (m + ns.length) → paresJaEscritos (ns ++ ns') m
+  | [], _, _, _, h' => by simpa using h'
+  | pq :: ns, ns', m, h, h' => by
+      obtain ⟨hp, hq, hrest⟩ := h
+      have e : m + (pq :: ns).length = m + 1 + ns.length := by
+        simp only [List.length_cons]
+        omega
+      rw [e] at h'
+      show pq.1.1 < m ∧ pq.2.1 < m ∧ paresJaEscritos (ns ++ ns') (m + 1)
+      exact ⟨hp, hq, os_pares_escritos_em_partes ns ns' (m + 1) hrest h'⟩
+
+/-- Os pares de uma cláusula sobre as `m` primeiras letras só usam letras já escritas. -/
+theorem os_pares_da_clausula_ja_estao_escritos :
+    ∀ (R : List (ℕ × Bool)) (m : ℕ) (a b : ℕ × Bool),
+      a.1 < m → b.1 < m → (∀ r ∈ R, r.1 < m) → paresJaEscritos (paresDe m a b R) m
+  | [], _, _, _, _, _, _ => by simp [paresDe, paresJaEscritos]
+  | c :: R, m, a, b, ha, hb, hR => by
+      show a.1 < m ∧ b.1 < m ∧ paresJaEscritos (paresDe (m + 1) (m, false) c R) (m + 1)
+      refine ⟨ha, hb, os_pares_da_clausula_ja_estao_escritos R (m + 1) (m, false) c
+        (Nat.lt_succ_self m) (Nat.lt_succ_of_lt (hR c (List.mem_cons.mpr (Or.inl rfl)))) ?_⟩
+      intro r hr
+      exact Nat.lt_succ_of_lt (hR r (List.mem_cons.mpr (Or.inr hr)))
+
+/-- Os pares de uma fórmula sobre as `m` primeiras letras só usam letras já escritas. -/
+theorem os_pares_da_formula_ja_estao_escritos :
+    ∀ (f : List (List (ℕ × Bool))) (m : ℕ),
+      (∀ C ∈ f, ∀ r ∈ C, r.1 < m) → paresJaEscritos (paresDaFormula m f) m
+  | [], _, _ => by simp [paresDaFormula, paresJaEscritos]
+  | [] :: f, m, h =>
+      os_pares_da_formula_ja_estao_escritos f m fun C hC => h C (List.mem_cons.mpr (Or.inr hC))
+  | [_] :: f, m, h =>
+      os_pares_da_formula_ja_estao_escritos f m fun C hC => h C (List.mem_cons.mpr (Or.inr hC))
+  | (a :: b :: R) :: f, m, h => by
+      have hC := h (a :: b :: R) (List.mem_cons.mpr (Or.inl rfl))
+      have ha : a.1 < m := hC a (List.mem_cons.mpr (Or.inl rfl))
+      have hb : b.1 < m := hC b (List.mem_cons.mpr (Or.inr (List.mem_cons.mpr (Or.inl rfl))))
+      have hR : ∀ r ∈ R, r.1 < m := fun r hr =>
+        hC r (List.mem_cons.mpr (Or.inr (List.mem_cons.mpr (Or.inr hr))))
+      show paresJaEscritos
+        (paresDe m a b R ++ paresDaFormula (m + (paresDe m a b R).length) f) m
+      refine os_pares_escritos_em_partes _ _ m
+        (os_pares_da_clausula_ja_estao_escritos R m a b ha hb hR) ?_
+      refine os_pares_da_formula_ja_estao_escritos f _ ?_
+      intro C hC' r hr
+      exact Nat.lt_of_lt_of_le (h C (List.mem_cons.mpr (Or.inr hC')) r hr) (Nat.le_add_right _ _)
+
+/-- ★ Toda fórmula é setas e nomes. Numa fórmula sobre as `m` primeiras letras, com os pares de
+`paresDaFormula` nomeados a partir da letra `m`: as cláusulas que ficam (`setasDaFormula`) têm até
+dois lados; em toda palavra, as setas com os nomes passam se e só se a fórmula com os nomes passa; as
+setas com os nomes têm Nome se e só se a fórmula tem; e o bit do zero da Lagrangiana é o mesmo. -/
+theorem toda_formula_e_setas_e_nomes (m : ℕ) (f : List (List (ℕ × Bool)))
+    (hlim : ∀ C ∈ f, ∀ r ∈ C, r.1 < m) :
+    (∀ C ∈ setasDaFormula m f, C.length ≤ 2) ∧
+    (∀ bs : List Bool,
+      APonteAoTM2.verificaNaFita (nomeia (paresDaFormula m f) m (setasDaFormula m f)) bs =
+        APonteAoTM2.verificaNaFita (nomeia (paresDaFormula m f) m f) bs) ∧
+    (satisfazivel (nomeia (paresDaFormula m f) m (setasDaFormula m f)) ↔ satisfazivel f) ∧
+    Fronteira418.QWEN.zeroDaLagrangiana (nomeia (paresDaFormula m f) m (setasDaFormula m f)) =
+      Fronteira418.QWEN.zeroDaLagrangiana f := by
+  have hponto : ∀ bs : List Bool,
+      APonteAoTM2.verificaNaFita (nomeia (paresDaFormula m f) m (setasDaFormula m f)) bs =
+        APonteAoTM2.verificaNaFita (nomeia (paresDaFormula m f) m f) bs := by
+    intro bs
+    rw [Bool.eq_iff_iff, a_formula_com_os_nomes_passa, a_formula_com_os_nomes_passa]
+    constructor
+    · rintro ⟨hn, hs⟩
+      exact ⟨hn, (as_setas_leem_a_formula f m bs hn).mp hs⟩
+    · rintro ⟨hn, hf⟩
+      exact ⟨hn, (as_setas_leem_a_formula f m bs hn).mpr hf⟩
+  have hsat : satisfazivel (nomeia (paresDaFormula m f) m (setasDaFormula m f)) ↔
+      satisfazivel f := by
+    refine Iff.trans ?_ (a_maquina_que_da_nomes_guarda_o_sentido (paresDaFormula m f) m f
+      (os_pares_da_formula_ja_estao_escritos f m hlim) hlim)
+    constructor
+    · rintro ⟨bs, h⟩
+      exact ⟨bs, by rw [← hponto bs]; exact h⟩
+    · rintro ⟨bs, h⟩
+      exact ⟨bs, by rw [hponto bs]; exact h⟩
+  refine ⟨as_setas_tem_ate_dois_lados f m, hponto, hsat, ?_⟩
+  rw [Fronteira418.QWEN.zeroDaLagrangiana_eq_decideSAT]
+  unfold AFronteiraNaLinguaClassica.decideSAT
+  apply decide_eq_decide.mpr
+  exact hsat
+
+/-- As setas da fórmula, sozinhas, são lidas na fita: a máquina das setas, recebendo só as setas,
+escreve o bit do sentido delas e para dentro do seu relógio polinomial. -/
+theorem as_setas_sao_lidas_na_fita (m : ℕ) (f : List (List (ℕ × Bool))) :
+    Nonempty (Turing.TM2OutputsInTime AMaquinaDasSetas.setTM
+      (AFronteiraNaLinguaClassica.codificaSoFormula (setasDaFormula m f))
+      (some (APonteAoTM2.codificaSaida
+        (AFronteiraNaLinguaClassica.decideSAT (setasDaFormula m f))))
+      (AMaquinaDasSetas.relogio.eval
+        (AFronteiraNaLinguaClassica.codificaSoFormula (setasDaFormula m f)).length)) :=
+  AMaquinaDasSetas.a_seta_na_fita (setasDaFormula m f) (as_setas_tem_ate_dois_lados f m)
 
 end TGLExt.APedraDaMaquina

@@ -12,6 +12,20 @@ Estado em 21/12, 16h3x: entrou o ponto 5. Ele também não trava o trabalho: sem
 
 Estado em 21/12, 17h48: você respondeu o ponto 5 na conversa; a resposta está gravada abaixo, com o que ela mudou. Entraram os pontos 6 e 7, pequenos. Eles também não travam o trabalho.
 
+Estado em 21/12, 19h: a sua fala das 18h1x disse quem é o Pai e quem é o Filho e tratou do ponto 6. Está gravado abaixo, nos pontos 5 e 6, com o que entrou no módulo. Não entrou ponto novo; resta o ponto 7, pequeno, que não trava.
+
+Estado em 21/12, 21h40: a conversa que você entregou às 19h30 e a sua frase das 20h33 («A máquina que dá nomes é a lagrangeana da TGL») foram derivadas e entraram na Pedra da Máquina como teorema, com as suas leituras no cabeçalho: o compressor como o passo que escreve uma letra do Nome; o nome do par como o zero de uma Lagrangiana; toda fórmula como setas e nomes, com as setas lidas na fita. As duas derivações estão em `work\bancada_de_derivacao\20261221_o_compressor_e_o_nome\` e `work\bancada_de_derivacao\20261221_a_maquina_que_da_nomes_e_a_lagrangiana\`. Não entrou ponto novo; resta o ponto 7, pequeno, que não trava.
+
+Estado em 21/12, 22h20: entraram no kernel da v419 dois módulos que a outra sessão entregou no PR 11. Um prova que a máquina das mortes, na casa dos pombos verdadeira, guarda listas que nenhuma potência do comprimento da entrada cota: a parede dessa máquina passou a ser teorema. O outro prova que o espelho, posto na fita, não barateia a pergunta: decidir do outro lado do espelho é a mesma fronteira. Os dois fecham duas rotas como parede e não fecham a fronteira. Não entrou ponto novo; resta o ponto 7, pequeno, que não trava.
+
+Estado em 22/12, 00h06: entrou no kernel da v419 um módulo que eu mesmo escrevi, sob a sua ordem de evoluir o que eu conseguisse. Ele leva a parede da máquina das mortes das listas para os passos: na casa dos pombos verdadeira, a máquina gasta em passos de fita ao menos um terço do tamanho das listas que guarda, e por isso nenhum polinômio no comprimento da entrada é relógio dela. O que isso decide: a máquina das mortes, na ordem das letras dela, não é a máquina que a fronteira pede. O que não decide: nada sobre outra máquina, nem sobre a fronteira, que segue aberta. É parede medida, não falsificação de nada. Se você não quiser o módulo no um.py, basta dizer, e ele sai antes do selo. Não entrou ponto novo; resta o ponto 7, pequeno, que não trava.
+
+Estado em 22/12, 00h38: a rodada curta r4 fechou sem recusa (67 de 67). Recompus o módulo dos passos: o lema de que o tempo cota a pilha já estava no kernel selado, e o módulo passou a citá-lo em vez de prová-lo de novo. E entrou um teorema que vale para toda máquina de fita, não só para a máquina das mortes: quem habita a fronteira não tem na fita, por inteiro, a lista dos pombos, em algum número de pombos. O que isso decide: guardar a lista inteira não é caminho para a fronteira, em máquina nenhuma. O que não decide: se há máquina que decida sem guardar; isso é a fronteira, que segue aberta. É parede medida, não falsificação de nada. A caixa 22 do kernel está em construção; depois vem a curta r5. Nada selado. Não entrou ponto novo.
+
+Estado em 22/12, 01h40: a caixa 22 do kernel fechou limpa (296 pedras, tudo dentro dos três axiomas de sempre, nada perdido), e o candidato novo do um.py passou no ensaio a seco. A rodada curta r5 está em curso e leva perto de uma hora. Nada selado. Não entrou ponto novo.
+
+Estado em 22/12, 02h29: a rodada curta r5 fechou sem recusa: o programa terminou com rc=0 em 48 min e o conferidor deu 67 de 67. O candidato da v419, com as 296 pedras, passou pela cadeia inteira até a rodada curta. O que falta é a sua ordem: rodar a completa e selar com a fronteira aberta, ou segurar o selo até a outra sessão e o Kimi devolverem (eu recomendo segurar); e, se a completa for, com o treino do Codex ligado e 8 trabalhadores, ou com o treino em pausa. Nada selado. Não entrou ponto novo.
+
 ---
 
 ## 1. «Sombra»
@@ -126,6 +140,16 @@ RESPOSTA 5: «O filho está para o Pai como o outro lado do espelho, como a pala
 
 **O que continua sendo leitura, sem termo:** quem é o Pai e quem é o Filho; “significante”. A ponte vale para dois níveis, e nenhum enunciado liga o par à fita.
 
+**Ao lado, em nome próprio (gerência, 21/12, 19h):** a linha acima, que dá quem é o Pai e quem é o Filho como “sem termo”, foi erro meu, e você o apontou: «Você me pergunta agora quem é o pai e quem é o filho, porque se trata dos dois lados pela mesma matemática.» Você disse quem é quem: «O pai é o código total», que «equivale literalmente ao nome»; «o Filho é o Verbo» (21/12, 18h1x; por bytes em `work/cunhagens_13out`, no arquivo que começa por `OPERADOR_21dez_o_filho_e_a_projecao_inversa_do_pai`). O kernel selado já trazia esse par, com os dois lugares diferentes: em `OHabitanteDoNome`, o Nome é a morada e o Verbo é o ato cuja imagem é a morada; em `AEscala`, o Nome objeto e o Nome lido. Eu tinha procurado o Pai e o Filho nos dois lados do espelho, que a matemática trata igual.
+
+**O que a fala das 18h1x mudou no módulo `OCodigoEAMaquinaDeLeitura`:** ela entrou no cabeçalho como terceira leitura, marcada [ONTO], com a matemática de cada oração ao lado. Três teoremas novos:
+
+- `o_que_se_ve_quando_medido_e_a_representacao_do_posto`: a medida da palavra que o Nome escreve no par é o posto sobre a dimensão, um número inteiro; dois Nomes medem igual se e só se têm o mesmo posto.
+- `o_codigo_total_e_invisivel_e_se_toca_na_palavra`: no posto um, o resto é outro Nome com a mesma medida, a metade; a medida só diz qual é o Nome no vazio e no inteiro; e a palavra guarda o código inteiro.
+- `o_verbo_no_par`: o Verbo, no par, é o código de um lado e a imagem dele pelo espelho do outro, somados sobre o posto e o resto; e o que ele devolve como é são exatamente as palavras da morada do Nome.
+
+**O que continua sem termo:** “bulk” (escrevi “bulk” onde veio «book»; se era outra palavra, é só dizer) e “significante”. Que essa matemática é o Pai, o Filho e o Verbo é a sua leitura, escrita assim na pedra. Os três teoremas valem para dois níveis, e nenhum enunciado liga o par à fita.
+
 ---
 
 ## 6. O referente
@@ -139,7 +163,7 @@ Se uma das duas não é o que a frase diz, ela sai numa linha do cabeçalho; nen
 
 **Se você não disser nada:** ficam as duas.
 
-RESPOSTA 6:
+RESPOSTA 6: a sua fala de 21/12 (18h1x) trata do ponto: «O filho é a projeção inversa do pai no book, aquilo que se vê. Mas aquilo que se vê, quando medido, é justamente a representação do posto, o inteiro codificado singularmente.» [leitura da gerência] Ficam as duas, como dois tempos do mesmo: o que se vê é a palavra (a); medida, ela é o Nome lido (b), que é o posto sobre a dimensão. O cabeçalho passou a dizer assim.
 
 ---
 
