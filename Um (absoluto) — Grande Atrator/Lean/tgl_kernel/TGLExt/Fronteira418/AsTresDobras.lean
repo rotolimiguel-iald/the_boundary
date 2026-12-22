@@ -135,7 +135,7 @@ theorem o_meio_tempo_paga_a_entropia (β : ℝ) (h1 : β ≤ 1) (k : ℕ)
 
 /-- ★★ **AS TRÊS DOBRAS.** Com `n + 1` meios-tempos de cortes, o feixe do toro passa de um se e só
 se há Nome, e a parte inteira dele é o número exato de Nomes: a borda é identificável. -/
-theorem as_tres_dobras (β : ℝ) (h1 : β ≤ 1) (k : ℕ)
+theorem as_tres_dobras (β : ℝ) (hb : 0 < β) (h1 : β ≤ 1) (k : ℕ)
     (hk : ((n : ℝ) + 1) * Real.log 2 ≤ β * k) (φ : CNF n) :
     (1 ≤ TGLExt.AMargemEOAcoplamento.feixe φ (1 - β) k ↔ SAT φ) ∧
       ⌊TGLExt.AMargemEOAcoplamento.feixe φ (1 - β) k⌋₊ = nomes φ := by
