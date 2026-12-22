@@ -126,7 +126,7 @@ def constante (f : List (List (ℕ × Bool))) (v : Bool) : List Bool := List.rep
 
 theorem constante_le (f : List (List (ℕ × Bool))) (v : Bool) (i : ℕ) (hi : i < alcance f) :
     (constante f v)[i]? = some v := by
-  simp [constante, List.getElem?_replicate, hi]
+  simp [constante, hi]
 
 /-- Toda cláusula não vazia é cumprida por uma das duas leituras constantes. -/
 theorem uma_das_constantes (f : List (List (ℕ × Bool))) (C : List (ℕ × Bool)) (hC : C ∈ f)
@@ -416,6 +416,22 @@ def amostraComNome : List (List (List (ℕ × Bool))) :=
 def amostraSemNome : List (List (List (ℕ × Bool))) :=
   List.replicate 988 [[]] ++ List.replicate 12 []
 
+theorem comprimento_da_amostra (n m : ℕ) (a b : List (List (ℕ × Bool))) :
+    (List.replicate n a ++ List.replicate m b).length = n + m := by
+  simp
+
+/-- A máquina constante `true` acerta as `n` fórmulas vazias e erra as `m` com a cláusula vazia. -/
+theorem a_constante_verdadeira_acerta (n m : ℕ) :
+    (List.replicate n ([] : List (List (ℕ × Bool))) ++ List.replicate m [[]]).countP
+      (fun f => decideSAT f == true) = n := by
+  simp [List.countP_replicate, decideSAT_da_formula_vazia, decideSAT_da_clausula_vazia]
+
+/-- A máquina constante `false` acerta as `n` fórmulas com a cláusula vazia e erra as `m` vazias. -/
+theorem a_constante_falsa_acerta (n m : ℕ) :
+    (List.replicate n ([[]] : List (List (ℕ × Bool))) ++ List.replicate m []).countP
+      (fun f => decideSAT f == false) = n := by
+  simp [List.countP_replicate, decideSAT_da_formula_vazia, decideSAT_da_clausula_vazia]
+
 /-- Parede: **O ACERTO MÉDIO DEPENDE DA AMOSTRA.** A máquina constante `true` acerta 988 das 1000
 fórmulas da primeira amostra; a constante `false`, 988 das 1000 da segunda; e o bit muda entre
 `[]` e `[[]]`, de modo que nenhuma máquina constante é `decideSAT`. -/
@@ -425,8 +441,11 @@ theorem o_acerto_medio_depende_da_amostra :
       amostraSemNome.length = 1000 ∧
       amostraSemNome.countP (fun f => decideSAT f == false) = 988 ∧
       decideSAT [] ≠ decideSAT [[]] := by
-  simp [amostraComNome, amostraSemNome, List.countP_replicate, decideSAT_da_formula_vazia,
-    decideSAT_da_clausula_vazia]
+  refine ⟨(comprimento_da_amostra 988 12 [] [[]]).trans (by norm_num),
+    a_constante_verdadeira_acerta 988 12,
+    (comprimento_da_amostra 988 12 [[]] []).trans (by norm_num),
+    a_constante_falsa_acerta 988 12, ?_⟩
+  simp [decideSAT_da_formula_vazia, decideSAT_da_clausula_vazia]
 
 end Fronteira418.OOtimo
 
