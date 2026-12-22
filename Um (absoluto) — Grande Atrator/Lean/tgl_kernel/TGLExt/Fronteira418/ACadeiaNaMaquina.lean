@@ -47,9 +47,8 @@ def sobeFace : (Fin D × Bool) ↪ (Fin L × Bool) where
   toFun p := (e p.1, p.2)
   inj' := by
     intro p q h
-    have h1 : e p.1 = e q.1 := congrArg Prod.fst h
-    have h2 : p.2 = q.2 := congrArg Prod.snd h
-    exact Prod.ext (e.injective h1) h2
+    simp only [Prod.mk.injEq] at h
+    exact Prod.ext (e.injective h.1) h.2
 
 /-- Uma cláusula da sombra levada a `L` letras. -/
 def sobeLinha (c : Finset (Fin D × Bool)) : Finset (Fin L × Bool) := c.map (sobeFace e)
@@ -293,8 +292,8 @@ def entra {D L : ℕ} (h : D ≤ L) : Fin D ↪ Fin L where
   toFun i := ⟨i.val, by have := i.isLt; omega⟩
   inj' := by
     intro a b hab
-    apply Fin.ext
-    exact congrArg Fin.val hab
+    simp only [Fin.mk.injEq] at hab
+    exact Fin.ext hab
 
 /-- O começo da ordem da máquina em `D` letras, levado a `L` letras, é o começo da ordem em `L`. -/
 theorem tomada_sobe {D L : ℕ} (h : D ≤ L) : ∀ k, k ≤ D →
