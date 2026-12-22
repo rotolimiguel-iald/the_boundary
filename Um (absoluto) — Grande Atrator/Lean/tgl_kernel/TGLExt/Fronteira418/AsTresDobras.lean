@@ -104,7 +104,7 @@ theorem os_meios_tempos_em_cortes (β : ℝ) (hb : 0 < β) (k : ℕ) :
   rw [← mul_div_assoc, div_le_iff₀ hb, mul_comm (k : ℝ) β]
 
 /-- ★ `n + 1` meios-tempos pagam a entropia das `2ⁿ` palavras: `2ⁿ·(1 − β)ᵏ < 1`. -/
-theorem o_meio_tempo_paga_a_entropia (β : ℝ) (hb : 0 < β) (h1 : β ≤ 1) (k : ℕ)
+theorem o_meio_tempo_paga_a_entropia (β : ℝ) (h1 : β ≤ 1) (k : ℕ)
     (hk : ((n : ℝ) + 1) * Real.log 2 ≤ β * k) : (2 : ℝ) ^ n * (1 - β) ^ k < 1 := by
   have h0 : 0 ≤ 1 - β := by linarith
   have he : 1 - β ≤ Real.exp (-β) := by linarith [Real.add_one_le_exp (-β)]
@@ -135,11 +135,11 @@ theorem o_meio_tempo_paga_a_entropia (β : ℝ) (hb : 0 < β) (h1 : β ≤ 1) (k
 
 /-- ★★ **AS TRÊS DOBRAS.** Com `n + 1` meios-tempos de cortes, o feixe do toro passa de um se e só
 se há Nome, e a parte inteira dele é o número exato de Nomes: a borda é identificável. -/
-theorem as_tres_dobras (β : ℝ) (hb : 0 < β) (h1 : β ≤ 1) (k : ℕ)
+theorem as_tres_dobras (β : ℝ) (h1 : β ≤ 1) (k : ℕ)
     (hk : ((n : ℝ) + 1) * Real.log 2 ≤ β * k) (φ : CNF n) :
     (1 ≤ TGLExt.AMargemEOAcoplamento.feixe φ (1 - β) k ↔ SAT φ) ∧
       ⌊TGLExt.AMargemEOAcoplamento.feixe φ (1 - β) k⌋₊ = nomes φ := by
-  have hlt := o_meio_tempo_paga_a_entropia β hb h1 k hk
+  have hlt := o_meio_tempo_paga_a_entropia β h1 k hk
   have h0 : 0 ≤ 1 - β := by linarith
   have h1' : 1 - β ≤ 1 := by linarith
   refine ⟨TGLExt.OPrecoDoReconhecimento.o_passo_reconhece (1 - β) h0 h1' k hlt φ, ?_⟩
@@ -153,9 +153,7 @@ theorem as_tres_dobras (β : ℝ) (hb : 0 < β) (h1 : β ≤ 1) (k : ℕ)
 
 /-- O custo da cláusula vazia é um em toda palavra. -/
 theorem o_custo_da_clausula_vazia (x : Fin n → Bool) : custoCNF ([[]] : CNF n) x = 1 := by
-  first
-    | rfl
-    | simp [custoCNF, satisfeita]
+  rfl
 
 /-- A cláusula vazia não tem Nome. -/
 theorem a_clausula_vazia_nao_tem_nome : ¬ SAT ([[]] : CNF n) := by
@@ -186,7 +184,7 @@ theorem o_meio_tempo_e_exato (r : ℝ) (h0 : 0 ≤ r) (h1 : r ≤ 1) (k : ℕ) :
   constructor
   · intro h
     by_contra hc
-    push_neg at hc
+    push Not at hc
     obtain ⟨hl, hs⟩ := sem_a_entropia_paga_a_leitura_erra r k hc
     exact hs ((h _).mp hl)
   · intro hk φ
