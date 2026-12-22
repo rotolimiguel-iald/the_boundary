@@ -16,7 +16,7 @@ permissions:
 
 env:
   MODS: >-
-    Busca Reconhecedor Fechamento AParedeDaFamilia ADiagonalDosNegativos AParedeDaMaquinaDasMortes
+    Busca Reconhecedor Fechamento AParedeDaFamilia ADiagonalDosNegativos AParedeDaMaquinaDasMortes ACasaForaDoBalde
 
 jobs:
   pombos:
