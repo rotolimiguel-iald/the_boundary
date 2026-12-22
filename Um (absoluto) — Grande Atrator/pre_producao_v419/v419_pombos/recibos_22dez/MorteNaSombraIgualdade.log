@@ -1,0 +1,2 @@
+'Fronteira418.MorteNaSombraBase.morteS_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fronteira418.MorteNaSombraBase.a_ponte_do_contraexemplo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Fronteira418.MorteNaSombraBase.inicial_tem_ate_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fronteira418.MorteNaSombraBase.a_primeira_morte_produz_quatro_lados' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fronteira418.MorteNaSombraBase.a_sombra_nao_permanece_em_tres_lados' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

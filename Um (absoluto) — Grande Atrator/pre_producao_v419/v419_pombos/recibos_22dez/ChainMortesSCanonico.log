@@ -1,0 +1,8 @@
+'Chain418.MortesS.Canonico.morteS_shadowMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chain418.MortesS.Canonico.mortesS_shadowMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chain418.MortesS.Canonico.mirror_elim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chain418.MortesS.Canonico.shadowMap_mortesS_elim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chain418.MortesS.Canonico.chain_mortesS_canonico_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chain418.MortesS.Canonico.chain_sombra_mortes_canonico_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
