@@ -198,18 +198,3 @@ theorem distinct_presentation
 
 end ActualSteps418
 
-#print axioms ActualSteps418.start
-#print axioms ActualSteps418.join
-#print axioms ActualSteps418.charge
-#print axioms ActualSteps418.long_search
-#print axioms ActualSteps418.exponential_prefix
-#print axioms ActualSteps418.prefix_le_halt
-#print axioms ActualSteps418.actual_lower
-#print axioms ActualSteps418.paid_lower
-#print axioms ActualSteps418.actual_sandwich
-#print axioms ActualSteps418.conflict_unsat
-#print axioms ActualSteps418.conflict_length
-#print axioms ActualSteps418.polynomial_small
-#print axioms ActualSteps418.polynomial_loses
-#print axioms ActualSteps418.no_polynomial_clock
-#print axioms ActualSteps418.distinct_presentation

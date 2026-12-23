@@ -1,0 +1,896 @@
+{
+  "porta": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418",
+  "porta_id": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418",
+  "titulo": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-23T18:02:06Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [
+    {
+      "nome": "QWEN",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/QWEN",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/QWEN/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/QWEN/PORTA.json",
+      "total_arquivos": 7
+    }
+  ],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "AsSetasComOsNomes.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): AsSetasComOsNomes",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean",
+      "sha256_16": "da78516494c6839d",
+      "bytes": 11100
+    },
+    {
+      "nome": "AsSetasComOsNomesNaFita.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): AsSetasComOsNomesNaFita",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean",
+      "sha256_16": "fd4216caa754042f",
+      "bytes": 1108
+    },
+    {
+      "nome": "AsTresDobras.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): AsTresDobras",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean",
+      "sha256_16": "6c055f2b12418a7b",
+      "bytes": 10024
+    },
+    {
+      "nome": "ChainMortesS.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesS.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ChainMortesS",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesS.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesS.lean",
+      "sha256_16": "b9baac2d5c0f5d32",
+      "bytes": 22673
+    },
+    {
+      "nome": "ChainMortesSCanonico.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSCanonico.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ChainMortesSCanonico",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSCanonico.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSCanonico.lean",
+      "sha256_16": "c6bd5e33cb052183",
+      "bytes": 14124
+    },
+    {
+      "nome": "ChainMortesSNaMaquina.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaMaquina.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ChainMortesSNaMaquina",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaMaquina.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaMaquina.lean",
+      "sha256_16": "49972eae54f12d4c",
+      "bytes": 17955
+    },
+    {
+      "nome": "ColetaDoSentido.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaDoSentido.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ColetaDoSentido",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaDoSentido.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaDoSentido.lean",
+      "sha256_16": "b4ea2e69775e232d",
+      "bytes": 3909
+    },
+    {
+      "nome": "ColetaOnTape.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaOnTape.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ColetaOnTape",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaOnTape.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaOnTape.lean",
+      "sha256_16": "2ae9d0276dfce2c3",
+      "bytes": 4637
+    },
+    {
+      "nome": "ComputabilidadeDoSentido.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ComputabilidadeDoSentido.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ComputabilidadeDoSentido",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ComputabilidadeDoSentido.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ComputabilidadeDoSentido.lean",
+      "sha256_16": "fa94eae44538b714",
+      "bytes": 4209
+    },
+    {
+      "nome": "ConsultaComEstado.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ConsultaComEstado.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ConsultaComEstado",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ConsultaComEstado.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ConsultaComEstado.lean",
+      "sha256_16": "bfc4b3dbcbbc66ab",
+      "bytes": 4521
+    },
+    {
+      "nome": "EquivalenciaDaRodada.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): EquivalenciaDaRodada",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EquivalenciaDaRodada.lean",
+      "sha256_16": "2366702968e7d5a4",
+      "bytes": 931
+    },
+    {
+      "nome": "EscritaDoLeitorNaFita.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EscritaDoLeitorNaFita.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): EscritaDoLeitorNaFita",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EscritaDoLeitorNaFita.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EscritaDoLeitorNaFita.lean",
+      "sha256_16": "f6b352c3f0d010bd",
+      "bytes": 11698
+    },
+    {
+      "nome": "EusounadaCorrigida.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EusounadaCorrigida.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): EusounadaCorrigida",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EusounadaCorrigida.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/EusounadaCorrigida.lean",
+      "sha256_16": "c935034158243234",
+      "bytes": 4480
+    },
+    {
+      "nome": "FiltrosDaResposta.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FiltrosDaResposta.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): FiltrosDaResposta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FiltrosDaResposta.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FiltrosDaResposta.lean",
+      "sha256_16": "bd89eb8b2dc080fe",
+      "bytes": 6617
+    },
+    {
+      "nome": "FixaOnTape.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FixaOnTape.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): FixaOnTape",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FixaOnTape.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/FixaOnTape.lean",
+      "sha256_16": "e4589f4a90d2367f",
+      "bytes": 40798
+    },
+    {
+      "nome": "Fronteira.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/Fronteira.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): Fronteira",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/Fronteira.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/Fronteira.lean",
+      "sha256_16": "47ff70f84479795c",
+      "bytes": 3767
+    },
+    {
+      "nome": "GuardaResposta.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/GuardaResposta.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): GuardaResposta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/GuardaResposta.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/GuardaResposta.lean",
+      "sha256_16": "ba852e2c1d4ec813",
+      "bytes": 2375
+    },
+    {
+      "nome": "IteracaoDoSentido.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/IteracaoDoSentido.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): IteracaoDoSentido",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/IteracaoDoSentido.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/IteracaoDoSentido.lean",
+      "sha256_16": "3157bb78b33686f3",
+      "bytes": 4721
+    },
+    {
+      "nome": "ListaIgualdadeTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ListaIgualdadeTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ListaIgualdadeTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ListaIgualdadeTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ListaIgualdadeTM2.lean",
+      "sha256_16": "e5a7a052f11518bd",
+      "bytes": 20801
+    },
+    {
+      "nome": "LoopBound.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopBound.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): LoopBound",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopBound.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopBound.lean",
+      "sha256_16": "de5c053964dc631e",
+      "bytes": 5176
+    },
+    {
+      "nome": "LoopEmbed.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopEmbed.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): LoopEmbed",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopEmbed.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopEmbed.lean",
+      "sha256_16": "7a0e1630cc14d0c8",
+      "bytes": 3183
+    },
+    {
+      "nome": "LoopMachine.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopMachine.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): LoopMachine",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopMachine.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopMachine.lean",
+      "sha256_16": "9f52f261e270be5a",
+      "bytes": 23105
+    },
+    {
+      "nome": "LoopRun.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopRun.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): LoopRun",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopRun.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/LoopRun.lean",
+      "sha256_16": "19d6de2a698a7b99",
+      "bytes": 4697
+    },
+    {
+      "nome": "MortesEmTresLados.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/MortesEmTresLados.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): MortesEmTresLados",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/MortesEmTresLados.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/MortesEmTresLados.lean",
+      "sha256_16": "d7a23373ad4ed3da",
+      "bytes": 1407
+    },
+    {
+      "nome": "NCompleto.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NCompleto.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NCompleto",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NCompleto.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NCompleto.lean",
+      "sha256_16": "cf01fd054d485804",
+      "bytes": 10963
+    },
+    {
+      "nome": "NegativosCicloPar.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCicloPar.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosCicloPar",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCicloPar.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCicloPar.lean",
+      "sha256_16": "504ca79bfe05d468",
+      "bytes": 2393
+    },
+    {
+      "nome": "NegativosComparacao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosComparacao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosComparacao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosComparacao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosComparacao.lean",
+      "sha256_16": "c29c17a4d364ab60",
+      "bytes": 3864
+    },
+    {
+      "nome": "NegativosCopia.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCopia.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosCopia",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCopia.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCopia.lean",
+      "sha256_16": "48013c6f70d98414",
+      "bytes": 12252
+    },
+    {
+      "nome": "NegativosCorrente.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCorrente.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosCorrente",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCorrente.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCorrente.lean",
+      "sha256_16": "75bd49ec146201ae",
+      "bytes": 4707
+    },
+    {
+      "nome": "NegativosCota.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCota.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosCota",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCota.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosCota.lean",
+      "sha256_16": "418e1307b47e682c",
+      "bytes": 9966
+    },
+    {
+      "nome": "NegativosEmissao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEmissao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosEmissao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEmissao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEmissao.lean",
+      "sha256_16": "0614605d3d5ebe02",
+      "bytes": 10233
+    },
+    {
+      "nome": "NegativosEntradaPHP.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEntradaPHP.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosEntradaPHP",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEntradaPHP.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosEntradaPHP.lean",
+      "sha256_16": "7a9b466e05afefa7",
+      "bytes": 5298
+    },
+    {
+      "nome": "NegativosFinal.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosFinal.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosFinal",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosFinal.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosFinal.lean",
+      "sha256_16": "fd79336888984450",
+      "bytes": 9673
+    },
+    {
+      "nome": "NegativosLeituraU.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraU.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosLeituraU",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraU.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraU.lean",
+      "sha256_16": "6916033decbbb092",
+      "bytes": 4318
+    },
+    {
+      "nome": "NegativosLeituraV.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraV.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosLeituraV",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraV.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosLeituraV.lean",
+      "sha256_16": "4a36bf0b56294a55",
+      "bytes": 4203
+    },
+    {
+      "nome": "NegativosModulo.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModulo.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosModulo",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModulo.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModulo.lean",
+      "sha256_16": "0bcdb6b80f7dc14f",
+      "bytes": 12678
+    },
+    {
+      "nome": "NegativosModuloV.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModuloV.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosModuloV",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModuloV.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosModuloV.lean",
+      "sha256_16": "b22449ee643e0acc",
+      "bytes": 12755
+    },
+    {
+      "nome": "NegativosPHP.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPHP.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosPHP",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPHP.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPHP.lean",
+      "sha256_16": "48063632d7d435da",
+      "bytes": 2782
+    },
+    {
+      "nome": "NegativosParser.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParser.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosParser",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParser.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParser.lean",
+      "sha256_16": "e51b1116631f753a",
+      "bytes": 13652
+    },
+    {
+      "nome": "NegativosParserComp.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserComp.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosParserComp",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserComp.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserComp.lean",
+      "sha256_16": "097b3200cdf20af4",
+      "bytes": 7375
+    },
+    {
+      "nome": "NegativosParserPHP.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserPHP.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosParserPHP",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserPHP.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosParserPHP.lean",
+      "sha256_16": "fd1fca7a589ffe27",
+      "bytes": 10696
+    },
+    {
+      "nome": "NegativosPrefixo.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPrefixo.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosPrefixo",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPrefixo.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosPrefixo.lean",
+      "sha256_16": "ee7286b87f16c751",
+      "bytes": 5848
+    },
+    {
+      "nome": "NegativosProcessaPar.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosProcessaPar.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosProcessaPar",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosProcessaPar.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosProcessaPar.lean",
+      "sha256_16": "1296aeb93c2c7925",
+      "bytes": 3534
+    },
+    {
+      "nome": "NegativosReset.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosReset.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosReset",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosReset.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosReset.lean",
+      "sha256_16": "b12315f9c15e4885",
+      "bytes": 3630
+    },
+    {
+      "nome": "NegativosResiduos.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosResiduos.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosResiduos",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosResiduos.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosResiduos.lean",
+      "sha256_16": "fe21c09f9d8562da",
+      "bytes": 6473
+    },
+    {
+      "nome": "NegativosTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosTM2.lean",
+      "sha256_16": "baa9345fddc410da",
+      "bytes": 13853
+    },
+    {
+      "nome": "NegativosValida.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosValida.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NegativosValida",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosValida.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NegativosValida.lean",
+      "sha256_16": "edd32f8039218aeb",
+      "bytes": 2012
+    },
+    {
+      "nome": "NomePorIteracao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NomePorIteracao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): NomePorIteracao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NomePorIteracao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/NomePorIteracao.lean",
+      "sha256_16": "2919323f71b39a1b",
+      "bytes": 2119
+    },
+    {
+      "nome": "OCustoEAOrdemDasMortes.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): OCustoEAOrdemDasMortes",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean",
+      "sha256_16": "c2c2ca0fdd74495e",
+      "bytes": 26000
+    },
+    {
+      "nome": "OEspelhoNaFita.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OEspelhoNaFita.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): OEspelhoNaFita",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OEspelhoNaFita.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OEspelhoNaFita.lean",
+      "sha256_16": "b517282f209b1e44",
+      "bytes": 12461
+    },
+    {
+      "nome": "OFluxoEOLindblad.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OFluxoEOLindblad.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): OFluxoEOLindblad",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OFluxoEOLindblad.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OFluxoEOLindblad.lean",
+      "sha256_16": "7410067f1037a7db",
+      "bytes": 6888
+    },
+    {
+      "nome": "OOtimoEOPerfeito.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): OOtimoEOPerfeito",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean",
+      "sha256_16": "2ed18c280c50f62c",
+      "bytes": 20748
+    },
+    {
+      "nome": "ParedeEstrela.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEstrela.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ParedeEstrela",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEstrela.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEstrela.lean",
+      "sha256_16": "2d19396a5c374370",
+      "bytes": 1211
+    },
+    {
+      "nome": "ParedeEusounada.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEusounada.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ParedeEusounada",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEusounada.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEusounada.lean",
+      "sha256_16": "7e6b7ed1e02fe505",
+      "bytes": 2573
+    },
+    {
+      "nome": "ParesUnariosCota.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosCota.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ParesUnariosCota",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosCota.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosCota.lean",
+      "sha256_16": "85688ec59749e8ea",
+      "bytes": 5658
+    },
+    {
+      "nome": "ParesUnariosTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ParesUnariosTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosTM2.lean",
+      "sha256_16": "dd4cb63e8846a52c",
+      "bytes": 25328
+    },
+    {
+      "nome": "PesoEstrela.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PesoEstrela.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PesoEstrela",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PesoEstrela.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PesoEstrela.lean",
+      "sha256_16": "3f54aa6317821bb0",
+      "bytes": 1592
+    },
+    {
+      "nome": "PocoContratoTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PocoContratoTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PocoContratoTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PocoContratoTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PocoContratoTM2.lean",
+      "sha256_16": "2977d3768eeca19d",
+      "bytes": 14250
+    },
+    {
+      "nome": "PombosComparacao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosComparacao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosComparacao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosComparacao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosComparacao.lean",
+      "sha256_16": "21072474c6852246",
+      "bytes": 1378
+    },
+    {
+      "nome": "PombosCusto.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosCusto.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosCusto",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosCusto.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosCusto.lean",
+      "sha256_16": "caec576bba5ab8b9",
+      "bytes": 3834
+    },
+    {
+      "nome": "PombosDetector.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosDetector.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosDetector",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosDetector.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosDetector.lean",
+      "sha256_16": "ea7970a0b0cdc0cd",
+      "bytes": 4258
+    },
+    {
+      "nome": "PombosEscritorTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosEscritorTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosEscritorTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosEscritorTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosEscritorTM2.lean",
+      "sha256_16": "2864c9fddc96e5ed",
+      "bytes": 2745
+    },
+    {
+      "nome": "PombosFechamento.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosFechamento.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosFechamento",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosFechamento.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosFechamento.lean",
+      "sha256_16": "c0faa85b43b8e84b",
+      "bytes": 1628
+    },
+    {
+      "nome": "PombosModuloTick.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosModuloTick.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosModuloTick",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosModuloTick.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosModuloTick.lean",
+      "sha256_16": "0301310990cb8cfa",
+      "bytes": 10004
+    },
+    {
+      "nome": "PombosMontagem.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosMontagem.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosMontagem",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosMontagem.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosMontagem.lean",
+      "sha256_16": "102d4a63581fb609",
+      "bytes": 3398
+    },
+    {
+      "nome": "PombosNegativosSerial.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNegativosSerial.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosNegativosSerial",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNegativosSerial.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNegativosSerial.lean",
+      "sha256_16": "f75a0d81e637efe1",
+      "bytes": 2509
+    },
+    {
+      "nome": "PombosNoPoco.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNoPoco.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosNoPoco",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNoPoco.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosNoPoco.lean",
+      "sha256_16": "1879665956e91247",
+      "bytes": 6366
+    },
+    {
+      "nome": "PombosPHP.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPHP.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosPHP",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPHP.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPHP.lean",
+      "sha256_16": "9fbafbc1dc0d80d6",
+      "bytes": 4779
+    },
+    {
+      "nome": "PombosParesPipeline.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosParesPipeline.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosParesPipeline",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosParesPipeline.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosParesPipeline.lean",
+      "sha256_16": "f7d1970aa989c5b9",
+      "bytes": 1922
+    },
+    {
+      "nome": "PombosPipelineTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPipelineTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosPipelineTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPipelineTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPipelineTM2.lean",
+      "sha256_16": "b1fe732679373561",
+      "bytes": 2351
+    },
+    {
+      "nome": "PombosPositivosCota.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosCota.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosPositivosCota",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosCota.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosCota.lean",
+      "sha256_16": "86d279895ea03b81",
+      "bytes": 5862
+    },
+    {
+      "nome": "PombosPositivosTM2.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosTM2.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosPositivosTM2",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosTM2.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosPositivosTM2.lean",
+      "sha256_16": "b5e650f33d433750",
+      "bytes": 33625
+    },
+    {
+      "nome": "PombosReconhecimento.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosReconhecimento.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosReconhecimento",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosReconhecimento.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosReconhecimento.lean",
+      "sha256_16": "c3680e3e66c0e887",
+      "bytes": 6263
+    },
+    {
+      "nome": "PombosRelogioProduto.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosRelogioProduto.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosRelogioProduto",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosRelogioProduto.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosRelogioProduto.lean",
+      "sha256_16": "22ea38a97a86004b",
+      "bytes": 3766
+    },
+    {
+      "nome": "PombosSerial.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosSerial.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosSerial",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosSerial.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosSerial.lean",
+      "sha256_16": "08c843b083898fd7",
+      "bytes": 3317
+    },
+    {
+      "nome": "PombosTradutor.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosTradutor.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PombosTradutor",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosTradutor.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PombosTradutor.lean",
+      "sha256_16": "acb25fc2a42d2566",
+      "bytes": 4723
+    },
+    {
+      "nome": "PonteDecisorEscritor.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PonteDecisorEscritor.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PonteDecisorEscritor",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PonteDecisorEscritor.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PonteDecisorEscritor.lean",
+      "sha256_16": "f55293b8a4dcca80",
+      "bytes": 6416
+    },
+    {
+      "nome": "PsibitEnvio.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitEnvio.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PsibitEnvio",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitEnvio.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitEnvio.lean",
+      "sha256_16": "bca12ffa4cc3a390",
+      "bytes": 2569
+    },
+    {
+      "nome": "PsibitFonte.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitFonte.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PsibitFonte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitFonte.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitFonte.lean",
+      "sha256_16": "ec166b8a8a35c61d",
+      "bytes": 888
+    },
+    {
+      "nome": "PsibitQuantizado.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitQuantizado.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PsibitQuantizado",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitQuantizado.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitQuantizado.lean",
+      "sha256_16": "16402ac82bff9e70",
+      "bytes": 3631
+    },
+    {
+      "nome": "PsibitRazao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitRazao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): PsibitRazao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitRazao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitRazao.lean",
+      "sha256_16": "9b8752e509f987d7",
+      "bytes": 3006
+    },
+    {
+      "nome": "RodadaDoSentido.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RodadaDoSentido.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): RodadaDoSentido",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RodadaDoSentido.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RodadaDoSentido.lean",
+      "sha256_16": "0d87fe4928767acb",
+      "bytes": 2390
+    },
+    {
+      "nome": "SelecaoEntreMaquinas.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SelecaoEntreMaquinas.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): SelecaoEntreMaquinas",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SelecaoEntreMaquinas.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SelecaoEntreMaquinas.lean",
+      "sha256_16": "c987220e3f774bf6",
+      "bytes": 7435
+    },
+    {
+      "nome": "SeletorBool.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorBool.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): SeletorBool",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorBool.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorBool.lean",
+      "sha256_16": "8357f200282369a5",
+      "bytes": 1903
+    },
+    {
+      "nome": "SeletorLista.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorLista.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): SeletorLista",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorLista.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorLista.lean",
+      "sha256_16": "a4e17822ab4a3bd2",
+      "bytes": 4848
+    },
+    {
+      "nome": "UmaTransicao.lean",
+      "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/UmaTransicao.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): UmaTransicao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/UmaTransicao.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/UmaTransicao.lean",
+      "sha256_16": "3983514b7b97d7ec",
+      "bytes": 2382
+    }
+  ],
+  "total_arquivos_nesta_pasta": 86,
+  "total_arquivos_com_subpastas": 93,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418",
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
+}

@@ -94,8 +94,3 @@ theorem simulation_time (g : Solver) (f : Formula) (M : Maquina) (x : M.X)
 
 end Gap418
 
-#print axioms Gap418.path_add
-#print axioms Gap418.path_trace
-#print axioms Gap418.halted
-#print axioms Gap418.first_repeat
-#print axioms Gap418.simulation_time

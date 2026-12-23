@@ -5,10 +5,10 @@ import Mathlib.Data.Fintype.Pi
     enumeration, even when implications subsumed by smaller ones are dropped. -/
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
-namespace Chain418
+namespace ChainIndices418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
-open TGLExt.OFechoComoProjecao TGLExt.OFechoTruncado
-open TGLExt.OFechoCompleto TGLExt.OFechoInteiro
+open TGLExt.OFechoComoProjecao.Existencia418 TGLExt.OFechoTruncado.Existencia418
+open TGLExt.OFechoCompleto.Existencia418 TGLExt.OFechoInteiro.Existencia418
 
 abbrev Row := List (ℕ × Bool)
 abbrev Formula := List Row
@@ -267,25 +267,5 @@ theorem actual_round (n : ℕ) : 2^n ≤ (stage n (n+1)).toFinset.card := by
     (fun c hc => ⟨c,hc,fun _ e => e,valid hc⟩)
   exact h
 
-end Chain418
+end ChainIndices418
 
-#print axioms Chain418.inside
-#print axioms Chain418.disjoint
-#print axioms Chain418.side_eq
-#print axioms Chain418.rows
-#print axioms Chain418.bounded
-#print axioms Chain418.original
-#print axioms Chain418.resolve_at
-#print axioms Chain418.remove_iff
-#print axioms Chain418.different
-#print axioms Chain418.path
-#print axioms Chain418.final_row
-#print axioms Chain418.valid
-#print axioms Chain418.read_at
-#print axioms Chain418.cut_model
-#print axioms Chain418.prime_minimal
-#print axioms Chain418.input_sat
-#print axioms Chain418.all_positive
-#print axioms Chain418.distinguish
-#print axioms Chain418.exponential
-#print axioms Chain418.actual_round

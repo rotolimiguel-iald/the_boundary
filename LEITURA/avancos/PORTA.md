@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 13 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 17 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 13 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-13 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/avancos
+17 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/avancos
 
 **DOCUMENTO**
 
@@ -41,7 +41,11 @@ Pasta do repositorio the_boundary com 13 arquivo(s) rastreado(s).
 | `parte_11.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 11 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_11.md) |
 | `parte_12.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 12 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_12.md) |
 | `parte_13.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 13 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_13.md) |
+| `parte_14.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 14 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_14.md) |
+| `parte_15.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 15 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_15.md) |
+| `parte_16.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 16 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_16.md) |
+| `parte_17.md` | Os registros do core com veredito, na ordem do proprio um.py, parte 17 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_17.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-17 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-23 -- nao editar a mao

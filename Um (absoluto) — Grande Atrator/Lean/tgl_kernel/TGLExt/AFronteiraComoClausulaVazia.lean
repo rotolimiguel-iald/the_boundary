@@ -6,7 +6,7 @@ import TGLExt.OSeparadorDoGrafo
 /-!
 # A fronteira como cláusula vazia, o separador e o tempo da sombra
 
-Leitura [ONTO] (operador, 17/12/2026): «a fronteira é justamente a distinção de uma cláusula vazia e uma
+Leitura [ONTO]: «a fronteira é justamente a distinção de uma cláusula vazia e uma
 nominada, o separador do grafo; o seletor luminodinâmico»; «O tempo é a sombra, a contagem da
 irreversibilidade juntas».
 
@@ -24,7 +24,7 @@ irreversibilidade juntas».
 
 **Parede.** ★ `o_seletor_na_fita_e_a_fronteira` (do `OPrecoDoReconhecimento`): o seletor que faz a distinção
 na fita com relógio polinomial existe se e só se `AFronteira`. O limite do tempo da sombra é `n·4ⁿ`;
-cota polinomial não provada (casa dos pombos: falsa [KNOWN, Haken]). `AFronteira` segue [OPEN].
+cota polinomial não provada (casa dos pombos de Haken, sem a diagonal: falsa [KNOWN, Haken]). `AFronteira` segue [OPEN].
 -/
 
 set_option autoImplicit false
@@ -118,9 +118,3 @@ end Fita
 
 end TGLExt.AFronteiraComoClausulaVazia
 
-#print axioms TGLExt.AFronteiraComoClausulaVazia.a_fronteira_e_a_clausula_vazia
-#print axioms TGLExt.AFronteiraComoClausulaVazia.as_duas_sombras
-#print axioms TGLExt.AFronteiraComoClausulaVazia.o_seletor_distingue
-#print axioms TGLExt.AFronteiraComoClausulaVazia.o_tempo_tem_limite
-#print axioms TGLExt.AFronteiraComoClausulaVazia.o_seletor_na_fita_e_a_fronteira
-#print axioms TGLExt.AFronteiraComoClausulaVazia.o_separador_reparte_o_sentido

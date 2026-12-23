@@ -15,10 +15,4 @@ theorem two_priorities :
     checks twoAnswers [false,true] = true ∧ checks twoAnswers [false,false] = true := by
   decide
 
-#eval (cases2.length,(cases2.filter (fun f => trial f == some (ordered f))).length,
-  (cases2.filter (fun f => readPacket (packet (send 2 f)) != trial f)).length)
-#eval (List.range 9).map fun n =>
-  (n,(packet (send (2*n+n) (selectors n))).length,
-     (rawZero 0 (2*n+n) (selectors n) []).length)
 end Word418
-#print axioms Word418.two_priorities

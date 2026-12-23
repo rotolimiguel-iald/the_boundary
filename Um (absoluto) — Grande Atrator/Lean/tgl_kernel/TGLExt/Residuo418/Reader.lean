@@ -100,16 +100,6 @@ def shape (f : Formula) :=
   let r := folded (fun _ => false) (plan f) f
   ((plan f).length,r.singles,r.forks,r.depth,r.nodes)
 
-#eval [0,1,2,4,8,10].map fun i => (i,shape (difficult i),shape (plain i))
-#eval [prism [],prism [[]],prism [[(0,true)]],prism [[(0,true)],[(0,false)]]].map (·.answer)
 
 end Basin418
 
-#print axioms Basin418.thin_small
-#print axioms Basin418.plan_good
-#print axioms Basin418.decide_fold
-#print axioms Basin418.exact_double
-#print axioms Basin418.heads_small
-#print axioms Basin418.plan_small
-#print axioms Basin418.prism_bound
-#print axioms Basin418.shape_fixed

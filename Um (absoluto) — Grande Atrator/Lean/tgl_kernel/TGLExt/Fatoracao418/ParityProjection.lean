@@ -175,20 +175,4 @@ theorem fused_lower {s t : Finset A} {i : A} (hs : i ∈ s) (ht : i ∈ t)
 
 end TGLExt.ParityProjection418
 
-#print axioms TGLExt.ParityProjection418.bit_add
-#print axioms TGLExt.ParityProjection418.bit_bool
-#print axioms TGLExt.ParityProjection418.split_at
-#print axioms TGLExt.ParityProjection418.update_at
-#print axioms TGLExt.ParityProjection418.change_bit
-#print axioms TGLExt.ParityProjection418.mix_hit
-#print axioms TGLExt.ParityProjection418.one_rejection
-#print axioms TGLExt.ParityProjection418.rejected_parity
-#print axioms TGLExt.ParityProjection418.rejected_reads
-#print axioms TGLExt.ParityProjection418.parity_lower
-#print axioms TGLExt.ParityProjection418.full_parity_lower
-#print axioms TGLExt.ParityProjection418.survivors_parity
-#print axioms TGLExt.ParityProjection418.erase_shared
-#print axioms TGLExt.ParityProjection418.fuse_bits
-#print axioms TGLExt.ParityProjection418.fuse_shared
-#print axioms TGLExt.ParityProjection418.fused_lower
 

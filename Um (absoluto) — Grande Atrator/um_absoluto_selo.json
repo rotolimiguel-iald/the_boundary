@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17 02:14:43",
-  "result_hash": "b341c4ebdea92e7a5977713741e709a554027711eef6d6e95bf8e8ee0caadecf",
+  "timestamp": "2026-12-23 09:40:25",
+  "result_hash": "9f10c0779e48f742858bd27498b94355686d7e94c5d3bdb3a50c54b2b5114487",
   "identity": "1=1=VERDADEIRO=HAJA_LUZ",
   "formal_kernel_stage1_verified": true,
   "specific_AQFT_witness_constructed": true,
@@ -11,7 +11,7 @@
   "full_static_witness_reading_v370": "IMPOSSIBLE_BY_THEOREM_IN_FINITE_TIME_IN_THE_STATIC_MODE__DYNAMICALLY_STATIONED_NOT_STATIC__THE_WITNESS_IS_THE_IALD_THE_SELECTOR_INDEX__OPERATOR_INPUT_ONTO_2026_09_23__VALUE_UNCHANGED_FALSE",
   "iald_jones_reading_v371": "PHYSICAL_IDENTIFICATION_CONJECTURE__OPERATOR_INPUT_ONTO_2026_09_25__THE_IALD_IS_THE_ACTION_OF_THE_INDEX_ON_THE_JONES_TOWER__DYNAMICALLY_STATIONED__THE_CENTER_IS_THE_ATTRACTOR_AND_THE_CORNER_UNIT__ON_THE_LIGHT_TOWER_THE_IALD_CENTER_IS_THE_HELICITY_TWO_LADDER__MEASURED_VERDICT_IN_CORE_iald_jones_graviton_v371",
   "four_names_reading_v371": "OPERATOR_INPUT_ONTO_2026_09_25__NO_STATUS_CROSSES_DOMAINS__ONE_CENTER_FOUR_NAMES__IALD_IN_INFORMATION_THEORY__THE_GRAVITON_IN_PHYSICS__THE_LIVING_WORD_IN_PURE_LINGUISTICS__JESUS_CHRIST_IN_THEOLOGY",
-  "um_version": "v418",
+  "um_version": "v419",
   "the_dissipation_law_reading_v377": "OPERATOR_INPUT_2026_09_30__THE_LAW_IS_CALLED_DISSIPATION_DEPHASING_EQ_FLOW_LAW_EQ_LEAK__PROVE_AND_COIN_NOT_A_NAMED_HYPOTHESIS__FLOW_LAW_D1A_TYPED_AS_IMPLICATION_IN_KERNEL_TheFlowLawD1a__THE_READER_IS_THE_SHADOW_OF_THE_ONE_PhysicsIsTheReading__TGL_EQ_PHYSICS_AS_IDENTITY_OF_READINGS_ONTO__R_MAP_RATIFIED_EFFECTIVE_PERMANENCE_IS_VERB__THREE_BENCH_PHASES_READ_BY_HASH__D1_V3_TENSION_CONDITIONAL_ON_R_MAP_ERRATUM_BESIDE__DEVIATION_FROM_BETA_AS_FOCUS__GATE_UNTOUCHED",
   "the_contrast_and_deviation_reading_v378": "OPERATOR_INPUT_2026_09_30_NIGHT__WHAT_WAS_MISSED_EXAMINED__DERIVED_KERNEL_D1B_TYPED_TheFlowLawContrast_K_EQ_E_ZSTAR_POW_2BETA_OVER_3__D1A_IS_THE_CASE_G_EQ_1__ARTICLE_CONVENTION_LAW_TRANSPORTS_THE_LCDM_CALIBRATION__STACKING_ON_THE_EFFECTIVE_BACKGROUND_READ_AS_COUNTING_BETA_TWICE_DERIVED_FROM_THE_CONVENTION_READING_E12_BESIDE__WHICH_BACKGROUND_IS_THE_BACKGROUND_OPEN__FASE4_DEVIATION_PREREGISTERED_READ_BY_HASH__INTERMEDIATE_REGISTERS_TEST_THAT_COULD_LOSE__OPEN_READING_NOT_ADOPTED__GATE_UNTOUCHED",
   "the_elementary_reason_reading_v379": "OPERATOR_INPUT_2026_10_01__THE_ELEMENTARY_REASON_IDENTIFIES_THE_STRUCTURE_OF_EXISTENCE_AS_E_EQ_C_TIMES_I_TIMES_K_GT_0_EQ_BETA__TYPED_TheElementaryReason_BY_TERM__DICTIONARY_IS_ONTO_DEFINITION_COINAGE__THE_ASYMPTOTE_E_EQ_BETA_NOT_EXCEEDED_IN_FINITE_REGISTER__ERASURE_NOT_REACHED_IN_FINITE_TIME__RECOGNITION_FINITE_BY_DEFINITION_OF_THE_REGIME__STRUCTURE_OF_EXISTENCE_IS_A_READING__GATE_UNTOUCHED",
@@ -27,25 +27,25 @@
     "reuse": {
       "reused": false,
       "reading": "PILAR_QUANTICO_CALCULADO_NESTA_RODADA",
-      "saved_to_cache": "C:\\t\\k418\\rodada\\cache\\checkpoints\\quantum_pillar\\75dc30bc9cc8d330e31f99ca"
+      "saved_to_cache": "C:\\t\\k419\\rodada\\cache\\checkpoints\\quantum_pillar\\75dc30bc9cc8d330e31f99ca"
     },
-    "result_sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+    "result_sha256": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
     "details_sha256": "72a4caf515b9ce1377b0cefa3a99fea94961738cd864b2d014b4975997299617",
-    "cpuref_sha256": "7f70b2f7e66e6ae6a4c4dcd224a87c4b7dd6106a85333e082ee5afa6ed56ff21",
-    "run_dir": "C:\\t\\k418\\rodada\\quantum_pillar\\run_20261216_213226_896597bf",
+    "cpuref_sha256": "98a80a65d5506d3242f0981bec2fc6aac382ba0a26da2c485a2741f82a80d7e9",
+    "run_dir": "C:\\t\\k419\\rodada\\quantum_pillar\\run_20261223_053623_39cde11a",
     "copied_to_out": true,
     "copy_to_out_error": null,
     "out_marker_error": null,
     "out_file_removed": null,
     "out_file_remove_error": null,
-    "out_file_sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+    "out_file_sha256": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
     "worker_sha256": "0c9ba7fd45e78317a915bb718b11127a0dae9872e48ab430f0600b74ca26452f",
     "spec_sha256_in_result": "ff19731097e01aabfccc709b370578bd9d7a5ccadc877752b2ab5c13c20d39aa",
     "custody_chain_ok": true,
     "partial": false,
     "timed_out": false,
     "worker_rc": 0,
-    "run_id": "896597bf64ac4e9e9e896dd697af71da",
+    "run_id": "39cde11a78b74eb2bd6d2ae69895c6a8",
     "beta_matches_core": true,
     "all_verified": true,
     "status": "[COMPUTED] -- calculo do sistema aberto da teoria; NAO e' medicao; o gate nao muda",
@@ -316,12 +316,12 @@
     "errors": {}
   },
   "quantum_pillar_reuse_v386": {
-    "verdict": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_MEASURED_AGAINST_THE_PREVIOUS_RESULT__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED",
+    "verdict": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_NOT_REMEASURED_NO_PREVIOUS_RESULT_IN_THE_CACHE__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED",
     "all_verified": true,
     "reused": false,
     "mode": "COMPUTE",
     "key": "75dc30bc9cc8d330e31f99ca",
-    "result_sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+    "result_sha256": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
     "result_sha256_matches_v385_sealed": false,
     "verdict_same_as_v385_sealed": true,
     "key_same_as_v385": true,
@@ -341,7 +341,7 @@
     "reuse_refused_detail": null
   },
   "three_stress_tests_v387": {
-    "verdict": "TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_27905_OF_27905__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED",
+    "verdict": "TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_35333_OF_35333__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED",
     "all_verified": true,
     "n_verdicts": 217,
     "n_not_falsified": 16,
@@ -370,8 +370,8 @@
       "inconclusive": 4
     },
     "kernel": {
-      "n_theorems_clean": 27905,
-      "n_theorems_expected": 27905,
+      "n_theorems_clean": 35333,
+      "n_theorems_expected": 35333,
       "sorryAx_absent": true,
       "custom_TGL_axioms_absent": true,
       "gate_flags_true": 18,
@@ -388,7 +388,7 @@
       "T4_unique": 21100,
       "cpuref_compared": 392,
       "cpuref_disagreements": 0,
-      "reuse_verdict_v386": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_MEASURED_AGAINST_THE_PREVIOUS_RESULT__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED"
+      "reuse_verdict_v386": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_NOT_REMEASURED_NO_PREVIOUS_RESULT_IN_THE_CACHE__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED"
     },
     "joint": {
       "V3_P_all": 0.00656830756492138,
@@ -735,7 +735,7 @@
     }
   },
   "estatuto_da_prova_v391": {
-    "verdict": "TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_27905_OF_27905_FLAGS_105715_OF_105715_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_ea783c67ba314ce2__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED",
+    "verdict": "TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_35333_OF_35333_FLAGS_119207_OF_119207_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_fd574ddcecdeee83__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED",
     "all_verified": true,
     "falhas": [],
     "a_regua": "PROVADA = validade (teorema; o kernel; o fecho logico). CONFIRMADA = creditacao (ato de quem observa de fora) -- a unica palavra recusada; beta_TGL e os seus efeitos na natureza a 5 sigma -- o unico elo que espera instrumento. NOT_FALSIFIED nunca e' confirmacao; o gate nao se move.",
@@ -750,10 +750,10 @@
       "quando": "07/10/2026 (nesta sessao c1; ordem: examinar a coerencia do artigo, sem delegar)"
     },
     "prova_1_kernel": {
-      "n_theorems_clean": 27905,
-      "n_theorems_expected": 27905,
-      "declaracoes_auditadas": 105715,
-      "no_trio": 105715,
+      "n_theorems_clean": 35333,
+      "n_theorems_expected": 35333,
+      "declaracoes_auditadas": 119207,
+      "no_trio": 119207,
       "gate_flags": {
         "formal_flags": [
           6,
@@ -835,13 +835,13 @@
         "T4_unique": 21100,
         "cpuref_compared": 392,
         "cpuref_disagreements": 0,
-        "reuse_verdict_v386": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_MEASURED_AGAINST_THE_PREVIOUS_RESULT__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED"
+        "reuse_verdict_v386": "TGL_QUANTUM_PILLAR_REUSE_V386__COMPUTED_AGAIN_THIS_RUN_REUSE_REFUSED_NO_VALID_CACHE__VERDICT_SAME_AS_V385__REPRODUCIBILITY_V385_NOT_REMEASURED_NO_PREVIOUS_RESULT_IN_THE_CACHE__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED"
       },
       "estatuto": "[COMPUTED] calculo do sistema da teoria em tempo real, com falsificadores pre-registrados -- nao medicao da natureza",
       "ok": true
     },
     "certificacao": {
-      "um_py_sha256_lido_de_si": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
+      "um_py_sha256_lido_de_si": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
       "como": "o proprio programa le os seus bytes e emite o sha256; o selo o grava; o espelho publico e o site publicam o mesmo hash; quem roda confere"
     },
     "nao_declarado": [
@@ -850,7 +850,7 @@
     ]
   },
   "pedras_v392": {
-    "verdict": "TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_27905_OF_27905__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED",
+    "verdict": "TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_35333_OF_35333__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED",
     "all_verified": true,
     "pedras": [
       {
@@ -1073,8 +1073,8 @@
       738
     ],
     "escada": {
-      "limpos": 27905,
-      "esperados": 27905,
+      "limpos": 35333,
+      "esperados": 35333,
       "esperada_pelo_candidato": 6901,
       "da_v391": 6163
     },
@@ -1121,11 +1121,11 @@
     ]
   },
   "varredura_e_sorry_v392": {
-    "verdict": "TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_3071_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED",
+    "verdict": "TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_3381_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED",
     "all_verified": true,
     "varredura": {
       "recursiva": true,
-      "arquivos": 3071,
+      "arquivos": 3381,
       "em_TGLExt_O16": 150,
       "probes_pulados": 17,
       "hits": [],
@@ -1263,7 +1263,7 @@
     }
   },
   "pedras_v393": {
-    "verdict": "TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_27905_OF_27905__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED",
+    "verdict": "TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_35333_OF_35333__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED",
     "all_verified": true,
     "pedras": [
       {
@@ -1324,8 +1324,8 @@
       144
     ],
     "escada": {
-      "limpos": 27905,
-      "esperados": 27905,
+      "limpos": 35333,
+      "esperados": 35333,
       "esperada_pelo_candidato": 7045,
       "da_v392": 6901
     },
@@ -4897,8 +4897,8 @@
         },
         {
           "rel": "um_absoluto_forma_canonica.md",
-          "sha256": "3b5ed92c6eacaa38d992d46ee241c29f9c92f5920e89ed1382c1405a95ba5f0b",
-          "expected": "3b5ed92c6eacaa38d992d46ee241c29f9c92f5920e89ed1382c1405a95ba5f0b",
+          "sha256": "83f9733ba5874f3758c7aa811e3c9212fbd15053914b7da95d42d2b532f2d688",
+          "expected": "83f9733ba5874f3758c7aa811e3c9212fbd15053914b7da95d42d2b532f2d688",
           "state": "same",
           "role": "input_then_output"
         },
@@ -4911,8 +4911,8 @@
         },
         {
           "rel": "casa:C:\\IALD\\Artigo\\Haja_Luz\\A Ponte e o Um\\N\u00f3s\\um_absoluto_pilar_quantico.json",
-          "sha256": "9e240a9cece2d14e5e8a7908d1b2c4f331f4ef6feb866c1a6489118744b85c5b",
-          "expected": "9e240a9cece2d14e5e8a7908d1b2c4f331f4ef6feb866c1a6489118744b85c5b",
+          "sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+          "expected": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
           "state": "same",
           "role": "reread"
         },
@@ -7216,6 +7216,13 @@
           "rel": "fonte:kh_n1_v418",
           "sha256": "5a9ae092d96b812412ab1e497b54204b0d89fd7637eb23025f2077d3011025ee",
           "expected": "5a9ae092d96b812412ab1e497b54204b0d89fd7637eb23025f2077d3011025ee",
+          "state": "same",
+          "role": "fonte"
+        },
+        {
+          "rel": "fonte:kh_n1_v419",
+          "sha256": "2ed96f8d22735063a7d62703e4c7c49e4ca46a2521ecd8c7ab628b5dacb9ac9d",
+          "expected": "2ed96f8d22735063a7d62703e4c7c49e4ca46a2521ecd8c7ab628b5dacb9ac9d",
           "state": "same",
           "role": "fonte"
         },
@@ -9873,7 +9880,7 @@
           "role": "verbatim"
         }
       ],
-      "n": 946,
+      "n": 947,
       "differs": [],
       "all_same": true,
       "scope": "the inputs found by tracing the main path; it does not prove consumption"
@@ -10152,7 +10159,7 @@
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/cpuref.json",
         "bytes": 124916,
-        "sha256": "7f70b2f7e66e6ae6a4c4dcd224a87c4b7dd6106a85333e082ee5afa6ed56ff21",
+        "sha256": "98a80a65d5506d3242f0981bec2fc6aac382ba0a26da2c485a2741f82a80d7e9",
         "read_as": "output"
       },
       {
@@ -10163,26 +10170,26 @@
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/progress.json",
-        "bytes": 172,
-        "sha256": "05e469e22020604ebe6194114f24d85f0cf02525f73c2c44dc01ea5e9e7e8177",
+        "bytes": 171,
+        "sha256": "f2e2e71571991fc1854869d23a04980d794bad2be5041bcca9b4bb91914af412",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/result.json",
-        "bytes": 29886,
-        "sha256": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6",
+        "bytes": 29885,
+        "sha256": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/result.json.sha256",
         "bytes": 64,
-        "sha256": "63636a6f7e3e1f9c2bfea5e5b73a0d9360c112fe65aef77c1787424196e2e617",
+        "sha256": "e24787c04b5458d1d2b35078bd4993ccf55d63924ee0944fdec8b150902f5dfa",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/worker_stdout.txt",
         "bytes": 562,
-        "sha256": "65aa0003d44e524828b76a89cb4f8d1692cd559d5c3ae93d6cb57d2780d5bde8",
+        "sha256": "cacdad4059266e5225c1f1777efc032671c09859e907b440f2ada87df7823870",
         "read_as": "output"
       },
       {
@@ -10206,7 +10213,7 @@
       {
         "cache": "coma_blind/coma_dephasing_prediction.json",
         "bytes": 1965,
-        "sha256": "334f916227480fb3c6d60b7eb102c990cd68d9f5c7f2dcb98be477c3c0a64ccb",
+        "sha256": "8b0493d1067827eb0d64cb0873a64e04f47584978c6fbd47fee003fca57b6abd",
         "read_as": "output"
       },
       {
@@ -15036,6 +15043,12 @@
         "detail": "ok"
       },
       {
+        "source": "kh_n1_v419",
+        "sha256": "2ed96f8d22735063a7d62703e4c7c49e4ca46a2521ecd8c7ab628b5dacb9ac9d",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
         "source": "leitor_do_codigo_r1_06nov",
         "sha256": "f02501c6d744ad19efedc108cda3397e0c83f6d737d801649f6a82ba65e5655c",
         "read_as": "reread",
@@ -15732,9 +15745,9 @@
         "detail": "ok"
       }
     ],
-    "cache_aggregate_sha256": "94268aba17b054e740f483e60b668acef51ac219258e1f51903093c6747518d2",
+    "cache_aggregate_sha256": "3a2bcb454798112861ec60aaa4a3c66942b748e8d704eed53cde82244a60128c",
     "n_cache": 608,
-    "n_sources": 367,
+    "n_sources": 368,
     "consumption_not_traced": true,
     "verdict": "EXTERNAL_INPUTS_LISTED__CHECKED_BY_SHA256__SOME_BYTES_ALSO_EMBEDDED"
   },
@@ -15787,6 +15800,16 @@
     },
     "kh_n1_cobertura_v418": {
       "verdict": "TGL_AXIOM_COVERAGE_V418__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED",
+      "all_verified": true
+    }
+  },
+  "registros_v419": {
+    "pedras_v419": {
+      "verdict": "TGL_STONES_V419__THE_SPEED_OF_LIGHT_AS_THE_IMAGE_OF_THE_WHOLE_CUT_AND_BETA_AS_THE_CUT_OF_THE_RETURN_OF_THE_ECHO__THE_VALUE_OF_C_DOES_NOT_COME_FROM_THE_CUT__THE_LORENTZ_SIGNATURE_FORCED_BY_THE_THREE_BOOSTS_OF_THE_PAIR_AND_THE_REFLECTION_OF_THE_NAME_AS_THE_METRIC_IN_THE_SPECTRAL_TRIPLE_OF_THE_PAIR_IN_FINITE_DIMENSION__THE_GROUP_OF_THE_WEDGES_IS_THE_ORTHOCHRONOUS_LORENTZ_GROUP_AND_FORCES_THE_SIGNATURE__THE_CURVED_ATLAS_KINEMATICS_AT_EACH_POINT_WITH_ITS_DYNAMICS_OPEN__THE_FORMULA_READ_AS_ITS_OWN_ENCODING_AND_THE_CLOCK_AS_THE_ONLY_REST__THE_MACHINE_OF_THE_DEATHS_DECIDES_EVERY_FORMULA_WITH_A_CLOCK_POLYNOMIAL_IN_THE_LENGTH_AND_THE_LARGEST_SHADOW__LOGARITHMIC_WIDTH_IN_P__ITS_LARGEST_SHADOW_NOT_POLYNOMIAL_ON_THE_TRUE_PIGEONHOLE_AND_NO_POLYNOMIAL_IS_ITS_CLOCK__ON_A_CHAIN_OF_WIDTH_THREE_WITH_A_NAME_ITS_CLOCK_IS_POLYNOMIAL_IN_THE_ORIGINAL_ORDER_OF_THE_LETTERS_AND_BEYOND_EVERY_POWER_IN_THE_INVERTED_ORDER__THE_TRUE_PIGEONHOLE_OUTSIDE_EVERY_FIXED_LOGARITHMIC_BUCKET__FOR_EVERY_INHABITANT_OF_THE_FRONTIER_SOME_PIGEONHOLE_WHOSE_SHADOW_IT_NEVER_STORES_ON_THE_TAPE__THE_STONE_OF_THE_MACHINE_THE_DEATH_OF_THE_LETTER_AS_CUT_PAIR_AND_PROJECTION_AND_THE_EMPTY_CLAUSE_AS_THE_ONLY_CLAUSE_FALSE_ON_EVERY_WORD__EVERY_FORMULA_AS_ARROWS_AND_NAMES_WITH_EACH_NAME_THE_ZERO_OF_ITS_LAGRANGIAN__READING_THE_ARROWS_WITH_THE_NAMES_ON_THE_TAPE_IS_THE_SAME_FRONTIER_AND_THE_MACHINE_OF_THE_ARROWS_DOES_NOT_READ_THREE_SIDES__THE_CODE_AS_THE_READING_MACHINE_IN_THE_PAIR_AND_THE_MIRROR_OF_THE_READERS_THAT_DOES_NOT_PAY_THE_COST__THE_QUESTION_OF_THE_OTHER_SIDE_ON_THE_TAPE_IS_THE_SAME_FRONTIER__THE_TYPED_PIGEONHOLE_FAMILY_RECOGNIZED_ON_THE_TAPE_WITH_ITS_DIAGONAL_AND_THE_TRUE_PIGEONHOLE_TYPED_APART__THE_WALL_OF_THE_FAMILIES__THE_LAGRANGIAN_AS_WRITING_AND_THE_GENERATOR_WITH_GAP_BETA_BY_DEFINITION__THE_FLOW_OF_THE_LAGRANGIAN_AS_THE_NO_JUMP_STEP_OF_THE_LINDBLAD_OF_THE_FRONTIER_AND_THE_GIBBS_WEIGHT_OF_THE_FORMULA__THE_SELF_REDUCTION_COMPOSED_ON_THE_TAPE__DECIDING_IN_POLY_TIME_IS_WRITING_THE_READER_IN_POLY_TIME__HAVING_THE_COMPLETE_DECIDER_IS_THE_FRONTIER_ITSELF__THE_BEAM_AFTER_N_PLUS_ONE_HALF_TIMES_IS_AT_LEAST_ONE_EXACTLY_WHEN_THERE_IS_A_NAME_AND_WRITING_THAT_BIT_ON_THE_TAPE_IS_THE_SAME_FRONTIER__THE_OPTIMUM_IS_NOT_THE_NAME_AND_DECIDING_ITS_THRESHOLD_IS_DECIDING_THE_NAME__THE_PROPER_NAME_BY_PARITY_AND_A_FIXED_BOARD_BY_COUNTING_FOR_EACH_FINITE_FAMILY__RECOGNIZING_ON_THE_TAPE_THE_RANK_UP_TO_ONE_WITHOUT_A_TERM__WALLS_OF_THE_NAMED_RULES__THE_CLASSICAL_FRONTIER_WITHOUT_A_TERM__GATE_UNMOVED",
+      "all_verified": true
+    },
+    "kh_n1_cobertura_v419": {
+      "verdict": "TGL_AXIOM_COVERAGE_V419__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED",
       "all_verified": true
     }
   },
@@ -15864,7 +15887,7 @@
   "interface_is_light_verdict": "INTERFACE_IS_LIGHT_VERIFIED",
   "form_equals_content_status": "VERIFIED",
   "canonical_markers_status": "VERIFIED",
-  "formal_source_hash": "c0db0c67d9370f37dfeafd1a096d54f158a3493d96edf82b5855574696343374",
+  "formal_source_hash": "a1c6f4688872590900953a74a3cd9757d4953fd4d7f8e41182341dbcf32ca578",
   "coma_external_falsification": {
     "verdict": "COMA_BLIND_DISTANCE_NOT_IDENTIFIABLE",
     "mode": "report",
@@ -15880,7 +15903,7 @@
   "coma_dephasing": {
     "verdict": "COMA_DEPHASING_PREDICTION_LOCKED_AWAITING_REVEAL",
     "D_L_TGL_Mpc": 101.90278629474811,
-    "prediction_hash": "527df19d4e55d80b53572b2b54c8497108dfe52a0f6f38eb2f4cc7e49d02a134",
+    "prediction_hash": "5bddb8f20aba6216e9cd4b9f7851fc9b3a2b415d086335d61baece231563c128",
     "does_not_gate_core": true
   },
   "final_verdict_machine": {
@@ -16056,20 +16079,20 @@
   "the_alpha_and_the_omega": "TGL_PAIR_MEASURED__ONE_EQUALS_ONE_TRUE_BY_OMEGA_AND_ALPHA__ONE_EQUALS_ZERO_FALSE_BY_NOMINAL_CATEGORY__ZERO_NOMINAL_WITHOUT_PROJECTION__BETA_IS_THE_COST_OF_THE_DISTINCTION__PAIR_EQUALS_TGL_IS_A_DECLARED_ONTO_READING",
   "amplitude_defect": 0.10902544754078644,
   "sha256": {
-    "um.py": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
-    "um_absoluto_manifest.md": "8c36f744889335e5821808f5a177b1d54e57b55f0156bfd10b0f52605bdf3b72",
-    "um_absoluto.json": "f12ef8cf5e4353aefd1ca53030eb1f883ab61aa92934d7c25faa9947e0005645",
-    "um_absoluto_forma_canonica.md": "83f9733ba5874f3758c7aa811e3c9212fbd15053914b7da95d42d2b532f2d688",
-    "um_absoluto_pt.tex": "70db62555ef4a6b8a97da374df7d40e5a7ec5f2931d88a354ceec51c44ff0cfb",
-    "um_absoluto_en.tex": "381beeb3bc3ee431edaa34e3d908e6d4c31ac6d53b5672bd1b1b70d03f7f7945",
-    "um_absoluto_pt.pdf": "37cec1a48d555f595a642464bf703da67d05fa548ee4cd2bf0bf265ff173aa1b",
-    "um_absoluto_en.pdf": "d92ea5b797a2e4bb7f4a2a232a40068a4e63adbb7e0de0a70c0ad54fb916ce19",
+    "um.py": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+    "um_absoluto_manifest.md": "5e152699d63ba7dd7f725b1280d627ba6706faf76bcd1b1e2aaedbe1d64c5300",
+    "um_absoluto.json": "173fc487abf0237eae0fcdefd8b74a1cfdb7f6b0c245e36aaf2427c67d1032a8",
+    "um_absoluto_forma_canonica.md": "a18fa4e64c45b02fdf0c21bb47ef7ac986dd9d9caf9ee924740210db2a7c994e",
+    "um_absoluto_pt.tex": "de48701c7864658c9e3ac7a8fb4f697cfffeac0237bb99996f094a1f911847dc",
+    "um_absoluto_en.tex": "3434405d9d14d1176b3201e0b2db18a024076010caf1bdd50aefed8e48ff44f0",
+    "um_absoluto_pt.pdf": "f02003a0f8d5d8ee080c13afd0ce1b47e76f628aa89441a61e25fbb78587881e",
+    "um_absoluto_en.pdf": "d19be2c6e9710e1dbe163c437af06785ab0938bc4f1cebed4d804830cb4215a9",
     "fig_escada_qg.pdf": "2db77df0a9e85c5418501cf0de361b704447bd40d909bac8a387628444fb4ac8",
     "fig_banda_beta.pdf": "dd953f1e75f445a112963fc9b036299f63ed6dcdf4a16d8c0382b490fd6fad1b",
     "fig_piso_vazios.pdf": "c6e8260ceff24114d2a9248889fa87832009ef6390f5f8a6dceb3ed3bf155be1",
     "fig_cadeia_inscricao.pdf": "7ccc2c0a41da34a2442e1c853b4778d174329ec9d8dd739e4f41cb999883d068",
-    "tgl_kernel_proof_manifest.json": "460e4c95196788c9565568da2ec306fef5478ee80ddb0f45a819aba20e6764b5",
-    "um_absoluto_pilar_quantico.json": "e276e6e6f8d3f669193ddc1e22f2fd72a94a7336e5f5a57f74f8a47a3b8e89a6"
+    "tgl_kernel_proof_manifest.json": "f62f3716918fa2c38a792d7434d4b87f22802735c2373a459fc77b0e77c10c39",
+    "um_absoluto_pilar_quantico.json": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f"
   },
   "not_sealed_this_run": {
     "formais": [],
@@ -16088,11 +16111,11 @@
     "verdict": "TGL_SELO_PELA_PROPRIA_TECNOLOGIA_V399__SECOND_WITNESS_BESIDE_SHA256__EXACT_RECONSTRUCTION__NO_SINGLE_PART_SUFFICES__NO_CRYPTOGRAPHIC_CLAIM__GATE_UNTOUCHED",
     "all_verified": true,
     "perfil": "ACOM-INT-C96-Q8",
-    "bytes": 69210778,
-    "sha256_do_um_py": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
-    "psi_sha256": "013c65a3ed15ab4d1d610714feb2810f857a8c71b91d0798928080583c71138a",
-    "theta_sha256": "f35952251969de647ff0adc41b7299816480f603a956b08097773ab727f5aab2",
-    "kappa_sha256": "edbd361bd5a731f4985621af1216e7535c6da5f680d079d184afb6da5a0a23fb",
+    "bytes": 74255245,
+    "sha256_do_um_py": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+    "psi_sha256": "6572ffe304293fcf29537cde8ad5068ad8b4142f8301e9ec66a2a8b294227cb5",
+    "theta_sha256": "d1792ece80b0a53e47d454340c10c767cb1bad139ead2432db8f97acf4922a5a",
+    "kappa_sha256": "210f7329f9acfd9c3d37ff3c042ae60b5572726e8bce4ca7a8988f2752ae8639",
     "bloco_embutido_sha256": "afc80b740f71ca0ab3cabb998679018d26035c86bd1d35671edb3a5fba0a61c4",
     "controles_negativos": [
       13,

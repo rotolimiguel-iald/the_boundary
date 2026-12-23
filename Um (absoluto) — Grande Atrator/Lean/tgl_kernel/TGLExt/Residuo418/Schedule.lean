@@ -79,10 +79,3 @@ theorem size_plain (n : Nat) : 2*unary (groups false n) = 9*n*n+17*n+32 := by
 
 end Basin418
 
-#print axioms Basin418.old_heads
-#print axioms Basin418.thin_groups
-#print axioms Basin418.delete_first
-#print axioms Basin418.order_cover
-#print axioms Basin418.automatic_order
-#print axioms Basin418.count_twins
-#print axioms Basin418.size_plain

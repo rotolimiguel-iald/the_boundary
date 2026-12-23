@@ -104,13 +104,3 @@ theorem common_suffix (b p q : ℕ) {α : Type} [Fintype α] (future : α → �
 end
 end Lens418
 
-#print axioms Lens418.unary_budget
-#print axioms Lens418.clear
-#print axioms Lens418.bits
-#print axioms Lens418.one_term
-#print axioms Lens418.exact_image
-#print axioms Lens418.integer_threshold
-#print axioms Lens418.exact_count
-#print axioms Lens418.integer_division
-#print axioms Lens418.top_digit
-#print axioms Lens418.common_suffix

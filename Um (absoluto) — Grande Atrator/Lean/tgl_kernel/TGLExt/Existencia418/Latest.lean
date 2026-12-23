@@ -29,6 +29,3 @@ theorem maximum_pivot_separation (n : Nat) :
 
 end Exist418
 
-#print axioms Exist418.log_window_on_pr
-#print axioms Exist418.new_input
-#print axioms Exist418.maximum_pivot_separation

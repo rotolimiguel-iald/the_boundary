@@ -67,9 +67,3 @@ theorem same_reading (e : chainIdx m ≃ Assignment (m+1)) (φ : CNF (m+1)) :
 end
 end Omega418
 
-#print axioms Omega418.fair_bit
-#print axioms Omega418.fair_word
-#print axioms Omega418.level_size
-#print axioms Omega418.read_sum
-#print axioms Omega418.read_uniform
-#print axioms Omega418.same_reading

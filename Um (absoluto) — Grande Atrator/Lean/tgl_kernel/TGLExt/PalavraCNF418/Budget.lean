@@ -138,17 +138,3 @@ theorem packet_bound (n : Nat) (f : Formula) :
 
 end Word418
 
-#print axioms Word418.mass_cons
-#print axioms Word418.mass_append
-#print axioms Word418.charge_once
-#print axioms Word418.half
-#print axioms Word418.shorter
-#print axioms Word418.shrink_clause
-#print axioms Word418.shrink
-#print axioms Word418.local_bill
-#print axioms Word418.total_bill
-#print axioms Word418.number_length
-#print axioms Word418.clause_length
-#print axioms Word418.formula_length
-#print axioms Word418.wire_length
-#print axioms Word418.packet_bound

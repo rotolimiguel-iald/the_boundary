@@ -54,6 +54,3 @@ theorem same_input (n : ℕ) (s : ℝ) :
 end Basin418
 end
 
-#print axioms Basin418.stack_and_time
-#print axioms Basin418.one_leaf
-#print axioms Basin418.same_input

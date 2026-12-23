@@ -135,12 +135,3 @@ theorem verified (f : Formula) :
 
 end Word418
 
-#print axioms Word418.number_ok
-#print axioms Word418.parse_ok
-#print axioms Word418.list_ok
-#print axioms Word418.literal_ok
-#print axioms Word418.f_ok
-#print axioms Word418.letter_ok
-#print axioms Word418.recover_posts
-#print axioms Word418.wire_ok
-#print axioms Word418.verified

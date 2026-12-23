@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 12 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 14 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 12 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-12 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/modulos
+14 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/modulos
 
 **DOCUMENTO**
 
@@ -40,7 +40,9 @@ Pasta do repositorio the_boundary com 12 arquivo(s) rastreado(s).
 | `parte_10.md` | Os modulos do kernel (um verbete por modulo), parte 10 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_10.md) |
 | `parte_11.md` | Os modulos do kernel (um verbete por modulo), parte 11 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_11.md) |
 | `parte_12.md` | Os modulos do kernel (um verbete por modulo), parte 12 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_12.md) |
+| `parte_13.md` | Os modulos do kernel (um verbete por modulo), parte 13 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_13.md) |
+| `parte_14.md` | Os modulos do kernel (um verbete por modulo), parte 14 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_14.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-17 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-23 -- nao editar a mao

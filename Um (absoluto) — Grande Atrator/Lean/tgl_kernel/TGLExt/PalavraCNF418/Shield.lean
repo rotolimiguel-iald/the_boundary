@@ -54,14 +54,4 @@ theorem hard (f : Formula) (w : Bits) :
     checks (shield f) (false::w) = true ↔ checks f w = true := by
   simp [checks,shield,List.all_eq_true,List.any_eq_true,suffixLit]
 
-#eval ([[],[[]],[[(0,true)]],[[(0,true)],[(0,false)]]] : List Formula).map fun f =>
-  let w := List.replicate (unary f) false
-  (unary f,unary (shield f),checks (shield f) (true::w),
-   (openZero [] (rawZero 0 (unary f+1) (shield f) [])).bind fun t => t.bind List.head?)
 end Word418
-#print axioms Word418.weight_shift
-#print axioms Word418.weight_shield
-#print axioms Word418.twice_input
-#print axioms Word418.shield_depth
-#print axioms Word418.easy
-#print axioms Word418.hard

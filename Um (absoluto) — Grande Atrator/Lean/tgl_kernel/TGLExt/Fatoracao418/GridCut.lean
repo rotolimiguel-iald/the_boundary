@@ -178,15 +178,4 @@ theorem explicit_tree_lower (hr : 2 ≤ r) (T : Fusion r) (whole : region T = Fi
 
 end TGLExt.GridCut418
 
-#print axioms TGLExt.GridCut418.adjacent_change
-#print axioms TGLExt.GridCut418.mixed_pays_edge
-#print axioms TGLExt.GridCut418.mono_line
-#print axioms TGLExt.GridCut418.missing_index
-#print axioms TGLExt.GridCut418.opposite_rectangle
-#print axioms TGLExt.GridCut418.rectangle_small
-#print axioms TGLExt.GridCut418.mixed_lower
-#print axioms TGLExt.GridCut418.cut_lower
-#print axioms TGLExt.GridCut418.balanced_part
-#print axioms TGLExt.GridCut418.every_tree_has_cut
-#print axioms TGLExt.GridCut418.explicit_tree_lower
 

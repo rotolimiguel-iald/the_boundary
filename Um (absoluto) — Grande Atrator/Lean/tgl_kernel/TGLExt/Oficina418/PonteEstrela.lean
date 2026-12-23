@@ -80,7 +80,7 @@ theorem both_sides (G : Form) (P : M2) (a : Across G P) :
 
 theorem embed_is_hermitian (v : Four) : (embed v).IsHermitian := by
   rw [embed_eq_existing]
-  exact hermitian_isHermitian .. 
+  exact hermitian_isHermitian ..
 
 theorem normalized_singular_is_atom (G : Form) (h : SpectralStar G)
     (v : Four) (tr : (embed v).trace = 1) (sing : (embed v).det = 0) :
@@ -204,23 +204,3 @@ theorem finite_pair_result (ρ : M2) (unit : ρ.trace = 1) :
 end
 end StarLift418
 
-#print axioms StarLift418.event_reading
-#print axioms StarLift418.read_star
-#print axioms StarLift418.event_hermitian
-#print axioms StarLift418.realizes_star
-#print axioms StarLift418.only_one_side
-#print axioms StarLift418.both_sides
-#print axioms StarLift418.embed_is_hermitian
-#print axioms StarLift418.normalized_singular_is_atom
-#print axioms StarLift418.quad_scale
-#print axioms StarLift418.singular_zero
-#print axioms StarLift418.axis_trace
-#print axioms StarLift418.axis_repeat
-#print axioms StarLift418.unit_reading
-#print axioms StarLift418.unique_extension
-#print axioms StarLift418.only_extension
-#print axioms StarLift418.both_atoms_zero
-#print axioms StarLift418.same_reading
-#print axioms StarLift418.both_actions
-#print axioms StarLift418.signature_from_star
-#print axioms StarLift418.finite_pair_result

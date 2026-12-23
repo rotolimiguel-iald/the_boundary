@@ -137,14 +137,4 @@ theorem forced_first_charged_decision (f : Fm) (h : FirstHits f) :
 
 end Factored418
 
-#print axioms Factored418.first_shrinks
-#print axioms Factored418.first_binary
-#print axioms Factored418.binary_leaf
-#print axioms Factored418.first_split_shape
-#print axioms Factored418.first_hybrid_shape
-#print axioms Factored418.first_charged_decision
-#print axioms Factored418.split_decision
-#print axioms Factored418.split_paid
-#print axioms Factored418.readFirst_correct
-#print axioms Factored418.forced_first_charged_decision
 

@@ -6,8 +6,8 @@ set_option maxHeartbeats 3500000
 namespace Relay418
 open Exist418 Basin418 Word418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo
-open TGLExt.OTransporteDoDesenho
+open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo.Escolha418
+open TGLExt.OTransporteDoDesenho.Escolha418
 
 def covered (s : List Nat) (f : Formula) : Prop :=
   ∀ c ∈ f, ∀ p ∈ c, p.1 ∈ s
@@ -162,16 +162,3 @@ theorem short_account (f : Formula) :
   split <;> simp [relogio]
 
 end Relay418
-#print axioms Relay418.progress
-#print axioms Relay418.endpoint
-#print axioms Relay418.terminates
-#print axioms Relay418.plans_cover
-#print axioms Relay418.solves
-#print axioms Relay418.every_input
-#print axioms Relay418.length_drawings
-#print axioms Relay418.envelope
-#print axioms Relay418.slope_clock
-#print axioms Relay418.descent_clock
-#print axioms Relay418.raw_count
-#print axioms Relay418.terminal_yes
-#print axioms Relay418.short_account

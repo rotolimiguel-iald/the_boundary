@@ -5,12 +5,10 @@ import TGLExt.OPesoEOGradienteNegativo
 /-!
 # A morte no poço, para que se torne sinal
 
-Leitura [ONTO] (operador, 17/12/2026): «acho que já temos a realização, que é a morte no poço para que se
-torne sinal».
+Leitura [ONTO]: «a realização é a morte no poço para que se torne sinal».
 
 `morte i φ`: a letra `i` morre; ficam as cláusulas sem ela e entram as setas (resolventes) entre as que só a
-afirmam e as que só a negam (as que a têm nas duas faces valem sempre e saem). É a morte de
-`OPesoEOGradienteNegativo.morre`, aqui em `CNF n`.
+afirmam e as que só a negam (as que a têm nas duas faces valem sempre e saem). Tem a forma da morte de `OPesoEOGradienteNegativo.morre`, aqui em `CNF n`, sem ser a mesma: aqui a cláusula com as duas faces da letra sai; lá ela entra nas setas, e o resolvente tira os repetidos. Nenhum termo liga as duas.
 
 **Derivado.**
 
@@ -22,18 +20,12 @@ afirmam e as que só a negam (as que a têm nas duas faces valem sempre e saem).
 3. ★ `o_veredito_da_ultima_morte`: há Nome se e só se, depois das `n` mortes, não resta cláusula. A morte
    letra a letra realiza o bit do bootstrap (`OBootstrapDoBrilho`) em `n` mortes.
 
-4. ★ `a_morte_e_a_projecao` e ★ `o_custo_morto_e_o_minimo`: a morte da letra é a projeção por extremo: o
-   custo morto em `x` é zero se e só se o mínimo do custo sobre as duas faces da letra é zero. É a
-   eliminação de uma variável por mínimo, a operação da transformada de Legendre–Fenchel e do dual de
-   Lagrange (operador: «Transformada de Legendre, dualidade de Lagrange»), aqui na versão booleana; o
-   conjugado convexo não está tipado.
+4. ★ `a_morte_e_a_projecao` e ★ `o_custo_morto_zera_onde_zera_o_minimo`: uma palavra passa depois da morte se e só se alguma das duas faces da letra passa antes, e o custo morto em `x` é zero se e só se o mínimo do custo sobre as duas faces da letra é zero (os valores podem diferir: só os zeros coincidem). Ler essa eliminação pelo mínimo como a operação da transformada de Legendre–Fenchel e do dual de Lagrange, aqui na versão booleana, é leitura [ONTO]; o conjugado de Legendre–Fenchel do custo da letra nas duas faces, e a sua ligação ao custo morto, estão em `APrimitivaNaFita` (`legendreDaLetra`, `a_morte_zera_onde_zera_o_legendre_em_zero`).
 
 **Onde custa.** ★ `o_tamanho_da_morte`: o número de cláusulas depois de uma morte é o das que não têm a letra
 mais o PRODUTO das que só a afirmam pelas que só a negam. O relógio conta `n` mortes; o preço de cada morte é
-o tamanho que ela herda, e o produto pode compor-se de morte em morte. `toda_morte_pode_subir_o_peso`
-(selado): há fórmula com Nome em que toda morte sobe o peso. Cota polinomial do tamanho ao longo das `n`
-mortes não está provada; para famílias como a casa dos pombos ela é falsa [KNOWN, fora do kernel: Haken 1985,
-Davis–Putnam exponencial]. Realizar o bit na fita com relógio polinomial é `AFronteira`, que segue [OPEN].
+o tamanho que ela herda, e o produto pode compor-se de morte em morte. `toda_morte_pode_subir_o_peso` (selado): como tipado, o enunciado vale também sem nenhuma morte (`m = 0`); o exemplo com Nome em que as 12 mortes `morre` sobem o peso é `sem_descida_tem_nome`, com `em_sem_descida_toda_morte_sobe_o_peso`, no módulo `Escolha418.Relay` (selados). Cota polinomial do tamanho ao longo das `n`
+mortes não está provada; para a casa dos pombos de Haken, sem a diagonal (`n + 1` pombos em `n` buracos), ela é falsa [KNOWN, fora do kernel: Haken 1985, Davis–Putnam exponencial]. Realizar o bit na fita com relógio polinomial é `AFronteira`, que segue [OPEN].
 -/
 
 set_option autoImplicit false
@@ -247,9 +239,10 @@ theorem a_morte_e_a_projecao (i : Fin n) (φ : CNF n) (x : Assignment n) :
     have t := transfere i E (a_morte_apaga_a_letra i φ E hE) _ (x i) (a_morte_guarda_o_nome i φ _ hb E hE)
     rwa [Function.update_idem, Function.update_eq_self] at t
 
-/-- ★ **O CUSTO MORTO É O MÍNIMO NA LETRA** (a eliminação da variável por mínimo, a operação da
-transformada de Legendre–Fenchel e do dual de Lagrange, aqui na versão booleana). -/
-theorem o_custo_morto_e_o_minimo (i : Fin n) (φ : CNF n) (x : Assignment n) :
+/-- ★ **O CUSTO MORTO ZERA ONDE ZERA O MÍNIMO NA LETRA**: o custo depois da morte é zero se e só se o
+mínimo do custo nas duas faces da letra é zero (os valores podem diferir: só os zeros coincidem; a eliminação da variável por mínimo; lê-la como a transformada
+de Legendre–Fenchel e o dual de Lagrange, aqui na versão booleana, é leitura [ONTO]). -/
+theorem o_custo_morto_zera_onde_zera_o_minimo (i : Fin n) (φ : CNF n) (x : Assignment n) :
     custoCNF (morte i φ) x = 0 ↔
       min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) = 0 := by
   rw [custoCNF_zero_sse, a_morte_e_a_projecao, Nat.min_eq_zero_iff, custoCNF_zero_sse,
@@ -284,7 +277,7 @@ theorem o_tamanho_da_morte (i : Fin n) (φ : CNF n) :
           (φ.filter fun D => nega i D && !afirma i D).length := by
   simp [morte, List.length_flatMap, List.map_const', List.sum_replicate]
 
-/-- Há fórmula com Nome em que toda morte sobe o peso (selado). -/
+/-- Como tipado, o enunciado vale também sem nenhuma morte (`m = 0`); o exemplo com Nome em que as 12 mortes `morre` sobem o peso é `sem_descida_tem_nome`, com `em_sem_descida_toda_morte_sobe_o_peso`, no módulo `Escolha418.Relay` (selados). -/
 theorem toda_morte_pode_subir_o_peso :
     ¬ ∀ (m : ℕ) (f : List (List (ℕ × Bool))),
       (∀ i, i < m → OPesoEOGradienteNegativo.peso f < OPesoEOGradienteNegativo.peso
@@ -294,13 +287,3 @@ theorem toda_morte_pode_subir_o_peso :
 
 end TGLExt.AMorteNoPocoComoSinal
 
-#print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_guarda_o_nome
-#print axioms TGLExt.AMorteNoPocoComoSinal.a_letra_morta_se_reergue
-#print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_e_fiel
-#print axioms TGLExt.AMorteNoPocoComoSinal.depois_de_todas_as_mortes_nao_resta_letra
-#print axioms TGLExt.AMorteNoPocoComoSinal.o_veredito_da_ultima_morte
-#print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_realiza_o_bit
-#print axioms TGLExt.AMorteNoPocoComoSinal.o_tamanho_da_morte
-#print axioms TGLExt.AMorteNoPocoComoSinal.toda_morte_pode_subir_o_peso
-#print axioms TGLExt.AMorteNoPocoComoSinal.a_morte_e_a_projecao
-#print axioms TGLExt.AMorteNoPocoComoSinal.o_custo_morto_e_o_minimo

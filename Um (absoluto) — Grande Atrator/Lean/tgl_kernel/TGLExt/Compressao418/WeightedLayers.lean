@@ -181,16 +181,4 @@ theorem lower_nonpos (ht : 4 * (d + 1) ≤ t)
 end Graph
 end TGLExt.WeightedLayers
 
-#print axioms TGLExt.WeightedLayers.gap_bound
-#print axioms TGLExt.WeightedLayers.rate_nonneg
-#print axioms TGLExt.WeightedLayers.rate_pos
-#print axioms TGLExt.WeightedLayers.reciprocal
-#print axioms TGLExt.WeightedLayers.edge_square
-#print axioms TGLExt.WeightedLayers.edge_nonneg
-#print axioms TGLExt.WeightedLayers.diagonal_identity
-#print axioms TGLExt.WeightedLayers.tail_nonneg
-#print axioms TGLExt.WeightedLayers.node_split
-#print axioms TGLExt.WeightedLayers.incoming_count
-#print axioms TGLExt.WeightedLayers.layer_nonneg
-#print axioms TGLExt.WeightedLayers.lower_nonpos
 

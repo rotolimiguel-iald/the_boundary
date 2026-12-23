@@ -91,11 +91,3 @@ theorem clipping_before_a_discount_can_fail :
     clip ((1/2) * 2) ≠ clip ((1/2) * clip 2) := by norm_num [clip]
 
 end Relay418
-#print axioms Relay418.partition_band
-#print axioms Relay418.exact_count_band
-#print axioms Relay418.exact_count
-#print axioms Relay418.clipped_sum
-#print axioms Relay418.cases_clip
-#print axioms Relay418.clipped_reading
-#print axioms Relay418.clipped_from_bit
-#print axioms Relay418.clipping_before_a_discount_can_fail

@@ -111,10 +111,3 @@ theorem transfer (i : Nat) (f : Formula) (x : Word) :
 
 end Word418
 
-#print axioms Word418.valid_iff
-#print axioms Word418.free_literal
-#print axioms Word418.split_at
-#print axioms Word418.product_ok
-#print axioms Word418.image_ok
-#print axioms Word418.restore_any
-#print axioms Word418.transfer

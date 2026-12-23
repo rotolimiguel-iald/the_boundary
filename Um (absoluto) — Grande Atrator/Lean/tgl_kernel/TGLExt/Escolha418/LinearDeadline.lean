@@ -117,13 +117,3 @@ theorem additive_reader {n : ℕ} (φ : CNF n) {β z : ℝ} (hβ : 0 < β) (h1 :
 
 end Lens418
 
-#print axioms Lens418.rate_pos
-#print axioms Lens418.target_pos
-#print axioms Lens418.extremal
-#print axioms Lens418.tail_bound
-#print axioms Lens418.threshold
-#print axioms Lens418.universal_threshold
-#print axioms Lens418.minimum_step
-#print axioms Lens418.affine_sufficient
-#print axioms Lens418.deadline_reader
-#print axioms Lens418.additive_reader

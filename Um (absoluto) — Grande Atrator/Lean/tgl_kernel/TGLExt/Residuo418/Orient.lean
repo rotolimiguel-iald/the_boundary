@@ -122,13 +122,3 @@ theorem cut_subset (x : Word) (f : Formula) (t : Nat) : findCut x f t ⊆ f := b
 
 end Basin418
 
-#print axioms Basin418.convert_back
-#print axioms Basin418.painted_clause
-#print axioms Basin418.painted_model
-#print axioms Basin418.painted_name
-#print axioms Basin418.first_sign
-#print axioms Basin418.orient_invariant
-#print axioms Basin418.orient_flip
-#print axioms Basin418.colors_size
-#print axioms Basin418.colors_low
-#print axioms Basin418.cut_subset

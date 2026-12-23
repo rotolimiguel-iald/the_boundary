@@ -137,9 +137,3 @@ theorem two_bins (f : Formula) (t : ℕ) : (field t (zone f)).card ≤ 2 := by
 
 end Basin418
 
-#print axioms Basin418.extend_reach
-#print axioms Basin418.seek
-#print axioms Basin418.every_counter
-#print axioms Basin418.at_zone
-#print axioms Basin418.exponential_visits
-#print axioms Basin418.two_bins

@@ -60,8 +60,3 @@ theorem exact_target : AFronteira ↔
 
 end Verbo418
 
-#print axioms Verbo418.same_output
-#print axioms Verbo418.count_bound
-#print axioms Verbo418.common_budget
-#print axioms Verbo418.register_bits
-#print axioms Verbo418.exact_target

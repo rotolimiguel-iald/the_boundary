@@ -69,8 +69,3 @@ theorem diagonal_criterion
 end Basin418
 end
 
-#print axioms Basin418.expand
-#print axioms Basin418.left_scale
-#print axioms Basin418.right_scale
-#print axioms Basin418.polarize
-#print axioms Basin418.diagonal_criterion

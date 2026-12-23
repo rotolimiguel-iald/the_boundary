@@ -196,7 +196,3 @@ theorem com_largura_logaritmica_as_operacoes_sao_polinomiais (φ : CNF n) (w c :
 
 end TGLExt.AMaquinaDasMortes
 
-#print axioms TGLExt.AMaquinaDasMortes.a_sombra_comuta_com_a_morte
-#print axioms TGLExt.AMaquinaDasMortes.o_algoritmo_decide
-#print axioms TGLExt.AMaquinaDasMortes.as_operacoes_pela_largura
-#print axioms TGLExt.AMaquinaDasMortes.com_largura_logaritmica_as_operacoes_sao_polinomiais

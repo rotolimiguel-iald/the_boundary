@@ -96,11 +96,3 @@ theorem frontier_from_flow (g : Solver) (p q : Polynomial ℕ)
 
 end Verbo418
 
-#print axioms Verbo418.probe_eq
-#print axioms Verbo418.probe_invariant
-#print axioms Verbo418.probe_complete
-#print axioms Verbo418.identify_rate
-#print axioms Verbo418.fixed_cannot_time
-#print axioms Verbo418.from_flow
-#print axioms Verbo418.clock_from_flow
-#print axioms Verbo418.frontier_from_flow

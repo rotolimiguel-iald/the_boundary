@@ -74,18 +74,3 @@ theorem xor_no_answer (d : Bool → Bool) :
 end
 end Hilbert418
 
-#print axioms TGLExt.OPsibitEmH4.dim_H4
-#print axioms TGLExt.OPsibitEmH4.os_quatro_estados_sao_ortonormais
-#print axioms TGLExt.OPsibitEmH4.o_produto_dos_estados
-#print axioms TGLExt.OPsibitEmH4.o_psibit_nao_confunde
-#print axioms Hilbert418.twice
-#print axioms Hilbert418.on_kets
-#print axioms Hilbert418.inverse
-#print axioms Hilbert418.restores
-#print axioms Hilbert418.preserves_inner
-#print axioms Hilbert418.unitary_matrix
-#print axioms Hilbert418.recoded_orthonormal
-#print axioms Hilbert418.xor_collision
-#print axioms Hilbert418.xor_no_decoder
-#print axioms Hilbert418.answer_with_reference
-#print axioms Hilbert418.xor_no_answer

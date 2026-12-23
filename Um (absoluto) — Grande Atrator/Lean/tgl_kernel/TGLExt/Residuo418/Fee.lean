@@ -107,10 +107,3 @@ theorem log_paid (fee : Nat → Nat) (B a : Nat) (f : Formula)
 
 end Basin418
 
-#print axioms Basin418.cut_length
-#print axioms Basin418.drop_bound
-#print axioms Basin418.restrict_bound
-#print axioms Basin418.pack_paid
-#print axioms Basin418.walk_paid
-#print axioms Basin418.paid
-#print axioms Basin418.log_paid

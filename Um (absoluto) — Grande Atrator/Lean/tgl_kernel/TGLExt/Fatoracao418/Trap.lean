@@ -301,28 +301,3 @@ theorem two_orders (k : ℕ) :
 
 end Factored418
 
-#print axioms Factored418.side_add
-#print axioms Factored418.fixed_add
-#print axioms Factored418.lift_high
-#print axioms Factored418.no_side
-#print axioms Factored418.high_down
-#print axioms Factored418.shift_back
-#print axioms Factored418.fixed_gadget
-#print axioms Factored418.branch_gadget
-#print axioms Factored418.trap_forced
-#print axioms Factored418.trap_length
-#print axioms Factored418.trap_cost
-#print axioms Factored418.trap_unsat
-#print axioms Factored418.lift_charge
-#print axioms Factored418.lift_mass
-#print axioms Factored418.plus_mass
-#print axioms Factored418.bunch_units
-#print axioms Factored418.bunch_mass
-#print axioms Factored418.tape_size
-#print axioms Factored418.involution
-#print axioms Factored418.pull_back
-#print axioms Factored418.swap_preserves
-#print axioms Factored418.common_letter
-#print axioms Factored418.trap_first_hits
-#print axioms Factored418.trap_expensive
-#print axioms Factored418.two_orders

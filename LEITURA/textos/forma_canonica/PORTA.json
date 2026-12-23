@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/forma_canonica",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T09:33:41Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,8 +27,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (forma_canonica), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/forma_canonica/parte_01.md",
-      "sha256_16": "f55a47e7d4ab082f",
-      "bytes": 81013
+      "sha256_16": "727d9accd85e998e",
+      "bytes": 80521
     },
     {
       "nome": "parte_02.md",
@@ -37,8 +37,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (forma_canonica), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/forma_canonica/parte_02.md",
-      "sha256_16": "662a7c52306fdddb",
-      "bytes": 81230
+      "sha256_16": "69aa932be13f5277",
+      "bytes": 81092
     },
     {
       "nome": "parte_03.md",
@@ -47,8 +47,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (forma_canonica), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/forma_canonica/parte_03.md",
-      "sha256_16": "56f65656bd48797e",
-      "bytes": 81087
+      "sha256_16": "a0aad88322c9f158",
+      "bytes": 81007
     },
     {
       "nome": "parte_04.md",
@@ -57,8 +57,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (forma_canonica), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/forma_canonica/parte_04.md",
-      "sha256_16": "e8873f350209edcc",
-      "bytes": 81069
+      "sha256_16": "32a23331a9329e5b",
+      "bytes": 80885
     },
     {
       "nome": "parte_05.md",
@@ -67,12 +67,12 @@
       "descricao": "Texto grande em partes para leitores que truncam (forma_canonica), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/forma_canonica/parte_05.md",
-      "sha256_16": "7c331dcf67ee1aa0",
-      "bytes": 34966
+      "sha256_16": "f90d34f45c5d3484",
+      "bytes": 48608
     }
   ],
   "total_arquivos_nesta_pasta": 5,
   "total_arquivos_com_subpastas": 5,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/forma_canonica",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

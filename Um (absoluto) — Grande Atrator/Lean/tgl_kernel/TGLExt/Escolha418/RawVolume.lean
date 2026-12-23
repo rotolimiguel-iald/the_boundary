@@ -94,11 +94,3 @@ theorem actual_schedule (i : ℕ) :
 
 end Raw418
 
-#print axioms Raw418.input_size
-#print axioms Raw418.encoded_size
-#print axioms Raw418.axis_any
-#print axioms Raw418.raw_step
-#print axioms Raw418.positive
-#print axioms Raw418.first
-#print axioms Raw418.full_run
-#print axioms Raw418.actual_schedule

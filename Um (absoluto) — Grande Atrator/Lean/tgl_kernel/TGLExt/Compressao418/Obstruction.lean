@@ -51,7 +51,3 @@ theorem paired_nonpositive (ht : 4 * (d+1) ≤ t) (a b : Node t d → ℚ) :
 end
 end Residual418
 
-#print axioms Residual418.four_times
-#print axioms Residual418.nonpositive_score
-#print axioms Residual418.necessary_degree
-#print axioms Residual418.paired_nonpositive

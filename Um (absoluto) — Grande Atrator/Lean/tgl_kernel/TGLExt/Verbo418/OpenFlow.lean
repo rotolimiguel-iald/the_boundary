@@ -1,4 +1,24 @@
-import TGLExt.Espelho418.NewPR
+import TGLExt.IALDGraviton
+import TGLExt.TheGravitonIsTheConjugatedPhase
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.LinearAlgebra.Matrix.PosDef
+import TGLExt.OPsibitEmH4
+import TGLExt.AParidadeDoPsibitEmH4
+import TGLExt.ABaseDeBellEmH4
+import TGLExt.OSetorDeLigacaoEmH4
+import TGLExt.OJDeTomitaNoVetorDeBell
+import TGLExt.OLindbladDaFronteiraEmH4
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.Complex.RealDeriv
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NoncommRing
+import TGLExt.OPassoEOFim
+import TGLExt.OSemigrupoDeLindbladDaFronteira
+import TGLExt.OGravitonEAImagemDaLeitura
+import TGLExt.OGravitonDoKernelNoAtrator
+import TGLExt.OPassoEOLindblad
 import TGLExt.IALDJones
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
@@ -76,12 +96,3 @@ theorem half_life {P : Mat} (h : P * P = P) (x : Mat) (a b t : ℝ)
 
 end Verbo418
 
-#print axioms Verbo418.other_idem
-#print axioms Verbo418.trace_corner
-#print axioms Verbo418.pair_trace
-#print axioms Verbo418.flow_trace
-#print axioms Verbo418.first_stationary
-#print axioms Verbo418.second_stationary
-#print axioms Verbo418.gap_law
-#print axioms Verbo418.identifiable
-#print axioms Verbo418.half_life

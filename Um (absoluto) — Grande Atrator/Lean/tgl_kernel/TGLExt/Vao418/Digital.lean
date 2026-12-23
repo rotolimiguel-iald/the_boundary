@@ -101,8 +101,3 @@ theorem integer_count (φ : CNF n) {a : ℝ} (ha : 0 ≤ a) (ha2 : a ≤ 1/2)
 
 end Gap418
 
-#print axioms Gap418.power_lip
-#print axioms Gap418.sample_lip
-#print axioms Gap418.finite_calibration
-#print axioms Gap418.quotient_row
-#print axioms Gap418.integer_count

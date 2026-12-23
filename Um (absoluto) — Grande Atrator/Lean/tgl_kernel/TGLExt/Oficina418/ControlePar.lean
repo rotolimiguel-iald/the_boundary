@@ -113,16 +113,3 @@ theorem one_context_insufficient :
 end
 end Controls418
 
-#print axioms Controls418.joint_one_has_no_forced_letter
-#print axioms Controls418.redundant_clause
-#print axioms Controls418.selected_and_joint_differ
-#print axioms Controls418.counter_symmetric
-#print axioms Controls418.counter_value
-#print axioms Controls418.counter_inverts
-#print axioms Controls418.counter_table
-#print axioms Controls418.counter_exact_on_axis
-#print axioms Controls418.counter_fails_equal
-#print axioms Controls418.counter_fails_weight
-#print axioms Controls418.counter_fails_phase
-#print axioms Controls418.counter_nondegenerate
-#print axioms Controls418.one_context_insufficient

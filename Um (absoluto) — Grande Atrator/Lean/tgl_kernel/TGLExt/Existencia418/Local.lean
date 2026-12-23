@@ -134,13 +134,3 @@ theorem collect_ok (i : Nat) (d : DB) (x : Word) :
 
 end Exist418
 
-#print axioms Exist418.mismatch
-#print axioms Exist418.encode_ok
-#print axioms Exist418.keys_count
-#print axioms Exist418.keys_complete
-#print axioms Exist418.recover
-#print axioms Exist418.mem_uniq
-#print axioms Exist418.boundary_mem
-#print axioms Exist418.local_reads
-#print axioms Exist418.restore_local
-#print axioms Exist418.collect_ok

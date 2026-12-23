@@ -147,15 +147,4 @@ theorem family_witness (t : ℕ) :
 
 end TGLExt.ExplicitIntersections
 
-#print axioms TGLExt.ExplicitIntersections.alternating_exact
-#print axioms TGLExt.ExplicitIntersections.unique_coefficients
-#print axioms TGLExt.ExplicitIntersections.no_missing_coefficient
-#print axioms TGLExt.ExplicitIntersections.support_size
-#print axioms TGLExt.ExplicitIntersections.regroup
-#print axioms TGLExt.ExplicitIntersections.explicit_lower
-#print axioms TGLExt.ExplicitIntersections.slice_realizes
-#print axioms TGLExt.ExplicitIntersections.violations_empty
-#print axioms TGLExt.ExplicitIntersections.family_lower
-#print axioms TGLExt.ExplicitIntersections.factored
-#print axioms TGLExt.ExplicitIntersections.family_witness
 

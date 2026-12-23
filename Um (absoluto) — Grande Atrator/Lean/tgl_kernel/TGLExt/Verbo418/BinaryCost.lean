@@ -60,7 +60,3 @@ theorem int_decision (φ : CNF n) :
 
 end Verbo418
 
-#print axioms Verbo418.cost_le
-#print axioms Verbo418.int_bound
-#print axioms Verbo418.clear_denominator
-#print axioms Verbo418.int_decision

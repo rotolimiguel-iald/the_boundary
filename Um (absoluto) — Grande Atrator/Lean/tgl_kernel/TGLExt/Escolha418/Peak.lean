@@ -6,8 +6,8 @@ set_option maxHeartbeats 3500000
 namespace Relay418
 open Exist418 Basin418 Word418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo
-open TGLExt.OTransporteDoDesenho
+open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo.Escolha418
+open TGLExt.OTransporteDoDesenho.Escolha418
 
 theorem branch (f : Formula) (i : Nat) (x : Word) (b : Bool) (a : freshRows f)
     (m : model f (put x i b)) : model (retire i f) x := by
@@ -96,19 +96,4 @@ def peaks (s : List Nat) (f : Formula) :=
 
 def concreteOrder : List Nat := [3,4,6,1,7,0,2,5,8,9]
 
-#eval peaks concreteOrder semDescida
-#eval relogio (drawings concreteOrder (enxuga semDescida))
-#eval verificaNaFita semDescida ((relay concreteOrder semDescida).ergue [])
-#eval (List.range 7).map fun n =>
-  (n,(residual (high n n) (selectors n)).length,
-    relogio (drawings (high n n ++ List.range (2*n)) (enxuga (selectors n))),
-    relogio (drawings (List.range (3*n)) (enxuga (selectors n))))
 end Relay418
-#print axioms Relay418.branch
-#print axioms Relay418.local_exact
-#print axioms Relay418.strict_drop
-#print axioms Relay418.high_projection
-#print axioms Relay418.large_cut
-#print axioms Relay418.pay_at_cut
-#print axioms Relay418.original_clock_lower
-#print axioms Relay418.growing_bill

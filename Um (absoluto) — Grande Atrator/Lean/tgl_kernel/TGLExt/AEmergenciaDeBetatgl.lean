@@ -4,7 +4,7 @@ import TGLExt.OCustoGeometricoDoZeroAbsoluto
 /-!
 # A emergência de betatgl com leitura fiel
 
-Leitura [ONTO] (operador, 17/12/2026): a fórmula é a constante da estrutura fina, a identidade compressiva da
+Leitura [ONTO]: a fórmula é a constante da estrutura fina, a identidade compressiva da
 máquina projetada na fita relativa ao código; o tempo é a leitura na derivada do zero, a radicalização
 entrópica; a emergência é betatgl com uma leitura fiel.
 
@@ -85,9 +85,3 @@ theorem a_formula_nao_fixa_o_valor (α₁ α₂ : ℝ) (h₁ : 0 < α₁) (i₁ 
 
 end TGLExt.AEmergenciaDeBetatgl
 
-#print axioms TGLExt.AEmergenciaDeBetatgl.a_radicalizacao_entropica
-#print axioms TGLExt.AEmergenciaDeBetatgl.a_emergencia_excede_a_compressao
-#print axioms TGLExt.AEmergenciaDeBetatgl.a_emergencia_e_interior
-#print axioms TGLExt.AEmergenciaDeBetatgl.o_tempo_e_a_derivada_no_zero
-#print axioms TGLExt.AEmergenciaDeBetatgl.a_emergencia_com_leitura_fiel
-#print axioms TGLExt.AEmergenciaDeBetatgl.a_formula_nao_fixa_o_valor

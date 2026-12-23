@@ -93,10 +93,3 @@ theorem intactZero (k r : Nat) (f : Formula) (u : Bits) :
   split <;> simp [openZero,read]
 
 end Word418
-#print axioms Word418.extend
-#print axioms Word418.at_leaf
-#print axioms Word418.countZero
-#print axioms Word418.rootZero
-#print axioms Word418.same_projection
-#print axioms Word418.zero_sender_lower
-#print axioms Word418.intactZero

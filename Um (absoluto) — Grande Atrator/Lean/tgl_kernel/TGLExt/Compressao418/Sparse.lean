@@ -76,6 +76,3 @@ theorem sparse_floor {k : ℕ} {J : Type} [Fintype J] (s : J → Support k)
 end
 end Residual418
 
-#print axioms Residual418.mem_covered
-#print axioms Residual418.capacity
-#print axioms Residual418.sparse_floor

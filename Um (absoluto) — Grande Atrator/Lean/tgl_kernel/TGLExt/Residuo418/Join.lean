@@ -93,9 +93,3 @@ theorem projected_nodes (leaf : Formula → Bool) (b : Bool) (n : Nat)
 
 end Basin418
 
-#print axioms Basin418.within_iff
-#print axioms Basin418.allow
-#print axioms Basin418.project_correct
-#print axioms Basin418.project_account
-#print axioms Basin418.dominant
-#print axioms Basin418.projected_nodes

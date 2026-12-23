@@ -62,7 +62,3 @@ theorem nine_with_holes : capacityCheck 9 4 4 124 124 = true := by decide
 
 end Affine418
 
-#print axioms Affine418.hole_bound
-#print axioms Affine418.no_split
-#print axioms Affine418.seven_four
-#print axioms Affine418.nine_with_holes

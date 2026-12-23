@@ -56,6 +56,3 @@ theorem nao_uma_transicao_exaustiva :
 
 end Fronteira418
 
-#print axioms Fronteira418.tempo_uma_transicao
-#print axioms Fronteira418.uma_transicao_fecha
-#print axioms Fronteira418.nao_uma_transicao_exaustiva

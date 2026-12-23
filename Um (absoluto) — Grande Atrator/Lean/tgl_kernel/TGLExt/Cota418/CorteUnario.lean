@@ -134,17 +134,4 @@ theorem decision_and_clock (f : Fm) :
 
 end TGLExt.CorteUnario
 
-#print axioms TGLExt.CorteUnario.shift_charge
-#print axioms TGLExt.CorteUnario.shift_length
-#print axioms TGLExt.CorteUnario.shift_mem
-#print axioms TGLExt.CorteUnario.triangular_cover
-#print axioms TGLExt.CorteUnario.input_exact
-#print axioms TGLExt.CorteUnario.index_present
-#print axioms TGLExt.CorteUnario.live_present
-#print axioms TGLExt.CorteUnario.triangular_width
-#print axioms TGLExt.CorteUnario.width_sqrt
-#print axioms TGLExt.CorteUnario.residual_clock
-#print axioms TGLExt.CorteUnario.member_le_sum
-#print axioms TGLExt.CorteUnario.input_covers
-#print axioms TGLExt.CorteUnario.decision_and_clock
 

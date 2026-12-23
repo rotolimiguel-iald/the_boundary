@@ -170,15 +170,3 @@ theorem near_optimal (f : Formula) (h : List Nat) (g : low h f) :
 
 end Basin418
 
-#print axioms Basin418.nothing
-#print axioms Basin418.picked
-#print axioms Basin418.cut_append
-#print axioms Basin418.cut_pending
-#print axioms Basin418.remain_low
-#print axioms Basin418.filter_loss
-#print axioms Basin418.charge_hit
-#print axioms Basin418.pack_small
-#print axioms Basin418.pack_low
-#print axioms Basin418.all_letters
-#print axioms Basin418.guards_work
-#print axioms Basin418.near_optimal

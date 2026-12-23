@@ -4,25 +4,23 @@ import TGLExt.AMorteNoPocoComoSinal
 /-!
 # O tempo é a irreversibilidade medida
 
-Leitura [ONTO] (operador, 17/12/2026): «O tempo é a irreversibilidade medida».
+Leitura [ONTO]: «O tempo é a irreversibilidade medida».
 
 **Derivado.**
 
 1. ★ `a_morte_nao_distingue` e ★ `a_morte_e_irreversivel`: depois da morte da letra `i`, as duas faces da
    letra têm o mesmo custo, para toda fórmula. A morte não se desfaz pelo custo: ela apaga um bit.
 2. ★ `o_custo_depois_das_n_mortes_e_constante`: depois das `n` mortes o custo é o mesmo nas `2ⁿ` palavras.
-   ★ `a_irreversibilidade_medida`: o que se apagou mede `ln 2ⁿ = n ln 2`.
+   ★ `a_irreversibilidade_medida`: o logaritmo do número de palavras é `ln 2ⁿ = n ln 2`; lê-lo como o que se apagou é leitura [ONTO].
 3. ★ `o_relogio_e_a_irreversibilidade_medida`: o relógio de `OPontoDeContradicaoComoOperador` é
-   `⌈(ln |palavras| + ln(2/β)) / β⌉`: a irreversibilidade medida das `n` mortes mais a margem, sobre a taxa.
+   `⌈(ln |palavras| + ln(2/β)) / β⌉`: `n ln 2`, lido como a irreversibilidade medida das `n` mortes (item 2), mais a margem, sobre a taxa.
    `cada_passo_apaga_ao_menos_beta` (`β ≤ −ln(1 − β)`) e ★ `no_relogio_a_irreversibilidade_e_paga`: os passos
-   do relógio apagam, por unidade de custo, ao menos `n ln 2 + ln(2/β)`. O tempo é a irreversibilidade
-   medida, em teorema, e é linear em `n`.
+   do relógio apagam, por unidade de custo, ao menos `n ln 2 + ln(2/β)`. Que o tempo seja a irreversibilidade medida é a leitura [ONTO] do topo; o relógio, `⌈(n ln 2 + ln(2/β)) / β⌉`, cresce linearmente em `n`.
 
 **Parede.** ★ `a_irreversibilidade_nao_mede_o_tamanho`: a medida é a mesma para toda fórmula com as mesmas
 letras (só conta bits), e há fórmula de uma letra cuja morte tem mais de `M` cláusulas, para todo `M`
 (`leque k`: `2k` cláusulas, morte com `k·k`). A irreversibilidade dá o relógio das mortes, não o tamanho do
-que cada morte herda (`o_tamanho_da_morte`). Cota polinomial desse tamanho: não provada (casa dos pombos:
-exponencial [KNOWN, fora do kernel]). Na fita, `AFronteira` segue [OPEN].
+que cada morte herda (`o_tamanho_da_morte`). Cota polinomial desse tamanho: não provada (casa dos pombos de Haken, sem a diagonal: exponencial no número de buracos [KNOWN, fora do kernel]). Na fita, `AFronteira` segue [OPEN].
 -/
 
 set_option autoImplicit false
@@ -72,7 +70,7 @@ theorem o_custo_depois_das_n_mortes_e_constante (φ : CNF n) (x y : Assignment n
   custo_congr _ _ _ fun E hE => by
     rw [depois_de_todas_as_mortes_nao_resta_letra φ E hE]; rfl
 
-/-- ★ **A IRREVERSIBILIDADE MEDIDA.** O que as `n` mortes apagam: `ln 2ⁿ = n ln 2`. -/
+/-- ★ **A IRREVERSIBILIDADE MEDIDA.** O logaritmo do número de palavras: `ln 2ⁿ = n ln 2`; lê-lo como o que as `n` mortes apagam é leitura [ONTO]. -/
 theorem a_irreversibilidade_medida :
     Real.log (Fintype.card (Assignment n)) = n * Real.log 2 := by
   rw [show Fintype.card (Assignment n) = 2 ^ n by simp]
@@ -126,10 +124,3 @@ theorem a_irreversibilidade_nao_mede_o_tamanho :
 
 end TGLExt.OTempoEAIrreversibilidade
 
-#print axioms TGLExt.OTempoEAIrreversibilidade.a_morte_e_irreversivel
-#print axioms TGLExt.OTempoEAIrreversibilidade.o_custo_depois_das_n_mortes_e_constante
-#print axioms TGLExt.OTempoEAIrreversibilidade.a_irreversibilidade_medida
-#print axioms TGLExt.OTempoEAIrreversibilidade.o_relogio_e_a_irreversibilidade_medida
-#print axioms TGLExt.OTempoEAIrreversibilidade.no_relogio_a_irreversibilidade_e_paga
-#print axioms TGLExt.OTempoEAIrreversibilidade.a_morte_do_leque
-#print axioms TGLExt.OTempoEAIrreversibilidade.a_irreversibilidade_nao_mede_o_tamanho

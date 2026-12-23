@@ -81,7 +81,3 @@ theorem conditional_frontier (g : Solver) (c : TGLCoupling)
 
 end Gap418
 
-#print axioms Gap418.moving
-#print axioms Gap418.adaptive_bound
-#print axioms Gap418.bounded_machine
-#print axioms Gap418.conditional_frontier

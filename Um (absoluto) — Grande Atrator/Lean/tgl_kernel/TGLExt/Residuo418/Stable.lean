@@ -77,14 +77,3 @@ theorem remaining (n : Nat) :
 
 end Basin418
 
-#print axioms Basin418.core_iff
-#print axioms Basin418.correct
-#print axioms Basin418.stable_cost
-#print axioms Basin418.core_size
-#print axioms Basin418.inherit_cover
-#print axioms Basin418.bounded
-#print axioms Basin418.polynomial_window
-#print axioms Basin418.stripe_payment
-#print axioms Basin418.dense_payment
-#print axioms Basin418.twins
-#print axioms Basin418.remaining

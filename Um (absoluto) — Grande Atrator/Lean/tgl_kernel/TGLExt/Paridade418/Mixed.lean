@@ -98,10 +98,3 @@ theorem paid_small_rank (f : System n) (g : Conditions n) (bound : Nat)
 
 end Affine418
 
-#print axioms Affine418.grouped
-#print axioms Affine418.mixed_iff
-#print axioms Affine418.sweep_le
-#print axioms Affine418.list_limit
-#print axioms Affine418.debit_bound
-#print axioms Affine418.paid_mixed
-#print axioms Affine418.paid_small_rank

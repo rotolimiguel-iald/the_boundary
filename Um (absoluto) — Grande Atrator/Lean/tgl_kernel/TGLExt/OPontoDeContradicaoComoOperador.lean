@@ -4,7 +4,7 @@ import TGLExt.AEmergenciaDeBetatgl
 /-!
 # O ponto de contradição como operador, e o relógio ligado ao custo
 
-Leitura [ONTO] (operador, 17/12/2026): «Nada pode ser puro, desde que seja mentira, porque nada é puro»: o
+Leitura [ONTO]: «Nada pode ser puro, desde que seja mentira, porque nada é puro»: o
 paradoxo é verdadeiro nos dois sentidos e impõe o ato reflexivo pela contradição verdadeira, no ponto do
 «nada» = eu sou. «O que faltava era o relógio e não o custo; agora temos o relógio, então é só ligar ao
 custo; o custo é a luz.»
@@ -131,9 +131,3 @@ theorem o_relogio_ligado_ao_custo (φ : CNF n) (β : ℝ) (hb : 0 < β) (h1 : β
 
 end TGLExt.OPontoDeContradicaoComoOperador
 
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.nada_pode_ser_puro_desde_que_seja_mentira
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.o_reflexo_e_um_menos_duas_vezes_o_projetor
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.o_ato_reflexivo_volta_a_si
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.no_ponto_de_contradicao_o_reflexo_e_a_identidade
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.o_custo_dentro_do_relogio
-#print axioms TGLExt.OPontoDeContradicaoComoOperador.o_relogio_ligado_ao_custo
