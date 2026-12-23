@@ -252,5 +252,3 @@ def modV_envolvente (r b : ℕ) (h : r + 1 = b)
 
 end Fronteira418
 
-#print axioms Fronteira418.modV_sem_envolvente
-#print axioms Fronteira418.modV_envolvente

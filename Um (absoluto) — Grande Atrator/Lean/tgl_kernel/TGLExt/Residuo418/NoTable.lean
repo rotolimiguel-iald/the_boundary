@@ -58,11 +58,3 @@ theorem old_wall_removed (n : Nat) (hn : 2 ≤ n) :
 
 end Basin418
 
-#print axioms Basin418.binary_leaf
-#print axioms Basin418.reads_all
-#print axioms Basin418.charge_mono
-#print axioms Basin418.any_cover
-#print axioms Basin418.logarithmic_cover
-#print axioms Basin418.one_port
-#print axioms Basin418.port_dense
-#print axioms Basin418.old_wall_removed

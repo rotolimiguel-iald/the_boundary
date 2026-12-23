@@ -47,7 +47,3 @@ theorem paresPHP_marcadosPHP (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.paresPHP_TM2
-#print axioms Fronteira418.blocoPares_eq_ranges
-#print axioms Fronteira418.paresUnariosOutput_eq_product
-#print axioms Fronteira418.paresPHP_marcadosPHP

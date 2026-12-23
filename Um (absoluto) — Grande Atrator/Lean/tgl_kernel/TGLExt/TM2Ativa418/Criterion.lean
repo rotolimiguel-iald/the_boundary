@@ -49,7 +49,3 @@ theorem first_success (F : Raw)
   omega
 
 end Active418
-#print axioms Active418.early_mono
-#print axioms Active418.allowance_eq
-#print axioms Active418.criterion
-#print axioms Active418.first_success

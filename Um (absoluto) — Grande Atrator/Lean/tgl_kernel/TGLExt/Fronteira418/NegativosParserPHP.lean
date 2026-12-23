@@ -222,7 +222,3 @@ theorem parseRawSpec_php (p b : ℕ) (hb : b < p) :
 
 end Fronteira418
 
-#print axioms Fronteira418.parseRawAux_posClause
-#print axioms Fronteira418.parseRawAux_posList
-#print axioms Fronteira418.parseRawAux_nonInitial
-#print axioms Fronteira418.parseRawSpec_php

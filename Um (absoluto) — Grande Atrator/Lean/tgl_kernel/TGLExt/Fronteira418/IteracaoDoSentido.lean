@@ -114,11 +114,3 @@ theorem a_fronteira_se_o_laco_for_polinomial
 
 end Fronteira418
 
-#print axioms Fronteira418.bits_da_iteracao
-#print axioms Fronteira418.nome_da_iteracao
-#print axioms Fronteira418.contador_da_iteracao
-#print axioms Fronteira418.formula_da_iteracao
-#print axioms Fronteira418.comprimento_bits_da_iteracao
-#print axioms Fronteira418.nomePorIteracao_eq
-#print axioms Fronteira418.leitorDoSentido_eq_iteracao
-#print axioms Fronteira418.a_fronteira_se_o_laco_for_polinomial

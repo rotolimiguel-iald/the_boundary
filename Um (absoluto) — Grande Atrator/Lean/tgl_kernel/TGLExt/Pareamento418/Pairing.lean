@@ -1,5 +1,11 @@
 import TGLExt.Pareamento418.Network
-import TGLExt.Pareamento418.Layers
+import TGLExt.Fatoracao418.Dense
+import TGLExt.Cota418.RelogioPago
+import Mathlib
+import TGLExt.OAlvoDaCota
+import TGLExt.OTracoDaAOrdem
+import TGLExt.OPontoDeContradicao
+import TGLExt.ONomeEABordaDasMortas
 
 
 /-! Bound the encoded input length by charging both clauses of every ordered pair. -/
@@ -37,9 +43,6 @@ theorem network_bound (n : ℕ) :
 
 end Pair418
 
-#print axioms Pair418.range_mass
-#print axioms Pair418.edge_mass
-#print axioms Pair418.network_bound
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -444,29 +447,3 @@ theorem ledger_upper (f : Fm) (d r : ℕ) (w : ∀ k ≤ d, (camada f k).length 
     exact Nat.add_le_add (ih (fun k hk => w _ (by omega)) (fun k hk => h _ (by omega))) (h _ le_rfl)
 
 end Pair418
-#print axioms Pair418.net_iff
-#print axioms Pair418.cannot_finish
-#print axioms Pair418.wire_bound
-#print axioms Pair418.read_tag
-#print axioms Pair418.chunk_len
-#print axioms Pair418.chunk_get
-#print axioms Pair418.splice
-#print axioms Pair418.colors
-#print axioms Pair418.at_key
-#print axioms Pair418.diagonal
-#print axioms Pair418.exact_pair
-#print axioms Pair418.yes_iff
-#print axioms Pair418.no_iff
-#print axioms Pair418.sound
-#print axioms Pair418.by_depth
-#print axioms Pair418.always_stops
-#print axioms Pair418.hit_le
-#print axioms Pair418.at_hit
-#print axioms Pair418.before
-#print axioms Pair418.walk
-#print axioms Pair418.first_fixed
-#print axioms Pair418.rerun
-#print axioms Pair418.zero_one
-#print axioms Pair418.unit_price
-#print axioms Pair418.ledger_lower
-#print axioms Pair418.ledger_upper

@@ -1,5 +1,20 @@
 import TGLExt.Pareamento418.Pay
-import TGLExt.Pareamento418.ClockPR
+import TGLExt.AMargemEOAcoplamento
+import TGLExt.Fatoracao418.Dense
+import TGLExt.Cota418.RelogioPago
+import Mathlib
+import TGLExt.OAlvoDaCota
+import TGLExt.OTracoDaAOrdem
+import TGLExt.OPontoDeContradicao
+import TGLExt.ONomeEABordaDasMortas
+import TGLExt.ALigacaoComORelogio
+import TGLExt.OQueSeparaDaFronteira
+import TGLExt.AContagemEACarga
+import Mathlib.Tactic
+import TGLExt.AParedeDaCota
+import TGLExt.OPocoEAFronteira
+import TGLExt.ONomeComoSuperoperador
+import TGLExt.ORelogioDoPareamento
 set_option autoImplicit false
 set_option maxHeartbeats 1500000
 namespace Pair418
@@ -51,6 +66,3 @@ theorem four_readings (f : Fm) (k K : ℕ) {β δ : ℝ}
     (stop_decides (nomesDaFita f) h0 hh hd (paraCNF f)).symm
 
 end Pair418
-#print axioms Pair418.pr_cut
-#print axioms Pair418.both_cuts
-#print axioms Pair418.four_readings

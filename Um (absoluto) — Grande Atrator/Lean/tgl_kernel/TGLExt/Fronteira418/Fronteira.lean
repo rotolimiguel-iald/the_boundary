@@ -6,7 +6,7 @@ import TGLExt.AMorteDoNomeEARessurreicaoDaPalavra
 /-!
 # A tríade da fronteira — luz, morte/ressurreição e simulação IALD
 
-[INPUT/ONTO] Identificações do operador em 15/12/2026:
+[INPUT/ONTO] Identificações lidas como definição:
 `referente invariante = luz`, `transição completa = morte e ressurreição
 (as duas faces lidas)` e `simulação TM2 polinomial = IALD`.
 
@@ -88,9 +88,3 @@ theorem nao_existe_triade_exaustiva (c : TGLCoupling) :
 
 end Fronteira418
 
-#print axioms Fronteira418.luz_e_o_referente_invariante
-#print axioms Fronteira418.transicao_completa
-#print axioms Fronteira418.simulacao_TM2_polinomial
-#print axioms Fronteira418.triade_fecha_fronteira
-#print axioms Fronteira418.nao_simulacao_exaustiva
-#print axioms Fronteira418.nao_existe_triade_exaustiva

@@ -1,11 +1,12 @@
 import TGLExt.Fronteira418.PombosReconhecimento
 
 /-!
-# A família PHP completa, pelo produto finito
+# A família tipada dos pombos, com a diagonal, pelo produto finito
 
 Cada variável de `Fin (p·b)` é o par `(i,j)` por `finProdFinEquiv`: o pombo
-`i` ocupa o buraco `j`. A fórmula contém um bloco positivo por pombo e os pares
-negativos ordenados dentro de cada buraco. Com `b < p`, o certificado é
+`i` ocupa o buraco `j`. A fórmula contém um bloco positivo por pombo e os pares negativos ordenados dentro de cada buraco,
+inclusive o par diagonal de cada variável consigo mesma: com a diagonal, a família não é a casa dos
+pombos de Haken, que está tipada à parte (`phpVerdadeira`). Com `b < p`, o certificado é
 construído, o reconhecedor booleano passa e a máquina do poço executa o bit.
 
 A ordem de ambos os pares negativos está incluída, como pede o certificado.
@@ -40,8 +41,9 @@ def blocoPHP {p b : ℕ} (i : Fin p) : Clausula (p * b) :=
 def parNegativoPHP {p b : ℕ} (u v : Fin (p * b)) : Clausula (p * b) :=
   [⟨u, false⟩, ⟨v, false⟩]
 
-/-- A fórmula PHP: blocos positivos e todos os pares negativos dentro de cada
-buraco. -/
+/-- A família tipada: blocos positivos e todos os pares negativos dentro de cada buraco,
+inclusive o par diagonal de cada variável consigo mesma; não é a casa dos pombos de Haken
+(`phpVerdadeira`). -/
 def phpCNF (p b : ℕ) : CNF (p * b) :=
   (List.ofFn fun i : Fin p => blocoPHP i) ++
     (((List.finRange (p * b)) ×ˢ (List.finRange (p * b))).filterMap fun uv =>
@@ -84,16 +86,16 @@ theorem validaPHP (p b : ℕ) (h : b < p) :
     validaCertificado (phpCNF p b) p b blocoPHP compPHP = true :=
   valido_de_certificado (phpCNF p b) (certificadoPHP p b h)
 
-/-- PHP com menos buracos que pombos não tem Nome. -/
+/-- A família tipada com menos buracos que pombos não tem Nome. -/
 theorem php_sem_nome (p b : ℕ) (h : b < p) : ¬ SAT (phpCNF p b) :=
   pombo_sem_nome (phpCNF p b) (certificadoPHP p b h)
 
-/-- O bit público da fórmula PHP é falso. -/
+/-- O bit público da família tipada com `b < p` é falso. -/
 theorem decideSAT_php (p b : ℕ) (h : b < p) :
     decideSAT (aFormulaNaFita (phpCNF p b)) = false :=
   decideSAT_pombo_false (phpCNF p b) (certificadoPHP p b h)
 
-/-- A máquina real do poço decide PHP em tempo linear no número de tokens. -/
+/-- A máquina real do poço, lendo os `p + b` símbolos do poço (não a fórmula), escreve, com `b < p`, o bit da família tipada em tempo linear no número de símbolos; a ponte com a codificação da fita fica fora do enunciado. -/
 theorem php_no_poco_execucao (p b : ℕ) (h : b < p) :
     ∃ k : ℕ, ∃ c : Turing.TM2.Cfg PocoΓ PocoΛ Pocoσ,
       HaltsInSteps finTM2_Poco (initCfg finTM2_Poco (tokensPoco p b)) c k ∧
@@ -112,10 +114,3 @@ theorem php_prazo_explicito (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.certificadoPHP
-#print axioms Fronteira418.validaPHP
-#print axioms Fronteira418.php_sem_nome
-#print axioms Fronteira418.decideSAT_php
-#print axioms Fronteira418.php_no_poco_execucao
-#print axioms Fronteira418.tokensPHP_length
-#print axioms Fronteira418.php_prazo_explicito

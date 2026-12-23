@@ -109,11 +109,3 @@ theorem frontier_exact :
 
 end Send418
 
-#print axioms Send418.beginning
-#print axioms Send418.checkpoint
-#print axioms Send418.first_jump
-#print axioms Send418.second_jump
-#print axioms Send418.one_tag_suffices
-#print axioms Send418.same_machine
-#print axioms Send418.three_views
-#print axioms Send418.frontier_exact

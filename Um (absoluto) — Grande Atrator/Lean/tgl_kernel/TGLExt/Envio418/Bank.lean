@@ -117,12 +117,3 @@ def realize_bank (g : Solver) (q : Polynomial ℕ) (hp : ∀ f, 0 < q.eval (leng
 
 end Send418
 
-#print axioms Send418.collapse_twice
-#print axioms Send418.frame_size
-#print axioms Send418.collapse_frame
-#print axioms Send418.exact_frame
-#print axioms Send418.receive
-#print axioms Send418.read_valid
-#print axioms Send418.bank_checkpoint
-#print axioms Send418.bank_start
-#print axioms Send418.bank_end

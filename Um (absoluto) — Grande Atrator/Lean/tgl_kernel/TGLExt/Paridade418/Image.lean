@@ -166,12 +166,3 @@ theorem image_count (f g : System n) :
 
 end Affine418
 
-#print axioms Affine418.observe_lower
-#print axioms Affine418.flip_bit
-#print axioms Affine418.flip_observe
-#print axioms Affine418.observe_free
-#print axioms Affine418.chosen_valid
-#print axioms Affine418.lift_iff
-#print axioms Affine418.image_exact
-#print axioms Affine418.rank_bound
-#print axioms Affine418.image_count

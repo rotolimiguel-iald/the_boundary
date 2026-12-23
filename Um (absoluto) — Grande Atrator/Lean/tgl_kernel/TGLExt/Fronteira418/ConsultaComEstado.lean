@@ -98,4 +98,3 @@ noncomputable def consultaTrueComFormula_run
 
 end Fronteira418
 
-#print axioms Fronteira418.consultaTrueComFormula_run

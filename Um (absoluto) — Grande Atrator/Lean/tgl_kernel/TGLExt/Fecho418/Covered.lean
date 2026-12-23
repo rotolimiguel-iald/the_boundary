@@ -5,7 +5,7 @@ import TGLExt.Fecho418.NoCut
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
 namespace Covered418
-open NoCut418 TGLExt.OFechoCompleto TGLExt.OFechoTruncado TGLExt.OFechoComoProjecao
+open NoCut418 TGLExt.OFechoCompleto.Fecho418 TGLExt.OFechoTruncado.Fecho418 TGLExt.OFechoComoProjecao.Fecho418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 
 def raised (f : Form) : Set Row :=
@@ -161,17 +161,3 @@ theorem units_pass (n : ℕ) : check n (units n) = true :=
 
 end Covered418
 
-#print axioms Covered418.up
-#print axioms Covered418.self
-#print axioms Covered418.keep_left
-#print axioms Covered418.keep_right
-#print axioms Covered418.monotone_resolve
-#print axioms Covered418.base_resolve
-#print axioms Covered418.raised_saturated
-#print axioms Covered418.model_of_covered
-#print axioms Covered418.decision
-#print axioms Covered418.units_covered
-#print axioms Covered418.positive_decided
-#print axioms Covered418.row_spec
-#print axioms Covered418.check_spec
-#print axioms Covered418.units_pass

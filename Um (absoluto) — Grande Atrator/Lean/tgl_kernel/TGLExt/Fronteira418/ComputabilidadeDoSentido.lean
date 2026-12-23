@@ -100,5 +100,3 @@ theorem fixa_primrec : Primrec₂ fixa := by
 
 end Fronteira418
 
-#print axioms Fronteira418.fixaC_primrec
-#print axioms Fronteira418.fixa_primrec

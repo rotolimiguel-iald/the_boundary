@@ -90,10 +90,4 @@ theorem subset_lower_nonpos (ht : 4 * (d + 1) ≤ t) (u : Node t d → ℚ)
 
 end TGLExt.WeightedLayers
 
-#print axioms TGLExt.WeightedLayers.mem_children
-#print axioms TGLExt.WeightedLayers.one_level
-#print axioms TGLExt.WeightedLayers.child_count
-#print axioms TGLExt.WeightedLayers.parent_count
-#print axioms TGLExt.WeightedLayers.subset_nonneg
-#print axioms TGLExt.WeightedLayers.subset_lower_nonpos
 

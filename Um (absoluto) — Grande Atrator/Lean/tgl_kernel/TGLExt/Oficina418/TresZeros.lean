@@ -167,28 +167,3 @@ theorem signed_from_star (ρ P : M2) (hρ : ρ.trace = 1) (ht : P.trace = 1)
 end
 end ThreeZeros418
 
-#print axioms ThreeZeros418.full_table
-#print axioms ThreeZeros418.unique_mark
-#print axioms ThreeZeros418.compare_to_one
-#print axioms ThreeZeros418.psibit_reads_joint
-#print axioms ThreeZeros418.psibit_reads_star
-#print axioms ThreeZeros418.star_marks_both
-#print axioms ThreeZeros418.all_slots_realized
-#print axioms ThreeZeros418.reference_is_unique
-#print axioms ThreeZeros418.fixed_reference
-#print axioms ThreeZeros418.every_slot_can_be_marked
-#print axioms ThreeZeros418.the_output_loses_the_slot
-#print axioms ThreeZeros418.sign_D
-#print axioms ThreeZeros418.sign_S
-#print axioms ThreeZeros418.mode_squared
-#print axioms ThreeZeros418.mode_nonzero
-#print axioms ThreeZeros418.mode_trace
-#print axioms ThreeZeros418.absolute_reading
-#print axioms ThreeZeros418.zero_contrast
-#print axioms ThreeZeros418.whole_alphabet_modular_fixed
-#print axioms ThreeZeros418.opposite_sign
-#print axioms ThreeZeros418.signed_pair
-#print axioms ThreeZeros418.quadratic_sign
-#print axioms ThreeZeros418.reference_overlap
-#print axioms ThreeZeros418.event_equals_sector
-#print axioms ThreeZeros418.signed_from_star

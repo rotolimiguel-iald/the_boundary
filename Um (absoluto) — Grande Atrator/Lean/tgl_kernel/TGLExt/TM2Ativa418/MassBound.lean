@@ -78,10 +78,3 @@ theorem mixed_weight (F : List (List (ℕ × Bool))) :
 
 end Active418
 
-#print axioms Active418.mem_signedIndices
-#print axioms Active418.mem_mixed
-#print axioms Active418.indexMass_mono
-#print axioms Active418.indexMass_insert
-#print axioms Active418.signed_mass
-#print axioms Active418.triangular_mass
-#print axioms Active418.mixed_weight

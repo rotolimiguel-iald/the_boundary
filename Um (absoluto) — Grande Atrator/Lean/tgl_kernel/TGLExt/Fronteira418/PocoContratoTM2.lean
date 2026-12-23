@@ -333,6 +333,3 @@ noncomputable def oPocoNaClasseDoMathlib :
 
 end Fronteira418
 
-#print axioms Fronteira418.limpeza_do_poco
-#print axioms Fronteira418.pocoLimpo_execucao
-#print axioms Fronteira418.oPocoNaClasseDoMathlib

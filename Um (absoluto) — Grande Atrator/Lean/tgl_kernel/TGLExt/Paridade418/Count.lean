@@ -94,9 +94,3 @@ theorem plane_impossible (x : Color) : ¬∀ t ∈ plane, nae x t = true :=
 
 end Affine418
 
-#print axioms Affine418.two_edges
-#print axioms Affine418.demanded
-#print axioms Affine418.cross_size
-#print axioms Affine418.insufficient_pairs
-#print axioms Affine418.plane_certificate
-#print axioms Affine418.plane_impossible

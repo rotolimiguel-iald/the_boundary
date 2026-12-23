@@ -33,6 +33,3 @@ theorem estrela_nao_preserva_satisfacao :
 
 end Fronteira418
 
-#print axioms Fronteira418.unidadePositiva_nome
-#print axioms Fronteira418.unidadePositiva_estrela_sem_nome
-#print axioms Fronteira418.estrela_nao_preserva_satisfacao

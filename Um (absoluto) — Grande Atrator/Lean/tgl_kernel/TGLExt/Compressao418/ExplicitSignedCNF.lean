@@ -61,8 +61,4 @@ theorem signed_cnf_lower [Nontrivial R] (pos neg : Fin n → Finset (Fin t))
 
 end TGLExt.ExplicitIntersections
 
-#print axioms TGLExt.ExplicitIntersections.pos_slice
-#print axioms TGLExt.ExplicitIntersections.neg_slice
-#print axioms TGLExt.ExplicitIntersections.signed_restriction
-#print axioms TGLExt.ExplicitIntersections.signed_cnf_lower
 

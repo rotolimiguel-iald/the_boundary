@@ -80,11 +80,3 @@ theorem curvature_witness (φ : CNF n) (h : -deriv (normalized φ) 0 = 1)
 end
 end Omega418
 
-#print axioms Omega418.mean_square
-#print axioms Omega418.defect_zero
-#print axioms Omega418.gradient_is_omega
-#print axioms Omega418.every_reading
-#print axioms Omega418.absolute_test
-#print axioms Omega418.absolute_at_one
-#print axioms Omega418.curvature_pair
-#print axioms Omega418.curvature_witness

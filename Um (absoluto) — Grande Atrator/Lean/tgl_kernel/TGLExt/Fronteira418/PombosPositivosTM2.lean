@@ -700,10 +700,3 @@ theorem positivosProgram_marcadosPHP (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.positivosProgram
-#print axioms Fronteira418.carga_eval
-#print axioms Fronteira418.carga_marcadosPHP_eval
-#print axioms Fronteira418.copiaAtual_eval
-#print axioms Fronteira418.restauraAtual_eval
-#print axioms Fronteira418.literal_eval
-#print axioms Fronteira418.interior_eval

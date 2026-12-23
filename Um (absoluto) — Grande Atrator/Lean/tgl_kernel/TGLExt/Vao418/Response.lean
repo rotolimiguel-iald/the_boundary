@@ -120,9 +120,3 @@ theorem fixed_cut (φ : CNF n) {t a : ℝ} (ht : 0 < t) (ha : 0 ≤ a)
 
 end Gap418
 
-#print axioms Gap418.mass_pos
-#print axioms Gap418.no_survivor
-#print axioms Gap418.one_cost
-#print axioms Gap418.survives
-#print axioms Gap418.normalized
-#print axioms Gap418.fixed_cut

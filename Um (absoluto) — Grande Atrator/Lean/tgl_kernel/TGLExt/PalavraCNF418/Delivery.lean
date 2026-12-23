@@ -152,15 +152,3 @@ theorem all_cnf (f : Formula) :
 
 end Word418
 
-#print axioms Word418.occurs
-#print axioms Word418.compact_ok
-#print axioms Word418.step_ok
-#print axioms Word418.step_sat
-#print axioms Word418.descends
-#print axioms Word418.end_signal
-#print axioms Word418.exact_transfer
-#print axioms Word418.complete
-#print axioms Word418.frames
-#print axioms Word418.spelling
-#print axioms Word418.reconstruction
-#print axioms Word418.all_cnf

@@ -176,5 +176,3 @@ noncomputable def bitsDaResposta :
 
 end Fronteira418
 
-#print axioms Fronteira418.formulaDaResposta
-#print axioms Fronteira418.bitsDaResposta

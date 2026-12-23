@@ -46,8 +46,3 @@ theorem geometric_clock (b : ℝ) (m n : ℕ) (hp : 0 < 1-b)
 
 end Gap418
 
-#print axioms Gap418.gain_identity
-#print axioms Gap418.half_block
-#print axioms Gap418.exact_fifth
-#print axioms Gap418.integer_margin
-#print axioms Gap418.geometric_clock

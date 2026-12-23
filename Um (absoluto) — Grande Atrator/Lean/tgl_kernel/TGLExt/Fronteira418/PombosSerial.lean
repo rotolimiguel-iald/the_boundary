@@ -80,8 +80,3 @@ theorem codificaFormula_php_serial (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.varPHP_val
-#print axioms Fronteira418.blocoPHPSerial_eq
-#print axioms Fronteira418.positivosPHPSerial_eq
-#print axioms Fronteira418.phpCNF_serial
-#print axioms Fronteira418.codificaFormula_php_serial

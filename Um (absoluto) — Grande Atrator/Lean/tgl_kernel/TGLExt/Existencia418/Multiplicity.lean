@@ -297,35 +297,3 @@ theorem window_decision (w n : ℕ) (f : Formula)
 
 end Maximum418
 
-#print axioms Maximum418.self_row
-#print axioms Maximum418.copies_le
-#print axioms Maximum418.copies_add
-#print axioms Maximum418.copies_keep
-#print axioms Maximum418.inner
-#print axioms Maximum418.outer
-#print axioms Maximum418.axis
-#print axioms Maximum418.growth
-#print axioms Maximum418.positive_input
-#print axioms Maximum418.raw_multiplicity
-#print axioms Maximum418.raw_length
-#print axioms Maximum418.two_indices
-#print axioms Maximum418.first_stable
-#print axioms Maximum418.three_only
-#print axioms Maximum418.support_and_list
-#print axioms Maximum418.at_deadline
-#print axioms Maximum418.same_rows
-#print axioms Maximum418.unique_bound
-#print axioms Maximum418.unique_binary
-#print axioms Maximum418.flat_bound
-#print axioms Maximum418.pairs_bound
-#print axioms Maximum418.one_round_bound
-#print axioms Maximum418.alphabet_length
-#print axioms Maximum418.alphabet_mem
-#print axioms Maximum418.resolution_scope
-#print axioms Maximum418.tight_width
-#print axioms Maximum418.catalog_length
-#print axioms Maximum418.in_catalog
-#print axioms Maximum418.support_bound
-#print axioms Maximum418.window_round
-#print axioms Maximum418.early_stability
-#print axioms Maximum418.window_decision

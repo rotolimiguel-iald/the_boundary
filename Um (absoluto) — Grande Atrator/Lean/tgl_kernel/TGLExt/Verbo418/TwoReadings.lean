@@ -1,5 +1,30 @@
 import TGLExt.Verbo418.OpenFlow
-import TGLExt.Espelho418.Espelhamento
+import TGLExt.IALDGraviton
+import TGLExt.TheGravitonIsTheConjugatedPhase
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.LinearAlgebra.Matrix.PosDef
+import TGLExt.OPsibitEmH4
+import TGLExt.AParidadeDoPsibitEmH4
+import TGLExt.ABaseDeBellEmH4
+import TGLExt.OSetorDeLigacaoEmH4
+import TGLExt.OJDeTomitaNoVetorDeBell
+import TGLExt.OLindbladDaFronteiraEmH4
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.Complex.RealDeriv
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NoncommRing
+import TGLExt.OPassoEOFim
+import TGLExt.OSemigrupoDeLindbladDaFronteira
+import TGLExt.OGravitonEAImagemDaLeitura
+import TGLExt.OGravitonDoKernelNoAtrator
+import TGLExt.OPassoEOLindblad
+import TGLExt.TheVerbalCoupling
+import TGLExt.TheSupersaturation
+import TGLExt.OEcoEOPisoDosVazios
+import TGLExt.OIndiceEIALD
+import TGLExt.Espelho418.EspelhamentoNoKernel
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
 noncomputable section
@@ -121,12 +146,3 @@ theorem dynamic_decision (φ : CNF n) (P : Mat) (h : P * P = P) (i j : ι)
 
 end Verbo418
 
-#print axioms Verbo418.beam_pos
-#print axioms Verbo418.zero_survives
-#print axioms Verbo418.no_name_contracts
-#print axioms Verbo418.one_block_change
-#print axioms Verbo418.two_readings
-#print axioms Verbo418.robust_reading
-#print axioms Verbo418.response_law
-#print axioms Verbo418.relative_reading
-#print axioms Verbo418.dynamic_decision

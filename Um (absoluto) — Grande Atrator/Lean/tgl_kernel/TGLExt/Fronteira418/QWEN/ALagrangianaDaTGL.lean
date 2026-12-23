@@ -4,15 +4,14 @@ import TGLExt.SimCompleta
 import TGLExt.CLRSLean.Chapter_34.Section_34_1_Polynomial_Time.Composition
 
 /-!
-# A Lagrangiana da TGL para SAT (QWEN, 20/12/2026), ligada à fórmula e à fita
+# A Lagrangiana da TGL para SAT, ligada à fórmula e à fita
 
-Reescrita do `ALagrangianaDaTGL.lean` do Qwen com a integração no kernel. Correções de base:
+A Lagrangiana integrada no kernel:
 
-* no original, a fórmula `φ` e as cláusulas `clauses : Fin m → Clause n` eram variáveis independentes, e
-  então nenhum enunciado ligava a Lagrangiana a `decideSAT φ`; aqui as cláusulas são as de `φ`
-  (`φ.get j`, `m = φ.length`);
-* `λ` é palavra reservada do Lean 4: os multiplicadores chamam-se `μ`;
-* `β_TGL` é o `betatgl` do acoplamento (`ConstantesTGL`), não um `sorry` com axiomas.
+* as cláusulas são as de `φ` (`φ.get j`, `m = φ.length`), e assim todo enunciado sobre a Lagrangiana fala
+  de `decideSAT φ`;
+* os multiplicadores chamam-se `μ` (`λ` é palavra reservada do Lean 4);
+* `β_TGL` é o `betatgl` do acoplamento (`ConstantesTGL`).
 
 ## O que fica provado
 
@@ -20,15 +19,15 @@ Reescrita do `ALagrangianaDaTGL.lean` do Qwen com a integração no kernel. Corr
 * ★ `teoremaDoGap c φ`: com Nome há par KKT de resíduo zero; sem Nome, para todo `x` e todo `μ ≥ 0`,
   `β_TGL c ≤ L`. Mais forte: `o_gap_e_um` (sem Nome, `1 ≤ L`, para toda fórmula, uniforme). O gap não
   é o problema: o problema é o mínimo em `x`.
-* `convergenciaDoDual c φ` [o enunciado do Qwen, provado]: com Nome, para todo `k` há `(x, μ)` com
+* `convergenciaDoDual c φ`: com Nome, para todo `k` há `(x, μ)` com
   `L < β_TGL c + 1/(k+1)`. O enunciado é existencial e não conta iterações.
 * O dual `dual φ μ = min_x L(x, μ)`: `dual_com_nome` (com Nome, `dual = 0` para todo `μ ≥ 0`),
   `dual_sem_nome` (sem Nome, `dual(t,…,t) ≥ 1 + t`), parede `sem_nome_o_dual_nao_tem_otimo` e
   `com_nome_todo_multiplicador_e_otimo`: o dual não tem multiplicador ótimo que sirva de certificado;
   ele só carrega o bit `dual(0) = 0`.
 * ★ `ponteComDecideSAT φ`: `dual φ 0 = 0 ↔ decideSAT φ = true`. Parede
-  `ponteComDecideSAT_enunciado_original_falha`: o enunciado do Qwen (cota polinomial de `Σ μ` nos pares
-  KKT ↔ Nome) é falso em `[[x₀]]`, porque as condições KKT deixam livres os multiplicadores das cláusulas
+  `ponteComDecideSAT_enunciado_original_falha`: o enunciado «cota polinomial de `Σ μ` nos pares
+  KKT ↔ Nome» é falso em `[[x₀]]`, porque as condições KKT deixam livres os multiplicadores das cláusulas
   satisfeitas (`kkt_no_nome`). Pelo mesmo motivo, `conjecturaCotaPolinomial_falsa`.
 * `eusounadaEresiduoZero φ`: `(∃ x μ, KKT ∧ L = 0) ↔ decideSAT φ = true`; `eusounada_ida`; parede
   `eusounadaEresiduoZero_enunciado_original_falha` (para todo par KKT, `L = 0 ↔ Nome` é falso: `x = 0`,
@@ -39,10 +38,10 @@ Reescrita do `ALagrangianaDaTGL.lean` do Qwen com a integração no kernel. Corr
   (`zeroDaLagrangiana`) é `decideSAT` (`zeroDaLagrangiana_eq_decideSAT`), então uma TM2 polinomial que o
   escreva existe se e só se `AFronteira`.
 
-## A Lagrangiana como escrita (definição do operador, 20/12)
+## A Lagrangiana como escrita (definição)
 
-O operador: «Lagrangiana = processo de escrita; porque conjuga o verbo lendo o nome da palavra», «a escrita
-em prazo polinomial na fita», «não existe máquina sem leitor». A definição fica tipada e o que se constrói
+Leitura [ONTO]: Lagrangiana = processo de escrita; porque conjuga o verbo lendo o nome da palavra; a escrita
+em prazo polinomial na fita; não existe máquina sem leitor. A definição fica tipada e o que se constrói
 sobre ela:
 
 * `AEscrita`: o tipo das TM2 com relógio polinomial que, lendo só a fórmula, escrevem o bit «a Lagrangiana
@@ -263,7 +262,7 @@ theorem atualiza_parado_no_nome {n : ℕ} (φ : Formula n) (α : ℝ) (x : Fin n
   rw [h0, mul_zero, add_zero]
   exact max_eq_right (hμ j)
 
-/-- O enunciado do Qwen, provado: com Nome, para todo `k` há `(x, μ)` com `L < β_TGL + 1/(k+1)`. É
+/-- Com Nome, para todo `k` há `(x, μ)` com `L < β_TGL + 1/(k+1)`. É
 existencial: não conta iterações do passo. -/
 theorem convergenciaDoDual (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (h_sat : decideSAT φ = true) :
     ∃ K : ℕ, ∀ k ≥ K, ∃ (x : Fin n → Bool) (μ : Fin φ.length → ℝ),
@@ -357,7 +356,7 @@ theorem formulaUnitaria_satisfeita : ∀ C ∈ formulaUnitaria, satisfeita C (fu
 theorem formulaUnitaria_tem_nome : decideSAT formulaUnitaria = true :=
   (decideSAT_true_iff _).mpr ⟨fun _ => true, formulaUnitaria_satisfeita⟩
 
-/-- Parede: o enunciado original do Qwen para `ponteComDecideSAT` é falso. Em `[[x₀]]` há Nome, mas a soma
+/-- Parede: o enunciado original de `ponteComDecideSAT` é falso. Em `[[x₀]]` há Nome, mas a soma
 dos multiplicadores nos pares KKT não tem cota. -/
 theorem ponteComDecideSAT_enunciado_original_falha :
     ¬ ((∃ poly : ℕ → ℕ, ∀ (x : Fin 1 → Bool) (μ : Fin formulaUnitaria.length → ℝ),
@@ -490,7 +489,7 @@ theorem a_escrita_com_o_leitor_e_polinomial :
   rw [escritaComLeitor_eq]
   exact TGLExt.SimTM2.verificacao_tm2_polinomial
 
-/-- A Lagrangiana como escrita (definição do operador): as TM2 com relógio polinomial que, lendo só a
+/-- A Lagrangiana como escrita (definição): as TM2 com relógio polinomial que, lendo só a
 fórmula, escrevem o bit «a Lagrangiana tem zero». -/
 noncomputable def AEscrita :=
   Turing.TM2ComputableInPolyTime TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula codificaSaida
@@ -559,44 +558,3 @@ theorem o_que_falta_e_escrever_o_leitor
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.termoAbstrato_nonneg
-#print axioms Fronteira418.QWEN.termoAbstrato_eq_zero_iff
-#print axioms Fronteira418.QWEN.violacao_eq_zero_iff
-#print axioms Fronteira418.QWEN.violacao_eq_one_iff
-#print axioms Fronteira418.QWEN.custoClausula_naoNegativo
-#print axioms Fronteira418.QWEN.custoClausula_mem
-#print axioms Fronteira418.QWEN.lagrangiana_nonneg
-#print axioms Fronteira418.QWEN.lagrangiana_eq_zero_iff
-#print axioms Fronteira418.QWEN.um_le_lagrangiana
-#print axioms Fronteira418.QWEN.kkt_zero
-#print axioms Fronteira418.QWEN.kkt_no_nome
-#print axioms Fronteira418.QWEN.com_nome_ha_kkt_de_residuo_zero
-#print axioms Fronteira418.QWEN.o_gap_e_um
-#print axioms Fronteira418.QWEN.teoremaDoGap
-#print axioms Fronteira418.QWEN.atualiza_no_dominio
-#print axioms Fronteira418.QWEN.atualiza_parado_no_nome
-#print axioms Fronteira418.QWEN.convergenciaDoDual
-#print axioms Fronteira418.QWEN.dual_le
-#print axioms Fronteira418.QWEN.le_dual_iff
-#print axioms Fronteira418.QWEN.dual_com_nome
-#print axioms Fronteira418.QWEN.dual_sem_nome
-#print axioms Fronteira418.QWEN.sem_nome_o_dual_nao_tem_otimo
-#print axioms Fronteira418.QWEN.com_nome_todo_multiplicador_e_otimo
-#print axioms Fronteira418.QWEN.ponteComDecideSAT
-#print axioms Fronteira418.QWEN.formulaUnitaria_tem_nome
-#print axioms Fronteira418.QWEN.ponteComDecideSAT_enunciado_original_falha
-#print axioms Fronteira418.QWEN.conjecturaCotaPolinomial_falsa
-#print axioms Fronteira418.QWEN.eusounada_ida
-#print axioms Fronteira418.QWEN.eusounadaEresiduoZero
-#print axioms Fronteira418.QWEN.eusounadaEresiduoZero_enunciado_original_falha
-#print axioms Fronteira418.QWEN.lagrangianaNaFita_eq_zero_iff
-#print axioms Fronteira418.QWEN.zeroDaLagrangiana_eq_decideSAT
-#print axioms Fronteira418.QWEN.a_lagrangiana_na_fita_e_a_fronteira
-#print axioms Fronteira418.QWEN.escritaComLeitor_eq
-#print axioms Fronteira418.QWEN.a_escrita_com_o_leitor_e_polinomial
-#print axioms Fronteira418.QWEN.a_escrita_e_a_fronteira
-#print axioms Fronteira418.QWEN.verifica_do_leitor_certo
-#print axioms Fronteira418.QWEN.leitorClassico_certo
-#print axioms Fronteira418.QWEN.o_leitor_existe
-#print axioms Fronteira418.QWEN.a_escrita_do_leitor_fecha
-#print axioms Fronteira418.QWEN.o_que_falta_e_escrever_o_leitor

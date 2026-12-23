@@ -4,7 +4,7 @@ import TGLExt.ALarguraEAResolucao
 /-!
 # A largura induzida da fórmula dá os baldes
 
-Passo (1) do 77: os baldes não são mais hipótese externa; saem da própria fórmula.
+Passo (1) de `ALarguraEAResolucao`: os baldes não são mais hipótese externa; saem da própria fórmula.
 
 `G φ k`: o grafo de eliminação depois de `k` mortes (na ordem das letras). `G φ 0` liga duas letras que
 aparecem juntas numa cláusula; ao matar a letra `k`, todos os seus vizinhos ficam ligados entre si
@@ -173,7 +173,3 @@ theorem com_largura_induzida_logaritmica_o_tempo_e_polinomial (φ : CNF n) (w c 
 
 end TGLExt.ALarguraInduzida
 
-#print axioms TGLExt.ALarguraInduzida.a_clausula_e_clique
-#print axioms TGLExt.ALarguraInduzida.os_baldes_contem
-#print axioms TGLExt.ALarguraInduzida.a_largura_induzida_fecha
-#print axioms TGLExt.ALarguraInduzida.com_largura_induzida_logaritmica_o_tempo_e_polinomial

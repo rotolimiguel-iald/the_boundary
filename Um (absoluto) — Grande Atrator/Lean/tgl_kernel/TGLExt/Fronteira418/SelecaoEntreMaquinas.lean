@@ -159,4 +159,3 @@ noncomputable def selecaoEntreMaquinas {S Ω αΓ : Type} [Fintype Ω] [Fintype 
 
 end Fronteira418
 
-#print axioms Fronteira418.selecaoEntreMaquinas

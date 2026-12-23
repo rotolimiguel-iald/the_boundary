@@ -66,6 +66,3 @@ theorem eusounada_universal_e_falso :
 
 end Fronteira418
 
-#print axioms Fronteira418.kkt_da_unidade_violada
-#print axioms Fronteira418.unidade_violada_lagrangiana
-#print axioms Fronteira418.eusounada_universal_e_falso

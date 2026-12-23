@@ -8,7 +8,7 @@ set_option maxRecDepth 4096
 namespace Deadline418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
-open TGLExt.OFechoTruncado TGLExt.OPrazoDoFecho TGLExt.ODoisLadosEmPrazo
+open TGLExt.OFechoTruncado.Existencia418 TGLExt.OPrazoDoFecho.Existencia418 TGLExt.ODoisLadosEmPrazo.Existencia418
 abbrev Row := List (ℕ × Bool)
 abbrev Formula := List Row
 
@@ -171,23 +171,3 @@ theorem one_round_bound (k n : ℕ) (f : Formula) (lim : ∀ c ∈ f, ∀ p ∈ 
 
 end Deadline418
 
-#print axioms Deadline418.self_row
-#print axioms Deadline418.copies_le
-#print axioms Deadline418.copies_add
-#print axioms Deadline418.copies_keep
-#print axioms Deadline418.inner
-#print axioms Deadline418.outer
-#print axioms Deadline418.axis
-#print axioms Deadline418.growth
-#print axioms Deadline418.positive_input
-#print axioms Deadline418.raw_multiplicity
-#print axioms Deadline418.raw_length
-#print axioms Deadline418.two_indices
-#print axioms Deadline418.support_and_list
-#print axioms Deadline418.at_deadline
-#print axioms Deadline418.same_rows
-#print axioms Deadline418.unique_bound
-#print axioms Deadline418.unique_binary
-#print axioms Deadline418.flat_bound
-#print axioms Deadline418.pairs_bound
-#print axioms Deadline418.one_round_bound

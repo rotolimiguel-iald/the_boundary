@@ -51,6 +51,3 @@ noncomputable def preparedOutputs {γ : Type} [Fintype γ]
 
 end Fronteira418
 
-#print axioms Fronteira418.bits_iterate_reverse
-#print axioms Fronteira418.bitsDaEntrada
-#print axioms Fronteira418.preparedOutputs

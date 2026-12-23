@@ -40,6 +40,3 @@ theorem ponderada_nao_tem_zero_universal :
 
 end Fronteira418
 
-#print axioms Fronteira418.nome_de_energiaPonderada_zero
-#print axioms Fronteira418.unidadePositiva_ponderada_positiva
-#print axioms Fronteira418.ponderada_nao_tem_zero_universal

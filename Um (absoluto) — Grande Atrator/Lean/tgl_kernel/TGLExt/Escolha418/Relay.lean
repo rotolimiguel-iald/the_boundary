@@ -3,7 +3,7 @@ import TGLExt.OTerceiroLadoNaoFecha
 import TGLExt.PalavraCNF418.Lift
 
 /-!
-# O meio entre os triângulos abertos (candidato, 15/12/2026)
+# O meio entre os triângulos abertos
 
 Um meio é uma lista `S` de letras. Ocupá-lo é escolher uma face para cada letra (`ocup S`,
 `2 ^ |S|` ocupações). Ocupado o meio por `τ`, a fórmula se reduz (`reduz τ f`: saem as
@@ -26,7 +26,7 @@ fita. `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
 
 set_option autoImplicit false
 
-namespace TGLExt.OMeioEntreOsTriangulos
+namespace TGLExt.OMeioEntreOsTriangulos.Escolha418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
 open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.ODoisLadosEmPrazo
@@ -235,11 +235,11 @@ theorem o_meio_que_abre_os_triangulos (n : ℕ) (S : List ℕ) (f : Fm)
     obtain ⟨τ, hτ, hs'⟩ := hC.mp hs
     exact (tri τ hτ).mp (h τ hτ) hs'
 
-end TGLExt.OMeioEntreOsTriangulos
+end TGLExt.OMeioEntreOsTriangulos.Escolha418
 
 
 /-!
-# O peso e o gradiente negativo (candidato, 15/12/2026)
+# O peso e o gradiente negativo
 
 A morte da letra `i` (`morre i f`) tira da fórmula as cláusulas em que a letra aparece e
 inscreve todas as setas entre as que a afirmam e as que a negam. O peso é contado de três
@@ -263,7 +263,7 @@ set_option autoImplicit false
 set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
-namespace TGLExt.OPesoEOGradienteNegativo
+namespace TGLExt.OPesoEOGradienteNegativo.Escolha418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
 open TGLExt.OFechoTruncado
@@ -358,11 +358,11 @@ theorem ha_nome_onde_toda_morte_sobe_o_peso :
   exact h 12 semDescida (fun i hi => (em_sem_descida_toda_morte_sobe_o_peso i hi).2.1)
     ⟨List.replicate 12 true, sem_descida_tem_nome⟩
 
-end TGLExt.OPesoEOGradienteNegativo
+end TGLExt.OPesoEOGradienteNegativo.Escolha418
 
 
 /-!
-# A máquina é o transporte do desenho (candidato, 15/12/2026)
+# A máquina é o transporte do desenho
 
 Palavras do autor: «A máquina é o transporte do desenho».
 
@@ -388,10 +388,10 @@ e não está feita). `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
 
 set_option autoImplicit false
 
-namespace TGLExt.OTransporteDoDesenho
+namespace TGLExt.OTransporteDoDesenho.Escolha418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OMeioEntreOsTriangulos
+open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OMeioEntreOsTriangulos.Escolha418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -539,32 +539,8 @@ theorem o_relogio_cabe (P : ℕ) : ∀ cadeia : List Fm, (∀ g ∈ cadeia, g.le
       rw [Nat.succ_mul]
       omega
 
-end TGLExt.OTransporteDoDesenho
+end TGLExt.OTransporteDoDesenho.Escolha418
 
-#print axioms TGLExt.OMeioEntreOsTriangulos.as_ocupacoes_sao_duas_a_s
-#print axioms TGLExt.OMeioEntreOsTriangulos.as_letras_da_ocupacao
-#print axioms TGLExt.OMeioEntreOsTriangulos.ha_ocupacao
-#print axioms TGLExt.OMeioEntreOsTriangulos.nao_as_duas_faces
-#print axioms TGLExt.OMeioEntreOsTriangulos.no_meio_ocupado_as_leituras_coincidem
-#print axioms TGLExt.OMeioEntreOsTriangulos.com_o_meio
-#print axioms TGLExt.OMeioEntreOsTriangulos.a_letra_fica
-#print axioms TGLExt.OMeioEntreOsTriangulos.a_palavra_alongada_ainda_le
-#print axioms TGLExt.OMeioEntreOsTriangulos.a_decisao_pelo_meio
-#print axioms TGLExt.OMeioEntreOsTriangulos.as_letras_da_reducao
-#print axioms TGLExt.OMeioEntreOsTriangulos.o_meio_que_abre_os_triangulos
-#print axioms TGLExt.OPesoEOGradienteNegativo.a_morte_guarda_o_sinal
-#print axioms TGLExt.OPesoEOGradienteNegativo.sem_descida_tem_nome
-#print axioms TGLExt.OPesoEOGradienteNegativo.sem_descida_esta_enxuta
-#print axioms TGLExt.OPesoEOGradienteNegativo.em_sem_descida_toda_morte_sobe_o_peso
-#print axioms TGLExt.OPesoEOGradienteNegativo.ha_nome_onde_toda_morte_sobe_o_peso
-#print axioms TGLExt.OTransporteDoDesenho.o_transporte_guarda_o_sentido
-#print axioms TGLExt.OTransporteDoDesenho.chegando_ao_vazio_a_palavra_ressuscita
-#print axioms TGLExt.OTransporteDoDesenho.chegando_a_vazia_nao_ha_nome
-#print axioms TGLExt.OTransporteDoDesenho.do_maior_ao_menor
-#print axioms TGLExt.OTransporteDoDesenho.ha_palavra_justa
-#print axioms TGLExt.OTransporteDoDesenho.bool_ne
-#print axioms TGLExt.OTransporteDoDesenho.a_nominacao_vai
-#print axioms TGLExt.OTransporteDoDesenho.o_relogio_cabe
 /- Recovery for the actual raw resolution step of the PR.
    The submitted word can be shorter than any of the original indices. -/
 set_option autoImplicit false
@@ -572,8 +548,8 @@ set_option maxHeartbeats 3500000
 namespace Relay418
 open Exist418 Basin418 Word418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo
-open TGLExt.OTransporteDoDesenho
+open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo.Escolha418
+open TGLExt.OTransporteDoDesenho.Escolha418
 
 theorem as_model (f : Formula) (u : Bits) (h : verificaNaFita f u = true) :
     model f (readBits u) := by
@@ -678,8 +654,8 @@ set_option maxHeartbeats 3500000
 namespace Relay418
 open Exist418 Basin418 Word418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo
-open TGLExt.OTransporteDoDesenho
+open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OPesoEOGradienteNegativo.Escolha418
+open TGLExt.OTransporteDoDesenho.Escolha418
 
 theorem pass_up (c d : Clause) (x : Word) (h : sub c d = true)
     (a : litOK x c = true) : litOK x d = true := by
@@ -788,22 +764,3 @@ theorem decreases_support (f : Formula) (i : Nat) (hf : freshRows f)
     · obtain ⟨s,e⟩ := no_return r i false (hf _ v) (of_decide_eq_true vr) p q
       exact ⟨e,r,v,s⟩
 end Relay418
-#print axioms Relay418.as_model
-#print axioms Relay418.not_hit
-#print axioms Relay418.misses_tail
-#print axioms Relay418.obstruction
-#print axioms Relay418.one_viable
-#print axioms Relay418.back
-#print axioms Relay418.death_iff
-#print axioms Relay418.written_once
-#print axioms Relay418.untouched
-#print axioms Relay418.raw_again
-#print axioms Relay418.pass_up
-#print axioms Relay418.opposite
-#print axioms Relay418.add_cases
-#print axioms Relay418.insertion
-#print axioms Relay418.cleaned
-#print axioms Relay418.survivor
-#print axioms Relay418.after_clean
-#print axioms Relay418.no_return
-#print axioms Relay418.decreases_support

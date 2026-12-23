@@ -105,12 +105,4 @@ theorem projected_lower {s t : Region r} (disj : Disjoint s t)
 
 end TGLExt.GridCut418
 
-#print axioms TGLExt.GridCut418.mem_cut
-#print axioms TGLExt.GridCut418.color_union
-#print axioms TGLExt.GridCut418.crossing_xor
-#print axioms TGLExt.GridCut418.cut_union
-#print axioms TGLExt.GridCut418.parity_union
-#print axioms TGLExt.GridCut418.fuse_regions
-#print axioms TGLExt.GridCut418.fuse_interface
-#print axioms TGLExt.GridCut418.projected_lower
 

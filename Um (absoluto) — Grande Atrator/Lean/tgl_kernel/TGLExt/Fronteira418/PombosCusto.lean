@@ -94,9 +94,3 @@ theorem php_raw_flatten_le_L (p b L : ℕ) (hp : p ≤ L) (hb : b ≤ L) :
 
 end Fronteira418
 
-#print axioms Fronteira418.clausula_php_length
-#print axioms Fronteira418.phpCNF_length_le
-#print axioms Fronteira418.flatten_length_le
-#print axioms Fronteira418.flatten_aFormulaNaFita
-#print axioms Fronteira418.php_raw_flatten_le
-#print axioms Fronteira418.php_raw_flatten_le_L

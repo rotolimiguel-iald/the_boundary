@@ -67,10 +67,3 @@ theorem ratio_output (c : TGLCoupling) (m : ℕ) (hm : (1-c.beta)^m ≤ 1/2)
   simp
 
 end Active418
-#print axioms Active418.evaluation
-#print axioms Active418.universal_stationarity
-#print axioms Active418.bounded_ticks
-#print axioms Active418.polynomial_checkpoint
-#print axioms Active418.result_at
-#print axioms Active418.absolute_output
-#print axioms Active418.ratio_output

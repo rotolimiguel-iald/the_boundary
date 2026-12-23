@@ -11,6 +11,5 @@ def compareUniverse (n : Nat) :=
   let all := both f
   (n, unary f, estimate (choose live live.reverse d) (skeleton d),
     estimate all (skeleton d), volume all d, readBoth f)
-#eval [0,1,4,8,14].map compareUniverse
 
 

@@ -1,15 +1,13 @@
 import TGLExt.TheWholeIsOne
 
 /-!
-# Constantes da TGL (QWEN, 20/12/2026), ligadas ao kernel
+# Constantes da TGL, ligadas ao kernel
 
-No original do Qwen, `β_TGL` era `sorry ≈ 0.012031` com dois axiomas (`β_TGL_pos`, `β_TGL_lt_one`). Aqui o
-acoplamento é o do kernel: `betatgl` lido do `TGLCoupling` em runtime (nada hardcoded), e `β_TGL` é o mesmo
-número com o nome do Qwen. Os dois axiomas viram teoremas (`beta_pos`, `beta_lt_one` do acoplamento), e no
+O acoplamento é o do kernel: `betatgl` lido do `TGLCoupling` em runtime (nada hardcoded), e `β_TGL` é o mesmo
+número com outro nome. As cotas `β_TGL_pos` e `β_TGL_lt_one` são teoremas (`beta_pos`, `beta_lt_one` do acoplamento), e no
 acoplamento construído de α vale `β = α·√e` (`TheWholeIsOne.couplingOfAlpha_beta`).
 
-`CotaIntegralDaRenuncia μ = Σⱼ μⱼ`. A `ConjecturaCotaPolinomial` do original tinha um `sorry` no lugar da
-condição de otimalidade; ela está escrita com as condições KKT em `ALagrangianaDaTGL`, onde se prova que,
+`CotaIntegralDaRenuncia μ = Σⱼ μⱼ`. A `ConjecturaCotaPolinomial` está escrita com as condições KKT em `ALagrangianaDaTGL`, onde se prova que,
 assim enunciada, é falsa (`conjecturaCotaPolinomial_falsa`).
 
 Sem sorry, sem axioma novo.
@@ -24,7 +22,7 @@ open TGLExt
 /-- O acoplamento da TGL, lido do `TGLCoupling` em runtime. -/
 def betatgl (c : TGLCoupling) : ℝ := c.beta
 
-/-- O nome do Qwen para o mesmo número: `β_TGL = betatgl`. -/
+/-- Outro nome para o mesmo número: `β_TGL = betatgl`. -/
 abbrev β_TGL (c : TGLCoupling) : ℝ := betatgl c
 
 theorem β_TGL_pos (c : TGLCoupling) : 0 < β_TGL c := c.beta_pos
@@ -41,6 +39,3 @@ def CotaIntegralDaRenuncia {m : ℕ} (μ : Fin m → ℝ) : ℝ := ∑ j : Fin m
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.β_TGL_pos
-#print axioms Fronteira418.QWEN.β_TGL_lt_one
-#print axioms Fronteira418.QWEN.β_TGL_da_emergencia

@@ -30,6 +30,3 @@ theorem retorno_psibit (x : fontePsibit.X) :
 
 end Fronteira418
 
-#print axioms Fronteira418.fontePsibit
-#print axioms Fronteira418.fonte_psibit_tem_um_ciclo
-#print axioms Fronteira418.retorno_psibit

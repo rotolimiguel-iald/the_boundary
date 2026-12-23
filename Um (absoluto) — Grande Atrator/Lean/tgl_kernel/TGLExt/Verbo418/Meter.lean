@@ -115,11 +115,3 @@ theorem no_fold {Y : Type} (g : Solver) (f : Formula) (readout : ℕ → Y)
 
 end Verbo418
 
-#print axioms Verbo418.accumulated
-#print axioms Verbo418.elapsed
-#print axioms Verbo418.retain_machine
-#print axioms Verbo418.frontier_of_meter
-#print axioms Verbo418.exhaustive_obstruction
-#print axioms Verbo418.at_halt
-#print axioms Verbo418.before_halt
-#print axioms Verbo418.no_fold

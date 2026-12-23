@@ -5,11 +5,11 @@ import Mathlib.Data.Set.Basic
 import TGLExt.AFronteiraNaLinguaClassica
 
 /-!
-# O fecho como projeção (candidato, 14/12/2026)
+# O fecho como projeção
 
-Palavras do operador (14/12/2026): «Inscrita uma fórmula há uma projeção sobre si mesma de
+Leitura [ONTO]: Inscrita uma fórmula há uma projeção sobre si mesma de
 ordem sucessória (leitura) e isso é a resposta; a leitura da projeção (matriz) inscrita como
-sucessora de si mesma».
+sucessora de si mesma.
 
 ## 1. A projeção
 
@@ -47,7 +47,7 @@ sucessora de si mesma».
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoComoProjecao
+namespace TGLExt.OFechoComoProjecao.Fecho418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 
@@ -192,12 +192,12 @@ theorem a_sucessao_de_largura_k_para (n k : ℕ)
   rw [as_clausulas_de_largura_k_sao_poucas] at h
   exact h
 
-end TGLExt.OFechoComoProjecao
+end TGLExt.OFechoComoProjecao.Fecho418
 
 
 
 /-!
-# O fecho truncado (candidato, 14/12/2026)
+# O fecho truncado
 
 O operador concreto da sucessão de `OFechoComoProjecao`: a seta entre duas cláusulas (o
 resolvente), aplicada a todos os pares, guardando só o que tem largura até `k`.
@@ -217,9 +217,9 @@ O que NÃO está aqui: a completude. Que a cláusula vazia apareça no fecho tru
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoTruncado
+namespace TGLExt.OFechoTruncado.Fecho418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Fecho418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -336,26 +336,5 @@ theorem o_fecho_truncado_e_correto (k n t : ℕ) (f : Fm)
   have h1 : cumpre w [] = true := (ver_sse _ w).mp hw [] h
   simp [cumpre] at h1
 
-end TGLExt.OFechoTruncado
+end TGLExt.OFechoTruncado.Fecho418
 
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_extensivo
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_monotono
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_guarda_os_modelos
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_projecao
-#print axioms TGLExt.OFechoComoProjecao.modelo_inscrita
-#print axioms TGLExt.OFechoComoProjecao.a_resposta_esta_no_ponto_fixo
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_do_zero_absoluto_e_tudo
-#print axioms TGLExt.OFechoComoProjecao.ponto_fixo_fica
-#print axioms TGLExt.OFechoComoProjecao.para_ou_cresce
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_para
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos
-#print axioms TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao
-#print axioms TGLExt.OFechoComoProjecao.as_clausulas_de_largura_k_sao_poucas
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_de_largura_k_para
-#print axioms TGLExt.OFechoTruncado.o_resolvente_e_consequencia
-#print axioms TGLExt.OFechoTruncado.a_largura_do_resolvente
-#print axioms TGLExt.OFechoTruncado.ver_sse
-#print axioms TGLExt.OFechoTruncado.mem_resolventes
-#print axioms TGLExt.OFechoTruncado.o_passo_guarda_as_leituras
-#print axioms TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido
-#print axioms TGLExt.OFechoTruncado.o_fecho_truncado_e_correto

@@ -231,5 +231,3 @@ def modTick_eval (r b : ℕ) (h : r < b) :
 
 end Fronteira418
 
-#print axioms Fronteira418.modTick_sem_envolvente
-#print axioms Fronteira418.modTick_eval

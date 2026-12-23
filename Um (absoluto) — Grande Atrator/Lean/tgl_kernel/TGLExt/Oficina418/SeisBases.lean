@@ -128,8 +128,3 @@ theorem finite_criterion (G : Form) (sym : Gᵀ = G) : SpectralStar G ↔ Ten G 
 end
 end SixBases418
 
-#print axioms SixBases418.outputs_opposite
-#print axioms SixBases418.six_projectors
-#print axioms SixBases418.star_implies_ten
-#print axioms SixBases418.ten_force_tensor
-#print axioms SixBases418.finite_criterion

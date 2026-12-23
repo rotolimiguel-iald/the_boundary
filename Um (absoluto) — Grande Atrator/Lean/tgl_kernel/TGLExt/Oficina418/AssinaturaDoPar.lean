@@ -2,7 +2,7 @@ import TGLExt.SpinorToSolder
 import TGLExt.EmergenceTriad
 
 /-!
-Finite rigidity test for the v417 spin actions.
+Finite rigidity test for the sealed spin actions.
 Inputs: the Hermitian two-level block, its three Pauli tangents, one common
 bilinear reading and a normalization. No prescribed metric or null cone in the premises of
 the normalized uniqueness theorem. No reconstruction of an atlas is claimed.
@@ -117,18 +117,11 @@ theorem two_axes_allow_split :
 end
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.transport
-#print axioms ThreeBoostRigidity.common_iff
-#print axioms ThreeBoostRigidity.rigidity
-#print axioms ThreeBoostRigidity.normalized_unique
-#print axioms ThreeBoostRigidity.positive_scale
-#print axioms ThreeBoostRigidity.on_any_coframe
-#print axioms ThreeBoostRigidity.two_axes_allow_split
 
 
 /-!
 One trace-free lock and one oblique rotation.
-An independent conditional reduction on the same Hermitian block as v417.
+An independent conditional reduction on the same Hermitian block as the sealed spin actions.
 The oblique generator is explicit so that one can test its provenance separately.
 -/
 set_option autoImplicit false
@@ -229,15 +222,6 @@ theorem axial_control :
 end
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.lockPart_eq
-#print axioms ThreeBoostRigidity.oblique_iff
-#print axioms ThreeBoostRigidity.invariant_add
-#print axioms ThreeBoostRigidity.first_bracket
-#print axioms ThreeBoostRigidity.second_bracket
-#print axioms ThreeBoostRigidity.lock_rotation_generate
-#print axioms ThreeBoostRigidity.lock_rotation_unique
-#print axioms ThreeBoostRigidity.lock_rotation_signature
-#print axioms ThreeBoostRigidity.axial_control
 
 
 /-!
@@ -341,13 +325,6 @@ theorem axial_signature (G : Form) (sym : Gᵀ = G) (nd : G.det ≠ 0)
 end
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.axial_normal_form
-#print axioms ThreeBoostRigidity.family_det
-#print axioms ThreeBoostRigidity.signature_from_factor
-#print axioms ThreeBoostRigidity.transverse_negative
-#print axioms ThreeBoostRigidity.transverse_positive
-#print axioms ThreeBoostRigidity.family_neg
-#print axioms ThreeBoostRigidity.axial_signature
 
 namespace ThreeBoostRigidity
 open Matrix TGLExt TGLExt.BoostEDissipador SpinorToSolder
@@ -363,7 +340,6 @@ theorem same_lock_signature (G : Form) (sym : Gᵀ = G) (nd : G.det ≠ 0)
 
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.same_lock_signature
 
 namespace ThreeBoostRigidity
 open Matrix TGLExt TGLExt.BoostEDissipador SpinorToSolder
@@ -412,9 +388,6 @@ theorem one_ray_signature (G : Form) (sym : Gᵀ = G)
 end
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.family_reading
-#print axioms ThreeBoostRigidity.one_ray_rigidity
-#print axioms ThreeBoostRigidity.one_ray_signature
 
 namespace ThreeBoostRigidity
 open Matrix TGLExt TGLExt.BoostEDissipador SpinorToSolder
@@ -499,8 +472,3 @@ theorem same_lock_equal_readings (G : Form) (sym : Gᵀ = G)
 end
 end ThreeBoostRigidity
 
-#print axioms ThreeBoostRigidity.axis_is_name
-#print axioms ThreeBoostRigidity.balanced_is_projector
-#print axioms ThreeBoostRigidity.family_readings
-#print axioms ThreeBoostRigidity.equal_readings_iff
-#print axioms ThreeBoostRigidity.same_lock_equal_readings

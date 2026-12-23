@@ -92,10 +92,3 @@ theorem hard_bill (n : Nat) (fee : Nat → Nat) :
 
 end Basin418
 
-#print axioms Basin418.block_reference
-#print axioms Basin418.stripes
-#print axioms Basin418.stripe_after
-#print axioms Basin418.one_after
-#print axioms Basin418.unchanged
-#print axioms Basin418.twice
-#print axioms Basin418.hard_bill

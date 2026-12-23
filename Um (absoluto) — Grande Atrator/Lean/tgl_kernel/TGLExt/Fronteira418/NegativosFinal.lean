@@ -198,5 +198,3 @@ def negativos_run (b : ℕ) (xs : List (ℕ × ℕ)) (hv : 0 < b ∨ xs = []) :
 
 end Fronteira418
 
-#print axioms Fronteira418.finalNeg_run
-#print axioms Fronteira418.negativos_run

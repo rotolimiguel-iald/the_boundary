@@ -87,5 +87,3 @@ theorem passoParcial_eq_passoSentido (σ : FormulaCrua → Bool) (n : ℕ) (s : 
 
 end Fronteira418
 
-#print axioms Fronteira418.round_run
-#print axioms Fronteira418.passoParcial_eq_passoSentido

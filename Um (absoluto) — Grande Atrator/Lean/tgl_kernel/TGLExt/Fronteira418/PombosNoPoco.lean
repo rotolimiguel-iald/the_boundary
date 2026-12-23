@@ -171,8 +171,3 @@ theorem pombo_no_poco_execucao {n : ℕ} (φ : CNF n) (H : CertificadoPombo φ) 
 
 end Fronteira418
 
-#print axioms Fronteira418.pombo_sem_nome
-#print axioms Fronteira418.decideSAT_pombo_false
-#print axioms Fronteira418.tokensPoco_contagens
-#print axioms Fronteira418.tokensPoco_recusa
-#print axioms Fronteira418.pombo_no_poco_execucao

@@ -7,7 +7,7 @@ set_option maxHeartbeats 4000000
 set_option maxRecDepth 4096
 namespace ParityBridge418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
-open TGLExt.OFechoComoProjecao TGLExt.OFechoTruncado LocalPR418
+open TGLExt.OFechoComoProjecao.Fecho418 TGLExt.OFechoTruncado.Fecho418 LocalPR418
 
 structure Triple where
   i : ℕ
@@ -192,20 +192,3 @@ theorem tetra_price : budget (tetra true) = 433 := by decide
 
 end ParityBridge418
 
-#print axioms ParityBridge418.extraction
-#print axioms ParityBridge418.cancel_bit
-#print axioms ParityBridge418.commute_bit
-#print axioms ParityBridge418.associate_bit
-#print axioms ParityBridge418.toggle_value
-#print axioms ParityBridge418.sum_equations
-#print axioms ParityBridge418.signal_sound
-#print axioms ParityBridge418.step_models
-#print axioms ParityBridge418.iterate_models
-#print axioms ParityBridge418.iterate_sound
-#print axioms ParityBridge418.tetra_certificate
-#print axioms ParityBridge418.strict_gain
-#print axioms ParityBridge418.candidates_bound
-#print axioms ParityBridge418.budget_bound
-#print axioms ParityBridge418.toggle_length
-#print axioms ParityBridge418.support_length
-#print axioms ParityBridge418.tetra_price

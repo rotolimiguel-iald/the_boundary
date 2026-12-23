@@ -95,9 +95,3 @@ theorem frontier_iff_timed : AFronteira ↔ ∃ g : Solver, Timed g := by
 
 end Send418
 
-#print axioms Send418.stopped_iff
-#print axioms Send418.stop_tag
-#print axioms Send418.pulse_spec
-#print axioms Send418.watch_at_zero_bits
-#print axioms Send418.timed_iff_watch
-#print axioms Send418.frontier_iff_timed

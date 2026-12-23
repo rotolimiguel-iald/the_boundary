@@ -251,4 +251,3 @@ def modU_envolvente (r b : ℕ) (h : r + 1 = b)
 
 end Fronteira418
 
-#print axioms Fronteira418.modU_sem_envolvente

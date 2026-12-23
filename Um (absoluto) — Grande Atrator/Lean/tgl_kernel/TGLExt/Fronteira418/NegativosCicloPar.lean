@@ -48,4 +48,3 @@ def cicloPar_run (u v b : ℕ) (hb : 0 < b) (cur : Option NegSym) (test same : B
 
 end Fronteira418
 
-#print axioms Fronteira418.cicloPar_run

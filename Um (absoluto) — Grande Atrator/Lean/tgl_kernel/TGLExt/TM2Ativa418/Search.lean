@@ -101,5 +101,3 @@ theorem search (F : Raw) (L R : ℕ)
         exact hver
 
 end Active418
-#print axioms Active418.carry
-#print axioms Active418.search

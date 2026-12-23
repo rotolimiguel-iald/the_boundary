@@ -175,16 +175,3 @@ theorem paid_affine (f : System n) :
 
 end Affine418
 
-#print axioms Affine418.eval_const
-#print axioms Affine418.bit_rule
-#print axioms Affine418.eval_add
-#print axioms Affine418.eval_subst
-#print axioms Affine418.pivot_forced
-#print axioms Affine418.inactive_free
-#print axioms Affine418.lower_iff
-#print axioms Affine418.project_iff
-#print axioms Affine418.solve_iff
-#print axioms Affine418.row_count
-#print axioms Affine418.charge_mono
-#print axioms Affine418.bounded_bill
-#print axioms Affine418.paid_affine

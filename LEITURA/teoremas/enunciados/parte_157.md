@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
-# The statements of the kernel · os enunciados do kernel — part 157 of 157 · parte 157 de 157
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+# The statements of the kernel · os enunciados do kernel — part 157 of 179 · parte 157 de 179
 
 Every declaration of every module: its docstring and its STATEMENT, with the proof elided (`:= …`). The kernel proves; here you read what it proves. Textual reading of the .lean sources (the audited list is the proof manifest). · Cada declaração com a docstring e o enunciado; a prova elidida.
 
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_156.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_156.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_158.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 
 ---
 
@@ -1569,5 +1569,426 @@ def semUnidade : List (List (ℕ × Bool)) := [[(0, true), (1, true)], [(0, true
 ```lean
 theorem forcada_sem_unidade :
     forcada true semUnidade ∧ ∀ C ∈ semUnidade, C.length = 2 := …
+```
+
+### `TGLExt.AAssinaturaEOGrupoDasCunhas` · v419 · 45 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAssinaturaEOGrupoDasCunhas.lean)
+
+> # A assinatura e o grupo das cunhas
+>
+> Três ligações, no espaço plano, entre a assinatura forçada pelos três boosts
+> (`ThreeBoostRigidity`) e o grupo das cunhas do campo de Maxwell livre (`generatedLorentz`,
+> `CunhasCovariantes`).
+>
+> 1. O grupo das cunhas é exatamente o grupo de Lorentz ortócrono (`Λ₀₀ > 0`): uma inclusão é
+>    `future_lorentz_mem_generated`; a outra é `gerado_e_ortocrono`. Toda imagem da cunha direita por
+>    uma transformação de Lorentz (de qualquer das quatro componentes) e uma translação é cunha da
+>    família, com as três pernas e Bisognano–Wichmann.
+> 2. O boost das cunhas é o fluxo de `K1`; o boost de spin `cosh(χ/2)·𝟙 + 2·senh(χ/2)·Kx`, com
+>    `Kx = σx/2`, é o fluxo de `Kx`; e a congruência do bloco hermitiano pelo boost de spin é o boost das
+>    cunhas.
+> 3. A rigidez com boosts finitos: uma forma bilinear invariante pelos boosts finitos dos três eixos
+>    (em particular, pelo grupo das cunhas) é múltipla de `η`; as matrizes do grupo das cunhas são as
+>    isometrias ortócronas da forma forçada.
+>
+> Fora deste módulo: o espaço-tempo curvo (ver `ACinematicaDoAtlasCurvo`).
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.e0`
+
+> O vetor do tempo.
+
+```lean
+def e0 : Fin 4 → ℝ := Pi.single 0 1
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.e0_apply_zero` (proof elided · prova elidida)
+
+```lean
+theorem e0_apply_zero : e0 0 = 1 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.mulVec_e0` (proof elided · prova elidida)
+
+```lean
+theorem mulVec_e0 (A : Matrix (Fin 4) (Fin 4) ℝ) (i : Fin 4) : (A *ᵥ e0) i = A i 0 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.tempo_do_tempo` (proof elided · prova elidida)
+
+> A coordenada temporal da imagem do vetor do tempo é a entrada `(0,0)`.
+
+```lean
+theorem tempo_do_tempo (L : LorentzGrp) : lorentzLinear L timeBasis 0 = L.val 0 0 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.ortocrono_mul` (proof elided · prova elidida)
+
+> O produto de duas matrizes de Lorentz ortócronas é ortócrono (Cauchy–Schwarz na coluna e na
+>     linha do tempo).
+
+```lean
+theorem ortocrono_mul (A B : LorentzGrp) (hA : 0 < A.val 0 0) (hB : 0 < B.val 0 0) :
+    0 < (A * B).val 0 0 := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.ortocrono`
+
+> O subgrupo ortócrono: as matrizes de Lorentz com `Λ₀₀ > 0`.
+
+```lean
+def ortocrono : Subgroup LorentzGrp where
+  carrier := {L | 0 < L.val 0 0}
+  one_mem' := by
+    show (0 : ℝ) < (1 : LorentzGrp).val 0 0
+    rw [lorentzGrp_one_val]
+    simp
+  mul_mem' := by
+    intro A B hA hB
+    exact ortocrono_mul A B hA hB
+  inv_mem' := by
+    intro A hA
+    show 0 < (A⁻¹).val 0 0
+    have h : (A⁻¹).val 0 0 = A.val 0 0 := by
+      show lorentzInv A.val 0 0 = A.val 0 0
+      simp [lorentzInv, eta4, Matrix.mul_apply, Matrix.diagonal_apply, Matrix.transpose_apply]
+    rw [h]
+    exact hA
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.espacial_ortocrono` (proof elided · prova elidida)
+
+```lean
+theorem espacial_ortocrono (Q : Spatial ≃ₗᵢ[ℝ] Spatial) : 0 < (spatialLorentz Q).val 0 0 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.boost_ortocrono` (proof elided · prova elidida)
+
+```lean
+theorem boost_ortocrono (χ : ℝ) : 0 < (theBoost χ).val 0 0 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.gerado_e_ortocrono` (proof elided · prova elidida)
+
+> [KERNEL] Todo elemento do grupo das cunhas é ortócrono.
+
+```lean
+theorem gerado_e_ortocrono : generatedLorentz ≤ ortocrono := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_e_o_ortocrono` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ O GRUPO DAS CUNHAS É O GRUPO DE LORENTZ ORTÓCRONO: uma matriz de Lorentz está no
+>     grupo gerado pelas transformações ortogonais do espaço e pelo boost do eixo da cunha se e só se
+>     `Λ₀₀ > 0`. Uma inclusão é `future_lorentz_mem_generated`; a outra, `gerado_e_ortocrono`.
+
+```lean
+theorem o_grupo_das_cunhas_e_o_ortocrono (L : LorentzGrp) :
+    L ∈ generatedLorentz ↔ 0 < L.val 0 0 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.entrada_temporal_nao_nula` (proof elided · prova elidida)
+
+> A entrada `(0,0)` de uma matriz de Lorentz nunca é nula (`Λ₀₀² = 1 + Σ Λᵢ₀² ≥ 1`).
+
+```lean
+theorem entrada_temporal_nao_nula (L : LorentzGrp) : L.val 0 0 ≠ 0 := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversaoMat`
+
+> A reversão do tempo `diag(−1, 1, 1, 1)`.
+
+```lean
+def reversaoMat : Matrix (Fin 4) (Fin 4) ℝ := Matrix.diagonal ![-1, 1, 1, 1]
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao_isLorentz` (proof elided · prova elidida)
+
+```lean
+theorem reversao_isLorentz : IsLorentz reversaoMat := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao`
+
+> A reversão do tempo como elemento do grupo de Lorentz (fora do ortócrono).
+
+```lean
+def reversao : LorentzGrp := ⟨reversaoMat, reversao_isLorentz⟩
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.action_mul_apply` (proof elided · prova elidida)
+
+```lean
+theorem action_mul_apply (A B : LorentzGrp) (x : Spacetime) :
+    action (A * B) x = action A (action B x) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao_coord` (proof elided · prova elidida)
+
+```lean
+theorem reversao_coord (x : Spacetime) (i : Fin 4) :
+    action reversao x i = ![-1, 1, 1, 1] i * x i := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao_involucao` (proof elided · prova elidida)
+
+```lean
+theorem reversao_involucao (x : Spacetime) : action reversao (action reversao x) = x := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao_na_cunha` (proof elided · prova elidida)
+
+```lean
+theorem reversao_na_cunha (x : Spacetime) (hx : x ∈ physicalRightWedge) :
+    action reversao x ∈ physicalRightWedge := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.reversao_fixa_a_cunha` (proof elided · prova elidida)
+
+> A reversão do tempo fixa a cunha direita.
+
+```lean
+theorem reversao_fixa_a_cunha : action reversao '' physicalRightWedge = physicalRightWedge := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.toda_cunha_de_lorentz_esta_na_familia` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ TODA CUNHA DE LORENTZ É DA FAMÍLIA: a imagem da cunha direita por QUALQUER
+>     transformação de Lorentz (das quatro componentes) seguida de uma translação é uma cunha da família
+>     `PoincareEl` da rede. Se `Λ₀₀ < 0`, a cunha é a mesma que a de `Λ·T`, que é ortócrona.
+
+```lean
+theorem toda_cunha_de_lorentz_esta_na_familia (L : LorentzGrp) (b : Spacetime) :
+    ∃ g : PoincareEl, g.region physicalRightWedge =
+      translateRegion b (action L '' physicalRightWedge) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ A FAMÍLIA DE LORENTZ DAS CUNHAS, NO ESPAÇO PLANO, PARA O CAMPO DE MAXWELL LIVRE:
+>     toda cunha obtida da cunha direita por uma transformação de Lorentz e uma translação tem o vácuo
+>     cíclico e separante, a condição KMS a `β = 1` e a forma de Bisognano–Wichmann.
+
+```lean
+theorem toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw (L : LorentzGrp) (b : Spacetime) :
+    ∃ g : PoincareEl, g.region physicalRightWedge =
+        translateRegion b (action L '' physicalRightWedge) ∧
+      (Dense ((Submodule.span ℂ
+        ((fun A : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F => A F1Rede.BosonicFock.vacuum) ''
+          (F1Fecho.FieldWeyl.R (compactLocalized (g.region physicalRightWedge)) :
+            Set (F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F))) :
+          Submodule ℂ F1Rede.BosonicFock.F) : Set F1Rede.BosonicFock.F) ∧
+      (∀ B : F1Rede.BosonicFock.F →L[ℂ] F1Rede.BosonicFock.F,
+        B ∈ F1Fecho.FieldWeyl.R (compactLocalized (g.region physicalRightWedge)) →
+          B F1Rede.BosonicFock.vacuum = 0 → B = 0) ∧
+      KMSBody (F1Fecho.FieldWeyl.R (compactLocalized (g.region physicalRightWedge)))
+        F1Rede.BosonicFock.vacuum (fluxoDaCunha g) 1) ∧
+      ORDEM016.D6.PairTomitaAnalyticRealizationMeasured
+        (F1Fecho.FieldWeyl.R (compactLocalized (g.region physicalRightWedge))).toStarSubalgebra
+        F1Rede.BosonicFock.vacuum
+        (((F1Rede.BosonicFock.gamma g.unitary).symm.trans F1Fecho.Antilinear.canonicalFockJ).trans
+          (F1Rede.BosonicFock.gamma g.unitary))
+        (fun t => F1Rede.BosonicFock.gamma ((impulso g (2 * Real.pi * (-t))).unitary)) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_boost_das_cunhas_e_o_fluxo_de_K1` (proof elided · prova elidida)
+
+> [KERNEL] ★ O boost das cunhas é o fluxo do gerador `K1` (entrada a entrada):
+>     `d/dχ boostMat χ = K1 · boostMat χ`, com `boostMat 0 = 1`.
+
+```lean
+theorem o_boost_das_cunhas_e_o_fluxo_de_K1 (χ : ℝ) (i j : Fin 4) :
+    HasDerivAt (fun s => boostMat s i j) ((K1 * boostMat χ) i j) χ := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostMat_zero` (proof elided · prova elidida)
+
+```lean
+theorem boostMat_zero : boostMat 0 = 1 := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.simetrica`
+
+> A matriz real simétrica `[[c, s], [s, c]]` vista no bloco complexo.
+
+```lean
+def simetrica (c s : ℝ) : M2 := !![(c : ℂ), (s : ℂ); (s : ℂ), (c : ℂ)]
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.simetrica_conjTranspose` (proof elided · prova elidida)
+
+```lean
+theorem simetrica_conjTranspose (c s : ℝ) : (simetrica c s)ᴴ = simetrica c s := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.congruencia_simetrica` (proof elided · prova elidida)
+
+> A congruência do bloco hermitiano por `[[c, s], [s, c]]` com `c² − s² = 1` é um boost no plano
+>     `(t, x)`, com `cosh = c² + s²` e `senh = 2cs`.
+
+```lean
+theorem congruencia_simetrica (c s t x y z : ℝ) (h1 : c ^ 2 - s ^ 2 = 1) :
+    simetrica c s * herm4 t x y z * simetrica c s =
+      herm4 ((c ^ 2 + s ^ 2) * t + 2 * c * s * x) (2 * c * s * t + (c ^ 2 + s ^ 2) * x) y z := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.spinBoost`
+
+> O boost de spin do eixo da cunha: `cosh(χ/2)·𝟙 + 2·senh(χ/2)·Kx`.
+
+```lean
+def spinBoost (χ : ℝ) : M2 := (Real.cosh (χ / 2) : ℂ) • (1 : M2) + (2 * Real.sinh (χ / 2) : ℂ) • Kx
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.spinBoost_eq` (proof elided · prova elidida)
+
+```lean
+theorem spinBoost_eq (χ : ℝ) : spinBoost χ = simetrica (Real.cosh (χ / 2)) (Real.sinh (χ / 2)) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.spinBoost_conjTranspose` (proof elided · prova elidida)
+
+```lean
+theorem spinBoost_conjTranspose (χ : ℝ) : (spinBoost χ)ᴴ = spinBoost χ := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.spinBoost_zero` (proof elided · prova elidida)
+
+```lean
+theorem spinBoost_zero : spinBoost 0 = 1 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.Kx_mul_Kx` (proof elided · prova elidida)
+
+```lean
+theorem Kx_mul_Kx : Kx * Kx = (1 / 4 : ℂ) • (1 : M2) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_boost_de_spin_e_o_fluxo_de_Kx` (proof elided · prova elidida)
+
+> [KERNEL] ★ O boost de spin é o fluxo do gerador `Kx` (entrada a entrada):
+>     `d/dχ A(χ) = Kx · A(χ)`, com `A(0) = 𝟙` (`spinBoost_zero`).
+
+```lean
+theorem o_boost_de_spin_e_o_fluxo_de_Kx (χ : ℝ) (i j : Fin 2) :
+    HasDerivAt (fun s => spinBoost s i j) ((Kx * spinBoost χ) i j) χ := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.a_ponte_do_spin` (proof elided · prova elidida)
+
+> [KERNEL] ★★ A PONTE DO SPIN: o boost das cunhas é a congruência do bloco hermitiano pelo boost de
+>     spin, `A(χ)·embed v·A(χ)ᴴ = embed (boostMat χ · v)`, com `A(χ) = cosh(χ/2)·𝟙 + 2·senh(χ/2)·Kx`.
+
+```lean
+theorem a_ponte_do_spin (χ : ℝ) (v : Four) :
+    spinBoost χ * embed v * (spinBoost χ)ᴴ = embed (boostMat χ *ᵥ v) := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.eixo`
+
+> Os três eixos de boost.
+
+```lean
+def eixo : Fin 3 → Matrix (Fin 4) (Fin 4) ℝ := ![K1, K2, K3]
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostAoLongo`
+
+> O boost finito ao longo do eixo `i`: `1 + senh χ·Kᵢ + (cosh χ − 1)·Kᵢ²`.
+
+```lean
+def boostAoLongo (i : Fin 3) (χ : ℝ) : Matrix (Fin 4) (Fin 4) ℝ :=
+  1 + Real.sinh χ • eixo i + (Real.cosh χ - 1) • (eixo i * eixo i)
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostAoLongo_zero` (proof elided · prova elidida)
+
+> O boost ao longo do primeiro eixo é o boost das cunhas.
+
+```lean
+theorem boostAoLongo_zero (χ : ℝ) : boostAoLongo 0 χ = boostMat χ := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostAoLongo_isLorentz` (proof elided · prova elidida)
+
+```lean
+theorem boostAoLongo_isLorentz (i : Fin 3) (χ : ℝ) : IsLorentz (boostAoLongo i χ) := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostAoLongo_tempo` (proof elided · prova elidida)
+
+```lean
+theorem boostAoLongo_tempo (i : Fin 3) (χ : ℝ) : boostAoLongo i χ 0 0 = Real.cosh χ := …
+```
+
+**def** `TGLExt.AAssinaturaEOGrupoDasCunhas.boostAoLongoGrp`
+
+> O boost finito ao longo do eixo `i` como elemento do grupo de Lorentz.
+
+```lean
+def boostAoLongoGrp (i : Fin 3) (χ : ℝ) : LorentzGrp := ⟨boostAoLongo i χ, boostAoLongo_isLorentz i χ⟩
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.eixo_simetrico` (proof elided · prova elidida)
+
+```lean
+theorem eixo_simetrico (i : Fin 3) : (eixo i)ᵀ = eixo i := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.infinitesimal_de_finito` (proof elided · prova elidida)
+
+> [KERNEL] ★ DO FINITO AO INFINITESIMAL: se a forma `G` é invariante pelos boosts finitos
+>     `1 + senh χ·K + (cosh χ − 1)·K²` de um gerador simétrico `K`, para todo `χ`, então `K` preserva `G`
+>     infinitesimalmente. Sem derivada: a parte ímpar em `χ` em dois valores de `χ`.
+
+```lean
+theorem infinitesimal_de_finito (G K : Matrix (Fin 4) (Fin 4) ℝ) (hK : Kᵀ = K)
+    (h : ∀ χ : ℝ, (1 + Real.sinh χ • K + (Real.cosh χ - 1) • (K * K))ᵀ * G *
+      (1 + Real.sinh χ • K + (Real.cosh χ - 1) • (K * K)) = G) :
+    InSOEta G K := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.rigidez_com_boosts_finitos` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ A RIGIDEZ COM BOOSTS FINITOS: uma forma bilinear real em quatro dimensões invariante
+>     pelos boosts finitos dos três eixos é múltipla de `η = diag(1, −1, −1, −1)`. Nenhuma métrica é
+>     suposta: a forma é qualquer.
+
+```lean
+theorem rigidez_com_boosts_finitos (G : ThreeBoostRigidity.Form)
+    (h : ∀ (i : Fin 3) (χ : ℝ), (boostAoLongo i χ)ᵀ * G * boostAoLongo i χ = G) :
+    G = G 0 0 • eta4 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_forca_a_assinatura` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ O GRUPO DAS CUNHAS FORÇA A ASSINATURA: uma forma bilinear invariante por todo o grupo
+>     das cunhas é múltipla de `η`.
+
+```lean
+theorem o_grupo_das_cunhas_forca_a_assinatura (G : ThreeBoostRigidity.Form)
+    (h : ∀ L ∈ generatedLorentz, (L.val)ᵀ * G * L.val = G) : G = G 0 0 • eta4 := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_da_forma_forcada` (proof elided · prova elidida)
+
+> [KERNEL] ★★ O GRUPO DA FORMA FORÇADA: se `G` é preservada pelos três geradores de impulso do par
+>     (`ThreeBoostRigidity.Common G`) e `G₀₀ ≠ 0`, as isometrias de `G` são exatamente as matrizes de
+>     Lorentz.
+
+```lean
+theorem o_grupo_da_forma_forcada (G : ThreeBoostRigidity.Form) (hG : ThreeBoostRigidity.Common G)
+    (h0 : G 0 0 ≠ 0) (A : Matrix (Fin 4) (Fin 4) ℝ) : IsLorentz A ↔ Aᵀ * G * A = G := …
+```
+
+**theorem** `TGLExt.AAssinaturaEOGrupoDasCunhas.o_grupo_das_cunhas_e_o_da_forma_forcada` (proof elided · prova elidida)
+
+> [KERNEL] ★★★ O GRUPO DAS CUNHAS É O GRUPO ORTÓCRONO DA FORMA FORÇADA: se `G` é preservada pelos
+>     três geradores de impulso do par (`ThreeBoostRigidity.Common G`) e `G₀₀ ≠ 0`, uma matriz está no
+>     grupo das cunhas se e só se preserva `G` e tem `A₀₀ > 0`.
+
+```lean
+theorem o_grupo_das_cunhas_e_o_da_forma_forcada (G : ThreeBoostRigidity.Form)
+    (hG : ThreeBoostRigidity.Common G) (h0 : G 0 0 ≠ 0) (A : Matrix (Fin 4) (Fin 4) ℝ) :
+    (∃ L ∈ generatedLorentz, L.val = A) ↔ (Aᵀ * G * A = G ∧ 0 < A 0 0) := …
 ```
 

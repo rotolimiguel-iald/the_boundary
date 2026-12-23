@@ -128,10 +128,3 @@ theorem complete_bill (gs : List (Group n)) :
 
 end Affine418
 
-#print axioms Affine418.length_forbid
-#print axioms Affine418.length_many
-#print axioms Affine418.equation_count
-#print axioms Affine418.residual_size
-#print axioms Affine418.prep_le
-#print axioms Affine418.outer_le
-#print axioms Affine418.complete_bill

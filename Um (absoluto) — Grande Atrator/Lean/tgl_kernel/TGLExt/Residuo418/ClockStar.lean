@@ -61,8 +61,3 @@ theorem single_literal :
 end Basin418
 end
 
-#print axioms Basin418.star_and_difference
-#print axioms Basin418.existence_bit
-#print axioms Basin418.star_decides_iff
-#print axioms Basin418.before_reading
-#print axioms Basin418.single_literal

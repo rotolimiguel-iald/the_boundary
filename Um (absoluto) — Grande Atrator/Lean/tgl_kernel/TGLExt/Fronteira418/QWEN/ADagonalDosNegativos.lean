@@ -1,21 +1,21 @@
 import TGLExt.Fronteira418.QWEN.ALagrangianaDaTGL
 
 /-!
-# A Hessiana nos negativos (QWEN, 20/12/2026)
+# A Hessiana nos negativos
 
-No original do Qwen, `HessianaNegativa` definida por sorry e `diagonalNegativos_naoNegativa` com sorry; o módulo
-importava só os tipos e não podia falar da Lagrangiana. Aqui a Hessiana é a da extensão multilinear da
+A Hessiana é escrita como a da extensão multilinear da
 Lagrangiana (a única extensão de `L` do cubo `{0,1}ⁿ` que é afim em cada variável), restrita às variáveis que
-aparecem negadas:
+aparecem negadas, por diferenças mistas no cubo (que ela seja a das derivadas segundas da extensão é [KNOWN], fora do tipo):
 
-* diagonal zero (`a_diagonal_e_zero`): a extensão é afim em cada variável; daí
-  `diagonalNegativos_naoNegativa`, o enunciado do Qwen, provado;
+* diagonal zero (`a_diagonal_e_zero`), posta na definição porque a extensão é afim em cada variável [KNOWN]; daí
+  `diagonalNegativos_naoNegativa`;
 * fora da diagonal, a diferença mista `L(1,1) − L(1,0) − L(0,1) + L(0,0)` nas duas variáveis;
-* parede `hessiana_nao_e_semidefinida`: na cláusula `¬x₀ ∨ ¬x₁` a Hessiana é `[[0,1],[1,0]]` e a forma
-  quadrática em `(1, −1)` vale `−2`. A Lagrangiana não é convexa nos negativos.
+* parede `hessiana_nao_e_semidefinida`: na cláusula `¬x₀ ∨ ¬x₁` a Hessiana é `[[0,1],[1,0]]` (`a_diagonal_e_zero`, `hessiana_do_par_01`, `hessiana_do_par_10`) e a forma
+  quadrática, negativa em algum vetor, vale `−2` em `(1, −1)`. Que a extensão, por isso, não seja convexa nos negativos é o passo
+  de cálculo [KNOWN], fora do tipo.
 
-O nome do arquivo é o do Qwen (`ADagonal`); o par diagonal `(u, u)` dos negativos do Kimi está em
-`PombosNaFita418.ADiagonalDosNegativos` e em `QWEN.PombosFechamento`.
+O par diagonal `(u, u)` dos negativos está em `PombosNaFita418.ADiagonalDosNegativos` e em
+`QWEN.PombosFechamento`.
 
 Sem sorry, sem axioma novo.
 -/
@@ -33,14 +33,14 @@ def apareceNegada {n : ℕ} (φ : Formula n) (i : Fin n) : Prop :=
 /-- Fixa a variável `i` no valor `b`. -/
 def fixa {n : ℕ} (x : Fin n → Bool) (i : Fin n) (b : Bool) : Fin n → Bool := Function.update x i b
 
-/-- A diferença mista de `L` nas variáveis `i, k`: a derivada segunda mista da extensão multilinear. -/
+/-- A diferença mista de `L` nas variáveis `i, k`, lida como a derivada segunda mista da extensão multilinear [KNOWN]. -/
 noncomputable def diferencaMista {n : ℕ} (φ : Formula n) (x : Fin n → Bool) (μ : Fin φ.length → ℝ)
     (i k : Fin n) : ℝ :=
   lagrangiana φ (fixa (fixa x i true) k true) μ - lagrangiana φ (fixa (fixa x i true) k false) μ
     - lagrangiana φ (fixa (fixa x i false) k true) μ + lagrangiana φ (fixa (fixa x i false) k false) μ
 
 open Classical in
-/-- A Hessiana da extensão multilinear de `L`, restrita às variáveis que aparecem negadas. -/
+/-- A Hessiana, escrita como a da extensão multilinear de `L` [KNOWN], restrita às variáveis que aparecem negadas. -/
 noncomputable def HessianaNegativa {n : ℕ} (φ : Formula n) (x : Fin n → Bool) (μ : Fin φ.length → ℝ) :
     Matrix (Fin n) (Fin n) ℝ :=
   fun i k => if i = k then 0 else
@@ -50,7 +50,7 @@ theorem a_diagonal_e_zero {n : ℕ} (φ : Formula n) (x : Fin n → Bool) (μ : 
     HessianaNegativa φ x μ i i = 0 := by
   simp [HessianaNegativa]
 
-/-- O enunciado do Qwen, provado: a diagonal dos negativos é não negativa (é zero). -/
+/-- A diagonal dos negativos é não negativa (é zero). -/
 theorem diagonalNegativos_naoNegativa {n : ℕ} (φ : Formula n) (x : Fin n → Bool) (μ : Fin φ.length → ℝ) :
     ∀ i, 0 ≤ HessianaNegativa φ x μ i i :=
   fun i => le_of_eq (a_diagonal_e_zero φ x μ i).symm
@@ -121,7 +121,7 @@ theorem hessiana_do_par_10 (x : Fin 2 → Bool) : HessianaNegativa formulaDoPar 
   rw [if_neg (show ¬ ((1 : Fin 2) = 0) by decide), if_pos ⟨negadas_do_par.2, negadas_do_par.1⟩]
   exact diferencaMista_do_par' x
 
-/-- Parede: a Hessiana nos negativos não é semidefinida: forma quadrática `−2` em `(1, −1)`. -/
+/-- Parede: a Hessiana nos negativos não é semidefinida positiva: a forma quadrática é negativa em algum vetor, e vale `−2` em `(1, −1)` (`hessiana_do_par_01`, `hessiana_do_par_10`). -/
 theorem hessiana_nao_e_semidefinida :
     ∃ (x : Fin 2 → Bool) (v : Fin 2 → ℝ),
       ∑ i, ∑ k, v i * HessianaNegativa formulaDoPar x (fun _ => 0) i k * v k < 0 := by
@@ -131,11 +131,3 @@ theorem hessiana_nao_e_semidefinida :
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.a_diagonal_e_zero
-#print axioms Fronteira418.QWEN.diagonalNegativos_naoNegativa
-#print axioms Fronteira418.QWEN.lagrangiana_em_zero
-#print axioms Fronteira418.QWEN.lagrangiana_le_comprimento
-#print axioms Fronteira418.QWEN.lagrangiana_do_par
-#print axioms Fronteira418.QWEN.diferencaMista_do_par
-#print axioms Fronteira418.QWEN.hessiana_do_par_01
-#print axioms Fronteira418.QWEN.hessiana_nao_e_semidefinida

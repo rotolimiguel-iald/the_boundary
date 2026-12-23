@@ -51,5 +51,3 @@ noncomputable def negativosValid_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.neg_initList
-#print axioms Fronteira418.negativosValid_TM2

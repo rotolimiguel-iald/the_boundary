@@ -157,15 +157,6 @@ theorem valida_phi2 : validaCertificado phi2 2 1 bloco2 comp2 = true := by decid
 theorem phi2_sem_nome : ¬ SAT phi2 :=
   pombo_sem_nome phi2 (certificado_de_valido phi2 2 1 bloco2 comp2 valida_phi2)
 
-#eval validaCertificado phi2 2 1 bloco2 comp2
 
 end Fronteira418
 
-#print axioms Fronteira418.validaCertificado
-#print axioms Fronteira418.certificado_de_valido
-#print axioms Fronteira418.valido_de_certificado
-#print axioms Fronteira418.valida_sse_existe_certificado
-#print axioms Fronteira418.valido_decideSAT_false
-#print axioms Fronteira418.valido_no_poco_execucao
-#print axioms Fronteira418.valida_phi2
-#print axioms Fronteira418.phi2_sem_nome

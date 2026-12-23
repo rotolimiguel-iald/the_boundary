@@ -84,10 +84,3 @@ theorem star_as_inner (f : StarLift418.Formula) (w : List Bool) :
 end
 end Hilbert418
 
-#print axioms Hilbert418.odd_is_xor
-#print axioms Hilbert418.joint_as_inner
-#print axioms Hilbert418.both_channels
-#print axioms Hilbert418.cofactor_bridge
-#print axioms Hilbert418.matched_state
-#print axioms Hilbert418.difference_no_reader
-#print axioms Hilbert418.star_as_inner

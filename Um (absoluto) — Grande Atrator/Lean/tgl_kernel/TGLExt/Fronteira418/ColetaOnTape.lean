@@ -105,5 +105,3 @@ noncomputable def round_run_concreto
 
 end Fronteira418
 
-#print axioms Fronteira418.coletaOnTape
-#print axioms Fronteira418.round_run_concreto

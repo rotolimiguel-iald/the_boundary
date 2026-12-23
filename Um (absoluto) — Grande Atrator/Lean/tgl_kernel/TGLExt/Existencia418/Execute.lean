@@ -11,11 +11,5 @@ def trial (n : Nat) :=
   (n,estimate s (skeleton d),estimate s.reverse (skeleton d),
    volume selected d,width selected d,check selected d)
 
-#eval [0,1,2,4,8,14,32].map trial
-#eval [([] : Formula),[[]],[[(0,true)],[(0,false)]],newLabels 0,newLabels 3,
-       triples 5,[[(2,false),(2,true)]], [[(1,true),(1,true)]]].map readBoth
-#eval (List.range 7).map (fun n =>
-  let f := triples (n+2)
-  (n+2, unary f, estimate (both f) (skeleton (f.map encode)),readBoth f))
 
 

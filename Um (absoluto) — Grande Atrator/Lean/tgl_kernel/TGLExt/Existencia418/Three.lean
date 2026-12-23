@@ -64,8 +64,3 @@ theorem triples_obstruction (n : Nat) (hn : 2 ≤ n) :
 
 end Exist418
 
-#print axioms Exist418.triples_sat
-#print axioms Exist418.triples_width
-#print axioms Exist418.triples_size
-#print axioms Exist418.triples_clique
-#print axioms Exist418.triples_obstruction

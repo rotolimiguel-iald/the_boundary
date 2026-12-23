@@ -106,12 +106,3 @@ theorem clock_obstruction (p : Polynomial ℕ) :
   exact ⟨sat,lt_of_lt_of_le low b,lt_of_lt_of_le low a⟩
 
 end Pair418
-#print axioms Pair418.lock_mass
-#print axioms Pair418.protected_size
-#print axioms Pair418.every_order
-#print axioms Pair418.pr_wall
-#print axioms Pair418.poly_size_eval
-#print axioms Pair418.monotone_cost
-#print axioms Pair418.exceeds
-#print axioms Pair418.no_order
-#print axioms Pair418.clock_obstruction

@@ -3,9 +3,9 @@ import TGLExt.Fronteira418.PombosComparacao
 import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ListMap
 
 /-!
-# O reconhecedor PHP na fita, dependendo só da máquina dos negativos (candidato, 19/12/2026)
+# O reconhecedor PHP na fita, dependendo só da máquina dos negativos
 
-Peça da cadeia dos pombos (`TGLExt.Fronteira418`, do operador com o Kimi). A
+Peça da cadeia dos pombos (`TGLExt.Fronteira418`). Aqui, PHP nomeia a família tipada `phpCNF`, com a diagonal; a casa dos pombos de Haken é `PHP_formula` (`Fronteira418.QWEN.PombosFechamento`). A
 montagem `montaCandidatoPHP M₂` escreve o candidato PHP a partir de `(p, b)`; a
 leitura `buscaPar_TM2` (módulo `Busca`) dá `(p, b)` a partir da fita; o comparador
 `listEq_computableInPolyTime` compara duas listas. Aqui as três peças ficam numa
@@ -22,7 +22,7 @@ leitura `buscaPar_TM2` (módulo `Busca`) dá `(p, b)` a partir da fita; o compar
   reconhecePHP`.
 
 A única hipótese é `M₂ : TM2ComputableInPolyTime entradaPHP id negativosComFinal`
-(a máquina dos negativos, que o Kimi constrói em `NegativosTM2`/`Reset`/`Copia`).
+(a máquina dos negativos, construída em `NegativosTM2`/`Reset`/`Copia`).
 
 Leitura franca: o reconhecedor separa a família PHP pela escrita exata; com
 `decideSAT_de_reconhecePHP` a resposta positiva dá `decideSAT = false`. Não decide
@@ -282,12 +282,3 @@ theorem reconhecePHP_TM2_sem_falso_positivo (f : List (List (ℕ × Bool)))
 
 end Fronteira418
 
-#print axioms Fronteira418.esq_execucao
-#print axioms Fronteira418.esquerda_TM2
-#print axioms Fronteira418.direitaFita_TM2
-#print axioms Fronteira418.opcaoDePar_opcaoPar
-#print axioms Fronteira418.parDaFita
-#print axioms Fronteira418.buscaPar_menor
-#print axioms Fronteira418.reconhecedor_correto
-#print axioms Fronteira418.reconhecePHP_TM2
-#print axioms Fronteira418.reconhecePHP_TM2_sem_falso_positivo

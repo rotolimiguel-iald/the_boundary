@@ -519,14 +519,3 @@ noncomputable def finish_outputs (out : List (R.Γ R.k₁)) :
 
 end Fronteira418
 
-#print axioms Fronteira418.step_scan
-#print axioms Fronteira418.step_read_inl
-#print axioms Fronteira418.step_check_empty
-#print axioms Fronteira418.step_check_mark
-#print axioms Fronteira418.step_restart_cell
-#print axioms Fronteira418.prepared
-#print axioms Fronteira418.lift_round
-#print axioms Fronteira418.restart_outputs
-#print axioms Fronteira418.one_more_round
-#print axioms Fronteira418.ends
-#print axioms Fronteira418.finish_outputs

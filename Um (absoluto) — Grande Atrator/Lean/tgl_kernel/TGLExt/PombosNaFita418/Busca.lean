@@ -2,9 +2,9 @@ import TGLExt.Fronteira418.PombosMontagem
 import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Machine
 
 /-!
-# A leitura de `(p, b)` na fita, por contagem (candidato, 19/12/2026)
+# A leitura de `(p, b)` na fita, por contagem
 
-Peça da cadeia dos pombos (`TGLExt.Fronteira418`, do operador com o Kimi). A
+Peça da cadeia dos pombos (`TGLExt.Fronteira418`). Aqui, PHP nomeia a família tipada `phpCNF`, com a diagonal; a casa dos pombos de Haken é `PHP_formula` (`Fronteira418.QWEN.PombosFechamento`). A
 montagem `montaCandidatoPHP` recebe a entrada unária `marcadosPHP p b`; aqui a fita
 da fórmula crua dá essa entrada numa única passada, sem a busca em `L²` pares de
 `encontraPHP`:
@@ -747,12 +747,3 @@ noncomputable def buscaPar_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.busca_clausulas_ini
-#print axioms Fronteira418.busca_primeira
-#print axioms Fronteira418.busca_na_fita_PHP
-#print axioms Fronteira418.buscaPar_PHP
-#print axioms Fronteira418.busca_varre
-#print axioms Fronteira418.busca_ciclo
-#print axioms Fronteira418.busca_execucao
-#print axioms Fronteira418.buscaLista_TM2
-#print axioms Fronteira418.buscaPar_TM2

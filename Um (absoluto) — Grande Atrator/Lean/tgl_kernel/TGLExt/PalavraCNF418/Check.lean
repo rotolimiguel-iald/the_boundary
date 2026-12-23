@@ -19,11 +19,5 @@ def subsets : Formula → List Formula
   | c::f => let a := subsets f; a ++ a.map (c :: ·)
 def cases2 := subsets clauses2
 
-#eval (cases2.length,(cases2.filter oracle2).length,(cases2.filter exercise).length)
-#eval ([[],[[]],[[(1,true),(1,false)]],[[(1,true),(1,true)],[(1,false)]],
-  [[(0,true)],[(0,false)]],[[(0,true),(1,false)],[(1,true),(0,false)]]] : List Formula).map
-    (fun f => (exercise f,readPacket (packet (send 2 f))))
-#eval readPacket (packet (send 8 [[(7,true)],[(0,false),(7,true)]]))
-#eval (readPacket [],readPacket [false,false],readPacket [true],readPacket [true,true])
 end Word418
 

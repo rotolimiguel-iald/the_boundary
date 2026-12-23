@@ -174,16 +174,3 @@ theorem capacity (F : Raw) : (mixedSet F).card ≤ Nat.sqrt (codificaSoFormula F
 
 end Active418
 
-#print axioms Active418.kind_cons
-#print axioms Active418.get_adjust
-#print axioms Active418.table_at
-#print axioms Active418.no_high
-#print axioms Active418.ready
-#print axioms Active418.fill_reset
-#print axioms Active418.fill_at
-#print axioms Active418.pure_preserves
-#print axioms Active418.complete
-#print axioms Active418.count_at
-#print axioms Active418.mixed_bound
-#print axioms Active418.count_eq
-#print axioms Active418.capacity

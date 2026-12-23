@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 1 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 5 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,14 +22,18 @@ Pasta do repositorio the_boundary com 1 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-1 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418
+5 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418
 
 **PROVA FORMAL**
 
 | arquivo | papel | link raw direto |
 |---|---|---|
+| `Absolute.lean` | Prova formal (Lean 4): Absolute | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418/Absolute.lean) |
+| `Focus.lean` | Prova formal (Lean 4): Focus | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418/Focus.lean) |
+| `OmegaBridge.lean` | Prova formal (Lean 4): OmegaBridge | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418/OmegaBridge.lean) |
+| `Tower.lean` | Prova formal (Lean 4): Tower | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418/Tower.lean) |
 | `Unit.lean` | Prova formal (Lean 4): Unit | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Omega418/Unit.lean) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-17 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-23 -- nao editar a mao

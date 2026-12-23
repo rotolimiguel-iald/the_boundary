@@ -4,7 +4,7 @@ import TGLExt.AFronteiraComoClausulaVazia
 /-!
 # O seletor como ponto flutuante
 
-Leitura [ONTO] (operador, 17/12/2026), sobre o custo do seletor na fita: «O custo de calcular um ponto
+Leitura [ONTO], sobre o custo do seletor na fita: «O custo de calcular um ponto
 flutuante».
 
 `densidade φ = nomes φ / 2ⁿ`: o traço do projetor nos Nomes, normalizado. É o número que o seletor
@@ -117,8 +117,3 @@ end Fita
 
 end TGLExt.OSeletorComoPontoFlutuante
 
-#print axioms TGLExt.OSeletorComoPontoFlutuante.com_nome_o_degrau
-#print axioms TGLExt.OSeletorComoPontoFlutuante.n_mais_um_bits_bastam
-#print axioms TGLExt.OSeletorComoPontoFlutuante.a_mantissa_de_um_bit_basta
-#print axioms TGLExt.OSeletorComoPontoFlutuante.com_n_bits_nao_separa
-#print axioms TGLExt.OSeletorComoPontoFlutuante.o_ponto_flutuante_na_fita_e_a_fronteira

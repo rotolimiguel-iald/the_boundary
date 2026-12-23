@@ -509,13 +509,3 @@ theorem chain_sombra_mortes_lower (n : ℕ) :
 
 end Chain418.MortesS
 
-#print axioms Chain418.MortesS.rowS_mem_sombra_chainCNF
-#print axioms Chain418.MortesS.pathS_succ
-#print axioms Chain418.MortesS.mem_mortesS_of_semLetra
-#print axioms Chain418.MortesS.pathS_succ_mem_morteS
-#print axioms Chain418.MortesS.pathS_mem_mortesS
-#print axioms Chain418.MortesS.rowS_last_resolvent
-#print axioms Chain418.MortesS.finalS_mem_mortesS_elim
-#print axioms Chain418.MortesS.chain_mortesS_lower
-#print axioms Chain418.MortesS.chain_sombra_mortes_lower
-#print axioms Chain418.MortesS.finalS_injective

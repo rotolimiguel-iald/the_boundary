@@ -85,5 +85,3 @@ def leituraV_run (b : ℕ) (hb : 0 < b) :
 
 end Fronteira418
 
-#print axioms Fronteira418.modVTick_run
-#print axioms Fronteira418.leituraV_run

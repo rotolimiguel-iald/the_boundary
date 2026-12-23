@@ -84,8 +84,3 @@ theorem table_length (F : Raw) : (table F).length = (codificaSoFormula F).length
 
 end Active418
 
-#print axioms Active418.rank_lt
-#print axioms Active418.count_reset
-#print axioms Active418.rank_id
-#print axioms Active418.adjust_length
-#print axioms Active418.table_length

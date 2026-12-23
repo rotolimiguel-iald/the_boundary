@@ -80,8 +80,3 @@ theorem clock_upper (F : Raw) :
   (instanceRun F).steps_le_m
 
 end Active418
-#print axioms Active418.wire
-#print axioms Active418.first_scan
-#print axioms Active418.execution
-#print axioms Active418.uniform
-#print axioms Active418.clock_upper

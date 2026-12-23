@@ -113,18 +113,6 @@ theorem execucao_de_encontraPHP (f : List (List (ℕ × Bool))) (p b : ℕ)
   · rw [php_prazo_explicito] at hle
     exact hle
 
-#eval (traduzPHP (aFormulaNaFita (phpCNF 2 1))).map List.length
 
 end Fronteira418
 
-#print axioms Fronteira418.candidatoValido
-#print axioms Fronteira418.encontraPHP
-#print axioms Fronteira418.traduzPHP
-#print axioms Fronteira418.predicado_de_find
-#print axioms Fronteira418.find_existe
-#print axioms Fronteira418.dados_de_encontraPHP
-#print axioms Fronteira418.traduzPHP_de_encontraPHP
-#print axioms Fronteira418.decideSAT_de_encontraPHP
-#print axioms Fronteira418.encontraPHP_da_familia
-#print axioms Fronteira418.encontra_de_reconhecePHP
-#print axioms Fronteira418.execucao_de_encontraPHP

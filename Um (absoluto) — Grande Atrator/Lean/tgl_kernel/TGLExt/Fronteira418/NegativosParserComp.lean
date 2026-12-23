@@ -162,10 +162,3 @@ theorem pocoViaParser_php (p b : ℕ) (hb : b < p) :
 
 end Fronteira418
 
-#print axioms Fronteira418.parseRawAux_marked
-#print axioms Fronteira418.parseMarked_TM2
-#print axioms Fronteira418.candidateMarked_TM2
-#print axioms Fronteira418.candidateViaParser_TM2
-#print axioms Fronteira418.pocoViaParser_TM2
-#print axioms Fronteira418.candidateViaParser_php
-#print axioms Fronteira418.pocoViaParser_php

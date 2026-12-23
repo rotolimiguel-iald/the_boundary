@@ -53,7 +53,3 @@ def pombosMarcados_prazo (p b : ℕ) (h : b < p) :
 
 end Fronteira418
 
-#print axioms Fronteira418.pombosMarcados_TM2
-#print axioms Fronteira418.algoritmoPHPmarcado_marcadosPHP
-#print axioms Fronteira418.pombosMarcados_realizam_decideSAT
-#print axioms Fronteira418.pombosMarcados_prazo

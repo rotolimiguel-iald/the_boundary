@@ -103,6 +103,3 @@ theorem saidaListaAux_eq (b : ℕ) (xs : List (ℕ × ℕ)) (output : List Simbo
 
 end Fronteira418
 
-#print axioms Fronteira418.restoNeg_eq_mod
-#print axioms Fronteira418.corrente_run
-#print axioms Fronteira418.saidaListaAux_eq

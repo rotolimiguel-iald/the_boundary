@@ -56,4 +56,3 @@ noncomputable def muxComputableInPolyTime :
 
 end Fronteira418
 
-#print axioms Fronteira418.muxComputableInPolyTime

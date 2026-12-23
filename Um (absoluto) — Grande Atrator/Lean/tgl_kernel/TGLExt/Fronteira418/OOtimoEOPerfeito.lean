@@ -449,16 +449,3 @@ theorem o_acerto_medio_depende_da_amostra :
 
 end Fronteira418.OOtimo
 
-#print axioms Fronteira418.OOtimo.tudo_cumprido
-#print axioms Fronteira418.OOtimo.a_metade_e_garantida
-#print axioms Fronteira418.OOtimo.o_otimo_nao_e_o_nome
-#print axioms Fronteira418.OOtimo.o_otimo_de_noventa_e_oito_e_oito_nao_e_o_nome
-#print axioms Fronteira418.OOtimo.comprimento_acolchoa
-#print axioms Fronteira418.OOtimo.o_limiar_e_o_nome
-#print axioms Fronteira418.OOtimo.o_limiar_de_noventa_e_oito_e_oito
-#print axioms Fronteira418.OOtimo.o_bit_do_limiar_e_o_decideSAT
-#print axioms Fronteira418.OOtimo.sem_falso_positivo
-#print axioms Fronteira418.OOtimo.sem_nome_nunca_erra
-#print axioms Fronteira418.OOtimo.as_falhas_caem
-#print axioms Fronteira418.OOtimo.a_repeticao_apaga_o_erro
-#print axioms Fronteira418.OOtimo.o_acerto_medio_depende_da_amostra

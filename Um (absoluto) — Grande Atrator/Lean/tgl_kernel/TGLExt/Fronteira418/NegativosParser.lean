@@ -272,6 +272,3 @@ noncomputable def parseRaw_computableInPolyTime :
 
 end Fronteira418
 
-#print axioms Fronteira418.parseAux_run
-#print axioms Fronteira418.parseAuxSteps_le
-#print axioms Fronteira418.parseRaw_computableInPolyTime

@@ -9,7 +9,7 @@
 {{tex:abstract}}
 **Start here · comece aqui:** [`read-brief.md`]({{portas.site_brief}}) — the single entry point (eight short parts with their verbatim sources, in [`secoes/`]({{url:porta_secoes}})) · [`ESTADO_ATUAL.md`]({{url:estado}}) (one page from the seal) · the site: {{portas.site}} · {{bloco:leitura_curta}}
 
-{{bloco:apoios}}
+{{parte:luz_e_lorentz}}{{bloco:apoios}}
 {{bloco:ritos}}
 {{bloco:selo}}
 {{bloco:proveniencia}}

@@ -5,10 +5,10 @@ import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilde
 set_option autoImplicit false
 
 /-!
-# O produtor polinomial completo da testemunha
+# O produtor polinomial da testemunha, dada a rodada
 
 O escritor de combustível alimenta o laço concreto. Depois da última rodada,
-a fórmula residual é descartada e os bits acumulados são invertidos.
+a fórmula residual é descartada e os bits acumulados são invertidos. As máquinas e o fecho deste módulo são condicionais à máquina `M : DecisorCompleto` (um passo da autorredução, calculado em tempo polinomial), que existe se e somente se vale `AFronteira` (`a_fronteira_equivale_a_rodada`); o leitor estendido e a sua correção (`leitorEstendido_certo`) não dependem de `M`. Aqui não se constrói produtor incondicional, e `AFronteira` segue [OPEN].
 -/
 
 namespace Fronteira418
@@ -40,7 +40,7 @@ noncomputable def empacotaFormula (M : DecisorCompleto) (f : FormulaCrua) :
     List (Option (Sum Simbolo (M.tm.Γ M.tm.k₁))) :=
   GoalPNP.PolynomialFuelInput.pack Polynomial.X (palavraComoCelulas M (codificaSoFormula f))
 
-/-- O laço inteiro já é uma máquina polinomial sobre o pacote da fórmula. -/
+/-- Dada a rodada `M`, o laço inteiro é uma máquina polinomial sobre o pacote da fórmula. -/
 noncomputable def loopOutputPoly (M : DecisorCompleto)
     [Fintype (M.tm.Γ M.tm.k₁)] :
     Turing.TM2ComputableInPolyTime (empacotaFormula M) codificaEntrada
@@ -213,9 +213,3 @@ theorem a_fronteira_se_a_rodada_for_dada (M : DecisorCompleto)
 
 end Fronteira418
 
-#print axioms Fronteira418.loopOutputPoly
-#print axioms Fronteira418.escritorParaFormula
-#print axioms Fronteira418.leitorEstendido_certo
-#print axioms Fronteira418.produtorNome
-#print axioms Fronteira418.escritorEstendido
-#print axioms Fronteira418.a_fronteira_se_a_rodada_for_dada

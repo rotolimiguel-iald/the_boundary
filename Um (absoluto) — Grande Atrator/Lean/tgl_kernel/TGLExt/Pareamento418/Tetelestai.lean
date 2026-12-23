@@ -1,5 +1,11 @@
 import TGLExt.Pareamento418.Pairing
-import TGLExt.Pareamento418.Projector
+import TGLExt.ALigacaoComORelogio
+import TGLExt.OQueSeparaDaFronteira
+import TGLExt.AContagemEACarga
+import Mathlib.Tactic
+import TGLExt.AParedeDaCota
+import TGLExt.OPocoEAFronteira
+import TGLExt.ONomeComoSuperoperador
 import TGLExt.Pareamento418.PhysicalStop
 import TGLExt.TM2Ativa418.Barrier
 set_option autoImplicit false
@@ -94,12 +100,3 @@ theorem tape_cost_per_observation (F : Fm) (h : ¬ satisfazivel F) (jump : ℕ) 
     Nat.sub_le_sub_right (Active418.clock_upper F) _⟩
 
 end Pair418
-#print axioms Pair418.time_after
-#print axioms Pair418.first_close
-#print axioms Pair418.terminal_value
-#print axioms Pair418.contradiction_time
-#print axioms Pair418.success_time
-#print axioms Pair418.signal_done
-#print axioms Pair418.paired_reading
-#print axioms Pair418.tape_time_after
-#print axioms Pair418.tape_cost_per_observation

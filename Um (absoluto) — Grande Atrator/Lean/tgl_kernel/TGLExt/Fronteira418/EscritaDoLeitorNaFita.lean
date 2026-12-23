@@ -6,24 +6,24 @@ import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilde
 set_option autoImplicit false
 
 /-!
-# Decidir ⇔ escrever o leitor (montagem do laço na fita)
+# Decidir ⇔ escrever o leitor (o laço na fita)
 
-Montagem sobre as rodadas do Kimi de 20–21/12 (`ColetaOnTape`, `LoopRun`, `LoopBound`,
-`NomePorIteracao`). Dado um decisor polinomial `D` de `decideSAT`, a rodada concreta
+Sobre a rodada concreta (`ColetaOnTape`), o laço (`LoopRun`, `LoopBound`) e a iteração do sentido
+(`NomePorIteracao`). Dado um decisor polinomial `D` de `decideSAT`, a rodada concreta
 `maquinaDaRodadaConcreta D` faz um passo `passoParcial decideSAT`. Aqui ela é posta no laço
 com o combustível certo e a saída é lida:
 
 1. `empacotador`: a fórmula vira o pacote do laço, com uma marca de combustível por símbolo
    de cláusula. São `nomesDaFita f − 1` marcas, e o laço faz `nomesDaFita f` rodadas.
-2. `laco`: o controlador `machine` do Kimi como máquina polinomial (`preparedOutputs` e
+2. `laco`: o controlador `machine` do laço como máquina polinomial (`preparedOutputs` e
    `loop_run`, relógio `loopClock_le_bound`).
 3. `bitsDaEntrada` projeta os bits, e `reverse_computableInPolyTime` os põe na ordem.
 4. `comp_scratch` compõe as quatro.
 
 ★★ `decidir_sse_escrever_o_leitor`: `AFronteira ↔` existe máquina polinomial que escreve
-`leitorDoSentido`. A volta é `a_fronteira_se_o_nome_for_polinomial` (Kimi).
+`leitorDoSentido`. A volta é `a_fronteira_se_o_nome_for_polinomial`.
 
-Parede: a equivalência é a autorredução de SAT (decisão ⇔ busca). Ela não constrói o decisor.
+Parede: a equivalência é a autorredução de SAT (decisão ⇔ busca), da literatura [KNOWN], aqui escrita como termo do kernel [REAL]. Ela não constrói o decisor.
 `AFronteira` continua [OPEN].
 -/
 
@@ -149,7 +149,7 @@ theorem dados_empacota (M : DecisorCompleto) (f : FormulaCrua) :
 
 /-! ## 2. O laço como máquina polinomial -/
 
-/-- O controlador do Kimi sobre a rodada `M`. -/
+/-- O controlador do laço sobre a rodada `M`. -/
 noncomputable abbrev maquinaDoLaco (M : DecisorCompleto) : FinTM2 :=
   machine M.tm Simbolo.sep M.inputAlphabet.invFun (readOutM M)
 
@@ -257,15 +257,3 @@ theorem a_escrita_sse_o_leitor_escrito :
 
 end Fronteira418.EscritaDoLeitor
 
-#print axioms Fronteira418.EscritaDoLeitor.marca_da_clausula
-#print axioms Fronteira418.EscritaDoLeitor.marcas_da_formula
-#print axioms Fronteira418.EscritaDoLeitor.marcas_empacotadas
-#print axioms Fronteira418.EscritaDoLeitor.dados_empacotados
-#print axioms Fronteira418.EscritaDoLeitor.empacotador
-#print axioms Fronteira418.EscritaDoLeitor.corre
-#print axioms Fronteira418.EscritaDoLeitor.laco
-#print axioms Fronteira418.EscritaDoLeitor.os_bits_do_laco
-#print axioms Fronteira418.EscritaDoLeitor.o_escritor_do_leitor
-#print axioms Fronteira418.EscritaDoLeitor.o_decisor_escreve_o_leitor
-#print axioms Fronteira418.EscritaDoLeitor.decidir_sse_escrever_o_leitor
-#print axioms Fronteira418.EscritaDoLeitor.a_escrita_sse_o_leitor_escrito

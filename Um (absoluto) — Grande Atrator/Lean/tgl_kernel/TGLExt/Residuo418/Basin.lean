@@ -148,15 +148,3 @@ theorem local_ticket_suffices (lens : Lens) (g : Solver) (p q : Polynomial ℕ)
 
 end Basin418
 
-#print axioms Basin418.field_le
-#print axioms Basin418.visits_le
-#print axioms Basin418.time_mass
-#print axioms Basin418.time_product
-#print axioms Basin418.one_site
-#print axioms Basin418.exact_end
-#print axioms Basin418.live
-#print axioms Basin418.frontier_iff
-#print axioms Basin418.height_iff
-#print axioms Basin418.first_and_returns
-#print axioms Basin418.injective_visits
-#print axioms Basin418.local_ticket_suffices

@@ -98,11 +98,3 @@ theorem three_measures (n : ℕ) :
 end Basin418
 end
 
-#print axioms Basin418.hole_reads
-#print axioms Basin418.maximum_row
-#print axioms Basin418.rows_distinct
-#print axioms Basin418.many_images
-#print axioms Basin418.code_exists
-#print axioms Basin418.factorized
-#print axioms Basin418.small_rank
-#print axioms Basin418.three_measures

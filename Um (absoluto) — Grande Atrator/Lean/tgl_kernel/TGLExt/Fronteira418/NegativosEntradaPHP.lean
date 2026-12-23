@@ -123,8 +123,3 @@ noncomputable def entradaValidPHP_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.paresNegSimbolos_TM2
-#print axioms Fronteira418.paresNegPar_TM2
-#print axioms Fronteira418.prefixoNegPar_TM2
-#print axioms Fronteira418.entradaNegPHPRaw_TM2
-#print axioms Fronteira418.entradaValidPHP_TM2

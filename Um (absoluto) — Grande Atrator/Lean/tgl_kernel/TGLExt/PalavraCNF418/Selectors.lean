@@ -134,12 +134,3 @@ theorem projection_lower (n : Nat) (f : Formula)
   simpa [Fintype.card_fun] using Fintype.card_le_of_injective _ inj
 
 end Word418
-#print axioms Word418.input_size
-#print axioms Word418.selector_semantics
-#print axioms Word418.restore_selectors
-#print axioms Word418.exact_projection
-#print axioms Word418.blocked
-#print axioms Word418.rejects
-#print axioms Word418.union_separates
-#print axioms Word418.same_rejection
-#print axioms Word418.projection_lower

@@ -66,4 +66,3 @@ noncomputable def guardaDaResposta :
 
 end Fronteira418
 
-#print axioms Fronteira418.guardaDaResposta

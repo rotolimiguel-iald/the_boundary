@@ -87,4 +87,3 @@ def comparaNeg_run (r s : ℕ) (cur : Option NegSym) (test same : Bool)
 
 end Fronteira418
 
-#print axioms Fronteira418.comparaNeg_run

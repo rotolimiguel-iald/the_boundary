@@ -361,9 +361,3 @@ theorem chain_sombra_mortes_canonico_lower (n : ℕ) :
 
 end Chain418.MortesS.Canonico
 
-#print axioms Chain418.MortesS.Canonico.morteS_shadowMap
-#print axioms Chain418.MortesS.Canonico.mortesS_shadowMap
-#print axioms Chain418.MortesS.Canonico.mirror_elim
-#print axioms Chain418.MortesS.Canonico.shadowMap_mortesS_elim
-#print axioms Chain418.MortesS.Canonico.chain_mortesS_canonico_lower
-#print axioms Chain418.MortesS.Canonico.chain_sombra_mortes_canonico_lower

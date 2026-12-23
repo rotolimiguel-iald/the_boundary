@@ -5,7 +5,7 @@ import TGLExt.FamilyBootstrapLowerBound
 /-!
 # O bootstrap do brilho: o bit «E ≠ 0» escrito por si mesmo
 
-Leitura [ONTO] (operador, 17/12/2026): «Escreva esse bit assim: o escuro é o palco onde o brilho habita (o
+Leitura [ONTO]: «Escreva esse bit assim: o escuro é o palco onde o brilho habita (o
 único ocupante do vazio é a luz); bootstrap neste ponto».
 
 `ilumina ψ`: o bit «E ≠ 0» (há Nome em ψ). O escuro é onde `E` é zero; o brilho é uma entrada de `E` igual a um.
@@ -23,7 +23,7 @@ Leitura [ONTO] (operador, 17/12/2026): «Escreva esse bit assim: o escuro é o p
 
 4. `o_bootstrap_desdobrado_le_2n_folhas`: desdobrada, a equação percorre 2ⁿ folhas, e com menos de 2ⁿ não se
    decide (`AMaquinaUmIgualUm`).
-5. `o_bootstrap_selado`: o bootstrap da v416 (`BootstrapFamilyLowerBound.no_polynomial_bootstrap_bound`) não
+5. `o_bootstrap_selado`: o bootstrap selado (`BootstrapFamilyLowerBound.no_polynomial_bootstrap_bound`) não
    tem cota polinomial. O deste módulo é outro objeto e não cai nessa parede; mas, como o ponto fixo é único e
    é o bit, ele na fita com relógio polinomial é exatamente `AFronteira`
    (`o_ponto_fixo_na_fita_e_a_fronteira`), que segue [OPEN].
@@ -85,7 +85,7 @@ theorem o_bootstrap_desdobrado_le_2n_folhas (φ : CNF n) (S : Finset (Assignment
   refine ⟨?_, menos_de_2n_folhas_nao_decidem S hS⟩
   rw [o_numero_de_folhas, List.length_finRange]
 
-/-- O bootstrap selado da v416 não tem cota polinomial. -/
+/-- O bootstrap selado não tem cota polinomial. -/
 theorem o_bootstrap_selado :
     ¬ ∃ p : Polynomial ℕ, ∀ φ : List (List (ℕ × Bool)),
       ∃ t : ℕ, t ≤ p.eval (TGLExt.AFronteiraNaLinguaClassica.codificaSoFormula φ).length ∧
@@ -108,10 +108,3 @@ end Fita
 
 end TGLExt.OBootstrapDoBrilho
 
-#print axioms TGLExt.OBootstrapDoBrilho.ilumina_e_o_nome
-#print axioms TGLExt.OBootstrapDoBrilho.a_equacao_do_bootstrap
-#print axioms TGLExt.OBootstrapDoBrilho.pelas_folhas
-#print axioms TGLExt.OBootstrapDoBrilho.o_unico_ocupante
-#print axioms TGLExt.OBootstrapDoBrilho.o_bootstrap_desdobrado_le_2n_folhas
-#print axioms TGLExt.OBootstrapDoBrilho.o_bootstrap_selado
-#print axioms TGLExt.OBootstrapDoBrilho.o_ponto_fixo_na_fita_e_a_fronteira

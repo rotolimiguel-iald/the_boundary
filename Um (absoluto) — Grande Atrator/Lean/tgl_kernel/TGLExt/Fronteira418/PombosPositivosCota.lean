@@ -135,8 +135,3 @@ def positivos_TM2_marcadosPHP (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.interiorSteps_le
-#print axioms Fronteira418.exteriorSteps_le
-#print axioms Fronteira418.positivosInputSteps_le
-#print axioms Fronteira418.positivos_computableInPolyTime
-#print axioms Fronteira418.positivos_TM2_marcadosPHP

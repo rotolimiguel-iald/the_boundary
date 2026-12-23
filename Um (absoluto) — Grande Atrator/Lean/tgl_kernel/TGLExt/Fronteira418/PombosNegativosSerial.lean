@@ -68,7 +68,3 @@ theorem negativosPHPSerial_eq (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.finRange_val
-#print axioms Fronteira418.map_product
-#print axioms Fronteira418.compPHP_val_mod
-#print axioms Fronteira418.negativosPHPSerial_eq

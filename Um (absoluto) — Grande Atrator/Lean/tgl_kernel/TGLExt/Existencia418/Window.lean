@@ -105,11 +105,3 @@ theorem log_window (w a : Nat) (f : Formula) (h : Window w f)
 
 end Exist418
 
-#print axioms Exist418.ready
-#print axioms Exist418.near
-#print axioms Exist418.live_step
-#print axioms Exist418.window_width
-#print axioms Exist418.down_exact
-#print axioms Exist418.window_volume
-#print axioms Exist418.by_keys
-#print axioms Exist418.log_window

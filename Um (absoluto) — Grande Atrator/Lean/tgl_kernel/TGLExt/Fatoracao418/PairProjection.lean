@@ -202,19 +202,4 @@ theorem decide_pairs (x : Input k) :
 
 end TGLExt.PairProjection418
 
-#print axioms TGLExt.PairProjection418.boundary_rejected
-#print axioms TGLExt.PairProjection418.merge_hit
-#print axioms TGLExt.PairProjection418.merge_accepted
-#print axioms TGLExt.PairProjection418.auxiliary_free_lower
-#print axioms TGLExt.PairProjection418.flat_size
-#print axioms TGLExt.PairProjection418.flat_spec
-#print axioms TGLExt.PairProjection418.named_size
-#print axioms TGLExt.PairProjection418.guard_literals
-#print axioms TGLExt.PairProjection418.named_literals
-#print axioms TGLExt.PairProjection418.selector_hit
-#print axioms TGLExt.PairProjection418.guard_hit
-#print axioms TGLExt.PairProjection418.named_spec
-#print axioms TGLExt.PairProjection418.existential_bridge
-#print axioms TGLExt.PairProjection418.scan_spec
-#print axioms TGLExt.PairProjection418.decide_pairs
 

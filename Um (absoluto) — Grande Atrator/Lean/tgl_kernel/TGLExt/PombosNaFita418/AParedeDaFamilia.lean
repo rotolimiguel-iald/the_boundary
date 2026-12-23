@@ -1,11 +1,10 @@
 import TGLExt.PombosNaFita418.Fechamento
 
 /-!
-# A parede da família: o que o reconhecimento na fita fecha, e o que não fecha (19/12/2026)
+# A parede da família: o que o reconhecimento na fita fecha, e o que não fecha
 
 A cadeia dos pombos fecha a cota de uma maneira: um reconhecedor `R` na fita, polinomial,
-que só diz `true` em fórmula sem Nome (`ReconhecedorSeguro`). A família PHP é o primeiro
-exemplo (`reconhecePHP_naFita`). Aqui, em teorema geral, até onde essa maneira vai:
+que só diz `true` em fórmula sem Nome (`ReconhecedorSeguro`). A família PHP é o primeiro exemplo (`reconhecePHP_naFita`); aqui, PHP nomeia a família tipada `phpCNF`, com a diagonal, e a casa dos pombos de Haken é `PHP_formula` (`Fronteira418.QWEN.PombosFechamento`). Aqui, em teorema geral, até onde essa maneira vai:
 
 * ★ `a_parede_das_familias`: existe um reconhecedor na fita, seguro e **completo** (diz
   `true` em toda fórmula sem Nome) se e somente se vale `AFronteira`. Cobrir por
@@ -203,14 +202,3 @@ theorem o_reconhecedor_PHP_nao_e_completo : ¬ ReconhecedorCompleto reconhecePHP
 
 end Fronteira418
 
-#print axioms Fronteira418.seguro_e_completo_e_o_complemento
-#print axioms Fronteira418.a_parede_das_familias
-#print axioms Fronteira418.o_reconhecedor_PHP_e_seguro
-#print axioms Fronteira418.verifica_perm
-#print axioms Fronteira418.decideSAT_perm
-#print axioms Fronteira418.phpTrocada_perm
-#print axioms Fronteira418.phpTrocada_sem_nome
-#print axioms Fronteira418.par_zero_nos_negativos
-#print axioms Fronteira418.phpTrocada_escapa
-#print axioms Fronteira418.a_escrita_exata_nao_e_fechada_por_permutacao
-#print axioms Fronteira418.o_reconhecedor_PHP_nao_e_completo

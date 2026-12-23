@@ -83,8 +83,3 @@ theorem prefix_le_halt {a b : Cf} {n : ℕ} (q : Prefix a n) (stop : machine b =
 
 
 end Active418
-#print axioms Active418.start
-#print axioms Active418.join
-#print axioms Active418.charge
-#print axioms Active418.long_search
-#print axioms Active418.prefix_le_halt

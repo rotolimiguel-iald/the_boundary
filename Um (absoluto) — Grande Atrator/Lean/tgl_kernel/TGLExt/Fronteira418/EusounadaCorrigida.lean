@@ -116,7 +116,3 @@ theorem lagrange_zero_de_decideSAT {m : ℕ} (clauses : Fin m → List (ℕ × B
 
 end Fronteira418
 
-#print axioms Fronteira418.lagrange_zero_iff_verifica
-#print axioms Fronteira418.eusounada_existencial
-#print axioms Fronteira418.decideSAT_de_lagrange_zero
-#print axioms Fronteira418.lagrange_zero_de_decideSAT

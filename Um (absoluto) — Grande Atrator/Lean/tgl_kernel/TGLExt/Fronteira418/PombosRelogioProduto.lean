@@ -88,8 +88,3 @@ theorem indicesVariaveisPHP_marcadosPHP (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.relogioProdutoPHP_TM2
-#print axioms Fronteira418.relogioProdutoPHP_length
-#print axioms Fronteira418.relogioProdutoPHP_marcadosPHP
-#print axioms Fronteira418.indicesVariaveisPHP_TM2
-#print axioms Fronteira418.indicesVariaveisPHP_marcadosPHP

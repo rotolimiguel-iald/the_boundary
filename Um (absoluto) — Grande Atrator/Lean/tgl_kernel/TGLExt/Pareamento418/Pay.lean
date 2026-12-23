@@ -135,17 +135,5 @@ theorem tape_wall (M : FinTM2) (p : Polynomial ℕ) :
     (Nat.add_le_add init (Nat.mul_le_mul_right (rate M) low))))
   exact (Nat.not_le.mpr bound) impossible
 
-#eval ((List.range 7).map fun k => (runLive (protectedNet 2) k).length)
-#eval readLive (runLive (protectedNet 2) 6)
-#eval readLive (runLive [[(0,true)],[(0,false)]] 1)
-#eval readLive (runLive [] 0)
-#eval readLive (runLive [[]] 0)
 
 end Pair418
-#print axioms Pair418.live_read
-#print axioms Pair418.live_clock
-#print axioms Pair418.live_paired
-#print axioms Pair418.crossing_live
-#print axioms Pair418.pruned_cut
-#print axioms Pair418.tape_growth
-#print axioms Pair418.tape_wall

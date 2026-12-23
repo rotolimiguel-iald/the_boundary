@@ -71,9 +71,3 @@ theorem razao_psibit_formula_decide (c : TGLCoupling) (m : ℕ)
 
 end Fronteira418
 
-#print axioms Fronteira418.envioTempo
-#print axioms Fronteira418.razaoPsibit
-#print axioms Fronteira418.razao_psibit_eq
-#print axioms Fronteira418.razao_psibit_decide
-#print axioms Fronteira418.razaoPsibitFormula
-#print axioms Fronteira418.razao_psibit_formula_decide

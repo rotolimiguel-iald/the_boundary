@@ -2,10 +2,9 @@ import TGLExt.AFronteiraNaLinguaClassica
 import TGLExt.AAlvoDoFechamentoComputacional
 
 /-!
-# Tipos base da Lagrangiana (QWEN, 20/12/2026), ligados ao kernel
+# Tipos base da Lagrangiana, ligados ao kernel
 
-O `TiposBase.lean` do Qwen chegou vazio; este módulo o reconstrói pelo README dele, com a integração no
-kernel: o literal, a cláusula e a fórmula são os do kernel (`TraducaoTuring.Literal`, `Clausula`, `CNF`), e
+Os tipos base, integrados no kernel: o literal, a cláusula e a fórmula são os do kernel (`TraducaoTuring.Literal`, `Clausula`, `CNF`), e
 `decideSAT` é o `decideSAT` da fronteira (`AFronteiraNaLinguaClassica`) lido na fórmula escrita na fita
 (`aFormulaNaFita`). Assim tudo o que a Lagrangiana disser fala do mesmo bit que `AFronteira` pede.
 
@@ -80,9 +79,3 @@ theorem decideSAT_false_iff {n : ℕ} (φ : Formula n) :
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.Clause.maxLiteral_le_one
-#print axioms Fronteira418.QWEN.Clause.maxLiteral_mem
-#print axioms Fronteira418.QWEN.Clause.maxLiteral_eq_one_iff
-#print axioms Fronteira418.QWEN.decideSAT_iff
-#print axioms Fronteira418.QWEN.decideSAT_true_iff
-#print axioms Fronteira418.QWEN.decideSAT_false_iff

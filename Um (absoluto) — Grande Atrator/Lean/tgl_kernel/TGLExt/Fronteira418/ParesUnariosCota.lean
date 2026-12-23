@@ -130,7 +130,3 @@ noncomputable def paresUnarios_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.innerSteps_le
-#print axioms Fronteira418.outerSteps_le
-#print axioms Fronteira418.paresTotalSteps_le
-#print axioms Fronteira418.paresUnarios_TM2

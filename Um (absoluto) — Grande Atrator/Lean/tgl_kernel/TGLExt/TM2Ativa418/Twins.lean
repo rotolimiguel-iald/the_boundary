@@ -132,17 +132,5 @@ theorem sat_alone_loses (p : Polynomial ℕ) :
   have ht := high_cost m
   omega
 
-#eval (List.range 6).map fun n => (demo (twin false n),demo (twin true n))
 
 end Active418
-#print axioms Active418.twin_length
-#print axioms Active418.twin_occurs
-#print axioms Active418.twin_width
-#print axioms Active418.twin_valid
-#print axioms Active418.twin_sat
-#print axioms Active418.low_success
-#print axioms Active418.at_top
-#print axioms Active418.high_success
-#print axioms Active418.high_cost
-#print axioms Active418.orientation
-#print axioms Active418.sat_alone_loses

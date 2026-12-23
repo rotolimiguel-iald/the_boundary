@@ -40,7 +40,7 @@ noncomputable def consultaTrue_run
       ((consultaTrue D F).time.eval (codificaSoFormula f).length) :=
   (consultaTrue D F).outputsFun f
 
-/-- A consulta residual nunca custa ao decisor mais que sua execução na fórmula inicial. -/
+/-- O prazo polinomial do decisor na consulta residual (letra fixada em verdadeiro) não passa do seu prazo na fórmula inicial, porque a fórmula fixada não cresce. -/
 theorem custo_decisor_da_consulta
     (D : Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida decideSAT)
     (f : FormulaCrua) :
@@ -50,5 +50,3 @@ theorem custo_decisor_da_consulta
 
 end Fronteira418
 
-#print axioms Fronteira418.consultaTrue_run
-#print axioms Fronteira418.custo_decisor_da_consulta

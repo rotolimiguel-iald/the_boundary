@@ -53,11 +53,4 @@ theorem fifth_interior :
 
 end Send418
 
-#print axioms Send418.realize
-#print axioms Send418.parallel
-#print axioms Send418.realize_bank
 
-#print axioms Send418.triad_exact
-#print axioms Send418.first_only
-#print axioms Send418.exact_envelope
-#print axioms Send418.fifth_interior

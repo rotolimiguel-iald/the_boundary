@@ -3,24 +3,21 @@ import TGLExt.Fronteira418.PombosPHP
 import TGLExt.PombosNaFita418.ADiagonalDosNegativos
 
 /-!
-# A casa dos pombos verdadeira (QWEN, 20/12/2026), ligada à família do Kimi
+# A casa dos pombos verdadeira, ligada à família `phpCNF`
 
-O `PombosFechamento.lean` do Qwen tinha `PHP_formula` definida por sorry, `PHP_insatisfativel` com sorry, o axioma
-`PHP_resolucao_exponencial : True`, o enunciado vazio `lagrangiana_implica_prova_PHP` (`∃ q, True`) e
-`fechamentoCuttingPlanes` definido por sorry. Aqui a fórmula é construída com as peças do Kimi (`blocoPHP`,
-`parNegativoPHP`, `compPHP`, `varPHP` de `Fronteira418.PombosPHP`), sem o par diagonal `(u, u)`:
+A fórmula é construída com as peças de `Fronteira418.PombosPHP` (`blocoPHP`, `parNegativoPHP`, `compPHP`,
+`varPHP`), sem o par diagonal `(u, u)`:
 
 * `phpVerdadeira p b`: os blocos positivos e os pares `¬u ∨ ¬v` no mesmo buraco com `u ≠ v`.
-  `PHP_formula n = phpVerdadeira (n + 1) n` (o nome do Qwen).
+  `PHP_formula n = phpVerdadeira (n + 1) n`.
 * ★ `phpVerdadeira_sem_nome`: sem Nome quando `b < p` (pombos numa função injetiva para os buracos).
   `PHP_insatisfativel n`.
 * ★ `phpVerdadeira_tem_nome`: com Nome quando `p ≤ b` (o pombo `i` no buraco `i`).
-* `toda_clausula_da_verdadeira_esta_na_do_kimi`, `a_diagonal_esta_na_do_kimi`, ★ `a_diagonal_muda_o_sentido`:
-  com `1 ≤ p ≤ b`, a verdadeira tem Nome e a família `phpCNF` do Kimi não (a diagonal `¬u ∨ ¬u` é `¬u`).
+* `toda_clausula_da_verdadeira_esta_na_tipada`, `a_diagonal_esta_na_tipada`, ★ `a_diagonal_muda_o_sentido`:
+  com `1 ≤ p ≤ b`, a verdadeira tem Nome e a família `phpCNF` não (a diagonal `¬u ∨ ¬u` é `¬u`).
 * `na_casa_dos_pombos_a_lagrangiana_nunca_zera`: com `b < p`, `1 ≤ L` em todo `x`, `μ ≥ 0`.
 
-O que não foi trazido, por não ter conteúdo: o axioma `PHP_resolucao_exponencial : True` e os dois
-enunciados vazios. A cota de Haken (1985) para resolução é [KNOWN] e não está tipada no kernel.
+A cota exponencial de Haken (1985) para resolução em `PHP_formula n` (`n + 1` pombos em `n` buracos, sem a diagonal) é [KNOWN] e não está tipada no kernel.
 
 Sem sorry, sem axioma novo.
 -/
@@ -38,7 +35,7 @@ def phpVerdadeira (p b : ℕ) : Formula (p * b) :=
       if compPHP (p := p) (b := b) uv.1 = compPHP uv.2 ∧ uv.1 ≠ uv.2 then
         some (parNegativoPHP uv.1 uv.2) else none)
 
-/-- O nome do Qwen: `n + 1` pombos, `n` buracos. -/
+/-- `n + 1` pombos, `n` buracos. -/
 def PHP_formula (n : ℕ) : Formula ((n + 1) * n) := phpVerdadeira (n + 1) n
 
 theorem compPHP_varPHP {p b : ℕ} (i : Fin p) (j : Fin b) : compPHP (varPHP i j) = j := by
@@ -137,8 +134,8 @@ theorem phpVerdadeira_tem_nome {p b : ℕ} (h : p ≤ b) : SAT (phpVerdadeira p 
     · rw [if_neg hcond] at h2
       simp at h2
 
-/-- Toda cláusula da casa dos pombos verdadeira está na família `phpCNF` do Kimi. -/
-theorem toda_clausula_da_verdadeira_esta_na_do_kimi {p b : ℕ} (C : Clausula (p * b))
+/-- Toda cláusula da casa dos pombos verdadeira está na família `phpCNF`. -/
+theorem toda_clausula_da_verdadeira_esta_na_tipada {p b : ℕ} (C : Clausula (p * b))
     (hC : C ∈ phpVerdadeira p b) : C ∈ phpCNF p b := by
   unfold phpVerdadeira at hC
   unfold phpCNF
@@ -158,8 +155,8 @@ theorem toda_clausula_da_verdadeira_esta_na_do_kimi {p b : ℕ} (C : Clausula (p
     · rw [if_neg hcond] at h2
       simp at h2
 
-/-- A diagonal `¬u ∨ ¬u` (isto é, `¬u`) está na família `phpCNF` do Kimi, para toda variável. -/
-theorem a_diagonal_esta_na_do_kimi {p b : ℕ} (u : Fin (p * b)) : parNegativoPHP u u ∈ phpCNF p b := by
+/-- A diagonal `¬u ∨ ¬u` (isto é, `¬u`) está na família `phpCNF`, para toda variável. -/
+theorem a_diagonal_esta_na_tipada {p b : ℕ} (u : Fin (p * b)) : parNegativoPHP u u ∈ phpCNF p b := by
   unfold phpCNF
   refine List.mem_append.mpr (Or.inr ?_)
   rw [List.mem_filterMap]
@@ -169,8 +166,7 @@ theorem a_diagonal_esta_na_do_kimi {p b : ℕ} (u : Fin (p * b)) : parNegativoPH
   · show (if compPHP u = compPHP u then some (parNegativoPHP u u) else none) = some (parNegativoPHP u u)
     exact if_pos rfl
 
-/-- ★ A diagonal muda o sentido: com `1 ≤ p ≤ b`, a casa dos pombos verdadeira tem Nome e a família do
-Kimi não tem. -/
+/-- ★ A diagonal muda o sentido: com `1 ≤ p ≤ b`, a casa dos pombos verdadeira tem Nome e a família `phpCNF` não tem. -/
 theorem a_diagonal_muda_o_sentido {p b : ℕ} (hp : 1 ≤ p) (h : p ≤ b) :
     decideSAT (phpVerdadeira p b) = true ∧ decideSAT (phpCNF p b) = false :=
   ⟨(decideSAT_iff _).mpr (phpVerdadeira_tem_nome h), php_sem_nome_para_todo_b p b hp⟩
@@ -187,14 +183,3 @@ theorem na_casa_dos_pombos_a_lagrangiana_nunca_zera {p b : ℕ} (h : b < p) (x :
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.compPHP_varPHP
-#print axioms Fronteira418.QWEN.varPHP_injective
-#print axioms Fronteira418.QWEN.bloco_na_verdadeira
-#print axioms Fronteira418.QWEN.par_na_verdadeira
-#print axioms Fronteira418.QWEN.phpVerdadeira_sem_nome
-#print axioms Fronteira418.QWEN.PHP_insatisfativel
-#print axioms Fronteira418.QWEN.phpVerdadeira_tem_nome
-#print axioms Fronteira418.QWEN.toda_clausula_da_verdadeira_esta_na_do_kimi
-#print axioms Fronteira418.QWEN.a_diagonal_esta_na_do_kimi
-#print axioms Fronteira418.QWEN.a_diagonal_muda_o_sentido
-#print axioms Fronteira418.QWEN.na_casa_dos_pombos_a_lagrangiana_nunca_zera

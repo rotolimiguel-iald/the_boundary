@@ -5,7 +5,7 @@ set_option autoImplicit false
 /-!
 # O relógio do laço é polinomial
 
-Cada rodada acrescenta no máximo um bit. A invariante usada é
+A cada passo do laço a codificação do estado cresce no máximo uma célula: entra um bit, e a fórmula não cresce. A invariante usada, com `L` o comprimento de `codificaEntrada s`, é
 `loopClock n s ≤ n · B₀(L+n) + M.time.eval(L+n) + 1`, com
 `B₀(t) = M.time.eval(t) + 2t + 6`.
 -/
@@ -67,7 +67,8 @@ theorem loopClock_le_aux (M : DecisorCompleto) (n : ℕ) (s : EstadoParcial) :
         M.time.eval ((codificaEntrada s).length + (n + 1)) + 1
     nlinarith [hrec, hB, heval, hcost, Nat.mul_le_mul_left n hB]
 
-/-- O relógio do laço é limitado por um polinômio fixo na entrada inicial. -/
+/-- Com combustível de no máximo o comprimento da entrada codificada (`hn`), o relógio do laço é limitado
+por um polinômio fixo na entrada inicial. -/
 theorem loopClock_le_bound (M : DecisorCompleto) (n : ℕ) (s : EstadoParcial)
     (hn : n ≤ (codificaEntrada s).length) :
     loopClock M n s ≤ (loopBound M).eval (2 * (codificaEntrada s).length) := by
@@ -102,5 +103,3 @@ theorem loopClock_le_bound (M : DecisorCompleto) (n : ℕ) (s : EstadoParcial)
 
 end Fronteira418
 
-#print axioms Fronteira418.passoParcial_length_le
-#print axioms Fronteira418.loopClock_le_bound

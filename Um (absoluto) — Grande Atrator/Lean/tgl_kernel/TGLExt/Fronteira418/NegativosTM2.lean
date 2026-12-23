@@ -319,5 +319,3 @@ theorem neg_carga_eval :
 
 end Fronteira418
 
-#print axioms Fronteira418.negM
-#print axioms Fronteira418.neg_carga_eval

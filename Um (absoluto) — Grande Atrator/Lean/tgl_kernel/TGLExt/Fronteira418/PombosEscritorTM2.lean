@@ -69,8 +69,3 @@ theorem marcadosPHP_length (p b : ℕ) : (marcadosPHP p b).length = p + b := by
 
 end Fronteira418
 
-#print axioms Fronteira418.corpoTokens
-#print axioms Fronteira418.escreveTokens
-#print axioms Fronteira418.escreveTokens_TM2
-#print axioms Fronteira418.escreveTokens_marcadosPHP
-#print axioms Fronteira418.marcadosPHP_length

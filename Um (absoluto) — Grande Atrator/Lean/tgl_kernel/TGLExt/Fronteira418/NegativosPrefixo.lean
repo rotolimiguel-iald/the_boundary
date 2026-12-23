@@ -135,6 +135,3 @@ theorem prefixoNegSpec_marcadosPHP (p b : ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.prefixoNeg_run
-#print axioms Fronteira418.prefixoNeg_computableInPolyTime
-#print axioms Fronteira418.prefixoNegSpec_marcadosPHP

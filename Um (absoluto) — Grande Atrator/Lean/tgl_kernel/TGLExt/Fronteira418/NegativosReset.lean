@@ -87,5 +87,3 @@ def limpaCntV_run :
 
 end Fronteira418
 
-#print axioms Fronteira418.limpaCntU_run
-#print axioms Fronteira418.limpaCntV_run

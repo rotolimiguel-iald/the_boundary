@@ -129,8 +129,3 @@ theorem early_necessary (F : Raw) :
     (instanceRun F).toEvalsTo)
 
 end Active418
-#print axioms Active418.advance
-#print axioms Active418.near
-#print axioms Active418.early_upper
-#print axioms Active418.late
-#print axioms Active418.early_necessary

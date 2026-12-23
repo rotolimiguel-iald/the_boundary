@@ -111,5 +111,3 @@ noncomputable def seletorPacoteComputableInPolyTime {Ω : Type} [Fintype Ω] :
 
 end Fronteira418
 
-#print axioms Fronteira418.seletorListaComputableInPolyTime
-#print axioms Fronteira418.seletorPacoteComputableInPolyTime

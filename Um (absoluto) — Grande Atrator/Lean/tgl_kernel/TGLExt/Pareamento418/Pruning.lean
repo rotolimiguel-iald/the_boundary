@@ -134,14 +134,3 @@ theorem live_count (f : Fm) (k : ℕ) (h : k < hit f) :
   exact ((camada_nodup f k).subperm s).length_le
 
 end Pair418
-#print axioms Pair418.keep_mem
-#print axioms Pair418.gone
-#print axioms Pair418.trim_dedup
-#print axioms Pair418.skip_dead
-#print axioms Pair418.pack_advance
-#print axioms Pair418.intertwine
-#print axioms Pair418.live_trace
-#print axioms Pair418.read_pack
-#print axioms Pair418.settled
-#print axioms Pair418.live_fixed
-#print axioms Pair418.live_count

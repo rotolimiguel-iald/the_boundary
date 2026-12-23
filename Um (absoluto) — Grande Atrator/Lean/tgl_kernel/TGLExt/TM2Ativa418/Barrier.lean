@@ -51,10 +51,3 @@ theorem no_realization : ¬ Nonempty (IALDUmaTransicao solver) := by
   exact Nat.not_le.mpr hn (hp _)
 
 end Active418
-#print axioms Active418.costly
-#print axioms Active418.clock_lower
-#print axioms Active418.tight_on_unsat
-#print axioms Active418.no_polynomial
-#print axioms Active418.no_uniform_stationarity
-#print axioms Active418.no_second_jump
-#print axioms Active418.no_realization

@@ -118,11 +118,3 @@ theorem survey_result (F : Raw) :
   exact h.trans st
 
 end Active418
-#print axioms Active418.back_laco
-#print axioms Active418.seek
-#print axioms Active418.splice
-#print axioms Active418.skip_symbol
-#print axioms Active418.single
-#print axioms Active418.literals
-#print axioms Active418.clauses
-#print axioms Active418.survey_result

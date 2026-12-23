@@ -31,6 +31,3 @@ theorem encoding_size (f : Formula) :
 
 end Exist418
 
-#print axioms Exist418.on_pr
-#print axioms Exist418.bit_on_pr
-#print axioms Exist418.encoding_size

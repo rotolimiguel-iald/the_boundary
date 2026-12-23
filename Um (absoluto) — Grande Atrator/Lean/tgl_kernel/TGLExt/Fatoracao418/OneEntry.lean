@@ -91,12 +91,3 @@ theorem one_entry_reduction (f : Fm) :
 
 end Factored418
 
-#print axioms Factored418.guarded_read
-#print axioms Factored418.pair_support
-#print axioms Factored418.guarded_feasible
-#print axioms Factored418.pair_decides
-#print axioms Factored418.guard_charge
-#print axioms Factored418.guard_mass
-#print axioms Factored418.input_symbols
-#print axioms Factored418.guarded_linear
-#print axioms Factored418.one_entry_reduction

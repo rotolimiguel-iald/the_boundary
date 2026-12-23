@@ -119,18 +119,3 @@ theorem reconstruct (ρ : M2) (unit : ρ.trace = 1) (v : Four) :
 end
 end PairLaw418
 
-#print axioms PairLaw418.turn_square
-#print axioms PairLaw418.opposite_eq
-#print axioms PairLaw418.opposite_twice
-#print axioms PairLaw418.opposite_of_atom
-#print axioms PairLaw418.mirror_is_not_tomita
-#print axioms PairLaw418.opposite_kills_atom
-#print axioms PairLaw418.atom_reading
-#print axioms PairLaw418.joint_is_scalar
-#print axioms PairLaw418.reading_forced
-#print axioms PairLaw418.weight_invariance
-#print axioms PairLaw418.phase_invariance
-#print axioms PairLaw418.scalar_pair
-#print axioms PairLaw418.reading_in_coordinates
-#print axioms PairLaw418.polarization_result
-#print axioms PairLaw418.reconstruct

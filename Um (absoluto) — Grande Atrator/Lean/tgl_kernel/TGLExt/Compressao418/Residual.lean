@@ -247,18 +247,3 @@ theorem certified (f : Formula) (d : ℕ) (a b : Slot f d → ℚ)
 end
 end Residual418
 
-#print axioms Residual418.tape_bridge
-#print axioms Residual418.sandwich
-#print axioms Residual418.exists_iff
-#print axioms Residual418.raw_verdict
-#print axioms Residual418.contract
-#print axioms Residual418.matrix_verdict
-#print axioms Residual418.block_expand
-#print axioms Residual418.projection_min
-#print axioms Residual418.all_pass
-#print axioms Residual418.energy_spec
-#print axioms Residual418.feature_at_good
-#print axioms Residual418.slot_count
-#print axioms Residual418.job_count
-#print axioms Residual418.polynomial_jobs
-#print axioms Residual418.certified

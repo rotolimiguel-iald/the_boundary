@@ -100,14 +100,3 @@ theorem cheap (n : Nat) : frontPaidDown (3*n+1) (localChain n) ≤ (6*n+4)*(30*n
 
 end Exist418
 
-#print axioms Exist418.involution
-#print axioms Exist418.pull_model
-#print axioms Exist418.finite_mirror
-#print axioms Exist418.local_bound
-#print axioms Exist418.relabel
-#print axioms Exist418.undo
-#print axioms Exist418.same_bit
-#print axioms Exist418.front_load_cons
-#print axioms Exist418.front_load_edges
-#print axioms Exist418.front_chain_load
-#print axioms Exist418.cheap

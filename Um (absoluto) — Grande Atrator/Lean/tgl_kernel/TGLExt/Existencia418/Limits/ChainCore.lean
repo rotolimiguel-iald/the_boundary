@@ -3,7 +3,7 @@ import Std
     No imports from mathlib; the indexing set is the Boolean n-cube. -/
 set_option autoImplicit false
 set_option maxHeartbeats 2000000
-namespace ChainCore418
+namespace ChainCoreIndices418
 abbrev Row := List (Nat × Bool)
 abbrev Formula := List Row
 local notation "Cl" => Row
@@ -403,35 +403,5 @@ theorem actual_family (n : Nat) :
       (∀ u, key u ∈ stage n (n+1) ∧ prime n (key u)) :=
   injective_prime_family (fun c hc => ⟨c,hc,fun _ e => e,valid hc⟩)
 
-end ChainCore418
+end ChainCoreIndices418
 
-#print axioms ChainCore418.trim_len
-#print axioms ChainCore418.trim_mem
-#print axioms ChainCore418.o_resolvente_e_consequencia
-#print axioms ChainCore418.a_largura_do_resolvente
-#print axioms ChainCore418.ver_sse
-#print axioms ChainCore418.mem_resolventes
-#print axioms ChainCore418.o_passo_guarda_as_leituras
-#print axioms ChainCore418.cumpre_de_letra
-#print axioms ChainCore418.sucK_cresce
-#print axioms ChainCore418.mem_resolventes_intro
-#print axioms ChainCore418.inside
-#print axioms ChainCore418.disjoint
-#print axioms ChainCore418.side_eq
-#print axioms ChainCore418.rows
-#print axioms ChainCore418.bounded
-#print axioms ChainCore418.original
-#print axioms ChainCore418.resolve_at
-#print axioms ChainCore418.remove_iff
-#print axioms ChainCore418.different
-#print axioms ChainCore418.path
-#print axioms ChainCore418.final_row
-#print axioms ChainCore418.valid
-#print axioms ChainCore418.read_at
-#print axioms ChainCore418.cut_model
-#print axioms ChainCore418.prime_minimal
-#print axioms ChainCore418.input_sat
-#print axioms ChainCore418.all_positive
-#print axioms ChainCore418.distinguish
-#print axioms ChainCore418.injective_prime_family
-#print axioms ChainCore418.actual_family

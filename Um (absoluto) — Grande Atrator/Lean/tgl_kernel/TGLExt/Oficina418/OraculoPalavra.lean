@@ -62,9 +62,3 @@ theorem paired_words (N : Nome (Fin 2)) (ne : N.P ≠ 0) (proper : N.P ≠ 1)
 end
 end Palavra418
 
-#print axioms Palavra418.oracle_pair
-#print axioms Palavra418.oracle_word
-#print axioms Palavra418.oracle_psibit
-#print axioms Palavra418.oracle_independent
-#print axioms Palavra418.same_name_iff
-#print axioms Palavra418.paired_words

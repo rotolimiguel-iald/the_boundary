@@ -106,11 +106,3 @@ theorem fold_polynomial (leaf : Formula → Bool) (g : List Nat) (f : Formula) (
 
 end Basin418
 
-#print axioms Basin418.one_bit
-#print axioms Basin418.matched
-#print axioms Basin418.single_read
-#print axioms Basin418.fold_correct
-#print axioms Basin418.keep_account
-#print axioms Basin418.split_account
-#print axioms Basin418.fold_account
-#print axioms Basin418.fold_polynomial

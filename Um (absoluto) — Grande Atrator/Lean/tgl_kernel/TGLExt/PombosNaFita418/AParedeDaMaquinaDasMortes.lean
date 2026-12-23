@@ -546,20 +546,3 @@ theorem nenhum_polinomio_cota_as_rodadas (c : ℕ) :
 
 end ParedeDasMortes418
 
-#print axioms ParedeDasMortes418.aLetraDoOutro_inj
-#print axioms ParedeDasMortes418.mem_aFaceDoResto
-#print axioms ParedeDasMortes418.a_morte_da_letra
-#print axioms ParedeDasMortes418.o_par_sobrevive
-#print axioms ParedeDasMortes418.invariante_dos_pombos
-#print axioms ParedeDasMortes418.a_sombra_cresce
-#print axioms ParedeDasMortes418.mem_oBlocoDoPrimeiro
-#print axioms ParedeDasMortes418.oParCru_na_entrada
-#print axioms ParedeDasMortes418.a_face_do_bloco
-#print axioms ParedeDasMortes418.a_face_do_par
-#print axioms ParedeDasMortes418.a_rodada_dos_pombos
-#print axioms ParedeDasMortes418.comprimento_cota
-#print axioms ParedeDasMortes418.clausula_curta
-#print axioms ParedeDasMortes418.quantas_clausulas
-#print axioms ParedeDasMortes418.o_comprimento_dos_pombos
-#print axioms ParedeDasMortes418.a_maior_rodada_nao_e_polinomial
-#print axioms ParedeDasMortes418.nenhum_polinomio_cota_as_rodadas

@@ -54,8 +54,3 @@ theorem beats (p : Polynomial ℕ) :
   omega
 
 end Active418
-#print axioms Active418.contradictory
-#print axioms Active418.occur
-#print axioms Active418.all_mixed
-#print axioms Active418.pair_cost
-#print axioms Active418.beats

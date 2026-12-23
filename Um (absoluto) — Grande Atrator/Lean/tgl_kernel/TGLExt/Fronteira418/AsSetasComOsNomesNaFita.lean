@@ -28,4 +28,3 @@ theorem a_parede_dos_nomes_na_fita :
 
 end Fronteira418.SetasComNomes
 
-#print axioms Fronteira418.SetasComNomes.a_parede_dos_nomes_na_fita

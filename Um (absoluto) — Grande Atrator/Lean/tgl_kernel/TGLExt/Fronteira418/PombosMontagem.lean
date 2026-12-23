@@ -83,7 +83,3 @@ theorem montagem_serial (q : ℕ × ℕ) :
 
 end Fronteira418
 
-#print axioms Fronteira418.positivosPar_TM2
-#print axioms Fronteira418.simboloDePar_simboloPar
-#print axioms Fronteira418.montaCandidatoPHP
-#print axioms Fronteira418.montagem_serial

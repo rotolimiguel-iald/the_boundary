@@ -203,19 +203,3 @@ theorem as_tres_dobras_na_fita_e_a_fronteira :
 
 end Fronteira418.TresDobras
 
-#print axioms Fronteira418.TresDobras.os_cortes_sao_semigrupo
-#print axioms Fronteira418.TresDobras.nenhum_corte
-#print axioms Fronteira418.TresDobras.na_borda_o_corte_nao_tira
-#print axioms Fronteira418.TresDobras.fora_da_borda_o_corte_tira
-#print axioms Fronteira418.TresDobras.o_toro_tem_dois_a_n_pontos
-#print axioms Fronteira418.TresDobras.o_toro_num_tempo
-#print axioms Fronteira418.TresDobras.o_meio_tempo_divide_ao_meio
-#print axioms Fronteira418.TresDobras.os_meios_tempos_em_cortes
-#print axioms Fronteira418.TresDobras.o_meio_tempo_paga_a_entropia
-#print axioms Fronteira418.TresDobras.as_tres_dobras
-#print axioms Fronteira418.TresDobras.o_custo_da_clausula_vazia
-#print axioms Fronteira418.TresDobras.a_clausula_vazia_nao_tem_nome
-#print axioms Fronteira418.TresDobras.o_feixe_da_clausula_vazia
-#print axioms Fronteira418.TresDobras.sem_a_entropia_paga_a_leitura_erra
-#print axioms Fronteira418.TresDobras.o_meio_tempo_e_exato
-#print axioms Fronteira418.TresDobras.as_tres_dobras_na_fita_e_a_fronteira

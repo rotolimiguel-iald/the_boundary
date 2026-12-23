@@ -72,6 +72,3 @@ noncomputable def candidatoPHP_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.negativosReversaPHP_TM2
-#print axioms Fronteira418.negativosPHP_TM2
-#print axioms Fronteira418.candidatoPHP_TM2

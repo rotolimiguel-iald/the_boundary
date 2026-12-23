@@ -1,7 +1,7 @@
 import TGLExt.PombosNaFita418.AParedeDaFamilia
 
 /-!
-# A diagonal dos negativos (20/12/2026)
+# A diagonal dos negativos
 
 A parte negativa de `phpCNF p b` (e portanto a saída da máquina dos negativos,
 `negativosComFinal`) percorre **todos** os pares `(u, v)` com o mesmo buraco, inclusive
@@ -14,9 +14,7 @@ variável, em conflito só consigo mesma, é devolvida como falsa.
 * `um_pombo_num_buraco`: `phpCNF 1 1` é `[[x₀], [¬x₀, ¬x₀]]`, sem Nome, enquanto
   `sem_a_diagonal_um_pombo_cabe` (`[[x₀]]`) tem Nome.
 
-Leitura franca: a família tipada não é a casa dos pombos de Haken; é refutada já pelas
-cláusulas unitárias da diagonal. A parede de resolução (Haken [KNOWN]) vale para a PHP
-sem a diagonal (pares `u ≠ v`). O reconhecimento e a parede de `AParedeDaFamilia` não
+Leitura franca: a família tipada não é a casa dos pombos de Haken; é refutada já pelas cláusulas unitárias da diagonal com o bloco de um pombo. A parede de resolução (Haken [KNOWN]) vale para a PHP sem a diagonal (pares `u ≠ v`), com `n + 1` pombos em `n` buracos (`PHP_formula`). O reconhecimento e a parede de `AParedeDaFamilia` não
 mudam; `AFronteira` segue [OPEN].
 -/
 set_option autoImplicit false
@@ -88,9 +86,3 @@ theorem sem_a_diagonal_um_pombo_cabe : decideSAT [[(0, true)]] = true := by
 
 end Fronteira418
 
-#print axioms Fronteira418.a_diagonal_esta_nos_negativos
-#print axioms Fronteira418.o_primeiro_bloco_esta_na_formula
-#print axioms Fronteira418.php_sem_nome_para_todo_b
-#print axioms Fronteira418.um_pombo_num_buraco_forma
-#print axioms Fronteira418.um_pombo_num_buraco
-#print axioms Fronteira418.sem_a_diagonal_um_pombo_cabe

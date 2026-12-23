@@ -75,6 +75,3 @@ theorem pairing_clock (f : FormulaCrua) {β δ : ℝ}
   rw [agree,live_read,if_pos le_rfl]
   exact ⟨rfl,(show some (decideSAT f) = some true ↔ decideSAT f = true by simp).trans tp,neg⟩
 end Pair418
-#print axioms Pair418.integer_ceiling
-#print axioms Pair418.one_index
-#print axioms Pair418.pairing_clock

@@ -4,6 +4,7 @@ import TGLExt.ClassicalFrontierBridge
 import TGLExt.TotalWordVerifier
 import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Reduction
 import TGLExt.AMaquinaDasSetas
+import TGLExt.APedraDaMaquina
 
 set_option autoImplicit false
 
@@ -11,9 +12,9 @@ set_option autoImplicit false
 # As setas com os Nomes, na fita, com relógio
 
 As setas e os nomes são os da pedra `APedraDaMaquina` (`nomeDoPar`, `nomeia`, `paresDe`,
-`curtaDe`, `paresDaFormula`, `setasDaFormula`), repetidos aqui com o mesmo texto porque a pedra
-ainda não está no kernel. A forma com os nomes de uma fórmula é `formaComNomes m f`: as setas da
-fórmula (cláusulas de até dois lados) com as três cláusulas de cada nome.
+`curtaDe`, `paresDaFormula`, `setasDaFormula`). A forma com os nomes de uma fórmula é
+`formaComNomes m f`: as setas da fórmula (cláusulas de até dois lados) com as três cláusulas de
+cada nome.
 
 O que este módulo prova:
 
@@ -42,79 +43,16 @@ Estatuto: ler as setas junto com os nomes, na fita e com relógio, não é um po
 namespace Fronteira418.SetasComNomes
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.PonteCookLevin
+open TGLExt.APedraDaMaquina (nomeDoPar nomeia paresDe curtaDe paresDaFormula setasDaFormula
+  a_curta_tem_dois_lados as_setas_tem_ate_dois_lados)
 
 /-! ## 1. As setas e os nomes -/
-
-/-- O nome do par: a letra nova `m` e as três cláusulas que a fazem valer exatamente quando os dois
-literais `p` e `q` valem. -/
-def nomeDoPar (m : ℕ) (p q : ℕ × Bool) : List (List (ℕ × Bool)) :=
-  [[(m, false), p], [(m, false), q], [(m, true), (p.1, !p.2), (q.1, !q.2)]]
-
-/-- A fórmula com os nomes de uma lista de pares, a partir da letra `m`. -/
-def nomeia : List ((ℕ × Bool) × (ℕ × Bool)) → ℕ → List (List (ℕ × Bool)) → List (List (ℕ × Bool))
-  | [], _, f => f
-  | pq :: ns, m, f => nomeia ns (m + 1) (nomeDoPar m pq.1 pq.2 ++ f)
-
-/-- Os pares de uma cláusula de três lados ou mais, a partir da letra `m`. -/
-def paresDe : ℕ → ℕ × Bool → ℕ × Bool → List (ℕ × Bool) → List ((ℕ × Bool) × (ℕ × Bool))
-  | _, _, _, [] => []
-  | m, a, b, c :: R => ((a.1, !a.2), (b.1, !b.2)) :: paresDe (m + 1) (m, false) c R
-
-/-- A cláusula de dois lados que fica depois de nomear os pares de `paresDe`. -/
-def curtaDe : ℕ → ℕ × Bool → ℕ × Bool → List (ℕ × Bool) → List (ℕ × Bool)
-  | _, a, b, [] => [a, b]
-  | m, _, _, c :: R => curtaDe (m + 1) (m, false) c R
-
-/-- Os pares da fórmula: os de cada cláusula de três lados ou mais, em ordem. -/
-def paresDaFormula : ℕ → List (List (ℕ × Bool)) → List ((ℕ × Bool) × (ℕ × Bool))
-  | _, [] => []
-  | m, [] :: f => paresDaFormula m f
-  | m, [_] :: f => paresDaFormula m f
-  | m, (a :: b :: R) :: f =>
-      paresDe m a b R ++ paresDaFormula (m + (paresDe m a b R).length) f
-
-/-- As setas da fórmula: cada cláusula de três lados ou mais trocada pela sua cláusula curta. -/
-def setasDaFormula : ℕ → List (List (ℕ × Bool)) → List (List (ℕ × Bool))
-  | _, [] => []
-  | m, [] :: f => [] :: setasDaFormula m f
-  | m, [x] :: f => [x] :: setasDaFormula m f
-  | m, (a :: b :: R) :: f =>
-      curtaDe m a b R :: setasDaFormula (m + (paresDe m a b R).length) f
 
 /-- A forma com os nomes: as setas da fórmula com as cláusulas de todos os nomes. -/
 def formaComNomes (m : ℕ) (f : List (List (ℕ × Bool))) : List (List (ℕ × Bool)) :=
   nomeia (paresDaFormula m f) m (setasDaFormula m f)
 
 /-! ## 2. A forma com os nomes tem até três lados -/
-
-/-- A cláusula curta tem dois lados. -/
-theorem a_curta_tem_dois_lados :
-    ∀ (R : List (ℕ × Bool)) (m : ℕ) (a b : ℕ × Bool), (curtaDe m a b R).length = 2
-  | [], _, _, _ => rfl
-  | c :: R, m, _, _ => a_curta_tem_dois_lados R (m + 1) (m, false) c
-
-/-- As setas têm até dois lados. -/
-theorem as_setas_tem_ate_dois_lados :
-    ∀ (f : List (List (ℕ × Bool))) (m : ℕ), ∀ C ∈ setasDaFormula m f, C.length ≤ 2
-  | [], _, C, hC => by
-      have hC2 : C ∈ ([] : List (List (ℕ × Bool))) := hC
-      simp at hC2
-  | [] :: f, m, C, hC => by
-      have hC2 : C ∈ ([] : List (ℕ × Bool)) :: setasDaFormula m f := hC
-      rcases List.mem_cons.mp hC2 with rfl | hC'
-      · simp
-      · exact as_setas_tem_ate_dois_lados f m C hC'
-  | [x] :: f, m, C, hC => by
-      have hC2 : C ∈ [x] :: setasDaFormula m f := hC
-      rcases List.mem_cons.mp hC2 with rfl | hC'
-      · simp
-      · exact as_setas_tem_ate_dois_lados f m C hC'
-  | (a :: b :: R) :: f, m, C, hC => by
-      have hC2 : C ∈ curtaDe m a b R ::
-          setasDaFormula (m + (paresDe m a b R).length) f := hC
-      rcases List.mem_cons.mp hC2 with rfl | hC'
-      · exact le_of_eq (a_curta_tem_dois_lados R m a b)
-      · exact as_setas_tem_ate_dois_lados f _ C hC'
 
 /-- As três cláusulas de um nome têm até três lados. -/
 theorem o_nome_tem_ate_tres_lados (m : ℕ) (p q : ℕ × Bool) :
@@ -273,22 +211,3 @@ theorem de_dois_a_tres_lados :
     a_maquina_das_setas_nao_le_tres_lados, ler_as_setas_com_os_nomes_e_a_fronteira⟩
 
 end Fronteira418.SetasComNomes
-
-#print axioms Fronteira418.SetasComNomes.a_curta_tem_dois_lados
-#print axioms Fronteira418.SetasComNomes.as_setas_tem_ate_dois_lados
-#print axioms Fronteira418.SetasComNomes.o_nome_tem_ate_tres_lados
-#print axioms Fronteira418.SetasComNomes.os_nomes_tem_ate_tres_lados
-#print axioms Fronteira418.SetasComNomes.as_setas_com_os_nomes_tem_ate_tres_lados
-#print axioms Fronteira418.SetasComNomes.sat_sse_bit
-#print axioms Fronteira418.SetasComNomes.a_escrita_de_tres_lados
-#print axioms Fronteira418.SetasComNomes.a_fronteira_le_as_setas_com_os_nomes
-#print axioms Fronteira418.SetasComNomes.quem_le_as_setas_com_os_nomes_habita_a_fronteira
-#print axioms Fronteira418.SetasComNomes.ler_as_setas_com_os_nomes_e_a_fronteira
-#print axioms Fronteira418.SetasComNomes.quem_le_tres_lados_le_as_formas_com_nomes
-#print axioms Fronteira418.SetasComNomes.a_dupla_tem_nome
-#print axioms Fronteira418.SetasComNomes.a_forma_da_dupla_tem_nome
-#print axioms Fronteira418.SetasComNomes.as_setas_leem_a_dupla_sem_nome
-#print axioms Fronteira418.SetasComNomes.as_setas_leem_a_forma_sem_nome
-#print axioms Fronteira418.SetasComNomes.a_maquina_das_setas_nao_le_os_nomes
-#print axioms Fronteira418.SetasComNomes.a_maquina_das_setas_nao_le_tres_lados
-#print axioms Fronteira418.SetasComNomes.de_dois_a_tres_lados

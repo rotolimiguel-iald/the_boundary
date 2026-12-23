@@ -89,5 +89,3 @@ def leituraU_run (b : ℕ) (hb : 0 < b) :
 
 end Fronteira418
 
-#print axioms Fronteira418.modUTick_run
-#print axioms Fronteira418.leituraU_run

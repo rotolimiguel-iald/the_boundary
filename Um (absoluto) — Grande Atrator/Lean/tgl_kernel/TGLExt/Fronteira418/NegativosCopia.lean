@@ -251,5 +251,3 @@ def reset_run (q r b : ℕ) (cur : Option NegSym) (test same : Bool)
 
 end Fronteira418
 
-#print axioms Fronteira418.copiaCntU_run
-#print axioms Fronteira418.restauraBaseU_run

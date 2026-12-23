@@ -930,4 +930,3 @@ noncomputable def fixaOnTape (b : Bool) :
 
 end Fronteira418
 
-#print axioms Fronteira418.fixaOnTape

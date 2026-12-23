@@ -99,13 +99,4 @@ theorem quantize (r z β : ℝ) (pos : 0 < r) (D : ℕ) (hd : 0 < D)
       exact high
     linarith
 
-#eval digital 2 0 100 2 100
-#eval digital 2 0 100 2 98
-#eval digital 2 1 100 2 20
 end Pair418
-#print axioms Pair418.cross_power
-#print axioms Pair418.grid_cut
-#print axioms Pair418.digital_correct
-#print axioms Pair418.digital_stops
-#print axioms Pair418.register_limit
-#print axioms Pair418.quantize

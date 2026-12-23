@@ -247,8 +247,3 @@ theorem negativosSteps_le_valid (b : ℕ) (xs : List (ℕ × ℕ)) (hv : 0 < b �
 
 end Fronteira418
 
-#print axioms Fronteira418.processaParSteps_le
-#print axioms Fronteira418.cicloParSteps_le
-#print axioms Fronteira418.correnteSteps_le
-#print axioms Fronteira418.negativosSteps_le
-#print axioms Fronteira418.negativosSteps_le_valid

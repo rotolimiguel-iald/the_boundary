@@ -3,38 +3,38 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
-# Conexão KMS/GKLS (QWEN, 20/12/2026): o gerador da TGL na fórmula
+# O gerador da TGL na fórmula (a leitura KMS/GKLS é [ONTO])
 
-Reescrita do `ConexaoKMSGKLS.lean` do Qwen. Correções de tipo: o espaço de Hilbert é o das funções das
-`2ⁿ` atribuições em `ℂ` (no original, `Fin (2^n) → ℂ` com `x = y` entre tipos diferentes), e o
-hamiltoniano é diagonal, com energia `Σⱼ cⱼ(x)`. O `gapEspectral` do original, definido por sorry, é aqui o gap do
-gerador da TGL na fórmula, `G = β_TGL (P − 1)`, com `P` o projetor nos Nomes (as atribuições de energia zero):
+O espaço de Hilbert é o das funções das `2ⁿ` atribuições em `ℂ`, e o hamiltoniano é diagonal, com energia
+`Σⱼ cⱼ(x)`. O `gapEspectral` nomeia o gap do gerador da TGL na fórmula, `G = β_TGL (P − 1)`, com `P` o projetor nos Nomes (as atribuições de energia zero):
 
 * `projetor_idempotente`; ★ `gerador_anula_os_nomes` (`G(Pv) = 0`) e ★ `gerador_no_complemento`
-  (`G(v − Pv) = −β_TGL (v − Pv)`): os autovalores são `0` e `−β_TGL`. O gap é `β_TGL = betatgl`, o mesmo
-  em toda fórmula e em todo `n`: não é exponencialmente pequeno.
-* `gapEspectralPolinomial_vale`: o enunciado do Qwen (`gap ≥ 1/p(n)`) vale, com `p` constante.
-* parede ★ `o_projetor_le_o_nome`: `P 1 ≠ 0` se e só se há Nome. O que custa não é o gap: é escrever `P`,
-  isto é, ler o Nome; na fita isso é `AFronteira` (`a_lagrangiana_na_fita_e_a_fronteira`).
+  (`G(v − Pv) = −β_TGL (v − Pv)`); ★ `gerador_anula_so_os_nomes` (`G w = 0` se e só se `P w = w`: os Nomes são exatamente o núcleo de `G`); ★ `os_autovalores_do_gerador` (se `G w = μ w` com `w ≠ 0`, então `μ = 0` e há Nome, ou `μ = −β_TGL` e há palavra que não é Nome); ★ `a_base_e_autovetor` (cada vetor `|x⟩` da base computacional é autovetor: `0` se `x` é Nome, `−β_TGL` se não é). O gap `gapEspectral` é, por definição, `β_TGL = betatgl`, o mesmo em toda fórmula e em todo
+  `n`: não é exponencialmente pequeno.
+* `gapEspectralPolinomial_vale`: o enunciado `gap ≥ 1/p(n)`, com `p(n) > 0`, vale, com `p` constante;
+  `gapEspectralPolinomial_iff`: como tipado, o enunciado é só a positividade do gap (`n` não entra, e `p`
+  não precisa ser polinômio).
+* parede ★ `o_projetor_le_o_nome`: `P 1 ≠ 0` se e só se há Nome. O gap não depende da fórmula; que o custo esteja em escrever `P`, isto é, em ler o Nome, é leitura [ONTO]; haver uma máquina de fita com relógio polinomial que, lendo só a fórmula, escreve o bit do zero da Lagrangiana equivale a `AFronteira` (`a_lagrangiana_na_fita_e_a_fronteira`).
 
-## O sinal negativo do acoplamento (20/12, pergunta do operador)
+## O sinal negativo do acoplamento
 
-Na `lagrangiana` do Qwen o acoplamento não age: ela é `+H` (o custo que se minimiza) e `β_TGL` só aparece
-como cota. O sinal entra aqui, em três teoremas:
+Na `lagrangiana` o acoplamento não age: ela é `+H` (o custo que se minimiza) e `β_TGL` só aparece
+como cota. O sinal entra aqui, em três teoremas (a seletora, o passo e o fluxo): na seletora, `A_C = −H` e o núcleo não depende do sinal; no passo e no fluxo, com `β_TGL`, o sinal pesa por `1 − β_TGL`:
 
-* ★ `a_seletora_anula_so_os_nomes`: `A_C = −H` (`seletoraDaFormula`, o `MinimoFuncionalDeEnergia.seletora`
-  do kernel na base computacional), com `H(x) = L(x, 0)` (`lagrangiana_sem_multiplicadores`);
+* ★ `a_seletora_anula_so_os_nomes`: `A_C = −H` (`seletoraDaFormula`, na mesma forma que o `MinimoFuncionalDeEnergia.seletora`
+  do kernel, escrita na base computacional; nenhum termo liga as duas), com `H(x) = L(x, 0)` (`lagrangiana_sem_multiplicadores`);
   `A_C v = 0 ↔ P v = v`.
 * ★ `passo_iterado`: o passo `v ↦ v + G v` aplicado `k` vezes é `P v + (1 − β_TGL)ᵏ (v − P v)`;
   `o_sinal_negativo_apaga_o_que_nao_e_nome`: o limite é `P v`.
 * ★ `fluxo_iterado`, `o_fluxo_da_lagrangiana_deixa_so_os_nomes`: o fluxo da própria Lagrangiana com o sinal,
   `v x ↦ (1 − β_TGL)^{L(x, 0)} v x` (isto é, `exp(−s L)` com `e^{−s} = 1 − β_TGL`), aplicado `k` vezes, tende a
-  `P v`: fora dos Nomes `L ≥ 1` e o peso cai pelo menos como `(1 − β_TGL)ᵏ`. Este passo não usa `P`.
+  `P v`: fora dos Nomes `L(x, 0) > 0` e o peso `((1 − β_TGL)^{L(x, 0)})ᵏ` tende a zero; que caia pelo menos como `(1 − β_TGL)ᵏ` (pois `L ≥ 1`, `um_le_lagrangiana`) é a conta, fora do tipo. Este passo não usa `P`.
 
-O sinal faz a sua função: apaga o que não é Nome. Ler o limite numa palavra continua sendo ler o Nome
+O sinal faz a sua função: no limite dos passos, só resta o que é Nome. Ler o limite numa palavra continua sendo ler o Nome
 (`o_projetor_le_o_nome`); na fita, `AFronteira` [OPEN].
 
-O enunciado vazio `gapPolinomial_implica_P_NP : … → True` do original não foi trazido.
+Nenhum estado KMS nem semigrupo GKLS está tipado neste módulo: ler `G` como gerador dessas dinâmicas, e o
+nome do módulo, é leitura [ONTO].
 
 Sem sorry, sem axioma novo.
 -/
@@ -95,7 +95,7 @@ theorem projetor_do_complemento {n : ℕ} (φ : Formula n) (v : espacoHilbert n)
   simp only [projetorNomes, Pi.sub_apply, Pi.zero_apply]
   split <;> simp_all
 
-/-- ★ Os Nomes são o núcleo do gerador: `G(Pv) = 0`. -/
+/-- ★ O gerador anula os Nomes: `G(Pv) = 0`; que os Nomes sejam exatamente o núcleo, `G w = 0 → P w = w`, é `gerador_anula_so_os_nomes`. -/
 theorem gerador_anula_os_nomes (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (v : espacoHilbert n) :
     geradorTGL c φ (projetorNomes φ v) = 0 := by
   funext x
@@ -111,21 +111,80 @@ theorem gerador_no_complemento (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula 
   rw [h]
   ring
 
-/-- O gap espectral do gerador da TGL: `β_TGL` (autovalores `0` e `−β_TGL`). -/
+/-- ★ Os Nomes são exatamente o núcleo do gerador: `G w = 0` se e só se `P w = w`. -/
+theorem gerador_anula_so_os_nomes (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (w : espacoHilbert n) :
+    geradorTGL c φ w = 0 ↔ projetorNomes φ w = w := by
+  have hβ : (β_TGL c : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr (β_TGL_pos c).ne'
+  constructor
+  · intro h
+    funext x
+    have hx := congrFun h x
+    simp only [geradorTGL, Pi.zero_apply] at hx
+    exact sub_eq_zero.mp ((mul_eq_zero.mp hx).resolve_left hβ)
+  · intro h
+    funext x
+    simp only [geradorTGL, Pi.zero_apply]
+    rw [h, sub_self, mul_zero]
+
+/-- ★ Os autovalores do gerador: se `G w = μ w` com `w ≠ 0`, então `μ = 0` e há Nome, ou `μ = −β_TGL` e há
+palavra que não é Nome. -/
+theorem os_autovalores_do_gerador (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (w : espacoHilbert n)
+    (μ : ℂ) (hw : w ≠ 0) (h : geradorTGL c φ w = μ • w) :
+    (μ = 0 ∧ ∃ x, lagrangiana φ x (fun _ => 0) = 0) ∨
+      (μ = -(β_TGL c : ℂ) ∧ ∃ x, lagrangiana φ x (fun _ => 0) ≠ 0) := by
+  obtain ⟨x, hx0⟩ := Function.ne_iff.mp hw
+  have hx : w x ≠ 0 := hx0
+  have hxe := congrFun h x
+  simp only [geradorTGL, projetorNomes, Pi.smul_apply, smul_eq_mul] at hxe
+  by_cases hn : lagrangiana φ x (fun _ => 0) = 0
+  · rw [if_pos hn, sub_self, mul_zero] at hxe
+    exact Or.inl ⟨(mul_eq_zero.mp hxe.symm).resolve_right hx, x, hn⟩
+  · rw [if_neg hn, zero_sub] at hxe
+    refine Or.inr ⟨?_, x, hn⟩
+    have h2 : (μ + (β_TGL c : ℂ)) * w x = 0 := by linear_combination -hxe
+    exact eq_neg_of_add_eq_zero_left ((mul_eq_zero.mp h2).resolve_right hx)
+
+open Classical in
+/-- ★ Cada vetor da base computacional é autovetor do gerador: autovalor `0` na palavra que é Nome, `−β_TGL`
+na que não é. -/
+theorem a_base_e_autovetor (c : TGLExt.TGLCoupling) {n : ℕ} (φ : Formula n) (x : Fin n → Bool) :
+    geradorTGL c φ (baseComputacional x) =
+      (if lagrangiana φ x (fun _ => 0) = 0 then (0 : ℂ) else -(β_TGL c : ℂ)) • baseComputacional x := by
+  funext y
+  simp only [geradorTGL, projetorNomes, baseComputacional, Pi.smul_apply, smul_eq_mul]
+  by_cases hxy : x = y
+  · subst hxy
+    by_cases hn : lagrangiana φ x (fun _ => 0) = 0
+    · simp [hn]
+    · simp [hn]
+  · simp [hxy]
+
+/-- O gap espectral do gerador da TGL, definido como `β_TGL`; os autovalores do gerador são `0`, só se há Nome, e `−β_TGL`, só se há palavra que não é Nome (`os_autovalores_do_gerador`, `a_base_e_autovetor`). -/
 def gapEspectral (c : TGLExt.TGLCoupling) : ℝ := β_TGL c
 
-/-- O enunciado do Qwen: o gap é pelo menos `1/p(n)` para algum `p`. -/
+/-- O enunciado: o gap é pelo menos `1/p(n)` para algum `p` com `p(n) > 0`; sem a positividade, `p = 0` daria `1/0 = 0` no Lean, e o enunciado não diria nada. Como tipado, `n` não entra e `p` não precisa ser polinômio: o enunciado é a
+positividade do gap (`gapEspectralPolinomial_iff`). -/
 def gapEspectralPolinomial (c : TGLExt.TGLCoupling) (n : ℕ) : Prop :=
-  ∃ p : ℕ → ℕ, 1 / (p n : ℝ) ≤ gapEspectral c
+  ∃ p : ℕ → ℕ, 0 < p n ∧ 1 / (p n : ℝ) ≤ gapEspectral c
 
 theorem gapEspectralPolinomial_vale (c : TGLExt.TGLCoupling) (n : ℕ) : gapEspectralPolinomial c n := by
-  refine ⟨fun _ => ⌈1 / β_TGL c⌉₊, ?_⟩
+  refine ⟨fun _ => ⌈1 / β_TGL c⌉₊, Nat.ceil_pos.mpr (one_div_pos.mpr (β_TGL_pos c)), ?_⟩
   show 1 / (⌈1 / β_TGL c⌉₊ : ℝ) ≤ β_TGL c
   have hβ := β_TGL_pos c
   have h2 : 0 < 1 / β_TGL c := by positivity
   have h1 : 1 / β_TGL c ≤ (⌈1 / β_TGL c⌉₊ : ℝ) := Nat.le_ceil _
   calc 1 / (⌈1 / β_TGL c⌉₊ : ℝ) ≤ 1 / (1 / β_TGL c) := one_div_le_one_div_of_le h2 h1
     _ = β_TGL c := one_div_one_div _
+
+/-- Como tipado, o enunciado `gapEspectralPolinomial` é só a positividade do gap: `n` não entra, e `p`
+não precisa ser polinômio; aqui os dois lados valem (`gapEspectralPolinomial_vale`, `β_TGL_pos`), e a equivalência para um gap qualquer não está tipada. -/
+theorem gapEspectralPolinomial_iff (c : TGLExt.TGLCoupling) (n : ℕ) :
+    gapEspectralPolinomial c n ↔ 0 < gapEspectral c := by
+  constructor
+  · rintro ⟨p, hp, h⟩
+    exact lt_of_lt_of_le (one_div_pos.mpr (by exact_mod_cast hp)) h
+  · intro _
+    exact gapEspectralPolinomial_vale c n
 
 /-- ★ Parede: o projetor nos Nomes lê o Nome. `P 1 ≠ 0` se e só se a fórmula tem Nome. -/
 theorem o_projetor_le_o_nome {n : ℕ} (φ : Formula n) :
@@ -171,7 +230,8 @@ theorem hamiltoniano_eq_zero_iff {n : ℕ} (φ : Formula n) (x : Fin n → Bool)
   unfold Hamiltoniano
   exact Complex.ofReal_eq_zero
 
-/-- A seletora da fórmula: `A_C = −H`, o A_C do kernel na base computacional. -/
+/-- A seletora da fórmula: `A_C = −H`, na mesma forma que o A_C do kernel, escrita na base
+computacional; nenhum termo liga as duas. -/
 noncomputable def seletoraDaFormula {n : ℕ} (φ : Formula n) (v : espacoHilbert n) : espacoHilbert n :=
   fun x => -(Hamiltoniano φ x) * v x
 
@@ -278,18 +338,3 @@ theorem o_fluxo_da_lagrangiana_deixa_so_os_nomes (c : TGLExt.TGLCoupling) {n : �
 
 end Fronteira418.QWEN
 
-#print axioms Fronteira418.QWEN.projetor_idempotente
-#print axioms Fronteira418.QWEN.projetor_do_complemento
-#print axioms Fronteira418.QWEN.gerador_anula_os_nomes
-#print axioms Fronteira418.QWEN.gerador_no_complemento
-#print axioms Fronteira418.QWEN.gapEspectralPolinomial_vale
-#print axioms Fronteira418.QWEN.o_projetor_le_o_nome
-#print axioms Fronteira418.QWEN.projetorNomes_pos
-#print axioms Fronteira418.QWEN.projetorNomes_neg
-#print axioms Fronteira418.QWEN.lagrangiana_sem_multiplicadores
-#print axioms Fronteira418.QWEN.hamiltoniano_eq_zero_iff
-#print axioms Fronteira418.QWEN.a_seletora_anula_so_os_nomes
-#print axioms Fronteira418.QWEN.passo_iterado
-#print axioms Fronteira418.QWEN.o_sinal_negativo_apaga_o_que_nao_e_nome
-#print axioms Fronteira418.QWEN.fluxo_iterado
-#print axioms Fronteira418.QWEN.o_fluxo_da_lagrangiana_deixa_so_os_nomes

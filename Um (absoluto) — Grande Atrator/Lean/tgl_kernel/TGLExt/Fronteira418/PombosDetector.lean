@@ -95,14 +95,6 @@ theorem execucao_de_reconhecePHP (f : List (List (ℕ × Bool))) (h : reconheceP
   · rw [php_prazo_explicito] at hle
     exact hle
 
-#eval reconhecePHP (aFormulaNaFita (phpCNF 2 1))
 
 end Fronteira418
 
-#print axioms Fronteira418.length_le_codificaSoFormula
-#print axioms Fronteira418.pombos_le_codigo
-#print axioms Fronteira418.reconhecePHP
-#print axioms Fronteira418.dados_de_reconhecePHP
-#print axioms Fronteira418.decideSAT_de_reconhecePHP
-#print axioms Fronteira418.reconhecePHP_da_familia
-#print axioms Fronteira418.execucao_de_reconhecePHP

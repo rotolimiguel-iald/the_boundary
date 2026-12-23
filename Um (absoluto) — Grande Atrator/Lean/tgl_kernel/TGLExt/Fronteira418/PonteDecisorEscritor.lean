@@ -11,8 +11,7 @@ set_option autoImplicit false
 
 A face crua da autoredutibilidade: `leitorDoSentido` usa o decisor para escrever
 uma testemunha no formato exigido por `a_escrita_do_leitor_fecha`.
-A compilação polinomial do laço de consultas é ligada abaixo, sem hipóteses
-sobre fórmulas restritas.
+Abaixo, um produtor polinomial dos bits do leitor do sentido, tomado como hipótese (`N`), é ligado ao escritor do par fórmula–testemunha (`escritorDoLeitor`) e à fronteira (`a_fronteira_se_o_nome_for_polinomial`), sem hipóteses sobre fórmulas restritas; esse produtor não é construído aqui.
 -/
 
 namespace Fronteira418
@@ -149,9 +148,3 @@ theorem a_fronteira_se_o_nome_for_polinomial
 
 end Fronteira418
 
-#print axioms Fronteira418.leitorDoSentido_certo
-#print axioms Fronteira418.leitorDoSentido_length_le
-#print axioms Fronteira418.codificaSoFormula_fixa_length
-#print axioms Fronteira418.a_escrita_do_sentido_fecha
-#print axioms Fronteira418.escritorDoLeitor
-#print axioms Fronteira418.a_fronteira_se_o_nome_for_polinomial

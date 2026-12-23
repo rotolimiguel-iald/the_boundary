@@ -124,7 +124,3 @@ def descarte_run (u v qu qv b : ℕ) (ru rv : List Unit) (cur : Option NegSym) (
 
 end Fronteira418
 
-#print axioms Fronteira418.limpaResiduoU_run
-#print axioms Fronteira418.limpaResiduoV_run
-#print axioms Fronteira418.emissaoReset_run
-#print axioms Fronteira418.descarte_run

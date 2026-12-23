@@ -141,19 +141,3 @@ theorem linear_storage (f : Formula) :
 
 end Send418
 
-#print axioms Send418.digit_limit
-#print axioms Send418.width
-#print axioms Send418.ample
-#print axioms Send418.unpack_pack
-#print axioms Send418.address_pos
-#print axioms Send418.bias_range
-#print axioms Send418.positive
-#print axioms Send418.unit_trace
-#print axioms Send418.closed_state
-#print axioms Send418.before
-#print axioms Send418.after
-#print axioms Send418.number_send
-#print axioms Send418.tape_send
-#print axioms Send418.tape_stays
-#print axioms Send418.name_kept
-#print axioms Send418.linear_storage

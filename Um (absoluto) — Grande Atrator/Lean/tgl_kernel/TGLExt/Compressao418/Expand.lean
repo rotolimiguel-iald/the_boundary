@@ -68,7 +68,3 @@ theorem weighted_layer_test (ht : 4*(d+1) ≤ t)
 end
 end Residual418
 
-#print axioms Residual418.split_entry
-#print axioms Residual418.sum_arcs
-#print axioms Residual418.to_block
-#print axioms Residual418.weighted_layer_test

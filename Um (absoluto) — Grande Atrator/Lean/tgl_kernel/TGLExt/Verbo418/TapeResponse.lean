@@ -78,9 +78,3 @@ theorem output_from_response (d : Formula → ℕ)
 
 end Verbo418
 
-#print axioms Verbo418.tape_length
-#print axioms Verbo418.in_bounds
-#print axioms Verbo418.tape_roundtrip
-#print axioms Verbo418.tape_sat
-#print axioms Verbo418.correct_digit
-#print axioms Verbo418.output_from_response

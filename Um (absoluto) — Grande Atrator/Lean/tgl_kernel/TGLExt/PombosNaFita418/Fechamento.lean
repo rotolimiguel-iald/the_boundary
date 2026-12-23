@@ -2,9 +2,9 @@ import TGLExt.PombosNaFita418.Reconhecedor
 import TGLExt.Fronteira418.PombosFechamento
 
 /-!
-# O reconhecedor PHP na fita, sem hipótese (candidato, 19/12/2026)
+# O reconhecedor PHP na fita, sem hipótese
 
-A máquina dos negativos do Kimi (`negativosPHP_TM2`, em `TGLExt.Fronteira418.NegativosPHP`)
+A máquina dos negativos (`negativosPHP_TM2`, em `TGLExt.Fronteira418.NegativosPHP`)
 é exatamente a hipótese `M₂` de `reconhecePHP_TM2` (módulo `Reconhecedor`). Com ela:
 
 * ★ `reconhecePHP_naFita : TM2ComputableInPolyTime codificaSoFormula codificaSaida
@@ -13,8 +13,9 @@ A máquina dos negativos do Kimi (`negativosPHP_TM2`, em `TGLExt.Fronteira418.Ne
 * `PHPInput_sse`: pertencer ao subtipo `PHPInput` de `PombosFechamento` é exatamente
   `reconhecePHP f = true`; a promessa do contrato `phpDecide_TM2` passa a ser verificável
   na fita;
-* `a_familia_PHP_na_fita`: a família como linguagem, decidida na fita para toda fórmula,
-  sem falso positivo (`decideSAT = false`) e completa.
+* `a_familia_PHP_na_fita`: a família com `b < p`, como linguagem, decidida na fita para toda fórmula, sem falso positivo (`decideSAT = false`) e completa na escrita exata.
+
+Aqui, PHP nomeia a família tipada `phpCNF`, com a diagonal; a casa dos pombos de Haken é `PHP_formula` (`Fronteira418.QWEN.PombosFechamento`).
 
 Parede franca, em teorema: `no_subtipo_o_bit_e_constante` (no subtipo PHP o bit público
 é sempre `false`). O conteúdo está no reconhecimento, não no bit. Não decide fórmula
@@ -59,7 +60,3 @@ theorem no_subtipo_o_bit_e_constante (v : PHPInput) : decideSAT v.1 = false := b
 
 end Fronteira418
 
-#print axioms Fronteira418.reconhecePHP_naFita
-#print axioms Fronteira418.PHPInput_sse
-#print axioms Fronteira418.a_familia_PHP_na_fita
-#print axioms Fronteira418.no_subtipo_o_bit_e_constante

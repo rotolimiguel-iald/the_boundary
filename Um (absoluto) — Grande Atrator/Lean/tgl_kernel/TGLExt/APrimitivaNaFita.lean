@@ -2,9 +2,9 @@ import Mathlib
 import TGLExt.AFronteiraEONaoTrivial
 
 /-!
-# A primitiva na fita: o par como involução de Legendre
+# A primitiva na fita (o par como involução de Legendre é leitura [ONTO])
 
-Leitura [ONTO] (operador, 17/12/2026): «Faça isso na fita com relógio polinomial»; o par
+Leitura [ONTO]: «Faça isso na fita com relógio polinomial»; o par
 `{[1=1=V][1=0=F]}` é a transformada de Legendre na forma primitiva (involução `ℤ₂`, `T² = id`), e
 `betatgl` é o preço da diferenciação.
 
@@ -12,18 +12,14 @@ Leitura [ONTO] (operador, 17/12/2026): «Faça isso na fita com relógio polinom
 
 1. ★ `a_troca_e_involucao` (`T² = id`), `a_troca_nao_tem_ponto_fixo`; ★ `o_par_e_invariante`: trocar as duas
    faces não muda a primitiva (`primitiva (T a) (T b) = primitiva a b`); `a_troca_de_uma_face_troca_o_valor`.
-   O par é a operação de troca, e ela é gratuita.
-2. ★ `a_morte_e_o_legendre_da_letra` (do 68): aplicar a primitiva a uma letra é a morte, a eliminação pelo
-   mínimo das duas faces.
-3. ★ `cada_morte_custa_no_maximo_o_quadrado`: uma aplicação (uma morte) produz no máximo `m²` cláusulas a
-   partir de `m`. Cada diferenciação é polinomial.
-4. ★ `as_mortes_custam_no_maximo`: `k` aplicações produzem no máximo `m^(2^k)`; com as `n` letras,
+   O par é invariante pela troca das duas faces, e a troca de uma face troca o valor; ler o par como a operação de troca, e a troca como gratuita, é leitura [ONTO].
+2. ★ `a_morte_zera_onde_zera_o_legendre_em_zero` (de `AMorteNoPocoComoSinal.o_custo_morto_zera_onde_zera_o_minimo`): a morte de uma letra zera o custo exatamente onde zera o conjugado de Legendre–Fenchel do custo nas duas faces da letra, na inclinação zero (`legendreDaLetra`); como `min f(true) f(false) = −legendreDaLetra f 0`, com `f` o custo nas duas faces (`o_minimo_e_menos_o_legendre_em_zero`), é onde zera o mínimo do custo nas duas faces. Ler a morte como a transformada de Legendre, além dessa identidade, é leitura [ONTO].
+3. ★ `cada_morte_custa_no_maximo_o_quadrado`: uma morte produz no máximo `m²` cláusulas a partir de `m`; ler cada morte como uma diferenciação é leitura [ONTO].
+4. ★ `as_mortes_custam_no_maximo`: `k` mortes produzem no máximo `m^(2^k)`; com as `n` letras,
    `m^(2ⁿ)`.
 
-**Parede.** `o_quadrado_e_atingido` (`leque`, do 69): a morte de `2k` cláusulas tem `k·k`, então o quadrado
-de cada passo é real, e a composição de `n` quadrados não é polinomial. Uma cota polinomial ao longo das `n`
-mortes não está provada (casa dos pombos: falsa [KNOWN, Haken]). ★ `a_primitiva_na_fita_e_a_fronteira`: a
-separação do 73 na fita com relógio polinomial é `AFronteira`, que segue [OPEN].
+**Parede.** `o_quadrado_e_atingido` (`OTempoEAIrreversibilidade.leque`): a morte, de uma só letra, do leque de `2k` cláusulas tem `k·k`; uma morte pode crescer como o quadrado, a menos do fator 4. A cota composta, o tamanho elevado a `2ⁿ`, não é polinomial, e não está provado que as `n` mortes a atinjam. Uma cota polinomial ao longo das `n`
+mortes não está provada (casa dos pombos de Haken, sem a diagonal: falsa [KNOWN, Haken]). ★ `a_primitiva_na_fita_e_a_fronteira`: haver, na fita, com relógio polinomial, uma máquina que decide se há Nome equivale a `AFronteira`, que segue [OPEN]; ler essa decisão como a primitiva na fita (a separação de `AFronteiraEONaoTrivial`) é leitura [ONTO].
 -/
 
 set_option autoImplicit false
@@ -51,11 +47,25 @@ theorem a_troca_de_uma_face_troca_o_valor (a b : Bool) :
     primitiva a (troca b) = troca (primitiva a b) := by
   cases a <;> cases b <;> decide
 
-/-- ★ A primitiva aplicada à letra é a morte: eliminação pelo mínimo das faces. -/
-theorem a_morte_e_o_legendre_da_letra (i : Fin n) (φ : CNF n) (x : Assignment n) :
+/-- O conjugado de Legendre–Fenchel do custo de uma letra nas suas duas faces (`true ↦ 1`, `false ↦ 0`):
+`f*(y) = max (y·1 − f(true)) (y·0 − f(false))`. -/
+noncomputable def legendreDaLetra (f : Bool → ℝ) (y : ℝ) : ℝ := max (y * 1 - f true) (y * 0 - f false)
+
+/-- ★ O mínimo nas duas faces é menos o conjugado de Legendre–Fenchel da letra na inclinação zero:
+`min f(true) f(false) = −f*(0)`. -/
+theorem o_minimo_e_menos_o_legendre_em_zero (f : Bool → ℝ) :
+    min (f true) (f false) = -legendreDaLetra f 0 := by
+  simp only [legendreDaLetra, zero_mul, zero_sub, max_neg_neg, neg_neg]
+
+/-- ★ A morte da letra zera o custo exatamente onde zera o conjugado de Legendre–Fenchel do custo nas duas faces, na inclinação zero; pela identidade `o_minimo_e_menos_o_legendre_em_zero`, é onde zera o mínimo do custo nas duas faces (a eliminação pelo mínimo). Ler a morte como a transformada de Legendre, além disso, é leitura [ONTO]. -/
+theorem a_morte_zera_onde_zera_o_legendre_em_zero (i : Fin n) (φ : CNF n) (x : Assignment n) :
     custoCNF (morte i φ) x = 0 ↔
-      min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) = 0 :=
-  o_custo_morto_e_o_minimo i φ x
+      legendreDaLetra (fun b => (custoCNF φ (Function.update x i b) : ℝ)) 0 = 0 := by
+  have h : legendreDaLetra (fun b => (custoCNF φ (Function.update x i b) : ℝ)) 0 =
+      -((min (custoCNF φ (Function.update x i true)) (custoCNF φ (Function.update x i false)) : ℕ) : ℝ) := by
+    simp only [legendreDaLetra, zero_mul, zero_sub, max_neg_neg, Nat.cast_min]
+  rw [h, neg_eq_zero, Nat.cast_eq_zero]
+  exact o_custo_morto_zera_onde_zera_o_minimo i φ x
 
 theorem as_tres_partes (i : Fin n) : ∀ φ : CNF n,
     (φ.filter fun C => !afirma i C && !nega i C).length +
@@ -120,9 +130,3 @@ end Fita
 
 end TGLExt.APrimitivaNaFita
 
-#print axioms TGLExt.APrimitivaNaFita.o_par_e_invariante
-#print axioms TGLExt.APrimitivaNaFita.a_morte_e_o_legendre_da_letra
-#print axioms TGLExt.APrimitivaNaFita.cada_morte_custa_no_maximo_o_quadrado
-#print axioms TGLExt.APrimitivaNaFita.as_n_mortes_custam_no_maximo
-#print axioms TGLExt.APrimitivaNaFita.o_quadrado_e_atingido
-#print axioms TGLExt.APrimitivaNaFita.a_primitiva_na_fita_e_a_fronteira

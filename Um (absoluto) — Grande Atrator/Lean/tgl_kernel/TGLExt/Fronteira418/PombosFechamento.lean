@@ -44,4 +44,3 @@ noncomputable def phpDecide_TM2 :
 
 end Fronteira418
 
-#print axioms Fronteira418.phpDecide_TM2

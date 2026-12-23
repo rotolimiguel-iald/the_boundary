@@ -209,6 +209,3 @@ def descartaV_run :
 
 end Fronteira418
 
-#print axioms Fronteira418.emiteNeg_run
-#print axioms Fronteira418.descartaU_run
-#print axioms Fronteira418.descartaV_run

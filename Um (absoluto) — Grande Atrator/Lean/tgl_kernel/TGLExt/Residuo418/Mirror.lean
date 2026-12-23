@@ -67,10 +67,3 @@ theorem mirrored_gap (n : Nat) (fee : Nat → Nat) :
 
 end Basin418
 
-#print axioms Basin418.same_letter
-#print axioms Basin418.same_size
-#print axioms Basin418.same_low
-#print axioms Basin418.fixed_block
-#print axioms Basin418.misses_stripe
-#print axioms Basin418.same_residual
-#print axioms Basin418.mirrored_gap

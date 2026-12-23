@@ -35,6 +35,3 @@ theorem comparador_montagem (q : ℕ × ℕ) (f : List (List (ℕ × Bool))) :
 
 end Fronteira418
 
-#print axioms Fronteira418.comparadorFita_TM2
-#print axioms Fronteira418.decide_codificaSoFormula
-#print axioms Fronteira418.comparador_montagem

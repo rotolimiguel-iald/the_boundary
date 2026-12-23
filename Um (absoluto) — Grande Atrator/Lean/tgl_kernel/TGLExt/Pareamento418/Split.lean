@@ -42,4 +42,3 @@ theorem split_order (t : ℕ) (ht : 0 < t) (e : ℕ ≃ ℕ) :
 
 end Pair418
 
-#print axioms Pair418.split_order

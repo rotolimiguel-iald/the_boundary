@@ -88,6 +88,3 @@ theorem a_casa_fora_do_balde (c : ℕ) :
 
 end ParedeDasMortes418
 
-#print axioms ParedeDasMortes418.os_buracos_cabem
-#print axioms ParedeDasMortes418.a_casa_nao_mora_no_balde_logaritmico
-#print axioms ParedeDasMortes418.a_casa_fora_do_balde

@@ -6,7 +6,7 @@ import TGLExt.SimCompleta
 /-!
 # A máquina do ponto de contradição, na fita
 
-Leitura [ONTO] (operador, 17/12/2026): «Essa máquina existe e foi tipada agora há pouco como ponto de
+Leitura [ONTO]: «Essa máquina existe e foi tipada agora há pouco como ponto de
 contradição, onde a mentira é verdade».
 
 O operador do ponto de contradição é o projetor nos Nomes `E` e o reflexo `R = 1 − 2E`
@@ -98,8 +98,3 @@ end Fita
 
 end TGLExt.AMaquinaDoPontoDeContradicao
 
-#print axioms TGLExt.AMaquinaDoPontoDeContradicao.a_entrada_de_E_na_fita
-#print axioms TGLExt.AMaquinaDoPontoDeContradicao.a_entrada_do_reflexo_na_fita
-#print axioms TGLExt.AMaquinaDoPontoDeContradicao.o_operador_inteiro_e_o_nome
-#print axioms TGLExt.AMaquinaDoPontoDeContradicao.quem_le_menos_de_2n_entradas_nao_decide
-#print axioms TGLExt.AMaquinaDoPontoDeContradicao.o_operador_inteiro_na_fita_e_a_fronteira

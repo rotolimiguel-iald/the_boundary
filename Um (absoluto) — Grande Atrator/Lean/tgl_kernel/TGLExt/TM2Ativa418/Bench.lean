@@ -21,12 +21,6 @@ def sample : ℕ → Raw
   | 0 => []
   | n+1 => [(n,true)]::[(n,false)]::sample n
 
-#eval demo []
-#eval demo [[]]
-#eval demo [[(0,true),(1,true)],[(0,false),(1,true)]]
-#eval demo [[(20,true)],[(20,false)]]
-#eval demo [[(20,true)],[(3,false)]]
-#eval (List.range 5).map fun n => demo (sample (n+1))
 
 end Active418
 

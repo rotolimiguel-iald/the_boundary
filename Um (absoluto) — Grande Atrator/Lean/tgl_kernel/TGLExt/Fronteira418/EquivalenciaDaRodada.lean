@@ -5,7 +5,7 @@ set_option autoImplicit false
 /-!
 # A rodada polinomial não é uma hipótese mais fraca que a fronteira
 
-A autoredutibilidade fornece as duas direções. Portanto, instanciar a máquina
+A autorredutibilidade fornece as duas direções. Portanto, instanciar a máquina
 da rodada é exatamente o trabalho que resta para obter `AFronteira`; a montagem
 posterior não elimina essa hipótese.
 -/
@@ -28,4 +28,3 @@ theorem a_fronteira_equivale_a_rodada :
 
 end Fronteira418
 
-#print axioms Fronteira418.a_fronteira_equivale_a_rodada

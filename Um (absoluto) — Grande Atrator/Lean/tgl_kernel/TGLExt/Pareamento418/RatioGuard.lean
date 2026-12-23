@@ -137,13 +137,3 @@ theorem adaptive_ratio (φ : CNF n) (β : ℝ) (h0 : 0 < β) (h1 : β < 1)
 
 end
 end Pair418
-#print axioms Pair418.ratio_mul
-#print axioms Pair418.ratio_up
-#print axioms Pair418.mass_bound
-#print axioms Pair418.positive_safe
-#print axioms Pair418.negative_safe
-#print axioms Pair418.ratio_correct
-#print axioms Pair418.ratio_deadline
-#print axioms Pair418.ratio_ready
-#print axioms Pair418.last_index_ok
-#print axioms Pair418.adaptive_ratio

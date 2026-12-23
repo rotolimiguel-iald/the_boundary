@@ -439,6 +439,3 @@ noncomputable def listEq_computableInPolyTime :
 
 end Fronteira418
 
-#print axioms Fronteira418.compara_halts
-#print axioms Fronteira418.listEq_execucao
-#print axioms Fronteira418.listEq_computableInPolyTime

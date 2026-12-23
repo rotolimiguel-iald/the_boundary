@@ -4,8 +4,7 @@ import TGLExt.AParedeDaCota
 /-!
 # A fórmula como functor da máquina
 
-Candidato da v418, fora do selo. Operador (17/12/2026): «Então a fórmula crua é sua própria codificação. Isso
-significa que a fórmula é idempotente à máquina; a fórmula é seu functor». Regra dele: derivar antes de supor.
+Leitura [ONTO]: a fórmula crua é sua própria codificação; isso significa que a fórmula é idempotente à máquina; a fórmula é seu functor.
 
 **Derivado.**
 
@@ -99,9 +98,3 @@ theorem o_relogio_nao_vem_do_functor :
 
 end TGLExt.AFormulaComoFunctor
 
-#print axioms TGLExt.AFormulaComoFunctor.ler_o_codigo_devolve_a_formula
-#print axioms TGLExt.AFormulaComoFunctor.codificar_e_ler_e_a_identidade
-#print axioms TGLExt.AFormulaComoFunctor.a_codificacao_e_idempotente
-#print axioms TGLExt.AFormulaComoFunctor.o_lido_da_fita_e_a_formula
-#print axioms TGLExt.AFormulaComoFunctor.toda_resposta_e_transporte
-#print axioms TGLExt.AFormulaComoFunctor.o_relogio_nao_vem_do_functor

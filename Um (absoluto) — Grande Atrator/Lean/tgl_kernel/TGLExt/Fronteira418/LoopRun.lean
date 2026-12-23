@@ -98,4 +98,3 @@ noncomputable def loop_run (M : DecisorCompleto)
 
 end Fronteira418
 
-#print axioms Fronteira418.loop_run

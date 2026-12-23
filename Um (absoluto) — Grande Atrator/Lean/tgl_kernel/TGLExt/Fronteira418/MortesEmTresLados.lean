@@ -39,6 +39,3 @@ theorem a_sombra_nao_permanece_em_tres_lados :
 
 end Fronteira418.MortesEmTresLados
 
-#print axioms Fronteira418.MortesEmTresLados.inicial_tem_ate_tres
-#print axioms Fronteira418.MortesEmTresLados.a_primeira_morte_produz_quatro_lados
-#print axioms Fronteira418.MortesEmTresLados.a_sombra_nao_permanece_em_tres_lados

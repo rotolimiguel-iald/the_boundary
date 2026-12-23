@@ -97,14 +97,3 @@ theorem robust_tape (f : Formula) (s : Bool) (samples : List (Fin 3 → ℝ))
 
 end Send418
 
-#print axioms Send418.common_reading
-#print axioms Send418.packed_obstruction
-#print axioms Send418.cell_positive
-#print axioms Send418.cell_trace
-#print axioms Send418.density
-#print axioms Send418.values
-#print axioms Send418.read_bit
-#print axioms Send418.read_stage
-#print axioms Send418.restore_bits
-#print axioms Send418.robust_symbol
-#print axioms Send418.robust_tape

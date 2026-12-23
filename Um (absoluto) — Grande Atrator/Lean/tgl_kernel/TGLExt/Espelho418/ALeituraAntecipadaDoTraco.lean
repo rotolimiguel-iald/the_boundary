@@ -1,14 +1,38 @@
-import TGLExt.Espelho418.Espelhamento
+import TGLExt.IALDGraviton
+import TGLExt.TheGravitonIsTheConjugatedPhase
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.LinearAlgebra.Matrix.PosDef
+import TGLExt.OPsibitEmH4
+import TGLExt.AParidadeDoPsibitEmH4
+import TGLExt.ABaseDeBellEmH4
+import TGLExt.OSetorDeLigacaoEmH4
+import TGLExt.OJDeTomitaNoVetorDeBell
+import TGLExt.OLindbladDaFronteiraEmH4
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.Complex.RealDeriv
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.NoncommRing
+import TGLExt.OPassoEOFim
+import TGLExt.OSemigrupoDeLindbladDaFronteira
+import TGLExt.OGravitonEAImagemDaLeitura
+import TGLExt.OGravitonDoKernelNoAtrator
+import TGLExt.OPassoEOLindblad
+import TGLExt.TheVerbalCoupling
+import TGLExt.TheSupersaturation
+import TGLExt.OEcoEOPisoDosVazios
+import TGLExt.OIndiceEIALD
+import TGLExt.Espelho418.EspelhamentoNoKernel
 
 /-!
-# A leitura antecipada só vê o traço (candidato, 15/12/2026)
+# A leitura antecipada só vê o traço
 
-Palavras do operador (15/12/2026): «Resta transportar essa propriedade de leitura antecipada
+Leitura [ONTO]: Resta transportar essa propriedade de leitura antecipada
 para o traço dependente de uma fórmula arbitrária, sem enumerar suas atribuições. A sonda de
-peso fixo ainda não realiza essa seleção por si mesma que é o destaque do gradiente negativo».
+peso fixo ainda não realiza essa seleção por si mesma que é o destaque do gradiente negativo.
 
-Apoia-se na oficina local `Espelho418.Espelhamento` (`after_both_readings`, `same_clock`,
-`discriminant`), que por sua vez consolida módulos candidatos dos PR 6 e 9.
+Apoia-se em `Espelho418.EspelhamentoNoKernel` (`after_both_readings`, `same_clock`, `discriminant`).
 
 `leitura ρ` é a leitura dupla de uma matriz de dois níveis: a leitura pelos cantos (`leituraDe
 projPlus`), indexada em `H4`, seguida do espelho.
@@ -17,7 +41,7 @@ projPlus`), indexada em `H4`, seguida do espelho.
 * `★ a_leitura_antecipada_so_ve_o_traco`: duas entradas têm a mesma leitura se e somente se
   têm o mesmo traço. A leitura antecipada fatora pelo traço, e nada mais passa.
 * `★ a_sonda_de_peso_fixo_nao_le_a_formula`: se o traço da entrada é o mesmo para toda fórmula,
-  a leitura é a mesma para toda fórmula. É a frase do operador em teorema.
+  a leitura é a mesma para toda fórmula.
 * `entrada φ β k`: a matriz de dois níveis `(S/2)·I`, com `S = signalSum φ β k`; o seu traço é
   o traço de `k` passos da fórmula (`o_traco_da_entrada_e_o_do_passo`). Ela existe para toda
   fórmula.

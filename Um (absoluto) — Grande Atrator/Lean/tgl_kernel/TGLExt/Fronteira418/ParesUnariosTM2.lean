@@ -500,5 +500,3 @@ def linhaExterna_run (n start p : ℕ) (test : Bool) (output : List UnaryFrameSy
 
 end Fronteira418
 
-#print axioms Fronteira418.paresProgram
-#print axioms Fronteira418.pares_carga_eval

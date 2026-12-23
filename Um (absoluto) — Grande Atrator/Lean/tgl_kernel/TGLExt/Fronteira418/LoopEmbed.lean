@@ -81,6 +81,3 @@ theorem loopMap_halt (R : FinTM2) (γ : Type) (raw scratch : List γ)
 
 end Fronteira418
 
-#print axioms Fronteira418.stepAux_liftLoop
-#print axioms Fronteira418.loopMap_init
-#print axioms Fronteira418.loopMap_halt

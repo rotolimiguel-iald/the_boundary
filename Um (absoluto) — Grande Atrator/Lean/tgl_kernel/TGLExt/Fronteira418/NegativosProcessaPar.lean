@@ -63,4 +63,3 @@ def processaPar_run (r s u v qu qv b : ℕ) (cur : Option NegSym) (test same : B
 
 end Fronteira418
 
-#print axioms Fronteira418.processaPar_run

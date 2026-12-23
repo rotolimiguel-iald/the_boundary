@@ -57,7 +57,3 @@ theorem terminal_partition (F : FormulaCrua) {β δ : ℝ}
 
 end Pair418
 
-#print axioms Pair418.no_change_iff_halt
-#print axioms Pair418.first_no_change
-#print axioms Pair418.tape_partition
-#print axioms Pair418.terminal_partition

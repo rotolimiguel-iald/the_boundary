@@ -202,26 +202,3 @@ theorem residual_not_determined (n : ℕ) :
 
 end Tail418
 
-#print axioms Tail418.add_pad
-#print axioms Tail418.cover_pad
-#print axioms Tail418.stable
-#print axioms Tail418.not_stopped
-#print axioms Tail418.stopped
-#print axioms Tail418.step_zero
-#print axioms Tail418.step_next
-#print axioms Tail418.nodes_size
-#print axioms Tail418.run_depth
-#print axioms Tail418.clocks
-#print axioms Tail418.taut_cost
-#print axioms Tail418.cover_cost
-#print axioms Tail418.opposite_cost
-#print axioms Tail418.costs
-#print axioms Tail418.taut_size
-#print axioms Tail418.opposite_size
-#print axioms Tail418.empty_size
-#print axioms Tail418.cover_size
-#print axioms Tail418.sizes
-#print axioms Tail418.identical_cost
-#print axioms Tail418.spectra
-#print axioms Tail418.constant_spectrum
-#print axioms Tail418.residual_not_determined
