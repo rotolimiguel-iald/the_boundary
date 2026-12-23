@@ -5,7 +5,15 @@ aqui foi selado nem entrou na caixa local. Só caminhos locais mudaram (11 arqui
 o manifesto `MANIFESTO_sha256_bancada_de_derivacao.txt` traz o sha256 lido na pasta e, quando difere, o
 publicado. Os scripts das medidas vieram junto, como registro: rodam na máquina local.
 
-## As quatro pedras de rascunho na fila do canal (entram na próxima caixa, nesta ordem)
+## Seladas na v419
+
+O selo da v419 (main, commit 969ef7a4, 23/12/2026) levou as quatro pedras abaixo ao kernel, com as 306 da
+cadeia de selo (310 da casa ao todo). `OFluxoEOLindblad` e `AFormulaEAParidadeDoPar` entraram com os mesmos
+bytes daqui; `ONomeProprioEAPlacaAjustada` e `OLeitorDoNomeProprio` entraram com o cabeçalho corrigido (a placa
+existe por contagem e o teorema não dá a máquina que a constrói; a redução pelas folhas citada de
+`OProjetorNosNomes.o_posto_e_a_soma_das_folhas`), com os mesmos teoremas. As oficinas compilam a forma selada.
+
+## As quatro pedras de rascunho que estavam na fila do canal
 
 Compiladas pela gerência contra a caixa 24 (rc 0, sem aviso, sem `sorry`, axiomas no trio). Aqui, no
 GitHub: `.github/workflows/oficina_v419_bancada.yml` põe as 306 pedras e as quatro sobre o kernel da

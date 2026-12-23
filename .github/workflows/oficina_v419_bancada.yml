@@ -1,6 +1,6 @@
 # Oficina (staging, fora do selo): as quatro pedras de rascunho da bancada de derivação de 22/12
-# (pre_producao_v419/bancada_de_derivacao), na fila do canal da gerência e ainda fora do kernel
-# compilado. Põe as pedras da v419 (limpas) sobre o kernel da branch, como a caixa, junta as quatro
+# (pre_producao_v419/bancada_de_derivacao). Seladas na v419 (main 969ef7a4): quando o caminho já
+# existe no kernel, compila a forma selada e diz se a da bancada é igual. Põe as pedras da v419 (limpas) sobre o kernel da branch, como a caixa, junta as quatro
 # nos caminhos dos seus imports, compila só elas (e o que importam), recusa aviso do Lean nelas e
 # audita os axiomas de TODA declaração dos quatro módulos: só propext, Classical.choice e Quot.sound.
 # Retirar antes de fundir.
@@ -42,11 +42,15 @@ jobs:
           while IFS='|' read -r src dst; do
             [ -n "$src" ] || continue
             test -f "$B/$src" || { echo "falta $src"; exit 1; }
-            if test -e "$K/$dst"; then echo "VERDICT: FAIL (o caminho $dst já existe no kernel)"; exit 1; fi
             if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$B/$src"; then
               echo "VERDICT: FAIL (fonte $src)"; exit 1
             fi
-            mkdir -p "$(dirname "$K/$dst")"; cp "$B/$src" "$K/$dst"
+            if test -e "$K/$dst"; then
+              # já selada na v419: compila a forma selada e diz se a da bancada é igual
+              if cmp -s "$B/$src" "$K/$dst"; then echo "selada, igual à da bancada: $dst"; else echo "selada, difere da bancada (fica a selada): $dst"; fi
+            else
+              mkdir -p "$(dirname "$K/$dst")"; cp "$B/$src" "$K/$dst"
+            fi
             echo "$dst" | sed 's#\.lean$##; s#/#.#g' >> /tmp/mods.txt
             sha256sum "$B/$src"
           done < /tmp/bancada.txt

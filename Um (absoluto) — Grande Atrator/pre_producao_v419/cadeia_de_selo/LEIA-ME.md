@@ -152,6 +152,12 @@ teorema da versão que cada um repete, e a entrada de `ChainMortesSNaoPolinomial
 As quatro pedras de rascunho da bancada de 22/12, na fila do canal e ainda fora da caixa local, estão em
 `../bancada_de_derivacao/` (ver o LEIA-ME de lá).
 
+## O selo da v419
+
+A main recebeu o selo da v419 em 23/12/2026 (commit 969ef7a4): as 306 limpas desta pasta estão no kernel
+selado com os mesmos bytes (306 de 306), mais as quatro pedras da bancada de derivação. A branch deste PR
+fundiu a base (que já trazia o selo); em conflito ficou a versão selada.
+
 ## O estatuto
 
 `AFronteira` segue [OPEN]: nenhum termo do kernel, das 306 pedras ou das quatro da bancada a habita ou a
