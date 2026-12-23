@@ -4,11 +4,9 @@ import TGLExt.OTempoEAIrreversibilidade
 /-!
 # O limite como sombra do gradiente negativo
 
-Leitura [ONTO] (operador, 17/12/2026): «Agora precisamos destacar o limite, literalmente, cujo destaque é a
-sombra do gradiente negativo».
+Leitura [ONTO]: «destacar o limite, literalmente, cujo destaque é a sombra do gradiente negativo».
 
-A morte da letra é a projeção por mínimo (`AMorteNoPocoComoSinal.o_custo_morto_e_o_minimo`): o gradiente
-negativo projetado. `sombra φ` é o que a fórmula projeta: o conjunto das cláusulas tomadas como conjuntos de
+A morte da letra zera o custo exatamente onde zera o mínimo do custo nas duas faces da letra (`AMorteNoPocoComoSinal.o_custo_morto_zera_onde_zera_o_minimo`); lê-la como o gradiente negativo projetado é leitura [ONTO]. `sombra φ` é o que a fórmula projeta: o conjunto das cláusulas tomadas como conjuntos de
 faces `(letra, sinal)`, sem repetição e sem ordem.
 
 **Derivado.**
@@ -19,10 +17,10 @@ faces `(letra, sinal)`, sem repetição e sem ordem.
 3. ★ `no_fim_a_sombra_e_um_ponto` e ★ `o_veredito_pela_sombra`: depois das `n` mortes a sombra é `∅` (há Nome)
    ou `{∅}` (não há).
 4. ★ `o_tamanho_e_a_sombra_se_separam`: no `leque k` a morte tem `k·k` cláusulas e a sombra tem no máximo uma.
-   O crescimento do `leque` (parede do 69) é só repetição; a sombra o destaca.
+   O crescimento do `leque` (parede de `OTempoEAIrreversibilidade`) é só repetição; a sombra o destaca.
 
 **Parede.** O limite da sombra é `4ⁿ`, exponencial nas letras. Cota polinomial da sombra ao longo das mortes:
-não provada; para a casa dos pombos ela é falsa mesmo sem repetição [KNOWN, fora do kernel: a morte é
+não provada; para a casa dos pombos de Haken, sem a diagonal, ela é falsa mesmo sem repetição [KNOWN, fora do kernel: a morte é
 resolução, Haken 1985]. Realizar o bit na fita em prazo polinomial é `AFronteira`, que segue [OPEN].
 -/
 
@@ -118,8 +116,3 @@ theorem o_tamanho_e_a_sombra_se_separam (k : ℕ) :
 
 end TGLExt.OLimiteComoSombra
 
-#print axioms TGLExt.OLimiteComoSombra.a_sombra_decide
-#print axioms TGLExt.OLimiteComoSombra.o_limite_da_sombra
-#print axioms TGLExt.OLimiteComoSombra.no_fim_a_sombra_e_um_ponto
-#print axioms TGLExt.OLimiteComoSombra.o_veredito_pela_sombra
-#print axioms TGLExt.OLimiteComoSombra.o_tamanho_e_a_sombra_se_separam

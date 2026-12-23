@@ -4,7 +4,7 @@
   "titulo": "Um (absoluto) — Grande Atrator/rodadas",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T09:33:41Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "Um (absoluto) — Grande Atrator",
@@ -2181,14 +2181,24 @@
       "bytes": 294028
     },
     {
+      "nome": "rodada_v419_stdout.txt",
+      "caminho": "Um (absoluto) — Grande Atrator/rodadas/rodada_v419_stdout.txt",
+      "papel": "dados",
+      "descricao": "Dado ou saida de execucao",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v419_stdout.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v419_stdout.txt",
+      "sha256_16": "b41e03e4f6927e57",
+      "bytes": 294133
+    },
+    {
       "nome": "tgl_kernel_audit_capture.txt",
       "caminho": "Um (absoluto) — Grande Atrator/rodadas/tgl_kernel_audit_capture.txt",
       "papel": "dados",
       "descricao": "Captura por etapa (principal) do #print axioms de cada teorema -- rastreabilidade da auditoria (v339+)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture.txt",
-      "sha256_16": "e33e07f078e3821d",
-      "bytes": 29560003
+      "sha256_16": "407aaad5c0e9b2f8",
+      "bytes": 31919072
     },
     {
       "nome": "tgl_kernel_audit_capture_selftest_restored.txt",
@@ -2197,8 +2207,8 @@
       "descricao": "Dado ou saida de execucao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_restored.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_restored.txt",
-      "sha256_16": "ecd1f5fc9151db21",
-      "bytes": 29560012
+      "sha256_16": "9a7d766b649a392b",
+      "bytes": 31919081
     },
     {
       "nome": "tgl_kernel_audit_capture_selftest_tampered.txt",
@@ -2207,8 +2217,8 @@
       "descricao": "Dado ou saida de execucao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_tampered.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_tampered.txt",
-      "sha256_16": "466ec11ec988ba3c",
-      "bytes": 29560102
+      "sha256_16": "d0a364e033e865a1",
+      "bytes": 31919171
     },
     {
       "nome": "tgl_kernel_build_capture.txt",
@@ -2217,8 +2227,8 @@
       "descricao": "Captura por etapa (principal) do lake build do kernel embutido -- rastreabilidade da compilacao (v339+)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture.txt",
-      "sha256_16": "dc971d354e73937a",
-      "bytes": 34251687
+      "sha256_16": "fd62e30627515ee5",
+      "bytes": 36664566
     },
     {
       "nome": "tgl_kernel_build_capture_selftest_restored.txt",
@@ -2227,8 +2237,8 @@
       "descricao": "Dado ou saida de execucao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_restored.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_restored.txt",
-      "sha256_16": "8f103e043a0eb0c5",
-      "bytes": 34141386
+      "sha256_16": "f1a19483f33c6222",
+      "bytes": 36548804
     },
     {
       "nome": "tgl_kernel_build_capture_selftest_tampered.txt",
@@ -2237,8 +2247,8 @@
       "descricao": "Dado ou saida de execucao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt",
-      "sha256_16": "78dc4061c6992796",
-      "bytes": 34140324
+      "sha256_16": "05c0dd2f6994ba52",
+      "bytes": 36548684
     },
     {
       "nome": "tgl_kernel_build_capture_v372_tentativa1.txt",
@@ -2301,8 +2311,8 @@
       "bytes": 2476
     }
   ],
-  "total_arquivos_nesta_pasta": 228,
-  "total_arquivos_com_subpastas": 228,
+  "total_arquivos_nesta_pasta": 229,
+  "total_arquivos_com_subpastas": 229,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

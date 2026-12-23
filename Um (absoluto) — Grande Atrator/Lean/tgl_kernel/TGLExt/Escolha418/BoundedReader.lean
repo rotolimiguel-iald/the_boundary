@@ -1,4 +1,9 @@
-import TGLExt.Escolha418.Reader
+import TGLExt.OFechoDaJanela
+import TGLExt.OTerceiroLadoNaoFecha
+import TGLExt.AFronteiraNaLinguaClassica
+import Mathlib.Tactic
+import TGLExt.AMorteDoNomeEARessurreicaoDaPalavra
+import TGLExt.OLeitorFiel
 import TGLExt.PalavraCNF418.Choice
 
 /-! A bounded-depth derivation in the exact maximum-pivot sucK of the PR.
@@ -161,13 +166,3 @@ theorem width_three_still_silent (σ : Formula → Bits) (t : ℕ) :
 
 end Reader418
 
-#print axioms Reader418.width
-#print axioms Reader418.split_miss
-#print axioms Reader418.without_pivot
-#print axioms Reader418.stripped
-#print axioms Reader418.merge
-#print axioms Reader418.dead_prefix
-#print axioms Reader418.empty_in_depth
-#print axioms Reader418.proposes
-#print axioms Reader418.complete_reader
-#print axioms Reader418.width_three_still_silent

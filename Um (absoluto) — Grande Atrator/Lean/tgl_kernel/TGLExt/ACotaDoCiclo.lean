@@ -4,7 +4,7 @@ import TGLExt.ADuplaLeitura
 /-!
 # A cota do ciclo de leitura
 
-Leitura [ONTO] (operador, 18/12/2026): o ciclo de leitura (ida e volta) reconhece a identidade («mas
+Leitura [ONTO]: o ciclo de leitura (ida e volta) reconhece a identidade («mas
 reconhece duas») e poda o ponto de contradição (leitura pela inversão, gradiente negativo, TETELESTAI);
 com isso o seletor identifica o Nome emergente (betatgl). «A meu ver isso tudo já está tipado, é só cotar».
 
@@ -22,8 +22,7 @@ letra (a outra face é podada), e a fórmula segue com a letra fixada.
    do funcional.
 
 4. ★ `o_espectro_do_gerador`, ★ `a_raiz_e_o_nome`, `ha_raiz_sse_ha_nome`, ★ `o_ciclo_acha_a_raiz`: o Nome é a
-   raiz (valor próprio `0`) do gerador impresso `β·(projetor − 1)`, cujo espectro é `{0, −β}`; o ciclo
-   acha a raiz dentro da mesma cota.
+   raiz (valor próprio `0`) do gerador impresso `β·(projetor − 1)`, cujos valores próprios, os da diagonal [KNOWN], estão em `{0, −β}` (em cada palavra vale `0` ou `−β`, `o_gerador_na_palavra`); com `β ≠ 0`, a raiz está exatamente nos Nomes; o ciclo acha a raiz dentro da mesma cota.
 
 **Parede.** A unidade do funcional é uma aplicação do passo, que soma sobre as `2ⁿ` palavras
 (`OCustoDeUmaAplicacao`). ★ `a_cota_na_fita_e_a_fronteira`: a mesma cota em passos de fita é `AFronteira`,
@@ -90,17 +89,17 @@ theorem a_cota_do_ciclo (φ : CNF n) (β : ℝ) (hb : 0 < β) (h1 : β < 1) :
     (List.finRange n) φ
   rwa [List.length_finRange] at h
 
-/-- As duas leituras (do 75): exatamente uma fecha. -/
+/-- As duas leituras (de `ADuplaLeitura`): exatamente uma fecha. -/
 theorem as_duas_identidades (φ : CNF n) :
     (SAT φ ↔ ADuplaLeitura.ida φ) ∧ (ADuplaLeitura.ida φ ↔ ¬ ADuplaLeitura.volta φ) :=
   ADuplaLeitura.a_dupla_leitura φ
 
 /-! ### O Nome como raiz do gerador
 
-Leitura [ONTO] (operador, 18/12/2026): «O Nome é o espectro do superoperador de Lindblad»; «Fronteira = raiz».
+Leitura [ONTO]: «O Nome é o espectro do superoperador de Lindblad»; «Fronteira = raiz».
 `gerador φ β = β · (projetor − 1)`: a restrição às palavras do gerador impresso selado
 (`AMaquinaEOGeradorImpresso.o_gerador_impresso_e_a_leitura_com_a_taxa`: gerador = betatgl·(leitura − 1)).
-Seu espectro é `{0, −β}`; a raiz (valor `0`) está exatamente nos Nomes. -/
+Os valores da diagonal, que são os seus valores próprios [KNOWN], estão em `{0, −β}`; com `β ≠ 0`, a raiz (valor `0`) está exatamente nos Nomes. -/
 
 /-- O gerador impresso, nas palavras. -/
 noncomputable def gerador (φ : CNF n) (β : ℝ) : Matrix (Assignment n) (Assignment n) ℝ :=
@@ -112,7 +111,7 @@ theorem o_gerador_na_palavra (φ : CNF n) (β : ℝ) (x : Assignment n) :
   rw [Matrix.smul_apply, Matrix.sub_apply, Matrix.diagonal_apply_eq, Matrix.one_apply_eq]
   split_ifs <;> simp
 
-/-- ★ O espectro do gerador é `{0, −β}`. -/
+/-- ★ Em cada palavra o gerador vale `0` ou `−β`; os valores próprios, os da diagonal [KNOWN], estão em `{0, −β}`. -/
 theorem o_espectro_do_gerador (φ : CNF n) (β : ℝ) (x : Assignment n) :
     gerador φ β x x = 0 ∨ gerador φ β x x = -β := by
   rw [o_gerador_na_palavra]
@@ -150,11 +149,3 @@ end Fita
 
 end TGLExt.ACotaDoCiclo
 
-#print axioms TGLExt.ACotaDoCiclo.o_ciclo_acha_o_nome
-#print axioms TGLExt.ACotaDoCiclo.o_reconhecimento_custa
-#print axioms TGLExt.ACotaDoCiclo.a_cota_do_ciclo
-#print axioms TGLExt.ACotaDoCiclo.a_cota_na_fita_e_a_fronteira
-#print axioms TGLExt.ACotaDoCiclo.o_espectro_do_gerador
-#print axioms TGLExt.ACotaDoCiclo.a_raiz_e_o_nome
-#print axioms TGLExt.ACotaDoCiclo.ha_raiz_sse_ha_nome
-#print axioms TGLExt.ACotaDoCiclo.o_ciclo_acha_a_raiz

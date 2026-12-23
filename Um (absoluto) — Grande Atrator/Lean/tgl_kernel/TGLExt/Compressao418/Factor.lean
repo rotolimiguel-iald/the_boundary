@@ -89,9 +89,3 @@ theorem compressed_verdict (f : Formula) (d : ℕ) (a b : Slot f d → ℚ)
 end
 end Residual418
 
-#print axioms Residual418.mask_product
-#print axioms Residual418.row_product
-#print axioms Residual418.slice_product
-#print axioms Residual418.factorization
-#print axioms Residual418.mask_calls
-#print axioms Residual418.compressed_verdict

@@ -159,14 +159,3 @@ theorem poly_if_narrow (f : Formula) (a : Nat)
 
 end Exist418
 
-#print axioms Exist418.uniq_le
-#print axioms Exist418.split_scope
-#print axioms Exist418.rest_sizes
-#print axioms Exist418.step_storage
-#print axioms Exist418.volume_width
-#print axioms Exist418.load_pos
-#print axioms Exist418.pays_volume
-#print axioms Exist418.budget
-#print axioms Exist418.initial_load
-#print axioms Exist418.polynomial_in_volume
-#print axioms Exist418.poly_if_narrow

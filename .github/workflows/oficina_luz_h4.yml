@@ -52,7 +52,7 @@ jobs:
           build-args: ${{ steps.alvos.outputs.alvos }}
           test: false
           lint: false
-      - name: Audit the axioms of every term the modules print
+      - name: Audit the axioms of every theorem of the modules
         shell: bash
         env:
           MODS: ${{ matrix.mods }}
@@ -62,7 +62,7 @@ jobs:
           A=OficinaAuditLuz.lean
           : > "$A"
           for m in $MODS; do echo "import TGLExt.$m" >> "$A"; done
-          for m in $MODS; do grep -h "^#print axioms" "TGLExt/$m.lean" || true; done >> "$A"
+          for m in $MODS; do grep -oE "^(theorem|lemma) [^ ({:]+" "TGLExt/$m.lean" | awk -v m="$m" '{ print "#print axioms TGLExt." m "." $2 }'; done >> "$A"
           N=$(grep -c "^#print axioms" "$A")
           lake env lean "$A" | tee raw.txt
           awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' raw.txt > audit.txt

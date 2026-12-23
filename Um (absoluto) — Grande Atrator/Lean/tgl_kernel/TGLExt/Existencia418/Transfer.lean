@@ -169,20 +169,3 @@ theorem planned_chain (n : Nat) :
 
 end Exist418
 
-#print axioms Exist418.inv_cancel
-#print axioms Exist418.inv_eq
-#print axioms Exist418.inv_contains
-#print axioms Exist418.uniq_map
-#print axioms Exist418.flip_support
-#print axioms Exist418.flip_parts
-#print axioms Exist418.flip_filter
-#print axioms Exist418.flip_boundary
-#print axioms Exist418.flip_estimate
-#print axioms Exist418.flip_input
-#print axioms Exist418.down_as_range
-#print axioms Exist418.ascending
-#print axioms Exist418.active_transfer
-#print axioms Exist418.spent
-#print axioms Exist418.padding
-#print axioms Exist418.padded_transfer
-#print axioms Exist418.planned_chain

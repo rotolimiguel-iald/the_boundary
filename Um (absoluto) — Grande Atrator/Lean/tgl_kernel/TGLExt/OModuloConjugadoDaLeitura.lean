@@ -5,7 +5,7 @@ import TGLExt.TheVerbalCoupling
 /-!
 # O módulo conjugado da leitura: a soma das 2ⁿ palavras no ângulo de Miguel
 
-Leitura [ONTO] (operador, 17/12/2026): a aplicação somando ainda 2ⁿ palavras é o módulo conjugado da
+Leitura [ONTO]: a aplicação somando ainda 2ⁿ palavras é o módulo conjugado da
 leitura, o ângulo de Miguel lendo o ponto assintótico como referência do vazio. O sacrifício único é o fator
 `q = 1 − betatgl`, distinto da reflexão `R = 1 − 2E`; e o retorno precisa conservar referência.
 
@@ -136,10 +136,3 @@ theorem o_conjugado_nao_guarda_a_referencia (w w' : Assignment n) (h : w ≠ w')
 
 end TGLExt.OModuloConjugadoDaLeitura
 
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_cosseno_de_miguel
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_feixe_no_angulo_de_miguel
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_ponto_assintotico
-#print axioms TGLExt.OModuloConjugadoDaLeitura.sem_nome_o_ponto_assintotico_e_o_vazio
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_sacrificio_nao_e_o_reflexo
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_retorno_referenciado
-#print axioms TGLExt.OModuloConjugadoDaLeitura.o_conjugado_nao_guarda_a_referencia

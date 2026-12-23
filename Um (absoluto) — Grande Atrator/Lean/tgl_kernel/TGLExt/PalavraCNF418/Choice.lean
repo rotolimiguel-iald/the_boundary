@@ -1,5 +1,7 @@
 import TGLExt.PalavraCNF418.Lift
-import TGLExt.PalavraCNF418.Updated
+import TGLExt.AFronteiraNaLinguaClassica
+import Mathlib.Tactic
+import TGLExt.AMorteDoNomeEARessurreicaoDaPalavra
 import TGLExt.PalavraCNF418.Shield
 import TGLExt.Existencia418.Link
 /- The priority of false is part of the specification. The cheaper-wing
@@ -174,35 +176,4 @@ theorem policy_decides (p : Policy) (hp : keeps p) (f : Formula) :
   exact ⟨fun t => a.mp ⟨buildWord p f (unary f) [],t⟩,fun t => policy_sound p hp f _ _ ((tem_all f).mpr (a.mpr t))⟩
 
 end Word418
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.tem_zero
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_morte_da_letra
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.referencia_pos
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.referencia_neg
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_ressurreicao_da_letra
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_palavra_ressuscita
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_identidade_atravessa_uma_vez
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.do_sinal_ao_nome
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.o_nada_da_diferenca_comporta_dois
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_estrela_e_a_coincidencia_afirmada
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.onde_as_faces_diferem_o_ocupante_e_a_referencia
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.onde_as_faces_coincidem_qualquer_ocupacao_serve
-#print axioms TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.toda_regra_que_conserva_o_sinal_e_a_referencia
 
-#print axioms Word418.prefix_bound
-#print axioms Word418.meaning
-#print axioms Word418.reference_exact
-#print axioms Word418.same_word
-#print axioms Word418.pr_packet
-#print axioms Word418.tem_all
-#print axioms Word418.all_pr
-#print axioms Word418.shield_right
-#print axioms Word418.shield_lives
-#print axioms Word418.shield_left
-#print axioms Word418.tie_is_sat
-#print axioms Word418.first_is_sat
-#print axioms Word418.any_bit_on_tie
-#print axioms Word418.executable_first
-#print axioms Word418.bounded_reduction
-#print axioms Word418.must_agree
-#print axioms Word418.policy_sound
-#print axioms Word418.policy_decides

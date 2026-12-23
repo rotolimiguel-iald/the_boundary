@@ -171,10 +171,3 @@ theorem reaches_double (w : List Simbolo) :
 
 end Space418
 
-#print axioms Space418.allowance
-#print axioms Space418.total
-#print axioms Space418.active_step
-#print axioms Space418.step
-#print axioms Space418.invariant
-#print axioms Space418.space_bound
-#print axioms Space418.reaches_double

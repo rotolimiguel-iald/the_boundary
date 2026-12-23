@@ -117,19 +117,4 @@ theorem bill_separation (n : Nat) :
     2^n ≤ (2*n+1+5*n*(2*n+n)) + generated (2*n+n) (selectors n) :=
   Nat.le_trans (forced_bill n) (Nat.add_le_add_right (small_source n) _)
 
-#eval (List.range 9).map fun n =>
-  (n,unary (selectors n),(stopAt n n (selectors n)).length,
-    generated (2*n+n) (selectors n),(packet (send (2*n+n) (selectors n))).length)
 end Word418
-#print axioms Word418.outside
-#print axioms Word418.shift_bit
-#print axioms Word418.prefix_projection
-#print axioms Word418.legal_selectors
-#print axioms Word418.sender_lower
-#print axioms Word418.spent
-#print axioms Word418.one_each
-#print axioms Word418.forced_bill
-#print axioms Word418.cost_by_count
-#print axioms Word418.occurrences
-#print axioms Word418.small_source
-#print axioms Word418.bill_separation

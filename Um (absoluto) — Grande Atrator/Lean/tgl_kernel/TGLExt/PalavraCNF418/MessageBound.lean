@@ -65,12 +65,3 @@ theorem existence_is_free {send : Formula → Bits b}
 
 end Reference418
 
-#print axioms Reference418.pr_witness
-#print axioms Reference418.pr_decision
-#print axioms Reference418.same_input_length
-#print axioms Reference418.alphabet_bound
-#print axioms Reference418.exponent_bound
-#print axioms Reference418.short_signal_impossible
-#print axioms Reference418.exact_minimum
-#print axioms Reference418.reference_budget
-#print axioms Reference418.existence_is_free

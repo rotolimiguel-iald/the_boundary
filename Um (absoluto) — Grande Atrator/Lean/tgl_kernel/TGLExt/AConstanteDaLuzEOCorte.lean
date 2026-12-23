@@ -5,11 +5,9 @@ set_option autoImplicit false
 /-!
 # A constante da luz e o corte
 
-Pergunta do operador (19/12/2026, palavras dele): «a constante da luz é o efeito do resíduo da
-codificação de dois bits no espaço h4? o efeito é o corte e sua manifestação é a constante da
-luz?»; «Se eu estiver certo isso liga betatgl diretamente a constante da luz».
+Leitura [ONTO], em pergunta: a constante da luz é o efeito do resíduo da codificação de dois bits no espaço h4? o efeito é o corte e sua manifestação é a constante da luz? Se for, isso liga betatgl diretamente à constante da luz.
 
-O que ele já escreveu (cópias em `v418_luz_h4/fontes`): «c = taxa de recursão» (Tratado,
+As fontes desta leitura, nas obras do autor: «c = taxa de recursão» (Tratado,
 sec. 06); «A constante da luz é o invariante irreversível dentro de betatgl» (reconstrução
 lorentziana condicional); «Tempo = contagem de cortes irreversíveis» e «c está dentro de α, logo
 dentro de betatgl» (A Ponte Einstein Cartan Miguel); «o gráviton é a Constante da Luz…
@@ -50,8 +48,7 @@ do PsiBit em H4 está em `OCorteEmH4EALuz`.
   volta é o mesmo. O corte fixa `v/c`, nunca o número de `c` (que no SI é definição do metro).
 * **A composição sozinha não escolhe a volta** (`a_composicao_nao_escolhe_a_volta`): a leitura
   «de ida», `c·(1 − (1−β)²)/(1 + (1−β)²)`, também compõe como a soma de Einstein, também leva
-  o inteiro em `c`, e difere da de volta. O que escolhe a volta é a leitura do operador «o
-  sinal volta com 1 − betatgl» (16/12): o resíduo é o retorno do eco, não a ida.
+  o inteiro em `c`, e difere da de volta. O que escolhe a volta é a leitura [ONTO] «o sinal volta com 1 − betatgl»: o resíduo é o retorno do eco, não a ida.
 
 ## Leitura [ONTO], não teorema
 
@@ -354,7 +351,7 @@ theorem a_velocidade_do_corte_e_a_tangente_da_rapidez {c β : ℝ} (hc : c ≠ 0
 
 /-! ## 5. betatgl -/
 
-/-- ★★★ betatgl é o corte do retorno da luz na velocidade do corte `v★ = v(betatgl)`. -/
+/-- ★★★ Para todo `betatgl` real em `(0, 1)`, `betatgl` é o corte do retorno da luz na velocidade do corte `v★ = v(betatgl)`. -/
 theorem betatgl_e_o_corte_do_retorno {c betatgl : ℝ} (hc : 0 < c) (hb0 : 0 < betatgl)
     (hb1 : betatgl < 1) :
     retornoDoEco c (velocidadeDoCorte c betatgl) = 1 - betatgl
@@ -373,7 +370,7 @@ theorem betatgl_e_o_corte_do_retorno {c betatgl : ℝ} (hc : 0 < c) (hb0 : 0 < b
 noncomputable def acoplamentoPelaLuz (q ε hbar c : ℝ) : ℝ :=
   q ^ 2 / (4 * Real.pi * ε * hbar * c) * Real.exp (1 / 2)
 
-/-- ★ A luz está dentro de betatgl (texto do operador): pela definição de α, `betatgl·c`
+/-- ★ A luz está dentro de betatgl: pela definição de α, `betatgl·c`
     não depende de `c`. -/
 theorem a_luz_esta_dentro_de_betatgl {q ε hbar : ℝ} (hε : ε ≠ 0) (hh : hbar ≠ 0) {c c' : ℝ}
     (hc : c ≠ 0) (hc' : c' ≠ 0) :
@@ -460,37 +457,3 @@ theorem a_composicao_nao_escolhe_a_volta {c : ℝ} (hc : c ≠ 0) :
 
 end TGLExt.AConstanteDaLuzEOCorte
 
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_residuo_multiplica
-#print axioms TGLExt.AConstanteDaLuzEOCorte.somaDoCorte_comm
-#print axioms TGLExt.AConstanteDaLuzEOCorte.somaDoCorte_assoc
-#print axioms TGLExt.AConstanteDaLuzEOCorte.somaDoCorte_zero
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_inteiro_absorve
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_inteiro_e_o_unico_que_absorve
-#print axioms TGLExt.AConstanteDaLuzEOCorte.corteRepetido_zero
-#print axioms TGLExt.AConstanteDaLuzEOCorte.corteRepetido_succ
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_inteiro_nao_se_alcanca
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_luz_absorve
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_retorno_e_o_que_o_corte_deixa
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_velocidade_do_corte_desfaz_o_corte
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_corte_desfaz_a_velocidade_do_corte
-#print axioms TGLExt.AConstanteDaLuzEOCorte.c_mais_a_velocidade_do_corte
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_retorno_do_eco_e_o_residuo
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_retorno_determina_a_velocidade
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_corte_compoe_como_a_soma_de_einstein
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_inteiro_vai_na_luz
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_velocidade_do_corte_fica_abaixo_da_luz
-#print axioms TGLExt.AConstanteDaLuzEOCorte.nenhum_numero_finito_de_cortes_chega_a_luz
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_luz_e_o_limite_dos_cortes
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_luz_e_propria_do_impulso
-#print axioms TGLExt.AConstanteDaLuzEOCorte.so_a_luz_e_propria_do_impulso
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_retorno_do_eco_e_ida_e_volta
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_rapidez_soma
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_rapidez_conta_os_cortes
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_velocidade_do_corte_e_a_tangente_da_rapidez
-#print axioms TGLExt.AConstanteDaLuzEOCorte.betatgl_e_o_corte_do_retorno
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_luz_esta_dentro_de_betatgl
-#print axioms TGLExt.AConstanteDaLuzEOCorte.mudar_a_unidade_e_escalar
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_valor_de_c_nao_sai_do_corte
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_ida_e_o_corte_dobrado
-#print axioms TGLExt.AConstanteDaLuzEOCorte.o_corte_dobrado_fica_abaixo_do_inteiro
-#print axioms TGLExt.AConstanteDaLuzEOCorte.a_composicao_nao_escolhe_a_volta

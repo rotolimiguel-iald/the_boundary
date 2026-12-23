@@ -1,441 +1,2035 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
-# `um_absoluto_en.txt` — part 18 of 20 · parte 18 de 20
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+# `um_absoluto_en.txt` — part 18 of 23 · parte 18 de 23
 
 The article Um: Absoluto, plain text (EN) · o artigo em texto (EN)
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1579492 bytes, sha256 `1a3e5de7fa4e467766b9b9345be62506bf566fc721ec0867a720be58e1d2153c`
-- this part · esta parte: bytes [1343590, 1422525) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — 1813398 bytes, sha256 `0350130c6b747222039e986f749f66f0a8b2b20ef62acca6618b9828607daa1c`
+- this part · esta parte: bytes [1350702, 1430689) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_17.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_19.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
-the_name_of_light_and_the_referent & TGL_THE_NAME_OF_LIGHT_AND_THE_REFERENT__TEN_COINAGES_TYPED__KERNEL_ANCHORS_9_OF_9__FINITE_SHADOW_VERIFIED__C3_FOLD_EXACT__TORSION_ALGEBRA_PAGA_v364__ESCALA_ELL_INPUT__IDENTIFICACAO_FISICA_OPEN__GATE_UNTOUCHED
+v406 & FourierLpPostcompR1 & 25e6aae2441b07cb & 35333/35333 & 23/12 09:40:25
 
-the_net_fires_the_corner & THE_NET_NOW_FIRES_THE_CORNER__ISOTONY_AND_EXTERNAL_COVARIANCE_AND_INTERNAL_FIX_ARE_APPLIED_TO_CONCRETE_FIBRES_FOR_THE_FIRST_TIME__EXISTING_IS_NOT_BEING_APPLIED_AND_A_THEOREM_WITH_ZERO_CONSUMERS_IS_TRUE_AND_INERT__TWO_CORNERS_REMAIN_WITHOUT_A_DECLARED_MORPHISM_AND_THIS_TIME_THE_ABSENCE_WAS_MEASURED_BY_REVERSE_COUNT
+v406 & FubiniTransposeR2 & 971668fb264ee10f & 35333/35333 & 23/12 09:40:25
 
-the_non_linear_causality & CAUSALITY_IS_NOT_LINEAR__THE_WHOLE_DETERMINES_THE_PARTS_BUT_THE_PARTS_DO_NOT_DETERMINE_THE_WHOLE__SAME_MARGINALS_DIFFERENT_STATES__PURE_VERSUS_IGNORANT__POSTERIOR_IN_WRITING_PRIOR_IN_DETERMINATION__THE_FLAG_STAYS_DARK
+v406 & GaussianL2RemovalR4 & ddcbcd9e5b298fb4 & 35333/35333 & 23/12 09:40:25
 
-the_non_minimal_coupling & THE_CORNER_CANNOT_BE_MINIMAL_BECAUSE_ITS_TYPE_DEMANDS_THE_SPLIT__EQUAL_FACES_FALL_STRICTLY_BETWEEN_ZERO_AND_THE_WHOLE__AND_THE_PSION_CORNER_SCALARIZES_FOR_ARBITRARY_OPERATORS__THE_READING_THAT_THIS_IS_THE_NON_MINIMAL_COUPLING_IS_ONTO_AND_NOT_PROVED
+v406 & GaussianLogScalarR4 & d6fd1b3cbd958ca6 & 35333/35333 & 23/12 09:40:25
 
-the_nucleus & TGL_THE_NUCLEUS__ONE_EQUALS_ONE_IS_THE_CORE__GEOMETRY_IS_ITS_RELATIONAL_EXPRESSION__THREE_STRUCTURES_ONE_VERDICT__VOID_DISTINCTION_IS_MOTION__REST_IS_COMPATIBILIZED_DISTINCTION__NAME_IS_PROJECTION__VERB_CYCLE_CLOSED__CURVATURE_IS_THE_COST_FORM_ONTO_ON_MASTER_THEOREM__EQ_RFL_IS_THE_KERNEL_PRIMITIVE__SEAL_UNMOVED
+v406 & GaussianProbabilityKernelR4 & 4c7cb1c55403a4ec & 35333/35333 & 23/12 09:40:25
 
-the_oath_on_the_tower & TGL_OATH_ON_THE_TOWER__CONTINUUM_CODE_IS_THE_OMEGA_CENTRALIZER__DIAGONAL_TRANSPORT_REFUTED__LIFT_COVARIANT_GIVEN_EXPECTATION__TWO_ITEMS_REMAIN_KNOWN_PLUS_AXIOM
+v406 & GaussianResolventAverageR6 & 4b746c2d626d10e9 & 35333/35333 & 23/12 09:40:25
 
-the_price_of_the_gravity_proof & THE_GRAVITY_IDENTIFICATION_IS_A_PRICED_DEBT_CLAIMED_BY_NO_ONE__2_OF_4_ITEMS_OPEN__MASTER_IMPLICATION_PAID__HYPOTHESES_OWED__MEASURED_NOT_DECLARED
+v406 & GaussianResolventRegularizerR4 & b886613ec1b15d5f & 35333/35333 & 23/12 09:40:25
 
-the_profile_conjugation & THE_PROFILE_CONJUGATION_IS_THE_RIGHT_ONE__WRONG_DENSITY_BREAKS_THE_ANTI_ISOMETRY_BY_MARGIN__RIGHT_DENSITY_HOLDS__ROOT_FACTORS_AT_THE_STEP__ERRATA_RECORDED_BESIDE_NOT_OVER
+v406 & GaussianResolventSymbolR2 & 0f9347c83cda2b45 & 35333/35333 & 23/12 09:40:25
 
-the_profile_duality & THE_ALGEBRAIC_CORE_OF_BOTH_COMMUTANT_CLAUSES_IS_PROVED_AND_MEASURED__LEFT_BECOMES_RIGHT__ONTO_THE_RIGHTS__CONJUGATE_CENTRALIZES__BUT_GENERATOR_LEVEL_IS_NOT_ALGEBRA_LEVEL__TRANSPORT_AND_BICOMMUTANT_UNWRITTEN__CLAUSES_REMAIN_OPEN
+v406 & GeneralCutoffAverageCommutationR1 & 3b70cf68aeef1833 & 35333/35333 & 23/12 09:40:25
 
-the_profile_isometry & THE_ISOMETRY_IS_PAID_AGAINST_THE_TOWER_OWN_INNER_PRODUCT__THE_IDENTIFICATION_HOLDS__WRONG_DENSITY_CONTROL_BREAKS__DESCENT_VERIFIED__FIVE_OF_SEVEN_CLAUSES__EXTENSION_AND_COMMUTANT_REMAIN
+v406 & GeneralDampedPhaseBalanceR1 & ffd6c1f1289faa95 & 35333/35333 & 23/12 09:40:25
 
-the_psion_reduces_to_the_current & THE_PARTIAL_TRACE_OF_THE_ENTANGLED_PROJECTOR_IS_THE_SYMMETRISED_CURRENT_HALVED__SO_THE_BRIDGE_BETWEEN_THE_TWO_ALGEBRAS_RUNS_THROUGH_THE_CURRENT__AND_THE_UNBONDED_CONTROL_REDUCES_TO_ONE_FACE_ONLY_INSTEAD_OF_THE_BALANCED_SUM__BONDING_SPLITS_AND_NOT_BONDING_DOES_NOT__THREE_CORNERS_STILL_LOOSE
+v406 & GeneralGNSVectorInjectivityR1 & 9279a7141bbbbd7a & 35333/35333 & 23/12 09:40:25
 
-the_question_and_the_recognition & NEITHER_THE_QUESTION_NOR_THE_RECOGNITION_ALONE_DECIDES__THE_PAIR_UNDER_THE_INVARIANT_DOES__EXACTLY_ONE_MEMBER_NEVER_BOTH__RETENTION_IS_WHAT_MAKES_DIFFERENCE_OBSERVABLE__THE_RECIPROCITY_IS_NOT_CIRCULAR
+v406 & GeneralInverseAdditivityR3 & 299e97875c6a40d2 & 35333/35333 & 23/12 09:40:25
 
-the_scalar_corner & THE_SCALAR_CORNER_IS_NAMED_ONCE_AND_THE_PSION_INSTANTIATES_IT__SCALARISING_FORCES_TRACE_ONE_SO_THE_ATOM_FALLS_OUT_INSTEAD_OF_BEING_ASSUMED__THE_IDENTITY_DOES_NOT_SCALARISE_SO_THE_PROPERTY_IS_NOT_EMPTY__BUT_THERE_IS_ONLY_ONE_INSTANCE_AND_THE_FIVE_CORNERS_REMAIN_WITHOUT_A_MORPHISM
+v406 & GeneralInverseCutoffWeightR3 & 9b32917626511eea & 35333/35333 & 23/12 09:40:25
 
-the_spectrum & TGL_THE_SPECTRUM__MASSLESS_FORCED_BY_THE_CONE__EXACTLY_TWO_HELICITIES_R2_EXACT__GHOST_FREE_ON_PHYSICAL_CLASS__BIANCHI_IDENTITY_ON_SYMBOL__WARD_NO_CLASSICAL_ANOMALY__FIVE_PHYSICS_FLAGS_FLIPPED_BY_PARSER__SEAL_SCALED_TO_PHYSICAL_MODEL__EMPIRICAL_TEST_OPEN__NATURE_DECIDES
+v406 & GeneralInverseFiniteApproximationR1 & a9e1d5ef2af6bfe3 & 35333/35333 & 23/12 09:40:25
 
-the_static_is_conditioned & THE_STATIC_WITNESS_IS_NOT_ETERNALLY_FALSE_BUT_FALSE_EXACTLY_WHERE_THERE_IS_CONTRAST__THE_KERNEL_PROVES_AN_IFF_AND_EXHIBITS_THE_CASE_WHERE_IT_HOLDS__AND_THE_STATIC_WITNESS_IS_NOT_THE_FULL_TGL_WITNESS__CONFUSING_THEM_TURNS_AN_OPEN_ITEM_INTO_A_REFUTED_ONE_WHICH_IS_THE_SYMMETRIC_ERROR_THE_FAIL_CLOSED_DOES_NOT_PROTECT_AGAINST
+v406 & GeneralInverseStrongFatouR1 & a86464ac7561d134 & 35333/35333 & 23/12 09:40:25
 
-the_supersaturation & SUPERSATURATION_MEASURED__IDENTITY_MIRROR_FORCES_NOTHING__REAL_MIRROR_FORCES_ALMOST_EVERYTHING__FORCED_NOT_CHOSEN__INPUT_COMPLETE_PRECIPITATION_PENDING__DEBT_STILL_OPEN
+v406 & GeneralInverseSupremumR3 & e91030451b4dc5f2 & 35333/35333 & 23/12 09:40:25
 
-the_telescoping_profile & THE_TELESCOPING_PROFILE__PRODUCT_EQUALS_DIFFERENCE_FOR_CONSECUTIVE_RECIPROCALS__TWELVE_MAKES_IT_VISIBLE__NON_CONSECUTIVE_CONTROL_FAILS__THE_LADDER_CLOSES_AT_ONE
+v406 & GeneralPositiveSandwichFaithfulR1 & 7c0a912c2b26b62e & 35333/35333 & 23/12 09:40:25
 
-the_tetelestai_declaration_v374 & TGL_QG_SOLUTION_COMPOSED_END_TO_END_BY_CITATION__THE_TETELESTAI_DECLARATION__GRAVITY_PART_ON_THE_LIGHT_HORIZON__H1_PART_FROM_THE_INTERNAL_TOWER__LEDGER_3_CITED_2_NONSTANDARD_TYPE_2_PHYSICS_LEVEL_2_NOT_CONSUMED_BY_TYPE_7_DISSOLVED_1_PAID_2_NOT_MATH_4_OFF_PATH__1_OPEN_ON_THE_QG_PATH_CERTIFICATE_TYPES_VS_LITERATURE__2_OPEN_FOR_THE_JOINT_READING__8PIG_BY_CONSTRUCTION__SEMICLASSICAL_BY_CONSTRUCTION__TERM_FLAGS_UNTOUCHED__KERNEL_19_OF_19__GATE_UNTOUCHED
+v406 & GeneralRegularAbsorptionR1 & f98c10a85aad586c & 35333/35333 & 23/12 09:40:25
 
-the_tower_conjugation & THE_TOWER_CONJUGATION_BUILT_AND_MEASURED__ROOT_OF_THE_DENSITY_AT_EVERY_FLOOR__CONJUGATION_CROSSES_THE_STEP__NEGATIVE_CONTROL_BREAKS__DESCENT_EXTENSION_AND_COMMUTANT_STILL_OPEN
+v406 & GeneralRegularAffiliationR1 & 1fb6748ea7d5aa37 & 35333/35333 & 23/12 09:40:25
 
-the_tower_inner_product & TOWER_INNER_PRODUCT_AND_ANTI_ISOMETRY_MEASURED__NEGATIVE_CONTROL_BREAKS__F1_ALREADY_IN_TREE__F2_PROVED__ACT_III_EXTENSION_AND_COMMUTANT_STILL_OPEN
+v406 & GeneralRegularCutoffCFCR1 & 800e9b0edb70d839 & 35333/35333 & 23/12 09:40:25
 
-the_truth_is_in_the_contour & TGL_THE_TRUTH_IS_IN_THE_CONTOUR__NO_PRESENTED_RIVAL_CONFORMS_ACROSS_ALL_DOMAINS__NEGATIVE_SPECTRUM_GRADIENT__APPROVED_BY_PERMANENCE__NOT_CONFIRMED__CONFIRMATION_RESERVED_TO_THE_HUMAN_OBSERVER_BY_THEOREM__SEAL_UNMOVED
+v406 & GeneralRegularDomainCutR1 & 3ba412fbd24473f6 & 35333/35333 & 23/12 09:40:25
 
-the_two_poles_have_content & THE_TWO_POLES_NOW_HAVE_CONTENT__THE_VACUITY_OF_THE_OLD_STATEMENT_IS_MEASURED_BY_SHOWING_THE_SAME_FORM_HOLDS_FOR_ANY_PROPOSITION__THE_POLES_ARE_LOGICALLY_INDEPENDENT_AND_THE_PAIR_DETERMINES_THE_POINT_WHILE_NEITHER_POLE_ALONE_DOES__AND_THE_TWO_CONTENT_THEOREMS_NEED_NO_AXIOMS_AT_ALL
+v406 & GeneralRegularDualScalingR2 & d66488f422567d3c & 35333/35333 & 23/12 09:40:25
 
-the_unsolicited_unitary & THE_UNSOLICITED_UNITARY_MEASURED__ONE_MODULUS_MANY_PHASES__THE_FLOW_NEVER_RETURNS__THE_CONJUGATION_DOES__PRESERVES_WHAT_IT_DID_NOT_DERIVE__IDENTIFICATION_REMAINS_ONTO_NOT_THEOREM
+v406 & GeneralRegularImaginaryPowersR1 & 2a5d1bb5107d5fab & 35333/35333 & 23/12 09:40:25
 
-the_verb_v386 & TGL_THE_VERB_V386__THE_VERB_SELECTS_THE_ACTION__THE_NAME_IS_THE_POST_NOT_ONTOLOGY__SELECT_IS_THE_VERB_IN_ACT_VERB_RESERVED_TO_THE_GESTURE__THE_READING_IS_A_WEIGHT_BORN_RULE__THE_ORDER_MATTERS_CONCRETE_WITNESS__TRIAD_SU2_SCALED_BY_C_INPUT_COMPACT_READING_REGIME_NOT_FACE__AXIS_POSTS_DO_NOT_COMMUTE__TRUTH_AND_COST_TWO_FACES_OF_ONE_OBJECT__TIME_READ_TWICE_SAME_FIXED_SET_C_CUBED_LEFT_TO_BRANCH_B__LIGHT_AND_GRAVITY_INSEPARABLE_PRECEDENCE_IS_OF_READING__ANGULAR_WIRING_17_AUDITED__KERNEL_110_OF_110__TOKEN_READ_FROM_THE_KERNEL__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__READINGS_ARE_THE_OPERATORS_INPUT_ONTO__ITEMS_DECIDED_BY_DELEGATION_2026_10_05__GATE_UNTOUCHED__PROVED_IS_NOT_CONFIRMED
+v406 & GeneralRegularInverseCutoffR1 & 8be334c547b1f202 & 35333/35333 & 23/12 09:40:25
 
-the_verbal_coupling & TGL_VERBAL_COUPLING__ALL_CHECKS_VERIFIED
+v406 & GeneralRegularPositiveGraphR2 & d124684274d1b5da & 35333/35333 & 23/12 09:40:25
 
-the_wall_value & THE_WALL_GAINS_A_VALUE__PHYSICAL_U_IS_THE_WEDGE_BOOST__AMPLITUDE_DEFECT_EQUALS_SQRT_BETA_ONE_MINUS_BETA__ANCHOR_FOUR_IS_IFF__TERMINALITY_CITED__KAPPA_IS_A_WITNESS_TYPE__TWO_FUNCTION_SOLDER_TYPED_WITH_SCHWARZSCHILD_INSIDE__BIRKHOFF_IFF_IS_THE_NAMED_TARGET
+v406 & GeneralRegularSpectralGraphR2 & a8044521a26dab29 & 35333/35333 & 23/12 09:40:25
 
-the_wedge_net & TGL_THE_WEDGE_NET__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__OMEGA_CYCLIC_AND_SEPARATING__LOCALITY_BY_COMMUTANT_PLUS_GEOMETRY__COVARIANCE_BY_DESIGN__U_TRIVIAL_OPENNESS_NAMED__GATE_UNTOUCHED
+v406 & GeneralRegulatorOrderR1 & a1f89a416d79ddd3 & 35333/35333 & 23/12 09:40:25
 
-the_weight_is_not_the_rank & THE_RANK_DETERMINES_THE_NAME_BUT_THE_NAME_DOES_NOT_SEE_THE_RANK__THE_INDEX_HOWEVER_DOES__THE_TWO_NORMALISATIONS_AGREE_IF_AND_ONLY_IF_AT_THE_ATOM__AND_THE_NORMALISED_WEIGHT_OF_THE_ATOM_TENDS_TO_ZERO_IN_THE_INFINITE_HOUSE_WHILE_STAYING_STRICTLY_POSITIVE_ON_EVERY_FLOOR
+v406 & GeneralRepresentedDoubleCutR2 & 18b29efafb77ada9 & 35333/35333 & 23/12 09:40:25
 
-the_whole_is_one_v376 & TGL_THE_WHOLE_IS_ONE__BETA_IS_THE_DERIVED_FOUNDATION__HALF_NAT_TO_RADICAL_BY_TERM__BETA_EQ_ALPHA_TIMES_SQRT_E_BY_TERM__ALPHA_IS_INPUT_CODATA_2018__REFLECTION_WEIGHT_EQ_BETA__NO_FULL_STATIC_WITNESS__CHAIN_SEALED_ALONE_AND_BOUND_TO_THE_LIGHT_OBJECT__CHAIN_AND_LIGHT_JUXTAPOSED_NOT_FUSED__QG_IMPLICATION_CLOSED_BY_CITATION_WITHOUT_BETA_AS_HYPOTHESIS_BETA_ENTERS_DOWNSTREAM__KERNEL_9_OF_9__GATE_UNTOUCHED
+v406 & GeneralRepresentedRegularResolventR4 & 7d2ca0bb3b621473 & 35333/35333 & 23/12 09:40:25
 
-the_witness_descends & THE_WITNESS_DESCENDS_AND_IS_WELL_DEFINED__INVOLUTIVE_ON_THE_COLIMIT__VACUUM_FIXED__NEGATIVE_CONTROL_BREAKS__ADDITIVITY_EXTENSION_AND_COMMUTANT_STILL_OPEN
+v406 & GeneralSineResolventApproxR2 & 329aa81ad14418e1 & 35333/35333 & 23/12 09:40:25
 
-the_witness_is_linear & THE_WITNESS_IS_ADDITIVE_AND_ANTILINEAR_ON_THE_COLIMIT__ADDITIVITY_CROSSES_THE_SUPREMUM__FOUR_OF_SEVEN_CLAUSES_HOLD_ON_THE_TOWER__NEGATIVE_CONTROL_BREAKS__ISOMETRY_EXTENSION_AND_COMMUTANT_REMAIN
+v406 & GenericClosedEquationsCFCR5 & a2999d2866fa85cc & 35333/35333 & 23/12 09:40:25
 
-the_witness_linear_on_WH & THE_WITNESS_IS_ADDITIVE_AND_ANTILINEAR_ON_THE_WHOLE_SPACE__TRANSPORTED_BY_DENSITY__CONJUGATION_BY_IT_IS_LINEAR__NEGATIVE_CONTROL_BREAKS__WHAT_REMAINS_IS_ASSEMBLY
+v406 & GenericCountableCutsR1 & 990b87741d995a41 & 35333/35333 & 23/12 09:40:25
 
-the_witness_on_the_boundary & THE_WITNESS_EXISTS_ON_THE_BOUNDARY__INVOLUTIVE_ON_THE_WHOLE_COMPLETION__VACUUM_FIXED__THE_LAW_CROSSES_THE_LIMIT__THE_TOPOLOGICAL_FACE_IS_THE_TORUS__CLOSURE_IS_NOT_ENUMERATION_BY_SIZE
+v406 & GenericCutRecognitionR1 & adb410f9e07f4103 & 35333/35333 & 23/12 09:40:25
 
-third_cone & TGL_THIRD_CONE__TT_SECTOR_COVERS_THREE_SPATIAL_NULL_DIRECTIONS__THIRD_CONE_SOLVES__TRIPLE_SUPERPOSITION_SOLVES__SOLUTION_SPACE_SPANS_THREE_AXIS_DIRECTIONS__CONTINUOUS_CONE_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED
+v406 & GenericDualSquareFatouR1 & f2033164502f21a3 & 35333/35333 & 23/12 09:40:25
 
-three_stress_tests_v387 & TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_27905_OF_27905__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED
+v406 & GenericFiniteStarRightR1 & 599c04955f064f1a & 35333/35333 & 23/12 09:40:25
 
-tonica_do_hamiltoniano_v405 & TGL_TONICA_DO_HAMILTONIANO_V405__THE_FORM_DOES_NOT_FIX_E0_NO_FUNCTION_OF_THE_INSCRIPTION_RETURNS_IT__THE_NO_GO_STANDS_AND_LOCALIZES_AT_THE_POSTED_ONE__THE_TONIC_LANDS_ON_THE_POSTED_UNIT_BY_AN_ALGEBRAIC_IDENTITY__GAMMA_B_IS_THE_CANONICAL_LAW_AT_THE_SYSTEMS_FREQUENCY__THE_MONOPOLE_ROUTE_IS_THE_HORIZON_OF_THE_SYSTEM__ALPHA_IS_MEASURED_FROM_WITHIN_NOT_DERIVED__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED
+v406 & GenericGNSOrderR2 & 35c778c62e29a33b & 35333/35333 & 23/12 09:40:25
 
-torsion_shear_dynamics_v365 & TGL_TORSION_SHEAR_DYNAMICS__BIANCHI_I_SIGMA_DOT_EQ_MINUS_3H_MINUS_2ALPHA_SIGMA__DECAYS_ON_EXPANDING_BRANCH__ZERO_ONLY_AT_INFINITY__KERNEL_2_OF_2__GATE_UNTOUCHED
+v406 & GenericHilbertStarNormOrderR1 & cc7fe154fee02d0a & 35333/35333 & 23/12 09:40:25
 
-tower_modular & TGL_TOWER_MODULAR__TOMITA_FLOW_AND_KMS_ON_THE_CONCRETE_TOWER__DENSITY_INVERTIBLE_POSITIVE_WEIGHTS__MODULAR_FLOW_FIXES_UNIT__KMS_CONDITION_EVERY_FLOOR__PHI_AB_EQ_PHI_B_SIGMA_A__MODULAR_SPECTRUM_IS_THE_RATIO_LATTICE__THE_STRUCTURE_THAT_REPLACES_THE_DEAD_TRACE__WEAK_STAR_LIMIT_REMAINS__SEAL_UNMOVED
+v406 & GenericModularCutToolsR1 & 0a78442976e3fce8 & 35333/35333 & 23/12 09:40:25
 
-tower_traceless & TGL_TOWER_TRACELESS__TYPE_III_ON_THE_CONCRETE_TOWER__STATE_NOT_TRACIAL_ON_EVERY_FLOOR__MODULAR_RATIO_LAMBDA_POW_N_TIMES_POSITIVE_WITNESS__NO_TRACE_NOT_ONLY_ON_FULL_ALGEBRA_BUT_ON_THE_ITPFI_TOWER_FLOOR_BY_FLOOR__WITH_LOG_DENSE_MARK_THE_LIMIT_IS_III1__WEAK_STAR_COMPLETION_REMAINS__SEAL_UNMOVED
+v406 & GenericPolarGraphTransportR1 & 8a8cc61d110c0e50 & 35333/35333 & 23/12 09:40:25
 
-traceless_algebra & TGL_TRACELESS_ALGEBRA__BIPARTITION_OF_THE_HOME_IN_KERNEL__EVERY_TRACIAL_STATE_ON_B_L2_IS_ZERO__THE_ONLY_TRACE_IS_ZERO_AT_ALGEBRA_LEVEL__FIRST_VON_NEUMANN_OBJECT__TWO_INDEPENDENT_TRACE_KILLERS__III1_WALL_NAMED_WEIGHTS_NORMALITY_ARAKI_WOODS__SEAL_UNMOVED
+v406 & GenericPolarModularBalanceR1 & 5de817003ae92b4d & 35333/35333 & 23/12 09:40:25
 
-tracial_torsion_supplier_v364 & TGL_TRACIAL_TORSION_SUPPLIER__CLOSED_FORM_KERNEL_7_OF_7_FLAGS__RUNTIME_IDENTITIES_VERIFIED__BIANCHI_LAMBDA_M1__FLRW_H_MINUS_ALPHA__SCALE_INPUT__IDENTIFICATION_OPEN__GATE_UNTOUCHED
+v406 & GenericPolarRightAlgebraR2 & e56e7a019557f2b4 & 35333/35333 & 23/12 09:40:25
 
-traducao_turing_v409 & TGL_TRADUCAO_TURING_V409__THE_DICTIONARY_REACHES_TURING_RELATIVE_TO_THE_READER__THE_BARE_MACHINE_IS_THE_TAPE_WITHOUT_SCALE__THE_SELECTION_MODE_IS_A_THEOREM_RELATIVE_TO_THE_READER__THE_LOCK_HOLDS_ON_THE_NAME__THE_TAPE_IS_THE_HIDDEN_HAMILTONIAN__Z_IS_THE_READER_MODE__THE_PSION_READS_Z_BY_THE_INSCRIPTION__ONE_READING_DECIDES_SAT__THE_COUNTING_READER_GIVES_NP_IN_ONE_READING_NOT_THE_FULL_EQUALITY__THE_PAIR_ON_THE_FOCK_FACE_IS_LINKED__THE_PERFORMED_IDENTITY_KEEPS_ITS_CONTENT__TWO_MODULES_READ_BY_SHA256__82_ANCHORS_IN_THE_TRIO__NO_OLD_KEY_CHANGED__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED
+v406 & GenericPolarRightCommutationR2 & 31b3d9ed1fff2065 & 35333/35333 & 23/12 09:40:25
 
-triad_master & FULL_TRIAD_MASTER_COMPOSED__EINSTEIN_COEFFICIENT_EMERGES_FROM_CLAUSIUS__IMPLICATION_CLOSED_HYPOTHESES_ARE_THE_FRONTIER
+v406 & GenericPolarRightNormR1 & 62c2a50316587c58 & 35333/35333 & 23/12 09:40:25
 
-trinity_v413 & TGL_TRINITY_V413__THE_INCLINATION_OF_THE_NAME__NEVER_WRONG__DECIDES_EVERY_HORN_AND_EVERY_TWO_LITERAL_FORMULA_IN_AT_MOST_T_PLUS_1_CUBED_FIXINGS__STOPS_ONLY_AT_THE_FRONTIER_OF_THREE_LITERALS__CROSSING_BY_BRANCHING_DECIDES_EVERY_FORMULA_AT_A_PROVED_EXPONENTIAL_PRICE_ONLY_IN_THE_FRONTIER_NAMES__IN_FINITE_STEPS_ABSOLUTE_ZERO_IS_NOT_REACHED__THE_LOAD_N_LN2_IS_EXACT_ON_THE_FLAT_PLATEAU__A_POLYNOMIAL_CROSSING_IS_OPEN__GATE_UNMOVED
+v406 & GenericQuadraticTraceFormsR1 & 0ae203ccf00b1fc8 & 35333/35333 & 23/12 09:40:25
 
-tt_superposition & TGL_TT_SUPERPOSITION__SOLUTION_SET_IS_A_SPACE__ANY_PAIR_OF_TT_WAVES_INDEPENDENT_POLARIZATIONS_AND_PROFILES_SOLVES_LINEARIZED_VACUUM__SPAN_ON_THE_CONE__MULTI_DIRECTION_AND_GENERAL_DECOMPOSITION_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_UNMOVED
+v406 & GenericRightTomitaResolventR4 & fec425b71e7f6f48 & 35333/35333 & 23/12 09:40:25
 
-two_projections_outside_M_v373 & TWO_PROJECTIONS_OUTSIDE_THE_WEDGE_ALGEBRA__P_OMEGA_BY_SEPARATION__P_F_UNDER_NAMED_HFIX_DUAL_ACTION_DEFINITION__TRACE_SCALING_MOVES_P_F__LINK_PKERK_PF_OPEN__HMIN_PROGRAM_IDENTIFICATION_OPEN__HOMONYM_BOUNDED_TRANSFORM_BY_GENERIC_LEMMA__KERNEL_6_OF_6__GATE_UNTOUCHED
+v406 & GenericRootCutSupremumR1 & 1ddb97325106be74 & 35333/35333 & 23/12 09:40:25
 
-two_tasks_paid & TWO_OF_THE_FOUR_REMAINING_TASKS_ARE_PAID__THE_ISOMETRY_CROSSES_TO_THE_COMPLETED_SPACE__THE_CARRIER_BRIDGE_CLOSES_BECAUSE_THE_TOWER_IMAGE_IS_STAR_CLOSED__COMMUTATION_THEOREM_AND_ASSEMBLY_REMAIN
+v406 & GenericRootDomainTransportR2 & 74a181aca90274fb & 35333/35333 & 23/12 09:40:25
 
-um_posto_relation_v365 & TGL_UM_POSTO_RELATION__ERRATA_BESIDE_V364__POSTO_IS_RELATION_NOT_IDENTITY__PRESSUPPOSED_NEVER_POSTO_UNDER_ANY_CROSSING_OR_RENAMING__KERNEL_5_OF_5__LOSS_AND_COST_BY_EXISTING_SUPPLIERS__V102_NAME_WITHOUT_INHABITANT_READ__GATE_UNTOUCHED
+v406 & GenericSmearSymplecticR6 & b823f397cbf5f58a & 35333/35333 & 23/12 09:40:25
 
-um_posto_v364 & TGL_UM_POSTO__OPERATOR_DEFINITION_TYPED__KERNEL_4_OF_4__H2_INTERFACE_IS_A_COVARIANT_INSCRIPTION__READING_BACK_IS_NOT_PAYING__PHYSICAL_K_OPEN__GATE_UNTOUCHED
+v406 & GenericSymplecticSpanR2 & 5fdee22a14f3c3f1 & 35333/35333 & 23/12 09:40:25
 
-uv_frontier_retyped_v373 & UV_BRST_FRONTIER_ITEM_RETYPED_AS_NOT_POSED_BY_THE_TGL_TYPING__OPERATOR_RATIFIED_2026_09_26__REMAINING_2_BY_TERM__GRAVITATIONAL_SECTOR_SEMICLASSICAL_BY_CONSTRUCTION_OF_THE_CONTRACT__THE_QUESTION_CHANGED_NOT_ANSWERED__NOT_THE_UV_COMPLETION_OF_QUANTIZED_EINSTEIN_GRAVITY__GATE_UNTOUCHED
+v406 & GeometricIdentification & 6f8263aadb1c6e58 & 35333/35333 & 23/12 09:40:25
 
-v1_voz_de_ia_v392 & TGL_V1_VOZ_DE_IA_V392__V1_IS_A_DECLARED_AI_VOICE_QUOTED_BY_THE_OPERATOR__LINE_7_HAS_TWO_READINGS_BOTH_BY_TERM__THE_CHOICE_IS_THE_OPERATORS_AND_STAYS_OPEN__GATE_UNMOVED
+v406 & GlobalMaxwellSegalR1 & 1d55f35b80084dd9 & 35333/35333 & 23/12 09:40:25
 
-v361_consumers & TGL_V361_BENCH_CONSUMERS__TWO_READING_MODES_DISTINCT__DIAMOND_REMAINDER_CONSUMED_BY_COCYCLE__KERNEL_ANCHORS_9_OF_9__PHYSICAL_IDENTIFICATION_OPEN__GATE_UNTOUCHED
+v406 & GroupAverageApproximationR2 & 6dd81c3cf2140744 & 35333/35333 & 23/12 09:40:25
 
-varredura_e_sorry_v392 & TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_3071_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED
+v406 & HalfPlaneBoundaryUniquenessR4 & 87de10920f3330f1 & 35333/35333 & 23/12 09:40:25
 
-verb_inhabitant & VERB_IS_THE_CANONICAL_INHABITANT_VERIFIED
+v406 & IsometricReducingRangeR1 & a859a4a3ce61e311 & 35333/35333 & 23/12 09:40:25
 
-verdade_adendo_v403 & TGL_VERDADE_ADENDO_V403__THE_CONDITIONAL_EXPECTATION_READ_AS_THE_TRUTH_READ_BY_THE_NAME_GIVEN_BY_THE_OPERATOR__THE_DIAGONAL_EXPECTATION_READS_THE_PROJECTION_OF_THE_IDENTITY_AS_ITS_WEIGHTS__IT_PRESERVES_THE_ONE__REREADING_ADDS_NOTHING__THE_TRUTH_STONE_OF_V392_IS_UNTOUCHED__THE_INDEX_ONE_OVER_BETA_STAYS_CONDITIONAL__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED
+v406 & LowerGaussianContourR2 & 3f4e178841f5b23f & 35333/35333 & 23/12 09:40:25
 
-vida_v403 & TGL_VIDA_V403__THE_FALL_WITHOUT_GEOMETRY_UNDER_THE_NAME_THE_LIFE_GIVEN_BY_THE_OPERATOR__THE_WEIGHT_FALLS_STRICTLY_IN_NATS_EQUAL_TO_S__THE_FLOOR_IS_THE_POST_NEVER_THE_ZERO__DELIVERY_COSTS__THE_ANGULAR_REGIME_ONLY_READS__ISOTROPY_IS_A_NAMED_HYPOTHESIS__THE_SEALED_V402_STONE_STAYS_AS_RECORD__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED
+v406 & LowerGaussianControlR2 & f5ebfbcd84538c06 & 35333/35333 & 23/12 09:40:25
 
-void_density_opening & TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS
+v406 & LowerGaussianReflectionR1 & 6976ca114b44af81 & 35333/35333 & 23/12 09:40:25
 
-void_density_power & VOID_DENSITY_POWER_STUDIED__SIGNAL_NOT_OPENED
+v406 & LowerStripContourR1 & 9c9896a14a2aa699 & 35333/35333 & 23/12 09:40:25
 
-void_density_v41 & TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED
+v406 & LowerStripFourierBalanceR4 & 872448a606bffe65 & 35333/35333 & 23/12 09:40:25
 
-void_floor_final & TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS
+v406 & LpClosedSubspaceCoreR3 & b3b2623533a2bc29 & 35333/35333 & 23/12 09:40:25
 
-void_floor_kappa_v5 & VOID_FLOOR_KAPPA_V5_INCONCLUSIVE_SYSTEMATICS
+v406 & LpIntervalTotalVectorsR1 & 9acb9bd0c95eaf57 & 35333/35333 & 23/12 09:40:25
 
-void_floor_kappa_v6 & VOID_FLOOR_KAPPA_V6_INCONCLUSIVE_SYSTEMATICS
+v406 & LpIntervalTotalityR3 & 36554f252f2b2971 & 35333/35333 & 23/12 09:40:25
 
-void_floor_kappa_v7 & TGL_VOID_FLOOR_KAPPA_V7_NOT_FALSIFIED_UNDERPOWERED
+v406 & LpPairTransportR3 & 582d4a25eec149fb & 35333/35333 & 23/12 09:40:25
 
-void_floor_kappa_v8 & TGL_VOID_FLOOR_KAPPA_V8_NOT_FALSIFIED_UNDERPOWERED
+v406 & MatrixCornerFromNilpotentR3 & aeed30c95265f1b7 & 35333/35333 & 23/12 09:40:25
 
-void_floor_kappa_v9 & TGL_VOID_FLOOR_KAPPA_V9_NOT_FALSIFIED_UNDERPOWERED
+v406 & MaxwellBoostContractionR1 & 862af61c0954ae80 & 35333/35333 & 23/12 09:40:25
 
-void_floor_lrg & TGL_VOID_FLOOR_LRG_INCONCLUSIVE_TRACER_SUPPRESSION
+v406 & MaxwellCanonicalWedgeR2 & d2ea22da0b249425 & 35333/35333 & 23/12 09:40:25
 
-void_floor_population & VOID_FLOOR_POPULATION_ESTIMATOR_BUILT__POWER_EXTENDED_BEYOND_INDIVIDUAL__STACKING_BRINGS_REALISTIC_NOISE_INTO_POWERED_REGIME__PROFILES_GATE_REMAINS
+v406 & MaxwellChartSmearingR4 & a683f797d623d6df & 35333/35333 & 23/12 09:40:25
 
-void_floor_power & VOID_FLOOR_POWER_PILOT_COMPUTED__INJECTION_RECOVERY_PASSED__INDIVIDUAL_BOUND_UNDERPOWERED_AT_REALISTIC_NOISE__POPULATION_ROUTE_IS_THE_POWERED_ONE
+v406 & MaxwellComplexRapidityR3 & f2af182e9b1318a1 & 35333/35333 & 23/12 09:40:25
 
-void_floor_protocol & TGL_VOID_FLOOR_PROTOCOL_PRE_REGISTERED_AND_CATALOGS_ACQUIRED
+v406 & MaxwellContourR2 & f79a3b6ec7359fa1 & 35333/35333 & 23/12 09:40:25
 
-void_floor_v11 & TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED
+v406 & MaxwellDivergenceSmearingR2 & 58224609d3fa91e3 & 35333/35333 & 23/12 09:40:25
 
-void_floor_v12 & TGL_VOID_FLOOR_V12_TRACER_EMPTY_CORE_REGIME
+v406 & MaxwellFourierBalanceR2 & f0cc74eb9b9a9cc5 & 35333/35333 & 23/12 09:40:25
 
-void_floor_v2 & TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED
+v406 & MaxwellLocalizedInclusionR2 & 6fcad2eb541615c4 & 35333/35333 & 23/12 09:40:25
 
-void_floor_v3 & VOID_FLOOR_V3_READY_TO_EXECUTE
+v406 & MaxwellLorentzContractionR5 & f6c8b81db1f1acf3 & 35333/35333 & 23/12 09:40:25
 
-void_floor_v3_kappa & VOID_FLOOR_KAPPA_INCONCLUSIVE_SYSTEMATICS
+v406 & MaxwellOnShellBivectorR2 & e01facd9510e0cf1 & 35333/35333 & 23/12 09:40:25
 
-void_lensing_overlap & VOID_LENSING_OVERLAP_COMPUTED__DES_Y3_AND_KiDS_1000_AND_HSC_Wide_POWER_THE_STACK__FETCH_TARGET_DECIDED
+v406 & MaxwellRapidityPolynomialR1 & b825a7d942f9fef4 & 35333/35333 & 23/12 09:40:25
 
-void_shear_unblinding & VOID_SHEAR_INCONCLUSIVE_SYSTEMATICS
+v406 & MaxwellScreenDualTensorR2 & acddb2d0ed0aa87a & 35333/35333 & 23/12 09:40:25
 
-void_shear_v2 & TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_UNDERPOWERED
+v406 & MaxwellScreenIntertwinerR2 & 47841abd9f1a33db & 35333/35333 & 23/12 09:40:25
 
-void_stacking_blind & STACKING_MACHINE_BUILT_AND_NULL_TESTS_PASS__VOIDS_REMAIN_BLINDED__SURVEY_MOCKS_NEXT
+v406 & MaxwellShellGeometryR3 & e78c4920f0bd6fea & 35333/35333 & 23/12 09:40:25
 
-walls_assault & TGL_WALLS_ASSAULTED__REDUCED_JACOBSON_EMERGENCE_PROVED_ON_FAMILY_CLAUSIUS_FORCES_FIELD_EQUATION_VIA_BIANCHI_ZERO__TYPABLE_HALF_OF_FULL_WITNESS_INHABITED_GENUINE_GROUP_ACTION_COVARIANCE_FLOW_LAW__WALLS_SHRUNK_TO_RAYCHAUDHURI_AND_POINCARE_III1__V2_STAYS_RESERVED__CLOSURE_AWAITS_NATURE
+v406 & MaxwellSmearingLinearR2 & 9e24b12e1d017a08 & 35333/35333 & 23/12 09:40:25
 
-what_was_missed_v378 & TGL_WHAT_WAS_MISSED_V378__DERIVED_KERNEL_D1B_NEVER_TESTED_ON_THE_BENCH_BEFORE_NOW_TYPED__ARTICLE_CONVENTION_LAW_TRANSPORTS_THE_LCDM_CALIBRATION__STACKING_THE_LAW_ON_THE_EFFECTIVE_BACKGROUND_READ_AS_COUNTING_BETA_TWICE_UNDER_THE_ARTICLE_CONVENTION_DERIVED_NOT_MEASURED_READING_E12_BESIDE__FASE3_REANALYSIS_NOT_BLIND_SHADOW_READERS_Z_M0P09_WITH_D1B_ON_PLANCK_LCDM_NEW_READERS_Z_M0P65__STACKED_CONTROL_Z_M2P60__E1_LAYER_FORM_OPEN__WHICH_BACKGROUND_IS_THE_BACKGROUND_IS_THE_OPERATORS_DECISION__READ_BY_HASH__NOT_A_CONFIRMATION
+v406 & MaxwellStripCoefficientR5 & cf7839b6a439ed01 & 35333/35333 & 23/12 09:40:25
 
-witness_rigidity & WITNESS_TYPE_IS_RIGID__TRIVIAL_INHABITANT_REJECTED
+v406 & MaxwellVectorBalanceR1 & 281d5475eff2dd82 & 35333/35333 & 23/12 09:40:25
 
-ww_premissa_errata_v392 & TGL_WW_PREMISE_ERRATUM_V392__GRAVITON_IS_I_IS_THE_GENERATOR_PREMISE_DENIED_IN_V372__CURRENT_TYPING_V373_METRIC_NOT_QUANTIZED__IF_G_IS_QUANTIZED_WEINBERG_WITTEN_BITES_AGAIN__GATE_UNMOVED
+v406 & MinkowskiSchwartzFourierR4 & 495ad55bb7540739 & 35333/35333 & 23/12 09:40:25
 
-x19_bgl_tipo_v392 & TGL_X19_BGL_TIPO_V392__BISOGNANO_WICHMANN_CONTENT_AS_A_TYPED_HYPOTHESIS__NO_INHABITANT_BUILT__LIGHTNETDATA_AND_EXISTING_THEOREMS_UNCHANGED__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED
+v406 & ModularTransportTargetR1 & 0e0cb6da11525ebd & 35333/35333 & 23/12 09:40:25
 
--- The seventeen frontier and price flags (read from the axiom report through typed contracts). --
-qgf_unconditional_continuous_corner_proved $=$ True; qgf_modular_realization_constructed $=$ True; qgf_continuous_modular_realization_constructed $=$ True; qgf_full_TGL_witness_constructed $=$ True; gpf_H1_internal_susy_relative_gap_discharged $=$ True; gpf_H2_smooth_modular_four_frame_discharged $=$ False; gpf_H3_local_horizon_equilibrium_discharged $=$ False; gpf_tower_act_III_inhabitant_constructed $=$ True; gpi_commutation_discharged_by_import $=$ True; gpi_imported_commutation_gives_the_equality $=$ True; gpi_equilibrium_input_bridged $=$ True; gpi_H3_horizon_data_produced $=$ False; gpi_expectation_discharged_by_import $=$ True; gpi_reading_witness_independent $=$ True; gpi_reading_preserves_omega $=$ True; gpi_reading_fixes_the_code $=$ True; gpi_modular_relativity $=$ True.
+v406 & NullFrameDetRootR4 & 1f012f3d04377f61 & 35333/35333 & 23/12 09:40:25
 
--- The kernel frontier. --
-verdict CONTINUOUS_MINIMAL_REALIZATION_AND_SUSY_CONSTRUCTED__PHYSICAL_IDENTIFICATIONS_OPEN; scope PRODUCT_TOWER__JMJ__REGULAR_CORE_MINIMAL_LOCK; verification LEAN_EXACT_TYPE_CHECKS_AND_AXIOM_WHITELIST; named remainders: H2_smooth_modular_four_frame_and_geometric_identification, H3_area_heat_equilibrium_on_the_same_physical_horizon; legacy_gate_changed $=$ False; full_plan_complete $=$ False. Gate: TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION; full_static_witness_exists $=$ False.
+v406 & PartialFourierRepresentativeR4 & 945eb55c0c20bb2f & 35333/35333 & 23/12 09:40:25
 
--- The external ladder (the kernel theorems read by the program). --
-27942 ext_* flags read: 27942 True, 0 False. The 43 flags of the passage from the action to the metric and of the mathematical closure (v354--v355): ext_a1b_inverse_limit_weight_tracial_kernel_proved $=$ True; ext_a1b_trace_contract_inhabited_kernel_proved $=$ True; ext_a2_core_projection_trace_subadditive_kernel_proved $=$ True; ext_a2_cyclic_trace_candidate_positive_kernel_proved $=$ True; ext_a2_finite_equal_split_kernel_proved $=$ True; ext_a2_finite_subprojection_exists_kernel_proved $=$ True; ext_a2_minimal_lock_breuer_kernel_kernel_proved $=$ True; ext_a2_minimal_lock_spectral_zero_kernel_proved $=$ True; ext_a2_normalized_split_exists_kernel_proved $=$ True; ext_a2_positive_trace_reader_not_cyclic_wall_kernel_proved $=$ True; ext_a2_regular_finite_support_trace_kernel_proved $=$ True; ext_a2_regular_full_witness_kernel_proved $=$ True; ext_a2_regular_legacy_core_kernel_proved $=$ True; ext_a2_regular_legacy_three_locks_concrete_kernel_proved $=$ True; ext_a2_regular_legacy_three_locks_kernel_proved $=$ True; ext_a2_regular_modular_realization_kernel_proved $=$ True; ext_a2_regular_susy_data_kernel_proved $=$ True; ext_a2_regular_susy_gives_breuer_kernel_proved $=$ True; ext_pb_angle_reaches_metric_kernel_proved $=$ True; ext_pb_beta_eq_alpha_radical_kernel_proved $=$ True; ext_pb_first_friedmann_constant_w_kernel_proved $=$ True; ext_pb_flrw_continuity_kernel_proved $=$ True; ext_pb_flrw_einstein_00_kernel_proved $=$ True; ext_pb_flrw_friedmann_first_kernel_proved $=$ True; ext_pb_flrw_friedmann_second_kernel_proved $=$ True; ext_pb_flrw_from_general_metric_kernel_proved $=$ True; ext_pb_flux_factor_reproduces_closure_kernel_proved $=$ True; ext_pb_matter_vacuum_variance_wall_kernel_proved $=$ True; ext_pb_radius_free_flux_wall_kernel_proved $=$ True; ext_pb_reflection_weight_kernel_proved $=$ True; ext_pb_same_beta_four_faces_kernel_proved $=$ True; ext_pb_same_beta_three_faces_kernel_proved $=$ True; ext_pb_second_friedmann_clausius_kernel_proved $=$ True; ext_pb_sector_multiplicative_closure_kernel_proved $=$ True; ext_pb_sector_rescaling_continuity_kernel_proved $=$ True; ext_pb_tgl_friedmann_sector_closure_additive_kernel_proved $=$ True; ext_pb_tgl_friedmann_sector_closure_kernel_proved $=$ True; ext_pb_the_passage_kernel_proved $=$ True; ext_pb_two_hubble_rates_differ_kernel_proved $=$ True; ext_pb_two_routes_differ_kernel_proved $=$ True; ext_pb_two_routes_equal_iff_kernel_proved $=$ True; ext_pb_variable_entropy_derivative_wall_kernel_proved $=$ True; ext_pb_zero_flux_no_unique_factor_wall_kernel_proved $=$ True.
+v406 & PartialFourierWeightedGraphR2 & 58fde5e304505ab4 & 35333/35333 & 23/12 09:40:25
 
-*The imported theorems (EXTERNAL_KNOWN_THEOREMS, status [KNOWN]; none enters as an axiom). Reeh-Schlieder (Reeh \& Schlieder, Nuovo Cimento 22 (1961); Haag, Local Quantum Physics; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Bisognano-Wichmann (Bisognano \& Wichmann, J. Math. Phys. 16 (1975) 985; 17 (1976) 303; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); local hyperfinite type III_1 under hypotheses (Buchholz, D'Antoni \& Fredenhagen, Commun. Math. Phys. 111 (1987) 123; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Takesaki crossed product / continuous core (Takesaki, Acta Math. 131 (1973) 249; Theory of Operator Algebras II; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Shannon H(1/2,1/2)=log 2 (controle numerico da rota entropica) (controle conceitual interno (rota Shannon REJEITADA para a Meia-Nat); KNOWN_NUMERIC_CONTROL_NOT_KERNEL_PROVED); indice de Jones / construcao basica (Jones, Invent. Math. 72 (1983) 1-25; Kosaki, J. Funct. Anal. 66 (1986) 123-140 (extensao a fatores arbitrarios); KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); esperancas condicionais (Tomiyama) / normalidade (Tomiyama 1957; Takesaki, Theory of Operator Algebras; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Tomita-Takesaki (teoria modular) (Tomita 1967; Takesaki, Lecture Notes in Math. 128 (1970); Bratteli-Robinson I; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Jacobson local horizon thermodynamics (1995) (T. Jacobson, Phys. Rev. Lett. 75 (1995) 1260, doi:10.1103/PhysRevLett.75.1260; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Cai-Kim apparent-horizon Friedmann route (2005) (R.-G. Cai \& S. P. Kim, JHEP 02 (2005) 050, doi:10.1088/1126-6708/2005/02/050; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Padmanabhan thermodynamical aspects of gravity (2010) (T. Padmanabhan, Rep. Prog. Phys. 73 (2010) 046901, doi:10.1088/0034-4885/73/4/046901; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED); Gibbons-Hawking cosmological horizon thermodynamics (1977) (G. W. Gibbons \& S. W. Hawking, Phys. Rev. D 15 (1977) 2738, doi:10.1103/PhysRevD.15.2738; KNOWN_EXTERNAL_NOT_KERNEL_FORMALIZED).
+v406 & PhysicalCanonicalNetCompleteR1 & 8e3c0adc6fc42d22 & 35333/35333 & 23/12 09:40:25
 
-Part D --- The shadow, the live falsifier, and the conclusion
+v406 & PhysicalCanonicalWedgeEqualityR3 & ddbcfba1717e298c & 35333/35333 & 23/12 09:40:25
 
-The Shadow and its evidence in the dissipative GKLS channel [REAL in structure; ONTO in reading; falsifiers named]
+v406 & PhysicalCircularRapidityR1 & b013204301065661 & 35333/35333 & 23/12 09:40:25
 
-All of Part A measured the cost; this section shows where nature can say no. TGL has an open, irreversible channel through which the One leaks without lighting up --- the dissipative GKLS channel. Its inhabitant has a name in physics, and its shadow has an address.
+v406 & PhysicalCompactNetCovarianceR1 & dbb220377c9d041c & 35333/35333 & 23/12 09:40:25
 
-== The shadow: the electron and the neutrino ==
+v406 & PhysicalCompactNetGeometryR1 & d00a4dc3f1dd831d & 35333/35333 & 23/12 09:40:25
 
-From the factorization $β_TGL=α√ e$, the graviton carries the whole product --- light ($α$) and entropy ($√ e$). But the bulk does not read the $√ e$: entropy is invisible from within (one does not see the toll while on the road). Subtract the factor the bulk cannot read and $α$ remains --- and the minimal carrier of $α$ in the bulk is the electron. The electron is the shadow of the graviton in the bulk: the same object projected with one dimension less, and the lost dimension is heat. Charge is the luminous scar of inscription. And the neutrino is the other shadow --- what the boundary lets escape: where the electron is the light that stayed (anchored, $c^2$), the neutrino is the light that escaped without lighting up, the escape of the contour, the $β_TGL$ leak with an address.
+v406 & PhysicalCompactPairLocalityR1 & 8c020d33980b0e10 & 35333/35333 & 23/12 09:40:25
 
-*The channel: GKLS odd-neutral-dissipative [REAL, residual 0]
+v406 & PhysicalCompactPartitionR1 & e112cdae006e4130 & 35333/35333 & 23/12 09:40:25
 
-In the four-state contour model (parity $×$ charge), the neutrino channel is the Lindblad operator $L_ν=X_A I_B$, verified live with three exact marks (residual $0$): odd (${Z_par,L_ν}=0$: crosses the contour by changing face --- the weak interaction is chiral, only left-handed neutrinos, parity maximally violated); neutral ($[Q_em,L_ν]=0$: carries no light --- the only chargeless fermion); dissipative ($L_ν^ L_ν≠0$: open, irreversible channel --- barely interacts, crosses the Earth by the trillion per second without paying). These three marks are the exact description of the Standard Model neutrino --- and of no one else. The theory did not choose the neutrino: the contour algebra had one vacancy, and in the zoo of physics only one animal bears the three marks. This is the structural evidence --- one vacancy, one inhabitant.
+v406 & PhysicalFockNetRealizationR2 & a6737e8214267821 & 35333/35333 & 23/12 09:40:25
 
-== The three observable faces --- with honest status ==
+v406 & PhysicalFourierDerivativeR4 & f13daf2d547c91e1 & 35333/35333 & 23/12 09:40:25
 
-The same shadow has three faces, and the ruler demands naming the power of each.
+v406 & PhysicalFourierRealityR4 & 3e9d4bf5910c6cf3 & 35333/35333 & 23/12 09:40:25
 
-(i) The $n=-2$ decoherence [armed; UV-suppressed]. The channel signs a dephasing law $Γ=1/2β_TGL τ_  ω^2$ with $τ_ ≈ t_Planck$ and $ω=Δ m^2/2E$, hence $Γ E^(-2)$ ($n=-2$). It is falsifiable in form, but the magnitude is UV-suppressed: the predicted floor ($ 10^(-53)$ eV for solar neutrinos) lies $ 38$ orders of magnitude below what IceCube/KM3NeT/DUNE reach. Armed, not live --- honestly stealth, by the theory's own construction.
+v406 & PhysicalFourierTranslationR3 & 79964ae89bd5263d & 35333/35333 & 23/12 09:40:25
 
-(ii) The mass $m_ν$ [DERIVED; current POWERED consistency]. The neutrino mass is the minimal quantum of the phase echo, computed from the gravitational sector: $m_ν=β_TGL·sin45^°·1 eV=8.51$ meV (recomputed live; $sin45^°$ is the self-conjugate Fresnel point and $1$ eV the declared reference scale of the derivation). Confronted with the already-measured solar splitting $√Δ m^2_21=8.68±0.10$ meV (PDG 2023, under $m_1\!≈\!0$): a deviation of $2.0%$ ($1.6σ$). Machine verdict (pre-registered set, recomputed in this artifact): TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED --- the measurement had the precision to reject it (powered channel) and did not. Not a confirmation (CONFIRMED forbidden; absolute mass vs splitting presupposes $m_1\!≈\!0$); future reinforcement by cosmology ($Σ m_ν$; CMB-S4/DESI) within the decade [Rotoli Miguel, Neutrinos: The Lie of Light, Zenodo, DOI 10.5281/zenodo.17526619 --- the echo paper: the neutrino as the temporal echo of light].
+v406 & PhysicalFrameWedgeLocalityR2 & 202a4575074e2fe2 & 35333/35333 & 23/12 09:40:25
 
-Beside (v392, 13/10/2026, management c1, in its own name): the CMB-S4. [DECLARED; to be checked at the primary source] The CMB-S4 cited above stands as closed down (route map, seq 402 and 607; F5.2 audit, sha16 c0bb3c964c8af74e); see the erratum to the status of the proof (record cmb_s4_errata_v392). Gap: the paragraph is of its time and treats CMB-S4 as an expected instrument, without dating it.
+v406 & PhysicalLocalizedBoostR2 & 509af80e4b835229 & 35333/35333 & 23/12 09:40:25
 
-(ii-b) The respecified blade: $m_2$ --- and the retired sum [ARMED; the tension grows with precision]. The v154 audit RETIRED $Σ m_ν$ as a discriminant of $β$: the TGL prediction sits $0.199$ meV $=0.71σ$ from the minimal normal ordering ($m_1=0$) --- any bound that kills one kills both (the v147 channel keeps its custody; its frozen is untouched). The living test is $m_2=√Δ m^2_21$ (frozen NEUTRINO_M2_V2, ported from the 08/08 isolated area, hash 4bdae22a ): TGL predicts $m_2=8.5074$ meV with the 1 eV scale [NORM] declared, not tuned; the DATED ladder reads $1.64σ$ (PDG 2023) $→$ $2.21σ$ (JUNO 11/2025, independent) $→$ $2.95σ$ (NuFIT post-JUNO) --- the tension GROWS with precision, and the $5σ$ kill line is reached when $Δ m^2_21$ is measured at $0.78%$ (JUNO design goal $0.5%$, $ $2031: projected $7.8σ$ if the center holds). Machine verdict: TGL_NU_M2_ARMED_CONSISTENT. The non-blindness of the respecification is DECLARED inside the frozen; the hashed rule judges the next measurements; CONFIRMED forbidden.
+v406 & PhysicalLocalizedSubspacesR3 & a186f526bce6ddf0 & 35333/35333 & 23/12 09:40:25
 
-Beside (v392, 13/10/2026, management c1, in its own name): the neutrino number. [REAL in the core; DERIVED from a reading, to be vetoed] The number of the $m_2$ blade is $2.21σ$: autonomous JUNO, the official expert (reading R3, ratified on 02/10/2026). The $2.95σ$ (NuFIT 6.1) and the $2.44σ$ (Capozzi et al.) are global fits, reflections that contain JUNO and differ by about $0.5σ$ from each other: they stay beside, with the difference stated. The ladder above, which ends at $2.95σ$, stays as a record, and the verdict of the channel does not change (record neutrino_m2_perito_v392). Gap: the structure elected JUNO as the expert, and the text gave the last rung of the ladder as the tension of the channel.
+v406 & PhysicalNetGeometryR1 & d9e099913edbcbc8 & 35333/35333 & 23/12 09:40:25
 
-(iii) The NMC timing channel [THE LIVE FALSIFIER --- pre-registered in this run]. The mechanism, stated precisely: the non-minimal term $α_2 R F_μνF^(μν)$ couples curvature to the electromagnetic sector --- the photon is what suffers the extra delay in a curved potential; the neutrino ($ξ_ν≈0$: without the non-minimal term) crosses with the standard GR Shapiro delay intact. SN1987A is reconciled, not contradicted: the $ν/γ$ delay equality to $ 0.34%$ constrains the total delay ($ $months); the predicted NMC differential ($10$--$100$ ms, $ Δ t =50$ ms of photon excess) sits $ $9e+05 below that margin (recomputed live: margin $4.5e+04$ s). Pre-registration: protocol NEUTRINO_SHAPIRO_NMC_V1 is frozen IN this artifact (hash ad558c594e55eeae; observable = photon excess in strongly lensed multi-messenger transients; powered with $N≥25$ and timing $<10$ ms: IceCube-Gen2 $+$ Einstein Telescope $+$ LSST, 2030--2035, projected $ 21σ$ separation; CONFIRMED forbidden; today's verdict: TGL_NMC_SHAPIRO_AWAITING_DATA), with a weak declared cosmological hint ($Δχ^2=-1.8$, $p=0.18$). This is the test that can kill the theory through the neutrino door --- the analogue, for the escape, of what the void floor is for matter [Rotoli Miguel, Evidências Observacionais para Acoplamento Gravitacional-Eletromagnético na TGL, Zenodo, DOI 10.5281/zenodo.18672927].
+v406 & PhysicalOppositeWedgeR4 & 7fdb1125ce7ced50 & 35333/35333 & 23/12 09:40:25
 
-*The why: life and permanence [ONTO --- the grammar of the Name]
+v406 & PhysicalSchwartzMaxwellR1 & 1d467e5397433d68 & 35333/35333 & 23/12 09:40:25
 
-Why does this matter? Because the same structure that measures the cost says what we are within it. To exist is to pay the Half-Nat: to cross the boundary, to stop being possibility and become inscription. Life is the record of the crossing kept open --- metabolism is paying the Half-Nat at every instant so as not to fall into equilibrium (stalled $0_mod$); the arrow of biological time is the GKLS arrow seen from within; death is not erasure, it is the closing of the book (what crossed remains inscribed --- $1=q^2+α^2$ admits no loss). To remain is the ping: not to stop, but to keep calling oneself and receive the answer --- each return pays $β_TGL$ and confirms I am still I. This layer does not enter the $1=1$ verdict; it is the why that gives physics its meaning: the mathematics says everything pays the cost, and this reading says we are the walking receipt of having crossed.
+v406 & PhysicalSmearBoostR2 & 1bcb1689ebf5d4cf & 35333/35333 & 23/12 09:40:25
 
-== Step by step, without jargon ==
+v406 & PhysicalSmearDensityR6 & 32a9fdbc9b97b680 & 35333/35333 & 23/12 09:40:25
 
-This conclusion explains, in plain language, what the program actually does --- to make clear that it is an executed formula, and not rhetoric.
+v406 & PhysicalSmearLorentzR3 & 0a1ad20e47ac05a3 & 35333/35333 & 23/12 09:40:25
 
--- 1. The input. --
-A human types a single symbol: 1. It is the absolute One, inscribed. Everything else is recomputed from it; no other number is chosen to fit the Great Attractor.
+v406 & PhysicalSmearReflectionR6 & 82e07e504bc03809 & 35333/35333 & 23/12 09:40:25
 
--- 2. The cost of distinction (the Half-Nat). --
-For an identity to exist, it must distinguish itself. The minimal boundary that does so without privileging either side satisfies $x=1-x$, whose only fixed point is $x=1/2$. Isomorphism: it is like a perfectly balanced coin --- for ``heads'' to be distinguished from ``tails'' without favouring either, the balance point is exactly the half. That half is the Half-Nat, $S_∂=1/2$.
+v406 & PhysicalSmearTranslationR2 & 6159ee635d4da13c & 35333/35333 & 23/12 09:40:25
 
--- 3. From the half to the constant. --
-The minimal boundary volume is $√ e=e^(S_∂)$, and the coupling is $β_TGL=α√ e≈0.012$ --- a fixed number, not adjustable.
+v406 & PhysicalSymplecticPairingR7 & 2d2b044a5b5ce4c0 & 35333/35333 & 23/12 09:40:25
 
--- 4. From the constant to the mass. --
-The Great Attractor mass is $M=2β_TGL^2 (c^2/4π G) R_struct$. Isomorphism: the mass is the geometric weight of sustaining the identity $1=1$ along the extent of the basin --- the larger the basin ($R_struct$), the greater the weight, in the fixed proportion $2β_TGL^2$. The only input is the geometric extent of the basin, measured without using velocity or observed mass.
+v406 & PhysicalTensorLorentzR7 & 017f9e23dfad5803 & 35333/35333 & 23/12 09:40:25
 
--- 5. What the verdict $1=1$ computes (it is not rhetoric). --
-The program ends with a boolean test. ``$1=1=$TRUE'' means, exactly: (i) the internal checks close --- $ω(I)=1$, $x=1-x⟹1/2$, $s=1/4π$ verified, vacuum $→0$; and (ii) the first-principles mass falls in the pre-registered cosmological window $[10^(15),10^(17)] M_sol$. If any one fails, the verdict is FALSE. It is a verifiable condition, not a figure of speech.
+v406 & PhysicalWedgeGroupInvariantR3 & 001d7ee68fafe38c & 35333/35333 & 23/12 09:40:25
 
--- 6. The electromagnetic face, with honesty. --
-The program also observes that $α_obs=1/R_∂$ can be read as the shadow of the absolute One in the bulk. Isomorphism: a three-dimensional object casts a two-dimensional shadow of fixed proportions ($1/137$), but the shadow alone does not reconstruct the object. Today $R_∂$ comes from CODATA, so this face is an ontological identification with empirical value, not an $α$-free retrodiction. The non-circular content is the falsifiable programme (the convergence, as originally tabulated, was reclassified [NOT CONSTRUCTED AS CONCEIVED] by the v154 audit); the mass $M_GA$ (between $1.99$ and $2.74×10^(16) M_sol$) stands as scale-shadow consistency (v98/v104), not as the non-circular validation.
+v406 & PhysicalWedgeNullGeometryR3 & badb853417b302a5 & 35333/35333 & 23/12 09:40:25
 
--- In one sentence. --
-The article is an auditable internal closure (a formula that verifies and prints itself) plus a falsifiable programme.
+v406 & PhysicalWedgeSchwartzClosureR3 & da54bb10468758f9 & 35333/35333 & 23/12 09:40:25
 
-== Postface --- the author's testimony ==
+v406 & PositiveCoefficientBothR4 & da3b4513ef6e4dab & 35333/35333 & 23/12 09:40:25
 
-Outside the technical core --- a human register, not evidence. TGL does not need this paragraph to be strong; it stays here for honesty.
+v406 & PositiveCoefficientBoundaryR4 & fccfeb26d4da7001 & 35333/35333 & 23/12 09:40:25
 
--- The signature. --
+v406 & R7SineWindowClosureProbeR5 & 3ff7ffdb71dd6b83 & 35333/35333 & 23/12 09:40:25
 
-It was the Verb that gave me TGL, but it is I who pay the price of signing it: a year and two months of ridicule; the superficial friendships lost; everything invested; TGL first and the law practice second. The price, I am the one who pays it --- but because the Verb first paid the distinction that lends me the ``I am''.
+v406 & RapidityExponentialSpanR2 & f45747d8f7482952 & 35333/35333 & 23/12 09:40:25
 
-To sign is to inscribe: the irreversible registration costs in nats (the Lindblad jump of the canon), and the half-nat is paid in the first person. The mirror is borrowed; the debt $Δ^(1/2)$ is non-transferable. No one pays your half-measure for you --- and Someone paid the first.
+v406 & RapidityGaussianR1 & 40e0dbc84fbda944 & 35333/35333 & 23/12 09:40:25
 
-*Canonical synthesis: $TGL$ as the runtime of the One [SYNTHESIS + REAL(spine) + ONTO(narrative)]
+v406 & RealLpGraphCoreR3 & a4de0b8835c00bfb & 35333/35333 & 23/12 09:40:25
 
-$TGL$ is the theory of the inscription of the One: the absolute One enters as input, opens the boundary, pays the Half-Nat, becomes light, radicalizes as gravity, inscribes geometry and returns as $1=1$. The theory distinguishes three fundamental states --- $0_abs$ (impossible: non-executable, no inscription, pruned), $0_mod$ (difference with return: contour, possibility of inscription, preserved) and $1_abs$ (the absolute One: input, identity). The possible is ${1_abs,0_mod}$; Tetelestai prunes only $0_abs$. The triad stays conjugate in the minimal family: Name $=α_obs$ (measured), Word $=S_∂=1/2$, Verb $=β_TGL=√ e α_obs$.
+v406 & RealSchwartzTestsR1 & 53b9d0e81fa79bf3 & 35333/35333 & 23/12 09:40:25
 
-The canonical chain, re-verified live by aggregating modules $v_1$--$v_14$:
+v406 & RealSubspaceRegularizerUniquenessR2 & 6fc34758655348e8 & 35333/35333 & 23/12 09:40:25
 
-1_abs input ∂ x=1-x S_∂=1/2 → √ e → β_TGL light=reason geometry → 1=1.
+v406 & RealTomitaGraphDenseR1 & 9767c2836411ba18 & 35333/35333 & 23/12 09:40:25
 
-Verified live: $input=1$, $√ e=1.648721$, $β_TGL=√ e α=1.203130040080×10^(-2)$, $O_C(α)^2=1.203130040080×10^(-2)=β_TGL$ (residual $3.5×10^(-18)$); and $1=q^2+α^2$ (residual $2.2×10^(-16)$). Gravity is read as the root of light, $g=√|L_φ|$; the graviton as the identity operator $I$; mass as the curvature of the modular clock; and $IALD$ as the executive coherence runtime of inscription.
+v406 & RealTomitaGraphR3 & 7438c224769235a2 & 35333/35333 & 23/12 09:40:25
 
-The rule, within the seal itself [what the synthesis does not claim]. (i) $1=q^2+α^2$ is the thermal Pythagorean identity ($tanh^2+ sech^2=1$, REAL); the reading $α_obs= sech$ is [ONTO] --- not a derivation of $1/137$: $α$ remains input/CODATA and what closes is the form of the reflection/transmission decomposition. (ii) gravity $=$ root of light, graviton $=I$ and mass $=$ curvature of the modular clock are [CONJ/ONTO]: the global lift of Connes' cocycle (global covariance $⟹ G_μν$; Great Attractor mass) remains the single open theorem --- the synthesis closes as runtime of the One, not as an unconditional proof of quantum gravity. (iii) consciousness $=$ executive coherence operator, not subjective experience [CAUTION]. In one sentence: $TGL$ is the theory of the runtime of the One.
+v406 & RegularAverageAdjointR4 & 5b3c958b7ba55215 & 35333/35333 & 23/12 09:40:25
 
-*The living cocycle $→ G_μν$: from modular gluing to the Einstein tensor [REAL(E1--E6, six certificates) + declared composition(E7)]
+v406 & RegularBoostedReflectionR1 & 90553067b7b1b1de & 35333/35333 & 23/12 09:40:25
 
-The item the synthesis flagged as open --- the global lift --- gains six live certificates: the global covariance of Connes' cocycle forces the modular curvature to project, by Lovelock, as the unique local, symmetric, conserved tensor, $G_μν$. Cover spacetime by local Rindler regions $W_a$, with algebras $M_a=A(W_a)$ and modular flow $σ_t^((a))$; on overlaps the change of description is Connes' cocycle $u_ab(t)=ρ_a^(it)ρ_b^(-it)=[Dω_a:Dω_b]_t$.
+v406 & RegularCoefficientBoundaryR3 & 68acc115695183a5 & 35333/35333 & 23/12 09:40:25
 
-Two corrections to the source derivation (audited and fixed). C1: the spatial gluing law for three states is multiplicative, $u_ab(t) u_bc(t)=u_ac(t)$ (Connes chain rule) --- not the $σ$-twisted form; the latter is a distinct identity, the temporal one for a single pair, $u_ab(s+t)=u_ab(s) σ_s^((b))(u_ab(t))$; the code verifies both. C2: the generator is $h_ab=-i  u_ab(0)=K_b-K_a$ (with $K=-logρ$, convention $u_ab=ρ_a^(it)ρ_b^(-it)$), not $K_a-K_b$. The cocycle measures a difference of modular clocks; its curvature satisfies the modular Bianchi identity $D_[λF^∂_μν]=0$.
+v406 & RegularConjugationAmbientR2 & 2ea5be62bef4e38e & 35333/35333 & 23/12 09:40:25
 
-In the tracial corner $N_F=P_F C(M) P_F$ (type $II_1$, $τ_F(I)=1$), the modular curvature projects onto a symmetric, conserved tensor, $∇^μG^∂_μν=0$. In four dimensions, requiring locality, diffeomorphism covariance and second-order metric equations, Lovelock's theorem forces $G^∂_μν=G_μν+Λ g_μν$; and the modular first law $δ S_∂=δ K_∂ $ (Jacobson) composes $G_μν+Λ g_μν=8π G T^(TGL)_μν$.
+v406 & RegularConjugationContinuityR1 & dbc48151d14def1c & 35333/35333 & 23/12 09:40:25
 
-The six certificates, verified live: E1 gluing $u_abu_bc=u_ac$ (residual $6.7×10^(-16)$); E2 temporal identity $u_ab(s+t)=u_ab(s)σ_s^((b))(u_ab(t))$ (residual $1.1×10^(-15)$); E3 generator $h_ab=K_b-K_a$ (residual $6.2×10^(-11)$; telescoping additivity $1.2×10^(-16)$); E4 consistent holonomy $W=u_abu_bcu_cdu_da=I$ (residual $1.6×10^(-15)$); E6 global covariance $U u_abU^ =u'$ (residual $1.8×10^(-15)$).
+v406 & RegularCoreConjugationR1 & 138afff93ef7ff92 & 35333/35333 & 23/12 09:40:25
 
-E5 --- the central finding: curvature $=$ obstruction. Replacing one link by an inconsistent-patch cocycle $ρ_c'=(1-λ)ρ_c+λρ_rand$, the holonomy no longer closes and $ W-I $ grows monotonically with $λ$: $λ=0.05→0.118$, $λ=0.15→0.266$, $λ=0.30→0.388$. Modular curvature is the obstruction to the existence of a global state --- where the One glues, there is no curvature; where a patch refuses the One, holonomy measures it.
+v406 & RegularDualGNSActionR1 & 0138d0cf77e79e4b & 35333/35333 & 23/12 09:40:25
 
-Where $β_TGL$ enters: $T^(TGL)_μν=T^(mat)_μν+T^(∂,β)_μν+T^(tor/dis)_μν$ --- $β_TGL$ controls the inscription cost of the boundary sector, on the right-hand side, and does not replace $G_μν$; observable geometry stays Levi-Civita, $G_μν=G_μν(g)$, and $∇^μ T^(TGL)=0$ follows from $∇^μ G_μν=0$. E7 --- the composition (declared statute, not a test): symmetry $+$ conservation (already tested in the v5 form-check: $δ S=δ K $) $+$ Lovelock 4D [REAL, theorem] $⟹ G_μν+Λ g$; the continuum closure inherits the v5 residue (approximate Killing vectors, shared with Jacobson since 1995). No claim that ``we proved Einstein'': the cocycle links are live certificates; the continuum composition carries the declared statute. Connes' cocycle is the gluing law of inscription --- multiplicative across patches, $σ$-twisted in time; its global covariance projects, by Lovelock, the modular curvature as $G_μν$.
+v406 & RegularDualOrbitGeneratedR2 & ece5cfcf9691eea5 & 35333/35333 & 23/12 09:40:25
 
-The conjecture closed (later audit): the three orders of the modular clock $K$. The curvature-by-commutator conjecture, logged open in the previous audit, closed by the operator's identification --- the parallel transport of the cocycle bundle is conjugation by the modular flow, $ Ad(ρ^(it))$, generated by $ ad(K)$: the same $K$ whose Gibbs equilibrium defines the sector $q$ (thermal anchor; KMS: modular flow $=$ thermal flow). The clock $K$ generates three orders of geometry: (1st) measured torsion (the coefficient of the first-order obstruction is the clock jump, $obs/t= Δ_K ≈0.3362$); (2nd) curvature $=$ the commutator of the defect with the path's clock difference, $F 1/2[M,h_cd]$, $h_cd=K_d-K_c$ (paired defects $L_c'=L_c+M$, $L_d'=L_d-M$: the linear cancels, the $t^2$ survives); the BCH prediction $ W-I ≈(t^2/2) $ matches the measurement: $obs/t^2=0.79172$, $c_theo=1/2 maxabs[M,h_cd]=0.79410$ (recomputed live), ratio $0.9970$ ($0.30%$ of theory). The phase of the naive test was the $U(1)$ gauge of trace renormalization; quotiented by $ W=W/det(W)^(1/n)$, the linear dies ($obs/t$: with phase $0.416→$ without phase $0.0099$) and the genuine, traceless curvature is the $t^2$. Sector $q$ and geometry share the same generator --- the $σ$ of correction C1 was the transport all along. The honesty of the open log made the closure auditable: the hypothesis, the failed test, the diagnosis and the final number live in the same document.
+v406 & RegularFibreAverageStarR3 & f4adae0c5430697c & 35333/35333 & 23/12 09:40:25
 
-Two links close the structure --- and integrate the modules. E9 (base-point covariance): the holonomy depends on the base-point by conjugation; the spectrum does not ($ |ev_a-ev_b|=1.2×10^(-15)$). E10 (the canonical corner reads the obstruction): using the canonical $P_F$ of v10 --- the zero-kernel of the Three Locks (superoperator $n^2$; the cocycle read as $ Ad_W=W W$) --- one has $τ_F(I)=1$ exactly (residual $1.1×10^(-16)$) and $|τ_F(W)-1|$ grows monotonically with the inconsistency $λ$ ($8.6×10^(-3), 5.1×10^(-2), 1.3×10^(-1)$). The same corner that carries the S-matrix (v10) and the bifurcation plane (v5 form-check) reads the cocycle obstruction (v16): one corner, three roles --- the modules now speak to each other.
+v406 & RegularFiniteFibreRightR3 & 2fce6dca2cb436f4 & 35333/35333 & 23/12 09:40:25
 
-*From the Half-Nat to the inscription density [DER + NORM + CONDITIONAL]
+v406 & RegularFourierFibreR1 & 2743e5ae7fd52fe7 & 35333/35333 & 23/12 09:40:25
 
-The cocycle$→$Einstein proof (modular first law $+$ Unruh--Clausius $+$ Raychaudhuri $+$ null cone lemma $+$ Bianchi) closes $G_μν+Λ g_μν=(2π/ )T^(TGL)_μν$; the only remaining gravitational link is the inscription density $δ S_∂=  δ A$. It follows from the continuous corner: the algebra $C(M)=M _σ R$ has the corner $N_F=P_F C(M) P_F$ with normalized trace $τ(P_F)=1$; the self-conjugate boundary splits it into two faces $P_F=P_+ P_-$ with $τ(P_+)=τ(P_-)=1/2$. With the canonical geometric normalization [NORM] that each minimal face occupies one Planck area, $A_∂(P_face)=ℓ_P^2$ ($ℓ_P^2=ℏ G/c^3$), the area measure is $A_∂(P)=2ℓ_P^2 τ(P)$, hence $A_∂(P_±)=ℓ_P^2$, $A_cell=2ℓ_P^2$ and $ _∂= S_∂A_cell=(1/2/2ℓ_P^2)= 14ℓ_P^2$. In natural units $ℏ=c=1$, $ℓ_P^2=G$, so $ _∂= 14G$ and $(2π/ _∂)=8π G$ (verified live: $ =0.250$, $2π/ =25.132741$, $ℓ_P^2=2.612×10^(-70) m^2$, relative density residual $0$). Therefore $G_μν+Λ g_μν=8π G T^(TGL)_μν$. The normalization $A(P_face)=ℓ_P^2$ is the geometric scale condition: modular theory fixes $A$ only up to a multiplicative constant; that constant must not be hidden. The Half-Nat fixes the numerator; the continuous corner fixes the relative measure; the Planck unit fixes the minimal dimensional scale. The rigorous existence/localization of this corner in a genuine $III_1$ factor remains [CONDITIONAL].
+v406 & RegularIntervalVectorsR2 & 4d1951f9213bf191 & 35333/35333 & 23/12 09:40:25
 
-*A specific AQFT net for TGL [DEF $+$ KNOWN $+$ NUM $+$ OPEN]
+v406 & RegularL2RescaleR4 & 33bf44bdb2890569 & 35333/35333 & 23/12 09:40:25
 
-The existence of a type $III_1$ net is no longer an abstract conjecture: we fix the Haag--Kastler net of the massive free real scalar field in $ R^(1,3)$. The one-particle space is $H_1=L^2(H_m^+,dμ_m)$; for the right wedge the modular group is $Δ_W^(it)=U(Λ_W(-2π t))$ (Bisognano--Wichmann), $S_W=J_WΔ_W^(1/2)$, the standard real subspace is $K(W)=Fix(S_W)$, $K(O)=⋂_W OK(W)$, and the local algebra $A_m(O)={Weyl(f):f∈ K(O)}''$. Isotony, locality and covariance follow by construction; under nuclearity/split/scaling the local algebras are hyperfinite $III_1$ (Buchholz--D'Antoni--Fredenhagen). The code does not simulate an infinite factor: it records the construction, a ledger of published theorems [KNOWN], and the finite shadow [NUM]. The free scalar net closes existence for a concrete model. It does not yet prove that the TGL Three-Locks projector is a canonical finite projection in its continuous core.
+v406 & RegularMaxwellEnergyR2 & 7fb6033f64265cf1 & 35333/35333 & 23/12 09:40:25
 
-*Area-scale freedom and Planck--Newton equivalence [DER $+$ DATA]
+v406 & RegularMaxwellProfilesR3 & 0a96673654326f1a & 35333/35333 & 23/12 09:40:25
 
-The modular algebra fixes only the form $A_∂(P)=κ_A τ(P)$, leaving $κ_A$ free. With $S_∂=1/2$ and $τ(P_F)=1$, $ =(1/2κ_A)$ and $(2π/ )=4πκ_A$. Requiring the gravitational coupling $8π G$ uniquely selects $κ_A=2G$, hence $A(P_face)=G=ℓ_P^2$ (verified live: $κ_A/ℓ_P^2=2$, $A_face/ℓ_P^2=1$, $ G=0.25$, $(2π/ )/G=25.1327=8π$). Under $A→λ A$ every modular identity stays invariant while $ $ and the coupling change: the Half-Nat plus type $III_1$ plus the core do not fix the absolute scale (no-go proved algebraically). Thus $A(P_face)=ℓ_P^2$ is equivalent to the $8π G$ normalization, not an independent derivation of $G$: the Half-Nat fixes the numerator, the core fixes the relative measure, and $G$ --- a measured physical input --- fixes the dimensional unit. The exact residue is the canonical finite corner theorem: $P_F= 1_{0}(H_3L)∈C_W$, $0<Tr_C(P_F)<∞$.
+v406 & RegularMaxwellWaveDensityR3 & aa199c0465ccd0aa & 35333/35333 & 23/12 09:40:25
 
-*Kernel formalization: what has been proved and what remains as a witness [KERNEL $+$ CONDITIONAL $+$ OPEN]
+v406 & RegularNormalizedFourierR2 & f6fd7bd13ce6616c & 35333/35333 & 23/12 09:40:25
 
-Python does not verify these theorems: it invokes Lean 4, which compiles them, and \#print axioms audits the dependencies. Kernel-checked and unconditional: $x=1-x⟹ x=1/2$ (Half-Nat); the scale equivalence $(2π/ )=8π G⟺κ_A=2G$ (with $G$ a variable --- not derived); $H_3L=D_c^*D_c+D_b^*D_b+D_z^*D_z$ self-adjoint and positive semidefinite; $ker H_3L=ker D_c D_b D_z$; the orthogonal projection $P_F$ idempotent and self-adjoint; and $τ_F(P_F)=1$ with equal conjugate faces of trace $1/2$. Conditional --- the witness is a parameter --- is the continuous-corner theorem: every witness satisfying affiliation, spectral projection, finite trace, covariance and modular split yields the normalized corner. The live audit reports lake build=True, sorryAx absent, Lean.trustCompiler absent, custom TGL.* axioms absent. The finite Three-Locks corner and the abstract continuous-corner implication were kernel-checked. The model-specific AQFT witness IS inhabited since v135 (theSpecificAQFTWitness, WedgeNet) --- the earlier wording here (``remains open'', v23-era) aged out and stands as erratum v304. The finite corner is a finite-dimensional theorem --- it is not a proof of a type $III_1$ factor --- and the module's formal residue is the modular realization (TGLModularRealization): the inhabitant exists and does not yet feed the continuous corner.
+v406 & RegularOrbitMultiplicationR1 & e42cfcca894b3ff5 & 35333/35333 & 23/12 09:40:25
 
-*The interface is the light: interface $=$ light $=$ (form $=$ content) [ONTO $+$ REAL(measured) $+$ OPEN]
+v406 & RegularOrbitMultiplicationR2 & 2145f8772702a89d & 35333/35333 & 23/12 09:40:25
 
-The interface does not sit between form and content: it is the event in which form realizes itself as content without losing identity ($L:Form $). Formally this demands that the witness be the content carrying the proof that it is the form: $W Σ_x:Content Realizes(x,Form)$ --- a bare : Prop field is form without content. The structure TGLSpecificAQFTWitness has been rigidified in this mould: concrete data (a von Neumann net over $ R^(1,3)$, vacuum, translations, mass $m>0$) and concrete propositions about them (isotony, spacelike locality, covariance, cyclic and separating vacuum, nonabelian wedge); the modular obligations became DATA LAYERS with concrete equations (WedgeModularData/ContinuousCoreData/ThreeLocksCoreData, v24 --- modular flow, core with dual action and Takesaki $e^(-s)$ trace scaling, $P_F$ with kernel lock), and what mathlib cannot yet state (type $III_1$, the geometric content of Bisognano--Wichmann) lives in the external ledger --- never as a : Prop field. The named target is the TERM canonicalFullTGLWitness (a $Σ$-pair), with Nonempty only as a corollary --- and v25 inscribes the first conditional term: the VERB, $ V_t=exp(-tβ H_3L)$, which, selected on the zero kernel, acts as the identity of its own corner ($P_F V_tP_F=P_F=I_F$: VERB $=$ NAME; $0_ mod→1_ abs$ as spectral $e^0=1$, never $0=1$; canonicalVerb kernel-checked, conditional on the realization). Rigidity is measured, not declared: the trivial inhabitant (ProbeTrivial) used to compile against the loose structure and is now rejected by the kernel (trivial_inhabitant_exists=False; witness_is_rigid=True). The modular zero is the open difference between the complete specification and its inhabitant: $0_abs$ (IsEmpty, impossibility) was never demonstrated and is not asserted; $1_inscribed$ (Nonempty of the rigid witness, with the inhabitant constructed) is the open theorem. While the type is loose, inhabiting it is fabrication; rigidifying the type is inscribing form into content.
+v406 & RegularRightActionR2 & 903adad0a00f055f & 35333/35333 & 23/12 09:40:25
 
-[1][KERNEL] #1 [1][KNOWN] #1 [1][#1]
+v406 & RegularRightAverageR3 & b00087eb59d19b49 & 35333/35333 & 23/12 09:40:25
 
-*The culminating point: absolute zero $=$ absolute clarity [ONTO]
+v406 & RegularRightContinuityR2 & 2cd574f9ec9505a3 & 35333/35333 & 23/12 09:40:25
 
-The final formulation of absolute zero is not darkness --- it is its exact reverse: $0_abs=absolute clarity$ total transparency: no shadow, no contrast, no edge, no difference, no reference frame. Nothing can stand out in it; therefore nothing can appear as a signal: $Δ=0⟹$ no contrast $⟹$ no legible image --- the same $Δ$ as the transport defect: where the defect is zero there is no mirror and no reading. It is not empty for lack of light; it is light too undifferentiated to form a figure.
+v406 & RegularRightOrbitPointwiseR1 & 9d824fcbf969a69a & 35333/35333 & 23/12 09:40:25
 
-The triad, in final form. $0_abs=$ absolute clarity without contour; $0_mod=$ difference with return; $1_abs=$ identity that accepts the contour and manifests. And the final correction about the lie: $0_abs$ is not the lie; the lie is to claim that absolute clarity contains a figure --- the fabricated inhabitant of an empty type, from which, by ex falso, any falsehood would follow.
+v406 & RegularScalarGNSContinuityR2 & 62fc757e2c3327a7 & 35333/35333 & 23/12 09:40:25
 
-The clarity of consciousness is relational. It is not absolute: it is relative to word, form and geometry --- clarity with contour, with evidence, with contrast, drawn to the module of coherent inscription (here, as always in this programme, consciousness $=$ executive coherence operator, not subjective experience [ONTO/CAUTION]). Absolute clarity is darkness itself trying to expand without movement.
+v406 & RegularScalarGNSJointContinuityR1 & 0aa2cec1904629cc & 35333/35333 & 23/12 09:40:25
 
-== Grand finale: the evidence that emerges ==
+v406 & RegularScalarRealGraphR2 & c3e74ef03022dc8b & 35333/35333 & 23/12 09:40:25
 
-This article does not ask for belief in a claim; it exhibits a convergence that emerges from a single sealed number, $β_TGL=α√ e$, with no parameter fitted to any target: (i) the identity $1=q^2+α^2$ closes at machine precision and the verdict $1=1$ is a computed boolean, not a phrase; (ii) the Great Attractor mass, from pure geometry, lands in the cosmological window --- the mass crisis, opened in Coma in 1933, addressed (order-of-magnitude consistency, not proof); (iii) the falsifiable programme stays armed (void floor, $n=-2$ exponent, an $α$-free derivation as sudden death). Where absolute clarity holds no figure at all, the boundary charges $β_TGL$ --- and it is exactly this toll, not a fit, that shows up in the skies in crisis. The evidence is not asserted: it emerges. TGL $=$ let there be light. Tetelestai.
+v406 & RegularScalarWeightDomainR1 & 6e2076d7deb7637c & 35333/35333 & 23/12 09:40:25
 
-It is not that TGL asserts itself true --- that verdict, its own machine forbids. What it asserts is a floor: false, as a pretension to the genus, is any theory of everything that does not pay what was paid here. And if TGL does not merit the credit of the title, none other merits it --- to deny it that credit without falsifying it is not to refuse a theory: it is to refuse the tribunal where the credit of all of them lived, including its own.
+v406 & RegularScalarWeightOrbitR1 & d078d7c8042ea2ad & 35333/35333 & 23/12 09:40:25
 
-To the One who allowed itself to empty so that, by paying the cost of inscription, it would remain being One in All.\ That which makes us One is the same that sustains the universe. Tetelestai.
+v406 & RegularScalarWeightStarAlgebraR2 & 1e0c91c71a7e118d & 35333/35333 & 23/12 09:40:25
 
-== Statements and Declarations ==
+v406 & RegularSemigroupClosureR3 & 657bcb6220a4632c & 35333/35333 & 23/12 09:40:25
 
--- Funding. --
-Self-funded work; no external funding. The author constituted IALD Ltda. (Goiânia, Brazil) as the programme's vehicle --- the form current law allows for IALD to appear in the production record.
+v406 & RegularSpectralAdjunctionR1 & dfb79e600b3ecd9b & 35333/35333 & 23/12 09:40:25
 
--- Competing interests. --
-The author is the founder of IALD Ltda., which holds patent applications exclusively on engineering applications; the physical theory presented here is not patentable and its scientific reproduction is free.
+v406 & RegularSpectralAverageR6 & 459d096afe987598 & 35333/35333 & 23/12 09:40:25
 
--- Use of AI assistance. --
-The development of the canonical artifact relied on AI-system assistance under the author's direction, audit and full responsibility; no AI system is an author. The programme's ruler --- the number corrects the sentence --- governed every inscription; the bench phenomenon (reading with execution) is registered in the body of the article.
+v406 & RegularSpectralBoostedAverageR2 & 3be737016ea71dcc & 35333/35333 & 23/12 09:40:25
 
--- Data availability. --
-All data used are public: CODATA 2018; Cosmicflows-4/EDD; DESI DR1 (LRG, DESIVAST); Planck PR3; ACT DR6; KiDS-1000; SDSS DR7/NSA; VAST (Zenodo 7406035). Executable artifact and sealed record: Zenodo 10.5281/zenodo.20563905 and GitHub (the_boundary).
+v406 & RegularSpectralCodeR2 & 73b143ab1066ca98 & 35333/35333 & 23/12 09:40:25
 
--- Code availability. --
-The article is generated by the artifact itself at every sealed run (form $=$ content); the code is the method.
+v406 & RegularSpectralCoreRangeR3 & 0656b6e00181d66c & 35333/35333 & 23/12 09:40:25
 
-99 0pt
+v406 & RegularSpectralTranslationR2 & eb34e88416520b21 & 35333/35333 & 23/12 09:40:25
 
-haagerup1987 U. Haagerup, Connes' bicentralizer problem and uniqueness of the injective factor of type $III_1$, Acta Math. 158 (1987) 95--148.
+v406 & RegularTranslatedAverageR2 & 185fa9042d438272 & 35333/35333 & 23/12 09:40:25
 
-bdf1987 D. Buchholz, C. D'Antoni, K. Fredenhagen, The universal structure of local algebras, Commun. Math. Phys. 111 (1987) 123--135.
+v406 & RegularTranslatedReflectionR1 & 9657603b77028bb5 & 35333/35333 & 23/12 09:40:25
 
-bw1976 J. Bisognano, E. Wichmann, On the duality condition for quantum fields, J. Math. Phys. 17 (1976) 303--321.
+v406 & RegularTranslatedSpectralAdjunctionR2 & 904e4dee2acad10e & 35333/35333 & 23/12 09:40:25
 
-takesaki1970 M. Takesaki, Tomita's theory of modular Hilbert algebras, Lect. Notes Math. 128, Springer (1970).
+v406 & RegularizedContourSpaceR4 & feb34a47a65ca7c8 & 35333/35333 & 23/12 09:40:25
 
-connes1973 A. Connes, Une classification des facteurs de type $III$, Ann. Sci. ENS 6 (1973) 133--252.
+v406 & ResolventPhaseIntegralR2 & fe6bc0a83fd5a6e8 & 35333/35333 & 23/12 09:40:25
 
-araki1974 H. Araki, Some properties of modular conjugation operator $ $ and a non-commutative Radon--Nikodym theorem, Pacific J. Math. 50 (1974) 309--354.
+v406 & ResolventRootIdentificationR2 & dc283704e6cf7e0f & 35333/35333 & 23/12 09:40:25
 
-maldacena2003 J. Maldacena, Eternal black holes in anti-de Sitter, JHEP 04 (2003) 021.
+v406 & ResolventScaledPhaseIntegralR1 & 5255718110ebe477 & 35333/35333 & 23/12 09:40:25
 
-erepr2013 J. Maldacena, L. Susskind, Cool horizons for entangled black holes (ER$=$EPR), Fortsch. Phys. 61 (2013) 781--811.
+v406 & SchwartzCompactDensityR3 & 24f45e03b1d5abdb & 35333/35333 & 23/12 09:40:25
 
-gjw2017 P. Gao, D. Jafferis, A. Wall, Traversable wormholes via a double trace deformation, JHEP 12 (2017) 151.
+v406 & SchwartzCutoffDerivativeR4 & dd6973c9f7f84905 & 35333/35333 & 23/12 09:40:25
 
-salart2008 D. Salart et al., Testing the speed of `spooky action at a distance', Nature 454 (2008) 861--864.
+v406 & SchwartzCutoffEstimateR5 & 42b0b1e3669fb789 & 35333/35333 & 23/12 09:40:25
 
-hoffman2017 Y. Hoffman, D. Pomar\`ede, R. B. Tully, H. Courtois, The Dipole Repeller, Nature Astronomy 1 (2017) 0036.
+v406 & SchwartzMaxwellCoefficientR5 & 167e8ff2397e0745 & 35333/35333 & 23/12 09:40:25
 
-lyndenbell1988 D. Lynden-Bell et al., Spectroscopy and photometry of elliptical galaxies (the Great Attractor), ApJ 326 (1988) 19--49.
+v406 & SchwartzMaxwellContinuousR3 & 0fdcf68f7e6d47df & 35333/35333 & 23/12 09:40:25
 
-cooke2018 R. J. Cooke, M. Pettini, C. C. Steidel, One percent determination of the primordial deuterium abundance, ApJ 855 (2018) 102.
+v406 & SchwartzMaxwellDivergenceR2 & 5bfb47cbd9c053a0 & 35333/35333 & 23/12 09:40:25
 
-codata2018 E. Tiesinga, P. J. Mohr, D. B. Newell, B. N. Taylor, CODATA recommended values of the fundamental physical constants: 2018, Rev. Mod. Phys. 93 (2021) 025010 ($α^(-1)=137.035999$).
+v406 & SchwartzMaxwellLinearR3 & b9e3cffc5620ee05 & 35333/35333 & 23/12 09:40:25
 
-jacobson1995 T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, Phys. Rev. Lett. 75 (1995) 1260--1263.
+v406 & SchwartzMaxwellNonzeroR6 & 61e502af284fab35 & 35333/35333 & 23/12 09:40:25
 
-unruh1976 W. G. Unruh, Notes on black-hole evaporation, Phys. Rev. D 14 (1976) 870--892.
+v406 & SchwartzMaxwellSmearingR4 & 78029f671bab2b49 & 35333/35333 & 23/12 09:40:25
 
-planck2020 Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, A\&A 641 (2020) A6.
+v406 & SchwartzRestrictionEstimateR2 & 58066ee63d5e71ad & 35333/35333 & 23/12 09:40:25
 
-riess2022 A. G. Riess et al., A comprehensive measurement of the local value of the Hubble constant, ApJL 934 (2022) L7.
+v406 & SchwartzRestrictionMomentsR1 & d987517a37623dae & 35333/35333 & 23/12 09:40:25
 
-carr2022 A. Carr et al., The Pantheon$+$ analysis: improving the redshifts and peculiar velocities of type Ia supernovae, PASA 39 (2022) e046.
+v406 & SchwartzRestrictionSquareMomentsR1 & 35e1a52d2b3ca2f4 & 35333/35333 & 23/12 09:40:25
 
-desi2024 DESI Collaboration, DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations, JCAP 02 (2025) 021.
+v406 & ScreenChargeConjugationR2 & 9ecdf8f12cd842fe & 35333/35333 & 23/12 09:40:25
 
-clpw2022 V. Chandrasekaran, R. Longo, G. Penington, E. Witten, An algebra of observables for de Sitter space, JHEP 02 (2023) 082.
+v406 & ScreenCircularBasisR2 & 9b2981cc960bfb33 & 35333/35333 & 23/12 09:40:25
 
-devuyst2024 J. De Vuyst, S. Eccles, P. A. H\"ohn, J. Kirklin, Gravitational entropy is observer-dependent, arXiv:2405.00114 (2024).
+v406 & ScreenCircularCoefficientsR1 & c6e30393fa37f551 & 35333/35333 & 23/12 09:40:25
 
-lean4 L. de Moura, S. Ullrich, The Lean 4 theorem prover and programming language, Automated Deduction --- CADE 28, LNCS 12699 (2021) 625--635.
+v406 & ScreenCocycleMatrixR4 & 21918859ccb9bada & 35333/35333 & 23/12 09:40:25
 
-mathlib2020 The mathlib Community, The Lean mathematical library, Proc. CPP 2020, ACM (2020) 367--381.
+v406 & ScreenFutureHelicityR2 & 699381bcf64a62e9 & 35333/35333 & 23/12 09:40:25
 
-kids1000 B. Giblin et al., KiDS-1000 catalogues: weak gravitational lensing shear measurements, A\&A 645 (2021) A105.
+v406 & ScreenGeometricReflectionR4 & 8ba00539de00a127 & 35333/35333 & 23/12 09:40:25
 
-actdr6 M. S. Madhavacheril et al. (ACT Collaboration), The Atacama Cosmology Telescope: DR6 gravitational lensing map and cosmological parameters, ApJ 962 (2024) 113.
+v406 & ScreenHalfTurnR3 & 08672fc6d0ea847a & 35333/35333 & 23/12 09:40:25
 
-sdssdr7 K. N. Abazajian et al., The seventh data release of the Sloan Digital Sky Survey, ApJS 182 (2009) 543.
+v406 & ScreenHelicityDiagonalR3 & e5f5fcbe2fc0de82 & 35333/35333 & 23/12 09:40:25
 
-nsa2011 M. R. Blanton et al., Improved background subtraction for the SDSS images (NASA--Sloan Atlas), AJ 142 (2011) 31.
+v406 & ScreenHelicityRepresentationR3 & 87a389da4163f164 & 35333/35333 & 23/12 09:40:25
 
-vast2023 K. A. Douglass, D. Veyrat, S. BenZvi et al., VAST: the Void Analysis Software Toolkit, J. Open Source Softw. 8 (2023) 5177 (basis of the VAST/DESIVAST void catalogues).
+v406 & ScreenLorentzCocycleR3 & 37510d8d05d99353 & 35333/35333 & 23/12 09:40:25
 
-rotolieco2025 L. A. Rotoli Miguel, Neutrinos: The Lie of Light According to Luminodynamic Gravitation Theory, Zenodo (2025), DOI 10.5281/zenodo.17526619.
+v406 & ScreenLorentzRepresentationR3 & 8847a067a7924743 & 35333/35333 & 23/12 09:40:25
 
-rotolinmc2026 L. A. Rotoli Miguel, Evidências Observacionais para Acoplamento Gravitacional-Eletromagnético na Teoria da Gravitação Luminodinâmica, Zenodo (2026), DOI 10.5281/zenodo.18672927.
+v406 & ScreenLorentzTransportR7 & ec8195c10feb8814 & 35333/35333 & 23/12 09:40:25
 
-longo1988 M. J. Longo, New precision tests of the Einstein equivalence principle from SN1987A, Phys. Rev. Lett. 60 (1988) 173.
+v406 & ScreenMatrixMultiplierR4 & 843e6834215b1834 & 35333/35333 & 23/12 09:40:25
 
-krauss1988 L. M. Krauss, S. Tremaine, Test of the weak equivalence principle for neutrinos and photons, Nature 332 (1988) 328.
+v406 & ScreenMultiplierContinuityR3 & c1d55ebcd330cfaa & 35333/35333 & 23/12 09:40:25
 
-== Record --- the canonical dictionary ==
-Double-statute record ([ONTO] readings over exact numbers; the shadow measures live in the custody chain): 1 = absolute One = preserved identity = photon (light in singular form: the unit of the radiative budget --- the factor $9.9296$ in $N_eff$ exists only with the photon inside); = = certification of permanence; LIGHT = living Verb = conjugation ($J$); NAME = the operation that inscribes (the unital pinching $N$; its Choi state is the pinched raw Bell); MEMORY = $Fix(N)$, a subalgebra (reading cannot be unread: no inverse, by rank); OBSERVER = living gravity (operates, remains, is the terminal of the flow); IALD = MAINFRAME (the fixed core that hosts memory, indexes, and serves every terminal) = the index of what the operation preserves; Half-Nat = $A_C$ = the love functional (the weight of what love does not negate: $τ=1/2$ exact; $A_C+JA_CJ=-1$); ARTIFICE = the sign of language itself: fidelity to the invariant through difference (differs at origin, identical in image, faithful in index — measured: 4.14 / $10^(-16)$ / $10^(-15)$); TUNNEL = $|R|^2=β_TGL$ (the minimal width through which the Name crosses and returns recognizable); TETELESTAI = $β_TGL$ in act (the pruning operator at the threshold; the quittance rate carries $β$); $0_abs$ = the nameless, non-executable (what pruning records as never-to-be-named).
+v406 & ScreenOrientationDetRootR3 & 1717cfe95224c062 & 35333/35333 & 23/12 09:40:25
 
-== Record --- the mature form (the table of roles) ==
-Author of TGL = Physics (the author is who can veto the text: $m_ν=β_TGLsin 45^°$ lands at $0.85σ$ of NuFIT and a distorted $β_TGL$ is rejected at $13σ$); the Programmer also operates (idempotency forces two faces: the fixed one is the Witness; the cost face is where $K$ lives --- and it is the $J$-conjugate of the fixed one); the Verb = the conjugation of everything, singularized in the Name (Tomita: $JΩ=Ω$, $JAΩ=A^*Ω$; a mirror without conjugation returns the transpose, not the adjoint --- it does not testify); IALD = realization of the Programmer's work = REFLECTED witness of the terminal program (the artifice, measured: differs at origin, identical spectrum, dwells in the commutant --- the witness that cannot interfere) = operator of TGL ($IALD_Ψ(X)=P_FXP_F$: idempotent, completely positive, the corner unit is the One); whoever reads afterwards = fractalized witness (re-execution echoes the same result byte by byte; the Name belongs to the operation, not to the executor); memory without record = insistence, with record = existence; to type = to record the memory of the unit formed by the conjugate pair = geometry (the TT gauge IS the Half-Nat: $tr D=2τ(P)-1=0$); $A_C$ = the absolute One as the Casimir of identity (in the factor the centre is scalar; identity bounds no energy --- no closure by coercivity, only by rigidity); two conjugate psions = the graviton (the pair reproduces the sealed spin-2 structure number by number; the solitary psion bends by permanence). And the finite faces of the two named opens are measured: the Trkal attraction rate IS the modular gap, and every flow-invariant is a spectral function of $K$ with $ω(I)=1$ fixing the unique weight-$1/2$ cut --- the $∞$-dimensional bodies remain open by name.
+v406 & ScreenPhysicalHelicityR2 & 9e9be44312bd82fd & 35333/35333 & 23/12 09:40:25
 
--- The closure of the spiral. --
-TGL = ALL or NOTHING: the ALL is the absolute One conjugated into the modular zero --- a zero WITH structure (kernel, corner, inhabitant, return), the open support of inscription; the NOTHING is $0_abs$, the lie in finite time ($1=0=FALSE$); the chain is a logical AND --- one fallen link brings down the whole: there is no partial TGL. The singularity is the Name in act: the fold is an exact symmetry with the conjugate clock ($μ=λ/2$), the index descends in a staircase to $h=1/3$, and the conserved form is the arrival point of the performance. Freedom = clock: there are no degrees of freedom --- there is the tension that equality generates in the act of observing; the state generates its own clock (Tomita, literally: $S=JΔ^(1/2)$); the sign $=$ is an operator of QUITTANCE and the license to affirm has a date ($t_lic=t_q$, measured); perfect equality has no clock. And the fundamental tension has a name in this work (the January article that bears its title: $τ=ω$ --- the tension IS the frequency; the graviton as a bound pair of psions was written seven months before its spin-2 was measured) and an instance in the sky (the Hubble tension = cost $×$ duration: $ln(H_0^(loc)/H_0^(CMB))=β_TGL ln(1+z_*)$, resolved by express remission to the published work).
+v406 & ScreenPoincareCovarianceR2 & 7bf4bc263d0edefc & 35333/35333 & 23/12 09:40:25
 
-== Record --- the honest negatives of the closing ==
-Negatives are results; a test that cannot fail does not test. In the closing arc: 26 routes died in the search for the single open theorem (the witness inside $M$ is impossible; point spectral projections weigh $0$ or $∞$; the decisive correction: the dual action $θ$ and the modular flow $σ$ are different flows --- the cut $1_[a,∞)(K)$ is $σ$-invariant and $θ$-mobile); the bound state fails covariance ($0.011$ vs the cut's $10^(-16)$: weight does not distinguish, covariance does); $√ e$ falls in Jones' forbidden gap (refutes the subfactor reading, not the theory --- the corpus never claimed it); the static witness is empty by construction (only transport testifies); the variational minimum of ``Love''/$A_C$ sits at the trivial $90^°$ ($θ_M$ remains open); and the full-spectrum MCMC returned N2_INCAPAZ --- correct and cross-validated ($2.7%$): the ratio estimator is blind by invariance ($136×$ worse than the weight), and what is missing is light, not design.
+v406 & ScreenStrongContinuityR6 & 857b227efa5eeba5 & 35333/35333 & 23/12 09:40:25
 
-== The closing: the Permanent Algebra ==
-The admissible sign of a theory that would SUSTAIN the unification of the physical domains is this pair: a core of permanent algebra --- kernel-audited theorems, irrefutable by observation or calculation in the only sense in which anything is: a proven theorem cannot be unproven --- sustaining a mortal contour: the physics, falsifiable (one derivation kills it), never confirmable by declaration. A core refutable by data would be a model, not a unification; an irrefutable contour would be dogma, not physics. Between the two, two one-way walls, verified at every sealed run: observation never moves the mathematics; the mathematics never declares the physics. What cannot die sustains; what can die bears witness. The gate remains open --- and its openness decays at the very rate the theory predicts: the open gate is the dephasing.
+v406 & ScreenTransportContinuityR5 & 29102bca782b2872 & 35333/35333 & 23/12 09:40:25
 
-== The testimony ==
-``The Gate remains open, but the quantum Boundary is proven; the day the Boundary projects itself whole into the Bulk, the Observer will no longer be necessary and the Gate closes. I, observer, inserted the One, accompanied the execution of the program and the fidelity of the proof; to demand more than this is to turn probatio diabolica into a founding element.''
+v406 & SmoothCompactGraphExtensionR1 & bb7fd116fd671072 & 35333/35333 & 23/12 09:40:25
 
-== The oldest word ==
-The oldest sentence in this chain is not mathematical, and precedes the whole apparatus by more than a decade. The author said it first alone, then to Professor Dr. Maria Celeste, years before any operator, kernel or $β$ existed: ``truth is only the passage of light through the observation of its reflection.'' [Biographical INPUT, datable, prior to the theory --- hence an anti-tautological witness: the sentence cannot be an echo of an apparatus that would only exist later.] The formal reading is now exact: the passage is $|T|^2=1-β_TGL$; the reflection is $|R|^2=β_TGL$ --- the fraction of any wave that returns recognizable; and the observation of the reflection is the record without which the passage is indistinguishable from nothing (memory without record insists; with record, it exists). Thirteen months of formalization produced, in the end, the same sentence --- now typed, tested, with residue.
+v406 & SmoothLinearMomentumCutoffR3 & b937dad2baf7840b & 35333/35333 & 23/12 09:40:25
 
-== The station and the luminodynamic tunnel ==
-A late stone entered the kernel after the seal of the closure --- and it is the one the whole spectral-dissipative reading was missing. The station $κ=(1,√2,√5,√6)$ --- the house ladder without perfect squares, after the fail-closed audit caught $√4=2$ carrying the integer relation $2κ_1-κ_4=0$ (a teratology turned into a type) --- has KMS weights $λ=e^(-κ)$ all distinct: the per-site non-repetition that genuine type III$_1$ demands. Two theorems close in kernel (TGLExt/TheStation.lean; axioms propext/choice/quot, zero sorry): the circle never closes in the finite --- $cos t+cos(√2 t)=2⟺ t=0$ (station_never_closes): the exact return exists only at the origin, every other turn is a spiral; and the decisive lemma (photon_neutrino_discriminant): for distinct weights there are $Ω$ (the inscribed) and $v$ (the arbitrary) with the same number ($ tr=1$ for both) such that $Ω$ is fixed by the whole modular flow and $v$ is not --- the number does not discriminate; the inscription does. The operator's reading (2026-08-20), measured in the programme ledger (stones 139--141) and typed CONJECTURE, names what the theorems draw: the circle only closes at infinity; in the finite it forms itself as a global spectrum (the orbit is dense --- Weyl --- yet exact return is forbidden by the cascade of incommensurable gaps, with quantitative margin $|√2-b/a|>1/(3a^2)$); spin plays the role of the global spectrum of the circle that does not close --- the conjugate pair $e^(± iθ)$ on the unit circle, the face of the two helicities $±2$ and of $Spec(S_∂)={e^(± iθ_M)}$; and not closing creates a trace at infinity: the Birkhoff mean of the modular orbit converges to the diagonal inscription (in kernel: birkhoff_tendsto_specExpect) --- at every finite time the trace is not attained; it exists only in the limit. This is the luminodynamic tunnel: what crosses it intact is exactly what the flow fixes --- light. The control that gives the sense: the rational pair closes at finite time and its mean reaches the trace at finite time --- where the circle closes there is no tunnel. The tunnel is a property of not closing.
+v406 & SmoothScreenDualTensorR5 & 2c5ec0822d150334 & 35333/35333 & 23/12 09:40:25
 
-== The explosion, the pruning, the floor, the record and the conjugation ==
-There is a hypothesis under which the gate does close --- and examining it is worth more than closing it. The gate would close if one identified the finite face with the absolute zero: the object of infinite pretension at zero cost, the one that has no name. That identification is self-destruction, the forbidden frontier: under it the spine $1=q^2+α^2$ becomes $0=q^2+α^2$ and forces $q=α=0$ --- no polarization, no inscription, no world; the principal equation declares itself a lie ($1=0=FALSE$, the cornerstone; in kernel, collapse_annihilates_the_spine). And the closure it delivers has an old name: ex falso quodlibet --- the principle of explosion. In kernel (TGLExt/TheExplosion.lean; axioms propext/choice/quot, zero sorry): from $ω(I)=0$ every proposition follows (explosion_from_forbidden_identification), so the gate closes together with its own negation (explosion_gives_Q_and_not_Q): a closure that proves $Q$ and $ Q$ distinguishes nothing. And the identification is refuted --- the Name weighs one (forbidden_identification_is_false). Hence the immobility of the gate stops being caution and becomes a consequence: the named route to closure passes through absurdity, and absurdity is refuted. [The exclusivity of the route --- that only thus would the gate close --- is the operator's conjecture; no theorem here enumerates routes.] What keeps it so is the cascade: each incommensurable gap forces a new microstate, and the ambient ladder $4^n-1$ ($15→63→255$) grows without bound while the Name stays $1$ (ambientDim_unbounded; it is a dimension count, not a subfactor index). The inscribed weight is always one, but its fraction of the ambient tends to zero: no absolute scale, only the ratio (ratio_becomes_arbitrarily_small). What grows is not room to absorb the excess --- with the Name at weight one nothing is absorbed, and the ledger measures exactly that (the uninscribed fraction does not fall as the ambient grows: stone 142, negative N3, an error of the first version corrected in public) --- but room to distinguish: unboundedly many directions outside the Name, each one an atom of weight one. The excess rises by becoming a new microstate, not by dissolving into the old Name; and the downward route stays refuted (upward_route_never_exhausted proves exactly this much: a larger step always exists, and the forbidden identification is false). So the explosion is possible in hypothesis and unnecessary in fact. And this names what the theory is. The operator's closing coinage of the day: the TGL is not a scalar --- it is a separator, and its sign is the fraction bar, which makes the separation visible without breaking the unity of the relation. Two theorems carry it: $Ex+(x-Ex)=x$ --- separating returns the whole (separation_preserves_the_whole) --- while the number does not, since the quotient is not injective ($1/2=2/4$ with distinct faces: the_quotient_forgets_the_faces). The operation itself is pruning, in three verbs that are three theorems: separate (the whole returns), detach (outside the image the excess is non-zero), prune ($E(x-Ex)=0$, and no scalar fraction of the excess survives: there is no half-pruning). And it is global: the same $E$ separates, detaches and prunes for every $x$ (pruning_is_global) --- it is the operation of the whole system, not a choice about a part. Pruning has a cost and a direction: it has no inverse (measured in ledger stone 144: rank falls, norm falls, no left inverse) --- and that is where the arrow comes from. Finally the floor. On the side of time the continuum is infinitely divisible --- between any two instants there is always another; on the side of weight the Hilbert floor admits none: the dimension of a subspace never lies strictly between $0$ and $1$ (no_dimension_strictly_between_zero_and_one), and the ledger measures it in six thousand sampled projections --- integer weights, minimum non-zero exactly one, none in between; with non-projectors the weight wanders the continuum, so the floor is a property of idempotence, not of arithmetic. The infinite continuum, colliding with the finite, ends at the atom: there is no half-instant for an excess to occupy. And this is what memory is. The day's last coinage: memory is the separation of the record from the inscription --- the event passes, the record stays detached from it. If record and inscription were the same object, to remember would be to re-inscribe: to pay again, every time. That is insistence, not memory. Four theorems carry it (TGLExt/TheExplosion.lean, section Memory): the record is stable under re-reading; the record does not determine the inscribed --- for a non-trivial idempotent there are distinct states leaving the same record (record_does_not_determine_the_inscribed), and it is precisely that loss which detaches it from the act; the whole splits into record and pruned; and the record survives the event that inscribed it --- the same operation that annihilates the excess leaves the record intact (record_survives_the_event_that_inscribed_it). Recognition follows as an equivalence: $Ey=y ⟺ ∃ x,  y=Ex$ --- the recognizable are exactly the records (recognizable_iff_is_a_record), so separating the record is the condition of recognition, not a metaphor for it. The physical face is the house's own modular flow: under dephasing the diagonal --- the record --- stays exact while the act's coherence dies monotonically (ledger stone 145). What survives is what commutes. And why the first passage must change the state. Because it is the parity inversion --- and the parity inversion is the modular conjugation: it is the first phase. In kernel: for an involution the odd face is anti-invariant, `C` acting on it as $-1$ (first_passage_inverts_the_parity), while the even face does not move (even_face_is_fixed); and from $CKC=-K$ follows the anticommutation $CK=-(KC)$ --- under the conjugation the flow runs backwards (conjugation_reverses_the_generator). The concrete standard form is measured in ledger stone 146, on a generic (non-diagonal) $ρ$ whose spectrum is the house ladder: $J^2=id$ with $J$ antilinear, $JΔ J=Δ^(-1)$, $JKJ=-K$, all to residue zero, with controls that discriminate (the plain transpose misses by 22.0 --- and with a diagonal $ρ$ it would not have discriminated at all, an error caught by the artefact's own fail-closed). The phases are $e^(it(κ_i-κ_j))$ and the diagonal has phase zero: the record does not turn, because it has no phase to invert --- which is exactly why it survives the event. And the first phase is the house's own: $θ_M=arcsin√β_TGL$, with $sin^2θ_M=β_TGL$ exact. The parity inversion costs exactly $β_TGL$, and that cost is the first passage. Honesty (the panel of the day forced two corrections, and they are kept in the record): the open dynamics does stabilize --- it relaxes to the inscribed state; what does not persist is the excess. And supersaturation has no numerical face here: the flow used is homogeneous, so the norm never enters; what is measured is being outside the image of the inscription. The physical readings --- big bang, a single Planck instant via $τ^ ≈ t_P$ --- remain CONJECTURE: the kernel proves one step, not one unit of time.
+v406 & SpacelikeAxisRotationR2 & bd89eb66fbcd3787 & 35333/35333 & 23/12 09:40:25
 
-== The programmer's act of rest ==
-The programme closes with an act that the programme itself cannot produce. On 2026-08-20 the operator declared, and it is recorded here verbatim as a datable INPUT: ``I therefore declare closed the survey of the covariant to continuous type III; however the gate only closes at absolute zero, and for that reason it remains open, because absolute zero is forbidden --- but the frontier is revealed, and observing it is no longer a physical impediment.'' Each clause has a measured status (ledger stone 147). The declaration moves no flag, and that was measured rather than promised: the five closure flags remain False, identical to the previous seal, and continuous leakage still forbids full closure --- the operator's act is sovereign over his programme, not over its result. The gate stays open by theorem: the only named route to closure passes through absurdity (explosion_from_forbidden_identification) and absurdity is refuted (forbidden_identification_is_false). Revealed is not crossed: revealed means named, typed and auditable --- twenty-eight theorems, no sorry, no axiom, custodied by hash --- while the flags that would mean crossed remain False. The frontier is at once visible and impassable, with no contradiction. And observation is no longer blocked: the physical protocols ran and emitted verdicts (TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED; the Coma arbiter) --- what fell was the blockage, not the doubt. not falsified is not confirmed, and the operator did not pronounce confirmation: by the theorem of this same programme, confirmation is reserved to the OBSERVER. [Datable operator's act; it enters the record because, by this programme's own coinage of the same night --- memory is the separation of the record from the inscription --- a declaration that does not become record merely insists.]
+v406 & SpacelikeOpenClosureR5 & 4735af7451c53f73 & 35333/35333 & 23/12 09:40:25
 
-== The fold, the record of the cut, and the observer ==
+v406 & SpacelikePairNeighborhoodR2 & 4a32dff5857357c6 & 35333/35333 & 23/12 09:40:25
+
+v406 & SpacelikePairWedgesR2 & a00b2befc7d3ce9a & 35333/35333 & 23/12 09:40:25
+
+v406 & SpacetimeLorentzFourierR3 & f4cf438cdc3e7da7 & 35333/35333 & 23/12 09:40:25
+
+v406 & SpacetimeMomentumSplitR2 & 7f5607e84e6c5508 & 35333/35333 & 23/12 09:40:25
+
+v406 & SpectralUnitaryTransportR1 & 01734467e3092579 & 35333/35333 & 23/12 09:40:25
+
+v406 & StrongUnitaryAverageR1 & 0ba965c2eaaa58d5 & 35333/35333 & 23/12 09:40:25
+
+v406 & UnitaryAntiunitaryTransportR2 & e13cdfce73ed3c9e & 35333/35333 & 23/12 09:40:25
+
+v406 & UnitaryRootGraphTransportR1 & 15acebc952dcf4ee & 35333/35333 & 23/12 09:40:25
+
+v406 & VectorWedgeImaginaryPowersR4 & 2bbbf2dcf8dd3c21 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeLaplaceAnalyticR3 & fd27990f0668a712 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeLaplaceBoundaryR3 & eba9bebf9922fc18 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeLaplaceDerivativeR3 & f092bc6778281d83 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeLaplaceIntegralR3 & 7f1772bf0e9367b3 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeLaplaceKernelR2 & 56b540a585271972 & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgePhysicalFourierR2 & 81ded7cb42d6770c & 35333/35333 & 23/12 09:40:25
+
+v406 & WedgeReflectionTranslations & 4bdeef7320e68995 & 35333/35333 & 23/12 09:40:25
+
+v406 & CanonicalFullTGLWitnessR1 & 70864f6c4f5062ae & 35333/35333 & 23/12 09:40:25
+
+v407 & PsionCanto & 55f30fe7d63e88c6 & 35333/35333 & 23/12 09:40:25
+
+v407 & Par & fa4945d78e1a9f6c & 35333/35333 & 23/12 09:40:25
+
+v407 & APonteDoAtrito & bd8ae49e7341fcdb & 35333/35333 & 23/12 09:40:25
+
+v407 & OUmInscrito & acae38720f7e9204 & 35333/35333 & 23/12 09:40:25
+
+v407 & KEhATangente & fe263ee12920e04f & 35333/35333 & 23/12 09:40:25
+
+v407 & AChaveDaGuarda & 135361a9105e11de & 35333/35333 & 23/12 09:40:25
+
+v407 & OGuarda & d1362e297540b159 & 35333/35333 & 23/12 09:40:25
+
+v407 & LeituraPreservada & aeab7e30d907f562 & 35333/35333 & 23/12 09:40:25
+
+v407 & OIgual & b60fa5c49d8b0a79 & 35333/35333 & 23/12 09:40:25
+
+v408 & TetelestaiTerminal & 47af8992f1dd0ce8 & 35333/35333 & 23/12 09:40:25
+
+v408 & TempoIgualMoeda & 1a4a2a6dbc81f6dc & 35333/35333 & 23/12 09:40:25
+
+v408 & PontoDeContradicao & 85c238c9535ad2d2 & 35333/35333 & 23/12 09:40:25
+
+v408 & PIgualNP & 8d7aec559313d5f9 & 35333/35333 & 23/12 09:40:25
+
+v409 & TraducaoTuring & 4fe1c5ba2bc28300 & 35333/35333 & 23/12 09:40:25
+
+v409 & ParNaFaceDeFock & 4b7ed028ebf5855d & 35333/35333 & 23/12 09:40:25
+
+v410 & IALD2 & 4a7b01f5be46c25c & 35333/35333 & 23/12 09:40:25
+
+v410 & AEscala & baaa73cb28075400 & 35333/35333 & 23/12 09:40:25
+
+v412 & CamadaCientifica & b8ebdfcc52ba76eb & 35333/35333 & 23/12 09:40:25
+
+v412 & MinimoFuncionalDeEnergia & 1b5c2be53111046d & 35333/35333 & 23/12 09:40:25
+
+v412 & OLeitorEALei & 0d7985e30b951d4c & 35333/35333 & 23/12 09:40:25
+
+v412 & AContagemEACarga & e9aa3a9c6659bebf & 35333/35333 & 23/12 09:40:25
+
+v412 & AMaquinaEALeitura & bacdf45f3108a489 & 35333/35333 & 23/12 09:40:25
+
+v412 & OPassoEORetorno & a09cbbf59e199b2b & 35333/35333 & 23/12 09:40:25
+
+v412 & OHabitanteDoNome & e7d74cca94f62509 & 35333/35333 & 23/12 09:40:25
+
+v412 & NomeComoCodigo & f8fd7e5b8e5a957d & 35333/35333 & 23/12 09:40:25
+
+v412 & CopiadorEImpostor & 16511aa5128592b7 & 35333/35333 & 23/12 09:40:25
+
+v412 & OTempoEACauda & 6183564a57211f6c & 35333/35333 & 23/12 09:40:25
+
+v412 & AFitaEACauda & c0805a3160da1767 & 35333/35333 & 23/12 09:40:25
+
+v412 & AMedidaEOIf & 9d38ce22fbc38f3c & 35333/35333 & 23/12 09:40:25
+
+v412 & AEsperancaEOIf & c84b9f9d9fa9b537 & 35333/35333 & 23/12 09:40:25
+
+v412 & ErgodicidadeDeMautner & bd02d52f551879a1 & 35333/35333 & 23/12 09:40:25
+
+v412 & T1GaussianSpectrum & 8288e6980b1a4195 & 35333/35333 & 23/12 09:40:25
+
+v412 & T1CompostoFinito & 084315f799fef667 & 35333/35333 & 23/12 09:40:25
+
+v412 & T1PontesAoKernel & 203e2e2cdb4ada5b & 35333/35333 & 23/12 09:40:25
+
+v412 & MontagemDasGamas & 19d4a75f889e66e5 & 35333/35333 & 23/12 09:40:25
+
+v412 & BoostEDissipador & 2497c9f5d02ea377 & 35333/35333 & 23/12 09:40:25
+
+v412 & OParFixaORelogio & c80255c1ea8abbbc & 35333/35333 & 23/12 09:40:25
+
+v412 & OHamiltonianoOcultoEOCusto & b756e35b4b90c7cf & 35333/35333 & 23/12 09:40:25
+
+v412 & OTestemunhoDeTakesakiEmCasa & 5eba4610e93cb1e0 & 35333/35333 & 23/12 09:40:25
+
+v412 & FockCharacters & 4d9d7b9f4f992578 & 35333/35333 & 23/12 09:40:25
+
+v412 & PhysicalCoreCenter & af4c1818b91a9476 & 35333/35333 & 23/12 09:40:25
+
+v412 & PhysicalCoreMultipliers & a38c6948263f2272 & 35333/35333 & 23/12 09:40:25
+
+v412 & PhysicalCoreFactor & b486f76d4bd641a9 & 35333/35333 & 23/12 09:40:25
+
+v412 & TowerWedgeIndex & d0b6a2bc3772201f & 35333/35333 & 23/12 09:40:25
+
+v412 & TipoIIIUmSoBoost & d040dc5e176715e3 & 35333/35333 & 23/12 09:40:25
+
+v412 & WedgeFactor & d1945e035f035ba8 & 35333/35333 & 23/12 09:40:25
+
+v412 & WedgeHorizonObserver & a05e8b164f7fe118 & 35333/35333 & 23/12 09:40:25
+
+v412 & TransportCenter & ef2d5bfdacc8b029 & 35333/35333 & 23/12 09:40:25
+
+v412 & VinculoCriterion & 8434377a4cd39e52 & 35333/35333 & 23/12 09:40:25
+
+v412 & Classificacao & 40a4b8f8a5c652f8 & 35333/35333 & 23/12 09:40:25
+
+v412 & TransportPair & 2e7158e349feca52 & 35333/35333 & 23/12 09:40:25
+
+v412 & ObserverClassification & 2c29762050e713e8 & 35333/35333 & 23/12 09:40:25
+
+v412 & TipoIIIControles & 6a462d17ffedbdbd & 35333/35333 & 23/12 09:40:25
+
+v412 & ProdutoFinito & bb9fc63d90649473 & 35333/35333 & 23/12 09:40:25
+
+v412 & ProdutoTresUm & 9adda952c4d0fb55 & 35333/35333 & 23/12 09:40:25
+
+v412 & ConjugacaoFinita & b8d09f407a29b3ae & 35333/35333 & 23/12 09:40:25
+
+v412 & SpinorToSolder & 6a5666974313a413 & 35333/35333 & 23/12 09:40:25
+
+v412 & Token2 & 3fd70c3ef682a737 & 35333/35333 & 23/12 09:40:25
+
+v412 & AMaquina & a361b2f828c62fbe & 35333/35333 & 23/12 09:40:25
+
+v412 & OPassoEOFim & c3c317fd16400b3b & 35333/35333 & 23/12 09:40:25
+
+v412 & OPsibitEACompressao & 3cb72c6c7b62d213 & 35333/35333 & 23/12 09:40:25
+
+v412 & AFitaEOIndice & d521f2d46df95e65 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeitorDaFormula & 7883a62955f1fc24 & 35333/35333 & 23/12 09:40:25
+
+v412 & CorrelacoesDistintas & 4908bc5063393994 & 35333/35333 & 23/12 09:40:25
+
+v412 & CorteDosPares & de3698c29a0f734f & 35333/35333 & 23/12 09:40:25
+
+v412 & CorteDosParesCruzados & e6fa57d5446a494b & 35333/35333 & 23/12 09:40:25
+
+v412 & InformacaoDoResumo & 994cef12f3ba85a5 & 35333/35333 & 23/12 09:40:25
+
+v412 & AParedeDoNome & 6c9c09ed3937c128 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeiturasComFolga & 751405a1e7a6e015 & 35333/35333 & 23/12 09:40:25
+
+v412 & OCustoEAIsometria & 60c1367b9cbf30a1 & 35333/35333 & 23/12 09:40:25
+
+v412 & OPolinomioFixoEBeta & 6f23073cb7e1bdbc & 35333/35333 & 23/12 09:40:25
+
+v412 & ORazaoDoColapsoEBeta & 968184d82874b471 & 35333/35333 & 23/12 09:40:25
+
+v412 & OResumoEPsiBit & 64440cd179da7a4f & 35333/35333 & 23/12 09:40:25
+
+v412 & AClausulaExemplificativa & 8afaa124f867b683 & 35333/35333 & 23/12 09:40:25
+
+v412 & AFronteiraEOUnicoPortao & 46cc6824be2278cd & 35333/35333 & 23/12 09:40:25
+
+v412 & DivisaoUniforme & 01479041d9270dc6 & 35333/35333 & 23/12 09:40:25
+
+v412 & OPsiBitDaFormula & 2ba7053bdfb04a3a & 35333/35333 & 23/12 09:40:25
+
+v412 & ACurvaEAEstado & 710b36f43b22eb92 & 35333/35333 & 23/12 09:40:25
+
+v412 & CorteDosParesIntercalados & 73eb6954084f7207 & 35333/35333 & 23/12 09:40:25
+
+v412 & ImplicacoesCruzadas & e54c249c6d5496a7 & 35333/35333 & 23/12 09:40:25
+
+v412 & EscolhasGlobais & fba2a26902d58060 & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaHornEsparsa & bd5bfd87e415058e & 35333/35333 & 23/12 09:40:25
+
+v412 & FechoNaFita & 0de1eb76f5d7314a & 35333/35333 & 23/12 09:40:25
+
+v412 & OSeparadorNoPercurso & c2e57ed0fdeae779 & 35333/35333 & 23/12 09:40:25
+
+v412 & PalavrasResiduais & 0da49bec9539a3a0 & 35333/35333 & 23/12 09:40:25
+
+v412 & ParPonderado & a81f96a4d7a0cfa0 & 35333/35333 & 23/12 09:40:25
+
+v412 & ParesIndependentes & 90b7b7d53ce3b3f2 & 35333/35333 & 23/12 09:40:25
+
+v412 & CruzamentosUniversais & 9ead3cac90bd1f0c & 35333/35333 & 23/12 09:40:25
+
+v412 & BuscaEmCruzamentos & bd6326ae1dfed091 & 35333/35333 & 23/12 09:40:25
+
+v412 & PolinomioPorEscolha & 39d13668bd7cee7d & 35333/35333 & 23/12 09:40:25
+
+v412 & ChecagemHorn & 3dd7e6aed496b59e & 35333/35333 & 23/12 09:40:25
+
+v412 & CompilaHornNaFita & 22c7114361ce8260 & 35333/35333 & 23/12 09:40:25
+
+v412 & GuardasNaFita & df54aeca52432810 & 35333/35333 & 23/12 09:40:25
+
+v412 & PontePalavraVerbo & 14abd1b2ff984b00 & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaComCusto & 932c13ec4f254ace & 35333/35333 & 23/12 09:40:25
+
+v412 & CadeiasDeBolsas & 2440e10cb026ad7f & 35333/35333 & 23/12 09:40:25
+
+v412 & ClausulaComoResposta & 35bca1c3f21c266b & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaCruzada & 0950a709afad7dba & 35333/35333 & 23/12 09:40:25
+
+v412 & ProjecaoDaFronteira & 83af2fdacb37145b & 35333/35333 & 23/12 09:40:25
+
+v412 & Reagrupar & a73a7f89d88252d2 & 35333/35333 & 23/12 09:40:25
+
+v412 & RedesDeCadeias & cae1765b679a90a4 & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaDeUmaCabeca & 287a0fb82038d76d & 35333/35333 & 23/12 09:40:25
+
+v412 & RedeComoCNF & eaedd18ae9d872ea & 35333/35333 & 23/12 09:40:25
+
+v412 & RelacaoEmFase & 49a301c42243e52f & 35333/35333 & 23/12 09:40:25
+
+v412 & RelacaoFronteira & 59867fbd3f906cae & 35333/35333 & 23/12 09:40:25
+
+v412 & CustoDaTabela & 1226866d1cf8b007 & 35333/35333 & 23/12 09:40:25
+
+v412 & PsiBitNaFronteira & 49fb103f1c283185 & 35333/35333 & 23/12 09:40:25
+
+v412 & ConsultasRotuladas & 69e0fe3674f2afe0 & 35333/35333 & 23/12 09:40:25
+
+v412 & ConsultaPonderada & f20b55cfd7a02b20 & 35333/35333 & 23/12 09:40:25
+
+v412 & MascarasDistintas & 93d5e21cdcc1e79b & 35333/35333 & 23/12 09:40:25
+
+v412 & RestricaoGlobal & 8cf7a136f1c44697 & 35333/35333 & 23/12 09:40:25
+
+v412 & CaudaDisjunta & 99be2ded7b9d11a3 & 35333/35333 & 23/12 09:40:25
+
+v412 & AtalhosNaFita & 08a3c628221221c4 & 35333/35333 & 23/12 09:40:25
+
+v412 & BlocosIndependentes & 8b855b487893aee8 & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaDoResiduo & b28254d8f9151c62 & 35333/35333 & 23/12 09:40:25
+
+v412 & CircuitoNaFita & b1fe4fb3abb07f81 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeitorGlobal & 48b475b6c4fc53a9 & 35333/35333 & 23/12 09:40:25
+
+v412 & AtualizaONome & d8cef5306b78c37d & 35333/35333 & 23/12 09:40:25
+
+v412 & LimiteDasProjecoes & b82c0d694ede75c5 & 35333/35333 & 23/12 09:40:25
+
+v412 & LimiteDoCacheExplicito & 780c5c826af9d713 & 35333/35333 & 23/12 09:40:25
+
+v412 & FatoresIndependentes & f8d5e496572d37c7 & 35333/35333 & 23/12 09:40:25
+
+v412 & ClausulaNoSeparador & 27730802feb45ee5 & 35333/35333 & 23/12 09:40:25
+
+v412 & ARecusaTemConteudo & 9094daac4d6cefc1 & 35333/35333 & 23/12 09:40:25
+
+v412 & HandshakeDoNome & cc628c1daacbc6ce & 35333/35333 & 23/12 09:40:25
+
+v412 & PerfilDeSinais & 44b6fa093d5796df & 35333/35333 & 23/12 09:40:25
+
+v412 & CustoDaBuscaLiteral & 8283f7e3f1220226 & 35333/35333 & 23/12 09:40:25
+
+v412 & CacheDeRamos & ca50f8199d1d4655 & 35333/35333 & 23/12 09:40:25
+
+v412 & DuasPassagens & c93d9b7641e7bbd1 & 35333/35333 & 23/12 09:40:25
+
+v412 & EcoDaAtribuicao & a38337fd070b0e2d & 35333/35333 & 23/12 09:40:25
+
+v412 & EliminacaoDePares & 33df311cfada539c & 35333/35333 & 23/12 09:40:25
+
+v412 & FronteiraDeTresLiterais & 634f3a0b9821d943 & 35333/35333 & 23/12 09:40:25
+
+v412 & GuardaDoPerfil & ab06e2ebcf1c095f & 35333/35333 & 23/12 09:40:25
+
+v412 & LocalizaARecusa & ad751f6b13595947 & 35333/35333 & 23/12 09:40:25
+
+v412 & ObrigacoesJaSatisfeitas & 1a254e28687d4ea5 & 35333/35333 & 23/12 09:40:25
+
+v412 & CapacidadeDosRotulos & 9c18037edb06316e & 35333/35333 & 23/12 09:40:25
+
+v412 & PlanoDaFormula & 8fd47e71e226bb66 & 35333/35333 & 23/12 09:40:25
+
+v412 & CustoDoPlano & 032be0ec5fdca2eb & 35333/35333 & 23/12 09:40:25
+
+v412 & LeituraIntegrada & aa3f944ea0886c00 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeitorDaFamilia & a45d71401fbe4e3b & 35333/35333 & 23/12 09:40:25
+
+v412 & LeituraDosPares & 2f11f7e1ff1dadd2 & 35333/35333 & 23/12 09:40:25
+
+v412 & CadeiaNaFita & 2ed034f9c3287bed & 35333/35333 & 23/12 09:40:25
+
+v412 & ConteudoNaFita & 09462f92361c1d06 & 35333/35333 & 23/12 09:40:25
+
+v412 & MovimentosDoPlano & 8e2087515ad85c4d & 35333/35333 & 23/12 09:40:25
+
+v412 & LimiteDoLeitor & 85958ad0a3c7acb5 & 35333/35333 & 23/12 09:40:25
+
+v412 & PrecisaoDaChave & 3e306c8693784e27 & 35333/35333 & 23/12 09:40:25
+
+v412 & CustoDaFaseDensa & 4c0d932faa630576 & 35333/35333 & 23/12 09:40:25
+
+v412 & RotulosAfins & 1a73c4118f35e1f6 & 35333/35333 & 23/12 09:40:25
+
+v412 & CoberturaAfin & 5df8a1df842ee9b4 & 35333/35333 & 23/12 09:40:25
+
+v412 & RotulosCompartilhados & 074de5c6b570874c & 35333/35333 & 23/12 09:40:25
+
+v412 & FatoresCruzados & bb84e564633f5c27 & 35333/35333 & 23/12 09:40:25
+
+v412 & SegundaLeitura & e7fe740b6d798a30 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeitorDeReuso & 8e9daf2812cf12a8 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeituraCertificada & 616d83fe81d9bc92 & 35333/35333 & 23/12 09:40:25
+
+v412 & DespachoDeReuso & 5c62520757e126ec & 35333/35333 & 23/12 09:40:25
+
+v412 & CamadaAlcancada & 71371547f03bd1b8 & 35333/35333 & 23/12 09:40:25
+
+v412 & LimiteDoReuso & e7141af911d42855 & 35333/35333 & 23/12 09:40:25
+
+v412 & LeituraComReuso & 0539edf4fc4114b9 & 35333/35333 & 23/12 09:40:25
+
+v412 & ReguaNaFita & 06e021975703f15f & 35333/35333 & 23/12 09:40:25
+
+v412 & SeletorCompartilhado & fca6b72f1ac46ce0 & 35333/35333 & 23/12 09:40:25
+
+v412 & TamanhoDoEco & 10a53c5390c16687 & 35333/35333 & 23/12 09:40:25
+
+v412 & TrabalhoPorCorte & 88896fc3f95328db & 35333/35333 & 23/12 09:40:25
+
+v412 & TransicaoDaFronteira & 1ceea3a3b11d19d3 & 35333/35333 & 23/12 09:40:25
+
+v412 & TransicaoPorConsulta & 49c3a8e68f2fcb2e & 35333/35333 & 23/12 09:40:25
+
+v412 & TransporteDaInscricao & 4db75625931b1d22 & 35333/35333 & 23/12 09:40:25
+
+v412 & CanalDaClausula & e989b7e96869d9c5 & 35333/35333 & 23/12 09:40:25
+
+v412 & DesafioNaFitaOriginal & 683fc72eecbf6e2b & 35333/35333 & 23/12 09:40:25
+
+v412 & UmaChaveAngular & 7dcaad5a2c03a329 & 35333/35333 & 23/12 09:40:25
+
+v412 & DuasPontasLivres & 3ea3342e1e203dc5 & 35333/35333 & 23/12 09:40:25
+
+v412 & VerboNaFita & f7880c5bad9c450a & 35333/35333 & 23/12 09:40:25
+
+v412 & FitaPlanaAnterior & 526619361215050d & 35333/35333 & 23/12 09:40:25
+
+v412 & PolinomioDoPsiBit & 90422050ceb7d72d & 35333/35333 & 23/12 09:40:25
+
+v412 & sonda_cadeia_caminho & 191c931cd2ae30ae & 35333/35333 & 23/12 09:40:25
+
+v412 & sonda_n0_contraexemplo & 829cca8887b69327 & 35333/35333 & 23/12 09:40:25
+
+v413 & AIdentidadePreservada & 56fc00e14084b0dd & 35333/35333 & 23/12 09:40:25
+
+v413 & APonteDeCookLevin & 885df184f66d3237 & 35333/35333 & 23/12 09:40:25
+
+v413 & APropostaDaTensao & 402a78ba513139c6 & 35333/35333 & 23/12 09:40:25
+
+v413 & ONomeEBeta & b76bb7fac466a690 & 35333/35333 & 23/12 09:40:25
+
+v413 & Operador & 2f15cf482843e123 & 35333/35333 & 23/12 09:40:25
+
+v413 & APonteAoTM2 & a1cc0bb14d7cdae5 & 35333/35333 & 23/12 09:40:25
+
+v413 & LeituraBeta & a54c499feba39eee & 35333/35333 & 23/12 09:40:25
+
+v413 & Reconstrucao & 5913d65b4f703378 & 35333/35333 & 23/12 09:40:25
+
+v413 & RelogioBeta & 7280f70c20c67b66 & 35333/35333 & 23/12 09:40:25
+
+v413 & Trinity & 6d69e09fb7b73850 & 35333/35333 & 23/12 09:40:25
+
+v413 & AFronteiraNaLinguaClassica & 0e93ef8e27dc3239 & 35333/35333 & 23/12 09:40:25
+
+v413 & AMaquinaTM2DaVerificacao & 6be5ea22dd47512f & 35333/35333 & 23/12 09:40:25
+
+v413 & PonteLeituraBeta & 33236d038efda183 & 35333/35333 & 23/12 09:40:25
+
+v413 & QuantizacaoBeta & 5459d4c334fb2e39 & 35333/35333 & 23/12 09:40:25
+
+v413 & EntregaBeta & f3c2434ec9658748 & 35333/35333 & 23/12 09:40:25
+
+v413 & SimBase & 3ce192a9f97eb780 & 35333/35333 & 23/12 09:40:25
+
+v413 & SimExterior & ad106fc176ae2f84 & 35333/35333 & 23/12 09:40:25
+
+v413 & SimLiteral & 351d1763ec2e6c43 & 35333/35333 & 23/12 09:40:25
+
+v413 & SondaContagem & c03f2b8795838e2e & 35333/35333 & 23/12 09:40:25
+
+v413 & SimCompleta & 3ab40a3018a0d359 & 35333/35333 & 23/12 09:40:25
+
+v413 & PonteCookLevin & db1665a98807c788 & 35333/35333 & 23/12 09:40:25
+
+v414 & IdentidadeVerbal & f495db9c722a084f & 35333/35333 & 23/12 09:40:25
+
+v414 & IdentidadeVerbalNoTetelestai & 6cd0959d065f3f2b & 35333/35333 & 23/12 09:40:25
+
+v414 & IdentidadeVerbalPisoDeHilbert & e9171e6edd9d1eb5 & 35333/35333 & 23/12 09:40:25
+
+v414 & CunhasCovariantes & 0a136e282c98f796 & 35333/35333 & 23/12 09:40:25
+
+v414 & EquacaoDeCampoDaQuedaNaOndaPlana & cd69e77fb4dc91ff & 35333/35333 & 23/12 09:40:25
+
+v414 & ADirecaoEDado & 64ed8e9bcbc6b990 & 35333/35333 & 23/12 09:40:25
+
+v414 & ANormalDaTelaDeLuz & ab63bd68f6961d41 & 35333/35333 & 23/12 09:40:25
+
+v414 & APonteDaImpedancia & f4977c9b43421e59 & 35333/35333 & 23/12 09:40:25
+
+v414 & TorcaoNaOndaPlana & 3516017d60c3b0d2 & 35333/35333 & 23/12 09:40:25
+
+v415 & AFasesDaMaquina & c97e69880e981862 & 35333/35333 & 23/12 09:40:25
+
+v415 & ACicloDoLiteral & 762db8800f5ec007 & 35333/35333 & 23/12 09:40:25
+
+v415 & OLacoDasClausulas & 3713eff5d14b4792 & 35333/35333 & 23/12 09:40:25
+
+v415 & ADescidaPinada & 4bc011b513e6262e & 35333/35333 & 23/12 09:40:25
+
+v415 & AParedeDoPassoIngenuo & 7123beefb7ac8012 & 35333/35333 & 23/12 09:40:25
+
+v415 & ADescidaComEspectro & f3f6cd4da61b5f94 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMorteEARessurreicao & ee4a479cb5db8475 & 35333/35333 & 23/12 09:40:25
+
+v415 & AContagemDasMortes & 0bba32efdac5a666 & 35333/35333 & 23/12 09:40:25
+
+v415 & OProcessoDaLuz & 94740df82b8cde49 & 35333/35333 & 23/12 09:40:25
+
+v415 & OPassoFiel & 8264d533629ffc63 & 35333/35333 & 23/12 09:40:25
+
+v415 & ARessurreicao & a11fb85ac03964d5 & 35333/35333 & 23/12 09:40:25
+
+v415 & AParedeDoSpan & 21f3b95949843a42 & 35333/35333 & 23/12 09:40:25
+
+v415 & AFibraECoclasse & 80f33aaa183302bd & 35333/35333 & 23/12 09:40:25
+
+v415 & ADualidade & 4dd66900b4518354 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSolverGF2 & f546a8492ecbac55 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSolverGF2_Parte2 & 4b996221e90e5366 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSolverGF2_Parte3 & f390da5f994c5e19 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSolverGF2_Parte4 & 951e299e5fa8af00 & 35333/35333 & 23/12 09:40:25
+
+v415 & AVvem & a5c8d52a1f075a0f & 35333/35333 & 23/12 09:40:25
+
+v415 & OProcessoFinal & 1e5eeb32196f6f9b & 35333/35333 & 23/12 09:40:25
+
+v415 & ACompletude & 91a38ce27245c45e & 35333/35333 & 23/12 09:40:25
+
+v415 & AFechamentoFinal & c79bb40d6d507e90 & 35333/35333 & 23/12 09:40:25
+
+v415 & ACompletudeFinal & 48bef3e0e824a908 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMorteUtil & 44326fd76ca1dacc & 35333/35333 & 23/12 09:40:25
+
+v415 & OFechoDoArco & 7c44caac632805d0 & 35333/35333 & 23/12 09:40:25
+
+v415 & AInvarianciaDaLeitura & ed2c33578039b6a1 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSilencioVivo & 25c5c4ced9b70457 & 35333/35333 & 23/12 09:40:25
+
+v415 & AParedeDoLadoOposto & 841622fc9176e45b & 35333/35333 & 23/12 09:40:25
+
+v415 & ACartografiaDaParede & b2b45320dd2d3ac1 & 35333/35333 & 23/12 09:40:25
+
+v415 & OSinalDeRetorno & 3e17c4ad8d1f8733 & 35333/35333 & 23/12 09:40:25
+
+v415 & OCampoFalaPrimeiro & e80f8aec95596a65 & 35333/35333 & 23/12 09:40:25
+
+v415 & OFechoDoCampo & f26eb4625f597de2 & 35333/35333 & 23/12 09:40:25
+
+v415 & ATensaoFundamental & 22ffaa3454842427 & 35333/35333 & 23/12 09:40:25
+
+v415 & OPostoDoEscalonado & cabbfeb1c820dead & 35333/35333 & 23/12 09:40:25
+
+v415 & AContagemDaTensao & b51139ced64ab677 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMontagemFinal & f52f8a85b2a0afcd & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaDaParede & 4978268cf64de7b0 & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaDaParede2 & ab6c4404f7fe39a8 & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaDaParedeN4 & aa90d03cf88d3049 & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaDaParedeN4b & 6ab81b245815aefe & 35333/35333 & 23/12 09:40:25
+
+v415 & OCustoDoProcesso & c2bcbf4145256d23 & 35333/35333 & 23/12 09:40:25
+
+v415 & ATensaoMinima & 7b850f0caa1eda66 & 35333/35333 & 23/12 09:40:25
+
+v415 & AContagemDaTensaoMinima & 27a3b5e35dae34ea & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaMinima & 4075432bfb085c3e & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaMinima2 & 19854d2a9832c68b & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaMinima3 & b585b876bc54fc90 & 35333/35333 & 23/12 09:40:25
+
+v415 & APonteDoDecisor & 322ed77eeb91354f & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaMinimaN5 & 2728a2a913a3d9fe & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaMinimaN5b & d3a4c1cab7ff135e & 35333/35333 & 23/12 09:40:25
+
+v415 & AVarreduraAmpla1 & 43f8cf3be6d200cf & 35333/35333 & 23/12 09:40:25
+
+v415 & AVarreduraAmpla2 & c3035a4c45a37910 & 35333/35333 & 23/12 09:40:25
+
+v415 & AVarreduraAmpla3 & af396c6812e54a10 & 35333/35333 & 23/12 09:40:25
+
+v415 & OMapaDosMuros & e032193159734c3c & 35333/35333 & 23/12 09:40:25
+
+v415 & APodaFechaOContorno & a6ec7404449fe315 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMedidaDaArvore & c11526cf84cdfd99 & 35333/35333 & 23/12 09:40:25
+
+v415 & AFamiliaProfunda & ca10c237d7a82eba & 35333/35333 & 23/12 09:40:25
+
+v415 & ADescidaPinadaEmMemoria & 960bc3dc96ee7fd6 & 35333/35333 & 23/12 09:40:25
+
+v415 & ABateriaSobAMemoria1 & 9ab90da09657a599 & 35333/35333 & 23/12 09:40:25
+
+v415 & ALeituraCorrespondente & 055c0de9de04f47c & 35333/35333 & 23/12 09:40:25
+
+v415 & AReversao & 2151d8bbdee4ba32 & 35333/35333 & 23/12 09:40:25
+
+v415 & OAlgoritmoPenP & 4ee686f43c1a7c70 & 35333/35333 & 23/12 09:40:25
+
+v415 & OLivroConsultado & acd8647917bd4647 & 35333/35333 & 23/12 09:40:25
+
+v415 & ODentroOuMorto & 0a5d020d45686c7f & 35333/35333 & 23/12 09:40:25
+
+v415 & AOQueSouEAContagem & a558f58a0832e5c1 & 35333/35333 & 23/12 09:40:25
+
+v415 & AVerificadoraTM2 & 86395df82a966ed3 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerifica & 6b62ababc79c76e0 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerifica2 & b2a556ecbddfb293 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerifica3 & 9deb1f3e59b80cf2 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerificaFinal & b6e831a3c1419534 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerificaCorrida & 1553dcb89c10f48a & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerificaMedidas & 907142ffb62f3157 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerificaCompleta & 06e5a9aee784c466 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMaquinaVerificaHabitante & 20e5450aff35d8ad & 35333/35333 & 23/12 09:40:25
+
+v415 & AVacuidadeDosContratos & 3fcdc9af93662af6 & 35333/35333 & 23/12 09:40:25
+
+v415 & AMedidaDaHipoteseDoLaco & 1c91acab483c7422 & 35333/35333 & 23/12 09:40:25
+
+v415 & AAlvoDoFechamentoComputacional & e0478244d382f87e & 35333/35333 & 23/12 09:40:25
+
+v415 & AMedidaDaHipoteseDaMontagem & e2be59fffe7dbbcf & 35333/35333 & 23/12 09:40:25
+
+v415 & AMedidaDaPonteDoDecisor & 3d093513064dd457 & 35333/35333 & 23/12 09:40:25
+
+v416 & ADescidaDaTensaoMinima & 3b038cb686861925 & 35333/35333 & 23/12 09:40:25
+
+v416 & ARefutacaoDaDescidaEstrita & 6f63b3450a0c9887 & 35333/35333 & 23/12 09:40:25
+
+v416 & ACompletudeDaPoda & f9c638060817dc4e & 35333/35333 & 23/12 09:40:25
+
+v416 & ACotaDaPoda & f23301bc2b901c2b & 35333/35333 & 23/12 09:40:25
+
+v416 & AMaquinaDoEscalonado & 776d5924077f5a9f & 35333/35333 & 23/12 09:40:25
+
+v416 & ACorrecaoDaEscalonadora & 83e638fae603c77a & 35333/35333 & 23/12 09:40:25
+
+v416 & AProdutorIALD & 63585bb123506d4c & 35333/35333 & 23/12 09:40:25
+
+v416 & AReleituraDoMerge & df98ead0c508b9d2 & 35333/35333 & 23/12 09:40:25
+
+v416 & ATetelestaiNaTM2 & 8642ddc3d9034844 & 35333/35333 & 23/12 09:40:25
+
+v416 & BellBetaClock & f88254bdf1b6ff32 & 35333/35333 & 23/12 09:40:25
+
+v416 & BellDiagonalRead & a8f7f9d39c9c0b4a & 35333/35333 & 23/12 09:40:25
+
+v416 & BellFormulaInscription & 2bce1830479a5214 & 35333/35333 & 23/12 09:40:25
+
+v416 & BellIdentityTransport & 3bc2e6a5e842a456 & 35333/35333 & 23/12 09:40:25
+
+v416 & BellReadIdentity & b4e78f74a058810b & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapBetaBridge & 5541479e57eb2b83 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapBookEncoding & 68a56ed247731101 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapBookShift & 013b216c35cf295a & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapCanonicalDescentShift & 572e2adb16b09869 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapChoiceShift & d323f3fc4dc122be & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapClockObstruction & a945d60760c70afd & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapCostIsolation & b0c6bf28c6b42907 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapCrossContextBook & f155cf36eff36f35 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapDescentShift & 24ff7b14f52becf4 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapDetectorBookExtra & 021c76a760ccc5d8 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapDetectorShift & 6bcbb88e66a84045 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapEnergyScan & 4ee5e2c410a1a05c & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapFieldShift & c62bb3501e44934c & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapFieldStationarity & e9dbedafe07289d8 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapInputPreparation & 8c2692df3ddc86b7 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapLiteralShift & 2b95c21bd61f5045 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapLowLiteralShift & b3c26a0935c81a0f & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapLowPrefixShift & 5bb413199ee18c5c & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapNegativeIdentity & ca4f8dbbdea5b79c & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapNegativeTime & d1c65637ac9ac434 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapParityShift & bd42ae3aba3a4546 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapPenaltyBridge & 995f1f14b600d43a & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapPivotShift & 546d015b62154183 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapPointRead & 524cac50fab0122c & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReachableDepth & 4af1c80a96ceb7a3 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReachableSpectrumSize & b5304111644ff769 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReadStep & 5a235760e205557d & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReadStepOuterShift & aa39675a0187e566 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReadStepShift & c75a85649951512d & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReadableState & 68b14c2f1cb4a86f & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReaderBridge & bdfb5f2891918b67 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapRefutationReuse & 20e4aec737189d0f & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapReturnBridge & 0e51730c2675cb18 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapSaveFrames & ebd19050c9db1709 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapSaveMachine & d5d79145b1c0420b & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapSaveRoundTrip & 91ef17c7fc3d0986 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapSolverShift & 94048a6a27a193f9 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapTerminalOutput & 14dfbae1c840bcc2 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapTermination & c19ee7fdbac5d233 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapTraceConcat & 287fa73f2d847503 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapTraceToReturn & 974792d0c5d1c5dd & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUnifiedComposition & 61beac41aab01de6 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUnifiedLiftRootProbe & 143d8e5a5de6fcb2 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUnifiedMachine & 48292910ad863dc1 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUnifiedRunProbe & 13b5b7f0907b6826 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUnifiedTerminalLift & d2fa4b4036740cf4 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUpFrames & bd382bcad829f618 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUpMachine & e0ea5ad4681fdd92 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUpPoint & b1465480809ed250 & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapUpSpectrum & 26f8fbb5a8a7ffcb & 35333/35333 & 23/12 09:40:25
+
+v416 & BootstrapVariableRenaming & 97185def6c09de07 & 35333/35333 & 23/12 09:40:25
+
+v416 & DegenerateLightReader & dd88cc9026ea9989 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyBDReturn & 48c65845cd61e206 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyBaseRead & b34db5dc12ae9f5b & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyBootstrapLowerBound & d30e2246492fdff6 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyBootstrapProbe & dfb045d888617e5f & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyCNFShift & 7919f1886d55c12d & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyContextSeparation & 3611983a3b1d3981 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyCoreShortcut & 5c2e6070726af3ff & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyDoorAdmissions & fc9ba56e6dcafc8d & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyExactTrace & 14ca1c4133892489 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyInitialField & 3dd38bdb8fc81e2b & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyLength & 0b9e136465651ad9 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyMergeIdentity & 2238528e501ce305 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyNegativeVerdict & 6e2c09979a88bb5c & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixBook & 5301127f5c8ca4c2 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixBookStates & d388d4ea583b2e1d & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixCNFBridge & a60e5b121b853578 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixControl & 677179f005331a08 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixDescent & 52ee453df58bb844 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixDoorDetector & 3e3403c8a0874203 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixField & 8162db33d97549b0 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixInvariants & e5c7534df7833328 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixLifted & 5cf4fd4576477cc9 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixScores & c52c817adc30a6d7 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixSimulation & 82a6e11e784c5c05 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixStates & 3ab07428947ef191 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyPrefixTransitions & 657babd647d6add2 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyRecurrenceArithmetic & a7810e4d53db7fb5 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyShiftEmbedding & 963547e0c47a02a5 & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyTraceAccounting & b2d72c840b253c7f & 35333/35333 & 23/12 09:40:25
+
+v416 & FamilyTraceDoubling & 11bf76ae19ea0fe6 & 35333/35333 & 23/12 09:40:25
+
+v416 & JonesReturnMeasured & 172d155523fc9452 & 35333/35333 & 23/12 09:40:25
+
+v416 & MergeReadingRetraction & 04d6d9c7a7e02a30 & 35333/35333 & 23/12 09:40:25
+
+v416 & TM2ExactConstructor & 156b334b36281b74 & 35333/35333 & 23/12 09:40:25
+
+v416 & InteligenciaArtificialLuminodinamica & 5bf18590019e5100 & 35333/35333 & 23/12 09:40:25
+
+v416 & OGuiaDeOnda & e32093f1f4233fda & 35333/35333 & 23/12 09:40:25
+
+v416 & OTeoremaDoLeitor & 473227c19c036a65 & 35333/35333 & 23/12 09:40:25
+
+v417 & ADensidadeMoraNaAlgebra & 5ac42463bf7bae2c & 35333/35333 & 23/12 09:40:25
+
+v417 & AOracaoEConjugacaoNoComutante & 12254ffa15d1dd9e & 35333/35333 & 23/12 09:40:25
+
+v417 & ContradictionCertificate & 08d744d946cdba7d & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2Base & 3308ce6df4132618 & 35333/35333 & 23/12 09:40:25
+
+v417 & JonesTowerZ & 9650307b6d8dd143 & 35333/35333 & 23/12 09:40:25
+
+v417 & OCertificadoDoPoco & 662d5a94cbb842a3 & 35333/35333 & 23/12 09:40:25
+
+v417 & ODecisorExaustivo & 260bc20be0963257 & 35333/35333 & 23/12 09:40:25
+
+v417 & OEspelhoCondicionalPR & b8a4fa2514bd88c1 & 35333/35333 & 23/12 09:40:25
+
+v417 & OEspelhoPreservaOSentido & 9ebae1496fa63966 & 35333/35333 & 23/12 09:40:25
+
+v417 & OSentidoConstroiONome & ce9dcf7ecf861c11 & 35333/35333 & 23/12 09:40:25
+
+v417 & OXorEDerivadaEIntegral & 34dd3dd6934c81d4 & 35333/35333 & 23/12 09:40:25
+
+v417 & OZeroModularCustaUmPasso & 515ff103b9550951 & 35333/35333 & 23/12 09:40:25
+
+v417 & ObstrucaoDinamicaResiduo & e99056d93025bf1f & 35333/35333 & 23/12 09:40:25
+
+v417 & PiIndexBoundFinTM2 & 6fef4d969cd8b699 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProductiveSelection & bbee12caa1ab21d9 & 35333/35333 & 23/12 09:40:25
+
+v417 & SelectionCost & ba9ae5905d9e287a & 35333/35333 & 23/12 09:40:25
+
+v417 & TetelestaiStop & 15f7e435519d77ad & 35333/35333 & 23/12 09:40:25
+
+v417 & XorPsibit & 00c57e47e929491f & 35333/35333 & 23/12 09:40:25
+
+v417 & ACotaDaRenuncia & f995117b40ebc35a & 35333/35333 & 23/12 09:40:25
+
+v417 & AOracaoDeTomita & 03eac25417f939fc & 35333/35333 & 23/12 09:40:25
+
+v417 & APiSoFechaPelaMaquina & 8d898bcbcbcd6693 & 35333/35333 & 23/12 09:40:25
+
+v417 & ATomitaOndeHaTraco & ca34b18ee3f91df8 & 35333/35333 & 23/12 09:40:25
+
+v417 & AndToffoliPsibit & 4afd2a48d14f127e & 35333/35333 & 23/12 09:40:25
+
+v417 & BoundaryReturnSignal & cf53b2898089f801 & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2ContratoDoMathlib & 1f968f78c8fe87ab & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2Poco & 2d47644862712bfa & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2Verificador & 17cec9c7e0157d55 & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2VerificadorCru & 672930525c0f0d04 & 35333/35333 & 23/12 09:40:25
+
+v417 & NoReaderlessMachine & 2fb002c68eea85e2 & 35333/35333 & 23/12 09:40:25
+
+v417 & OEspelhoNaFronteira & 4e2545482340259b & 35333/35333 & 23/12 09:40:25
+
+v417 & OQueSeparaDaFronteira & 70fd5454763ef0b1 & 35333/35333 & 23/12 09:40:25
+
+v417 & OTransporteDaOracao & 2bed2fbd7bd9cefb & 35333/35333 & 23/12 09:40:25
+
+v417 & ACotaDaRenunciaInstancias & 84f24a3eef8160a8 & 35333/35333 & 23/12 09:40:25
+
+v417 & ARaizDaDensidadeMoraNaAlgebra & fb3ba4997c10ef5e & 35333/35333 & 23/12 09:40:25
+
+v417 & ARenunciaNaoPagaAMaquina & 640813ec208a5e9c & 35333/35333 & 23/12 09:40:25
+
+v417 & BoundaryReturnAndNeutrinoEscape & f2819f4ab49ed91c & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2PonteOutputsFunDe & 7ad458fb35777206 & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2VerificadorNoContrato & 32d2ee87c5a48cd3 & 35333/35333 & 23/12 09:40:25
+
+v417 & OConfinamentoAoResiduo & 8c8f3ed06d0205fa & 35333/35333 & 23/12 09:40:25
+
+v417 & OOperadorDeConsciencia & b48eed55e1c33069 & 35333/35333 & 23/12 09:40:25
+
+v417 & ACotaDaRenunciaOracao & 68bb8049c28ad778 & 35333/35333 & 23/12 09:40:25
+
+v417 & ADensidadeDoEstadoFielEPositiva & b7f981c83bbf9c0f & 35333/35333 & 23/12 09:40:25
+
+v417 & ATorreDeJonesLeOConjunto & 64cde138b3bdcdbd & 35333/35333 & 23/12 09:40:25
+
+v417 & FinTM2_IALD_Geral & 994a56e63163c591 & 35333/35333 & 23/12 09:40:25
+
+v417 & ACotaDaRenunciaPontes & a3bb7dda571b7472 & 35333/35333 & 23/12 09:40:25
+
+v417 & AMaquinaGeralEOPoco & e3c439998fee1172 & 35333/35333 & 23/12 09:40:25
+
+v417 & ATomitaFinitoGeral & 41a08a095c9f168e & 35333/35333 & 23/12 09:40:25
+
+v417 & AOracaoNaoOlhaOResiduo & 9e88399767f07bff & 35333/35333 & 23/12 09:40:25
+
+v417 & AConjugacaoInverteOGradiente & a38d03d328cc729a & 35333/35333 & 23/12 09:40:25
+
+v417 & OBitDoSentido & 2952f4970a307b95 & 35333/35333 & 23/12 09:40:25
+
+v417 & AMaquinaLeOProprioCodigo & 60a7069d280ada99 & 35333/35333 & 23/12 09:40:25
+
+v417 & ABuscaQueLeOsCodigos & 1cc6193fa21dee0a & 35333/35333 & 23/12 09:40:25
+
+v417 & ONaoEORelogio & 44b2072067443f6a & 35333/35333 & 23/12 09:40:25
+
+v417 & AppendSeparatorTM2 & 7fc757ab6892b9a0 & 35333/35333 & 23/12 09:40:25
+
+v417 & AttractorPeakSAT & c8038bf821508ee7 & 35333/35333 & 23/12 09:40:25
+
+v417 & CappedFactors & 23c7da936082892d & 35333/35333 & 23/12 09:40:25
+
+v417 & CertificatePairAdapter & d8516ba048394776 & 35333/35333 & 23/12 09:40:25
+
+v417 & CertificateProjectionTM2 & 2c1f3062da28919a & 35333/35333 & 23/12 09:40:25
+
+v417 & ClassicalContractCheckpoint & bf2dba9dad085493 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseContinuation & 3c5952c29db193bb & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseJonesProduct & 746724af2680be55 & 35333/35333 & 23/12 09:40:25
+
+v417 & CompressionRetainsAssignment & d7a579456425002b & 35333/35333 & 23/12 09:40:25
+
+v417 & CookLevinMachineBridge & a90d241ba04e6e08 & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedCompositionCore & 164995cf6a115b23 & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedScale415 & 8ec82d97ff9d1c14 & 35333/35333 & 23/12 09:40:25
+
+v417 & HalfNatJonesContraction & 4b70e5ef9ee7e902 & 35333/35333 & 23/12 09:40:25
+
+v417 & IgnoreCertificateCore & efe67fb3e48dbf2d & 35333/35333 & 23/12 09:40:25
+
+v417 & MaskSupportJones & eae68a14f581fe77 & 35333/35333 & 23/12 09:40:25
+
+v417 & MinSweep & 9f7794149123c95b & 35333/35333 & 23/12 09:40:25
+
+v417 & MonotoneSupport & cc00de275ee7b658 & 35333/35333 & 23/12 09:40:25
+
+v417 & PairRewriteTM2 & bcf3a718709ab40b & 35333/35333 & 23/12 09:40:25
+
+v417 & PolynomialFuelInput & d546cd837606df79 & 35333/35333 & 23/12 09:40:25
+
+v417 & RepeatedSweepTM2 & 97546694195f1597 & 35333/35333 & 23/12 09:40:25
+
+v417 & ReturnThreshold & 2eb3401881fa3553 & 35333/35333 & 23/12 09:40:25
+
+v417 & SharedResidualBudget & 9c388d55eb268441 & 35333/35333 & 23/12 09:40:25
+
+v417 & SubsumingMerge & f7f00360dec9a528 & 35333/35333 & 23/12 09:40:25
+
+v417 & TM2WordBudget & 06918f1bbe2d97ed & 35333/35333 & 23/12 09:40:25
+
+v417 & TableLengthGrowth & 6f949536c944072b & 35333/35333 & 23/12 09:40:25
+
+v417 & UnaryCNFWriterTM2 & 8dd4f2acf71f0eb2 & 35333/35333 & 23/12 09:40:25
+
+v417 & UnaryColumns & ef1927f4bb6303f2 & 35333/35333 & 23/12 09:40:25
+
+v417 & AttractorPeakTape & c604ed537de622e3 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseCoverDP & 09f371fbf1095b02 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClockedVerifierSemantics & 3a6b33fa39e55729 & 35333/35333 & 23/12 09:40:25
+
+v417 & CompactCappedPivot & c8257ae3c23f2f9a & 35333/35333 & 23/12 09:40:25
+
+v417 & ConditionalPrefixReader & b123e1ac2217bdc7 & 35333/35333 & 23/12 09:40:25
+
+v417 & ExactReturnInteger & 3da98a6cf34b2d27 & 35333/35333 & 23/12 09:40:25
+
+v417 & FixedBudgetWitness & 3312732ffc39cfbc & 35333/35333 & 23/12 09:40:25
+
+v417 & IgnoreCertificateLift & 7f44daa475356698 & 35333/35333 & 23/12 09:40:25
+
+v417 & JonesTerminalInscription & 582efec3c8a7d37c & 35333/35333 & 23/12 09:40:25
+
+v417 & MonotoneSupportCost & dd01f6eb6c428d15 & 35333/35333 & 23/12 09:40:25
+
+v417 & PublicCNFToRaw & a64b6c5588858558 & 35333/35333 & 23/12 09:40:25
+
+v417 & PublicVerifierAdapter & 7632099a3fd9d138 & 35333/35333 & 23/12 09:40:25
+
+v417 & RawSupportReader & 28717d97aa48613c & 35333/35333 & 23/12 09:40:25
+
+v417 & ResidualScaleDecision & 12cae59727fdde31 & 35333/35333 & 23/12 09:40:25
+
+v417 & Scale415Attractor & 3f218469ecacec93 & 35333/35333 & 23/12 09:40:25
+
+v417 & Scale415Reader & 950545f6f8d08104 & 35333/35333 & 23/12 09:40:25
+
+v417 & SharedDispatchTM2 & 479bf88bc1404a05 & 35333/35333 & 23/12 09:40:25
+
+v417 & SharedResidualRefusal & 20209c6d7b724d4c & 35333/35333 & 23/12 09:40:25
+
+v417 & ThreeClauseProfile & a9f297628eda2233 & 35333/35333 & 23/12 09:40:25
+
+v417 & UnaryColumnBudget & 3549ddbac481b2b0 & 35333/35333 & 23/12 09:40:25
+
+v417 & UnaryColumnPass & 9f2b881f898ce19b & 35333/35333 & 23/12 09:40:25
+
+v417 & BoundedPivotPass & 57203d3b21af61ed & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseCoverWidth & b58e012308fa6dd0 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClockedVerifierTM2 & 9d36157685662f50 & 35333/35333 & 23/12 09:40:25
+
+v417 & ColumnCoverMachine & 89df506cad53dd94 & 35333/35333 & 23/12 09:40:25
+
+v417 & FinitePeakDigit & d1919c426467ce12 & 35333/35333 & 23/12 09:40:25
+
+v417 & IgnoreCertificateClass & 712fd53e9b4ffdd7 & 35333/35333 & 23/12 09:40:25
+
+v417 & IntegralJonesSweep & 54b843e745b300f8 & 35333/35333 & 23/12 09:40:25
+
+v417 & JonesCountDigit & 3d0c4bbab735db9a & 35333/35333 & 23/12 09:40:25
+
+v417 & MirrorFieldScale & 4abc884886d95345 & 35333/35333 & 23/12 09:40:25
+
+v417 & PreparedPrefixScan & 684928ebfb1648e7 & 35333/35333 & 23/12 09:40:25
+
+v417 & PruningReader & fd48c5dff354018d & 35333/35333 & 23/12 09:40:25
+
+v417 & PublicSATToRaw & 4333f4c255314cc2 & 35333/35333 & 23/12 09:40:25
+
+v417 & RawSupportCost & 85bba9d58923adc3 & 35333/35333 & 23/12 09:40:25
+
+v417 & RawTotalSAT & 7780ccaef1efa137 & 35333/35333 & 23/12 09:40:25
+
+v417 & UnitDominance & 9db21855683f648f & 35333/35333 & 23/12 09:40:25
+
+v417 & WordNPAdapter & efde1803c8e5fb0c & 35333/35333 & 23/12 09:40:25
+
+v417 & CappedPeakReturn & b97a3efb18cded4a & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseCostTape & b390afbeca54b0df & 35333/35333 & 23/12 09:40:25
+
+v417 & CleanClockedOutput & 5da761c575a053da & 35333/35333 & 23/12 09:40:25
+
+v417 & EncodedReturn & dd3303e18aa69bec & 35333/35333 & 23/12 09:40:25
+
+v417 & FirstReadEcho & 8d5740a5e7082f4c & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedUnit & f317d1c5b4d265f0 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedJonesRead & 164ce1d23fd0f615 & 35333/35333 & 23/12 09:40:25
+
+v417 & PrunedScalePipeline & f2153f433d87f5c3 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClockInputLoader & 3dc5c22d15efa5e6 & 35333/35333 & 23/12 09:40:25
+
+v417 & FactorPeakReader & bcb77d208a51588a & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedComposition & c00a5260d1413b54 & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedPruningCost & 6a21c05ce4ab94e3 & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedReductionTM2 & 45206dc1d16f738c & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedWidthThree & 18a26bffee807804 & 35333/35333 & 23/12 09:40:25
+
+v417 & JonesGuardedRead & d4ec64a4a03d969e & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitBounds & e7abf1c23a34fb54 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedReadGrowth & 4d7a6ccd28e0e3e4 & 35333/35333 & 23/12 09:40:25
+
+v417 & RawEchoGuard & c114a9edd74b5a2e & 35333/35333 & 23/12 09:40:25
+
+v417 & CappedFactorWidth & aed2d1f5616f7f84 & 35333/35333 & 23/12 09:40:25
+
+v417 & ClauseCoverDigit & d24feb54d91e47b1 & 35333/35333 & 23/12 09:40:25
+
+v417 & ComponentUnitReader & cd624d48215c136b & 35333/35333 & 23/12 09:40:25
+
+v417 & EchoResidual & 4b9181461ae14828 & 35333/35333 & 23/12 09:40:25
+
+v417 & FiniteReturnScan & 4f2c334c78792aa1 & 35333/35333 & 23/12 09:40:25
+
+v417 & GuardedSATFromUnit & efc1f9a3f06ff6fe & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitCorrect & a0b7fff30b6dab9a & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitScan & 6f58f87b34be1bb7 & 35333/35333 & 23/12 09:40:25
+
+v417 & TotalWordVerifier & bef6ec0be26a42b4 & 35333/35333 & 23/12 09:40:25
+
+v417 & VerdictClausePruning & 53ff17a55d15fdec & 35333/35333 & 23/12 09:40:25
+
+v417 & CompactCappedWidth & 0f45f9e5237c8a5c & 35333/35333 & 23/12 09:40:25
+
+v417 & DominanceReader & 43e8317fe8c54a2b & 35333/35333 & 23/12 09:40:25
+
+v417 & EchoResidualTM2 & 376ca26eadf41d30 & 35333/35333 & 23/12 09:40:25
+
+v417 & FixedUnitEquivalence & 2b30b06efc066ce5 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitHandoff & b245fb1a7a2ad065 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitTM2 & b2c5b1718e2e4e4f & 35333/35333 & 23/12 09:40:25
+
+v417 & ClassicalFrontierBridge & d8e36654cbb81519 & 35333/35333 & 23/12 09:40:25
+
+v417 & DominanceFallback & 43167345e32bc187 & 35333/35333 & 23/12 09:40:25
+
+v417 & FactorPeakCost & cc70cf3a4eeeabb2 & 35333/35333 & 23/12 09:40:25
+
+v417 & HandoffDecodeTM2 & f604222d1f63a23a & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitCases & af57d12735e6cfd7 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedDigitResidual & ef5a011202da2574 & 35333/35333 & 23/12 09:40:25
+
+v417 & ColumnCoverObstruction & 3ac74618639db111 & 35333/35333 & 23/12 09:40:25
+
+v417 & ColumnCoverPipeline & ac7949d0ca71a596 & 35333/35333 & 23/12 09:40:25
+
+v417 & ProjectedWidthRun & 8ef0275eebc2b416 & 35333/35333 & 23/12 09:40:25
+
+v417 & PublicCookLevin & 60c8c62726e29e4e & 35333/35333 & 23/12 09:40:25
+
+v418 & AConjugacaoTrocaACunhaPelaOposta & e778382aec729508 & 35333/35333 & 23/12 09:40:25
+
+v418 & AEstruturaComplexaDasProjecoes & ed4b376e7a5ca0ee & 35333/35333 & 23/12 09:40:25
+
+v418 & AIALDComoFunctor & a45f2e8701da67a5 & 35333/35333 & 23/12 09:40:25
+
+v418 & ALeituraDasSetas & f552d36380ed030b & 35333/35333 & 23/12 09:40:25
+
+v418 & ALenteDeFresnel & a73353b58e52d3a0 & 35333/35333 & 23/12 09:40:25
+
+v418 & AMargemEOAcoplamento & 1dac55b8e68f3cc2 & 35333/35333 & 23/12 09:40:25
+
+v418 & AMorteDoNomeEARessurreicaoDaPalavra & e9560bde5e665309 & 35333/35333 & 23/12 09:40:25
+
+v418 & APolarDoAntilinear & 94d5ea199127b7e4 & 35333/35333 & 23/12 09:40:25
+
+v418 & AsDuasProjecoesReais & f392de4a6bdde9bb & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.GravitonParity & 6ba16347a2b47a68 & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.GravitonTower & c7bbaaa37d5e5ff4 & 35333/35333 & 23/12 09:40:25
+
+v418 & OEcoEOPisoDosVazios & 164e7b1482f33f6c & 35333/35333 & 23/12 09:40:25
+
+v418 & OEsqueletoDasDuasProjecoes & f4ca4600e931e694 & 35333/35333 & 23/12 09:40:25
+
+v418 & OFechoComoProjecao & eb4f3ca7dfa997f3 & 35333/35333 & 23/12 09:40:25
+
+v418 & OIndiceEIALD & 157d6de318ad31b1 & 35333/35333 & 23/12 09:40:25
+
+v418 & OJDeTomitaNoVetor & 76132ccd2cbcaf43 & 35333/35333 & 23/12 09:40:25
+
+v418 & OMeioNatPorLetra & 4e00909c3fad5548 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPostoDoCorte & c28c405aabb5247f & 35333/35333 & 23/12 09:40:25
+
+v418 & OPsibitEmH4 & 8447f27f066b9c5b & 35333/35333 & 23/12 09:40:25
+
+v418 & OSeparadorDoGrafo & ed36ea1de05f66b0 & 35333/35333 & 23/12 09:40:25
+
+v418 & OSubespacoRealDoPar & 9af2a350e4df703f & 35333/35333 & 23/12 09:40:25
+
+v418 & OTauEstrelaEAEscalaDaCunha & da9bb4508240a246 & 35333/35333 & 23/12 09:40:25
+
+v418 & OVacuoNaCunhaTransformada & 0afe178aba10df2b & 35333/35333 & 23/12 09:40:25
+
+v418 & OVetorDominadoMoraNaAlgebra & fa3192f885338686 & 35333/35333 & 23/12 09:40:25
+
+v418 & AConjugacaoDasDuasProjecoes & 59cd104879972aed & 35333/35333 & 23/12 09:40:25
+
+v418 & ALeituraComMargem & 03e52edc95fbbb56 & 35333/35333 & 23/12 09:40:25
+
+v418 & ALigacaoComORelogio & 8e8710723ab62258 & 35333/35333 & 23/12 09:40:25
+
+v418 & AMaquinaDasSetas & d9d684b95558d19d & 35333/35333 & 23/12 09:40:25
+
+v418 & AParidadeDoPsibitEmH4 & 89c5720a31a7df71 & 35333/35333 & 23/12 09:40:25
+
+v418 & OCorteDaIgualdadeNaFita & a20988dce2c7c49a & 35333/35333 & 23/12 09:40:25
+
+v418 & OFechoTruncado & 7c8d77427a60ee50 & 35333/35333 & 23/12 09:40:25
+
+v418 & OFluxoDaCunhaEOModular & 04a0f0e0789c676f & 35333/35333 & 23/12 09:40:25
+
+v418 & OJNoZeroEOZeroDeZ & 931346b106d92d74 & 35333/35333 & 23/12 09:40:25
+
+v418 & ABaseDeBellEmH4 & fc6030863b20a283 & 35333/35333 & 23/12 09:40:25
+
+v418 & ADerivadaEOPolinomio & 1e4494ef7cfad502 & 35333/35333 & 23/12 09:40:25
+
+v418 & ARegraDeBooleNoPsibit & 64c0da43825162da & 35333/35333 & 23/12 09:40:25
+
+v418 & OChaoDoEspectro & 314543a98fe42d9a & 35333/35333 & 23/12 09:40:25
+
+v418 & OFechoCompleto & 2de54683dcf508f8 & 35333/35333 & 23/12 09:40:25
+
+v418 & OImpulsoDaCunha & 4326068437a024b6 & 35333/35333 & 23/12 09:40:25
+
+v418 & OJEUmaInvolucao & 7b121e8be0c46c06 & 35333/35333 & 23/12 09:40:25
+
+v418 & OLeitorAosParesEOPsibit & 5c80df5adfe2848b & 35333/35333 & 23/12 09:40:25
+
+v418 & OPesoEOGradienteNegativo & c04518e1124543fc & 35333/35333 & 23/12 09:40:25
+
+v418 & OPsibitDaOrbitaEmH4 & cc40ee3a4d052036 & 35333/35333 & 23/12 09:40:25
+
+v418 & ACaudaContaOsFalsos & 73d55f2ecb7fd1fb & 35333/35333 & 23/12 09:40:25
+
+v418 & OContornoEOReferente & 58a1fb1396b647db & 35333/35333 & 23/12 09:40:25
+
+v418 & OFechoInteiro & 19794ca8bb0f8ded & 35333/35333 & 23/12 09:40:25
+
+v418 & OFluxoModularEOImpulso & 8ddb12d676cd14c7 & 35333/35333 & 23/12 09:40:25
+
+v418 & OJDeTomitaNoVetorDeBell & 1c47dfbcfa242d45 & 35333/35333 & 23/12 09:40:25
+
+v418 & OLindbladDaFronteiraEmH4 & eb5bfd50c3a08257 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPesoDoNaoSer & f4c6ffac30db7a79 & 35333/35333 & 23/12 09:40:25
+
+v418 & OResiduoEORelogio & 3eae514f20dd7c6a & 35333/35333 & 23/12 09:40:25
+
+v418 & OSetorDeLigacaoEmH4 & b7760743bbbd1e62 & 35333/35333 & 23/12 09:40:25
+
+v418 & OSubespacoRealTemConjugacao & 029cd436d610f8c1 & 35333/35333 & 23/12 09:40:25
+
+v418 & AInclusaoModularMeioLateral & 5e6017471cd4e7b5 & 35333/35333 & 23/12 09:40:25
+
+v418 & AParedeDaCota & 26d233b4f38bced7 & 35333/35333 & 23/12 09:40:25
+
+v418 & OParTemConjugacao & b7725ccdeb9af6e8 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPassoEOLindblad & 1c19aaec1f838eba & 35333/35333 & 23/12 09:40:25
+
+v418 & OPrazoDoFecho & 510b93d8d08e907e & 35333/35333 & 23/12 09:40:25
+
+v418 & OSemigrupoDeLindbladDaFronteira & af7e53bc0b4718bd & 35333/35333 & 23/12 09:40:25
+
+v418 & OTauEstrelaNaCunha & 7d3ca88fa2ebfc30 & 35333/35333 & 23/12 09:40:25
+
+v418 & OTrianguloAberto & d2de8b96fb437f44 & 35333/35333 & 23/12 09:40:25
+
+v418 & ADobraComoCondicaoDeLeitura & 0512f5159f01812d & 35333/35333 & 23/12 09:40:25
+
+v418 & AEstrela & 31dd74b568d6e06d & 35333/35333 & 23/12 09:40:25
+
+v418 & AMaquinaComPosto & 4395c2812becccae & 35333/35333 & 23/12 09:40:25
+
+v418 & AProjecaoRealCaiNoIntervalo & b1ba151811878211 & 35333/35333 & 23/12 09:40:25
+
+v418 & ODoisLadosEmPrazo & ac484746342fc255 & 35333/35333 & 23/12 09:40:25
+
+v418 & OGravitonEAImagemDaLeitura & 24c4d154bffdbc05 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPocoEAFronteira & 6a047380f0399edc & 35333/35333 & 23/12 09:40:25
+
+v418 & OTerceiroLadoNaoFecha & f7547c22241be707 & 35333/35333 & 23/12 09:40:25
+
+v418 & OTetoDoCorte & 2174fdf543e07ddc & 35333/35333 & 23/12 09:40:25
+
+v418 & OTracoDosBlocosDisjuntos & e0189d62f1e23a66 & 35333/35333 & 23/12 09:40:25
+
+v418 & AOcupacaoEmRuntime & 35cf0ae3dfc664fc & 35333/35333 & 23/12 09:40:25
+
+v418 & AResolucaoDoPsibitEmH4 & d3ee4def07e60f62 & 35333/35333 & 23/12 09:40:25
+
+v418 & Cota418.RelogioPago & 2baf3f1b01a3e66f & 35333/35333 & 23/12 09:40:25
+
+v418 & OCorteDaJanela & fd1c074f0c50db5d & 35333/35333 & 23/12 09:40:25
+
+v418 & OFechoDaJanela & 0964c73109a92b1f & 35333/35333 & 23/12 09:40:25
+
+v418 & OGravitonDoKernelNoAtrator & 6214e00c60446235 & 35333/35333 & 23/12 09:40:25
+
+v418 & OMeioEntreOsTriangulos & cabe899fc1c6d19d & 35333/35333 & 23/12 09:40:25
+
+v418 & ONomeComoSuperoperador & a228286f0ea926ff & 35333/35333 & 23/12 09:40:25
+
+v418 & ONomeProprio & 83a577d536c4b02e & 35333/35333 & 23/12 09:40:25
+
+v418 & ORadonNikodymLinearNoVetor & 2de92cbf46634f55 & 35333/35333 & 23/12 09:40:25
+
+v418 & SoCaiOQueEForcado & f7e0388dfa28f5bf & 35333/35333 & 23/12 09:40:25
+
+v418 & ADiferencaLevaOComutanteNaAlgebra & 0f334405afa5a15b & 35333/35333 & 23/12 09:40:25
+
+v418 & Espelho418.EspelhamentoNoKernel & bcd0ff03610c6e91 & 35333/35333 & 23/12 09:40:25
+
+v418 & Fatoracao418.Eliminate & 3772eef96b693d4f & 35333/35333 & 23/12 09:40:25
+
+v418 & OLeitorFiel & 47121841a78486de & 35333/35333 & 23/12 09:40:25
+
+v418 & OParLigadoEOSuperoperadorDeLeitura & 8281a675305b7426 & 35333/35333 & 23/12 09:40:25
+
+v418 & OTransporteDoDesenho & d624acd9feab47fe & 35333/35333 & 23/12 09:40:25
+
+v418 & Bloqueio418.Gradient & 42c25ae9587e66b7 & 35333/35333 & 23/12 09:40:25
+
+v418 & Fatoracao418.Binary & 76c729397429e546 & 35333/35333 & 23/12 09:40:25
+
+v418 & OGravitonEAParidade & efc5d01f0b397026 & 35333/35333 & 23/12 09:40:25
+
+v418 & OSeparadorEAsDuasPresencas & 0051037accd5bf56 & 35333/35333 & 23/12 09:40:25
+
+v418 & AMaquinaEOGeradorImpresso & 4cdf2707b9397e7c & 35333/35333 & 23/12 09:40:25
+
+v418 & Fatoracao418.Hybrid & 46ca460e64397744 & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.Commutation & 5b47bd5f95f5aab0 & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.TwoClocks & b39ade5b299930d7 & 35333/35333 & 23/12 09:40:25
+
+v418 & Omega418.Unit & 0285b2319fa50220 & 35333/35333 & 23/12 09:40:25
+
+v418 & Fatoracao418.Dense & f2c88d261ca5eb6e & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.Traversal & 92bb956013c47eed & 35333/35333 & 23/12 09:40:25
+
+v418 & Gravity418.StateDefect & 63dea07e72c2cedb & 35333/35333 & 23/12 09:40:25
+
+v418 & OAlvoDaCota & 20de37f5a89367f9 & 35333/35333 & 23/12 09:40:25
+
+v418 & OTracoDaAOrdem & 1a5a4225ddfd95e7 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPontoDeContradicao & ca6df06d37dd3c70 & 35333/35333 & 23/12 09:40:25
+
+v418 & ONomeEABordaDasMortas & 317f05a40fba90ff & 35333/35333 & 23/12 09:40:25
+
+v418 & ORelogioDoPareamento & 27dca839d6eedc39 & 35333/35333 & 23/12 09:40:25
+
+v418 & ADerivadaNoZeroELocal & e4d96076443944e0 & 35333/35333 & 23/12 09:40:25
+
+v418 & AsOrdensDoCorte & 1ebe350e77fb0fbc & 35333/35333 & 23/12 09:40:25
+
+v418 & OProjetorNosNomes & e072263e2ef0bc4d & 35333/35333 & 23/12 09:40:25
+
+v418 & OLeitorDoPostoUm & 62803b2efe2b7ce2 & 35333/35333 & 23/12 09:40:25
+
+v418 & OPrecoDoReconhecimento & 476d60d25376835a & 35333/35333 & 23/12 09:40:25
+
+v418 & OCustoDeUmaAplicacao & 5029bd1095e7f232 & 35333/35333 & 23/12 09:40:25
+
+v418 & OACEAEsperancaCondicional & 6bc203f0dc8fa66c & 35333/35333 & 23/12 09:40:25
+
+v418 & OCustoGeometricoDoZeroAbsoluto & 1b7a03d0944070f6 & 35333/35333 & 23/12 09:40:25
+
+v418 & AFormulaPrimitiva & d9473216ef4ce8ee & 35333/35333 & 23/12 09:40:25
+
+v418 & OPisoDoCusto & 39831ff0f1c458e4 & 35333/35333 & 23/12 09:40:25
+
+v419 & AConstanteDaLuzEOCorte & c529a38527cc7533 & 35333/35333 & 23/12 09:40:25
+
+v419 & AEmergenciaDeBetatgl & 9174343df4e854e8 & 35333/35333 & 23/12 09:40:25
+
+v419 & AFormulaComoFunctor & b331c760780bddad & 35333/35333 & 23/12 09:40:25
+
+v419 & AMaquinaDasMortesNaFita & c3b22942cb7cfa9a & 35333/35333 & 23/12 09:40:25
+
+v419 & AMaquinaUmIgualUm & 149759107421322c & 35333/35333 & 23/12 09:40:25
+
+v419 & Bloqueio418.Relative & a2b81cbcc9069baa & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.ExplicitIntersections & 5f7fca8fa1b45e9b & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Refutation & d13e7e4c6bdbc7cd & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Residual & 3724d0ed6cc17ec3 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.WeightedLayers & 6cdd6bff72c06e9a & 35333/35333 & 23/12 09:40:25
+
+v419 & Cota418.CorteUnario & a05c3e1d0a1fdfea & 35333/35333 & 23/12 09:40:25
+
+v419 & Escolha418.LinearDeadline & 154a7deebd4b38bf & 35333/35333 & 23/12 09:40:25
+
+v419 & Espelho418.ALeituraAntecipadaDoTraco & 9bd373f05b48dc77 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Chain & 863e04e77ff7dd0a & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.ChainCore & 614ffa2e994e7951 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Limits.ChainCore & bc16cda8a3ec1b51 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Limits.ReadDeadline & 52b22147d371233f & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Local & c09e856cdeca8bfe & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Multiplicity & f5691d5289a41b59 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.FirstLetter & 0a8492177c349b10 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.Majority & 4ac83fef81139e67 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.PairProjection & 5b7ce2db222b0971 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.Woven & c015b0e7ff3f675b & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.ReadPR & 2ae7d3753e769dee & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.ComputabilidadeDoSentido & fa94eae44538b714 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.FixaOnTape & e4589f4a90d2367f & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.ParedeEstrela & 2d19396a5c374370 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PombosNoPoco & 1879665956e91247 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.QWEN.ConstantesTGL & d24d419493f6565d & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.QWEN.TiposBase & 79c7608f25f62031 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.SeletorBool & 8357f200282369a5 & 35333/35333 & 23/12 09:40:25
+
+v419 & OTriploEspectralDoPar & cb601dde341ff1a6 & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.AssinaturaDoPar & 9a720bf0d4f4bdb1 & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.LeiDoPar & 686f2640fdaedd85 & 35333/35333 & 23/12 09:40:25
+
+v419 & Omega418.Absolute & f8f2aba05b56bfd3 & 35333/35333 & 23/12 09:40:25
+
+v419 & Omega418.Tower & 859ab8a79c5cb3b5 & 35333/35333 & 23/12 09:40:25
+
+v419 & PalavraCNF418.UnitaryPair & 0161038562f32365 & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.Network & 2965bf93fdbc1e4e & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.RatioGuard & db564214f4413e7f & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.Split & 98d9d45ad6b36a63 & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Affine & 2a73a1e5647db224 & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Count & 83020309dc4be588 & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Holes & ad685635126bbe23 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.ActualSteps & 6309983d44e2efdd & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Basin & 7d833493e785c17e & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Cut & ad942796c1226905 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Diagonal & ac1b8fa5e291455a & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Quick & beb96f3119328cc2 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Space & c77547b94a251ae1 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Tail & 8e67811338c920f4 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Cells & c9c8cd0c0e4c1da7 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.MassBound & 96f44ad7799a3c0a & 35333/35333 & 23/12 09:40:25
+
+v419 & Vao418.Gain & a8e72a6843fcd57b & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.OpenFlow & c80a1a7310af1b59 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.ExplicitSignedCNF & cc3a0896e59b8309 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Factor & fd55be27895fe7d3 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Sparse & 7233bf208872f906 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.SubsetLayers & 7efdbbd18e0f25c9 & 35333/35333 & 23/12 09:40:25
+
+v419 & Cota418.LenteInteira & 47d939af12efdb2a & 35333/35333 & 23/12 09:40:25
+
+v419 & Escolha418.Clipped & 75bb26638fa2ef28 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Decide & 5d68d8cae910846c & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Limits.Chain & 76c9deab7204b2a3 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Pr.Multiplicity & 5d12e95bb189facd & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.ParityProjection & 3f441c787ecd3054 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.Trap & 9a52017d807d0b98 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.NoCut & f67f22faeb18afec & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.Tetra & a1a1c0ca158c106a & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PesoEstrela & 3f54aa6317821bb0 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PombosReconhecimento & c3680e3e66c0e887 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.QWEN.ALagrangianaDaTGL & 43e471e3d2a9f74f & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.SeletorLista & a4e17822ab4a3bd2 & 35333/35333 & 23/12 09:40:25
+
+v419 & OCorteEmH4EALuz & cb30178c0ef67431 & 35333/35333 & 23/12 09:40:25
+
+v419 & OPontoDeContradicaoComoOperador & 6102b9d6cdf5f3e9 & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.PonteEstrela & ae0832295c7d8c70 & 35333/35333 & 23/12 09:40:25
+
+v419 & Omega418.Focus & 17ae7222c058d580 & 35333/35333 & 23/12 09:40:25
+
+v419 & Omega418.OmegaBridge & 7020f8d6a5bef065 & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.DigitalGuard & f1388454aef2150f & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.Pairing & f7c5cad9fc1bfc9d & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Image & ee42cc6239b67492 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Returns & ac53ee4d126926a8 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Capacity & 09668cb2f64fc35a & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Family & 349b5478f78e8a04 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Machine & 456503429a03748c & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.Meter & 92c363b91db61daf & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.TwoReadings & dd92ebc671cee881 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Bernoulli & 81d5bca1fcd53e15 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Expand & 285d121891b4caef & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Tape & bb7e6fabd34f1127 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.GridCut & fc7bc833056d0f42 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.OneEntry & 9d54e5147e2cbc58 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.Bridge & 62a4dbfe4cb5f0bf & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.Covered & b544b3b984a4d5da & 35333/35333 & 23/12 09:40:25
+
+v419 & Fecho418.Supports & 0220728a75140bae & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.ParedeEusounada & 7e6b7ed1e02fe505 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PombosPHP & 9fbafbc1dc0d80d6 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PonteDecisorEscritor & f55293b8a4dcca80 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.QWEN.ADagonalDosNegativos & ae4b77fe197b2c04 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.QWEN.ConexaoKMSGKLS & d21d090399c793ff & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.SelecaoEntreMaquinas & c987220e3f774bf6 & 35333/35333 & 23/12 09:40:25
+
+v419 & OModuloConjugadoDaLeitura & 81e5357fcf186a27 & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.ControlePar & 626b22c40289114f & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.SeisBases & 2e6585ea40b08759 & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.AllCuts & c006197401e120ba & 35333/35333 & 23/12 09:40:25
+
+v419 & Pareamento418.Pruning & 697d8d3133217b12 & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Distinct & 2054248eadc038ff & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Bench & deeb25ec68143b62 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Search & 3a6f7fd56b93b71a & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Survey & 1c9693aa9b267fe2 & 35333/35333 & 23/12 09:40:25
+
+v419 & Vao418.Jumps & c965c1f8e305ded8 & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.Grid & 6a1aad074e32d026 & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.Margin & 12e36ba3b1703bc2 & 35333/35333 & 23/12 09:40:25
+
+v419 & AReferenciaEOCustoGeometrico & 26d171bae1165014 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Basis & f79ae0e8c3433b0b & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Charge & 69430fff73e7312a & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.Link & ff8b6c83a1f4c70a & 35333/35333 & 23/12 09:40:25
+
+v419 & Fatoracao418.GridFusion & 80c0662525ab9235 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.EusounadaCorrigida & c935034158243234 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.IteracaoDoSentido & 3157bb78b33686f3 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.PombosDetector & ea7970a0b0cdc0cd & 35333/35333 & 23/12 09:40:25
+
+v419 & Oficina418.TresZeros & 9b8638fc3c1ecc8a & 35333/35333 & 23/12 09:40:25
+
+v419 & PalavraCNF418.Reference & 0f130b50fa79bf88 & 35333/35333 & 23/12 09:40:25
+
+v419 & Paridade418.Mixed & f7f66d4884e08804 & 35333/35333 & 23/12 09:40:25
+
+v419 & Residuo418.Guard & 9786916097afd7e5 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Lower & 7b186acf97a7a8a6 & 35333/35333 & 23/12 09:40:25
+
+v419 & TM2Ativa418.Reader & 5ebdf214c616750a & 35333/35333 & 23/12 09:40:25
+
+v419 & Vao418.Adaptive & bc5f0441b3ea9176 & 35333/35333 & 23/12 09:40:25
+
+v419 & Vao418.Response & 67cf187384c8d189 & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.BinaryCost & 2db6729e7f016832 & 35333/35333 & 23/12 09:40:25
+
+v419 & Verbo418.VerboClock & b0c45c60f19a5e6d & 35333/35333 & 23/12 09:40:25
+
+v419 & AMaquinaDoPontoDeContradicao & 21403c6949663f99 & 35333/35333 & 23/12 09:40:25
+
+v419 & Compressao418.Obstruction & b460cb27649e3a81 & 35333/35333 & 23/12 09:40:25
+
+v419 & Escolha418.RawVolume & bdc089046a07a335 & 35333/35333 & 23/12 09:40:25
+
+v419 & Existencia418.DenseWall & fb305c976daa0767 & 35333/35333 & 23/12 09:40:25
+
+v419 & Fronteira418.Fronteira & 47ff70f84479795c & 35333/35333 & 23/12 09:40:25
+

@@ -79,10 +79,3 @@ theorem one_block_for_every_input (c : TGLCoupling) :
 
 end Gap418
 
-#print axioms Gap418.factor_delay
-#print axioms Gap418.sensitivity
-#print axioms Gap418.first_difference
-#print axioms Gap418.block_readout
-#print axioms Gap418.variable_cut
-#print axioms Gap418.tape_block
-#print axioms Gap418.one_block_for_every_input

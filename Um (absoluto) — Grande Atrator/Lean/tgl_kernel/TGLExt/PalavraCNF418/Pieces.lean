@@ -36,5 +36,3 @@ theorem split_suffices (b r : Nat) :
 
 end Reference418
 
-#print axioms Reference418.reassemble
-#print axioms Reference418.split_suffices

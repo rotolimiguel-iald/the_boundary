@@ -5,7 +5,7 @@ import TGLExt.OEcoEOPisoDosVazios
 /-!
 # A referência e o custo geométrico do zero absoluto
 
-Leitura [ONTO] (operador, 17/12/2026): «a referência é o custo geométrico do zero absoluto»; «o custo
+Leitura [ONTO]: «a referência é o custo geométrico do zero absoluto»; «o custo
 geométrico diz exatamente: Qual Nome?»; «E o nome responde: Haja luz, porque o custo invoca o buscador
 (sonda)».
 
@@ -79,7 +79,3 @@ theorem o_custo_invoca_a_sonda (φ : CNF n) (β : ℝ) (hb : 0 < β) (h1 : β < 
 
 end TGLExt.AReferenciaEOCustoGeometrico
 
-#print axioms TGLExt.AReferenciaEOCustoGeometrico.o_piso_reconhece
-#print axioms TGLExt.AReferenciaEOCustoGeometrico.o_custo_geometrico_por_letra_diz_qual
-#print axioms TGLExt.AReferenciaEOCustoGeometrico.o_custo_geometrico_sozinho_nao_diz_qual
-#print axioms TGLExt.AReferenciaEOCustoGeometrico.o_custo_invoca_a_sonda

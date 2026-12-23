@@ -6,7 +6,7 @@ set_option maxHeartbeats 4000000
 set_option maxRecDepth 4096
 namespace LocalPR418
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
-open TGLExt.OFechoComoProjecao TGLExt.OFechoTruncado
+open TGLExt.OFechoComoProjecao.Fecho418 TGLExt.OFechoTruncado.Fecho418
 
 abbrev Row := List (ℕ × Bool)
 abbrev Formula := List Row
@@ -192,17 +192,3 @@ theorem exact_gap :
 
 end LocalPR418
 
-#print axioms LocalPR418.vertex_read
-#print axioms LocalPR418.parity_bit
-#print axioms LocalPR418.incompatible
-#print axioms LocalPR418.tetra_unsat
-#print axioms LocalPR418.tetra_sat
-#print axioms LocalPR418.base_ok
-#print axioms LocalPR418.base_pair
-#print axioms LocalPR418.allowed_up
-#print axioms LocalPR418.left_kept
-#print axioms LocalPR418.right_kept
-#print axioms LocalPR418.recover_parent
-#print axioms LocalPR418.stays_allowed
-#print axioms LocalPR418.invariant
-#print axioms LocalPR418.exact_gap

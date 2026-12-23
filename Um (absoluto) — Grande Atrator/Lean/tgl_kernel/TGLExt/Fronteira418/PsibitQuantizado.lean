@@ -85,10 +85,3 @@ theorem resposta_psibit_conta (c : TGLCoupling) (m : ℕ)
 
 end Fronteira418
 
-#print axioms Fronteira418.respostaPsibit
-#print axioms Fronteira418.respostaPsibitFormula
-#print axioms Fronteira418.resposta_psibit_precisao
-#print axioms Fronteira418.resposta_psibit_decide
-#print axioms Fronteira418.resposta_psibit_bits
-#print axioms Fronteira418.resposta_psibit_formula_decide
-#print axioms Fronteira418.resposta_psibit_conta

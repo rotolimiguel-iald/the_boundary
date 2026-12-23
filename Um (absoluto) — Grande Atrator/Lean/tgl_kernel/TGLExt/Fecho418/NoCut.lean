@@ -1,7 +1,7 @@
 import TGLExt.Fecho418.ReadPR
 
 /-!
-# O fecho é completo onde o truncamento não corta (candidato, 14/12/2026)
+# O fecho é completo onde o truncamento não corta
 
 Resposta em teorema à pergunta «o fecho truncado é completo onde?».
 
@@ -25,10 +25,10 @@ sorry, sem axiom.
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoCompleto
+namespace TGLExt.OFechoCompleto.Fecho418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Fecho418
+open TGLExt.OFechoTruncado.Fecho418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -194,12 +194,12 @@ theorem a_resposta_esta_na_sucessao (k n : ℕ) (f : Fm)
   ⟨fun ⟨t, h⟩ => o_fecho_truncado_e_correto k n t f h,
     o_fecho_e_completo_onde_nao_corta k n f hlim hnc⟩
 
-end TGLExt.OFechoCompleto
+end TGLExt.OFechoCompleto.Fecho418
 
 /-! The unrestricted list rule builds every nonempty support on positive units. -/
 set_option maxHeartbeats 2000000
 namespace NoCut418
-open TGLExt.OFechoCompleto TGLExt.OFechoTruncado
+open TGLExt.OFechoCompleto.Fecho418 TGLExt.OFechoTruncado.Fecho418
 abbrev Row := List (ℕ × Bool)
 abbrev Form := List Row
 def units (n : ℕ) : Form := (List.range n).map fun i => [(i,true)]
@@ -271,21 +271,3 @@ theorem positive_units_force_width (n k : ℕ) (h : NoCut k n (units n)) : n ≤
 
 end NoCut418
 
-#print axioms TGLExt.OFechoCompleto.cumpre_de_letra
-#print axioms TGLExt.OFechoCompleto.letra_de_cumpre
-#print axioms TGLExt.OFechoCompleto.ultima
-#print axioms TGLExt.OFechoCompleto.antes
-#print axioms TGLExt.OFechoCompleto.mem_tira
-#print axioms TGLExt.OFechoCompleto.um_passo
-#print axioms TGLExt.OFechoCompleto.ate_m
-#print axioms TGLExt.OFechoCompleto.o_saturado_sem_vazia_tem_leitura
-#print axioms TGLExt.OFechoCompleto.sucK_cresce
-#print axioms TGLExt.OFechoCompleto.mem_resolventes_intro
-#print axioms TGLExt.OFechoCompleto.o_fecho_e_completo_onde_nao_corta
-#print axioms TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao
-#print axioms NoCut418.insert_bit
-#print axioms NoCut418.unit_at
-#print axioms NoCut418.add_letter
-#print axioms NoCut418.realize
-#print axioms NoCut418.width_lower
-#print axioms NoCut418.positive_units_force_width

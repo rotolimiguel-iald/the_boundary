@@ -75,8 +75,3 @@ theorem paired_exponential (n : Nat) (h : 2 ≤ n) :
 
 end Exist418
 
-#print axioms Exist418.complete_db
-#print axioms Exist418.complete_out
-#print axioms Exist418.all_orders
-#print axioms Exist418.cost_floor
-#print axioms Exist418.paired_exponential

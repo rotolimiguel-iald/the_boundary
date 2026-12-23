@@ -74,9 +74,3 @@ theorem explicit_counterfamily (n : Nat) (h : 2 ≤ n) :
 
 end Exist418
 
-#print axioms Exist418.is_binary
-#print axioms Exist418.route_correct
-#print axioms Exist418.binary_work
-#print axioms Exist418.binary_polynomial
-#print axioms Exist418.route_window
-#print axioms Exist418.explicit_counterfamily

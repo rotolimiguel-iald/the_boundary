@@ -106,11 +106,3 @@ theorem pr_integer_count (φ : CNF n) (b : ℝ) (m : ℕ)
 
 end Gap418
 
-#print axioms Gap418.same_beam
-#print axioms Gap418.same_ratio
-#print axioms Gap418.same_samples
-#print axioms Gap418.finite_floor
-#print axioms Gap418.pr_gain
-#print axioms Gap418.pr_finite
-#print axioms Gap418.pr_midpoint_impossible
-#print axioms Gap418.pr_integer_count

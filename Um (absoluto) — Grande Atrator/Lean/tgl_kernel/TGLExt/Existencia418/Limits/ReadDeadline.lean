@@ -9,11 +9,11 @@ import Mathlib.Data.Finset.Dedup
 import Mathlib.Tactic.Linarith
 
 /-!
-# O fecho como projeção (candidato, 14/12/2026)
+# O fecho como projeção
 
-Palavras do operador (14/12/2026): «Inscrita uma fórmula há uma projeção sobre si mesma de
+Leitura [ONTO]: Inscrita uma fórmula há uma projeção sobre si mesma de
 ordem sucessória (leitura) e isso é a resposta; a leitura da projeção (matriz) inscrita como
-sucessora de si mesma».
+sucessora de si mesma.
 
 ## 1. A projeção
 
@@ -51,7 +51,7 @@ sucessora de si mesma».
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoComoProjecao
+namespace TGLExt.OFechoComoProjecao.Existencia418
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 
@@ -196,11 +196,11 @@ theorem a_sucessao_de_largura_k_para (n k : ℕ)
   rw [as_clausulas_de_largura_k_sao_poucas] at h
   exact h
 
-end TGLExt.OFechoComoProjecao
+end TGLExt.OFechoComoProjecao.Existencia418
 
 
 /-!
-# O fecho truncado (candidato, 14/12/2026)
+# O fecho truncado
 
 O operador concreto da sucessão de `OFechoComoProjecao`: a seta entre duas cláusulas (o
 resolvente), aplicada a todos os pares, guardando só o que tem largura até `k`.
@@ -220,9 +220,9 @@ O que NÃO está aqui: a completude. Que a cláusula vazia apareça no fecho tru
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoTruncado
+namespace TGLExt.OFechoTruncado.Existencia418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Existencia418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -342,11 +342,11 @@ theorem o_fecho_truncado_e_correto (k n t : ℕ) (f : Fm)
   have h1 : cumpre w [] = true := (ver_sse _ w).mp hw [] h
   simp [cumpre] at h1
 
-end TGLExt.OFechoTruncado
+end TGLExt.OFechoTruncado.Existencia418
 
 
 /-!
-# O fecho é completo onde o truncamento não corta (candidato, 14/12/2026)
+# O fecho é completo onde o truncamento não corta
 
 Resposta em teorema à pergunta «o fecho truncado é completo onde?».
 
@@ -370,10 +370,10 @@ sorry, sem axiom.
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoCompleto
+namespace TGLExt.OFechoCompleto.Existencia418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Existencia418
+open TGLExt.OFechoTruncado.Existencia418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -592,11 +592,11 @@ theorem a_resposta_esta_na_sucessao (k n : ℕ) (f : Fm)
   ⟨fun ⟨t, h⟩ => o_fecho_truncado_e_correto k n t f h,
     o_fecho_e_completo_onde_nao_corta k n f hlim hnc⟩
 
-end TGLExt.OFechoCompleto
+end TGLExt.OFechoCompleto.Existencia418
 
 
 /-!
-# O fecho inteiro (candidato, 14/12/2026)
+# O fecho inteiro
 
 `OFechoCompleto` deixou uma hipótese: o truncamento não corta. Aqui ela é provada para a
 largura `2n`: sobre `n` letras, uma cláusula sem letra repetida tem no máximo `2n` letras.
@@ -617,10 +617,10 @@ em `n`; a cota de sucessões de `OFechoComoProjecao` com `k = 2n` é `(2n + 1)^(
 
 set_option autoImplicit false
 
-namespace TGLExt.OFechoInteiro
+namespace TGLExt.OFechoInteiro.Existencia418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Existencia418
+open TGLExt.OFechoTruncado.Existencia418 TGLExt.OFechoCompleto.Existencia418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -698,11 +698,11 @@ theorem a_resposta_esta_na_sucessao_inteira (n : ℕ) (f : Fm)
     (∃ t : ℕ, ([] : Cl) ∈ sucK (2 * n) n t f) ↔ ¬ satisfazivel f :=
   a_resposta_esta_na_sucessao (2 * n) n f hlim (a_largura_dois_n_nao_corta n f hlim)
 
-end TGLExt.OFechoInteiro
+end TGLExt.OFechoInteiro.Existencia418
 
 
 /-!
-# O prazo do fecho (candidato, 15/12/2026)
+# O prazo do fecho
 
 `OFechoCompleto` e `OFechoInteiro` dizem que a resposta aparece em ALGUMA sucessão. Aqui a
 sucessão ganha prazo contado.
@@ -725,10 +725,10 @@ fita. `AFronteira` segue `[OPEN]`; sem sorry, sem axiom.
 
 set_option autoImplicit false
 
-namespace TGLExt.OPrazoDoFecho
+namespace TGLExt.OPrazoDoFecho.Existencia418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OFechoInteiro
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Existencia418
+open TGLExt.OFechoTruncado.Existencia418 TGLExt.OFechoCompleto.Existencia418 TGLExt.OFechoInteiro.Existencia418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -912,11 +912,11 @@ theorem a_resposta_em_prazo_contado (k n : ℕ) (f : Fm)
     rw [hd]
     exact sucK_cresce k n f [] j d hj0
 
-end TGLExt.OPrazoDoFecho
+end TGLExt.OPrazoDoFecho.Existencia418
 
 
 /-!
-# O triângulo aberto em prazo contado (candidato, 15/12/2026)
+# O triângulo aberto em prazo contado
 
 A hipótese «o truncamento não corta» de `OPrazoDoFecho` é provada aqui para as cláusulas de
 dois lados: a seta entre duas cláusulas de largura até 2 tem largura até 2.
@@ -936,10 +936,10 @@ sucessões, não passos de fita. `AFronteira` segue `[OPEN]`; sem sorry, sem axi
 
 set_option autoImplicit false
 
-namespace TGLExt.ODoisLadosEmPrazo
+namespace TGLExt.ODoisLadosEmPrazo.Existencia418
 
-open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao
-open TGLExt.OFechoTruncado TGLExt.OFechoCompleto TGLExt.OFechoInteiro TGLExt.OPrazoDoFecho
+open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OFechoComoProjecao.Existencia418
+open TGLExt.OFechoTruncado.Existencia418 TGLExt.OFechoCompleto.Existencia418 TGLExt.OFechoInteiro.Existencia418 TGLExt.OPrazoDoFecho.Existencia418
 
 local notation "Cl" => List (ℕ × Bool)
 local notation "Fm" => List (List (ℕ × Bool))
@@ -1013,65 +1013,5 @@ theorem o_triangulo_aberto_em_prazo_contado (n : ℕ) (f : Fm)
   a_resposta_em_prazo_contado 2 n f hlim
     (no_triangulo_aberto_o_truncamento_nao_corta n f hw)
 
-end TGLExt.ODoisLadosEmPrazo
+end TGLExt.ODoisLadosEmPrazo.Existencia418
 
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_extensivo
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_monotono
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_guarda_os_modelos
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_e_projecao
-#print axioms TGLExt.OFechoComoProjecao.modelo_inscrita
-#print axioms TGLExt.OFechoComoProjecao.a_resposta_esta_no_ponto_fixo
-#print axioms TGLExt.OFechoComoProjecao.o_fecho_do_zero_absoluto_e_tudo
-#print axioms TGLExt.OFechoComoProjecao.ponto_fixo_fica
-#print axioms TGLExt.OFechoComoProjecao.para_ou_cresce
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_para
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos
-#print axioms TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao
-#print axioms TGLExt.OFechoComoProjecao.as_clausulas_de_largura_k_sao_poucas
-#print axioms TGLExt.OFechoComoProjecao.a_sucessao_de_largura_k_para
-#print axioms TGLExt.OFechoTruncado.o_resolvente_e_consequencia
-#print axioms TGLExt.OFechoTruncado.a_largura_do_resolvente
-#print axioms TGLExt.OFechoTruncado.ver_sse
-#print axioms TGLExt.OFechoTruncado.mem_resolventes
-#print axioms TGLExt.OFechoTruncado.o_passo_guarda_as_leituras
-#print axioms TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido
-#print axioms TGLExt.OFechoTruncado.o_fecho_truncado_e_correto
-#print axioms TGLExt.OFechoCompleto.cumpre_de_letra
-#print axioms TGLExt.OFechoCompleto.letra_de_cumpre
-#print axioms TGLExt.OFechoCompleto.ultima
-#print axioms TGLExt.OFechoCompleto.antes
-#print axioms TGLExt.OFechoCompleto.mem_tira
-#print axioms TGLExt.OFechoCompleto.um_passo
-#print axioms TGLExt.OFechoCompleto.ate_m
-#print axioms TGLExt.OFechoCompleto.o_saturado_sem_vazia_tem_leitura
-#print axioms TGLExt.OFechoCompleto.sucK_cresce
-#print axioms TGLExt.OFechoCompleto.mem_resolventes_intro
-#print axioms TGLExt.OFechoCompleto.o_fecho_e_completo_onde_nao_corta
-#print axioms TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao
-#print axioms TGLExt.OFechoInteiro.lits_length
-#print axioms TGLExt.OFechoInteiro.mem_lits
-#print axioms TGLExt.OFechoInteiro.a_clausula_sem_repeticao_e_curta
-#print axioms TGLExt.OFechoInteiro.lim_sucK
-#print axioms TGLExt.OFechoInteiro.a_largura_dois_n_nao_corta
-#print axioms TGLExt.OFechoInteiro.a_resposta_esta_na_sucessao_inteira
-#print axioms TGLExt.OPrazoDoFecho.mem_listas
-#print axioms TGLExt.OPrazoDoFecho.flat_len
-#print axioms TGLExt.OPrazoDoFecho.listas_length
-#print axioms TGLExt.OPrazoDoFecho.mem_res_n
-#print axioms TGLExt.OPrazoDoFecho.passoK_sub
-#print axioms TGLExt.OPrazoDoFecho.est_passa
-#print axioms TGLExt.OPrazoDoFecho.est_fica
-#print axioms TGLExt.OPrazoDoFecho.parado_fica
-#print axioms TGLExt.OPrazoDoFecho.no_universo
-#print axioms TGLExt.OPrazoDoFecho.o_tamanho_do_fecho
-#print axioms TGLExt.OPrazoDoFecho.para_ou_cresce
-#print axioms TGLExt.OPrazoDoFecho.a_sucessao_do_fecho_para
-#print axioms TGLExt.OPrazoDoFecho.a_resposta_em_prazo_contado
-#print axioms TGLExt.ODoisLadosEmPrazo.tira_cons_le
-#print axioms TGLExt.ODoisLadosEmPrazo.tira_cons_self
-#print axioms TGLExt.ODoisLadosEmPrazo.tira_le
-#print axioms TGLExt.ODoisLadosEmPrazo.tira_curta
-#print axioms TGLExt.ODoisLadosEmPrazo.a_seta_de_dois_lados_tem_dois_lados
-#print axioms TGLExt.ODoisLadosEmPrazo.dois_lados_na_sucessao
-#print axioms TGLExt.ODoisLadosEmPrazo.no_triangulo_aberto_o_truncamento_nao_corta
-#print axioms TGLExt.ODoisLadosEmPrazo.o_triangulo_aberto_em_prazo_contado

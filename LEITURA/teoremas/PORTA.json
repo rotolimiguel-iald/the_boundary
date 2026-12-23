@@ -4,7 +4,7 @@
   "titulo": "LEITURA/teoremas",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T09:33:41Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA",
@@ -21,14 +21,14 @@
       "caminho": "LEITURA/teoremas/enunciados",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/PORTA.json",
-      "total_arquivos": 157
+      "total_arquivos": 179
     },
     {
       "nome": "modulos",
       "caminho": "LEITURA/teoremas/modulos",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/PORTA.json",
-      "total_arquivos": 12
+      "total_arquivos": 14
     },
     {
       "nome": "terceiros",
@@ -49,12 +49,12 @@
       "descricao": "OS TEOREMAS: o kernel versao a versao, na ordem em que entrou no espelho, e as listas do manifesto de provas",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/MAPA.md",
-      "sha256_16": "812153e2283f6032",
-      "bytes": 44758
+      "sha256_16": "d098213e5f2b41c8",
+      "bytes": 48145
     }
   ],
   "total_arquivos_nesta_pasta": 1,
-  "total_arquivos_com_subpastas": 176,
+  "total_arquivos_com_subpastas": 200,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

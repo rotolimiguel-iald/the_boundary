@@ -122,12 +122,3 @@ theorem dense_actual (n : Nat) (h : 2 ≤ n) : 2^(n-1) ≤ cost (dense n) := by
 
 end Exist418
 
-#print axioms Exist418.subset_len
-#print axioms Exist418.complete_width
-#print axioms Exist418.every_first_pivot
-#print axioms Exist418.dense_clique
-#print axioms Exist418.dense_sat
-#print axioms Exist418.sum_bounded
-#print axioms Exist418.dense_len
-#print axioms Exist418.dense_size
-#print axioms Exist418.dense_actual

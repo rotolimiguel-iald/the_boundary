@@ -1,4 +1,4 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
 # Third-party libraries embedded in the kernel · bibliotecas de terceiros no kernel — part 6 of 6 · parte 6 de 6
 
 Not theorems of the house: libraries embedded with their reference (a reference header in each file; the index of third-party files in um.py). They are audited by the kernel like everything else, in the trio, and carry no flag in the ladder of the rite. One entry per module; read the statements in the raw files. · Não são teoremas da casa: bibliotecas embutidas com a referência.

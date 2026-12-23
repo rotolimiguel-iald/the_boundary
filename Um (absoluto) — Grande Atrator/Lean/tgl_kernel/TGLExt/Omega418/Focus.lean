@@ -79,7 +79,3 @@ theorem name_iff_below {m : ℕ} (e : chainIdx m ≃ Assignment (m+1)) (φ : CNF
 end
 end Omega418
 
-#print axioms Omega418.below_left
-#print axioms Omega418.below_bit
-#print axioms Omega418.profile_below
-#print axioms Omega418.name_iff_below

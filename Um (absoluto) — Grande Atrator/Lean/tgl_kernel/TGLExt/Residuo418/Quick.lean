@@ -1,8 +1,8 @@
 import Std
-notation "ℕ" => Nat
+import Mathlib.Data.Nat.Notation
 inductive Simbolo where
   | litT | litF | tick | fimC | fimF | sep | um | zero
-namespace Tail418
+namespace Quick418
 set_option autoImplicit false
 def fixaC : List (ℕ × Bool) → List (ℕ × Bool)
   | [] => []
@@ -217,4 +217,4 @@ theorem identical_cost (n : ℕ) :
     exact (costs n (List.ofFn a) (by simp)).2.2
 
 
-end Tail418
+end Quick418

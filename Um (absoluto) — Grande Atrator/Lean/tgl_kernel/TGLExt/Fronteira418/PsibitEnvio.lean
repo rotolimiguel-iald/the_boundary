@@ -58,9 +58,3 @@ theorem leitura_exata_decide_formula (c : TGLCoupling) (m : ℕ)
 
 end Fronteira418
 
-#print axioms Fronteira418.envio
-#print axioms Fronteira418.envioFormula
-#print axioms Fronteira418.envio_peso_admissivel
-#print axioms Fronteira418.retorno_envio_00
-#print axioms Fronteira418.leitura_exata_decide_SAT
-#print axioms Fronteira418.leitura_exata_decide_formula

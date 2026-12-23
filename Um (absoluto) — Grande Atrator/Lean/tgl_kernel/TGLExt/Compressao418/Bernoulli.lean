@@ -181,17 +181,4 @@ theorem kernel_entry (s y : Node t d) :
 
 end TGLExt.WeightedLayers
 
-#print axioms TGLExt.WeightedLayers.phi_full
-#print axioms TGLExt.WeightedLayers.overlap_factor
-#print axioms TGLExt.WeightedLayers.orthogonal
-#print axioms TGLExt.WeightedLayers.center_square
-#print axioms TGLExt.WeightedLayers.phi_insert
-#print axioms TGLExt.WeightedLayers.phi_lower
-#print axioms TGLExt.WeightedLayers.lower_hit
-#print axioms TGLExt.WeightedLayers.upper_hit
-#print axioms TGLExt.WeightedLayers.hit_formula
-#print axioms TGLExt.WeightedLayers.edge_sum
-#print axioms TGLExt.WeightedLayers.split_energy
-#print axioms TGLExt.WeightedLayers.split_entry
-#print axioms TGLExt.WeightedLayers.kernel_entry
 

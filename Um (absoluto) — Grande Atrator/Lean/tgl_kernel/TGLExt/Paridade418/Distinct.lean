@@ -75,9 +75,3 @@ theorem distinct_power (f g : System n) (ok : solve f = true) :
 
 end Affine418
 
-#print axioms Affine418.pivot_member
-#print axioms Affine418.chosen_observation
-#print axioms Affine418.unflip
-#print axioms Affine418.separates
-#print axioms Affine418.no_repeats
-#print axioms Affine418.distinct_power

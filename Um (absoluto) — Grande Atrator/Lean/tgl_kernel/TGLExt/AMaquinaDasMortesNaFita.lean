@@ -26,7 +26,7 @@ O algoritmo de `TGLExt.AMaquinaDasMortes` (as mortes feitas sobre a sombra, sem 
    tamanho da maior sombra; `tempo_mono`: monótono em `M`.
 
 O que este módulo NÃO diz: que `algo f = decideSAT f` (isso é a ponte com a sombra, no módulo seguinte) nem
-que a maior sombra é polinomial em toda fórmula (não é: casa dos pombos, Haken [KNOWN]). `AFronteira` segue
+que a maior sombra é polinomial em toda fórmula (não é: casa dos pombos de Haken, sem a diagonal, exponencial no número de buracos [KNOWN, Haken]). `AFronteira` segue
 [OPEN].
 -/
 
@@ -1852,6 +1852,3 @@ theorem tempo_poli (L M : ℕ) : tempo L M ≤ 400 * (L + 1) ^ 3 * (M + 1) ^ 3 :
 
 end TGLExt.AMaquinaDasMortesNaFita
 
-#print axioms TGLExt.AMaquinaDasMortesNaFita.execucao
-#print axioms TGLExt.AMaquinaDasMortesNaFita.a_saida
-#print axioms TGLExt.AMaquinaDasMortesNaFita.tempo_poli

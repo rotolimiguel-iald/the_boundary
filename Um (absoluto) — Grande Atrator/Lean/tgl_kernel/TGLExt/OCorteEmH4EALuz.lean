@@ -7,7 +7,7 @@ set_option autoImplicit false
 /-!
 # O corte em H4 e a constante da luz
 
-A ponte pedida pelo operador (19/12/2026): o passo do PsiBit em H4
+A ponte: o passo do PsiBit em H4
 (`OSeparadorEAsDuasPresencas.passo`: leitura inteira + `(1 − betatgl)`·resto, com
 `K_∂ = 2(1 − P)` e a leitura `½(ρ + MρM)` de `OParLigadoEOSuperoperadorDeLeitura`) e a
 constante da luz.
@@ -174,12 +174,3 @@ theorem a_parede_da_luz {c c' : ℝ} (hc : c ≠ 0) (hc' : c' ≠ 0) :
 
 end TGLExt.OCorteEmH4EALuz
 
-#print axioms TGLExt.OCorteEmH4EALuz.o_passo_e_a_leitura_mais_o_residuo
-#print axioms TGLExt.OCorteEmH4EALuz.o_passo_composto_e_o_corte_composto
-#print axioms TGLExt.OCorteEmH4EALuz.n_passos_sao_um_corte
-#print axioms TGLExt.OCorteEmH4EALuz.o_passo_inteiro_e_a_leitura
-#print axioms TGLExt.OCorteEmH4EALuz.o_passo_em_H4_compoe_como_a_luz
-#print axioms TGLExt.OCorteEmH4EALuz.a_constante_da_luz_e_o_corte_inteiro
-#print axioms TGLExt.OCorteEmH4EALuz.em_H4_com_o_par_ligado
-#print axioms TGLExt.OCorteEmH4EALuz.a_luz_e_a_direcao_propria_nos_dois_planos
-#print axioms TGLExt.OCorteEmH4EALuz.a_parede_da_luz

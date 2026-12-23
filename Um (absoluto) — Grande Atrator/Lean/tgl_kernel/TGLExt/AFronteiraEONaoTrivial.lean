@@ -4,7 +4,7 @@ import TGLExt.OSeletorComoPontoFlutuante
 /-!
 # A fronteira é o não trivial
 
-Leitura [ONTO] (operador, 17/12/2026): «A fronteira é literalmente o não trivial».
+Leitura [ONTO]: «A fronteira é literalmente o não trivial».
 
 **Derivado.**
 
@@ -154,6 +154,3 @@ end Fita
 
 end TGLExt.AFronteiraEONaoTrivial
 
-#print axioms TGLExt.AFronteiraEONaoTrivial.o_trivial_e_imediato
-#print axioms TGLExt.AFronteiraEONaoTrivial.em_toda_folha_ha_um_par_nao_trivial
-#print axioms TGLExt.AFronteiraEONaoTrivial.o_nao_trivial_na_fita_e_a_fronteira

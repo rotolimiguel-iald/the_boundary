@@ -91,10 +91,3 @@ theorem positive_or_not_closed :
 
 end Factored418
 
-#print axioms Factored418.vote_rules
-#print axioms Factored418.shared_voter
-#print axioms Factored418.fits_pairs
-#print axioms Factored418.majority_fits
-#print axioms Factored418.lift_agreement
-#print axioms Factored418.pair_exact_iff
-#print axioms Factored418.positive_or_not_closed

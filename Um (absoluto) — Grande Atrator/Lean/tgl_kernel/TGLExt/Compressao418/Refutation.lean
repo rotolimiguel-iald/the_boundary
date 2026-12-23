@@ -174,6 +174,3 @@ theorem impossible_control : decideSAT control = false := by
   omega
 end Residual418
 
-#print axioms Residual418.vanish
-#print axioms Residual418.odd_sum
-#print axioms Residual418.impossible_control

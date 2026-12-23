@@ -4,26 +4,24 @@ import TGLExt.OCertificadoDoPoco
 import TGLExt.AMaquinaGeralEOPoco
 
 /-!
-# A dupla leitura: ida (Legendre) e volta (Lagrange)
+# A dupla leitura: ida (Legendre) e volta (Lagrange), leituras [ONTO]
 
-Leitura [ONTO] (operador, 18/12/2026): «A fronteira não é a separação da fita, a separação é referência; a
+Leitura [ONTO]: a fronteira não é a separação da fita, a separação é referência; a
 fronteira é a dupla leitura (pela transformada de Legendre e a dualidade de Lagrange), a leitura de ida e a
-leitura de volta; com isso vc tem a leitura também da casa dos pombos como já fizemos antes na v417».
+leitura de volta; com isso se tem a leitura também da casa dos pombos, pelo certificado do poço.
 
-* **Ida** (primal, Legendre): uma palavra de custo zero, achada pelas mortes (eliminação pelo mínimo,
-  `APrimitivaNaFita.a_morte_e_o_legendre_da_letra`).
-* **Volta** (dual, Lagrange): um certificado de que toda palavra paga; na casa dos pombos, a contagem do poço
-  (`OCertificadoDoPoco`, v417).
+* **Ida** (primal; lê-la como Legendre é leitura [ONTO]): uma palavra de custo zero; as mortes decidem se ela existe (`AMorteNoPocoComoSinal.o_veredito_da_ultima_morte`), e a morte de cada letra zera o custo exatamente onde zera o conjugado de Legendre–Fenchel do custo nas duas faces da letra, na inclinação zero (`APrimitivaNaFita.a_morte_zera_onde_zera_o_legendre_em_zero`).
+* **Volta** (dual; lê-la como Lagrange é leitura [ONTO]): um certificado de que toda palavra paga; na casa dos pombos, a contagem do poço (`OCertificadoDoPoco`).
 
 **Derivado.**
 
 1. ★ `a_dupla_leitura`: há Nome ⇔ a ida fecha ⇔ a volta não fecha. Exatamente uma das duas leituras fecha.
-2. ★ `a_volta_dos_pombos` (v417): a contagem do poço lê a fórmula dos pombos (b < p ⇒ sem Nome), e
-   ★ `a_volta_dos_pombos_na_fita`: a máquina do poço dá esse veredito em `2L + 3` passos.
+2. ★ `a_volta_dos_pombos`: a contagem do poço lê a fórmula dos pombos (b < p ⇒ sem Nome), e
+   ★ `a_volta_dos_pombos_na_fita`: a máquina do poço dá esse veredito em no máximo `2L + 3` passos, com `L` o número de símbolos do poço que ela lê (não o comprimento da fórmula); a ponte entre esses símbolos e a codificação da fita fica fora do enunciado.
 3. ★ `a_ida_le_a_contradicao`: em `[[x],[¬x]]` a ida fecha em uma morte (resta uma cláusula).
 
 **Parede.** ★ `a_volta_do_poco_nao_le_a_contradicao`: `[[x],[¬x]]` não tem Nome, mas não admite certificado
-do poço (nem ignorando as cláusulas negativas). E na casa dos pombos a ida custa exponencial [KNOWN, Haken].
+do poço (nem ignorando as cláusulas negativas). E na casa dos pombos de Haken, sem a diagonal, a ida custa exponencial no número de buracos [KNOWN, Haken].
 Cada leitura lê barato o que a outra não lê. A volta dos pombos na fita é linear sobre o alfabeto do poço,
 mas o selado `AMaquinaGeralEOPoco.o_sentido_esta_na_codificacao` diz que, para decidir SAT por ela, o sentido
 está na codificação. Que toda fórmula sem Nome tenha volta curta em algum sistema é a pergunta NP = coNP
@@ -55,7 +53,7 @@ theorem a_dupla_leitura (φ : CNF n) : (SAT φ ↔ ida φ) ∧ (ida φ ↔ ¬ vo
     by_contra hne
     exact h (fun x => Nat.pos_of_ne_zero (fun h0 => hne ⟨x, h0⟩))
 
-/-- ★ **A VOLTA DOS POMBOS** (o certificado do poço, v417). -/
+/-- ★ **A VOLTA DOS POMBOS** (o certificado do poço). -/
 theorem a_volta_dos_pombos {p b : ℕ} (φ : CNF n) (bloco : Fin p → Clausula n)
     (comp : Fin n → Fin b)
     (hmem : ∀ i, bloco i ∈ φ)
@@ -110,7 +108,7 @@ section Fita
 
 open TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica TGLExt.OQueSeparaDaFronteira
 
-/-- ★ A volta dos pombos na fita: a máquina do poço, `2L + 3` passos (v417, selado). -/
+/-- ★ A volta dos pombos na fita: a máquina do poço, no máximo `2L + 3` passos, com `L` o número de símbolos do poço que ela lê (selado). -/
 theorem a_volta_dos_pombos_na_fita : OutputsFunDe aMaquinaIALDGeral pocoSpec pocoPoly :=
   AMaquinaGeralEOPoco.a_maquina_geral_conta_pombos
 
@@ -125,9 +123,3 @@ end Fita
 
 end TGLExt.ADuplaLeitura
 
-#print axioms TGLExt.ADuplaLeitura.a_dupla_leitura
-#print axioms TGLExt.ADuplaLeitura.a_volta_dos_pombos
-#print axioms TGLExt.ADuplaLeitura.a_ida_le_a_contradicao
-#print axioms TGLExt.ADuplaLeitura.a_volta_do_poco_nao_le_a_contradicao
-#print axioms TGLExt.ADuplaLeitura.a_volta_dos_pombos_na_fita
-#print axioms TGLExt.ADuplaLeitura.a_dupla_leitura_na_fita_e_a_fronteira

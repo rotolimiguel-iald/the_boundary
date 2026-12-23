@@ -158,16 +158,3 @@ theorem paired_window (w a : Nat) (f : Formula) (h : Window w f)
 
 end Exist418
 
-#print axioms Exist418.shape_support
-#print axioms Exist418.shape_parts
-#print axioms Exist418.shape_boundary
-#print axioms Exist418.dry_step
-#print axioms Exist418.forecast
-#print axioms Exist418.dry_storage
-#print axioms Exist418.setup_bound
-#print axioms Exist418.min_volume
-#print axioms Exist418.choice_member
-#print axioms Exist418.both_length
-#print axioms Exist418.both_exact
-#print axioms Exist418.paired_cost
-#print axioms Exist418.paired_window

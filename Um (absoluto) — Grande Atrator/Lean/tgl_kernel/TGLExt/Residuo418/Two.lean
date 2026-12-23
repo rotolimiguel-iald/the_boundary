@@ -147,13 +147,3 @@ theorem plain_nodes (leaf : Formula → Bool) (n : Nat) (p : Formula) (h : high 
 
 end Basin418
 
-#print axioms Basin418.down
-#print axioms Basin418.more
-#print axioms Basin418.subset_blocks
-#print axioms Basin418.untouched
-#print axioms Basin418.untouched_sign
-#print axioms Basin418.sides
-#print axioms Basin418.pair_step
-#print axioms Basin418.plain_step
-#print axioms Basin418.paired_nodes
-#print axioms Basin418.plain_nodes

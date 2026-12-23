@@ -110,10 +110,3 @@ theorem peel_blocks (n : Nat) : guards (peeled (difficult n)) = [] := by
 
 end Basin418
 
-#print axioms Basin418.simultaneous
-#print axioms Basin418.cut_exact
-#print axioms Basin418.finds_cut
-#print axioms Basin418.cut_cost
-#print axioms Basin418.two_colors
-#print axioms Basin418.all_blocks
-#print axioms Basin418.peel_blocks

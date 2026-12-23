@@ -115,13 +115,3 @@ theorem one_out {Y : Type} [DecidableEq Y] (pin : Finset Y) (b : Y) :
 
 end Relative418
 
-#print axioms Relative418.domain_mem
-#print axioms Relative418.hit
-#print axioms Relative418.domain_gap
-#print axioms Relative418.at_capacity
-#print axioms Relative418.charge_le
-#print axioms Relative418.build
-#print axioms Relative418.build_at_capacity
-#print axioms Relative418.independent_count
-#print axioms Relative418.pinned_product
-#print axioms Relative418.one_out

@@ -80,7 +80,3 @@ theorem open_discriminant {ι : Type} [Fintype ι] [DecidableEq ι] (φ : CNF n)
 
 end Verbo418
 
-#print axioms Verbo418.one_word
-#print axioms Verbo418.survives_strong
-#print axioms Verbo418.constant_margin
-#print axioms Verbo418.open_discriminant

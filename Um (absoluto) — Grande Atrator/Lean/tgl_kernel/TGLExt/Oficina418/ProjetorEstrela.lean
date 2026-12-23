@@ -137,24 +137,3 @@ theorem word_and_name (N : Nome (Fin 2)) (f : StarLift418.Formula) (w : List Boo
 end
 end StarProjector418
 
-#print axioms StarProjector418.mark_formula
-#print axioms StarProjector418.order_independent
-#print axioms StarProjector418.keeps_fixed
-#print axioms StarProjector418.both_fixed_iff
-#print axioms StarProjector418.unique_fixed_unit
-#print axioms StarProjector418.idempotent
-#print axioms StarProjector418.mark_is_joint
-#print axioms StarProjector418.mark_is_weight
-#print axioms StarProjector418.reads_reference
-#print axioms StarProjector418.mirror_from_mark
-#print axioms StarProjector418.flip_dropped
-#print axioms StarProjector418.form_eq
-#print axioms StarProjector418.any_atom
-#print axioms StarProjector418.any_resolution
-#print axioms StarProjector418.signature
-#print axioms StarProjector418.palavra_iff_coincidence
-#print axioms StarProjector418.palavra_iff_faithful
-#print axioms StarProjector418.palavra_iff_fixed_nonempty
-#print axioms StarProjector418.palavra_rejects_empty
-#print axioms StarProjector418.mark_of_record
-#print axioms StarProjector418.word_and_name

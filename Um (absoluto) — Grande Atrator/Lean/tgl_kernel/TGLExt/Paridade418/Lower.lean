@@ -111,12 +111,3 @@ theorem easy_exponential (k : Nat) :
 
 end Affine418
 
-#print axioms Affine418.add_zero
-#print axioms Affine418.coordinates_length
-#print axioms Affine418.scan_pad
-#print axioms Affine418.advance_pad
-#print axioms Affine418.full_rank
-#print axioms Affine418.forbid_zero
-#print axioms Affine418.incomplete_class
-#print axioms Affine418.inputs_size
-#print axioms Affine418.easy_exponential

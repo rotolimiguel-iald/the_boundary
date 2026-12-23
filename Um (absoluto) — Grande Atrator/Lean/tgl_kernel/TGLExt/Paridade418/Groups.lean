@@ -169,12 +169,3 @@ theorem groups_decide (gs : List (Group n)) :
 
 end Affine418
 
-#print axioms Affine418.fiber_length
-#print axioms Affine418.fiber_simple
-#print axioms Affine418.fiber_spec
-#print axioms Affine418.by_count
-#print axioms Affine418.sum_correct
-#print axioms Affine418.extract_iff
-#print axioms Affine418.forbid_iff
-#print axioms Affine418.compile_iff
-#print axioms Affine418.groups_decide

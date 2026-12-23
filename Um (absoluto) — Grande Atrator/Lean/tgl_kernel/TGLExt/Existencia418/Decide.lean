@@ -105,12 +105,3 @@ theorem answer_iff (f : Formula) :
 
 end Exist418
 
-#print axioms Exist418.separate
-#print axioms Exist418.untouched
-#print axioms Exist418.project
-#print axioms Exist418.exists_step
-#print axioms Exist418.removed
-#print axioms Exist418.exists_run
-#print axioms Exist418.survivor
-#print axioms Exist418.check_iff
-#print axioms Exist418.answer_iff

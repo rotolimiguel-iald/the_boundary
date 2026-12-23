@@ -3,7 +3,7 @@ import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.List.FinRange
 set_option autoImplicit false
 namespace NoCut418
-open TGLExt.OFechoTruncado
+open TGLExt.OFechoTruncado.Fecho418
 variable {k : ℕ}
 
 /-- Omitted indices are padded with the seed 0, so all words are realized
@@ -57,5 +57,3 @@ theorem many_supports (m : ℕ) (h : NoCut k (m+1) (units (m+1))) :
 
 end NoCut418
 
-#print axioms NoCut418.choices_mem
-#print axioms NoCut418.many_supports

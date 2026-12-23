@@ -96,10 +96,3 @@ theorem guard_limit (fee : Nat → Nat) (n : Nat) :
 
 end Basin418
 
-#print axioms Basin418.small_indices
-#print axioms Basin418.disjoint_old
-#print axioms Basin418.minimum_large
-#print axioms Basin418.formula_cost
-#print axioms Basin418.impossible
-#print axioms Basin418.tree_min
-#print axioms Basin418.guard_limit

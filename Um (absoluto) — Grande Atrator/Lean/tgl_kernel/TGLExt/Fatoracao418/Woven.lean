@@ -60,10 +60,3 @@ theorem woven_odd (k : Nat) (a : Bool) : ¬wovenChain (2*k+1) a a := by
 
 end Factored418
 
-#print axioms Factored418.packet_locally
-#print axioms Factored418.packet_extension
-#print axioms Factored418.block_projection
-#print axioms Factored418.woven_link
-#print axioms Factored418.paired_steps
-#print axioms Factored418.woven_even
-#print axioms Factored418.woven_odd

@@ -37,14 +37,6 @@ theorem projection_saves (n : Nat) :
     (projected (groups true n)).nodes = n+1 :=
   ⟨(count_twins n).2,linear_twins _ _,linear_twins _ _⟩
 
-#eval [0,2,4,8,10,25,50].map fun n =>
-  let count := fun b => (project (fun _ => false) (plan (groups b n)) (groups b n)).nodes
-  (n,count false,count true)
 
 end Basin418
 
-#print axioms Basin418.every_formula
-#print axioms Basin418.projected_bound
-#print axioms Basin418.projected_polynomial
-#print axioms Basin418.linear_twins
-#print axioms Basin418.projection_saves

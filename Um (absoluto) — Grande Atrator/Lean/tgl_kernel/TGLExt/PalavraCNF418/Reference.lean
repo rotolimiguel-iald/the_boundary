@@ -78,12 +78,3 @@ theorem no_message_with_reference (n : Nat) :
 
 end Reference418
 
-#print axioms Reference418.shape
-#print axioms Reference418.unique
-#print axioms Reference418.exists_bit
-#print axioms Reference418.exact_read
-#print axioms Reference418.formula_as_reference
-#print axioms Reference418.separate
-#print axioms Reference418.no_existence_decoder
-#print axioms Reference418.signs_suffice
-#print axioms Reference418.no_message_with_reference

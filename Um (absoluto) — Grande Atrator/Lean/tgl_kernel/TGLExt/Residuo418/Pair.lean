@@ -136,15 +136,3 @@ theorem total (leaf : Formula → Bool) (spec : exactLeaf leaf) (f : Formula) :
 
 end Basin418
 
-#print axioms Basin418.name_iff
-#print axioms Basin418.involutive
-#print axioms Basin418.swap_bit
-#print axioms Basin418.conjugate_model
-#print axioms Basin418.conjugate_iff
-#print axioms Basin418.fixed_clause
-#print axioms Basin418.fix_model
-#print axioms Basin418.project_name
-#print axioms Basin418.opposite_faces
-#print axioms Basin418.fix_low
-#print axioms Basin418.tree_ok
-#print axioms Basin418.total

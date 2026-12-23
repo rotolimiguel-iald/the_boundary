@@ -69,8 +69,3 @@ theorem finite_iff (f : Formula) : answer f = true ↔ finiteSAT f := by
 
 end Exist418
 
-#print axioms Exist418.unary_cons
-#print axioms Exist418.len_bound
-#print axioms Exist418.fit
-#print axioms Exist418.bound_index
-#print axioms Exist418.finite_iff

@@ -22,11 +22,10 @@ sombra de `TGLExt.AMaquinaDasMortes` (conjuntos de faces).
 3. ★ `a_sombra_da_maquina_pela_largura`: com largura induzida `w`, toda rodada tem no máximo
    `L·4^(w+1) + 1` vetores; ★ `com_largura_na_fita`: a máquina escreve `decideSAT f` em
    `tempo L (L·4^(w+1) + 1)` passos.
-4. ★★ `a_largura_logaritmica_esta_em_P`: nas fórmulas com `2^(w+1) ≤ L^c`,
+4. ★★ `a_largura_logaritmica_esta_em_P`: nas fórmulas cuja largura induzida `w`, na ordem das letras, cumpre `2^(w+1) ≤ L^c`,
    `Turing.TM2ComputableInPolyTime` para `decideSAT`, com relógio `400·(L+1)³·(L·L^(2c) + 2)³`.
 
-**Onde para.** A maior sombra não é polinomial em toda fórmula: na casa dos pombos ela cresce
-exponencialmente (Haken [KNOWN], fora do kernel), e então o relógio da máquina também. `AFronteira`
+**Onde para.** A maior sombra não é polinomial em toda fórmula: na casa dos pombos de Haken, sem a diagonal (`n + 1` pombos em `n` buracos), ela cresce exponencialmente no número de buracos (Haken [KNOWN], fora do kernel), e então a cota do relógio da máquina também. `AFronteira`
 segue [OPEN].
 -/
 
@@ -594,6 +593,3 @@ theorem a_largura_logaritmica_esta_em_P (c : ℕ) :
 
 end TGLExt.AMaquinaDasMortesDecide
 
-#print axioms TGLExt.AMaquinaDasMortesDecide.a_ponte
-#print axioms TGLExt.AMaquinaDasMortesDecide.a_sombra_da_maquina_pela_largura
-#print axioms TGLExt.AMaquinaDasMortesDecide.a_largura_logaritmica_esta_em_P

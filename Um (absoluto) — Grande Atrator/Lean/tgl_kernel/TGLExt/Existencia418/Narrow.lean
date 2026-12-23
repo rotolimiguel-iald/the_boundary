@@ -162,12 +162,3 @@ theorem same_chain (n : Nat) :
 
 end Exist418
 
-#print axioms Exist418.down_length
-#print axioms Exist418.down_mem
-#print axioms Exist418.uniq_nodup
-#print axioms Exist418.neighbors
-#print axioms Exist418.alignment_step
-#print axioms Exist418.width_two
-#print axioms Exist418.linear_volume
-#print axioms Exist418.chain_aligned
-#print axioms Exist418.same_chain

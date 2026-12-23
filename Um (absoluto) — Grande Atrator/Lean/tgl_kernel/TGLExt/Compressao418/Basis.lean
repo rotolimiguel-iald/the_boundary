@@ -52,6 +52,3 @@ theorem basis_change (a : Node t d → ℚ) (b : Fin t → Bool) :
 end
 end Residual418
 
-#print axioms Residual418.downset
-#print axioms Residual418.monomial_expansion
-#print axioms Residual418.basis_change

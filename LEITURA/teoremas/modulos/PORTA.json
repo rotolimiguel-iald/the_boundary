@@ -4,7 +4,7 @@
   "titulo": "LEITURA/teoremas/modulos",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T09:33:41Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/teoremas",
@@ -27,7 +27,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 01",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_01.md",
-      "sha256_16": "b5840bf1fce058ad",
+      "sha256_16": "2402a9d0345800a0",
       "bytes": 80420
     },
     {
@@ -37,7 +37,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 02",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_02.md",
-      "sha256_16": "2b1d65b64acb8cdc",
+      "sha256_16": "c17c16bf7a0dd30f",
       "bytes": 80551
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 03",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_03.md",
-      "sha256_16": "00aa0c5dc2a532f0",
+      "sha256_16": "796dbb419ecb48c8",
       "bytes": 80645
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 04",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_04.md",
-      "sha256_16": "57ddb4d462ca7419",
+      "sha256_16": "68fedd8d6a945b31",
       "bytes": 80642
     },
     {
@@ -67,7 +67,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 05",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_05.md",
-      "sha256_16": "c001ec5b299465d7",
+      "sha256_16": "137bc892202fedcf",
       "bytes": 80476
     },
     {
@@ -77,7 +77,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 06",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_06.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_06.md",
-      "sha256_16": "2c99c05d159088da",
+      "sha256_16": "c7a34ebf6021a4aa",
       "bytes": 80649
     },
     {
@@ -87,7 +87,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 07",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_07.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_07.md",
-      "sha256_16": "2bb781860fcec8cd",
+      "sha256_16": "e0f8b95b9bc67fca",
       "bytes": 80657
     },
     {
@@ -97,7 +97,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 08",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_08.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_08.md",
-      "sha256_16": "bba69a18923aaf9b",
+      "sha256_16": "58ac2dfbcaa520f0",
       "bytes": 80678
     },
     {
@@ -107,7 +107,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 09",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_09.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_09.md",
-      "sha256_16": "c793442206cd45ab",
+      "sha256_16": "6bfec44cbfeb8806",
       "bytes": 80609
     },
     {
@@ -117,7 +117,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 10",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_10.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_10.md",
-      "sha256_16": "73b209768e96288a",
+      "sha256_16": "1ee6653430a9a76f",
       "bytes": 80699
     },
     {
@@ -127,7 +127,7 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 11",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_11.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_11.md",
-      "sha256_16": "22bbd0a7cb766f84",
+      "sha256_16": "c3aa558674f003b2",
       "bytes": 80620
     },
     {
@@ -137,12 +137,32 @@
       "descricao": "Os modulos do kernel (um verbete por modulo), parte 12",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_12.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_12.md",
-      "sha256_16": "0b43183b60ed5596",
-      "bytes": 54600
+      "sha256_16": "c5f65f8e820e7af3",
+      "bytes": 80441
+    },
+    {
+      "nome": "parte_13.md",
+      "caminho": "LEITURA/teoremas/modulos/parte_13.md",
+      "papel": "documento",
+      "descricao": "Os modulos do kernel (um verbete por modulo), parte 13",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_13.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_13.md",
+      "sha256_16": "defc8babf2565403",
+      "bytes": 80684
+    },
+    {
+      "nome": "parte_14.md",
+      "caminho": "LEITURA/teoremas/modulos/parte_14.md",
+      "papel": "documento",
+      "descricao": "Os modulos do kernel (um verbete por modulo), parte 14",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/modulos/parte_14.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/modulos/parte_14.md",
+      "sha256_16": "e673d3df087c9eaa",
+      "bytes": 12547
     }
   ],
-  "total_arquivos_nesta_pasta": 12,
-  "total_arquivos_com_subpastas": 12,
+  "total_arquivos_nesta_pasta": 14,
+  "total_arquivos_com_subpastas": 14,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/modulos",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

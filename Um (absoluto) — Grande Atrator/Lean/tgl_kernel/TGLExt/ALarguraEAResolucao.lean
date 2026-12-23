@@ -4,7 +4,7 @@ import TGLExt.ACotaDoCiclo
 /-!
 # A largura fecha a cota; a resolução é a parede das mortes
 
-Pedido do operador (18/12/2026): contribuição que mova a cota, não mais um nome do preço.
+Objetivo: uma contribuição que mova a cota, não mais um nome do preço.
 
 ## Frente 1: cota positiva pela largura
 
@@ -13,15 +13,15 @@ balde tem no máximo `w + 1` letras. É a largura de eliminação da ordem das m
 Davis–Putnam / bucket elimination).
 
 * ★ `a_sombra_nos_baldes` e ★ `o_limite_pela_largura`: se toda cláusula de `ψ` cabe nos baldes, a sombra de
-  `ψ` tem no máximo `|B| · 4^(w+1)` cláusulas (contra `4ⁿ` do 70).
-* ★ `o_tempo_pela_largura`: se em toda etapa das mortes as cláusulas cabem nos baldes, o tempo do 71
+  `ψ` tem no máximo `|B| · 4^(w+1)` cláusulas (contra `4ⁿ` de `OLimiteComoSombra`).
+* ★ `o_tempo_pela_largura`: se em toda etapa das mortes as cláusulas cabem nos baldes, o tempo de `AFronteiraComoClausulaVazia`
   (mortes + sombras) é no máximo `n + n·|B|·4^(w+1)`.
 * ★ `com_largura_logaritmica_o_tempo_e_polinomial`: com `|B| ≤ n` e `2^(w+1) ≤ n^c` (largura
   `w + 1 ≤ c·log₂ n`), o tempo é no máximo `n + n·n·n^(2c)`: POLINOMIAL.
 
 O que não está aqui: que largura de árvore `w` do grafo de incidência dê baldes de largura `w` na ordem de
 eliminação (é a teoria da largura induzida [KNOWN, fora do kernel]); e a máquina FinTM2 que faz as mortes com
-deduplicação (como o PR 5 fez para as setas do 2-SAT). Esses são os dois passos que levam esta cota à fita.
+deduplicação (como a máquina das setas do 2-SAT). Esses são os dois passos que levam esta cota à fita.
 
 ## Frente 2: a parede das mortes é a da resolução
 
@@ -31,10 +31,9 @@ resolvente é `tira i C ++ tira i D`).
 * ★ `a_morte_e_resolucao`, ★ `as_mortes_sao_resolucao`: toda cláusula de toda etapa das mortes (e portanto
   da sombra) é derivada por resolução. ★ `sem_nome_as_mortes_refutam`: sem Nome, as mortes entregam uma
   refutação por resolução (a cláusula vazia).
-* Consequência [KNOWN, fora do kernel: Haken 1985]: toda refutação por resolução da casa dos pombos tem
-  tamanho `2^Ω(n)`; logo nenhuma ordem de mortes, nenhuma sombra, nenhuma largura fecha a cota nos pombos.
+* Consequência [KNOWN, fora do kernel: Haken 1985]: toda refutação por resolução da casa dos pombos de Haken, sem a diagonal, com `m + 1` pombos em `m` buracos, tem tamanho exponencial em `m` (`2^Ω(m)`, Haken 1985), isto é, `2^Ω(√n)` nas `n` letras; logo nenhuma ordem de mortes, nenhuma sombra, nenhuma largura fecha a cota nos pombos.
   Lá a largura é necessariamente grande (Ben-Sasson–Wigderson 2001). Os leitores por contagem (ordens,
-  projetor, densidade) NÃO são resolução: somam sobre as `2ⁿ` palavras e caem na parede da unidade do 76.
+  projetor, densidade) NÃO são resolução: somam sobre as `2ⁿ` palavras e caem na parede da unidade de `ACotaDoCiclo`.
 
 `AFronteira` segue [OPEN].
 -/
@@ -160,8 +159,3 @@ theorem sem_nome_as_mortes_refutam (φ : CNF n) (hs : ¬ SAT φ) : Deriva φ [] 
 
 end TGLExt.ALarguraEAResolucao
 
-#print axioms TGLExt.ALarguraEAResolucao.o_limite_pela_largura
-#print axioms TGLExt.ALarguraEAResolucao.o_tempo_pela_largura
-#print axioms TGLExt.ALarguraEAResolucao.com_largura_logaritmica_o_tempo_e_polinomial
-#print axioms TGLExt.ALarguraEAResolucao.as_mortes_sao_resolucao
-#print axioms TGLExt.ALarguraEAResolucao.sem_nome_as_mortes_refutam

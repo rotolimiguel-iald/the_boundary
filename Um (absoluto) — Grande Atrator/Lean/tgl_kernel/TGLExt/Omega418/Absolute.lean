@@ -91,8 +91,3 @@ theorem absolute_reading (m : ℕ) (f : chainIdx m → ℝ) :
 end
 end Omega418
 
-#print axioms Omega418.lower_unchanged
-#print axioms Omega418.last_split
-#print axioms Omega418.separate
-#print axioms Omega418.all_profiles
-#print axioms Omega418.absolute_reading

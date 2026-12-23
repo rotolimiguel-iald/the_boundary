@@ -73,8 +73,3 @@ theorem odd_stop {d : ℕ → ℕ} {T b q : ℕ} (h : GridRun d T b q)
 
 end Verbo418
 
-#print axioms Verbo418.exact_count
-#print axioms Verbo418.paid_bits
-#print axioms Verbo418.grid_machine
-#print axioms Verbo418.grid_exhaustive_obstruction
-#print axioms Verbo418.odd_stop

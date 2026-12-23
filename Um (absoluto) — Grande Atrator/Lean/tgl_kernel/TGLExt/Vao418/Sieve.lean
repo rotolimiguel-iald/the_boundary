@@ -117,11 +117,3 @@ theorem count_error (φ : CNF n) {a : ℝ} (ha : 0 ≤ a) (ha2 : a ≤ 1/2) (d :
 
 end Gap418
 
-#print axioms Gap418.tri_formula
-#print axioms Gap418.diagonal
-#print axioms Gap418.upper_power
-#print axioms Gap418.keep_zero
-#print axioms Gap418.discard
-#print axioms Gap418.factor_bound
-#print axioms Gap418.residual
-#print axioms Gap418.count_error

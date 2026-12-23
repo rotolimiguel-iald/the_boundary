@@ -114,10 +114,3 @@ theorem decide_on_tape (u : Formula) {a : ℝ} (ha : 0 ≤ a) (ha2 : a ≤ 1/2)
 
 end Gap418
 
-#print axioms Gap418.envelope
-#print axioms Gap418.cap_step
-#print axioms Gap418.stable
-#print axioms Gap418.count_from_samples
-#print axioms Gap418.real_models
-#print axioms Gap418.recover
-#print axioms Gap418.decide_on_tape

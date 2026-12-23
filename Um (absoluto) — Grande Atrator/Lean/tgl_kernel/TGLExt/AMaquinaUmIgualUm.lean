@@ -4,9 +4,7 @@ import TGLExt.AFormulaPrimitiva
 /-!
 # A máquina 1=1: o percurso integral das dobras
 
-Candidato da v418, fora do selo. Operador (17/12/2026): «a máquina 1 igual a 1, cujo prazo polinomial é
-justamente o percurso integral de todas as dobras. Quando todas as dobras se completam, 1 é igual a 1 e houve
-leitura da fronteira». Regra dele: derivar antes de supor.
+Leitura [ONTO]: a máquina 1 igual a 1, cujo prazo polinomial é justamente o percurso integral de todas as dobras; quando todas as dobras se completam, 1 é igual a 1 e houve leitura da fronteira.
 
 A dobra na letra `i` reparte a fórmula nas duas faces `[⟨i, 1⟩] :: ψ` e `[⟨i, 0⟩] :: ψ` (é a dobra de
 `OPrecoDoReconhecimento.desce` e de `OProjetorNosNomes.o_posto_se_reparte_pela_letra`).
@@ -131,11 +129,3 @@ theorem menos_de_2n_folhas_nao_decidem (S : Finset (Assignment n)) (hS : S.card 
 
 end TGLExt.AMaquinaUmIgualUm
 
-#print axioms TGLExt.AMaquinaUmIgualUm.as_dobras_do_percurso_integral
-#print axioms TGLExt.AMaquinaUmIgualUm.para_toda_formula_2n_menos_um
-#print axioms TGLExt.AMaquinaUmIgualUm.o_numero_de_folhas
-#print axioms TGLExt.AMaquinaUmIgualUm.a_soma_das_folhas
-#print axioms TGLExt.AMaquinaUmIgualUm.completas_as_dobras_a_fronteira_e_lida
-#print axioms TGLExt.AMaquinaUmIgualUm.com_o_reconhecedor_bastam_n_dobras
-#print axioms TGLExt.AMaquinaUmIgualUm.quem_le_so_as_folhas_percorre_todas
-#print axioms TGLExt.AMaquinaUmIgualUm.menos_de_2n_folhas_nao_decidem
