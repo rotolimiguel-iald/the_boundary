@@ -11,6 +11,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
       - "!Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/QWEN/**"
       - ".github/workflows/oficina_negativos.yml"
+      - ".github/oficinas/**"
   workflow_dispatch:
 
 permissions:
@@ -55,25 +56,10 @@ jobs:
           build-args: ${{ steps.alvos.outputs.alvos }}
           test: false
           lint: false
-      - name: Audit the axioms of every public term the modules print
+      - name: Audit the axioms of every declaration of the modules (sealed forms carry no print lines)
         shell: bash
         working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
         run: |
-          D=TGLExt/Fronteira418
-          PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
-          for m in $MODS; do echo "import TGLExt.Fronteira418.$m"; done > OficinaAuditNeg.lean
-          for m in $MODS; do grep -h "^#print axioms" "$D/$m.lean" || true; done \
-            | grep -vE "Fronteira418\.(${PRIV})\$" >> OficinaAuditNeg.lean
-          N=$(grep -c "^#print axioms" OficinaAuditNeg.lean)
-          lake env lean OficinaAuditNeg.lean | tee raw.txt
-          awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' raw.txt > audit.txt
-          if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
-          T="(propext|Classical\.choice|Quot\.sound)"
-          if grep "depends on axioms" audit.txt | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
-            echo "VERDICT: FAIL (axiom outside the trio)"; exit 1
-          fi
-          C=$(grep -cE "depends on axioms|does not depend on any axioms" audit.txt)
-          echo "printed here ...... $N"
-          echo "audited here ...... $C"
-          [ "$C" = "$N" ] || { echo "VERDICT: FAIL"; exit 1; }
-          echo "VERDICT: OFICINA_NEGATIVOS_${N}_TERMS_AXIOMS_IN_THE_TRIO"
+          bash "$GITHUB_WORKSPACE/.github/oficinas/auditoria_de_toda_declaracao.sh" NEGATIVOS $(for m in $MODS; do echo "TGLExt.Fronteira418.$m"; done)
+          N=$(grep -oE "declaracoes=[0-9]+" total_NEGATIVOS.txt | cut -d= -f2)
+          echo "VERDICT: OFICINA_NEGATIVOS_${N}_DECLARATIONS_AXIOMS_IN_THE_TRIO"

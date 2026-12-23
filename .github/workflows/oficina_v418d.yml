@@ -13,6 +13,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2Ativa418/**"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Pareamento418/**"
       - ".github/workflows/oficina_v418d.yml"
+      - ".github/oficinas/**"
   workflow_dispatch:
 
 permissions:
@@ -63,33 +64,16 @@ jobs:
           build-args: ${{ steps.alvos.outputs.alvos }}
           test: false
           lint: false
-      - name: Audit the axioms of every public term the modules print, group by group
+      - name: Audit the axioms of every declaration, group by group (sealed forms carry no print lines)
         shell: bash
         working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
         run: |
-          T="(propext|Classical\.choice|Quot\.sound)"
           TOTAL=0
           for G in Envio418:ENVIO TM2Ativa418:TM2ATIVA Pareamento418:PAREAMENTO; do
             D=${G%%:*}; V=${G##*:}; MODS=${!V}
-            PRIV=$(for m in $MODS; do { grep -hoE "private (theorem|lemma|def) [A-Za-z0-9_'.]+" "TGLExt/$D/$m.lean" || true; } | awk '{print $3}'; done | sort -u | paste -sd'|')
-            A="OficinaAudit_$D.lean"
-            : > "$A"
-            for m in $MODS; do echo "import TGLExt.$D.$m" >> "$A"; done
-            for m in $MODS; do grep -h "^#print axioms" "TGLExt/$D/$m.lean" || true; done \
-              | { if [ -n "$PRIV" ]; then grep -vE "\.(${PRIV})\$"; else cat; fi; } >> "$A"
-            N=$(grep -c "^#print axioms" "$A")
-            echo "=== $D: $N terms"
-            lake env lean "$A" | tee "raw_$D.txt"
-            # Lean quebra listas longas de axiomas em varias linhas: junta as continuacoes.
-            awk 'NR > 1 && /^ / { sub(/^ +/, " "); buf = buf $0; next } { if (NR > 1) print buf; buf = $0 } END { print buf }' \
-              "raw_$D.txt" > "audit_$D.txt"
-            if grep -E "sorryAx|trustCompiler|ofReduceBool|^[^']*error" "audit_$D.txt"; then echo "VERDICT: FAIL ($D)"; exit 1; fi
-            if grep "depends on axioms" "audit_$D.txt" | grep -vE "depends on axioms: \[$T(, $T)*\]$"; then
-              echo "VERDICT: FAIL (axiom outside the trio, $D)"; exit 1
-            fi
-            C=$(grep -cE "depends on axioms|does not depend on any axioms" "audit_$D.txt")
-            echo "$D printed $N audited $C"
-            [ "$C" = "$N" ] || { echo "VERDICT: FAIL ($D)"; exit 1; }
+            echo "=== $D"
+            bash "$GITHUB_WORKSPACE/.github/oficinas/auditoria_de_toda_declaracao.sh" "$D" $(for m in $MODS; do echo "TGLExt.$D.$m"; done)
+            N=$(grep -oE "declaracoes=[0-9]+" "total_$D.txt" | cut -d= -f2)
             TOTAL=$((TOTAL + N))
           done
-          echo "VERDICT: OFICINA_V418D_${TOTAL}_TERMS_AXIOMS_IN_THE_TRIO"
+          echo "VERDICT: OFICINA_V418D_${TOTAL}_DECLARATIONS_AXIOMS_IN_THE_TRIO"
