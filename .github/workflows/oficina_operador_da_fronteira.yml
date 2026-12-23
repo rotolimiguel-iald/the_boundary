@@ -1,0 +1,77 @@
+# Oficina (staging, fora do selo): o operador da fronteira (23/12/2026),
+# TGLExt.Fronteira418.OOperadorDaFronteira, sobre a branch do PR 11. Compila só o módulo (e o que ele
+# importa), recusa aviso do Lean nele e audita os axiomas de TODA declaração do módulo: só propext,
+# Classical.choice e Quot.sound. Retirar antes de fundir.
+name: oficina-operador-da-fronteira
+
+on:
+  push:
+    branches: ["claude/project-thread-rpwutp"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  operador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fonte sem sorry, sem axioma, sem native_decide, sem alpha2
+        shell: bash
+        run: |
+          F="Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOperadorDaFronteira.lean"
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+            echo "VERDICT: FAIL (fonte)"; exit 1
+          fi
+          sha256sum "$F"
+          K="Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          cat > "$K/OperadorDaFronteiraAudit.lean" <<'EOF'
+          import TGLExt.Fronteira418.OOperadorDaFronteira
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := `TGLExt.Fronteira418.OOperadorDaFronteira
+            let trio : Array Name := #[``propext, ``Classical.choice, ``Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"OPERADOR_DA_FRONTEIRA declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          EOF
+          cat "$K/OperadorDaFronteiraAudit.lean"
+      - name: Prepara o Lean e o cache da Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compila o módulo (e o que importa)
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          set -o pipefail
+          lake build TGLExt.Fronteira418.OOperadorDaFronteira 2>&1 | tee build.txt
+          if grep -nE "(warning|error): .*OOperadorDaFronteira\.lean" build.txt; then
+            echo "VERDICT: FAIL (aviso ou erro no módulo)"; exit 1
+          fi
+      - name: Audita os axiomas de toda declaração do módulo
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          lake env lean OperadorDaFronteiraAudit.lean 2>&1 | tee audit.txt
+          if grep -E "error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          grep -q "OPERADOR_DA_FRONTEIRA .*fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
+          grep -o "OPERADOR_DA_FRONTEIRA .*" audit.txt
+          echo "VERDICT: OPERADOR_DA_FRONTEIRA_SEM_AVISO_AXIOMAS_NO_TRIO"
