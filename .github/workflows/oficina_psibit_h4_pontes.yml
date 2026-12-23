@@ -1,0 +1,69 @@
+# Oficina (staging, fora do selo): compila as duas PONTES do psibit em H4 com o kernel
+# (Psibit.lean da v395 e o leitor aos pares de CorrelacoesDistintas). A cadeia de imports e
+# longa; roda em pull_request para aproveitar o cache da branch de base. Retirar antes de
+# fundir na main.
+name: oficina-psibit-h4-pontes
+
+on:
+  pull_request:
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OLeitorAosParesEOPsibit.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPsibitDaOrbitaEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPassoEOLindblad.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTracoDosBlocosDisjuntos.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGravitonDoKernelNoAtrator.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGravitonEAImagemDaLeitura.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSemigrupoDeLindbladDaFronteira.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParidadeDoPsibitEmH4.lean"
+      - ".github/workflows/oficina_psibit_h4_pontes.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-bridges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    env:
+      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build only the two bridge modules and what they import
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OLeitorAosParesEOPsibit TGLExt.OPsibitDaOrbitaEmH4 TGLExt.OPassoEOLindblad TGLExt.OGravitonDoKernelNoAtrator TGLExt.OTracoDosBlocosDisjuntos"
+          test: false
+          lint: false
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "$KERNEL/TGLExt"
+          if grep -nE "\bsorry\b|^\s*axiom\b|native_decide" OLeitorAosParesEOPsibit.lean OPsibitDaOrbitaEmH4.lean OPassoEOLindblad.lean OGravitonDoKernelNoAtrator.lean OTracoDosBlocosDisjuntos.lean | grep -v "Sem sorry, sem axiom"; then
+            echo "VERDICT: FAIL (source filter)"; exit 1
+          fi
+      - name: Audit the axioms of every theorem of the bridge modules
+        shell: bash
+        run: |
+          cd "$KERNEL"
+          {
+            echo "import TGLExt.OLeitorAosParesEOPsibit"
+            echo "import TGLExt.OPsibitDaOrbitaEmH4"
+            echo "import TGLExt.OPassoEOLindblad"
+            echo "import TGLExt.OGravitonDoKernelNoAtrator"
+            echo "import TGLExt.OTracoDosBlocosDisjuntos"
+            for m in OLeitorAosParesEOPsibit OPsibitDaOrbitaEmH4 OPassoEOLindblad OGravitonDoKernelNoAtrator OTracoDosBlocosDisjuntos; do
+              grep -oE "^theorem [A-Za-z0-9_'.]+" "TGLExt/$m.lean" | awk -v m="$m" '{print "#print axioms TGLExt." m "." $2}'
+            done
+          } > OficinaAudit.lean
+          want=$(grep -c "#print axioms" OficinaAudit.lean)
+          lake env lean OficinaAudit.lean | tee audit.txt
+          n=$(grep -c "depends on axioms\|does not depend on any axioms" audit.txt || true)
+          echo "audited here ...... $n of $want"
+          if [ "$n" = "$want" ] && ! grep -E "sorryAx|trustCompiler|ofReduceBool" audit.txt; then
+            echo "VERDICT: OFICINA_PSIBIT_H4_PONTES_${n}_TERMS_AXIOMS_IN_THE_TRIO"
+          else
+            echo "VERDICT: FAIL"; exit 1
+          fi
