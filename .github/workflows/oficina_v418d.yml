@@ -24,9 +24,13 @@ env:
   TM2ATIVA: >-
     Cells MassBound Machine Search Survey Capacity Reader Lower Family Early Checkpoints
     Criterion Bench Twins Barrier
+  # as doze seladas na v419 (Pairing e Compare importam TGLExt.OAlvoDaCota, selado na v418)
   PAREAMENTO: >-
-    Split Layers Network Pairing Pruning AllCuts RatioGuard DigitalGuard Projector ClockPR
-    AuditPR PhysicalStop Tetelestai Pay Compare Integrated
+    Split Network Pairing Pruning AllCuts RatioGuard DigitalGuard PhysicalStop Tetelestai Pay
+    Compare Integrated
+  # as quatro que ficaram fora do selo: Layers repete TGLExt.OAlvoDaCota e vizinhos, por isso
+  # não se importam junto com as seladas; auditadas numa raiz à parte
+  PAREAMENTO_PR: Layers Projector ClockPR AuditPR
 
 jobs:
   rodadas:
@@ -41,7 +45,7 @@ jobs:
           F=""
           for m in $ENVIO; do F="$F Envio418/$m.lean"; done
           for m in $TM2ATIVA; do F="$F TM2Ativa418/$m.lean"; done
-          for m in $PAREAMENTO; do F="$F Pareamento418/$m.lean"; done
+          for m in $PAREAMENTO $PAREAMENTO_PR; do F="$F Pareamento418/$m.lean"; done
           for f in $F; do test -f "$f" || { echo "missing $f"; exit 1; }; done
           if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $F; then
             echo "VERDICT: FAIL"; exit 1
@@ -53,7 +57,7 @@ jobs:
           A=""
           for m in $ENVIO; do A="$A TGLExt.Envio418.$m"; done
           for m in $TM2ATIVA; do A="$A TGLExt.TM2Ativa418.$m"; done
-          for m in $PAREAMENTO; do A="$A TGLExt.Pareamento418.$m"; done
+          for m in $PAREAMENTO $PAREAMENTO_PR; do A="$A TGLExt.Pareamento418.$m"; done
           echo "alvos=$A" >> "$GITHUB_OUTPUT"
       - name: Build the three rounds
         uses: leanprover/lean-action@v1
@@ -69,11 +73,11 @@ jobs:
         working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
         run: |
           TOTAL=0
-          for G in Envio418:ENVIO TM2Ativa418:TM2ATIVA Pareamento418:PAREAMENTO; do
+          for G in Envio418:ENVIO TM2Ativa418:TM2ATIVA Pareamento418:PAREAMENTO Pareamento418:PAREAMENTO_PR; do
             D=${G%%:*}; V=${G##*:}; MODS=${!V}
-            echo "=== $D"
-            bash "$GITHUB_WORKSPACE/.github/oficinas/auditoria_de_toda_declaracao.sh" "$D" $(for m in $MODS; do echo "TGLExt.$D.$m"; done)
-            N=$(grep -oE "declaracoes=[0-9]+" "total_$D.txt" | cut -d= -f2)
+            echo "=== $D ($V)"
+            bash "$GITHUB_WORKSPACE/.github/oficinas/auditoria_de_toda_declaracao.sh" "$V" $(for m in $MODS; do echo "TGLExt.$D.$m"; done)
+            N=$(grep -oE "declaracoes=[0-9]+" "total_$V.txt" | cut -d= -f2)
             TOTAL=$((TOTAL + N))
           done
           echo "VERDICT: OFICINA_V418D_${TOTAL}_DECLARATIONS_AXIOMS_IN_THE_TRIO"
