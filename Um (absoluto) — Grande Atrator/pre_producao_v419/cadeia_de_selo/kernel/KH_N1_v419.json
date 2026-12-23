@@ -1,0 +1,14 @@
+{
+ "versao": "v419",
+ "duracao_audit_s": 1649,
+ "sorryAx_no_log_do_audit": 0,
+ "novas_no_trio": true,
+ "decl": 119076,
+ "thm": 80156,
+ "novas": 13361,
+ "novas_da_casa": 13361,
+ "novas_de_terceiros": 0,
+ "perdidas": 0,
+ "n_bandeiras": 7339,
+ "log_sha256": "8bb7cafb74e4c7697b59ca4d8727bf3cb15ded261786ac42b62c648e427bbac8"
+}

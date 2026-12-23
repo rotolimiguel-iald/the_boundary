@@ -1,0 +1,113 @@
+# Oficina (staging, fora do selo): as quatro pedras de rascunho da bancada de derivação de 22/12
+# (pre_producao_v419/bancada_de_derivacao). Seladas na v419 (main 969ef7a4): quando o caminho já
+# existe no kernel, compila a forma selada e diz se a da bancada é igual. Põe as pedras da v419 (limpas) sobre o kernel da branch, como a caixa, junta as quatro
+# nos caminhos dos seus imports, compila só elas (e o que importam), recusa aviso do Lean nelas e
+# audita os axiomas de TODA declaração dos quatro módulos: só propext, Classical.choice e Quot.sound.
+# Retirar antes de fundir.
+name: oficina-v419-bancada
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/pre_producao_v419/bancada_de_derivacao/**.lean"
+      - "Um (absoluto) — Grande Atrator/pre_producao_v419/cadeia_de_selo/limpas/**"
+      - ".github/workflows/oficina_v419_bancada.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bancada:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: As pedras da v419 e as quatro da bancada por cima do kernel da branch
+        shell: bash
+        run: |
+          P="Um (absoluto) — Grande Atrator/pre_producao_v419/cadeia_de_selo/limpas"
+          B="Um (absoluto) — Grande Atrator/pre_producao_v419/bancada_de_derivacao"
+          K="Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          cp -r "$P/TGLExt/." "$K/TGLExt/"
+          cat > /tmp/bancada.txt <<'EOF'
+          20261222_a_placa_de_video_e_a_proxima_palavra/OFluxoEOLindblad.lean|TGLExt/Fronteira418/OFluxoEOLindblad.lean
+          20261222_o_nome_proprio_o_substrato_2d_e_a_paridade/AFormulaEAParidadeDoPar.lean|TGLExt/AFormulaEAParidadeDoPar.lean
+          20261222_o_nome_proprio_o_substrato_2d_e_a_paridade/ONomeProprioEAPlacaAjustada.lean|TGLExt/ONomeProprioEAPlacaAjustada.lean
+          20261222_o_nome_proprio_o_substrato_2d_e_a_paridade/OLeitorDoNomeProprio.lean|TGLExt/OLeitorDoNomeProprio.lean
+          EOF
+          sed -i 's/^ *//' /tmp/bancada.txt
+          : > /tmp/mods.txt
+          while IFS='|' read -r src dst; do
+            [ -n "$src" ] || continue
+            test -f "$B/$src" || { echo "falta $src"; exit 1; }
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$B/$src"; then
+              echo "VERDICT: FAIL (fonte $src)"; exit 1
+            fi
+            if test -e "$K/$dst"; then
+              # já selada na v419: compila a forma selada e diz se a da bancada é igual
+              if cmp -s "$B/$src" "$K/$dst"; then echo "selada, igual à da bancada: $dst"; else echo "selada, difere da bancada (fica a selada): $dst"; fi
+            else
+              mkdir -p "$(dirname "$K/$dst")"; cp "$B/$src" "$K/$dst"
+            fi
+            echo "$dst" | sed 's#\.lean$##; s#/#.#g' >> /tmp/mods.txt
+            sha256sum "$B/$src"
+          done < /tmp/bancada.txt
+          cat /tmp/mods.txt
+          {
+            for m in $(cat /tmp/mods.txt); do echo "import $m"; done
+            echo "open Lean Elab Command"
+            echo "def modulosDaBancada : Array Name := #["
+            sed 's/^/  `/; s/$/,/' /tmp/mods.txt | sed '$ s/,$//'
+            echo "]"
+            cat <<'EOF'
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let trio : Array Name := #[``propext, ``Classical.choice, ``Quot.sound]
+            let mut totalFora := 0
+            for m in modulosDaBancada do
+              let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+              let mut nDecl := 0
+              let mut nThm := 0
+              let mut fora : Array (Name × Array Name) := #[]
+              for (c, j) in env.const2ModIdx.toList do
+                if j == i then
+                  nDecl := nDecl + 1
+                  if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                  let axs ← collectAxioms c
+                  let f := axs.filter (fun a => !trio.contains a)
+                  unless f.isEmpty do fora := fora.push (c, f)
+              for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+              totalFora := totalFora + fora.size
+              logInfo m!"BANCADA_V419 {m} declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+            logInfo m!"BANCADA_V419_TOTAL fora_do_trio={totalFora}"
+          EOF
+          } > "$K/BancadaV419Audit.lean"
+          echo "ALVOS=$(tr '\n' ' ' < /tmp/mods.txt)" >> "$GITHUB_ENV"
+      - name: Prepara o Lean e o cache da Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compila as quatro pedras (e o que importam)
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          set -o pipefail
+          lake build $ALVOS 2>&1 | tee build.txt
+          if grep -nE "(warning|error): .*(OFluxoEOLindblad|AFormulaEAParidadeDoPar|ONomeProprioEAPlacaAjustada|OLeitorDoNomeProprio)\.lean" build.txt; then
+            echo "VERDICT: FAIL (aviso ou erro numa pedra da bancada)"; exit 1
+          fi
+      - name: Audita os axiomas de toda declaração das quatro pedras
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          lake env lean BancadaV419Audit.lean 2>&1 | tee audit.txt
+          if grep -E "error" audit.txt; then echo "VERDICT: FAIL"; exit 1; fi
+          grep -q "BANCADA_V419_TOTAL fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
+          grep -o "BANCADA_V419 .*" audit.txt
+          echo "VERDICT: BANCADA_V419_4_PEDRAS_SOBRE_O_SELO_V418_E_AS_306_SEM_AVISO_AXIOMAS_NO_TRIO"

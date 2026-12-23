@@ -1,0 +1,19 @@
+'TGLExt.Candidata21dez.o_leitor_do_codigo_e_codigo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.nenhuma_negacao_computavel_do_codigo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_codigo_que_devolve_a_si' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_traco_nao_traz_o_sentido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_codigo_e_a_maquina_de_leitura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.sem_leitura_todas_as_formulas_sao_o_mesmo_traco' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Candidata21dez.com_leitura_ha_sentido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.a_leitura_separa_o_que_o_traco_une' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_outro_fator_tambem_indexa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_peso_do_lado_esquerdo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_peso_do_lado_direito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.os_dois_lados_leem_o_mesmo_peso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.o_projetor_de_posto_um_pesa_meio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.os_dois_fatores_nao_coincidem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.cada_lado_sozinho_e_mistura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Candidata21dez.iguais_mas_nao_coincidentes' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0 em 24 s

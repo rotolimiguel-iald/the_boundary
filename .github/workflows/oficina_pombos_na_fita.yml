@@ -1,0 +1,55 @@
+# Oficina (staging, fora do selo): modulos meus sobre a cadeia dos pombos (19/12/2026):
+# leitura de (p, b) na fita por contagem linear e montagem do reconhecedor PHP dependendo so da
+# maquina dos negativos. Roda no PR empilhado sobre o PR 1. Retirar antes de fundir.
+name: oficina-pombos-na-fita
+
+on:
+  pull_request:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418/**"
+      - ".github/workflows/oficina_pombos_na_fita.yml"
+      - ".github/oficinas/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  MODS: >-
+    Busca Reconhecedor Fechamento AParedeDaFamilia ADiagonalDosNegativos AParedeDaMaquinaDasMortes ACasaForaDoBalde
+
+jobs:
+  pombos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418"
+          for m in $MODS; do test -f "$m.lean" || { echo "missing $m"; exit 1; }; done
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" $(for m in $MODS; do echo "$m.lean"; done); then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Targets
+        id: alvos
+        shell: bash
+        run: echo "alvos=$(for m in $MODS; do printf 'TGLExt.PombosNaFita418.%s ' "$m"; done)" >> "$GITHUB_OUTPUT"
+      - name: Build
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ steps.alvos.outputs.alvos }}
+          test: false
+          lint: false
+      - name: Audit the axioms of every declaration of the modules (sealed forms carry no print lines)
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          bash "$GITHUB_WORKSPACE/.github/oficinas/auditoria_de_toda_declaracao.sh" POMBOS $(for m in $MODS; do echo "TGLExt.PombosNaFita418.$m"; done)
+          N=$(grep -oE "declaracoes=[0-9]+" total_POMBOS.txt | cut -d= -f2)
+          echo "VERDICT: OFICINA_POMBOS_NA_FITA_${N}_DECLARATIONS_AXIOMS_IN_THE_TRIO"
