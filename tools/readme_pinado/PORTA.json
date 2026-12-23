@@ -4,7 +4,7 @@
   "titulo": "tools/readme_pinado",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T12:35:13Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "tools",
@@ -21,7 +21,7 @@
       "caminho": "tools/readme_pinado/readme_partes",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/PORTA.json",
-      "total_arquivos": 8
+      "total_arquivos": 9
     }
   ],
   "canonico_url": null,
@@ -35,12 +35,12 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_template.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_template.md",
-      "sha256_16": "2fc4bbfa95e8e38d",
-      "bytes": 3408
+      "sha256_16": "7d9a14dadca36b9d",
+      "bytes": 3431
     }
   ],
   "total_arquivos_nesta_pasta": 1,
-  "total_arquivos_com_subpastas": 9,
+  "total_arquivos_com_subpastas": 10,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools/readme_pinado",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

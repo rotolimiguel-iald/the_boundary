@@ -1,14 +1,79 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
 # `LEDGER.md` — part 14 of 14 · parte 14 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1064219 bytes, sha256 `78ff41ba2f55d9d02b5ba1ebee6df19f1b6e07aae17006456226a27dff44f24c`
-- this part · esta parte: bytes [1032046, 1064219) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1075888 bytes, sha256 `663e3276451220e0e8c565d74fed94f0c90fc10c347844e6d9c293c2fdbf60c1`
+- this part · esta parte: bytes [1032206, 1075888) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator - Copia.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator%20-%20Copia.tex)
+- [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator.pdf)
+- [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator.tex)
+- [`Genesis da Unificação/Um - ensaio/O_UM_E_O_GRANDE_ATRATOR_SINTESE_CANONICA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O_UM_E_O_GRANDE_ATRATOR_SINTESE_CANONICA.md)
+- [`Genesis da Unificação/Um - ensaio/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/PORTA.json)
+- [`Genesis da Unificação/Um - ensaio/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/PORTA.md)
+- [`Genesis da Unificação/Um - ensaio/PROMPT_NOVA_SESSAO_GRANDE_ATRATOR.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/PROMPT_NOVA_SESSAO_GRANDE_ATRATOR.md)
+- [`Genesis da Unificação/Um - ensaio/tgl c3 register v1 - Copia.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20c3%20register%20v1%20-%20Copia.py)
+- [`Genesis da Unificação/Um - ensaio/tgl c3 register v1 20260611 214824.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20c3%20register%20v1%2020260611%20214824.json)
+- [`Genesis da Unificação/Um - ensaio/tgl c3 register v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20c3%20register%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl continuum v1 20260609 225321.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20continuum%20v1%2020260609%20225321.json)
+- [`Genesis da Unificação/Um - ensaio/tgl continuum v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20continuum%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl dual name v1 20260612 022736.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20dual%20name%20v1%2020260612%20022736.json)
+- [`Genesis da Unificação/Um - ensaio/tgl dual name v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20dual%20name%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl gesture inscription v1 20260612 025911.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20gesture%20inscription%20v1%2020260612%20025911.json)
+- [`Genesis da Unificação/Um - ensaio/tgl gesture inscription v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20gesture%20inscription%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl one mirror v1 20260611 221949.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20one%20mirror%20v1%2020260611%20221949.json)
+- [`Genesis da Unificação/Um - ensaio/tgl one mirror v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20one%20mirror%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl tunnel v1 20260611 215615.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20tunnel%20v1%2020260611%20215615.json)
+- [`Genesis da Unificação/Um - ensaio/tgl tunnel v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20tunnel%20v1.py)
+- [`Genesis da Unificação/Um - ensaio/tgl video v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/tgl%20video%20v1.py)
+- [`Genesis da Unificação/Validacao_cosmologica/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.json)
+- [`Genesis da Unificação/Validacao_cosmologica/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.md)
+- [`Genesis da Unificação/Validacao_cosmologica/RETRATACAO_v22_v23.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/RETRATACAO_v22_v23.md)
+- [`Genesis da Unificação/Validacao_cosmologica/TGL_validation_v22.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/TGL_validation_v22.py)
+- [`Genesis da Unificação/Validacao_cosmologica/TGL_validation_v23.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/TGL_validation_v23.py)
+- [`Genesis da Unificação/Validacao_cosmologica/TGL_validation_v6.2_complete.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/TGL_validation_v6.2_complete.py)
+- [`Genesis da Unificação/Validacao_cosmologica/TGL_validation_v6.5_complete.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/TGL_validation_v6.5_complete.py)
+- [`Genesis da Unificação/Validacao_cosmologica/tgl_v6_all_results_20260203_172853.csv`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/tgl_v6_all_results_20260203_172853.csv)
+- [`Genesis da Unificação/Validacao_cosmologica/tgl_validation_v22.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/tgl_validation_v22.json)
+- [`Genesis da Unificação/Validacao_cosmologica/tgl_validation_v23.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/tgl_validation_v23.json)
+- [`Genesis da Unificação/Validacao_cosmologica/tgl_validation_v6_summary_20260203_172853.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/tgl_validation_v6_summary_20260203_172853.json)
+- [`Genesis da Unificação/Validacao_cosmologica/unification_v1.4_20260218_160551.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/unification_v1.4_20260218_160551.json)
+- [`Genesis da Unificação/Validacao_cosmologica/validation_v8.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/validation_v8.json)
+
+### Repository infrastructure (root)
+
+- [`.gitattributes`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.gitattributes)
+- [`.github/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/PORTA.json)
+- [`.github/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/PORTA.md)
+- [`.github/workflows/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/PORTA.json)
+- [`.github/workflows/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/PORTA.md)
+- [`.github/workflows/kernel.yml`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/kernel.yml)
+- [`.gitignore`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.gitignore)
+- [`CITATION.cff`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/CITATION.cff)
+- [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md)
+- [`PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json)
+- [`PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md)
+- [`README.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md)
+- [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json)
+- [`TUNEL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.md)
+- [`cache/d1_camb/D1_CAMB_DIAGNOSTICO.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/d1_camb/D1_CAMB_DIAGNOSTICO.json)
+- [`cache/d1_camb/D1_CAMB_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/d1_camb/D1_CAMB_RESULT.json)
+- [`cache/d1_camb/D1_CAMB_V2_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/d1_camb/D1_CAMB_V2_RESULT.json)
+- [`cache/gw/ECHO_ANCHORED_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_ANCHORED_V1_RESULT.json)
+- [`cache/gw/ECHO_ANCHORED_V2_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_ANCHORED_V2_RESULT.json)
+- [`cache/gw/ECHO_PE_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_PE_V1_RESULT.json)
+- [`cache/gw/ECHO_PE_V2_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_PE_V2_RESULT.json)
+- [`cache/gw/ECHO_SEARCH_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_SEARCH_V1_RESULT.json)
+- [`cache/gw/GWOSC_ECHO_WINDOWS_V1.manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/GWOSC_ECHO_WINDOWS_V1.manifest.json)
+- [`cache/gw/GWOSC_WINDOWS_V1.manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/GWOSC_WINDOWS_V1.manifest.json)
+- [`cache/gw/H2_REPRODUCTION_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/H2_REPRODUCTION_V1_RESULT.json)
+- [`cache/gw/RINGDOWN_DEPHASING_V1_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/RINGDOWN_DEPHASING_V1_RESULT.json)
+- [`cache/gw/RINGDOWN_DEPHASING_V2_RESULT.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/RINGDOWN_DEPHASING_V2_RESULT.json)
+- [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt)
 - [`pipelines/eco_ancorado_v1/d1_camb_diagnostico.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_diagnostico.py)
 - [`pipelines/eco_ancorado_v1/d1_camb_run.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run.py)
 - [`pipelines/eco_ancorado_v1/d1_camb_run_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/d1_camb_run_v2.py)

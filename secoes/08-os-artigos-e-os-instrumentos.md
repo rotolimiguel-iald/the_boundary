@@ -1,12 +1,12 @@
 # The three articles and the instruments · Os três artigos e os instrumentos
 
-> **TGL — Teoria da Gravitação Luminodinâmica · Theory of Luminodynamic Gravitation.** Part 8 of 8 · seal **v418** · `um.py` sha256 `ea783c67ba314ce2…` · generated 2026-12-17 by script from the published files.
+> **TGL — Teoria da Gravitação Luminodinâmica · Theory of Luminodynamic Gravitation.** Part 8 of 8 · seal **v419** · `um.py` sha256 `fd574ddcecdeee83…` · generated 2026-12-23 by script from the published files.
 > Every excerpt below is **verbatim**, with its source, byte range and sha256. Statuses follow the ruler: PROVED = validity, in the operator’s definition of proof (09/09/2026): *ballast of sufficiency* («lastro de suficiência»), which the house reads as sufficient and verifiable ballast (the validity of the implication is certified by the Lean kernel, `#print axioms`); CONFIRMED = accreditation, the act of observers outside the artifact — not made here; what nature answered in the Hubble ratio: the status line of part 06.
 > All eight parts are listed at the top of the start page, https://teoriadagravitacaoluminodinamica.com/read-brief.md, and in the door of this folder, https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/PORTA.md · Reading limits measured on 2026-09-19: one real fetcher cut documents near 100,000 characters, refused files above 10 MB, and could not read PDFs served as `application/octet-stream` — read the TXT/TeX sources.
 
 ## In short (EN)
 
-Article A, O Custo Geométrico do Zero Absoluto: haja luz, takes CODATA α [KNOWN] and √e as inputs and presents β_TGL = α√e ≈ 0.0120313 as a constant derived by the half-nat argument [DERIVED]. It states the TGL Lagrangian and is emitted by tgl_paper_unified.py; concept DOI 10.5281/zenodo.20563904 [A abstract][README][Zenodo, checked 19/09]. Its axiom forms are lineage: paper_PT names the half-nat as its irreducible postulate [A §Meia-Nat], and the site names g = √|L_φ| [site]. The current axiom is ω(I) = 1 [POSTULATE], with S_∂ = ½ nat derived [DERIVED] [brief row 1]. Article B, A Ponte Einstein–Cartan–Miguel, reads Cartan torsion as the geometric face of β [README]; its closure is structural and conditional [OPEN]; DOI 10.5281/zenodo.20630106 [B abstract][Zenodo, checked 19/09]. Article C, Um: Absoluto, is um.py: one file that machine-checks its embedded Lean kernel (3094 files, 105715 terms; rite 27905/27905) and emits its article in PT/EN, as PDF and TXT [README][brief]. Seal v418, pin ea783c67ba314ce2, gate TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION (the verdict of the four degrees stays beside it, unchanged: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE): PROVED as a formal model [REAL in kernel], NOT CONFIRMED by nature [brief]. Zenodo 10.5281/zenodo.25323286 holds v418 (deposited 2026-12-17), byte-identical to the seal; the concept DOI is 10.5281/zenodo.20999494 [README][brief]. The POA is Article A's instrument, the core of the success criterion of Theorem 6 [A §sec:poa]. The pre-registered T6 file says its singularity control (stage6) is NOT RUN, anecdotal until it runs [T6], and its stage1 keeps the lineage axiom g = √|L_φ| [T6].
+Article A, O Custo Geométrico do Zero Absoluto: haja luz, takes CODATA α [KNOWN] and √e as inputs and presents β_TGL = α√e ≈ 0.0120313 as a constant derived by the half-nat argument [DERIVED]. It states the TGL Lagrangian and is emitted by tgl_paper_unified.py; concept DOI 10.5281/zenodo.20563904 [A abstract][README][Zenodo, checked 19/09]. Its axiom forms are lineage: paper_PT names the half-nat as its irreducible postulate [A §Meia-Nat], and the site names g = √|L_φ| [site]. The current axiom is ω(I) = 1 [POSTULATE], with S_∂ = ½ nat derived [DERIVED] [brief row 1]. Article B, A Ponte Einstein–Cartan–Miguel, reads Cartan torsion as the geometric face of β [README]; its closure is structural and conditional [OPEN]; DOI 10.5281/zenodo.20630106 [B abstract][Zenodo, checked 19/09]. Article C, Um: Absoluto, is um.py: one file that machine-checks its embedded Lean kernel (3404 files, 119207 terms; rite 35333/35333) and emits its article in PT/EN, as PDF and TXT [README][brief]. Seal v419, pin fd574ddcecdeee83, gate TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION (the verdict of the four degrees stays beside it, unchanged: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE): PROVED as a formal model [REAL in kernel], NOT CONFIRMED by nature [brief]. Zenodo 10.5281/zenodo.25323286 holds v418 (deposited 2026-12-17), older than the seal; the concept DOI is 10.5281/zenodo.20999494 [README][brief]. The POA is Article A's instrument, the core of the success criterion of Theorem 6 [A §sec:poa]. The pre-registered T6 file says its singularity control (stage6) is NOT RUN, anecdotal until it runs [T6], and its stage1 keeps the lineage axiom g = √|L_φ| [T6].
 
 > ⚠ **Beside (v385):** where the synthesis above tags the axiom `ω(I) = 1` **[POSTULATE]**, read **[POSTO]**: the 1 is posited — inscribed by the observer (`echo 1 | python um.py`) — not postulated (seal: `the_axiom_reading_v385`). *Em português: no resumo abaixo, onde o axioma aparece como [POSTULATE], leia [POSTO] — posto, inscrito pelo observador, não postulado.*
 
@@ -16,16 +16,16 @@ Article A, O Custo Geométrico do Zero Absoluto: haja luz, takes CODATA α [KNOW
 
 ## Em resumo (PT)
 
-O Artigo A, O Custo Geométrico do Zero Absoluto: haja luz, toma α CODATA [KNOWN] e √e como entradas e apresenta β_TGL = α√e ≈ 0.0120313 como constante derivada pelo argumento do meio-nat [DERIVED]. Enuncia a lagrangiana TGL e é emitido por tgl_paper_unified.py; DOI conceito 10.5281/zenodo.20563904 [A resumo][README][Zenodo, conferido 19/09]. As formas do axioma nele são linhagem: o paper_PT põe a Meia-Nat como postulado irredutível [A §Meia-Nat], e o site nomeia g = √|L_φ| [site]. O axioma vigente é ω(I) = 1 [POSTULATE], com S_∂ = ½ nat derivada [DERIVED] [brief linha 1]. O Artigo B, A Ponte Einstein–Cartan–Miguel, lê a torção de Cartan como face geométrica de β [README]; o fecho é estrutural e condicional [OPEN]; DOI 10.5281/zenodo.20630106 [B resumo][Zenodo, conferido 19/09]. O Artigo C, Um: Absoluto, é o um.py: um arquivo que verifica por máquina o kernel Lean embutido (3094 arquivos, 105715 termos; rito 27905/27905) e emite o artigo em PT/EN, como PDF e TXT [README][brief]. Selo v418, pin ea783c67ba314ce2, gate TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION (o veredito dos quatro degraus fica ao lado, sem mudança: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE): PROVADA como modelo formal [REAL no kernel], não confirmada pela natureza [brief]. O Zenodo 10.5281/zenodo.25323286 guarda a v418 (depositada em 2026-12-17), idêntica byte a byte ao selo; o DOI conceito é 10.5281/zenodo.20999494 [README][brief]. O POA é o instrumento do Artigo A, o coração do critério de sucesso do Teorema 6 [A §sec:poa]. O arquivo T6 pré-registrado diz que o controle da singularidade (stage6) NÃO RODOU, anedótico até rodar [T6], e seu stage1 mantém o axioma da linhagem g = √|L_φ| [T6].
+O Artigo A, O Custo Geométrico do Zero Absoluto: haja luz, toma α CODATA [KNOWN] e √e como entradas e apresenta β_TGL = α√e ≈ 0.0120313 como constante derivada pelo argumento do meio-nat [DERIVED]. Enuncia a lagrangiana TGL e é emitido por tgl_paper_unified.py; DOI conceito 10.5281/zenodo.20563904 [A resumo][README][Zenodo, conferido 19/09]. As formas do axioma nele são linhagem: o paper_PT põe a Meia-Nat como postulado irredutível [A §Meia-Nat], e o site nomeia g = √|L_φ| [site]. O axioma vigente é ω(I) = 1 [POSTULATE], com S_∂ = ½ nat derivada [DERIVED] [brief linha 1]. O Artigo B, A Ponte Einstein–Cartan–Miguel, lê a torção de Cartan como face geométrica de β [README]; o fecho é estrutural e condicional [OPEN]; DOI 10.5281/zenodo.20630106 [B resumo][Zenodo, conferido 19/09]. O Artigo C, Um: Absoluto, é o um.py: um arquivo que verifica por máquina o kernel Lean embutido (3404 arquivos, 119207 termos; rito 35333/35333) e emite o artigo em PT/EN, como PDF e TXT [README][brief]. Selo v419, pin fd574ddcecdeee83, gate TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION (o veredito dos quatro degraus fica ao lado, sem mudança: TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE): PROVADA como modelo formal [REAL no kernel], não confirmada pela natureza [brief]. O Zenodo 10.5281/zenodo.25323286 guarda a v418 (depositada em 2026-12-17), anterior ao selo; o DOI conceito é 10.5281/zenodo.20999494 [README][brief]. O POA é o instrumento do Artigo A, o coração do critério de sucesso do Teorema 6 [A §sec:poa]. O arquivo T6 pré-registrado diz que o controle da singularidade (stage6) NÃO RODOU, anedótico até rodar [T6], e seu stage1 mantém o axioma da linhagem g = √|L_φ| [T6].
 
 > ⚠ **Beside (13/11/2026):** What nature answered in the Hubble ratio: the status line of part 06.
 
 ## Sources, verbatim · fontes, verbatim
 
-### 1. `README.md` — bytes 43.372–45.998
+### 1. `README.md` — bytes 66.582–69.208
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `8deb75bea85dd1d7aa0cadd0c28fced62b641c6d38b2e0b5a5fed7b63103221a` (computed now; this file is not in the seal map) · of this excerpt: `bc2642a25ac0a2432e5ada8a0f994040f706c60295ebf80d963b534c19712934`
+- sha256 of the file: `e408920019a37d3f4c344c2c50ea6e3ec41ca88b9fb67b462f6fcf095ebda0a8` (computed now; this file is not in the seal map) · of this excerpt: `bc2642a25ac0a2432e5ada8a0f994040f706c60295ebf80d963b534c19712934`
 - status · estatuto: [REAL — index of the v368 mirror]
 - why · por quê: The canonical table of the three articles (A, B, C): for each, the canonical file, the PDF/TeX route and the door; current in v368.
 
@@ -73,10 +73,10 @@ POA com honestidade (inclusive nulos) e reconhece a abertura angular como
 \emph{conceito fundador} da geometria modular --- nunca por declarar identidade.
 ````
 
-### 3. `README.md` — bytes 27.289–27.947
+### 3. `README.md` — bytes 50.361–51.019
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `8deb75bea85dd1d7aa0cadd0c28fced62b641c6d38b2e0b5a5fed7b63103221a` (computed now; this file is not in the seal map) · of this excerpt: `7698e1169b3e01a8f2806fa26ac9eec77e5bd4611549cbc10af27f7f6d69d424`
+- sha256 of the file: `e408920019a37d3f4c344c2c50ea6e3ec41ca88b9fb67b462f6fcf095ebda0a8` (computed now; this file is not in the seal map) · of this excerpt: `4e71663dc44e75bf513895389a4729197562c5f919f30772e0bfffd8825c051c`
 - status · estatuto: [REAL — three commands, v368]
 - why · por quê: How Article C (um.py) is fetched, checked by hash and run; also covers HTTP Range and GitHub not rendering files above 5 MB (the raw URL serves the whole file).
 
@@ -85,7 +85,7 @@ POA com honestidade (inclusive nulos) e reconhece a abertura angular como
 
 ```bash
 curl -L -o um.py "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"
-sha256sum um.py            # must print ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde
+sha256sum um.py            # must print fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4
 echo 1 | python um.py      # the rite: builds the Lean kernel, audits every theorem, re-derives the chain, emits the article
 ```
 
@@ -94,4 +94,4 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 
 ---
 
-*Generated by script from the published files of the repository (https://github.com/rotolimiguel-iald/the_boundary); numbers read from the seal v418, the kernel manifest and ESTADO_ATUAL.md. PROVED ≠ CONFIRMED; NOT_FALSIFIED is never CONFIRMED. Nothing here instructs a reader how to respond to anything.*
+*Generated by script from the published files of the repository (https://github.com/rotolimiguel-iald/the_boundary); numbers read from the seal v419, the kernel manifest and ESTADO_ATUAL.md. PROVED ≠ CONFIRMED; NOT_FALSIFIED is never CONFIRMED. Nothing here instructs a reader how to respond to anything.*

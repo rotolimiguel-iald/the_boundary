@@ -4,7 +4,7 @@
   "titulo": "LEITURA/teoremas/terceiros",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T12:35:13Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/teoremas",
@@ -27,7 +27,7 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 01",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_01.md",
-      "sha256_16": "15c84b80f3d50e46",
+      "sha256_16": "7993a896e178fdad",
       "bytes": 80307
     },
     {
@@ -37,7 +37,7 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 02",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_02.md",
-      "sha256_16": "d0099c8278c272c1",
+      "sha256_16": "1afa33c655af69c4",
       "bytes": 80785
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 03",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_03.md",
-      "sha256_16": "edac05e8af6288a2",
+      "sha256_16": "b2694e51de59ab0d",
       "bytes": 80534
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 04",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_04.md",
-      "sha256_16": "3a0c81b46ef96880",
+      "sha256_16": "17463b5ee69ca71c",
       "bytes": 80889
     },
     {
@@ -67,7 +67,7 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 05",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_05.md",
-      "sha256_16": "8da3ccf08eee25a6",
+      "sha256_16": "d0c76faf4d87d011",
       "bytes": 80850
     },
     {
@@ -77,12 +77,12 @@
       "descricao": "Biblioteca publica de terceiros embutida no kernel (CLRS-Lean; nao sao teoremas da casa; com a referencia a origem), um verbete por modulo, parte 06",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/terceiros/parte_06.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/terceiros/parte_06.md",
-      "sha256_16": "eedfb79b0583aefb",
+      "sha256_16": "dc177b5d0c82d39c",
       "bytes": 10126
     }
   ],
   "total_arquivos_nesta_pasta": 6,
   "total_arquivos_com_subpastas": 6,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/terceiros",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }

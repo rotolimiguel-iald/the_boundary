@@ -1,14 +1,24 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v418 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
 # `um_absoluto_selo.json` — part 8 of 11 · parte 8 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 830227 bytes, sha256 `8eaa853d70a997db0328452a0cf97f84029f9e2b299f0596db1f0608398119d9`
-- this part · esta parte: bytes [558706, 638639) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 833505 bytes, sha256 `ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece`
+- this part · esta parte: bytes [558667, 638578) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_07.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_09.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+        "sha256": "8950301d1f432acc80b61e5a353d443649c4b94c573fbe550a2f9ae3ec053119",
+        "read_as": "reread"
+      },
+      {
+        "cache": "d1_camb/run/checkpoint_phase2_TGL_planck_only.json",
+        "bytes": 259,
+        "sha256": "a1f5a0448fa82c86e90c9ad8427e5212201bf91d83d550feaab5e0e1e37eb9cf",
+        "read_as": "reread"
+      },
+      {
         "cache": "d1_camb/run/checkpoint_phase2_hubble_anatomy.json",
         "bytes": 923,
         "sha256": "79361d0fd125cd9e61381737c92e1d76ac70a336dd7c28e9109d692591a07bab",
@@ -1971,11 +1981,3 @@ The seal: every sha256, the gate · o selo
         "read_as": "output"
       },
       {
-        "cache": "tlm_memo/6e086a6cceef67f1580a1193813f49a6c32bc21fccc2b9ca9cd3b290ce855e9a.npy",
-        "bytes": 2572944,
-        "sha256": "fa2647efda66013e9373916fc822e4a7fe8975d259ba3f949e6e7b11fda62fe8",
-        "read_as": "output"
-      },
-      {
-        "cache": "tlm_memo/6f436b454437e31877afa3f50a52d2b7caba3ba45a9a4ed25d8b3636bc53ce3e.npy",
-        "bytes": 2572944,

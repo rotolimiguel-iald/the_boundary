@@ -4,7 +4,7 @@
   "titulo": "tools/readme_pinado/readme_partes",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-17T12:35:13Z",
+  "gerado_utc": "2026-12-23T18:02:06Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "tools/readme_pinado",
@@ -81,6 +81,16 @@
       "bytes": 588
     },
     {
+      "nome": "luz_e_lorentz.md",
+      "caminho": "tools/readme_pinado/readme_partes/luz_e_lorentz.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/luz_e_lorentz.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/luz_e_lorentz.md",
+      "sha256_16": "8327810a1ea451ce",
+      "bytes": 22129
+    },
+    {
       "nome": "nucleo.md",
       "caminho": "tools/readme_pinado/readme_partes/nucleo.md",
       "papel": "documento",
@@ -97,12 +107,12 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/p_igual_np.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/p_igual_np.md",
-      "sha256_16": "409e2822ddd8b4f3",
-      "bytes": 4731
+      "sha256_16": "dca359cc0afb4b40",
+      "bytes": 4697
     }
   ],
-  "total_arquivos_nesta_pasta": 8,
-  "total_arquivos_com_subpastas": 8,
+  "total_arquivos_nesta_pasta": 9,
+  "total_arquivos_com_subpastas": 9,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools/readme_pinado/readme_partes",
-  "rodape": "gerado por script de git ls-files em 2026-12-17 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
 }
