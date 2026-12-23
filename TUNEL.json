@@ -22,7 +22,7 @@
   "versao_da_pedra": "v371"
  },
  "regra": "NOT_FALSIFIED nunca e CONFIRMED. Fechar a arquitetura matematica interna nao e gravidade quantica confirmada. beta_TGL = alpha*sqrt(e) e CONSTANTE, nunca literal no codigo: e computada em runtime.",
- "n_arquivos": 6110,
+ "n_arquivos": 6111,
  "aliases_ausentes": [],
  "aliases": {
   "um.py": {
@@ -127,7 +127,7 @@
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
    "o_que_e": "O atlas da fronteira",
-   "sha256_16": "e408920019a37d3f",
+   "sha256_16": "469467051a4c1586",
    "bytes": 96606
   },
   "llms": {
@@ -3865,6 +3865,13 @@
    "papel": "resultado selado"
   },
   {
+   "path": "MANIFESTO_DE_CONFERENCIA_v419.json",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v419.json",
+   "bytes": 11613,
+   "sha256_16": "fe71569a921bdb40",
+   "papel": "resultado selado"
+  },
+  {
    "path": "O Custo Geométrico do Zero Absoluto — Haja Luz/ERRATA_20260919_sinal_do_acoplamento_nao_minimo.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/ERRATA_20260919_sinal_do_acoplamento_nao_minimo.md",
    "bytes": 2871,
@@ -3910,28 +3917,28 @@
    "path": "PINO_README.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
    "bytes": 2685,
-   "sha256_16": "42888088cfd8b541",
+   "sha256_16": "a7871f661188b1a6",
    "papel": "resultado selado"
   },
   {
    "path": "PRIMORDIAL.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json",
    "bytes": 56355,
-   "sha256_16": "ec84dbeb9e6629ac",
+   "sha256_16": "eeb41a1a7bc69b40",
    "papel": "resultado selado"
   },
   {
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
    "bytes": 96606,
-   "sha256_16": "e408920019a37d3f",
+   "sha256_16": "469467051a4c1586",
    "papel": "documento"
   },
   {
    "path": "REGISTRO_FASE9_V2.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/REGISTRO_FASE9_V2.md",
    "bytes": 2384,
-   "sha256_16": "138b0bbc0f61b64f",
+   "sha256_16": "f74ebee028218f18",
    "papel": "documento"
   },
   {
@@ -42718,7 +42725,7 @@
    "path": "secoes/01-o-um-absoluto.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/01-o-um-absoluto.md",
    "bytes": 13267,
-   "sha256_16": "be7c048983c7d610",
+   "sha256_16": "a258ea6055282b92",
    "papel": "documento"
   },
   {
@@ -42760,14 +42767,14 @@
    "path": "secoes/07-o-programa-um-py.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/07-o-programa-um-py.md",
    "bytes": 12258,
-   "sha256_16": "b01dbc3603f779c8",
+   "sha256_16": "7ec0a457df2da700",
    "papel": "documento"
   },
   {
    "path": "secoes/08-os-artigos-e-os-instrumentos.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/08-os-artigos-e-os-instrumentos.md",
    "bytes": 13132,
-   "sha256_16": "af1f04887f908d11",
+   "sha256_16": "6b5083c5b5fdde9f",
    "papel": "documento"
   },
   {
