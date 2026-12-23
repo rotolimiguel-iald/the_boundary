@@ -1,6 +1,6 @@
 {
  "contrato": "MANIFESTO_GERENCIA_v419_R3",
- "quando": "2026-12-22T00:31:20",
+ "quando": "2026-12-22T12:39:27",
  "registrado_por": "claude-c1 (gerencia)",
  "ordem_do_operador": {
   "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
@@ -50,11 +50,11 @@
     ]
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_19.log",
-    "sha256": "23913952109265dcb1f523313a1a5721767d6bd4768431b5d3a9c7542775232f",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_19.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_23.log",
+    "sha256": "7c13018f527f276ba8bc6745fb87300356bb5b4f7a39f40f5e3ffe839fd6da95",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_NCompleto_compilar_23.lean",
     "sha256_composto": "322d0d48c017c326b5c2f3f8a06129fe8cb9f9467b885d0af80da19e3f1c8d5a",
-    "ultima_linha": "rc=0 em 24 s",
+    "ultima_linha": "rc=0 em 326 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -91,11 +91,11 @@
     ]
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_19.log",
-    "sha256": "dfcaf00c8d2d0831c9d5e19f2c5abb155d712d4cb55920af21424fcd24890bca",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_19.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_23.log",
+    "sha256": "865e3cecd23a1f5760cdde7adbf7e75a6ff64c5fadc22f5e8f88b6e9943e2ef1",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_EquivalenciaDaRodada_compilar_23.lean",
     "sha256_composto": "ee46beb3c413edaa4a968b054afb406b07297eebc9d35cbcf6b79289229bc116",
-    "ultima_linha": "rc=0 em 25 s",
+    "ultima_linha": "rc=0 em 26 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -162,11 +162,11 @@
     }
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_18.log",
-    "sha256": "328e02ee8e2bba55fc08eaa7774e59fff2c7adf6bff176dd725dfd04890c5c51",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_18.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_22.log",
+    "sha256": "e08a94195a18f118d9752ec9f4d207f9b7b859f84d03b5683bffc65cf5e1d9ed",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\AAssinaturaEOGrupoDasCunhas_compilar_22.lean",
     "sha256_composto": "7f82a760d089f366fb0b13df248495c63a59871b1071d789248c11733762b0e9",
-    "ultima_linha": "rc=0 em 39 s",
+    "ultima_linha": "rc=0 em 44 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -221,11 +221,11 @@
     }
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_18.log",
-    "sha256": "95009eae45a8ba81adff2c4ab1a912ea7354a6d68c6b85b394289c74b05c7299",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_18.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_22.log",
+    "sha256": "1a8d707508585edd70ce4d4d9e097415022c1a7fe3fec8dc1747e8ec8fe58a5e",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\ACinematicaDoAtlasCurvo_compilar_22.lean",
     "sha256_composto": "e91b34fad9f0969934fd7ef4b23ba251034da990c554844cc65b46f661c469ba",
-    "ultima_linha": "rc=0 em 38 s",
+    "ultima_linha": "rc=0 em 48 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -370,11 +370,11 @@
     ]
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_16.log",
-    "sha256": "83eef1d34b19cd31cac0f7743047e47526d12cb58d2c5f141c3937544cbbe8e8",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_16.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_20.log",
+    "sha256": "05b341a4ff17617e17de09f555318e06be9aa8fe9c4ce6de9ec84fd23bfe7c67",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\APedraDaMaquina_compilar_20.lean",
     "sha256_composto": "43a4f27398fed83db7034d1fee1c1e683b3bad58bdd12917eefc2b8e62d3408c",
-    "ultima_linha": "rc=0 em 24 s",
+    "ultima_linha": "rc=0 em 30 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -468,11 +468,11 @@
     "nota": "escrito pela gerencia a partir das leituras de 21/12 (tres ditas a ela e duas da conversa que o autor entregou), sob a ordem geral de 20/12; o autor ainda nao disse se entra"
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\OCodigoEAMaquinaDeLeitura_compilar_13.log",
-    "sha256": "5ee16a2bd0d7b94111a9dc4d2da3cc32931eca4e221a79e7bb8315f0ec7ee6db",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\OCodigoEAMaquinaDeLeitura_compilar_13.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\OCodigoEAMaquinaDeLeitura_compilar_17.log",
+    "sha256": "a3003a79d750338e6d0808b8e9d53bb70bfaf52aced7730131cb42dbf4bf82ad",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\OCodigoEAMaquinaDeLeitura_compilar_17.lean",
     "sha256_composto": "8056fe18a6f6daacd89729fb356ca2ffdffd6dd71f2e8e5c36bbfe1ec681de5d",
-    "ultima_linha": "rc=0 em 25 s",
+    "ultima_linha": "rc=0 em 29 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -539,11 +539,11 @@
     "copia": "os bytes do commit"
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_AParedeDaMaquinaDasMortes_compilar_4.log",
-    "sha256": "ef4867fd64444742d98e0fa1ae91423ee6f548256aa971f98ee34b6eaf04a4fc",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_AParedeDaMaquinaDasMortes_compilar_4.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_AParedeDaMaquinaDasMortes_compilar_8.log",
+    "sha256": "3323ae81635c4e707dabbdafc02dcc372d39ab85ee1fc8b065aaafd07b9ab27c",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_AParedeDaMaquinaDasMortes_compilar_8.lean",
     "sha256_composto": "c4d3c5969a844231cd367ab3ec3284341b4a2d89646ae5fd5796103a75373aaa",
-    "ultima_linha": "rc=0 em 23 s",
+    "ultima_linha": "rc=0 em 27 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -637,11 +637,53 @@
     }
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OEspelhoNaFita_compilar_4.log",
-    "sha256": "73e658c75a3e5e3d5ca48d9658457502a6c38cf8069ac28719c9b2c30aff490f",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OEspelhoNaFita_compilar_4.lean",
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OEspelhoNaFita_compilar_8.log",
+    "sha256": "6ca2c435bc8055bfc2b6d1336a799d82dee5f4a053062b0e6ccd3bdae4c5212d",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OEspelhoNaFita_compilar_8.lean",
     "sha256_composto": "13f75b83237d30232c7de53b95dc56e31d62b6d38f57579f7c553d25ca6b1162",
-    "ultima_linha": "rc=0 em 24 s",
+    "ultima_linha": "rc=0 em 28 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/PombosNaFita418/ACasaForaDoBalde.lean",
+   "modulo": "PombosNaFita418.ACasaForaDoBalde",
+   "sha256": "8b58ea129a54b2dec8aea71f0236356207ff91ee6c803751e12a3e578995d939",
+   "git_blob": "0bc9e472676e9e783d4ebb0c2ba815618f4d643c",
+   "bytes": 4503,
+   "teoremas": 3,
+   "nomes": [
+    "os_buracos_cabem",
+    "a_casa_nao_mora_no_balde_logaritmico",
+    "a_casa_fora_do_balde"
+   ],
+   "imports": [
+    "TGLExt.PombosNaFita418.AParedeDaMaquinaDasMortes"
+   ],
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "582c15e365d3da86c91e6cf1e49bd370a22d162e",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PombosNaFita418/ACasaForaDoBalde.lean",
+    "sha256_original": "8b58ea129a54b2dec8aea71f0236356207ff91ee6c803751e12a3e578995d939",
+    "git_blob_original": "0bc9e472676e9e783d4ebb0c2ba815618f4d643c",
+    "bytes_original": 4503,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "os bytes do commit"
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_ACasaForaDoBalde_compilar_4.log",
+    "sha256": "ec1d895fba605dbbf759a339670dbfc9d3fd2e517981b5d8f1df2dc2fee92a17",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_ACasaForaDoBalde_compilar_4.lean",
+    "sha256_composto": "e91cc374100a76a320829c2e60194af79b181050e9d5651cb3a6709a896463fd",
+    "ultima_linha": "rc=0 em 27 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",
@@ -652,10 +694,10 @@
   {
    "rel": "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean",
    "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
-   "sha256": "a29186cbc4e4747322ea1a043d53c801c64644d750078e021042482afdc61046",
-   "git_blob": "80db647df628be556e6eea50b7d5980755035164",
-   "bytes": 22244,
-   "teoremas": 24,
+   "sha256": "607e8585208edcd228cbe58567e9dc373a97dff8c06d8c16ebe927b214131e07",
+   "git_blob": "dc14c25424d04b337c3936d93f40a58b7ea763ed",
+   "bytes": 21767,
+   "teoremas": 23,
    "nomes": [
     "oPasso_none",
     "oPasso_iter_none",
@@ -672,7 +714,6 @@
     "a_rodada_cota_os_passos",
     "a_maior_sombra_cota_os_passos",
     "o_relogio_e_a_maior_sombra",
-    "o_buraco_cabe_no_comprimento",
     "os_passos_dos_pombos",
     "os_passos_passam_de_toda_potencia",
     "o_polinomio_fica_abaixo_de_uma_potencia",
@@ -683,7 +724,7 @@
     "quem_habita_a_fronteira_nao_guarda_a_sombra"
    ],
    "imports": [
-    "TGLExt.PombosNaFita418.AParedeDaMaquinaDasMortes",
+    "TGLExt.PombosNaFita418.ACasaForaDoBalde",
     "TGLExt.Pareamento418.Pay",
     "Mathlib.Algebra.Polynomial.Eval.Degree"
    ],
@@ -696,11 +737,600 @@
     "nota": "escrito pela gerencia sob a ordem geral de 20/12, na parte em que o autor pede que a gerencia evolua o que conseguir; leva aos passos da maquina a parede que o modulo AParedeDaMaquinaDasMortes mede nas listas, e a toda maquina de fita a parede de quem guarda a lista inteira; o crescimento das pilhas e' citado do kernel selado (TM2WordBudget) e de Pareamento418.Pay; o autor ainda nao disse se entra"
    },
    "compilacao": {
-    "log": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_OsPassosDaMaquinaDasMortes_compilar_2.log",
-    "sha256": "069106c4ee147e4250bd5cbee8d24bd7033a317808c2b165c386b1d3e4c93643",
-    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_OsPassosDaMaquinaDasMortes_compilar_2.lean",
-    "sha256_composto": "510072dad447fa90667ce030f78999f85e7aad21686ca8b25a01e124aab0e672",
-    "ultima_linha": "rc=0 em 23 s",
+    "log": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_OsPassosDaMaquinaDasMortes_compilar_6.log",
+    "sha256": "2403120971e04ec74a6ad19499e14bb37eef2158a3e66be9084e7a47320b7eb8",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\PombosNaFita418_OsPassosDaMaquinaDasMortes_compilar_6.lean",
+    "sha256_composto": "538a7ecef9f1c442f31cf9fed8cab46b68e478367e894bf2f541a1b3e1d66670",
+    "ultima_linha": "rc=0 em 27 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/AsSetasComOsNomes.lean",
+   "modulo": "Fronteira418.AsSetasComOsNomes",
+   "sha256": "da78516494c6839d96392a137cee0f0cbbef3468b2ab33be1d2a1b9f17ba186a",
+   "git_blob": "11f335cbf45c2761887223af322d688ec89581ca",
+   "bytes": 11100,
+   "teoremas": 16,
+   "nomes": [
+    "o_nome_tem_ate_tres_lados",
+    "os_nomes_tem_ate_tres_lados",
+    "as_setas_com_os_nomes_tem_ate_tres_lados",
+    "sat_sse_bit",
+    "a_escrita_de_tres_lados",
+    "a_fronteira_le_as_setas_com_os_nomes",
+    "quem_le_as_setas_com_os_nomes_habita_a_fronteira",
+    "ler_as_setas_com_os_nomes_e_a_fronteira",
+    "quem_le_tres_lados_le_as_formas_com_nomes",
+    "a_dupla_tem_nome",
+    "a_forma_da_dupla_tem_nome",
+    "as_setas_leem_a_dupla_sem_nome",
+    "as_setas_leem_a_forma_sem_nome",
+    "a_maquina_das_setas_nao_le_os_nomes",
+    "a_maquina_das_setas_nao_le_tres_lados",
+    "de_dois_a_tres_lados"
+   ],
+   "imports": [
+    "TGLExt.AFronteiraNaLinguaClassica",
+    "TGLExt.ATetelestaiNaTM2",
+    "TGLExt.ClassicalFrontierBridge",
+    "TGLExt.TotalWordVerifier",
+    "TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Reduction",
+    "TGLExt.AMaquinaDasSetas",
+    "TGLExt.APedraDaMaquina"
+   ],
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "582c15e365d3da86c91e6cf1e49bd370a22d162e",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean",
+    "sha256_original": "146a48647c8ed57da3e56c6e140b2f05789dcf2389bb02d1ff50c9cc714f7c19",
+    "git_blob_original": "760026e4a89a301ff06df6e0a493eeedcf0e3220",
+    "bytes_original": 15446,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "composto pela gerencia a partir dos bytes do commit",
+    "conta": {
+     "teoremas_que_ficam_com_o_nome_do_original": [
+      "a_dupla_tem_nome",
+      "a_escrita_de_tres_lados",
+      "a_forma_da_dupla_tem_nome",
+      "a_fronteira_le_as_setas_com_os_nomes",
+      "a_maquina_das_setas_nao_le_os_nomes",
+      "a_maquina_das_setas_nao_le_tres_lados",
+      "as_setas_com_os_nomes_tem_ate_tres_lados",
+      "as_setas_leem_a_dupla_sem_nome",
+      "as_setas_leem_a_forma_sem_nome",
+      "de_dois_a_tres_lados",
+      "ler_as_setas_com_os_nomes_e_a_fronteira",
+      "o_nome_tem_ate_tres_lados",
+      "os_nomes_tem_ate_tres_lados",
+      "quem_le_as_setas_com_os_nomes_habita_a_fronteira",
+      "quem_le_tres_lados_le_as_formas_com_nomes",
+      "sat_sse_bit"
+     ],
+     "teoremas_do_original_que_saem_porque_estao_na_pedra": [
+      "a_curta_tem_dois_lados",
+      "as_setas_tem_ate_dois_lados"
+     ],
+     "definicoes_do_original_que_saem_porque_estao_na_pedra": [
+      "curtaDe",
+      "nomeDoPar",
+      "nomeia",
+      "paresDaFormula",
+      "paresDe",
+      "setasDaFormula"
+     ],
+     "teoremas_novos": [],
+     "corpo_do_modulo": {
+      "linhas": 172,
+      "linhas_iguais_as_do_original": 170,
+      "o_que_sai_tem_o_texto_da_pedra": true
+     }
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsSetasComOsNomes_compilar_4.log",
+    "sha256": "35997d067c004416e107ab7338a8275926cf8e7163aef47e7f2bb257a99a1ca3",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsSetasComOsNomes_compilar_4.lean",
+    "sha256_composto": "2d4d801dd1a27417853defcdf7f2953b121c5b6982fb8d6fee1c046bf66ab71d",
+    "ultima_linha": "rc=0 em 33 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/AsTresDobras.lean",
+   "modulo": "Fronteira418.AsTresDobras",
+   "sha256": "d932b58f74fa37567c8588ef8558b620cfcc273ede17b67a881a64299df68f18",
+   "git_blob": "864f9003c79701b7abeaf1cc42d5adaaefc55363",
+   "bytes": 11039,
+   "teoremas": 16,
+   "nomes": [
+    "os_cortes_sao_semigrupo",
+    "nenhum_corte",
+    "na_borda_o_corte_nao_tira",
+    "fora_da_borda_o_corte_tira",
+    "o_toro_tem_dois_a_n_pontos",
+    "o_toro_num_tempo",
+    "o_meio_tempo_divide_ao_meio",
+    "os_meios_tempos_em_cortes",
+    "o_meio_tempo_paga_a_entropia",
+    "as_tres_dobras",
+    "o_custo_da_clausula_vazia",
+    "a_clausula_vazia_nao_tem_nome",
+    "o_feixe_da_clausula_vazia",
+    "sem_a_entropia_paga_a_leitura_erra",
+    "o_meio_tempo_e_exato",
+    "as_tres_dobras_na_fita_e_a_fronteira"
+   ],
+   "imports": [
+    "TGLExt.OPrecoDoReconhecimento"
+   ],
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "582c15e365d3da86c91e6cf1e49bd370a22d162e",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean",
+    "sha256_original": "d932b58f74fa37567c8588ef8558b620cfcc273ede17b67a881a64299df68f18",
+    "git_blob_original": "864f9003c79701b7abeaf1cc42d5adaaefc55363",
+    "bytes_original": 11039,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "os bytes do commit"
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsTresDobras_compilar_4.log",
+    "sha256": "5e4b54270dd5c31c94a6c0fd58c53f9b3282c0f3120a660737d3b5b86ae9127b",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsTresDobras_compilar_4.lean",
+    "sha256_composto": "ee411b62f853996699939812147f86395f7d0f797b0f6124e371067162f165a4",
+    "ultima_linha": "rc=0 em 26 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/OOtimoEOPerfeito.lean",
+   "modulo": "Fronteira418.OOtimoEOPerfeito",
+   "sha256": "3bdfacc69fcc59719aee5d7e1848808ef159ebd6ffdacb7856835d4cb6ed68fc",
+   "git_blob": "7cffe20cbfec49e70611c01846a3a7d99f0752ed",
+   "bytes": 21508,
+   "teoremas": 35,
+   "nomes": [
+    "verificaNaFita_eq",
+    "satisfeitas_le",
+    "tudo_cumprido",
+    "satisfeitas_append",
+    "le_foldr_max",
+    "letra_no_alcance",
+    "constante_le",
+    "uma_das_constantes",
+    "soma_cobre",
+    "a_metade_e_garantida",
+    "quaseTudo_sem_nome",
+    "quaseTudo_conta",
+    "quaseTudo_comprimento",
+    "o_otimo_nao_e_o_nome",
+    "o_otimo_de_noventa_e_oito_e_oito_nao_e_o_nome",
+    "satisfeitas_copias",
+    "comprimento_copias",
+    "satisfeitas_vazias",
+    "satisfeitas_acolchoa",
+    "comprimento_acolchoa",
+    "o_limiar_e_o_nome",
+    "o_limiar_de_noventa_e_oito_e_oito",
+    "o_bit_do_limiar_e_o_decideSAT",
+    "sem_falso_positivo",
+    "mem_falhasEm",
+    "quantas_falhas",
+    "repete_erra_so_nas_falhas",
+    "sem_nome_nunca_erra",
+    "as_falhas_se_multiplicam",
+    "as_falhas_caem",
+    "a_repeticao_apaga_o_erro",
+    "comprimento_da_amostra",
+    "a_constante_verdadeira_acerta",
+    "a_constante_falsa_acerta",
+    "o_acerto_medio_depende_da_amostra"
+   ],
+   "imports": [
+    "Mathlib",
+    "TGLExt.AFronteiraNaLinguaClassica"
+   ],
+   "procedencia": {
+    "repo": "rotolimiguel-iald/the_boundary",
+    "pull_request": 11,
+    "commit": "417d9cbd8e379ea2497ca0f1607ae3c7854a3454",
+    "caminho": "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean",
+    "sha256_original": "3bdfacc69fcc59719aee5d7e1848808ef159ebd6ffdacb7856835d4cb6ed68fc",
+    "git_blob_original": "7cffe20cbfec49e70611c01846a3a7d99f0752ed",
+    "bytes_original": 21508,
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "copia": "os bytes do commit"
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OOtimoEOPerfeito_compilar_4.log",
+    "sha256": "323a2cc458098ee00aa7507874c0af9b2c1412df2e480d7b3ff8a1fb1d1f238e",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OOtimoEOPerfeito_compilar_4.lean",
+    "sha256_composto": "1133fa36a3fe5d5c0a8e659d3399717a4d5dddc7698df795d14142c6d8aec0ba",
+    "ultima_linha": "rc=0 em 26 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/ChainMortesS.lean",
+   "modulo": "Fronteira418.ChainMortesS",
+   "sha256": "a7bcff5d442b952660d2b669b5dae87bb337253cfff49754987d3841bed292e1",
+   "git_blob": "0e0492290a98a7e061aa141528ca8529b5839965",
+   "bytes": 23190,
+   "teoremas": 26,
+   "nomes": [
+    "sombra_chainCNF",
+    "rowS_mem_sombra_chainCNF",
+    "mem_rowS",
+    "rowS_resolvente",
+    "mem_pathRow",
+    "pathRow_positive",
+    "pathRow_bounded",
+    "pathRow_not_false",
+    "edge_not_true",
+    "mem_pathRow_resolvente",
+    "pathS_succ",
+    "mem_mortesS_of_semLetra",
+    "pathS_succ_mem_morteS",
+    "edge_semLetra_of_lt",
+    "pathS_mem_mortesS",
+    "mem_finalS",
+    "finalS_injective",
+    "lastUnit_bounded",
+    "lastUnit_semLetra_of_lt",
+    "mem_pathRow_last_resolvent",
+    "mem_finalS_iff_picks",
+    "rowS_last_resolvent",
+    "finalS_mem_morteS",
+    "finalS_mem_mortesS_elim",
+    "chain_mortesS_lower",
+    "chain_sombra_mortes_lower"
+   ],
+   "imports": [
+    "TGLExt.Existencia418.Chain",
+    "TGLExt.AMaquinaDasMortesDecide"
+   ],
+   "procedencia": {
+    "autor": "Kimi, na pasta de trabalho que o operador apontou em 22/12",
+    "pasta": "<v419_pombos>/Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesS.lean",
+    "sha256_original": "a7bcff5d442b952660d2b669b5dae87bb337253cfff49754987d3841bed292e1",
+    "bytes_original": 23190,
+    "mtime_original": "2026-12-22 10:24:35",
+    "lido_em": "2026-12-22 12:21:17",
+    "copia": "os bytes lidos da pasta",
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt",
+     "sha256": "f3b1de10c43cfbf12ea43a908838d132218e9824dca7f1c06dd644f3dd32b4e0"
+    },
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesS_compilar_1.log",
+    "sha256": "a8c5eec09c75dea6dab3917a033ba471a8cd3011d994539073be29805c8981a4",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesS_compilar_1.lean",
+    "sha256_composto": "5bedc3a188e807c204f24e4b2acc4602240d6b280aaba5bc50d3b7caa60e16eb",
+    "ultima_linha": "rc=0 em 21 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/ChainMortesSCanonico.lean",
+   "modulo": "Fronteira418.ChainMortesSCanonico",
+   "sha256": "8422f9c1aa43b166cd653832284f5c8f2a7b42c17150d003b3ff95d766726280",
+   "git_blob": "3e170fa9b20c23c327d1c8388abc7c99bd953732",
+   "bytes": 14498,
+   "teoremas": 23,
+   "nomes": [
+    "rev_involutive",
+    "mirror_X",
+    "mem_rowMap",
+    "rowMap_injective",
+    "mem_shadowMap",
+    "card_shadowMap",
+    "mirror_mem_rowMap",
+    "mem_face_rowMap",
+    "semLetra_rowMap",
+    "soAfirma_rowMap",
+    "soNega_rowMap",
+    "rowMap_union",
+    "rowMap_filter_ne",
+    "rowMap_resolvent",
+    "marca_canonClause",
+    "sombra_canonCNF",
+    "morteS_shadowMap",
+    "mortesS_shadowMap",
+    "mirror_range_X",
+    "mirror_elim",
+    "shadowMap_mortesS_elim",
+    "chain_mortesS_canonico_lower",
+    "chain_sombra_mortes_canonico_lower"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.ChainMortesS"
+   ],
+   "procedencia": {
+    "autor": "Kimi, na pasta de trabalho que o operador apontou em 22/12",
+    "pasta": "<v419_pombos>/Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSCanonico.lean",
+    "sha256_original": "8422f9c1aa43b166cd653832284f5c8f2a7b42c17150d003b3ff95d766726280",
+    "bytes_original": 14498,
+    "mtime_original": "2026-12-22 11:11:58",
+    "lido_em": "2026-12-22 12:21:17",
+    "copia": "os bytes lidos da pasta",
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt",
+     "sha256": "f3b1de10c43cfbf12ea43a908838d132218e9824dca7f1c06dd644f3dd32b4e0"
+    },
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesSCanonico_compilar_1.log",
+    "sha256": "dd0359f311a3a22365abdd976b61dd35b31b2ca2206b619242e69f28f7a13375",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesSCanonico_compilar_1.lean",
+    "sha256_composto": "b2c802012d558422fce578dc4d312d0bca924d6bdc6e34bf62a8796247fe4bd2",
+    "ultima_linha": "rc=0 em 21 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/ChainMortesSNaMaquina.lean",
+   "modulo": "Fronteira418.ChainMortesSNaMaquina",
+   "sha256": "7d4d99868c7a66f61fdc0385387f2d223352a13a811c176595d479bd84daa8ee",
+   "git_blob": "92aa8fc59a2ad96005b752e2a8d3aa70c6df2603",
+   "bytes": 18386,
+   "teoremas": 30,
+   "nomes": [
+    "canonClause_comoC",
+    "canonCNF_eq_comoCNF",
+    "canonRaw_bounded",
+    "chain_has_zero",
+    "canonRaw_has_last",
+    "dim_le_tapeL",
+    "pad_injective",
+    "mem_padRow",
+    "padRow_injective",
+    "mem_padShadow",
+    "card_padShadow",
+    "pad_mem_padRow",
+    "mem_padFace",
+    "semLetra_padRow",
+    "soAfirma_padRow",
+    "soNega_padRow",
+    "padRow_union",
+    "padRow_filter_ne",
+    "padRow_resolvent",
+    "morteS_padShadow",
+    "mortesS_padShadow",
+    "pad_take_finRange",
+    "marca_padClause",
+    "comoC_pad",
+    "sombra_comoCNF_pad",
+    "sombra_cnf_canonRaw",
+    "pad_prefix_canonRaw",
+    "padShadow_mortesS_canonical",
+    "chain_mortesS_naMaquina_lower",
+    "chain_rodada_length_lower"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.ChainMortesSCanonico"
+   ],
+   "procedencia": {
+    "autor": "Kimi, na pasta de trabalho que o operador apontou em 22/12",
+    "pasta": "<v419_pombos>/Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaMaquina.lean",
+    "sha256_original": "7d4d99868c7a66f61fdc0385387f2d223352a13a811c176595d479bd84daa8ee",
+    "bytes_original": 18386,
+    "mtime_original": "2026-12-22 12:13:28",
+    "lido_em": "2026-12-22 12:21:17",
+    "copia": "os bytes lidos da pasta",
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt",
+     "sha256": "f3b1de10c43cfbf12ea43a908838d132218e9824dca7f1c06dd644f3dd32b4e0"
+    },
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesSNaMaquina_compilar_1.log",
+    "sha256": "0ede93a4670b702aeb33f1cf6f554e9faa9584a3230a8c95f10810176216bc90",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_ChainMortesSNaMaquina_compilar_1.lean",
+    "sha256_composto": "39cb91fc06c969ead5a461966ed97b395394222d47f75aa5a4fb70627804bb55",
+    "ultima_linha": "rc=0 em 20 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/MortesEmTresLados.lean",
+   "modulo": "Fronteira418.MortesEmTresLados",
+   "sha256": "e12c933654d8bb735b874e23b498c2b45afd5b7c1154d507919ba997de971421",
+   "git_blob": "cfcae633dc1b19ed8dc372ce40e0d3b312fcb758",
+   "bytes": 1637,
+   "teoremas": 3,
+   "nomes": [
+    "inicial_tem_ate_tres",
+    "a_primeira_morte_produz_quatro_lados",
+    "a_sombra_nao_permanece_em_tres_lados"
+   ],
+   "imports": [
+    "TGLExt.AMaquinaDasMortes"
+   ],
+   "procedencia": {
+    "autor": "Kimi, na pasta de trabalho que o operador apontou em 22/12",
+    "pasta": "<v419_pombos>/Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/MortesEmTresLados.lean",
+    "sha256_original": "e12c933654d8bb735b874e23b498c2b45afd5b7c1154d507919ba997de971421",
+    "bytes_original": 1637,
+    "mtime_original": "2026-12-22 07:55:36",
+    "lido_em": "2026-12-22 12:21:17",
+    "copia": "os bytes lidos da pasta",
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt",
+     "sha256": "f3b1de10c43cfbf12ea43a908838d132218e9824dca7f1c06dd644f3dd32b4e0"
+    },
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_MortesEmTresLados_compilar_1.log",
+    "sha256": "0f69ed1f90613899bb6ee645252052ac6ed8b061dc6610a51e28698578da5d6c",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_MortesEmTresLados_compilar_1.lean",
+    "sha256_composto": "54ff35161d078de23b07f86139823f4dd21bb250e6b83b10e44a343587c8e908",
+    "ultima_linha": "rc=0 em 22 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean",
+   "modulo": "Fronteira418.AsSetasComOsNomesNaFita",
+   "sha256": "f52d523e036fdc63543ea2e9d1abb6bd63c07440c4e2715505085b993c2bcc3e",
+   "git_blob": "5d1aa531f2362712d856bc80c248a4965d72f519",
+   "bytes": 1176,
+   "teoremas": 1,
+   "nomes": [
+    "a_parede_dos_nomes_na_fita"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.AsSetasComOsNomes"
+   ],
+   "procedencia": {
+    "autor": "Kimi, na pasta de trabalho que o operador apontou em 22/12",
+    "pasta": "<v419_pombos>/Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean",
+    "sha256_original": "f52d523e036fdc63543ea2e9d1abb6bd63c07440c4e2715505085b993c2bcc3e",
+    "bytes_original": 1176,
+    "mtime_original": "2026-12-22 07:39:30",
+    "lido_em": "2026-12-22 12:21:17",
+    "copia": "os bytes lidos da pasta",
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt",
+     "sha256": "f3b1de10c43cfbf12ea43a908838d132218e9824dca7f1c06dd644f3dd32b4e0"
+    },
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    }
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsSetasComOsNomesNaFita_compilar_1.log",
+    "sha256": "84ea452ef94fb83cca49ee0b587bd32de94e31b8deb7e7d60d8153d867977e4d",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_AsSetasComOsNomesNaFita_compilar_1.lean",
+    "sha256_composto": "e65d5587829aa1ed6a292c23482f5bf874fed80cf13844716444857812bf0646",
+    "ultima_linha": "rc=0 em 20 s",
+    "axiomas": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ]
+   }
+  },
+  {
+   "rel": "TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean",
+   "modulo": "Fronteira418.OCustoEAOrdemDasMortes",
+   "sha256": "c2c2ca0fdd74495e5068c9e809c2984007d46d456a93ee2dc5c9d1e1220c4de2",
+   "git_blob": "5f5311c360e1b508bc65029530b6ca666773504b",
+   "bytes": 26000,
+   "teoremas": 28,
+   "nomes": [
+    "a_espelhada_e_a_forma_crua",
+    "espelhada_limitada",
+    "a_espelhada_tem_ate_tres_lados",
+    "a_fita_acomoda",
+    "a_fita_passa_de_n",
+    "a_sombra_dobra_na_fita",
+    "parcela_le_soma",
+    "as_operacoes_dobram",
+    "a_rodada_da_espelhada",
+    "os_passos_da_espelhada",
+    "o_bit_da_testemunha",
+    "a_testemunha_cumpre",
+    "a_espelhada_tem_solucao",
+    "a_espelhada_decide_verdadeiro",
+    "comprimento_dos_pares",
+    "quantas_clausulas",
+    "o_comprimento_da_espelhada",
+    "uma_potencia_de_dois_passa",
+    "os_passos_passam_de_toda_potencia_na_largura_tres",
+    "nenhum_polinomio_e_relogio_na_largura_tres",
+    "a_sombra_so_encolhe",
+    "a_ordem_pura_na_sombra",
+    "na_ordem_pura_as_rodadas_nao_crescem",
+    "na_ordem_pura_o_relogio_e_polinomial",
+    "a_cadeia_e_pura_na_ordem",
+    "na_ordem_original_a_cadeia_sai_em_tempo_polinomial",
+    "espelhar_duas_vezes",
+    "a_ordem_e_o_custo"
+   ],
+   "imports": [
+    "TGLExt.Fronteira418.ChainMortesSNaMaquina",
+    "TGLExt.PombosNaFita418.OsPassosDaMaquinaDasMortes"
+   ],
+   "procedencia": {
+    "autor": "claude-c1 (gerencia)",
+    "ordem_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_20dez_noite_avancamos_bastante_no_pr_14_e_os_avancos_do_kimi_vamos_absorver_e_incorporar_tudo_verbatim.txt",
+     "sha256": "2cc58156f14f93aa81e4fe701e6402c4283458f135ed96d79424c7d4f2a20b9e"
+    },
+    "fala_do_operador": {
+     "arquivo": "<work>\\cunhagens_13out\\OPERADOR_22dez_voce_consegue_avancar_e_fechar_o_que_o_kimi_esta_fazendo_verbatim.txt",
+     "sha256": "391c9cf4ea272121b3ccdb697f5684fd70abb5dab606e619c6da1691e454daf3"
+    },
+    "nota": "escrito pela gerencia em 22/12, depois de o autor perguntar se ela conseguia avancar e fechar o que o Kimi estava fazendo; leva aos passos da maquina a cota que o modulo ChainMortesSNaMaquina (do Kimi) mede na sombra e nas rodadas, e mede a mesma formula nas duas ordens das letras; o autor ainda nao disse se entra"
+   },
+   "compilacao": {
+    "log": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OCustoEAOrdemDasMortes_compilar_1.log",
+    "sha256": "a7114cc71863b9f6030cce58be745b4381e2979d2855b3646527165ef7ba2819",
+    "arquivo_composto": "<v419>\\gerencia_v419\\compilacao\\Fronteira418_OCustoEAOrdemDasMortes_compilar_1.lean",
+    "sha256_composto": "fc295a03a911ad7ef3d6a3cd2596ac5a452d4e92e8f8db9ee55686b84ddd6d34",
+    "ultima_linha": "rc=0 em 21 s",
     "axiomas": [
      "Classical.choice",
      "Quot.sound",

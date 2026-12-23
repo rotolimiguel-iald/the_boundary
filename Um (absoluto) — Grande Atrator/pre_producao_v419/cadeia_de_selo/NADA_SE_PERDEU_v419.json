@@ -1,7 +1,7 @@
 {
- "candidato_sha256": "689c4e41fe815473033a91688eb0f78a39b5d564b914bf23e9aff3848a233cc0",
- "audit": "audit_v419_20261222_003250.log",
- "audit_sha256": "4fdf8f17d348ec7ddc6af3d1081dc2d46231b55a5d46ded6439c2021f3087e39",
+ "candidato_sha256": "c16e1f12317a69a007103fc6e324ada0f0218a8ec0bcbef4bb5d8d3f37fa150f",
+ "audit": "audit_v419_20261222_123955.log",
+ "audit_sha256": "8bb7cafb74e4c7697b59ca4d8727bf3cb15ded261786ac42b62c648e427bbac8",
  "por_pedra": [
   {
    "modulo": "AConstanteDaLuzEOCorte",
@@ -2364,20 +2364,100 @@
    "bandeira_no_candidato": 17
   },
   {
-   "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
-   "teoremas_na_fonte_congelada": 24,
+   "modulo": "PombosNaFita418.ACasaForaDoBalde",
+   "teoremas_na_fonte_congelada": 3,
    "privados": 0,
-   "no_audit_no_trio": 24,
-   "com_bandeira": 24,
-   "bandeira_no_candidato": 24
+   "no_audit_no_trio": 3,
+   "com_bandeira": 3,
+   "bandeira_no_candidato": 3
+  },
+  {
+   "modulo": "PombosNaFita418.OsPassosDaMaquinaDasMortes",
+   "teoremas_na_fonte_congelada": 23,
+   "privados": 0,
+   "no_audit_no_trio": 23,
+   "com_bandeira": 23,
+   "bandeira_no_candidato": 23
+  },
+  {
+   "modulo": "Fronteira418.AsSetasComOsNomes",
+   "teoremas_na_fonte_congelada": 16,
+   "privados": 0,
+   "no_audit_no_trio": 16,
+   "com_bandeira": 16,
+   "bandeira_no_candidato": 16
+  },
+  {
+   "modulo": "Fronteira418.AsTresDobras",
+   "teoremas_na_fonte_congelada": 16,
+   "privados": 0,
+   "no_audit_no_trio": 16,
+   "com_bandeira": 16,
+   "bandeira_no_candidato": 16
+  },
+  {
+   "modulo": "Fronteira418.OOtimoEOPerfeito",
+   "teoremas_na_fonte_congelada": 35,
+   "privados": 0,
+   "no_audit_no_trio": 35,
+   "com_bandeira": 35,
+   "bandeira_no_candidato": 35
+  },
+  {
+   "modulo": "Fronteira418.ChainMortesS",
+   "teoremas_na_fonte_congelada": 26,
+   "privados": 0,
+   "no_audit_no_trio": 26,
+   "com_bandeira": 26,
+   "bandeira_no_candidato": 26
+  },
+  {
+   "modulo": "Fronteira418.ChainMortesSCanonico",
+   "teoremas_na_fonte_congelada": 23,
+   "privados": 0,
+   "no_audit_no_trio": 23,
+   "com_bandeira": 23,
+   "bandeira_no_candidato": 23
+  },
+  {
+   "modulo": "Fronteira418.ChainMortesSNaMaquina",
+   "teoremas_na_fonte_congelada": 30,
+   "privados": 0,
+   "no_audit_no_trio": 30,
+   "com_bandeira": 30,
+   "bandeira_no_candidato": 30
+  },
+  {
+   "modulo": "Fronteira418.MortesEmTresLados",
+   "teoremas_na_fonte_congelada": 3,
+   "privados": 0,
+   "no_audit_no_trio": 3,
+   "com_bandeira": 3,
+   "bandeira_no_candidato": 3
+  },
+  {
+   "modulo": "Fronteira418.AsSetasComOsNomesNaFita",
+   "teoremas_na_fonte_congelada": 1,
+   "privados": 0,
+   "no_audit_no_trio": 1,
+   "com_bandeira": 1,
+   "bandeira_no_candidato": 1
+  },
+  {
+   "modulo": "Fronteira418.OCustoEAOrdemDasMortes",
+   "teoremas_na_fonte_congelada": 28,
+   "privados": 0,
+   "no_audit_no_trio": 28,
+   "com_bandeira": 28,
+   "bandeira_no_candidato": 28
   }
  ],
  "total": {
-  "teoremas_na_fonte_congelada": 3042,
+  "teoremas_na_fonte_congelada": 3222,
   "privados": 138,
-  "no_audit_no_trio": 3042,
-  "com_bandeira": 2904,
-  "bandeira_no_candidato": 2904
+  "no_audit_no_trio": 3222,
+  "com_bandeira": 3084,
+  "bandeira_no_candidato": 3084
  },
  "terceiros": {
   "arquivos": 0,

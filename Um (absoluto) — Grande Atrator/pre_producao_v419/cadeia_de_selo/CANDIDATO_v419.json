@@ -1,22 +1,22 @@
 {
- "quando": "2026-12-22T01:29:20",
+ "quando": "2026-12-22T13:40:38",
  "gerador_sha256": "8d09bdcc1cc29732f06c89dd701b7b37325a405c88167d41b397826ce96ecbe7",
  "base_sha256": "ea783c67ba314ce20ea54bf0a56c13c11ea1cca43cfbc0787fda0b5e953f9bde",
  "base_versao": "v418",
- "sha256": "689c4e41fe815473033a91688eb0f78a39b5d564b914bf23e9aff3848a233cc0",
- "bytes": 73771640,
+ "sha256": "c16e1f12317a69a007103fc6e324ada0f0218a8ec0bcbef4bb5d8d3f37fa150f",
+ "bytes": 74055726,
  "candidato": "<k419>\\candidato\\um.py",
- "hash_formal_previsto": "e1e0f5dd55672d79655ea75d6f1fd991a515415c602a132d1670d5db96cc912d",
+ "hash_formal_previsto": "521fdff802af56c41793f0e7cd4a3a7ec413830d46f9e2926850d5af819b2dbf",
  "lake_manifest_sha256": "31a94eb76a8370ae8d75999ccec510f1ef7b994e369beebee2a3ea0088eee235",
- "entradas_do_hash": 3390,
+ "entradas_do_hash": 3400,
  "escada": [
   27905,
-  35009
+  35244
  ],
- "n_bandeiras": 7104,
+ "n_bandeiras": 7339,
  "cobertura": {
-  "decl": 118716,
-  "thm": 79851,
+  "decl": 119076,
+  "thm": 80156,
   "fora_do_trio": 0
  },
  "expected_ladder_literais": 30,
@@ -339,11 +339,21 @@
   "OCodigoEAMaquinaDeLeitura",
   "PombosNaFita418.AParedeDaMaquinaDasMortes",
   "Fronteira418.OEspelhoNaFita",
-  "PombosNaFita418.OsPassosDaMaquinaDasMortes"
+  "PombosNaFita418.ACasaForaDoBalde",
+  "PombosNaFita418.OsPassosDaMaquinaDasMortes",
+  "Fronteira418.AsSetasComOsNomes",
+  "Fronteira418.AsTresDobras",
+  "Fronteira418.OOtimoEOPerfeito",
+  "Fronteira418.ChainMortesS",
+  "Fronteira418.ChainMortesSCanonico",
+  "Fronteira418.ChainMortesSNaMaquina",
+  "Fronteira418.MortesEmTresLados",
+  "Fronteira418.AsSetasComOsNomesNaFita",
+  "Fronteira418.OCustoEAOrdemDasMortes"
  ],
  "n_terceiros": 0,
  "novas_de_terceiros": 0,
- "novas_da_casa": 13001,
+ "novas_da_casa": 13361,
  "mudou_so": [
   "UM_VERSION",
   "_EMBEDDED_KERNEL_FILES",
@@ -380,17 +390,17 @@
  "pinos_avaliados": 224,
  "literal_da_escada_velha_que_ficou": [
   [
-   286421,
+   287798,
    "'valor': 27905},"
   ],
   [
-   287898,
+   289407,
    "'valor': 27905},"
   ]
  ],
  "paginas": {
-  "pt": "391cfde64b0f65f912d0501ec9cbabd3074a8710f4da647b6bbcb0cc9b4b5007",
-  "en": "74ee7c67064dedbe85565d52ab95102cfdf33313a4595c697496ad54e7959e5f"
+  "pt": "dd8f99640a730dc4796f475c1bd5e3f2b137435200e368031451095dd1697dd6",
+  "en": "36c4250e4bbbb0eebe51bbe54bbc116c303aa8c78ab29dcd4707c9b938ac8b83"
  },
  "n_remendos": 61,
  "remendos": [
@@ -436,8 +446,8 @@
   ]
  ],
  "paginas_p_igual_np": {
-  "pt": "b6e0f5a694cfa24e50b722362e68c90c8bea3ab58b152db7ad7c283351724427",
-  "en": "7e3da84c9bc853cf5562165d911620826baa0ecd594c4ebfed69078d716684c6"
+  "pt": "0770e82194999e5ddd01f18e064fbf06cb1f63961f25d7c73721eb429d86d72e",
+  "en": "fa5a638d68803b52d3940b12df0a151de7ce6e2b79aa6b7022ec7e33bd8be99e"
  },
  "p_igual_np_diferenca": {
   "pt": {
@@ -453,7 +463,7 @@
    "entram": 5
   }
  },
- "pedras_v419_sha256": "8c6bf45dd39272488f21d76388b36b5717728d8f64a88b9559cf0ce9e81c5d4b",
+ "pedras_v419_sha256": "d954e6c38be18f0c964300653e003f59160cb11b27861210dba44a394f987112",
  "entradas_repinadas_na_base_selada": {
   "um_absoluto_forma_canonica.md": {
    "de": [
@@ -479,8 +489,8 @@
   }
  },
  "recibos_do_sandbox": {
-  "build": "RECIBO_KERNEL_CANDIDATO_v419_20261222_003250.json",
-  "audit": "RECIBO_AUDIT_CANDIDATO_v419_20261222_003250.json"
+  "build": "RECIBO_KERNEL_CANDIDATO_v419_20261222_123955.json",
+  "audit": "RECIBO_AUDIT_CANDIDATO_v419_20261222_123955.json"
  },
  "heranca_do_autoteste": {
   "estado_no_selo": "FAIL_CLOSED_SELFTEST_INHERITED_FROM_SEALED_V418",
@@ -531,7 +541,7 @@
  },
  "modulos_que_enunciam_a_fronteira_sem_hipotese": [],
  "arquivos_do_kernel_que_enunciam_a_fronteira_sem_hipotese": [],
- "n_arquivos_lean_procurados": 3386,
+ "n_arquivos_lean_procurados": 3396,
  "regra_f43_estreitada": {
   "nomes": [
    "TGLExt.Oficina418.OraculoPalavra",
@@ -557,8 +567,8 @@
     "af9a136befca2053"
    ],
    "para": [
-    35009,
-    "d95463eef69bbcb9"
+    35244,
+    "2895bb99620f1895"
    ],
    "porque": "a escada e a raiz crescem com os módulos desta versão"
   },
@@ -581,8 +591,8 @@
     "c0db0c67d9370f37"
    ],
    "para": [
-    3390,
-    "e1e0f5dd55672d79"
+    3400,
+    "521fdff802af56c4"
    ],
    "porque": "o registro diz «exatamente as embutidas»: repino ao kernel desta versão"
   },

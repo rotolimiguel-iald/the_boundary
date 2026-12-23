@@ -2,7 +2,9 @@
 # da v419 (pre_producao_v419/cadeia_de_selo/limpas/TGLExt, como entram no candidato) sobre o kernel
 # da branch (selo v418 + PR 1), compila uma raiz que importa a raiz selada TGLExt e as pedras juntas
 # (a raiz pega colisões que a compilação módulo a módulo não pega) e audita os axiomas de TODA
-# declaração dos módulos das pedras: só propext, Classical.choice e Quot.sound. Retirar antes de fundir.
+# declaração dos módulos das pedras: só propext, Classical.choice e Quot.sound. Depois, uma segunda raiz
+# junta às pedras as quatro de rascunho da bancada de derivação (fila do canal), para pegar colisão de
+# nomes com todo o resto. Retirar antes de fundir.
 name: oficina-v419-caixa
 
 on:
@@ -10,6 +12,7 @@ on:
     branches: ["claude/project-thread-k8kf3f"]
     paths:
       - "Um (absoluto) — Grande Atrator/pre_producao_v419/cadeia_de_selo/limpas/**"
+      - "Um (absoluto) — Grande Atrator/pre_producao_v419/bancada_de_derivacao/**.lean"
       - ".github/workflows/oficina_v419_caixa.yml"
   workflow_dispatch:
 
@@ -90,3 +93,19 @@ jobs:
           L=$(grep -o "CAIXA_V419 .*" audit.txt)
           echo "$L"
           echo "VERDICT: CAIXA_V419_${{ steps.pedras.outputs.n }}_PEDRAS_SOBRE_O_SELO_V418_AXIOMAS_NO_TRIO"
+      - name: A bancada sobre a caixa (as quatro pedras de rascunho junto com todas as outras)
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          set -o pipefail
+          B="../../pre_producao_v419/bancada_de_derivacao"
+          cp "$B/20261222_a_placa_de_video_e_a_proxima_palavra/OFluxoEOLindblad.lean" TGLExt/Fronteira418/OFluxoEOLindblad.lean
+          for f in AFormulaEAParidadeDoPar ONomeProprioEAPlacaAjustada OLeitorDoNomeProprio; do
+            cp "$B/20261222_o_nome_proprio_o_substrato_2d_e_a_paridade/$f.lean" "TGLExt/$f.lean"
+          done
+          printf 'import TGLExt.CaixaV419\nimport TGLExt.Fronteira418.OFluxoEOLindblad\nimport TGLExt.AFormulaEAParidadeDoPar\nimport TGLExt.ONomeProprioEAPlacaAjustada\nimport TGLExt.OLeitorDoNomeProprio\n' > TGLExt/CaixaV419Bancada.lean
+          lake build TGLExt.CaixaV419Bancada 2>&1 | tee bancada.txt
+          if grep -nE "(warning|error): .*(OFluxoEOLindblad|AFormulaEAParidadeDoPar|ONomeProprioEAPlacaAjustada|OLeitorDoNomeProprio|CaixaV419Bancada)\.lean" bancada.txt; then
+            echo "VERDICT: FAIL (bancada sobre a caixa)"; exit 1
+          fi
+          echo "VERDICT: CAIXA_V419_${{ steps.pedras.outputs.n }}_PEDRAS_MAIS_4_DA_BANCADA_NUMA_RAIZ_SEM_COLISAO"

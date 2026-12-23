@@ -686,3 +686,277 @@ Gerência c1. Horas lidas do relógio; hashes lidos por script.
 - **Memória** (`amostras_memoria_curta_r5.csv`, 997 amostras, sha16 `a7b04b03dc2a6070`; lida com `ler_amostras_curta_v419.py`): o rito dos controles Lean rodou das 02:15:58 às 02:24:48 (8,8 min) e deu `TGL_BENCH_LEAN_CONTROLS__115_OF_115_NEGATIVES_REFUSED_SEMANTICALLY__52_OF_52_POSITIVES_COMPILE__2_ABSENT_REGISTERED__GATE_UNTOUCHED`. Dentro do rito: commit livre mínimo 112,98 GiB (limite 405,49), no máximo 8 `lean.exe`, privado dos lean no máximo 63,12 GiB. Fora do rito: commit livre mínimo 164,73 GiB, no máximo 1 `lean.exe`. Nenhuma amostra sem acesso.
 
 **Onde a v419 está:** o candidato de 296 pedras passou pela cadeia inteira até a rodada curta. O que falta é do operador: a ordem (c), com a escolha entre rodar a completa e selar com a fronteira aberta ou segurar o selo até a outra sessão e o Kimi devolverem, e, se a completa for, entre os 8 trabalhadores com o treino ligado e a pausa do treino. Nada selado.
+
+## 22/12, 10h20 — quatro módulos novos do pull request 11 no canal; ler as setas com os nomes é a fronteira; 300 pedras; a caixa 23 lançada
+
+Gerência c1. Horas lidas do relógio; hashes lidos por script.
+
+**A ordem.** O autor respondeu «Revisite seu pensamento e avance» (bytes em `work\cunhagens_13out\OPERADOR_22dez_revisite_seu_pensamento_e_avance_verbatim.txt`, 32 B, sha256 começa por `1563291b86eec8c9`). Leitura da gerência: seguir com a incorporação, pela ordem geral de 20/12 de incorporar tudo, sem perguntar de novo. Não é a ordem (c): nada se sela.
+
+**O que chegou.** O pull request 11 do repositório público andou duas vezes em 22/12:
+
+- às 09:39 a cabeça era `582c15e365d3` (a anterior, congelada, era `2fadf005e605`), com quatro módulos novos: `Fronteira418/AsSetasComOsNomes.lean` (15.446 B, sha16 `146a48647c8ed57d`), `Fronteira418/AsTresDobras.lean` (11.039 B, `d932b58f74fa3756`), `Fronteira418/OOtimoEOPerfeito.lean` (20.459 B, `f7f9cf8a28a6b3e5`) e `PombosNaFita418/ACasaForaDoBalde.lean` (4.503 B, `8b58ea129a54b2de`);
+- às 10:02 a cabeça era `417d9cbd8e37`, publicada às 09:45, que muda só o `OOtimoEOPerfeito.lean` (21.508 B, sha16 `3bdfacc69fcc5971`): o autor trocou a prova do último teorema, acrescentou três lemas de apoio e tirou um argumento de `simp` sem uso. Os testes `negativos` e `pombos` desse commit passaram (lido às 10:12).
+
+Lidos por GET com conferência do blob (`buscar_do_pr.py`) e lidos inteiros antes de compilar (sem `#eval`, sem `run_cmd`, sem IO). Os originais ficam ao lado do canal, em `gerencia_v419\origem_pr11_22dez\` e `gerencia_v419\origem_pr11_22dez_2\`, cada pasta com o seu `PROCEDENCIA.json`. A pasta do Kimi não trouxe fonte nova; o PR 14 segue na cabeça `45d74bc27b5a`.
+
+**Como entraram no canal (treze módulos):**
+
+- `PombosNaFita418.ACasaForaDoBalde` e `Fronteira418.AsTresDobras`: os bytes do commit.
+- `Fronteira418.AsSetasComOsNomes`: composto pela gerência (11.100 B, sha16 `da78516494c6839d`). O original repete seis definições e dois teoremas que já são da pedra da máquina (`APedraDaMaquina`); o composto importa a pedra e cita os dela, declaração por declaração (`CONTA_AsSetasComOsNomes.json`). Os enunciados dos teoremas novos não mudam.
+- `Fronteira418.OOtimoEOPerfeito`: os bytes do commit `417d9cbd8e37`. Antes dele, o módulo como estava em `582c15e365d3` não compilava na caixa (profundidade máxima de recursão no último teorema), e a gerência compôs duas formas: a primeira com uma linha de opção, que o registrador recusou por dois avisos do Lean de argumento de `simp` sem uso; a segunda sem esses dois argumentos. As duas ficaram ao lado como registro (`OOtimoEOPerfeito_composto_c1.lean`, `OOtimoEOPerfeito_composto_c2.lean` e as contas `CONTA_OOtimoEOPerfeito_c1.json` e `CONTA_OOtimoEOPerfeito_c2.json`); nenhuma está no canal.
+- `PombosNaFita418.OsPassosDaMaquinaDasMortes` (da gerência): o lema `o_buraco_cabe_no_comprimento` saiu, porque `ACasaForaDoBalde` traz o mesmo lema (`os_buracos_cabem`); o módulo passou a importar `ACasaForaDoBalde` e a citá-lo. Ficou com 23 teoremas (21.767 B, sha16 `607e8585208edcd2`).
+
+**Compilação do canal contra a caixa 22** (as treze de cada vez, cerca de 9 min): R12 (09:43:08 a 09:52:08, todas rc=0; o registrador recusou o módulo do ótimo pelos avisos), R12b (lançada às 09:55:09, todas rc=0, com a segunda forma composta) e R12c (10:07:31 a 10:16:15, todas rc=0, com os bytes do commit novo). Registro: `MANIFESTO_GERENCIA_v419.json`, sha16 `c8449962b749fe53`, treze módulos, sem aviso, sem erro, sem `sorry`, axiomas no trio. Teoremas: `AsSetasComOsNomes` 16, `ACasaForaDoBalde` 3, `AsTresDobras` 16, `OOtimoEOPerfeito` 35.
+
+**O que os quatro módulos dizem** (lidos inteiros):
+
+- `ler_as_setas_com_os_nomes_e_a_fronteira`: `AFronteira ↔ LeSetasComNomes`, em que `LeSetasComNomes` é haver máquina de fita polinomial que, recebendo só a fórmula, responde `decideSAT` em toda fórmula de até três lados. A forma com os nomes de uma fórmula tem até três lados (`as_setas_com_os_nomes_tem_ate_tres_lados`); a máquina das setas não lê três lados (`a_maquina_das_setas_nao_le_tres_lados`, `de_dois_a_tres_lados`). **Consequência para os textos:** a frase “uma máquina de fita que leia as setas junto com os nomes, com relógio, não tem termo”, que estava na página, no registro e na proposta R6 do README, deixou de valer. Agora há termo, e ele diz que essa leitura é a própria fronteira. Limite: a passagem da fórmula à sua forma com os nomes de `paresDe` não está escrita na fita no módulo.
+- `a_casa_fora_do_balde`: para todo expoente c há uma casa dos pombos verdadeira que não é fórmula do balde de largura logarítmica de expoente c.
+- `as_tres_dobras`: para toda taxa real β com 0 < β ≤ 1 e k cortes com (n + 1)·ln 2 ≤ β·k, o feixe de fator 1 − β é ao menos 1 se e só se há Nome, e a parte inteira dele é o número de Nomes; `as_tres_dobras_na_fita_e_a_fronteira` é o teorema selado `a_hipotese_na_fita_e_a_fronteira` com outro nome. A taxa é um real qualquer nesse intervalo; o módulo não a liga a β_TGL, e isso está dito na página e nas páginas de P = nP. A leitura (corte, borda, toro, meio-tempo) está marcada [ONTO] no cabeçalho do módulo.
+- `o_otimo_nao_e_o_nome`, `o_limiar_e_o_nome`, `a_repeticao_apaga_o_erro`, `o_acerto_medio_depende_da_amostra`: cumprir uma fração das cláusulas não é ter Nome; decidir se o ótimo da fórmula acolchoada chega a uma fração fixa é decidir o Nome; a parte da moeda vale sob a hipótese dos lances. As frações 988/1000 e 12/1000 são números do módulo; não são β_TGL.
+
+**Textos:**
+
+- Página, rascunho R21: PT 172.637 B, sha16 `d31e6ed213185ce8`; EN 179.704 B, sha16 `0aadaf1fdf9ef5e6`. Quatro itens novos (seções 5, 6 e 8), as frases das seções 1, 16 e 17, e a frase das setas com os nomes trocada onde aparecia. O portão de forma passou com os 300 módulos (sem a marca de final; os números entram depois da caixa). A leitura das três dobras não entrou na seção das leituras do autor: está no item do módulo, como leitura do módulo, porque as frases foram ditas em outra sessão e a gerência não tem os bytes delas.
+- Registro R18 (`TEXTO_DO_REGISTRO_v419.json`, 24.221 B, sha16 `48e8149a7576c4d2`): limites de 15 para 17, `nao_diz` de 24 para 27, sufixo do veredito com 2.051 caracteres; os 100 trechos de código do registro estão na página.
+- Páginas de P = nP: PT 21.042 B, sha16 `fd2160b70f599754`; EN 22.026 B, sha16 `f9066ab67e283f3f`; `conferir_pnp_tex.py` passou.
+- Proposta R10 do README (`PROPOSTA_README_v419_R10_LER_AS_SETAS_COM_OS_NOMES_E_A_FRONTEIRA.md`, 8.708 B, sha16 `0992a8d2e7faa351`): troca o fim da frase da R6, acrescenta a casa fora do balde e a frase das três dobras e do ótimo, e corrige ao lado a contagem do módulo dos passos (23 teoremas).
+- Scripts e trocas desta etapa: `o_que_fica_claro_v419\ferramentas_r21\` (19 arquivos).
+
+**Montagem:** isenção estreita da palavra “rodada” para `PombosNaFita418.ACasaForaDoBalde` (`trocas_dos_novos_v419_r11.py`; `trocas_v419.json` de 73.757 para 73.967 B, sha16 `e976e53b9c9e8ea8`): lá é a rodada da máquina das mortes. `montar_prs_v419.py`: 300 módulos, 0 reprovado no portão; `PEDRAS_PRS_v419.json` sha16 `d8ac38c79c43cce6`. Extrato: 300 módulos, 3.111 teoremas, 1.714 definições (`_extrato.json`, 418.822 B, sha16 `c9c98eb041c8070c`).
+
+**A caixa 23** foi lançada às 10:17:06 (`kernel\caixa23_stdout_20261222_101706.txt`), com as 300 pedras e 16 threads.
+
+**Lições:**
+
+- O registrador do canal recusa aviso do Lean, não só erro: antes de compilar o canal inteiro, compilar o módulo novo em rascunho e contar os avisos.
+- `compilar_gerencia_v419.py` não tem modo de um módulo só: cada mudança num módulo custa a compilação dos treze (cerca de 9 min).
+- Antes de compor um módulo de outra sessão, conferir de novo a cabeça do pull request: o conserto do autor foi publicado seis minutos depois da primeira leitura, e a gerência só o viu às 10:02, com duas composições já feitas.
+- O portão da página compara os nomes em código das duas línguas com a multiplicidade: uma menção a mais numa língua reprova, mesmo com os conjuntos iguais.
+
+Depois da caixa 23: bandeiras, linhas do artigo, página preenchida da R21, guardas, candidato, nada se perdeu, guarda privada, preparos, ensaio a seco e a curta r6. Nada selado.
+
+## 22/12, 12h50 — o fecho do que o Kimi fazia: a cadeia na sombra das mortes até a fita, e o custo na ordem das letras; canal R13 com 19 módulos, 306 pedras, a caixa 24 lançada
+
+**A caixa 23 fechou limpa às 11:48:38** (os números estão no bloco ao fim desta seção). A cadeia depois dela (bandeiras, candidato, curta) não foi rodada na caixa 23: chegou a pergunta abaixo, e a cadeia vai na caixa 24, que já traz os módulos novos.
+
+**O pedido do operador (11h48, por bytes em `work\cunhagens_13out\OPERADOR_22dez_voce_consegue_avancar_e_fechar_o_que_o_kimi_esta_fazendo_verbatim.txt`):** «você consegue avançar e fechar o que o kimi está fazendo?». Antes, às 11h37, ele apontou a pasta de trabalho do Kimi (`<v419_pombos>`; fala por bytes em `OPERADOR_22dez_esse_e_um_dos_arquivos_da_pasta_precisa_olhar_em_todas_as_dependencias_tudo_que_ele_fez_verbatim.txt`). Essa pasta é só leitura para a gerência: o que entra, entra por cópia de bytes.
+
+**O que o Kimi tinha fechado lá (cinco módulos, compilados por ele; recibos dele em `<v419_pombos>\_build\TGLExt\Fronteira418\`):**
+
+- `ChainMortesS` (26 teoremas): na cadeia da casa (`Chain418.chain n`), com as letras em ordem invertida, a sombra depois das n+1 primeiras mortes tem ao menos 2ⁿ cláusulas (`chain_mortesS_lower`, `chain_sombra_mortes_lower`).
+- `ChainMortesSCanonico` (23 teoremas): a mesma cota depois de renomear as letras pelo espelho, na ordem natural das mortes (`chain_mortesS_canonico_lower`).
+- `ChainMortesSNaMaquina` (30 teoremas): a mesma cota na fórmula crua que a máquina das mortes recebe e na lista que ela guarda na fita: depois de n+1 rodadas a lista tem ao menos 2ⁿ vetores (`chain_mortesS_naMaquina_lower`, `chain_rodada_length_lower`).
+- `MortesEmTresLados` (3 teoremas): a morte de uma letra não guarda os três lados (`a_sombra_nao_permanece_em_tres_lados`).
+- `AsSetasComOsNomesNaFita` (1 teorema): a parede dos Nomes lida na corrida da máquina das setas na fita (`a_parede_dos_nomes_na_fita`); importa o módulo `Fronteira418.AsSetasComOsNomes` do canal.
+
+Os cinco foram lidos inteiros antes de compilar (não têm comando que rode código) e entram **pelos bytes**: a origem fica em `gerencia_v419\origem_kimi_22dez\`, com `PROCEDENCIA.json` (nome, bytes, sha256, data do arquivo na origem, hora da cópia), e o registrador do canal confere que a cópia do canal é igual à origem. Dois andaimes da mesma pasta (`MorteNaSombraBase.lean` e `MorteNaSombraIgualdade.lean`) **não** entram: só importam a Mathlib, repetem definições que a casa já tem e nenhum dos cinco os importa.
+
+**O que faltava para fechar, e a gerência provou (`Fronteira418.OCustoEAOrdemDasMortes`, 28 teoremas e 4 definições, sem `sorry`, axiomas no trio):** a cota do Kimi é em rodadas e em tamanho de lista; o fecho é dizer a mesma coisa em passos da máquina de Turing, numa família com Nome e largura três, e dizer onde está o custo.
+
+1. *A fórmula.* A cadeia espelhada (`cadeiaEspelhada n`) é a forma crua do terceiro módulo dele (`a_espelhada_e_a_forma_crua`); tem cláusulas de até três lados (`a_espelhada_tem_ate_tres_lados`), tem Nome (`a_espelhada_tem_solucao`, `a_espelhada_decide_verdadeiro`) e comprimento na fita de no máximo 20·(n + 1)² (`o_comprimento_da_espelhada`).
+2. *Os passos.* Toda corrida da máquina das mortes que escreve a resposta dela em m passos tem 2ⁿ ≤ 3·m (`os_passos_da_espelhada`, sobre `chain_rodada_length_lower` e a cota de passos por rodada da pedra `OsPassosDaMaquinaDasMortes`).
+3. *Nenhum polinômio.* Para todo expoente c há n em que os passos passam de L^c (`os_passos_passam_de_toda_potencia_na_largura_tres`), logo nenhum polinômio no comprimento é relógio da máquina das mortes nem nas fórmulas com Nome de até três lados (`nenhum_polinomio_e_relogio_na_largura_tres`).
+4. *Onde o custo não aparece.* Na classe `puraNaOrdem` (a menor letra de uma cláusula nunca é, com o sinal oposto, a menor letra de outra) cada morte só apaga: a sombra só encolhe (`a_sombra_so_encolhe`), as rodadas não crescem (`na_ordem_pura_as_rodadas_nao_crescem`) e a máquina escreve a resposta em 400·((L + 1)³)² passos (`na_ordem_pura_o_relogio_e_polinomial`).
+5. *O par.* A cadeia, nas letras originais, é pura na ordem (`a_cadeia_e_pura_na_ordem`), e a espelhada é a mesma cadeia com as letras renomeadas por uma involução (`espelhar_duas_vezes`). O teorema do par (`a_ordem_e_o_custo`): para todo c há n em que a cadeia sai em tempo polinomial nas letras originais e, com as letras em ordem invertida, não sai em L^c passos.
+
+**O que isto decide e o que não decide.** Decide que o custo exponencial desta máquina, na largura três com Nome, está na **ordem das letras**: a mesma fórmula, renomeada, é fácil numa ordem e passa de toda potência na outra. Não decide `AFronteira`, que segue [OPEN]; não é cota para outra máquina; não diz que toda fórmula tenha uma ordem boa nem como achá-la (na casa dos pombos as mortes em qualquer ordem são resolução, `as_mortes_sao_resolucao` [REAL], e a resolução dela é exponencial, Haken 1985 [KNOWN], fora do kernel). O que o kernel já tinha desta família, antes: a parede do fecho truncado e a eliminação por tabelas de volume linear, nos módulos `Existencia418.*`. O que é novo: a cota na sombra e nas rodadas da máquina das mortes (do Kimi), a cota em passos, o Nome e a largura três, a classe pura e o par das duas ordens (da gerência).
+
+**Um módulo da gerência foi abandonado antes de entrar:** a primeira forma (`AOrdemDasMortesNaFita`) provava de novo a cota na fita; às 12h13 o Kimi fechou o terceiro módulo dele com o mesmo conteúdo, e o módulo da gerência foi reescrito sobre o dele, sem repetir. A primeira forma fica só no rascunho da sessão.
+
+**As duas ferramentas do canal aprenderam os módulos novos (cópia de bytes de cada uma antes, ao lado):**
+
+- `compilar_gerencia_v419.py`: seis entradas novas na lista; um conjunto pequeno de módulos que podem ser embutidos por via indireta (`ChainMortesS` e `ChainMortesSCanonico`, que o terceiro módulo importa), para que o arquivo composto de um módulo traga também o que os seus embutidos importam do canal; a expressão que acha os teoremas passou a aceitar o atributo na mesma linha (`@[simp] theorem …`), que o Kimi usa em dez teoremas. A composição dos treze módulos antigos não mudou.
+- `registrar_gerencia_v419.py`: as seis entradas; um ramo para os cinco módulos trazidos pelos bytes (confere a origem pelo `PROCEDENCIA.json` e a igualdade com o canal) e um para o módulo da gerência; as duas falas de 22/12 entram pinadas por sha256.
+
+**Canal R13:** os 19 módulos compilaram com rc 0, sem aviso (`gerencia_v419\compilacao\compilar_gerencia_saida_R13.txt`); o primeiro (`NCompleto`) levou 326 s, contra 23 a 37 s nas cinco rodadas anteriores, sem outro processo do Lean em curso; os demais ficaram entre 20 e 48 s. O registrador escreveu o manifesto novo (bloco abaixo).
+
+**Montagem:** isenção estreita da palavra “rodada” para `Fronteira418.OCustoEAOrdemDasMortes` (`trocas_dos_novos_v419_r12.py`, 6 ocorrências em comentários): lá é a rodada da máquina das mortes. Dos seis módulos novos, só este tem a palavra em comentário; os do Kimi a usam só no código. `montar_prs_v419.py`: 306 módulos, 0 reprovado no portão.
+
+**A caixa 24** foi lançada às 12:39:55 (`kernel\caixa24_stdout_20261222_123955.txt`), com as 306 pedras e 16 threads.
+
+**Textos (todos por trocas exatas sobre cópias, com cópia de bytes antes):**
+
+- Página R22 (PT e EN), sobre a R21: três itens novos no fim da seção 6 (a cadeia na sombra das mortes até a fita; o custo e a ordem das mortes; as mortes não guardam os três lados), um no fim da seção 5 (a parede dos Nomes na fita), duas orações no parágrafo de abertura, a frase de entrada da seção 6 (dizia “os dois últimos”, e já havia itens depois deles), um acréscimo no item da maior sombra da seção 16 e a frase da seção 17 (de “numa família” para duas famílias).
+- Registro R19, sobre o R18: o limite da máquina das mortes ganha a cota em passos e o par das duas ordens; o limite da pedra da máquina ganha a leitura na fita; a lista do que não diz passa de 27 a 28 itens; o sufixo do veredito ganha um trecho.
+- As duas páginas de P = nP: uma frase no arco da v419 e uma no que a seção não diz.
+- Proposta do README R11 (`PROPOSTA_README_v419_R11_A_ORDEM_E_O_CUSTO_DAS_MORTES.md`): uma frase a mais na parede, depois da frase da R10, com a forma mínima dita.
+
+**O expoente seis.** O conversor da página para o artigo não tem forma para o seis sobrescrito (tem para o dois, o três e o n), e o portão da página reprovou as duas ocorrências. A ferramenta é derivada e não se edita à mão; o texto passou a escrever 400·((L + 1)³)², que é o mesmo número, nos cinco textos e nos dois geradores.
+
+**Portões passados nos textos:** `conferir_pagina_v419.py` na R22 (sem `--final`: 306 módulos nomeados, 0 problema de forma, par das línguas igual); `diferenca_de_nomes_pt_en.py` (1.816 trechos de código em cada língua, 0 com contagem diferente); `conferir_nomes_da_proposta_v419.py` na página (1.407 nomes de Lean, 0 não achado), nas páginas de P = nP (106 nomes; o único não achado é `Turing.FinTM2`, que é da Mathlib) e na proposta (os não achados são nomes de arquivo entre crases); `conferir_pnp_tex.py`; o registro contra a página (107 trechos de código, nenhum fora); `conferir_aspas_por_bytes.py` (os dois trechos entre aspas angulares da página de P = nP em português estão no `um.py` selado da v418, medido hoje por busca no arquivo).
+
+**Lições:**
+
+- Antes de escrever um expoente novo na página, olhar a tabela de símbolos de `pagina_tex_v419.py`: o que não está lá reprova no portão de forma.
+- Ordenar uma listagem pela hora sem a data engana (arquivos de outro dia aparecem como os mais novos): listar com a data inteira.
+- Antes de provar um lema sobre o trabalho de outra sessão, reler a pasta dela: o Kimi fechou o terceiro módulo enquanto a gerência provava o mesmo conteúdo.
+
+Depois da caixa 24: bandeiras, linhas do artigo, página preenchida da R22, guardas, candidato, nada se perdeu, guarda privada, preparos, ensaio a seco e a curta r6. Nada selado: a ordem do operador para fundir e selar não foi dada.
+
+**Números lidos por script (`fatos_para_as_notas.py`, guardado em `o_que_fica_claro_v419\ferramentas_r22\`):**
+
+**Caixa (recibos `RECIBO_KERNEL_CANDIDATO_v419_20261222_101706.json` e `RECIBO_AUDIT_CANDIDATO_v419_20261222_101706.json`).** Construção: rc 0 em 2869 s, 16 threads, 300 pedras, 0 falhas; hash formal previsto `8c976bd3eb52ecbf…`. Auditoria: rc 0 em 2612 s (fim 2026-12-22T11:48:38); declarações 118837, teoremas 79951, fora do trio 0; novas 13122 (de terceiros 0), perdidas 0, não lidas 0, `sorryAx` no log 0.
+
+**Manifesto do canal** (`gerencia_v419\MANIFESTO_GERENCIA_v419.json`, 56593 B, sha16 `0e917236406981ef`, contrato MANIFESTO_GERENCIA_v419_R3, de 2026-12-22T12:39:27): 19 módulos.
+
+| módulo | bytes | sha16 | teoremas | compilação | origem |
+|---|---|---|---|---|---|
+| `Fronteira418.ChainMortesS` | 23190 | `a7bcff5d442b9526` | 26 | rc=0 em 21 s; axiomas: Classical.choice, Quot.sound, propext | Kimi, na pasta de trabalho que o operador apontou em 22/12 |
+| `Fronteira418.ChainMortesSCanonico` | 14498 | `8422f9c1aa43b166` | 23 | rc=0 em 21 s; axiomas: Classical.choice, Quot.sound, propext | Kimi, na pasta de trabalho que o operador apontou em 22/12 |
+| `Fronteira418.ChainMortesSNaMaquina` | 18386 | `7d4d99868c7a66f6` | 30 | rc=0 em 20 s; axiomas: Classical.choice, Quot.sound, propext | Kimi, na pasta de trabalho que o operador apontou em 22/12 |
+| `Fronteira418.MortesEmTresLados` | 1637 | `e12c933654d8bb73` | 3 | rc=0 em 22 s; axiomas: Classical.choice, Quot.sound, propext | Kimi, na pasta de trabalho que o operador apontou em 22/12 |
+| `Fronteira418.AsSetasComOsNomesNaFita` | 1176 | `f52d523e036fdc63` | 1 | rc=0 em 20 s; axiomas: Classical.choice, Quot.sound, propext | Kimi, na pasta de trabalho que o operador apontou em 22/12 |
+| `Fronteira418.OCustoEAOrdemDasMortes` | 26000 | `c2c2ca0fdd74495e` | 28 | rc=0 em 21 s; axiomas: Classical.choice, Quot.sound, propext | claude-c1 (gerencia) |
+
+(chaves de cada módulo no manifesto: bytes, compilacao, git_blob, imports, modulo, nomes, procedencia, rel, sha256, teoremas)
+
+**Procedência dos cinco arquivos trazidos pelos bytes** (`gerencia_v419\origem_kimi_22dez\PROCEDENCIA.json`, 1917 B, sha16 `dce1939e0d166437`):
+
+- `AsSetasComOsNomesNaFita.lean`: 1176 B, sha16 `f52d523e036fdc63`, data do arquivo na origem 2026-12-22 07:39:30, trazido em 2026-12-22 12:21:17
+- `ChainMortesS.lean`: 23190 B, sha16 `a7bcff5d442b9526`, data do arquivo na origem 2026-12-22 10:24:35, trazido em 2026-12-22 12:21:17
+- `ChainMortesSCanonico.lean`: 14498 B, sha16 `8422f9c1aa43b166`, data do arquivo na origem 2026-12-22 11:11:58, trazido em 2026-12-22 12:21:17
+- `ChainMortesSNaMaquina.lean`: 18386 B, sha16 `7d4d99868c7a66f6`, data do arquivo na origem 2026-12-22 12:13:28, trazido em 2026-12-22 12:21:17
+- `MortesEmTresLados.lean`: 1637 B, sha16 `e12c933654d8bb73`, data do arquivo na origem 2026-12-22 07:55:36, trazido em 2026-12-22 12:21:17
+
+**Ferramentas, montagem, extrato e textos:**
+
+- `compilar_gerencia_v419.py`: 9296 B, sha16 `80e7e8afaab77e0d`
+- `registrar_gerencia_v419.py`: 30374 B, sha16 `1369531fbd35df2b`
+- `trocas_dos_novos_v419_r12.py`: 3050 B, sha16 `4e538a0a6b80648a`
+- `trocas_v419.json`: 74180 B, sha16 `d9c1a0b4fe6d28e6`
+- `PEDRAS_PRS_v419.json` (306 pedras): 360903 B, sha16 `d954e6c38be18f0c`
+- `o_que_fica_claro_v419\_extrato.json` (306 módulos, 3222 teoremas, 1744 definições): 432075 B, sha16 `7d83e3954b8a2ca1`
+- formas limpas em `limpas\TGLExt`: 306 arquivos `.lean`
+- página R22 (PT) `RASCUNHO_O_QUE_FICA_CLARO_v419_R22.md`: 179138 B, sha16 `c91790bf605df695`
+- página R22 (EN) `RASCUNHO_O_QUE_FICA_CLARO_v419_R22_en.md`: 186561 B, sha16 `2677393ef2628f5e`
+- registro `TEXTO_DO_REGISTRO_v419.json`: 25864 B, sha16 `6a5a06a7a355bb82`
+- P = nP (PT) `P_IGUAL_NP_v419.md`: 21858 B, sha16 `0770e82194999e5d`
+- P = nP (EN) `P_IGUAL_NP_v419_en.md`: 22921 B, sha16 `fa5a638d68803b52`
+- registro: revisão R19, 17 limites, 28 itens no que não diz
+- proposta do README `PROPOSTA_README_v419_R11_A_ORDEM_E_O_CUSTO_DAS_MORTES.md`: 4980 B, sha16 `9ff2d52857150085`
+
+## 22/12, 12h55 — o pull request 11 andou: as rodadas do Kimi copiadas para lá e um módulo próprio da outra sessão com a mesma cota
+
+Lido só em leitura às 12:48. A cabeça do pull request 11 passou de `417d9cbd` a `9fc206dd` (três commits, 21 arquivos):
+
+- `cbe44c3c` (11:35): a outra sessão copiou para `TGLExt/Fronteira418/` seis arquivos da pasta de trabalho do Kimi, com os recibos dele em `pre_producao_v419/v419_pombos/`. Quatro deles são os que a gerência trouxe pela pasta, e os bytes são os mesmos (sha256 igual, conferido por script contra `gerencia_v419\origem_kimi_22dez\`): `ChainMortesS`, `ChainMortesSCanonico`, `MortesEmTresLados`, `AsSetasComOsNomesNaFita`. Os outros dois são os andaimes `MorteNaSombraBase` e `MorteNaSombraIgualdade`, que não entram (seção anterior). O terceiro módulo do Kimi (`ChainMortesSNaMaquina`, fechado às 12:13) ainda não está no pull request.
+- `9c24f9cf` (12:01) e `9fc206dd` (12:32, conserto de compilação): um módulo novo da própria sessão, `Fronteira418/ACadeiaNaMaquina.lean` (23.767 B, 548 linhas, 45 declarações; lido inteiro: não tem comando que rode código). Busca com conferência do blob, cópia no rascunho da sessão.
+
+**O que o `ACadeiaNaMaquina` prova, e o par de cada teorema no canal.** Ele chega à máquina por outro caminho (uma imersão das letras, sem renomear) e fica na medida da rodada; o limite escrito nele diz que mede o tamanho da rodada e não passos de máquina de Turing.
+
+| no `ACadeiaNaMaquina` | no canal da gerência |
+|---|---|
+| `aCadeiaNaFita n` (a cadeia com a letra i escrita 3n − i) | `cadeiaEspelhada n`, em `OCustoEAOrdemDasMortes`: a mesma definição, letra por letra |
+| `a_rodada_da_cadeia` (a rodada n+1 tem ao menos 2ⁿ vetores) | `chain_rodada_length_lower` (terceiro módulo do Kimi) e `a_rodada_da_espelhada` |
+| `a_cadeia_na_fita_tem_nome` | `a_espelhada_tem_solucao` |
+| `as_clausulas_curtas` | `a_espelhada_tem_ate_tres_lados` |
+| `o_comprimento_da_cadeia` (L ≤ 20·(n + 1)²) | `o_comprimento_da_espelhada`, a mesma cota, pelo mesmo lema `comprimento_cota` |
+| `a_maior_rodada_da_cadeia_nao_e_polinomial`, `a_maquina_das_mortes_nao_e_polinomial_em_tres_lados` (em tamanho de rodada) | `os_passos_passam_de_toda_potencia_na_largura_tres`, `nenhum_polinomio_e_relogio_na_largura_tres` (em passos, que é a medida mais forte) |
+
+O canal tem a mais, sem par lá: a cota em passos de máquina de Turing, a classe pura na ordem com o relógio polinomial, e o par das duas ordens (`a_ordem_e_o_custo`).
+
+**Decisão da gerência: o `ACadeiaNaMaquina` não entra na caixa 24.** Três mãos fecharam a mesma cota em meia hora (a outra sessão às 12:01, o Kimi às 12:13, a gerência às 12:19), e o `um.py` leva uma prova de cada verdade. Ficou a forma que já estava compilada na caixa da gerência e registrada no canal (o terceiro módulo do Kimi, com o módulo da gerência por cima). Os dois módulos usam o mesmo espaço de nomes (`Chain418.MortesS.NaMaquina`) e não têm nome repetido (conferido por script: 39 e 45 declarações, nenhuma em comum), de modo que a escolha não é forçada pela técnica; é da regra de não repetir. O operador decide se prefere a outra forma.
+
+**Por medir, quando a caixa 24 fechar** (não se compila enquanto a caixa constrói): compilar o `ACadeiaNaMaquina` em rascunho contra a caixa, com uma linha que prova por definição que `aCadeiaNaFita n` é `cadeiaEspelhada n`. Até lá, a correspondência da tabela é de leitura dos enunciados, não de compilação aqui. Nas oficinas do pull request, às 12:52, a cabeça nova tinha “pombos” com sucesso e “negativos” ainda em curso.
+
+**Para a outra sessão não refazer** (a gerência não escreve a ela; o operador leva): a cota em passos, a classe pura e o par das duas ordens já estão em `gerencia_v419\TGLExt\Fronteira418\OCustoEAOrdemDasMortes.lean`, sobre o terceiro módulo do Kimi.
+
+## 22/12, 13h50 — a caixa 24 fechou limpa; a correspondência do módulo do pull request medida; o quarto módulo do Kimi; a cadeia até o candidato
+
+**A caixa 24 fechou limpa às 13:33:38** (recibos `kernel\RECIBO_KERNEL_CANDIDATO_v419_20261222_123955.json` e `kernel\RECIBO_AUDIT_CANDIDATO_v419_20261222_123955.json`). Construção: rc 0 em 1.552 s, 306 pedras, 0 falha. Auditoria: rc 0 em 1.649 s; 119.076 declarações, 80.156 teoremas, 0 fora do trio; 13.361 novas, 0 de terceiros, 0 perdida, 0 não lida, nenhum `sorryAx` no log. Hash formal previsto `521fdff802af56c4…`, lido do recibo.
+
+**A correspondência do `ACadeiaNaMaquina`, agora medida.** Com a caixa fechada, o módulo do pull request 11 (cabeça `9fc206dd`) foi compilado em rascunho contra a caixa 24, com duas linhas no fim: `aCadeiaNaFita n = cadeiaEspelhada n`, provada por definição (`rfl`), e `aCadeiaNaFita n = canonRaw n`, provada por `a_espelhada_e_a_forma_crua`. Resultado: rc 0 em 27 s, 0 erro, 0 aviso, as 8 listas de axiomas que o módulo imprime no trio. A fórmula do módulo dele é a mesma do canal, e é a forma crua do terceiro módulo do Kimi. Nas oficinas do pull request, às 13:36, a cabeça tinha sucesso em “pombos”, “negativos”, “qwen” e “rodadas”, e a oficina “caixa” estava cancelada. O módulo segue fora da caixa pela regra de não repetir, como na seção anterior.
+
+**O quarto módulo do Kimi (13:33, depois da caixa lançada):** `ChainMortesSRelogio.lean`, 10.792 B, sha256 `32c640dcc5a6b08c…`, igual ao campo da fonte no recibo dele (rc 0, trio). Lido inteiro; cópia de bytes só na área de leitura da sessão. Ele conta as células da pilha num trecho concreto da corrida (da configuração do início das rodadas à configuração depois de n+1 rodadas) e conclui 2ⁿ·(2·(L − (n+1)) + 1) ≤ L·(2L + 1) + K·passos, com K o máximo de empilhamentos por passo mais um (`chain_cells_steps_bound`, `chain_relogio_steps_lower`). O par no canal é `os_passos_da_espelhada`: para toda corrida inteira da máquina que escreve a resposta em m passos, 2ⁿ ≤ 3·m, com a constante dita. É a mesma cota em passos, e a do canal é a mais forte (a corrida inteira, da fita à resposta). **Não entra**, pela mesma regra. O Kimi está refazendo o que o canal já tem porque não vê o canal: o operador leva a ele.
+
+**A cadeia na caixa 24:**
+
+- Bandeiras: 7.339 chaves novas, todas no trio, únicas, nenhuma colide com a base, toda pedra tem bandeira (`kernel\FLAGS_v419.json`, sha16 `89c8eb899cca0333`; cópia de bytes do anterior ao lado). `conferir_chaves_das_bandeiras_v419.py`: 28 prefixos do programa, nenhuma chave capturada.
+- Linhas do artigo: as mesmas 6 trocas (`TROCAS_DO_ARTIGO_v419.json`, sha16 `73a67ffd5af6edbc`, sem mudança): nenhuma frase do resumo ficou falsa com os módulos novos.
+- Página: `preencher_pagina_v419.py` com a R22 (primeiro `--so-conferir`): 306 módulos, nenhum sem frase, nenhuma citação faltando; escada de 27.905 para 35.244. `O_QUE_FICA_CLARO_v419.md` 179.127 B, sha16 `dd8f99640a730dc4`; `O_QUE_FICA_CLARO_v419_en.md` 186.550 B, sha16 `36c4250e4bbbb0ee` (cópias de bytes das anteriores ao lado). `conferir_guarda_pagina_v419.py`: os 5 controles da isenção, guarda 0, portão 0. `conferir_pagina_v419.py --final --teto-kb 260`: passou.
+- Candidato: `gerar_candidato_v419.py` (ensaio e depois de verdade): `<k419>\candidato\um.py`, 74.055.726 B, sha256 `c16e1f12317a69a0…`, gerado às 13:40:38; o hash formal previsto é o da caixa 24 (`CANDIDATO_v419.json`, com cópia de bytes do anterior).
+- Nada se perdeu: 3.222 teoremas da casa na fonte congelada, todos no trio na auditoria; 138 privados, 3.084 com bandeira e no candidato; falta 0.
+- Guarda privada (fase pré): 312 artefatos, 0 termo novo.
+- Preparos da pasta da rodada e do ensaio: 236 pinados no lugar, pronto.
+- Ensaio a seco lançado às 13:44.
+
+Depois do ensaio a seco: a curta r6. Nada selado.
+
+## 22/12, 13h55 — o ensaio a seco passou; a curta r6 lançada
+
+O ensaio a seco do candidato da caixa 24 passou. O recibo é `ENSAIO_A_SECO_v419_20261222_134412.json` (15.419 B, sha16 `b15115aaaf76f918`); a saída está em `ensaio_a_seco_saida_caixa24_20261222_134412.txt`. O que ele mediu:
+
+- o candidato lido é o de sha256 `c16e1f12317a69a0…`;
+- as três aberturas sem o Um travam, e nenhum selo é gravado nelas;
+- o sandbox `<k419>\final` é igual ao kernel embutido: 3400 arquivos, 0 diferentes;
+- as 947 entradas são as mesmas;
+- a escada lê 35.244 de 35.244;
+- o programa não deu erro e nenhum registro deixou de selar;
+- as 14 etapas do autoteste e da herança passaram;
+- o único veredito que mudou é o da varredura da v392, mudança esperada (a varredura conta os arquivos do kernel, que cresceram); nenhum mudou fora do esperado;
+- o artigo sai nas duas línguas, com a seção da v419 e o item de P = nP da v419 na página.
+
+O único campo falso do recibo é o do controle negativo da prova final: o termo pinado não habita o alvo da máquina padrão que recebe só a fórmula. Esse alvo segue aberto, e o controle existe para medir isso.
+
+A curta r6 foi lançada às 13:51. As marcas estão em `rodada_v419_ensaio_r6_marcas.txt`, a saída em `rodada_v419_ensaio_saida_r6.txt` e as amostras de memória em `amostras_memoria_curta_r6.csv`. A forma é a da r5: 16 processadores declarados, 8 trabalhadores no rito dos controles Lean, kernel recopiado do sandbox. Antes de lançar, as cabeças dos dois pull requests e a pasta do Kimi foram relidas: nada novo desde as 13:33. Nada selado.
+
+## 22/12, 15h20 — a curta r6 fechou sem recusa (candidato da caixa 24, 306 pedras)
+
+Gerência c1. Horas lidas do relógio; hashes lidos por script.
+
+- **Resultado:** o programa começou às 13:53:18 e terminou às 15:11:08 com rc=0, em 78 min (4669,6 s), 2174 linhas (a r5 levou 48 min). Conferidor: **TUDO_BATE 67 de 67** (`CONFERENCIA_POS_RODADA_ENSAIO_v419_20261222_151129.json`, 16.422 B, sha16 `7c2dfc40732311a5`). Total com o conferidor: 80 min.
+- Registro da rodada `RODADA_ENSAIO_v419_d4a0b747345141ca88ce485b3cc5fdf0.json` (2.348 B, sha16 `40c8a5a35d78b610`): candidato `c16e1f12317a69a0`, kernel copiado da caixa 24 nesta execução, `lake build --no-build` com rc 0 em 114 s, nenhum encerramento forçado, nenhuma falha terminal ou interna. Saída do lançador `rodada_v419_ensaio_saida_r6.txt` (sha16 `8d8bb5e79f757a88`).
+- O arquivo de selo da pasta do ensaio (pasta que nunca se instala; 837.557 B, sha16 `236cfab3913e041f`) traz `um_version` v419; o gate `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION`, com o veredito dos quatro degraus ao lado; o registro das pedras da v419 com `all_verified` verdadeiro; a cobertura `TGL_AXIOM_COVERAGE_V419__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED`; e, na prova final, o alvo da máquina padrão que recebe só a fórmula com estatuto OPEN e os termos pinados recusados. O stdout da rodada traz “teoremas limpos: 35244/35244” e, no estatuto da prova, 119076 de 119076 declarações no trio. Não é selo: é o ensaio.
+- **Memória** (`amostras_memoria_curta_r6.csv`, 1601 amostras, sha16 `904e13c1f5ef4051`; lida com `ler_amostras_curta_v419.py`): o rito dos controles Lean rodou das 14:52:19 às 15:06:00 (13,7 min) e deu `TGL_BENCH_LEAN_CONTROLS__115_OF_115_NEGATIVES_REFUSED_SEMANTICALLY__52_OF_52_POSITIVES_COMPILE__2_ABSENT_REGISTERED__GATE_UNTOUCHED`. Dentro do rito: commit livre mínimo 110,03 GiB (limite 405,49), no máximo 8 `lean.exe`, privado dos lean no máximo 63,90 GiB. Fora do rito: commit livre mínimo 163,04 GiB, no máximo 1 `lean.exe`. Nenhuma amostra sem acesso.
+
+**Onde foi o tempo a mais.** Medido linha a linha, com a ferramenta `comparar_tempos_das_curtas.py` (só leitura; cópia em `o_que_fica_claro_v419\ferramentas_r22\`), sobre os dois arquivos `RODADA_ENSAIO_v419_tempos_<id>.jsonl`, que guardam a hora de cada linha do programa:
+
+- a r6 levou 1787 s a mais que a r5 (4668 s contra 2881 s), com o mesmo número de linhas;
+- 1327 s desses estão num passo só, o que antecede a linha 9 (o primeiro ponto de controle dos ritos): 1725 s na r5, 3052 s na r6;
+- o resto está espalhado pelo programa: os controles Lean passaram de perto de 21 s para perto de 35 s cada um; o rito GW angular, de 24,5 s para 44,8 s; a prova final, de 96,9 s para 157,6 s;
+- só duas linhas ficaram mais de 5 s mais rápidas (81 s no total).
+
+Leitura da gerência: a lentidão é da máquina inteira, por um fator entre 1,6 e 1,8, e não de um passo novo do candidato. A causa não foi medida. O que foi medido, às 15:13, com a rodada já terminada: carga total do processador de 23% em 48 processadores lógicos, e o treino do Codex (processo que não é meu e em que não toco) usando o equivalente a 13 deles e 119 GiB de memória privada. Consequência: nessa carga a rodada completa levaria bem mais do que as cerca de 5 h de costume. É mais um motivo para a pausa do treino na completa, que já era a recomendação.
+
+**O que chegou enquanto a r6 rodava** (relido às 15:12):
+
+- as cabeças dos pull requests 11 (`9fc206dd9cf5`) e 14 (`45d74bc27b5a`) são as mesmas;
+- na pasta de trabalho do Kimi há um arquivo novo, “ChainMortesSTamanho.lean” (2.393 B, 64 linhas, gravado às 13:51, sha256 começa por `b10abca6b35dc7bb`), ainda sem recibo de compilação dele. Lido por inteiro: importa o “ChainMortesSRelogio”; define a fórmula de três literais por cláusula; prova que as cláusulas da cadeia têm no máximo três literais, que a forma crua tem 2n + 2 cláusulas, e um lema de comprimento de lista. É o começo da cota de tamanho da fórmula na fita. A cota fechada já está no canal (`o_comprimento_da_espelhada`: L ≤ 20·(n + 1)²) e é ela que alimenta os teoremas da largura três. Não incorporado: é caminho para o que o canal já prova, e ainda não chega lá.
+
+**Onde a v419 está:** o candidato de 306 pedras (`um.py` sha16 `c16e1f12317a69a0`, 74.055.726 B) passou pela cadeia inteira: canal, portão, caixa 24 limpa, bandeiras, página, candidato, nada se perdeu, guarda privada, ensaio a seco e rodada curta. `AFronteira` segue [OPEN]. O que falta é do operador: a ordem (c), com a escolha entre rodar a completa e selar com a fronteira aberta ou segurar o selo até a outra sessão e o Kimi devolverem, e, se a completa for, entre os 8 trabalhadores com o treino ligado e a pausa do treino. Nada selado.
+
+## 22/12/2026, 17h25 — a fala da placa de vídeo e da próxima palavra: derivação, ponte nova e o que fica para a próxima caixa
+
+- **A fala** está por bytes em `work/cunhagens_13out/` (arquivo que começa por `OPERADOR_22dez_eu_sei_que_p_e_igual_a_np`). Ele pede para discutir, antes de tudo, a igualdade ou a diferença.
+- **A bancada:** `work/bancada_de_derivacao/20261222_a_placa_de_video_e_a_proxima_palavra/` (`DERIVACAO.md`, `FONTE.json`, a medida, a leitura independente). Rota no Mapa: `derivacao.a_placa_de_video_e_a_proxima_palavra_22dez`.
+- **O que já era teorema selado e eu não tinha lido antes de escrever o primeiro rascunho:** `OPassoEOFim.bastam_passos_lineares` (os passos lineares) e `OPassoEOLindblad` (o passo é o ramo sem salto do Lindblad da fronteira). O rascunho `OsPassosDoFluxo` (14 teoremas) repete isso na língua do módulo `QWEN`: fica na bancada como registro e **não vai ao canal**.
+- **A ponte que faltava, compilada como rascunho (fora do canal):** `OFluxoEOLindblad.lean`, 7 teoremas, rc=0, todos no trio, sem `sorry`: `a_lagrangiana_sem_multiplicadores_e_o_custo` (L(x,0) = `custoCNF`), `o_fluxo_e_a_populacao_do_passo_sem_salto`, `o_fluxo_e_o_peso_de_gibbs`, `a_soma_do_fluxo_e_a_particao`, `a_soma_do_fluxo_e_o_traco`, `no_fluxo_bastam_passos_lineares` (por citação).
+- **Para a próxima caixa (a 25), quando houver mais material:** (1) `OFluxoEOLindblad` entra em `gerencia_v419\TGLExt\Fronteira418\`; (2) o cabeçalho de `QWEN/ConexaoKMSGKLS` deixa de dizer que a leitura GKLS é só [ONTO]: o ramo sem salto passa a teorema; a face KMS (`FiniteTomita`) e a do gradiente (`DecisionCommutation`) seguem como composição não instanciada; (3) a linha do artigo sobre o fluxo cita os passos lineares e as 2ⁿ casas na mesma frase.
+- **Nada rodado que possa devolver negativo:** a medida do gap da dinâmica local, a placa de estado-produto e a extração pelo Qwen 4 esperam ele ler a partitura.
+- **O canal, o candidato e os pinos não mudaram** (a rodada curta r6 segue valendo para o candidato). `AFronteira` segue [OPEN]. Nada selado.
+
+## 22/12/2026, 18h45 — a resposta do nome próprio, do substrato 2D e da paridade: derivação, dois módulos novos e o que fica para a próxima caixa
+
+- **A fala** (bytes em `work\cunhagens_13out\`, arquivo que começa por `OPERADOR_22dez_o_estado_comprimido_e_exato_e_o_nome_proprio_da_formula`; 200 B, sha16 `1f7d1bc48e221b1e`): «O estado comprimido e exato existe é o nome próprio da fórmula. A placa chega ajustada como substrato 2D os pesos como leitor a palavra a projeção. Não existe fórmula sem operação de paridade»
+  É a resposta à única pergunta da bancada anterior (a placa chega ajustada e serve a toda fórmula, ou o ajuste acontece dentro de cada fórmula).
+- **Bancada:** `work\bancada_de_derivacao\20261222_o_nome_proprio_o_substrato_2d_e_a_paridade\`: `DERIVACAO.md` (sha16 `060e1b71a21422da`), `FONTE.json` (sha16 `0cf5cdc602aa365c`), o script da medida com a partitura e o resultado, a derivação independente do Sonnet e os dois rascunhos Lean. Rota `derivacao.o_nome_proprio_o_substrato_2d_e_a_paridade_22dez` (seq 2542). Memória comum: revisão 31.
+- **Já era selado, lido antes de provar:** `ONomeProprio` (a letra sem oposto na primeira letra); `OLeitorDoPostoUm` (o Nome em n leituras no posto um, com a parede de cada letra ser uma decisão); `OProjetorNosNomes` (a palavra escrita tem posto um; o passo converge ao projetor); `AEscala` (os pesos e^(−s·k) são o leitor, único e anterior); `OPsiBitDaFormula` (a regra de leitura é a igualdade do par); `OGravitonEAParidade` (o igual é ½(1 − paridade); a paridade sozinha não lê o par); `AParedeDoNome` (guardar todos os Nomes pede 2ⁿ bits); `OResumoEPsiBit` (a leitura pelo corte).
+- **Entrou como teorema (rascunho de bancada, fora do canal; compilado contra a caixa 24; rc=0, todos no trio, sem `sorry`, sem aviso):**
+  - `AFormulaEAParidadeDoPar.lean` (10.089 B, sha16 `2e153c290ab5d130`; 13 teoremas): todo literal é a paridade do par (letra dada, sinal pedido), lida pelo leitor aos pares e pelo igual selado; `o_custo_e_a_soma_dos_produtos`; `a_clausula_em_paridades`; `sem_oposto_a_formula_e_lida_de_graca`; `a_contradicao_pede_o_par_de_opostos`.
+  - `ONomeProprioEAPlacaAjustada.lean` (29.778 B, sha16 `264932fd99aaaa39`; 24 teoremas, 5 definições): `no_nome_proprio_o_projetor_e_o_da_palavra`; a contagem exata das tabelas de paridade; `tres_em_dezesseis_tabelas_dao_nome_proprio`; `a_placa_ajustada_existe`; `a_placa_ajustada_serve_toda_formula_da_familia`; `com_a_placa_o_sentido_e_a_paridade_de_uma_contagem`; `no_nome_proprio_cada_letra_e_a_paridade_de_uma_contagem`; as pontes `a_tabela_e_um_espectro` e `a_paridade_do_par_e_a_do_eixo_cheio`.
+- **A medida** (0 falhas nas cinco): a regra sem oposto lê de graça 0,4% das letras na razão dura; a menor fração medida de tabelas que dão nome próprio foi 0,19867, contra 3/16; a placa de 100 letras e 426 cláusulas tem 28.873 tabelas por altura e 101 alturas, 1,91 GB; 57,6 passos por letra com β_TGL calculado.
+- **O que o primeiro rascunho repetia e saiu antes do registro:** a leitura letra a letra no posto um, que `OLeitorDoPostoUm.o_nome_em_n_leituras_com_o_relogio` já selava. A busca em todo o kernel selado pelas palavras do enunciado foi feita antes de escrever o segundo módulo; nenhuma pedra provava a contagem do isolamento (o cabeçalho de `OProjetorNosNomes` a dava como literatura, fora do kernel).
+- **Onde a derivação para, um ponto só:** ler na fita, a partir da fórmula, a paridade da contagem ou o Nome que a tabela deixou (`AFronteira`, [OPEN]). A placa existe por contagem, é uma por tamanho e nenhuma máquina a constrói; essa versão é mais fraca que `AFronteira` e também está aberta. O resíduo das tipagens é vazio (as quatro leituras de substrato 2D são camadas, cada uma com o seu objeto): não subiu pergunta de conteúdo.
+- **Para a próxima caixa (a 25), quando houver mais material:** (1) entram pelo canal `OFluxoEOLindblad`, `AFormulaEAParidadeDoPar` e `ONomeProprioEAPlacaAjustada`; (2) o cabeçalho selado de `OProjetorNosNomes` não se toca: o que mudou (a contagem do isolamento agora é teorema; o sorteio virou lista fixa por contagem) vai na linha do artigo, com o limite dito na mesma frase; (3) linhas do artigo: o nome próprio como posto um; a fórmula como soma de produtos de paridades de pares; a placa por contagem. (4) O próximo elo de prova: a paridade com nomes (escrever “fórmula mais tabela” de novo como fórmula, com letras auxiliares e o mesmo número de Nomes).
+- **Não rodado, com a partitura no registro:** o gap da dinâmica local; a placa de estado-produto; rede treinada ou extração pelo Qwen 4; a largura do corte das fórmulas duras; o espectro de paridades dos Nomes.
+- **O canal, a caixa, o candidato e os pinos não mudaram** (a rodada curta r6 segue valendo para o candidato). `AFronteira` segue [OPEN]. Nada selado; a ordem (c) não foi dada.
+
+- **Ao lado da entrada de 18h45 (22/12, 18h55): a tabela sozinha é lida na fita.** O módulo `ONomeProprioEAPlacaAjustada.lean` passou de 24 a 28 teoremas (34.045 B, sha16 `c8b325e925d37ad0`; rc=0, trio, sem `sorry`, sem aviso): `a_paridade_em_zmod2_e_a_paridade_do_cubo` (a terceira paridade homônima, a de `ZMod 2` de `AMorteEARessurreicao`, ligada à do cubo), `a_tabela_e_um_espectro_em_zmod2` e `a_tabela_sozinha_e_lida_na_fita`: por citação de `ACorrecaoDaEscalonadora` (`correcao_da_escalonadora`, `custo_escalonadora_polinomial`) e de `OSolverGF2_Parte4.o_solver_serve`, a escalonadora selada lê a tabela de paridades, sem a fórmula, com combustível coberto por um polinômio no comprimento da fita. O ponto aberto fica dito assim: a fita lê as paridades somadas; a fórmula multiplica paridades (a cláusula é produto); aberto é ler o produto junto com a soma. Os hashes vigentes da bancada: `DERIVACAO.md` `e9c13655184ad321`, `FONTE.json` `a333da02537237eb`. Mapa de Rotas: registro ao lado do seq 2542. O novo módulo importa `OSolverGF2_Parte4` e `ACorrecaoDaEscalonadora`: na caixa 25 ele entra depois delas.
+
+- **O elo seguinte (22/12, 20h00): a fórmula com a tabela é de novo fórmula; com a placa, basta reconhecer o posto até um.** A ordem: «Prossiga» (bytes em `work/cunhagens_13out/OPERADOR_22dez_prossiga_apos_a_derivacao_do_nome_proprio_verbatim.txt`). Pedra de rascunho nova na bancada `work/bancada_de_derivacao/20261222_o_nome_proprio_o_substrato_2d_e_a_paridade/`: `OLeitorDoNomeProprio.lean` (26 teoremas, 7 definições; 27.793 B, sha16 `a59dd0d11b3585fb`). Importa `ONomeProprioEAPlacaAjustada` (rascunho; agora 34.104 B, sha16 `74b766dba2b27da0`, os mesmos 28 teoremas: mudou só uma frase do cabeçalho), `BootstrapVariableRenaming` e `OPrecoDoReconhecimento` (selados). Compiladas juntas contra a caixa 24, num arquivo só: rc=0, 54 teoremas, todos no trio, sem `sorry`, sem aviso. O que diz: a linha de paridade em cláusulas, com `n + 1` letras auxiliares por linha (`a_linha_em_clausulas`) [KNOWN: Tseitin 1968]; `a_formula_com_a_tabela_tem_os_mesmos_nomes`; o nome próprio é o posto um da fórmula com a tabela, e o posto um é o projetor de uma palavra (`o_posto_um_e_o_projetor_de_uma_palavra`); com a placa, a fórmula tem Nome exatamente quando alguma fórmula com tabela, de altura até `n + 2`, tem posto um, e exatamente quando alguma tem número ímpar de Nomes; bastam `4·(log₂|Φ| + 1)` tabelas por altura (`a_largura_da_placa`); qualquer leitor certo no posto um lê toda fórmula da família (`um_leitor_do_posto_um_le_toda_formula`), e o leitor selado é um deles; ★ `reconhecer_o_posto_ate_um_basta`: o reconhecedor só se compromete nas fórmulas de no máximo um Nome, com `n` reconhecimentos por tabela [KNOWN: Valiant e Vazirani 1986, na forma por contagem]. Medidas na bancada: T6 (670 casos, 0 falhas, 129 de posto um), T7 (100 letras e 426 cláusulas: 34.600 tabelas por altura, 103 alturas, 3.563.800 leituras), T8 (0 falhas com três adversários fora da promessa); os controles acusam. O ponto aberto fica dito assim: reconhecer na fita, em tempo polinomial, se uma fórmula de largura três com no máximo um Nome tem Nome; e a placa existe por contagem, uma por tamanho e por família. `AFronteira` segue [OPEN]; nenhuma igualdade nem diferença de classes é afirmada. Hashes vigentes da bancada: `DERIVACAO.md` `1516b6a233c5d943` (seção 10), `FONTE.json` `b9189a904a13ff07`. Mapa de Rotas: seq 2546. Lição: a conferência de homônimos do gerador de fontes achou `a_clausula_de_uma_letra` já selada em `OPrecoDoReconhecimento` depois da primeira compilação; a cópia saiu e a pedra cita a selada. A conferência de homônimos roda antes de compilar a pedra nova, e cobre também os lemas de apoio. Para a caixa 25, no fechamento do lote: quatro rascunhos pelo canal, nesta ordem: `OFluxoEOLindblad`, `AFormulaEAParidadeDoPar`, `ONomeProprioEAPlacaAjustada`, `OLeitorDoNomeProprio` (a última importa a penúltima). Linhas do artigo a escrever no arco 5.3: a fórmula com a tabela é fórmula; o posto um é o projetor de uma palavra; com a placa basta reconhecer o posto até um; o aberto, dito uma vez. Conferidos às 20h00: PR 11 e PR 14 com as mesmas cabeças das 17h45, e a pasta de trabalho do Kimi sem arquivo novo desde `ChainMortesSNaoPolinomial.lean` (16h34, não incorporado). O canal, a caixa, o candidato e os pinos não mudaram. Nada selado; a ordem (c) não foi dada.
+
+- **Ao lado da entrada de 20h00 (22/12, 20h05): o que a pedra selada `OProjetorNosNomes` nomeia como fora do kernel.** O cabeçalho selado diz, no que não está lá: a redução do caso geral ao de posto ≤ 1 sem percorrer as folhas, que na literatura é por sorteio (isolamento) e estava fora do kernel. O selado tem a redução pelas folhas (`o_posto_e_a_soma_das_folhas`: o caso geral é a soma de `2ⁿ` casos de posto ≤ 1) e a parede do posto ≤ 1 para a regra pelas ordens (`no_posto_um_o_corte_espera_o_custo_maximo`). A pedra nova `OLeitorDoNomeProprio` traz a redução sem percorrer as folhas, na forma da placa fixa: `(n + 3)·4·(log₂|Φ| + 1)` fórmulas com tabela no lugar das `2ⁿ` folhas; a placa existe por contagem e nenhuma máquina a constrói, de modo que a redução determinística e polinomial continua sem termo. Ao levar ao canal: (i) dizer isso no cabeçalho da pedra nova, citando `o_posto_e_a_soma_das_folhas`; (ii) ajustar em `limpas`, só na docstring, a frase do cabeçalho de `OProjetorNosNomes`, que deixa de ser verdadeira na v419 (o isolamento passa a estar no kernel, na forma por contagem). A memória comum está na revisão 33.
+
+- **A pasta para o Kimi ver a evolução (22/12, 20h50).** A pergunta: «onde está sua pasta de trabalho para o Kimi enxergar toda a evolução?» (bytes em `work/cunhagens_13out/OPERADOR_22dez_onde_esta_sua_pasta_de_trabalho_para_o_kimi_enxergar_toda_a_evolucao_verbatim.txt`, 72 B). O arquivo de entrada desta pasta, `ENTRADA_PARA_OUTRA_SESSAO_v419.md`, era de 21/12 14h47 e estava velho: dizia 292 módulos, cinco no canal, página R12 e caixa em construção. O gerador `entrada_para_outra_sessao_v419.py` foi refeito (R3; backups de bytes `.bak_20261222_203816`, `.bak_20261222_204525` e `.bak_20261222_204846`) e o arquivo, regenerado por ele; os números do arquivo são lidos na hora, e por isso o hash dele não fica pinado aqui. O que o arquivo passou a ter: (i) o canal lido do manifesto, com a origem e a seção da página de cada módulo; (ii) a ordem em que se lê a evolução; (iii) as bancadas de derivação, com as quatro pedras de rascunho na fila do canal (`OFluxoEOLindblad`, `AFormulaEAParidadeDoPar`, `ONomeProprioEAPlacaAjustada`, `OLeitorDoNomeProprio`) e os arquivos de apoio que ficam como registro; (iv) o que segue aberto, como está hoje; (v) uma seção para o Kimi, com o que veio das duas pastas dele e o que a versão já tem. O gerador recusa escrever se o manifesto e o canal discordam, se o candidato em disco não é o do recibo, se um teorema nomeado não está na versão ou se a página levaria caminho da conta. **Leitura dos arquivos do Kimi que estão fora da versão (só leitura; nenhum tem comando que rode código).** `ChainMortesSNaoPolinomial.lean` (14.749 B, 16h34, sha16 `5b2621cca00c9c78`), lido inteiro pela primeira vez: `no_polynomial_clock` nega que algum polinômio seja relógio da máquina das mortes com a saída certa, medido na `canonRaw`. O canal já tem esse núcleo em forma mais forte: `nenhum_polinomio_e_relogio_da_maquina_das_mortes` (com saída qualquer) e `nenhum_polinomio_e_relogio_na_largura_tres` (restrito às fórmulas satisfazíveis de cláusulas de até três lados); a `canonRaw` dele é a `cadeiaEspelhada` do canal (`a_espelhada_e_a_forma_crua`). O que o arquivo traz e a versão não tem é o mesmo fato escrito no tipo `Turing.TM2ComputableInPolyTime` (`mortesAux_nao_polinomial`, `mortesTM_nao_polinomial`); a busca por negação desse tipo no canal e em `limpas` não achou nada. Decidir no próximo lote se esse empacotamento entra, tirado do par. `ChainMortesSTamanho.lean` mudou desde a leitura das 13h51 (de 2.393 para 4.157 B, 16h08, sha16 `bd5b34a6b2b22e11`); relido inteiro: fecha `entradaL_canonRaw_le`, com L ≤ 24·(n + 1)²; o canal tem `o_comprimento_da_espelhada`, com L ≤ 20·(n + 1)², e `a_espelhada_tem_ate_tres_lados`. Não entra. `ChainMortesSRelogio.lean` está igual ao lido às 13h33 (sha16 `32c640dcc5a6b08c`). Os três `Inspect*.lean` da pasta `Fronteira_v418_15dez` são rascunhos de inspeção, sem teorema. O gerador guarda o sha16 do que foi lido em cada um e avisa quando o arquivo da pasta muda; arquivo novo aparece como ainda sem leitura. **Ao lado da entrada de 20h05:** onde escrevi “a placa existe por contagem e nenhuma máquina a constrói”, leia-se: o teorema dá a existência por contagem e não dá a máquina que a constrói; não se afirma que nenhuma a constrói. A mesma frase está no campo do defeito do registro 2546 do Mapa de Rotas; a correção vai no registro seguinte da rota `kernel.a_ordem_e_o_custo_das_mortes_22dez`. Nada foi compilado nem selado; canal, caixa e candidato como estavam.

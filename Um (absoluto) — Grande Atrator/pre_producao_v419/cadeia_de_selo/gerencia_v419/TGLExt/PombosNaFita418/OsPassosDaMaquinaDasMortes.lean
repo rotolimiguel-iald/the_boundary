@@ -1,4 +1,4 @@
-import TGLExt.PombosNaFita418.AParedeDaMaquinaDasMortes
+import TGLExt.PombosNaFita418.ACasaForaDoBalde
 import TGLExt.Pareamento418.Pay
 import Mathlib.Algebra.Polynomial.Eval.Degree
 
@@ -249,23 +249,13 @@ theorem o_relogio_e_a_maior_sombra (f : List (List (ℕ × Bool))) :
 
 /-! ## A casa dos pombos, em passos -/
 
-theorem o_buraco_cabe_no_comprimento (b : ℕ) :
-    b ≤ (codificaSoFormula (aEntradaDosPombos b)).length := by
-  rcases Nat.eq_zero_or_pos b with h | h
-  · omega
-  · have hf := (indices (aEntradaDosPombos b)).1
-    have h1 : aLetraDoOutro b 0 0 < (codificaSoFormula (aEntradaDosPombos b)).length :=
-      hf _ (oParCru_na_entrada b 0 0 h h) (aLetraDoOutro b 0 0, false) (by simp [oParCru])
-    have h2 := aLetraDoOutro_ge b 0 0
-    omega
-
 /-- ★★ **OS PASSOS DOS POMBOS.** Na casa dos pombos verdadeira com `b + 1` pombos e `b` buracos, se a
 máquina das mortes escreve a saída em `n` passos, então `b^b ≤ 3 n`. -/
 theorem os_passos_dos_pombos (b : ℕ) (o : Option (List Bool)) (n : ℕ)
     (h : Turing.TM2OutputsInTime mortesTM (codificaSoFormula (aEntradaDosPombos b)) o n) :
     b ^ b ≤ 3 * n :=
   (a_rodada_dos_pombos b).trans
-    (a_rodada_cota_os_passos (aEntradaDosPombos b) b (o_buraco_cabe_no_comprimento b) o n h)
+    (a_rodada_cota_os_passos (aEntradaDosPombos b) b (os_buracos_cabem b) o n h)
 
 /-- ★★ **OS PASSOS PASSAM DE TODA POTÊNCIA.** Para todo expoente `c` há `b` tal que, na casa dos
 pombos com `b + 1` pombos e `b` buracos, a máquina das mortes não escreve a saída em `L^c` passos. -/
@@ -274,7 +264,7 @@ theorem os_passos_passam_de_toda_potencia (c : ℕ) : ∃ b : ℕ, ∀ (o : Opti
     (codificaSoFormula (aEntradaDosPombos b)).length ^ c < n := by
   obtain ⟨b, hb⟩ := a_maior_rodada_nao_e_polinomial (c + 2)
   refine ⟨b, fun o n h => ?_⟩
-  have hk := a_rodada_cota_os_passos (aEntradaDosPombos b) b (o_buraco_cabe_no_comprimento b) o n h
+  have hk := a_rodada_cota_os_passos (aEntradaDosPombos b) b (os_buracos_cabem b) o n h
   have hL2 : 2 ≤ (codificaSoFormula (aEntradaDosPombos b)).length := by
     rw [comprimento_da_entrada]
     omega

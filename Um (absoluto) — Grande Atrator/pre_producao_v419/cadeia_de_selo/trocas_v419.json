@@ -265,6 +265,18 @@
     "rodada"
    ],
    "porque": "a rodada da maquina das mortes (`AMaquinaDasMortesNaFita.rodada`), cuja lista o modulo cota pelos passos da maquina"
+  },
+  "PombosNaFita418.ACasaForaDoBalde": {
+   "palavras": [
+    "rodada"
+   ],
+   "porque": "a rodada da maquina das mortes (`AMaquinaDasMortesNaFita.rodada`), cuja lista o modulo cota pela largura induzida"
+  },
+  "Fronteira418.OCustoEAOrdemDasMortes": {
+   "palavras": [
+    "rodada"
+   ],
+   "porque": "a rodada da maquina das mortes (`AMaquinaDasMortesNaFita.rodada`), cuja lista o modulo leva aos passos da maquina"
   }
  },
  "trocas": {
