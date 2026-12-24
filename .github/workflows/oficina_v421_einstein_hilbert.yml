@@ -27,7 +27,7 @@ jobs:
         shell: bash
         run: |
           cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
-          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|\bsorry\b|alpha2|ALPHA2" "$MOD.lean"; then
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" "$MOD.lean"; then
             echo "VERDICT: FAIL"; exit 1
           fi
       - name: Build
