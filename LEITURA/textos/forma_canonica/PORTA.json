@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/forma_canonica",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-24T14:20:03Z",
+  "gerado_utc": "2026-12-24T14:25:26Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",

@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25601628",
-  "gerado_utc": "2026-12-24T14:20:03Z",
+  "gerado_utc": "2026-12-24T14:25:26Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -280,8 +280,8 @@
       "papel": "resultado selado",
       "descricao": "Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v420.json",
-      "sha256_16": "d45b273785aea330",
-      "bytes": 11613
+      "sha256_16": "4cce875931fbd0dd",
+      "bytes": 11747
     },
     {
       "nome": "PINO_README.json",
