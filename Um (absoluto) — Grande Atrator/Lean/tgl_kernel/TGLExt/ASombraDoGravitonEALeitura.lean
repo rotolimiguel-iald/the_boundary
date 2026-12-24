@@ -102,12 +102,24 @@ theorem o_mapa_de_sombra_le_so_o_traco (γ : Fin 4 → Matrix n n ℂ) (hγ : Cl
     rw [smul_add]
   have hcl : ∑ μ : Fin 4, ∑ ν : Fin 4, ((h μ ν : ℝ) : ℂ) • (γ μ * γ ν + γ ν * γ μ)
       = ((2 : ℂ) * ((tracoEta h : ℝ) : ℂ)) • (1 : Matrix n n ℂ) := by
-    simp_rw [hγ, smul_smul]
-    simp_rw [← Finset.sum_smul]
-    congr 1
-    simp only [tracoEta, Complex.ofReal_sum, Complex.ofReal_mul, Finset.mul_sum]
-    refine Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => ?_
-    ring
+    have e1 : ∀ μ ν : Fin 4, ((h μ ν : ℝ) : ℂ) • (γ μ * γ ν + γ ν * γ μ)
+        = (((h μ ν : ℝ) : ℂ) * (2 * (eta4 μ ν : ℂ))) • (1 : Matrix n n ℂ) := by
+      intro μ ν
+      rw [hγ μ ν, smul_smul]
+    calc ∑ μ : Fin 4, ∑ ν : Fin 4, ((h μ ν : ℝ) : ℂ) • (γ μ * γ ν + γ ν * γ μ)
+        = ∑ μ : Fin 4, ∑ ν : Fin 4,
+            (((h μ ν : ℝ) : ℂ) * (2 * (eta4 μ ν : ℂ))) • (1 : Matrix n n ℂ) :=
+          Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => e1 μ ν
+      _ = (∑ μ : Fin 4, ∑ ν : Fin 4, ((h μ ν : ℝ) : ℂ) * (2 * (eta4 μ ν : ℂ)))
+            • (1 : Matrix n n ℂ) := by
+          rw [Finset.sum_smul]
+          refine Finset.sum_congr rfl fun μ _ => ?_
+          rw [Finset.sum_smul]
+      _ = ((2 : ℂ) * ((tracoEta h : ℝ) : ℂ)) • (1 : Matrix n n ℂ) := by
+          congr 1
+          simp only [tracoEta, Complex.ofReal_sum, Complex.ofReal_mul, Finset.mul_sum]
+          refine Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => ?_
+          ring
   have h2 : (2 : ℂ) • mapaDeSombra γ h = (2 : ℂ) • (((tracoEta h : ℝ) : ℂ) • (1 : Matrix n n ℂ)) := by
     rw [two_smul ℂ (mapaDeSombra γ h), hdois, hcl, smul_smul]
   calc mapaDeSombra γ h = (2⁻¹ : ℂ) • ((2 : ℂ) • mapaDeSombra γ h) := by
@@ -130,13 +142,14 @@ theorem eCross_simetrica : eCrossᵀ = eCross := by
   fin_cases i <;> fin_cases j <;> simp [eCross]
 
 theorem tracoEta_ePlus : tracoEta ePlus = 0 := by
-  norm_num [tracoEta, eta4, ePlus, Fin.sum_univ_four, Matrix.diagonal_apply]
+  simp [tracoEta, eta4, ePlus, Fin.sum_univ_four, Matrix.diagonal_apply]
 
 theorem tracoEta_eCross : tracoEta eCross = 0 := by
-  norm_num [tracoEta, eta4, eCross, Fin.sum_univ_four, Matrix.diagonal_apply]
+  simp [tracoEta, eta4, eCross, Fin.sum_univ_four, Matrix.diagonal_apply]
 
 theorem tracoEta_eta4 : tracoEta eta4 = 4 := by
-  norm_num [tracoEta, eta4, Fin.sum_univ_four, Matrix.diagonal_apply]
+  simp [tracoEta, eta4, Fin.sum_univ_four, Matrix.diagonal_apply]
+  norm_num
 
 /-- ★★ **O GRÁVITON TT NÃO TEM SOMBRA PELO MAPA DO PACOTE.** As duas polarizações de hélice ±2 do
 kernel têm traço zero na métrica; o mapa as leva a `0`. -/
@@ -175,7 +188,7 @@ theorem o_zero_nao_e_clifford [Nonempty n] : ¬ Clifford (fun _ : Fin 4 => (0 : 
   intro hc
   obtain ⟨i⟩ := (inferInstance : Nonempty n)
   have e := congrFun (congrFun (hc 0 0) i) i
-  simp [eta4, Matrix.diagonal_apply] at e
+  simp [eta4] at e
 
 end MapaDoPacote
 
@@ -274,7 +287,7 @@ theorem a_volta_no_par_e_a_identidade :
     ((-1 : Matrix (Fin 2) (Fin 2) ℂ) ⊗ₖ (-1 : Matrix (Fin 2) (Fin 2) ℂ)) = 1 := by
   ext ⟨a, b⟩ ⟨c, d⟩
   by_cases h1 : a = c <;> by_cases h2 : b = d <;>
-    simp [Matrix.kronecker_apply, Matrix.one_apply, h1, h2]
+    simp [Matrix.one_apply, h1, h2]
 
 /-- Na leitura de um psíon a volta de 2π age como `1`. -/
 theorem a_volta_nao_mexe_na_leitura (ρ : Matrix (Fin 2) (Fin 2) ℂ) :
