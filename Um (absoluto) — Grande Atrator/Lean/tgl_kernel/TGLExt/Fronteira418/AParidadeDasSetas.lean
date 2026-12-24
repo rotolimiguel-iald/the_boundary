@@ -52,7 +52,7 @@ theorem o_nome_existe_sse_ha_nomes (φ : CNF n) : SAT φ ↔ 0 < nomes φ := by
   rw [Finset.card_pos]
   constructor
   · rintro ⟨x, hx⟩
-    exact ⟨x, by simp [Finset.mem_filter, ehNome_sse, hx]⟩
+    exact ⟨x, Finset.mem_filter.2 ⟨Finset.mem_univ x, (ehNome_sse φ x).2 hx⟩⟩
   · rintro ⟨x, hx⟩
     exact ⟨x, (ehNome_sse φ x).1 (Finset.mem_filter.1 hx).2⟩
 
