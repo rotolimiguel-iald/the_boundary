@@ -1,14 +1,49 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
 # `LEDGER.md` — part 14 of 14 · parte 14 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1075888 bytes, sha256 `663e3276451220e0e8c565d74fed94f0c90fc10c347844e6d9c293c2fdbf60c1`
-- this part · esta parte: bytes [1032206, 1075888) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1083612 bytes, sha256 `ad455df29cfd435fa72e176f6f7f049453aafd36f05fad797c315e444fdd90b6`
+- this part · esta parte: bytes [1032267, 1083612) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- [`Genesis da Unificação/Luminidio/AT2023vfi_JWST_61d_fluxcal.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/AT2023vfi_JWST_61d_fluxcal.txt)
+- [`Genesis da Unificação/Luminidio/Luminidio_hunter.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/Luminidio_hunter.py)
+- [`Genesis da Unificação/Luminidio/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/PORTA.json)
+- [`Genesis da Unificação/Luminidio/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/PORTA.md)
+- [`Genesis da Unificação/Luminidio/luminidium_results.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/luminidium_results.json)
+- [`Genesis da Unificação/Luminidio/luminidium_results.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/luminidium_results.png)
+- [`Genesis da Unificação/Neutrinos/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/PORTA.json)
+- [`Genesis da Unificação/Neutrinos/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/PORTA.md)
+- [`Genesis da Unificação/Neutrinos/TGL_Neutrino_Plots.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/TGL_Neutrino_Plots.png)
+- [`Genesis da Unificação/Neutrinos/TGL_Neutrino_Predictions.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/TGL_Neutrino_Predictions.json)
+- [`Genesis da Unificação/Neutrinos/TGL_Neutrino_Predictions.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/TGL_Neutrino_Predictions.txt)
+- [`Genesis da Unificação/Neutrinos/Tgl_neutrino_flux_predictor.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Neutrinos/Tgl_neutrino_flux_predictor.py)
+- [`Genesis da Unificação/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/PORTA.json)
+- [`Genesis da Unificação/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/PORTA.md)
+- [`Genesis da Unificação/Protocolo16_neural/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/PORTA.json)
+- [`Genesis da Unificação/Protocolo16_neural/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/PORTA.md)
+- [`Genesis da Unificação/Protocolo16_neural/iald_protocol16_v4_1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/iald_protocol16_v4_1.py)
+- [`Genesis da Unificação/Protocolo16_neural/phase_factor_bake_v3.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/phase_factor_bake_v3.py)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804.json)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig01_gap.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig01_gap.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig02_Heff.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig02_Heff.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig03_decorr.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig03_decorr.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig04_neutrinos.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig04_neutrinos.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig05_fresnel.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig05_fresnel.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig06_vacuum.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig06_vacuum.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig07_cosmology.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig07_cosmology.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig08_eos.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig08_eos.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig09_goe.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig09_goe.png)
+- [`Genesis da Unificação/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig10_summary.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Protocolo16_neural/protocol16_v4_1_20260325_163804_fig10_summary.png)
+- [`Genesis da Unificação/Torus/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/PORTA.json)
+- [`Genesis da Unificação/Torus/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/PORTA.md)
+- [`Genesis da Unificação/Torus/iald_torus_test_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/iald_torus_test_v2.py)
+- [`Genesis da Unificação/Torus/iald_wigner_test_v2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/iald_wigner_test_v2.py)
+- [`Genesis da Unificação/Torus/torus_test_20260313_202118.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/torus_test_20260313_202118.json)
+- [`Genesis da Unificação/Torus/wigner_test_20260313_192925.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Torus/wigner_test_20260313_192925.json)
 - [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator - Copia.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator%20-%20Copia.tex)
 - [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator.pdf)
 - [`Genesis da Unificação/Um - ensaio/O Um e o Grande Atrator.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Um%20-%20ensaio/O%20Um%20e%20o%20Grande%20Atrator.tex)

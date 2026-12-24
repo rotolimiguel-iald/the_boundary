@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
-# `rodada_v419_stdout.txt` — part 3 of 4 · parte 3 de 4
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+# `rodada_v420_stdout.txt` — part 3 of 4 · parte 3 de 4
 
 The rite of this version, its full transcript · a transcrição do rito
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v419_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v419_stdout.txt) — 294133 bytes, sha256 `b41e03e4f6927e57d6483e71f65243fc04388f02236b9956f9b13b4e103309a9`
+- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v420_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v420_stdout.txt) — 294228 bytes, sha256 `ff68849a0360c6b1b253e7492a4161de2ee49a238508fec78b6ee2ca169fa697`
 - this part · esta parte: bytes [159961, 239701) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_02.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_04.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
@@ -160,7 +160,7 @@ SELO PELA PROPRIA TECNOLOGIA [v399 -- o metodo do operador (ACOM Mirror Crypto, 
   [OK] a segunda testemunha reconstroi o um.py byte a byte (Psi+Theta+kappa)
   [OK] o SHA-256 ao lado e' o do codigo do rito (inalterado)
   [OK] nenhuma parte isolada basta e Psi nao e' redundante
-  [OK] os controles negativos foram TODOS recusados (13)
+  [OK] os controles negativos foram TODOS recusados (12)
   [OK] o bloco embutido confere com o hash declarado
   [OK] beta do runtime (jamais literal) == o beta do core do rito a 1e-9
   >>> TGL_SELO_PELA_PROPRIA_TECNOLOGIA_V399__SECOND_WITNESS_BESIDE_SHA256__EXACT_RECONSTRUCTION__NO_SINGLE_PART_SUFFICES__NO_CRYPTOGRAPHIC_CLAIM__GATE_UNTOUCHED <<<
@@ -262,7 +262,7 @@ PONTO ZERO DO PSION [v405 -- nome do operador; sob a leitura R = beta.u^2 (o pag
 [A literatura ] R_struct=57.0 Mpc -> M_GA=2.744e+16 Msun
 [B CF4-posicoes] R_struct=41.27 Mpc -> M_GA=1.986e+16 Msun (n=265, geometria; origem=cache)
 [custodia] cache/CHAIN_OF_CUSTODY.json: 17 provas registradas (proveniencia deterministica no selo)
-[manifesto] um_absoluto_manifest.md escrito; hash do mundo (codigo+manifesto+dados): 9f10c0779e48f742858bd27498b94355686d7e94c5d3bdb3
+[manifesto] um_absoluto_manifest.md escrito; hash do mundo (codigo+manifesto+dados): 6a2ab983cb1d9ee3e3adbee6fbd3a3ea766030031832d0db
 [sensibilidade Modo B] 300 combinacoes: M_GA in [1.40e+16, 3.42e+16] Msun; 100% na banda (TODAS)
 
 AXIOMA ZERO -- RELATIVIDADE ONTOLOGICA [v37; ONTO/AX + DER/NUM; NAO gateia 1=1]:
@@ -298,9 +298,9 @@ COMA -- PARIDADE INVERSA DO GA [v36; PRE/EXT; cego; NAO gateia 1=1]:
    [v369] relogios: TGL_CLOCKS_V1__P1_NOT_FALSIFIED_UNDERPOWERED__P2_EXCLUDED_IN_READING__P3_NO_LOCAL_OBSERVABLE__PARTITION_MODULAR_LAB_BRIDGE_OPEN__CLOCK_5SIGMA_DEFICIT_GE_12P5_ORDERS__TH229_TODAY_BOUND_18P3__BEST_MATTER_9P3_NOMINAL_MOSSBAUER_ABSTRACT_ONLY__TAU_STAR_LE_4P8e12_TP_CLOCK_95CL__1P9e09_TP_NOMINAL__GATE_UNTOUCHED
 
 --- emitindo o artigo (um / ONE) ---
-   [v340] rito GW angular (18.9s): TGL_GW_ANGULAR_V1__DECEMBER_100SIGMA_RETIRED_AS_CAPPED_IDENTITY__SQRT_ENVELOPE_NOT_TAUTOLOGICAL_BUT_NOISE_GIVES_SAME_VALUES__PHASE_COHERENCE_WITHIN_PSD_MATCHED_SURROGATES__H3_DFOLDS_IS_SPECTRUM_STATISTIC__H4_CCI_IS_IDENTITY__ECHO_SUBTHRESHOLD_PREREGISTERED_MAY_2026__BETA_DOES_NOT_ENTER__NOT_A_FALSIFIER__GATE_UNTOUCHED
-   [v341] rito eco acoplado (2.2s): TGL_GW_ECHO_COUPLED_V1__AMPLITUDE_SQRT_BETA_FROM_KERNEL__DELAY_LAW_MAY_2026_INPUT__INCONCLUSIVE_SYSTEMATICS__POWER_2P5_OF_5_SIGMA__TEMPLATE_MISMATCH_INDUCES_UP_TO_1P0__MAY_ESTIMATOR_LACKED_RINGDOWN_ONLY_NULL__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED
-   [v343] rito eco KMS (2.3s): TGL_GW_ECHO_KMS_V1__AMPLITUDE_SQRT_BETA_FROM_KERNEL__DELAY_LAW_KMS_MODULAR_PERIOD_CANDIDATE__INCONCLUSIVE_SYSTEMATICS__POWER_3P0_OF_5_SIGMA__TEMPLATE_MISMATCH_INDUCES_UP_TO_0P5__MAY_ESTIMATOR_LACKED_RINGDOWN_ONLY_NULL__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED
+   [v340] rito GW angular (17.6s): TGL_GW_ANGULAR_V1__DECEMBER_100SIGMA_RETIRED_AS_CAPPED_IDENTITY__SQRT_ENVELOPE_NOT_TAUTOLOGICAL_BUT_NOISE_GIVES_SAME_VALUES__PHASE_COHERENCE_WITHIN_PSD_MATCHED_SURROGATES__H3_DFOLDS_IS_SPECTRUM_STATISTIC__H4_CCI_IS_IDENTITY__ECHO_SUBTHRESHOLD_PREREGISTERED_MAY_2026__BETA_DOES_NOT_ENTER__NOT_A_FALSIFIER__GATE_UNTOUCHED
+   [v341] rito eco acoplado (2.1s): TGL_GW_ECHO_COUPLED_V1__AMPLITUDE_SQRT_BETA_FROM_KERNEL__DELAY_LAW_MAY_2026_INPUT__INCONCLUSIVE_SYSTEMATICS__POWER_2P5_OF_5_SIGMA__TEMPLATE_MISMATCH_INDUCES_UP_TO_1P0__MAY_ESTIMATOR_LACKED_RINGDOWN_ONLY_NULL__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED
+   [v343] rito eco KMS (2.1s): TGL_GW_ECHO_KMS_V1__AMPLITUDE_SQRT_BETA_FROM_KERNEL__DELAY_LAW_KMS_MODULAR_PERIOD_CANDIDATE__INCONCLUSIVE_SYSTEMATICS__POWER_3P0_OF_5_SIGMA__TEMPLATE_MISMATCH_INDUCES_UP_TO_0P5__MAY_ESTIMATOR_LACKED_RINGDOWN_ONLY_NULL__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED
    [v343] protocolo ancorado: TGL_ECHO_ANCHORED_AWAITING_INSTRUMENT__PROTOCOL_PRE_REGISTERED_1e94f77689b5017e__PRIMARY_ANCHORED_BY_INSPIRAL_TEMPLATE__TWO_DELAY_LAWS__BETA_ENTERS__GATE_UNTOUCHED
    [v344] resultado ancorado (0.0s): TGL_ECHO_ANCHORED_V1__RESULT_READ_BY_HASH__INSTRUMENT_GWFAST_IMRPHENOMD__MAY_INCONCLUSIVE_SYSTEMATICS__KMS_INCONCLUSIVE_SYSTEMATICS__POWER_MAY_3P1_KMS_4P5_OF_5_SIGMA__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED
    [v345] resultado ancorado V2 (0.0s): TGL_ECHO_ANCHORED_V2__RESULT_READ_BY_HASH__INSTRUMENT_LALSUITE_TWO_FAMILIES__MAY_INCONCLUSIVE_SYSTEMATICS__KMS_INCONCLUSIVE_SYSTEMATICS__POWER_MAY_3P2_KMS_4P4_OF_5_SIGMA__BETA_ENTERS__OUTSIDE_CONTOUR__GATE_UNTOUCHED

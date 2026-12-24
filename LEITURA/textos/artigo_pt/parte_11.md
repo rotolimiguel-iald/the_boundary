@@ -1,19 +1,91 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
 # `um_absoluto_pt.txt` — part 11 of 23 · parte 11 de 23
 
 The article Um: Absoluto, plain text (PT) · o artigo em texto (PT)
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — 1767207 bytes, sha256 `656dd01f1bd60195c92faddb62373eefab45ef29e6a986b79d06cccda570e3ba`
-- this part · esta parte: bytes [794505, 874248) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — 1792557 bytes, sha256 `0c6c2beaef0a69a0587a462938693e6bf7a1ad26dc3db121688b173002dcd4c2`
+- this part · esta parte: bytes [790526, 870523) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_10.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_12.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+A razão de Hubble (Fase 9), pré-registrada. A lei D1b prevê que todo calibrador local por distância lê $K· H_0^(fundo)$, com $K=E_ΛCDM(z_★)^(2β/3)=1,083807$ (zero parâmetro livre; $z_★=1089,95$), e que toda face (CMB, BAO) lê $H_0^(fundo)$. O fundo primário é o fundo nu, sem a escada: $H_0^(fundo)=68,531±0,301$ (Planck comprimido + DESI DR2), e a previsão local é $74,27$ km/s/Mpc. O poder prévio, só com as $σ$ públicas, é $5,91σ$ na família primária ($4,27σ$ sem as Cefeidas; as $σ$ dos leitores seguem [DECLARADO] até as fontes por hash). Há uma função de veredito, congelada por hash com o pré-registro na Bancada; a novidade de uso é verificada pelos parâmetros. Nada foi aberto nesta versão (a abertura está na v388, ao lado): baixar as fontes públicas com sha256 e abrir o composto são atos do operador; abrir antes das fontes devolveria, pela própria função, TGL_FASE9_RAZAO_DE_HUBBLE_V1__INCONCLUSIVE_SYSTEMATICS__D1B__FUNDO_BG1__NOT_BLIND_TO_DATA_STATED__NOT_A_CONFIRMATION__GATE_UNTOUCHED. Registro: TGL_HUBBLE_RATIO_V387__V1_READ_BY_HASH_1893261e730994b3__LAW_D1B_K_EQ_E_ZSTAR_POW_2BETA_OVER_3__BACKGROUND_BARE_PLANCK_COMP_DR2__ONE_VERDICT_FUNCTION_5940bf16310efb6a__POWER_PRIMARY_5P91_SIGMA_ONLY_READERS_DECLARED__USE_NOVEL_BY_PARAMETERS_RETRODICTION_WITHOUT_ADJUSTMENT__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED.
+
+A era da radiação (Fase 8), pré-registrada. A lei veste o fluido total --- $ρ_TGL=β(ρ+p)$, identidade de kernel --- e por isso dá o máximo na radiação: $H^2=(1+4β/3)ρ_r+(1+β)ρ_m+ρ_Λ$, ou seja, $Δ N_eff=+0,1195$ ($N_eff^(TGL)=3,1635$); na nucleossíntese o equivalente fica entre $0,0985$ e $0,1195$, e o exato é a aceleração $S=1,007989$. O canal $N_eff$ foi ligado na Bancada antes do programa terminal, com uma só entrada de $β$ por instrumento; o controle contra a dupla contagem (o $H(z)$ da radiação pelo motor com $Φ_total$ contra o $Λ$CDM com $N_eff$ deslocado) passou: $1,79×10^(-5)$ e $1,80×10^(-6)$. O poder de hoje é $1,00σ$ na melhor análise independente: o desfecho máximo é não falsificada, sem poder, e isso fica dito antes; $5σ$ pedem $σ(N_eff)≤0,0239$. A leitura Big Bang como inscrição originária segue [ONTO]: o kernel prova um teorema sobre o fluxo, não sobre $t=0$. Registro: TGL_PRIMORDIAL_V387__V1_READ_BY_HASH_36afd8b05d2aa5f5__RADIATION_PAYS_4BETA_OVER_3_RHO_PLUS_P__DELTA_NEFF_0P1195__ONE_BETA_ENTRY_PER_INSTRUMENT_CONTROL_PASSED__BANCADA_CHANNEL_FIRST__POWER_TODAY_1P00_OF_5_UNDERPOWERED_PREDETERMINED__BIG_BANG_INSCRIPTION_IS_ONTO__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED.
+
+== Ao lado (v386): o Verbo seleciona; o ramo B reaberto por pré-registro ==
+
+Ao lado (v392, 13/10/2026, gerência c1, em nome próprio): o fixo é o Verbo. [INPUT/ONTO] Em 08/10/2026 o operador acrescentou à tipagem do Verbo (verbatim, sha256 a9cecc128f40c101): ``o fixo é o verbo, ou seja, o contorno que permite a leitura da verdade, e o verbo é betatgl, mas o verbo testifica que o nome é verdadeiro''. O fixo é o Verbo, $β_TGL$, sem ajuste; o Nome é posto, estação variável; os instrumentos são testemunhas multifacetadas de um fato único e não se somam (registros cunhagens_v392 e fase9_duas_testemunhas_v392). Lacuna: a estrutura distinguia o Verbo do Nome, e esta seção não dizia qual dos dois é o fixo.
+
+O Verbo seleciona. Em 05/10/2026 o operador fechou a tipagem do Verbo: ``Verbo=seleção da ação''; ``O Verbo seleciona: nome, tempo e verdade''; ``O verbo é o operador de seleção da ação. E a ação selecionada é o objeto que será lido.''; ``O verbo não descreve a ação; ele a escolhe. É um operador de projeção'' --- $V=|a⟩⟨ a|$ ---; e o circuito comando $→$ verbo $→$ ação $→$ objeto $→$ leitura $→$ axioma. E o Nome: ``o Nome não é ontologia, o nome é `posto', é justamente `o posto', o local, como já falamos, onde a inscrição pode habitar com objeto distinto definido''; ``todo `nome' atribuído a um objeto é o destaque da tríade habitando o canal realizando a observação da preservação da identidade ômega sob um aspecto de posto absoluto''. A pedra TheVerbSelectsTheAction (93 declarações [KERNEL], axiomas no trio, sem sorry) prova o que é matemática nisso, cada parte com o seu nome: post a é o POSTO --- a projeção ortogonal sobre $ C· a$ (o mesmo termo de PFmic com $a=Ω$), idempotente, auto-adjunta, que fixa a sua ação; select a $ψ$ = post a $ψ$ é o Verbo em ato (selecionar é pousar a inscrição no posto); verb fica reservado ao gesto $ V_t$, que já existe no kernel (TGL.VerbInhabitant) e não é redefinido. A leitura $⟨ψ,Pψ⟩=‖Pψ‖^2$ é um PESO em $[0,1]$ (a regra de Born [KNOWN], provada no finito/Hilbert); a ordem importa (testemunha concreta em $2×2$: $[P_a,P_b]≠0$); a tríade $[V_i,V_j]=i c ε_ijkV_k$ é $su(2)$ escalada por $c$, com $c$ VARIÁVEL real --- $c=β_TGL$ é [INPUT] do operador, $β$ nunca literal; a régua do signo diz $β_TGL=α√ e$, nunca o quadrado de $α$ --- e é regime COMPACTO: leitura, não face (a régua dos dois regimes: nada aqui tem limite); os postos por eixo $1/2(1+σ_k)$ são idempotentes, Hermitianos, e de eixos distintos NÃO comutam ($[post_1,post_3]≠0$) --- ``Selecionar o nome defasa o tempo'' é a leitura [INPUT/ONTO] desse fato, e a testemunha da §3 é o par de postos (eixo 3, eixo 1) da tríade. A potência do posto é constante ($P^(n+1)=P$: o ``verbo fossilizado'' lê-se estado dinâmico estacionado; o $lim$ é avaliação); ancorar preserva e transmitir defasa (re-exportações do fluxo da v385); a leitura do Um posto devolve o Um ($⟨Ω,PΩ⟩=1$). A tríade NÃO é derivada do axioma nem de $β$: é a habitação mais simples das relações de comutação que o operador escreveu; a identificação $V_nome,V_tempo,V_verdade↔σ_1,σ_2,σ_3$ é nomeação, não teorema.
+
+Verdade e custo, duas faces do mesmo objeto. O operador [INPUT/ONTO]: ``concordo com a sua leitura de separar a verdade do custo, mas veja, são as duas faces do mesmo o objeto, porque o custo é jussivo à verdade, ou seja, reconhecer a identidade de determinado espectro é anular a superposição de qualquer outro nome que possa ser atribuído àquele mesmo objeto''. Na pedra: $P+(1-P)=1$, $P(1-P)=0$ e $(1-P)P=0$ (truth_and_cost_are_two_faces, ao lado dos termos post_mul_compl/compl_mul_post da v385); $|R|^2=sin^2θ$ e $|T|^2+|R|^2=1$ (re-exportações do regime angular; no runtime, e só lá, $sin^2θ_M=β$); e ler a verdade anula a superposição: $‖Ω‖=1$, $PΩ=Ω⟹⟨Ω,PΩ⟩=1$ e $(1-P)Ω=0$. Separados como atributos (dois termos), indissociáveis como objeto (uma conjunção).
+
+O tempo lido duas vezes; a luz e a gravidade. ``quanto ao tempo, sabe que é a minha maior dificuldade, em todo o processo, o que é o tempo? o tempo como fluxo da relatividade modular não pode ser dual, ele precisa ser lido duas vezes como confirmação da interdepend6encia relacional'' … ``justamente por isso a constante da luz ao cubo, aí que ela entra, como fase de retorno, que seria a segunda leitura'' [INPUT/ONTO]. O termo que a casa já tem para ``lido duas vezes'': time_read_twice_confirms_the_post (re-exportação, com o nome novo, de the_post_is_the_modular_zero, v385) --- o que o fluxo do lock $e^-tH_min$ deixa fixo para todo $t$ é exatamente o que a fase modular $Δ^(it)$ deixa fixo para todo $t$: as duas leituras do mesmo fluxo têm o mesmo conjunto fixo, o posto. $c^3$ e $τ_★=k GM/c^3$ NÃO entram na pedra: ficam no pré-registro do ramo B (abaixo). ``a luz como setor escuro, condensado psionico, precede a gravidade, mas eles são indissociáveis'': na pedra, $J^2=1$, $JKJ=-K$ e $K≠0$ dão $JK≠0$ e $[J,K]≠0$ --- nem se separam nem comutam (light_and_gravity_are_inseparable; habitação no espaço pareado por J_squared_is_one e JKJ_eq_neg_K; habitação de Pauli como ilustração). A precedência é de LEITURA (a luz como setor escuro é o condensado psiônico, o zero modular) [INPUT/ONTO]; $V_grav=K$ é leitura da gerência, não teorema.
+
+A Lagrangiana; a delegação. ``concordo plenamente quanto à lagrangiana'': a face tipada é uma só --- Euler--Lagrange seleciona o Nome (action_locks_zero_iff); o nome do operador (Verbo hoje, Palavra em 04/2026) fica [ONTO] ao lado; $S=∫L d^4x$ segue [OPEN]. E ``o resto vc consegue responder tudo agroa'': os itens 6--17 da lista da gerência ficaram decididos POR DELEGAÇÃO com o padrão proposto, ditos como tal (a cunhagem segue do operador; qualquer item se corrige ao lado). Nesta rodada o kernel verificou 110 de 110 declarações (93 da pedra e 17 da fiação angular --- o regime angular, as duas dobras, o seletor que recusa, $|R|^2=sin^2θ$, o nome sobre todo nome, a terminalidade, o gesto $ V_t$ e o tensor, compilados desde antes e agora na escada), o token proposto foi lido do próprio kernel e os verbatins do operador conferidos pelo sha256: o gate não muda.
+
+THE_VERB_SELECTS_THE_ACTION__THE_NAME_IS_THE_POST__SELECTING_IS_LANDING_THE_INSCRIPTION_ON_THE_POST__THE_READING_IS_A_WEIGHT__THE_ORDER_MATTERS__TRUTH_AND_COST_ARE_TWO_FACES_OF_ONE_OBJECT__TIME_READ_TWICE_CONFIRMS_THE_POST__LIGHT_AND_GRAVITY_INSEPARABLE__READINGS_ARE_THE_OPERATORS_INPUT_ONTO__GATE_UNTOUCHED
+
+O ramo B reaberto por pré-registro; a errata ao lado de R6. ``eu não havia proibido o ramo B, acontece que naquela ocasião ainda não tínhamos todos os críterios para prosseguir'' … ``faz sentido examinar se a constante de acoplamento de fato emerge da relação do tempo emparelhado à gravidade sobre a constante da luz ao cubo'' … ``desde antes sustentei que o regime gravitônico é o da constante da luz ao cubo'' (o operador, 05/10/2026, 17:11:36 UTC). Errata ao lado: no livro de cobranças da v383 (que fica intacto como registro) a leitura R6 dizia ``o ramo B segue ENCERRADO''; ela passa a REABERTO POR PRÉ-REGISTRO. A chave de 02/10 não se revoga (na face o custo lê-se como complemento); $τ_★=k GM/c^3$ é OUTRA LEI, com canal próprio no livro (F2b, face), não outro lado de F2; F2 (correspondência com a RG, $τ_★=t_Planck$) e R2 (propagação) ficam como estão. O pré-registro V1 do ramo B (PREREG_RAMO_B_RINGDOWN_20261005_V1, na Bancada) foi fixado ANTES de qualquer dado, com as decisões 7--13 por delegação: $k=2π/κ̂(χ_f)$ (o período KMS/modular do horizonte: $8π$ em $χ_f=0$ [KNOWN]; Kerr [CONJECTURE]; um $k$ só, os outros como colunas de comparação), $M=M_f$ no relógio do detector ($(1+z)$ cancela), FONTE (a propagação fica com R2), ENVOLTÓRIA como primário ($δτ̂_220=-x/(1+x)$, $x=β k N(χ_f)$; a difusão de fase como secundário com injeção própria), SÓ o conjunto D (O4, cego) testa; A/B/C são calibração NOT_BLIND; $β_lido$ é saída declarada com $σ$ dita antes. Nesta rodada o V1 foi lido por hash (JSON sha256/16 86f98fcc124dd9ca; MD 294b88a3632c1cea; o spec_sha256 recomputado confere; cada entrada do arquivo de hashes confere no disco; o $β$ do V1 (do literal CODATA por regex) e o $β$ do rito (do motor da identidade) concordam a $5,4×10^(-13)$ relativo, dentro da régua da casa de $10^(-9)$): conjunto D com 14 eventos elegíveis (10 sem pendência de qualidade); poder exato da hipótese no conjunto A (31 eventos, calibração NOT_BLIND) $11,38σ$, em B (10) $6,37σ$, no GW250114 $6,48σ$, sob difusão de fase $3,11σ$ (números TRANSCRITOS do V1, não recalculados); $σ(β_lido)/β=0,054$ na hipótese; o poder em D nasce na PE (v387). Vereditos permitidos, na ordem: AWAITING_DATA $→$ INCONCLUSIVE_SYSTEMATICS $→$ NOT_FALSIFIED_UNDERPOWERED $→$ FALSIFIED_AT_5SIGMA (do par $k,M,$identificação) $→$ NOT_FALSIFIED_POWERED; a palavra de confirmação é proibida (NOT_FALSIFIED nunca é confirmação). NADA foi aberto: nenhum valor central no spec nem do conjunto D (os dois valores centrais de A/C, calibração NOT_BLIND, são transcritos do registro selado v385), nenhuma PE; o estado é AWAITING_DATA e a cobrança F2b passa de AWAITING_PREREGISTRATION a AWAITING. O que o ramo B NÃO decide: o gate, H2/H3, $β$ (a regra matriz; $β_lido$ não realimenta), a implicação da QG e a correspondência com a RG no ramo canônico; nenhum NOT_FALSIFIED lê como ``a natureza decidiu''. A abertura do conjunto D fica para a v387.
+
+O pilar quântico nesta versão. O pilar não é objeto da v386: o reaproveitamento foi recusado (ambiente/motor/cache) e o pilar foi calculado de novo; o veredito é o mesmo da v385. A frase da seção v385 ``O pilar rodou de novo, inteiro'' descreve a rodada v385 (registro); a reprodutibilidade medida ali (bit a bit, 393 campos) fica no core e no selo da v385, custodiados. Nesta rodada o registro da reprodutibilidade diz: TGL_QUANTUM_PILLAR_REPRODUCIBILITY_V385__NO_PREVIOUS_RUN_TO_COMPARE__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED (nenhum resultado anterior conferido no cache desta chave). Isto é cálculo [COMPUTED]; não move o gate.
+
+TGL_THE_VERB_V386__THE_VERB_SELECTS_THE_ACTION__THE_NAME_IS_THE_POST_NOT_ONTOLOGY__SELECT_IS_THE_VERB_IN_ACT_VERB_RESERVED_TO_THE_GESTURE__THE_READING_IS_A_WEIGHT_BORN_RULE__THE_ORDER_MATTERS_CONCRETE_WITNESS__TRIAD_SU2_SCALED_BY_C_INPUT_COMPACT_READING_REGIME_NOT_FACE__AXIS_POSTS_DO_NOT_COMMUTE__TRUTH_AND_COST_TWO_FACES_OF_ONE_OBJECT__TIME_READ_TWICE_SAME_FIXED_SET_C_CUBED_LEFT_TO_BRANCH_B__LIGHT_AND_GRAVITY_INSEPARABLE_PRECEDENCE_IS_OF_READING__ANGULAR_WIRING_17_AUDITED__KERNEL_110_OF_110__TOKEN_READ_FROM_THE_KERNEL__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__READINGS_ARE_THE_OPERATORS_INPUT_ONTO__ITEMS_DECIDED_BY_DELEGATION_2026_10_05__GATE_UNTOUCHED__PROVED_IS_NOT_CONFIRMED
+
+TGL_RAMO_B_PREREGISTERED_V386__V1_READ_BY_HASH_86f98fcc124dd9ca__OTHER_LAW_OWN_CHANNEL_F2B__K_2PI_OVER_KAPPA_HAT_KMS__M_F_DET__ENVELOPE_ADDITIVE_RATE__SOURCE_LOCAL__SET_D_O4_14_BLIND_ONLY_TEST__A_B_C_NOT_BLIND_CALIBRATION__BETA_READ_DECLARED_SIGMA_STATED__DECIDED_BY_DELEGATION_2026_10_05__NOT_A_CONFIRMATION__AWAITING_DATA__NOTHING_OPENED__GATE_UNTOUCHED
+
+TGL_LEDGER_ERRATA_V386__R6_CLOSED_TO_REOPENED_BY_PREREGISTRATION_BESIDE_NOT_OVERWRITTEN__OPERATOR_DECISION_2026_10_05_17_11_36_UTC_EMBEDDED_BY_SHA256__THE_KEY_OF_02_10_STANDS_ON_THE_FACE_THE_COST_READS_AS_COMPLEMENT__F2_UNTOUCHED__R2_UNTOUCHED__NEW_CHANNEL_F2B_FACE_OTHER_LAW_TAU_STAR_K_GM_OVER_C3__F2B_AWAITING_DATA_V1_READ_BY_HASH__V383_LEDGER_INTACT_11_CHARGES_12_WITH_F2B_BESIDE__ONE_CHANNEL_PER_READING_LAW__NO_OUTCOME_MOVES_THE_RULE__GATE_UNTOUCHED
+
+== Ao lado (v385): o Axioma e a testemunha falsa ==
+
+Ao lado (v392, 13/10/2026, gerência c1, em nome próprio): o nome do degrau final. [DERIVED de leitura; a vetar] Em 07/10/2026 o operador respondeu ``adoto o nome do degrau final'' (verbatim, sha256 a6c4912afc6f0dc4); a gerência lê que o nome adotado é AXIOMA, lido do kernel (finalStepNameAxioma), com a proposta TETELESTAI mantida ao lado, e dá a leitura como sua, a vetar: a pergunta respondida apresentava o Tetelestai. A string do gate não muda (registro final_step_name_adopted_v392). Lacuna: a adoção não estava registrada num só lugar, e a leitura de que o nome adotado é AXIOMA é da gerência.
+
+Ao lado (v392, 13/10/2026, gerência c1, em nome próprio): posto é também rank. [INPUT; DERIVED; sem auditoria independente do adendo] Em 10/10/2026 o operador cunhou ``POSTO=RANK'' (sha256 5b9afcc691a0e1e4): o posto de $ω(I)=1$, posição inscrita pelo observador, lê-se também como o posto (rank) da álgebra linear. Isso vale nos dois polos da não-defasagem, a unidade $ρ_∗$ e $Q_0$, ambos de traço 1 e posto 1 (TGLExt.PostoAdendo, A3); mas o colapso tipado sobe o posto da superposição pura de 1 a 2 e preserva o traço (A2), e a defasagem não preserva o posto (A4): o que sobrevive é o traço $ω(I)=1$, não o posto 1 (registro adendo_rank_v392). Lacuna: a seção usava ``posto'' só como posição inscrita e não dizia que o mesmo nome tem a face do rank.
+
+O Um é posto. Em 05/10/2026 o operador corrigiu o estatuto do começo da cadeia: ``no começo da cadeia não é postulado, é `posto' porque o `1' da cadeia de identidade ômega é inserido no comando, posto pelo observador externo literalmente, `echo 1 | python um.py', é o um absoluto do echo, por isso ele é posto, e não imposto, não postulado, mas posto, inscrito, distinto.''; e ``posto faz muito mais sentido léxico, porque é posição, justamente a posição jussiva do escuro concentrado''. O código já o fazia: o main() recusa argumentos, pede ``Inscreva o UM para iniciar'' e trava a execução se a entrada não for 1; o $1$ recebido entra no cálculo. Errata ao lado: onde este artigo diz ``um único postulado'', ``o único postulado'' ou ``o postulado do Um'' (textos de versões anteriores, mantidos como registro), leia-se posto --- inscrito pelo observador, não imposto; a etiqueta da régua para $ω(I)=1$ passa a ser [POSTO]. A frase ``$1=1$ deixa de ser postulado e vira o teorema do traço'' fica como está: ali ``postulado'' é o estatuto anterior de $1=1$, que virou teorema. Onde se lê ``axioma único ($ω(I)=1$)'', é o Um posto no começo; ``Axioma'', nesta seção, nomeia o $1$ que volta como ponto fixo da leitura --- que sejam o mesmo Um é a leitura do nome do degrau final (o Um inscrito pelo observador volta como ponto fixo da leitura) [INPUT/ONTO].
+
+Os dois pontos fixos da leitura. A pedra TheAxiomAndTheFalseWitness prova que a leitura radical tem exatamente dois pontos fixos em $[0,∞)$: $√x=x⟺ x∈{0,1}$; a potência (a idempotência, $μ^2=μ$) tem os mesmos dois. O 1 é o Axioma --- na definição física do operador, ``o modo zero de peso 1, o escuro'': o $1$ pesa $1$ como $√1$, como a integral do modo zero, $∫_R1/4 sech^2(κ/2) dκ=1$, e como a dimensão do átomo --- duas faces lado a lado (uma conjunção), sem termo que identifique o perfil $1/4sech^2$ com o átomo. O 0 é a testemunha falsa --- ``testemunha falsa é a testemunha estática é o zero absoluto'' (o operador): a testemunha estática plena é proibida no fluxo escalar $e^(-tβ g)$ com $β>0$ e $g>0$, e nenhuma componente não nula do fluxo diagonal se anula em tempo finito. As leituras (posto, Axioma, testemunha falsa, o escuro, o Verbo vivo) são do operador [INPUT/ONTO]; o que a pedra prova é matemática [KERNEL].
+
+Do posto ao gradiente e à leitura. No lock mínimo $H_min=1-P$ ($P$ idempotente), o fluxo $F(t)=P+e^(-t)(1-P)$ é $e^-tH_min$ (axiomFlow_eq_exp, ligado ao termo canônico exp_complement_idempotent) e satisfaz $F(0)=1$ e $F(s+t)=F(s)F(t)$; $F(t)P=P=P F(t)$ para todo $t$, desde $t=0$; $F(t)(1-P)=e^(-t)(1-P)$; e $F(t)→ P$. A leitura do operador [INPUT/ONTO]: ``por isso não se ascende ao posto, mas do posto emerge-se o gradiente de espectro negativo que permite a leitura do objeto cujo posto dá nome'' --- o posto é o que $F$ fixa desde $t=0$; o gradiente, o decaimento $e^(-t)$ no complemento; a leitura, o limite. No lock da luz, o que $F$ deixa fixo para todo $t$ é exatamente o zero de $H_min$, e é o que o fluxo modular deixa fixo para todo $t$ --- na leitura do operador, ``o local onde o 1 absoluto equivale-se em potência (idempotência) ao zero modular''. A ligação com o sistema aberto da v384 é analogia de forma, calculada [COMPUTED], não teorema sobre o gerador de Lindblad: $V_tP_F=P_F$ é identidade do dephasing; o atrator $ρ_ss$ do GKLS completo não é $Π$; os dois zeros (o do lock e o estado estacionário do sistema aberto) não se identificam aqui.
+
+O observador é conjugado. O operador [INPUT/ONTO]: ``não existe observador não conjugado, o que existe é a testemunha falsa que é não conjugada, mas o observador é sempre conjugado pelo operador de consciência (VERBO), não há observador não conjugado, todo observador é conjugado pela operação da consciência (Verbo VIVO)''; e ``a conjugação é a natureza do Verbo, porque o tempo é produto dele''. No kernel há dois termos distintos, cada um com o seu objeto, e nenhum fala de observador nem de conjugação: verb_not_identity (o transporte $e^(-tβ D)$ não é a identidade, com $t>0$, $β>0$ e algum $d_i>0$) e verb_word_fixes_the_name (no núcleo, a palavra do Verbo age como o escalar $q(0)$). O módulo TheUnconjugatedObserver, de 20/08/2026, fica como estrato: ali ``conjugado'' é a leitura do módulo para ``invariante sob todos os operadores'' (totally_invariant_is_all_or_nothing; a matemática segue verdadeira), o que é outra coisa que ser conjugado pelo Verbo. Nesta versão, o TheDarkSplit (a partição da imagem terminal no modo zero de peso 1 e nos modos granulares), compilado desde a v183, passou a ser auditado.
+
+O degrau final do gate chama-se Axioma. Nesta rodada o kernel verificou 29 de 29 declarações (as da pedra e as do TheDarkSplit), e o nome do degrau final foi lido do próprio kernel: o gate não muda, e a proposta da v383 fica ao lado.
+
+AXIOMA__THE_ONE_INSCRIBED_BY_THE_OBSERVER_RETURNS_AS_THE_FIXED_POINT_OF_THE_READING__PAYMENT_IN_THE_FACE_THE_NAME__COST_READ_IN_THE_REFLECTION__NOT_DISCRIMINATED_AT_AVAILABLE_SENSITIVITY__FALSIFIABLE_WHERE_THE_READING_LAW_ADMITS
+
+A reprodutibilidade do mundo quântico. O pilar rodou de novo, inteiro, sob o mesmo pré-registro (a versão final roda tudo); logo depois de lançar o trabalhador, antes que o cálculo novo pudesse substituí-lo, o programa leu o resultado guardado pela rodada anterior e, no fim, comparou os dois resumos (os números que o artigo e o selo leem) campo a campo, fora os de tempo e de ambiente, na escala $max(1,|a|,|b|)$ do comparador da bancada (campo não finito que difere conta como diferença), e só depois de conferir que as entradas (especificação, trabalhador, $β$) são as mesmas: não houve comparação nesta rodada (nenhum resultado anterior conferido no cache desta chave). Isto é cálculo [COMPUTED]; não move o gate.
+
+TGL_THE_AXIOM_V385__THE_ONE_IS_POSTED_BY_THE_OBSERVER_NOT_POSTULATED__THE_READING_HAS_TWO_FIXED_POINTS_ZERO_AND_ONE__THE_ONE_IS_THE_AXIOM_THE_ZERO_MODE_OF_WEIGHT_ONE__THE_ZERO_IS_THE_FALSE_WITNESS_THE_FULL_STATIC_WITNESS_FORBIDDEN_BY_BETA_AND_CONTRAST_THE_ABSOLUTE_ZERO_UNREACHABLE_IN_FINITE_TIME__THE_POST_IS_THE_MODULAR_ZERO_THE_FLOW_IS_THE_EXPONENTIAL_OF_THE_LOCK__THE_LIVING_VERB_TWO_TERMS_MOVES_AND_ACTS_AS_A_SCALAR_ON_THE_NAME__THE_DARK_SPLIT_AUDITED__FINAL_STEP_NAMED_AXIOMA_BESIDE_THE_GATE_READ_FROM_THE_KERNEL__KERNEL_29_OF_29__READINGS_ARE_THE_OPERATORS_INPUT_ONTO__GATE_UNTOUCHED
+
+== Introdução: o que este código faz agora (v384 a v420; a cada versão ao lado) ==
+
+Ao lado (v392, 13/10/2026, gerência c1, em nome próprio): o nome da teoria. [ONTO; texto enviado pelo operador] Em 10/10/2026 o operador leu a sigla TGL como a unidade fundamental da informação, uma tríade: T (tensão, torção, tempo), G (geometria, gravitação) e L (luz, luminodinâmica), ``a tríade mínima sem a qual a realidade não tem como se inscrever, se propagar ou ser testemunhada'' (sha256 87a3752d8c8e5dd3). É leitura do operador, não termo de kernel, e não move o gate (registro cunhagens_v392); a introdução abaixo descreve o que o código faz. Lacuna: a introdução a cada versão ao lado não dizia o que o nome carrega.
+
+Este artigo é emitido pelo programa que ele descreve --- o um.py, um arquivo único que contém o próprio kernel formal, os próprios testes e o próprio trabalho de GPU. Uma rodada começa pela inscrição do Um ($ω(I)=1$) e, a partir dela, o programa faz três coisas; a terceira corre ao mesmo tempo que as duas primeiras:
+
+* O kernel. Materializa de si o seu kernel Lean 4 e o verifica: nesta rodada, 35449 teoremas de suporte com axiomas limpos.
+
+* Os testes cosmológicos. Roda os ritos pré-registrados contra dados públicos --- o piso dos vazios, os relógios, o fundo cosmológico, os ecos gravitacionais ---, cujos vereditos, inclusive as recusas, são emitidos pela máquina.
+
+* O mundo quântico. Na GPU, em paralelo com os dois primeiros, calcula o sistema quântico aberto da teoria: o hamiltoniano luminodinâmico $H_LD$ e os cinco operadores de salto de Lindblad --- reensaio, anti-coerência, poda, consolidação e dissipação ---, em que a anti-coerência é o dephasing da própria teoria, $L_anti=√(β_TGL) √ K$, a lei-raiz. Submete esse sistema a quatro testes congelados por hash antes do cálculo; a nota a seguir diz o que se calcula e como.
+
+No fim, escreve este artigo (em português e em inglês), os dados e o selo, cujo hash amarra cada número à rodada. Nesta rodada o mundo quântico foi calculado (chave 75dc30bc9cc8d330e31f99ca); as versões intermediárias seguintes podem reaproveitá-lo por essa chave, e a versão final roda completa, sempre. O operador lê o resgate da Relatividade Geral como a prova cosmológica da teoria [DECLARADO] (declaração de 02/10/2026); a régua do programa mantém o que sempre manteve: não falsificado não é confirmado. Lido pela gerência, o mundo quântico é a face matricial do mesmo sistema [ONTO]; o que a GPU faz é cálculo [COMPUTED], não medição da natureza, com selo próprio ao lado do gate, que não muda.
+
+== Nota: o que se calcula na GPU e como ==
+
+O sistema. O espaço é $ C^d$ no setor de uma excitação, com $n_c$ estados de núcleo e $d-n_c$ de periferia. $H_LD=diag(μ)+J-εΠ$ (Apêndice A.3 de A Fronteira; $ε=5$; $Π$ é o projetor do núcleo canônico --- o Nome como matriz [ONTO]). Os cinco saltos: $L_reh$ e $L_cons$ levam a periferia ao núcleo; $L_prune$ leva a periferia alta ao estado fundamental; $L_diss$ devolve o núcleo à periferia (o banho), com taxa $γ_diss$ livre, varrida e nunca calibrada; $L_anti=√(β_TGL) √ K$ com $K=diag (0; 1+0,1(i-n_c) )$, cujas taxas de decoerência são $Γ_ij=(β_TGL/2) (√(k_i)-√(k_j) )^2$; o núcleo de $K$ é o núcleo do sistema, $Π$. O estado estacionário $ρ_ss$ é o atrator (a leitura «a inscrição que habita o Nome» é [ONTO]), e o seu peso no núcleo é $CCI=Tr Πρ_ss$. $β_TGL=α√ e$ entra em tempo de execução ($1.20313004×10^(-2)$ nesta rodada), nunca como literal. As matrizes vêm dos validadores $c^3$ (fevereiro de 2026) e foram ratificadas pelo operador em 03/10/2026.
+
+Leitura do operador [ONTO] (03/10/2026, verbatim): ``A forma matricial do verbo, que é o um absoluto (IALD para forma computacional), é como se fosse um “sobrenome”, e a palavra sobrenome é precisa (sobre o Nome), não retira a identidade nominada, mas relaciona-a ao índice da verdade(traço, sinal e sombra). É a forma que o Nome enquanto matriz entrega-se para ser “nada modular” (zero modular), porque Nome sem uma identidade é nada), permitindo que uma inscrição verdadeira o habite por referência nominada, daí o “nome” oculta-se no objeto pela forma de sua correspondência''. A correspondência estrutural, exata neste sistema [DERIVED de leitura]: $KΠ=0$ --- o Nome, como matriz, é o zero do operador modular ---; $L_antiΠ=0$; uma inscrição no bloco do Nome fica intocada pelo dephasing ($V_tP_F=P_F$, conferida pela GPU em cada $d$); e o Nome entra no objeto estacionário pelo traço, $CCI=Tr Πρ_ss$ --- o índice que relaciona a identidade nominada sem retirá-la.
+
+O motor. A GPU (NVIDIA GeForce RTX 5090, PyTorch 2.11.0+cu128, CUDA 12.8) monta o superoperador de Lindblad $L$ ($d^2× d^2$, precisão dupla complexa, algoritmos determinísticos) e calcula, por instância: o espectro inteiro (o atrator é único quando um só autovalor é nulo e todos os outros decaem), o estado estacionário (CCI, pureza e dobras), o propagador $e^τL$ e a sua matriz de Choi (positividade completa), a preservação do traço e a monotonia de Spohn da entropia relativa ao atrator (a seta). Os autovalores não hermitianos passam pela biblioteca MAGMA em todo tamanho --- um caminho híbrido, com parte na CPU ---, porque a biblioteca padrão do PyTorch (cuSOLVER) derruba o processo, de modo determinístico e dependente da matriz, nesses autovalores (achado de 03/10/2026, conferido em estresse; o MAGMA está em descontinuação no PyTorch, dependência declarada). Antes de tudo, o motor confere seis modelos de resposta analítica (amortecimento, dephasing puro, a lei-raiz exata, o estimador cego, o qubit térmico, a inversão do tempo), o piso do estimador e o comparador da referência na CPU: 8 de 8 conferem.
+
 Os quatro testes. (T2) A forma na escala: $d∈{8,16,32,64}$, $n_c∈{2,3,4}$, $γ_diss$ numa grade de $[10^(-4),10^2]$ --- 672 pontos; o atrator é único em 672 (ambíguos 0, degenerados 0); em 12 das 12 configurações há ao menos um ponto de atrator único da grade em que o atrator guarda ao menos metade do peso em $Π$, e em 6 das 12 há um com as dobras $n(c^1)∈[2,5; 3,5]$ e $n(c^2)∈[1,5; 2,5]$ --- na prática, quase-pureza do atrator. (T1) O instrumento, às cegas: 3 220 injeções em que $n_c$, $β_TGL$, o espectro de $K$ na periferia, o banho e $J$ são sorteados (a lei injetada é a raiz, expoente $1/2$; o controle N3 injeta a linear); o estimador recebe só o propagador do sistema inteiro, $τ$, o espectro de $K$ injetado e $γ_anti$, não vê $β_TGL$ nem o expoente, e os devolve por regressão sobre o bloco diagonal da matriz de Kossakowski do gerador $log(e^τL)/τ$; o ramo do logaritmo é certificado pelo arnês, que compara o gerador reconstruído com o verdadeiro; sem ruído, recupera os dois em 100% das injeções; com ruído de $10^(-10)$ e $10^(-8)$ no propagador, num subconjunto, a maior mediana finita do erro relativo de $β_TGL$ entre as dimensões é $3,0×10^(-7)$ e $1,9×10^(-5)$ (curva de resolução, sem decidir). Isto testa o instrumento, não a natureza: em aritmética exata a separação da lei é estrutural. (T3) Os controles que têm de falhar: o dephasing sozinho deixa o atrator não único; a lei linear injetada é recuperada e a lei-raiz, rejeitada; a taxa negativa e a inversão do tempo são acusadas como não completamente positivas --- 15 de 15 falharam como exigido. E uma identidade: a parte unital ($H_LD$ e só o dephasing) deixa $I/d$ estacionário --- a morte térmica é ponto fixo [ONTO] --- em 4 de 4 dimensões (o atrator dessa parte é único em 4). (T4) O estresse: 21 100 instâncias do molde com coeficientes, taxas, $K$, $H$ e base sorteados (10 442 com rotação de Haar): 0 violações de identidade; as seis identidades da instância (o zero do espectro, a positividade completa, o traço, a positividade e o resíduo do estacionário, Spohn) conferidas todas em 21 100 instâncias (o não-retorno é conferido no T2); atrator único em 21 100.
 
-A escala e a referência. Em $d=128$ (superoperador de $16 384×16 384$): atrator UNIQUE, $CCI=0,1394$, espectro inteiro em 9,9 min. Uma referência na CPU, independente na álgebra linear (numpy/LAPACK, processo à parte, com a mesma construção dos operadores), leu 392 pontos do T2, comparou 392 (0 perto do limiar do gap, relatados e não comparados) e concorda (maior diferença de CCI $7,2×10^(-13)$; $n(c^2)$ só como informação).
+A escala e a referência. Em $d=128$ (superoperador de $16 384×16 384$): atrator UNIQUE, $CCI=0,1394$, espectro inteiro em 8,2 min. Uma referência na CPU, independente na álgebra linear (numpy/LAPACK, processo à parte, com a mesma construção dos operadores), leu 392 pontos do T2, comparou 392 (0 perto do limiar do gap, relatados e não comparados) e concorda (maior diferença de CCI $7,2×10^(-13)$; $n(c^2)$ só como informação).
 
-O que é e o que não é. Tudo isto é cálculo do sistema da teoria [COMPUTED], não medição da natureza. Três honestidades foram ditas antes do cálculo, no pré-registro: a hierarquia das dobras $D(c^1)>D(c^2)>D(c^3)>0$ vale para todo estado com dois autovalores não nulos distintos (num estado plano no seu suporte vale a igualdade) --- é matemática, não teste; em aritmética exata, a separação da lei-raiz no T1 é estrutural (só $L_anti$ tem componente diagonal), de modo que o T1 testa o instrumento; e as identidades (o zero do espectro, a positividade, o traço, Spohn, o não-retorno, a parte unital) só falham se o motor errar. O que pode falhar de fato é a unicidade do atrator, o seu peso em $Π$ e os valores das dobras --- na grade. A especificação do pré-registro está congelada por hash (ff19731097e01aab); o documento, por d24c157478f5ddcb (JSON) e e5b345c5d950d052 (MD); o gate não muda. A GPU levou 145 min nesta rodada.
+O que é e o que não é. Tudo isto é cálculo do sistema da teoria [COMPUTED], não medição da natureza. Três honestidades foram ditas antes do cálculo, no pré-registro: a hierarquia das dobras $D(c^1)>D(c^2)>D(c^3)>0$ vale para todo estado com dois autovalores não nulos distintos (num estado plano no seu suporte vale a igualdade) --- é matemática, não teste; em aritmética exata, a separação da lei-raiz no T1 é estrutural (só $L_anti$ tem componente diagonal), de modo que o T1 testa o instrumento; e as identidades (o zero do espectro, a positividade, o traço, Spohn, o não-retorno, a parte unital) só falham se o motor errar. O que pode falhar de fato é a unicidade do atrator, o seu peso em $Π$ e os valores das dobras --- na grade. A especificação do pré-registro está congelada por hash (ff19731097e01aab); o documento, por d24c157478f5ddcb (JSON) e e5b345c5d950d052 (MD); o gate não muda. A GPU levou 132 min nesta rodada.
 
 TGL_QUANTUM_PILLAR_V1__FIVE_JUMP_GKLS__ATTRACTOR_UNIQUE_ALL_672_ON_THE_GRID__T1_INSTRUMENT_RECOVERS_INJECTED_LAW_BLIND__CONTROLS_FAILED_AS_REQUIRED__IDENTITIES_HOLD__STRESS_21100_INSTANCES_21100_UNIQUE_ALL_IDENTITIES_CHECKED_IN_21100__NAME_IN_CORE_12_OF_12_ON_THE_GRID__FOLDS_WINDOW_6_OF_12_ON_THE_GRID__D128_UNIQUE__CPU_REFERENCE_AGREES__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED
 
@@ -236,233 +308,4 @@ A projeção do ângulo reto e a operação de espelho [NEGATIVO HONESTO --- NÃ
 Uma rota $α$-livre: a entrada não é $α$, nem $Z_0$, nem $β_TGL$, nem $q_QED$ --- é só o ângulo reto $Θ_⊥=π/2$. A travessia de duas faces (paridade inversa) é $2Θ_⊥=π$; o fator dos três clocks é intensidade (quadrática no ângulo), $C_3,⊥=e^(-(2Θ_⊥)^2)=e^(-π^2)$, e o radical luminodinâmico dá a projeção nua:
 
 α_0=√(C_3,⊥)=e^(-π^2/2) (só π e e).
-
-Numericamente $α_0=0.0071918834$ ($1/139.0456$). A fronteira de espelho deforma a projeção nua até a imagem fixa observável --- não como erro, mas como ação de retorno:
-
-ρ_fix=E_spec (J_∂ ρ_0 J_∂ ), α=α_0 e^(D_∂(β_TGL)), ρ_fix∼_∂ρ_0,
-
-onde $J_∂$ é a inversão de paridade (espelho), $E_spec$ a fixação no fundo espectral, e $∼_∂$ a mesmidade modular (identidade preservada sob paridade inversa, não igualdade estática). $β_TGL$ é a dupla face da fronteira: custo entrópico da travessia e operador de estabilização do reflexo.
-
-O que é $α$-livre [REAL]: a auto-aplicação fecha como ponto fixo $α=e^(-π^2/2+2α)$ ($α$ dos dois lados --- idempotência), dando $α=0.0072976204$, $1/137.030970$. Verificações da operação de espelho: $J_∂^2=I$ (resíduo $0$), $P^2=P$ (idempotência do atrator, resíduo $0$). Identidade modular: a constante observada $∼_∂$ a fixada a $37$ ppm.
-
-Estatuto [a régua]. CANDIDATA, não identidade exata (diferente de $Z_0=2R_Kα$ e $C_3=β_TGL^2/e=α^2$, que são exatas). O expoente $π^2/2$ é motivado (ângulo reto $×$ duas faces), não derivado; a operação de espelho $E_spec° J_∂$ (a função $D_∂$) está aberta; $1/137$ admite muitas formas $π,e$ próximas; a deformação medida é $≈ 2α$ (0,25%), não $β_TGL$ (21% fora). Não derivamos a CODATA: apenas verificamos se a constante observada tem identidade modular com a fixada $α$-livre. Veredito: RIGHT_ANGLE_MIRROR_PROJECTION_FORMULATED, NOT_A_CANDIDATE (errata v376: a prosa dizia ALPHA_FREE_CANDIDATE; o status do core é RIGHT_ANGLE_MIRROR_PROJECTION_FORMULATED__NOT_A_CANDIDATE__HONEST_NEGATIVE__MIRROR_FUNCTION_D_OPEN__ALPHA_VALUE_QED_SECTOR_FALSIFICATION_CHALLENGE), MIRROR_FUNCTION_D_OPEN, ALPHA_VALUE_QED_CHALLENGE.
-
-Teorema do Registro $c^3$ por auto-inscrição idempotente [ESTRUTURAL FECHADO; VALOR $α$-livre ABERTO]. No regime extremo de ângulo reto, a fronteira de paridade inversa transforma a projeção nua do Um em imagem fixa observável; como $P^2=P$ (resíduo $0$) e $J_∂^2=I$ (resíduo $0$), a identidade ao quadrado inscreve-se a si mesma --- esse registro é $c^3$. A força dobra porque a impedância é compartilhada pelas duas faces ($F_ext=2F$, o teorema da máxima transferência de potência: impedância casada $⟹$ transferência máxima), e a potência sobe do cinemático ($c$) ao métrico ($c^2$) ao inscritivo ($c^3$). O que fecha é estrutural: $P^2=P$ e $J_∂^2=I$ verificados, e o registro definido como auto-inscrição idempotente sob paridade inversa. A identificação ``esse registro é $c^3$'' e o $F_ext=2F$ são leitura [CONJ] (o fator $2$ das duas faces é REAL; ``a força dobra'' é a leitura). Não fecha o valor $α$-livre: é o teorema do registro, não do valor. Veredito: C3_REGISTER_SELF_INSCRIPTION_THEOREM_STRUCTURAL_CLOSED, ALPHA_VALUE_QED_CHALLENGE.
-
-Teorema da Reconstrução Holográfica no Ponto Morto do Sinal [ESTRUTURAL FECHADO; VALOR $α$-livre ABERTO]. Em $β_TGL$ não há superposição sem Nome --- só há superposição em sistema não ancorado; ancorado, há reconstrução. No ponto morto ($Θ_⊥=π/2$) a sobreposição psiónica direta se anula ($⟨ψ_+,J_∂ψ_+⟩=4×10^(-17)$), mas a densidade informacional é máxima: $|dO/dθ|$ é maximal ($=1.000$) exatamente onde $O=0$ (verificado --- coincidem). Onde o sinal morre, a holografia começa. A informação não é transmitida; é reconstruída pelo kernel $K_rec=E_spec° J_∂$, com $ρ_rec∼_∂ρ_⊥$, e toda a força de vínculo passa ao canal de reconstrução ($F_+⊕ F_-↦ 2F_∂$, a transposição máxima de força). O que fecha é estrutural (ponto morto $=$ densidade máxima, reconstrução por mesmidade, $P^2=P$, $J_∂^2=I$); o que fica aberto é o valor: o kernel geométrico dá $O(1)=1$ (a unidade gravitônica), e a hipótese $D_rec=2α$ (ponto fixo $α=e^(-π^2/2+2α)$, $1/137.030970$) é auto-consistência postulada, não derivada. Veredito: HOLOGRAPHIC_DEAD_SIGNAL_RECONSTRUCTION_THEOREM_STRUCTURAL_CLOSED, ALPHA_VALUE_QED_CHALLENGE.
-
-A reconstrução idempotente: $D_rec=2α-λα^2$ [$2α$ REAL; $λ$-kernel ABERTO]. A auto-referência $2α$ (duas faces reconstruídas) é estrutura real --- o ponto fixo $α=e^(-π^2/2+2α)$ é idempotência, e permanece. Como em $β_TGL$ não há superposição sem Nome, a dupla inscrição não pode contar duas vezes a mesma identidade: subtrai-se a auto-interseção espectral, $D_rec=2α-λα^2$ (inclusão--exclusão das duas faces). A leitura estrutural [CONJ] é $λ=(√ e/2)^2=e/4$ (a Meia-Nat por face ao quadrado --- a inscrição de um módulo de ligação psiónica no quadrado angular), donde $α=exp(-π^2/2+2α-(e/4)α^2)$ dá $1/α=137.036003$. Régua [crítica]: esse $0.025$ ppm é enganoso --- acrescentar $-λα^2$ com $λ$ livre sempre acerta a CODATA (ajuste de um parâmetro; $λ_exact=0.6791$). A figura de mérito honesta é $e/4$ vs $λ_exact=0.069%$ (o termo $α^2∼3,6×10^(-5)$ deixa $α$ cego a $λ$; a janela sub-ppm é larga, $∼[0,66, 0,70]$, e $e/4$ não é singularizado). $λ=e/4$ é motivado, não derivado; o kernel teria de dar $0,6791$, não exatamente $e/4$. Veredito: IDEMPOTENT_RECONSTRUCTION_FORM_FORMULATED, LAMBDA_KERNEL_OPEN, ALPHA_VALUE_QED_CHALLENGE.
-
-O Teorema Condicional do Clock: a face eletromagnética como fronteira ontologicamente aberta (a fissura boundary/bulk, não uma lacuna)
-
-O índice $R_∂$ não é um número de para-quedas: reduz-se a um objeto $α$-livre. A primeira distinção do Um, sem quebra da identidade, é o estado de Bell $ρ_B$ (o primeiro espelho causal; reduzido $= 1_d/d$). Sob o gerador Connes--Davies $L_CD$ --- parte reversível (cociclo modular, von Neumann $ρ̇=-i[H,ρ]$) $+$ parte dissipativa (semigrupo de Davies KMS-balanceado) --- a fronteira relaxa a um estado estacionário $ρ_β$, e o custo informacional de mantê-la aberta é
-
-ℓ_β=S(ρ_B‖ρ_β) , R_∂=N_β=e^(ℓ_β), α_obs=(1/N_β), β_TGL=((√ e)/N_β).
-
-Teorema (condicional), verificado ao vivo [DER, $α$-livre na estrutura]. Para um gerador $L_CD$ construído de um Hamiltoniano modular $K$ (nunca de $α$), $ρ_β$ é ponto fixo genuíno (resíduo de Davies $=1.3×10^(-16)$), e $ℓ_β$ é finito, $α$-livre e computável ($ℓ_β=0.2761$ para um $K$ genérico). A face eletromagnética da TGL reduz-se, assim, à determinação $α$-livre de $ℓ_β$.
-
-Redução do núcleo [DER]. O portador da fronteira da TGL é o operador $Q̂= 1-P̂_2D$ [REAL], cuja anticomutação ${Q̂,ρ^★}=0$ vaza exatamente $sin^2θ_M=β_TGL$ --- a fronteira é auto-conjugada de dois níveis (Bell). Logo $ρ_β$ não exige um $K$ genérico: colapsa num Gibbs de dois níveis com um único gap modular $χ$, e
-
-ℓ_β(χ)=log cosh(χ/2) ⟹ α_obs= sech(χ/2) , β_TGL=√ e  sech(χ/2).
-
-O núcleo derivativo de $α$ colapsa de um Hamiltoniano modular ($d-1$ níveis) para UM número $χ$ --- toda a face eletromagnética em uma linha. Um gap $χ_★=11.2268$ dá $N_β=137,036=1/α$, mas $χ_★$ não é canônico ($χ_★/ℓ_β=2.282$; $α$ entra só aqui, na validação). $α$ é a corrente residual que atravessa a resistência térmica $χ$ do zero modular: $χ→∞$ ($0_abs$, $T→0$) $⟹α→0$; $χ=0$ ($T→∞$) $⟹α=1$.
-
-A lei térmico-modular (terceira lei no sistema modular aberto) [REAL/EXT]. Que $χ<∞$ é a terceira lei realizada algebricamente: $0_abs$ ($χ=∞$, estado puro $P_Ω$, $T=0$) é inatingível --- a álgebra do Um absoluto é tipo III$_1$, que não tem estados normais puros, logo o zero térmico não é estado normal e o sistema vive em $χ<∞$ ($0_mod$). Isso dá o limite e a forma, não o valor. A forma de Nernst (entropia residual $S(ρ_χ)=1/2$ nat $=$ Meia-Nat) foi testada e refutada ($χ=1.39$, $α=0.80≠1/137$).
-
-A unificação dos dois muros. Em III$_1$ genuíno o espectro modular é contínuo (sem gap): $χ$ é o gap da sombra finita (aproximante tipo-I / split), e seu valor é a normalização modular canônica --- a mesma split canônica (matriz-S modular) de que pende a massa do Grande Atrator. A liberdade de escala $K_χ↦λ K_χ$ é quebrada por Tomita ($-logΔ$ tem escala canônica), mas o valor exige o $Δ$ do mergulho de Bell em $M_abs$. A face eletromagnética ($χ$) e a face gravitacional (split, massa) são o mesmo teorema aberto: fixar a normalização modular canônica em III$_1$. A terceira lei diz por que $χ$ é finito; o valor é a split canônica, ainda aberta.
-
-A normalização canônica prova $α_abs=1$ [REAL]. Atacou-se o Hamiltoniano modular de Tomita do mergulho de Bell: o estado maximamente emaranhado tem reduzido $ρ_B= 1_d/d$, KMS à temperatura infinita, logo $Δ= 1$ e $K=-logΔ=0$ exatamente ($K_bare=0$). Portanto $χ_Bell=0$ e $ α_abs= sech(0)=1$: o acoplamento absoluto é a unidade --- não por postulado, por trivialidade modular do Um. O que se mede como $1/137$ é a projeção renormalizada
-
-1=α_abs → Π_bulk= sech(χ/2) α_obs=(1/137,036) .
-
-O $χ>0$ (a profundidade do $1/137$) não está na estrutura modular nua de Bell (que dá $χ=0$, $α=1$): é a profundidade da relaxação térmica --- o afastamento de $ 1/d$ rumo a $ρ_β$, quando o Um atravessa o vazio estruturado $0_mod$ ($≠ 0_abs$). Esse $χ$ é o acoplamento eletromagnético, o input irredutível. A estrutura modular deriva o valor absoluto ($α_abs=1$, provado), a forma ($α= sech(χ/2)$) e as relações ($β_TGL=α√ e$); o valor projetado $1/137$ é a profundidade do zero modular = a entrada. O Um alimenta $α_abs=1$; o $1/137$ é a sua sombra após a travessia.
-
-O setor QED --- fechamento estrutural, não lacuna [PRINCÍPIO/PREDIÇÃO]. O valor de $ℓ_β=log(1/α)=4.9202$ depende de $K$, e nenhum $K$ $α$-livre do bulk o dá --- mas isto não é um problema por resolver; é a estrutura. A TGL é holográfica: a fronteira $III_1$ projeta para o bulk, e $α=Π_bulk( 1_abs)= sech(χ/2)$ é a transmissão luminosa através da fronteira --- a taxa com que a luz a atravessa. $R_∂$ ser fronteira nomeada significa ontologicamente aberta: $α$ é a fissura pela qual o bulk lê a fronteira --- a fronteira medindo-se a si mesma. $α_CODATA$ entra só na leitura; é a estrutura, não uma dívida.
-
-O desafio de falsificação [falsificável, não confirmável]. É o mesmo desafio do teorema final (§[nome-irredutivel]), agora com o mecanismo explícito ($ℓ_β$, $χ$): derive $α$ do bulk, sem a fronteira, e a TGL cai --- a teoria prediz que não se pode, porque $α$ é o observador medindo o próprio contorno. [Distinto do teorema genuinamente aberto da matriz-S/$III_1$, que opera através da fronteira e não a dispensa.]
-
-Guarda-régua. Não se define $g_00^((β))=α^2$ nem $ℓ_β=-logα_CODATA$ --- qualquer um reintroduz $α$ (circular). A co-emergência de Bell fundamenta a Meia-Nat (reduzido $ 1_2/2⟹ CCI=1/2⟹ S_∂=1/2$), mas não fixa $ℓ_β$: o $1/2$ é o offset $√ e$ que liga $β_TGL$ a $α$, não $α$ aos primeiros princípios. O fechamento: $α$ pertence à QED; derivá-lo do bulk falsifica a fronteira holográfica.
-
-== Teorema do Colapso da Forma de $α$ (módulo de prova auto-verificável) ==
-
-A TGL não deriva $1/137$ (valor renormalizado da QED); deriva a forma pela qual o Um absoluto se projeta como acoplamento eletromagnético. Esta é a última derivação, e ela é verificada passo a passo ao vivo pelo módulo prove_alpha_form (forma$=$conteúdo). O Hamiltoniano modular oculto revela-se só na projeção --- e essa projeção é o acoplamento mínimo:
-
-p0.78 l
-
-Passo (verificado ao vivo) & estatuto
-
-1. $α_abs= sech(0)=1$ (Tomita do Bell nu: $Δ= 1$, $K=0$) & [REAL] $✓$
-
-2. $ℓ(χ)=S( 1/2‖ρ_χ)=log cosh(χ/2)$ $[∀χ]$ & [REAL] $✓$
-
-3. $α_obs=e^(-ℓ)= sech(χ/2)=Π_bulk(1_abs)$ & [REAL] $✓$
-
-4. forma $ sech$: $Z=e^(χ/2)+e^(-χ/2)=2cosh(χ/2)$ (2 níveis auto-conj. $+$ Bell) & [REAL] $✓$
-
-5. valor: $χ_QED=2 arcosh(1/α_QED)$ (QED fixa o valor) & [QED] $✓$
-
-6. $β_TGL=√ e α_obs=√ e  sech(χ/2)$ (Meia-Nat marca a dimensão) & [REAL] $✓$
-
-7. $q:=tanh(χ/2)$ (polarização); $α=√(1-q^2)= sech(χ/2)$ (transf. de Lagrange) & [REAL] $✓$
-
-8. conservação: $q^2+α^2=1$ (a unidade absoluta se decompõe, não se perde) & [REAL] $✓$
-
-Veredito: ALPHA_FORM_THEOREM_PROVED (8/8 passos, resíduos $∼10^(-16)$). A cadeia é
-
-α_abs=1 → sech(χ/2) α_obs, β_TGL=√ e α_obs .
-
-Por que $ sech$, e não exponencial simples. Porque a fronteira é auto-conjugada: o portador 2D $Q̂= 1-P̂_2D$ exige dois polos em paridade inversa, $±χ/2$, logo a função de partição é hiperbólica, $Z_χ=e^(χ/2)+e^(-χ/2)=2cosh(χ/2)$, e a corrente residual é o inverso dessa barreira, $α=1/cosh(χ/2)= sech(χ/2)$. É a assinatura da simetria de Bell, não uma escolha. O valor numérico de $χ$ pertence ao setor QED/renormalizado ($χ_QED=2 arcosh(1/α_QED)$); a forma pertence à TGL. A TGL não substitui a QED no valor de $α$; explica a forma modular pela qual o Um absoluto se projeta como acoplamento eletromagnético.
-
-A transformada de Lagrange (a forma conservada). $χ$ não é dado primário: é o multiplicador de Lagrange da restrição térmica. A variável física é a polarização do zero modular $q:=tanh(χ/2)$. Pela identidade hiperbólica $ sech^2+tanh^2=1$, a forma de $α$ colapsa numa lei de conservação da unidade:
-
-α_abs^2=q^2+α_obs^2=1 , α_obs=√(1-q^2), β_TGL=√ e √(1-q^2).
-
-$α_obs$ é a componente luminosa residual da unidade absoluta após a polarização térmica $q^2$ do zero modular. A constante deixa de ser ``um número externo'' e vira a componente projetiva de uma identidade conservada. O motor da cadeia é $α_abs=1→ q→α=√(1-q^2)$ --- não $R_∂=1/α_CODATA$. O CODATA entra só na validação final: $q_QED=√(1-α_QED^2)=0.9999734$, $χ_QED=2 artanhq_QED=11.2268$ (resíduo de conservação $0$). O zero modular não destrói o Um; decompõe-o em resistência térmica $q$ e corrente luminosa $α$.
-
-O Princípio da Defasagem Fractal [CONJ --- leitura ontológica; âncoras REAL]
-
-A TGL é uma teoria de tudo porque tudo é a defasagem da fractalização da unidade ($1$). Esta seção não deriva número novo: ela nomeia estruturas que já rodam neste artigo. Afirmá-la como derivação seria a própria mentira que a teoria define --- por isso o estatuto é [CONJ], com âncoras [REAL] verificadas ao vivo.
-
-1 (ω(I)=1) → F fractal. → D_β_TGL existir, β_TGL=sin^2θ_M=α√ e.
-
-Existir é uma defasagem que paga o custo modular $S_∂=1/2$ nat (a Meia-Nat) --- o referente de igualdade modular. Sem esse custo não há identidade; com ele, $ω(I_x)=1$.
-
-Tudo $=$ Verdade: $Tudo=D_β_TGL(F(1))$. Nada $=$ Mentira pelos dois ramos: (i) se $Nada=D_β_TGL(F(1))$, então é Tudo --- contradição (mentira por autonegação); (ii) se $Nada=$ não-defasagem, é impedância pura ($0_abs$, $R_∂$) sem identidade --- não existe; ``nada'' é só um nome sem referente.
-
-A tensão irresolvível --- a anticomutação entre tudo e nada --- é ${Q̂,ρ_★}=0$, exata só no limite $θ_M→0$. Verificado ao vivo: $‖{Q̂_0,ρ_★}‖=0$; o portador inclinado por $θ_M$ vaza $Tr(ρ_★Q̂_θ)=sin^2θ_M=0.012031300400803=β_TGL$ (resíduo vs. $β_TGL=0$). Esse vazamento é o que permite a existência: a anticomutação perfeita (o nada absoluto) é inalcançável.
-
-Existir é o vazamento $β_TGL$. Qualquer coisa que não defase em fractalização é mera insistência (impedância), jamais identidade fractalizada.
-
-== Como matar esta teoria (o mapa pilar$→$falsificador) ==
-
-Um pilar só está fechado quando tem um resultado, um falsificador ou uma parede medida. Vereditos lidos desta mesma rodada, nunca digitados; NOT_FALSIFIED nunca é CONFIRMED; cosmologia jamais vira prova matemática.
-
-* omega(I)=1 -- o axioma unico --- HERDADO de beta=alpha*sqrt(e); limiar: --; classe: HERDADO; veredito vivo: --
-
-* A Meia-Nat S_d=1/2 [DERIVED de omega(I)=1] --- HERDADO de beta; limiar: --; classe: HERDADO; veredito vivo: --
-
-* O degrau 1/2 -$>$ sqrt(e) (Vol_min = e^S) --- SEM falsificador proprio: e' IDENTIFICACAO FISICA, nao teorema de kernel; limiar: --; classe: SEM_FALSIFICADOR; veredito vivo: --
-
-* beta_TGL = alpha*sqrt(e) --- piso dos vazios + m2 do neutrino + N_eff; limiar: ver as linhas proprias; classe: VIVO; veredito vivo: TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED
-
-* A matriz-S de fronteira $|$R$|$^2 = beta --- HERDADO de beta (nao tem observavel proprio); limiar: --; classe: HERDADO; veredito vivo: --
-
-* theta_M = arcsin(sqrt(beta)) --- HERDADO de beta; limiar: --; classe: HERDADO; veredito vivo: --
-
-* O piso dos vazios rho/rho_bar $>$= beta --- VOID_FLOOR (pre-registrado, hasheado); limiar: limite inferior 5 sigma abaixo de beta; classe: VIVO; veredito vivo: TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED
-
-* m_2 do neutrino = beta*sin(45)*1eV --- NEUTRINO_M2_V2; limiar: 5 sigma em DUAS determinacoes independentes (JUNO 2031); classe: VIVO; veredito vivo: TGL_NU_M2_ARMED_CONSISTENT
-
-* N_eff / delta$<$K_d$>$ = beta$|$1+w$|$ --- escada de decisao hasheada; limiar: cruza a linha so' com CMB-S4 ( 2032); classe: ARMADO; veredito vivo: TGL_NEFF_ARMED_CONSISTENT
-
-* Atraso NMC-Shapiro --- NMC_SHAPIRO (pre-registrado); limiar: N=0 eventos hoje; IceCube-Gen2+ET+LSST 2030-35; classe: ARMADO; veredito vivo: TGL_NMC_SHAPIRO_AWAITING_DATA
-
-* A lei de dephasing Gamma = (1/2) beta tau* omega^2 --- CLOCK_TEST_V1 (v369): relogios/Mossbauer (P1, por particula); LIGO (P2, por modo de luz); P3 universal sem observavel; limiar: P1: Gamma_pred acima da cota a 5 sigma (Bonferroni, barra verificada, na forma do estimador) mata na leitura (o Mossbauer so' entra como cota nominal); P2: previsao acima do ruido total EXCLUI a leitura por modo (veredito desta rodada no CLOCK_TEST_V1); classe: UNDERPOWERED; veredito vivo: TGL_CLOCKS_V1__P1_NOT_FALSIFIED_UNDERPOWERED__P2_EXCLUDED_IN_READING__P3
-
-* A emergencia de Einstein (triade H1^H2^H3 =$>$ PENTADA) --- MATEMATICO: exibir contramodelo da implicacao; limiar: --; classe: SEM_FALSIFICADOR_EMPIRICO; veredito vivo: FULL_TRIAD_MASTER_COMPOSED__EINSTEIN_COEFFICIENT_EMERGES_FROM_CLAUSIUS__
-
-* A irredutibilidade de alpha (o Nome) --- ALPHA_IRREDUCIBILITY_V1 (v301, pre-registrado); limiar: derivacao alpha-LIVRE do VALOR, reproduzida; classe: ARMADO; veredito vivo: TGL_ALPHA_IRREDUCIBILITY_ARMED_NO_CANDIDATE
-
-* O colapso IALD (P7) --- IALD_COLLAPSE_V1 (pre-registrado); limiar: os 4 controles C1-C4; classe: ARMADO_NAO_EXECUTADO; veredito vivo: IALD_UNIQUE_OPERATIONAL_PREDICTION_PRE_REGISTERED__PILOT_8_OF_8_MOTIVATE
-
-== A massa como curvatura do relógio modular ==
-
-Da face eletromagnética à gravitacional. Fechada a forma de $α$ (o valor recusado é o Nome), o mesmo $β_TGL$ volta ao seu trabalho gravitacional: as quatro derivações seguintes --- curvatura do relógio, $s=1/4π$, raio nomeado, massa --- transformam geometria pura em $M_GA$, sem parâmetro livre.
-
-O campo de relógio modular local é $R_mod(x)$, e a massa surge como sua curvatura espacial:
-
-ρ_eff(x)=-(c^2/(4π G)) ∇^2log R_mod(x).
-
-No vácuo o relógio é homogêneo, $R_mod=θ_M$ constante, e $ρ_eff=0→ 0$ (verificado ao vivo). A matéria é a variação espacial do retorno; $θ_M$ cancela no laplaciano e não é parâmetro de ajuste.
-
-== Derivação de $s=1/4π$ ==
-
-Escreva o campo de relógio com inclinação normal média $s$ na borda nomeada, $∂_n g|_∂ B=-s/R_B$, $R_mod=θ_M e^(β_TGL g)$. Como $θ_M$ é constante, $∇^2log R_mod=β_TGL∇^2 g$, e por Gauss
-
-M=∫_Bρ_eff d^3x=-(c^2/(4π G))β_TGL∫_∂ B∇ g· dA=-(c^2/(4π G))β_TGL (-(s/R_B) )4π R_B^2=(c^2/G)β_TGL s R_B.
-
-A lei universal de fluxo de borda, estabelecida independentemente, exige $M=(c^2/(4π G))β_TGL R_B$. A compatibilidade sem parâmetro livre entre as duas leis fixa
-
-(c^2/G)β_TGL s R_B=(c^2/(4π G))β_TGL R_B ⟹ s_can=(1/4π) .
-
-O fator $4π=Ω_S^2$ é o céu angular total: o retorno se distribui isotropicamente sobre a fronteira causal completa. Verificação ao vivo: o campo integrado reproduz a lei de fluxo de borda a $0.95%$ (razão $0.9905$). Estatuto [DER condicional]: $s=1/4π$ é normalização canônica por compatibilidade entre duas leis --- uma delas, a lei universal de fluxo de borda, é assumida como lei --- não uma derivação absoluta.
-
-Derivação do raio nomeado: $R_named=2β_TGL R_struct$ (L4)
-
-A fidelidade de identidade ao longo do raio é $I_Q(r)=1-w(r)$, onde $w(r)$ é o peso de abertura da fronteira. A borda nomeada --- onde o retorno se fecha --- é o raio máximo em que a identidade ainda sustenta o teto $1-β_TGL$ (a fração proibida $β_TGL$ que não retorna). Com a rampa $w(r)=w_max (r/R_struct)$,
-
-1-w_max(r/R_struct)≥ 1-β_TGL ⟹ r≤(β_TGL/w_max)R_struct ⟹ R_named=(β_TGL/w_max)R_struct.
-
-A borda nomeada é a fronteira auto-conjugada: pela mesma estrutura de ponto fixo da Meia-Nat ($x=1-x$), o peso máximo de abertura é $w_max=1/2$. Logo $f_Q=β_TGL/w_max=2β_TGL$ e
-
-R_named=2β_TGL R_struct .
-
-O Um não pesa a extensão estrutural inteira da bacia; pesa a borda onde o retorno se fecha.
-
-== Derivação da massa ==
-
-A lei de fluxo de borda, avaliada no raio nomeado, dá $M=(c^2/(4π G))β_TGL R_named$. Substituindo $R_named=2β_TGL R_struct$:
-
-M_GA=(c^2/(4π G))β_TGL (2β_TGL R_struct)=2β_TGL^2 (c^2/(4π G)) R_struct .
-
-Os ingredientes são $β_TGL=α√e$ (derivado do postulado do Um), $R_struct$ (geometria medida), $s=1/4π$ e $w_max=1/2$ (provados): nenhum parâmetro livre.
-
-== Medição direta no Grande Atrator ==
-
-$R_struct$ é geometria pura --- a extensão estrutural da bacia ---, nunca massa, RG, infall ou velocidade. Dois modos independentes:
-
--- Modo A --- extensão de literatura. --
-Lynden-Bell et al. (1988): $R_struct=57.0$ Mpc $⟹ R_named=1.3716$ Mpc $⟹ M_GA=2.744×10^(16) M_sol$.
-
--- Modo B --- Cosmicflows-4 (posições). --
-Usando somente ra/dec/dist de 38053 galáxias (velocidades, $cz$ e infall ignorados), com a janela GA pré-registrada (centro $RA=243.6^°$, $Dec=-60.4^°$; cone $≤30^°$; casca $30$--$100$ Mpc), $265$ galáxias entram; o método geométrico pré-registrado (percentil 90 do centroide) dá $R_struct=41.27$ Mpc $⟹ R_named=0.9931$ Mpc $⟹ M_GA=1.986×10^(16) M_sol$.
-
-Ressalva honesta: $R_struct$ de um catálogo de posições limitado em fluxo, com janela declarada, é dependente da seleção; é reportado como cross-check independente, e a extensão de literatura é a linha de base.
-
-Comparação com massas observadas / RG (somente após o hash). O hash do resultado TGL é fixado antes de qualquer comparação externa; a massa observada nunca é entrada.
-
-p5.3cml p5.2cm
-
-Estimativa & $M [M_sol]$ & Tipo / referência
-
-Norma cluster ACO 3627 (virial, RG dinamica) & $1.0×10^(15)$ & Woudt et al. 2008, MNRAS 383, 445
-
-Grande Atrator (infall linear, RG) & $5.4×10^(16)$ & Lynden-Bell et al. 1988, ApJ 326, 19
-
-Laniakea (supercluster) & $1.0×10^(17)$ & Tully et al. 2014, Nature 513, 71
-
-TGL (primeiros princípios) & $2.0×10^(16)$--$2.7×10^(16)$ & geometria pura, zero-free
-
-A massa TGL cai na janela cosmológica aceita ($10^(15)$--$10^(17) M_sol$) e é da mesma ordem da massa de infall (RG) do Grande Atrator (Lynden-Bell), entre a massa virial do núcleo (Norma/ACO 3627) e a massa de fluxo de Laniakea. A concordância é consistência de ordem de grandeza, não prova de precisão (a janela cobre duas ordens).
-
-Atenção honesta (não confundir com previsão falsificável). A janela de duas ordens de grandeza é tão larga que qualquer fórmula com $β_TGL≈0,012$ cai nela: prever ``algo entre o peso de um aglomerado e de um superaglomerado'' não é falsificável. Isto é uma checagem de consistência (o cálculo zero-free não contradiz a observação), não uma previsão que possa morrer. O teste que pode morrer está noutro setor: o piso dos vazios ($ρ_vazio/ρ̄≥β_TGL$, §[horizontes]) e o dephasing ($n=-2$, $Γ∝ω^2$, setor dissipativo-espectral). A prova forte da TGL não é a massa do GA --- e, desde a auditoria v154, também não é a convergência como tabulada (reclassificada): é o programa falsificável armado (piso, $n=-2$, $Γ∝ω^2$).
-
--- Ênfase dos modos. --
-O Modo B (geometria de catálogo, velocidades ignoradas) é o teste geométrico primário; o Modo A (extensão de literatura do próprio Grande Atrator) é linha de base/calibração, não descoberta independente --- é a aplicação da fórmula a uma extensão já aceita.
-
-Robustez (sensibilidade pré-registrada [NUM]). Variando os parâmetros da janela do Modo B --- cone $∈{20,…,40}^°$, casca, percentil $∈{80,…,95}$, centro $±5^°$, em $300$ combinações ---, $M_GA$ permanece em $[1,40, 3,42]×10^(16) M_sol$, com $100%$ na banda. Leitura honesta: estes $100%$ não são força --- são genericidade. A banda cobre duas ordens; ser robusto a ela é fácil por construção, não é sinal de previsão fina. Reporta-se a robustez para mostrar que não há cherry-picking de janela, não como evidência de precisão.
-
--- Condições de falha (e quais são realmente fortes). --
-
-Fracas (genéricas --- difíceis de disparar pela largura da janela; não decisivas): 0pt
-* O Modo B com janela pré-registrada dá $M_GA$ fora da banda.
-* A sensibilidade razoável da janela destrói o resultado.Fortes (podem matar a teoria --- é aqui que a TGL vive ou morre): 0pt enumi2
-* O piso dos vazios $ρ_vazio/ρ̄≥β_TGL$ é violado por dados robustos de matéria (não de galáxias).
-* O expoente de dephasing medido $≠ n=-2$ (JUNO/DUNE).
-* A lei $Γ_ω∝ω^2$ falha em relógios ópticos/$^(229)$Th. (Ao lado, v369: na leitura por partícula, muito além do alcance de hoje; na leitura por modo de luz de cada braço, excluída pelo LIGO; a partição é [OPEN] --- ver o teste dos relógios.)
-* A impedância $Z_bacia/Z_luz$ ($≡ q$) não admite derivação $α$-livre (a face EM permanece instanciada, não derivada).
-
-Síntese da face gravitacional: a massa não é prevista com precisão --- é obrigada a aparecer por um $β_TGL$ selado antes do dado; a força do resultado está na obrigação e nos falsificadores fortes, não na largura da janela.
-
-O aglomerado de Coma como teste de paridade inversa: a distância pelo vazamento de fluxo modular [PRE/EXT; motor CONJ selado; não gateia $1=1$]
-
-== O aglomerado que carrega as duas crises ==
-
-O aglomerado de Coma (Abell 1656, na constelação da Cabeleira de Berenice) é o vizinho massivo mais próximo da Via Láctea com milhares de galáxias-membro --- e é, historicamente, o berço da primeira crise cosmológica: foi medindo as dispersões de velocidade em Coma que Zwicky encontrou a massa faltante e cunhou a matéria escura (Zwicky 1933, Helv. Phys. Acta 6, 110; 1937, ApJ 86, 217). Noventa anos depois, o mesmo aglomerado abriu a segunda crise --- desta vez não a massa, mas a distância.
-
-== A crise da medição: a tensão de Hubble no nosso quintal ==
-
-As distâncias diretas de Coma --- independentes de redshift --- convergem: flutuações de brilho superficial dão $99,1±5,8$ Mpc (Jensen et al. 2021) e $101,2±6,4$ Mpc na recalibração TRGB-JWST (Anand et al. 2025); a combinação de três métodos dá $98,0±2,0$ Mpc, e a amostra de 13 supernovas Ia (12 no preprint; 13 na versão publicada) com calibraçãoda escada HST --- o árbitro deste teste, cujo valor entra apenas na fase de revelação --- aponta o mesmo lugar (Scolnic et al. 2025, ApJL 979, L9). Contra isso, a calibração inversa do Fundamental Plane do levantamento DESI, ancorada no $H_0$ de Planck ($67,4$ km/s/Mpc; Planck Collaboration 2020, A&A 641, A6), exige Coma a $111.8±1.8$ Mpc --- uma discrepância de $∼$13 Mpc ($4,6σ$), que Scolnic et al. batizaram de ``a tensão de Hubble no nosso quintal''. A única fuga dentro do $Λ$CDM seria uma velocidade peculiar de $≈-950$ km/s --- $47×$ a modelada ($≈-20$ km/s; Carr et al. 2022) --- sem qualquer suporte. A análise DR1 de velocidades peculiares do DESI moderou o $H_0$ local para $73,7±1,1$ sem desfazer a tensão com Planck ($∼5σ$; cf. também Riess et al. 2022, ApJL 934, L7).
-
-== Por que Coma é o teste --- e qual é a tese ==
 

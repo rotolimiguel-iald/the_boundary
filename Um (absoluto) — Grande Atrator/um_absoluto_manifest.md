@@ -1,5 +1,5 @@
 # Um: Grande Atrator -- MANIFESTO DE ENTRADAS (nada fica escondido no codigo)
-> **Versão v419** · rodada `2026-12-23 09:40:25` · `um.py` sha256/16 `fd574ddcecdeee83` (lido do arquivo na emissão) [v376: carimbo]
+> **Versão v420** · rodada `2026-12-24 04:38:01` · `um.py` sha256/16 `7ff19b347d9aac2b` (lido do arquivo na emissão) [v376: carimbo]
 
 > Ou e' **definicao exata**, ou **constante medida**, ou **protocolo pre-registrado**, ou **conjectura testavel**. Este manifesto e' parte do hash do veredito.
 
@@ -862,6 +862,11 @@
     "CLRS.Chapter34.Turing.PolyBuilder.AffineNotFamilyLabel.loader.inj": [],
     "Verbo418.tape_roundtrip": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_referencial_e_a_carga_paga": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "PsiNetworks.Net.below": [],
@@ -4281,6 +4286,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.ADobraComoCondicaoDeLeitura.0.TGLExt.ADobraComoCondicaoDeLeitura.termFm": [],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.verifierTransitionEqTaggedRowFamily": [
       "propext",
       "Classical.choice",
@@ -7895,6 +7905,11 @@
     ],
     "Turing.TM2AndOr.instDecidableEqAndOrSt.decEq._proof_20": [],
     "IALD.RotulosAfins.Constraint.ctorElim": [],
+    "Fronteira418.OperadorDaFronteira.SemPerda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneSeedCarrierSource.0.CLRS.Chapter34.Turing.PolyBuilder.seedCarrierRelabelLoaderOp.eq_14": [],
     "TGLExt.OLeitorDoPostoUm.no_posto_um_o_nome_e_o_lido": [
       "propext",
@@ -8427,6 +8442,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.unaryFrameAffinePrefixRowsRev_computableInPolyTime._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.a_dupla_do_poco_nao_e_negativa": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -10097,6 +10117,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OTrianguloAberto.resto._f": [],
     "TGLExt.ImportedSQ.FockCertificate.trace_dual_scaling": [
       "propext",
@@ -11118,6 +11143,11 @@
       "Quot.sound"
     ],
     "IALD.RedeComoCNF.evaluate": [],
+    "Fronteira418.OperadorDaFronteira.Identidade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.encodeAffineUnaryTripleProgressionFamily_eq_encodeUnaryFrame": [
       "propext"
     ],
@@ -18656,6 +18686,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.o_piso_de_bell_nao_tem_relogio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.OrthantRelation.forbid": [
       "propext",
       "Quot.sound"
@@ -18720,6 +18755,11 @@
       "Quot.sound"
     ],
     "TGLExt.TheFlowLawD1a.the_flow_law_D1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.atoDaFronteira": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -21736,6 +21776,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.passo_positivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.verifierTransitionDispatchBranchTrueArmCoordinateFrameStream_computableInPolyTime": [
       "propext",
       "Classical.choice",
@@ -24236,6 +24281,9 @@
       "Quot.sound"
     ],
     "TGLExt.OFechoComoProjecao.Fecho418.o_fecho_e_monotono": [
+      "propext"
+    ],
+    "Fronteira418.PonteDaLegendre.formaDoModulo._proof_1": [
       "propext"
     ],
     "TGLExt.Trinity.vivo_sem_letras": [
@@ -27239,6 +27287,11 @@
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowTaggedValues.0.CLRS.Chapter34.Turing.CookLevin.encodeUnaryFrame_flatMap": [
       "propext"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_tem_o_referencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarStarCoreAdd._proof_13": [
       "propext",
       "Classical.choice",
@@ -28528,6 +28581,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.invalidGate_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_dupla_le_por_baixo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -42345,6 +42403,11 @@
     "Affine418.add": [
       "propext"
     ],
+    "Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Trinity.sonda_compromete._f": [
       "propext"
     ],
@@ -42437,6 +42500,9 @@
       "Quot.sound"
     ],
     "TGLExt.BoundaryReturnAndNeutrinoEscape.IdentityPreservingChannel.mk.noConfusion": [],
+    "Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_2": [
+      "propext"
+    ],
     "_private.TGLExt.LeituraCertificada.0.Codex.CertifiedRead.resolve.match_1.splitter": [],
     "_private.TGLExt.Fronteira418.NegativosModuloV.0.Fronteira418.negCfg.match_1.splitter": [],
     "ChatgptAudit.Coherent023.growingPotential._proof_1": [
@@ -44881,6 +44947,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Cocycle030.likelihoodPrefix": [
       "propext",
       "Classical.choice",
@@ -45862,6 +45933,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.CookLevin.verifierInputBound_le_height": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.o_relogio_na_fita_e_a_fronteira": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -61374,6 +61450,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneSeedCarrierLabel.emitRowBase.elim": [],
     "CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameThreeWayTaggedRowMode.zeroPayload.noConfusion": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackSource.0.CLRS.Chapter34.Turing.PolyBuilder.stackRelabelOp.match_1.eq_18": [],
@@ -65466,6 +65547,11 @@
       "propext"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.unaryFramePeriodicRowContentReverseStepsFrom.eq_def": [],
+    "Fronteira418.PonteDaLegendre.a_dupla_legendre_e_uma_leitura": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.verifierValidityRowHaltedMarkedOperandFrames_computableInPolyTime": [
       "propext",
       "Classical.choice",
@@ -67095,6 +67181,11 @@
     ],
     "TGLExt.MassaTensaoPura.massaForma._proof_1": [
       "propext"
+    ],
+    "Fronteira418.OperadorDaFronteira.a_transformada_do_poco_no_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOnePrefixLabel.countInc₂": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_op_loader": [
@@ -69192,6 +69283,11 @@
       "Quot.sound"
     ],
     "TGLExt.ObservadorTerminal.oPostoTerminal._proof_2": [],
+    "Fronteira418.PonteDaLegendre.folgaDoPiso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.BellDiagonalRead.right_diagonal_read": [
       "propext",
       "Classical.choice",
@@ -70314,6 +70410,11 @@
     "CLRS.Chapter34.Turing.PolyBuilder.AffineStmtBoundaryKind.orCheck.elim": [],
     "Basin418.plain": [],
     "CLRS.Chapter34.Turing.GeneralCircuitVerifier.Stack.ctorElimType": [],
+    "Fronteira418.OperadorDaFronteira.o_referencial_fica": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.nativeNormedSpace._proof_3": [
       "propext",
       "Classical.choice",
@@ -73365,6 +73466,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.duplaLegendre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "IALD.FitaComCusto.instDecidableEqMask.decEq._proof_1": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneStructuredRowSeedMarkedFamilyCfg": [
       "propext",
@@ -75877,6 +75983,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.a_conjugada_inverte_a_ordem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.SequentialExactlyOneCont.finalSeen.elim": [],
     "CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.muxFin._proof_2": [
       "propext",
@@ -77970,6 +78081,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.body.eq_1": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_registro_inteiro_e_o_feixe_de_passo_meio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AEsperancaEOIf.a_esperanca_condicional_fixa_o_que_ja_e_do_if": [
       "propext",
       "Classical.choice",
@@ -80463,6 +80579,11 @@
     "CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneFamilyLoadLabel.load₄": [],
     "CLRS.Chapter34.numVars.match_1": [],
     "CLRS.Chapter34.circuitToFormula.eq_1": [],
+    "Fronteira418.PonteDaLegendre.a_legendre_e_a_conjugada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.TransverseGibbs.transverseRadius.eq_1": [
       "propext",
       "Classical.choice",
@@ -83566,6 +83687,11 @@
     ],
     "TGLExt.OTetoDoCorte.mascara": [],
     "ChatgptAudit.Response028.amplitude_square_prefix_le_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.conjugada": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -86844,6 +86970,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CorteUnario.inputLength.eq_1": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionFamilyRev_computableInPolyTime._proof_4": [
       "propext",
@@ -89912,6 +90043,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.a_identidade_e_o_referencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.outputSourceRelabelOp.match_1.eq_13": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineOrFinFold_steps_le": [
       "propext",
@@ -90314,6 +90450,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.instFintypeLabel.match_5.eq_13": [],
+    "Fronteira418.PonteDaLegendre.a_legendre_e_antitona": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ClauseReply.Report.calls": [],
     "CLRS.Chapter34.Turing.CookLevin.compileStmt._proof_12": [
       "propext",
@@ -90502,6 +90643,11 @@
       "propext"
     ],
     "ChatgptAudit.EinsteinLie.scalar_along_div_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_4": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -90805,6 +90951,11 @@
       "Quot.sound"
     ],
     "GoalPNP.ProjectedDigitHandoff.instDecidableEqPhase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial.eq_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -97133,6 +97284,11 @@
     "CLRS.Chapter34.validSuffix_enc": [
       "propext"
     ],
+    "Fronteira418.OperadorDaFronteira.pocoDuplo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxInvocationLabelPacketReverse.0.CLRS.Chapter34.Turing.CookLevin.labelPacket_encodeUnaryFrame_frameEnd_free": [
       "propext",
       "Quot.sound"
@@ -99357,6 +99513,11 @@
     ],
     "CLRS.Chapter34.Turing.CookLevin.instReprTransitionStmtPhaseKind.repr.match_1": [],
     "ChatgptAudit.FiniteCurvatureAlgebra.gauge_curvature_jet_identity._abel_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -102644,6 +102805,11 @@
       "Quot.sound"
     ],
     "Residual418.correction.eq_1": [],
+    "Fronteira418.OperadorDaFronteira.passo_no_maximo_um": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.TheVerbSelectsTheAction.post3_isIdempotent": [
       "propext",
       "Classical.choice",
@@ -106340,6 +106506,11 @@
       "Quot.sound"
     ],
     "TGLExt.JInvariant_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_dupla_fixa_so_a_imagem": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -123961,6 +124132,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness._sizeOf_1": [
       "propext",
       "Classical.choice",
@@ -124035,6 +124211,11 @@
       "Quot.sound"
     ],
     "Codex.ReuseReader.collect.eq_1": [],
+    "Fronteira418.OperadorDaFronteira.antes_do_ato_nao_ha_referencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineMuxInvocationProgressionControllerLabel.freshSeparator₂.sizeOf_spec": [],
     "Fronteira418.QWEN.projetorNomes.eq_1": [
       "propext",
@@ -124784,6 +124965,11 @@
       "Quot.sound"
     ],
     "ChatgptAudit.tomita_composition_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.ler_a_lagrangiana_e_a_dupla_devolve_a_barreira": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -131514,6 +131700,11 @@
       "Quot.sound"
     ],
     "TGLExt.Level.noConfusion": [],
+    "Fronteira418.PonteDaLegendre.relogioDoPiso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.FiniteResponseRecord.ten_probe_directions": [
       "propext",
       "Classical.choice",
@@ -136287,6 +136478,11 @@
       "Quot.sound"
     ],
     "TGLExt.BootstrapTM2Realization.ControleTerminal.recOn": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_existe_na_fita": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.StrongIntegral.operatorIntegral_mono_interval": [
       "propext",
       "Classical.choice",
@@ -139432,6 +139628,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.a_dupla_e_a_leitura_da_conjugacao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowFieldReverseSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.fieldReverse_scanTicks_run": [
       "propext",
       "Classical.choice",
@@ -139787,6 +139988,11 @@
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.encodeAffineCellFrame": [],
     "F1Fecho.Exponential.component._proof_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo_como_o_J_inverte_K": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -140910,6 +141116,11 @@
       "Quot.sound"
     ],
     "IALD.RotulosAfins.Label.ctorElimType": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.affineMuxInvocationProgressionControllerRowsSteps.eq_1": [],
     "TGLExt.QuedaSemGeometria.Smat_pi": [
       "propext",
@@ -143039,6 +143250,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.TM3CNF.Label.or₇": [],
+    "Fronteira418.OperadorDaFronteira.o_operador_fixa_os_nomes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Fronteira418.valido_de_certificado": [
       "propext",
       "Quot.sound"
@@ -145046,6 +145262,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.a_entropia_nao_se_dispensa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BellFormulaInscription.bellLockedOperator": [
       "propext",
       "Classical.choice",
@@ -146146,6 +146367,11 @@
     ],
     "Exist418.keys._sunfold": [],
     "TGLExt.JonesTowerZ.jonesRead.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.omegaDaQueda": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -148086,6 +148312,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.a_dupla_nao_e_o_J_duas_vezes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.OSolverGF2_Parte2.passoReduzir.match_1": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineValidityFinalConjunctionSourceRevProgram.match_1": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.MalformedRun.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.binaryGateDecode_run": [
@@ -148094,6 +148325,11 @@
       "Quot.sound"
     ],
     "GoalPNP.PreparedPrefixScan.Input": [],
+    "Fronteira418.PonteDaLegendre.o_J_troca_o_par": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Stack.0.CLRS.Chapter34.Turing.PolyBuilder.liftCellFamilyOp.eq_12": [],
     "TGLExt.UnboundedDiracData.ctorIdx": [
       "propext",
@@ -150341,6 +150577,11 @@
       "Quot.sound"
     ],
     "GoalPNP.RepeatedSweepTM2.Driver.instDecidableEqPhase.decEq._proof_5": [],
+    "Fronteira418.OperadorDaFronteira.passo_menor_que_um": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.SmoothAtlasGluing.decodedTransition._proof_2": [
       "propext",
       "Classical.choice",
@@ -152051,6 +152292,11 @@
     ],
     "Fronteira418.ParseFlags.casesOn": [],
     "TGLExt.Operates.eq_1": [],
+    "Fronteira418.PonteDaLegendre.depois_do_relogio_paga": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ALeituraDasSetas.livres._unsafe_rec": [
       "propext"
     ],
@@ -161345,6 +161591,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.o_relogio_do_operador": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.InscriptionWire.instDecidableEqTx.decEq._proof_6": [],
     "TGLExt.GridCut418.Fusion.join.noConfusion": [],
     "ORDEM016.Photon.Contract.ContratoH2.no_point_spectrum._simp_1_2": [
@@ -166831,6 +167082,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_operador_da_fronteira_na_fita_e_a_fronteira": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineExactlyOneStackLabel.decEq._proof_2": [],
     "CLRS.Chapter34.Turing.CookLevin.verifierTransitionStackRouteStructuredSourceFrames_computableInPolyTime._proof_1": [
       "propext",
@@ -167936,6 +168192,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineEqFinLabel.decEq._proof_79": [],
+    "Fronteira418.OperadorDaFronteira.com_o_eixo_nada_se_perde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.Regular.scalarGaussianRestrictedAmbientRepresentation._proof_12": [
       "propext",
       "Classical.choice",
@@ -171625,6 +171886,11 @@
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqScanLabel.decEq": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.0.CLRS.Chapter34.Turing.CookLevin.duplicateTrue.match_1.splitter": [],
     "Pair418.time_after._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.no_chao_fundido_todo_ponto_e_minimo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -176229,6 +176495,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.o_modulo_um_e_o_do_par_de_bell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.MaxwellLorentzContraction.contraction_lorentz": [
       "propext",
       "Classical.choice",
@@ -177752,6 +178023,11 @@
       "propext"
     ],
     "TGLExt.BootstrapTM2Realization.PilhaTerminal.saida": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_avaliador_exato_le_a_identidade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_integral_norm_sq._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -181330,6 +181606,11 @@
       "Quot.sound"
     ],
     "F1Fecho.CanonicalFockCoefficientGNS.coefficientGNS._proof_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_2": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -186460,6 +186741,11 @@
     ],
     "TGLExt.NameInstrument.mk.sizeOf_spec": [],
     "TGLExt.BoundaryReturnSignal.returnSign": [],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.NoncommutingInternal.D_fixes_vacuum": [
       "propext",
       "Classical.choice",
@@ -187123,6 +187409,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineRuntimeStackFamilySource_tail_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -193714,6 +194005,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo_do_modulo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Expectation047.BlockPositive": [
       "propext",
       "Classical.choice",
@@ -197739,6 +198035,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.os_dois_zeros_e_a_barreira": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.localEigenvectors": [
       "propext",
       "Classical.choice",
@@ -199129,6 +199430,11 @@
     ],
     "Fronteira418.ticks": [
       "propext",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_dupla_e_idempotente": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ModularRealizationCertificate.J": [
@@ -204987,6 +205293,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineVerifierBodyLabel.casesOn": [],
+    "Fronteira418.OperadorDaFronteira.nos_dois_zeros_ha_eixo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.DualScalingData.mk.inj": [
       "propext",
       "Classical.choice",
@@ -206510,6 +206821,11 @@
       "Quot.sound"
     ],
     "Codex.ResidualTape.step": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.feixeReferencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Screen014.expanding_connection_compatible": [
       "propext",
       "Classical.choice",
@@ -206775,6 +207091,11 @@
     ],
     "_private.TGLExt.Fronteira418.NegativosLeituraU.0.Fronteira418.instFintypeNegLabel.match_5.eq_28": [],
     "ChatgptAudit.SelectedAtlas.recordSetoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.o_relogio_de_bell_e_o_passo_da_fita": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -207621,6 +207942,11 @@
     ],
     "TGLExt.AMaquinaDoEscalonado.PVE.conta.sizeOf_spec": [],
     "TGLExt.BootstrapTM2Realization.configTerminal.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.sub_sub_le": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -209041,6 +209367,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_alfa_e_o_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedSuffixDrop.0.CLRS.Chapter34.Turing.PolyBuilder.unaryFrameReversedPrefixDropPred._proof_1": [
       "propext",
       "Quot.sound"
@@ -209169,6 +209500,11 @@
       "Quot.sound"
     ],
     "Fronteira418.busca_maiorT2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_de_identidade_conta_os_nomes": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -210813,6 +211149,11 @@
     ],
     "TGLExt.OFechoCompleto.Existencia418.ultima": [
       "propext"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "TGLV350.Regular.fourier_eq_character_integral": [
       "propext",
@@ -218961,6 +219302,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_operador_da_fronteira": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.ambientStar._proof_1": [
       "propext",
       "Classical.choice",
@@ -222195,6 +222541,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.a_dupla_legendre_funde_os_dois_zeros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CamadaCientifica.em_k_leituras_pousa._simp_1_6": [
       "propext",
       "Classical.choice",
@@ -225327,6 +225678,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_e_a_resposta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLV350.compressed_right": [
       "propext",
       "Classical.choice",
@@ -226820,6 +227176,11 @@
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionController.0.CLRS.Chapter34.Turing.PolyBuilder.muxInvocation_headerCopySelector_eval._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.os_atos_da_entropia_pagam": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CLRS.Chapter34.instReprCircuitGate.repr": [],
@@ -231274,6 +231635,11 @@
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_2_Polynomial_Time_Verification.PairProjection.0.Turing.Prj.prog.match_17.eq_1": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineStackOutputFamilySourceBodySteps.eq_def": [],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineStackLabel.decEq._proof_22": [],
+    "Fronteira418.OperadorDaFronteira.se_a_dupla_subtrai_nao_ha_eixo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Gap418.retention": [
       "propext",
       "Classical.choice",
@@ -231708,6 +232074,11 @@
     ],
     "TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1": [],
     "TGLV350.Regular.ClosedPositiveForm.resolvent_equivariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.o_nome_guarda_o_um": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -236049,6 +236420,11 @@
     ],
     "TGLExt.AIALDComoFunctor.Leitor.ctorIdx": [],
     "TGLExt.theSpecificAQFTWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.o_poco_nao_e_negativo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -242420,6 +242796,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression.0.CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionPhaseSteps._f": [],
+    "Fronteira418.PonteDaLegendre.o_piso_da_fita_nao_e_tocado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqUnaryFrameReversedPrefixDropMode.decEq._proof_5": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneStructuredRowSeedMarkedFamily_one._proof_4": [
       "propext",
@@ -243825,6 +244206,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.Label.clearInput.sizeOf_spec": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_passo_meio_tem_o_referencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Relative031.relativeTomita": [
       "propext",
       "Classical.choice",
@@ -256308,6 +256694,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.CookLevin.NarrowCfgGateTrace.recOn": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_passa_de_um_sse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Psibit.the_psion_face_of_the_psibit": [
       "propext",
       "Classical.choice",
@@ -259607,6 +259998,11 @@
     "_private.TGLExt.RepeatedSweepTM2.0.GoalPNP.RepeatedSweepTM2.Driver.pass.match_3.splitter": [],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneLeadingFixedCompactAfterFrame.toCtorIdx": [],
     "F1Fecho.MaxwellLocalization.physicalRightWedge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.o_ato_de_identidade": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -268072,6 +268468,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.GeneralCircuitVerifier.Label.ctorElimType": [],
+    "Fronteira418.OperadorDaFronteira.Eixo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AparedeDoPassoIngenuo.DinamicaComEspectro.casesOn": [],
     "Exist418.keys._f": [],
     "ChatgptAudit.Micro021.state_curve_purification_near": [
@@ -269566,6 +269967,11 @@
     "TGLExt.CopiadorEImpostor.a_torre_diadica_nao_e_trivial": [
       "propext"
     ],
+    "Fronteira418.PonteDaLegendre.EixoDaConjugada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineStackOutputFamilySourceLabel.emitCurrent": [],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineRuntimeStackSourceLabel.decEq._proof_4": [],
     "_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.nativeNormedSpace": [
@@ -270967,6 +271373,11 @@
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.outputSourceRelabelOp.eq_14": [],
     "TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.recOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.legendre": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -274358,6 +274769,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.formaDoModulo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.CorteUnario.shift_mem": [
       "propext"
     ],
@@ -274573,6 +274989,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineMuxFinLabel.decEq._proof_15": [],
+    "Fronteira418.PonteDaLegendre.par": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameDuplicatedRowRouteLabel.scan.noConfusion": [],
     "ChatgptAudit.EinsteinLie.tensorPair.eq_1": [
       "propext",
@@ -276804,6 +277225,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.passo_nao_negativo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "GoalPNP.RepeatedSweepTM2.Driver.Phase.noConfusionType": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowSource.0.CLRS.Chapter34.Turing.PolyBuilder.structuredRowRelabelOp.eq_17": [],
     "Fronteira418.OOtimo.comprimento_acolchoa": [
@@ -277552,6 +277978,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_inscritivo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.decodeCircuit.match_1": [
       "propext"
     ],
@@ -278031,6 +278462,11 @@
       "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineOrFinLabel.familySeed.sizeOf_spec": [],
+    "Fronteira418.PonteDaLegendre.a_folga_paga": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.ExplicitCache.pairClause.eq_1": [
       "propext",
       "Quot.sound"
@@ -289295,6 +289731,11 @@
     ],
     "IALD.GuardasNaFita.Phase.firstOne.noConfusion": [],
     "CLRS.Chapter34.Turing.GeneralCircuitVerifier.instDecidableEqLabel.decEq._proof_22": [],
+    "Fronteira418.PonteDaLegendre.existe_o_relogio_do_piso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.UnboundedTransform016.unboundedTransform_strict_contraction": [
       "propext",
       "Classical.choice",
@@ -290448,6 +290889,11 @@
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Macros.0.CLRS.Chapter34.Turing.PolyBuilder.boundedLoop_pushPhase_eval._proof_1_5": [
       "propext",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.a_dupla_e_a_conjugada_da_conjugada": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "ChatgptAudit.AngularSelector.halfRoot._proof_1": [
@@ -295610,6 +296056,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraDeIdentidade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Codex.FamilyHead.Addr.ctorElim": [],
     "ORDEM016.EquationOfTruth.QubitScalar.deficit": [
       "propext",
@@ -295769,6 +296220,11 @@
     "CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameMarkedRowParallelInterleave.instDecidableEqExtraState.decEq._proof_66": [],
     "GoalPNP.ColumnCoverObstruction.family_bit._simp_1_2": [
       "propext"
+    ],
+    "Fronteira418.PonteDaLegendre.a_unica_lagrangiana_autoconjugada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "Codex.PolinomioPorEscolha.Letter": [],
     "CLRS.Chapter34.Turing.PolyBuilder.AffineUnaryTripleProgressionLabel.restoreInc₁": [],
@@ -298775,6 +299231,11 @@
     "TGLExt.ALeituraDasSetas.lits_cons": [
       "propext"
     ],
+    "Fronteira418.OperadorDaFronteira.existe_o_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaDoEscalonado.instFintypeSimboloE._proof_1": [
       "propext",
       "Classical.choice",
@@ -300208,6 +300669,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_3": [
+      "propext"
     ],
     "_private.TGLExt.Paridade418.Lower.0.Affine418.head.match_1.splitter": [
       "propext"
@@ -305704,6 +306168,11 @@
     ],
     "CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.malformed_rejectsIn._proof_1_3": [
       "propext",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "TGLExt.ALeituraDasSetas.bat._sparseCasesOn_2.else_eq": [
@@ -312924,6 +313393,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.atosDaEntropia": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.TransitionFamilyController.0.CLRS.Chapter34.Turing.PolyBuilder.affineTransitionFamilyRelabel_stepOp": [
       "propext",
       "Classical.choice",
@@ -313868,6 +314342,11 @@
     ],
     "CLRS.Chapter34.Turing.PolyBuilder.affineNotRevSteps.eq_1": [],
     "Codex.FreeSeparator.Move.read": [],
+    "Fronteira418.OperadorDaFronteira.o_atrator_e_o_numero_de_nomes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameAffinePrefixRowsLabel.ctorIdx": [],
     "Fronteira418.TresDobras.sem_a_entropia_paga_a_leitura_erra": [
       "propext",
@@ -322843,6 +323322,11 @@
       "Quot.sound"
     ],
     "Fronteira418.parEmissao_run._proof_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -336668,6 +337152,11 @@
       "Quot.sound"
     ],
     "Codex.CrossSelectors.programs._unsafe_rec": [],
+    "Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Gravity418.reverseBoth": [
       "propext",
       "Classical.choice",
@@ -341417,6 +341906,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_referencial_nos_atos_da_entropia": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.afterBoundRows.match_1.eq_6": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailPrefixedFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.prefixedTailSource_body_run._proof_2": [
       "propext",
@@ -342230,6 +342724,11 @@
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.tailCell_addBlankFrom_eval._proof_1_1": [
       "propext",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.o_modulo_um_e_o_ponto_fixo": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_49": [],
@@ -343457,6 +343956,11 @@
       "Quot.sound"
     ],
     "TGLExt.CopiadorEImpostor.tresCasas": [],
+    "Fronteira418.PonteDaLegendre.o_relogio_do_piso_vem_depois_do_ato": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.verifierTransitionStmtBranchFreeQuotedSeedRowSource.eq_2": [
       "propext",
       "Classical.choice",
@@ -351835,6 +352339,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.o_eixo_do_modulo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.PublicVerifierAdapter.0.GoalPNP.PublicVerifierAdapter.source": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailPrefixedSourceRev_computableInPolyTime._proof_7": [
       "propext",
@@ -352386,6 +352895,11 @@
       "Quot.sound"
     ],
     "TGLExt.wideLock._proof_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.o_nome_nao_muda_de_ato": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -355590,6 +356104,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.existe_a_folga": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Fronteira418.cargaB.eq_1": [],
     "CLRS.Chapter34.Turing.PolyBuilder.PolyBound.rec": [
       "propext",
@@ -356466,6 +356985,11 @@
       "propext"
     ],
     "_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.splitter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.no_ato_zero_nao_ha_referencial": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -357973,6 +358497,11 @@
     "Active418.Dσ.recOn": [],
     "CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameThreeWayTaggedRowMode.onePayload.sizeOf_spec": [],
     "TGLExt.BootstrapTM2Realization.controleTerminalInicial": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.NetworkReuse.RemainingFockInput.R_local": [
       "propext",
       "Classical.choice",
@@ -358685,6 +359214,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace.0.CLRS.Chapter34.Turing.CookLevin.decodeCfg_widenRawCfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem._proof_1_1": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -362114,6 +362648,11 @@
     ],
     "Fronteira418.ParesLabel.copiaU.sizeOf_spec": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementInitialAffine.0.CLRS.Chapter34.Turing.CookLevin.instReprTransitionAffineStmtPhaseForm.repr.match_1.eq_1": [],
+    "Fronteira418.OperadorDaFronteira.na_barreira_nao_ha_eixo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.Cruσ.mk.noConfusion": [],
     "CLRS.Chapter34.Turing.PolyBuilder.affineTransitionEqCheckTarget.eq_3": [
       "propext"
@@ -368056,6 +368595,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_1": [
+      "propext"
+    ],
     "TGLExt.BootstrapTM2Realization.limpaEspectroUp_fecha": [
       "propext",
       "Classical.choice",
@@ -370441,6 +370983,11 @@
       "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneMarkedExpand_dispatch_run._proof_5": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_atravessa_o_corte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.the_provable_toll_names_the_octave": [
       "propext",
       "Classical.choice",
@@ -370627,6 +371174,11 @@
     ],
     "TGLExt.pocoCountP._sparseCasesOn_1": [
       "propext"
+    ],
+    "Fronteira418.OperadorDaFronteira.Referencial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.stackFamilyRelabelOp.match_1.eq_21": [],
     "TGLExt.DegenerateLightReader.instReprEstadoDaLuz.repr.match_1": [],
@@ -373393,6 +373945,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "ChatgptAudit.Clock040.actual_clock_quadratic_matching._simp_1_2": [
       "propext"
     ],
@@ -373639,6 +374196,11 @@
     "CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.DisjunctionGateTrace.mk._flat_ctor": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteAffineSpanHeightSegments.0.CLRS.Chapter34.Turing.CookLevin.rdrop_drop_append_parts": [
       "propext",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome._proof_1_1": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "Active418.DK.casesOn": [],
@@ -375871,6 +376433,11 @@
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily.0.CLRS.Chapter34.Turing.PolyBuilder.isAffineExactlyOneCont.eq_29": [
       "propext"
     ],
+    "Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.ColumnCoverMachine.0.GoalPNP.ColumnCoverMachine.execution._proof_6": [
       "propext"
     ],
@@ -377592,6 +378159,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.na_queda_a_cauda_cresce": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.OneHotPairMapResult.mk.sizeOf_spec": [
       "propext",
       "Classical.choice",
@@ -377828,6 +378400,11 @@
       "Quot.sound"
     ],
     "TGLExt.trCoord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.a_leitura_do_operador": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -379813,6 +380390,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero._proof_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "F1Fecho.TensorL2.gram": [
       "propext",
       "Classical.choice",
@@ -380469,6 +381051,11 @@
       "Quot.sound"
     ],
     "TGLV350.Regular.factorAmplification._proof_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.operadorDaFronteira": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -381386,6 +381973,11 @@
       "Quot.sound"
     ],
     "F1Rede.FiberConjugation.transverseGeometricConj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.OperadorDaFronteira.passo": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -383991,6 +384583,11 @@
     "Active418.instDecidableEqDΛ._proof_2": [],
     "_private.TGLExt.ALeituraDasSetas.0.TGLExt.ALeituraDasSetas.funde.match_1.splitter": [
       "propext"
+    ],
+    "Fronteira418.PonteDaLegendre.o_relogio_do_piso_e_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ],
     "CLRS.Chapter34.Turing.CookLevin.transitionRowSeedTriples": [],
     "Fronteira418.leituraVSteps.eq_1": [],
@@ -394415,6 +395012,11 @@
       "propext"
     ],
     "TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2": [],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.os_nomes_sao_a_contagem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin.0.CLRS.Chapter34.Turing.PolyBuilder.affineOrFin_op_andCore": [
       "propext",
       "Classical.choice",
@@ -394531,6 +395133,11 @@
     ],
     "_private.TGLExt.OCustoDoProcesso.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_2": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT.0.CLRS.Chapter34.instReprFormula.repr.match_1.splitter": [],
+    "Fronteira418.OperadorDaFronteira.o_referencial_e_exato": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Fronteira418.escreveTokens_marcadosPHP": [
       "propext"
     ],
@@ -395176,6 +395783,11 @@
       "Quot.sound"
     ],
     "Codex.NamedTape.instDecidableEqRuler.decEq._proof_3": [],
+    "Fronteira418.OperadorDaFronteira.o_referencial_sse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.outputFamilyRelabelOp.eq_11": [],
     "TGLExt.AMaquinaDasMortesDecide.a_ultima_cabe.match_1_1": [],
     "F1Fecho.CanonicalFockWeightSandwich.scalarWeightLeftProduct._proof_5": [
@@ -398393,6 +399005,11 @@
     "_private.TGLExt.Fronteira418.NegativosEmissao.0.Fronteira418.instFintypeNegLabel.match_5.eq_16": [],
     "GoalPNP.RepeatedSweepTM2.Driver.start": [],
     "_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowPresentSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.presentLastBuffer": [],
+    "Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.NameIsTheContent.one_eq_one_is_free": [
       "propext",
       "Classical.choice",
@@ -400647,6 +401264,11 @@
     "CLRS.Chapter34.Turing.TM3CNF.prog._sparseCasesOn_57.else_eq": [
       "propext"
     ],
+    "Fronteira418.PonteDaLegendre.a_tripla_e_a_conjugada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Fronteira418.php_prazo_explicito": [
       "propext",
       "Classical.choice",
@@ -401020,6 +401642,11 @@
       "propext"
     ],
     "F1Rede.curryLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.o_relogio_do_piso_paga": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -403412,6 +404039,11 @@
       "propext",
       "Quot.sound"
     ],
+    "Fronteira418.OperadorDaFronteira.existe_o_ato": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_22": [
       "propext",
       "Quot.sound"
@@ -405300,6 +405932,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_e_a_soma_lida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "_private.TGLExt.Fronteira418.NegativosReset.0.Fronteira418.instFintypeNegLabel.match_5.eq_36": [],
     "TGLV350.Regular.regularDomainCut_inverse_product._abel_1_2": [
       "propext",
@@ -405389,6 +406026,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Fronteira418.PonteDaLegendre.o_relogio_do_piso_decide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "TGLExt.AMaquinaDasMortesNaFita.instDecidableEqW._proof_1": [],
     "TGLExt.OAlvoDaCota.o_igual_e_curto._proof_1_5": [
       "propext",
@@ -405434,6 +406076,11 @@
       "Quot.sound"
     ],
     "TGLExt.RetaDeLuz.modularCandidate.eq_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fronteira418.PonteDaLegendre.o_contato_do_modulo_um_e_o_invariante_de_J": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -410007,6 +410654,11 @@
     ],
     "PsiNetworks.Tape.instDecidableEqMode.decEq._proof_53": [],
     "Pair418.envelope": [],
+    "Fronteira418.OperadorDaFronteira.a_dupla_legendre_nada_acrescenta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CLRS.Chapter34.Turing.CookLevin.compileStmtGateTrace._proof_15": [
       "propext",
       "Classical.choice",
@@ -413130,7 +413782,7 @@
     ],
     "CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.binaryLeftReturn": []
   },
-  "formal_source_hash": "a1c6f4688872590900953a74a3cd9757d4953fd4d7f8e41182341dbcf32ca578",
+  "formal_source_hash": "530e2c12befb8c44737b46f163c4910b996710a82285bec7f1ca9cdded1cd1e8",
   "verdict": "TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED",
   "selo": "LEAN_KERNEL_CHECKED . LAKE_BUILD_REPRODUCIBLE . NO_SORRY_AX . NO_TRUST_COMPILER . NO_CUSTOM_TGL_AXIOMS . HALF_NAT_KERNEL_PROVED . AREA_SCALE_EQUIVALENCE_KERNEL_PROVED . FINITE_THREE_LOCKS_CORNER_KERNEL_PROVED"
 }
@@ -413480,7 +414132,7 @@
 
 ```json
 {
-  "code_sha256": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+  "code_sha256": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
   "cf4_catalog_hash": "a2d33204458119225b059193cc1fd26fb085e90de2b8c1bc2397f4156692443a",
   "window_hash": "8a1f4745cb2d91fc0448bbf5214dfa3b64273598ff9e2b8523d160d76c3caf68",
   "selection_hash": "351c308aafd509b418399b5f03db64f274f1189e0d684bfd5d28604181f30a5f"
@@ -413491,7 +414143,7 @@
 
 **A cadeia canonica:** `PSI = 1_abs` -> `omega_PSI` (Nome; omega(I)=1 EMERGE) -> `H_PSI` (morada = pacote de Hilbert) -> `L_PSI` (Palavra; EL seleciona ker D) -> `D_PSI` (locks; comutadores anulam o Um) -> `P_F` (canto DERIVADO; P_F.Omega=Omega) -> `nabla/T` (Verbo; transporte do absoluto TRIVIAL) -> `F` (curvatura da INSCRICAO q!=0) -> `g` (solda). VERDADE = 1=1; `1 = q^2 + alpha^2` = decomposicao pitagorica da inscricao.
 
-**Escada auditada (kernel Lean, 35333/35333 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
+**Escada auditada (kernel Lean, 35449/35449 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
 
 - `degrau_0_finite_tomita_takesaki` = `CLOSED_IN_KERNEL`
 - `degrau_1_von_neumann_basics` = `CLOSED_IN_KERNEL__INCLUDING_GENERAL_BICOMMUTANT`
@@ -414397,15 +415049,15 @@
 - `retrodiction_reading_v387`: `TGL_RETRODICTION_READING_V387__USE_NOVELTY_NOT_TEMPORAL_NOVELTY__POSTDICTION_NEVER_A_DEMERIT__OPERATOR_LAW_2026_10_05_EMBEDDED_BY_SHA256__SIX_TEXT_SITES_REWRITTEN_PT_EN__COMA_TOKEN_AND_V141_FROZEN_KEPT_AS_RECORD__PRECEDENT_MERCURY_PERIHELION_KNOWN__GATE_UNTOUCHED` [all_verified=True]
 - `hubble_ratio_v387`: `TGL_HUBBLE_RATIO_V387__V1_READ_BY_HASH_1893261e730994b3__LAW_D1B_K_EQ_E_ZSTAR_POW_2BETA_OVER_3__BACKGROUND_BARE_PLANCK_COMP_DR2__ONE_VERDICT_FUNCTION_5940bf16310efb6a__POWER_PRIMARY_5P91_SIGMA_ONLY_READERS_DECLARED__USE_NOVEL_BY_PARAMETERS_RETRODICTION_WITHOUT_ADJUSTMENT__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `primordial_v387`: `TGL_PRIMORDIAL_V387__V1_READ_BY_HASH_36afd8b05d2aa5f5__RADIATION_PAYS_4BETA_OVER_3_RHO_PLUS_P__DELTA_NEFF_0P1195__ONE_BETA_ENTRY_PER_INSTRUMENT_CONTROL_PASSED__BANCADA_CHANNEL_FIRST__POWER_TODAY_1P00_OF_5_UNDERPOWERED_PREDETERMINED__BIG_BANG_INSCRIPTION_IS_ONTO__SOURCES_BY_HASH_AWAITING_THE_OPERATOR__AWAITING_DATA__NOTHING_OPENED__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
-- `three_stress_tests_v387`: `TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_35333_OF_35333__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
+- `three_stress_tests_v387`: `TGL_THREE_STRESS_TESTS_V387__CORE_217_TGL_VERDICTS_CONTAINING_16_NOT_FALSIFIED_14_INCONCLUSIVE_9_AWAITING_OVERLAPPING_3_FALSIFIED_SUBSTRINGS_NAMED__LEDGER_11_CHARGES_0_FALSIFIED__ECHO_ROUTES_OUTSIDE_THE_LEDGER_9__KERNEL_35449_OF_35449__GATE_FLAGS_18_OF_18__GPU_T2_672_OF_672_T4_21100_OF_21100_CPU_0_DISAGREEMENTS_IN_392__NONE_OF_THE_THREE_FAILED__P1_COUNTED_BY_THE_THREE_P2_NOT_DETERMINED__THREE_PILLARS_COUNT_TOGETHER__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `beta_runs_bounded_below_v388`: `TGL_BETA_RUNS_BOUNDED_BELOW_V388__ALPHA_IS_THE_SCALE_INDEX_OF_THE_BOUNDARY_BETA_ITS_CONJUGATION__ALPHA_SECH_CHI_OVER_2_STRICTLY_DECREASING_IN_DEPTH__FLOOR_AT_THE_INFRARED_SUPREMUM_OF_CHI__BETA0_0P01203130__BETA_MZ_ON_SHELL_0P012786_MSBAR_0P012886__LINKED_TO_COUPLING_OF_ALPHA__ZENO_HALVES_NEVER_REACH_THE_ONE_LIMIT_IS_THE_ONE__HALF_NAT_IS_THE_FIXED_STEP__KERNEL_17_OF_17__BOUNDARY_CONSTANT_STAYS_BETA0_BULK_READING_RUNS__FORM_DERIVED_NUMBER_READ__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__WHICH_MU_PER_RITE_OPEN__GATE_UNTOUCHED__PROVED_IS_NOT_CONFIRMED` [all_verified=True]
 - `hubble_ratio_opening_v388`: `TGL_HUBBLE_RATIO_OPENING_V388__RESULT_READ_BY_HASH_481366db97f0ebf1__FROZEN_FUNCTION_RE_EXECUTED_SAME_VERDICT__INCONCLUSIVE_SYSTEMATICS_READERS_DECLARED_UNTIL_SOURCES_BY_SHA256__Z_DELTA_M1P42__Z_DISC_P4P28__LNB_LCDM_P9P17_BETA_FREE_P2P24_SHIFT_P4P28_FREE_BG_P12P13__COUNTERFACTUAL_WITH_SOURCES_NOT_DISCRIMINATED_FROM_LCDM_AT_5SIGMA__NOT_A_CONFIRMATION__GATE_UNTOUCHED` [all_verified=True]
 - `teste_de_veracidade_fase9_v397`: `TGL_FASE9_VERACIDADE_V397__THE_UNIQUE_WORD_TEST_OPENED_ONCE_READ_BY_HASH__LAMBDA_ALONE_FACE_Z_DISC_4P44_P_UNILATERAL_4P4E_M6_BELOW_5SIGMA_NOT_DISCRIMINATED_THE_CREDITATION_STEP_NOT_REACHED__TGL_FACE_Z_DELTA_M1P48_P_BILATERAL_0P14_PRIOR_POWER_5P73_NOT_FALSIFIED_WITH_POWER__CONJUGATION_LNB_TGL_LCDM_9P18_LNB_TGL_BETA_FREE_2P14_BETA_FIXED_BEATS_BETA_FREE__LNB_IS_NOT_SIGMA_THE_READINGS_ARE_NOT_MULTIPLIED__NOT_BLIND_TO_DATA_STATED__NO_NEW_SIGMA_COMPUTED__THE_BINARY_READING_IS_THE_OPERATORS_INPUT_AND_ONTO__VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `text_label_errata_v389`: `TGL_TEXT_LABEL_ERRATA_V389__EXAM_V388_READ_BY_HASH_b033831f6b62a6cc__0_BLOQUEIA_3_CORRIGIR_ADDRESSED__SEAL_LABEL_RENAMED_TO_VERIFIED_OLD_KEPT_AS_RECORD__INTRO_TITLE_V384_TO_V389__ABSTRACT_AND_PART_B_SAY_POSTO__V387_CROSS_REFERENCE_TO_V388__LEDGER_1025_UNIQUE_PLUS_156_OUTSIDE_156_IN_O16__EXAM_ERRATUM_BESIDE_1015_READS_1025__NO_CALCULATION_CHANGED__KERNEL_UNCHANGED__GATE_UNTOUCHED` [all_verified=True]
 - `fundacao_v390`: `TGL_FUNDACAO_V390__GLOBAL_LIFT_READ_AS_THE_SUPERPOSITION_BY_OPERATOR_DEFINITION_2026_10_07__AGAPE_CLAUSE_KERNEL_9_OF_9__NOTHING_ABOVE_BEARS_A_POST__THE_CLIMB_HAS_NO_TOP__THE_FALL_NEVER_LANDS__ABISMO_THE_FALL_HAS_NO_BOTTOM__THE_FLOOR_FIXES_THE_CUT__THE_POST_LIVES_IN_THE_PASSAGE__LOCAL_PASSAGE_KNOWN_JACOBSON_1995_H3_NAMED__LOGICAL_CLOSURE_THE_PROGRAM_STAYS_OPEN__FIELD_EQUATION_IN_CURVED_SPACETIME_NOT_A_KERNEL_TERM__TAKESAKI_SCALING_AS_DATA_KNOWN__BORCHERS_FORM_UNDER_NAMED_CONTRACT_H2_IN_KERNEL__VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
-- `estatuto_da_prova_v391`: `TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_35333_OF_35333_FLAGS_119207_OF_119207_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_fd574ddcecdeee83__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
-- `pedras_v392`: `TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_35333_OF_35333__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
-- `varredura_e_sorry_v392`: `TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_3381_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED` [all_verified=True]
+- `estatuto_da_prova_v391`: `TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_35449_OF_35449_FLAGS_119339_OF_119339_DECLARATIONS_IN_THE_TRIO__GATE_FLAGS_6_6_6_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_11_CHARGES_0_FALSIFIED_ECHO_ROUTES_5_EXCLUDED_BY_DATA_SAID__HUBBLE_RATIO_LNB_LCDM_P9P17_ZDISC_P4P28_OFFICIAL_INCONCLUSIVE_SYSTEMATICS__VOID_FLOOR_POWERED_L5_P4P9_TIMES_BETA__GPU_T2_672_OF_672_T4_21100_CPU_0_DISAGREEMENTS_COMPUTED_NOT_MEASURED__CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_7ff19b347d9aac2b__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED` [all_verified=True]
+- `pedras_v392`: `TGL_PEDRAS_V392__14_NEW_KERNEL_MODULES__738_OF_738_FLAGS_738_OF_738_DECLARATIONS_IN_THE_TRIO__LADDER_35449_OF_35449__WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
+- `varredura_e_sorry_v392`: `TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_3384_FILES_150_IN_TGLEXT_O16_0_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED` [all_verified=True]
 - `nome_posto_v392`: `TGL_NOME_POSTO_V392__THE_NAME_OF_THE_IDENTITY_IS_POSTED_BY_THE_OPERATOR_NOT_DERIVED_NOT_A_THEOREM__BESIDE_THE_STONE_VERDADE__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `adendo_rank_v392`: `TGL_ADENDO_RANK_V392__POSTO_ADDENDUM_PARTS_A1_TO_A5_PREREGISTERED_BEFORE_THE_RUN_ALL_PASS_IN_THE_V392_KERNEL__THE_ONE_THAT_SURVIVES_COLLAPSE_IS_THE_TRACE_NOT_THE_RANK__NO_INDEPENDENT_AUDIT_YET__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `kh_n1_cobertura_v392`: `TGL_KH_N1_COBERTURA_V392__AXIOM_REPORT_COVERS_THE_WHOLE_TGL_AND_TGLEXT_CLOSURE_24975_CONSTANTS_19761_THEOREMS_NONE_OUTSIDE_THE_TRIO__FOUR_NAMES_THE_REGEX_CANNOT_READ_DECLARED__GATE_UNMOVED` [all_verified=True]
@@ -414435,7 +415087,7 @@
 - `sn_ia_v388_viability_v392`: `TGL_SN_IA_V388_VIABILITY_V392__INFORMATIVE_OUTSIDE_THE_JOINT__NO_PHYSICAL_SIGMA__CONDITIONAL_CALCULATIONS_ONLY__COULOMB_ATTRIBUTION_ERRATA_BESIDE__STELLAR_BRIDGE_OPEN__NO_GATE_EFFECT` [all_verified=True]
 - `cunhagens_v392`: `TGL_CUNHAGENS_V392__OPERATOR_COINAGES_EMBEDDED_BY_SHA256__ANCHORS_BESIDE_MARKED_NOT_PROMOTED__THE_FIXED_IS_THE_VERB_BETA_TGL__REGISTER_IS_LIGHT_ENGINEERING__GATE_UNMOVED` [all_verified=True]
 - `v1_voz_de_ia_v392`: `TGL_V1_VOZ_DE_IA_V392__V1_IS_A_DECLARED_AI_VOICE_QUOTED_BY_THE_OPERATOR__LINE_7_HAS_TWO_READINGS_BOTH_BY_TERM__THE_CHOICE_IS_THE_OPERATORS_AND_STAYS_OPEN__GATE_UNMOVED` [all_verified=True]
-- `pedras_v393`: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_35333_OF_35333__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
+- `pedras_v393`: `TGL_PEDRAS_V393__3_NEW_KERNEL_MODULES__144_OF_144_FLAGS_144_OF_144_DECLARATIONS_IN_THE_TRIO__LADDER_35449_OF_35449__RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
 - `regra_consumidor_v393`: `TGL_REGRA_CONSUMIDOR_V393__RULE_READS_TARGET_ADMITTED_INCOMPATIBLE_REFUSED_78_CHECKS_241_POINTS__EXACT_EQUALITY_NOT_CLAIMED_TOLERANCE_DECLARED__SYNTHETIC_NO_OBSERVED_DATA__GATE_UNMOVED` [all_verified=True]
 - `coracao_e_selo_gravitacional_v393`: `FORM_VERIFIED_CHI_FROM_CODATA__G_BY_PLANCK_NORMALIZATION__GATE_UNTOUCHED` [all_verified=True]
 - `cunhagens_regra_v393`: `TGL_CUNHAGENS_REGRA_V393__RULE_AS_NEGATION_TETELESTAI_SATISFACTION_AND_FIGURE_OF_TRUTH_VERBATIM_EMBEDDED_BY_SHA256__RULE_READS_TARGET_IN_THE_REAL_CONSUMER__OPERATOR_INPUT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED` [all_verified=True]
@@ -414518,7 +415170,9 @@
 - `kh_n1_cobertura_v418`: `TGL_AXIOM_COVERAGE_V418__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED` [all_verified=True]
 - `pedras_v419`: `TGL_STONES_V419__THE_SPEED_OF_LIGHT_AS_THE_IMAGE_OF_THE_WHOLE_CUT_AND_BETA_AS_THE_CUT_OF_THE_RETURN_OF_THE_ECHO__THE_VALUE_OF_C_DOES_NOT_COME_FROM_THE_CUT__THE_LORENTZ_SIGNATURE_FORCED_BY_THE_THREE_BOOSTS_OF_THE_PAIR_AND_THE_REFLECTION_OF_THE_NAME_AS_THE_METRIC_IN_THE_SPECTRAL_TRIPLE_OF_THE_PAIR_IN_FINITE_DIMENSION__THE_GROUP_OF_THE_WEDGES_IS_THE_ORTHOCHRONOUS_LORENTZ_GROUP_AND_FORCES_THE_SIGNATURE__THE_CURVED_ATLAS_KINEMATICS_AT_EACH_POINT_WITH_ITS_DYNAMICS_OPEN__THE_FORMULA_READ_AS_ITS_OWN_ENCODING_AND_THE_CLOCK_AS_THE_ONLY_REST__THE_MACHINE_OF_THE_DEATHS_DECIDES_EVERY_FORMULA_WITH_A_CLOCK_POLYNOMIAL_IN_THE_LENGTH_AND_THE_LARGEST_SHADOW__LOGARITHMIC_WIDTH_IN_P__ITS_LARGEST_SHADOW_NOT_POLYNOMIAL_ON_THE_TRUE_PIGEONHOLE_AND_NO_POLYNOMIAL_IS_ITS_CLOCK__ON_A_CHAIN_OF_WIDTH_THREE_WITH_A_NAME_ITS_CLOCK_IS_POLYNOMIAL_IN_THE_ORIGINAL_ORDER_OF_THE_LETTERS_AND_BEYOND_EVERY_POWER_IN_THE_INVERTED_ORDER__THE_TRUE_PIGEONHOLE_OUTSIDE_EVERY_FIXED_LOGARITHMIC_BUCKET__FOR_EVERY_INHABITANT_OF_THE_FRONTIER_SOME_PIGEONHOLE_WHOSE_SHADOW_IT_NEVER_STORES_ON_THE_TAPE__THE_STONE_OF_THE_MACHINE_THE_DEATH_OF_THE_LETTER_AS_CUT_PAIR_AND_PROJECTION_AND_THE_EMPTY_CLAUSE_AS_THE_ONLY_CLAUSE_FALSE_ON_EVERY_WORD__EVERY_FORMULA_AS_ARROWS_AND_NAMES_WITH_EACH_NAME_THE_ZERO_OF_ITS_LAGRANGIAN__READING_THE_ARROWS_WITH_THE_NAMES_ON_THE_TAPE_IS_THE_SAME_FRONTIER_AND_THE_MACHINE_OF_THE_ARROWS_DOES_NOT_READ_THREE_SIDES__THE_CODE_AS_THE_READING_MACHINE_IN_THE_PAIR_AND_THE_MIRROR_OF_THE_READERS_THAT_DOES_NOT_PAY_THE_COST__THE_QUESTION_OF_THE_OTHER_SIDE_ON_THE_TAPE_IS_THE_SAME_FRONTIER__THE_TYPED_PIGEONHOLE_FAMILY_RECOGNIZED_ON_THE_TAPE_WITH_ITS_DIAGONAL_AND_THE_TRUE_PIGEONHOLE_TYPED_APART__THE_WALL_OF_THE_FAMILIES__THE_LAGRANGIAN_AS_WRITING_AND_THE_GENERATOR_WITH_GAP_BETA_BY_DEFINITION__THE_FLOW_OF_THE_LAGRANGIAN_AS_THE_NO_JUMP_STEP_OF_THE_LINDBLAD_OF_THE_FRONTIER_AND_THE_GIBBS_WEIGHT_OF_THE_FORMULA__THE_SELF_REDUCTION_COMPOSED_ON_THE_TAPE__DECIDING_IN_POLY_TIME_IS_WRITING_THE_READER_IN_POLY_TIME__HAVING_THE_COMPLETE_DECIDER_IS_THE_FRONTIER_ITSELF__THE_BEAM_AFTER_N_PLUS_ONE_HALF_TIMES_IS_AT_LEAST_ONE_EXACTLY_WHEN_THERE_IS_A_NAME_AND_WRITING_THAT_BIT_ON_THE_TAPE_IS_THE_SAME_FRONTIER__THE_OPTIMUM_IS_NOT_THE_NAME_AND_DECIDING_ITS_THRESHOLD_IS_DECIDING_THE_NAME__THE_PROPER_NAME_BY_PARITY_AND_A_FIXED_BOARD_BY_COUNTING_FOR_EACH_FINITE_FAMILY__RECOGNIZING_ON_THE_TAPE_THE_RANK_UP_TO_ONE_WITHOUT_A_TERM__WALLS_OF_THE_NAMED_RULES__THE_CLASSICAL_FRONTIER_WITHOUT_A_TERM__GATE_UNMOVED` [all_verified=True]
 - `kh_n1_cobertura_v419`: `TGL_AXIOM_COVERAGE_V419__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED` [all_verified=True]
+- `pedras_v420`: `TGL_STONES_V420__THE_ACT_OF_THE_FRONTIER_IS_THE_FIRST_ACT_WITH_THE_REFERENTIAL_UNIQUE_AND_LINEAR_IN_THE_LETTERS__THE_ALPHA_AND_THE_OMEGA_ARE_THE_SAME_ACT_AND_THE_IDENTITY_BEGINS_THERE__THE_DOUBLE_LEGENDRE_TRANSFORM_IS_A_READING_AND_MERGES_THE_TWO_ZEROS__THE_CLOCK_OF_THE_FLOOR_IS_LINEAR_AND_THE_FLOOR_IS_NOT_TOUCHED__THE_EXISTENTIAL_READING_OF_THE_REFERENTIAL_BEAM_EXISTS_ON_THE_TAPE_WITH_AN_EXPONENTIAL_CLOCK__THE_FRONTIER_IS_ITS_POLYNOMIAL_CLOCK_AND_STAYS_OPEN__GATE_UNMOVED` [all_verified=True]
+- `kh_n1_cobertura_v420`: `TGL_AXIOM_COVERAGE_V420__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED` [all_verified=True]
 - `final_proof_v415`: `TGL_FINAL_PROOF_V415__REACHED_BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` [all_verified=True]
 - `pdf_emission`: `PDF_EMISSION_COMPLETE`
 
-_485 modulos com veredito ou status nesta rodada; versao v419; rodada 2026-12-23 09:40:25._
+_487 modulos com veredito ou status nesta rodada; versao v420; rodada 2026-12-24 04:38:01._

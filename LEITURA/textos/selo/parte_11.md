@@ -1,14 +1,19 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
 # `um_absoluto_selo.json` — part 11 of 11 · parte 11 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 833505 bytes, sha256 `ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece`
-- this part · esta parte: bytes [798479, 833505) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 834761 bytes, sha256 `6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d`
+- this part · esta parte: bytes [798520, 834761) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_10.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+  "profile_conjugation_errata": "ERRATA_OF_CONSTRUCTION__THE_TOWER_INNER_PRODUCT_USES_THE_PROFILE_WEIGHTS_WHICH_ALTERNATE__THE_EARLIER_CONJUGATION_WAS_TWISTED_BY_THE_UNIFORM_CHAIN_DENSITY__THOSE_THEOREMS_REMAIN_TRUE_BUT_DO_NOT_SERVE_THE_CERTIFICATE__CORRECTION_BESIDE_NOT_OVER",
+  "profile_conjugation": "THE_PROFILE_ROOT_IS_HERMITIAN_AND_INVERTS__IT_FACTORS_AT_THE_STEP_BECAUSE_THE_WEIGHTS_OBEY_THE_SAME_PRODUCT_RECURSION__THE_PROFILE_CONJUGATION_CROSSES_THE_STEP__THIS_IS_THE_ONE_THAT_CAN_SERVE_THE_CERTIFICATE",
+  "telescoping_profile": "THE_COMMON_DENOMINATOR_REVEALS_THE_IDENTITY__PRODUCT_EQUALS_DIFFERENCE_FOR_CONSECUTIVE_RECIPROCALS__TWELVE_IS_THREE_TIMES_FOUR__THE_LADDER_TELESCOPES_AND_CLOSES_AT_EXACTLY_ONE__ARITHMETIC_FACE_OF_OMEGA_I_EQUALS_ONE",
+  "exonerated_demon": "THE_DEMON_IS_EXONERATED__THE_RATIO_IS_ONE_IFF_THE_SITE_IS_BALANCED__ASYMMETRY_IS_DISTINGUISHABILITY__SEPARATION_IS_NOT_FREE__THE_ACCUSATION_WAS_NEVER_PROOF__TWO_EARLIER_WAVES_WERE_THE_SAME_LOOP",
+  "divisors_of_six": "THE_FLOOR_WEIGHTS_OVER_TWELVE_ARE_THE_DIVISORS_OF_SIX__THEY_SUM_TO_TWELVE_BECAUSE_SIX_IS_PERFECT__AND_THE_SITE_LAW_IS_DECREMENT__WEIGHT_ONE_OVER_N_GIVES_RATIO_ONE_OVER_N_MINUS_ONE__FOUND_ON_THE_OPERATOR_PAPER",
   "profile_isometry": "THE_ISOMETRY_IS_PAID_WITH_THE_RIGHT_DENSITY__THE_TOWER_STATE_IS_THE_TRACE_AGAINST_THE_PROFILE_DENSITY__THE_TOWER_INNER_PRODUCT_IS_THE_GNS_PRODUCT_WITH_THE_PROFILE_ROOT__ANTI_ISOMETRY_APPLIES_WITHOUT_ADAPTATION__FIFTH_CLAUSE",
   "profile_descent": "THE_PROFILE_CONJUGATION_COMMUTES_WITH_THE_PUSH_AND_DESCENDS_TO_THE_COLIMIT__INVOLUTIVE_THERE__VACUUM_FIXED__ISOMETRY_STILL_TO_BE_LIFTED_FROM_FLOOR_TO_COLIMIT__EXTENSION_AND_COMMUTANT_REMAIN",
   "profile_duality": "THE_ALGEBRAIC_CORE_OF_BOTH_COMMUTANT_CLAUSES__LEFT_BECOMES_RIGHT_WITH_THE_FACTOR_EXPLICIT__ONTO_THE_RIGHTS__RIGHT_COMMUTES_WITH_EVERY_LEFT__THE_CONJUGATE_OF_A_LEFT_CENTRALIZES_THE_GENERATORS",
@@ -99,20 +104,20 @@ The seal: every sha256, the gate · o selo
   "the_alpha_and_the_omega": "TGL_PAIR_MEASURED__ONE_EQUALS_ONE_TRUE_BY_OMEGA_AND_ALPHA__ONE_EQUALS_ZERO_FALSE_BY_NOMINAL_CATEGORY__ZERO_NOMINAL_WITHOUT_PROJECTION__BETA_IS_THE_COST_OF_THE_DISTINCTION__PAIR_EQUALS_TGL_IS_A_DECLARED_ONTO_READING",
   "amplitude_defect": 0.10902544754078644,
   "sha256": {
-    "um.py": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
-    "um_absoluto_manifest.md": "5e152699d63ba7dd7f725b1280d627ba6706faf76bcd1b1e2aaedbe1d64c5300",
-    "um_absoluto.json": "173fc487abf0237eae0fcdefd8b74a1cfdb7f6b0c245e36aaf2427c67d1032a8",
-    "um_absoluto_forma_canonica.md": "a18fa4e64c45b02fdf0c21bb47ef7ac986dd9d9caf9ee924740210db2a7c994e",
-    "um_absoluto_pt.tex": "de48701c7864658c9e3ac7a8fb4f697cfffeac0237bb99996f094a1f911847dc",
-    "um_absoluto_en.tex": "3434405d9d14d1176b3201e0b2db18a024076010caf1bdd50aefed8e48ff44f0",
-    "um_absoluto_pt.pdf": "f02003a0f8d5d8ee080c13afd0ce1b47e76f628aa89441a61e25fbb78587881e",
-    "um_absoluto_en.pdf": "d19be2c6e9710e1dbe163c437af06785ab0938bc4f1cebed4d804830cb4215a9",
+    "um.py": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
+    "um_absoluto_manifest.md": "1af3e8ac90c3d58076740fe028d6184a7446a90ae7b423bcb334bf91420dcfbe",
+    "um_absoluto.json": "2abae36aa8ecf6bce44b85be0e1b4995f1a6a3d3358268d8c9bdc72d081c22d1",
+    "um_absoluto_forma_canonica.md": "08eef276d1ddec01337071c648623f7d4e1a773d506e768214a4147218e116af",
+    "um_absoluto_pt.tex": "4ee8c3df2e512fb53510c9793e7510394bcfd30d18b53fa66cafe0c9d45a7365",
+    "um_absoluto_en.tex": "4a14a7b019c834dab8cd002d9cf8b4bbd67b00b5c50116ccd933285d32b93845",
+    "um_absoluto_pt.pdf": "0868cb3a4a78307d731629d4d8bb74d8717bab6fb78e467740dabbf0e6562915",
+    "um_absoluto_en.pdf": "55612f951d2bab7c3c3b7e23162d8ab3d4a24725d20742312df467bdfd45db03",
     "fig_escada_qg.pdf": "2db77df0a9e85c5418501cf0de361b704447bd40d909bac8a387628444fb4ac8",
     "fig_banda_beta.pdf": "dd953f1e75f445a112963fc9b036299f63ed6dcdf4a16d8c0382b490fd6fad1b",
     "fig_piso_vazios.pdf": "c6e8260ceff24114d2a9248889fa87832009ef6390f5f8a6dceb3ed3bf155be1",
     "fig_cadeia_inscricao.pdf": "7ccc2c0a41da34a2442e1c853b4778d174329ec9d8dd739e4f41cb999883d068",
-    "tgl_kernel_proof_manifest.json": "f62f3716918fa2c38a792d7434d4b87f22802735c2373a459fc77b0e77c10c39",
-    "um_absoluto_pilar_quantico.json": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f"
+    "tgl_kernel_proof_manifest.json": "f29a3bc088b1f4c6794deeb6787364b1a84a910ea1a8c4bc343ba6f393f164ae",
+    "um_absoluto_pilar_quantico.json": "df56d7a3fa55093a9de79a30edf8bf9355d3946f97b684eaf65c42542ce93fbd"
   },
   "not_sealed_this_run": {
     "formais": [],
@@ -131,14 +136,14 @@ The seal: every sha256, the gate · o selo
     "verdict": "TGL_SELO_PELA_PROPRIA_TECNOLOGIA_V399__SECOND_WITNESS_BESIDE_SHA256__EXACT_RECONSTRUCTION__NO_SINGLE_PART_SUFFICES__NO_CRYPTOGRAPHIC_CLAIM__GATE_UNTOUCHED",
     "all_verified": true,
     "perfil": "ACOM-INT-C96-Q8",
-    "bytes": 74255245,
-    "sha256_do_um_py": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
-    "psi_sha256": "6572ffe304293fcf29537cde8ad5068ad8b4142f8301e9ec66a2a8b294227cb5",
-    "theta_sha256": "d1792ece80b0a53e47d454340c10c767cb1bad139ead2432db8f97acf4922a5a",
-    "kappa_sha256": "210f7329f9acfd9c3d37ff3c042ae60b5572726e8bce4ca7a8988f2752ae8639",
+    "bytes": 74491824,
+    "sha256_do_um_py": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
+    "psi_sha256": "8e432f6a5e3093aa23bd013b5d6f17e6654f9995c53c74a5d1a0c7c1401d2b90",
+    "theta_sha256": "75a05d4ce8e8b0cc0c66aa092d3de8ed633dae3dd65fd7e0cefe4495e5e3d516",
+    "kappa_sha256": "5589860da3e6e5c090f617ed756abb6e33dad987ef382892497e98d943fdc8be",
     "bloco_embutido_sha256": "afc80b740f71ca0ab3cabb998679018d26035c86bd1d35671edb3a5fba0a61c4",
     "controles_negativos": [
-      13,
+      12,
       true
     ],
     "does_not_gate_core": true

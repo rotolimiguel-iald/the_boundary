@@ -2099,3 +2099,6 @@ import TGLExt.Fronteira418.OFluxoEOLindblad
 import TGLExt.AFormulaEAParidadeDoPar
 import TGLExt.ONomeProprioEAPlacaAjustada
 import TGLExt.OLeitorDoNomeProprio
+import TGLExt.Fronteira418.OOperadorDaFronteira
+import TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+import TGLExt.AFronteiraEOCustoExistencialDoFeixe

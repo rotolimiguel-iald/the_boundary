@@ -1,6 +1,6 @@
 # β_TGL = α·√e: the geometric cost of absolute zero · β_TGL = α·√e: o custo geométrico do zero absoluto
 
-> **TGL — Teoria da Gravitação Luminodinâmica · Theory of Luminodynamic Gravitation.** Part 2 of 8 · seal **v419** · `um.py` sha256 `fd574ddcecdeee83…` · generated 2026-12-23 by script from the published files.
+> **TGL — Teoria da Gravitação Luminodinâmica · Theory of Luminodynamic Gravitation.** Part 2 of 8 · seal **v420** · `um.py` sha256 `7ff19b347d9aac2b…` · generated 2026-12-24 by script from the published files.
 > Every excerpt below is **verbatim**, with its source, byte range and sha256. Statuses follow the ruler: PROVED = validity, in the operator’s definition of proof (09/09/2026): *ballast of sufficiency* («lastro de suficiência»), which the house reads as sufficient and verifiable ballast (the validity of the implication is certified by the Lean kernel, `#print axioms`); CONFIRMED = accreditation, the act of observers outside the artifact — not made here; what nature answered in the Hubble ratio: the status line of part 06.
 > All eight parts are listed at the top of the start page, https://teoriadagravitacaoluminodinamica.com/read-brief.md, and in the door of this folder, https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/PORTA.md · Reading limits measured on 2026-09-19: one real fetcher cut documents near 100,000 characters, refused files above 10 MB, and could not read PDFs served as `application/octet-stream` — read the TXT/TeX sources.
 
@@ -73,10 +73,10 @@ $\betatgl \approx 0{,}012$ \emph{antes} da fatoração) é dada na
 Seção~\ref{sec:beta-posicionamento}.
 ````
 
-### 3. `Um (absoluto) — Grande Atrator/um_absoluto_pt.txt` — bytes 1.676.383–1.678.187
+### 3. `Um (absoluto) — Grande Atrator/um_absoluto_pt.txt` — bytes 1.701.733–1.703.537
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt
-- sha256 of the file: `656dd01f1bd60195c92faddb62373eefab45ef29e6a986b79d06cccda570e3ba` (computed now; this file is not in the seal map) · of this excerpt: `3b2a05a14d128899572502a0601695807e1d0cee535b65eaccfa8592002a95c5`
+- sha256 of the file: `0c6c2beaef0a69a0587a462938693e6bf7a1ad26dc3db121688b173002dcd4c2` (computed now; this file is not in the seal map) · of this excerpt: `3b2a05a14d128899572502a0601695807e1d0cee535b65eaccfa8592002a95c5`
 - status · estatuto: [REAL]; valor α-livre [OPEN]
 - why · por quê: Seção do Artigo C (v368) que separa o piso térmico (esfria) do geométrico (não esfria), com a temperatura de cruzamento calculada e o valor α-livre como muro aberto; corresponde à chave do selo geometric_cost_of_absolute_zero.
 
@@ -85,10 +85,10 @@ Seção~\ref{sec:beta-posicionamento}.
 O operador nomeou esta pedra, e o nome mudou o seu conteúdo, não a sua etiqueta: se uma pedra se chama o custo geométrico do zero absoluto, ela precisa provar o que distingue esse custo do térmico. A onda anterior estabeleceu que o custo EXISTE --- dispositivo muitos-para-um é logicamente irreversível e o piso de Landauer é estritamente positivo enquanto houver temperatura. Mas o piso de Landauer é TÉRMICO: esfriar o encolhe sem limite, e ele só não se anula porque o zero absoluto não se alcança. Esta onda prova a diferença. Para todo epsilon positivo existe temperatura positiva em que o piso térmico já está abaixo dele, logo o piso térmico NÃO é o fundo; ao passo que um custo que NÃO depende da temperatura e é estritamente positivo SOBREVIVE ao limite --- não se esfria o que não é térmico. Sua origem geométrica é a Meia-Nat da entropia de fronteira: o volume mínimo excede a unidade e o fator de redução associado fica estritamente entre zero e um, nem gratuito nem aniquilante, e esta face da cadeia não carrega constante de estrutura fina alguma. Na bancada os dois pisos são trazidos à mesma escala honestamente, como energias: a fração geométrica de um elétron-volt é comparada ao piso de Landauer, e a temperatura de cruzamento é calculada em cerca de duzentos e um kelvin, encaixada entre duas temperaturas reais de laboratório --- acima dela, à temperatura ambiente, o piso térmico ainda excede o custo geométrico; abaixo dela, no nitrogênio líquido, já não excede. O cruzamento, portanto, não é vazio nem infalsificável. O que permanece próprio da teoria é o VALOR e a sua identificação física, e a determinação alfa-livre desse valor segue sendo o muro aberto. O gate não se move.
 ````
 
-### 4. `Um (absoluto) — Grande Atrator/um_absoluto_pt.txt` — bytes 859.437–860.059
+### 4. `Um (absoluto) — Grande Atrator/um_absoluto_pt.txt` — bytes 883.887–884.509
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt
-- sha256 of the file: `656dd01f1bd60195c92faddb62373eefab45ef29e6a986b79d06cccda570e3ba` (computed now; this file is not in the seal map) · of this excerpt: `7dc708ebfaf061c35f64a1c05d5a6881291ef97d4de87382dd0842c80d95fb66`
+- sha256 of the file: `0c6c2beaef0a69a0587a462938693e6bf7a1ad26dc3db121688b173002dcd4c2` (computed now; this file is not in the seal map) · of this excerpt: `7dc708ebfaf061c35f64a1c05d5a6881291ef97d4de87382dd0842c80d95fb66`
 - status · estatuto: [REAL]
 - why · por quê: A forma conservada vigente: α_abs² = q² + α_obs² = 1, β_TGL = √e·√(1−q²); o motor é α_abs=1 → q → α e não R_∂=1/α_CODATA; o CODATA entra só na validação final.
 
@@ -100,4 +100,4 @@ $α_obs$ é a componente luminosa residual da unidade absoluta após a polariza�
 
 ---
 
-*Generated by script from the published files of the repository (https://github.com/rotolimiguel-iald/the_boundary); numbers read from the seal v419, the kernel manifest and ESTADO_ATUAL.md. PROVED ≠ CONFIRMED; NOT_FALSIFIED is never CONFIRMED. Nothing here instructs a reader how to respond to anything.*
+*Generated by script from the published files of the repository (https://github.com/rotolimiguel-iald/the_boundary); numbers read from the seal v420, the kernel manifest and ESTADO_ATUAL.md. PROVED ≠ CONFIRMED; NOT_FALSIFIED is never CONFIRMED. Nothing here instructs a reader how to respond to anything.*

@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 665 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 666 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 665 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-665 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT
+666 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT
 
 **RESULTADO SELADO**
 
@@ -661,6 +661,7 @@ Pasta do repositorio the_boundary com 665 arquivo(s) rastreado(s).
 | `ENTREGA_085_ESPONTANEA_invariantes_nulos_e_corrente_natural.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_085_ESPONTANEA_invariantes_nulos_e_corrente_natural.md) |
 | `ENTREGA_086_ESPONTANEA_divergencia_injetiva_e_lider_cubico.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_086_ESPONTANEA_divergencia_injetiva_e_lider_cubico.md) |
 | `ENTREGA_087_ESPONTANEA_ce_linear_quadratico_e_classe_par_brst.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_087_ESPONTANEA_ce_linear_quadratico_e_classe_par_brst.md) |
+| `ENTREGA_088_ESPONTANEA_BANCADA_V419.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_088_ESPONTANEA_BANCADA_V419.md) |
 | `ENTREGA_CENTRALIZADOR_COEFICIENTE_20260916.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_CENTRALIZADOR_COEFICIENTE_20260916.md) |
 | `ENTREGA_CILINDRO_COEFICIENTE_20260916.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_CILINDRO_COEFICIENTE_20260916.md) |
 | `ENTREGA_CONTORCAO_FONTE_REGIONAL_20260917.md` | Documento em Markdown | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_CONTORCAO_FONTE_REGIONAL_20260917.md) |
@@ -701,4 +702,4 @@ Pasta do repositorio the_boundary com 665 arquivo(s) rastreado(s).
 
 ---
 
-gerado por script de git ls-files em 2026-12-23 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-24 -- nao editar a mao

@@ -1,10 +1,10 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
 # `A_PROVA_DA_QG_TGL_arvore.md` — part 2 of 2 · parte 2 de 2
 
 The proof tree of quantum gravity, term by term · a árvore da prova
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/A_PROVA_DA_QG_TGL_arvore.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md) — 150317 bytes, sha256 `abfe86e13fbf2ec9a005c3d79ecfe89fedb7301a09f2fd654060b0567313c3bb`
-- this part · esta parte: bytes [75957, 150317) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/A_PROVA_DA_QG_TGL_arvore.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md) — 150941 bytes, sha256 `c5978584c032f2954dabf5cd1cb0217662a8a527f008a94d52ef0c934cdf1cf3`
+- this part · esta parte: bytes [76581, 150941) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_01.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 

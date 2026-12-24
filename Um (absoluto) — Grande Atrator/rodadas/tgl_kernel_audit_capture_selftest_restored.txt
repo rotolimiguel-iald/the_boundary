@@ -1,7 +1,7 @@
 # stage: _selftest_restored
 # cmd: C:\Users\rotol\.elan\bin\lake.EXE env lean TGL/Audit.lean
 # returncode: 0
-# len(stdout)=31651703 len(stderr)=0
+# len(stdout)=31683515 len(stderr)=0
 --- STDOUT ---
 HalfNat.halfNat_of_selfConjugate : ∀ (x : ℝ), x = 1 - x → x = 1 / 2
 HalfNat.selfConjugate_halfNat_unique : ∀ (x : ℝ), x = 1 - x ↔ x = 1 / 2
@@ -13077,6 +13077,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineNotFamilyLabel.loader.in
 'CLRS.Chapter34.Turing.PolyBuilder.AffineNotFamilyLabel.loader.inj' does not depend on any axioms
 TGL_DECL_SOURCE	Verbo418.tape_roundtrip	TGLExt.Verbo418.TapeResponse
 'Verbo418.tape_roundtrip' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_referencial_e_a_carga_paga	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_referencial_e_a_carga_paga' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	PsiNetworks.Net.below	TGLExt.RedesDeCadeias
 'PsiNetworks.Net.below' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.Verdade.refPost.eq_1	TGLExt.Verdade
@@ -15067,6 +15069,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionDispatchFalseArmCoordi
 'CLRS.Chapter34.Turing.CookLevin.transitionDispatchFalseArmCoordinateSeeds_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.ADobraComoCondicaoDeLeitura.0.TGLExt.ADobraComoCondicaoDeLeitura.termFm	TGLExt.ADobraComoCondicaoDeLeitura
 '_private.TGLExt.ADobraComoCondicaoDeLeitura.0.TGLExt.ADobraComoCondicaoDeLeitura.termFm' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_3	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionEqTaggedRowFamily	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowTaggedValues
 'CLRS.Chapter34.Turing.CookLevin.verifierTransitionEqTaggedRowFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Machine.0.CLRS.Chapter34.Turing.PolyBuilder.compile_iterate	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Machine
@@ -17177,6 +17181,8 @@ TGL_DECL_SOURCE	Turing.TM2AndOr.instDecidableEqAndOrSt.decEq._proof_20	TGLExt.CL
 'Turing.TM2AndOr.instDecidableEqAndOrSt.decEq._proof_20' does not depend on any axioms
 TGL_DECL_SOURCE	IALD.RotulosAfins.Constraint.ctorElim	TGLExt.RotulosAfins
 'IALD.RotulosAfins.Constraint.ctorElim' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.SemPerda	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.SemPerda' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneSeedCarrierSource.0.CLRS.Chapter34.Turing.PolyBuilder.seedCarrierRelabelLoaderOp.eq_14	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneSeedCarrierSource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneSeedCarrierSource.0.CLRS.Chapter34.Turing.PolyBuilder.seedCarrierRelabelLoaderOp.eq_14' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.OLeitorDoPostoUm.no_posto_um_o_nome_e_o_lido	TGLExt.OLeitorDoPostoUm
@@ -17493,6 +17499,8 @@ TGL_DECL_SOURCE	F1Fecho.RegularCoefficient.circularSmear_energySquare	TGLExt.F1F
 'F1Fecho.RegularCoefficient.circularSmear_energySquare' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.unaryFrameAffinePrefixRowsRev_computableInPolyTime._proof_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameAffinePrefixRows
 'CLRS.Chapter34.Turing.PolyBuilder.unaryFrameAffinePrefixRowsRev_computableInPolyTime._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_dupla_do_poco_nao_e_negativa	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_dupla_do_poco_nao_e_negativa' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.scalarRightRegularization._proof_6	TGLExt.V350ScalarRightRegularization
 'TGLV350.Regular.scalarRightRegularization._proof_6' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.QGClosureCertificateStrong.frame	TGLExt.BenchCertificate
@@ -18459,6 +18467,8 @@ TGL_DECL_SOURCE	TGLV350.Regular.scalarRightPairVector_of_pair	TGLExt.V350ScalarR
 'TGLV350.Regular.scalarRightPairVector_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ExpectationInput.pullback	TGLExt.TheOathOnTheTower
 'TGLExt.ExpectationInput.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_3	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OTrianguloAberto.resto._f	TGLExt.OTrianguloAberto
 'TGLExt.OTrianguloAberto.resto._f' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.ImportedSQ.FockCertificate.trace_dual_scaling	TGLExt.TheImportedSecondQuantization
@@ -19053,6 +19063,8 @@ TGL_DECL_SOURCE	TGLExt.IALD.the_leak_is_any_rate	TGLExt.IALD
 'TGLExt.IALD.the_leak_is_any_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	IALD.RedeComoCNF.evaluate	TGLExt.RedeComoCNF
 'IALD.RedeComoCNF.evaluate' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.Identidade	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.Identidade' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.encodeAffineUnaryTripleProgressionFamily_eq_encodeUnaryFrame	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgressionRowMark
 'CLRS.Chapter34.Turing.PolyBuilder.encodeAffineUnaryTripleProgressionFamily_eq_encodeUnaryFrame' depends on axioms: [propext]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameThreeWayTaggedRowRoute.0.CLRS.Chapter34.Turing.PolyBuilder.threeWay_many_ticks	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameThreeWayTaggedRowRoute
@@ -23375,6 +23387,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowParallelInterleaveInput.0.CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameMarkedRowParallelInterleave.extraProgram.match_8.splitter' depends on axioms: [propext]
 TGL_DECL_SOURCE	ChatgptAudit.Optical043.optical_equilibrium_columns	TGLExt.OpticalEquilibriumScreen
 'ChatgptAudit.Optical043.optical_equilibrium_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_piso_de_bell_nao_tem_relogio	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_piso_de_bell_nao_tem_relogio' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.OrthantRelation.forbid	TGLExt.RelacaoEmFase
 'Codex.OrthantRelation.forbid' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineOrFinGroup_steps_le._proof_1_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin
@@ -23405,6 +23419,8 @@ TGL_DECL_SOURCE	TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_ha_nome	TGLExt.ADob
 'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_ha_nome' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.TheFlowLawD1a.the_flow_law_D1a	TGLExt.TheFlowLawD1a
 'TGLExt.TheFlowLawD1a.the_flow_law_D1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.atoDaFronteira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.atoDaFronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.ModTickLabel.inicio.elim	TGLExt.Fronteira418.PombosModuloTick
 'Fronteira418.ModTickLabel.inicio.elim' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineUnaryTripleProgressionLabel.next	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression
@@ -25165,6 +25181,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleMapSource.0.CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineUnaryTripleMapLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OFechoCompleto.Existencia418.ate_m._proof_1_4	TGLExt.Existencia418.Limits.ReadDeadline
 'TGLExt.OFechoCompleto.Existencia418.ate_m._proof_1_4' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.passo_positivo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.passo_positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionDispatchBranchTrueArmCoordinateFrameStream_computableInPolyTime	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxTrueArmBranchFrames
 'CLRS.Chapter34.Turing.CookLevin.verifierTransitionDispatchBranchTrueArmCoordinateFrameStream_computableInPolyTime' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.CircuitPrefix.0.CLRS.Chapter34.Turing.PolyBuilder.liftInputGateOp.match_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.CircuitPrefix
@@ -26647,6 +26665,8 @@ TGL_DECL_SOURCE	TGLExt.BootstrapFamilyProbe.family_input_length	TGLExt.FamilyLen
 'TGLExt.BootstrapFamilyProbe.family_input_length' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OFechoComoProjecao.Fecho418.o_fecho_e_monotono	TGLExt.Fecho418.ReadPR
 'TGLExt.OFechoComoProjecao.Fecho418.o_fecho_e_monotono' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.formaDoModulo._proof_1	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.formaDoModulo._proof_1' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.Trinity.vivo_sem_letras	TGLExt.Trinity
 'TGLExt.Trinity.vivo_sem_letras' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	Codex.FamilyHead.step	TGLExt.LeitorDaFamilia
@@ -28377,6 +28397,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT.0.Turing.TM2CS.prog.match_1.eq_2' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowTaggedValues.0.CLRS.Chapter34.Turing.CookLevin.encodeUnaryFrame_flatMap	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowTaggedValues
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowTaggedValues.0.CLRS.Chapter34.Turing.CookLevin.encodeUnaryFrame_flatMap' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_tem_o_referencial	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_tem_o_referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.scalarStarCoreAdd._proof_13	TGLExt.V350ScalarClosedTomita
 'TGLV350.Regular.scalarStarCoreAdd._proof_13' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ACorrecaoDaEscalonadora.passo_drenaInsereFinal_valor	TGLExt.ACorrecaoDaEscalonadora
@@ -29113,6 +29135,8 @@ TGL_DECL_SOURCE	Pair418.rerun._proof_1_1	TGLExt.Pareamento418.Pairing
 'Pair418.rerun._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.invalidGate_run	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.MalformedRun
 'CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.invalidGate_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_le_por_baixo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_le_por_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitVerifier.instDecidableEqReturn.decEq._proof_8	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.VerifierMachine.Basic
 'CLRS.Chapter34.Turing.GeneralCircuitVerifier.instDecidableEqReturn.decEq._proof_8' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.AMorteEARessurreicao.paridade2.eq_1	TGLExt.AVacuidadeDosContratos
@@ -37007,6 +37031,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.VerifierInput.Arms.0.CLRS.Chapter34.Turing.CookLevin.VerifierInput.buildSeparatorNotsPrefix_wires_eq._proof_1_5' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	Affine418.add	TGLExt.Paridade418.Affine
 'Affine418.add' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Trinity.sonda_compromete._f	TGLExt.Trinity
 'TGLExt.Trinity.sonda_compromete._f' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionEqRowMarkedProgressions	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqRowSentinel
@@ -37055,6 +37081,8 @@ TGL_DECL_SOURCE	F1Fecho.OrbitalScreen.helicityUnitary_diagonal_ae	TGLExt.F1Fecho
 'F1Fecho.OrbitalScreen.helicityUnitary_diagonal_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.BoundaryReturnAndNeutrinoEscape.IdentityPreservingChannel.mk.noConfusion	TGLExt.BoundaryReturnAndNeutrinoEscape
 'TGLExt.BoundaryReturnAndNeutrinoEscape.IdentityPreservingChannel.mk.noConfusion' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_2	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_2' depends on axioms: [propext]
 TGL_DECL_SOURCE	_private.TGLExt.LeituraCertificada.0.Codex.CertifiedRead.resolve.match_1.splitter	TGLExt.LeituraCertificada
 '_private.TGLExt.LeituraCertificada.0.Codex.CertifiedRead.resolve.match_1.splitter' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosModuloV.0.Fronteira418.negCfg.match_1.splitter	TGLExt.Fronteira418.NegativosModuloV
@@ -38447,6 +38475,8 @@ TGL_DECL_SOURCE	TGLExt.AFronteiraEOUnicoPortao.soLeida	TGLExt.AFronteiraEOUnicoP
 'TGLExt.AFronteiraEOUnicoPortao.soLeida' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_one._proof_19	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_one._proof_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Cocycle030.likelihoodPrefix	TGLExt.SummableLikelihoodGenerator
 'ChatgptAudit.Cocycle030.likelihoodPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Turing.TM2Comp.pushCount.eq_3	TGLExt.CLRSLean.Chapter_34.Section_34_1_Polynomial_Time.Composition
@@ -39033,6 +39063,8 @@ TGL_DECL_SOURCE	TGLExt.ATomitaOndeHaTraco.PesoComTraco.noConfusion	TGLExt.ATomit
 'TGLExt.ATomitaOndeHaTraco.PesoComTraco.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierInputBound_le_height	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.VerifierInput.Support
 'CLRS.Chapter34.Turing.CookLevin.verifierInputBound_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_na_fita_e_a_fronteira	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_na_fita_e_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionDispatchListFinalMuxOffsetAffine.eq_def	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionTailAffine
 'CLRS.Chapter34.Turing.CookLevin.transitionDispatchListFinalMuxOffsetAffine.eq_def' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqUnaryFrameFixedPrefixSpliceLabel.decEq.match_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedPrefixSplice
@@ -47993,6 +48025,8 @@ TGL_DECL_SOURCE	AuditF13v31.LightNetStandardWedgeDataBGL.toLightNetData	TGLExt.L
 'AuditF13v31.LightNetStandardWedgeDataBGL.toLightNetData' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.muxFin.congr_simp	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.BundleCombinators
 'CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.muxFin.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_linear	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneSeedCarrierLabel.emitRowBase.elim	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneSeedCarrierSource
 'CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneSeedCarrierLabel.emitRowBase.elim' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameThreeWayTaggedRowMode.zeroPayload.noConfusion	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameThreeWayTaggedRowRoute
@@ -50385,6 +50419,8 @@ TGL_DECL_SOURCE	Fronteira418.parseMarked	TGLExt.Fronteira418.NegativosParserComp
 'Fronteira418.parseMarked' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.unaryFramePeriodicRowContentReverseStepsFrom.eq_def	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFramePeriodicRowContentReverse
 'CLRS.Chapter34.Turing.PolyBuilder.unaryFramePeriodicRowContentReverseStepsFrom.eq_def' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_legendre_e_uma_leitura	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_legendre_e_uma_leitura' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierValidityRowHaltedMarkedOperandFrames_computableInPolyTime	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorValidityRowHaltedOperands
 'CLRS.Chapter34.Turing.CookLevin.verifierValidityRowHaltedMarkedOperandFrames_computableInPolyTime' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.dualSupportCommutingMap_star_cancel	TGLExt.V350DualFixedFormAffiliation
@@ -51311,6 +51347,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.CfgMuxResult	TGLExt.CLRSLean.Cha
 'CLRS.Chapter34.Turing.CookLevin.CfgMuxResult' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.MassaTensaoPura.massaForma._proof_1	TGLExt.MassaTensaoPura
 'TGLExt.MassaTensaoPura.massaForma._proof_1' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_transformada_do_poco_no_zero	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_transformada_do_poco_no_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOnePrefixLabel.countInc₂	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOnePrefixSource
 'CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOnePrefixLabel.countInc₂' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_op_loader	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
@@ -52499,6 +52537,8 @@ TGL_DECL_SOURCE	TGLExt.lockFlow._proof_10	TGLExt.AQFTCoreInhabitant
 'TGLExt.lockFlow._proof_10' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ObservadorTerminal.oPostoTerminal._proof_2	TGLExt.ObservadorTerminal
 'TGLExt.ObservadorTerminal.oPostoTerminal._proof_2' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.folgaDoPiso	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.folgaDoPiso' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.BellDiagonalRead.right_diagonal_read	TGLExt.BellDiagonalRead
 'TGLExt.BellDiagonalRead.right_diagonal_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Gate.recOn	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT
@@ -53143,6 +53183,8 @@ TGL_DECL_SOURCE	Basin418.plain	TGLExt.Residuo418.Reader
 'Basin418.plain' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitVerifier.Stack.ctorElimType	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.VerifierMachine.Basic
 'CLRS.Chapter34.Turing.GeneralCircuitVerifier.Stack.ctorElimType' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_referencial_fica	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_referencial_fica' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.nativeNormedSpace._proof_3	TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2
 '_private.TGLExt.F1Fecho394.CanonicalFockActualRootCutFormsR2.0.F1Fecho.CanonicalFockActualRootCutFormsR2.nativeNormedSpace._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	GoalPNP.SharedResidualRefusal.no_polynomial_dispatch_bound._proof_1_1	TGLExt.SharedResidualRefusal
@@ -54921,6 +54963,8 @@ TGL_DECL_SOURCE	Fronteira418.modTick_sem_envolvente._proof_1_1	TGLExt.Fronteira4
 'Fronteira418.modTick_sem_envolvente._proof_1_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionFinalAndFrame	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionTailCoordinates
 'CLRS.Chapter34.Turing.CookLevin.transitionFinalAndFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.duplaLegendre	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.duplaLegendre' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	IALD.FitaComCusto.instDecidableEqMask.decEq._proof_1	TGLExt.FitaComCusto
 'IALD.FitaComCusto.instDecidableEqMask.decEq._proof_1' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneStructuredRowSeedMarkedFamilyCfg	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource
@@ -56365,6 +56409,8 @@ TGL_DECL_SOURCE	ChatgptAudit.LocalDynamics.local_dynamics_zero_equiv	TGLExt.Loca
 'ChatgptAudit.LocalDynamics.local_dynamics_zero_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.EquationOfTruth.NegativeControls.C1_2_kernel_selected	TGLExt.O16.TheEquationOfTruth_T20_controles_v3_Integration_v2
 'ORDEM016.EquationOfTruth.NegativeControls.C1_2_kernel_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_conjugada_inverte_a_ordem	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_conjugada_inverte_a_ordem' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.SequentialExactlyOneCont.finalSeen.elim	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOne
 'CLRS.Chapter34.Turing.PolyBuilder.SequentialExactlyOneCont.finalSeen.elim' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.muxFin._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder.FiniteFamily
@@ -57643,6 +57689,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Aperiodic046.flow_average_limit	TGLExt.AperiodicPha
 'ChatgptAudit.Aperiodic046.flow_average_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.body.eq_1	TGLExt.FitaDoResiduo
 '_private.TGLExt.FitaDoResiduo.0.Codex.ResidualTape.body.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_registro_inteiro_e_o_feixe_de_passo_meio	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_registro_inteiro_e_o_feixe_de_passo_meio' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AEsperancaEOIf.a_esperanca_condicional_fixa_o_que_ja_e_do_if	TGLExt.AEsperancaEOIf
 'TGLExt.AEsperancaEOIf.a_esperanca_condicional_fixa_o_que_ja_e_do_if' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.measurableCutLinear._proof_3	TGLExt.V350L2MeasurableCut
@@ -59077,6 +59125,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.numVars.match_1	TGLExt.CLRSLean.Chapter_34.Sectio
 'CLRS.Chapter34.numVars.match_1' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.circuitToFormula.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT
 'CLRS.Chapter34.circuitToFormula.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_e_a_conjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_e_a_conjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.TransverseGibbs.transverseRadius.eq_1	TGLExt.TransverseGibbsResponse
 'ChatgptAudit.TransverseGibbs.transverseRadius.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.towerHilbert_complete	TGLExt.TowerHilbert
@@ -60877,6 +60927,8 @@ TGL_DECL_SOURCE	TGLExt.OTetoDoCorte.mascara	TGLExt.OTetoDoCorte
 'TGLExt.OTetoDoCorte.mascara' does not depend on any axioms
 TGL_DECL_SOURCE	ChatgptAudit.Response028.amplitude_square_prefix_le_mass	TGLExt.SummableProfileCurve
 'ChatgptAudit.Response028.amplitude_square_prefix_le_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.conjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.conjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineOrFinCanonicalGroupsFrom._unsafe_rec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin
 'CLRS.Chapter34.Turing.PolyBuilder.affineOrFinCanonicalGroupsFrom._unsafe_rec' does not depend on any axioms
 TGL_DECL_SOURCE	F1Fecho.TensorCoordinates.productMultiplier._proof_1	TGLExt.F1Fecho394.CanonicalTensorMultiplierR3
@@ -62741,6 +62793,8 @@ TGL_DECL_SOURCE	_private.TGLExt.GuardedUnit.0.GuardedUnit.extraLetter.match_1.sp
 '_private.TGLExt.GuardedUnit.0.GuardedUnit.extraLetter.match_1.splitter' depends on axioms: [propext]
 TGL_DECL_SOURCE	F1Fecho.RegularCovariantCore.UnitaryFlow.mk	TGLExt.F1Fecho394.RegularCovariantCoreR3
 'F1Fecho.RegularCovariantCore.UnitaryFlow.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.CorteUnario.inputLength.eq_1	TGLExt.Cota418.CorteUnario
 'TGLExt.CorteUnario.inputLength.eq_1' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionFamilyRev_computableInPolyTime._proof_4	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgressionFamily
@@ -64515,6 +64569,8 @@ TGL_DECL_SOURCE	IALD.RotulosAfins.Constraint.noConfusionType	TGLExt.RotulosAfins
 'IALD.RotulosAfins.Constraint.noConfusionType' does not depend on any axioms
 TGL_DECL_SOURCE	Verbo418.cost_le._proof_1_1	TGLExt.Verbo418.BinaryCost
 'Verbo418.cost_le._proof_1_1' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_identidade_e_o_referencial	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_identidade_e_o_referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.outputSourceRelabelOp.match_1.eq_13	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.outputSourceRelabelOp.match_1.eq_13' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineOrFinFold_steps_le	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin
@@ -64775,6 +64831,8 @@ TGL_DECL_SOURCE	TGLExt.OFechoTruncado.mem_resolventes	TGLExt.OFechoTruncado
 'TGLExt.OFechoTruncado.mem_resolventes' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.instFintypeLabel.match_5.eq_13	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.instFintypeLabel.match_5.eq_13' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_e_antitona	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_e_antitona' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.ClauseReply.Report.calls	TGLExt.ClausulaComoResposta
 'Codex.ClauseReply.Report.calls' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.compileStmt._proof_12	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.StatementCircuits.Core
@@ -64891,6 +64949,8 @@ TGL_DECL_SOURCE	TGLExt.ANormalDaTelaDeLuz.a_fase_e_a_mesma_para_toda_reescala._s
 'TGLExt.ANormalDaTelaDeLuz.a_fase_e_a_mesma_para_toda_reescala._simp_1_7' depends on axioms: [propext]
 TGL_DECL_SOURCE	ChatgptAudit.EinsteinLie.scalar_along_div_two	TGLExt.ScalarEinsteinLieNaturality
 'ChatgptAudit.EinsteinLie.scalar_along_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_4	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineInputShapeRev_steps_le._proof_1_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.InputShapeController
 'CLRS.Chapter34.Turing.PolyBuilder.affineInputShapeRev_steps_le._proof_1_5' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.tomita_graph_conj_smul	TGLExt.ClosedTomitaOperator
@@ -65071,6 +65131,8 @@ TGL_DECL_SOURCE	Factored418.shift_length._proof_1_1	TGLExt.Fatoracao418.Binary
 'Factored418.shift_length._proof_1_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	GoalPNP.ProjectedDigitHandoff.instDecidableEqPhase	TGLExt.ProjectedDigitHandoff
 'GoalPNP.ProjectedDigitHandoff.instDecidableEqPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial.eq_1	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.resolventSquareRoot	TGLExt.V350ResolventSquareRoot
 'TGLV350.Regular.resolventSquareRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitVerifier.parse_nat_phase	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.VerifierMachine.CertificatePhases
@@ -68637,6 +68699,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionFi
 'CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionFixedGroupRevProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.validSuffix_enc	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT
 'CLRS.Chapter34.validSuffix_enc' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.pocoDuplo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.pocoDuplo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxInvocationLabelPacketReverse.0.CLRS.Chapter34.Turing.CookLevin.labelPacket_encodeUnaryFrame_frameEnd_free	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxInvocationLabelPacketReverse
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxInvocationLabelPacketReverse.0.CLRS.Chapter34.Turing.CookLevin.labelPacket_encodeUnaryFrame_frameEnd_free' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionDispatchMuxInvocationDescriptorTrueDroppedSpanMarkedFrames.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxInvocationDescriptorTrueExecute
@@ -69931,6 +69995,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.instReprTransitionStmtPhaseKind.
 'CLRS.Chapter34.Turing.CookLevin.instReprTransitionStmtPhaseKind.repr.match_1' does not depend on any axioms
 TGL_DECL_SOURCE	ChatgptAudit.FiniteCurvatureAlgebra.gauge_curvature_jet_identity._abel_1_1	TGLExt.FiniteCurvatureAlgebra
 'ChatgptAudit.FiniteCurvatureAlgebra.gauge_curvature_jet_identity._abel_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AMaquinaDasMortesNaFita.Cel.proxyTypeEquiv	TGLExt.AMaquinaDasMortesNaFita
 'TGLExt.AMaquinaDasMortesNaFita.Cel.proxyTypeEquiv' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.towerStep_injective	TGLExt.ColimitSeed
@@ -71803,6 +71869,8 @@ TGL_DECL_SOURCE	Active418.clauses	TGLExt.TM2Ativa418.Survey
 'Active418.clauses' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Residual418.correction.eq_1	TGLExt.Compressao418.Refutation
 'Residual418.correction.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.passo_no_maximo_um	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.passo_no_maximo_um' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.TheVerbSelectsTheAction.post3_isIdempotent	TGLExt.TheVerbSelectsTheAction
 'TGLExt.TheVerbSelectsTheAction.post3_isIdempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.boundStack.eq_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps
@@ -73915,6 +73983,8 @@ TGL_DECL_SOURCE	K07.TowerWedge.two_tower_times_read_scalars.match_1_1	TGLExt.Tow
 'K07.TowerWedge.two_tower_times_read_scalars.match_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.JInvariant_top	TGLExt.TheAntiunitaryInhabitant
 'TGLExt.JInvariant_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_fixa_so_a_imagem	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_fixa_so_a_imagem' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OTrianguloAberto.sat_dedup	TGLExt.OTrianguloAberto
 'TGLExt.OTrianguloAberto.sat_dedup' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Maximum418.at_deadline	TGLExt.Existencia418.Multiplicity
@@ -84127,6 +84197,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneSeedCarrierLab
 'CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneSeedCarrierLabel.emitRowBase' does not depend on any axioms
 TGL_DECL_SOURCE	F1Fecho.MaxwellSmearing.real_screen_source_free	TGLExt.F1Fecho394.MaxwellDivergenceSmearingR2
 'F1Fecho.MaxwellSmearing.real_screen_source_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_2	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness._sizeOf_1	TGLExt.O16.PhotonWitness
 'ORDEM016.Photon.SpecificAQFT.TGLSpecificAQFTWitness._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.ComponentUnitReader.0.ComponentUnitReader.pref_zero	TGLExt.ComponentUnitReader
@@ -84169,6 +84241,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.cookLevinPolynomialOutputReducti
 'CLRS.Chapter34.Turing.CookLevin.cookLevinPolynomialOutputReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.ReuseReader.collect.eq_1	TGLExt.LeitorDeReuso
 'Codex.ReuseReader.collect.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.antes_do_ato_nao_ha_referencial	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.antes_do_ato_nao_ha_referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineMuxInvocationProgressionControllerLabel.freshSeparator₂.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionController
 'CLRS.Chapter34.Turing.PolyBuilder.AffineMuxInvocationProgressionControllerLabel.freshSeparator₂.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	Fronteira418.QWEN.projetorNomes.eq_1	TGLExt.Fronteira418.QWEN.ConexaoKMSGKLS
@@ -84569,6 +84643,8 @@ TGL_DECL_SOURCE	TGLExt.BootstrapFamilyLowerBound.no_polynomial_exact_step_realiz
 'TGLExt.BootstrapFamilyLowerBound.no_polynomial_exact_step_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.tomita_composition_domain	TGLExt.TomitaAdjoint
 'ChatgptAudit.tomita_composition_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.ler_a_lagrangiana_e_a_dupla_devolve_a_barreira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.ler_a_lagrangiana_e_a_dupla_devolve_a_barreira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.IndependentFactors.blockBits._unsafe_rec	TGLExt.FatoresIndependentes
 'Codex.IndependentFactors.blockBits._unsafe_rec' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineEqFinLabel.decEq._proof_31	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.EqFin
@@ -88419,6 +88495,8 @@ TGL_DECL_SOURCE	Gap418.decide_on_tape	TGLExt.Vao418.Stable
 'Gap418.decide_on_tape' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Level.noConfusion	TGLExt.TheCascadeOfObservers
 'TGLExt.Level.noConfusion' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.relogioDoPiso	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.relogioDoPiso' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.FiniteResponseRecord.ten_probe_directions	TGLExt.FiniteResponseReconstruction
 'ChatgptAudit.FiniteResponseRecord.ten_probe_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder.0.CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.disjunctionResult._unary._proof_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder
@@ -91101,6 +91179,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineInputShape_run._proof_3	
 'CLRS.Chapter34.Turing.PolyBuilder.affineInputShape_run._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.ControleTerminal.recOn	TGLExt.BootstrapTerminalOutput
 'TGLExt.BootstrapTM2Realization.ControleTerminal.recOn' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_existe_na_fita	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_existe_na_fita' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.StrongIntegral.operatorIntegral_mono_interval	TGLExt.V350StrongOperatorIntegral
 'TGLV350.StrongIntegral.operatorIntegral_mono_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailSourceFamily.0.CLRS.Chapter34.Turing.PolyBuilder.validityTailSourceFamilyRelabelOp.match_1.eq_21	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailSourceFamily
@@ -92963,6 +93043,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.freshTransitionCircuit_current	T
 'CLRS.Chapter34.Turing.CookLevin.freshTransitionCircuit_current' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Exist418.mismatch	TGLExt.Existencia418.Local
 'Exist418.mismatch' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_e_a_leitura_da_conjugacao	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_e_a_leitura_da_conjugacao' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowFieldReverseSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.fieldReverse_scanTicks_run	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowFieldReverseSimulation
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowFieldReverseSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.fieldReverse_scanTicks_run' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.ParesUnariosTM2.0.CLRS.Chapter34.Turing.PolyBuilder.stepOp.match_1.eq_1	TGLExt.Fronteira418.ParesUnariosTM2
@@ -93159,6 +93241,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.encodeAffineCellFrame	TGLExt.C
 'CLRS.Chapter34.Turing.PolyBuilder.encodeAffineCellFrame' does not depend on any axioms
 TGL_DECL_SOURCE	F1Fecho.Exponential.component._proof_3	TGLExt.F1Fecho394.ExponentialVectorsR3
 'F1Fecho.Exponential.component._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo_como_o_J_inverte_K	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo_como_o_J_inverte_K' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2.0.F1Fecho.CanonicalFockActualInverseAdditivityR2.nativeNormedSpace._proof_1	TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2
 '_private.TGLExt.F1Fecho394.CanonicalFockActualInverseAdditivityR2.0.F1Fecho.CanonicalFockActualInverseAdditivityR2.nativeNormedSpace._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.numVars.eq_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.SatTo3CNFSat
@@ -93787,6 +93871,8 @@ TGL_DECL_SOURCE	TGLExt.MassaTensaoPura.Emprestimo.mk.injEq	TGLExt.MassaTensaoPur
 'TGLExt.MassaTensaoPura.Emprestimo.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	IALD.RotulosAfins.Label.ctorElimType	TGLExt.RotulosAfins
 'IALD.RotulosAfins.Label.ctorElimType' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineMuxInvocationProgressionControllerRowsSteps.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionControllerFamily
 'CLRS.Chapter34.Turing.PolyBuilder.affineMuxInvocationProgressionControllerRowsSteps.eq_1' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.QuedaSemGeometria.Smat_pi	TGLExt.QuedaSemGeometria
@@ -94999,6 +95085,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Heat041.optical_heat_flux_continuous	TGLExt.Optical
 'ChatgptAudit.Heat041.optical_heat_flux_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.TM3CNF.Label.or₇	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.Dev.B1_Machine
 'CLRS.Chapter34.Turing.TM3CNF.Label.or₇' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_operador_fixa_os_nomes	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_operador_fixa_os_nomes' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.valido_de_certificado	TGLExt.Fronteira418.PombosReconhecimento
 'Fronteira418.valido_de_certificado' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ACorrecaoDaEscalonadora.bloco_xorTransforma._proof_1_11	TGLExt.ACorrecaoDaEscalonadora
@@ -96183,6 +96271,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailSourceFamily
 'CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailSourceFamilyRev_computableInPolyTime._proof_7' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.V354CyclicTraceCompletion.0.TGLV354.TraceCompletion.candidate_star_le	TGLExt.V354CyclicTraceCompletion
 '_private.TGLExt.V354CyclicTraceCompletion.0.TGLV354.TraceCompletion.candidate_star_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_entropia_nao_se_dispensa	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_entropia_nao_se_dispensa' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	BellFormulaInscription.bellLockedOperator	TGLExt.BellFormulaInscription
 'BellFormulaInscription.bellLockedOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameFixedFieldSubtractMode.proxyType	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedFieldSubtract
@@ -96823,6 +96913,8 @@ TGL_DECL_SOURCE	Exist418.keys._sunfold	TGLExt.Existencia418.Local
 'Exist418.keys._sunfold' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.JonesTowerZ.jonesRead.eq_1	TGLExt.JonesTowerZ
 'TGLExt.JonesTowerZ.jonesRead.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.omegaDaQueda	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.omegaDaQueda' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Psibit.psibitCrossing	TGLExt.Psibit
 'TGLExt.Psibit.psibitCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AMaquinaUmIgualUm.folhas.eq_1	TGLExt.AMaquinaUmIgualUm
@@ -97963,6 +98055,8 @@ TGL_DECL_SOURCE	Fronteira418.modTick_eval._proof_3	TGLExt.Fronteira418.PombosMod
 'Fronteira418.modTick_eval._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.RegularInverseWeight.cutoffWeight_mono	TGLExt.F1Fecho394.GeneralInverseCutoffWeightR3
 'F1Fecho.RegularInverseWeight.cutoffWeight_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_nao_e_o_J_duas_vezes	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_nao_e_o_J_duas_vezes' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OSolverGF2_Parte2.passoReduzir.match_1	TGLExt.OSolverGF2_Parte2
 'TGLExt.OSolverGF2_Parte2.passoReduzir.match_1' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineValidityFinalConjunctionSourceRevProgram.match_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityFinalConjunctionSource
@@ -97971,6 +98065,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.MalformedRun.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.binaryGateDecode_run' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	GoalPNP.PreparedPrefixScan.Input	TGLExt.PreparedPrefixScan
 'GoalPNP.PreparedPrefixScan.Input' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_J_troca_o_par	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_J_troca_o_par' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Stack.0.CLRS.Chapter34.Turing.PolyBuilder.liftCellFamilyOp.eq_12	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Stack
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Stack.0.CLRS.Chapter34.Turing.PolyBuilder.liftCellFamilyOp.eq_12' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.UnboundedDiracData.ctorIdx	TGLExt.ClosureCertificate
@@ -99289,6 +99385,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionDispatchMuxInvocationL
 'CLRS.Chapter34.Turing.CookLevin.transitionDispatchMuxInvocationLabelPacketAssembler_load._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	GoalPNP.RepeatedSweepTM2.Driver.instDecidableEqPhase.decEq._proof_5	TGLExt.RepeatedSweepTM2
 'GoalPNP.RepeatedSweepTM2.Driver.instDecidableEqPhase.decEq._proof_5' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.passo_menor_que_um	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.passo_menor_que_um' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.SmoothAtlasGluing.decodedTransition._proof_2	TGLExt.SmoothSelectedAtlasGluing
 'ChatgptAudit.SmoothAtlasGluing.decodedTransition._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneFrameExpandLabel.emitStartCopy	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
@@ -100257,6 +100355,8 @@ TGL_DECL_SOURCE	Fronteira418.ParseFlags.casesOn	TGLExt.Fronteira418.NegativosPar
 'Fronteira418.ParseFlags.casesOn' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.Operates.eq_1	TGLExt.TheAtomOfIdentity
 'TGLExt.Operates.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.depois_do_relogio_paga	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.depois_do_relogio_paga' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ALeituraDasSetas.livres._unsafe_rec	TGLExt.ALeituraDasSetas
 'TGLExt.ALeituraDasSetas.livres._unsafe_rec' depends on axioms: [propext]
 TGL_DECL_SOURCE	GoalPNP.RawTotalSAT.instDecidableEqPhase.decEq._proof_65	TGLExt.RawTotalSAT
@@ -105597,6 +105697,8 @@ TGL_DECL_SOURCE	TGLExt.AMaquinaDasMortesNaFita.Cel.sy	TGLExt.AMaquinaDasMortesNa
 'TGLExt.AMaquinaDasMortesNaFita.Cel.sy' does not depend on any axioms
 TGL_DECL_SOURCE	Exclusion418.cover.eq_1	TGLExt.Bloqueio418.Gradient
 'Exclusion418.cover.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_do_operador	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_do_operador' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.InscriptionWire.instDecidableEqTx.decEq._proof_6	TGLExt.TransporteDaInscricao
 'Codex.InscriptionWire.instDecidableEqTx.decEq._proof_6' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.GridCut418.Fusion.join.noConfusion	TGLExt.Fatoracao418.GridCut
@@ -108773,6 +108875,8 @@ TGL_DECL_SOURCE	TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo.eq_1	TGLExt.ACorrec
 'TGLExt.ACorrecaoDaEscalonadora.estadoDoCiclo.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_16	TGLExt.V350ScalarRegularRightSquare
 'TGLV350.Regular.scalarRegularRightTomitaAdjointInput._proof_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_operador_da_fronteira_na_fita_e_a_fronteira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_operador_da_fronteira_na_fita_e_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineExactlyOneStackLabel.decEq._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackSource
 'CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineExactlyOneStackLabel.decEq._proof_2' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionStackRouteStructuredSourceFrames_computableInPolyTime._proof_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteStructuredSourceFrames
@@ -109433,6 +109537,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.FiniteLookup.0.CLRS.Chapter34.Turing.CookLevin.OneHotPairAndBodyResult.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineEqFinLabel.decEq._proof_79	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.EqFin
 'CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineEqFinLabel.decEq._proof_79' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.com_o_eixo_nada_se_perde	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.com_o_eixo_nada_se_perde' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.scalarGaussianRestrictedAmbientRepresentation._proof_12	TGLExt.V350ScalarGNSVonNeumann
 'TGLV350.Regular.scalarGaussianRestrictedAmbientRepresentation._proof_12' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionStmtPrefixTerminalBranchPlan_isSome_iff	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementAffineContextPrefixTerminalBranch
@@ -111491,6 +111597,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.0.CLRS.Chapter34.Turing.CookLevin.duplicateTrue.match_1.splitter' does not depend on any axioms
 TGL_DECL_SOURCE	Pair418.time_after._proof_1_1	TGLExt.Pareamento418.Tetelestai
 'Pair418.time_after._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.no_chao_fundido_todo_ponto_e_minimo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.no_chao_fundido_todo_ponto_e_minimo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.NotFamily.0.CLRS.Chapter34.Turing.PolyBuilder.affineNotFamily_core_run._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.NotFamily
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.NotFamily.0.CLRS.Chapter34.Turing.PolyBuilder.affineNotFamily_core_run._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	IALD.FatoresCruzados.eliminatePair.eq_1	TGLExt.FatoresCruzados
@@ -114211,6 +114319,8 @@ TGL_DECL_SOURCE	ChatgptAudit.flowPre_smul	TGLExt.ModularFlowPre
 'ChatgptAudit.flowPre_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionEqPhaseCoordinateFrameStream_computableInPolyTime._proof_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionEqPhaseSentinels
 'CLRS.Chapter34.Turing.CookLevin.verifierTransitionEqPhaseCoordinateFrameStream_computableInPolyTime._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_modulo_um_e_o_do_par_de_bell	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_modulo_um_e_o_do_par_de_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.MaxwellLorentzContraction.contraction_lorentz	TGLExt.F1Fecho394.MaxwellLorentzContractionR5
 'F1Fecho.MaxwellLorentzContraction.contraction_lorentz' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.tower_cut_chosen_area	TGLExt.BoundaryEntropyBridge
@@ -115087,6 +115197,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.InternalEncoding.RoundTrip.0.CLRS.Chapter34.decodeNormalizedGate.match_1.eq_4' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.PilhaTerminal.saida	TGLExt.BootstrapTerminalOutput
 'TGLExt.BootstrapTM2Realization.PilhaTerminal.saida' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_avaliador_exato_le_a_identidade	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_avaliador_exato_le_a_identidade' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_integral_norm_sq._simp_1_6	TGLExt.F1Fecho394.RegularCoreFiniteWeightR3
 'F1Fecho.RegularCoreFiniteWeight.regularAverage_dual_integral_norm_sq._simp_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.MontagemDasGamas.somaGamas	TGLExt.MontagemDasGamas
@@ -117147,6 +117259,8 @@ TGL_DECL_SOURCE	ChatgptAudit.horizonBalancePrimitive	TGLExt.LocalHorizonBalance
 'ChatgptAudit.horizonBalancePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.CanonicalFockCoefficientGNS.coefficientGNS._proof_4	TGLExt.F1Fecho394.CanonicalFockCoefficientDenseR6
 'F1Fecho.CanonicalFockCoefficientGNS.coefficientGNS._proof_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_2	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade._proof_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_one._proof_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFrameExpand_one._proof_5' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineVerifierBodyRev_computableInPolyTime._proof_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.VerifierBodyController
@@ -120141,6 +120255,8 @@ TGL_DECL_SOURCE	TGLExt.NameInstrument.mk.sizeOf_spec	TGLExt.TheNameIsTheInstrume
 'TGLExt.NameInstrument.mk.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.BoundaryReturnSignal.returnSign	TGLExt.BoundaryReturnSignal
 'TGLExt.BoundaryReturnSignal.returnSign' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_1	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.NoncommutingInternal.D_fixes_vacuum	TGLExt.O16.ProbeNoncommutingInternal_v4
 'ChatgptAudit.NoncommutingInternal.D_fixes_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.Op	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Syntax
@@ -120529,6 +120645,8 @@ TGL_DECL_SOURCE	TGLExt.DiscoDeEuler.Disco.noConfusion	TGLExt.DiscoDeEuler
 'TGLExt.DiscoDeEuler.Disco.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineRuntimeStackFamilySource_tail_run	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailStackFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineRuntimeStackFamilySource_tail_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao._proof_1_1	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_queda_tira_so_a_distincao._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OGravitonEAImagemDaLeitura.o_transporte_tende_a_leitura	TGLExt.OGravitonEAImagemDaLeitura
 'TGLExt.OGravitonEAImagemDaLeitura.o_transporte_tende_a_leitura' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OTempoEACauda.com_o_ciclo_de_uma_distincao_beta_sai_da_taxa._simp_1_7	TGLExt.OTempoEACauda
@@ -124391,6 +124509,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameLeadingSegmentFixedP
 'CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameLeadingSegmentFixedPrefixRow.mk.noConfusion' does not depend on any axioms
 TGL_DECL_SOURCE	ChatgptAudit.Wave029.wave_curvature_formula._abel_1_1	TGLExt.PlaneWaveCurvature
 'ChatgptAudit.Wave029.wave_curvature_formula._abel_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo_do_modulo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo_do_modulo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Expectation047.BlockPositive	TGLExt.ExpectationBlockPositive
 'ChatgptAudit.Expectation047.BlockPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.QWEN.teoremaDoGap	TGLExt.Fronteira418.QWEN.ALagrangianaDaTGL
@@ -126717,6 +126837,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineRuntimeStackSourceLabel.
 'CLRS.Chapter34.Turing.PolyBuilder.AffineRuntimeStackSourceLabel.casesOn' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.AAssinaturaEOGrupoDasCunhas.eixo.eq_1	TGLExt.AAssinaturaEOGrupoDasCunhas
 'TGLExt.AAssinaturaEOGrupoDasCunhas.eixo.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.os_dois_zeros_e_a_barreira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.os_dois_zeros_e_a_barreira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.localEigenvectors	TGLExt.ModularFlowSpectrum
 'ChatgptAudit.localEigenvectors' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineOptionalEqFinLabel.invalid.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OptionalEqFin
@@ -127543,6 +127665,8 @@ TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosCota.0.Fronteira418.restau
 '_private.TGLExt.Fronteira418.NegativosCota.0.Fronteira418.restauraModUSteps_exact._proof_1_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.ticks	TGLExt.Fronteira418.LoopMachine
 'Fronteira418.ticks' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_e_idempotente	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_e_idempotente' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ModularRealizationCertificate.J	TGLExt.FrontierCertificate
 'TGLExt.ModularRealizationCertificate.J' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.PoincareGroup.noConfusionType	TGLExt.PoincareGroup
@@ -130967,6 +131091,8 @@ TGL_DECL_SOURCE	TGLExt.the_choice_is_not_free	TGLExt.TheSingularExpectation
 'TGLExt.the_choice_is_not_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineVerifierBodyLabel.casesOn	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.VerifierBodyController
 'CLRS.Chapter34.Turing.PolyBuilder.AffineVerifierBodyLabel.casesOn' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.nos_dois_zeros_ha_eixo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.nos_dois_zeros_ha_eixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.DualScalingData.mk.inj	TGLExt.GlobalLiftLadder
 'TGLExt.DualScalingData.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.antilinearPreimageInput	TGLExt.V350AntilinearComposition
@@ -131863,6 +131989,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder.0.CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.conjunctionResult._unary._proof_4' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.ResidualTape.step	TGLExt.FitaDoResiduo
 'Codex.ResidualTape.step' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.feixeReferencial	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.feixeReferencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Screen014.expanding_connection_compatible	TGLExt.TransportedScreenControls
 'ChatgptAudit.Screen014.expanding_connection_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFamily_and_runToFinish._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily
@@ -132005,6 +132133,8 @@ TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosLeituraU.0.Fronteira418.in
 '_private.TGLExt.Fronteira418.NegativosLeituraU.0.Fronteira418.instFintypeNegLabel.match_5.eq_28' does not depend on any axioms
 TGL_DECL_SOURCE	ChatgptAudit.SelectedAtlas.recordSetoid	TGLExt.SelectedGravitationalAtlas
 'ChatgptAudit.SelectedAtlas.recordSetoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_de_bell_e_o_passo_da_fita	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_de_bell_e_o_passo_da_fita' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Response028.prefixRelativeEntropy	TGLExt.ProfileEntropyLimits
 'ChatgptAudit.Response028.prefixRelativeEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ADescidaPinada.EquacaoEspectral.ctorIdx	TGLExt.ADescidaPinada
@@ -132497,6 +132627,8 @@ TGL_DECL_SOURCE	TGLExt.AMaquinaDoEscalonado.PVE.conta.sizeOf_spec	TGLExt.AMaquin
 'TGLExt.AMaquinaDoEscalonado.PVE.conta.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.configTerminal.eq_1	TGLExt.BootstrapTerminalOutput
 'TGLExt.BootstrapTM2Realization.configTerminal.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.sub_sub_le	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.sub_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.JointGravitation.joint_matter_differentiable	TGLExt.JointCoherentGravitation
 'ChatgptAudit.JointGravitation.joint_matter_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneOutputSource_loader_run._proof_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource
@@ -133323,6 +133455,8 @@ TGL_DECL_SOURCE	Codex.ResidualTape.Mode.scan.sizeOf_spec	TGLExt.FitaDoResiduo
 'Codex.ResidualTape.Mode.scan.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.VerifierWitness.machineInput_length	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.Witness
 'CLRS.Chapter34.Turing.CookLevin.VerifierWitness.machineInput_length' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_alfa_e_o_omega	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_alfa_e_o_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedSuffixDrop.0.CLRS.Chapter34.Turing.PolyBuilder.unaryFrameReversedPrefixDropPred._proof_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedSuffixDrop
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedSuffixDrop.0.CLRS.Chapter34.Turing.PolyBuilder.unaryFrameReversedPrefixDropPred._proof_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineStackOutputFamilySource_runPositiveBody._proof_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource
@@ -133395,6 +133529,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionOneHotBodyFiberForms._
 'CLRS.Chapter34.Turing.CookLevin.transitionOneHotBodyFiberForms._proof_3' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.busca_maiorT2	TGLExt.PombosNaFita418.Busca
 'Fronteira418.busca_maiorT2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_de_identidade_conta_os_nomes	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_de_identidade_conta_os_nomes' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Unitary022.control_initial_normalized	TGLExt.UnitaryResponseControls
 'ChatgptAudit.Unitary022.control_initial_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.FaceIALDGeral.ctorElim	TGLExt.FinTM2_IALD_Geral
@@ -134341,6 +134477,8 @@ TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosPrefixo.0.CLRS.Chapter34.T
 '_private.TGLExt.Fronteira418.NegativosPrefixo.0.CLRS.Chapter34.Turing.PolyBuilder.stepOp.match_5.eq_6' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OFechoCompleto.Existencia418.ultima	TGLExt.Existencia418.Limits.ReadDeadline
 'TGLExt.OFechoCompleto.Existencia418.ultima' depends on axioms: [propext]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial._proof_1_1	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.fourier_eq_character_integral	TGLExt.V350CharacterLocality
 'TGLV350.Regular.fourier_eq_character_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChainCore418.edge_max	TGLExt.Existencia418.ChainCore
@@ -139075,6 +139213,8 @@ TGL_DECL_SOURCE	Codex.ReachedLayer.concrete_bit	TGLExt.CamadaAlcancada
 'Codex.ReachedLayer.concrete_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.RegularFiniteStarCore.finiteDualStarCore._proof_10	TGLExt.F1Fecho394.RegularFiniteStarCoreR2
 'F1Fecho.RegularFiniteStarCore.finiteDualStarCore._proof_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_operador_da_fronteira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_operador_da_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.ambientStar._proof_1	TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2
 '_private.TGLExt.F1Fecho394.CanonicalFockActualInverseFinitenessR2.0.F1Fecho.CanonicalFockActualInverseFinitenessR2.ambientStar._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineUnaryProgressionValuesFrom._unsafe_rec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryProgression
@@ -140899,6 +141039,8 @@ TGL_DECL_SOURCE	GoalPNP.SharedDispatchTM2.leaf_machine._proof_1_2	TGLExt.SharedD
 'GoalPNP.SharedDispatchTM2.leaf_machine._proof_1_2' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierValidityRowOneHotRows	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorValidityRowOneHotOperands
 'CLRS.Chapter34.Turing.CookLevin.verifierValidityRowOneHotRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_dupla_legendre_funde_os_dois_zeros	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_dupla_legendre_funde_os_dois_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.CamadaCientifica.em_k_leituras_pousa._simp_1_6	TGLExt.CamadaCientifica
 'TGLExt.CamadaCientifica.em_k_leituras_pousa._simp_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineStackOutputFamilySourceLabel.cells.inj	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource
@@ -142733,6 +142875,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.affineEqFinRowInvocationForms_va
 'CLRS.Chapter34.Turing.CookLevin.affineEqFinRowInvocationForms_value' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.FiniteCoordinates.pullback_inverse_smooth	TGLExt.FiniteCoordinateMap
 'ChatgptAudit.FiniteCoordinates.pullback_inverse_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_e_a_resposta	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_e_a_resposta' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.compressed_right	TGLExt.V350TowerDuality
 'TGLV350.compressed_right' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.LoopBody.mk.injEq	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Macros
@@ -143559,6 +143703,8 @@ TGL_DECL_SOURCE	TGLExt.coOddFun	TGLExt.TracelessAlgebra
 'TGLExt.coOddFun' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionController.0.CLRS.Chapter34.Turing.PolyBuilder.muxInvocation_headerCopySelector_eval._proof_1_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionController
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineMuxInvocationProgressionController.0.CLRS.Chapter34.Turing.PolyBuilder.muxInvocation_headerCopySelector_eval._proof_1_1' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.os_atos_da_entropia_pagam	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.os_atos_da_entropia_pagam' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.instReprCircuitGate.repr	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.Basic
 'CLRS.Chapter34.instReprCircuitGate.repr' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.StatementCircuits.Trace.0.CLRS.Chapter34.Turing.CookLevin.compileStmtGateTrace.match_1.eq_7	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.StatementCircuits.Trace
@@ -146147,6 +146293,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineStackOutputFamilySourceB
 'CLRS.Chapter34.Turing.PolyBuilder.affineStackOutputFamilySourceBodySteps.eq_def' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineStackLabel.decEq._proof_22	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Stack
 'CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineStackLabel.decEq._proof_22' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.se_a_dupla_subtrai_nao_ha_eixo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.se_a_dupla_subtrai_nao_ha_eixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Gap418.retention	TGLExt.Vao418.Response
 'Gap418.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleMapSource.0.CLRS.Chapter34.Turing.PolyBuilder.instFintypeAffineUnaryTripleMapCursor	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleMapSource
@@ -146409,6 +146557,8 @@ TGL_DECL_SOURCE	TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1	TGLExt.ACorrecaoDa
 'TGLExt.ACorrecaoDaEscalonadora.stkDeE.match_1' does not depend on any axioms
 TGL_DECL_SOURCE	TGLV350.Regular.ClosedPositiveForm.resolvent_equivariant	TGLExt.V350DualResolventFixed
 'TGLV350.Regular.ClosedPositiveForm.resolvent_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_nome_guarda_o_um	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_nome_guarda_o_um' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailSourceFamily.0.CLRS.Chapter34.Turing.PolyBuilder.validityTailSourceFamilyRelabelOp.eq_9	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailSourceFamily
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailSourceFamily.0.CLRS.Chapter34.Turing.PolyBuilder.validityTailSourceFamilyRelabelOp.eq_9' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.Photon.Contract.ContratoH2.mk.inj	TGLExt.O16.PhotonContract_v2
@@ -148885,6 +149035,8 @@ TGL_DECL_SOURCE	TGLExt.AIALDComoFunctor.Leitor.ctorIdx	TGLExt.AIALDComoFunctor
 'TGLExt.AIALDComoFunctor.Leitor.ctorIdx' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.theSpecificAQFTWitness	TGLExt.WedgeNet
 'TGLExt.theSpecificAQFTWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_poco_nao_e_negativo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_poco_nao_e_negativo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Flow020.screen_heat_flux_linear_limit	TGLExt.ConstructedHeatPrimitive
 'ChatgptAudit.Flow020.screen_heat_flux_linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionDispatchFalseArmDescriptorFrames	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionDispatchMuxFalseArmFrames
@@ -152569,6 +152721,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Profile026.relative_trace._simp_1_2	TGLExt.ProfileO
 'ChatgptAudit.Profile026.relative_trace._simp_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression.0.CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionPhaseSteps._f	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression.0.CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleProgressionPhaseSteps._f' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_piso_da_fita_nao_e_tocado	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_piso_da_fita_nao_e_tocado' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqUnaryFrameReversedPrefixDropMode.decEq._proof_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameFixedSuffixDrop
 'CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqUnaryFrameReversedPrefixDropMode.decEq._proof_5' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneStructuredRowSeedMarkedFamily_one._proof_4	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowFamilySource
@@ -153351,6 +153505,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementAffineContextRecursivePlan.0.CLRS.Chapter34.Turing.CookLevin.transitionStmtBranchCount.match_1.eq_7' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.Label.clearInput.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Basic
 'CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.Label.clearInput.sizeOf_spec' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_passo_meio_tem_o_referencial	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_passo_meio_tem_o_referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Relative031.relativeTomita	TGLExt.RelativeTomitaClosure
 'ChatgptAudit.Relative031.relativeTomita' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.CrossedPairStream.instDecidableEqMode.decEq._proof_24	TGLExt.CorteDosParesIntercalados
@@ -160579,6 +160735,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Micro021.QuadraticScreenMatching.mk.injEq	TGLExt.Mi
 'ChatgptAudit.Micro021.QuadraticScreenMatching.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.NarrowCfgGateTrace.recOn	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace
 'CLRS.Chapter34.Turing.CookLevin.NarrowCfgGateTrace.recOn' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_passa_de_um_sse	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_passa_de_um_sse' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Psibit.the_psion_face_of_the_psibit	TGLExt.Psibit
 'TGLExt.Psibit.the_psion_face_of_the_psibit' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.CircuitBuilder	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder
@@ -162469,6 +162627,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneLeadingFixedCo
 'CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneLeadingFixedCompactAfterFrame.toCtorIdx' does not depend on any axioms
 TGL_DECL_SOURCE	F1Fecho.MaxwellLocalization.physicalRightWedge	TGLExt.F1Fecho394.MaxwellLocalizedInclusionR2
 'F1Fecho.MaxwellLocalization.physicalRightWedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_de_identidade	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_de_identidade' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.Photon.Contract.ContratoH2.boost	TGLExt.O16.PhotonContract_v2
 'ORDEM016.Photon.Contract.ContratoH2.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Psibit.basis0.eq_1	TGLExt.Psibit
@@ -167327,6 +167487,8 @@ TGL_DECL_SOURCE	GoalPNP.FinitePeakDigit.variants_length._proof_1_5	TGLExt.Finite
 'GoalPNP.FinitePeakDigit.variants_length._proof_1_5' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitVerifier.Label.ctorElimType	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.VerifierMachine.Basic
 'CLRS.Chapter34.Turing.GeneralCircuitVerifier.Label.ctorElimType' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.Eixo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.Eixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AparedeDoPassoIngenuo.DinamicaComEspectro.casesOn	TGLExt.AParedeDoPassoIngenuo
 'TGLExt.AparedeDoPassoIngenuo.DinamicaComEspectro.casesOn' does not depend on any axioms
 TGL_DECL_SOURCE	Exist418.keys._f	TGLExt.Existencia418.Local
@@ -168175,6 +168337,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.pushStackBits.eq_2	TGLExt.CLRSLe
 'CLRS.Chapter34.Turing.CookLevin.pushStackBits.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.CopiadorEImpostor.a_torre_diadica_nao_e_trivial	TGLExt.CopiadorEImpostor
 'TGLExt.CopiadorEImpostor.a_torre_diadica_nao_e_trivial' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.EixoDaConjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.EixoDaConjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineStackOutputFamilySourceLabel.emitCurrent	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource
 'CLRS.Chapter34.Turing.PolyBuilder.AffineStackOutputFamilySourceLabel.emitCurrent' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineRuntimeStackSourceLabel.decEq._proof_4	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailRowFamilySource
@@ -169019,6 +169183,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputSource.0.CLRS.Chapter34.Turing.PolyBuilder.outputSourceRelabelOp.eq_14' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.recOn	TGLExt.InteligenciaArtificialLuminodinamica
 'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.legendre	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Observable035.sitePauliX.eq_1	TGLExt.SitePauliObservables
 'ChatgptAudit.Observable035.sitePauliX.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	AuditF23Flat.flat_record_source	TGLExt.LiganteLeiCampoCurvoTestemunha
@@ -170961,6 +171127,8 @@ TGL_DECL_SOURCE	TGLV350.Regular.positive_le_scalar_of_quadratic_bound	TGLExt.V35
 'TGLV350.Regular.positive_le_scalar_of_quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Exist418.answer_iff	TGLExt.Existencia418.Decide
 'Exist418.answer_iff' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.formaDoModulo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.formaDoModulo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.CorteUnario.shift_mem	TGLExt.Cota418.CorteUnario
 'TGLExt.CorteUnario.shift_mem' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.AMaquinaTM2DaVerificacao.Rotulo.esvaziarTicks	TGLExt.AMaquinaTM2DaVerificacao
@@ -171087,6 +171255,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleMapSource.0.CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleMap_constant_eval._proof_1_3' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineMuxFinLabel.decEq._proof_15	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.MuxFin
 'CLRS.Chapter34.Turing.PolyBuilder.instDecidableEqAffineMuxFinLabel.decEq._proof_15' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.par	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.par' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameDuplicatedRowRouteLabel.scan.noConfusion	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameDuplicatedRowRoute
 'CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameDuplicatedRowRouteLabel.scan.noConfusion' does not depend on any axioms
 TGL_DECL_SOURCE	ChatgptAudit.EinsteinLie.tensorPair.eq_1	TGLExt.ScalarEinsteinLieNaturality
@@ -172401,6 +172571,8 @@ TGL_DECL_SOURCE	K07.Horizon.TransportCenter.regularFrameUnitary	TGLExt.Transport
 'K07.Horizon.TransportCenter.regularFrameUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.TransitionDispatchMuxInvocationView.lengthPrefixedPacket_sourceFrames	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionLengthPrefixedDescriptorInterpreter
 'CLRS.Chapter34.Turing.CookLevin.TransitionDispatchMuxInvocationView.lengthPrefixedPacket_sourceFrames' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.passo_nao_negativo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.passo_nao_negativo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	GoalPNP.RepeatedSweepTM2.Driver.Phase.noConfusionType	TGLExt.RepeatedSweepTM2
 'GoalPNP.RepeatedSweepTM2.Driver.Phase.noConfusionType' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowSource.0.CLRS.Chapter34.Turing.PolyBuilder.structuredRowRelabelOp.eq_17	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStructuredRowSource
@@ -172825,6 +172997,8 @@ TGL_DECL_SOURCE	TGLV350.Regular.regularRightGNS_star	TGLExt.V350ScalarRegularRig
 'TGLV350.Regular.regularRightGNS_star' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.Photon.Contract.ContratoH3.rescaleG._proof_6	TGLExt.O16.PhotonContractTheorems_v2
 'ORDEM016.Photon.Contract.ContratoH3.rescaleG._proof_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_inscritivo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_inscritivo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.decodeCircuit.match_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.Encoding
 'CLRS.Chapter34.decodeCircuit.match_1' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.TransitionStackValueBlock.HasShape.pop._simp_1_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackValueShape
@@ -173115,6 +173289,8 @@ TGL_DECL_SOURCE	TGLExt.ODentroOuMorto.soLiterais.eq_1	TGLExt.BootstrapReadableSt
 'TGLExt.ODentroOuMorto.soLiterais.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineOrFinLabel.familySeed.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin
 'CLRS.Chapter34.Turing.PolyBuilder.AffineOrFinLabel.familySeed.sizeOf_spec' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_folga_paga	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_folga_paga' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.ExplicitCache.pairClause.eq_1	TGLExt.LimiteDoCacheExplicito
 'Codex.ExplicitCache.pairClause.eq_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.diagonalOp._proof_2	TGLExt.DiagonalOperator
@@ -179607,6 +179783,8 @@ TGL_DECL_SOURCE	IALD.GuardasNaFita.Phase.firstOne.noConfusion	TGLExt.GuardasNaFi
 'IALD.GuardasNaFita.Phase.firstOne.noConfusion' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitVerifier.instDecidableEqLabel.decEq._proof_22	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.VerifierMachine.Basic
 'CLRS.Chapter34.Turing.GeneralCircuitVerifier.instDecidableEqLabel.decEq._proof_22' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.existe_o_relogio_do_piso	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.existe_o_relogio_do_piso' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.UnboundedTransform016.unboundedTransform_strict_contraction	TGLExt.O16.UnboundedTransformProjectionControl
 'ChatgptAudit.UnboundedTransform016.unboundedTransform_strict_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.outputFamily_dispatch_run._proof_6	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource
@@ -180255,6 +180433,8 @@ TGL_DECL_SOURCE	TGLV350.Regular.dualBaseConjugatedForm._proof_7	TGLExt.V350DualF
 'TGLV350.Regular.dualBaseConjugatedForm._proof_7' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Macros.0.CLRS.Chapter34.Turing.PolyBuilder.boundedLoop_pushPhase_eval._proof_1_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Macros
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Macros.0.CLRS.Chapter34.Turing.PolyBuilder.boundedLoop_pushPhase_eval._proof_1_5' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_dupla_e_a_conjugada_da_conjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_dupla_e_a_conjugada_da_conjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.AngularSelector.halfRoot._proof_1	TGLExt.AngularSelectorIntertwining
 'ChatgptAudit.AngularSelector.halfRoot._proof_1' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLV350.Regular.vectorOrbitLinear._proof_8	TGLExt.V350SeparatingCyclicCommutant
@@ -183279,6 +183459,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.compileTransitionFamilyScripts
 'CLRS.Chapter34.Turing.PolyBuilder.compileTransitionFamilyScripts_gateStream_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ORDEM016.Photon.Contract.pairing	TGLExt.O16.PhotonContract_v2
 'ORDEM016.Photon.Contract.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraDeIdentidade	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraDeIdentidade' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.FamilyHead.Addr.ctorElim	TGLExt.LeitorDaFamilia
 'Codex.FamilyHead.Addr.ctorElim' does not depend on any axioms
 TGL_DECL_SOURCE	ORDEM016.EquationOfTruth.QubitScalar.deficit	TGLExt.O16.QubitScalarEntropy
@@ -183391,6 +183573,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameMarkedRowParallelInt
 'CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameMarkedRowParallelInterleave.instDecidableEqExtraState.decEq._proof_66' does not depend on any axioms
 TGL_DECL_SOURCE	GoalPNP.ColumnCoverObstruction.family_bit._simp_1_2	TGLExt.ColumnCoverObstruction
 'GoalPNP.ColumnCoverObstruction.family_bit._simp_1_2' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_unica_lagrangiana_autoconjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_unica_lagrangiana_autoconjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.PolinomioPorEscolha.Letter	TGLExt.PolinomioPorEscolha
 'Codex.PolinomioPorEscolha.Letter' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineUnaryTripleProgressionLabel.restoreInc₁	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineUnaryTripleProgression
@@ -185123,6 +185307,8 @@ TGL_DECL_SOURCE	Codex.ReachedLayer.concrete_bit._simp_1_3	TGLExt.CamadaAlcancada
 'Codex.ReachedLayer.concrete_bit._simp_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ALeituraDasSetas.lits_cons	TGLExt.ALeituraDasSetas
 'TGLExt.ALeituraDasSetas.lits_cons' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.existe_o_omega	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.existe_o_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AMaquinaDoEscalonado.instFintypeSimboloE._proof_1	TGLExt.AMaquinaDoEscalonado
 'TGLExt.AMaquinaDoEscalonado.instFintypeSimboloE._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	IALD.CadeiasDeBolsas.feasibleStep_spec	TGLExt.CadeiasDeBolsas
@@ -185959,6 +186145,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.unaryFrameMarkedRowHeadSpec	TG
 'CLRS.Chapter34.Turing.PolyBuilder.unaryFrameMarkedRowHeadSpec' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.TransitionCircuitFamilyResult.mk.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.TableauConstraints.TransitionFamily
 'CLRS.Chapter34.Turing.CookLevin.TransitionCircuitFamilyResult.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_3	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_3' depends on axioms: [propext]
 TGL_DECL_SOURCE	_private.TGLExt.Paridade418.Lower.0.Affine418.head.match_1.splitter	TGLExt.Paridade418.Lower
 '_private.TGLExt.Paridade418.Lower.0.Affine418.head.match_1.splitter' depends on axioms: [propext]
 TGL_DECL_SOURCE	F1Fecho.WeylFlow.wedgeFlow._proof_5	TGLExt.F1Fecho394.WeylFlowWiringR4
@@ -189053,6 +189241,8 @@ TGL_DECL_SOURCE	TGLExt.RetaDeLuz.D	TGLExt.RetaDeLuzBorchers
 'TGLExt.RetaDeLuz.D' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.malformed_rejectsIn._proof_1_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.MalformedBounds
 'CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.malformed_rejectsIn._proof_1_3' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ALeituraDasSetas.bat._sparseCasesOn_2.else_eq	TGLExt.ALeituraDasSetas
 'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_2.else_eq' depends on axioms: [propext]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.boundStack.match_1.eq_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps
@@ -193201,6 +193391,8 @@ TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.inputConfig	TGLExt.BootstrapInput
 'TGLExt.BootstrapTM2Realization.inputConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.no_decision_without_cost	TGLExt.TheJudgedThing
 'TGLExt.no_decision_without_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.atosDaEntropia	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.atosDaEntropia' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.TransitionFamilyController.0.CLRS.Chapter34.Turing.PolyBuilder.affineTransitionFamilyRelabel_stepOp	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.TransitionFamilyController
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.TransitionFamilyController.0.CLRS.Chapter34.Turing.PolyBuilder.affineTransitionFamilyRelabel_stepOp' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Gravity418.pairOperator.eq_1	TGLExt.Gravity418.GravitonTower
@@ -193757,6 +193949,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineNotRevSteps.eq_1	TGLExt.
 'CLRS.Chapter34.Turing.PolyBuilder.affineNotRevSteps.eq_1' does not depend on any axioms
 TGL_DECL_SOURCE	Codex.FreeSeparator.Move.read	TGLExt.ClausulaNoSeparador
 'Codex.FreeSeparator.Move.read' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_atrator_e_o_numero_de_nomes	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_atrator_e_o_numero_de_nomes' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameAffinePrefixRowsLabel.ctorIdx	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameAffinePrefixRowsCore
 'CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameAffinePrefixRowsLabel.ctorIdx' does not depend on any axioms
 TGL_DECL_SOURCE	Fronteira418.TresDobras.sem_a_entropia_paga_a_leitura_erra	TGLExt.Fronteira418.AsTresDobras
@@ -199017,6 +199211,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Clock040.generatorPairAlgebra._proof_10	TGLExt.Affi
 'ChatgptAudit.Clock040.generatorPairAlgebra._proof_10' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.parEmissao_run._proof_9	TGLExt.Fronteira418.ParesUnariosTM2
 'Fronteira418.parEmissao_run._proof_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ARaizDaDensidadeMoraNaAlgebra.inversa_mem	TGLExt.ARaizDaDensidadeMoraNaAlgebra
 'TGLExt.ARaizDaDensidadeMoraNaAlgebra.inversa_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.EulerPullback.euler_map_mem_near	TGLExt.EulerMetricPullback
@@ -206995,6 +207191,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.ControlCircuits.0.CLRS.Chapter34.Turing.CookLevin.CfgBundle.replaceStatus.match_1.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.CrossSelectors.programs._unsafe_rec	TGLExt.EscolhasGlobais
 'Codex.CrossSelectors.programs._unsafe_rec' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Gravity418.reverseBoth	TGLExt.Gravity418.GravitonParity
 'Gravity418.reverseBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.unaryFrameMarkedRowsUnquoteRev_context._unary._proof_58	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowsUnquoteSimulation
@@ -209765,6 +209963,8 @@ TGL_DECL_SOURCE	Active418.Slot.pos	TGLExt.TM2Ativa418.Cells
 'Active418.Slot.pos' does not depend on any axioms
 TGL_DECL_SOURCE	TGLV350.Regular.scalarGNSStarEmbedding._proof_9	TGLExt.V350ScalarGNSStarDensity
 'TGLV350.Regular.scalarGNSStarEmbedding._proof_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_referencial_nos_atos_da_entropia	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_referencial_nos_atos_da_entropia' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.afterBoundRows.match_1.eq_6	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.Steps.0.CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.afterBoundRows.match_1.eq_6' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailPrefixedFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.prefixedTailSource_body_run._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailPrefixedFamilySource
@@ -210241,6 +210441,8 @@ TGL_DECL_SOURCE	TGLExt.TestemunhaEstatica.psionFlow_smul	TGLExt.TestemunhaEstati
 'TGLExt.TestemunhaEstatica.psionFlow_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.tailCell_addBlankFrom_eval._proof_1_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailRowFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.tailCell_addBlankFrom_eval._proof_1_1' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_modulo_um_e_o_ponto_fixo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_modulo_um_e_o_ponto_fixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	PsiNetworks.Tape.instDecidableEqMode.decEq._proof_49	TGLExt.FitaDeUmaCabeca
 'PsiNetworks.Tape.instDecidableEqMode.decEq._proof_49' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneLeadingFixedCompactProjectionSteps	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneLeadingFixedCompactProjection
@@ -210965,6 +211167,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Observable035.pauli_joint_effect_sum	TGLExt.PauliPr
 'ChatgptAudit.Observable035.pauli_joint_effect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.CopiadorEImpostor.tresCasas	TGLExt.CopiadorEImpostor
 'TGLExt.CopiadorEImpostor.tresCasas' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_do_piso_vem_depois_do_ato	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_do_piso_vem_depois_do_ato' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionStmtBranchFreeQuotedSeedRowSource.eq_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementBranchFreeQuotedRowSource
 'CLRS.Chapter34.Turing.CookLevin.verifierTransitionStmtBranchFreeQuotedSeedRowSource.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.resolventPhaseFunction.eq_1	TGLExt.V351ResolventPhaseFunctions
@@ -215771,6 +215975,8 @@ TGL_DECL_SOURCE	TGLExt.ATomitaOndeHaTraco.PesoComTraco.Delta_e_S_adjunto_S	TGLEx
 'TGLExt.ATomitaOndeHaTraco.PesoComTraco.Delta_e_S_adjunto_S' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.TransitionStmtStackActionKind.push.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementTerminalStack
 'CLRS.Chapter34.Turing.CookLevin.TransitionStmtStackActionKind.push.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_eixo_do_modulo	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_eixo_do_modulo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.PublicVerifierAdapter.0.GoalPNP.PublicVerifierAdapter.source	TGLExt.PublicVerifierAdapter
 '_private.TGLExt.PublicVerifierAdapter.0.GoalPNP.PublicVerifierAdapter.source' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailPrefixedSourceRev_computableInPolyTime._proof_7	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineValidityTailPrefixedFamilySource
@@ -216093,6 +216299,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Thermal024.gibbsFilter	TGLExt.TowerGibbsPerturbatio
 'ChatgptAudit.Thermal024.gibbsFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.wideLock._proof_6	TGLExt.TheWideNet
 'TGLExt.wideLock._proof_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_nome_nao_muda_de_ato	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_nome_nao_muda_de_ato' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.corpoPacote	TGLExt.Fronteira418.SeletorLista
 'Fronteira418.corpoPacote' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.cutSub._proof_2	TGLExt.TheRecordOfTheCut
@@ -217887,6 +218095,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Micro021.affineStateCurve._proof_2	TGLExt.Quadratic
 'ChatgptAudit.Micro021.affineStateCurve._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.instInvLorentzGrp._proof_1	TGLExt.PoincareGroup
 'TGLExt.instInvLorentzGrp._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.existe_a_folga	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.existe_a_folga' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.cargaB.eq_1	TGLExt.Fronteira418.PombosPositivosTM2
 'Fronteira418.cargaB.eq_1' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.PolyBound.rec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Machine
@@ -218415,6 +218625,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Clock040.entropy_read_clock_fourth_power._simp_1_3	
 'ChatgptAudit.Clock040.entropy_read_clock_fourth_power._simp_1_3' depends on axioms: [propext]
 TGL_DECL_SOURCE	_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.splitter	TGLExt.BootstrapUnifiedLiftRootProbe
 '_private.TGLExt.BootstrapUnifiedLiftRootProbe.0.TGLExt.BootstrapTM2Realization.liftSaveStmt.match_3.splitter' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.no_ato_zero_nao_ha_referencial	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.no_ato_zero_nao_ha_referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.gauge_fixes_physical	TGLExt.PhysicsCertificates
 'TGLExt.gauge_fixes_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OptionalConjunctionFamily.0.CLRS.Chapter34.Turing.PolyBuilder.relabelOp.match_1.eq_6	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OptionalConjunctionFamily
@@ -219281,6 +219493,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameThreeWayTaggedRowMod
 'CLRS.Chapter34.Turing.PolyBuilder.UnaryFrameThreeWayTaggedRowMode.onePayload.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.controleTerminalInicial	TGLExt.BootstrapTerminalOutput
 'TGLExt.BootstrapTM2Realization.controleTerminalInicial' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.NetworkReuse.RemainingFockInput.R_local	TGLExt.F1Fecho394.CanonicalFockAssemblyR1
 'F1Fecho.NetworkReuse.RemainingFockInput.R_local' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.CanonicalFockFullWeightStarCore.scalarWeightStarEmbedding	TGLExt.F1Fecho394.CanonicalFockFullWeightStarCoreR3
@@ -219693,6 +219907,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Optical036.central_direction_frequency	TGLExt.Optic
 'ChatgptAudit.Optical036.central_direction_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace.0.CLRS.Chapter34.Turing.CookLevin.decodeCfg_widenRawCfg	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace.0.CLRS.Chapter34.Turing.CookLevin.decodeCfg_widenRawCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem._proof_1_1	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.FiniteLevel.finiteLevelNormedAlgebraRat	TGLExt.FiniteLevelExponentials
 'ChatgptAudit.FiniteLevel.finiteLevelNormedAlgebraRat' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace.0.CLRS.Chapter34.Turing.CookLevin.widenCfgBits.match_1.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.Workspace
@@ -221665,6 +221881,8 @@ TGL_DECL_SOURCE	Fronteira418.ParesLabel.copiaU.sizeOf_spec	TGLExt.Fronteira418.P
 'Fronteira418.ParesLabel.copiaU.sizeOf_spec' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementInitialAffine.0.CLRS.Chapter34.Turing.CookLevin.instReprTransitionAffineStmtPhaseForm.repr.match_1.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementInitialAffine
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementInitialAffine.0.CLRS.Chapter34.Turing.CookLevin.instReprTransitionAffineStmtPhaseForm.repr.match_1.eq_1' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.na_barreira_nao_ha_eixo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.na_barreira_nao_ha_eixo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.Cruσ.mk.noConfusion	TGLExt.FinTM2VerificadorCru
 'TGLExt.Cruσ.mk.noConfusion' does not depend on any axioms
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineTransitionEqCheckTarget.eq_3	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.TransitionController
@@ -225163,6 +225381,8 @@ TGL_DECL_SOURCE	_private.TGLExt.PalavraCNF418.Delivery.0.Word418.recover.match_1
 '_private.TGLExt.PalavraCNF418.Delivery.0.Word418.recover.match_1.eq_1' does not depend on any axioms
 TGL_DECL_SOURCE	TGLV350.Regular.phaseVariationalSolution_equation	TGLExt.V350RealPhaseVariational
 'TGLV350.Regular.phaseVariationalSolution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_1	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado._simp_1_1' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.BootstrapTM2Realization.limpaEspectroUp_fecha	TGLExt.BootstrapSaveRoundTrip
 'TGLExt.BootstrapTM2Realization.limpaEspectroUp_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneMarkedExpandRelabelOp.eq_10	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
@@ -226537,6 +226757,8 @@ TGL_DECL_SOURCE	ChatgptAudit.Cone039.normalized_local_filter_as_exponential	TGLE
 'ChatgptAudit.Cone039.normalized_local_filter_as_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneMarkedExpand_dispatch_run._proof_5	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneRowFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneMarkedExpand_dispatch_run._proof_5' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_atravessa_o_corte	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_atravessa_o_corte' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.the_provable_toll_names_the_octave	TGLExt.TheStokesContour
 'TGLExt.the_provable_toll_names_the_octave' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.affineStackOutputPred._proof_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineStackOutputFamilySource
@@ -226653,6 +226875,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.encodeUnaryFrameMarkedRows_int
 'CLRS.Chapter34.Turing.PolyBuilder.encodeUnaryFrameMarkedRows_interleave_length._proof_1_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.pocoCountP._sparseCasesOn_1	TGLExt.FinTM2Poco
 'TGLExt.pocoCountP._sparseCasesOn_1' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.Referencial	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.Referencial' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.stackFamilyRelabelOp.match_1.eq_21	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneStackFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.stackFamilyRelabelOp.match_1.eq_21' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.DegenerateLightReader.instReprEstadoDaLuz.repr.match_1	TGLExt.DegenerateLightReader
@@ -228329,6 +228553,8 @@ TGL_DECL_SOURCE	ChatgptAudit.inverse_metric_derivative._abel_1_1	TGLExt.Geometri
 'ChatgptAudit.inverse_metric_derivative._abel_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.HornCross.hit	TGLExt.ImplicacoesCruzadas
 'Codex.HornCross.hit' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Clock040.actual_clock_quadratic_matching._simp_1_2	TGLExt.StateClockMatchingControls
 'ChatgptAudit.Clock040.actual_clock_quadratic_matching._simp_1_2' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.compileStmtGateTrace._proof_4	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.StatementCircuits.Trace
@@ -228467,6 +228693,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.DisjunctionGateTr
 'CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.DisjunctionGateTrace.mk._flat_ctor' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteAffineSpanHeightSegments.0.CLRS.Chapter34.Turing.CookLevin.rdrop_drop_append_parts	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteAffineSpanHeightSegments
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteAffineSpanHeightSegments.0.CLRS.Chapter34.Turing.CookLevin.rdrop_drop_append_parts' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome._proof_1_1	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.antes_do_ato_o_zero_absoluto_passa_por_nome._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Active418.DK.casesOn	TGLExt.TM2Ativa418.Machine
 'Active418.DK.casesOn' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameThreeWayTaggedRowRoute.0.CLRS.Chapter34.Turing.PolyBuilder.threeWay_many_values._proof_1_2	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameThreeWayTaggedRowRoute
@@ -229787,6 +230015,8 @@ TGL_DECL_SOURCE	Codex.IndependentFactors.appears	TGLExt.FatoresIndependentes
 'Codex.IndependentFactors.appears' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily.0.CLRS.Chapter34.Turing.PolyBuilder.isAffineExactlyOneCont.eq_29	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily.0.CLRS.Chapter34.Turing.PolyBuilder.isAffineExactlyOneCont.eq_29' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_perda_e_so_de_um_lado' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.ColumnCoverMachine.0.GoalPNP.ColumnCoverMachine.execution._proof_6	TGLExt.ColumnCoverMachine
 '_private.TGLExt.ColumnCoverMachine.0.GoalPNP.ColumnCoverMachine.execution._proof_6' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.atom_complement_infinite	TGLExt.ClosedLattice
@@ -230777,6 +231007,8 @@ TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.PocoContratoTM2.0.Fronteira418.fina
 '_private.TGLExt.Fronteira418.PocoContratoTM2.0.Fronteira418.final_step' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.verifierTransitionStackAffineSpanBlockFrames_eq	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionStatementStackRouteAffineSpanBlockFrames
 'CLRS.Chapter34.Turing.CookLevin.verifierTransitionStackAffineSpanBlockFrames_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.na_queda_a_cauda_cresce	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.na_queda_a_cauda_cresce' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.OneHotPairMapResult.mk.sizeOf_spec	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.FiniteLookup
 'CLRS.Chapter34.Turing.CookLevin.OneHotPairMapResult.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineOrBodyCfg	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.SuffixOr
@@ -230903,6 +231135,8 @@ TGL_DECL_SOURCE	TGLV350.Regular.scalarPairedMultiplicationGraph_complete	TGLExt.
 'TGLV350.Regular.scalarPairedMultiplicationGraph_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.trCoord	TGLExt.MarkovTower
 'TGLExt.trCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_leitura_do_operador	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_leitura_do_operador' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.light_crosses_without_loss	TGLExt.LightIsJ
 'TGLExt.light_crosses_without_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.ScalarL2.Data.mk.inj	TGLExt.F1Fecho394.ScalarL2MultiplierR3
@@ -232069,6 +232303,8 @@ TGL_DECL_SOURCE	Exist418.smallRead.eq_1	TGLExt.Existencia418.Route
 'Exist418.smallRead.eq_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	Basin418.split_account	TGLExt.Residuo418.Fold
 'Basin418.split_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero._proof_1_1	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_nao_e_o_zero._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.TensorL2.gram	TGLExt.F1Fecho394.TensorL2EquivalenceR3
 'F1Fecho.TensorL2.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Rede.CanonicalWedge.Jcandidate._proof_4	TGLExt.F1Fecho394.CanonicalWedge
@@ -232439,6 +232675,8 @@ TGL_DECL_SOURCE	TGLExt.OFechoDaJanela.no_terceiro_lado_a_seta_tem_quatro	TGLExt.
 'TGLExt.OFechoDaJanela.no_terceiro_lado_a_seta_tem_quatro' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.factorAmplification._proof_7	TGLExt.V350RegularGeneratedAlgebra
 'TGLV350.Regular.factorAmplification._proof_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.operadorDaFronteira	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.operadorDaFronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Clock040.fisherAffineTangent	TGLExt.IntrinsicFisherClock
 'ChatgptAudit.Clock040.fisherAffineTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.AffineExactlyOneMarkedRowAfterFrame._sizeOf_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneMarkedRowInvocationSource
@@ -232973,6 +233211,8 @@ TGL_DECL_SOURCE	TGLV354.regularSusyData._proof_3	TGLExt.V354RegularSusy
 'TGLV354.regularSusyData._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Rede.FiberConjugation.transverseGeometricConj	TGLExt.F1Fecho394.GeometricFiberConjugation
 'F1Rede.FiberConjugation.transverseGeometricConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.passo	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.passo' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	ChatgptAudit.Thermal025.tower_gibbs_successive_overlap._simp_1_4	TGLExt.TowerThermalOverlap
 'ChatgptAudit.Thermal025.tower_gibbs_successive_overlap._simp_1_4' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	IALD.GuardasNaFita.Machine.recOn	TGLExt.GuardasNaFita
@@ -234499,6 +234739,8 @@ TGL_DECL_SOURCE	Active418.instDecidableEqDΛ._proof_2	TGLExt.TM2Ativa418.Machine
 'Active418.instDecidableEqDΛ._proof_2' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.ALeituraDasSetas.0.TGLExt.ALeituraDasSetas.funde.match_1.splitter	TGLExt.ALeituraDasSetas
 '_private.TGLExt.ALeituraDasSetas.0.TGLExt.ALeituraDasSetas.funde.match_1.splitter' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_do_piso_e_linear	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_do_piso_e_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.transitionRowSeedTriples	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorTransitionInputCompiler
 'CLRS.Chapter34.Turing.CookLevin.transitionRowSeedTriples' does not depend on any axioms
 TGL_DECL_SOURCE	Fronteira418.leituraVSteps.eq_1	TGLExt.Fronteira418.NegativosLeituraV
@@ -240419,6 +240661,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleMapFamilyRevP
 'CLRS.Chapter34.Turing.PolyBuilder.affineUnaryTripleMapFamilyRevProgram._sparseCasesOn_3' depends on axioms: [propext]
 TGL_DECL_SOURCE	TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2	TGLExt.AMaquinaDoEscalonado
 'TGLExt.AMaquinaDoEscalonado.FaseE.refillQ2' does not depend on any axioms
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.os_nomes_sao_a_contagem	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.os_nomes_sao_a_contagem' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin.0.CLRS.Chapter34.Turing.PolyBuilder.affineOrFin_op_andCore	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.OrFin.0.CLRS.Chapter34.Turing.PolyBuilder.affineOrFin_op_andCore' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OCodigoEAMaquinaDeLeitura.unidade	TGLExt.OCodigoEAMaquinaDeLeitura
@@ -240489,6 +240733,8 @@ TGL_DECL_SOURCE	_private.TGLExt.OCustoDoProcesso.0.TGLExt.OFechoDoCampo.fechoDoC
 '_private.TGLExt.OCustoDoProcesso.0.TGLExt.OFechoDoCampo.fechoDoCampo.match_1.eq_2' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT.0.CLRS.Chapter34.instReprFormula.repr.match_1.splitter	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CircuitSAT.0.CLRS.Chapter34.instReprFormula.repr.match_1.splitter' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_referencial_e_exato	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_referencial_e_exato' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.escreveTokens_marcadosPHP	TGLExt.Fronteira418.PombosEscritorTM2
 'Fronteira418.escreveTokens_marcadosPHP' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.ValidityRowOperandPacket.recOn	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorValidityRowInputCompiler
@@ -240845,6 +241091,8 @@ TGL_DECL_SOURCE	IALD.TrabalhoPorCorte.measuredScan._unsafe_rec	TGLExt.TrabalhoPo
 'IALD.TrabalhoPorCorte.measuredScan._unsafe_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Codex.NamedTape.instDecidableEqRuler.decEq._proof_3	TGLExt.ConteudoNaFita
 'Codex.NamedTape.instDecidableEqRuler.decEq._proof_3' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_referencial_sse	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_referencial_sse' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.outputFamilyRelabelOp.eq_11	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.AffineExactlyOneOutputFamilySource.0.CLRS.Chapter34.Turing.PolyBuilder.outputFamilyRelabelOp.eq_11' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.AMaquinaDasMortesDecide.a_ultima_cabe.match_1_1	TGLExt.AMaquinaDasMortesDecide
@@ -242739,6 +242987,8 @@ TGL_DECL_SOURCE	GoalPNP.RepeatedSweepTM2.Driver.start	TGLExt.RepeatedSweepTM2
 'GoalPNP.RepeatedSweepTM2.Driver.start' does not depend on any axioms
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowPresentSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.presentLastBuffer	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowPresentSimulation
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedRowPresentSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.presentLastBuffer' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_e_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.NameIsTheContent.one_eq_one_is_free	TGLExt.NameIsTheContent
 'TGLExt.NameIsTheContent.one_eq_one_is_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.TheLightReadsItself.A5_adJ_fixes_J	TGLExt.TheLightReadsItself
@@ -244059,6 +244309,8 @@ TGL_DECL_SOURCE	_private.TGLExt.PolynomialFuelInput.0.GoalPNP.PolynomialFuelInpu
 '_private.TGLExt.PolynomialFuelInput.0.GoalPNP.PolynomialFuelInput.twoPass.eq_1' depends on axioms: [propext]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.TM3CNF.prog._sparseCasesOn_57.else_eq	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.Dev.B3_ConstEmit
 'CLRS.Chapter34.Turing.TM3CNF.prog._sparseCasesOn_57.else_eq' depends on axioms: [propext]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.a_tripla_e_a_conjugada	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.a_tripla_e_a_conjugada' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Fronteira418.php_prazo_explicito	TGLExt.Fronteira418.PombosPHP
 'Fronteira418.php_prazo_explicito' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineExactlyOneFamilyOrUntilFinishSteps.eq_1	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ExactlyOneFamily
@@ -244269,6 +244521,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.TM3CNF.prog.eq_41	TGLExt.CLRSLean.Chapter_
 'CLRS.Chapter34.Turing.TM3CNF.prog.eq_41' depends on axioms: [propext]
 TGL_DECL_SOURCE	F1Rede.curryLp	TGLExt.F1Fecho394.FubiniL2
 'F1Rede.curryLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_do_piso_paga	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_do_piso_paga' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.FreshTransitionCircuitAtResult.mk	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.TransitionCircuits.Fresh.At
 'CLRS.Chapter34.Turing.CookLevin.FreshTransitionCircuitAtResult.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder.0.CLRS.Chapter34.Turing.CookLevin.CircuitBuilder.eqResult._proof_10	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.CircuitBuilder
@@ -245653,6 +245907,8 @@ TGL_DECL_SOURCE	CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailPrefixedSour
 'CLRS.Chapter34.Turing.PolyBuilder.affineValidityTailPrefixedSourceRev_computableInPolyTime._proof_12' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	Turing.TM2AndOr.mapStmt₁.eq_7	TGLExt.CLRSLean.Chapter_34.Section_34_1_Polynomial_Time.AndOr
 'Turing.TM2AndOr.mapStmt₁.eq_7' depends on axioms: [propext, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.existe_o_ato	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.existe_o_ato' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_22	TGLExt.ACorrecaoDaEscalonadora
 'TGLExt.ACorrecaoDaEscalonadora.custo_escalonadora_polinomial._proof_1_22' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ContratoQGv31.shift_point	TGLExt.ContratoQG_v31_Teoremas
@@ -246749,6 +247005,8 @@ TGL_DECL_SOURCE	_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness
 '_private.TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameMarkedOrPairFormatSimulation.0.CLRS.Chapter34.Turing.PolyBuilder.format_onePair_run._proof_20' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.ParNaFaceDeFock.inner_de_pureAlgebraic_um	TGLExt.ParNaFaceDeFock
 'TGLExt.ParNaFaceDeFock.inner_de_pureAlgebraic_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_e_a_soma_lida	TGLExt.AFronteiraEOCustoExistencialDoFeixe
+'TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_e_a_soma_lida' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosReset.0.Fronteira418.instFintypeNegLabel.match_5.eq_36	TGLExt.Fronteira418.NegativosReset
 '_private.TGLExt.Fronteira418.NegativosReset.0.Fronteira418.instFintypeNegLabel.match_5.eq_36' does not depend on any axioms
 TGL_DECL_SOURCE	TGLV350.Regular.regularDomainCut_inverse_product._abel_1_2	TGLExt.V351RegularDomainCut
@@ -246797,6 +247055,8 @@ TGL_DECL_SOURCE	_private.TGLExt.Fronteira418.NegativosCota.0.Fronteira418.copiaC
 '_private.TGLExt.Fronteira418.NegativosCota.0.Fronteira418.copiaCntVSteps_exact._proof_1_1' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.initialControlBits	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Circuitization.GeneratorInitialBoundarySource
 'CLRS.Chapter34.Turing.CookLevin.initialControlBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_relogio_do_piso_decide	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_relogio_do_piso_decide' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.AMaquinaDasMortesNaFita.instDecidableEqW._proof_1	TGLExt.AMaquinaDasMortesNaFita
 'TGLExt.AMaquinaDasMortesNaFita.instDecidableEqW._proof_1' does not depend on any axioms
 TGL_DECL_SOURCE	TGLExt.OAlvoDaCota.o_igual_e_curto._proof_1_5	TGLExt.OAlvoDaCota
@@ -246821,6 +247081,8 @@ TGL_DECL_SOURCE	TGLExt.OFechoDaJanela.janela_na_sucessao	TGLExt.OFechoDaJanela
 'TGLExt.OFechoDaJanela.janela_na_sucessao' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.RetaDeLuz.modularCandidate.eq_1	TGLExt.RetaDeLuzEspectro
 'TGLExt.RetaDeLuz.modularCandidate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TGL_DECL_SOURCE	Fronteira418.PonteDaLegendre.o_contato_do_modulo_um_e_o_invariante_de_J	TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso
+'Fronteira418.PonteDaLegendre.o_contato_do_modulo_um_e_o_invariante_de_J' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.inj	TGLExt.OEcoEOPisoDosVazios
 'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_1	TGLExt.F1Fecho394.RegularScalarWeightOrbitR1
@@ -249487,6 +249749,8 @@ TGL_DECL_SOURCE	PsiNetworks.Tape.instDecidableEqMode.decEq._proof_53	TGLExt.Fita
 'PsiNetworks.Tape.instDecidableEqMode.decEq._proof_53' does not depend on any axioms
 TGL_DECL_SOURCE	Pair418.envelope	TGLExt.Pareamento418.AllCuts
 'Pair418.envelope' does not depend on any axioms
+TGL_DECL_SOURCE	Fronteira418.OperadorDaFronteira.a_dupla_legendre_nada_acrescenta	TGLExt.Fronteira418.OOperadorDaFronteira
+'Fronteira418.OperadorDaFronteira.a_dupla_legendre_nada_acrescenta' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.CookLevin.compileStmtGateTrace._proof_15	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.CookLevin.Tableau.StatementCircuits.Trace
 'CLRS.Chapter34.Turing.CookLevin.compileStmtGateTrace._proof_15' depends on axioms: [propext, Classical.choice, Quot.sound]
 TGL_DECL_SOURCE	TGLV350.Regular.homogeneousRightCoreElement._proof_10	TGLExt.V350ScalarRightStarGraph
@@ -251325,7 +251589,7 @@ TGL_DECL_SOURCE	Active418.early_upper._proof_1_2	TGLExt.TM2Ativa418.Early
 'Active418.early_upper._proof_1_2' depends on axioms: [propext, Quot.sound]
 TGL_DECL_SOURCE	CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.binaryLeftReturn	TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.ToSAT.Machine.Normalizer.GateBinary
 'CLRS.Chapter34.Turing.GeneralCircuitToSAT.Normalizer.binaryLeftReturn' does not depend on any axioms
-TGL_AXIOM_COVERAGE_TOTAL decl=119207 thm=80272 fora_do_trio=0
+TGL_AXIOM_COVERAGE_TOTAL decl=119339 thm=80383 fora_do_trio=0
 
 --- STDERR ---
 

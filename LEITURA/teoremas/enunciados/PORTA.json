@@ -4,7 +4,7 @@
   "titulo": "LEITURA/teoremas/enunciados",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-23T18:20:26Z",
+  "gerado_utc": "2026-12-24T10:27:32Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/teoremas",
@@ -27,7 +27,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 001",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_001.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_001.md",
-      "sha256_16": "6a6df91acdf8b8b1",
+      "sha256_16": "e7c22f39b4cf2668",
       "bytes": 75928
     },
     {
@@ -37,7 +37,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 002",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_002.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_002.md",
-      "sha256_16": "709660faad6a0da1",
+      "sha256_16": "aaead739c55e3988",
       "bytes": 80093
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 003",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_003.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_003.md",
-      "sha256_16": "05bb4818ce335489",
+      "sha256_16": "10f7e5d0c8cfabab",
       "bytes": 73309
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 004",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_004.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_004.md",
-      "sha256_16": "fa295127c1ad688b",
+      "sha256_16": "9247a3dc92b34fe4",
       "bytes": 79161
     },
     {
@@ -67,7 +67,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 005",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_005.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_005.md",
-      "sha256_16": "df382463eaa904b3",
+      "sha256_16": "9d9483267d101738",
       "bytes": 79558
     },
     {
@@ -77,7 +77,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 006",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_006.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_006.md",
-      "sha256_16": "1e703ffb4d8df377",
+      "sha256_16": "060e809e46ae9049",
       "bytes": 79513
     },
     {
@@ -87,7 +87,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 007",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_007.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_007.md",
-      "sha256_16": "5e214ea23467d11a",
+      "sha256_16": "cf5ca39574a32fda",
       "bytes": 78124
     },
     {
@@ -97,7 +97,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 008",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_008.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_008.md",
-      "sha256_16": "b120e47b4cb46f61",
+      "sha256_16": "a47a4f5bff5010a4",
       "bytes": 71171
     },
     {
@@ -107,7 +107,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 009",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_009.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_009.md",
-      "sha256_16": "8b0886f82c4164bd",
+      "sha256_16": "361a8d56f899ae79",
       "bytes": 70188
     },
     {
@@ -117,7 +117,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 010",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_010.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_010.md",
-      "sha256_16": "564be5f9f027954a",
+      "sha256_16": "45ff12b61252e551",
       "bytes": 80150
     },
     {
@@ -127,7 +127,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 011",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_011.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_011.md",
-      "sha256_16": "df9700e0e67d9220",
+      "sha256_16": "6b5cd8f0941f96f2",
       "bytes": 76370
     },
     {
@@ -137,7 +137,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 012",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_012.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_012.md",
-      "sha256_16": "be903793352d67b9",
+      "sha256_16": "2c37a787271491ce",
       "bytes": 77085
     },
     {
@@ -147,7 +147,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 013",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_013.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_013.md",
-      "sha256_16": "6660ed1baf8ed3db",
+      "sha256_16": "ef16cec3eb7efc4d",
       "bytes": 78827
     },
     {
@@ -157,7 +157,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 014",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_014.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_014.md",
-      "sha256_16": "7476c28e6a0cf089",
+      "sha256_16": "916bad861532c07d",
       "bytes": 79283
     },
     {
@@ -167,7 +167,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 015",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_015.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_015.md",
-      "sha256_16": "3c7fe0fbbf7540af",
+      "sha256_16": "db730ca835d745c2",
       "bytes": 63898
     },
     {
@@ -177,7 +177,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 016",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_016.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_016.md",
-      "sha256_16": "80d4991ee41fa1c4",
+      "sha256_16": "56822cb356010bd6",
       "bytes": 80440
     },
     {
@@ -187,7 +187,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 017",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_017.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_017.md",
-      "sha256_16": "bbf39bfa3a05fdc6",
+      "sha256_16": "d1575ef71635c4dc",
       "bytes": 80225
     },
     {
@@ -197,7 +197,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 018",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_018.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_018.md",
-      "sha256_16": "60754894cfc1c8df",
+      "sha256_16": "deadba019ca1660e",
       "bytes": 79783
     },
     {
@@ -207,7 +207,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 019",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_019.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_019.md",
-      "sha256_16": "6aaf6f985d5178a7",
+      "sha256_16": "18debc12fc224c8d",
       "bytes": 79213
     },
     {
@@ -217,7 +217,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 020",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_020.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_020.md",
-      "sha256_16": "0cf52375a07d7d35",
+      "sha256_16": "a632b07fe57dba3a",
       "bytes": 68825
     },
     {
@@ -227,7 +227,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 021",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_021.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_021.md",
-      "sha256_16": "21f7bcb22c06f229",
+      "sha256_16": "67247f7ff3543a84",
       "bytes": 79986
     },
     {
@@ -237,7 +237,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 022",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_022.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_022.md",
-      "sha256_16": "f3f0eaacd94702d6",
+      "sha256_16": "62b63172e5badf24",
       "bytes": 77459
     },
     {
@@ -247,7 +247,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 023",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_023.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_023.md",
-      "sha256_16": "205162bf3733365a",
+      "sha256_16": "f44a66b5f29bbb2b",
       "bytes": 78189
     },
     {
@@ -257,7 +257,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 024",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_024.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_024.md",
-      "sha256_16": "1cd220cecb99ae40",
+      "sha256_16": "6640a791ef8a1382",
       "bytes": 76861
     },
     {
@@ -267,7 +267,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 025",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_025.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_025.md",
-      "sha256_16": "0ca296d8dd80762d",
+      "sha256_16": "38e3120be483be27",
       "bytes": 80084
     },
     {
@@ -277,7 +277,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 026",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_026.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_026.md",
-      "sha256_16": "e92ce21a7327514a",
+      "sha256_16": "f982377fe3164083",
       "bytes": 79481
     },
     {
@@ -287,7 +287,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 027",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_027.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_027.md",
-      "sha256_16": "12198387cfe34430",
+      "sha256_16": "e930db0f32f9dd23",
       "bytes": 80681
     },
     {
@@ -297,7 +297,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 028",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_028.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_028.md",
-      "sha256_16": "797f6514bb72427e",
+      "sha256_16": "643f07df6779bdbd",
       "bytes": 79258
     },
     {
@@ -307,7 +307,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 029",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_029.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_029.md",
-      "sha256_16": "1f3b359172e9e97a",
+      "sha256_16": "b9539a7c19ac3516",
       "bytes": 80516
     },
     {
@@ -317,7 +317,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 030",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_030.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_030.md",
-      "sha256_16": "9588a7ae22c23f74",
+      "sha256_16": "4864861f5458a0d7",
       "bytes": 80691
     },
     {
@@ -327,7 +327,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 031",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_031.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_031.md",
-      "sha256_16": "3e4bdbdac180cf6c",
+      "sha256_16": "f83212c229068326",
       "bytes": 80720
     },
     {
@@ -337,7 +337,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 032",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_032.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_032.md",
-      "sha256_16": "899b10919a05268b",
+      "sha256_16": "527bc673736013ed",
       "bytes": 80583
     },
     {
@@ -347,7 +347,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 033",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_033.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_033.md",
-      "sha256_16": "d3c34cc9f5fa9717",
+      "sha256_16": "0b37b652d86255af",
       "bytes": 80155
     },
     {
@@ -357,7 +357,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 034",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_034.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_034.md",
-      "sha256_16": "1bbe7d21ed108489",
+      "sha256_16": "8d7212e69af2be2e",
       "bytes": 77385
     },
     {
@@ -367,7 +367,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 035",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_035.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_035.md",
-      "sha256_16": "3b5d7865e789f284",
+      "sha256_16": "d9e150608b56d99c",
       "bytes": 80570
     },
     {
@@ -377,7 +377,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 036",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_036.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_036.md",
-      "sha256_16": "51efe987a7dfa4c0",
+      "sha256_16": "26ef32f71bd9dac6",
       "bytes": 80839
     },
     {
@@ -387,7 +387,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 037",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_037.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_037.md",
-      "sha256_16": "878cc929dd804f69",
+      "sha256_16": "22bfd1010fa8e449",
       "bytes": 77672
     },
     {
@@ -397,7 +397,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 038",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_038.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_038.md",
-      "sha256_16": "3ea8dba3e131e1bb",
+      "sha256_16": "05d1248263500fb4",
       "bytes": 75950
     },
     {
@@ -407,7 +407,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 039",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_039.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_039.md",
-      "sha256_16": "8d5e2eb95e3ac0a1",
+      "sha256_16": "181864c1b05ba613",
       "bytes": 76404
     },
     {
@@ -417,7 +417,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 040",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_040.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_040.md",
-      "sha256_16": "09b41041239aa40f",
+      "sha256_16": "4f9c6d759c6e9efa",
       "bytes": 80139
     },
     {
@@ -427,7 +427,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 041",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_041.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_041.md",
-      "sha256_16": "aa21a8f31b3e1f06",
+      "sha256_16": "212274db639ba344",
       "bytes": 74416
     },
     {
@@ -437,7 +437,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 042",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_042.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_042.md",
-      "sha256_16": "a420d81c4fc5538a",
+      "sha256_16": "85b4098c99814ff5",
       "bytes": 71372
     },
     {
@@ -447,7 +447,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 043",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_043.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_043.md",
-      "sha256_16": "eeb6062244ae1bdc",
+      "sha256_16": "43bf9ea733c9dde0",
       "bytes": 80576
     },
     {
@@ -457,7 +457,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 044",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_044.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_044.md",
-      "sha256_16": "4a8c658a442a4683",
+      "sha256_16": "27e379faa34ed8ca",
       "bytes": 75842
     },
     {
@@ -467,7 +467,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 045",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_045.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_045.md",
-      "sha256_16": "7286c99c281f976f",
+      "sha256_16": "1566c517fef986cd",
       "bytes": 74307
     },
     {
@@ -477,7 +477,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 046",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_046.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_046.md",
-      "sha256_16": "dacfa7571d2f677e",
+      "sha256_16": "2dd0a020c7af2d3b",
       "bytes": 74081
     },
     {
@@ -487,7 +487,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 047",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_047.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_047.md",
-      "sha256_16": "0d4a06096c0e8f0f",
+      "sha256_16": "9df37a0ee6640f29",
       "bytes": 70277
     },
     {
@@ -497,7 +497,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 048",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_048.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_048.md",
-      "sha256_16": "10b231135d501c01",
+      "sha256_16": "d28e6bcd80b042a1",
       "bytes": 78300
     },
     {
@@ -507,7 +507,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 049",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_049.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_049.md",
-      "sha256_16": "bcb5315dfe7660a4",
+      "sha256_16": "ce5c1320c567e9ca",
       "bytes": 78723
     },
     {
@@ -517,7 +517,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 050",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_050.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_050.md",
-      "sha256_16": "3c4cf8767d7043f9",
+      "sha256_16": "1d8242c5f507ce84",
       "bytes": 78559
     },
     {
@@ -527,7 +527,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 051",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_051.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_051.md",
-      "sha256_16": "f7ead17a5f99d445",
+      "sha256_16": "e0e6f3f93f769b9f",
       "bytes": 78415
     },
     {
@@ -537,7 +537,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 052",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_052.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_052.md",
-      "sha256_16": "857d0e73a88c260e",
+      "sha256_16": "f42ebc72693e9926",
       "bytes": 77069
     },
     {
@@ -547,7 +547,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 053",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_053.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_053.md",
-      "sha256_16": "f41b6224e8d64a3c",
+      "sha256_16": "33e37bef4771978e",
       "bytes": 80816
     },
     {
@@ -557,7 +557,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 054",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_054.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_054.md",
-      "sha256_16": "8b464c223849a288",
+      "sha256_16": "1fb25bda8ff5baae",
       "bytes": 76944
     },
     {
@@ -567,7 +567,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 055",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_055.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_055.md",
-      "sha256_16": "7c6610bb8a48beda",
+      "sha256_16": "d90e5e75e517c3a4",
       "bytes": 80063
     },
     {
@@ -577,7 +577,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 056",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_056.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_056.md",
-      "sha256_16": "4765dd78fc3ebcf1",
+      "sha256_16": "e39a8bcc39186dd7",
       "bytes": 80298
     },
     {
@@ -587,7 +587,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 057",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_057.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_057.md",
-      "sha256_16": "d5fbddaf509b9bb6",
+      "sha256_16": "4cb8b857e2e554ba",
       "bytes": 79018
     },
     {
@@ -597,7 +597,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 058",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_058.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_058.md",
-      "sha256_16": "78c370b35b876d2d",
+      "sha256_16": "a1fb862f1bfba3a7",
       "bytes": 78110
     },
     {
@@ -607,7 +607,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 059",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_059.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_059.md",
-      "sha256_16": "e8b4ea54f0e34af4",
+      "sha256_16": "351676fd8dfcbac4",
       "bytes": 79926
     },
     {
@@ -617,7 +617,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 060",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_060.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_060.md",
-      "sha256_16": "b39389592a31dd5b",
+      "sha256_16": "db59d4bde1b8ea9f",
       "bytes": 79412
     },
     {
@@ -627,7 +627,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 061",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_061.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_061.md",
-      "sha256_16": "c73bbee18485c0aa",
+      "sha256_16": "d7cf89a385ea8bbd",
       "bytes": 80491
     },
     {
@@ -637,7 +637,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 062",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_062.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_062.md",
-      "sha256_16": "49fced481f985c26",
+      "sha256_16": "473b76f74a1c0c2d",
       "bytes": 66781
     },
     {
@@ -647,7 +647,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 063",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_063.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_063.md",
-      "sha256_16": "065a86d23377222a",
+      "sha256_16": "c02828e7db445562",
       "bytes": 77503
     },
     {
@@ -657,7 +657,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 064",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_064.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_064.md",
-      "sha256_16": "8ef64fa4742fe236",
+      "sha256_16": "cf12c5ad73e0eeb0",
       "bytes": 80112
     },
     {
@@ -667,7 +667,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 065",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_065.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_065.md",
-      "sha256_16": "d4520b142e77e24d",
+      "sha256_16": "4ced745a15bfb82f",
       "bytes": 79413
     },
     {
@@ -677,7 +677,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 066",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_066.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_066.md",
-      "sha256_16": "590c4fd5b45f657d",
+      "sha256_16": "42dbd92a70ff0477",
       "bytes": 45621
     },
     {
@@ -687,7 +687,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 067",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_067.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_067.md",
-      "sha256_16": "45209a0a8cf12244",
+      "sha256_16": "bf413ccf2d5e37c5",
       "bytes": 79203
     },
     {
@@ -697,7 +697,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 068",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_068.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_068.md",
-      "sha256_16": "115c5512392991ef",
+      "sha256_16": "dcc41d7f313eac7b",
       "bytes": 80665
     },
     {
@@ -707,7 +707,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 069",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_069.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_069.md",
-      "sha256_16": "2f3b798e9a7a2979",
+      "sha256_16": "5bfaddf18fdc4c4e",
       "bytes": 79615
     },
     {
@@ -717,7 +717,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 070",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_070.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_070.md",
-      "sha256_16": "a79e72aaa318fc93",
+      "sha256_16": "007d4aee2ba62795",
       "bytes": 70932
     },
     {
@@ -727,7 +727,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 071",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_071.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_071.md",
-      "sha256_16": "15d25c7a0da1c46a",
+      "sha256_16": "3680d7a2c8288aa2",
       "bytes": 73587
     },
     {
@@ -737,7 +737,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 072",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_072.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_072.md",
-      "sha256_16": "a87dd0b369085d4a",
+      "sha256_16": "a8b5d3fcf84311ae",
       "bytes": 59861
     },
     {
@@ -747,7 +747,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 073",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_073.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_073.md",
-      "sha256_16": "343bc939378ac259",
+      "sha256_16": "ff11981a14cbaf90",
       "bytes": 53524
     },
     {
@@ -757,7 +757,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 074",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_074.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_074.md",
-      "sha256_16": "fa6e4e760d3fdeaf",
+      "sha256_16": "d812c5064496e7b2",
       "bytes": 68440
     },
     {
@@ -767,7 +767,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 075",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_075.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_075.md",
-      "sha256_16": "b7d131301ad93926",
+      "sha256_16": "5735c0e8d2c8f1b6",
       "bytes": 79420
     },
     {
@@ -777,7 +777,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 076",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_076.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_076.md",
-      "sha256_16": "9eb92ba7ea0d277d",
+      "sha256_16": "c2dd5cd1d4c7c3c3",
       "bytes": 78627
     },
     {
@@ -787,7 +787,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 077",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_077.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_077.md",
-      "sha256_16": "00715c3b4d31b3af",
+      "sha256_16": "7d199ac39ee1b4bb",
       "bytes": 80269
     },
     {
@@ -797,7 +797,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 078",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_078.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_078.md",
-      "sha256_16": "5aa9a462139a1159",
+      "sha256_16": "3f96abcb7bca8dd3",
       "bytes": 76968
     },
     {
@@ -807,7 +807,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 079",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_079.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_079.md",
-      "sha256_16": "171c70503df26537",
+      "sha256_16": "3411fc2e259c472b",
       "bytes": 79912
     },
     {
@@ -817,7 +817,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 080",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_080.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_080.md",
-      "sha256_16": "2d1007eb437dfb66",
+      "sha256_16": "c1fd4ec8333af5eb",
       "bytes": 77874
     },
     {
@@ -827,7 +827,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 081",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_081.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_081.md",
-      "sha256_16": "0ecdabbcdfcaca32",
+      "sha256_16": "b40fad62d9ccf4d5",
       "bytes": 80573
     },
     {
@@ -837,7 +837,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 082",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_082.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_082.md",
-      "sha256_16": "2755f35d079e4ddc",
+      "sha256_16": "0cd30e1865091264",
       "bytes": 78261
     },
     {
@@ -847,7 +847,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 083",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_083.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_083.md",
-      "sha256_16": "475fef94c2e4e666",
+      "sha256_16": "e96aa9bf17fbe9d2",
       "bytes": 80655
     },
     {
@@ -857,7 +857,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 084",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_084.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_084.md",
-      "sha256_16": "143397c2efa6d4f2",
+      "sha256_16": "219ce74c0db7c1e3",
       "bytes": 76477
     },
     {
@@ -867,7 +867,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 085",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_085.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_085.md",
-      "sha256_16": "0d4b139d3316ef3e",
+      "sha256_16": "0e8b9ba76af4f828",
       "bytes": 75361
     },
     {
@@ -877,7 +877,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 086",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_086.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_086.md",
-      "sha256_16": "312b8d0f9942a8f2",
+      "sha256_16": "deaac2a44ad573b3",
       "bytes": 76579
     },
     {
@@ -887,7 +887,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 087",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_087.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_087.md",
-      "sha256_16": "301aac128995c8ec",
+      "sha256_16": "77939b0ab1490963",
       "bytes": 72882
     },
     {
@@ -897,7 +897,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 088",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_088.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_088.md",
-      "sha256_16": "6208166937709e4c",
+      "sha256_16": "afc362b294442b16",
       "bytes": 80280
     },
     {
@@ -907,7 +907,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 089",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_089.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_089.md",
-      "sha256_16": "84a624bbdc423675",
+      "sha256_16": "a2b34e2be4e181e9",
       "bytes": 67992
     },
     {
@@ -917,7 +917,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 090",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_090.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_090.md",
-      "sha256_16": "68e8bfa94ad98aed",
+      "sha256_16": "d3715a86eca5069d",
       "bytes": 80593
     },
     {
@@ -927,7 +927,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 091",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_091.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_091.md",
-      "sha256_16": "1f630743e1857002",
+      "sha256_16": "bc9f0c70d3847313",
       "bytes": 74975
     },
     {
@@ -937,7 +937,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 092",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_092.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_092.md",
-      "sha256_16": "19b7bee6a1002fe6",
+      "sha256_16": "53ca5cc4cdc87631",
       "bytes": 77454
     },
     {
@@ -947,7 +947,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 093",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_093.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_093.md",
-      "sha256_16": "7129ab1cf94bf120",
+      "sha256_16": "79bd8c4d647577ef",
       "bytes": 78797
     },
     {
@@ -957,7 +957,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 094",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_094.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_094.md",
-      "sha256_16": "e05e9401e6b134c3",
+      "sha256_16": "e088587da999289a",
       "bytes": 80553
     },
     {
@@ -967,7 +967,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 095",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_095.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_095.md",
-      "sha256_16": "fe8c582a17a72a02",
+      "sha256_16": "653cd85a1a9f8f64",
       "bytes": 80297
     },
     {
@@ -977,7 +977,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 096",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_096.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_096.md",
-      "sha256_16": "e0188e5ff30014aa",
+      "sha256_16": "411f495be2952ccb",
       "bytes": 79970
     },
     {
@@ -987,7 +987,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 097",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_097.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_097.md",
-      "sha256_16": "42eed29356805cb4",
+      "sha256_16": "10d991dc2a2197d0",
       "bytes": 79102
     },
     {
@@ -997,7 +997,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 098",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_098.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_098.md",
-      "sha256_16": "9e8a594766132fb0",
+      "sha256_16": "dc7863424ab4e94c",
       "bytes": 78740
     },
     {
@@ -1007,7 +1007,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 099",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_099.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_099.md",
-      "sha256_16": "400157d49cb30c8d",
+      "sha256_16": "f13f9e8c07c35992",
       "bytes": 75698
     },
     {
@@ -1017,7 +1017,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 100",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_100.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_100.md",
-      "sha256_16": "488e5a699f547471",
+      "sha256_16": "76f3534bb7bf057f",
       "bytes": 72009
     },
     {
@@ -1027,7 +1027,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 101",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_101.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_101.md",
-      "sha256_16": "57ef0206c0690ecb",
+      "sha256_16": "990558ef1a13fdfe",
       "bytes": 67798
     },
     {
@@ -1037,7 +1037,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 102",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_102.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_102.md",
-      "sha256_16": "8634812d5cd9a30e",
+      "sha256_16": "14ad2fec12a0aaaa",
       "bytes": 80822
     },
     {
@@ -1047,7 +1047,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 103",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_103.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_103.md",
-      "sha256_16": "f732bf3268f8da67",
+      "sha256_16": "e70387ea1afc6e7d",
       "bytes": 6241
     },
     {
@@ -1057,7 +1057,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 104",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_104.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_104.md",
-      "sha256_16": "c6de96a02d7ed984",
+      "sha256_16": "5e7940b17fe104d9",
       "bytes": 79774
     },
     {
@@ -1067,7 +1067,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 105",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_105.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_105.md",
-      "sha256_16": "ce1e3348e3f25331",
+      "sha256_16": "cb4ed5c210ea9f1c",
       "bytes": 76882
     },
     {
@@ -1077,7 +1077,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 106",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_106.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_106.md",
-      "sha256_16": "36274e9297cfe5a6",
+      "sha256_16": "434ea5f36b267879",
       "bytes": 68367
     },
     {
@@ -1087,7 +1087,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 107",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_107.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_107.md",
-      "sha256_16": "90c36bc071b8a651",
+      "sha256_16": "a8510f43d630bd09",
       "bytes": 45887
     },
     {
@@ -1097,7 +1097,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 108",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_108.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_108.md",
-      "sha256_16": "561b77871afca8bb",
+      "sha256_16": "6efef218c7ec3b00",
       "bytes": 70674
     },
     {
@@ -1107,7 +1107,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 109",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_109.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_109.md",
-      "sha256_16": "b59aa33404a13a68",
+      "sha256_16": "7693fcac0487b0ac",
       "bytes": 58503
     },
     {
@@ -1117,7 +1117,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 110",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_110.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_110.md",
-      "sha256_16": "e308aa7c3e09e4a3",
+      "sha256_16": "0e304bd4f569862f",
       "bytes": 80030
     },
     {
@@ -1127,7 +1127,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 111",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_111.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_111.md",
-      "sha256_16": "99860fb9b4e152ba",
+      "sha256_16": "f322c7bfc5c1b5d6",
       "bytes": 77940
     },
     {
@@ -1137,7 +1137,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 112",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_112.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_112.md",
-      "sha256_16": "3497d252540a1d95",
+      "sha256_16": "6de8982e9f31059e",
       "bytes": 75179
     },
     {
@@ -1147,7 +1147,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 113",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_113.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_113.md",
-      "sha256_16": "ea6033ab9c983988",
+      "sha256_16": "0cb2b0ea84895780",
       "bytes": 76005
     },
     {
@@ -1157,7 +1157,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 114",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_114.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_114.md",
-      "sha256_16": "88fb23e91beca29c",
+      "sha256_16": "e8be2770210033d4",
       "bytes": 73105
     },
     {
@@ -1167,7 +1167,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 115",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_115.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_115.md",
-      "sha256_16": "024c702ff1c808e3",
+      "sha256_16": "a23ff37ca2390e94",
       "bytes": 80435
     },
     {
@@ -1177,7 +1177,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 116",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_116.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_116.md",
-      "sha256_16": "f1414eda048c8478",
+      "sha256_16": "ce7d32e51503ef6b",
       "bytes": 71709
     },
     {
@@ -1187,7 +1187,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 117",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_117.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_117.md",
-      "sha256_16": "b29ff46d8aeb56dc",
+      "sha256_16": "e0e8ab99cb40b3c2",
       "bytes": 77602
     },
     {
@@ -1197,7 +1197,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 118",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_118.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_118.md",
-      "sha256_16": "ab231a6697153265",
+      "sha256_16": "41624c284aa54132",
       "bytes": 75995
     },
     {
@@ -1207,7 +1207,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 119",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_119.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_119.md",
-      "sha256_16": "9a961ada0e5de3d3",
+      "sha256_16": "8d7ede7a26a353bf",
       "bytes": 80457
     },
     {
@@ -1217,7 +1217,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 120",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_120.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_120.md",
-      "sha256_16": "5acdeb6fa66269d2",
+      "sha256_16": "5816f3f0c28ae42a",
       "bytes": 19049
     },
     {
@@ -1227,7 +1227,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 121",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_121.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_121.md",
-      "sha256_16": "211a66bbfa7a22e4",
+      "sha256_16": "5a98613aa8e87f3a",
       "bytes": 80124
     },
     {
@@ -1237,7 +1237,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 122",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_122.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_122.md",
-      "sha256_16": "e072c5b7906857e8",
+      "sha256_16": "d407292a7c877d2b",
       "bytes": 80107
     },
     {
@@ -1247,7 +1247,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 123",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_123.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_123.md",
-      "sha256_16": "e483ee2397ac31aa",
+      "sha256_16": "78b5d2bc327874b0",
       "bytes": 78971
     },
     {
@@ -1257,7 +1257,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 124",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_124.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_124.md",
-      "sha256_16": "8cf987f2e9058c7c",
+      "sha256_16": "bfdbe5e56ff81302",
       "bytes": 77172
     },
     {
@@ -1267,7 +1267,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 125",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_125.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_125.md",
-      "sha256_16": "06bf7d2495bd326e",
+      "sha256_16": "9be48f1e4340af4a",
       "bytes": 79097
     },
     {
@@ -1277,7 +1277,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 126",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_126.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_126.md",
-      "sha256_16": "21b45c15187c7451",
+      "sha256_16": "14bdd444efadd14c",
       "bytes": 65042
     },
     {
@@ -1287,7 +1287,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 127",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_127.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_127.md",
-      "sha256_16": "4bf27ee73f59384b",
+      "sha256_16": "9dd11bd2759c35e1",
       "bytes": 78527
     },
     {
@@ -1297,7 +1297,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 128",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_128.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_128.md",
-      "sha256_16": "49e2a2b65532dddc",
+      "sha256_16": "3e9488c328424ddf",
       "bytes": 78393
     },
     {
@@ -1307,7 +1307,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 129",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_129.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_129.md",
-      "sha256_16": "401fd62065226801",
+      "sha256_16": "8b2a2ea677c275fb",
       "bytes": 70135
     },
     {
@@ -1317,7 +1317,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 130",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_130.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_130.md",
-      "sha256_16": "314e7a9bc65c451b",
+      "sha256_16": "dd95fb66dbc1720d",
       "bytes": 41039
     },
     {
@@ -1327,7 +1327,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 131",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_131.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_131.md",
-      "sha256_16": "3bb30219d3a8a6b5",
+      "sha256_16": "d769c9487f4b1833",
       "bytes": 80880
     },
     {
@@ -1337,7 +1337,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 132",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_132.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_132.md",
-      "sha256_16": "8bad25039e38d046",
+      "sha256_16": "c920f2e58e44faa9",
       "bytes": 69031
     },
     {
@@ -1347,7 +1347,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 133",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_133.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_133.md",
-      "sha256_16": "44480940696dac89",
+      "sha256_16": "415cce10adb82039",
       "bytes": 79261
     },
     {
@@ -1357,7 +1357,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 134",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_134.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_134.md",
-      "sha256_16": "df0173757edbd73e",
+      "sha256_16": "af5e970fc6be3959",
       "bytes": 78364
     },
     {
@@ -1367,7 +1367,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 135",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_135.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_135.md",
-      "sha256_16": "201a70f378602803",
+      "sha256_16": "db45ee50122e1e5d",
       "bytes": 77489
     },
     {
@@ -1377,7 +1377,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 136",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_136.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_136.md",
-      "sha256_16": "8c32fa541a3d4c7d",
+      "sha256_16": "86031cffef675e0c",
       "bytes": 80277
     },
     {
@@ -1387,7 +1387,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 137",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_137.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_137.md",
-      "sha256_16": "d9b82d8b7784a457",
+      "sha256_16": "3a8d68951d4176d3",
       "bytes": 77572
     },
     {
@@ -1397,7 +1397,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 138",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_138.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_138.md",
-      "sha256_16": "891d0346b752a768",
+      "sha256_16": "5950fb442d7dcc11",
       "bytes": 80693
     },
     {
@@ -1407,7 +1407,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 139",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_139.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_139.md",
-      "sha256_16": "6af8eb904025cd2c",
+      "sha256_16": "7ecd7523da38e4f2",
       "bytes": 78128
     },
     {
@@ -1417,7 +1417,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 140",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_140.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_140.md",
-      "sha256_16": "c6570522ba6a5e23",
+      "sha256_16": "196f66941955619c",
       "bytes": 75712
     },
     {
@@ -1427,7 +1427,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 141",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_141.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_141.md",
-      "sha256_16": "8a0e80861d698b59",
+      "sha256_16": "061cdcce0117f4cd",
       "bytes": 73858
     },
     {
@@ -1437,7 +1437,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 142",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_142.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_142.md",
-      "sha256_16": "1cf1294bf4e97e5c",
+      "sha256_16": "0a3059dc5aa489c6",
       "bytes": 77210
     },
     {
@@ -1447,7 +1447,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 143",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_143.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_143.md",
-      "sha256_16": "f315cc6e0920b3be",
+      "sha256_16": "ec32b78e6acdd3f1",
       "bytes": 67230
     },
     {
@@ -1457,7 +1457,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 144",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_144.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_144.md",
-      "sha256_16": "6be0c3ea76af4c37",
+      "sha256_16": "5cb6792459ac1417",
       "bytes": 76110
     },
     {
@@ -1467,7 +1467,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 145",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_145.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_145.md",
-      "sha256_16": "bcefdde07118c323",
+      "sha256_16": "04c784667c085713",
       "bytes": 78826
     },
     {
@@ -1477,7 +1477,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 146",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_146.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_146.md",
-      "sha256_16": "62b655a909cdba2b",
+      "sha256_16": "332aaed3ef32d036",
       "bytes": 79869
     },
     {
@@ -1487,7 +1487,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 147",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_147.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_147.md",
-      "sha256_16": "0f0d000c52224b5c",
+      "sha256_16": "061e1afcc3609786",
       "bytes": 80319
     },
     {
@@ -1497,7 +1497,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 148",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_148.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_148.md",
-      "sha256_16": "b9c1bbfe060f0271",
+      "sha256_16": "8033c2443edda62a",
       "bytes": 74377
     },
     {
@@ -1507,7 +1507,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 149",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_149.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_149.md",
-      "sha256_16": "aae31c77558d7dfa",
+      "sha256_16": "b0946fd728f3c6da",
       "bytes": 79491
     },
     {
@@ -1517,7 +1517,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 150",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_150.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_150.md",
-      "sha256_16": "5be3c3d1995798f4",
+      "sha256_16": "721c12282220152e",
       "bytes": 74265
     },
     {
@@ -1527,7 +1527,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 151",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_151.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_151.md",
-      "sha256_16": "51c2e7a2f8272fc4",
+      "sha256_16": "12799229005e23db",
       "bytes": 79165
     },
     {
@@ -1537,7 +1537,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 152",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_152.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_152.md",
-      "sha256_16": "5c200e4a171baadf",
+      "sha256_16": "cf81819e957e483d",
       "bytes": 76598
     },
     {
@@ -1547,7 +1547,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 153",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_153.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_153.md",
-      "sha256_16": "cdb7c0cb3f865eb8",
+      "sha256_16": "deac2569bcd6d97b",
       "bytes": 79021
     },
     {
@@ -1557,7 +1557,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 154",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_154.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_154.md",
-      "sha256_16": "99d68ad2c86de02a",
+      "sha256_16": "d38e49ca95230cdc",
       "bytes": 80678
     },
     {
@@ -1567,7 +1567,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 155",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_155.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_155.md",
-      "sha256_16": "3d4b869e987d97fb",
+      "sha256_16": "4341ac194ee55fe6",
       "bytes": 70890
     },
     {
@@ -1577,7 +1577,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 156",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_156.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_156.md",
-      "sha256_16": "722182f2d6485c1b",
+      "sha256_16": "a914d706d15053aa",
       "bytes": 79441
     },
     {
@@ -1587,7 +1587,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 157",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_157.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_157.md",
-      "sha256_16": "4e9373d8b4de5679",
+      "sha256_16": "70cf045e2a3162bd",
       "bytes": 74096
     },
     {
@@ -1597,7 +1597,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 158",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_158.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_158.md",
-      "sha256_16": "d24b1c85d14d65a9",
+      "sha256_16": "7dcacaa182a25873",
       "bytes": 79454
     },
     {
@@ -1607,7 +1607,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 159",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_159.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_159.md",
-      "sha256_16": "f4365fb1a70a1e14",
+      "sha256_16": "13b8c74e8ce3f3fb",
       "bytes": 31885
     },
     {
@@ -1617,7 +1617,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 160",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_160.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_160.md",
-      "sha256_16": "e8e1d17da6444fbd",
+      "sha256_16": "af5124a5c5999070",
       "bytes": 72490
     },
     {
@@ -1627,7 +1627,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 161",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_161.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_161.md",
-      "sha256_16": "eafd983042124191",
+      "sha256_16": "34acc2735aba5510",
       "bytes": 78575
     },
     {
@@ -1637,7 +1637,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 162",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_162.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_162.md",
-      "sha256_16": "88a4578a602e770a",
+      "sha256_16": "3c01011adcba80e8",
       "bytes": 70258
     },
     {
@@ -1647,7 +1647,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 163",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_163.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_163.md",
-      "sha256_16": "054117036644ab19",
+      "sha256_16": "664914bf3840db4a",
       "bytes": 74075
     },
     {
@@ -1657,7 +1657,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 164",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_164.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_164.md",
-      "sha256_16": "0195e95ff2e71ec2",
+      "sha256_16": "808f8b9ccc9c0b10",
       "bytes": 79716
     },
     {
@@ -1667,7 +1667,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 165",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_165.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_165.md",
-      "sha256_16": "79ede0492d9dd4fc",
+      "sha256_16": "1be6a10c7c5cf210",
       "bytes": 80815
     },
     {
@@ -1677,7 +1677,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 166",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_166.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_166.md",
-      "sha256_16": "d7e9dec34e74f19c",
+      "sha256_16": "38053b3ddfca280e",
       "bytes": 69015
     },
     {
@@ -1687,7 +1687,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 167",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_167.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_167.md",
-      "sha256_16": "6f30aa9d187b79b6",
+      "sha256_16": "5524546d22a4d661",
       "bytes": 79260
     },
     {
@@ -1697,7 +1697,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 168",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_168.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_168.md",
-      "sha256_16": "ad590dc2eb1bad1f",
+      "sha256_16": "f79331c051f5887e",
       "bytes": 80663
     },
     {
@@ -1707,7 +1707,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 169",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_169.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_169.md",
-      "sha256_16": "2c12635ded02bb92",
+      "sha256_16": "7f76859ff29926b4",
       "bytes": 75353
     },
     {
@@ -1717,7 +1717,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 170",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_170.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_170.md",
-      "sha256_16": "f2d5c7bc828a0b15",
+      "sha256_16": "ce7acc12050c8403",
       "bytes": 64413
     },
     {
@@ -1727,7 +1727,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 171",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_171.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_171.md",
-      "sha256_16": "06b2fb368ee06ca2",
+      "sha256_16": "5380508c15819955",
       "bytes": 79624
     },
     {
@@ -1737,7 +1737,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 172",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_172.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_172.md",
-      "sha256_16": "2cff20c8158f7884",
+      "sha256_16": "1f8f1a594dbb5808",
       "bytes": 80207
     },
     {
@@ -1747,7 +1747,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 173",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_173.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_173.md",
-      "sha256_16": "086002da50c9427b",
+      "sha256_16": "168c39d9a2076eba",
       "bytes": 70980
     },
     {
@@ -1757,7 +1757,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 174",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_174.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_174.md",
-      "sha256_16": "c9183e854beed97f",
+      "sha256_16": "8af10a9d9ec2d086",
       "bytes": 77750
     },
     {
@@ -1767,7 +1767,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 175",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_175.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_175.md",
-      "sha256_16": "e3a1052c9cb425a5",
+      "sha256_16": "95850a1fbdee5214",
       "bytes": 79002
     },
     {
@@ -1777,7 +1777,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 176",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_176.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_176.md",
-      "sha256_16": "a1b8e73006d5c4d1",
+      "sha256_16": "81f8f0ed318b7bd9",
       "bytes": 76342
     },
     {
@@ -1787,7 +1787,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 177",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_177.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_177.md",
-      "sha256_16": "bbf58c28dd8847c1",
+      "sha256_16": "8a9cac57806d8263",
       "bytes": 73336
     },
     {
@@ -1797,7 +1797,7 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 178",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_178.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_178.md",
-      "sha256_16": "ba1d16dfb46a324f",
+      "sha256_16": "36bc43cc4d3950da",
       "bytes": 79607
     },
     {
@@ -1807,12 +1807,22 @@
       "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 179",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_179.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_179.md",
-      "sha256_16": "721024d94ce1093a",
-      "bytes": 41479
+      "sha256_16": "a8de42cb76df85e9",
+      "bytes": 73266
+    },
+    {
+      "nome": "parte_180.md",
+      "caminho": "LEITURA/teoremas/enunciados/parte_180.md",
+      "papel": "documento",
+      "descricao": "Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 180",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_180.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/teoremas/enunciados/parte_180.md",
+      "sha256_16": "6e4a868c1d566ef3",
+      "bytes": 23505
     }
   ],
-  "total_arquivos_nesta_pasta": 179,
-  "total_arquivos_com_subpastas": 179,
+  "total_arquivos_nesta_pasta": 180,
+  "total_arquivos_com_subpastas": 180,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/enunciados",
-  "rodape": "gerado por script de git ls-files em 2026-12-23 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-24 -- nao editar a mao"
 }

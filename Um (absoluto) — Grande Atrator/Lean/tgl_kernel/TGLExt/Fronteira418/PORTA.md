@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 86 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,12 +22,13 @@ Pasta do repositorio the_boundary com 86 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-86 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418
+88 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418
 
 **PROVA FORMAL**
 
 | arquivo | papel | link raw direto |
 |---|---|---|
+| `APonteDaLegendreEORelogioDoPiso.lean` | Prova formal (Lean 4): APonteDaLegendreEORelogioDoPiso | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean) |
 | `AsSetasComOsNomes.lean` | Prova formal (Lean 4): AsSetasComOsNomes | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean) |
 | `AsSetasComOsNomesNaFita.lean` | Prova formal (Lean 4): AsSetasComOsNomesNaFita | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean) |
 | `AsTresDobras.lean` | Prova formal (Lean 4): AsTresDobras | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean) |
@@ -79,6 +80,7 @@ Pasta do repositorio the_boundary com 86 arquivo(s) rastreado(s).
 | `OCustoEAOrdemDasMortes.lean` | Prova formal (Lean 4): OCustoEAOrdemDasMortes | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean) |
 | `OEspelhoNaFita.lean` | Prova formal (Lean 4): OEspelhoNaFita | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OEspelhoNaFita.lean) |
 | `OFluxoEOLindblad.lean` | Prova formal (Lean 4): OFluxoEOLindblad | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OFluxoEOLindblad.lean) |
+| `OOperadorDaFronteira.lean` | Prova formal (Lean 4): OOperadorDaFronteira | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOperadorDaFronteira.lean) |
 | `OOtimoEOPerfeito.lean` | Prova formal (Lean 4): OOtimoEOPerfeito | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean) |
 | `ParedeEstrela.lean` | Prova formal (Lean 4): ParedeEstrela | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEstrela.lean) |
 | `ParedeEusounada.lean` | Prova formal (Lean 4): ParedeEusounada | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEusounada.lean) |
@@ -123,4 +125,4 @@ Pasta do repositorio the_boundary com 86 arquivo(s) rastreado(s).
 
 ---
 
-gerado por script de git ls-files em 2026-12-23 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-24 -- nao editar a mao

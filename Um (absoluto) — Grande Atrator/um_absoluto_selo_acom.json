@@ -1,6 +1,6 @@
 {
   "esquema": "um_absoluto_selo_acom/v1 (v399)",
-  "gerado_por": "um.py v419",
+  "gerado_por": "um.py v420",
   "duas_testemunhas": {
     "primeira": "SHA-256 (hashlib), de sempre -- no campo `sha256` de cada objeto; nao muda e nao sai",
     "segunda": "ACOM Mirror Crypto (a tecnologia do operador), embutida -- no campo `acom` de cada objeto"
@@ -58,60 +58,60 @@
   "objetos": [
     {
       "nome": "um.py",
-      "bytes": 74255245,
-      "sha256": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+      "bytes": 74491824,
+      "sha256": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
       "acom": {
         "perfil": "ACOM-INT-C96-Q8",
         "psi": {
-          "sha256": "6572ffe304293fcf29537cde8ad5068ad8b4142f8301e9ec66a2a8b294227cb5",
-          "bytes": 18563812
+          "sha256": "8e432f6a5e3093aa23bd013b5d6f17e6654f9995c53c74a5d1a0c7c1401d2b90",
+          "bytes": 18622956
         },
         "theta": {
-          "sha256": "d1792ece80b0a53e47d454340c10c767cb1bad139ead2432db8f97acf4922a5a",
-          "bytes": 74255245
+          "sha256": "75a05d4ce8e8b0cc0c66aa092d3de8ed633dae3dd65fd7e0cefe4495e5e3d516",
+          "bytes": 74491824
         },
         "kappa": {
-          "sha256": "210f7329f9acfd9c3d37ff3c042ae60b5572726e8bce4ca7a8988f2752ae8639",
+          "sha256": "5589860da3e6e5c090f617ed756abb6e33dad987ef382892497e98d943fdc8be",
           "bytes": 576,
           "campos": {
             "esquema": "ACOM-MIRROR-CRYPTO/SELO-v1",
             "perfil": "ACOM-INT-C96-Q8",
             "centro": 96,
             "angular_bits": 8,
-            "n_elements": 74255245,
+            "n_elements": 74491824,
             "shape": [
-              74255245
+              74491824
             ],
             "m_max_abs": 144,
             "g_max": "12.0",
             "state_counts": [
-              13295037,
-              26061524,
-              19898345,
-              15000339
+              13349603,
+              26152886,
+              19947063,
+              15042272
             ],
-            "f_exp_numerador": 17664493,
-            "psi_hash": "6572ffe304293fcf29537cde8ad5068ad8b4142f8301e9ec66a2a8b294227cb5",
-            "theta_hash": "d1792ece80b0a53e47d454340c10c767cb1bad139ead2432db8f97acf4922a5a",
+            "f_exp_numerador": 17708074,
+            "psi_hash": "8e432f6a5e3093aa23bd013b5d6f17e6654f9995c53c74a5d1a0c7c1401d2b90",
+            "theta_hash": "75a05d4ce8e8b0cc0c66aa092d3de8ed633dae3dd65fd7e0cefe4495e5e3d516",
             "lut_sha256": "948824a173099ffbdf2d81c33924f3bebba9153ff8a244242ca605288bde0bb1",
-            "share_id": "2d67ca9084f87d39c16df89179bdc3e5",
-            "key_id": "40874e0b2385ee2ba7f857f248e89c34"
+            "share_id": "48b34814582b0fc76f97088b07e8f7d2",
+            "key_id": "1ad6b7dc97f3098df264141390aa2fe8"
           }
         },
         "estrutura": {
-          "f_exp": 0.2378888252270934,
-          "f_exp_numerador": 17664493,
-          "entropia_dos_estados_bits": 1.949732142663,
+          "f_exp": 0.23771835684947115,
+          "f_exp_numerador": 17708074,
+          "entropia_dos_estados_bits": 1.949751633967,
           "state_counts": [
-            13295037,
-            26061524,
-            19898345,
-            15000339
+            13349603,
+            26152886,
+            19947063,
+            15042272
           ]
         },
         "prova_de_reconstrucao": {
           "metodo": "Dobra L' = sinal(psi) * [g_max sin(theta)]^2, theta = codigo/255*pi/2; arredondamento ao reticulado inteiro (rint) [ADAPTACAO]; byte = L + CENTRO",
-          "reconstruido_sha256": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+          "reconstruido_sha256": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
           "igual_ao_objeto_byte_a_byte": true,
           "bytes_divergentes": 0,
           "erro_real_maximo_antes_do_rint": 0.443516158,
@@ -125,24 +125,24 @@
           }
         },
         "auditoria_de_separacao": {
-          "n": 74255245,
-          "bytes_com_L_negativo": 34898684,
-          "bytes_com_L_zero": 67908,
-          "bytes_com_L_positivo": 39288653,
-          "fracao_de_L_negativo": 0.4699827466733158,
+          "n": 74491824,
+          "bytes_com_L_negativo": 34989335,
+          "bytes_com_L_zero": 68606,
+          "bytes_com_L_positivo": 39433883,
+          "fracao_de_L_negativo": 0.46970705134029206,
           "theta_mais_kappa_com_sinal_unico": {
-            "bytes_errados": 34898684,
-            "fracao_errada": 0.4699827466733158,
+            "bytes_errados": 34989335,
+            "fracao_errada": 0.46970705134029206,
             "basta": false
           },
           "psi_ou_psi_mais_kappa_sem_magnitudes": {
-            "bytes_errados": 59439790,
-            "fracao_errada": 0.800479346610465,
+            "bytes_errados": 59616812,
+            "fracao_errada": 0.8003134948071616,
             "basta": false
           },
           "kappa_sozinho_melhor_chute_constante": {
-            "bytes_errados": 63332051,
-            "fracao_errada": 0.8528966674340648,
+            "bytes_errados": 63527312,
+            "fracao_errada": 0.8528091888312468,
             "basta": false
           },
           "escala_m_candidatos": 159,
@@ -152,66 +152,66 @@
             "kappa": false
           },
           "psi_redundante": false,
-          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 46.9983% dos bytes (a confidencialidade NAO e' alegada)"
+          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 46.9707% dos bytes (a confidencialidade NAO e' alegada)"
         }
       }
     },
     {
       "nome": "um_absoluto.json",
-      "bytes": 46599917,
-      "sha256": "173fc487abf0237eae0fcdefd8b74a1cfdb7f6b0c245e36aaf2427c67d1032a8",
+      "bytes": 46681827,
+      "sha256": "2abae36aa8ecf6bce44b85be0e1b4995f1a6a3d3358268d8c9bdc72d081c22d1",
       "acom": {
         "perfil": "ACOM-INT-C96-Q8",
         "psi": {
-          "sha256": "f3ef3b5fbd0ae2aa4925b07f026f8cce79da3b76dfb4e6613dc9faaa4865879a",
-          "bytes": 11649980
+          "sha256": "78867a480ed1343d2e323a87a7b8e5c860e0df11e8ae83edeb1884862023aec8",
+          "bytes": 11670457
         },
         "theta": {
-          "sha256": "c17abda9c19b1e218b879a0410d4669575c95a042d3944548fff687bdf0ca3a6",
-          "bytes": 46599917
+          "sha256": "ce89646680c3cc5743ffdb57a9f63d3f53d31804b917c19c9afcd2861d9008b6",
+          "bytes": 46681827
         },
         "kappa": {
-          "sha256": "1350d0b260767cd2f57341051f404c5002568d8447bfc02ddbf018b5e973c672",
+          "sha256": "e6b92c8cd5a19b22dc0fbe878fc8a0c4edd6359204ff6b0860dcaa2b0498d1bf",
           "bytes": 585,
           "campos": {
             "esquema": "ACOM-MIRROR-CRYPTO/SELO-v1",
             "perfil": "ACOM-INT-C96-Q8",
             "centro": 96,
             "angular_bits": 8,
-            "n_elements": 46599917,
+            "n_elements": 46681827,
             "shape": [
-              46599917
+              46681827
             ],
             "m_max_abs": 86,
             "g_max": "9.273618495495704",
             "state_counts": [
-              9209101,
-              14349410,
-              9946195,
-              13095211
+              9226645,
+              14377108,
+              9963934,
+              13114140
             ],
-            "f_exp_numerador": 1991293,
-            "psi_hash": "f3ef3b5fbd0ae2aa4925b07f026f8cce79da3b76dfb4e6613dc9faaa4865879a",
-            "theta_hash": "c17abda9c19b1e218b879a0410d4669575c95a042d3944548fff687bdf0ca3a6",
+            "f_exp_numerador": 2000257,
+            "psi_hash": "78867a480ed1343d2e323a87a7b8e5c860e0df11e8ae83edeb1884862023aec8",
+            "theta_hash": "ce89646680c3cc5743ffdb57a9f63d3f53d31804b917c19c9afcd2861d9008b6",
             "lut_sha256": "c1ed4dd5a027da94c13b4bf46df844aab8f6063d8ccafd94774769506371a8ad",
-            "share_id": "42cb122da19697135577bcf4b793ecfd",
-            "key_id": "5eaad97602867888798ab19d0149b87e"
+            "share_id": "09c288c3068e91ad466750f018574925",
+            "key_id": "47a8b0f2af06c238146617cce5778752"
           }
         },
         "estrutura": {
-          "f_exp": 0.042731685552143794,
-          "f_exp_numerador": 1991293,
-          "entropia_dos_estados_bits": 1.975726284666,
+          "f_exp": 0.04284872997794195,
+          "f_exp_numerador": 2000257,
+          "entropia_dos_estados_bits": 1.975736199458,
           "state_counts": [
-            9209101,
-            14349410,
-            9946195,
-            13095211
+            9226645,
+            14377108,
+            9963934,
+            13114140
           ]
         },
         "prova_de_reconstrucao": {
           "metodo": "Dobra L' = sinal(psi) * [g_max sin(theta)]^2, theta = codigo/255*pi/2; arredondamento ao reticulado inteiro (rint) [ADAPTACAO]; byte = L + CENTRO",
-          "reconstruido_sha256": "173fc487abf0237eae0fcdefd8b74a1cfdb7f6b0c245e36aaf2427c67d1032a8",
+          "reconstruido_sha256": "2abae36aa8ecf6bce44b85be0e1b4995f1a6a3d3358268d8c9bdc72d081c22d1",
           "igual_ao_objeto_byte_a_byte": true,
           "bytes_divergentes": 0,
           "erro_real_maximo_antes_do_rint": 0.264877705,
@@ -225,24 +225,24 @@
           }
         },
         "auditoria_de_separacao": {
-          "n": 46599917,
-          "bytes_com_L_negativo": 23041406,
-          "bytes_com_L_zero": 1479,
-          "bytes_com_L_positivo": 23557032,
-          "fracao_de_L_negativo": 0.4944516532078802,
+          "n": 46681827,
+          "bytes_com_L_negativo": 23078074,
+          "bytes_com_L_zero": 1527,
+          "bytes_com_L_positivo": 23602226,
+          "fracao_de_L_negativo": 0.49436955413077555,
           "theta_mais_kappa_com_sinal_unico": {
-            "bytes_errados": 23041406,
-            "fracao_errada": 0.4944516532078802,
+            "bytes_errados": 23078074,
+            "fracao_errada": 0.49436955413077555,
             "basta": false
           },
           "psi_ou_psi_mais_kappa_sem_magnitudes": {
-            "bytes_errados": 35742769,
-            "fracao_errada": 0.7670135764404902,
+            "bytes_errados": 35802840,
+            "fracao_errada": 0.7669545581410085,
             "basta": false
           },
           "kappa_sozinho_melhor_chute_constante": {
-            "bytes_errados": 38710057,
-            "fracao_errada": 0.8306893980090136,
+            "bytes_errados": 38776874,
+            "fracao_errada": 0.8306631614910873,
             "basta": false
           },
           "escala_m_candidatos": 159,
@@ -252,66 +252,66 @@
             "kappa": false
           },
           "psi_redundante": false,
-          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 49.4452% dos bytes (a confidencialidade NAO e' alegada)"
+          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 49.4370% dos bytes (a confidencialidade NAO e' alegada)"
         }
       }
     },
     {
       "nome": "um_absoluto_selo.json",
-      "bytes": 833505,
-      "sha256": "ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece",
+      "bytes": 834761,
+      "sha256": "6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d",
       "acom": {
         "perfil": "ACOM-INT-C96-Q8",
         "psi": {
-          "sha256": "29968059423d5a5dc29c9be404995ed21572b8ed4a38a50e64ecd2322fd967e7",
-          "bytes": 208377
+          "sha256": "fbd6ed9a633c0444333af3a2a703394db9673ef280c881b0fda123a85c035897",
+          "bytes": 208691
         },
         "theta": {
-          "sha256": "cd85be70503c36ddc61a2de02c1ac3bbb7154a2605c9f08165087b1ab825fd71",
-          "bytes": 833505
+          "sha256": "5810334f87bcb4544fc43e010fef9913511d117820c1020307bb196ebc4c66f5",
+          "bytes": 834761
         },
         "kappa": {
-          "sha256": "c9336580788e62f8aa36291b16ce42c32df5f0b32c482c7bc30650b0e979adf1",
+          "sha256": "7dd868411aa4bcff0da15631a0af6683db3f75388f5c8841c8f035cc0469d814",
           "bytes": 572,
           "campos": {
             "esquema": "ACOM-MIRROR-CRYPTO/SELO-v1",
             "perfil": "ACOM-INT-C96-Q8",
             "centro": 96,
             "angular_bits": 8,
-            "n_elements": 833505,
+            "n_elements": 834761,
             "shape": [
-              833505
+              834761
             ],
             "m_max_abs": 86,
             "g_max": "9.273618495495704",
             "state_counts": [
-              92835,
-              189747,
-              256697,
-              294226
+              92933,
+              189961,
+              257153,
+              294714
             ],
-            "f_exp_numerador": 59383,
-            "psi_hash": "29968059423d5a5dc29c9be404995ed21572b8ed4a38a50e64ecd2322fd967e7",
-            "theta_hash": "cd85be70503c36ddc61a2de02c1ac3bbb7154a2605c9f08165087b1ab825fd71",
+            "f_exp_numerador": 59467,
+            "psi_hash": "fbd6ed9a633c0444333af3a2a703394db9673ef280c881b0fda123a85c035897",
+            "theta_hash": "5810334f87bcb4544fc43e010fef9913511d117820c1020307bb196ebc4c66f5",
             "lut_sha256": "c1ed4dd5a027da94c13b4bf46df844aab8f6063d8ccafd94774769506371a8ad",
-            "share_id": "e1fb82399be39fec56b5fff99cf38725",
-            "key_id": "82c31f285dd85e727a8f6e45d8731040"
+            "share_id": "8bab1a2e35f3c16a10572c20697f86f4",
+            "key_id": "542d250c8d9f8d4a1bdb80209e8121bc"
           }
         },
         "estrutura": {
-          "f_exp": 0.07124492354574957,
-          "f_exp_numerador": 59383,
-          "entropia_dos_estados_bits": 1.892315849193,
+          "f_exp": 0.07123835445115428,
+          "f_exp_numerador": 59467,
+          "entropia_dos_estados_bits": 1.892194057192,
           "state_counts": [
-            92835,
-            189747,
-            256697,
-            294226
+            92933,
+            189961,
+            257153,
+            294714
           ]
         },
         "prova_de_reconstrucao": {
           "metodo": "Dobra L' = sinal(psi) * [g_max sin(theta)]^2, theta = codigo/255*pi/2; arredondamento ao reticulado inteiro (rint) [ADAPTACAO]; byte = L + CENTRO",
-          "reconstruido_sha256": "ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece",
+          "reconstruido_sha256": "6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d",
           "igual_ao_objeto_byte_a_byte": true,
           "bytes_divergentes": 0,
           "erro_real_maximo_antes_do_rint": 0.264877705,
@@ -325,24 +325,24 @@
           }
         },
         "auditoria_de_separacao": {
-          "n": 833505,
-          "bytes_com_L_negativo": 550923,
+          "n": 834761,
+          "bytes_com_L_negativo": 551867,
           "bytes_com_L_zero": 3,
-          "bytes_com_L_positivo": 282579,
-          "fracao_de_L_negativo": 0.660971439883384,
+          "bytes_com_L_positivo": 282891,
+          "fracao_de_L_negativo": 0.6611077901339425,
           "theta_mais_kappa_com_sinal_unico": {
-            "bytes_errados": 282579,
-            "fracao_errada": 0.3390249608580632,
+            "bytes_errados": 282891,
+            "fracao_errada": 0.33888861602302933,
             "basta": false
           },
           "psi_ou_psi_mais_kappa_sem_magnitudes": {
-            "bytes_errados": 639495,
-            "fracao_errada": 0.7672359493944247,
+            "bytes_errados": 640538,
+            "fracao_errada": 0.7673310085162101,
             "basta": false
           },
           "kappa_sozinho_melhor_chute_constante": {
-            "bytes_errados": 681429,
-            "fracao_errada": 0.8175463854445985,
+            "bytes_errados": 682515,
+            "fracao_errada": 0.8176172581134001,
             "basta": false
           },
           "escala_m_candidatos": 159,
@@ -352,7 +352,7 @@
             "kappa": false
           },
           "psi_redundante": false,
-          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 33.9025% dos bytes (a confidencialidade NAO e' alegada)"
+          "leitura": "nenhuma parte isolada basta; Theta+kappa com sinal unico erra 33.8889% dos bytes (a confidencialidade NAO e' alegada)"
         }
       }
     }

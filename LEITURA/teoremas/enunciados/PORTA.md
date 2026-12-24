@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 179 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 180 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 179 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-179 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/enunciados
+180 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/enunciados
 
 **DOCUMENTO**
 
@@ -207,7 +207,8 @@ Pasta do repositorio the_boundary com 179 arquivo(s) rastreado(s).
 | `parte_177.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 177 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_177.md) |
 | `parte_178.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 178 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_178.md) |
 | `parte_179.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 179 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_179.md) |
+| `parte_180.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 180 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_180.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-23 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-24 -- nao editar a mao

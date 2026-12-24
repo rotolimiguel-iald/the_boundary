@@ -1,14 +1,22 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
 # `um_absoluto_selo.json` — part 10 of 11 · parte 10 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 833505 bytes, sha256 `ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece`
-- this part · esta parte: bytes [718578, 798479) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 834761 bytes, sha256 `6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d`
+- this part · esta parte: bytes [718564, 798520) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_09.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_11.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+        "sha256": "03ea80109e95ed1e323ca359471879fe3d5655a1277b5f1b968c1bc964a40967",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
+        "source": "g2_medidas",
+        "sha256": "589ac6a38849381de6f2d6c045fdc9676c5b089b381126b96e3c7eff81c88b83",
+        "read_as": "reread",
         "detail": "ok"
       },
       {
@@ -780,6 +788,12 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       },
       {
+        "source": "kh_n1_v420",
+        "sha256": "9d2117bda1a8bf90592c913bd327722a440a2e7fd79c32f637be870b84b1f240",
+        "read_as": "reread",
+        "detail": "ok"
+      },
+      {
         "source": "leitor_do_codigo_r1_06nov",
         "sha256": "f02501c6d744ad19efedc108cda3397e0c83f6d737d801649f6a82ba65e5655c",
         "read_as": "reread",
@@ -1476,9 +1490,9 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       }
     ],
-    "cache_aggregate_sha256": "3a2bcb454798112861ec60aaa4a3c66942b748e8d704eed53cde82244a60128c",
+    "cache_aggregate_sha256": "4d29d085b636b8b74f2224ddac81f59f52e2266dedb19ba1a7ec6cd246354913",
     "n_cache": 608,
-    "n_sources": 368,
+    "n_sources": 369,
     "consumption_not_traced": true,
     "verdict": "EXTERNAL_INPUTS_LISTED__CHECKED_BY_SHA256__SOME_BYTES_ALSO_EMBEDDED"
   },
@@ -1541,6 +1555,16 @@ The seal: every sha256, the gate · o selo
     },
     "kh_n1_cobertura_v419": {
       "verdict": "TGL_AXIOM_COVERAGE_V419__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED",
+      "all_verified": true
+    }
+  },
+  "registros_v420": {
+    "pedras_v420": {
+      "verdict": "TGL_STONES_V420__THE_ACT_OF_THE_FRONTIER_IS_THE_FIRST_ACT_WITH_THE_REFERENTIAL_UNIQUE_AND_LINEAR_IN_THE_LETTERS__THE_ALPHA_AND_THE_OMEGA_ARE_THE_SAME_ACT_AND_THE_IDENTITY_BEGINS_THERE__THE_DOUBLE_LEGENDRE_TRANSFORM_IS_A_READING_AND_MERGES_THE_TWO_ZEROS__THE_CLOCK_OF_THE_FLOOR_IS_LINEAR_AND_THE_FLOOR_IS_NOT_TOUCHED__THE_EXISTENTIAL_READING_OF_THE_REFERENTIAL_BEAM_EXISTS_ON_THE_TAPE_WITH_AN_EXPONENTIAL_CLOCK__THE_FRONTIER_IS_ITS_POLYNOMIAL_CLOCK_AND_STAYS_OPEN__GATE_UNMOVED",
+      "all_verified": true
+    },
+    "kh_n1_cobertura_v420": {
+      "verdict": "TGL_AXIOM_COVERAGE_V420__EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED",
       "all_verified": true
     }
   },
@@ -1618,7 +1642,7 @@ The seal: every sha256, the gate · o selo
   "interface_is_light_verdict": "INTERFACE_IS_LIGHT_VERIFIED",
   "form_equals_content_status": "VERIFIED",
   "canonical_markers_status": "VERIFIED",
-  "formal_source_hash": "a1c6f4688872590900953a74a3cd9757d4953fd4d7f8e41182341dbcf32ca578",
+  "formal_source_hash": "530e2c12befb8c44737b46f163c4910b996710a82285bec7f1ca9cdded1cd1e8",
   "coma_external_falsification": {
     "verdict": "COMA_BLIND_DISTANCE_NOT_IDENTIFIABLE",
     "mode": "report",
@@ -1634,7 +1658,7 @@ The seal: every sha256, the gate · o selo
   "coma_dephasing": {
     "verdict": "COMA_DEPHASING_PREDICTION_LOCKED_AWAITING_REVEAL",
     "D_L_TGL_Mpc": 101.90278629474811,
-    "prediction_hash": "5bddb8f20aba6216e9cd4b9f7851fc9b3a2b415d086335d61baece231563c128",
+    "prediction_hash": "8d34d12725af8df27615dd9868fccd3b21ee2027f7dec2a5c8678cae0c95c71b",
     "does_not_gate_core": true
   },
   "final_verdict_machine": {
@@ -1715,8 +1739,3 @@ The seal: every sha256, the gate · o selo
   "witness_on_the_tower": "THE_WITNESS_DESCENDS_TO_THE_COLIMIT__CONJUGATION_COMMUTES_WITH_THE_PUSH_TO_ANY_FLOOR__J_IS_WELL_DEFINED_ON_TOWERPRE__INVOLUTIVE_ON_THE_WHOLE_COLIMIT__THE_VACUUM_OF_THE_NAME_IS_J_FIXED",
   "still_owed_on_the_certificate": "ADDITIVITY_AND_ANTILINEARITY_ON_THE_COLIMIT__EXTENSION_TO_THE_COMPLETION__AND_THE_TWO_COMMUTANT_CLAUSES__CERTIFICATE_INHABITED_ONLY_WITH_ALL_OF_THEM__LEDGER_STILL_READS_OPEN",
   "witness_linear_on_the_tower": "THE_WITNESS_IS_ADDITIVE_AND_ANTILINEAR_ON_THE_COLIMIT__ADDITIVITY_CROSSES_THE_SUPREMUM_OF_FLOORS__FOUR_OF_THE_SEVEN_CERTIFICATE_CLAUSES_NOW_HOLD_ON_THE_TOWER__ISOMETRY_EXTENSION_AND_COMMUTANT_REMAIN",
-  "profile_conjugation_errata": "ERRATA_OF_CONSTRUCTION__THE_TOWER_INNER_PRODUCT_USES_THE_PROFILE_WEIGHTS_WHICH_ALTERNATE__THE_EARLIER_CONJUGATION_WAS_TWISTED_BY_THE_UNIFORM_CHAIN_DENSITY__THOSE_THEOREMS_REMAIN_TRUE_BUT_DO_NOT_SERVE_THE_CERTIFICATE__CORRECTION_BESIDE_NOT_OVER",
-  "profile_conjugation": "THE_PROFILE_ROOT_IS_HERMITIAN_AND_INVERTS__IT_FACTORS_AT_THE_STEP_BECAUSE_THE_WEIGHTS_OBEY_THE_SAME_PRODUCT_RECURSION__THE_PROFILE_CONJUGATION_CROSSES_THE_STEP__THIS_IS_THE_ONE_THAT_CAN_SERVE_THE_CERTIFICATE",
-  "telescoping_profile": "THE_COMMON_DENOMINATOR_REVEALS_THE_IDENTITY__PRODUCT_EQUALS_DIFFERENCE_FOR_CONSECUTIVE_RECIPROCALS__TWELVE_IS_THREE_TIMES_FOUR__THE_LADDER_TELESCOPES_AND_CLOSES_AT_EXACTLY_ONE__ARITHMETIC_FACE_OF_OMEGA_I_EQUALS_ONE",
-  "exonerated_demon": "THE_DEMON_IS_EXONERATED__THE_RATIO_IS_ONE_IFF_THE_SITE_IS_BALANCED__ASYMMETRY_IS_DISTINGUISHABILITY__SEPARATION_IS_NOT_FREE__THE_ACCUSATION_WAS_NEVER_PROOF__TWO_EARLIER_WAVES_WERE_THE_SAME_LOOP",
-  "divisors_of_six": "THE_FLOOR_WEIGHTS_OVER_TWELVE_ARE_THE_DIVISORS_OF_SIX__THEY_SUM_TO_TWELVE_BECAUSE_SIX_IS_PERFECT__AND_THE_SITE_LAW_IS_DECREMENT__WEIGHT_ONE_OVER_N_GIVES_RATIO_ONE_OVER_N_MINUS_ONE__FOUND_ON_THE_OPERATOR_PAPER",

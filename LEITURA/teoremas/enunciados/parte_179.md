@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
-# The statements of the kernel · os enunciados do kernel — part 179 of 179 · parte 179 de 179
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+# The statements of the kernel · os enunciados do kernel — part 179 of 180 · parte 179 de 180
 
 Every declaration of every module: its docstring and its STATEMENT, with the proof elided (`:= …`). The kernel proves; here you read what it proves. Textual reading of the .lean sources (the audited list is the proof manifest). · Cada declaração com a docstring e o enunciado; a prova elidida.
 
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_178.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_178.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_180.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 
 ---
 
@@ -1235,5 +1235,689 @@ theorem frontier_from_flow (g : Solver) (p q : Polynomial ℕ)
     (u : ∀ f, Coupling g f P i j a b τ (scale f)
       (p.eval (lengthIn f)) (q.eval (lengthIn f)) (state f) (code f)) :
     AFronteira := …
+```
+
+### `TGLExt.AFronteiraEOCustoExistencialDoFeixe` · v420 · 18 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean)
+
+> # A fronteira é o custo existencial do feixe referencial do Nome
+>
+> Leitura usada aqui [ONTO]: o **feixe referencial do Nome** é o feixe lido num ato que tem o referencial (a
+> leitura “o feixe passa de um” distingue, em toda fórmula, o zero modular, onde há Nome, do zero absoluto,
+> onde não há); a **leitura existencial** é esse bit; a **leitura de identidade** é a parte inteira do feixe;
+> o **custo existencial** é o que a leitura existencial custa: em atos, a carga das `n` letras (`n·ln 2`, o
+> logaritmo do número de palavras sobre as quais o “existe” corre), paga em quanta de `−ln(1 − betatgl)`; na
+> fita, o relógio da máquina que recebe só a fórmula.
+>
+> O que este módulo prova, para todo acoplamento `c : TGLCoupling`:
+>
+> **Em atos.**
+>
+> 1. `o_feixe_e_a_soma_lida`: o feixe de passo `r` no ato `k` é a soma lida `Z(s)` no tempo
+>    `s = k·(−ln r)`. ★★ `o_referencial_e_a_carga_paga`: o ato `k` tem o referencial se e só se a carga das
+>    `n` letras é menor que `k·(−ln r)`; é o critério de `AContagemEACarga.a_contagem_e_a_carga_para_formulas`
+>    escrito no feixe.
+> 2. ★★ `o_ato_da_fronteira_e_a_carga_existencial`: o ato da fronteira é a carga em quanta do passo: com
+>    `a = −ln(1 − betatgl)`, vale `(ato − 1)·a ≤ n·ln 2 < ato·a`.
+>
+> **Na fita.**
+>
+> 3. ★ `a_leitura_existencial_e_a_resposta`: a leitura existencial do feixe referencial é, em toda fórmula
+>    crua, a resposta que a fronteira pede (`decideSAT`).
+> 4. ★★ `o_feixe_referencial_existe_na_fita`: a leitura existencial do feixe referencial EXISTE na máquina
+>    de fita que recebe só a fórmula: a máquina escrita da casa (`oDecisorExaustivo`) a computa, com o
+>    relógio `2^L·(6L + 4) + 7L + 8`.
+> 5. ★★ `a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome`: `AFronteira` vale se e só se essa
+>    mesma leitura existe na fita com relógio dominado por um polinômio. A existência está provada; a
+>    fronteira é o custo dela. É `OQueSeparaDaFronteira.a_fronteira_e_o_relogio` com o feixe no tipo: a
+>    mesma proposição das paredes `…_na_fita_e_a_fronteira`, não um termo a mais.
+>
+> **A existência e a identidade.**
+>
+> 6. ★ `a_leitura_existencial_tem_margem`: do relógio do piso em diante, o feixe de toda fórmula sem Nome
+>    fica abaixo de betatgl e o de toda fórmula com Nome não desce de um; quem lê o feixe com erro menor
+>    que `(1 − betatgl)/2` decide. A leitura existencial não pede o valor exato do feixe.
+> 7. ★ `a_leitura_de_identidade_conta_os_nomes` e ★★ `o_avaliador_exato_le_a_identidade`: a parte inteira
+>    do feixe referencial é o número de Nomes de `paraCNF f`, e é isso que o registro inteiro do avaliador
+>    exato (`GoalPNP.IntegralJonesSweep.read`) entrega depois de uma divisão.
+>    ★ `a_existencia_sai_da_identidade`: a leitura existencial é o teste “a identidade é ao menos um”. O
+>    avaliador exato lê a identidade, que é mais do que a fronteira pede.
+> 8. ★ `o_passo_meio_tem_o_referencial` e ★★ `o_registro_inteiro_e_o_feixe_de_passo_meio`: o registro
+>    inteiro do avaliador exato é, exatamente, o feixe de passo um meio lido no …
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_e_a_soma_lida` (proof elided · prova elidida)
+
+> O feixe de passo `r` no ato `k` é a soma lida no tempo `k·(−ln r)`.
+
+```lean
+theorem o_feixe_e_a_soma_lida {r : ℝ} (h0 : 0 < r) (φ : CNF n) (k : ℕ) :
+    feixe φ r k = particao (custoCNF φ) ((k : ℝ) * (-Real.log r)) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_referencial_e_a_carga_paga` (proof elided · prova elidida)
+
+> ★★ **O REFERENCIAL É A CARGA PAGA.** O ato `k` tem o referencial se e só se a carga das `n` letras é
+> menor que `k·(−ln r)`.
+
+```lean
+theorem o_referencial_e_a_carga_paga {r : ℝ} (h0 : 0 < r) (k : ℕ) :
+    Referencial n r k ↔ carga (Fin n → Bool) < (k : ℝ) * (-Real.log r) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_ato_da_fronteira_e_a_carga_existencial` (proof elided · prova elidida)
+
+> ★★ **O ATO DA FRONTEIRA É A CARGA EXISTENCIAL, EM QUANTA DO PASSO.** Com `a = −ln(1 − betatgl)`, o ato
+> da fronteira é o único ato com `(ato − 1)·a ≤ n·ln 2 < ato·a`.
+
+```lean
+theorem o_ato_da_fronteira_e_a_carga_existencial (c : TGLExt.TGLCoupling) :
+    ((atoDaFronteira n c - 1 : ℕ) : ℝ) * (-Real.log (passo c)) ≤ carga (Fin n → Bool) ∧
+      carga (Fin n → Bool) < (atoDaFronteira n c : ℝ) * (-Real.log (passo c)) := …
+```
+
+**def** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.feixeReferencial`
+
+> O feixe referencial do Nome na fórmula crua: o feixe lido no ato da fronteira.
+
+```lean
+noncomputable def feixeReferencial (c : TGLExt.TGLCoupling) (f : FormulaCrua) : ℝ :=
+  feixe (paraCNF f) (passo c) (atoDaFronteira (nomesDaFita f) c)
+```
+
+**def** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraExistencial`
+
+> A leitura existencial do feixe referencial: “o feixe passa de um”.
+
+```lean
+noncomputable def leituraExistencial (c : TGLExt.TGLCoupling) (f : FormulaCrua) : Bool :=
+  decide (1 ≤ feixeReferencial c f)
+```
+
+**def** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.leituraDeIdentidade`
+
+> A leitura de identidade do feixe referencial: a parte inteira do feixe.
+
+```lean
+noncomputable def leituraDeIdentidade (c : TGLExt.TGLCoupling) (f : FormulaCrua) : ℕ :=
+  ⌊feixeReferencial c f⌋₊
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_passa_de_um_sse` (proof elided · prova elidida)
+
+> O feixe referencial passa de um se e só se a fórmula crua é satisfazível.
+
+```lean
+theorem o_feixe_referencial_passa_de_um_sse (c : TGLExt.TGLCoupling) (f : FormulaCrua) :
+    1 ≤ feixeReferencial c f ↔ satisfazivel f := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_e_a_resposta` (proof elided · prova elidida)
+
+> ★ **A LEITURA EXISTENCIAL É A RESPOSTA.** Em toda fórmula crua, a leitura existencial do feixe
+> referencial é a resposta que a fronteira pede.
+
+```lean
+theorem a_leitura_existencial_e_a_resposta (c : TGLExt.TGLCoupling) :
+    leituraExistencial c = decideSAT := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_referencial_existe_na_fita` (proof elided · prova elidida)
+
+> ★★ **O FEIXE REFERENCIAL EXISTE NA FITA.** A máquina escrita da casa computa, recebendo só a fórmula,
+> a leitura existencial do feixe referencial; o relógio dela é `2^L·(6L + 4) + 7L + 8`.
+
+```lean
+theorem o_feixe_referencial_existe_na_fita (c : TGLExt.TGLCoupling) :
+    ∃ h : Turing.TM2ComputableInTime codificaSoFormula codificaSaida (leituraExistencial c),
+      ∀ L : ℕ, h.time L = 2 ^ L * (6 * L + 4) + 7 * L + 8 := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome` (proof elided · prova elidida)
+
+> ★★ **A FRONTEIRA É O CUSTO EXISTENCIAL DO FEIXE REFERENCIAL DO NOME.** `AFronteira` vale se e só se a
+> leitura existencial do feixe referencial existe na máquina de fita, recebendo só a fórmula, com relógio
+> dominado por um polinômio.
+
+```lean
+theorem a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome (c : TGLExt.TGLCoupling) :
+    AFronteira ↔
+      ∃ h : Turing.TM2ComputableInTime codificaSoFormula codificaSaida (leituraExistencial c),
+        RelogioPolinomial h.time := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_existencial_tem_margem` (proof elided · prova elidida)
+
+> ★ **A LEITURA EXISTENCIAL TEM MARGEM.** Do relógio do piso em diante, o feixe de toda fórmula sem Nome
+> fica abaixo de betatgl e o de toda fórmula com Nome não desce de um: quem lê o feixe com erro menor que
+> `(1 − betatgl)/2` decide.
+
+```lean
+theorem a_leitura_existencial_tem_margem (c : TGLExt.TGLCoupling) {k : ℕ}
+    (hk : relogioDoPiso n c ≤ k) (φ : CNF n) (z : ℝ)
+    (h : |z - feixe φ (passo c) k| < (1 - Fronteira418.QWEN.betatgl c) / 2) :
+    SAT φ ↔ (1 + Fronteira418.QWEN.betatgl c) / 2 < z := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_leitura_de_identidade_conta_os_nomes` (proof elided · prova elidida)
+
+> ★ A leitura de identidade do feixe referencial é o número de Nomes de `paraCNF f`.
+
+```lean
+theorem a_leitura_de_identidade_conta_os_nomes (c : TGLExt.TGLCoupling) (f : FormulaCrua) :
+    leituraDeIdentidade c f = nomes (paraCNF f) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.os_nomes_sao_a_contagem` (proof elided · prova elidida)
+
+> Os Nomes são as soluções que a sonda conta.
+
+```lean
+theorem os_nomes_sao_a_contagem (φ : CNF n) : nomes φ = TGLExt.SondaContagem.contaSolucoes φ := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_avaliador_exato_le_a_identidade` (proof elided · prova elidida)
+
+> ★★ **O AVALIADOR EXATO LÊ A IDENTIDADE.** O registro inteiro do avaliador exato, dividido pela casa
+> mais alta, é a leitura de identidade do feixe referencial: o número de Nomes de `paraCNF f`.
+
+```lean
+theorem o_avaliador_exato_le_a_identidade (c : TGLExt.TGLCoupling) (f : FormulaCrua) :
+    GoalPNP.IntegralJonesSweep.read (paraCNF f) Codex.LabeledQueries.free /
+        (2 : ℤ) ^ GoalPNP.ExactReturnInteger.places (nomesDaFita f) (paraCNF f).length =
+      (leituraDeIdentidade c f : ℤ) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.a_existencia_sai_da_identidade` (proof elided · prova elidida)
+
+> ★ **A EXISTÊNCIA SAI DA IDENTIDADE.** A leitura existencial é o teste “a identidade é ao menos um”.
+
+```lean
+theorem a_existencia_sai_da_identidade (c : TGLExt.TGLCoupling) (f : FormulaCrua) :
+    leituraExistencial c f = decide (1 ≤ leituraDeIdentidade c f) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_passo_meio_tem_o_referencial` (proof elided · prova elidida)
+
+> ★ O passo um meio tem o referencial no ato `n + 1`: a cauda `2ⁿ·(1/2)ⁿ⁺¹` é um meio.
+
+```lean
+theorem o_passo_meio_tem_o_referencial (n : ℕ) : Referencial n (1 / 2 : ℝ) (n + 1) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_registro_inteiro_e_o_feixe_de_passo_meio` (proof elided · prova elidida)
+
+> ★★ **O REGISTRO INTEIRO É O FEIXE DE PASSO UM MEIO.** O registro inteiro do avaliador exato é o feixe de
+> passo um meio lido no ato `n + 1`, multiplicado por `2^casas`.
+
+```lean
+theorem o_registro_inteiro_e_o_feixe_de_passo_meio (φ : CNF n) :
+    (GoalPNP.ExactReturnInteger.numerator φ : ℝ) =
+      (2 : ℝ) ^ GoalPNP.ExactReturnInteger.places n φ.length * feixe φ (1 / 2) (n + 1) := …
+```
+
+**theorem** `TGLExt.AFronteiraEOCustoExistencialDoFeixe.o_feixe_atravessa_o_corte` (proof elided · prova elidida)
+
+> ★ **O FEIXE ATRAVESSA O CORTE.** Depois de `j` cláusulas lidas, o feixe é a soma, sobre as células do
+> corte, das fibras do peso lido vezes o peso por ler.
+
+```lean
+theorem o_feixe_atravessa_o_corte {r : ℝ} (h0 : 0 < r) (φ : CNF n) (k j : ℕ) :
+    feixe φ r k =
+      ∑ v : (↥(fronteira φ j) → Bool),
+        ∑ x ∈ Finset.univ.filter (fun x => leituraDaFronteira φ j x = v),
+          pesoDas (φ.take j) ((k : ℝ) * (-Real.log r)) x *
+            pesoDas (φ.drop j) ((k : ℝ) * (-Real.log r)) x := …
+```
+
+### `TGLExt.Fronteira418.APonteDaLegendreEORelogioDoPiso` · v420 · 41 declarations · [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean)
+
+> # A ponte da Legendre com a conjugação do psion, e o relógio do operador da fronteira
+>
+> Leitura usada aqui [ONTO]: a conjugação do psion é o `J` do kernel (`conjJ`, a troca das duas faces do par;
+> `reflexo`, a dobra em torno do par ligado de `H4`); a leitura do psion é `leituraDe` (a média da dobra);
+> o módulo é o modular (`Δ`, com `JKJ = −K` para `K = −log Δ`; no par de Bell `Δ = 1`). O relógio do
+> operador da fronteira (`OOperadorDaFronteira`) é contado em atos do passo `1 − betatgl`.
+>
+> **A ponte, em teorema.**
+>
+> 1. `conjugada F` (Legendre–Fenchel em `EReal`). ★★ `a_tripla_e_a_conjugada`: `F*** = F*`.
+>    ★★ `a_dupla_e_idempotente`: `F**** = F**`. `a_dupla_le_por_baixo`: `F** ≤ F`.
+>    `a_dupla_fixa_so_a_imagem`: `F** = F` se e só se `F` é uma conjugada; nessa imagem a conjugada é
+>    involução. A dupla é uma LEITURA: idempotente, por baixo, fixa a imagem da conjugação.
+>    ★★ `a_dupla_e_a_leitura_da_conjugacao`: lado a lado com o psion em `H4`, onde a leitura é idempotente
+>    e é a média da dobra, e a dobra é involução.
+> 2. ★★ `a_legendre_espelha_o_eixo`: para toda `L`, `p` é eixo de `L` em `v` se e só se `v` é eixo de
+>    `L*` em `p` e a dupla nada subtrai em `v`. A Legendre troca as faces `(v, p) ↦ (p, v)`: é o `conjJ`
+>    do kernel (`o_J_troca_o_par`), onde há eixo.
+> 3. O módulo: `formaDoModulo a v = a·v²/2`. ★★ `a_legendre_inverte_o_modulo`: `L_a* = L_{1/a}`.
+>    ★★ `a_legendre_inverte_o_modulo_como_o_J_inverte_K`: no logaritmo do módulo a Legendre troca o sinal,
+>    como `JKJ = −K` (`JKJ_eq_neg_K`). ★★ `a_unica_lagrangiana_autoconjugada`: `L* = L` se e só se
+>    `L = L_1`. ★★ `o_contato_do_modulo_um_e_o_invariante_de_J`: o eixo de `L_1` é exatamente o invariante
+>    de `J` (a diagonal `v = p`). ★★ `o_modulo_um_e_o_do_par_de_bell`: o ponto fixo da Legendre tem
+>    módulo um, `log 1 = 0`, o mesmo `Δ = 1` do par de Bell (`o_modular_e_trivial`), pesos `½`.
+>
+> **Parede da ponte.** ★★ `a_dupla_nao_e_o_J_duas_vezes`: `J∘J = 1` e a dobra do psion volta a si
+> (`M(MρM)M = ρ`), enquanto a dupla Legendre do poço não devolve a barreira (`L**(0) = 0 ≠ 1 = L(0)`).
+> A dupla não é a conjugação aplicada duas vezes: é a LEITURA da conjugação. A identificação de `L*` com o
+> `J` de Tomita de um estado de `H4` que não seja o par de Bell não está tipada aqui.
+>
+> **O relógio, em teorema.**
+>
+> 4. ★★ `o_relogio_de_bell_e_o_passo_da_fita`: no par de Bell o resíduo depois de `k` atos é
+>    `(1 − betatgl)ᵏ`, o mesmo peso que a fita dá à palavra que viola uma cláusula.
+> 5. ★★ `o_piso_de_bell_nao_tem_relogio`: o piso de Bell (a leitura no par) não chega em ato finito, é o
+>    limite, e nele nenhum ato move nada. `o_piso_da_fita_nao_e_tocado`: na fita, o feixe nunca toca o
+>    número de Nomes se alguma palavra paga.
+> 6. `relogioDoPiso n c`: o primeiro ato com `2ⁿ(1 − betatgl)ᵏ < betatgl`, o peso da sonda.
+>    ★★ `o_relogio_do_piso_decide`: desse ato em diante, em toda fórmula, há Nome se e só se o pagamento
+>    desce de betatgl. `o_relogio_do_piso_vem_depois_do_ato`: ele não vem antes do ato da fronteira …
+
+**def** `Fronteira418.PonteDaLegendre.conjugada`
+
+> A conjugada (Legendre–Fenchel) de uma função a valores em `EReal`.
+
+```lean
+noncomputable def conjugada (F : ℝ → EReal) (p : ℝ) : EReal :=
+  ⨆ v : ℝ, ((p * v : ℝ) : EReal) - F v
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_e_a_conjugada` (proof elided · prova elidida)
+
+> A Legendre da Lagrangiana é a conjugada.
+
+```lean
+theorem a_legendre_e_a_conjugada (L : ℝ → ℝ) :
+    legendre L = conjugada (fun v => ((L v : ℝ) : EReal)) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_e_a_conjugada_da_conjugada` (proof elided · prova elidida)
+
+> A dupla Legendre é a conjugada da conjugada.
+
+```lean
+theorem a_dupla_e_a_conjugada_da_conjugada (L : ℝ → ℝ) :
+    duplaLegendre L = conjugada (conjugada (fun v => ((L v : ℝ) : EReal))) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_conjugada_inverte_a_ordem` (proof elided · prova elidida)
+
+> A conjugada inverte a ordem.
+
+```lean
+theorem a_conjugada_inverte_a_ordem {F G : ℝ → EReal} (h : ∀ v, F v ≤ G v) (p : ℝ) :
+    conjugada G p ≤ conjugada F p := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.sub_sub_le` (proof elided · prova elidida)
+
+> `x − (x − y) ≤ y` em `EReal`, para `x` real.
+
+```lean
+theorem sub_sub_le (x : ℝ) (y : EReal) : (x : EReal) - ((x : EReal) - y) ≤ y := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_le_por_baixo` (proof elided · prova elidida)
+
+> ★ **A DUPLA LÊ POR BAIXO.** `F** ≤ F`.
+
+```lean
+theorem a_dupla_le_por_baixo (F : ℝ → EReal) (v : ℝ) : conjugada (conjugada F) v ≤ F v := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_tripla_e_a_conjugada` (proof elided · prova elidida)
+
+> ★★ **A TRIPLA É A CONJUGADA.** `F*** = F*`.
+
+```lean
+theorem a_tripla_e_a_conjugada (F : ℝ → EReal) :
+    conjugada (conjugada (conjugada F)) = conjugada F := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_e_idempotente` (proof elided · prova elidida)
+
+> ★★ **A DUPLA É IDEMPOTENTE.** Ler duas vezes é ler uma: `F**** = F**`.
+
+```lean
+theorem a_dupla_e_idempotente (F : ℝ → EReal) :
+    conjugada (conjugada (conjugada (conjugada F))) = conjugada (conjugada F) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_fixa_so_a_imagem` (proof elided · prova elidida)
+
+> ★ A dupla fixa exatamente a imagem da conjugada; nessa imagem a conjugada é involução.
+
+```lean
+theorem a_dupla_fixa_so_a_imagem (F : ℝ → EReal) :
+    conjugada (conjugada F) = F ↔ ∃ G : ℝ → EReal, F = conjugada G := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_legendre_e_uma_leitura` (proof elided · prova elidida)
+
+> ★ Na Lagrangiana: a dupla Legendre é uma leitura (idempotente e por baixo).
+
+```lean
+theorem a_dupla_legendre_e_uma_leitura (L : ℝ → ℝ) :
+    conjugada (conjugada (duplaLegendre L)) = duplaLegendre L ∧
+      ∀ v, duplaLegendre L v ≤ L v := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_e_a_leitura_da_conjugacao` (proof elided · prova elidida)
+
+> ★★ **A DUPLA É A LEITURA DA CONJUGAÇÃO.** Do lado da Lagrangiana: a dupla é idempotente, lê por baixo
+> e fixa só a imagem da conjugada. Do lado do psion, no par ligado de `H4`: a leitura é idempotente e é a
+> média da dobra, e a dobra é involução.
+
+```lean
+theorem a_dupla_e_a_leitura_da_conjugacao :
+    (∀ F : ℝ → EReal,
+        conjugada (conjugada (conjugada (conjugada F))) = conjugada (conjugada F) ∧
+        (∀ v, conjugada (conjugada F) v ≤ F v) ∧
+        (conjugada (conjugada F) = F ↔ ∃ G : ℝ → EReal, F = conjugada G)) ∧
+      (∀ ρ : Matrix (Bool × Bool) (Bool × Bool) ℂ,
+        leituraDe Ppar (leituraDe Ppar ρ) = leituraDe Ppar ρ ∧
+        leituraDe Ppar ρ = (1 / 2 : ℂ) • (ρ + reflexo Ppar * ρ * reflexo Ppar)) ∧
+      reflexo Ppar * reflexo Ppar = 1 := …
+```
+
+**def** `Fronteira418.PonteDaLegendre.EixoDaConjugada`
+
+> O eixo da conjugada em `p`: `L*` é finita em `p` e `v` apoia `L*` em `p`.
+
+```lean
+def EixoDaConjugada (L : ℝ → ℝ) (p v : ℝ) : Prop :=
+  ∃ c : ℝ, legendre L p = (c : EReal) ∧ ∀ q : ℝ, ((c + v * (q - p) : ℝ) : EReal) ≤ legendre L q
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo` (proof elided · prova elidida)
+
+> ★★ **A LEGENDRE ESPELHA O EIXO.** `p` é eixo de `L` em `v` se e só se `v` é eixo de `L*` em `p` e
+> a dupla nada subtrai em `v`.
+
+```lean
+theorem a_legendre_espelha_o_eixo (L : ℝ → ℝ) (v p : ℝ) :
+    Eixo L v p ↔ EixoDaConjugada L p v ∧ duplaLegendre L v = L v := …
+```
+
+**def** `Fronteira418.PonteDaLegendre.par`
+
+> O par `(v, p)` na face finita do kernel.
+
+```lean
+def par (v p : ℝ) : (Fin 1 → ℝ) × (Fin 1 → ℝ) := (fun _ => v, fun _ => p)
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_J_troca_o_par` (proof elided · prova elidida)
+
+> O `J` do kernel troca as faces do par.
+
+```lean
+theorem o_J_troca_o_par (v p : ℝ) : TGLExt.conjJ (par v p) = par p v := …
+```
+
+**def** `Fronteira418.PonteDaLegendre.formaDoModulo`
+
+> A Lagrangiana quadrática de módulo `a`.
+
+```lean
+noncomputable def formaDoModulo (a : ℝ) (v : ℝ) : ℝ := a * v ^ 2 / 2
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo` (proof elided · prova elidida)
+
+> ★★ **A LEGENDRE INVERTE O MÓDULO.** `L_a* = L_{1/a}`.
+
+```lean
+theorem a_legendre_inverte_o_modulo (a : ℝ) (ha : 0 < a) (p : ℝ) :
+    legendre (formaDoModulo a) p = ((formaDoModulo a⁻¹ p : ℝ) : EReal) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_modulo_um_e_o_ponto_fixo` (proof elided · prova elidida)
+
+> O módulo um é ponto fixo da Legendre.
+
+```lean
+theorem o_modulo_um_e_o_ponto_fixo (p : ℝ) :
+    legendre (formaDoModulo 1) p = ((formaDoModulo 1 p : ℝ) : EReal) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_e_antitona` (proof elided · prova elidida)
+
+> A Legendre inverte a ordem das Lagrangianas.
+
+```lean
+theorem a_legendre_e_antitona {G L : ℝ → ℝ} (h : ∀ v, G v ≤ L v) (p : ℝ) :
+    legendre L p ≤ legendre G p := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_unica_lagrangiana_autoconjugada` (proof elided · prova elidida)
+
+> ★★ **A ÚNICA LAGRANGIANA AUTOCONJUGADA É A DE MÓDULO UM.**
+
+```lean
+theorem a_unica_lagrangiana_autoconjugada (L : ℝ → ℝ) :
+    (∀ p, legendre L p = ((L p : ℝ) : EReal)) ↔ L = formaDoModulo 1 := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_eixo_do_modulo` (proof elided · prova elidida)
+
+> O eixo da Lagrangiana de módulo `a` em `v` é o momento `a·v`.
+
+```lean
+theorem o_eixo_do_modulo (a : ℝ) (ha : 0 < a) (v p : ℝ) :
+    Eixo (formaDoModulo a) v p ↔ p = a * v := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_espelha_o_eixo_do_modulo` (proof elided · prova elidida)
+
+> ★ No módulo, a Legendre leva o eixo de `L_a` no eixo de `L_{1/a}` com as faces trocadas.
+
+```lean
+theorem a_legendre_espelha_o_eixo_do_modulo (a : ℝ) (ha : 0 < a) (v p : ℝ) :
+    Eixo (formaDoModulo a) v p ↔ Eixo (formaDoModulo a⁻¹) p v := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_contato_do_modulo_um_e_o_invariante_de_J` (proof elided · prova elidida)
+
+> ★★ **O CONTATO DO MÓDULO UM É O INVARIANTE DE J.** O eixo da Lagrangiana autoconjugada é exatamente
+> o que o `J` do kernel deixa fixo: a diagonal `v = p`.
+
+```lean
+theorem o_contato_do_modulo_um_e_o_invariante_de_J (v p : ℝ) :
+    Eixo (formaDoModulo 1) v p ↔ TGLExt.conjJ (par v p) = par v p := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_legendre_inverte_o_modulo_como_o_J_inverte_K` (proof elided · prova elidida)
+
+> ★★ **A LEGENDRE INVERTE O MÓDULO COMO O J INVERTE K.** No logaritmo do módulo a Legendre troca o
+> sinal, e o `J` do kernel troca o sinal de `K`.
+
+```lean
+theorem a_legendre_inverte_o_modulo_como_o_J_inverte_K (a : ℝ) (ha : 0 < a) :
+    (∀ p, legendre (formaDoModulo a) p = ((formaDoModulo a⁻¹ p : ℝ) : EReal)) ∧
+      Real.log a⁻¹ = -Real.log a ∧
+      ∀ q : (Fin 1 → ℝ) × (Fin 1 → ℝ),
+        TGLExt.conjJ (TGLExt.pairK (fun _ => Real.log a) (TGLExt.conjJ q)) =
+          -(TGLExt.pairK (fun _ => Real.log a) q) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_modulo_um_e_o_do_par_de_bell` (proof elided · prova elidida)
+
+> ★★ **O MÓDULO UM É O DO PAR DE BELL.** O ponto fixo da Legendre é a Lagrangiana de módulo um
+> (`log 1 = 0`); no par de Bell o modular é trivial (`Δ = 1`) e os pesos são `½`.
+
+```lean
+theorem o_modulo_um_e_o_do_par_de_bell :
+    (∀ L : ℝ → ℝ, (∀ p, legendre L p = ((L p : ℝ) : EReal)) ↔ L = formaDoModulo 1) ∧
+      Real.log 1 = 0 ∧
+      (∀ a : TGLExt.OJDeTomitaNoVetorDeBell.M2,
+        ‖TGLExt.OJDeTomitaNoVetorDeBell.esq a.conjTranspose TGLExt.OJDeTomitaNoVetorDeBell.Ω‖ =
+          ‖TGLExt.OJDeTomitaNoVetorDeBell.esq a TGLExt.OJDeTomitaNoVetorDeBell.Ω‖) ∧
+      TGLExt.ABaseDeBellEmH4.r * TGLExt.ABaseDeBellEmH4.r = 1 / 2 := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_dupla_nao_e_o_J_duas_vezes` (proof elided · prova elidida)
+
+> ★★ **PAREDE: A DUPLA NÃO É O J DUAS VEZES.** O `J` do kernel e a dobra do psion voltam a si; a dupla
+> Legendre do poço não devolve a barreira.
+
+```lean
+theorem a_dupla_nao_e_o_J_duas_vezes :
+    (∀ q : (Fin 1 → ℝ) × (Fin 1 → ℝ), TGLExt.conjJ (TGLExt.conjJ q) = q) ∧
+      (∀ ρ : Matrix (Bool × Bool) (Bool × Bool) ℂ,
+        reflexo Ppar * (reflexo Ppar * ρ * reflexo Ppar) * reflexo Ppar = ρ) ∧
+      duplaLegendre pocoDuplo 0 ≠ ((pocoDuplo 0 : ℝ) : EReal) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_de_bell_e_o_passo_da_fita` (proof elided · prova elidida)
+
+> ★★ **O RELÓGIO DE BELL E O PASSO DA FITA TÊM A MESMA UNIDADE.** No par de Bell o resíduo depois de
+> `k` atos é `(1 − betatgl)ᵏ`; na fita esse é o peso da palavra que viola uma cláusula.
+
+```lean
+theorem o_relogio_de_bell_e_o_passo_da_fita (c : TGLExt.TGLCoupling)
+    (ρ : Matrix (Bool × Bool) (Bool × Bool) ℂ) (k : ℕ) :
+    (TGLExt.OSeparadorEAsDuasPresencas.passo Ppar (QWEN.betatgl c))^[k] ρ
+        = leituraDe Ppar ρ + ((passo c ^ k : ℝ) : ℂ) • (ρ - leituraDe Ppar ρ) ∧
+      ∀ (φ : CNF n) (x : Fin n → Bool), custoCNF φ x = 1 →
+        TresDobras.peso φ (passo c) k x = passo c ^ k := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_piso_de_bell_nao_tem_relogio` (proof elided · prova elidida)
+
+> ★★ **O PISO DE BELL NÃO TEM RELÓGIO.** A leitura no par não chega em ato finito, é o limite, e nela
+> nenhum ato move nada.
+
+```lean
+theorem o_piso_de_bell_nao_tem_relogio (c : TGLExt.TGLCoupling)
+    (ρ : Matrix (Bool × Bool) (Bool × Bool) ℂ) (hρ : leituraDe Ppar ρ ≠ ρ) :
+    (∀ k : ℕ, (TGLExt.OSeparadorEAsDuasPresencas.passo Ppar (QWEN.betatgl c))^[k] ρ ≠
+        leituraDe Ppar ρ) ∧
+      (∀ p q, Filter.Tendsto
+        (fun k : ℕ => ((TGLExt.OSeparadorEAsDuasPresencas.passo Ppar (QWEN.betatgl c))^[k] ρ) p q)
+        Filter.atTop (nhds (leituraDe Ppar ρ p q))) ∧
+      (∀ k : ℕ, (TGLExt.OSeparadorEAsDuasPresencas.passo Ppar (QWEN.betatgl c))^[k]
+        (leituraDe Ppar ρ) = leituraDe Ppar ρ) := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_piso_da_fita_nao_e_tocado` (proof elided · prova elidida)
+
+> ★ **O PISO DA FITA NÃO É TOCADO.** Se alguma palavra paga, em nenhum ato o feixe chega ao número de
+> Nomes.
+
+```lean
+theorem o_piso_da_fita_nao_e_tocado (c : TGLExt.TGLCoupling) (φ : CNF n) (x : Fin n → Bool)
+    (hx : custoCNF φ x ≠ 0) (k : ℕ) : (nomes φ : ℝ) < feixe φ (passo c) k := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.existe_o_relogio_do_piso` (proof elided · prova elidida)
+
+```lean
+theorem existe_o_relogio_do_piso (c : TGLExt.TGLCoupling) :
+    ∃ k : ℕ, (2 : ℝ) ^ n * passo c ^ k < QWEN.betatgl c := …
+```
+
+**def** `Fronteira418.PonteDaLegendre.relogioDoPiso`
+
+> **O relógio do piso**: o primeiro ato em que a cauda do feixe, `2ⁿ(1 − betatgl)ᵏ`, cai abaixo de
+> betatgl, o peso da sonda.
+
+```lean
+noncomputable def relogioDoPiso (n : ℕ) (c : TGLExt.TGLCoupling) : ℕ :=
+  Nat.find (existe_o_relogio_do_piso (n := n) c)
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_do_piso_paga` (proof elided · prova elidida)
+
+```lean
+theorem o_relogio_do_piso_paga (c : TGLExt.TGLCoupling) :
+    (2 : ℝ) ^ n * passo c ^ relogioDoPiso n c < QWEN.betatgl c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.depois_do_relogio_paga` (proof elided · prova elidida)
+
+```lean
+theorem depois_do_relogio_paga (c : TGLExt.TGLCoupling) {k : ℕ} (hk : relogioDoPiso n c ≤ k) :
+    (2 : ℝ) ^ n * passo c ^ k < QWEN.betatgl c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_do_piso_decide` (proof elided · prova elidida)
+
+> ★★ **O RELÓGIO DO PISO DECIDE.** Do relógio do piso em diante, em toda fórmula, há Nome se e só se o
+> pagamento desce de betatgl.
+
+```lean
+theorem o_relogio_do_piso_decide (c : TGLExt.TGLCoupling) {k : ℕ} (hk : relogioDoPiso n c ≤ k)
+    (φ : CNF n) : SAT φ ↔ 1 - razao φ (passo c) k < QWEN.betatgl c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_do_piso_vem_depois_do_ato` (proof elided · prova elidida)
+
+> ★ O relógio do piso não vem antes do ato da fronteira.
+
+```lean
+theorem o_relogio_do_piso_vem_depois_do_ato (c : TGLExt.TGLCoupling) :
+    atoDaFronteira n c ≤ relogioDoPiso n c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.existe_a_folga` (proof elided · prova elidida)
+
+```lean
+theorem existe_a_folga (c : TGLExt.TGLCoupling) : ∃ m : ℕ, 1 ≤ (2 : ℝ) ^ m * QWEN.betatgl c := …
+```
+
+**def** `Fronteira418.PonteDaLegendre.folgaDoPiso`
+
+> A folga do piso: as letras que o peso da sonda custa, `⌈log₂ (1/betatgl)⌉`; não depende de `n`.
+
+```lean
+noncomputable def folgaDoPiso (c : TGLExt.TGLCoupling) : ℕ := Nat.find (existe_a_folga c)
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.a_folga_paga` (proof elided · prova elidida)
+
+```lean
+theorem a_folga_paga (c : TGLExt.TGLCoupling) : 1 ≤ (2 : ℝ) ^ folgaDoPiso c * QWEN.betatgl c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_do_piso_e_linear` (proof elided · prova elidida)
+
+> ★★ **O RELÓGIO DO PISO É LINEAR.** Ele vem no máximo nos atos da entropia de `n + folga` letras.
+
+```lean
+theorem o_relogio_do_piso_e_linear (c : TGLExt.TGLCoupling) :
+    relogioDoPiso n c ≤ atosDaEntropia (n + folgaDoPiso c) c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_do_operador` (proof elided · prova elidida)
+
+> ★★ **O RELÓGIO DO OPERADOR DA FRONTEIRA.** O piso é assintótico: o feixe tende ao número de Nomes e
+> não o toca se alguma palavra paga. O relógio é lido dele: o referencial vem no ato da fronteira; do
+> relógio do piso em diante o pagamento decide contra betatgl, que é o peso que a sonda devolve em toda
+> leitura; e o relógio do piso vem depois do ato e no máximo nos atos da entropia de `n + folga` letras.
+
+```lean
+theorem o_relogio_do_operador (c : TGLExt.TGLCoupling) :
+    (∀ φ : CNF n, Filter.Tendsto (fun k => feixe φ (passo c) k) Filter.atTop
+        (nhds (nomes φ : ℝ))) ∧
+      (∀ (φ : CNF n) (x : Fin n → Bool), custoCNF φ x ≠ 0 → ∀ k : ℕ,
+        (nomes φ : ℝ) < feixe φ (passo c) k) ∧
+      (∀ k : ℕ, Referencial n (passo c) k ↔ atoDaFronteira n c ≤ k) ∧
+      (∀ k : ℕ, relogioDoPiso n c ≤ k → ∀ φ : CNF n,
+        (SAT φ ↔ 1 - razao φ (passo c) k < QWEN.betatgl c)) ∧
+      (∀ m : ℕ, (TGLExt.OEcoEOPisoDosVazios.ler^[m + 1]
+        (TGLExt.rhoOut (TGLExt.thetaMiguel (QWEN.betatgl c)))).trace = ((QWEN.betatgl c : ℝ) : ℂ)) ∧
+      atoDaFronteira n c ≤ relogioDoPiso n c ∧
+      relogioDoPiso n c ≤ atosDaEntropia (n + folgaDoPiso c) c := …
+```
+
+**theorem** `Fronteira418.PonteDaLegendre.o_relogio_na_fita_e_a_fronteira` (proof elided · prova elidida)
+
+> ★★ **PAREDE: O RELÓGIO NA FITA É A FRONTEIRA.** O número de atos é linear; ler cada ato na máquina
+> de fita com relógio polinomial, recebendo só a fórmula, é exatamente `AFronteira`.
+
+```lean
+theorem o_relogio_na_fita_e_a_fronteira :
+    (∃ σ : List (List (ℕ × Bool)) → Bool, (∀ f, σ f = true ↔ satisfazivel f) ∧
+      ∃ h : Turing.TM2ComputableInTime codificaSoFormula codificaSaida σ,
+        RelogioPolinomial h.time) ↔ AFronteira := …
 ```
 

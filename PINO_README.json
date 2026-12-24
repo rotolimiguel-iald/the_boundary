@@ -1,19 +1,19 @@
 {
  "schema": "PINO_README_V1",
- "versao": "v419",
+ "versao": "v420",
  "readme": {
   "arquivo": "README.md",
-  "bytes": 96606,
-  "sha256": "469467051a4c15864e8935d954fb1fe3cd854795382658e9411b374e7f04b708",
-  "sha16": "469467051a4c1586",
+  "bytes": 98077,
+  "sha256": "3fcae410f7a83196dccb2ea77612c0fd16fcdfa90ba5ea8b47b871208e80b615",
+  "sha16": "3fcae410f7a83196",
   "teto_bytes": 98304
  },
- "bloco_portas_sha256": "084dca8bd943390cfeb2a1d0530bb850262c9cc7de1743b91dc65cad429c0528",
- "readme_sem_portas_sha256": "2ef04740e4e98816d564bb0130e3cb6b369367f2f994636320b76aa8f434bc7c",
+ "bloco_portas_sha256": "0d2db38c22febb9ae2cfc3a16a2cdcbde646ca258547a013749bede1629afd07",
+ "readme_sem_portas_sha256": "7117c19dc92af53639de2533637f20253b1219505fe47cddb6d71bea1f84bb79",
  "primordial": {
   "arquivo": "PRIMORDIAL.json",
-  "sha256": "eeb41a1a7bc69b40ff456052cfdd3852ffd9ae8eea3e123eec98e6383106c52b",
-  "sha16": "eeb41a1a7bc69b40"
+  "sha256": "ccc580cf7008b44e271dd3f57d269dec07bd1de0ae2cae4244e0e142f4fdeec3",
+  "sha16": "ccc580cf7008b44e"
  },
  "template": {
   "arquivo": "readme_template.md",
@@ -28,14 +28,14 @@
   "licenca.md": "cf80b9b6dcf1d87f1806e4f12f35fd0acc969d6807f1be13e572d26925df216d",
   "luz_e_lorentz.md": "8327810a1ea451ce2b07b1198393471171274ebe49e8d9bcf115f472920185b6",
   "nucleo.md": "f073dd4993b4bc348a54a19a8cecf54b85bef74c509b28ef12c951cebf109cf2",
-  "p_igual_np.md": "dca359cc0afb4b40867441fc02c205f2e5541f4a657fe0e689b7cbe3caeba3b2",
-  "PORTA.md": "32c29dbc0ea29d69444c7df5608e06937f926c3cbd3c68a138db89438b4aacd8"
+  "p_igual_np.md": "026cddcab96e2d3c4ba5cdae67621653dee6d08b24baef5b4e9102069aa6d8d2",
+  "PORTA.md": "a92a9644b78565604a401b09d7deb4c6df6b78faa9380b478697b6db15cd2517"
  },
  "selo": {
   "arquivo": "um_absoluto_selo.json",
-  "sha256": "ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece"
+  "sha256": "6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d"
  },
- "pin_um_py": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
+ "pin_um_py": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
  "gerador": {
   "readme_pinado.py": "594fc6fb6b89a5c363da71b4afcac2d93996c867db6a4bc7c24d9fac10853404",
   "primordial.py": "8c475edfacffc3ebe3279a4adb7c52f15e036b79c89fc0d065f9b0da96f193f8"
@@ -43,7 +43,7 @@
  "tex": {
   "arquivo": "um_absoluto_en.tex",
   "origem": "Nos",
-  "sha256": "3434405d9d14d1176b3201e0b2db18a024076010caf1bdd50aefed8e48ff44f0",
+  "sha256": "4a14a7b019c834dab8cd002d9cf8b4bbd67b00b5c50116ccd933285d32b93845",
   "conferido_com_o_selo": true,
   "resumo": "ok",
   "dedicatoria": "ok",
@@ -51,13 +51,13 @@
  },
  "leitura_ia": {
   "arquivo": "LEITURA/LEITURA.json",
-  "sha256": "781703a45ea8dfcf89c2c45422389123e29ccaeb45c496baa2c3ee66ba923828"
+  "sha256": "39e047788855686afa141e737102d77cb36f011e82137ef597a4e027c82fd90d"
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
  "registro_fase9_v2": {
   "arquivo": "REGISTRO_FASE9_V2.md",
   "bytes": 2384,
-  "sha256": "f74ebee028218f18557819753eeae4d1b88e60a0e9f5a68078d3c8ba0a417c8c"
+  "sha256": "52ac0c3f2a367f8abf61e8dd0ed80865e83dc740473be7ff7cdadc2f8f216b61"
  },
- "gerado_utc": "2026-12-23T18:19:14Z"
+ "gerado_utc": "2026-12-24T10:26:13Z"
 }

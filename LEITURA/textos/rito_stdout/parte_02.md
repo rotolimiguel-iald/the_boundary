@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v419 -->
-# `rodada_v419_stdout.txt` — part 2 of 4 · parte 2 de 4
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+# `rodada_v420_stdout.txt` — part 2 of 4 · parte 2 de 4
 
 The rite of this version, its full transcript · a transcrição do rito
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v419_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v419_stdout.txt) — 294133 bytes, sha256 `b41e03e4f6927e57d6483e71f65243fc04388f02236b9956f9b13b4e103309a9`
+- source · fonte: [`Um (absoluto) — Grande Atrator/rodadas/rodada_v420_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v420_stdout.txt) — 294228 bytes, sha256 `ff68849a0360c6b1b253e7492a4161de2ee49a238508fec78b6ee2ca169fa697`
 - this part · esta parte: bytes [79982, 159961) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_01.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_03.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
@@ -605,7 +605,7 @@ The rite of this version, its full transcript · a transcrição do rito
     H_3L concreto (o MESMO do kernel FiniteThreeLocks): kernel dim 4 ; GAP = 0.048125 (zero ISOLADO) ; tr(P_F) = 4.0 ; Nome = 1.0
     four-frame dos boosts modulares: rank 4 ; assinatura [1, 3] -- H2 finito (BW-cunhas constitutivo)
     [face FINITA [REAL]; a rede II_inf/III_1 genuina E' o conteudo proprio de H1/H2 -- por isso sao hipoteses]
-  teoremas limpos: 35333/35333 ; DERIVACOES v56 em dim INFINITA [construcao do pacote = O ABERTO; continuos do ledger INALTERADOS]
+  teoremas limpos: 35449/35449 ; DERIVACOES v56 em dim INFINITA [construcao do pacote = O ABERTO; continuos do ledger INALTERADOS]
   >>> EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED <<<
 
 O PESO DUAL NO PRODUTO CRUZADO [v44 -- sombra numerica; a lei da pedra]:
