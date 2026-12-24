@@ -208,16 +208,16 @@ noncomputable def tracoDoQuadrado {N : ℕ} (ev : Fin N → ℝ) : ℝ := ∑ k,
 noncomputable def tracoDaQuarta {N : ℕ} (ev : Fin N → ℝ) : ℝ := ∑ k, ev k ^ 4
 
 theorem tracoDoQuadrado_nonneg {N : ℕ} (ev : Fin N → ℝ) : 0 ≤ tracoDoQuadrado ev :=
-  Finset.sum_nonneg (fun k _ => sq_nonneg _)
+  Finset.sum_nonneg (fun _ _ => sq_nonneg _)
 
 theorem tracoDaQuarta_nonneg {N : ℕ} (ev : Fin N → ℝ) : 0 ≤ tracoDaQuarta ev :=
-  Finset.sum_nonneg (fun k _ => by positivity)
+  Finset.sum_nonneg (fun _ _ => by positivity)
 
 /-- O calor finito fica entre 0 e N para t ≥ 0. -/
 theorem o_calor_finito_e_limitado {N : ℕ} (ev : Fin N → ℝ) {t : ℝ} (ht : 0 ≤ t) :
     0 ≤ tracoDoCalor ev t ∧ tracoDoCalor ev t ≤ N := by
   constructor
-  · exact Finset.sum_nonneg (fun k _ => (Real.exp_pos _).le)
+  · exact Finset.sum_nonneg (fun _ _ => (Real.exp_pos _).le)
   · calc tracoDoCalor ev t ≤ ∑ _k : Fin N, (1 : ℝ) := by
           apply Finset.sum_le_sum
           intro k _
@@ -235,7 +235,7 @@ theorem o_calor_finito_perto_do_zero {N : ℕ} (ev : Fin N → ℝ) {t : ℝ} (h
     have h0 : 0 ≤ t * ev k ^ 2 := mul_nonneg ht (sq_nonneg _)
     have hle : t * ev k ^ 2 ≤ t * tracoDoQuadrado ev := by
       apply mul_le_mul_of_nonneg_left _ ht
-      exact Finset.single_le_sum (f := fun k => ev k ^ 2) (fun i _ => sq_nonneg _) (Finset.mem_univ k)
+      exact Finset.single_le_sum (f := fun k => ev k ^ 2) (fun _ _ => sq_nonneg _) (Finset.mem_univ k)
     have habs : |(-(t * ev k ^ 2))| ≤ 1 := by
       rw [abs_neg, abs_of_nonneg h0]
       linarith
@@ -444,7 +444,7 @@ theorem o_coeficiente_do_produto {θM : ℝ → ℝ} {a0 a2 : ℝ} (hM : TemExpa
     _ ≤ |-(tracoDoQuadrado ev * a2)|
           + |(a0 / t ^ 2 + a2 / t) * (tracoDoCalor ev t - (N - t * tracoDoQuadrado ev))|
         + |(θM t - (a0 / t ^ 2 + a2 / t)) * tracoDoCalor ev t| :=
-          add_le_add_right (abs_add_le _ _) _
+          add_le_add (abs_add_le _ _) le_rfl
     _ ≤ |tracoDoQuadrado ev * a2| + (|a0| + |a2|) * tracoDaQuarta ev + |C| * N := by
           rw [abs_neg]
           linarith
