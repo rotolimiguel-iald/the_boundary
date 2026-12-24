@@ -9,7 +9,7 @@
   "5. O um.py tem mais de 5 MB e o GitHub NAO o renderiza na pagina do blob: a pagina abre e parece vazia. Isso e limite de visualizador, nao arquivo faltando -- baixe pelo raw.",
   "6. Depois de baixar, confira o sha256 contra o alias 'selo'."
  ],
- "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25323286",
+ "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25601628",
  "selo": {
   "pin_um_py": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
   "pin_um_py_16": "7ff19b347d9aac2b",
@@ -127,8 +127,8 @@
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
    "o_que_e": "O atlas da fronteira",
-   "sha256_16": "3b21abaf0bb54168",
-   "bytes": 98077
+   "sha256_16": "06d8a05be933bc84",
+   "bytes": 98038
   },
   "llms": {
    "path": "llms.txt",
@@ -458,8 +458,8 @@
   {
    "path": "CITATION.cff",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/CITATION.cff",
-   "bytes": 6551,
-   "sha256_16": "7eb1609a4e1a7905",
+   "bytes": 6646,
+   "sha256_16": "8a332a04f9252250",
    "papel": "outros"
   },
   {
@@ -472,8 +472,8 @@
   {
    "path": "ESTADO_ATUAL.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md",
-   "bytes": 396560,
-   "sha256_16": "ecb9c16a22bbcf16",
+   "bytes": 396873,
+   "sha256_16": "5246503d61613332",
    "papel": "documento"
   },
   {
@@ -1368,22 +1368,22 @@
   {
    "path": "LEDGER.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md",
-   "bytes": 1083612,
-   "sha256_16": "ad455df29cfd435f",
+   "bytes": 1084749,
+   "sha256_16": "6fb2ff0060137311",
    "papel": "documento"
   },
   {
    "path": "LEITURA/LEIA_PRIMEIRO.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md",
    "bytes": 67955,
-   "sha256_16": "d0e54d55f6c7c4b3",
+   "sha256_16": "b114f18b60b1815b",
    "papel": "documento"
   },
   {
    "path": "LEITURA/LEITURA.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEITURA.json",
    "bytes": 188405,
-   "sha256_16": "39e047788855686a",
+   "sha256_16": "b64e945ee2071bf1",
    "papel": "resultado selado"
   },
   {
@@ -3517,36 +3517,36 @@
   {
    "path": "LEITURA/textos/estado/parte_01.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md",
-   "bytes": 80441,
-   "sha256_16": "1672cbdb07adde5a",
+   "bytes": 80366,
+   "sha256_16": "64982a92ca718350",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/estado/parte_02.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md",
    "bytes": 81048,
-   "sha256_16": "0ebe114561b507e4",
+   "sha256_16": "7277b4f6cf4aa968",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/estado/parte_03.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_03.md",
    "bytes": 80758,
-   "sha256_16": "0be576ee41a1bbc4",
+   "sha256_16": "b03dc085ff65e495",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/estado/parte_04.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md",
    "bytes": 81018,
-   "sha256_16": "49fc30f2979060d9",
+   "sha256_16": "f5466e90fc34cb11",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/estado/parte_05.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md",
-   "bytes": 78483,
-   "sha256_16": "500c0717dcaa6e6a",
+   "bytes": 78871,
+   "sha256_16": "e743d28ef95f4173",
    "papel": "documento"
   },
   {
@@ -3602,98 +3602,98 @@
    "path": "LEITURA/textos/ledger/parte_01.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_01.md",
    "bytes": 80753,
-   "sha256_16": "10a6b2c61902ce45",
+   "sha256_16": "6657472afaa7a105",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_02.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_02.md",
    "bytes": 80649,
-   "sha256_16": "2d05a84691525218",
+   "sha256_16": "01ba8fad816741dd",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_03.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_03.md",
    "bytes": 80372,
-   "sha256_16": "2ac9a9b5439e2343",
+   "sha256_16": "c424fb4d09043381",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_04.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_04.md",
    "bytes": 80909,
-   "sha256_16": "73ceda3f01bb29f0",
+   "sha256_16": "0f323ebbeba074f2",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_05.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_05.md",
    "bytes": 80622,
-   "sha256_16": "ccba3843152ac594",
+   "sha256_16": "1fd0396ade160220",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_06.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_06.md",
    "bytes": 79609,
-   "sha256_16": "6c6d34be24407795",
+   "sha256_16": "435fcdb45d2a7c5c",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_07.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_07.md",
    "bytes": 79228,
-   "sha256_16": "46fc8219ac9e8dff",
+   "sha256_16": "368807ba5aef9bde",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_08.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_08.md",
    "bytes": 78994,
-   "sha256_16": "2c5f89114b13789f",
+   "sha256_16": "72a24eca2b9c707c",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_09.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_09.md",
    "bytes": 80996,
-   "sha256_16": "e19ad8d39786b518",
+   "sha256_16": "a188ab8acbc216f1",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_10.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_10.md",
    "bytes": 80862,
-   "sha256_16": "e398b33326a3a378",
+   "sha256_16": "44a0827ea5a85dd0",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_11.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_11.md",
    "bytes": 81037,
-   "sha256_16": "9a37ea4e0cca999e",
+   "sha256_16": "4cf8697d869bd7c1",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_12.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_12.md",
    "bytes": 81023,
-   "sha256_16": "48845022c91aebfa",
+   "sha256_16": "7273ac4a20085c66",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_13.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md",
    "bytes": 80895,
-   "sha256_16": "de9cc8bf89ea1e56",
+   "sha256_16": "36f80da82159532f",
    "papel": "documento"
   },
   {
    "path": "LEITURA/textos/ledger/parte_14.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md",
-   "bytes": 52309,
-   "sha256_16": "aa942c3e954c985f",
+   "bytes": 53446,
+   "sha256_16": "f79a7a62ec8d7a29",
    "papel": "documento"
   },
   {
@@ -3896,28 +3896,28 @@
    "path": "PINO_README.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
    "bytes": 2685,
-   "sha256_16": "52dd480416b3fe75",
+   "sha256_16": "cfced0d24f2aff35",
    "papel": "resultado selado"
   },
   {
    "path": "PRIMORDIAL.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json",
-   "bytes": 55829,
-   "sha256_16": "1e92b79271b8d984",
+   "bytes": 55828,
+   "sha256_16": "f89f2645c83394fe",
    "papel": "resultado selado"
   },
   {
    "path": "README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-   "bytes": 98077,
-   "sha256_16": "3b21abaf0bb54168",
+   "bytes": 98038,
+   "sha256_16": "06d8a05be933bc84",
    "papel": "documento"
   },
   {
    "path": "REGISTRO_FASE9_V2.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/REGISTRO_FASE9_V2.md",
    "bytes": 2384,
-   "sha256_16": "db02faa939e236e7",
+   "sha256_16": "ba0cbadbcb2e1c85",
    "papel": "documento"
   },
   {
@@ -42759,15 +42759,15 @@
   {
    "path": "read-brief.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/read-brief.md",
-   "bytes": 26151,
-   "sha256_16": "486c6a723384eece",
+   "bytes": 26106,
+   "sha256_16": "2112ebdc3448bb01",
    "papel": "documento"
   },
   {
    "path": "secoes/01-o-um-absoluto.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/01-o-um-absoluto.md",
    "bytes": 13269,
-   "sha256_16": "98986efbaa8ec059",
+   "sha256_16": "fbe6fa13fc66ac5b",
    "papel": "documento"
   },
   {
@@ -42802,21 +42802,21 @@
    "path": "secoes/06-o-estatuto-da-gravidade-quantica.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/06-o-estatuto-da-gravidade-quantica.md",
    "bytes": 21554,
-   "sha256_16": "61c5562a339e8fae",
+   "sha256_16": "ee48a2067293cff7",
    "papel": "documento"
   },
   {
    "path": "secoes/07-o-programa-um-py.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/07-o-programa-um-py.md",
    "bytes": 12258,
-   "sha256_16": "e58d833738ee1acc",
+   "sha256_16": "fda13abd4db47b0d",
    "papel": "documento"
   },
   {
    "path": "secoes/08-os-artigos-e-os-instrumentos.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/secoes/08-os-artigos-e-os-instrumentos.md",
-   "bytes": 13132,
-   "sha256_16": "8c542c4197dce465",
+   "bytes": 13152,
+   "sha256_16": "30e0dee80d7d0a5f",
    "papel": "documento"
   },
   {
@@ -42850,8 +42850,8 @@
   {
    "path": "tools/gerar_estado_atual.py",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_estado_atual.py",
-   "bytes": 421660,
-   "sha256_16": "1bb32cddfb52109c",
+   "bytes": 422080,
+   "sha256_16": "9a12f8bf80a17240",
    "papel": "codigo"
   },
   {

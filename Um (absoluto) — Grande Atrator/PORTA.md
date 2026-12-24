@@ -15,7 +15,7 @@ kernel Lean 4 + mathlib EMBUTIDO no proprio .py (materializado em runtime,
 fail-closed), roda os ritos de natureza pre-registrados e GERA seu proprio artigo
 bilingue (PT/EN, cada um em PDF e TXT). Nao ha segundo arquivo.
 
-**Deposito independente (Zenodo):** https://doi.org/10.5281/zenodo.25323286
+**Deposito independente (Zenodo):** https://doi.org/10.5281/zenodo.25601628
 
 ## O SELO CORRENTE
 

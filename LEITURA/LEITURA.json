@@ -23,48 +23,48 @@
    "titulo": "One page from the seal · uma página do selo",
    "caminho": "ESTADO_ATUAL.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md",
-   "bytes": 396560,
-   "sha256": "ecb9c16a22bbcf1679d86c540854705ff2a8875aeac6cfecfec8eba1edac6544",
+   "bytes": 396873,
+   "sha256": "5246503d616133320d87fd5666dc5cfae6515ab7502990230a285e88b79ba9fc",
    "partes": [
     {
      "arquivo": "LEITURA/textos/estado/parte_01.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md",
      "ini": 0,
-     "fim": 79468,
-     "bytes_conteudo": 79468,
-     "sha256_conteudo": "a2ab08d2582ec1bc4c201eee22f5d1edf878ed5b5f5abf200c2d4e00e90f53f4"
+     "fim": 79393,
+     "bytes_conteudo": 79393,
+     "sha256_conteudo": "0fa56c2d84dd34c87214c0c455049eb901de5c1a04cc69ba5b81f9669db1aa45"
     },
     {
      "arquivo": "LEITURA/textos/estado/parte_02.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md",
-     "ini": 79468,
-     "fim": 159438,
+     "ini": 79393,
+     "fim": 159363,
      "bytes_conteudo": 79970,
      "sha256_conteudo": "74062d155d54e0bfc8aaa05d23669ca63e52681bef8bbe8fd9333a3ffcb605c6"
     },
     {
      "arquivo": "LEITURA/textos/estado/parte_03.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_03.md",
-     "ini": 159438,
-     "fim": 239117,
+     "ini": 159363,
+     "fim": 239042,
      "bytes_conteudo": 79679,
      "sha256_conteudo": "b76c0d648849f5e53301730141cdbd6c5e4e8392362f4f9db06021d73ece7807"
     },
     {
      "arquivo": "LEITURA/textos/estado/parte_04.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md",
-     "ini": 239117,
-     "fim": 319056,
+     "ini": 239042,
+     "fim": 318981,
      "bytes_conteudo": 79939,
      "sha256_conteudo": "47d0293b27c5951e89605d9c3bc081ef563d664b1f5f57f9b6619fa4e81b4cba"
     },
     {
      "arquivo": "LEITURA/textos/estado/parte_05.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md",
-     "ini": 319056,
-     "fim": 396560,
-     "bytes_conteudo": 77504,
-     "sha256_conteudo": "77bfd2ca43345dd0f68d4e907f053cb14f78b5dd49831e62ac56afbaf5fca042"
+     "ini": 318981,
+     "fim": 396873,
+     "bytes_conteudo": 77892,
+     "sha256_conteudo": "d5172b4735e54f46f70d6606e2f8a890ded59fada6799b4db1572e60360c60d3"
     }
    ]
   },
@@ -788,8 +788,8 @@
    "titulo": "The ledger, append-only · o livro-razão",
    "caminho": "LEDGER.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md",
-   "bytes": 1083612,
-   "sha256": "ad455df29cfd435fa72e176f6f7f049453aafd36f05fad797c315e444fdd90b6",
+   "bytes": 1084749,
+   "sha256": "6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32",
    "partes": [
     {
      "arquivo": "LEITURA/textos/ledger/parte_01.md",
@@ -899,9 +899,9 @@
      "arquivo": "LEITURA/textos/ledger/parte_14.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md",
      "ini": 1032267,
-     "fim": 1083612,
-     "bytes_conteudo": 51345,
-     "sha256_conteudo": "f67d0bb4895632ee7f17138c28ca7ffefb570bd2ae7fddf7843a8871d7bba4ce"
+     "fim": 1084749,
+     "bytes_conteudo": 52482,
+     "sha256_conteudo": "f18de006b7328b1a735e4734a9c7d0bfaee6a13c217a470c1a773200a3a48808"
     }
    ]
   },
@@ -3418,7 +3418,7 @@
   },
   {
    "caminho": "LEDGER.md",
-   "bytes": 1083612,
+   "bytes": 1084749,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md",
    "renderiza_no_github": true,
    "rota": "cut in 14 parts · cortado em 14 partes: LEITURA/textos/ledger"
@@ -3432,7 +3432,7 @@
   },
   {
    "caminho": "ESTADO_ATUAL.md",
-   "bytes": 396560,
+   "bytes": 396873,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md",
    "renderiza_no_github": true,
    "rota": "cut in 5 parts · cortado em 5 partes: LEITURA/textos/estado"
@@ -3490,7 +3490,7 @@
  "arquivos": {
   "LEITURA/LEIA_PRIMEIRO.md": {
    "bytes": 67955,
-   "sha256": "d0e54d55f6c7c4b388a178adfc7185b4eb33002f23a0b70df537a85f61f4d2ee"
+   "sha256": "b114f18b60b1815b537a1184045ab99253debfa243cf4d7d9e7951a1ae762d26"
   },
   "LEITURA/avancos/parte_01.md": {
    "bytes": 79126,
@@ -4709,24 +4709,24 @@
    "sha256": "651340a8d30600fbbf86a98301123cd5476b5c8ba4e35acf4122386ccb54fc4b"
   },
   "LEITURA/textos/estado/parte_01.md": {
-   "bytes": 80441,
-   "sha256": "1672cbdb07adde5a83b52914edd08ae8286f09da19eb062883731ca69b0920d9"
+   "bytes": 80366,
+   "sha256": "64982a92ca718350f1bfe17f7c23fd2c34c1f99f8fdcae2bfab465da8510b590"
   },
   "LEITURA/textos/estado/parte_02.md": {
    "bytes": 81048,
-   "sha256": "0ebe114561b507e4231123a76cafeab88ed4c2b248cd04e026a4071581b07153"
+   "sha256": "7277b4f6cf4aa968db5e901b2dc8d367bdbf1408ae480376cf2c9dd1b7c0109d"
   },
   "LEITURA/textos/estado/parte_03.md": {
    "bytes": 80758,
-   "sha256": "0be576ee41a1bbc4fba0b1e7ebf9b642dee32c7cae3ea055b205d6f1cbb437dc"
+   "sha256": "b03dc085ff65e49540c2652d2830b9248ac8d08ab77e1c05c574dcbc7259f909"
   },
   "LEITURA/textos/estado/parte_04.md": {
    "bytes": 81018,
-   "sha256": "49fc30f2979060d931a035aaf92e217088700e322c423f33227383cffe67a6a2"
+   "sha256": "f5466e90fc34cb11b11b444cbec50547b9294cbe0c43c16d72d997eb4fdc9e9f"
   },
   "LEITURA/textos/estado/parte_05.md": {
-   "bytes": 78483,
-   "sha256": "500c0717dcaa6e6a30abbef4758e7813294c7805abe000302886e241c7218f72"
+   "bytes": 78871,
+   "sha256": "e743d28ef95f417343a9d84b457117f61bfc35b7a4869f283ef9a141a78340a9"
   },
   "LEITURA/textos/fatoracao/parte_01.md": {
    "bytes": 81133,
@@ -4758,59 +4758,59 @@
   },
   "LEITURA/textos/ledger/parte_01.md": {
    "bytes": 80753,
-   "sha256": "10a6b2c61902ce45e2621795176772319929e92ffe3684c0447f93661decf8bb"
+   "sha256": "6657472afaa7a10595716f3665376567f06af5ce7f47a34f77f85b4351fc3639"
   },
   "LEITURA/textos/ledger/parte_02.md": {
    "bytes": 80649,
-   "sha256": "2d05a846915252189fed390e288a6cabdb845772a62c54c1a7959ce2a1082af0"
+   "sha256": "01ba8fad816741dd53d07afc16668b9a6cfe0936f6e95624a35785784c6c3823"
   },
   "LEITURA/textos/ledger/parte_03.md": {
    "bytes": 80372,
-   "sha256": "2ac9a9b5439e23439a9ef400acdbf5ebc99cb6c2788595476097a28c7b4e8d22"
+   "sha256": "c424fb4d090433812fb8b355b3fa719d6569c3246fcb81ead76fdf84bc3a7d4b"
   },
   "LEITURA/textos/ledger/parte_04.md": {
    "bytes": 80909,
-   "sha256": "73ceda3f01bb29f0307597804fb01b9a4fa1b75dde66915e6586ce63cc94cf74"
+   "sha256": "0f323ebbeba074f2432b866c045720f7fbd6a264ed5e9add92a391830811da9b"
   },
   "LEITURA/textos/ledger/parte_05.md": {
    "bytes": 80622,
-   "sha256": "ccba3843152ac59402a5d61b2d91a36b3e38cdec2017b352d0412d64e467e5cc"
+   "sha256": "1fd0396ade1602200b8906e79034d9675d0d23941662f1d2cba87e2e9bfd9644"
   },
   "LEITURA/textos/ledger/parte_06.md": {
    "bytes": 79609,
-   "sha256": "6c6d34be244077952d0b07c1d2a34c695feff8b67819f7e328c62483e5f0939e"
+   "sha256": "435fcdb45d2a7c5ce519924f09fa32a807ca228d7031794780893eb81a300562"
   },
   "LEITURA/textos/ledger/parte_07.md": {
    "bytes": 79228,
-   "sha256": "46fc8219ac9e8dff07cb84dbd8cfe334237891f16327d92ee9272f85510337be"
+   "sha256": "368807ba5aef9bdeb951354554f9ee9fa9948a655899e6270461a4e336e7e083"
   },
   "LEITURA/textos/ledger/parte_08.md": {
    "bytes": 78994,
-   "sha256": "2c5f89114b13789f949250928c3a29caae6c8a7e999f2fb55b4956b73b40c6b0"
+   "sha256": "72a24eca2b9c707ccb61f0f7cb71c7aa1b08d79b5f7d5fb14e6c97eee82ab34b"
   },
   "LEITURA/textos/ledger/parte_09.md": {
    "bytes": 80996,
-   "sha256": "e19ad8d39786b51825fd7996ce09db015fa24286dc3430b9494cfb2310124412"
+   "sha256": "a188ab8acbc216f1cefba061b7ddba1b7a291534a37922127d6ca01ad6a5a6aa"
   },
   "LEITURA/textos/ledger/parte_10.md": {
    "bytes": 80862,
-   "sha256": "e398b33326a3a378acd7be47ee76bd3083160c60534cfffb0e1858ff5f9b9198"
+   "sha256": "44a0827ea5a85dd0a935ae1cb9e8c7c284e4bc457430351526f10739acf8f2be"
   },
   "LEITURA/textos/ledger/parte_11.md": {
    "bytes": 81037,
-   "sha256": "9a37ea4e0cca999e61ea604bc6da541b2882c60c3086183675cc787ff0a89104"
+   "sha256": "4cf8697d869bd7c150b48218547be85414d82be714f98b79efa0daf2a1f435e2"
   },
   "LEITURA/textos/ledger/parte_12.md": {
    "bytes": 81023,
-   "sha256": "48845022c91aebfaa55d4159fd374a034fbe76c71ef9e09e8306de9992d3afc6"
+   "sha256": "7273ac4a20085c6642566f448688644c451a9242336bad9e4e8b079a1fdf25bc"
   },
   "LEITURA/textos/ledger/parte_13.md": {
    "bytes": 80895,
-   "sha256": "de9cc8bf89ea1e564060b33ed1e23a763b42ea8086110814a91ec92895584088"
+   "sha256": "36f80da82159532f508bf5e803d5f8b58cdc1b46af4a0c6fa0be6b63c2869ecb"
   },
   "LEITURA/textos/ledger/parte_14.md": {
-   "bytes": 52309,
-   "sha256": "aa942c3e954c985ffd67994afda01205d06c4257fb9e329c671faf4df35a6a41"
+   "bytes": 53446,
+   "sha256": "f79a7a62ec8d7a29eca731fa75f24849a46febefad36e224fceb4643ad6784ed"
   },
   "LEITURA/textos/rito_stdout/parte_01.md": {
    "bytes": 81108,

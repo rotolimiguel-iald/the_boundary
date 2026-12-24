@@ -31,10 +31,10 @@ beta_TGL = alpha*sqrt(e) ~ 0,012031 e' a constante central de toda a teoria: o a
 - [README.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md): a PAGINA DE FRENTE e o INDICE SINGULAR (<= 80 KB, gerada por script): o selo, o signo beta_TGL, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, abstract, citar.
 - [PRIMORDIAL.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json): a FONTE UNICA das informacoes primordiais -- cada numero do README e do site com a chave de origem, o arquivo e o sha256 da fonte (gerada por script).
 - [PINO_README.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json): o PINO do README -- sha256 do README, do PRIMORDIAL.json, do template, das partes e do selo; o README so' se edita pelo gerador.
-- [LEDGER.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md): o LIVRO-RAZAO -- o atlas da fronteira como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove): toda afirmacao com seu status e o link direto do arquivo onde se le (1058 KB; leia por ultimo).
+- [LEDGER.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md): o LIVRO-RAZAO -- o atlas da fronteira como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove): toda afirmacao com seu status e o link direto do arquivo onde se le (1059 KB; leia por ultimo).
 - [site oficial](https://teoriadagravitacaoluminodinamica.com): a face publica da teoria; a porta acima da raiz.
 - [repositorio](https://github.com/rotolimiguel-iald/the_boundary): a arvore no GitHub.
-- [Zenodo DOI 10.5281/zenodo.25323286](https://doi.org/10.5281/zenodo.25323286): o deposito CITAVEL do Um: Absoluto -- guarda a v418 (2026-12-17; um.py ea783c67ba314ce2, md5 conferido pela API). ATENCAO: o selo corrente deste repositorio e' v420, MAIS NOVO que o deposito; versao nova no Zenodo e' ato do operador.
+- [Zenodo DOI 10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628): o deposito CITAVEL do Um: Absoluto -- guarda a v420 (2026-12-24; um.py 7ff19b347d9aac2b, md5 conferido pela API).
 - cache/ e pipelines/ (v340-v350, A NATUREZA RESPONDEU): os RESULTADOS dos cinco testes pre-registrados (JSON lidos POR HASH pelo um.py em ../cache; sem eles o rito emite AWAITING_RESULT_FILE e o selo muda) e os pipelines que os produziram (WSL + lalsuite/bilby/camb/pycbc). Nenhum falsificou, nenhum confirmou, todos ganharam numero; nenhum move o gate. Exemplo: [ECHO_ANCHORED_V2_RESULT.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/cache/gw/ECHO_ANCHORED_V2_RESULT.json) e [rite_h2_v350.py](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/pipelines/eco_ancorado_v1/rite_h2_v350.py).
 
 ## A teoria em oito partes (secoes/) -- texto puro, a resposta no topo de cada parte
@@ -80,7 +80,7 @@ beta_TGL = alpha*sqrt(e) ~ 0,012031 e' a constante central de toda a teoria: o a
 
 Do menor para o maior; cada arquivo se sustenta sozinho (tamanhos lidos agora):
 
-- https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md   (387 KB) -- uma pagina: pin, gate, o que esta provado, o que nao esta
+- https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md   (388 KB) -- uma pagina: pin, gate, o que esta provado, o que nao esta
 - https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json   (815 KB) -- o selo: todo sha256, o hash do mundo, o gate
 - https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md   (147 KB) -- a arvore da prova, termo a termo
 - https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md   (360 KB) -- a forma canonica

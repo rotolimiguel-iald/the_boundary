@@ -3,8 +3,8 @@
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1083612 bytes, sha256 `ad455df29cfd435fa72e176f6f7f049453aafd36f05fad797c315e444fdd90b6`
-- this part · esta parte: bytes [1032267, 1083612) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1084749 bytes, sha256 `6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32`
+- this part · esta parte: bytes [1032267, 1084749) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
@@ -277,3 +277,7 @@ Beside the custody of v418 (written on 2026-12-17 by the custody session of the 
 ### Beside the Zenodo deposit of v418 (errata, 2026-12-17)
 
 Errata beside, by the custody session of the Central, after the reading of the managing session (no error of fact; one imprecision). The entry above and the commit `5654db42` say that the deposit holds 13 files of the Nós and that the PDF of the EN article, sealed in the Nós, is not in it; `CITATION.cff` and the note beside the status in `ESTADO_ATUAL.md` did not say it, and the message of `CITATION.cff` («byte-identical to the v418 seal») could be read as if the deposit held everything that was sealed. They now say it: the description of the DOI 10.5281/zenodo.25323286 and the note carry «the EN article as text; its PDF, sealed in the Nós, is not in this deposit», and the message says «each deposited file byte-identical to its sealed counterpart». And the pinned sources of v418 (631 of 632 in the map): the one left out is `kh_n1_v392` of `_V392_FONTES`, on purpose and since earlier custodies: the um.py pins bytes (sha256 `104377ce6d1280c7…`) that the house file no longer has, and publishing other bytes in their place would be false; the rewritten file enters by `_V393_FONTES` (sha256 `3784f8739bb882ce…`) and is published (`fontes_pinadas/MAPA_FONTES_PINADAS.json`, field `motivo`). A deposit is an archive, not accreditation.
+
+### The Zenodo deposit of v420 (2026-12-24)
+
+Beside the custody of v420 (written on 2026-12-24 by the custody session of the Central, after the operator’s deposit): the operator deposited v420 on Zenodo, **[10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «420», published 2026-12-24, open access). The 16 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 14 to the Nós (`um.py` sha256 `7ff19b347d9aac2b…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (the two doors as of commit `df8bda74`, the commit of the conference manifest of v420). The previous deposit holds v418 (10.5281/zenodo.25323286). `CITATION.cff` now cites v420; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.

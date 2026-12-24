@@ -6,7 +6,7 @@ porque as pastas canonicas tem acento, travessao e parenteses. O tunel entrega t
 uma vez: **[`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json)** traz cada arquivo com a URL raw direta, o tamanho, o
 hash e o papel. **Uma requisicao, zero navegacao, zero adivinhacao.**
 
-**Deposito citavel do Um: Absoluto:** Zenodo [10.5281/zenodo.25323286](https://doi.org/10.5281/zenodo.25323286) guarda a **v418** (um.py ea783c67ba314ce2, depositada em 2026-12-17), byte-identica AQUELE selo. O selo corrente desta arvore e' **v420**, mais novo que o deposito (versao nova no Zenodo e' ato do operador).
+**Deposito citavel do Um: Absoluto:** Zenodo [10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628) guarda a **v420** (um.py 7ff19b347d9aac2b, depositada em 2026-12-24), byte-identica AQUELE selo.
 
 ## Os atalhos (ASCII, sem acento)
 
