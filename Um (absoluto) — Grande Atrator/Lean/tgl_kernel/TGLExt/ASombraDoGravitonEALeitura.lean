@@ -339,3 +339,51 @@ theorem a_sombra_do_graviton_e_a_leitura :
 end TGLExt.ASombraDoGraviton
 
 end
+
+
+/-! ## A sombra é exatamente o traço -/
+
+namespace TGLExt.ASombraDoGraviton
+
+open Matrix
+
+/-- Duas sombras coincidem exatamente quando os traços métricos coincidem,
+mesmo usando representações de Clifford distintas. -/
+theorem a_sombra_do_pacote_e_exatamente_o_traco
+    (γ δ : Fin 4 → Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hγ : Clifford γ) (hδ : Clifford δ)
+    (h k : Matrix (Fin 4) (Fin 4) ℝ)
+    (hs : hᵀ = h) (ks : kᵀ = k) :
+    mapaDeSombra γ h = mapaDeSombra δ k ↔ tracoEta h = tracoEta k := by
+  rw [o_mapa_de_sombra_le_so_o_traco γ hγ h hs,
+    o_mapa_de_sombra_le_so_o_traco δ hδ k ks]
+  constructor
+  · intro he
+    have he' : ((tracoEta h : ℝ) : ℂ) = ((tracoEta k : ℝ) : ℂ) := by
+      simpa using congrFun (congrFun he (0, 0)) (0, 0)
+    exact_mod_cast he'
+  · intro ht
+    rw [ht]
+
+/-- A sombra de uma mesma matriz não depende da representação de Clifford. -/
+theorem a_sombra_nao_depende_da_representacao
+    (γ δ : Fin 4 → Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hγ : Clifford γ) (hδ : Clifford δ)
+    (h : Matrix (Fin 4) (Fin 4) ℝ) (hs : hᵀ = h) :
+    mapaDeSombra γ h = mapaDeSombra δ h :=
+  (a_sombra_do_pacote_e_exatamente_o_traco γ δ hγ hδ h h hs hs).mpr rfl
+
+/-- O núcleo da sombra, nas matrizes simétricas, é exatamente o traço nulo. -/
+theorem a_sombra_e_zero_sse_o_traco_e_zero
+    (γ : Fin 4 → Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ)
+    (hγ : Clifford γ) (h : Matrix (Fin 4) (Fin 4) ℝ) (hs : hᵀ = h) :
+    mapaDeSombra γ h = 0 ↔ tracoEta h = 0 := by
+  have hz : (0 : Matrix (Fin 4) (Fin 4) ℝ)ᵀ = 0 := by simp
+  have hmain := a_sombra_do_pacote_e_exatamente_o_traco γ γ hγ hγ h 0 hs hz
+  simpa [mapaDeSombra, tracoEta] using hmain
+
+end TGLExt.ASombraDoGraviton
+
+#print axioms TGLExt.ASombraDoGraviton.a_sombra_do_pacote_e_exatamente_o_traco
+#print axioms TGLExt.ASombraDoGraviton.a_sombra_nao_depende_da_representacao
+#print axioms TGLExt.ASombraDoGraviton.a_sombra_e_zero_sse_o_traco_e_zero
