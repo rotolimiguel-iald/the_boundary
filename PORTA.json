@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25323286",
-  "gerado_utc": "2026-12-24T10:27:32Z",
+  "gerado_utc": "2026-12-24T10:48:04Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -276,11 +276,19 @@
       "bytes": 11613
     },
     {
+      "nome": "MANIFESTO_DE_CONFERENCIA_v420.json",
+      "papel": "resultado selado",
+      "descricao": "Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v420.json",
+      "sha256_16": "d45b273785aea330",
+      "bytes": 11613
+    },
+    {
       "nome": "PINO_README.json",
       "papel": "resultado selado",
       "descricao": "O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-      "sha256_16": "ae8db73280a6e069",
+      "sha256_16": "52dd480416b3fe75",
       "bytes": 2685
     },
     {
@@ -288,7 +296,7 @@
       "papel": "resultado selado",
       "descricao": "A FONTE UNICA das informacoes primordiais (README pinado e site): cada numero com a chave de origem, o arquivo e o sha256 da fonte -- gerada por tools/custodia_g1/primordial.py, nunca a mao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json",
-      "sha256_16": "ccc580cf7008b44e",
+      "sha256_16": "1e92b79271b8d984",
       "bytes": 55829
     },
     {
@@ -296,7 +304,7 @@
       "papel": "documento",
       "descricao": "A PAGINA DE FRENTE, gerada por script (tools/custodia_g1/readme_pinado.py a partir de PRIMORDIAL.json, pinado por PINO_README.json; antes tools/gerar_readme_frente.py, 11/09/2026): o selo, reproduzir em tres comandos, as portas, os tres artigos, a ordem de leitura, abstract, citar, licenca, autor -- <= 40 KB; o atlas completo esta em LEDGER.md",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-      "sha256_16": "3fcae410f7a83196",
+      "sha256_16": "3b21abaf0bb54168",
       "bytes": 98077
     },
     {
@@ -304,7 +312,7 @@
       "papel": "documento",
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/REGISTRO_FASE9_V2.md",
-      "sha256_16": "52ac0c3f2a367f8a",
+      "sha256_16": "db02faa939e236e7",
       "bytes": 2384
     },
     {
@@ -2496,6 +2504,6 @@
       "total_arquivos": 9
     }
   ],
-  "total_arquivos": 6116,
+  "total_arquivos": 6117,
   "rodape": "gerado por script de git ls-files em 2026-12-24 -- nao editar a mao"
 }

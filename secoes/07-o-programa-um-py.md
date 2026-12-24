@@ -103,7 +103,7 @@ Dependencias: Python 3 + numpy (obrigatorio) | elan/Lean 4 v4.31.0 + lake (para 
 ### 4. `README.md` — bytes 52.116–52.774
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `3fcae410f7a83196dccb2ea77612c0fd16fcdfa90ba5ea8b47b871208e80b615` (computed now; this file is not in the seal map) · of this excerpt: `e27626114781bd199510c733138d81dc75da6edb8f03a31451fb97281a286ab8`
+- sha256 of the file: `3b21abaf0bb54168cb284283748248153c06658962bb3e65eccdeb87c1985941` (computed now; this file is not in the seal map) · of this excerpt: `e27626114781bd199510c733138d81dc75da6edb8f03a31451fb97281a286ab8`
 - status · estatuto: [REAL — three commands] README do espelho
 - why · por quê: Os três comandos de reprodução (curl, sha256sum, echo 1 | python um.py), a leitura por Range, o limite de renderização do GitHub e a necessidade de clonar para os ritos lerem ../cache.
 

@@ -4,16 +4,16 @@
  "readme": {
   "arquivo": "README.md",
   "bytes": 98077,
-  "sha256": "3fcae410f7a83196dccb2ea77612c0fd16fcdfa90ba5ea8b47b871208e80b615",
-  "sha16": "3fcae410f7a83196",
+  "sha256": "3b21abaf0bb54168cb284283748248153c06658962bb3e65eccdeb87c1985941",
+  "sha16": "3b21abaf0bb54168",
   "teto_bytes": 98304
  },
  "bloco_portas_sha256": "0d2db38c22febb9ae2cfc3a16a2cdcbde646ca258547a013749bede1629afd07",
- "readme_sem_portas_sha256": "7117c19dc92af53639de2533637f20253b1219505fe47cddb6d71bea1f84bb79",
+ "readme_sem_portas_sha256": "8a1037ac3f8cde9d6277a0ad6f5c9cd8bbabb77a9b65050034326ad0ccdeb574",
  "primordial": {
   "arquivo": "PRIMORDIAL.json",
-  "sha256": "ccc580cf7008b44e271dd3f57d269dec07bd1de0ae2cae4244e0e142f4fdeec3",
-  "sha16": "ccc580cf7008b44e"
+  "sha256": "1e92b79271b8d98453aeb9e1a202a12c3d21fbebce818056531191a8896ce858",
+  "sha16": "1e92b79271b8d984"
  },
  "template": {
   "arquivo": "readme_template.md",
@@ -57,7 +57,7 @@
  "registro_fase9_v2": {
   "arquivo": "REGISTRO_FASE9_V2.md",
   "bytes": 2384,
-  "sha256": "52ac0c3f2a367f8abf61e8dd0ed80865e83dc740473be7ff7cdadc2f8f216b61"
+  "sha256": "db02faa939e236e782feaff194a65e2e6983665acd668555947ab4a005c6af0b"
  },
- "gerado_utc": "2026-12-24T10:26:13Z"
+ "gerado_utc": "2026-12-24T10:46:48Z"
 }
