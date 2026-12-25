@@ -1,6 +1,10 @@
 import TGLExt.LeitorDaFormula
 import TGLExt.ATetelestaiNaTM2
 import TGLExt.OQueSeparaDaFronteira
+import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.GeneralCircuit.Encoding
+import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.Machine
+import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.FixedPairSameInputConcat
+import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.ListMap
 import Std.Data.HashMap
 
 set_option autoImplicit false
@@ -2187,6 +2191,40 @@ def tamanho : Dag n → ℕ
   | .e a b => tamanho a + tamanho b + 1
   | .ou a b => tamanho a + tamanho b + 1
 
+
+/-- Um interning acrescenta no máximo um registro à tabela. -/
+theorem internoNo_tamanho_tabela (no : No n) (t : List (No n)) :
+    (internoNo no t).1.length ≤ t.length + 1 := by
+  cases h : procuraNo no t <;> simp [internoNo, h]
+
+/-- O interning de um DAG acrescenta no máximo um registro por construtor sintático. -/
+theorem internoDAG_tamanho_tabela (d : Dag n) (t : List (No n)) :
+    (internoDAG d t).1.length ≤ t.length + tamanho d := by
+  induction d generalizing t with
+  | falso => simpa [internoDAG, tamanho] using internoNo_tamanho_tabela (No.falso (n := n)) t
+  | verdadeiro =>
+      simpa [internoDAG, tamanho] using internoNo_tamanho_tabela (No.verdadeiro (n := n)) t
+  | letra l => simpa [internoDAG, tamanho] using internoNo_tamanho_tabela (No.letra l) t
+  | e a b iha ihb =>
+      have ha := iha t
+      have hb := ihb (internoDAG a t).1
+      have hp := internoNo_tamanho_tabela
+        (No.e (internoDAG a t).2 (internoDAG b (internoDAG a t).1).2)
+        (internoDAG b (internoDAG a t).1).1
+      simp only [internoDAG, tamanho]
+      omega
+  | ou a b iha ihb =>
+      have ha := iha t
+      have hb := ihb (internoDAG a t).1
+      have hp := internoNo_tamanho_tabela
+        (No.ou (internoDAG a t).2 (internoDAG b (internoDAG a t).1).2)
+        (internoDAG b (internoDAG a t).1).1
+      simp only [internoDAG, tamanho]
+      omega
+
+#print axioms TGLExt.ODAGDaEliminacao.internoNo_tamanho_tabela
+#print axioms TGLExt.ODAGDaEliminacao.internoDAG_tamanho_tabela
+
 /-- O compilador produz exatamente um nó por construtor. -/
 theorem compilaDAG_tamanho (d : Dag n) : (compilaDAG d).length = tamanho d := by
   induction d with
@@ -3759,4 +3797,4780 @@ theorem avaliaID_eliminaIDMemo_existe (t : List (No n)) (hv : ValidaID t) (v : F
 #print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemo
 #print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemo_existe
 
+/-- Passo por suporte com suporte compartilhado e eliminação inteiramente topológica. -/
+def passoVariavelTop (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) : EstadoPendente n :=
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDs s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by
+      simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp : ValidaID j.1 ∧ Extensao s.tabela j.1 ∧ j.2 < j.1.length := by
+    simpa [j] using juntaIDs_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  let e : List (No n) × ℕ := eliminaIDMemo j.1 hjp.1 v j.2
+  have hep : ValidaID e.1 ∧ Extensao j.1 e.1 ∧ e.2 < e.1.length := by
+    simpa [e] using eliminaIDMemo_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  { tabela := e.1
+    raizes := foraComSuporte suporte s.raizes ++ [e.2]
+    hb := by
+      intro i hi
+      rcases List.mem_append.mp hi with hi | hi
+      · have hi' : i ∈ foraComSuporte (suporteTabela s.tabela v) s.raizes := by
+          simpa [suporte] using hi
+        rw [foraComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+        have hir := (mem_foraDaVariavel.mp hi').1
+        exact lt_of_lt_of_le (s.hb i hir)
+          (extensao_length (extensao_trans hjp.2.1 hep.2.1))
+      · have hie : i = e.2 := by simpa using hi
+        subst i
+        exact hep.2.2 }
+
+/-- O passo inteiramente topológico preserva a validade. -/
+theorem passoVariavelTop_validaID (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    ValidaID (passoVariavelTop s hv v).tabela := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDs s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp := juntaIDs_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  have hep := eliminaIDMemo_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  simpa [passoVariavelTop, suporte, j] using hep.1
+
+/-- O passo inteiramente topológico nunca diminui a tabela. -/
+theorem passoVariavelTop_tamanho (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    s.tabela.length ≤ (passoVariavelTop s hv v).tabela.length := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDs s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp := juntaIDs_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  have hep := eliminaIDMemo_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  have he : Extensao s.tabela (eliminaIDMemo j.1 hjp.1 v j.2).1 :=
+    extensao_trans hjp.2.1 hep.2.1
+  simpa [passoVariavelTop, suporte, j] using extensao_length he
+
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelTop_validaID
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelTop_tamanho
+
+/-- O passo inteiramente topológico realiza a mesma eliminação existencial na leitura conjunta. -/
+theorem leituraPendente_passoVariavelTop (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (v : Fin n) (x : Fin n → Bool) :
+    leituraPendente (passoVariavelTop s hv v) x = true ↔
+      ∃ b, leituraPendente s (Function.update x v b) = true := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDs s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp : ValidaID j.1 ∧ Extensao s.tabela j.1 ∧ j.2 < j.1.length := by
+    simpa [j] using juntaIDs_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  let e : List (No n) × ℕ := eliminaIDMemo j.1 hjp.1 v j.2
+  have hep : ValidaID e.1 ∧ Extensao j.1 e.1 ∧ e.2 < e.1.length := by
+    simpa [e] using eliminaIDMemo_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  have hext : Extensao s.tabela e.1 := extensao_trans hjp.2.1 hep.2.1
+  have hfora_eq : foraComSuporte suporte s.raizes = foraDaVariavel s.tabela v s.raizes := by
+    simpa [suporte] using foraComSuporte_e s.tabela hv v s.raizes s.hb
+  have hdentro_eq : dentroComSuporte suporte s.raizes = dentroDaVariavel s.tabela v s.raizes := by
+    simpa [suporte] using dentroComSuporte_e s.tabela hv v s.raizes s.hb
+  let f : ℕ := (passoVariavelTop s hv v).tabela.length + 1
+  have hfe : f = e.1.length + 1 := rfl
+  have hf : ∀ i ∈ s.raizes, i + 1 < f := by
+    intro i hi
+    have hi0 := s.hb i hi
+    have hlen := extensao_length hext
+    omega
+  have hjf : j.2 + 1 < f := by
+    have hlen := extensao_length hep.2.1
+    omega
+  have hef : e.2 < f := by
+    rw [hfe]
+    exact Nat.lt_succ_of_lt hep.2.2
+  change avaliaRaizesCom f e.1 x (foraComSuporte suporte s.raizes ++ [e.2]) = true ↔
+    ∃ b, avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true
+  have hfora_ext : avaliaRaizesCom f e.1 x (foraComSuporte suporte s.raizes) =
+      avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) := by
+    unfold avaliaRaizesCom
+    apply all_eq_of_pointwise
+    intro i hi
+    have hi' : i ∈ foraDaVariavel s.tabela v s.raizes := by rwa [← hfora_eq]
+    have hir := (mem_foraDaVariavel.mp hi').1
+    have hfi := hf i hir
+    rw [avaliaID_extensao hext x hv f i (s.hb i hir) (by omega)]
+  have hfora_update (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) (foraComSuporte suporte s.raizes) =
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) := by
+    rw [hfora_eq]
+    exact avaliaRaizesCom_fora_update s.tabela hv v s.raizes s.hb x b f (fun i hi => by have h := hf i hi; omega)
+  have hjunta (b : Bool) :
+      avaliaID j.1 (Function.update x v b) f j.2 =
+        some (avaliaRaizesCom f s.tabela (Function.update x v b) (dentroComSuporte suporte s.raizes)) := by
+    have hj := avaliaID_juntaIDs s.tabela hv (dentroComSuporte suporte s.raizes) hd
+      (Function.update x v b) f (fun i hi => by
+        have hi' : i ∈ dentroDaVariavel s.tabela v s.raizes := by rwa [← hdentro_eq]
+        exact hf i (mem_dentroDaVariavel.mp hi').1) (by
+          change j.2 < f
+          omega)
+    simpa only [avaliaRaizesCom, j] using hj
+  have hetrue : avaliaID e.1 x f e.2 = some true ↔
+      ∃ b, avaliaRaizesCom f s.tabela (Function.update x v b)
+        (dentroComSuporte suporte s.raizes) = true := by
+    have he := avaliaID_eliminaIDMemo_existe j.1 hjp.1 v j.2 hjp.2.2 x f hjf hef
+    have he' : avaliaID e.1 x f e.2 = some true ↔
+        ∃ b, avaliaID j.1 (Function.update x v b) f j.2 = some true := by
+      simpa [e] using he
+    rw [he']
+    simp_rw [hjunta]
+    simp
+  have hstable (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes =
+        avaliaRaizesCom (s.tabela.length + 1) s.tabela (Function.update x v b) s.raizes := by
+    exact avaliaLista_estavel s.tabela hv (Function.update x v b) f (s.tabela.length + 1)
+      s.raizes (fun i hi => by have h := hf i hi; omega) (fun i hi => by have h := s.hb i hi; omega)
+  have hpart (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes = true ↔
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) = true ∧
+          avaliaRaizesCom f s.tabela (Function.update x v b)
+            (dentroComSuporte suporte s.raizes) = true := by
+    rw [hfora_eq, hdentro_eq, avaliaRaizesCom_particao,
+      avaliaRaizesCom_fora_update s.tabela hv v s.raizes s.hb x b f
+        (fun i hi => by have h := hf i hi; omega)]
+  have horig (b : Bool) :
+      avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true ↔
+        avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes = true := by
+    unfold avaliaPendente
+    rw [← hstable b]
+  have hfinal (b : Bool) :
+      avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true ↔
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) = true ∧
+          avaliaRaizesCom f s.tabela (Function.update x v b)
+            (dentroComSuporte suporte s.raizes) = true :=
+    (horig b).trans (hpart b)
+  rw [avaliaRaizesCom_append_eq_true, avaliaRaizesCom_singleton_eq_true, hfora_ext, hetrue]
+  simp_rw [hfinal]
+  constructor
+  · rintro ⟨ha, b, hb⟩
+    exact ⟨b, ha, hb⟩
+  · rintro ⟨b, ha, hb⟩
+    exact ⟨ha, b, hb⟩
+
+#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelTop
+
+/-- Estado válido depois de um passo inteiramente topológico. -/
+def passoValidoTop (s : EstadoValido n) (v : Fin n) : EstadoValido n where
+  estado := passoVariavelTop s.estado s.valida v
+  valida := passoVariavelTop_validaID s.estado s.valida v
+
+@[simp] theorem passoValidoTop_estado (s : EstadoValido n) (v : Fin n) :
+    (passoValidoTop s v).estado = passoVariavelTop s.estado s.valida v := rfl
+
+/-- Iteração inteiramente topológica na ordem fornecida. -/
+def iteraSuporteTop : List (Fin n) → EstadoValido n → EstadoValido n
+  | [], s => s
+  | v :: vs, s => iteraSuporteTop vs (passoValidoTop s v)
+
+/-- A iteração topológica abre exatamente as variáveis da lista e preserva as demais. -/
+theorem leitura_iteraSuporteTop (vs : List (Fin n)) (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteTop vs s).estado x = true ↔
+      ∃ y, concordaFora vs x y ∧ leituraPendente s.estado y = true := by
+  induction vs generalizing s x with
+  | nil =>
+      simp only [iteraSuporteTop]
+      constructor
+      · intro h
+        exact ⟨x, by simp [concordaFora], h⟩
+      · rintro ⟨y, h, hy⟩
+        have hyx : y = x := funext fun i => h i (by simp)
+        rwa [hyx] at hy
+  | cons i is ih =>
+      simp only [iteraSuporteTop]
+      rw [ih]
+      simp only [passoValidoTop_estado]
+      simp_rw [leituraPendente_passoVariavelTop]
+      constructor
+      · rintro ⟨y, hy, b, hb⟩
+        refine ⟨Function.update y i b, ?_, hb⟩
+        intro j hj
+        simp only [List.mem_cons, not_or] at hj
+        rw [Function.update_of_ne hj.1]
+        exact hy j hj.2
+      · rintro ⟨z, hz, hzav⟩
+        let y := Function.update z i (x i)
+        have hy : concordaFora is x y := by
+          intro j hj
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · have hz' : z j = x j := by
+              apply hz j
+              simp [hji, hj]
+            simp [y, hji, hz']
+        refine ⟨y, hy, z i, ?_⟩
+        have hyz : Function.update y i (z i) = z := by
+          funext j
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · simp [y, hji]
+        rw [hyz]
+        exact hzav
+
+/-- Depois de todas as variáveis, a palavra inicial é irrelevante também na versão topológica. -/
+theorem leitura_iteraSuporteTop_todas (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteTop (List.finRange n) s).estado x = true ↔
+      ∃ y, leituraPendente s.estado y = true := by
+  rw [leitura_iteraSuporteTop]
+  constructor
+  · rintro ⟨y, _, hy⟩
+    exact ⟨y, hy⟩
+  · rintro ⟨y, hy⟩
+    refine ⟨y, ?_, hy⟩
+    intro i hi
+    simp at hi
+
+/-- Decisor SAT com suporte e ambas as restrições calculados topologicamente. -/
+def decideSuporteTop (f : CNF n) : Bool :=
+  leituraPendente (iteraSuporteTop (List.finRange n) (inicialSuporte f)).estado (fun _ => false)
+
+/-- O decisor inteiramente topológico é exatamente SAT. -/
+theorem decideSuporteTop_e_sat (f : CNF n) : decideSuporteTop f = true ↔ SAT f := by
+  unfold decideSuporteTop
+  rw [leitura_iteraSuporteTop_todas]
+  constructor
+  · rintro ⟨y, hy⟩
+    exact (dagFormula_sat f).mp ⟨y, (leitura_inicialSuporte f y).mp hy⟩
+  · intro h
+    obtain ⟨y, hy⟩ := (dagFormula_sat f).mpr h
+    exact ⟨y, (leitura_inicialSuporte f y).mpr hy⟩
+
+/-- O decisor topológico tem o mesmo bit que o decisor original. -/
+theorem decideSuporteTop_e (f : CNF n) : decideSuporteTop f = decideSuporte f := by
+  apply Bool.eq_iff_iff.mpr
+  exact (decideSuporteTop_e_sat f).trans (decideSuporte_e_sat f).symm
+
+/-- Na entrada crua da fronteira, o decisor topológico é `decideSAT`. -/
+theorem decideSuporteTop_paraCNF (f : FormulaCrua) :
+    decideSuporteTop (paraCNF f) = decideSAT f := by
+  rw [decideSuporteTop_e]
+  exact decideSuporte_paraCNF f
+
+#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteTop
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_e_sat
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_e
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_paraCNF
+
+/-- O custo de leitura de um nó vale fora da tabela também: fora do domínio, é o terminal falso. -/
+theorem trabalhoSuporteNo_global (t : List (No n)) (hv : ValidaID t) (k : ℕ) :
+    trabalhoSuporteNo (t[k]?.getD .falso) ≤ 2 * k + 1 := by
+  by_cases hk : k < t.length
+  · exact trabalhoSuporteNo_limitado t hv k hk
+  · have hn := List.getElem?_eq_none (show t.length ≤ k by omega)
+    simp [hn, trabalhoSuporteNo]
+
+/-- Orçamento conservador de um passo da restrição, no modelo de células de lista:
+ lê o nó antigo, consulta os destinos dos filhos, procura o nó novo e admite os dois appends. -/
+def orcamentoPassoRestricao (t : List (No n)) (v : Fin n) (b : Bool) (k : ℕ)
+    (s : EstadoRestricao n) : ℕ :=
+  (k + 1) + trabalhoSuporteNo (t[k]?.getD .falso) + s.mapa.length + s.tabela.length +
+    trabalhoProcura (noRestritoCom v b s.mapa (t[k]?.getD .falso)) s.tabela
+
+/-- Um passo da restrição é limitado pela posição antiga e pela tabela atual. -/
+theorem orcamentoPassoRestricao_limitado (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
+    (k : ℕ) (s : EstadoRestricao n) (hml : s.mapa.length = k) :
+    orcamentoPassoRestricao t v b k s ≤ 4 * k + 2 * s.tabela.length + 3 := by
+  have hno := trabalhoSuporteNo_global t hv k
+  have hp := trabalhoProcura_limitado (noRestritoCom v b s.mapa (t[k]?.getD .falso)) s.tabela
+  simp only [orcamentoPassoRestricao, hml]
+  omega
+
+/-- Cada passo da restrição só pode acrescentar nós. -/
+theorem restringeAte_length_passo (t : List (No n)) (v : Fin n) (b : Bool) (base : List (No n)) (k : ℕ) :
+    (restringeAte t v b base k).tabela.length ≤ (restringeAte t v b base (k + 1)).tabela.length := by
+  exact extensao_length (internoNo_extensao
+    (noRestritoCom v b (restringeAte t v b base k).mapa (t[k]?.getD .falso))
+    (restringeAte t v b base k).tabela)
+
+/-- O tamanho da tabela é monotônico entre quaisquer dois prefixos. -/
+theorem restringeAte_length_mono (t : List (No n)) (v : Fin n) (b : Bool) (base : List (No n)) :
+    ∀ j k : ℕ, j ≤ k →
+      (restringeAte t v b base j).tabela.length ≤ (restringeAte t v b base k).tabela.length := by
+  intro j k
+  induction k generalizing j with
+  | zero =>
+      intro hj
+      have hj0 : j = 0 := by omega
+      subst j
+      exact Nat.le_refl _
+  | succ k ih =>
+      intro hj
+      by_cases hje : j = k + 1
+      · subst j; exact Nat.le_refl _
+      · exact le_trans (ih j (by omega)) (restringeAte_length_passo t v b base k)
+
+/-- Orçamento acumulado da restrição dos primeiros `k` nós. -/
+def orcamentoRestricaoAte (t : List (No n)) (v : Fin n) (b : Bool) (base : List (No n)) : ℕ → ℕ
+  | 0 => 0
+  | k + 1 => orcamentoRestricaoAte t v b base k +
+      orcamentoPassoRestricao t v b k (restringeAte t v b base k)
+
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoPassoRestricao_limitado
+#print axioms TGLExt.ODAGDaEliminacao.restringeAte_length_mono
+
+/-- O orçamento dos primeiros `k` nós depende de `k` e da tabela final desse prefixo. -/
+theorem orcamentoRestricaoAte_cota (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
+    (base : List (No n)) :
+    ∀ k : ℕ, k ≤ t.length → orcamentoRestricaoAte t v b base k ≤
+      k * (4 * k + 2 * (restringeAte t v b base k).tabela.length + 3) := by
+  intro k
+  induction k with
+  | zero => intro; simp [orcamentoRestricaoAte]
+  | succ k ih =>
+      intro hk
+      have hml := restringeAte_mapa_length t v b base k
+      have hstep0 := orcamentoPassoRestricao_limitado t hv v b k (restringeAte t v b base k) hml
+      have hmono := restringeAte_length_mono t v b base k (k + 1) (by omega)
+      have hstep : orcamentoPassoRestricao t v b k (restringeAte t v b base k) ≤
+          4 * k + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3 := by omega
+      have hrec := ih (by omega)
+      have hprod : k * (4 * k + 2 * (restringeAte t v b base k).tabela.length + 3) ≤
+          k * (4 * k + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3) :=
+        Nat.mul_le_mul_left _ (by omega)
+      calc
+        orcamentoRestricaoAte t v b base (k + 1) = orcamentoRestricaoAte t v b base k +
+            orcamentoPassoRestricao t v b k (restringeAte t v b base k) := rfl
+        _ ≤ k * (4 * k + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3) +
+            (4 * k + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3) :=
+          Nat.add_le_add (le_trans hrec hprod) hstep
+        _ = (k + 1) * (4 * k + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3) := by ring
+        _ ≤ (k + 1) * (4 * (k + 1) + 2 * (restringeAte t v b base (k + 1)).tabela.length + 3) :=
+          Nat.mul_le_mul_left _ (by omega)
+
+/-- Restrição completa: `|t|·(4|t| + 2|tFinal| + 3)` no modelo conservador declarado. -/
+theorem orcamentoRestricaoCompleta_cota (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
+    (base : List (No n)) :
+    orcamentoRestricaoAte t v b base t.length ≤
+      t.length * (4 * t.length + 2 * (restringeAte t v b base t.length).tabela.length + 3) :=
+  orcamentoRestricaoAte_cota t hv v b base t.length (Nat.le_refl _)
+
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoAte_cota
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_cota
+
+/-- Se a entrada e a saída da restrição são limitadas por `p.eval L`, o orçamento é `(6p²+3p).eval L`. -/
+theorem orcamentoRestricaoCompleta_polinomial (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
+    (base : List (No n)) (L : ℕ) (p : Polynomial ℕ)
+    (ht : t.length ≤ p.eval L)
+    (hf : (restringeAte t v b base t.length).tabela.length ≤ p.eval L) :
+    orcamentoRestricaoAte t v b base t.length ≤ (6 * p ^ 2 + 3 * p).eval L := by
+  have heval : (6 * p ^ 2 + 3 * p).eval L = 6 * (p.eval L) ^ 2 + 3 * p.eval L := by simp
+  rw [heval]
+  calc
+    orcamentoRestricaoAte t v b base t.length ≤
+        t.length * (4 * t.length + 2 * (restringeAte t v b base t.length).tabela.length + 3) :=
+      orcamentoRestricaoCompleta_cota t hv v b base
+    _ ≤ p.eval L * (4 * p.eval L + 2 * p.eval L + 3) := Nat.mul_le_mul ht (by omega)
+    _ = 6 * (p.eval L) ^ 2 + 3 * p.eval L := by ring
+
+/-- Iterar uma concatenação é iterar o segundo bloco depois do primeiro. -/
+theorem iteraSuporteTop_append (a b : List (Fin n)) (s : EstadoValido n) :
+    iteraSuporteTop (a ++ b) s = iteraSuporteTop b (iteraSuporteTop a s) := by
+  induction a generalizing s with
+  | nil => rfl
+  | cons v vs ih =>
+      simp only [List.cons_append, iteraSuporteTop]
+      exact ih _
+
+/-- A tabela produzida pela iteração topológica nunca diminui. -/
+theorem iteraSuporteTop_tamanho (vs : List (Fin n)) (s : EstadoValido n) :
+    s.estado.tabela.length ≤ (iteraSuporteTop vs s).estado.tabela.length := by
+  induction vs generalizing s with
+  | nil => exact Nat.le_refl _
+  | cons v vs ih =>
+      simp only [iteraSuporteTop]
+      exact le_trans (passoVariavelTop_tamanho s.estado s.valida v) (ih (passoValidoTop s v))
+
+/-- CONDIÇÃO EM ABERTO, sem habitante construído: todos os estados alcançados pela iteração,
+para toda lista de variáveis, têm tabela mais raízes limitadas por um polinômio da entrada crua. -/
+def CotaPolinomialDosEstadosTop : Prop :=
+  ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (vs : List (Fin (nomesDaFita f))),
+    let s := (iteraSuporteTop vs (inicialSuporte (paraCNF f))).estado
+    s.tabela.length + s.raizes.length ≤ p.eval (codificaSoFormula f).length
+
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_polinomial
+#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteTop_append
+#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteTop_tamanho
+
+/-- Forma natural da cota da restrição sob uma barreira comum `B`. -/
+theorem orcamentoRestricaoCompleta_por_barreira (t : List (No n)) (hv : ValidaID t) (v : Fin n)
+    (b : Bool) (base : List (No n)) (B : ℕ)
+    (ht : t.length ≤ B) (hf : (restringeAte t v b base t.length).tabela.length ≤ B) :
+    orcamentoRestricaoAte t v b base t.length ≤ 6 * B ^ 2 + 3 * B := by
+  calc
+    orcamentoRestricaoAte t v b base t.length ≤
+        t.length * (4 * t.length + 2 * (restringeAte t v b base t.length).tabela.length + 3) :=
+      orcamentoRestricaoCompleta_cota t hv v b base
+    _ ≤ B * (4 * B + 2 * B + 3) := Nat.mul_le_mul ht (by omega)
+    _ = 6 * B ^ 2 + 3 * B := by ring
+
+/-- Orçamento da eliminação topológica: as duas restrições e a procura do nó OU. -/
+def orcamentoEliminaIDMemo (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ) : ℕ :=
+  let a := restringeIDMemo t hv v false t i
+  let b := restringeIDMemo t hv v true a.1 i
+  1 + orcamentoRestricaoAte t v false t t.length + orcamentoRestricaoAte t v true a.1 t.length +
+    trabalhoProcura (.ou a.2 b.2) b.1
+
+/-- Sob uma barreira `B` para a tabela inicial e as duas faces, a eliminação é quadrática. -/
+theorem orcamentoEliminaIDMemo_limitado (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (_hi : i < t.length) (B : ℕ)
+    (ht : t.length ≤ B)
+    (ha : (restringeAte t v false t t.length).tabela.length ≤ B)
+    (hb : (restringeAte t v true (restringeAte t v false t t.length).tabela t.length).tabela.length ≤ B) :
+    orcamentoEliminaIDMemo t hv v i ≤ 12 * B ^ 2 + 7 * B + 2 := by
+  let a := restringeIDMemo t hv v false t i
+  let b := restringeIDMemo t hv v true a.1 i
+  have h0 := orcamentoRestricaoCompleta_por_barreira t hv v false t B ht ha
+  have h1 : orcamentoRestricaoAte t v true a.1 t.length ≤ 6 * B ^ 2 + 3 * B := by
+    apply orcamentoRestricaoCompleta_por_barreira t hv v true a.1 B ht
+    simpa [a, restringeIDMemo] using hb
+  have hp := trabalhoProcura_limitado (No.ou (n := n) a.2 b.2) b.1
+  have hb_len : b.1.length ≤ B := by
+    simpa [a, b, restringeIDMemo] using hb
+  change 1 + orcamentoRestricaoAte t v false t t.length + orcamentoRestricaoAte t v true a.1 t.length +
+    trabalhoProcura (.ou a.2 b.2) b.1 ≤ _
+  omega
+
+/-- Forma polinomial da cota da eliminação sob a barreira `p.eval L`. -/
+theorem orcamentoEliminaIDMemo_polinomial (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (hi : i < t.length) (L : ℕ) (p : Polynomial ℕ)
+    (ht : t.length ≤ p.eval L)
+    (ha : (restringeAte t v false t t.length).tabela.length ≤ p.eval L)
+    (hb : (restringeAte t v true (restringeAte t v false t t.length).tabela t.length).tabela.length ≤ p.eval L) :
+    orcamentoEliminaIDMemo t hv v i ≤ (12 * p ^ 2 + 7 * p + 2).eval L := by
+  have heval : (12 * p ^ 2 + 7 * p + 2).eval L = 12 * (p.eval L) ^ 2 + 7 * p.eval L + 2 := by simp
+  rw [heval]
+  exact orcamentoEliminaIDMemo_limitado t hv v i hi (p.eval L) ht ha hb
+
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_por_barreira
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoEliminaIDMemo_limitado
+#print axioms TGLExt.ODAGDaEliminacao.orcamentoEliminaIDMemo_polinomial
+
+/-- Conjunção canônica por IDs: constantes falsas anulam, verdadeiras desaparecem e ramos iguais
+ são compartilhados. Só cria um nó `E` quando nenhuma dessas regras se aplica. -/
+def internoE (a b : ℕ) (t : List (No n)) : List (No n) × ℕ :=
+  if t[a]? = some .falso ∨ t[b]? = some .falso then internoNo .falso t
+  else if t[a]? = some .verdadeiro then (t, b)
+  else if t[b]? = some .verdadeiro then (t, a)
+  else if a = b then (t, a)
+  else internoNo (.e a b) t
+
+/-- Disjunção canônica por IDs: constantes verdadeiras anulam, falsas desaparecem e ramos iguais
+ são compartilhados. Só cria um nó `OU` quando nenhuma dessas regras se aplica. -/
+def internoOU (a b : ℕ) (t : List (No n)) : List (No n) × ℕ :=
+  if t[a]? = some .verdadeiro ∨ t[b]? = some .verdadeiro then internoNo .verdadeiro t
+  else if t[a]? = some .falso then (t, b)
+  else if t[b]? = some .falso then (t, a)
+  else if a = b then (t, a)
+  else internoNo (.ou a b) t
+
+/-- A conjunção canônica preserva validade, estende a tabela e devolve ID válido. -/
+theorem internoE_propriedades (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) :
+    let r := internoE a b t
+    ValidaID r.1 ∧ Extensao t r.1 ∧ r.2 < r.1.length := by
+  by_cases h0 : t[a]? = some (No.falso (n := n)) ∨ t[b]? = some No.falso
+  · simpa [internoE, h0] using
+      (show ValidaID (internoNo No.falso t).1 ∧ Extensao t (internoNo No.falso t).1 ∧
+        (internoNo No.falso t).2 < (internoNo No.falso t).1.length from
+        ⟨internoNo_validaID _ _ hv trivial, internoNo_extensao _ _, internoNo_limite _ _⟩)
+  · have hfa : t[a]? ≠ some (No.falso (n := n)) := fun h => h0 (Or.inl h)
+    have hfb : t[b]? ≠ some (No.falso (n := n)) := fun h => h0 (Or.inr h)
+    by_cases hta : t[a]? = some (No.verdadeiro (n := n))
+    · simpa [internoE, h0, hfa, hfb, hta] using And.intro hv (And.intro (extensao_refl t) hb)
+    · by_cases htb : t[b]? = some (No.verdadeiro (n := n))
+      · simpa [internoE, h0, hfa, hfb, hta, htb] using And.intro hv (And.intro (extensao_refl t) ha)
+      · by_cases hab : a = b
+        · subst b
+          simpa [internoE, h0, hfa, hfb, hta, htb] using And.intro hv (And.intro (extensao_refl t) ha)
+        · have hp : filhosID (No.e (n := n) a b) t.length := ⟨ha, hb⟩
+          simpa [internoE, h0, hfa, hfb, hta, htb, hab] using
+            (show ValidaID (internoNo (No.e a b) t).1 ∧ Extensao t (internoNo (No.e a b) t).1 ∧
+              (internoNo (No.e a b) t).2 < (internoNo (No.e a b) t).1.length from
+              ⟨internoNo_validaID _ _ hv hp, internoNo_extensao _ _, internoNo_limite _ _⟩)
+
+/-- A disjunção canônica preserva validade, estende a tabela e devolve ID válido. -/
+theorem internoOU_propriedades (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) :
+    let r := internoOU a b t
+    ValidaID r.1 ∧ Extensao t r.1 ∧ r.2 < r.1.length := by
+  by_cases h1 : t[a]? = some (No.verdadeiro (n := n)) ∨ t[b]? = some No.verdadeiro
+  · simpa [internoOU, h1] using
+      (show ValidaID (internoNo No.verdadeiro t).1 ∧ Extensao t (internoNo No.verdadeiro t).1 ∧
+        (internoNo No.verdadeiro t).2 < (internoNo No.verdadeiro t).1.length from
+        ⟨internoNo_validaID _ _ hv trivial, internoNo_extensao _ _, internoNo_limite _ _⟩)
+  · have hta : t[a]? ≠ some (No.verdadeiro (n := n)) := fun h => h1 (Or.inl h)
+    have htb : t[b]? ≠ some (No.verdadeiro (n := n)) := fun h => h1 (Or.inr h)
+    by_cases hfa : t[a]? = some (No.falso (n := n))
+    · simpa [internoOU, h1, hta, htb, hfa] using And.intro hv (And.intro (extensao_refl t) hb)
+    · by_cases hfb : t[b]? = some (No.falso (n := n))
+      · simpa [internoOU, h1, hta, htb, hfa, hfb] using And.intro hv (And.intro (extensao_refl t) ha)
+      · by_cases hab : a = b
+        · subst b
+          simpa [internoOU, h1, hta, htb, hfa, hfb] using And.intro hv (And.intro (extensao_refl t) ha)
+        · have hp : filhosID (No.ou (n := n) a b) t.length := ⟨ha, hb⟩
+          simpa [internoOU, h1, hta, htb, hfa, hfb, hab] using
+            (show ValidaID (internoNo (No.ou a b) t).1 ∧ Extensao t (internoNo (No.ou a b) t).1 ∧
+              (internoNo (No.ou a b) t).2 < (internoNo (No.ou a b) t).1.length from
+              ⟨internoNo_validaID _ _ hv hp, internoNo_extensao _ _, internoNo_limite _ _⟩)
+
+/-- A disjunção com uma face verdadeira não cria um nó `OU` residual. -/
+example (d : ℕ) (t : List (No n))
+    (ht : t[d]? = some No.verdadeiro) : internoOU d d t = internoNo .verdadeiro t := by
+  simp [internoOU, ht]
+
+#print axioms TGLExt.ODAGDaEliminacao.internoE_propriedades
+#print axioms TGLExt.ODAGDaEliminacao.internoOU_propriedades
+
+/-- Conjunção de leituras opcionais, na mesma forma da avaliação dos nós. -/
+def eOpcao : Option Bool → Option Bool → Option Bool
+  | a, b => a.bind fun va => b.map fun vb => va && vb
+
+/-- Avaliação de um `E` internado sem simplificação. -/
+theorem avaliaID_internoNo_e (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hfa : a < f) (hfb : b < f) (hrf : (internoNo (.e a b) t).2 < f) :
+    avaliaID (internoNo (.e a b) t).1 x f (internoNo (.e a b) t).2 =
+      eOpcao (avaliaID t x f a) (avaliaID t x f b) := by
+  let r := internoNo (No.e (n := n) a b) t
+  have hvr : ValidaID r.1 := internoNo_validaID _ _ hv ⟨ha, hb⟩
+  have hroot : r.1[r.2]? = some (No.e a b) := internoNo_getElem? _ _
+  have hchildren : a < r.2 ∧ b < r.2 := hvr r.2 _ hroot
+  have hrf' : r.2 < f := by simpa [r] using hrf
+  cases f with
+  | zero => omega
+  | succ F =>
+      have hleft := avaliaID_extensao (internoNo_extensao (No.e (n := n) a b) t) x hv F a ha (by omega)
+      have hright := avaliaID_extensao (internoNo_extensao (No.e (n := n) a b) t) x hv F b hb (by omega)
+      change avaliaID r.1 x (F + 1) r.2 = _
+      conv_lhs => simp only [avaliaID, hroot]
+      rw [hleft, hright]
+      have hsa := avaliaID_estavel t x hv (F + 1) F a hfa (by omega)
+      have hsb := avaliaID_estavel t x hv (F + 1) F b hfb (by omega)
+      rw [hsa, hsb]
+      rfl
+
+/-- A conjunção canônica por IDs preserva exatamente a leitura booleana. -/
+theorem avaliaID_internoE (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hfa : a < f) (hfb : b < f) (hrf : (internoE a b t).2 < f) :
+    avaliaID (internoE a b t).1 x f (internoE a b t).2 =
+      eOpcao (avaliaID t x f a) (avaliaID t x f b) := by
+  obtain ⟨va, hva⟩ := avaliaID_presente t x hv f a ha hfa
+  obtain ⟨vb, hvb⟩ := avaliaID_presente t x hv f b hb hfb
+  rw [hva, hvb]
+  change avaliaID (internoE a b t).1 x f (internoE a b t).2 = some (va && vb)
+  by_cases h0 : t[a]? = some (No.falso (n := n)) ∨ t[b]? = some No.falso
+  · rcases h0 with hf | hf
+    · have hv : va = false := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, hf] using hva.symm
+      subst va
+      cases f with
+      | zero => omega
+      | succ F => simp [internoE, hf, avaliaID, internoNo_getElem?]
+    · have hv : vb = false := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, hf] using hvb.symm
+      subst vb
+      cases f with
+      | zero => omega
+      | succ F => simp [internoE, hf, avaliaID, internoNo_getElem?]
+  · have hfalsa : t[a]? ≠ some (No.falso (n := n)) := fun h => h0 (Or.inl h)
+    have hfalsb : t[b]? ≠ some (No.falso (n := n)) := fun h => h0 (Or.inr h)
+    by_cases hta : t[a]? = some (No.verdadeiro (n := n))
+    · have hv : va = true := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, hta] using hva.symm
+      subst va
+      simpa [internoE, h0, hfalsa, hfalsb, hta] using hvb
+    · by_cases htb : t[b]? = some (No.verdadeiro (n := n))
+      · have hv : vb = true := by
+          cases f with
+          | zero => omega
+          | succ F => simpa [avaliaID, htb] using hvb.symm
+        subst vb
+        simpa [internoE, h0, hfalsa, hfalsb, hta, htb] using hva
+      · by_cases hab : a = b
+        · subst b
+          have hvv : vb = va := Option.some.inj (hvb.symm.trans hva)
+          subst vb
+          simpa [internoE, h0, hfalsa, hfalsb, hta, htb] using hva
+        · let r := internoNo (No.e (n := n) a b) t
+          have hr : internoE a b t = r := by
+            simp [internoE, hfalsa, hfalsb, hta, htb, hab, r]
+          rw [hr] at hrf ⊢
+          simpa [eOpcao, hva, hvb] using
+            (avaliaID_internoNo_e t hv a b ha hb x f hfa hfb hrf)
+
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoNo_e
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoE
+
+/-- Avaliação de um `OU` internado sem simplificação. -/
+theorem avaliaID_internoNo_ou (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hfa : a < f) (hfb : b < f) (hrf : (internoNo (.ou a b) t).2 < f) :
+    avaliaID (internoNo (.ou a b) t).1 x f (internoNo (.ou a b) t).2 =
+      ouOpcao (avaliaID t x f a) (avaliaID t x f b) := by
+  let r := internoNo (No.ou (n := n) a b) t
+  have hvr : ValidaID r.1 := internoNo_validaID _ _ hv ⟨ha, hb⟩
+  have hroot : r.1[r.2]? = some (No.ou a b) := internoNo_getElem? _ _
+  have hchildren : a < r.2 ∧ b < r.2 := hvr r.2 _ hroot
+  have hrf' : r.2 < f := by simpa [r] using hrf
+  cases f with
+  | zero => omega
+  | succ F =>
+      have hleft := avaliaID_extensao (internoNo_extensao (No.ou (n := n) a b) t) x hv F a ha (by omega)
+      have hright := avaliaID_extensao (internoNo_extensao (No.ou (n := n) a b) t) x hv F b hb (by omega)
+      change avaliaID r.1 x (F + 1) r.2 = _
+      conv_lhs => simp only [avaliaID, hroot]
+      rw [hleft, hright]
+      have hsa := avaliaID_estavel t x hv (F + 1) F a hfa (by omega)
+      have hsb := avaliaID_estavel t x hv (F + 1) F b hfb (by omega)
+      rw [hsa, hsb]
+      rfl
+
+/-- A disjunção canônica por IDs preserva exatamente a leitura booleana. -/
+theorem avaliaID_internoOU (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
+    (ha : a < t.length) (hb : b < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hfa : a < f) (hfb : b < f) (hrf : (internoOU a b t).2 < f) :
+    avaliaID (internoOU a b t).1 x f (internoOU a b t).2 =
+      ouOpcao (avaliaID t x f a) (avaliaID t x f b) := by
+  obtain ⟨va, hva⟩ := avaliaID_presente t x hv f a ha hfa
+  obtain ⟨vb, hvb⟩ := avaliaID_presente t x hv f b hb hfb
+  rw [hva, hvb]
+  change avaliaID (internoOU a b t).1 x f (internoOU a b t).2 = some (va || vb)
+  by_cases h1 : t[a]? = some (No.verdadeiro (n := n)) ∨ t[b]? = some No.verdadeiro
+  · rcases h1 with ht | ht
+    · have hv : va = true := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, ht] using hva.symm
+      subst va
+      cases f with
+      | zero => omega
+      | succ F => simp [internoOU, ht, avaliaID, internoNo_getElem?]
+    · have hv : vb = true := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, ht] using hvb.symm
+      subst vb
+      cases f with
+      | zero => omega
+      | succ F => simp [internoOU, ht, avaliaID, internoNo_getElem?]
+  · have hta : t[a]? ≠ some (No.verdadeiro (n := n)) := fun h => h1 (Or.inl h)
+    have htb : t[b]? ≠ some (No.verdadeiro (n := n)) := fun h => h1 (Or.inr h)
+    by_cases hfa0 : t[a]? = some (No.falso (n := n))
+    · have hv : va = false := by
+        cases f with
+        | zero => omega
+        | succ F => simpa [avaliaID, hfa0] using hva.symm
+      subst va
+      simpa [internoOU, h1, hta, htb, hfa0] using hvb
+    · by_cases hfb0 : t[b]? = some (No.falso (n := n))
+      · have hv : vb = false := by
+          cases f with
+          | zero => omega
+          | succ F => simpa [avaliaID, hfb0] using hvb.symm
+        subst vb
+        simpa [internoOU, h1, hta, htb, hfa0, hfb0] using hva
+      · by_cases hab : a = b
+        · subst b
+          have hvv : vb = va := Option.some.inj (hvb.symm.trans hva)
+          subst vb
+          simpa [internoOU, h1, hta, htb, hfa0, hfb0] using hva
+        · let r := internoNo (No.ou (n := n) a b) t
+          have hr : internoOU a b t = r := by
+            simp [internoOU, hta, htb, hfa0, hfb0, hab, r]
+          rw [hr] at hrf ⊢
+          simpa [ouOpcao, hva, hvb] using
+            (avaliaID_internoNo_ou t hv a b ha hb x f hfa hfb hrf)
+
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoNo_ou
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoOU
+
+/-- Junção de fatores já usando a conjunção canônica por IDs. -/
+def juntaIDsCanonica (t : List (No n)) : List ℕ → List (No n) × ℕ
+  | [] => internoNo .verdadeiro t
+  | i :: is =>
+      let r := juntaIDsCanonica t is
+      internoE i r.2 r.1
+
+/-- A junção canônica produz tabela válida, extensão e raiz válida. -/
+theorem juntaIDsCanonica_propriedades (t : List (No n)) (hv : ValidaID t) :
+    ∀ (is : List ℕ), (∀ i ∈ is, i < t.length) →
+      let r := juntaIDsCanonica t is
+      ValidaID r.1 ∧ Extensao t r.1 ∧ r.2 < r.1.length := by
+  intro is
+  induction is with
+  | nil =>
+      intro _
+      exact ⟨internoNo_validaID _ _ hv trivial, internoNo_extensao _ _, internoNo_limite _ _⟩
+  | cons i is ih =>
+      intro hb
+      have hb' : ∀ j ∈ is, j < t.length := by
+        intro j hj
+        exact hb j (List.mem_cons_of_mem _ hj)
+      obtain ⟨hvr, he, hr⟩ := ih hb'
+      let r : List (No n) × ℕ := juntaIDsCanonica t is
+      have hi : i < r.1.length := lt_of_lt_of_le (hb i (by simp)) (extensao_length he)
+      have hp := internoE_propriedades r.1 hvr i r.2 hi hr
+      exact ⟨hp.1, extensao_trans he hp.2.1, hp.2.2⟩
+
+/-- A junção canônica lê a conjunção exata dos fatores, com combustível para toda a tabela final. -/
+theorem avaliaID_juntaIDsCanonica (t : List (No n)) (hv : ValidaID t) (is : List ℕ)
+    (hb : ∀ i ∈ is, i < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hf : ∀ i ∈ is, i + 1 < f) (hfl : (juntaIDsCanonica t is).1.length ≤ f) :
+    avaliaID (juntaIDsCanonica t is).1 x f (juntaIDsCanonica t is).2 =
+      some (is.all fun i => (avaliaID t x f i).getD false) := by
+  induction is with
+  | nil =>
+      have hpos0 : 0 < (juntaIDsCanonica t []).1.length := by
+        have h := internoNo_limite (No.verdadeiro (n := n)) t
+        change 0 < (internoNo No.verdadeiro t).1.length
+        omega
+      have hpos : 0 < f := lt_of_lt_of_le hpos0 hfl
+      cases f with
+      | zero => omega
+      | succ F => simp [juntaIDsCanonica, avaliaID, internoNo_getElem?]
+  | cons i is ih =>
+      have hb' : ∀ j ∈ is, j < t.length := by
+        intro j hj
+        exact hb j (List.mem_cons_of_mem _ hj)
+      let r : List (No n) × ℕ := juntaIDsCanonica t is
+      have hpr := juntaIDsCanonica_propriedades t hv is hb'
+      have hvr : ValidaID r.1 := hpr.1
+      have hi : i < r.1.length := lt_of_lt_of_le (hb i (by simp)) (extensao_length hpr.2.1)
+      let q : List (No n) × ℕ := internoE i r.2 r.1
+      have hpq := internoE_propriedades r.1 hvr i r.2 hi hpr.2.2
+      have hfl' : r.1.length ≤ f := le_trans (extensao_length hpq.2.1) hfl
+      have hrfTail : r.2 < f := lt_of_lt_of_le hpr.2.2 hfl'
+      have hiF : i < f := by have h := hf i (by simp); omega
+      have hrootF : q.2 < f := lt_of_lt_of_le hpq.2.2 hfl
+      have hE := avaliaID_internoE r.1 hvr i r.2 hi hpr.2.2 x f hiF hrfTail hrootF
+      have hi0 := avaliaID_extensao hpr.2.1 x hv f i (hb i (by simp)) hiF
+      have htail := ih hb' (fun j hj => hf j (List.mem_cons_of_mem _ hj)) hfl'
+      obtain ⟨vi, hvi⟩ := avaliaID_presente t x hv f i (hb i (by simp)) hiF
+      change avaliaID q.1 x f q.2 = _
+      rw [hE, hi0, htail, hvi]
+      simp [eOpcao, hvi]
+
+#print axioms TGLExt.ODAGDaEliminacao.juntaIDsCanonica_propriedades
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_juntaIDsCanonica
+
+/-- Eliminação topológica já usando a disjunção canônica por IDs. -/
+def eliminaIDMemoCanonica (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ) : List (No n) × ℕ :=
+  let a := restringeIDMemo t hv v false t i
+  let b := restringeIDMemo t hv v true a.1 i
+  internoOU a.2 b.2 b.1
+
+/-- A eliminação canônica preserva validade e todos os IDs antigos. -/
+theorem eliminaIDMemoCanonica_propriedades (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (hi : i < t.length) :
+    let r := eliminaIDMemoCanonica t hv v i
+    ValidaID r.1 ∧ Extensao t r.1 ∧ r.2 < r.1.length := by
+  let a := restringeIDMemo t hv v false t i
+  have ha := restringeIDMemo_propriedades t hv v false t hv i hi
+  let b := restringeIDMemo t hv v true a.1 i
+  have hb := restringeIDMemo_propriedades t hv v true a.1 ha.1 i hi
+  have hp := internoOU_propriedades b.1 hb.1 a.2 b.2
+    (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+  exact ⟨hp.1, extensao_trans ha.2.1 (extensao_trans hb.2.1 hp.2.1), hp.2.2⟩
+
+/-- A disjunção canônica das duas faces, com combustível explícito para ambas. -/
+theorem avaliaID_eliminaIDMemoCanonica (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (hi : i < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hif : i + 1 < f)
+    (haf : (restringeIDMemo t hv v false t i).2 < f)
+    (hbf : (restringeIDMemo t hv v true (restringeIDMemo t hv v false t i).1 i).2 < f)
+    (hrf : (eliminaIDMemoCanonica t hv v i).2 < f) :
+    avaliaID (eliminaIDMemoCanonica t hv v i).1 x f (eliminaIDMemoCanonica t hv v i).2 =
+      ouOpcao (avaliaID t (Function.update x v false) f i)
+        (avaliaID t (Function.update x v true) f i) := by
+  let a := restringeIDMemo t hv v false t i
+  have ha := restringeIDMemo_propriedades t hv v false t hv i hi
+  let b := restringeIDMemo t hv v true a.1 i
+  have hb := restringeIDMemo_propriedades t hv v true a.1 ha.1 i hi
+  have haf' : a.2 < f := by simpa [a] using haf
+  have hbf' : b.2 < f := by simpa [a, b] using hbf
+  have hOU := avaliaID_internoOU b.1 hb.1 a.2 b.2
+    (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2 x f haf' hbf' hrf
+  have hleft0 := avaliaID_extensao hb.2.1 x ha.1 f a.2 ha.2.2 haf'
+  have hleft1 := avaliaID_restringeIDMemo t hv v false t hv i hi x f (by omega) haf'
+  have hright1 := avaliaID_restringeIDMemo t hv v true a.1 ha.1 i hi x f (by omega) hbf'
+  change avaliaID (internoOU a.2 b.2 b.1).1 x f (internoOU a.2 b.2 b.1).2 = _
+  rw [hOU, hleft0, hleft1, hright1]
+
+/-- O existencial canônico, com as mesmas margens explícitas. -/
+theorem avaliaID_eliminaIDMemoCanonica_existe (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (hi : i < t.length) (x : Fin n → Bool) (f : ℕ)
+    (hif : i + 1 < f)
+    (haf : (restringeIDMemo t hv v false t i).2 < f)
+    (hbf : (restringeIDMemo t hv v true (restringeIDMemo t hv v false t i).1 i).2 < f)
+    (hrf : (eliminaIDMemoCanonica t hv v i).2 < f) :
+    avaliaID (eliminaIDMemoCanonica t hv v i).1 x f (eliminaIDMemoCanonica t hv v i).2 = some true ↔
+      ∃ b, avaliaID t (Function.update x v b) f i = some true := by
+  obtain ⟨v0, h0⟩ := avaliaID_presente t (Function.update x v false) hv f i (by omega) (by omega)
+  obtain ⟨v1, h1⟩ := avaliaID_presente t (Function.update x v true) hv f i (by omega) (by omega)
+  rw [avaliaID_eliminaIDMemoCanonica t hv v i hi x f hif haf hbf hrf]
+  simp [ouOpcao, h0, h1]
+
+/-- Forma canônica: basta o ID antigo ser válido; a tabela final fornece todos os combustíveis. -/
+theorem avaliaID_eliminaIDMemoCanonica_canonico (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ)
+    (hi : i < t.length) (x : Fin n → Bool) :
+    avaliaID (eliminaIDMemoCanonica t hv v i).1 x ((eliminaIDMemoCanonica t hv v i).1.length + 1)
+      (eliminaIDMemoCanonica t hv v i).2 = some true ↔
+      ∃ b, avaliaID t (Function.update x v b) ((eliminaIDMemoCanonica t hv v i).1.length + 1) i = some true := by
+  let a := restringeIDMemo t hv v false t i
+  have ha := restringeIDMemo_propriedades t hv v false t hv i hi
+  let b := restringeIDMemo t hv v true a.1 i
+  have hb := restringeIDMemo_propriedades t hv v true a.1 ha.1 i hi
+  have hr := eliminaIDMemoCanonica_propriedades t hv v i hi
+  have hp := internoOU_propriedades b.1 hb.1 a.2 b.2
+    (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+  have hextB : Extensao b.1 (eliminaIDMemoCanonica t hv v i).1 := by
+    simpa [eliminaIDMemoCanonica, a, b] using hp.2.1
+  have hextA : Extensao a.1 (eliminaIDMemoCanonica t hv v i).1 := extensao_trans hb.2.1 hextB
+  have haRoot : a.2 < a.1.length := ha.2.2
+  have hbRoot : b.2 < b.1.length := hb.2.2
+  have haf : a.2 < (eliminaIDMemoCanonica t hv v i).1.length + 1 := by
+    have hlen := extensao_length hextA
+    omega
+  have hbf : b.2 < (eliminaIDMemoCanonica t hv v i).1.length + 1 := by
+    have hlen := extensao_length hextB
+    omega
+  apply avaliaID_eliminaIDMemoCanonica_existe t hv v i hi x _ (by
+    have hlen := extensao_length hr.2.1
+    omega) (by simpa [a] using haf) (by simpa [a, b] using hbf) (by omega)
+
+#print axioms TGLExt.ODAGDaEliminacao.eliminaIDMemoCanonica_propriedades
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica_existe
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica_canonico
+
+/-- Passo completo com suporte compartilhado, junção canônica e eliminação canônica. -/
+def passoVariavelCanonico (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) : EstadoPendente n :=
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDsCanonica s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp : ValidaID j.1 ∧ Extensao s.tabela j.1 ∧ j.2 < j.1.length := by
+    simpa [j] using juntaIDsCanonica_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  let e : List (No n) × ℕ := eliminaIDMemoCanonica j.1 hjp.1 v j.2
+  have hep : ValidaID e.1 ∧ Extensao j.1 e.1 ∧ e.2 < e.1.length := by
+    simpa [e] using eliminaIDMemoCanonica_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  { tabela := e.1
+    raizes := foraComSuporte suporte s.raizes ++ [e.2]
+    hb := by
+      intro i hi
+      rcases List.mem_append.mp hi with hi | hi
+      · have hi' : i ∈ foraComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+        rw [foraComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+        have hir := (mem_foraDaVariavel.mp hi').1
+        exact lt_of_lt_of_le (s.hb i hir)
+          (extensao_length (extensao_trans hjp.2.1 hep.2.1))
+      · have hie : i = e.2 := by simpa using hi
+        subst i
+        exact hep.2.2 }
+
+/-- O passo canônico preserva a validade global. -/
+theorem passoVariavelCanonico_validaID (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    ValidaID (passoVariavelCanonico s hv v).tabela := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDsCanonica s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp := juntaIDsCanonica_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  have hep := eliminaIDMemoCanonica_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  simpa [passoVariavelCanonico, suporte, j] using hep.1
+
+/-- O passo canônico nunca diminui a tabela. -/
+theorem passoVariavelCanonico_tamanho (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    s.tabela.length ≤ (passoVariavelCanonico s hv v).tabela.length := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDsCanonica s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp := juntaIDsCanonica_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  have hep := eliminaIDMemoCanonica_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  have he : Extensao s.tabela (eliminaIDMemoCanonica j.1 hjp.1 v j.2).1 :=
+    extensao_trans hjp.2.1 hep.2.1
+  simpa [passoVariavelCanonico, suporte, j] using extensao_length he
+
+/-- O passo canônico realiza exatamente a eliminação existencial da variável. -/
+theorem leituraPendente_passoVariavelCanonico (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (v : Fin n) (x : Fin n → Bool) :
+    leituraPendente (passoVariavelCanonico s hv v) x = true ↔
+      ∃ b, leituraPendente s (Function.update x v b) = true := by
+  let suporte : List Bool := suporteTabela s.tabela v
+  let j : List (No n) × ℕ := juntaIDsCanonica s.tabela (dentroComSuporte suporte s.raizes)
+  have hd : ∀ i ∈ dentroComSuporte suporte s.raizes, i < s.tabela.length := by
+    intro i hi
+    have hi' : i ∈ dentroComSuporte (suporteTabela s.tabela v) s.raizes := by simpa [suporte] using hi
+    rw [dentroComSuporte_e s.tabela hv v s.raizes s.hb] at hi'
+    exact s.hb i (mem_dentroDaVariavel.mp hi').1
+  have hjp : ValidaID j.1 ∧ Extensao s.tabela j.1 ∧ j.2 < j.1.length := by
+    simpa [j] using juntaIDsCanonica_propriedades s.tabela hv (dentroComSuporte suporte s.raizes) hd
+  let e : List (No n) × ℕ := eliminaIDMemoCanonica j.1 hjp.1 v j.2
+  have hep : ValidaID e.1 ∧ Extensao j.1 e.1 ∧ e.2 < e.1.length := by
+    simpa [e] using eliminaIDMemoCanonica_propriedades j.1 hjp.1 v j.2 hjp.2.2
+  have hext : Extensao s.tabela e.1 := extensao_trans hjp.2.1 hep.2.1
+  have hfora_eq : foraComSuporte suporte s.raizes = foraDaVariavel s.tabela v s.raizes := by
+    simpa [suporte] using foraComSuporte_e s.tabela hv v s.raizes s.hb
+  have hdentro_eq : dentroComSuporte suporte s.raizes = dentroDaVariavel s.tabela v s.raizes := by
+    simpa [suporte] using dentroComSuporte_e s.tabela hv v s.raizes s.hb
+  let f : ℕ := (passoVariavelCanonico s hv v).tabela.length + 1
+  have hfe : f = e.1.length + 1 := rfl
+  have hf : ∀ i ∈ s.raizes, i + 1 < f := by
+    intro i hi
+    have hi0 := s.hb i hi
+    have hlen := extensao_length hext
+    omega
+  have hfl : j.1.length ≤ f := by
+    have hlen := extensao_length hep.2.1
+    omega
+  change avaliaRaizesCom f e.1 x (foraComSuporte suporte s.raizes ++ [e.2]) = true ↔
+    ∃ b, avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true
+  have hfora_ext : avaliaRaizesCom f e.1 x (foraComSuporte suporte s.raizes) =
+      avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) := by
+    unfold avaliaRaizesCom
+    apply all_eq_of_pointwise
+    intro i hi
+    have hi' : i ∈ foraDaVariavel s.tabela v s.raizes := by rwa [← hfora_eq]
+    have hir := (mem_foraDaVariavel.mp hi').1
+    have hfi := hf i hir
+    rw [avaliaID_extensao hext x hv f i (s.hb i hir) (by omega)]
+  have hfora_update (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) (foraComSuporte suporte s.raizes) =
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) := by
+    rw [hfora_eq]
+    exact avaliaRaizesCom_fora_update s.tabela hv v s.raizes s.hb x b f (fun i hi => by have h := hf i hi; omega)
+  have hjunta (b : Bool) :
+      avaliaID j.1 (Function.update x v b) f j.2 =
+        some (avaliaRaizesCom f s.tabela (Function.update x v b) (dentroComSuporte suporte s.raizes)) := by
+    have hj := avaliaID_juntaIDsCanonica s.tabela hv (dentroComSuporte suporte s.raizes) hd
+      (Function.update x v b) f (fun i hi => by
+        have hi' : i ∈ dentroDaVariavel s.tabela v s.raizes := by rwa [← hdentro_eq]
+        exact hf i (mem_dentroDaVariavel.mp hi').1) hfl
+    simpa only [avaliaRaizesCom, j] using hj
+  have hetrue : avaliaID e.1 x f e.2 = some true ↔
+      ∃ b, avaliaRaizesCom f s.tabela (Function.update x v b)
+        (dentroComSuporte suporte s.raizes) = true := by
+    have he := avaliaID_eliminaIDMemoCanonica_canonico j.1 hjp.1 v j.2 hjp.2.2 x
+    have he' : avaliaID e.1 x f e.2 = some true ↔
+        ∃ b, avaliaID j.1 (Function.update x v b) f j.2 = some true := by
+      simpa [e, f, passoVariavelCanonico, suporte, j] using he
+    rw [he']
+    simp_rw [hjunta]
+    simp
+  have hstable (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes =
+        avaliaRaizesCom (s.tabela.length + 1) s.tabela (Function.update x v b) s.raizes := by
+    exact avaliaLista_estavel s.tabela hv (Function.update x v b) f (s.tabela.length + 1)
+      s.raizes (fun i hi => by have h := hf i hi; omega) (fun i hi => by have h := s.hb i hi; omega)
+  have hpart (b : Bool) :
+      avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes = true ↔
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) = true ∧
+          avaliaRaizesCom f s.tabela (Function.update x v b)
+            (dentroComSuporte suporte s.raizes) = true := by
+    rw [hfora_eq, hdentro_eq, avaliaRaizesCom_particao,
+      avaliaRaizesCom_fora_update s.tabela hv v s.raizes s.hb x b f
+        (fun i hi => by have h := hf i hi; omega)]
+  have horig (b : Bool) :
+      avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true ↔
+        avaliaRaizesCom f s.tabela (Function.update x v b) s.raizes = true := by
+    unfold avaliaPendente
+    rw [← hstable b]
+  have hfinal (b : Bool) :
+      avaliaPendente (s.tabela.length + 1) s (Function.update x v b) = true ↔
+        avaliaRaizesCom f s.tabela x (foraComSuporte suporte s.raizes) = true ∧
+          avaliaRaizesCom f s.tabela (Function.update x v b)
+            (dentroComSuporte suporte s.raizes) = true :=
+    (horig b).trans (hpart b)
+  rw [avaliaRaizesCom_append_eq_true, avaliaRaizesCom_singleton_eq_true, hfora_ext, hetrue]
+  simp_rw [hfinal]
+  constructor
+  · rintro ⟨ha, b, hb⟩
+    exact ⟨b, ha, hb⟩
+  · rintro ⟨b, ha, hb⟩
+    exact ⟨ha, b, hb⟩
+
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_validaID
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_tamanho
+#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelCanonico
+
+/-- Passo canônico no estado que transporta validade. -/
+def passoValidoCanonico (s : EstadoValido n) (v : Fin n) : EstadoValido n where
+  estado := passoVariavelCanonico s.estado s.valida v
+  valida := passoVariavelCanonico_validaID s.estado s.valida v
+
+@[simp] theorem passoValidoCanonico_estado (s : EstadoValido n) (v : Fin n) :
+    (passoValidoCanonico s v).estado = passoVariavelCanonico s.estado s.valida v := rfl
+
+/-- Iteração inteiramente canônica por suporte. -/
+def iteraSuporteCanonico : List (Fin n) → EstadoValido n → EstadoValido n
+  | [], s => s
+  | v :: vs, s => iteraSuporteCanonico vs (passoValidoCanonico s v)
+
+/-- A iteração canônica abre exatamente as variáveis da lista. -/
+theorem leitura_iteraSuporteCanonico (vs : List (Fin n)) (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteCanonico vs s).estado x = true ↔
+      ∃ y, concordaFora vs x y ∧ leituraPendente s.estado y = true := by
+  induction vs generalizing s x with
+  | nil =>
+      simp only [iteraSuporteCanonico]
+      constructor
+      · intro h
+        exact ⟨x, by simp [concordaFora], h⟩
+      · rintro ⟨y, h, hy⟩
+        have hyx : y = x := funext fun i => h i (by simp)
+        rwa [hyx] at hy
+  | cons i is ih =>
+      simp only [iteraSuporteCanonico]
+      rw [ih]
+      simp only [passoValidoCanonico_estado]
+      simp_rw [leituraPendente_passoVariavelCanonico]
+      constructor
+      · rintro ⟨y, hy, b, hb⟩
+        refine ⟨Function.update y i b, ?_, hb⟩
+        intro j hj
+        simp only [List.mem_cons, not_or] at hj
+        rw [Function.update_of_ne hj.1]
+        exact hy j hj.2
+      · rintro ⟨z, hz, hzav⟩
+        let y := Function.update z i (x i)
+        have hy : concordaFora is x y := by
+          intro j hj
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · have hz' : z j = x j := by
+              apply hz j
+              simp [hji, hj]
+            simp [y, hji, hz']
+        refine ⟨y, hy, z i, ?_⟩
+        have hyz : Function.update y i (z i) = z := by
+          funext j
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · simp [y, hji]
+        rw [hyz]
+        exact hzav
+
+/-- Depois de todas as variáveis, a leitura canônica não depende da palavra inicial. -/
+theorem leitura_iteraSuporteCanonico_todas (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteCanonico (List.finRange n) s).estado x = true ↔
+      ∃ y, leituraPendente s.estado y = true := by
+  rw [leitura_iteraSuporteCanonico]
+  constructor
+  · rintro ⟨y, _, hy⟩
+    exact ⟨y, hy⟩
+  · rintro ⟨y, hy⟩
+    refine ⟨y, ?_, hy⟩
+    intro i hi
+    simp at hi
+
+/-- Decisor SAT com suporte, junção e eliminação canônicos. -/
+def decideSuporteCanonico (f : CNF n) : Bool :=
+  leituraPendente (iteraSuporteCanonico (List.finRange n) (inicialSuporte f)).estado (fun _ => false)
+
+/-- O decisor canônico é exatamente SAT. -/
+theorem decideSuporteCanonico_e_sat (f : CNF n) : decideSuporteCanonico f = true ↔ SAT f := by
+  unfold decideSuporteCanonico
+  rw [leitura_iteraSuporteCanonico_todas]
+  constructor
+  · rintro ⟨y, hy⟩
+    exact (dagFormula_sat f).mp ⟨y, (leitura_inicialSuporte f y).mp hy⟩
+  · intro h
+    obtain ⟨y, hy⟩ := (dagFormula_sat f).mpr h
+    exact ⟨y, (leitura_inicialSuporte f y).mpr hy⟩
+
+/-- O decisor canônico tem o mesmo bit que o decisor original. -/
+theorem decideSuporteCanonico_e (f : CNF n) : decideSuporteCanonico f = decideSuporte f := by
+  apply Bool.eq_iff_iff.mpr
+  exact (decideSuporteCanonico_e_sat f).trans (decideSuporte_e_sat f).symm
+
+/-- Na entrada crua da fronteira, o decisor canônico é `decideSAT`. -/
+theorem decideSuporteCanonico_paraCNF (f : FormulaCrua) :
+    decideSuporteCanonico (paraCNF f) = decideSAT f := by
+  rw [decideSuporteCanonico_e]
+  exact decideSuporte_paraCNF f
+
+#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteCanonico
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_e_sat
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_e
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_paraCNF
+
+/-- Ordem estrita local: cada cabeça é menor que todos os elementos da cauda. -/
+def Crescente : List ℕ → Prop
+  | [] => True
+  | a :: as => (∀ b ∈ as, a < b) ∧ Crescente as
+
+/-- IDs de zero até `k`, já em ordem crescente. -/
+def idsAte : ℕ → List ℕ
+  | 0 => []
+  | k + 1 => idsAte k ++ [k]
+
+@[simp] theorem idsAte_mem (i k : ℕ) : i ∈ idsAte k ↔ i < k := by
+  induction k with
+  | zero => simp [idsAte]
+  | succ k ih =>
+      simp only [idsAte, List.mem_append, List.mem_singleton, ih]
+      omega
+
+/-- Crescente é preservada ao acrescentar um maior que todos. -/
+theorem crescente_concat (l : List ℕ) (k : ℕ) (hc : Crescente l) (hk : ∀ i ∈ l, i < k) :
+    Crescente (l ++ [k]) := by
+  induction l with
+  | nil => simp [Crescente]
+  | cons a as ih =>
+      simp only [List.cons_append, Crescente]
+      refine ⟨?_, ?_⟩
+      · intro b hb
+        rcases List.mem_append.mp hb with hb | hb
+        · exact hc.1 b hb
+        · have hbk : b = k := by simpa using hb
+          subst b
+          exact hk a (by simp)
+      · apply ih hc.2
+        intro i hi
+        exact hk i (by simp [hi])
+
+/-- Os IDs produzidos por `idsAte` são estritamente crescentes. -/
+theorem crescente_idsAte (k : ℕ) : Crescente (idsAte k) := by
+  induction k with
+  | zero => trivial
+  | succ k ih =>
+      exact crescente_concat (idsAte k) k ih (fun i hi => idsAte_mem i k |>.mp hi)
+
+/-- Filtrar preserva a ordem estrita. -/
+theorem crescente_filter (p : ℕ → Bool) : ∀ (l : List ℕ), Crescente l → Crescente (l.filter p)
+  | [], _ => trivial
+  | a :: as, h => by
+      by_cases hp : p a = true
+      · simp only [List.filter, hp, Crescente]
+        exact ⟨fun b hb => h.1 b (List.mem_filter.mp hb).1, crescente_filter p as h.2⟩
+      · simp only [List.filter, hp]
+        exact crescente_filter p as h.2
+
+/-- Uma lista estritamente crescente não tem duplicatas. -/
+theorem crescente_nodup : ∀ (l : List ℕ), Crescente l → l.Nodup
+  | [], _ => List.nodup_nil
+  | a :: as, h => by
+      apply List.nodup_cons.mpr
+      exact ⟨fun ha => Nat.lt_irrefl a (h.1 a ha), crescente_nodup as h.2⟩
+
+/-- Numa lista crescente, a ordem dos IDs coincide com a ordem das posições. -/
+theorem indiceNat_lt_of_crescente (l : List ℕ) (hc : Crescente l) {a b : ℕ}
+    (ha : a ∈ l) (hb : b ∈ l) (hab : a < b) : indiceNat a l < indiceNat b l := by
+  induction l with
+  | nil => simp at ha
+  | cons x xs ih =>
+      by_cases hxa : x = a
+      · subst x
+        have hbx : a ≠ b := ne_of_lt hab
+        simp [indiceNat, hbx]
+      · have ha' : a ∈ xs := by
+          rcases List.mem_cons.mp ha with h | h
+          · exact (hxa h.symm).elim
+          · exact h
+        by_cases hxb : x = b
+        · subst x
+          have hlt : b < a := hc.1 a ha'
+          omega
+        · have hb' : b ∈ xs := by
+            rcases List.mem_cons.mp hb with h | h
+            · exact (hxb h.symm).elim
+            · exact h
+          simp only [indiceNat, hxa, hxb, if_false]
+          have hrec := ih hc.2 ha' hb'
+          omega
+
+/-- Os IDs vivos em ordem estrita da tabela original. -/
+def ordenaVivos (vivos : List ℕ) (origem : List (No n)) : List ℕ :=
+  (idsAte origem.length).filter (fun i => decide (i ∈ vivos))
+
+/-- A ordenação filtra exatamente os vivos dentro do domínio da tabela. -/
+@[simp] theorem mem_ordenaVivos (vivos : List ℕ) (origem : List (No n)) (i : ℕ) :
+    i ∈ ordenaVivos vivos origem ↔ i < origem.length ∧ i ∈ vivos := by
+  simp [ordenaVivos]
+
+/-- Os vivos ordenados são estritamente crescentes. -/
+theorem crescente_ordenaVivos (vivos : List ℕ) (origem : List (No n)) :
+    Crescente (ordenaVivos vivos origem) := by
+  exact crescente_filter _ _ (crescente_idsAte _)
+
+/-- Os vivos ordenados não têm duplicatas. -/
+theorem ordenaVivos_nodup (vivos : List ℕ) (origem : List (No n)) :
+    (ordenaVivos vivos origem).Nodup :=
+  crescente_nodup _ (crescente_ordenaVivos vivos origem)
+
+#print axioms TGLExt.ODAGDaEliminacao.indiceNat_lt_of_crescente
+#print axioms TGLExt.ODAGDaEliminacao.crescente_ordenaVivos
+#print axioms TGLExt.ODAGDaEliminacao.ordenaVivos_nodup
+
+/-- Numa lista sem duplicatas, a posição recuperada por `getElem?` é `indiceNat`. -/
+theorem indiceNat_eq_getElem (l : List ℕ) (hn : l.Nodup) {i p : ℕ}
+    (hp : l[p]? = some i) : indiceNat i l = p := by
+  induction l generalizing p with
+  | nil => simp at hp
+  | cons a as ih =>
+      by_cases hai : a = i
+      · subst a
+        cases p with
+        | zero => simp [indiceNat]
+        | succ p =>
+            have hm : i ∈ as := by
+              apply List.mem_of_getElem?
+              simpa using hp
+            have hnot : i ∉ as := (List.nodup_cons.mp hn).1
+            exact (hnot hm).elim
+      · cases p with
+        | zero =>
+            have h : a = i := Option.some.inj hp
+            exact (hai h).elim
+        | succ p =>
+            simp only [indiceNat, hai, if_false]
+            have hp' : as[p]? = some i := by simpa using hp
+            have hrec := ih (List.nodup_cons.mp hn).2 hp'
+            omega
+
+/-- Compactação dos vivos em ordem estrita dos seus IDs originais. -/
+def compactacaoOrdenada (vivos : List ℕ) (origem : List (No n)) : List (No n) :=
+  compactacaoDosVivos (ordenaVivos vivos origem) origem
+
+/-- A compactação ordenada produz uma tabela válida por IDs. -/
+theorem compactacaoOrdenada_validaID (origem : List (No n)) (hv : ValidaID origem)
+    (vivos : List ℕ) (_hb : ∀ i ∈ vivos, i < origem.length) (hf : Fechado vivos origem) :
+    ValidaID (compactacaoOrdenada vivos origem) := by
+  let ord := ordenaVivos vivos origem
+  have hnod : ord.Nodup := ordenaVivos_nodup vivos origem
+  have hcre : Crescente ord := crescente_ordenaVivos vivos origem
+  intro p no hp
+  change (compactacaoDosVivos ord origem)[p]? = some no at hp
+  have hp0 : p < (compactacaoDosVivos ord origem).length := by
+    by_contra hn
+    have hn0 := List.getElem?_eq_none (show (compactacaoDosVivos ord origem).length ≤ p by omega)
+    rw [hn0] at hp
+    cases hp
+  have hpLen : p < ord.length := by
+    rw [compactacaoDosVivos_tamanho] at hp0
+    exact hp0
+  rw [compactacaoDosVivos, List.getElem?_map] at hp
+  cases hpi : ord[p]? with
+  | none => simp [hpi] at hp
+  | some i =>
+      have hno : mapeiaNo (fun j => indiceNat j ord) (leituraNo origem i) = no := by
+        simpa [hpi] using hp
+      subst no
+      have himem : i ∈ ord := List.mem_of_getElem? hpi
+      have hiM := mem_ordenaVivos vivos origem i |>.mp himem
+      have hget : origem[i]? = some (leituraNo origem i) := by
+        unfold leituraNo
+        rw [List.getElem?_eq_getElem hiM.1]
+        rfl
+      have hvNo : filhosID (leituraNo origem i) i := hv i _ hget
+      have hpos : indiceNat i ord = p := indiceNat_eq_getElem ord hnod hpi
+      rw [← hpos]
+      cases hno0 : leituraNo origem i with
+      | falso => trivial
+      | verdadeiro => trivial
+      | letra l => trivial
+      | e a b =>
+          have hfech := hf i (No.e a b) hiM.2 (by simpa [hno0] using hget)
+          have hab : a < i ∧ b < i := by simpa [hno0, filhosID] using hvNo
+          have haOrd : a ∈ ord := mem_ordenaVivos vivos origem a |>.mpr ⟨by omega, hfech.1⟩
+          have hbOrd : b ∈ ord := mem_ordenaVivos vivos origem b |>.mpr ⟨by omega, hfech.2⟩
+          exact ⟨indiceNat_lt_of_crescente ord hcre haOrd himem hab.1,
+            indiceNat_lt_of_crescente ord hcre hbOrd himem hab.2⟩
+      | ou a b =>
+          have hfech := hf i (No.ou a b) hiM.2 (by simpa [hno0] using hget)
+          have hab : a < i ∧ b < i := by simpa [hno0, filhosID] using hvNo
+          have haOrd : a ∈ ord := mem_ordenaVivos vivos origem a |>.mpr ⟨by omega, hfech.1⟩
+          have hbOrd : b ∈ ord := mem_ordenaVivos vivos origem b |>.mpr ⟨by omega, hfech.2⟩
+          exact ⟨indiceNat_lt_of_crescente ord hcre haOrd himem hab.1,
+            indiceNat_lt_of_crescente ord hcre hbOrd himem hab.2⟩
+
+#print axioms TGLExt.ODAGDaEliminacao.indiceNat_eq_getElem
+#print axioms TGLExt.ODAGDaEliminacao.compactacaoOrdenada_validaID
+
+/-- O fechamento original também fecha a lista ordenada dos vivos. -/
+theorem fechado_ordenaVivos (origem : List (No n)) (hv : ValidaID origem)
+    (vivos : List ℕ) (hf : Fechado vivos origem) : Fechado (ordenaVivos vivos origem) origem := by
+  intro i no hi hget
+  have hiM := mem_ordenaVivos vivos origem i |>.mp hi
+  cases no with
+  | falso => trivial
+  | verdadeiro => trivial
+  | letra l => trivial
+  | e a b =>
+      have hc := hf i (No.e a b) hiM.2 hget
+      have hvNo : filhosID (No.e a b) i := hv i _ hget
+      have hab : a < i ∧ b < i := hvNo
+      exact ⟨mem_ordenaVivos vivos origem a |>.mpr ⟨by omega, hc.1⟩,
+        mem_ordenaVivos vivos origem b |>.mpr ⟨by omega, hc.2⟩⟩
+  | ou a b =>
+      have hc := hf i (No.ou a b) hiM.2 hget
+      have hvNo : filhosID (No.ou a b) i := hv i _ hget
+      have hab : a < i ∧ b < i := hvNo
+      exact ⟨mem_ordenaVivos vivos origem a |>.mpr ⟨by omega, hc.1⟩,
+        mem_ordenaVivos vivos origem b |>.mpr ⟨by omega, hc.2⟩⟩
+
+/-- A compactação ordenada preserva a leitura de todo ID vivo. -/
+theorem avaliaID_compactacaoOrdenada {origem : List (No n)} {vivos : List ℕ}
+    (hv : ValidaID origem) (hf : Fechado vivos origem) (x : Fin n → Bool)
+    (f i : ℕ) (hi : i < origem.length) (hivi : i ∈ vivos) (hcomb : i < f) :
+    avaliaID (compactacaoOrdenada vivos origem) x f (indiceNat i (ordenaVivos vivos origem)) =
+      avaliaID origem x f i := by
+  exact avaliaID_compactacaoDosVivos (origem := origem) (vivos := ordenaVivos vivos origem)
+    (fechado_ordenaVivos origem hv vivos hf) x hv f i hi
+    (mem_ordenaVivos vivos origem i |>.mpr ⟨hi, hivi⟩) hcomb
+
+/-- A compactação ordenada nunca excede a tabela original. -/
+theorem compactacaoOrdenada_nao_aumenta (vivos : List ℕ) (origem : List (No n)) :
+    (compactacaoOrdenada vivos origem).length ≤ origem.length := by
+  rw [compactacaoOrdenada, compactacaoDosVivos_tamanho]
+  exact lista_ids_tamanho_limitado _ origem.length (ordenaVivos_nodup vivos origem)
+    (fun i hi => (mem_ordenaVivos vivos origem i |>.mp hi).1)
+
+/-- As raízes reindexadas pela coleta ordenada são válidas na tabela compactada. -/
+theorem raizesCompactadasOrdenadas_validas (origem : List (No n)) (hv : ValidaID origem)
+    (raizes : List ℕ) (hb : ∀ i ∈ raizes, i < origem.length) :
+    let vivos := coletaDasRaizes origem hv raizes hb
+    ∀ j ∈ raizes.map (fun i => indiceNat i (ordenaVivos vivos origem)),
+      j < (compactacaoOrdenada vivos origem).length := by
+  intro vivos j hj
+  obtain ⟨i, hi, rfl⟩ := List.mem_map.mp hj
+  have hp := coletaDasRaizes_propriedades origem hv raizes hb
+  have hiV : i ∈ vivos := hp.2.2.2 i hi
+  have hiOrd : i ∈ ordenaVivos vivos origem := mem_ordenaVivos vivos origem i |>.mpr ⟨hb i hi, hiV⟩
+  have hpos := indiceNat_limite i (ordenaVivos vivos origem) hiOrd
+  simpa [compactacaoOrdenada, compactacaoDosVivos_tamanho] using hpos
+
+/-- Estado pendente compactado, com validade global agora provada. -/
+def compactaPendenteOrdenado (s : EstadoPendente n) (hv : ValidaID s.tabela) : EstadoPendente n :=
+  let vivos := coletaDasRaizes s.tabela hv s.raizes s.hb
+  { tabela := compactacaoOrdenada vivos s.tabela
+    raizes := s.raizes.map fun i => indiceNat i (ordenaVivos vivos s.tabela)
+    hb := raizesCompactadasOrdenadas_validas s.tabela hv s.raizes s.hb }
+
+/-- A compactação do estado preserva validade global. -/
+theorem compactaPendenteOrdenado_validaID (s : EstadoPendente n) (hv : ValidaID s.tabela) :
+    ValidaID (compactaPendenteOrdenado s hv).tabela := by
+  let vivos := coletaDasRaizes s.tabela hv s.raizes s.hb
+  have hp := coletaDasRaizes_propriedades s.tabela hv s.raizes s.hb
+  exact compactacaoOrdenada_validaID s.tabela hv vivos hp.2.1 hp.2.2.1
+
+/-- A leitura conjunta é preservada pela compactação ordenada das raízes. -/
+theorem avaliaPendente_compactaOrdenado (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (x : Fin n → Bool) (f : ℕ) (hf : ∀ i ∈ s.raizes, i < f) :
+    avaliaPendente f (compactaPendenteOrdenado s hv) x = avaliaPendente f s x := by
+  let vivos := coletaDasRaizes s.tabela hv s.raizes s.hb
+  have hp := coletaDasRaizes_propriedades s.tabela hv s.raizes s.hb
+  unfold avaliaPendente avaliaRaizesCom
+  change ((s.raizes.map fun i => indiceNat i (ordenaVivos vivos s.tabela)).all fun j =>
+    (avaliaID (compactacaoOrdenada vivos s.tabela) x f j).getD false) = _
+  rw [List.all_map]
+  apply all_eq_of_pointwise
+  intro i hi
+  simp only [Function.comp_def]
+  rw [avaliaID_compactacaoOrdenada hv hp.2.2.1 x f i (s.hb i hi) (hp.2.2.2 i hi) (hf i hi)]
+
+#print axioms TGLExt.ODAGDaEliminacao.fechado_ordenaVivos
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_compactacaoOrdenada
+#print axioms TGLExt.ODAGDaEliminacao.compactacaoOrdenada_nao_aumenta
+#print axioms TGLExt.ODAGDaEliminacao.compactaPendenteOrdenado_validaID
+#print axioms TGLExt.ODAGDaEliminacao.avaliaPendente_compactaOrdenado
+
+/-- A compactação do estado nunca aumenta a tabela. -/
+theorem compactaPendenteOrdenado_nao_aumenta (s : EstadoPendente n) (hv : ValidaID s.tabela) :
+    (compactaPendenteOrdenado s hv).tabela.length ≤ s.tabela.length := by
+  exact compactacaoOrdenada_nao_aumenta _ _
+
+/-- Passo canônico seguido de coleta, ordenação e compactação dos nós vivos. -/
+def passoVariavelCanonicoCompactado (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    EstadoPendente n :=
+  compactaPendenteOrdenado (passoVariavelCanonico s hv v) (passoVariavelCanonico_validaID s hv v)
+
+/-- O passo compactado preserva validade global. -/
+theorem passoVariavelCanonicoCompactado_validaID (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (v : Fin n) : ValidaID (passoVariavelCanonicoCompactado s hv v).tabela := by
+  exact compactaPendenteOrdenado_validaID _ _
+
+/-- A compactação depois do passo preserva exatamente a leitura existencial. -/
+theorem leituraPendente_passoVariavelCanonicoCompactado (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (v : Fin n) (x : Fin n → Bool) :
+    leituraPendente (passoVariavelCanonicoCompactado s hv v) x = true ↔
+      ∃ b, leituraPendente s (Function.update x v b) = true := by
+  let u := passoVariavelCanonico s hv v
+  have hu : ValidaID u.tabela := passoVariavelCanonico_validaID s hv v
+  let c := compactaPendenteOrdenado u hu
+  have hc : ValidaID c.tabela := compactaPendenteOrdenado_validaID u hu
+  have hlen : c.tabela.length ≤ u.tabela.length := compactaPendenteOrdenado_nao_aumenta u hu
+  have hstable : avaliaPendente (c.tabela.length + 1) c x =
+      avaliaPendente (u.tabela.length + 1) c x := by
+    exact avaliaLista_estavel c.tabela hc x (c.tabela.length + 1) (u.tabela.length + 1)
+      c.raizes (fun i hi => by have h := c.hb i hi; omega) (fun i hi => by have h := c.hb i hi; omega)
+  have hcompact : avaliaPendente (u.tabela.length + 1) c x = avaliaPendente (u.tabela.length + 1) u x := by
+    exact avaliaPendente_compactaOrdenado u hu x (u.tabela.length + 1) (fun i hi => by have h := u.hb i hi; omega)
+  change avaliaPendente (c.tabela.length + 1) c x = true ↔ _
+  rw [hstable, hcompact]
+  exact leituraPendente_passoVariavelCanonico s hv v x
+
+#print axioms TGLExt.ODAGDaEliminacao.compactaPendenteOrdenado_nao_aumenta
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonicoCompactado_validaID
+#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelCanonicoCompactado
+
+/-- Passo compactado no estado que transporta validade. -/
+def passoValidoCompactado (s : EstadoValido n) (v : Fin n) : EstadoValido n where
+  estado := passoVariavelCanonicoCompactado s.estado s.valida v
+  valida := passoVariavelCanonicoCompactado_validaID s.estado s.valida v
+
+@[simp] theorem passoValidoCompactado_estado (s : EstadoValido n) (v : Fin n) :
+    (passoValidoCompactado s v).estado = passoVariavelCanonicoCompactado s.estado s.valida v := rfl
+
+/-- Iteração canônica com compactação após cada variável. -/
+def iteraSuporteCompactado : List (Fin n) → EstadoValido n → EstadoValido n
+  | [], s => s
+  | v :: vs, s => iteraSuporteCompactado vs (passoValidoCompactado s v)
+
+/-- A iteração compactada abre exatamente as variáveis da lista. -/
+theorem leitura_iteraSuporteCompactado (vs : List (Fin n)) (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteCompactado vs s).estado x = true ↔
+      ∃ y, concordaFora vs x y ∧ leituraPendente s.estado y = true := by
+  induction vs generalizing s x with
+  | nil =>
+      simp only [iteraSuporteCompactado]
+      constructor
+      · intro h
+        exact ⟨x, by simp [concordaFora], h⟩
+      · rintro ⟨y, h, hy⟩
+        have hyx : y = x := funext fun i => h i (by simp)
+        rwa [hyx] at hy
+  | cons i is ih =>
+      simp only [iteraSuporteCompactado]
+      rw [ih]
+      simp only [passoValidoCompactado_estado]
+      simp_rw [leituraPendente_passoVariavelCanonicoCompactado]
+      constructor
+      · rintro ⟨y, hy, b, hb⟩
+        refine ⟨Function.update y i b, ?_, hb⟩
+        intro j hj
+        simp only [List.mem_cons, not_or] at hj
+        rw [Function.update_of_ne hj.1]
+        exact hy j hj.2
+      · rintro ⟨z, hz, hzav⟩
+        let y := Function.update z i (x i)
+        have hy : concordaFora is x y := by
+          intro j hj
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · have hz' : z j = x j := by
+              apply hz j
+              simp [hji, hj]
+            simp [y, hji, hz']
+        refine ⟨y, hy, z i, ?_⟩
+        have hyz : Function.update y i (z i) = z := by
+          funext j
+          by_cases hji : j = i
+          · subst j
+            simp [y]
+          · simp [y, hji]
+        rw [hyz]
+        exact hzav
+
+/-- Depois de todas as variáveis, a leitura compactada não depende da palavra inicial. -/
+theorem leitura_iteraSuporteCompactado_todas (s : EstadoValido n) (x : Fin n → Bool) :
+    leituraPendente (iteraSuporteCompactado (List.finRange n) s).estado x = true ↔
+      ∃ y, leituraPendente s.estado y = true := by
+  rw [leitura_iteraSuporteCompactado]
+  constructor
+  · rintro ⟨y, _, hy⟩
+    exact ⟨y, hy⟩
+  · rintro ⟨y, hy⟩
+    refine ⟨y, ?_, hy⟩
+    intro i hi
+    simp at hi
+
+/-- Decisor SAT com canonização e compactação após cada eliminação. -/
+def decideSuporteCompactado (f : CNF n) : Bool :=
+  leituraPendente (iteraSuporteCompactado (List.finRange n) (inicialSuporte f)).estado (fun _ => false)
+
+/-- O decisor canônico compactado é exatamente SAT. -/
+theorem decideSuporteCompactado_e_sat (f : CNF n) : decideSuporteCompactado f = true ↔ SAT f := by
+  unfold decideSuporteCompactado
+  rw [leitura_iteraSuporteCompactado_todas]
+  constructor
+  · rintro ⟨y, hy⟩
+    exact (dagFormula_sat f).mp ⟨y, (leitura_inicialSuporte f y).mp hy⟩
+  · intro h
+    obtain ⟨y, hy⟩ := (dagFormula_sat f).mpr h
+    exact ⟨y, (leitura_inicialSuporte f y).mpr hy⟩
+
+/-- O decisor compactado tem o mesmo bit que o original. -/
+theorem decideSuporteCompactado_e (f : CNF n) : decideSuporteCompactado f = decideSuporte f := by
+  apply Bool.eq_iff_iff.mpr
+  exact (decideSuporteCompactado_e_sat f).trans (decideSuporte_e_sat f).symm
+
+/-- Na entrada crua da fronteira, o decisor compactado é `decideSAT`. -/
+theorem decideSuporteCompactado_paraCNF (f : FormulaCrua) :
+    decideSuporteCompactado (paraCNF f) = decideSAT f := by
+  rw [decideSuporteCompactado_e]
+  exact decideSuporte_paraCNF f
+
+#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteCompactado
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_e_sat
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_e
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_paraCNF
+
+/-- Interning de um DAG já usando os construtores canônicos `E` e `OU`. -/
+def internoDAGCanonica : Dag n → List (No n) → List (No n) × ℕ
+  | .falso, t => internoNo .falso t
+  | .verdadeiro, t => internoNo .verdadeiro t
+  | .letra l, t => internoNo (.letra l) t
+  | .e a b, t =>
+      let ra := internoDAGCanonica a t
+      let rb := internoDAGCanonica b ra.1
+      internoE ra.2 rb.2 rb.1
+  | .ou a b, t =>
+      let ra := internoDAGCanonica a t
+      let rb := internoDAGCanonica b ra.1
+      internoOU ra.2 rb.2 rb.1
+
+
+/-- A conjunção canônica também acrescenta no máximo um registro. -/
+theorem internoE_tamanho_tabela (a b : ℕ) (t : List (No n)) :
+    (internoE a b t).1.length ≤ t.length + 1 := by
+  unfold internoE
+  split
+  · exact internoNo_tamanho_tabela _ _
+  · split
+    · simp
+    · split
+      · simp
+      · split
+        · simp
+        · exact internoNo_tamanho_tabela _ _
+
+/-- A disjunção canônica também acrescenta no máximo um registro. -/
+theorem internoOU_tamanho_tabela (a b : ℕ) (t : List (No n)) :
+    (internoOU a b t).1.length ≤ t.length + 1 := by
+  unfold internoOU
+  split
+  · exact internoNo_tamanho_tabela _ _
+  · split
+    · simp
+    · split
+      · simp
+      · split
+        · simp
+        · exact internoNo_tamanho_tabela _ _
+
+/-- O interning canônico tem a mesma cota linear no tamanho sintático do DAG. -/
+theorem internoDAGCanonica_tamanho_tabela (d : Dag n) (t : List (No n)) :
+    (internoDAGCanonica d t).1.length ≤ t.length + tamanho d := by
+  induction d generalizing t with
+  | falso => simpa [internoDAGCanonica, tamanho] using internoNo_tamanho_tabela (No.falso (n := n)) t
+  | verdadeiro =>
+      simpa [internoDAGCanonica, tamanho] using internoNo_tamanho_tabela (No.verdadeiro (n := n)) t
+  | letra l =>
+      simpa [internoDAGCanonica, tamanho] using internoNo_tamanho_tabela (No.letra l) t
+  | e a b iha ihb =>
+      have ha := iha t
+      have hb := ihb (internoDAGCanonica a t).1
+      have hp := internoE_tamanho_tabela (internoDAGCanonica a t).2
+        (internoDAGCanonica b (internoDAGCanonica a t).1).2
+        (internoDAGCanonica b (internoDAGCanonica a t).1).1
+      simp only [internoDAGCanonica, tamanho]
+      omega
+  | ou a b iha ihb =>
+      have ha := iha t
+      have hb := ihb (internoDAGCanonica a t).1
+      have hp := internoOU_tamanho_tabela (internoDAGCanonica a t).2
+        (internoDAGCanonica b (internoDAGCanonica a t).1).2
+        (internoDAGCanonica b (internoDAGCanonica a t).1).1
+      simp only [internoDAGCanonica, tamanho]
+      omega
+
+/-- Juntar `k` IDs sem simplificação acrescenta no máximo `k + 1` registros. -/
+theorem juntaIDs_tamanho_tabela (t : List (No n)) (is : List ℕ) :
+    (juntaIDs t is).1.length ≤ t.length + is.length + 1 := by
+  induction is generalizing t with
+  | nil => simpa [juntaIDs] using internoNo_tamanho_tabela (No.verdadeiro (n := n)) t
+  | cons i is ih =>
+      have hrec := ih t
+      have hp := internoNo_tamanho_tabela (No.e i (juntaIDs t is).2) (juntaIDs t is).1
+      simp only [juntaIDs, List.length_cons]
+      omega
+
+/-- A junção canônica tem a mesma cota `k + 1`. -/
+theorem juntaIDsCanonica_tamanho_tabela (t : List (No n)) (is : List ℕ) :
+    (juntaIDsCanonica t is).1.length ≤ t.length + is.length + 1 := by
+  induction is generalizing t with
+  | nil => simpa [juntaIDsCanonica] using internoNo_tamanho_tabela (No.verdadeiro (n := n)) t
+  | cons i is ih =>
+      have hrec := ih t
+      have hp := internoE_tamanho_tabela i (juntaIDsCanonica t is).2 (juntaIDsCanonica t is).1
+      simp only [juntaIDsCanonica, List.length_cons]
+      omega
+
+#print axioms TGLExt.ODAGDaEliminacao.internoE_tamanho_tabela
+#print axioms TGLExt.ODAGDaEliminacao.internoOU_tamanho_tabela
+#print axioms TGLExt.ODAGDaEliminacao.internoDAGCanonica_tamanho_tabela
+#print axioms TGLExt.ODAGDaEliminacao.juntaIDs_tamanho_tabela
+#print axioms TGLExt.ODAGDaEliminacao.juntaIDsCanonica_tamanho_tabela
+
+/-- O interning canônico produz validade, extensão e raiz válida. -/
+theorem internoDAGCanonica_propriedades (d : Dag n) :
+    ∀ t : List (No n), ValidaID t →
+      let r := internoDAGCanonica d t
+      ValidaID r.1 ∧ Extensao t r.1 ∧ r.2 < r.1.length := by
+  induction d with
+  | falso =>
+      intro t ht
+      exact ⟨internoNo_validaID _ _ ht trivial, internoNo_extensao _ _, internoNo_limite _ _⟩
+  | verdadeiro =>
+      intro t ht
+      exact ⟨internoNo_validaID _ _ ht trivial, internoNo_extensao _ _, internoNo_limite _ _⟩
+  | letra l =>
+      intro t ht
+      exact ⟨internoNo_validaID _ _ ht trivial, internoNo_extensao _ _, internoNo_limite _ _⟩
+  | e a b iha ihb =>
+      intro t ht
+      let ra := internoDAGCanonica a t
+      have ha : ValidaID ra.1 ∧ Extensao t ra.1 ∧ ra.2 < ra.1.length := by simpa [ra] using iha t ht
+      let rb := internoDAGCanonica b ra.1
+      have hb : ValidaID rb.1 ∧ Extensao ra.1 rb.1 ∧ rb.2 < rb.1.length := by simpa [rb] using ihb ra.1 ha.1
+      have hp := internoE_propriedades rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+      exact ⟨hp.1, extensao_trans ha.2.1 (extensao_trans hb.2.1 hp.2.1), hp.2.2⟩
+  | ou a b iha ihb =>
+      intro t ht
+      let ra := internoDAGCanonica a t
+      have ha : ValidaID ra.1 ∧ Extensao t ra.1 ∧ ra.2 < ra.1.length := by simpa [ra] using iha t ht
+      let rb := internoDAGCanonica b ra.1
+      have hb : ValidaID rb.1 ∧ Extensao ra.1 rb.1 ∧ rb.2 < rb.1.length := by simpa [rb] using ihb ra.1 ha.1
+      have hp := internoOU_propriedades rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+      exact ⟨hp.1, extensao_trans ha.2.1 (extensao_trans hb.2.1 hp.2.1), hp.2.2⟩
+
+/-- O interning canônico avalia exatamente o DAG original com combustível para a tabela final. -/
+theorem avaliaID_internoDAGCanonica (d : Dag n) (x : Fin n → Bool) :
+    ∀ (t : List (No n)) (f : ℕ), ValidaID t → (internoDAGCanonica d t).1.length ≤ f →
+      avaliaID (internoDAGCanonica d t).1 x f (internoDAGCanonica d t).2 = some (avalia x d) := by
+  induction d with
+  | falso =>
+      intro t f ht hfl
+      have hpos0 : 0 < (internoDAGCanonica Dag.falso t).1.length := by
+        have h := internoNo_limite (No.falso (n := n)) t
+        change 0 < (internoNo No.falso t).1.length
+        omega
+      have hpos : 0 < f := lt_of_lt_of_le hpos0 hfl
+      cases f with
+      | zero => omega
+      | succ F => simp [internoDAGCanonica, avaliaID, avalia, internoNo_getElem?]
+  | verdadeiro =>
+      intro t f ht hfl
+      have hpos0 : 0 < (internoDAGCanonica Dag.verdadeiro t).1.length := by
+        have h := internoNo_limite (No.verdadeiro (n := n)) t
+        change 0 < (internoNo No.verdadeiro t).1.length
+        omega
+      have hpos : 0 < f := lt_of_lt_of_le hpos0 hfl
+      cases f with
+      | zero => omega
+      | succ F => simp [internoDAGCanonica, avaliaID, avalia, internoNo_getElem?]
+  | letra l =>
+      intro t f ht hfl
+      have hpos0 : 0 < (internoDAGCanonica (Dag.letra l) t).1.length := by
+        have h := internoNo_limite (No.letra l) t
+        change 0 < (internoNo (No.letra l) t).1.length
+        omega
+      have hpos : 0 < f := lt_of_lt_of_le hpos0 hfl
+      cases f with
+      | zero => omega
+      | succ F => simp [internoDAGCanonica, avaliaID, avalia, internoNo_getElem?]
+  | e a b iha ihb =>
+      intro t f ht hfl
+      let ra := internoDAGCanonica a t
+      have ha : ValidaID ra.1 ∧ Extensao t ra.1 ∧ ra.2 < ra.1.length := by
+        simpa [ra] using internoDAGCanonica_propriedades a t ht
+      let rb := internoDAGCanonica b ra.1
+      have hb : ValidaID rb.1 ∧ Extensao ra.1 rb.1 ∧ rb.2 < rb.1.length := by
+        simpa [rb] using internoDAGCanonica_propriedades b ra.1 ha.1
+      let q := internoE ra.2 rb.2 rb.1
+      have hq := internoE_propriedades rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+      have hflQ : q.1.length ≤ f := by simpa [q, ra, rb, internoDAGCanonica] using hfl
+      simp only [q] at hflQ
+      have hflA : ra.1.length ≤ f := by
+        have h1 := extensao_length hb.2.1
+        have h2 := extensao_length hq.2.1
+        omega
+      have hflB : rb.1.length ≤ f := le_trans (extensao_length hq.2.1) hflQ
+      have hia := iha t f ht hflA
+      have hib := ihb ra.1 f ha.1 hflB
+      change avaliaID ra.1 x f ra.2 = some (avalia x a) at hia
+      change avaliaID rb.1 x f rb.2 = some (avalia x b) at hib
+      have hia' : avaliaID rb.1 x f ra.2 = some (avalia x a) :=
+        (avaliaID_extensao hb.2.1 x ha.1 f ra.2 ha.2.2 (by omega)).trans hia
+      have hroot : q.2 < f := lt_of_lt_of_le hq.2.2 hflQ
+      have hE := avaliaID_internoE rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2 x f
+        (lt_of_lt_of_le ha.2.2 hflA) (lt_of_lt_of_le hb.2.2 hflB) hroot
+      change avaliaID q.1 x f q.2 = some (avalia x a && avalia x b)
+      rw [hE, hia', hib]
+      rfl
+  | ou a b iha ihb =>
+      intro t f ht hfl
+      let ra := internoDAGCanonica a t
+      have ha : ValidaID ra.1 ∧ Extensao t ra.1 ∧ ra.2 < ra.1.length := by
+        simpa [ra] using internoDAGCanonica_propriedades a t ht
+      let rb := internoDAGCanonica b ra.1
+      have hb : ValidaID rb.1 ∧ Extensao ra.1 rb.1 ∧ rb.2 < rb.1.length := by
+        simpa [rb] using internoDAGCanonica_propriedades b ra.1 ha.1
+      let q := internoOU ra.2 rb.2 rb.1
+      have hq := internoOU_propriedades rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2
+      have hflQ : q.1.length ≤ f := by simpa [q, ra, rb, internoDAGCanonica] using hfl
+      simp only [q] at hflQ
+      have hflA : ra.1.length ≤ f := by
+        have h1 := extensao_length hb.2.1
+        have h2 := extensao_length hq.2.1
+        omega
+      have hflB : rb.1.length ≤ f := le_trans (extensao_length hq.2.1) hflQ
+      have hia := iha t f ht hflA
+      have hib := ihb ra.1 f ha.1 hflB
+      change avaliaID ra.1 x f ra.2 = some (avalia x a) at hia
+      change avaliaID rb.1 x f rb.2 = some (avalia x b) at hib
+      have hia' : avaliaID rb.1 x f ra.2 = some (avalia x a) :=
+        (avaliaID_extensao hb.2.1 x ha.1 f ra.2 ha.2.2 (by omega)).trans hia
+      have hroot : q.2 < f := lt_of_lt_of_le hq.2.2 hflQ
+      have hOU := avaliaID_internoOU rb.1 hb.1 ra.2 rb.2
+        (lt_of_lt_of_le ha.2.2 (extensao_length hb.2.1)) hb.2.2 x f
+        (lt_of_lt_of_le ha.2.2 hflA) (lt_of_lt_of_le hb.2.2 hflB) hroot
+      change avaliaID q.1 x f q.2 = some (avalia x a || avalia x b)
+      rw [hOU, hia', hib]
+      rfl
+
+/-- Estado inicial já inteiramente canônico. -/
+def inicialSuporteCanonico (f : CNF n) : EstadoValido n :=
+  let r := internoDAGCanonica (dagFormula f) []
+  { estado :=
+      { tabela := r.1
+        raizes := [r.2]
+        hb := by
+          intro i hi
+          have hie : i = r.2 := by simpa using hi
+          subst i
+          exact (internoDAGCanonica_propriedades (dagFormula f) [] (by intro i no h; simp at h)).2.2 }
+    valida := (internoDAGCanonica_propriedades (dagFormula f) [] (by intro i no h; simp at h)).1 }
+
+/-- A inicialização canônica lê exatamente a fórmula. -/
+theorem leitura_inicialSuporteCanonico (f : CNF n) (x : Fin n → Bool) :
+    leituraPendente (inicialSuporteCanonico f).estado x = true ↔ avalia x (dagFormula f) = true := by
+  have hv0 : ValidaID ([] : List (No n)) := by intro i no h; simp at h
+  have haval := avaliaID_internoDAGCanonica (dagFormula f) x []
+    ((internoDAGCanonica (dagFormula f) []).1.length + 1) hv0 (by omega)
+  unfold leituraPendente avaliaPendente
+  change avaliaRaizesCom ((internoDAGCanonica (dagFormula f) []).1.length + 1)
+    (internoDAGCanonica (dagFormula f) []).1 x [(internoDAGCanonica (dagFormula f) []).2] = true ↔ _
+  rw [avaliaRaizesCom_singleton_eq_true, haval]
+  simp
+
+/-- Decisor compactado com inicialização também canônica. -/
+def decideSuporteCompactadoCanonico (f : CNF n) : Bool :=
+  leituraPendente (iteraSuporteCompactado (List.finRange n) (inicialSuporteCanonico f)).estado (fun _ => false)
+
+/-- O decisor com canonização desde a entrada é exatamente SAT. -/
+theorem decideSuporteCompactadoCanonico_e_sat (f : CNF n) :
+    decideSuporteCompactadoCanonico f = true ↔ SAT f := by
+  unfold decideSuporteCompactadoCanonico
+  rw [leitura_iteraSuporteCompactado_todas]
+  constructor
+  · rintro ⟨y, hy⟩
+    exact (dagFormula_sat f).mp ⟨y, (leitura_inicialSuporteCanonico f y).mp hy⟩
+  · intro h
+    obtain ⟨y, hy⟩ := (dagFormula_sat f).mpr h
+    exact ⟨y, (leitura_inicialSuporteCanonico f y).mpr hy⟩
+
+/-- Na entrada crua, a versão inteiramente canônica é `decideSAT`. -/
+theorem decideSuporteCompactadoCanonico_paraCNF (f : FormulaCrua) :
+    decideSuporteCompactadoCanonico (paraCNF f) = decideSAT f := by
+  apply Bool.eq_iff_iff.mpr
+  rw [decideSuporteCompactadoCanonico_e_sat]
+  classical
+  unfold decideSAT
+  rw [decide_eq_true_eq]
+  exact (sat_cru_sse_sat f).symm.trans (satisfazivel_iff_satcru f).symm
+
+#print axioms TGLExt.ODAGDaEliminacao.internoDAGCanonica_propriedades
+#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoDAGCanonica
+#print axioms TGLExt.ODAGDaEliminacao.leitura_inicialSuporteCanonico
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactadoCanonico_e_sat
+#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactadoCanonico_paraCNF
+
+/-- A fronteira escrita para a versão canônica e compactada atual. -/
+def FronteiraDoCompactadoCanonico : Prop :=
+  Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida
+    (fun f => decideSuporteCompactadoCanonico (paraCNF f)))
+
+/-- A máquina polinomial da versão atual é exatamente a fronteira clássica. -/
+theorem fronteiraDoCompactadoCanonico_e_fronteira : FronteiraDoCompactadoCanonico ↔ AFronteira := by
+  unfold FronteiraDoCompactadoCanonico AFronteira
+  simp only [decideSuporteCompactadoCanonico_paraCNF]
+
+/-- Fecho do contrato de tempo para a versão atual, sem usar outro decisor. -/
+theorem fronteira_se_relogio_do_compactadoCanonico
+    (h : Turing.TM2ComputableInTime codificaSoFormula codificaSaida
+      (fun f => decideSuporteCompactadoCanonico (paraCNF f)))
+    (hp : RelogioPolinomial h.time) : AFronteira := by
+  apply fronteiraDoCompactadoCanonico_e_fronteira.mp
+  obtain ⟨p, hp⟩ := hp
+  refine ⟨⟨h.toTM2ComputableAux, p, fun a => ?_⟩⟩
+  exact ⟨(h.outputsFun a).toEvalsTo, (h.outputsFun a).steps_le_m.trans (hp _)⟩
+
+#print axioms TGLExt.ODAGDaEliminacao.fronteiraDoCompactadoCanonico_e_fronteira
+#print axioms TGLExt.ODAGDaEliminacao.fronteira_se_relogio_do_compactadoCanonico
+
+/-- O passo canônico acrescenta no máximo uma raiz pendente. -/
+theorem passoVariavelCanonico_raizes_length (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
+    (passoVariavelCanonico s hv v).raizes.length ≤ s.raizes.length + 1 := by
+  change (foraComSuporte (suporteTabela s.tabela v) s.raizes ++ [_]).length ≤ _
+  rw [List.length_append, List.length_singleton]
+  exact Nat.add_le_add_right (List.length_filter_le _ _) 1
+
+/-- A compactação preserva o número de raízes, logo o passo compactado tem a mesma cota. -/
+theorem passoVariavelCanonicoCompactado_raizes_length (s : EstadoPendente n) (hv : ValidaID s.tabela)
+    (v : Fin n) :
+    (passoVariavelCanonicoCompactado s hv v).raizes.length ≤ s.raizes.length + 1 := by
+  have h := passoVariavelCanonico_raizes_length s hv v
+  change (compactaPendenteOrdenado (passoVariavelCanonico s hv v)
+    (passoVariavelCanonico_validaID s hv v)).raizes.length ≤ _
+  simp only [compactaPendenteOrdenado, List.length_map]
+  exact h
+
+/-- Depois de `k` variáveis, há no máximo `k` raízes além das iniciais. -/
+theorem iteraSuporteCompactado_raizes_length (vs : List (Fin n)) (s : EstadoValido n) :
+    (iteraSuporteCompactado vs s).estado.raizes.length ≤ s.estado.raizes.length + vs.length := by
+  induction vs generalizing s with
+  | nil => simp [iteraSuporteCompactado]
+  | cons v vs ih =>
+      simp only [iteraSuporteCompactado, List.length_cons]
+      have h1 := passoVariavelCanonicoCompactado_raizes_length s.estado s.valida v
+      have h2 := ih (passoValidoCompactado s v)
+      simp only [passoValidoCompactado_estado] at h2
+      omega
+
+/-- Condição global ainda aberta, agora separando explicitamente tabelas e raízes da versão atual. -/
+def CotaPolinomialDosEstadosCompactadoCanonico : Prop :=
+  ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (vs : List (Fin (nomesDaFita f))),
+    let s := (iteraSuporteCompactado vs (inicialSuporteCanonico (paraCNF f))).estado
+    s.tabela.length + s.raizes.length ≤ p.eval (codificaSoFormula f).length
+
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_raizes_length
+#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonicoCompactado_raizes_length
+#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteCompactado_raizes_length
+
 end TGLExt.ODAGDaEliminacao
+
+
+/-!
+# Procura estrutural de nós sobre códigos de fita
+
+A tabela e a consulta são serializadas antes da construção da máquina. Cada número
+usa o codec unário terminado de `GeneralCircuit.Encoding`; cada registro é separado
+por um `none` interno, e a consulta é separada da tabela por um `none` externo.
+-/
+
+noncomputable section
+
+namespace TGLExt.TM2ProcuraNo
+
+open CLRS.Chapter34
+open TGLExt.ODAGDaEliminacao
+
+/-- Código finito e terminado dos nós do DAG. -/
+def encodeNo {n : ℕ} : No n → List CircuitSym
+  | .falso => [.constFalseMark]
+  | .verdadeiro => [.constTrueMark]
+  | .letra l => .inputMark :: (if l.pos then .constTrueMark else .constFalseMark) :: encNat l.var.val
+  | .e a b => .andMark :: (encNat a ++ encNat b)
+  | .ou a b => .orMark :: (encNat a ++ encNat b)
+
+/-- O codec unário terminado é injetivo. -/
+theorem encNat_injective {a b : ℕ} (h : encNat a = encNat b) : a = b := by
+  have hlen := congrArg List.length h
+  simpa [encNat] using hlen
+
+/-- Duas sequências de dois números terminados só coincidem componente a componente. -/
+theorem encNat_append_injective {a b c d : ℕ}
+    (h : encNat a ++ encNat b = encNat c ++ encNat d) : a = c ∧ b = d := by
+  have hd := congrArg decNat h
+  simp only [decNat_encNat, Option.some.injEq, Prod.mk.injEq] at hd
+  obtain ⟨hac, hbd⟩ := hd
+  exact ⟨hac, encNat_injective hbd⟩
+
+/-- Nós diferentes nunca recebem o mesmo código. -/
+theorem encodeNo_injective {n : ℕ} : Function.Injective (@encodeNo n) := by
+  intro x y h
+  cases x <;> cases y <;> simp [encodeNo] at h ⊢
+  case letra.letra l m =>
+    rcases h with ⟨hs, hv⟩
+    rcases l with ⟨i, p⟩
+    rcases m with ⟨j, q⟩
+    have hij : i = j := Fin.ext (encNat_injective hv)
+    subst j
+    cases p <;> cases q <;> simp at hs ⊢
+  case e.e a b c d =>
+    exact encNat_append_injective h
+  case ou.ou a b c d =>
+    exact encNat_append_injective h
+
+/-- Procura da primeira ocorrência de um código numa lista de registros. -/
+def primeiroIndice {Γ : Type} [DecidableEq Γ] (q : List Γ) : List (List Γ) → Option ℕ
+  | [] => none
+  | a :: as => if a = q then some 0 else (primeiroIndice q as).map fun i => i + 1
+
+/-- Um registro é uma sequência de símbolos presentes terminada por `none`. -/
+def encodeCodeRow {Γ : Type} (row : List Γ) : List (Option Γ) :=
+  row.map some ++ [none]
+
+/-- A tabela é a concatenação dos seus registros terminados. -/
+def encodeCodeRows {Γ : Type} (rows : List (List Γ)) : List (Option Γ) :=
+  rows.flatMap encodeCodeRow
+
+/-- Entrada total: consulta terminada, separador externo e registros da tabela. -/
+def lookupInput {Γ : Type} (q : List Γ) (rows : List (List Γ)) : List (Option (Option Γ)) :=
+  (encodeCodeRow q).map some ++ [none] ++ (encodeCodeRows rows).map some
+
+/-- Saída da procura: ausência e presença têm códigos booleanos distintos. -/
+def encodeOptionNat : Option ℕ → List Bool
+  | none => [false]
+  | some i => true :: List.replicate i false
+
+/-- A procura sobre os códigos é exatamente a procura estrutural já provada no DAG. -/
+theorem primeiroIndice_encodeNo {n : ℕ} (no : No n) (t : List (No n)) :
+    primeiroIndice (encodeNo no) (t.map encodeNo) = procuraNo no t := by
+  induction t with
+  | nil => rfl
+  | cons a t ih =>
+      by_cases h : a = no
+      · subst a
+        simp [primeiroIndice, procuraNo]
+      · have hc : encodeNo a ≠ encodeNo no := fun he => h (encodeNo_injective he)
+        simp [primeiroIndice, procuraNo, h, hc, ih]
+
+#print axioms TGLExt.TM2ProcuraNo.encodeNo_injective
+#print axioms TGLExt.TM2ProcuraNo.primeiroIndice_encodeNo
+
+end TGLExt.TM2ProcuraNo
+
+
+set_option autoImplicit false
+
+/-!
+# Máquina de procura em registros codificados
+
+A consulta é preservada por um par de pilhas. Cada tentativa copia a consulta para
+o cursor e para a reserva, carrega um registro e compara as duas sequências. Em caso
+de diferença, a reserva restaura a consulta e o índice é incrementado.
+-/
+
+noncomputable section
+
+namespace TGLExt.TM2ProcuraCodigos
+
+/-- Símbolo externo: payload, fim de registro ou separador consulta/tabela. -/
+inductive Simbolo (Γ : Type) where
+  | dado (a : Γ) | fimRegistro | separador
+  deriving DecidableEq, Fintype, Inhabited
+
+/-- Pilhas da máquina. -/
+inductive Fita where
+  | entrada | consulta | reserva | cursor | candidato | saida | indice
+  deriving DecidableEq, Fintype, Inhabited
+
+/-- Alfabeto de cada pilha. -/
+abbrev Alfabeto (Γ : Type) : Fita → Type
+  | .entrada | .consulta | .reserva | .cursor | .candidato | .indice => Simbolo Γ
+  | .saida => Bool
+
+/-- Memória finita para os dois valores de uma comparação. -/
+structure Memoria (Γ : Type) where
+  esquerda : Option (Simbolo Γ)
+  direita : Option (Simbolo Γ)
+
+private def memoriaEquiv {Γ : Type} :
+    (Option (Simbolo Γ) × Option (Simbolo Γ)) ≃ Memoria Γ where
+  toFun m := ⟨m.1, m.2⟩
+  invFun m := (m.esquerda, m.direita)
+  left_inv m := by cases m; rfl
+  right_inv m := by cases m; rfl
+
+noncomputable instance {Γ : Type} [Fintype Γ] : Fintype (Memoria Γ) :=
+  Fintype.ofEquiv (Option (Simbolo Γ) × Option (Simbolo Γ)) memoriaEquiv
+
+instance {Γ : Type} : Inhabited (Memoria Γ) := ⟨⟨none, none⟩⟩
+
+/-- Fases da máquina de procura. -/
+inductive Rotulo where
+  | inicio | separador | novaLinha
+  | copiaCursor | carregaCandidato
+  | comparaCursor | comparaCandidato
+  | limpaCursor | limpaCandidato | restauraConsulta | incrementa
+  | limpaEntradaEncontrado | limpaReservaEncontrado
+  | emiteIndice | emitePresente
+  | limpaConsultaAusente | limpaIndiceAusente | respondeAusente
+  | fim
+  deriving DecidableEq, Fintype, Inhabited
+
+/-- Programa direto da procura. -/
+noncomputable def programa (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Rotulo → Turing.TM2.Stmt (Alfabeto Γ) Rotulo (Memoria Γ)
+  | .inicio =>
+      .pop .entrada (fun v x => { v with esquerda := x }) <|
+        .branch (fun v => match v.esquerda with | some (.dado _) => true | _ => false)
+          (.push .consulta (fun v => v.esquerda.getD .fimRegistro) <| .goto fun _ => .inicio)
+          (.goto fun v => match v.esquerda with
+            | some .fimRegistro => .separador
+            | _ => .limpaConsultaAusente)
+  | .separador =>
+      .pop .entrada (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda = some .separador then .novaLinha else .limpaConsultaAusente
+  | .novaLinha =>
+      .peek .entrada (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .copiaCursor else .limpaConsultaAusente
+  | .copiaCursor =>
+      .pop .consulta (fun v x => { v with esquerda := x }) <|
+        .branch (fun v => v.esquerda.isSome)
+          (.push .cursor (fun v => v.esquerda.getD .fimRegistro) <|
+            .push .reserva (fun v => v.esquerda.getD .fimRegistro) <| .goto fun _ => .copiaCursor)
+          (.goto fun _ => .carregaCandidato)
+  | .carregaCandidato =>
+      .pop .entrada (fun v x => { v with esquerda := x }) <|
+        .branch (fun v => match v.esquerda with | some (.dado _) => true | _ => false)
+          (.push .candidato (fun v => v.esquerda.getD .fimRegistro) <| .goto fun _ => .carregaCandidato)
+          (.goto fun v => match v.esquerda with
+            | some .fimRegistro => .comparaCursor
+            | _ => .limpaConsultaAusente)
+  | .comparaCursor =>
+      .pop .cursor (fun v x => { v with esquerda := x }) <| .goto fun _ => .comparaCandidato
+  | .comparaCandidato =>
+      .pop .candidato (fun v x => { v with direita := x }) <| .goto fun v =>
+        match v.esquerda, v.direita with
+        | none, none => .limpaEntradaEncontrado
+        | some a, some b => if a = b then .comparaCursor else .limpaCursor
+        | _, _ => .limpaCursor
+  | .limpaCursor =>
+      .pop .cursor (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .limpaCursor else .limpaCandidato
+  | .limpaCandidato =>
+      .pop .candidato (fun v x => { v with direita := x }) <| .goto fun v =>
+        if v.direita.isSome then .limpaCandidato else .restauraConsulta
+  | .restauraConsulta =>
+      .pop .reserva (fun v x => { v with esquerda := x }) <|
+        .branch (fun v => v.esquerda.isSome)
+          (.push .consulta (fun v => v.esquerda.getD .fimRegistro) <| .goto fun _ => .restauraConsulta)
+          (.goto fun _ => .incrementa)
+  | .incrementa => .push .indice (fun _ => .fimRegistro) <| .goto fun _ => .novaLinha
+  | .limpaEntradaEncontrado =>
+      .pop .entrada (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .limpaEntradaEncontrado else .limpaReservaEncontrado
+  | .limpaReservaEncontrado =>
+      .pop .reserva (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .limpaReservaEncontrado else .emiteIndice
+  | .emiteIndice =>
+      .pop .indice (fun v x => { v with esquerda := x }) <|
+        .branch (fun v => v.esquerda.isSome)
+          (.push .saida (fun _ => false) <| .goto fun _ => .emiteIndice)
+          (.goto fun _ => .emitePresente)
+  | .emitePresente => .push .saida (fun _ => true) <| .goto fun _ => .fim
+  | .limpaConsultaAusente =>
+      .pop .consulta (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .limpaConsultaAusente else .limpaIndiceAusente
+  | .limpaIndiceAusente =>
+      .pop .indice (fun v x => { v with esquerda := x }) <| .goto fun v =>
+        if v.esquerda.isSome then .limpaIndiceAusente else .respondeAusente
+  | .respondeAusente => .push .saida (fun _ => false) <| .goto fun _ => .fim
+  | .fim => .load (fun _ => ⟨none, none⟩) .halt
+
+/-- A TM2 finita associada ao programa. -/
+noncomputable abbrev maquina (Γ : Type) [Fintype Γ] [DecidableEq Γ] : Turing.FinTM2 where
+  K := Fita
+  k₀ := .entrada
+  k₁ := .saida
+  Γ := Alfabeto Γ
+  Λ := Rotulo
+  main := .inicio
+  σ := Memoria Γ
+  initialState := ⟨none, none⟩
+  m := programa Γ
+
+/-- Atribuição das listas às pilhas, sem esconder nenhum estado auxiliar. -/
+noncomputable def pilhas {Γ : Type} (entrada consulta reserva cursor candidato : List (Simbolo Γ))
+    (saida : List Bool) (indice : List (Simbolo Γ)) : ∀ k, List (Alfabeto Γ k)
+  | .entrada => entrada
+  | .consulta => consulta
+  | .reserva => reserva
+  | .cursor => cursor
+  | .candidato => candidato
+  | .saida => saida
+  | .indice => indice
+
+/-- Configuração nomeada usada nas provas de fase. -/
+noncomputable def cfg {Γ : Type} [Fintype Γ] [DecidableEq Γ] (rotulo : Rotulo) (memoria : Memoria Γ)
+    (entrada consulta reserva cursor candidato : List (Simbolo Γ))
+    (saida : List Bool := []) (indice : List (Simbolo Γ) := []) : (maquina Γ).Cfg :=
+  ⟨some rotulo, memoria, pilhas entrada consulta reserva cursor candidato saida indice⟩
+
+private theorem update_mesma {K : Type} [DecidableEq K] {A : K → Type}
+    (S : ∀ k, A k) (k : K) : Function.update S k (S k) = S := by
+  funext j
+  by_cases h : j = k
+  · subst j; simp [Function.update]
+  · simp [Function.update, h]
+
+private theorem copiaCursor_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (consulta reserva cursor : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada candidato : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .copiaCursor memoria entrada (a :: consulta) reserva cursor candidato saida indice)) =
+    some (cfg .copiaCursor { memoria with esquerda := some a } entrada consulta
+      (a :: reserva) (a :: cursor) candidato saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- Copiar a consulta consome a pilha original e produz duas cópias invertidas. -/
+private theorem copiaCursor_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta reserva cursor : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada candidato : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[consulta.length + 1]
+      (some (cfg .copiaCursor memoria entrada consulta reserva cursor candidato saida indice)) =
+    some (cfg .carregaCandidato { memoria with esquerda := none } entrada []
+      (consulta.reverse ++ reserva) (consulta.reverse ++ cursor) candidato saida indice) := by
+  induction consulta generalizing memoria reserva cursor with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a consulta ih =>
+      rw [show (a :: consulta).length + 1 = (consulta.length + 1) + 1 by simp,
+        Function.iterate_succ_apply, copiaCursor_cons]
+      simpa [List.reverse_cons, List.append_assoc] using
+        ih (a :: reserva) (a :: cursor) { memoria with esquerda := some a }
+
+private theorem restauraConsulta_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (reserva consulta : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada cursor candidato : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .restauraConsulta memoria entrada consulta (a :: reserva) cursor candidato saida indice)) =
+    some (cfg .restauraConsulta { memoria with esquerda := some a } entrada
+      (a :: consulta) reserva cursor candidato saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- A reserva devolve a consulta à sua orientação original, sem perdê-la. -/
+private theorem restauraConsulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (reserva consulta : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada cursor candidato : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[reserva.length + 1]
+      (some (cfg .restauraConsulta memoria entrada consulta reserva cursor candidato saida indice)) =
+    some (cfg .incrementa { memoria with esquerda := none } entrada
+      (reserva.reverse ++ consulta) [] cursor candidato saida indice) := by
+  induction reserva generalizing memoria consulta with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a reserva ih =>
+      rw [show (a :: reserva).length + 1 = (reserva.length + 1) + 1 by simp,
+        Function.iterate_succ_apply, restauraConsulta_cons]
+      simpa [List.reverse_cons, List.append_assoc] using
+        ih (a :: consulta) { memoria with esquerda := some a }
+
+/-- Payload de um registro, antes do terminador. -/
+def codigoLinha {Γ : Type} (linha : List Γ) : List (Simbolo Γ) := linha.map .dado
+
+private theorem carregaCandidato_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Γ) (linha : List Γ) (resto consulta reserva cursor candidato : List (Simbolo Γ))
+    (memoria : Memoria Γ) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .carregaCandidato memoria (.dado a :: (codigoLinha linha ++ .fimRegistro :: resto))
+        consulta reserva cursor candidato saida indice)) =
+    some (cfg .carregaCandidato { memoria with esquerda := some (.dado a) }
+      (codigoLinha linha ++ .fimRegistro :: resto) consulta reserva cursor
+      (.dado a :: candidato) saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- Carregar um registro conserva o resto da tabela e inverte apenas o registro. -/
+private theorem carregaCandidato_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (linha : List Γ) (resto consulta reserva cursor candidato : List (Simbolo Γ))
+    (memoria : Memoria Γ) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[linha.length + 1]
+      (some (cfg .carregaCandidato memoria (codigoLinha linha ++ .fimRegistro :: resto)
+        consulta reserva cursor candidato saida indice)) =
+    some (cfg .comparaCursor { memoria with esquerda := some .fimRegistro } resto
+      consulta reserva cursor ((codigoLinha linha).reverse ++ candidato) saida indice) := by
+  induction linha generalizing memoria candidato with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, codigoLinha, Turing.FinTM2.step,
+        Turing.TM2.step, Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a linha ih =>
+      rw [show (a :: linha).length + 1 = (linha.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (maquina Γ).step)^[linha.length + 1]
+        ((flip Option.bind (maquina Γ).step) (some (cfg .carregaCandidato memoria
+          (.dado a :: (codigoLinha linha ++ .fimRegistro :: resto)) consulta reserva
+          cursor candidato saida indice))) = _
+      rw [carregaCandidato_cons]
+      simpa [codigoLinha, List.reverse_cons, List.append_assoc] using
+        ih (.dado a :: candidato) { memoria with esquerda := some (.dado a) }
+
+private theorem comparaCursor_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .comparaCursor memoria entrada consulta reserva (a :: xs) ys saida indice)) =
+    some (cfg .comparaCandidato { memoria with esquerda := some a } entrada consulta
+      reserva xs ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem comparaCandidato_cons_igual {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .comparaCandidato { memoria with esquerda := some a } entrada consulta
+        reserva xs (a :: ys) saida indice)) =
+    some (cfg .comparaCursor { memoria with esquerda := some a, direita := some a }
+      entrada consulta reserva xs ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- A comparação de duas sequências idênticas alcança a fase de presença. -/
+private theorem compara_iguais_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (xs : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[2 * xs.length + 2]
+      (some (cfg .comparaCursor memoria entrada consulta reserva xs xs saida indice)) =
+    some (cfg .limpaEntradaEncontrado ⟨none, none⟩ entrada consulta reserva [] [] saida indice) := by
+  induction xs generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip, Option.bind]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a xs ih =>
+      rw [show 2 * (a :: xs).length + 2 = (2 * xs.length + 2) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply,
+        comparaCursor_cons, comparaCandidato_cons_igual]
+      exact ih { memoria with esquerda := some a, direita := some a }
+
+private theorem comparaCursor_nil {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .comparaCursor memoria entrada consulta reserva [] ys saida indice)) =
+    some (cfg .comparaCandidato { memoria with esquerda := none } entrada consulta
+      reserva [] ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem comparaCandidato_nil_divergente {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (xs : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .comparaCandidato { memoria with esquerda := some a } entrada consulta
+        reserva xs [] saida indice)) =
+    some (cfg .limpaCursor { memoria with esquerda := some a, direita := none }
+      entrada consulta reserva xs [] saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem comparaCandidato_cons_divergente {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a b : Simbolo Γ) (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ) (hab : a ≠ b)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .comparaCandidato { memoria with esquerda := some a } entrada consulta
+        reserva xs (b :: ys) saida indice)) =
+    some (cfg .limpaCursor { memoria with esquerda := some a, direita := some b }
+      entrada consulta reserva xs ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip, hab]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- Se as sequências diferem, a comparação alcança a limpeza na primeira diferença. -/
+private theorem compara_diferentes_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ))
+    (hdif : xs ≠ ys) :
+    ∃ n xr yr m,
+      (flip Option.bind (maquina Γ).step)^[n]
+        (some (cfg .comparaCursor memoria entrada consulta reserva xs ys saida indice)) =
+      some (cfg .limpaCursor m entrada consulta reserva xr yr saida indice) ∧
+      n ≤ 2 * Nat.min xs.length ys.length + 2 ∧
+      xr.length ≤ xs.length ∧ yr.length ≤ ys.length := by
+  induction xs generalizing ys memoria with
+  | nil =>
+      cases ys with
+      | nil => exact (hdif rfl).elim
+      | cons b ys =>
+          refine ⟨2, [], ys, ⟨none, some b⟩, ?_, by simp, by simp, by simp⟩
+          rw [show 2 = 1 + 1 by omega, Function.iterate_succ_apply,
+            comparaCursor_nil, Function.iterate_succ_apply]
+          simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+            Turing.TM2.stepAux, flip, Option.bind]
+          congr 2
+          funext k
+          cases k <;> simp [Function.update, pilhas]
+  | cons a xs ih =>
+      cases ys with
+      | nil =>
+          refine ⟨2, xs, [], ⟨some a, none⟩, ?_, by simp, by simp, by simp⟩
+          rw [show 2 = 1 + 1 by omega, Function.iterate_succ_apply,
+            comparaCursor_cons, Function.iterate_succ_apply,
+            comparaCandidato_nil_divergente]
+          rfl
+      | cons b ys =>
+          by_cases hab : a = b
+          · subst b
+            have htail : xs ≠ ys := fun h => hdif (congrArg (List.cons a) h)
+            obtain ⟨n, xr, yr, m, hrun, hb, hxr, hyr⟩ :=
+              ih (ys := ys) (memoria := { memoria with esquerda := some a, direita := some a }) htail
+            refine ⟨n + 2, xr, yr, m, ?_, ?_, ?_, ?_⟩
+            · rw [show n + 2 = n + 1 + 1 by omega, Function.iterate_succ_apply,
+                Function.iterate_succ_apply, comparaCursor_cons, comparaCandidato_cons_igual]
+              exact hrun
+            · simp only [List.length_cons]
+              change n + 2 ≤ 2 * Nat.min (Nat.succ xs.length) (Nat.succ ys.length) + 2
+              have hmin : Nat.min (Nat.succ xs.length) (Nat.succ ys.length) =
+                  Nat.succ (Nat.min xs.length ys.length) := Nat.succ_min_succ _ _
+              rw [hmin]
+              omega
+            · simp only [List.length_cons]
+              omega
+            · simp only [List.length_cons]
+              omega
+          · refine ⟨2, xs, ys, ⟨some a, some b⟩, ?_, by simp, by simp, by simp⟩
+            rw [show 2 = 1 + 1 by omega, Function.iterate_succ_apply,
+              comparaCursor_cons, Function.iterate_succ_apply,
+              comparaCandidato_cons_divergente _ _ _ _ _ hab]
+            rfl
+
+private theorem limpaCursor_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Simbolo Γ) (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .limpaCursor memoria entrada consulta reserva (a :: xs) ys saida indice)) =
+    some (cfg .limpaCursor { memoria with esquerda := some a } entrada consulta
+      reserva xs ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem limpaCursor_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[xs.length + 1]
+      (some (cfg .limpaCursor memoria entrada consulta reserva xs ys saida indice)) =
+    some (cfg .limpaCandidato { memoria with esquerda := none } entrada consulta
+      reserva [] ys saida indice) := by
+  induction xs generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a xs ih =>
+      rw [show (a :: xs).length + 1 = (xs.length + 1) + 1 by simp,
+        Function.iterate_succ_apply, limpaCursor_cons]
+      exact ih { memoria with esquerda := some a }
+
+private theorem limpaCandidato_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (b : Simbolo Γ) (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .limpaCandidato memoria entrada consulta reserva xs (b :: ys) saida indice)) =
+    some (cfg .limpaCandidato { memoria with direita := some b } entrada consulta
+      reserva xs ys saida indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem limpaCandidato_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (xs ys : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (entrada consulta reserva : List (Simbolo Γ)) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[ys.length + 1]
+      (some (cfg .limpaCandidato memoria entrada consulta reserva xs ys saida indice)) =
+    some (cfg .restauraConsulta { memoria with direita := none } entrada consulta
+      reserva xs [] saida indice) := by
+  induction ys generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons b ys ih =>
+      rw [show (b :: ys).length + 1 = (ys.length + 1) + 1 by simp,
+        Function.iterate_succ_apply, limpaCandidato_cons]
+      exact ih { memoria with direita := some b }
+
+/-- O incremento acrescenta uma única marca unária e devolve a máquina à próxima linha. -/
+private theorem incrementa_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (memoria : Memoria Γ) (entrada consulta reserva cursor candidato : List (Simbolo Γ))
+    (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .incrementa memoria entrada consulta reserva cursor candidato saida indice)) =
+    some (cfg .novaLinha memoria entrada consulta reserva cursor candidato saida
+      (.fimRegistro :: indice)) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem umaIteracao {α : Type} (F : Option α → Option α) {x y : Option α}
+    (h : F x = y) : F^[1] x = y := by simpa using h
+
+private theorem compor {α : Type} (F : Option α → Option α) {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- O payload preserva a igualdade dos registros originais. -/
+theorem codigoLinha_injective {Γ : Type} : Function.Injective (@codigoLinha Γ) := by
+  intro xs ys h
+  induction xs generalizing ys with
+  | nil => cases ys <;> simp [codigoLinha] at h ⊢
+  | cons a xs ih =>
+      cases ys with
+      | nil => simp [codigoLinha] at h
+      | cons b ys =>
+          simp only [codigoLinha, List.map_cons, List.cons.injEq, Simbolo.dado.injEq] at h
+          have hab : a = b := h.1
+          have htail : xs = ys := ih h.2
+          subst b
+          subst ys
+          rfl
+
+private theorem novaLinha_nao_vazia {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (entrada consulta reserva cursor candidato : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (saida : List Bool) (indice : List (Simbolo Γ)) (h : entrada ≠ []) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .novaLinha memoria entrada consulta reserva cursor candidato saida indice)) =
+    some (cfg .copiaCursor { memoria with esquerda := entrada.head? } entrada consulta
+      reserva cursor candidato saida indice) := by
+  cases entrada with
+  | nil => exact (h rfl).elim
+  | cons a resto =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      rfl
+
+/-- Uma linha diferente é consumida e a máquina volta à próxima linha com o índice acrescido. -/
+private theorem tentativa_diferente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q linha : List Γ) (hdif : q ≠ linha) (resto : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (saida : List Bool) (indice : List (Simbolo Γ)) :
+    ∃ n,
+      (flip Option.bind (maquina Γ).step)^[n]
+        (some (cfg .novaLinha memoria (codigoLinha linha ++ .fimRegistro :: resto)
+          (codigoLinha q) [] [] [] saida indice)) =
+      some (cfg .novaLinha ⟨none, none⟩ resto (codigoLinha q) [] [] [] saida
+        (.fimRegistro :: indice)) ∧
+      n ≤ 3 * q.length + 4 * linha.length + 9 := by
+  have hcode : codigoLinha q ≠ codigoLinha linha := fun h => hdif (codigoLinha_injective h)
+  have hrev : (codigoLinha q).reverse ≠ (codigoLinha linha).reverse := by
+    intro h
+    apply hcode
+    have hr := congrArg List.reverse h
+    simpa using hr
+  have hne : codigoLinha linha ++ .fimRegistro :: resto ≠ [] := by simp
+  have h0 := novaLinha_nao_vazia
+    (entrada := codigoLinha linha ++ .fimRegistro :: resto) (consulta := codigoLinha q)
+    (reserva := []) (cursor := []) (candidato := []) (memoria := memoria)
+    (saida := saida) (indice := indice) hne
+  have h1 := copiaCursor_eval (consulta := codigoLinha q) (reserva := []) (cursor := [])
+    (memoria := { memoria with esquerda := (codigoLinha linha ++ .fimRegistro :: resto).head? })
+    (entrada := codigoLinha linha ++ .fimRegistro :: resto) (candidato := [])
+    (saida := saida) (indice := indice)
+  have h2 := carregaCandidato_eval (linha := linha) (resto := resto) (consulta := [])
+    (reserva := (codigoLinha q).reverse) (cursor := (codigoLinha q).reverse) (candidato := [])
+    (memoria := { memoria with esquerda := none }) (saida := saida) (indice := indice)
+  obtain ⟨n, xr, yr, m, h3, hb, hxr, hyr⟩ := compara_diferentes_eval
+    (xs := (codigoLinha q).reverse) (ys := (codigoLinha linha).reverse)
+    (memoria := { memoria with esquerda := some .fimRegistro }) (entrada := resto)
+    (consulta := []) (reserva := (codigoLinha q).reverse) (saida := saida) (indice := indice) hrev
+  have h4 := limpaCursor_eval (xs := xr) (ys := yr) (memoria := m) (entrada := resto)
+    (consulta := []) (reserva := (codigoLinha q).reverse) (saida := saida) (indice := indice)
+  have h5 := limpaCandidato_eval (xs := []) (ys := yr)
+    (memoria := { m with esquerda := none }) (entrada := resto) (consulta := [])
+    (reserva := (codigoLinha q).reverse) (saida := saida) (indice := indice)
+  have h6 := restauraConsulta_eval (reserva := (codigoLinha q).reverse) (consulta := [])
+    (memoria := ⟨none, none⟩) (entrada := resto) (cursor := []) (candidato := [])
+    (saida := saida) (indice := indice)
+  have h7 := incrementa_eval (memoria := ⟨none, none⟩) (entrada := resto)
+    (consulta := (codigoLinha q).reverse.reverse ++ []) (reserva := []) (cursor := [])
+    (candidato := []) (saida := saida) (indice := indice)
+  have h1c := h1
+  simp only [List.append_nil] at h1c
+  have h2c := h2
+  simp only [List.append_nil] at h2c
+  have h01 := compor (flip Option.bind (maquina Γ).step)
+    (umaIteracao (flip Option.bind (maquina Γ).step) h0) h1c
+  have h02 := compor (flip Option.bind (maquina Γ).step) h01 h2c
+  have h03 := compor (flip Option.bind (maquina Γ).step) h02 h3
+  have h04 := compor (flip Option.bind (maquina Γ).step) h03 h4
+  have h05 := compor (flip Option.bind (maquina Γ).step) h04 h5
+  have h06 := compor (flip Option.bind (maquina Γ).step) h05 h6
+  have h07 := compor (flip Option.bind (maquina Γ).step) h06
+    (umaIteracao (flip Option.bind (maquina Γ).step) h7)
+  refine ⟨1 + ((codigoLinha q).reverse.length + 1 +
+    (yr.length + 1 + (xr.length + 1 +
+      (n + (linha.length + 1 + ((codigoLinha q).length + 1 + 1)))))), ?_, ?_⟩
+  · simpa using h07
+  · simp only [List.length_reverse, codigoLinha, List.length_map] at hb hxr hyr
+    simp only [List.length_reverse, codigoLinha, List.length_map]
+    have hbq : n ≤ 2 * q.length + 2 := le_trans hb
+      (Nat.add_le_add_right (Nat.mul_le_mul_left 2 (Nat.min_le_left _ _)) 2)
+    have hbl : n ≤ 2 * linha.length + 2 := le_trans hb
+      (Nat.add_le_add_right (Nat.mul_le_mul_left 2 (Nat.min_le_right _ _)) 2)
+    omega
+
+private theorem limpaEntradaEncontrado_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (entrada reserva : List (Simbolo Γ)) (memoria : Memoria Γ)
+    (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[entrada.length + 1]
+      (some (cfg .limpaEntradaEncontrado memoria entrada [] reserva [] [] saida indice)) =
+    some (cfg .limpaReservaEncontrado { memoria with esquerda := none } [] [] reserva [] [] saida indice) := by
+  induction entrada generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a entrada ih =>
+      rw [show (a :: entrada).length + 1 = (entrada.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      have hp : (flip Option.bind (maquina Γ).step)
+          (some (cfg .limpaEntradaEncontrado memoria (a :: entrada) [] reserva [] [] saida indice)) =
+        some (cfg .limpaEntradaEncontrado { memoria with esquerda := some a } entrada [] reserva [] [] saida indice) := by
+        simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+          Turing.TM2.stepAux, flip]
+        congr 2
+        funext k
+        cases k <;> simp [Function.update, pilhas]
+      rw [hp]
+      exact ih { memoria with esquerda := some a }
+
+private theorem limpaReservaEncontrado_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (reserva : List (Simbolo Γ)) (memoria : Memoria Γ) (saida : List Bool) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[reserva.length + 1]
+      (some (cfg .limpaReservaEncontrado memoria [] [] reserva [] [] saida indice)) =
+    some (cfg .emiteIndice { memoria with esquerda := none } [] [] [] [] [] saida indice) := by
+  induction reserva generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a reserva ih =>
+      rw [show (a :: reserva).length + 1 = (reserva.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      have hp : (flip Option.bind (maquina Γ).step)
+          (some (cfg .limpaReservaEncontrado memoria [] [] (a :: reserva) [] [] saida indice)) =
+        some (cfg .limpaReservaEncontrado { memoria with esquerda := some a } [] [] reserva [] [] saida indice) := by
+        simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+          Turing.TM2.stepAux, flip]
+        congr 2
+        funext k
+        cases k <;> simp [Function.update, pilhas]
+      rw [hp]
+      exact ih { memoria with esquerda := some a }
+
+private theorem emiteIndice_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (indice : List (Simbolo Γ)) (memoria : Memoria Γ) (saida : List Bool) :
+    (flip Option.bind (maquina Γ).step)^[indice.length + 1]
+      (some (cfg .emiteIndice memoria [] [] [] [] [] saida indice)) =
+    some (cfg .emitePresente { memoria with esquerda := none } [] [] [] [] []
+      (List.replicate indice.length false ++ saida) []) := by
+  induction indice generalizing memoria saida with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a indice ih =>
+      rw [show (a :: indice).length + 1 = (indice.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      have hp : (flip Option.bind (maquina Γ).step)
+          (some (cfg .emiteIndice memoria [] [] [] [] [] saida (a :: indice))) =
+        some (cfg .emiteIndice { memoria with esquerda := some a } [] [] [] [] []
+          (false :: saida) indice) := by
+        simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+          Turing.TM2.stepAux, flip]
+        congr 2
+        funext k
+        cases k <;> simp [Function.update, pilhas]
+      rw [hp]
+      simpa [List.replicate_add, List.append_assoc] using
+        ih { memoria with esquerda := some a } (false :: saida)
+
+private theorem emitePresente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (indice : List (Simbolo Γ)) (memoria : Memoria Γ) (saida : List Bool) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .emitePresente memoria [] [] [] [] []
+        (List.replicate indice.length false ++ saida) [])) =
+    some (cfg .fim memoria [] [] [] [] []
+      (true :: (List.replicate indice.length false ++ saida)) []) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem fim_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (memoria : Memoria Γ) (saida : List Bool) :
+    (flip Option.bind (maquina Γ).step) (some (cfg .fim memoria [] [] [] [] [] saida [])) =
+    some (Turing.haltList (maquina Γ) saida) := by
+  simp [maquina, programa, cfg, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, Turing.haltList, flip]
+  congr 2
+  funext k
+  cases k <;> simp [pilhas]
+
+/-- Presença: limpa tudo e produz `true` seguido de um zero por marca do índice. -/
+private theorem finalizaPresente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (resto reserva indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[resto.length + reserva.length + indice.length + 5]
+      (some (cfg .limpaEntradaEncontrado ⟨none, none⟩ resto [] reserva [] [] [] indice)) =
+    some (Turing.haltList (maquina Γ) (true :: List.replicate indice.length false)) := by
+  have h1 := limpaEntradaEncontrado_eval (entrada := resto) (reserva := reserva)
+    (memoria := ⟨none, none⟩) (saida := []) (indice := indice)
+  have h2 := limpaReservaEncontrado_eval (reserva := reserva)
+    (memoria := ⟨none, none⟩) (saida := []) (indice := indice)
+  have h3 := emiteIndice_eval (indice := indice) (memoria := ⟨none, none⟩) (saida := [])
+  have h4 := emitePresente_eval (indice := indice) (memoria := ⟨none, none⟩) (saida := [])
+  have h5 := fim_eval (Γ := Γ) (memoria := ⟨none, none⟩)
+    (saida := true :: (List.replicate indice.length false ++ []))
+  have h12 := compor (flip Option.bind (maquina Γ).step) h1 h2
+  have h13 := compor (flip Option.bind (maquina Γ).step) h12 h3
+  have h14 := compor (flip Option.bind (maquina Γ).step) h13
+    (umaIteracao (flip Option.bind (maquina Γ).step) h4)
+  have h15 := compor (flip Option.bind (maquina Γ).step) h14
+    (umaIteracao (flip Option.bind (maquina Γ).step) h5)
+  have htempo : 1 + (1 + (indice.length + 1 +
+      ((reserva.length + 1) + (resto.length + 1)))) =
+      resto.length + reserva.length + indice.length + 5 := by omega
+  rw [← htempo]
+  simpa using h15
+
+private theorem novaLinha_vazia {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta : List (Simbolo Γ)) (memoria : Memoria Γ) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .novaLinha memoria [] consulta [] [] [] [] indice)) =
+    some (cfg .limpaConsultaAusente { memoria with esquerda := none } [] consulta [] [] [] [] indice) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  rfl
+
+private theorem limpaConsultaAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta : List (Simbolo Γ)) (memoria : Memoria Γ) (indice : List (Simbolo Γ)) :
+    (flip Option.bind (maquina Γ).step)^[consulta.length + 1]
+      (some (cfg .limpaConsultaAusente memoria [] consulta [] [] [] [] indice)) =
+    some (cfg .limpaIndiceAusente { memoria with esquerda := none } [] [] [] [] [] [] indice) := by
+  induction consulta generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a consulta ih =>
+      rw [show (a :: consulta).length + 1 = (consulta.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      have hp : (flip Option.bind (maquina Γ).step)
+          (some (cfg .limpaConsultaAusente memoria [] (a :: consulta) [] [] [] [] indice)) =
+        some (cfg .limpaConsultaAusente { memoria with esquerda := some a } [] consulta [] [] [] [] indice) := by
+        simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+          Turing.TM2.stepAux, flip]
+        congr 2
+        funext k
+        cases k <;> simp [Function.update, pilhas]
+      rw [hp]
+      exact ih { memoria with esquerda := some a }
+
+private theorem limpaIndiceAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (indice : List (Simbolo Γ)) (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)^[indice.length + 1]
+      (some (cfg .limpaIndiceAusente memoria [] [] [] [] [] [] indice)) =
+    some (cfg .respondeAusente { memoria with esquerda := none } [] [] [] [] [] [] []) := by
+  induction indice generalizing memoria with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+        Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a indice ih =>
+      rw [show (a :: indice).length + 1 = (indice.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      have hp : (flip Option.bind (maquina Γ).step)
+          (some (cfg .limpaIndiceAusente memoria [] [] [] [] [] [] (a :: indice))) =
+        some (cfg .limpaIndiceAusente { memoria with esquerda := some a } [] [] [] [] [] [] indice) := by
+        simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+          Turing.TM2.stepAux, flip]
+        congr 2
+        funext k
+        cases k <;> simp [Function.update, pilhas]
+      rw [hp]
+      exact ih { memoria with esquerda := some a }
+
+private theorem respondeAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .respondeAusente memoria [] [] [] [] [] [] [])) =
+    some (cfg .fim memoria [] [] [] [] [] [false] []) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+/-- Ausência: a tabela vazia termina em `[false]`, sem reter consulta ou índice. -/
+private theorem finalizaAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta indice : List (Simbolo Γ)) (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)^[consulta.length + indice.length + 5]
+      (some (cfg .novaLinha memoria [] consulta [] [] [] [] indice)) =
+    some (Turing.haltList (maquina Γ) [false]) := by
+  have h0 := novaLinha_vazia (consulta := consulta) (memoria := memoria) (indice := indice)
+  have h1 := limpaConsultaAusente_eval (consulta := consulta)
+    (memoria := { memoria with esquerda := none }) (indice := indice)
+  have h2 := limpaIndiceAusente_eval (indice := indice) (memoria := ⟨none, memoria.direita⟩)
+  have h3 := respondeAusente_eval (Γ := Γ) (memoria := ⟨none, memoria.direita⟩)
+  have h4 := fim_eval (Γ := Γ) (memoria := ⟨none, memoria.direita⟩) (saida := [false])
+  have h01 := compor (flip Option.bind (maquina Γ).step)
+    (umaIteracao (flip Option.bind (maquina Γ).step) h0) h1
+  have h02 := compor (flip Option.bind (maquina Γ).step) h01 h2
+  have h03 := compor (flip Option.bind (maquina Γ).step) h02
+    (umaIteracao (flip Option.bind (maquina Γ).step) h3)
+  have h04 := compor (flip Option.bind (maquina Γ).step) h03
+    (umaIteracao (flip Option.bind (maquina Γ).step) h4)
+  have htempo : 1 + (1 + (indice.length + 1 + ((consulta.length + 1) + 1))) =
+      consulta.length + indice.length + 5 := by omega
+  rw [← htempo]
+  simpa using h04
+
+private theorem compor_com_cota {α : Type} (F : Option α → Option α) {n m b : ℕ}
+    {x y z : Option α} (hxy : F^[n] x = y) (hyz : F^[m] y = z) (hb : m + n ≤ b) :
+    ∃ k, F^[k] x = z ∧ k ≤ b :=
+  ⟨m + n, compor F hxy hyz, hb⟩
+
+/-- Especificação funcional da primeira ocorrência. -/
+def primeiroIndice {Γ : Type} [DecidableEq Γ] (q : List Γ) : List (List Γ) → Option ℕ
+  | [] => none
+  | a :: as => if a = q then some 0 else (primeiroIndice q as).map fun i => i + 1
+
+/-- Registros consecutivos da tabela. -/
+def codigoTabela {Γ : Type} (linhas : List (List Γ)) : List (Simbolo Γ) :=
+  linhas.flatMap fun linha => codigoLinha linha ++ [.fimRegistro]
+
+/-- Resposta da procura: ausência ou índice em unário após `true`. -/
+def codigoResposta : Option ℕ → List Bool
+  | none => [false]
+  | some i => true :: List.replicate i false
+
+/-- Medida que não cresce quando uma linha divergente é substituída pela cauda e offset+1. -/
+def medidaBusca {Γ : Type} (q : List Γ) (offset : ℕ) (linhas : List (List Γ)) : ℕ :=
+  q.length + offset + (codigoTabela linhas).length + linhas.length + 1
+
+private theorem map_sucessor_offset (r : Option ℕ) (offset : ℕ) :
+    (r.map fun i => i + 1).map (fun i => i + offset) =
+      r.map fun i => i + (offset + 1) := by
+  cases r <;> simp [Nat.add_comm, Nat.add_left_comm]
+
+/-- A máquina calcula a primeira ocorrência com qualquer offset inicial, em tempo quadrático. -/
+private theorem buscaDesde_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (linhas : List (List Γ)) (offset : ℕ) (memoria : Memoria Γ) :
+    ∃ n,
+      (flip Option.bind (maquina Γ).step)^[n]
+        (some (cfg .novaLinha memoria (codigoTabela linhas) (codigoLinha q) [] [] [] []
+          (List.replicate offset .fimRegistro))) =
+      some (Turing.haltList (maquina Γ)
+        (codigoResposta ((primeiroIndice q linhas).map fun i => i + offset))) ∧
+      n ≤ 100 * (medidaBusca q offset linhas) ^ 2 := by
+  induction linhas generalizing offset memoria with
+  | nil =>
+      refine ⟨q.length + offset + 5, ?_, ?_⟩
+      · simpa [codigoTabela, codigoResposta, primeiroIndice, codigoLinha] using
+          finalizaAusente_eval (consulta := codigoLinha q)
+            (indice := List.replicate offset .fimRegistro) (memoria := memoria)
+      · simp [medidaBusca, codigoTabela, codigoLinha]
+        nlinarith
+  | cons linha linhas ih =>
+      by_cases heq : linha = q
+      · subst linha
+        have hne : codigoLinha q ++ .fimRegistro :: codigoTabela linhas ≠ [] := by simp
+        have h0 := novaLinha_nao_vazia
+          (entrada := codigoLinha q ++ .fimRegistro :: codigoTabela linhas)
+          (consulta := codigoLinha q) (reserva := []) (cursor := []) (candidato := [])
+          (memoria := memoria) (saida := [])
+          (indice := List.replicate offset .fimRegistro) hne
+        have h1 := copiaCursor_eval (consulta := codigoLinha q) (reserva := []) (cursor := [])
+          (memoria := { memoria with esquerda :=
+            (codigoLinha q ++ .fimRegistro :: codigoTabela linhas).head? })
+          (entrada := codigoLinha q ++ .fimRegistro :: codigoTabela linhas)
+          (candidato := []) (saida := []) (indice := List.replicate offset .fimRegistro)
+        have h2 := carregaCandidato_eval (linha := q) (resto := codigoTabela linhas)
+          (consulta := []) (reserva := (codigoLinha q).reverse)
+          (cursor := (codigoLinha q).reverse) (candidato := [])
+          (memoria := { memoria with esquerda := none }) (saida := [])
+          (indice := List.replicate offset .fimRegistro)
+        have h3 := compara_iguais_eval (xs := (codigoLinha q).reverse)
+          (memoria := { memoria with esquerda := some .fimRegistro })
+          (entrada := codigoTabela linhas) (consulta := [])
+          (reserva := (codigoLinha q).reverse) (saida := [])
+          (indice := List.replicate offset .fimRegistro)
+        have h4 := finalizaPresente_eval (resto := codigoTabela linhas)
+          (reserva := (codigoLinha q).reverse) (indice := List.replicate offset .fimRegistro)
+        have h1c := h1
+        simp only [List.append_nil] at h1c
+        have h2c := h2
+        simp only [List.append_nil] at h2c
+        have h01 := compor (flip Option.bind (maquina Γ).step)
+          (umaIteracao (flip Option.bind (maquina Γ).step) h0) h1c
+        have h02 := compor (flip Option.bind (maquina Γ).step) h01 h2c
+        have h03 := compor (flip Option.bind (maquina Γ).step) h02 h3
+        have hAll := compor_com_cota (flip Option.bind (maquina Γ).step) h03 h4
+          (b := 100 * (medidaBusca q offset (q :: linhas)) ^ 2) (by
+            simp [medidaBusca, codigoTabela, codigoLinha]
+            set s := (List.map List.length linhas).sum + linhas.length
+            let M := q.length + offset + (q.length + (s + 1)) + (linhas.length + 1) + 1
+            have hM : 1 ≤ M := by dsimp [M]; omega
+            have hN : s + q.length + offset + 5 +
+                (2 * q.length + 2 + (q.length + 1 + (q.length + 1 + 1))) ≤ 10 * M := by
+              dsimp [M]
+              omega
+            have hsquare : M ≤ M ^ 2 := by nlinarith
+            change s + q.length + offset + 5 +
+              (2 * q.length + 2 + (q.length + 1 + (q.length + 1 + 1))) ≤ 100 * M ^ 2
+            omega)
+        simpa [codigoTabela, primeiroIndice, codigoResposta] using hAll
+      · obtain ⟨n1, h1, hb1⟩ := tentativa_diferente_eval q linha (fun h => heq h.symm)
+          (resto := codigoTabela linhas) (memoria := memoria) (saida := [])
+          (indice := List.replicate offset .fimRegistro)
+        obtain ⟨n2, h2, hb2⟩ := ih (offset + 1) ⟨none, none⟩
+        simp only [List.replicate_succ] at h2
+        have hAll := compor_com_cota (flip Option.bind (maquina Γ).step) h1 h2
+          (b := 100 * (medidaBusca q offset (linha :: linhas)) ^ 2) (by
+            have hmeq : medidaBusca q offset (linha :: linhas) =
+                medidaBusca q (offset + 1) linhas + linha.length + 1 := by
+              simp [medidaBusca, codigoTabela, codigoLinha]
+              omega
+            have hq : q.length ≤ medidaBusca q (offset + 1) linhas := by
+              simp [medidaBusca]
+              omega
+            have hm : 1 ≤ medidaBusca q (offset + 1) linhas := by
+              simp [medidaBusca]
+            nlinarith)
+        rw [← map_sucessor_offset (primeiroIndice q linhas) offset] at hAll
+        simpa [codigoTabela, primeiroIndice, heq] using hAll
+
+/-- Entrada completa: consulta invertida, seu fim, separador e registros da tabela. -/
+def entradaBusca {Γ : Type} (q : List Γ) (linhas : List (List Γ)) : List (Simbolo Γ) :=
+  codigoLinha q.reverse ++ .fimRegistro :: .separador :: codigoTabela linhas
+
+private theorem inicio_cons {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (a : Γ) (q : List Γ) (resto acumulada : List (Simbolo Γ)) (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .inicio memoria (.dado a :: (codigoLinha q ++ .fimRegistro :: resto))
+        acumulada [] [] [] [] [])) =
+    some (cfg .inicio { memoria with esquerda := some (.dado a) }
+      (codigoLinha q ++ .fimRegistro :: resto) (.dado a :: acumulada) [] [] [] [] []) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem inicio_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (resto acumulada : List (Simbolo Γ)) (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)^[q.length + 1]
+      (some (cfg .inicio memoria (codigoLinha q ++ .fimRegistro :: resto)
+        acumulada [] [] [] [] [])) =
+    some (cfg .separador { memoria with esquerda := some .fimRegistro } resto
+      ((codigoLinha q).reverse ++ acumulada) [] [] [] [] []) := by
+  induction q generalizing memoria acumulada with
+  | nil =>
+      simp [maquina, programa, cfg, pilhas, codigoLinha, Turing.FinTM2.step,
+        Turing.TM2.step, Turing.TM2.stepAux, flip]
+      congr 2
+      funext k
+      cases k <;> simp [Function.update, pilhas]
+  | cons a q ih =>
+      rw [show (a :: q).length + 1 = (q.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      simp only [codigoLinha, List.map_cons]
+      change (flip Option.bind (maquina Γ).step)^[q.length + 1]
+        ((flip Option.bind (maquina Γ).step) (some (cfg .inicio memoria
+          (.dado a :: (codigoLinha q ++ .fimRegistro :: resto)) acumulada [] [] []))) = _
+      rw [inicio_cons]
+      have h := ih (acumulada := .dado a :: acumulada)
+        (memoria := { memoria with esquerda := some (.dado a) })
+      -- a pilha acumula os símbolos na ordem inversa da leitura
+      simpa [codigoLinha, List.reverse_cons, List.append_assoc] using h
+
+private theorem separador_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (tabela consulta : List (Simbolo Γ)) (memoria : Memoria Γ) :
+    (flip Option.bind (maquina Γ).step)
+      (some (cfg .separador memoria (.separador :: tabela) consulta [] [] [] [] [])) =
+    some (cfg .novaLinha { memoria with esquerda := some .separador } tabela
+      consulta [] [] [] [] []) := by
+  simp [maquina, programa, cfg, pilhas, Turing.FinTM2.step, Turing.TM2.step,
+    Turing.TM2.stepAux, flip]
+  congr 2
+  funext k
+  cases k <;> simp [Function.update, pilhas]
+
+private theorem init_cfg {Γ : Type} [Fintype Γ] [DecidableEq Γ] (entrada : List (Simbolo Γ)) :
+    some (Turing.initList (maquina Γ) entrada) =
+      some (cfg .inicio ⟨none, none⟩ entrada [] [] [] [] [] []) := by
+  simp only [Turing.initList, cfg, maquina]
+  congr 2
+  funext k
+  cases k <;> simp [pilhas]
+
+private theorem codigoTabela_length_ge {Γ : Type} (linhas : List (List Γ)) :
+    linhas.length ≤ (codigoTabela linhas).length := by
+  induction linhas with
+  | nil => rfl
+  | cons linha linhas ih =>
+      simp [codigoTabela, codigoLinha]
+      omega
+
+/-- Da entrada inicial à resposta, com offset zero e polinômio no tamanho da entrada. -/
+private theorem buscaCompleta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (linhas : List (List Γ)) :
+    ∃ n,
+      (flip Option.bind (maquina Γ).step)^[n]
+        (some (Turing.initList (maquina Γ) (entradaBusca q linhas))) =
+      some (Turing.haltList (maquina Γ) (codigoResposta (primeiroIndice q linhas))) ∧
+      n ≤ 500 * ((entradaBusca q linhas).length + 1) ^ 2 := by
+  obtain ⟨n, hn, hb⟩ := buscaDesde_eval q linhas 0 ⟨some .separador, none⟩
+  have h1 := inicio_eval (q := q.reverse)
+    (resto := .separador :: codigoTabela linhas) (acumulada := []) (memoria := ⟨none, none⟩)
+  have h2 := separador_eval (tabela := codigoTabela linhas)
+    (consulta := (codigoLinha q.reverse).reverse) (memoria := ⟨some .fimRegistro, none⟩)
+  have h1c := h1
+  simp only [List.append_nil] at h1c
+  have h2c := h2
+  have hrev : (codigoLinha q.reverse).reverse = codigoLinha q := by
+    simp [codigoLinha]
+  rw [hrev] at h1c h2c
+  have h12 := compor (flip Option.bind (maquina Γ).step) h1c
+    (umaIteracao (flip Option.bind (maquina Γ).step) h2c)
+  have hAll := compor (flip Option.bind (maquina Γ).step) h12 hn
+  refine ⟨n + (1 + (q.reverse.length + 1)), ?_, ?_⟩
+  · rw [init_cfg]
+    simpa [entradaBusca, primeiroIndice, codigoResposta, codigoLinha] using hAll
+  · have hlinhas := codigoTabela_length_ge linhas
+    simp only [entradaBusca, List.length_append, List.length_cons, codigoLinha,
+      List.length_map, List.length_reverse] at ⊢
+    simp only [medidaBusca, Nat.add_zero] at hb
+    let A := q.length + (codigoTabela linhas).length + linhas.length + 1
+    let B := q.length + (codigoTabela linhas).length + 3
+    change n ≤ 100 * A ^ 2 at hb
+    have hAB : A ≤ 2 * B := by dsimp [A, B]; omega
+    have hB : 1 ≤ B := by dsimp [B]; omega
+    have hp := Nat.pow_le_pow_left hAB 2
+    have hp' : A ^ 2 ≤ 4 * B ^ 2 := by nlinarith [hp]
+    have hqB : q.length + 2 ≤ 2 * B := by dsimp [B]; omega
+    have hB2 : 2 * B ≤ 2 * B ^ 2 := by nlinarith
+    change n + (1 + (q.length + 1)) ≤ 500 * B ^ 2
+    omega
+
+/-- A procura estrutural genérica é computável em tempo polinomial por esta FinTM2. -/
+noncomputable def primeiroIndice_computaEmTempoPolinomial
+    (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Turing.TM2ComputableInPolyTime
+      (fun p : List Γ × List (List Γ) => entradaBusca p.1 p.2)
+      codigoResposta (fun p : List Γ × List (List Γ) => primeiroIndice p.1 p.2) where
+  tm := maquina Γ
+  inputAlphabet := Equiv.refl _
+  outputAlphabet := Equiv.refl Bool
+  time := 500 * (Polynomial.X + 1) ^ 2
+  outputsFun
+    | (q, linhas) => by
+        let h := buscaCompleta_eval q linhas
+        let n := Classical.choose h
+        have hn := (Classical.choose_spec h).1
+        have hb := (Classical.choose_spec h).2
+        simp only [maquina, Equiv.refl]
+        simp only [List.map_id]
+        refine ⟨⟨n, hn⟩, ?_⟩
+        simpa [n, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_X,
+          Polynomial.eval_pow] using hb
+
+#print axioms TGLExt.TM2ProcuraCodigos.copiaCursor_eval
+#print axioms TGLExt.TM2ProcuraCodigos.restauraConsulta_eval
+#print axioms TGLExt.TM2ProcuraCodigos.carregaCandidato_eval
+#print axioms TGLExt.TM2ProcuraCodigos.compara_iguais_eval
+#print axioms TGLExt.TM2ProcuraCodigos.compara_diferentes_eval
+#print axioms TGLExt.TM2ProcuraCodigos.limpaCursor_eval
+#print axioms TGLExt.TM2ProcuraCodigos.limpaCandidato_eval
+#print axioms TGLExt.TM2ProcuraCodigos.incrementa_eval
+#print axioms TGLExt.TM2ProcuraCodigos.tentativa_diferente_eval
+#print axioms TGLExt.TM2ProcuraCodigos.finalizaPresente_eval
+#print axioms TGLExt.TM2ProcuraCodigos.finalizaAusente_eval
+#print axioms TGLExt.TM2ProcuraCodigos.buscaDesde_eval
+#print axioms TGLExt.TM2ProcuraCodigos.buscaCompleta_eval
+#print axioms TGLExt.TM2ProcuraCodigos.primeiroIndice_computaEmTempoPolinomial
+
+end TGLExt.TM2ProcuraCodigos
+
+
+namespace TGLExt.ProcuraNoNaFita
+
+open TGLExt.ODAGDaEliminacao
+open CLRS.Chapter34
+
+/-- A procura da máquina genérica coincide com `procuraNo` depois do codec. -/
+theorem primeiroIndiceCodigos_encodeNo {n : ℕ} (no : No n) (t : List (No n)) :
+    TM2ProcuraCodigos.primeiroIndice (TM2ProcuraNo.encodeNo no) (t.map TM2ProcuraNo.encodeNo) =
+      procuraNo no t := by
+  induction t with
+  | nil => rfl
+  | cons a t ih =>
+      by_cases h : a = no
+      · subst a
+        simp [TM2ProcuraCodigos.primeiroIndice, procuraNo]
+      · have hc : TM2ProcuraNo.encodeNo a ≠ TM2ProcuraNo.encodeNo no :=
+          fun he => h (TM2ProcuraNo.encodeNo_injective he)
+        simp [TM2ProcuraCodigos.primeiroIndice, procuraNo, h, hc, ih]
+
+/-- As duas codificações de resposta são literalmente a mesma fita. -/
+theorem codigoResposta_e_encodeOptionNat (r : Option ℕ) :
+    TM2ProcuraCodigos.codigoResposta r = TM2ProcuraNo.encodeOptionNat r := by
+  cases r <;> rfl
+
+/-- `procuraNo` tem uma FinTM2 concreta com relógio polinomial. -/
+noncomputable def procuraNo_computaEmTempoPolinomial (n : ℕ) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo))
+      TM2ProcuraCodigos.codigoResposta (fun p => procuraNo p.1 p.2) := by
+  let g := TM2ProcuraCodigos.primeiroIndice_computaEmTempoPolinomial CircuitSym
+  refine
+    { tm := g.tm
+      inputAlphabet := g.inputAlphabet
+      outputAlphabet := g.outputAlphabet
+      time := g.time
+      outputsFun := ?_ }
+  intro p
+  have h := g.outputsFun (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo)
+  simpa only [primeiroIndiceCodigos_encodeNo] using h
+
+#print axioms TGLExt.ProcuraNoNaFita.primeiroIndiceCodigos_encodeNo
+#print axioms TGLExt.ProcuraNoNaFita.procuraNo_computaEmTempoPolinomial
+
+end TGLExt.ProcuraNoNaFita
+
+namespace TGLExt.TM2CopiaTabela
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+open TGLExt.TM2ProcuraCodigos
+
+/-- Controle da extração da tabela após consulta e separador. -/
+inductive Rotulo (Γ : Type) [Fintype Γ] where
+  | consulta | separador | copia | emite | emiteNo (s : Simbolo Γ) | halt
+  deriving DecidableEq, Fintype
+
+/-- Programa que descarta a consulta e copia a tabela para a saída. -/
+noncomputable def programa (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Program (Simbolo Γ) (Simbolo Γ) where
+  Label := Rotulo Γ
+  main := .consulta
+  op
+    | .consulta => .popInput .halt fun s =>
+        if s = .fimRegistro then .separador else .consulta
+    | .separador => .popInput .halt fun s =>
+        if s = .separador then .copia else .halt
+    | .copia => .moveInputWork₁ .emite fun _ => .copia
+    | .emite => .popWork₁ .halt fun s => .emiteNo s
+    | .emiteNo s => .pushOutput s .emite
+    | .halt => .halt
+
+/-- Configuração da cópia, com pilha de trabalho e buffer explícitos. -/
+noncomputable def cfg {Γ : Type} [Fintype Γ] [DecidableEq Γ] (rotulo : Rotulo Γ)
+    (entrada : List (Simbolo Γ)) (trabalho : List (Simbolo Γ) := [])
+    (saida : List (Simbolo Γ) := []) (buffer : Option (Simbolo Γ) := none) :
+    BuilderCfg (programa Γ) :=
+  { initialCfg (programa Γ) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    work₁ := trabalho
+    output := saida }
+
+private theorem consulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (resto trabalho : List (Simbolo Γ)) (saida : List (Simbolo Γ))
+    (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[q.length + 1]
+      (some (cfg .consulta (codigoLinha q ++ .fimRegistro :: resto) trabalho saida buffer)) =
+    some (cfg .separador resto trabalho saida (some .fimRegistro)) := by
+  induction q generalizing buffer with
+  | nil => rfl
+  | cons a q ih =>
+      rw [show (a :: q).length + 1 = (q.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[q.length + 1]
+        (some (cfg .consulta (codigoLinha q ++ .fimRegistro :: resto) trabalho saida
+          (some (.dado a)))) = _
+      exact ih (some (.dado a))
+
+private theorem separador_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (tabela trabalho : List (Simbolo Γ)) (saida : List (Simbolo Γ))
+    (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .separador (.separador :: tabela) trabalho saida buffer)) =
+    some (cfg .copia tabela trabalho saida (some .separador)) := by
+  rfl
+
+private theorem copia_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (tabela trabalho : List (Simbolo Γ)) (saida : List (Simbolo Γ))
+    (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[tabela.length + 1]
+      (some (cfg .copia tabela trabalho saida buffer)) =
+    some (cfg .emite [] (tabela.reverse ++ trabalho) saida) := by
+  induction tabela generalizing trabalho buffer with
+  | nil => rfl
+  | cons a tabela ih =>
+      rw [show (a :: tabela).length + 1 = (tabela.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[tabela.length + 1]
+        (some (cfg .copia tabela (a :: trabalho) saida (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: trabalho) (some a)
+
+private theorem emite_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (trabalho : List (Simbolo Γ)) (saida : List (Simbolo Γ))
+    (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[2 * trabalho.length + 2]
+      (some (cfg .emite [] trabalho saida buffer)) =
+    some (haltCfg (programa Γ) (trabalho.reverse ++ saida)) := by
+  induction trabalho generalizing saida buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [show 2 * (a :: trabalho).length + 2 = (2 * trabalho.length + 2) + 1 + 1 by
+        simp; omega, Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * trabalho.length + 2]
+        (some (cfg .emite [] trabalho (a :: saida) (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+private theorem compor {α : Type} (F : Option α → Option α) {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private theorem umaIteracao {α : Type} (F : Option α → Option α) {x y : Option α}
+    (h : F x = y) : F^[1] x = y := by simpa using h
+
+/-- Execução completa da extração da tabela na semântica independente. -/
+def copiaTabela_run {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (linhas : List (List Γ)) :
+    EvalsToInTime (step (programa Γ)) (initialCfg (programa Γ) (entradaBusca q linhas))
+      (some (haltCfg (programa Γ) (codigoTabela linhas)))
+      (q.length + 3 * (codigoTabela linhas).length + 5) := by
+  have h1 := consulta_eval (q := q.reverse)
+    (resto := .separador :: codigoTabela linhas) (trabalho := []) (saida := []) (buffer := none)
+  have h2 := separador_eval (tabela := codigoTabela linhas) (trabalho := [])
+    (saida := []) (buffer := some .fimRegistro)
+  have h3 := copia_eval (tabela := codigoTabela linhas) (trabalho := [])
+    (saida := []) (buffer := some .separador)
+  have h4 := emite_eval (trabalho := (codigoTabela linhas).reverse ++ [])
+    (saida := []) (buffer := none)
+  have h12 := compor (flip Option.bind (step (programa Γ))) h1
+    (umaIteracao (flip Option.bind (step (programa Γ))) h2)
+  have h13 := compor (flip Option.bind (step (programa Γ))) h12 h3
+  have h14 := compor (flip Option.bind (step (programa Γ))) h13 h4
+  have htempo : 2 * (codigoTabela linhas).length + 2 +
+      ((codigoTabela linhas).length + 1 + (1 + (q.reverse.length + 1))) =
+      q.length + 3 * (codigoTabela linhas).length + 5 := by
+    simp
+    omega
+  rw [← htempo]
+  refine ⟨⟨_, ?_⟩, le_rfl⟩
+  simpa [entradaBusca, cfg, initialCfg, programa] using h14
+
+/-- A cópia compilada produz exatamente a tabela, em tempo linear. -/
+noncomputable def copiaTabela_computaEmTempoPolinomial (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Turing.TM2ComputableInPolyTime (fun p : List Γ × List (List Γ) => entradaBusca p.1 p.2)
+      id (fun p => codigoTabela p.2) := by
+  let tempo : Polynomial ℕ := 4 * Polynomial.X + 5
+  refine
+    { tm := compile (programa Γ)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro p
+  rcases p with ⟨q, linhas⟩
+  have h := compile_evalsToInTime (programa Γ) (copiaTabela_run q linhas)
+  simp only [compile, Equiv.refl]
+  simp only [List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (programa Γ)) (entradaBusca q linhas)
+      (some (codigoTabela linhas)) (q.length + 3 * (codigoTabela linhas).length + 5) := by
+    simpa [Turing.TM2OutputsInTime, encodeCfg_initialCfg, encodeCfg_haltCfg, Option.map_some] using h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simp [tempo, entradaBusca, codigoLinha, Polynomial.eval_add, Polynomial.eval_mul,
+    Polynomial.eval_X]
+  omega
+
+#print axioms TGLExt.TM2CopiaTabela.copiaTabela_run
+#print axioms TGLExt.TM2CopiaTabela.copiaTabela_computaEmTempoPolinomial
+
+end TGLExt.TM2CopiaTabela
+
+
+set_option autoImplicit false
+
+noncomputable section
+
+namespace TGLExt.TM2SameInputQuad
+
+open CLRS CLRS.Chapter34
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Os nove símbolos de circuito recebem códigos distintos em dois símbolos unários. -/
+def encodeCircuito : CircuitSym → UnaryFrameSym × UnaryFrameSym
+  | .inputMark => (.tick, .tick)
+  | .constFalseMark => (.tick, .separator)
+  | .constTrueMark => (.tick, .frameEnd)
+  | .notMark => (.separator, .tick)
+  | .andMark => (.separator, .separator)
+  | .orMark => (.separator, .frameEnd)
+  | .outputMark => (.frameEnd, .tick)
+  | .argMark => (.frameEnd, .separator)
+  | .endMark => (.frameEnd, .frameEnd)
+
+/-- Decodificador com um valor arbitrário fora dos nove códigos válidos. -/
+def decodeCircuito : UnaryFrameSym → UnaryFrameSym → CircuitSym
+  | .tick, .tick => .inputMark
+  | .tick, .separator => .constFalseMark
+  | .tick, .frameEnd => .constTrueMark
+  | .separator, .tick => .notMark
+  | .separator, .separator => .andMark
+  | .separator, .frameEnd => .orMark
+  | .frameEnd, .tick => .outputMark
+  | .frameEnd, .separator => .argMark
+  | .frameEnd, .frameEnd => .endMark
+
+/-- O codec de circuito é inversível à esquerda. -/
+theorem decodeCircuito_encodeCircuito (s : CircuitSym) :
+    decodeCircuito (encodeCircuito s).1 (encodeCircuito s).2 = s := by
+  cases s <;> rfl
+
+/-- Codificação em quatro símbolos, por duas expansões fixas sucessivas. -/
+def quadEncode {Ω : Type} (encode : Ω → CircuitSym × CircuitSym) (input : List Ω) :
+    List UnaryFrameSym :=
+  fixedPairEncode encodeCircuito (fixedPairEncode encode input)
+
+/-- Decodificação em quatro símbolos, na ordem inversa. -/
+def quadDecode {Ω : Type} (decode : CircuitSym → CircuitSym → Ω)
+    (input : List UnaryFrameSym) : List Ω :=
+  fixedPairDecode decode (fixedPairDecode decodeCircuito input)
+
+@[simp] theorem quadEncode_append {Ω : Type} (encode : Ω → CircuitSym × CircuitSym)
+    (left right : List Ω) :
+    quadEncode encode (left ++ right) = quadEncode encode left ++ quadEncode encode right := by
+  simp [quadEncode]
+
+/-- O codec quádruplo recupera exatamente a palavra original. -/
+theorem quadDecode_quadEncode {Ω : Type} (encode : Ω → CircuitSym × CircuitSym)
+    (decode : CircuitSym → CircuitSym → Ω)
+    (hleft : ∀ s, decode (encode s).1 (encode s).2 = s) (input : List Ω) :
+    quadDecode decode (quadEncode encode input) = input := by
+  simp [quadDecode, quadEncode, decodeCircuito_encodeCircuito, hleft]
+
+/-- Duas saídas sobre a mesma entrada podem ser concatenadas usando o codec quádruplo. -/
+noncomputable def sameInputQuad_computableInPolyTime
+    {α Γ Ω : Type} [Fintype Γ] [Fintype Ω] {inputEncoding : α → List Γ}
+    (encode : Ω → CircuitSym × CircuitSym) (decode : CircuitSym → CircuitSym → Ω)
+    (hleft : ∀ s, decode (encode s).1 (encode s).2 = s)
+    {left right : α → List Ω}
+    (M₁ : Turing.TM2ComputableInPolyTime inputEncoding id left)
+    (M₂ : Turing.TM2ComputableInPolyTime inputEncoding id right) :
+    Turing.TM2ComputableInPolyTime inputEncoding id
+      (fun input => left input ++ right input) := by
+  let encΩ := fixedPairEncode_computableInPolyTime encode
+  let encC := fixedPairEncode_computableInPolyTime encodeCircuito
+  let left₁ := Classical.choice (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch M₁ encΩ)
+  let right₁ := Classical.choice (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch M₂ encΩ)
+  let left₂ := Classical.choice (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch left₁ encC)
+  let right₂ := Classical.choice (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch right₁ encC)
+  let joined := unaryFrameSameInputConcat_computableInPolyTime left₂ right₂
+  let decC := fixedPairDecode_computableInPolyTime decodeCircuito
+  let decΩ := fixedPairDecode_computableInPolyTime decode
+  let decoded₁ := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch joined decC)
+  let decoded₂ := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch decoded₁ decΩ)
+  exact
+    { tm := decoded₂.tm
+      inputAlphabet := decoded₂.inputAlphabet
+      outputAlphabet := decoded₂.outputAlphabet
+      time := decoded₂.time
+      outputsFun := fun input => by
+        have run := decoded₂.outputsFun input
+        have hsemantic :
+            quadDecode decode (quadEncode encode (left input) ++ quadEncode encode (right input)) =
+              left input ++ right input := by
+          rw [← quadEncode_append]
+          exact quadDecode_quadEncode encode decode hleft (left input ++ right input)
+        simp only [quadDecode, quadEncode] at hsemantic
+        simp only [Function.comp_def, id_eq] at run
+        rw [hsemantic] at run
+        simpa only [Function.comp_def, id_eq] using run }
+
+#print axioms TGLExt.TM2SameInputQuad.quadDecode_quadEncode
+#print axioms TGLExt.TM2SameInputQuad.sameInputQuad_computableInPolyTime
+
+end TGLExt.TM2SameInputQuad
+
+
+namespace TGLExt.TabelaMaisResposta
+
+open TGLExt.ODAGDaEliminacao
+open CLRS.Chapter34
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Código de um símbolo da procura em dois símbolos de circuito. -/
+def encodeSimbolo : TM2ProcuraCodigos.Simbolo CircuitSym → CircuitSym × CircuitSym
+  | .dado c => (.inputMark, c)
+  | .fimRegistro => (.notMark, .notMark)
+  | .separador => (.outputMark, .outputMark)
+
+/-- Decodificador com valor arbitrário fora dos códigos usados. -/
+def decodeSimbolo : CircuitSym → CircuitSym → TM2ProcuraCodigos.Simbolo CircuitSym
+  | .inputMark, c => .dado c
+  | .notMark, .notMark => .fimRegistro
+  | .outputMark, .outputMark => .separador
+  | _, _ => .dado .constFalseMark
+
+/-- O codec dos símbolos da procura é inversível à esquerda. -/
+theorem decodeSimbolo_encodeSimbolo (s : TM2ProcuraCodigos.Simbolo CircuitSym) :
+    decodeSimbolo (encodeSimbolo s).1 (encodeSimbolo s).2 = s := by
+  cases s <;> rfl
+
+/-- Um bit da resposta vira um payload booleano no alfabeto da procura. -/
+def boolEmSimbolo (b : Bool) : TM2ProcuraCodigos.Simbolo CircuitSym :=
+  .dado (if b then .constTrueMark else .constFalseMark)
+
+/-- A cópia da tabela e a resposta da procura são produzidas juntas, em tempo polinomial. -/
+noncomputable def tabelaMaisResposta_computaEmTempoPolinomial (n : ℕ) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo))
+      id
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.codigoTabela (p.2.map TM2ProcuraNo.encodeNo) ++
+          (TM2ProcuraCodigos.codigoResposta (procuraNo p.1 p.2)).map boolEmSimbolo) := by
+  let busca := ProcuraNoNaFita.procuraNo_computaEmTempoPolinomial n
+  let paraSimboloBase := listMap_computableInPolyTime boolEmSimbolo
+  let paraSimbolo : Turing.TM2ComputableInPolyTime TM2ProcuraCodigos.codigoResposta id
+      (fun r => (TM2ProcuraCodigos.codigoResposta r).map boolEmSimbolo) := by
+    refine
+      { tm := paraSimboloBase.tm
+        inputAlphabet := paraSimboloBase.inputAlphabet
+        outputAlphabet := paraSimboloBase.outputAlphabet
+        time := paraSimboloBase.time
+        outputsFun := ?_ }
+    intro r
+    exact paraSimboloBase.outputsFun (TM2ProcuraCodigos.codigoResposta r)
+  let resposta := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch busca paraSimbolo)
+  let tabelaBase := TM2CopiaTabela.copiaTabela_computaEmTempoPolinomial CircuitSym
+  let tabela : Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.codigoTabela (p.2.map TM2ProcuraNo.encodeNo)) := by
+    refine
+      { tm := tabelaBase.tm
+        inputAlphabet := tabelaBase.inputAlphabet
+        outputAlphabet := tabelaBase.outputAlphabet
+        time := tabelaBase.time
+        outputsFun := ?_ }
+    intro p
+    exact tabelaBase.outputsFun (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo)
+  let joined := TM2SameInputQuad.sameInputQuad_computableInPolyTime
+    encodeSimbolo decodeSimbolo decodeSimbolo_encodeSimbolo tabela resposta
+  simpa only [Function.comp_def] using joined
+
+#print axioms TGLExt.TabelaMaisResposta.tabelaMaisResposta_computaEmTempoPolinomial
+
+end TGLExt.TabelaMaisResposta
+
+namespace TGLExt.TM2CopiaConsulta
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+open TGLExt.TM2ProcuraCodigos
+
+/-- Consulta original, seguida do terminador de registro. -/
+def codigoConsulta {Γ : Type} (q : List Γ) : List (Simbolo Γ) :=
+  codigoLinha q ++ [.fimRegistro]
+
+inductive Rotulo (Γ : Type) [Fintype Γ] where
+  | inicio | le | emiteNo (s : Simbolo Γ) | descarta | halt
+  deriving DecidableEq, Fintype
+
+noncomputable def programa (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Program (Simbolo Γ) (Simbolo Γ) where
+  Label := Rotulo Γ
+  main := .inicio
+  op
+    | .inicio => .pushOutput .fimRegistro .le
+    | .le => .popInput .halt fun s =>
+        if s = .fimRegistro then .descarta else .emiteNo s
+    | .emiteNo s => .pushOutput s .le
+    | .descarta => .popInput .halt fun _ => .descarta
+    | .halt => .halt
+
+noncomputable def cfg {Γ : Type} [Fintype Γ] [DecidableEq Γ] (rotulo : Rotulo Γ)
+    (entrada : List (Simbolo Γ)) (saida : List (Simbolo Γ) := [])
+    (buffer : Option (Simbolo Γ) := none) : BuilderCfg (programa Γ) :=
+  { initialCfg (programa Γ) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem le_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (resto saida : List (Simbolo Γ)) (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[2 * q.length + 1]
+      (some (cfg .le (codigoLinha q ++ .fimRegistro :: resto) saida buffer)) =
+    some (cfg .descarta resto ((codigoLinha q).reverse ++ saida) (some .fimRegistro)) := by
+  induction q generalizing saida buffer with
+  | nil => rfl
+  | cons a q ih =>
+      rw [show 2 * (a :: q).length + 1 = (2 * q.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * q.length + 1]
+        (some (cfg .le (codigoLinha q ++ .fimRegistro :: resto) (.dado a :: saida)
+          (some (.dado a)))) = _
+      simpa [codigoLinha, List.reverse_cons, List.append_assoc] using
+        ih (.dado a :: saida) (some (.dado a))
+
+private theorem descarta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (resto saida : List (Simbolo Γ)) (buffer : Option (Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[resto.length + 2]
+      (some (cfg .descarta resto saida buffer)) =
+    some (haltCfg (programa Γ) saida) := by
+  induction resto generalizing buffer with
+  | nil =>
+      simp [step, stepOp, cfg, programa, initialCfg, haltCfg, flip, Option.bind]
+  | cons a resto ih =>
+      rw [show (a :: resto).length + 2 = (resto.length + 2) + 1 by simp,
+        Function.iterate_succ_apply]
+      exact ih (some a)
+
+private theorem umaIteracao {α : Type} (F : Option α → Option α) {x y : Option α}
+    (h : F x = y) : F^[1] x = y := by simpa using h
+
+private theorem compor {α : Type} (F : Option α → Option α) {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+def copiaConsulta_run {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (linhas : List (List Γ)) :
+    EvalsToInTime (step (programa Γ)) (initialCfg (programa Γ) (entradaBusca q linhas))
+      (some (haltCfg (programa Γ) (codigoConsulta q)))
+      (2 * q.length + (codigoTabela linhas).length + 5) := by
+  have h0 : (flip Option.bind (step (programa Γ)))
+      (some (cfg .inicio (entradaBusca q linhas))) =
+      some (cfg .le (entradaBusca q linhas) [.fimRegistro]) := by rfl
+  have h1 := le_eval (q := q.reverse)
+    (resto := .separador :: codigoTabela linhas) (saida := [.fimRegistro]) (buffer := none)
+  have h2 := descarta_eval (resto := .separador :: codigoTabela linhas)
+    (saida := (codigoLinha q.reverse).reverse ++ [.fimRegistro]) (buffer := some .fimRegistro)
+  have h01 := compor (flip Option.bind (step (programa Γ)))
+    (umaIteracao (flip Option.bind (step (programa Γ))) h0) h1
+  have h02 := compor (flip Option.bind (step (programa Γ))) h01 h2
+  have htempo : ((codigoTabela linhas).length + 1) + 2 +
+      (2 * q.reverse.length + 1 + 1) =
+      2 * q.length + (codigoTabela linhas).length + 5 := by simp; omega
+  rw [← htempo]
+  refine ⟨⟨_, ?_⟩, le_rfl⟩
+  simpa [entradaBusca, codigoConsulta, codigoLinha, cfg, initialCfg, programa] using h02
+
+noncomputable def copiaConsulta_computaEmTempoPolinomial (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Turing.TM2ComputableInPolyTime (fun p : List Γ × List (List Γ) => entradaBusca p.1 p.2)
+      id (fun p => codigoConsulta p.1) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 5
+  refine
+    { tm := compile (programa Γ)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro p
+  rcases p with ⟨q, linhas⟩
+  have h := compile_evalsToInTime (programa Γ) (copiaConsulta_run q linhas)
+  simp only [compile, Equiv.refl]
+  simp only [List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (programa Γ)) (entradaBusca q linhas)
+      (some (codigoConsulta q)) (2 * q.length + (codigoTabela linhas).length + 5) := by
+    simpa [Turing.TM2OutputsInTime, encodeCfg_initialCfg, encodeCfg_haltCfg, Option.map_some] using h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simp [tempo, entradaBusca, codigoLinha, Polynomial.eval_add, Polynomial.eval_mul,
+    Polynomial.eval_X]
+  omega
+
+#print axioms TGLExt.TM2CopiaConsulta.copiaConsulta_run
+#print axioms TGLExt.TM2CopiaConsulta.copiaConsulta_computaEmTempoPolinomial
+
+end TGLExt.TM2CopiaConsulta
+
+
+namespace TGLExt
+
+/-- Bits genéricos no alfabeto da procura, sem depender de CircuitSym. -/
+def boolBit {Γ : Type} (b : Bool) : TM2ProcuraCodigos.Simbolo Γ :=
+  if b then .separador else .fimRegistro
+
+end TGLExt
+
+namespace TGLExt.ConsultaTabelaResposta
+
+open TGLExt.ODAGDaEliminacao
+open StateTransition
+open CLRS.Chapter34
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Controle da cópia seguida do prefixo `separador`. -/
+inductive RotuloPrefixo (Γ : Type) [Fintype Γ] where
+  | copia | emite | emiteNo (s : TM2ProcuraCodigos.Simbolo Γ) | prefixo | halt
+  deriving DecidableEq, Fintype
+
+noncomputable def programaPrefixo (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Program (TM2ProcuraCodigos.Simbolo Γ) (TM2ProcuraCodigos.Simbolo Γ) where
+  Label := RotuloPrefixo Γ
+  main := .copia
+  op
+    | .copia => .moveInputWork₁ .emite fun _ => .copia
+    | .emite => .popWork₁ .prefixo fun s => .emiteNo s
+    | .emiteNo s => .pushOutput s .emite
+    | .prefixo => .pushOutput .separador .halt
+    | .halt => .halt
+
+noncomputable def cfgPrefixo {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (rotulo : RotuloPrefixo Γ) (entrada : List (TM2ProcuraCodigos.Simbolo Γ))
+    (trabalho : List (TM2ProcuraCodigos.Simbolo Γ) := [])
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ) := [])
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ) := none) : BuilderCfg (programaPrefixo Γ) :=
+  { initialCfg (programaPrefixo Γ) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    work₁ := trabalho
+    output := saida }
+
+private theorem copiaPrefixo_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (entrada trabalho : List (TM2ProcuraCodigos.Simbolo Γ))
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programaPrefixo Γ)))^[entrada.length + 1]
+      (some (cfgPrefixo .copia entrada trabalho saida buffer)) =
+    some (cfgPrefixo .emite [] (entrada.reverse ++ trabalho) saida) := by
+  induction entrada generalizing trabalho buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [show (a :: entrada).length + 1 = (entrada.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programaPrefixo Γ)))^[entrada.length + 1]
+        (some (cfgPrefixo .copia entrada (a :: trabalho) saida (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: trabalho) (some a)
+
+private theorem emitePrefixo_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (trabalho : List (TM2ProcuraCodigos.Simbolo Γ))
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programaPrefixo Γ)))^[2 * trabalho.length + 1]
+      (some (cfgPrefixo .emite [] trabalho saida buffer)) =
+    some (cfgPrefixo .prefixo [] [] (trabalho.reverse ++ saida)) := by
+  induction trabalho generalizing saida buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [show 2 * (a :: trabalho).length + 1 = (2 * trabalho.length + 1) + 1 + 1 by
+        simp; omega, Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programaPrefixo Γ)))^[2 * trabalho.length + 1]
+        (some (cfgPrefixo .emite [] trabalho (a :: saida) (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+private theorem prefixo_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programaPrefixo Γ)))^[2]
+      (some (cfgPrefixo .prefixo [] [] saida)) =
+    some (haltCfg (programaPrefixo Γ) (.separador :: saida)) := by
+  rfl
+
+private theorem comporPrefixo {α : Type} (F : Option α → Option α) {n m : ℕ}
+    {x y z : Option α} (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Execução exata de `separador :: entrada`. -/
+def prefixo_run {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (entrada : List (TM2ProcuraCodigos.Simbolo Γ)) :
+    EvalsToInTime (step (programaPrefixo Γ)) (initialCfg (programaPrefixo Γ) entrada)
+      (some (haltCfg (programaPrefixo Γ) (.separador :: entrada)))
+      (3 * entrada.length + 4) := by
+  have h1 := copiaPrefixo_eval (entrada := entrada) (trabalho := []) (saida := []) (buffer := none)
+  have h2 := emitePrefixo_eval (trabalho := entrada.reverse ++ []) (saida := []) (buffer := none)
+  have h1c := h1
+  simp only [List.append_nil] at h1c
+  have h2c := h2
+  simp only [List.append_nil, List.reverse_reverse] at h2c
+  have h12 := comporPrefixo (flip Option.bind (step (programaPrefixo Γ))) h1c h2c
+  have hAll := comporPrefixo (flip Option.bind (step (programaPrefixo Γ))) h12
+    (prefixo_eval (Γ := Γ) (saida := entrada))
+  have htempo : 2 + (2 * entrada.length + 1 + (entrada.length + 1)) =
+      3 * entrada.length + 4 := by omega
+  rw [← htempo]
+  refine ⟨⟨_, ?_⟩, le_rfl⟩
+  simpa [cfgPrefixo, initialCfg, programaPrefixo] using hAll
+
+/-- Contrato de saída do prefixo na semântica independente. -/
+theorem prefixo_builderOutputs {Γ : Type} [Fintype Γ] [DecidableEq Γ] :
+    BuilderOutputs (programaPrefixo Γ)
+      (fun input => .separador :: input) (fun input => 3 * input.length + 4) := by
+  intro input
+  exact ⟨prefixo_run input⟩
+
+/-- Envelope linear do prefixo. -/
+noncomputable def prefixo_polyBound {Γ : Type} [Fintype Γ] [DecidableEq Γ] :
+    PolyBound (fun input : List (TM2ProcuraCodigos.Simbolo Γ) => 3 * input.length + 4) where
+  polynomial := 3 * Polynomial.X + 4
+  bound input := by simp [Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
+
+/-- Prefixo `separador` como TM2 linear, pelo empacotamento verificado de PolyBuilder. -/
+noncomputable def prefixoSeparador_computaEmTempoPolinomial
+    (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Turing.TM2ComputableInPolyTime id id
+      (fun input : List (TM2ProcuraCodigos.Simbolo Γ) => .separador :: input) :=
+  ComputableInPolyTime (programaPrefixo Γ) (fun input => .separador :: input)
+    (fun input => 3 * input.length + 4)
+    (Outputs.of_builder_run prefixo_builderOutputs) prefixo_polyBound
+
+/-- Consulta, tabela e resposta prefixada pelo separador são computadas juntas. -/
+noncomputable def consultaTabelaResposta_computaEmTempoPolinomial (n : ℕ) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : No n × List (No n) =>
+        TM2CopiaConsulta.codigoConsulta (TM2ProcuraNo.encodeNo p.1) ++
+          (TM2ProcuraCodigos.codigoTabela (p.2.map TM2ProcuraNo.encodeNo) ++
+            (.separador ::
+              (TM2ProcuraCodigos.codigoResposta (procuraNo p.1 p.2)).map
+                TGLExt.boolBit))) := by
+  let consultaBase := TM2CopiaConsulta.copiaConsulta_computaEmTempoPolinomial CircuitSym
+  let consulta : Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : No n × List (No n) =>
+        TM2CopiaConsulta.codigoConsulta (TM2ProcuraNo.encodeNo p.1)) := by
+    refine
+      { tm := consultaBase.tm
+        inputAlphabet := consultaBase.inputAlphabet
+        outputAlphabet := consultaBase.outputAlphabet
+        time := consultaBase.time
+        outputsFun := ?_ }
+    intro p
+    exact consultaBase.outputsFun (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo)
+  let tabelaBase := TM2CopiaTabela.copiaTabela_computaEmTempoPolinomial CircuitSym
+  let tabela : Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.codigoTabela (p.2.map TM2ProcuraNo.encodeNo)) := by
+    refine
+      { tm := tabelaBase.tm
+        inputAlphabet := tabelaBase.inputAlphabet
+        outputAlphabet := tabelaBase.outputAlphabet
+        time := tabelaBase.time
+        outputsFun := ?_ }
+    intro p
+    exact tabelaBase.outputsFun (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo)
+  let busca := ProcuraNoNaFita.procuraNo_computaEmTempoPolinomial n
+  let paraSimboloBase := listMap_computableInPolyTime (TGLExt.boolBit (Γ := CircuitSym))
+  let paraSimbolo : Turing.TM2ComputableInPolyTime TM2ProcuraCodigos.codigoResposta id
+      (fun r => (TM2ProcuraCodigos.codigoResposta r).map TGLExt.boolBit) := by
+    refine
+      { tm := paraSimboloBase.tm
+        inputAlphabet := paraSimboloBase.inputAlphabet
+        outputAlphabet := paraSimboloBase.outputAlphabet
+        time := paraSimboloBase.time
+        outputsFun := ?_ }
+    intro r
+    exact paraSimboloBase.outputsFun (TM2ProcuraCodigos.codigoResposta r)
+  let resposta := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch busca paraSimbolo)
+  let respostaMarcada := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch resposta
+      (prefixoSeparador_computaEmTempoPolinomial CircuitSym))
+  let tabelaResposta := TM2SameInputQuad.sameInputQuad_computableInPolyTime
+    TabelaMaisResposta.encodeSimbolo TabelaMaisResposta.decodeSimbolo
+    TabelaMaisResposta.decodeSimbolo_encodeSimbolo tabela respostaMarcada
+  let total := TM2SameInputQuad.sameInputQuad_computableInPolyTime
+    TabelaMaisResposta.encodeSimbolo TabelaMaisResposta.decodeSimbolo
+    TabelaMaisResposta.decodeSimbolo_encodeSimbolo consulta tabelaResposta
+  simpa only [Function.comp_def, List.append_assoc, List.cons_append] using total
+
+#print axioms TGLExt.ConsultaTabelaResposta.consultaTabelaResposta_computaEmTempoPolinomial
+
+end TGLExt.ConsultaTabelaResposta
+
+
+namespace TGLExt.InternoNaFita
+
+open TGLExt.ODAGDaEliminacao
+open StateTransition
+open CLRS.Chapter34
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Controle da transdução consulta-tabela-resposta → resultado do interning. -/
+inductive Rotulo (Γ : Type) [Fintype Γ] where
+  | leConsulta | consultaNo (s : TM2ProcuraCodigos.Simbolo Γ)
+  | leTabela | tabelaNo (s : TM2ProcuraCodigos.Simbolo Γ) | incrementaTabela
+  | leResposta | limpaContador | leZeros | incResposta
+  | emiteZerosAusente | emiteZeroAusente | emiteZerosPresente | emiteZeroPresente
+  | emiteTrueAusente | emiteTruePresente | descartaConsulta | emiteFimConsulta
+  | emiteConsulta | emiteConsultaNo (s : TM2ProcuraCodigos.Simbolo Γ)
+  | emiteTabela | emiteTabelaNo (s : TM2ProcuraCodigos.Simbolo Γ)
+  | fim
+  deriving DecidableEq, Fintype
+
+/-- Programa da transdução final. O contador guarda o número de linhas ou o índice lido. -/
+noncomputable def programa (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Program (TM2ProcuraCodigos.Simbolo Γ) (TM2ProcuraCodigos.Simbolo Γ) where
+  Label := Rotulo Γ
+  main := .leConsulta
+  op
+    | .leConsulta => .popInput .fim fun s =>
+        if s = .fimRegistro then .leTabela else .consultaNo s
+    | .consultaNo s => .pushWork₁ s .leConsulta
+    | .leTabela => .popInput .fim fun s =>
+        if s = .separador then .leResposta else .tabelaNo s
+    | .tabelaNo s => .pushWork₂ s (if s = .fimRegistro then .incrementaTabela else .leTabela)
+    | .incrementaTabela => .inc₁ .leTabela
+    | .leResposta => .popInput .fim fun s =>
+        if s = TGLExt.boolBit false then .emiteZerosAusente
+        else if s = TGLExt.boolBit true then .limpaContador
+        else .fim
+    | .limpaContador => .dec₁ .leZeros .limpaContador
+    | .leZeros => .popInput .emiteZerosPresente fun s =>
+        if s = TGLExt.boolBit false then .incResposta else .fim
+    | .incResposta => .inc₁ .leZeros
+    | .emiteZerosAusente => .dec₁ .emiteTrueAusente .emiteZeroAusente
+    | .emiteZeroAusente => .pushOutput (TGLExt.boolBit false) .emiteZerosAusente
+    | .emiteZerosPresente => .dec₁ .emiteTruePresente .emiteZeroPresente
+    | .emiteZeroPresente => .pushOutput (TGLExt.boolBit false) .emiteZerosPresente
+    | .emiteTrueAusente => .pushOutput (TGLExt.boolBit true) .emiteFimConsulta
+    | .emiteTruePresente => .pushOutput (TGLExt.boolBit true) .descartaConsulta
+    | .descartaConsulta => .popWork₁ .emiteTabela fun _ => .descartaConsulta
+    | .emiteFimConsulta => .pushOutput .fimRegistro .emiteConsulta
+    | .emiteConsulta => .popWork₁ .emiteTabela fun s => .emiteConsultaNo s
+    | .emiteConsultaNo s => .pushOutput s .emiteConsulta
+    | .emiteTabela => .popWork₂ .fim fun s => .emiteTabelaNo s
+    | .emiteTabelaNo s => .pushOutput s .emiteTabela
+    | .fim => .halt
+
+/-- Configuração com as duas pilhas, a saída e o contador unário explícitos. -/
+noncomputable def cfg {Γ : Type} [Fintype Γ] [DecidableEq Γ] (rotulo : Rotulo Γ)
+    (entrada : List (TM2ProcuraCodigos.Simbolo Γ))
+    (consulta tabela : List (TM2ProcuraCodigos.Simbolo Γ) := [])
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ) := [])
+    (contador : List Unit := []) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ) := none)
+    (teste : Bool := false) (bufferDois : Option (TM2ProcuraCodigos.Simbolo Γ) := none) :
+    BuilderCfg (programa Γ) :=
+  { initialCfg (programa Γ) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    buffer₂ := bufferDois
+    test := teste
+    work₁ := consulta
+    work₂ := tabela
+    output := saida
+    counter₁ := contador }
+
+/-- A leitura da consulta termina no começo da tabela, com a consulta invertida. -/
+private theorem leConsulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (resto consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[2 * q.length + 1]
+      (some (cfg .leConsulta (TM2ProcuraCodigos.codigoLinha q ++ .fimRegistro :: resto)
+        consulta tabela saida contador buffer)) =
+    some (cfg .leTabela resto ((TM2ProcuraCodigos.codigoLinha q).reverse ++ consulta)
+      tabela saida contador (some .fimRegistro)) := by
+  induction q generalizing consulta buffer with
+  | nil => rfl
+  | cons a q ih =>
+      rw [show 2 * (a :: q).length + 1 = (2 * q.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * q.length + 1]
+        (some (cfg .leConsulta (TM2ProcuraCodigos.codigoLinha q ++ .fimRegistro :: resto)
+          (.dado a :: consulta) tabela saida contador (some (.dado a)))) = _
+      simpa [TM2ProcuraCodigos.codigoLinha, List.reverse_cons, List.append_assoc] using
+        ih (.dado a :: consulta) (some (.dado a))
+
+private theorem compor {α : Type} (F : Option α → Option α) {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Uma linha da tabela é transferida, com seu terminador, e contada uma vez. -/
+private theorem leTabelaLinha_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (linha : List Γ) (resto consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[2 * linha.length + 3]
+      (some (cfg .leTabela (TM2ProcuraCodigos.codigoLinha linha ++ .fimRegistro :: resto)
+        consulta tabela saida contador buffer)) =
+    some (cfg .leTabela resto consulta
+      (.fimRegistro :: (TM2ProcuraCodigos.codigoLinha linha).reverse ++ tabela)
+      saida (() :: contador) (some .fimRegistro)) := by
+  induction linha generalizing tabela buffer with
+  | nil => rfl
+  | cons a linha ih =>
+      rw [show 2 * (a :: linha).length + 3 = (2 * linha.length + 3) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * linha.length + 3]
+        (some (cfg .leTabela (TM2ProcuraCodigos.codigoLinha linha ++ .fimRegistro :: resto)
+          consulta (.dado a :: tabela) saida contador (some (.dado a)))) = _
+      simpa [TM2ProcuraCodigos.codigoLinha, List.reverse_cons, List.append_assoc] using
+        ih (.dado a :: tabela) (some (.dado a))
+
+/-- A leitura da tabela conta seus registros e termina no primeiro símbolo da resposta. -/
+private theorem leTabela_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (linhas : List (List Γ)) (resposta consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) :
+    (flip Option.bind (step (programa Γ)))^[
+        2 * (TM2ProcuraCodigos.codigoTabela linhas).length + linhas.length + 1]
+      (some (cfg .leTabela (TM2ProcuraCodigos.codigoTabela linhas ++ .separador :: resposta)
+        consulta tabela saida contador buffer)) =
+    some (cfg .leResposta resposta consulta
+      ((TM2ProcuraCodigos.codigoTabela linhas).reverse ++ tabela) saida
+      (List.replicate linhas.length () ++ contador) (some .separador)) := by
+  induction linhas generalizing tabela contador buffer with
+  | nil => rfl
+  | cons linha linhas ih =>
+      have hrow := leTabelaLinha_eval (linha := linha)
+        (resto := TM2ProcuraCodigos.codigoTabela linhas ++ .separador :: resposta)
+        (consulta := consulta) (tabela := tabela) (saida := saida)
+        (contador := contador) (buffer := buffer)
+      have hrest := ih (tabela := .fimRegistro ::
+          (TM2ProcuraCodigos.codigoLinha linha).reverse ++ tabela)
+        (contador := () :: contador) (buffer := some .fimRegistro)
+      have hAll := compor (flip Option.bind (step (programa Γ))) hrow hrest
+      have htempo :
+          (2 * (TM2ProcuraCodigos.codigoTabela linhas).length + linhas.length + 1) +
+            (2 * linha.length + 3) =
+          2 * (TM2ProcuraCodigos.codigoTabela (linha :: linhas)).length +
+            (linha :: linhas).length + 1 := by
+        simp only [TM2ProcuraCodigos.codigoTabela, TM2ProcuraCodigos.codigoLinha,
+          List.flatMap_cons, List.length_append, List.length_flatMap, List.length_cons,
+          List.length_map, List.length_nil]
+        ring
+      rw [← htempo]
+      simpa [TM2ProcuraCodigos.codigoTabela, List.reverse_cons, List.append_assoc,
+        List.replicate_add] using hAll
+
+#print axioms TGLExt.InternoNaFita.leConsulta_eval
+#print axioms TGLExt.InternoNaFita.leTabela_eval
+
+private theorem leResposta_ausente {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .leResposta [boolBit false] consulta tabela saida contador buffer teste)) =
+    some (cfg .emiteZerosAusente [] consulta tabela saida contador
+      (some (boolBit false)) teste) := by
+  rfl
+
+private theorem leResposta_presente {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (i : ℕ) (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .leResposta (boolBit true :: List.replicate i (boolBit false))
+        consulta tabela saida contador buffer teste)) =
+    some (cfg .limpaContador (List.replicate i (boolBit false)) consulta tabela saida contador
+      (some (boolBit true)) teste) := by
+  rfl
+
+/-- A presença descarta o antigo número de linhas antes de ler o índice. -/
+private theorem limpaContador_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (contador : List Unit) (entrada consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[contador.length + 1]
+      (some (cfg .limpaContador entrada consulta tabela saida contador buffer teste)) =
+    some (cfg .leZeros entrada consulta tabela saida [] buffer false) := by
+  induction contador generalizing teste with
+  | nil => rfl
+  | cons a contador ih =>
+      rw [show (a :: contador).length + 1 = (contador.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[contador.length + 1]
+        (some (cfg .limpaContador entrada consulta tabela saida contador buffer true)) = _
+      exact ih true
+
+/-- Cada zero da resposta acrescenta uma unidade ao contador. -/
+private theorem leZeros_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (i : ℕ) (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (contador : List Unit) (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+      (some (cfg .leZeros (List.replicate i (boolBit false)) consulta tabela saida contador buffer teste)) =
+    some (cfg .emiteZerosPresente [] consulta tabela saida
+      (List.replicate i () ++ contador) none teste) := by
+  induction i generalizing contador buffer with
+  | zero => rfl
+  | succ i ih =>
+      rw [show 2 * (i + 1) + 1 = (2 * i + 1) + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+        (some (cfg .leZeros (List.replicate i (boolBit false)) consulta tabela saida
+          (() :: contador) (some (boolBit false)) teste)) = _
+      simpa [List.replicate_add, List.append_assoc] using
+        ih (() :: contador) (some (boolBit false))
+
+private theorem replicate_cons_append {α : Type} (a : α) (i : ℕ) (xs : List α) :
+    List.replicate i a ++ a :: xs = a :: (List.replicate i a ++ xs) := by
+  induction i with
+  | zero => rfl
+  | succ i ih => simp [List.replicate_succ, ih, List.append_assoc]
+
+/-- Drenar o contador produz exatamente os zeros da resposta presente. -/
+private theorem emiteZeros_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (presente : Bool) (i : ℕ) (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+      (some (cfg (if presente then .emiteZerosPresente else .emiteZerosAusente) []
+        consulta tabela saida (List.replicate i ()) buffer teste)) =
+    some (cfg (if presente then .emiteTruePresente else .emiteTrueAusente) []
+      consulta tabela (List.replicate i (boolBit false) ++ saida) [] buffer false) := by
+  induction i generalizing saida teste presente with
+  | zero => cases presente <;> rfl
+  | succ i ih =>
+      cases presente with
+      | false =>
+          rw [show 2 * (i + 1) + 1 = (2 * i + 1) + 1 + 1 by omega,
+            Function.iterate_succ_apply, Function.iterate_succ_apply]
+          simp only [List.replicate_succ, Bool.false_eq_true, if_false, if_true]
+          change (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+            (some (cfg .emiteZerosAusente [] consulta tabela (boolBit false :: saida)
+              (List.replicate i ()) buffer true)) = _
+          simpa [replicate_cons_append] using
+            ih false (boolBit false :: saida) true
+      | true =>
+          rw [show 2 * (i + 1) + 1 = (2 * i + 1) + 1 + 1 by omega,
+            Function.iterate_succ_apply, Function.iterate_succ_apply]
+          simp only [List.replicate_succ, Bool.false_eq_true, if_false, if_true]
+          change (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+            (some (cfg .emiteZerosPresente [] consulta tabela (boolBit false :: saida)
+              (List.replicate i ()) buffer true)) = _
+          simpa [replicate_cons_append] using
+            ih true (boolBit false :: saida) true
+
+private theorem emiteTrueAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .emiteTrueAusente [] consulta tabela saida [] buffer teste)) =
+    some (cfg .emiteFimConsulta [] consulta tabela (boolBit true :: saida) [] buffer teste) := by
+  rfl
+
+private theorem emiteTruePresente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .emiteTruePresente [] consulta tabela saida [] buffer teste)) =
+    some (cfg .descartaConsulta [] consulta tabela (boolBit true :: saida) [] buffer teste) := by
+  rfl
+
+/-- No ramo presente, a consulta não é emitida: ela é integralmente descartada. -/
+private theorem descartaConsulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer bufferDois : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[consulta.length + 1]
+      (some (cfg .descartaConsulta [] consulta tabela saida [] buffer teste bufferDois)) =
+    some (cfg .emiteTabela [] [] tabela saida [] none teste bufferDois) := by
+  induction consulta generalizing buffer with
+  | nil => rfl
+  | cons a consulta ih =>
+      rw [show (a :: consulta).length + 1 = (consulta.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[consulta.length + 1]
+        (some (cfg .descartaConsulta [] consulta tabela saida [] (some a) teste bufferDois)) = _
+      exact ih (some a)
+
+private theorem emiteFimConsulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .emiteFimConsulta [] consulta tabela saida [] buffer teste)) =
+    some (cfg .emiteConsulta [] consulta tabela (.fimRegistro :: saida) [] buffer teste) := by
+  rfl
+
+/-- A consulta guardada invertida é devolvida à saída na ordem original. -/
+private theorem emiteConsulta_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[2 * consulta.length + 1]
+      (some (cfg .emiteConsulta [] consulta tabela saida [] buffer teste)) =
+    some (cfg .emiteTabela [] [] tabela (consulta.reverse ++ saida) [] none teste) := by
+  induction consulta generalizing saida buffer with
+  | nil => rfl
+  | cons a consulta ih =>
+      rw [show 2 * (a :: consulta).length + 1 = (2 * consulta.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * consulta.length + 1]
+        (some (cfg .emiteConsulta [] consulta tabela (a :: saida) [] (some a) teste)) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+/-- A tabela preservada na segunda pilha é emitida sem alteração. -/
+private theorem emiteTabela_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer bufferDois : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[2 * tabela.length + 1]
+      (some (cfg .emiteTabela [] [] tabela saida [] buffer teste bufferDois)) =
+    some (cfg .fim [] [] [] (tabela.reverse ++ saida) [] buffer teste) := by
+  induction tabela generalizing saida bufferDois with
+  | nil => rfl
+  | cons a tabela ih =>
+      rw [show 2 * (a :: tabela).length + 1 = (2 * tabela.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa Γ)))^[2 * tabela.length + 1]
+        (some (cfg .emiteTabela [] [] tabela (a :: saida) [] buffer teste (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+private theorem fim_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (saida : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))
+      (some (cfg .fim [] [] [] saida [] buffer teste)) =
+    some (haltCfg (programa Γ) saida) := by
+  rfl
+
+private theorem umaEtapa {α : Type} (F : Option α → Option α) {x y : Option α}
+    (h : F x = y) : F^[1] x = y := by simpa
+
+/-- Caminho completo da ausência: acrescenta a consulta e devolve o antigo número de linhas. -/
+private theorem respostaAusente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (linhas : List (List Γ)) (consulta tabela : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[
+        2 * linhas.length + 2 * consulta.length + 2 * tabela.length + 7]
+      (some (cfg .leResposta [boolBit false] consulta tabela []
+        (List.replicate linhas.length ()) buffer teste)) =
+    some (haltCfg (programa Γ)
+      (tabela.reverse ++ consulta.reverse ++ .fimRegistro :: boolBit true ::
+        List.replicate linhas.length (boolBit false))) := by
+  have h0 := umaEtapa _ (leResposta_ausente (Γ := Γ) consulta tabela []
+    (List.replicate linhas.length ()) buffer teste)
+  have h1 : (flip Option.bind (step (programa Γ)))^[2 * linhas.length + 1]
+      (some (cfg .emiteZerosAusente [] consulta tabela []
+        (List.replicate linhas.length ()) (some (boolBit false)) teste)) =
+    some (cfg .emiteTrueAusente [] consulta tabela
+      (List.replicate linhas.length (boolBit false)) [] (some (boolBit false)) false) := by
+    simpa using emiteZeros_eval (Γ := Γ) false linhas.length consulta tabela []
+      (some (boolBit false)) teste
+  have h2 := umaEtapa _ (emiteTrueAusente_eval (Γ := Γ) consulta tabela
+    (List.replicate linhas.length (boolBit false)) (some (boolBit false)) false)
+  have h3 := umaEtapa _ (emiteFimConsulta_eval (Γ := Γ) consulta tabela
+    (boolBit true :: List.replicate linhas.length (boolBit false))
+    (some (boolBit false)) false)
+  have h4 := emiteConsulta_eval (Γ := Γ) consulta tabela
+    (.fimRegistro :: boolBit true :: List.replicate linhas.length (boolBit false))
+    (some (boolBit false)) false
+  have h5 := emiteTabela_eval (Γ := Γ) tabela
+    (consulta.reverse ++ .fimRegistro :: boolBit true ::
+      List.replicate linhas.length (boolBit false)) none none false
+  have h6 := umaEtapa _ (fim_eval (Γ := Γ)
+    (tabela.reverse ++ (consulta.reverse ++ .fimRegistro :: boolBit true ::
+      List.replicate linhas.length (boolBit false))) none false)
+  have h01 := compor (flip Option.bind (step (programa Γ))) (n := 1) h0 h1
+  have h012 := compor (flip Option.bind (step (programa Γ))) h01 h2
+  have h0123 := compor (flip Option.bind (step (programa Γ))) h012 h3
+  have h01234 := compor (flip Option.bind (step (programa Γ))) h0123 h4
+  have h012345 := compor (flip Option.bind (step (programa Γ))) h01234 h5
+  have hAll := compor (flip Option.bind (step (programa Γ))) h012345 h6
+  have htempo :
+      1 + ((2 * tabela.length + 1) + ((2 * consulta.length + 1) +
+        (1 + (1 + ((2 * linhas.length + 1) + 1))))) =
+      2 * linhas.length + 2 * consulta.length + 2 * tabela.length + 7 := by omega
+  rw [← htempo]
+  simpa [List.append_assoc] using hAll
+
+/-- Caminho completo da presença: conserva a tabela e devolve o índice lido. -/
+private theorem respostaPresente_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (linhas : List (List Γ)) (i : ℕ) (consulta tabela : List (TM2ProcuraCodigos.Simbolo Γ))
+    (buffer : Option (TM2ProcuraCodigos.Simbolo Γ)) (teste : Bool) :
+    (flip Option.bind (step (programa Γ)))^[
+        linhas.length + 4 * i + consulta.length + 2 * tabela.length + 8]
+      (some (cfg .leResposta (boolBit true :: List.replicate i (boolBit false))
+        consulta tabela [] (List.replicate linhas.length ()) buffer teste)) =
+    some (haltCfg (programa Γ)
+      (tabela.reverse ++ boolBit true :: List.replicate i (boolBit false))) := by
+  have h0 := umaEtapa _ (leResposta_presente (Γ := Γ) i consulta tabela []
+    (List.replicate linhas.length ()) buffer teste)
+  have h1 : (flip Option.bind (step (programa Γ)))^[linhas.length + 1]
+      (some (cfg .limpaContador (List.replicate i (boolBit false)) consulta tabela []
+        (List.replicate linhas.length ()) (some (boolBit true)) teste)) =
+    some (cfg .leZeros (List.replicate i (boolBit false)) consulta tabela [] []
+      (some (boolBit true)) false) := by
+    simpa using limpaContador_eval (Γ := Γ) (List.replicate linhas.length ())
+      (List.replicate i (boolBit false)) consulta tabela [] (some (boolBit true)) teste
+  have h2 : (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+      (some (cfg .leZeros (List.replicate i (boolBit false)) consulta tabela [] []
+        (some (boolBit true)) false)) =
+    some (cfg .emiteZerosPresente [] consulta tabela [] (List.replicate i ()) none false) := by
+    simpa using leZeros_eval (Γ := Γ) i consulta tabela [] [] (some (boolBit true)) false
+  have h3 : (flip Option.bind (step (programa Γ)))^[2 * i + 1]
+      (some (cfg .emiteZerosPresente [] consulta tabela [] (List.replicate i ()) none false)) =
+    some (cfg .emiteTruePresente [] consulta tabela (List.replicate i (boolBit false)) []
+      none false) := by
+    simpa using emiteZeros_eval (Γ := Γ) true i consulta tabela [] none false
+  have h4 := umaEtapa _ (emiteTruePresente_eval (Γ := Γ) consulta tabela
+    (List.replicate i (boolBit false)) none false)
+  have h45 := descartaConsulta_eval (Γ := Γ) consulta tabela
+    (boolBit true :: List.replicate i (boolBit false)) none none false
+  have h5 := emiteTabela_eval (Γ := Γ) tabela
+    (boolBit true :: List.replicate i (boolBit false)) none none false
+  have h6 := umaEtapa _ (fim_eval (Γ := Γ)
+    (tabela.reverse ++ boolBit true :: List.replicate i (boolBit false)) none false)
+  have h01 := compor (flip Option.bind (step (programa Γ))) (n := 1) h0 h1
+  have h012 := compor (flip Option.bind (step (programa Γ))) h01 h2
+  have h0123 := compor (flip Option.bind (step (programa Γ))) h012 h3
+  have h01234 := compor (flip Option.bind (step (programa Γ))) h0123 h4
+  have h012345 := compor (flip Option.bind (step (programa Γ))) h01234 h45
+  have h0123456 := compor (flip Option.bind (step (programa Γ))) h012345 h5
+  have hAll := compor (flip Option.bind (step (programa Γ))) h0123456 h6
+  have htempo :
+      1 + ((2 * tabela.length + 1) + ((consulta.length + 1) + (1 + ((2 * i + 1) +
+        ((2 * i + 1) + ((List.replicate linhas.length ()).length + 1 + 1)))))) =
+      linhas.length + 4 * i + consulta.length + 2 * tabela.length + 8 := by
+    simp only [List.length_replicate]
+    omega
+  rw [← htempo]
+  simpa [List.append_assoc] using hAll
+
+/-- Entrada da transdução: consulta, tabela e resposta já produzidas juntas. -/
+def entradaInterno {Γ : Type} (q : List Γ) (linhas : List (List Γ)) (r : Option ℕ) :
+    List (TM2ProcuraCodigos.Simbolo Γ) :=
+  TM2CopiaConsulta.codigoConsulta q ++
+    (TM2ProcuraCodigos.codigoTabela linhas ++
+      (.separador :: (TM2ProcuraCodigos.codigoResposta r).map TGLExt.boolBit))
+
+/-- Saída: se o nome é novo, sua linha é acrescentada; o índice sempre vem depois. -/
+def saidaInterno {Γ : Type} (q : List Γ) (linhas : List (List Γ)) : Option ℕ →
+    List (TM2ProcuraCodigos.Simbolo Γ)
+  | none =>
+      TM2ProcuraCodigos.codigoTabela (linhas ++ [q]) ++
+        (TM2ProcuraCodigos.codigoResposta (some linhas.length)).map TGLExt.boolBit
+  | some i =>
+      TM2ProcuraCodigos.codigoTabela linhas ++
+        (TM2ProcuraCodigos.codigoResposta (some i)).map TGLExt.boolBit
+
+/-- Custos exatos dos dois caminhos, incluindo a limpeza das pilhas. -/
+def passosInterno {Γ : Type} (q : List Γ) (linhas : List (List Γ)) : Option ℕ → ℕ
+  | none => 4 * q.length + 4 * (TM2ProcuraCodigos.codigoTabela linhas).length +
+      3 * linhas.length + 9
+  | some i => 3 * q.length + 4 * (TM2ProcuraCodigos.codigoTabela linhas).length +
+      2 * linhas.length + 4 * i + 10
+
+/-- Execução completa do interning desde a fita produzida pela procura. -/
+def interno_run {Γ : Type} [Fintype Γ] [DecidableEq Γ]
+    (q : List Γ) (linhas : List (List Γ)) (r : Option ℕ) :
+    EvalsToInTime (step (programa Γ)) (initialCfg (programa Γ) (entradaInterno q linhas r))
+      (some (haltCfg (programa Γ) (saidaInterno q linhas r))) (passosInterno q linhas r) := by
+  have h1 := leConsulta_eval (Γ := Γ) q
+    (TM2ProcuraCodigos.codigoTabela linhas ++ .separador ::
+      (TM2ProcuraCodigos.codigoResposta r).map TGLExt.boolBit) [] [] [] [] none
+  have h2 := leTabela_eval (Γ := Γ) linhas
+    ((TM2ProcuraCodigos.codigoResposta r).map TGLExt.boolBit)
+    (TM2ProcuraCodigos.codigoLinha q).reverse [] [] [] (some .fimRegistro)
+  simp only [List.append_nil] at h1 h2
+  have h12 := compor (flip Option.bind (step (programa Γ))) h1 h2
+  cases r with
+  | none =>
+      have h3 := respostaAusente_eval (Γ := Γ) linhas
+        (TM2ProcuraCodigos.codigoLinha q).reverse
+        (TM2ProcuraCodigos.codigoTabela linhas).reverse (some .separador) false
+      have hAll := compor (flip Option.bind (step (programa Γ))) h12 h3
+      have htempo :
+          (2 * linhas.length + 2 * (TM2ProcuraCodigos.codigoLinha q).reverse.length +
+            2 * (TM2ProcuraCodigos.codigoTabela linhas).reverse.length + 7) +
+            ((2 * (TM2ProcuraCodigos.codigoTabela linhas).length + linhas.length + 1) +
+              (2 * q.length + 1)) = passosInterno q linhas none := by
+        simp [passosInterno, TM2ProcuraCodigos.codigoLinha]
+        omega
+      rw [← htempo]
+      refine ⟨⟨_, ?_⟩, le_rfl⟩
+      simpa [entradaInterno, saidaInterno, cfg, initialCfg, programa,
+        TM2CopiaConsulta.codigoConsulta, TM2ProcuraCodigos.codigoResposta,
+        TM2ProcuraCodigos.codigoTabela,
+        List.map_append, List.append_assoc] using hAll
+  | some i =>
+      simp [TM2ProcuraCodigos.codigoResposta] at h12
+      have h3 := respostaPresente_eval (Γ := Γ) linhas i
+        (TM2ProcuraCodigos.codigoLinha q).reverse
+        (TM2ProcuraCodigos.codigoTabela linhas).reverse (some .separador) false
+      have hAll := compor (flip Option.bind (step (programa Γ))) h12 h3
+      have htempo :
+          (linhas.length + 4 * i + (TM2ProcuraCodigos.codigoLinha q).reverse.length +
+            2 * (TM2ProcuraCodigos.codigoTabela linhas).reverse.length + 8) +
+            ((2 * (TM2ProcuraCodigos.codigoTabela linhas).length + linhas.length + 1) +
+              (2 * q.length + 1)) = passosInterno q linhas (some i) := by
+        simp [passosInterno, TM2ProcuraCodigos.codigoLinha]
+        omega
+      rw [← htempo]
+      refine ⟨⟨_, ?_⟩, le_rfl⟩
+      simpa [entradaInterno, saidaInterno, cfg, initialCfg, programa,
+        TM2CopiaConsulta.codigoConsulta, TM2ProcuraCodigos.codigoResposta,
+        List.append_assoc] using hAll
+
+private theorem tabela_length_ge {Γ : Type} (linhas : List (List Γ)) :
+    linhas.length ≤ (TM2ProcuraCodigos.codigoTabela linhas).length := by
+  induction linhas with
+  | nil => rfl
+  | cons linha linhas ih =>
+      simp only [TM2ProcuraCodigos.codigoTabela, List.flatMap_cons, List.length_append,
+        List.length_cons, TM2ProcuraCodigos.codigoLinha, List.length_map] at ih ⊢
+      omega
+
+/-- A transdução final tem relógio linear no comprimento da fita. -/
+noncomputable def internoAux_computaEmTempoPolinomial (Γ : Type) [Fintype Γ] [DecidableEq Γ] :
+    Turing.TM2ComputableInPolyTime
+      (fun p : List Γ × (List (List Γ) × Option ℕ) => entradaInterno p.1 p.2.1 p.2.2) id
+      (fun p : List Γ × (List (List Γ) × Option ℕ) => saidaInterno p.1 p.2.1 p.2.2) := by
+  let tempo : Polynomial ℕ := 8 * Polynomial.X + 16
+  refine
+    { tm := compile (programa Γ)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro p
+  rcases p with ⟨q, linhas, r⟩
+  have h := compile_evalsToInTime (programa Γ) (interno_run q linhas r)
+  simp only [compile, Equiv.refl]
+  simp only [List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (programa Γ)) (entradaInterno q linhas r)
+      (some (saidaInterno q linhas r)) (passosInterno q linhas r) := by
+    simpa [Turing.TM2OutputsInTime, encodeCfg_initialCfg, encodeCfg_haltCfg, Option.map_some] using h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  have hlinhas := tabela_length_ge linhas
+  cases r <;>
+    simp [tempo, entradaInterno, passosInterno, TM2CopiaConsulta.codigoConsulta,
+      TM2ProcuraCodigos.codigoResposta, TM2ProcuraCodigos.codigoLinha,
+      Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] <;> omega
+
+/-- Codificação do par `(tabela resultante, índice)` devolvido por `internoNo`. -/
+def codigoResultadoInterno {n : ℕ} (r : List (No n) × ℕ) :
+    List (TM2ProcuraCodigos.Simbolo CircuitSym) :=
+  TM2ProcuraCodigos.codigoTabela (r.1.map TM2ProcuraNo.encodeNo) ++
+    (TM2ProcuraCodigos.codigoResposta (some r.2)).map TGLExt.boolBit
+
+/-- A saída da fita coincide com o interning funcional nos dois casos. -/
+theorem saidaInterno_internoNo {n : ℕ} (no : No n) (t : List (No n)) :
+    saidaInterno (TM2ProcuraNo.encodeNo no) (t.map TM2ProcuraNo.encodeNo) (procuraNo no t) =
+      codigoResultadoInterno (internoNo no t) := by
+  cases h : procuraNo no t with
+  | none =>
+      simp [saidaInterno, codigoResultadoInterno, internoNo, h, List.map_append]
+  | some i =>
+      simp [saidaInterno, codigoResultadoInterno, internoNo, h]
+
+/-- `internoNo` inteiro: procura, preserva ou acrescenta a linha e escreve o índice. -/
+noncomputable def internoNo_computaEmTempoPolinomial (n : ℕ) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : No n × List (No n) => codigoResultadoInterno (internoNo p.1 p.2)) := by
+  let base := ConsultaTabelaResposta.consultaTabelaResposta_computaEmTempoPolinomial n
+  let anterior : Turing.TM2ComputableInPolyTime
+      (fun p : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo p.1)
+          (p.2.map TM2ProcuraNo.encodeNo))
+      (fun t : List CircuitSym × (List (List CircuitSym) × Option ℕ) =>
+        entradaInterno t.1 t.2.1 t.2.2)
+      (fun p : No n × List (No n) =>
+        (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo, procuraNo p.1 p.2)) := by
+    refine
+      { tm := base.tm
+        inputAlphabet := base.inputAlphabet
+        outputAlphabet := base.outputAlphabet
+        time := base.time
+        outputsFun := ?_ }
+    intro p
+    simpa [entradaInterno] using base.outputsFun p
+  let aux := internoAux_computaEmTempoPolinomial CircuitSym
+  let total := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch anterior aux)
+  simpa only [Function.comp_def, saidaInterno_internoNo] using total
+
+#print axioms TGLExt.InternoNaFita.emiteZeros_eval
+#print axioms TGLExt.InternoNaFita.respostaAusente_eval
+#print axioms TGLExt.InternoNaFita.respostaPresente_eval
+#print axioms TGLExt.InternoNaFita.interno_run
+#print axioms TGLExt.InternoNaFita.internoAux_computaEmTempoPolinomial
+#print axioms TGLExt.InternoNaFita.internoNo_computaEmTempoPolinomial
+
+end TGLExt.InternoNaFita
+
+
+namespace TGLExt.PreparaBinarioNaFita
+
+open StateTransition
+open CLRS.Chapter34
+open CLRS.Chapter34.Turing.PolyBuilder
+open TGLExt.ODAGDaEliminacao
+
+/-- Controle do preparador de um nó `E` ou `OU` a partir de dois IDs e uma tabela. -/
+inductive Rotulo where
+  | carrega | tabela | tabelaNo (s : TM2ProcuraCodigos.Simbolo CircuitSym)
+  | separador | fimConsulta | carregaB | carregaBNo (s : TM2ProcuraCodigos.Simbolo CircuitSym)
+  | carregaA | tag | emiteA | emiteANo (s : TM2ProcuraCodigos.Simbolo CircuitSym)
+  | emiteB | emiteBNo (s : TM2ProcuraCodigos.Simbolo CircuitSym) | fim
+  deriving DecidableEq, Fintype
+
+/-- As duas reversões dos IDs e da tabela são feitas explicitamente nas pilhas. -/
+noncomputable def programa (conjuncao : Bool) :
+    Program (TM2ProcuraCodigos.Simbolo CircuitSym) (TM2ProcuraCodigos.Simbolo CircuitSym) where
+  Label := Rotulo
+  main := .carrega
+  op
+    | .carrega => .moveInputWork₁ .tabela fun _ => .carrega
+    | .tabela => .popWork₁ .fim fun s =>
+        if s = .separador then .separador else .tabelaNo s
+    | .tabelaNo s => .pushOutput s .tabela
+    | .separador => .pushOutput .separador .fimConsulta
+    | .fimConsulta => .pushOutput .fimRegistro .carregaB
+    | .carregaB => .popWork₁ .fim fun s =>
+        if s = .fimRegistro then .carregaA else .carregaBNo s
+    | .carregaBNo s => .pushWork₂ s .carregaB
+    | .carregaA => .moveWork₁Input .tag fun _ => .carregaA
+    | .tag => .pushOutput (.dado (if conjuncao then .andMark else .orMark)) .emiteA
+    | .emiteA => .popInput .emiteB fun s => .emiteANo s
+    | .emiteANo s => .pushOutput s .emiteA
+    | .emiteB => .popWork₂ .fim fun s => .emiteBNo s
+    | .emiteBNo s => .pushOutput s .emiteB
+    | .fim => .halt
+
+/-- Configuração com entrada, duas pilhas, saída e dois buffers explícitos. -/
+noncomputable def cfg (conjuncao : Bool) (rotulo : Rotulo)
+    (entrada : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (trabalhoA trabalhoB : List (TM2ProcuraCodigos.Simbolo CircuitSym) := [])
+    (saida : List (TM2ProcuraCodigos.Simbolo CircuitSym) := [])
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym) := none) :
+    BuilderCfg (programa conjuncao) :=
+  { initialCfg (programa conjuncao) entrada with
+    label := some rotulo
+    buffer₁ := bufferA
+    buffer₂ := bufferB
+    work₁ := trabalhoA
+    work₂ := trabalhoB
+    output := saida }
+
+/-- Entrada: `encNat a`, marca, `encNat b`, separador e tabela. -/
+def entradaPrepara (a b : ℕ) (linhas : List (List CircuitSym)) :
+    List (TM2ProcuraCodigos.Simbolo CircuitSym) :=
+  TM2ProcuraCodigos.codigoLinha (encNat a) ++ .fimRegistro ::
+    (TM2ProcuraCodigos.codigoLinha (encNat b) ++ .separador ::
+      TM2ProcuraCodigos.codigoTabela linhas)
+
+/-- Custo exato previsto, em função dos dois IDs e do tamanho da tabela. -/
+def passosPrepara (a b : ℕ) (linhas : List (List CircuitSym)) : ℕ :=
+  4 * a + 5 * b + 3 * (TM2ProcuraCodigos.codigoTabela linhas).length + 21
+
+/-- A carga inicial guarda a entrada invertida na primeira pilha. -/
+private theorem carrega_eval (conjuncao : Bool)
+    (entrada trabalhoA trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))^[entrada.length + 1]
+      (some (cfg conjuncao .carrega entrada trabalhoA trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .tabela [] (entrada.reverse ++ trabalhoA) trabalhoB saida none bufferB) := by
+  induction entrada generalizing trabalhoA bufferA with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [show (a :: entrada).length + 1 = (entrada.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa conjuncao)))^[entrada.length + 1]
+        (some (cfg conjuncao .carrega entrada (a :: trabalhoA) trabalhoB saida (some a) bufferB)) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: trabalhoA) (some a)
+
+/-- Até o separador, a cauda da primeira pilha é emitida, invertendo-a na saída. -/
+private theorem tabela_eval (conjuncao : Bool)
+    (tabela resto trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (hsem : ∀ s ∈ tabela, s ≠ .separador) :
+    (flip Option.bind (step (programa conjuncao)))^[2 * tabela.length + 1]
+      (some (cfg conjuncao .tabela [] (tabela ++ .separador :: resto) trabalhoB saida
+        bufferA bufferB)) =
+    some (cfg conjuncao .separador [] resto trabalhoB (tabela.reverse ++ saida)
+      (some .separador) bufferB) := by
+  induction tabela generalizing saida bufferA with
+  | nil => rfl
+  | cons a tabela ih =>
+      have ha : a ≠ .separador := hsem a (by simp)
+      have htail : ∀ s ∈ tabela, s ≠ .separador :=
+        fun s hs => hsem s (List.mem_cons_of_mem _ hs)
+      rw [show 2 * (a :: tabela).length + 1 = (2 * tabela.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      have hstep :
+          (flip Option.bind (step (programa conjuncao)))
+            ((flip Option.bind (step (programa conjuncao)))
+              (some (cfg conjuncao .tabela [] (a :: tabela ++ .separador :: resto)
+                trabalhoB saida bufferA bufferB))) =
+          some (cfg conjuncao .tabela [] (tabela ++ .separador :: resto) trabalhoB
+            (a :: saida) (some a) bufferB) := by
+        simp [step, stepOp, cfg, programa, initialCfg, flip, Option.bind, ha]
+      rw [hstep]
+      simpa [List.reverse_cons, List.append_assoc] using
+        ih (a :: saida) (some a) htail
+
+private theorem separador_eval (conjuncao : Bool)
+    (resto trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))
+      (some (cfg conjuncao .separador [] resto trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .fimConsulta [] resto trabalhoB (.separador :: saida) bufferA bufferB) := by
+  rfl
+
+private theorem fimConsulta_eval (conjuncao : Bool)
+    (resto trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))
+      (some (cfg conjuncao .fimConsulta [] resto trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .carregaB [] resto trabalhoB (.fimRegistro :: saida) bufferA bufferB) := by
+  rfl
+
+/-- O segundo ID é transferido até sua marca inicial, sem copiar essa marca. -/
+private theorem carregaB_eval (conjuncao : Bool) (bloco : List CircuitSym)
+    (resto trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))^[2 * bloco.length + 1]
+      (some (cfg conjuncao .carregaB []
+        (TM2ProcuraCodigos.codigoLinha bloco ++ .fimRegistro :: resto) trabalhoB saida
+        bufferA bufferB)) =
+    some (cfg conjuncao .carregaA [] resto
+      ((TM2ProcuraCodigos.codigoLinha bloco).reverse ++ trabalhoB) saida
+      (some .fimRegistro) bufferB) := by
+  induction bloco generalizing trabalhoB bufferA with
+  | nil => rfl
+  | cons a bloco ih =>
+      rw [show 2 * (a :: bloco).length + 1 = (2 * bloco.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa conjuncao)))^[2 * bloco.length + 1]
+        (some (cfg conjuncao .carregaB [] (TM2ProcuraCodigos.codigoLinha bloco ++
+          .fimRegistro :: resto) (.dado a :: trabalhoB) saida (some (.dado a)) bufferB)) = _
+      simpa [TM2ProcuraCodigos.codigoLinha, List.reverse_cons, List.append_assoc] using
+        ih (.dado a :: trabalhoB) (some (.dado a))
+
+/-- A primeira pilha vazia devolve o primeiro ID à entrada, na ordem original. -/
+private theorem carregaA_eval (conjuncao : Bool)
+    (entrada trabalhoA trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))^[trabalhoA.length + 1]
+      (some (cfg conjuncao .carregaA entrada trabalhoA trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .tag (trabalhoA.reverse ++ entrada) [] trabalhoB saida none bufferB) := by
+  induction trabalhoA generalizing entrada bufferA with
+  | nil => rfl
+  | cons a trabalhoA ih =>
+      rw [show (a :: trabalhoA).length + 1 = (trabalhoA.length + 1) + 1 by simp,
+        Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa conjuncao)))^[trabalhoA.length + 1]
+        (some (cfg conjuncao .carregaA (a :: entrada) trabalhoA trabalhoB saida (some a) bufferB)) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: entrada) (some a)
+
+private theorem tag_eval (conjuncao : Bool)
+    (entrada trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))
+      (some (cfg conjuncao .tag entrada [] trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .emiteA entrada [] trabalhoB
+      (.dado (if conjuncao then .andMark else .orMark) :: saida) bufferA bufferB) := by
+  rfl
+
+/-- O primeiro ID é emitido da entrada, em ordem reversa na pilha de saída. -/
+private theorem emiteA_eval (conjuncao : Bool)
+    (entrada trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))^[2 * entrada.length + 1]
+      (some (cfg conjuncao .emiteA entrada [] trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .emiteB [] [] trabalhoB (entrada.reverse ++ saida) none bufferB) := by
+  induction entrada generalizing saida bufferA with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [show 2 * (a :: entrada).length + 1 = (2 * entrada.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa conjuncao)))^[2 * entrada.length + 1]
+        (some (cfg conjuncao .emiteA entrada [] trabalhoB (a :: saida) (some a) bufferB)) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+/-- O segundo ID é emitido da segunda pilha e termina com os buffers vazios. -/
+private theorem emiteB_eval (conjuncao : Bool)
+    (trabalhoB saida : List (TM2ProcuraCodigos.Simbolo CircuitSym))
+    (bufferA bufferB : Option (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))^[2 * trabalhoB.length + 1]
+      (some (cfg conjuncao .emiteB [] [] trabalhoB saida bufferA bufferB)) =
+    some (cfg conjuncao .fim [] [] [] (trabalhoB.reverse ++ saida) bufferA none) := by
+  induction trabalhoB generalizing saida bufferB with
+  | nil => rfl
+  | cons a trabalhoB ih =>
+      rw [show 2 * (a :: trabalhoB).length + 1 = (2 * trabalhoB.length + 1) + 1 + 1 by simp; omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      change (flip Option.bind (step (programa conjuncao)))^[2 * trabalhoB.length + 1]
+        (some (cfg conjuncao .emiteB [] [] trabalhoB (a :: saida) bufferA (some a))) = _
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+private theorem fim_eval (conjuncao : Bool) (saida : List (TM2ProcuraCodigos.Simbolo CircuitSym)) :
+    (flip Option.bind (step (programa conjuncao)))
+      (some (cfg conjuncao .fim [] [] [] saida)) =
+    some (haltCfg (programa conjuncao) saida) := by
+  rfl
+
+private theorem codigoTabela_semSeparador (linhas : List (List CircuitSym)) :
+    ∀ s ∈ TM2ProcuraCodigos.codigoTabela linhas, s ≠ .separador := by
+  induction linhas with
+  | nil => simp [TM2ProcuraCodigos.codigoTabela]
+  | cons linha linhas ih =>
+      intro s hs
+      simp only [TM2ProcuraCodigos.codigoTabela, List.flatMap_cons, List.mem_append] at hs
+      rcases hs with hs | hs
+      · simp only [TM2ProcuraCodigos.codigoLinha, List.mem_append, List.mem_map,
+          List.mem_singleton] at hs
+        rcases hs with hs | hs
+        · obtain ⟨a, _, rfl⟩ := hs
+          simp
+        · subst s
+          simp
+      · exact ih s hs
+
+private theorem compor {α : Type} (F : Option α → Option α) {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private theorem umaEtapa {α : Type} (F : Option α → Option α) {x y : Option α}
+    (h : F x = y) : F^[1] x = y := by simpa
+
+private theorem encodeNo_operador {n : ℕ} (conjuncao : Bool) (a b : ℕ) :
+    TM2ProcuraNo.encodeNo (if conjuncao then No.e (n := n) a b else No.ou (n := n) a b) =
+      (if conjuncao then CircuitSym.andMark else CircuitSym.orMark) :: (encNat a ++ encNat b) := by
+  cases conjuncao <;> rfl
+
+/-- Execução completa do preparador, do formato binário à entrada de `internoNo`. -/
+def prepara_run {n : ℕ} (conjuncao : Bool) (a b : ℕ) (linhas : List (List CircuitSym)) :
+    EvalsToInTime (step (programa conjuncao))
+      (initialCfg (programa conjuncao) (entradaPrepara a b linhas))
+      (some (haltCfg (programa conjuncao)
+        (TM2ProcuraCodigos.entradaBusca
+          (TM2ProcuraNo.encodeNo (if conjuncao then No.e (n := n) a b else No.ou (n := n) a b)) linhas)))
+      (passosPrepara a b linhas) := by
+  have h1 := carrega_eval conjuncao (entradaPrepara a b linhas) [] [] [] none none
+  simp only [entradaPrepara, TM2ProcuraCodigos.codigoLinha, List.reverse_append,
+    List.reverse_cons, List.reverse_reverse, List.append_nil, List.map_reverse,
+    List.append_assoc] at h1
+  have h2 := tabela_eval conjuncao (TM2ProcuraCodigos.codigoTabela linhas).reverse
+    ((TM2ProcuraCodigos.codigoLinha (encNat b)).reverse ++ .fimRegistro ::
+      (TM2ProcuraCodigos.codigoLinha (encNat a)).reverse) [] [] none none
+    (fun s hs => codigoTabela_semSeparador linhas s (by simpa using hs))
+  have h3 := umaEtapa _ (separador_eval conjuncao
+    ((TM2ProcuraCodigos.codigoLinha (encNat b)).reverse ++ .fimRegistro ::
+      (TM2ProcuraCodigos.codigoLinha (encNat a)).reverse) []
+    (TM2ProcuraCodigos.codigoTabela linhas) (some .separador) none)
+  have h4 := umaEtapa _ (fimConsulta_eval conjuncao
+    ((TM2ProcuraCodigos.codigoLinha (encNat b)).reverse ++ .fimRegistro ::
+      (TM2ProcuraCodigos.codigoLinha (encNat a)).reverse) []
+    (.separador :: TM2ProcuraCodigos.codigoTabela linhas) (some .separador) none)
+  have h5 := carregaB_eval conjuncao (encNat b).reverse
+    ((TM2ProcuraCodigos.codigoLinha (encNat a)).reverse) []
+    (.fimRegistro :: .separador :: TM2ProcuraCodigos.codigoTabela linhas)
+    (some .separador) none
+  have h6 := carregaA_eval conjuncao [] (TM2ProcuraCodigos.codigoLinha (encNat a)).reverse
+    (TM2ProcuraCodigos.codigoLinha (encNat b))
+    (.fimRegistro :: .separador :: TM2ProcuraCodigos.codigoTabela linhas)
+    (some .fimRegistro) none
+  have h7 := umaEtapa _ (tag_eval conjuncao (TM2ProcuraCodigos.codigoLinha (encNat a))
+    (TM2ProcuraCodigos.codigoLinha (encNat b))
+    (.fimRegistro :: .separador :: TM2ProcuraCodigos.codigoTabela linhas) none none)
+  have h8 := emiteA_eval conjuncao (TM2ProcuraCodigos.codigoLinha (encNat a))
+    (TM2ProcuraCodigos.codigoLinha (encNat b))
+    (.dado (if conjuncao then .andMark else .orMark) :: .fimRegistro :: .separador ::
+      TM2ProcuraCodigos.codigoTabela linhas) none none
+  have h9 := emiteB_eval conjuncao (TM2ProcuraCodigos.codigoLinha (encNat b))
+    ((TM2ProcuraCodigos.codigoLinha (encNat a)).reverse ++
+      .dado (if conjuncao then .andMark else .orMark) :: .fimRegistro :: .separador ::
+        TM2ProcuraCodigos.codigoTabela linhas) none none
+  have h10 := umaEtapa _ (fim_eval conjuncao
+    ((TM2ProcuraCodigos.codigoLinha (encNat b)).reverse ++
+      ((TM2ProcuraCodigos.codigoLinha (encNat a)).reverse ++
+        .dado (if conjuncao then .andMark else .orMark) :: .fimRegistro :: .separador ::
+          TM2ProcuraCodigos.codigoTabela linhas)))
+  simp only [TM2ProcuraCodigos.codigoLinha, List.map_reverse, List.reverse_reverse,
+    List.append_nil] at h1 h2 h3 h4 h5 h6 h7 h8 h9 h10
+  have h12 := compor (flip Option.bind (step (programa conjuncao))) h1 h2
+  have h123 := compor (flip Option.bind (step (programa conjuncao))) h12 h3
+  have h1234 := compor (flip Option.bind (step (programa conjuncao))) h123 h4
+  have h12345 := compor (flip Option.bind (step (programa conjuncao))) h1234 h5
+  have h123456 := compor (flip Option.bind (step (programa conjuncao))) h12345 h6
+  have h1234567 := compor (flip Option.bind (step (programa conjuncao))) h123456 h7
+  have h12345678 := compor (flip Option.bind (step (programa conjuncao))) h1234567 h8
+  have h123456789 := compor (flip Option.bind (step (programa conjuncao))) h12345678 h9
+  have hAll := compor (flip Option.bind (step (programa conjuncao))) h123456789 h10
+  have htempo :
+      1 + (2 * (List.map TM2ProcuraCodigos.Simbolo.dado (encNat b)).length + 1 +
+        (2 * (List.map TM2ProcuraCodigos.Simbolo.dado (encNat a)).length + 1 +
+          (1 + ((List.map TM2ProcuraCodigos.Simbolo.dado (encNat a)).reverse.length + 1 +
+            (2 * (encNat b).reverse.length + 1 + (1 + (1 +
+              (2 * (TM2ProcuraCodigos.codigoTabela linhas).reverse.length + 1 +
+                ((entradaPrepara a b linhas).length + 1))))))))) =
+      passosPrepara a b linhas := by
+    simp [passosPrepara, entradaPrepara, TM2ProcuraCodigos.codigoLinha, encNat]
+    omega
+  rw [← htempo]
+  refine ⟨⟨_, ?_⟩, le_rfl⟩
+  change (flip Option.bind (step (programa conjuncao)))^[_]
+    (some (cfg conjuncao .carrega (entradaPrepara a b linhas))) = _
+  simpa only [entradaPrepara, TM2ProcuraCodigos.entradaBusca, TM2ProcuraCodigos.codigoLinha,
+    encodeNo_operador, List.reverse_append, List.reverse_cons, List.reverse_reverse,
+    List.map_append, List.map_reverse, List.map_cons, List.map_nil,
+    List.singleton_append, List.append_assoc] using hAll
+
+/-- O preparador de um operador fixo tem uma TM2 polinomial com saída tipada. -/
+noncomputable def preparaFixo_computaEmTempoPolinomial (n : ℕ) (conjuncao : Bool) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : ℕ × (ℕ × List (No n)) =>
+        entradaPrepara p.1 p.2.1 (p.2.2.map TM2ProcuraNo.encodeNo))
+      (fun q : No n × List (No n) =>
+        TM2ProcuraCodigos.entradaBusca (TM2ProcuraNo.encodeNo q.1)
+          (q.2.map TM2ProcuraNo.encodeNo))
+      (fun p : ℕ × (ℕ × List (No n)) =>
+        (if conjuncao then No.e p.1 p.2.1 else No.ou p.1 p.2.1, p.2.2)) := by
+  let tempo : Polynomial ℕ := 5 * Polynomial.X + 1
+  refine
+    { tm := compile (programa conjuncao)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro p
+  rcases p with ⟨a, b, t⟩
+  have h := compile_evalsToInTime (programa conjuncao)
+    (prepara_run (n := n) conjuncao a b (t.map TM2ProcuraNo.encodeNo))
+  simp only [compile, Equiv.refl]
+  simp only [List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (programa conjuncao))
+      (entradaPrepara a b (t.map TM2ProcuraNo.encodeNo))
+      (some (TM2ProcuraCodigos.entradaBusca
+        (TM2ProcuraNo.encodeNo (if conjuncao then No.e (n := n) a b else No.ou (n := n) a b))
+        (t.map TM2ProcuraNo.encodeNo)))
+      (passosPrepara a b (t.map TM2ProcuraNo.encodeNo)) := by
+    simpa [Turing.TM2OutputsInTime, encodeCfg_initialCfg, encodeCfg_haltCfg, Option.map_some] using h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simp [tempo, entradaPrepara, passosPrepara, TM2ProcuraCodigos.codigoLinha, encNat,
+    Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
+  omega
+
+/-- A operação binária não canônica: prepara o nó e executa o interning. -/
+def internoBinarioFixo {n : ℕ} (conjuncao : Bool) (a b : ℕ) (t : List (No n)) :
+    List (No n) × ℕ :=
+  internoNo (if conjuncao then No.e a b else No.ou a b) t
+
+/-- Preparador e interning formam uma única operação TM2 polinomial. -/
+noncomputable def internoBinarioFixo_computaEmTempoPolinomial (n : ℕ) (conjuncao : Bool) :
+    Turing.TM2ComputableInPolyTime
+      (fun p : ℕ × (ℕ × List (No n)) =>
+        entradaPrepara p.1 p.2.1 (p.2.2.map TM2ProcuraNo.encodeNo)) id
+      (fun p : ℕ × (ℕ × List (No n)) =>
+        InternoNaFita.codigoResultadoInterno (internoBinarioFixo conjuncao p.1 p.2.1 p.2.2)) := by
+  let prepara := preparaFixo_computaEmTempoPolinomial n conjuncao
+  let intern := InternoNaFita.internoNo_computaEmTempoPolinomial n
+  let total := Classical.choice
+    (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch prepara intern)
+  simpa only [Function.comp_def, internoBinarioFixo] using total
+
+#print axioms TGLExt.PreparaBinarioNaFita.prepara_run
+#print axioms TGLExt.PreparaBinarioNaFita.preparaFixo_computaEmTempoPolinomial
+#print axioms TGLExt.PreparaBinarioNaFita.internoBinarioFixo_computaEmTempoPolinomial
+
+end TGLExt.PreparaBinarioNaFita

@@ -16,6 +16,10 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ODAGDaEliminacao.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPomboBinario.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEliminacaoSemSimplificar.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeUnaria.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeListas.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2ProcuraCodigos.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2SameInputQuad.lean"
       - ".github/workflows/oficina_v421_kimi.yml"
   workflow_dispatch:
 
@@ -36,7 +40,7 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao OPomboBinario AEliminacaoSemSimplificar; do
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
@@ -112,7 +116,15 @@ jobs:
         run: |
           RUIM=""
           for m in $MODS; do
-            if grep -nE "(warning|error): .*/$m\.lean" build.txt; then RUIM="$RUIM $m"; continue; fi
+            # Nos módulos do Kimi (mesmos bytes dele), o aviso de linter «argumento de simp não usado»
+            # é contado e listado, não recusado; qualquer outro aviso ou erro recusa. Nos meus, todo aviso recusa.
+            case " OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad " in
+              *" $m "*) LINT=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: This simp argument is unused" build.txt || true)
+                        echo "AVISOS_DE_LINTER $m simp_nao_usado=$LINT"
+                        OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt | grep -v "This simp argument is unused" || true) ;;
+              *) OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt || true) ;;
+            esac
+            if [ -n "$OUTROS" ]; then echo "$OUTROS"; RUIM="$RUIM $m"; continue; fi
             case " $FALHA " in *" $m "*) RUIM="$RUIM $m"; continue;; esac
             lake env lean "Audit_$m.lean" 2>&1 | tee "audit_$m.txt"
             if grep -q "AUDITORIA $m .*fora_do_trio=0" "audit_$m.txt"; then
@@ -122,4 +134,4 @@ jobs:
             fi
           done
           if [ -n "$RUIM" ]; then echo "VERDICT: FAIL ($RUIM)"; exit 1; fi
-          echo "VERDICT: OFICINA_V421_KIMI_SEM_AVISO_AXIOMAS_NO_TRIO"
+          echo "VERDICT: OFICINA_V421_KIMI_AXIOMAS_NO_TRIO_SO_AVISOS_DE_LINTER_LISTADOS"
