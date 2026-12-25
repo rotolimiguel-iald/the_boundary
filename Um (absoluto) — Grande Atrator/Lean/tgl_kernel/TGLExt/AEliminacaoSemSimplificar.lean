@@ -75,7 +75,7 @@ theorem restr_restringe (ρ : Fin n → Option Bool) (i : Fin n) (b : Bool) (hi 
         by_cases hb : b = l.pos
         · simp [restringe, restr, hb]
         · simp [restringe, restr, hb]
-      · simp [restringe, restr, h, Function.update_apply]
+      · simp [restringe, restr, h]
   | e a c iha ihc => simp only [restringe, restr, iha, ihc]
   | ou a c iha ihc => simp only [restringe, restr, iha, ihc]
 
@@ -155,7 +155,7 @@ theorem restr_em_eliminaLista :
         by_cases hj : j = i
         · subst hj
           simp [marcaDe]
-        · simp [marcaDe, Function.update_of_ne hj, hj]
+        · simp [marcaDe, hj]
       have hel : restr (marcaDe is σ) (elimina i d) =
           .ou (restr (Function.update (marcaDe is σ) i (some false)) d)
             (restr (Function.update (marcaDe is σ) i (some true)) d) := by
