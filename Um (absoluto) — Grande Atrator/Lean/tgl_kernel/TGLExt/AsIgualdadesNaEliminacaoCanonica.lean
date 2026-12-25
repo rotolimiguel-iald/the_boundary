@@ -318,13 +318,13 @@ def yv (k : ℕ) (i : Fin k) : Fin (k + k) := Fin.natAdd k i
 
 theorem xv_injective (k : ℕ) : Function.Injective (xv k) := by
   intro i j h
-  simp only [xv, Fin.ext_iff, Fin.coe_castAdd] at h
+  simp only [xv, Fin.ext_iff, Fin.val_castAdd] at h
   exact Fin.ext h
 
 theorem xv_ne_yv (k : ℕ) (i j : Fin k) : xv k i ≠ yv k j := by
   intro h
   have h' := congrArg Fin.val h
-  simp only [xv, yv, Fin.coe_castAdd, Fin.coe_natAdd] at h'
+  simp only [xv, yv, Fin.val_castAdd, Fin.val_natAdd] at h'
   omega
 
 /-- As 2k cláusulas (¬xᵢ ∨ yᵢ) e (xᵢ ∨ ¬yᵢ). -/
@@ -351,7 +351,7 @@ theorem avalia_igualdades (k : ℕ) (z : Fin (k + k) → Bool) :
     cases hx : z (xv k i) <;> cases hy : z (yv k i) <;> simp_all
   · intro h C hC
     obtain ⟨i, -, hC⟩ := List.mem_flatMap.1 hC
-    simp only [List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hC
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at hC
     rcases hC with rfl | rfl <;>
       simp only [satisfeita, List.any_cons, List.any_nil, Literal.vale, h i] <;>
       cases z (yv k i) <;> rfl
@@ -408,7 +408,7 @@ theorem boa_igualdades (k : ℕ) :
         Boa is (restr ρ (dagFormula (igualdades k)))
   | [], _, _, _, _, _ => trivial
   | i :: is, hnd, hx, ρ, hy, hdis => by
-      obtain ⟨j0, rfl⟩ := hx _ (by simp)
+      obtain ⟨j0, rfl⟩ := hx i (by simp)
       have hi : xv k j0 ∉ is := (List.nodup_cons.mp hnd).1
       have hnd' := (List.nodup_cons.mp hnd).2
       have hx' : ∀ v ∈ is, ∃ j, v = xv k j := fun v hv => hx v (by simp [hv])
