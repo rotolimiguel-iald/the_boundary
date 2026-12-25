@@ -15,6 +15,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoDaEliminacao.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ODAGDaEliminacao.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPomboBinario.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEliminacaoSemSimplificar.lean"
       - ".github/workflows/oficina_v421_kimi.yml"
   workflow_dispatch:
 
@@ -35,7 +36,7 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao OPomboBinario; do
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao OPomboBinario AEliminacaoSemSimplificar; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
@@ -122,3 +123,34 @@ jobs:
           done
           if [ -n "$RUIM" ]; then echo "VERDICT: FAIL ($RUIM)"; exit 1; fi
           echo "VERDICT: OFICINA_V421_KIMI_SEM_AVISO_AXIOMAS_NO_TRIO"
+      - name: Medida, fora da cota - tamanho da tabela por IDs de decideSuporte
+        if: ${{ success() && contains(env.MODS, 'AEliminacaoSemSimplificar') }}
+        continue-on-error: true
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          cat > MedidaSuporte.lean <<'EOF'
+          import TGLExt.AEliminacaoSemSimplificar
+          open TGLExt TGLExt.TraducaoTuring TGLExt.ODAGDaEliminacao TGLExt.AEliminacaoSemSimplificar
+          def tamSuporte (n : ℕ) (f : CNF n) : ℕ :=
+            (iteraSuporte (List.finRange n) (inicialSuporte f)).estado.tabela.length
+          def tamMemo (n : ℕ) (f : CNF n) : ℕ :=
+            (iteraSuporteMemo (List.finRange n) (inicialSuporte f)).estado.tabela.length
+          def letraPB (k : ℕ) (p : Fin (2 ^ k + 1)) (b : Fin k) : Fin ((2 ^ k + 1) * k) :=
+            finProdFinEquiv (p, b)
+          def pomboLista (k : ℕ) : CNF ((2 ^ k + 1) * k) :=
+            (List.finRange (2 ^ k + 1)).flatMap fun p =>
+              (List.finRange (2 ^ k + 1)).flatMap fun q =>
+                if p < q then
+                  (List.finRange (2 ^ k)).map fun h =>
+                    (List.finRange k).map (fun b => (⟨letraPB k p b, !(h.val.testBit b.val)⟩ : Literal _))
+                    ++ (List.finRange k).map (fun b => (⟨letraPB k q b, !(h.val.testBit b.val)⟩ : Literal _))
+                else []
+          #eval (List.range 10).map fun j =>
+            let n := j + 1
+            (n, 2 ^ n, tamSuporte n (umaClausula n), tamMemo n (umaClausula n))
+          #eval (List.range 2).map fun j =>
+            let k := j + 1
+            (k, (2 ^ k + 1) * k, (pomboLista k).length, tamMemo _ (pomboLista k), decideSuporteMemo (pomboLista k))
+          EOF
+          timeout 900 lake env lean MedidaSuporte.lean 2>&1 | tee medida.txt
