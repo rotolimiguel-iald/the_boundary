@@ -1,0 +1,53 @@
+# Oficina (staging, fora do selo): compila, por grupo, as oficinas locais da v418 que chegaram
+# em 15/12 (cota, compressao, fatoracao, fecho/tetraedro). Retirar antes de fundir.
+name: oficina-v418b
+
+on:
+  push:
+    branches: ["claude/project-thread-k8kf3f"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Cota418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Compressao418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fatoracao418/**"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fecho418/**"
+      - ".github/workflows/oficina_v418b.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-group:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - grupo: cota
+            alvos: "TGLExt.Cota418.LenteInteira"
+          - grupo: compressao
+            alvos: "TGLExt.Compressao418.Factor TGLExt.Compressao418.Obstruction TGLExt.Compressao418.Refutation TGLExt.Compressao418.Sparse TGLExt.Compressao418.ExplicitSignedCNF"
+          - grupo: fatoracao
+            alvos: "TGLExt.Fatoracao418.Dense TGLExt.Fatoracao418.Majority TGLExt.Fatoracao418.OneEntry TGLExt.Fatoracao418.Woven TGLExt.Fatoracao418.GridFusion"
+          - grupo: fecho
+            alvos: "TGLExt.Fecho418.Bridge TGLExt.Fecho418.Covered TGLExt.Fecho418.Supports"
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide in the sources
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
+          if grep -rnE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry" Cota418 Compressao418 Fatoracao418 Fecho418; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Build the group (${{ matrix.grupo }})
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: ${{ matrix.alvos }}
+          test: false
+          lint: false
+      - name: Verdict
+        run: echo "VERDICT OFICINA_V418B_${{ matrix.grupo }}_BUILT"
