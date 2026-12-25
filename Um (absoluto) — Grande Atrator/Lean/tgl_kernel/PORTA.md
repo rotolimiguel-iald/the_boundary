@@ -66,4 +66,4 @@ o gate nao se move por declaracao.
 
 ---
 
-gerado por script de git ls-files em 2026-12-24 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-25 -- nao editar a mao

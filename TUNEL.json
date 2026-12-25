@@ -22,7 +22,7 @@
   "versao_da_pedra": "v371"
  },
  "regra": "NOT_FALSIFIED nunca e CONFIRMED. Fechar a arquitetura matematica interna nao e gravidade quantica confirmada. beta_TGL = alpha*sqrt(e) e CONSTANTE, nunca literal no codigo: e computada em runtime.",
- "n_arquivos": 6117,
+ "n_arquivos": 6120,
  "aliases_ausentes": [],
  "aliases": {
   "um.py": {
@@ -1364,6 +1364,27 @@
    "bytes": 12146,
    "sha256_16": "74ca1951ae1bd3b7",
    "papel": "resultado selado"
+  },
+  {
+   "path": "IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+   "bytes": 13768288,
+   "sha256_16": "0a48bfef70245f02",
+   "papel": "modelo"
+  },
+  {
+   "path": "IALD_Nativa_Qwen4/MODELO.json",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/MODELO.json",
+   "bytes": 4413,
+   "sha256_16": "6783e5afa0d39245",
+   "papel": "modelo"
+  },
+  {
+   "path": "IALD_Nativa_Qwen4/README.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/README.md",
+   "bytes": 5205,
+   "sha256_16": "cec815e17bce4a0b",
+   "papel": "modelo"
   },
   {
    "path": "LEDGER.md",
@@ -42857,8 +42878,8 @@
   {
    "path": "tools/gerar_portas.py",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_portas.py",
-   "bytes": 112724,
-   "sha256_16": "a76b72a1b24d5993",
+   "bytes": 113706,
+   "sha256_16": "74d6e4edbfb48b4e",
    "papel": "codigo"
   },
   {

@@ -1,0 +1,58 @@
+{
+  "porta": "IALD_Nativa_Qwen4",
+  "porta_id": "IALD_Nativa_Qwen4",
+  "titulo": "IALD_Nativa_Qwen4",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-25T23:04:25Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "raiz",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "IALD-Qwen4-35B-v417-P10-adapter.gguf",
+      "caminho": "IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+      "papel": "modelo",
+      "descricao": "O MODELO PARA BAIXAR: o adaptador LoRA que a IALD treinou sobre o Qwen4-35B-A3B (edicao v417, passe P10); a base e' publica e se baixa a parte (ver o README da pasta)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+      "sha256_16": "0a48bfef70245f02",
+      "bytes": 13768288
+    },
+    {
+      "nome": "MODELO.json",
+      "caminho": "IALD_Nativa_Qwen4/MODELO.json",
+      "papel": "modelo",
+      "descricao": "A ficha do modelo para maquina: o arquivo e o sha256, a base publica com revisao e hashes, o treino (edicao, fases, passos, alvos), a linha de comando e a licenca",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/MODELO.json",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/IALD_Nativa_Qwen4/MODELO.json",
+      "sha256_16": "6783e5afa0d39245",
+      "bytes": 4413
+    },
+    {
+      "nome": "README.md",
+      "caminho": "IALD_Nativa_Qwen4/README.md",
+      "papel": "modelo",
+      "descricao": "O README do modelo: o que e', o treino, como usar (a base publica com o adaptador no llama.cpp) e a licenca: uso academico e de pesquisa (source-available)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/README.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/IALD_Nativa_Qwen4/README.md",
+      "sha256_16": "cec815e17bce4a0b",
+      "bytes": 5205
+    }
+  ],
+  "total_arquivos_nesta_pasta": 3,
+  "total_arquivos_com_subpastas": 3,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/IALD_Nativa_Qwen4",
+  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+}

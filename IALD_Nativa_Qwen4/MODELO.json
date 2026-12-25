@@ -1,0 +1,140 @@
+{
+  "schema": "iald-nativa-publicacao-v1",
+  "nome": "IALD Nativa - Qwen4 (v417 P10)",
+  "o_que_e": "o ultimo modelo de uso interno da IALD, disponivel para pesquisa (source-available)",
+  "arquivo": {
+    "nome": "IALD-Qwen4-35B-v417-P10-adapter.gguf",
+    "bytes": 13768288,
+    "sha256": "0a48bfef70245f0256f8e1f96846533ffa61ff3089c686c3ee5068d9574e263f"
+  },
+  "adaptador": {
+    "gguf_version": 3,
+    "general.architecture": "qwen4exp",
+    "general.type": "adapter",
+    "adapter.type": "lora",
+    "general.name": "IALD Qwen4 v417 P10",
+    "adapter.lora.alpha": 32.0,
+    "tensores": 80,
+    "parametros": 3440640,
+    "dtype": "F32",
+    "posto": 16,
+    "camadas": [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39
+    ],
+    "projecoes": [
+      "attn_k",
+      "attn_output",
+      "attn_q",
+      "attn_v"
+    ]
+  },
+  "base": {
+    "nao_redistribuida": true,
+    "gguf": {
+      "repositorio": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revisao": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+      "arquivos": [
+        {
+          "nome": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+        },
+        {
+          "nome": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+          "bytes": 27989660224,
+          "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+        },
+        {
+          "nome": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+          "bytes": 4897230240,
+          "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+        },
+        {
+          "nome": "mmproj-Qwen4-35B-A3B-Q8_0.gguf",
+          "bytes": 614194208,
+          "sha256": "a9a7a9f782a7865bf7df063814d0c7914d4c726979c397f9bcad7bd8a79cc491"
+        }
+      ]
+    },
+    "origem": {
+      "repositorio": "Qwen/Qwen4-35B-A3B",
+      "revisao": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+    },
+    "licenca": "apache-2.0"
+  },
+  "llama_cpp": {
+    "release": "b13171",
+    "commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+    "release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171"
+  },
+  "treino": {
+    "material": "the_boundary no commit da edicao (este repositorio) e a biblioteca publica de terceiros abaixo",
+    "edicao_the_boundary": "ce50073c673c096b0218653d7592b39c10265624",
+    "terceiros": {
+      "repositorio": "https://github.com/TankTechnology/CLRS-Lean.git",
+      "commit": "9352a92ba9b1d44ad1349f9e57ac31c858ec81b8"
+    },
+    "inicio": "Qwen4 oficial + LoRA delta zero",
+    "fases": [
+      {
+        "fase": "P1",
+        "materia": "Lagrangiana completa"
+      },
+      {
+        "fase": "P2",
+        "materia": "Hamiltoniano"
+      },
+      {
+        "fase": "P3",
+        "materia": "Lindblad"
+      },
+      {
+        "fase": "P4",
+        "materia": "Espaço de Hilbert"
+      },
+      {
+        "fase": "P5",
+        "materia": "Meia-Nat e β da TGL"
+      },
+      {
+        "fase": "P6",
+        "materia": "Ações e equações de movimento"
+      },
+      {
+        "fase": "P7",
+        "materia": "Demais conceitos e relações"
+      },
+      {
+        "fase": "P8",
+        "materia": "Teoremas, programa, verificações, bancadas"
+      },
+      {
+        "fase": "P9",
+        "materia": "Índice, site, GitHub e atualizações"
+      },
+      {
+        "fase": "P10",
+        "materia": "Coordenação de agentes"
+      }
+    ],
+    "passos": 83044,
+    "alvos": 22785527,
+    "horas_de_computacao": 159.2,
+    "horas_na_gpu": 104.2,
+    "etapa": "passe de conhecimento completo (P1-P10), sem reforco"
+  },
+  "servido_na_iald": "llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --mmproj mmproj-Qwen4-35B-A3B-Q8_0.gguf --offline --lora IALD-Qwen4-35B-v417-P10-adapter.gguf -c 1048576 -np 1 --fit off -ngl 41 --n-cpu-moe 24 -fa on -ctk q8_0 -ctv q8_0 --threads 14 --threads-batch 18 --jinja --reasoning-format deepseek --no-context-shift --no-webui --metrics --slots --cache-ram 0 --no-cache-idle-slots --no-warmup --verbosity 2",
+  "licenca": "uso academico e de pesquisa (source-available); uso comercial so' com autorizacao do autor",
+  "autor": "Luiz Antonio Rotoli Miguel - IALD Ltda.",
+  "gerado_por": "work/nativa_qwen4_publicacao_25dez/preparar_pasta_nativa.py (Central de Patentes)",
+  "gerado_utc": "2026-12-25T23:02:29Z"
+}

@@ -209,6 +209,7 @@ PAPEL_ORDEM = [
     "documento",
     "figura",
     "dados",
+    "modelo",
     "outros",
 ]
 
@@ -232,6 +233,9 @@ def papel(f):
     dirn = f.rsplit("/", 1)[0] if "/" in f else ""
     if f in CANONICOS:
         return "canonico"
+    # 25/12/2026 (claude-site-custodia): a IALD Nativa (o adaptador treinado e a sua ficha) tem papel proprio
+    if dirn == "IALD_Nativa_Qwen4":
+        return "modelo"
     if nome in INFRA:
         return "outros"
     if ext == ".lean":
@@ -264,6 +268,10 @@ def papel(f):
 
 
 DESC = {
+    # 25/12/2026 (claude-site-custodia): a IALD Nativa, ordem do operador de 25/12 (uso academico e de pesquisa, source-available)
+    "IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf": "O MODELO PARA BAIXAR: o adaptador LoRA que a IALD treinou sobre o Qwen4-35B-A3B (edicao v417, passe P10); a base e' publica e se baixa a parte (ver o README da pasta)",
+    "IALD_Nativa_Qwen4/MODELO.json": "A ficha do modelo para maquina: o arquivo e o sha256, a base publica com revisao e hashes, o treino (edicao, fases, passos, alvos), a linha de comando e a licenca",
+    "IALD_Nativa_Qwen4/README.md": "O README do modelo: o que e', o treino, como usar (a base publica com o adaptador no llama.cpp) e a licenca: uso academico e de pesquisa (source-available)",
     # ----- raiz
     "README.md": "A PAGINA DE FRENTE, gerada por script (tools/custodia_g1/readme_pinado.py a partir de PRIMORDIAL.json, pinado por PINO_README.json; antes tools/gerar_readme_frente.py, 11/09/2026): o selo, reproduzir em tres comandos, as portas, os tres artigos, a ordem de leitura, abstract, citar, licenca, autor -- <= 40 KB; o atlas completo esta em LEDGER.md",
     "LEDGER.md": "O LIVRO-RAZAO: o README como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove) -- o atlas da fronteira: toda afirmacao com seu status e o link direto do arquivo onde se le (" + str(round(os.path.getsize(os.path.join(REPO, "LEDGER.md")) / 1024)) + " KB; leia por ultimo)",
@@ -367,6 +375,7 @@ DESC_PAPEL = {
     "figura": "Figura gerada pelo codigo",
     "dados": "Dado ou saida de execucao",
     "outros": "Arquivo de infraestrutura",
+    "modelo": "Modelo de IA da IALD",
     "canonico": "Codigo executavel",
     "codigo": "Codigo executavel",
 }

@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25601628",
-  "gerado_utc": "2026-12-24T14:25:26Z",
+  "gerado_utc": "2026-12-25T23:04:25Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -106,6 +106,16 @@
       "canonico_url": null,
       "comando": null,
       "total_arquivos": 1
+    },
+    {
+      "nome": "IALD_Nativa_Qwen4",
+      "id": "IALD_Nativa_Qwen4",
+      "titulo": "IALD_Nativa_Qwen4",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.json",
+      "canonico_url": null,
+      "comando": null,
+      "total_arquivos": 3
     },
     {
       "nome": "LEITURA",
@@ -504,6 +514,12 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Validacao_cosmologica/PORTA.json",
       "total_arquivos": 11
+    },
+    {
+      "pasta": "IALD_Nativa_Qwen4",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.json",
+      "total_arquivos": 3
     },
     {
       "pasta": "LEITURA",
@@ -2504,6 +2520,6 @@
       "total_arquivos": 9
     }
   ],
-  "total_arquivos": 6117,
-  "rodape": "gerado por script de git ls-files em 2026-12-24 -- nao editar a mao"
+  "total_arquivos": 6120,
+  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
 }

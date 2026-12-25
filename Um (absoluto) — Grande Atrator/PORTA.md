@@ -182,4 +182,4 @@ Dependencias: Python 3 + numpy (obrigatorio) | elan/Lean 4 v4.31.0 + lake (para 
 
 ---
 
-gerado por script de git ls-files em 2026-12-24 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-25 -- nao editar a mao
