@@ -1,0 +1,143 @@
+# Oficina (staging, fora do selo): os módulos do Kimi de 24–25/12/2026 (`kimi_v421`, compilados por ele
+# contra o kernel v420) e o pombo binário, candidatos da v421. Compila cada módulo sobre a main v420,
+# recusa sorry/axiom nas fontes e aviso do Lean nos módulos, e audita os axiomas de TODA declaração de cada
+# módulo: só propext, Classical.choice e Quot.sound. Restaura o cache do kernel das outras oficinas da
+# branch. Retirar antes de fundir.
+name: oficina-v421-kimi
+
+on:
+  push:
+    branches: ["claude/project-thread-92qh29"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OInicioNoSeparador.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ORecebedorNoSeparador.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OProdutorDasFlags.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoDaEliminacao.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ODAGDaEliminacao.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPomboBinario.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEliminacaoSemSimplificar.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaEliminacaoCanonica.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaTabelaDoDecisor.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ACotaDosEstadosCanonicosNaoExiste.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeUnaria.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeListas.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2ProcuraCodigos.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2SameInputQuad.lean"
+      - ".github/workflows/oficina_v421_kimi.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+
+jobs:
+  kimi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lista os módulos presentes; fonte sem sorry, sem axioma, sem native_decide, sem alpha2
+        shell: bash
+        run: |
+          MODS=""
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor ACotaDosEstadosCanonicosNaoExiste; do
+            F="$K/TGLExt/$m.lean"
+            [ -f "$F" ] || continue
+            MODS="$MODS $m"
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+              echo "VERDICT: FAIL (fonte $m)"; exit 1
+            fi
+            sha256sum "$F"
+            cat > "$K/Audit_$m.lean" <<EOF
+          import TGLExt.$m
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := \`TGLExt.$m
+            let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"AUDITORIA $m declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          EOF
+          done
+          echo "MODS=$MODS" >> "$GITHUB_ENV"
+          echo "módulos: $MODS"
+      - name: Recupera o build do kernel (cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-v421-kimi-${{ github.sha }}
+          restore-keys: |
+            kernel-build-v421-kimi-
+            kernel-build-v421-paridade-
+            kernel-build-v421-toque-
+            kernel-build-v421-sombra-
+            kernel-build-v421-ato-
+      - name: Prepara o Lean e o cache da Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compila os módulos (cada um, seguindo nos que falham)
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          set -o pipefail
+          : > build.txt
+          FALHA=""
+          for m in $MODS; do
+            echo "=== lake build TGLExt.$m" | tee -a build.txt
+            lake build "TGLExt.$m" 2>&1 | tee -a build.txt || FALHA="$FALHA $m"
+          done
+          echo "FALHA=$FALHA" >> "$GITHUB_ENV"
+          echo "falharam: $FALHA"
+      - name: Guarda o build do kernel (cache), também na falha
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-v421-kimi-${{ github.sha }}
+      - name: Recusa aviso ou erro nos módulos e audita os axiomas de toda declaração
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          RUIM=""
+          for m in $MODS; do
+            # Nos módulos do Kimi (mesmos bytes dele), os avisos de linter de estilo («argumento de simp não usado»,
+            # «variável não referida», «simp em vez de simpa») são contados e listados, não recusados; qualquer outro aviso ou erro recusa. Nos meus, todo aviso recusa.
+            case " OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad " in
+              *" $m "*) LINT=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: This simp argument is unused" build.txt || true)
+                        LVAR=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: Variable name .* is not explicitly referenced" build.txt || true)
+                        LSIMPA=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: try 'simp' instead of 'simpa'" build.txt || true)
+                        echo "AVISOS_DE_LINTER $m simp_nao_usado=$LINT variavel_nao_usada=$LVAR simpa_por_simp=$LSIMPA"
+                        grep -E "warning: .*/$m\.lean:[0-9]+:[0-9]+: (Variable name .* is not explicitly referenced|try 'simp' instead of 'simpa')" build.txt | sort -u || true
+                        OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt | grep -v "This simp argument is unused" | grep -vE "Variable name .* is not explicitly referenced|try 'simp' instead of 'simpa'" || true) ;;
+              *) OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt || true) ;;
+            esac
+            if [ -n "$OUTROS" ]; then echo "$OUTROS"; RUIM="$RUIM $m"; continue; fi
+            case " $FALHA " in *" $m "*) RUIM="$RUIM $m"; continue;; esac
+            lake env lean "Audit_$m.lean" 2>&1 | tee "audit_$m.txt"
+            if grep -q "AUDITORIA $m .*fora_do_trio=0" "audit_$m.txt"; then
+              grep -o "AUDITORIA $m .*" "audit_$m.txt"
+            else
+              RUIM="$RUIM $m"
+            fi
+          done
+          if [ -n "$RUIM" ]; then echo "VERDICT: FAIL ($RUIM)"; exit 1; fi
+          echo "VERDICT: OFICINA_V421_KIMI_AXIOMAS_NO_TRIO_SO_AVISOS_DE_LINTER_LISTADOS"

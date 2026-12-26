@@ -1,0 +1,76 @@
+# Oficina (staging, fora do selo): o coeficiente de Einstein–Hilbert da ação espectral no triplo do par (24/12/2026),
+# candidato da v421. Compila TGLExt.OCoeficienteDeEinsteinHilbert (importa só Mathlib e OTriploEspectralDoPar),
+# recusa sorry/axiom nas fontes e audita os axiomas de TODA declaração do módulo. Retirar antes de fundir.
+name: oficina-v421-einstein-hilbert
+
+on:
+  push:
+    branches: ["claude/project-thread-92qh29"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCoeficienteDeEinsteinHilbert.lean"
+      - ".github/workflows/oficina_v421_einstein_hilbert.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  MOD: OCoeficienteDeEinsteinHilbert
+
+jobs:
+  eh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, no axiom, no native_decide, no alpha2 in the source
+        shell: bash
+        run: |
+          cd "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt"
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|alpha2|ALPHA2" "$MOD.lean"; then
+            echo "VERDICT: FAIL"; exit 1
+          fi
+      - name: Build
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.OCoeficienteDeEinsteinHilbert"
+          test: false
+          lint: false
+      - name: Warnings of the module
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          lake env lean "TGLExt/$MOD.lean" 2>&1 | tee mod.txt || true
+          if grep -E "error" mod.txt; then echo "VERDICT: FAIL (error)"; exit 1; fi
+          W=$(grep -c "warning" mod.txt || true)
+          echo "warnings in the module: $W"
+      - name: Audit the axioms of every declaration of the module
+        shell: bash
+        working-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+        run: |
+          cat > OficinaAuditEH.lean <<'LEAN'
+          import TGLExt.OCoeficienteDeEinsteinHilbert
+          open Lean Elab Command
+
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let pre := `TGLExt.OCoeficienteDeEinsteinHilbert
+            let trio : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+            let mut n := 0
+            let mut thms := 0
+            let mut bad : Array Name := #[]
+            for (nm, ci) in env.constants.toList do
+              if pre.isPrefixOf nm && !nm.isInternal then
+                n := n + 1
+                if ci matches .thmInfo _ then thms := thms + 1
+                let axs ← Lean.collectAxioms nm
+                if axs.any (fun a => !trio.contains a) then bad := bad.push nm
+            logInfo m!"AUDIT declarations={n} theorems={thms} outside_trio={bad.size} {bad}"
+          LEAN
+          lake env lean OficinaAuditEH.lean | tee audit.txt
+          grep -q "outside_trio=0 " audit.txt || { echo "VERDICT: FAIL (axiom outside the trio)"; exit 1; }
+          grep -o "declarations=[0-9]* theorems=[0-9]*" audit.txt
+          echo "VERDICT: OFICINA_V421_EINSTEIN_HILBERT_AXIOMS_IN_THE_TRIO"
