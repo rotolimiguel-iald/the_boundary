@@ -103,7 +103,8 @@ theorem igualdadesCruas_succ (k : ℕ) :
 theorem fita_passo (k : ℕ) :
     (codificaFormula (igualdadesCruas k ++ parCru k)).length =
       (codificaFormula (igualdadesCruas k)).length + (8 * k + 8) := by
-  simp [codificaFormula, codificaClausula, codificaLiteral, parCru] <;> omega
+  simp [codificaFormula, codificaClausula, codificaLiteral, parCru]
+  omega
 
 /-- A fita da fórmula tem no máximo 9(k + 1)² símbolos. -/
 theorem fita_igualdadesCruas (k : ℕ) :
