@@ -605,7 +605,10 @@ theorem inv_passo {X Y : Fin k → Fin n} (hX : Function.Injective X)
   have hvA : ValidaID TA := hbomA.1
   have hvB : ValidaID TB := hbomB.1
   have hextA : Extensao T1 TA := hbomA.2.1
-  have hextB : Extensao TA TB := hbomB.2.1
+  have hextB : Extensao TA TB := by
+    have h := hbomB.2.1
+    rw [hA] at h
+    exact h
   have alcA : ∀ i i', Alc T1 i i' → Alc TA (mA[i]?.getD 0) (mA[i']?.getD 0) := by
     intro i i' h
     have := alc_restringe T1 hv1 (X ⟨j, hj⟩) false T1 hv1 h
