@@ -34,6 +34,7 @@ namespace TGLExt.ACotaNosPrefixosNaoExiste
 
 open TGLExt TGLExt.TraducaoTuring TGLExt.ODAGDaEliminacao TGLExt.AsIgualdadesNaTabelaDoDecisor
 open TGLExt.PonteCookLevin TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
+open TGLExt.CotaRealDaEliminacao
 
 /-! ## 1. A família com os nomes separados -/
 
@@ -160,13 +161,6 @@ theorem a_ordem_natural_guarda_dois_a_k_nomes (k : ℕ) :
   exact a_tabela_do_decisor_canonico_guarda_dois_a_k_nomes (XSep k) (YSep k)
     (XSep_inj k) (YSep_inj k) (XSep_ne_YSep k)
 
-/-- Cópia local (teste contra o ODAG anterior) da condição do Kimi. -/
-def CotaPolinomialDasTabelasNosPrefixos : Prop :=
-  ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (k : ℕ), k ≤ nomesDaFita f →
-    (iteraSuporteCompactado ((List.finRange (nomesDaFita f)).take k)
-      (inicialSuporteCanonico (paraCNF f))).estado.tabela.length ≤
-      p.eval (codificaSoFormula f).length
-
 /-- ★ Nenhum polinômio no tamanho da fita limita as tabelas nos prefixos do decisor. -/
 theorem nao_ha_cota_polinomial_das_tabelas_nos_prefixos :
     ¬ CotaPolinomialDasTabelasNosPrefixos := by
@@ -183,5 +177,10 @@ theorem nao_ha_cota_polinomial_das_tabelas_nos_prefixos :
   have hcota := hq (igualdadesSeparadas k) k (k_le_nomesSeparadas k)
   have hlow := a_ordem_natural_guarda_dois_a_k_nomes k
   omega
+
+/-- A forma com tabela e raízes também cai. -/
+theorem nao_ha_cota_polinomial_dos_estados_nos_prefixos :
+    ¬ CotaPolinomialDosEstadosNosPrefixos := fun h =>
+  nao_ha_cota_polinomial_das_tabelas_nos_prefixos (estados_implicam_tabelas h)
 
 end TGLExt.ACotaNosPrefixosNaoExiste
