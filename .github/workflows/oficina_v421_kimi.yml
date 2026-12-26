@@ -17,6 +17,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPomboBinario.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEliminacaoSemSimplificar.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaEliminacaoCanonica.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaTabelaDoDecisor.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeUnaria.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeListas.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2ProcuraCodigos.lean"
@@ -41,7 +42,7 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica; do
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
