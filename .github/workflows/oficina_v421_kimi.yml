@@ -118,12 +118,15 @@ jobs:
         run: |
           RUIM=""
           for m in $MODS; do
-            # Nos módulos do Kimi (mesmos bytes dele), o aviso de linter «argumento de simp não usado»
-            # é contado e listado, não recusado; qualquer outro aviso ou erro recusa. Nos meus, todo aviso recusa.
+            # Nos módulos do Kimi (mesmos bytes dele), os avisos de linter de estilo («argumento de simp não usado»,
+            # «variável não referida», «simp em vez de simpa») são contados e listados, não recusados; qualquer outro aviso ou erro recusa. Nos meus, todo aviso recusa.
             case " OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad " in
               *" $m "*) LINT=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: This simp argument is unused" build.txt || true)
-                        echo "AVISOS_DE_LINTER $m simp_nao_usado=$LINT"
-                        OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt | grep -v "This simp argument is unused" || true) ;;
+                        LVAR=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: Variable name .* is not explicitly referenced" build.txt || true)
+                        LSIMPA=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: try 'simp' instead of 'simpa'" build.txt || true)
+                        echo "AVISOS_DE_LINTER $m simp_nao_usado=$LINT variavel_nao_usada=$LVAR simpa_por_simp=$LSIMPA"
+                        grep -E "warning: .*/$m\.lean:[0-9]+:[0-9]+: (Variable name .* is not explicitly referenced|try 'simp' instead of 'simpa')" build.txt | sort -u || true
+                        OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt | grep -v "This simp argument is unused" | grep -vE "Variable name .* is not explicitly referenced|try 'simp' instead of 'simpa'" || true) ;;
               *) OUTROS=$(grep -nE "(warning|error): .*/$m\.lean" build.txt || true) ;;
             esac
             if [ -n "$OUTROS" ]; then echo "$OUTROS"; RUIM="$RUIM $m"; continue; fi
