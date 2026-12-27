@@ -350,7 +350,7 @@ theorem faseF_single (t : ℝ) (m : Mono) (a : ℂ) :
   rw [faseF, Finsupp.linearCombination_single, Finsupp.smul_single, smul_eq_mul]
 
 theorem ipF_add_right (c d d' : Mono →₀ ℂ) : ipF c (d + d') = ipF c d + ipF c d' := by
-  rw [← ipF_conj (d + d') c, ipF_add_left, map_add, ipF_conj, ipF_conj]
+  rw [← ipF_conj c (d + d'), ipF_add_left, map_add, ipF_conj, ipF_conj]
 
 theorem ipF_fase (t : ℝ) (p q : Mono →₀ ℂ) : ipF (faseF t p) (faseF t q) = ipF p q := by
   induction p using Finsupp.induction_linear with
