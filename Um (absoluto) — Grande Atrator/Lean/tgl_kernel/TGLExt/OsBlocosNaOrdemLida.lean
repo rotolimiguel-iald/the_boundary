@@ -186,8 +186,10 @@ theorem tabela_iteraPulando (vs : List (Fin n)) : ∀ (S : EstadoValido n) (T : 
   induction vs with
   | nil =>
       intro S T hc hn hS
-      rw [← hc] at hS
-      exact tabela_limpo_canon_le_tamanho T S.valida hn hS
+      have hS' : LimpoEm S.estado S.valida (canon T) := by
+        rw [hc]
+        exact hS
+      exact tabela_limpo_canon_le_tamanho T S.valida hn hS'
   | cons v vs ih =>
       intro S T hc hn hS
       obtain ⟨hRA, hfA, -⟩ := Classical.choose_spec hS
@@ -595,6 +597,17 @@ theorem colapso_do_bloco (B R : CNF n)
 
 /-! ## 5. Fórmulas em blocos: a cota 2ʷ·(tamanho + 1) -/
 
+theorem take_append_geral {α : Type} (l1 l2 : List α) (m : ℕ) :
+    (l1 ++ l2).take m = l1.take m ++ l2.take (m - l1.length) := by
+  induction l1 generalizing m with
+  | nil => simp
+  | cons a l1 ih =>
+      cases m with
+      | zero => simp
+      | succ m =>
+          show a :: (l1 ++ l2).take m = a :: (l1.take m ++ l2.take (m + 1 - (l1.length + 1)))
+          rw [ih, Nat.add_sub_add_right]
+
 theorem eliminaListaCanonica_append (P Q : List (Fin n)) (d : Dag n) :
     eliminaListaCanonica (P ++ Q) d = eliminaListaCanonica Q (eliminaListaCanonica P d) := by
   induction P generalizing d with
@@ -696,7 +709,7 @@ theorem tamanho_nos_blocos (w : ℕ) : ∀ (bs : List (CNF n)), BlocosDisjuntos 
       have hge := tamanho_dagFormula_append_ge B bs.flatten
       have hflat : (B :: bs).flatten = B ++ bs.flatten := List.flatten_cons
       rw [hflat] at hT ⊢
-      rw [List.flatMap_cons, List.take_append_eq_append_take, eliminaListaCanonica_append]
+      rw [List.flatMap_cons, take_append_geral, eliminaListaCanonica_append]
       by_cases hm : m ≤ (ordemLida B).length
       · have h0 : m - (ordemLida B).length = 0 := by omega
         rw [h0, List.take_zero]
