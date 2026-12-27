@@ -147,8 +147,8 @@ noncomputable def diagC (f : ℤ → ℂ) (h : Limitada f) : PreGNS →L[ℂ] Pr
   (diagL f).mkContinuous (limitada_cota h).choose
     (norma_diagL f _ (limitada_cota h).choose_spec.2 (limitada_cota h).choose_spec.1)
 
-/-- ★ `f(N)`, para `f` limitada (e `0` se `f` não é limitada). -/
 open scoped Classical in
+/-- ★ `f(N)`, para `f` limitada (e `0` se `f` não é limitada). -/
 noncomputable def diag (f : ℤ → ℂ) : HGNS →L[ℂ] HGNS :=
   if h : Limitada f then (diagC f h).completion else 0
 
