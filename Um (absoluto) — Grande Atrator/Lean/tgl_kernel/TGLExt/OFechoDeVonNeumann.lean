@@ -44,6 +44,7 @@ passar pelo tipo `E →WOT[ℂ] F` da Mathlib.
 -/
 
 set_option autoImplicit false
+set_option linter.unusedSectionVars false
 
 namespace TGLExt.OFechoDeVonNeumann
 
@@ -79,7 +80,7 @@ theorem coe_fecho (s : Set (E →L[ℂ] E)) :
 
 theorem subset_fecho (s : Set (E →L[ℂ] E)) : s ⊆ fecho s := by
   intro x hx
-  rw [← SetLike.mem_coe, coe_fecho]
+  rw [coe_fecho]
   exact Set.subset_centralizer_centralizer (Or.inl hx : x ∈ s ∪ star s)
 
 /-- O fecho é a menor álgebra de von Neumann que contém `s`. -/
@@ -109,16 +110,16 @@ theorem comutante_do_fecho (s : Set (E →L[ℂ] E)) :
 
 /-- Trocar `s` pela ⋆-álgebra que `s` gera não muda o fecho. -/
 theorem fecho_da_algebra_gerada (s : Set (E →L[ℂ] E)) :
-    fecho (StarSubalgebra.adjoin ℂ s : Set (E →L[ℂ] E)) = fecho s := by
+    fecho (StarAlgebra.adjoin ℂ s : Set (E →L[ℂ] E)) = fecho s := by
   apply le_antisymm
   · apply fecho_minimo
     intro x hx
-    have hle : StarSubalgebra.adjoin ℂ s ≤ (fecho s).toStarSubalgebra :=
-      StarSubalgebra.adjoin_le (subset_fecho s)
+    have hle : StarAlgebra.adjoin ℂ s ≤ (fecho s).toStarSubalgebra :=
+      StarAlgebra.adjoin_le (subset_fecho s)
     exact hle hx
   · apply fecho_minimo
     intro x hx
-    exact subset_fecho _ (StarSubalgebra.subset_adjoin ℂ s hx)
+    exact subset_fecho _ (StarAlgebra.subset_adjoin ℂ s hx)
 
 theorem mem_fecho_iff (A : StarSubalgebra ℂ (E →L[ℂ] E)) (x : E →L[ℂ] E) :
     x ∈ fecho (A : Set (E →L[ℂ] E)) ↔
@@ -134,7 +135,7 @@ theorem comuta_com_a_projecao (K : Submodule ℂ E) [K.HasOrthogonalProjection]
     (h2 : ∀ u ∈ K, ContinuousLinearMap.adjoint T u ∈ K) :
     T * K.starProjection = K.starProjection * T := by
   ext w
-  rw [ContinuousLinearMap.mul_apply, ContinuousLinearMap.mul_apply]
+  show T (K.starProjection w) = K.starProjection (T w)
   have hp : K.starProjection w ∈ K := K.starProjection_apply_mem w
   have hq : w - K.starProjection w ∈ Kᗮ := Submodule.sub_starProjection_mem_orthogonal (K := K) w
   have hTq : T (w - K.starProjection w) ∈ Kᗮ := by
@@ -145,7 +146,7 @@ theorem comuta_com_a_projecao (K : Submodule ℂ E) [K.HasOrthogonalProjection]
   have e : w = K.starProjection w + (w - K.starProjection w) := by abel
   conv_rhs => rw [e]
   rw [map_add, map_add, Submodule.starProjection_eq_self_iff.mpr (h1 _ hp),
-    Submodule.starProjection_apply_eq_zero_iff.mpr hTq, add_zero]
+    (Submodule.starProjection_apply_eq_zero_iff K).mpr hTq, add_zero]
 
 /-! ## 3. Um vetor -/
 
@@ -307,9 +308,11 @@ theorem amp_no_bicomutante (n : ℕ) (A : StarSubalgebra ℂ (H →L[ℂ] H)) {x
     intro i j a ha
     have hc := hT (amp n a) ⟨a, ha, rfl⟩
     ext h
-    rw [ContinuousLinearMap.mul_apply, ContinuousLinearMap.mul_apply, ent_apply, ent_apply,
-      inj_amp, ← ContinuousLinearMap.mul_apply T (amp n a), ← hc,
-      ContinuousLinearMap.mul_apply, amp_apply]
+    show a (T (inj n j h) i) = T (inj n j (a h)) i
+    rw [inj_amp]
+    show a (T (inj n j h) i) = (T * amp n a) (inj n j h) i
+    rw [← hc]
+    rfl
   ext X i
   show T (amp n x X) i = x (T X i)
   rw [entradas n T (amp n x X) i, entradas n T X i, map_sum]
@@ -350,7 +353,9 @@ def AproxFraca (A : Set (H →L[ℂ] H)) (x : H →L[ℂ] H) : Prop :=
 theorem forte_da_fraca {A : Set (H →L[ℂ] H)} {x : H →L[ℂ] H} (h : AproxForte A x) :
     AproxFraca A x := by
   intro n v w ε hε
-  have hC0 : (0 : ℝ) < ∑ i, ‖w i‖ + 1 := by positivity
+  have hC0 : (0 : ℝ) < ∑ i, ‖w i‖ + 1 := by
+    have := Finset.sum_nonneg (fun i (_ : i ∈ Finset.univ) => norm_nonneg (w i))
+    linarith
   obtain ⟨a, ha, hav⟩ := h n v (ε / (∑ i, ‖w i‖ + 1)) (div_pos hε hC0)
   refine ⟨a, ha, fun i => ?_⟩
   have hwi : ‖w i‖ ≤ ∑ i, ‖w i‖ + 1 := by
@@ -390,7 +395,7 @@ theorem bicomutante_da_fraca {A : Set (H →L[ℂ] H)} {x : H →L[ℂ] H} (h : 
   have hD0 : ‖D‖ = 0 := by
     apply le_antisymm _ (norm_nonneg _)
     by_contra hneg
-    push_neg at hneg
+    rw [not_le] at hneg
     have := key (‖D‖ / 4) (by positivity)
     linarith
   show ⟪w, c (x u)⟫_ℂ = ⟪w, x (c u)⟫_ℂ
@@ -419,13 +424,13 @@ theorem o_fecho_de_von_neumann (s : Set (H →L[ℂ] H)) :
     s ⊆ fecho s ∧
     (∀ M : VonNeumannAlgebra H, s ⊆ (M : Set (H →L[ℂ] H)) → fecho s ≤ M) ∧
     (comutante (fecho s : Set (H →L[ℂ] H)) : Set (H →L[ℂ] H)) = comutante s ∧
-    (∀ x, (x ∈ fecho s ↔ AproxForte (StarSubalgebra.adjoin ℂ s : Set (H →L[ℂ] H)) x) ∧
-      (x ∈ fecho s ↔ AproxFraca (StarSubalgebra.adjoin ℂ s : Set (H →L[ℂ] H)) x)) ∧
+    (∀ x, (x ∈ fecho s ↔ AproxForte (StarAlgebra.adjoin ℂ s : Set (H →L[ℂ] H)) x) ∧
+      (x ∈ fecho s ↔ AproxFraca (StarAlgebra.adjoin ℂ s : Set (H →L[ℂ] H)) x)) ∧
     (∀ x, AproxFraca (fecho s : Set (H →L[ℂ] H)) x → x ∈ fecho s) := by
   refine ⟨subset_fecho s, fecho_minimo s, comutante_do_fecho s, fun x => ?_,
     fun x hx => o_fecho_e_fechado s hx⟩
   rw [← fecho_da_algebra_gerada s]
-  exact o_teorema_do_bicomutante (StarSubalgebra.adjoin ℂ s) x
+  exact o_teorema_do_bicomutante (StarAlgebra.adjoin ℂ s) x
 
 end Amp
 
