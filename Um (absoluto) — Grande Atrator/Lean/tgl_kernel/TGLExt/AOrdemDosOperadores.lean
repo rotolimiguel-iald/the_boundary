@@ -46,6 +46,7 @@ set_option linter.unusedSectionVars false
 namespace TGLExt.AOrdemDosOperadores
 
 open Filter Topology Matrix
+open scoped ComplexOrder
 open TGLExt.ALuzEOZeroModular (pesoDoPasso estadoDoPasso pureza polarizacao pureza_fechada
   polarizacao_fechada em_todo_passo_finito_o_estado_e_fiel codigo)
 open TGLExt.AMaquinaDeMiguel (cuntz cuntzAdj a_relacao_de_cuntz cuntz_na_base)
@@ -152,8 +153,7 @@ theorem as_duas_leituras_nao_comutam :
       ≠ OAtratorSemEsconderijo.Px * OAtratorSemEsconderijo.Pz := by
   intro h
   have h' := congrFun (congrFun h false) true
-  simp [OAtratorSemEsconderijo.Pz, OAtratorSemEsconderijo.Px, Matrix.mul_apply,
-    Fintype.sum_bool] at h'
+  simp [OAtratorSemEsconderijo.Pz, OAtratorSemEsconderijo.Px, Matrix.mul_apply] at h'
 
 /-- A paridade na base `(ψ₊, ψ₋)`. -/
 def paridade : Matrix (Fin 2) (Fin 2) ℂ := !![1, 0; 0, -1]
@@ -165,12 +165,12 @@ def ligacao (V₀ : ℝ) : Matrix (Fin 2) (Fin 2) ℂ := !![0, -(V₀ : ℂ); -(
 theorem a_ligacao_anticomuta_com_a_paridade (V₀ : ℝ) :
     paridade * ligacao V₀ + ligacao V₀ * paridade = 0 := by
   ext i j
-  fin_cases i <;> fin_cases j <;> simp [paridade, ligacao, Matrix.mul_apply, Fin.sum_univ_two]
+  fin_cases i <;> fin_cases j <;> simp [paridade, ligacao]
 
 theorem o_comutador_explicito (V₀ : ℝ) :
     paridade * ligacao V₀ - ligacao V₀ * paridade = !![0, -2 * (V₀ : ℂ); 2 * (V₀ : ℂ), 0] := by
   ext i j
-  fin_cases i <;> fin_cases j <;> simp [paridade, ligacao, Matrix.mul_apply, Fin.sum_univ_two] <;>
+  fin_cases i <;> fin_cases j <;> simp [paridade, ligacao] <;>
     ring
 
 /-- ★★ O COMUTADOR É `2PH`, e não é nulo se `V₀ ≠ 0`. -/
@@ -220,7 +220,7 @@ theorem no_nome_a_ordem_importa :
       cuntz false (cuntzAdj false (Pi.single 1 (1 : ℂ))) ≠ Pi.single 1 1 := by
   refine ⟨fun f => by rw [a_relacao_de_cuntz]; simp [codigo], fun h => ?_⟩
   have h1 := congrFun h 1
-  simp [cuntz, cuntzAdj] at h1
+  simp [cuntz] at h1
 
 /-- ★★ A POSIÇÃO DA LETRA IMPORTA: `S₀S₁ ≠ S₁S₀`. -/
 theorem a_posicao_da_letra_importa :
@@ -229,7 +229,7 @@ theorem a_posicao_da_letra_importa :
   intro h
   simp only [cuntz_na_base] at h
   have h2 := congrFun h 2
-  simp [Pi.single_apply] at h2
+  simp at h2
 
 /-- ★★ NO FINITO, A ORDEM DE UM PRODUTO IGUAL A 1 NÃO IMPORTA: `AB = 1 ⇒ BA = 1`. -/
 theorem no_finito_a_isometria_e_unitaria {ι : Type} [Fintype ι] [DecidableEq ι]
