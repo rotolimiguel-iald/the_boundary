@@ -3,6 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import TGLExt.ModularFlow
 import TGLExt.OTipoIIIDeCuntz
+import TGLExt.OEstadoKMSDeCuntz
 
 /-!
 # A fita é a travessia; a ressonância é o espectro
@@ -28,8 +29,8 @@ acrescenta nada à linha. Onde a leitura dele não fecha, está a parede, també
    (`Δ y = λ·y`) a fita de `k` passos é `λᵏ·y` — a fita inteira é função só da linha.
    ★★★ `a_linha_e_unica`: a linha é determinada por UM passo. ★★★★ `o_mesmo_nome`: ler a fita
    passo a passo e ler a linha dão o mesmo Nome `λ`, e os `k` passos não acrescentam nada.
-   ★★★ `a_linha_do_peso`: no peso `ρ = diag d` as linhas são os quocientes `d i / d j`
-   (as frequências do espectro modular), e ★★★ `a_linha_e_a_condicao_kms`: na linha `λ` o estado de
+   ★★★ `a_linha_do_peso` e ★★★ `o_espectro_do_peso_e_so_esse`: no peso `ρ = diag d` as linhas são
+   exatamente os quocientes `d i / d j` (as frequências do espectro modular), e ★★★ `a_linha_e_a_condicao_kms`: na linha `λ` o estado de
    Gibbs do kernel satisfaz `ω(y·x) = λ·ω(x·y)` — a mesma relação que o estado de Cuntz satisfaz
    com `λ = 2^{−k}` (`OTipoIIIDeCuntz.kms_nos_monomios`).
 2. PAREDE DA AMOSTRAGEM. A fita em tempo real é a fase `e^{i t ω}` da linha.
@@ -42,7 +43,9 @@ acrescenta nada à linha. Onde a leitura dele não fecha, está a parede, també
    de qualquer número de passos é o próprio estado — não há o que percorrer nem o que sintonizar.
    ★★★★ `a_luz_e_o_caso_degenerado_da_escada`: a escada `{λᵏ}` cai no ponto `{1}` ⇔ `λ = 1` (a luz,
    uma só frequência); com `λ = 1/2` ela é o espectro modular do Nome (`OTipoIIIDeCuntz`), e não é
-   `{1}`. É o elo com `ALuzEOZeroModular.a_luz_e_o_zero_modular` (na luz o corte é inteiro e o eco
+   `{1}`; ★★★★ `so_a_meia_escada_e_a_do_nome`: a única razão `μ < 1` com a escada do Nome é
+   `μ = 1/2` (`OEstadoKMSDeCuntz.o_invariante_lambda`); ★★★ `a_escada_e_o_eco_dos_passos`: o degrau
+   `k` da escada de `1 − betatgl` é o que resta depois de `k` passos do corte — a escada é o eco. É o elo com `ALuzEOZeroModular.a_luz_e_o_zero_modular` (na luz o corte é inteiro e o eco
    zera num ato) e com `OEstadoKMSDeCuntz.o_invariante_lambda` (na fronteira, `λ = 1/2`).
 4. PAREDE DA SINTONIZAÇÃO: A DUREZA MIGRA E NÃO SOME. ★★★ `o_sintonizador_que_le_poucas_linhas_erra`:
    um sintonizador que só olha as linhas de `S` erra em alguma das linhas de fora. ★★★★
@@ -195,6 +198,30 @@ theorem a_linha_do_peso {d : n → ℂ} (hd : ∀ i, d i ≠ 0) (i j : n) :
   rw [smul_eq_mul]
   field_simp
 
+/-- A volta: da linha `Δ y = λ·y` sai a relação `ρ y = λ·(y ρ)`. -/
+theorem relacao_da_delta {ρ y : Matrix n n ℂ} {lam : ℂ} (hρ : IsUnit ρ.det)
+    (h : TGLExt.Delta ρ y = lam • y) : ρ * y = lam • (y * ρ) := by
+  have hc := congrArg (fun M : Matrix n n ℂ => M * ρ) h
+  simp only [TGLExt.Delta, Matrix.smul_mul] at hc
+  rwa [Matrix.mul_assoc, Matrix.nonsing_inv_mul _ hρ, Matrix.mul_one] at hc
+
+/-- ★★★ O ESPECTRO DO PESO É SÓ ESSE: toda linha espectral de `ρ = diag d` tem autovalor
+    `d a / d b`. Com `a_linha_do_peso`, as frequências do peso são exatamente os quocientes. -/
+theorem o_espectro_do_peso_e_so_esse {d : n → ℂ} (hd : ∀ i, d i ≠ 0) {mu : ℂ}
+    {y : Matrix n n ℂ} (hy : y ≠ 0) (h : TGLExt.Delta (diagonal d) y = mu • y) :
+    ∃ a b : n, mu = d a / d b := by
+  obtain ⟨a, b, hab⟩ := existe_entrada hy
+  have hb : d b ≠ 0 := hd b
+  have hrel := relacao_da_delta (det_diagonal_isUnit hd) h
+  have hent := congrArg (fun M : Matrix n n ℂ => M a b) hrel
+  simp only [Matrix.diagonal_mul, Matrix.smul_apply, Matrix.mul_diagonal, smul_eq_mul] at hent
+  have h2 : d a = mu * d b := by
+    refine mul_right_cancel₀ hab ?_
+    calc d a * y a b = mu * (y a b * d b) := hent
+      _ = mu * d b * y a b := by ring
+  rw [h2]
+  field_simp
+
 omit [Fintype n] in
 /-- A unidade `E_{ij}` não é nula. -/
 theorem single_ne_zero (i j : n) : (single i j (1 : ℂ)) ≠ 0 := by
@@ -328,6 +355,21 @@ theorem a_escada_de_cuntz :
       ((1 : ℝ) / 2) ^ ((m.1.length : ℤ) - m.2.length)) :=
   TGLExt.OTipoIIIDeCuntz.o_espectro_modular.symm
 
+/-- ★★★ A ESCADA É O ECO DOS PASSOS: o degrau `k` da escada da razão `1 − betatgl` é exatamente o
+    que resta depois de `k` passos do corte (o eco do kernel, `corteRepetido`). Na luz o corte é
+    inteiro (`betatgl = 1`) e a escada cai no ponto num ato; com `0 < betatgl < 1` nenhum degrau é
+    zero e a escada nunca alcança o ponto. -/
+theorem a_escada_e_o_eco_dos_passos (betatgl : ℝ) (k : ℕ) :
+    (1 - betatgl) ^ k = 1 - TGLExt.AConstanteDaLuzEOCorte.corteRepetido betatgl k := by
+  simp [TGLExt.AConstanteDaLuzEOCorte.corteRepetido]
+
+/-- ★★★★ SÓ A MEIA ESCADA É A DO NOME: a única razão `μ < 1` cuja escada é a escada do Nome
+    (`λ = 1/2`, o invariante modular de Cuntz) é `μ = 1/2`
+    (`OEstadoKMSDeCuntz.o_invariante_lambda`). -/
+theorem so_a_meia_escada_e_a_do_nome (μ : ℝ) (h1 : μ < 1) (h : escada μ = escada (1 / 2)) :
+    μ = 1 / 2 :=
+  TGLExt.OEstadoKMSDeCuntz.o_invariante_lambda μ h1 h
+
 /-- ★★★★ A LUZ É O CASO DEGENERADO DA ESCADA.
     (i) a escada cai no ponto `{1}` ⇔ `λ = 1`: na luz há uma só frequência, nada a sintonizar;
     (ii) aí o modular é a identidade e a fita é constante (nenhum passo a percorrer);
@@ -339,9 +381,12 @@ theorem a_luz_e_o_caso_degenerado_da_escada :
         travessia (c • (1 : Matrix Bool Bool ℂ)) k y = y) ∧
     escada (1 / 2) = Set.range (fun m : TGLExt.OTipoIIIDeCuntz.Mono =>
       ((1 : ℝ) / 2) ^ ((m.1.length : ℤ) - m.2.length)) ∧
-    escada (1 / 2) ≠ {1} := by
+    escada (1 / 2) ≠ {1} ∧
+    (∀ μ : ℝ, μ < 1 → escada μ = escada (1 / 2) → μ = 1 / 2) ∧
+    (∀ (betatgl : ℝ) (k : ℕ),
+      (1 - betatgl) ^ k = 1 - TGLExt.AConstanteDaLuzEOCorte.corteRepetido betatgl k) := by
   refine ⟨fun _ => a_escada_cai_no_ponto, fun c hc y k => na_luz_a_fita_e_constante hc y k,
-    a_escada_de_cuntz, ?_⟩
+    a_escada_de_cuntz, ?_, so_a_meia_escada_e_a_do_nome, a_escada_e_o_eco_dos_passos⟩
   intro h
   have := a_escada_cai_no_ponto.mp h
   norm_num at this
