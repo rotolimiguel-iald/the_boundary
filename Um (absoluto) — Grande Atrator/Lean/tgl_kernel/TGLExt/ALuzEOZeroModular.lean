@@ -1218,7 +1218,7 @@ theorem o_sinal_de_igual_gera_o_codigo :
 
 /-- A fase do espectro, como no artigo do toro, medida em voltas de `ℝ/ℤ`:
     θ/2π = (x − λ_min)/(λ_max − λ_min). -/
-def faseDoEspectro (a b x : ℝ) : UnitAddCircle := (((x - a) / (b - a) : ℝ) : UnitAddCircle)
+noncomputable def faseDoEspectro (a b x : ℝ) : UnitAddCircle := (((x - a) / (b - a) : ℝ) : UnitAddCircle)
 
 /-- ★★ AS DUAS BORDAS DO ESPECTRO SE COLAM NA VOLTA. -/
 theorem as_bordas_se_colam (a b : ℝ) (h : a < b) :
@@ -1280,13 +1280,13 @@ abbrev Toro := UnitAddCircle × UnitAddCircle
 def diagonalDoToro : Set Toro := {p | p.1 = p.2}
 
 /-- Meia volta. -/
-def meiaVolta : UnitAddCircle := ((1 / 2 : ℝ) : UnitAddCircle)
+noncomputable def meiaVolta : UnitAddCircle := ((1 / 2 : ℝ) : UnitAddCircle)
 
 /-- Um quarto de volta. -/
-def quartoDeVolta : UnitAddCircle := ((1 / 4 : ℝ) : UnitAddCircle)
+noncomputable def quartoDeVolta : UnitAddCircle := ((1 / 4 : ℝ) : UnitAddCircle)
 
 /-- O bit numa volta: `0` ou meia volta. -/
-def meia : Bool → UnitAddCircle
+noncomputable def meia : Bool → UnitAddCircle
   | false => 0
   | true => meiaVolta
 
@@ -1304,8 +1304,11 @@ theorem meiaVolta_dobra : (2 : ℕ) • meiaVolta = 0 := by
   rw [← AddCircle.coe_nsmul, show (2 : ℕ) • (1 / 2 : ℝ) = 1 by norm_num]
   exact AddCircle.coe_period
 
-theorem neg_meiaVolta : -meiaVolta = meiaVolta :=
-  neg_eq_of_add_eq_zero_right (by rw [← two_nsmul]; exact meiaVolta_dobra)
+theorem neg_meiaVolta : -meiaVolta = meiaVolta := by
+  have h : meiaVolta + meiaVolta = 0 := by
+    rw [← two_nsmul]
+    exact meiaVolta_dobra
+  exact neg_eq_of_add_eq_zero_right h
 
 theorem neg_meia (b : Bool) : -meia b = meia b := by
   cases b
@@ -1426,7 +1429,7 @@ theorem sem_distincao_o_toro_cai_na_diagonal :
     exact meiaVolta_ne_zero h'.symm
 
 /-- A defasagem de Miguel entre as camadas, em voltas: θ_M/2π, com θ_M = arcsin √betatgl. -/
-def defasagemDeMiguel (betatgl : ℝ) : ℝ := Real.arcsin (Real.sqrt betatgl) / (2 * Real.pi)
+noncomputable def defasagemDeMiguel (betatgl : ℝ) : ℝ := Real.arcsin (Real.sqrt betatgl) / (2 * Real.pi)
 
 /-- ★★★ A DEFASAGEM DE MIGUEL ABRE O TORO: a segunda camada, defasada de θ_M = arcsin √betatgl,
     fica na diagonal se e só se betatgl = 0. -/
