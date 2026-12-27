@@ -53,12 +53,13 @@ natureza é leitura, não teorema. [KNOWN: Spohn 1977; Frigerio 1978.] `AFrontei
 -/
 
 set_option autoImplicit false
+set_option linter.unusedSectionVars false
 
 namespace TGLExt.OAtratorSemEsconderijo
 
 open Matrix
 open TGLExt.OSemigrupoDeLindbladDaFronteira TGLExt.OGravitonEAImagemDaLeitura
-open TGLExt.AMaquinaEOGeradorImpresso
+open TGLExt.AMaquinaEOGeradorImpresso TGLExt.OParLigadoEOSuperoperadorDeLeitura
 open scoped ComplexOrder
 
 variable {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}
@@ -221,7 +222,6 @@ theorem o_dual_guarda_o_adjunto (H : Matrix ι ι ℂ) (hH : Hᴴ = H) (L : Fin 
   congr 1
   · module
   · refine Finset.sum_congr rfl (fun k _ => ?_)
-    rw [show (starRingEnd ℂ) (1 / 2 : ℂ) = 1 / 2 from hhalf]
     module
 
 /-! ## 3. O estado fiel não vê um quadrado nulo -/
@@ -249,7 +249,6 @@ theorem o_estado_fiel_nao_ve_um_quadrado_nulo {ρ C : Matrix ι ι ℂ} (hρ : �
 /-- `tr(CᴴC ρ) = tr(C ρ Cᴴ)`. -/
 theorem traco_do_quadrado (C ρ : Matrix ι ι ℂ) : trace (Cᴴ * C * ρ) = trace (C * ρ * Cᴴ) := by
   rw [Matrix.mul_assoc, Matrix.trace_mul_comm]
-  simp only [Matrix.mul_assoc]
 
 /-! ## 4. Os fixos do dual são o comutante (Frigerio, finito) -/
 
@@ -306,7 +305,7 @@ theorem os_fixos_do_dual_sao_o_comutante (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     intro k
     refine ⟨(sub_eq_zero.mp (c1 k)).symm, ?_⟩
     have := congrArg conjTranspose (sub_eq_zero.mp (c2 k))
-    simpa [conjTranspose_mul] using this.symm
+    simpa [conjTranspose_mul] using this
   have hd : ∀ k, dualDe (L k) X = 0 := by
     intro k
     have h := o_comutante_anula_o_dual 0 (fun _ : Fin 1 => L k) X
@@ -345,7 +344,8 @@ theorem os_nucleos_tem_a_mesma_dimensao (f g : Matrix ι ι ℂ →ₗ[ℂ] Matr
   have hτs : Function.Surjective (pareamento (ι := ι)) :=
     (LinearMap.injective_iff_surjective_of_finrank_eq_finrank
       (Subspace.dual_finrank_eq).symm).mp hτi
-  let e := LinearEquiv.ofBijective (pareamento (ι := ι)) ⟨hτi, hτs⟩
+  obtain ⟨e, he⟩ : ∃ e : Matrix ι ι ℂ ≃ₗ[ℂ] Module.Dual ℂ (Matrix ι ι ℂ),
+      ∀ x, e x = pareamento x := ⟨LinearEquiv.ofBijective _ ⟨hτi, hτs⟩, fun _ => rfl⟩
   have hcomm : (pareamento (ι := ι)) ∘ₗ g = f.dualMap ∘ₗ (pareamento (ι := ι)) := by
     refine LinearMap.ext (fun X => LinearMap.ext (fun ρ => ?_))
     simp only [LinearMap.comp_apply, pareamento_apply, LinearMap.dualMap_apply]
@@ -362,9 +362,11 @@ theorem os_nucleos_tem_a_mesma_dimensao (f g : Matrix ι ι ℂ →ₗ[ℂ] Matr
       simp only [Submodule.mem_comap, Submodule.mem_map]
       constructor
       · intro hx
-        exact ⟨pareamento x, hx, LinearEquiv.ofBijective_symm_apply_apply _ x⟩
+        refine ⟨pareamento x, hx, ?_⟩
+        rw [← he, LinearEquiv.coe_coe, LinearEquiv.symm_apply_apply]
       · rintro ⟨y, hy, rfl⟩
-        simpa only [LinearEquiv.coe_coe, LinearEquiv.apply_ofBijective_symm_apply] using hy
+        rw [LinearEquiv.coe_coe, ← he, LinearEquiv.apply_symm_apply]
+        exact hy
     rw [hce, LinearEquiv.finrank_map_eq]
   have h4 := LinearMap.finrank_range_add_finrank_ker f
   have h5 := LinearMap.finrank_range_add_finrank_ker f.dualMap
@@ -387,8 +389,8 @@ theorem o_comutante_leva_estacionario_em_estacionario (H : Matrix ι ι ℂ)
   rw [Matrix.mul_add, Matrix.mul_sum, Matrix.mul_smul]
   congr 1
   · congr 1
-    rw [Matrix.mul_sub, ← Matrix.mul_assoc, ← hXH, Matrix.mul_assoc, Matrix.mul_assoc,
-      Matrix.mul_assoc]
+    rw [Matrix.mul_sub, ← Matrix.mul_assoc H X ρ, ← hXH]
+    simp only [Matrix.mul_assoc]
   · refine Finset.sum_congr rfl (fun k _ => ?_)
     obtain ⟨h1, h2⟩ := hXL k
     unfold geradorDe
@@ -512,10 +514,10 @@ noncomputable def Pz : M2 := Matrix.of (fun i j => if i = false ∧ j = false th
 noncomputable def Px : M2 := Matrix.of (fun _ _ => (1 / 2 : ℂ))
 
 theorem Pz_idem : Pz * Pz = Pz := by
-  ext i j; cases i <;> cases j <;> simp [Pz, Matrix.mul_apply, Fintype.sum_bool]
+  ext i j; cases i <;> cases j <;> simp [Pz, Matrix.mul_apply]
 
 theorem Px_idem : Px * Px = Px := by
-  ext i j; cases i <;> cases j <;> simp [Px, Matrix.mul_apply, Fintype.sum_bool] <;> norm_num
+  ext i j; cases i <;> cases j <;> simp [Px, Matrix.mul_apply]
 
 theorem Pz_herm : Pzᴴ = Pz := by
   ext i j; cases i <;> cases j <;> simp [Pz, conjTranspose_apply]
@@ -545,13 +547,13 @@ theorem comuta_com_o_par_do_salto (P X : M2) (s : ℝ) (hs : s ≠ 0)
 theorem duas_leituras_sem_esconderijo (X : M2) (hz : X * Pz = Pz * X) (hx : X * Px = Px * X) :
     ∃ c : ℂ, X = c • 1 := by
   have hXPz : ∀ i j, (X * Pz) i j = if j = false then X i false else 0 := by
-    intro i j; cases j <;> simp [Pz, Matrix.mul_apply, Fintype.sum_bool]
+    intro i j; cases j <;> simp [Pz, Matrix.mul_apply]
   have hPzX : ∀ i j, (Pz * X) i j = if i = false then X false j else 0 := by
-    intro i j; cases i <;> simp [Pz, Matrix.mul_apply, Fintype.sum_bool]
+    intro i j; cases i <;> simp [Pz, Matrix.mul_apply]
   have hXPx : ∀ i j, (X * Px) i j = (1 / 2 : ℂ) * (X i false + X i true) := by
-    intro i j; simp [Px, Matrix.mul_apply, Fintype.sum_bool]; ring
+    intro i j; simp [Px, Matrix.mul_apply]; ring
   have hPxX : ∀ i j, (Px * X) i j = (1 / 2 : ℂ) * (X false j + X true j) := by
-    intro i j; simp [Px, Matrix.mul_apply, Fintype.sum_bool]; ring
+    intro i j; simp [Px, Matrix.mul_apply]; ring
   have x01 : X false true = 0 := by
     have h := congrFun (congrFun hz false) true
     rw [hXPz, hPzX] at h
@@ -566,7 +568,7 @@ theorem duas_leituras_sem_esconderijo (X : M2) (hz : X * Pz = Pz * X) (hx : X * 
     linear_combination (-2 : ℂ) * h
   refine ⟨X false false, ?_⟩
   ext i j
-  cases i <;> cases j <;> simp [x01, x10, hd, Matrix.one_apply]
+  cases i <;> cases j <;> simp [x01, x10, hd]
 
 theorem o_salto_nao_e_nulo (betatgl : ℝ) (hb : 0 < betatgl) : Real.sqrt (2 * betatgl) ≠ 0 := by
   have : 0 < 2 * betatgl := by linarith
@@ -577,14 +579,13 @@ noncomputable def umAbsoluto : M2 := (1 / 2 : ℂ) • 1
 
 theorem umAbsoluto_posDef : umAbsoluto.PosDef := by
   have h : umAbsoluto = Matrix.diagonal (fun _ => (1 / 2 : ℂ)) := by
-    ext i j; by_cases hij : i = j <;> simp [umAbsoluto, hij, Matrix.one_apply]
+    ext i j; by_cases hij : i = j <;> simp [umAbsoluto, hij]
   rw [h, Matrix.posDef_diagonal_iff]
   intro _
   norm_num
 
 theorem umAbsoluto_traco : trace umAbsoluto = 1 := by
   simp [umAbsoluto, Matrix.trace_one]
-  norm_num
 
 theorem umAbsoluto_estacionario (betatgl : ℝ) : lind 0 (duasLeituras betatgl) umAbsoluto = 0 := by
   have hz := Pz_idem; have hx := Px_idem
@@ -622,8 +623,9 @@ theorem com_uma_leitura_ha_dois_fins (betatgl : ℝ) (hb : 0 ≤ betatgl) :
       trace Pz = 1 ∧ trace (1 - Pz) = 1 ∧ Pz ≠ 1 - Pz := by
   obtain ⟨_, h1, h2⟩ := a_leitura_do_par_sozinha_tem_esconderijo Pz Pz_idem Pz_herm betatgl hb
   refine ⟨h1, h2, ?_, ?_, ?_⟩
-  · simp [Pz, Matrix.trace, Fintype.sum_bool]
-  · simp [Pz, Matrix.trace, Fintype.sum_bool, Matrix.one_apply]
+  · simp [Pz, Matrix.trace]
+  · simp [Pz, Matrix.trace]
+    norm_num
   · intro h
     have := congrFun (congrFun h false) false
     simp [Pz] at this
@@ -637,10 +639,11 @@ theorem o_um_absoluto_e_o_par_ligado_visto_de_um_lado (a : M2) :
     simp [TGLExt.ABaseDeBellEmH4.r]
   have hrr := TGLExt.ABaseDeBellEmH4.r_mul_r
   simp only [PiLp.inner_apply, Fintype.sum_prod_type, Fintype.sum_bool, RCLike.inner_apply,
-    TGLExt.OJDeTomitaNoVetorDeBell.esq_Omega, TGLExt.OJDeTomitaNoVetorDeBell.Omega_apply]
-  simp only [umAbsoluto, Matrix.smul_mul, Matrix.one_mul, Matrix.trace_smul, Matrix.trace,
-    Matrix.diag, Fintype.sum_bool, smul_eq_mul]
-  simp only [if_true, Bool.false_eq_true, if_false, map_zero, zero_mul, add_zero, zero_add, hr]
+    TGLExt.OJDeTomitaNoVetorDeBell.esq_Omega, TGLExt.OJDeTomitaNoVetorDeBell.Omega_apply,
+    if_true, if_false, Bool.true_eq_false, Bool.false_eq_true, map_zero, hr, zero_mul, mul_zero,
+    add_zero, zero_add]
+  simp only [umAbsoluto, Matrix.smul_mul, Matrix.one_mul, Matrix.trace, Matrix.diag,
+    Fintype.sum_bool, Matrix.smul_apply, smul_eq_mul]
   linear_combination (a false false + a true true) * hrr
 
 end TGLExt.OAtratorSemEsconderijo

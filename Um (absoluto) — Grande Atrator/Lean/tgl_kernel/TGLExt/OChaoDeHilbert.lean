@@ -43,6 +43,7 @@ pré-Hilbert qualquer, que é o que o argumento usa); a soma das energias de pon
 -/
 
 set_option autoImplicit false
+set_option linter.unusedSectionVars false
 
 namespace TGLExt.OChaoDeHilbert
 
@@ -160,7 +161,9 @@ theorem com_mais_um_o_vacuo_gera_os_naturais (a ad : E →ₗ[ℂ] E) (h : Comut
   · have hB := a_norma_da_escada a ad 1 h formaInterna
       (fun x y => by simpa using hadj x y) Ω hΩ n
     simp only [formaInterna_apply, one_pow, one_mul, inner_self_eq_norm_sq_to_K] at hB
-    exact_mod_cast hB
+    apply Complex.ofReal_injective
+    push_cast at hB ⊢
+    linear_combination hB
 
 /-- ★★★ Em Hilbert, `−1` não tem vácuo: `‖x‖ ≤ ‖a x‖`, logo `a x = 0` só para `x = 0`, e o
     chão de `N` fica em `1`. -/
@@ -176,7 +179,9 @@ theorem em_hilbert_menos_um_nao_tem_vacuo (a ad : E →ₗ[ℂ] E) (h : Comutado
     rw [h2, inner_sub_right] at h1
     have h3 : ⟪x, ad (a x)⟫_ℂ = ((‖a x‖ ^ 2 : ℝ) : ℂ) := o_chao_e_de_hilbert a ad hadj x
     rw [h3, inner_self_eq_norm_sq_to_K, inner_self_eq_norm_sq_to_K] at h1
-    exact_mod_cast h1
+    apply Complex.ofReal_injective
+    push_cast at h1 ⊢
+    linear_combination h1
   have hle : ‖x‖ ≤ ‖a x‖ := by
     have : 0 ≤ ‖a x‖ ^ 2 - ‖x‖ ^ 2 := by rw [← key]; positivity
     nlinarith [norm_nonneg x, norm_nonneg (a x)]
@@ -205,7 +210,9 @@ theorem os_degraus_sao_naturais (a ad : E →ₗ[ℂ] E) (h : Comutador a ad 1)
         have hc := o_chao_e_de_hilbert a ad hadj ((⇑a)^[k] x)
         rw [hNk, inner_smul_right, inner_self_eq_norm_sq_to_K] at hc
         have hr : ‖a ((⇑a)^[k] x)‖ ^ 2 = (lam - k) * ‖(⇑a)^[k] x‖ ^ 2 := by
-          exact_mod_cast hc.symm
+          apply Complex.ofReal_injective
+          push_cast at hc ⊢
+          linear_combination (-1 : ℂ) * hc
         rw [hr, hnk]
         ring
   have hx2 : 0 < ‖x‖ ^ 2 := by
@@ -216,11 +223,11 @@ theorem os_degraus_sao_naturais (a ad : E →ₗ[ℂ] E) (h : Comutador a ad 1)
     simp only [Finset.range_one, Finset.prod_singleton, Nat.cast_zero, sub_zero] at h1
     have h0 : 0 ≤ lam * ‖x‖ ^ 2 := by rw [← h1]; positivity
     by_contra hneg
-    push_neg at hneg
+    rw [not_le] at hneg
     have := mul_neg_of_neg_of_pos hneg hx2
     linarith
   by_contra hnat
-  push_neg at hnat
+  simp only [not_exists] at hnat
   have hn_le : (⌊lam⌋₊ : ℝ) ≤ lam := Nat.floor_le hl0
   have hn_lt : (⌊lam⌋₊ : ℝ) < lam := lt_of_le_of_ne hn_le (fun he => hnat ⌊lam⌋₊ he.symm)
   have hlt : lam < ⌊lam⌋₊ + 1 := Nat.lt_floor_add_one lam
