@@ -34,8 +34,8 @@ O tipo III_λ de Connes pede o fecho fraco (a álgebra de von Neumann da represe
 de ser fator e o invariante `S(M)`, interseção dos espectros modulares de todos os estados normais
 fiéis. Nada disso está na Mathlib, e não se constrói aqui. O que está tipado é a assinatura
 algébrica: KMS único em β = ln 2, espectro modular `{λⁿ}` com `λ = 1/2`, ausência de traço e de
-representação finita. A positividade do funcional nos polinômios (que o faz estado) também não
-está tipada; tipada está a condição KMS em todos os monômios.
+representação finita. A unicidade do estado KMS, a positividade (que faz do funcional um estado)
+e o invariante λ = 1/2 estão em `OEstadoKMSDeCuntz` (27/12, 20h19 UTC).
 -/
 
 set_option autoImplicit false
