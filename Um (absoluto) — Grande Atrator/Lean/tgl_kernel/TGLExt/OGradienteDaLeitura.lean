@@ -58,6 +58,7 @@ set_option linter.unusedSectionVars false
 namespace TGLExt.OGradienteDaLeitura
 
 open Filter Topology Matrix TGLExt.ALuzEOZeroModular TGLExt.OCodigoBinarioEAPentada
+open scoped ComplexOrder
 
 noncomputable section
 
@@ -118,7 +119,7 @@ theorem a_energia_e_a_leitura_do_hamiltoniano (ε β : ℝ) :
     trace (estadoDoPasso (pesoDeGibbs ε β) * hamiltoniano ε) = (energia ε β : ℂ) := by
   rw [Matrix.trace, Fintype.sum_bool]
   simp [estadoDoPasso, hamiltoniano, lock, OAtratorSemEsconderijo.Pz, Matrix.diagonal_mul, energia,
-    -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
+    -mul_eq_mul_left_iff, -mul_eq_mul_right_iff]
 
 /-- ★★ A ENTROPIA DA LEGENDRE É A ENTROPIA BINÁRIA do passo (`OCodigoBinarioEAPentada`). -/
 theorem a_entropia_e_a_binaria (ε β : ℝ) :
@@ -294,7 +295,7 @@ theorem sem_leitura_nao_ha_gradiente (ε : ℝ) (hε : ε ≠ 0) :
 
 /-! ## 4. H3 na leitura do PsiBit -/
 
-theorem kappa_sobre_dois_pi {β : ℝ} (hβ : β ≠ 0) :
+theorem kappa_sobre_dois_pi (β : ℝ) :
     2 * Real.pi / β / (2 * Real.pi) = 1 / β := by
   have h2π : 2 * Real.pi ≠ 0 := by positivity
   rw [div_div, mul_comm β, ← div_div, div_self h2π]
@@ -312,7 +313,7 @@ def horizonteDaLeitura (ε β G : ℝ) (hβ : β ≠ 0) (hG : 0 < G) : HorizonEq
     have h4 : (4 : ℝ) * G ≠ 0 := mul_ne_zero four_ne_zero hG.ne'
     exact (mul_div_cancel_left₀ _ h4).symm
   clausius := by
-    rw [deriv_entropia, kappa_sobre_dois_pi hβ, mul_neg, ← mul_assoc, one_div_mul_cancel hβ,
+    rw [deriv_entropia, kappa_sobre_dois_pi β, mul_neg, ← mul_assoc, one_div_mul_cancel hβ,
       one_mul]
 
 /-- ★★★★ H3 NASCE NA LEITURA DO PSIBIT: com H1 = `bitSusy`, H2 = o frame dos boosts do kernel e
@@ -331,7 +332,7 @@ theorem o_H3_nasce_na_leitura_do_psibit (ε β G : ℝ) (hε : ε ≠ 0) (hβ : 
   refine ⟨emergence_master_full_triad bitSusy modularFrame modularFrame_det_isUnit
     (horizonteDaLeitura ε β G hβ.ne' hG), ?_, ?_, ?_⟩
   · show 2 * Real.pi / β / (2 * Real.pi) = deriv (energia ε) β / deriv (entropia ε) β
-    rw [kappa_sobre_dois_pi hβ.ne', (o_gradiente_da_leitura ε β hε hβ.ne').2.2.2]
+    rw [kappa_sobre_dois_pi β, (o_gradiente_da_leitura ε β hε hβ.ne').2.2.2]
   · show 0 < -deriv (entropia ε) β
     rw [deriv_entropia]
     have := mul_neg_of_pos_of_neg hβ hE
@@ -348,19 +349,19 @@ theorem a_unidade_de_fora_e_a_compressao_vista_de_dentro (ε β c : ℝ) :
       polarizacao (pesoDeGibbs ε β) = Real.tanh (β * ε / 2) ∧
       comprime c (β * ε / 2) = c * polarizacao (pesoDeGibbs ε β) ∧
       (β ≠ 0 → 2 * Real.pi / β * (β * ε / 2) = Real.pi * ε) ∧
-      (β ≠ 0 → ε ≠ 0 → 2 * Real.pi / β / (2 * Real.pi) = ε / (2 * (β * ε / 2))) := by
+      (ε ≠ 0 → 2 * Real.pi / β / (2 * Real.pi) = ε / (2 * (β * ε / 2))) := by
   have h1 : pesoDeGibbs ε β = Real.exp (-(2 * (β * ε / 2))) := by
     unfold pesoDeGibbs
     rw [show 2 * (β * ε / 2) = β * ε by ring]
   have h2 : polarizacao (pesoDeGibbs ε β) = Real.tanh (β * ε / 2) := by
     rw [h1]
     exact a_polarizacao_e_o_compressor _
-  refine ⟨h1, h2, ?_, fun hβ => ?_, fun hβ hε => ?_⟩
+  refine ⟨h1, h2, ?_, fun hβ => ?_, fun hε => ?_⟩
   · unfold comprime
     rw [h2]
   · rw [div_mul_eq_mul_div, div_eq_iff hβ]
     ring
-  · rw [kappa_sobre_dois_pi hβ, show 2 * (β * ε / 2) = β * ε by ring, mul_comm β ε, ← div_div,
+  · rw [kappa_sobre_dois_pi β, show 2 * (β * ε / 2) = β * ε by ring, mul_comm β ε, ← div_div,
       div_self hε]
 
 /-! ## 6. Parede: o estado de dentro não fixa a unidade -/
