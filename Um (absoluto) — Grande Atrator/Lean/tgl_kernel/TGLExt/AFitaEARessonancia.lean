@@ -80,6 +80,7 @@ set_option autoImplicit false
 namespace TGLExt.AFitaEARessonancia
 
 open Matrix
+open scoped ComplexOrder
 
 noncomputable section
 
@@ -118,9 +119,10 @@ theorem a_fita_na_linha {ρ : Matrix n n ℂ} {lam : ℂ} {y : Matrix n n ℂ}
     rw [travessia_succ, ih, delta_smul, h, smul_smul, pow_succ, mul_comm]
 
 /-- Toda matriz não nula tem uma entrada não nula. -/
+omit [DecidableEq n] in
 theorem existe_entrada {y : Matrix n n ℂ} (hy : y ≠ 0) : ∃ a b, y a b ≠ 0 := by
   by_contra hc
-  push_neg at hc
+  simp only [not_exists, not_not] at hc
   exact hy (by ext a b; simpa using hc a b)
 
 /-- ★★★ A LINHA É ÚNICA: um passo da fita determina o Nome. -/
@@ -143,7 +145,7 @@ theorem o_mesmo_nome {ρ : Matrix n n ℂ} {lam : ℂ} {y : Matrix n n ℂ} (h :
     (∀ mu : ℂ, travessia ρ 1 y = mu • y → mu = lam) ∧
     (∀ k : ℕ, travessia ρ (k + 1) y = TGLExt.Delta ρ (travessia ρ k y)) ∧
     TGLExt.Delta ρ y = lam • y := by
-  refine ⟨a_fita_na_linha h.autovetor, ?_, travessia_succ ρ, h.autovetor⟩
+  refine ⟨a_fita_na_linha h.autovetor, ?_, fun k => travessia_succ ρ k y, h.autovetor⟩
   intro mu hmu
   have h1 : TGLExt.Delta ρ y = mu • y := by
     have : travessia ρ 1 y = TGLExt.Delta ρ y := by
@@ -187,15 +189,18 @@ theorem delta_da_relacao {ρ y : Matrix n n ℂ} {lam : ℂ} (hρ : IsUnit ρ.de
 theorem a_linha_do_peso {d : n → ℂ} (hd : ∀ i, d i ≠ 0) (i j : n) :
     TGLExt.Delta (diagonal d) (single i j 1) = (d i / d j) • single i j 1 := by
   refine delta_da_relacao (det_diagonal_isUnit hd) ?_
+  have hj : d j ≠ 0 := hd j
   rw [diagonal_mul_single, single_mul_diagonal, Matrix.smul_single, mul_one, one_mul]
   congr 1
+  rw [smul_eq_mul]
   field_simp
 
 /-- A unidade `E_{ij}` não é nula. -/
+omit [Fintype n] in
 theorem single_ne_zero (i j : n) : (single i j (1 : ℂ)) ≠ 0 := by
   intro h
   have := congrArg (fun M : Matrix n n ℂ => M i j) h
-  simp [Matrix.single_apply] at this
+  simp at this
 
 /-- ★★★ A LINHA É A CONDIÇÃO KMS: na linha `λ`, o estado de Gibbs do kernel satisfaz
     `ω(y·x) = λ·ω(x·y)` — a mesma relação do estado de Cuntz com `λ = 2^{−k}`. -/
@@ -231,7 +236,6 @@ theorem a_fita_inteira_determina_a_linha {w w' : ℝ} (h : ∀ t : ℝ, fase w t
         simpa using (Complex.ofReal_ne_zero.mpr hd)
       push_cast
       field_simp
-      ring
     calc Complex.exp (Complex.I * Real.pi)
         = Complex.exp (Complex.I * (((Real.pi / (w - w') : ℝ) : ℂ) * (w : ℂ)))
             / Complex.exp (Complex.I * (((Real.pi / (w - w') : ℝ) : ℂ) * (w' : ℂ))) := by
@@ -261,7 +265,6 @@ theorem a_fita_amostrada_nao_determina_a_linha {t0 : ℝ} (ht : t0 ≠ 0) (w : �
         = Complex.I * ((((k : ℝ) * t0 : ℝ) : ℂ) * (w : ℂ)) + (k : ℤ) * (2 * Real.pi * Complex.I) := by
       push_cast
       field_simp
-      ring
     rw [hsplit, Complex.exp_add, Complex.exp_int_mul_two_pi_mul_I, mul_one]
 
 /-! ## 3. A luz é o caso degenerado: espectro de um ponto -/
@@ -270,6 +273,7 @@ theorem a_fita_amostrada_nao_determina_a_linha {t0 : ℝ} (ht : t0 ≠ 0) (w : �
 def espectro (d : n → ℝ) : Set ℝ := Set.range fun p : n × n => d p.1 / d p.2
 
 /-- ★★★ `spec Δ = {1}` ⇔ o peso não tem contraste. -/
+omit [Fintype n] [DecidableEq n] in
 theorem o_espectro_e_um_sem_contraste [Nonempty n] {d : n → ℝ} (hd : ∀ i, 0 < d i) :
     espectro d = {1} ↔ ∀ i j, d i = d j := by
   constructor
@@ -295,7 +299,7 @@ theorem na_luz_a_fita_e_constante {c : ℂ} (hc : c ≠ 0) (y : Matrix n n ℂ) 
     rw [Matrix.det_smul, Matrix.det_one, mul_one]
     exact (pow_ne_zero _ hc).isUnit
   have hrel : (c • (1 : Matrix n n ℂ)) * y = (1 : ℂ) • (y * (c • (1 : Matrix n n ℂ))) := by
-    simp [Matrix.smul_mul, Matrix.mul_smul]
+    simp
   have h := delta_da_relacao hdet hrel
   rw [a_fita_na_linha h k]
   simp
@@ -351,7 +355,7 @@ theorem o_sintonizador_que_le_poucas_linhas_erra {L : Type} [DecidableEq L] (S :
     (hdep : ∀ f f' : L → Bool, (∀ x ∈ S, f x = f' x) → g f = g f') :
     g (fun x => decide (x = i)) ≠ i ∨ g (fun x => decide (x = j)) ≠ j := by
   by_contra hc
-  push_neg at hc
+  simp only [not_or, not_not] at hc
   obtain ⟨h1, h2⟩ := hc
   have heq : g (fun x => decide (x = i)) = g (fun x => decide (x = j)) := by
     refine hdep _ _ fun x hx => ?_
@@ -408,9 +412,7 @@ theorem o_modulo_nao_ve_a_frequencia {p : ℕ} (hp : 2 ≤ p) (s : ℂ) :
     have : (0 : ℕ) < p := by omega
     exact_mod_cast this
   have hcast : ((p : ℕ) : ℂ) = (((p : ℕ) : ℝ) : ℂ) := by push_cast; ring
-  rw [hcast, Complex.norm_cpow_eq_rpow_re_of_pos hp0]
-  congr 1
-  simp
+  rw [hcast, Complex.norm_cpow_eq_rpow_re_of_pos hp0, Complex.neg_re]
 
 /-- ★★★ OS PRIMOS NÃO SÃO POLOS: o fator de Euler não explode em nenhuma reta `Re s > 0`. -/
 theorem o_fator_nao_explode {p : ℕ} (hp : 2 ≤ p) {s : ℂ} (hs : 0 < s.re) :
@@ -428,31 +430,44 @@ theorem o_fator_nao_explode {p : ℕ} (hp : 2 ≤ p) {s : ℂ} (hs : 0 < s.re) :
   rw [h2] at this
   exact lt_irrefl 1 this
 
-/-- ★★★ A FREQUÊNCIA DO PRIMO: as singularidades do fator de `p` estão em `s = 2πik/log p` —
-    o primo entra como FREQUÊNCIA `2π/log p`, não como polo em `s = p`. -/
-theorem a_frequencia_do_primo {p : ℕ} (hp : 2 ≤ p) (k : ℤ) :
-    (p : ℂ) ^ (-(((2 * Real.pi * k / Real.log p : ℝ) : ℂ) * Complex.I)) = 1 := by
+/-- O logaritmo do primo é real: `log p = Real.log p`. -/
+theorem o_log_do_primo_e_real {p : ℕ} (hp : 2 ≤ p) :
+    Complex.log ((p : ℕ) : ℂ) = ((Real.log (p : ℝ) : ℝ) : ℂ) := by
   have hp0 : (0 : ℝ) < (p : ℝ) := by
     have : (0 : ℕ) < p := by omega
     exact_mod_cast this
+  have hcast : ((p : ℕ) : ℂ) = (((p : ℕ) : ℝ) : ℂ) := by push_cast; ring
+  rw [hcast, ← Complex.ofReal_log hp0.le]
+
+/-- O logaritmo do primo não é zero. -/
+theorem o_log_do_primo_nao_e_zero {p : ℕ} (hp : 2 ≤ p) :
+    Complex.log ((p : ℕ) : ℂ) ≠ 0 := by
   have hp1 : (1 : ℝ) < (p : ℝ) := by
     have : (1 : ℕ) < p := by omega
     exact_mod_cast this
-  have hlog : Real.log p ≠ 0 := ne_of_gt (Real.log_pos hp1)
-  have hne : ((p : ℕ) : ℂ) ≠ 0 := by
-    simpa using ne_of_gt hp0
-  rw [Complex.cpow_def_of_ne_zero hne]
-  have hlogc : Complex.log ((p : ℕ) : ℂ) = (Real.log p : ℂ) := by
-    have : ((p : ℕ) : ℂ) = (((p : ℕ) : ℝ) : ℂ) := by push_cast; ring
-    rw [this, Complex.log_ofReal_of_pos hp0]
-  rw [hlogc]
-  have hexp : (Real.log p : ℂ) * (-(((2 * Real.pi * k / Real.log p : ℝ) : ℂ) * Complex.I))
-      = (-k : ℤ) * (2 * Real.pi * Complex.I) := by
-    have hlc : ((Real.log p : ℝ) : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr hlog
-    push_cast
-    field_simp
-    ring
-  rw [hexp, Complex.exp_int_mul_two_pi_mul_I]
+  rw [o_log_do_primo_e_real hp]
+  exact Complex.ofReal_ne_zero.mpr (ne_of_gt (Real.log_pos hp1))
+
+/-- ★★★ A FREQUÊNCIA DO PRIMO: as singularidades do fator de `p` estão em `s = 2πik/log p` —
+    o primo entra como FREQUÊNCIA `2π/log p` (e `log p` é real, `o_log_do_primo_e_real`), não como
+    polo em `s = p`. -/
+theorem a_frequencia_do_primo {p : ℕ} (hp : 2 ≤ p) (k : ℤ) :
+    (p : ℂ) ^ (-((2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ)) * Complex.I)) = 1 := by
+  have hne : ((p : ℕ) : ℂ) ≠ 0 := Nat.cast_ne_zero.mpr (show p ≠ 0 by omega)
+  have hL : Complex.log ((p : ℕ) : ℂ) ≠ 0 := o_log_do_primo_nao_e_zero hp
+  rw [Complex.cpow_def_of_ne_zero hne, Complex.exp_eq_one_iff]
+  refine ⟨-k, ?_⟩
+  have hcancel : Complex.log ((p : ℕ) : ℂ)
+      * (2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ))
+      = 2 * (Real.pi : ℂ) * (k : ℂ) := by
+    rw [mul_div_assoc']
+    exact mul_div_cancel_left₀ _ hL
+  calc Complex.log ((p : ℕ) : ℂ)
+        * (-(2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ) * Complex.I))
+      = -(Complex.log ((p : ℕ) : ℂ)
+          * (2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ)) * Complex.I) := by ring
+    _ = -(2 * (Real.pi : ℂ) * (k : ℂ) * Complex.I) := by rw [hcancel]
+    _ = ((-k : ℤ) : ℂ) * (2 * (Real.pi : ℂ) * Complex.I) := by push_cast; ring
 
 /-- ★★★ A TRANSIÇÃO DE BOST–CONNES: a função de partição `Σ n^{−β}` converge ⇔ `β > 1`. -/
 theorem a_transicao_de_bost_connes (β : ℝ) :
@@ -466,9 +481,11 @@ theorem a_transicao_de_bost_connes (β : ℝ) :
 theorem o_produto_de_euler_nao_e_o_espectro {p : ℕ} (hp : 2 ≤ p) :
     (∀ s : ℂ, ‖(p : ℂ) ^ (-s)‖ = (p : ℝ) ^ (-s.re)) ∧
     (∀ s : ℂ, 0 < s.re → 1 - (p : ℂ) ^ (-s) ≠ 0) ∧
-    (∀ k : ℤ, (p : ℂ) ^ (-(((2 * Real.pi * k / Real.log p : ℝ) : ℂ) * Complex.I)) = 1) :=
+    (∀ k : ℤ,
+      (p : ℂ) ^ (-((2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ)) * Complex.I)) = 1) ∧
+    Complex.log ((p : ℕ) : ℂ) = ((Real.log (p : ℝ) : ℝ) : ℂ) :=
   ⟨fun s => o_modulo_nao_ve_a_frequencia hp s, fun _ hs => o_fator_nao_explode hp hs,
-    fun k => a_frequencia_do_primo hp k⟩
+    fun k => a_frequencia_do_primo hp k, o_log_do_primo_e_real hp⟩
 
 /-- ★★★★ OS PRIMOS SÃO AS FREQUÊNCIAS KMS.
     (i) cada primo `p` dá a frequência `2πk/log p` (não um polo);
@@ -478,7 +495,7 @@ theorem o_produto_de_euler_nao_e_o_espectro {p : ℕ} (hp : 2 ≤ p) :
     (iv) a escada do primo 2 é exatamente o espectro modular do Nome: `λ = 1/2`. -/
 theorem os_primos_sao_as_frequencias_kms :
     (∀ (p : ℕ), 2 ≤ p → ∀ k : ℤ,
-      (p : ℂ) ^ (-(((2 * Real.pi * k / Real.log p : ℝ) : ℂ) * Complex.I)) = 1) ∧
+      (p : ℂ) ^ (-((2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ)) * Complex.I)) = 1) ∧
     (∀ β : ℝ, Summable (fun k : ℕ => (((k : ℝ)) ^ β)⁻¹) ↔ 1 < β) ∧
     (∀ (A : Type) [Ring A] [Algebra ℂ A] (F : TGLExt.OTipoIIIDeCuntz.FamiliaDeCuntz A)
         (ω : A →ₗ[ℂ] ℂ) (β : ℝ), ω 1 = 1 →
@@ -511,30 +528,28 @@ theorem o_laco_volta_so_em_r_passos {r : ℕ} (hr : 0 < r) :
     (Complex.exp (2 * Real.pi * Complex.I / r)) ^ r = 1 ∧
     ∀ k : ℕ, 0 < k → k < r → (Complex.exp (2 * Real.pi * Complex.I / r)) ^ k ≠ 1 := by
   have hrc : ((r : ℕ) : ℂ) ≠ 0 := Nat.cast_ne_zero.mpr (by omega)
+  have hpi : (Real.pi : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr Real.pi_ne_zero
+  have h2pi : (2 : ℂ) * (Real.pi : ℂ) * Complex.I ≠ 0 :=
+    mul_ne_zero (mul_ne_zero two_ne_zero hpi) Complex.I_ne_zero
   have hpot : ∀ k : ℕ, (Complex.exp (2 * Real.pi * Complex.I / r)) ^ k
-      = Complex.exp ((k : ℂ) * (2 * Real.pi * Complex.I) / r) := by
+      = Complex.exp (((k : ℂ) / (r : ℂ)) * (2 * (Real.pi : ℂ) * Complex.I)) := by
     intro k
     rw [← Complex.exp_nat_mul]
     congr 1
-    field_simp
+    ring
   constructor
-  · rw [hpot r]
-    rw [show ((r : ℂ)) * (2 * Real.pi * Complex.I) / r = (1 : ℤ) * (2 * Real.pi * Complex.I) by
-      field_simp]
-    exact Complex.exp_int_mul_two_pi_mul_I 1
+  · rw [hpot r, Complex.exp_eq_one_iff]
+    refine ⟨1, ?_⟩
+    rw [div_self hrc]
+    norm_num
   · intro k hk0 hkr hone
-    rw [hpot k] at hone
-    rw [Complex.exp_eq_one_iff] at hone
+    rw [hpot k, Complex.exp_eq_one_iff] at hone
     obtain ⟨m, hm⟩ := hone
-    have hpi : (Real.pi : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr Real.pi_ne_zero
-    have hk : (k : ℂ) = (m : ℂ) * (r : ℂ) := by
-      field_simp at hm
-      rcases mul_eq_mul_right_iff.mp (by linear_combination hm) with h | h
-      · exact h
-      · exact absurd h (by simpa using mul_ne_zero two_ne_zero (mul_ne_zero hpi Complex.I_ne_zero))
-    have hkz : (k : ℤ) = m * (r : ℤ) := by exact_mod_cast hk
+    have h1 : (k : ℂ) / (r : ℂ) = (m : ℂ) := mul_right_cancel₀ h2pi hm
+    rw [div_eq_iff hrc] at h1
+    have hkz : (k : ℤ) = m * (r : ℤ) := by exact_mod_cast h1
     have hdvd : ((r : ℤ)) ∣ (k : ℤ) := ⟨m, by rw [hkz]; ring⟩
-    have : (r : ℤ) ≤ (k : ℤ) := Int.le_of_dvd (by exact_mod_cast hk0) hdvd
+    have hle : (r : ℤ) ≤ (k : ℤ) := Int.le_of_dvd (by exact_mod_cast hk0) hdvd
     omega
 
 /-! ## 7. A síntese -/
