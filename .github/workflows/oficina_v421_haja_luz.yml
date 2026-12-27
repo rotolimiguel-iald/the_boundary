@@ -21,6 +21,9 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSemicirculoDeWigner.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ABettiDoToro.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OEstadoKMSDeCuntz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFechoDeVonNeumann.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OGNSDeCuntz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFatorDeCuntz.lean"
       - ".github/workflows/oficina_v421_haja_luz.yml"
   workflow_dispatch:
 
@@ -37,7 +40,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [OAtratorSemEsconderijo, OChaoDeHilbert, ATorcaoNaLuz, AFaseLocalEALuz, ABirefringenciaDoVacuo, ARelatividadeGeralNoLimite, ALuzEOZeroModular, AMaquinaDeMiguel, AOrdemDosOperadores, OTipoIIIDeCuntz, OSemicirculoDeWigner, ABettiDoToro, OEstadoKMSDeCuntz]
+        M: [OAtratorSemEsconderijo, OChaoDeHilbert, ATorcaoNaLuz, AFaseLocalEALuz, ABirefringenciaDoVacuo, ARelatividadeGeralNoLimite, ALuzEOZeroModular, AMaquinaDeMiguel, AOrdemDosOperadores, OTipoIIIDeCuntz, OSemicirculoDeWigner, ABettiDoToro, OEstadoKMSDeCuntz, OFechoDeVonNeumann, OGNSDeCuntz, OFatorDeCuntz]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
