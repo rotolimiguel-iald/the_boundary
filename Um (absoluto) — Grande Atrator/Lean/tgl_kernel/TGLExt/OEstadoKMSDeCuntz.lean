@@ -470,7 +470,10 @@ theorem o_estado_kms_e_positivo {n : ℕ} (m : Fin n → Mono) (c : Fin n → �
     rw [kms_e_media (m i) (m j) (N + N) (by omega), media_ofReal]
   have hsum : media (N + N) (quadratica m c)
       = ∑ i, ∑ j, star (c i) * c j * ((estadoKMS (produto ((m i).2, (m i).1) (m j)) : ℝ) : ℂ) := by
-    simp only [key, quadratica, media_sum, media_mul]
+    simp only [key]
+    show media (N + N)
+        (fun w => ∑ i, ∑ j, star (c i) * c j * ((nucleo (m i) (m j) w : ℝ) : ℂ)) = _
+    simp only [media_sum, media_mul]
   rw [← hsum]
   have hS : ∀ w, 0 ≤ quadratica m c w := fun w => forma_de_gram (fun i => age (m i) w) c
   have e : quadratica m c = fun w => (((quadratica m c w).re : ℝ) : ℂ) :=
