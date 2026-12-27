@@ -60,7 +60,7 @@ theorem a_antissimetria_mata_o_simetrico (T S : ι → ι → ℝ) (hT : ∀ a b
 theorem a_torcao_antissimetrica_nao_entra (T : ι → ι → ι → ℝ) (hT : ∀ a b c, T a b c = - T a c b)
     (v : ι → ℝ) (a : ι) : ∑ b, ∑ c, T a b c * (v b * v c) = 0 :=
   a_antissimetria_mata_o_simetrico (T a) (fun b c => v b * v c) (fun b c => hT a b c)
-    (fun b c => mul_comm _ _)
+    (fun _ _ => mul_comm _ _)
 
 /-- ★ A torção tracial do kernel não entra na trajetória. -/
 theorem a_torcao_nao_entra_na_trajetoria (A v : ι → ℝ) (a : ι) :
@@ -126,7 +126,6 @@ theorem a_torcao_da_ponte_desvia_o_massivo :
   have h1 := hκ 1
   rw [a_contorcao_tracial_na_trajetoria] at h0 h1
   simp [pareia, quadrado, raise, etaM, Fin.sum_univ_four] at h0 h1
-  linarith
 
 /-- ★ A parte axial não desvia: se a contorção é antissimétrica nos dois índices de baixo, o
     desvio é zero (o caso em que o texto tem razão). -/

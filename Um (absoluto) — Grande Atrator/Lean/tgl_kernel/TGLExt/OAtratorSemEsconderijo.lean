@@ -640,7 +640,7 @@ theorem o_um_absoluto_e_o_par_ligado_visto_de_um_lado (a : M2) :
   have hrr := TGLExt.ABaseDeBellEmH4.r_mul_r
   simp only [PiLp.inner_apply, Fintype.sum_prod_type, Fintype.sum_bool, RCLike.inner_apply,
     TGLExt.OJDeTomitaNoVetorDeBell.esq_Omega, TGLExt.OJDeTomitaNoVetorDeBell.Omega_apply,
-    if_true, if_false, Bool.true_eq_false, Bool.false_eq_true, map_zero, hr, zero_mul, mul_zero,
+    if_true, if_false, Bool.true_eq_false, Bool.false_eq_true, map_zero, hr, mul_zero,
     add_zero, zero_add]
   simp only [umAbsoluto, Matrix.smul_mul, Matrix.one_mul, Matrix.trace, Matrix.diag,
     Fintype.sum_bool, Matrix.smul_apply, smul_eq_mul]

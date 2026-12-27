@@ -54,17 +54,18 @@ theorem a_derivada_covariante_carrega_a_fase (ψ : E → ℂ) (ψ' : E →L[ℝ]
     fderiv ℝ (fun y => fase α y * ψ y) x v
         - Complex.I * e * ((Ax v - (1 / e) * α' v : ℝ) : ℂ) * (fase α x * ψ x)
       = fase α x * (ψ' v - Complex.I * e * (Ax v : ℂ) * ψ x) := by
-  have hprod := (fase_tem_derivada α α' x hα).mul hψ
+  have hprod : HasFDerivAt (fun y => fase α y * ψ y) _ x :=
+    (fase_tem_derivada α α' x hα).mul hψ
   rw [hprod.fderiv]
-  simp only [ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply,
-    ContinuousLinearMap.comp_apply, Complex.ofRealCLM_apply, smul_eq_mul]
+  simp only [add_apply, smul_apply, ContinuousLinearMap.comp_apply, Complex.ofRealCLM_apply,
+    smul_eq_mul]
   have he' : (e : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr he
+  have hee : (e : ℂ) * (1 / (e : ℂ)) = 1 := by field_simp
   push_cast
-  field_simp
-  ring
+  linear_combination (Complex.I * (α' v : ℂ) * fase α x * ψ x) * hee
 
 /-- O campo `F(u, w) = dA(u)(w) − dA(w)(u)` de uma derivada `dA`. -/
-def campo (dA : E →L[ℝ] E →L[ℝ] ℝ) (u w : E) : ℝ := dA u w - dA w u
+noncomputable def campo (dA : E →L[ℝ] E →L[ℝ] ℝ) (u w : E) : ℝ := dA u w - dA w u
 
 /-- ★★★ O CAMPO NÃO VÊ A FASE: com `A' = A − (1/e)·dα`, a derivada de `A'` é
     `dA − (1/e)·d²α` e o campo é o mesmo. -/
@@ -76,7 +77,7 @@ theorem o_campo_nao_ve_a_fase (A : E → E →L[ℝ] ℝ) (dA : E →L[ℝ] E �
       ∀ u w, campo (dA - (1 / e) • α'') u w = campo dA u w := by
   refine ⟨hA.sub (hα2.const_smul (1 / e)), fun u w => ?_⟩
   have hs := second_derivative_symmetric hα1 hα2 u w
-  simp only [campo, ContinuousLinearMap.sub_apply, ContinuousLinearMap.smul_apply, smul_eq_mul,
+  simp only [campo, sub_apply, smul_apply, smul_eq_mul,
     hs]
   ring
 
