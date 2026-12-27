@@ -396,7 +396,7 @@ theorem ocorre_de_indices : ∀ (l : List (Fin n)) (d : Dag n),
   | [], _, _ => trivial
   | v :: l, d, h => by
       refine ⟨?_, ocorre_de_indices l (eliminaCanon v d) ?_⟩
-      · simpa [eliminaListaCanonica] using h 0 (by simp)
+      · exact h 0 (Nat.succ_pos _)
       · intro m hm
         have h1 := h (m + 1) (by simp only [List.length_cons]; omega)
         simpa [eliminaListaCanonica] using h1
