@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Artanh
-import Mathlib.Computability.TMComputable
+import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import TGLExt.AConstanteDaLuzEOCorte
@@ -722,7 +722,7 @@ theorem o_corte_do_par_tem_posto_cheio_e_separa (X : Type) [Fintype X] [Decidabl
     cheio. -/
 theorem o_polo_puro_nao_separa :
     (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 ∧
-      (1 - OAtratorSemEsconderijo.Pz) ≠ 0 ∧ ¬ IsUnit Matrix.det OAtratorSemEsconderijo.Pz := by
+      (1 - OAtratorSemEsconderijo.Pz) ≠ 0 ∧ ¬ IsUnit (Matrix.det OAtratorSemEsconderijo.Pz) := by
   have h0 : (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 := by
     rw [sub_mul, one_mul, OAtratorSemEsconderijo.Pz_idem, sub_self]
   have hne := o_estado_puro_nao_distingue_o_zero.1
@@ -865,7 +865,7 @@ theorem a_luz_e_o_zero_modular (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl
       velocidadeDoCorte c (corteRepetido betatgl 0) = 0) ∧
     ((∀ x : Matrix Bool Bool ℂ,
         x * OPostoDoCorte.matrizDoCorte (fun u v : Bool => decide (u = v)) = 0 → x = 0) ∧
-      ¬ IsUnit Matrix.det OAtratorSemEsconderijo.Pz) :=
+      ¬ IsUnit (Matrix.det OAtratorSemEsconderijo.Pz)) :=
   ⟨os_dois_zeros c betatgl hc hb0 hb1, o_um_como_corte_e_como_soma c betatgl hb0 hb1,
     ⟨fun tm l l' h => em_zero_passos_nenhuma_maquina_para tm l l' h,
       (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.1⟩,
