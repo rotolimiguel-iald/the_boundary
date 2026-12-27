@@ -195,8 +195,9 @@ theorem tabela_iteraPulando (vs : List (Fin n)) : ∀ (S : EstadoValido n) (T : 
       obtain ⟨hRA, hfA, -⟩ := Classical.choose_spec hS
       have hany : (S.estado.raizes.any fun r => usaVariavel S.estado.tabela v r) =
           usaVariavel S.estado.tabela v (Classical.choose hS) := by
-        rw [hRA]
-        simp
+        have h1 := congrArg (fun l : List ℕ => l.any fun r => usaVariavel S.estado.tabela v r) hRA
+        simp only [List.any_cons, List.any_nil, Bool.or_false] at h1
+        exact h1
       show (iteraPulando vs (passoPulando S v)).estado.tabela.length ≤
         tamanho (eliminaListaCanonica vs (eliminaCanon v T))
       by_cases hu : usaVariavel S.estado.tabela v (Classical.choose hS) = true
