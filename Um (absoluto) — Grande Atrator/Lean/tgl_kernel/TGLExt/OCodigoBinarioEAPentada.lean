@@ -108,10 +108,10 @@ theorem a_troca_inverte_os_polos :
     troca * troca = 1 ∧ troca * OAtratorSemEsconderijo.Pz * troca = lock := by
   constructor
   · ext i j
-    cases i <;> cases j <;> simp [troca, Matrix.mul_apply, Matrix.one_apply]
+    cases i <;> cases j <;> simp [troca, Matrix.mul_apply]
   · ext i j
     cases i <;> cases j <;>
-      simp [troca, lock, OAtratorSemEsconderijo.Pz, Matrix.mul_apply, Matrix.one_apply]
+      simp [troca, lock, OAtratorSemEsconderijo.Pz, Matrix.mul_apply]
 
 /-- O estado de leitura de peso `x`: `x·Pz + (1 − x)·(1 − Pz)`. -/
 def estadoDeLeitura (x : ℝ) : OAtratorSemEsconderijo.M2 :=
@@ -336,10 +336,7 @@ def horizonteDoBit (kappa G : ℝ) (hG : 0 < G) : HorizonEquilibriumData where
   dQ := (kappa / (2 * Real.pi)) * Real.log 2
   area_entropy := by
     have h4 : (4 : ℝ) * G ≠ 0 := mul_ne_zero four_ne_zero hG.ne'
-    first
-      | exact (mul_div_cancel_left₀ (Real.log 2) h4).symm
-      | (field_simp; ring)
-      | field_simp
+    exact (mul_div_cancel_left₀ (Real.log 2) h4).symm
   clausius := rfl
 
 theorem o_bit_habita_H3 (kappa G : ℝ) (hG : 0 < G) : Nonempty HorizonEquilibriumData :=
@@ -385,10 +382,8 @@ theorem o_determinante_do_passo (w : ℝ) :
     (estadoDoPasso w).det = ((ocupacaoDoZero w * ocupacaoDoUm w : ℝ) : ℂ) := by
   unfold estadoDoPasso
   rw [Matrix.det_diagonal, Fintype.prod_bool]
-  first
-    | (simp; ring)
-    | simp
-    | (push_cast; ring)
+  simp
+  ring
 
 /-- ★★★ O INTERVALO É O DETERMINANTE: o intervalo da velocidade do corte, `−c² + (c·(p₀ − p₁))²`, é
     `−4c²·p₀p₁`. -/
@@ -436,13 +431,9 @@ theorem o_bit_fixa_a_entropia_e_nao_fixa_kappa_nem_G :
   refine ⟨fun _ _ _ => rfl, fun q => ⟨2 * Real.pi * q / Real.log 2, ?_⟩,
     fun a ha => ⟨a / (4 * Real.log 2), div_pos ha (mul_pos four_pos hl), ?_⟩⟩
   · show 2 * Real.pi * q / Real.log 2 / (2 * Real.pi) * Real.log 2 = q
-    first
-      | (field_simp; ring)
-      | field_simp
+    field_simp
   · show 4 * (a / (4 * Real.log 2)) * Real.log 2 = a
-    first
-      | (field_simp; ring)
-      | field_simp
+    field_simp
 
 /-! ## 7. Num termo -/
 
