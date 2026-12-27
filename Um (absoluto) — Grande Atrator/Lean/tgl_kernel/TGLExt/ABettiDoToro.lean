@@ -203,53 +203,62 @@ def somaL : (Vert n → ℚ) →ₗ[ℚ] ℚ where
   map_add' f g := by simp only [Pi.add_apply, Finset.sum_add_distrib]
   map_smul' r f := by simp only [Pi.smul_apply, smul_eq_mul, RingHom.id_apply, Finset.mul_sum]
 
+/-- A 0-cadeia de um vértice. -/
+def delta (p : Vert n) : Vert n → ℚ := Pi.single p 1
+
+theorem delta_apply (p q : Vert n) : delta n p q = if q = p then 1 else 0 :=
+  Pi.single_apply _ _ _
+
 theorem bordo_da_horizontal (i j : ZMod n) :
-    bordo1L n (Pi.single (i, j) 1, 0) = Pi.single (i + 1, j) 1 - Pi.single (i, j) 1 := by
+    bordo1L n (delta n (i, j), 0) = delta n (i + 1, j) - delta n (i, j) := by
   funext p
   obtain ⟨a, b⟩ := p
   have e : a - 1 = i ↔ a = i + 1 := sub_eq_iff_eq_add
-  simp [bordo1L_apply, bordo1, Pi.single_apply, e]
+  simp [bordo1L_apply, bordo1, delta_apply, e]
 
 theorem bordo_da_vertical (i j : ZMod n) :
-    bordo1L n (0, Pi.single (i, j) 1) = Pi.single (i, j + 1) 1 - Pi.single (i, j) 1 := by
+    bordo1L n (0, delta n (i, j)) = delta n (i, j + 1) - delta n (i, j) := by
   funext p
   obtain ⟨a, b⟩ := p
   have e : b - 1 = j ↔ b = j + 1 := sub_eq_iff_eq_add
-  simp [bordo1L_apply, bordo1, Pi.single_apply, e]
+  simp [bordo1L_apply, bordo1, delta_apply, e]
 
 /-- Todo vértice se liga ao vértice 0 por um caminho: `δ_p − δ_0` é bordo. -/
 theorem os_vertices_se_ligam (p : Vert n) :
-    Pi.single p (1 : ℚ) - Pi.single 0 1 ∈ LinearMap.range (bordo1L n) := by
-  have hh : ∀ k : ℕ, Pi.single ((k : ZMod n), (0 : ZMod n)) (1 : ℚ) - Pi.single 0 1
-      ∈ LinearMap.range (bordo1L n) := by
+    delta n p - delta n 0 ∈ LinearMap.range (bordo1L n) := by
+  have hh : ∀ k : ℕ, delta n ((k : ZMod n), 0) - delta n 0 ∈ LinearMap.range (bordo1L n) := by
     intro k
     induction k with
-    | zero => simp
+    | zero =>
+      rw [show (((0 : ℕ) : ZMod n), (0 : ZMod n)) = (0 : Vert n) by simp, sub_self]
+      exact zero_mem _
     | succ k ih =>
-      have e : Pi.single (((k + 1 : ℕ) : ZMod n), (0 : ZMod n)) (1 : ℚ) - Pi.single 0 1
-          = (Pi.single ((k : ZMod n) + 1, (0 : ZMod n)) 1 - Pi.single ((k : ZMod n), (0 : ZMod n)) 1)
-            + (Pi.single ((k : ZMod n), (0 : ZMod n)) 1 - Pi.single 0 1) := by
+      have e : delta n (((k + 1 : ℕ) : ZMod n), 0) - delta n 0
+          = (delta n ((k : ZMod n) + 1, 0) - delta n ((k : ZMod n), 0))
+            + (delta n ((k : ZMod n), 0) - delta n 0) := by
         push_cast
         abel
       rw [e]
       exact add_mem (LinearMap.mem_range.mpr ⟨_, bordo_da_horizontal n _ _⟩) ih
-  have hv : ∀ (i : ZMod n) (k : ℕ), Pi.single (i, (k : ZMod n)) (1 : ℚ) - Pi.single (i, 0) 1
-      ∈ LinearMap.range (bordo1L n) := by
+  have hv : ∀ (i : ZMod n) (k : ℕ),
+      delta n (i, (k : ZMod n)) - delta n (i, 0) ∈ LinearMap.range (bordo1L n) := by
     intro i k
     induction k with
-    | zero => simp
+    | zero =>
+      rw [Nat.cast_zero, sub_self]
+      exact zero_mem _
     | succ k ih =>
-      have e : Pi.single (i, ((k + 1 : ℕ) : ZMod n)) (1 : ℚ) - Pi.single (i, 0) 1
-          = (Pi.single (i, (k : ZMod n) + 1) 1 - Pi.single (i, (k : ZMod n)) 1)
-            + (Pi.single (i, (k : ZMod n)) 1 - Pi.single (i, 0) 1) := by
+      have e : delta n (i, ((k + 1 : ℕ) : ZMod n)) - delta n (i, 0)
+          = (delta n (i, (k : ZMod n) + 1) - delta n (i, (k : ZMod n)))
+            + (delta n (i, (k : ZMod n)) - delta n (i, 0)) := by
         push_cast
         abel
       rw [e]
       exact add_mem (LinearMap.mem_range.mpr ⟨_, bordo_da_vertical n _ _⟩) ih
   obtain ⟨i, j⟩ := p
-  have e : Pi.single (i, j) (1 : ℚ) - Pi.single 0 1
-      = (Pi.single (i, ((j.val : ℕ) : ZMod n)) 1 - Pi.single (i, 0) 1)
-        + (Pi.single (((i.val : ℕ) : ZMod n), (0 : ZMod n)) 1 - Pi.single 0 1) := by
+  have e : delta n (i, j) - delta n 0
+      = (delta n (i, ((j.val : ℕ) : ZMod n)) - delta n (i, 0))
+        + (delta n (((i.val : ℕ) : ZMod n), 0) - delta n 0) := by
     rw [ZMod.natCast_zmod_val, ZMod.natCast_zmod_val]
     abel
   rw [e]
@@ -272,13 +281,13 @@ theorem a_imagem_do_bordo_um : LinearMap.range (bordo1L n) = LinearMap.ker (soma
   · intro f hf
     rw [LinearMap.mem_ker] at hf
     have hs : ∑ p, f p = 0 := hf
-    have e : f = ∑ p, f p • (Pi.single p (1 : ℚ) - Pi.single 0 1) := by
-      rw [show (∑ p, f p • (Pi.single p (1 : ℚ) - Pi.single 0 1))
-          = (∑ p, f p • Pi.single p (1 : ℚ)) - (∑ p, f p) • Pi.single 0 1 by
+    have e : f = ∑ p, f p • (delta n p - delta n 0) := by
+      rw [show (∑ p, f p • (delta n p - delta n 0))
+          = (∑ p, f p • delta n p) - (∑ p, f p) • delta n 0 by
         simp only [smul_sub, Finset.sum_sub_distrib, Finset.sum_smul]]
       rw [hs, zero_smul, sub_zero]
       funext q
-      simp [Finset.sum_apply, Pi.single_apply]
+      simp [Finset.sum_apply, delta_apply]
     rw [e]
     exact Submodule.sum_mem _ fun p _ => Submodule.smul_mem _ _ (os_vertices_se_ligam n p)
 
@@ -307,7 +316,7 @@ theorem os_numeros_de_betti_do_toro :
     have htop : LinearMap.range (somaL n) = ⊤ := by
       rw [LinearMap.range_eq_top]
       intro r
-      exact ⟨Pi.single 0 r, by simp [somaL]⟩
+      exact ⟨r • delta n 0, by simp [somaL, delta_apply]⟩
     rw [htop, finrank_top, Module.finrank_self]
   have hk2 := betti_dois_do_toro n
   have heq : Module.finrank ℚ (LinearMap.range (bordo1L n))
