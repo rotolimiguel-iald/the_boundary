@@ -3,6 +3,9 @@ import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Data.Setoid.Partition
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+import Mathlib.Topology.Instances.AddCircle.Real
 import TGLExt.ABirefringenciaDoVacuo
 import TGLExt.AConstanteDaLuzEOCorte
 import TGLExt.OAtratorSemEsconderijo
@@ -122,6 +125,21 @@ todo passo finito é betatgl (§3).
    quatro cantos é zero, e o «e» tem soma 1); ★★★ `o_igual_com_a_interseccao_gera_tudo` (toda
    leitura é a união das intersecções das igualdades letra a letra; o «não» é `p = 0`). A
    universalidade vem do «=» com a intersecção, não do «=» sozinho.
+14. ★★★★ `o_operador_algebrico_tgl_e_o_toro`, palavras do operador (27/12, 17h07–17h09 UTC): «essa
+   minha equação {[1=1=V][1=0=F]} que passo a chamar apenas de operador algébrico TGL é o operador
+   de topologia, é o TORUS»; «a topologia do toro gera só com a borda de wigner que é a leitura do
+   psibit». Definições do artigo dele («O Tau do Torus = Matriz — Borda Espectral de Wigner, Piso de
+   Hilbert e Estrutura Topológica»; testes em `Genesis da Unificação/Torus/`): a fase do espectro
+   θ = 2π(λ − λ_min)/(λ_max − λ_min), a borda de Wigner em ±2σ, duas camadas dão T², sem distinção
+   o toro cai na diagonal S¹, e o PsiBit tem quatro estados, dois bits, um por volta. Tipado: só
+   as bordas se colam (a volta nasce da borda: `so_as_bordas_se_colam`,
+   `a_borda_de_wigner_fecha_a_volta`); os pontos de meia volta do toro são os quatro estados do
+   PsiBit (`os_meios_do_toro_sao_o_psibit`); o operador algébrico TGL é a fase entre as duas
+   voltas lida nos meios, V na diagonal e F fora (`o_operador_algebrico_e_a_fase_nos_meios`); sem
+   distinção o toro cai na diagonal S¹ (`sem_distincao_o_toro_cai_na_diagonal`); a defasagem
+   θ_M = arcsin √betatgl tira a segunda camada da diagonal se e só se betatgl > 0
+   (`a_defasagem_de_miguel_abre_o_toro`). PAREDE `o_operador_le_a_volta_so_mod_dois`: nos meios,
+   as fases x − y e x + y coincidem, e no toro não. O β₂ = 1 (homologia do toro) não está tipado.
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -1195,5 +1213,303 @@ theorem o_sinal_de_igual_gera_o_codigo :
   exact ⟨⟨hp, hc⟩, ⟨hd, hk⟩, so_o_igual_nao_gera_o_e,
     ⟨fun n f x => (o_igual_com_a_interseccao_gera_tudo f x).1,
       (o_igual_com_a_interseccao_gera_tudo (n := 0) (fun _ => true) (fun i => i.elim0)).2⟩⟩
+
+/-! ## 13. O operador algébrico TGL e o toro -/
+
+/-- A fase do espectro, como no artigo do toro, medida em voltas de `ℝ/ℤ`:
+    θ/2π = (x − λ_min)/(λ_max − λ_min). -/
+def faseDoEspectro (a b x : ℝ) : UnitAddCircle := (((x - a) / (b - a) : ℝ) : UnitAddCircle)
+
+/-- ★★ AS DUAS BORDAS DO ESPECTRO SE COLAM NA VOLTA. -/
+theorem as_bordas_se_colam (a b : ℝ) (h : a < b) :
+    faseDoEspectro a b a = faseDoEspectro a b b := by
+  have hne : b - a ≠ 0 := (sub_pos.mpr h).ne'
+  unfold faseDoEspectro
+  rw [← sub_eq_zero, ← AddCircle.coe_sub, AddCircle.coe_eq_zero_iff]
+  refine ⟨-1, ?_⟩
+  rw [sub_self, zero_div, div_self hne]
+  norm_num
+
+/-- ★★★ SÓ AS BORDAS SE COLAM: dentro do espectro, duas leituras têm a mesma fase se e só se são
+    a mesma, ou são as duas bordas. A volta nasce da borda. -/
+theorem so_as_bordas_se_colam (a b : ℝ) (h : a < b) {x y : ℝ}
+    (hx : x ∈ Set.Icc a b) (hy : y ∈ Set.Icc a b) :
+    faseDoEspectro a b x = faseDoEspectro a b y ↔
+      x = y ∨ (x = a ∧ y = b) ∨ (x = b ∧ y = a) := by
+  have hba : 0 < b - a := sub_pos.mpr h
+  have hne : b - a ≠ 0 := hba.ne'
+  obtain ⟨hx1, hx2⟩ := hx
+  obtain ⟨hy1, hy2⟩ := hy
+  constructor
+  · intro hxy
+    unfold faseDoEspectro at hxy
+    rw [← sub_eq_zero, ← AddCircle.coe_sub, AddCircle.coe_eq_zero_iff] at hxy
+    obtain ⟨n, hn⟩ := hxy
+    rw [zsmul_eq_mul, mul_one] at hn
+    have hn' : (n : ℝ) * (b - a) = x - y := by
+      rw [hn, ← sub_div, div_mul_cancel₀ _ hne]
+      ring
+    have h1 : (n : ℝ) ≤ 1 := by nlinarith
+    have h2 : (-1 : ℝ) ≤ n := by nlinarith
+    have hn1 : n ≤ 1 := by exact_mod_cast h1
+    have hn2 : -1 ≤ n := by exact_mod_cast h2
+    interval_cases n
+    · right; left
+      push_cast at hn'
+      constructor <;> linarith
+    · left
+      push_cast at hn'
+      linarith
+    · right; right
+      push_cast at hn'
+      constructor <;> linarith
+  · rintro (rfl | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩)
+    · rfl
+    · exact as_bordas_se_colam _ _ h
+    · exact (as_bordas_se_colam _ _ h).symm
+
+/-- ★★ A BORDA DE WIGNER FECHA A VOLTA: as bordas ±2σ do espectro do ruído caem no mesmo ponto. -/
+theorem a_borda_de_wigner_fecha_a_volta (σ : ℝ) (hσ : 0 < σ) :
+    faseDoEspectro (-2 * σ) (2 * σ) (-2 * σ) = faseDoEspectro (-2 * σ) (2 * σ) (2 * σ) :=
+  as_bordas_se_colam _ _ (by linarith)
+
+/-- O toro: duas voltas, uma por camada. -/
+abbrev Toro := UnitAddCircle × UnitAddCircle
+
+/-- A diagonal do toro: onde as duas voltas são iguais, o «=» no toro. -/
+def diagonalDoToro : Set Toro := {p | p.1 = p.2}
+
+/-- Meia volta. -/
+def meiaVolta : UnitAddCircle := ((1 / 2 : ℝ) : UnitAddCircle)
+
+/-- Um quarto de volta. -/
+def quartoDeVolta : UnitAddCircle := ((1 / 4 : ℝ) : UnitAddCircle)
+
+/-- O bit numa volta: `0` ou meia volta. -/
+def meia : Bool → UnitAddCircle
+  | false => 0
+  | true => meiaVolta
+
+theorem meiaVolta_ne_zero : meiaVolta ≠ 0 := by
+  unfold meiaVolta
+  rw [Ne, AddCircle.coe_eq_zero_iff]
+  rintro ⟨n, hn⟩
+  rw [zsmul_eq_mul, mul_one] at hn
+  have h2 : (2 : ℝ) * n = 1 := by rw [hn]; norm_num
+  have h3 : (2 : ℤ) * n = 1 := by exact_mod_cast h2
+  omega
+
+theorem meiaVolta_dobra : (2 : ℕ) • meiaVolta = 0 := by
+  unfold meiaVolta
+  rw [← AddCircle.coe_nsmul, show (2 : ℕ) • (1 / 2 : ℝ) = 1 by norm_num]
+  exact AddCircle.coe_period
+
+theorem neg_meiaVolta : -meiaVolta = meiaVolta :=
+  neg_eq_of_add_eq_zero_right (by rw [← two_nsmul]; exact meiaVolta_dobra)
+
+theorem neg_meia (b : Bool) : -meia b = meia b := by
+  cases b
+  · exact neg_zero
+  · exact neg_meiaVolta
+
+theorem meia_dobra (b : Bool) : (2 : ℕ) • meia b = 0 := by
+  cases b
+  · exact smul_zero _
+  · exact meiaVolta_dobra
+
+theorem meia_injetiva : Function.Injective meia := by
+  intro u v h
+  cases u <;> cases v
+  · rfl
+  · exact absurd (show meiaVolta = 0 from h.symm) meiaVolta_ne_zero
+  · exact absurd (show meiaVolta = 0 from h) meiaVolta_ne_zero
+  · rfl
+
+/-- ★★★ A 2-TORÇÃO DA VOLTA É O BIT: `2x = 0` na volta se e só se `x` é `0` ou meia volta. -/
+theorem a_torcao_dois_da_volta (x : UnitAddCircle) : (2 : ℕ) • x = 0 ↔ ∃ b, meia b = x := by
+  refine ⟨fun hx => ?_, fun ⟨b, hb⟩ => hb ▸ meia_dobra b⟩
+  obtain ⟨t, rfl⟩ := QuotientAddGroup.mk_surjective x
+  have hx' : (2 : ℕ) • ((t : ℝ) : UnitAddCircle) = 0 := hx
+  rw [← AddCircle.coe_nsmul, AddCircle.coe_eq_zero_iff] at hx'
+  obtain ⟨n, hn⟩ := hx'
+  rw [zsmul_eq_mul, mul_one, nsmul_eq_mul] at hn
+  push_cast at hn
+  obtain ⟨k, rfl | rfl⟩ := Int.even_or_odd' n
+  · refine ⟨false, ?_⟩
+    show (0 : UnitAddCircle) = ((t : ℝ) : UnitAddCircle)
+    rw [eq_comm, AddCircle.coe_eq_zero_iff]
+    refine ⟨k, ?_⟩
+    rw [zsmul_eq_mul, mul_one]
+    push_cast at hn
+    linarith
+  · refine ⟨true, ?_⟩
+    show ((1 / 2 : ℝ) : UnitAddCircle) = ((t : ℝ) : UnitAddCircle)
+    rw [← sub_eq_zero, ← AddCircle.coe_sub, AddCircle.coe_eq_zero_iff]
+    refine ⟨-k, ?_⟩
+    rw [zsmul_eq_mul, mul_one]
+    push_cast at hn ⊢
+    linarith
+
+/-- ★★★ OS MEIOS DO TORO SÃO O PSIBIT: os pontos de meia volta do toro (`2p = 0`) são os quatro
+    estados `(u, v)` de dois bits, um por volta, sem repetição. -/
+theorem os_meios_do_toro_sao_o_psibit :
+    (∀ p : Toro, (2 : ℕ) • p = 0 ↔ ∃ u v : Bool, ((meia u, meia v) : Toro) = p) ∧
+      Function.Injective (fun w : Bool × Bool => ((meia w.1, meia w.2) : Toro)) := by
+  refine ⟨fun p => ?_, ?_⟩
+  · have e1 : ((2 : ℕ) • p).1 = (2 : ℕ) • p.1 := rfl
+    have e2 : ((2 : ℕ) • p).2 = (2 : ℕ) • p.2 := rfl
+    rw [Prod.ext_iff, e1, e2, Prod.fst_zero, Prod.snd_zero, a_torcao_dois_da_volta,
+      a_torcao_dois_da_volta]
+    constructor
+    · rintro ⟨⟨u, hu⟩, ⟨v, hv⟩⟩
+      exact ⟨u, v, Prod.ext hu hv⟩
+    · rintro ⟨u, v, rfl⟩
+      exact ⟨⟨u, rfl⟩, ⟨v, rfl⟩⟩
+  · rintro ⟨u, v⟩ ⟨u', v'⟩ h
+    simp only [Prod.mk.injEq] at h
+    rw [meia_injetiva h.1, meia_injetiva h.2]
+
+/-- ★★ A FASE ENTRE AS DUAS VOLTAS é `e^{2πi(x−y)} = e^{2πix}·(e^{2πiy})⁻¹`, e vale 1 se e só se o
+    ponto está na diagonal: o «=» no toro. -/
+theorem a_fase_entre_as_voltas (p : Toro) :
+    AddCircle.toCircle (p.1 - p.2) = AddCircle.toCircle p.1 * (AddCircle.toCircle p.2)⁻¹ ∧
+      (AddCircle.toCircle (p.1 - p.2) = 1 ↔ p ∈ diagonalDoToro) := by
+  refine ⟨by rw [sub_eq_add_neg, AddCircle.toCircle_add, AddCircle.toCircle_neg], ?_⟩
+  show _ ↔ p.1 = p.2
+  rw [← sub_eq_zero (a := p.1)]
+  constructor
+  · intro h
+    apply AddCircle.injective_toCircle one_ne_zero
+    rw [h, AddCircle.toCircle_zero]
+  · intro h
+    rw [h, AddCircle.toCircle_zero]
+
+theorem a_meia_volta_no_circulo : (AddCircle.toCircle meiaVolta : ℂ) = -1 := by
+  have h2 : (AddCircle.toCircle meiaVolta : ℂ) ^ 2 = 1 := by
+    rw [← Circle.coe_pow, ← AddCircle.toCircle_nsmul, meiaVolta_dobra, AddCircle.toCircle_zero,
+      Circle.coe_one]
+  have h1 : (AddCircle.toCircle meiaVolta : ℂ) ≠ 1 := by
+    intro h
+    apply meiaVolta_ne_zero
+    apply AddCircle.injective_toCircle one_ne_zero
+    rw [AddCircle.toCircle_zero]
+    exact Circle.coe_eq_one.mp h
+  have h3 : ((AddCircle.toCircle meiaVolta : ℂ) - 1) * ((AddCircle.toCircle meiaVolta : ℂ) + 1)
+      = 0 := by
+    linear_combination h2
+  rcases mul_eq_zero.mp h3 with h | h
+  · exact absurd (sub_eq_zero.mp h) h1
+  · linear_combination h
+
+/-- ★★★ O OPERADOR ALGÉBRICO TGL É A FASE ENTRE AS VOLTAS LIDA NOS MEIOS: no ponto `(u, v)` do
+    PsiBit, a fase vale `1` onde o código diz V (`u = v`, na diagonal) e `−1` onde diz F. -/
+theorem o_operador_algebrico_e_a_fase_nos_meios (u v : Bool) :
+    (AddCircle.toCircle (meia u - meia v) : ℂ) = if codigo u v then 1 else -1 := by
+  cases u <;> cases v <;> simp [meia, codigo, neg_meiaVolta, a_meia_volta_no_circulo]
+
+/-- ★★★ SEM DISTINÇÃO O TORO CAI NA DIAGONAL S¹: com as duas camadas iguais, a imagem é a
+    diagonal, que é uma volta (cópia contínua e injetiva do círculo), e não é o toro. -/
+theorem sem_distincao_o_toro_cai_na_diagonal :
+    Set.range (fun x : UnitAddCircle => ((x, x) : Toro)) = diagonalDoToro ∧
+      Function.Injective (fun x : UnitAddCircle => ((x, x) : Toro)) ∧
+      Continuous (fun x : UnitAddCircle => ((x, x) : Toro)) ∧
+      ((0 : UnitAddCircle), meiaVolta) ∉ diagonalDoToro := by
+  refine ⟨?_, fun x y h => congrArg Prod.fst h, by fun_prop, ?_⟩
+  · ext p
+    constructor
+    · rintro ⟨x, rfl⟩
+      exact rfl
+    · intro hp
+      exact ⟨p.1, Prod.ext rfl hp⟩
+  · intro h
+    have h' : (0 : UnitAddCircle) = meiaVolta := h
+    exact meiaVolta_ne_zero h'.symm
+
+/-- A defasagem de Miguel entre as camadas, em voltas: θ_M/2π, com θ_M = arcsin √betatgl. -/
+def defasagemDeMiguel (betatgl : ℝ) : ℝ := Real.arcsin (Real.sqrt betatgl) / (2 * Real.pi)
+
+/-- ★★★ A DEFASAGEM DE MIGUEL ABRE O TORO: a segunda camada, defasada de θ_M = arcsin √betatgl,
+    fica na diagonal se e só se betatgl = 0. -/
+theorem a_defasagem_de_miguel_abre_o_toro (betatgl : ℝ) (hb : 0 ≤ betatgl) (x : UnitAddCircle) :
+    ((x, x + ((defasagemDeMiguel betatgl : ℝ) : UnitAddCircle)) : Toro) ∈ diagonalDoToro ↔
+      betatgl = 0 := by
+  show x = x + _ ↔ _
+  rw [show (x = x + ((defasagemDeMiguel betatgl : ℝ) : UnitAddCircle)) ↔
+      (((defasagemDeMiguel betatgl : ℝ) : UnitAddCircle) = 0) by simp]
+  constructor
+  · intro h0
+    by_contra hne
+    have hpos : 0 < betatgl := lt_of_le_of_ne hb (Ne.symm hne)
+    have h1 : 0 < Real.arcsin (Real.sqrt betatgl) :=
+      Real.arcsin_pos.mpr (Real.sqrt_pos.mpr hpos)
+    have h2 : Real.arcsin (Real.sqrt betatgl) ≤ Real.pi / 2 := Real.arcsin_le_pi_div_two _
+    have hpi := Real.pi_pos
+    rw [AddCircle.coe_eq_zero_iff] at h0
+    obtain ⟨n, hn⟩ := h0
+    rw [zsmul_eq_mul, mul_one] at hn
+    have hd0 : 0 < defasagemDeMiguel betatgl := div_pos h1 (by positivity)
+    have hd1 : defasagemDeMiguel betatgl < 1 := by
+      unfold defasagemDeMiguel
+      rw [div_lt_one (by positivity)]
+      linarith
+    rw [← hn] at hd0 hd1
+    have hn0 : (0 : ℤ) < n := by exact_mod_cast hd0
+    have hn1 : n < 1 := by exact_mod_cast hd1
+    omega
+  · rintro rfl
+    simp [defasagemDeMiguel]
+
+/-- ★★★ PAREDE: O OPERADOR LÊ A VOLTA SÓ MÓDULO 2. Nos meios, as fases `x − y` e `x + y`
+    coincidem; no toro, não (em `(0, ¼)`). Os quatro pontos do PsiBit não fixam a volta inteira. -/
+theorem o_operador_le_a_volta_so_mod_dois :
+    (∀ u v : Bool,
+        AddCircle.toCircle (meia u - meia v) = AddCircle.toCircle (meia u + meia v)) ∧
+      AddCircle.toCircle ((0 : UnitAddCircle) - quartoDeVolta) ≠
+        AddCircle.toCircle ((0 : UnitAddCircle) + quartoDeVolta) := by
+  refine ⟨fun u v => by rw [sub_eq_add_neg, neg_meia], ?_⟩
+  intro h
+  have h' := AddCircle.injective_toCircle one_ne_zero h
+  rw [zero_sub, zero_add] at h'
+  have hq : quartoDeVolta + quartoDeVolta = meiaVolta := by
+    unfold quartoDeVolta meiaVolta
+    rw [← AddCircle.coe_add]
+    congr 1
+    norm_num
+  apply meiaVolta_ne_zero
+  rw [← hq]
+  calc quartoDeVolta + quartoDeVolta = -quartoDeVolta + quartoDeVolta := by rw [h']
+    _ = 0 := neg_add_cancel _
+
+/-- ★★★★ O OPERADOR ALGÉBRICO TGL E O TORO.
+    (i) a volta nasce da borda: só as duas bordas do espectro se colam (a de Wigner, ±2σ, também);
+    (ii) os pontos de meia volta do toro são os quatro estados do PsiBit, um bit por volta;
+    (iii) o operador algébrico TGL {[1=1=V][1=0=F]} é a fase entre as duas voltas lida nos meios:
+    1 na diagonal (o «=» no toro), −1 fora;
+    (iv) sem distinção o toro cai na diagonal S¹; a defasagem θ_M = arcsin √betatgl abre o toro se e
+    só se betatgl > 0;
+    (v) PAREDE: nos meios, o operador lê a volta só módulo 2. -/
+theorem o_operador_algebrico_tgl_e_o_toro :
+    (∀ (a b : ℝ), a < b → ∀ x y : ℝ, x ∈ Set.Icc a b → y ∈ Set.Icc a b →
+        (faseDoEspectro a b x = faseDoEspectro a b y ↔
+          x = y ∨ (x = a ∧ y = b) ∨ (x = b ∧ y = a))) ∧
+    (∀ σ : ℝ, 0 < σ →
+        faseDoEspectro (-2 * σ) (2 * σ) (-2 * σ) = faseDoEspectro (-2 * σ) (2 * σ) (2 * σ)) ∧
+    (∀ p : Toro, (2 : ℕ) • p = 0 ↔ ∃ u v : Bool, ((meia u, meia v) : Toro) = p) ∧
+    (∀ u v : Bool, (AddCircle.toCircle (meia u - meia v) : ℂ) = if codigo u v then 1 else -1) ∧
+    (∀ p : Toro, AddCircle.toCircle (p.1 - p.2) = 1 ↔ p ∈ diagonalDoToro) ∧
+    Set.range (fun x : UnitAddCircle => ((x, x) : Toro)) = diagonalDoToro ∧
+    (∀ betatgl : ℝ, 0 ≤ betatgl → ∀ x : UnitAddCircle,
+        (((x, x + ((defasagemDeMiguel betatgl : ℝ) : UnitAddCircle)) : Toro) ∈ diagonalDoToro ↔
+          betatgl = 0)) ∧
+    AddCircle.toCircle ((0 : UnitAddCircle) - quartoDeVolta) ≠
+        AddCircle.toCircle ((0 : UnitAddCircle) + quartoDeVolta) :=
+  ⟨fun a b h _ _ hx hy => so_as_bordas_se_colam a b h hx hy,
+    a_borda_de_wigner_fecha_a_volta,
+    os_meios_do_toro_sao_o_psibit.1,
+    o_operador_algebrico_e_a_fase_nos_meios,
+    fun p => (a_fase_entre_as_voltas p).2,
+    sem_distincao_o_toro_cai_na_diagonal.1,
+    a_defasagem_de_miguel_abre_o_toro,
+    o_operador_le_a_volta_so_mod_dois.2⟩
 
 end TGLExt.ALuzEOZeroModular
