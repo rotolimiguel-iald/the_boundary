@@ -118,8 +118,8 @@ theorem a_fita_na_linha {ρ : Matrix n n ℂ} {lam : ℂ} {y : Matrix n n ℂ}
   | succ k ih =>
     rw [travessia_succ, ih, delta_smul, h, smul_smul, pow_succ, mul_comm]
 
-/-- Toda matriz não nula tem uma entrada não nula. -/
 omit [DecidableEq n] in
+/-- Toda matriz não nula tem uma entrada não nula. -/
 theorem existe_entrada {y : Matrix n n ℂ} (hy : y ≠ 0) : ∃ a b, y a b ≠ 0 := by
   by_contra hc
   simp only [not_exists, not_not] at hc
@@ -195,8 +195,8 @@ theorem a_linha_do_peso {d : n → ℂ} (hd : ∀ i, d i ≠ 0) (i j : n) :
   rw [smul_eq_mul]
   field_simp
 
-/-- A unidade `E_{ij}` não é nula. -/
 omit [Fintype n] in
+/-- A unidade `E_{ij}` não é nula. -/
 theorem single_ne_zero (i j : n) : (single i j (1 : ℂ)) ≠ 0 := by
   intro h
   have := congrArg (fun M : Matrix n n ℂ => M i j) h
@@ -272,8 +272,8 @@ theorem a_fita_amostrada_nao_determina_a_linha {t0 : ℝ} (ht : t0 ≠ 0) (w : �
 /-- O espectro modular do peso `d`: os quocientes `d i / d j`. -/
 def espectro (d : n → ℝ) : Set ℝ := Set.range fun p : n × n => d p.1 / d p.2
 
-/-- ★★★ `spec Δ = {1}` ⇔ o peso não tem contraste. -/
 omit [Fintype n] [DecidableEq n] in
+/-- ★★★ `spec Δ = {1}` ⇔ o peso não tem contraste. -/
 theorem o_espectro_e_um_sem_contraste [Nonempty n] {d : n → ℝ} (hd : ∀ i, 0 < d i) :
     espectro d = {1} ↔ ∀ i j, d i = d j := by
   constructor
