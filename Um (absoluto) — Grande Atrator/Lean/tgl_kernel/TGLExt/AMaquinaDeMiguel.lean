@@ -332,7 +332,7 @@ theorem a_derivada_da_tangente (x : ℝ) : HasDerivAt Real.tanh (1 - Real.tanh x
   have e : Real.sinh / Real.cosh = Real.tanh :=
     funext fun y => by rw [Pi.div_apply, Real.tanh_eq_sinh_div_cosh]
   rw [e] at h
-  convert h using 1
+  refine h.congr_deriv ?_
   rw [Real.tanh_eq_sinh_div_cosh, div_pow, one_sub_div (pow_ne_zero 2 hc)]
   ring
 
