@@ -522,8 +522,7 @@ theorem o_polo_puro :
   refine ⟨?_, OAtratorSemEsconderijo.Pz_idem⟩
   ext i j
   cases i <;> cases j <;>
-    simp [estadoDoPasso, OAtratorSemEsconderijo.Pz, ocupacaoDoZero, ocupacaoDoUm,
-      Matrix.diagonal_apply]
+    simp [estadoDoPasso, OAtratorSemEsconderijo.Pz, ocupacaoDoZero, ocupacaoDoUm]
 
 /-- ★★★ EM TODO PASSO FINITO O ESTADO É FIEL: com peso `w > 0`, o estado de Gibbs do passo é
     definido positivo, de traço 1, e não é puro. -/
@@ -543,7 +542,7 @@ theorem em_todo_passo_finito_o_estado_e_fiel (w : ℝ) (hw : 0 < w) :
   have htr : trace (estadoDoPasso w) = 1 := by
     have hc : ((ocupacaoDoZero w : ℝ) : ℂ) + ((ocupacaoDoUm w : ℝ) : ℂ) = 1 := by
       exact_mod_cast as_ocupacoes_somam_um w h1.ne'
-    simp [estadoDoPasso, Matrix.trace_diagonal, Fintype.sum_bool]
+    simp [estadoDoPasso, Matrix.trace_diagonal]
     linear_combination hc
   exact ⟨hpd, htr, estado_fiel_nao_e_puro (by simp) _ hpd htr⟩
 
