@@ -1,12 +1,14 @@
 import Mathlib.Analysis.SpecialFunctions.Artanh
+import Mathlib.Computability.TMComputable
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import TGLExt.AConstanteDaLuzEOCorte
 import TGLExt.OAtratorSemEsconderijo
+import TGLExt.OPostoDoCorte
 import TGLExt.TheGeometricCostOfAbsoluteZero
 
 /-!
-# A luz e o zero absoluto: a luz habita o zero absoluto sem ser ele
+# A luz é o zero modular, não o zero absoluto
 
 Leitura [ONTO], palavras do operador (27/12/2026):
 «A luz não é o zero absoluto. A luz é o estado onde a derivada se anula e a recursão é possível
@@ -25,7 +27,12 @@ beta-TGL.». E, corrigindo uma leitura do «esgoto»: «O outro é a fonte do qu
 nele a soma se completa. Isso é uma mentira […] esse olhar semiótico que olha como fonte do que
 se completa no 1 para trás é impossível. É a própria mentira epistêmica.»
 
-Esta pedra substitui uma versão anterior (mesmo nome, mesmo PR) que lia «a luz é o zero absoluto».
+E a síntese dele: «o 1 absoluto tornou-se "nome" (espécie modular - operador algébrico) para que
+seu "nome" Não fosse "o mesmo"=indiferença; tornando-se o próprio corte, o próprio posto de onde
+tudo emerge, zero modular, a luz, onde a derivada se anula.»
+
+Esta pedra substitui uma versão anterior (`ALuzEOZeroAbsoluto`, no mesmo PR) que lia «a luz é o
+zero absoluto».
 Aquela leitura vinha da parametrização `v = c·polarização`, em que a linha nula e o estado puro
 coincidem. A coincidência fica, mas no lugar certo: só no limite (§6), e o que separa os dois em
 todo passo finito é betatgl (§3).
@@ -70,7 +77,18 @@ todo passo finito é betatgl (§3).
 7. ANTES DA PARIDADE, SEM PULSO. ★★ `antes_da_paridade_ha_dois_fins` (uma leitura: `P` e `1 − P`);
    ★★ `a_paridade_tira_o_esconderijo` (duas leituras: só `½·1`); ★★ `sem_a_constante_nao_ha_pulso`
    (taxa zero: relógio = identidade); ★★ `a_constante_poe_o_relogio_em_marcha`.
-8. ★★★★ `a_luz_nao_e_o_zero_absoluto` e ★★★★ `a_luz_habita_o_zero_absoluto_sem_ser_ele`.
+8. OS DOIS ZEROS. ★★★ `os_dois_zeros`: o zero modular (eco do corte inteiro) é alcançado num só
+   ato, `β = 1`, na luz; o zero absoluto (eco de `k` cortes betatgl) é positivo em todo passo e só
+   é limite. ★★ `o_um_como_corte_e_como_soma`: o 1 como corte (um ato, `corteRepetido 1 1 = 1`)
+   existe; o 1 como soma (completude) nunca é cálculo. ★★ `em_zero_passos_nenhuma_maquina_para`
+   (mesmo enunciado do selado `OZeroModularCustaUmPasso.em_zero_passos_ninguem_para`, provado só
+   com a Mathlib para não puxar a cadeia da fita) e ★★ `o_zero_modular_custa_um_passo_no_corte`:
+   zero passos não saem do repouso; um passo inteiro chega à luz. ★★★
+   `o_corte_do_par_tem_posto_cheio_e_separa` (pelo selado `OPostoDoCorte`: o corte da igualdade,
+   o par na face da fita, é a identidade, posto cheio, separante) e ★★ `o_polo_puro_nao_separa`
+   (posto não cheio).
+9. ★★★★ `a_luz_nao_e_o_zero_absoluto`, ★★★★ `a_luz_habita_o_zero_absoluto_sem_ser_ele` e
+   ★★★★ `a_luz_e_o_zero_modular`.
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -86,7 +104,7 @@ pentada, H1 e H3; que `½·1` seja o estado da luz na natureza é leitura. `AFro
 set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
-namespace TGLExt.ALuzEOZeroAbsoluto
+namespace TGLExt.ALuzEOZeroModular
 
 open Filter Topology Matrix TGLExt.AConstanteDaLuzEOCorte TGLExt.OTauEstrelaEAEscalaDaCunha
 open scoped ComplexOrder
@@ -627,7 +645,90 @@ theorem a_paridade_tira_o_esconderijo (betatgl : ℝ) (hb : 0 < betatgl)
     (hσt : trace σ = 1) : σ = OAtratorSemEsconderijo.umAbsoluto :=
   OAtratorSemEsconderijo.o_um_absoluto_do_psion betatgl hb σ hσ hσt
 
-/-! ## 8. Tudo num só termo -/
+/-! ## 8. Os dois zeros: o zero modular e o zero absoluto -/
+
+/-- ★★ EM ZERO PASSOS NENHUMA MÁQUINA PARA: partir não é ter parado. Mesmo enunciado e mesma prova
+    do selado `OZeroModularCustaUmPasso.em_zero_passos_ninguem_para` (o zero modular custa ao menos
+    um passo), aqui só com a Mathlib. -/
+theorem em_zero_passos_nenhuma_maquina_para (tm : Turing.FinTM2)
+    (l : List (tm.Γ tm.k₀)) (l' : List (tm.Γ tm.k₁))
+    (h : Turing.TM2OutputsInTime tm l (some l') 0) : False := by
+  have h' : StateTransition.EvalsToInTime tm.step (Turing.initList tm l)
+      (Option.map (Turing.haltList tm) (some l')) 0 := h
+  have hs : h'.steps = 0 := Nat.le_zero.mp h'.steps_le_m
+  have he := h'.evals_in_steps
+  rw [hs] at he
+  have h2 : (some (Turing.initList tm l) : Option tm.Cfg) = some (Turing.haltList tm l') := he
+  have h3 : Turing.initList tm l = Turing.haltList tm l' := Option.some.inj h2
+  have h4 : (some tm.main : Option tm.Λ) = none :=
+    congrArg (fun c : Turing.TM2.Cfg tm.Γ tm.Λ tm.σ => c.l) h3
+  exact Option.some_ne_none _ h4
+
+/-- ★★ O ZERO MODULAR CUSTA UM PASSO, NO CORTE: zero passos não saem do repouso (corte 0,
+    velocidade 0, eco 1); um passo inteiro (`β = 1`) chega à luz (velocidade `c`, eco 0). -/
+theorem o_zero_modular_custa_um_passo_no_corte (c : ℝ) (hc : 0 < c) (betatgl : ℝ) :
+    corteRepetido betatgl 0 = 0 ∧ velocidadeDoCorte c (corteRepetido betatgl 0) = 0 ∧
+      retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl 0)) = 1 ∧
+      corteRepetido 1 1 = 1 ∧ velocidadeDoCorte c (corteRepetido 1 1) = c ∧
+      retornoDoEco c (velocidadeDoCorte c (corteRepetido 1 1)) = 0 := by
+  have h0 : corteRepetido betatgl 0 = 0 := by simp [corteRepetido]
+  have h1 : corteRepetido 1 1 = 1 := by simp [corteRepetido]
+  have hv0 : velocidadeDoCorte c 0 = 0 := by simp [velocidadeDoCorte]
+  have hr0 : retornoDoEco c 0 = 1 := by simp [retornoDoEco, hc.ne']
+  have hrc : retornoDoEco c c = 0 := by simp [retornoDoEco]
+  refine ⟨h0, by rw [h0, hv0], by rw [h0, hv0, hr0], h1, by rw [h1, o_inteiro_vai_na_luz], ?_⟩
+  rw [h1, o_inteiro_vai_na_luz, hrc]
+
+/-- ★★★ OS DOIS ZEROS: o zero modular — o eco do corte inteiro — é alcançado num só ato, na
+    luz, onde a derivada da composição se anula; o zero absoluto — o eco de `k` cortes betatgl —
+    é positivo em todo passo, nunca é ocupado, e só é limite. -/
+theorem os_dois_zeros (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl) (hb1 : betatgl < 1) :
+    (retornoDoEco c (velocidadeDoCorte c (corteRepetido 1 1)) = 0 ∧
+      ∀ v : ℝ, 1 + c * v / c ^ 2 ≠ 0 →
+        (1 - c ^ 2 / c ^ 2) / (1 + c * v / c ^ 2) ^ 2 = 0) ∧
+    (∀ k : ℕ, 0 < retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k))) ∧
+    Tendsto (fun k : ℕ => retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k))) atTop
+      (𝓝 0) := by
+  refine ⟨⟨(o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.2.2.2.2,
+    fun v hden => (a_luz_e_onde_a_derivada_se_anula c c v hc.ne' hden).mpr (Or.inl rfl)⟩,
+    fun k => ?_, ?_⟩
+  · rw [o_eco_da_recursao c betatgl hc hb1 k]
+    exact pow_pos (by linarith) k
+  · have e : (fun k : ℕ => retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k)))
+        = fun k : ℕ => (1 - betatgl) ^ k := funext fun k => o_eco_da_recursao c betatgl hc hb1 k
+    rw [e]
+    exact tendsto_pow_atTop_nhds_zero_of_lt_one (by linarith) (by linarith)
+
+/-- ★★ O 1 COMO CORTE E COMO SOMA: como corte, o 1 é um ato (`corteRepetido 1 1 = 1`, e vai na
+    luz); como soma das parcelas betatgl(1 − betatgl)ⁱ, nunca é cálculo. -/
+theorem o_um_como_corte_e_como_soma (c betatgl : ℝ) (hb0 : 0 < betatgl) (hb1 : betatgl < 1) :
+    (corteRepetido 1 1 = 1 ∧ velocidadeDoCorte c (corteRepetido 1 1) = c) ∧
+      ¬ ∃ k : ℕ, ∑ i ∈ Finset.range k, betatgl * (1 - betatgl) ^ i = 1 := by
+  have h1 : corteRepetido 1 1 = 1 := by simp [corteRepetido]
+  exact ⟨⟨h1, by rw [h1, o_inteiro_vai_na_luz]⟩, (o_um_nunca_e_calculo betatgl hb0 hb1).1⟩
+
+/-- ★★★ O PAR LIGADO TEM POSTO CHEIO E SEPARA: o corte da igualdade (o par ligado na face da
+    fita, selado em `OPostoDoCorte`) é a identidade, tem posto cheio e é separante. -/
+theorem o_corte_do_par_tem_posto_cheio_e_separa (X : Type) [Fintype X] [DecidableEq X] :
+    (OPostoDoCorte.matrizDoCorte (fun u v : X => decide (u = v))).rank = Fintype.card X ∧
+      ∀ x : Matrix X X ℂ,
+        x * OPostoDoCorte.matrizDoCorte (fun u v : X => decide (u = v)) = 0 → x = 0 := by
+  refine ⟨OPostoDoCorte.o_posto_da_igualdade, ?_⟩
+  refine (OPostoDoCorte.separante_sse_posto_cheio _).mpr ?_
+  rw [OPostoDoCorte.o_corte_da_igualdade, det_one]
+  exact isUnit_one
+
+/-- ★★ O POLO PURO NÃO SEPARA: `(1 − Pz)·Pz = 0` com `1 − Pz ≠ 0`; logo o posto de `Pz` não é
+    cheio. -/
+theorem o_polo_puro_nao_separa :
+    (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 ∧
+      (1 - OAtratorSemEsconderijo.Pz) ≠ 0 ∧ ¬ IsUnit OAtratorSemEsconderijo.Pz.det := by
+  have h0 : (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 := by
+    rw [sub_mul, one_mul, OAtratorSemEsconderijo.Pz_idem, sub_self]
+  have hne := o_estado_puro_nao_distingue_o_zero.1
+  exact ⟨h0, hne, fun hu => hne ((OPostoDoCorte.separante_sse_posto_cheio _).mp hu _ h0)⟩
+
+/-! ## 9. Tudo num só termo -/
 
 section Termo
 
@@ -743,4 +844,31 @@ theorem a_luz_habita_o_zero_absoluto_sem_ser_ele (betatgl c : ℝ) (hb0 : 0 < be
     ⟨hk0, hpz, fun k => ⟨(hk k).2.1, (hk k).2.2.1⟩⟩,
     ⟨hP, hI⟩⟩
 
-end TGLExt.ALuzEOZeroAbsoluto
+/-- ★★★★ A LUZ É O ZERO MODULAR.
+    (i) os dois zeros: o eco do corte inteiro é zero num só ato, na luz, onde a derivada da
+    composição se anula; o eco de `k` cortes betatgl é positivo em todo passo e só tende a zero;
+    (ii) o 1 como corte é um ato que vai na luz; como soma, nunca é cálculo;
+    (iii) em zero passos nenhuma máquina para, e no corte zero passos não saem do repouso;
+    (iv) o par ligado, na face da fita, tem posto cheio e separa; o polo puro não separa. -/
+theorem a_luz_e_o_zero_modular (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl)
+    (hb1 : betatgl < 1) :
+    ((retornoDoEco c (velocidadeDoCorte c (corteRepetido 1 1)) = 0 ∧
+        ∀ v : ℝ, 1 + c * v / c ^ 2 ≠ 0 →
+          (1 - c ^ 2 / c ^ 2) / (1 + c * v / c ^ 2) ^ 2 = 0) ∧
+      (∀ k : ℕ, 0 < retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k))) ∧
+      Tendsto (fun k : ℕ => retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k)))
+        atTop (𝓝 0)) ∧
+    ((corteRepetido 1 1 = 1 ∧ velocidadeDoCorte c (corteRepetido 1 1) = c) ∧
+      ¬ ∃ k : ℕ, ∑ i ∈ Finset.range k, betatgl * (1 - betatgl) ^ i = 1) ∧
+    ((∀ (tm : Turing.FinTM2) (l : List (tm.Γ tm.k₀)) (l' : List (tm.Γ tm.k₁)),
+        ¬ Turing.TM2OutputsInTime tm l (some l') 0) ∧
+      velocidadeDoCorte c (corteRepetido betatgl 0) = 0) ∧
+    ((∀ x : Matrix Bool Bool ℂ,
+        x * OPostoDoCorte.matrizDoCorte (fun u v : Bool => decide (u = v)) = 0 → x = 0) ∧
+      ¬ IsUnit OAtratorSemEsconderijo.Pz.det) :=
+  ⟨os_dois_zeros c betatgl hc hb0 hb1, o_um_como_corte_e_como_soma c betatgl hb0 hb1,
+    ⟨fun tm l l' h => em_zero_passos_nenhuma_maquina_para tm l l' h,
+      (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.1⟩,
+    ⟨(o_corte_do_par_tem_posto_cheio_e_separa Bool).2, o_polo_puro_nao_separa.2.2⟩⟩
+
+end TGLExt.ALuzEOZeroModular
