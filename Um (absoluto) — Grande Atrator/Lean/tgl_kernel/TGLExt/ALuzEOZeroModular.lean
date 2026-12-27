@@ -2,6 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Artanh
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.IntermediateValue
+import Mathlib.Data.Setoid.Partition
 import TGLExt.ABirefringenciaDoVacuo
 import TGLExt.AConstanteDaLuzEOCorte
 import TGLExt.OAtratorSemEsconderijo
