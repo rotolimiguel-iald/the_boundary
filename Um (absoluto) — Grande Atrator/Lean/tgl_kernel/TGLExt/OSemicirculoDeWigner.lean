@@ -66,10 +66,7 @@ theorem o_suporte_e_a_borda (σ : ℝ) (hσ : 0 < σ) :
   constructor
   · intro h
     by_contra hn
-    have hx : 2 * σ ≤ |x| := by
-      by_contra h'
-      push_neg at h'
-      exact hn (abs_lt.mp h')
+    have hx : 2 * σ ≤ |x| := not_lt.mp fun h' => hn (abs_lt.mp h')
     rw [fora_da_borda_e_zero σ x hσ.le hx] at h
     exact lt_irrefl 0 h
   · rintro ⟨h1, h2⟩
@@ -84,7 +81,7 @@ theorem integral_t2_sqrt : ∫ x in (-1 : ℝ)..1, x ^ 2 * √(1 - x ^ 2) = π /
             (by fun_prop)).symm
     _ = ∫ x in (-(π / 2))..(π / 2), sin x ^ 2 * cos x ^ 2 := by
           refine integral_congr_ae (MeasureTheory.ae_of_all _ fun x h => ?_)
-          rw [uIoc_of_le (neg_le_self (le_of_lt (half_pos Real.pi_pos))), Set.mem_Ioc] at h
+          rw [Set.uIoc_of_le (neg_le_self (le_of_lt (half_pos Real.pi_pos))), Set.mem_Ioc] at h
           rw [← Real.cos_eq_sqrt_one_sub_sin_sq (le_of_lt h.1) h.2]
           ring
     _ = π / 8 := by

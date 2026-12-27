@@ -31,6 +31,7 @@ também não: é o teorema de invariância da homologia, fora da Mathlib para es
 -/
 
 set_option autoImplicit false
+set_option linter.unusedSectionVars false
 
 namespace TGLExt.ABettiDoToro
 

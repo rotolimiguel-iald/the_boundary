@@ -188,7 +188,12 @@ theorem contr_inr (ν α t : List Bool) :
     · intro h
       simp [contr] at h
     · rintro ⟨ht, he⟩
-      simp_all
+      cases t with
+      | nil => exact absurd rfl ht
+      | cons c t' =>
+        have hl := congrArg List.length he
+        simp only [List.length_append, List.length_cons, List.length_nil] at hl
+        omega
   | cons b ν ih =>
     cases α with
     | nil =>
