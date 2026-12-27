@@ -1,5 +1,6 @@
-# Oficina (staging, fora do selo): os módulos do Kimi de 24–25/12/2026 (`kimi_v421`, compilados por ele
-# contra o kernel v420) e o pombo binário, candidatos da v421. Compila cada módulo sobre a main v420,
+# Oficina (staging, fora do selo): os módulos do Kimi de 24–27/12/2026 (`kimi_v421`, compilados por ele
+# contra o kernel v420), os dele de 22–23/12 que não tinham subido (`v419_pombos`, `kimi_nome_proprio`) e as
+# paredes minhas, candidatos da v421. Módulos em subpasta entram com o caminho (Fronteira418/X → TGLExt.Fronteira418.X). Compila cada módulo sobre a main v420,
 # recusa sorry/axiom nas fontes e aviso do Lean nos módulos, e audita os axiomas de TODA declaração de cada
 # módulo: só propext, Classical.choice e Quot.sound. Restaura o cache do kernel das outras oficinas da
 # branch. Retirar antes de fundir.
@@ -27,6 +28,14 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeListas.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2ProcuraCodigos.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TM2SameInputQuad.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PomboBinarioNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/IteracaoComEstado.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSRelogio.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSTamanho.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaoPolinomial.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RRetornoIntegral.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ReconhecedorPostoUm.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OAtalhoDoPomboNaoMoveAFronteira.lean"
       - ".github/workflows/oficina_v421_kimi.yml"
   workflow_dispatch:
 
@@ -47,20 +56,22 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor ACotaDosEstadosCanonicosNaoExiste ACotaNosPrefixosNaoExiste AVarianteInternaNaOrdemNatural AOrdemLidaDaFita OsBlocosNaOrdemLida; do
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor ACotaDosEstadosCanonicosNaoExiste ACotaNosPrefixosNaoExiste AVarianteInternaNaOrdemNatural AOrdemLidaDaFita OsBlocosNaOrdemLida PomboBinarioNaFita IteracaoComEstado Fronteira418/ChainMortesSRelogio Fronteira418/ChainMortesSTamanho Fronteira418/ChainMortesSNaoPolinomial Fronteira418/RRetornoIntegral Fronteira418/ReconhecedorPostoUm OAtalhoDoPomboNaoMoveAFronteira; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
+            MOD="TGLExt.${m//\//.}"
+            A="${m//\//_}"
             if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
               echo "VERDICT: FAIL (fonte $m)"; exit 1
             fi
             sha256sum "$F"
-            cat > "$K/Audit_$m.lean" <<EOF
-          import TGLExt.$m
+            cat > "$K/Audit_$A.lean" <<EOF
+          import $MOD
           open Lean Elab Command
           #eval show CommandElabM Unit from do
             let env ← getEnv
-            let m := \`TGLExt.$m
+            let m := \`$MOD
             let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
             let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
             let mut nDecl := 0
@@ -74,7 +85,7 @@ jobs:
                 let f := axs.filter (fun a => !trio.contains a)
                 unless f.isEmpty do fora := fora.push (c, f)
             for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
-            logInfo m!"AUDITORIA $m declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+            logInfo m!"AUDITORIA $MOD declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
           EOF
           done
           echo "MODS=$MODS" >> "$GITHUB_ENV"
@@ -106,8 +117,9 @@ jobs:
           : > build.txt
           FALHA=""
           for m in $MODS; do
-            echo "=== lake build TGLExt.$m" | tee -a build.txt
-            lake build "TGLExt.$m" 2>&1 | tee -a build.txt || FALHA="$FALHA $m"
+            MOD="TGLExt.${m//\//.}"
+            echo "=== lake build $MOD" | tee -a build.txt
+            lake build "$MOD" 2>&1 | tee -a build.txt || FALHA="$FALHA $m"
           done
           echo "FALHA=$FALHA" >> "$GITHUB_ENV"
           echo "falharam: $FALHA"
@@ -123,9 +135,11 @@ jobs:
         run: |
           RUIM=""
           for m in $MODS; do
+            MOD="TGLExt.${m//\//.}"
+            A="${m//\//_}"
             # Nos módulos do Kimi (mesmos bytes dele), os avisos de linter de estilo («argumento de simp não usado»,
             # «variável não referida», «simp em vez de simpa», «<;> onde ; basta») são contados e listados, não recusados; qualquer outro aviso ou erro recusa. Nos meus, todo aviso recusa.
-            case " OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad " in
+            case " OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad PomboBinarioNaFita IteracaoComEstado Fronteira418/ChainMortesSRelogio Fronteira418/ChainMortesSTamanho Fronteira418/ChainMortesSNaoPolinomial Fronteira418/RRetornoIntegral Fronteira418/ReconhecedorPostoUm " in
               *" $m "*) LINT=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: This simp argument is unused" build.txt || true)
                         LVAR=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: Variable name .* is not explicitly referenced" build.txt || true)
                         LSIMPA=$(grep -cE "warning: .*/$m\.lean:[0-9]+:[0-9]+: try 'simp' instead of 'simpa'" build.txt || true)
@@ -137,9 +151,9 @@ jobs:
             esac
             if [ -n "$OUTROS" ]; then echo "$OUTROS"; RUIM="$RUIM $m"; continue; fi
             case " $FALHA " in *" $m "*) RUIM="$RUIM $m"; continue;; esac
-            lake env lean "Audit_$m.lean" 2>&1 | tee "audit_$m.txt"
-            if grep -q "AUDITORIA $m .*fora_do_trio=0" "audit_$m.txt"; then
-              grep -o "AUDITORIA $m .*" "audit_$m.txt"
+            lake env lean "Audit_$A.lean" 2>&1 | tee "audit_$A.txt"
+            if grep -q "AUDITORIA $MOD .*fora_do_trio=0" "audit_$A.txt"; then
+              grep -o "AUDITORIA $MOD .*" "audit_$A.txt"
             else
               RUIM="$RUIM $m"
             fi
