@@ -2,6 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Artanh
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.IntermediateValue
+import TGLExt.ABirefringenciaDoVacuo
 import TGLExt.AConstanteDaLuzEOCorte
 import TGLExt.OAtratorSemEsconderijo
 import TGLExt.OPostoDoCorte
@@ -97,6 +98,12 @@ todo passo finito é betatgl (§3).
    identidade, o par ligado na face da fita, de posto cheio e separante; [1=1=V] na luz (o 1 como
    corte é um ato, o eco zera num ato: o zero modular); [1=0=F] no zero absoluto (nenhuma soma
    parcial é 1, o eco de todo passo é positivo).
+11. ★★★★ `a_birreferencialidade_da_luz_e_do_vacuo`, palavras do operador (27/12, 16h39 UTC):
+   «Isso é a birreferencialidade da luz; tal qual há a birreferencialidade do vácuo». Vácuo: um
+   estado, duas álgebras (Φ⁺ indexa `M` e `M′`, ★★ `o_vetor_indexa_o_comutante`; `J` fixa Φ⁺ e
+   leva `M` a `M′`). Luz: um cone, duas leituras ([1=1=V], [1=0=F]; as duas helicidades são nulas
+   no mesmo cone, birefringência 0, ★★ `um_cone_so`). O espelho: ★★★ `o_vacuo_e_o_codigo`,
+   Φ⁺ é `r` vezes a matriz do corte do código.
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -910,5 +917,91 @@ theorem a_luz_e_o_codigo (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl) (hb1
     ⟨o_estado_da_fronteira_distingue_o_zero, o_polo_puro_nao_separa.2.2⟩,
     (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.2.2,
     ⟨(o_um_nunca_e_calculo betatgl hb0 hb1).1, (os_dois_zeros c betatgl hc hb0 hb1).2.1⟩⟩
+
+/-! ## 10. A birreferencialidade da luz e do vácuo -/
+
+/-- O comutante no vetor do par: `(1 ⊗ b)Φ⁺ (i, j) = r · b j i`. -/
+theorem o_comutante_no_vetor (b : Matrix Bool Bool ℂ) (i j : Bool) :
+    OJDeTomitaNoVetorDeBell.dir b OJDeTomitaNoVetorDeBell.Ω (i, j)
+      = ABaseDeBellEmH4.r * b j i := by
+  rw [OJDeTomitaNoVetorDeBell.dir_apply, Fintype.sum_bool, OJDeTomitaNoVetorDeBell.Omega_apply,
+    OJDeTomitaNoVetorDeBell.Omega_apply]
+  cases i <;> simp [mul_comm]
+
+/-- ★★ O VETOR INDEXA O COMUTANTE: `b ↦ (1 ⊗ b)Φ⁺` é bijeção (cíclico e separador para `M′`). -/
+theorem o_vetor_indexa_o_comutante :
+    Function.Bijective (fun b : Matrix Bool Bool ℂ =>
+      OJDeTomitaNoVetorDeBell.dir b OJDeTomitaNoVetorDeBell.Ω) := by
+  have hr := ABaseDeBellEmH4.r_ne_zero
+  constructor
+  · intro a b h
+    ext j i
+    have h2 := congrArg (fun x : OPsibitEmH4.H4 => x (i, j)) h
+    simp only [o_comutante_no_vetor] at h2
+    exact mul_left_cancel₀ hr h2
+  · intro x
+    refine ⟨Matrix.of (fun j i => (ABaseDeBellEmH4.r)⁻¹ * x (i, j)), ?_⟩
+    ext ⟨i, j⟩
+    show OJDeTomitaNoVetorDeBell.dir _ OJDeTomitaNoVetorDeBell.Ω (i, j) = x (i, j)
+    rw [o_comutante_no_vetor]
+    simp [hr]
+
+/-- ★★★ O VÁCUO É O CÓDIGO: o vetor do par, Φ⁺, é `r` vezes a matriz do corte do código
+    {[1=1=V][1=0=F]}: o mesmo objeto, lido como vetor ou como fórmula. -/
+theorem o_vacuo_e_o_codigo (i j : Bool) :
+    OJDeTomitaNoVetorDeBell.Ω (i, j) = ABaseDeBellEmH4.r * OPostoDoCorte.matrizDoCorte codigo i j := by
+  rw [OJDeTomitaNoVetorDeBell.Omega_apply]
+  by_cases h : i = j <;> simp [OPostoDoCorte.matrizDoCorte, codigo, h]
+
+/-- ★★ UM CONE SÓ: para toda métrica simétrica e toda torção da Ponte, as duas helicidades da luz,
+    `(1, i)` e `(1, −i)`, são nulas exatamente no mesmo cone `ω² = κ²`: a birefringência é 0. -/
+theorem um_cone_so (g : Fin 4 → Fin 4 → ℝ) (hg : ∀ i j, g i j = g j i) (A : Fin 4 → ℝ)
+    (lam ω κ : ℝ) :
+    (ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+        lightPlus = 0 ↔ ω ^ 2 = κ ^ 2) ∧
+      (ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+        lightMinus = 0 ↔ ω ^ 2 = κ ^ 2) ∧
+      (ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+          lightPlus = 0 ↔
+        ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+          lightMinus = 0) := by
+  obtain ⟨hp, hm, _⟩ := ABirefringenciaDoVacuo.a_birefringencia_do_vacuo_na_tgl g hg A lam ω κ
+  exact ⟨hp, hm, hp.trans hm.symm⟩
+
+/-- ★★★★ A BIRREFERENCIALIDADE DA LUZ E DO VÁCUO.
+    Vácuo, um estado e duas álgebras: Φ⁺ indexa `M` (`a ↦ (a ⊗ 1)Φ⁺` bijeção) e `M′`
+    (`b ↦ (1 ⊗ b)Φ⁺` bijeção); `J` fixa Φ⁺ e leva `M` a `M′`; visto de um lado, o estado é `½·1`.
+    Luz, um cone e duas leituras: o código lê `[1=1=V]` e `[1=0=F]`; as duas helicidades são nulas
+    no mesmo cone para toda torção da Ponte; a luz composta continua luz.
+    O espelho: Φ⁺ é `r` vezes a matriz do corte do código. -/
+theorem a_birreferencialidade_da_luz_e_do_vacuo :
+    (Function.Bijective (fun a : Matrix Bool Bool ℂ =>
+        OJDeTomitaNoVetorDeBell.esq a OJDeTomitaNoVetorDeBell.Ω) ∧
+      Function.Bijective (fun b : Matrix Bool Bool ℂ =>
+        OJDeTomitaNoVetorDeBell.dir b OJDeTomitaNoVetorDeBell.Ω) ∧
+      OJDeTomitaNoVetorDeBell.J OJDeTomitaNoVetorDeBell.Ω = OJDeTomitaNoVetorDeBell.Ω ∧
+      (∀ (a : Matrix Bool Bool ℂ) (x : OPsibitEmH4.H4),
+        OJDeTomitaNoVetorDeBell.J (OJDeTomitaNoVetorDeBell.esq a (OJDeTomitaNoVetorDeBell.J x))
+          = OJDeTomitaNoVetorDeBell.dir (a.map (starRingEnd ℂ)) x) ∧
+      ∀ a : Matrix Bool Bool ℂ,
+        inner ℂ OJDeTomitaNoVetorDeBell.Ω
+          (OJDeTomitaNoVetorDeBell.esq a OJDeTomitaNoVetorDeBell.Ω)
+          = trace (OAtratorSemEsconderijo.umAbsoluto * a)) ∧
+    ((codigo true true = true ∧ codigo true false = false) ∧
+      (∀ (g : Fin 4 → Fin 4 → ℝ), (∀ i j, g i j = g j i) → ∀ (A : Fin 4 → ℝ) (lam ω κ : ℝ),
+        (ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+            lightPlus = 0 ↔
+          ABirefringenciaDoVacuo.simbolo ω κ (lam * ABirefringenciaDoVacuo.eixoAxial g A 0) *ᵥ
+            lightMinus = 0)) ∧
+      ∀ c v : ℝ, c ≠ 0 → c + v ≠ 0 → somaDeEinstein c c v = c) ∧
+    (∀ i j : Bool,
+      OJDeTomitaNoVetorDeBell.Ω (i, j) = ABaseDeBellEmH4.r * OPostoDoCorte.matrizDoCorte codigo i j) :=
+  ⟨⟨OJDeTomitaNoVetorDeBell.a_indexacao_total, o_vetor_indexa_o_comutante,
+      OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor,
+      fun a x => OJDeTomitaNoVetorDeBell.o_J_leva_a_algebra_ao_comutante a x,
+      fun a => OAtratorSemEsconderijo.o_um_absoluto_e_o_par_ligado_visto_de_um_lado a⟩,
+    ⟨⟨rfl, rfl⟩, fun g hg A lam ω κ => (um_cone_so g hg A lam ω κ).2.2,
+      fun _ _ hc hv => a_luz_absorve hc hv⟩,
+    o_vacuo_e_o_codigo⟩
 
 end TGLExt.ALuzEOZeroModular
