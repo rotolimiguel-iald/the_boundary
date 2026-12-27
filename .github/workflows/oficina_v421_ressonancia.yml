@@ -10,6 +10,7 @@ on:
     branches: ["claude/project-thread-m0rovs"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFitaEARessonancia.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSistemaDeBostConnes.lean"
       - ".github/workflows/oficina_v421_ressonancia.yml"
   workflow_dispatch:
 
@@ -26,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [AFitaEARessonancia]
+        M: [AFitaEARessonancia, OSistemaDeBostConnes]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
