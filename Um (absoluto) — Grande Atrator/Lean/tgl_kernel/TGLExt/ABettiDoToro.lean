@@ -1,5 +1,6 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!
@@ -23,11 +24,15 @@ cúbico do toro discreto `ℤ/n × ℤ/n` (n² vértices, 2n² arestas, n² quad
 * ★★★ `os_dois_lacos_sao_independentes`: os dois laços (a volta horizontal e a vertical) são ciclos,
   e nenhuma combinação não nula deles é bordo: β₁ ≥ 2.
 
+* ★★★ `a_imagem_do_bordo_um`: a imagem de ∂₁ são as 0-cadeias de soma zero (o toro é conexo).
+* ★★★★ `os_numeros_de_betti_do_toro`: β₀ = 1, β₁ = 2 e β₂ = 1 exatos, pelos postos de ∂₁ e ∂₂
+  (n² − 1 cada) e pelo teorema do posto; a característica de Euler é 1 − 2 + 1 = 0 = V − A + F.
+
 ## Parede
 
-β₁ = 2 exatamente (a cota superior) e β₀ = 1 pedem o posto de ∂₁ e de ∂₂ (n² − 1 cada), que não se
-calcula aqui. A invariância por subdivisão (que o número não depende de n nem da triangulação)
-também não: é o teorema de invariância da homologia, fora da Mathlib para este caso.
+A invariância por subdivisão (que os números não dependem de n nem da triangulação) não está
+tipada: é o teorema de invariância da homologia, fora da Mathlib para este caso. Aqui os números
+valem para todo n ≥ 1, o que é a forma discreta dessa invariância.
 -/
 
 set_option autoImplicit false
@@ -175,5 +180,161 @@ theorem o_toro_discreto :
     (∀ (x y : ℚ) (c : Vert n → ℚ), bordo2 n c = x • lacoA n + y • lacoB n → x = 0 ∧ y = 0) :=
   ⟨o_bordo_do_bordo_e_zero n, os_ciclos_de_dimensao_dois n, betti_dois_do_toro n,
     lacoA_e_ciclo n, lacoB_e_ciclo n, os_dois_lacos_sao_independentes n⟩
+
+/-! ## β₁ = 2 e β₀ = 1 exatos -/
+
+/-- `∂₁` como mapa linear. -/
+def bordo1L : (Vert n → ℚ) × (Vert n → ℚ) →ₗ[ℚ] (Vert n → ℚ) where
+  toFun := bordo1 n
+  map_add' e f := by
+    funext p
+    simp only [bordo1, Prod.fst_add, Prod.snd_add, Pi.add_apply]
+    ring
+  map_smul' r e := by
+    funext p
+    simp only [bordo1, Prod.smul_fst, Prod.smul_snd, Pi.smul_apply, smul_eq_mul, RingHom.id_apply]
+    ring
+
+theorem bordo1L_apply (e : (Vert n → ℚ) × (Vert n → ℚ)) : bordo1L n e = bordo1 n e := rfl
+
+/-- A soma dos coeficientes de uma 0-cadeia. -/
+def somaL : (Vert n → ℚ) →ₗ[ℚ] ℚ where
+  toFun f := ∑ p, f p
+  map_add' f g := by simp only [Pi.add_apply, Finset.sum_add_distrib]
+  map_smul' r f := by simp only [Pi.smul_apply, smul_eq_mul, RingHom.id_apply, Finset.mul_sum]
+
+theorem bordo_da_horizontal (i j : ZMod n) :
+    bordo1L n (Pi.single (i, j) 1, 0) = Pi.single (i + 1, j) 1 - Pi.single (i, j) 1 := by
+  funext p
+  obtain ⟨a, b⟩ := p
+  have e : a - 1 = i ↔ a = i + 1 := sub_eq_iff_eq_add
+  simp [bordo1L_apply, bordo1, Pi.single_apply, e]
+
+theorem bordo_da_vertical (i j : ZMod n) :
+    bordo1L n (0, Pi.single (i, j) 1) = Pi.single (i, j + 1) 1 - Pi.single (i, j) 1 := by
+  funext p
+  obtain ⟨a, b⟩ := p
+  have e : b - 1 = j ↔ b = j + 1 := sub_eq_iff_eq_add
+  simp [bordo1L_apply, bordo1, Pi.single_apply, e]
+
+/-- Todo vértice se liga ao vértice 0 por um caminho: `δ_p − δ_0` é bordo. -/
+theorem os_vertices_se_ligam (p : Vert n) :
+    Pi.single p (1 : ℚ) - Pi.single 0 1 ∈ LinearMap.range (bordo1L n) := by
+  have hh : ∀ k : ℕ, Pi.single ((k : ZMod n), (0 : ZMod n)) (1 : ℚ) - Pi.single 0 1
+      ∈ LinearMap.range (bordo1L n) := by
+    intro k
+    induction k with
+    | zero => simp
+    | succ k ih =>
+      have e : Pi.single (((k + 1 : ℕ) : ZMod n), (0 : ZMod n)) (1 : ℚ) - Pi.single 0 1
+          = (Pi.single ((k : ZMod n) + 1, (0 : ZMod n)) 1 - Pi.single ((k : ZMod n), (0 : ZMod n)) 1)
+            + (Pi.single ((k : ZMod n), (0 : ZMod n)) 1 - Pi.single 0 1) := by
+        push_cast
+        abel
+      rw [e]
+      exact add_mem (LinearMap.mem_range.mpr ⟨_, bordo_da_horizontal n _ _⟩) ih
+  have hv : ∀ (i : ZMod n) (k : ℕ), Pi.single (i, (k : ZMod n)) (1 : ℚ) - Pi.single (i, 0) 1
+      ∈ LinearMap.range (bordo1L n) := by
+    intro i k
+    induction k with
+    | zero => simp
+    | succ k ih =>
+      have e : Pi.single (i, ((k + 1 : ℕ) : ZMod n)) (1 : ℚ) - Pi.single (i, 0) 1
+          = (Pi.single (i, (k : ZMod n) + 1) 1 - Pi.single (i, (k : ZMod n)) 1)
+            + (Pi.single (i, (k : ZMod n)) 1 - Pi.single (i, 0) 1) := by
+        push_cast
+        abel
+      rw [e]
+      exact add_mem (LinearMap.mem_range.mpr ⟨_, bordo_da_vertical n _ _⟩) ih
+  obtain ⟨i, j⟩ := p
+  have e : Pi.single (i, j) (1 : ℚ) - Pi.single 0 1
+      = (Pi.single (i, ((j.val : ℕ) : ZMod n)) 1 - Pi.single (i, 0) 1)
+        + (Pi.single (((i.val : ℕ) : ZMod n), (0 : ZMod n)) 1 - Pi.single 0 1) := by
+    rw [ZMod.natCast_zmod_val, ZMod.natCast_zmod_val]
+    abel
+  rw [e]
+  exact add_mem (hv i j.val) (hh i.val)
+
+/-- ★★★ A IMAGEM DO BORDO UM são as 0-cadeias de soma zero. -/
+theorem a_imagem_do_bordo_um : LinearMap.range (bordo1L n) = LinearMap.ker (somaL n) := by
+  apply le_antisymm
+  · rintro f ⟨e, rfl⟩
+    rw [LinearMap.mem_ker]
+    show ∑ p, bordo1 n e p = 0
+    simp only [bordo1]
+    rw [Finset.sum_sub_distrib, Finset.sum_add_distrib, Finset.sum_sub_distrib]
+    have h1 : ∑ p : Vert n, e.1 (p.1 - 1, p.2) = ∑ p, e.1 p :=
+      Equiv.sum_comp (Equiv.prodCongr (Equiv.subRight 1) (Equiv.refl _)) e.1
+    have h2 : ∑ p : Vert n, e.2 (p.1, p.2 - 1) = ∑ p, e.2 p :=
+      Equiv.sum_comp (Equiv.prodCongr (Equiv.refl _) (Equiv.subRight 1)) e.2
+    rw [h1, h2]
+    ring
+  · intro f hf
+    rw [LinearMap.mem_ker] at hf
+    have hs : ∑ p, f p = 0 := hf
+    have e : f = ∑ p, f p • (Pi.single p (1 : ℚ) - Pi.single 0 1) := by
+      rw [show (∑ p, f p • (Pi.single p (1 : ℚ) - Pi.single 0 1))
+          = (∑ p, f p • Pi.single p (1 : ℚ)) - (∑ p, f p) • Pi.single 0 1 by
+        simp only [smul_sub, Finset.sum_sub_distrib, Finset.sum_smul]]
+      rw [hs, zero_smul, sub_zero]
+      funext q
+      simp [Finset.sum_apply, Pi.single_apply]
+    rw [e]
+    exact Submodule.sum_mem _ fun p _ => Submodule.smul_mem _ _ (os_vertices_se_ligam n p)
+
+theorem a_imagem_de_bordo2_e_ciclo :
+    LinearMap.range (bordo2 n) ≤ LinearMap.ker (bordo1L n) := by
+  rintro _ ⟨c, rfl⟩
+  exact LinearMap.mem_ker.mpr (o_bordo_do_bordo_e_zero n c)
+
+theorem finrank_das_cadeias : Module.finrank ℚ (Vert n → ℚ) = n * n := by
+  rw [Module.finrank_fintype_fun_eq_card, Fintype.card_prod, ZMod.card]
+
+/-- ★★★★ OS NÚMEROS DE BETTI DO TORO: β₀ = 1, β₁ = 2, β₂ = 1. -/
+theorem os_numeros_de_betti_do_toro :
+    Module.finrank ℚ ((Vert n → ℚ) ⧸ LinearMap.range (bordo1L n)) = 1 ∧
+    Module.finrank ℚ (LinearMap.ker (bordo1L n) ⧸
+      (LinearMap.range (bordo2 n)).comap (LinearMap.ker (bordo1L n)).subtype) = 2 ∧
+    Module.finrank ℚ (LinearMap.ker (bordo2 n)) = 1 := by
+  have hN : 0 < n * n := Nat.mul_pos (NeZero.pos n) (NeZero.pos n)
+  have hC := finrank_das_cadeias n
+  have hC1 : Module.finrank ℚ ((Vert n → ℚ) × (Vert n → ℚ)) = n * n + n * n := by
+    rw [Module.finrank_prod, hC]
+  have r1 := LinearMap.finrank_range_add_finrank_ker (bordo1L n)
+  have r2 := LinearMap.finrank_range_add_finrank_ker (bordo2 n)
+  have rS := LinearMap.finrank_range_add_finrank_ker (somaL n)
+  have hS : Module.finrank ℚ (LinearMap.range (somaL n)) = 1 := by
+    have htop : LinearMap.range (somaL n) = ⊤ := by
+      rw [LinearMap.range_eq_top]
+      intro r
+      exact ⟨Pi.single 0 r, by simp [somaL]⟩
+    rw [htop, finrank_top, Module.finrank_self]
+  have hk2 := betti_dois_do_toro n
+  have heq : Module.finrank ℚ (LinearMap.range (bordo1L n))
+      = Module.finrank ℚ (LinearMap.ker (somaL n)) := by rw [a_imagem_do_bordo_um]
+  have hq1 := Submodule.finrank_quotient_add_finrank
+    ((LinearMap.range (bordo2 n)).comap (LinearMap.ker (bordo1L n)).subtype)
+  have hcomap : Module.finrank ℚ
+      ((LinearMap.range (bordo2 n)).comap (LinearMap.ker (bordo1L n)).subtype)
+      = Module.finrank ℚ (LinearMap.range (bordo2 n)) :=
+    (Submodule.comapSubtypeEquivOfLe (a_imagem_de_bordo2_e_ciclo n)).finrank_eq
+  have hq0 := Submodule.finrank_quotient_add_finrank (LinearMap.range (bordo1L n))
+  generalize n * n = N at hN hC hC1
+  refine ⟨?_, ?_, hk2⟩
+  · omega
+  · omega
+
+/-- ★★★ A CARACTERÍSTICA DE EULER: β₀ − β₁ + β₂ = V − A + F (= 0). -/
+theorem a_caracteristica_de_euler :
+    (Module.finrank ℚ ((Vert n → ℚ) ⧸ LinearMap.range (bordo1L n)) : ℤ)
+      - Module.finrank ℚ (LinearMap.ker (bordo1L n) ⧸
+          (LinearMap.range (bordo2 n)).comap (LinearMap.ker (bordo1L n)).subtype)
+      + Module.finrank ℚ (LinearMap.ker (bordo2 n))
+    = (Module.finrank ℚ (Vert n → ℚ) : ℤ) - Module.finrank ℚ ((Vert n → ℚ) × (Vert n → ℚ))
+      + Module.finrank ℚ (Vert n → ℚ) := by
+  obtain ⟨h0, h1, h2⟩ := os_numeros_de_betti_do_toro n
+  rw [h0, h1, h2, Module.finrank_prod, finrank_das_cadeias]
+  push_cast
+  ring
 
 end TGLExt.ABettiDoToro
