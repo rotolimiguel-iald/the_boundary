@@ -219,6 +219,7 @@ theorem o_espectro_do_peso_e_so_esse {d : n → ℂ} (hd : ∀ i, d i ≠ 0) {mu
     refine mul_right_cancel₀ hab ?_
     calc d a * y a b = mu * (y a b * d b) := hent
       _ = mu * d b * y a b := by ring
+  refine ⟨a, b, ?_⟩
   rw [h2]
   field_simp
 
