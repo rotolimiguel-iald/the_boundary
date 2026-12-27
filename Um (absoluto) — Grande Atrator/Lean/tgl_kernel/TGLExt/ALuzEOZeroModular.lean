@@ -722,11 +722,11 @@ theorem o_corte_do_par_tem_posto_cheio_e_separa (X : Type) [Fintype X] [Decidabl
     cheio. -/
 theorem o_polo_puro_nao_separa :
     (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 ∧
-      (1 - OAtratorSemEsconderijo.Pz) ≠ 0 ∧ ¬ IsUnit OAtratorSemEsconderijo.Pz.det := by
+      (1 - OAtratorSemEsconderijo.Pz) ≠ 0 ∧ ¬ IsUnit Matrix.det OAtratorSemEsconderijo.Pz := by
   have h0 : (1 - OAtratorSemEsconderijo.Pz) * OAtratorSemEsconderijo.Pz = 0 := by
     rw [sub_mul, one_mul, OAtratorSemEsconderijo.Pz_idem, sub_self]
   have hne := o_estado_puro_nao_distingue_o_zero.1
-  exact ⟨h0, hne, fun hu => hne ((OPostoDoCorte.separante_sse_posto_cheio _).mp hu _ h0)⟩
+  exact ⟨h0, hne, fun hu => hne ((OPostoDoCorte.separante_sse_posto_cheio _).mpr hu _ h0)⟩
 
 /-! ## 9. Tudo num só termo -/
 
@@ -861,11 +861,11 @@ theorem a_luz_e_o_zero_modular (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl
     ((corteRepetido 1 1 = 1 ∧ velocidadeDoCorte c (corteRepetido 1 1) = c) ∧
       ¬ ∃ k : ℕ, ∑ i ∈ Finset.range k, betatgl * (1 - betatgl) ^ i = 1) ∧
     ((∀ (tm : Turing.FinTM2) (l : List (tm.Γ tm.k₀)) (l' : List (tm.Γ tm.k₁)),
-        ¬ Turing.TM2OutputsInTime tm l (some l') 0) ∧
+        Turing.TM2OutputsInTime tm l (some l') 0 → False) ∧
       velocidadeDoCorte c (corteRepetido betatgl 0) = 0) ∧
     ((∀ x : Matrix Bool Bool ℂ,
         x * OPostoDoCorte.matrizDoCorte (fun u v : Bool => decide (u = v)) = 0 → x = 0) ∧
-      ¬ IsUnit OAtratorSemEsconderijo.Pz.det) :=
+      ¬ IsUnit Matrix.det OAtratorSemEsconderijo.Pz) :=
   ⟨os_dois_zeros c betatgl hc hb0 hb1, o_um_como_corte_e_como_soma c betatgl hb0 hb1,
     ⟨fun tm l l' h => em_zero_passos_nenhuma_maquina_para tm l l' h,
       (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.1⟩,
