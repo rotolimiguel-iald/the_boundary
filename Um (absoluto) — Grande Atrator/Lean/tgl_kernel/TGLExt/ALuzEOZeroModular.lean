@@ -104,6 +104,12 @@ todo passo finito é betatgl (§3).
    leva `M` a `M′`). Luz: um cone, duas leituras ([1=1=V], [1=0=F]; as duas helicidades são nulas
    no mesmo cone, birefringência 0, ★★ `um_cone_so`). O espelho: ★★★ `o_vacuo_e_o_codigo`,
    Φ⁺ é `r` vezes a matriz do corte do código.
+12. ★★★★ `a_sombra_fica_e_a_luz_e_atingida_em_transporte`, palavras do operador (27/12, 16h42
+   UTC): «O vácuo é a sombra a luz o estado que ela atinge em transporte». A sombra: Φ⁺ é fixo por `J`,
+   o modular é trivial (`Δ = 1`), visto de um lado é `½·1`, e está em repouso (rapidez 0). A luz:
+   ★★★ `a_luz_e_atingida_em_transporte`, o transporte por rapidez `s` leva toda velocidade a `c`
+   quando `s → ∞` (★★ `o_compressor_tende_a_luz`), sem alcançá-la em rapidez finita; e a luz é
+   fixa pelo transporte.
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -1003,5 +1009,59 @@ theorem a_birreferencialidade_da_luz_e_do_vacuo :
     ⟨⟨rfl, rfl⟩, fun g hg A lam ω κ => (um_cone_so g hg A lam ω κ).2.2,
       fun _ _ hc hv => a_luz_absorve hc hv⟩,
     o_vacuo_e_o_codigo⟩
+
+/-! ## 11. A sombra fica; a luz é atingida em transporte -/
+
+/-- ★★ O compressor tende à luz: `c·tanh s → c` quando `s → ∞`. -/
+theorem o_compressor_tende_a_luz {c : ℝ} (hc : 0 < c) : Tendsto (comprime c) atTop (𝓝 c) := by
+  have he : Tendsto (fun s : ℝ => Real.exp (-(2 * s))) atTop (𝓝 0) :=
+    Real.tendsto_exp_neg_atTop_nhds_zero.comp (tendsto_id.const_mul_atTop two_pos)
+  have hb : Tendsto corteDaRapidez atTop (𝓝 1) := by
+    have h := (tendsto_const_nhds (x := (1 : ℝ))).sub he
+    rw [sub_zero] at h
+    exact h
+  have hv := (hb.const_mul c).div ((tendsto_const_nhds (x := (2 : ℝ))).sub hb)
+    (by norm_num : (2 : ℝ) - 1 ≠ 0)
+  rw [show c * 1 / (2 - 1) = c by ring] at hv
+  exact hv.congr (fun s => (o_compressor_e_a_velocidade_do_corte hc.ne' s).symm)
+
+/-- ★★★ A LUZ É ATINGIDA EM TRANSPORTE: transportar a velocidade `c·tanh r` pela rapidez `s` dá
+    `c·tanh(r + s)`, que fica abaixo de `c` em todo `s` finito e tende a `c` quando `s → ∞`. -/
+theorem a_luz_e_atingida_em_transporte {c : ℝ} (hc : 0 < c) (r : ℝ) :
+    (∀ s : ℝ, somaDeEinstein c (comprime c r) (comprime c s) < c) ∧
+      Tendsto (fun s => somaDeEinstein c (comprime c r) (comprime c s)) atTop (𝓝 c) := by
+  refine ⟨fun s => ?_, ?_⟩
+  · rw [o_compressor_leva_a_soma_na_composicao hc.ne' r s]
+    exact ((o_compressor_do_range hc).2.2 (r + s)).2
+  · have h := (o_compressor_tende_a_luz hc).comp
+      (tendsto_atTop_add_const_left atTop r tendsto_id)
+    exact h.congr (fun s => (o_compressor_leva_a_soma_na_composicao hc.ne' r s).symm)
+
+/-- ★★★★ A SOMBRA FICA; A LUZ É ATINGIDA EM TRANSPORTE.
+    A sombra: Φ⁺ é fixo por `J`, o modular é trivial (`‖a†Φ⁺‖ = ‖aΦ⁺‖`, `Δ = 1`), visto de um lado
+    é `½·1`, e está em repouso (`c·tanh 0 = 0`).
+    A luz: o transporte pela rapidez soma rapidezes, fica abaixo de `c` em todo transporte finito
+    e tende a `c`; e a luz é fixa pelo transporte (`c ⊕ v = c`). -/
+theorem a_sombra_fica_e_a_luz_e_atingida_em_transporte {c : ℝ} (hc : 0 < c) :
+    (OJDeTomitaNoVetorDeBell.J OJDeTomitaNoVetorDeBell.Ω = OJDeTomitaNoVetorDeBell.Ω ∧
+      (∀ a : Matrix Bool Bool ℂ,
+        ‖OJDeTomitaNoVetorDeBell.esq aᴴ OJDeTomitaNoVetorDeBell.Ω‖
+          = ‖OJDeTomitaNoVetorDeBell.esq a OJDeTomitaNoVetorDeBell.Ω‖) ∧
+      (∀ a : Matrix Bool Bool ℂ,
+        inner ℂ OJDeTomitaNoVetorDeBell.Ω
+          (OJDeTomitaNoVetorDeBell.esq a OJDeTomitaNoVetorDeBell.Ω)
+          = trace (OAtratorSemEsconderijo.umAbsoluto * a)) ∧
+      comprime c 0 = 0) ∧
+    ((∀ r s : ℝ, somaDeEinstein c (comprime c r) (comprime c s) = comprime c (r + s)) ∧
+      (∀ r s : ℝ, somaDeEinstein c (comprime c r) (comprime c s) < c) ∧
+      (∀ r : ℝ, Tendsto (fun s => somaDeEinstein c (comprime c r) (comprime c s)) atTop (𝓝 c)) ∧
+      ∀ v : ℝ, c + v ≠ 0 → somaDeEinstein c c v = c) :=
+  ⟨⟨OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor, fun a => OJDeTomitaNoVetorDeBell.o_modular_e_trivial a,
+      fun a => OAtratorSemEsconderijo.o_um_absoluto_e_o_par_ligado_visto_de_um_lado a,
+      by simp [comprime]⟩,
+    ⟨o_compressor_leva_a_soma_na_composicao hc.ne',
+      fun r s => (a_luz_e_atingida_em_transporte hc r).1 s,
+      fun r => (a_luz_e_atingida_em_transporte hc r).2,
+      fun _ hv => a_luz_absorve hc.ne' hv⟩⟩
 
 end TGLExt.ALuzEOZeroModular
