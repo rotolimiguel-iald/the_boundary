@@ -259,7 +259,7 @@ theorem ipF_esq (b c : Bool) (p q : Mono →₀ ℂ) :
   · simp [gram_esq, h]
 
 /-- A identificação das combinações finitas com o pré-GNS. -/
-def toPre : (Mono →₀ ℂ) ≃ₗ[ℂ] PreGNS := LinearEquiv.refl ℂ _
+noncomputable def toPre : (Mono →₀ ℂ) ≃ₗ[ℂ] PreGNS := LinearEquiv.refl ℂ _
 
 noncomputable def esqL (b : Bool) : PreGNS →ₗ[ℂ] PreGNS :=
   toPre.toLinearMap ∘ₗ esqF b ∘ₗ toPre.symm.toLinearMap
@@ -515,10 +515,12 @@ theorem estado_do_produto (x y : Mono) :
 /-- ★★★ O VÁCUO É CÍCLICO: os vetores `S_μ S_ν* Ω` geram um subespaço denso. -/
 theorem o_vacuo_e_ciclico :
     Dense (Submodule.span ℂ (Set.range fun m : Mono => opM m vacuo) : Set HGNS) := by
-  have hd : DenseRange emb := Completion.denseRange_coe
+  have hd : DenseRange ((↑) : PreGNS → HGNS) := Completion.denseRange_coe
   refine Dense.mono ?_ hd
   rintro _ ⟨p, rfl⟩
-  rw [SetLike.mem_coe, emb_eq_soma, Finsupp.sum]
+  rw [SetLike.mem_coe]
+  show emb p ∈ _
+  rw [emb_eq_soma, Finsupp.sum]
   exact Submodule.sum_mem _ fun x _ =>
     Submodule.smul_mem _ _ (Submodule.subset_span ⟨x, opM_vacuo x⟩)
 
@@ -577,6 +579,7 @@ theorem opM_mem (m : Mono) : opM m ∈ M := mul_mem (Sw_mem _) (star_mem (Sw_mem
 
 theorem alg_le_M {a : HGNS →L[ℂ] HGNS} (ha : a ∈ algCuntz) : a ∈ M := by
   have ha' : a ∈ Submodule.span ℂ (Set.range opM) := ha
+  clear ha
   induction ha' using Submodule.span_induction with
   | mem x hx =>
     obtain ⟨m, rfl⟩ := hx
