@@ -13,6 +13,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ATorcaoNaLuz.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFaseLocalEALuz.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ABirefringenciaDoVacuo.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARelatividadeGeralNoLimite.lean"
       - ".github/workflows/oficina_v421_haja_luz.yml"
   workflow_dispatch:
 
@@ -29,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [OAtratorSemEsconderijo, OChaoDeHilbert, ATorcaoNaLuz, AFaseLocalEALuz, ABirefringenciaDoVacuo]
+        M: [OAtratorSemEsconderijo, OChaoDeHilbert, ATorcaoNaLuz, AFaseLocalEALuz, ABirefringenciaDoVacuo, ARelatividadeGeralNoLimite]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2

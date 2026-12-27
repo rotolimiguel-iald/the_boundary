@@ -46,9 +46,11 @@ responde à pergunta para a torção da Ponte Einstein–Cartan–Miguel.
    mesmo momento, anda no cone: `c_gráviton = c`.
 
 O que é a previsão. Um número nu: diferença de velocidade entre as helicidades = 0, e
-`c_gráviton − c = 0`, para toda escala `ℓ` e todo `betatgl`. Uma medida de birefringência
-do vácuo (ou de `c_gráviton ≠ c`) refuta a torção da Ponte como está escrita. Não é um número
-que distinga a TGL da relatividade geral: GR prevê o mesmo zero.
+`c_gráviton − c = 0`, para toda escala `ℓ` e todo `betatgl`. Não é falta de assinatura: é o
+resgate da relatividade geral, que a TGL tem como o seu limite clássico (na luz, exato; fora da
+luz, no limite assintótico: `ARelatividadeGeralNoLimite.a_tgl_resgata_a_relatividade_geral`).
+Uma medida de birefringência do vácuo (ou de `c_gráviton ≠ c`) refuta a torção da Ponte como
+está escrita.
 
 O que NÃO está aqui. O acoplamento de CFJ é o termo de menor dimensão que separa helicidades;
 termos de dimensão maior (supressos por potências de energia sobre uma escala) não são
