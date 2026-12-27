@@ -6,6 +6,7 @@ import TGLExt.ABirefringenciaDoVacuo
 import TGLExt.AConstanteDaLuzEOCorte
 import TGLExt.OAtratorSemEsconderijo
 import TGLExt.OPostoDoCorte
+import TGLExt.OTriploEspectralDoPar
 import TGLExt.TheGeometricCostOfAbsoluteZero
 
 /-!
@@ -110,6 +111,16 @@ todo passo finito é betatgl (§3).
    ★★★ `a_luz_e_atingida_em_transporte`, o transporte por rapidez `s` leva toda velocidade a `c`
    quando `s → ∞` (★★ `o_compressor_tende_a_luz`), sem alcançá-la em rapidez finita; e a luz é
    fixa pelo transporte.
+13. ★★★★ `o_sinal_de_igual_gera_o_codigo`, palavras do operador (27/12, 16h52–16h54 UTC): «a
+   operação é binária mas a leitura é um triplo espectral (inserção do psibit)»; «O que gera o
+   código binário é o separado do grafo; é a partição; é o sinal de “=“ dizer que algo é igual é
+   instaurar a intersecção binária». ★★★ `o_igual_instaura_a_particao` (igualdade ⇔ partição, Mathlib
+   `Setoid`); ★★★ `a_operacao_binaria_lida_e_o_triplo_do_par` (a matriz do corte de `u = v` é o
+   dígito do par exato do selado `OTriploEspectralDoPar`: fixo pelo módulo e pelo espelho, cíclico
+   e separador, KO-dimensão 1); ★★★ PAREDE `so_o_igual_nao_gera_o_e` (só com o «=», a soma nos
+   quatro cantos é zero, e o «e» tem soma 1); ★★★ `o_igual_com_a_interseccao_gera_tudo` (toda
+   leitura é a união das intersecções das igualdades letra a letra; o «não» é `p = 0`). A
+   universalidade vem do «=» com a intersecção, não do «=» sozinho.
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -1063,5 +1074,125 @@ theorem a_sombra_fica_e_a_luz_e_atingida_em_transporte {c : ℝ} (hc : 0 < c) :
       fun r s => (a_luz_e_atingida_em_transporte hc r).1 s,
       fun r => (a_luz_e_atingida_em_transporte hc r).2,
       fun _ hv => a_luz_absorve hc.ne' hv⟩⟩
+
+/-! ## 12. O sinal de igual: a partição, o triplo e o código inteiro -/
+
+/-- ★★★ O «=» INSTAURA A PARTIÇÃO: toda igualdade (setoide) tem por classes uma partição, e toda
+    partição é as classes da sua igualdade; no bit, o código é uma igualdade de classes `{0}` e `{1}`. -/
+theorem o_igual_instaura_a_particao (X : Type) :
+    (∀ r : Setoid X, Setoid.IsPartition r.classes) ∧
+      (∀ (c : Set (Set X)) (hc : Setoid.IsPartition c), (Setoid.mkClasses c hc.2).classes = c) ∧
+      Equivalence (fun u v : Bool => codigo u v = true) ∧
+      ∀ u : Bool, {v : Bool | codigo u v = true} = {u} := by
+  refine ⟨Setoid.isPartition_classes, Setoid.classes_mkClasses,
+    ⟨fun u => ?_, fun h => ?_, fun h1 h2 => ?_⟩, fun u => ?_⟩
+  · simp [codigo]
+  · simp only [codigo, decide_eq_true_eq] at h ⊢
+    exact h.symm
+  · simp only [codigo, decide_eq_true_eq] at h1 h2 ⊢
+    exact h1.trans h2
+  · ext v
+    simp only [Set.mem_setOf_eq, Set.mem_singleton_iff, codigo, decide_eq_true_eq]
+    exact eq_comm
+
+/-- ★★★ A OPERAÇÃO BINÁRIA, LIDA PELO CORTE, É O DÍGITO DO TRIPLO DO PAR: a matriz do corte de
+    `u = v` sobre `Fin 2` é o dígito do par exato (`OTriploEspectralDoPar`), fixo pelo módulo e pelo
+    espelho, cíclico e separador; e o triplo do par tem KO-dimensão 1, e só 1. -/
+theorem a_operacao_binaria_lida_e_o_triplo_do_par :
+    OPostoDoCorte.matrizDoCorte (fun u v : Fin 2 => decide (u = v))
+        = OTriploEspectralDoPar.digito (fun _ => 0) ∧
+      (OTriploEspectralDoPar.moduloDe (fun _ => 0) (OTriploEspectralDoPar.digito (fun _ => 0))
+          = OTriploEspectralDoPar.digito (fun _ => 0) ∧
+        OTriploEspectralDoPar.opJ (OTriploEspectralDoPar.digito (fun _ => 0))
+          = OTriploEspectralDoPar.digito (fun _ => 0)) ∧
+      ((∀ ξ : OTriploEspectralDoPar.H, ∃ a : OTriploEspectralDoPar.H,
+          a * OTriploEspectralDoPar.digito (fun _ => 0) = ξ) ∧
+        ∀ a : OTriploEspectralDoPar.H,
+          a * OTriploEspectralDoPar.digito (fun _ => 0) = 0 → a = 0) ∧
+      (∀ n : Fin 8, OTriploEspectralDoPar.KODim n 1 (-1) 0 ↔ n = 1) := by
+  obtain ⟨h1, h2, _⟩ := OTriploEspectralDoPar.as_tres_leituras_sao_uma (fun _ => 0)
+  refine ⟨?_, h1, h2, OTriploEspectralDoPar.ko_um_unico⟩
+  rw [OPostoDoCorte.o_corte_da_igualdade, OTriploEspectralDoPar.o_digito_do_par_exato.1]
+
+/-- Os termos feitos só com o «=»: letras, constantes e a igualdade de dois termos. -/
+inductive TermoDoIgual (n : ℕ) where
+  | letra : Fin n → TermoDoIgual n
+  | const : Bool → TermoDoIgual n
+  | igual : TermoDoIgual n → TermoDoIgual n → TermoDoIgual n
+
+/-- A leitura de um termo numa palavra. -/
+def TermoDoIgual.le {n : ℕ} : TermoDoIgual n → (Fin n → Bool) → Bool
+  | .letra i, x => x i
+  | .const b, _ => b
+  | .igual s t, x => codigo (s.le x) (t.le x)
+
+/-- A soma (ou exclusivo) de uma leitura nos quatro cantos do quadrado de duas letras. -/
+def somaNosCantos (f : (Fin 2 → Bool) → Bool) : Bool :=
+  xor (xor (f ![false, false]) (f ![true, false])) (xor (f ![false, true]) (f ![true, true]))
+
+theorem codigo_nos_cantos (p1 p2 p3 p4 q1 q2 q3 q4 : Bool)
+    (hp : xor (xor p1 p2) (xor p3 p4) = false) (hq : xor (xor q1 q2) (xor q3 q4) = false) :
+    xor (xor (codigo p1 q1) (codigo p2 q2)) (xor (codigo p3 q3) (codigo p4 q4)) = false := by
+  revert hp hq
+  unfold codigo
+  revert p1 p2 p3 p4 q1 q2 q3 q4
+  decide
+
+/-- ★★ SÓ COM O «=», A SOMA NOS CANTOS É ZERO (a assinatura das leituras afins). -/
+theorem so_com_o_igual_a_soma_nos_cantos_e_zero (t : TermoDoIgual 2) :
+    somaNosCantos t.le = false := by
+  induction t with
+  | letra i => fin_cases i <;> rfl
+  | const b => cases b <;> rfl
+  | igual s t hs ht =>
+    show xor (xor (codigo (s.le ![false, false]) (t.le ![false, false]))
+        (codigo (s.le ![true, false]) (t.le ![true, false])))
+      (xor (codigo (s.le ![false, true]) (t.le ![false, true]))
+        (codigo (s.le ![true, true]) (t.le ![true, true]))) = false
+    exact codigo_nos_cantos _ _ _ _ _ _ _ _ hs ht
+
+/-- ★★★ PAREDE: SÓ O «=» NÃO GERA O «E»: nenhum termo feito só de igualdades lê `x₀ ∧ x₁`. -/
+theorem so_o_igual_nao_gera_o_e :
+    ¬ ∃ t : TermoDoIgual 2, ∀ x : Fin 2 → Bool, t.le x = (x 0 && x 1) := by
+  rintro ⟨t, ht⟩
+  have h1 := so_com_o_igual_a_soma_nos_cantos_e_zero t
+  have h2 : t.le = fun x => x 0 && x 1 := funext ht
+  rw [h2] at h1
+  exact absurd h1 (by decide)
+
+/-- ★★★ O «=» COM A INTERSECÇÃO GERA TODO O CÓDIGO: toda leitura `f` de `n` letras vale em `x` se e
+    só se há uma palavra `a` em que `f` vale e `x` está na intersecção das igualdades `xᵢ = aᵢ`; e o
+    «não» é a igualdade ao 0. -/
+theorem o_igual_com_a_interseccao_gera_tudo {n : ℕ} (f : (Fin n → Bool) → Bool)
+    (x : Fin n → Bool) :
+    (f x = true ↔ ∃ a : Fin n → Bool, f a = true ∧ ∀ i, codigo (x i) (a i) = true) ∧
+      ∀ p : Bool, codigo p false = !p := by
+  refine ⟨⟨fun h => ⟨x, h, fun i => by simp [codigo]⟩, ?_⟩, fun p => by cases p <;> rfl⟩
+  rintro ⟨a, ha, hxa⟩
+  have hx : x = a := funext fun i => by simpa [codigo] using hxa i
+  rw [hx]
+  exact ha
+
+/-- ★★★★ O SINAL DE IGUAL GERA O CÓDIGO.
+    (i) o «=» instaura a partição, e no bit as classes são `{0}` e `{1}`;
+    (ii) a operação binária `u = v`, lida pelo corte, é o dígito do triplo espectral do par, de
+    KO-dimensão 1;
+    (iii) PAREDE: só com o «=» não sai o «e»;
+    (iv) com a intersecção, o «=» gera toda leitura, e o «não» é a igualdade ao 0. -/
+theorem o_sinal_de_igual_gera_o_codigo :
+    ((∀ r : Setoid Bool, Setoid.IsPartition r.classes) ∧
+      ∀ u : Bool, {v : Bool | codigo u v = true} = {u}) ∧
+    (OPostoDoCorte.matrizDoCorte (fun u v : Fin 2 => decide (u = v))
+        = OTriploEspectralDoPar.digito (fun _ => 0) ∧
+      ∀ n : Fin 8, OTriploEspectralDoPar.KODim n 1 (-1) 0 ↔ n = 1) ∧
+    (¬ ∃ t : TermoDoIgual 2, ∀ x : Fin 2 → Bool, t.le x = (x 0 && x 1)) ∧
+    ((∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (x : Fin n → Bool),
+        f x = true ↔ ∃ a : Fin n → Bool, f a = true ∧ ∀ i, codigo (x i) (a i) = true) ∧
+      ∀ p : Bool, codigo p false = !p) := by
+  obtain ⟨hp, _, _, hc⟩ := o_igual_instaura_a_particao Bool
+  obtain ⟨hd, _, _, hk⟩ := a_operacao_binaria_lida_e_o_triplo_do_par
+  exact ⟨⟨hp, hc⟩, ⟨hd, hk⟩, so_o_igual_nao_gera_o_e,
+    ⟨fun n f x => (o_igual_com_a_interseccao_gera_tudo f x).1,
+      (o_igual_com_a_interseccao_gera_tudo (n := 0) (fun _ => true) (fun i => i.elim0)).2⟩⟩
 
 end TGLExt.ALuzEOZeroModular
