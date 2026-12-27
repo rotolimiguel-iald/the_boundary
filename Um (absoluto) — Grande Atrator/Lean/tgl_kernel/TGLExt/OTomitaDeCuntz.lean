@@ -46,8 +46,10 @@ set_option linter.unusedSectionVars false
 
 namespace TGLExt.OTomitaDeCuntz
 
-open TGLExt.OTipoIIIDeCuntz TGLExt.OEstadoKMSDeCuntz TGLExt.OFechoDeVonNeumann
-open TGLExt.OGNSDeCuntz TGLExt.OFatorDeCuntz TGLExt.OCalculoDoCalibre
+open TGLExt.OTipoIIIDeCuntz TGLExt.OFechoDeVonNeumann
+open TGLExt.OEstadoKMSDeCuntz hiding diag
+open TGLExt.OGNSDeCuntz hiding P
+open TGLExt.OFatorDeCuntz TGLExt.OCalculoDoCalibre
 open TGLExt.OVacuoSeparadorDeCuntz TGLExt.OConjugacaoModularDeCuntz
 open scoped InnerProductSpace ComplexOrder
 open UniformSpace
@@ -210,7 +212,7 @@ theorem Delta_meia_positiva (η : HGNS) : 0 ≤ ⟪T η, B η⟫_ℂ := by
   rw [e]
   show 0 ≤ ⟪η, diag g (diag g η)⟫_ℂ
   rw [← hgs]
-  exact inner_self_nonneg
+  exact RCLike.nonneg_iff.mpr ⟨inner_self_nonneg, inner_self_im _⟩
 
 /-! ## 3. O fecho do operador de Tomita é `J Δ^{1/2}` -/
 
@@ -228,10 +230,11 @@ theorem tomita_alg {x : HGNS →L[ℂ] HGNS} (hx : x ∈ algCuntz) :
     · rw [star_opM, opM_vacuo, map_smul, B_vec, smul_smul, J_smul, J_vec, smul_smul]
       have e : starRingEnd ℂ (((tR (lag m) : ℝ) : ℂ)⁻¹ * ((bR (lag m) : ℝ) : ℂ)) *
           ((peso m : ℝ) : ℂ) = 1 := by
-        rw [map_mul, map_inv₀, Complex.conj_ofReal, Complex.conj_ofReal, bR,
-          Complex.ofReal_mul, ← mul_assoc, mul_comm _ ((dR (lag m) : ℝ) : ℂ), mul_assoc,
-          inv_mul_cancel₀ (Complex.ofReal_ne_zero.mpr (tR_pos _).ne'), mul_one,
-          ← Complex.ofReal_mul, mul_comm, peso_dR, Complex.ofReal_one]
+        have hi := inv_mul_cancel₀ (Complex.ofReal_ne_zero.mpr (tR_pos (lag m)).ne')
+        have hp : ((peso m : ℝ) : ℂ) * ((dR (lag m) : ℝ) : ℂ) = 1 := by
+          rw [← Complex.ofReal_mul, peso_dR, Complex.ofReal_one]
+        rw [map_mul, map_inv₀, Complex.conj_ofReal, Complex.conj_ofReal, bR, Complex.ofReal_mul]
+        linear_combination (((dR (lag m) : ℝ) : ℂ) * ((peso m : ℝ) : ℂ)) * hi + hp
       rw [e, one_smul]
       rfl
   | zero => exact ⟨0, by simp, by simp⟩
@@ -270,9 +273,9 @@ theorem grafoJDelta_fechado : IsClosed grafoJDelta := by
     (T.continuous.comp continuous_fst).add (B.continuous.comp (J.continuous.comp continuous_snd))
   exact phi_continua.comp hψ
 
-theorem emb_denso : Dense (Set.range emb) := by
-  have hd : DenseRange ((↑) : PreGNS → HGNS) := Completion.denseRange_coe
-  exact Dense.mono (fun _ ⟨p, hp⟩ => ⟨p, hp⟩) hd
+theorem emb_denso : Dense (Set.range emb) := fun u =>
+  denso (fun u => u ∈ closure (Set.range emb)) isClosed_closure
+    (fun p => subset_closure ⟨p, rfl⟩) u
 
 /-- A imagem de uma combinação finita está no gráfico de Tomita. -/
 theorem grafo_emb (q : Mono →₀ ℂ) :
@@ -295,12 +298,11 @@ theorem grafo_emb (q : Mono →₀ ℂ) :
     rw [ev, map_smul, T_vec, map_smul, B_vec, smul_smul, smul_smul, J_smul, J_vec, smul_smul,
       star_smul, smul_apply, smul_apply, opM_vacuo, star_opM, opM_vacuo]
     congr 2
-    rw [map_mul, map_mul, Complex.conj_ofReal, bR, Complex.ofReal_mul, Complex.star_def,
-      map_mul, Complex.conj_ofReal]
-    have hp := peso_dR m
-    have : ((peso m : ℝ) : ℂ) * ((dR (lag m) : ℝ) : ℂ) = 1 := by
-      rw [← Complex.ofReal_mul, hp, Complex.ofReal_one]
-    linear_combination (starRingEnd ℂ a * ((tR (lag m) : ℝ) : ℂ)) * this
+    have hp : ((peso m : ℝ) : ℂ) * ((dR (lag m) : ℝ) : ℂ) = 1 := by
+      rw [← Complex.ofReal_mul, peso_dR, Complex.ofReal_one]
+    rw [Complex.star_def, map_mul, map_mul, Complex.conj_ofReal, Complex.conj_ofReal, bR,
+      Complex.ofReal_mul]
+    linear_combination (starRingEnd ℂ a * ((tR (lag m) : ℝ) : ℂ)) * hp
 
 /-- ★★★★ O FECHO DO OPERADOR DE TOMITA É `J Δ^{1/2}`: o fecho do gráfico de `xΩ ↦ x*Ω`
     (`x` na ⋆-álgebra de Cuntz) é o gráfico de `J Δ^{1/2}`. -/
@@ -310,7 +312,7 @@ theorem o_fecho_do_operador_de_tomita :
   · apply closure_minimal _ grafoJDelta_fechado
     rintro _ ⟨x, hx, rfl⟩
     obtain ⟨η, h1, h2⟩ := tomita_alg hx
-    exact ⟨η, by rw [h1, h2]⟩
+    exact ⟨η, Prod.ext h1 h2⟩
   · rintro _ ⟨η, rfl⟩
     have hη : η ∈ closure (Set.range emb) := by
       rw [emb_denso.closure_eq]
@@ -417,7 +419,7 @@ theorem o_operador_de_tomita_de_M :
   · apply closure_minimal _ grafoJDelta_fechado
     rintro _ ⟨x, hx, rfl⟩
     obtain ⟨η, h1, h2⟩ := tomita_M hx
-    exact ⟨η, by rw [h1, h2]⟩
+    exact ⟨η, Prod.ext h1 h2⟩
   · rw [← o_fecho_do_operador_de_tomita]
     apply closure_mono
     rintro _ ⟨x, hx, rfl⟩
@@ -619,7 +621,7 @@ theorem potDois_ne (k : ℤ) : potDois k ≠ 0 :=
 theorem espectro_sem_zero : espectroModular \ {0} = Set.range potDois := by
   rw [o_espectro_modular_de_cuntz]
   ext z
-  simp only [Set.mem_diff, Set.mem_union, Set.mem_singleton_iff, Set.mem_range]
+  simp only [Set.mem_sdiff, Set.mem_union, Set.mem_singleton_iff, Set.mem_range]
   constructor
   · rintro ⟨h | h, hz⟩
     · exact absurd h hz
