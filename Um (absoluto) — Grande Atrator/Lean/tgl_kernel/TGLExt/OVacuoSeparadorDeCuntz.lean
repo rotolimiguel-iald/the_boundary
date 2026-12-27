@@ -1,3 +1,4 @@
+import Mathlib.Tactic.NoncommRing
 import TGLExt.OFatorDeCuntz
 
 /-!
@@ -143,7 +144,7 @@ theorem comuta_conjugado {V W g z : HGNS →L[ℂ] HGNS} {c : ℂ} (hVW : V * W 
   calc g * (W * z * V) = (W * V) * g * (W * V) * (W * z * V) := by
         rw [hWV, one_mul, mul_one]
     _ = W * (V * g * W) * (V * W) * z * V := by noncomm_ring
-    _ = W * (c • g) * z * V := by rw [hVW, mul_one]
+    _ = W * (c • g) * z * V := by rw [hg, hVW, mul_one]
     _ = c • (W * (g * z) * V) := by
         rw [mul_smul_comm, smul_mul_assoc, smul_mul_assoc, mul_assoc W g z]
     _ = c • (W * (z * g) * V) := by rw [hz]
@@ -186,9 +187,8 @@ theorem o_calibre_preserva_M (t : ℝ) {X : HGNS →L[ℂ] HGNS} (hX : X ∈ M) 
   have hc := hX _ (conj_comutante t hy)
   calc y * (U t * X * U (-t)) = (U t * U (-t)) * y * (U t * X * U (-t)) := by
         rw [U_inv, one_mul]
-    _ = U t * (U (-t) * y * U t) * X * U (-t) := by noncomm_ring
-    _ = U t * X * (U (-t) * y * U t) * U (-t) := by
-        rw [mul_assoc (U t) (U (-t) * y * U t) X, hc, ← mul_assoc]
+    _ = U t * ((U (-t) * y * U t) * X) * U (-t) := by noncomm_ring
+    _ = U t * (X * (U (-t) * y * U t)) * U (-t) := by rw [hc]
     _ = (U t * X * U (-t)) * y * (U t * U (-t)) := by noncomm_ring
     _ = (U t * X * U (-t)) * y := by rw [U_inv, mul_one]
 

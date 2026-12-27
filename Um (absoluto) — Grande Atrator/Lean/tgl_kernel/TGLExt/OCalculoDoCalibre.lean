@@ -1,3 +1,4 @@
+import Mathlib.Analysis.Normed.Algebra.Spectrum
 import TGLExt.OFatorDeCuntz
 
 /-!
@@ -147,6 +148,7 @@ noncomputable def diagC (f : ℤ → ℂ) (h : Limitada f) : PreGNS →L[ℂ] Pr
     (norma_diagL f _ (limitada_cota h).choose_spec.2 (limitada_cota h).choose_spec.1)
 
 /-- ★ `f(N)`, para `f` limitada (e `0` se `f` não é limitada). -/
+open scoped Classical in
 noncomputable def diag (f : ℤ → ℂ) : HGNS →L[ℂ] HGNS :=
   if h : Limitada f then (diagC f h).completion else 0
 
@@ -240,7 +242,7 @@ noncomputable def calF (t : ℝ) (k : ℤ) : ℂ :=
   Complex.exp (((t * (k : ℝ) * Real.log 2 : ℝ) : ℂ) * Complex.I)
 
 theorem limitada_calF (t : ℝ) : Limitada (calF t) :=
-  ⟨1, fun k => le_of_eq (Complex.norm_exp_ofReal_mul_I _)⟩
+  ⟨1, fun _ => le_of_eq (Complex.norm_exp_ofReal_mul_I _)⟩
 
 /-- ★★★ O CALIBRE É `2^{itN}`. -/
 theorem U_eq_diag (t : ℝ) : U t = diag (calF t) :=
@@ -304,7 +306,7 @@ theorem ext_componentes {u u' : HGNS} (h : ∀ k, P k u = P k u') : u = u' := by
 theorem P_diag (k : ℤ) {f : ℤ → ℂ} (hf : Limitada f) : P k * diag f = f k • P k :=
   ext_vec fun m => by
     show P k (diag f (vec m)) = f k • P k (vec m)
-    rw [diag_vec hf, map_smul, P_vec, P_vec]
+    rw [diag_vec hf, map_smul, P_vec]
     split_ifs with h
     · rw [h]
     · simp
@@ -351,7 +353,7 @@ theorem o_espectro_de_f_de_N {f : ℤ → ℂ} (hf : Limitada f) :
   · intro c hc
     by_contra hcl
     rw [Metric.mem_closure_iff] at hcl
-    push_neg at hcl
+    push Not at hcl
     obtain ⟨ε, hε, hδ⟩ := hcl
     have hd : ∀ k, ε ≤ ‖c - f k‖ := fun k => by
       rw [← dist_eq_norm]
