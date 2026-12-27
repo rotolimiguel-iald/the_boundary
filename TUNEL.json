@@ -22,7 +22,7 @@
   "versao_da_pedra": "v371"
  },
  "regra": "NOT_FALSIFIED nunca e CONFIRMED. Fechar a arquitetura matematica interna nao e gravidade quantica confirmada. beta_TGL = alpha*sqrt(e) e CONSTANTE, nunca literal no codigo: e computada em runtime.",
- "n_arquivos": 6120,
+ "n_arquivos": 6662,
  "aliases_ausentes": [],
  "aliases": {
   "um.py": {
@@ -3820,6 +3820,3800 @@
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_11.md",
    "bytes": 37321,
    "sha256_16": "aa2c0856beebdd96",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_01.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_01.md",
+   "bytes": 78942,
+   "sha256_16": "25dc1c74dfd1ab3f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_02.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_02.md",
+   "bytes": 79115,
+   "sha256_16": "6934737c37c740eb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_03.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_03.md",
+   "bytes": 79084,
+   "sha256_16": "306b407efc1e51b7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_04.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_04.md",
+   "bytes": 79123,
+   "sha256_16": "51137f54c84a0b62",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_05.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_05.md",
+   "bytes": 79125,
+   "sha256_16": "8aa9018b3fc40ecc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_06.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_06.md",
+   "bytes": 79149,
+   "sha256_16": "d21bfb36ae37a2a2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_07.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_07.md",
+   "bytes": 79083,
+   "sha256_16": "62a4f26eb81f77d9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_08.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_08.md",
+   "bytes": 79035,
+   "sha256_16": "fd7324c2fbc3e77d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_09.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_09.md",
+   "bytes": 79143,
+   "sha256_16": "231ce911cc49ab85",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_10.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_10.md",
+   "bytes": 79143,
+   "sha256_16": "ff0667e1dbf53a78",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_11.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_11.md",
+   "bytes": 79138,
+   "sha256_16": "15864d593d3e48c0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_12.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_12.md",
+   "bytes": 79151,
+   "sha256_16": "2e7f2e02a4a45b88",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_13.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_13.md",
+   "bytes": 79155,
+   "sha256_16": "194454b094596e76",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_14.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_14.md",
+   "bytes": 79096,
+   "sha256_16": "9d6de9a8593c3535",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_15.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_15.md",
+   "bytes": 79121,
+   "sha256_16": "33c17f250de6e207",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_16.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_16.md",
+   "bytes": 79119,
+   "sha256_16": "ad95775772017082",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_17.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_17.md",
+   "bytes": 79045,
+   "sha256_16": "60f83ae9d89900f1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_18.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_18.md",
+   "bytes": 79149,
+   "sha256_16": "94217169048f7baa",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_19.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_19.md",
+   "bytes": 79049,
+   "sha256_16": "9887e9dfc29e0be2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_20.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_20.md",
+   "bytes": 79127,
+   "sha256_16": "1b316f1663ba7686",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_21.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_21.md",
+   "bytes": 79166,
+   "sha256_16": "6da4fa916b0ea41c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_22.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_22.md",
+   "bytes": 79134,
+   "sha256_16": "f5dca90df8d01d9a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_23.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_23.md",
+   "bytes": 79139,
+   "sha256_16": "3c423082be5c4728",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_24.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_24.md",
+   "bytes": 79139,
+   "sha256_16": "3294128a2425b743",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/BANCADA_EMBUTIDA_25.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_25.md",
+   "bytes": 27480,
+   "sha256_16": "6d4249ab4cec3755",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_01.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_01.md",
+   "bytes": 78841,
+   "sha256_16": "5be9d77d242fad3d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_02.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_02.md",
+   "bytes": 78843,
+   "sha256_16": "3aa37331367fb7bf",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_03.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_03.md",
+   "bytes": 78757,
+   "sha256_16": "e536fa61a54a913d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_04.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_04.md",
+   "bytes": 78751,
+   "sha256_16": "8b68c428b78ac732",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_05.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_05.md",
+   "bytes": 78712,
+   "sha256_16": "f66c1b6ca333b128",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_06.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_06.md",
+   "bytes": 78617,
+   "sha256_16": "82b5d25c849063bd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_07.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_07.md",
+   "bytes": 78915,
+   "sha256_16": "321735a8f21c848b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_08.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_08.md",
+   "bytes": 78619,
+   "sha256_16": "0535f8405aff991e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_09.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_09.md",
+   "bytes": 78909,
+   "sha256_16": "4c97685604641535",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_10.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_10.md",
+   "bytes": 78819,
+   "sha256_16": "0c122d622911712a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_11.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_11.md",
+   "bytes": 78919,
+   "sha256_16": "b101faa2edbe2dfc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_12.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_12.md",
+   "bytes": 78899,
+   "sha256_16": "a2d1e4c00a59254a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_13.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_13.md",
+   "bytes": 78956,
+   "sha256_16": "a508ce535f8e0b97",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_14.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_14.md",
+   "bytes": 78999,
+   "sha256_16": "c999ce93831cff09",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_15.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_15.md",
+   "bytes": 78819,
+   "sha256_16": "55e95b4fb017354f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_16.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_16.md",
+   "bytes": 78958,
+   "sha256_16": "c238fa282954ea63",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/EMBUTIDOS_17.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_17.md",
+   "bytes": 58148,
+   "sha256_16": "df06a85e57b0c4dc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/INDICE.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md",
+   "bytes": 79826,
+   "sha256_16": "60beb81d6c7395a0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/LEITURA_UM_PY.json",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/LEITURA_UM_PY.json",
+   "bytes": 2018394,
+   "sha256_16": "b72f145c14ec0003",
+   "papel": "resultado selado"
+  },
+  {
+   "path": "LEITURA/um_py/SIMBOLOS_01.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md",
+   "bytes": 78503,
+   "sha256_16": "7703a7a7f3666334",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/SIMBOLOS_02.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_02.md",
+   "bytes": 78687,
+   "sha256_16": "e078b3c005c9c064",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/SIMBOLOS_03.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_03.md",
+   "bytes": 60663,
+   "sha256_16": "9fefcfb4e1913702",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l256726_verifica_torcao_tracial.py.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l256726_verifica_torcao_tracial.py.txt",
+   "bytes": 7394,
+   "sha256_16": "0580b1f7099b70fa",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l256727_verifica_fluido_e_flrw.py.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l256727_verifica_fluido_e_flrw.py.txt",
+   "bytes": 6469,
+   "sha256_16": "b99851016a9f3740",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257163_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257163_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+   "bytes": 5470,
+   "sha256_16": "d1eee20bed2e9721",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257164_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257164_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+   "bytes": 7707,
+   "sha256_16": "c7d1c715449c3d96",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257166_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257166_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+   "bytes": 6639,
+   "sha256_16": "abc8941a0eb28246",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257167_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257167_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+   "bytes": 3595,
+   "sha256_16": "6eaa82acf776e72d",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257168_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257168_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+   "bytes": 4136,
+   "sha256_16": "503ea5a65f81a52b",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257169_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257169_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+   "bytes": 6645,
+   "sha256_16": "2feb17a0a672d379",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257217_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257217_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+   "bytes": 5453,
+   "sha256_16": "f4f85d8503524879",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257218_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257218_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+   "bytes": 3611,
+   "sha256_16": "b68840d133725085",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/embutidos/l257220_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l257220_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+   "bytes": 3470,
+   "sha256_16": "ed5caf57727a4b19",
+   "papel": "dados"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0001.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0001.md",
+   "bytes": 81921,
+   "sha256_16": "6df6b750089d4389",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0002.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0002.md",
+   "bytes": 82118,
+   "sha256_16": "9814351bac5882e9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0003.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0003.md",
+   "bytes": 82115,
+   "sha256_16": "adae7b0c4ab66a68",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0004.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0004.md",
+   "bytes": 81969,
+   "sha256_16": "1e53080a28e71089",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0005.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0005.md",
+   "bytes": 82135,
+   "sha256_16": "554a4b0be8b5d022",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0006.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0006.md",
+   "bytes": 81980,
+   "sha256_16": "526108942c4097e4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0007.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0007.md",
+   "bytes": 82134,
+   "sha256_16": "6c317f8f8869893a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0008.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0008.md",
+   "bytes": 82052,
+   "sha256_16": "cff4ac67f865b45a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0009.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0009.md",
+   "bytes": 81766,
+   "sha256_16": "f004ed0f5be404f5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0010.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0010.md",
+   "bytes": 81744,
+   "sha256_16": "5a5c0ed0ba0a9d7d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0011.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0011.md",
+   "bytes": 81708,
+   "sha256_16": "439076cfd33a3eb7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0012.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0012.md",
+   "bytes": 81747,
+   "sha256_16": "d96b102fb84c3ec5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0013.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0013.md",
+   "bytes": 81762,
+   "sha256_16": "d568c778f0ab35d2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0014.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0014.md",
+   "bytes": 81733,
+   "sha256_16": "e4d5115ffe54dcee",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0015.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0015.md",
+   "bytes": 81759,
+   "sha256_16": "4b92bfe71c61cc49",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0016.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0016.md",
+   "bytes": 81761,
+   "sha256_16": "374a67974a8f46c3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0017.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0017.md",
+   "bytes": 81738,
+   "sha256_16": "56ce4d97f2d913b8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0018.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0018.md",
+   "bytes": 81715,
+   "sha256_16": "ce4bc944f18295e5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0019.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0019.md",
+   "bytes": 81751,
+   "sha256_16": "c6004ce062ec23bb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0020.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0020.md",
+   "bytes": 81702,
+   "sha256_16": "659e40d63ec593e2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0021.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0021.md",
+   "bytes": 81770,
+   "sha256_16": "bf28e4f4d4b6171f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0022.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0022.md",
+   "bytes": 81744,
+   "sha256_16": "f75302bfe610c6e2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0023.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0023.md",
+   "bytes": 81690,
+   "sha256_16": "1bd45aac5692c0c6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0024.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0024.md",
+   "bytes": 81732,
+   "sha256_16": "ad2e01b71c56c6e2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0025.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0025.md",
+   "bytes": 81730,
+   "sha256_16": "506c43a608167e0f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0026.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0026.md",
+   "bytes": 81674,
+   "sha256_16": "3b08ef8647486d3e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0027.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0027.md",
+   "bytes": 81759,
+   "sha256_16": "c42412ad72418417",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0028.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0028.md",
+   "bytes": 81761,
+   "sha256_16": "095e77d0ece16e00",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0029.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0029.md",
+   "bytes": 81680,
+   "sha256_16": "4fc1bbd87c583b45",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0030.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0030.md",
+   "bytes": 81719,
+   "sha256_16": "9db4de002784c7f6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0031.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0031.md",
+   "bytes": 81752,
+   "sha256_16": "ab6e9bdb8a5e8e03",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0032.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0032.md",
+   "bytes": 81728,
+   "sha256_16": "db50fc3579ad6732",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0033.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0033.md",
+   "bytes": 81741,
+   "sha256_16": "c17fdc23bc5528d8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0034.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0034.md",
+   "bytes": 81692,
+   "sha256_16": "5af503f3185c2930",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0035.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0035.md",
+   "bytes": 81700,
+   "sha256_16": "909af50adbca0648",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0036.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0036.md",
+   "bytes": 81764,
+   "sha256_16": "99fc04b60112adc3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0037.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0037.md",
+   "bytes": 81731,
+   "sha256_16": "8441a04d0f0cae45",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0038.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0038.md",
+   "bytes": 81683,
+   "sha256_16": "9277de11d749b60e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0039.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0039.md",
+   "bytes": 81756,
+   "sha256_16": "4ee92f7c81bab789",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0040.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0040.md",
+   "bytes": 81687,
+   "sha256_16": "b4613d59f172498b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0041.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0041.md",
+   "bytes": 81739,
+   "sha256_16": "443c0e5ea56d2abe",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0042.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0042.md",
+   "bytes": 81763,
+   "sha256_16": "2419f3e3e1c4ee9b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0043.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0043.md",
+   "bytes": 81743,
+   "sha256_16": "5f86b9e269de1055",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0044.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0044.md",
+   "bytes": 81701,
+   "sha256_16": "c49cc6e429f117d4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0045.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0045.md",
+   "bytes": 81752,
+   "sha256_16": "8cf9bbc4826ffe09",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0046.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0046.md",
+   "bytes": 81708,
+   "sha256_16": "344961f6e47e0253",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0047.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0047.md",
+   "bytes": 81750,
+   "sha256_16": "9f9a5d6b23d18aea",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0048.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0048.md",
+   "bytes": 81765,
+   "sha256_16": "0701b22750ce1aec",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0049.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0049.md",
+   "bytes": 81746,
+   "sha256_16": "77c38b9423bb97e6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0050.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0050.md",
+   "bytes": 81723,
+   "sha256_16": "a369eeb416c93cf6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0051.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0051.md",
+   "bytes": 81700,
+   "sha256_16": "686df3341ca266a9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0052.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0052.md",
+   "bytes": 81738,
+   "sha256_16": "39233016a146f108",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0053.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0053.md",
+   "bytes": 81745,
+   "sha256_16": "5ccbef06cddf5ba1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0054.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0054.md",
+   "bytes": 81707,
+   "sha256_16": "181a259b12bb9ac4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0055.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0055.md",
+   "bytes": 81735,
+   "sha256_16": "8204f92d314727e0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0056.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0056.md",
+   "bytes": 81765,
+   "sha256_16": "c1ac76c2ded81dde",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0057.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0057.md",
+   "bytes": 81767,
+   "sha256_16": "f90e4538c888aca8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0058.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0058.md",
+   "bytes": 81743,
+   "sha256_16": "39c193f08e6698f0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0059.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0059.md",
+   "bytes": 81759,
+   "sha256_16": "93f4548942821f18",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0060.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0060.md",
+   "bytes": 81744,
+   "sha256_16": "6b963668c2198c9a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0061.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0061.md",
+   "bytes": 81718,
+   "sha256_16": "6b56cf804311dc51",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0062.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0062.md",
+   "bytes": 81739,
+   "sha256_16": "f346358a960846e8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0063.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0063.md",
+   "bytes": 81724,
+   "sha256_16": "981ed8d909c37279",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0064.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0064.md",
+   "bytes": 81732,
+   "sha256_16": "d351254c655f776a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0065.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0065.md",
+   "bytes": 81737,
+   "sha256_16": "fb54980c17332fa9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0066.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0066.md",
+   "bytes": 81771,
+   "sha256_16": "1dac793b37b8fe6c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0067.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0067.md",
+   "bytes": 81756,
+   "sha256_16": "f9f1d7c998b4c94e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0068.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0068.md",
+   "bytes": 81769,
+   "sha256_16": "7fab1e9ee6d9a45e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0069.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0069.md",
+   "bytes": 81744,
+   "sha256_16": "ba020852a4e29005",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0070.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0070.md",
+   "bytes": 81724,
+   "sha256_16": "e5fcb1b1199312ea",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0071.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0071.md",
+   "bytes": 81698,
+   "sha256_16": "26999d99f7c6208b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0072.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0072.md",
+   "bytes": 81763,
+   "sha256_16": "5e755624784edf26",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0073.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0073.md",
+   "bytes": 81766,
+   "sha256_16": "602b9d9ed24a4f8c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0074.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0074.md",
+   "bytes": 81711,
+   "sha256_16": "c64beb62c9567c7c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0075.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0075.md",
+   "bytes": 81738,
+   "sha256_16": "0157c2b1ee771116",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0076.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0076.md",
+   "bytes": 81709,
+   "sha256_16": "2c9920b97cbc6efb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0077.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0077.md",
+   "bytes": 81686,
+   "sha256_16": "be0fea9614370f1d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0078.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0078.md",
+   "bytes": 81692,
+   "sha256_16": "02ccd3f009846a2d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0079.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0079.md",
+   "bytes": 81751,
+   "sha256_16": "c78be9d679857ff0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0080.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0080.md",
+   "bytes": 81720,
+   "sha256_16": "e2b7e20d5a436eba",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0081.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0081.md",
+   "bytes": 81690,
+   "sha256_16": "353815560fe570bc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0082.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0082.md",
+   "bytes": 81743,
+   "sha256_16": "9f3bae1bcba34a87",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0083.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0083.md",
+   "bytes": 81733,
+   "sha256_16": "128fd246553e30c7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0084.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0084.md",
+   "bytes": 81692,
+   "sha256_16": "21a7cd866cdd245c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0085.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0085.md",
+   "bytes": 81742,
+   "sha256_16": "9ecf01a901300650",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0086.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0086.md",
+   "bytes": 81743,
+   "sha256_16": "1e5c880fd2988376",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0087.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0087.md",
+   "bytes": 81769,
+   "sha256_16": "6221ea8d36909546",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0088.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0088.md",
+   "bytes": 81708,
+   "sha256_16": "d61023281bcd6041",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0089.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0089.md",
+   "bytes": 81724,
+   "sha256_16": "bd041bbe4aa9e527",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0090.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0090.md",
+   "bytes": 81769,
+   "sha256_16": "167588f0125df946",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0091.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0091.md",
+   "bytes": 81762,
+   "sha256_16": "4ae70ac9177140f3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0092.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0092.md",
+   "bytes": 81740,
+   "sha256_16": "2ed30a722e3f2f45",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0093.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0093.md",
+   "bytes": 81750,
+   "sha256_16": "3031405fa73426f6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0094.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0094.md",
+   "bytes": 79869,
+   "sha256_16": "19ae6bb538fc9054",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0095.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0095.md",
+   "bytes": 81575,
+   "sha256_16": "5b56a9f82d41a580",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0096.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0096.md",
+   "bytes": 80631,
+   "sha256_16": "3853dc0f4aadccb8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0097.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0097.md",
+   "bytes": 81392,
+   "sha256_16": "b1d9b31190803cf0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0098.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0098.md",
+   "bytes": 80650,
+   "sha256_16": "c15bafa12e3d3100",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0099.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0099.md",
+   "bytes": 81628,
+   "sha256_16": "e7104d6f509237dd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0100.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0100.md",
+   "bytes": 81778,
+   "sha256_16": "49cb83d450bc67ca",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0101.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0101.md",
+   "bytes": 81755,
+   "sha256_16": "7e1dbb2f2cf1df86",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0102.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0102.md",
+   "bytes": 81509,
+   "sha256_16": "483d7a713646a730",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0103.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0103.md",
+   "bytes": 81693,
+   "sha256_16": "8b566f00c38ad7b1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0104.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0104.md",
+   "bytes": 81582,
+   "sha256_16": "8ec3307f5ac13df1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0105.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0105.md",
+   "bytes": 81459,
+   "sha256_16": "08740ab439ec4048",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0106.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0106.md",
+   "bytes": 81558,
+   "sha256_16": "8e53a4dd5851afa8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0107.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0107.md",
+   "bytes": 81728,
+   "sha256_16": "55823a38ac5ed421",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0108.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0108.md",
+   "bytes": 81768,
+   "sha256_16": "96ebf0e2ae0dcb4e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0109.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0109.md",
+   "bytes": 81547,
+   "sha256_16": "6973c1d728df82a6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0110.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0110.md",
+   "bytes": 80827,
+   "sha256_16": "d55f615d579841d0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0111.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0111.md",
+   "bytes": 82183,
+   "sha256_16": "d9ef13b9070a8ea0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0112.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0112.md",
+   "bytes": 81761,
+   "sha256_16": "8aea1d7ffd080a0d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0113.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0113.md",
+   "bytes": 81667,
+   "sha256_16": "77002e1c5e40801d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0114.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0114.md",
+   "bytes": 81710,
+   "sha256_16": "6d92b7813c1a2149",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0115.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0115.md",
+   "bytes": 81768,
+   "sha256_16": "1cd45ce52dbeacd2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0116.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0116.md",
+   "bytes": 81716,
+   "sha256_16": "747fc4d60030d022",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0117.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0117.md",
+   "bytes": 81748,
+   "sha256_16": "f69a5ff2605e1975",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0118.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0118.md",
+   "bytes": 81744,
+   "sha256_16": "202d2e8af30dd4f9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0119.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0119.md",
+   "bytes": 81777,
+   "sha256_16": "16ae0e933902f94e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0120.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0120.md",
+   "bytes": 81771,
+   "sha256_16": "d270d59325365d91",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0121.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0121.md",
+   "bytes": 81715,
+   "sha256_16": "f6607538af96de1b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0122.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0122.md",
+   "bytes": 81708,
+   "sha256_16": "156844e3d6fd44aa",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0123.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0123.md",
+   "bytes": 81754,
+   "sha256_16": "35133a4a6cfa3c3f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0124.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0124.md",
+   "bytes": 81689,
+   "sha256_16": "f551c60a313390f6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0125.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0125.md",
+   "bytes": 81732,
+   "sha256_16": "2b38efb3f1a95399",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0126.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0126.md",
+   "bytes": 81770,
+   "sha256_16": "c1825ee25d50745e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0127.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0127.md",
+   "bytes": 81752,
+   "sha256_16": "99b65c013b887e88",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0128.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0128.md",
+   "bytes": 81737,
+   "sha256_16": "8d2bbdf2bc4df567",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0129.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0129.md",
+   "bytes": 81727,
+   "sha256_16": "f1109ba2f52c430b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0130.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0130.md",
+   "bytes": 81729,
+   "sha256_16": "2875b5115282ea2c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0131.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0131.md",
+   "bytes": 81768,
+   "sha256_16": "758d5f8178c9cb56",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0132.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0132.md",
+   "bytes": 81743,
+   "sha256_16": "c79303fc544e11e4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0133.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0133.md",
+   "bytes": 81778,
+   "sha256_16": "92a97347434d16f6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0134.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0134.md",
+   "bytes": 81754,
+   "sha256_16": "5485be69788cc72b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0135.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0135.md",
+   "bytes": 81695,
+   "sha256_16": "bdc23e520633fc8d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0136.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0136.md",
+   "bytes": 81665,
+   "sha256_16": "3faf7e4bb4fe5318",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0137.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0137.md",
+   "bytes": 81696,
+   "sha256_16": "38a91e394949cccf",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0138.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0138.md",
+   "bytes": 81740,
+   "sha256_16": "a2c358c9eaf013a8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0139.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0139.md",
+   "bytes": 81760,
+   "sha256_16": "a7a7ed0dbf06d184",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0140.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0140.md",
+   "bytes": 81748,
+   "sha256_16": "ee849edede83b6f0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0141.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0141.md",
+   "bytes": 81760,
+   "sha256_16": "850a8811469be7fc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0142.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0142.md",
+   "bytes": 81750,
+   "sha256_16": "7060c87fd4075bd1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0143.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0143.md",
+   "bytes": 81750,
+   "sha256_16": "3e7811349f4789c2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0144.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0144.md",
+   "bytes": 81776,
+   "sha256_16": "5802756cbc047c68",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0145.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0145.md",
+   "bytes": 81774,
+   "sha256_16": "62ad3711b3828d82",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0146.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0146.md",
+   "bytes": 81721,
+   "sha256_16": "897541c09312102a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0147.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0147.md",
+   "bytes": 81732,
+   "sha256_16": "a9b584d7da802a28",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0148.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0148.md",
+   "bytes": 81756,
+   "sha256_16": "412470613ab37462",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0149.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0149.md",
+   "bytes": 81773,
+   "sha256_16": "980b656567a86e8a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0150.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0150.md",
+   "bytes": 81706,
+   "sha256_16": "afca952be19cf803",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0151.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0151.md",
+   "bytes": 81731,
+   "sha256_16": "4ac86e25c49a4b2c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0152.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0152.md",
+   "bytes": 81904,
+   "sha256_16": "d7bcaff6a10a4252",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0153.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0153.md",
+   "bytes": 82242,
+   "sha256_16": "295ae75798f5114f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0154.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0154.md",
+   "bytes": 81955,
+   "sha256_16": "defd36eb6aa4b162",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0155.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0155.md",
+   "bytes": 81724,
+   "sha256_16": "5594197969fe6600",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0156.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0156.md",
+   "bytes": 81759,
+   "sha256_16": "d5ce7f72111e7ad2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0157.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0157.md",
+   "bytes": 81704,
+   "sha256_16": "86bbb11488110e97",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0158.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0158.md",
+   "bytes": 81732,
+   "sha256_16": "c78b054a737d3c81",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0159.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0159.md",
+   "bytes": 81768,
+   "sha256_16": "08cb060397ccb48b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0160.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0160.md",
+   "bytes": 81724,
+   "sha256_16": "8607968241f954f1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0161.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0161.md",
+   "bytes": 81777,
+   "sha256_16": "a4a0d4bafa3b266b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0162.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0162.md",
+   "bytes": 81763,
+   "sha256_16": "dab25ca3eeb7d86d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0163.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0163.md",
+   "bytes": 81741,
+   "sha256_16": "1a9db1f980aa5286",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0164.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0164.md",
+   "bytes": 81763,
+   "sha256_16": "356267cdab2d58c1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0165.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0165.md",
+   "bytes": 81765,
+   "sha256_16": "44549d5a694a02dc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0166.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0166.md",
+   "bytes": 81756,
+   "sha256_16": "ba1fab3ddf1575c3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0167.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0167.md",
+   "bytes": 81743,
+   "sha256_16": "1b358b68c02056c0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0168.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0168.md",
+   "bytes": 81741,
+   "sha256_16": "dc01594608734426",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0169.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0169.md",
+   "bytes": 81774,
+   "sha256_16": "0212cc4ebb938411",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0170.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0170.md",
+   "bytes": 81737,
+   "sha256_16": "c3dd0eaac4930c83",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0171.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0171.md",
+   "bytes": 81773,
+   "sha256_16": "7c1d16f9779580f9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0172.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0172.md",
+   "bytes": 81760,
+   "sha256_16": "73dc83ac6f070c18",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0173.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0173.md",
+   "bytes": 81745,
+   "sha256_16": "503051a561fe31bd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0174.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0174.md",
+   "bytes": 81761,
+   "sha256_16": "6b42f645d9655ca7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0175.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0175.md",
+   "bytes": 81757,
+   "sha256_16": "f29276e74cc71303",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0176.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0176.md",
+   "bytes": 81743,
+   "sha256_16": "d8e09273f03d3731",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0177.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0177.md",
+   "bytes": 81763,
+   "sha256_16": "c8301a2f6595e28c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0178.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0178.md",
+   "bytes": 81888,
+   "sha256_16": "fe829246db154bec",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0179.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0179.md",
+   "bytes": 82074,
+   "sha256_16": "918f17b9fa43cd41",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0180.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0180.md",
+   "bytes": 81970,
+   "sha256_16": "9406f70843510ba5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0181.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0181.md",
+   "bytes": 82205,
+   "sha256_16": "db44b9206f1e542e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0182.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0182.md",
+   "bytes": 82135,
+   "sha256_16": "d43493969b91dfc8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0183.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0183.md",
+   "bytes": 82117,
+   "sha256_16": "a95393cf25ccb8b0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0184.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0184.md",
+   "bytes": 81770,
+   "sha256_16": "efc655480fe04bff",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0185.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0185.md",
+   "bytes": 82122,
+   "sha256_16": "989fcf583b31eedd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0186.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0186.md",
+   "bytes": 81963,
+   "sha256_16": "ca72a47fb27cd849",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0187.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0187.md",
+   "bytes": 81975,
+   "sha256_16": "3bd081080c4931dd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0188.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0188.md",
+   "bytes": 82167,
+   "sha256_16": "a8bea992ff7bf8c0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0189.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0189.md",
+   "bytes": 82244,
+   "sha256_16": "b2f4111d4b519105",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0190.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0190.md",
+   "bytes": 82309,
+   "sha256_16": "0344f2e8347fd891",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0191.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0191.md",
+   "bytes": 82317,
+   "sha256_16": "a555e0d2d8d6059b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0192.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0192.md",
+   "bytes": 82309,
+   "sha256_16": "78d4a7e51b5ea8de",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0193.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0193.md",
+   "bytes": 82316,
+   "sha256_16": "71ccb4c8bf6bcd6d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0194.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0194.md",
+   "bytes": 82030,
+   "sha256_16": "a07d7f5e474f53ae",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0195.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0195.md",
+   "bytes": 82098,
+   "sha256_16": "6fa86e63bae8819c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0196.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0196.md",
+   "bytes": 82337,
+   "sha256_16": "79a091b3d3f1124b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0197.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0197.md",
+   "bytes": 81758,
+   "sha256_16": "96ef4625eca8df70",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0198.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0198.md",
+   "bytes": 81779,
+   "sha256_16": "4b6dde4e0c7b2c1b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0199.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0199.md",
+   "bytes": 81770,
+   "sha256_16": "5fe60620ed2a9766",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0200.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0200.md",
+   "bytes": 79874,
+   "sha256_16": "65464dfe6f4a17d8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0201.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0201.md",
+   "bytes": 81223,
+   "sha256_16": "bc723662eb7faa25",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0202.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0202.md",
+   "bytes": 81051,
+   "sha256_16": "6b2b2c293c79ca0d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0203.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0203.md",
+   "bytes": 80501,
+   "sha256_16": "d3308ce9d48432c0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0204.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0204.md",
+   "bytes": 81643,
+   "sha256_16": "b75eb740f0d0708c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0205.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0205.md",
+   "bytes": 81435,
+   "sha256_16": "4fdf848ea47dd9b0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0206.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0206.md",
+   "bytes": 81646,
+   "sha256_16": "9ff84b0ebd69c370",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0207.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0207.md",
+   "bytes": 81765,
+   "sha256_16": "0dc1b67e8f90f367",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0208.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0208.md",
+   "bytes": 81423,
+   "sha256_16": "abfdc8787aabd050",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0209.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0209.md",
+   "bytes": 81767,
+   "sha256_16": "2cdc8ef014bcaf81",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0210.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0210.md",
+   "bytes": 81735,
+   "sha256_16": "12dcb43e773d3257",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0211.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0211.md",
+   "bytes": 81756,
+   "sha256_16": "f8c9bbc330a743a7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0212.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0212.md",
+   "bytes": 81705,
+   "sha256_16": "47f4b272ad3fdc44",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0213.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0213.md",
+   "bytes": 81221,
+   "sha256_16": "5b334372215278c6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0214.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0214.md",
+   "bytes": 81761,
+   "sha256_16": "bd0a7d3d4a0bf6fc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0215.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0215.md",
+   "bytes": 81534,
+   "sha256_16": "07591208d301ecef",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0216.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0216.md",
+   "bytes": 81751,
+   "sha256_16": "1284a2e115bad707",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0217.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0217.md",
+   "bytes": 81716,
+   "sha256_16": "f84905d9cb5ff2f5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0218.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0218.md",
+   "bytes": 81737,
+   "sha256_16": "efa6981e6fe39617",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0219.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0219.md",
+   "bytes": 81040,
+   "sha256_16": "3c88aae0cef725ab",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0220.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0220.md",
+   "bytes": 81668,
+   "sha256_16": "f7eeebcb4e66da08",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0221.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0221.md",
+   "bytes": 81673,
+   "sha256_16": "35e4580b00b747c1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0222.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0222.md",
+   "bytes": 81684,
+   "sha256_16": "79066597abcb93c4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0223.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0223.md",
+   "bytes": 81630,
+   "sha256_16": "7e0e6d3ecf4a647f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0224.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0224.md",
+   "bytes": 81703,
+   "sha256_16": "31a2ca9484c70fed",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0225.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0225.md",
+   "bytes": 81756,
+   "sha256_16": "2d6a96c5ca0fea81",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0226.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0226.md",
+   "bytes": 81707,
+   "sha256_16": "5a784c00059e2229",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0227.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0227.md",
+   "bytes": 81911,
+   "sha256_16": "efd34cef18a43f10",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0228.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0228.md",
+   "bytes": 81764,
+   "sha256_16": "96900e2cd21fd102",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0229.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0229.md",
+   "bytes": 81623,
+   "sha256_16": "7cac81e10b7cc826",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0230.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0230.md",
+   "bytes": 81761,
+   "sha256_16": "b33cfa7dab1c1444",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0231.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0231.md",
+   "bytes": 81778,
+   "sha256_16": "d47535c6d00c6132",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0232.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0232.md",
+   "bytes": 81736,
+   "sha256_16": "31e390e92735e290",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0233.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0233.md",
+   "bytes": 81541,
+   "sha256_16": "3610030d02a89170",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0234.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0234.md",
+   "bytes": 81765,
+   "sha256_16": "6def9de478557324",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0235.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0235.md",
+   "bytes": 81646,
+   "sha256_16": "7050f093820d1ecf",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0236.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0236.md",
+   "bytes": 81999,
+   "sha256_16": "d71da2f0191543d9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0237.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0237.md",
+   "bytes": 81706,
+   "sha256_16": "fb278dfcc81fb1bc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0238.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0238.md",
+   "bytes": 81720,
+   "sha256_16": "904fc165acf4f8c0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0239.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0239.md",
+   "bytes": 81778,
+   "sha256_16": "5db6c6b2327c08b8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0240.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0240.md",
+   "bytes": 81638,
+   "sha256_16": "2eb96f88886bf89c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0241.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0241.md",
+   "bytes": 81719,
+   "sha256_16": "124288801c58a08f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0242.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0242.md",
+   "bytes": 81604,
+   "sha256_16": "e4ea8fd76540c87a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0243.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0243.md",
+   "bytes": 81721,
+   "sha256_16": "bf8a71c450370af3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0244.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0244.md",
+   "bytes": 81562,
+   "sha256_16": "2f9e8e9f3ba12488",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0245.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0245.md",
+   "bytes": 81609,
+   "sha256_16": "d50c9dcbb589a881",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0246.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0246.md",
+   "bytes": 81650,
+   "sha256_16": "847da14810a4853d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0247.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0247.md",
+   "bytes": 81697,
+   "sha256_16": "d76905614bc4f6f3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0248.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0248.md",
+   "bytes": 81629,
+   "sha256_16": "3b4a5dc7c33a6a63",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0249.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0249.md",
+   "bytes": 81596,
+   "sha256_16": "c230c11781737333",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0250.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0250.md",
+   "bytes": 81603,
+   "sha256_16": "8a5be396511c4779",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0251.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0251.md",
+   "bytes": 81704,
+   "sha256_16": "7677b20c96c8f19c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0252.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0252.md",
+   "bytes": 81547,
+   "sha256_16": "20db332475c037c4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0253.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0253.md",
+   "bytes": 81726,
+   "sha256_16": "9e5fa7361036170c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0254.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0254.md",
+   "bytes": 81777,
+   "sha256_16": "f5e12a297112ccb7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0255.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0255.md",
+   "bytes": 81755,
+   "sha256_16": "53d99439dbe641dc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0256.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0256.md",
+   "bytes": 81677,
+   "sha256_16": "56e378b551d701c7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0257.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0257.md",
+   "bytes": 81759,
+   "sha256_16": "8bd6c87b5bffda68",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0258.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0258.md",
+   "bytes": 81744,
+   "sha256_16": "077661da73ee250b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0259.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0259.md",
+   "bytes": 81655,
+   "sha256_16": "86482c7f8a8b18a6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0260.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0260.md",
+   "bytes": 81748,
+   "sha256_16": "085f7c5494ea30c1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0261.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0261.md",
+   "bytes": 81645,
+   "sha256_16": "600a247dda7f1b69",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0262.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0262.md",
+   "bytes": 81614,
+   "sha256_16": "6422585373b89546",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0263.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0263.md",
+   "bytes": 81653,
+   "sha256_16": "c754b8c13abe8b60",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0264.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0264.md",
+   "bytes": 81551,
+   "sha256_16": "fe4fd171ca017306",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0265.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0265.md",
+   "bytes": 81578,
+   "sha256_16": "7ed786354843905e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0266.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0266.md",
+   "bytes": 81697,
+   "sha256_16": "e04588aa54583134",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0267.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0267.md",
+   "bytes": 81608,
+   "sha256_16": "a36ce358386d374f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0268.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0268.md",
+   "bytes": 81670,
+   "sha256_16": "9eae1378f848c3d8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0269.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0269.md",
+   "bytes": 81689,
+   "sha256_16": "4e29aab9eb18a1b6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0270.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0270.md",
+   "bytes": 81814,
+   "sha256_16": "4523289b0fc908d9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0271.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0271.md",
+   "bytes": 81860,
+   "sha256_16": "bae0b37c526c5f19",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0272.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0272.md",
+   "bytes": 82026,
+   "sha256_16": "a5f7b329b89d9778",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0273.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0273.md",
+   "bytes": 82286,
+   "sha256_16": "16ecaba35e914beb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0274.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0274.md",
+   "bytes": 79878,
+   "sha256_16": "59296727617b3c10",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0275.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0275.md",
+   "bytes": 81971,
+   "sha256_16": "72b21890cdc08c5b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0276.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0276.md",
+   "bytes": 81821,
+   "sha256_16": "638c9defd39ef206",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0277.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0277.md",
+   "bytes": 81743,
+   "sha256_16": "df350cfe2db159bb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0278.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0278.md",
+   "bytes": 81729,
+   "sha256_16": "86e54b8822ae443a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0279.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0279.md",
+   "bytes": 81758,
+   "sha256_16": "2c8979f323bd79cc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0280.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0280.md",
+   "bytes": 81751,
+   "sha256_16": "04f66871f70426b2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0281.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0281.md",
+   "bytes": 81777,
+   "sha256_16": "e660182707f036f7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0282.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0282.md",
+   "bytes": 81697,
+   "sha256_16": "e13d98f756abbfd5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0283.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0283.md",
+   "bytes": 81753,
+   "sha256_16": "d524aecda9f02d3f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0284.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0284.md",
+   "bytes": 81682,
+   "sha256_16": "5eae3e0d88b5fe44",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0285.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0285.md",
+   "bytes": 81745,
+   "sha256_16": "c746573d243c9e70",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0286.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0286.md",
+   "bytes": 82149,
+   "sha256_16": "6cbfdaf5a814dc68",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0287.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0287.md",
+   "bytes": 81720,
+   "sha256_16": "9263e5adb2331e88",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0288.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0288.md",
+   "bytes": 81993,
+   "sha256_16": "43eb2c21eef3e4a2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0289.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0289.md",
+   "bytes": 81772,
+   "sha256_16": "656ceff9e145a30f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0290.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0290.md",
+   "bytes": 81615,
+   "sha256_16": "bd1a06c7beabaebc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0291.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0291.md",
+   "bytes": 81662,
+   "sha256_16": "762d7e199cdf16ac",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0292.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0292.md",
+   "bytes": 81634,
+   "sha256_16": "022740f77c00ad05",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0293.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0293.md",
+   "bytes": 81761,
+   "sha256_16": "da627ba7244c3119",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0294.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0294.md",
+   "bytes": 81730,
+   "sha256_16": "973866488e2b46ab",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0295.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0295.md",
+   "bytes": 81633,
+   "sha256_16": "3b74674e44910c8e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0296.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0296.md",
+   "bytes": 81697,
+   "sha256_16": "fa0e92a0613bacc7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0297.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0297.md",
+   "bytes": 81800,
+   "sha256_16": "e676e8139cb414ca",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0298.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0298.md",
+   "bytes": 81771,
+   "sha256_16": "d5311f50244a6a96",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0299.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0299.md",
+   "bytes": 81728,
+   "sha256_16": "73ab2e8de9617c39",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0300.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0300.md",
+   "bytes": 81752,
+   "sha256_16": "3d7185bff161612a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0301.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0301.md",
+   "bytes": 81751,
+   "sha256_16": "c1f9e788ef3e38bf",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0302.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0302.md",
+   "bytes": 81762,
+   "sha256_16": "b24be41ca295daf8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0303.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0303.md",
+   "bytes": 81776,
+   "sha256_16": "c273f51fab71f312",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0304.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0304.md",
+   "bytes": 81779,
+   "sha256_16": "73fb78db6538320a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0305.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0305.md",
+   "bytes": 81772,
+   "sha256_16": "21cf76177494692a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0306.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0306.md",
+   "bytes": 81767,
+   "sha256_16": "6ca3c8955d5d5e59",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0307.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0307.md",
+   "bytes": 81739,
+   "sha256_16": "b27a3a190e8542c7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0308.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0308.md",
+   "bytes": 81750,
+   "sha256_16": "8dbb1efd92b331a3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0309.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0309.md",
+   "bytes": 81717,
+   "sha256_16": "8524d4597b6a8969",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0310.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0310.md",
+   "bytes": 81772,
+   "sha256_16": "28d4cae493125ad4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0311.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0311.md",
+   "bytes": 81876,
+   "sha256_16": "2f0e2663736eec7d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0312.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0312.md",
+   "bytes": 81719,
+   "sha256_16": "f46953b704e739db",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0313.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0313.md",
+   "bytes": 81686,
+   "sha256_16": "052ec24c324f53f8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0314.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0314.md",
+   "bytes": 81591,
+   "sha256_16": "ff329a495f09a604",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0315.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0315.md",
+   "bytes": 81744,
+   "sha256_16": "47d703dad6e266df",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0316.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0316.md",
+   "bytes": 81622,
+   "sha256_16": "dd7229374d6da17e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0317.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0317.md",
+   "bytes": 81785,
+   "sha256_16": "4484f1db72e821d0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0318.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0318.md",
+   "bytes": 81752,
+   "sha256_16": "31f6e7f61c4e3426",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0319.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0319.md",
+   "bytes": 81774,
+   "sha256_16": "90b64dad08299f43",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0320.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0320.md",
+   "bytes": 81780,
+   "sha256_16": "7e361ada86df730e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0321.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0321.md",
+   "bytes": 81737,
+   "sha256_16": "9a366f0f391070ec",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0322.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0322.md",
+   "bytes": 81666,
+   "sha256_16": "5f94ed198b835f6f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0323.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0323.md",
+   "bytes": 81714,
+   "sha256_16": "2ec04709c03cbd3d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0324.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0324.md",
+   "bytes": 81957,
+   "sha256_16": "d3b63e5102f60727",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0325.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0325.md",
+   "bytes": 81771,
+   "sha256_16": "f1d4b369d721c87e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0326.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0326.md",
+   "bytes": 81769,
+   "sha256_16": "deaea2a8224e0e8d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0327.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0327.md",
+   "bytes": 81722,
+   "sha256_16": "20441b0c9cdae153",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0328.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0328.md",
+   "bytes": 81726,
+   "sha256_16": "574a21a9f4f12778",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0329.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0329.md",
+   "bytes": 81714,
+   "sha256_16": "d3a0782e70e8d402",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0330.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0330.md",
+   "bytes": 81739,
+   "sha256_16": "bccb272eadf5f6df",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0331.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0331.md",
+   "bytes": 81710,
+   "sha256_16": "886b1e36d570df2b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0332.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0332.md",
+   "bytes": 81706,
+   "sha256_16": "e4a41574b69fd308",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0333.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0333.md",
+   "bytes": 81843,
+   "sha256_16": "b28740dd295490f8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0334.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0334.md",
+   "bytes": 81780,
+   "sha256_16": "a79753dbc390c440",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0335.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0335.md",
+   "bytes": 81748,
+   "sha256_16": "aff77741f311571a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0336.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0336.md",
+   "bytes": 81634,
+   "sha256_16": "77e71a27d6b57df3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0337.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0337.md",
+   "bytes": 81628,
+   "sha256_16": "7fef55588d0963d4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0338.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0338.md",
+   "bytes": 81831,
+   "sha256_16": "a979c90855069617",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0339.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0339.md",
+   "bytes": 81800,
+   "sha256_16": "8b0b5f3c3ed0a665",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0340.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0340.md",
+   "bytes": 81738,
+   "sha256_16": "c425f6ce7a6a039e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0341.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0341.md",
+   "bytes": 81745,
+   "sha256_16": "f8e3f0dc54872955",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0342.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0342.md",
+   "bytes": 81693,
+   "sha256_16": "c2d7a67c2fcad235",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0343.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0343.md",
+   "bytes": 81751,
+   "sha256_16": "55d724e84bc7eefd",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0344.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0344.md",
+   "bytes": 81751,
+   "sha256_16": "50f85e061394ceda",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0345.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0345.md",
+   "bytes": 81807,
+   "sha256_16": "0efec1849f40d1e2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0346.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0346.md",
+   "bytes": 81764,
+   "sha256_16": "bb667d8743a579cb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0347.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0347.md",
+   "bytes": 81749,
+   "sha256_16": "8a742d39cbeff448",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0348.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0348.md",
+   "bytes": 81716,
+   "sha256_16": "bacf06dca31a317e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0349.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0349.md",
+   "bytes": 82184,
+   "sha256_16": "28e4b99e53734836",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0350.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0350.md",
+   "bytes": 81838,
+   "sha256_16": "326fa89ab06bd388",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0351.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0351.md",
+   "bytes": 81893,
+   "sha256_16": "8985ba654bced6ba",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0352.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0352.md",
+   "bytes": 81778,
+   "sha256_16": "04d02172387b01e0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0353.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0353.md",
+   "bytes": 81678,
+   "sha256_16": "923bb1bc80aa6ba6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0354.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0354.md",
+   "bytes": 82119,
+   "sha256_16": "c70bca4c191d2179",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0355.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0355.md",
+   "bytes": 81772,
+   "sha256_16": "df61225b7b0b13a3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0356.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0356.md",
+   "bytes": 81746,
+   "sha256_16": "21d65910d0c411d3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0357.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0357.md",
+   "bytes": 81743,
+   "sha256_16": "2d79044f39db280e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0358.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0358.md",
+   "bytes": 81774,
+   "sha256_16": "2280fd2136c4fe1a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0359.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0359.md",
+   "bytes": 81682,
+   "sha256_16": "c623c56a97ba6ef3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0360.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0360.md",
+   "bytes": 81760,
+   "sha256_16": "4a68770e284efe0a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0361.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0361.md",
+   "bytes": 81725,
+   "sha256_16": "52b543e559eb7664",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0362.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0362.md",
+   "bytes": 81712,
+   "sha256_16": "a4e8afad8ed20386",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0363.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0363.md",
+   "bytes": 81725,
+   "sha256_16": "01bede2ba0804abb",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0364.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0364.md",
+   "bytes": 81714,
+   "sha256_16": "a97d66b0b5319c5b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0365.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0365.md",
+   "bytes": 81697,
+   "sha256_16": "8fa274b36fad406f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0366.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0366.md",
+   "bytes": 81729,
+   "sha256_16": "239fba6a9ce1316b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0367.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0367.md",
+   "bytes": 81729,
+   "sha256_16": "f943b2d06619bd08",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0368.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0368.md",
+   "bytes": 81731,
+   "sha256_16": "a1a9ea5274e282be",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0369.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0369.md",
+   "bytes": 81751,
+   "sha256_16": "6911829575e22ca4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0370.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0370.md",
+   "bytes": 81715,
+   "sha256_16": "fc8aa46614e707e3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0371.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0371.md",
+   "bytes": 81742,
+   "sha256_16": "ca905265f9732753",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0372.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0372.md",
+   "bytes": 81746,
+   "sha256_16": "b5f025633a16ea37",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0373.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0373.md",
+   "bytes": 81778,
+   "sha256_16": "6d3f1ccd156c433f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0374.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0374.md",
+   "bytes": 82121,
+   "sha256_16": "1b13b7e435160799",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0375.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0375.md",
+   "bytes": 82127,
+   "sha256_16": "bd7be2a214035a0c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0376.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0376.md",
+   "bytes": 81928,
+   "sha256_16": "733fc5e599f8d0a5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0377.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0377.md",
+   "bytes": 82103,
+   "sha256_16": "3c694367fd9d459e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0378.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0378.md",
+   "bytes": 82006,
+   "sha256_16": "34fd64105ea4697a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0379.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0379.md",
+   "bytes": 81827,
+   "sha256_16": "6b3d54dbf1ce1388",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0380.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0380.md",
+   "bytes": 81745,
+   "sha256_16": "89d9cc2252e7f99d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0381.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0381.md",
+   "bytes": 81716,
+   "sha256_16": "bd05dda122af196d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0382.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0382.md",
+   "bytes": 81682,
+   "sha256_16": "83471742be92e211",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0383.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0383.md",
+   "bytes": 81770,
+   "sha256_16": "63b01439f63cf6f9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0384.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0384.md",
+   "bytes": 81718,
+   "sha256_16": "25eb221f58cf81ad",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0385.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0385.md",
+   "bytes": 81708,
+   "sha256_16": "50d7f60bad810130",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0386.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0386.md",
+   "bytes": 81743,
+   "sha256_16": "5d08ea7090f9cfed",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0387.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0387.md",
+   "bytes": 81700,
+   "sha256_16": "8faf2f3610681efa",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0388.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0388.md",
+   "bytes": 81823,
+   "sha256_16": "223eb6317098eff8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0389.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0389.md",
+   "bytes": 81804,
+   "sha256_16": "e71bbf3c00a642ed",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0390.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0390.md",
+   "bytes": 81777,
+   "sha256_16": "19f3be1da20e43d9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0391.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0391.md",
+   "bytes": 81703,
+   "sha256_16": "865b4c1c8b7f08ae",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0392.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0392.md",
+   "bytes": 81773,
+   "sha256_16": "90df72b0923fee5a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0393.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0393.md",
+   "bytes": 81670,
+   "sha256_16": "20b92b781a3bf84c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0394.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0394.md",
+   "bytes": 81633,
+   "sha256_16": "8dd5b879c3271c26",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0395.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0395.md",
+   "bytes": 81694,
+   "sha256_16": "1ff93430eb2602a0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0396.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0396.md",
+   "bytes": 82091,
+   "sha256_16": "bacb8dde05324c66",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0397.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0397.md",
+   "bytes": 81726,
+   "sha256_16": "efd0253b3837108b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0398.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0398.md",
+   "bytes": 81808,
+   "sha256_16": "f0a390174b3433f8",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0399.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0399.md",
+   "bytes": 81859,
+   "sha256_16": "abecd6feacac4583",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0400.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0400.md",
+   "bytes": 81912,
+   "sha256_16": "880acf84f784334c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0401.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0401.md",
+   "bytes": 81887,
+   "sha256_16": "091e81b7fa10b1a2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0402.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0402.md",
+   "bytes": 81755,
+   "sha256_16": "2352be3388ece6d0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0403.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0403.md",
+   "bytes": 81695,
+   "sha256_16": "eb96854547e930b2",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0404.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0404.md",
+   "bytes": 81804,
+   "sha256_16": "383c77644e326120",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0405.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0405.md",
+   "bytes": 81847,
+   "sha256_16": "a32523cb483ad346",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0406.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0406.md",
+   "bytes": 81854,
+   "sha256_16": "3c8ba122512a05ec",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0407.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0407.md",
+   "bytes": 82019,
+   "sha256_16": "ce51ccb9e1d38044",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0408.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0408.md",
+   "bytes": 81876,
+   "sha256_16": "4c94f7c7d8cbc9fe",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0409.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0409.md",
+   "bytes": 81724,
+   "sha256_16": "712e146bcc8c1f56",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0410.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0410.md",
+   "bytes": 81722,
+   "sha256_16": "f1a6892323710f83",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0411.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0411.md",
+   "bytes": 81765,
+   "sha256_16": "56bbee3dea890d8f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0412.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0412.md",
+   "bytes": 81726,
+   "sha256_16": "980045c0acf9b0a7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0413.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0413.md",
+   "bytes": 81779,
+   "sha256_16": "0834e600df0a10b3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0414.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0414.md",
+   "bytes": 81599,
+   "sha256_16": "4a11790599779d6d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0415.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0415.md",
+   "bytes": 81695,
+   "sha256_16": "27618f7047449cd5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0416.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0416.md",
+   "bytes": 81685,
+   "sha256_16": "54bc8c3e9e990fc7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0417.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0417.md",
+   "bytes": 81693,
+   "sha256_16": "23b4f390eb1f5c44",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0418.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0418.md",
+   "bytes": 81684,
+   "sha256_16": "edaa28e305c93012",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0419.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0419.md",
+   "bytes": 81780,
+   "sha256_16": "e4c328cd3616bca0",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0420.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0420.md",
+   "bytes": 81723,
+   "sha256_16": "70e770f98011e292",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0421.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0421.md",
+   "bytes": 81840,
+   "sha256_16": "f14d3ad5570f36c5",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0422.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0422.md",
+   "bytes": 82151,
+   "sha256_16": "9623280960608ca4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0423.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0423.md",
+   "bytes": 81673,
+   "sha256_16": "bf990a04c5315b69",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0424.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0424.md",
+   "bytes": 81812,
+   "sha256_16": "c05a87eef9d5031e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0425.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0425.md",
+   "bytes": 81912,
+   "sha256_16": "f32c1e8a47013a51",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0426.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0426.md",
+   "bytes": 81673,
+   "sha256_16": "be1bcd75d6b91a8b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0427.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0427.md",
+   "bytes": 81718,
+   "sha256_16": "65e009a510ec4537",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0428.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0428.md",
+   "bytes": 82001,
+   "sha256_16": "38d1ea27539e5625",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0429.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0429.md",
+   "bytes": 81906,
+   "sha256_16": "60bf0e96d1704cf7",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0430.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0430.md",
+   "bytes": 82165,
+   "sha256_16": "4140630c17ae06ad",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0431.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0431.md",
+   "bytes": 81880,
+   "sha256_16": "37f2307b65d057ca",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0432.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0432.md",
+   "bytes": 82132,
+   "sha256_16": "2ccea846a7769e04",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0433.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0433.md",
+   "bytes": 81763,
+   "sha256_16": "e8863badaa68a125",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0434.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0434.md",
+   "bytes": 82132,
+   "sha256_16": "baa45df24c5d7269",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0435.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0435.md",
+   "bytes": 82124,
+   "sha256_16": "b4137c8a165afdd1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0436.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0436.md",
+   "bytes": 82140,
+   "sha256_16": "ba2a5801d5ae8c4b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0437.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0437.md",
+   "bytes": 82099,
+   "sha256_16": "89cf1a65407b3b26",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0438.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0438.md",
+   "bytes": 82090,
+   "sha256_16": "52bcd636c731f59a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0439.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0439.md",
+   "bytes": 82109,
+   "sha256_16": "f3f0cc0f86bd51e4",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0440.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0440.md",
+   "bytes": 82122,
+   "sha256_16": "3ebca75ee14296e6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0441.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0441.md",
+   "bytes": 81737,
+   "sha256_16": "0c4c98920b3f9c5c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0442.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0442.md",
+   "bytes": 81767,
+   "sha256_16": "27bbf6c8b73a1fa6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0443.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0443.md",
+   "bytes": 81768,
+   "sha256_16": "3ed0e6ccc6bdedf6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0444.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0444.md",
+   "bytes": 81703,
+   "sha256_16": "1596e23951a64f40",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0445.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0445.md",
+   "bytes": 81690,
+   "sha256_16": "50abdbbbd16b287f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0446.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0446.md",
+   "bytes": 81701,
+   "sha256_16": "110a804e147cc816",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0447.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0447.md",
+   "bytes": 81743,
+   "sha256_16": "08248cb1b02d22ef",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0448.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0448.md",
+   "bytes": 81671,
+   "sha256_16": "93f509d5dbf05844",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0449.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0449.md",
+   "bytes": 81711,
+   "sha256_16": "4cb196c5ba19c725",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0450.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0450.md",
+   "bytes": 82018,
+   "sha256_16": "a0961511fe0f6b00",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0451.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0451.md",
+   "bytes": 81896,
+   "sha256_16": "9428b4c6ea9dd688",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0452.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0452.md",
+   "bytes": 82109,
+   "sha256_16": "7dd933995ef19a6c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0453.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0453.md",
+   "bytes": 82187,
+   "sha256_16": "9e5ca43844c71e4c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0454.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0454.md",
+   "bytes": 82153,
+   "sha256_16": "8a2c18aea1766a13",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0455.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0455.md",
+   "bytes": 82079,
+   "sha256_16": "e30e6d1bdb4efa25",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0456.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0456.md",
+   "bytes": 82147,
+   "sha256_16": "172e06bcb8b09b86",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0457.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0457.md",
+   "bytes": 82156,
+   "sha256_16": "06aecccea4f0bc6b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0458.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0458.md",
+   "bytes": 82115,
+   "sha256_16": "4d15c020801dd34f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0459.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0459.md",
+   "bytes": 82193,
+   "sha256_16": "d891fc927c4787ea",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0460.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0460.md",
+   "bytes": 82220,
+   "sha256_16": "7003d69b5f38bf5c",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0461.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0461.md",
+   "bytes": 82199,
+   "sha256_16": "83ad3cb6911d7adc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0462.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0462.md",
+   "bytes": 82254,
+   "sha256_16": "63757811b31f544a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0463.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0463.md",
+   "bytes": 82009,
+   "sha256_16": "5641f5cb566bd13b",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0464.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0464.md",
+   "bytes": 81912,
+   "sha256_16": "15a19325099d05c1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0465.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0465.md",
+   "bytes": 81834,
+   "sha256_16": "f2a27c9b38316ffe",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0466.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0466.md",
+   "bytes": 81714,
+   "sha256_16": "4eb1d92f6019c316",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0467.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0467.md",
+   "bytes": 81699,
+   "sha256_16": "8607ad2f0cce3d1f",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0468.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0468.md",
+   "bytes": 81669,
+   "sha256_16": "02ca117d85660ab1",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0469.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0469.md",
+   "bytes": 81756,
+   "sha256_16": "0fb56eaa4920a166",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0470.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0470.md",
+   "bytes": 81696,
+   "sha256_16": "2f141ef53de8f5b3",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0471.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0471.md",
+   "bytes": 81748,
+   "sha256_16": "5b8bf7a6b34e75bc",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0472.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0472.md",
+   "bytes": 81688,
+   "sha256_16": "63d1b9feea113d10",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0473.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0473.md",
+   "bytes": 81772,
+   "sha256_16": "b941169817036c7e",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0474.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0474.md",
+   "bytes": 81752,
+   "sha256_16": "ce9424b81aa7018a",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0475.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0475.md",
+   "bytes": 82150,
+   "sha256_16": "3b63aa6d1eb2636d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0476.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0476.md",
+   "bytes": 82185,
+   "sha256_16": "cc1581aabcb364c6",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0477.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0477.md",
+   "bytes": 81705,
+   "sha256_16": "aacff965c7640956",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0478.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0478.md",
+   "bytes": 81758,
+   "sha256_16": "05cd0d7aa544be36",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0479.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0479.md",
+   "bytes": 81629,
+   "sha256_16": "82a20da43468df56",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0480.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0480.md",
+   "bytes": 81697,
+   "sha256_16": "1b1348c7ba70d872",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0481.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0481.md",
+   "bytes": 81661,
+   "sha256_16": "d0afb078e455bc99",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0482.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0482.md",
+   "bytes": 82308,
+   "sha256_16": "65b05f40cca3800d",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0483.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0483.md",
+   "bytes": 82249,
+   "sha256_16": "04ff887c281f43c9",
+   "papel": "documento"
+  },
+  {
+   "path": "LEITURA/um_py/parte_0484.md",
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0484.md",
+   "bytes": 6561,
+   "sha256_16": "3a684d6e348cecf0",
    "papel": "documento"
   },
   {
@@ -42878,8 +46672,8 @@
   {
    "path": "tools/gerar_portas.py",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/gerar_portas.py",
-   "bytes": 113706,
-   "sha256_16": "74d6e4edbfb48b4e",
+   "bytes": 116510,
+   "sha256_16": "bf24b8a2cd644b22",
    "papel": "codigo"
   },
   {

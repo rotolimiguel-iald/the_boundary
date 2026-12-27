@@ -42,7 +42,8 @@ Pasta do repositorio the_boundary com 2 arquivo(s) rastreado(s).
 | `avancos/` | 17 | [PORTA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.md) | [PORTA.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.json) |
 | `teoremas/` | 201 | [PORTA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.md) | [PORTA.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.json) |
 | `textos/` | 127 | [PORTA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.md) | [PORTA.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.json) |
+| `um_py/` | 542 | [PORTA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.md) | [PORTA.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.json) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-25 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-27 -- nao editar a mao

@@ -404,6 +404,23 @@ def _descreve(f, pap):
     # 13/12/2026 (claude-site-custodia): o indice de leitura para IAs (tools/custodia_g1/leitura_ia.py)
     if f.startswith("LEITURA/"):
         _p = f.split("/")
+        # 27/12/2026 (claude-site-custodia): a edicao de leitura do um.py (work/leitura_um_py_27dez/gerar_leitura_um_py.py)
+        if len(_p) >= 3 and _p[1] == "um_py":
+            _n = _p[-1]
+            if _n == "INDICE.md":
+                return "O UM.PY INTEIRO PARA LER: o indice da edicao de leitura (cada linha do programa, na ordem, numerada, em partes de ate 80 KB; os conteudos embutidos trocados por '...' com a nota do que sao e de onde ler)"
+            if _n == "LEITURA_UM_PY.json":
+                return "A edicao de leitura do um.py em estrutura de maquina: cada parte com URL, linhas, faixa de bytes da fonte e sha256; os simbolos; os embutidos"
+            if _n.startswith("parte_"):
+                return "O um.py, edicao de leitura, %s: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho" % _n[:-3].replace("_", " ")
+            if _n.startswith("SIMBOLOS_"):
+                return "Os simbolos de nivel superior do um.py (def, class, constantes), com a linha e a parte, %s" % _n[:-3].replace("_", " ")
+            if _n.startswith("EMBUTIDOS_"):
+                return "Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, %s" % _n[:-3].replace("_", " ")
+            if _n.startswith("BANCADA_EMBUTIDA_"):
+                return "A bancada embutida no um.py, arquivo a arquivo (origem, caminho, classe, bytes, sha256), %s" % _n[:-3].replace("_", " ")
+            if len(_p) >= 4 and _p[2] == "embutidos":
+                return "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: " + _n
         if f == "LEITURA/LEIA_PRIMEIRO.md":
             return "O GUIA DE LEITURA: a ordem, os limites medidos dos leitores, cada arquivo grande em partes ou com a sua rota (comece aqui depois do README)"
         if f == "LEITURA/LEITURA.json":
@@ -1147,6 +1164,8 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
         T.append("- [LEITURA/LEIA_PRIMEIRO.md](%s): O GUIA -- a ordem; os limites medidos dos leitores; cada arquivo grande inteiro, em partes de ate 80 KB cortadas nas quebras de linha (a concatenacao do conteudo das partes e' a fonte, byte a byte), ou com a sua rota." % registra(url_raw("LEITURA/LEIA_PRIMEIRO.md")))
         T.append("- [LEITURA/teoremas/MAPA.md](%s): OS TEOREMAS -- o kernel versao a versao, na ordem em que entrou no espelho; depois os modulos e os ENUNCIADOS (cada declaracao com a docstring e o enunciado, a prova elidida); por fim os .lean." % registra(url_raw("LEITURA/teoremas/MAPA.md")))
         T.append("- [LEITURA/LEITURA.json](%s): o mesmo indice em estrutura de maquina (cada parte com URL, faixa de bytes e sha256)." % registra(url_raw("LEITURA/LEITURA.json")))
+        if os.path.isfile(os.path.join(REPO, "LEITURA", "um_py", "INDICE.md")):   # 27/12/2026 (claude-site-custodia)
+            T.append("- [LEITURA/um_py/INDICE.md](%s): O UM.PY INTEIRO PARA LER -- a edicao de leitura (cada linha, na ordem, numerada; os embutidos descritos); no site, renderizada: %s/um-py/" % (registra(url_raw("LEITURA/um_py/INDICE.md")), SITE))
         T.append("")
     T.append("## A porta de entrada")
     T.append("")
@@ -1242,6 +1261,15 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     T.append("- git clone --depth 1 https://github.com/rotolimiguel-iald/the_boundary")
     T.append("- curl -L -o boundary.tar.gz \"https://codeload.github.com/rotolimiguel-iald/the_boundary/tar.gz/refs/heads/main\"")
     T.append("")
+    # 27/12/2026 (claude-site-custodia): a edicao de leitura do um.py, no espelho e no site
+    if os.path.isfile(os.path.join(REPO, "LEITURA", "um_py", "INDICE.md")):
+        T.append("Para LER o um.py inteiro sem baixar, a EDICAO DE LEITURA: cada linha do programa, na ordem, numerada,")
+        T.append("em partes de ate 80 KB; os conteudos embutidos (fontes Lean, documentos comprimidos, dados binarios)")
+        T.append("trocados por '...' com a nota do que sao, do sha256 e de onde ler decodificados:")
+        T.append("")
+        T.append("- %s   <== o indice das partes, dos simbolos e dos embutidos" % registra(url_raw("LEITURA/um_py/INDICE.md")))
+        T.append("- %s/um-py/   <== a mesma edicao no site, renderizada, e a copia exata do um.py" % SITE)
+        T.append("")
     T.append("Depois de baixar, confira o sha256 contra o um_absoluto_selo.json -- o selo e a")
     T.append("verdade do repositorio. Rodar: echo 1 | python um.py")
     T.append("- [tgl_kernel_proof_manifest.json](%s): o manifesto do kernel formal -- %d arquivos formais, %d termos auditados por #print axioms." % (registra(url_raw(A3 + "/Lean/tgl_kernel_proof_manifest.json")), sc["kernel_arquivos_formais"], sc["kernel_teoremas_auditados"]))

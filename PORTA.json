@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25601628",
-  "gerado_utc": "2026-12-25T23:04:25Z",
+  "gerado_utc": "2026-12-27T17:24:11Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -125,7 +125,7 @@
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.json",
       "canonico_url": null,
       "comando": null,
-      "total_arquivos": 347
+      "total_arquivos": 889
     },
     {
       "nome": "cache",
@@ -525,7 +525,7 @@
       "pasta": "LEITURA",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.json",
-      "total_arquivos": 347
+      "total_arquivos": 889
     },
     {
       "pasta": "LEITURA/avancos",
@@ -633,6 +633,18 @@
       "pasta": "LEITURA/textos/selo",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/PORTA.json",
+      "total_arquivos": 11
+    },
+    {
+      "pasta": "LEITURA/um_py",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.json",
+      "total_arquivos": 542
+    },
+    {
+      "pasta": "LEITURA/um_py/embutidos",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/PORTA.json",
       "total_arquivos": 11
     },
     {
@@ -2520,6 +2532,6 @@
       "total_arquivos": 9
     }
   ],
-  "total_arquivos": 6120,
-  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+  "total_arquivos": 6662,
+  "rodape": "gerado por script de git ls-files em 2026-12-27 -- nao editar a mao"
 }
