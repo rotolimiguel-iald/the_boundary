@@ -329,8 +329,8 @@ theorem o_corte_infinitesimal_da_o_espectro_e (betatgl : ℝ) :
 theorem a_derivada_da_tangente (x : ℝ) : HasDerivAt Real.tanh (1 - Real.tanh x ^ 2) x := by
   have hc : Real.cosh x ≠ 0 := (Real.cosh_pos x).ne'
   have h := (Real.hasDerivAt_sinh x).div (Real.hasDerivAt_cosh x) hc
-  have e : (fun y => Real.sinh y / Real.cosh y) = Real.tanh :=
-    funext fun y => by rw [Real.tanh_eq_sinh_div_cosh]
+  have e : Real.sinh / Real.cosh = Real.tanh :=
+    funext fun y => by rw [Pi.div_apply, Real.tanh_eq_sinh_div_cosh]
   rw [e] at h
   convert h using 1
   rw [Real.tanh_eq_sinh_div_cosh, div_pow, one_sub_div (pow_ne_zero 2 hc)]
