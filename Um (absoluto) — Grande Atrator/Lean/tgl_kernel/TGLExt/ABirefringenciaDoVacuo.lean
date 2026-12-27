@@ -88,7 +88,7 @@ theorem a_calibre_obriga_o_rotacional_sem_torcao (T : ι → ι → ι → ℝ) 
     have hs : ∑ x, T x μ ν * (Pi.single l (1 : ℝ) : ι → ℝ) x = T l μ ν := by
       rw [Finset.sum_eq_single l]
       · simp
-      · intro b _ hb; simp [Pi.single_apply, hb]
+      · intro b _ hb; simp [hb]
       · intro hl; exact absurd (Finset.mem_univ l) hl
     linarith
   · intro h w H hH μ ν
@@ -173,7 +173,7 @@ theorem o_simbolo_transverso_e_o_de_cfj (ω κ b₀ : ℝ) (e₁ e₂ : ℂ) :
   refine ⟨?_, ?_, ?_, ?_⟩ <;>
   · simp [maxwellCFJ, cfj, pareiaM, quadM, simbolo, eps, rot4, genK, Fin.sum_univ_four,
       Matrix.mulVec, dotProduct, Fin.sum_univ_two]
-    ring_nf
+    try ring_nf
 
 /-- `lightPlus` não é nulo. -/
 theorem lightPlus_ne_zero : lightPlus ≠ 0 := by
@@ -192,12 +192,12 @@ theorem as_helicidades_sao_a_luz_do_kernel (ω κ b : ℝ) :
       simbolo ω κ b *ᵥ lightMinus = ((κ ^ 2 - ω ^ 2 - b * κ : ℝ) : ℂ) • lightMinus := by
   obtain ⟨hp, hm⟩ := the_generator_reads_the_light_at_half_weight
   constructor
-  · rw [simbolo, Matrix.sub_mulVec, Matrix.smul_mulVec_assoc, Matrix.smul_mulVec_assoc,
+  · rw [simbolo, Matrix.sub_mulVec, Matrix.smul_mulVec, Matrix.smul_mulVec,
       Matrix.one_mulVec, hp, smul_smul, ← sub_smul]
     congr 1
     push_cast
     linear_combination (-((b : ℂ) * κ)) * Complex.I_sq
-  · rw [simbolo, Matrix.sub_mulVec, Matrix.smul_mulVec_assoc, Matrix.smul_mulVec_assoc,
+  · rw [simbolo, Matrix.sub_mulVec, Matrix.smul_mulVec, Matrix.smul_mulVec,
       Matrix.one_mulVec, hm, smul_smul, ← sub_smul]
     congr 1
     push_cast
