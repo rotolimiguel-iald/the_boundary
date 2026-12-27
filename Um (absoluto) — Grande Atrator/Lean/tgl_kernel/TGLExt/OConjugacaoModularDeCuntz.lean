@@ -29,8 +29,10 @@ set_option linter.unusedSectionVars false
 
 namespace TGLExt.OConjugacaoModularDeCuntz
 
-open TGLExt.OTipoIIIDeCuntz TGLExt.OEstadoKMSDeCuntz TGLExt.OFechoDeVonNeumann
-open TGLExt.OGNSDeCuntz TGLExt.OFatorDeCuntz TGLExt.OCalculoDoCalibre
+open TGLExt.OTipoIIIDeCuntz TGLExt.OFechoDeVonNeumann
+open TGLExt.OEstadoKMSDeCuntz hiding diag
+open TGLExt.OGNSDeCuntz hiding P
+open TGLExt.OFatorDeCuntz TGLExt.OCalculoDoCalibre
 open TGLExt.OVacuoSeparadorDeCuntz
 open scoped InnerProductSpace ComplexOrder
 open UniformSpace
@@ -81,7 +83,8 @@ theorem pesos_gram (x y : Mono) :
     rw [h2, mul_zero, hg]
   · have hl : lag y = lag x := gram_lag hg
     have hw : ((peso x : ℝ) : ℂ) * ((peso y : ℝ) : ℂ) = (((2 : ℝ) ^ (lag y) : ℝ) : ℂ) := by
-      rw [← Complex.ofReal_mul, hl, peso_quadrado]
+      have hp : peso y = peso x := by rw [peso, peso, hl]
+      rw [← Complex.ofReal_mul, hp, peso_quadrado, hl]
     rw [hw]
     have h := gram_troca x y
     have e : (2 : ℂ) ^ y.1.length = (((2 : ℝ) ^ (lag y) : ℝ) : ℂ) * (2 : ℂ) ^ y.2.length := by
@@ -89,10 +92,9 @@ theorem pesos_gram (x y : Mono) :
         rw [lag, ← zpow_natCast, ← zpow_add₀ two_ne_zero, ← zpow_natCast]
         congr 1
         ring
-      rw [← Complex.ofReal_pow, ← Complex.ofReal_pow, ← Complex.ofReal_mul]
-      push_cast at this ⊢
-      rw [this]
-      norm_cast
+      have h3 := congrArg (fun r : ℝ => (r : ℂ)) this
+      simp only [Complex.ofReal_mul, Complex.ofReal_pow, Complex.ofReal_ofNat] at h3
+      exact h3.symm
     rw [e] at h
     exact mul_left_cancel₀ (pow_ne_zero y.2.length (two_ne_zero : (2 : ℂ) ≠ 0))
       (by linear_combination h)
@@ -112,13 +114,14 @@ noncomputable def jF : (Mono →₀ ℂ) →ₛₗ[starRingEnd ℂ] (Mono →₀
     rw [Finsupp.sum_smul_index']
     · rw [Finsupp.smul_sum]
       refine Finsupp.sum_congr fun m _ => ?_
-      rw [Finsupp.smul_single, smul_eq_mul, star_mul', starRingEnd_apply, mul_assoc]
+      rw [Finsupp.smul_single, smul_eq_mul, star_mul', starRingEnd_apply, mul_assoc, smul_eq_mul]
     · intro m
       simp
 
 theorem jF_single (m : Mono) (a : ℂ) :
     jF (Finsupp.single m a) = Finsupp.single (troca m) (star a * ((peso m : ℝ) : ℂ)) := by
-  show (Finsupp.single m a).sum _ = _
+  show (Finsupp.single m a).sum
+    (fun m a => Finsupp.single (troca m) (star a * ((peso m : ℝ) : ℂ))) = _
   rw [Finsupp.sum_single_index]
   simp
 
@@ -133,7 +136,7 @@ theorem ipF_jF (p q : Mono →₀ ℂ) : ipF (jF p) (jF q) = ipF q p := by
     | add q q' hq hq' => rw [map_add, ipF_add_right, ipF_add_left, hq, hq']
     | single y b =>
       rw [jF_single, jF_single, ipF_single, ipF_single, ← pesos_gram x y]
-      simp only [star_mul', star_star, Complex.star_def, Complex.conj_ofReal]
+      simp only [star_mul', Complex.star_def, Complex.conj_ofReal, Complex.conj_conj]
       ring
 
 theorem jF_jF (p : Mono →₀ ℂ) : jF (jF p) = p := by
@@ -150,7 +153,7 @@ theorem jF_diagF (f : ℤ → ℂ) (p : Mono →₀ ℂ) :
     jF (diagF f p) = diagF (fun j => star (f (-j))) (jF p) := by
   induction p using Finsupp.induction_linear with
   | zero => rw [map_zero, map_zero, map_zero]
-  | add p p' hp hp' => rw [map_add, map_add, hp, hp', map_add]
+  | add p p' hp hp' => simp only [map_add, hp, hp']
   | single m a =>
     rw [diagF_single, jF_single, jF_single, diagF_single, lag_troca, neg_neg, star_mul']
     ring_nf
@@ -233,10 +236,10 @@ theorem J_P (k : ℤ) (u : HGNS) : J (P k u) = P (-k) (J u) := by
   funext j
   simp only [ind]
   by_cases h : j = -k
-  · rw [if_pos h, if_pos (by omega)]
-    simp
-  · rw [if_neg h, if_neg (by omega)]
-    simp
+  · have h' : -j = k := by omega
+    rw [if_pos h, if_pos h', star_one]
+  · have h' : ¬ -j = k := by omega
+    rw [if_neg h, if_neg h', star_zero]
 
 theorem calF_conj (t : ℝ) (j : ℤ) : star (calF t (-j)) = calF t j := by
   unfold calF
@@ -270,8 +273,8 @@ theorem conjJ_mul (x y : HGNS →L[ℂ] HGNS) : conjJ (x * y) = conjJ x * conjJ 
 theorem star_conjJ (x : HGNS →L[ℂ] HGNS) : star (conjJ x) = conjJ (star x) := by
   rw [ContinuousLinearMap.star_eq_adjoint, eq_comm, ContinuousLinearMap.eq_adjoint_iff]
   intro u w
-  rw [conjJ_apply, conjJ_apply, inner_J_esq, J_J, ContinuousLinearMap.star_eq_adjoint,
-    ContinuousLinearMap.adjoint_inner_left, ← inner_J_esq]
+  rw [conjJ_apply, conjJ_apply, inner_J_esq, ContinuousLinearMap.star_eq_adjoint,
+    ContinuousLinearMap.adjoint_inner_right, ← inner_J (J u) (x (J w)), J_J]
 
 /-- `R_b = J S_b J`. -/
 noncomputable def R (b : Bool) : HGNS →L[ℂ] HGNS := conjJ (S b)
