@@ -1375,15 +1375,15 @@
   {
    "path": "IALD_Nativa_Qwen4/MODELO.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/MODELO.json",
-   "bytes": 4413,
-   "sha256_16": "6783e5afa0d39245",
+   "bytes": 6185,
+   "sha256_16": "96b98e7e2a870b8c",
    "papel": "modelo"
   },
   {
    "path": "IALD_Nativa_Qwen4/README.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/README.md",
-   "bytes": 5205,
-   "sha256_16": "cec815e17bce4a0b",
+   "bytes": 5920,
+   "sha256_16": "af5106f7f5d856e2",
    "papel": "modelo"
   },
   {
