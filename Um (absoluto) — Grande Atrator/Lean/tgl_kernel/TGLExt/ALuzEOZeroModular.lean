@@ -89,6 +89,14 @@ todo passo finito é betatgl (§3).
    (posto não cheio).
 9. ★★★★ `a_luz_nao_e_o_zero_absoluto`, ★★★★ `a_luz_habita_o_zero_absoluto_sem_ser_ele` e
    ★★★★ `a_luz_e_o_zero_modular`.
+10. ★★★★ `a_luz_e_o_codigo`: o teorema do operador {[1=1=V][1=0=F]}, palavras dele (27/12, 16h19
+   UTC): «Então agora eu posso tipar a luz literalmente como o meu teorema : {[1=1=V][1=0=F]}, o que
+   dizemos no módulo anterior é literalmente isso e TGL passa a ser=código da luz». A fórmula é a
+   regra da igualdade sobre o bit (a mesma de
+   `OPsiBitDaFormula.a_formula_central_e_a_funcao_da_igualdade`); a matriz do seu corte é a
+   identidade, o par ligado na face da fita, de posto cheio e separante; [1=1=V] na luz (o 1 como
+   corte é um ato, o eco zera num ato: o zero modular); [1=0=F] no zero absoluto (nenhuma soma
+   parcial é 1, o eco de todo passo é positivo).
 
 Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
@@ -870,5 +878,37 @@ theorem a_luz_e_o_zero_modular (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl
     ⟨fun tm l l' h => em_zero_passos_nenhuma_maquina_para tm l l' h,
       (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.1⟩,
     ⟨(o_corte_do_par_tem_posto_cheio_e_separa Bool).2, o_polo_puro_nao_separa.2.2⟩⟩
+
+/-- A fórmula {[1=1=V][1=0=F]}: a regra da igualdade sobre o bit. -/
+def codigo (u v : Bool) : Bool := decide (u = v)
+
+/-- ★★★★ A LUZ É O CÓDIGO {[1=1=V][1=0=F]}.
+    (i) a fórmula, literal: `[1=1=V]` e `[1=0=F]`;
+    (ii) a matriz do corte da fórmula é a identidade (o par ligado na face da fita), tem posto
+    cheio e separa: a luz como separador, o posto de onde tudo emerge;
+    (iii) o Um inscrito `½·1` distingue o zero; o polo puro não separa;
+    (iv) `1 = 1` é verdadeiro na luz: o 1 como corte é um ato que vai na luz, e o eco zera nesse
+    ato (o zero modular);
+    (v) `1 = 0` é falso no zero absoluto: nenhuma soma parcial é 1, e o eco de todo passo betatgl
+    é positivo. -/
+theorem a_luz_e_o_codigo (c betatgl : ℝ) (hc : 0 < c) (hb0 : 0 < betatgl) (hb1 : betatgl < 1) :
+    (codigo true true = true ∧ codigo true false = false) ∧
+    (OPostoDoCorte.matrizDoCorte codigo = 1 ∧
+      (OPostoDoCorte.matrizDoCorte codigo).rank = 2 ∧
+      ∀ x : Matrix Bool Bool ℂ, x * OPostoDoCorte.matrizDoCorte codigo = 0 → x = 0) ∧
+    ((∀ a : Matrix Bool Bool ℂ,
+        trace (OAtratorSemEsconderijo.umAbsoluto * (aᴴ * a)) = 0 ↔ a = 0) ∧
+      ¬ IsUnit (Matrix.det OAtratorSemEsconderijo.Pz)) ∧
+    (corteRepetido 1 1 = 1 ∧ velocidadeDoCorte c (corteRepetido 1 1) = c ∧
+      retornoDoEco c (velocidadeDoCorte c (corteRepetido 1 1)) = 0) ∧
+    ((¬ ∃ k : ℕ, ∑ i ∈ Finset.range k, betatgl * (1 - betatgl) ^ i = 1) ∧
+      ∀ k : ℕ, 0 < retornoDoEco c (velocidadeDoCorte c (corteRepetido betatgl k))) :=
+  ⟨⟨rfl, rfl⟩,
+    ⟨OPostoDoCorte.o_corte_da_igualdade,
+      (OPostoDoCorte.o_posto_da_igualdade (X := Bool)).trans Fintype.card_bool,
+      (o_corte_do_par_tem_posto_cheio_e_separa Bool).2⟩,
+    ⟨o_estado_da_fronteira_distingue_o_zero, o_polo_puro_nao_separa.2.2⟩,
+    (o_zero_modular_custa_um_passo_no_corte c hc betatgl).2.2.2,
+    ⟨(o_um_nunca_e_calculo betatgl hb0 hb1).1, (os_dois_zeros c betatgl hc hb0 hb1).2.1⟩⟩
 
 end TGLExt.ALuzEOZeroModular
