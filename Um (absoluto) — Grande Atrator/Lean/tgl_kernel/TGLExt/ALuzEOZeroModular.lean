@@ -1302,7 +1302,7 @@ theorem meiaVolta_ne_zero : meiaVolta ≠ 0 := by
 theorem meiaVolta_dobra : (2 : ℕ) • meiaVolta = 0 := by
   unfold meiaVolta
   rw [← AddCircle.coe_nsmul, show (2 : ℕ) • (1 / 2 : ℝ) = 1 by norm_num]
-  exact AddCircle.coe_period
+  exact AddCircle.coe_period 1
 
 theorem neg_meiaVolta : -meiaVolta = meiaVolta := by
   have h : meiaVolta + meiaVolta = 0 := by
