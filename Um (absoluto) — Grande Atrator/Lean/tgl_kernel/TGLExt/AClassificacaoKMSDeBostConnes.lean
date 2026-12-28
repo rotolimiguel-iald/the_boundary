@@ -63,7 +63,8 @@ theorem o_produto_e_a_composicao {x y : Mono} (hx2 : 0 < x.2) (hy2 : 0 < y.2) (k
     have hdy' : y.2 ∣ y.2 * j := ⟨j, rfl⟩
     have h1 : age y (y.2 * j) = some (y.1 * j) := by
       simp only [age, if_pos hdy', Nat.mul_div_cancel_left j hy2]
-    rw [h1, Option.some_bind]
+    rw [h1]
+    show age (produto x y) (y.2 * j) = age x (y.1 * j)
     have hc1 : (y.2 * (x.2 / d) ∣ y.2 * j) ↔ ((x.2 / d) ∣ j) := mul_dvd_mul_esq hy2
     have hc2 : (x.2 ∣ y.1 * j) ↔ ((x.2 / d) ∣ j) := by
       constructor
@@ -97,7 +98,8 @@ theorem o_produto_e_a_composicao {x y : Mono} (hx2 : 0 < x.2) (hy2 : 0 < y.2) (k
     · simp only [age, produto, ← hdef]
       rw [if_neg (fun hc => hN (hc1.mp hc)), if_neg (fun hc => hN (hc2.mp hc))]
   · have h1 : age y k = none := by simp only [age, if_neg hdy]
-    rw [h1, Option.none_bind]
+    rw [h1]
+    show age (produto x y) k = none
     simp only [age, produto, ← hdef]
     exact if_neg (fun hc => hdy (dvd_trans ⟨x.2 / d, rfl⟩ hc))
 
@@ -175,8 +177,7 @@ theorem o_estado_kms_e_unico_na_escala {β : ℝ} {φ : Mono → ℂ} (hinv : In
   by_cases hd : m = n
   · subst hd
     rw [a_diagonal_e_o_peso hkms h1 hx1]
-    simp only [estado]
-    rw [if_pos rfl]
+    simp [estado]
   · rw [o_fora_da_diagonal_e_zero hinv hx1 hx2 hd]
     simp only [estado]
     rw [if_neg hd, Complex.ofReal_zero]
@@ -254,31 +255,27 @@ theorem a_acao_e_transitiva (n : ℕ) (a b : (ZMod n)ˣ) :
 /-- ★★★ A SIMETRIA DO NÍVEL n É GALOIS: `Gal(ℚ(ζ_n)/ℚ) ≅ (ZMod n)ˣ`. Este é o grupo que age nos
     caracteres `e(a/n)` acima. O limite inverso `Ẑ* = Gal(ℚ^ab/ℚ)`, que permuta os estados KMS
     extremos de Bost–Connes, NÃO está tipado: cada nível está, a torre não. -/
-theorem a_simetria_do_nivel_n_e_galois (n : ℕ) [NeZero n] :
-    Nonempty ((CyclotomicField n ℚ ≃ₐ[ℚ] CyclotomicField n ℚ) ≃* (ZMod n)ˣ) := by
-  haveI : NeZero ((n : ℕ) : ℚ) := ⟨Nat.cast_ne_zero.mpr (NeZero.ne n)⟩
-  exact ⟨IsCyclotomicExtension.autEquivPow (CyclotomicField n ℚ)
-    (Polynomial.cyclotomic.irreducible_rat (NeZero.pos n))⟩
+theorem a_simetria_do_nivel_n_e_galois (n : ℕ) [NeZero n] (L : Type) [Field L] [Algebra ℚ L]
+    [IsCyclotomicExtension {n} ℚ L] : Nonempty ((L ≃ₐ[ℚ] L) ≃* (ZMod n)ˣ) :=
+  ⟨IsCyclotomicExtension.autEquivPow L
+    (Polynomial.cyclotomic.irreducible_rat (Nat.pos_of_ne_zero (NeZero.ne n)))⟩
 
 /-! ## A classificação, reunida -/
 
 /-- ★★★★ A CLASSIFICAÇÃO KMS DE BOST–CONNES, no que é teorema: o produto é a composição; o
-    estado KMS é único em toda a escala (e é o estado positivo do módulo anterior); dois
+    estado KMS é único em toda a escala (e é o estado positivo do módulo anterior); e dois
     quaisquer coincidem na escala, de modo que a quebra de simetria só pode morar na parte
-    comutativa; e a simetria de cada nível é Galois. -/
+    comutativa `e(r)`. A simetria de cada nível é Galois: `a_simetria_do_nivel_n_e_galois`. -/
 theorem a_classificacao_kms_de_bost_connes {β : ℝ} {φ ψ : Mono → ℂ} (hiφ : Invariante φ)
     (hkφ : KMS β φ) (h1φ : φ (1, 1) = 1) (hiψ : Invariante ψ) (hkψ : KMS β ψ)
     (h1ψ : ψ (1, 1) = 1) :
     (∀ x y : Mono, 0 < x.2 → 0 < y.2 → ∀ k : ℕ,
         age (produto x y) k = (age y k).bind (fun v => age x v))
     ∧ (∀ x : Mono, 0 < x.1 → 0 < x.2 → φ x = ((estado β x : ℝ) : ℂ))
-    ∧ (∀ x : Mono, 0 < x.1 → 0 < x.2 → φ x = ψ x)
-    ∧ (∀ n : ℕ, ∀ _ : NeZero n,
-        Nonempty ((CyclotomicField n ℚ ≃ₐ[ℚ] CyclotomicField n ℚ) ≃* (ZMod n)ˣ)) :=
-  ⟨fun x y hx2 hy2 k => o_produto_e_a_composicao hx2 hy2 k,
-    fun x hx1 hx2 => o_estado_kms_e_unico_na_escala hiφ hkφ h1φ hx1 hx2,
-    a_quebra_nao_se_ve_na_escala hiφ hkφ h1φ hiψ hkψ h1ψ,
-    fun n hn => @a_simetria_do_nivel_n_e_galois n hn⟩
+    ∧ (∀ x : Mono, 0 < x.1 → 0 < x.2 → φ x = ψ x) :=
+  ⟨fun _ _ hx2 hy2 k => o_produto_e_a_composicao hx2 hy2 k,
+    fun _ hx1 hx2 => o_estado_kms_e_unico_na_escala hiφ hkφ h1φ hx1 hx2,
+    a_quebra_nao_se_ve_na_escala hiφ hkφ h1φ hiψ hkψ h1ψ⟩
 
 end
 
