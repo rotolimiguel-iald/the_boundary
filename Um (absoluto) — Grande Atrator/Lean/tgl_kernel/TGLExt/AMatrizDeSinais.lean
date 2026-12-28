@@ -15,61 +15,61 @@ variable (N : ℕ)
 
 /-- O espaço amostral: um sinal por aresta não orientada `{i, j}` (inclusive os laços `{i, i}`).
     A medida é a uniforme: os sinais são independentes e cada um vale ±1 com probabilidade ½. -/
-abbrev Omega := Sym2 (Fin N) → Bool
+abbrev Sorteio := Sym2 (Fin N) → Bool
 
 /-- `true ↦ 1`, `false ↦ −1`. -/
 def sinal (b : Bool) : ℝ := if b then 1 else -1
 
 /-- A matriz de Wigner de sinais: `X_{ij} = X_{ji} = ±1`. -/
-def matriz (ε : Omega N) : Matrix (Fin N) (Fin N) ℝ := fun i j => sinal (ε s(i, j))
+def matriz (ε : Sorteio N) : Matrix (Fin N) (Fin N) ℝ := fun i j => sinal (ε s(i, j))
 
-theorem matriz_simetrica (ε : Omega N) (i j : Fin N) : matriz N ε i j = matriz N ε j i := by
+theorem matriz_simetrica (ε : Sorteio N) (i j : Fin N) : matriz N ε i j = matriz N ε j i := by
   simp [matriz, Sym2.eq_swap]
 
-theorem matriz_sinal (ε : Omega N) (i j : Fin N) : matriz N ε i j = 1 ∨ matriz N ε i j = -1 := by
+theorem matriz_sinal (ε : Sorteio N) (i j : Fin N) : matriz N ε i j = 1 ∨ matriz N ε i j = -1 := by
   unfold matriz sinal
   split_ifs <;> simp
 
 /-- A esperança sob a medida uniforme. -/
-noncomputable def esp (f : Omega N → ℝ) : ℝ := (∑ ε, f ε) / Fintype.card (Omega N)
+noncomputable def esp (f : Sorteio N → ℝ) : ℝ := (∑ ε, f ε) / Fintype.card (Sorteio N)
 
 /-- A variância. -/
-noncomputable def var (f : Omega N → ℝ) : ℝ := esp N (fun ε => (f ε - esp N f) ^ 2)
+noncomputable def var (f : Sorteio N → ℝ) : ℝ := esp N (fun ε => (f ε - esp N f) ^ 2)
 
 /-- A probabilidade de um evento sob a medida uniforme. -/
-noncomputable def prob (A : Omega N → Prop) [DecidablePred A] : ℝ :=
-  #(univ.filter A) / Fintype.card (Omega N)
+noncomputable def prob (A : Sorteio N → Prop) [DecidablePred A] : ℝ :=
+  #(univ.filter A) / Fintype.card (Sorteio N)
 
-theorem card_pos' : (0 : ℝ) < Fintype.card (Omega N) := by
+theorem card_pos' : (0 : ℝ) < Fintype.card (Sorteio N) := by
   exact_mod_cast Fintype.card_pos
 
-theorem prob_nonneg (A : Omega N → Prop) [DecidablePred A] : 0 ≤ prob N A := by
+theorem prob_nonneg (A : Sorteio N → Prop) [DecidablePred A] : 0 ≤ prob N A := by
   unfold prob
   have := card_pos' N
   positivity
 
-theorem prob_mono {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
+theorem prob_mono {A B : Sorteio N → Prop} [DecidablePred A] [DecidablePred B]
     (h : ∀ ε, A ε → B ε) : prob N A ≤ prob N B := by
   unfold prob
   have := card_pos' N
   gcongr
   exact h _
 
-theorem prob_congr {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
+theorem prob_congr {A B : Sorteio N → Prop} [DecidablePred A] [DecidablePred B]
     (h : ∀ ε, A ε ↔ B ε) : prob N A = prob N B := by
   unfold prob
   rw [filter_congr fun ε _ => h ε]
 
-theorem esp_soma {ι : Type*} (s : Finset ι) (f : ι → Omega N → ℝ) :
+theorem esp_soma {ι : Type*} (s : Finset ι) (f : ι → Sorteio N → ℝ) :
     esp N (fun ε => ∑ i ∈ s, f i ε) = ∑ i ∈ s, esp N (f i) := by
   unfold esp
   rw [sum_comm, sum_div]
 
-theorem esp_div (f : Omega N → ℝ) (c : ℝ) : esp N (fun ε => f ε / c) = esp N f / c := by
+theorem esp_div (f : Sorteio N → ℝ) (c : ℝ) : esp N (fun ε => f ε / c) = esp N f / c := by
   unfold esp
   rw [← sum_div, div_right_comm]
 
-theorem var_div (f : Omega N → ℝ) (c : ℝ) : var N (fun ε => f ε / c) = var N f / c ^ 2 := by
+theorem var_div (f : Sorteio N → ℝ) (c : ℝ) : var N (fun ε => f ε / c) = var N f / c ^ 2 := by
   unfold var
   rw [esp_div]
   have : (fun ε => (f ε / c - esp N f / c) ^ 2) = fun ε => (f ε - esp N f) ^ 2 / c ^ 2 := by
@@ -77,10 +77,10 @@ theorem var_div (f : Omega N → ℝ) (c : ℝ) : var N (fun ε => f ε / c) = v
     rw [← sub_div, div_pow]
   rw [this, esp_div]
 
-theorem var_eq (f : Omega N → ℝ) : var N f = esp N (fun ε => f ε ^ 2) - esp N f ^ 2 := by
+theorem var_eq (f : Sorteio N → ℝ) : var N f = esp N (fun ε => f ε ^ 2) - esp N f ^ 2 := by
   unfold var esp
   have hc := (card_pos' N).ne'
-  set c := (Fintype.card (Omega N) : ℝ)
+  set c := (Fintype.card (Sorteio N) : ℝ)
   set μ := (∑ ε, f ε) / c
   have hμ : ∑ ε, f ε = μ * c := by
     simp only [μ]
@@ -95,7 +95,7 @@ theorem var_eq (f : Omega N → ℝ) : var N f = esp N (fun ε => f ε ^ 2) - es
   ring
 
 /-- ★★ DESIGUALDADE DE CHEBYSHEV na medida uniforme. -/
-theorem chebyshev (f : Omega N → ℝ) {δ : ℝ} (hδ : 0 < δ) :
+theorem chebyshev (f : Sorteio N → ℝ) {δ : ℝ} (hδ : 0 < δ) :
     prob N (fun ε => δ ≤ |f ε - esp N f|) ≤ var N f / δ ^ 2 := by
   unfold prob var
   have hc := card_pos' N
@@ -114,7 +114,7 @@ theorem chebyshev (f : Omega N → ℝ) {δ : ℝ} (hδ : 0 < δ) :
   unfold esp
   have hδ2 : 0 < δ ^ 2 := by positivity
   rw [div_div, le_div_iff₀ (by positivity)]
-  calc (#A : ℝ) / Fintype.card (Omega N) * (Fintype.card (Omega N) * δ ^ 2)
+  calc (#A : ℝ) / Fintype.card (Sorteio N) * (Fintype.card (Sorteio N) * δ ^ 2)
       = #A * δ ^ 2 := by field_simp
     _ ≤ _ := h1
 
@@ -157,7 +157,7 @@ theorem traco_pow (M : Matrix (Fin N) (Fin N) ℝ) (m : ℕ) :
   rw [fechados, sum_filter, sum_product]
   exact sum_congr rfl fun x _ => pow_apply N M m x x
 
-theorem peso_matriz (ε : Omega N) (x : Fin N) (l : List (Fin N)) :
+theorem peso_matriz (ε : Sorteio N) (x : Fin N) (l : List (Fin N)) :
     peso N (matriz N ε) x l = ((arestas x l).map fun e => sinal (ε e)).prod := by
   induction l generalizing x with
   | nil => rfl
@@ -170,7 +170,7 @@ theorem sinal_not (b : Bool) : sinal (!b) = - sinal b := by
   cases b <;> simp [sinal]
 
 /-- Virar o sinal de uma aresta. -/
-def vira (e₀ : Sym2 (Fin N)) (ε : Omega N) : Omega N := Function.update ε e₀ (!ε e₀)
+def vira (e₀ : Sym2 (Fin N)) (ε : Sorteio N) : Sorteio N := Function.update ε e₀ (!ε e₀)
 
 theorem vira_involutiva (e₀ : Sym2 (Fin N)) : Function.Involutive (vira N e₀) := by
   intro ε
@@ -180,7 +180,7 @@ theorem vira_involutiva (e₀ : Sym2 (Fin N)) : Function.Involutive (vira N e₀
     simp [vira]
   · simp [vira, Function.update_of_ne h]
 
-theorem prod_vira (e₀ : Sym2 (Fin N)) (ε : Omega N) (L : List (Sym2 (Fin N))) :
+theorem prod_vira (e₀ : Sym2 (Fin N)) (ε : Sorteio N) (L : List (Sym2 (Fin N))) :
     (L.map fun e => sinal (vira N e₀ ε e)).prod
       = (-1) ^ L.count e₀ * (L.map fun e => sinal (ε e)).prod := by
   induction L with
@@ -202,7 +202,7 @@ theorem esp_prod (L : List (Sym2 (Fin N))) :
   unfold esp
   have hc := (card_pos' N).ne'
   split_ifs with h
-  · have h1 : ∀ ε : Omega N, (L.map fun e => sinal (ε e)).prod = 1 := by
+  · have h1 : ∀ ε : Sorteio N, (L.map fun e => sinal (ε e)).prod = 1 := by
       intro ε
       rw [Finset.prod_list_map_count]
       apply prod_eq_one
@@ -218,7 +218,7 @@ theorem esp_prod (L : List (Sym2 (Fin N))) :
       (fun ε => (L.map fun e => sinal (ε e)).prod)
     simp only [Function.Involutive.coe_toPerm, prod_vira, hodd'.neg_one_pow, neg_one_mul,
       sum_neg_distrib] at hs
-    have : ∑ ε : Omega N, (L.map fun e => sinal (ε e)).prod = 0 := by linarith
+    have : ∑ ε : Sorteio N, (L.map fun e => sinal (ε e)).prod = 0 := by linarith
     rw [this, zero_div]
 
 /-- ★★★★ `E tr(Xᵐ)` = número de passeios fechados pares de comprimento `m`. -/
@@ -278,10 +278,10 @@ theorem var_traco (m : ℕ) :
 /-! ## O momento normalizado `(1/N) tr((X/√N)ᵐ)` -/
 
 /-- O `m`-ésimo momento empírico: `(1/N) tr((X/√N)ᵐ)`. -/
-noncomputable def momento (m : ℕ) (ε : Omega N) : ℝ :=
+noncomputable def momento (m : ℕ) (ε : Sorteio N) : ℝ :=
   ((((Real.sqrt N)⁻¹ • matriz N ε) ^ m).trace) / N
 
-theorem momento_eq (m : ℕ) (ε : Omega N) :
+theorem momento_eq (m : ℕ) (ε : Sorteio N) :
     momento N m ε = ((matriz N ε) ^ m).trace / (Real.sqrt N ^ m * N) := by
   unfold momento
   rw [smul_pow, Matrix.trace_smul, smul_eq_mul, inv_pow, inv_mul_eq_div, div_div]

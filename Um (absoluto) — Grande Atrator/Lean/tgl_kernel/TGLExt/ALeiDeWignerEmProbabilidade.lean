@@ -16,23 +16,23 @@ variable (N : ℕ)
 /-! ## Os autovalores de X/√N e a medida espectral empírica -/
 
 /-- A matriz normalizada `X/√N`. -/
-noncomputable def normalizada (ε : Omega N) : Matrix (Fin N) (Fin N) ℝ :=
+noncomputable def normalizada (ε : Sorteio N) : Matrix (Fin N) (Fin N) ℝ :=
   (Real.sqrt N)⁻¹ • matriz N ε
 
-theorem normalizada_hermitiana (ε : Omega N) : (normalizada N ε).IsHermitian := by
+theorem normalizada_hermitiana (ε : Sorteio N) : (normalizada N ε).IsHermitian := by
   unfold Matrix.IsHermitian
   ext i j
   simp [normalizada, Matrix.conjTranspose_apply, matriz_simetrica N ε j i]
 
 /-- Os `N` autovalores reais de `X/√N`. -/
-noncomputable def autovalores (ε : Omega N) : Fin N → ℝ :=
+noncomputable def autovalores (ε : Sorteio N) : Fin N → ℝ :=
   (normalizada_hermitiana N ε).eigenvalues
 
 /-- A MEDIDA ESPECTRAL EMPÍRICA: `μ_N = (1/N) Σᵢ δ_{λᵢ}`. -/
-noncomputable def medidaEspectral (ε : Omega N) : Measure ℝ :=
+noncomputable def medidaEspectral (ε : Sorteio N) : Measure ℝ :=
   (N : ENNReal)⁻¹ • ∑ i, Measure.dirac (autovalores N ε i)
 
-theorem integral_medidaEspectral (ε : Omega N) (f : ℝ → ℝ) :
+theorem integral_medidaEspectral (ε : Sorteio N) (f : ℝ → ℝ) :
     ∫ x, f x ∂(medidaEspectral N ε) = (∑ i, f (autovalores N ε i)) / N := by
   unfold medidaEspectral
   rw [integral_smul_measure, integral_finsetSum_measure
@@ -41,17 +41,17 @@ theorem integral_medidaEspectral (ε : Omega N) (f : ℝ → ℝ) :
   ring
 
 /-- ★★★ O TRAÇO DAS POTÊNCIAS É A SOMA DAS POTÊNCIAS DOS AUTOVALORES (teorema espectral). -/
-theorem traco_pow_autovalores (ε : Omega N) (m : ℕ) :
+theorem traco_pow_autovalores (ε : Sorteio N) (m : ℕ) :
     ((normalizada N ε) ^ m).trace = ∑ i, autovalores N ε i ^ m := by
   have hA := normalizada_hermitiana N ε
   have hs := hA.spectral_theorem
   conv_lhs => rw [hs]
-  rw [← map_pow, conjStarAlgAut_apply, Matrix.diagonal_pow, Matrix.trace_mul_cycle,
+  rw [← map_pow, Unitary.conjStarAlgAut_apply, Matrix.diagonal_pow, Matrix.trace_mul_cycle,
     Unitary.coe_star_mul_self, Matrix.one_mul, Matrix.trace_diagonal]
   rfl
 
 /-- ★★★ O momento empírico é o momento da medida espectral empírica. -/
-theorem momento_e_integral (ε : Omega N) (m : ℕ) :
+theorem momento_e_integral (ε : Sorteio N) (m : ℕ) :
     momento N m ε = ∫ x, x ^ m ∂(medidaEspectral N ε) := by
   rw [integral_medidaEspectral, ← traco_pow_autovalores]
   rfl
@@ -102,7 +102,7 @@ theorem a_variancia_dos_momentos_vai_a_zero (m : ℕ) :
 
 /-! ## Dos momentos às funções contínuas limitadas -/
 
-theorem prob_ou (A B : Omega N → Prop) [DecidablePred A] [DecidablePred B] :
+theorem prob_ou (A B : Sorteio N → Prop) [DecidablePred A] [DecidablePred B] :
     prob N (fun ε => A ε ∨ B ε) ≤ prob N A + prob N B := by
   unfold prob
   rw [filter_or, ← add_div]
@@ -110,7 +110,7 @@ theorem prob_ou (A B : Omega N → Prop) [DecidablePred A] [DecidablePred B] :
   gcongr
   exact_mod_cast card_union_le _ _
 
-theorem prob_existe {ι : Type*} [DecidableEq ι] (s : Finset ι) (A : ι → Omega N → Prop)
+theorem prob_existe {ι : Type*} [DecidableEq ι] (s : Finset ι) (A : ι → Sorteio N → Prop)
     [∀ i, DecidablePred (A i)] :
     prob N (fun ε => ∃ i ∈ s, A i ε) ≤ ∑ i ∈ s, prob N (A i) := by
   induction s using Finset.induction_on with
@@ -126,7 +126,7 @@ theorem continuous_semicirculo (σ : ℝ) : Continuous (semicirculo σ) := by
   exact (Real.continuous_sqrt.comp (by fun_prop)).div_const _
 
 /-- O momento empírico de um polinômio é a combinação dos momentos. -/
-theorem integral_polinomio (ε : Omega N) (p : Polynomial ℝ) :
+theorem integral_polinomio (ε : Sorteio N) (p : Polynomial ℝ) :
     ∫ x, p.eval x ∂(medidaEspectral N ε)
       = ∑ i ∈ range (p.natDegree + 1), p.coeff i * momento N i ε := by
   simp only [integral_medidaEspectral, momento_e_integral, Polynomial.eval_eq_sum_range]
@@ -140,9 +140,9 @@ theorem integral_polinomio_semicirculo (p : Polynomial ℝ) :
     ∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x
       = ∑ i ∈ range (p.natDegree + 1), p.coeff i * momentoLimite i := by
   simp only [Polynomial.eval_eq_sum_range, sum_mul]
-  rw [intervalIntegral.integral_finsetSum fun i _ =>
+  have hc : ∀ i, Continuous fun x : ℝ => p.coeff i * x ^ i * semicirculo 1 x := fun i =>
     (by fun_prop : Continuous fun x : ℝ => p.coeff i * x ^ i).mul (continuous_semicirculo 1)
-      |>.intervalIntegrable _ _]
+  rw [intervalIntegral.integral_finsetSum fun i _ => (hc i).intervalIntegrable _ _]
   apply sum_congr rfl
   intro i _
   rw [show (fun x => p.coeff i * x ^ i * semicirculo 1 x)
@@ -163,7 +163,7 @@ theorem polinomio_em_probabilidade (p : Polynomial ℝ) {δ : ℝ} (hδ : 0 < δ
     refine (prob_mono N ?_).trans (prob_existe N s _)
     intro ε hε
     by_contra hcon
-    push_neg at hcon
+    push Not at hcon
     rw [integral_polinomio, integral_polinomio_semicirculo, ← sum_sub_distrib] at hε
     have hd : (0 : ℝ) < p.natDegree + 1 := by positivity
     have : |∑ i ∈ s, (p.coeff i * momento N i ε - p.coeff i * momentoLimite i)| < δ := by
@@ -188,10 +188,11 @@ theorem polinomio_em_probabilidade (p : Polynomial ℝ) {δ : ℝ} (hδ : 0 < δ
                   field_simp
         _ = δ := by
             rw [sum_const, card_range, nsmul_eq_mul]
+            push_cast
             field_simp
     linarith
   apply squeeze_zero (fun N => prob_nonneg N _) hbound
-  have := tendsto_finset_sum s (fun i _ => momento_em_probabilidade i (hη i))
+  have := tendsto_finsetSum s (fun i _ => momento_em_probabilidade i (hη i))
   simpa using this
 
 theorem cota_do_polinomio (p : Polynomial ℝ) {x : ℝ} (hx : 1 ≤ |x|) :
@@ -280,17 +281,20 @@ theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : �
           _ ≤ (B + A) * 3 ^ d * |x| ^ (2 * j) := by gcongr
       linarith
   -- o lado do semicírculo: |∫ f ρ − ∫ p ρ| ≤ η
-  have hsc : |∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x
+  have hsc : |(∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x)
       - ∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x| ≤ η := by
     have hfi : IntervalIntegrable (fun x => f x * semicirculo 1 x) MeasureSpace.volume (-2) 2 :=
       (hf.mul (continuous_semicirculo 1)).intervalIntegrable _ _
     have hpi : IntervalIntegrable (fun x => p.eval x * semicirculo 1 x) MeasureSpace.volume (-2) 2 :=
       ((Polynomial.continuous p).mul (continuous_semicirculo 1)).intervalIntegrable _ _
-    rw [← intervalIntegral.integral_sub hfi hpi]
+    rw [show (∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x)
+        - ∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x
+        = ∫ x in (-2 : ℝ)..2, (f x * semicirculo 1 x - p.eval x * semicirculo 1 x) from
+      (intervalIntegral.integral_sub hfi hpi).symm]
     have hm : ∫ x in (-2 : ℝ)..2, η * semicirculo 1 x = η := by
-      rw [intervalIntegral.integral_const_mul,
-        show (-2 : ℝ) = -(2 * 1) by norm_num, show (2 : ℝ) = 2 * 1 by norm_num,
-        a_massa_e_um 1 one_pos, mul_one]
+      have h1 := a_massa_e_um 1 one_pos
+      norm_num at h1
+      rw [intervalIntegral.integral_const_mul, h1, mul_one]
     rw [← hm, ← Real.norm_eq_abs]
     apply intervalIntegral.norm_integral_le_of_norm_le (by norm_num)
     · refine Eventually.of_forall fun x hx => ?_
@@ -301,7 +305,7 @@ theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : �
       exact mul_le_mul_of_nonneg_right this.le (a_densidade_nao_e_negativa 1 x)
     · exact (continuous_const.mul (continuous_semicirculo 1)).intervalIntegrable _ _
   -- o lado empírico: |∫ f dμ − ∫ p dμ| ≤ η + K·m_{2j}
-  have hemp : ∀ N, 1 ≤ N → ∀ ε : Omega N, |∫ x, f x ∂(medidaEspectral N ε)
+  have hemp : ∀ N, 1 ≤ N → ∀ ε : Sorteio N, |∫ x, f x ∂(medidaEspectral N ε)
       - ∫ x, p.eval x ∂(medidaEspectral N ε)| ≤ η + K * momento N (2 * j) ε := by
     intro N hN ε
     have hNpos : (0 : ℝ) < N := by exact_mod_cast hN
@@ -324,7 +328,7 @@ theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : �
     refine (prob_mono N ?_).trans (prob_ou N _ _)
     intro ε hε
     by_contra hcon
-    push_neg at hcon
+    push Not at hcon
     obtain ⟨h1, h2⟩ := hcon
     have hL : momentoLimite (2 * j) = catalan j := by
       rw [momentoLimite, if_pos (even_two_mul j), show 2 * j / 2 = j by omega]
@@ -338,7 +342,7 @@ theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : �
     have htri : |∫ x, f x ∂(medidaEspectral N ε) - ∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x|
         ≤ |∫ x, f x ∂(medidaEspectral N ε) - ∫ x, p.eval x ∂(medidaEspectral N ε)|
           + |∫ x, p.eval x ∂(medidaEspectral N ε) - ∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x|
-          + |∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x
+          + |(∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x)
               - ∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x| := by
       have := abs_sub_le (∫ x, f x ∂(medidaEspectral N ε)) (∫ x, p.eval x ∂(medidaEspectral N ε))
         (∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x)
@@ -346,6 +350,10 @@ theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : �
         (∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x) (∫ x in (-2 : ℝ)..2, f x * semicirculo 1 x)
       rw [abs_sub_comm (∫ x in (-2 : ℝ)..2, p.eval x * semicirculo 1 x)] at this
       linarith
+    have hKC : K * ((catalan j : ℝ) + 1) ≤ η := by
+      simp only [K]
+      rw [div_mul_eq_mul_div]
+      exact hj
     linarith
   have hT := (momento_em_probabilidade (2 * j) one_pos).add (polinomio_em_probabilidade p hη)
   rw [add_zero] at hT
