@@ -198,9 +198,6 @@ theorem avalia_restringeLista (x : Fin n → Bool) (d : Dag n) :
       intro z
       show avalia z d = avalia (fun v => if v ∈ ([] : List (Fin n)) then x v else z v) d
       congr 1
-      funext v
-      have hv : v ∉ ([] : List (Fin n)) := by simp
-      rw [if_neg hv]
   | cons u Q ih =>
       intro z
       show avalia z (restringe u (x u) (restringeLista x Q d)) = _
@@ -620,8 +617,10 @@ theorem igual_na_boa (Q : List (Fin n)) (x y : Fin n → Bool) :
       · rw [cheia_verdadeira x Q C hall (hx C hC hall),
           cheia_verdadeira y Q C hall (hy C hC hall)]
       · have hex : ∃ l' ∈ C, l'.var ∉ Q := by
-          push_neg at hall
-          exact hall
+          by_contra hne
+          exact hall (fun l hl => by
+            by_contra h
+            exact hne ⟨l, hl, h⟩)
         rw [restringeLista_congr x y (dagClausula C) Q (fun v hvQ hv => by
           obtain ⟨l, hl, rfl⟩ := folha_dagClausula v C hv
           exact hB C hC hex l hl hvQ)]
