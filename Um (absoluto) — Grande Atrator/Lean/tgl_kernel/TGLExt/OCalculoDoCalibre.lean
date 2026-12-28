@@ -386,7 +386,7 @@ theorem o_espectro_de_f_de_N {f : ℤ → ℂ} (hf : Limitada f) :
       funext k
       simp only [Pi.mul_apply, hg]
       exact inv_mul_cancel₀ (hne k)
-  · apply closure_minimal _ (spectrum.isClosed _)
+  · apply closure_minimal _ (spectrum.isClosed (𝕜 := ℂ) (diag f))
     rintro _ ⟨k, rfl⟩
     exact imagem_no_espectro hf k
 

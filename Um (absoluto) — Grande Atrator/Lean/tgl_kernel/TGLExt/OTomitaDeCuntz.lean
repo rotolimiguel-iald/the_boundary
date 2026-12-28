@@ -36,9 +36,11 @@ autoadjunto positivo ilimitado por dois operadores limitados que comutam.
 
 O invariante de Connes `S(M) = ⋂_φ Sp(Δ_φ)` percorre TODOS os estados normais fiéis `φ` de `M`;
 cada um pede o seu próprio Tomita (aqui feito só para `ω`, porque o calibre diagonaliza `Δ_ω`),
-e a igualdade `S(M) = Sp(Δ_ω)` é o teorema 3.2.1 de Connes (1973), que usa o cociclo de
+e a igualdade `S(M) = Sp(Δ_ω)` é o teorema de Connes (1973, cap. 3), que usa o cociclo de
 Radon–Nikodym `(Dφ : Dω)_t` e a fatorialidade do centralizador. Essa é a ÚNICA hipótese que
 resta (`HipoteseDeConnes`); com ela, `M` é do tipo III_½ (`o_tipo_III_meio_dado_connes`).
+Em `OCentralizadorDeCuntz` a parte de Cuntz dela é provada (centralizador fator,
+`Γ(σ^ω) = ℤ·ln 2`), e ela fica reduzida ao teorema geral de Connes (`HipoteseDeConnesGeral`).
 -/
 
 set_option autoImplicit false
@@ -460,7 +462,7 @@ theorem o_grupo_modular_e_o_calibre {k : ℤ} {ξ : HGNS} (hξ : P k ξ = ξ) (t
   refine ⟨autovetor_Delta hξ, ?_⟩
   rw [U_eq_diag, diag_autoespaco (limitada_calF (-t)) hξ, calF, log_dR]
   congr 3
-  ring
+  ring_nf
 
 /-- ★★★★ `U_{−t}` É O ÚNICO operador limitado que age como `(2^{−k})^{it}` em cada `H_k`. -/
 theorem o_grupo_modular_e_unico (t : ℝ) (V : HGNS →L[ℂ] HGNS)
@@ -659,7 +661,7 @@ theorem o_lambda_e_meio (q : ℝ) (hq0 : 0 < q) (hq1 : q < 1) :
 
 /-! ## 7. A parede de Connes -/
 
-/-- PAREDE. A hipótese que falta: o teorema 3.2.1 de Connes (1973) para o par `(M, Ω)`,
+/-- PAREDE. A hipótese que falta: o teorema de Connes (1973, cap. 3) para o par `(M, Ω)`,
     `S(M) = Sp(Δ_ω)`. `S(M) = ⋂_φ Sp(Δ_φ)` percorre todos os estados normais fiéis `φ` de `M`
     (cada um com o seu próprio Tomita, fora da Mathlib); a inclusão `S(M) ⊆ Sp(Δ_ω)` vem da
     definição (o vácuo é separador, `ω` é normal e fiel), a recíproca é o teorema de Connes. -/
