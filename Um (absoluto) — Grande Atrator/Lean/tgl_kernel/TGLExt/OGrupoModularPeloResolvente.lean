@@ -5,6 +5,7 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 /-!
 # O grupo modular `Δ_ψ^{it}` de TODO estado fiel, construído PELO DOMÍNIO (o resolvente)
@@ -31,7 +32,9 @@ Aqui `Δ_ψ^{it}` é construído SEM teorema espectral ilimitado, só pelo resol
 1. ★★★★ `o_grupo_na_janela`: `U_t (g(R) η) = h_t(R) η` (a definição pelo domínio).
 2. ★★★★ `o_grupo_no_zero` (`U_0 = 1`) e `a_lei_do_grupo` (`U_{s+t} = U_s U_t`).
 3. ★★★★ `o_grupo_e_unitario`: `U_t* U_t = 1 = U_t U_t*`, e `U_t* = U_{−t}`.
-4. ★★★ `o_grupo_comuta_com_o_resolvente`: `U_t R = R U_t`.
+4. ★★★★ `continuidade_forte`: `t ↦ U_t v` é contínua (`‖h_t(R) − h_s(R)‖ ≤ 6|t − s|`, a janela
+   segura o logaritmo: `cota_do_log`). É um grupo unitário fortemente contínuo a um parâmetro.
+5. ★★★ `o_grupo_comuta_com_o_resolvente`: `U_t R = R U_t`.
 
 O que isso faz com a parede: o motivo «falta `Δ_ψ^{it}`» deixa de existir; o grupo modular de
 cada estado fiel está construído. O que resta do cociclo de Connes é o teorema de Tomita
@@ -140,9 +143,78 @@ theorem continua_no_real (t : ℝ) {z : ℂ} (hz : z = (z.re : ℂ)) :
       exact Complex.continuous_exp.continuousAt.comp (this.mul continuousAt_const)
     exact hf.mul continuous_janela.continuousAt
 
+/-- `|y log y| ≤ 2` para `0 ≤ y ≤ 2`. -/
+theorem cota_ylogy {y : ℝ} (hy0 : 0 ≤ y) (hy : y ≤ 2) : |y * Real.log y| ≤ 2 := by
+  rcases hy0.eq_or_lt with h | h
+  · rw [← h]
+    simp
+  rcases le_or_gt y 1 with h1 | h1
+  · have := Real.abs_log_mul_self_lt y h h1
+    rw [mul_comm]
+    linarith
+  · have hl0 : 0 ≤ Real.log y := Real.log_nonneg h1.le
+    have hl1 : Real.log y ≤ y - 1 := Real.log_le_sub_one_of_pos h
+    rw [abs_of_nonneg (mul_nonneg hy0 hl0)]
+    nlinarith
+
+/-- ★★★ A janela segura o logaritmo: `|r(1 − r) log((1 − r)/r)| ≤ 6` para `|r| ≤ 1`. -/
+theorem cota_do_log {x : ℝ} (hx : |x| ≤ 1) : |x * (1 - x) * logRazao x| ≤ 6 := by
+  unfold logRazao
+  have hx' := abs_le.mp hx
+  have h1x : |1 - x| ≤ 2 := abs_le.mpr ⟨by linarith, by linarith⟩
+  have e : x * (1 - x) * (Real.log |1 - x| - Real.log |x|) =
+      x * ((1 - x) * Real.log |1 - x|) - (1 - x) * (x * Real.log |x|) := by ring
+  have a1 : |(1 - x) * Real.log |1 - x|| ≤ 2 := by
+    have := cota_ylogy (abs_nonneg (1 - x)) h1x
+    rw [abs_mul] at this ⊢
+    rwa [abs_abs] at this
+  have a2 : |x * Real.log |x|| ≤ 2 := by
+    have := cota_ylogy (abs_nonneg x) (by linarith)
+    rw [abs_mul] at this ⊢
+    rwa [abs_abs] at this
+  rw [e]
+  have t1 := norm_sub_le (x * ((1 - x) * Real.log |1 - x|)) ((1 - x) * (x * Real.log |x|))
+  simp only [Real.norm_eq_abs] at t1
+  calc |x * ((1 - x) * Real.log |1 - x|) - (1 - x) * (x * Real.log |x|)|
+      ≤ |x * ((1 - x) * Real.log |1 - x|)| + |(1 - x) * (x * Real.log |x|)| := t1
+    _ = |x| * |(1 - x) * Real.log |1 - x|| + |1 - x| * |x * Real.log |x|| := by
+        rw [abs_mul, abs_mul (1 - x)]
+    _ ≤ 1 * 2 + 2 * 2 := by gcongr
+    _ = 6 := by norm_num
+
+/-- ★★★ A fase na janela é lipschitziana em `t`, uniformemente em `|r| ≤ 1`. -/
+theorem cota_da_diferenca (s t : ℝ) {x : ℝ} (hx : |x| ≤ 1) :
+    ‖faseNaJanela t (x : ℂ) - faseNaJanela s (x : ℂ)‖ ≤ 6 * |t - s| := by
+  have hf : fase t (x : ℂ) = fase s (x : ℂ) * fase (t - s) (x : ℂ) := by
+    rw [← fase_add]
+    congr 1
+    ring
+  have e1 : faseNaJanela t (x : ℂ) - faseNaJanela s (x : ℂ) =
+      fase s (x : ℂ) * ((fase (t - s) (x : ℂ) - 1) * janela (x : ℂ)) := by
+    rw [faseNaJanela, faseNaJanela, hf]
+    ring
+  have hj : ‖janela (x : ℂ)‖ = |x * (1 - x)| := by
+    rw [janela, show (x : ℂ) * (1 - (x : ℂ)) = ((x * (1 - x) : ℝ) : ℂ) by push_cast; ring,
+      Complex.norm_real, Real.norm_eq_abs]
+  have hexp : ‖fase (t - s) (x : ℂ) - 1‖ ≤ |(t - s) * logRazao x| := by
+    rw [fase, Complex.ofReal_re, mul_comm _ Complex.I]
+    have := Real.norm_exp_I_mul_ofReal_sub_one_le (x := (t - s) * logRazao x)
+    rwa [Real.norm_eq_abs] at this
+  rw [e1, norm_mul, norma_da_fase, one_mul, norm_mul, hj]
+  calc ‖fase (t - s) (x : ℂ) - 1‖ * |x * (1 - x)| ≤ |(t - s) * logRazao x| * |x * (1 - x)| :=
+        mul_le_mul_of_nonneg_right hexp (abs_nonneg _)
+    _ = |t - s| * |x * (1 - x) * logRazao x| := by
+        rw [abs_mul, abs_mul (x * (1 - x))]
+        ring
+    _ ≤ |t - s| * 6 := mul_le_mul_of_nonneg_left (cota_do_log hx) (abs_nonneg _)
+    _ = 6 * |t - s| := by ring
+
 /-! ## 2. O resolvente e a janela -/
 
 variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [CompleteSpace E]
+
+section Resolvente
+
 variable (A : VonNeumannAlgebra E) (ξ : E)
 
 instance normal_do_resolvente : IsStarNormal (resolvente A ξ) :=
@@ -232,16 +304,41 @@ theorem norma_da_fase_na_janela (t : ℝ) (η : E) :
   have h2 : ‖opFase A ξ t η‖ ^ 2 = ‖opJanela A ξ η‖ ^ 2 := by rw [q, q, key]
   exact (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).mp h2
 
+/-- O espectro do resolvente está no disco unitário. -/
+theorem norma_no_espectro {z : ℂ} (hz : z ∈ spectrum ℂ (resolvente A ξ)) : ‖z‖ ≤ 1 := by
+  rcases subsingleton_or_nontrivial E with hE | hE
+  · exfalso
+    haveI : Subsingleton (E →L[ℂ] E) :=
+      ⟨fun f g => ContinuousLinearMap.ext fun v => Subsingleton.elim _ _⟩
+    exact (spectrum.mem_iff.mp hz) (isUnit_of_subsingleton _)
+  · exact (spectrum.norm_le_norm_of_mem hz).trans (o_resolvente_e_contracao A ξ)
+
+/-- ★★★ `‖h_t(R) − h_s(R)‖ ≤ 6|t − s|`. -/
+theorem cota_do_operador (s t : ℝ) : ‖opFase A ξ t - opFase A ξ s‖ ≤ 6 * |t - s| := by
+  rw [opFase, opFase, ← cfc_sub (faseNaJanela t) (faseNaJanela s) _
+    (continua_no_espectro A ξ t) (continua_no_espectro A ξ s)]
+  apply norm_cfc_le (by positivity)
+  intro z hz
+  have hzr := espectro_real A ξ hz
+  have hx : |z.re| ≤ 1 := by
+    have := norma_no_espectro A ξ hz
+    rw [hzr, Complex.norm_real, Real.norm_eq_abs] at this
+    exact this
+  rw [hzr]
+  exact cota_da_diferenca s t hx
+
+/-- A imagem da janela (densa). -/
+noncomputable abbrev imagemJanela : Submodule ℂ E :=
+  LinearMap.range (opJanela A ξ : E →ₗ[ℂ] E)
+
+end Resolvente
+
 /-! ## 3. O grupo modular, pela extensão da janela -/
 
 section Grupo
 
-variable {A ξ}
+variable {A : VonNeumannAlgebra E} {ξ : E}
 variable (hc : Ciclico A ξ) (hs : Separador A ξ)
-
-/-- A imagem da janela (densa). -/
-noncomputable abbrev imagemJanela (A : VonNeumannAlgebra E) (ξ : E) : Submodule ℂ E :=
-  LinearMap.range (opJanela A ξ : E →ₗ[ℂ] E)
 
 /-- A imagem da janela como cópia de `E` (a janela é injetiva). -/
 noncomputable def copia : E ≃ₗ[ℂ] imagemJanela A ξ :=
@@ -261,6 +358,7 @@ noncomputable def naJanela (t : ℝ) : imagemJanela A ξ →L[ℂ] E :=
       show ‖opFase A ξ t ((copia hc hs).symm w)‖ = ‖(w : E)‖
       rw [e, norma_da_fase_na_janela])
 
+include hc hs in
 theorem densa : DenseRange (imagemJanela A ξ).subtypeL := by
   have hd := imagem_densa (opJanela_autoadjunto A ξ)
     (fun v h => opJanela_zero A ξ hc hs h)
@@ -281,7 +379,7 @@ noncomputable def grupoModular (t : ℝ) : E →L[ℂ] E :=
 theorem o_grupo_na_janela (t : ℝ) (η : E) :
     grupoModular hc hs t (opJanela A ξ η) = opFase A ξ t η := by
   have e : opJanela A ξ η = (imagemJanela A ξ).subtypeL (copia hc hs η) := (copia_coe hc hs η).symm
-  rw [grupoModular, e, ContinuousLinearMap.extend_eq _ (densa hc hs) (uniforme hc hs)]
+  rw [grupoModular, e, ContinuousLinearMap.extend_eq _ (densa hc hs) uniforme]
   show opFase A ξ t ((copia hc hs).symm (copia hc hs η)) = _
   rw [LinearEquiv.symm_apply_apply]
 
@@ -304,6 +402,7 @@ theorem comuta_resolvente_janela (η : E) :
   exact congrArg (fun X : E →L[ℂ] E => X η) h
 
 /-- A janela ao quadrado também tem imagem densa. -/
+include hc hs in
 theorem densa_quadrado : DenseRange (opJanela A ξ * opJanela A ξ) := by
   have hG := opJanela_autoadjunto A ξ
   refine imagem_densa ?_ (fun v h => opJanela_zero A ξ hc hs (opJanela_zero A ξ hc hs h))
@@ -372,10 +471,50 @@ theorem o_grupo_comuta_com_o_resolvente (t : ℝ) :
   rw [mul_apply_eq_comp, mul_apply_eq_comp, o_grupo_na_janela,
     comuta_resolvente_janela, o_grupo_na_janela, comuta_resolvente_fase]
 
+/-- ★★★★ CONTINUIDADE FORTE: `t ↦ U_t v` é contínua para todo `v` (o grupo é um grupo unitário
+    fortemente contínuo a um parâmetro, o objeto do teorema de Stone). -/
+theorem continuidade_forte (v : E) : Continuous fun t : ℝ => grupoModular hc hs t v := by
+  have hd := imagem_densa (opJanela_autoadjunto A ξ) (fun v h => opJanela_zero A ξ hc hs h)
+  rw [Metric.continuous_iff]
+  intro s ε hε
+  obtain ⟨w, ⟨η, rfl⟩, hw⟩ := Metric.mem_closure_iff.mp (hd v) (ε / 3) (by positivity)
+  have hpos : 0 < 6 * ‖η‖ + 1 := by positivity
+  refine ⟨ε / (3 * (6 * ‖η‖ + 1)), by positivity, fun t ht => ?_⟩
+  rw [Real.dist_eq] at ht
+  have i1 : dist (grupoModular hc hs t v) (grupoModular hc hs t (opJanela A ξ η)) =
+      dist v (opJanela A ξ η) := by
+    rw [dist_eq_norm, dist_eq_norm, ← map_sub, isometria]
+  have i3 : dist (grupoModular hc hs s (opJanela A ξ η)) (grupoModular hc hs s v) =
+      dist v (opJanela A ξ η) := by
+    rw [dist_comm, dist_eq_norm, dist_eq_norm, ← map_sub, isometria]
+  have i2 : dist (grupoModular hc hs t (opJanela A ξ η)) (grupoModular hc hs s (opJanela A ξ η)) ≤
+      6 * |t - s| * ‖η‖ := by
+    rw [o_grupo_na_janela, o_grupo_na_janela, dist_eq_norm, ← sub_apply]
+    calc ‖(opFase A ξ t - opFase A ξ s) η‖ ≤ ‖opFase A ξ t - opFase A ξ s‖ * ‖η‖ :=
+          (opFase A ξ t - opFase A ξ s).le_opNorm η
+      _ ≤ 6 * |t - s| * ‖η‖ :=
+          mul_le_mul_of_nonneg_right (cota_do_operador A ξ s t) (norm_nonneg _)
+  have i4 : 6 * |t - s| * ‖η‖ < ε / 3 := by
+    have h5 : (6 * ‖η‖ + 1) * |t - s| < ε / 3 := by
+      calc (6 * ‖η‖ + 1) * |t - s| < (6 * ‖η‖ + 1) * (ε / (3 * (6 * ‖η‖ + 1))) :=
+            mul_lt_mul_of_pos_left ht hpos
+        _ = ε / 3 := by field_simp
+    nlinarith [abs_nonneg (t - s), norm_nonneg η]
+  calc dist (grupoModular hc hs t v) (grupoModular hc hs s v)
+      ≤ dist (grupoModular hc hs t v) (grupoModular hc hs t (opJanela A ξ η)) +
+        dist (grupoModular hc hs t (opJanela A ξ η)) (grupoModular hc hs s (opJanela A ξ η)) +
+        dist (grupoModular hc hs s (opJanela A ξ η)) (grupoModular hc hs s v) :=
+        dist_triangle4 _ _ _ _
+    _ < ε / 3 + ε / 3 + ε / 3 := by
+        rw [i1, i3]
+        linarith
+    _ = ε := by ring
+
 /-- ★★★★ O GRUPO MODULAR DE TODO ESTADO FIEL, PELO DOMÍNIO. Para toda álgebra de von Neumann
     `A` e todo `ξ` cíclico e separador, há uma família `U_t` (`= Δ_ψ^{it}`) de operadores
     limitados com `U_t (g(R)η) = h_t(R)η` na imagem da janela, `U_0 = 1`, `U_{s+t} = U_s U_t`,
-    unitária com `U_t* = U_{−t}`, que comuta com o resolvente `R = (1 + Δ_ψ)⁻¹`. -/
+    unitária com `U_t* = U_{−t}`, fortemente contínua, que comuta com o resolvente
+    `R = (1 + Δ_ψ)⁻¹`. -/
 theorem o_grupo_modular_pelo_dominio :
     (∀ t η, grupoModular hc hs t (opJanela A ξ η) = opFase A ξ t η) ∧
     grupoModular hc hs 0 = 1 ∧
@@ -383,9 +522,10 @@ theorem o_grupo_modular_pelo_dominio :
     (∀ t, star (grupoModular hc hs t) * grupoModular hc hs t = 1 ∧
       star (grupoModular hc hs t) = grupoModular hc hs (-t) ∧
       grupoModular hc hs t * star (grupoModular hc hs t) = 1) ∧
+    (∀ v, Continuous fun t : ℝ => grupoModular hc hs t v) ∧
     (∀ t, resolvente A ξ * grupoModular hc hs t = grupoModular hc hs t * resolvente A ξ) :=
   ⟨o_grupo_na_janela hc hs, o_grupo_no_zero hc hs, a_lei_do_grupo hc hs,
-    o_grupo_e_unitario hc hs, o_grupo_comuta_com_o_resolvente hc hs⟩
+    o_grupo_e_unitario hc hs, continuidade_forte hc hs, o_grupo_comuta_com_o_resolvente hc hs⟩
 
 end Grupo
 

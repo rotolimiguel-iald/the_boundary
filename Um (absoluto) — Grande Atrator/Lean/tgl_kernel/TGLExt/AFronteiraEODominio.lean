@@ -163,7 +163,7 @@ theorem existe_resolvente (ξ v : E) :
     have e1 : star (c • x) ξ = starRingEnd ℂ c • star x ξ := by
       rw [star_smul, Complex.star_def]
       rfl
-    simp only [WithLp.ofLp_sub, WithLp.ofLp_toLp, Prod.fst_sub, Prod.snd_sub, hu] at h0
+    simp only [WithLp.ofLp_sub, Prod.fst_sub, Prod.snd_sub, hu] at h0
     rw [e1] at h0
     exact h0
   have h1 := horto 1
@@ -433,8 +433,8 @@ theorem o_espectro_pelo_resolvente (ξ : E) (z : ℂ) :
       have e : z • μ • (resolvente A ξ) (B v) + v = μ • (B v - (resolvente A ξ) (B v)) := by
         rw [hBv]
         match_scalars
-        · rw [hμ]; first | (field_simp; ring) | field_simp
-        · rw [hμ]; first | (field_simp; ring) | field_simp
+        · rw [hμ]; field_simp; ring
+        · rw [hμ]; field_simp; ring
       rw [e]
       exact hg
     · show μ • (resolvente A ξ) (B (p.2 - z • p.1)) = p.1
@@ -443,8 +443,8 @@ theorem o_espectro_pelo_resolvente (ξ : E) (z : ℂ) :
       have hc : (resolvente A ξ) (B (p.2 - z • p.1)) = B ((resolvente A ξ) (p.2 - z • p.1)) := by rw [hBv, hvB]
       rw [hc, e2, map_sub (resolvente A ξ), map_smul (resolvente A ξ), e1, map_sub B, map_smul B, hvB p.1]
       match_scalars
-      · rw [hμ]; first | (field_simp; ring) | field_simp
-      · rw [hμ]; first | (field_simp; ring) | field_simp
+      · rw [hμ]; field_simp; ring
+      · rw [hμ]; field_simp
   · rintro ⟨hz1, hμ⟩ ⟨Rz, h1, h2⟩
     have hw : (1 + z) ≠ 0 := fun h => hz1 (by linear_combination h)
     rw [spectrum.mem_iff] at hμ
@@ -457,15 +457,15 @@ theorem o_espectro_pelo_resolvente (ξ : E) (z : ℂ) :
     · simp only [sub_apply, algebraMap_apply', smul_apply,
         add_apply, one_apply_eq_self, map_add, map_smul, hl]
       match_scalars
-      · first | (field_simp; ring) | field_simp
-      · first | (field_simp; ring) | field_simp
-      · first | (field_simp; ring) | field_simp
+      · field_simp
+      · field_simp; ring
+      · field_simp; ring
     · simp only [sub_apply, algebraMap_apply', smul_apply,
         add_apply, one_apply_eq_self, map_sub, map_smul, hr]
       match_scalars
-      · first | (field_simp; ring) | field_simp
-      · first | (field_simp; ring) | field_simp
-      · first | (field_simp; ring) | field_simp
+      · field_simp
+      · field_simp; ring
+      · field_simp; ring
 
 /-- ★★★★ O INVARIANTE DE CONNES PELOS RESOLVENTES: `S(A) = ⋂_ψ Sp(Δ_ψ)` é a interseção, sobre os
     estados fiéis, dos espectros LIMITADOS dos resolventes `(1 + Δ_ψ)⁻¹`, lidos por

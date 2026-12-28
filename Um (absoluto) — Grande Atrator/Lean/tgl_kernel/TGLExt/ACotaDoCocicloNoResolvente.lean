@@ -15,7 +15,8 @@ aproximados de razão `2ᵏ` em todo estado fiel), com o motivo «construir o co
 1. ★★★★ `o_espectro_do_resolvente_do_vacuo`: `σ(R_ω) = {0} ∪ {(1 + z)⁻¹ : z ∈ {0} ∪ {2ᵏ}}`,
    isto é `{0, 1} ∪ {1/(1 + 2ᵏ)}`: o espectro modular do vácuo lido num operador LIMITADO.
 2. ★★★★ `o_grupo_modular_de_cada_estado_de_cuntz`: TODO estado fiel de `M` tem o seu grupo
-   modular `U_t = Δ_ψ^{it}` (unitário, `U_0 = 1`, `U_{s+t} = U_s U_t`, comuta com `R_ψ`). O
+   modular `U_t = Δ_ψ^{it}` (unitário, `U_0 = 1`, `U_{s+t} = U_s U_t`, fortemente contínuo,
+   comuta com `R_ψ`). O
    motivo antigo da parede («falta `Δ_ψ^{it}`») está removido.
 3. ★★★ `o_resolvente_no_vacuo` e `o_resolvente_fora_do_vacuo`: `1/(1 + 2ᵏ) ∈ σ(R_ψ)` no vácuo e
    em toda a família `ψ = ω(k u* · u k)` de `OInvarianteDeConnesDeCuntz`.
@@ -124,9 +125,10 @@ theorem o_grupo_modular_de_cada_estado_de_cuntz {ξ : HGNS} (hc : Ciclico M ξ)
     ∃ U : ℝ → (HGNS →L[ℂ] HGNS),
       U 0 = 1 ∧ (∀ s t, U (s + t) = U s * U t) ∧
       (∀ t, star (U t) * U t = 1 ∧ star (U t) = U (-t) ∧ U t * star (U t) = 1) ∧
+      (∀ v, Continuous fun t : ℝ => U t v) ∧
       (∀ t, resolvente M ξ * U t = U t * resolvente M ξ) :=
   ⟨grupoModular hc hs, o_grupo_no_zero hc hs, a_lei_do_grupo hc hs, o_grupo_e_unitario hc hs,
-    o_grupo_comuta_com_o_resolvente hc hs⟩
+    continuidade_forte hc hs, o_grupo_comuta_com_o_resolvente hc hs⟩
 
 /-! ## 3. A parede no resolvente -/
 
@@ -185,6 +187,7 @@ theorem a_cota_do_cociclo_no_resolvente :
     (∀ ξ : HGNS, Ciclico M ξ → Separador M ξ → ∃ U : ℝ → (HGNS →L[ℂ] HGNS),
       U 0 = 1 ∧ (∀ s t, U (s + t) = U s * U t) ∧
       (∀ t, star (U t) * U t = 1 ∧ star (U t) = U (-t) ∧ U t * star (U t) = 1) ∧
+      (∀ v, Continuous fun t : ℝ => U t v) ∧
       (∀ t, resolvente M ξ * U t = U t * resolvente M ξ)) ∧
     (HipoteseDoCociclo → HipoteseDoResolvente) ∧
     (HipoteseDoResolvente ↔ invarianteS M = {0} ∪ Set.range potDois) :=

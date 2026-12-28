@@ -78,7 +78,7 @@ jobs:
         working-directory: "${{ env.K }}"
         run: |
           set -o pipefail
-          lake build "TGLExt.${{ matrix.M }}" 2>&1 | tee build.txt | grep -vE "^(✔|⣿|info: )" | tail -n 400
+          lake build "TGLExt.${{ matrix.M }}" 2>&1 | tee build.txt | grep -vE "^(✔|⣿|info: )" | head -n 600
       - name: Avisos do módulo
         if: steps.fonte.outputs.skip != '1'
         shell: bash
