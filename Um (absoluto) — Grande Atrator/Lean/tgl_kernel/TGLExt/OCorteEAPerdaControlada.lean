@@ -286,7 +286,7 @@ theorem decomposicao (ρ : Matrix Bool Bool ℂ) :
     ρ = (trace ρ / 2) • (1 : Matrix Bool Bool ℂ) + cz ρ • sz + cx ρ • sx + ca ρ • sa := by
   ext i j
   cases i <;> cases j <;>
-    simp [sz, sx, sa, cz, cx, ca, Matrix.trace, Fintype.sum_bool, Matrix.one_apply] <;> ring
+    simp [sz, sx, sa, cz, cx, ca, Matrix.trace] <;> ring
 
 /-- O gerador das duas leituras em coordenadas: `σ_z` e `σ_x` decaem com `betatgl`, a parte
     antissimétrica com `2·betatgl`. -/
@@ -298,8 +298,8 @@ theorem o_gerador_das_duas_leituras (betatgl : ℝ) (hb : 0 ≤ betatgl) (ρ : M
     o_gerador_impresso_e_a_leitura_com_a_taxa Px Px_idem Px_herm betatgl hb]
   ext i j
   cases i <;> cases j <;>
-    simp [leituraDe, Pz, Px, sz, sx, sa, cz, cx, ca, Matrix.mul_apply, Fintype.sum_bool,
-      Matrix.one_apply] <;> ring
+    simp [leituraDe, Pz, Px, sz, sx, sa, cz, cx, ca, Matrix.mul_apply, Matrix.one_apply,
+      -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;> ring
 
 /-- O transporte explícito das duas leituras. -/
 noncomputable def fluxoDasDuas (betatgl t : ℝ) (ρ : Matrix Bool Bool ℂ) : Matrix Bool Bool ℂ :=
@@ -317,23 +317,23 @@ theorem fluxoDasDuas_apply (betatgl t : ℝ) (ρ : Matrix Bool Bool ℂ) (i j : 
 theorem fluxoDasDuas_zero (betatgl : ℝ) (ρ : Matrix Bool Bool ℂ) : fluxoDasDuas betatgl 0 ρ = ρ := by
   ext i j
   cases i <;> cases j <;>
-    simp [fluxoDasDuas, sz, sx, sa, cz, cx, ca, Matrix.trace, Fintype.sum_bool,
-      Matrix.one_apply] <;> ring
+    simp [fluxoDasDuas, sz, sx, sa, cz, cx, ca, Matrix.trace] <;> ring
 
 theorem cz_fluxo (betatgl t : ℝ) (ρ : Matrix Bool Bool ℂ) :
     cz (fluxoDasDuas betatgl t ρ) = ((Real.exp (-(betatgl * t)) : ℝ) : ℂ) * cz ρ := by
   simp only [cz, fluxoDasDuas_apply]
-  simp [sz, sx, sa, Matrix.one_apply] <;> ring
+  simp [sz, sx, sa]
 
 theorem cx_fluxo (betatgl t : ℝ) (ρ : Matrix Bool Bool ℂ) :
     cx (fluxoDasDuas betatgl t ρ) = ((Real.exp (-(betatgl * t)) : ℝ) : ℂ) * cx ρ := by
   simp only [cx, fluxoDasDuas_apply]
-  simp [sz, sx, sa, Matrix.one_apply] <;> ring
+  simp [sz, sx, sa]
+  ring
 
 theorem ca_fluxo (betatgl t : ℝ) (ρ : Matrix Bool Bool ℂ) :
     ca (fluxoDasDuas betatgl t ρ) = ((Real.exp (-(2 * betatgl * t)) : ℝ) : ℂ) * ca ρ := by
   simp only [ca, fluxoDasDuas_apply]
-  simp [sz, sx, sa, Matrix.one_apply] <;> ring
+  simp [sz, sx, sa]
 
 /-- A derivada do decaimento exponencial. -/
 theorem deriv_exp_neg (c t : ℝ) :
@@ -373,7 +373,7 @@ theorem o_fluxo_das_duas_resolve (betatgl : ℝ) (hb : 0 ≤ betatgl) (ρ : Matr
     funext s
     exact fluxoDasDuas_apply betatgl s ρ i j
   rw [hf]
-  convert hd using 1
+  refine hd.congr_deriv ?_
   rw [o_gerador_das_duas_leituras betatgl hb, cz_fluxo, cx_fluxo, ca_fluxo]
   simp only [Matrix.add_apply, Matrix.smul_apply, smul_eq_mul]
   push_cast

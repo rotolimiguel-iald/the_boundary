@@ -241,7 +241,7 @@ theorem o_nome_pede_as_duas_contencoes :
 theorem em_dimensao_finita_ha_chao_e_nome {ι : Type*} [Fintype ι] [DecidableEq ι] [Nonempty ι]
     {A : Matrix ι ι ℂ} (hA : A.IsHermitian) :
     ∃ i, (∀ j, hA.eigenvalues i ≤ hA.eigenvalues j) ∧
-      A *ᵥ ⇑(hA.eigenvectorBasis i) = (hA.eigenvalues i) • ⇑(hA.eigenvectorBasis i) ∧
+      A.mulVec ⇑(hA.eigenvectorBasis i) = (hA.eigenvalues i) • ⇑(hA.eigenvectorBasis i) ∧
       hA.eigenvectorBasis i ≠ 0 := by
   obtain ⟨i, -, hi⟩ := Finset.univ.exists_min_image hA.eigenvalues Finset.univ_nonempty
   exact ⟨i, fun j => hi j (Finset.mem_univ j), hA.mulVec_eigenvectorBasis i,
@@ -273,7 +273,7 @@ theorem o_nivel_e_finito (lam : ℂ) : {p : ℝ | ((p : ℂ)) ^ 2 = lam}.Finite 
     rcases sq_eq_sq_iff_eq_or_eq_neg.mp hr with h1 | h1
     · simp [h1]
     · simp [h1]
-  · push_neg at h
+  · simp only [not_exists] at h
     have : {p : ℝ | ((p : ℂ)) ^ 2 = lam} = ∅ := by
       ext p
       simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
@@ -284,7 +284,7 @@ theorem o_nivel_e_finito (lam : ℂ) : {p : ℝ | ((p : ℂ)) ^ 2 = lam}.Finite 
 /-- ★★★ A PARTÍCULA LIVRE NÃO TEM LINHA: para todo `λ`, se `p² f = λ f` quase sempre então
     `f = 0` quase sempre. Não há estado ligado em energia nenhuma, nem no chão. -/
 theorem a_particula_livre_nao_tem_linha (lam : ℂ) (f : ℝ → ℂ)
-    (hf : ∀ᵐ p ∂volume, ((p : ℂ)) ^ 2 * f p = lam * f p) : f =ᵐ[volume] 0 := by
+    (hf : ∀ᵐ p ∂volume, (((p : ℝ) : ℂ)) ^ 2 * f p = lam * f p) : f =ᵐ[volume] 0 := by
   have h0 : volume {p : ℝ | ((p : ℂ)) ^ 2 = lam} = 0 := (o_nivel_e_finito lam).measure_zero _
   filter_upwards [hf, measure_eq_zero_iff_ae_notMem.mp h0] with p hp hpn
   have hpn' : ((p : ℂ)) ^ 2 ≠ lam := hpn
@@ -320,7 +320,7 @@ theorem o_chao_livre_e_aproximado (ε : ℝ) (hε : 0 < ε) :
     unfold energiaLivre
     simp_rw [he]
     rw [integral_indicator measurableSet_Icc, integral_Icc_eq_integral_Ioc,
-      ← intervalIntegral.integral_of_le hδpos.le, intervalIntegral.integral_pow]
+      ← intervalIntegral.integral_of_le hδpos.le, integral_pow]
     norm_num
   refine ⟨f, by rw [hm]; exact hδpos, ?_⟩
   rw [hm, hE]
@@ -334,7 +334,7 @@ theorem o_chao_livre_e_aproximado (ε : ℝ) (hε : 0 < ε) :
 theorem a_particula_livre_tem_chao_e_nao_tem_nome :
     (∀ f : ℝ → ℂ, 0 ≤ energiaLivre f) ∧
       (∀ ε : ℝ, 0 < ε → ∃ f : ℝ → ℂ, 0 < massa f ∧ energiaLivre f < ε * massa f) ∧
-      (∀ (lam : ℂ) (f : ℝ → ℂ), (∀ᵐ p ∂volume, ((p : ℂ)) ^ 2 * f p = lam * f p) →
+      (∀ (lam : ℂ) (f : ℝ → ℂ), (∀ᵐ p ∂volume, (((p : ℝ) : ℂ)) ^ 2 * f p = lam * f p) →
         f =ᵐ[volume] 0) :=
   ⟨a_particula_livre_tem_chao, o_chao_livre_e_aproximado, a_particula_livre_nao_tem_linha⟩
 
