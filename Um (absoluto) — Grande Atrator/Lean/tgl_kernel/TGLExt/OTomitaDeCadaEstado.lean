@@ -32,6 +32,11 @@ em forma padrão é um `ψ(x) = ⟨ξ, xξ⟩` assim), só com operadores limita
    `y ∈ A`, então `λ ∈ Sp(Δ_ψ)`.
 6. ★★★★ `zero_no_espectro`: se `‖xξ‖²/‖x*ξ‖²` é ilimitado em `A`, então `0 ∈ Sp(Δ_ψ)`.
 
+7. ★★★★ O auto-operador ANDA: só depende do estado (`autooperador_so_depende_do_estado`),
+   passa por isometrias do comutante (`autooperador_pelo_comutante`), pela órbita unitária
+   (`autooperador_transportado`: `x ↦ u x u*` para `uξ`) e por operadores auto-adjuntos que
+   comutam com ele (`adjunto_pela_densidade`: o estado `ψ(k · k)`).
+
 O cociclo de Radon–Nikodym `(Dψ : Dω)_t = Δ_{ψ,ω}^{it} Δ_ω^{−it}` pede as potências imaginárias
 de um operador ilimitado (teorema de Stone / cálculo funcional ilimitado, fora da Mathlib). O que
 ele ENTREGA ao espectro é exatamente o critério 5: por ele a parede de Connes deixa de falar de
@@ -349,7 +354,124 @@ theorem zero_no_espectro {ξ : E}
       _ ≤ ‖star x ξ‖ ^ 2 * (‖R‖ * ‖x ξ‖ ^ 2) := mul_le_mul_of_nonneg_left hθ (sq_nonneg _)
   nlinarith [mul_lt_mul_of_pos_right hlt hpos]
 
-/-! ## 7. Resumo -/
+/-! ## 7. O auto-operador anda: só depende do estado, passa pela órbita unitária e pelos
+    operadores que comutam com ele -/
+
+/-- Uma isometria (`u*u = 1`) preserva a norma. -/
+theorem norma_da_isometria {u : E →L[ℂ] E} (h : star u * u = 1) (v : E) : ‖u v‖ = ‖v‖ := by
+  have e : star u (u v) = v := congrArg (fun X : E →L[ℂ] E => X v) h
+  rw [norm_eq_sqrt_re_inner (𝕜 := ℂ) (u v), norm_eq_sqrt_re_inner (𝕜 := ℂ) v,
+    ← inner_star_esq u (u v) v, e]
+
+/-- ★★★ O AUTO-OPERADOR SÓ DEPENDE DO ESTADO: se `⟨aξ, bξ⟩ = ⟨aη, bη⟩` para todos `a, b ∈ A`
+    (o mesmo estado), os auto-operadores aproximados de `ξ` são os de `η`. -/
+theorem autooperador_so_depende_do_estado {ξ η : E}
+    (h : ∀ a ∈ A, ∀ b ∈ A, ⟪a ξ, b ξ⟫_ℂ = ⟪a η, b η⟫_ℂ) {l ε : ℝ} {x : E →L[ℂ] E}
+    (hx : AutooperadorAproximado A ξ l ε x) : AutooperadorAproximado A η l ε x := by
+  obtain ⟨hxA, hn, happ⟩ := hx
+  have hN : ∀ a ∈ A, ‖a η‖ = ‖a ξ‖ := fun a ha => by
+    rw [norm_eq_sqrt_re_inner (𝕜 := ℂ) (a η), norm_eq_sqrt_re_inner (𝕜 := ℂ) (a ξ), h a ha a ha]
+  refine ⟨hxA, by rw [hN x hxA, hn], fun y hy => ?_⟩
+  rw [hN y hy, hN (star y) (star_mem hy), ← h (star y) (star_mem hy) (star x) (star_mem hxA),
+    ← h x hxA y hy]
+  exact happ y hy
+
+/-- ★★★ Uma isometria do comutante não muda o estado: para `w ∈ A′` com `w*w = 1`, os
+    auto-operadores de `ξ` são os de `wξ`. -/
+theorem autooperador_pelo_comutante {ξ : E} {w : E →L[ℂ] E} (hw : w ∈ A.commutant)
+    (hw1 : star w * w = 1) {l ε : ℝ} {x : E →L[ℂ] E}
+    (hx : AutooperadorAproximado A ξ l ε x) : AutooperadorAproximado A (w ξ) l ε x := by
+  have ca : ∀ c ∈ A, c (w ξ) = w (c ξ) := fun c hc =>
+    congrArg (fun T : E →L[ℂ] E => T ξ) ((VonNeumannAlgebra.mem_commutant_iff.mp hw) c hc)
+  refine autooperador_so_depende_do_estado A (fun a ha b hb => ?_) hx
+  have e : star w (w (a ξ)) = a ξ := congrArg (fun X : E →L[ℂ] E => X (a ξ)) hw1
+  rw [ca a ha, ca b hb, ← inner_star_esq w (w (a ξ)) (b ξ), e]
+
+/-- ★★★★ TRANSPORTE UNITÁRIO: se `x` é auto-operador de razão `λ` e erro `ε` para `ξ`, e
+    `u ∈ A` é unitário, então `u x u*` é auto-operador de razão `λ` e erro `ε` para `uξ` (o
+    estado `ψ ∘ Ad u*`). -/
+theorem autooperador_transportado {ξ : E} {u : E →L[ℂ] E} (hu : u ∈ A)
+    (hu1 : star u * u = 1) (hu2 : u * star u = 1) {l ε : ℝ} {x : E →L[ℂ] E}
+    (hx : AutooperadorAproximado A ξ l ε x) :
+    AutooperadorAproximado A (u ξ) l ε (u * x * star u) := by
+  obtain ⟨hxA, hn, happ⟩ := hx
+  have e1 : ∀ v, star u (u v) = v := fun v => congrArg (fun X : E →L[ℂ] E => X v) hu1
+  have hu2' : star (star u) * star u = 1 := by rw [star_star]; exact hu2
+  refine ⟨mul_mem (mul_mem hu hxA) (star_mem hu), ?_, fun y hy => ?_⟩
+  · show ‖u (x (star u (u ξ)))‖ = 1
+    rw [e1, norma_da_isometria hu1, hn]
+  · have h := happ _ (mul_mem (mul_mem (star_mem hu) hy) hu)
+    have s1 : star (u * x * star u) = u * star x * star u := by
+      simp only [star_mul, star_star, mul_assoc]
+    have s2 : star (star u * y * u) = star u * star y * u := by
+      simp only [star_mul, star_star, mul_assoc]
+    rw [s2] at h
+    have a1 : (star u * star y * u) ξ = star u (star y (u ξ)) := rfl
+    have a2 : (star u * y * u) ξ = star u (y (u ξ)) := rfl
+    have a3 : (u * star x * star u) (u ξ) = u (star x ξ) := by
+      show u (star x (star u (u ξ))) = _
+      rw [e1]
+    have a4 : (u * x * star u) (u ξ) = u (x ξ) := by
+      show u (x (star u (u ξ))) = _
+      rw [e1]
+    have n1 : ‖star u (y (u ξ))‖ = ‖y (u ξ)‖ := norma_da_isometria hu2' _
+    have n2 : ‖star u (star y (u ξ))‖ = ‖star y (u ξ)‖ := norma_da_isometria hu2' _
+    have i1 : ⟪star u (star y (u ξ)), star x ξ⟫_ℂ = ⟪star y (u ξ), u (star x ξ)⟫_ℂ :=
+      inner_star_esq u _ _
+    have i2 : ⟪x ξ, star u (y (u ξ))⟫_ℂ = ⟪u (x ξ), y (u ξ)⟫_ℂ := inner_star_dir u _ _
+    rw [a1, a2, n1, n2, i1, i2] at h
+    rw [s1, a3, a4]
+    exact h
+
+/-- ★★★ TRANSPORTE POR UM OPERADOR QUE COMUTA: se `(x*ξ, λ·xξ)` está no gráfico de `S*` de `ξ`
+    e `k ∈ A` é auto-adjunto e comuta com `x`, então `(x*(kξ), λ·x(kξ))` está no gráfico de
+    `S*` de `kξ` (o estado `ψ(k · k)`). -/
+theorem adjunto_pela_densidade {ξ : E} {x k : E →L[ℂ] E} {l : ℝ} (hk : k ∈ A)
+    (hks : star k = k) (hxk : k * x = x * k)
+    (h : (star x ξ, (l : ℂ) • x ξ) ∈ grafoAdj A ξ) :
+    (star x (k ξ), (l : ℂ) • x (k ξ)) ∈ grafoAdj A (k ξ) := by
+  have hxk' : star x * k = k * star x := by
+    have e := congrArg star hxk
+    rwa [star_mul, star_mul, hks] at e
+  intro y hy
+  have e : ⟪star (k * y * k) ξ, star x ξ⟫_ℂ = ⟪(l : ℂ) • x ξ, (k * y * k) ξ⟫_ℂ :=
+    h (k * y * k) (mul_mem (mul_mem hk hy) hk)
+  have s : star (k * y * k) = k * star y * k := by
+    simp only [star_mul, hks, mul_assoc]
+  rw [s] at e
+  have a3 : (k * star y * k) ξ = k (star y (k ξ)) := rfl
+  have a4 : (k * y * k) ξ = k (y (k ξ)) := rfl
+  rw [a3, a4] at e
+  show ⟪star y (k ξ), star x (k ξ)⟫_ℂ = ⟪(l : ℂ) • x (k ξ), y (k ξ)⟫_ℂ
+  have a1 : star x (k ξ) = k (star x ξ) := congrArg (fun T : E →L[ℂ] E => T ξ) hxk'
+  have a2 : x (k ξ) = k (x ξ) := (congrArg (fun T : E →L[ℂ] E => T ξ) hxk).symm
+  have a5 : (l : ℂ) • k (x ξ) = k ((l : ℂ) • x ξ) := (map_smul k _ _).symm
+  have i1 : ⟪star k (star y (k ξ)), star x ξ⟫_ℂ = ⟪star y (k ξ), k (star x ξ)⟫_ℂ :=
+    inner_star_esq k _ _
+  have i2 : ⟪(l : ℂ) • x ξ, star k (y (k ξ))⟫_ℂ = ⟪k ((l : ℂ) • x ξ), y (k ξ)⟫_ℂ :=
+    inner_star_dir k _ _
+  rw [hks] at i1 i2
+  rw [a1, a2, a5, ← i1, ← i2]
+  exact e
+
+/-- ★★★ Um auto-operador exato não nulo, normalizado, é auto-operador aproximado de todo erro. -/
+theorem autooperador_normalizado {ξ : E} {x : E →L[ℂ] E} (hx : x ∈ A) {l : ℝ}
+    (h : (star x ξ, (l : ℂ) • x ξ) ∈ grafoAdj A ξ) (hne : x ξ ≠ 0) {ε : ℝ} (hε : 0 ≤ ε) :
+    AutooperadorAproximado A ξ l ε (((‖x ξ‖⁻¹ : ℝ) : ℂ) • x) := by
+  have hpos : 0 < ‖x ξ‖ := norm_pos_iff.mpr hne
+  refine autooperador_exato A (A.toStarSubalgebra.smul_mem hx _) ?_ ?_ hε
+  · show ‖((‖x ξ‖⁻¹ : ℝ) : ℂ) • x ξ‖ = 1
+    rw [norm_smul, Complex.norm_real, Real.norm_eq_abs, abs_of_pos (inv_pos.mpr hpos),
+      inv_mul_cancel₀ hpos.ne']
+  · have h' := adj_smul_real A h ‖x ξ‖⁻¹
+    have e1 : star (((‖x ξ‖⁻¹ : ℝ) : ℂ) • x) = ((‖x ξ‖⁻¹ : ℝ) : ℂ) • star x := by
+      rw [star_smul, Complex.star_def, Complex.conj_ofReal]
+    rw [e1]
+    show (((‖x ξ‖⁻¹ : ℝ) : ℂ) • star x ξ, (l : ℂ) • (((‖x ξ‖⁻¹ : ℝ) : ℂ) • x ξ)) ∈ grafoAdj A ξ
+    rw [smul_comm]
+    exact h'
+
+/-! ## 8. Resumo -/
 
 /-- ★★★★ TOMITA DE CADA ESTADO FIEL, SEM TEOREMA ESPECTRAL: para todo vetor cíclico e
     separador `ξ` de uma álgebra de von Neumann `A`,

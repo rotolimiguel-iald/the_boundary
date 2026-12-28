@@ -32,6 +32,11 @@ de razão `2ᵏ` (`AutooperadorAproximado`), uma afirmação sobre `M` e `ψ`, s
 É o que o cociclo de Radon–Nikodym `(Dψ : Dω)_t` transporta de `ω` para `ψ`; construir o
 cociclo pede `Δ_ψ^{it}` (teorema de Stone e cálculo funcional ilimitado, fora da Mathlib).
 * ★★★ `o_cociclo_no_vacuo`: ela VALE para `ψ = ω` (auto-operadores exatos `S_μS_ν*`).
+* ★★★★ `a_parede_fora_do_vacuo`: ela VALE também em toda a família `ψ = ω(k u* · u k)`, com
+  `k ∈ M` diagonal (`k S_{μ₀} = c S_{μ₀}`, `c ≠ 0` real), `u ∈ M` unitário, e em todo vetor
+  `w u k Ω` com `w ∈ M′` isometria: o auto-operador anda pelo estado, pela órbita unitária e
+  pelos operadores que comutam com ele (`OTomitaDeCadaEstado`, seção 7). O que fica de fora são
+  os estados que não se escrevem assim; para eles o transporte é o próprio cociclo.
 * ★★★★ `o_tipo_III_meio_dado_o_cociclo`: com ela, `S(M) = {0} ∪ {2ᵏ}` e `λ = 1/2`.
 * `hipotese_de_connes_do_cociclo`: ela dá a antiga `HipoteseDeConnes (S(M))` e a geral.
 -/
@@ -247,7 +252,7 @@ theorem palavra_pequena (ξ : HGNS) (n : ℕ) :
       linarith
     · refine ⟨μ ++ [true], ?_⟩
       rw [e, hp]
-      push_neg at h0
+      push Not at h0
       linarith
 
 theorem isometria_palavra (μ : List Bool) (ξ : HGNS) : ‖Sw μ ξ‖ ^ 2 = ‖ξ‖ ^ 2 := by
@@ -329,7 +334,7 @@ theorem se_e_III_lambda_entao_lambda_e_potencia_de_meio (q : ℝ) (hq0 : 0 < q) 
   · have hj' : (2 : ℝ) ^ j = q := Complex.ofReal_injective hj
     have hjneg : j < 0 := by
       by_contra hc
-      push_neg at hc
+      push Not at hc
       have : (1 : ℝ) ≤ (2 : ℝ) ^ j := one_le_zpow₀ (by norm_num) hc
       linarith
     obtain ⟨n, rfl⟩ : ∃ n : ℕ, j = -(n : ℤ) := ⟨(-j).toNat, by omega⟩
@@ -369,6 +374,107 @@ theorem o_cociclo_no_vacuo (k : ℤ) (ε : ℝ) (hε : 0 < ε) :
       rw [opM_vacuo]
     rw [e1, e2, smul_comm]
     exact h
+
+/-! ## 8. A parede fora do vácuo: estados diagonais e órbita unitária -/
+
+theorem lag_prefixo (μ0 : List Bool) (m : Mono) :
+    lag ((μ0 ++ m.1, μ0 ++ m.2) : Mono) = lag m := by
+  simp only [lag, List.length_append]
+  omega
+
+theorem opM_prefixo (μ0 : List Bool) (m : Mono) :
+    opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) = Sw μ0 * opM m * star (Sw μ0) := by
+  show Sw (μ0 ++ m.1) * star (Sw (μ0 ++ m.2)) = Sw μ0 * (Sw m.1 * star (Sw m.2)) * star (Sw μ0)
+  rw [Sw_append, Sw_append, star_mul]
+  simp only [mul_assoc]
+
+/-- ★★★★ A PAREDE VALE NOS ESTADOS DIAGONAIS: se `k ∈ M` é auto-adjunto e age como o escalar real
+    `c ≠ 0` na imagem de uma palavra `S_{μ₀}` (`k S_{μ₀} = c S_{μ₀}`; por exemplo
+    `k = Σ_{|μ|=n} c_μ S_μS_μ*` com `c_μ ≠ 0`), o estado `ψ = ⟨kΩ, · kΩ⟩ = ω(k · k)` tem
+    auto-operadores EXATOS de toda razão `2ʲ`: `S_{μ₀α}S_{μ₀β}*`, que comutam com `k`. -/
+theorem o_cociclo_nos_estados_diagonais {k : HGNS →L[ℂ] HGNS} (hk : k ∈ M) (hks : star k = k)
+    {μ0 : List Bool} {c : ℝ} (hc : c ≠ 0) (hkμ : k * Sw μ0 = (c : ℂ) • Sw μ0)
+    (j : ℤ) (ε : ℝ) (hε : 0 < ε) :
+    ∃ x, AutooperadorAproximado M (k vacuo) ((2 : ℝ) ^ j) ε x := by
+  obtain ⟨m, hm, -, -⟩ := P_nao_nulo (-j)
+  have hkμ' : star (Sw μ0) * k = (c : ℂ) • star (Sw μ0) := by
+    have e := congrArg star hkμ
+    rwa [star_mul, hks, star_smul, Complex.star_def, Complex.conj_ofReal] at e
+  have hkx : k * opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) =
+      (c : ℂ) • opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) := by
+    rw [opM_prefixo]
+    calc k * (Sw μ0 * opM m * star (Sw μ0)) = (k * Sw μ0) * opM m * star (Sw μ0) := by
+          simp only [mul_assoc]
+      _ = (c : ℂ) • (Sw μ0 * opM m * star (Sw μ0)) := by
+          rw [hkμ, smul_mul_assoc, smul_mul_assoc]
+  have hxk : opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) * k =
+      (c : ℂ) • opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) := by
+    rw [opM_prefixo]
+    calc Sw μ0 * opM m * star (Sw μ0) * k = Sw μ0 * opM m * (star (Sw μ0) * k) := by
+          simp only [mul_assoc]
+      _ = (c : ℂ) • (Sw μ0 * opM m * star (Sw μ0)) := by
+          rw [hkμ', mul_smul_comm]
+  have hcomm : k * opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) =
+      opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) * k := by rw [hkx, hxk]
+  have hadj := adjunto_vacuo ((μ0 ++ m.1, μ0 ++ m.2) : Mono)
+  rw [lag_prefixo, hm, neg_neg] at hadj
+  have hadj' : (star (opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono)) vacuo,
+      (((2 : ℝ) ^ j : ℝ) : ℂ) • opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) vacuo) ∈ grafoAdj M vacuo := by
+    rw [star_opM, opM_vacuo, opM_vacuo]
+    exact hadj
+  have h2 := adjunto_pela_densidade M hk hks hcomm hadj'
+  have hne : opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) (k vacuo) ≠ 0 := by
+    have e : opM ((μ0 ++ m.1, μ0 ++ m.2) : Mono) (k vacuo) =
+        (c : ℂ) • vec ((μ0 ++ m.1, μ0 ++ m.2) : Mono) := by
+      rw [← opM_vacuo]
+      exact congrArg (fun T : HGNS →L[ℂ] HGNS => T vacuo) hxk
+    rw [e]
+    exact smul_ne_zero (Complex.ofReal_ne_zero.mpr hc) (vec_ne_zero _)
+  exact ⟨_, autooperador_normalizado M (opM_mem _) h2 hne hε.le⟩
+
+/-- ★★★★ A PAREDE DO COCICLO FORA DO VÁCUO: para `k ∈ M` diagonal como acima, `u ∈ M` unitário e
+    `w ∈ M′` isometria, o estado de `ξ = w u k Ω`, isto é `ψ = ω(k u* · u k)`, tem auto-operadores
+    exatos de toda razão `2ʲ` (`u S_{μ₀α}S_{μ₀β}* u*`, normalizados); logo
+    `{0} ∪ {2ᵏ} ⊆ Sp(Δ_ψ)` para todos esses estados. -/
+theorem a_parede_fora_do_vacuo {k u w : HGNS →L[ℂ] HGNS} (hk : k ∈ M) (hks : star k = k)
+    {μ0 : List Bool} {c : ℝ} (hc : c ≠ 0) (hkμ : k * Sw μ0 = (c : ℂ) • Sw μ0)
+    (hu : u ∈ M) (hu1 : star u * u = 1) (hu2 : u * star u = 1)
+    (hw : w ∈ M.commutant) (hw1 : star w * w = 1) :
+    (∀ j : ℤ, ∀ ε : ℝ, 0 < ε →
+      ∃ x, AutooperadorAproximado M (w (u (k vacuo))) ((2 : ℝ) ^ j) ε x) ∧
+    {0} ∪ Set.range potDois ⊆ espectroDe M (w (u (k vacuo))) := by
+  have hA : ∀ j : ℤ, ∀ ε : ℝ, 0 < ε →
+      ∃ x, AutooperadorAproximado M (w (u (k vacuo))) ((2 : ℝ) ^ j) ε x := by
+    intro j ε hε
+    obtain ⟨x, hx⟩ := o_cociclo_nos_estados_diagonais hk hks hc hkμ j ε hε
+    exact ⟨_, autooperador_pelo_comutante M hw hw1 (autooperador_transportado M hu hu1 hu2 hx)⟩
+  have hkv : k vacuo ≠ 0 := by
+    intro h0
+    have hk0 : k = 0 := separador_vacuo k hk h0
+    have hc' : (c : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr hc
+    have hS : Sw μ0 = 0 := by
+      have e : Sw μ0 = (c : ℂ)⁻¹ • ((c : ℂ) • Sw μ0) := by
+        rw [smul_smul, inv_mul_cancel₀ hc', one_smul]
+      rw [e, ← hkμ, hk0, zero_mul, smul_zero]
+    have h3 := isometria_palavra μ0 vacuo
+    rw [hS, zero_apply, norm_zero] at h3
+    have h4 : ‖vacuo‖ ^ 2 = 0 := by linarith
+    exact vacuo_ne (norm_eq_zero.mp ((pow_eq_zero_iff two_ne_zero).mp h4))
+  have hxi : w (u (k vacuo)) ≠ 0 := by
+    intro h0
+    apply hkv
+    have n1 := norma_da_isometria hw1 (u (k vacuo))
+    have n2 := norma_da_isometria hu1 (k vacuo)
+    rw [h0, norm_zero] at n1
+    rw [← norm_eq_zero, ← n2, ← n1]
+  refine ⟨hA, ?_⟩
+  rintro z (h0 | ⟨j, rfl⟩)
+  · rw [Set.mem_singleton_iff] at h0
+    subst h0
+    exact zero_em_todo_estado hxi
+  · exact o_criterio_dos_autooperadores M (hA j)
+
+/-! ## 9. O tipo III_½ dado o cociclo -/
 
 /-- ★★★★ O TIPO III_½ DADO O COCICLO: com a `HipoteseDoCociclo`, o invariante INTRÍNSECO é
     `S(M) = {0} ∪ {2ᵏ}`, e o único `λ ∈ (0, 1)` com `S(M) ∖ {0} = {λᵏ}` é `1/2`. -/
