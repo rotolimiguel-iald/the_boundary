@@ -53,9 +53,7 @@ theorem prob_mono {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
   unfold prob
   have := card_pos' N
   gcongr
-  intro ε hε
-  rw [mem_filter] at hε ⊢
-  exact ⟨hε.1, h ε hε.2⟩
+  exact h _
 
 theorem prob_congr {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
     (h : ∀ ε, A ε ↔ B ε) : prob N A = prob N B := by
