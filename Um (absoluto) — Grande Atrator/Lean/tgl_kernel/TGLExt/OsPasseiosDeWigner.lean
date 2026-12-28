@@ -10,7 +10,7 @@ namespace TGLExt.OsPasseiosDeWigner
 
 open Finset
 
-variable {α : Type*} [DecidableEq α]
+variable {α : Type*}
 
 /-! ## Passeios, arestas e vértices -/
 
@@ -23,13 +23,6 @@ def arestas : α → List α → List (Sym2 α)
 def fim : α → List α → α
   | x, [] => x
   | _, y :: l => fim y l
-
-/-- Os vértices visitados pelo passeio. -/
-def vert (x : α) (l : List α) : Finset α := insert x l.toFinset
-
-/-- As arestas distintas que não são laços. -/
-def arestasNL (x : α) (l : List α) : Finset (Sym2 α) :=
-  (arestas x l).toFinset.filter (fun e => ¬ e.IsDiag)
 
 @[simp] theorem arestas_nil (x : α) : arestas x [] = [] := rfl
 @[simp] theorem arestas_cons (x y : α) (l : List α) :
@@ -52,6 +45,15 @@ theorem length_arestas (x : α) (l : List α) : (arestas x l).length = l.length 
   induction l generalizing x with
   | nil => rfl
   | cons y l ih => simp [ih]
+
+variable [DecidableEq α]
+
+/-- Os vértices visitados pelo passeio. -/
+def vert (x : α) (l : List α) : Finset α := insert x l.toFinset
+
+/-- As arestas distintas que não são laços. -/
+def arestasNL (x : α) (l : List α) : Finset (Sym2 α) :=
+  (arestas x l).toFinset.filter (fun e => ¬ e.IsDiag)
 
 theorem vert_cons (x y : α) (l : List α) : vert x (y :: l) = insert x (vert y l) := by
   simp [vert]
@@ -282,7 +284,7 @@ theorem ParL.even_count {L : List (Sym2 α)} (h : ParL L) (e : Sym2 α) : Even (
   by_cases he : e ∈ L
   · exact h e he
   · rw [List.count_eq_zero_of_not_mem he]
-    exact even_zero
+    exact ⟨0, rfl⟩
 
 theorem parL_of_even_count {L : List (Sym2 α)} (h : ∀ e, Even (L.count e)) : ParL L :=
   fun e _ => h e
@@ -295,11 +297,11 @@ theorem dois_le_count {L : List (Sym2 α)} (h : ParL L) {e : Sym2 α} (he : e �
 
 /-- ★★ Numa lista par, cada aresta distinta pesa pelo menos dois. -/
 theorem dois_card_le_length {L : List (Sym2 α)} (h : ParL L) : 2 * #L.toFinset ≤ L.length := by
-  rw [← sum_toFinset_count_eq_length, mul_comm, ← smul_eq_mul, ← sum_const]
+  rw [← List.sum_toFinset_count_eq_length, mul_comm, ← smul_eq_mul, ← sum_const]
   exact sum_le_sum fun e he => dois_le_count h (List.mem_toFinset.mp he)
 
 theorem even_length {L : List (Sym2 α)} (h : ParL L) : Even L.length := by
-  rw [← sum_toFinset_count_eq_length, even_iff_two_dvd]
+  rw [← List.sum_toFinset_count_eq_length, even_iff_two_dvd]
   exact dvd_sum fun e he => even_iff_two_dvd.mp (h e (List.mem_toFinset.mp he))
 
 theorem parL_append {L₁ L₂ : List (Sym2 α)} (h₁ : ParL L₁) (h₂ : ParL L₂) : ParL (L₁ ++ L₂) :=
@@ -344,7 +346,7 @@ theorem maximo_conta_dois {x : α} {l : List α} (h : ParL (arestas x l))
     (hm : 2 * #(vert x l) = l.length + 2) {e : Sym2 α} (he : e ∈ arestas x l) :
     (arestas x l).count e = 2 := by
   have hD := maximo_card_D h hm
-  have hs := sum_toFinset_count_eq_length (arestas x l)
+  have hs := List.sum_toFinset_count_eq_length (arestas x l)
   rw [length_arestas] at hs
   have hge : ∀ f ∈ (arestas x l).toFinset, 2 ≤ (arestas x l).count f :=
     fun f hf => dois_le_count h (List.mem_toFinset.mp hf)
@@ -381,7 +383,7 @@ theorem separa_aresta {x : α} {l : List α} {e : Sym2 α} (he : e ∈ arestas x
       obtain ⟨p, z, q, rfl, h1, h2⟩ := ih (he.resolve_left h)
       refine ⟨y :: p, z, q, rfl, h1, ?_⟩
       rw [arestas_cons, List.mem_cons]
-      push_neg
+      push Not
       exact ⟨h, h2⟩
 
 theorem separa_vertice {x v : α} {l : List α} (hv : v ∈ vert x l) :
@@ -408,6 +410,7 @@ theorem primeira_ocorrencia {r : α} {l : List α} (h : r ∈ l) :
     · obtain ⟨u, R, rfl, hu⟩ := ih ((List.mem_cons.mp h).resolve_left (Ne.symm hy))
       exact ⟨y :: u, R, rfl, by simp [hu, Ne.symm hy]⟩
 
+omit [DecidableEq α] in
 theorem separa_unica {r : α} {q : List α} : ∀ {q' R R' : List α}, r ∉ q → r ∉ q' →
     q ++ r :: R = q' ++ r :: R' → q = q' ∧ R = R' := by
   induction q with
@@ -580,7 +583,7 @@ theorem decompoe {S : Finset α} {r : α} {k : ℕ} {l : List α} (hl : l ∈ ar
     have := List.count_pos_iff.mpr h
     omega
   have hfR : fim r R = r := by
-    rw [fim_append, fim_cons, fim_cons, hb] at hfim
+    rw [fim_append, fim_cons] at hfim
     exact hfim
   have hdisj : Disjoint (vert a u) (vert r R) := by
     rw [disjoint_left]
@@ -867,7 +870,7 @@ theorem card_poucos (S : Finset α) (n : ℕ) : ∀ t : ℕ,
           = (listas S n).filter (fun l => #l.toFinset ≤ t) := by
         ext l
         simp only [mem_filter]
-        omega
+        exact and_congr_right fun _ => by omega
       rw [e]
       have hA := ih (t + 1)
       have hB := ih t
@@ -881,116 +884,25 @@ theorem card_poucos (S : Finset α) (n : ℕ) : ∀ t : ℕ,
             (t + 1) ^ n * (#S + 1) ^ t * #S := by gcongr
         _ ≤ (t + 1 + 1) ^ n * (#S + 1) ^ (t + 1) * (t + 1) +
             (t + 1 + 1) ^ n * (#S + 1) ^ (t + 1) := by
-            gcongr
-            calc (t + 1) ^ n * (#S + 1) ^ t * #S = (t + 1) ^ n * ((#S + 1) ^ t * #S) := by ring
-              _ ≤ (t + 1 + 1) ^ n * (#S + 1) ^ (t + 1) := Nat.mul_le_mul hp hq
+            have h3 : (t + 1) ^ n * (#S + 1) ^ t * #S ≤ (t + 1 + 1) ^ n * (#S + 1) ^ (t + 1) :=
+              calc (t + 1) ^ n * (#S + 1) ^ t * #S = (t + 1) ^ n * ((#S + 1) ^ t * #S) := by ring
+                _ ≤ (t + 1 + 1) ^ n * (#S + 1) ^ (t + 1) := Nat.mul_le_mul hp hq
+            exact Nat.add_le_add_left h3 _
         _ = (t + 1 + 1) ^ (n + 1) * (#S + 1) ^ (t + 1) := by ring
 
+omit [DecidableEq α] in
 theorem card_filtro_produto {β : Type*} (s : Finset β) (L : Finset (List α))
     (p : β × List α → Prop) [DecidablePred p] :
     #((s ×ˢ L).filter p) = ∑ r ∈ s, #(L.filter fun l => p (r, l)) := by
   rw [card_filter, sum_product]
   exact sum_congr rfl fun r _ => (card_filter _ _).symm
 
-/-! ## Os passeios fechados de `α` -/
-
-section Fechados
-
-variable [Fintype α]
-
-/-- Os passeios fechados de comprimento `m`: raiz `r` e lista `l` com `fim r l = r`. -/
-def fechados (m : ℕ) : Finset (α × List α) :=
-  (univ ×ˢ listas univ m).filter fun w => fim w.1 w.2 = w.1
-
-theorem mem_fechados {m : ℕ} {w : α × List α} :
-    w ∈ fechados m ↔ w.2.length = m ∧ fim w.1 w.2 = w.1 := by
-  simp [fechados, mem_listas]
-
-theorem card_poucos_passeios (m t : ℕ) :
-    #((univ ×ˢ listas (univ : Finset α) m).filter fun w => #(vert w.1 w.2) ≤ t)
-      ≤ (t + 1) ^ (m + 1) * (Fintype.card α + 1) ^ t := by
-  have h := card_poucos (univ : Finset α) (m + 1) t
-  rw [card_univ] at h
-  refine le_trans (card_le_card_of_injOn (fun w => w.1 :: w.2) ?_ ?_) h
-  · intro w hw
-    simp only [coe_filter, Set.mem_setOf_eq, mem_product, mem_univ, true_and] at hw
-    simp only [coe_filter, Set.mem_setOf_eq]
-    refine ⟨?_, ?_⟩
-    · rw [listas, mem_image]
-      exact ⟨w, mem_product.mpr ⟨mem_univ _, hw.1⟩, rfl⟩
-    · simpa [vert] using hw.2
-  · intro w _ w' _ h
-    simp only [List.cons.injEq] at h
-    exact Prod.ext h.1 h.2
-
-/-- O número de passeios fechados pares de comprimento `m` (é `E tr(Xᵐ)` para sinais ±1). -/
-def numPares (m : ℕ) : ℕ := #((fechados (α := α) m).filter fun w => ParL (arestas w.1 w.2))
-
-/-- ★★★ Os momentos ímpares: não há passeio fechado par de comprimento ímpar. -/
-theorem numPares_impar (k : ℕ) : numPares (α := α) (2 * k + 1) = 0 := by
-  rw [numPares, card_eq_zero, filter_eq_empty_iff]
-  intro w hw hp
-  obtain ⟨r, hr⟩ := even_length hp
-  rw [length_arestas, (mem_fechados.mp hw).1] at hr
-  omega
-
-theorem desc_le_pow_cota (N : ℕ) : ∀ k : ℕ,
-    N ^ (k + 1) ≤ N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ k := by
-  intro k
-  induction k with
-  | zero => simp
-  | succ k ih =>
-    have h1 : N * N.descFactorial (k + 1) ≤ N.descFactorial (k + 2) + (k + 1) * N ^ (k + 1) := by
-      rw [Nat.descFactorial_succ]
-      have h2 : N.descFactorial (k + 1) ≤ N ^ (k + 1) := Nat.descFactorial_le_pow N (k + 1)
-      have h3 : N ≤ (N - (k + 1)) + (k + 1) := by omega
-      calc N * N.descFactorial (k + 1) ≤ ((N - (k + 1)) + (k + 1)) * N.descFactorial (k + 1) :=
-            Nat.mul_le_mul_right _ h3
-        _ = (N - (k + 1)) * N.descFactorial (k + 1) + (k + 1) * N.descFactorial (k + 1) := by ring
-        _ ≤ (N - (k + 1)) * N.descFactorial (k + 1) + (k + 1) * N ^ (k + 1) := by gcongr
-    calc N ^ (k + 1 + 1) = N * N ^ (k + 1) := by ring
-      _ ≤ N * (N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ k) := Nat.mul_le_mul_left _ ih
-      _ = N * N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) := by ring
-      _ ≤ N.descFactorial (k + 2) + (k + 1) * N ^ (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) := by
-          gcongr
-      _ ≤ N.descFactorial (k + 1 + 1) + (k + 1 + 1) ^ 2 * N ^ (k + 1) := by
-          have : (k + 1) * N ^ (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) ≤ (k + 1 + 1) ^ 2 * N ^ (k + 1) := by
-            rw [← add_mul]
-            exact Nat.mul_le_mul_right _ (by nlinarith)
-          omega
-
-/-- ★★★★ OS MOMENTOS PARES: o número de passeios fechados pares de comprimento `2k` em `N`
-    vértices fica entre `C_k · N(N−1)⋯(N−k)` e esse número mais `(k+1)^{2k+1} (N+1)ᵏ`. -/
-theorem numPares_par (k : ℕ) :
-    catalan k * (Fintype.card α).descFactorial (k + 1) ≤ numPares (α := α) (2 * k) ∧
-    numPares (α := α) (2 * k) ≤ catalan k * (Fintype.card α).descFactorial (k + 1)
-      + (k + 1) ^ (2 * k + 1) * (Fintype.card α + 1) ^ k := by
-  have hq : #(((fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2)).filter
-      fun w => #(vert w.1 w.2) = k + 1) = ∑ r : α, #(arvores univ r k) := by
-    rw [filter_filter, fechados, filter_filter, card_filtro_produto]
-    exact sum_congr rfl fun r _ => congrArg card (filter_congr fun l _ => and_assoc)
-  have hr : #(((fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2)).filter
-      fun w => ¬ #(vert w.1 w.2) = k + 1) ≤ (k + 1) ^ (2 * k + 1) * (Fintype.card α + 1) ^ k := by
-    refine le_trans (card_le_card ?_) (card_poucos_passeios (2 * k) k)
-    intro w hw
-    simp only [fechados, mem_filter] at hw ⊢
-    refine ⟨hw.1.1.1, ?_⟩
-    have := cota_par hw.1.2
-    rw [(mem_listas.mp (mem_product.mp hw.1.1.1).2).1] at this
-    omega
-  have htot := filter_card_add_filter_neg_card_eq_card
-    (s := (fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2))
-    (fun w => #(vert w.1 w.2) = k + 1)
-  rw [hq, card_arvores_total] at htot
-  unfold numPares
-  constructor <;> omega
-
 /-! ## A covariância: dois passeios só se correlacionam se partilham uma aresta -/
 
 theorem partilha_aresta {L₁ L₂ : List (Sym2 α)} (hp : ParL (L₁ ++ L₂))
     (hn : ¬ (ParL L₁ ∧ ParL L₂)) : ∃ e ∈ L₁, e ∈ L₂ := by
   by_contra h
-  push_neg at h
+  push Not at h
   apply hn
   constructor
   · intro e he
@@ -1042,6 +954,99 @@ theorem cota_covariancia {r₁ r₂ : α} {l₁ l₂ : List α} (hf₂ : fim r�
   have h5 := card_le_card hE
   omega
 
+/-! ## Os passeios fechados de `α` -/
+
+section Fechados
+
+variable [Fintype α]
+
+/-- Os passeios fechados de comprimento `m`: raiz `r` e lista `l` com `fim r l = r`. -/
+def fechados (m : ℕ) : Finset (α × List α) :=
+  (univ ×ˢ listas univ m).filter fun w => fim w.1 w.2 = w.1
+
+theorem mem_fechados {m : ℕ} {w : α × List α} :
+    w ∈ fechados m ↔ w.2.length = m ∧ fim w.1 w.2 = w.1 := by
+  simp [fechados, mem_listas]
+
+theorem card_poucos_passeios (m t : ℕ) :
+    #((univ ×ˢ listas (univ : Finset α) m).filter fun w => #(vert w.1 w.2) ≤ t)
+      ≤ (t + 1) ^ (m + 1) * (Fintype.card α + 1) ^ t := by
+  have h := card_poucos (univ : Finset α) (m + 1) t
+  rw [card_univ] at h
+  refine le_trans (card_le_card_of_injOn (fun w => w.1 :: w.2) ?_ ?_) h
+  · intro w hw
+    simp only [coe_filter, Set.mem_setOf_eq, mem_product, mem_univ, true_and] at hw
+    simp only [coe_filter, Set.mem_setOf_eq]
+    refine ⟨?_, ?_⟩
+    · rw [listas, mem_image]
+      exact ⟨w, mem_product.mpr ⟨mem_univ _, hw.1⟩, rfl⟩
+    · simpa [vert] using hw.2
+  · intro w _ w' _ h
+    simp only [List.cons.injEq] at h
+    exact Prod.ext h.1 h.2
+
+/-- O número de passeios fechados pares de comprimento `m` (é `E tr(Xᵐ)` para sinais ±1). -/
+def numPares (m : ℕ) : ℕ := #((fechados (α := α) m).filter fun w => ParL (arestas w.1 w.2))
+
+/-- ★★★ Os momentos ímpares: não há passeio fechado par de comprimento ímpar. -/
+theorem numPares_impar (k : ℕ) : numPares (α := α) (2 * k + 1) = 0 := by
+  rw [numPares, card_eq_zero, filter_eq_empty_iff]
+  intro w hw hp
+  obtain ⟨r, hr⟩ := even_length hp
+  rw [length_arestas, (mem_fechados.mp hw).1] at hr
+  omega
+
+theorem desc_le_pow_cota (N : ℕ) : ∀ k : ℕ,
+    N ^ (k + 1) ≤ N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ k := by
+  intro k
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    have h1 : N * N.descFactorial (k + 1) ≤ N.descFactorial (k + 1 + 1) + (k + 1) * N ^ (k + 1) := by
+      rw [Nat.descFactorial_succ N (k + 1)]
+      have h2 : N.descFactorial (k + 1) ≤ N ^ (k + 1) := Nat.descFactorial_le_pow N (k + 1)
+      have h3 : N ≤ (N - (k + 1)) + (k + 1) := by omega
+      calc N * N.descFactorial (k + 1) ≤ ((N - (k + 1)) + (k + 1)) * N.descFactorial (k + 1) :=
+            Nat.mul_le_mul_right _ h3
+        _ = (N - (k + 1)) * N.descFactorial (k + 1) + (k + 1) * N.descFactorial (k + 1) := by ring
+        _ ≤ (N - (k + 1)) * N.descFactorial (k + 1) + (k + 1) * N ^ (k + 1) := by gcongr
+    calc N ^ (k + 1 + 1) = N * N ^ (k + 1) := by ring
+      _ ≤ N * (N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ k) := Nat.mul_le_mul_left _ ih
+      _ = N * N.descFactorial (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) := by ring
+      _ ≤ N.descFactorial (k + 1 + 1) + (k + 1) * N ^ (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) := by
+          gcongr
+      _ ≤ N.descFactorial (k + 1 + 1) + (k + 1 + 1) ^ 2 * N ^ (k + 1) := by
+          have : (k + 1) * N ^ (k + 1) + (k + 1) ^ 2 * N ^ (k + 1) ≤ (k + 1 + 1) ^ 2 * N ^ (k + 1) := by
+            rw [← add_mul]
+            exact Nat.mul_le_mul_right _ (by nlinarith)
+          omega
+
+/-- ★★★★ OS MOMENTOS PARES: o número de passeios fechados pares de comprimento `2k` em `N`
+    vértices fica entre `C_k · N(N−1)⋯(N−k)` e esse número mais `(k+1)^{2k+1} (N+1)ᵏ`. -/
+theorem numPares_par (k : ℕ) :
+    catalan k * (Fintype.card α).descFactorial (k + 1) ≤ numPares (α := α) (2 * k) ∧
+    numPares (α := α) (2 * k) ≤ catalan k * (Fintype.card α).descFactorial (k + 1)
+      + (k + 1) ^ (2 * k + 1) * (Fintype.card α + 1) ^ k := by
+  have hq : #(((fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2)).filter
+      fun w => #(vert w.1 w.2) = k + 1) = ∑ r : α, #(arvores univ r k) := by
+    rw [filter_filter, fechados, filter_filter, card_filtro_produto]
+    exact sum_congr rfl fun r _ => congrArg card (filter_congr fun l _ => Iff.rfl)
+  have hr : #(((fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2)).filter
+      fun w => ¬ #(vert w.1 w.2) = k + 1) ≤ (k + 1) ^ (2 * k + 1) * (Fintype.card α + 1) ^ k := by
+    refine le_trans (card_le_card ?_) (card_poucos_passeios (2 * k) k)
+    intro w hw
+    simp only [fechados, mem_filter] at hw ⊢
+    refine ⟨hw.1.1.1, ?_⟩
+    have := cota_par hw.1.2
+    rw [(mem_listas.mp (mem_product.mp hw.1.1.1).2).1] at this
+    omega
+  have htot := card_filter_add_card_filter_not
+    (s := (fechados (α := α) (2 * k)).filter fun w => ParL (arestas w.1 w.2))
+    (fun w => #(vert w.1 w.2) = k + 1)
+  rw [hq, card_arvores_total] at htot
+  unfold numPares
+  constructor <;> omega
+
 /-- ★★★ OS PARES CORRELACIONADOS SÃO POUCOS: no máximo `(m+2)^{2m+2} (N+1)^{m+1}`. -/
 theorem card_pares_ligados (m : ℕ) :
     #(((fechados (α := α) m) ×ˢ (fechados (α := α) m)).filter fun w =>
@@ -1061,7 +1066,9 @@ theorem card_pares_ligados (m : ℕ) :
     have e : ((w.1.1 :: w.1.2) ++ (w.2.1 :: w.2.2)).toFinset
         = vert w.1.1 w.1.2 ∪ vert w.2.1 w.2.2 := by
       ext v
-      simp [vert]
+      simp only [List.toFinset_append, List.toFinset_cons, vert, mem_union, mem_insert,
+        List.mem_toFinset]
+      tauto
     rw [e]
     omega
   · intro w hw w' hw' h
