@@ -304,15 +304,12 @@ theorem fixo_pelo_produto_interno (a : Fin 4 → ℝ) (ψ : W.H)
 
 /-- o inverso do boost é o boost oposto. -/
 theorem boost_symm (B : WedgeBoostRep W) (s : ℝ) (x : W.H) : (B.V s).symm x = B.V (-s) x := by
-  have h' : B.V (-s) x = (B.V s).symm x := by
-    have h2 : (B.V s) (B.V (-s) x) = x := by
-      have h3 : B.V (s + -s) x = B.V s (B.V (-s) x) := by
-        rw [B.V_add]
-        rfl
-      rw [add_neg_cancel, B.V_zero] at h3
-      exact h3.symm
-    rw [← h2, LinearIsometryEquiv.symm_apply_apply]
-  exact h'.symm
+  have h2 : B.V (s + -s) x = B.V s (B.V (-s) x) := by
+    rw [B.V_add, LinearIsometryEquiv.coe_trans, Function.comp_apply]
+  rw [add_neg_cancel, B.V_zero, LinearIsometryEquiv.coe_refl, id_eq] at h2
+  apply (B.V s).injective
+  rw [LinearIsometryEquiv.apply_symm_apply]
+  exact h2
 
 /-- o vácuo é fixo pelo inverso do boost. -/
 theorem boost_symm_vac (B : WedgeBoostRep W) (s : ℝ) : (B.V s).symm W.vac = W.vac :=
