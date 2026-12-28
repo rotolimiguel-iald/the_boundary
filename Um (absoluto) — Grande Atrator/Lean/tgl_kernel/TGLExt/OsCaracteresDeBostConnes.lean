@@ -375,7 +375,7 @@ theorem a_relacao_de_bost_connes (e : Imersao) {n : ℕ} (hn : 0 < n) (r : ℚ) 
   simp only [coef_car]
   by_cases ht : k = t
   · subst t
-    simp only [eq_self_iff_true, if_true]
+    simp only [if_true]
     have hsplit : ∀ j : ℕ, e.χ ((r + j) / n * k)
         = e.χ (r * k / n) * (e.χ (1 / (n : ℚ))) ^ (j * k) := by
       intro j
@@ -421,13 +421,15 @@ theorem a_relacao_forca_a_fidelidade (c : Carater)
         conv_lhs => rw [← Rat.num_div_den r]
         rw [mul_one_div]
         congr 1
-        exact_mod_cast h
+        exact (congrArg (Int.cast : ℤ → ℚ) h).trans (Int.cast_natCast _)
       rw [← e1, hr]
     · have e1 : -r = ((r.num.natAbs : ℕ) : ℚ) * (1 / (r.den : ℚ)) := by
         conv_lhs => rw [← Rat.num_div_den r]
         rw [mul_one_div, ← neg_div]
         congr 1
-        have h' : (r.num : ℚ) = -((r.num.natAbs : ℕ) : ℚ) := by exact_mod_cast h
+        have h' : (r.num : ℚ) = -((r.num.natAbs : ℕ) : ℚ) := by
+          have h2 := congrArg (Int.cast : ℤ → ℚ) h
+          rwa [Int.cast_neg, Int.cast_natCast] at h2
         linarith
       rw [← e1, c.neg, hr, inv_one]
   have hω : c.χ (1 / (r.den : ℚ)) = 1 := by
@@ -471,7 +473,7 @@ theorem o_projetor_da_classe (e : Imersao) {N : ℕ} (hN : 0 < N) {u : ℕ}
   simp only [coef_car]
   by_cases ht : k = t
   · subst t
-    simp only [eq_self_iff_true, if_true, true_and]
+    simp only [if_true, true_and]
     set D := N - b with hD
     have hterm : ∀ a : ℕ, coefProjetor N b a * e.χ ((a : ℚ) / N * k)
         = (1 / (N : ℂ)) * Complex.exp (2 * π * I / N) ^ (a * (D + u * k)) := by
