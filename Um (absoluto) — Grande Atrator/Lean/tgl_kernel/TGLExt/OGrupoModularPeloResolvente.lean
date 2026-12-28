@@ -1,5 +1,6 @@
 import TGLExt.AFronteiraEODominio
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
 import Mathlib.Analysis.CStarAlgebra.Spectrum
@@ -132,9 +133,9 @@ theorem continua_no_real (t : ℝ) {z : ℂ} (hz : z = (z.re : ℂ)) :
     have hl : ContinuousAt (fun w : ℂ => logRazao w.re) z := by
       unfold logRazao
       have c1 : ContinuousAt (fun w : ℂ => Real.log |1 - w.re|) z :=
-        (Real.continuousAt_log ha1).comp (by fun_prop)
+        ContinuousAt.log (f := fun w : ℂ => |1 - w.re|) (by fun_prop) ha1
       have c2 : ContinuousAt (fun w : ℂ => Real.log |w.re|) z :=
-        (Real.continuousAt_log ha0).comp (by fun_prop)
+        ContinuousAt.log (f := fun w : ℂ => |w.re|) (by fun_prop) ha0
       exact c1.sub c2
     have hf : ContinuousAt (fase t) z := by
       unfold fase
@@ -162,23 +163,24 @@ theorem cota_do_log {x : ℝ} (hx : |x| ≤ 1) : |x * (1 - x) * logRazao x| ≤ 
   unfold logRazao
   have hx' := abs_le.mp hx
   have h1x : |1 - x| ≤ 2 := abs_le.mpr ⟨by linarith, by linarith⟩
-  have e : x * (1 - x) * (Real.log |1 - x| - Real.log |x|) =
-      x * ((1 - x) * Real.log |1 - x|) - (1 - x) * (x * Real.log |x|) := by ring
-  have a1 : |(1 - x) * Real.log |1 - x|| ≤ 2 := by
+  set L1 := Real.log |1 - x| with hL1
+  set L0 := Real.log |x| with hL0
+  have e : x * (1 - x) * (L1 - L0) = x * ((1 - x) * L1) - (1 - x) * (x * L0) := by ring
+  have a1 : abs ((1 - x) * L1) ≤ 2 := by
     have := cota_ylogy (abs_nonneg (1 - x)) h1x
     rw [abs_mul] at this ⊢
     rwa [abs_abs] at this
-  have a2 : |x * Real.log |x|| ≤ 2 := by
+  have a2 : abs (x * L0) ≤ 2 := by
     have := cota_ylogy (abs_nonneg x) (by linarith)
     rw [abs_mul] at this ⊢
     rwa [abs_abs] at this
   rw [e]
-  have t1 := norm_sub_le (x * ((1 - x) * Real.log |1 - x|)) ((1 - x) * (x * Real.log |x|))
+  have t1 := norm_sub_le (x * ((1 - x) * L1)) ((1 - x) * (x * L0))
   simp only [Real.norm_eq_abs] at t1
-  calc |x * ((1 - x) * Real.log |1 - x|) - (1 - x) * (x * Real.log |x|)|
-      ≤ |x * ((1 - x) * Real.log |1 - x|)| + |(1 - x) * (x * Real.log |x|)| := t1
-    _ = |x| * |(1 - x) * Real.log |1 - x|| + |1 - x| * |x * Real.log |x|| := by
-        rw [abs_mul, abs_mul (1 - x)]
+  calc abs (x * ((1 - x) * L1) - (1 - x) * (x * L0))
+      ≤ abs (x * ((1 - x) * L1)) + abs ((1 - x) * (x * L0)) := t1
+    _ = abs x * abs ((1 - x) * L1) + abs (1 - x) * abs (x * L0) := by
+        rw [abs_mul x, abs_mul (1 - x)]
     _ ≤ 1 * 2 + 2 * 2 := by gcongr
     _ = 6 := by norm_num
 
