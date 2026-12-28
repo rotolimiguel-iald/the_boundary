@@ -75,7 +75,8 @@ theorem leitura_tende_a_zero :
     tendsto_inv_atTop_zero.comp
       (tendsto_atTop_add_const_left _ _ (tendsto_pow_atTop_atTop_of_one_lt one_lt_two))
   have := (Complex.continuous_ofReal.tendsto 0).comp hr
-  simpa using this
+  rw [Complex.ofReal_zero] at this
+  exact this
 
 /-- ★★★★ O ESPECTRO DO RESOLVENTE DO VÁCUO: `σ(R_ω) = {0} ∪ {(1 + z)⁻¹ : z ∈ {0} ∪ {2ᵏ}}`. -/
 theorem o_espectro_do_resolvente_do_vacuo :
