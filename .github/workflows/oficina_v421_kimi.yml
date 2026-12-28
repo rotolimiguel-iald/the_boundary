@@ -37,6 +37,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ReconhecedorPostoUm.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OAtalhoDoPomboNaoMoveAFronteira.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AJanelaNaOrdemLida.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCustoDaJanela.lean"
       - ".github/workflows/oficina_v421_kimi.yml"
   workflow_dispatch:
 
@@ -57,7 +58,7 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor ACotaDosEstadosCanonicosNaoExiste ACotaNosPrefixosNaoExiste AVarianteInternaNaOrdemNatural AOrdemLidaDaFita OsBlocosNaOrdemLida PomboBinarioNaFita IteracaoComEstado Fronteira418/ChainMortesSRelogio Fronteira418/ChainMortesSTamanho Fronteira418/ChainMortesSNaoPolinomial Fronteira418/RRetornoIntegral Fronteira418/ReconhecedorPostoUm OAtalhoDoPomboNaoMoveAFronteira AJanelaNaOrdemLida; do
+          for m in OInicioNoSeparador ORecebedorNoSeparador OProdutorDasFlags OCustoDaEliminacao ODAGDaEliminacao TM2IgualdadeUnaria TM2IgualdadeListas TM2ProcuraCodigos TM2SameInputQuad OPomboBinario AEliminacaoSemSimplificar AsIgualdadesNaEliminacaoCanonica AsIgualdadesNaTabelaDoDecisor ACotaDosEstadosCanonicosNaoExiste ACotaNosPrefixosNaoExiste AVarianteInternaNaOrdemNatural AOrdemLidaDaFita OsBlocosNaOrdemLida PomboBinarioNaFita IteracaoComEstado Fronteira418/ChainMortesSRelogio Fronteira418/ChainMortesSTamanho Fronteira418/ChainMortesSNaoPolinomial Fronteira418/RRetornoIntegral Fronteira418/ReconhecedorPostoUm OAtalhoDoPomboNaoMoveAFronteira AJanelaNaOrdemLida OCustoDaJanela; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
