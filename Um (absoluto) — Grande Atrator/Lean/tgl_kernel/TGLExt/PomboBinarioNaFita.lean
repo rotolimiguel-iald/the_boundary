@@ -1,5 +1,6 @@
 import TGLExt.ATetelestaiNaTM2
 import TGLExt.Fronteira418.PombosComparacao
+import TGLExt.CLRSLean.Chapter_34.Section_34_4_NP_Completeness_Proofs.PolyBuilder.UnaryFrameLoader
 
 set_option autoImplicit false
 
@@ -2225,7 +2226,7 @@ def simboloCasa : Option Unit → UnaryFrameSym
 /-- A mesma entrada no alfabeto `UnaryFrameSym`, com o terminador final exigido
 por `encodeUnaryFrame`. -/
 def entradaCasaFrame (ks is Bs : List Unit) : List UnaryFrameSym :=
-  (entradaCasa ks is Bs).map simboloCasa ++ [.separator]
+  (entradaCasa ks is Bs).map simboloCasa ++ [UnaryFrameSym.separator]
 
 /-- O codec de frames é a enumeração unária dos três campos. -/
 theorem entradaCasaFrame_eq (ks is Bs : List Unit) :
@@ -2439,7 +2440,7 @@ private theorem casa_cargaB_eval (B base : ℕ)
     (trabalho₁ trabalho₂ : List UnaryFrameSym) (contador₁ contador₂ : List Unit)
     (saida : List (Option Bool)) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
     casaBitsTick^[2 * B + 1]
-      (some (casaBitsCfg .cargaB (List.replicate B .tick ++ [.separator]) trabalho₁ trabalho₂
+      (some (casaBitsCfg .cargaB (List.replicate B .tick ++ [UnaryFrameSym.separator]) trabalho₁ trabalho₂
         contador₁ contador₂ (List.replicate base ()) saida buffer₁ buffer₂ teste)) =
       some (casaBitsCfg .preparaDetector [] trabalho₁ trabalho₂ contador₁ contador₂
         (List.replicate (base + B) ()) saida (some .separator) buffer₂ teste) := by
@@ -2450,7 +2451,7 @@ private theorem casa_cargaB_eval (B base : ℕ)
       rw [show 2 * (B + 1) + 1 = (2 * B + 1) + 1 + 1 by omega,
         Function.iterate_succ_apply, Function.iterate_succ_apply]
       change casaBitsTick^[2 * B + 1]
-        (some (casaBitsCfg .cargaB (List.replicate B .tick ++ [.separator]) trabalho₁ trabalho₂
+        (some (casaBitsCfg .cargaB (List.replicate B .tick ++ [UnaryFrameSym.separator]) trabalho₁ trabalho₂
           contador₁ contador₂ (() :: List.replicate base ()) saida
           (some .tick) buffer₂ teste)) = _
       simpa [List.replicate_succ, Nat.add_assoc, Nat.add_comm 1 B] using
@@ -2681,7 +2682,7 @@ private theorem casa_divideH_eval (H t k i : ℕ) (saida : List (Option Bool))
 private theorem casa_restauraQuocienteH_eval (q base k i : ℕ)
     (saida : List (Option Bool)) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
     casaBitsTick^[2 * q + 1]
-      (some (casaBitsCfg .restauraQuocienteH [] (List.replicate q .tick) []
+      (some (casaBitsCfg .restauraQuocienteH [] (List.replicate q UnaryFrameSym.tick) []
         (List.replicate base ()) (List.replicate k ()) (List.replicate i ()) saida
         buffer₁ buffer₂ teste)) =
       some (casaBitsCfg .comparaI [] [] [] (List.replicate (base + q) ())
@@ -2692,7 +2693,7 @@ private theorem casa_restauraQuocienteH_eval (q base k i : ℕ)
       rw [show 2 * (q + 1) + 1 = (2 * q + 1) + 1 + 1 by omega,
         Function.iterate_succ_apply, Function.iterate_succ_apply]
       change casaBitsTick^[2 * q + 1]
-        (some (casaBitsCfg .restauraQuocienteH [] (List.replicate q .tick) []
+        (some (casaBitsCfg .restauraQuocienteH [] (List.replicate q UnaryFrameSym.tick) []
           (() :: List.replicate base ()) (List.replicate k ()) (List.replicate i ()) saida
           (some .tick) buffer₂ teste)) = _
       simpa [List.replicate_succ, Nat.add_assoc, Nat.add_comm 1 q] using
@@ -3002,34 +3003,34 @@ def casaBits_run (H k i B : ℕ) (hH : H ≤ B + 1) :
         (codificaOpcaoBitsReversa (casaPorPotenciaResposta k B H i))))
       (casaBitsTotalSteps H k i B) := by
   have h0 := casa_cargaH_eval H 0
-    (List.replicate k .tick ++ .separator :: encodeUnaryFrame [i, B]) [] none none false
+    (List.replicate k UnaryFrameSym.tick ++ .separator :: encodeUnaryFrame [i, B]) [] none none false
   simp only [Nat.zero_add] at h0
   have h1 := casa_cargaK_eval k 0
     (List.replicate i .tick ++ .separator :: encodeUnaryFrame [B])
     (List.replicate H ()) (List.replicate H ()) [] (some .separator) none false
   simp only [Nat.zero_add] at h1
-  have h2 := casa_cargaI_eval i 0 (List.replicate B .tick ++ [.separator]) (List.replicate k .tick)
+  have h2 := casa_cargaI_eval i 0 (List.replicate B .tick ++ [UnaryFrameSym.separator]) (List.replicate k UnaryFrameSym.tick)
     (List.replicate H ()) (List.replicate H ()) [] (some .separator) none false
   simp only [Nat.zero_add] at h2
-  have h3 := casa_cargaB_eval B 0 (List.replicate k .tick) (List.replicate i .tick)
+  have h3 := casa_cargaB_eval B 0 (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick)
     (List.replicate H ()) (List.replicate H ()) [] (some .separator) none false
   simp only [Nat.zero_add] at h3
   simp only [encodeUnaryFrame, encodeUnaryFrameBlock, List.flatMap_cons,
     List.flatMap_nil, List.append_assoc, List.cons_append, List.nil_append] at h0 h1 h2 h3
   have h4 : casaBitsTick^[1]
-      (some (casaBitsCfg .preparaDetector [] (List.replicate k .tick)
+      (some (casaBitsCfg .preparaDetector [] (List.replicate k UnaryFrameSym.tick)
         (List.replicate i .tick) (List.replicate H ()) (List.replicate H ())
         (List.replicate B ()) [] (some .separator) none false)) =
-      some (casaBitsCfg .detector [] (List.replicate k .tick) (List.replicate i .tick)
+      some (casaBitsCfg .detector [] (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick)
         (List.replicate H ()) (List.replicate H ()) (List.replicate (B + 1) ())
         [] (some .separator) none false) := by rfl
   by_cases hmenor : H < B + 1
   · have hD := casa_detector_menor_eval H (B + 1) hmenor (List.replicate H ())
-      (List.replicate k .tick) (List.replicate i .tick) [] (some .separator) none false
+      (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick) [] (some .separator) none false
     rw [show B + 1 - H - 1 = B - H by omega] at hD
     have hBase := casa_limpaBaseRestante_eval (B - H) H
-      (List.replicate k .tick) (List.replicate i .tick) [] (some .separator) none true
-    have hR := casa_restauraH_eval H 0 (List.replicate k .tick) (List.replicate i .tick)
+      (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick) [] (some .separator) none true
+    have hR := casa_restauraH_eval H 0 (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick)
       [] (some .separator) none false
     simp only [Nat.zero_add] at hR
     have hK := casa_carregaK_eval k 0 (List.replicate H ()) (List.replicate i .tick)
@@ -3060,9 +3061,9 @@ def casaBits_run (H k i B : ℕ) (hH : H ≤ B + 1) :
   · have hHC : B + 1 ≤ H := by omega
     have hEq : H = B + 1 := by omega
     have hD := casa_detector_saturado_eval H (B + 1) hHC (List.replicate H ())
-      (List.replicate k .tick) (List.replicate i .tick) [] (some .separator) none false
+      (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick) [] (some .separator) none false
     have hO := casa_satLimpaOriginal_eval (H - (B + 1) - 1) H
-      (List.replicate k .tick) (List.replicate i .tick) [] (some .separator) none false
+      (List.replicate k UnaryFrameSym.tick) (List.replicate i .tick) [] (some .separator) none false
     have hC := casa_satLimpaCopia_eval H k i [] (some .separator) none false
     have hB0 := casa_satLimpaBase_eval 0 k i [] (some .separator) none false
     have hK0 := casa_satLimpaK_eval k i [] (some .separator) none false
@@ -3346,7 +3347,7 @@ private theorem potenciaPrep_pulaI_eval (i K B : ℕ)
 private theorem potenciaPrep_cargaB_eval (B K base : ℕ)
     (saida : List (Option Unit)) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
     potenciaPrepTick^[2 * B + 1]
-      (some (potenciaPrepCfg .cargaB (List.replicate B .tick ++ [.separator])
+      (some (potenciaPrepCfg .cargaB (List.replicate B .tick ++ [UnaryFrameSym.separator])
         (List.replicate K .tick) (List.replicate base .tick) saida
         buffer₁ buffer₂ teste)) =
       some (potenciaPrepCfg .emiteB [] (List.replicate K .tick)
@@ -3359,7 +3360,7 @@ private theorem potenciaPrep_cargaB_eval (B K base : ℕ)
       rw [show 2 * (B + 1) + 1 = (2 * B + 1) + 1 + 1 by omega,
         Function.iterate_succ_apply, Function.iterate_succ_apply]
       change potenciaPrepTick^[2 * B + 1]
-        (some (potenciaPrepCfg .cargaB (List.replicate B .tick ++ [.separator])
+        (some (potenciaPrepCfg .cargaB (List.replicate B .tick ++ [UnaryFrameSym.separator])
           (List.replicate K .tick) (.tick :: List.replicate base .tick) saida
           (some .tick) buffer₂ teste)) = _
       simpa [List.replicate_succ, Nat.add_assoc, Nat.add_comm 1 B] using
@@ -3421,9 +3422,9 @@ def potenciaPrep_run (k i B : ℕ) :
   have hEB := potenciaPrep_emiteB_eval B k [] (some .separator) none false
   simp only [List.append_nil] at hEB
   have hM : potenciaPrepTick^[1]
-      (some (potenciaPrepCfg .marca [] (List.replicate k .tick) []
+      (some (potenciaPrepCfg .marca [] (List.replicate k UnaryFrameSym.tick) []
         (List.replicate B (some ())) (some .separator) none false)) =
-      some (potenciaPrepCfg .emiteK [] (List.replicate k .tick) []
+      some (potenciaPrepCfg .emiteK [] (List.replicate k UnaryFrameSym.tick) []
         (none :: List.replicate B (some ())) (some .separator) none false) := by rfl
   have hEK := potenciaPrep_emiteK_eval k (none :: List.replicate B (some ()))
     (some .separator) none false
@@ -3572,11 +3573,11 @@ def potenciaBloco_run (n : ℕ) :
   simp only [Nat.zero_add] at hM
   have hSep : potenciaBlocoTick^[1]
       (some (potenciaBlocoCfg .marca [] (List.replicate n ()) [] none false)) =
-      some (potenciaBlocoCfg .emite [] (List.replicate n ()) [.separator] none false) := by rfl
-  have hE := potenciaBloco_emite_eval n [.separator] none false
+      some (potenciaBlocoCfg .emite [] (List.replicate n ()) [UnaryFrameSym.separator] none false) := by rfl
+  have hE := potenciaBloco_emite_eval n [UnaryFrameSym.separator] none false
   have hF : potenciaBlocoTick^[1]
-      (some (potenciaBlocoCfg .fim [] [] (List.replicate n .tick ++ [.separator]) none false)) =
-      some (haltCfg potenciaBlocoProgram (List.replicate n .tick ++ [.separator])) := by rfl
+      (some (potenciaBlocoCfg .fim [] [] (List.replicate n .tick ++ [UnaryFrameSym.separator]) none false)) =
+      some (haltCfg potenciaBlocoProgram (List.replicate n .tick ++ [UnaryFrameSym.separator])) := by rfl
   have h := potenciaBloco_compor potenciaBlocoTick
     (potenciaBloco_compor potenciaBlocoTick
       (potenciaBloco_compor potenciaBlocoTick hM hSep) hE) hF
@@ -4749,7 +4750,7 @@ theorem codificaLadoClausulaPombo_eq_desde (k p : ℕ) (h : List Bool) :
 inductive MontaLadoPomboLabel : Type
   | cargaK | guardaK | cargaP | incrementaP | descartaQ
   | externo | restauraK | incRestauraK | interno | internoConta | internoGuarda | normaliza
-  | finalK | finalKInc | rodada | casa | fechaFalsa | emiteT | emiteF
+  | finalK | finalKInc | rodada | casa | fechaFalsa | emiteT | emiteF | limpaBufferCasa
   | ticks | ticksEmite | ticksConta | restauraIndice | restauraIndiceInc | incrementaIndice
   | limpaEntrada | limpaIndice | fim | erro
   deriving DecidableEq, Fintype
@@ -4780,8 +4781,9 @@ def montaLadoPomboProgram : Program UnaryFrameSym Simbolo where
         | .separator => .emiteT
         | _ => .erro
     | .fechaFalsa => .popInput .erro fun s => if s = .separator then .emiteF else .erro
-    | .emiteT => .pushOutput .litT .ticks
-    | .emiteF => .pushOutput .litF .ticks
+    | .emiteT => .pushOutput .litT .limpaBufferCasa
+    | .emiteF => .pushOutput .litF .limpaBufferCasa
+    | .limpaBufferCasa => .popWork₁ .ticks (fun _ => .erro)
     | .ticks => .dec₃ .restauraIndice .ticksEmite
     | .ticksEmite => .pushOutput .tick .ticksConta
     | .ticksConta => .inc₂ .ticks
@@ -4835,10 +4837,10 @@ private theorem montaLado_cargaK_eval (k : ℕ) (rest : List UnaryFrameSym)
     (buffer₁ buffer₂ : Option UnaryFrameSym) :
     montaLadoPomboTick^[2 * k + 1]
       (some (montaLadoPomboCfg .cargaK
-        (List.replicate k .tick ++ .separator :: rest) saida trabalho [] [] c₂ c₃
+        (List.replicate k UnaryFrameSym.tick ++ .separator :: rest) saida trabalho [] [] c₂ c₃
         buffer₁ buffer₂)) =
       some (montaLadoPomboCfg .cargaP rest saida
-        (List.replicate k .tick ++ trabalho) [] [] c₂ c₃ (some .separator) buffer₂) := by
+        (List.replicate k UnaryFrameSym.tick ++ trabalho) [] [] c₂ c₃ (some .separator) buffer₂) := by
   induction k generalizing trabalho buffer₁ with
   | zero =>
       simp only [List.replicate_zero, List.nil_append, Nat.mul_zero, Nat.zero_add,
@@ -4850,10 +4852,10 @@ private theorem montaLado_cargaK_eval (k : ℕ) (rest : List UnaryFrameSym)
       simp only [List.replicate_succ, List.cons_append]
       have h2 : montaLadoPomboTick (montaLadoPomboTick
           (some (montaLadoPomboCfg .cargaK
-            (.tick :: (List.replicate k .tick ++ .separator :: rest)) saida trabalho [] []
+            (.tick :: (List.replicate k UnaryFrameSym.tick ++ .separator :: rest)) saida trabalho [] []
             c₂ c₃ buffer₁ buffer₂))) =
           some (montaLadoPomboCfg .cargaK
-            (List.replicate k .tick ++ .separator :: rest) saida (.tick :: trabalho)
+            (List.replicate k UnaryFrameSym.tick ++ .separator :: rest) saida (.tick :: trabalho)
             [] [] c₂ c₃ (some .tick) buffer₂) := by rfl
       rw [h2]
       simpa [replicate_cons_append] using ih (.tick :: trabalho) (some .tick)
@@ -4863,7 +4865,7 @@ private theorem montaLado_cargaP_eval (p : ℕ) (rest : List UnaryFrameSym)
     (buffer₁ buffer₂ : Option UnaryFrameSym) :
     montaLadoPomboTick^[2 * p + 1]
       (some (montaLadoPomboCfg .cargaP
-        (List.replicate p .tick ++ .separator :: rest) saida trabalho [] c₁ c₂ c₃
+        (List.replicate p UnaryFrameSym.tick ++ .separator :: rest) saida trabalho [] c₁ c₂ c₃
         buffer₁ buffer₂)) =
       some (montaLadoPomboCfg .descartaQ rest saida trabalho []
         c₁ (List.replicate p () ++ c₂) c₃ (some .separator) buffer₂) := by
@@ -4877,7 +4879,7 @@ private theorem montaLado_cargaP_eval (p : ℕ) (rest : List UnaryFrameSym)
       simp only [List.replicate_succ, List.cons_append]
       change montaLadoPomboTick^[2 * p + 1]
         (some (montaLadoPomboCfg .cargaP
-          (List.replicate p .tick ++ .separator :: rest) saida trabalho []
+          (List.replicate p UnaryFrameSym.tick ++ .separator :: rest) saida trabalho []
           c₁ (() :: c₂) c₃ (some .tick) buffer₂)) = _
       simpa [replicate_cons_append, List.append_assoc] using ih (() :: c₂) (some .tick)
 
@@ -4886,7 +4888,7 @@ private theorem montaLado_descartaQ_eval (q : ℕ) (rest : List UnaryFrameSym)
     (buffer₁ buffer₂ : Option UnaryFrameSym) :
     montaLadoPomboTick^[q + 1]
       (some (montaLadoPomboCfg .descartaQ
-        (List.replicate q .tick ++ .separator :: rest) saida trabalho [] c₁ c₂ c₃
+        (List.replicate q UnaryFrameSym.tick ++ .separator :: rest) saida trabalho [] c₁ c₂ c₃
         buffer₁ buffer₂)) =
       some (montaLadoPomboCfg .externo rest saida trabalho [] c₁ c₂ c₃
         (some .separator) buffer₂) := by
@@ -4904,7 +4906,7 @@ private theorem montaLado_restauraK_eval (k : ℕ) (entrada : List UnaryFrameSym
     (c₁ c₂ c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
     montaLadoPomboTick^[2 * k + 1]
       (some (montaLadoPomboCfg .restauraK entrada saida
-        (List.replicate k .tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂ teste)) =
+        (List.replicate k UnaryFrameSym.tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂ teste)) =
       some (montaLadoPomboCfg .interno entrada saida [] trabalho₂
         (List.replicate k () ++ c₁) c₂ c₃ none buffer₂ teste) := by
   induction k generalizing c₁ buffer₁ with
@@ -4926,7 +4928,7 @@ private theorem montaLado_interno_eval (k : ℕ) (entrada : List UnaryFrameSym)
       (some (montaLadoPomboCfg .interno entrada saida [] trabalho₂
         (List.replicate k ()) c₂ base buffer₁ buffer₂ teste)) =
       some (montaLadoPomboCfg .normaliza entrada saida []
-        (List.replicate k .tick ++ trabalho₂) [] c₂ (List.replicate k () ++ base)
+        (List.replicate k UnaryFrameSym.tick ++ trabalho₂) [] c₂ (List.replicate k () ++ base)
         buffer₁ buffer₂) := by
   induction k generalizing trabalho₂ base with
   | zero =>
@@ -4947,9 +4949,9 @@ private theorem montaLado_normaliza_eval (k : ℕ) (entrada : List UnaryFrameSym
     (c₁ c₂ c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) :
     montaLadoPomboTick^[k + 1]
       (some (montaLadoPomboCfg .normaliza entrada saida trabalho₁
-        (List.replicate k .tick) c₁ c₂ c₃ buffer₁ buffer₂)) =
+        (List.replicate k UnaryFrameSym.tick) c₁ c₂ c₃ buffer₁ buffer₂)) =
       some (montaLadoPomboCfg .externo entrada saida
-        (List.replicate k .tick ++ trabalho₁) [] c₁ c₂ c₃ buffer₁ none) := by
+        (List.replicate k UnaryFrameSym.tick ++ trabalho₁) [] c₁ c₂ c₃ buffer₁ none) := by
   induction k generalizing trabalho₁ buffer₂ with
   | zero =>
       simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
@@ -4966,7 +4968,7 @@ private theorem montaLado_finalK_eval (k : ℕ) (entrada : List UnaryFrameSym)
     (c₁ c₂ c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) :
     montaLadoPomboTick^[2 * k + 1]
       (some (montaLadoPomboCfg .finalK entrada saida
-        (List.replicate k .tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂)) =
+        (List.replicate k UnaryFrameSym.tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂)) =
       some (montaLadoPomboCfg .rodada entrada saida [] trabalho₂
         (List.replicate k () ++ c₁) c₂ c₃ none buffer₂) := by
   induction k generalizing c₁ buffer₁ with
@@ -4979,8 +4981,8 @@ private theorem montaLado_finalK_eval (k : ℕ) (entrada : List UnaryFrameSym)
       simp only [List.replicate_succ]
       have h2 : montaLadoPomboTick (montaLadoPomboTick
           (some (montaLadoPomboCfg .finalK entrada saida
-            (.tick :: List.replicate k .tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂))) =
-          some (montaLadoPomboCfg .finalK entrada saida (List.replicate k .tick) trabalho₂
+            (.tick :: List.replicate k UnaryFrameSym.tick) trabalho₂ c₁ c₂ c₃ buffer₁ buffer₂))) =
+          some (montaLadoPomboCfg .finalK entrada saida (List.replicate k UnaryFrameSym.tick) trabalho₂
             (() :: c₁) c₂ c₃ (some .tick) buffer₂) := by rfl
       rw [h2]
       simpa [replicate_cons_append] using ih (() :: c₁) (some .tick)
@@ -4991,38 +4993,38 @@ def produtoMontaLadoSteps : ℕ → ℕ → ℕ
   | p + 1, k => 6 * k + 4 + produtoMontaLadoSteps p k
 
 private theorem montaLado_produto_eval (p k base : ℕ) (entrada : List UnaryFrameSym)
-    (saida : List Simbolo) :
+    (saida : List Simbolo) (buffer₁ : Option UnaryFrameSym) :
     montaLadoPomboTick^[produtoMontaLadoSteps p k]
       (some (montaLadoPomboCfg .externo entrada saida
-        (List.replicate k .tick) [] [] (List.replicate p ()) (List.replicate base ())
-        none none)) =
+        (List.replicate k UnaryFrameSym.tick) [] [] (List.replicate p ()) (List.replicate base ())
+        buffer₁ none)) =
       some (montaLadoPomboCfg .rodada entrada saida [] []
         (List.replicate k ()) [] (List.replicate (base + p * k) ()) none none) := by
-  induction p generalizing base with
+  induction p generalizing base buffer₁ with
   | zero =>
       have h0 : montaLadoPomboTick^[1]
           (some (montaLadoPomboCfg .externo entrada saida
-            (List.replicate k .tick) [] [] [] (List.replicate base ()) none none)) =
+            (List.replicate k UnaryFrameSym.tick) [] [] [] (List.replicate base ()) buffer₁ none)) =
           some (montaLadoPomboCfg .finalK entrada saida
-            (List.replicate k .tick) [] [] [] (List.replicate base ()) none none) := by
+            (List.replicate k UnaryFrameSym.tick) [] [] [] (List.replicate base ()) buffer₁ none) := by
         simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
           initialCfg, step, stepOp, flip]
-      have hF := montaLado_finalK_eval k entrada saida [] [] [] (List.replicate base ()) none none
+      have hF := montaLado_finalK_eval k entrada saida [] [] [] (List.replicate base ()) buffer₁ none
       simp only [List.append_nil] at hF
       have h := montaLadoPombo_compor montaLadoPomboTick h0 hF
       simpa [produtoMontaLadoSteps] using h
   | succ p ih =>
       have h0 : montaLadoPomboTick^[1]
           (some (montaLadoPomboCfg .externo entrada saida
-            (List.replicate k .tick) [] [] (List.replicate (p + 1) ())
-            (List.replicate base ()) none none)) =
+            (List.replicate k UnaryFrameSym.tick) [] [] (List.replicate (p + 1) ())
+            (List.replicate base ()) buffer₁ none)) =
           some (montaLadoPomboCfg .restauraK entrada saida
-            (List.replicate k .tick) [] [] (List.replicate p ())
-            (List.replicate base ()) none none true) := by
+            (List.replicate k UnaryFrameSym.tick) [] [] (List.replicate p ())
+            (List.replicate base ()) buffer₁ none true) := by
         simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
           initialCfg, step, stepOp, flip, List.replicate_succ]
       have hR := montaLado_restauraK_eval k entrada saida [] [] (List.replicate p ())
-        (List.replicate base ()) none none true
+        (List.replicate base ()) buffer₁ none true
       simp only [List.append_nil] at hR
       have hI := montaLado_interno_eval k entrada saida [] (List.replicate p ())
         (List.replicate base ()) none none true
@@ -5030,14 +5032,1633 @@ private theorem montaLado_produto_eval (p k base : ℕ) (entrada : List UnaryFra
       have hN := montaLado_normaliza_eval k entrada saida [] []
         (List.replicate p ()) (List.replicate (k + base) ()) none none
       simp only [List.append_nil] at hN
-      have hP := ih (k + base)
+      have hP := ih (k + base) none
       have h := montaLadoPombo_compor montaLadoPomboTick
         (montaLadoPombo_compor montaLadoPomboTick
           (montaLadoPombo_compor montaLadoPomboTick
             (montaLadoPombo_compor montaLadoPomboTick h0 hR) hI) hN) hP
       rw [show k + base + p * k = base + (p + 1) * k by ring] at h
-      convert h using 1 <;> simp only [produtoMontaLadoSteps] <;> ring
+      convert h using 1
+      simp only [produtoMontaLadoSteps]
+      ring
+
+/-- Sufixo de casa no mesmo formato da entrada. -/
+def codificaCasaPombo (bits : List Bool) : List UnaryFrameSym :=
+  encodeUnaryFrame (bits.map valorBitClausula)
+
+/-- Marcador esperado para o bit atual, incluindo o padrão `false` fora da lista. -/
+def marcadorCasaPombo (bits : List Bool) : Simbolo :=
+  if !(bits[0]?.getD false) then .litT else .litF
+
+/-- Leitura, emissão do marcador e limpeza do buffer de uma casa. -/
+def casaClausulaSteps : List Bool → ℕ
+  | [] => 3
+  | false :: _ => 3
+  | true :: _ => 4
+
+private theorem montaLado_casa_eval (bits : List Bool) (saida : List Simbolo)
+    (c₁ : List Unit) (indice : ℕ) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    montaLadoPomboTick^[casaClausulaSteps bits]
+      (some (montaLadoPomboCfg .casa (codificaCasaPombo bits) saida [] []
+        c₁ [] (List.replicate indice ()) buffer₁ buffer₂ teste)) =
+      some (montaLadoPomboCfg .ticks (codificaCasaPombo (bits.drop 1))
+        (marcadorCasaPombo bits :: saida) [] [] c₁ [] (List.replicate indice ())
+        none buffer₂ teste) := by
+  cases bits with
+  | nil =>
+      simp [casaClausulaSteps, codificaCasaPombo, marcadorCasaPombo, encodeUnaryFrame,
+        montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
+        initialCfg, step, stepOp, flip]
+  | cons b bits =>
+      cases b <;>
+        simp [casaClausulaSteps, codificaCasaPombo, marcadorCasaPombo, encodeUnaryFrame,
+          encodeUnaryFrameBlock, valorBitClausula, montaLadoPomboTick,
+          montaLadoPomboCfg, montaLadoPomboProgram, initialCfg, step, stepOp, flip]
+
+private theorem montaLado_ticks_eval (n : ℕ) (entrada : List UnaryFrameSym)
+    (saida : List Simbolo) (c₁ c₂ : List Unit)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    montaLadoPomboTick^[3 * n + 1]
+      (some (montaLadoPomboCfg .ticks entrada saida [] [] c₁ c₂
+        (List.replicate n ()) buffer₁ buffer₂ teste)) =
+      some (montaLadoPomboCfg .restauraIndice entrada
+        (List.replicate n .tick ++ saida) [] [] c₁ (List.replicate n () ++ c₂) []
+        buffer₁ buffer₂ false) := by
+  induction n generalizing saida c₂ teste with
+  | zero =>
+      simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      rw [show 3 * (n + 1) + 1 = (3 * n + 1) + 1 + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h3 : montaLadoPomboTick (montaLadoPomboTick (montaLadoPomboTick
+          (some (montaLadoPomboCfg .ticks entrada saida [] [] c₁ c₂
+            (() :: List.replicate n ()) buffer₁ buffer₂ teste)))) =
+          some (montaLadoPomboCfg .ticks entrada (Simbolo.tick :: saida) [] []
+            c₁ (() :: c₂) (List.replicate n ()) buffer₁ buffer₂ true) := by rfl
+      rw [h3]
+      simpa [replicate_cons_append] using ih (Simbolo.tick :: saida) (() :: c₂) true
+
+private theorem montaLado_restauraIndice_eval (n : ℕ) (entrada : List UnaryFrameSym)
+    (saida : List Simbolo) (c₁ c₃ : List Unit)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    montaLadoPomboTick^[2 * n + 2]
+      (some (montaLadoPomboCfg .restauraIndice entrada saida [] [] c₁
+        (List.replicate n ()) c₃ buffer₁ buffer₂ teste)) =
+      some (montaLadoPomboCfg .rodada entrada saida [] [] c₁ []
+        (List.replicate (n + 1) () ++ c₃) buffer₁ buffer₂ false) := by
+  induction n generalizing c₃ teste with
+  | zero =>
+      simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      rw [show 2 * (n + 1) + 2 = (2 * n + 2) + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h2 : montaLadoPomboTick (montaLadoPomboTick
+          (some (montaLadoPomboCfg .restauraIndice entrada saida [] [] c₁
+            (() :: List.replicate n ()) c₃ buffer₁ buffer₂ teste))) =
+          some (montaLadoPomboCfg .restauraIndice entrada saida [] [] c₁
+            (List.replicate n ()) (() :: c₃) buffer₁ buffer₂ true) := by rfl
+      rw [h2]
+      simpa [List.replicate_succ, replicate_cons_append] using ih (() :: c₃) true
+
+/-- Custo da emissão de todos os literais restantes, incluindo o teste final
+que leva à limpeza da entrada. -/
+def emissaoMontaLadoSteps (indice : ℕ) : ℕ → List Bool → ℕ
+  | 0, _ => 1
+  | restantes + 1, bits =>
+      1 + casaClausulaSteps bits + (3 * indice + 1) + (2 * indice + 2) +
+        emissaoMontaLadoSteps (indice + 1) restantes (bits.drop 1)
+
+private theorem montaLado_emissao_eval (restantes : ℕ) (indice : ℕ) (bits : List Bool)
+    (saida : List Simbolo) :
+    montaLadoPomboTick^[emissaoMontaLadoSteps indice restantes bits]
+      (some (montaLadoPomboCfg .rodada (codificaCasaPombo bits) saida [] []
+        (List.replicate restantes ()) [] (List.replicate indice ()) none none false)) =
+      some (montaLadoPomboCfg .limpaEntrada (codificaCasaPombo (bits.drop restantes))
+        ((codificaLadoPomboDesde indice restantes bits).reverse ++ saida) [] [] [] []
+        (List.replicate (indice + restantes) ()) none none false) := by
+  induction restantes generalizing indice bits saida with
+  | zero => rfl
+  | succ restantes ih =>
+      have h0 : montaLadoPomboTick^[1]
+          (some (montaLadoPomboCfg .rodada (codificaCasaPombo bits) saida [] []
+            (List.replicate (restantes + 1) ()) [] (List.replicate indice ())
+            none none false)) =
+          some (montaLadoPomboCfg .casa (codificaCasaPombo bits) saida [] []
+            (List.replicate restantes ()) [] (List.replicate indice ())
+            none none true) := by rfl
+      have hC := montaLado_casa_eval bits saida (List.replicate restantes ()) indice
+        none none true
+      have hT := montaLado_ticks_eval indice (codificaCasaPombo (bits.drop 1))
+        (marcadorCasaPombo bits :: saida) (List.replicate restantes ()) [] none none true
+      have hR := montaLado_restauraIndice_eval indice (codificaCasaPombo (bits.drop 1))
+        (List.replicate indice Simbolo.tick ++ marcadorCasaPombo bits :: saida)
+        (List.replicate restantes ()) [] none none false
+      simp only [List.append_nil] at hT hR
+      have hRest := ih (indice + 1) (bits.drop 1)
+        (List.replicate indice Simbolo.tick ++ marcadorCasaPombo bits :: saida)
+      have h := montaLadoPombo_compor montaLadoPomboTick
+        (montaLadoPombo_compor montaLadoPomboTick
+          (montaLadoPombo_compor montaLadoPomboTick
+            (montaLadoPombo_compor montaLadoPomboTick h0 hC) hT) hR) hRest
+      rw [show (bits.drop 1).drop restantes = bits.drop (restantes + 1) by simp] at h
+      rw [show indice + 1 + restantes = indice + (restantes + 1) by omega] at h
+      simp [emissaoMontaLadoSteps, codificaLadoPomboDesde, codificaLiteral,
+        marcadorCasaPombo, List.reverse_append, List.reverse_cons, List.append_assoc] at h ⊢
+      convert h using 1
+      congr 1
+      omega
+
+/-- Drenagem da casa excedente. -/
+private theorem montaLado_limpaEntrada_eval (rest : List UnaryFrameSym)
+    (saida : List Simbolo) (indice : ℕ) (buffer₁ buffer₂ : Option UnaryFrameSym) :
+    montaLadoPomboTick^[rest.length + 1]
+      (some (montaLadoPomboCfg .limpaEntrada rest saida [] [] [] []
+        (List.replicate indice ()) buffer₁ buffer₂ false)) =
+      some (montaLadoPomboCfg .limpaIndice [] saida [] [] [] []
+        (List.replicate indice ()) none buffer₂ false) := by
+  induction rest generalizing buffer₁ with
+  | nil =>
+      simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
+        initialCfg, step, stepOp, flip]
+  | cons a rest ih =>
+      rw [List.length_cons, Function.iterate_succ_apply]
+      exact ih (some a)
+
+private theorem montaLado_limpaIndice_eval (n : ℕ) (saida : List Simbolo)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    montaLadoPomboTick^[n + 1]
+      (some (montaLadoPomboCfg .limpaIndice [] saida [] [] [] []
+        (List.replicate n ()) buffer₁ buffer₂ teste)) =
+      some (montaLadoPomboCfg .fim [] saida [] [] [] [] [] buffer₁ buffer₂ false) := by
+  induction n generalizing teste with
+  | zero =>
+      simp [montaLadoPomboTick, montaLadoPomboCfg, montaLadoPomboProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      rw [Function.iterate_succ_apply]
+      exact ih true
+
+/-- Limpeza completa depois da emissão reversa. -/
+def limpezaMontaLadoSteps (rest : List UnaryFrameSym) (indice : ℕ) : ℕ :=
+  rest.length + 1 + (indice + 1) + 1
+
+/-- Relógio exato da máquina direta do lado `p`. -/
+def montaLadoPomboSteps (e : EntradaClausulaPombo) : ℕ :=
+  (2 * e.k + 1) + (2 * e.p + 1) + (e.q + 1) +
+    produtoMontaLadoSteps e.p e.k +
+    emissaoMontaLadoSteps (e.p * e.k) e.k e.casa +
+    limpezaMontaLadoSteps (codificaCasaPombo (e.casa.drop e.k)) (e.p * e.k + e.k)
+
+/-- Execução operacional completa do produtor reverso, com todos os recursos
+limpos na parada. -/
+def montaLadoPombo_run (e : EntradaClausulaPombo) :
+    EvalsToInTime (step montaLadoPomboProgram)
+      (initialCfg montaLadoPomboProgram (codificaEntradaClausulaPombo e))
+      (some (haltCfg montaLadoPomboProgram (codificaLadoClausulaPombo e.k e.p e.casa).reverse))
+      (montaLadoPomboSteps e) := by
+  have hK := montaLado_cargaK_eval e.k
+    (encodeUnaryFrame ([e.p, e.q] ++ e.casa.map valorBitClausula)) [] [] [] [] none none
+  have hP := montaLado_cargaP_eval e.p
+    (encodeUnaryFrame ([e.q] ++ e.casa.map valorBitClausula)) []
+    (List.replicate e.k UnaryFrameSym.tick) [] [] [] (some .separator) none
+  have hQ := montaLado_descartaQ_eval e.q (codificaCasaPombo e.casa) []
+    (List.replicate e.k UnaryFrameSym.tick) [] (List.replicate e.p ()) []
+    (some .separator) none
+  simp only [encodeUnaryFrame, encodeUnaryFrameBlock, codificaCasaPombo,
+    List.flatMap_cons, List.cons_append, List.nil_append, List.append_nil,
+    List.append_assoc] at hK hP hQ
+  have hM := montaLado_produto_eval e.p e.k 0 (codificaCasaPombo e.casa) []
+    (some .separator)
+  simp only [List.replicate_zero, Nat.zero_add] at hM
+  have hE := montaLado_emissao_eval e.k (e.p * e.k) e.casa []
+  simp only [List.append_nil] at hE
+  have hD := montaLado_limpaEntrada_eval (codificaCasaPombo (e.casa.drop e.k))
+    ((codificaLadoPomboDesde (e.p * e.k) e.k e.casa).reverse) (e.p * e.k + e.k)
+    none none
+  have hL := montaLado_limpaIndice_eval (e.p * e.k + e.k)
+    ((codificaLadoPomboDesde (e.p * e.k) e.k e.casa).reverse) none none false
+  have hF : montaLadoPomboTick^[1]
+      (some (montaLadoPomboCfg .fim [] (codificaLadoPomboDesde (e.p * e.k) e.k e.casa).reverse
+        [] [] [] [] [] none none false)) =
+      some (haltCfg montaLadoPomboProgram
+        (codificaLadoPomboDesde (e.p * e.k) e.k e.casa).reverse) := by rfl
+  have h := montaLadoPombo_compor montaLadoPomboTick
+    (montaLadoPombo_compor montaLadoPomboTick
+      (montaLadoPombo_compor montaLadoPomboTick
+        (montaLadoPombo_compor montaLadoPomboTick
+          (montaLadoPombo_compor montaLadoPomboTick
+            (montaLadoPombo_compor montaLadoPomboTick
+              (montaLadoPombo_compor montaLadoPomboTick hK hP) hQ) hM) hE) hD) hL) hF
+  rw [← codificaLadoClausulaPombo_eq_desde] at h
+  refine ⟨⟨montaLadoPomboSteps e, ?_⟩, le_rfl⟩
+  simp [montaLadoPomboCfg, initialCfg, montaLadoPomboProgram, montaLadoPomboTick,
+    codificaEntradaClausulaPombo, codificaCasaPombo, encodeUnaryFrame, encodeUnaryFrameBlock,
+    List.append_assoc, montaLadoPomboSteps, limpezaMontaLadoSteps] at h ⊢
+  convert h using 1
+  congr 1
+  omega
+
+/-- Forma fechada do custo do produto. -/
+theorem produtoMontaLadoSteps_eq (p k : ℕ) :
+    produtoMontaLadoSteps p k = p * (6 * k + 4) + (2 * k + 2) := by
+  induction p with
+  | zero => simp [produtoMontaLadoSteps]
+  | succ p ih =>
+      simp only [produtoMontaLadoSteps]
+      rw [ih]
+      ring
+
+/-- Cada casa custa no máximo quatro passos antes dos ticks do índice. -/
+theorem casaClausulaSteps_le (bits : List Bool) : casaClausulaSteps bits ≤ 4 := by
+  cases bits with
+  | nil => simp [casaClausulaSteps]
+  | cons b bits => cases b <;> simp [casaClausulaSteps]
+
+/-- Cota uniforme da emissão, mesmo quando a casa termina antes dos índices. -/
+theorem emissaoMontaLadoSteps_le (indice restantes : ℕ) (bits : List Bool) :
+    emissaoMontaLadoSteps indice restantes bits ≤
+      restantes * (5 * (indice + restantes) + 8) + 1 := by
+  induction restantes generalizing indice bits with
+  | zero => simp [emissaoMontaLadoSteps]
+  | succ restantes ih =>
+      have hc := casaClausulaSteps_le bits
+      have hr := ih (indice + 1) (bits.drop 1)
+      simp only [emissaoMontaLadoSteps]
+      nlinarith
+
+/-- Cada campo de uma casa tem no máximo dois símbolos. -/
+theorem codificaCasaPombo_length_le (bits : List Bool) :
+    (codificaCasaPombo bits).length ≤ 2 * bits.length := by
+  induction bits with
+  | nil => simp [codificaCasaPombo, encodeUnaryFrame]
+  | cons b bits ih =>
+      cases b <;>
+        simp [codificaCasaPombo, encodeUnaryFrame, encodeUnaryFrameBlock,
+          valorBitClausula] at ih ⊢ <;> omega
+
+/-- Os campos explícitos são limitados pelo tamanho total serializado. -/
+theorem entradaClausulaPombo_campos_le (e : EntradaClausulaPombo) :
+    e.k + e.p + e.q + 3 + e.casa.length ≤ (codificaEntradaClausulaPombo e).length := by
+  have hcasa : e.casa.length ≤ (e.casa.map fun b => valorBitClausula b + 1).sum := by
+    induction e.casa with
+    | nil => simp
+    | cons b bits ih =>
+        cases b <;> simp [valorBitClausula] <;> omega
+  simp [codificaEntradaClausulaPombo, List.map_map, Function.comp_def]
+  omega
+
+/-- Cota cúbica uniforme para carga, multiplicação, emissão e limpeza. -/
+theorem montaLadoPomboSteps_le (e : EntradaClausulaPombo) :
+    montaLadoPomboSteps e ≤ 64 * ((codificaEntradaClausulaPombo e).length + 1) ^ 3 := by
+  let N := (codificaEntradaClausulaPombo e).length
+  have hfields : e.k + e.p + e.q + 3 + e.casa.length ≤ N := by
+    simpa [N] using entradaClausulaPombo_campos_le e
+  have hk : e.k ≤ N := by omega
+  have hp : e.p ≤ N := by omega
+  have hq : e.q ≤ N := by omega
+  have hh : e.casa.length ≤ N := by omega
+  have hpk : e.p * e.k ≤ N * N := Nat.mul_le_mul hp hk
+  have hprod : produtoMontaLadoSteps e.p e.k ≤ N * (6 * N + 4) + (2 * N + 2) := by
+    rw [produtoMontaLadoSteps_eq]
+    exact Nat.add_le_add (Nat.mul_le_mul hp (by omega)) (by omega)
+  have hinner : 5 * (e.p * e.k + e.k) + 8 ≤ 5 * (N * N + N) + 8 := by
+    nlinarith
+  have hemit0 := emissaoMontaLadoSteps_le (e.p * e.k) e.k e.casa
+  have hemit : emissaoMontaLadoSteps (e.p * e.k) e.k e.casa ≤
+      N * (5 * (N * N + N) + 8) + 1 := by
+    calc
+      _ ≤ e.k * (5 * (e.p * e.k + e.k) + 8) + 1 := hemit0
+      _ ≤ e.k * (5 * (N * N + N) + 8) + 1 :=
+        Nat.add_le_add_right (Nat.mul_le_mul_left _ hinner) 1
+      _ ≤ N * (5 * (N * N + N) + 8) + 1 :=
+        Nat.add_le_add_right (Nat.mul_le_mul_right _ hk) 1
+  have hdrop : (codificaCasaPombo (e.casa.drop e.k)).length ≤ 2 * N := by
+    calc
+      _ ≤ 2 * (e.casa.drop e.k).length := codificaCasaPombo_length_le _
+      _ ≤ 2 * e.casa.length := Nat.mul_le_mul_left _ (by simp)
+      _ ≤ 2 * N := Nat.mul_le_mul_left _ hh
+  change (2 * e.k + 1) + (2 * e.p + 1) + (e.q + 1) +
+      produtoMontaLadoSteps e.p e.k + emissaoMontaLadoSteps (e.p * e.k) e.k e.casa +
+      ((codificaCasaPombo (e.casa.drop e.k)).length + 1 + (e.p * e.k + e.k + 1) + 1) ≤
+    64 * (N + 1) ^ 3
+  nlinarith
+
+/-- Contrato polinomial da máquina direta, ainda com a saída reversa. -/
+noncomputable def montaLadoPomboReverso_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun e : EntradaClausulaPombo => (codificaLadoClausulaPombo e.k e.p e.casa).reverse) := by
+  let tempo : Polynomial ℕ := 64 * (Polynomial.X + 1) ^ 3
+  refine
+    { tm := compile montaLadoPomboProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro e
+  have h := compile_evalsToInTime montaLadoPomboProgram (montaLadoPombo_run e)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile montaLadoPomboProgram)
+      (codificaEntradaClausulaPombo e)
+      (some (codificaLadoClausulaPombo e.k e.p e.casa).reverse)
+      (montaLadoPomboSteps e) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_pow,
+    Polynomial.eval_ofNat, Polynomial.eval_X] using montaLadoPomboSteps_le e
+
+/-- Produtor polinomial do lado `p`, na ordem exigida por `List.range`. -/
+noncomputable def montaLadoClausulaPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun e : EntradaClausulaPombo => codificaLadoClausulaPombo e.k e.p e.casa) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    montaLadoPomboReverso_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro e
+  have h := M.outputsFun e
+  simpa [Function.comp_def] using h
+
+#print axioms montaLadoPombo_run
+#print axioms montaLadoPomboSteps_le
+#print axioms montaLadoPomboReverso_computaEmTempoPolinomial
+#print axioms montaLadoClausulaPombo_computaEmTempoPolinomial
 
 end MontagemClausulaPombo
+
+section LadoQClausulaPombo
+
+/-- Adaptação pura usada para reutilizar o produtor do lado `p` no lado `q`. -/
+def entradaClausulaLadoQ (e : EntradaClausulaPombo) : EntradaClausulaPombo :=
+  { e with p := e.q }
+
+/-- Lado `q` com a mesma TM2 do lado `p`; nenhum programa ou prova operacional
+ é duplicado. -/
+noncomputable def montaLadoClausulaPomboQ_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime
+      (fun e : EntradaClausulaPombo => codificaEntradaClausulaPombo (entradaClausulaLadoQ e))
+      id (fun e : EntradaClausulaPombo => codificaLadoClausulaPombo e.k e.q e.casa) := by
+  let M := montaLadoClausulaPombo_computaEmTempoPolinomial
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro e
+  have h := M.outputsFun (entradaClausulaLadoQ e)
+  simpa [entradaClausulaLadoQ] using h
+
+/-- A justaposição dos dois lados e de `fimC` é exatamente a cláusula crua. -/
+theorem codificaLadosClausulaPombo (e : EntradaClausulaPombo) :
+    codificaLadoClausulaPombo e.k e.p e.casa ++
+        codificaLadoClausulaPombo e.k e.q e.casa ++ [Simbolo.fimC] =
+      codificaClausula (clausulaCrua e.k e.p e.q e.casa) := by
+  simp [codificaLadoClausulaPombo, ladoClausulaPombo, clausulaCrua,
+    codificaClausula, List.flatMap_append, List.append_assoc]
+
+/-!
+A composição que falta para `montaClausulaPombo_computaEmTempoPolinomial` deve
+alimentar a mesma entrada original aos contratos de `p` e de `q`; o contrato de
+`q` acima usa a entrada adaptada `entradaClausulaLadoQ`.  Não declaramos uma TM2
+da cláusula completa sem essa ponte.
+-/
+
+#print axioms montaLadoClausulaPomboQ_computaEmTempoPolinomial
+#print axioms codificaLadosClausulaPombo
+
+end LadoQClausulaPombo
+
+section PonteSameInputClausula
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Controle da ponte: o carregador reetiquetado e as fases one-shot de saída. -/
+inductive PonteClausulaLabel : Type
+  | carga (label : UnaryTripleLoaderLabel)
+  | emiteK | emiteKTick | emiteKSep | descartaP
+  | emiteQ1 | emiteQ1Tick | guardaQ1 | separaQ1
+  | restauraQ | incRestauraQ
+  | emiteQ2 | emiteQ2Tick | separaQ2
+  | copiaCasa | emiteCasa (s : UnaryFrameSym) | fim
+  deriving DecidableEq, Fintype
+
+/-- Reetiquetagem genérica de instruções do carregador. -/
+def ponteClausulaRelabelOp {Λ : Type} (tag : Λ → PonteClausulaLabel) :
+    Op UnaryFrameSym UnaryFrameSym Λ → Op UnaryFrameSym UnaryFrameSym PonteClausulaLabel
+  | .pushOutput symbol next => .pushOutput symbol (tag next)
+  | .pushWork₁ symbol next => .pushWork₁ symbol (tag next)
+  | .pushWork₂ symbol next => .pushWork₂ symbol (tag next)
+  | .moveInputWork₁ empty moved => .moveInputWork₁ (tag empty) (fun s => tag (moved s))
+  | .moveWork₁Input empty moved => .moveWork₁Input (tag empty) (fun s => tag (moved s))
+  | .moveInputWork₂ empty moved => .moveInputWork₂ (tag empty) (fun s => tag (moved s))
+  | .moveWork₂Input empty moved => .moveWork₂Input (tag empty) (fun s => tag (moved s))
+  | .moveWork₁Work₂ empty moved => .moveWork₁Work₂ (tag empty) (fun s => tag (moved s))
+  | .moveWork₂Work₁ empty moved => .moveWork₂Work₁ (tag empty) (fun s => tag (moved s))
+  | .copyInputWorks empty copied => .copyInputWorks (tag empty) (fun s => tag (copied s))
+  | .popInput empty next => .popInput (tag empty) (fun s => tag (next s))
+  | .popWork₁ empty next => .popWork₁ (tag empty) (fun s => tag (next s))
+  | .popWork₂ empty next => .popWork₂ (tag empty) (fun s => tag (next s))
+  | .inc₁ next => .inc₁ (tag next)
+  | .inc₂ next => .inc₂ (tag next)
+  | .inc₃ next => .inc₃ (tag next)
+  | .dec₁ zero succ => .dec₁ (tag zero) (tag succ)
+  | .dec₂ zero succ => .dec₂ (tag zero) (tag succ)
+  | .dec₃ zero succ => .dec₃ (tag zero) (tag succ)
+  | .jump next => .jump (tag next)
+  | .halt => .halt
+
+/-- Programa one-shot que transforma `[k,p,q] ++ casa` em `[k,q,q] ++ casa`,
+com saída inicialmente reversa. -/
+def ponteClausulaProgram : Program UnaryFrameSym UnaryFrameSym where
+  Label := PonteClausulaLabel
+  main := .carga .load₁
+  op
+    | .carga .ready => .jump .emiteK
+    | .carga label => ponteClausulaRelabelOp PonteClausulaLabel.carga ((unaryTripleLoaderProgramFor _).op label)
+    | .emiteK => .dec₁ .emiteKSep .emiteKTick
+    | .emiteKTick => .pushOutput UnaryFrameSym.tick .emiteK
+    | .emiteKSep => .pushOutput UnaryFrameSym.separator .descartaP
+    | .descartaP => .dec₂ .emiteQ1 .descartaP
+    | .emiteQ1 => .dec₃ .separaQ1 .emiteQ1Tick
+    | .emiteQ1Tick => .pushOutput UnaryFrameSym.tick .guardaQ1
+    | .guardaQ1 => .pushWork₁ UnaryFrameSym.tick .emiteQ1
+    | .separaQ1 => .pushOutput UnaryFrameSym.separator .restauraQ
+    | .restauraQ => .popWork₁ .emiteQ2 (fun _ => .incRestauraQ)
+    | .incRestauraQ => .inc₃ .restauraQ
+    | .emiteQ2 => .dec₃ .separaQ2 .emiteQ2Tick
+    | .emiteQ2Tick => .pushOutput UnaryFrameSym.tick .emiteQ2
+    | .separaQ2 => .pushOutput UnaryFrameSym.separator .copiaCasa
+    | .copiaCasa => .popInput .fim (fun s => .emiteCasa s)
+    | .emiteCasa s => .pushOutput s .copiaCasa
+    | .fim => .halt
+
+/-- Configuração completa da ponte. -/
+def ponteClausulaCfg (rotulo : PonteClausulaLabel)
+    (entrada saida : List UnaryFrameSym) (trabalho₁ trabalho₂ : List UnaryFrameSym)
+    (c₁ c₂ c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym := none)
+    (teste : Bool := false) : BuilderCfg ponteClausulaProgram :=
+  { initialCfg ponteClausulaProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer₁
+    buffer₂ := buffer₂
+    test := teste
+    output := saida
+    work₁ := trabalho₁
+    work₂ := trabalho₂
+    counter₁ := c₁
+    counter₂ := c₂
+    counter₃ := c₃ }
+
+/-- Reetiquetagem genérica de configuração, com a mesma etiqueta em ambos lados. -/
+private def ponteClausulaMapCfg {P : Program UnaryFrameSym UnaryFrameSym}
+    (tag : P.Label → PonteClausulaLabel) (c : BuilderCfg P) : BuilderCfg ponteClausulaProgram where
+  label := c.label.map tag
+  buffer₁ := c.buffer₁
+  buffer₂ := c.buffer₂
+  test := c.test
+  input := c.input
+  output := c.output
+  work₁ := c.work₁
+  work₂ := c.work₂
+  counter₁ := c.counter₁
+  counter₂ := c.counter₂
+  counter₃ := c.counter₃
+
+/-- Reetiquetagem de uma configuração do carregador. -/
+def ponteClausulaLiftCfg (c : BuilderCfg (unaryTripleLoaderProgramFor UnaryFrameSym)) :
+    BuilderCfg ponteClausulaProgram :=
+  ponteClausulaMapCfg PonteClausulaLabel.carga c
+
+private theorem ponteClausula_relabel_stepOp
+    {P : Program UnaryFrameSym UnaryFrameSym} (tag : P.Label → PonteClausulaLabel)
+    (op : Op UnaryFrameSym UnaryFrameSym P.Label) (c : BuilderCfg P) :
+    stepOp (ponteClausulaRelabelOp tag op) (ponteClausulaMapCfg tag c) =
+      ponteClausulaMapCfg tag (stepOp op c) := by
+  rcases c with ⟨label, b₁, b₂, test, input, output, w₁, w₂, c₁, c₂, c₃⟩
+  cases op <;> simp only [ponteClausulaRelabelOp, ponteClausulaMapCfg, stepOp] <;>
+    first | rfl | split <;> rfl
+
+private theorem ponteClausula_op_carga (label : UnaryTripleLoaderLabel)
+    (hexit : label ≠ .ready) :
+    ponteClausulaProgram.op (.carga label) =
+      ponteClausulaRelabelOp PonteClausulaLabel.carga ((unaryTripleLoaderProgramFor UnaryFrameSym).op label) := by
+  cases label <;> simp_all [ponteClausulaProgram]
+
+private theorem ponteClausula_lift_step
+    (c : BuilderCfg (unaryTripleLoaderProgramFor UnaryFrameSym))
+    (hexit : c.label ≠ some .ready) :
+    step ponteClausulaProgram (ponteClausulaLiftCfg c) =
+      Option.map ponteClausulaLiftCfg (step (unaryTripleLoaderProgramFor UnaryFrameSym) c) := by
+  unfold step
+  rw [show (ponteClausulaLiftCfg c).label = c.label.map .carga by rfl]
+  cases hlabel : c.label with
+  | none => rfl
+  | some label =>
+      have hlabelExit : label ≠ .ready := by
+        intro h
+        apply hexit
+        simpa [hlabel] using congrArg some h
+      simp only [Option.map_some]
+      rw [ponteClausula_op_carga label hlabelExit]
+      exact congrArg some
+        (ponteClausula_relabel_stepOp PonteClausulaLabel.carga
+          ((unaryTripleLoaderProgramFor UnaryFrameSym).op label) c)
+
+private theorem ponteClausula_iterate_none {σ : Type} (f : σ → Option σ) : ∀ n : ℕ,
+    (flip Option.bind f)^[n] none = none := by
+  intro n
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+      rw [Function.iterate_succ_apply]
+      change (flip Option.bind f)^[n] none = none
+      exact ih
+
+private theorem ponteClausula_halt_no_return
+    (a b : BuilderCfg (unaryTripleLoaderProgramFor UnaryFrameSym))
+    (ha : a.label = some .ready) (hb : b.label = some .ready) : ∀ n : ℕ,
+    (flip Option.bind (step (unaryTripleLoaderProgramFor UnaryFrameSym)))^[n]
+      (step (unaryTripleLoaderProgramFor UnaryFrameSym) a) ≠ some b := by
+  intro n
+  let halted : BuilderCfg (unaryTripleLoaderProgramFor UnaryFrameSym) :=
+    { a with label := none, buffer₁ := none, buffer₂ := none, test := false }
+  have hstep : step (unaryTripleLoaderProgramFor UnaryFrameSym) a = some halted := by
+    unfold step
+    rw [ha]
+    simp [unaryTripleLoaderProgramFor, stepOp, halted]
+  cases n with
+  | zero =>
+      rw [hstep]
+      intro h
+      have hlabel := congrArg (fun cfg => cfg.label) (Option.some.inj h)
+      simp [halted, hb] at hlabel
+  | succ n =>
+      rw [hstep, Function.iterate_succ_apply]
+      change (flip Option.bind (step (unaryTripleLoaderProgramFor UnaryFrameSym)))^[n]
+        (step (unaryTripleLoaderProgramFor UnaryFrameSym) halted) ≠ some b
+      have hnone : step (unaryTripleLoaderProgramFor UnaryFrameSym) halted = none := rfl
+      rw [hnone, ponteClausula_iterate_none]
+      simp
+
+private theorem ponteClausula_lift_iterations :
+    ∀ n : ℕ, ∀ a b : BuilderCfg (unaryTripleLoaderProgramFor UnaryFrameSym),
+      (flip Option.bind (step (unaryTripleLoaderProgramFor UnaryFrameSym)))^[n] (some a) = some b →
+      b.label = some .ready →
+      (flip Option.bind (step ponteClausulaProgram))^[n]
+        (some (ponteClausulaLiftCfg a)) = some (ponteClausulaLiftCfg b) := by
+  intro n
+  induction n with
+  | zero =>
+      intro a b h _
+      injection h with hab
+      simp [hab]
+  | succ n ih =>
+      intro a b h hb
+      rw [Function.iterate_succ_apply] at h ⊢
+      change (flip Option.bind (step (unaryTripleLoaderProgramFor UnaryFrameSym)))^[n]
+        (step _ a) = some b at h
+      change (flip Option.bind (step ponteClausulaProgram))^[n]
+        (step ponteClausulaProgram (ponteClausulaLiftCfg a)) = some (ponteClausulaLiftCfg b)
+      have haexit : a.label ≠ some .ready := by
+        intro ha
+        exact ponteClausula_halt_no_return a b ha hb n h
+      cases hsource : step (unaryTripleLoaderProgramFor UnaryFrameSym) a with
+      | none =>
+          rw [hsource, ponteClausula_iterate_none] at h
+          contradiction
+      | some c =>
+          have hsim := ponteClausula_lift_step a haexit
+          rw [hsource] at hsim
+          simp only [Option.map_some] at hsim
+          rw [hsim]
+          rw [hsource] at h
+          exact ih c b h hb
+
+/-- O carregador existente continua correto dentro do programa one-shot. -/
+def ponteClausula_loader_run (k p q : ℕ) (tail : List UnaryFrameSym) :
+    EvalsToInTime (step ponteClausulaProgram)
+      (ponteClausulaLiftCfg (unaryTripleLoaderCfgFor .load₁ none
+        (encodeUnaryFrame [k, p, q] ++ tail) [] [] [] [] [] []))
+      (some (ponteClausulaLiftCfg (unaryTripleLoaderReadyCfgFor k p q tail [] [] [])))
+      (unaryTripleLoaderSteps k p q) := by
+  have sourceRun := unaryTripleLoader_runFor (Δ := UnaryFrameSym)
+    k p q tail [] [] []
+  refine ⟨⟨sourceRun.steps, ?_⟩, sourceRun.steps_le_m⟩
+  exact ponteClausula_lift_iterations sourceRun.steps _ _ sourceRun.evals_in_steps rfl
+
+private theorem ponteClausula_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private def ponteClausula_evalOfIterate {P : Program UnaryFrameSym UnaryFrameSym}
+    {a b : BuilderCfg P} {n : ℕ}
+    (h : (flip Option.bind (step P))^[n] (some a) = some b) :
+    EvalsToInTime (step P) a (some b) n :=
+  ⟨⟨n, h⟩, le_rfl⟩
+
+private theorem ponteClausula_replicate_cons {α : Type} (n : ℕ) (a : α)
+    (rest : List α) :
+    List.replicate n a ++ a :: rest = a :: (List.replicate n a ++ rest) := by
+  calc
+    List.replicate n a ++ a :: rest = (List.replicate n a ++ [a]) ++ rest := by
+      simp [List.append_assoc]
+    _ = List.replicate (n + 1) a ++ rest := by rw [List.replicate_succ']
+    _ = (a :: List.replicate n a) ++ rest := by rw [List.replicate_succ]
+    _ = a :: (List.replicate n a ++ rest) := by simp
+
+private theorem ponteClausula_emiteK_eval (k : ℕ) (tail saida : List UnaryFrameSym)
+    (c₂ c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[2 * k + 2]
+      (some (ponteClausulaCfg .emiteK tail saida [] [] (List.replicate k ()) c₂ c₃
+        buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .descartaP tail
+        ((List.replicate k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse ++ saida) [] [] [] c₂ c₃
+        buffer₁ buffer₂ false) := by
+  induction k generalizing saida teste with
+  | zero =>
+      simp [ponteClausulaCfg, ponteClausulaProgram, initialCfg, step, stepOp, flip]
+  | succ k ih =>
+      rw [show 2 * (k + 1) + 2 = (2 * k + 2) + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h2 : (flip Option.bind (step ponteClausulaProgram))
+          ((flip Option.bind (step ponteClausulaProgram))
+            (some (ponteClausulaCfg .emiteK tail saida [] []
+              (() :: List.replicate k ()) c₂ c₃ buffer₁ buffer₂ teste))) =
+          some (ponteClausulaCfg .emiteK tail (UnaryFrameSym.tick :: saida) [] []
+            (List.replicate k ()) c₂ c₃ buffer₁ buffer₂ true) := by rfl
+      rw [h2]
+      simpa [List.replicate_succ, List.reverse_cons, List.append_assoc] using
+        ih (UnaryFrameSym.tick :: saida) true
+
+private theorem ponteClausula_descartaP_eval (p : ℕ) (tail saida : List UnaryFrameSym)
+    (c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[p + 1]
+      (some (ponteClausulaCfg .descartaP tail saida [] [] [] (List.replicate p ()) c₃
+        buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .emiteQ1 tail saida [] [] [] [] c₃
+        buffer₁ buffer₂ false) := by
+  induction p generalizing teste with
+  | zero =>
+      simp [ponteClausulaCfg, ponteClausulaProgram, initialCfg, step, stepOp, flip]
+  | succ p ih =>
+      rw [Function.iterate_succ_apply]
+      exact ih true
+
+private theorem ponteClausula_emiteQ1_eval (q : ℕ) (tail saida trabalho : List UnaryFrameSym)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[3 * q + 1]
+      (some (ponteClausulaCfg .emiteQ1 tail saida trabalho [] [] []
+        (List.replicate q ()) buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .separaQ1 tail
+        (List.replicate q UnaryFrameSym.tick ++ saida)
+        (List.replicate q UnaryFrameSym.tick ++ trabalho) [] [] [] [] buffer₁ buffer₂ false) := by
+  induction q generalizing saida trabalho teste with
+  | zero =>
+      simp [ponteClausulaCfg, ponteClausulaProgram, initialCfg, step, stepOp, flip]
+  | succ q ih =>
+      rw [show 3 * (q + 1) + 1 = (3 * q + 1) + 1 + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h3 : (flip Option.bind (step ponteClausulaProgram))
+          ((flip Option.bind (step ponteClausulaProgram))
+            ((flip Option.bind (step ponteClausulaProgram))
+              (some (ponteClausulaCfg .emiteQ1 tail saida trabalho [] [] []
+                (() :: List.replicate q ()) buffer₁ buffer₂ teste)))) =
+          some (ponteClausulaCfg .emiteQ1 tail (UnaryFrameSym.tick :: saida) (UnaryFrameSym.tick :: trabalho)
+            [] [] [] (List.replicate q ()) buffer₁ buffer₂ true) := by rfl
+      rw [h3]
+      simpa [ponteClausula_replicate_cons] using ih (UnaryFrameSym.tick :: saida) (UnaryFrameSym.tick :: trabalho) true
+
+private theorem ponteClausula_restauraQ_eval (q : ℕ) (tail saida : List UnaryFrameSym)
+    (c₃ : List Unit) (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[2 * q + 1]
+      (some (ponteClausulaCfg .restauraQ tail saida (List.replicate q UnaryFrameSym.tick) []
+        [] [] c₃ buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .emiteQ2 tail saida [] [] [] []
+        (List.replicate q () ++ c₃) none buffer₂ teste) := by
+  induction q generalizing c₃ buffer₁ with
+  | zero =>
+      simp [ponteClausulaCfg, ponteClausulaProgram, initialCfg, step, stepOp, flip]
+  | succ q ih =>
+      rw [show 2 * (q + 1) + 1 = (2 * q + 1) + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h2 : (flip Option.bind (step ponteClausulaProgram))
+          ((flip Option.bind (step ponteClausulaProgram))
+            (some (ponteClausulaCfg .restauraQ tail saida
+              (UnaryFrameSym.tick :: List.replicate q UnaryFrameSym.tick) [] [] [] c₃ buffer₁ buffer₂ teste))) =
+          some (ponteClausulaCfg .restauraQ tail saida (List.replicate q UnaryFrameSym.tick) []
+            [] [] (() :: c₃) (some UnaryFrameSym.tick) buffer₂ teste) := by rfl
+      rw [h2]
+      simpa [ponteClausula_replicate_cons] using ih (() :: c₃) (some UnaryFrameSym.tick)
+
+private theorem ponteClausula_emiteQ2_eval (q : ℕ) (tail saida : List UnaryFrameSym)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[2 * q + 1]
+      (some (ponteClausulaCfg .emiteQ2 tail saida [] [] [] []
+        (List.replicate q ()) buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .separaQ2 tail (List.replicate q UnaryFrameSym.tick ++ saida)
+        [] [] [] [] [] buffer₁ buffer₂ false) := by
+  induction q generalizing saida teste with
+  | zero =>
+      simp [ponteClausulaCfg, ponteClausulaProgram, initialCfg, step, stepOp, flip]
+  | succ q ih =>
+      rw [show 2 * (q + 1) + 1 = (2 * q + 1) + 1 + 1 by omega,
+        Function.iterate_succ_apply, Function.iterate_succ_apply]
+      simp only [List.replicate_succ]
+      have h2 : (flip Option.bind (step ponteClausulaProgram))
+          ((flip Option.bind (step ponteClausulaProgram))
+            (some (ponteClausulaCfg .emiteQ2 tail saida [] [] [] []
+              (() :: List.replicate q ()) buffer₁ buffer₂ teste))) =
+          some (ponteClausulaCfg .emiteQ2 tail (UnaryFrameSym.tick :: saida) [] [] [] []
+            (List.replicate q ()) buffer₁ buffer₂ true) := by rfl
+      rw [h2]
+      simpa [List.replicate_succ, ponteClausula_replicate_cons] using
+        ih (UnaryFrameSym.tick :: saida) true
+
+/-- Custo de emitir duas cópias de `q`, com backup e restauração. -/
+def ponteClausulaDuplaQSteps (q : ℕ) : ℕ :=
+  1 + (2 * q + 1 + (2 * q + 1 + (1 + (3 * q + 1))))
+
+private theorem ponteClausula_duplaQ_eval (q : ℕ) (tail saida : List UnaryFrameSym)
+    (buffer₁ buffer₂ : Option UnaryFrameSym) (teste : Bool) :
+    (flip Option.bind (step ponteClausulaProgram))^[ponteClausulaDuplaQSteps q]
+      (some (ponteClausulaCfg .emiteQ1 tail saida [] [] [] []
+        (List.replicate q ()) buffer₁ buffer₂ teste)) =
+      some (ponteClausulaCfg .copiaCasa tail
+        (((List.replicate q UnaryFrameSym.tick ++ [UnaryFrameSym.separator]) ++
+          (List.replicate q UnaryFrameSym.tick ++ [UnaryFrameSym.separator])).reverse ++ saida)
+        [] [] [] [] [] none buffer₂ false) := by
+  have h1 := ponteClausula_emiteQ1_eval q tail saida [] buffer₁ buffer₂ teste
+  simp only [List.append_nil] at h1
+  have hS1 : (flip Option.bind (step ponteClausulaProgram))^[1]
+      (some (ponteClausulaCfg .separaQ1 tail (List.replicate q UnaryFrameSym.tick ++ saida)
+        (List.replicate q UnaryFrameSym.tick) [] [] [] [] buffer₁ buffer₂ false)) =
+      some (ponteClausulaCfg .restauraQ tail (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++ saida)
+        (List.replicate q UnaryFrameSym.tick) [] [] [] [] buffer₁ buffer₂ false) := by rfl
+  have hR := ponteClausula_restauraQ_eval q tail
+    (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++ saida) [] buffer₁ buffer₂ false
+  simp only [List.append_nil] at hR
+  have h2 := ponteClausula_emiteQ2_eval q tail
+    (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++ saida) none buffer₂ false
+  have hS2 : (flip Option.bind (step ponteClausulaProgram))^[1]
+      (some (ponteClausulaCfg .separaQ2 tail
+        (List.replicate q UnaryFrameSym.tick ++
+          (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++ saida))
+        [] [] [] [] [] none buffer₂ false)) =
+      some (ponteClausulaCfg .copiaCasa tail
+        (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++
+          (UnaryFrameSym.separator :: List.replicate q UnaryFrameSym.tick ++ saida))
+        [] [] [] [] [] none buffer₂ false) := by rfl
+  have h := ponteClausula_compor (flip Option.bind (step ponteClausulaProgram))
+    (ponteClausula_compor (flip Option.bind (step ponteClausulaProgram))
+      (ponteClausula_compor (flip Option.bind (step ponteClausulaProgram))
+        (ponteClausula_compor (flip Option.bind (step ponteClausulaProgram)) h1 hS1) hR) h2) hS2
+  simpa [ponteClausulaDuplaQSteps, List.reverse_append, List.append_assoc] using h
+
+private theorem ponteClausula_copiaCasa_eval (casa saida : List UnaryFrameSym)
+    (buffer₁ : Option UnaryFrameSym) :
+    (flip Option.bind (step ponteClausulaProgram))^[2 * casa.length + 1]
+      (some (ponteClausulaCfg .copiaCasa casa saida [] [] [] [] [] buffer₁ none false)) =
+      some (ponteClausulaCfg .fim [] (casa.reverse ++ saida) [] [] [] [] [] none none false) := by
+  induction casa generalizing saida buffer₁ with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, show 2 * (rest.length + 1) + 1 =
+        (2 * rest.length + 1) + 2 by omega, Function.iterate_add_apply]
+      have h2 : (flip Option.bind (step ponteClausulaProgram))^[2]
+          (some (ponteClausulaCfg .copiaCasa (a :: rest) saida [] [] [] [] []
+            buffer₁ none false)) =
+          some (ponteClausulaCfg .copiaCasa rest (a :: saida) [] [] [] [] []
+            (some a) none false) := by rfl
+      rw [h2]
+      simpa [List.reverse_cons, List.append_assoc] using ih (a :: saida) (some a)
+
+/-- Relógio público na ordem exata das fases compostas. -/
+def ponteClausulaSteps (e : EntradaClausulaPombo) : ℕ :=
+  1 + ((2 * (codificaCasaPombo e.casa).length + 1) +
+    (ponteClausulaDuplaQSteps e.q + (e.p + 1 + (2 * e.k + 2 +
+      (1 + unaryTripleLoaderSteps e.k e.p e.q)))))
+
+/-- Execução pública completa da ponte, da entrada original à entrada adaptada
+reversa, com pilhas, contadores e buffers limpos. -/
+def ponteClausula_run (e : EntradaClausulaPombo) :
+    EvalsToInTime (step ponteClausulaProgram)
+      (initialCfg ponteClausulaProgram (codificaEntradaClausulaPombo e))
+      (some (haltCfg ponteClausulaProgram
+        (codificaEntradaClausulaPombo (entradaClausulaLadoQ e)).reverse))
+      (ponteClausulaSteps e) := by
+  have hL := ponteClausula_loader_run e.k e.p e.q (codificaCasaPombo e.casa)
+  have hB : (flip Option.bind (step ponteClausulaProgram))^[1]
+      (some (ponteClausulaLiftCfg (unaryTripleLoaderReadyCfgFor
+        e.k e.p e.q (codificaCasaPombo e.casa) [] [] []))) =
+      some (ponteClausulaCfg .emiteK (codificaCasaPombo e.casa) [] [] []
+        (List.replicate e.k ()) (List.replicate e.p ()) (List.replicate e.q ())
+        (some .separator) none false) := by rfl
+  have hK := ponteClausula_emiteK_eval e.k (codificaCasaPombo e.casa) []
+    (List.replicate e.p ()) (List.replicate e.q ()) (some .separator) none false
+  simp only [List.append_nil] at hK
+  have hP := ponteClausula_descartaP_eval e.p (codificaCasaPombo e.casa)
+    ((List.replicate e.k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse)
+    (List.replicate e.q ()) (some .separator) none false
+  have hQ := ponteClausula_duplaQ_eval e.q (codificaCasaPombo e.casa)
+    ((List.replicate e.k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse)
+    (some .separator) none false
+  have hC := ponteClausula_copiaCasa_eval (codificaCasaPombo e.casa)
+    (((List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator]) ++
+      (List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator])).reverse ++
+      (List.replicate e.k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse) none
+  have hF : (flip Option.bind (step ponteClausulaProgram))^[1]
+      (some (ponteClausulaCfg .fim []
+        ((codificaCasaPombo e.casa).reverse ++
+          (((List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator]) ++
+            (List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator])).reverse ++
+            (List.replicate e.k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse))
+        [] [] [] [] [] none none false)) =
+      some (haltCfg ponteClausulaProgram
+        ((codificaCasaPombo e.casa).reverse ++
+          (((List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator]) ++
+            (List.replicate e.q UnaryFrameSym.tick ++ [UnaryFrameSym.separator])).reverse ++
+            (List.replicate e.k UnaryFrameSym.tick ++ [UnaryFrameSym.separator]).reverse))) := by rfl
+  let t₁ := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    hL (ponteClausula_evalOfIterate hB)
+  let t₂ := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    t₁ (ponteClausula_evalOfIterate hK)
+  let t₃ := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    t₂ (ponteClausula_evalOfIterate hP)
+  let t₄ := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    t₃ (ponteClausula_evalOfIterate hQ)
+  let t₅ := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    t₄ (ponteClausula_evalOfIterate hC)
+  let full := EvalsToInTime.trans (step ponteClausulaProgram) _ _ _ _ _
+    t₅ (ponteClausula_evalOfIterate hF)
+  convert full using 1 <;> simp [ponteClausulaProgram, ponteClausulaLiftCfg,
+    ponteClausulaMapCfg, unaryTripleLoaderCfgFor, initialCfg,
+    codificaEntradaClausulaPombo, entradaClausulaLadoQ, codificaCasaPombo,
+    encodeUnaryFrame, encodeUnaryFrameBlock, List.reverse_append, List.append_assoc,
+    ponteClausulaSteps, ponteClausulaDuplaQSteps, unaryTripleLoaderSteps]
+
+/-- A ponte pública é linear no tamanho serializado. -/
+theorem ponteClausulaSteps_le (e : EntradaClausulaPombo) :
+    ponteClausulaSteps e ≤ 24 * ((codificaEntradaClausulaPombo e).length + 1) := by
+  let N := (codificaEntradaClausulaPombo e).length
+  have hfields := entradaClausulaPombo_campos_le e
+  have hcasa0 := codificaCasaPombo_length_le e.casa
+  have hcasa : (codificaCasaPombo e.casa).length ≤ 2 * N := by
+    apply hcasa0.trans
+    have hh : e.casa.length ≤ N := by simpa [N] using (show e.casa.length ≤
+      (codificaEntradaClausulaPombo e).length by omega)
+    exact Nat.mul_le_mul_left 2 hh
+  change 1 + ((2 * (codificaCasaPombo e.casa).length + 1) +
+    (ponteClausulaDuplaQSteps e.q + (e.p + 1 + (2 * e.k + 2 +
+      (1 + unaryTripleLoaderSteps e.k e.p e.q))))) ≤ 24 * (N + 1)
+  simp [ponteClausulaDuplaQSteps, unaryTripleLoaderSteps]
+  have hk : e.k ≤ N := by simpa [N] using (show e.k ≤
+    (codificaEntradaClausulaPombo e).length by omega)
+  have hp : e.p ≤ N := by simpa [N] using (show e.p ≤
+    (codificaEntradaClausulaPombo e).length by omega)
+  have hq : e.q ≤ N := by simpa [N] using (show e.q ≤
+    (codificaEntradaClausulaPombo e).length by omega)
+  nlinarith
+
+/-- Contrato da ponte com saída ainda reversa e relógio `24(X+1)`. -/
+noncomputable def ponteClausulaReverso_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun e : EntradaClausulaPombo =>
+        (codificaEntradaClausulaPombo (entradaClausulaLadoQ e)).reverse) := by
+  let tempo : Polynomial ℕ := 24 * (Polynomial.X + 1)
+  refine
+    { tm := compile ponteClausulaProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro e
+  have h := compile_evalsToInTime ponteClausulaProgram (ponteClausula_run e)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile ponteClausulaProgram)
+      (codificaEntradaClausulaPombo e)
+      (some (codificaEntradaClausulaPombo (entradaClausulaLadoQ e)).reverse)
+      (ponteClausulaSteps e) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using ponteClausulaSteps_le e
+
+/-- A adaptação `p := q` é idempotente, como exige a codificação da saída. -/
+@[simp] theorem entradaClausulaLadoQ_idempotente (e : EntradaClausulaPombo) :
+    entradaClausulaLadoQ (entradaClausulaLadoQ e) = entradaClausulaLadoQ e := by
+  cases e
+  rfl
+
+/-- Adaptadora pública: a mesma entrada original produz a entrada adaptada,
+sem provas embutidas nem uma casa decodificada. -/
+noncomputable def adaptaEntradaClausulaLadoQ_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo
+      (fun e : EntradaClausulaPombo => codificaEntradaClausulaPombo (entradaClausulaLadoQ e))
+      entradaClausulaLadoQ := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    ponteClausulaReverso_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := UnaryFrameSym))
+  let M := Classical.choice composed
+  exact
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := fun e => by
+        have h := M.outputsFun e
+        simpa [Function.comp_def] using h }
+
+/-- Lado `q` alimentado pela entrada original, pela composição da adaptadora
+pública com o contrato que reutiliza o produtor do lado `p`. -/
+noncomputable def montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun e : EntradaClausulaPombo => codificaLadoClausulaPombo e.k e.q e.casa) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    adaptaEntradaClausulaLadoQ_computaEmTempoPolinomial
+    montaLadoClausulaPomboQ_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  exact
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := fun e => by
+        have h := M.outputsFun e
+        simpa [Function.comp_def, entradaClausulaLadoQ] using h }
+
+#print axioms ponteClausula_run
+#print axioms ponteClausulaSteps_le
+#print axioms ponteClausulaReverso_computaEmTempoPolinomial
+#print axioms adaptaEntradaClausulaLadoQ_computaEmTempoPolinomial
+#print axioms montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial
+
+end PonteSameInputClausula
+
+section ConcatenacaoClausulaPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Código local dos oito símbolos em pares de frames ternários. -/
+def simboloClausulaPar : Simbolo → UnaryFrameSym × UnaryFrameSym
+  | .tick => (.tick, .tick)
+  | .litT => (.tick, .separator)
+  | .litF => (.tick, .frameEnd)
+  | .fimC => (.separator, .tick)
+  | .fimF => (.separator, .separator)
+  | .sep => (.separator, .frameEnd)
+  | .um => (.frameEnd, .tick)
+  | .zero => (.frameEnd, .separator)
+
+/-- Inversa à esquerda do código local. -/
+def simboloClausulaDePar : UnaryFrameSym → UnaryFrameSym → Simbolo
+  | .tick, .tick => .tick
+  | .tick, .separator => .litT
+  | .tick, .frameEnd => .litF
+  | .separator, .tick => .fimC
+  | .separator, .separator => .fimF
+  | .separator, .frameEnd => .sep
+  | .frameEnd, .tick => .um
+  | _, _ => .zero
+
+@[simp] theorem simboloClausulaDePar_par (s : Simbolo) :
+    simboloClausulaDePar (simboloClausulaPar s).1 (simboloClausulaPar s).2 = s := by
+  cases s <;> rfl
+
+/-- Programa mínimo para acrescentar `fimC` depois de drenar a entrada. -/
+def fimCClausulaProgram : Program UnaryFrameSym Simbolo where
+  Label := Unit ⊕ Unit ⊕ Unit
+  main := .inl ()
+  op
+    | .inl () => .popInput (.inr (.inl ())) (fun _ => .inl ())
+    | .inr (.inl ()) => .pushOutput .fimC (.inr (.inr ()))
+    | .inr (.inr ()) => .halt
+
+/-- Configuração do emissor de `fimC`, sem trabalho nem contadores. -/
+def fimCClausulaCfg (rotulo : Unit ⊕ Unit ⊕ Unit)
+    (entrada : List UnaryFrameSym) (saida : List Simbolo)
+    (buffer : Option UnaryFrameSym := none) : BuilderCfg fimCClausulaProgram :=
+  { initialCfg fimCClausulaProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem fimCClausula_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private theorem fimCClausula_drena_eval (entrada : List UnaryFrameSym)
+    (saida : List Simbolo) (buffer : Option UnaryFrameSym) :
+    (flip Option.bind (step fimCClausulaProgram))^[entrada.length + 1]
+      (some (fimCClausulaCfg (.inl ()) entrada saida buffer)) =
+      some (fimCClausulaCfg (.inr (.inl ())) [] saida none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, Function.iterate_succ_apply]
+      exact ih (some a)
+
+/-- Custo exato do pequeno pós-processador. -/
+def fimCClausulaSteps (n : ℕ) : ℕ := 1 + (1 + (n + 1))
+
+/-- Execução do emissor de `fimC`, com entrada e buffer limpos. -/
+def fimCClausula_run (e : EntradaClausulaPombo) :
+    EvalsToInTime (step fimCClausulaProgram)
+      (initialCfg fimCClausulaProgram (codificaEntradaClausulaPombo e))
+      (some (haltCfg fimCClausulaProgram [Simbolo.fimC]))
+      (fimCClausulaSteps (codificaEntradaClausulaPombo e).length) := by
+  have hD := fimCClausula_drena_eval (codificaEntradaClausulaPombo e) [] none
+  have hE : (flip Option.bind (step fimCClausulaProgram))^[1]
+      (some (fimCClausulaCfg (.inr (.inl ())) [] [] none)) =
+      some (fimCClausulaCfg (.inr (.inr ())) [] [Simbolo.fimC] none) := by rfl
+  have hF : (flip Option.bind (step fimCClausulaProgram))^[1]
+      (some (fimCClausulaCfg (.inr (.inr ())) [] [Simbolo.fimC] none)) =
+      some (haltCfg fimCClausulaProgram [Simbolo.fimC]) := by rfl
+  have h := fimCClausula_compor (flip Option.bind (step fimCClausulaProgram))
+    (fimCClausula_compor (flip Option.bind (step fimCClausulaProgram)) hD hE) hF
+  refine ⟨⟨fimCClausulaSteps (codificaEntradaClausulaPombo e).length, ?_⟩, le_rfl⟩
+  simpa [fimCClausulaCfg, initialCfg, fimCClausulaProgram, fimCClausulaSteps] using h
+
+/-- O pós-processador de `fimC` tem relógio linear. -/
+noncomputable def fimCClausula_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun _ : EntradaClausulaPombo => [Simbolo.fimC]) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 5
+  refine
+    { tm := compile fimCClausulaProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro e
+  have h := compile_evalsToInTime fimCClausulaProgram (fimCClausula_run e)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile fimCClausulaProgram)
+      (codificaEntradaClausulaPombo e) (some [Simbolo.fimC])
+      (fimCClausulaSteps (codificaEntradaClausulaPombo e).length) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simp [tempo, fimCClausulaSteps, Polynomial.eval_add, Polynomial.eval_mul,
+    Polynomial.eval_ofNat, Polynomial.eval_X]
+  omega
+
+/-- Concatenação dos dois lados sobre a entrada original e do marcador final. -/
+noncomputable def montaClausulaPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
+      (fun e : EntradaClausulaPombo => codificaClausula (clausulaCrua e.k e.p e.q e.casa)) := by
+  let lados := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    montaLadoClausulaPombo_computaEmTempoPolinomial
+    montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial
+  let completo := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    lados fimCClausula_computaEmTempoPolinomial
+  refine
+    { tm := completo.tm
+      inputAlphabet := completo.inputAlphabet
+      outputAlphabet := completo.outputAlphabet
+      time := completo.time
+      outputsFun := ?_ }
+  intro e
+  have h := completo.outputsFun e
+  rw [codificaLadosClausulaPombo] at h
+  exact h
+
+#print axioms simboloClausulaDePar_par
+#print axioms fimCClausula_run
+#print axioms fimCClausula_computaEmTempoPolinomial
+#print axioms montaClausulaPombo_computaEmTempoPolinomial
+
+end ConcatenacaoClausulaPombo
+
+section CabecaFormulaFita
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Separação funcional da primeira cláusula e da cauda. -/
+def separaCabecaFormula : FormulaCrua → Option (List (ℕ × Bool) × FormulaCrua)
+  | [] => none
+  | C :: resto => some (C, resto)
+
+/-- Codec finito e não ambíguo da resposta; os dois `none` separam e encerram
+os blocos da cabeça e da cauda. -/
+def codificaSeparacaoCabeca : Option (List (ℕ × Bool) × FormulaCrua) → List (Option Simbolo)
+  | none => [none]
+  | some (C, resto) =>
+      (codificaClausula C).map some ++ [none] ++
+        (codificaSoFormula resto).map some ++ [none]
+
+/-- Controle da extração de cabeça e cauda. -/
+inductive CabecaFormulaLabel : Type
+  | cabeca | guardaCabeca (s : Simbolo) | fechaCabeca
+  | vazio | emiteVazio
+  | emiteResto | emiteRestoSimbolo (s : Simbolo) | marcaResto
+  | restauraCabeca
+  | emiteCabeca | emiteCabecaSimbolo (s : Simbolo) | marcaCabeca
+  | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- Programa direto; a saída nasce na ordem reversa e será invertida pelo
+combinador de reversão já verificado. -/
+def cabecaFormulaProgram : Program Simbolo (Option Simbolo) where
+  Label := CabecaFormulaLabel
+  main := .cabeca
+  op
+    | .cabeca => .popInput .invalido fun
+        | .fimF => .vazio
+        | .fimC => .fechaCabeca
+        | s => .guardaCabeca s
+    | .guardaCabeca s => .pushWork₁ s .cabeca
+    | .fechaCabeca => .pushWork₁ .fimC .restauraCabeca
+    | .vazio => .popInput .emiteVazio (fun _ => .vazio)
+    | .emiteVazio => .pushOutput none .fim
+    | .emiteResto => .popInput .marcaResto (fun s => .emiteRestoSimbolo s)
+    | .emiteRestoSimbolo s => .pushOutput (some s) .emiteResto
+    | .marcaResto => .pushOutput none .fim
+    | .restauraCabeca => .moveWork₁Input .emiteCabeca (fun _ => .restauraCabeca)
+    | .emiteCabeca => .popInput .invalido (fun s => .emiteCabecaSimbolo s)
+    | .emiteCabecaSimbolo s => .pushOutput (some s)
+        (match s with
+          | .fimC => .marcaCabeca
+          | _ => .emiteCabeca)
+    | .marcaCabeca => .pushOutput none .emiteResto
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração explícita; só `work₁` guarda a cabeça durante a extração. -/
+def cabecaFormulaCfg (rotulo : CabecaFormulaLabel) (entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (trabalho : List Simbolo)
+    (buffer : Option Simbolo := none) : BuilderCfg cabecaFormulaProgram :=
+  { initialCfg cabecaFormulaProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida
+    work₁ := trabalho }
+
+private theorem cabecaFormula_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Leitura da primeira cláusula até `fimC`, sem perdê-la. -/
+private theorem cabecaFormula_cabeca_eval (xs rest : List Simbolo)
+    (saida : List (Option Simbolo)) (trabalho : List Simbolo)
+    (buffer : Option Simbolo) (hs : Simbolo.fimC ∉ xs)
+    (hf : Simbolo.fimF ∉ xs) :
+    (flip Option.bind (step cabecaFormulaProgram))^[2 * xs.length + 2]
+      (some (cabecaFormulaCfg .cabeca (xs ++ .fimC :: rest) saida trabalho buffer)) =
+      some (cabecaFormulaCfg .restauraCabeca rest saida
+        ((xs ++ [Simbolo.fimC]).reverse ++ trabalho) (some Simbolo.fimC)) := by
+  induction xs generalizing trabalho buffer with
+  | nil => rfl
+  | cons a xs ih =>
+      have hs' : Simbolo.fimC ∉ xs := by
+        intro h
+        apply hs
+        simp [h]
+      have hf' : Simbolo.fimF ∉ xs := by
+        intro h
+        apply hf
+        simp [h]
+      rw [List.length_cons, show 2 * (xs.length + 1) + 2 =
+        (2 * xs.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step cabecaFormulaProgram))^[2]
+          (some (cabecaFormulaCfg .cabeca (a :: (xs ++ .fimC :: rest)) saida trabalho buffer)) =
+          some (cabecaFormulaCfg .cabeca (xs ++ .fimC :: rest) saida
+            (a :: trabalho) (some a)) := by
+        cases a <;> simp_all [Function.iterate_succ_apply, cabecaFormulaCfg,
+          cabecaFormulaProgram, initialCfg, step, stepOp, flip]
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h2
+        (ih (a :: trabalho) (some a) hs' hf')
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- A restauração devolve a cabeça à entrada, na ordem original, e esvazia `work₁`. -/
+private theorem cabecaFormula_restaura_eval (trabalho entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo) :
+    (flip Option.bind (step cabecaFormulaProgram))^[trabalho.length + 1]
+      (some (cabecaFormulaCfg .restauraCabeca entrada saida trabalho buffer)) =
+      some (cabecaFormulaCfg .emiteCabeca (trabalho.reverse ++ entrada) saida [] none) := by
+  induction trabalho generalizing entrada buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show trabalho.length + 1 + 1 = (trabalho.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (cabecaFormulaCfg .restauraCabeca entrada saida (a :: trabalho) buffer)) =
+          some (cabecaFormulaCfg .restauraCabeca (a :: entrada) saida trabalho (some a)) := by
+        rfl
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h1
+        (ih (a :: entrada) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Emissão da cabeça restaurada; o próprio `fimC` devolve a cauda à fase seguinte. -/
+private theorem cabecaFormula_emiteCabeca_eval (xs rest : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo)
+    (hs : Simbolo.fimC ∉ xs) :
+    (flip Option.bind (step cabecaFormulaProgram))^[2 * xs.length + 3]
+      (some (cabecaFormulaCfg .emiteCabeca (xs ++ .fimC :: rest) saida [] buffer)) =
+      some (cabecaFormulaCfg .emiteResto rest
+        (none :: ((xs ++ [Simbolo.fimC]).map some).reverse ++ saida) []
+        (some Simbolo.fimC)) := by
+  induction xs generalizing saida buffer with
+  | nil => rfl
+  | cons a xs ih =>
+      have hs' : Simbolo.fimC ∉ xs := by
+        intro h
+        apply hs
+        simp [h]
+      rw [List.length_cons, show 2 * (xs.length + 1) + 3 =
+        (2 * xs.length + 3) + 2 by omega]
+      have h2 : (flip Option.bind (step cabecaFormulaProgram))^[2]
+          (some (cabecaFormulaCfg .emiteCabeca (a :: (xs ++ .fimC :: rest)) saida [] buffer)) =
+          some (cabecaFormulaCfg .emiteCabeca (xs ++ .fimC :: rest)
+            (some a :: saida) [] (some a)) := by
+        cases a <;> simp [Function.iterate_succ_apply, cabecaFormulaCfg,
+          cabecaFormulaProgram, initialCfg, step, stepOp, flip] at hs ⊢
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h2
+        (ih (some a :: saida) (some a) hs')
+      simpa only [List.cons_append, List.map_cons, List.map_append, List.map_nil,
+        List.reverse_cons, List.reverse_nil, List.nil_append, List.append_assoc] using h
+
+/-- Emissão da cauda e de seu separador final. -/
+private theorem cabecaFormula_resto_eval (rest : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo) :
+    (flip Option.bind (step cabecaFormulaProgram))^[2 * rest.length + 2]
+      (some (cabecaFormulaCfg .emiteResto rest saida [] buffer)) =
+      some (cabecaFormulaCfg .fim []
+        (none :: (rest.map some).reverse ++ saida) [] none) := by
+  induction rest generalizing saida buffer with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, show 2 * (rest.length + 1) + 2 =
+        (2 * rest.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step cabecaFormulaProgram))^[2]
+          (some (cabecaFormulaCfg .emiteResto (a :: rest) saida [] buffer)) =
+          some (cabecaFormulaCfg .emiteResto rest (some a :: saida) [] (some a)) := by
+        rfl
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h2
+        (ih (some a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Drenagem do caso vazio, sem deixar símbolo no buffer. -/
+private theorem cabecaFormula_vazio_eval (entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo) :
+    (flip Option.bind (step cabecaFormulaProgram))^[entrada.length + 1]
+      (some (cabecaFormulaCfg .vazio entrada saida [] buffer)) =
+      some (cabecaFormulaCfg .emiteVazio [] saida [] none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 = (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (cabecaFormulaCfg .vazio (a :: entrada) saida [] buffer)) =
+          some (cabecaFormulaCfg .vazio entrada saida [] (some a)) := by
+        rfl
+      exact cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h1 (ih (some a))
+
+/-- O corpo de uma cláusula canônica não contém terminadores. -/
+private theorem corpoClausula_sem_terminadores (C : List (ℕ × Bool)) :
+    Simbolo.fimC ∉ C.flatMap codificaLiteral ∧ Simbolo.fimF ∉ C.flatMap codificaLiteral := by
+  induction C with
+  | nil => simp
+  | cons p C ih =>
+      rcases p with ⟨i, b⟩
+      cases b <;> simp [codificaLiteral] at ih ⊢
+
+/-- Decomposição exata da codificação canônica em primeira cláusula e cauda. -/
+private theorem codificaSoFormula_cons (C : List (ℕ × Bool)) (resto : FormulaCrua) :
+    codificaSoFormula (C :: resto) = codificaClausula C ++ codificaSoFormula resto := by
+  simp [codificaSoFormula, codificaEntrada, codificaFormula, codificaBits, List.append_assoc]
+
+/-- Número exato de passos da máquina direta, cuja saída ainda está reversa. -/
+def separaCabecaFormulaSteps : FormulaCrua → ℕ
+  | [] => (codificaSoFormula []).length + 3
+  | C :: resto =>
+      5 * (codificaClausula C).length + 2 * (codificaSoFormula resto).length + 5
+
+/-- Execução completa, com todos os recursos auxiliares limpos antes de `halt`. -/
+def separaCabecaFormula_run (f : FormulaCrua) :
+    EvalsToInTime (step cabecaFormulaProgram)
+      (initialCfg cabecaFormulaProgram (codificaSoFormula f))
+      (some (haltCfg cabecaFormulaProgram
+        (codificaSeparacaoCabeca (separaCabecaFormula f)).reverse))
+      (separaCabecaFormulaSteps f) := by
+  cases f with
+  | nil =>
+      have h1 : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (initialCfg cabecaFormulaProgram (codificaSoFormula []))) =
+          some (cabecaFormulaCfg .vazio [Simbolo.sep] [] [] (some Simbolo.fimF)) := by
+        rfl
+      have hD := cabecaFormula_vazio_eval [Simbolo.sep] [] (some Simbolo.fimF)
+      have hE : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (cabecaFormulaCfg .emiteVazio [] [] [] none)) =
+          some (cabecaFormulaCfg .fim [] [none] [] none) := by
+        rfl
+      have hZ : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (cabecaFormulaCfg .fim [] [none] [] none)) =
+          some (haltCfg cabecaFormulaProgram [none]) := by
+        rfl
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram))
+        (cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram))
+          (cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) h1 hD) hE) hZ
+      refine ⟨⟨5, ?_⟩, le_rfl⟩
+      simpa [separaCabecaFormula, codificaSeparacaoCabeca] using h
+  | cons C resto =>
+      have hterm := corpoClausula_sem_terminadores C
+      have hmain : cabecaFormulaProgram.main = CabecaFormulaLabel.cabeca := rfl
+      have hH : (flip Option.bind (step cabecaFormulaProgram))^[2 * (codificaClausula C).length]
+          (some (initialCfg cabecaFormulaProgram (codificaSoFormula (C :: resto)))) =
+          some (cabecaFormulaCfg .restauraCabeca (codificaSoFormula resto) []
+            (codificaClausula C).reverse (some Simbolo.fimC)) := by
+        simpa [codificaSoFormula_cons, codificaClausula, cabecaFormulaCfg, initialCfg, hmain,
+          Nat.mul_add, List.append_assoc] using
+          (cabecaFormula_cabeca_eval (C.flatMap codificaLiteral) (codificaSoFormula resto)
+            [] [] none hterm.1 hterm.2)
+      have hR : (flip Option.bind (step cabecaFormulaProgram))^[(codificaClausula C).length + 1]
+          (some (cabecaFormulaCfg .restauraCabeca (codificaSoFormula resto) []
+            (codificaClausula C).reverse (some Simbolo.fimC))) =
+          some (cabecaFormulaCfg .emiteCabeca
+            (codificaClausula C ++ codificaSoFormula resto) [] [] none) := by
+        simpa using (cabecaFormula_restaura_eval (codificaClausula C).reverse
+          (codificaSoFormula resto) [] (some Simbolo.fimC))
+      have hE : (flip Option.bind (step cabecaFormulaProgram))^[2 * (codificaClausula C).length + 1]
+          (some (cabecaFormulaCfg .emiteCabeca
+            (codificaClausula C ++ codificaSoFormula resto) [] [] none)) =
+          some (cabecaFormulaCfg .emiteResto (codificaSoFormula resto)
+            (none :: ((codificaClausula C).map some).reverse) [] (some Simbolo.fimC)) := by
+        simpa [codificaClausula, Nat.mul_add, Nat.add_assoc, List.append_assoc] using
+          (cabecaFormula_emiteCabeca_eval (C.flatMap codificaLiteral) (codificaSoFormula resto)
+            [] none hterm.1)
+      have hT := cabecaFormula_resto_eval (codificaSoFormula resto)
+        (none :: ((codificaClausula C).map some).reverse) (some Simbolo.fimC)
+      have hZ : (flip Option.bind (step cabecaFormulaProgram))^[1]
+          (some (cabecaFormulaCfg .fim []
+            (none :: ((codificaSoFormula resto).map some).reverse ++
+              none :: ((codificaClausula C).map some).reverse) [] none)) =
+          some (haltCfg cabecaFormulaProgram
+            (none :: ((codificaSoFormula resto).map some).reverse ++
+              none :: ((codificaClausula C).map some).reverse)) := by
+        rfl
+      have h := cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram))
+        (cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram))
+          (cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram))
+            (cabecaFormula_compor (flip Option.bind (step cabecaFormulaProgram)) hH hR) hE) hT) hZ
+      have hclock : 1 + (2 * (codificaSoFormula resto).length + 2 +
+          (2 * (codificaClausula C).length + 1 +
+            ((codificaClausula C).length + 1 + 2 * (codificaClausula C).length))) =
+          5 * (codificaClausula C).length + 2 * (codificaSoFormula resto).length + 5 := by
+        omega
+      rw [hclock] at h
+      refine ⟨⟨5 * (codificaClausula C).length + 2 * (codificaSoFormula resto).length + 5,
+        ?_⟩, le_rfl⟩
+      simpa [separaCabecaFormula, codificaSeparacaoCabeca, List.reverse_append,
+        List.append_assoc] using h
+
+/-- Cota linear uniforme para os passos exatos, incluindo o caso vazio. -/
+theorem separaCabecaFormulaSteps_le (f : FormulaCrua) :
+    separaCabecaFormulaSteps f ≤ 5 * (codificaSoFormula f).length + 5 := by
+  cases f with
+  | nil =>
+      simp only [separaCabecaFormulaSteps]
+      omega
+  | cons C resto =>
+      simp only [separaCabecaFormulaSteps, codificaSoFormula_cons, List.length_append]
+      omega
+
+/-- Contrato polinomial da máquina direta, antes da reversão da saída. -/
+noncomputable def separaCabecaFormulaReverso_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaSoFormula id
+      (fun f : FormulaCrua => (codificaSeparacaoCabeca (separaCabecaFormula f)).reverse) := by
+  let tempo : Polynomial ℕ := 5 * Polynomial.X + 5
+  refine
+    { tm := compile cabecaFormulaProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro f
+  have h := compile_evalsToInTime cabecaFormulaProgram (separaCabecaFormula_run f)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile cabecaFormulaProgram)
+      (codificaSoFormula f)
+      (some (codificaSeparacaoCabeca (separaCabecaFormula f)).reverse)
+      (separaCabecaFormulaSteps f) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using separaCabecaFormulaSteps_le f
+
+/-- Extração polinomial da primeira cláusula e da cauda, no codec final declarado. -/
+noncomputable def separaCabecaFormula_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaSoFormula id
+      (fun f : FormulaCrua => codificaSeparacaoCabeca (separaCabecaFormula f)) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    separaCabecaFormulaReverso_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Option Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro f
+  have h := M.outputsFun f
+  simpa [Function.comp_def] using h
+
+#print axioms separaCabecaFormula_run
+#print axioms separaCabecaFormulaSteps_le
+#print axioms separaCabecaFormulaReverso_computaEmTempoPolinomial
+#print axioms separaCabecaFormula_computaEmTempoPolinomial
+
+end CabecaFormulaFita
+
+section PreparacaoComparacaoPombo
+
+/-- Preparação pura da comparação de uma célula.  A cabeça vem exclusivamente da
+fórmula do estado e a casa limitada nunca é substituída por uma casa padrão. -/
+def preparaComparacaoPombo (s : EstadoPomboSerial) :
+    Option (List Simbolo × List Simbolo) :=
+  match s.status with
+  | .pronto _ => none
+  | .andando =>
+      match separaCabecaFormula s.resto with
+      | none => none
+      | some (C, _) =>
+          match casaNumericaLimitada s.k s.global s.i with
+          | none => none
+          | some casa =>
+              some (codificaClausula C,
+                codificaClausula (clausulaCrua s.k s.p s.q casa))
+
+/-- Codec finito da opção de duas fitas.  Os dois `none` finais delimitam os dois
+blocos; em particular, `none` e `some ([], [])` têm códigos distintos. -/
+def codificaPreparacaoComparacao :
+    Option (List Simbolo × List Simbolo) → List (Option Simbolo)
+  | none => [none]
+  | some (atual, esperada) =>
+      atual.map some ++ [none] ++ esperada.map some ++ [none]
+
+/-- Palavra de saída pretendida para uma futura TM2 cuja entrada seja
+`codificaPomboSerial`; esta definição, isoladamente, não é uma máquina. -/
+def saidaPreparacaoComparacaoPombo (s : EstadoPomboSerial) : List (Option Simbolo) :=
+  codificaPreparacaoComparacao (preparaComparacaoPombo s)
+
+/-- Leitura de um bloco terminado pelo primeiro `none`, devolvendo também o sufixo. -/
+def decodificaBlocoComparacao :
+    List (Option Simbolo) → Option (List Simbolo × List (Option Simbolo))
+  | [] => none
+  | none :: rest => some ([], rest)
+  | some s :: rest =>
+      (fun p => (s :: p.1, p.2)) <$> decodificaBlocoComparacao rest
+
+/-- Decodificador total do codec da preparação; a palavra `[none]` representa
+somente a ausência de comparação. -/
+def decodificaPreparacaoComparacao (w : List (Option Simbolo)) :
+    Option (Option (List Simbolo × List Simbolo)) :=
+  match decodificaBlocoComparacao w with
+  | none => none
+  | some (atual, rest) =>
+      match rest with
+      | [] => if atual = [] then some none else none
+      | _ =>
+          match decodificaBlocoComparacao rest with
+          | none => none
+          | some (esperada, resto) =>
+              if resto = [] then some (some (atual, esperada)) else none
+
+/-- O leitor de bloco recupera exatamente o prefixo e não consome o sufixo. -/
+theorem decodificaBlocoComparacao_prefixo (bloco : List Simbolo)
+    (rest : List (Option Simbolo)) :
+    decodificaBlocoComparacao (bloco.map some ++ none :: rest) = some (bloco, rest) := by
+  induction bloco with
+  | nil => rfl
+  | cons s bloco ih => simp [decodificaBlocoComparacao, ih]
+
+/-- Round-trip completo, incluindo fitas vazias e a distinção de `none`. -/
+@[simp] theorem decodificaPreparacaoComparacao_codifica
+    (r : Option (List Simbolo × List Simbolo)) :
+    decodificaPreparacaoComparacao (codificaPreparacaoComparacao r) = some r := by
+  cases r with
+  | none => rfl
+  | some p =>
+      rcases p with ⟨atual, esperada⟩
+      cases esperada <;>
+        simp [codificaPreparacaoComparacao, decodificaPreparacaoComparacao,
+          decodificaBlocoComparacao, List.append_assoc, decodificaBlocoComparacao_prefixo]
+
+/-- O codec da preparação é injetivo em todas as palavras, não apenas em cláusulas. -/
+theorem codificaPreparacaoComparacao_injective :
+    Function.Injective codificaPreparacaoComparacao := by
+  intro a b h
+  have hab : some a = some b := by
+    rw [← decodificaPreparacaoComparacao_codifica a,
+      ← decodificaPreparacaoComparacao_codifica b, h]
+  exact Option.some.inj hab
+
+/-- Sob orçamento suficiente, a preparação fornece exatamente a cabeça real e a
+cláusula ideal determinada pelos campos da rodada. -/
+theorem preparaComparacaoPombo_andando (s : EstadoPomboSerial)
+    (C : List (ℕ × Bool)) (rest : FormulaCrua)
+    (hs : s.status = .andando) (hr : s.resto = C :: rest)
+    (hpow : 2 ^ s.k ≤ s.global) :
+    preparaComparacaoPombo s = some (codificaClausula C,
+      codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i))) := by
+  simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula,
+    casaNumericaLimitada_some hpow]
+
+/-- Forma literal da palavra de saída no caso apto, pronta para um futuro contrato
+`TM2ComputableInPolyTime codificaPomboSerial id saidaPreparacaoComparacaoPombo`. -/
+theorem saidaPreparacaoComparacaoPombo_andando (s : EstadoPomboSerial)
+    (C : List (ℕ × Bool)) (rest : FormulaCrua)
+    (hs : s.status = .andando) (hr : s.resto = C :: rest)
+    (hpow : 2 ^ s.k ≤ s.global) :
+    saidaPreparacaoComparacaoPombo s =
+      (codificaClausula C).map some ++ [none] ++
+        (codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i))).map some ++
+        [none] := by
+  rw [saidaPreparacaoComparacaoPombo, preparaComparacaoPombo_andando s C rest hs hr hpow]
+  rfl
+
+/-- Saturação da casa bloqueia toda a preparação, mesmo quando a fórmula tem cabeça. -/
+theorem preparaComparacaoPombo_none_of_saturada (s : EstadoPomboSerial)
+    (hc : casaNumericaLimitada s.k s.global s.i = none) :
+    preparaComparacaoPombo s = none := by
+  cases hs : s.status <;> cases hr : s.resto <;>
+    simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula, hc]
+
+/-- Um estado pronto nunca é reinterpretado como uma nova comparação. -/
+theorem preparaComparacaoPombo_none_of_pronto (s : EstadoPomboSerial)
+    (r : Option Bool) (hs : s.status = .pronto r) : preparaComparacaoPombo s = none := by
+  simp [preparaComparacaoPombo, hs]
+
+/-- Uma fórmula restante vazia não fornece uma fita de cláusula atual. -/
+theorem preparaComparacaoPombo_none_of_vazio (s : EstadoPomboSerial)
+    (hs : s.status = .andando) (hr : s.resto = []) : preparaComparacaoPombo s = none := by
+  simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula]
+
+/-- Correção direcional sem hipótese de orçamento: qualquer par produzido contém
+uma cabeça real do estado e a cláusula da casa ideal; saturação não gera fita falsa. -/
+theorem preparaComparacaoPombo_sound {s : EstadoPomboSerial}
+    {fitas : List Simbolo × List Simbolo}
+    (h : preparaComparacaoPombo s = some fitas) :
+    ∃ C : List (ℕ × Bool), ∃ rest : FormulaCrua,
+      s.status = .andando ∧ s.resto = C :: rest ∧
+      fitas = (codificaClausula C,
+        codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i))) := by
+  cases hs : s.status with
+  | pronto r => simp [preparaComparacaoPombo, hs] at h
+  | andando =>
+      cases hr : s.resto with
+      | nil => simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula] at h
+      | cons C rest =>
+          cases hc : casaNumericaLimitada s.k s.global s.i with
+          | none =>
+              simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula, hc] at h
+          | some casa =>
+              have hcasa : casa = casaNumerica s.k s.i := casaNumericaLimitada_valor hc
+              subst casa
+              refine ⟨C, rest, rfl, rfl, ?_⟩
+              have hp : (codificaClausula C,
+                  codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i))) =
+                  fitas := by
+                simpa [preparaComparacaoPombo, hs, hr, separaCabecaFormula, hc] using h
+              exact hp.symm
+
+#print axioms decodificaPreparacaoComparacao_codifica
+#print axioms codificaPreparacaoComparacao_injective
+#print axioms preparaComparacaoPombo_andando
+#print axioms saidaPreparacaoComparacaoPombo_andando
+#print axioms preparaComparacaoPombo_sound
+
+end PreparacaoComparacaoPombo
 
 end TGLExt.PomboBinarioNaFita
