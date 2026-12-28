@@ -489,7 +489,7 @@ theorem massa_eq_classe {β : ℝ} {N b u : ℕ} {c : ZMod N}
   exact tsum_congr (fun k => if_congr (h k) rfl rfl)
 
 /-- Toda solução não nula de `k ≡ c (mod N)`, com `c ≤ N`, está na progressão `c + N i`. -/
-theorem a_progressao_cobre {N c k : ℕ} (hN : 0 < N) (h2 : c ≤ N) (hk : k ≠ 0)
+theorem a_progressao_cobre {N c k : ℕ} (h2 : c ≤ N) (hk : k ≠ 0)
     (hmod : k % N = c % N) : ∃ i : ℕ, c + N * i = k := by
   rcases Nat.lt_or_ge c N with hlt | hge
   · rw [Nat.mod_eq_of_lt hlt] at hmod
@@ -522,7 +522,7 @@ theorem a_classe_e_a_progressao {β : ℝ} (hβ : 0 < β) {N : ℕ} (hN : 0 < N)
       apply hk
       rw [if_pos hkc, h0, peso_zero hβ]
     exact Set.mem_range.mpr
-      (a_progressao_cobre hN h2 hk0 ((ZMod.natCast_eq_natCast_iff' k c N).mp hkc))
+      (a_progressao_cobre h2 hk0 ((ZMod.natCast_eq_natCast_iff' k c N).mp hkc))
   rw [classe, ← hinj.tsum_eq hsup]
   refine tsum_congr (fun i => ?_)
   have h : ((c + N * i : ℕ) : ZMod N) = (c : ZMod N) := by
@@ -579,7 +579,7 @@ theorem os_estados_separam_os_indices {β : ℝ} (hβ : 1 < β) {e₁ e₂ : Ime
     ∃ a < N, gibbs β e₁ (car ((a : ℚ) / N)) ≠ gibbs β e₂ (car ((a : ℚ) / N)) := by
   have hN0 : 0 < N := by omega
   by_contra hall
-  push_neg at hall
+  push Not at hall
   have hsum : ∑ a ∈ Finset.range N, coefProjetor N u₁ a * gibbs β e₁ (car ((a : ℚ) / N))
       = ∑ a ∈ Finset.range N, coefProjetor N u₁ a * gibbs β e₂ (car ((a : ℚ) / N)) :=
     Finset.sum_congr rfl (fun a ha => by rw [hall a (Finset.mem_range.mp ha)])
