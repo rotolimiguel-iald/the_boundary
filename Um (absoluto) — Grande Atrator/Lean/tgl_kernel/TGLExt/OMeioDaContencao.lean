@@ -270,7 +270,8 @@ theorem a_lacuna_e_atingida (γ ω : ℝ) (hγ : 0 ≤ γ) (hω : 0 < ω) :
   · have hp : 0 ≤ (2 * ω - γ) * (2 * ω + γ) := mul_nonneg (by linarith) (by linarith)
     have hD : Real.sqrt (4 * ω ^ 2 - γ ^ 2) ^ 2 = 4 * ω ^ 2 - γ ^ 2 :=
       Real.sq_sqrt (by nlinarith)
-    refine ⟨⟨-γ / 2, Real.sqrt (4 * ω ^ 2 - γ ^ 2) / 2⟩, ?_, ?_⟩
+    generalize Real.sqrt (4 * ω ^ 2 - γ ^ 2) = S at hD
+    refine ⟨⟨-γ / 2, S / 2⟩, ?_, ?_⟩
     · apply Complex.ext
       · simp only [sq, Complex.add_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im,
           Complex.zero_re]

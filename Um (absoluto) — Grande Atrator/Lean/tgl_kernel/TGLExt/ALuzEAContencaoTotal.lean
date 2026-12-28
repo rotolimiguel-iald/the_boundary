@@ -140,8 +140,7 @@ theorem a_luz_nao_paga_corte_normal (H : Matrix ι ι ℂ) (L : Fin m → Matrix
   have h2 : ∀ k, geradorDe (L k) (c • 1) = 0 := by
     intro k
     unfold geradorDe
-    rw [Matrix.mul_smul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul, Matrix.mul_one,
-      Matrix.smul_mul, Matrix.one_mul, hL k]
+    simp only [Matrix.mul_smul, Matrix.smul_mul, Matrix.mul_one, Matrix.one_mul, hL k]
     module
   rw [h1, Finset.sum_eq_zero (fun k _ => h2 k), smul_zero, add_zero]
 
@@ -241,7 +240,8 @@ theorem as_duas_leituras_nao_movem_a_luz (betatgl t : ℝ) (c : ℂ) :
   ext i j
   rw [fluxoDasDuas_apply]
   cases i <;> cases j <;>
-    simp [cz, cx, ca, Matrix.trace, Fintype.sum_bool, sz, sx, sa] <;> ring
+    simp [cz, cx, ca, Matrix.trace, sz, sx, sa, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;>
+    ring
 
 /-! ## 4. Parede: a luz é contenção total só para cortes normais -/
 
@@ -256,7 +256,7 @@ theorem o_decaimento_leva_ao_chao_e_nao_a_luz :
       geradorDe decaimento Pz = 0 ∧ geradorDe decaimento umAbsoluto ≠ 0 := by
   have hgen : ∀ c : ℂ, geradorDe decaimento (c • 1) false false = c := by
     intro c
-    simp [geradorDe, decaimento, Matrix.mul_apply, Fintype.sum_bool, conjTranspose_apply]
+    simp [geradorDe, decaimento, Matrix.mul_apply, conjTranspose_apply]
   have hluz : ∀ c : ℂ, c ≠ 0 → geradorDe decaimento (c • 1) ≠ 0 := by
     intro c hc h
     have h1 := hgen c
@@ -265,10 +265,10 @@ theorem o_decaimento_leva_ao_chao_e_nao_a_luz :
   refine ⟨?_, hluz, ?_, hluz (1 / 2) (by norm_num)⟩
   · intro h
     have := congrFun (congrFun h false) false
-    simp [decaimento, Matrix.mul_apply, Fintype.sum_bool, conjTranspose_apply] at this
+    simp [decaimento, Matrix.mul_apply, conjTranspose_apply] at this
   · ext i j
     cases i <;> cases j <;>
-      simp [geradorDe, decaimento, Pz, Matrix.mul_apply, Fintype.sum_bool, conjTranspose_apply]
+      simp [geradorDe, decaimento, Pz, Matrix.mul_apply, conjTranspose_apply]
 
 /-! ## 5. A síntese -/
 
