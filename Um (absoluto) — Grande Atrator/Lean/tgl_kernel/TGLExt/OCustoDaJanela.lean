@@ -660,7 +660,7 @@ def escada (k : ℕ) : CNF (k + k) := leitura (xs k) :: leitura (ys k) :: paresE
 
 theorem xE_inj (k : ℕ) : Function.Injective (xE k) := by
   intro i j h
-  have h1 : i.val = j.val := congrArg Fin.val h
+  have h1 : (xE k i).val = (xE k j).val := congrArg Fin.val h
   exact Fin.ext h1
 
 theorem yE_inj (k : ℕ) : Function.Injective (yE k) := by
