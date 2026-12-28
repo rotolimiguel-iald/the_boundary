@@ -46,10 +46,13 @@ Tem, e aqui se usa: o produto de Euler da zeta (`riemannZeta_eulerProduct_tprod`
 
 ## Parede (o que NÃO está tipado)
 
-* A classificação KMS do sistema: estado KMS único para `β > 1` (dado por `ζ`), quebra espontânea
-  de simetria para `β ≤ 1` e a ação de `Gal(ℚ^ab/ℚ)` sobre os estados extremos. O que está aqui é
-  a aritmética que a classificação lê (limiar, partição, produto de Euler, peso do alcance), não a
-  classificação.
+* A classificação KMS do sistema: em Bost–Connes o estado KMS é único para `0 < β ≤ 1`, e é
+  ACIMA de `β = 1` que há quebra espontânea de simetria (os estados KMS_β extremos formam um
+  espaço homogêneo principal sobre `Ẑ*`, com a ação de `Gal(ℚ^ab/ℚ)`). O que está aqui é a
+  aritmética que a classificação lê (limiar, partição, produto de Euler, peso do alcance). A
+  parte da classificação que é teorema está em `AClassificacaoKMSDeBostConnes` (único na escala,
+  e a quebra não se vê nos monômios da escala); a decomposição extremal e a ação de `Ẑ*` seguem
+  fora, por pedirem o produto cruzado.
 * O produto cruzado `C*(ℚ/ℤ) ⋊ ℕ^×` e a parte comutativa `e(r)`, `r ∈ ℚ/ℤ`, com a relação
   `μ_n e(r) μ_n* = (1/n)·Σ_{ns = r} e(s)`: a Mathlib não tem produtos cruzados, e não se constrói
   aqui. Tipada está a parte isométrica (`μ_n* μ_n = 1`, `μ_m μ_n = μ_{mn}`), que é onde vive a
