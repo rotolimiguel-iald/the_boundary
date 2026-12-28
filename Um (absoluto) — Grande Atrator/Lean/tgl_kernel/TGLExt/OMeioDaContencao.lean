@@ -81,27 +81,31 @@ theorem lindPsion_ff (betatgl ω : ℝ) (hb : 0 ≤ betatgl) (X : Matrix Bool Bo
     lindPsion betatgl ω X false false
       = -Complex.I * ((ω : ℂ) / 2) * (X true false - X false true) := by
   rw [lindPsion_eq betatgl ω hb]
-  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, Fintype.sum_bool] <;> ring
+  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff]
+  ring
 
 theorem lindPsion_ft (betatgl ω : ℝ) (hb : 0 ≤ betatgl) (X : Matrix Bool Bool ℂ) :
     lindPsion betatgl ω X false true
       = -Complex.I * ((ω : ℂ) / 2) * (X true true - X false false)
         - (betatgl : ℂ) / 2 * X false true := by
   rw [lindPsion_eq betatgl ω hb]
-  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, Fintype.sum_bool] <;> ring
+  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff]
+  ring
 
 theorem lindPsion_tf (betatgl ω : ℝ) (hb : 0 ≤ betatgl) (X : Matrix Bool Bool ℂ) :
     lindPsion betatgl ω X true false
       = -Complex.I * ((ω : ℂ) / 2) * (X false false - X true true)
         - (betatgl : ℂ) / 2 * X true false := by
   rw [lindPsion_eq betatgl ω hb]
-  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, Fintype.sum_bool] <;> ring
+  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff]
+  ring
 
 theorem lindPsion_tt (betatgl ω : ℝ) (hb : 0 ≤ betatgl) (X : Matrix Bool Bool ℂ) :
     lindPsion betatgl ω X true true
       = -Complex.I * ((ω : ℂ) / 2) * (X false true - X true false) := by
   rw [lindPsion_eq betatgl ω hb]
-  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, Fintype.sum_bool] <;> ring
+  simp [hamiltoniano, sx, Pz, Matrix.mul_apply, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff]
+  ring
 
 /-! ## 2. O espectro do Lindblad do psíon -/
 
@@ -223,12 +227,11 @@ theorem taxaLenta_pos (γ ω : ℝ) (hγ : 0 < γ) (hω : 0 < ω) : 0 < taxaLent
   split_ifs with h
   · linarith
   · have h' : 2 * ω < γ := not_le.mp h
-    have h4 : 0 < 4 * ω ^ 2 := by positivity
+    have h4 : 0 < 4 * ω ^ 2 := by have := pow_pos hω 2; linarith
+    have hp : 0 < (γ - 2 * ω) * (γ + 2 * ω) := mul_pos (by linarith) (by linarith)
     have hlt : Real.sqrt (γ ^ 2 - 4 * ω ^ 2) < γ := by
       calc Real.sqrt (γ ^ 2 - 4 * ω ^ 2) < Real.sqrt (γ ^ 2) :=
-            Real.sqrt_lt_sqrt
-              (by nlinarith [mul_pos (by linarith : (0 : ℝ) < γ - 2 * ω)
-                (by linarith : (0 : ℝ) < γ + 2 * ω)]) (by linarith)
+            Real.sqrt_lt_sqrt (by nlinarith) (by linarith)
         _ = γ := Real.sqrt_sq hγ.le
     linarith
 
@@ -245,10 +248,10 @@ theorem a_parte_real_das_raizes (γ ω : ℝ) (hγ : 0 ≤ γ) (hω : 0 < ω) (�
       linear_combination 4 * hre + 4 * μ.im * h0
     unfold taxaLenta
     split_ifs with hc
-    · have h5 : (2 * μ.re + γ) ^ 2 ≤ 0 := by
+    · have hp : 0 ≤ (2 * ω - γ) * (2 * ω + γ) := mul_nonneg (by linarith) (by linarith)
+      have h5 : (2 * μ.re + γ) ^ 2 ≤ 0 := by
         rw [hq]
-        nlinarith [mul_nonneg (by linarith : (0 : ℝ) ≤ 2 * ω - γ)
-          (by linarith : (0 : ℝ) ≤ 2 * ω + γ)]
+        nlinarith
       have h6 : (2 * μ.re + γ) ^ 2 = 0 := le_antisymm h5 (sq_nonneg _)
       have h7 : 2 * μ.re + γ = 0 := (pow_eq_zero_iff two_ne_zero).mp h6
       linarith
@@ -264,9 +267,9 @@ theorem a_lacuna_e_atingida (γ ω : ℝ) (hγ : 0 ≤ γ) (hω : 0 < ω) :
     ∃ μ : ℂ, μ ^ 2 + (γ : ℂ) * μ + (ω : ℂ) ^ 2 = 0 ∧ μ.re = -taxaLenta γ ω := by
   unfold taxaLenta
   split_ifs with h
-  · have hD : Real.sqrt (4 * ω ^ 2 - γ ^ 2) ^ 2 = 4 * ω ^ 2 - γ ^ 2 :=
-      Real.sq_sqrt (by nlinarith [mul_nonneg (by linarith : (0 : ℝ) ≤ 2 * ω - γ)
-        (by linarith : (0 : ℝ) ≤ 2 * ω + γ)])
+  · have hp : 0 ≤ (2 * ω - γ) * (2 * ω + γ) := mul_nonneg (by linarith) (by linarith)
+    have hD : Real.sqrt (4 * ω ^ 2 - γ ^ 2) ^ 2 = 4 * ω ^ 2 - γ ^ 2 :=
+      Real.sq_sqrt (by nlinarith)
     refine ⟨⟨-γ / 2, Real.sqrt (4 * ω ^ 2 - γ ^ 2) / 2⟩, ?_, ?_⟩
     · apply Complex.ext
       · simp only [sq, Complex.add_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im,
@@ -278,9 +281,9 @@ theorem a_lacuna_e_atingida (γ ω : ℝ) (hγ : 0 ≤ γ) (hω : 0 < ω) :
     · show -γ / 2 = -(γ / 2)
       ring
   · have h' : 2 * ω < γ := not_le.mp h
+    have hp : 0 < (γ - 2 * ω) * (γ + 2 * ω) := mul_pos (by linarith) (by linarith)
     have hD : Real.sqrt (γ ^ 2 - 4 * ω ^ 2) ^ 2 = γ ^ 2 - 4 * ω ^ 2 :=
-      Real.sq_sqrt (by nlinarith [mul_pos (by linarith : (0 : ℝ) < γ - 2 * ω)
-        (by linarith : (0 : ℝ) < γ + 2 * ω)])
+      Real.sq_sqrt (by nlinarith)
     refine ⟨(((-γ + Real.sqrt (γ ^ 2 - 4 * ω ^ 2)) / 2 : ℝ) : ℂ), ?_, ?_⟩
     · have h1 : ((-γ + Real.sqrt (γ ^ 2 - 4 * ω ^ 2)) / 2) ^ 2
           + γ * ((-γ + Real.sqrt (γ ^ 2 - 4 * ω ^ 2)) / 2) + ω ^ 2 = 0 := by
@@ -305,7 +308,7 @@ theorem Px_eq : Px = (1 / 2 : ℂ) • (1 + sx) := by
 
 theorem sx_comuta_com_Px : sx * Px = Px * sx := by
   ext i j
-  cases i <;> cases j <;> simp [Px, sx, Matrix.mul_apply, Fintype.sum_bool]
+  cases i <;> cases j <;> simp [Px, sx, Matrix.mul_apply]
 
 /-- ★★★ SEM PREÇO NÃO HÁ ATRATOR: com `betatgl = 0`, `½·1` e `P_x` são dois estacionários distintos
     de traço um, e o modo de autovalor `iω` não decai (parte real zero). -/
@@ -389,9 +392,9 @@ theorem nos_extremos_a_lacuna_some (ω : ℝ) (hω : 0 < ω) :
       Tendsto (fun b => lacuna b ω) atTop (𝓝 0) := by
   constructor
   · have h1 : Tendsto (fun b : ℝ => b / 4) (𝓝[>] 0) (𝓝 0) := by
-      have h := (tendsto_nhdsWithin_of_tendsto_nhds
-        (tendsto_id : Tendsto id (𝓝 (0 : ℝ)) (𝓝 0))).div_const (4 : ℝ)
-      simpa using h
+      have h : Tendsto (fun b : ℝ => b / 4) (𝓝 0) (𝓝 (0 / 4)) := tendsto_id.div_const 4
+      rw [zero_div] at h
+      exact tendsto_nhdsWithin_of_tendsto_nhds h
     refine h1.congr' ?_
     filter_upwards [Ioo_mem_nhdsGT (by linarith : (0 : ℝ) < 4 * ω)] with b hb
     unfold lacuna taxaLenta
@@ -406,6 +409,7 @@ theorem nos_extremos_a_lacuna_some (ω : ℝ) (hω : 0 < ω) :
       unfold lacuna taxaLenta
       rw [if_neg (not_le.mpr (by linarith))]
       have hS := Real.sqrt_nonneg ((b / 2) ^ 2 - 4 * ω ^ 2)
+      have hp : 0 < (b / 2 - 2 * ω) * (b / 2 + 2 * ω) := mul_pos (by linarith) (by linarith)
       have hD : Real.sqrt ((b / 2) ^ 2 - 4 * ω ^ 2) ^ 2 = (b / 2) ^ 2 - 4 * ω ^ 2 :=
         Real.sq_sqrt (by nlinarith)
       have hSγ := raiz_menor (b / 2) ω (by linarith)
@@ -424,12 +428,12 @@ theorem a_potencia_vive_no_meio (ω : ℝ) (hω : 0 < ω) :
     · have : b < 4 * ω := lt_of_le_of_ne (by linarith) hne
       linarith
     · have h2 : 2 * ω < b / 2 := not_le.mp h
+      have hp : 0 < ω * (b / 2 - 2 * ω) := mul_pos hω (by linarith)
       have hk : b / 2 - 2 * ω < Real.sqrt ((b / 2) ^ 2 - 4 * ω ^ 2) := by
         calc b / 2 - 2 * ω = Real.sqrt ((b / 2 - 2 * ω) ^ 2) :=
               (Real.sqrt_sq (by linarith)).symm
           _ < Real.sqrt ((b / 2) ^ 2 - 4 * ω ^ 2) :=
-              Real.sqrt_lt_sqrt (sq_nonneg _)
-                (by nlinarith [mul_pos hω (by linarith : (0 : ℝ) < b / 2 - 2 * ω)])
+              Real.sqrt_lt_sqrt (sq_nonneg _) (by nlinarith)
       linarith
   have heq : lacuna (4 * ω) ω = ω := by
     unfold lacuna taxaLenta
