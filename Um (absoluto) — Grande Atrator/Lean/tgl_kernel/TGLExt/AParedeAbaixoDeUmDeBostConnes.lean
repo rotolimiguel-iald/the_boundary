@@ -283,7 +283,7 @@ theorem o_vacuo_some_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1) {�
     by_contra hcon
     push Not at hcon
     exact hns (summable_of_sum_le (fun p => peso_nonneg β (p : ℕ)) hcon)
-  refine ⟨T, lt_of_le_of_lt (Finset.prod_le_prod (g := fun p => Real.exp (-peso β (p : ℕ)))
+  refine ⟨T, lt_of_le_of_lt (Finset.prod_le_prod (g := fun p : Nat.Primes => Real.exp (-peso β (p : ℕ)))
     (fun p _ => um_menos_peso_nonneg hβ p) (fun p _ => ?_)) ?_⟩
   · show 1 - peso β (p : ℕ) ≤ Real.exp (-peso β (p : ℕ))
     linarith [Real.add_one_le_exp (-peso β (p : ℕ))]
@@ -321,12 +321,13 @@ theorem a_unicidade_dada_a_ergodicidade {β : ℝ} (H : HipoteseErgodica β) {φ
 
 /-- O estado de Gibbs da conjugada é o da imersão lido em `−r`. -/
 theorem gibbs_da_conjugada (β : ℝ) (e : Imersao) (r : ℚ) :
-    gibbs β e.conjugada (car r) = gibbs β e (car (-r)) := by
-  simp only [gibbs, car, coef_car, if_true]
+    AQuebraDeSimetriaDeBostConnes.gibbs β e.conjugada (car r)
+      = AQuebraDeSimetriaDeBostConnes.gibbs β e (car (-r)) := by
+  have hc : ∀ s : ℚ, e.conjugada.χ s = e.χ (-s) := fun _ => rfl
+  unfold AQuebraDeSimetriaDeBostConnes.gibbs car
   congr 1
   refine tsum_congr (fun k => ?_)
-  rw [neg_mul]
-  rfl
+  rw [coef_car, coef_car, if_pos rfl, if_pos rfl, neg_mul, hc]
 
 /-- ★★★★ A ERGODICIDADE FALHA ACIMA DE 1: o estado de Gibbs padrão é KMS_β e não é
     Galois-invariante — se fosse, coincidiria com o da conjugada. A parede é exatamente o
