@@ -447,10 +447,8 @@ theorem o_estado_de_bost_connes_e_positivo {N : ℕ} {β : ℝ} (hβ : 1 < β) (
     rw [a_forma_e_o_estado hβ0 (hx1 i) (hx2 i) (hx2 j)]
     ring
   rw [heq] at h
-  rcases le_or_lt 0 (∑ i, ∑ j, (star (c i) * c j).re
-      * estado β (produto (adjunto (x i)) (x j))) with hs | hs
-  · exact hs
-  · exact absurd h (not_le.mpr (mul_neg_of_neg_of_pos hs hZ))
+  have hdiv := div_nonneg h (le_of_lt hZ)
+  rwa [mul_div_assoc, div_self (ne_of_gt hZ), mul_one] at hdiv
 
 /-- A forma quadrática do estado é real: a parte imaginária some, porque o núcleo é
     hermitiano. Logo a desigualdade na reta é a desigualdade inteira. -/
@@ -499,9 +497,10 @@ theorem o_estado_e_positivo_em_C {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N 
 
 /-- O estado de Bost–Connes em `β = 1` dá ao gerador `μ₂` o mesmo meio do Nome de Cuntz. -/
 theorem o_elo_com_o_nome : estado 1 (2, 2) = 1 / 2 := by
-  simp only [estado]
-  rw [if_pos rfl, peso_eq_inv]
-  norm_num [Real.rpow_one]
+  have h : peso 1 2 = 1 / 2 := by
+    rw [peso_eq_inv, Real.rpow_one]
+    norm_num
+  simpa [estado] using h
 
 /-- ★★★★ A POSITIVIDADE DO ESTADO DE BOST–CONNES, reunida: o estado é positivo, a forma de
     Gibbs é o estado vezes a partição, o alcance de cada gerador é o seu peso, e a partição é
