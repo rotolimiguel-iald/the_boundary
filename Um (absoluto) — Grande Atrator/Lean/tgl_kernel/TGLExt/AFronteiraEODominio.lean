@@ -216,7 +216,9 @@ theorem cota_quadratica {ξ v a : E} (h : (a, v - a) ∈ grafoModular A ξ) :
   obtain ⟨θ, -, h2⟩ := positividade A h
   have e : ⟪v, a⟫_ℂ = ⟪a, a⟫_ℂ + ⟪θ, θ⟫_ℂ := by
     rw [h2, ← inner_add_left, add_sub_cancel]
-  rw [e, Complex.add_re, inner_self_eq_norm_sq (𝕜 := ℂ), inner_self_eq_norm_sq (𝕜 := ℂ)]
+  have ha : (⟪a, a⟫_ℂ).re = ‖a‖ ^ 2 := inner_self_eq_norm_sq (𝕜 := ℂ) a
+  have hθ : (⟪θ, θ⟫_ℂ).re = ‖θ‖ ^ 2 := inner_self_eq_norm_sq (𝕜 := ℂ) θ
+  rw [e, Complex.add_re, ha, hθ]
   nlinarith [sq_nonneg ‖θ‖]
 
 theorem cota_norma {ξ v a : E} (h : (a, v - a) ∈ grafoModular A ξ) : ‖a‖ ≤ ‖v‖ := by
@@ -333,7 +335,8 @@ theorem o_resolvente_e_injetivo {ξ : E} (hc : Ciclico A ξ) (hs : Separador A �
   rw [h, sub_zero] at h1
   have h0 : ((0 : E), (0 : E)) ∈ grafoModular A ξ := by
     have := modular_smul A h1 0
-    simpa using this
+    rw [zero_smul] at this
+    exact this
   exact o_modular_e_funcao A hc hs h1 h0
 
 /-- ★★★★ `Δ_ψ` NÃO TEM NÚCLEO: `Δ a = 0 ⇒ a = 0` (`S̄a = 0` e `S̄² = 1`). -/
@@ -375,8 +378,8 @@ theorem identidade_esq {ξ : E} {z : ℂ} {Rz : E →L[ℂ] E}
   have e2 : Rz v + (z • Rz v + v) = (1 + z) • Rz v + v := by module
   dsimp only at e
   rw [e2, map_add, map_smul] at e
-  rw [← e]
-  abel
+  rw [eq_sub_iff_add_eq]
+  exact e
 
 theorem identidade_dir {ξ : E} {z : ℂ} {Rz : E →L[ℂ] E}
     (h2 : ∀ p ∈ grafoModular A ξ, Rz (p.2 - z • p.1) = p.1) (v : E) :
@@ -386,8 +389,9 @@ theorem identidade_dir {ξ : E} {z : ℂ} {Rz : E →L[ℂ] E}
   have e2 : v - resolvente A ξ v - z • resolvente A ξ v = v - (1 + z) • resolvente A ξ v := by
     module
   rw [e2, map_sub, map_smul] at e
-  rw [← e]
-  abel
+  calc (1 + z) • Rz (resolvente A ξ v)
+      = Rz v - (Rz v - (1 + z) • Rz (resolvente A ξ v)) := by abel
+    _ = Rz v - resolvente A ξ v := by rw [e]
 
 /-- Invertibilidade pelo ponto: um inverso pontual dos dois lados dá uma unidade. -/
 theorem unidade_pelo_ponto {X C : E →L[ℂ] E} (h1 : ∀ v, X (C v) = v) (h2 : ∀ v, C (X v) = v) :
@@ -401,7 +405,6 @@ theorem algebraMap_apply' (μ : ℂ) (v : E) : (algebraMap ℂ (E →L[ℂ] E) �
 /-- ★★★★ O ESPECTRO PELO RESOLVENTE: `z ∈ Sp(Δ_ψ) ⟺ z ≠ −1 ∧ (1 + z)⁻¹ ∈ σ(R_ψ)`. -/
 theorem o_espectro_pelo_resolvente (ξ : E) (z : ℂ) :
     z ∈ espectroDe A ξ ↔ z ≠ -1 ∧ (1 + z)⁻¹ ∈ spectrum ℂ (resolvente A ξ) := by
-  set R := resolvente A ξ with hR
   constructor
   · intro hz
     have hz1 : z ≠ -1 := fun h => menos_um_fora_do_espectro A ξ (h ▸ hz)
@@ -412,55 +415,57 @@ theorem o_espectro_pelo_resolvente (ξ : E) (z : ℂ) :
     apply hz
     obtain ⟨B, hB1, hB2⟩ := isUnit_iff_exists.mp hu
     set μ := (1 + z)⁻¹ with hμ
-    have hBv : ∀ v, R (B v) = μ • B v - v := fun v => by
+    have hBv : ∀ v, (resolvente A ξ) (B v) = μ • B v - v := fun v => by
       have := congrArg (fun T : E →L[ℂ] E => T v) hB1
-      simp only [ContinuousLinearMap.mul_apply, ContinuousLinearMap.sub_apply,
-        algebraMap_apply', ContinuousLinearMap.one_apply] at this
-      rw [← this]; abel
-    have hvB : ∀ v, B (R v) = μ • B v - v := fun v => by
+      simp only [mul_apply_eq_comp, sub_apply,
+        algebraMap_apply', one_apply_eq_self] at this
+      calc (resolvente A ξ) (B v) = μ • B v - (μ • B v - (resolvente A ξ) (B v)) := by abel
+        _ = μ • B v - v := by rw [this]
+    have hvB : ∀ v, B ((resolvente A ξ) v) = μ • B v - v := fun v => by
       have := congrArg (fun T : E →L[ℂ] E => T v) hB2
-      simp only [ContinuousLinearMap.mul_apply, ContinuousLinearMap.sub_apply,
-        algebraMap_apply', ContinuousLinearMap.one_apply, map_sub, map_smul] at this
-      rw [← this]; abel
-    refine ⟨μ • (R * B), fun v => ?_, fun p hp => ?_⟩
+      simp only [mul_apply_eq_comp, sub_apply,
+        algebraMap_apply', one_apply_eq_self, map_sub, map_smul] at this
+      calc B ((resolvente A ξ) v) = μ • B v - (μ • B v - B ((resolvente A ξ) v)) := by abel
+        _ = μ • B v - v := by rw [this]
+    refine ⟨μ • ((resolvente A ξ) * B), fun v => ?_, fun p hp => ?_⟩
     · have hg := modular_smul A (resolvente_no_grafo A ξ (B v)) μ
-      show (μ • R (B v), z • μ • R (B v) + v) ∈ grafoModular A ξ
-      have e : z • μ • R (B v) + v = μ • (B v - R (B v)) := by
+      show (μ • (resolvente A ξ) (B v), z • μ • (resolvente A ξ) (B v) + v) ∈ grafoModular A ξ
+      have e : z • μ • (resolvente A ξ) (B v) + v = μ • (B v - (resolvente A ξ) (B v)) := by
         rw [hBv]
         match_scalars
-        · rw [hμ]; field_simp; ring
-        · rw [hμ]; field_simp; ring
+        · rw [hμ]; first | (field_simp; ring) | field_simp
+        · rw [hμ]; first | (field_simp; ring) | field_simp
       rw [e]
       exact hg
-    · show μ • R (B (p.2 - z • p.1)) = p.1
+    · show μ • (resolvente A ξ) (B (p.2 - z • p.1)) = p.1
       have e1 := resolvente_do_grafo A hp
       have e2 : p.2 - z • p.1 = (p.1 + p.2) - (1 + z) • p.1 := by module
-      rw [e2, map_sub, map_smul, map_sub, map_smul, hvB, hBv, e1, hvB]
-      have e3 : B (R p.1) = μ • B p.1 - p.1 := hvB p.1
+      have hc : (resolvente A ξ) (B (p.2 - z • p.1)) = B ((resolvente A ξ) (p.2 - z • p.1)) := by rw [hBv, hvB]
+      rw [hc, e2, map_sub (resolvente A ξ), map_smul (resolvente A ξ), e1, map_sub B, map_smul B, hvB p.1]
       match_scalars
-      · rw [hμ]; field_simp; ring
-      · rw [hμ]; field_simp; ring
+      · rw [hμ]; first | (field_simp; ring) | field_simp
+      · rw [hμ]; first | (field_simp; ring) | field_simp
   · rintro ⟨hz1, hμ⟩ ⟨Rz, h1, h2⟩
     have hw : (1 + z) ≠ 0 := fun h => hz1 (by linear_combination h)
     rw [spectrum.mem_iff] at hμ
     apply hμ
-    have hl : ∀ v, R (Rz v) = (1 + z)⁻¹ • (Rz v - R v) := fun v => by
+    have hl : ∀ v, (resolvente A ξ) (Rz v) = (1 + z)⁻¹ • (Rz v - (resolvente A ξ) v) := fun v => by
       rw [← identidade_esq A h1 v, smul_smul, inv_mul_cancel₀ hw, one_smul]
-    have hr : ∀ v, Rz (R v) = (1 + z)⁻¹ • (Rz v - R v) := fun v => by
+    have hr : ∀ v, Rz ((resolvente A ξ) v) = (1 + z)⁻¹ • (Rz v - (resolvente A ξ) v) := fun v => by
       rw [← identidade_dir A h2 v, smul_smul, inv_mul_cancel₀ hw, one_smul]
     refine unidade_pelo_ponto (C := (1 + z) • (1 + (1 + z) • Rz)) (fun v => ?_) (fun v => ?_)
-    · simp only [ContinuousLinearMap.sub_apply, algebraMap_apply', ContinuousLinearMap.smul_apply,
-        ContinuousLinearMap.add_apply, ContinuousLinearMap.one_apply, map_add, map_smul, hl]
+    · simp only [sub_apply, algebraMap_apply', smul_apply,
+        add_apply, one_apply_eq_self, map_add, map_smul, hl]
       match_scalars
-      · field_simp
-      · field_simp; ring
-      · field_simp; ring
-    · simp only [ContinuousLinearMap.sub_apply, algebraMap_apply', ContinuousLinearMap.smul_apply,
-        ContinuousLinearMap.add_apply, ContinuousLinearMap.one_apply, map_sub, map_smul, hr]
+      · first | (field_simp; ring) | field_simp
+      · first | (field_simp; ring) | field_simp
+      · first | (field_simp; ring) | field_simp
+    · simp only [sub_apply, algebraMap_apply', smul_apply,
+        add_apply, one_apply_eq_self, map_sub, map_smul, hr]
       match_scalars
-      · field_simp
-      · field_simp; ring
-      · field_simp; ring
+      · first | (field_simp; ring) | field_simp
+      · first | (field_simp; ring) | field_simp
+      · first | (field_simp; ring) | field_simp
 
 /-- ★★★★ O INVARIANTE DE CONNES PELOS RESOLVENTES: `S(A) = ⋂_ψ Sp(Δ_ψ)` é a interseção, sobre os
     estados fiéis, dos espectros LIMITADOS dos resolventes `(1 + Δ_ψ)⁻¹`, lidos por
