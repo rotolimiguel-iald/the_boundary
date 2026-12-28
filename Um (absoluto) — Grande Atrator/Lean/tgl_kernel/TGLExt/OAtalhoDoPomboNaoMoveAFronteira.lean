@@ -6,10 +6,10 @@ set_option autoImplicit false
 /-!
 # O atalho do pombo não move a fronteira
 
-A rota do Kimi de 27/12 (`TGLExt.PomboBinarioNaFita`) lê `k` da primeira cláusula, compara a fita com o pombo
-binário cru `pomboCruo k` sob um orçamento quadrático na fita e, se reconhece, escreve `false`; fora do atalho
-chama o bit abstrato `decideSAT` (`decideComPomboUniforme`). A condição que ele deixa aberta é o *fallback*: nada
-diz quanto custa decidir as fórmulas que o atalho não reconhece.
+O reconhecedor `reconhecePomboUniforme` de `TGLExt.PomboBinarioNaFita` lê `k` da primeira cláusula, compara a
+fita com o pombo binário cru `pomboCruo k` sob um orçamento quadrático e, se reconhece, escreve `false`; fora do
+atalho, `decideComPomboUniforme` devolve o bit abstrato `decideSAT`. O resto, o *fallback*, é medido por
+`AFronteiraForaDe S`: uma máquina TM2 polinomial em toda entrada, que acerta o bit SAT fora de `S`.
 
 Este módulo prova, sem hipótese, que esse resto é a fronteira inteira.
 
@@ -20,13 +20,15 @@ Este módulo prova, sem hipótese, que esse resto é a fronteira inteira.
   `AFronteiraForaDe S ↔ AFronteira`.
 * ★ `nenhum_atalho_de_clausulas_pares_move_a_fronteira`: todo atalho que só aceita fórmulas de cláusulas de
   comprimento par deixa a fronteira intacta (a fuga tem comprimento 3).
-* ★ `o_atalho_do_pombo_nao_move_a_fronteira`: o reconhecedor uniforme do Kimi é desse tipo (toda cláusula do
+* ★ `o_atalho_do_pombo_nao_move_a_fronteira`: o reconhecedor `reconhecePomboUniforme` é desse tipo (toda cláusula do
   pombo tem `2k` literais).
-* ★ `nenhum_reconhecedor_das_variantes_do_pombo_move_a_fronteira`: o mesmo para qualquer reconhecedor do pombo
-  sob renomeação das letras, troca de polaridades, troca da ordem das cláusulas e dos literais — o próximo passo
-  que o registro dele anuncia («renomeação e permutação») já nasce dentro da parede.
+* ★ `nenhum_reconhecedor_das_variantes_do_pombo_move_a_fronteira`: o mesmo para todo atalho que só aceite
+  variantes do pombo: as cláusulas de `pomboCruo k` em qualquer ordem, cada literal levado por um mapa qualquer
+  `r : ℕ × Bool → ℕ × Bool` (o que inclui renomear letras e trocar polaridades) e os literais de cada cláusula
+  em qualquer ordem; a prova usa só que toda cláusula tem comprimento par.
 
-Leitura: o atalho acerta e é barato onde dispara, mas o que sobra para o *fallback* é exatamente `AFronteira`.
+Leitura: para todo atalho `S` de cláusulas pares, `AFronteiraForaDe S ↔ AFronteira`; a correção e o orçamento
+do reconhecedor estão em `TGLExt.PomboBinarioNaFita`.
 Não é cota inferior de SAT; não prova nem refuta `AFronteira`. Estatuto da fronteira: [OPEN].
 -/
 
@@ -188,9 +190,9 @@ theorem AtalhoDeClausulasPares.uniao {S T : FormulaCrua → Prop}
   · exact hS f h
   · exact hT f h
 
-/-! ## O reconhecedor do Kimi -/
+/-! ## O reconhecedor uniforme do pombo -/
 
-/-- O atalho do Kimi só aceita o pombo cru, e toda cláusula do pombo tem `2k` literais. -/
+/-- O atalho `reconhecePomboUniforme` só aceita o pombo cru, e toda cláusula do pombo tem `2k` literais. -/
 theorem o_atalho_do_pombo_tem_clausulas_pares :
     AtalhoDeClausulasPares (fun f => reconhecePomboUniforme f = some true) := by
   intro f hf C hC
@@ -199,8 +201,8 @@ theorem o_atalho_do_pombo_tem_clausulas_pares :
   rw [clausulaCrua_mem_length hC]
   exact Nat.mul_mod_right 2 _
 
-/-- ★ **O ATALHO DO POMBO NÃO MOVE A FRONTEIRA**: decidir em tempo polinomial as fórmulas que o reconhecedor
-uniforme do Kimi não reconhece é exatamente `AFronteira`. -/
+/-- ★ **O ATALHO DO POMBO NÃO MOVE A FRONTEIRA**: há uma máquina TM2 polinomial em toda
+entrada que acerta o bit SAT fora do que `reconhecePomboUniforme` aceita se e somente se `AFronteira`. -/
 theorem o_atalho_do_pombo_nao_move_a_fronteira :
     AFronteiraForaDe (fun f => reconhecePomboUniforme f = some true) ↔ AFronteira :=
   nenhum_atalho_de_clausulas_pares_move_a_fronteira o_atalho_do_pombo_tem_clausulas_pares
@@ -260,7 +262,7 @@ theorem as_variantes_do_pombo_tem_clausulas_pares : AtalhoDeClausulasPares Varia
   exact Nat.mul_mod_right 2 _
 
 /-- ★ **NENHUM RECONHECEDOR DAS VARIANTES DO POMBO MOVE A FRONTEIRA**: qualquer atalho que só aceite variantes do
-pombo (renomeadas, com polaridades trocadas, em qualquer ordem) deixa para o *fallback* exatamente `AFronteira`. -/
+pombo (`VarianteDoPombo`: qualquer mapa dos literais, qualquer ordem) deixa para o *fallback* exatamente `AFronteira`. -/
 theorem nenhum_reconhecedor_das_variantes_do_pombo_move_a_fronteira (S : FormulaCrua → Prop)
     (hS : ∀ f, S f → VarianteDoPombo f) : AFronteiraForaDe S ↔ AFronteira :=
   nenhum_atalho_de_clausulas_pares_move_a_fronteira

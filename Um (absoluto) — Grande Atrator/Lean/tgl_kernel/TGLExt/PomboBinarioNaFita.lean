@@ -12,9 +12,139 @@ Para cada `k`, esta construção escreve uma fórmula crua com `2^k + 1` pombos 
 proíbe os dois pombos de receberem exatamente os bits daquela casa.  A fórmula
 é, portanto, insatisfazível, e o bit clássico `decideSAT` vale `false`.
 
-O módulo não constrói um reconhecedor de máquina nem estabelece uma cota de
-tempo: prova somente a insatisfazibilidade e o valor do bit já definido no
-kernel importado.
+## O que se prova
+
+1. `pomboCruo k` é insatisfazível e `decideSAT (pomboCruo k) = false` (`decideSAT_pomboCruo`).
+2. Reconhecedores da forma canônica (busca, direto, com combustível, com orçamento global, por
+   estado numérico e uniforme): quando aceitam, a entrada é literalmente `pomboCruo k`, logo
+   `decideSAT f = false` (`decideSAT_de_pombo_reconhecido`, `decideSAT_de_pombo_direto`,
+   `decideSAT_de_pombo_com_fuel`, `decideSAT_de_pombo_global`, `decideSAT_de_pombo_numerico`,
+   `decideSAT_de_pombo_uniforme`).  São funções com orçamento de chamadas ou células, não
+   máquinas; o orçamento uniforme é polinomial por definição e mede chamadas e células;
+   a contagem em passos de uma máquina de fita não está aqui [OPEN].
+3. Máquinas TM2 em tempo polinomial (`Turing.TM2ComputableInPolyTime`): o comparador de
+   cláusulas (`comparadorClausulas_computaEmTempoPolinomial`), a potência limitada
+   (`potenciaLimitada_computaEmTempoPolinomial`, relógio `32(X+1)²`), a casa numérica limitada
+   (`casaNumericaLimitada_computaEmTempoPolinomial`, relógio `128(X+1)³` no tamanho do quadro
+   unário, que contém o orçamento `B`: polinomial em `B`, não em `k`), adaptadores e o
+   decodificador total de `codificaSoFormula` (`decodificaSoFormulaTotal_computaEmTempoPolinomial`,
+   relógio `4X + 5`): devolve a fórmula se e só se a palavra é a sua codificação
+   (`decodificaSoFormulaTotal_canonico`, `decodificaSoFormulaTotal_eq_some`).  As máquinas
+   compostas saem de `comp_scratch`, e o polinômio delas é só de existência.
+4. A iteração serializada (`passoPomboSerial`, com `2^k ≤ global`) é uma função com o estado
+   codificado; um aceite certifica a fórmula canônica (`passoPomboSerialInicial_sound`).
+5. O programa TM2 do lado `p` da cláusula (`montaLadoPomboProgram`) roda inteiro (`montaLadoPombo_run`):
+   da configuração inicial com `codificaEntradaClausulaPombo e` até a configuração de parada `haltCfg`
+   (todas as pilhas, exceto a saída, vazias), em exatamente `montaLadoPomboSteps e` passos, com saída
+   `(codificaLadoClausulaPombo e.k e.p e.casa).reverse`.  As fases são carga, produto
+   (`montaLado_produto_eval`; `produtoMontaLadoSteps p k = p·(6k + 4) + (2k + 2)`, `produtoMontaLadoSteps_eq`),
+   emissão e limpeza, e `montaLadoPomboSteps e ≤ 64·(|codificaEntradaClausulaPombo e| + 1)³`
+   (`montaLadoPomboSteps_le`).  Daí `Turing.TM2ComputableInPolyTime` com a saída reversa
+   (`montaLadoPomboReverso_computaEmTempoPolinomial`, relógio `64(X+1)³`) e na ordem direta, por composição
+   com a reversão (`montaLadoClausulaPombo_computaEmTempoPolinomial`; a máquina composta é obtida por
+   `Classical.choice`).
+6. A mesma máquina composta, lida na codificação de `entradaClausulaLadoQ e` (a entrada com `p`
+   trocado por `q`), computa o lado `q` (`montaLadoClausulaPomboQ_computaEmTempoPolinomial`), e a
+   codificação de `clausulaCrua e.k e.p e.q e.casa` é a do lado `p`, seguida da do lado `q` e de
+   `fimC` (`codificaLadosClausulaPombo`).
+7. Na mesma entrada: a adaptadora (`adaptaEntradaClausulaLadoQ_computaEmTempoPolinomial`) leva
+   `codificaEntradaClausulaPombo e` a `codificaEntradaClausulaPombo (entradaClausulaLadoQ e)`, com a
+   ponte direta em no máximo `24·(|codificaEntradaClausulaPombo e| + 1)` passos (`ponteClausulaSteps_le`);
+   composta com ela, a máquina do lado `p` dá o lado `q` na entrada original
+   (`montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial`), e os dois lados, com o fim de cláusula
+   (`fimCClausula_computaEmTempoPolinomial`), dão a cláusula inteira numa TM2 de tempo polinomial:
+   `codificaEntradaClausulaPombo e ↦ codificaClausula (clausulaCrua e.k e.p e.q e.casa)`
+   (`montaClausulaPombo_computaEmTempoPolinomial`).
+8. A primeira cláusula e a cauda de uma fórmula crua: a TM2
+   `separaCabecaFormula_computaEmTempoPolinomial` leva `codificaSoFormula f` a
+   `codificaSeparacaoCabeca (separaCabecaFormula f)`; a máquina direta, de saída reversa, faz no máximo
+   `5·|codificaSoFormula f| + 5` passos (`separaCabecaFormulaSteps_le`), e a reversão é composta.
+9. O estado serializado `codificaPomboSerial s` da iteração: os cinco contadores
+   (`projetaContadorPombo_computaEmTempoPolinomial`; a máquina faz no máximo `2·|codificaPomboSerial s| + 2`
+   passos, `projetaContadorPomboSteps_le`), a fórmula e o status (`projetaFormulaPombo_computaEmTempoPolinomial`,
+   `projetaStatusPombo_computaEmTempoPolinomial`), o contador no alfabeto de frames
+   (`projetaContadorFrame_computaEmTempoPolinomial`), o separador constante
+   (`sepConstPombo_computaEmTempoPolinomial`), os campos `(k, i, global)` da casa
+   (`entradaCasaPombo_computaEmTempoPolinomial`) e a casa numérica limitada, com a saturação como `none`
+   em `codificaOpcaoBits` (`casaNumericaLimitadaDeEstado_computaEmTempoPolinomial`), cada um numa TM2 de
+   tempo polinomial com entrada `codificaPomboSerial s`. A entrada de montagem da cláusula sai do
+   estado numa TM2 de tempo polinomial (`entradaClausulaDeEstado_computaEmTempoPolinomial`) e, nos
+   estados em que a casa limitada não satura (`EstadoCasaDisponivel`), a cláusula da casa ideal sai
+   de `codificaPomboSerial s` numa TM2 de tempo polinomial
+   (`clausulaEsperadaDeEstado_computaEmTempoPolinomial`). A preparação da comparação de uma célula
+   (`preparaComparacaoPombo`) é função, com codec injetivo (`codificaPreparacaoComparacao_injective`): se
+   ela devolve um par de fitas, o estado está andando, a fórmula restante começa por uma cláusula `C`, e o
+   par é a codificação de `C` e a da cláusula da casa ideal (`preparaComparacaoPombo_sound`); a sua
+   TM2 está no item 12.
+10. Em todo estado `s`, sem restrição a um subtipo, numa TM2 de tempo polinomial com entrada
+    `codificaPomboSerial s`: a fórmula restante lida pelo codec `codificaSoFormula`
+    (`projetaFormulaTipadaPombo_computaEmTempoPolinomial`), a separação da cabeça e da cauda de
+    `s.resto` (`separaCabecaFormulaDeEstado_computaEmTempoPolinomial`), a palavra de três símbolos
+    `tresSinaisPombo s` (`tresSinaisPombo_computaEmTempoPolinomial`) e a disponibilidade da casa,
+    `[Simbolo.um]` se e só se `2 ^ s.k ≤ s.global` (`disponibilidadePombo_computaEmTempoPolinomial`);
+    o teste dos três sinais devolve essa disponibilidade em todo estado, também com `s.k = 0`
+    (`disponibilidadeTres_tresSinais`). O detector `primeiroSinal` (cota `|entrada| + 4`) e o teste
+    `disponibilidadeTres` (cota `|entrada| + 6`) são TM2 sobre toda lista. `estadoOuPadrao s` é o próprio `s` se
+    `2 ^ s.k ≤ s.global` e, senão, `s` com `global := 1` e `k := 0`; tem máquina
+    (`selecaoEstado_computaEmTempoPolinomial`; a máquina direta, com entrada
+    `disponibilidadePombo s ++ codificaPomboSerial s` e saída reversa, faz no máximo
+    `2·|codificaPomboSerial s| + 4` passos, `selecaoEstadoReversaSteps_le`).
+11. Em todo estado `s`, numa TM2 de tempo polinomial com entrada `codificaPomboSerial s`: a cláusula
+    esperada total `clausulaEsperadaTotal s` no codec `codificaOpcaoClausula`
+    (`clausulaEsperadaTotal_computaEmTempoPolinomial`), que é a codificação de
+    `clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)` se `2 ^ s.k ≤ s.global` e `none` senão; `none` é a
+    saturação de `casaNumericaLimitada s.k s.global s.i` (`clausulaEsperadaTotal_of_none`,
+    `clausulaEsperadaTotal_of_some`), e o codec separa `none` de `some []`
+    (`codificaOpcaoClausula_none_ne_some_nil`).
+12. Em todo estado `s`, numa TM2 de tempo polinomial com entrada `codificaPomboSerial s`: a
+    preparação da comparação no codec `codificaPreparacaoComparacao`
+    (`preparaComparacaoPombo_computaEmTempoPolinomial`), que é `[none]` no estado pronto, na
+    fórmula vazia e na saturação da casa. É a composição da concatenação do status, da cabeça com
+    a cauda e da cláusula esperada total numa fita só
+    (`entradaFusaoPreparacao_computaEmTempoPolinomial`) com a fusão `fundePreparacao`
+    (`fundePreparacao_entrada`, `fundePreparacao_computaEmTempoPolinomial`); a máquina direta da
+    fusão devolve a palavra reversa em no máximo `5·|entrada| + 13` passos
+    (`fundePreparacaoReversaSteps_le`).
+13. Em todo estado `s`, numa TM2 de tempo polinomial com entrada `codificaPomboSerial s`: o bit da
+    comparação `bitComparacaoPombo s`, com a saída `[bitComparacaoPombo s]`
+    (`bitComparacaoPombo_computaEmTempoPolinomial`). O bit é a igualdade das duas palavras da
+    preparação e é `false` na ausência (`decidePreparacaoComparacao`); com o estado `andando`, a
+    fórmula com cabeça `C` e `2 ^ s.k ≤ s.global`, ele é a igualdade de `C` com
+    `clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)` (`bitComparacaoPombo_andando`). É a
+    composição da preparação (item 12) com a adaptadora do codec da preparação ao par do comparador
+    (`adaptaComparacao_computaEmTempoPolinomial`; a máquina direta devolve a palavra reversa em no
+    máximo `2·|entrada| + 3` passos, `adaptaComparacaoReversaSteps_le`), que na ausência escreve o
+    par desigual `([Simbolo.zero], [])`, e com o comparador de fitas
+    `TGLExt.Fronteira418.comparadorFita_TM2`.
+14. Em todo estado `s`, numa TM2 de tempo polinomial com `codificaPomboSerial` na entrada e na
+    saída: o desconto do custo da célula no orçamento, `descontaGlobalPombo s`, que é `s` com
+    `global := s.global - (1 + 2 * s.k)`, subtração truncada
+    (`descontaGlobalPombo_computaEmTempoPolinomial`); a máquina direta devolve a fita reversa em
+    no máximo `6·|codificaPomboSerial s| + 9` passos (`descontaGlobalReversaSteps_le`). Sem
+    máquina: `passoPomboSerialComBit s b` é a iteração com um bit `b` no lugar do teste de
+    igualdade da cabeça, e com `b = bitComparacaoPombo s` é `passoPomboSerial s`
+    (`passoPomboSerialComBit_bit`).
+
+## Parede
+
+- `decideComColapsoPombo` e `decideComPomboUniforme` são `noncomputable` no Lean: fora do atalho, o ramo
+  é o bit clássico `decideSAT`, sem máquina e sem cota; a correção delas é a igualdade com
+  `decideSAT`, não um decisor.
+- Nenhum teorema aqui dá decisor TM2 em tempo polinomial para SAT geral; a fronteira
+  (`AFronteira`) segue [OPEN].
+- A TM2 da iteração serializada inteira,
+  `codificaPomboSerial s ↦ codificaPomboSerial (passoPomboSerial s)`, não é composta neste módulo.
+  Têm máquina aqui, cada uma com entrada `codificaPomboSerial s`, a cabeça e a cauda da fórmula
+  (item 10), a cláusula esperada total (item 11), a preparação da comparação (item 12), o bit da
+  comparação (item 13) e o desconto do orçamento (item 14). A cópia do par de fitas já delimitado,
+  `codificaPreparacaoComparacao (some fitas)`, também tem máquina
+  (`uneFitasComparacao_computaEmTempoPolinomial`), com o próprio par na entrada. A TM2 da iteração
+  inteira é composta em `TGLExt.OLacoDoPomboDadoOPasso`, dada a TM2 da cauda da fórmula, que está
+  em `TGLExt.CaudaDaFormula`; o laço deste estado, com o seu relógio polinomial, e o reconhecedor
+  de `pomboCruo k` na fita estão em `TGLExt.OLacoDoPomboDadoOPasso` e
+  `TGLExt.OReconhecedorDoPomboNaFita`. A cláusula inteira de um par de pombos numa casa
+  (`clausulaCrua e.k e.p e.q e.casa`) tem máquina na mesma entrada (item 7); a montagem da fórmula
+  `pomboCruo` inteira na fita segue [OPEN].
 -/
 
 namespace TGLExt.PomboBinarioNaFita
@@ -136,7 +266,7 @@ theorem satPomboCruoReconhecido (k : ℕ) : decideSAT (pomboCruo k) = false :=
   decideSAT_pomboCruo k
 
 /-- Reconhecedor canônico: procura um k, limitado pela fita, cuja fórmula gerada seja exatamente a entrada.
-Esta definição ainda não vem acompanhada de uma cota polinomial para a busca e a regeneração. -/
+Esta definição não vem acompanhada de cota polinomial para a busca e a regeneração. -/
 def reconhecePomboCruo (f : FormulaCrua) : Option ℕ :=
   (List.range ((codificaSoFormula f).length + 1)).find? fun k => decide (pomboCruo k = f)
 
@@ -154,7 +284,8 @@ theorem decideSAT_de_pombo_reconhecido {f : FormulaCrua} {k : ℕ}
   rw [← reconhecePomboCruo_eq h]
   exact decideSAT_pomboCruo k
 
-/-- Operação global: colapsa um BPHP canônico reconhecido e preserva a rota antiga nas demais entradas. -/
+/-- Operação `noncomputable`: devolve `false` num BPHP canônico reconhecido e, nas demais entradas,
+o bit clássico `decideSAT`, sem máquina e sem cota. -/
 noncomputable def decideComColapsoPombo (f : FormulaCrua) : Bool :=
   match reconhecePomboCruo f with
   | some _ => false
@@ -168,7 +299,8 @@ theorem decideComColapsoPombo_eq (f : FormulaCrua) :
   | none => rfl
   | some k => exact (decideSAT_de_pombo_reconhecido h).symm
 
-/-- Correção semântica completa da operação, sem hipótese sobre a entrada. -/
+/-- Correção semântica da operação, sem hipótese sobre a entrada; como é a igualdade com
+`decideSAT`, não é um decisor. -/
 theorem decideComColapsoPombo_correto (f : FormulaCrua) :
     decideComColapsoPombo f = true ↔ SATcru f := by
   classical
@@ -242,7 +374,7 @@ theorem pomboCruo_tem_clausula (k : ℕ) :
     omega)
   simp
 
-/-- O candidato a k é lido diretamente da primeira cláusula, sem busca. -/
+/-- O valor proposto para k é lido diretamente da primeira cláusula, sem busca. -/
 def candidatoK (f : FormulaCrua) : ℕ :=
   match f with
   | [] => 0
@@ -260,7 +392,7 @@ theorem candidatoK_pomboCruo (k : ℕ) : candidatoK (pomboCruo k) = k := by
       have hl := clausulaCrua_mem_length hC
       simp [candidatoK, hl]
 
-/-- Reconhecedor direto: regenera somente o candidato lido na primeira cláusula. -/
+/-- Reconhecedor direto: regenera somente o valor proposto lido na primeira cláusula. -/
 def reconhecePomboDireto (f : FormulaCrua) : Bool :=
   decide (pomboCruo (candidatoK f) = f)
 
@@ -294,8 +426,8 @@ uma divergência é `some false`, enquanto `some true` exige também que toda a
 entrada tenha sido consumida.  O combustível canônico explícito é `2^k`.
 A cota linear desse combustível e um envelope quadrático parcial são provados
 abaixo.  A extensão global acrescenta as chamadas que faltam e liga o orçamento
-estendido à recursão; isso ainda não mede todos os passos elementares nem fornece
-uma cota polinomial de tempo para abortar entradas gerais.
+estendido à recursão; isso não mede todos os passos elementares nem fornece
+cota polinomial de tempo para abortar entradas gerais.
 -/
 
 /-- Resultado interno de uma travessia: ou sobra uma entrada ainda não consumida,
@@ -546,10 +678,6 @@ theorem casas_eq_map_casaNumerica (k : ℕ) :
         have hnot : ¬ i + 2 ^ k < 2 ^ k := by omega
         simp [casaNumerica, hnot]
 
-#print axioms casaNumerica_length
-#print axioms range_dobro
-#print axioms casas_eq_map_casaNumerica
-
 /-- Combustível canônico explícito: uma comparação por casa em cada bloco. -/
 def fuelPomboStreaming (k : ℕ) : ℕ := 2 ^ k
 
@@ -565,7 +693,7 @@ theorem comparaPomboStreaming_canonico (k : ℕ) :
     some (.avancou []) by simpa [pomboCruo] using h]
   rfl
 
-/-- Reconhecedor com combustível: o candidato `k` continua sendo lido da primeira
+/-- Reconhecedor com combustível: o valor proposto `k` continua sendo lido da primeira
 cláusula, mas a igualdade é verificada pela travessia incremental. -/
 def reconhecePomboComFuel (fuel : ℕ) (f : FormulaCrua) : Option Bool :=
   comparaPomboStreaming fuel (candidatoK f) f
@@ -590,7 +718,7 @@ theorem decideSAT_de_pombo_com_fuel {fuel : ℕ} {f : FormulaCrua}
 ## Medida aritmética da forma canônica
 
 Estas identidades medem a fórmula e um envelope potencial de trabalho.  Elas não
-alteram o comparador nem ligam ainda esse envelope a um contador de execução da
+alteram o comparador nem ligam esse envelope a um contador de execução da
 recursão; em particular, não estabelecem uma implementação TM2.
 -/
 
@@ -1045,7 +1173,7 @@ theorem orcamentoPomboStreaming_le_fita_quadrado (k : ℕ) :
   have hs := sum_range_le_fita_pomboCruo k
   nlinarith
 
-/-- Reconhecedor global usando o candidato lido da primeira cláusula. -/
+/-- Reconhecedor global usando o valor proposto lido da primeira cláusula. -/
 def reconhecePomboGlobal (global fuel : ℕ) (f : FormulaCrua) : Option Bool :=
   comparaPomboStreamingGlobal global fuel (candidatoK f) f
 
@@ -1387,7 +1515,7 @@ theorem orcamentoPomboNumerico_le_fita_quadrado (k : ℕ) :
   rw [somaIndicesPombo_eq_sum, ← pomboCruo_length k, hwork]
   nlinarith [Nat.zero_le ((codificaSoFormula (pomboCruo k)).length ^ 2)]
 
-/-- Reconhecedor numérico: candidato da primeira cláusula e estado `(1,0,0)`. -/
+/-- Reconhecedor numérico: valor proposto da primeira cláusula e estado `(1,0,0)`. -/
 def reconhecePomboNumerico (global : ℕ) (f : FormulaCrua) : Option Bool :=
   comparaPomboNumerico global (candidatoK f) 1 0 0 f
 
@@ -1654,13 +1782,13 @@ private theorem potenciaLimitada_compor {α : Type} (F : Option α → Option α
     (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
   rw [Function.iterate_add_apply, hxy, hyz]
 
-/-- Resultado funcional das rodadas restantes com saturação precoce. -/
+/-- Resultado funcional das iterações restantes com saturação precoce. -/
 def potenciaLimitadaRestante : ℕ → ℕ → ℕ → ℕ
   | 0, _, a => a
   | r + 1, B, a =>
       if 2 * a < B + 1 then potenciaLimitadaRestante r B (2 * a) else B + 1
 
-/-- Relógio exato das rodadas, incluindo limpeza e emissão. -/
+/-- Relógio exato das iterações, incluindo limpeza e emissão. -/
 def potenciaLimitadaRodadaSteps : ℕ → ℕ → ℕ → ℕ
   | 0, B, a => B + 2 * a + 4
   | r + 1, B, a =>
@@ -1696,7 +1824,7 @@ private theorem potencia_cargaK_eval (ks Bs : List Unit) (baseK : ℕ)
       simpa [List.replicate_succ, Nat.add_assoc, Nat.add_comm 1 ks.length] using
         ih (baseK + 1) (some (some ()))
 
-/-- Carga de `B`, preservando o acumulador e o contador de rodadas. -/
+/-- Carga de `B`, preservando o acumulador e o contador de iterações. -/
 private theorem potencia_cargaB_eval (Bs : List Unit) (baseB : ℕ)
     (acumulador duplicata restantes dobrado : List Unit) (saida : List Unit)
     (buffer₁ buffer₂ : Option (Option Unit)) (teste : Bool) :
@@ -1779,7 +1907,7 @@ private theorem potencia_saturado_eval (d : ℕ)
       rw [show d + 1 + 1 = (d + 1) + 1 by omega, Function.iterate_succ_apply]
       exact ih true
 
-/-- Drenagem das rodadas restantes no caminho saturado. -/
+/-- Drenagem das iterações restantes no caminho saturado. -/
 private theorem potencia_limpaK_eval (r : ℕ)
     (acumulador duplicata : List Unit) (saida : List Unit)
     (buffer₁ buffer₂ : Option (Option Unit)) (teste : Bool) :
@@ -1809,7 +1937,7 @@ private theorem potencia_limpaDuplicata_eval (d : ℕ)
       rw [Function.iterate_succ_apply]
       exact ih (some ())
 
-/-- Drenagem da base quando as rodadas terminam sem saturação precoce. -/
+/-- Drenagem da base quando as iterações terminam sem saturação precoce. -/
 private theorem potencia_limpaBaseFinal_eval (B a : ℕ) (saida : List Unit)
     (buffer₁ buffer₂ : Option (Option Unit)) (teste : Bool) :
     potenciaTick^[B + 1]
@@ -1904,7 +2032,7 @@ private theorem potencia_compara_saturado_eval (D C : ℕ) (hCD : C ≤ D) (t : 
           simpa [List.replicate_succ, Nat.add_assoc, Nat.add_comm, Nat.add_left_comm] using
             ih D (by omega) (t + 1) true
 
-/-- Execução completa das rodadas, com relógio exato e estado final limpo. -/
+/-- Execução completa das iterações, com relógio exato e estado final limpo. -/
 private theorem potencia_rodadas_eval (r B a : ℕ) (saida : List Unit)
     (buffer₁ buffer₂ : Option (Option Unit)) (teste : Bool) :
     potenciaTick^[potenciaLimitadaRodadaSteps r B a]
@@ -2012,7 +2140,7 @@ theorem potenciaLimitada_saturado_futuro (r s B : ℕ)
       rw [potenciaLimitada, hs]
       exact min_eq_right (by omega)
 
-/-- As rodadas com saturação precoce coincidem com a iteração recursiva original,
+/-- As iterações com saturação precoce coincidem com a iteração recursiva original,
 também quando começam de um valor já calculado. -/
 theorem potenciaLimitadaRestante_eq_potenciaLimitada (r s B : ℕ) :
     potenciaLimitadaRestante r B (potenciaLimitada s B) = potenciaLimitada (r + s) B := by
@@ -2042,7 +2170,7 @@ theorem potenciaLimitadaRestante_um (k B : ℕ) :
     potenciaLimitadaRestante k B 1 = potenciaLimitada k B := by
   simpa [potenciaLimitada] using potenciaLimitadaRestante_eq_potenciaLimitada k 0 B
 
-/-- Cota uniforme das rodadas enquanto o acumulador não excede `B+1`. -/
+/-- Cota uniforme das iterações enquanto o acumulador não excede `B+1`. -/
 theorem potenciaLimitadaRodadaSteps_le (r B a : ℕ) (ha : a ≤ B + 1) :
     potenciaLimitadaRodadaSteps r B a ≤
       r * (15 * (B + 1) + 6) + (r + 12 * (B + 1) + 10) := by
@@ -2059,7 +2187,7 @@ theorem potenciaLimitadaRodadaSteps_le (r B a : ℕ) (ha : a ≤ B + 1) :
         have he : 2 * a - (B + 1) - 1 ≤ 2 * a := by omega
         nlinarith
 
-/-- Relógio total da carga e das rodadas. -/
+/-- Relógio total da carga e das iterações. -/
 def potenciaLimitadaSteps (k B : ℕ) : ℕ :=
   potenciaLimitadaRodadaSteps k B 1 + (2 * k + 2 * B + 3)
 
@@ -2133,14 +2261,6 @@ noncomputable def potenciaLimitada_computaEmTempoPolinomial :
   have hb := potenciaLimitadaSteps_le ks.length Bs.length
   simpa [tempo, Fronteira418.parListas, Polynomial.eval_add, Polynomial.eval_mul,
     Polynomial.eval_pow, Polynomial.eval_ofNat, Polynomial.eval_X, Nat.add_assoc] using hb
-
-#print axioms potenciaLimitada_saturado_futuro
-#print axioms potenciaLimitadaRestante_eq_potenciaLimitada
-#print axioms potenciaLimitadaRestante_um
-#print axioms potenciaLimitadaRodadaSteps_le
-#print axioms potenciaLimitadaSteps_le
-#print axioms potenciaLimitada_run
-#print axioms potenciaLimitada_computaEmTempoPolinomial
 
 end PotenciaLimitadaTM2
 
@@ -2235,7 +2355,7 @@ theorem entradaCasaFrame_eq (ks is Bs : List Unit) :
   simp [entradaCasaFrame, entradaCasa, simboloCasa, encodeUnaryFrame,
     encodeUnaryFrameBlock, List.map_append, Function.comp_def, List.map_const']
 
-/-- Código finito da saída: `none` e `some []` são distintos. -/
+/-- Código finito da saída: `none` e `some []` têm a mesma palavra, `[none]`; `some (b :: bits)` começa por `some b`. -/
 def codificaOpcaoBits : Option (List Bool) → List (Option Bool)
   | none => [none]
   | some bits => bits.map some ++ [none]
@@ -3238,19 +3358,6 @@ noncomputable def casaNumericaLimitada_computaEmTempoPolinomial :
   have h := C.outputsFun e
   simpa only [Function.comp_def, id_eq, reverse_codificaOpcaoBitsReversa] using h
 
-#print axioms EntradaCasaLimitada.potencia
-#print axioms casaPorPotencia_pow
-#print axioms casaNumericaLimitada_some
-#print axioms casaNumericaLimitada_none
-#print axioms potenciaLimitada_eq_pow_of_ne_saturated
-#print axioms casaPorPotenciaResposta_potenciaLimitada
-#print axioms entradaCasaFrame_eq
-#print axioms reverse_codificaOpcaoBitsReversa
-#print axioms casaBitsSteps_le
-#print axioms casaBitsTotalSteps_le
-#print axioms casaBits_run
-#print axioms casaNumericaLimitada_computaEmTempoPolinomial
-
 end CasaNumericaLimitada
 
 section CasaSemTestemunha
@@ -3671,12 +3778,6 @@ noncomputable def casaNumericaLimitada_semTestemunha_computaEmTempoPolinomial :
   have h := C.outputsFun p
   simpa [e0, Function.comp_def, EntradaCasaLimitada.h, EntradaCasaLimitada.k,
     EntradaCasaLimitada.i, EntradaCasaLimitada.b] using h
-
-#print axioms potenciaPrep_run
-#print axioms potenciaPrep_computaEmTempoPolinomial
-#print axioms potenciaBloco_run
-#print axioms potenciaParaBloco_computaEmTempoPolinomial
-#print axioms casaNumericaLimitada_semTestemunha_computaEmTempoPolinomial
 
 end CasaSemTestemunha
 
@@ -4260,124 +4361,15 @@ noncomputable def decodificaSoFormulaTotal_computaEmTempoPolinomial :
 
 end ParserFormulaTotal
 
-#print axioms parserFormulaPrefixo_passo
-#print axioms parserFormulaInvalido_foldl
-#print axioms parserFormulaBitsOk_passo
-#print axioms parserFormulaPrefixo_foldl
-#print axioms parserFormulaPrefixo_total
-#print axioms parserFormulaAtualOk_passo
-#print axioms parserFormulaAtualOk_foldl
-#print axioms decodificaSoFormulaTotal_eq_some
-#print axioms parserFormulaTicks_exec
-#print axioms parserFormulaLiteral_literal
-#print axioms parserFormulaLiteral_clausula
-#print axioms parserFormulaRestoClausula_exec
-#print axioms parserFormulaClausula_exec
-#print axioms parserFormulaClausulas_exec
-#print axioms decodificaSoFormulaTotal_canonico
-#print axioms parserFormulaResumoPasso_correto
-#print axioms parserFormula_run
-#print axioms decodificaSoFormulaTotal_computaEmTempoPolinomial
 
-#print axioms codificaClausula_injetiva
-#print axioms decide_codificaClausula
-#print axioms comparadorClausulas_computaEmTempoPolinomial
-#print axioms potenciaLimitada_eq_min
-#print axioms potenciaLimitada_le
-#print axioms potenciaLimitada_eq_pow
 
-#print axioms comparaPomboNumericoEstado_monotono
-#print axioms comparaPomboNumerico_monotono
-#print axioms reconhecePomboUniforme_canonico
-#print axioms reconhecePomboUniforme_eq
-#print axioms decideSAT_de_pombo_uniforme
-#print axioms decideComPomboUniforme_eq
-#print axioms decideComPomboUniforme_correto
-#print axioms decideComPomboUniforme_canonico
 
-#print axioms comparaPomboNumericoEstado_completude
-#print axioms comparaPomboNumerico_canonico
-#print axioms orcamentoPomboNumerico_le_fita_quadrado
-#print axioms reconhecePomboNumerico_eq
-#print axioms reconhecePomboNumerico_canonico
-#print axioms decideSAT_de_pombo_numerico
 
-#print axioms comparaPomboNumericoEstado_sound
-#print axioms comparaPomboNumerico_correcao
 
-#print axioms celulasPomboEstado_transicao
-
-#print axioms somaIndicesPombo_eq_sum
-#print axioms celulasQsNumericas_range
-#print axioms estadoPomboNumericoValido_inicial
-#print axioms proximoEstadoPomboNumerico_valido
-#print axioms celulasPomboEstado_inicial
-
-#print axioms sum_range_le_fita_pomboCruo
-#print axioms orcamentoPomboStreaming_eq_trabalho
-#print axioms orcamentoPomboStreaming_le_fita_quadrado
-#print axioms reconhecePomboGlobal_eq
-#print axioms reconhecePomboGlobal_canonico
-#print axioms decideSAT_de_pombo_global
-
-#print axioms comparaCasasPomboGlobal_completude
-#print axioms comparaPsPomboGlobal_completude
-#print axioms comparaQsPomboGlobal_completude
-#print axioms comparaPomboStreamingGlobal_canonico
-
-#print axioms comparaCasasPomboGlobal_para_local
-#print axioms comparaPsPomboGlobal_para_local
-#print axioms comparaQsPomboGlobal_para_local
-#print axioms comparaPomboStreamingGlobal_correcao
-
-#print axioms blocoPs_length
-#print axioms pomboCruo_length
-#print axioms dois_sum_range_add
-#print axioms flatten_length_uniforme
-#print axioms pomboCruo_flatten_length
-#print axioms pomboCruo_length_le_fita
-#print axioms pomboCruo_flatten_le_fita
-#print axioms casas_length_le_fita
-#print axioms fuelPomboStreaming_le_fita
-#print axioms trabalhoPomboStreaming_le_fita_quadrado
-
-#print axioms comparaCasasPombo_sound
-#print axioms comparaPsPombo_sound
-#print axioms comparaQsPombo_sound
-#print axioms comparaPomboStreaming_correcao
-#print axioms comparaCasasPombo_completude
-#print axioms comparaPsPombo_completude
-#print axioms comparaQsPombo_completude
-#print axioms casas_length
-#print axioms comparaPomboStreaming_canonico
-#print axioms reconhecePomboComFuel_eq
-#print axioms reconhecePomboComFuel_canonico
-#print axioms decideSAT_de_pombo_com_fuel
-
-#print axioms clausulaCrua_length
-#print axioms clausulaCrua_mem_length
-#print axioms pomboCruo_tem_clausula
-#print axioms candidatoK_pomboCruo
-#print axioms reconhecePomboDireto_eq
-#print axioms reconhecePomboDireto_canonico
-#print axioms decideSAT_de_pombo_direto
-#print axioms comprimento_mem_flatten
-#print axioms k_le_fita_pomboCruo
-#print axioms reconhecePomboCruo_canonico
-#print axioms reconhecePomboCruo_eq
-#print axioms decideSAT_de_pombo_reconhecido
-#print axioms decideComColapsoPombo_eq
-#print axioms decideComColapsoPombo_correto
-#print axioms casas_completas
-#print axioms clausulaCrua_mem
-#print axioms clausulaCrua_nao_satisfeita
-#print axioms o_pombo_cruo_nao_tem_nome
-#print axioms decideSAT_pomboCruo
-#print axioms satPomboCruoReconhecido
 
 section RodadaPomboSerial
 
-/-- Estado de controle da rodada: `pronto none` é esgotamento, enquanto
+/-- Estado de controle da iteração: `pronto none` é esgotamento, enquanto
 `andando` ainda não tem resposta. -/
 inductive StatusPomboSerial : Type
   | andando
@@ -4429,8 +4421,8 @@ theorem comparaPomboNumerico_eq_passo (global k q p i : ℕ) (f : FormulaCrua) :
           · simp [comparaPomboNumericoPasso, comparaPomboNumerico, hq, hg, hC]
           · simp [comparaPomboNumericoPasso, hq, hg, hC]
 
-/-- Uma rodada serializada.  A casa usa o orçamento global como corte; se o
-corte satura, a rodada conclui `none`, sem afirmar equivalência com a recursão
+/-- Uma iteração serializada.  A casa usa o orçamento global como corte; se o
+corte satura, a iteração conclui `none`, sem afirmar equivalência com a recursão
 ideal nesse caso. -/
 def passoPomboSerial (s : EstadoPomboSerial) : EstadoPomboSerial :=
   match s.status with
@@ -4477,13 +4469,13 @@ theorem casaNumericaLimitada_valor {k global i : ℕ} {casa : List Bool}
   · simp at h
   · exact (Option.some.inj h).symm
 
-/-- Estados prontos são idempotentes pela rodada. -/
+/-- Estados prontos são idempotentes pela iteração. -/
 theorem passoPomboSerial_pronto (s : EstadoPomboSerial) (r : Option Bool)
     (hs : s.status = .pronto r) : passoPomboSerial s = s := by
   simp [passoPomboSerial, hs]
 
 /-- Correção direcional sem hipótese de orçamento: qualquer resposta booleana
-produzida pela rodada é a resposta da recursão original.  A saturação só pode
+produzida pela iteração é a resposta da recursão original.  A saturação só pode
 introduzir `none`, nunca trocar um veredito booleano. -/
 theorem passoPomboSerial_sound {s : EstadoPomboSerial} {b : Bool}
     (h : semanticaPomboSerial (passoPomboSerial s) = some b) :
@@ -4515,7 +4507,7 @@ theorem passoPomboSerial_sound {s : EstadoPomboSerial} {b : Bool}
                   · simpa [passoPomboSerial, semanticaPomboSerial, hs, hq, hr, hg, hc,
                       hC, comparaPomboNumericoPasso] using h
 
-/-- Sob `2^k≤global`, o corte da casa não satura e a rodada preserva
+/-- Sob `2^k≤global`, o corte da casa não satura e a iteração preserva
 exatamente a semântica, inclusive o resultado `none`. -/
 theorem passoPomboSerial_semantica_of_potencia_le (s : EstadoPomboSerial)
     (hpow : 2 ^ s.k ≤ s.global) :
@@ -4655,7 +4647,7 @@ theorem codificaPomboSerial_injective : Function.Injective codificaPomboSerial :
     rw [← decodificaPomboSerial_codifica a, ← decodificaPomboSerial_codifica b, h]
   exact Option.some.inj hab
 
-/-- Um aceite já produzido pela rodada inicial continua certificando a fórmula
+/-- Um aceite já produzido pela iteração inicial continua certificando a fórmula
 canônica; esgotamento `none` não é tratado como aceite. -/
 theorem passoPomboSerialInicial_sound {global k : ℕ} {f : FormulaCrua}
     (h : semanticaPomboSerial (passoPomboSerial (estadoPomboSerialInicial global k f)) =
@@ -4663,27 +4655,17 @@ theorem passoPomboSerialInicial_sound {global k : ℕ} {f : FormulaCrua}
   estadoPomboSerialInicial_sound (passoPomboSerial_sound h)
 
 /-!
-A composição física ainda ausente é: transportar a casa produzida por
-`casaNumericaLimitada_semTestemunha_computaEmTempoPolinomial` para a fita de
-`clausulaCrua`, apresentar esse bloco e a cabeça de `resto` ao comparador de
-cláusulas e reescrever o estado serializado para a próxima chamada.  Sem essa
-ponte e sem o combinador de realimentação, a função acima não é apresentada
-como TM2.
+`passoPomboSerial` é uma função sobre o estado serializado; a sua TM2 não é composta neste módulo.
+Mais abaixo saem do estado, cada um numa TM2, a cláusula esperada
+(`clausulaEsperadaTotal_computaEmTempoPolinomial`), a preparação da comparação
+(`preparaComparacaoPombo_computaEmTempoPolinomial`), o bit da comparação
+(`bitComparacaoPombo_computaEmTempoPolinomial`) e o desconto do orçamento
+(`descontaGlobalPombo_computaEmTempoPolinomial`); a TM2 da iteração inteira está em
+`TGLExt.OReconhecedorDoPomboNaFita`.  Do bloco
+`clausulaCrua`, a cláusula inteira tem produtor TM2 em tempo polinomial na mesma entrada
+(`montaClausulaPombo_computaEmTempoPolinomial`, mais abaixo), e a primeira cláusula de `resto` tem
+extrator TM2 (`separaCabecaFormula_computaEmTempoPolinomial`, mais abaixo) [REAL].
 -/
-
-#print axioms comparaPomboNumerico_eq_passo
-#print axioms semanticaPomboSerial_andando
-#print axioms casaNumericaLimitada_valor
-#print axioms passoPomboSerial_pronto
-#print axioms passoPomboSerial_sound
-#print axioms passoPomboSerial_semantica_of_potencia_le
-#print axioms passoPomboSerial_avanca
-#print axioms estadoPomboSerialInicial_sound
-#print axioms passoPomboSerialInicial_sound
-#print axioms decodificaContadorPombo_prefixo
-#print axioms decodificaStatusPombo_codifica
-#print axioms decodificaPomboSerial_codifica
-#print axioms codificaPomboSerial_injective
 
 end RodadaPomboSerial
 
@@ -4755,8 +4737,8 @@ inductive MontaLadoPomboLabel : Type
   | limpaEntrada | limpaIndice | fim | erro
   deriving DecidableEq, Fintype
 
-/-- Programa direto.  A saída nasce invertida por `pushOutput`; uma reversão
-verificada será composta no contrato público. -/
+/-- Programa TM2 direto do lado `p` de uma cláusula.  A saída nasce invertida por `pushOutput`; a
+reversão é composta em `montaLadoClausulaPombo_computaEmTempoPolinomial` [REAL]. -/
 def montaLadoPomboProgram : Program UnaryFrameSym Simbolo where
   Label := MontaLadoPomboLabel
   main := .cargaK
@@ -4987,7 +4969,8 @@ private theorem montaLado_finalK_eval (k : ℕ) (entrada : List UnaryFrameSym)
       rw [h2]
       simpa [replicate_cons_append] using ih (() :: c₁) (some .tick)
 
-/-- Custo do produto, incluindo a restauração final de `k`. -/
+/-- Número de passos de `montaLadoPomboProgram` de `.externo` ao fim da fase de produto, o iterado de
+`montaLado_produto_eval`: `2k + 2` para `p = 0` e `6k + 4` a mais por unidade de `p`. -/
 def produtoMontaLadoSteps : ℕ → ℕ → ℕ
   | 0, k => 2 * k + 2
   | p + 1, k => 6 * k + 4 + produtoMontaLadoSteps p k
@@ -5213,8 +5196,9 @@ def montaLadoPomboSteps (e : EntradaClausulaPombo) : ℕ :=
     emissaoMontaLadoSteps (e.p * e.k) e.k e.casa +
     limpezaMontaLadoSteps (codificaCasaPombo (e.casa.drop e.k)) (e.p * e.k + e.k)
 
-/-- Execução operacional completa do produtor reverso, com todos os recursos
-limpos na parada. -/
+/-- Execução completa de `montaLadoPomboProgram`, da configuração inicial com
+`codificaEntradaClausulaPombo e` até `haltCfg` (todas as pilhas, exceto a saída, vazias), em exatamente
+`montaLadoPomboSteps e` passos, com saída `(codificaLadoClausulaPombo e.k e.p e.casa).reverse` [REAL]. -/
 def montaLadoPombo_run (e : EntradaClausulaPombo) :
     EvalsToInTime (step montaLadoPomboProgram)
       (initialCfg montaLadoPomboProgram (codificaEntradaClausulaPombo e))
@@ -5311,7 +5295,8 @@ theorem entradaClausulaPombo_campos_le (e : EntradaClausulaPombo) :
   simp [codificaEntradaClausulaPombo, List.map_map, Function.comp_def]
   omega
 
-/-- Cota cúbica uniforme para carga, multiplicação, emissão e limpeza. -/
+/-- `montaLadoPomboSteps e ≤ 64·(|codificaEntradaClausulaPombo e| + 1)³`: cota cúbica no comprimento
+da entrada, somando carga, produto, emissão e limpeza [REAL]. -/
 theorem montaLadoPomboSteps_le (e : EntradaClausulaPombo) :
     montaLadoPomboSteps e ≤ 64 * ((codificaEntradaClausulaPombo e).length + 1) ^ 3 := by
   let N := (codificaEntradaClausulaPombo e).length
@@ -5347,7 +5332,8 @@ theorem montaLadoPomboSteps_le (e : EntradaClausulaPombo) :
     64 * (N + 1) ^ 3
   nlinarith
 
-/-- Contrato polinomial da máquina direta, ainda com a saída reversa. -/
+/-- `Turing.TM2ComputableInPolyTime` da máquina compilada de `montaLadoPomboProgram`, com relógio
+`64(X+1)³` e saída `(codificaLadoClausulaPombo e.k e.p e.casa).reverse` [REAL]. -/
 noncomputable def montaLadoPomboReverso_computaEmTempoPolinomial :
     Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
       (fun e : EntradaClausulaPombo => (codificaLadoClausulaPombo e.k e.p e.casa).reverse) := by
@@ -5373,7 +5359,9 @@ noncomputable def montaLadoPomboReverso_computaEmTempoPolinomial :
   simpa [tempo, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_pow,
     Polynomial.eval_ofNat, Polynomial.eval_X] using montaLadoPomboSteps_le e
 
-/-- Produtor polinomial do lado `p`, na ordem exigida por `List.range`. -/
+/-- `Turing.TM2ComputableInPolyTime` de `e ↦ codificaLadoClausulaPombo e.k e.p e.casa`: o lado `p` de
+uma cláusula na ordem direta exigida por `List.range`, por composição (`comp_scratch`) do produtor
+reverso com a reversão; a máquina composta é obtida por `Classical.choice` [REAL]. -/
 noncomputable def montaLadoClausulaPombo_computaEmTempoPolinomial :
     Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
       (fun e : EntradaClausulaPombo => codificaLadoClausulaPombo e.k e.p e.casa) := by
@@ -5391,21 +5379,17 @@ noncomputable def montaLadoClausulaPombo_computaEmTempoPolinomial :
   have h := M.outputsFun e
   simpa [Function.comp_def] using h
 
-#print axioms montaLadoPombo_run
-#print axioms montaLadoPomboSteps_le
-#print axioms montaLadoPomboReverso_computaEmTempoPolinomial
-#print axioms montaLadoClausulaPombo_computaEmTempoPolinomial
-
 end MontagemClausulaPombo
 
 section LadoQClausulaPombo
 
-/-- Adaptação pura usada para reutilizar o produtor do lado `p` no lado `q`. -/
+/-- A entrada com `p` trocado por `q`: o produtor do lado `p`, aplicado a ela, dá o lado `q`. -/
 def entradaClausulaLadoQ (e : EntradaClausulaPombo) : EntradaClausulaPombo :=
   { e with p := e.q }
 
-/-- Lado `q` com a mesma TM2 do lado `p`; nenhum programa ou prova operacional
- é duplicado. -/
+/-- `Turing.TM2ComputableInPolyTime` de `e ↦ codificaLadoClausulaPombo e.k e.q e.casa`, lida na
+codificação da entrada adaptada `entradaClausulaLadoQ e`: a máquina, os alfabetos e o relógio são os
+de `montaLadoClausulaPombo_computaEmTempoPolinomial` [REAL]. -/
 noncomputable def montaLadoClausulaPomboQ_computaEmTempoPolinomial :
     Turing.TM2ComputableInPolyTime
       (fun e : EntradaClausulaPombo => codificaEntradaClausulaPombo (entradaClausulaLadoQ e))
@@ -5421,7 +5405,8 @@ noncomputable def montaLadoClausulaPomboQ_computaEmTempoPolinomial :
   have h := M.outputsFun (entradaClausulaLadoQ e)
   simpa [entradaClausulaLadoQ] using h
 
-/-- A justaposição dos dois lados e de `fimC` é exatamente a cláusula crua. -/
+/-- A codificação do lado `p`, seguida da do lado `q` e de `fimC`, é a codificação da cláusula crua
+`clausulaCrua e.k e.p e.q e.casa` [REAL]. -/
 theorem codificaLadosClausulaPombo (e : EntradaClausulaPombo) :
     codificaLadoClausulaPombo e.k e.p e.casa ++
         codificaLadoClausulaPombo e.k e.q e.casa ++ [Simbolo.fimC] =
@@ -5430,14 +5415,11 @@ theorem codificaLadosClausulaPombo (e : EntradaClausulaPombo) :
     codificaClausula, List.flatMap_append, List.append_assoc]
 
 /-!
-A composição que falta para `montaClausulaPombo_computaEmTempoPolinomial` deve
-alimentar a mesma entrada original aos contratos de `p` e de `q`; o contrato de
-`q` acima usa a entrada adaptada `entradaClausulaLadoQ`.  Não declaramos uma TM2
-da cláusula completa sem essa ponte.
+Uma TM2 da cláusula inteira pede a composição que dá a mesma entrada original aos
+contratos de `p` e de `q`; o contrato de `q` acima lê a entrada adaptada
+`entradaClausulaLadoQ e`, e a composição está mais abaixo
+(`montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial`, `montaClausulaPombo_computaEmTempoPolinomial`) [REAL].
 -/
-
-#print axioms montaLadoClausulaPomboQ_computaEmTempoPolinomial
-#print axioms codificaLadosClausulaPombo
 
 end LadoQClausulaPombo
 
@@ -5648,7 +5630,7 @@ private theorem ponteClausula_lift_iterations :
           rw [hsource] at h
           exact ih c b h hb
 
-/-- O carregador existente continua correto dentro do programa one-shot. -/
+/-- O carregador é correto dentro do programa one-shot. -/
 def ponteClausula_loader_run (k p q : ℕ) (tail : List UnaryFrameSym) :
     EvalsToInTime (step ponteClausulaProgram)
       (ponteClausulaLiftCfg (unaryTripleLoaderCfgFor .load₁ none
@@ -5937,7 +5919,7 @@ theorem ponteClausulaSteps_le (e : EntradaClausulaPombo) :
     (codificaEntradaClausulaPombo e).length by omega)
   nlinarith
 
-/-- Contrato da ponte com saída ainda reversa e relógio `24(X+1)`. -/
+/-- Contrato da ponte com a saída reversa e relógio `24(X+1)`. -/
 noncomputable def ponteClausulaReverso_computaEmTempoPolinomial :
     Turing.TM2ComputableInPolyTime codificaEntradaClausulaPombo id
       (fun e : EntradaClausulaPombo =>
@@ -6006,12 +5988,6 @@ noncomputable def montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial :
       outputsFun := fun e => by
         have h := M.outputsFun e
         simpa [Function.comp_def, entradaClausulaLadoQ] using h }
-
-#print axioms ponteClausula_run
-#print axioms ponteClausulaSteps_le
-#print axioms ponteClausulaReverso_computaEmTempoPolinomial
-#print axioms adaptaEntradaClausulaLadoQ_computaEmTempoPolinomial
-#print axioms montaLadoClausulaPomboQOriginal_computaEmTempoPolinomial
 
 end PonteSameInputClausula
 
@@ -6149,11 +6125,6 @@ noncomputable def montaClausulaPombo_computaEmTempoPolinomial :
   rw [codificaLadosClausulaPombo] at h
   exact h
 
-#print axioms simboloClausulaDePar_par
-#print axioms fimCClausula_run
-#print axioms fimCClausula_computaEmTempoPolinomial
-#print axioms montaClausulaPombo_computaEmTempoPolinomial
-
 end ConcatenacaoClausulaPombo
 
 section CabecaFormulaFita
@@ -6166,8 +6137,8 @@ def separaCabecaFormula : FormulaCrua → Option (List (ℕ × Bool) × FormulaC
   | [] => none
   | C :: resto => some (C, resto)
 
-/-- Codec finito e não ambíguo da resposta; os dois `none` separam e encerram
-os blocos da cabeça e da cauda. -/
+/-- Codec finito da resposta; os dois `none` separam e encerram os blocos da cabeça
+e da cauda. -/
 def codificaSeparacaoCabeca : Option (List (ℕ × Bool) × FormulaCrua) → List (Option Simbolo)
   | none => [none]
   | some (C, resto) =>
@@ -6184,8 +6155,8 @@ inductive CabecaFormulaLabel : Type
   | fim | invalido
   deriving DecidableEq, Fintype
 
-/-- Programa direto; a saída nasce na ordem reversa e será invertida pelo
-combinador de reversão já verificado. -/
+/-- Programa direto; a saída nasce na ordem reversa, e a reversão verificada é composta em
+`separaCabecaFormula_computaEmTempoPolinomial`. -/
 def cabecaFormulaProgram : Program Simbolo (Option Simbolo) where
   Label := CabecaFormulaLabel
   main := .cabeca
@@ -6355,7 +6326,7 @@ private theorem codificaSoFormula_cons (C : List (ℕ × Bool)) (resto : Formula
     codificaSoFormula (C :: resto) = codificaClausula C ++ codificaSoFormula resto := by
   simp [codificaSoFormula, codificaEntrada, codificaFormula, codificaBits, List.append_assoc]
 
-/-- Número exato de passos da máquina direta, cuja saída ainda está reversa. -/
+/-- Número exato de passos da máquina direta, cuja saída nasce reversa. -/
 def separaCabecaFormulaSteps : FormulaCrua → ℕ
   | [] => (codificaSoFormula []).length + 3
   | C :: resto =>
@@ -6494,11 +6465,6 @@ noncomputable def separaCabecaFormula_computaEmTempoPolinomial :
   have h := M.outputsFun f
   simpa [Function.comp_def] using h
 
-#print axioms separaCabecaFormula_run
-#print axioms separaCabecaFormulaSteps_le
-#print axioms separaCabecaFormulaReverso_computaEmTempoPolinomial
-#print axioms separaCabecaFormula_computaEmTempoPolinomial
-
 end CabecaFormulaFita
 
 section PreparacaoComparacaoPombo
@@ -6527,8 +6493,8 @@ def codificaPreparacaoComparacao :
   | some (atual, esperada) =>
       atual.map some ++ [none] ++ esperada.map some ++ [none]
 
-/-- Palavra de saída pretendida para uma futura TM2 cuja entrada seja
-`codificaPomboSerial`; esta definição, isoladamente, não é uma máquina. -/
+/-- Palavra de saída da preparação da comparação, para a entrada `codificaPomboSerial`; a TM2
+que a produz é `preparaComparacaoPombo_computaEmTempoPolinomial`. -/
 def saidaPreparacaoComparacaoPombo (s : EstadoPomboSerial) : List (Option Simbolo) :=
   codificaPreparacaoComparacao (preparaComparacaoPombo s)
 
@@ -6584,8 +6550,9 @@ theorem codificaPreparacaoComparacao_injective :
       ← decodificaPreparacaoComparacao_codifica b, h]
   exact Option.some.inj hab
 
-/-- Sob orçamento suficiente, a preparação fornece exatamente a cabeça real e a
-cláusula ideal determinada pelos campos da rodada. -/
+/-- Com o estado andando, a fórmula restante `C :: rest` e orçamento suficiente
+(`2 ^ s.k ≤ s.global`), a preparação devolve a codificação de `C` e a da cláusula da casa ideal
+`casaNumerica s.k s.i`, determinada pelos campos da iteração. -/
 theorem preparaComparacaoPombo_andando (s : EstadoPomboSerial)
     (C : List (ℕ × Bool)) (rest : FormulaCrua)
     (hs : s.status = .andando) (hr : s.resto = C :: rest)
@@ -6595,8 +6562,9 @@ theorem preparaComparacaoPombo_andando (s : EstadoPomboSerial)
   simp [preparaComparacaoPombo, hs, hr, separaCabecaFormula,
     casaNumericaLimitada_some hpow]
 
-/-- Forma literal da palavra de saída no caso apto, pronta para um futuro contrato
-`TM2ComputableInPolyTime codificaPomboSerial id saidaPreparacaoComparacaoPombo`. -/
+/-- Forma literal da palavra de saída no caso apto; o contrato
+`TM2ComputableInPolyTime codificaPomboSerial id saidaPreparacaoComparacaoPombo` é habitado por
+`preparaComparacaoPombo_computaEmTempoPolinomial`. -/
 theorem saidaPreparacaoComparacaoPombo_andando (s : EstadoPomboSerial)
     (C : List (ℕ × Bool)) (rest : FormulaCrua)
     (hs : s.status = .andando) (hr : s.resto = C :: rest)
@@ -6653,12 +6621,3752 @@ theorem preparaComparacaoPombo_sound {s : EstadoPomboSerial}
                 simpa [preparaComparacaoPombo, hs, hr, separaCabecaFormula, hc] using h
               exact hp.symm
 
-#print axioms decodificaPreparacaoComparacao_codifica
-#print axioms codificaPreparacaoComparacao_injective
-#print axioms preparaComparacaoPombo_andando
-#print axioms saidaPreparacaoComparacaoPombo_andando
-#print axioms preparaComparacaoPombo_sound
-
 end PreparacaoComparacaoPombo
+
+section ProjecaoEstadoPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Os cinco campos numéricos na ordem material do estado serializado. -/
+def contadoresPomboSerial (s : EstadoPomboSerial) : List ℕ :=
+  [s.global, s.k, s.q, s.p, s.i]
+
+/-- Valor de um contador; a restrição `Fin 5` torna o default inalcançável. -/
+def contadorPombo (campo : Fin 5) (s : EstadoPomboSerial) : ℕ :=
+  (contadoresPomboSerial s)[campo.val]?.getD 0
+
+/-- Projeção funcional de um contador, sem o seu separador. -/
+def projetaContadorPombo (campo : Fin 5) (s : EstadoPomboSerial) : List Simbolo :=
+  List.replicate (contadorPombo campo s) Simbolo.tick
+
+/-- Posição de controle: os cinco contadores e uma posição adicional para que o
+sucessor de `Fin 5` nunca precise dar a volta. -/
+inductive ProjetaContadorLabel : Type
+  | le (atual : Fin 6)
+  | emiteTick
+  | drena
+  | fim
+  | invalido
+  deriving DecidableEq, Fintype
+
+/-- O alvo de cinco campos embutido nas seis posições de controle. -/
+def projetaContadorAlvo (alvo : Fin 5) : Fin 6 := Fin.castAdd 1 alvo
+
+/-- Programa genérico dos cinco contadores: pula prefixos, copia somente os ticks
+do alvo, drena fórmula/status e todo sufixo restante e então para. -/
+def projetaContadorProgram (alvo : Fin 5) : Program Simbolo Simbolo where
+  Label := ProjetaContadorLabel
+  main := .le 0
+  op
+    | .le atual => .popInput .invalido fun
+        | .tick => if atual = projetaContadorAlvo alvo then .emiteTick else .le atual
+        | .sep => if atual = projetaContadorAlvo alvo then .drena else .le (atual + 1)
+        | _ => .invalido
+    | .emiteTick => .pushOutput .tick (.le (projetaContadorAlvo alvo))
+    | .drena => .popInput .fim (fun _ => .drena)
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração sem recursos auxiliares além do buffer de leitura. -/
+def projetaContadorCfg (alvo : Fin 5) (rotulo : ProjetaContadorLabel)
+    (entrada saida : List Simbolo) (buffer : Option Simbolo := none) :
+    BuilderCfg (projetaContadorProgram alvo) :=
+  { initialCfg (projetaContadorProgram alvo) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem projetaContador_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Um contador anterior ao alvo é consumido por inteiro, inclusive o separador. -/
+private theorem projetaContador_pula_eval (alvo : Fin 5) (atual : Fin 6)
+    (h : atual ≠ projetaContadorAlvo alvo) (n : ℕ) (rest saida : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaContadorProgram alvo)))^[n + 1]
+      (some (projetaContadorCfg alvo (.le atual)
+        (codificaContadorPombo n ++ rest) saida buffer)) =
+      some (projetaContadorCfg alvo (.le (atual + 1)) rest saida (some Simbolo.sep)) := by
+  induction n generalizing buffer with
+  | zero =>
+      simp [codificaContadorPombo, projetaContadorCfg, projetaContadorProgram,
+        initialCfg, step, stepOp, flip, h]
+  | succ n ih =>
+      have h1 : (flip Option.bind (step (projetaContadorProgram alvo)))^[1]
+          (some (projetaContadorCfg alvo (.le atual)
+            (codificaContadorPombo (n + 1) ++ rest) saida buffer)) =
+          some (projetaContadorCfg alvo (.le atual)
+            (codificaContadorPombo n ++ rest) saida (some Simbolo.tick)) := by
+        simp [codificaContadorPombo, List.replicate_succ, List.append_assoc,
+          projetaContadorCfg, projetaContadorProgram, initialCfg, step, stepOp, flip, h]
+      have hcomp := projetaContador_compor
+        (flip Option.bind (step (projetaContadorProgram alvo))) h1 (ih (some Simbolo.tick))
+      simpa [Nat.add_assoc] using hcomp
+
+/-- O contador alvo é copiado sem o separador; a saída nasce reversa. -/
+private theorem projetaContador_copia_eval (alvo : Fin 5) (n : ℕ)
+    (rest saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaContadorProgram alvo)))^[2 * n + 1]
+      (some (projetaContadorCfg alvo (.le (projetaContadorAlvo alvo))
+        (codificaContadorPombo n ++ rest) saida buffer)) =
+      some (projetaContadorCfg alvo .drena rest
+        ((List.replicate n Simbolo.tick).reverse ++ saida) (some Simbolo.sep)) := by
+  induction n generalizing saida buffer with
+  | zero =>
+      simp [codificaContadorPombo, projetaContadorCfg, projetaContadorProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      rw [show 2 * (n + 1) + 1 = (2 * n + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step (projetaContadorProgram alvo)))^[2]
+          (some (projetaContadorCfg alvo (.le (projetaContadorAlvo alvo))
+            (codificaContadorPombo (n + 1) ++ rest) saida buffer)) =
+          some (projetaContadorCfg alvo (.le (projetaContadorAlvo alvo))
+            (codificaContadorPombo n ++ rest) (Simbolo.tick :: saida) (some Simbolo.tick)) := by
+        simp [Function.iterate_succ_apply, codificaContadorPombo, List.replicate_succ,
+          List.append_assoc, projetaContadorCfg, projetaContadorProgram,
+          initialCfg, step, stepOp, flip]
+      have h := projetaContador_compor
+        (flip Option.bind (step (projetaContadorProgram alvo))) h2
+        (ih (Simbolo.tick :: saida) (some Simbolo.tick))
+      simpa [List.replicate_succ, List.reverse_cons, List.append_assoc] using h
+
+/-- O sufixo é totalmente drenado e o buffer termina limpo. -/
+private theorem projetaContador_drena_eval (alvo : Fin 5)
+    (rest saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaContadorProgram alvo)))^[rest.length + 1]
+      (some (projetaContadorCfg alvo .drena rest saida buffer)) =
+      some (projetaContadorCfg alvo .fim [] saida none) := by
+  induction rest generalizing buffer with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, show rest.length + 1 + 1 = (rest.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step (projetaContadorProgram alvo)))^[1]
+          (some (projetaContadorCfg alvo .drena (a :: rest) saida buffer)) =
+          some (projetaContadorCfg alvo .drena rest saida (some a)) := by
+        rfl
+      exact projetaContador_compor
+        (flip Option.bind (step (projetaContadorProgram alvo))) h1 (ih (some a))
+
+/-- Da primeira leitura do contador alvo até `halt`, com saída já igual à projeção. -/
+private theorem projetaContador_selecionado_eval (alvo : Fin 5) (n : ℕ)
+    (rest : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaContadorProgram alvo)))^[2 * n + rest.length + 3]
+      (some (projetaContadorCfg alvo (.le (projetaContadorAlvo alvo))
+        (codificaContadorPombo n ++ rest) [] buffer)) =
+      some (haltCfg (projetaContadorProgram alvo) (List.replicate n Simbolo.tick)) := by
+  have hC := projetaContador_copia_eval alvo n rest [] buffer
+  simp only [List.append_nil] at hC
+  have hD := projetaContador_drena_eval alvo rest
+    ((List.replicate n Simbolo.tick).reverse) (some Simbolo.sep)
+  have hZ : (flip Option.bind (step (projetaContadorProgram alvo)))^[1]
+      (some (projetaContadorCfg alvo .fim []
+        ((List.replicate n Simbolo.tick).reverse) none)) =
+      some (haltCfg (projetaContadorProgram alvo)
+        ((List.replicate n Simbolo.tick).reverse)) := by
+    rfl
+  have h := projetaContador_compor (flip Option.bind (step (projetaContadorProgram alvo)))
+    (projetaContador_compor (flip Option.bind (step (projetaContadorProgram alvo))) hC hD) hZ
+  have hclock : 1 + (rest.length + 1 + (2 * n + 1)) = 2 * n + rest.length + 3 := by omega
+  rw [hclock] at h
+  simpa [List.reverse_replicate] using h
+
+/-- Relógio exato: uma leitura por célula da fita, uma emissão adicional por tick
+selecionado e dois passos de drenagem final e parada. -/
+def projetaContadorPomboSteps (campo : Fin 5) (s : EstadoPomboSerial) : ℕ :=
+  (codificaPomboSerial s).length + contadorPombo campo s + 2
+
+/-- Existência operacional da família finita; a análise de `Fin 5` ocorre em `Prop`. -/
+theorem projetaContadorPombo_run_nonempty (campo : Fin 5) (s : EstadoPomboSerial) :
+    Nonempty (EvalsToInTime (step (projetaContadorProgram campo))
+      (initialCfg (projetaContadorProgram campo) (codificaPomboSerial s))
+      (some (haltCfg (projetaContadorProgram campo) (projetaContadorPombo campo s)))
+      (projetaContadorPomboSteps campo s)) := by
+  have hstart : initialCfg (projetaContadorProgram campo) (codificaPomboSerial s) =
+      projetaContadorCfg campo (.le 0) (codificaPomboSerial s) [] none := rfl
+  rw [hstart]
+  fin_cases campo
+  · let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    have h := projetaContador_selecionado_eval (0 : Fin 5) s.global R0 none
+    simp only [show projetaContadorAlvo (0 : Fin 5) = (0 : Fin 6) by decide] at h
+    have hclock : 2 * s.global + R0.length + 3 = projetaContadorPomboSteps (0 : Fin 5) s := by
+      simp [R0, projetaContadorPomboSteps, contadorPombo, contadoresPomboSerial,
+        codificaPomboSerial, codificaContadorPombo, List.length_append]
+      omega
+    rw [hclock] at h
+    refine ⟨?_⟩
+    refine ⟨⟨projetaContadorPomboSteps (0 : Fin 5) s, ?_⟩, le_rfl⟩
+    simpa [R0, codificaPomboSerial, List.append_assoc, projetaContadorPombo,
+      contadorPombo, contadoresPomboSerial] using h
+  · let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    have hP0 := projetaContador_pula_eval (1 : Fin 5) (0 : Fin 6) (by decide)
+      s.global R0 [] none
+    have hS := projetaContador_selecionado_eval (1 : Fin 5) s.k R1 (some Simbolo.sep)
+    simp only [show (0 : Fin 6) + 1 = 1 by decide,
+      show projetaContadorAlvo (1 : Fin 5) = (1 : Fin 6) by decide] at hP0 hS
+    have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by
+      simp [R0, R1, List.append_assoc]
+    rw [hR0] at hP0
+    have h := projetaContador_compor (flip Option.bind (step (projetaContadorProgram 1))) hP0 hS
+    have hclock : 2 * s.k + R1.length + 3 + (s.global + 1) =
+        projetaContadorPomboSteps (1 : Fin 5) s := by
+      simp [R1, projetaContadorPomboSteps, contadorPombo, contadoresPomboSerial,
+        codificaPomboSerial, codificaContadorPombo, List.length_append]
+      omega
+    rw [hclock] at h
+    refine ⟨?_⟩
+    refine ⟨⟨projetaContadorPomboSteps (1 : Fin 5) s, ?_⟩, le_rfl⟩
+    simpa [R0, R1, codificaPomboSerial, List.append_assoc, projetaContadorPombo,
+      contadorPombo, contadoresPomboSerial] using h
+  · let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R2 := codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    have hP0 := projetaContador_pula_eval (2 : Fin 5) (0 : Fin 6) (by decide)
+      s.global R0 [] none
+    have hP1 := projetaContador_pula_eval (2 : Fin 5) (1 : Fin 6) (by decide)
+      s.k R1 [] (some Simbolo.sep)
+    have hS := projetaContador_selecionado_eval (2 : Fin 5) s.q R2 (some Simbolo.sep)
+    simp only [show (0 : Fin 6) + 1 = 1 by decide, show (1 : Fin 6) + 1 = 2 by decide,
+      show projetaContadorAlvo (2 : Fin 5) = (2 : Fin 6) by decide] at hP0 hP1 hS
+    have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by
+      simp [R0, R1, List.append_assoc]
+    have hR1 : R1 = codificaContadorPombo s.q ++ R2 := by
+      simp [R1, R2, List.append_assoc]
+    simp only [hR0, hR1] at hP0 hP1
+    have h := projetaContador_compor (flip Option.bind (step (projetaContadorProgram 2)))
+      (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 2))) hP0 hP1) hS
+    have hclock : 2 * s.q + R2.length + 3 + (s.k + 1 + (s.global + 1)) =
+        projetaContadorPomboSteps (2 : Fin 5) s := by
+      simp [R2, projetaContadorPomboSteps, contadorPombo, contadoresPomboSerial,
+        codificaPomboSerial, codificaContadorPombo, List.length_append]
+      omega
+    rw [hclock] at h
+    refine ⟨?_⟩
+    refine ⟨⟨projetaContadorPomboSteps (2 : Fin 5) s, ?_⟩, le_rfl⟩
+    simpa [R0, R1, R2, codificaPomboSerial, List.append_assoc, projetaContadorPombo,
+      contadorPombo, contadoresPomboSerial] using h
+  · let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R2 := codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R3 := codificaContadorPombo s.i ++ codificaSoFormula s.resto ++
+      codificaStatusPombo s.status
+    have hP0 := projetaContador_pula_eval (3 : Fin 5) (0 : Fin 6) (by decide)
+      s.global R0 [] none
+    have hP1 := projetaContador_pula_eval (3 : Fin 5) (1 : Fin 6) (by decide)
+      s.k R1 [] (some Simbolo.sep)
+    have hP2 := projetaContador_pula_eval (3 : Fin 5) (2 : Fin 6) (by decide)
+      s.q R2 [] (some Simbolo.sep)
+    have hS := projetaContador_selecionado_eval (3 : Fin 5) s.p R3 (some Simbolo.sep)
+    simp only [show (0 : Fin 6) + 1 = 1 by decide, show (1 : Fin 6) + 1 = 2 by decide,
+      show (2 : Fin 6) + 1 = 3 by decide,
+      show projetaContadorAlvo (3 : Fin 5) = (3 : Fin 6) by decide] at hP0 hP1 hP2 hS
+    have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by
+      simp [R0, R1, List.append_assoc]
+    have hR1 : R1 = codificaContadorPombo s.q ++ R2 := by
+      simp [R1, R2, List.append_assoc]
+    have hR2 : R2 = codificaContadorPombo s.p ++ R3 := by
+      simp [R2, R3, List.append_assoc]
+    simp only [hR0, hR1, hR2] at hP0 hP1 hP2
+    have h := projetaContador_compor (flip Option.bind (step (projetaContadorProgram 3)))
+      (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 3)))
+        (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 3))) hP0 hP1) hP2) hS
+    have hclock : 2 * s.p + R3.length + 3 + (s.q + 1 + (s.k + 1 + (s.global + 1))) =
+        projetaContadorPomboSteps (3 : Fin 5) s := by
+      simp [R3, projetaContadorPomboSteps, contadorPombo, contadoresPomboSerial,
+        codificaPomboSerial, codificaContadorPombo, List.length_append]
+      omega
+    rw [hclock] at h
+    refine ⟨?_⟩
+    refine ⟨⟨projetaContadorPomboSteps (3 : Fin 5) s, ?_⟩, le_rfl⟩
+    simpa [R0, R1, R2, R3, codificaPomboSerial, List.append_assoc, projetaContadorPombo,
+      contadorPombo, contadoresPomboSerial] using h
+  · let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R2 := codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R3 := codificaContadorPombo s.i ++ codificaSoFormula s.resto ++
+      codificaStatusPombo s.status
+    let R4 := codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    have hP0 := projetaContador_pula_eval (4 : Fin 5) (0 : Fin 6) (by decide)
+      s.global R0 [] none
+    have hP1 := projetaContador_pula_eval (4 : Fin 5) (1 : Fin 6) (by decide)
+      s.k R1 [] (some Simbolo.sep)
+    have hP2 := projetaContador_pula_eval (4 : Fin 5) (2 : Fin 6) (by decide)
+      s.q R2 [] (some Simbolo.sep)
+    have hP3 := projetaContador_pula_eval (4 : Fin 5) (3 : Fin 6) (by decide)
+      s.p R3 [] (some Simbolo.sep)
+    have hS := projetaContador_selecionado_eval (4 : Fin 5) s.i R4 (some Simbolo.sep)
+    simp only [show (0 : Fin 6) + 1 = 1 by decide, show (1 : Fin 6) + 1 = 2 by decide,
+      show (2 : Fin 6) + 1 = 3 by decide, show (3 : Fin 6) + 1 = 4 by decide,
+      show projetaContadorAlvo (4 : Fin 5) = (4 : Fin 6) by decide] at hP0 hP1 hP2 hP3 hS
+    have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by
+      simp [R0, R1, List.append_assoc]
+    have hR1 : R1 = codificaContadorPombo s.q ++ R2 := by
+      simp [R1, R2, List.append_assoc]
+    have hR2 : R2 = codificaContadorPombo s.p ++ R3 := by
+      simp [R2, R3, List.append_assoc]
+    have hR3 : R3 = codificaContadorPombo s.i ++ R4 := by
+      simp [R3, R4, List.append_assoc]
+    simp only [hR0, hR1, hR2, hR3] at hP0 hP1 hP2 hP3
+    have h := projetaContador_compor (flip Option.bind (step (projetaContadorProgram 4)))
+      (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 4)))
+        (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 4)))
+          (projetaContador_compor (flip Option.bind (step (projetaContadorProgram 4))) hP0 hP1)
+          hP2) hP3) hS
+    have hclock : 2 * s.i + R4.length + 3 +
+        (s.p + 1 + (s.q + 1 + (s.k + 1 + (s.global + 1)))) =
+        projetaContadorPomboSteps (4 : Fin 5) s := by
+      simp [R4, projetaContadorPomboSteps, contadorPombo, contadoresPomboSerial,
+        codificaPomboSerial, codificaContadorPombo, List.length_append]
+      omega
+    rw [hclock] at h
+    refine ⟨?_⟩
+    refine ⟨⟨projetaContadorPomboSteps (4 : Fin 5) s, ?_⟩, le_rfl⟩
+    simpa [R0, R1, R2, R3, R4, codificaPomboSerial, List.append_assoc, projetaContadorPombo,
+      contadorPombo, contadoresPomboSerial] using h
+
+/-- Execução operacional concreta extraída da análise finita acima. -/
+noncomputable def projetaContadorPombo_run (campo : Fin 5) (s : EstadoPomboSerial) :
+    EvalsToInTime (step (projetaContadorProgram campo))
+      (initialCfg (projetaContadorProgram campo) (codificaPomboSerial s))
+      (some (haltCfg (projetaContadorProgram campo) (projetaContadorPombo campo s)))
+      (projetaContadorPomboSteps campo s) :=
+  Classical.choice (projetaContadorPombo_run_nonempty campo s)
+
+/-- O valor escolhido nunca excede o tamanho do estado que contém seus ticks. -/
+theorem contadorPombo_le_codifica (campo : Fin 5) (s : EstadoPomboSerial) :
+    contadorPombo campo s ≤ (codificaPomboSerial s).length := by
+  fin_cases campo <;>
+    simp [contadorPombo, contadoresPomboSerial, codificaPomboSerial,
+      codificaContadorPombo, List.length_append] <;> omega
+
+/-- Cota linear uniforme para a execução exata `N+n+2`. -/
+theorem projetaContadorPomboSteps_le (campo : Fin 5) (s : EstadoPomboSerial) :
+    projetaContadorPomboSteps campo s ≤ 2 * (codificaPomboSerial s).length + 2 := by
+  have h := contadorPombo_le_codifica campo s
+  unfold projetaContadorPomboSteps
+  omega
+
+/-- Família de cinco projeções TM2 reais, com entrada serializada e saída `id`. -/
+noncomputable def projetaContadorPombo_computaEmTempoPolinomial (campo : Fin 5) :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id (projetaContadorPombo campo) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 2
+  refine
+    { tm := compile (projetaContadorProgram campo)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime (projetaContadorProgram campo)
+    (projetaContadorPombo_run campo s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (projetaContadorProgram campo))
+      (codificaPomboSerial s) (some (projetaContadorPombo campo s))
+      (projetaContadorPomboSteps campo s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using projetaContadorPomboSteps_le campo s
+
+end ProjecaoEstadoPombo
+
+section ProjecaoFormulaStatusPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Projeções funcionais restantes, sem decodificar a fórmula. -/
+def projetaFormulaPombo (s : EstadoPomboSerial) : List Simbolo := codificaSoFormula s.resto
+
+def projetaStatusPombo (s : EstadoPomboSerial) : List Simbolo := codificaStatusPombo s.status
+
+/-- Controle da projeção da cauda: cinco contadores, fórmula ou status. -/
+inductive ProjetaCaudaLabel : Type
+  | pulaContador (atual : Fin 6)
+  | leFormula
+  | emiteFormula (s : Simbolo)
+  | drena
+  | pulaFormula
+  | leStatus
+  | emiteStatus (s : Simbolo)
+  | fim
+  | invalido
+  deriving DecidableEq, Fintype
+
+/-- Próxima fase após o separador de um contador; o quinto abre a cauda escolhida. -/
+def projetaCaudaSep (alvo : Fin 2) (atual : Fin 6) : ProjetaCaudaLabel :=
+  if atual = 4 then
+    if alvo = 0 then .leFormula else .pulaFormula
+  else
+    .pulaContador (atual + 1)
+
+/-- Programa direto das duas projeções; ambas as saídas nascem reversas. -/
+def projetaCaudaProgram (alvo : Fin 2) : Program Simbolo Simbolo where
+  Label := ProjetaCaudaLabel
+  main := .pulaContador 0
+  op
+    | .pulaContador atual => .popInput .invalido fun
+        | .tick => .pulaContador atual
+        | .sep => projetaCaudaSep alvo atual
+        | _ => .invalido
+    | .leFormula => .popInput .invalido (fun s => .emiteFormula s)
+    | .emiteFormula s => .pushOutput s (if s = .sep then .drena else .leFormula)
+    | .drena => .popInput .fim (fun _ => .drena)
+    | .pulaFormula => .popInput .invalido fun s => if s = .sep then .leStatus else .pulaFormula
+    | .leStatus => .popInput .fim (fun s => .emiteStatus s)
+    | .emiteStatus s => .pushOutput s .leStatus
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração da projeção da cauda, sem uso das pilhas de trabalho. -/
+def projetaCaudaCfg (alvo : Fin 2) (rotulo : ProjetaCaudaLabel)
+    (entrada saida : List Simbolo) (buffer : Option Simbolo := none) :
+    BuilderCfg (projetaCaudaProgram alvo) :=
+  { initialCfg (projetaCaudaProgram alvo) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem projetaCauda_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Um contador qualquer do prefixo é descartado em `n+1` passos. -/
+private theorem projetaCauda_pulaContador_eval (alvo : Fin 2) (atual : Fin 6)
+    (n : ℕ) (rest saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[n + 1]
+      (some (projetaCaudaCfg alvo (.pulaContador atual)
+        (codificaContadorPombo n ++ rest) saida buffer)) =
+      some (projetaCaudaCfg alvo (projetaCaudaSep alvo atual) rest saida
+        (some Simbolo.sep)) := by
+  induction n generalizing buffer with
+  | zero =>
+      simp [codificaContadorPombo, projetaCaudaCfg, projetaCaudaProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      have h1 : (flip Option.bind (step (projetaCaudaProgram alvo)))^[1]
+          (some (projetaCaudaCfg alvo (.pulaContador atual)
+            (codificaContadorPombo (n + 1) ++ rest) saida buffer)) =
+          some (projetaCaudaCfg alvo (.pulaContador atual)
+            (codificaContadorPombo n ++ rest) saida (some Simbolo.tick)) := by
+        simp [codificaContadorPombo, List.replicate_succ, List.append_assoc,
+          projetaCaudaCfg, projetaCaudaProgram, initialCfg, step, stepOp, flip]
+      have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        h1 (ih (some Simbolo.tick))
+      simpa [Nat.add_assoc] using h
+
+/-- O corpo de uma cláusula não contém o separador da fórmula/testemunha. -/
+private theorem codificaClausula_sem_sep (C : List (ℕ × Bool)) :
+    Simbolo.sep ∉ codificaClausula C := by
+  induction C with
+  | nil => simp [codificaClausula]
+  | cons p C ih =>
+      rcases p with ⟨i, b⟩
+      cases b <;> simp [codificaClausula, codificaLiteral] at ih ⊢
+
+/-- O corpo `codificaFormula f` não contém `sep`; com `codificaSoFormula_eq_corpo_sep`, o
+primeiro `sep` após os contadores é o fim de `codificaSoFormula`. -/
+private theorem codificaFormula_sem_sep (f : FormulaCrua) : Simbolo.sep ∉ codificaFormula f := by
+  induction f with
+  | nil => simp [codificaFormula]
+  | cons C f _ => simp [codificaFormula, codificaClausula_sem_sep]
+
+/-- A testemunha vazia deixa apenas o separador depois do corpo da fórmula. -/
+private theorem codificaSoFormula_eq_corpo_sep (f : FormulaCrua) :
+    codificaSoFormula f = codificaFormula f ++ [Simbolo.sep] := by
+  simp [codificaSoFormula, codificaEntrada, codificaBits]
+
+/-- Cópia da fórmula inclusive `sep`, seguida da fase que drena o status. -/
+private theorem projetaCauda_formula_eval (alvo : Fin 2) (xs status : List Simbolo)
+    (saida : List Simbolo) (buffer : Option Simbolo) (hs : Simbolo.sep ∉ xs) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[2 * xs.length + 2]
+      (some (projetaCaudaCfg alvo .leFormula (xs ++ .sep :: status) saida buffer)) =
+      some (projetaCaudaCfg alvo .drena status ((xs ++ [Simbolo.sep]).reverse ++ saida)
+        (some Simbolo.sep)) := by
+  induction xs generalizing saida buffer with
+  | nil => rfl
+  | cons a xs ih =>
+      have hs' : Simbolo.sep ∉ xs := by
+        intro h
+        apply hs
+        simp [h]
+      rw [List.length_cons, show 2 * (xs.length + 1) + 2 = (2 * xs.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step (projetaCaudaProgram alvo)))^[2]
+          (some (projetaCaudaCfg alvo .leFormula (a :: (xs ++ .sep :: status)) saida buffer)) =
+          some (projetaCaudaCfg alvo .leFormula (xs ++ .sep :: status)
+            (a :: saida) (some a)) := by
+        cases a <;> simp [Function.iterate_succ_apply, projetaCaudaCfg,
+          projetaCaudaProgram, initialCfg, step, stepOp, flip] at hs ⊢
+      have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        h2 (ih (a :: saida) (some a) hs')
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Drenagem genérica do status depois da projeção da fórmula. -/
+private theorem projetaCauda_drena_eval (alvo : Fin 2)
+    (rest saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[rest.length + 1]
+      (some (projetaCaudaCfg alvo .drena rest saida buffer)) =
+      some (projetaCaudaCfg alvo .fim [] saida none) := by
+  induction rest generalizing buffer with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, show rest.length + 1 + 1 = (rest.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step (projetaCaudaProgram alvo)))^[1]
+          (some (projetaCaudaCfg alvo .drena (a :: rest) saida buffer)) =
+          some (projetaCaudaCfg alvo .drena rest saida (some a)) := by
+        rfl
+      exact projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        h1 (ih (some a))
+
+/-- Descarte da fórmula até seu primeiro `sep`, sem copiar nenhum símbolo. -/
+private theorem projetaCauda_pulaFormula_eval (alvo : Fin 2) (xs status : List Simbolo)
+    (saida : List Simbolo) (buffer : Option Simbolo) (hs : Simbolo.sep ∉ xs) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[xs.length + 1]
+      (some (projetaCaudaCfg alvo .pulaFormula (xs ++ .sep :: status) saida buffer)) =
+      some (projetaCaudaCfg alvo .leStatus status saida (some Simbolo.sep)) := by
+  induction xs generalizing buffer with
+  | nil => rfl
+  | cons a xs ih =>
+      have hs' : Simbolo.sep ∉ xs := by
+        intro h
+        apply hs
+        simp [h]
+      rw [List.length_cons, show xs.length + 1 + 1 = (xs.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step (projetaCaudaProgram alvo)))^[1]
+          (some (projetaCaudaCfg alvo .pulaFormula (a :: (xs ++ .sep :: status)) saida buffer)) =
+          some (projetaCaudaCfg alvo .pulaFormula (xs ++ .sep :: status) saida (some a)) := by
+        cases a <;> simp [projetaCaudaCfg, projetaCaudaProgram,
+          initialCfg, step, stepOp, flip] at hs ⊢
+      exact projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        h1 (ih (some a) hs')
+
+/-- Cópia dos dois símbolos de status, em ordem reversa e com buffer final limpo. -/
+private theorem projetaCauda_status_eval (alvo : Fin 2)
+    (status saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[2 * status.length + 1]
+      (some (projetaCaudaCfg alvo .leStatus status saida buffer)) =
+      some (projetaCaudaCfg alvo .fim [] (status.reverse ++ saida) none) := by
+  induction status generalizing saida buffer with
+  | nil => rfl
+  | cons a status ih =>
+      rw [List.length_cons, show 2 * (status.length + 1) + 1 =
+        (2 * status.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step (projetaCaudaProgram alvo)))^[2]
+          (some (projetaCaudaCfg alvo .leStatus (a :: status) saida buffer)) =
+          some (projetaCaudaCfg alvo .leStatus status (a :: saida) (some a)) := by
+        rfl
+      have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Número total de células nos cinco contadores, separadores incluídos. -/
+def projetaCaudaPrefixoSteps (s : EstadoPomboSerial) : ℕ :=
+  s.global + s.k + s.q + s.p + s.i + 5
+
+/-- Prefixo comum: da configuração inicial ao início de fórmula/status. -/
+private theorem projetaCauda_aposContadores_eval (alvo : Fin 2) (s : EstadoPomboSerial) :
+    (flip Option.bind (step (projetaCaudaProgram alvo)))^[projetaCaudaPrefixoSteps s]
+      (some (initialCfg (projetaCaudaProgram alvo) (codificaPomboSerial s))) =
+      some (projetaCaudaCfg alvo (projetaCaudaSep alvo 4)
+        (codificaSoFormula s.resto ++ codificaStatusPombo s.status) [] (some Simbolo.sep)) := by
+  let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+    codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+    codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+    codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  let R2 := codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+    codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  let R3 := codificaContadorPombo s.i ++ codificaSoFormula s.resto ++
+    codificaStatusPombo s.status
+  let R4 := codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  have hP0 := projetaCauda_pulaContador_eval alvo (0 : Fin 6) s.global R0 [] none
+  have hP1 := projetaCauda_pulaContador_eval alvo (1 : Fin 6) s.k R1 [] (some Simbolo.sep)
+  have hP2 := projetaCauda_pulaContador_eval alvo (2 : Fin 6) s.q R2 [] (some Simbolo.sep)
+  have hP3 := projetaCauda_pulaContador_eval alvo (3 : Fin 6) s.p R3 [] (some Simbolo.sep)
+  have hP4 := projetaCauda_pulaContador_eval alvo (4 : Fin 6) s.i R4 [] (some Simbolo.sep)
+  simp only [projetaCaudaSep, show (0 : Fin 6) + 1 = 1 by decide,
+    show (1 : Fin 6) + 1 = 2 by decide, show (2 : Fin 6) + 1 = 3 by decide,
+    show (3 : Fin 6) + 1 = 4 by decide] at hP0 hP1 hP2 hP3 hP4
+  have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by simp [R0, R1, List.append_assoc]
+  have hR1 : R1 = codificaContadorPombo s.q ++ R2 := by simp [R1, R2, List.append_assoc]
+  have hR2 : R2 = codificaContadorPombo s.p ++ R3 := by simp [R2, R3, List.append_assoc]
+  have hR3 : R3 = codificaContadorPombo s.i ++ R4 := by simp [R3, R4, List.append_assoc]
+  simp only [hR0, hR1, hR2, hR3] at hP0 hP1 hP2 hP3
+  have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+    (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+      (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo)))
+        (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram alvo))) hP0 hP1)
+        hP2) hP3) hP4
+  have hclock : s.i + 1 + (s.p + 1 + (s.q + 1 + (s.k + 1 + (s.global + 1)))) =
+      projetaCaudaPrefixoSteps s := by
+    unfold projetaCaudaPrefixoSteps
+    omega
+  rw [hclock] at h
+  have hstart : initialCfg (projetaCaudaProgram alvo) (codificaPomboSerial s) =
+      projetaCaudaCfg alvo (.pulaContador 0) (codificaPomboSerial s) [] none := rfl
+  rw [hstart]
+  simpa [R0, R4, codificaPomboSerial, projetaCaudaSep, List.append_assoc] using h
+
+/-- Relógio exato da projeção direta da fórmula, com a saída reversa. -/
+def projetaFormulaPomboReversaSteps (s : EstadoPomboSerial) : ℕ :=
+  (codificaPomboSerial s).length + (codificaSoFormula s.resto).length + 2
+
+/-- Execução completa da fórmula, sem decodificação ou reconstrução. -/
+def projetaFormulaPomboReversa_run (s : EstadoPomboSerial) :
+    EvalsToInTime (step (projetaCaudaProgram 0))
+      (initialCfg (projetaCaudaProgram 0) (codificaPomboSerial s))
+      (some (haltCfg (projetaCaudaProgram 0) (projetaFormulaPombo s).reverse))
+      (projetaFormulaPomboReversaSteps s) := by
+  have hP := projetaCauda_aposContadores_eval (0 : Fin 2) s
+  simp only [projetaCaudaSep, if_pos, codificaSoFormula_eq_corpo_sep,
+    List.append_assoc] at hP
+  have hF := projetaCauda_formula_eval (0 : Fin 2) (codificaFormula s.resto)
+    (codificaStatusPombo s.status) [] (some Simbolo.sep) (codificaFormula_sem_sep s.resto)
+  simp only [List.append_nil, ← codificaSoFormula_eq_corpo_sep] at hF
+  have hD := projetaCauda_drena_eval (0 : Fin 2) (codificaStatusPombo s.status)
+    (codificaSoFormula s.resto).reverse (some Simbolo.sep)
+  have hZ : (flip Option.bind (step (projetaCaudaProgram 0)))^[1]
+      (some (projetaCaudaCfg 0 .fim [] (codificaSoFormula s.resto).reverse none)) =
+      some (haltCfg (projetaCaudaProgram 0) (codificaSoFormula s.resto).reverse) := by
+    rfl
+  have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 0)))
+    (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 0)))
+      (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 0))) hP hF) hD) hZ
+  have hclock : 1 + ((codificaStatusPombo s.status).length + 1 +
+      (2 * (codificaFormula s.resto).length + 2 + projetaCaudaPrefixoSteps s)) =
+      projetaFormulaPomboReversaSteps s := by
+    simp [projetaFormulaPomboReversaSteps, projetaCaudaPrefixoSteps,
+      codificaPomboSerial, codificaContadorPombo, codificaSoFormula_eq_corpo_sep,
+      List.length_append]
+    omega
+  rw [hclock] at h
+  refine ⟨⟨projetaFormulaPomboReversaSteps s, ?_⟩, le_rfl⟩
+  simpa [projetaFormulaPombo] using h
+
+/-- Relógio exato da projeção direta do status, também com saída reversa. -/
+def projetaStatusPomboReversaSteps (s : EstadoPomboSerial) : ℕ :=
+  (codificaPomboSerial s).length + (codificaStatusPombo s.status).length + 2
+
+/-- Execução completa do status: fórmula descartada até `sep` e cauda copiada. -/
+def projetaStatusPomboReversa_run (s : EstadoPomboSerial) :
+    EvalsToInTime (step (projetaCaudaProgram 1))
+      (initialCfg (projetaCaudaProgram 1) (codificaPomboSerial s))
+      (some (haltCfg (projetaCaudaProgram 1) (projetaStatusPombo s).reverse))
+      (projetaStatusPomboReversaSteps s) := by
+  have hP := projetaCauda_aposContadores_eval (1 : Fin 2) s
+  simp only [projetaCaudaSep, codificaSoFormula_eq_corpo_sep, List.append_assoc] at hP
+  have hF := projetaCauda_pulaFormula_eval (1 : Fin 2) (codificaFormula s.resto)
+    (codificaStatusPombo s.status) [] (some Simbolo.sep) (codificaFormula_sem_sep s.resto)
+  have hS := projetaCauda_status_eval (1 : Fin 2) (codificaStatusPombo s.status) []
+    (some Simbolo.sep)
+  simp only [List.append_nil] at hS
+  have hZ : (flip Option.bind (step (projetaCaudaProgram 1)))^[1]
+      (some (projetaCaudaCfg 1 .fim [] (codificaStatusPombo s.status).reverse none)) =
+      some (haltCfg (projetaCaudaProgram 1) (codificaStatusPombo s.status).reverse) := by
+    rfl
+  have h := projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 1)))
+    (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 1)))
+      (projetaCauda_compor (flip Option.bind (step (projetaCaudaProgram 1))) hP hF) hS) hZ
+  have hclock : 1 + (2 * (codificaStatusPombo s.status).length + 1 +
+      ((codificaFormula s.resto).length + 1 + projetaCaudaPrefixoSteps s)) =
+      projetaStatusPomboReversaSteps s := by
+    simp [projetaStatusPomboReversaSteps, projetaCaudaPrefixoSteps,
+      codificaPomboSerial, codificaContadorPombo, codificaSoFormula_eq_corpo_sep,
+      List.length_append]
+    omega
+  rw [hclock] at h
+  refine ⟨⟨projetaStatusPomboReversaSteps s, ?_⟩, le_rfl⟩
+  simpa [projetaStatusPombo] using h
+
+/-- O relógio da projeção da fórmula, de saída reversa, é linear: no máximo
+`2·|codificaPomboSerial s| + 2` passos. -/
+theorem projetaFormulaPomboReversaSteps_le (s : EstadoPomboSerial) :
+    projetaFormulaPomboReversaSteps s ≤ 2 * (codificaPomboSerial s).length + 2 := by
+  have hlen : (codificaSoFormula s.resto).length ≤ (codificaPomboSerial s).length := by
+    simp [codificaPomboSerial, codificaContadorPombo, List.length_append]
+    omega
+  unfold projetaFormulaPomboReversaSteps
+  omega
+
+/-- O relógio da projeção do status, de saída reversa, é linear: no máximo
+`2·|codificaPomboSerial s| + 2` passos. -/
+theorem projetaStatusPomboReversaSteps_le (s : EstadoPomboSerial) :
+    projetaStatusPomboReversaSteps s ≤ 2 * (codificaPomboSerial s).length + 2 := by
+  have hlen : (codificaStatusPombo s.status).length ≤ (codificaPomboSerial s).length := by
+    simp [codificaPomboSerial, codificaContadorPombo, List.length_append]
+    omega
+  unfold projetaStatusPomboReversaSteps
+  omega
+
+/-- Contrato da fórmula antes da reversão, com relógio linear explícito. -/
+noncomputable def projetaFormulaPomboReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s : EstadoPomboSerial => (projetaFormulaPombo s).reverse) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 2
+  refine
+    { tm := compile (projetaCaudaProgram 0)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime (projetaCaudaProgram 0) (projetaFormulaPomboReversa_run s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (projetaCaudaProgram 0))
+      (codificaPomboSerial s) (some (projetaFormulaPombo s).reverse)
+      (projetaFormulaPomboReversaSteps s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using projetaFormulaPomboReversaSteps_le s
+
+/-- Projeção polinomial da fórmula, na ordem original de `codificaSoFormula`. -/
+noncomputable def projetaFormulaPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id projetaFormulaPombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    projetaFormulaPomboReversa_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def] using h
+
+/-- Contrato do status antes da reversão, com o mesmo envelope linear. -/
+noncomputable def projetaStatusPomboReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s : EstadoPomboSerial => (projetaStatusPombo s).reverse) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 2
+  refine
+    { tm := compile (projetaCaudaProgram 1)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime (projetaCaudaProgram 1) (projetaStatusPomboReversa_run s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (projetaCaudaProgram 1))
+      (codificaPomboSerial s) (some (projetaStatusPombo s).reverse)
+      (projetaStatusPomboReversaSteps s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using projetaStatusPomboReversaSteps_le s
+
+/-- Projeção polinomial dos dois símbolos de status, na ordem original. -/
+noncomputable def projetaStatusPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id projetaStatusPombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    projetaStatusPomboReversa_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def] using h
+
+end ProjecaoFormulaStatusPombo
+
+section PreparacaoComparacaoTM2
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Converte os ticks projetados do estado em ticks de `UnaryFrameSym`. -/
+def ticksParaFrameBody : LoopBody Simbolo UnaryFrameSym where
+  emit s := if s = Simbolo.tick then [UnaryFrameSym.tick] else []
+  cost _ := 1
+  emit_length_le_cost s := by
+    split <;> simp
+
+/-- A conversão preserva exatamente a repetição unária. -/
+theorem ticksParaFrame_replicate (n : ℕ) :
+    (List.replicate n Simbolo.tick).flatMap ticksParaFrameBody.emit =
+      List.replicate n UnaryFrameSym.tick := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+      simpa only [List.replicate_succ, List.flatMap_cons, ticksParaFrameBody, if_pos rfl,
+        if_true, List.cons_append, List.nil_append] using congrArg (List.cons UnaryFrameSym.tick) ih
+
+/-- Campo numérico projetado diretamente no alfabeto de frames. -/
+def contadorFramePombo (campo : Fin 5) (s : EstadoPomboSerial) : List UnaryFrameSym :=
+  List.replicate (contadorPombo campo s) UnaryFrameSym.tick
+
+/-- Composição de uma projeção verificada com a conversão local de ticks. -/
+noncomputable def projetaContadorFrame_computaEmTempoPolinomial (campo : Fin 5) :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id (contadorFramePombo campo) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    (projetaContadorPombo_computaEmTempoPolinomial campo)
+    (boundedLoop_computableInPolyTime ticksParaFrameBody)
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, contadorFramePombo, projetaContadorPombo,
+    ticksParaFrame_replicate] using h
+
+/-- Controle da máquina que drena a entrada e emite um separador. -/
+inductive SepConstPomboLabel : Type
+  | drena | emite | fim
+  deriving DecidableEq, Fintype
+
+/-- Separador constante sem depender de a entrada ser vazia. -/
+def sepConstPomboProgram : Program Simbolo UnaryFrameSym where
+  Label := SepConstPomboLabel
+  main := .drena
+  op
+    | .drena => .popInput .emite (fun _ => .drena)
+    | .emite => .pushOutput .separator .fim
+    | .fim => .halt
+
+/-- Configuração da máquina constante. -/
+def sepConstPomboCfg (rotulo : SepConstPomboLabel) (entrada : List Simbolo)
+    (saida : List UnaryFrameSym) (buffer : Option Simbolo := none) :
+    BuilderCfg sepConstPomboProgram :=
+  { initialCfg sepConstPomboProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem sepConstPombo_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private theorem sepConstPombo_drena_eval (entrada : List Simbolo)
+    (saida : List UnaryFrameSym) (buffer : Option Simbolo) :
+    (flip Option.bind (step sepConstPomboProgram))^[entrada.length + 1]
+      (some (sepConstPomboCfg .drena entrada saida buffer)) =
+      some (sepConstPomboCfg .emite [] saida none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 = (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step sepConstPomboProgram))^[1]
+          (some (sepConstPomboCfg .drena (a :: entrada) saida buffer)) =
+          some (sepConstPomboCfg .drena entrada saida (some a)) := by rfl
+      exact sepConstPombo_compor (flip Option.bind (step sepConstPomboProgram)) h1 (ih (some a))
+
+/-- Relógio exato da drenagem seguida da emissão constante. -/
+def sepConstPomboSteps (s : EstadoPomboSerial) : ℕ := (codificaPomboSerial s).length + 3
+
+/-- Execução do separador constante com entrada e buffer limpos no final. -/
+def sepConstPombo_run (s : EstadoPomboSerial) :
+    EvalsToInTime (step sepConstPomboProgram)
+      (initialCfg sepConstPomboProgram (codificaPomboSerial s))
+      (some (haltCfg sepConstPomboProgram [UnaryFrameSym.separator]))
+      (sepConstPomboSteps s) := by
+  have hD := sepConstPombo_drena_eval (codificaPomboSerial s) [] none
+  have hE : (flip Option.bind (step sepConstPomboProgram))^[1]
+      (some (sepConstPomboCfg .emite [] [] none)) =
+      some (sepConstPomboCfg .fim [] [UnaryFrameSym.separator] none) := by rfl
+  have hZ : (flip Option.bind (step sepConstPomboProgram))^[1]
+      (some (sepConstPomboCfg .fim [] [UnaryFrameSym.separator] none)) =
+      some (haltCfg sepConstPomboProgram [UnaryFrameSym.separator]) := by rfl
+  have h := sepConstPombo_compor (flip Option.bind (step sepConstPomboProgram))
+    (sepConstPombo_compor (flip Option.bind (step sepConstPomboProgram)) hD hE) hZ
+  have hclock : 1 + (1 + ((codificaPomboSerial s).length + 1)) = sepConstPomboSteps s := by
+    unfold sepConstPomboSteps
+    omega
+  rw [hclock] at h
+  have hstart : initialCfg sepConstPomboProgram (codificaPomboSerial s) =
+      sepConstPomboCfg .drena (codificaPomboSerial s) [] none := rfl
+  rw [hstart]
+  exact ⟨⟨sepConstPomboSteps s, h⟩, le_rfl⟩
+
+/-- O separador constante tem relógio `X+3`. -/
+noncomputable def sepConstPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun _ : EstadoPomboSerial => [UnaryFrameSym.separator]) := by
+  let tempo : Polynomial ℕ := Polynomial.X + 3
+  refine
+    { tm := compile sepConstPomboProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime sepConstPomboProgram (sepConstPombo_run s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile sepConstPomboProgram)
+      (codificaPomboSerial s) (some [UnaryFrameSym.separator]) (sepConstPomboSteps s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simp [tempo, sepConstPomboSteps, Polynomial.eval_add, Polynomial.eval_ofNat,
+    Polynomial.eval_X]
+
+/-- Campos `(k,i,global)` exigidos pela casa sem testemunha. -/
+def camposCasaPombo (s : EstadoPomboSerial) : List Unit × (List Unit × List Unit) :=
+  (List.replicate s.k (), List.replicate s.i (), List.replicate s.global ())
+
+/-- Concatenação real de `k`, `i` e `global`, cada um com seu separador. -/
+noncomputable def entradaCasaPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial
+      (fun p : List Unit × (List Unit × List Unit) =>
+        entradaCasaFrame p.1 p.2.1 p.2.2)
+      camposCasaPombo := by
+  let K := projetaContadorFrame_computaEmTempoPolinomial 1
+  let I := projetaContadorFrame_computaEmTempoPolinomial 4
+  let B := projetaContadorFrame_computaEmTempoPolinomial 0
+  let S := sepConstPombo_computaEmTempoPolinomial
+  let K0 := unaryFrameSameInputConcat_computableInPolyTime K S
+  let I0 := unaryFrameSameInputConcat_computableInPolyTime I S
+  let B0 := unaryFrameSameInputConcat_computableInPolyTime B S
+  let KI := unaryFrameSameInputConcat_computableInPolyTime K0 I0
+  let KIB := unaryFrameSameInputConcat_computableInPolyTime KI B0
+  refine
+    { tm := KIB.tm
+      inputAlphabet := KIB.inputAlphabet
+      outputAlphabet := KIB.outputAlphabet
+      time := KIB.time
+      outputsFun := ?_ }
+  intro s
+  have h := KIB.outputsFun s
+  simpa [camposCasaPombo, contadorFramePombo, contadorPombo, contadoresPomboSerial,
+    entradaCasaFrame_eq, encodeUnaryFrame, encodeUnaryFrameBlock, List.append_assoc] using h
+
+/-- Casa limitada diretamente sobre o estado serializado, com saturação preservada
+como `none` no codec `codificaOpcaoBits`. -/
+noncomputable def casaNumericaLimitadaDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaOpcaoBits
+      (fun s : EstadoPomboSerial => casaNumericaLimitada s.k s.global s.i) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    entradaCasaPombo_computaEmTempoPolinomial
+    casaNumericaLimitada_semTestemunha_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, camposCasaPombo] using h
+
+/-- Converte o codec da opção de bits em campos de uma cláusula; o `none` final
+é apenas delimitador e não acrescenta nenhum campo. -/
+def opcaoBitsParaClausulaBody : LoopBody (Option Bool) UnaryFrameSym where
+  emit
+    | some false => [.separator]
+    | some true => [.tick, .separator]
+    | none => []
+  cost
+    | some _ => 2
+    | none => 0
+  emit_length_le_cost r := by
+    cases r with
+    | none => simp
+    | some b => cases b <;> simp
+
+/-- A conversão dá exatamente `encodeUnaryFrame ((r.getD []).map valorBitClausula)`; de `none` sai
+o frame vazio. -/
+theorem opcaoBitsParaClausula_flatMap (r : Option (List Bool)) :
+    (codificaOpcaoBits r).flatMap opcaoBitsParaClausulaBody.emit =
+      encodeUnaryFrame ((r.getD []).map valorBitClausula) := by
+  cases r with
+  | none => rfl
+  | some bits =>
+      induction bits with
+      | nil => rfl
+      | cons b bits ih =>
+          cases b <;>
+            simp [codificaOpcaoBits, opcaoBitsParaClausulaBody, encodeUnaryFrame,
+              encodeUnaryFrameBlock, valorBitClausula] at ih ⊢ <;> exact ih
+
+/-- Conversão tipada da saída da casa para os campos de montagem. -/
+noncomputable def opcaoBitsParaClausula_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaOpcaoBits id
+      (fun r : Option (List Bool) => encodeUnaryFrame ((r.getD []).map valorBitClausula)) := by
+  let B := boundedLoop_computableInPolyTime opcaoBitsParaClausulaBody
+  refine
+    { tm := B.tm
+      inputAlphabet := B.inputAlphabet
+      outputAlphabet := B.outputAlphabet
+      time := B.time
+      outputsFun := ?_ }
+  intro r
+  have h := B.outputsFun (codificaOpcaoBits r)
+  simpa [opcaoBitsParaClausula_flatMap] using h
+
+/-- Entrada de montagem associada aos campos do estado; o `getD` dá a lista vazia quando a casa
+limitada satura, e o contrato da cláusula esperada, abaixo, só lê estados de casa disponível. -/
+def entradaClausulaDeEstado (s : EstadoPomboSerial) : EntradaClausulaPombo :=
+  ⟨s.k, s.p, s.q, (casaNumericaLimitada s.k s.global s.i).getD []⟩
+
+/-- TM2 de tempo polinomial que leva `codificaPomboSerial s` a
+`codificaEntradaClausulaPombo (entradaClausulaDeEstado s)`. -/
+noncomputable def entradaClausulaDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaEntradaClausulaPombo
+      entradaClausulaDeEstado := by
+  let K := projetaContadorFrame_computaEmTempoPolinomial 1
+  let P := projetaContadorFrame_computaEmTempoPolinomial 3
+  let Q := projetaContadorFrame_computaEmTempoPolinomial 2
+  let S := sepConstPombo_computaEmTempoPolinomial
+  let K0 := unaryFrameSameInputConcat_computableInPolyTime K S
+  let P0 := unaryFrameSameInputConcat_computableInPolyTime P S
+  let Q0 := unaryFrameSameInputConcat_computableInPolyTime Q S
+  let KP := unaryFrameSameInputConcat_computableInPolyTime K0 P0
+  let KPQ := unaryFrameSameInputConcat_computableInPolyTime KP Q0
+  let H0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    casaNumericaLimitadaDeEstado_computaEmTempoPolinomial
+    opcaoBitsParaClausula_computaEmTempoPolinomial
+  let H := Classical.choice H0
+  let KPQH := unaryFrameSameInputConcat_computableInPolyTime KPQ H
+  refine
+    { tm := KPQH.tm
+      inputAlphabet := KPQH.inputAlphabet
+      outputAlphabet := KPQH.outputAlphabet
+      time := KPQH.time
+      outputsFun := ?_ }
+  intro s
+  have h := KPQH.outputsFun s
+  simpa [entradaClausulaDeEstado, codificaEntradaClausulaPombo, contadorFramePombo,
+    contadorPombo, contadoresPomboSerial, encodeUnaryFrame, encodeUnaryFrameBlock,
+    List.flatMap_append, List.append_assoc] using h
+
+/-- Estados para os quais a casa limitada não saturou. -/
+def EstadoCasaDisponivel : Type :=
+  {s : EstadoPomboSerial // casaNumericaLimitada s.k s.global s.i ≠ none}
+
+/-- No domínio disponível, o valor transportado é exatamente a casa ideal. -/
+theorem casaDisponivel_getD (s : EstadoCasaDisponivel) :
+    (casaNumericaLimitada s.1.k s.1.global s.1.i).getD [] = casaNumerica s.1.k s.1.i := by
+  cases hc : casaNumericaLimitada s.1.k s.1.global s.1.i with
+  | none => exact False.elim (s.2 hc)
+  | some casa =>
+      have hcasa := casaNumericaLimitada_valor hc
+      simp [hcasa]
+
+/-- Produção polinomial da cláusula esperada sobre estados com casa disponível.
+A cabeça não é incluída neste contrato parcial e nenhum caso saturado é admitido. -/
+noncomputable def clausulaEsperadaDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime
+      (fun s : EstadoCasaDisponivel => codificaPomboSerial s.1) id
+      (fun s : EstadoCasaDisponivel =>
+        codificaClausula (clausulaCrua s.1.k s.1.p s.1.q (casaNumerica s.1.k s.1.i))) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    entradaClausulaDeEstado_computaEmTempoPolinomial
+    montaClausulaPombo_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s.1
+  simpa [Function.comp_def, entradaClausulaDeEstado, casaDisponivel_getD] using h
+
+end PreparacaoComparacaoTM2
+
+section ParComparacaoPombo
+
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Palavra da separação de cabeça e cauda aplicada a `s.resto`: `codificaSeparacaoCabeca (separaCabecaFormula s.resto)`. -/
+def cabecaCaudaFormulaDeEstado (s : EstadoPomboSerial) : List (Option Simbolo) :=
+  codificaSeparacaoCabeca (separaCabecaFormula s.resto)
+
+/-- TM2 polinomial, para todo estado `s`, que escreve `codificaSoFormula s.resto` a partir de `codificaPomboSerial s`
+(a projeção da fórmula restante, com a saída lida pelo codec `codificaSoFormula`). -/
+noncomputable def projetaFormulaTipadaPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaSoFormula
+      (fun s : EstadoPomboSerial => s.resto) := by
+  let P := projetaFormulaPombo_computaEmTempoPolinomial
+  refine
+    { tm := P.tm
+      inputAlphabet := P.inputAlphabet
+      outputAlphabet := P.outputAlphabet
+      time := P.time
+      outputsFun := ?_ }
+  intro s
+  have h := P.outputsFun s
+  simpa [projetaFormulaPombo] using h
+
+/-- TM2 polinomial, para todo estado `s`, que escreve `cabecaCaudaFormulaDeEstado s` a partir de `codificaPomboSerial s`
+(a projeção de `s.resto` seguida da separação de cabeça e cauda). -/
+noncomputable def separaCabecaFormulaDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id cabecaCaudaFormulaDeEstado := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    projetaFormulaTipadaPombo_computaEmTempoPolinomial
+    separaCabecaFormula_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, cabecaCaudaFormulaDeEstado] using h
+
+/-- Se `s.resto = C :: rest`, a palavra é `codificaClausula C`, um `none`, `codificaSoFormula rest` e um `none` final
+(cada símbolo dentro de `some`, exceto os `none`). -/
+theorem cabecaCaudaFormulaDeEstado_cons (s : EstadoPomboSerial)
+    (C : List (ℕ × Bool)) (rest : FormulaCrua) (hr : s.resto = C :: rest) :
+    cabecaCaudaFormulaDeEstado s =
+      (codificaClausula C).map some ++ [none] ++
+        (codificaSoFormula rest).map some ++ [none] := by
+  simp [cabecaCaudaFormulaDeEstado, hr, separaCabecaFormula, codificaSeparacaoCabeca]
+
+end ParComparacaoPombo
+
+section ClausulaTotalPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Cópia de `s` com `global := 1` e `k := 0`; os demais campos, inclusive `i`, ficam como em `s`. -/
+def estadoPomboNaoSaturadoDe (s : EstadoPomboSerial) : EstadoPomboSerial :=
+  {s with global := 1, k := 0}
+
+/-- Para todo estado `s`, `casaNumericaLimitada` do estado com `global := 1` e `k := 0` não é `none`, qualquer que seja `i`. -/
+theorem estadoPomboNaoSaturadoDe_disponivel (s : EstadoPomboSerial) :
+    casaNumericaLimitada (estadoPomboNaoSaturadoDe s).k
+      (estadoPomboNaoSaturadoDe s).global (estadoPomboNaoSaturadoDe s).i ≠ none := by
+  simp [estadoPomboNaoSaturadoDe, casaNumericaLimitada, potenciaLimitada]
+
+/-- `s` se `2 ^ s.k ≤ s.global` (a casa limitada não é `none`); senão `estadoPomboNaoSaturadoDe s`. -/
+def estadoOuPadrao (s : EstadoPomboSerial) : EstadoPomboSerial :=
+  if 2 ^ s.k ≤ s.global then s else estadoPomboNaoSaturadoDe s
+
+/-- O par de `estadoOuPadrao s` com a prova de que a casa limitada dele não é `none`. -/
+def estadoOuPadraoDisponivel (s : EstadoPomboSerial) : EstadoCasaDisponivel :=
+  ⟨estadoOuPadrao s, by
+    by_cases h : 2 ^ s.k ≤ s.global
+    · simp [estadoOuPadrao, h, casaNumericaLimitada_some h]
+    · simpa [estadoOuPadrao, h] using estadoPomboNaoSaturadoDe_disponivel s⟩
+
+/-- Palavra de um símbolo: `vazio` se a entrada é vazia; senão `Simbolo.um` se `p` vale no primeiro elemento e
+`Simbolo.zero` se não. -/
+def primeiroSinal {Γ : Type} (p : Γ → Bool) (vazio : Simbolo) : List Γ → List Simbolo
+  | [] => [vazio]
+  | a :: _ => [if p a then Simbolo.um else Simbolo.zero]
+
+/-- Controle finito do detector e da drenagem do sufixo. -/
+inductive PrimeiroSinalLabel : Type
+  | inicio | emite (s : Simbolo) | drena | fim
+  deriving DecidableEq, Fintype
+
+/-- Programa genérico do detector. -/
+def primeiroSinalProgram {Γ : Type} [Fintype Γ] (p : Γ → Bool) (vazio : Simbolo) :
+    Program Γ Simbolo where
+  Label := PrimeiroSinalLabel
+  main := .inicio
+  op
+    | .inicio => .popInput (.emite vazio) (fun a => .emite (if p a then .um else .zero))
+    | .emite s => .pushOutput s .drena
+    | .drena => .popInput .fim (fun _ => .drena)
+    | .fim => .halt
+
+/-- Configuração do detector. -/
+def primeiroSinalCfg {Γ : Type} [Fintype Γ] (p : Γ → Bool) (vazio : Simbolo)
+    (rotulo : PrimeiroSinalLabel) (entrada : List Γ) (saida : List Simbolo)
+    (buffer : Option Γ := none) : BuilderCfg (primeiroSinalProgram p vazio) :=
+  { initialCfg (primeiroSinalProgram p vazio) entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem primeiroSinal_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+private theorem primeiroSinal_drena_eval {Γ : Type} [Fintype Γ]
+    (p : Γ → Bool) (vazio : Simbolo) (entrada : List Γ) (saida : List Simbolo)
+    (buffer : Option Γ) :
+    (flip Option.bind (step (primeiroSinalProgram p vazio)))^[entrada.length + 1]
+      (some (primeiroSinalCfg p vazio .drena entrada saida buffer)) =
+      some (primeiroSinalCfg p vazio .fim [] saida none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 = (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step (primeiroSinalProgram p vazio)))^[1]
+          (some (primeiroSinalCfg p vazio .drena (a :: entrada) saida buffer)) =
+          some (primeiroSinalCfg p vazio .drena entrada saida (some a)) := by rfl
+      exact primeiroSinal_compor (flip Option.bind (step (primeiroSinalProgram p vazio)))
+        h1 (ih (some a))
+
+/-- A cota de passos do detector: 4 na entrada vazia; `rest.length + 4` em `a :: rest`. -/
+def primeiroSinalSteps {Γ : Type} : List Γ → ℕ
+  | [] => 4
+  | _ :: rest => rest.length + 4
+
+/-- Para toda entrada, o programa do detector chega à configuração de parada com saída
+`primeiroSinal p vazio entrada` em no máximo `primeiroSinalSteps entrada` passos. -/
+def primeiroSinal_run {Γ : Type} [Fintype Γ] (p : Γ → Bool) (vazio : Simbolo)
+    (entrada : List Γ) :
+    EvalsToInTime (step (primeiroSinalProgram p vazio))
+      (initialCfg (primeiroSinalProgram p vazio) entrada)
+      (some (haltCfg (primeiroSinalProgram p vazio) (primeiroSinal p vazio entrada)))
+      (primeiroSinalSteps entrada) := by
+  cases entrada with
+  | nil =>
+      exact ⟨⟨4, by rfl⟩, le_rfl⟩
+  | cons a rest =>
+      have h1 : (flip Option.bind (step (primeiroSinalProgram p vazio)))^[1]
+          (some (initialCfg (primeiroSinalProgram p vazio) (a :: rest))) =
+          some (primeiroSinalCfg p vazio (.emite (if p a then .um else .zero))
+            rest [] (some a)) := by rfl
+      have hE : (flip Option.bind (step (primeiroSinalProgram p vazio)))^[1]
+          (some (primeiroSinalCfg p vazio (.emite (if p a then .um else .zero))
+            rest [] (some a))) =
+          some (primeiroSinalCfg p vazio .drena rest
+            [if p a then Simbolo.um else Simbolo.zero] (some a)) := by rfl
+      have hD := primeiroSinal_drena_eval p vazio rest
+        [if p a then Simbolo.um else Simbolo.zero] (some a)
+      have hZ : (flip Option.bind (step (primeiroSinalProgram p vazio)))^[1]
+          (some (primeiroSinalCfg p vazio .fim []
+            [if p a then Simbolo.um else Simbolo.zero] none)) =
+          some (haltCfg (primeiroSinalProgram p vazio)
+            [if p a then Simbolo.um else Simbolo.zero]) := by rfl
+      have h := primeiroSinal_compor (flip Option.bind (step (primeiroSinalProgram p vazio)))
+        (primeiroSinal_compor (flip Option.bind (step (primeiroSinalProgram p vazio)))
+          (primeiroSinal_compor (flip Option.bind (step (primeiroSinalProgram p vazio)))
+            h1 hE) hD) hZ
+      have hclock : 1 + (rest.length + 1 + (1 + 1)) = primeiroSinalSteps (a :: rest) := by
+        simp [primeiroSinalSteps]
+        omega
+      rw [hclock] at h
+      exact ⟨⟨primeiroSinalSteps (a :: rest), h⟩, le_rfl⟩
+
+/-- TM2 com cota de tempo `|entrada| + 4` que escreve `primeiroSinal p vazio entrada` para toda `entrada : List Γ`. -/
+noncomputable def primeiroSinal_computaEmTempoPolinomial {Γ : Type} [Fintype Γ]
+    (p : Γ → Bool) (vazio : Simbolo) :
+    Turing.TM2ComputableInPolyTime id id (primeiroSinal p vazio) := by
+  let tempo : Polynomial ℕ := Polynomial.X + 4
+  refine
+    { tm := compile (primeiroSinalProgram p vazio)
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro entrada
+  have h := compile_evalsToInTime (primeiroSinalProgram p vazio)
+    (primeiroSinal_run p vazio entrada)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile (primeiroSinalProgram p vazio))
+      entrada (some (primeiroSinal p vazio entrada)) (primeiroSinalSteps entrada) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  cases entrada <;> simp [primeiroSinalSteps, tempo, Polynomial.eval_add,
+    Polynomial.eval_ofNat, Polynomial.eval_X]
+
+/-- `casaPositivaSinal r` é `[Simbolo.um]` se `codificaOpcaoBits r` começa por um bit
+(`r = some (b :: _)`) e `[Simbolo.zero]` se começa por `none` (`r = none` ou `r = some []`, que têm
+a mesma codificação). `contadorZeroSinal w` é `[Simbolo.um]` se `w` é vazia e `[Simbolo.zero]`
+senão. `contadorPositivoSinal w` é `[Simbolo.um]` se `w` não é vazia e `[Simbolo.zero]` se é vazia. -/
+def casaPositivaSinal (r : Option (List Bool)) : List Simbolo :=
+  primeiroSinal (fun a : Option Bool => a.isSome) Simbolo.zero (codificaOpcaoBits r)
+
+def contadorZeroSinal (w : List Simbolo) : List Simbolo :=
+  primeiroSinal (fun _ : Simbolo => false) Simbolo.um w
+
+def contadorPositivoSinal (w : List Simbolo) : List Simbolo :=
+  primeiroSinal (fun _ : Simbolo => true) Simbolo.zero w
+
+/-- TM2 polinomial que escreve `casaPositivaSinal r` a partir de `codificaOpcaoBits r`, para toda `r : Option (List Bool)`. -/
+noncomputable def casaPositivaSinal_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaOpcaoBits id casaPositivaSinal := by
+  let P := primeiroSinal_computaEmTempoPolinomial
+    (fun a : Option Bool => a.isSome) Simbolo.zero
+  refine
+    { tm := P.tm
+      inputAlphabet := P.inputAlphabet
+      outputAlphabet := P.outputAlphabet
+      time := P.time
+      outputsFun := ?_ }
+  intro r
+  exact P.outputsFun (codificaOpcaoBits r)
+
+/-- TM2 polinomial, para todo estado `s`, que escreve `casaPositivaSinal (casaNumericaLimitada s.k s.global s.i)`. -/
+noncomputable def casaPositivaDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => casaPositivaSinal (casaNumericaLimitada s.k s.global s.i)) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    casaNumericaLimitadaDeEstado_computaEmTempoPolinomial
+    casaPositivaSinal_computaEmTempoPolinomial
+  exact Classical.choice composed
+
+/-- TM2 de tempo polinomial que, em todo estado `s`, escreve
+`contadorZeroSinal (projetaContadorPombo 1 s)`: `[Simbolo.um]` se `s.k = 0` e `[Simbolo.zero]`
+senão. -/
+noncomputable def kZeroDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => contadorZeroSinal (projetaContadorPombo 1 s)) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    (projetaContadorPombo_computaEmTempoPolinomial 1)
+    (primeiroSinal_computaEmTempoPolinomial (fun _ : Simbolo => false) Simbolo.um)
+  exact Classical.choice composed
+
+/-- TM2 polinomial, para todo estado `s`, que escreve `[Simbolo.um]` se `s.global > 0` e `[Simbolo.zero]` se `s.global = 0`
+(`contadorPositivoSinal (projetaContadorPombo 0 s)`). -/
+noncomputable def globalPositivoDeEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => contadorPositivoSinal (projetaContadorPombo 0 s)) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    (projetaContadorPombo_computaEmTempoPolinomial 0)
+    (primeiroSinal_computaEmTempoPolinomial (fun _ : Simbolo => true) Simbolo.zero)
+  exact Classical.choice composed
+
+/-- A concatenação de `casaPositivaSinal (casaNumericaLimitada s.k s.global s.i)`,
+`contadorZeroSinal (projetaContadorPombo 1 s)` e `contadorPositivoSinal (projetaContadorPombo 0 s)`:
+três símbolos. -/
+def tresSinaisPombo (s : EstadoPomboSerial) : List Simbolo :=
+  casaPositivaSinal (casaNumericaLimitada s.k s.global s.i) ++
+    contadorZeroSinal (projetaContadorPombo 1 s) ++
+    contadorPositivoSinal (projetaContadorPombo 0 s)
+
+/-- TM2 polinomial, para todo estado `s`, que escreve `tresSinaisPombo s` a partir de `codificaPomboSerial s`, cada sinal
+calculado sobre a mesma entrada. -/
+noncomputable def tresSinaisPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id tresSinaisPombo := by
+  let PZ := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    casaPositivaDeEstado_computaEmTempoPolinomial kZeroDeEstado_computaEmTempoPolinomial
+  let PZG := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    PZ globalPositivoDeEstado_computaEmTempoPolinomial
+  refine
+    { tm := PZG.tm
+      inputAlphabet := PZG.inputAlphabet
+      outputAlphabet := PZG.outputAlphabet
+      time := PZG.time
+      outputsFun := ?_ }
+  intro s
+  exact PZG.outputsFun s
+
+/-- `true` em `Simbolo.um`; `false` em qualquer outro símbolo. -/
+def sinalPositivo : Simbolo → Bool
+  | .um => true
+  | _ => false
+
+/-- Em `p :: z :: g :: _`: `[Simbolo.um]` se `p` é `um`, ou se `z` e `g` são `um`; senão
+`[Simbolo.zero]`. Em entrada com menos de três símbolos: `[Simbolo.zero]`. -/
+def disponibilidadeTres : List Simbolo → List Simbolo
+  | p :: z :: g :: _ =>
+      [if sinalPositivo p || (sinalPositivo z && sinalPositivo g) then Simbolo.um
+        else Simbolo.zero]
+  | _ => [Simbolo.zero]
+
+/-- Controle do combinador de três sinais. -/
+inductive DisponibilidadeLabel : Type
+  | l0 | l1 (p : Simbolo) | l2 (p z : Simbolo) | emite (b : Bool) | drena | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- Programa do teste de três sinais. -/
+def disponibilidadeProgram : Program Simbolo Simbolo where
+  Label := DisponibilidadeLabel
+  main := .l0
+  op
+    | .l0 => .popInput .invalido (fun p => .l1 p)
+    | .l1 p => .popInput .invalido (fun z => .l2 p z)
+    | .l2 p z => .popInput .invalido (fun g =>
+        .emite (sinalPositivo p || (sinalPositivo z && sinalPositivo g)))
+    | .emite b => .pushOutput (if b then .um else .zero) .drena
+    | .drena => .popInput .fim (fun _ => .drena)
+    | .fim => .halt
+    | .invalido => .pushOutput .zero .fim
+
+/-- Para a entrada `[p, z, g]`, o programa chega à configuração de parada com saída `disponibilidadeTres [p, z, g]` em
+no máximo 6 passos. -/
+def disponibilidadeTres_run (p z g : Simbolo) :
+    EvalsToInTime (step disponibilidadeProgram)
+      (initialCfg disponibilidadeProgram [p, z, g])
+      (some (haltCfg disponibilidadeProgram (disponibilidadeTres [p, z, g]))) 6 := by
+  exact ⟨⟨6, by rfl⟩, le_rfl⟩
+
+/-- Configuração para a drenagem de sufixos do combinador. -/
+def disponibilidadeCfg (rotulo : DisponibilidadeLabel) (entrada saida : List Simbolo)
+    (buffer : Option Simbolo := none) : BuilderCfg disponibilidadeProgram :=
+  { initialCfg disponibilidadeProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem disponibilidade_drena_eval (entrada saida : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step disponibilidadeProgram))^[entrada.length + 1]
+      (some (disponibilidadeCfg .drena entrada saida buffer)) =
+      some (disponibilidadeCfg .fim [] saida none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 = (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step disponibilidadeProgram))^[1]
+          (some (disponibilidadeCfg .drena (a :: entrada) saida buffer)) =
+          some (disponibilidadeCfg .drena entrada saida (some a)) := by rfl
+      exact primeiroSinal_compor (flip Option.bind (step disponibilidadeProgram)) h1 (ih (some a))
+
+/-- Para a entrada `p :: z :: g :: rest`, o programa chega à configuração de parada com saída
+`disponibilidadeTres (p :: z :: g :: rest)` em no máximo `rest.length + 6` passos. -/
+def disponibilidadeTres_run_suffix (p z g : Simbolo) (rest : List Simbolo) :
+    EvalsToInTime (step disponibilidadeProgram)
+      (initialCfg disponibilidadeProgram (p :: z :: g :: rest))
+      (some (haltCfg disponibilidadeProgram (disponibilidadeTres (p :: z :: g :: rest))))
+      (rest.length + 6) := by
+  have h4 : (flip Option.bind (step disponibilidadeProgram))^[4]
+      (some (initialCfg disponibilidadeProgram (p :: z :: g :: rest))) =
+      some (disponibilidadeCfg .drena rest
+        [if sinalPositivo p || (sinalPositivo z && sinalPositivo g) then Simbolo.um
+          else Simbolo.zero] (some g)) := by rfl
+  have hD := disponibilidade_drena_eval rest
+    [if sinalPositivo p || (sinalPositivo z && sinalPositivo g) then Simbolo.um
+      else Simbolo.zero] (some g)
+  have hZ : (flip Option.bind (step disponibilidadeProgram))^[1]
+      (some (disponibilidadeCfg .fim []
+        [if sinalPositivo p || (sinalPositivo z && sinalPositivo g) then Simbolo.um
+          else Simbolo.zero] none)) =
+      some (haltCfg disponibilidadeProgram
+        [if sinalPositivo p || (sinalPositivo z && sinalPositivo g) then Simbolo.um
+          else Simbolo.zero]) := by rfl
+  have h := primeiroSinal_compor (flip Option.bind (step disponibilidadeProgram))
+    (primeiroSinal_compor (flip Option.bind (step disponibilidadeProgram)) h4 hD) hZ
+  have hclock : 1 + (rest.length + 1 + 4) = rest.length + 6 := by omega
+  rw [hclock] at h
+  exact ⟨⟨rest.length + 6, h⟩, le_rfl⟩
+
+/-- A cota de passos do teste: 3, 4 e 5 nas entradas de comprimento 0, 1 e 2; `rest.length + 6` em
+`_ :: _ :: _ :: rest`. -/
+def disponibilidadeTresSteps : List Simbolo → ℕ
+  | [] => 3
+  | [_] => 4
+  | [_, _] => 5
+  | _ :: _ :: _ :: rest => rest.length + 6
+
+/-- Para toda entrada `entrada : List Simbolo`, de qualquer comprimento, o programa chega à configuração de parada
+com saída `disponibilidadeTres entrada` em no máximo `disponibilidadeTresSteps entrada` passos. -/
+def disponibilidadeTres_run_all (entrada : List Simbolo) :
+    EvalsToInTime (step disponibilidadeProgram)
+      (initialCfg disponibilidadeProgram entrada)
+      (some (haltCfg disponibilidadeProgram (disponibilidadeTres entrada)))
+      (disponibilidadeTresSteps entrada) := by
+  cases entrada with
+  | nil => exact ⟨⟨3, by rfl⟩, le_rfl⟩
+  | cons p rest =>
+      cases rest with
+      | nil => exact ⟨⟨4, by rfl⟩, le_rfl⟩
+      | cons z rest =>
+          cases rest with
+          | nil => exact ⟨⟨5, by rfl⟩, le_rfl⟩
+          | cons g rest => exact disponibilidadeTres_run_suffix p z g rest
+
+/-- `disponibilidadeTresSteps entrada ≤ entrada.length + 6`. -/
+theorem disponibilidadeTresSteps_le (entrada : List Simbolo) :
+    disponibilidadeTresSteps entrada ≤ entrada.length + 6 := by
+  cases entrada with
+  | nil => simp [disponibilidadeTresSteps]
+  | cons p rest =>
+      cases rest with
+      | nil => simp [disponibilidadeTresSteps]
+      | cons z rest =>
+          cases rest with
+          | nil => simp [disponibilidadeTresSteps]
+          | cons g rest => simp [disponibilidadeTresSteps]
+
+/-- TM2 com cota de tempo `|entrada| + 6` que escreve `disponibilidadeTres entrada` para toda `entrada : List Simbolo`. -/
+noncomputable def disponibilidadeTres_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime id id disponibilidadeTres := by
+  let tempo : Polynomial ℕ := Polynomial.X + 6
+  refine
+    { tm := compile disponibilidadeProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro entrada
+  have h := compile_evalsToInTime disponibilidadeProgram (disponibilidadeTres_run_all entrada)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile disponibilidadeProgram)
+      entrada (some (disponibilidadeTres entrada)) (disponibilidadeTresSteps entrada) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_ofNat, Polynomial.eval_X] using
+    disponibilidadeTresSteps_le entrada
+
+/-- Toda casa devolvida sem saturação tem exatamente `k` bits. -/
+theorem casaNumericaLimitada_length_some {k B i : ℕ} {casa : List Bool}
+    (hc : casaNumericaLimitada k B i = some casa) : casa.length = k := by
+  rw [casaNumericaLimitada_valor hc, casaNumerica_length]
+
+/-- Positividade da palavra de bits: `true` só em `some (_ :: _)`; `none` e `some []` dão `false`. -/
+def casaPositivaBool : Option (List Bool) → Bool
+  | some (_ :: _) => true
+  | _ => false
+
+/-- O sinal da casa: `[Simbolo.um]` se `casaPositivaBool r` e `[Simbolo.zero]` senão. -/
+theorem casaPositivaSinal_eq (r : Option (List Bool)) :
+    casaPositivaSinal r = [if casaPositivaBool r then Simbolo.um else Simbolo.zero] := by
+  cases r with
+  | none => rfl
+  | some bits => cases bits <;> rfl
+
+/-- No contador projetado do campo `campo`: `[Simbolo.um]` se ele é zero e `[Simbolo.zero]` senão. -/
+theorem contadorZeroSinal_projeta (campo : Fin 5) (s : EstadoPomboSerial) :
+    contadorZeroSinal (projetaContadorPombo campo s) =
+      [if contadorPombo campo s = 0 then Simbolo.um else Simbolo.zero] := by
+  cases h : contadorPombo campo s <;>
+    simp [contadorZeroSinal, projetaContadorPombo, h, List.replicate_succ, primeiroSinal]
+
+/-- No contador projetado do campo `campo`: `[Simbolo.zero]` se ele é zero e `[Simbolo.um]` senão. -/
+theorem contadorPositivoSinal_projeta (campo : Fin 5) (s : EstadoPomboSerial) :
+    contadorPositivoSinal (projetaContadorPombo campo s) =
+      [if contadorPombo campo s = 0 then Simbolo.zero else Simbolo.um] := by
+  cases h : contadorPombo campo s <;>
+    simp [contadorPositivoSinal, projetaContadorPombo, h, List.replicate_succ, primeiroSinal]
+
+/-- O sinal de `s.k = 0`. -/
+theorem contadorZeroSinal_k (s : EstadoPomboSerial) :
+    contadorZeroSinal (projetaContadorPombo 1 s) =
+      [if s.k = 0 then Simbolo.um else Simbolo.zero] := by
+  simpa [contadorPombo, contadoresPomboSerial] using contadorZeroSinal_projeta 1 s
+
+/-- O sinal de `s.global > 0`. -/
+theorem contadorPositivoSinal_global (s : EstadoPomboSerial) :
+    contadorPositivoSinal (projetaContadorPombo 0 s) =
+      [if s.global = 0 then Simbolo.zero else Simbolo.um] := by
+  simpa [contadorPombo, contadoresPomboSerial] using contadorPositivoSinal_projeta 0 s
+
+/-- A disponibilidade da casa no estado `s`: `[Simbolo.um]` se `2 ^ s.k ≤ s.global` (a casa numérica
+limitada não satura) e `[Simbolo.zero]` senão. -/
+def disponibilidadePombo (s : EstadoPomboSerial) : List Simbolo :=
+  if 2 ^ s.k ≤ s.global then [Simbolo.um] else [Simbolo.zero]
+
+/-- Em todo estado `s`, o teste dos três sinais devolve a disponibilidade da casa, também quando
+`s.k = 0` e a casa é `some []`. -/
+theorem disponibilidadeTres_tresSinais (s : EstadoPomboSerial) :
+    disponibilidadeTres (tresSinaisPombo s) = disponibilidadePombo s := by
+  simp only [tresSinaisPombo, casaPositivaSinal_eq, contadorZeroSinal_k,
+    contadorPositivoSinal_global, List.cons_append, List.nil_append, disponibilidadeTres]
+  by_cases hpow : 2 ^ s.k ≤ s.global
+  · have hc := casaNumericaLimitada_some (i := s.i) hpow
+    have hDisp : disponibilidadePombo s = [Simbolo.um] := by
+      simp [disponibilidadePombo, hpow]
+    rw [hc, hDisp]
+    by_cases hk0 : s.k = 0
+    · have hgpos : 0 < s.global := by
+        have h1 : 1 ≤ s.global := by simpa [hk0] using hpow
+        omega
+      have hg0 : s.global ≠ 0 := by omega
+      simp [hk0, hg0, sinalPositivo]
+    · obtain ⟨k, hk⟩ : ∃ k, s.k = k + 1 := by
+        cases hk' : s.k with
+        | zero => contradiction
+        | succ k => exact ⟨k, rfl⟩
+      have hcpos : casaPositivaBool (some (casaNumerica s.k s.i)) = true := by
+        cases hca : casaNumerica s.k s.i with
+        | nil =>
+            have hlen := congrArg List.length hca
+            simp [casaNumerica_length, hk] at hlen
+        | cons b casa => rfl
+      simp [hcpos, sinalPositivo, hk0]
+  · have hc : casaNumericaLimitada s.k s.global s.i = none := by
+      unfold casaNumericaLimitada
+      rw [potenciaLimitada_eq_min]
+      have hmin : min (2 ^ s.k) (s.global + 1) = s.global + 1 := by
+        apply min_eq_right
+        omega
+      simp [hmin]
+    rw [hc]
+    simp [disponibilidadePombo, hpow, casaPositivaBool]
+    by_cases hk0 : s.k = 0
+    · by_cases hg0 : s.global = 0
+      · simp [hk0, hg0, sinalPositivo]
+      · have hgpos : 0 < s.global := by omega
+        rw [hk0] at hpow
+        simp at hpow
+        omega
+    · simp [hk0, sinalPositivo]
+
+/-- TM2 de tempo polinomial que, com entrada `codificaPomboSerial s`, escreve `disponibilidadePombo s`:
+os três sinais compostos com o teste. -/
+noncomputable def disponibilidadePombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id disponibilidadePombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    tresSinaisPombo_computaEmTempoPolinomial disponibilidadeTres_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, disponibilidadeTres_tresSinais] using h
+
+/-- Cópia da fita original do estado, com o mesmo alfabeto intermediário `id`. -/
+noncomputable def idFitaEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s : EstadoPomboSerial => codificaPomboSerial s) := by
+  let I := scanCopy_computableInPolyTime (Γ := Simbolo)
+  refine
+    { tm := I.tm
+      inputAlphabet := I.inputAlphabet
+      outputAlphabet := I.outputAlphabet
+      time := I.time
+      outputsFun := ?_ }
+  intro s
+  simpa using I.outputsFun (codificaPomboSerial s)
+
+/-- Controle da seleção entre estado real e estado seguro derivado. -/
+inductive SelecaoEstadoLabel : Type
+  | inicio | copia | emite (s : Simbolo)
+  | padrao0 | padrao1 | padrao2 | pula (j : Fin 2)
+  | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- No ramo saturado, `tick,sep,sep` codifica `global=1,k=0`; depois dois
+contadores originais são descartados antes de copiar o sufixo comum. -/
+def selecaoEstadoProgram : Program Simbolo Simbolo where
+  Label := SelecaoEstadoLabel
+  main := .inicio
+  op
+    | .inicio => .popInput .invalido fun
+        | .um => .copia
+        | .zero => .padrao0
+        | _ => .invalido
+    | .copia => .popInput .fim (fun s => .emite s)
+    | .emite s => .pushOutput s .copia
+    | .padrao0 => .pushOutput .tick .padrao1
+    | .padrao1 => .pushOutput .sep .padrao2
+    | .padrao2 => .pushOutput .sep (.pula 0)
+    | .pula j => .popInput .invalido fun s =>
+        if s = .sep then if j = 0 then .pula 1 else .copia else .pula j
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração da seleção. -/
+def selecaoEstadoCfg (rotulo : SelecaoEstadoLabel) (entrada saida : List Simbolo)
+    (buffer : Option Simbolo := none) : BuilderCfg selecaoEstadoProgram :=
+  { initialCfg selecaoEstadoProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem selecaoEstado_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Cópia de uma palavra para a saída reversa. -/
+private theorem selecaoEstado_copia_eval (entrada saida : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step selecaoEstadoProgram))^[2 * entrada.length + 1]
+      (some (selecaoEstadoCfg .copia entrada saida buffer)) =
+      some (selecaoEstadoCfg .fim [] (entrada.reverse ++ saida) none) := by
+  induction entrada generalizing saida buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show 2 * (entrada.length + 1) + 1 =
+        (2 * entrada.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step selecaoEstadoProgram))^[2]
+          (some (selecaoEstadoCfg .copia (a :: entrada) saida buffer)) =
+          some (selecaoEstadoCfg .copia entrada (a :: saida) (some a)) := by rfl
+      have h := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Descarte de um dos dois primeiros contadores no ramo seguro. -/
+private theorem selecaoEstado_pula_eval (atual : Fin 2) (n : ℕ)
+    (rest saida : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step selecaoEstadoProgram))^[n + 1]
+      (some (selecaoEstadoCfg (.pula atual) (codificaContadorPombo n ++ rest) saida buffer)) =
+      some (selecaoEstadoCfg (if atual = 0 then .pula 1 else .copia) rest saida
+        (some Simbolo.sep)) := by
+  induction n generalizing buffer with
+  | zero =>
+      simp [codificaContadorPombo, selecaoEstadoCfg, selecaoEstadoProgram,
+        initialCfg, step, stepOp, flip]
+  | succ n ih =>
+      have h1 : (flip Option.bind (step selecaoEstadoProgram))^[1]
+          (some (selecaoEstadoCfg (.pula atual) (codificaContadorPombo (n + 1) ++ rest)
+            saida buffer)) =
+          some (selecaoEstadoCfg (.pula atual) (codificaContadorPombo n ++ rest)
+            saida (some Simbolo.tick)) := by
+        simp [codificaContadorPombo, List.replicate_succ, List.append_assoc,
+          selecaoEstadoCfg, selecaoEstadoProgram, initialCfg, step, stepOp, flip]
+      have h := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram))
+        h1 (ih (some Simbolo.tick))
+      simpa [Nat.add_assoc] using h
+
+/-- Passos exatos da seleção, antes da reversão. -/
+def selecaoEstadoReversaSteps (s : EstadoPomboSerial) : ℕ :=
+  if 2 ^ s.k ≤ s.global then
+    2 * (codificaPomboSerial s).length + 3
+  else
+    let resto := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    2 * resto.length + s.global + s.k + 8
+
+/-- Execução da seleção do estado real ou seguro, com saída reversa. -/
+def selecaoEstadoReversa_run (s : EstadoPomboSerial) :
+    EvalsToInTime (step selecaoEstadoProgram)
+      (initialCfg selecaoEstadoProgram (disponibilidadePombo s ++ codificaPomboSerial s))
+      (some (haltCfg selecaoEstadoProgram (codificaPomboSerial (estadoOuPadrao s)).reverse))
+      (selecaoEstadoReversaSteps s) := by
+  by_cases hpow : 2 ^ s.k ≤ s.global
+  · have hD : disponibilidadePombo s = [Simbolo.um] := by simp [disponibilidadePombo, hpow]
+    have hI : (flip Option.bind (step selecaoEstadoProgram))^[1]
+        (some (initialCfg selecaoEstadoProgram
+          (disponibilidadePombo s ++ codificaPomboSerial s))) =
+        some (selecaoEstadoCfg .copia (codificaPomboSerial s) [] (some Simbolo.um)) := by
+      simp [hD, selecaoEstadoCfg, selecaoEstadoProgram, initialCfg, step, stepOp, flip]
+    have hC := selecaoEstado_copia_eval (codificaPomboSerial s) [] (some Simbolo.um)
+    simp only [List.append_nil] at hC
+    have hZ : (flip Option.bind (step selecaoEstadoProgram))^[1]
+        (some (selecaoEstadoCfg .fim [] (codificaPomboSerial s).reverse none)) =
+        some (haltCfg selecaoEstadoProgram (codificaPomboSerial s).reverse) := by rfl
+    have h := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram))
+      (selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hI hC) hZ
+    have hclock : 1 + (2 * (codificaPomboSerial s).length + 1 + 1) =
+        selecaoEstadoReversaSteps s := by simp [selecaoEstadoReversaSteps, hpow]; omega
+    rw [hclock] at h
+    refine ⟨⟨selecaoEstadoReversaSteps s, ?_⟩, le_rfl⟩
+    simpa [estadoOuPadrao, hpow] using h
+  · have hD : disponibilidadePombo s = [Simbolo.zero] := by simp [disponibilidadePombo, hpow]
+    let R0 := codificaContadorPombo s.k ++ codificaContadorPombo s.q ++
+      codificaContadorPombo s.p ++ codificaContadorPombo s.i ++
+      codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    let R1 := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+      codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+    have hCodec : codificaPomboSerial s = codificaContadorPombo s.global ++ R0 := by
+      simp [R0, codificaPomboSerial, List.append_assoc]
+    have hI : (flip Option.bind (step selecaoEstadoProgram))^[1]
+        (some (initialCfg selecaoEstadoProgram
+          (disponibilidadePombo s ++ (codificaContadorPombo s.global ++ R0)))) =
+        some (selecaoEstadoCfg .padrao0 (codificaContadorPombo s.global ++ R0) []
+          (some Simbolo.zero)) := by
+      simp [hD, selecaoEstadoCfg, selecaoEstadoProgram, initialCfg, step, stepOp, flip]
+    have hP : (flip Option.bind (step selecaoEstadoProgram))^[3]
+        (some (selecaoEstadoCfg .padrao0 (codificaContadorPombo s.global ++ R0) []
+          (some Simbolo.zero))) =
+        some (selecaoEstadoCfg (.pula 0) (codificaContadorPombo s.global ++ R0)
+          [Simbolo.sep, Simbolo.sep, Simbolo.tick] (some Simbolo.zero)) := by rfl
+    have hS0 := selecaoEstado_pula_eval (0 : Fin 2) s.global R0
+      [Simbolo.sep, Simbolo.sep, Simbolo.tick] (some Simbolo.zero)
+    have hS1 := selecaoEstado_pula_eval (1 : Fin 2) s.k R1
+      [Simbolo.sep, Simbolo.sep, Simbolo.tick] (some Simbolo.sep)
+    have hR0 : R0 = codificaContadorPombo s.k ++ R1 := by simp [R0, R1, List.append_assoc]
+    simp only [if_neg (by decide : (1 : Fin 2) ≠ 0)] at hS1
+    rw [← hR0] at hS1
+    have hC := selecaoEstado_copia_eval R1 [Simbolo.sep, Simbolo.sep, Simbolo.tick]
+      (some Simbolo.sep)
+    have hZ : (flip Option.bind (step selecaoEstadoProgram))^[1]
+        (some (selecaoEstadoCfg .fim []
+          (R1.reverse ++ [Simbolo.sep, Simbolo.sep, Simbolo.tick]) none)) =
+        some (haltCfg selecaoEstadoProgram
+          (R1.reverse ++ [Simbolo.sep, Simbolo.sep, Simbolo.tick])) := by rfl
+    have hIP := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hI hP
+    have hIP0 := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hIP hS0
+    have hIP01 := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hIP0 hS1
+    have hIPC := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hIP01 hC
+    have h := selecaoEstado_compor (flip Option.bind (step selecaoEstadoProgram)) hIPC hZ
+    have hclock : 1 + (2 * R1.length + 1 + (s.k + 1 +
+        (s.global + 1 + (3 + 1)))) = selecaoEstadoReversaSteps s := by
+      simp [selecaoEstadoReversaSteps, hpow, R1]
+      omega
+    rw [hclock] at h
+    have hout : R1.reverse ++ [Simbolo.sep, Simbolo.sep, Simbolo.tick] =
+        (codificaPomboSerial (estadoOuPadrao s)).reverse := by
+      simp [R1, estadoOuPadrao, estadoPomboNaoSaturadoDe, hpow,
+        codificaPomboSerial, codificaContadorPombo, List.reverse_append, List.append_assoc]
+    rw [← hout]
+    rw [hCodec]
+    exact ⟨⟨selecaoEstadoReversaSteps s, h⟩, le_rfl⟩
+
+/-- Cota linear da seleção direta, incluindo o estado seguro. -/
+theorem selecaoEstadoReversaSteps_le (s : EstadoPomboSerial) :
+    selecaoEstadoReversaSteps s ≤ 2 * (codificaPomboSerial s).length + 4 := by
+  by_cases hpow : 2 ^ s.k ≤ s.global
+  · simp [selecaoEstadoReversaSteps, hpow]
+  · simp [selecaoEstadoReversaSteps, hpow, codificaPomboSerial,
+      codificaContadorPombo, List.length_append]
+    omega
+
+/-- Seleção direta com saída reversa e relógio `2X+4`. -/
+noncomputable def selecaoEstadoReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime
+      (fun s : EstadoPomboSerial => disponibilidadePombo s ++ codificaPomboSerial s) id
+      (fun s => (codificaPomboSerial (estadoOuPadrao s)).reverse) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 4
+  refine
+    { tm := compile selecaoEstadoProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime selecaoEstadoProgram (selecaoEstadoReversa_run s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile selecaoEstadoProgram)
+      (disponibilidadePombo s ++ codificaPomboSerial s)
+      (some (codificaPomboSerial (estadoOuPadrao s)).reverse)
+      (selecaoEstadoReversaSteps s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  have hb := selecaoEstadoReversaSteps_le s
+  have hd : (disponibilidadePombo s).length = 1 := by
+    by_cases hpow : 2 ^ s.k ≤ s.global <;> simp [disponibilidadePombo, hpow]
+  simp [tempo, List.length_append, hd, Polynomial.eval_add, Polynomial.eval_mul,
+    Polynomial.eval_ofNat, Polynomial.eval_X]
+  omega
+
+/-- Seleção total do estado, já na ordem canônica. -/
+noncomputable def selecaoEstado_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => codificaPomboSerial (estadoOuPadrao s)) := by
+  let D := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    disponibilidadePombo_computaEmTempoPolinomial idFitaEstado_computaEmTempoPolinomial
+  let DT : Turing.TM2ComputableInPolyTime codificaPomboSerial
+      (fun s : EstadoPomboSerial => disponibilidadePombo s ++ codificaPomboSerial s) id := by
+    refine
+      { tm := D.tm
+        inputAlphabet := D.inputAlphabet
+        outputAlphabet := D.outputAlphabet
+        time := D.time
+        outputsFun := ?_ }
+    intro s
+    exact D.outputsFun s
+  let C0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch DT
+    selecaoEstadoReversa_computaEmTempoPolinomial
+  let C := Classical.choice C0
+  let R0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch C
+    (reverse_computableInPolyTime (Γ := Simbolo))
+  let R := Classical.choice R0
+  refine
+    { tm := R.tm
+      inputAlphabet := R.inputAlphabet
+      outputAlphabet := R.outputAlphabet
+      time := R.time
+      outputsFun := ?_ }
+  intro s
+  have h := R.outputsFun s
+  simpa [Function.comp_def] using h
+
+/-- A mesma seleção, tipada pela prova interna de disponibilidade. -/
+noncomputable def selecaoEstadoTipada_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial
+      (fun e : EstadoCasaDisponivel => codificaPomboSerial e.1) estadoOuPadraoDisponivel := by
+  let M := selecaoEstado_computaEmTempoPolinomial
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  simpa [estadoOuPadraoDisponivel] using M.outputsFun s
+
+/-- Cláusula produzida pelo estado real ou pelo estado seguro selecionado. -/
+def clausulaEsperadaEscolhida (s : EstadoPomboSerial) : List Simbolo :=
+  codificaClausula (clausulaCrua (estadoOuPadrao s).k (estadoOuPadrao s).p
+    (estadoOuPadrao s).q (casaNumerica (estadoOuPadrao s).k (estadoOuPadrao s).i))
+
+/-- Execução da cláusula esperada sobre o estado escolhido, sem prova externa. -/
+noncomputable def clausulaEsperadaEscolhida_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id clausulaEsperadaEscolhida := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    selecaoEstadoTipada_computaEmTempoPolinomial
+    clausulaEsperadaDeEstado_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, clausulaEsperadaEscolhida, estadoOuPadraoDisponivel] using h
+
+/-- Codec não ambíguo da cláusula opcional: `none=[none]`, enquanto
+`some []=[none,none]`. -/
+def codificaOpcaoClausula : Option (List Simbolo) → List (Option Simbolo)
+  | none => [none]
+  | some w => w.map some ++ [none, none]
+
+/-- Resultado total: a cláusula ideal no ramo disponível e `none` no saturado. -/
+def clausulaEsperadaTotal (s : EstadoPomboSerial) : Option (List Simbolo) :=
+  if 2 ^ s.k ≤ s.global then
+    some (codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)))
+  else none
+
+/-- Controle do pós-processador que descarta a saída do estado seguro. -/
+inductive PosClausulaLabel : Type
+  | inicio | copia | emite (s : Simbolo) | drena | marca | marcaFinal | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- O ramo `zero` drena toda a cláusula segura; o ramo `um` copia a real.
+Ambos emitem um delimitador final antes de `halt`. -/
+def posClausulaProgram : Program Simbolo (Option Simbolo) where
+  Label := PosClausulaLabel
+  main := .inicio
+  op
+    | .inicio => .popInput .invalido fun
+        | .um => .copia
+        | .zero => .drena
+        | _ => .invalido
+    | .copia => .popInput .marca (fun s => .emite s)
+    | .emite s => .pushOutput (some s) .copia
+    | .drena => .popInput .marcaFinal (fun _ => .drena)
+    | .marca => .pushOutput none .marcaFinal
+    | .marcaFinal => .pushOutput none .fim
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração do pós-processador. -/
+def posClausulaCfg (rotulo : PosClausulaLabel) (entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo := none) :
+    BuilderCfg posClausulaProgram :=
+  { initialCfg posClausulaProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem posClausula_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Cópia da cláusula real para `Option Simbolo`, em ordem reversa. -/
+private theorem posClausula_copia_eval (entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo) :
+    (flip Option.bind (step posClausulaProgram))^[2 * entrada.length + 1]
+      (some (posClausulaCfg .copia entrada saida buffer)) =
+      some (posClausulaCfg .marca [] ((entrada.map some).reverse ++ saida) none) := by
+  induction entrada generalizing saida buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show 2 * (entrada.length + 1) + 1 =
+        (2 * entrada.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step posClausulaProgram))^[2]
+          (some (posClausulaCfg .copia (a :: entrada) saida buffer)) =
+          some (posClausulaCfg .copia entrada (some a :: saida) (some a)) := by rfl
+      have h := posClausula_compor (flip Option.bind (step posClausulaProgram))
+        h2 (ih (some a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Drenagem completa da cláusula do estado seguro. -/
+private theorem posClausula_drena_eval (entrada : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option Simbolo) :
+    (flip Option.bind (step posClausulaProgram))^[entrada.length + 1]
+      (some (posClausulaCfg .drena entrada saida buffer)) =
+      some (posClausulaCfg .marcaFinal [] saida none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 = (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (posClausulaCfg .drena (a :: entrada) saida buffer)) =
+          some (posClausulaCfg .drena entrada saida (some a)) := by rfl
+      exact posClausula_compor (flip Option.bind (step posClausulaProgram)) h1 (ih (some a))
+
+/-- Passos exatos do pós-processador antes da reversão. -/
+def posClausulaSteps (b : Bool) (w : List Simbolo) : ℕ :=
+  if b then 2 * w.length + 5 else w.length + 4
+
+/-- Execução total: preserva a cláusula real ou descarta a segura. -/
+def posClausula_run (b : Bool) (w : List Simbolo) :
+    EvalsToInTime (step posClausulaProgram)
+      (initialCfg posClausulaProgram ([if b then Simbolo.um else Simbolo.zero] ++ w))
+      (some (haltCfg posClausulaProgram
+        (if b then (codificaOpcaoClausula (some w)).reverse else codificaOpcaoClausula none)))
+      (posClausulaSteps b w) := by
+  cases b with
+  | true =>
+      have hI : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (initialCfg posClausulaProgram (Simbolo.um :: w))) =
+          some (posClausulaCfg .copia w [] (some Simbolo.um)) := by rfl
+      have hC := posClausula_copia_eval w [] (some Simbolo.um)
+      simp only [List.append_nil] at hC
+      have hM : (flip Option.bind (step posClausulaProgram))^[2]
+          (some (posClausulaCfg .marca [] (w.map some).reverse none)) =
+          some (posClausulaCfg .fim [] ([none, none] ++ (w.map some).reverse) none) := by rfl
+      have hZ : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (posClausulaCfg .fim [] ([none, none] ++ (w.map some).reverse) none)) =
+          some (haltCfg posClausulaProgram ([none, none] ++ (w.map some).reverse)) := by rfl
+      have h := posClausula_compor (flip Option.bind (step posClausulaProgram))
+        (posClausula_compor (flip Option.bind (step posClausulaProgram))
+          (posClausula_compor (flip Option.bind (step posClausulaProgram)) hI hC) hM) hZ
+      have hclock : 1 + (2 + (2 * w.length + 1 + 1)) = posClausulaSteps true w := by
+        simp [posClausulaSteps]
+        omega
+      rw [hclock] at h
+      refine ⟨⟨posClausulaSteps true w, ?_⟩, le_rfl⟩
+      simpa [codificaOpcaoClausula, List.reverse_append, List.append_assoc] using h
+  | false =>
+      have hI : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (initialCfg posClausulaProgram (Simbolo.zero :: w))) =
+          some (posClausulaCfg .drena w [] (some Simbolo.zero)) := by rfl
+      have hD := posClausula_drena_eval w [] (some Simbolo.zero)
+      have hM : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (posClausulaCfg .marcaFinal [] [] none)) =
+          some (posClausulaCfg .fim [] [none] none) := by rfl
+      have hZ : (flip Option.bind (step posClausulaProgram))^[1]
+          (some (posClausulaCfg .fim [] [none] none)) =
+          some (haltCfg posClausulaProgram [none]) := by rfl
+      have h := posClausula_compor (flip Option.bind (step posClausulaProgram))
+        (posClausula_compor (flip Option.bind (step posClausulaProgram))
+          (posClausula_compor (flip Option.bind (step posClausulaProgram)) hI hD) hM) hZ
+      have hclock : 1 + (1 + (w.length + 1 + 1)) = posClausulaSteps false w := by
+        simp [posClausulaSteps]
+        omega
+      rw [hclock] at h
+      exact ⟨⟨posClausulaSteps false w, h⟩, le_rfl⟩
+
+/-- Pós-processador direto com relógio `2X+4`. -/
+noncomputable def posClausulaReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime
+      (fun p : Bool × List Simbolo => [if p.1 then Simbolo.um else Simbolo.zero] ++ p.2) id
+      (fun p => if p.1 then (codificaOpcaoClausula (some p.2)).reverse
+        else codificaOpcaoClausula none) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 4
+  refine
+    { tm := compile posClausulaProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro p
+  rcases p with ⟨b, w⟩
+  have h := compile_evalsToInTime posClausulaProgram (posClausula_run b w)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile posClausulaProgram)
+      ([if b then Simbolo.um else Simbolo.zero] ++ w)
+      (some (if b then (codificaOpcaoClausula (some w)).reverse
+        else codificaOpcaoClausula none)) (posClausulaSteps b w) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  cases b with
+  | false =>
+      simp [tempo, posClausulaSteps, Polynomial.eval_add, Polynomial.eval_mul,
+        Polynomial.eval_ofNat, Polynomial.eval_X]
+      omega
+  | true =>
+      simp [tempo, posClausulaSteps, Polynomial.eval_add, Polynomial.eval_mul,
+        Polynomial.eval_ofNat, Polynomial.eval_X]
+
+/-- No ramo disponível, a seleção não altera o estado nem a cláusula. -/
+theorem clausulaEsperadaEscolhida_real {s : EstadoPomboSerial}
+    (hpow : 2 ^ s.k ≤ s.global) :
+    clausulaEsperadaEscolhida s =
+      codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)) := by
+  simp [clausulaEsperadaEscolhida, estadoOuPadrao, hpow]
+
+/-- A condição usada pela máquina é equivalente à saturação da casa original. -/
+theorem clausulaEsperadaTotal_of_none {s : EstadoPomboSerial}
+    (hc : casaNumericaLimitada s.k s.global s.i = none) : clausulaEsperadaTotal s = none := by
+  unfold clausulaEsperadaTotal
+  rw [if_neg]
+  intro hpow
+  rw [casaNumericaLimitada_some (i := s.i) hpow] at hc
+  contradiction
+
+/-- No caso disponível, a resposta total é exatamente a cláusula ideal. -/
+theorem clausulaEsperadaTotal_of_some {s : EstadoPomboSerial} {casa : List Bool}
+    (hc : casaNumericaLimitada s.k s.global s.i = some casa) :
+    clausulaEsperadaTotal s =
+      some (codificaClausula (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i))) := by
+  have hpow : 2 ^ s.k ≤ s.global := by
+    by_contra hn
+    have hmin : min (2 ^ s.k) (s.global + 1) = s.global + 1 := by
+      apply min_eq_right
+      omega
+    simp [casaNumericaLimitada, potenciaLimitada_eq_min, hmin] at hc
+  simp [clausulaEsperadaTotal, hpow]
+
+/-- O codec distingue explicitamente saturação de uma cláusula vazia presente. -/
+theorem codificaOpcaoClausula_none_ne_some_nil :
+    codificaOpcaoClausula none ≠ codificaOpcaoClausula (some []) := by decide
+
+/-- Totalização polinomial da cláusula esperada sobre todo estado serializado. -/
+noncomputable def clausulaEsperadaTotal_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => codificaOpcaoClausula (clausulaEsperadaTotal s)) := by
+  let D := fixedPairSameInputConcat_computableInPolyTime
+    simboloClausulaPar simboloClausulaDePar simboloClausulaDePar_par
+    disponibilidadePombo_computaEmTempoPolinomial clausulaEsperadaEscolhida_computaEmTempoPolinomial
+  let DT : Turing.TM2ComputableInPolyTime codificaPomboSerial
+      (fun p : Bool × List Simbolo => [if p.1 then Simbolo.um else Simbolo.zero] ++ p.2)
+      (fun s : EstadoPomboSerial => (2 ^ s.k ≤ s.global, clausulaEsperadaEscolhida s)) := by
+    refine
+      { tm := D.tm
+        inputAlphabet := D.inputAlphabet
+        outputAlphabet := D.outputAlphabet
+        time := D.time
+        outputsFun := ?_ }
+    intro s
+    have h := D.outputsFun s
+    by_cases hpow : 2 ^ s.k ≤ s.global <;> simp [disponibilidadePombo, hpow] at h ⊢ <;> exact h
+  let C0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch DT
+    posClausulaReversa_computaEmTempoPolinomial
+  let C := Classical.choice C0
+  let R0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch C
+    (reverse_computableInPolyTime (Γ := Option Simbolo))
+  let R := Classical.choice R0
+  refine
+    { tm := R.tm
+      inputAlphabet := R.inputAlphabet
+      outputAlphabet := R.outputAlphabet
+      time := R.time
+      outputsFun := ?_ }
+  intro s
+  have h := R.outputsFun s
+  by_cases hpow : 2 ^ s.k ≤ s.global
+  · have hr := clausulaEsperadaEscolhida_real hpow
+    simpa [Function.comp_def, hpow, hr, clausulaEsperadaTotal] using h
+  · simpa [Function.comp_def, hpow, clausulaEsperadaTotal, codificaOpcaoClausula] using h
+
+end ClausulaTotalPombo
+
+section ParComparacaoCompleto
+
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- Entrada delimitada das duas fitas no caso apto; é literalmente o codec público
+da presença do par, portanto `none` nunca é usado como dado interno. -/
+def codificaParFitasComparacao (fitas : List Simbolo × List Simbolo) :
+    List (Option Simbolo) :=
+  codificaPreparacaoComparacao (some fitas)
+
+/-- União operacional apta: preserva exatamente as duas fitas e seus delimitadores.
+A cópia já verificada fornece execução, limpeza de recursos e relógio polinomial. -/
+noncomputable def uneFitasComparacao_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaParFitasComparacao id
+      (fun fitas : List Simbolo × List Simbolo =>
+        codificaPreparacaoComparacao (some fitas)) := by
+  let I := scanCopy_computableInPolyTime (Γ := Option Simbolo)
+  refine
+    { tm := I.tm
+      inputAlphabet := I.inputAlphabet
+      outputAlphabet := I.outputAlphabet
+      time := I.time
+      outputsFun := ?_ }
+  intro fitas
+  simpa [codificaParFitasComparacao] using
+    I.outputsFun (codificaParFitasComparacao fitas)
+
+end ParComparacaoCompleto
+
+section FusaoPreparacaoPombo
+
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- O nono par de frames representa o delimitador `none`; os outros oito são os
+símbolos concretos.  Assim as três saídas podem compartilhar o mesmo alfabeto. -/
+def opcaoSimboloClausulaPar : Option Simbolo → UnaryFrameSym × UnaryFrameSym
+  | some s => simboloClausulaPar s
+  | none => (.frameEnd, .frameEnd)
+
+def opcaoSimboloClausulaDePar : UnaryFrameSym → UnaryFrameSym → Option Simbolo
+  | .frameEnd, .frameEnd => none
+  | a, b => some (simboloClausulaDePar a b)
+
+@[simp] theorem opcaoSimboloClausulaDePar_par (x : Option Simbolo) :
+    opcaoSimboloClausulaDePar
+      (opcaoSimboloClausulaPar x).1 (opcaoSimboloClausulaPar x).2 = x := by
+  cases x with
+  | none => rfl
+  | some s => cases s <;> rfl
+
+/-- Os três dados necessários para a decisão local, sem decodificar a fita original. -/
+abbrev EntradaFusaoPreparacao :=
+  (StatusPomboSerial × Option (List (ℕ × Bool) × FormulaCrua)) × Option (List Simbolo)
+
+def entradaFusaoPreparacao (s : EstadoPomboSerial) : EntradaFusaoPreparacao :=
+  ((s.status, separaCabecaFormula s.resto), clausulaEsperadaTotal s)
+
+def codificaEntradaFusaoPreparacao (x : EntradaFusaoPreparacao) : List (Option Simbolo) :=
+  (codificaStatusPombo x.1.1).map some ++
+    codificaSeparacaoCabeca x.1.2 ++ codificaOpcaoClausula x.2
+
+/-- A fusão só produz um par no estado andando, com cabeça e casa disponíveis. -/
+def fundePreparacao (x : EntradaFusaoPreparacao) :
+    Option (List Simbolo × List Simbolo) :=
+  match x.1.1, x.1.2, x.2 with
+  | .andando, some (C, _), some esperada => some (codificaClausula C, esperada)
+  | _, _, _ => none
+
+/-- A tripla calculada pelas máquinas existentes tem exatamente a semântica da
+preparação pura, inclusive nos três casos de ausência. -/
+theorem fundePreparacao_entrada (s : EstadoPomboSerial) :
+    fundePreparacao (entradaFusaoPreparacao s) = preparaComparacaoPombo s := by
+  cases hs : s.status with
+  | pronto r => simp [entradaFusaoPreparacao, fundePreparacao, preparaComparacaoPombo, hs]
+  | andando =>
+      cases hr : s.resto with
+      | nil =>
+          simp [entradaFusaoPreparacao, fundePreparacao, preparaComparacaoPombo,
+            hs, hr, separaCabecaFormula]
+      | cons C rest =>
+          by_cases hpow : 2 ^ s.k ≤ s.global
+          · simp [entradaFusaoPreparacao, fundePreparacao, preparaComparacaoPombo,
+              hs, hr, separaCabecaFormula, casaNumericaLimitada_some hpow,
+              clausulaEsperadaTotal, hpow]
+          · have hc : casaNumericaLimitada s.k s.global s.i = none :=
+              casaNumericaLimitada_none (by omega)
+            simp [entradaFusaoPreparacao, fundePreparacao, preparaComparacaoPombo,
+              hs, hr, separaCabecaFormula, hc, clausulaEsperadaTotal, hpow]
+
+/-- Levantamento símbolo a símbolo do status para o alfabeto opcional. -/
+def elevaStatusPomboBody : LoopBody Simbolo (Option Simbolo) where
+  emit s := [some s]
+  cost _ := 1
+  emit_length_le_cost _ := by simp
+
+noncomputable def projetaStatusPomboOpcional_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s : EstadoPomboSerial => (projetaStatusPombo s).map some) := by
+  let C0 := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    projetaStatusPombo_computaEmTempoPolinomial
+    (boundedLoop_computableInPolyTime elevaStatusPomboBody)
+  let C := Classical.choice C0
+  refine
+    { tm := C.tm
+      inputAlphabet := C.inputAlphabet
+      outputAlphabet := C.outputAlphabet
+      time := C.time
+      outputsFun := ?_ }
+  intro s
+  have h := C.outputsFun s
+  have hmap : (projetaStatusPombo s).flatMap elevaStatusPomboBody.emit =
+      (projetaStatusPombo s).map some := by
+    induction projetaStatusPombo s with
+    | nil => rfl
+    | cons a w ih =>
+        change some a :: w.flatMap elevaStatusPomboBody.emit = some a :: w.map some
+        rw [ih]
+  simp only [Function.comp_apply, id_eq] at h
+  rw [hmap] at h
+  exact h
+
+/-- Concatenação de status, cabeça/cauda e cláusula esperada total sobre a mesma entrada
+serializada, com saída no codec `codificaEntradaFusaoPreparacao`. -/
+noncomputable def entradaFusaoPreparacao_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaEntradaFusaoPreparacao
+      entradaFusaoPreparacao := by
+  let SH := fixedPairSameInputConcat_computableInPolyTime
+    opcaoSimboloClausulaPar opcaoSimboloClausulaDePar opcaoSimboloClausulaDePar_par
+    projetaStatusPomboOpcional_computaEmTempoPolinomial
+    separaCabecaFormulaDeEstado_computaEmTempoPolinomial
+  let SHE := fixedPairSameInputConcat_computableInPolyTime
+    opcaoSimboloClausulaPar opcaoSimboloClausulaDePar opcaoSimboloClausulaDePar_par
+    SH clausulaEsperadaTotal_computaEmTempoPolinomial
+  refine
+    { tm := SHE.tm
+      inputAlphabet := SHE.inputAlphabet
+      outputAlphabet := SHE.outputAlphabet
+      time := SHE.time
+      outputsFun := ?_ }
+  intro s
+  have h := SHE.outputsFun s
+  simpa [entradaFusaoPreparacao, codificaEntradaFusaoPreparacao,
+    cabecaCaudaFormulaDeEstado, projetaStatusPombo, List.append_assoc] using h
+
+open StateTransition
+
+/-- Controle da fusão das três fitas já preparadas.  A cabeça e a cláusula
+esperada ficam em recursos auxiliares até que a presença das duas esteja
+confirmada; assim nenhum prefixo precisa ser apagado da saída. -/
+inductive FusaoPreparacaoLabel : Type
+  | statusZero | statusUm
+  | inicioCabeca | leCabeca | guardaCabeca (s : Simbolo)
+  | drenaCauda
+  | inicioEsperada | posPrimeiroNoneEsperada
+  | leEsperada | guardaEsperada (s : Simbolo) | fechaEsperada
+  | restauraCabeca | emiteCabeca | emiteCabecaSimbolo (s : Option Simbolo)
+  | marcaCabeca
+  | restauraEsperada | emiteEsperada | emiteEsperadaSimbolo (s : Option Simbolo)
+  | marcaEsperada
+  | drenaRejeicao | limpaCabecaAusencia | emiteAusencia
+  | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- A saída nasce reversa.  No ramo apto, a ordem das emissões é cabeça,
+separador, cláusula esperada e separador final. -/
+def fusaoPreparacaoProgram : Program (Option Simbolo) (Option Simbolo) where
+  Label := FusaoPreparacaoLabel
+  main := .statusZero
+  op
+    | .statusZero => .popInput .invalido fun
+        | some .um => .statusUm
+        | _ => .drenaRejeicao
+    | .statusUm => .popInput .invalido fun
+        | some .um => .inicioCabeca
+        | _ => .drenaRejeicao
+    | .inicioCabeca => .popInput .invalido fun
+        | some s => .guardaCabeca s
+        | none => .drenaRejeicao
+    | .leCabeca => .popInput .invalido fun
+        | some s => .guardaCabeca s
+        | none => .drenaCauda
+    | .guardaCabeca s => .pushWork₁ (some s) .leCabeca
+    | .drenaCauda => .popInput .invalido fun
+        | some _ => .drenaCauda
+        | none => .inicioEsperada
+    | .inicioEsperada => .popInput .invalido fun
+        | some s => .guardaEsperada s
+        | none => .posPrimeiroNoneEsperada
+    | .posPrimeiroNoneEsperada => .popInput .limpaCabecaAusencia fun
+        | none => .restauraCabeca
+        | some _ => .invalido
+    | .leEsperada => .popInput .invalido fun
+        | some s => .guardaEsperada s
+        | none => .fechaEsperada
+    | .guardaEsperada s => .pushWork₂ (some s) .leEsperada
+    | .fechaEsperada => .popInput .invalido fun
+        | none => .restauraCabeca
+        | some _ => .invalido
+    | .restauraCabeca => .moveWork₁Input .emiteCabeca (fun _ => .restauraCabeca)
+    | .emiteCabeca => .popInput .marcaCabeca (fun s => .emiteCabecaSimbolo s)
+    | .emiteCabecaSimbolo s => .pushOutput s .emiteCabeca
+    | .marcaCabeca => .pushOutput none .restauraEsperada
+    | .restauraEsperada => .moveWork₂Input .emiteEsperada (fun _ => .restauraEsperada)
+    | .emiteEsperada => .popInput .marcaEsperada (fun s => .emiteEsperadaSimbolo s)
+    | .emiteEsperadaSimbolo s => .pushOutput s .emiteEsperada
+    | .marcaEsperada => .pushOutput none .fim
+    | .drenaRejeicao => .popInput .emiteAusencia (fun _ => .drenaRejeicao)
+    | .limpaCabecaAusencia => .popWork₁ .emiteAusencia (fun _ => .limpaCabecaAusencia)
+    | .emiteAusencia => .pushOutput none .fim
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração explícita da fusão; as duas fitas de trabalho guardam as duas
+palavras até a decisão de presença. -/
+def fusaoPreparacaoCfg (rotulo : FusaoPreparacaoLabel)
+    (entrada saida trabalho₁ trabalho₂ : List (Option Simbolo))
+    (buffer₁ buffer₂ : Option (Option Simbolo) := none) :
+    BuilderCfg fusaoPreparacaoProgram :=
+  { initialCfg fusaoPreparacaoProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer₁
+    buffer₂ := buffer₂
+    output := saida
+    work₁ := trabalho₁
+    work₂ := trabalho₂ }
+
+private theorem fusaoPreparacao_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Drenagem de uma rejeição antes de qualquer alocação auxiliar. -/
+private theorem fusaoPreparacao_drenaRejeicao_eval
+    (entrada : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[entrada.length + 1]
+      (some (fusaoPreparacaoCfg .drenaRejeicao entrada [] [] [] buffer)) =
+      some (fusaoPreparacaoCfg .emiteAusencia [] [] [] [] none) := by
+  induction entrada generalizing buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show entrada.length + 1 + 1 =
+        (entrada.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+          (some (fusaoPreparacaoCfg .drenaRejeicao (a :: entrada) [] [] [] buffer)) =
+          some (fusaoPreparacaoCfg .drenaRejeicao entrada [] [] [] (some a)) := by rfl
+      exact fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h1 (ih (some a))
+
+/-- Rejeição completa, inclusive emissão de `[none]` e parada limpa. -/
+private theorem fusaoPreparacao_rejeicao_halt_eval
+    (entrada : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[entrada.length + 3]
+      (some (fusaoPreparacaoCfg .drenaRejeicao entrada [] [] [] buffer)) =
+      some (haltCfg fusaoPreparacaoProgram [none]) := by
+  have hD := fusaoPreparacao_drenaRejeicao_eval entrada buffer
+  have hE : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+      (some (fusaoPreparacaoCfg .emiteAusencia [] [] [] [] none)) =
+      some (fusaoPreparacaoCfg .fim [] [none] [] [] none) := by rfl
+  have hZ : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+      (some (fusaoPreparacaoCfg .fim [] [none] [] [] none)) =
+      some (haltCfg fusaoPreparacaoProgram [none]) := by rfl
+  have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+    (fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram)) hD hE) hZ
+  have hclock : 1 + (1 + (entrada.length + 1)) = entrada.length + 3 := by omega
+  rw [hclock] at h
+  exact h
+
+/-- Limpeza da cabeça guardada quando a cláusula esperada está ausente. -/
+private theorem fusaoPreparacao_limpaCabeca_eval
+    (trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[trabalho.length + 1]
+      (some (fusaoPreparacaoCfg .limpaCabecaAusencia [] [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .emiteAusencia [] [] [] [] none) := by
+  induction trabalho generalizing buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show trabalho.length + 1 + 1 =
+        (trabalho.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+          (some (fusaoPreparacaoCfg .limpaCabecaAusencia [] [] (a :: trabalho) [] buffer)) =
+          some (fusaoPreparacaoCfg .limpaCabecaAusencia [] [] trabalho [] (some a)) := by rfl
+      exact fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h1 (ih (some a))
+
+/-- Saturação: a cabeça é descartada e nunca reaparece como fita padrão. -/
+private theorem fusaoPreparacao_ausenciaComCabeca_halt_eval
+    (trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[trabalho.length + 3]
+      (some (fusaoPreparacaoCfg .limpaCabecaAusencia [] [] trabalho [] buffer)) =
+      some (haltCfg fusaoPreparacaoProgram [none]) := by
+  have hD := fusaoPreparacao_limpaCabeca_eval trabalho buffer
+  have hE : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+      (some (fusaoPreparacaoCfg .emiteAusencia [] [] [] [] none)) =
+      some (fusaoPreparacaoCfg .fim [] [none] [] [] none) := by rfl
+  have hZ : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+      (some (fusaoPreparacaoCfg .fim [] [none] [] [] none)) =
+      some (haltCfg fusaoPreparacaoProgram [none]) := by rfl
+  have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+    (fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram)) hD hE) hZ
+  have hclock : 1 + (1 + (trabalho.length + 1)) = trabalho.length + 3 := by omega
+  rw [hclock] at h
+  exact h
+
+/-- Guarda a cabeça até o primeiro delimitador, sem emitir qualquer prefixo. -/
+private theorem fusaoPreparacao_cabeca_eval (atual : List Simbolo)
+    (rest trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * atual.length + 1]
+      (some (fusaoPreparacaoCfg .leCabeca
+        (atual.map some ++ none :: rest) [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .drenaCauda rest []
+        ((atual.map some).reverse ++ trabalho) [] (some none)) := by
+  induction atual generalizing trabalho buffer with
+  | nil =>
+      simp [fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp, flip]
+  | cons a atual ih =>
+      rw [List.length_cons, show 2 * (atual.length + 1) + 1 =
+        (2 * atual.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+          (some (fusaoPreparacaoCfg .leCabeca
+            ((a :: atual).map some ++ none :: rest) [] trabalho [] buffer)) =
+          some (fusaoPreparacaoCfg .leCabeca
+            (atual.map some ++ none :: rest) [] (some a :: trabalho) []
+            (some (some a))) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h2 (ih (some a :: trabalho) (some (some a)))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Início de uma cabeça concretamente não vazia; depois do primeiro símbolo o
+estado de continuação interpreta o `none` seguinte como delimitador. -/
+private theorem fusaoPreparacao_cabecaInicial_eval (a : Simbolo)
+    (atual : List Simbolo) (rest trabalho : List (Option Simbolo))
+    (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * (atual.length + 1) + 1]
+      (some (fusaoPreparacaoCfg .inicioCabeca
+        ((some a :: atual.map some) ++ none :: rest) [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .drenaCauda rest []
+        ((some a :: atual.map some).reverse ++ trabalho) [] (some none)) := by
+  rw [show 2 * (atual.length + 1) + 1 = (2 * atual.length + 1) + 2 by omega]
+  have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+      (some (fusaoPreparacaoCfg .inicioCabeca
+        ((some a :: atual.map some) ++ none :: rest) [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .leCabeca (atual.map some ++ none :: rest)
+        [] (some a :: trabalho) [] (some (some a))) := by rfl
+  have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+    h2 (fusaoPreparacao_cabeca_eval atual rest (some a :: trabalho) (some (some a)))
+  simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Versão usada pela fusão: toda cláusula codificada termina em `fimC`, mesmo
+quando seu corpo de literais é vazio. -/
+private theorem fusaoPreparacao_cabecaCodificada_eval (corpo : List Simbolo)
+    (rest trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * (corpo.length + 1) + 1]
+      (some (fusaoPreparacaoCfg .inicioCabeca
+        ((corpo ++ [Simbolo.fimC]).map some ++ none :: rest) [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .drenaCauda rest []
+        (((corpo ++ [Simbolo.fimC]).map some).reverse ++ trabalho) [] (some none)) := by
+  cases corpo with
+  | nil =>
+      simp [fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp, flip,
+        Function.iterate_succ_apply]
+  | cons a corpo =>
+      simpa [List.map_append, List.reverse_append, List.append_assoc] using
+        (fusaoPreparacao_cabecaInicial_eval a (corpo ++ [Simbolo.fimC]) rest trabalho buffer)
+
+/-- Drena toda a cauda da fórmula e para exatamente no início da opção. -/
+private theorem fusaoPreparacao_cauda_eval (cauda : List Simbolo)
+    (rest trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[cauda.length + 1]
+      (some (fusaoPreparacaoCfg .drenaCauda
+        (cauda.map some ++ none :: rest) [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .inicioEsperada rest [] trabalho [] (some none)) := by
+  induction cauda generalizing buffer with
+  | nil => rfl
+  | cons a cauda ih =>
+      rw [List.length_cons, show cauda.length + 1 + 1 =
+        (cauda.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+          (some (fusaoPreparacaoCfg .drenaCauda
+            ((a :: cauda).map some ++ none :: rest) [] trabalho [] buffer)) =
+          some (fusaoPreparacaoCfg .drenaCauda
+            (cauda.map some ++ none :: rest) [] trabalho [] (some (some a))) := by rfl
+      exact fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h1 (ih (some (some a)))
+
+/-- Lê o sufixo de uma cláusula presente depois do primeiro símbolo. -/
+private theorem fusaoPreparacao_esperadaCauda_eval (esperada : List Simbolo)
+    (trabalho₁ trabalho₂ : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * esperada.length + 2]
+      (some (fusaoPreparacaoCfg .leEsperada
+        (esperada.map some ++ [none, none]) [] trabalho₁ trabalho₂ buffer)) =
+      some (fusaoPreparacaoCfg .restauraCabeca [] [] trabalho₁
+        ((esperada.map some).reverse ++ trabalho₂) (some none)) := by
+  induction esperada generalizing trabalho₂ buffer with
+  | nil => rfl
+  | cons a esperada ih =>
+      rw [List.length_cons, show 2 * (esperada.length + 1) + 2 =
+        (2 * esperada.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+          (some (fusaoPreparacaoCfg .leEsperada
+            ((a :: esperada).map some ++ [none, none]) [] trabalho₁ trabalho₂ buffer)) =
+          some (fusaoPreparacaoCfg .leEsperada
+            (esperada.map some ++ [none, none]) [] trabalho₁ (some a :: trabalho₂)
+            (some (some a))) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h2 (ih (some a :: trabalho₂) (some (some a)))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Lê qualquer cláusula presente, inclusive a palavra vazia `[none,none]`. -/
+private theorem fusaoPreparacao_esperadaSome_eval (esperada : List Simbolo)
+    (trabalho₁ trabalho₂ : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * esperada.length + 2]
+      (some (fusaoPreparacaoCfg .inicioEsperada
+        (esperada.map some ++ [none, none]) [] trabalho₁ trabalho₂ buffer)) =
+      some (fusaoPreparacaoCfg .restauraCabeca [] [] trabalho₁
+        ((esperada.map some).reverse ++ trabalho₂) (some none)) := by
+  cases esperada with
+  | nil => rfl
+  | cons a esperada =>
+      rw [List.length_cons, show 2 * (esperada.length + 1) + 2 =
+        (2 * esperada.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+          (some (fusaoPreparacaoCfg .inicioEsperada
+            ((a :: esperada).map some ++ [none, none]) [] trabalho₁ trabalho₂ buffer)) =
+          some (fusaoPreparacaoCfg .leEsperada
+            (esperada.map some ++ [none, none]) [] trabalho₁ (some a :: trabalho₂)
+            (some (some a))) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h2 (fusaoPreparacao_esperadaCauda_eval esperada trabalho₁
+          (some a :: trabalho₂) (some (some a)))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Um único `none`, seguido do fim da entrada, significa saturação. -/
+private theorem fusaoPreparacao_esperadaNone_eval
+    (trabalho : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+      (some (fusaoPreparacaoCfg .inicioEsperada [none] [] trabalho [] buffer)) =
+      some (fusaoPreparacaoCfg .limpaCabecaAusencia [] [] trabalho [] none) := by
+  rfl
+
+/-- Restaura a cabeça na ordem original e esvazia `work₁`. -/
+private theorem fusaoPreparacao_restauraCabeca_eval
+    (trabalho entrada trabalho₂ : List (Option Simbolo))
+    (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[trabalho.length + 1]
+      (some (fusaoPreparacaoCfg .restauraCabeca entrada [] trabalho trabalho₂ buffer)) =
+      some (fusaoPreparacaoCfg .emiteCabeca (trabalho.reverse ++ entrada) [] []
+        trabalho₂ none) := by
+  induction trabalho generalizing entrada buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show trabalho.length + 1 + 1 =
+        (trabalho.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+          (some (fusaoPreparacaoCfg .restauraCabeca entrada [] (a :: trabalho)
+            trabalho₂ buffer)) =
+          some (fusaoPreparacaoCfg .restauraCabeca (a :: entrada) [] trabalho
+            trabalho₂ (some a)) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h1 (ih (a :: entrada) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Emite a cabeça na ordem de leitura, portanto reversa na pilha de saída. -/
+private theorem fusaoPreparacao_emiteCabeca_eval
+    (entrada saida trabalho₂ : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * entrada.length + 1]
+      (some (fusaoPreparacaoCfg .emiteCabeca entrada saida [] trabalho₂ buffer)) =
+      some (fusaoPreparacaoCfg .marcaCabeca [] (entrada.reverse ++ saida) []
+        trabalho₂ none) := by
+  induction entrada generalizing saida buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show 2 * (entrada.length + 1) + 1 =
+        (2 * entrada.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+          (some (fusaoPreparacaoCfg .emiteCabeca (a :: entrada) saida [] trabalho₂ buffer)) =
+          some (fusaoPreparacaoCfg .emiteCabeca entrada (a :: saida) [] trabalho₂
+            (some a)) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Restaura a cláusula esperada e esvazia `work₂`. -/
+private theorem fusaoPreparacao_restauraEsperada_eval
+    (trabalho entrada saida : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[trabalho.length + 1]
+      (some (fusaoPreparacaoCfg .restauraEsperada entrada saida [] trabalho none buffer)) =
+      some (fusaoPreparacaoCfg .emiteEsperada (trabalho.reverse ++ entrada) saida [] []
+        none none) := by
+  induction trabalho generalizing entrada buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show trabalho.length + 1 + 1 =
+        (trabalho.length + 1) + 1 by omega]
+      have h1 : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+          (some (fusaoPreparacaoCfg .restauraEsperada entrada saida [] (a :: trabalho)
+            none buffer)) =
+          some (fusaoPreparacaoCfg .restauraEsperada (a :: entrada) saida [] trabalho
+            none (some a)) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h1 (ih (a :: entrada) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Emite a cláusula esperada depois do separador já colocado na saída. -/
+private theorem fusaoPreparacao_emiteEsperada_eval
+    (entrada saida : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step fusaoPreparacaoProgram))^[2 * entrada.length + 1]
+      (some (fusaoPreparacaoCfg .emiteEsperada entrada saida [] [] buffer none)) =
+      some (fusaoPreparacaoCfg .marcaEsperada [] (entrada.reverse ++ saida) [] []
+        none none) := by
+  induction entrada generalizing saida buffer with
+  | nil => rfl
+  | cons a entrada ih =>
+      rw [List.length_cons, show 2 * (entrada.length + 1) + 1 =
+        (2 * entrada.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+          (some (fusaoPreparacaoCfg .emiteEsperada (a :: entrada) saida [] [] buffer none)) =
+          some (fusaoPreparacaoCfg .emiteEsperada entrada (a :: saida) [] []
+            (some a) none) := by rfl
+      have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Relógio exato da máquina reversa sobre cada uma das quatro formas semânticas. -/
+def fundePreparacaoReversaSteps (x : EntradaFusaoPreparacao) : ℕ :=
+  match x.1.1, x.1.2, x.2 with
+  | .andando, some (C, resto), some esperada =>
+      5 * (codificaClausula C).length + (codificaSoFormula resto).length +
+        5 * esperada.length + 13
+  | .andando, some (C, resto), none =>
+      3 * (codificaClausula C).length + (codificaSoFormula resto).length + 9
+  | _, _, _ => (codificaEntradaFusaoPreparacao x).length + 3
+
+/-- Execução completa da fusão, com distinção explícita entre ausência e cláusula
+vazia presente e com todos os recursos auxiliares limpos no `halt`. -/
+def fundePreparacaoReversa_run (x : EntradaFusaoPreparacao) :
+    EvalsToInTime (step fusaoPreparacaoProgram)
+      (initialCfg fusaoPreparacaoProgram (codificaEntradaFusaoPreparacao x))
+      (some (haltCfg fusaoPreparacaoProgram
+        (codificaPreparacaoComparacao (fundePreparacao x)).reverse))
+      (fundePreparacaoReversaSteps x) := by
+  rcases x with ⟨⟨status, cabeca⟩, esperada⟩
+  cases status with
+  | pronto r =>
+      cases r with
+      | none =>
+          let R := codificaSeparacaoCabeca cabeca ++ codificaOpcaoClausula esperada
+          have hI : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+              (some (initialCfg fusaoPreparacaoProgram
+                (codificaEntradaFusaoPreparacao
+                  (((StatusPomboSerial.pronto none, cabeca), esperada))))) =
+              some (fusaoPreparacaoCfg .drenaRejeicao R [] [] []
+                (some (some Simbolo.zero))) := by
+            simp [R, codificaEntradaFusaoPreparacao, codificaStatusPombo,
+              fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp,
+              flip, Function.iterate_succ_apply]
+          have hD := fusaoPreparacao_rejeicao_halt_eval R (some (some Simbolo.zero))
+          have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram)) hI hD
+          refine ⟨⟨fundePreparacaoReversaSteps
+            (((StatusPomboSerial.pronto none, cabeca), esperada)), ?_⟩, le_rfl⟩
+          convert h using 1 <;>
+            simp [fundePreparacaoReversaSteps, fundePreparacao,
+              codificaPreparacaoComparacao, codificaEntradaFusaoPreparacao,
+              codificaStatusPombo, R, List.length_append]
+      | some b =>
+          let R := codificaSeparacaoCabeca cabeca ++ codificaOpcaoClausula esperada
+          let segundo : Simbolo := if b then .litT else .litF
+          have hI : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+              (some (initialCfg fusaoPreparacaoProgram
+                (codificaEntradaFusaoPreparacao
+                  (((StatusPomboSerial.pronto (some b), cabeca), esperada))))) =
+              some (fusaoPreparacaoCfg .drenaRejeicao (some segundo :: R)
+                [] [] [] (some (some Simbolo.zero))) := by
+            cases b <;>
+              simp [R, segundo, codificaEntradaFusaoPreparacao, codificaStatusPombo,
+                fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp, flip]
+          have hD := fusaoPreparacao_rejeicao_halt_eval (some segundo :: R)
+            (some (some Simbolo.zero))
+          have h := fusaoPreparacao_compor
+            (flip Option.bind (step fusaoPreparacaoProgram)) hI hD
+          refine ⟨⟨fundePreparacaoReversaSteps
+            (((StatusPomboSerial.pronto (some b), cabeca), esperada)), ?_⟩, le_rfl⟩
+          cases b <;>
+            convert h using 1 <;>
+            simp [fundePreparacaoReversaSteps, fundePreparacao,
+              codificaPreparacaoComparacao, codificaEntradaFusaoPreparacao,
+              codificaStatusPombo, R, segundo, List.length_append]
+  | andando =>
+      cases cabeca with
+      | none =>
+          let R := codificaOpcaoClausula esperada
+          have hI : (flip Option.bind (step fusaoPreparacaoProgram))^[3]
+              (some (initialCfg fusaoPreparacaoProgram
+                (codificaEntradaFusaoPreparacao
+                  (((StatusPomboSerial.andando, none), esperada))))) =
+              some (fusaoPreparacaoCfg .drenaRejeicao R [] [] [] (some none)) := by
+            simp [R, codificaEntradaFusaoPreparacao, codificaStatusPombo,
+              codificaSeparacaoCabeca, fusaoPreparacaoCfg, fusaoPreparacaoProgram,
+              initialCfg, step, stepOp, flip, Function.iterate_succ_apply]
+          have hD := fusaoPreparacao_rejeicao_halt_eval R (some none)
+          have h := fusaoPreparacao_compor (flip Option.bind (step fusaoPreparacaoProgram)) hI hD
+          refine ⟨⟨fundePreparacaoReversaSteps
+            (((StatusPomboSerial.andando, none), esperada)), ?_⟩, le_rfl⟩
+          convert h using 1 <;>
+            simp [fundePreparacaoReversaSteps, fundePreparacao,
+              codificaPreparacaoComparacao, codificaEntradaFusaoPreparacao,
+              codificaStatusPombo, codificaSeparacaoCabeca, R]
+      | some par =>
+          rcases par with ⟨C, resto⟩
+          cases esperada with
+          | none =>
+              have hI : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+                  (some (initialCfg fusaoPreparacaoProgram
+                    (codificaEntradaFusaoPreparacao
+                      (((StatusPomboSerial.andando, some (C, resto)), none))))) =
+                  some (fusaoPreparacaoCfg .inicioCabeca
+                    ((codificaClausula C).map some ++ none ::
+                      ((codificaSoFormula resto).map some ++ none :: [none]))
+                    [] [] [] (some (some Simbolo.um))) := by
+                simp [codificaEntradaFusaoPreparacao, codificaStatusPombo,
+                  codificaSeparacaoCabeca, codificaOpcaoClausula,
+                  fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp,
+                  flip, Function.iterate_succ_apply, List.append_assoc]
+              have hH : (flip Option.bind (step fusaoPreparacaoProgram))^[
+                  2 * (codificaClausula C).length + 1]
+                  (some (fusaoPreparacaoCfg .inicioCabeca
+                    ((codificaClausula C).map some ++ none ::
+                      ((codificaSoFormula resto).map some ++ none :: [none]))
+                    [] [] [] (some (some Simbolo.um)))) =
+                  some (fusaoPreparacaoCfg .drenaCauda
+                    ((codificaSoFormula resto).map some ++ none :: [none]) []
+                    ((codificaClausula C).map some).reverse [] (some none)) := by
+                simpa [codificaClausula, List.length_append, List.map_append] using
+                  (fusaoPreparacao_cabecaCodificada_eval (C.flatMap codificaLiteral)
+                    ((codificaSoFormula resto).map some ++ none :: [none]) []
+                    (some (some Simbolo.um)))
+              have hT := fusaoPreparacao_cauda_eval (codificaSoFormula resto)
+                [none] ((codificaClausula C).map some).reverse (some none)
+              have hN := fusaoPreparacao_esperadaNone_eval
+                ((codificaClausula C).map some).reverse (some none)
+              have hD := fusaoPreparacao_ausenciaComCabeca_halt_eval
+                ((codificaClausula C).map some).reverse none
+              have h01 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) hI hH
+              have h02 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h01 hT
+              have h03 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h02 hN
+              have h := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h03 hD
+              have hclock :
+                  ((codificaClausula C).map some).reverse.length + 3 +
+                    (2 + ((codificaSoFormula resto).length + 1 +
+                      (2 * (codificaClausula C).length + 1 + 2))) =
+                  fundePreparacaoReversaSteps
+                    (((StatusPomboSerial.andando, some (C, resto)), none)) := by
+                simp only [fundePreparacaoReversaSteps, List.length_reverse,
+                  List.length_map]
+                omega
+              rw [hclock] at h
+              refine ⟨⟨fundePreparacaoReversaSteps
+                (((StatusPomboSerial.andando, some (C, resto)), none)), ?_⟩, le_rfl⟩
+              simpa [fundePreparacao, codificaPreparacaoComparacao] using h
+          | some esperada =>
+              have hI : (flip Option.bind (step fusaoPreparacaoProgram))^[2]
+                  (some (initialCfg fusaoPreparacaoProgram
+                    (codificaEntradaFusaoPreparacao
+                      (((StatusPomboSerial.andando, some (C, resto)), some esperada))))) =
+                  some (fusaoPreparacaoCfg .inicioCabeca
+                    ((codificaClausula C).map some ++ none ::
+                      ((codificaSoFormula resto).map some ++ none ::
+                        (esperada.map some ++ [none, none]))) [] [] []
+                    (some (some Simbolo.um))) := by
+                simp [codificaEntradaFusaoPreparacao, codificaStatusPombo,
+                  codificaSeparacaoCabeca, codificaOpcaoClausula,
+                  fusaoPreparacaoCfg, fusaoPreparacaoProgram, initialCfg, step, stepOp,
+                  flip, Function.iterate_succ_apply, List.append_assoc]
+              have hH : (flip Option.bind (step fusaoPreparacaoProgram))^[
+                  2 * (codificaClausula C).length + 1]
+                  (some (fusaoPreparacaoCfg .inicioCabeca
+                    ((codificaClausula C).map some ++ none ::
+                      ((codificaSoFormula resto).map some ++ none ::
+                        (esperada.map some ++ [none, none])))
+                    [] [] [] (some (some Simbolo.um)))) =
+                  some (fusaoPreparacaoCfg .drenaCauda
+                    ((codificaSoFormula resto).map some ++ none ::
+                      (esperada.map some ++ [none, none])) []
+                    ((codificaClausula C).map some).reverse [] (some none)) := by
+                simpa [codificaClausula, List.length_append, List.map_append] using
+                  (fusaoPreparacao_cabecaCodificada_eval (C.flatMap codificaLiteral)
+                    ((codificaSoFormula resto).map some ++ none ::
+                      (esperada.map some ++ [none, none])) [] (some (some Simbolo.um)))
+              have hT := fusaoPreparacao_cauda_eval (codificaSoFormula resto)
+                (esperada.map some ++ [none, none])
+                ((codificaClausula C).map some).reverse (some none)
+              have hE := fusaoPreparacao_esperadaSome_eval esperada
+                ((codificaClausula C).map some).reverse [] (some none)
+              simp only [List.append_nil] at hE
+              have hR := fusaoPreparacao_restauraCabeca_eval
+                ((codificaClausula C).map some).reverse []
+                (esperada.map some).reverse (some none)
+              simp only [List.reverse_reverse, List.append_nil] at hR
+              have hC := fusaoPreparacao_emiteCabeca_eval
+                ((codificaClausula C).map some) [] (esperada.map some).reverse none
+              simp only [List.append_nil] at hC
+              have hM : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+                  (some (fusaoPreparacaoCfg .marcaCabeca []
+                    ((codificaClausula C).map some).reverse []
+                    (esperada.map some).reverse none)) =
+                  some (fusaoPreparacaoCfg .restauraEsperada []
+                    (none :: ((codificaClausula C).map some).reverse) []
+                    (esperada.map some).reverse none none) := by rfl
+              have hRE := fusaoPreparacao_restauraEsperada_eval
+                (esperada.map some).reverse []
+                (none :: ((codificaClausula C).map some).reverse) none
+              simp only [List.reverse_reverse, List.append_nil] at hRE
+              have hCE := fusaoPreparacao_emiteEsperada_eval (esperada.map some)
+                (none :: ((codificaClausula C).map some).reverse) none
+              have hME : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+                  (some (fusaoPreparacaoCfg .marcaEsperada []
+                    ((esperada.map some).reverse ++
+                      none :: ((codificaClausula C).map some).reverse) [] [] none none)) =
+                  some (fusaoPreparacaoCfg .fim []
+                    (none :: ((esperada.map some).reverse ++
+                      none :: ((codificaClausula C).map some).reverse)) [] [] none none) := by rfl
+              have hZ : (flip Option.bind (step fusaoPreparacaoProgram))^[1]
+                  (some (fusaoPreparacaoCfg .fim []
+                    (none :: ((esperada.map some).reverse ++
+                      none :: ((codificaClausula C).map some).reverse)) [] [] none none)) =
+                  some (haltCfg fusaoPreparacaoProgram
+                    (none :: ((esperada.map some).reverse ++
+                      none :: ((codificaClausula C).map some).reverse))) := by rfl
+              have h01 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) hI hH
+              have h02 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h01 hT
+              have h03 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h02 hE
+              have h04 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h03 hR
+              have h05 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h04 hC
+              have h06 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h05 hM
+              have h07 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h06 hRE
+              have h08 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h07 hCE
+              have h09 := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h08 hME
+              have h := fusaoPreparacao_compor
+                (flip Option.bind (step fusaoPreparacaoProgram)) h09 hZ
+              have hclock :
+                  1 + (1 + (2 * (esperada.map some).length + 1 +
+                    ((esperada.map some).reverse.length + 1 +
+                      (1 + (2 * ((codificaClausula C).map some).length + 1 +
+                        (((codificaClausula C).map some).reverse.length + 1 +
+                          (2 * esperada.length + 2 +
+                            ((codificaSoFormula resto).length + 1 +
+                              (2 * (codificaClausula C).length + 1 + 2))))))))) =
+                  fundePreparacaoReversaSteps
+                    (((StatusPomboSerial.andando, some (C, resto)), some esperada)) := by
+                simp only [fundePreparacaoReversaSteps, List.length_reverse,
+                  List.length_map]
+                omega
+              rw [hclock] at h
+              refine ⟨⟨fundePreparacaoReversaSteps
+                (((StatusPomboSerial.andando, some (C, resto)), some esperada)), ?_⟩, le_rfl⟩
+              simpa [fundePreparacao, codificaPreparacaoComparacao,
+                List.reverse_append, List.append_assoc] using h
+
+/-- Cota linear uniforme; em particular, a saturação não esconde custo não
+contabilizado na limpeza da cabeça. -/
+theorem fundePreparacaoReversaSteps_le (x : EntradaFusaoPreparacao) :
+    fundePreparacaoReversaSteps x ≤
+      5 * (codificaEntradaFusaoPreparacao x).length + 13 := by
+  rcases x with ⟨⟨status, cabeca⟩, esperada⟩
+  cases status with
+  | pronto r =>
+      cases r with
+      | none =>
+          simp [fundePreparacaoReversaSteps, codificaEntradaFusaoPreparacao,
+            codificaStatusPombo, List.length_append]
+          omega
+      | some b =>
+          cases b <;>
+            simp [fundePreparacaoReversaSteps, codificaEntradaFusaoPreparacao,
+              codificaStatusPombo, List.length_append] <;> omega
+  | andando =>
+      cases cabeca with
+      | none =>
+          simp [fundePreparacaoReversaSteps, codificaEntradaFusaoPreparacao,
+            codificaStatusPombo, codificaSeparacaoCabeca]
+          omega
+      | some par =>
+          rcases par with ⟨C, resto⟩
+          cases esperada <;>
+            simp [fundePreparacaoReversaSteps, codificaEntradaFusaoPreparacao,
+              codificaStatusPombo, codificaSeparacaoCabeca, codificaOpcaoClausula,
+              List.length_append] <;> omega
+
+/-- Controlador TM2 polinomial da fusão, antes da reversão da palavra de saída. -/
+noncomputable def fundePreparacaoReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaFusaoPreparacao id
+      (fun x => (codificaPreparacaoComparacao (fundePreparacao x)).reverse) := by
+  let tempo : Polynomial ℕ := 5 * Polynomial.X + 13
+  refine
+    { tm := compile fusaoPreparacaoProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro x
+  have h := compile_evalsToInTime fusaoPreparacaoProgram (fundePreparacaoReversa_run x)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile fusaoPreparacaoProgram)
+      (codificaEntradaFusaoPreparacao x)
+      (some (codificaPreparacaoComparacao (fundePreparacao x)).reverse)
+      (fundePreparacaoReversaSteps x) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using fundePreparacaoReversaSteps_le x
+
+/-- Fusão tipada no codec canônico, já na ordem pública. -/
+noncomputable def fundePreparacao_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaEntradaFusaoPreparacao id
+      (fun x => codificaPreparacaoComparacao (fundePreparacao x)) := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    fundePreparacaoReversa_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Option Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro x
+  have h := M.outputsFun x
+  simpa [Function.comp_def] using h
+
+/-- TM2 de tempo polinomial de `codificaPomboSerial s` a
+`codificaPreparacaoComparacao (preparaComparacaoPombo s)`: a composição da entrada da fusão com a
+fusão. -/
+noncomputable def preparaComparacaoPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      saidaPreparacaoComparacaoPombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    entradaFusaoPreparacao_computaEmTempoPolinomial
+    fundePreparacao_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, saidaPreparacaoComparacaoPombo,
+    fundePreparacao_entrada] using h
+
+end FusaoPreparacaoPombo
+
+section BitComparacaoPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- A ausência de preparação é um bit falso, nunca a igualdade vazia. -/
+def decidePreparacaoComparacao : Option (List Simbolo × List Simbolo) → Bool
+  | none => false
+  | some p => decide (p.1 = p.2)
+
+/-- O bit da comparação no estado `s`: a igualdade das duas palavras de `preparaComparacaoPombo s`, e
+`false` na ausência. -/
+def bitComparacaoPombo (s : EstadoPomboSerial) : Bool :=
+  decidePreparacaoComparacao (preparaComparacaoPombo s)
+
+/-- Entrada tipada do comparador; o par distinguível `[zero],[]` é usado só na
+ausência e tem comparação falsa. -/
+def parComparacaoPreparacao : Option (List Simbolo × List Simbolo) →
+    List Simbolo × List Simbolo
+  | none => ([Simbolo.zero], [])
+  | some p => p
+
+/-- Controle da adaptadora entre o codec da opção e o codec do comparador. -/
+inductive AdaptaComparacaoLabel : Type
+  | inicio | aposPrimeiroNone
+  | emiteXs (s : Simbolo) | xs | separador
+  | separadorXsVazio (s : Simbolo) | emitePrimeiroYs (s : Simbolo)
+  | ys | emiteYs (s : Simbolo)
+  | ausenciaZero | ausenciaNone | vazioVazio
+  | limpaFinal | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- No caso presente, copia os dois blocos e o separador, mas não o delimitador
+final.  Os três primeiros estados distinguem ausência, `some([],[])` e
+`some([],y::ys)` sem confundir o primeiro `none` com uma fita vazia presente. -/
+def adaptaComparacaoProgram : Program (Option Simbolo) (Option Simbolo) where
+  Label := AdaptaComparacaoLabel
+  main := .inicio
+  op
+    | .inicio => .popInput .invalido fun
+        | some s => .emiteXs s
+        | none => .aposPrimeiroNone
+    | .aposPrimeiroNone => .popInput .ausenciaZero fun
+        | some s => .separadorXsVazio s
+        | none => .vazioVazio
+    | .emiteXs s => .pushOutput (some s) .xs
+    | .xs => .popInput .invalido fun
+        | some s => .emiteXs s
+        | none => .separador
+    | .separador => .pushOutput none .ys
+    | .separadorXsVazio s => .pushOutput none (.emitePrimeiroYs s)
+    | .emitePrimeiroYs s => .pushOutput (some s) .ys
+    | .ys => .popInput .invalido fun
+        | some s => .emiteYs s
+        | none => .limpaFinal
+    | .emiteYs s => .pushOutput (some s) .ys
+    | .ausenciaZero => .pushOutput (some Simbolo.zero) .ausenciaNone
+    | .ausenciaNone => .pushOutput none .fim
+    | .vazioVazio => .pushOutput none .limpaFinal
+    | .limpaFinal => .popInput .fim (fun _ => .invalido)
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração sem recursos auxiliares; apenas a pilha de saída é relevante. -/
+def adaptaComparacaoCfg (rotulo : AdaptaComparacaoLabel)
+    (entrada saida : List (Option Simbolo))
+    (buffer : Option (Option Simbolo) := none) : BuilderCfg adaptaComparacaoProgram :=
+  { initialCfg adaptaComparacaoProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer
+    output := saida }
+
+private theorem adaptaComparacao_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Continuação da primeira fita, incluindo a emissão do separador. -/
+private theorem adaptaComparacao_xs_eval (xs : List Simbolo)
+    (rest saida : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step adaptaComparacaoProgram))^[2 * xs.length + 2]
+      (some (adaptaComparacaoCfg .xs (xs.map some ++ none :: rest) saida buffer)) =
+      some (adaptaComparacaoCfg .ys rest
+        (none :: (xs.map some).reverse ++ saida) (some none)) := by
+  induction xs generalizing saida buffer with
+  | nil => rfl
+  | cons a xs ih =>
+      rw [List.length_cons, show 2 * (xs.length + 1) + 2 =
+        (2 * xs.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step adaptaComparacaoProgram))^[2]
+          (some (adaptaComparacaoCfg .xs
+            ((a :: xs).map some ++ none :: rest) saida buffer)) =
+          some (adaptaComparacaoCfg .xs (xs.map some ++ none :: rest)
+            (some a :: saida) (some (some a))) := by rfl
+      have h := adaptaComparacao_compor (flip Option.bind (step adaptaComparacaoProgram))
+        h2 (ih (some a :: saida) (some (some a)))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Segunda fita: o `none` final é consumido, mas não copiado. -/
+private theorem adaptaComparacao_ys_eval (ys : List Simbolo)
+    (saida : List (Option Simbolo)) (buffer : Option (Option Simbolo)) :
+    (flip Option.bind (step adaptaComparacaoProgram))^[2 * ys.length + 1]
+      (some (adaptaComparacaoCfg .ys (ys.map some ++ [none]) saida buffer)) =
+      some (adaptaComparacaoCfg .limpaFinal []
+        ((ys.map some).reverse ++ saida) (some none)) := by
+  induction ys generalizing saida buffer with
+  | nil => rfl
+  | cons a ys ih =>
+      rw [List.length_cons, show 2 * (ys.length + 1) + 1 =
+        (2 * ys.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step adaptaComparacaoProgram))^[2]
+          (some (adaptaComparacaoCfg .ys ((a :: ys).map some ++ [none]) saida buffer)) =
+          some (adaptaComparacaoCfg .ys (ys.map some ++ [none])
+            (some a :: saida) (some (some a))) := by rfl
+      have h := adaptaComparacao_compor (flip Option.bind (step adaptaComparacaoProgram))
+        h2 (ih (some a :: saida) (some (some a)))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- A leitura do fim da entrada limpa o buffer antes da parada. -/
+private theorem adaptaComparacao_limpaFinal_eval (saida : List (Option Simbolo)) :
+    (flip Option.bind (step adaptaComparacaoProgram))^[2]
+      (some (adaptaComparacaoCfg .limpaFinal [] saida (some none))) =
+      some (haltCfg adaptaComparacaoProgram saida) := by
+  rfl
+
+/-- Relógio exato da adaptadora antes da reversão da saída. -/
+def adaptaComparacaoReversaSteps : Option (List Simbolo × List Simbolo) → ℕ
+  | none => 5
+  | some (xs, ys) => 2 * xs.length + 2 * ys.length + 5
+
+/-- Execução total da adaptadora, incluindo todos os casos de fita vazia. -/
+def adaptaComparacaoReversa_run (r : Option (List Simbolo × List Simbolo)) :
+    EvalsToInTime (step adaptaComparacaoProgram)
+      (initialCfg adaptaComparacaoProgram (codificaPreparacaoComparacao r))
+      (some (haltCfg adaptaComparacaoProgram
+        (Fronteira418.parListas Simbolo (parComparacaoPreparacao r).1
+          (parComparacaoPreparacao r).2).reverse))
+      (adaptaComparacaoReversaSteps r) := by
+  cases r with
+  | none =>
+      refine ⟨⟨5, ?_⟩, le_rfl⟩
+      rfl
+  | some p =>
+      rcases p with ⟨xs, ys⟩
+      cases xs with
+      | nil =>
+          cases ys with
+          | nil =>
+              refine ⟨⟨5, ?_⟩, le_rfl⟩
+              rfl
+          | cons a ys =>
+              have hI : (flip Option.bind (step adaptaComparacaoProgram))^[4]
+                  (some (initialCfg adaptaComparacaoProgram
+                    (codificaPreparacaoComparacao (some ([], a :: ys))))) =
+                  some (adaptaComparacaoCfg .ys (ys.map some ++ [none])
+                    [some a, none] (some (some a))) := by rfl
+              have hY := adaptaComparacao_ys_eval ys [some a, none] (some (some a))
+              have hZ := adaptaComparacao_limpaFinal_eval
+                ((ys.map some).reverse ++ [some a, none])
+              have h01 := adaptaComparacao_compor
+                (flip Option.bind (step adaptaComparacaoProgram)) hI hY
+              have h := adaptaComparacao_compor
+                (flip Option.bind (step adaptaComparacaoProgram)) h01 hZ
+              have hclock : 2 + (2 * ys.length + 1 + 4) =
+                  adaptaComparacaoReversaSteps (some ([], a :: ys)) := by
+                simp only [adaptaComparacaoReversaSteps, List.length_cons,
+                  List.length_nil]
+                omega
+              rw [hclock] at h
+              refine ⟨⟨adaptaComparacaoReversaSteps (some ([], a :: ys)), ?_⟩, le_rfl⟩
+              simpa [parComparacaoPreparacao, Fronteira418.parListas,
+                List.reverse_append, List.append_assoc] using h
+      | cons a xs =>
+          have hI : (flip Option.bind (step adaptaComparacaoProgram))^[2]
+              (some (initialCfg adaptaComparacaoProgram
+                (codificaPreparacaoComparacao (some (a :: xs, ys))))) =
+              some (adaptaComparacaoCfg .xs
+                (xs.map some ++ none :: (ys.map some ++ [none]))
+                [some a] (some (some a))) := by
+            simp only [codificaPreparacaoComparacao, List.map_cons,
+              List.cons_append, List.append_assoc]
+            rfl
+          have hX := adaptaComparacao_xs_eval xs (ys.map some ++ [none])
+            [some a] (some (some a))
+          have hY := adaptaComparacao_ys_eval ys
+            (none :: (xs.map some).reverse ++ [some a]) (some none)
+          have hZ := adaptaComparacao_limpaFinal_eval
+            ((ys.map some).reverse ++ (none :: (xs.map some).reverse ++ [some a]))
+          have h01 := adaptaComparacao_compor
+            (flip Option.bind (step adaptaComparacaoProgram)) hI hX
+          have h02 := adaptaComparacao_compor
+            (flip Option.bind (step adaptaComparacaoProgram)) h01 hY
+          have h := adaptaComparacao_compor
+            (flip Option.bind (step adaptaComparacaoProgram)) h02 hZ
+          have hclock : 2 + (2 * ys.length + 1 + (2 * xs.length + 2 + 2)) =
+              adaptaComparacaoReversaSteps (some (a :: xs, ys)) := by
+            simp only [adaptaComparacaoReversaSteps, List.length_cons]
+            omega
+          rw [hclock] at h
+          refine ⟨⟨adaptaComparacaoReversaSteps (some (a :: xs, ys)), ?_⟩, le_rfl⟩
+          simpa [parComparacaoPreparacao, Fronteira418.parListas,
+            List.reverse_append, List.reverse_cons, List.append_assoc] using h
+
+/-- Cota linear uniforme da adaptadora, inclusive no ramo de ausência. -/
+theorem adaptaComparacaoReversaSteps_le (r : Option (List Simbolo × List Simbolo)) :
+    adaptaComparacaoReversaSteps r ≤
+      2 * (codificaPreparacaoComparacao r).length + 3 := by
+  cases r with
+  | none =>
+      simp [adaptaComparacaoReversaSteps, codificaPreparacaoComparacao]
+  | some p =>
+      rcases p with ⟨xs, ys⟩
+      simp only [adaptaComparacaoReversaSteps, codificaPreparacaoComparacao,
+        List.length_append, List.length_map, List.length_cons, List.length_nil]
+      omega
+
+/-- Adaptadora reversa polinomial, com relógio `2N+3`. -/
+noncomputable def adaptaComparacaoReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPreparacaoComparacao id
+      (fun r => (Fronteira418.parListas Simbolo (parComparacaoPreparacao r).1
+        (parComparacaoPreparacao r).2).reverse) := by
+  let tempo : Polynomial ℕ := 2 * Polynomial.X + 3
+  refine
+    { tm := compile adaptaComparacaoProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro r
+  have h := compile_evalsToInTime adaptaComparacaoProgram (adaptaComparacaoReversa_run r)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile adaptaComparacaoProgram)
+      (codificaPreparacaoComparacao r)
+      (some (Fronteira418.parListas Simbolo (parComparacaoPreparacao r).1
+        (parComparacaoPreparacao r).2).reverse)
+      (adaptaComparacaoReversaSteps r) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using adaptaComparacaoReversaSteps_le r
+
+/-- Adaptadora tipada, já na ordem exigida por `comparadorFita_TM2`. -/
+noncomputable def adaptaComparacao_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPreparacaoComparacao
+      (fun p : List Simbolo × List Simbolo => Fronteira418.parListas Simbolo p.1 p.2)
+      parComparacaoPreparacao := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    adaptaComparacaoReversa_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Option Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro r
+  have h := M.outputsFun r
+  simpa [Function.comp_def] using h
+
+/-- A entrada substituta da ausência é efetivamente desigual. -/
+theorem decide_parComparacaoPreparacao (r : Option (List Simbolo × List Simbolo)) :
+    decide ((parComparacaoPreparacao r).1 = (parComparacaoPreparacao r).2) =
+      decidePreparacaoComparacao r := by
+  cases r with
+  | none => rfl
+  | some p => rfl
+
+/-- Comparação polinomial diretamente sobre a preparação opcional. -/
+noncomputable def decidePreparacaoComparacao_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPreparacaoComparacao
+      (fun b : Bool => [b]) decidePreparacaoComparacao := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    adaptaComparacao_computaEmTempoPolinomial Fronteira418.comparadorFita_TM2
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro r
+  have h := M.outputsFun r
+  simpa [Function.comp_def, decide_parComparacaoPreparacao] using h
+
+/-- A preparação pública retipada pela sua opção, sem construir outra máquina. -/
+noncomputable def preparaComparacaoPomboTipada_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaPreparacaoComparacao
+      preparaComparacaoPombo := by
+  let M := preparaComparacaoPombo_computaEmTempoPolinomial
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  simpa [saidaPreparacaoComparacaoPombo] using M.outputsFun s
+
+/-- Composição total: estado serializado, preparação, adaptação e comparador. -/
+noncomputable def bitComparacaoPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial (fun b : Bool => [b])
+      bitComparacaoPombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    preparaComparacaoPomboTipada_computaEmTempoPolinomial
+    decidePreparacaoComparacao_computaEmTempoPolinomial
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def, bitComparacaoPombo] using h
+
+/-- No caso apto, o bit compara exatamente a cabeça crua com a cláusula ideal. -/
+theorem bitComparacaoPombo_andando (s : EstadoPomboSerial)
+    (C : List (ℕ × Bool)) (rest : FormulaCrua)
+    (hs : s.status = .andando) (hr : s.resto = C :: rest)
+    (hpow : 2 ^ s.k ≤ s.global) :
+    bitComparacaoPombo s =
+      decide (C = clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)) := by
+  rw [bitComparacaoPombo, preparaComparacaoPombo_andando s C rest hs hr hpow]
+  simpa [decidePreparacaoComparacao] using
+    (decide_codificaClausula C (clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)))
+
+end BitComparacaoPombo
+
+section RodadaPomboComBit
+
+/-- Transição parametrizada apenas pelo bit da igualdade.  Todas as demais guardas
+permanecem literais: término em `q`, fórmula vazia, orçamento e saturação. -/
+def passoPomboSerialComBit (s : EstadoPomboSerial) (b : Bool) : EstadoPomboSerial :=
+  match s.status with
+  | .pronto _ => s
+  | .andando =>
+      if 2 ^ s.k + 1 ≤ s.q then
+        { s with status := .pronto (some (decide (s.resto = []))) }
+      else
+        match s.resto with
+        | [] => { s with status := .pronto (some false) }
+        | _ :: rest =>
+            if s.global < custoCelulaPomboGlobal s.k then
+              { s with status := .pronto none }
+            else
+              match casaNumericaLimitada s.k s.global s.i with
+              | none => { s with status := .pronto none }
+              | some _ =>
+                  if b then
+                    let e := proximoEstadoPomboNumerico s.k s.q s.p s.i
+                    { global := s.global - custoCelulaPomboGlobal s.k
+                      k := s.k, q := e.1, p := e.2.1, i := e.2.2
+                      resto := rest, status := .andando }
+                  else
+                    { s with status := .pronto (some false) }
+
+/-- A casa disponível força o orçamento de potência exigido pelo comparador. -/
+theorem potencia_le_de_casaNumericaLimitada_some {k global i : ℕ} {casa : List Bool}
+    (hc : casaNumericaLimitada k global i = some casa) : 2 ^ k ≤ global := by
+  by_contra hn
+  rw [casaNumericaLimitada_none (by omega)] at hc
+  contradiction
+
+/-- Com o bit da comparação `bitComparacaoPombo s`, a transição com bit é `passoPomboSerial s`, em
+todo estado. -/
+theorem passoPomboSerialComBit_bit (s : EstadoPomboSerial) :
+    passoPomboSerialComBit s (bitComparacaoPombo s) = passoPomboSerial s := by
+  cases hs : s.status with
+  | pronto r => simp [passoPomboSerialComBit, passoPomboSerial, hs]
+  | andando =>
+      by_cases hq : 2 ^ s.k + 1 ≤ s.q
+      · simp [passoPomboSerialComBit, passoPomboSerial, hs, hq]
+      · cases hr : s.resto with
+        | nil => simp [passoPomboSerialComBit, passoPomboSerial, hs, hq, hr]
+        | cons C rest =>
+            by_cases hg : s.global < custoCelulaPomboGlobal s.k
+            · simp [passoPomboSerialComBit, passoPomboSerial, hs, hq, hr, hg]
+            · cases hc : casaNumericaLimitada s.k s.global s.i with
+              | none => simp [passoPomboSerialComBit, passoPomboSerial, hs, hq, hr, hg, hc]
+              | some casa =>
+                  have hpow := potencia_le_de_casaNumericaLimitada_some hc
+                  have hcasa := casaNumericaLimitada_valor hc
+                  subst casa
+                  have hb := bitComparacaoPombo_andando s C rest hs hr hpow
+                  by_cases hC : C = clausulaCrua s.k s.p s.q (casaNumerica s.k s.i)
+                  · have hbit : bitComparacaoPombo s = true := by simp [hb, hC]
+                    simp [passoPomboSerialComBit, passoPomboSerial, hs, hq, hr, hg, hc,
+                      hC, hbit]
+                  · have hbit : bitComparacaoPombo s = false := by simp [hb, hC]
+                    simp [passoPomboSerialComBit, passoPomboSerial, hs, hq, hr, hg, hc,
+                      hC, hbit]
+
+end RodadaPomboComBit
+
+section DescontoGlobalRodadaPombo
+
+open StateTransition
+open CLRS.Chapter34.Turing.PolyBuilder
+
+/-- O desconto do custo da célula no orçamento: `s` com `global := s.global - (1 + 2 * s.k)`,
+subtração truncada; `k`, `q`, `p`, `i`, a fórmula e o status ficam iguais. -/
+def descontaGlobalPombo (s : EstadoPomboSerial) : EstadoPomboSerial :=
+  { s with global := s.global - custoCelulaPomboGlobal s.k }
+
+/-- Controle da reescrita do contador global.  Os dois contadores iniciais ficam
+temporariamente nas fitas de trabalho e o sufixo do estado é copiado intacto. -/
+inductive DescontaGlobalLabel : Type
+  | leGlobal | guardaGlobal
+  | leK | guardaK | descontaUm | descontaDois | descontaFinal
+  | emiteGlobal | emiteGlobalSimbolo (s : Simbolo) | marcaGlobal
+  | emiteK | emiteKSimbolo (s : Simbolo) | marcaK
+  | copiaResto | copiaRestoSimbolo (s : Simbolo)
+  | fim | invalido
+  deriving DecidableEq, Fintype
+
+/-- Cada tick de `k` remove até dois ticks de `global`; o separador de `k`
+remove mais um.  A saturação em zero implementa exatamente a subtração natural. -/
+def descontaGlobalProgram : Program Simbolo Simbolo where
+  Label := DescontaGlobalLabel
+  main := .leGlobal
+  op
+    | .leGlobal => .popInput .invalido fun
+        | .tick => .guardaGlobal
+        | .sep => .leK
+        | _ => .invalido
+    | .guardaGlobal => .pushWork₁ .tick .leGlobal
+    | .leK => .popInput .invalido fun
+        | .tick => .guardaK
+        | .sep => .descontaFinal
+        | _ => .invalido
+    | .guardaK => .pushWork₂ .tick .descontaUm
+    | .descontaUm => .popWork₁ .descontaDois (fun _ => .descontaDois)
+    | .descontaDois => .popWork₁ .leK (fun _ => .leK)
+    | .descontaFinal => .popWork₁ .emiteGlobal (fun _ => .emiteGlobal)
+    | .emiteGlobal => .popWork₁ .marcaGlobal (fun s => .emiteGlobalSimbolo s)
+    | .emiteGlobalSimbolo s => .pushOutput s .emiteGlobal
+    | .marcaGlobal => .pushOutput .sep .emiteK
+    | .emiteK => .popWork₂ .marcaK (fun s => .emiteKSimbolo s)
+    | .emiteKSimbolo s => .pushOutput s .emiteK
+    | .marcaK => .pushOutput .sep .copiaResto
+    | .copiaResto => .popInput .fim (fun s => .copiaRestoSimbolo s)
+    | .copiaRestoSimbolo s => .pushOutput s .copiaResto
+    | .fim => .halt
+    | .invalido => .halt
+
+/-- Configuração explícita da etapa de desconto. -/
+def descontaGlobalCfg (rotulo : DescontaGlobalLabel) (entrada saida : List Simbolo)
+    (trabalho₁ trabalho₂ : List Simbolo) (buffer₁ buffer₂ : Option Simbolo := none) :
+    BuilderCfg descontaGlobalProgram :=
+  { initialCfg descontaGlobalProgram entrada with
+    label := some rotulo
+    buffer₁ := buffer₁
+    buffer₂ := buffer₂
+    output := saida
+    work₁ := trabalho₁
+    work₂ := trabalho₂ }
+
+private theorem descontaGlobal_compor {α : Type} (F : Option α → Option α)
+    {n m : ℕ} {x y z : Option α}
+    (hxy : F^[n] x = y) (hyz : F^[m] y = z) : F^[m + n] x = z := by
+  rw [Function.iterate_add_apply, hxy, hyz]
+
+/-- Guarda o contador global até o primeiro separador. -/
+private theorem descontaGlobal_leGlobal_eval (g : ℕ) (rest saida trabalho : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step descontaGlobalProgram))^[2 * g + 1]
+      (some (descontaGlobalCfg .leGlobal (codificaContadorPombo g ++ rest)
+        saida trabalho [] buffer)) =
+      some (descontaGlobalCfg .leK rest saida
+        ((List.replicate g Simbolo.tick).reverse ++ trabalho) [] (some Simbolo.sep)) := by
+  induction g generalizing trabalho buffer with
+  | zero => rfl
+  | succ g ih =>
+      rw [show 2 * (g + 1) + 1 = (2 * g + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step descontaGlobalProgram))^[2]
+          (some (descontaGlobalCfg .leGlobal (codificaContadorPombo (g + 1) ++ rest)
+            saida trabalho [] buffer)) =
+          some (descontaGlobalCfg .leGlobal (codificaContadorPombo g ++ rest)
+            saida (Simbolo.tick :: trabalho) [] (some Simbolo.tick)) := by
+        simp only [codificaContadorPombo, List.replicate_succ, List.cons_append,
+          List.append_assoc]
+        rfl
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram))
+        h2 (ih (Simbolo.tick :: trabalho) (some Simbolo.tick))
+      simpa [List.replicate_succ, List.reverse_cons, List.append_assoc] using h
+
+/-- Emite o global restante e seu separador, esvaziando `work₁`. -/
+private theorem descontaGlobal_emiteGlobal_eval (trabalho entrada saida trabalho₂ : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step descontaGlobalProgram))^[2 * trabalho.length + 2]
+      (some (descontaGlobalCfg .emiteGlobal entrada saida trabalho trabalho₂ buffer)) =
+      some (descontaGlobalCfg .emiteK entrada
+        (Simbolo.sep :: trabalho.reverse ++ saida) [] trabalho₂) := by
+  induction trabalho generalizing saida buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show 2 * (trabalho.length + 1) + 2 =
+        (2 * trabalho.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step descontaGlobalProgram))^[2]
+          (some (descontaGlobalCfg .emiteGlobal entrada saida (a :: trabalho)
+            trabalho₂ buffer)) =
+          some (descontaGlobalCfg .emiteGlobal entrada (a :: saida) trabalho
+            trabalho₂ (some a)) := by rfl
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Desconta `1+2*k` e já emite o novo global.  A composição com a emissão evita
+expulsar um buffer intermediário dependente da saturação. -/
+private theorem descontaGlobal_descontaEmite_eval (k g : ℕ)
+    (rest saida trabalho₂ : List Simbolo) (buffer : Option Simbolo) :
+    (flip Option.bind (step descontaGlobalProgram))^[
+      4 * k + 2 + (2 * (g - (1 + 2 * k)) + 2)]
+      (some (descontaGlobalCfg .leK (codificaContadorPombo k ++ rest)
+        saida (List.replicate g Simbolo.tick) trabalho₂ buffer)) =
+      some (descontaGlobalCfg .emiteK rest
+        (Simbolo.sep :: (List.replicate (g - (1 + 2 * k)) Simbolo.tick).reverse ++ saida)
+        [] ((List.replicate k Simbolo.tick).reverse ++ trabalho₂)) := by
+  induction k generalizing g trabalho₂ buffer with
+  | zero =>
+      have hD : (flip Option.bind (step descontaGlobalProgram))^[2]
+          (some (descontaGlobalCfg .leK (codificaContadorPombo 0 ++ rest)
+            saida (List.replicate g Simbolo.tick) trabalho₂ buffer)) =
+          some (descontaGlobalCfg .emiteGlobal rest saida
+            (List.replicate (g - 1) Simbolo.tick) trabalho₂
+            (List.replicate g Simbolo.tick).head?) := by
+        cases g <;> rfl
+      have hE := descontaGlobal_emiteGlobal_eval (List.replicate (g - 1) Simbolo.tick)
+        rest saida trabalho₂ (List.replicate g Simbolo.tick).head?
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram)) hD hE
+      simp only [List.length_replicate] at h
+      have hclock : 2 * (g - 1) + 2 + 2 =
+          4 * 0 + 2 + (2 * (g - (1 + 2 * 0)) + 2) := by omega
+      rw [hclock] at h
+      simpa using h
+  | succ k ih =>
+      have h4 : (flip Option.bind (step descontaGlobalProgram))^[4]
+          (some (descontaGlobalCfg .leK (codificaContadorPombo (k + 1) ++ rest)
+            saida (List.replicate g Simbolo.tick) trabalho₂ buffer)) =
+          some (descontaGlobalCfg .leK (codificaContadorPombo k ++ rest)
+            saida (List.replicate (g - 2) Simbolo.tick) (Simbolo.tick :: trabalho₂)
+            (List.replicate (g - 1) Simbolo.tick).head?) := by
+        simp only [codificaContadorPombo, List.replicate_succ, List.cons_append,
+          List.append_assoc]
+        cases g with
+        | zero => rfl
+        | succ g => cases g <;> rfl
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram))
+        h4 (ih (g - 2) (Simbolo.tick :: trabalho₂)
+          (List.replicate (g - 1) Simbolo.tick).head?)
+      have hsub : g - 2 - (1 + 2 * k) = g - (1 + 2 * (k + 1)) := by omega
+      rw [hsub] at h
+      have hclock : 4 * k + 2 + (2 * (g - (1 + 2 * (k + 1))) + 2) + 4 =
+          4 * (k + 1) + 2 + (2 * (g - (1 + 2 * (k + 1))) + 2) := by omega
+      rw [hclock] at h
+      simpa [List.replicate_succ, List.reverse_cons, List.reverse_append,
+        List.append_assoc] using h
+
+/-- Emite `k` e seu separador, esvaziando `work₂`. -/
+private theorem descontaGlobal_emiteK_eval (trabalho entrada saida : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step descontaGlobalProgram))^[2 * trabalho.length + 2]
+      (some (descontaGlobalCfg .emiteK entrada saida [] trabalho none buffer)) =
+      some (descontaGlobalCfg .copiaResto entrada
+        (Simbolo.sep :: trabalho.reverse ++ saida) [] []) := by
+  induction trabalho generalizing saida buffer with
+  | nil => rfl
+  | cons a trabalho ih =>
+      rw [List.length_cons, show 2 * (trabalho.length + 1) + 2 =
+        (2 * trabalho.length + 2) + 2 by omega]
+      have h2 : (flip Option.bind (step descontaGlobalProgram))^[2]
+          (some (descontaGlobalCfg .emiteK entrada saida [] (a :: trabalho) none buffer)) =
+          some (descontaGlobalCfg .emiteK entrada (a :: saida) [] trabalho
+            none (some a)) := by rfl
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Copia `q,p,i`, a fórmula e o status sem qualquer alteração. -/
+private theorem descontaGlobal_copiaResto_eval (rest saida : List Simbolo)
+    (buffer : Option Simbolo) :
+    (flip Option.bind (step descontaGlobalProgram))^[2 * rest.length + 1]
+      (some (descontaGlobalCfg .copiaResto rest saida [] [] buffer)) =
+      some (descontaGlobalCfg .fim [] (rest.reverse ++ saida) [] []) := by
+  induction rest generalizing saida buffer with
+  | nil => rfl
+  | cons a rest ih =>
+      rw [List.length_cons, show 2 * (rest.length + 1) + 1 =
+        (2 * rest.length + 1) + 2 by omega]
+      have h2 : (flip Option.bind (step descontaGlobalProgram))^[2]
+          (some (descontaGlobalCfg .copiaResto (a :: rest) saida [] [] buffer)) =
+          some (descontaGlobalCfg .copiaResto rest (a :: saida) [] [] (some a)) := by rfl
+      have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram))
+        h2 (ih (a :: saida) (some a))
+      simpa [List.reverse_cons, List.append_assoc] using h
+
+/-- Relógio exato da reescrita reversa, com `R` igual ao sufixo após `global,k`. -/
+def descontaGlobalReversaSteps (s : EstadoPomboSerial) : ℕ :=
+  let R := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+    codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  2 * s.global + 6 * s.k + 2 * (s.global - custoCelulaPomboGlobal s.k) +
+    2 * R.length + 9
+
+/-- Execução completa do desconto, ainda com a palavra de saída reversa. -/
+def descontaGlobalReversa_run (s : EstadoPomboSerial) :
+    EvalsToInTime (step descontaGlobalProgram)
+      (initialCfg descontaGlobalProgram (codificaPomboSerial s))
+      (some (haltCfg descontaGlobalProgram
+        (codificaPomboSerial (descontaGlobalPombo s)).reverse))
+      (descontaGlobalReversaSteps s) := by
+  let R := codificaContadorPombo s.q ++ codificaContadorPombo s.p ++
+    codificaContadorPombo s.i ++ codificaSoFormula s.resto ++ codificaStatusPombo s.status
+  have hG : (flip Option.bind (step descontaGlobalProgram))^[2 * s.global + 1]
+      (some (initialCfg descontaGlobalProgram (codificaPomboSerial s))) =
+      some (descontaGlobalCfg .leK (codificaContadorPombo s.k ++ R) []
+        (List.replicate s.global Simbolo.tick) [] (some Simbolo.sep)) := by
+    simpa [descontaGlobalCfg, initialCfg, descontaGlobalProgram, codificaPomboSerial, R,
+      List.append_assoc, List.reverse_replicate] using
+      (descontaGlobal_leGlobal_eval s.global (codificaContadorPombo s.k ++ R)
+        [] [] none)
+  have hD := descontaGlobal_descontaEmite_eval s.k s.global R [] [] (some Simbolo.sep)
+  simp only [List.append_nil] at hD
+  have hK := descontaGlobal_emiteK_eval (List.replicate s.k Simbolo.tick).reverse R
+    (Simbolo.sep :: (List.replicate (s.global - (1 + 2 * s.k)) Simbolo.tick).reverse) none
+  simp only [List.length_reverse, List.length_replicate, List.reverse_reverse] at hK
+  have hR := descontaGlobal_copiaResto_eval R
+    (Simbolo.sep :: List.replicate s.k Simbolo.tick ++
+      Simbolo.sep :: (List.replicate (s.global - (1 + 2 * s.k)) Simbolo.tick).reverse) none
+  have hZ : (flip Option.bind (step descontaGlobalProgram))^[1]
+      (some (descontaGlobalCfg .fim []
+        (R.reverse ++ (Simbolo.sep :: List.replicate s.k Simbolo.tick ++
+          Simbolo.sep :: (List.replicate (s.global - (1 + 2 * s.k)) Simbolo.tick).reverse))
+        [] [])) =
+      some (haltCfg descontaGlobalProgram
+        (R.reverse ++ (Simbolo.sep :: List.replicate s.k Simbolo.tick ++
+          Simbolo.sep :: (List.replicate (s.global - (1 + 2 * s.k)) Simbolo.tick).reverse))) := by
+    rfl
+  have h01 := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram)) hG hD
+  have h02 := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram)) h01 hK
+  have h03 := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram)) h02 hR
+  have h := descontaGlobal_compor (flip Option.bind (step descontaGlobalProgram)) h03 hZ
+  have hclock : 1 + (2 * R.length + 1 + (2 * s.k + 2 +
+      (4 * s.k + 2 + (2 * (s.global - (1 + 2 * s.k)) + 2) + (2 * s.global + 1)))) =
+      descontaGlobalReversaSteps s := by
+    simp only [descontaGlobalReversaSteps, custoCelulaPomboGlobal, R]
+    omega
+  rw [hclock] at h
+  refine ⟨⟨descontaGlobalReversaSteps s, ?_⟩, le_rfl⟩
+  simpa [descontaGlobalPombo, codificaPomboSerial, codificaContadorPombo, R,
+    custoCelulaPomboGlobal, List.reverse_append, List.reverse_replicate,
+    List.append_assoc] using h
+
+/-- Cota linear no tamanho do estado serializado. -/
+theorem descontaGlobalReversaSteps_le (s : EstadoPomboSerial) :
+    descontaGlobalReversaSteps s ≤ 6 * (codificaPomboSerial s).length + 9 := by
+  have hd : s.global - custoCelulaPomboGlobal s.k ≤ s.global := Nat.sub_le _ _
+  simp only [descontaGlobalReversaSteps, codificaPomboSerial, codificaContadorPombo,
+    List.length_append, List.length_replicate, List.length_cons, List.length_nil]
+  omega
+
+/-- TM2 de tempo polinomial que, com entrada `codificaPomboSerial s`, escreve a fita de
+`descontaGlobalPombo s` reversa, em no máximo `6·|codificaPomboSerial s| + 9` passos. -/
+noncomputable def descontaGlobalReversa_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial id
+      (fun s => (codificaPomboSerial (descontaGlobalPombo s)).reverse) := by
+  let tempo : Polynomial ℕ := 6 * Polynomial.X + 9
+  refine
+    { tm := compile descontaGlobalProgram
+      inputAlphabet := Equiv.refl _
+      outputAlphabet := Equiv.refl _
+      time := tempo
+      outputsFun := ?_ }
+  intro s
+  have h := compile_evalsToInTime descontaGlobalProgram (descontaGlobalReversa_run s)
+  simp only [compile, Equiv.refl, List.map_id]
+  have hcompiled : Turing.TM2OutputsInTime (compile descontaGlobalProgram)
+      (codificaPomboSerial s)
+      (some (codificaPomboSerial (descontaGlobalPombo s)).reverse)
+      (descontaGlobalReversaSteps s) := by
+    unfold Turing.TM2OutputsInTime
+    simp only [Option.map_some]
+    rw [← encodeCfg_initialCfg, ← encodeCfg_haltCfg]
+    exact h
+  refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
+  simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_ofNat,
+    Polynomial.eval_X] using descontaGlobalReversaSteps_le s
+
+/-- TM2 de tempo polinomial de `codificaPomboSerial s` a
+`codificaPomboSerial (descontaGlobalPombo s)`: a máquina direta, que devolve a fita reversa,
+composta com a inversão. -/
+noncomputable def descontaGlobalPombo_computaEmTempoPolinomial :
+    Turing.TM2ComputableInPolyTime codificaPomboSerial codificaPomboSerial
+      descontaGlobalPombo := by
+  let composed := Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch
+    descontaGlobalReversa_computaEmTempoPolinomial
+    (reverse_computableInPolyTime (Γ := Simbolo))
+  let M := Classical.choice composed
+  refine
+    { tm := M.tm
+      inputAlphabet := M.inputAlphabet
+      outputAlphabet := M.outputAlphabet
+      time := M.time
+      outputsFun := ?_ }
+  intro s
+  have h := M.outputsFun s
+  simpa [Function.comp_def] using h
+
+end DescontoGlobalRodadaPombo
 
 end TGLExt.PomboBinarioNaFita
