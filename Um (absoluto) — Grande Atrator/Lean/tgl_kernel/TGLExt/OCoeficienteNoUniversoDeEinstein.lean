@@ -108,7 +108,7 @@ theorem um_le_quadrado {n : ℤ} (hn : n ≠ 0) : (1 : ℝ) ≤ (n : ℝ) ^ 2 :=
 
 /-- xᵏ e^{−x} ≤ k! para x ≥ 0. -/
 theorem pow_mul_exp_neg_le (k : ℕ) {x : ℝ} (hx : 0 ≤ x) : x ^ k * Real.exp (-x) ≤ k.factorial := by
-  have h := Real.pow_div_factorial_le_exp hx k
+  have h := Real.pow_div_factorial_le_exp x hx k
   have hf : (0 : ℝ) < k.factorial := by exact_mod_cast Nat.factorial_pos k
   rw [div_le_iff₀ hf] at h
   have hpos : 0 < Real.exp (-x) := Real.exp_pos _
@@ -128,7 +128,7 @@ theorem exp_neg_div_le (k : ℕ) {c t : ℝ} (hc : 0 < c) (ht : 0 < t) :
 /-- O peso é somável para c > 0: n² e^{−cn²} ≤ (2/c²)·(1/n²). -/
 theorem somavel_peso {c : ℝ} (hc : 0 < c) : Summable (termoPeso c) := by
   have hs : Summable (fun n : ℤ => (2 / c ^ 2) * (1 / (n : ℝ) ^ 2)) :=
-    (summable_one_div_int_pow.mpr one_lt_two).mul_left _
+    (Real.summable_one_div_int_pow.mpr one_lt_two).mul_left _
   refine Summable.of_nonneg_of_le (fun n => termoPeso_nonneg c n) (fun n => ?_) hs
   by_cases hn : n = 0
   · subst hn
@@ -223,8 +223,7 @@ theorem a_derivada_da_soma_de_poisson {t : ℝ} (ht : 0 < t) :
       funext z
       rw [div_eq_mul_inv]
     rw [e]
-    convert h using 1
-    ring
+    exact h.congr_deriv (by ring)
   have hs : 0 < Real.pi ^ 2 / t := div_pos (pow_pos hπ 2) ht
   have hψ : HasDerivAt (fun z => Real.sqrt Real.pi * calorDoCirculo (Real.pi ^ 2 / z))
       (Real.sqrt Real.pi * (-pesoDoCirculo (Real.pi ^ 2 / t) * (-(Real.pi ^ 2) / t ^ 2))) t :=
@@ -323,9 +322,10 @@ theorem o_calor_de_s3_pelo_circulo {t : ℝ} (ht : 0 < t) :
       - (pesoDoCirculo t - calorDoCirculo t / 4) := by
   have hpar : HasSum (fun k : ℤ => termoMeio t (2 * k)) (pesoDoCirculo t - calorDoCirculo t / 4) := by
     have h := (somavel_peso ht).hasSum.sub ((somavel_termo ht).hasSum.div_const 4)
-    convert h using 1
-    funext k
-    exact termoMeio_par t k
+    have e : (fun k : ℤ => termoMeio t (2 * k)) = (fun b => termoPeso t b - termo t b / 4) :=
+      funext (termoMeio_par t)
+    rw [e]
+    exact h
   have himpar : HasSum (fun k : ℤ => termoMeio t (2 * k + 1)) (calorDeS3 t) := by
     have h := hasSum_S3 ht
     convert h using 1
@@ -489,7 +489,6 @@ theorem o_calor_do_universo_de_einstein :
   have hce : c = Real.exp 1 * Real.exp (-(Real.pi ^ 2 / t)) := by
     rw [hcdef, ← Real.exp_add]
     congr 1
-    ring
   -- the dual values
   set A := calorDoCirculo (Real.pi ^ 2 / t) with hAdef
   set B := calorDoCirculo (4 * Real.pi ^ 2 / t) with hBdef
@@ -643,7 +642,7 @@ theorem nenhuma_regra_le_o_corte_na_acao {N : ℕ} (R : ((ℝ → ℝ) → ℝ) 
     R (fun f => acaoEspectral f ev Λ) ≠ Λ
     ∨ R (fun f => acaoEspectral f (fun k => 2 * ev k) (2 * Λ)) ≠ 2 * Λ := by
   by_contra hcon
-  push_neg at hcon
+  simp only [not_or, ne_eq, not_not] at hcon
   obtain ⟨h1, h2⟩ := hcon
   have e : (fun f => acaoEspectral f (fun k => 2 * ev k) (2 * Λ)) = (fun f => acaoEspectral f ev Λ) := by
     funext f
@@ -671,7 +670,6 @@ theorem o_calor_escalado {θ : ℝ → ℝ} {a0 a2 : ℝ} (h : TemExpansao θ a0
   have h2 := hC (s ^ 2 * t) (mul_pos hs2 ht) h1
   have e : a0 / (s ^ 2 * t) ^ 2 + a2 / (s ^ 2 * t) = a0 / s ^ 4 / t ^ 2 + a2 / s ^ 2 / t := by
     field_simp
-    ring
   rw [e] at h2
   exact h2
 
@@ -724,11 +722,9 @@ theorem o_corte_cancela_na_razao {a0 a2 Λ s : ℝ} (hΛ : Λ ≠ 0) (hs : s ≠
   · rcases eq_or_ne a0 0 with h0 | h0
     · simp [h0]
     · field_simp
-      ring
   · rcases eq_or_ne a0 0 with h0 | h0
     · simp [h0]
     · field_simp
-      ring
 
 /-- ★ A RAZÃO DO UNIVERSO DE EINSTEIN: a₂²/a₀ = (π/2)²/π = π/4, em todo raio. -/
 theorem a_razao_do_universo_de_einstein : (-(Real.pi / 2)) ^ 2 / Real.pi = Real.pi / 4 := by
