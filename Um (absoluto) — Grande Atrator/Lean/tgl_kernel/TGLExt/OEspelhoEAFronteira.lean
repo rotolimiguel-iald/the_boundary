@@ -740,7 +740,8 @@ theorem a_fronteira_do_canal_e_a_incidencia (v : Fin 2 → ℂ) :
 theorem o_canal_de_retorno_e_o_que_o_espelho_empurra :
     (2⁻¹ : ℂ) • (1 - espelhoDaIncidencia) = Pret := by
   ext i j
-  fin_cases i <;> fin_cases j <;> simp [espelhoDaIncidencia, Pret] <;> norm_num
+  fin_cases i <;> fin_cases j <;> simp [espelhoDaIncidencia, Pret]
+  norm_num
 
 /-- O que o espelho do canal empurra é a leitura no canal de retorno. -/
 theorem o_empurrado_e_o_retorno (v : Fin 2 → ℂ) :
@@ -795,7 +796,8 @@ theorem o_que_o_espelho_empurra_e_o_nome (N : ι → Prop) [DecidablePred N] :
   ext i j
   by_cases hij : i = j
   · subst hij
-    by_cases hN : N i <;> simp [espelhoDosNomes, hN] <;> norm_num
+    by_cases hN : N i <;> simp [espelhoDosNomes, hN]
+    norm_num
   · simp [espelhoDosNomes, Matrix.diagonal_apply_ne _ hij, Matrix.one_apply_ne hij]
 
 /-- O traço do que o espelho empurra conta os Nomes. -/
@@ -810,7 +812,8 @@ theorem sem_nome_o_espelho_e_transparente (N : ι → Prop) [DecidablePred N] :
   constructor
   · intro h x hx
     have e := congrFun (congrFun h x) x
-    simp [espelhoDosNomes, hx] at e <;> norm_num at e
+    simp [espelhoDosNomes, hx] at e
+    norm_num at e
   · intro h
     rw [espelhoDosNomes, ← Matrix.diagonal_one]
     congr 1
