@@ -294,10 +294,10 @@ theorem o_criterio_dos_autooperadores {ξ : E} {l : ℝ}
     rw [hn, mul_one] at this
     exact this
   have hθ2 : ‖θ‖ ^ 2 ≤ (|l| * ‖R‖ + 1) * ‖R‖ := by
-    have e1 : ‖θ‖ ^ 2 = RCLike.re ⟪θ, θ⟫_ℂ := (inner_self_eq_norm_sq θ).symm
+    have e1 : ‖θ‖ ^ 2 = RCLike.re ⟪θ, θ⟫_ℂ := (inner_self_eq_norm_sq (𝕜 := ℂ) θ).symm
     have e2 : RCLike.re ⟪(l : ℂ) • R (x ξ) + x ξ, R (x ξ)⟫_ℂ ≤
         ‖⟪(l : ℂ) • R (x ξ) + x ξ, R (x ξ)⟫_ℂ‖ := RCLike.re_le_norm _
-    have e3 := norm_inner_le_norm ((l : ℂ) • R (x ξ) + x ξ) (R (x ξ))
+    have e3 := norm_inner_le_norm (𝕜 := ℂ) ((l : ℂ) • R (x ξ) + x ξ) (R (x ξ))
     have e4 : ‖(l : ℂ) • R (x ξ) + x ξ‖ ≤ |l| * ‖R (x ξ)‖ + 1 := by
       calc ‖(l : ℂ) • R (x ξ) + x ξ‖ ≤ ‖(l : ℂ) • R (x ξ)‖ + ‖x ξ‖ := norm_add_le _ _
         _ = |l| * ‖R (x ξ)‖ + 1 := by
@@ -330,7 +330,7 @@ theorem zero_no_espectro {ξ : E}
   have hθθ : ⟪θ, θ⟫_ℂ = ⟪(0 : ℂ) • R (x ξ) + x ξ, R (x ξ)⟫_ℂ := adjunta_no_fecho A h1 h2
   rw [zero_smul, zero_add] at ha hθθ
   have hθ : ‖θ‖ ^ 2 ≤ ‖R‖ * ‖x ξ‖ ^ 2 := by
-    calc ‖θ‖ ^ 2 = RCLike.re ⟪θ, θ⟫_ℂ := (inner_self_eq_norm_sq θ).symm
+    calc ‖θ‖ ^ 2 = RCLike.re ⟪θ, θ⟫_ℂ := (inner_self_eq_norm_sq (𝕜 := ℂ) θ).symm
       _ ≤ ‖⟪x ξ, R (x ξ)⟫_ℂ‖ := by rw [hθθ]; exact RCLike.re_le_norm _
       _ ≤ ‖x ξ‖ * ‖R (x ξ)‖ := norm_inner_le_norm _ _
       _ ≤ ‖x ξ‖ * (‖R‖ * ‖x ξ‖) := mul_le_mul_of_nonneg_left (R.le_opNorm _) (norm_nonneg _)
