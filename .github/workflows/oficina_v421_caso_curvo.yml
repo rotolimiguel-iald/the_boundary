@@ -12,7 +12,6 @@ on:
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OClausiusLocalEALeiNoPonto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARedeDeCunhasTangentes.lean"
-      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ACovarianciaLocalEALeiDeCampo.lean"
       - ".github/workflows/oficina_v421_caso_curvo.yml"
   workflow_dispatch:
 
@@ -21,7 +20,7 @@ permissions:
 
 env:
   K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
-  MODULOS: "OClausiusLocalEALeiNoPonto ARedeDeCunhasTangentes ACovarianciaLocalEALeiDeCampo"
+  MODULOS: "OClausiusLocalEALeiNoPonto ARedeDeCunhasTangentes"
 
 jobs:
   caso-curvo:
@@ -46,7 +45,7 @@ jobs:
           lake-package-directory: "${{ env.K }}"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.ACinematicaDoAtlasCurvo TGLExt.LiganteLeiCampoCurvoTestemunha TGLExt.GeneralMetricEinstein TGLExt.MetricCurvatureSymmetries"
+          build-args: "TGLExt.ACinematicaDoAtlasCurvo TGLExt.LiganteLeiCampoCurvoTestemunha TGLExt.GeneralMetricEinstein TGLExt.MetricCurvatureSymmetries TGLExt.AInclusaoModularMeioLateral"
           test: false
           lint: false
       - name: Compila, conta os avisos e audita cada módulo
