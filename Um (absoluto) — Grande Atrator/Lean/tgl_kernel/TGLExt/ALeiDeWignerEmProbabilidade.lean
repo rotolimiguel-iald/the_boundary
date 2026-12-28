@@ -79,11 +79,7 @@ theorem a_lei_do_semicirculo_em_probabilidade (m : ℕ) {δ : ℝ} (hδ : 0 < δ
     Tendsto (fun N => prob N (fun ε =>
       δ ≤ |∫ x, x ^ m ∂(medidaEspectral N ε) - ∫ x in (-2 : ℝ)..2, x ^ m * semicirculo 1 x|))
       atTop (𝓝 0) := by
-  have h := momento_em_probabilidade m hδ
-  refine h.congr fun N => ?_
-  unfold prob
-  congr 3
-  ext ε
+  refine (momento_em_probabilidade m hδ).congr fun N => prob_congr N fun ε => ?_
   rw [momento_e_integral, momento_do_semicirculo]
 
 /-- ★★★★ OS MOMENTOS ESPERADOS DA MEDIDA ESPECTRAL CONVERGEM AOS DO SEMICÍRCULO. -/
@@ -137,9 +133,7 @@ theorem integral_polinomio (ε : Omega N) (p : Polynomial ℝ) :
   rw [sum_comm, sum_div]
   apply sum_congr rfl
   intro i _
-  rw [mul_sum, sum_div]
-  apply sum_congr rfl
-  intro j _
+  rw [← mul_sum]
   ring
 
 theorem integral_polinomio_semicirculo (p : Polynomial ℝ) :

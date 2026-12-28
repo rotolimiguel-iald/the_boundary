@@ -53,7 +53,14 @@ theorem prob_mono {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
   unfold prob
   have := card_pos' N
   gcongr
-  exact card_le_card (monotone_filter_right _ fun ε _ hε => h ε hε)
+  intro ε hε
+  rw [mem_filter] at hε ⊢
+  exact ⟨hε.1, h ε hε.2⟩
+
+theorem prob_congr {A B : Omega N → Prop} [DecidablePred A] [DecidablePred B]
+    (h : ∀ ε, A ε ↔ B ε) : prob N A = prob N B := by
+  unfold prob
+  rw [filter_congr fun ε _ => h ε]
 
 theorem esp_soma {ι : Type*} (s : Finset ι) (f : ι → Omega N → ℝ) :
     esp N (fun ε => ∑ i ∈ s, f i ε) = ∑ i ∈ s, esp N (f i) := by
@@ -209,7 +216,7 @@ theorem esp_prod (L : List (Sym2 (Fin N))) :
   · simp only [ParL, not_forall] at h
     obtain ⟨e₀, _, hodd⟩ := h
     have hodd' : Odd (L.count e₀) := Nat.not_even_iff_odd.mp hodd
-    have hs := Equiv.sum_comp (vira_involutiva N e₀).toPerm
+    have hs := Equiv.sum_comp (Function.Involutive.toPerm (vira N e₀) (vira_involutiva N e₀))
       (fun ε => (L.map fun e => sinal (ε e)).prod)
     simp only [Function.Involutive.coe_toPerm, prod_vira, hodd'.neg_one_pow, neg_one_mul,
       sum_neg_distrib] at hs
@@ -224,7 +231,7 @@ theorem esp_traco (m : ℕ) :
     funext ε
     rw [traco_pow]
     exact sum_congr rfl fun w _ => peso_matriz N ε w.1 w.2
-  rw [this, esp_soma N (fechados m) (fun w ε => ((arestas w.1 w.2).map fun e => sinal (ε e)).prod)]
+  rw [this, esp_soma]
   simp only [esp_prod]
   rw [sum_boole, numPares]
 
@@ -240,8 +247,7 @@ theorem esp_traco_sq (m : ℕ) :
     apply sum_congr rfl
     intro w _
     rw [peso_matriz, peso_matriz, List.map_append, List.prod_append]
-  rw [this, esp_soma N _ (fun w ε =>
-    ((arestas w.1.1 w.1.2 ++ arestas w.2.1 w.2.2).map fun e => sinal (ε e)).prod)]
+  rw [this, esp_soma]
   simp only [esp_prod]
   rw [sum_boole]
 
@@ -255,7 +261,7 @@ theorem var_traco (m : ℕ) :
   set F := fechados (α := Fin N) m
   have hP : ((numPares (α := Fin N) m : ℕ) : ℝ) ^ 2
       = #((F ×ˢ F).filter fun w => ParL (arestas w.1.1 w.1.2) ∧ ParL (arestas w.2.1 w.2.2)) := by
-    rw [numPares, sq, ← Nat.cast_mul, ← card_product, filter_product]
+    rw [numPares, sq, ← Nat.cast_mul, ← card_product, ← filter_product]
   have hsplit := card_filter_add_card_filter_not
     (s := (F ×ˢ F).filter fun w => ParL (arestas w.1.1 w.1.2 ++ arestas w.2.1 w.2.2))
     (fun w => ParL (arestas w.1.1 w.1.2) ∧ ParL (arestas w.2.1 w.2.2))
@@ -353,7 +359,7 @@ theorem esp_momento_cota (m : ℕ) (hN : 1 ≤ N) :
         mul_le_mul_of_nonneg_left h5 hA
       have e3 : (0 : ℝ) ≤ catalan k * ((k + 1 : ℕ) : ℝ) ^ 2 * (N : ℝ) ^ k := by positivity
       unfold cE
-      rw [hk2, show 2 * k + 1 = 2 * k + 1 from rfl]
+      rw [hk2]
       nlinarith
     have hlow : -(cE (2 * k) * (N : ℝ) ^ k) ≤ (P : ℝ) - catalan k * (N : ℝ) ^ (k + 1) := by
       have e1 : (catalan k : ℝ) * (N : ℝ) ^ (k + 1)
@@ -421,7 +427,8 @@ theorem prob_desvio (m : ℕ) {δ : ℝ} (hδ : 0 < δ) (hN : 1 ≤ N) (hNδ : 2
         have := abs_sub_le (momento N m ε) (esp N (momento N m)) (momentoLimite m)
         linarith
     _ ≤ var N (momento N m) / (δ / 2) ^ 2 := chebyshev N _ (by linarith)
-    _ ≤ (cV m / N) / (δ / 2) ^ 2 := by gcongr; exact var_momento_cota N m hN
+    _ ≤ (cV m / N) / (δ / 2) ^ 2 :=
+        (div_le_div_iff_of_pos_right (by positivity)).mpr (var_momento_cota N m hN)
     _ = 4 * cV m / (δ ^ 2 * N) := by field_simp; ring
 
 /-- ★★★★ OS MOMENTOS EMPÍRICOS CONVERGEM EM PROBABILIDADE:

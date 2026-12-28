@@ -68,6 +68,7 @@ theorem fim_mem_vert (x : α) (l : List α) : fim x l ∈ vert x l := by
   | nil => exact mem_vert_self _ _
   | cons y l ih => rw [fim_cons, vert_cons]; exact mem_insert_of_mem (ih y)
 
+omit [DecidableEq α] in
 theorem fim_mem {x : α} {l : List α} (h : l ≠ []) : fim x l ∈ l := by
   induction l generalizing x with
   | nil => exact absurd rfl h
@@ -1068,7 +1069,6 @@ theorem card_pares_ligados (m : ℕ) :
       ext v
       simp only [List.toFinset_append, List.toFinset_cons, vert, mem_union, mem_insert,
         List.mem_toFinset]
-      tauto
     rw [e]
     omega
   · intro w hw w' hw' h
