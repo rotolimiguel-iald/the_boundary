@@ -1,0 +1,98 @@
+# Oficina (staging, fora do selo): o caso curvo da ponte com Einstein (28/12/2026), candidatos da v421.
+# Um job só, em sequência: primeiro constrói (e guarda no cache do GitHub) o fecho do kernel de que os módulos
+# precisam (o atlas curvo, a família de Lorentz das cunhas com BW/KMS, a testemunha plana da F2.3); depois, para
+# cada módulo candidato presente: compila, recusa sorry/axiom/native_decide/alpha2 na fonte, conta os avisos do
+# Lean no módulo e audita os axiomas de TODA declaração do módulo (só propext, Classical.choice e Quot.sound).
+# Retirar antes de fundir.
+name: oficina-v421-caso-curvo
+
+on:
+  push:
+    branches: ["claude/project-thread-1lk0j4"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OClausiusLocalEALeiNoPonto.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARedeDeCunhasTangentes.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ACovarianciaLocalEALeiDeCampo.lean"
+      - ".github/workflows/oficina_v421_caso_curvo.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  MODULOS: "OClausiusLocalEALeiNoPonto ARedeDeCunhasTangentes ACovarianciaLocalEALeiDeCampo"
+
+jobs:
+  caso-curvo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fontes presentes, sem sorry, sem axioma, sem native_decide, sem alpha2
+        shell: bash
+        run: |
+          for M in $MODULOS; do
+            F="$K/TGLExt/$M.lean"
+            if [ ! -f "$F" ]; then echo "ausente: $M"; continue; fi
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+              echo "VERDICT: FAIL (fonte $M)"; exit 1
+            fi
+            sha256sum "$F"
+          done
+      - name: Constrói o fecho do kernel (e guarda no cache)
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.ACinematicaDoAtlasCurvo TGLExt.LiganteLeiCampoCurvoTestemunha TGLExt.GeneralMetricEinstein TGLExt.MetricCurvatureSymmetries"
+          test: false
+          lint: false
+      - name: Compila, conta os avisos e audita cada módulo
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          set -o pipefail
+          falhou=0
+          for M in $MODULOS; do
+            if [ ! -f "TGLExt/$M.lean" ]; then continue; fi
+            echo "::group::build $M"
+            if ! lake build "TGLExt.$M" 2>&1 | tee "build_$M.txt" | grep -vE "^(✔|⣿|info: )" | tail -n 400; then
+              echo "VERDICT: FAIL (build $M)"; falhou=1; echo "::endgroup::"; continue
+            fi
+            echo "::endgroup::"
+            lake env lean "TGLExt/$M.lean" > "mod_$M.txt" 2>&1 || true
+            head -n 200 "mod_$M.txt"
+            if grep -qE "error" "mod_$M.txt"; then echo "VERDICT: FAIL (erro $M)"; falhou=1; continue; fi
+            W=$(grep -c "warning" "mod_$M.txt" || true)
+            echo "AVISOS $M: $W"
+            cat > "Audit_$M.lean" <<LEAN
+          import TGLExt.$M
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := \`TGLExt.$M
+            let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"AUDITORIA $M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          LEAN
+            lake env lean "Audit_$M.lean" | tee "audit_$M.txt"
+            if grep -q "fora_do_trio=0" "audit_$M.txt"; then
+              echo "VERDICT: OFICINA_V421_CASO_CURVO_${M}_NO_TRIO"
+            else
+              echo "VERDICT: FAIL (axioma fora do trio em $M)"; falhou=1
+            fi
+          done
+          exit $falhou
