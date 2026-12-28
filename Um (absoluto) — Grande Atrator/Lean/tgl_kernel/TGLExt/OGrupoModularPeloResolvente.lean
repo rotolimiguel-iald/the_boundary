@@ -180,7 +180,7 @@ theorem cota_do_log {x : ℝ} (hx : |x| ≤ 1) : |x * (1 - x) * logRazao x| ≤ 
   calc abs (x * ((1 - x) * L1) - (1 - x) * (x * L0))
       ≤ abs (x * ((1 - x) * L1)) + abs ((1 - x) * (x * L0)) := t1
     _ = abs x * abs ((1 - x) * L1) + abs (1 - x) * abs (x * L0) := by
-        rw [abs_mul x, abs_mul (1 - x)]
+        rw [abs_mul x ((1 - x) * L1), abs_mul (1 - x) (x * L0)]
     _ ≤ 1 * 2 + 2 * 2 := by gcongr
     _ = 6 := by norm_num
 
@@ -242,7 +242,8 @@ noncomputable def opFase (t : ℝ) : E →L[ℂ] E := cfc (faseNaJanela t) (reso
 theorem opJanela_eq : opJanela A ξ = resolvente A ξ * (1 - resolvente A ξ) := by
   rw [opJanela, show janela = fun z : ℂ => z * (1 - z) from rfl,
     cfc_mul (fun z : ℂ => z) (fun z : ℂ => 1 - z) (resolvente A ξ),
-    cfc_sub (fun _ : ℂ => (1 : ℂ)) (fun z : ℂ => z) (resolvente A ξ), cfc_id', cfc_const_one]
+    cfc_sub (fun _ : ℂ => (1 : ℂ)) (fun z : ℂ => z) (resolvente A ξ), cfc_id' ℂ (resolvente A ξ),
+    cfc_const_one ℂ (resolvente A ξ)]
 
 theorem opJanela_zero (hc : Ciclico A ξ) (hs : Separador A ξ) {v : E}
     (h : opJanela A ξ v = 0) : v = 0 := by
@@ -269,7 +270,7 @@ theorem imagem_densa {T : E →L[ℂ] E} (hT : IsSelfAdjoint T) (hinj : ∀ v, T
   have ho : (LinearMap.range (T : E →ₗ[ℂ] E))ᗮ = ⊥ := by
     have e := ContinuousLinearMap.orthogonal_range T
     rw [← ContinuousLinearMap.star_eq_adjoint, hT.star_eq] at e
-    rw [show LinearMap.range (T : E →ₗ[ℂ] E) = LinearMap.range T from rfl, e]
+    rw [e]
     exact hker
   have hcl := Submodule.topologicalClosure_eq_top_iff.mpr ho
   have hd : Dense ((LinearMap.range (T : E →ₗ[ℂ] E) : Submodule ℂ E) : Set E) :=
@@ -302,7 +303,8 @@ theorem norma_da_fase_na_janela (t : ℝ) (η : E) :
     funext z
     exact janela_estrela t z
   have q : ∀ X : E →L[ℂ] E, ‖X η‖ ^ 2 = Complex.re ⟪(star X * X) η, η⟫_ℂ := fun X => by
-    rw [mul_apply_eq_comp, inner_star_esq, inner_self_eq_norm_sq (𝕜 := ℂ)]
+    rw [mul_apply_eq_comp, inner_star_esq]
+    exact (inner_self_eq_norm_sq (𝕜 := ℂ) (X η)).symm
   have h2 : ‖opFase A ξ t η‖ ^ 2 = ‖opJanela A ξ η‖ ^ 2 := by rw [q, q, key]
   exact (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).mp h2
 
@@ -381,7 +383,10 @@ noncomputable def grupoModular (t : ℝ) : E →L[ℂ] E :=
 theorem o_grupo_na_janela (t : ℝ) (η : E) :
     grupoModular hc hs t (opJanela A ξ η) = opFase A ξ t η := by
   have e : opJanela A ξ η = (imagemJanela A ξ).subtypeL (copia hc hs η) := (copia_coe hc hs η).symm
-  rw [grupoModular, e, ContinuousLinearMap.extend_eq _ (densa hc hs) uniforme]
+  have h := ContinuousLinearMap.extend_eq (naJanela hc hs t) (densa hc hs)
+    (uniforme (A := A) (ξ := ξ)) (copia hc hs η)
+  rw [e]
+  refine h.trans ?_
   show opFase A ξ t ((copia hc hs).symm (copia hc hs η)) = _
   rw [LinearEquiv.symm_apply_apply]
 
@@ -394,17 +399,17 @@ theorem comuta_fase (t : ℝ) (η : E) :
 theorem comuta_resolvente_fase (t : ℝ) (η : E) :
     resolvente A ξ (opFase A ξ t η) = opFase A ξ t (resolvente A ξ η) := by
   have h := (cfc_commute_cfc (fun z : ℂ => z) (faseNaJanela t) (resolvente A ξ)).eq
-  rw [cfc_id'] at h
+  rw [cfc_id' ℂ (resolvente A ξ)] at h
   exact congrArg (fun X : E →L[ℂ] E => X η) h
 
 theorem comuta_resolvente_janela (η : E) :
     resolvente A ξ (opJanela A ξ η) = opJanela A ξ (resolvente A ξ η) := by
   have h := (cfc_commute_cfc (fun z : ℂ => z) janela (resolvente A ξ)).eq
-  rw [cfc_id'] at h
+  rw [cfc_id' ℂ (resolvente A ξ)] at h
   exact congrArg (fun X : E →L[ℂ] E => X η) h
 
-/-- A janela ao quadrado também tem imagem densa. -/
 include hc hs in
+/-- A janela ao quadrado também tem imagem densa. -/
 theorem densa_quadrado : DenseRange (opJanela A ξ * opJanela A ξ) := by
   have hG := opJanela_autoadjunto A ξ
   refine imagem_densa ?_ (fun v h => opJanela_zero A ξ hc hs (opJanela_zero A ξ hc hs h))
@@ -425,8 +430,10 @@ theorem a_lei_do_grupo (s t : ℝ) :
   have hct := continua_no_espectro A ξ t
   have hcst := continua_no_espectro A ξ (s + t)
   have hj := janela_continua_no_espectro A ξ
-  rw [mul_apply_eq_comp, mul_apply_eq_comp, mul_apply_eq_comp,
-    o_grupo_na_janela, o_grupo_na_janela, comuta_fase, o_grupo_na_janela]
+  show grupoModular hc hs (s + t) (opJanela A ξ (opJanela A ξ η)) =
+    grupoModular hc hs s (grupoModular hc hs t (opJanela A ξ (opJanela A ξ η)))
+  rw [o_grupo_na_janela hc hs (s + t) (opJanela A ξ η),
+    o_grupo_na_janela hc hs t (opJanela A ξ η), comuta_fase t η, o_grupo_na_janela hc hs s]
   have e1 : opFase A ξ s (opFase A ξ t η) =
       cfc (fun z => faseNaJanela s z * faseNaJanela t z) (resolvente A ξ) η := by
     rw [cfc_mul (faseNaJanela s) (faseNaJanela t) _ hcs hct]
@@ -435,7 +442,7 @@ theorem a_lei_do_grupo (s t : ℝ) :
       cfc (fun z => faseNaJanela (s + t) z * janela z) (resolvente A ξ) η := by
     rw [cfc_mul (faseNaJanela (s + t)) janela _ hcst hj]
     rfl
-  rw [e1, ← comuta_fase, e2]
+  rw [e1, e2]
   congr 2
   funext z
   exact (janela_produto s t z).symm
@@ -470,8 +477,9 @@ theorem o_grupo_comuta_com_o_resolvente (t : ℝ) :
     resolvente A ξ * grupoModular hc hs t = grupoModular hc hs t * resolvente A ξ := by
   refine igual_no_denso (imagem_densa (opJanela_autoadjunto A ξ)
     (fun v h => opJanela_zero A ξ hc hs h)) (fun η => ?_)
-  rw [mul_apply_eq_comp, mul_apply_eq_comp, o_grupo_na_janela,
-    comuta_resolvente_janela, o_grupo_na_janela, comuta_resolvente_fase]
+  show resolvente A ξ (grupoModular hc hs t (opJanela A ξ η)) =
+    grupoModular hc hs t (resolvente A ξ (opJanela A ξ η))
+  rw [o_grupo_na_janela, comuta_resolvente_janela, o_grupo_na_janela, comuta_resolvente_fase]
 
 /-- ★★★★ CONTINUIDADE FORTE: `t ↦ U_t v` é contínua para todo `v` (o grupo é um grupo unitário
     fortemente contínuo a um parâmetro, o objeto do teorema de Stone). -/
