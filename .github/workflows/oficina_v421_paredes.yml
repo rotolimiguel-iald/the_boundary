@@ -79,8 +79,13 @@ jobs:
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
-          set -o pipefail
-          lake build "TGLExt.${{ matrix.M }}" 2>&1 | tee build.txt | grep -vE "^(✔|⣿|info: )" | head -n 600
+          # o código de saída é o do lake; o recorte da saída (head) não pode derrubar o passo
+          set +e
+          lake build "TGLExt.${{ matrix.M }}" > build.txt 2>&1
+          rc=$?
+          grep -vE "^(✔|⣿|info: )" build.txt | head -n 600 || true
+          echo "lake build TGLExt.${{ matrix.M }}: saida $rc"
+          exit $rc
       - name: Avisos do módulo
         if: steps.fonte.outputs.skip != '1'
         shell: bash
