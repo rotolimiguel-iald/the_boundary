@@ -54,16 +54,16 @@
   },
   "citation": {
    "arquivo": "CITATION.cff",
-   "bytes": 6551,
-   "sha256": "7eb1609a4e1a79057387beea042beb482c8423562f2a91eaa5e84c14446e4723",
-   "sha16": "7eb1609a4e1a7905",
+   "bytes": 6646,
+   "sha256": "8a332a04f9252250f145aeb0a10ab54d80ebec36e404e437727ec8a50cdef9d7",
+   "sha16": "8a332a04f9252250",
    "papel": "o depósito citável no Zenodo"
   },
   "ledger": {
    "arquivo": "LEDGER.md",
-   "bytes": 1083612,
-   "sha256": "ad455df29cfd435fa72e176f6f7f049453aafd36f05fad797c315e444fdd90b6",
-   "sha16": "ad455df29cfd435f",
+   "bytes": 1084749,
+   "sha256": "6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32",
+   "sha16": "6fb2ff0060137311",
    "papel": "o livro-razão (append-only)"
   },
   "handoff": {
@@ -910,43 +910,43 @@
    "como": "marcador"
   },
   "zenodo.versao": {
-   "valor": "v418",
+   "valor": "v420",
    "fonte": "citation",
    "chave": "Zenodo deposit of vNNN",
    "como": "regex"
   },
   "zenodo.data": {
-   "valor": "2026-12-17",
+   "valor": "2026-12-24",
    "fonte": "citation",
    "chave": "deposited AAAA-MM-DD",
    "como": "regex"
   },
   "zenodo.pin16": {
-   "valor": "ea783c67ba314ce2",
+   "valor": "7ff19b347d9aac2b",
    "fonte": "citation",
    "chave": "um.py sha256 (16)",
    "como": "regex"
   },
   "zenodo.doi": {
-   "valor": "10.5281/zenodo.25323286",
+   "valor": "10.5281/zenodo.25601628",
    "fonte": "citation",
    "chave": "doi",
    "como": "regex"
   },
   "zenodo.mesmo_selo": {
-   "valor": false,
+   "valor": true,
    "fonte": "citation",
    "chave": "zenodo.versao == selo.versao",
    "como": "comparação"
   },
   "ledger.bytes": {
-   "valor": 1083612,
+   "valor": 1084749,
    "fonte": "ledger",
    "chave": "tamanho do arquivo",
    "como": "stat"
   },
   "ledger.linhas": {
-   "valor": 4836,
+   "valor": 4840,
    "fonte": "ledger",
    "chave": "linhas",
    "como": "contagem"
@@ -1000,7 +1000,7 @@
    "como": "PORTA.json"
   },
   "portas.doi_um_absoluto": {
-   "valor": "https://doi.org/10.5281/zenodo.25323286",
+   "valor": "https://doi.org/10.5281/zenodo.25601628",
    "fonte": "porta",
    "chave": "doi_um_absoluto",
    "como": "PORTA.json"

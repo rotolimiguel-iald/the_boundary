@@ -1,0 +1,107 @@
+# Oficina (staging, fora do selo): a cunha de Maxwell do kernel escreve torção e curvatura pelo cociclo, e o tempo pelos
+# fluxos modulares das cunhas (29/12/2026), candidatos da v421. Um job: constrói o fecho do kernel de que os módulos precisam
+# (o vácuo da luz na cunha, o seu tipo III₁ e a família das cunhas) e o guarda no cache; depois compila os módulos da LISTA,
+# conta os avisos e audita os axiomas de TODA declaração deles (só propext, Classical.choice e Quot.sound). Retirar antes de
+# fundir.
+name: oficina-v421-cunha-de-maxwell
+
+on:
+  push:
+    branches: ["claude/project-thread-f27cfg"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OVacuoDaCunhaDeMaxwell.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OUmEOUnicoAutovetorDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSinalDoTempoNasCunhasDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTempoNaCunhaDeMaxwell.lean"
+      - ".github/workflows/oficina_v421_cunha_de_maxwell.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  LISTA: "OVacuoDaCunhaDeMaxwell OUmEOUnicoAutovetorDaLuz OSinalDoTempoNasCunhasDaLuz OTempoNaCunhaDeMaxwell"
+
+jobs:
+  modulos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fontes presentes, sem sorry, sem axioma, sem native_decide, sem alpha2
+        shell: bash
+        run: |
+          for M in $LISTA; do
+            F="$K/TGLExt/$M.lean"
+            [ -f "$F" ] || { echo "ausente: $F"; exit 1; }
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+              echo "VERDICT: FAIL (fonte) $M"; exit 1
+            fi
+            sha256sum "$F"
+            cat > "$K/Audit_$M.lean" <<LEAN
+          import TGLExt.$M
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := \`TGLExt.$M
+            let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"AUDITORIA $M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          LEAN
+          done
+      - name: Prepara o Lean, a Mathlib e o fecho do kernel (guardado no cache)
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          build: true
+          build-args: "TGLExt.Classificacao TGLExt.OsRelogiosInteirosDoVacuo TGLExt.AAssinaturaEOGrupoDasCunhas"
+          test: false
+          lint: false
+      - name: Compila os módulos (e o que eles importam)
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          # o código de saída é o do lake; o recorte da saída (head) não pode derrubar o passo
+          set +e
+          ALVOS=""; for M in $LISTA; do ALVOS="$ALVOS TGLExt.$M"; done
+          lake build $ALVOS > build.txt 2>&1
+          rc=$?
+          # primeiro o que falhou (os avisos antigos do kernel enchem a saída e escondem o erro)
+          awk '/^(✔|⚠|ℹ|✖)/{f=($0 ~ /^✖/)} f' build.txt | cut -c1-2000 | head -n 400
+          for M in $LISTA; do echo "== $M"; lake env lean "TGLExt/$M.lean" 2>&1 | grep -A40 "error" | cut -c1-2000 | head -n 200; done
+          echo "lake build$ALVOS: saida $rc"
+          exit $rc
+      - name: Avisos dos módulos
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          for M in $LISTA; do
+            lake env lean "TGLExt/$M.lean" > mod.txt 2>&1 || true
+            head -n 300 mod.txt
+            if grep -qE "error" mod.txt; then echo "VERDICT: FAIL (erro) $M"; exit 1; fi
+            W=$(grep -c "warning" mod.txt || true)
+            echo "AVISOS $M: $W"
+          done
+      - name: Auditoria dos axiomas de toda declaração dos módulos
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          for M in $LISTA; do
+            lake env lean "Audit_$M.lean" > audit.txt 2>&1 || true
+            cat audit.txt
+            grep -q "fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio) $M"; exit 1; }
+            echo "VERDICT: OFICINA_V421_CUNHA_DE_MAXWELL_${M}_NO_TRIO"
+          done
