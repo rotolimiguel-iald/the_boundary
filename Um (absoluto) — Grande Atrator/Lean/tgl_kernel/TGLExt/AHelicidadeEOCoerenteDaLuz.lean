@@ -200,8 +200,15 @@ theorem o_coerente_sente_o_unitario (u : H1 ≃ₗᵢ[ℂ] H1) (g : H1) :
 /-- ★ o coerente é unitário: ‖W(g)Ω‖ = 1. -/
 theorem o_coerente_e_unitario (g : H1) : ‖F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum‖ = 1 := by
   have e := o_produto_dos_coerentes g g
-  rw [inner_self_eq_norm_sq_to_K, inner_self_eq_norm_sq_to_K] at e
-  have e2 : ((‖F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum‖ : ℂ)) ^ 2 = 1 := by
+  have hg : inner ℂ g g = ((‖g‖ : ℝ) : ℂ) ^ 2 := by
+    rw [inner_self_eq_norm_sq_to_K]
+    rfl
+  have hψ : inner ℂ (F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum) (F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum) =
+      ((‖F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum‖ : ℝ) : ℂ) ^ 2 := by
+    rw [inner_self_eq_norm_sq_to_K]
+    rfl
+  rw [hψ, hg] at e
+  have e2 : ((‖F1Fecho.FieldWeyl.W g F1Rede.BosonicFock.vacuum‖ : ℝ) : ℂ) ^ 2 = 1 := by
     rw [e]
     have : -((‖g‖ : ℂ) ^ 2) / 2 - ((‖g‖ : ℂ) ^ 2) / 2 + (‖g‖ : ℂ) ^ 2 = 0 := by ring
     rw [this, Complex.exp_zero]
@@ -273,6 +280,7 @@ theorem a_energia_modular_do_coerente (g : H1) (d : ℂ)
   rw [e]
   have h0 : inner ℂ g (B0 (-(2 * Real.pi * 0)) g) = (‖g‖ : ℂ) ^ 2 := by
     rw [mul_zero, neg_zero, B0_zero, LinearIsometryEquiv.coe_refl, id_eq, inner_self_eq_norm_sq_to_K]
+    rfl
   have k := (hφ.const_add (-((‖g‖ : ℂ) ^ 2))).cexp
   rw [h0, neg_add_cancel, Complex.exp_zero, one_mul] at k
   exact k
