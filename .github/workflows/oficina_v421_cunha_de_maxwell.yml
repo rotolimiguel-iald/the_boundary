@@ -79,7 +79,9 @@ jobs:
           ALVOS=""; for M in $LISTA; do ALVOS="$ALVOS TGLExt.$M"; done
           lake build $ALVOS > build.txt 2>&1
           rc=$?
-          grep -vE "^(✔|⣿|info: )" build.txt | head -n 600 || true
+          # primeiro o que falhou (os avisos antigos do kernel enchem a saída e escondem o erro)
+          awk '/^(✔|⚠|ℹ|✖)/{f=($0 ~ /^✖/)} f' build.txt | cut -c1-2000 | head -n 400
+          for M in $LISTA; do echo "== $M"; lake env lean "TGLExt/$M.lean" 2>&1 | grep -A40 "error" | cut -c1-2000 | head -n 200; done
           echo "lake build$ALVOS: saida $rc"
           exit $rc
       - name: Avisos dos módulos
