@@ -4,7 +4,7 @@
   "titulo": "LEITURA",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-25T23:04:25Z",
+  "gerado_utc": "2026-12-27T17:59:12Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -36,6 +36,13 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.json",
       "total_arquivos": 127
+    },
+    {
+      "nome": "um_py",
+      "caminho": "LEITURA/um_py",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.json",
+      "total_arquivos": 542
     }
   ],
   "canonico_url": null,
@@ -64,7 +71,7 @@
     }
   ],
   "total_arquivos_nesta_pasta": 2,
-  "total_arquivos_com_subpastas": 347,
+  "total_arquivos_com_subpastas": 889,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA",
-  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-27 -- nao editar a mao"
 }
