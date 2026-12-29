@@ -31,6 +31,7 @@ namespace TGLExt.OTempoNaCunhaDeMaxwell
 
 open Matrix Filter Topology ChatgptAudit
 open TGLExt.ImportedSQ TGL.SpecificAQFT F1Rede.BosonicFock F1Fecho.PhysicalFockNet F1Fecho.CanonicalFockRegular
+open F1Fecho.MaxwellGlobal F1Fecho.MaxwellLocalization
 open F1Fecho.OrbitalSpatial F1Fecho.SpacetimeLorentz TGLExt.CunhasCovariantes F1Rede.BosonicFockGroupActions
 open TGLExt.ATetradaEAConexaoDeSpin
 open OCocicloEmTodoTipo ATorcaoEACurvaturaEmTodoTipo OsRelogiosInteirosDoVacuo OVacuoDaCunhaDeMaxwell
@@ -76,11 +77,21 @@ theorem o_tempo_da_cunha_anda : ¬ ∀ t x, vacuoDaCunha.fluxo.σ t x = x := by
     exact Submodule.smul_mem _ c (Submodule.mem_span_singleton_self _)
   exact Module.finite_def.mpr (hs ▸ Submodule.fg_span_singleton _)
 
+/-- [DEF] O relógio `κ` da álgebra GERA O TEMPO modular do vácuo `V`: `σ_t(x) = e^{itκ} x e^{−itκ}` para todo `t` e todo `x`. -/
+def GeraOTempo {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {N : VonNeumannAlgebra H}
+    (V : VacuoModular N) (κ : V.Alg) : Prop :=
+  ∀ (t : ℝ) x, V.fluxo.σ t x =
+    NormedSpace.exp ((Complex.I * t) • κ) * x * NormedSpace.exp (-((Complex.I * t) • κ))
+
+/-- Num vácuo ergódico, um relógio que gerasse o tempo o pararia. -/
+theorem o_gerador_para_o_tempo {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+    {N : VonNeumannAlgebra H} (V : VacuoModular N) (he : Ergodico V.fluxo) {κ : V.Alg} (h : GeraOTempo V κ) :
+    ∀ t x, V.fluxo.σ t x = x :=
+  (nenhum_relogio_gera_o_tempo he κ h).2
+
 /-- ★★★★★ **NENHUM RELÓGIO DA CUNHA É O TEMPO**: nenhum elemento `κ` da álgebra gera o tempo modular do vácuo da luz. -/
-theorem nenhum_relogio_da_cunha_e_o_tempo : ¬ ∃ κ : vacuoDaCunha.Alg, ∀ (t : ℝ) x,
-    vacuoDaCunha.fluxo.σ t x =
-      NormedSpace.exp ((Complex.I * t) • κ) * x * NormedSpace.exp (-((Complex.I * t) • κ)) := fun ⟨κ, h⟩ =>
-  o_tempo_da_cunha_anda (nenhum_relogio_gera_o_tempo ergodico_na_cunha κ h).2
+theorem nenhum_relogio_da_cunha_e_o_tempo : ¬ ∃ κ : vacuoDaCunha.Alg, GeraOTempo vacuoDaCunha κ := fun ⟨_, h⟩ =>
+  o_tempo_da_cunha_anda (o_gerador_para_o_tempo vacuoDaCunha ergodico_na_cunha h)
 
 /-- ★★★★★ **NENHUMA TÉTRADA DA CUNHA ANDA COM O TEMPO**: quatro relógios independentes do vácuo da luz nunca são levados neles
 mesmos pelo tempo modular. -/
@@ -96,8 +107,7 @@ theorem nenhuma_tetrada_da_cunha_anda_com_o_tempo (L : Pernas vacuoDaCunha.fluxo
 3. nos deslocamentos, o tempo é a perna `Λ e_0`, a única reta que os fluxos modulares das três cunhas da moldura `Λ` leem;
 4. as formas guardadas pelos fluxos modulares das cunhas de um ponto são `c·η`: o sinal do tempo vem delas. -/
 theorem qual_relogio_e_o_tempo :
-    (¬ ∃ κ : vacuoDaCunha.Alg, ∀ (t : ℝ) x, vacuoDaCunha.fluxo.σ t x =
-      NormedSpace.exp ((Complex.I * t) • κ) * x * NormedSpace.exp (-((Complex.I * t) • κ))) ∧
+    (¬ ∃ κ : vacuoDaCunha.Alg, GeraOTempo vacuoDaCunha κ) ∧
     (∀ (ι : Type) [Fintype ι] (L : Pernas vacuoDaCunha.fluxo ι),
       (∀ t a, vacuoDaCunha.fluxo.σ t (L.P a) ∈ Submodule.span ℝ (Set.range L.P)) → Fintype.card ι ≤ 1) ∧
     (∀ (Λ : generatedLorentz) (v : Fin 4 → ℝ),
