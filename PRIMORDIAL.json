@@ -61,9 +61,9 @@
   },
   "ledger": {
    "arquivo": "LEDGER.md",
-   "bytes": 1084749,
-   "sha256": "6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32",
-   "sha16": "6fb2ff0060137311",
+   "bytes": 1086892,
+   "sha256": "73f90efbe0cc64a0025b76131838a54da1f9bee46a1a186bc8be7f0803474350",
+   "sha16": "73f90efbe0cc64a0",
    "papel": "o livro-razão (append-only)"
   },
   "handoff": {
@@ -940,13 +940,13 @@
    "como": "comparação"
   },
   "ledger.bytes": {
-   "valor": 1084749,
+   "valor": 1086892,
    "fonte": "ledger",
    "chave": "tamanho do arquivo",
    "como": "stat"
   },
   "ledger.linhas": {
-   "valor": 4840,
+   "valor": 4858,
    "fonte": "ledger",
    "chave": "linhas",
    "como": "contagem"

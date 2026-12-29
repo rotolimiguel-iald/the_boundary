@@ -3,7 +3,7 @@
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1084749 bytes, sha256 `6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32`
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1086892 bytes, sha256 `73f90efbe0cc64a0025b76131838a54da1f9bee46a1a186bc8be7f0803474350`
 - this part · esta parte: bytes [79799, 159389) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_01.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_03.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte

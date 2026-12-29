@@ -3,17 +3,17 @@
  "versao": "v420",
  "readme": {
   "arquivo": "README.md",
-  "bytes": 98038,
-  "sha256": "06d8a05be933bc84ffec6703e2caf4e9c1e5292798342f46d2bdc360dfb2e643",
-  "sha16": "06d8a05be933bc84",
+  "bytes": 98234,
+  "sha256": "ac6dbe9ac841bcf29f92134a1f342c7742b84c8539f67f00ae911d902638401f",
+  "sha16": "ac6dbe9ac841bcf2",
   "teto_bytes": 98304
  },
  "bloco_portas_sha256": "0d2db38c22febb9ae2cfc3a16a2cdcbde646ca258547a013749bede1629afd07",
- "readme_sem_portas_sha256": "8bda960a3648d45ad8765ce0776935d1bca567a532bef730048ab0f68d74f111",
+ "readme_sem_portas_sha256": "1297553987a3b7e5f26c84bae7eabbec866a2286a408a270eff14a521d0ce154",
  "primordial": {
   "arquivo": "PRIMORDIAL.json",
-  "sha256": "f89f2645c83394fecedbe4d2bd63d2e5e0ad4fba3ef373bd12150b4985416a0e",
-  "sha16": "f89f2645c83394fe"
+  "sha256": "810192d676461031a970c87b1280b09cf73812342a56d20a08d0d817c1a99b6f",
+  "sha16": "810192d676461031"
  },
  "template": {
   "arquivo": "readme_template.md",
@@ -29,7 +29,7 @@
   "luz_e_lorentz.md": "8327810a1ea451ce2b07b1198393471171274ebe49e8d9bcf115f472920185b6",
   "nucleo.md": "f073dd4993b4bc348a54a19a8cecf54b85bef74c509b28ef12c951cebf109cf2",
   "p_igual_np.md": "026cddcab96e2d3c4ba5cdae67621653dee6d08b24baef5b4e9102069aa6d8d2",
-  "PORTA.md": "a92a9644b78565604a401b09d7deb4c6df6b78faa9380b478697b6db15cd2517"
+  "PORTA.md": "0ff0b13d1372e270491ddc233c82de85208ce62a88870ff8a05a1c24ea83443b"
  },
  "selo": {
   "arquivo": "um_absoluto_selo.json",
@@ -51,13 +51,13 @@
  },
  "leitura_ia": {
   "arquivo": "LEITURA/LEITURA.json",
-  "sha256": "b64e945ee2071bf15521ed6deda3fd407b026a0c0bd6b77a8ae3d1501040689d"
+  "sha256": "b87e465bdc81256d5268198246bde2adc280c360e247f4b16841ef9e24948d06"
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
  "registro_fase9_v2": {
   "arquivo": "REGISTRO_FASE9_V2.md",
   "bytes": 2384,
-  "sha256": "ba0cbadbcb2e1c85eb79942ec0bec71303ec7c42a5aa17803dc13ac10a7cb969"
+  "sha256": "e929b8768743629e9eddf52c0ac3a9616d35228c61554062e770fa411060b1d8"
  },
- "gerado_utc": "2026-12-24T14:18:32Z"
+ "gerado_utc": "2026-12-29T13:56:13Z"
 }

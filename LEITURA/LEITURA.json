@@ -695,7 +695,7 @@
    "caminho": "Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex",
    "bytes": 95177,
-   "sha256": "c6b82f6e2da96eff27800a3b82bd4d25a6f46c1776f113b7e4d9fad92e466fbf",
+   "sha256": "745a0db0c92648f91f968f311682af14f1a1103cb6e451e7a815746bc05b96ed",
    "partes": [
     {
      "arquivo": "LEITURA/textos/fatoracao/parte_01.md",
@@ -711,7 +711,7 @@
      "ini": 79908,
      "fim": 95177,
      "bytes_conteudo": 15269,
-     "sha256_conteudo": "c6144d740158d3cba700106b3543febfb4a594e19e0bd07a23397ea8f6955e4e"
+     "sha256_conteudo": "ffbeb32c0e3a20b20b8bafe24216177127541e7b6beed7cbbd20e375f4105c76"
     }
    ]
   },
@@ -788,8 +788,8 @@
    "titulo": "The ledger, append-only · o livro-razão",
    "caminho": "LEDGER.md",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md",
-   "bytes": 1084749,
-   "sha256": "6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32",
+   "bytes": 1086892,
+   "sha256": "73f90efbe0cc64a0025b76131838a54da1f9bee46a1a186bc8be7f0803474350",
    "partes": [
     {
      "arquivo": "LEITURA/textos/ledger/parte_01.md",
@@ -899,9 +899,9 @@
      "arquivo": "LEITURA/textos/ledger/parte_14.md",
      "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md",
      "ini": 1032267,
-     "fim": 1084749,
-     "bytes_conteudo": 52482,
-     "sha256_conteudo": "f18de006b7328b1a735e4734a9c7d0bfaee6a13c217a470c1a773200a3a48808"
+     "fim": 1086892,
+     "bytes_conteudo": 54625,
+     "sha256_conteudo": "39201cb720d9dc646ec9c3b4098294b72d1942aaafab77b67c3a2357b2d9e61c"
     }
    ]
   },
@@ -3130,6 +3130,13 @@
    "rota": "the manifest of inputs: raw or clone · o manifesto de entradas: raw ou clone"
   },
   {
+   "caminho": "IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+   "bytes": 13768288,
+   "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf",
+   "renderiza_no_github": false,
+   "rota": "raw URL · raw"
+  },
+  {
    "caminho": "Um (absoluto) — Grande Atrator/diferencas_v417/DIFF_v416_v417.diff",
    "bytes": 12928384,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v417/DIFF_v416_v417.diff",
@@ -3369,14 +3376,14 @@
   },
   {
    "caminho": "Genesis da Unificação/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf",
-   "bytes": 1272551,
+   "bytes": 1275889,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf",
    "renderiza_no_github": true,
    "rota": "PDF: the raw host serves it as application/octet-stream, which chat readers do not read; read the TXT/TeX beside it · PDF: leia o TXT/TeX ao lado"
   },
   {
    "caminho": "Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf",
-   "bytes": 1248031,
+   "bytes": 1251372,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf",
    "renderiza_no_github": true,
    "rota": "PDF: the raw host serves it as application/octet-stream, which chat readers do not read; read the TXT/TeX beside it · PDF: leia o TXT/TeX ao lado"
@@ -3418,7 +3425,7 @@
   },
   {
    "caminho": "LEDGER.md",
-   "bytes": 1084749,
+   "bytes": 1086892,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md",
    "renderiza_no_github": true,
    "rota": "cut in 14 parts · cortado em 14 partes: LEITURA/textos/ledger"
@@ -3489,8 +3496,8 @@
  ],
  "arquivos": {
   "LEITURA/LEIA_PRIMEIRO.md": {
-   "bytes": 67955,
-   "sha256": "b114f18b60b1815b537a1184045ab99253debfa243cf4d7d9e7951a1ae762d26"
+   "bytes": 68185,
+   "sha256": "269402a76e3546e349be1cec80a995c95b29e7f7922a20521a9074bcc288b2f4"
   },
   "LEITURA/avancos/parte_01.md": {
    "bytes": 79126,
@@ -4730,11 +4737,11 @@
   },
   "LEITURA/textos/fatoracao/parte_01.md": {
    "bytes": 81133,
-   "sha256": "a26538d0510edf3c252b11de091d1fe1709b2db081ad814eb12e86f0f118bf9c"
+   "sha256": "25cd2d71ec49351b99a3e1aee7a54439d92e385ec37ce61b3fcfdd7241360658"
   },
   "LEITURA/textos/fatoracao/parte_02.md": {
    "bytes": 16498,
-   "sha256": "5276416d95820b1c6a72fdd8049ed68e8c762eddf9c0747a4ceb6679336f3990"
+   "sha256": "a284fe72fe5a9db7eb070cbaf0f8efe4e55c17581ec971298508851150d1d015"
   },
   "LEITURA/textos/forma_canonica/parte_01.md": {
    "bytes": 78665,
@@ -4758,59 +4765,59 @@
   },
   "LEITURA/textos/ledger/parte_01.md": {
    "bytes": 80753,
-   "sha256": "6657472afaa7a10595716f3665376567f06af5ce7f47a34f77f85b4351fc3639"
+   "sha256": "2259b4434cbcce460014494c4d9b116fa526342e7f15c4d4181c42b253ab4610"
   },
   "LEITURA/textos/ledger/parte_02.md": {
    "bytes": 80649,
-   "sha256": "01ba8fad816741dd53d07afc16668b9a6cfe0936f6e95624a35785784c6c3823"
+   "sha256": "a67bba2b20dd880974c68b933fba7a65153eb6d35ace67a995b8a4ea292b6010"
   },
   "LEITURA/textos/ledger/parte_03.md": {
    "bytes": 80372,
-   "sha256": "c424fb4d090433812fb8b355b3fa719d6569c3246fcb81ead76fdf84bc3a7d4b"
+   "sha256": "254d45c709af395ddf902d636354a1c3d34066c0051f3b9ca83a482b9ea2ecb0"
   },
   "LEITURA/textos/ledger/parte_04.md": {
    "bytes": 80909,
-   "sha256": "0f323ebbeba074f2432b866c045720f7fbd6a264ed5e9add92a391830811da9b"
+   "sha256": "04d8f8468117689ec8d9f5b95a5aef42cf13855cc9930eaaae74969af6a159d5"
   },
   "LEITURA/textos/ledger/parte_05.md": {
    "bytes": 80622,
-   "sha256": "1fd0396ade1602200b8906e79034d9675d0d23941662f1d2cba87e2e9bfd9644"
+   "sha256": "2ff3a111d6484f4091bfee9331abd7e3a0280b54e667898757a26d1e6b9fb202"
   },
   "LEITURA/textos/ledger/parte_06.md": {
    "bytes": 79609,
-   "sha256": "435fcdb45d2a7c5ce519924f09fa32a807ca228d7031794780893eb81a300562"
+   "sha256": "12eaa0beba980ecec9ec96b52c191f16f4dcb05bcfc206eb3f3eda7a9596031b"
   },
   "LEITURA/textos/ledger/parte_07.md": {
    "bytes": 79228,
-   "sha256": "368807ba5aef9bdeb951354554f9ee9fa9948a655899e6270461a4e336e7e083"
+   "sha256": "4d93cb6ce96018c4b7e14da57e2ae4368a0644e92ad57de378e1900d36844756"
   },
   "LEITURA/textos/ledger/parte_08.md": {
    "bytes": 78994,
-   "sha256": "72a24eca2b9c707ccb61f0f7cb71c7aa1b08d79b5f7d5fb14e6c97eee82ab34b"
+   "sha256": "c77b8419a0b6fc68b81e9ae6a2f840aeb65e6b5e1ee77f712049e9a4f0ad5ffb"
   },
   "LEITURA/textos/ledger/parte_09.md": {
    "bytes": 80996,
-   "sha256": "a188ab8acbc216f1cefba061b7ddba1b7a291534a37922127d6ca01ad6a5a6aa"
+   "sha256": "36c56b8a42fd33cc7a49bef09d32274e6e303889e1338b5553f60325d127e22c"
   },
   "LEITURA/textos/ledger/parte_10.md": {
    "bytes": 80862,
-   "sha256": "44a0827ea5a85dd0a935ae1cb9e8c7c284e4bc457430351526f10739acf8f2be"
+   "sha256": "e4c355b0004d9afe58f40425476eb2f4335a716f341bf17d4019e81f60bca8ed"
   },
   "LEITURA/textos/ledger/parte_11.md": {
    "bytes": 81037,
-   "sha256": "4cf8697d869bd7c150b48218547be85414d82be714f98b79efa0daf2a1f435e2"
+   "sha256": "c961f848c72c3c83b4a8fec5eb4c5a701fdd337a3ab0a44194a6d6b0a194a7ad"
   },
   "LEITURA/textos/ledger/parte_12.md": {
    "bytes": 81023,
-   "sha256": "7273ac4a20085c6642566f448688644c451a9242336bad9e4e8b079a1fdf25bc"
+   "sha256": "3d5ca60992a2f01e737ee130465ab91d1652fb286877ab5cf47d0d84e3f25ec8"
   },
   "LEITURA/textos/ledger/parte_13.md": {
    "bytes": 80895,
-   "sha256": "36f80da82159532f508bf5e803d5f8b58cdc1b46af4a0c6fa0be6b63c2869ecb"
+   "sha256": "aab91131bf5ccfd42d07df658cc0c595387f49ef6a4cb179ccd4376d60a597f0"
   },
   "LEITURA/textos/ledger/parte_14.md": {
-   "bytes": 53446,
-   "sha256": "f79a7a62ec8d7a29eca731fa75f24849a46febefad36e224fceb4643ad6784ed"
+   "bytes": 55589,
+   "sha256": "41d2b6db5635d27523f860d3d9e74476997602dd15df09ac5e2dd35ab608bc98"
   },
   "LEITURA/textos/rito_stdout/parte_01.md": {
    "bytes": 81108,

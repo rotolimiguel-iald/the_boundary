@@ -3,7 +3,7 @@
 
 The factorization β_TGL = α·√e and the notation α² → β_TGL · a fatoração e a convenção do signo
 
-- source · fonte: [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex) — 95177 bytes, sha256 `c6b82f6e2da96eff27800a3b82bd4d25a6f46c1776f113b7e4d9fad92e466fbf`
+- source · fonte: [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex) — 95177 bytes, sha256 `745a0db0c92648f91f968f311682af14f1a1103cb6e451e7a815746bc05b96ed`
 - this part · esta parte: bytes [79908, 95177) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/parte_01.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
@@ -237,7 +237,7 @@ E_{\text{projection}} \geq k_B T_{\text{boundary}} \times \frac{1}{2}
 \bibitem{Miguel2026Fronteira}
 Miguel, L. A. R. (2026).
 \textit{A Fronteira: Teoria da Gravita\c{c}\~ao Luminodin\^amica --- Partes I a VI}.
-Zenodo. \url{https://doi.org/10.5281/zenodo.14802088}.
+Zenodo. \url{https://doi.org/10.5281/zenodo.18674475}.
 
 \bibitem{Miguel2026LastString}
 Miguel, L. A. R. (2026).

@@ -4838,3 +4838,21 @@ Errata beside, by the custody session of the Central, after the reading of the m
 ### The Zenodo deposit of v420 (2026-12-24)
 
 Beside the custody of v420 (written on 2026-12-24 by the custody session of the Central, after the operator’s deposit): the operator deposited v420 on Zenodo, **[10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «420», published 2026-12-24, open access). The 16 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 14 to the Nós (`um.py` sha256 `7ff19b347d9aac2b…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (the two doors as of commit `df8bda74`, the commit of the conference manifest of v420). The previous deposit holds v418 (10.5281/zenodo.25323286). `CITATION.cff` now cites v420; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.
+
+### Corrections to two founding articles (2026-12-29)
+
+Beside the entries above (written on 2026-12-29 by the management session of the Central, with the author’s approval of the same day). Six files of `Genesis da Unificação/Artigos_fundadores/` were corrected under the same names; nothing else in the two articles changed.
+
+- **The Last String, v3 (EN)**, `.tex` and `.pdf`: a Git merge conflict of 2026-02-23 had been left inside the source and inside the PDF file, which was damaged by it. The text is now the author’s side of that conflict, whole: Definition 9.1 (Consciousness in TGL), Remark 9.2 (the observer as emergent singularity) and the closing paragraph of the section. The conflict markers and the superseded paragraph left the file, and one preamble line (`\newtheorem{remark}[theorem]{Remark}`, from the author’s own v4) entered it, so that the remark compiles. The Portuguese edition (`A_ultima_corda_v3`) never had the conflict and was not touched.
+- **The Factorization of Miguel’s Constant, v2 (EN and PT)**, `.tex` and `.pdf`: reference [1], *A Fronteira* (The Boundary), carried the DOI 10.5281/zenodo.14802088, which belongs to a record by other authors. The DOI of the work is **[10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)**. Only that DOI changed, in the text and in the link.
+
+| file | sha256 before (16) | sha256 now (16) |
+|---|---|---|
+| `The_last_string_v3.tex` | `d1279e7324a08708` | `d94b8e8dc746ca35` |
+| `the_last_string_v3.pdf` | `d5fbae8e4b7b2f87` | `fe5802c4707a6cdc` |
+| `fatoracao_constante_miguel_v2.tex` | `35955b31f80f4883` | `fd092c79a33f48a9` |
+| `fatoracao_constante_miguel_v2.pdf` | `f184bfff0c3e5d0b` | `76c5622a960aefc3` |
+| `The_Factorization_of_Miguels_Constant_v2.tex` | `c6b82f6e2da96eff` | `745a0db0c92648f9` |
+| `The_Factorization_of_Miguels_Constant_v2.pdf` | `8c69fb66840a1711` | `d68500b1d35217e2` |
+
+The older registers that repeat the wrong DOI (the Atlas and the reading inventories of the bench) are dated and stay as they are: where they write `14802088`, read `18674475`. The Zenodo deposit of The Factorization still holds the previous files.
