@@ -1,7 +1,8 @@
-# Oficina (staging, fora do selo): a cunha de Maxwell do kernel escreve torção e curvatura pelo cociclo (29/12/2026),
-# candidato da v421. Um job: constrói o fecho do kernel de que o módulo precisa (o vácuo da luz na cunha e o seu tipo III₁)
-# e o guarda no cache; depois compila o módulo, conta os avisos e audita os axiomas de TODA declaração dele (só propext,
-# Classical.choice e Quot.sound). Retirar antes de fundir.
+# Oficina (staging, fora do selo): a cunha de Maxwell do kernel escreve torção e curvatura pelo cociclo, e o tempo pelos
+# fluxos modulares das cunhas (29/12/2026), candidatos da v421. Um job: constrói o fecho do kernel de que os módulos precisam
+# (o vácuo da luz na cunha, o seu tipo III₁ e a família das cunhas) e o guarda no cache; depois compila os módulos da LISTA,
+# conta os avisos e audita os axiomas de TODA declaração deles (só propext, Classical.choice e Quot.sound). Retirar antes de
+# fundir.
 name: oficina-v421-cunha-de-maxwell
 
 on:
@@ -9,6 +10,9 @@ on:
     branches: ["claude/project-thread-f27cfg"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OVacuoDaCunhaDeMaxwell.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OUmEOUnicoAutovetorDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSinalDoTempoNasCunhasDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OTempoNaCunhaDeMaxwell.lean"
       - ".github/workflows/oficina_v421_cunha_de_maxwell.yml"
   workflow_dispatch:
 
@@ -17,29 +21,25 @@ permissions:
 
 env:
   K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  LISTA: "OVacuoDaCunhaDeMaxwell OUmEOUnicoAutovetorDaLuz OSinalDoTempoNasCunhasDaLuz OTempoNaCunhaDeMaxwell"
 
 jobs:
-  modulo:
+  modulos:
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix:
-        M: [OVacuoDaCunhaDeMaxwell]
     steps:
       - uses: actions/checkout@v4
-      - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
-        id: fonte
+      - name: Fontes presentes, sem sorry, sem axioma, sem native_decide, sem alpha2
         shell: bash
         run: |
-          F="$K/TGLExt/${{ matrix.M }}.lean"
-          if [ ! -f "$F" ]; then echo "ausente: $F"; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
-            echo "VERDICT: FAIL (fonte)"; exit 1
-          fi
-          sha256sum "$F"
-          M="${{ matrix.M }}"
-          cat > "$K/Audit_$M.lean" <<LEAN
+          for M in $LISTA; do
+            F="$K/TGLExt/$M.lean"
+            [ -f "$F" ] || { echo "ausente: $F"; exit 1; }
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+              echo "VERDICT: FAIL (fonte) $M"; exit 1
+            fi
+            sha256sum "$F"
+            cat > "$K/Audit_$M.lean" <<LEAN
           import TGLExt.$M
           open Lean Elab Command
           #eval show CommandElabM Unit from do
@@ -60,44 +60,46 @@ jobs:
             for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
             logInfo m!"AUDITORIA $M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
           LEAN
+          done
       - name: Prepara o Lean, a Mathlib e o fecho do kernel (guardado no cache)
-        if: steps.fonte.outputs.skip != '1'
         uses: leanprover/lean-action@v1
         with:
           lake-package-directory: "${{ env.K }}"
           use-mathlib-cache: true
           build: true
-          build-args: "TGLExt.Classificacao TGLExt.OsRelogiosInteirosDoVacuo"
+          build-args: "TGLExt.Classificacao TGLExt.OsRelogiosInteirosDoVacuo TGLExt.AAssinaturaEOGrupoDasCunhas"
           test: false
           lint: false
-      - name: Compila o módulo (e o que ele importa)
-        if: steps.fonte.outputs.skip != '1'
+      - name: Compila os módulos (e o que eles importam)
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
           # o código de saída é o do lake; o recorte da saída (head) não pode derrubar o passo
           set +e
-          lake build "TGLExt.${{ matrix.M }}" > build.txt 2>&1
+          ALVOS=""; for M in $LISTA; do ALVOS="$ALVOS TGLExt.$M"; done
+          lake build $ALVOS > build.txt 2>&1
           rc=$?
           grep -vE "^(✔|⣿|info: )" build.txt | head -n 600 || true
-          echo "lake build TGLExt.${{ matrix.M }}: saida $rc"
+          echo "lake build$ALVOS: saida $rc"
           exit $rc
-      - name: Avisos do módulo
-        if: steps.fonte.outputs.skip != '1'
+      - name: Avisos dos módulos
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
-          lake env lean "TGLExt/${{ matrix.M }}.lean" > mod.txt 2>&1 || true
-          cat mod.txt | head -n 300
-          if grep -qE "error" mod.txt; then echo "VERDICT: FAIL (erro)"; exit 1; fi
-          W=$(grep -c "warning" mod.txt || true)
-          echo "AVISOS ${{ matrix.M }}: $W"
-      - name: Auditoria dos axiomas de toda declaração do módulo
-        if: steps.fonte.outputs.skip != '1'
+          for M in $LISTA; do
+            lake env lean "TGLExt/$M.lean" > mod.txt 2>&1 || true
+            head -n 300 mod.txt
+            if grep -qE "error" mod.txt; then echo "VERDICT: FAIL (erro) $M"; exit 1; fi
+            W=$(grep -c "warning" mod.txt || true)
+            echo "AVISOS $M: $W"
+          done
+      - name: Auditoria dos axiomas de toda declaração dos módulos
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
-          lake env lean "Audit_${{ matrix.M }}.lean" | tee audit.txt
-          grep -q "fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
-          grep -o "declaracoes=[0-9]* teoremas=[0-9]*" audit.txt
-          echo "VERDICT: OFICINA_V421_CUNHA_DE_MAXWELL_${{ matrix.M }}_NO_TRIO"
+          for M in $LISTA; do
+            lake env lean "Audit_$M.lean" > audit.txt 2>&1 || true
+            cat audit.txt
+            grep -q "fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio) $M"; exit 1; }
+            echo "VERDICT: OFICINA_V421_CUNHA_DE_MAXWELL_${M}_NO_TRIO"
+          done

@@ -17,8 +17,10 @@ O próprio estado oferece uma, a covariância `C_{ab} = Re ω(P_a P_b)`. Aqui se
 
 ## Estatuto
 
-A parede do transporte fica reduzida a isto: qual relógio é o tempo, e qual família de estados é a do mundo. As duas coisas
-seguem [OPEN]. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
+A parede do transporte fica reduzida a isto: qual relógio é o tempo, e qual família de estados é a do mundo. A primeira
+pergunta é respondida em `OTempoNaoEUmRelogio` (na álgebra, nenhum) e `OSinalDoTempoSaiDoFluxo` (nos deslocamentos, o fluxo
+modular das cunhas dá a perna do tempo e a forma com os dois sinais). A segunda segue [OPEN]. `AFronteira` não se move. Sem
+sorry, sem axioma além do trio.
 -/
 
 namespace TGLExt.OSinalDoTempoNosRelogios

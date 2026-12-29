@@ -24,7 +24,8 @@ ao vizinho. Este módulo mostra que o segundo não sai do primeiro, e isola a hi
   torção tracial do kernel com `A = dF/(2F)` (`CartanTracialSupplier`).
 
 Quando os estados são UMA família com os relógios na mesma álgebra, a regra sai dela: `AConexaoSaiDosEstados`. O que resta
-(o sinal do tempo no espaço dos relógios) está em `OSinalDoTempoNosRelogios`.
+(o sinal do tempo no espaço dos relógios) está em `OSinalDoTempoNosRelogios`; ele sai do fluxo modular das cunhas em
+`OSinalDoTempoSaiDoFluxo`.
 
 Sem sorry, sem axioma além do trio.
 -/
