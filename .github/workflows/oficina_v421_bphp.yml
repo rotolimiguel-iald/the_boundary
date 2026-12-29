@@ -24,6 +24,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ContadorProposto.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FechoDoPombo.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OReconhecedorDoPomboNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/PonteDaContradicao.lean"
       - ".github/workflows/oficina_v421_bphp.yml"
   workflow_dispatch:
 
@@ -44,7 +45,7 @@ jobs:
         shell: bash
         run: |
           MODS=""
-          for m in IteracaoComEstado PomboBinarioNaFita OAtalhoDoPomboNaoMoveAFronteira ARealimentacaoDaRodada OLacoDoPomboDadoOPasso TabelaDoVeredito SubtracaoUnaria SinalSemOrcamento OrcamentoDescontado SinalFimPombos ContadoresSeguintes SeletorDaEscolha CaudaDaFormula ContadorProposto FechoDoPombo OReconhecedorDoPomboNaFita; do
+          for m in IteracaoComEstado PomboBinarioNaFita OAtalhoDoPomboNaoMoveAFronteira ARealimentacaoDaRodada OLacoDoPomboDadoOPasso TabelaDoVeredito SubtracaoUnaria SinalSemOrcamento OrcamentoDescontado SinalFimPombos ContadoresSeguintes SeletorDaEscolha CaudaDaFormula ContadorProposto FechoDoPombo OReconhecedorDoPomboNaFita PonteDaContradicao; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || continue
             MODS="$MODS $m"
