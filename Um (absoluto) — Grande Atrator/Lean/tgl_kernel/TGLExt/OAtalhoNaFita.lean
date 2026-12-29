@@ -6,9 +6,9 @@ set_option autoImplicit false
 /-!
 # O atalho na fita: as setas e o pombo numa só máquina, e a parede da tautologia à frente
 
-O reconhecedor do pombo do Kimi (`TGLExt.OReconhecedorDoPomboNaFita`, 28/12) é uma TM2 de tempo
-polinomial que, recebendo só a fórmula, diz se ela é literalmente `pomboCruo k`. No mesmo pacote ele
-construiu máquinas gerais: a escolha por um sinal (`a_escolha_tem_maquina`), a palavra constante
+O reconhecedor do pombo (`TGLExt.OReconhecedorDoPomboNaFita`) é uma TM2 de tempo polinomial que,
+recebendo só a fórmula, diz se ela é literalmente `pomboCruo k`. `TGLExt.OLacoDoPomboDadoOPasso`
+tem máquinas gerais: a escolha por um sinal (`a_escolha_tem_maquina`), a palavra constante
 (`a_constante_tem_maquina`), a concatenação de mesma entrada (`junta`) e as trocas entre bit e sinal
 (`corpoDoSinal`, `corpoDoBit`). Com elas este módulo prova, sem hipótese:
 
@@ -21,8 +21,8 @@ construiu máquinas gerais: a escolha por um sinal (`a_escolha_tem_maquina`), a 
   bit SAT certo (`DecideNaFitaEm`) ficam fechadas por somar uma família reconhecível na fita de
   resposta fixa. ★ `o_pombo_soma_a_toda_classe`: o pombo canônico soma a toda classe decidida.
 * ★ `as_setas_e_o_pombo_numa_so_maquina`: uma só TM2 polinomial, `decideSetasEPombo`, escreve o bit
-  SAT certo em toda fórmula de cláusulas de até dois lados (a máquina das setas, selada na v418,
-  `TGLExt.AMaquinaDasSetas`) e em todo `pomboCruo k` (o reconhecedor do Kimi).
+  SAT certo em toda fórmula de cláusulas de até dois lados (a máquina das setas,
+  `TGLExt.AMaquinaDasSetas`) e em todo `pomboCruo k` (o reconhecedor do pombo).
   ★ `a_soma_e_maior_que_as_partes`: há fórmula das setas que não é do pombo, e pombo que não é das
   setas.
 
@@ -43,9 +43,10 @@ construiu máquinas gerais: a escolha por um sinal (`a_escolha_tem_maquina`), a 
 * ★ `o_resto_do_atalho_e_a_fronteira`: o decisor com o atalho do pombo e um resto `g` com TM2
   polinomial acerta toda fórmula se e só se `AFronteira`.
 
-Leitura: a classe decidida na fita cresce por somas de famílias reconhecíveis, sem custo; o que
-sobra fora de toda soma que perde um comprimento de cláusula é a fronteira inteira. Não é cota
-inferior de SAT; não prova nem refuta `AFronteira`. Estatuto da fronteira: [OPEN].
+Em síntese: a classe decidida na fita cresce por somas de famílias reconhecíveis de resposta fixa,
+sem hipótese a mais; decidir fora de toda soma que perde um comprimento de cláusula `n ≥ 2`
+equivale a `AFronteira`. Não é cota inferior de SAT; não prova nem refuta `AFronteira`: [OPEN].
+Sem sorry, sem axiom.
 -/
 
 namespace TGLExt.OAtalhoNaFita
@@ -111,7 +112,7 @@ theorem o_corte_na_fita {r d₁ d₂ : FormulaCrua → Bool}
   exact o_bit_da_escolha SR S₁ S₂
 
 /-- ★ **O ATALHO NA FITA**: a TM2 polinomial de um reconhecedor `r` e a de um bit `g` dão a TM2
-polinomial de `comAtalho r b g`. O atalho não custa nada. -/
+polinomial de `comAtalho r b g`, sem hipótese a mais. -/
 theorem o_atalho_na_fita {r g : FormulaCrua → Bool} (b : Bool)
     (R : TM2ComputableInPolyTime codificaSoFormula codificaSaida r)
     (G : TM2ComputableInPolyTime codificaSoFormula codificaSaida g) :
@@ -217,7 +218,7 @@ theorem o_pombo_na_fita : DecideNaFitaEm OPombo := by
     ⟨aceitaNoLaco, ⟨R⟩, fun _ hf => False.elim hf⟩
   exact ⟨d, hd, fun f hf => h f (Or.inr ((aceitaNoLaco_eq_true_iff f).mpr hf))⟩
 
-/-- As setas são decididas na fita pela máquina das setas (v418). -/
+/-- As setas são decididas na fita pela máquina das setas (`TGLExt.AMaquinaDasSetas`). -/
 theorem as_setas_na_fita : DecideNaFitaEm AsSetas :=
   ⟨TGLExt.ALeituraDasSetas.leSetas, ⟨TGLExt.AMaquinaDasSetas.aMaquinaDasSetas⟩,
     fun f hf => TGLExt.ALeituraDasSetas.a_leitura_das_setas_le_o_sentido f hf⟩
@@ -234,7 +235,7 @@ theorem o_pombo_soma_a_toda_classe {S : FormulaCrua → Prop} (hS : DecideNaFita
   · exact h f (Or.inl hf)
   · exact h f (Or.inr ((aceitaNoLaco_eq_true_iff f).mpr hf))
 
-/-- [DEF] O decisor das setas e do pombo: o reconhecedor do pombo do Kimi na frente, a leitura das
+/-- [DEF] O decisor das setas e do pombo: o reconhecedor do pombo na frente, a leitura das
 setas no resto. -/
 def decideSetasEPombo : FormulaCrua → Bool :=
   comAtalho aceitaNoLaco false TGLExt.ALeituraDasSetas.leSetas
@@ -382,8 +383,8 @@ theorem fora_das_setas_e_do_pombo_e_a_fronteira :
   nenhum_atalho_que_perde_um_comprimento_move_a_fronteira (n := 3) (by omega)
     (PerdeOComprimento.soma as_setas_perdem_tres (o_pombo_perde_os_impares 3 rfl))
 
-/-- ★ **O RESTO DO ATALHO É A FRONTEIRA**: o decisor com o atalho do pombo na frente e um resto `g` com
-TM2 polinomial acerta toda fórmula se e só se `AFronteira`. -/
+/-- ★ **O RESTO DO ATALHO É A FRONTEIRA**: existe um resto `g` com TM2 polinomial tal que o decisor
+com o atalho do pombo na frente acerta toda fórmula se e só se `AFronteira`. -/
 theorem o_resto_do_atalho_e_a_fronteira :
     (∃ g : FormulaCrua → Bool,
         Nonempty (TM2ComputableInPolyTime codificaSoFormula codificaSaida g) ∧
