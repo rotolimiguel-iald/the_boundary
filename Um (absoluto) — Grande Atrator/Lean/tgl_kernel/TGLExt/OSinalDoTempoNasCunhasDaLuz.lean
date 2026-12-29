@@ -29,7 +29,8 @@ se move. Sem sorry, sem axioma além do trio.
 namespace TGLExt.OSinalDoTempoNasCunhasDaLuz
 
 open Matrix ChatgptAudit
-open TGLExt.ImportedSQ F1Fecho.OrbitalSpatial F1Fecho.OrbitalScreen F1Fecho.SpacetimeLorentz TGLExt.CunhasCovariantes
+open TGLExt.ImportedSQ F1Fecho.MaxwellGlobal F1Fecho.MaxwellLocalization F1Fecho.OrbitalSpatial F1Fecho.OrbitalScreen
+open F1Fecho.SpacetimeLorentz TGLExt.CunhasCovariantes
 open TGLExt.OImpulsoDaCunha TGLExt.OFluxoModularEOImpulso F1Rede.BosonicFock F1Rede.BosonicFockGroupActions
 open TGLExt.OSinalDoTempoSaiDoFluxo
 
