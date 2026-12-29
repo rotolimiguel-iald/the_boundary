@@ -129,7 +129,7 @@ def modo (C ω : ℂ) (t : ℝ) : ℂ := C * Complex.exp (-(Complex.I * ω * t))
 theorem modo_atrasado (C ω : ℂ) (t τ : ℝ) :
     modo C ω (t - τ) = modo (C * Complex.exp (Complex.I * ω * τ)) ω t := by
   unfold modo
-  rw [mul_assoc, ← Complex.exp_add]
+  rw [mul_assoc C, ← Complex.exp_add]
   congr 2
   push_cast
   ring
@@ -222,10 +222,9 @@ theorem inner_u_e (m : Marginal K e) : inner ℝ m.u e = ‖m.u‖ ^ 2 := by
 theorem o_incomodo_cancela (m : Marginal K e) (v n : E) (hv : v ∈ K) (a : ℝ) :
     estimar m (v + a • e + n) = a + inner ℝ m.u n / ‖m.u‖ ^ 2 := by
   unfold estimar
-  rw [inner_add_right, inner_add_right, m.orto v hv, real_inner_smul_right, inner_u_e]
-  have := norma_u_sq_pos m
-  field_simp
-  ring
+  rw [inner_add_right, inner_add_right, m.orto v hv, real_inner_smul_right, inner_u_e,
+    add_div, add_div, zero_div, zero_add, mul_div_assoc, div_self (norma_u_sq_pos m).ne',
+    mul_one]
 
 /-- [REAL] ★★★ O VIÉS DO MOLDE: se o primário erra por `k + r` com `k ∈ K`, a parte `k` é
     absorvida e só `r` enviesa: `â = a + ⟪u, r⟫/‖u‖²`. -/
@@ -390,8 +389,7 @@ theorem a_regra_nao_exclui_o_verdadeiro (k σ b ε δ : ℝ) (hε : |ε| ≤ k *
   have h1 : ¬ (1 - (1 + ε + δ) > k * σ + b) := by
     have := abs_le.mp hε
     have := abs_le.mp hδ
-    push_neg
-    linarith
+    exact not_lt.mpr (by linarith)
   rw [if_neg h1]
   split_ifs <;> simp
 
@@ -418,7 +416,7 @@ theorem com_poder_a_regra_decide (k σ b ε δ : ℝ) (hε : |ε| ≤ k * σ) (h
   have hd := abs_le.mp hδ
   refine ⟨?_, ?_⟩
   · unfold regra
-    have h1 : ¬ (1 - (1 + ε + δ) > k * σ + b) := by push_neg; linarith
+    have h1 : ¬ (1 - (1 + ε + δ) > k * σ + b) := not_lt.mpr (by linarith)
     have h2 : 1 + ε + δ > k * σ + b ∧ |1 + ε + δ - 1| ≤ k * σ + b := by
       refine ⟨by linarith, ?_⟩
       rw [abs_le]
