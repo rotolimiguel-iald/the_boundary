@@ -1,5 +1,6 @@
 # Oficina (staging, fora do selo): a torção de Cartan na 1ª ordem e a curvatura de Riemann na 2ª ordem do cociclo de
-# Connes, e a parede do transporte (29/12/2026), candidatos da v421. Um job por módulo: compila o módulo (e o que ele
+# Connes, a parede do transporte, a conexão que sai dos estados e o cociclo em álgebra de qualquer tipo (29/12/2026),
+# candidatos da v421. Um job por módulo: compila o módulo (e o que ele
 # importa) sobre a Mathlib do kernel, recusa sorry/axiom/native_decide/alpha2 na fonte, conta os avisos do Lean no módulo
 # e audita os axiomas de TODA declaração do módulo (só propext, Classical.choice e Quot.sound). Retirar antes de fundir.
 name: oficina-v421-torcao-curvatura
@@ -14,6 +15,13 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALeiDeCampoPelasDuasOrdens.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AsDuasOrdensNoTempoModular.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParedeDoTransporte.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConexaoSaiDosEstados.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/TodaMetricaVemDeUmaFamiliaDeEstados.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCocicloEmTodoTipo.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OEstadoPerturbadoPeloRelogio.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AOrdemDoCocicloEmTodoTipo.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ATorcaoEACurvaturaEmTodoTipo.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OsRelogiosInteirosDoVacuo.lean"
       - ".github/workflows/oficina_v421_torcao_curvatura.yml"
   workflow_dispatch:
 
@@ -30,7 +38,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [OCocicloDeConnesEmOrdens, ATetradaEAConexaoDeSpin, ATorcaoEACurvaturaPeloCociclo, ALeiDeCampoPelasDuasOrdens, AsDuasOrdensNoTempoModular, AParedeDoTransporte]
+        M: [OCocicloDeConnesEmOrdens, ATetradaEAConexaoDeSpin, ATorcaoEACurvaturaPeloCociclo, ALeiDeCampoPelasDuasOrdens, AsDuasOrdensNoTempoModular, AParedeDoTransporte, AConexaoSaiDosEstados, TodaMetricaVemDeUmaFamiliaDeEstados, OCocicloEmTodoTipo, OEstadoPerturbadoPeloRelogio, AOrdemDoCocicloEmTodoTipo, ATorcaoEACurvaturaEmTodoTipo, OsRelogiosInteirosDoVacuo]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
