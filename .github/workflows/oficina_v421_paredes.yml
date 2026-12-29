@@ -12,8 +12,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AErgodicidadeDeBostConnes.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALuzEOBalancoDosCortes.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OCocicloNoCentralizador.lean"
-      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARedeDeCunhasDeDeSitter.lean"
-      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AErgodicidadeDaCunha.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ACosmologiaEOProblemaDeCauchy.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OFluxoDaCunhaErgodicaNaoEPeriodico.lean"
       - ".github/workflows/oficina_v421_paredes.yml"
   workflow_dispatch:
 
@@ -30,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [AErgodicidadeDeBostConnes, ALuzEOBalancoDosCortes, OCocicloNoCentralizador, ARedeDeCunhasDeDeSitter, AErgodicidadeDaCunha]
+        M: [AErgodicidadeDeBostConnes, ALuzEOBalancoDosCortes, OCocicloNoCentralizador, ACosmologiaEOProblemaDeCauchy, OFluxoDaCunhaErgodicaNaoEPeriodico]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
