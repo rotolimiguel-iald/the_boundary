@@ -23,6 +23,9 @@ ao vizinho. Este módulo mostra que o segundo não sai do primeiro, e isola a hi
 * ★★★★ `a_escala_dos_relogios_e_a_torcao_tracial`: reescalar os relógios por `√F` sem mudar o transporte dá, na 1ª ordem, a
   torção tracial do kernel com `A = dF/(2F)` (`CartanTracialSupplier`).
 
+Quando os estados são UMA família com os relógios na mesma álgebra, a regra sai dela: `AConexaoSaiDosEstados`. O que resta
+(o sinal do tempo no espaço dos relógios) está em `OSinalDoTempoNosRelogios`.
+
 Sem sorry, sem axioma além do trio.
 -/
 

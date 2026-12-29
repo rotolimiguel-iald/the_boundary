@@ -31,8 +31,9 @@ lado: a ordem `s·T` delas é o hiato `s²·T` do deslocamento, a conta usual de
 
 ## Estatuto
 
-Estados em álgebras de matrizes (tipo I finito). Que os relógios das pernas sejam os estados locais do vácuo numa rede de
-tipo III₁ não está aqui e segue [OPEN]. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
+Estados em álgebras de matrizes (tipo I finito). O mesmo em álgebra de qualquer tipo, com o vácuo KMS perturbado, está em
+`ATorcaoEACurvaturaEmTodoTipo`, e na cunha de Maxwell do kernel em `OVacuoDaCunhaDeMaxwell`. `AFronteira` não se move. Sem
+sorry, sem axioma além do trio.
 -/
 
 namespace TGLExt.ATorcaoEACurvaturaPeloCociclo
