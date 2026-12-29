@@ -20,7 +20,7 @@ Tres partes, cada uma com o seu estatuto dito:
       confere as taxas de erro da regra e da varredura (a_regra_nao_exclui_o_verdadeiro,
       excluir_nao_paga_a_varredura, detectar_paga_a_varredura).
 
-betatgl = alpha*sqrt(e) em runtime. Nunca alpha2.
+betatgl = alpha*sqrt(e) em runtime.
 """
 import json, math, hashlib, os, sys
 import numpy as np
