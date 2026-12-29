@@ -1,0 +1,88 @@
+{
+  "porta": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia",
+  "porta_id": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia",
+  "titulo": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-29T23:28:54Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "ALuzNegaASiMesma.lean",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/ALuzNegaASiMesma.lean",
+      "papel": "prova formal",
+      "descricao": "Prova formal (Lean 4): ALuzNegaASiMesma",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/ALuzNegaASiMesma.lean",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/ALuzNegaASiMesma.lean",
+      "sha256_16": "7156091815e335e1",
+      "bytes": 63058
+    },
+    {
+      "nome": "RESULTADO_bancada_da_negacao.json",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_da_negacao.json",
+      "papel": "resultado selado",
+      "descricao": "Resultado do protocolo homonimo da linhagem",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_da_negacao.json",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_da_negacao.json",
+      "sha256_16": "34b92b499f718270",
+      "bytes": 16822
+    },
+    {
+      "nome": "RESULTADO_bancada_do_lendo.json",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_do_lendo.json",
+      "papel": "resultado selado",
+      "descricao": "Resultado do protocolo homonimo da linhagem",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_do_lendo.json",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/RESULTADO_bancada_do_lendo.json",
+      "sha256_16": "325af6caa2951b3d",
+      "bytes": 2670
+    },
+    {
+      "nome": "bancada_da_negacao.py",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao.py",
+      "papel": "codigo",
+      "descricao": "Protocolo da linhagem: executavel e independente",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao.py",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao.py",
+      "sha256_16": "5e8df46fa40fb710",
+      "bytes": 12177
+    },
+    {
+      "nome": "bancada_da_negacao_saida.txt",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao_saida.txt",
+      "papel": "dados",
+      "descricao": "Dado da linhagem",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao_saida.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_da_negacao_saida.txt",
+      "sha256_16": "b61715daf241d580",
+      "bytes": 13647
+    },
+    {
+      "nome": "bancada_do_lendo.py",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_do_lendo.py",
+      "papel": "codigo",
+      "descricao": "Protocolo da linhagem: executavel e independente",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_do_lendo.py",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia/bancada_do_lendo.py",
+      "sha256_16": "2bf3a62e4f491f27",
+      "bytes": 10778
+    }
+  ],
+  "total_arquivos_nesta_pasta": 6,
+  "total_arquivos_com_subpastas": 6,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/evidencia",
+  "rodape": "gerado por script de git ls-files em 2026-12-29 -- nao editar a mao"
+}

@@ -32,7 +32,7 @@ beta_TGL = alpha*sqrt(e) ~ 0,012031 e' a constante central de toda a teoria: o a
 - [README.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md): a PAGINA DE FRENTE e o INDICE SINGULAR (<= 80 KB, gerada por script): o selo, o signo beta_TGL, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, abstract, citar.
 - [PRIMORDIAL.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json): a FONTE UNICA das informacoes primordiais -- cada numero do README e do site com a chave de origem, o arquivo e o sha256 da fonte (gerada por script).
 - [PINO_README.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json): o PINO do README -- sha256 do README, do PRIMORDIAL.json, do template, das partes e do selo; o README so' se edita pelo gerador.
-- [LEDGER.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md): o LIVRO-RAZAO -- o atlas da fronteira como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove): toda afirmacao com seu status e o link direto do arquivo onde se le (1061 KB; leia por ultimo).
+- [LEDGER.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md): o LIVRO-RAZAO -- o atlas da fronteira como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove): toda afirmacao com seu status e o link direto do arquivo onde se le (1063 KB; leia por ultimo).
 - [site oficial](https://teoriadagravitacaoluminodinamica.com): a face publica da teoria; a porta acima da raiz.
 - [repositorio](https://github.com/rotolimiguel-iald/the_boundary): a arvore no GitHub.
 - [Zenodo DOI 10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628): o deposito CITAVEL do Um: Absoluto -- guarda a v420 (2026-12-24; um.py 7ff19b347d9aac2b, md5 conferido pela API).
@@ -93,7 +93,7 @@ Do menor para o maior; cada arquivo se sustenta sozinho (tamanhos lidos agora):
 Download em pedacos: o raw do GitHub e o Zenodo honram HTTP Range (206 Partial Content, byte-exato):
   curl -L -r 0-999999 -o um.py.part1 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"   (depois -r 1000000-1999999, e assim por diante)
 
-## O TUNEL -- o mapa plano inteiro (2516 KB: para baixar inteiro, nao para janela de chat)
+## O TUNEL -- o mapa plano inteiro (2519 KB: para baixar inteiro, nao para janela de chat)
 
 As PORTAS sao hierarquicas (raiz -> pasta -> arquivo) e voce pode errar o nome no
 caminho. O TUNEL e plano: um GET e voce tem TODOS os arquivos com URL raw direta,

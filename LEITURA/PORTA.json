@@ -4,7 +4,7 @@
   "titulo": "LEITURA",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-29T13:56:13Z",
+  "gerado_utc": "2026-12-29T23:28:54Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -56,7 +56,7 @@
       "descricao": "O GUIA DE LEITURA: a ordem, os limites medidos dos leitores, cada arquivo grande em partes ou com a sua rota (comece aqui depois do README)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/LEIA_PRIMEIRO.md",
-      "sha256_16": "269402a76e3546e3",
+      "sha256_16": "7679dd970e461352",
       "bytes": 68185
     },
     {
@@ -66,7 +66,7 @@
       "descricao": "O indice de leitura em estrutura de maquina: cada parte com URL, faixa de bytes e sha256",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEITURA.json",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/LEITURA.json",
-      "sha256_16": "b87e465bdc81256d",
+      "sha256_16": "6c6453d765652650",
       "bytes": 188707
     }
   ],

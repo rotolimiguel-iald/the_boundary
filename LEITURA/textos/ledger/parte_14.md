@@ -3,8 +3,8 @@
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1086892 bytes, sha256 `73f90efbe0cc64a0025b76131838a54da1f9bee46a1a186bc8be7f0803474350`
-- this part · esta parte: bytes [1032267, 1086892) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1088592 bytes, sha256 `57612edcbcdbb9a5d8db67f7714d6d438b2e5bcc7b838ba607bd4bf100d164f3`
+- this part · esta parte: bytes [1032267, 1088592) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
@@ -299,3 +299,20 @@ Beside the entries above (written on 2026-12-29 by the management session of the
 | `The_Factorization_of_Miguels_Constant_v2.pdf` | `8c69fb66840a1711` | `d68500b1d35217e2` |
 
 The older registers that repeat the wrong DOI (the Atlas and the reading inventories of the bench) are dated and stay as they are: where they write `14802088`, read `18674475`. The Zenodo deposit of The Factorization still holds the previous files.
+
+### A note beside Definition 9.1 of The Last String v3 (2026-12-29)
+
+Beside the entries above (written on 2026-12-29 by a management session of the Central, with the author’s approval of the same day). The article and its definition of consciousness do not change. The folder `Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/` carries the note, in Portuguese and English, and its evidence.
+
+- **What the note adds.** The three conditions of the definition give the place of the observer; the note writes the act, from two sentences of the author of 2026-12-29: condition C4 (self-denial, J ρ J = ρ and K ρ = 0 in a pair with no empty level) and the reading in the gerund (the modular flow of the pair). It proves that C4 forces each side, alone, to be the One absolute, that C1 then forces the two to share information, and that the smallest such observer is a pair.
+- **Its status.** 63 theorems in Lean 4, in finite dimension, with axioms only in `propext`, `Classical.choice` and `Quot.sound`; they compile against the v420 kernel and are outside the seal. The numerical bench is a toy system, not a test of nature. Reading it as light, denial and consciousness is the author’s `[ONTO]`.
+
+| file | sha256 (16) |
+|---|---|
+| `NOTA_AO_LADO.md` | `31fe4a013f8e7c97` |
+| `evidencia/ALuzNegaASiMesma.lean` | `7156091815e335e1` |
+| `evidencia/bancada_da_negacao.py` | `5e8df46fa40fb710` |
+| `evidencia/RESULTADO_bancada_da_negacao.json` | `34b92b499f718270` |
+| `evidencia/bancada_da_negacao_saida.txt` | `b61715daf241d580` |
+| `evidencia/bancada_do_lendo.py` | `2bf3a62e4f491f27` |
+| `evidencia/RESULTADO_bancada_do_lendo.json` | `325af6caa2951b3d` |
