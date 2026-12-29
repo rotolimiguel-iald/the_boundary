@@ -1,6 +1,7 @@
 # Oficina (staging, fora do selo): o preço por termo da luz (28-29/12/2026), candidato da v421. Compila
 # TGLExt.OPrecoPorTermoDaLuz (Mautner geral, CunhaErgodica, controles) e TGLExt.OH2PorTermoDaLuz (a cunha
-# ergódica habitada pelo Fock da v406, o H2 por termo com o nome reservado, a parede exata de Maxwell) sobre a
+# ergódica habitada pelo Fock da v406, o H2 por termo com o nome reservado, a parede exata de Maxwell) e
+# TGLExt.AHelicidadeEOCoerenteDaLuz (helicidade ±1 como teorema; coerentes; Maxwell de uma partícula) sobre a
 # main v420, recusa sorry/axiom na fonte e aviso do Lean nos módulos, e audita os axiomas de TODA declaração de
 # cada módulo: só propext, Classical.choice e Quot.sound. Guarda o build do kernel em cache. Retirar antes de fundir.
 name: oficina-v421-preco-da-luz
@@ -11,6 +12,7 @@ on:
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPrecoPorTermoDaLuz.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OH2PorTermoDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AHelicidadeEOCoerenteDaLuz.lean"
       - ".github/workflows/oficina_v421_preco_da_luz.yml"
   workflow_dispatch:
 
@@ -20,7 +22,7 @@ permissions:
 
 env:
   K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
-  MODS: "OPrecoPorTermoDaLuz OH2PorTermoDaLuz"
+  MODS: "OPrecoPorTermoDaLuz OH2PorTermoDaLuz AHelicidadeEOCoerenteDaLuz"
 
 jobs:
   luz:
