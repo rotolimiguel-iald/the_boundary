@@ -1,8 +1,8 @@
-# Oficina (staging, fora do selo): o preço por termo da luz (28/12/2026), candidato da v421. Compila
-# TGLExt.OPrecoPorTermoDaLuz sobre a main v420 (importa TGLExt.LightOneParticleByTerm: o habitante de
-# LightOneParticle, a parede de Mautner do H2 por termo, a CunhaErgodica e os controles), recusa sorry/axiom na
-# fonte e aviso do Lean no módulo, e audita os axiomas de TODA declaração do módulo: só propext,
-# Classical.choice e Quot.sound. Guarda o build do kernel em cache. Retirar antes de fundir.
+# Oficina (staging, fora do selo): o preço por termo da luz (28-29/12/2026), candidato da v421. Compila
+# TGLExt.OPrecoPorTermoDaLuz (Mautner geral, CunhaErgodica, controles) e TGLExt.OH2PorTermoDaLuz (a cunha
+# ergódica habitada pelo Fock da v406, o H2 por termo com o nome reservado, a parede exata de Maxwell) sobre a
+# main v420, recusa sorry/axiom na fonte e aviso do Lean nos módulos, e audita os axiomas de TODA declaração de
+# cada módulo: só propext, Classical.choice e Quot.sound. Guarda o build do kernel em cache. Retirar antes de fundir.
 name: oficina-v421-preco-da-luz
 
 on:
@@ -10,6 +10,7 @@ on:
     branches: ["claude/project-thread-3uv06g"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OPrecoPorTermoDaLuz.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OH2PorTermoDaLuz.lean"
       - ".github/workflows/oficina_v421_preco_da_luz.yml"
   workflow_dispatch:
 
@@ -19,7 +20,7 @@ permissions:
 
 env:
   K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
-  M: "OPrecoPorTermoDaLuz"
+  MODS: "OPrecoPorTermoDaLuz OH2PorTermoDaLuz"
 
 jobs:
   luz:
@@ -30,9 +31,10 @@ jobs:
       - name: Fonte sem sorry, sem axioma, sem native_decide, sem alpha2
         shell: bash
         run: |
+          for M in $MODS; do
           F="$K/TGLExt/$M.lean"
           if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
-            echo "VERDICT: FAIL (fonte)"; exit 1
+            echo "VERDICT: FAIL (fonte $M)"; exit 1
           fi
           sha256sum "$F"
           cat > "$K/Audit_$M.lean" <<EOF
@@ -57,6 +59,7 @@ jobs:
             logInfo m!"AUDITORIA $M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
           EOF
           cat "$K/Audit_$M.lean"
+          done
       - name: Recupera o build do kernel (cache)
         uses: actions/cache/restore@v4
         with:
@@ -77,7 +80,8 @@ jobs:
         working-directory: "${{ env.K }}"
         run: |
           set -o pipefail
-          lake build "TGLExt.$M" 2>&1 | tee build.txt
+          T=""; for M in $MODS; do T="$T TGLExt.$M"; done
+          lake build $T 2>&1 | tee build.txt
       - name: Guarda o build do kernel (cache), também na falha
         if: always()
         uses: actions/cache/save@v4
@@ -88,16 +92,20 @@ jobs:
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
+          for M in $MODS; do
           if grep -nE "(warning|error): .*$M\.lean" build.txt; then
             echo "VERDICT: FAIL (aviso ou erro em $M)"; exit 1
           fi
+          done
           grep -nE "depends on axioms" build.txt || true
       - name: Audita os axiomas de toda declaração do módulo
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
+          for M in $MODS; do
           lake env lean "Audit_$M.lean" 2>&1 | tee "audit_$M.txt"
           if grep -E "error" "audit_$M.txt"; then echo "VERDICT: FAIL"; exit 1; fi
-          grep -q "AUDITORIA $M .*fora_do_trio=0" "audit_$M.txt" || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
+          grep -q "AUDITORIA $M .*fora_do_trio=0" "audit_$M.txt" || { echo "VERDICT: FAIL (axioma fora do trio em $M)"; exit 1; }
           grep -o "AUDITORIA $M .*" "audit_$M.txt"
+          done
           echo "VERDICT: OFICINA_V421_PRECO_DA_LUZ_SEM_AVISO_AXIOMAS_NO_TRIO"

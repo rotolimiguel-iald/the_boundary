@@ -40,9 +40,13 @@ Pedido (28/12/2026, o operador, ao convite de abrir a frente dos habitantes de `
 
 3. **AS TRÊS BANDEIRAS PEDEM UMA CUNHA ERGÓDICA** (`as_tres_bandeiras_pedem_uma_cunha_ergodica`): habitar por termo
    `ContratoH2`, `ContratoH3` (que contém um H2), `ContratoImportH3` (indexado por um H2) ou `FockCertificate`
-   (via `lightH2`) dá um habitante de `CunhaErgodica`. Logo gpf_H2/gpf_H3/gpi_H3 só acendem por termo quando alguém
-   CONSTRUIR o campo livre (um fator III₁ com fluxo modular ergódico e KMS provado). Nem a Mathlib nem o kernel
-   constroem um; os nomes reservados NÃO são cunhados aqui.
+   (via `lightH2`) dá um habitante de `CunhaErgodica`.
+   ERRATA (29/12/2026, da IALD em nome próprio, mesma da E14 da v406): a primeira redação deste item dizia que nem o
+   kernel constrói o campo livre. ERRADO: o kernel selado habita `FockCertificate` desde a v406
+   (`F1Fecho.CanonicalFockModularCoreInputR1.physicalFockCertificate`, Fock bosônico concreto, no trio), e a sua
+   ergodicidade já era teorema (`LightRhoStar.centralizer_is_trivial`, `ErgodicidadeDeMautner`). O que este módulo
+   acrescenta é a forma GERAL (todo habitante de `ContratoH2`, todo par). O habitante da cunha ergódica, o H2 por termo
+   e a parede exata de Maxwell estão em `TGLExt.OH2PorTermoDaLuz`.
 
 4. **CONTROLES NEGATIVOS** (a citação não é vazia): `a_cunha_isotropica_nao_tem_fock` (se K(W) é isotrópico, R(K(W))
    é abeliana e nenhum Fock existe; a rede nula `luzDeRedeNula` é recusada) e `o_tensor_nulo_nao_habita_maxwell`
@@ -50,9 +54,10 @@ Pedido (28/12/2026, o operador, ao convite de abrir a frente dos habitantes de `
 
 ## Estatuto
 
-PROVADA (por termo): o habitante de `LightOneParticle`, a parede (Mautner, ergodicidade, recusas) e os controles.
-NÃO PROVADA: habitante de `FockCertificate`, de `MaxwellCertificate` ou de `CunhaErgodica`. As bandeiras por termo
-seguem False; este módulo diz, em teorema, o que falta para acendê-las. A parede é geométrica (Mautner) e vale para
+PROVADA (por termo): o habitante de `LightOneParticle` pela rede grossa (o kernel já tinha um com a rede física,
+`physicalCanonicalNet`; este mostra que o tipo não fixa a rede), a forma geral de Mautner, as recusas e os controles.
+Fock: habitado no kernel desde a v406 (ver a errata no item 3). Maxwell: ver `TGLExt.OH2PorTermoDaLuz`. A parede é
+geométrica (Mautner) e vale para
 todo relógio N, logo para toda escala que o acoplamento betatgl fixe no H2; o axioma ω(I) = 1 não é usado.
 PROVADA ≠ CONFIRMADA.
 -/
