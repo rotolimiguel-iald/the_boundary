@@ -20,7 +20,8 @@ PAREDES: ★★★ `H4_nao_da_o_corte`: há `O ≥ 0` em H4 com `F_eff < 0` em t
 `‖O‖ < 3/κ²` é hipótese física e não sai da dimensão quatro. ★★★ `crua_ha_ponta_em_de_sitter`: com o
 módulo cru a densidade tem ponta em `w = −1`.
 
-A densidade foi montada com as peças; os coeficientes e os sinais ficam livres (`c : Fin 4 → ℝ`).
+Aqui os coeficientes e os sinais ficam livres (`c : Fin 4 → ℝ`); a Lagrangiana completa, com os sinais
+fixados, está em `ALagrangianaCompletaEmH4`.
 `ξ = 1/6` e `betatgl` entram em lugares distintos e não se fundem. `AFronteira` não é tocada. Sem
 sorry, sem axiom.
 -/
@@ -182,6 +183,22 @@ theorem o_corte_e_a_norma [Nonempty ι] {κ : ℝ} (hκ : 0 < κ) {O : Matrix ι
     have h2 := o_corte_da_o_piso_de_ricci hκ (Λ := Real.sqrt ‖O‖)
       (by rwa [Real.sq_sqrt (norm_nonneg O)]) (Matrix.le_iff.mp h1) hρ
     exact h2.1.trans_le h2.2
+
+/-- ★★ A leitura não passa da norma vezes o traço: `⟨O⟩_ρ ≤ ‖O‖·tr ρ`. -/
+theorem a_leitura_pela_norma {O ρ : Matrix ι ι ℂ} (hO : O.IsHermitian) (hρ : ρ.PosSemidef) :
+    leitura O ρ ≤ ‖O‖ * (trace ρ).re := by
+  have h1 : O ≤ algebraMap ℝ _ ‖O‖ := IsSelfAdjoint.le_algebraMap_norm_self hO
+  have e : (algebraMap ℝ (Matrix ι ι ℂ)) ‖O‖ = ((‖O‖ : ℝ) : ℂ) • (1 : Matrix ι ι ℂ) := by
+    rw [Algebra.algebraMap_eq_smul_one]
+    ext i j
+    simp
+  rw [e] at h1
+  have h2 := a_leitura_do_positivo (Matrix.le_iff.mp h1) hρ
+  rw [a_leitura_da_diferenca] at h2
+  have h3 : leitura (((‖O‖ : ℝ) : ℂ) • (1 : Matrix ι ι ℂ)) ρ = ‖O‖ * (trace ρ).re := by
+    simp [leitura, trace_smul]
+  rw [h3] at h2
+  exact sub_nonneg.mp h2
 
 /-- ★★★ PAREDE: a dimensão finita não dá o corte. Em H4 há um `O ≥ 0` limitado para o qual o
     coeficiente é negativo em todo estado: `‖O‖ < 3/κ²` entra como hipótese física. -/

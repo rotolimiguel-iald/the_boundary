@@ -1,4 +1,5 @@
-# Oficina (staging, fora do selo): suavização pelo piso betatgl, lei das raízes e Lyapunov de Spohn,
+# Oficina (staging, fora do selo): suavização pelo piso betatgl, lei das raízes, Lyapunov de Spohn
+# e a Lagrangiana lisa completa em H4,
 # 29/12/2026, candidato da v421.
 # Um job por módulo: compila o módulo (e o que ele importa) sobre a Mathlib do kernel, recusa sorry/
 # axiom/native_decide/alpha2 na fonte, conta os avisos do Lean no módulo e audita os axiomas de TODA
@@ -16,6 +17,9 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ASuavizacaoPeloPiso.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ARaizQuartaLisa.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALagrangianaLisaEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALagrangianaCompletaEmH4.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AEquacaoDoCampoDaFronteira.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSinalDeWeyl.lean"
       - ".github/workflows/oficina_v421_spohn_raizes.yml"
   workflow_dispatch:
 
@@ -32,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [AEntropiaRelativa, APositividadeDoLindblad, OLyapunovDeSpohn, ALeiDasRaizes, ASuavizacaoPeloPiso, ARaizQuartaLisa, ALagrangianaLisaEmH4]
+        M: [AEntropiaRelativa, APositividadeDoLindblad, OLyapunovDeSpohn, ALeiDasRaizes, ASuavizacaoPeloPiso, ARaizQuartaLisa, ALagrangianaLisaEmH4, ALagrangianaCompletaEmH4, AEquacaoDoCampoDaFronteira, OSinalDeWeyl]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2

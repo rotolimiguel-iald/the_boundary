@@ -19,7 +19,8 @@ PAREDES:
   recupera o módulo na razão, não na diferença.
 * `a_suavizacao_que_recupera_o_modulo`: `ψ(w) = (1+w)²/√((1+w)² + betatgl²)` recupera na diferença,
   com `ψ″(−1) = 2/betatgl`; e `o_piso_nao_fixa_a_suavizacao`: `φ` e `ψ` têm o mesmo piso e diferem.
-  Qual delas entra na Lagrangiana é escolha, não teorema.
+  `ψ` com o piso `2·betatgl` cumpre as quatro propriedades juntas: é a que entra na Lagrangiana
+  (`ALagrangianaCompletaEmH4.as_quatro_propriedades`).
 * `o_modulo_nao_deriva_em_de_sitter`, `o_radical_cru_nao_deriva_no_zero`: sem o piso há ponta.
 
 `AFronteira` não é tocada. Sem sorry, sem axiom.
