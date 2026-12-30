@@ -1,9 +1,9 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 111 de 484 · reading edition, part 111 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 111 de 542 · reading edition, part 111 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 129.921 a 130.525 do um.py; bytes [31497362, 32205621) da fonte (o original exato desta faixa: `curl -L -r 31497362-32205620 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_ensure_prebuilt_packages` (l. 129.962), `materialize_embedded_kernel` (l. 129.984), `_V417_BASE` (l. 130.013), `_V417_AUDIT_FUNCS` (l. 130.027), `_V417_INHERITED` (l. 130.028), `_V417_SELFTEST_ACCEPTED` (l. 130.029), `_V417_SELFTEST_INHERITANCE` (l. 130.030), `_v417_audit_source_sha256` (l. 130.033), `selftest_inherited_v417` (l. 130.053), `selftest_fail_closed` (l. 130.103), `_LEAN_SENTINELS` (l. 130.137), `_LEAN_THEOREM_FLAGS` (l. 130.168)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 129.921 a 130.096 do um.py; bytes [31504521, 36341342) da fonte (o original exato desta faixa: `curl -L -r 31504521-36341341 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0110.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0112.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0111.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
@@ -47,571 +47,142 @@
 129956      'TGLExt/Fronteira418/OOperadorDaFronteira.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/OOperadorDaFronteira.lean · 28.324 B, sha256 a9c99593239b0d27 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOperadorDaFronteira.lean
 129957      'TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean · 26.727 B, sha256 d8a2e0bab36bff77 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean
 129958      'TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean · 15.105 B, sha256 401a15c77899e3c0 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean
-129959  }
-129960  
-129961  
-129962  def _ensure_prebuilt_packages():
-129963      """Reaproveita .lake/packages (mathlib construida) de um doador via juncao NTFS
-129964      (sem admin). Fail-open honesto: sem doador, a primeira build faz o bootstrap."""
-129965      lake_dir = os.path.join(FORMAL_DIR, ".lake")
-129966      pkgs = os.path.join(lake_dir, "packages")
-129967      if os.path.isdir(pkgs):
-129968          return "packages_present"
-129969      donor = os.environ.get("TGL_KERNEL_PREBUILT") or os.path.normpath(os.path.join(BASE, "..", "tgl_kernel"))
-129970      donor_pkgs = os.path.join(donor, ".lake", "packages")
-129971      if not os.path.isdir(donor_pkgs):
-129972          return "no_donor__first_build_will_bootstrap (lake exe cache get)"
-129973      os.makedirs(lake_dir, exist_ok=True)
-129974      try:
-129975          r = subprocess.run(["cmd", "/c", "mklink", "/J", pkgs, donor_pkgs],
-129976                             capture_output=True, text=True, encoding="utf-8", errors="replace")
-129977          if r.returncode == 0:
-129978              return "junction_to:%s" % donor_pkgs
-129979      except OSError:
-129980          pass
-129981      return "junction_failed__first_build_will_bootstrap"
-129982  
-129983  
-129984  def materialize_embedded_kernel():
-129985      """v31 -- escreve o projeto Lean a partir DESTE arquivo (forma = conteudo:
-129986      o codigo carrega o proprio kernel). So' reescreve arquivos que diferem."""
-129987      written, kept = [], 0
-129988      for rel, content in _EMBEDDED_KERNEL_FILES.items():
-129989          p = os.path.join(FORMAL_DIR, rel.replace("/", os.sep))
-129990          os.makedirs(os.path.dirname(p), exist_ok=True)
-129991          old = None
-129992          if os.path.exists(p):
-129993              try:
-129994                  old = open(p, "r", encoding="utf-8", newline="").read()
-129995              except OSError:
-129996                  old = None
-129997          if old != content:
-129998              with open(p, "w", encoding="utf-8", newline="") as fh:
-129999                  fh.write(content)
-130000              written.append(rel)
-130001          else:
-130002              kept += 1
-130003      pk = _ensure_prebuilt_packages()
-130004      print("[kernel embutido] materializado em %s: %d escritos, %d inalterados; packages: %s" % (
-130005          FORMAL_DIR, len(written), kept, pk))
-130006      return {"written": written, "kept": kept, "packages": pk}
-130007  
-130008  
-130009  # The fail-closed selftest has three states in the seal: PASSED (exercised in this run), FAILED, and INHERITED. It is inherited only from the
-130010  # sealed complete run of the base version, and only while the audit is the same: the base seal by its sha256, the source of every function
-130011  # reachable from the kernel verification, and the materialised files the audit depends on (the file the selftest tampers with, the audit file,
-130012  # the build description, the pin of the dependencies and the toolchain). Any condition missing: the selftest runs.
-130013  _V417_BASE = {
-130014      "audit_source_sha256": "00dcf3a3e3742e3830fc10f0c93aa267271b16da6672f2174f45757110e8203f",
-130015      "materialised_sha256": {
-130016          "TGL/Audit.lean": "072a68f45189b8a539d2156e15749b53424c603f7ba65a2c60d69d69db17dcec",
-130017          "TGL/HalfNat.lean": "cf79d85fdebab68641bec2ccc4592033b2e27327834243ef269b7b6a89e7d22c",
-130018          "lake-manifest.json": "31a94eb76a8370ae8d75999ccec510f1ef7b994e369beebee2a3ea0088eee235",
-130019          "lakefile.toml": "c3ddeea5ed0f6c4b65a8df0781c8336c1254d577dc3c546b797972259d07b813",
-130020          "lean-toolchain": "efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee"
-130021      },
-130022      "run_id": "a5b570b44869426e87dc8a4600ee7d66",
-130023      "seal_sha256": "ee16f89a8c832b776d30670d09cafc826fc7ebdbb116b2e5a29d7003b391dece",
-130024      "um_py_sha256": "fd574ddcecdeee8386a802253235893d547bf39432a84b4d8ee9b3b25e503ab4",
-130025      "version": "v419"
-130026  }
-130027  _V417_AUDIT_FUNCS = ('verify_tgl_kernel_formalization', '_find_lake', '_lean_source_forbidden_tokens', '_v392_axiom_coverage', '_v414_embedded_on_disk', '_v414_lean_library_ready', '_v415_build_second_pass', '_v416_base_included', 'finalize_v350_modular_frontier', 'parse_lean_axioms_v394', 'parse_lean_provenance_v394', 'run_process_checked', 'sha256_directory', '_lean_strip_comments_and_strings', '_v415_failed_targets', 'verify_v350_modular_provenance', 'sha_file')
-130028  _V417_INHERITED = "FAIL_CLOSED_SELFTEST_INHERITED_FROM_SEALED_V419"
-130029  _V417_SELFTEST_ACCEPTED = ("FAIL_CLOSED_SELFTEST_PASSED", _V417_INHERITED)
-130030  _V417_SELFTEST_INHERITANCE = {"state": "NOT_ASKED"}
-130031  
-130032  
-130033  def _v417_audit_source_sha256(text=None):
-130034      import inspect as _insp
-130035      if text is None:
-130036          with open(os.path.abspath(__file__), "rb") as fh:
-130037              text = fh.read().decode("utf-8")
-130038      lines = text.replace("\r\n", "\n").splitlines(keepends=True)
-130039      where = {}
-130040      for i, ln in enumerate(lines):
-130041          if ln.startswith("def "):
-130042              name = ln[4:].split("(", 1)[0]
-130043              where.setdefault(name, []).append(i)
-130044      hh = hashlib.sha256()
-130045      for name in _V417_AUDIT_FUNCS:
-130046          at = where.get(name) or []
-130047          if len(at) != 1:
-130048              raise ValueError("DEF_NOT_UNIQUE:" + name)
-130049          hh.update(name.encode("utf-8") + b"\x00" + "".join(_insp.getblock(lines[at[0]:])).encode("utf-8") + b"\x00")
-130050      return hh.hexdigest()
-130051  
-130052  
-130053  def selftest_inherited_v417():
-130054      """The inherited verdict, or None (then the selftest runs). Asked only by TGL_SELFTEST_INHERIT=1."""
-130055      global _V417_SELFTEST_INHERITANCE
-130056      if os.environ.get("TGL_SELFTEST_INHERIT") != "1":
-130057          return None
-130058      why = []
-130059      try:
-130060          with open(os.environ.get("TGL_BASE_SEAL") or "", "rb") as fh:
-130061              raw = fh.read()
-130062          if hashlib.sha256(raw).hexdigest() != _V417_BASE["seal_sha256"]:
-130063              why.append("BASE_SEAL_IS_NOT_THE_PINNED_ONE")
-130064          else:
-130065              base = json.loads(raw)
-130066              rc = base.get("rite_checkpoints") or {}
-130067              if base.get("um_version") != _V417_BASE["version"]:
-130068                  why.append("BASE_SEAL_IS_OF_ANOTHER_VERSION")
-130069              if (base.get("sha256") or {}).get("um.py") != _V417_BASE["um_py_sha256"]:
-130070                  why.append("BASE_SEAL_PINS_ANOTHER_PROGRAM")
-130071              if base.get("fail_closed_selftest") != "FAIL_CLOSED_SELFTEST_PASSED":
-130072                  why.append("BASE_SELFTEST_NOT_PASSED")
-130073              if not (rc.get("switch_on") is False and rc.get("reused") == 0):
-130074                  why.append("BASE_RUN_NOT_COMPLETE")
-130075      except Exception as e:   # noqa: BLE001
-130076          why.append("BASE_SEAL_UNREADABLE:%s" % type(e).__name__)
-130077      try:
-130078          if _v417_audit_source_sha256() != _V417_BASE["audit_source_sha256"]:
-130079              why.append("AUDIT_SOURCE_IS_NOT_THE_BASES")
-130080      except Exception as e:   # noqa: BLE001
-130081          why.append("AUDIT_SOURCE_UNREADABLE:%s" % type(e).__name__)
-130082      for rel, pin in sorted(_V417_BASE["materialised_sha256"].items()):
-130083          try:
-130084              with open(os.path.join(FORMAL_DIR, *rel.split("/")), "rb") as fh:
-130085                  if hashlib.sha256(fh.read()).hexdigest() != pin:
-130086                      why.append("MATERIALISED_FILE_IS_NOT_THE_BASES:" + rel)
-130087          except Exception as e:   # noqa: BLE001
-130088              why.append("MATERIALISED_FILE_UNREADABLE:%s:%s" % (rel, type(e).__name__))
-130089      if why:
-130090          _V417_SELFTEST_INHERITANCE = {"state": "REFUSED", "reasons": why}
-130091          print("\n[v417 autoteste] heranca RECUSADA (%s): o autoteste roda nesta rodada" % " . ".join(why))
-130092          return None
-130093      _V417_SELFTEST_INHERITANCE = {"state": "INHERITED", "base_version": _V417_BASE["version"], "base_seal_sha256": _V417_BASE["seal_sha256"],
-130094                                    "base_um_py_sha256": _V417_BASE["um_py_sha256"], "base_run_id": _V417_BASE["run_id"],
-130095                                    "audit_source_sha256": _V417_BASE["audit_source_sha256"], "audit_functions": len(_V417_AUDIT_FUNCS),
-130096                                    "reading": "the fail-closed selftest was exercised in the sealed complete run of the base version, with the same audit; "
-130097                                               "it was not exercised again in this run"}
-130098      print("\n[v417 autoteste] HERDADO da rodada selada da %s (selo %s; a auditoria e' a mesma, %d funcoes, sha256 %s): nao foi re-exercitado nesta rodada"
-130099            % (_V417_BASE["version"], _V417_BASE["seal_sha256"][:16], len(_V417_AUDIT_FUNCS), _V417_BASE["audit_source_sha256"][:16]))
-130100      return _V417_INHERITED
-130101  
-130102  
-130103  def selftest_fail_closed():
-130104      """v31 -- o teste do sorry EMBUTIDO (absorve o antigo run_v22.ps1): injeta sorry
-130105      no HalfNat MATERIALIZADO, exige REPROVACAO do kernel, restaura DA FONTE EMBUTIDA
-130106      e exige o verde de volta. TGL_SKIP_SELFTEST=1 pula (ex.: maquinas lentas)."""
-130107      if os.environ.get("TGL_SKIP_SELFTEST") == "1":
-130108          print("\n[v31 autoteste] PULADO por TGL_SKIP_SELFTEST=1 (o fail-closed nao foi re-exercitado nesta rodada)")
-130109          return None
-130110      _inh417 = selftest_inherited_v417()
-130111      if _inh417 is not None:
-130112          return _inh417
-130113      print("\n" + "=" * 64)
-130114      print("  AUTOTESTE DO FAIL-CLOSED [v31 -- embutido; a auditoria da auditoria]")
-130115      p = os.path.join(FORMAL_DIR, "TGL", "HalfNat.lean")
-130116      src = open(p, "r", encoding="utf-8", newline="").read()
-130117      with open(p, "w", encoding="utf-8", newline="") as fh:
-130118          fh.write(src.replace("  linarith", "  sorry", 1))
-130119      global _CAPTURE_STAGE
-130120      _CAPTURE_STAGE = "_selftest_tampered"
-130121      res = verify_tgl_kernel_formalization()
-130122      ok_fail = bool(res.get("verdict") == "TGL_KERNEL_FORMALIZATION_FAILED"
-130123                     and res.get("sorryAx_absent") is False)
-130124      print("  com sorry injetado : verdict=%s ; sorryAx_absent=%s  [esperado: FAILED / False]" % (
-130125          res.get("verdict"), res.get("sorryAx_absent")))
-130126      with open(p, "w", encoding="utf-8", newline="") as fh:
-130127          fh.write(_EMBEDDED_KERNEL_FILES["TGL/HalfNat.lean"])  # restaura da FONTE (este arquivo)
-130128      _CAPTURE_STAGE = "_selftest_restored"
-130129      res2 = verify_tgl_kernel_formalization()
-130130      _CAPTURE_STAGE = ""
-130131      ok_green = bool(res2.get("all_verified") is True)
-130132      print("  restaurado da fonte: verdict=%s ; all_verified=%s" % (res2.get("verdict"), ok_green))
-130133      verdict = "FAIL_CLOSED_SELFTEST_PASSED" if (ok_fail and ok_green) else "FAIL_CLOSED_SELFTEST_FAILED"
-130134      print("  >>> %s <<<" % verdict)
-130135      return verdict
-130136  
-130137  _LEAN_SENTINELS = ["TGL_KERNEL_BUILD_OK",
-130138                     "FINITE_THREE_LOCKS_KERNEL_PROVED",
-130139                     "CONTINUOUS_CORNER_IMPLICATION_KERNEL_PROVED",
-130140                     # v135: a rede das cunhas habitou o tipo; a abertura honesta
-130141                     # (U trivial; espectro de energia) fica NOMEADA na sentinela
-130142                     "SPECIFIC_AQFT_WITNESS_CONSTRUCTED_BY_WEDGE_NET",
-130143                     "WEDGE_NET_TRANSLATIONS_ACT_TRIVIALLY_OPENNESS_NAMED",
-130144                     # v24: obrigacoes modulares = DADOS; termo final ausente
-130145                     "MODULAR_OBLIGATIONS_ARE_DATA_NOT_PROP_LABELS",
-130146                     # v132: a CUNHAGEM — a testemunha dinamica construida;
-130147                     # a estatica segue impossivel POR TEOREMA (v61)
-130148                     "CANONICAL_BOUNDARY_TRANSPORT_WITNESS_COINED_BY_CONSTRUCTION",
-130149                     "FULL_STATIC_WITNESS_REMAINS_IMPOSSIBLE_BY_THEOREM_V61",
-130150                     # v25: o habitante e' o Verbo
-130151                     "THE_CANONICAL_INHABITANT_IS_THE_VERB",
-130152                     # v26: Q1 = transporte; o defeito mede a resistencia
-130153                     "TRANSPORT_DEFECT_MEASURES_RESISTANCE",
-130154                     # v27: o indice do Nome e' lido no espelho de Jones
-130155                     "THE_NAME_INDEX_IS_READ_IN_THE_JONES_MIRROR",
-130156                     # v28: o primeiro habitante (torre de Jones da Meia-Nat)
-130157                     "HALF_NAT_IS_THE_ONLY_FINITE_MARKOV_MIRROR",
-130158                     # v29: a sombra finita do graviton (Bell; CCI=1/2; produto=0)
-130159                     "GRAVITON_BELL_SHADOW_CCI_HALF",
-130160                     # v30: o Nome e' a relacao (correcao do especialista; TL3 fiel)
-130161                     "THE_NAME_IS_THE_RELATION_NOT_THE_ISOLATED_MATRIX",
-130162                     # v32: fechamento por separacao de tipos (suporte != espelho)
-130163                     "CORE_SUPPORT_IS_NOT_THE_NAME_MIRROR",
-130164                     # v33: a colheita dos externos (escada TGLExt; Tomita finito completo)
-130165                     "FINITE_TOMITA_TAKESAKI_LADDER_KERNEL_PROVED"]
-130166  
-130167  # teorema Lean -> flag do JSON (a presenca da linha `#print axioms` limpa e' a prova)
-130168  _LEAN_THEOREM_FLAGS = {
-130169      "half_nat_kernel_proved": "TGL.HalfNat.halfNat_of_selfConjugate",
-130170      "area_scale_kernel_proved": "TGL.AreaScale.newtonPlanck_equivalence",
-130171      "finite_three_locks_kernel_proved": "TGL.FiniteThreeLocks.ker_H3L_eq_threeLocks",
-130172      "finite_corner_projection_kernel_proved": "TGL.FiniteThreeLocks.PF_isProjection",
-130173      "finite_corner_trace_kernel_proved": "TGL.FiniteThreeLocks.normalizedCornerTrace_PF",
-130174      "continuous_corner_implication_kernel_proved": "TGL.SpecificAQFT.continuousCorner_of_witness",
-130175      # v23 (rigidificacao): informativos, NAO gateiam o veredito v22
-130176      "wedge_geometry_kernel_proved": "TGL.SpecificAQFT.wedges_spacelike",
-130177      "wedge_locality_kernel_proved": "TGL.SpecificAQFT.wedge_locality",
-130178      # v24 (realizacao modular por DADOS + Fresnel): informativos
-130179      "dual_invariant_PF_no_go_kernel_proved": "TGL.ModularRealization.dualInvariant_PF_no_go",
-130180      "full_witness_infinite_dim_kernel_proved": "TGL.ModularRealization.fullWitness_not_finiteDimensional",
-130181      "full_witness_PF_finite_kernel_proved": "TGL.ModularRealization.fullWitness_PF_nonzero_finite",
-130182      "fresnel_half_weight_kernel_proved": "TGL.HalfNatFresnel.fresnel_selfConjugate_half",
-130183      "modular_half_nat_calibration_kernel_proved": "TGL.HalfNatFresnel.modular_action_halfNat",
-130184      # v25 (o Verbo habitante): informativos
-130185      "verb_fixed_point_kernel_proved": "TGL.VerbInhabitant.exp_fixed_of_annihilates",
-130186      "canonical_verb_term_kernel_proved": "TGL.VerbInhabitant.canonicalVerb_exists",
-130187      "dual_calibration_kernel_proved": "TGL.VerbInhabitant.dual_calibration_exists",
-130188      # v26 (o transporte do seletor): informativos
-130189      "transport_descent_kernel_proved": "TGL.TransportData.descent_iff_defect_zero",
-130190      "jones_defect_kernel_proved": "TGL.TransportData.transport_defect_of_jones",
-130191      "selector_upstairs_kernel_proved": "TGL.TransportData.jones_selector_not_descended",
-130192      # v27 (o indice do Nome): informativos
-130193      "parity_average_kernel_proved": "TGL.NameIndex.ParityData.average_bimodular",
-130194      "name_index_theorem_kernel_proved": "TGL.NameIndex.name_index_eq_csc_sq",
-130195      "name_index_conclusion_kernel_proved": "TGL.NameIndex.name_index_mul_sin_sq",
-130196      "tl_chain_kernel_proved": "TGL.NameIndex.amplitude_weight_index_chain",
-130197      # v28 (o primeiro habitante): informativos
-130198      "half_nat_tower_term_kernel_constructed": "TGL.HalfNatJonesTower.halfNatJonesTower_exists",
-130199      "half_nat_mirror_upstairs_kernel_proved": "TGL.HalfNatJonesTower.halfNat_mirror_not_descended",
-130200      "finite_markov_forces_half_kernel_proved": "TGL.HalfNatJonesTower.finite_markov_forces_half",
-130201      # v29 (sombra do graviton + split das faces): informativos
-130202      "graviton_shadow_term_kernel_constructed": "TGL.GravitonShadow.canonicalGravitonShadow_exists",
-130203      "bell_cci_half_kernel_proved": "TGL.GravitonShadow.bell_cci_half",
-130204      "product_cci_zero_kernel_proved": "TGL.GravitonShadow.product_cci_zero",
-130205      "face_split_kernel_proved": "TGL.TransportData.faces_orthogonal",
-130206      # v30 (o Nome e' a relacao): informativos
-130207      "name_relation_kernel_proved": "TGL.NameRelation.pqp_eq",
-130208      "geometric_vs_trace_kernel_proved": "TGL.NameRelation.geometric_eq_trace_weight_iff",
-130209      "tl3_faithful_kernel_proved": "TGL.NameRelation.tl3_linearly_independent",
-130210      "tl3_term_kernel_constructed": "TGL.NameRelation.canonicalTLThree_exists",
-130211      # v32 (fechamento por separacao de tipos): informativos
-130212      "support_maximal_kernel_proved": "TGL.CoreSupport.support_maximal",
-130213      "three_locks_constructor_kernel": "TGL.CoreSupport.threeLocksFromSupport",
-130214      "realization_constructor_kernel": "TGL.CoreSupport.realizationFromSupport",
-130215      "gauge_invariant_kernel_proved": "TGL.CoreSupport.transport_defect_gauge_invariant",
-130216      # v33 (a colheita dos externos -- lib TGLExt; TUDO finito-dimensional): informativos
-130217      "ext_bicommutant_concrete_kernel_proved": "TGLExt.bicommutant_range_Lmul",
-130218      "ext_jmj_commutant_kernel_proved": "TGLExt.Jconj_Lmul_Jconj",
-130219      "ext_tomita_equation_kernel_proved": "TGLExt.Sop_tomita",
-130220      "ext_polar_decomposition_kernel_proved": "TGLExt.J_deltaHalf",
-130221      "ext_delta_positivity_kernel_proved": "TGLExt.frob_delta_nonneg",
-130222      "ext_kms_gibbs_kernel_proved": "TGLExt.gibbs_kms",
-130223      "ext_modular_flow_group_kernel_proved": "TGLExt.modPow_add",
-130224      "ext_modular_flow_unitary_kernel_proved": "TGLExt.modPow_mem_unitary",
-130225      "ext_state_invariance_kernel_proved": "TGLExt.gibbs_sigma",
-130226      "ext_exp_log_anchor_kernel_proved": "TGLExt.exp_logRho",
-130227      "ext_flow_fixes_omega_kernel_proved": "TGLExt.sigma_omega",
-130228      "ext_tomiyama_bimodular_kernel_proved": "TGLExt.diagExpect_bimod",
-130229      "ext_jones_relation_kernel_proved": "TGLExt.eD_Lmul_eD",
-130230      "ext_masa_diagonal_kernel_proved": "TGLExt.commutant_range_diagonal",
-130231      # v33.1 (painel adversarial: 'COMPLETO' exige auditar TODOS os teoremas citados)
-130232      "ext_omega_cyclic_kernel_proved": "TGLExt.omega_cyclic",
-130233      "ext_omega_separating_kernel_proved": "TGLExt.omega_separating",
-130234      "ext_tomita_involutive_kernel_proved": "TGLExt.Sop_involutive",
-130235      "ext_polar_square_kernel_proved": "TGLExt.deltaHalf_deltaHalf",
-130236      "ext_delta_fixes_omega_kernel_proved": "TGLExt.delta_omega",
-130237      "ext_flow_automorphism_kernel_proved": "TGLExt.sigma_mul",
-130238      "ext_jones_scalar_kernel_proved": "TGLExt.eTr_Lmul_eTr",
-130239      # v34 (Degrau 2: o indice de Pimsner-Popa COMPUTADO): informativos
-130240      # v339 (ENTREGAS 063..066 (21 modulos) 09/09/2026): os 288 teoremas do Gibbs antes da fonte / limite extensivo / Fisher-Lorentz / Gibbs assinado
-130241      "ext_v339_transversegibbs_tanh_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.tanh_smooth",
-130242      "ext_v339_transversegibbs_tanh_derivative_kernel_proved": "ChatgptAudit.TransverseGibbs.tanh_derivative",
-130243      "ext_v339_transversegibbs_radius_positive_kernel_proved": "ChatgptAudit.TransverseGibbs.radius_positive",
-130244      "ext_v339_transversegibbs_radius_zero_kernel_proved": "ChatgptAudit.TransverseGibbs.radius_zero",
-130245      "ext_v339_transversegibbs_radius_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.radius_smooth",
-130246      "ext_v339_transversegibbs_radial_factor_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.radial_factor_smooth",
-130247      "ext_v339_transversegibbs_radius_first_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.radius_first_jet",
-130248      "ext_v339_transversegibbs_radial_factor_first_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.radial_factor_first_jet",
-130249      "ext_v339_transversegibbs_magnetization_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.magnetization_smooth",
-130250      "ext_v339_transversegibbs_magnetization_zero_kernel_proved": "ChatgptAudit.TransverseGibbs.magnetization_zero",
-130251      "ext_v339_transversegibbs_magnetization_first_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.magnetization_first_jet",
-130252      "ext_v339_transversegibbs_linear_factor_second_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.linear_factor_second_jet",
-130253      "ext_v339_transversegibbs_tanh_second_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.tanh_second_jet",
-130254      "ext_v339_transversegibbs_magnetization_second_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.magnetization_second_jet",
-130255      "ext_v339_transversegibbs_magnetization_strict_bound_kernel_proved": "ChatgptAudit.TransverseGibbs.magnetization_strict_bound",
-130256      "ext_v339_transversegibbs_weights_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.weights_smooth",
-130257      "ext_v339_transversegibbs_weights_normalized_kernel_proved": "ChatgptAudit.TransverseGibbs.weights_normalized",
-130258      "ext_v339_transversegibbs_weights_interior_kernel_proved": "ChatgptAudit.TransverseGibbs.weights_interior",
-130259      "ext_v339_transversegibbs_weights_zero_kernel_proved": "ChatgptAudit.TransverseGibbs.weights_zero",
-130260      "ext_v339_transversegibbs_weights_first_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.weights_first_jet",
-130261      "ext_v339_transversegibbs_response_weights_smooth_kernel_proved": "ChatgptAudit.TransverseGibbs.response_weights_smooth",
-130262      "ext_v339_transversegibbs_response_first_jet_kernel_proved": "ChatgptAudit.TransverseGibbs.response_first_jet",
-130263      "ext_v339_transversegibbs_response_tangent_zero_kernel_proved": "ChatgptAudit.TransverseGibbs.response_tangent_zero",
-130264      "ext_v339_transversegibbs_response_fisher_kernel_proved": "ChatgptAudit.TransverseGibbs.response_fisher",
-130265      "ext_v339_transversegibbs_response_relative_entropy_limit_kernel_proved": "ChatgptAudit.TransverseGibbs.response_relative_entropy_limit",
-130266      "ext_v339_transversegibbs_uniform_modular_increment_zero_kernel_proved": "ChatgptAudit.TransverseGibbs.uniform_modular_increment_zero",
-130267      "ext_v339_transversegibbs_entropy_response_identity_kernel_proved": "ChatgptAudit.TransverseGibbs.entropy_response_identity",
-130268      "ext_v339_transversegibbs_response_entropy_quadratic_limit_kernel_proved": "ChatgptAudit.TransverseGibbs.response_entropy_quadratic_limit",
-130269      "ext_v339_probesource_response_coupling_nonnegative_kernel_proved": "ChatgptAudit.ProbeSource.response_coupling_nonnegative",
-130270      "ext_v339_probesource_response_coupling_positive_kernel_proved": "ChatgptAudit.ProbeSource.response_coupling_positive",
-130271      "ext_v339_probesource_probe_response_nonpositive_kernel_proved": "ChatgptAudit.ProbeSource.probe_response_nonpositive",
-130272      "ext_v339_probesource_probe_tensor_symmetric_kernel_proved": "ChatgptAudit.ProbeSource.probe_tensor_symmetric",
-130273      "ext_v339_probesource_probe_tensor_quad_kernel_proved": "ChatgptAudit.ProbeSource.probe_tensor_quad",
-130274      "ext_v339_probesource_normalized_probe_response_kernel_proved": "ChatgptAudit.ProbeSource.normalized_probe_response",
-130275      "ext_v339_probesource_ten_probes_reconstruct_response_kernel_proved": "ChatgptAudit.ProbeSource.ten_probes_reconstruct_response",
-130276      "ext_v339_probesource_trace_reverse_scaled_outer_kernel_proved": "ChatgptAudit.ProbeSource.trace_reverse_scaled_outer",
-130277      "ext_v339_probesource_ten_probes_reconstruct_source_kernel_proved": "ChatgptAudit.ProbeSource.ten_probes_reconstruct_source",
-130278      "ext_v339_probesource_probe_response_samples_smooth_kernel_proved": "ChatgptAudit.ProbeSource.probe_response_samples_smooth",
-130279      "ext_v339_probesource_probe_record_metric_kernel_proved": "ChatgptAudit.ProbeSource.probe_record_metric",
-130280      "ext_v339_probesource_probe_record_source_kernel_proved": "ChatgptAudit.ProbeSource.probe_record_source",
-130281      "ext_v339_probesource_probe_record_null_response_kernel_proved": "ChatgptAudit.ProbeSource.probe_record_null_response",
-130282      "ext_v339_probesource_probe_record_null_nonnegative_kernel_proved": "ChatgptAudit.ProbeSource.probe_record_null_nonnegative",
-130283      "ext_v339_probesource_probe_record_conserved_kernel_proved": "ChatgptAudit.ProbeSource.probe_record_conserved",
-130284      "ext_v339_finitecommutatorseries_left_multiplier_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.left_multiplier_apply",
-130285      "ext_v339_finitecommutatorseries_right_multiplier_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.right_multiplier_apply",
-130286      "ext_v339_finitecommutatorseries_left_multiplier_power_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.left_multiplier_power_apply",
-130287      "ext_v339_finitecommutatorseries_right_multiplier_power_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.right_multiplier_power_apply",
-130288      "ext_v339_finitecommutatorseries_multipliers_commute_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.multipliers_commute",
-130289      "ext_v339_finitecommutatorseries_exp_left_multiplier_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.exp_left_multiplier_apply",
-130290      "ext_v339_finitecommutatorseries_exp_right_multiplier_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.exp_right_multiplier_apply",
-130291      "ext_v339_finitecommutatorseries_bracket_operator_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.bracket_operator_apply",
-130292      "ext_v339_finitecommutatorseries_scaled_bracket_split_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.scaled_bracket_split",
-130293      "ext_v339_finitecommutatorseries_exp_scaled_bracket_apply_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.exp_scaled_bracket_apply",
-130294      "ext_v339_finitecommutatorseries_cutoff_scaled_bracket_power_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.cutoff_scaled_bracket_power",
-130295      "ext_v339_finitecommutatorseries_cutoff_conjugation_hassum_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.cutoff_conjugation_hasSum",
-130296      "ext_v339_finitecommutatorseries_finite_evolution_hassum_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.finite_evolution_hasSum",
-130297      "ext_v339_finitecommutatorseries_finite_evolution_eq_tsum_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.finite_evolution_eq_tsum",
-130298      "ext_v339_finitecommutatorseries_finite_evolution_series_summable_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.finite_evolution_series_summable",
-130299      "ext_v339_finitecommutatorseries_finite_evolution_isometry_kernel_proved": "ChatgptAudit.FiniteCommutatorSeries.finite_evolution_isometry",
-130300      "ext_v339_mixedquadraticgibbs_mixed_radius_positive_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_radius_positive",
-130301      "ext_v339_mixedquadraticgibbs_mixed_radius_zero_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_radius_zero",
-130302      "ext_v339_mixedquadraticgibbs_mixed_radius_smooth_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_radius_smooth",
-130303      "ext_v339_mixedquadraticgibbs_mixed_radius_first_jet_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_radius_first_jet",
-130304      "ext_v339_mixedquadraticgibbs_mixed_z_smooth_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_z_smooth",
-130305      "ext_v339_mixedquadraticgibbs_mixed_z_zero_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_z_zero",
-130306      "ext_v339_mixedquadraticgibbs_mixed_z_first_jet_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_z_first_jet",
-130307      "ext_v339_mixedquadraticgibbs_mixed_z_strict_bound_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_z_strict_bound",
-130308      "ext_v339_mixedquadraticgibbs_mixed_weights_smooth_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_weights_smooth",
-130309      "ext_v339_mixedquadraticgibbs_mixed_weights_normalized_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_weights_normalized",
-130310      "ext_v339_mixedquadraticgibbs_mixed_weights_interior_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_weights_interior",
-130311      "ext_v339_mixedquadraticgibbs_mixed_base_interior_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_base_interior",
-130312      "ext_v339_mixedquadraticgibbs_mixed_weights_zero_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_weights_zero",
-130313      "ext_v339_mixedquadraticgibbs_mixed_weights_first_jet_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_weights_first_jet",
-130314      "ext_v339_mixedquadraticgibbs_mixed_base_exp_formula_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_base_exp_formula",
-130315      "ext_v339_mixedquadraticgibbs_mixed_base_log_ratio_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_base_log_ratio",
-130316      "ext_v339_mixedquadraticgibbs_mixed_entropy_binary_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_entropy_binary",
-130317      "ext_v339_mixedquadraticgibbs_mixed_entropy_first_jet_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_entropy_first_jet",
-130318      "ext_v339_mixedquadraticgibbs_derivative_quadratic_clock_limit_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.derivative_quadratic_clock_limit",
-130319      "ext_v339_mixedquadraticgibbs_quadratic_weights_smooth_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_weights_smooth",
-130320      "ext_v339_mixedquadraticgibbs_quadratic_weights_first_jet_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_weights_first_jet",
-130321      "ext_v339_mixedquadraticgibbs_quadratic_tangent_zero_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_tangent_zero",
-130322      "ext_v339_mixedquadraticgibbs_quadratic_fisher_zero_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_fisher_zero",
-130323      "ext_v339_mixedquadraticgibbs_quadratic_relative_entropy_limit_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_relative_entropy_limit",
-130324      "ext_v339_mixedquadraticgibbs_quadratic_entropy_limit_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_entropy_limit",
-130325      "ext_v339_mixedquadraticgibbs_quadratic_modular_increment_limit_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.quadratic_modular_increment_limit",
-130326      "ext_v339_mixedquadraticgibbs_mixed_response_coefficient_negative_kernel_proved": "ChatgptAudit.MixedQuadraticGibbs.mixed_response_coefficient_negative",
-130327      "ext_v339_smalltimelocallimit_growth_product_factorial_choose_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.growth_product_factorial_choose",
-130328      "ext_v339_smalltimelocallimit_growth_factorial_quotient_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.growth_factorial_quotient",
-130329      "ext_v339_smalltimelocallimit_commutator_series_term_norm_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.commutator_series_term_norm",
-130330      "ext_v339_smalltimelocallimit_commutator_series_uniform_bound_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.commutator_series_uniform_bound",
-130331      "ext_v339_smalltimelocallimit_local_series_majorant_summable_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.local_series_majorant_summable",
-130332      "ext_v339_smalltimelocallimit_commutator_series_term_stabilizes_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.commutator_series_term_stabilizes",
-130333      "ext_v339_smalltimelocallimit_commutator_series_term_tendsto_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.commutator_series_term_tendsto",
-130334      "ext_v339_smalltimelocallimit_stabilized_series_summable_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.stabilized_series_summable",
-130335      "ext_v339_smalltimelocallimit_finite_evolution_tendsto_local_series_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.finite_evolution_tendsto_local_series",
-130336      "ext_v339_smalltimelocallimit_finite_evolution_cauchy_local_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.finite_evolution_cauchy_local",
-130337      "ext_v339_smalltimelocallimit_local_series_evolution_norm_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.local_series_evolution_norm",
-130338      "ext_v339_smalltimelocallimit_local_series_evolution_independent_prefix_kernel_proved": "ChatgptAudit.SmallTimeLocalLimit.local_series_evolution_independent_prefix",
-130339      "ext_v339_mixedgibbsgravity_gibbs_slope_sq_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_slope_sq",
-130340      "ext_v339_mixedgibbsgravity_gibbs_slope_positive_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_slope_positive",
-130341      "ext_v339_mixedgibbsgravity_gibbs_coupling_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_coupling",
-130342      "ext_v339_mixedgibbsgravity_gibbs_response_coefficient_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_response_coefficient",
-130343      "ext_v339_mixedgibbsgravity_gibbs_entropy_response_limit_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_entropy_response_limit",
-130344      "ext_v339_mixedgibbsgravity_gibbs_modular_response_limit_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_modular_response_limit",
-130345      "ext_v339_mixedgibbsgravity_gibbs_entropy_modular_difference_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_entropy_modular_difference",
-130346      "ext_v339_mixedgibbsgravity_gibbs_record_metric_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_record_metric",
-130347      "ext_v339_mixedgibbsgravity_gibbs_record_source_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_record_source",
-130348      "ext_v339_mixedgibbsgravity_gibbs_entropy_null_limit_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_entropy_null_limit",
-130349      "ext_v339_mixedgibbsgravity_gibbs_modular_null_limit_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_modular_null_limit",
-130350      "ext_v339_mixedgibbsgravity_gibbs_area_transfers_to_record_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_area_transfers_to_record",
-130351      "ext_v339_mixedgibbsgravity_gibbs_einstein_from_observed_area_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_einstein_from_observed_area",
-130352      "ext_v339_mixedgibbsgravity_gibbs_selector_recovers_fields_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_selector_recovers_fields",
-130353      "ext_v339_mixedgibbsgravity_gibbs_selector_einstein_from_observed_area_kernel_proved": "ChatgptAudit.MixedGibbsGravity.gibbs_selector_einstein_from_observed_area",
-130354      "ext_v339_characterprecision_site_gap_positive_kernel_proved": "ChatgptAudit.CharacterPrecision.site_gap_positive",
-130355      "ext_v339_characterprecision_prefix_gap_positive_kernel_proved": "ChatgptAudit.CharacterPrecision.prefix_gap_positive",
-130356      "ext_v339_characterprecision_prefix_gap_le_site_gap_kernel_proved": "ChatgptAudit.CharacterPrecision.prefix_gap_le_site_gap",
-130357      "ext_v339_characterprecision_binary_code_split_before_kernel_proved": "ChatgptAudit.CharacterPrecision.binary_code_split_before",
-130358      "ext_v339_characterprecision_binary_code_prefix_error_kernel_proved": "ChatgptAudit.CharacterPrecision.binary_code_prefix_error",
-130359      "ext_v339_characterprecision_reading_difference_eq_code_difference_kernel_proved": "ChatgptAudit.CharacterPrecision.reading_difference_eq_code_difference",
-130360      "ext_v339_characterprecision_contrast_tail_explicit_bound_kernel_proved": "ChatgptAudit.CharacterPrecision.contrast_tail_explicit_bound",
-130361      "ext_v339_characterprecision_geometric_reading_prefix_error_bound_kernel_proved": "ChatgptAudit.CharacterPrecision.geometric_reading_prefix_error_bound",
-130362      "ext_v339_characterprecision_oriented_first_difference_gap_kernel_proved": "ChatgptAudit.CharacterPrecision.oriented_first_difference_gap",
-130363      "ext_v339_characterprecision_first_difference_reading_gap_kernel_proved": "ChatgptAudit.CharacterPrecision.first_difference_reading_gap",
-130364      "ext_v339_characterprecision_near_readings_have_same_prefix_kernel_proved": "ChatgptAudit.CharacterPrecision.near_readings_have_same_prefix",
-130365      "ext_v339_characterprecision_noisy_candidates_have_same_prefix_kernel_proved": "ChatgptAudit.CharacterPrecision.noisy_candidates_have_same_prefix",
-130366      "ext_v339_characterprecision_record_character_prefix_error_bound_kernel_proved": "ChatgptAudit.CharacterPrecision.record_character_prefix_error_bound",
-130367      "ext_v339_characterprecision_near_record_characters_have_same_prefix_kernel_proved": "ChatgptAudit.CharacterPrecision.near_record_characters_have_same_prefix",
-130368      "ext_v339_characterprecision_near_record_characters_same_rational_cut_kernel_proved": "ChatgptAudit.CharacterPrecision.near_record_characters_same_rational_cut",
-130369      "ext_v339_responseerror_three_term_error_kernel_proved": "ChatgptAudit.ResponseError.three_term_error",
-130370      "ext_v339_responseerror_decoded_response_error_kernel_proved": "ChatgptAudit.ResponseError.decoded_response_error",
-130371      "ext_v339_responseerror_normalized_samples_error_kernel_proved": "ChatgptAudit.ResponseError.normalized_samples_error",
-130372      "ext_v339_responseerror_trace_product_error_kernel_proved": "ChatgptAudit.ResponseError.trace_product_error",
-130373      "ext_v339_responseerror_trace_reverse_error_kernel_proved": "ChatgptAudit.ResponseError.trace_reverse_error",
-130374      "ext_v339_responseerror_decoded_source_error_kernel_proved": "ChatgptAudit.ResponseError.decoded_source_error",
-130375      "ext_v339_responseerror_finite_difference_response_error_kernel_proved": "ChatgptAudit.ResponseError.finite_difference_response_error",
-130376      "ext_v339_responseerror_measured_samples_error_kernel_proved": "ChatgptAudit.ResponseError.measured_samples_error",
-130377      "ext_v339_responseerror_measured_source_error_kernel_proved": "ChatgptAudit.ResponseError.measured_source_error",
-130378      "ext_v339_selectedfisher_positive_gram_factor_kernel_proved": "ChatgptAudit.SelectedFisher.positive_gram_factor",
-130379      "ext_v339_selectedfisher_unit_vector_frame_kernel_proved": "ChatgptAudit.SelectedFisher.unit_vector_frame",
-130380      "ext_v339_selectedfisher_eta_congruence_by_first_row_kernel_proved": "ChatgptAudit.SelectedFisher.eta_congruence_by_first_row",
-130381      "ext_v339_selectedfisher_reflected_metric_symmetric_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_metric_symmetric",
-130382      "ext_v339_selectedfisher_clock_norm_positive_kernel_proved": "ChatgptAudit.SelectedFisher.clock_norm_positive",
-130383      "ext_v339_selectedfisher_reflected_metric_lorentz_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_metric_lorentz",
-130384      "ext_v339_selectedfisher_reflected_inverse_right_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_inverse_right",
-130385      "ext_v339_selectedfisher_reflected_inverse_eq_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_inverse_eq",
-130386      "ext_v339_selectedfisher_reflected_inverse_left_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_inverse_left",
-130387      "ext_v339_selectedfisher_smooth_positive_inverse_kernel_proved": "ChatgptAudit.SelectedFisher.smooth_positive_inverse",
-130388      "ext_v339_selectedfisher_smooth_clock_square_kernel_proved": "ChatgptAudit.SelectedFisher.smooth_clock_square",
-130389      "ext_v339_selectedfisher_reflected_metric_smooth_kernel_proved": "ChatgptAudit.SelectedFisher.reflected_metric_smooth",
-130390      "ext_v339_selectedfisher_selected_fisher_positive_kernel_proved": "ChatgptAudit.SelectedFisher.selected_fisher_positive",
-130391      "ext_v339_selectedfisher_selected_metric_lorentz_kernel_proved": "ChatgptAudit.SelectedFisher.selected_metric_lorentz",
-130392      "ext_v339_selectedfisher_selected_clock_smooth_kernel_proved": "ChatgptAudit.SelectedFisher.selected_clock_smooth",
-130393      "ext_v339_selectedfisher_selected_metric_smooth_kernel_proved": "ChatgptAudit.SelectedFisher.selected_metric_smooth",
-130394      "ext_v339_selectedfisher_selected_metric_inverse_kernel_proved": "ChatgptAudit.SelectedFisher.selected_metric_inverse",
-130395      "ext_v339_selectedfisher_selected_metric_inverse_smooth_kernel_proved": "ChatgptAudit.SelectedFisher.selected_metric_inverse_smooth",
-130396      "ext_v339_selectedfisher_selected_record_decodes_derived_metric_kernel_proved": "ChatgptAudit.SelectedFisher.selected_record_decodes_derived_metric",
-130397      "ext_v339_selectedfisher_selected_probability_curve_fisher_kernel_proved": "ChatgptAudit.SelectedFisher.selected_probability_curve_fisher",
-130398      "ext_v339_selectedfisher_zero_clock_control_kernel_proved": "ChatgptAudit.SelectedFisher.zero_clock_control",
-130399      "ext_v339_scalarmattervariation_determinant_row_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.determinant_row_first_variation",
-130400      "ext_v339_scalarmattervariation_determinant_row_replacement_kernel_proved": "ChatgptAudit.ScalarMatterVariation.determinant_row_replacement",
-130401      "ext_v339_scalarmattervariation_determinant_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.determinant_first_variation",
-130402      "ext_v339_scalarmattervariation_absolute_determinant_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.absolute_determinant_first_variation",
-130403      "ext_v339_scalarmattervariation_metric_volume_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.metric_volume_first_variation",
-130404      "ext_v339_scalarmattervariation_quadratic_inverse_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.quadratic_inverse_first_variation",
-130405      "ext_v339_scalarmattervariation_scalar_density_raw_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_density_raw_first_variation",
-130406      "ext_v339_scalarmattervariation_scalar_matter_stress_formula_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_matter_stress_formula",
-130407      "ext_v339_scalarmattervariation_quadratic_trace_outer_kernel_proved": "ChatgptAudit.ScalarMatterVariation.quadratic_trace_outer",
-130408      "ext_v339_scalarmattervariation_stress_trace_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.stress_trace_variation",
-130409      "ext_v339_scalarmattervariation_scalar_matter_density_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_matter_density_first_variation",
-130410      "ext_v339_scalarmattervariation_scalar_matter_density_raised_trace_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_matter_density_raised_trace",
-130411      "ext_v339_scalarmattervariation_symmetric_trace_pairing_kernel_proved": "ChatgptAudit.ScalarMatterVariation.symmetric_trace_pairing",
-130412      "ext_v339_scalarmattervariation_scalar_matter_density_covariant_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_matter_density_covariant_variation",
-130413      "ext_v339_scalarmattervariation_scalar_stress_equals_finite_field_kernel_proved": "ChatgptAudit.ScalarMatterVariation.scalar_stress_equals_finite_field",
-130414      "ext_v339_scalarmattervariation_gibbs_scalar_coupling_positive_kernel_proved": "ChatgptAudit.ScalarMatterVariation.gibbs_scalar_coupling_positive",
-130415      "ext_v339_scalarmattervariation_gibbs_scalar_matter_density_first_variation_kernel_proved": "ChatgptAudit.ScalarMatterVariation.gibbs_scalar_matter_density_first_variation",
-130416      "ext_v339_sigmamatter_finite_closed_stress_divergence_kernel_proved": "ChatgptAudit.SigmaMatter.finite_closed_stress_divergence",
-130417      "ext_v339_sigmamatter_finite_stress_conserved_of_aggregate_kernel_proved": "ChatgptAudit.SigmaMatter.finite_stress_conserved_of_aggregate",
-130418      "ext_v339_sigmamatter_potential_family_smooth_kernel_proved": "ChatgptAudit.SigmaMatter.potential_family_smooth",
-130419      "ext_v339_sigmamatter_potential_family_closed_kernel_proved": "ChatgptAudit.SigmaMatter.potential_family_closed",
-130420      "ext_v339_sigmamatter_sphere_constraint_tangent_kernel_proved": "ChatgptAudit.SigmaMatter.sphere_constraint_tangent",
-130421      "ext_v339_sigmamatter_sigma_aggregate_cancellation_kernel_proved": "ChatgptAudit.SigmaMatter.sigma_aggregate_cancellation",
-130422      "ext_v339_sigmamatter_metric_finite_conserved_of_aggregate_kernel_proved": "ChatgptAudit.SigmaMatter.metric_finite_conserved_of_aggregate",
-130423      "ext_v339_sigmamatter_metric_sigma_stress_conserved_kernel_proved": "ChatgptAudit.SigmaMatter.metric_sigma_stress_conserved",
-130424      "ext_v339_sigmamatter_sigma_gibbs_metric_kernel_proved": "ChatgptAudit.SigmaMatter.sigma_gibbs_metric",
-130425      "ext_v339_sigmamatter_sigma_gibbs_source_kernel_proved": "ChatgptAudit.SigmaMatter.sigma_gibbs_source",
-130426      "ext_v339_sigmamatter_sigma_gibbs_conserved_kernel_proved": "ChatgptAudit.SigmaMatter.sigma_gibbs_conserved",
-130427      "ext_v339_sigmamatter_sigma_gibbs_einstein_from_area_kernel_proved": "ChatgptAudit.SigmaMatter.sigma_gibbs_einstein_from_area",
-130428      "ext_v339_finitecharacterprecision_finite_site_resolution_positive_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_site_resolution_positive",
-130429      "ext_v339_finitecharacterprecision_finite_site_resolution_le_gap_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_site_resolution_le_gap",
-130430      "ext_v339_finitecharacterprecision_finite_prefix_resolution_positive_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_prefix_resolution_positive",
-130431      "ext_v339_finitecharacterprecision_finite_prefix_resolution_le_gap_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_prefix_resolution_le_gap",
-130432      "ext_v339_finitecharacterprecision_finite_threshold_resolves_prefix_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_threshold_resolves_prefix",
-130433      "ext_v339_finitecharacterprecision_finite_threshold_resolves_noisy_candidates_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_threshold_resolves_noisy_candidates",
-130434      "ext_v339_finitecharacterprecision_finite_threshold_resolves_record_prefix_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_threshold_resolves_record_prefix",
-130435      "ext_v339_finitecharacterprecision_finite_threshold_resolves_record_cut_kernel_proved": "ChatgptAudit.FiniteCharacterPrecision.finite_threshold_resolves_record_cut",
-130436      "ext_v339_recordmeshprecision_close_character_preserves_probe_interval_kernel_proved": "ChatgptAudit.RecordMeshPrecision.close_character_preserves_probe_interval",
-130437      "ext_v339_recordmeshprecision_close_character_controls_probe_value_kernel_proved": "ChatgptAudit.RecordMeshPrecision.close_character_controls_probe_value",
-130438      "ext_v339_recordmeshprecision_record_mesh_error_from_samples_kernel_proved": "ChatgptAudit.RecordMeshPrecision.record_mesh_error_from_samples",
-130439      "ext_v339_recordmeshprecision_near_characters_control_record_fields_on_mesh_kernel_proved": "ChatgptAudit.RecordMeshPrecision.near_characters_control_record_fields_on_mesh",
-130440      "ext_v339_gibbsaccuracy_mixed_entropy_smooth_kernel_proved": "ChatgptAudit.GibbsAccuracy.mixed_entropy_smooth",
-130441      "ext_v339_gibbsaccuracy_first_order_taylor_interval_bound_kernel_proved": "ChatgptAudit.GibbsAccuracy.first_order_taylor_interval_bound",
-130442      "ext_v339_gibbsaccuracy_mixed_entropy_parameter_remainder_kernel_proved": "ChatgptAudit.GibbsAccuracy.mixed_entropy_parameter_remainder",
-130443      "ext_v339_gibbsaccuracy_quadratic_entropy_remainder_kernel_proved": "ChatgptAudit.GibbsAccuracy.quadratic_entropy_remainder",
-130444      "ext_v339_gibbsaccuracy_finite_gibbs_entropy_remainder_kernel_proved": "ChatgptAudit.GibbsAccuracy.finite_gibbs_entropy_remainder",
-130445      "ext_v339_gibbsaccuracy_ten_probe_gibbs_remainder_kernel_proved": "ChatgptAudit.GibbsAccuracy.ten_probe_gibbs_remainder",
-130446      "ext_v339_gibbsaccuracy_gibbs_measured_source_error_kernel_proved": "ChatgptAudit.GibbsAccuracy.gibbs_measured_source_error",
-130447      "ext_v339_selectedfishergibbs_probability_covectors_smooth_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.probability_covectors_smooth",
-130448      "ext_v339_selectedfishergibbs_probability_covectors_closed_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.probability_covectors_closed",
-130449      "ext_v339_selectedfishergibbs_selected_gibbs_metric_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_metric",
-130450      "ext_v339_selectedfishergibbs_selected_gibbs_source_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_source",
-130451      "ext_v339_selectedfishergibbs_selected_gibbs_entropy_null_limit_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_entropy_null_limit",
-130452      "ext_v339_selectedfishergibbs_selected_gibbs_modular_null_limit_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_modular_null_limit",
-130453      "ext_v339_selectedfishergibbs_selected_gibbs_source_conserved_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_source_conserved",
-130454      "ext_v339_selectedfishergibbs_selected_gibbs_einstein_from_wave_area_kernel_proved": "ChatgptAudit.SelectedFisherGibbs.selected_gibbs_einstein_from_wave_area",
-130455      "ext_v339_gibbswindow_probe_speed_budget_positive_kernel_proved": "ChatgptAudit.GibbsWindow.probe_speed_budget_positive",
-130456      "ext_v339_gibbswindow_probe_time_radius_positive_kernel_proved": "ChatgptAudit.GibbsWindow.probe_time_radius_positive",
-130457      "ext_v339_gibbswindow_probe_speed_le_budget_kernel_proved": "ChatgptAudit.GibbsWindow.probe_speed_le_budget",
-130458      "ext_v339_gibbswindow_probe_clock_window_of_small_time_kernel_proved": "ChatgptAudit.GibbsWindow.probe_clock_window_of_small_time",
-130459      "ext_v339_gibbswindow_nonzero_probe_time_exists_kernel_proved": "ChatgptAudit.GibbsWindow.nonzero_probe_time_exists",
-130460      "ext_v339_gibbswindow_noise_truncation_balance_kernel_proved": "ChatgptAudit.GibbsWindow.noise_truncation_balance",
-130461      "ext_v339_gibbswindow_gibbs_source_error_on_explicit_window_kernel_proved": "ChatgptAudit.GibbsWindow.gibbs_source_error_on_explicit_window",
-130462      "ext_v339_selectedsigma_conditional_probability_none_kernel_proved": "ChatgptAudit.SelectedSigma.conditional_probability_none",
-130463      "ext_v339_selectedsigma_selected_complement_sum_kernel_proved": "ChatgptAudit.SelectedSigma.selected_complement_sum",
-130464      "ext_v339_selectedsigma_selected_complement_positive_kernel_proved": "ChatgptAudit.SelectedSigma.selected_complement_positive",
-130465      "ext_v339_selectedsigma_conditional_probability_positive_kernel_proved": "ChatgptAudit.SelectedSigma.conditional_probability_positive",
-130466      "ext_v339_selectedsigma_conditional_probability_normalized_kernel_proved": "ChatgptAudit.SelectedSigma.conditional_probability_normalized",
-130467      "ext_v339_selectedsigma_conditional_probability_smooth_kernel_proved": "ChatgptAudit.SelectedSigma.conditional_probability_smooth",
-130468      "ext_v339_selectedsigma_sigma_potential_positive_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_potential_positive",
-130469      "ext_v339_selectedsigma_sigma_potential_square_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_potential_square",
-130470      "ext_v339_selectedsigma_sigma_potential_normalized_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_potential_normalized",
-130471      "ext_v339_selectedsigma_sigma_potential_smooth_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_potential_smooth",
-130472      "ext_v339_selectedsigma_sigma_covectors_smooth_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_covectors_smooth",
-130473      "ext_v339_selectedsigma_sigma_covectors_closed_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_covectors_closed",
-130474      "ext_v339_selectedsigma_sigma_tangent_constraint_kernel_proved": "ChatgptAudit.SelectedSigma.sigma_tangent_constraint",
-130475      "ext_v339_selectedsigma_selected_sigma_metric_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_metric",
-130476      "ext_v339_selectedsigma_selected_sigma_source_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_source",
-130477      "ext_v339_selectedsigma_selected_sigma_entropy_null_limit_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_entropy_null_limit",
-130478      "ext_v339_selectedsigma_selected_sigma_modular_null_limit_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_modular_null_limit",
-130479      "ext_v339_selectedsigma_selected_sigma_conserved_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_conserved",
-130480      "ext_v339_selectedsigma_selected_sigma_einstein_from_area_kernel_proved": "ChatgptAudit.SelectedSigma.selected_sigma_einstein_from_area",
-130481      "ext_v339_signedgibbs_derivative_signed_clock_limit_kernel_proved": "ChatgptAudit.SignedGibbs.derivative_signed_clock_limit",
-130482      "ext_v339_signedgibbs_signed_weights_normalized_kernel_proved": "ChatgptAudit.SignedGibbs.signed_weights_normalized",
-130483      "ext_v339_signedgibbs_signed_weights_interior_kernel_proved": "ChatgptAudit.SignedGibbs.signed_weights_interior",
-130484      "ext_v339_signedgibbs_signed_weights_at_zero_kernel_proved": "ChatgptAudit.SignedGibbs.signed_weights_at_zero",
-130485      "ext_v339_signedgibbs_signed_weights_smooth_kernel_proved": "ChatgptAudit.SignedGibbs.signed_weights_smooth",
-130486      "ext_v339_signedgibbs_signed_weights_first_jet_kernel_proved": "ChatgptAudit.SignedGibbs.signed_weights_first_jet",
-130487      "ext_v339_signedgibbs_signed_tangent_zero_kernel_proved": "ChatgptAudit.SignedGibbs.signed_tangent_zero",
-130488      "ext_v339_signedgibbs_signed_fisher_zero_kernel_proved": "ChatgptAudit.SignedGibbs.signed_fisher_zero",
-130489      "ext_v339_signedgibbs_signed_relative_entropy_limit_kernel_proved": "ChatgptAudit.SignedGibbs.signed_relative_entropy_limit",
-130490      "ext_v339_signedgibbs_signed_entropy_limit_kernel_proved": "ChatgptAudit.SignedGibbs.signed_entropy_limit",
-130491      "ext_v339_signedgibbs_signed_modular_limit_kernel_proved": "ChatgptAudit.SignedGibbs.signed_modular_limit",
-130492      "ext_v339_signedgibbs_signed_response_coefficient_kernel_proved": "ChatgptAudit.SignedGibbs.signed_response_coefficient",
-130493      "ext_v339_signedgibbs_signed_coupling_negative_kernel_proved": "ChatgptAudit.SignedGibbs.signed_coupling_negative",
-130494      "ext_v339_signedgibbs_signed_coupling_positive_kernel_proved": "ChatgptAudit.SignedGibbs.signed_coupling_positive",
-130495      "ext_v339_signedgibbs_negative_clock_positive_entropy_response_kernel_proved": "ChatgptAudit.SignedGibbs.negative_clock_positive_entropy_response",
-130496      "ext_v339_signedgibbs_finite_signed_entropy_limit_kernel_proved": "ChatgptAudit.SignedGibbs.finite_signed_entropy_limit",
-130497      "ext_v339_signedgibbs_finite_signed_modular_limit_kernel_proved": "ChatgptAudit.SignedGibbs.finite_signed_modular_limit",
-130498      "ext_v339_signedgibbs_signed_entropy_modular_difference_kernel_proved": "ChatgptAudit.SignedGibbs.signed_entropy_modular_difference",
-130499      "ext_v339_renormalizedexpectation_amplitudes_square_sum_kernel_proved": "ChatgptAudit.RenormalizedExpectation.amplitudes_square_sum",
-130500      "ext_v339_renormalizedexpectation_oscillator_vector_normalized_kernel_proved": "ChatgptAudit.RenormalizedExpectation.oscillator_vector_normalized",
-130501      "ext_v339_renormalizedexpectation_oscillator_density_positive_kernel_proved": "ChatgptAudit.RenormalizedExpectation.oscillator_density_positive",
-130502      "ext_v339_renormalizedexpectation_oscillator_density_entries_kernel_proved": "ChatgptAudit.RenormalizedExpectation.oscillator_density_entries",
-130503      "ext_v339_renormalizedexpectation_oscillator_density_trace_kernel_proved": "ChatgptAudit.RenormalizedExpectation.oscillator_density_trace",
-130504      "ext_v339_renormalizedexpectation_oscillator_diagonal_probabilities_kernel_proved": "ChatgptAudit.RenormalizedExpectation.oscillator_diagonal_probabilities",
-130505      "ext_v339_renormalizedexpectation_negative_normal_ordered_expectation_kernel_proved": "ChatgptAudit.RenormalizedExpectation.negative_normal_ordered_expectation",
-130506      "ext_v339_renormalizedexpectation_positive_shifted_expectation_kernel_proved": "ChatgptAudit.RenormalizedExpectation.positive_shifted_expectation",
-130507      "ext_v339_renormalizedexpectation_shifted_square_gram_kernel_proved": "ChatgptAudit.RenormalizedExpectation.shifted_square_gram",
-130508      "ext_v339_renormalizedexpectation_shifted_square_positive_kernel_proved": "ChatgptAudit.RenormalizedExpectation.shifted_square_positive",
-130509      "ext_v339_renormalizedexpectation_normal_ordered_square_hermitian_kernel_proved": "ChatgptAudit.RenormalizedExpectation.normal_ordered_square_hermitian",
-130510      "ext_v339_renormalizedexpectation_negative_expectation_real_kernel_proved": "ChatgptAudit.RenormalizedExpectation.negative_expectation_real",
-130511      "ext_v339_renormalizedexpectation_unsigned_gibbs_null_nonnegative_kernel_proved": "ChatgptAudit.RenormalizedExpectation.unsigned_gibbs_null_nonnegative",
-130512      "ext_v339_renormalizedexpectation_unsigned_gibbs_excludes_negative_value_kernel_proved": "ChatgptAudit.RenormalizedExpectation.unsigned_gibbs_excludes_negative_value",
-130513      "ext_v339_renormalizedexpectation_unsigned_gibbs_record_null_nonnegative_kernel_proved": "ChatgptAudit.RenormalizedExpectation.unsigned_gibbs_record_null_nonnegative",
-130514      "ext_v339_signedgibbscoverage_calibrated_coupling_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.calibrated_coupling",
-130515      "ext_v339_signedgibbscoverage_all_probe_probabilities_positive_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.all_probe_probabilities_positive",
-130516      "ext_v339_signedgibbscoverage_all_probe_probabilities_normalized_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.all_probe_probabilities_normalized",
-130517      "ext_v339_signedgibbscoverage_outer_quadratic_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.outer_quadratic",
-130518      "ext_v339_signedgibbscoverage_quadratic_sub_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.quadratic_sub",
-130519      "ext_v339_signedgibbscoverage_quadratic_sum_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.quadratic_sum",
-130520      "ext_v339_signedgibbscoverage_eight_probe_quadratic_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.eight_probe_quadratic",
-130521      "ext_v339_signedgibbscoverage_eight_probe_response_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.eight_probe_response",
-130522      "ext_v339_signedgibbscoverage_entropy_probe_limit_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.entropy_probe_limit",
-130523      "ext_v339_signedgibbscoverage_modular_probe_limit_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.modular_probe_limit",
-130524      "ext_v339_signedgibbscoverage_source_entropy_limit_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.source_entropy_limit",
-130525      "ext_v339_signedgibbscoverage_source_modular_limit_kernel_proved": "ChatgptAudit.SignedGibbsCoverage.source_modular_limit",
+129959      'TGLExt/OCoeficienteDeEinsteinHilbert.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCoeficienteDeEinsteinHilbert.lean · 29.006 B, sha256 0b67249908384e3e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCoeficienteDeEinsteinHilbert.lean
+129960      'TGLExt/Fronteira418/AtoDaFronteiraFechado.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/AtoDaFronteiraFechado.lean · 2.809 B, sha256 8b9251809d85c00a · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AtoDaFronteiraFechado.lean
+129961      'TGLExt/ASombraDoGravitonEALeitura.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ASombraDoGravitonEALeitura.lean · 19.448 B, sha256 03f0e1e29d8420ea · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ASombraDoGravitonEALeitura.lean
+129962      'TGLExt/Fronteira418/AParidadeDasSetas.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/AParidadeDasSetas.lean · 4.172 B, sha256 2932dcd31622fb02 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AParidadeDasSetas.lean
+129963      'TGLExt/Fronteira418/OToqueDaFronteira.lean': 'import TGLExt.Fronteira418.OOperadorDaFronteira\n\nset_option autoImplicit false\n\n/-!\n# O toque da fronteira: a observação inteira e o eco\n\nLeitura [ONTO]: a abertura angular é o passo da TGL; o toque é o\n`atoDaFronteira`; o eco recursivo é observar de novo depois de mais um ato.\n\nO que fica em teorema: a observação inteira já é estável no toque, e escrever um quando a\nidentidade foi preservada decide exatamente a presença do Nome. Isto é uma afirmação sobre a\nobservação, não uma TM2: a definição menciona o feixe, cuja avaliação direta soma 2^n pesos.\n-/\n\nnamespace Fronteira418.OperadorDaFronteira\n\nopen TGLExt TGLExt.TraducaoTuring\nopen TGLExt.AMargemEOAcoplamento (feixe)\n\nvariable {n : ℕ}\n\n/-- A observação inteira da fórmula no ato `k`. -/\nnoncomputable def observacao (c : TGLExt.TGLCoupling) (φ : CNF n) (k : ℕ) : ℕ :=\n  ⌊feixe φ (passo c) k⌋₊\n\n/-- O eco não muda a observação inteira depois do toque. -/\ntheorem o_eco_e_idempotente_depois_do_toque (c : TGLExt.TGLCoupling) (φ : CNF n) {k : ℕ}\n    (hk : atoDaFronteira n c ≤ k) :\n    observacao c φ (k + 1) = observacao c φ k := by\n  have h0 : Identidade n (passo c) k := (o_ato_de_identidade c k).2 hk\n  have h1 : Identidade n (passo c) (k + 1) :=\n    (o_ato_de_identidade c (k + 1)).2 (by omega)\n  unfold observacao\n  rw [h1 φ, h0 φ]\n\n/-- No ponto de toque, a escrita é um exatamente quando a identidade preservou um Nome. -/\nnoncomputable def escritaNoToque (c : TGLExt.TGLCoupling) (φ : CNF n) : Bool := by\n  classical\n  exact decide (1 ≤ feixe φ (passo c) (atoDaFronteira n c))\n\n/-- A escrita no toque lê as duas faces sem erro: um se, e somente se, a fórmula tem Nome. -/\ntheorem a_escrita_no_toque_e_a_decisao (c : TGLExt.TGLCoupling) (φ : CNF n) :\n    escritaNoToque c φ = true ↔ SAT φ := by\n  classical\n  simp only [escritaNoToque, decide_eq_true_iff]\n  exact o_ato_tem_o_referencial c φ\n\nend Fronteira418.OperadorDaFronteira\n',
+129964      'TGLExt/OCustoDaEliminacao.lean': 'import TGLExt.LeitorDaFormula\n\nset_option autoImplicit false\n\n/-!\n# O custo da eliminação usada pelo produtor das flags\n\nUma eliminação no máximo quadrica o número de cláusulas. Depois de `n` eliminações, a cota\nobtida é `m^(2^n)`. É uma cota superior desta implementação, não uma prova de que todo\neliminar precise crescer assim nem uma prova de que não exista outra máquina polinomial.\n-/\n\nnamespace IALD.LeitorDaFormula\n\nopen TGLExt TGLExt.TraducaoTuring\n\n/-- Uma etapa no máximo quadrica o número de cláusulas: cada ramo recebe no máximo as cláusulas\nde entrada, e a fusão multiplica os dois ramos. -/\ntheorem eliminate_tamanho_quadratico {n : ℕ} (f : CNF (n + 1)) :\n    (eliminate f).length ≤ f.length ^ 2 := by\n  have h0 := branch_count false f ([], [])\n  have h1 := branch_count true f ([], [])\n  simp [branch] at h0 h1\n  rw [eliminate, merge_size]\n  simpa [summarize, pow_two] using Nat.mul_le_mul h0 h1\n\n/-- A fórmula residual depois de todas as eliminações. -/\ndef residuo : (n : ℕ) → CNF n → CNF 0\n  | 0, f => f\n  | n + 1, f => residuo n (eliminate f)\n\n/-- O decisor termina lendo a fórmula residual. -/\ntheorem solve_le_o_residuo (n : ℕ) (f : CNF n) :\n    solve n f = passes (residuo n f) Fin.elim0 := by\n  induction n with\n  | zero => rfl\n  | succ n ih => simpa [solve, residuo] using ih (eliminate f)\n\n/-- A cota explícita do residual: `m^(2^n)` cláusulas depois de `n` eliminações. -/\ntheorem residuo_tamanho (n : ℕ) (f : CNF n) :\n    (residuo n f).length ≤ f.length ^ (2 ^ n) := by\n  induction n with\n  | zero => simp [residuo]\n  | succ n ih =>\n      calc\n        (residuo (n + 1) f).length = (residuo n (eliminate f)).length := rfl\n        _ ≤ (eliminate f).length ^ (2 ^ n) := ih _\n        _ ≤ (f.length ^ 2) ^ (2 ^ n) :=\n          Nat.pow_le_pow_left (eliminate_tamanho_quadratico f) _\n        _ = f.length ^ (2 ^ (n + 1)) := by\n          rw [← pow_mul, pow_succ, Nat.mul_comm]\n\nend IALD.LeitorDaFormula\n',
+129965      'TGLExt/ODAGDaEliminacao.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ODAGDaEliminacao.lean · 995.023 B, sha256 8c72939d167c2544 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ODAGDaEliminacao.lean
+129966      'TGLExt/AEliminacaoSemSimplificar.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AEliminacaoSemSimplificar.lean · 10.745 B, sha256 261f8351410a9b99 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AEliminacaoSemSimplificar.lean
+129967      'TGLExt/AsIgualdadesNaEliminacaoCanonica.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AsIgualdadesNaEliminacaoCanonica.lean · 25.263 B, sha256 b803343eb614de53 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaEliminacaoCanonica.lean
+129968      'TGLExt/AsIgualdadesNaTabelaDoDecisor.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AsIgualdadesNaTabelaDoDecisor.lean · 39.274 B, sha256 dd7f47f5479fe631 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AsIgualdadesNaTabelaDoDecisor.lean
+129969      'TGLExt/ACotaDosEstadosCanonicosNaoExiste.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ACotaDosEstadosCanonicosNaoExiste.lean · 7.029 B, sha256 54a15239467c3838 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACotaDosEstadosCanonicosNaoExiste.lean
+129970      'TGLExt/ACotaNosPrefixosNaoExiste.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ACotaNosPrefixosNaoExiste.lean · 8.598 B, sha256 3a4fb42e4c87bebe · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACotaNosPrefixosNaoExiste.lean
+129971      'TGLExt/AVarianteInternaNaOrdemNatural.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AVarianteInternaNaOrdemNatural.lean · 26.173 B, sha256 4562574db7139ebf · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AVarianteInternaNaOrdemNatural.lean
+129972      'TGLExt/AOrdemLidaDaFita.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AOrdemLidaDaFita.lean · 14.766 B, sha256 eeca38d4ba83e308 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AOrdemLidaDaFita.lean
+129973      'TGLExt/OsBlocosNaOrdemLida.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsBlocosNaOrdemLida.lean · 36.161 B, sha256 ff42d94dbdeef924 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsBlocosNaOrdemLida.lean
+129974      'TGLExt/TM2IgualdadeUnaria.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/TM2IgualdadeUnaria.lean · 9.620 B, sha256 16dcda72feeec33f · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeUnaria.lean
+129975      'TGLExt/TM2IgualdadeListas.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/TM2IgualdadeListas.lean · 7.782 B, sha256 c60be27fa0730749 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TM2IgualdadeListas.lean
+129976      'TGLExt/OInicioNoSeparador.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OInicioNoSeparador.lean · 2.560 B, sha256 9136e417b90004cd · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OInicioNoSeparador.lean
+129977      'TGLExt/OPomboBinario.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OPomboBinario.lean · 4.628 B, sha256 59c42d826c3d26b1 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OPomboBinario.lean
+129978      'TGLExt/OProdutorDasFlags.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OProdutorDasFlags.lean · 5.454 B, sha256 aa98954338afc30b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OProdutorDasFlags.lean
+129979      'TGLExt/ORecebedorNoSeparador.lean': 'import TGLExt.ClausulaNoSeparador\n\nset_option autoImplicit false\n\n/-!\n# O recebedor no separador: as duas faces em oito movimentos\n\nInstancia o receptor `packet_decides` no começo vazio do grafo.\nUma cláusula local cumprida é aceita e a cláusula vazia é rejeitada; ambas consomem oito\nmovimentos. A construção das tabelas locais que alimentam os pacotes NÃO é cobrada aqui.\n-/\n\nnamespace Codex.FreeSeparator\n\nopen TGLExt TGLExt.TraducaoTuring\nopen IALD.LeitorDaFormula Codex.BranchPresence Codex.IndependentFactors\n\n/-- Sem letras usadas nos dois lados, a condição de um separador livre é imediata. -/\ntheorem corte_vazio_no_comeco (s : Fin 1) :\n    oneFree ([] : CNF 1) ([] : CNF 1) [] s := by\n  intro i hp hq\n  simp [appears] at hp\n\n/-- O receptor aceita a cláusula local cumprida em oito movimentos. -/\ntheorem a_transicao_no_separador_aceita :\n    let r := traverse (false, .start)\n      (packets ([] : CNF 1) ([] : CNF 1) [⟨0, true⟩] [] 0)\n    r.1.1 = true ∧ r.2 = 8 := by\n  have hcompat : Compatible ((([] : CNF 1) ++ []) ++ [[⟨0, true⟩]]) [] := by\n    refine ⟨fun _ => true, ?_, by simp [Agrees]⟩\n    simp [passes, satisfeita, Literal.vale]\n  have h := packet_decides ([] : CNF 1) ([] : CNF 1) [⟨0, true⟩] [] 0\n    (corte_vazio_no_comeco 0)\n  exact ⟨h.1.2 hcompat, h.2⟩\n\n/-- O receptor rejeita a cláusula vazia em oito movimentos. -/\ntheorem a_transicao_no_separador_rejeita :\n    let r := traverse (false, .start)\n      (packets ([] : CNF 1) ([] : CNF 1) [] [] 0)\n    r.1.1 = false ∧ r.2 = 8 := by\n  have hnao : ¬ Compatible ((([] : CNF 1) ++ []) ++ [[]]) [] := by\n    rintro ⟨x, hx, _⟩\n    simp [passes, satisfeita] at hx\n  have h := packet_decides ([] : CNF 1) ([] : CNF 1) [] [] 0\n    (corte_vazio_no_comeco 0)\n  have hb : (traverse (false, .start)\n      (packets ([] : CNF 1) ([] : CNF 1) [] [] 0)).1.1 = false := by\n    apply Bool.eq_false_iff.mpr\n    intro ht\n    exact hnao (h.1.1 ht)\n  exact ⟨hb, h.2⟩\n\nend Codex.FreeSeparator\n',
+129980      'TGLExt/OCustoExistencialPorLetra.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCustoExistencialPorLetra.lean · 7.087 B, sha256 c9944de47c0211ce · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCustoExistencialPorLetra.lean
+129981      'TGLExt/OsMomentosDaAcaoEspectral.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsMomentosDaAcaoEspectral.lean · 11.777 B, sha256 96a0956f608e28db · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsMomentosDaAcaoEspectral.lean
+129982      'TGLExt/OsBlocosDeLarguraLogaritmica.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsBlocosDeLarguraLogaritmica.lean · 3.631 B, sha256 f622fad7c9cf8563 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsBlocosDeLarguraLogaritmica.lean
+129983      'TGLExt/OAtratorSemEsconderijo.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OAtratorSemEsconderijo.lean · 32.443 B, sha256 1f3b60de137b7056 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OAtratorSemEsconderijo.lean
+129984      'TGLExt/OChaoDeHilbert.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OChaoDeHilbert.lean · 13.067 B, sha256 880f2a187b34f283 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OChaoDeHilbert.lean
+129985      'TGLExt/ATorcaoNaLuz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ATorcaoNaLuz.lean · 9.232 B, sha256 7f26ae04e2c8e718 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ATorcaoNaLuz.lean
+129986      'TGLExt/AFaseLocalEALuz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AFaseLocalEALuz.lean · 5.298 B, sha256 de9f4cca903d74ca · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFaseLocalEALuz.lean
+129987      'TGLExt/ABirefringenciaDoVacuo.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ABirefringenciaDoVacuo.lean · 16.927 B, sha256 6761cbb0d4d8f42e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ABirefringenciaDoVacuo.lean
+129988      'TGLExt/ARelatividadeGeralNoLimite.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ARelatividadeGeralNoLimite.lean · 10.907 B, sha256 a28390c8cd2dbea0 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ARelatividadeGeralNoLimite.lean
+129989      'TGLExt/ALuzEOZeroModular.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALuzEOZeroModular.lean · 85.628 B, sha256 eaafa5e218cc8ba8 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALuzEOZeroModular.lean
+129990      'TGLExt/AMaquinaDeMiguel.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AMaquinaDeMiguel.lean · 18.337 B, sha256 21873cc482b42727 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AMaquinaDeMiguel.lean
+129991      'TGLExt/AOrdemDosOperadores.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AOrdemDosOperadores.lean · 14.235 B, sha256 41391b65fe1f321f · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AOrdemDosOperadores.lean
+129992      'TGLExt/ABettiDoToro.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ABettiDoToro.lean · 15.340 B, sha256 32b820b01526780d · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ABettiDoToro.lean
+129993      'TGLExt/OTipoIIIDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OTipoIIIDeCuntz.lean · 15.129 B, sha256 67521cc5ac62e3f8 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OTipoIIIDeCuntz.lean
+129994      'TGLExt/OEstadoKMSDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OEstadoKMSDeCuntz.lean · 23.495 B, sha256 22e73d8004620a0c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OEstadoKMSDeCuntz.lean
+129995      'TGLExt/OSemicirculoDeWigner.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OSemicirculoDeWigner.lean · 19.218 B, sha256 d058f8f0a960854c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OSemicirculoDeWigner.lean
+129996      'TGLExt/OFechoDeVonNeumann.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OFechoDeVonNeumann.lean · 20.562 B, sha256 dc1dffa61957987f · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OFechoDeVonNeumann.lean
+129997      'TGLExt/OGNSDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OGNSDeCuntz.lean · 25.353 B, sha256 3105d205883b3e84 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OGNSDeCuntz.lean
+129998      'TGLExt/OFatorDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OFatorDeCuntz.lean · 26.173 B, sha256 8f9b30aa675ba72c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OFatorDeCuntz.lean
+129999      'TGLExt/AConvergenciaAoUmAbsoluto.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AConvergenciaAoUmAbsoluto.lean · 21.415 B, sha256 2ba8323c29dee253 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConvergenciaAoUmAbsoluto.lean
+130000      'TGLExt/OCodigoBinarioEAPentada.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCodigoBinarioEAPentada.lean · 24.024 B, sha256 28824d279933c53b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCodigoBinarioEAPentada.lean
+130001      'TGLExt/OGradienteDaLeitura.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OGradienteDaLeitura.lean · 23.258 B, sha256 423f333f2847a295 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OGradienteDaLeitura.lean
+130002      'TGLExt/AFitaEARessonancia.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AFitaEARessonancia.lean · 36.343 B, sha256 85b60cae0f0cf296 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFitaEARessonancia.lean
+130003      'TGLExt/IteracaoComEstado.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/IteracaoComEstado.lean · 3.572 B, sha256 53df9e8bc1a2b8f6 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/IteracaoComEstado.lean
+130004      'TGLExt/PomboBinarioNaFita.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/PomboBinarioNaFita.lean · 514.878 B, sha256 c1032c4f078ed370 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PomboBinarioNaFita.lean
+130005      'TGLExt/Fronteira418/ChainMortesSRelogio.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/ChainMortesSRelogio.lean · 10.610 B, sha256 5cfa7809a6f2235c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSRelogio.lean
+130006      'TGLExt/Fronteira418/ChainMortesSTamanho.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/ChainMortesSTamanho.lean · 3.967 B, sha256 b9b8574afc0571ef · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSTamanho.lean
+130007      'TGLExt/Fronteira418/ChainMortesSNaoPolinomial.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/ChainMortesSNaoPolinomial.lean · 14.782 B, sha256 425bf40f48a91981 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaoPolinomial.lean
+130008      'TGLExt/Fronteira418/RRetornoIntegral.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/Fronteira418/RRetornoIntegral.lean · 2.211 B, sha256 80c772329d9a9110 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RRetornoIntegral.lean
+130009      'TGLExt/Fronteira418/ReconhecedorPostoUm.lean': 'import TGLExt.AFronteiraNaLinguaClassica\nimport TGLExt.ADerivadaNoZeroELocal\nimport TGLExt.PonteCookLevin\nimport TGLExt.ATetelestaiNaTM2\n\nset_option autoImplicit false\n\n/-!\n# O contrato do reconhecedor sob a promessa de posto até um\n\nA promessa usa a contagem de Nomes de `paraCNF`; o contrato computacional usa a mesma codificação de\n`AFronteira`. Provado: `AFronteira → ∃ R, ReconhecedorPostoUmNaFita R ∧ ReconhecePostoUm R`, com\n`R = decideSAT` [REAL].\n-/\n\nnamespace Fronteira418\n\nopen TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica\nopen TGLExt.PonteCookLevin TGLExt.ADerivadaNoZeroELocal\n\n/-- A correção semântica de um reconhecedor sob a promessa de no máximo um Nome. -/\ndef ReconhecePostoUm (R : FormulaCrua → Bool) : Prop :=\n  ∀ f, nomes (paraCNF f) ≤ 1 → (R f = true ↔ SATcru f)\n\n/-- `R` é computada por uma TM2 em tempo polinomial na codificação de `AFronteira`, em toda fórmula, sem a\npromessa `nomes (paraCNF f) ≤ 1`. -/\ndef ReconhecedorPostoUmNaFita (R : FormulaCrua → Bool) : Prop :=\n  Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida R)\n\n/-- A fronteira fornece o reconhecedor, inclusive sem usar a promessa. -/\ntheorem a_fronteira_da_o_reconhecedor_posto_um (h : AFronteira) :\n    ∃ R, ReconhecedorPostoUmNaFita R ∧ ReconhecePostoUm R := by\n  classical\n  refine ⟨decideSAT, h, ?_⟩\n  intro f _\n  rw [decideSAT, decide_eq_true_eq, TGLExt.ATetelestaiNaTM2.satisfazivel_iff_satcru]\n\nend Fronteira418\n',
+130010      'TGLExt/OAtalhoDoPomboNaoMoveAFronteira.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OAtalhoDoPomboNaoMoveAFronteira.lean · 12.896 B, sha256 06f3f7875ae09220 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OAtalhoDoPomboNaoMoveAFronteira.lean
+130011      'TGLExt/OSistemaDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OSistemaDeBostConnes.lean · 14.121 B, sha256 7d7cc00d4e28477f · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OSistemaDeBostConnes.lean
+130012      'TGLExt/OPositividadeDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OPositividadeDeBostConnes.lean · 26.654 B, sha256 6d9f2c6c762e75b5 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OPositividadeDeBostConnes.lean
+130013      'TGLExt/AClassificacaoKMSDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AClassificacaoKMSDeBostConnes.lean · 15.636 B, sha256 a55f1d1491b0a22d · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AClassificacaoKMSDeBostConnes.lean
+130014      'TGLExt/OVacuoSeparadorDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OVacuoSeparadorDeCuntz.lean · 9.091 B, sha256 2e887f91ddaa02b9 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OVacuoSeparadorDeCuntz.lean
+130015      'TGLExt/OCalculoDoCalibre.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCalculoDoCalibre.lean · 16.828 B, sha256 d22482d10eec12af · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCalculoDoCalibre.lean
+130016      'TGLExt/OConjugacaoModularDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OConjugacaoModularDeCuntz.lean · 16.115 B, sha256 1dc6283a4e6d1272 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OConjugacaoModularDeCuntz.lean
+130017      'TGLExt/OTomitaDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OTomitaDeCuntz.lean · 33.479 B, sha256 8933670a5deadf77 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OTomitaDeCuntz.lean
+130018      'TGLExt/OCentralizadorDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCentralizadorDeCuntz.lean · 29.478 B, sha256 cb71eef575aa36ee · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCentralizadorDeCuntz.lean
+130019      'TGLExt/AJanelaNaOrdemLida.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AJanelaNaOrdemLida.lean · 45.305 B, sha256 71069e6c65598df5 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AJanelaNaOrdemLida.lean
+130020      'TGLExt/OEspelhoEAFronteira.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OEspelhoEAFronteira.lean · 39.542 B, sha256 fc7094a38e706fc3 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OEspelhoEAFronteira.lean
+130021      'TGLExt/OCustoDaJanela.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCustoDaJanela.lean · 48.190 B, sha256 685f6c4ba9621d0e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCustoDaJanela.lean
+130022      'TGLExt/AEscolhaDaOrdemNaoMoveAFronteira.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AEscolhaDaOrdemNaoMoveAFronteira.lean · 11.746 B, sha256 5f50ca62f0e5d8f4 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AEscolhaDaOrdemNaoMoveAFronteira.lean
+130023      'TGLExt/OsPasseiosDeWigner.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsPasseiosDeWigner.lean · 47.735 B, sha256 b949547a0ca570c3 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsPasseiosDeWigner.lean
+130024      'TGLExt/AMatrizDeSinais.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AMatrizDeSinais.lean · 20.894 B, sha256 f3ced7b21a07427a · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AMatrizDeSinais.lean
+130025      'TGLExt/ALeiDeWignerEmProbabilidade.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALeiDeWignerEmProbabilidade.lean · 18.610 B, sha256 5dd14c762b4bfe86 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALeiDeWignerEmProbabilidade.lean
+130026      'TGLExt/ARealimentacaoDaRodada.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ARealimentacaoDaRodada.lean · 23.515 B, sha256 758b2111eb78fb8e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ARealimentacaoDaRodada.lean
+130027      'TGLExt/OTomitaDeCadaEstado.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OTomitaDeCadaEstado.lean · 28.075 B, sha256 ec7db2d4304af850 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OTomitaDeCadaEstado.lean
+130028      'TGLExt/OInvarianteDeConnesDeCuntz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OInvarianteDeConnesDeCuntz.lean · 26.986 B, sha256 ed85a74b87c02358 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OInvarianteDeConnesDeCuntz.lean
+130029      'TGLExt/OsCaracteresDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsCaracteresDeBostConnes.lean · 22.310 B, sha256 1aa98694abe7875f · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsCaracteresDeBostConnes.lean
+130030      'TGLExt/AQuebraDeSimetriaDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AQuebraDeSimetriaDeBostConnes.lean · 37.718 B, sha256 2a16db2d6929925b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AQuebraDeSimetriaDeBostConnes.lean
+130031      'TGLExt/AParedeAbaixoDeUmDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AParedeAbaixoDeUmDeBostConnes.lean · 18.755 B, sha256 ebbc7191ca9ac88b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AParedeAbaixoDeUmDeBostConnes.lean
+130032      'TGLExt/OPrecoPorTermoDaLuz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OPrecoPorTermoDaLuz.lean · 28.134 B, sha256 1ace6f9f59968b43 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OPrecoPorTermoDaLuz.lean
+130033      'TGLExt/ACunhaErgodicaDaLuz.lean': 'import TGLExt.OPrecoPorTermoDaLuz\nimport TGLExt.F1Fecho394.CanonicalFockModularCoreInputR1\n\n/-!\n# A cunha ergódica da luz física\n\nSobre `OPrecoPorTermoDaLuz` (`CunhaErgodica`, `aCunhaDoFock`) e `F1Fecho394.CanonicalFockModularCoreInputR1`\n(`physicalFockCertificate`, o certificado de Fock da rede física da luz). Para todo relógio `N`,\n`lightH2 physicalFockCertificate N` habita o contrato H2 do par da luz física\n`(lightNet physicalFockCertificate, lightRealization physicalFockCertificate)`; daí `aCunhaDoFock` dá um habitante de\n`CunhaErgodica`: álgebra da cunha não abeliana, vácuo cíclico e separador, KMS a β = 1, fluxo sem autovetor fora do\nvácuo e sem operador próprio não escalar.\n-/\n\nnamespace TGLExt.ACunhaErgodicaDaLuz\n\nopen TGLExt.OPrecoPorTermoDaLuz TGLExt.ImportedSQ TGLExt.ContratoQGv31\nopen F1Fecho.CanonicalFockModularCoreInputR1 (physicalFockCertificate)\n\n/-- Para todo relógio `N`, o contrato H2 do par da luz física tem habitante: `lightH2 physicalFockCertificate N`. -/\ntheorem o_h2_da_luz_fisica_tem_habitante (N : KillingNormalization) :\n    Nonempty (ContratoH2 (lightNet physicalFockCertificate) (lightRealization physicalFockCertificate) N) :=\n  ⟨lightH2 physicalFockCertificate N⟩\n\n/-- A cunha ergódica da luz física: `aCunhaDoFock physicalFockCertificate`. -/\nnoncomputable def aCunhaDaLuz : CunhaErgodica :=\n  aCunhaDoFock physicalFockCertificate\n\n/-- `CunhaErgodica` tem habitante: a cunha da luz física. -/\ntheorem a_cunha_ergodica_tem_habitante : Nonempty CunhaErgodica :=\n  ⟨aCunhaDaLuz⟩\n\nend TGLExt.ACunhaErgodicaDaLuz\n',
+130034      'TGLExt/OCoeficienteNoUniversoDeEinstein.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCoeficienteNoUniversoDeEinstein.lean · 38.021 B, sha256 9a6ab85be4537b7a · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCoeficienteNoUniversoDeEinstein.lean
+130035      'TGLExt/OCorteEAPerdaControlada.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCorteEAPerdaControlada.lean · 21.137 B, sha256 797678b1508c3ffb · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCorteEAPerdaControlada.lean
+130036      'TGLExt/OMeioDaContencao.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OMeioDaContencao.lean · 24.628 B, sha256 ad64cb66e4701ac2 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OMeioDaContencao.lean
+130037      'TGLExt/OChaoEOConfinamento.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OChaoEOConfinamento.lean · 15.330 B, sha256 6f713562b218d1d3 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OChaoEOConfinamento.lean
+130038      'TGLExt/ALuzEAContencaoTotal.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALuzEAContencaoTotal.lean · 18.185 B, sha256 045747a6697ef861 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALuzEAContencaoTotal.lean
+130039      'TGLExt/OClausiusLocalEALeiNoPonto.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OClausiusLocalEALeiNoPonto.lean · 31.533 B, sha256 2b7a99f558b5f75c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OClausiusLocalEALeiNoPonto.lean
+130040      'TGLExt/ARedeDeCunhasTangentes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ARedeDeCunhasTangentes.lean · 17.228 B, sha256 a78ac5344351cb80 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ARedeDeCunhasTangentes.lean
+130041      'TGLExt/AFronteiraEODominio.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AFronteiraEODominio.lean · 25.135 B, sha256 e27fd63a9a6945e8 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEODominio.lean
+130042      'TGLExt/OGrupoModularPeloResolvente.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OGrupoModularPeloResolvente.lean · 26.068 B, sha256 2bc15b335f4e838e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OGrupoModularPeloResolvente.lean
+130043      'TGLExt/ACotaDoCocicloNoResolvente.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ACotaDoCocicloNoResolvente.lean · 10.634 B, sha256 ccdb5f1f9799c81b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACotaDoCocicloNoResolvente.lean
+130044      'TGLExt/OLacoDoPomboDadoOPasso.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OLacoDoPomboDadoOPasso.lean · 95.795 B, sha256 e4ff28469ffcb98e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OLacoDoPomboDadoOPasso.lean
+130045      'TGLExt/CaudaDaFormula.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/CaudaDaFormula.lean · 14.896 B, sha256 d1422d3a31a83e2c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/CaudaDaFormula.lean
+130046      'TGLExt/ContadorProposto.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ContadorProposto.lean · 13.467 B, sha256 c0ff8eb8d3f39b89 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ContadorProposto.lean
+130047      'TGLExt/OReconhecedorDoPomboNaFita.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OReconhecedorDoPomboNaFita.lean · 3.988 B, sha256 263f8a9b7146ede0 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OReconhecedorDoPomboNaFita.lean
+130048      'TGLExt/TabelaDoVeredito.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/TabelaDoVeredito.lean · 7.787 B, sha256 5c2c65bc9ab504ae · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TabelaDoVeredito.lean
+130049      'TGLExt/SubtracaoUnaria.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/SubtracaoUnaria.lean · 15.527 B, sha256 636be4d63299dbbf · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/SubtracaoUnaria.lean
+130050      'TGLExt/SinalSemOrcamento.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/SinalSemOrcamento.lean · 5.679 B, sha256 058778b2244cd984 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/SinalSemOrcamento.lean
+130051      'TGLExt/OrcamentoDescontado.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OrcamentoDescontado.lean · 4.094 B, sha256 210bc460d8bbe4fb · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OrcamentoDescontado.lean
+130052      'TGLExt/SinalFimPombos.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/SinalFimPombos.lean · 5.356 B, sha256 18103c4fcc9f6896 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/SinalFimPombos.lean
+130053      'TGLExt/ContadoresSeguintes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ContadoresSeguintes.lean · 24.199 B, sha256 90eb15bd77692acf · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ContadoresSeguintes.lean
+130054      'TGLExt/SeletorDaEscolha.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/SeletorDaEscolha.lean · 31.628 B, sha256 0df3958b9d320f20 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/SeletorDaEscolha.lean
+130055      'TGLExt/FechoDoPombo.lean': 'import TGLExt.TabelaDoVeredito\nimport TGLExt.SinalFimPombos\nimport TGLExt.SinalSemOrcamento\nimport TGLExt.OrcamentoDescontado\nimport TGLExt.ContadoresSeguintes\nimport TGLExt.CaudaDaFormula\nimport TGLExt.SeletorDaEscolha\nimport TGLExt.ContadorProposto\n\nset_option autoImplicit false\n\n/-!\n# O reconhecedor do pombo binário pelas oito máquinas\n\nA máquina aceita exatamente as fórmulas literalmente iguais a `pomboCruo k` para\nalgum `k`; não é um decisor SAT geral nem um termo de `AFronteira`.\n-/\n\nnamespace TGLExt.FechoDoPombo\n\nopen TGLExt.PonteCookLevin TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica\nopen TGLExt.PomboBinarioNaFita TGLExt.OLacoDoPomboDadoOPasso\n\n/-- Reconhecedor TM2 polinomial da família canônica, sem hipóteses. -/\ntheorem reconhecedorDoPombo_existe :\n    Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida aceitaNoLaco) :=\n  o_reconhecedor_do_pombo_dadas_oito_maquinas\n    TGLExt.SinalFimPombos.sinalFimPombos_computaEmTempoPolinomial\n    TGLExt.SinalSemOrcamento.sinalSemOrcamento_computaEmTempoPolinomial\n    TGLExt.TabelaDoVeredito.tabelaNaFita_computaEmTempoPolinomial\n    TGLExt.OrcamentoDescontado.orcamentoDescontado_computaEmTempoPolinomial\n    TGLExt.ContadoresSeguintes.contadoresSeguintes_computaEmTempoPolinomial\n    TGLExt.CaudaDaFormula.caudaDaFormula_computaEmTempoPolinomial\n    TGLExt.SeletorDaEscolha.escolhe_computaEmTempoPolinomial\n    TGLExt.ContadorProposto.contadorProposto_computaEmTempoPolinomial\n\nend TGLExt.FechoDoPombo\n',
+130056      'TGLExt/ACosturaDaEquacaoMestra.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ACosturaDaEquacaoMestra.lean · 26.392 B, sha256 a58f347c5663f5b3 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACosturaDaEquacaoMestra.lean
+130057      'TGLExt/ABaseDaConvergencia.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ABaseDaConvergencia.lean · 10.967 B, sha256 46a319aae7c43e5c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ABaseDaConvergencia.lean
+130058      'TGLExt/OTracoDaSolucao.lean': 'import TGLExt.ABaseDaConvergencia\n\nset_option autoImplicit false\n\nnamespace TGLExt.OTracoDaSolucao\n\nopen Matrix Filter Topology\nopen TGLExt.OAtratorSemEsconderijo TGLExt.ABaseDaConvergencia\n\n/-- O traço de uma solução da equação mestra é constante em `[0, ∞)`. -/\ntheorem o_traco_de_uma_solucao_nao_se_move {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}\n    (H : Matrix ι ι ℂ) (L : Fin m → Matrix ι ι ℂ) (σ : ℝ → Matrix ι ι ℂ)\n    (hσ : Solucao H L σ) (t : ℝ) (ht : 0 ≤ t) : trace (σ t) = trace (σ 0) := by\n  have htr : ∀ X : Matrix ι ι ℂ, trace (lind H L X) = 0 := by\n    intro X\n    have h := o_dual_e_o_transposto_pelo_traco H L 1 X\n    rw [lind_um_dual_da_identidade, Matrix.zero_mul, Matrix.trace_zero, Matrix.one_mul] at h\n    exact h\n  have h := TGLExt.AConvergenciaAoUmAbsoluto.a_equacao_escalar 0\n    (fun r => trace (σ r)) (fun s hs => by\n      have hd := HasDerivAt.fun_sum (u := Finset.univ) (fun p _ => hσ s hs p p)\n      change HasDerivAt (fun r => trace (σ r)) (trace (lind H L (σ s))) s at hd\n      rw [htr] at hd\n      simpa using hd) t ht\n  simpa using h\n\nend TGLExt.OTracoDaSolucao\n',
+130059      'TGLExt/AEnergiaDoGerador.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AEnergiaDoGerador.lean · 2.864 B, sha256 87df37431c6c70e9 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AEnergiaDoGerador.lean
+130060      'TGLExt/ADerivadaDaNorma.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ADerivadaDaNorma.lean · 2.323 B, sha256 d3c0df8eb6e63249 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ADerivadaDaNorma.lean
+130061      'TGLExt/ANormaTemLimite.lean': "import TGLExt.ADerivadaDaNorma\n\nset_option autoImplicit false\n\nnamespace TGLExt.ANormaTemLimite\n\nopen Matrix Filter Topology\nopen TGLExt.OAtratorSemEsconderijo TGLExt.ABaseDaConvergencia\n\n/-- Para `H` e saltos autoadjuntos: a `normaHS` de uma solução é antítona em `[0, ∞)` e tem\n    limite em `+∞`. -/\ntheorem a_norma_nao_cresce_e_tem_limite {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}\n    (H : Matrix ι ι ℂ) (hH : Hᴴ = H) (L : Fin m → Matrix ι ι ℂ)\n    (hL : ∀ k, (L k)ᴴ = L k) (σ : ℝ → Matrix ι ι ℂ) (hσ : Solucao H L σ) :\n    (∀ s t, 0 ≤ s → s ≤ t → normaHS (σ t) ≤ normaHS (σ s)) ∧\n      ∃ l : ℝ, Tendsto (fun t => normaHS (σ t)) atTop (𝓝 l) := by\n  have hd : ∀ s, 0 ≤ s → HasDerivAt (fun r => normaHS (σ r))\n      (-∑ k, normaHS (L k * σ s - σ s * L k)) s := fun s hs =>\n    TGLExt.ADerivadaDaNorma.a_derivada_da_norma_na_solucao H hH L hL σ hσ s hs\n  have hanti : AntitoneOn (fun r => normaHS (σ r)) (Set.Ici 0) := by\n    refine antitoneOn_of_deriv_nonpos (convex_Ici 0)\n      (fun s hs => (hd s hs).continuousAt.continuousWithinAt) ?_ ?_\n    · intro s hs\n      rw [interior_Ici] at hs\n      exact (hd s (le_of_lt hs)).differentiableAt.differentiableWithinAt\n    · intro s hs\n      rw [interior_Ici] at hs\n      rw [(hd s (le_of_lt hs)).deriv]\n      exact neg_nonpos.mpr (Finset.sum_nonneg (fun k _ => normaHS_nonneg _))\n  have hmono : ∀ s t, 0 ≤ s → s ≤ t → normaHS (σ t) ≤ normaHS (σ s) := by\n    intro s t hs hst\n    exact hanti (Set.mem_Ici.mpr hs) (Set.mem_Ici.mpr (hs.trans hst)) hst\n  let F : ℝ → ℝ := fun t => normaHS (σ (max t 0))\n  have hFanti : Antitone F := by\n    intro a b hab\n    exact hmono (max a 0) (max b 0) (le_max_right _ _) (max_le_max hab le_rfl)\n  have hFbdd : BddBelow (Set.range F) := by\n    refine ⟨0, ?_⟩\n    rintro _ ⟨t, rfl⟩\n    exact normaHS_nonneg _\n  refine ⟨hmono, ⨅ t, F t, (tendsto_atTop_ciInf hFanti hFbdd).congr' ?_⟩\n  filter_upwards [eventually_ge_atTop (0 : ℝ)] with t ht\n  simp [F, max_eq_left ht]\n\nend TGLExt.ANormaTemLimite\n",
+130062      'TGLExt/OAutovetorDoComutador.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OAutovetorDoComutador.lean · 4.621 B, sha256 2d5c6ac264322f85 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OAutovetorDoComutador.lean
+130063      'TGLExt/OsComutadoresIterados.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsComutadoresIterados.lean · 4.362 B, sha256 e1c870b8cd45a102 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsComutadoresIterados.lean
+130064      'TGLExt/ANormaConstante.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ANormaConstante.lean · 5.090 B, sha256 542de370d32aac83 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ANormaConstante.lean
+130065      'TGLExt/OLimiteInvariante.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OLimiteInvariante.lean · 4.704 B, sha256 34e0d45d2b438448 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OLimiteInvariante.lean
+130066      'TGLExt/OTracoNuloTendeAZero.lean': 'import TGLExt.ANormaTemLimite\nimport TGLExt.ANormaConstante\nimport TGLExt.OLimiteInvariante\n\nset_option autoImplicit false\n\nnamespace TGLExt.OTracoNuloTendeAZero\n\nopen Matrix Filter Topology\nopen TGLExt.OAtratorSemEsconderijo TGLExt.ABaseDaConvergencia\n\n/-- Para `H` e saltos autoadjuntos, sem esconderijo: uma solução de traço inicial nulo tende a\n    zero, entrada a entrada. -/\ntheorem o_traco_nulo_tende_a_zero {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}\n    (H : Matrix ι ι ℂ) (hH : Hᴴ = H) (L : Fin m → Matrix ι ι ℂ)\n    (hL : ∀ k, (L k)ᴴ = L k) (hS : SemEsconderijo H L) (σ : ℝ → Matrix ι ι ℂ)\n    (hσ : Solucao H L σ) (h0 : trace (σ 0) = 0) (p q : ι) :\n    Tendsto (fun t => σ t p q) atTop (𝓝 0) := by\n  obtain ⟨_, l, hl⟩ := TGLExt.ANormaTemLimite.a_norma_nao_cresce_e_tem_limite\n    H hH L hL σ hσ\n  obtain ⟨z, hz, hztr, hznorm⟩ :=\n    TGLExt.OLimiteInvariante.o_limite_da_norma_tem_solucao_invariante\n      H hH L hL σ hσ l hl\n  have hz0 : z 0 = 0 := TGLExt.ANormaConstante.a_norma_constante_obriga_zero\n    H hH L hL hS z hz (hztr.trans h0)\n      (fun t ht => (hznorm t ht).trans (hznorm 0 le_rfl).symm)\n  have hn : normaHS (z 0) = 0 := (normaHS_eq_zero _).mpr hz0\n  have hl0 : l = 0 := (hn.symm.trans (hznorm 0 le_rfl)).symm\n  rw [hl0] at hl\n  have hsq : Tendsto (fun t => Complex.normSq (σ t p q)) atTop (𝓝 0) :=\n    squeeze_zero (fun t => Complex.normSq_nonneg _)\n      (fun t => a_entrada_e_menor_que_a_norma (σ t) p q) hl\n  have hnorm := hsq.sqrt\n  simp only [Complex.normSq_eq_norm_sq, Real.sqrt_sq_eq_abs, abs_norm, Real.sqrt_zero] at hnorm\n  exact tendsto_zero_iff_norm_tendsto_zero.mpr hnorm\n\nend TGLExt.OTracoNuloTendeAZero\n',
+130067      'TGLExt/AConvergenciaSemEsconderijo.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AConvergenciaSemEsconderijo.lean · 2.459 B, sha256 907790371f301798 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConvergenciaSemEsconderijo.lean
+130068      'TGLExt/PonteDaContradicao.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/PonteDaContradicao.lean · 6.497 B, sha256 404654290f67960e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PonteDaContradicao.lean
+130069      'TGLExt/OAtalhoNaFita.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OAtalhoNaFita.lean · 20.883 B, sha256 d91be2e902f465d4 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OAtalhoNaFita.lean
+130070      'TGLExt/AErgodicidadeDeBostConnes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AErgodicidadeDeBostConnes.lean · 46.599 B, sha256 c1a2c6c72e0dc4c6 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AErgodicidadeDeBostConnes.lean
+130071      'TGLExt/ALuzEOBalancoDosCortes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALuzEOBalancoDosCortes.lean · 18.860 B, sha256 39eeb5c7f18070d9 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALuzEOBalancoDosCortes.lean
+130072      'TGLExt/OCocicloNoCentralizador.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCocicloNoCentralizador.lean · 34.071 B, sha256 092f91df3f43e32c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCocicloNoCentralizador.lean
+130073      'TGLExt/ACosmologiaEOProblemaDeCauchy.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ACosmologiaEOProblemaDeCauchy.lean · 36.032 B, sha256 83c5d8ea54bd5aff · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ACosmologiaEOProblemaDeCauchy.lean
+130074      'TGLExt/OFluxoDaCunhaErgodicaNaoEPeriodico.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OFluxoDaCunhaErgodicaNaoEPeriodico.lean · 15.953 B, sha256 2e2f4cb3ecdc3c35 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OFluxoDaCunhaErgodicaNaoEPeriodico.lean
+130075      'TGLExt/OFluxoDaCunhaDaLuzNaoEPeriodico.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OFluxoDaCunhaDaLuzNaoEPeriodico.lean · 2.656 B, sha256 addb2db8aa4ced69 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OFluxoDaCunhaDaLuzNaoEPeriodico.lean
+130076      'TGLExt/ANormaPesadaDoEstadoFiel.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ANormaPesadaDoEstadoFiel.lean · 17.013 B, sha256 d59cb085b940862c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ANormaPesadaDoEstadoFiel.lean
+130077      'TGLExt/OConvergenciaDeFrigerio.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OConvergenciaDeFrigerio.lean · 29.303 B, sha256 273aa0685d9088d7 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OConvergenciaDeFrigerio.lean
+130078      'TGLExt/ATaxaDaConvergencia.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ATaxaDaConvergencia.lean · 26.442 B, sha256 75d2643099f8d115 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ATaxaDaConvergencia.lean
+130079      'TGLExt/OsSaltosNaoAutoadjuntos.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OsSaltosNaoAutoadjuntos.lean · 20.050 B, sha256 33d28c01ef5fa802 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OsSaltosNaoAutoadjuntos.lean
+130080      'TGLExt/OCentroEmDimensaoInfinita.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCentroEmDimensaoInfinita.lean · 15.354 B, sha256 a697046183d162f9 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCentroEmDimensaoInfinita.lean
+130081      'TGLExt/ALuzEASimetriaCPT.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALuzEASimetriaCPT.lean · 66.439 B, sha256 d2806b7185f3418b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALuzEASimetriaCPT.lean
+130082      'TGLExt/OColapsoNaCunhaDaLuz.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OColapsoNaCunhaDaLuz.lean · 23.388 B, sha256 dbeb76d2e3de0d77 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OColapsoNaCunhaDaLuz.lean
+130083      'TGLExt/APrevisaoDoEcoComSigma.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/APrevisaoDoEcoComSigma.lean · 22.628 B, sha256 45706df0ee75cc4d · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/APrevisaoDoEcoComSigma.lean
+130084      'TGLExt/AEntropiaRelativa.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AEntropiaRelativa.lean · 37.582 B, sha256 9a929dede82b6b18 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AEntropiaRelativa.lean
+130085      'TGLExt/APositividadeDoLindblad.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/APositividadeDoLindblad.lean · 17.102 B, sha256 281bb922322ab56d · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/APositividadeDoLindblad.lean
+130086      'TGLExt/OLyapunovDeSpohn.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OLyapunovDeSpohn.lean · 24.200 B, sha256 ae2bff4d7bf1766e · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OLyapunovDeSpohn.lean
+130087      'TGLExt/ALeiDasRaizes.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALeiDasRaizes.lean · 24.823 B, sha256 47b3ae570f006db0 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALeiDasRaizes.lean
+130088      'TGLExt/ASuavizacaoPeloPiso.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ASuavizacaoPeloPiso.lean · 15.910 B, sha256 3e55064b65df150c · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ASuavizacaoPeloPiso.lean
+130089      'TGLExt/ARaizQuartaLisa.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ARaizQuartaLisa.lean · 21.929 B, sha256 0249abd0f8edd710 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ARaizQuartaLisa.lean
+130090      'TGLExt/ALagrangianaLisaEmH4.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALagrangianaLisaEmH4.lean · 19.833 B, sha256 63bb80aea1ddf087 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALagrangianaLisaEmH4.lean
+130091      'TGLExt/OCocicloDeConnesEmOrdens.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/OCocicloDeConnesEmOrdens.lean · 31.990 B, sha256 331b941714069773 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/OCocicloDeConnesEmOrdens.lean
+130092      'TGLExt/ATetradaEAConexaoDeSpin.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ATetradaEAConexaoDeSpin.lean · 20.681 B, sha256 4351627266d86e1b · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ATetradaEAConexaoDeSpin.lean
+130093      'TGLExt/ATorcaoEACurvaturaPeloCociclo.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ATorcaoEACurvaturaPeloCociclo.lean · 22.325 B, sha256 ba5532925eae4122 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ATorcaoEACurvaturaPeloCociclo.lean
+130094      'TGLExt/ALeiDeCampoPelasDuasOrdens.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/ALeiDeCampoPelasDuasOrdens.lean · 13.097 B, sha256 9de327d8564f75a5 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ALeiDeCampoPelasDuasOrdens.lean
+130095      'TGLExt/AsDuasOrdensNoTempoModular.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AsDuasOrdensNoTempoModular.lean · 27.088 B, sha256 394cab1b75f8a811 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AsDuasOrdensNoTempoModular.lean
+130096      'TGLExt/AParedeDoTransporte.lean': ...,  # [EMBUTIDO] fonte Lean 4 TGLExt/AParedeDoTransporte.lean · 18.125 B, sha256 740d9557719e4ddc · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AParedeDoTransporte.lean
 ````

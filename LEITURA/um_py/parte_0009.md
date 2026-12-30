@@ -1,8 +1,8 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 9 de 484 · reading edition, part 9 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 9 de 542 · reading edition, part 9 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 8.562 a 9.992 do um.py; bytes [579729, 725882) da fonte (o original exato desta faixa: `curl -L -r 579729-725881 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 8.562 a 9.992 do um.py; bytes [579831, 733041) da fonte (o original exato desta faixa: `curl -L -r 579831-733040 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: `_EMBEDDED_KERNEL_FILES` (l. 8.719)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0008.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0010.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0009.html
@@ -429,7 +429,7 @@
   8979  import TGL.Main
   8980  ''',
   8981      "TGLExt.lean":
-  8982  ...,  # [EMBUTIDO] fonte Lean 4 · 74.326 B, sha256 6611be7c22323da0 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt.lean
+  8982  ...,  # [EMBUTIDO] fonte Lean 4 · 81.193 B, sha256 7fb04379d3a16447 · legível em: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt.lean
   8983      # ===== v339: ENTREGAS 063..066 (21 modulos) DA BANCADA CHATGPT (09/09/2026, noite) — 21 pedras =====
   8984      # 063: resposta Gibbs antes da fonte (protocolo misto; entropia = energia de referencia na ordem quadratica; fonte
   8985      # calculada da resposta; LIMITE LOCAL DE INTERACOES EXTENSIVAS); 065: estabilidade/resolucao finita do caracter,

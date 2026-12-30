@@ -1,8 +1,8 @@
 # The Boundary — Theory of Luminodynamic Gravitation (TGL)
 
-<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 daba52a5f8ce7e5e · pino PINO_README.json · não editar à mão -->
+<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 ab00e0008f2b408e · pino PINO_README.json · não editar à mão -->
 
-> **PRIMORDIAL · seal v420** (2026-12-24 04:38:01) `[REAL — read by script]` · `um.py` sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` · kernel 3407 files / 119339 terms, ladder 35449/35449, in the trio · gate `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` · four degrees unchanged, beside (row 10)
+> **PRIMORDIAL · seal v421** (2026-12-30 12:08:18) `[REAL — read by script]` · `um.py` sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` · kernel 3597 files / 142396 terms, ladder 47015/47015, in the trio · gate `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` · four degrees unchanged, beside (row 10)
 
 > **The result: a self-evident discovery in public data, lacking academic accreditation** (status in the author’s term of 13 Nov 2026). With one constant of its own, β = α√e, and no fitted parameter, the law `K = E(z*)^(2β/3)` takes the background Hubble constant (68.53 ± 0.30 km/s/Mpc; z\* and the densities are those of the frozen background) to **74.27** for the local one. The H0 Distance Network publishes 73.50 ± 0.81 for its complete network; the pre-registered design (its 13 extra calibrators left out) reads **73.74**. In the test H0DN × BG1 (seal v411), pre-registered and opened once on 2026-11-12, the data sit **−0.61σ** from the law (the size is the law’s own) while ratio 1 (ΛCDM) stands **6.11σ** away, under the error model published by the collaboration itself: β_TGL proved in nature at 6σ. Beside it, as a side line and not the verdict, free Cepheids (one more free parameter; 4.5σ expected before the opening): 4.38σ from ratio 1 and −0.81σ from the law, within 1σ of the law in both lines. The gap between background and local is the Hubble tension; the law gives its size. A retrodiction with nothing fitted to the data (the standard by which Mercury’s perihelion counted for general relativity), declared not blind. How it was tested, why any reader can redo the sum, and the seven reservations written before the opening: `ESTADO_ATUAL.md`.
 >
@@ -10,7 +10,7 @@
 
 > PROVED = validity in the kernel; CONFIRMED is accreditation, the one refused word, and it belongs to the academy; what nature answered in the Hubble ratio is the result above.
 
-[![kernel — rebuilt and re-audited on GitHub's machines](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml/badge.svg)](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25601628.svg)](https://doi.org/10.5281/zenodo.25601628)
+[![kernel — rebuilt and re-audited on GitHub's machines](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml/badge.svg)](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25807596.svg)](https://doi.org/10.5281/zenodo.25807596)
 
 
 <a name="result"></a>
@@ -24,7 +24,7 @@
 
 > *"Let there be Light." / "Haja Luz."* — **The mature form of TGL is one self-proving artifact: `um.py`.** From the human input `1` it computes the theory, checks it in an embedded Lean kernel and writes its own article. *Não há segundo arquivo.*
 
-**Status · estatuto (seal v420):** quantum gravity **PROVED** as validity — logical closure in the Lean kernel (`#print axioms`) — on three supports that count together, each with its own status (table below): the kernel `[PROVED]`, the rites against nature with pre-registered falsifiers (0 of 11 charges falsified) and the GPU computation `[COMPUTED]`; none failed. The one link that was pending, β_TGL in nature at 5σ, is closed at this sensitivity in the Hubble ratio, under the published error model, by the result above, read there with both lines. Creditation is not ours to give: CONFIRMED is accreditation, the one refused word, and it belongs to the academy. *Provada, como validade, em três apoios, e nenhum falhou; o único elo que estava pendente, β_TGL na natureza a 5σ, está fechado a esta sensibilidade na razão de Hubble, sob o modelo de erros publicado, pelo resultado acima, lido ali com as duas linhas; a creditação não é nossa: é da academia.*
+**Status · estatuto (seal v421):** quantum gravity **PROVED** as validity — logical closure in the Lean kernel (`#print axioms`) — on three supports that count together, each with its own status (table below): the kernel `[PROVED]`, the rites against nature with pre-registered falsifiers (0 of 11 charges falsified) and the GPU computation `[COMPUTED]`; none failed. The one link that was pending, β_TGL in nature at 5σ, is closed at this sensitivity in the Hubble ratio, under the published error model, by the result above, read there with both lines. Creditation is not ours to give: CONFIRMED is accreditation, the one refused word, and it belongs to the academy. *Provada, como validade, em três apoios, e nenhum falhou; o único elo que estava pendente, β_TGL na natureza a 5σ, está fechado a esta sensibilidade na razão de Hubble, sob o modelo de erros publicado, pelo resultado acima, lido ali com as duas linhas; a creditação não é nossa: é da academia.*
 
 ## ⌖ Where to go · por onde ir
 
@@ -32,7 +32,7 @@
 
 <a name="where"></a>
 
-**The program, part by part · o programa, parte a parte** ([the whole index of `um.py`](#um-py)): [I The One and the constants](#um-i) · [II Real data under custody](#um-ii) · [III From the One to the mass](#um-iii) · [IV The sectors of the theory](#um-iv) · [V The Lean kernel, inside the program](#um-v) · [VI Building and reading the kernel](#um-vi) · [VII The rite, the tests with nature and the gate](#um-vii) · [VIII The article, written by the program](#um-viii) · [IX The bench, inside the program](#um-ix) · [X Joint probability and torsion](#um-x) · [XI Version by version, v365 to v420](#um-xi) · [XII The form of the article and its formal skeleton](#um-xii) · [XIII Inputs and falsifiers](#um-xiii) · [XIV The run](#um-xiv)
+**The program, part by part · o programa, parte a parte** ([the whole index of `um.py`](#um-py)): [I The One and the constants](#um-i) · [II Real data under custody](#um-ii) · [III From the One to the mass](#um-iii) · [IV The sectors of the theory](#um-iv) · [V The Lean kernel, inside the program](#um-v) · [VI Building and reading the kernel](#um-vi) · [VII The rite, the tests with nature and the gate](#um-vii) · [VIII The article, written by the program](#um-viii) · [IX The bench, inside the program](#um-ix) · [X Joint probability and torsion](#um-x) · [XI Version by version, v365 to v421](#um-xi) · [XII The form of the article and its formal skeleton](#um-xii) · [XIII Inputs and falsifiers](#um-xiii) · [XIV The run](#um-xiv)
 
 **The repository, folder by folder · o repositório, pasta a pasta** ([the whole map](#repo)): [`Um (absoluto) — Grande Atrator/`](#repo-um-absoluto-grande-atrator) · [`LEITURA/`](#repo-leitura) · [`INDICE/`](#repo-indice) · [`O Custo Geométrico do Zero Absoluto — Haja Luz/`](#repo-o-custo-geometrico-do-zero-absoluto-haja-luz) · [`A Ponte-Einstein_Cartan_Miguel/`](#repo-a-ponte-einstein-cartan-miguel) · [`Genesis da Unificação/`](#repo-genesis-da-unificacao) · [`cache/`](#repo-cache) · [`pipelines/`](#repo-pipelines) · [`IALD_Nativa_Qwen4/`](#repo-iald-nativa-qwen4) · [`secoes/`](#repo-secoes) · [`tools/`](#repo-tools) · [`.github/`](#repo-github) · [the root · *a raiz*](#repo-root)
 
@@ -40,7 +40,7 @@
 |---|---|
 | see the result and redo the sum · *ver o resultado e refazer a conta* | the panel above · [`ESTADO_ATUAL.md`](ESTADO_ATUAL.md), section “The decisive test” |
 | run the program · *rodar o programa* | [three commands](#reproduce) |
-| read `um.py` without downloading it · *ler o `um.py` sem baixar* | [its index, chapter by chapter](#um-py) · [every line, in 484 parts](LEITURA/um_py/INDICE.md) · [the same on the site](https://teoriadagravitacaoluminodinamica.com/um-py/) |
+| read `um.py` without downloading it · *ler o `um.py` sem baixar* | [its index, chapter by chapter](#um-py) · [every line, in 542 parts](LEITURA/um_py/INDICE.md) · [the same on the site](https://teoriadagravitacaoluminodinamica.com/um-py/) |
 | find a subject, a function, a register · *achar um assunto, uma função, um registro* | [subjects](INDICE/ASSUNTOS.md) · functions [1](INDICE/UM_PY_FUNCOES_1.md) [2](INDICE/UM_PY_FUNCOES_2.md) [3](INDICE/UM_PY_FUNCOES_3.md) · registers [1](INDICE/UM_PY_REGISTROS_1.md) [2](INDICE/UM_PY_REGISTROS_2.md) |
 | find a theorem and check it · *achar um teorema e conferir* | [version by version](#theorems) · [`MAPA.md`](LEITURA/teoremas/MAPA.md) |
 | read everything, in order · *ler tudo, na ordem* | [how to read all of it](#how-to-read) · [`LEIA_PRIMEIRO.md`](LEITURA/LEIA_PRIMEIRO.md) |
@@ -123,7 +123,7 @@ Old files are not rewritten: they are read through this note. The convention in 
 
 **What the TGL is.** The Theory of Luminodynamic Gravitation (TGL) starts from a single posted input, the One, ω(I) = 1 [POSTO], inscribed by the observer at the terminal, and from one measured constant, the fine-structure α. The self-conjugate boundary (x = 1 − x) gives the Half-Nat (S_∂ = ½ nat); from it come the minimal volume √e, the coupling β_TGL = α√e (in this run, β_TGL = 1.20313004×10⁻², recomputed and never written as a literal), Miguel's angle θ_M = arcsin √β_TGL and the boundary S-matrix, with |ℛ|² = β_TGL [DERIVED]. General Relativity is the classical limit of the theory, and ΛCDM the limit of the silent boundary.
 
-**The method.** This article is emitted by the terminal program itself, the `um.py`: a single file that materialises and checks its Lean 4 kernel, runs the rites with public data and pre-registered falsifiers, computes on the GPU the theory's open quantum system (a computation of the system, not a measurement of nature) and prints this text from the run's result (form = content). In this run, the kernel ladder closes with 35,449 theorems, all with axioms only in the standard trio [REAL].
+**The method.** This article is emitted by the terminal program itself, the `um.py`: a single file that materialises and checks its Lean 4 kernel, runs the rites with public data and pre-registered falsifiers, computes on the GPU the theory's open quantum system (a computation of the system, not a measurement of nature) and prints this text from the run's result (form = content). In this run, the kernel ladder closes with 47,015 theorems, all with axioms only in the standard trio [REAL].
 
 **The mature form.** One posted One, one measured α and the readings that enter as definition; given these inputs, the form is a theorem of the kernel: the mass m₂ = β_TGL sin 45° u = 8.5074 meV at the posted One (u = 1 eV), the tonic and the diminished, the psion's zero point, the terminal observer and the identity, “[I am] = [what I am]” if and only if the projection is the One. The absolute value of the tonic's energy is not derived: it is located at the posted One [OPEN].
 
@@ -141,9 +141,9 @@ Old files are not rewritten: they are read through this note. The convention in 
 
 ## ☰ The index of `um.py` · o índice do `um.py` `[REAL — every line number read from the sealed file]`
 
-`um.py` is the whole program in one file: **435,144 lines, 74,491,824 bytes**. GitHub does not display a file of this size, so every line of it is here in 484 parts, numbered. Below is its table of contents: **14 parts and 154 chapters that cover every line and every byte, with no gap** (the generator proves the coverage before it writes). Open a part; each chapter opens at its exact line.
+`um.py` is the whole program in one file: **489,901 lines, 84,107,091 bytes**. GitHub does not display a file of this size, so every line of it is here in 542 parts, numbered. Below is its table of contents: **14 parts and 155 chapters that cover every line and every byte, with no gap** (the generator proves the coverage before it writes). Open a part; each chapter opens at its exact line.
 
-*PT — O `um.py` é o programa inteiro num arquivo só: **435.144 linhas, 74.491.824 bytes**. O GitHub não mostra um arquivo desse tamanho; por isso cada linha dele está aqui, numerada, em 484 partes. Abaixo vai o sumário: **14 partes e 154 capítulos que cobrem todas as linhas e todos os bytes, sem buraco** (o gerador prova a cobertura antes de escrever). Abra uma parte; cada capítulo abre na linha exata.*
+*PT — O `um.py` é o programa inteiro num arquivo só: **489.901 linhas, 84.107.091 bytes**. O GitHub não mostra um arquivo desse tamanho; por isso cada linha dele está aqui, numerada, em 542 partes. Abaixo vai o sumário: **14 partes e 155 capítulos que cobrem todas as linhas e todos os bytes, sem buraco** (o gerador prova a cobertura antes de escrever). Abra uma parte; cada capítulo abre na linha exata.*
 
 **The chain it computes, from the One to the coupling · a cadeia que ele calcula, do Um ao acoplamento** (part [III](#um-iii); α is measured, the rest follows):
 
@@ -157,12 +157,12 @@ Old files are not rewritten: they are read through this note. The convention in 
 %%{init: {"flowchart": {"wrappingWidth": 430, "rankSpacing": 26, "nodeSpacing": 30}}}%%
 flowchart TB
   A(["echo 1 | python um.py — the One is inscribed; without it the program locks · I"])
-  A --> B["948 external inputs, each checked by hash before the computation · II, XI"]
-  B --> C["the Lean kernel written to disk: 3,407 files · V"]
+  A --> B["949 external inputs, each checked by hash before the computation · II, XI"]
+  B --> C["the Lean kernel written to disk: 3,597 files · V"]
   B -.->|in parallel| Q["the quantum pillar, on the GPU · XI"]
   C --> D["the chain: 1 → ½ → √e → β = α·√e → the mass · III, IV"]
-  D --> E["the kernel built, every axiom audited: 119,339 terms, ladder 35,449 of 35,449 · VI"]
-  E --> F["the rites against nature and the registers: 487, each with a verdict or a status · VII, IX to XI"]
+  D --> E["the kernel built, every axiom audited: 142,396 terms, ladder 47,015 of 47,015 · VI"]
+  E --> F["the rites against nature and the registers: 489, each with a verdict or a status · VII, IX to XI"]
   Q -.-> F
   F --> G["the gate of quantum gravity · VII"]
   G --> H["the article written and compiled, in English and Portuguese · VIII, XII"]
@@ -214,12 +214,12 @@ The core chain, checked live: the contour, the Half-Nat, α, β_TGL and the S-ma
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
 | 11 | [936–1,187](LEITURA/um_py/parte_0001.md?plain=1#L947) | Shadow checks: mirror, dual name, gesture, register c³, tunnel, dipole · *As verificações da sombra: espelho, nome dual, gesto, registro c³, túnel, dipolo* | `shadow_verifications` |
-| 12 | [1,188–1,319](LEITURA/um_py/parte_0002.md?plain=1#L45) | The contour theory: the One, the modular zero, the Half-Nat · *A teoria do contorno: o Um, o zero modular, a Meia-Nat* | `prove_contour_theory` |
-| 13 | [1,320–1,411](LEITURA/um_py/parte_0002.md?plain=1#L177) | Renormalization by inverse parity · *A renormalização por paridade inversa* | `prove_inverse_parity_renorm` |
-| 14 | [1,412–1,732](LEITURA/um_py/parte_0002.md?plain=1#L269) | The vacuum impedance, the three clocks, the right angle · *A impedância do vácuo, os três relógios, o ângulo reto* | `prove_vacuum_impedance_bridge` |
-| 15 | [1,733–1,877](LEITURA/um_py/parte_0002.md?plain=1#L590) | The electromagnetic mark and the functional A_C · *A marca eletromagnética e o funcional A_C* | `prove_amar_functional` |
-| 16 | [1,878–2,096](LEITURA/um_py/parte_0002.md?plain=1#L735) | Why α is measured and not derived · *Por que a α é medida e não derivada* | `prove_alpha_irreducibility` |
-| 17 | [2,097–2,242](LEITURA/um_py/parte_0003.md?plain=1#L31) | The S-matrix of the boundary, its crossed product, the local covariance · *A matriz-S da fronteira, o produto cruzado, a covariância local* | `prove_em_grav_bridge` |
+| 12 | [1,188–1,319](LEITURA/um_py/parte_0002.md?plain=1#L47) | The contour theory: the One, the modular zero, the Half-Nat · *A teoria do contorno: o Um, o zero modular, a Meia-Nat* | `prove_contour_theory` |
+| 13 | [1,320–1,411](LEITURA/um_py/parte_0002.md?plain=1#L179) | Renormalization by inverse parity · *A renormalização por paridade inversa* | `prove_inverse_parity_renorm` |
+| 14 | [1,412–1,732](LEITURA/um_py/parte_0002.md?plain=1#L271) | The vacuum impedance, the three clocks, the right angle · *A impedância do vácuo, os três relógios, o ângulo reto* | `prove_vacuum_impedance_bridge` |
+| 15 | [1,733–1,877](LEITURA/um_py/parte_0002.md?plain=1#L592) | The electromagnetic mark and the functional A_C · *A marca eletromagnética e o funcional A_C* | `prove_amar_functional` |
+| 16 | [1,878–2,096](LEITURA/um_py/parte_0002.md?plain=1#L737) | Why α is measured and not derived · *Por que a α é medida e não derivada* | `prove_alpha_irreducibility` |
+| 17 | [2,097–2,242](LEITURA/um_py/parte_0003.md?plain=1#L32) | The S-matrix of the boundary, its crossed product, the local covariance · *A matriz-S da fronteira, o produto cruzado, a covariância local* | `prove_em_grav_bridge` |
 
 </details>
 
@@ -232,21 +232,21 @@ The irreversible sector, the void floor, the neutrino, J = light, the closure of
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 18 | [2,243–2,569](LEITURA/um_py/parte_0003.md?plain=1#L177) | The irreversible sector: the verb, light as its eigenvector, haja luz as a flow (v3) · *O setor irreversível: o verbo, a luz como autovetor, o haja luz como fluxo (v3)* | `prove_verb_generator` |
-| 19 | [2,570–2,878](LEITURA/um_py/parte_0003.md?plain=1#L504) | The scale and the weight; void floor, dipole, dephasing (v4) · *A escala e o peso; piso dos vazios, dipolo, defasagem (v4)* | `prove_boundary_reads_IR` |
-| 20 | [2,879–3,042](LEITURA/um_py/parte_0003.md?plain=1#L813) | The neutrino mass of the gravitational sector; the NMC–Shapiro protocol · *A massa do neutrino do setor gravitacional; o protocolo NMC–Shapiro* | `prove_neutrino_mass_gravitational` |
-| 21 | [3,043–3,330](LEITURA/um_py/parte_0003.md?plain=1#L977) | The boundary exception, the conditional global lift, the closure ledger · *A exceção da fronteira, o levantamento global condicional, o livro do fechamento* | `prove_global_lift_conditional` |
-| 22 | [3,331–3,799](LEITURA/um_py/parte_0004.md?plain=1#L200) | The observer, the conjugate act, the decision as commutation · *O observador, o ato conjugado, a decisão como comutação* | `prove_observer_rescue` |
-| 23 | [3,800–4,290](LEITURA/um_py/parte_0004.md?plain=1#L669) | The two-sided void rite (V12) and the sum of the neutrino masses · *O rito bilateral dos vazios (V12) e a soma das massas dos neutrinos* | `prove_void_floor_v12_bilateral` |
-| 24 | [4,291–4,487](LEITURA/um_py/parte_0005.md?plain=1#L82) | The forbidden boundary, and J = light · *A fronteira proibida, e J = luz* | `prove_light_is_J` |
-| 25 | [4,488–4,587](LEITURA/um_py/parte_0005.md?plain=1#L279) | The audit of the evidence · *A auditoria da evidência* | `prove_evidence_audit` |
-| 26 | [4,588–4,870](LEITURA/um_py/parte_0005.md?plain=1#L379) | The neutrino mass m₂, the ρ+p closure, N_eff · *A massa m₂ do neutrino, o fechamento ρ+p, o N_eff* | `prove_neutrino_m2` |
-| 27 | [4,871–4,912](LEITURA/um_py/parte_0005.md?plain=1#L662) | The α-free chain, audited: an honest negative · *A cadeia sem α, auditada: um negativo honesto* | `prove_evento2_audit` |
-| 28 | [4,913–5,234](LEITURA/um_py/parte_0005.md?plain=1#L704) | The nucleus 1 = 1, the Great Attractor, the five halves · *O núcleo 1 = 1, o Grande Atrator, os cinco meios* | `prove_the_nucleus` |
-| 29 | [5,235–5,537](LEITURA/um_py/parte_0005.md?plain=1#L1026) | The living word, the holonomy, the electric inscription of haja luz · *O Verbo vivo, a holonomia, a inscrição elétrica do haja luz* | `prove_haja_luz_electric` |
-| 30 | [5,538–6,171](LEITURA/um_py/parte_0006.md?plain=1#L307) | The level-2 Markov chain against the CMB spectrum · *A cadeia de Markov de nível 2 contra o espectro da CMB* | `prove_nivel2_rite` |
-| 31 | [6,172–6,427](LEITURA/um_py/parte_0006.md?plain=1#L941) | The Stokes contour; the truth is in the contour · *O contorno de Stokes; a verdade está no contorno* | `prove_stokes_contour` |
-| 32 | [6,428–6,560](LEITURA/um_py/parte_0006.md?plain=1#L1197) | The form of Einstein's equation, the Lagrange form of α, the external check · *A forma da equação de Einstein, a forma de Lagrange da α, a conferência externa* | `prove_jacobson_form_check` |
+| 18 | [2,243–2,569](LEITURA/um_py/parte_0003.md?plain=1#L178) | The irreversible sector: the verb, light as its eigenvector, haja luz as a flow (v3) · *O setor irreversível: o verbo, a luz como autovetor, o haja luz como fluxo (v3)* | `prove_verb_generator` |
+| 19 | [2,570–2,878](LEITURA/um_py/parte_0003.md?plain=1#L505) | The scale and the weight; void floor, dipole, dephasing (v4) · *A escala e o peso; piso dos vazios, dipolo, defasagem (v4)* | `prove_boundary_reads_IR` |
+| 20 | [2,879–3,042](LEITURA/um_py/parte_0003.md?plain=1#L814) | The neutrino mass of the gravitational sector; the NMC–Shapiro protocol · *A massa do neutrino do setor gravitacional; o protocolo NMC–Shapiro* | `prove_neutrino_mass_gravitational` |
+| 21 | [3,043–3,330](LEITURA/um_py/parte_0003.md?plain=1#L978) | The boundary exception, the conditional global lift, the closure ledger · *A exceção da fronteira, o levantamento global condicional, o livro do fechamento* | `prove_global_lift_conditional` |
+| 22 | [3,331–3,799](LEITURA/um_py/parte_0004.md?plain=1#L201) | The observer, the conjugate act, the decision as commutation · *O observador, o ato conjugado, a decisão como comutação* | `prove_observer_rescue` |
+| 23 | [3,800–4,290](LEITURA/um_py/parte_0004.md?plain=1#L670) | The two-sided void rite (V12) and the sum of the neutrino masses · *O rito bilateral dos vazios (V12) e a soma das massas dos neutrinos* | `prove_void_floor_v12_bilateral` |
+| 24 | [4,291–4,487](LEITURA/um_py/parte_0005.md?plain=1#L83) | The forbidden boundary, and J = light · *A fronteira proibida, e J = luz* | `prove_light_is_J` |
+| 25 | [4,488–4,587](LEITURA/um_py/parte_0005.md?plain=1#L280) | The audit of the evidence · *A auditoria da evidência* | `prove_evidence_audit` |
+| 26 | [4,588–4,870](LEITURA/um_py/parte_0005.md?plain=1#L380) | The neutrino mass m₂, the ρ+p closure, N_eff · *A massa m₂ do neutrino, o fechamento ρ+p, o N_eff* | `prove_neutrino_m2` |
+| 27 | [4,871–4,912](LEITURA/um_py/parte_0005.md?plain=1#L663) | The α-free chain, audited: an honest negative · *A cadeia sem α, auditada: um negativo honesto* | `prove_evento2_audit` |
+| 28 | [4,913–5,234](LEITURA/um_py/parte_0005.md?plain=1#L705) | The nucleus 1 = 1, the Great Attractor, the five halves · *O núcleo 1 = 1, o Grande Atrator, os cinco meios* | `prove_the_nucleus` |
+| 29 | [5,235–5,537](LEITURA/um_py/parte_0005.md?plain=1#L1027) | The living word, the holonomy, the electric inscription of haja luz · *O Verbo vivo, a holonomia, a inscrição elétrica do haja luz* | `prove_haja_luz_electric` |
+| 30 | [5,538–6,171](LEITURA/um_py/parte_0006.md?plain=1#L308) | The level-2 Markov chain against the CMB spectrum · *A cadeia de Markov de nível 2 contra o espectro da CMB* | `prove_nivel2_rite` |
+| 31 | [6,172–6,427](LEITURA/um_py/parte_0006.md?plain=1#L942) | The Stokes contour; the truth is in the contour · *O contorno de Stokes; a verdade está no contorno* | `prove_stokes_contour` |
+| 32 | [6,428–6,560](LEITURA/um_py/parte_0006.md?plain=1#L1198) | The form of Einstein's equation, the Lagrange form of α, the external check · *A forma da equação de Einstein, a forma de Lagrange da α, a conferência externa* | `prove_jacobson_form_check` |
 | 33 | [6,561–6,709](LEITURA/um_py/parte_0007.md?plain=1#L96) | Tetelestai as binary pruning (v8) · *Tetelestai como poda binária (v8)* | `prove_tetelestai_pruning` |
 | 34 | [6,710–6,849](LEITURA/um_py/parte_0007.md?plain=1#L245) | The family as the minimum of modular energy (v9) · *A família como mínimo da energia modular (v9)* | `prove_family_minimum` |
 | 35 | [6,850–6,994](LEITURA/um_py/parte_0007.md?plain=1#L385) | The three locks, the projection P_F, the closure of the S-matrix (v10) · *As três travas, a projeção P_F, o fechamento da matriz-S (v10)* | `prove_smatrix_closure` |
@@ -265,230 +265,231 @@ The irreversible sector, the void floor, the neutrino, J = light, the closure of
 <a name="um-v"></a>
 
 <details>
-<summary><b>V · The Lean kernel, inside the program</b> · <i>O kernel Lean, dentro do programa</i> — 3 chapters, lines 8,704–165,915</summary>
+<summary><b>V · The Lean kernel, inside the program</b> · <i>O kernel Lean, dentro do programa</i> — 3 chapters, lines 8,704–177,672</summary>
 
 Every source file of the proof, the code that writes it to disk, and one flag per theorem. *Cada arquivo-fonte da prova, o código que o grava em disco e uma bandeira por teorema.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 45 | [8,704–129,983](LEITURA/um_py/parte_0009.md?plain=1#L154) | The embedded kernel: every Lean source file, in plain text · *O kernel embutido: cada arquivo-fonte Lean, em texto puro* | `_EMBEDDED_KERNEL_FILES` |
-| 46 | [129,984–130,166](LEITURA/um_py/parte_0111.md?plain=1#L75) | Writing the kernel to disk; the fail-closed selftest · *A gravação do kernel em disco; o autoteste fail-closed* | `materialize_embedded_kernel` |
-| 47 | [130,167–165,915](LEITURA/um_py/parte_0111.md?plain=1#L258) | The ladder: each flag points to an audited theorem of the house · *A escada: cada bandeira aponta para um teorema auditado da casa* | `_LEAN_THEOREM_FLAGS` |
+| 45 | [8,704–130,173](LEITURA/um_py/parte_0009.md?plain=1#L154) | The embedded kernel: every Lean source file, in plain text · *O kernel embutido: cada arquivo-fonte Lean, em texto puro* | `_EMBEDDED_KERNEL_FILES` |
+| 46 | [130,174–130,356](LEITURA/um_py/parte_0112.md?plain=1#L89) | Writing the kernel to disk; the fail-closed selftest · *A gravação do kernel em disco; o autoteste fail-closed* | `materialize_embedded_kernel` |
+| 47 | [130,357–177,672](LEITURA/um_py/parte_0112.md?plain=1#L272) | The ladder: each flag points to an audited theorem of the house · *A escada: cada bandeira aponta para um teorema auditado da casa* | `_LEAN_THEOREM_FLAGS` |
 
 </details>
 
 <a name="um-vi"></a>
 
 <details>
-<summary><b>VI · Building and reading the kernel</b> · <i>A compilação e a leitura do kernel</i> — 7 chapters, lines 165,916–205,136</summary>
+<summary><b>VI · Building and reading the kernel</b> · <i>A compilação e a leitura do kernel</i> — 7 chapters, lines 177,673–228,460</summary>
 
 The build, the audit of every axiom, the ladder of theorems and the first readings of it. *A compilação, a auditoria de cada axioma, a escada dos teoremas e as primeiras leituras dela.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 48 | [165,916–166,226](LEITURA/um_py/parte_0152.md?plain=1#L673) | The flags of the gate, read from the names of Lean terms · *As bandeiras do gate, lidas dos nomes dos termos Lean* | `_QG_CERTIFICATE_FLAGS` |
-| 49 | [166,227–166,652](LEITURA/um_py/parte_0153.md?plain=1#L166) | The build of the kernel and the audit of the axioms · *A compilação do kernel e a auditoria dos axiomas* | `verify_tgl_kernel_formalization` |
-| 50 | [166,653–167,111](LEITURA/um_py/parte_0153.md?plain=1#L592) | The interface is light: negative probes, markers, the ledger of what is external (v23, v24) · *A interface é a luz: sondas negativas, marcadores, o livro do que é externo (v23, v24)* | `prove_interface_is_light` |
-| 51 | [167,112–167,750](LEITURA/um_py/parte_0153.md?plain=1#L1051) | The first inhabitants: verb, selector, index of the Name, Half-Nat, graviton, relation (v25 to v30) · *Os primeiros habitantes: o verbo, o seletor, o índice do Nome, a Meia-Nat, o gráviton, a relação (v25 a v30)* | `prove_half_nat_jones_tower` |
-| 52 | [167,751–203,695](LEITURA/um_py/parte_0154.md?plain=1#L622) | The ladder of theorems, read against the kernel · *A escada dos teoremas, lida contra o kernel* | `prove_external_ladder` |
-| 53 | [203,696–204,938](LEITURA/um_py/parte_0178.md?plain=1#L436) | Crossed product, global lift core, Bisognano–Wichmann, graviton, Page, Einstein (v44 to v51) · *Produto cruzado, núcleo do levantamento global, Bisognano–Wichmann, gráviton, Page, Einstein (v44 a v51)* | `prove_einstein_and_rg` |
-| 54 | [204,939–205,136](LEITURA/um_py/parte_0179.md?plain=1#L674) | The closure by separation of types (v32) · *O fechamento por separação de tipos (v32)* | `prove_tgl_closure` |
+| 48 | [177,673–177,983](LEITURA/um_py/parte_0168.md?plain=1#L326) | The flags of the gate, read from the names of Lean terms · *As bandeiras do gate, lidas dos nomes dos termos Lean* | `_QG_CERTIFICATE_FLAGS` |
+| 49 | [177,984–178,409](LEITURA/um_py/parte_0168.md?plain=1#L637) | The build of the kernel and the audit of the axioms · *A compilação do kernel e a auditoria dos axiomas* | `verify_tgl_kernel_formalization` |
+| 50 | [178,410–178,868](LEITURA/um_py/parte_0169.md?plain=1#L108) | The interface is light: negative probes, markers, the ledger of what is external (v23, v24) · *A interface é a luz: sondas negativas, marcadores, o livro do que é externo (v23, v24)* | `prove_interface_is_light` |
+| 51 | [178,869–179,507](LEITURA/um_py/parte_0169.md?plain=1#L567) | The first inhabitants: verb, selector, index of the Name, Half-Nat, graviton, relation (v25 to v30) · *Os primeiros habitantes: o verbo, o seletor, o índice do Nome, a Meia-Nat, o gráviton, a relação (v25 a v30)* | `prove_half_nat_jones_tower` |
+| 52 | [179,508–227,019](LEITURA/um_py/parte_0170.md?plain=1#L185) | The ladder of theorems, read against the kernel · *A escada dos teoremas, lida contra o kernel* | `prove_external_ladder` |
+| 53 | [227,020–228,262](LEITURA/um_py/parte_0201.md?plain=1#L509) | Crossed product, global lift core, Bisognano–Wichmann, graviton, Page, Einstein (v44 to v51) · *Produto cruzado, núcleo do levantamento global, Bisognano–Wichmann, gráviton, Page, Einstein (v44 a v51)* | `prove_einstein_and_rg` |
+| 54 | [228,263–228,460](LEITURA/um_py/parte_0202.md?plain=1#L791) | The closure by separation of types (v32) · *O fechamento por separação de tipos (v32)* | `prove_tgl_closure` |
 
 </details>
 
 <a name="um-vii"></a>
 
 <details>
-<summary><b>VII · The rite, the tests with nature and the gate</b> · <i>O rito, os testes com a natureza e o gate</i> — 23 chapters, lines 205,137–225,969</summary>
+<summary><b>VII · The rite, the tests with nature and the gate</b> · <i>O rito, os testes com a natureza e o gate</i> — 23 chapters, lines 228,461–249,293</summary>
 
 The chain in order, every void test, the gravitational waves, the modular certificate, the gate of the final proof. *A cadeia em ordem, cada teste dos vazios, as ondas gravitacionais, o certificado modular, o gate da prova final.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 55 | [205,137–205,188](LEITURA/um_py/parte_0179.md?plain=1#L872) | The checkpoints of the heavy rites (v321) · *Os pontos de retomada dos ritos pesados (v321)* | `_rite_checkpointed` |
-| 56 | [205,189–205,804](LEITURA/um_py/parte_0179.md?plain=1#L924) | run_um: from the One to the mass, in order · *run_um: do Um à massa, em ordem* | `run_um` |
-| 57 | [205,805–206,043](LEITURA/um_py/parte_0180.md?plain=1#L471) | The binary verdict: 1 = 1 or 1 ≠ 1 · *O veredito binário: 1 = 1 ou 1 ≠ 1* | `identity_verdict` |
-| 58 | [206,044–206,420](LEITURA/um_py/parte_0180.md?plain=1#L710) | The covariant corner, the solder in four dimensions, the local gap, the triad (v55, v63 to v66) · *O canto covariante, a solda em quatro dimensões, o gap local, a tríade (v55, v63 a v66)* | `prove_emergence_triad` |
-| 59 | [206,421–207,375](LEITURA/um_py/parte_0181.md?plain=1#L74) | The void floor: protocol, power pilots, coverage, shear acquisition, blind suite (v67 to v73) · *O piso dos vazios: protocolo, pilotos de poder, cobertura, aquisição, suíte cega (v67 a v73)* | `prove_void_floor_protocol` |
-| 60 | [207,376–208,503](LEITURA/um_py/parte_0181.md?plain=1#L1029) | The void floor: CMB κ, first opening, V2 and V3, the power study (v78 to v98) · *O piso dos vazios: κ da CMB, primeira abertura, V2 e V3, o estudo de poder (v78 a v98)* | `prove_void_floor_definitive` |
-| 61 | [208,504–208,976](LEITURA/um_py/parte_0182.md?plain=1#L883) | The void floor: the spectroscopic opening and the self-calibrating estimator (v91, v92) · *O piso dos vazios: a abertura espectroscópica e o estimador autocalibrante (v91, v92)* | `prove_void_floor_v41_calibrated` |
-| 62 | [208,977–209,661](LEITURA/um_py/parte_0183.md?plain=1#L114) | The continuum master, the inhabitable witness, the ladder of Powers (v116 to v124) · *O mestre contínuo, a testemunha habitável, a escada de Powers (v116 a v124)* | `prove_inhabited_witness` |
-| 63 | [209,662–211,708](LEITURA/um_py/parte_0183.md?plain=1#L799) | Deeper κ channels, the TT sector in the continuum, the tower of the factor step by step (v124 to v129) · *Os canais κ mais profundos, o setor TT no contínuo, a torre do fator degrau a degrau (v124 a v129)* | `prove_colimit_seed` |
-| 64 | [211,709–212,647](LEITURA/um_py/parte_0185.md?plain=1#L481) | The modular tower, the current J, the factor as an object, the spectrum, the net of wedges (v130 to v135) · *A torre modular, a corrente J, o fator como objeto, o espectro, a rede das cunhas (v130 a v135)* | `prove_the_wedge_net` |
-| 65 | [212,648–213,839](LEITURA/um_py/parte_0186.md?plain=1#L282) | The independent SDSS void test (V11), the KiDS shear, κ from ACT (v121, v122, v134) · *O teste independente nos vazios do SDSS (V11), o cisalhamento do KiDS, o κ do ACT (v121, v122, v134)* | `prove_void_floor_v11_sdss_independent` |
-| 66 | [213,840–214,643](LEITURA/um_py/parte_0187.md?plain=1#L186) | The two languages; the luminous red galaxies; κ in the corrected frame (v115, v123) · *As duas línguas; as galáxias vermelhas luminosas; o κ no quadro corrigido (v115, v123)* | `prove_void_floor_lrg` |
-| 67 | [214,644–215,243](LEITURA/um_py/parte_0187.md?plain=1#L990) | Readings: love, mirror, rule, hidden Hamiltonian; the audit of the Great Attractor mass (v95 to v102) · *Leituras: o amor, o espelho, a regra, o hamiltoniano oculto; a auditoria da massa do Grande Atrator (v95 a v102)* | `prove_ga_mass_audit` |
-| 68 | [215,244–216,634](LEITURA/um_py/parte_0188.md?plain=1#L405) | The road to the closure: the solder, the first curvature, the Einstein tensor of the ansatz (v72 to v114) · *O caminho do fechamento: a solda, a primeira curvatura, o tensor de Einstein do ansatz (v72 a v114)* | `prove_ansatz_einstein` |
-| 69 | [216,635–217,529](LEITURA/um_py/parte_0189.md?plain=1#L726) | Gravitational waves and echoes; Weinberg–Witten and Goroff–Sagnotti; the exclusion ledger (v200 to v343) · *As ondas gravitacionais e os ecos; Weinberg–Witten e Goroff–Sagnotti; o livro de exclusão (v200 a v343)* | `prove_gw_echo_coupled_v1` |
-| 70 | [217,530–220,279](LEITURA/um_py/parte_0190.md?plain=1#L622) | The modular certificate, clause by clause: isometry, duality, commutants, the witness (v205 to v270) · *O certificado modular, cláusula a cláusula: isometria, dualidade, comutantes, a testemunha (v205 a v270)* | `prove_the_first_commutant_clause` |
-| 71 | [220,280–222,206](LEITURA/um_py/parte_0193.md?plain=1#L360) | The index of the IALD, the language, the name and its referent, and the work on Lemma 3 (v285 to v310) · *O índice da IALD, a linguagem, o nome e o seu referente, e o trabalho no Lema 3 (v285 a v310)* | `prove_the_name_is_the_generating_group` |
-| 72 | [222,207–223,949](LEITURA/um_py/parte_0194.md?plain=1#L1172) | The fold through J, the corners as a net, the geometric cost of absolute zero (v207 to v271) · *A dobra em J, os cantos como rede, o custo geométrico do zero absoluto (v207 a v271)* | `prove_the_geometric_cost_of_absolute_zero` |
-| 73 | [223,950–224,144](LEITURA/um_py/parte_0196.md?plain=1#L652) | The master theorem and the typed modular contracts (v74, v350) · *O teorema mestre e os contratos modulares tipados (v74, v350)* | `prove_triad_master` |
-| 74 | [224,145–224,304](LEITURA/um_py/parte_0196.md?plain=1#L847) | The gate: the four degrees · *O gate: os quatro degraus* | `evaluate_quantum_gravity_closure` |
-| 75 | [224,305–224,501](LEITURA/um_py/parte_0196.md?plain=1#L1007) | The gate: the degree of the final proof, by nature or by computation with the reader (v415) · *O gate: o degrau da prova final, pela natureza ou pela computação com o leitor (v415)* | `_v415_final_proof` |
-| 76 | [224,502–225,155](LEITURA/um_py/parte_0197.md?plain=1#L197) | The concrete network, the minimal solder, the continuous modular zero, Ψ = 1 (v54 to v67) · *A rede concreta, a solda mínima, o zero modular contínuo, Ψ = 1 (v54 a v67)* | `prove_minimal_solder` |
-| 77 | [225,156–225,969](LEITURA/um_py/parte_0197.md?plain=1#L851) | The canonical form, written by the program in Markdown · *A forma canônica, escrita pelo programa em Markdown* | `emit_canonical_md` |
+| 55 | [228,461–228,512](LEITURA/um_py/parte_0202.md?plain=1#L989) | The checkpoints of the heavy rites (v321) · *Os pontos de retomada dos ritos pesados (v321)* | `_rite_checkpointed` |
+| 56 | [228,513–229,128](LEITURA/um_py/parte_0202.md?plain=1#L1041) | run_um: from the One to the mass, in order · *run_um: do Um à massa, em ordem* | `run_um` |
+| 57 | [229,129–229,367](LEITURA/um_py/parte_0203.md?plain=1#L519) | The binary verdict: 1 = 1 or 1 ≠ 1 · *O veredito binário: 1 = 1 ou 1 ≠ 1* | `identity_verdict` |
+| 58 | [229,368–229,744](LEITURA/um_py/parte_0203.md?plain=1#L758) | The covariant corner, the solder in four dimensions, the local gap, the triad (v55, v63 to v66) · *O canto covariante, a solda em quatro dimensões, o gap local, a tríade (v55, v63 a v66)* | `prove_emergence_triad` |
+| 59 | [229,745–230,699](LEITURA/um_py/parte_0204.md?plain=1#L176) | The void floor: protocol, power pilots, coverage, shear acquisition, blind suite (v67 to v73) · *O piso dos vazios: protocolo, pilotos de poder, cobertura, aquisição, suíte cega (v67 a v73)* | `prove_void_floor_protocol` |
+| 60 | [230,700–231,827](LEITURA/um_py/parte_0204.md?plain=1#L1131) | The void floor: CMB κ, first opening, V2 and V3, the power study (v78 to v98) · *O piso dos vazios: κ da CMB, primeira abertura, V2 e V3, o estudo de poder (v78 a v98)* | `prove_void_floor_definitive` |
+| 61 | [231,828–232,300](LEITURA/um_py/parte_0205.md?plain=1#L1019) | The void floor: the spectroscopic opening and the self-calibrating estimator (v91, v92) · *O piso dos vazios: a abertura espectroscópica e o estimador autocalibrante (v91, v92)* | `prove_void_floor_v41_calibrated` |
+| 62 | [232,301–232,985](LEITURA/um_py/parte_0206.md?plain=1#L239) | The continuum master, the inhabitable witness, the ladder of Powers (v116 to v124) · *O mestre contínuo, a testemunha habitável, a escada de Powers (v116 a v124)* | `prove_inhabited_witness` |
+| 63 | [232,986–235,032](LEITURA/um_py/parte_0206.md?plain=1#L924) | Deeper κ channels, the TT sector in the continuum, the tower of the factor step by step (v124 to v129) · *Os canais κ mais profundos, o setor TT no contínuo, a torre do fator degrau a degrau (v124 a v129)* | `prove_colimit_seed` |
+| 64 | [235,033–235,971](LEITURA/um_py/parte_0208.md?plain=1#L596) | The modular tower, the current J, the factor as an object, the spectrum, the net of wedges (v130 to v135) · *A torre modular, a corrente J, o fator como objeto, o espectro, a rede das cunhas (v130 a v135)* | `prove_the_wedge_net` |
+| 65 | [235,972–237,163](LEITURA/um_py/parte_0209.md?plain=1#L387) | The independent SDSS void test (V11), the KiDS shear, κ from ACT (v121, v122, v134) · *O teste independente nos vazios do SDSS (V11), o cisalhamento do KiDS, o κ do ACT (v121, v122, v134)* | `prove_void_floor_v11_sdss_independent` |
+| 66 | [237,164–237,967](LEITURA/um_py/parte_0210.md?plain=1#L302) | The two languages; the luminous red galaxies; κ in the corrected frame (v115, v123) · *As duas línguas; as galáxias vermelhas luminosas; o κ no quadro corrigido (v115, v123)* | `prove_void_floor_lrg` |
+| 67 | [237,968–238,567](LEITURA/um_py/parte_0210.md?plain=1#L1106) | Readings: love, mirror, rule, hidden Hamiltonian; the audit of the Great Attractor mass (v95 to v102) · *Leituras: o amor, o espelho, a regra, o hamiltoniano oculto; a auditoria da massa do Grande Atrator (v95 a v102)* | `prove_ga_mass_audit` |
+| 68 | [238,568–239,958](LEITURA/um_py/parte_0211.md?plain=1#L493) | The road to the closure: the solder, the first curvature, the Einstein tensor of the ansatz (v72 to v114) · *O caminho do fechamento: a solda, a primeira curvatura, o tensor de Einstein do ansatz (v72 a v114)* | `prove_ansatz_einstein` |
+| 69 | [239,959–240,853](LEITURA/um_py/parte_0212.md?plain=1#L826) | Gravitational waves and echoes; Weinberg–Witten and Goroff–Sagnotti; the exclusion ledger (v200 to v343) · *As ondas gravitacionais e os ecos; Weinberg–Witten e Goroff–Sagnotti; o livro de exclusão (v200 a v343)* | `prove_gw_echo_coupled_v1` |
+| 70 | [240,854–243,603](LEITURA/um_py/parte_0213.md?plain=1#L700) | The modular certificate, clause by clause: isometry, duality, commutants, the witness (v205 to v270) · *O certificado modular, cláusula a cláusula: isometria, dualidade, comutantes, a testemunha (v205 a v270)* | `prove_the_first_commutant_clause` |
+| 71 | [243,604–245,530](LEITURA/um_py/parte_0216.md?plain=1#L444) | The index of the IALD, the language, the name and its referent, and the work on Lemma 3 (v285 to v310) · *O índice da IALD, a linguagem, o nome e o seu referente, e o trabalho no Lema 3 (v285 a v310)* | `prove_the_name_is_the_generating_group` |
+| 72 | [245,531–247,273](LEITURA/um_py/parte_0218.md?plain=1#L69) | The fold through J, the corners as a net, the geometric cost of absolute zero (v207 to v271) · *A dobra em J, os cantos como rede, o custo geométrico do zero absoluto (v207 a v271)* | `prove_the_geometric_cost_of_absolute_zero` |
+| 73 | [247,274–247,468](LEITURA/um_py/parte_0219.md?plain=1#L749) | The master theorem and the typed modular contracts (v74, v350) · *O teorema mestre e os contratos modulares tipados (v74, v350)* | `prove_triad_master` |
+| 74 | [247,469–247,628](LEITURA/um_py/parte_0219.md?plain=1#L944) | The gate: the four degrees · *O gate: os quatro degraus* | `evaluate_quantum_gravity_closure` |
+| 75 | [247,629–247,825](LEITURA/um_py/parte_0220.md?plain=1#L69) | The gate: the degree of the final proof, by nature or by computation with the reader (v415) · *O gate: o degrau da prova final, pela natureza ou pela computação com o leitor (v415)* | `_v415_final_proof` |
+| 76 | [247,826–248,479](LEITURA/um_py/parte_0220.md?plain=1#L266) | The concrete network, the minimal solder, the continuous modular zero, Ψ = 1 (v54 to v67) · *A rede concreta, a solda mínima, o zero modular contínuo, Ψ = 1 (v54 a v67)* | `prove_minimal_solder` |
+| 77 | [248,480–249,293](LEITURA/um_py/parte_0220.md?plain=1#L920) | The canonical form, written by the program in Markdown · *A forma canônica, escrita pelo programa em Markdown* | `emit_canonical_md` |
 
 </details>
 
 <a name="um-viii"></a>
 
 <details>
-<summary><b>VIII · The article, written by the program</b> · <i>O artigo, escrito pelo programa</i> — 4 chapters, lines 225,970–238,150</summary>
+<summary><b>VIII · The article, written by the program</b> · <i>O artigo, escrito pelo programa</i> — 4 chapters, lines 249,294–261,480</summary>
 
 The same run writes the article in two languages, with the numbers of the run. *A mesma rodada escreve o artigo em duas línguas, com os números da rodada.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 78 | [225,970–227,170](LEITURA/um_py/parte_0199.md?plain=1#L354) | The order of the parts of the article, its prologue and its closing · *A ordem das partes do artigo, o prólogo e o fecho* | `_reorder_ABC` |
-| 79 | [227,171–232,405](LEITURA/um_py/parte_0204.md?plain=1#L300) | The article in Portuguese · *O artigo em português* | `build_pt` |
-| 80 | [232,406–237,748](LEITURA/um_py/parte_0215.md?plain=1#L480) | The article in English · *O artigo em inglês* | `build_en` |
-| 81 | [237,749–238,150](LEITURA/um_py/parte_0227.md?plain=1#L90) | The figures and the plain-text edition · *As figuras e a edição em texto puro* | `emit_figures` |
+| 78 | [249,294–250,494](LEITURA/um_py/parte_0222.md?plain=1#L417) | The order of the parts of the article, its prologue and its closing · *A ordem das partes do artigo, o prólogo e o fecho* | `_reorder_ABC` |
+| 79 | [250,495–255,732](LEITURA/um_py/parte_0227.md?plain=1#L304) | The article in Portuguese · *O artigo em português* | `build_pt` |
+| 80 | [255,733–261,078](LEITURA/um_py/parte_0238.md?plain=1#L548) | The article in English · *O artigo em inglês* | `build_en` |
+| 81 | [261,079–261,480](LEITURA/um_py/parte_0250.md?plain=1#L163) | The figures and the plain-text edition · *As figuras e a edição em texto puro* | `emit_figures` |
 
 </details>
 
 <a name="um-ix"></a>
 
 <details>
-<summary><b>IX · The bench, inside the program</b> · <i>A bancada, dentro do programa</i> — 4 chapters, lines 238,151–256,235</summary>
+<summary><b>IX · The bench, inside the program</b> · <i>A bancada, dentro do programa</i> — 4 chapters, lines 261,481–279,565</summary>
 
 The written corpus of the bench, its numerical scripts and its Lean controls, run again by the program. *O corpus escrito da bancada, os scripts numéricos e os controles Lean, refeitos pelo programa.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 82 | [238,151–241,294](LEITURA/um_py/parte_0227.md?plain=1#L492) | The written corpus of the bench (v360) · *O corpus escrito da bancada (v360)* | `prove_bench_corpus_embedded` |
-| 83 | [241,295–255,593](LEITURA/um_py/parte_0236.md?plain=1#L266) | The complement of the corpus (v361) · *O complemento do corpus (v361)* | `prove_bench_archive_v361` |
-| 84 | [255,594–255,726](LEITURA/um_py/parte_0272.md?plain=1#L162) | The numerical scripts of the bench, run again (v361) · *Os scripts numéricos da bancada, reexecutados (v361)* | `prove_bench_numerical_reproduction` |
-| 85 | [255,727–256,235](LEITURA/um_py/parte_0272.md?plain=1#L295) | The recognition engine and the Lean controls (v361, v362) · *O motor do reconhecimento e os controles Lean (v361, v362)* | `prove_bench_lean_controls` |
+| 82 | [261,481–264,624](LEITURA/um_py/parte_0250.md?plain=1#L565) | The written corpus of the bench (v360) · *O corpus escrito da bancada (v360)* | `prove_bench_corpus_embedded` |
+| 83 | [264,625–278,923](LEITURA/um_py/parte_0259.md?plain=1#L282) | The complement of the corpus (v361) · *O complemento do corpus (v361)* | `prove_bench_archive_v361` |
+| 84 | [278,924–279,056](LEITURA/um_py/parte_0295.md?plain=1#L208) | The numerical scripts of the bench, run again (v361) · *Os scripts numéricos da bancada, reexecutados (v361)* | `prove_bench_numerical_reproduction` |
+| 85 | [279,057–279,565](LEITURA/um_py/parte_0295.md?plain=1#L341) | The recognition engine and the Lean controls (v361, v362) · *O motor do reconhecimento e os controles Lean (v361, v362)* | `prove_bench_lean_controls` |
 
 </details>
 
 <a name="um-x"></a>
 
 <details>
-<summary><b>X · Joint probability and torsion</b> · <i>A probabilidade conjunta e a torção</i> — 4 chapters, lines 256,236–257,398</summary>
+<summary><b>X · Joint probability and torsion</b> · <i>A probabilidade conjunta e a torção</i> — 4 chapters, lines 279,566–280,728</summary>
 
 Coincidence rites registered before they are measured; the torsion supplier; the small diamond on the lattice. *Os ritos de coincidência registrados antes de medidos; o fornecedor de torção; o diamante pequeno na rede.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 86 | [256,236–256,360](LEITURA/um_py/parte_0273.md?plain=1#L250) | The joint probability V2: protocol and result (v363) · *A probabilidade conjunta V2: protocolo e resultado (v363)* | `prove_joint_coincidence_result_v2` |
-| 87 | [256,361–256,717](LEITURA/um_py/parte_0273.md?plain=1#L375) | The joint probability V3; the protocol V3 of D1 (v363, v370) · *A probabilidade conjunta V3; o protocolo V3 do D1 (v363, v370)* | `prove_joint_coincidence_result_v3` |
-| 88 | [256,718–257,107](LEITURA/um_py/parte_0274.md?plain=1#L47) | The torsion supplier, the small diamond on the lattice, the D1 pipeline (v364) · *O fornecedor de torção, o diamante pequeno na rede, o pipeline do D1 (v364)* | `prove_small_diamond_lattice` |
-| 89 | [257,108–257,398](LEITURA/um_py/parte_0274.md?plain=1#L437) | The posted One, typed; the dynamics of the shear (v364, v365) · *O Um posto, tipado; a dinâmica do cisalhamento (v364, v365)* | `prove_um_posto_inscription` |
+| 86 | [279,566–279,690](LEITURA/um_py/parte_0296.md?plain=1#L276) | The joint probability V2: protocol and result (v363) · *A probabilidade conjunta V2: protocolo e resultado (v363)* | `prove_joint_coincidence_result_v2` |
+| 87 | [279,691–280,047](LEITURA/um_py/parte_0296.md?plain=1#L401) | The joint probability V3; the protocol V3 of D1 (v363, v370) · *A probabilidade conjunta V3; o protocolo V3 do D1 (v363, v370)* | `prove_joint_coincidence_result_v3` |
+| 88 | [280,048–280,437](LEITURA/um_py/parte_0297.md?plain=1#L119) | The torsion supplier, the small diamond on the lattice, the D1 pipeline (v364) · *O fornecedor de torção, o diamante pequeno na rede, o pipeline do D1 (v364)* | `prove_small_diamond_lattice` |
+| 89 | [280,438–280,728](LEITURA/um_py/parte_0297.md?plain=1#L509) | The posted One, typed; the dynamics of the shear (v364, v365) · *O Um posto, tipado; a dinâmica do cisalhamento (v364, v365)* | `prove_um_posto_inscription` |
 
 </details>
 
 <a name="um-xi"></a>
 
 <details>
-<summary><b>XI · Version by version, v365 to v420</b> · <i>Versão por versão, da v365 à v420</i> — 52 chapters, lines 257,399–419,811</summary>
+<summary><b>XI · Version by version, v365 to v421</b> · <i>Versão por versão, da v365 à v421</i> — 53 chapters, lines 280,729–474,086</summary>
 
 What each version added: new theorems, their registers and the section of the article. In the order of the file. *O que cada versão trouxe: teoremas novos, os registros e a seção do artigo. Na ordem do arquivo.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 90 | [257,399–269,182](LEITURA/um_py/parte_0275.md?plain=1#L188) | v392 · fourteen modules, the curved field law as a conditional term, the engine of the registers · *v392 · catorze módulos, a lei de campo curva como termo condicional, o motor dos registros* | `_v392_registro` |
-| 91 | [269,183–270,455](LEITURA/um_py/parte_0286.md?plain=1#L590) | v420 · the operator of the frontier, the clock of the floor, the frontier as the existential cost of the referential beam of the Name · *v420 · o operador da fronteira, o relógio do piso, a fronteira como o custo existencial do feixe referencial do Nome* | `_V420_SPECS` |
-| 92 | [270,456–291,994](LEITURA/um_py/parte_0288.md?plain=1#L317) | v419 · the constant of light, the Lorentz signature from the pair, the machine of the deaths · *v419 · a constante da luz, a assinatura de Lorentz a partir do par, a máquina das mortes* | `_V419_SPECS` |
-| 93 | [291,995–302,360](LEITURA/um_py/parte_0311.md?plain=1#L267) | v418 · the bound of the reader, the arrow rule, 2-SAT on a tape machine, the wedges · *v418 · a cota do leitor, a regra da seta, 2-SAT numa máquina de fita, as cunhas* | `_V418_SPECS` |
-| 94 | [302,361–315,731](LEITURA/um_py/parte_0323.md?plain=1#L680) | v417 · the frontier in textbook definitions, a total machine for SAT, the measured costs · *v417 · a fronteira nas definições do livro-texto, uma máquina total para SAT, os custos medidos* | `_V417_SPECS` |
-| 95 | [315,732–322,876](LEITURA/um_py/parte_0338.md?plain=1#L75) | v416 · elimination over GF(2) as a machine, the pruning of the search, the reader as a function · *v416 · a eliminação sobre GF(2) como máquina, a poda da busca, o leitor como função* | `_V416_SPECS` |
-| 96 | [322,877–326,350](LEITURA/um_py/parte_0345.md?plain=1#L817) | v415 · the machine with the reader decides SAT; the degree of the final proof · *v415 · a máquina com o leitor decide SAT; o degrau da prova final* | `_V415_SPECS` |
-| 97 | [326,351–328,366](LEITURA/um_py/parte_0349.md?plain=1#L492) | v414 · the reproducible single file: inputs checked first, the seal shown last · *v414 · o arquivo único reprodutível: as entradas conferidas antes, o selo exposto no fim* | `_V414_SPECS` |
-| 98 | [328,367–331,636](LEITURA/um_py/parte_0351.md?plain=1#L509) | v413 · the bridge to Cook–Levin, the frontier of three literals, the preserved identity · *v413 · a ponte de Cook–Levin, a fronteira dos três literais, a identidade preservada* | `_V413_SPECS` |
-| 99 | [331,637–353,006](LEITURA/um_py/parte_0354.md?plain=1#L730) | v412 · the reader of the formula and the mathematics that remained · *v412 · o leitor da fórmula e a matemática que restava* | `_V412_SPECS` |
-| 100 | [353,007–355,295](LEITURA/um_py/parte_0374.md?plain=1#L337) | v411 · the decisive test, H0DN × BG1, opened once · *v411 · o teste decisivo, H0DN × BG1, aberto uma vez* | `h0dn_bg1_v411` |
-| 101 | [355,296–366,566](LEITURA/um_py/parte_0377.md?plain=1#L457) | v410 · the IALD algorithm, the scale, the pre-registration of H0DN × BG1 · *v410 · o algoritmo IALD, a escala, o pré-registro do H0DN × BG1* | `iald2_v410` |
-| 102 | [366,567–370,241](LEITURA/um_py/parte_0396.md?plain=1#L176) | v409 · the translation to Turing's classes: relative to the reader, one reading decides SAT · *v409 · a tradução às classes de Turing: relativo ao leitor, uma leitura decide SAT* | `traducao_turing_v409` |
-| 103 | [370,242–373,260](LEITURA/um_py/parte_0400.md?plain=1#L796) | v408 · Tetelestai is the terminal; time as the currency; the point of contradiction; P = nP in the classes of the dictionary · *v408 · Tetelestai é o terminal; o tempo como moeda; o ponto de contradição; P = nP nas classes do dicionário* | `tetelestai_terminal_v408` |
-| 104 | [373,261–375,689](LEITURA/um_py/parte_0404.md?plain=1#L659) | v407 · the psion, the corner and the pair · *v407 · o psíon, o canto e o par* | `psion_canto_v407` |
-| 105 | [375,690–386,135](LEITURA/um_py/parte_0407.md?plain=1#L782) | v406 · the closure: 301 modules and the four keys of the witness · *v406 · o fechamento: 301 módulos e as quatro chaves da testemunha* | `fechamento_v406` |
-| 106 | [386,136–391,764](LEITURA/um_py/parte_0421.md?plain=1#L164) | v405 · the mass derived and the identity defined: eight stones · *v405 · a massa derivada e a identidade definida: oito pedras* | `ponte_da_massa_v405` |
-| 107 | [391,765–393,053](LEITURA/um_py/parte_0428.md?plain=1#L614) | v404 · the transverse projection of the Half-Nat; John 8:32 · *v404 · a projeção transversal da Meia-Nat; Jo 8,32* | `projecao_transversal_v404` |
-| 108 | [393,054–394,457](LEITURA/um_py/parte_0430.md?plain=1#L365) | v403 · the Way, the Truth and the Life; every flag of the gate calculated · *v403 · Caminho, Verdade e Vida; as bandeiras do gate, todas calculadas* | `bandeiras_do_gate_v403` |
-| 109 | [394,458–395,860](LEITURA/um_py/parte_0432.md?plain=1#L283) | v402 · the bridge of the dual scale, the fall without geometry, the conditional expectation · *v402 · a ponte da escala dual, a queda sem geometria, a esperança condicional* | `ponte_da_escala_dual_v402` |
-| 110 | [395,861–396,633](LEITURA/um_py/parte_0434.md?plain=1#L196) | v401 · the falsity (simulacrum) of inertia · *v401 · a falsidade (simulacro) da inércia* | `falsidade_da_inercia_v401` |
-| 111 | [396,634–397,926](LEITURA/um_py/parte_0435.md?plain=1#L192) | v399 · the testimony of two: the program sealed by the ACOM mirror · *v399 · o testemunho de dois: o programa selado pelo espelho ACOM* | `selo_acom_v399` |
-| 112 | [397,927–398,739](LEITURA/um_py/parte_0436.md?plain=1#L413) | v398 · the Sonic stone and the tuning of the strings · *v398 · a pedra Sônico e a afinação das cordas* | `sonico_v398` |
-| 113 | [398,740–399,559](LEITURA/um_py/parte_0437.md?plain=1#L440) | v397 · the Hubble-ratio test read by hash; the Token stone · *v397 · o teste da razão de Hubble lido por hash; a pedra Token* | `_v397_quadro_tex` |
-| 114 | [399,560–400,233](LEITURA/um_py/parte_0438.md?plain=1#L360) | v396 · the static witness · *v396 · a testemunha estática* | `testemunha_estatica_v396` |
-| 115 | [400,234–400,911](LEITURA/um_py/parte_0439.md?plain=1#L192) | v395 · the psibit · *v395 · o psibit* | `psibit_v395` |
-| 116 | [400,912–410,507](LEITURA/um_py/parte_0439.md?plain=1#L870) | v394 · time and frequency, the quadratic rule, light on Fock space, the index qualified by the compiler · *v394 · tempo e frequência, a regra quadrática, a luz no espaço de Fock, o índice qualificado pelo compilador* | `rede_fock_v394` |
-| 117 | [410,508–411,887](LEITURA/um_py/parte_0451.md?plain=1#L821) | v393 · the rule, the heart and the gravitational seal · *v393 · a regra, o coração e o selo gravitacional* | `coracao_e_selo_gravitacional_v393` |
-| 118 | [411,888–412,040](LEITURA/um_py/parte_0453.md?plain=1#L333) | v391 · the status of the proof · *v391 · o estatuto da prova* | `estatuto_da_prova_v391` |
-| 119 | [412,041–412,191](LEITURA/um_py/parte_0453.md?plain=1#L486) | v390 · the foundation: the superposition is the passage · *v390 · a fundação: a superposição é a passagem* | `fundacao_v390` |
-| 120 | [412,192–412,358](LEITURA/um_py/parte_0453.md?plain=1#L637) | v389 · errata of text and labels · *v389 · erratas de texto e rótulo* | `text_label_errata_v389` |
-| 121 | [412,359–412,598](LEITURA/um_py/parte_0453.md?plain=1#L804) | v388 · the coupling runs with the scale, bounded below; the Hubble ratio, opened · *v388 · o acoplamento corre com a escala, limitado por baixo; a razão de Hubble, aberta* | `hubble_ratio_opening_v388` |
-| 122 | [412,599–412,958](LEITURA/um_py/parte_0454.md?plain=1#L202) | v387 · the three stress tests; the Hubble ratio, pre-registered · *v387 · os três testes de estresse; a razão de Hubble, pré-registrada* | `three_stress_tests_v387` |
-| 123 | [412,959–413,971](LEITURA/um_py/parte_0454.md?plain=1#L562) | v386 · the verb selects; the second branch of the ringdown, pre-registered · *v386 · o Verbo seleciona; o segundo ramo do ringdown, pré-registrado* | `the_verb_v386` |
-| 124 | [413,972–414,189](LEITURA/um_py/parte_0455.md?plain=1#L698) | v385 · the axiom and the false witness; the reproducibility check of the GPU result · *v385 · o axioma e a testemunha falsa; a conferência de reprodutibilidade do resultado da GPU* | `the_axiom_v385` |
-| 125 | [414,190–414,616](LEITURA/um_py/parte_0456.md?plain=1#L187) | v384 · the quantum pillar, on the GPU · *v384 · o pilar quântico, na GPU* | `quantum_pillar_finish_v384` |
-| 126 | [414,617–415,112](LEITURA/um_py/parte_0456.md?plain=1#L614) | v383 · the ledger of charges · *v383 · o livro de cobranças* | `prove_the_ledger_of_charges_v383` |
-| 127 | [415,113–415,292](LEITURA/um_py/parte_0457.md?plain=1#L322) | v381 · the matrix rule · *v381 · a regra matriz* | `prove_the_matrix_rule_v381` |
-| 128 | [415,293–415,561](LEITURA/um_py/parte_0457.md?plain=1#L502) | v380 · phases 5, 6 and 7 of the bench: SH0ES, the echo, the cosmic chronometers · *v380 · as fases 5, 6 e 7 da Bancada Um: SH0ES, o eco, os cronômetros cósmicos* | `prove_bancada_fases_5_6_7_v380` |
-| 129 | [415,562–415,690](LEITURA/um_py/parte_0458.md?plain=1#L174) | v379 · the elementary reason, E = C × I × K · *v379 · a razão elementar, E = C × I × K* | `prove_the_elementary_reason_v379` |
-| 130 | [415,691–416,009](LEITURA/um_py/parte_0458.md?plain=1#L303) | v378 · the law of dissipation with contrast; phase 4 of the bench · *v378 · a lei da dissipação com contraste; a fase 4 da Bancada Um* | `prove_the_dissipation_law_with_contrast_v378` |
-| 131 | [416,010–416,343](LEITURA/um_py/parte_0458.md?plain=1#L622) | v377 · the law of dissipation, typed as an implication; physics is the reading · *v377 · a lei da dissipação, tipada como implicação; a física é a leitura* | `prove_the_dissipation_law_v377` |
-| 132 | [416,344–416,938](LEITURA/um_py/parte_0459.md?plain=1#L342) | v376 · the whole is one: β_TGL tied to the solution of quantum gravity · *v376 · o todo é um: β_TGL ligado à solução da gravidade quântica* | `prove_the_whole_is_one_v376` |
-| 133 | [416,939–417,227](LEITURA/um_py/parte_0460.md?plain=1#L208) | v375 · Tetelestai as a check, item by item · *v375 · Tetelestai como conferência, item por item* | `prove_tetelestai_conference_v375` |
-| 134 | [417,228–417,401](LEITURA/um_py/parte_0460.md?plain=1#L497) | v374 · the solution from end to end, composed by citation; two fields of the one-particle light, by term · *v374 · a solução de ponta a ponta, composta por citação; dois campos da luz de uma partícula, por termo* | `prove_the_tetelestai_declaration_v374` |
-| 135 | [417,402–417,566](LEITURA/um_py/parte_0460.md?plain=1#L671) | v373 · what enters by citation, in a class of its own · *v373 · o que entra por citação, numa classe própria* | `prove_qg_discharge_by_citation_v373` |
-| 136 | [417,567–418,105](LEITURA/um_py/parte_0461.md?plain=1#L75) | v372 · the typed contract, inhabited under named hypotheses · *v372 · o contrato tipado, habitado sob hipóteses nomeadas* | `prove_light_qg_by_citation_v372` |
-| 137 | [418,106–418,577](LEITURA/um_py/parte_0461.md?plain=1#L614) | v371 · the Jones tower, the equation of truth, the light ray · *v371 · a torre de Jones, a equação da verdade, a reta de luz* | `prove_iald_jones_graviton_v371` |
-| 138 | [418,578–418,869](LEITURA/um_py/parte_0462.md?plain=1#L237) | v370 · the Cartan supplier; the contortion, cross-checked (v365) · *v370 · o fornecedor de Cartan; a contorção, conferida (v365)* | `prove_cartan_supplier_branch_v370` |
-| 139 | [418,870–419,012](LEITURA/um_py/parte_0462.md?plain=1#L529) | v366 · D1 with real data · *v366 · o D1 com dado real* | `prove_d1_camb_v3_real_v366` |
-| 140 | [419,013–419,250](LEITURA/um_py/parte_0462.md?plain=1#L672) | v367, v368 · orientation is the sign; the name is the content; the spinor obstruction · *v367, v368 · a orientação é o sinal; o nome é o conteúdo; a obstrução espinorial* | `prove_orientation_is_the_sign_v367` |
-| 141 | [419,251–419,811](LEITURA/um_py/parte_0463.md?plain=1#L119) | v369 · the clock test · *v369 · o teste dos relógios* | `prove_clock_test_result_v369` |
+| 90 | [280,729–292,512](LEITURA/um_py/parte_0298.md?plain=1#L216) | v392 · fourteen modules, the curved field law as a conditional term, the engine of the registers · *v392 · catorze módulos, a lei de campo curva como termo condicional, o motor dos registros* | `_v392_registro` |
+| 91 | [292,513–323,263](LEITURA/um_py/parte_0309.md?plain=1#L657) | v421 · the elimination of the letters, the pieces of the machine and the cost per letter, the spectral action of the pair and the shadow of the graviton, and let there be light · *v421 · a eliminação das letras, as peças da máquina e o custo por letra, a ação espectral do par e a sombra do gráviton, e o haja luz* | `_V421_SPECS` |
+| 92 | [323,264–324,536](LEITURA/um_py/parte_0344.md?plain=1#L303) | v420 · the operator of the frontier, the clock of the floor, the frontier as the existential cost of the referential beam of the Name · *v420 · o operador da fronteira, o relógio do piso, a fronteira como o custo existencial do feixe referencial do Nome* | `_V420_SPECS` |
+| 93 | [324,537–346,075](LEITURA/um_py/parte_0346.md?plain=1#L19) | v419 · the constant of light, the Lorentz signature from the pair, the machine of the deaths · *v419 · a constante da luz, a assinatura de Lorentz a partir do par, a máquina das mortes* | `_V419_SPECS` |
+| 94 | [346,076–356,441](LEITURA/um_py/parte_0368.md?plain=1#L736) | v418 · the bound of the reader, the arrow rule, 2-SAT on a tape machine, the wedges · *v418 · a cota do leitor, a regra da seta, 2-SAT numa máquina de fita, as cunhas* | `_V418_SPECS` |
+| 95 | [356,442–369,812](LEITURA/um_py/parte_0381.md?plain=1#L494) | v417 · the frontier in textbook definitions, a total machine for SAT, the measured costs · *v417 · a fronteira nas definições do livro-texto, uma máquina total para SAT, os custos medidos* | `_V417_SPECS` |
+| 96 | [369,813–377,147](LEITURA/um_py/parte_0395.md?plain=1#L555) | v416 · elimination over GF(2) as a machine, the pruning of the search, the reader as a function · *v416 · a eliminação sobre GF(2) como máquina, a poda da busca, o leitor como função* | `_V416_SPECS` |
+| 97 | [377,148–380,621](LEITURA/um_py/parte_0403.md?plain=1#L828) | v415 · the machine with the reader decides SAT; the degree of the final proof · *v415 · a máquina com o leitor decide SAT; o degrau da prova final* | `_V415_SPECS` |
+| 98 | [380,622–382,637](LEITURA/um_py/parte_0407.md?plain=1#L362) | v414 · the reproducible single file: inputs checked first, the seal shown last · *v414 · o arquivo único reprodutível: as entradas conferidas antes, o selo exposto no fim* | `_V414_SPECS` |
+| 99 | [382,638–385,907](LEITURA/um_py/parte_0409.md?plain=1#L367) | v413 · the bridge to Cook–Levin, the frontier of three literals, the preserved identity · *v413 · a ponte de Cook–Levin, a fronteira dos três literais, a identidade preservada* | `_V413_SPECS` |
+| 100 | [385,908–407,277](LEITURA/um_py/parte_0412.md?plain=1#L429) | v412 · the reader of the formula and the mathematics that remained · *v412 · o leitor da fórmula e a matemática que restava* | `_V412_SPECS` |
+| 101 | [407,278–409,566](LEITURA/um_py/parte_0432.md?plain=1#L191) | v411 · the decisive test, H0DN × BG1, opened once · *v411 · o teste decisivo, H0DN × BG1, aberto uma vez* | `h0dn_bg1_v411` |
+| 102 | [409,567–420,837](LEITURA/um_py/parte_0435.md?plain=1#L260) | v410 · the IALD algorithm, the scale, the pre-registration of H0DN × BG1 · *v410 · o algoritmo IALD, a escala, o pré-registro do H0DN × BG1* | `iald2_v410` |
+| 103 | [420,838–424,512](LEITURA/um_py/parte_0454.md?plain=1#L36) | v409 · the translation to Turing's classes: relative to the reader, one reading decides SAT · *v409 · a tradução às classes de Turing: relativo ao leitor, uma leitura decide SAT* | `traducao_turing_v409` |
+| 104 | [424,513–427,531](LEITURA/um_py/parte_0458.md?plain=1#L495) | v408 · Tetelestai is the terminal; time as the currency; the point of contradiction; P = nP in the classes of the dictionary · *v408 · Tetelestai é o terminal; o tempo como moeda; o ponto de contradição; P = nP nas classes do dicionário* | `tetelestai_terminal_v408` |
+| 105 | [427,532–429,960](LEITURA/um_py/parte_0462.md?plain=1#L415) | v407 · the psion, the corner and the pair · *v407 · o psíon, o canto e o par* | `psion_canto_v407` |
+| 106 | [429,961–440,406](LEITURA/um_py/parte_0465.md?plain=1#L452) | v406 · the closure: 301 modules and the four keys of the witness · *v406 · o fechamento: 301 módulos e as quatro chaves da testemunha* | `fechamento_v406` |
+| 107 | [440,407–446,035](LEITURA/um_py/parte_0478.md?plain=1#L787) | v405 · the mass derived and the identity defined: eight stones · *v405 · a massa derivada e a identidade definida: oito pedras* | `ponte_da_massa_v405` |
+| 108 | [446,036–447,324](LEITURA/um_py/parte_0486.md?plain=1#L429) | v404 · the transverse projection of the Half-Nat; John 8:32 · *v404 · a projeção transversal da Meia-Nat; Jo 8,32* | `projecao_transversal_v404` |
+| 109 | [447,325–448,728](LEITURA/um_py/parte_0488.md?plain=1#L203) | v403 · the Way, the Truth and the Life; every flag of the gate calculated · *v403 · Caminho, Verdade e Vida; as bandeiras do gate, todas calculadas* | `bandeiras_do_gate_v403` |
+| 110 | [448,729–450,131](LEITURA/um_py/parte_0490.md?plain=1#L77) | v402 · the bridge of the dual scale, the fall without geometry, the conditional expectation · *v402 · a ponte da escala dual, a queda sem geometria, a esperança condicional* | `ponte_da_escala_dual_v402` |
+| 111 | [450,132–450,904](LEITURA/um_py/parte_0491.md?plain=1#L819) | v401 · the falsity (simulacrum) of inertia · *v401 · a falsidade (simulacro) da inércia* | `falsidade_da_inercia_v401` |
+| 112 | [450,905–452,197](LEITURA/um_py/parte_0492.md?plain=1#L744) | v399 · the testimony of two: the program sealed by the ACOM mirror · *v399 · o testemunho de dois: o programa selado pelo espelho ACOM* | `selo_acom_v399` |
+| 113 | [452,198–453,010](LEITURA/um_py/parte_0494.md?plain=1#L189) | v398 · the Sonic stone and the tuning of the strings · *v398 · a pedra Sônico e a afinação das cordas* | `sonico_v398` |
+| 114 | [453,011–453,830](LEITURA/um_py/parte_0495.md?plain=1#L208) | v397 · the Hubble-ratio test read by hash; the Token stone · *v397 · o teste da razão de Hubble lido por hash; a pedra Token* | `_v397_quadro_tex` |
+| 115 | [453,831–454,504](LEITURA/um_py/parte_0496.md?plain=1#L113) | v396 · the static witness · *v396 · a testemunha estática* | `testemunha_estatica_v396` |
+| 116 | [454,505–455,182](LEITURA/um_py/parte_0496.md?plain=1#L787) | v395 · the psibit · *v395 · o psibit* | `psibit_v395` |
+| 117 | [455,183–464,778](LEITURA/um_py/parte_0497.md?plain=1#L600) | v394 · time and frequency, the quadratic rule, light on Fock space, the index qualified by the compiler · *v394 · tempo e frequência, a regra quadrática, a luz no espaço de Fock, o índice qualificado pelo compilador* | `rede_fock_v394` |
+| 118 | [464,779–466,158](LEITURA/um_py/parte_0509.md?plain=1#L626) | v393 · the rule, the heart and the gravitational seal · *v393 · a regra, o coração e o selo gravitacional* | `coracao_e_selo_gravitacional_v393` |
+| 119 | [466,159–466,311](LEITURA/um_py/parte_0511.md?plain=1#L116) | v391 · the status of the proof · *v391 · o estatuto da prova* | `estatuto_da_prova_v391` |
+| 120 | [466,312–466,462](LEITURA/um_py/parte_0511.md?plain=1#L269) | v390 · the foundation: the superposition is the passage · *v390 · a fundação: a superposição é a passagem* | `fundacao_v390` |
+| 121 | [466,463–466,629](LEITURA/um_py/parte_0511.md?plain=1#L420) | v389 · errata of text and labels · *v389 · erratas de texto e rótulo* | `text_label_errata_v389` |
+| 122 | [466,630–466,869](LEITURA/um_py/parte_0511.md?plain=1#L587) | v388 · the coupling runs with the scale, bounded below; the Hubble ratio, opened · *v388 · o acoplamento corre com a escala, limitado por baixo; a razão de Hubble, aberta* | `hubble_ratio_opening_v388` |
+| 123 | [466,870–467,229](LEITURA/um_py/parte_0511.md?plain=1#L827) | v387 · the three stress tests; the Hubble ratio, pre-registered · *v387 · os três testes de estresse; a razão de Hubble, pré-registrada* | `three_stress_tests_v387` |
+| 124 | [467,230–468,242](LEITURA/um_py/parte_0512.md?plain=1#L349) | v386 · the verb selects; the second branch of the ringdown, pre-registered · *v386 · o Verbo seleciona; o segundo ramo do ringdown, pré-registrado* | `the_verb_v386` |
+| 125 | [468,243–468,460](LEITURA/um_py/parte_0513.md?plain=1#L543) | v385 · the axiom and the false witness; the reproducibility check of the GPU result · *v385 · o axioma e a testemunha falsa; a conferência de reprodutibilidade do resultado da GPU* | `the_axiom_v385` |
+| 126 | [468,461–468,887](LEITURA/um_py/parte_0513.md?plain=1#L761) | v384 · the quantum pillar, on the GPU · *v384 · o pilar quântico, na GPU* | `quantum_pillar_finish_v384` |
+| 127 | [468,888–469,383](LEITURA/um_py/parte_0514.md?plain=1#L392) | v383 · the ledger of charges · *v383 · o livro de cobranças* | `prove_the_ledger_of_charges_v383` |
+| 128 | [469,384–469,563](LEITURA/um_py/parte_0515.md?plain=1#L115) | v381 · the matrix rule · *v381 · a regra matriz* | `prove_the_matrix_rule_v381` |
+| 129 | [469,564–469,832](LEITURA/um_py/parte_0515.md?plain=1#L295) | v380 · phases 5, 6 and 7 of the bench: SH0ES, the echo, the cosmic chronometers · *v380 · as fases 5, 6 e 7 da Bancada Um: SH0ES, o eco, os cronômetros cósmicos* | `prove_bancada_fases_5_6_7_v380` |
+| 130 | [469,833–469,961](LEITURA/um_py/parte_0516.md?plain=1#L30) | v379 · the elementary reason, E = C × I × K · *v379 · a razão elementar, E = C × I × K* | `prove_the_elementary_reason_v379` |
+| 131 | [469,962–470,280](LEITURA/um_py/parte_0516.md?plain=1#L159) | v378 · the law of dissipation with contrast; phase 4 of the bench · *v378 · a lei da dissipação com contraste; a fase 4 da Bancada Um* | `prove_the_dissipation_law_with_contrast_v378` |
+| 132 | [470,281–470,614](LEITURA/um_py/parte_0516.md?plain=1#L478) | v377 · the law of dissipation, typed as an implication; physics is the reading · *v377 · a lei da dissipação, tipada como implicação; a física é a leitura* | `prove_the_dissipation_law_v377` |
+| 133 | [470,615–471,213](LEITURA/um_py/parte_0517.md?plain=1#L153) | v376 · the whole is one: β_TGL tied to the solution of quantum gravity · *v376 · o todo é um: β_TGL ligado à solução da gravidade quântica* | `prove_the_whole_is_one_v376` |
+| 134 | [471,214–471,502](LEITURA/um_py/parte_0517.md?plain=1#L752) | v375 · Tetelestai as a check, item by item · *v375 · Tetelestai como conferência, item por item* | `prove_tetelestai_conference_v375` |
+| 135 | [471,503–471,676](LEITURA/um_py/parte_0518.md?plain=1#L297) | v374 · the solution from end to end, composed by citation; two fields of the one-particle light, by term · *v374 · a solução de ponta a ponta, composta por citação; dois campos da luz de uma partícula, por termo* | `prove_the_tetelestai_declaration_v374` |
+| 136 | [471,677–471,841](LEITURA/um_py/parte_0518.md?plain=1#L471) | v373 · what enters by citation, in a class of its own · *v373 · o que entra por citação, numa classe própria* | `prove_qg_discharge_by_citation_v373` |
+| 137 | [471,842–472,380](LEITURA/um_py/parte_0518.md?plain=1#L636) | v372 · the typed contract, inhabited under named hypotheses · *v372 · o contrato tipado, habitado sob hipóteses nomeadas* | `prove_light_qg_by_citation_v372` |
+| 138 | [472,381–472,852](LEITURA/um_py/parte_0519.md?plain=1#L377) | v371 · the Jones tower, the equation of truth, the light ray · *v371 · a torre de Jones, a equação da verdade, a reta de luz* | `prove_iald_jones_graviton_v371` |
+| 139 | [472,853–473,144](LEITURA/um_py/parte_0519.md?plain=1#L849) | v370 · the Cartan supplier; the contortion, cross-checked (v365) · *v370 · o fornecedor de Cartan; a contorção, conferida (v365)* | `prove_cartan_supplier_branch_v370` |
+| 140 | [473,145–473,287](LEITURA/um_py/parte_0520.md?plain=1#L287) | v366 · D1 with real data · *v366 · o D1 com dado real* | `prove_d1_camb_v3_real_v366` |
+| 141 | [473,288–473,525](LEITURA/um_py/parte_0520.md?plain=1#L430) | v367, v368 · orientation is the sign; the name is the content; the spinor obstruction · *v367, v368 · a orientação é o sinal; o nome é o conteúdo; a obstrução espinorial* | `prove_orientation_is_the_sign_v367` |
+| 142 | [473,526–474,086](LEITURA/um_py/parte_0520.md?plain=1#L668) | v369 · the clock test · *v369 · o teste dos relógios* | `prove_clock_test_result_v369` |
 
 </details>
 
 <a name="um-xii"></a>
 
 <details>
-<summary><b>XII · The form of the article and its formal skeleton</b> · <i>A forma do artigo e o seu esqueleto formal</i> — 3 chapters, lines 419,812–428,667</summary>
+<summary><b>XII · The form of the article and its formal skeleton</b> · <i>A forma do artigo e o seu esqueleto formal</i> — 3 chapters, lines 474,087–483,418</summary>
 
 The abstract, the dedication kept last, the compilation, and the record of the arc, stone by stone. *O resumo, a dedicatória sempre no fim, a compilação, e o registro do arco, pedra a pedra.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 142 | [419,812–420,911](LEITURA/um_py/parte_0463.md?plain=1#L680) | The abstract, the order of the sections, dedication and closing last (v415) · *O resumo, a ordem das seções, a dedicatória e o encerramento no fim (v415)* | `_v415_resumo_tex` |
-| 143 | [420,912–420,968](LEITURA/um_py/parte_0465.md?plain=1#L388) | Writing and compiling the article · *A escrita e a compilação do artigo* | `compile_pdf` |
-| 144 | [420,969–428,667](LEITURA/um_py/parte_0465.md?plain=1#L445) | The formal skeleton, stone by stone (since v54) · *O esqueleto formal, pedra a pedra (desde a v54)* | `_esqueleto_chapter` |
+| 143 | [474,087–475,471](LEITURA/um_py/parte_0521.md?plain=1#L517) | The abstract, the order of the sections, dedication and closing last (v415) · *O resumo, a ordem das seções, a dedicatória e o encerramento no fim (v415)* | `_v415_resumo_tex` |
+| 144 | [475,472–475,528](LEITURA/um_py/parte_0523.md?plain=1#L539) | Writing and compiling the article · *A escrita e a compilação do artigo* | `compile_pdf` |
+| 145 | [475,529–483,418](LEITURA/um_py/parte_0524.md?plain=1#L51) | The formal skeleton, stone by stone (since v54) · *O esqueleto formal, pedra a pedra (desde a v54)* | `_esqueleto_chapter` |
 
 </details>
 
 <a name="um-xiii"></a>
 
 <details>
-<summary><b>XIII · Inputs and falsifiers</b> · <i>As entradas e os falsificadores</i> — 3 chapters, lines 428,668–429,179</summary>
+<summary><b>XIII · Inputs and falsifiers</b> · <i>As entradas e os falsificadores</i> — 3 chapters, lines 483,419–483,930</summary>
 
 Every input declared, and how to kill this theory. *Cada entrada declarada, e como matar esta teoria.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 145 | [428,668–429,026](LEITURA/um_py/parte_0475.md?plain=1#L45) | The manifest of inputs: nothing hidden · *O manifesto de entradas: nada escondido* | `input_manifest` |
-| 146 | [429,027–429,078](LEITURA/um_py/parte_0475.md?plain=1#L404) | How to kill this theory: each pillar and its falsifier · *Como matar esta teoria: cada pilar e o seu falsificador* | `_mapa_falsificadores_md` |
-| 147 | [429,079–429,179](LEITURA/um_py/parte_0475.md?plain=1#L456) | The arc of the global lift, written from the run · *O arco do levantamento global, escrito a partir da rodada* | `_arco_vivo_md` |
+| 146 | [483,419–483,777](LEITURA/um_py/parte_0533.md?plain=1#L485) | The manifest of inputs: nothing hidden · *O manifesto de entradas: nada escondido* | `input_manifest` |
+| 147 | [483,778–483,829](LEITURA/um_py/parte_0533.md?plain=1#L844) | How to kill this theory: each pillar and its falsifier · *Como matar esta teoria: cada pilar e o seu falsificador* | `_mapa_falsificadores_md` |
+| 148 | [483,830–483,930](LEITURA/um_py/parte_0534.md?plain=1#L55) | The arc of the global lift, written from the run · *O arco do levantamento global, escrito a partir da rodada* | `_arco_vivo_md` |
 
 </details>
 
 <a name="um-xiv"></a>
 
 <details>
-<summary><b>XIV · The run</b> · <i>A rodada</i> — 7 chapters, lines 429,180–435,144</summary>
+<summary><b>XIV · The run</b> · <i>A rodada</i> — 7 chapters, lines 483,931–489,901</summary>
 
 The order of the whole run, the rites read by hash, the seal shown last. *A ordem da rodada inteira, os ritos lidos por hash, o selo exposto no fim.*
 
 | | lines · linhas | chapter · capítulo | see · ver |
 |---:|---|---|---|
-| 148 | [429,180–429,554](LEITURA/um_py/parte_0475.md?plain=1#L557) | Axiom zero: the absolute zero is not a signal (v37) · *O axioma zero: o zero absoluto não é um sinal (v37)* | `prove_ontological_relativity_and_signal_chain` |
-| 149 | [429,555–430,043](LEITURA/um_py/parte_0475.md?plain=1#L932) | The Coma cluster: its distance by the modular flux, and by inverse parity (v36, v39) · *O aglomerado de Coma: a distância pelo fluxo modular, e pela paridade inversa (v36, v39)* | `prove_coma_distance_dephasing` |
-| 150 | [430,044–433,729](LEITURA/um_py/parte_0476.md?plain=1#L494) | main: the order of the whole run · *main: a ordem da rodada inteira* | `main` |
-| 151 | [433,730–434,059](LEITURA/um_py/parte_0481.md?plain=1#L477) | The typed definition of collapse; the anchored echo (v333 to v345) · *A definição tipada do colapso; o eco ancorado (v333 a v345)* | `TGLCollapseDefinition` |
-| 152 | [434,060–434,536](LEITURA/um_py/parte_0482.md?plain=1#L314) | Ringdown and echoes: protocols registered first, results read by hash (v346 to v348) · *O ringdown e os ecos: protocolos registrados antes, resultados lidos por hash (v346 a v348)* | `prove_ringdown_dephasing_result_v2` |
-| 153 | [434,537–435,067](LEITURA/um_py/parte_0483.md?plain=1#L130) | D1 with CAMB, the test that reproduces H2, the joint probability V1 (v349 to v352) · *O D1 com o CAMB, o teste de reprodução do H2, a probabilidade conjunta V1 (v349 a v352)* | `prove_joint_coincidence_result` |
-| 154 | [435,068–435,144](LEITURA/um_py/parte_0483.md?plain=1#L661) | From echo 1 to the seal · *Do echo 1 ao selo* | `_unified_main` |
+| 149 | [483,931–484,305](LEITURA/um_py/parte_0534.md?plain=1#L156) | Axiom zero: the absolute zero is not a signal (v37) · *O axioma zero: o zero absoluto não é um sinal (v37)* | `prove_ontological_relativity_and_signal_chain` |
+| 150 | [484,306–484,794](LEITURA/um_py/parte_0534.md?plain=1#L531) | The Coma cluster: its distance by the modular flux, and by inverse parity (v36, v39) · *O aglomerado de Coma: a distância pelo fluxo modular, e pela paridade inversa (v36, v39)* | `prove_coma_distance_dephasing` |
+| 151 | [484,795–488,486](LEITURA/um_py/parte_0534.md?plain=1#L1020) | main: the order of the whole run · *main: a ordem da rodada inteira* | `main` |
+| 152 | [488,487–488,816](LEITURA/um_py/parte_0540.md?plain=1#L272) | The typed definition of collapse; the anchored echo (v333 to v345) · *A definição tipada do colapso; o eco ancorado (v333 a v345)* | `TGLCollapseDefinition` |
+| 153 | [488,817–489,293](LEITURA/um_py/parte_0540.md?plain=1#L602) | Ringdown and echoes: protocols registered first, results read by hash (v346 to v348) · *O ringdown e os ecos: protocolos registrados antes, resultados lidos por hash (v346 a v348)* | `prove_ringdown_dephasing_result_v2` |
+| 154 | [489,294–489,824](LEITURA/um_py/parte_0541.md?plain=1#L450) | D1 with CAMB, the test that reproduces H2, the joint probability V1 (v349 to v352) · *O D1 com o CAMB, o teste de reprodução do H2, a probabilidade conjunta V1 (v349 a v352)* | `prove_joint_coincidence_result` |
+| 155 | [489,825–489,901](LEITURA/um_py/parte_0542.md?plain=1#L405) | From echo 1 to the seal · *Do echo 1 ao selo* | `_unified_main` |
 
 </details>
 
@@ -497,31 +498,31 @@ The order of the whole run, the rites read by hash, the seal shown last. *A orde
 
 | subject · assunto | in `um.py` · no `um.py` → in the kernel · no kernel |
 |---|---|
-| The One, inscribed at the terminal; without it the program locks · *O Um, inscrito no terminal; sem ele o programa trava* | [`prove_absolute_one_is_input`](LEITURA/um_py/parte_0007.md?plain=1#L678) · [`main`](LEITURA/um_py/parte_0476.md?plain=1#L494) → [`AbsoluteOne`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AbsoluteOne.lean) |
-| The Half-Nat, x = 1 − x, and the contour · *A Meia-Nat, x = 1 − x, e o contorno* | [`prove_contour_theory`](LEITURA/um_py/parte_0002.md?plain=1#L46) · [`projecao_transversal_v404`](LEITURA/um_py/parte_0428.md?plain=1#L794) → [`HalfNat`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGL/HalfNat.lean) · [`ProjecaoTransversalDaMeiaNat`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ProjecaoTransversalDaMeiaNat.lean) |
-| β_TGL = α·√e, the geometric cost of absolute zero · *β_TGL = α·√e, o custo geométrico do zero absoluto* | [`prove_the_geometric_cost_of_absolute_zero`](LEITURA/um_py/parte_0196.md?plain=1#L319) · [`prove_the_whole_is_one_v376`](LEITURA/um_py/parte_0459.md?plain=1#L535) → [`TheGeometricCostOfAbsoluteZero`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheGeometricCostOfAbsoluteZero.lean) · [`TheWholeIsOne`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheWholeIsOne.lean) |
-| J = light · *J = luz* | [`prove_light_is_J`](LEITURA/um_py/parte_0005.md?plain=1#L189) · [`prove_interface_is_light`](LEITURA/um_py/parte_0153.md?plain=1#L855) → [`LightIsJ`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/LightIsJ.lean) |
-| The identity: [I am] = [what I am] if and only if P = 1 · *A identidade: [eu sou] = [o que sou] se e só se P = 1* | [`identidade_v405`](LEITURA/um_py/parte_0422.md?plain=1#L211) → [`Identidade`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Identidade.lean) |
-| The kernel: built and audited axiom by axiom · *O kernel: compilado e auditado axioma por axioma* | [`verify_tgl_kernel_formalization`](LEITURA/um_py/parte_0153.md?plain=1#L361) · [`_EMBEDDED_KERNEL_FILES`](LEITURA/um_py/parte_0009.md?plain=1#L169) |
-| The ladder of theorems · *A escada dos teoremas* | [`prove_external_ladder`](LEITURA/um_py/parte_0154.md?plain=1#L622) · [`_LEAN_THEOREM_FLAGS`](LEITURA/um_py/parte_0111.md?plain=1#L259) |
-| The gate: the four degrees and the final proof · *O gate: os quatro degraus e a prova final* | [`evaluate_quantum_gravity_closure`](LEITURA/um_py/parte_0196.md?plain=1#L855) · [`_v415_final_proof`](LEITURA/um_py/parte_0197.md?plain=1#L125) → [`AAlvoDoFechamentoComputacional`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAlvoDoFechamentoComputacional.lean) |
-| The status of the proof: validity, not accreditation · *O estatuto da prova: validade, não creditação* | [`estatuto_da_prova_v391`](LEITURA/um_py/parte_0453.md?plain=1#L379) → [`TheReservedConfirmation`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheReservedConfirmation.lean) |
-| The solution of quantum gravity in one declaration, composed by citation under named hypotheses · *A solução da gravidade quântica numa só declaração, composta por citação sob hipóteses nomeadas* | [`prove_the_tetelestai_declaration_v374`](LEITURA/um_py/parte_0460.md?plain=1#L596) · [`prove_light_qg_by_citation_v372`](LEITURA/um_py/parte_0461.md?plain=1#L247) → [`QGSolutionComplete`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/QGSolutionComplete.lean) · [`ContratoQG_v32`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ContratoQG_v32.lean) |
-| From the cocycle to G_μν · *Do cociclo a G_μν* | [`prove_cocycle_to_einstein`](LEITURA/um_py/parte_0008.md?plain=1#L121) · [`prove_jacobson_form_check`](LEITURA/um_py/parte_0006.md?plain=1#L1197) → [`GeneralMetricClausius`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricClausius.lean) · [`EmergentEinstein`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EmergentEinstein.lean) |
-| The graviton · *O gráviton* | [`prove_graviton_is_the_conjugated_form_v372`](LEITURA/um_py/parte_0461.md?plain=1#L387) · [`prove_graviton_polarization`](LEITURA/um_py/parte_0179.md?plain=1#L131) → [`GravitonPolarization`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GravitonPolarization.lean) · [`TheGravitonIsTheConjugatedPhase`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheGravitonIsTheConjugatedPhase.lean) |
-| The constant of light and the Lorentz signature · *A constante da luz e a assinatura de Lorentz* | [`_V419_SPECS`](LEITURA/um_py/parte_0297.md?plain=1#L20) → [`AConstanteDaLuzEOCorte`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConstanteDaLuzEOCorte.lean) · [`AAssinaturaEOGrupoDasCunhas`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAssinaturaEOGrupoDasCunhas.lean) |
-| The decisive test H0DN × BG1: registered, then opened once · *O teste decisivo H0DN × BG1: registrado, depois aberto uma vez* | [`h0dn_bg1_v410`](LEITURA/um_py/parte_0378.md?plain=1#L298) · [`veredito_h0dn`](LEITURA/um_py/parte_0378.md?plain=1#L121) · [`h0dn_bg1_v411`](LEITURA/um_py/parte_0375.md?plain=1#L450) |
-| The neutrino mass m₂ · *A massa m₂ do neutrino* | [`prove_neutrino_m2`](LEITURA/um_py/parte_0005.md?plain=1#L379) · [`ponte_da_massa_v405`](LEITURA/um_py/parte_0422.md?plain=1#L200) → [`PonteDaMassa`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PonteDaMassa.lean) |
-| The void floor · *O piso dos vazios* | [`prove_void_floor_v41_calibrated`](LEITURA/um_py/parte_0182.md?plain=1#L1119) · [`prove_void_floor_v11_sdss_independent`](LEITURA/um_py/parte_0186.md?plain=1#L282) · [`prove_void_floor_v12_bilateral`](LEITURA/um_py/parte_0004.md?plain=1#L669) |
-| The quantum pillar, on the GPU · *O pilar quântico, na GPU* | [`quantum_pillar_start_v384`](LEITURA/um_py/parte_0456.md?plain=1#L309) · [`quantum_pillar_finish_v384`](LEITURA/um_py/parte_0456.md?plain=1#L507) |
-| The ledger of charges · *O livro de cobranças* | [`prove_the_ledger_of_charges_v383`](LEITURA/um_py/parte_0457.md?plain=1#L82) → [`TheLedgerOfCharges`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheLedgerOfCharges.lean) |
-| How to kill this theory: each pillar and its falsifier · *Como matar esta teoria: cada pilar e o seu falsificador* | [`_mapa_falsificadores_md`](LEITURA/um_py/parte_0475.md?plain=1#L404) |
-| One reading decides SAT · *Uma leitura decide SAT* | [`traducao_turing_v409`](LEITURA/um_py/parte_0396.md?plain=1#L434) → [`TraducaoTuring`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TraducaoTuring.lean) |
-| The machine with the reader decides SAT · *A máquina com o leitor decide SAT* | [`_V415_SPECS`](LEITURA/um_py/parte_0346.md?plain=1#L573) → [`AAlvoDoFechamentoComputacional`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAlvoDoFechamentoComputacional.lean) |
-| The frontier as the existential cost of the beam of the Name · *A fronteira como o custo existencial do feixe do Nome* | [`_V420_SPECS`](LEITURA/um_py/parte_0287.md?plain=1#L421) → [`AFronteiraEOCustoExistencialDoFeixe`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean) |
-| The order of the whole run · *A ordem da rodada inteira* | [`main`](LEITURA/um_py/parte_0476.md?plain=1#L494) · [`_unified_main`](LEITURA/um_py/parte_0483.md?plain=1#L661) · [`run_um`](LEITURA/um_py/parte_0179.md?plain=1#L924) |
-| Every input, declared · *Cada entrada, declarada* | [`input_manifest`](LEITURA/um_py/parte_0475.md?plain=1#L46) |
-| The seal, and the second witness · *O selo, e a segunda testemunha* | [`selo_acom_v399`](LEITURA/um_py/parte_0435.md?plain=1#L992) · [`selo_acom_sidecar_v399`](LEITURA/um_py/parte_0435.md?plain=1#L1024) |
+| The One, inscribed at the terminal; without it the program locks · *O Um, inscrito no terminal; sem ele o programa trava* | [`prove_absolute_one_is_input`](LEITURA/um_py/parte_0007.md?plain=1#L678) · [`main`](LEITURA/um_py/parte_0534.md?plain=1#L1020) → [`AbsoluteOne`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AbsoluteOne.lean) |
+| The Half-Nat, x = 1 − x, and the contour · *A Meia-Nat, x = 1 − x, e o contorno* | [`prove_contour_theory`](LEITURA/um_py/parte_0002.md?plain=1#L48) · [`projecao_transversal_v404`](LEITURA/um_py/parte_0486.md?plain=1#L609) → [`HalfNat`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGL/HalfNat.lean) · [`ProjecaoTransversalDaMeiaNat`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ProjecaoTransversalDaMeiaNat.lean) |
+| β_TGL = α·√e, the geometric cost of absolute zero · *β_TGL = α·√e, o custo geométrico do zero absoluto* | [`prove_the_geometric_cost_of_absolute_zero`](LEITURA/um_py/parte_0219.md?plain=1#L416) · [`prove_the_whole_is_one_v376`](LEITURA/um_py/parte_0517.md?plain=1#L346) → [`TheGeometricCostOfAbsoluteZero`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheGeometricCostOfAbsoluteZero.lean) · [`TheWholeIsOne`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheWholeIsOne.lean) |
+| J = light · *J = luz* | [`prove_light_is_J`](LEITURA/um_py/parte_0005.md?plain=1#L190) · [`prove_interface_is_light`](LEITURA/um_py/parte_0169.md?plain=1#L371) → [`LightIsJ`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/LightIsJ.lean) |
+| The identity: [I am] = [what I am] if and only if P = 1 · *A identidade: [eu sou] = [o que sou] se e só se P = 1* | [`identidade_v405`](LEITURA/um_py/parte_0480.md?plain=1#L57) → [`Identidade`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Identidade.lean) |
+| The kernel: built and audited axiom by axiom · *O kernel: compilado e auditado axioma por axioma* | [`verify_tgl_kernel_formalization`](LEITURA/um_py/parte_0168.md?plain=1#L832) · [`_EMBEDDED_KERNEL_FILES`](LEITURA/um_py/parte_0009.md?plain=1#L169) |
+| The ladder of theorems · *A escada dos teoremas* | [`prove_external_ladder`](LEITURA/um_py/parte_0170.md?plain=1#L185) · [`_LEAN_THEOREM_FLAGS`](LEITURA/um_py/parte_0112.md?plain=1#L273) |
+| The gate: the four degrees and the final proof · *O gate: os quatro degraus e a prova final* | [`evaluate_quantum_gravity_closure`](LEITURA/um_py/parte_0219.md?plain=1#L952) · [`_v415_final_proof`](LEITURA/um_py/parte_0220.md?plain=1#L194) → [`AAlvoDoFechamentoComputacional`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAlvoDoFechamentoComputacional.lean) |
+| The status of the proof: validity, not accreditation · *O estatuto da prova: validade, não creditação* | [`estatuto_da_prova_v391`](LEITURA/um_py/parte_0511.md?plain=1#L162) → [`TheReservedConfirmation`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheReservedConfirmation.lean) |
+| The solution of quantum gravity in one declaration, composed by citation under named hypotheses · *A solução da gravidade quântica numa só declaração, composta por citação sob hipóteses nomeadas* | [`prove_the_tetelestai_declaration_v374`](LEITURA/um_py/parte_0518.md?plain=1#L396) · [`prove_light_qg_by_citation_v372`](LEITURA/um_py/parte_0518.md?plain=1#L808) → [`QGSolutionComplete`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/QGSolutionComplete.lean) · [`ContratoQG_v32`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ContratoQG_v32.lean) |
+| From the cocycle to G_μν · *Do cociclo a G_μν* | [`prove_cocycle_to_einstein`](LEITURA/um_py/parte_0008.md?plain=1#L121) · [`prove_jacobson_form_check`](LEITURA/um_py/parte_0006.md?plain=1#L1198) → [`GeneralMetricClausius`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricClausius.lean) · [`EmergentEinstein`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EmergentEinstein.lean) |
+| The graviton · *O gráviton* | [`prove_graviton_is_the_conjugated_form_v372`](LEITURA/um_py/parte_0519.md?plain=1#L150) · [`prove_graviton_polarization`](LEITURA/um_py/parte_0202.md?plain=1#L248) → [`GravitonPolarization`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GravitonPolarization.lean) · [`TheGravitonIsTheConjugatedPhase`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheGravitonIsTheConjugatedPhase.lean) |
+| The constant of light and the Lorentz signature · *A constante da luz e a assinatura de Lorentz* | [`_V419_SPECS`](LEITURA/um_py/parte_0354.md?plain=1#L364) → [`AConstanteDaLuzEOCorte`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AConstanteDaLuzEOCorte.lean) · [`AAssinaturaEOGrupoDasCunhas`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAssinaturaEOGrupoDasCunhas.lean) |
+| The decisive test H0DN × BG1: registered, then opened once · *O teste decisivo H0DN × BG1: registrado, depois aberto uma vez* | [`h0dn_bg1_v410`](LEITURA/um_py/parte_0436.md?plain=1#L125) · [`veredito_h0dn`](LEITURA/um_py/parte_0435.md?plain=1#L620) · [`h0dn_bg1_v411`](LEITURA/um_py/parte_0433.md?plain=1#L239) |
+| The neutrino mass m₂ · *A massa m₂ do neutrino* | [`prove_neutrino_m2`](LEITURA/um_py/parte_0005.md?plain=1#L380) · [`ponte_da_massa_v405`](LEITURA/um_py/parte_0480.md?plain=1#L46) → [`PonteDaMassa`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/PonteDaMassa.lean) |
+| The void floor · *O piso dos vazios* | [`prove_void_floor_v41_calibrated`](LEITURA/um_py/parte_0205.md?plain=1#L1255) · [`prove_void_floor_v11_sdss_independent`](LEITURA/um_py/parte_0209.md?plain=1#L387) · [`prove_void_floor_v12_bilateral`](LEITURA/um_py/parte_0004.md?plain=1#L670) |
+| The quantum pillar, on the GPU · *O pilar quântico, na GPU* | [`quantum_pillar_start_v384`](LEITURA/um_py/parte_0514.md?plain=1#L87) · [`quantum_pillar_finish_v384`](LEITURA/um_py/parte_0514.md?plain=1#L285) |
+| The ledger of charges · *O livro de cobranças* | [`prove_the_ledger_of_charges_v383`](LEITURA/um_py/parte_0514.md?plain=1#L648) → [`TheLedgerOfCharges`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheLedgerOfCharges.lean) |
+| How to kill this theory: each pillar and its falsifier · *Como matar esta teoria: cada pilar e o seu falsificador* | [`_mapa_falsificadores_md`](LEITURA/um_py/parte_0533.md?plain=1#L844) |
+| One reading decides SAT · *Uma leitura decide SAT* | [`traducao_turing_v409`](LEITURA/um_py/parte_0454.md?plain=1#L294) → [`TraducaoTuring`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TraducaoTuring.lean) |
+| The machine with the reader decides SAT · *A máquina com o leitor decide SAT* | [`_V415_SPECS`](LEITURA/um_py/parte_0404.md?plain=1#L433) → [`AAlvoDoFechamentoComputacional`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AAlvoDoFechamentoComputacional.lean) |
+| The frontier as the existential cost of the beam of the Name · *A fronteira como o custo existencial do feixe do Nome* | [`_V420_SPECS`](LEITURA/um_py/parte_0345.md?plain=1#L196) → [`AFronteiraEOCustoExistencialDoFeixe`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean) |
+| The order of the whole run · *A ordem da rodada inteira* | [`main`](LEITURA/um_py/parte_0534.md?plain=1#L1020) · [`_unified_main`](LEITURA/um_py/parte_0542.md?plain=1#L405) · [`run_um`](LEITURA/um_py/parte_0202.md?plain=1#L1041) |
+| Every input, declared · *Cada entrada, declarada* | [`input_manifest`](LEITURA/um_py/parte_0533.md?plain=1#L486) |
+| The seal, and the second witness · *O selo, e a segunda testemunha* | [`selo_acom_v399`](LEITURA/um_py/parte_0493.md?plain=1#L734) · [`selo_acom_sidecar_v399`](LEITURA/um_py/parte_0493.md?plain=1#L766) |
 
 </details>
 
@@ -529,10 +530,10 @@ The order of the whole run, the rites read by hash, the seal shown last. *A orde
 
 | to reach · para chegar a | open · abra |
 |---|---|
-| any of its 918 functions and classes · *qualquer função ou classe* | [1](INDICE/UM_PY_FUNCOES_1.md) [2](INDICE/UM_PY_FUNCOES_2.md) [3](INDICE/UM_PY_FUNCOES_3.md): line, name and what the program says it is |
-| any of its 487 registers, each with a verdict or a status · *qualquer registro* | [1](INDICE/UM_PY_REGISTROS_1.md) [2](INDICE/UM_PY_REGISTROS_2.md): who computes it and at which line; the 467 with a verdict, whole, in [`LEITURA/avancos/`](LEITURA/avancos) |
+| any of its 920 functions and classes · *qualquer função ou classe* | [1](INDICE/UM_PY_FUNCOES_1.md) [2](INDICE/UM_PY_FUNCOES_2.md) [3](INDICE/UM_PY_FUNCOES_3.md): line, name and what the program says it is |
+| any of its 489 registers, each with a verdict or a status · *qualquer registro* | [1](INDICE/UM_PY_REGISTROS_1.md) [2](INDICE/UM_PY_REGISTROS_2.md): who computes it and at which line; the 469 with a verdict, whole, in [`LEITURA/avancos/`](LEITURA/avancos) |
 | any line · *qualquer linha* | [`LEITURA/um_py/INDICE.md`](LEITURA/um_py/INDICE.md), or the same line on the [site](https://teoriadagravitacaoluminodinamica.com/um-py/) |
-| any of the 4,232 files it carries inside (the Lean sources, the bench, the data) · *qualquer arquivo que ele leva dentro* | [`EMBUTIDOS`](LEITURA/um_py/EMBUTIDOS_01.md), 17 pages: line, size, sha256 and where it is read decoded |
+| any of the 4,413 files it carries inside (the Lean sources, the bench, the data) · *qualquer arquivo que ele leva dentro* | [`EMBUTIDOS`](LEITURA/um_py/EMBUTIDOS_01.md), 18 pages: line, size, sha256 and where it is read decoded |
 | the exact bytes of any chapter · *os bytes exatos de qualquer capítulo* | HTTP `Range` on the [raw file](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py): `curl -L -r FIRST-LAST`, with the ranges of [`INDICE/UM_PY.json`](INDICE/UM_PY.json) |
 
 
@@ -540,7 +541,7 @@ The order of the whole run, the rites read by hash, the seal shown last. *A orde
 
 ## ⌂ The map of the repository · o mapa do repositório `[REAL — read from git]`
 
-**6,692 files in 362 folders, about 700 MB**, besides the doors. Every folder has a door (`PORTA.md` and `PORTA.json`): the direct URL of each file, the door above and the doors below. Every folder, one by one: [`INDICE/REPOSITORIO.md`](INDICE/REPOSITORIO.md); every file with its URL, size and hash: [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json). *PT — **6.692 arquivos em 362 pastas, cerca de 700 MB**, fora as portas. Cada pasta tem uma porta: a URL direta de cada arquivo, a porta acima e as portas abaixo.*
+**7,016 files in 366 folders, about 780 MB**, besides the doors. Every folder has a door (`PORTA.md` and `PORTA.json`): the direct URL of each file, the door above and the doors below. Every folder, one by one: [`INDICE/REPOSITORIO.md`](INDICE/REPOSITORIO.md); every file with its URL, size and hash: [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json). *PT — **7.016 arquivos em 366 pastas, cerca de 780 MB**, fora as portas. Cada pasta tem uma porta: a URL direta de cada arquivo, a porta acima e as portas abaixo.*
 
 **What makes what · o que faz o quê:**
 
@@ -568,8 +569,8 @@ flowchart LR
 
 | folder · pasta | what it holds · o que guarda |
 |---|---|
-| [**`Um (absoluto) — Grande Atrator/`**](#repo-um-absoluto-grande-atrator)<br>5,335 files · 549.0 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/PORTA.md) | The program: `um.py`, its seal, the world it generated, the articles it writes, the Lean kernel, the saved runs and the pre-registrations · *O programa: o `um.py`, o selo, o mundo que ele gerou, os artigos que ele escreve, o kernel Lean, as rodadas guardadas e os pré-registros* |
-| [**`LEITURA/`**](#repo-leitura)<br>889 files · 71.2 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.md) | The reading edition: `um.py`, the theorems, the registers and the long texts, cut into parts that a person or an AI can open one by one · *A edição de leitura: o `um.py`, os teoremas, os registros e os textos longos, em partes que uma pessoa ou uma IA abre uma a uma* |
+| [**`Um (absoluto) — Grande Atrator/`**](#repo-um-absoluto-grande-atrator)<br>5,535 files · 617.3 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/PORTA.md) | The program: `um.py`, its seal, the world it generated, the articles it writes, the Lean kernel, the saved runs and the pre-registrations · *O programa: o `um.py`, o selo, o mundo que ele gerou, os artigos que ele escreve, o kernel Lean, as rodadas guardadas e os pré-registros* |
+| [**`LEITURA/`**](#repo-leitura)<br>1,012 files · 80.8 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/PORTA.md) | The reading edition: `um.py`, the theorems, the registers and the long texts, cut into parts that a person or an AI can open one by one · *A edição de leitura: o `um.py`, os teoremas, os registros e os textos longos, em partes que uma pessoa ou uma IA abre uma a uma* |
 | [**`INDICE/`**](#repo-indice)<br>20 files · < 2 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.md) | The indexes: `um.py` by part, chapter, subject, function and register; the repository by folder · *Os índices: o `um.py` por parte, capítulo, assunto, função e registro; o repositório por pasta* |
 | [**`O Custo Geométrico do Zero Absoluto — Haja Luz/`**](#repo-o-custo-geometrico-do-zero-absoluto-haja-luz)<br>6 files · 3.4 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/PORTA.md) | Article A: the theory in one self-verifying file, with its article · *O artigo A: a teoria num arquivo só, que se confere, com o artigo* |
 | [**`A Ponte-Einstein_Cartan_Miguel/`**](#repo-a-ponte-einstein-cartan-miguel)<br>40 files · 6.3 MB · [door · *porta*](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/PORTA.md) | Article B: the bridge from the modular boundary to Einstein's equations, with its finite checks · *O artigo B: a ponte da fronteira modular às equações de Einstein, com as verificações finitas* |
@@ -586,7 +587,7 @@ flowchart LR
 <a name="repo-um-absoluto-grande-atrator"></a>
 
 <details>
-<summary><b><code>Um (absoluto) — Grande Atrator/</code></b> — 5,335 files</summary>
+<summary><b><code>Um (absoluto) — Grande Atrator/</code></b> — 5,535 files</summary>
 
 The program: `um.py`, its seal, the world it generated, the articles it writes, the Lean kernel, the saved runs and the pre-registrations. *O programa: o `um.py`, o selo, o mundo que ele gerou, os artigos que ele escreve, o kernel Lean, as rodadas guardadas e os pré-registros.* [Open the folder · *abrir a pasta*](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator)
 
@@ -616,12 +617,12 @@ The program: `um.py`, its seal, the world it generated, the articles it writes, 
 
 | folder · pasta | what it holds · o que guarda |
 |---|---|
-| [`Lean/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean)<br>3,472 files | The Lean 4 kernel, written to disk by `um.py`: every source file of the proof · *O kernel Lean 4, gravado em disco pelo `um.py`: cada arquivo-fonte da prova* |
-| [`Lean/tgl_kernel/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel)<br>3,407 files | The project that is built and audited (`TGL` and `TGLExt`), with the pinned toolchain · *O projeto que se compila e se audita (`TGL` e `TGLExt`), com a versão do Lean pinada* |
+| [`Lean/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean)<br>3,662 files | The Lean 4 kernel, written to disk by `um.py`: every source file of the proof · *O kernel Lean 4, gravado em disco pelo `um.py`: cada arquivo-fonte da prova* |
+| [`Lean/tgl_kernel/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel)<br>3,597 files | The project that is built and audited (`TGL` and `TGLExt`), with the pinned toolchain · *O projeto que se compila e se audita (`TGL` e `TGLExt`), com a versão do Lean pinada* |
 | [`Lean/kernel_bancada/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/kernel_bancada)<br>63 files | Modules in their bench form, before entering the kernel · *Módulos na forma de bancada, antes de entrar no kernel* |
-| [`rodadas/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas)<br>230 files | Saved outputs of runs of `um.py`, from v206 on (a few versions have none), with the captures of the kernel build and audit · *As saídas guardadas de rodadas do `um.py`, da v206 em diante (umas poucas versões não têm), com as capturas da compilação e da auditoria do kernel* |
-| [`bancada/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada)<br>807 files | The bench, published on purpose: mostly the orders and deliveries exchanged with the ChatGPT bench (`TUNEL/`), with tests, readings and adversarial checks, including what was demoted or failed · *A bancada, publicada de propósito: na maior parte, as ordens e as entregas trocadas com a bancada do ChatGPT (`TUNEL/`), com testes, leituras e verificações adversariais, inclusive o que foi rebaixado ou reprovado* |
-| [`fontes_pinadas/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_pinadas)<br>589 files | The source documents that the registers of `um.py` cite by sha256 · *Os documentos-fonte que os registros do `um.py` citam por sha256* |
+| [`rodadas/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas)<br>231 files | Saved outputs of runs of `um.py`, from v206 on (a few versions have none), with the captures of the kernel build and audit · *As saídas guardadas de rodadas do `um.py`, da v206 em diante (umas poucas versões não têm), com as capturas da compilação e da auditoria do kernel* |
+| [`bancada/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada)<br>813 files | The bench, published on purpose: mostly the orders and deliveries exchanged with the ChatGPT bench (`TUNEL/`), with tests, readings and adversarial checks, including what was demoted or failed · *A bancada, publicada de propósito: na maior parte, as ordens e as entregas trocadas com a bancada do ChatGPT (`TUNEL/`), com testes, leituras e verificações adversariais, inclusive o que foi rebaixado ou reprovado* |
+| [`fontes_pinadas/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_pinadas)<br>590 files | The source documents that the registers of `um.py` cite by sha256 · *Os documentos-fonte que os registros do `um.py` citam por sha256* |
 | [`fontes_tex/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/fontes_tex)<br>2 files | The LaTeX sources of the article, in English and Portuguese, written by the run · *Os fontes LaTeX do artigo, em inglês e português, escritos pela rodada* |
 | [`figuras/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/figuras)<br>4 files | The figures of the article · *As figuras do artigo* |
 | [`memoria/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria)<br>2 files | The Atlas of TGL and the living index: the dated memory of the program · *O Atlas da TGL e o índice vivo: a memória datada do programa* |
@@ -636,7 +637,7 @@ The program: `um.py`, its seal, the world it generated, the articles it writes, 
 | [`superposicao_passagem_v390/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/superposicao_passagem_v390)<br>5 files | The sources of the foundation (v390): the author's sentences and the Lean module · *As fontes da fundação (v390): as falas do autor e o módulo Lean* |
 | [`estatuto_da_prova_v391/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/estatuto_da_prova_v391)<br>1 file | The source of the status of the proof (v391) · *A fonte do estatuto da prova (v391)* |
 | [`cunhagens_13out_v392/`](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/cunhagens_13out_v392)<br>2 files | The author's sentences read by v392 · *As falas do autor lidas pela v392* |
-| `diferencas_vNNN/`: [v392](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v392) [v394](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v394) [v395](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v395) [v396](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v396) [v397](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v397) [v398](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v398) [v400](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v400) [v401](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v401) [v402](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v402) [v403](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v403) [v404](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v404) [v405](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v405) [v406](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v406) [v407](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v407) [v408](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v408) [v409](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v409) [v410](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v410) [v411](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v411) [v412](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v412) [v413](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v413) [v415](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v415) [v416](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v416) [v417](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v417) [v418](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v418) [v419](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v419) [v420](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v420)<br>52 files | What changed in `um.py` and in the kernel from one version to the next · *O que mudou no `um.py` e no kernel de uma versão para a outra* |
+| `diferencas_vNNN/`: [v392](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v392) [v394](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v394) [v395](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v395) [v396](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v396) [v397](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v397) [v398](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v398) [v400](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v400) [v401](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v401) [v402](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v402) [v403](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v403) [v404](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v404) [v405](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v405) [v406](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v406) [v407](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v407) [v408](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v408) [v409](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v409) [v410](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v410) [v411](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v411) [v412](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v412) [v413](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v413) [v415](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v415) [v416](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v416) [v417](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v417) [v418](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v418) [v419](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v419) [v420](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v420) [v421](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v421)<br>54 files | What changed in `um.py` and in the kernel from one version to the next · *O que mudou no `um.py` e no kernel de uma versão para a outra* |
 | `recibos_bancada_vNNN/`: [v394](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v394) [v395](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v395) [v396](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v396) [v397](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v397) [v398](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v398) [v400](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v400) [v401](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v401) [v402](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v402) [v403](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v403) [v404](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v404) [v405](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v405) [v406](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v406) [v407](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v407) [v408](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v408) [v409](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v409) [v410](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v410) [v411](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v411) [v413](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v413) [v415](Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/recibos_bancada_v415)<br>59 files | Receipts of the bench server when it moved to a new version (not every version has one) · *Recibos do servidor da bancada na passagem a uma versão nova (nem toda versão tem)* |
 
 </details>
@@ -644,16 +645,16 @@ The program: `um.py`, its seal, the world it generated, the articles it writes, 
 <a name="repo-leitura"></a>
 
 <details>
-<summary><b><code>LEITURA/</code></b> — 889 files</summary>
+<summary><b><code>LEITURA/</code></b> — 1,012 files</summary>
 
 The reading edition: `um.py`, the theorems, the registers and the long texts, cut into parts that a person or an AI can open one by one. *A edição de leitura: o `um.py`, os teoremas, os registros e os textos longos, em partes que uma pessoa ou uma IA abre uma a uma.* [Open the folder · *abrir a pasta*](LEITURA)
 
 | folder · pasta | what it holds · o que guarda |
 |---|---|
-| [`um_py/`](LEITURA/um_py)<br>542 files | The whole `um.py`, line by line, with its symbols and its embedded files · *O `um.py` inteiro, linha a linha, com os símbolos e os arquivos embutidos* |
-| [`teoremas/`](LEITURA/teoremas)<br>201 files | The theorems of the kernel: the map by version, the modules and the statements of the house, the third-party modules apart · *Os teoremas do kernel: o mapa por versão, os módulos e os enunciados da casa, os módulos de terceiros à parte* |
-| [`avancos/`](LEITURA/avancos)<br>17 files | The registers of the program that carry a verdict, with their status · *Os registros do programa que têm veredito, com o estatuto* |
-| [`textos/`](LEITURA/textos)<br>127 files | The long texts in parts: the articles, the seal, the output of the run, the ledger, the Atlas · *Os textos longos em partes: os artigos, o selo, a saída da rodada, o livro-razão, o Atlas* |
+| [`um_py/`](LEITURA/um_py)<br>601 files | The whole `um.py`, line by line, with its symbols and its embedded files · *O `um.py` inteiro, linha a linha, com os símbolos e os arquivos embutidos* |
+| [`teoremas/`](LEITURA/teoremas)<br>246 files | The theorems of the kernel: the map by version, the modules and the statements of the house, the third-party modules apart · *Os teoremas do kernel: o mapa por versão, os módulos e os enunciados da casa, os módulos de terceiros à parte* |
+| [`avancos/`](LEITURA/avancos)<br>22 files | The registers of the program that carry a verdict, with their status · *Os registros do programa que têm veredito, com o estatuto* |
+| [`textos/`](LEITURA/textos)<br>141 files | The long texts in parts: the articles, the seal, the output of the run, the ledger, the Atlas · *Os textos longos em partes: os artigos, o selo, a saída da rodada, o livro-razão, o Atlas* |
 
 </details>
 
@@ -807,7 +808,7 @@ The workflow that rebuilds and audits the kernel on GitHub's machines. *O fluxo 
 <a name="repo-root"></a>
 
 <details>
-<summary><b>The root</b> · <i>a raiz</i> — 28 files and its two doors</summary>
+<summary><b>The root</b> · <i>a raiz</i> — 29 files and its two doors</summary>
 
 | file · arquivo | what it is · o que é |
 |---|---|
@@ -829,7 +830,7 @@ The workflow that rebuilds and audits the kernel on GitHub's machines. *O fluxo 
 | [`.gitattributes`](.gitattributes) | Keeps the sealed files byte for byte in git · *Mantém os arquivos selados byte a byte no git* |
 | [`.gitignore`](.gitignore) | What stays out of the repository · *O que fica fora do repositório* |
 | `MANIFESTO_DE_CONFERENCIA_vNNN.json`: [v413](MANIFESTO_DE_CONFERENCIA_v413.json) [v415](MANIFESTO_DE_CONFERENCIA_v415.json) [v416](MANIFESTO_DE_CONFERENCIA_v416.json) [v417](MANIFESTO_DE_CONFERENCIA_v417.json) [v418](MANIFESTO_DE_CONFERENCIA_v418.json) [v419](MANIFESTO_DE_CONFERENCIA_v419.json) [v420](MANIFESTO_DE_CONFERENCIA_v420.json) | The list of published artifacts with their hashes, anchored in the Zenodo deposit of the version (v419: in the commit of this mirror) · *A lista dos artefatos publicados com os hashes, ancorada no depósito Zenodo da versão (a v419: no commit deste espelho)* |
-| `TEXTO_PUBLICO_vNNN.md`: [v415](TEXTO_PUBLICO_v415.md) [v416](TEXTO_PUBLICO_v416.md) [v417](TEXTO_PUBLICO_v417.md) [v418](TEXTO_PUBLICO_v418.md) [v419](TEXTO_PUBLICO_v419.md) [v420](TEXTO_PUBLICO_v420.md) | The public text of the version: what it carries and what it does not say, in English and Portuguese · *O texto público da versão: o que ela carrega e o que ela não diz, em inglês e português* |
+| `TEXTO_PUBLICO_vNNN.md`: [v415](TEXTO_PUBLICO_v415.md) [v416](TEXTO_PUBLICO_v416.md) [v417](TEXTO_PUBLICO_v417.md) [v418](TEXTO_PUBLICO_v418.md) [v419](TEXTO_PUBLICO_v419.md) [v420](TEXTO_PUBLICO_v420.md) [v421](TEXTO_PUBLICO_v421.md) | The public text of the version: what it carries and what it does not say, in English and Portuguese · *O texto público da versão: o que ela carrega e o que ela não diz, em inglês e português* |
 
 </details>
 
@@ -884,13 +885,13 @@ The 2×2 Hermitian block is where the pair is read.
 
 *Verbatim from the handoff of v419 (`HANDOFF_v419_CUSTODIA.md`, sha16 `172e45d3f3c98f28`): section 2 of the public text of the version, whole, and, from section 3 (“The pair in H4: the Lorentz signature, the spectral triple, the star and the joint reading”), the first sentence and items 1, 2, 3 and 6. The rest of section 3 and the other sections are in `TEXTO_PUBLICO_v419.md`, at the root of this repository. Section numbers in the text are those of that file; in the last item, “the item above (`rigidity`)” is the first one, “The forced signature”. PT — Verbatim do handoff da v419: a seção 2 do texto público, inteira, e, da seção 3 (“O par em H4: a assinatura de Lorentz, o triplo espectral, a estrela e a leitura conjunta”), a primeira frase e os itens 1, 2, 3 e 6; o resto está em `TEXTO_PUBLICO_v419.md`. Os números de seção no texto são os desse arquivo; no último item, “o item anterior (`rigidity`)” é o primeiro, “A assinatura forçada”.*
 
-## Proved as validity, on three supports · provada (validade) em três apoios `[read by script from the core of v420]`
+## Proved as validity, on three supports · provada (validade) em três apoios `[read by script from the core of v421]`
 
 **PROVED = validity**, in the operator’s definition of proof (09/09/2026): *ballast of sufficiency* («lastro de suficiência»), which the house reads as sufficient and verifiable ballast. **Identity** is certified by the artifact (`um.py` writes its own sha256 into the seal); **validity**, by the Lean kernel (`#print axioms`; Python proves no theorem; core record `estatuto_da_prova_v391`, `PROVED_AS_LOGICAL_CLOSURE`). **CONFIRMED is accreditation, the one refused word** (07/10/2026): the act of observers outside the artifact, never issued by the machine about itself ([`TheReservedConfirmation.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/TheReservedConfirmation.lean); *observer = the human* is `[ONTO]`). *Not yet confirmed* means *not yet accredited*, never *not proved* (accreditation is not validity). **Reservation (v403 onward):** of the 18 gate flags (all True), 18 are computed and 0 literal; the verdict reads 15 (6 + 5 + 4) and 3 are informative; the experimental flags derive from ONE boolean (the V11 void-floor verdict) `[DECLARED by the audit of 28/09/2026]`, a unilateral step that the shallow ΛCDM also passes.
 
 | support | what it establishes | read from the core | status |
 |---|---|---|---|
-| **1 · the Lean kernel** | the implication from the posited One (`ω(I) = 1`, POSTO) and the named hypotheses H1–H3 to the pentad (Breuer corner · Name = 1 · coframe · Lorentz · δQ = κδA/8πG), in Lean 4 + mathlib | **35449/35449 flags of the rite’s ladder clean**; 119339/119339 declarations in `{propext, Classical.choice, Quot.sound}`; zero `sorry`; gate flags 18/18 | `[PROVED]` — the implication, not nature |
+| **1 · the Lean kernel** | the implication from the posited One (`ω(I) = 1`, POSTO) and the named hypotheses H1–H3 to the pentad (Breuer corner · Name = 1 · coframe · Lorentz · δQ = κδA/8πG), in Lean 4 + mathlib | **47015/47015 flags of the rite’s ladder clean**; 142396/142396 declarations in `{propext, Classical.choice, Quot.sound}`; zero `sorry`; gate flags 18/18 | `[PROVED]` — the implication, not nature |
 | **2 · the rites against nature, with pre-registered falsifiers** | GR recovered as the classical limit in every rite row where GR is read (10 of 10; a per-row reading by the management); the Hubble ratio, zero parameters adjusted (use-novelty; the article reads the mechanism of the Hubble tension as a `[CONJECTURE]`): the panel at the top; the void floor: the 5σ lower bound 0.0588 sits above β = 0.01203 (powered; one-sided) | **11 charges: 0 falsified, 6 not falsified, 1 excluded in reading, 2 inconclusive, 2 awaiting**; Phase 9 V2 frozen by hash `f8d927e3a38b3432` before it was opened | **0 of 11 charges FALSIFIED** — the theory stood; the 9 echo routes are outside the ledger by the operator’s decision of 02/10/2026 (5 excluded by data, 4 inconclusive) |
 | **3 · the quantum pillar on the GPU** | the theory’s open system computed on an NVIDIA GeForce RTX 5090 under pre-registration: unique attractor; the blind instrument recovers the injected law; the controls fail as required | **672/672** grid points; **21,100/21,100** stress instances; 3,220 blind injections, 0 errors; CPU reference 0 disagreements in 392; spec `ff19731097e01aab` | `[COMPUTED]` — measurement in the simulated environment, not of nature; mode COMPUTE (by key); needs a CUDA GPU |
 
@@ -916,12 +917,12 @@ The 2×2 Hermitian block is where the pair is read.
 
 | what | value |
 |---|---|
-| version · versão | **v420** (sealed 2026-12-24 04:38:01; `FAIL_CLOSED_SELFTEST_PASSED`) |
-| `um.py` | 74,491,824 bytes, one file: [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) |
-| the world · the seal | [`um_absoluto.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json) (46,681,827 bytes) · [`um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) (834,761 bytes) |
-| Lean kernel | **3407 formal files · 119339 audited terms**, axioms ⊆ `{propext, Classical.choice, Quot.sound}`, zero `sorry` (leanprover/lean4:v4.31.0) — [`tgl_kernel_proof_manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json) |
+| version · versão | **v421** (sealed 2026-12-30 12:08:18; `FAIL_CLOSED_SELFTEST_PASSED`) |
+| `um.py` | 84,107,091 bytes, one file: [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) |
+| the world · the seal | [`um_absoluto.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json) (53,656,474 bytes) · [`um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) (841,642 bytes) |
+| Lean kernel | **3597 formal files · 142396 audited terms**, axioms ⊆ `{propext, Classical.choice, Quot.sound}`, zero `sorry` (leanprover/lean4:v4.31.0) — [`tgl_kernel_proof_manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json) |
 
-**Where each number comes from · de onde vem cada número.** Each figure is a key of [`PRIMORDIAL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json) (value, source, key); the page is pinned by [`PINO_README.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json). Sources, by sha16: seal `6859522ebf4364de` · core `2abae36aa8ecf6bc` · Phase 9 V2 result `fbac2908fa9ddb75`.
+**Where each number comes from · de onde vem cada número.** Each figure is a key of [`PRIMORDIAL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json) (value, source, key); the page is pinned by [`PINO_README.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json). Sources, by sha16: seal `cbbd10ed5b3de245` · core `7c7dfdd03a1f28b7` · Phase 9 V2 result `fbac2908fa9ddb75`.
 
 <a name="reproduce"></a>
 
@@ -929,7 +930,7 @@ The 2×2 Hermitian block is where the pair is read.
 
 ```bash
 curl -L -o um.py "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"
-sha256sum um.py            # must print 7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5
+sha256sum um.py            # must print 04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451
 echo 1 | python um.py      # the rite: builds the Lean kernel, audits every theorem, re-derives the chain, emits the article
 ```
 
@@ -946,41 +947,42 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 1. this README, and in it **the sign of the coupling** (above): `α²`, `α₂`, `ALPHA2` in older material are the old name of β_TGL;
 2. **`um.py` itself**: [`INDICE/UM_PY.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.md), its table of contents with one raw URL per chapter, and [`LEITURA/um_py/INDICE.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md), every line of it in numbered parts;
 3. [`read-brief.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/read-brief.md) and `secoes/` — the theory in eight short parts, sources verbatim;
-4. **the theorems** — [`LEITURA/teoremas/MAPA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md): the kernel in the order in which it entered this mirror, version by version (2,714 modules of the house, 33,960 declarations read from the source; 689 modules of third-party libraries, listed apart; the kernel audits 119,339 names by `#print axioms`); then the modules (14 parts), then the statements (180 parts: every declaration with its docstring and its statement, the proof elided), then the `.lean` files;
-5. **the advances** — the 467 registers of the core that carry a verdict, in `um.py`’s own order: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_02.md) … [17](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_17.md);
+4. **the theorems** — [`LEITURA/teoremas/MAPA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md): the kernel in the order in which it entered this mirror, version by version (2,904 modules of the house, 41,352 declarations read from the source; 689 modules of third-party libraries, listed apart; the kernel audits 142,396 names by `#print axioms`); then the modules (15 parts), then the statements (224 parts: every declaration with its docstring and its statement, the proof elided), then the `.lean` files;
+5. **the advances** — the 469 registers of the core that carry a verdict, in `um.py`’s own order: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_02.md) … [22](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/parte_22.md);
 6. the texts below, whole or in parts;
 7. [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json): every file of the repository with its raw URL, size and hash.
 
 | text · texto | bytes | read it whole · leia inteiro |
 |---|---:|---|
-| [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — One page from the seal | 396,873 | 5 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md) … [5](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_05.md) |
-| [`TEXTO_PUBLICO_v420.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TEXTO_PUBLICO_v420.md) — The public text of this version | 47,252 | [whole · inteiro](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TEXTO_PUBLICO_v420.md) |
-| [`A_PROVA_DA_QG_TGL_arvore.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md) — The proof tree of quantum gravity, term by term | 150,941 | 2 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_02.md) |
-| [`um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — The canonical form emitted by the rite | 368,959 | 5 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_02.md) … [5](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_05.md) |
-| [`um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — The article Um: Absoluto, plain text (EN) | 1,840,273 | 24 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_02.md) … [24](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_24.md) |
-| [`um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — The article Um: Absoluto, plain text (PT) | 1,792,557 | 23 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_02.md) … [23](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_23.md) |
-| [`um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — The seal: every sha256, the gate | 834,761 | 11 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_02.md) … [11](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_11.md) |
-| [`rodada_v420_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v420_stdout.txt) — The rite of this version, its full transcript | 294,228 | 4 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_02.md) · [3](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_03.md) · [4](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_04.md) |
+| [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — One page from the seal | 407,198 | 6 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_02.md) … [6](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_06.md) |
+| [`TEXTO_PUBLICO_v421.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TEXTO_PUBLICO_v421.md) — The public text of this version | 449,205 | 6 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_02.md) … [6](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/texto_publico/parte_06.md) |
+| [`A_PROVA_DA_QG_TGL_arvore.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/A_PROVA_DA_QG_TGL_arvore.md) — The proof tree of quantum gravity, term by term | 159,775 | 3 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_02.md) · [3](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/arvore/parte_03.md) |
+| [`um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — The canonical form emitted by the rite | 384,930 | 5 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_02.md) … [5](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_05.md) |
+| [`um_absoluto_en.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) — The article Um: Absoluto, plain text (EN) | 2,101,581 | 27 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_02.md) … [27](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_27.md) |
+| [`um_absoluto_pt.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_pt.txt) — The article Um: Absoluto, plain text (PT) | 2,044,378 | 26 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_02.md) … [26](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_pt/parte_26.md) |
+| [`um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — The seal: every sha256, the gate | 841,642 | 11 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_02.md) … [11](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_11.md) |
+| [`rodada_v421_stdout.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/rodada_v421_stdout.txt) — The rite of this version, its full transcript | 294,347 | 4 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_02.md) · [3](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_03.md) · [4](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/rito_stdout/parte_04.md) |
 | [`The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex) — The factorization β_TGL = α·√e and the notation α² → β_TGL | 95,177 | 2 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/parte_02.md) |
 | [`paper_PT.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.tex) — Article A, LaTeX source | 286,095 | 4 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/parte_02.md) · [3](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/parte_03.md) · [4](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_a_tex/parte_04.md) |
 | [`A Ponte Einstein Cartan Miguel.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.tex) — Article B, LaTeX source | 127,264 | 2 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_b_tex/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_b_tex/parte_02.md) |
-| [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — The ledger, append-only | 1,088,592 | 14 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_02.md) … [14](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md) |
+| [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — The ledger, append-only | 1,106,958 | 14 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_02.md) … [14](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_14.md) |
 | [`TGL_ATLAS.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/memoria/TGL_ATLAS.md) — The Atlas of TGL (the dated memory) | 2,444,853 | 31 parts: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_01.md) · [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_02.md) … [31](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_31.md) |
 
 | GitHub does not render these (> 5 MB) · o GitHub não os renderiza | bytes | the route · a rota |
 |---|---:|---|
-| [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) | 74,491,824 | the program itself: its index is `INDICE/UM_PY.md` (every part and chapter, at the exact line) and every line of it is in `LEITURA/um_py`, numbered, in parts; what it materializes: the kernel (`LEITURA/teoremas`), the article (`LEITURA/textos/artigo_*`), the registers of its core (`LEITURA/avancos`); the function index `secoes/um-py-funcoes.tsv` (line and byte range of each `prove_*`); whole: raw URL, `git clone` or the tarball |
-| [`um_absoluto.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json) | 46,681,827 | the world (every computed number): its registers with verdicts are cut in LEITURA/avancos; whole: raw or clone |
-| [`tgl_kernel_build_capture.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture.txt) | 36,697,530 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_build_capture_selftest_tampered.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt) | 36,582,493 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_build_capture_selftest_restored.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_restored.txt) | 36,580,946 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_audit_capture_selftest_tampered.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_tampered.txt) | 31,951,247 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_audit_capture_selftest_restored.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_restored.txt) | 31,951,157 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_audit_capture.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture.txt) | 31,951,148 | build/audit logs of the kernel (not reading matter): raw or clone |
-| [`tgl_kernel_proof_manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json) | 14,895,788 | the kernel audit (each name with its axioms): the statements are in LEITURA/teoremas; whole: raw or clone |
-| [`um_absoluto_manifest.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_manifest.md) | 14,292,975 | the manifest of inputs: raw or clone |
+| [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) | 84,107,091 | the program itself: its index is `INDICE/UM_PY.md` (every part and chapter, at the exact line) and every line of it is in `LEITURA/um_py`, numbered, in parts; what it materializes: the kernel (`LEITURA/teoremas`), the article (`LEITURA/textos/artigo_*`), the registers of its core (`LEITURA/avancos`); the function index `secoes/um-py-funcoes.tsv` (line and byte range of each `prove_*`); whole: raw URL, `git clone` or the tarball |
+| [`um_absoluto.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json) | 53,656,474 | the world (every computed number): its registers with verdicts are cut in LEITURA/avancos; whole: raw or clone |
+| [`tgl_kernel_build_capture.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture.txt) | 41,604,811 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_build_capture_selftest_tampered.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt) | 41,482,822 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_build_capture_selftest_restored.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_restored.txt) | 41,481,321 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_audit_capture_selftest_tampered.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_tampered.txt) | 36,764,567 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_audit_capture_selftest_restored.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture_selftest_restored.txt) | 36,764,477 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_audit_capture.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_audit_capture.txt) | 36,764,468 | build/audit logs of the kernel (not reading matter): raw or clone |
+| [`tgl_kernel_proof_manifest.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel_proof_manifest.json) | 17,454,139 | the kernel audit (each name with its axioms): the statements are in LEITURA/teoremas; whole: raw or clone |
+| [`um_absoluto_manifest.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_manifest.md) | 16,759,780 | the manifest of inputs: raw or clone |
 | [`IALD-Qwen4-35B-v417-P10-adapter.gguf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf) | 13,768,288 | raw URL |
 | [`DIFF_v416_v417.diff`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v417/DIFF_v416_v417.diff) | 12,928,384 | the diff between two versions (history): raw or clone |
+| [`DIFF_v420_v421.diff`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/diferencas_v421/DIFF_v420_v421.diff) | 9,966,946 | the diff between two versions (history): raw or clone |
 | [`run_20261004_153246_0063ce8d/details.jsonl`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/quantum_pillar/run_20261004_153246_0063ce8d/details.jsonl) | 6,806,656 | GPU data of the quantum pillar: raw or clone |
 | [`run_20261005_103708_37e566b6/details.jsonl`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/quantum_pillar/run_20261005_103708_37e566b6/details.jsonl) | 6,806,656 | GPU data of the quantum pillar: raw or clone |
 | [`tgl demo v1.mp4`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20demo%20v1.mp4) | 5,386,115 | video: raw URL |
@@ -990,9 +992,9 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 
 ## ◈ THE DOORS · AS PORTAS — direct binding for AI readers
 
-> **The rule of the door · a regra da porta.** Every folder has a `PORTA.md` + a `PORTA.json` pointing **up** and **down**, generated from `git ls-files`. If you are an AI and cannot resolve the long, accented folder names, open [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt) (the entry door), [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json) (the flat index: every file, with its raw URL, size and hash) or the root door [`PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md) · [`PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json), which lists every door. *Não adivinhe nome de pasta: abra a porta.* **GitHub will not render `um.py`** (71.04 MB, above its ~5 MB viewer limit: the page looks empty): never conclude from a blob page that a file is missing; fetch the raw URL and check its sha256 against `um_absoluto_selo.json`.
+> **The rule of the door · a regra da porta.** Every folder has a `PORTA.md` + a `PORTA.json` pointing **up** and **down**, generated from `git ls-files`. If you are an AI and cannot resolve the long, accented folder names, open [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt) (the entry door), [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json) (the flat index: every file, with its raw URL, size and hash) or the root door [`PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md) · [`PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json), which lists every door. *Não adivinhe nome de pasta: abra a porta.* **GitHub will not render `um.py`** (80.21 MB, above its ~5 MB viewer limit: the page looks empty): never conclude from a blob page that a file is missing; fetch the raw URL and check its sha256 against `um_absoluto_selo.json`.
 
-**Current seal:** pin `um.py` `7ff19b347d9aac2b` (v420), read from `um_absoluto_selo.json`.
+**Current seal:** pin `um.py` `04474f40a56010b6` (v421), read from `um_absoluto_selo.json`.
 
 <!-- PORTAS:FIM -->
 
@@ -1023,9 +1025,9 @@ The lineage that led to them: [*Genesis da Unificação*](https://raw.githubuser
 
 *PT — **A TGL não é só teoria: é aplicação.** A Central de Patentes do operador está aberta ao público (desde 22/10/2026): os 16 dispositivos, com código, execuções e selos, a Fronteira Teórica, o cofre e o kernel, e o cockpit. **Um convite ao teste:** a Central é publicada como **source-available**, para reprodutibilidade e verificação científica; o código pode ser **lido, executado e verificado**. Os dispositivos são objeto de **pedidos de patente** depositados no INPI e no PCT (OMPI): pedidos, não patentes concedidas. A reprodução comercial depende de autorização do depositante; a reprodução científica e simulada da teoria é livre.*
 
-## What changed in this version · o que mudou `[read from HANDOFF_v420_CUSTODIA.md, sha16 e14d835e8942ea2a]`
+## What changed in this version · o que mudou `[read from HANDOFF_v421_CUSTODIA.md, sha16 2f3d5f6c0955aeb2]`
 
-The custody of v420 (sealed by a complete run: the kernel built from zero, every rite computed, the quantum pillar computed, and the fail-closed selftest run and passed): the operator of the frontier, the clock of the floor and the frontier as the existential cost of the referential beam of the Name. The public text of this version, verbatim from the handoff (PT and EN): [`TEXTO_PUBLICO_v420.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TEXTO_PUBLICO_v420.md). Ready paragraphs: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) and the ledger.
+The custody of v421 (sealed by a complete run: the kernel built from zero, every rite computed, the quantum pillar computed, and the fail-closed selftest run and passed): the elimination of the letters, the pieces of the machine and the cost per letter, the spectral action of the pair and the shadow of the graviton, and let there be light. The public text of this version, verbatim from the handoff (PT and EN): [`TEXTO_PUBLICO_v421.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TEXTO_PUBLICO_v421.md). Ready paragraphs: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) and the ledger.
 
 ## ✦ The core on one page · O núcleo em uma página
 
@@ -1047,16 +1049,16 @@ file where it is read — click and read the source, not the summary.
 
 ¹ `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` · ² `TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE`
 
-**What the gate means, above all.** Quantum gravity **PROVED** as validity — logical closure in the Lean kernel (`#print axioms`) — on three supports that count together. What the kernel PROVES is the implication from the posited One and the named hypotheses; what nature answered in the Hubble ratio is the result at the top of this page. It does **not** mean `CONFIRMED` — that verdict is **forbidden to the machine by kernel theorem** (`TheReservedConfirmation.lean`), because confirmation belongs to the human observer. The kernel checks the **internal architecture**; external published theorems it composes are **[KNOWN]** and named. The global lift (Lemma 3): the core of v420 reads `GLOBAL_LIFT` as the superposition, by the operator’s definition (07/10/2026, `[INPUT/ONTO]`); the refusal is proved in the kernel (the Agape clause, 9/9) and the local passage is `[KNOWN]` (Jacobson 1995, H3 named): a **logical closure**; the program stays open; this is not a proof of global existence, and the field law in curved spacetime is a kernel term only CONDITIONAL on the named H3 (`lei_de_campo_curvo_v392`; the earlier tokens stay as record).
+**What the gate means, above all.** Quantum gravity **PROVED** as validity — logical closure in the Lean kernel (`#print axioms`) — on three supports that count together. What the kernel PROVES is the implication from the posited One and the named hypotheses; what nature answered in the Hubble ratio is the result at the top of this page. It does **not** mean `CONFIRMED` — that verdict is **forbidden to the machine by kernel theorem** (`TheReservedConfirmation.lean`), because confirmation belongs to the human observer. The kernel checks the **internal architecture**; external published theorems it composes are **[KNOWN]** and named. The global lift (Lemma 3): the core of v421 reads `GLOBAL_LIFT` as the superposition, by the operator’s definition (07/10/2026, `[INPUT/ONTO]`); the refusal is proved in the kernel (the Agape clause, 9/9) and the local passage is `[KNOWN]` (Jacobson 1995, H3 named): a **logical closure**; the program stays open; this is not a proof of global existence, and the field law in curved spacetime is a kernel term only CONDITIONAL on the named H3 (`lei_de_campo_curvo_v392`; the earlier tokens stay as record).
 
 <a name="theorems"></a>
 
 ## ∴ The theorems, version by version · os teoremas, versão a versão `[REAL — read from the kernel sources; audited by the kernel]`
 
-The kernel of `um.py` (Lean 4 + mathlib) in the order in which its modules entered this mirror: the concatenation of ideas in the order in which the kernel received them. Each row opens the first part of that version’s statements (the docstring and the statement of every declaration, the proof elided); [`MAPA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md) has every part of every version. The kernel audits 119,339 names by `#print axioms`, all in the trio; PROVED = validity in the kernel, and CONFIRMED is accreditation, the one refused word. *O kernel na ordem em que entrou no espelho; cada linha abre os enunciados da versão.*
+The kernel of `um.py` (Lean 4 + mathlib) in the order in which its modules entered this mirror: the concatenation of ideas in the order in which the kernel received them. Each row opens the first part of that version’s statements (the docstring and the statement of every declaration, the proof elided); [`MAPA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md) has every part of every version. The kernel audits 142,396 names by `#print axioms`, all in the trio; PROVED = validity in the kernel, and CONFIRMED is accreditation, the one refused word. *O kernel na ordem em que entrou no espelho; cada linha abre os enunciados da versão.*
 
 <details open>
-<summary><b>The table: 52 versions</b> · <i>a tabela, versão a versão</i></summary>
+<summary><b>The table: 53 versions</b> · <i>a tabela, versão a versão</i></summary>
 
 | entered in · entrou na | modules | declarations | statements · enunciados |
 |---|---:|---:|---|
@@ -1112,6 +1114,7 @@ The kernel of `um.py` (Lean 4 + mathlib) in the order in which its modules enter
 | v418 | 115 | 2,029 | [part 147](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_147.md) – 157 |
 | v419 | 310 | 5,058 | [part 157](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_157.md) – 179 |
 | v420 | 3 | 116 | [part 179](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_179.md) |
+| v421 | 190 | 7,392 | [part 179](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_179.md) – 221 |
 
 </details>
 
@@ -1122,7 +1125,7 @@ Beside, and not counted in the table: CLRS-Lean (third-party library · bibliote
 
 ## The ledger · o livro-razão
 
-[`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) began as this README **as it was until 2026-09-11** (3.750 lines, 562.947 bytes then; later custodies insert their blocks beside it, nothing is removed) — the atlas of the boundary: claims with status and source, seals, refutations and false positives (now 4.875 lines, 1.088.592 bytes, sha256 `57612edcbcdbb9a5d8db67f7714d6d438b2e5bcc7b838ba607bd4bf100d164f3`). Byte-exact, append-only; its raw file index is superseded by [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json), regenerated at every custody.
+[`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) began as this README **as it was until 2026-09-11** (3.750 lines, 562.947 bytes then; later custodies insert their blocks beside it, nothing is removed) — the atlas of the boundary: claims with status and source, seals, refutations and false positives (now 4.900 lines, 1.106.958 bytes, sha256 `fb44603667b20ebaab73fe2e93d038dc18b013fdc076de3f370212831d0ca9df`). Byte-exact, append-only; its raw file index is superseded by [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json), regenerated at every custody.
 
 <a name="citing"></a>
 
@@ -1134,7 +1137,7 @@ The BibTeX entries of the five articles (*Haja Luz*, *A Ponte Einstein–Cartan�
 
 ---
 
-> **Beside (v420):** the BibTeX note in `CITING.md` describes the v350 seal, carries the DOI of the v331 deposit and says *Lemma 3 (unconditional global lift) remains OPEN*; the current seal is **v420** (pin and kernel counts: the panel at the top), at which the core reads that lemma as a logical closure by the operator’s definition, with the program still open (see “The core on one page”), and the current deposit is **v420** — [10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628), deposited 2026-12-24, byte-identical to this seal.
+> **Beside (v421):** the BibTeX note in `CITING.md` describes the v350 seal, carries the DOI of the v331 deposit and says *Lemma 3 (unconditional global lift) remains OPEN*; the current seal is **v421** (pin and kernel counts: the panel at the top), at which the core reads that lemma as a logical closure by the operator’s definition, with the program still open (see “The core on one page”), and the current deposit is **v421** — [10.5281/zenodo.25807596](https://doi.org/10.5281/zenodo.25807596), deposited 2026-12-30, byte-identical to this seal.
 
 ## License
 
@@ -1157,7 +1160,7 @@ verification.
 - Theory: [teoriadagravitacaoluminodinamica.com](https://teoriadagravitacaoluminodinamica.com)
 - GitHub: [@rotolimiguel-iald](https://github.com/rotolimiguel-iald)
 - Zenodo: [doi.org/10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)
-- Zenodo, *Um: Absoluto* (v420, the citable deposit): [doi.org/10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628)
+- Zenodo, *Um: Absoluto* (v421, the citable deposit): [doi.org/10.5281/zenodo.25807596](https://doi.org/10.5281/zenodo.25807596)
 - Contact: tgl@teoriadagravitacaoluminodinamica.com
 
 ### Acknowledgments
@@ -1172,7 +1175,7 @@ dialogue throughout the development of TGL.
 
 ---
 
-*Generated by `tools/custodia_g1/readme_pinado.py` from `PRIMORDIAL.json` (seal v420, 2026-12-24 04:38:01); pinned by `PINO_README.json`. NOT_FALSIFIED ≠ CONFIRMED.*
+*Generated by `tools/custodia_g1/readme_pinado.py` from `PRIMORDIAL.json` (seal v421, 2026-12-30 12:08:18); pinned by `PINO_README.json`. NOT_FALSIFIED ≠ CONFIRMED.*
 
 ## Dedication
 

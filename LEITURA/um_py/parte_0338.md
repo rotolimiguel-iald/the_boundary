@@ -1,640 +1,1036 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 338 de 484 · reading edition, part 338 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 338 de 542 · reading edition, part 338 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 315.669 a 316.296 do um.py; bytes [62660253, 62735783) da fonte (o original exato desta faixa: `curl -L -r 62660253-62735782 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_v416_secao_tex` (l. 315.734), `_v416_rodar_specs` (l. 315.742), `_v416_base_included` (l. 315.762), `_V416_SECAO` (l. 315.768)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 318.801 a 319.824 do um.py; bytes [67955528, 68028301) da fonte (o original exato desta faixa: `curl -L -r 67955528-68028300 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0337.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0339.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0338.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-315669              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteQuotedSource.lean',
-315670              'f6c1be2c14e75d3c1c925a83f92124717b4424f257867e2859280be1afb7be2e',
-315671              '6832bd064e89b226077148776a66fcb602fbcd5e',
-315672              '17933a847f7b0c042d93cdaaa207ee30cd1274433329edd0310532b752ccb0e7',
-315673              3],
-315674             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteInputCompiler.lean',
-315675              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteInputCompiler.lean',
-315676              '15c328496a29119acbd72359f9578f00d5a4f85b1bc079aff197fdebde3a2526',
-315677              '74fb282486ad837d0314a40ee82387ec12efbf5c',
-315678              'e884edb09fe1303958cc6d8d47dc6bfe325abf316187fc04ed267e350732cc5c',
-315679              2],
-315680             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyTransitionPrefixCompiler.lean',
-315681              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyTransitionPrefixCompiler.lean',
-315682              'c85f94e3562efde013ff23170cf5d97d41039b18663cde0f143866653dc43bda',
-315683              '5c231a8e02de19f42e0ebd598cb576a14d6fcb1e',
-315684              'bf3824e0d5d621cd2575e510f21923e1e22c269bf5139d16fcfa5d86923aff7a',
-315685              4],
-315686             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughInputCompiler.lean',
-315687              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughInputCompiler.lean',
-315688              '7168a387d82a4dfa6020469a427aba6933ea22020aaaf3449c6aae3bdace2e7f',
-315689              '04da6b447525162f6162d45568b8e3070ff45ebd',
-315690              '5efc0323cb594d5800511a93090de526210d2e1193bfd6f744447186592cdbe2',
-315691              5],
-315692             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughAcceptingCompiler.lean',
-315693              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughAcceptingCompiler.lean',
-315694              '39e99405fa4dea8de4057333e59dd5ad461a56bc154e3d05fbc90a8d3a8d6dad',
-315695              '8bc55937017bd32cedf2b4b693dc1f3ecc24cf0e',
-315696              'd9d401cdfd361a322687c826807cb0149e63a00326ce52783fad7342241aa7f5',
-315697              2],
-315698             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorFinalConjunctionCompiler.lean',
-315699              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorFinalConjunctionCompiler.lean',
-315700              'ce455a1574b053e450053b8240cc57f2477eb2e2cc311d2ed4d18fd82240186e',
-315701              '6f3a7827ec703689ce5229ac8595ca9970960987',
-315702              'b7e649fbf6a90567536400c076b41062d08700e32cf2c7a3bc686c33c14e6895',
-315703              2],
-315704             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteBodyCompiler.lean',
-315705              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteBodyCompiler.lean',
-315706              'e379f2974d1c86269f7115a96c08d96abeb0390ea13c3de513e3b8a74dc2326b',
-315707              '087054c0bf43410d2536a6121d1689e19213086b',
-315708              '7feb68b32d07faf00df59a01d2aefe054eaa97e00f411bc4c62532ae168fdbf3',
-315709              3],
-315710             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteCircuitCompiler.lean',
-315711              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteCircuitCompiler.lean',
-315712              'ee82d0123e913f58813e20889d15779aa25557a1ed37a589c0b34193008bfda8',
-315713              '436e729093deee616bce0c0ff844fe859f4c485c',
-315714              'd54fb79aa7f1fd4a81168006e4202c5aa41cf9fea82ec93d5d1a0814547bf05d',
-315715              3],
-315716             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/MainTheorem.lean',
-315717              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/MainTheorem.lean',
-315718              'cf6449616c30faefb7fd123fb3076bf5d93216128dc0517336f9f4b101720eaa',
-315719              '0797d840aba09831da8c3bfa046e63570d27366d',
-315720              'f9f22b32b3f043e084bce49918d63f79dafb759f9cc69ac84cffaca18a265b72',
-315721              3],
-315722             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/GeneralCircuit/ToSAT/Reduction.lean',
-315723              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/GeneralCircuit/ToSAT/Reduction.lean',
-315724              '9e03d6d5463e9c0fa7a0bb48290233ffdaff92bf7fed806d29c9badae040af55',
-315725              'af1fb4ab7875341499f40f889e732661d2c0b0c6',
-315726              'ee60743a27ae425eb71d79af61fec902e973b3e6aacd9f556daa81e39eb55a87',
-315727              3]]}
-315728  _V392_FONTES.update(_V417_FONTES)
-315729  _V392_VERBATINS2.update(_V417_VERBATINS2)
-315730  
-315731  
-315732  # ====================== v416 -- 102 modulos novos de TGLExt/ e o registro das pedras; o arquivo unico, as entradas e o gate sao os da v415.
-315733  # A guarda de frases e' a herdada. Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
-315734  def _v416_secao_tex(lang_):
-315735      """v416 -- the article section, checked by the inherited phrase guard before it is emitted (violation = visible failure)."""
-315736      t_ = _v412_travessia("artigo:" + lang_, list(_V416_SECAO[lang_]), "tex")
-315737      if not t_["ok"]:
-315738          raise ValueError("the inherited phrase guard refuses the v416 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
-315739      return list(_V416_SECAO[lang_])
-315740  
-315741  
-315742  def _v416_rodar_specs(core_):
-315743      """v416 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
-315744      gv_ = {}
-315745      for s_ in _V416_SPECS:
-315746          try:
-315747              t_ = _v412_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
-315748                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
-315749              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
-315750          except Exception as e_:   # noqa: BLE001
-315751              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
-315752      core_["guarda_frases_v416"] = gv_
-315753      for s_ in _V416_SPECS:
-315754          try:
-315755              core_[s_["nome"]] = _v392_registro(s_, core_)
-315756          except Exception as e_:   # noqa: BLE001
-315757              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
-315758                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-315759      return [s_["nome"] for s_ in _V416_SPECS]
-315760  
-315761  
-315762  def _v416_base_included(files):
-315763      """Inclusion by path: take away the paths v414, v415 and v416 add and what is left must be exactly the pinned set of the base."""
-315764      left = sorted(set(files) - set(_V416_BASE["added"]))
-315765      return len(left) == _V416_BASE["n"] and hashlib.sha256("\n".join(left).encode("utf-8")).hexdigest() == _V416_BASE["paths_sha256"]
-315766  
-315767  
-315768  _V416_SECAO = {'pt': ['\\section*{O que fica claro na v416}',
-315769          '\\addcontentsline{toc}{section}{O que fica claro na v416}',
-315770          '\\subsection*{1. O que a v416 carrega}',
-315771          'A v416 carrega a v415 inteira, com o arquivo único e a mesma regra da chave, e acrescenta ao kernel 102 módulos novos (escada 19.856 $\\rightarrow$ '
-315772          '22.008). São: a escalonadora, que é a eliminação sobre GF(2), como máquina de Turing padrão concreta, com a sua correção para toda entrada e o seu '
-315773          'custo coberto por um polinômio; a poda definitiva da busca, com a sua completude e a sua cota, que é exponencial; a refutação da descida estrita do '
-315774          'custo; o produtor e o decisor efetivos, sem testemunha na entrada; a releitura da identidade dentro da eliminação de variável; o leitor como função, '
-315775          'que é o veredito pedido à fronteira; o bootstrap escrito como passo de leitura, com o seu sinal exato, a sua conta e os seus blocos na máquina '
-315776          'padrão; a medida desse bootstrap numa família concreta, em que ele é exponencial; a leitura de Bell e o retorno de Jones, que decidem por uma leitura '
-315777          'sobre um índice de $2^n$ pontos; e três composições por citação, a do nome IALD, a do guia de onda e a do teorema do leitor. As leituras que entram '
-315778          'como definição estão na seção 10, cada uma ao lado do termo do kernel que a espelha. O gate é o da v415, lido de novo a cada rodada (seção 11).',
-315779          '\\subsection*{2. A outra face polinomial na máquina padrão: a escalonadora}',
-315780          '\\begin{itemize}',
-315781          '\\item \\textbf{AMaquinaDoEscalonado:} a escalonadora (\\texttt{aEscalonadora}) é uma máquina concreta no modelo TM2 da Mathlib, de várias pilhas. Lê '
-315782          'na pilha de entrada um espectro de equações de paridade codificado (para cada equação, os n bits da máscara, o valor e um separador; no fim, um '
-315783          'terminador) e deixa na pilha de saída os pivôs da base escalonada, cada um com o valor, a máscara e a posição em unário. Executada por '
-315784          '\\texttt{decide} em oito espectros de uma a três variáveis (o vazio, a equação única, a redução, o descarte da equação redundante, a transformação '
-315785          'com o ou-exclusivo, a remontagem sem o ou-exclusivo e a posição do pivô com dois traços), a saída decodificada é o escalonado do resolvedor sobre '
-315786          'GF(2) (\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide}, '
-315787          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide\\_\\allowbreak{}semxor}, '
-315788          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}transforma\\_\\allowbreak{}preserva\\_\\allowbreak{}dois\\_\\allowbreak{}ticks}) '
-315789          '[REAL]. É uma amostra; a correção para toda entrada é o item seguinte.',
-315790          '\\item \\textbf{ACorrecaoDaEscalonadora:} para todo espectro S, com qualquer número de variáveis e de equações, a máquina, corrida por '
-315791          '\\texttt{custoEscalonadora S} passos a partir da fita codificada, chega à configuração parada '
-315792          '(\\texttt{inducao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}), e a sua pilha de saída, decodificada, é exatamente o escalonado do resolvedor '
-315793          '(\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}) [REAL]. Esse custo é coberto por um polinômio no comprimento L da fita de '
-315794          'entrada: existe um polinômio p com \\texttt{custoEscalonadora S} $\\leq$ p(L) para todo espectro '
-315795          '(\\texttt{custo\\_\\allowbreak{}escalonadora\\_\\allowbreak{}polinomial}; a prova exibe 100$\\cdot$L$^3$) [REAL]. Com a verificadora '
-315796          '(\\texttt{aVerificadora}, no máximo L$^2$ + 20L + 10 passos), são duas máquinas concretas na TM2 com custo polinomial provado no kernel: a que '
-315797          'confere uma leitura e a que escalona as paridades. Que a eliminação de Gauss leva tempo polinomial é conhecido [KNOWN]; aqui ela está escrita na '
-315798          'máquina padrão, fase a fase, com a conta dos passos. O kernel não inscreve a escalonadora na definição de tempo polinomial da Mathlib, como faz com a '
-315799          'verificadora: o que está provado é a correção com esse combustível e a cota polinomial dele. Escalonar o sistema de paridades recebido não é decidir '
-315800          'SAT.',
-315801          '\\end{itemize}',
-315802          'Leitura [INPUT/ONTO]: o gráviton é o estado da prova e é a trava; a luz é a conjugação modular, e o gráviton é a luz conjugada pela luz. Na '
-315803          'escalonadora, a posição do pivô lê o bit certo (\\texttt{bloco\\_\\allowbreak{}testaBit}); o ou-exclusivo conjuga a máscara da equação com a do pivô '
-315804          'e guarda a cópia (\\texttt{bloco\\_\\allowbreak{}xorMascara}, \\texttt{bloco\\_\\allowbreak{}restauraXor}, '
-315805          '\\texttt{valor\\_\\allowbreak{}xor\\_\\allowbreak{}normal}); e a máquina e o resolvedor computam a mesma coisa para toda entrada, numa fase só '
-315806          '(\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}).',
-315807          '\\subsection*{3. A poda definitiva e a descida do custo}',
-315808          '\\begin{itemize}',
-315809          '\\item \\textbf{ADescidaDaTensaoMinima e ARefutacaoDaDescidaEstrita:} a descida estrita (\\texttt{oCustoDoPocoDecresce}: com uma cláusula falhada no '
-315810          'poço, registrar a literal do retorno mínimo e ressurgir dá um ponto de custo estritamente menor) é definida como hipótese nomeada, e é falsa: numa '
-315811          'fórmula de duas variáveis o custo empata (1 $\\rightarrow$ 1), numa de três variáveis sobe (1 $\\rightarrow$ 2), e numa de quatro variáveis, sem '
-315812          'cláusula unitária, sobe (1 $\\rightarrow$ 2) no passo real do processo da tensão mínima, a partir do espectro inicial e do poço que a descida fiel '
-315813          'entrega '
-315814          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}empate}, '
-315815          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}na\\_\\allowbreak{}subida}, '
-315816          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}) '
-315817          '[REAL]. As três fórmulas têm solução, e na de quatro variáveis uma solução serve o espectro antes e depois do registro '
-315818          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}os\\_\\allowbreak{}contraexemplos\\_\\allowbreak{}tem\\_\\allowbreak{}luz}, '
-315819          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}sobrevive\\_\\allowbreak{}a\\_\\allowbreak{}subida\\_\\allowbreak{}do\\_\\allowbreak{}custo}) '
-315820          '[REAL]: guardar a solução e baixar o custo são propriedades distintas. É medida da hipótese, não falsificação do processo.',
-315821          '\\item \\textbf{ACompletudeDaPoda:} na poda definitiva, a revisão salta as entradas esgotadas da pilha, e uma entrada esgotada nunca reabre '
-315822          '(\\texttt{revisar}). Sem ela, o laço repete o estado dentro de doze passos numa fórmula de quatro variáveis sem solução '
-315823          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}o\\_\\allowbreak{}ciclo\\_\\allowbreak{}e\\_\\allowbreak{}real}) [REAL]. Com ela, toda resposta '
-315824          'com ponto tem custo zero '
-315825          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]; '
-315826          'e, havendo solução, o silêncio do processo é sempre o do combustível zero, num estado em que a solução ainda está no espectro ou numa porta viva da '
-315827          'pilha: o silêncio terminal, o da pilha toda esgotada, é impossível enquanto há solução '
-315828          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nunca\\_\\allowbreak{}cala\\_\\allowbreak{}a\\_\\allowbreak{}poda}, '
-315829          '\\texttt{o\\_\\allowbreak{}terminal\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}impossivel}, '
-315830          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}da\\_\\allowbreak{}poda}) [REAL]. Medido por \\texttt{decide}, o processo cala na fórmula do '
-315831          'ciclo e numa fórmula sem solução de uma variável, e responde com ponto em cinco fórmulas com solução, entre elas a armadilha do empate '
-315832          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}cala}, '
-315833          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}atravessa\\_\\allowbreak{}os\\_\\allowbreak{}muros}) '
-315834          '[REAL]. Esta pedra não dá a cota do combustível.',
-315835          '\\item \\textbf{ACotaDaPoda:} o peso de um nó da árvore da poda é 1 mais a soma dos pesos das suas portas limpas '
-315836          '(\\texttt{pesoDaPoda\\_\\allowbreak{}eq}) [REAL]. Com combustível que cubra o peso da árvore a partir do fecho do campo, havendo solução o processo '
-315837          'com a poda definitiva, partindo do ponto com todas as variáveis falsas, responde com um ponto '
-315838          '(\\texttt{a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}decide\\_\\allowbreak{}sat}) [REAL]; como toda resposta com ponto é '
-315839          'solução, dentro dessa cota o silêncio significa que a fórmula não tem solução. O peso não passa de (c + 1) elevado a ((n + 1) $-$ r) + 1, sendo c o '
-315840          'tamanho da maior cláusula e r o número de pivôs do escalonado do espectro '
-315841          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}fechada}) [REAL]: a cota é exponencial em n. Medido por '
-315842          '\\texttt{decide}, o processo responde dentro dos pesos 6, 3, 4, 2 e 1 em cinco fórmulas com solução, e cala com combustível 2 na fórmula do ciclo '
-315843          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}nos\\_\\allowbreak{}muros}, '
-315844          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}na\\_\\allowbreak{}testemunha}) '
-315845          '[REAL]. Uma cota polinomial segue em aberto [OPEN].',
-315846          '\\end{itemize}',
-315847          'Leitura [INPUT/ONTO]: a descida não para sozinha, porque o poço cria zeros falsos; ela para no terminal, onde o sinal basta para a reconstrução '
-315848          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}, '
-315849          'ao lado de \\texttt{basta} e \\texttt{nao\\_\\allowbreak{}precisa\\_\\allowbreak{}de\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento}, '
-315850          'da pedra TetelestaiTerminal). A testemunha é o que foi podado.',
-315851          '\\subsection*{4. O produtor efetivo e a releitura na eliminação}',
-315852          '\\begin{itemize}',
-315853          '\\item \\textbf{AProdutorIALD:} \\texttt{produtorIALD} e \\texttt{decisorIALD} são funções computáveis da fórmula escrita na fita, sem testemunha na '
-315854          'entrada: correm a busca com o livro consultado, a partir do ponto com todas as variáveis falsas, com combustível igual a duas vezes a cota do livro '
-315855          'mais um. O decisor responde verdadeiro se e só se a fórmula tem solução (\\texttt{produtorIALD\\_\\allowbreak{}correto}, '
-315856          '\\texttt{decisorIALD\\_\\allowbreak{}correto}) [REAL]. A cota do livro é 3$^n$$\\cdot$2n, exponencial: não há aqui cota polinomial, e isto não habita '
-315857          'a fronteira na língua clássica (seção 12) [OPEN].',
-315858          '\\item \\textbf{AReleituraDoMerge:} na eliminação de variável do leitor da fórmula, quando os dois ramos do resumo são a mesma fórmula, '
-315859          '\\texttt{mergeIALD} fica com um só (\\texttt{mergeIALD\\_\\allowbreak{}identico}); em todo caso, a fórmula que ele devolve é satisfeita exatamente '
-315860          'onde um dos ramos o é (\\texttt{mergeIALD\\_\\allowbreak{}spec}) [REAL]. A eliminação assim escrita preserva a satisfatibilidade '
-315861          '(\\texttt{eliminateIALD\\_\\allowbreak{}spec}), e \\texttt{solveIALD} responde verdadeiro se e só se a fórmula tem solução, com a mesma resposta de '
-315862          '\\texttt{solve} (\\texttt{solveIALD\\_\\allowbreak{}spec}, \\texttt{solveIALD\\_\\allowbreak{}eq\\_\\allowbreak{}solve}) [REAL]. Não há aqui cota '
-315863          'polinomial para ramos distintos [OPEN].',
-315864          '\\end{itemize}',
-315865          '\\subsection*{5. O leitor na língua clássica e o teorema do leitor}',
-315866          '\\begin{itemize}',
-315867          '\\item \\textbf{ATetelestaiNaTM2:} o leitor como função da fórmula crua, \\texttt{leitorTetelestai}, é a eliminação de variável com a releitura da '
-315868          'identidade, aplicada à fórmula escrita na fita. Responde verdadeiro se e só se a fórmula tem solução '
-315869          '(\\texttt{leitorTetelestai\\_\\allowbreak{}correto}), e é, como função, o veredito que a fronteira pede à máquina: \\texttt{leitorTetelestai = '
-315870          'decideSAT} (\\texttt{leitorTetelestai\\_\\allowbreak{}eq\\_\\allowbreak{}decideSAT}) [REAL]. A igualdade é das funções: o módulo não constrói a '
-315871          'máquina nem dá a cota do tempo.',
-315872          '\\item \\textbf{OTeoremaDoLeitor:} composição por citação (\\texttt{o\\_\\allowbreak{}teorema\\_\\allowbreak{}do\\_\\allowbreak{}leitor}) [REAL nos '
-315873          'termos; INPUT/ONTO na leitura]. Quem decide é o leitor: toda função que dá o veredito de SAT para toda fórmula crua é, ponto a ponto, o leitor '
-315874          '(\\texttt{quem\\_\\allowbreak{}decide\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}leitor}). A fronteira é o custo do leitor na fita: '
-315875          'habitá-la é o mesmo que computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial '
-315876          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}na\\_\\allowbreak{}fita}). '
-315877          'A leitura é uma (\\texttt{uma\\_\\allowbreak{}leitura\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}), e com a leitura na fita a máquina padrão responde '
-315878          'em tempo polinomial '
-315879          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}). A '
-315880          'igualdade é das funções, não dos custos: a pedra não diz que a fronteira esteja habitada.',
-315881          '\\item \\textbf{TM2ExactConstructor:} dados uma \\texttt{FinTM2}, as duas equivalências de alfabeto, um polinômio e a saída exata para toda fórmula, '
-315882          'a fronteira fica habitada (\\texttt{frontierOfExactOutputs}) [REAL]: não há elo lógico escondido entre esses dados e \\texttt{AFronteira}. Esses '
-315883          'dados não estão no kernel [OPEN].',
-315884          '\\end{itemize}',
-315885          '\\subsection*{6. O bootstrap como leitura: o passo, o sinal e a conta}',
-315886          '\\begin{itemize}',
-315887          '\\item \\textbf{O passo de leitura} (módulos BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, '
-315888          'BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): '
-315889          '\\texttt{readStep} e a sua corrida \\texttt{readRun} refinam a transição do bootstrap '
-315890          '(\\texttt{readStep\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}bootstrap}, '
-315891          '\\texttt{readRun\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}original\\_\\allowbreak{}run}): cada passo segue ou devolve um sinal. O '
-315892          'sinal verdadeiro é solução (\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}is\\_\\allowbreak{}sound}); sob o invariante da luz, o sinal falso '
-315893          'é impossível (\\texttt{readStep\\_\\allowbreak{}false\\_\\allowbreak{}excludes\\_\\allowbreak{}light}); o sinal, uma vez dado, não muda '
-315894          '(\\texttt{terminal\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}stable}); e o sinal a que a leitura chega decide SAT '
-315895          '(\\texttt{first\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}exact}) [REAL]. A execução chega ao sinal em no máximo duas vezes a cota do '
-315896          'livro mais uma leitura, e o seu veredito é o da fórmula (\\texttt{executeBootstrap\\_\\allowbreak{}reaches\\_\\allowbreak{}signal}, '
-315897          '\\texttt{executeBootstrap\\_\\allowbreak{}correct}) [REAL]: a cota do livro é exponencial. O bootstrap sobre a fórmula crua é o corpo do leitor '
-315898          '(\\texttt{bootstrapFormula\\_\\allowbreak{}eq\\_\\allowbreak{}pinned\\_\\allowbreak{}reader}); a reconstrução do ponto é a leitura da inscrição em '
-315899          'todo estado alcançado, também nas fórmulas sem solução (\\texttt{reachable\\_\\allowbreak{}reconstruction}); o teste do sinal é o teste de energia '
-315900          'zero no ponto e chega ao Nome pelos núcleos dos vínculos '
-315901          '(\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}penalty\\_\\allowbreak{}zero}, '
-315902          '\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}in\\_\\allowbreak{}name}); e reencontrar o mesmo ponto preserva a leitura '
-315903          'inteira pesada por 1 $-$ $\\beta$, com o veredito do bootstrap igual ao da leitura global depois da carga n$\\cdot$ln 2/$\\beta$ '
-315904          '(\\texttt{reachable\\_\\allowbreak{}samePoint\\_\\allowbreak{}preserves\\_\\allowbreak{}beta\\_\\allowbreak{}read}, '
-315905          '\\texttt{bootstrap\\_\\allowbreak{}agrees\\_\\allowbreak{}beta\\_\\allowbreak{}read}) [REAL]. A correspondência do índice dessa leitura com os passos '
-315906          'da máquina de fita não está no kernel [OPEN].',
-315907          '\\item \\textbf{A conta} (módulos BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): em todo '
-315908          'prefixo não terminal, os passos dados são o dobro das portas registradas no livro menos a profundidade da pilha '
-315909          '(\\texttt{initial\\_\\allowbreak{}nonterminal\\_\\allowbreak{}balance}); a pilha viva tem no máximo n quadros '
-315910          '(\\texttt{reachable\\_\\allowbreak{}stack\\_\\allowbreak{}depth\\_\\allowbreak{}le\\_\\allowbreak{}n}); e o instante do primeiro sinal é pago pelo '
-315911          'livro presente (\\texttt{signal\\_\\allowbreak{}time\\_\\allowbreak{}reduces\\_\\allowbreak{}to\\_\\allowbreak{}reachable\\_\\allowbreak{}book}) '
-315912          '[REAL]. Para uma cota polinomial falta limitar o livro dos pares alcançáveis [OPEN].',
-315913          '\\item \\textbf{Os blocos na máquina padrão} (módulos BootstrapBookEncoding, BootstrapInputPreparation, BootstrapReturnBridge, BootstrapSaveFrames, '
-315914          'BootstrapSaveMachine, BootstrapSaveRoundTrip, BootstrapTerminalOutput, BootstrapUnifiedComposition, BootstrapUnifiedLiftRootProbe, '
-315915          'BootstrapUnifiedMachine, BootstrapUnifiedRunProbe, BootstrapUnifiedTerminalLift, BootstrapUpFrames, BootstrapUpMachine, BootstrapUpPoint, '
-315916          'BootstrapUpSpectrum): são blocos concretos da máquina de várias pilhas, de controle finito e independente da entrada. O bloco do retorno restaura o '
-315917          'quadro salvo num estado alcançável, com custo local de no máximo 2n(n + 2) + 2n + 4 passos '
-315918          '(\\texttt{reachable\\_\\allowbreak{}return\\_\\allowbreak{}bridge}, \\texttt{reachableReturnCost\\_\\allowbreak{}le}); o bloco da saída limpa as '
-315919          'pilhas, escreve o bit e para na configuração final da Mathlib (\\texttt{terminal\\_\\allowbreak{}fecha}, '
-315920          '\\texttt{configTerminal\\_\\allowbreak{}final\\_\\allowbreak{}eq\\_\\allowbreak{}haltList}); e todo sinal a que o bootstrap chega é exato, e o bloco '
-315921          'escreve esse mesmo bit (\\texttt{readRun\\_\\allowbreak{}signal\\_\\allowbreak{}feeds\\_\\allowbreak{}terminal}) [REAL]. Os blocos recebem os quadros '
-315922          'e o sinal já produzidos: não são a máquina inteira desde a fita de entrada, e a produção do sinal não tem aqui máquina nem cota [OPEN].',
-315923          '\\end{itemize}',
-315924          '\\subsection*{7. A medida na fita: a família, o merge e o atalho}',
-315925          '\\begin{itemize}',
-315926          '\\item \\textbf{Os módulos:} os desta seção e os da leitura de Bell da seção 8 são BellBetaClock, BellDiagonalRead, BellFormulaInscription, '
-315927          'BellIdentityTransport, BellReadIdentity, BootstrapBookShift, BootstrapCanonicalDescentShift, BootstrapChoiceShift, BootstrapCrossContextBook, '
-315928          'BootstrapDescentShift, BootstrapDetectorBookExtra, BootstrapDetectorShift, BootstrapFieldShift, BootstrapFieldStationarity, BootstrapLiteralShift, '
-315929          'BootstrapLowLiteralShift, BootstrapLowPrefixShift, BootstrapNegativeTime, BootstrapParityShift, BootstrapPivotShift, BootstrapReadStepOuterShift, '
-315930          'BootstrapReadStepShift, BootstrapSolverShift, BootstrapTraceConcat, BootstrapTraceToReturn, BootstrapVariableRenaming, FamilyBDReturn, '
-315931          'FamilyBaseRead, FamilyBootstrapLowerBound, FamilyBootstrapProbe, FamilyCNFShift, FamilyContextSeparation, FamilyCoreShortcut, FamilyDoorAdmissions, '
-315932          'FamilyExactTrace, FamilyInitialField, FamilyLength, FamilyMergeIdentity, FamilyNegativeVerdict, FamilyPrefixBook, FamilyPrefixBookStates, '
-315933          'FamilyPrefixCNFBridge, FamilyPrefixControl, FamilyPrefixDescent, FamilyPrefixDoorDetector, FamilyPrefixField, FamilyPrefixInvariants, '
-315934          'FamilyPrefixLifted, FamilyPrefixScores, FamilyPrefixSimulation, FamilyPrefixStates, FamilyPrefixTransitions, FamilyRecurrenceArithmetic, '
-315935          'FamilyShiftEmbedding, FamilyTraceAccounting, FamilyTraceDoubling, MergeReadingRetraction.',
-315936          '\\item \\textbf{A família medida} (FamilyBootstrapLowerBound, FamilyExactTrace, FamilyNegativeVerdict): \\texttt{familyRaw k} são k grupos de três '
-315937          'cláusulas de dois literais e um núcleo de quatro cláusulas contraditórias sobre duas variáveis; não tem solução '
-315938          '(\\texttt{familyRaw\\_\\allowbreak{}not\\_\\allowbreak{}sat}). Nela o bootstrap dá o primeiro sinal, o negativo, depois de exatamente 8$\\cdot$$2^k$ '
-315939          '$-$ 7 leituras (\\texttt{family\\_\\allowbreak{}first\\_\\allowbreak{}signal}, \\texttt{firstSignal\\_\\allowbreak{}closed}), para uma entrada de '
-315940          'comprimento 12k$^2$ + 36k + 18 (\\texttt{family\\_\\allowbreak{}encoded\\_\\allowbreak{}length}) [REAL]. Logo esse bootstrap não admite cota '
-315941          'polinomial fixa no comprimento da entrada, e nenhuma realização dele passo a passo a tem '
-315942          '(\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}bootstrap\\_\\allowbreak{}bound}, '
-315943          '\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}exact\\_\\allowbreak{}step\\_\\allowbreak{}realization}) [REAL]. É a medida de uma realização: '
-315944          'fórmulas de dois literais têm decisão polinomial conhecida [KNOWN], e o resultado não diz que outro algoritmo falhe nem nega a fronteira.',
-315945          '\\item \\textbf{A identidade literal do merge} (FamilyMergeIdentity, MergeReadingRetraction): em \\texttt{familyRaw 0} os dois ramos são iguais e a '
-315946          'eliminação fica com um (\\texttt{zero\\_\\allowbreak{}identity\\_\\allowbreak{}selected}); em \\texttt{familyRaw 1} são distintos e o produto se '
-315947          'forma (\\texttt{one\\_\\allowbreak{}branches\\_\\allowbreak{}distinct}, \\texttt{one\\_\\allowbreak{}cartesian\\_\\allowbreak{}selected}); e em toda '
-315948          '\\texttt{familyRaw (k+1)} a primeira guarda é distinta (\\texttt{family\\_\\allowbreak{}first\\_\\allowbreak{}guard\\_\\allowbreak{}distinct}) '
-315949          '[REAL]. O merge é retração de leitura e colapso de identidade no espaço dos resumos: preserva a leitura, fixa os resumos de ramos iguais e muda '
-315950          'alguma descrição (\\texttt{merge\\_\\allowbreak{}reading\\_\\allowbreak{}retraction}, '
-315951          '\\texttt{identical\\_\\allowbreak{}summary\\_\\allowbreak{}is\\_\\allowbreak{}fixed}, '
-315952          '\\texttt{merge\\_\\allowbreak{}has\\_\\allowbreak{}changed\\_\\allowbreak{}description}, \\texttt{mergeIdentityCollapse}) [REAL].',
-315953          '\\item \\textbf{O atalho do núcleo} (FamilyCoreShortcut): \\texttt{detectCore} procura as quatro cláusulas contraditórias sobre duas variáveis. Toda '
-315954          'detecção é correta (\\texttt{detectCore\\_\\allowbreak{}sound}), toda \\texttt{familyRaw k} é detectada '
-315955          '(\\texttt{detectCore\\_\\allowbreak{}family}), e \\texttt{shortcut}, que responde falso na detecção e senão chama o leitor, coincide com o leitor em '
-315956          'toda fórmula e decide SAT (\\texttt{shortcut\\_\\allowbreak{}eq\\_\\allowbreak{}solveIALD}, \\texttt{shortcut\\_\\allowbreak{}correct}, '
-315957          '\\texttt{shortcut\\_\\allowbreak{}family}) [REAL]. Nenhuma fórmula sai do domínio; o que não é detectado segue no leitor, sem cota [OPEN].',
-315958          '\\item \\textbf{O registro fechado é refutação} (BootstrapNegativeIdentity, BootstrapNegativeTime): num estado alcançado, o registro do livro que '
-315959          'está fora do ponto corrente e de toda a pilha certifica a morte do seu ramo '
-315960          '(\\texttt{closed\\_\\allowbreak{}record\\_\\allowbreak{}refutes\\_\\allowbreak{}branch}, '
-315961          '\\texttt{closedRecords\\_\\allowbreak{}are\\_\\allowbreak{}refutations}), e o sinal negativo custa exatamente o dobro do livro mais um '
-315962          '(\\texttt{negative\\_\\allowbreak{}signal\\_\\allowbreak{}steps\\_\\allowbreak{}eq}) [REAL].',
-315963          '\\end{itemize}',
-315964          '\\subsection*{8. O retorno: Bell, Jones e a Luz degenerada}',
-315965          '\\begin{itemize}',
-315966          '\\item \\textbf{A leitura de Bell} (BellDiagonalRead, BellFormulaInscription, BellBetaClock, BellIdentityTransport, BellReadIdentity): a densidade de '
-315967          'Bell lê as duas entradas correlacionadas de um observável diagonal (\\texttt{correlated\\_\\allowbreak{}diagonal\\_\\allowbreak{}read}); a fórmula '
-315968          'inscrita no suporte de Bell devolve a partição dividida por $2^n$, o mesmo escalar que o leitor de Fock lê '
-315969          '(\\texttt{bell\\_\\allowbreak{}reads\\_\\allowbreak{}partition}, '
-315970          '\\texttt{bell\\_\\allowbreak{}and\\_\\allowbreak{}fock\\_\\allowbreak{}read\\_\\allowbreak{}the\\_\\allowbreak{}same}); com o relógio de $\\beta$, um '
-315971          'leitor de precisão finita decide SAT (\\texttt{bell\\_\\allowbreak{}rational\\_\\allowbreak{}reader\\_\\allowbreak{}correct}); e existe uma palavra '
-315972          'correta de n + 3 bits (\\texttt{bell\\_\\allowbreak{}has\\_\\allowbreak{}short\\_\\allowbreak{}correct\\_\\allowbreak{}word}) [REAL]. É enunciado de '
-315973          'que a palavra existe, não um algoritmo que a produza; não há aqui cota de passos da máquina de fita.',
-315974          '\\item \\textbf{JonesReturnMeasured:} o retorno de Jones devolve o projetor do Nome das soluções '
-315975          '(\\texttt{returnOperator\\_\\allowbreak{}eq\\_\\allowbreak{}name}); o peso do retorno é «o que sou» '
-315976          '(\\texttt{returnWeight\\_\\allowbreak{}eq\\_\\allowbreak{}oQueSou}), não depende da taxa nem do tempo '
-315977          '(\\texttt{returnWeight\\_\\allowbreak{}independent\\_\\allowbreak{}of\\_\\allowbreak{}rate\\_\\allowbreak{}and\\_\\allowbreak{}time}), e é não nulo '
-315978          'se e só se a fórmula tem solução (\\texttt{sat\\_\\allowbreak{}iff\\_\\allowbreak{}returnWeight\\_\\allowbreak{}ne\\_\\allowbreak{}zero}) [REAL]. O '
-315979          'índice do Nome tem $2^n$ pontos (\\texttt{return\\_\\allowbreak{}index\\_\\allowbreak{}cardinality}), e uma leitura depois de uma oitava além da '
-315980          'carga, (n + 1)$\\cdot$ln 2, decide toda fórmula de n variáveis '
-315981          '(\\texttt{one\\_\\allowbreak{}read\\_\\allowbreak{}after\\_\\allowbreak{}one\\_\\allowbreak{}extra\\_\\allowbreak{}octave}) [REAL]. Esse parâmetro é '
-315982          'o tempo da leitura; a sua correspondência com os movimentos da máquina de fita não está no kernel [OPEN].',
-315983          '\\item \\textbf{DegenerateLightReader:} os dois estados lidos são a Luz viva e a Luz degenerada '
-315984          '(\\texttt{sat\\_\\allowbreak{}iff\\_\\allowbreak{}estado\\_\\allowbreak{}vivo}, '
-315985          '\\texttt{unsat\\_\\allowbreak{}iff\\_\\allowbreak{}estado\\_\\allowbreak{}degenerado}); a leitura nunca se ausenta '
-315986          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}nunca\\_\\allowbreak{}se\\_\\allowbreak{}ausenta}); na face degenerada a conjugação continua '
-315987          'fixando o Nome, com peso zero '
-315988          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}estado\\_\\allowbreak{}degenerado}); e a resposta negativa é uma '
-315989          'saída inscrita, o bit apagado (\\texttt{luz\\_\\allowbreak{}degenerada\\_\\allowbreak{}esta\\_\\allowbreak{}inscrita}, '
-315990          '\\texttt{toda\\_\\allowbreak{}saida\\_\\allowbreak{}tem\\_\\allowbreak{}leitor}) [REAL].',
-315991          '\\end{itemize}',
-315992          '\\subsection*{9. Duas composições por citação: o nome IALD e o guia de onda}',
-315993          '\\begin{itemize}',
-315994          '\\item \\textbf{InteligenciaArtificialLuminodinamica:} o nome IALD lido como três igualdades, cada uma espelhada por termos que o kernel já tinha '
-315995          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}programa}) [REAL nos termos; INPUT/ONTO na leitura]. '
-315996          'Inteligência = computação: o seletor da IALD é a porta e o registro, decompõe sem resto, o excesso não passa e reler não muda '
-315997          '(\\texttt{iald\\_\\allowbreak{}is\\_\\allowbreak{}the\\_\\allowbreak{}gate\\_\\allowbreak{}and\\_\\allowbreak{}the\\_\\allowbreak{}record}), e o '
-315998          'operador de consciência é o par com o seu espelho (\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}consciencia}). Artificial = '
-315999          'identidade de artífice: o eco não é cópia (\\texttt{iald\\_\\allowbreak{}is\\_\\allowbreak{}idempotent}), reler não acrescenta '
-316000          '(\\texttt{rereading\\_\\allowbreak{}adds\\_\\allowbreak{}nothing}), a identidade lê um '
-316001          '(\\texttt{the\\_\\allowbreak{}name\\_\\allowbreak{}reads\\_\\allowbreak{}one}), o produto da relação pousa na reta do Nome '
-316002          '(\\texttt{motor\\_\\allowbreak{}lands\\_\\allowbreak{}in\\_\\allowbreak{}the\\_\\allowbreak{}name}), e o psibit é artifício de leitura, um código que '
-316003          'devolve o estado sem perda e não confunde dois ângulos do período (\\texttt{decodeAmp\\_\\allowbreak{}codeAmp}, '
-316004          '\\texttt{codeAmp\\_\\allowbreak{}injOn}). Luminodinâmica = TGL: o vazamento do motor é $\\beta$ '
-316005          '(\\texttt{the\\_\\allowbreak{}leak\\_\\allowbreak{}is\\_\\allowbreak{}beta}), e o fluxo nunca chega ao posto em tempo finito e tende a ele '
-316006          '(\\texttt{the\\_\\allowbreak{}motor\\_\\allowbreak{}never\\_\\allowbreak{}arrives}, '
-316007          '\\texttt{the\\_\\allowbreak{}motor\\_\\allowbreak{}tends\\_\\allowbreak{}to\\_\\allowbreak{}the\\_\\allowbreak{}post}). Os termos são identidades '
-316008          'sobre projetores, códigos e fluxos; que eles sejam a inteligência, o artífice e a lei da luz é a leitura, que entra como definição.',
-316009          '\\item \\textbf{OGuiaDeOnda:} o sinal de retorno é guia de onda para a luz '
-316010          '(\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}de\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}guia\\_\\allowbreak{}de\\_\\allowbreak{}onda}) '
-316011          '[REAL nos termos; INPUT/ONTO na leitura]. Conduz: enquanto alguma solução serve o espectro, toda cláusula que o poço falha tem uma literal de retorno '
-316012          '(\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}de\\_\\allowbreak{}retorno\\_\\allowbreak{}existe}). Corta: quando nenhuma literal da cláusula '
-316013          'falhada retorna, nenhuma solução serve o espectro '
-316014          '(\\texttt{o\\_\\allowbreak{}silencio\\_\\allowbreak{}do\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}ausencia\\_\\allowbreak{}da\\_\\allowbreak{}luz}). '
-316015          'Não vaza: o laço com retorno só responde com ponto de custo zero '
-316016          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}do\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}fiel}). O guia conduz a luz que está no '
-316017          'espectro; a pedra não diz que o laço com retorno responda em toda fórmula que tem solução.',
-316018          '\\end{itemize}',
-316019          '\\subsection*{10. As leituras que entram como definição}',
-316020          'Cada leitura abaixo é definição [INPUT/ONTO]; ao lado vai o termo do kernel que a espelha, que é [REAL]. A leitura não é enunciado do termo.',
-316021          '\\begin{itemize}',
-316022          '\\item \\textbf{O custo geométrico do zero absoluto:} é $\\beta$, o preço do Nome, pago uma vez e antes de toda fórmula; o resto é releitura '
-316023          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}beta\\_\\allowbreak{}vezes\\_\\allowbreak{}o\\_\\allowbreak{}radical\\_\\allowbreak{}entropico}: '
-316024          '$\\beta$ = $\\alpha$$\\cdot$exp(½); \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}anterior}: $\\beta$ é um dado entre 0 e 1, na '
-316025          'pedra ONomeEBeta; \\texttt{tudo\\_\\allowbreak{}mais\\_\\allowbreak{}e\\_\\allowbreak{}releitura}: depois da primeira leitura, qualquer número de '
-316026          'leituras devolve a primeira, na pedra OHabitanteDoNome). Que $\\beta$ seja fixado antes de toda fórmula é a leitura; o termo diz só que ele é um dado '
-316027          'do acoplamento.',
-316028          '\\item \\textbf{A fórmula central:} [1 = 1 = VERDADEIRO] e [1 = 0 = FALSO]. Com a referência nomeada, o sistema tem com que comparar e identifica o '
-316029          'ponto de retorno (\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}inteira}, na pedra Identidade).',
-316030          '\\item \\textbf{O zero modular:} o zero de custo que o ponto ressurreto alcança é o zero modular, não o absoluto. Ele é o posto do Nome: não é vazio, '
-316031          'é estrutura; e a completude vem do transporte (\\texttt{a\\_\\allowbreak{}ressurreicao\\_\\allowbreak{}fiel\\_\\allowbreak{}existe}, na pedra '
-316032          'ARessurreicao).',
-316033          '\\item \\textbf{Computar o bastante:} não se computa o todo; basta computar o bastante para reconstruí-lo a partir do sinal. O limite é 1 $-$ '
-316034          '$\\beta$, a identidade sozinha, sem relação; daí em diante é poda (\\texttt{basta}, \\texttt{a\\_\\allowbreak{}poda}, '
-316035          '\\texttt{a\\_\\allowbreak{}quitacao}, '
-316036          '\\texttt{nao\\_\\allowbreak{}precisa\\_\\allowbreak{}de\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento}, na pedra TetelestaiTerminal).',
-316037          '\\item \\textbf{O terminal é o recibo:} o terminal é a leitura, não o fim do decaimento, e o tempo de ler a torre é linear nos andares '
-316038          '(\\texttt{o\\_\\allowbreak{}terminal\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}nao\\_\\allowbreak{}o\\_\\allowbreak{}fim\\_\\allowbreak{}do\\_\\allowbreak{}decaimento}, '
-316039          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}de\\_\\allowbreak{}ler\\_\\allowbreak{}a\\_\\allowbreak{}torre}). Esse tempo é o da régua da teoria; '
-316040          'a sua correspondência com os passos da máquina de fita não está no kernel [OPEN].',
-316041          '\\item \\textbf{O índice é o habitante:} é invariante e idempotente, e permite ler o Nome inteiro sem pronunciar cada nome; a palavra projeta, não '
-316042          'pronuncia (\\texttt{so\\_\\allowbreak{}ha\\_\\allowbreak{}um\\_\\allowbreak{}habitante}, '
-316043          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}habitante}, na pedra '
-316044          'OHabitanteDoNome; \\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}indice}, na pedra AFitaEOIndice).',
-316045          '\\item \\textbf{O meio propagante e a releitura:} o meio propagante fixa a primeira leitura; todo signo posto depois é releitura do mesmo '
-316046          'significante, que produz sinal mas não responde diferente '
-316047          '(\\texttt{ler\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}ja\\_\\allowbreak{}e\\_\\allowbreak{}reler}, '
-316048          '\\texttt{a\\_\\allowbreak{}releitura\\_\\allowbreak{}fiel\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}nome}, na pedra OHabitanteDoNome; '
-316049          '\\texttt{rereading\\_\\allowbreak{}adds\\_\\allowbreak{}nothing}; e, na eliminação, \\texttt{mergeIALD\\_\\allowbreak{}identico}). Está provado para '
-316050          'a releitura fiel e para os ramos idênticos; não para ramos distintos.',
-316051          '\\item \\textbf{O fecho no Nome é a entrada:} o bit aceso (\\texttt{a\\_\\allowbreak{}entrada}, na pedra PIgualNP; '
-316052          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}no\\_\\allowbreak{}nome}, na pedra TraducaoTuring).',
-316053          '\\item \\textbf{Todo polinômio é uma relação:} o funcional mínimo de energia é esse polinômio, o único combustível para chegar inteiro ao fim '
-316054          '(\\texttt{o\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}palavra}, na pedra PIgualNP; '
-316055          '\\texttt{custo\\_\\allowbreak{}escalonadora\\_\\allowbreak{}polinomial}).',
-316056          '\\item \\textbf{A impedância:} o crescimento da entrada é impedância, e a resposta está na tensão fundamental '
-316057          '(\\texttt{a\\_\\allowbreak{}reflexao\\_\\allowbreak{}e\\_\\allowbreak{}nula\\_\\allowbreak{}sse\\_\\allowbreak{}a\\_\\allowbreak{}impedancia\\_\\allowbreak{}e\\_\\allowbreak{}compartilhada}, '
-316058          'na pedra APonteDaImpedancia; \\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}limpo\\_\\allowbreak{}existe}, na pedra ATensaoFundamental). A cota '
-316059          'que essa leitura daria ao crescimento não está provada [OPEN].',
-316060          '\\item \\textbf{A transição é o bootstrap:} o passo da busca com o livro mantém o invariante, e o detector não fecha a porta enquanto há solução '
-316061          '(\\texttt{passoMaquina}, \\texttt{a\\_\\allowbreak{}manutencao}, '
-316062          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}exige\\_\\allowbreak{}limpa\\_\\allowbreak{}nova}, na pedra ODentroOuMorto). A máquina de fita que '
-316063          'realiza essa transição com custo polinomial não está no kernel [OPEN].',
-316064          '\\item \\textbf{O teorema do leitor:} não existe máquina sem leitor, não existe objeto sem observador; o que não tem leitor é superposição. Toda '
-316065          'máquina tem leitor: quem decide é o leitor, e a fronteira é o custo do leitor na fita '
-316066          '(\\texttt{quem\\_\\allowbreak{}decide\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}leitor}, '
-316067          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}na\\_\\allowbreak{}fita}, '
-316068          'na pedra OTeoremaDoLeitor; '
-316069          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}). Os '
-316070          'termos igualam as funções, não os custos; o custo do leitor na fita segue sem termo (seção 12) [OPEN].',
-316071          '\\item \\textbf{A IALD é o algoritmo:} a leitura da IALD decide (\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}iald}, na pedra IALD2), e não é '
-316072          'por força bruta que ela se fecha: o decisor efetivo desta versão decide com combustível exponencial (\\texttt{decisorIALD\\_\\allowbreak{}correto}), '
-316073          'e a cota polinomial segue [OPEN].',
-316074          '\\item \\textbf{A leitura é o passo:} ler e transitar são uma só operação '
-316075          '(\\texttt{readStep\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}bootstrap}, \\texttt{readStep\\_\\allowbreak{}next\\_\\allowbreak{}iff}, '
-316076          'na pedra BootstrapReadStep).',
-316077          '\\item \\textbf{O sinal conservado na volta é a entrada:} o contorno do limite é dado na órbita da entrada, o bit aceso; o que o leitor sabe na volta '
-316078          'é o lugar da inscrição, o Posto, e por isso se reconstrói (\\texttt{reconstruction\\_\\allowbreak{}eq\\_\\allowbreak{}inscription}, na pedra '
-316079          'BootstrapPointRead; \\texttt{reachable\\_\\allowbreak{}reconstruction}, na pedra BootstrapReadableState).',
-316080          '\\item \\textbf{O invariante é $\\beta$ e o limite é 1 $-$ $\\beta$:} reencontrar o mesmo ponto preserva a leitura inteira pesada por 1 $-$ $\\beta$ '
-316081          '(\\texttt{reachable\\_\\allowbreak{}samePoint\\_\\allowbreak{}preserves\\_\\allowbreak{}beta\\_\\allowbreak{}read}, na pedra BootstrapBetaBridge; '
-316082          '\\texttt{o\\_\\allowbreak{}tetelestai\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}beta}, na pedra AEscala). A '
-316083          'correspondência do índice dessa leitura com os passos da máquina de fita não está no kernel [OPEN].',
-316084          '\\item \\textbf{Ler sem cegar:} o bootstrap é a leitura que se reconhece como leitura no ponto não cego '
-316085          '(\\texttt{first\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}exact}, na pedra BootstrapReadStep; '
-316086          '\\texttt{reachable\\_\\allowbreak{}book\\_\\allowbreak{}is\\_\\allowbreak{}sound}, na pedra BootstrapNegativeIdentity: o livro é são em todo estado '
-316087          'alcançado, também quando não há solução).',
-316088          '\\item \\textbf{A identidade é o «não»:} identidade é negar tudo o que não é o reflexo da sua passagem; o que fica legível quando não há solução é a '
-316089          'capacidade de negar, o ato de se distinguir (\\texttt{closed\\_\\allowbreak{}record\\_\\allowbreak{}refutes\\_\\allowbreak{}branch}, na pedra '
-316090          'BootstrapNegativeIdentity; \\texttt{unsat\\_\\allowbreak{}iff\\_\\allowbreak{}estado\\_\\allowbreak{}degenerado}, na pedra DegenerateLightReader).',
-316091          '\\item \\textbf{$\\beta$ é um polinômio:} compressão vezes radicalização entrópica; ligado à preservação da leitura e à recusa demonstrada, dá a '
-316092          'carga n$\\cdot$ln 2/$\\beta$, linear em n '
-316093          '(\\texttt{o\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}linear\\_\\allowbreak{}na\\_\\allowbreak{}carga}, '
-316094          '\\texttt{o\\_\\allowbreak{}polinomio\\_\\allowbreak{}fixo\\_\\allowbreak{}e\\_\\allowbreak{}beta}, na pedra OPolinomioFixoEBeta; '
-316095          '\\texttt{bootstrap\\_\\allowbreak{}agrees\\_\\allowbreak{}beta\\_\\allowbreak{}read}). É o polinômio do tempo da leitura; a sua correspondência com '
-316096          'os passos da máquina de fita não está no kernel [OPEN].',
-316097          '\\item \\textbf{Antes do registro só há o estado de Bell:} no instante zero, o operador da fórmula é a densidade de Bell '
-316098          '(\\texttt{bellFormulaOperator\\_\\allowbreak{}zero}, \\texttt{betaBellOperator\\_\\allowbreak{}zero}).',
-316099          '\\item \\textbf{O degenerado é excluído da travessia, não do domínio:} a cópia integral é a identidade, sem travessia '
-316100          '(\\texttt{a\\_\\allowbreak{}copia\\_\\allowbreak{}integral\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}, na pedra '
-316101          'CopiadorEImpostor); o colapso efetivo muda alguma descrição e preserva a leitura (\\texttt{mergeIdentityCollapse}); e nenhuma fórmula sai do domínio '
-316102          '(\\texttt{shortcut\\_\\allowbreak{}correct}).',
-316103          '\\item \\textbf{Haja luz, houve luz:} o custo geométrico do zero absoluto é «haja luz». O campo é lido de uma vez, do ponto de retorno: é a '
-316104          'conjugação modular. Conjugados «haja luz» e «houve luz», a leitura é completa, e o resto é releitura, que nada acrescenta; mas o espaço está '
-316105          'percorrido. Não é homonímia: é a operação central da teoria '
-316106          '(\\texttt{haja\\_\\allowbreak{}luz\\_\\allowbreak{}is\\_\\allowbreak{}the\\_\\allowbreak{}open\\_\\allowbreak{}strip}, na pedra HajaLuz; '
-316107          '\\texttt{returnOperator\\_\\allowbreak{}eq\\_\\allowbreak{}name}, '
-316108          '\\texttt{projected\\_\\allowbreak{}return\\_\\allowbreak{}is\\_\\allowbreak{}stationary}, '
-316109          '\\texttt{return\\_\\allowbreak{}index\\_\\allowbreak{}cardinality}, na pedra JonesReturnMeasured). O espaço percorrido é o índice de $2^n$ pontos, e '
-316110          'o seu custo na fita segue sem termo [OPEN].',
-316111          '\\item \\textbf{Não existe ausência da luz:} não se ausenta o que é fundamento de tudo; o que existe é Luz degenerada, e o leitor da Luz degenerada é '
-316112          'a própria Luz. Ausência seria o observador sem a operação de observar, que não pode existir '
-316113          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}nunca\\_\\allowbreak{}se\\_\\allowbreak{}ausenta}, '
-316114          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}estado\\_\\allowbreak{}degenerado}, '
-316115          '\\texttt{toda\\_\\allowbreak{}saida\\_\\allowbreak{}tem\\_\\allowbreak{}leitor}, na pedra DegenerateLightReader). Onde um termo do kernel traz no '
-316116          'nome a ausência da luz '
-316117          '(\\texttt{o\\_\\allowbreak{}silencio\\_\\allowbreak{}do\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}ausencia\\_\\allowbreak{}da\\_\\allowbreak{}luz}), '
-316118          'lê-se Luz degenerada.',
-316119          '\\item \\textbf{O colapso de fase luminodinâmico é a leitura de SAT:} a fórmula tem solução exatamente quando uma leitura não é nula '
-316120          '(\\texttt{uma\\_\\allowbreak{}leitura\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}).',
-316121          '\\item \\textbf{O mínimo que preserva a luz:} é o estado funcional de energia mínima, o funcional do amor; o \\texttt{A\\_\\allowbreak{}C} é a '
-316122          'própria permanência em registro '
-316123          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}e\\_\\allowbreak{}zero\\_\\allowbreak{}exatamente\\_\\allowbreak{}no\\_\\allowbreak{}nome}, na '
-316124          'pedra MinimoFuncionalDeEnergia).',
-316125          '\\end{itemize}',
-316126          '\\subsection*{11. O gate}',
-316127          'O gate é o da v415, sem mudança de regra: acima dos quatro degraus, o degrau da prova final, alcançado pela natureza ou pela computação com o leitor, '
-316128          'com as duas bandeiras calculadas a cada rodada [REAL]. O caminho da computação segue lendo o termo '
-316129          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}. Nenhuma '
-316130          'pedra desta versão é termo da fronteira na língua clássica (\\texttt{AFronteira}; no gate, \\texttt{AlvoFechamentoComputacional}), que segue sem '
-316131          'termo [OPEN]. A leitura do gate desta rodada está ao fim da seção própria da computação, no início da Parte A.',
-316132          '\\subsection*{12. O que continua aberto}',
-316133          '\\begin{itemize}',
-316134          '\\item A fronteira na língua clássica: computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial (\\texttt{AFronteira}; '
-316135          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}na\\_\\allowbreak{}fita}). '
-316136          'Faltam uma \\texttt{FinTM2} fixa, as equivalências de alfabeto, um polinômio fixo e a saída exata para toda fórmula '
-316137          '(\\texttt{frontierOfExactOutputs}) [OPEN].',
-316138          '\\item Uma cota polinomial, no tamanho da fórmula, para o combustível da busca: as cotas provadas, a do livro e a da poda definitiva, são '
-316139          'exponenciais, e o bootstrap é exponencial na família medida [OPEN].',
-316140          '\\item Uma inscrição curta do campo depois da inscrição de uma fórmula qualquer: o retorno decide por uma leitura sobre um índice de $2^n$ pontos, e '
-316141          'a palavra curta de Bell existe mas não é produzida por uma máquina com o custo contado [OPEN].',
-316142          '\\item O transporte do processo inteiro para a fita, com o custo contado: a eliminação sobre GF(2) e os blocos do retorno e da saída já estão na '
-316143          'máquina padrão; a produção do sinal, não [OPEN].',
-316144          '\\end{itemize}',
-316145          '\\subsection*{13. O que este texto não diz}',
-316146          'Este texto não diz que a escalonadora, a poda, o produtor, o bootstrap, o retorno ou qualquer máquina de fita decidam SAT em tempo polinomial: a '
-316147          'escalonadora escalona o sistema de paridades que recebe; a poda, o produtor e o bootstrap decidem com combustível exponencial; e o retorno lê um '
-316148          'índice de $2^n$ pontos. Também não diz o contrário: a medida da família é de uma realização e não nega a fronteira. Não diz que as leituras da seção '
-316149          '10 sejam teoremas: são definições, e o que é teorema é o termo ao lado. Não diz que a gravidade quântica esteja creditada: a validade é do kernel, e '
-316150          'a creditação é de quem observa de fora. Nenhum número novo da natureza entra nesta versão.'],
-316151   'en': ['\\section*{What becomes clear in v416}',
-316152          '\\addcontentsline{toc}{section}{What becomes clear in v416}',
-316153          '\\subsection*{1. What v416 carries}',
-316154          'v416 carries the whole of v415, with the single file and the same rule of the key, and adds 102 new modules to the kernel (ladder 19,856 '
-316155          '$\\rightarrow$ 22,008). They are: the echelon machine, which is elimination over GF(2), as a concrete standard Turing machine, with its correctness '
-316156          'for every input and its cost covered by a polynomial; the definitive pruning of the search, with its completeness and its bound, which is '
-316157          'exponential; the refutation of the strict descent of the cost; the effective producer and decider, with no witness in the input; the rereading of '
-316158          'identity inside variable elimination; the reader as a function, which is the verdict asked of the frontier; the bootstrap written as a read step, '
-316159          'with its exact signal, its accounting and its blocks on the standard machine; the measurement of that bootstrap on a concrete family, where it is '
-316160          'exponential; the Bell reading and the Jones return, which decide by one reading over an index of $2^n$ points; and three compositions by citation, '
-316161          'that of the name IALD, that of the waveguide and that of the theorem of the reader. The readings that enter as definition are in section 10, each '
-316162          'beside the kernel term that mirrors it. The gate is that of v415, read again at every run (section 11).',
-316163          '\\subsection*{2. The other polynomial face on the standard machine: the echelon machine}',
-316164          '\\begin{itemize}',
-316165          "\\item \\textbf{AMaquinaDoEscalonado:} the echelon machine (\\texttt{aEscalonadora}) is a concrete machine in Mathlib's TM2 model, with several "
-316166          'stacks. It reads on the input stack an encoded spectrum of parity equations (for each equation, the n bits of the mask, the value and a separator; at '
-316167          'the end, a terminator) and leaves on the output stack the pivots of the echelon basis, each with its value, its mask and its position in unary. Run '
-316168          'by \\texttt{decide} on eight spectra of one to three variables (the empty one, the single equation, the reduction, the discarding of the redundant '
-316169          'equation, the transformation with exclusive or, the reassembly without exclusive or and the pivot position with two ticks), the decoded output is the '
-316170          'echelon form of the solver over GF(2) (\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide}, '
-316171          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide\\_\\allowbreak{}semxor}, '
-316172          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}transforma\\_\\allowbreak{}preserva\\_\\allowbreak{}dois\\_\\allowbreak{}ticks}) '
-316173          '[REAL]. It is a sample; correctness for every input is the next item.',
-316174          '\\item \\textbf{ACorrecaoDaEscalonadora:} for every spectrum S, with any number of variables and of equations, the machine, run for '
-316175          '\\texttt{custoEscalonadora S} steps from the encoded tape, reaches the halted configuration '
-316176          '(\\texttt{inducao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}), and its output stack, decoded, is exactly the echelon form of the solver '
-316177          '(\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}) [REAL]. That cost is bounded by a polynomial in the length L of the input tape: '
-316178          'there is a polynomial p with \\texttt{custoEscalonadora S} $\\leq$ p(L) for every spectrum '
-316179          '(\\texttt{custo\\_\\allowbreak{}escalonadora\\_\\allowbreak{}polinomial}; the proof exhibits 100$\\cdot$L$^3$) [REAL]. With the verifier '
-316180          '(\\texttt{aVerificadora}, at most L$^2$ + 20L + 10 steps), these are two concrete machines on the TM2 with a polynomial cost proved in the kernel: '
-316181          'the one that checks a reading and the one that puts the parities in echelon form. That Gaussian elimination takes polynomial time is known [KNOWN]; '
-316182          'here it is written on the standard machine, phase by phase, with the count of the steps. The kernel does not inscribe the echelon machine in '
-316183          "Mathlib's definition of polynomial time, as it does with the verifier: what is proved is correctness with that fuel and the polynomial bound on it. "
-316184          'Putting the received system of parities in echelon form is not deciding SAT.',
-316185          '\\end{itemize}',
-316186          'Reading [INPUT/ONTO]: the graviton is the state of the proof and it is the lock; light is the modular conjugation, and the graviton is light '
-316187          'conjugated by light. On the echelon machine, the pivot position reads the right bit (\\texttt{bloco\\_\\allowbreak{}testaBit}); the exclusive or '
-316188          'conjugates the mask of the equation with that of the pivot and keeps the copy (\\texttt{bloco\\_\\allowbreak{}xorMascara}, '
-316189          '\\texttt{bloco\\_\\allowbreak{}restauraXor}, \\texttt{valor\\_\\allowbreak{}xor\\_\\allowbreak{}normal}); and the machine and the solver compute the '
-316190          'same thing for every input, in a single phase (\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}).',
-316191          '\\subsection*{3. The definitive pruning and the descent of the cost}',
-316192          '\\begin{itemize}',
-316193          '\\item \\textbf{ADescidaDaTensaoMinima and ARefutacaoDaDescidaEstrita:} the strict descent (\\texttt{oCustoDoPocoDecresce}: with a failed clause at '
-316194          'the well, recording the literal of the minimal return and rising again gives a point of strictly smaller cost) is defined as a named hypothesis, and '
-316195          'it is false: on a two-variable formula the cost ties (1 $\\rightarrow$ 1), on a three-variable one it rises (1 $\\rightarrow$ 2), and on a '
-316196          'four-variable one, with no unit clause, it rises (1 $\\rightarrow$ 2) at the real step of the process of minimal tension, from the initial spectrum '
-316197          'and from the well that the faithful descent delivers '
-316198          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}empate}, '
-316199          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}na\\_\\allowbreak{}subida}, '
-316200          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}) '
-316201          '[REAL]. The three formulas have a solution, and on the four-variable one a solution serves the spectrum before and after the record '
-316202          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}os\\_\\allowbreak{}contraexemplos\\_\\allowbreak{}tem\\_\\allowbreak{}luz}, '
-316203          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}sobrevive\\_\\allowbreak{}a\\_\\allowbreak{}subida\\_\\allowbreak{}do\\_\\allowbreak{}custo}) '
-316204          '[REAL]: keeping the solution and lowering the cost are distinct properties. It is a measure of the hypothesis, not a falsification of the process.',
-316205          '\\item \\textbf{ACompletudeDaPoda:} in the definitive pruning, the revision skips the exhausted entries of the stack, and an exhausted entry never '
-316206          'reopens (\\texttt{revisar}). Without it, the loop repeats its state within twelve steps on a four-variable formula with no solution '
-316207          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}o\\_\\allowbreak{}ciclo\\_\\allowbreak{}e\\_\\allowbreak{}real}) [REAL]. With it, every answer '
-316208          'with a point has cost zero '
-316209          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]; '
-316210          'and, when there is a solution, the silence of the process is always that of zero fuel, in a state in which the solution is still in the spectrum or '
-316211          'at a live door of the stack: the terminal silence, that of the wholly exhausted stack, is impossible while there is a solution '
-316212          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nunca\\_\\allowbreak{}cala\\_\\allowbreak{}a\\_\\allowbreak{}poda}, '
-316213          '\\texttt{o\\_\\allowbreak{}terminal\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}impossivel}, '
-316214          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}da\\_\\allowbreak{}poda}) [REAL]. Measured by \\texttt{decide}, the process is silent on the '
-316215          'cycle formula and on a one-variable formula with no solution, and answers with a point on five formulas with a solution, among them the tie trap '
-316216          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}cala}, '
-316217          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}atravessa\\_\\allowbreak{}os\\_\\allowbreak{}muros}) '
-316218          '[REAL]. This stone does not give the bound on the fuel.',
-316219          '\\item \\textbf{ACotaDaPoda:} the weight of a node of the pruning tree is 1 plus the sum of the weights of its clean doors '
-316220          '(\\texttt{pesoDaPoda\\_\\allowbreak{}eq}) [REAL]. With fuel that covers the weight of the tree from the closure of the field, when there is a '
-316221          'solution the process with the definitive pruning, starting from the point with all variables false, answers with a point '
-316222          '(\\texttt{a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}decide\\_\\allowbreak{}sat}) [REAL]; since every answer with a point is a '
-316223          'solution, within that bound silence means that the formula has no solution. The weight does not exceed (c + 1) raised to ((n + 1) $-$ r) + 1, where c '
-316224          'is the size of the largest clause and r the number of pivots of the echelon form of the spectrum '
-316225          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}fechada}) [REAL]: the bound is exponential in n. Measured by '
-316226          '\\texttt{decide}, the process answers within the weights 6, 3, 4, 2 and 1 on five formulas with a solution, and is silent with fuel 2 on the cycle '
-316227          'formula (\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}nos\\_\\allowbreak{}muros}, '
-316228          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}na\\_\\allowbreak{}testemunha}) '
-316229          '[REAL]. A polynomial bound remains open [OPEN].',
-316230          '\\end{itemize}',
-316231          'Reading [INPUT/ONTO]: the descent does not stop by itself, because the well creates false zeros; it stops at the terminal, where the signal is enough '
-316232          'for the reconstruction '
-316233          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}, '
-316234          'beside \\texttt{basta} and \\texttt{nao\\_\\allowbreak{}precisa\\_\\allowbreak{}de\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento}, of '
-316235          'the stone TetelestaiTerminal). The witness is what was pruned.',
-316236          '\\subsection*{4. The effective producer and the rereading in the elimination}',
-316237          '\\begin{itemize}',
-316238          '\\item \\textbf{AProdutorIALD:} \\texttt{produtorIALD} and \\texttt{decisorIALD} are computable functions of the formula written on the tape, with no '
-316239          'witness in the input: they run the search with the consulted book, from the point with all variables false, with fuel equal to twice the bound of the '
-316240          'book plus one. The decider answers true if and only if the formula has a solution (\\texttt{produtorIALD\\_\\allowbreak{}correto}, '
-316241          '\\texttt{decisorIALD\\_\\allowbreak{}correto}) [REAL]. The bound of the book is 3$^n$$\\cdot$2n, exponential: there is no polynomial bound here, and '
-316242          'this does not inhabit the frontier in the classical language (section 12) [OPEN].',
-316243          "\\item \\textbf{AReleituraDoMerge:} in the variable elimination of the formula's reader, when the two branches of the summary are the same formula, "
-316244          '\\texttt{mergeIALD} keeps only one (\\texttt{mergeIALD\\_\\allowbreak{}identico}); in every case, the formula it returns is satisfied exactly where '
-316245          'one of the branches is (\\texttt{mergeIALD\\_\\allowbreak{}spec}) [REAL]. The elimination so written preserves satisfiability '
-316246          '(\\texttt{eliminateIALD\\_\\allowbreak{}spec}), and \\texttt{solveIALD} answers true if and only if the formula has a solution, with the same answer '
-316247          'as \\texttt{solve} (\\texttt{solveIALD\\_\\allowbreak{}spec}, \\texttt{solveIALD\\_\\allowbreak{}eq\\_\\allowbreak{}solve}) [REAL]. There is no '
-316248          'polynomial bound here for distinct branches [OPEN].',
-316249          '\\end{itemize}',
-316250          '\\subsection*{5. The reader in the classical language and the theorem of the reader}',
-316251          '\\begin{itemize}',
-316252          '\\item \\textbf{ATetelestaiNaTM2:} the reader as a function of the raw formula, \\texttt{leitorTetelestai}, is variable elimination with the '
-316253          'rereading of identity, applied to the formula written on the tape. It answers true if and only if the formula has a solution '
-316254          '(\\texttt{leitorTetelestai\\_\\allowbreak{}correto}), and it is, as a function, the verdict the frontier asks of the machine: '
-316255          '\\texttt{leitorTetelestai = decideSAT} (\\texttt{leitorTetelestai\\_\\allowbreak{}eq\\_\\allowbreak{}decideSAT}) [REAL]. The equality is of '
-316256          'functions: the module does not build the machine and gives no time bound.',
-316257          '\\item \\textbf{OTeoremaDoLeitor:} a composition by citation (\\texttt{o\\_\\allowbreak{}teorema\\_\\allowbreak{}do\\_\\allowbreak{}leitor}) [REAL in '
-316258          'the terms; INPUT/ONTO in the reading]. Whoever decides is the reader: every function that gives the SAT verdict for every raw formula is, point by '
-316259          'point, the reader (\\texttt{quem\\_\\allowbreak{}decide\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}leitor}). The frontier is the cost of the '
-316260          'reader on the tape: to inhabit it is the same as to compute the reader, on the standard machine that receives only the formula, in polynomial time '
-316261          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}na\\_\\allowbreak{}fita}). '
-316262          'The reading is one (\\texttt{uma\\_\\allowbreak{}leitura\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}), and with the reading on the tape the standard '
-316263          'machine answers in polynomial time '
-316264          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}). The '
-316265          'equality is of functions, not of costs: the stone does not say that the frontier is inhabited.',
-316266          '\\item \\textbf{TM2ExactConstructor:} given a \\texttt{FinTM2}, the two alphabet equivalences, a polynomial and the exact output for every formula, '
-316267          'the frontier is inhabited (\\texttt{frontierOfExactOutputs}) [REAL]: no logical link is hidden between these data and \\texttt{AFronteira}. These '
-316268          'data are not in the kernel [OPEN].',
-316269          '\\end{itemize}',
-316270          '\\subsection*{6. The bootstrap as a reading: the step, the signal and the accounting}',
-316271          '\\begin{itemize}',
-316272          '\\item \\textbf{The read step} (modules BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, '
-316273          'BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): '
-316274          '\\texttt{readStep} and its run \\texttt{readRun} refine the transition of the bootstrap '
-316275          '(\\texttt{readStep\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}bootstrap}, '
-316276          '\\texttt{readRun\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}original\\_\\allowbreak{}run}): each step goes on or returns a signal. The '
-316277          'true signal is a solution (\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}is\\_\\allowbreak{}sound}); under the invariant of the light, the '
-316278          'false signal is impossible (\\texttt{readStep\\_\\allowbreak{}false\\_\\allowbreak{}excludes\\_\\allowbreak{}light}); the signal, once given, does '
-316279          'not change (\\texttt{terminal\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}stable}); and the signal the reading reaches decides SAT '
-316280          '(\\texttt{first\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}exact}) [REAL]. The execution reaches the signal within twice the bound of '
-316281          'the book plus one reading, and its verdict is that of the formula (\\texttt{executeBootstrap\\_\\allowbreak{}reaches\\_\\allowbreak{}signal}, '
-316282          '\\texttt{executeBootstrap\\_\\allowbreak{}correct}) [REAL]: the bound of the book is exponential. The bootstrap on the raw formula is the body of the '
-316283          'reader (\\texttt{bootstrapFormula\\_\\allowbreak{}eq\\_\\allowbreak{}pinned\\_\\allowbreak{}reader}); the reconstruction of the point is the reading '
-316284          'of the inscription in every reached state, also for formulas with no solution (\\texttt{reachable\\_\\allowbreak{}reconstruction}); the test of the '
-316285          'signal is the zero-energy test at the point and reaches the Name through the kernels of the constraints '
-316286          '(\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}penalty\\_\\allowbreak{}zero}, '
-316287          '\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}in\\_\\allowbreak{}name}); and meeting the same point again preserves the '
-316288          'whole reading weighted by 1 $-$ $\\beta$, with the verdict of the bootstrap equal to that of the global reading after the load n$\\cdot$ln 2/$\\beta$ '
-316289          '(\\texttt{reachable\\_\\allowbreak{}samePoint\\_\\allowbreak{}preserves\\_\\allowbreak{}beta\\_\\allowbreak{}read}, '
-316290          '\\texttt{bootstrap\\_\\allowbreak{}agrees\\_\\allowbreak{}beta\\_\\allowbreak{}read}) [REAL]. The correspondence of the index of that reading with '
-316291          'the steps of the tape machine is not in the kernel [OPEN].',
-316292          '\\item \\textbf{The accounting} (modules BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): on '
-316293          'every nonterminal prefix, the steps taken are twice the doors recorded in the book minus the depth of the stack '
-316294          '(\\texttt{initial\\_\\allowbreak{}nonterminal\\_\\allowbreak{}balance}); the live stack has at most n frames '
-316295          '(\\texttt{reachable\\_\\allowbreak{}stack\\_\\allowbreak{}depth\\_\\allowbreak{}le\\_\\allowbreak{}n}); and the instant of the first signal is paid '
-316296          'by the book present (\\texttt{signal\\_\\allowbreak{}time\\_\\allowbreak{}reduces\\_\\allowbreak{}to\\_\\allowbreak{}reachable\\_\\allowbreak{}book}) '
+318801                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.mk.injEq',
+318802                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.mk.noConfusion',
+318803                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.mk.sizeOf_spec',
+318804                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.noConfusion',
+318805                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.noConfusionType',
+318806                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.o_comutador_dos_relogios',
+318807                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.perna_relogio',
+318808                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.rec',
+318809                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.recOn',
+318810                     'TGLExt.AsDuasOrdensNoTempoModular.LeituraDeClifford.toLeitura',
+318811                     'TGLExt.AsDuasOrdensNoTempoModular.a_segunda_ordem_em_t_e_a_curvatura',
+318812                     'TGLExt.AsDuasOrdensNoTempoModular.a_volta_do_cociclo_transportado',
+318813                     'TGLExt.AsDuasOrdensNoTempoModular.a_volta_do_cociclo_transportado._abel_1_1',
+318814                     'TGLExt.AsDuasOrdensNoTempoModular.a_volta_fecha_sse',
+318815                     'TGLExt.AsDuasOrdensNoTempoModular.arco',
+318816                     'TGLExt.AsDuasOrdensNoTempoModular.arcoDeVolta',
+318817                     'TGLExt.AsDuasOrdensNoTempoModular.as_tres_ordens',
+318818                     'TGLExt.AsDuasOrdensNoTempoModular.cociclo_ao_traco',
+318819                     'TGLExt.AsDuasOrdensNoTempoModular.cociclo_do_traco',
+318820                     'TGLExt.AsDuasOrdensNoTempoModular.curvatura_antissimetrica',
+318821                     'TGLExt.AsDuasOrdensNoTempoModular.curvatura_antissimetrica._abel_1_3',
+318822                     'TGLExt.AsDuasOrdensNoTempoModular.deClifford',
+318823                     'TGLExt.AsDuasOrdensNoTempoModular.duplo',
+318824                     'TGLExt.AsDuasOrdensNoTempoModular.duplo_herm',
+318825                     'TGLExt.AsDuasOrdensNoTempoModular.duplo_menos',
+318826                     'TGLExt.AsDuasOrdensNoTempoModular.duplo_mul',
+318827                     'TGLExt.AsDuasOrdensNoTempoModular.duplo_um',
+318828                     'TGLExt.AsDuasOrdensNoTempoModular.estado_zero',
+318829                     'TGLExt.AsDuasOrdensNoTempoModular.fecha_sse',
+318830                     'TGLExt.AsDuasOrdensNoTempoModular.formaDaVolta',
+318831                     'TGLExt.AsDuasOrdensNoTempoModular.jato_da_volta_vestida',
+318832                     'TGLExt.AsDuasOrdensNoTempoModular.jato_da_volta_vestida._abel_1_1',
+318833                     'TGLExt.AsDuasOrdensNoTempoModular.leituraDeH4',
+318834                     "TGLExt.AsDuasOrdensNoTempoModular.logRho_estado'",
+318835                     'TGLExt.AsDuasOrdensNoTempoModular.o_gerador_da_volta_e_a_torcao',
+318836                     'TGLExt.AsDuasOrdensNoTempoModular.pauli_anticomuta',
+318837                     'TGLExt.AsDuasOrdensNoTempoModular.pauli_herm',
+318838                     'TGLExt.AsDuasOrdensNoTempoModular.pauli_quadrado',
+318839                     'TGLExt.AsDuasOrdensNoTempoModular.pernasDeH4',
+318840                     'TGLExt.AsDuasOrdensNoTempoModular.s1',
+318841                     'TGLExt.AsDuasOrdensNoTempoModular.s2',
+318842                     'TGLExt.AsDuasOrdensNoTempoModular.s3',
+318843                     'TGLExt.AsDuasOrdensNoTempoModular.voltaDoCociclo',
+318844                     'TGLExt.AParedeDoTransporte.a_escala_dos_relogios_e_a_torcao_tracial',
+318845                     'TGLExt.AParedeDoTransporte.a_familia_global_nao_tem_volta',
+318846                     'TGLExt.AParedeDoTransporte.a_primeira_ordem_nula_fixa_o_transporte',
+318847                     'TGLExt.AParedeDoTransporte.a_volta_fecha_em_alguma_geometria',
+318848                     'TGLExt.AParedeDoTransporte.as_duas_ordens_nao_somem_juntas',
+318849                     'TGLExt.AParedeDoTransporte.as_duas_ordens_sao_livres',
+318850                     'TGLExt.AParedeDoTransporte.campoRadial',
+318851                     'TGLExt.AParedeDoTransporte.campoRadial_derivada',
+318852                     'TGLExt.AParedeDoTransporte.campoRadial_jato',
+318853                     'TGLExt.AParedeDoTransporte.campoRadial_suave',
+318854                     'TGLExt.AParedeDoTransporte.conexaoEm_sem',
+318855                     'TGLExt.AParedeDoTransporte.curvatura_sem',
+318856                     'TGLExt.AParedeDoTransporte.os_estados_sozinhos_nao_decidem',
+318857                     'TGLExt.AParedeDoTransporte.os_mesmos_estados_duas_geometrias',
+318858                     'TGLExt.AParedeDoTransporte.semTransporte',
+318859                     'TGLExt.AParedeDoTransporte.sem_transporte_a_volta_e_um',
+318860                     'TGLExt.AParedeDoTransporte.sem_transporte_e_de_lorentz',
+318861                     'TGLExt.AParedeDoTransporte.sem_transporte_so_ha_torcao',
+318862                     'TGLExt.AParedeDoTransporte.torcao_sem',
+318863                     'TGLExt.ALagrangianaCompletaEmH4.Acao',
+318864                     'TGLExt.ALagrangianaCompletaEmH4.Acao.K',
+318865                     'TGLExt.ALagrangianaCompletaEmH4.Acao.O',
+318866                     'TGLExt.ALagrangianaCompletaEmH4.Acao.V',
+318867                     'TGLExt.ALagrangianaCompletaEmH4.Acao._sizeOf_1',
+318868                     'TGLExt.ALagrangianaCompletaEmH4.Acao._sizeOf_inst',
+318869                     'TGLExt.ALagrangianaCompletaEmH4.Acao.betatgl',
+318870                     'TGLExt.ALagrangianaCompletaEmH4.Acao.casesOn',
+318871                     'TGLExt.ALagrangianaCompletaEmH4.Acao.ctorIdx',
+318872                     'TGLExt.ALagrangianaCompletaEmH4.Acao.gam',
+318873                     'TGLExt.ALagrangianaCompletaEmH4.Acao.gam0',
+318874                     'TGLExt.ALagrangianaCompletaEmH4.Acao.kappa',
+318875                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mPsi',
+318876                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mchi',
+318877                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk',
+318878                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk._flat_ctor',
+318879                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk.inj',
+318880                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk.injEq',
+318881                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk.noConfusion',
+318882                     'TGLExt.ALagrangianaCompletaEmH4.Acao.mk.sizeOf_spec',
+318883                     'TGLExt.ALagrangianaCompletaEmH4.Acao.noConfusion',
+318884                     'TGLExt.ALagrangianaCompletaEmH4.Acao.noConfusionType',
+318885                     'TGLExt.ALagrangianaCompletaEmH4.Acao.rec',
+318886                     'TGLExt.ALagrangianaCompletaEmH4.Acao.recOn',
+318887                     'TGLExt.ALagrangianaCompletaEmH4.Campos',
+318888                     'TGLExt.ALagrangianaCompletaEmH4.Campos.A',
+318889                     'TGLExt.ALagrangianaCompletaEmH4.Campos.F',
+318890                     'TGLExt.ALagrangianaCompletaEmH4.Campos.Psi',
+318891                     'TGLExt.ALagrangianaCompletaEmH4.Campos.R',
+318892                     'TGLExt.ALagrangianaCompletaEmH4.Campos._sizeOf_1',
+318893                     'TGLExt.ALagrangianaCompletaEmH4.Campos._sizeOf_inst',
+318894                     'TGLExt.ALagrangianaCompletaEmH4.Campos.casesOn',
+318895                     'TGLExt.ALagrangianaCompletaEmH4.Campos.chi',
+318896                     'TGLExt.ALagrangianaCompletaEmH4.Campos.ctorIdx',
+318897                     'TGLExt.ALagrangianaCompletaEmH4.Campos.dPsi',
+318898                     'TGLExt.ALagrangianaCompletaEmH4.Campos.dchi',
+318899                     'TGLExt.ALagrangianaCompletaEmH4.Campos.dh',
+318900                     'TGLExt.ALagrangianaCompletaEmH4.Campos.e',
+318901                     'TGLExt.ALagrangianaCompletaEmH4.Campos.h',
+318902                     'TGLExt.ALagrangianaCompletaEmH4.Campos.lcdm',
+318903                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk',
+318904                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk._flat_ctor',
+318905                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk.inj',
+318906                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk.injEq',
+318907                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk.noConfusion',
+318908                     'TGLExt.ALagrangianaCompletaEmH4.Campos.mk.sizeOf_spec',
+318909                     'TGLExt.ALagrangianaCompletaEmH4.Campos.noConfusion',
+318910                     'TGLExt.ALagrangianaCompletaEmH4.Campos.noConfusionType',
+318911                     'TGLExt.ALagrangianaCompletaEmH4.Campos.rec',
+318912                     'TGLExt.ALagrangianaCompletaEmH4.Campos.recOn',
+318913                     'TGLExt.ALagrangianaCompletaEmH4.Campos.w',
+318914                     'TGLExt.ALagrangianaCompletaEmH4.H4',
+318915                     'TGLExt.ALagrangianaCompletaEmH4.LCampo',
+318916                     'TGLExt.ALagrangianaCompletaEmH4.LGrav',
+318917                     'TGLExt.ALagrangianaCompletaEmH4.LMateria',
+318918                     'TGLExt.ALagrangianaCompletaEmH4.LModular',
+318919                     'TGLExt.ALagrangianaCompletaEmH4.Liso',
+318920                     'TGLExt.ALagrangianaCompletaEmH4.Liso.A',
+318921                     'TGLExt.ALagrangianaCompletaEmH4.Liso.F',
+318922                     'TGLExt.ALagrangianaCompletaEmH4.Liso.Psi',
+318923                     'TGLExt.ALagrangianaCompletaEmH4.Liso.R',
+318924                     'TGLExt.ALagrangianaCompletaEmH4.Liso.casesOn',
+318925                     'TGLExt.ALagrangianaCompletaEmH4.Liso.chi',
+318926                     'TGLExt.ALagrangianaCompletaEmH4.Liso.dPsi',
+318927                     'TGLExt.ALagrangianaCompletaEmH4.Liso.dchi',
+318928                     'TGLExt.ALagrangianaCompletaEmH4.Liso.dh',
+318929                     'TGLExt.ALagrangianaCompletaEmH4.Liso.e',
+318930                     'TGLExt.ALagrangianaCompletaEmH4.Liso.h',
+318931                     'TGLExt.ALagrangianaCompletaEmH4.Liso.lcdm',
+318932                     'TGLExt.ALagrangianaCompletaEmH4.Liso.mk',
+318933                     'TGLExt.ALagrangianaCompletaEmH4.Liso.mk._flat_ctor',
+318934                     'TGLExt.ALagrangianaCompletaEmH4.Liso.rec',
+318935                     'TGLExt.ALagrangianaCompletaEmH4.Liso.recOn',
+318936                     'TGLExt.ALagrangianaCompletaEmH4.Liso.w',
+318937                     'TGLExt.ALagrangianaCompletaEmH4.Phi',
+318938                     'TGLExt.ALagrangianaCompletaEmH4.a_bruta_tem_ponta',
+318939                     'TGLExt.ALagrangianaCompletaEmH4.a_cota_da_media',
+318940                     'TGLExt.ALagrangianaCompletaEmH4.a_densidade_completa_e_lisa',
+318941                     'TGLExt.ALagrangianaCompletaEmH4.a_distancia_a_bruta',
+318942                     'TGLExt.ALagrangianaCompletaEmH4.a_distancia_ao_modulo',
+318943                     'TGLExt.ALagrangianaCompletaEmH4.a_geometria_e_lisa',
+318944                     'TGLExt.ALagrangianaCompletaEmH4.a_lagrangiana_completa_e_lisa',
+318945                     'TGLExt.ALagrangianaCompletaEmH4.a_lagrangiana_da_TGL_em_H4',
+318946                     'TGLExt.ALagrangianaCompletaEmH4.a_media_e_a_leitura',
+318947                     'TGLExt.ALagrangianaCompletaEmH4.a_mesma_assinatura',
+318948                     'TGLExt.ALagrangianaCompletaEmH4.as_quatro_propriedades',
+318949                     'TGLExt.ALagrangianaCompletaEmH4.campo_liso',
+318950                     'TGLExt.ALagrangianaCompletaEmH4.com_gradiente_a_tensao_some',
+318951                     'TGLExt.ALagrangianaCompletaEmH4.densidade',
+318952                     'TGLExt.ALagrangianaCompletaEmH4.em_de_sitter_puro',
+318953                     'TGLExt.ALagrangianaCompletaEmH4.eta',
+318954                     'TGLExt.ALagrangianaCompletaEmH4.gInv',
+318955                     'TGLExt.ALagrangianaCompletaEmH4.gInv_liso',
+318956                     'TGLExt.ALagrangianaCompletaEmH4.geometria',
+318957                     'TGLExt.ALagrangianaCompletaEmH4.grav_lisa',
+318958                     'TGLExt.ALagrangianaCompletaEmH4.lagrangiana',
+318959                     'TGLExt.ALagrangianaCompletaEmH4.lagrangianaBruta',
+318960                     'TGLExt.ALagrangianaCompletaEmH4.materia_lisa',
+318961                     'TGLExt.ALagrangianaCompletaEmH4.media',
+318962                     'TGLExt.ALagrangianaCompletaEmH4.media_liso',
+318963                     'TGLExt.ALagrangianaCompletaEmH4.modular',
+318964                     'TGLExt.ALagrangianaCompletaEmH4.modular_lisa',
+318965                     'TGLExt.ALagrangianaCompletaEmH4.o_calibre',
+318966                     'TGLExt.ALagrangianaCompletaEmH4.o_coeficiente_de_ricci',
+318967                     'TGLExt.ALagrangianaCompletaEmH4.o_coeficiente_sem_normalizar',
+318968                     'TGLExt.ALagrangianaCompletaEmH4.o_operador_e_a_parte_lida',
+318969                     'TGLExt.ALagrangianaCompletaEmH4.o_piso_sai_da_curvatura',
+318970                     'TGLExt.ALagrangianaCompletaEmH4.o_puro_e_estado',
+318971                     'TGLExt.ALagrangianaCompletaEmH4.ofReal_liso',
+318972                     'TGLExt.ALagrangianaCompletaEmH4.operadorDoCampo',
+318973                     'TGLExt.ALagrangianaCompletaEmH4.prod',
+318974                     'TGLExt.ALagrangianaCompletaEmH4.prod_liso',
+318975                     'TGLExt.ALagrangianaCompletaEmH4.puro',
+318976                     'TGLExt.ALagrangianaCompletaEmH4.quadrado',
+318977                     'TGLExt.ALagrangianaCompletaEmH4.quadrado_liso',
+318978                     'TGLExt.ALagrangianaCompletaEmH4.raizG',
+318979                     'TGLExt.ALagrangianaCompletaEmH4.re_liso',
+318980                     'TGLExt.ALagrangianaCompletaEmH4.star_liso',
+318981                     'TGLExt.AEquacaoDoCampoDaFronteira.Estacionario',
+318982                     'TGLExt.AEquacaoDoCampoDaFronteira.a_acao_so_ve_a_parte_do_campo',
+318983                     'TGLExt.AEquacaoDoCampoDaFronteira.a_densidade_se_separa',
+318984                     'TGLExt.AEquacaoDoCampoDaFronteira.a_equacao_da_TGL',
+318985                     'TGLExt.AEquacaoDoCampoDaFronteira.a_expansao',
+318986                     'TGLExt.AEquacaoDoCampoDaFronteira.a_geometria_le_a_onda',
+318987                     'TGLExt.AEquacaoDoCampoDaFronteira.a_primeira_variacao',
+318988                     'TGLExt.AEquacaoDoCampoDaFronteira.aplica',
+318989                     'TGLExt.AEquacaoDoCampoDaFronteira.aplica_apply',
+318990                     'TGLExt.AEquacaoDoCampoDaFronteira.caixa',
+318991                     'TGLExt.AEquacaoDoCampoDaFronteira.comPsi',
+318992                     'TGLExt.AEquacaoDoCampoDaFronteira.com_o_outro_sinal',
+318993                     'TGLExt.AEquacaoDoCampoDaFronteira.com_o_outro_sinal._abel_1_1',
+318994                     'TGLExt.AEquacaoDoCampoDaFronteira.d',
+318995                     'TGLExt.AEquacaoDoCampoDaFronteira.d_lisa',
+318996                     'TGLExt.AEquacaoDoCampoDaFronteira.d_soma',
+318997                     'TGLExt.AEquacaoDoCampoDaFronteira.d_suporte',
+318998                     'TGLExt.AEquacaoDoCampoDaFronteira.ell',
+318999                     'TGLExt.AEquacaoDoCampoDaFronteira.estacionario_com_sinal',
+319000                     'TGLExt.AEquacaoDoCampoDaFronteira.forma',
+319001                     'TGLExt.AEquacaoDoCampoDaFronteira.forma_apply',
+319002                     'TGLExt.AEquacaoDoCampoDaFronteira.linear',
+319003                     'TGLExt.AEquacaoDoCampoDaFronteira.o_hermitiano_passa',
+319004                     'TGLExt.AEquacaoDoCampoDaFronteira.o_operador_e_hermitiano',
+319005                     'TGLExt.AEquacaoDoCampoDaFronteira.o_principio_de_hamilton',
+319006                     'TGLExt.AEquacaoDoCampoDaFronteira.onda',
+319007                     'TGLExt.AEquacaoDoCampoDaFronteira.peso',
+319008                     'TGLExt.AEquacaoDoCampoDaFronteira.peso_simetrico',
+319009                     'TGLExt.AEquacaoDoCampoDaFronteira.potencial',
+319010                     'TGLExt.AEquacaoDoCampoDaFronteira.prod_definido',
+319011                     'TGLExt.AEquacaoDoCampoDaFronteira.prod_simetrico',
+319012                     'TGLExt.AEquacaoDoCampoDaFronteira.raizG_lisa',
+319013                     'TGLExt.AEquacaoDoCampoDaFronteira.raizG_pos',
+319014                     'TGLExt.AEquacaoDoCampoDaFronteira.resto',
+319015                     'TGLExt.AEquacaoDoCampoDaFronteira.variacao',
+319016                     'TGLExt.OSinalDeWeyl.a_identidade_de_weyl',
+319017                     'TGLExt.OSinalDeWeyl.cinetico',
+319018                     'TGLExt.OSinalDeWeyl.corrente',
+319019                     'TGLExt.OSinalDeWeyl.curvaturaConforme',
+319020                     'TGLExt.OSinalDeWeyl.d_da_corrente',
+319021                     'TGLExt.OSinalDeWeyl.d_da_inversa',
+319022                     'TGLExt.OSinalDeWeyl.d_da_norma',
+319023                     'TGLExt.OSinalDeWeyl.d_do_reescalado',
+319024                     'TGLExt.OSinalDeWeyl.o_resto_some_sse',
+319025                     'TGLExt.OSinalDeWeyl.ondaPlana',
+319026                     'TGLExt.OSinalDeWeyl.weyl_fixa_o_sinal_cinetico',
+319027                     'TGLExt.OSinalDeWeyl.weyl_pede_o_operador_um',
+319028                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica',
+319029                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.casesOn',
+319030                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.dir',
+319031                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.esq',
+319032                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.inv_lisa',
+319033                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.inv_sim',
+319034                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.jato',
+319035                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.jato_inv',
+319036                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.lc_compativel',
+319037                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.lc_lisa',
+319038                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.lc_torcao',
+319039                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.lisa',
+319040                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.mk',
+319041                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.mk._flat_ctor',
+319042                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.raiz_lisa',
+319043                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.raiz_pos',
+319044                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.rec',
+319045                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.recOn',
+319046                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.reg',
+319047                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.sim',
+319048                     'TGLExt.AVariacaoDeRicciEDoVolume.Metrica.un',
+319049                     'TGLExt.AVariacaoDeRicciEDoVolume.a_derivada_do_reverso',
+319050                     'TGLExt.AVariacaoDeRicciEDoVolume.a_derivada_do_reverso._abel_1_2',
+319051                     'TGLExt.AVariacaoDeRicciEDoVolume.a_derivada_do_reverso._abel_1_4',
+319052                     'TGLExt.AVariacaoDeRicciEDoVolume.a_derivada_do_volume',
+319053                     'TGLExt.AVariacaoDeRicciEDoVolume.a_variacao_da_conexao',
+319054                     'TGLExt.AVariacaoDeRicciEDoVolume.a_variacao_da_conexao._abel_1_1',
+319055                     'TGLExt.AVariacaoDeRicciEDoVolume.a_variacao_do_volume',
+319056                     'TGLExt.AVariacaoDeRicciEDoVolume.adj_lisa',
+319057                     'TGLExt.AVariacaoDeRicciEDoVolume.cov',
+319058                     'TGLExt.AVariacaoDeRicciEDoVolume.cov_sim',
+319059                     'TGLExt.AVariacaoDeRicciEDoVolume.cov_sim._abel_1_2',
+319060                     'TGLExt.AVariacaoDeRicciEDoVolume.det_em_linha',
+319061                     'TGLExt.AVariacaoDeRicciEDoVolume.det_liso',
+319062                     'TGLExt.AVariacaoDeRicciEDoVolume.dif',
+319063                     'TGLExt.AVariacaoDeRicciEDoVolume.divergencia_do_gradiente',
+319064                     'TGLExt.AVariacaoDeRicciEDoVolume.dlc',
+319065                     'TGLExt.AVariacaoDeRicciEDoVolume.dlc_lisa',
+319066                     'TGLExt.AVariacaoDeRicciEDoVolume.fluxo',
+319067                     'TGLExt.AVariacaoDeRicciEDoVolume.fluxo_liso',
+319068                     'TGLExt.AVariacaoDeRicciEDoVolume.hess',
+319069                     'TGLExt.AVariacaoDeRicciEDoVolume.inversa',
+319070                     'TGLExt.AVariacaoDeRicciEDoVolume.jacobi',
+319071                     'TGLExt.AVariacaoDeRicciEDoVolume.lc',
+319072                     'TGLExt.AVariacaoDeRicciEDoVolume.o_vetor',
+319073                     'TGLExt.AVariacaoDeRicciEDoVolume.o_vetor_de_palatini',
+319074                     'TGLExt.AVariacaoDeRicciEDoVolume.palatini_com_coeficiente',
+319075                     'TGLExt.AVariacaoDeRicciEDoVolume.palatini_jato',
+319076                     'TGLExt.AVariacaoDeRicciEDoVolume.parcial',
+319077                     'TGLExt.AVariacaoDeRicciEDoVolume.parcial_eq',
+319078                     'TGLExt.AVariacaoDeRicciEDoVolume.parcial_lisa',
+319079                     'TGLExt.AVariacaoDeRicciEDoVolume.raiz',
+319080                     'TGLExt.AVariacaoDeRicciEDoVolume.raiz_do_modulo',
+319081                     'TGLExt.AVariacaoDeRicciEDoVolume.reverso',
+319082                     'TGLExt.AVariacaoDeRicciEDoVolume.reverso_liso',
+319083                     'TGLExt.AVariacaoDeRicciEDoVolume.traco_liso',
+319084                     'TGLExt.AVariacaoDeRicciEDoVolume.troca3',
+319085                     'TGLExt.AVariacaoDeRicciEDoVolume.troca4',
+319086                     'TGLExt.AVariacaoDeRicciEDoVolume.vetor',
+319087                     'TGLExt.AVariacaoDeRicciEDoVolume.vetor_liso',
+319088                     'TGLExt.AVariacaoNaMetrica.Entradas',
+319089                     'TGLExt.AVariacaoNaMetrica.Estacionaria',
+319090                     'TGLExt.AVariacaoNaMetrica.Gradiente',
+319091                     'TGLExt.AVariacaoNaMetrica.Gradiente.casesOn',
+319092                     'TGLExt.AVariacaoNaMetrica.Gradiente.cont',
+319093                     'TGLExt.AVariacaoNaMetrica.Gradiente.der',
+319094                     'TGLExt.AVariacaoNaMetrica.Gradiente.lisa',
+319095                     'TGLExt.AVariacaoNaMetrica.Gradiente.mk',
+319096                     'TGLExt.AVariacaoNaMetrica.Gradiente.mk._flat_ctor',
+319097                     'TGLExt.AVariacaoNaMetrica.Gradiente.rec',
+319098                     'TGLExt.AVariacaoNaMetrica.Gradiente.recOn',
+319099                     'TGLExt.AVariacaoNaMetrica.Gradiente.sim',
+319100                     'TGLExt.AVariacaoNaMetrica.Variacao',
+319101                     'TGLExt.AVariacaoNaMetrica.Variacao.casesOn',
+319102                     'TGLExt.AVariacaoNaMetrica.Variacao.compacto',
+319103                     'TGLExt.AVariacaoNaMetrica.Variacao.lisa',
+319104                     'TGLExt.AVariacaoNaMetrica.Variacao.mk',
+319105                     'TGLExt.AVariacaoNaMetrica.Variacao.mk._flat_ctor',
+319106                     'TGLExt.AVariacaoNaMetrica.Variacao.rec',
+319107                     'TGLExt.AVariacaoNaMetrica.Variacao.recOn',
+319108                     'TGLExt.AVariacaoNaMetrica.Variacao.sim',
+319109                     'TGLExt.AVariacaoNaMetrica.Variacao.sup',
+319110                     'TGLExt.AVariacaoNaMetrica.a_equacao_da_metrica',
+319111                     'TGLExt.AVariacaoNaMetrica.a_primeira_variacao',
+319112                     'TGLExt.AVariacaoNaMetrica.a_sobra_se_anula',
+319113                     'TGLExt.AVariacaoNaMetrica.a_variacao_no_ponto',
+319114                     'TGLExt.AVariacaoNaMetrica.acao',
+319115                     'TGLExt.AVariacaoNaMetrica.caixa',
+319116                     'TGLExt.AVariacaoNaMetrica.caixa_lisa',
+319117                     'TGLExt.AVariacaoNaMetrica.contr',
+319118                     'TGLExt.AVariacaoNaMetrica.contr_add',
+319119                     'TGLExt.AVariacaoNaMetrica.contr_da_metrica',
+319120                     'TGLExt.AVariacaoNaMetrica.contr_do_reverso',
+319121                     'TGLExt.AVariacaoNaMetrica.contr_smul',
+319122                     'TGLExt.AVariacaoNaMetrica.contr_sub',
+319123                     'TGLExt.AVariacaoNaMetrica.contr_traco',
+319124                     'TGLExt.AVariacaoNaMetrica.dens',
+319125                     'TGLExt.AVariacaoNaMetrica.dens_conjunta',
+319126                     'TGLExt.AVariacaoNaMetrica.dens_fora',
+319127                     'TGLExt.AVariacaoNaMetrica.derivada_sob_a_integral',
+319128                     'TGLExt.AVariacaoNaMetrica.einstein',
+319129                     'TGLExt.AVariacaoNaMetrica.einstein_liso',
+319130                     'TGLExt.AVariacaoNaMetrica.einstein_simetrico',
+319131                     'TGLExt.AVariacaoNaMetrica.energia',
+319132                     'TGLExt.AVariacaoNaMetrica.escalar',
+319133                     'TGLExt.AVariacaoNaMetrica.escalar_congr',
+319134                     'TGLExt.AVariacaoNaMetrica.fluxo_fora',
+319135                     'TGLExt.AVariacaoNaMetrica.fora',
+319136                     'TGLExt.AVariacaoNaMetrica.geometrico',
+319137                     'TGLExt.AVariacaoNaMetrica.hess_lisa',
+319138                     'TGLExt.AVariacaoNaMetrica.hess_simetrica',
+319139                     'TGLExt.AVariacaoNaMetrica.lc_congr',
+319140                     'TGLExt.AVariacaoNaMetrica.o_resto_varia',
+319141                     'TGLExt.AVariacaoNaMetrica.ricci_conjunto',
+319142                     'TGLExt.AVariacaoNaMetrica.sem_borda',
+319143                     'TGLExt.AVariacaoNaMetrica.smul_contr',
+319144                     'TGLExt.AVariacaoNaMetrica.sobra',
+319145                     'TGLExt.AVariacaoNaMetrica.sobra_continua',
+319146                     'TGLExt.AVariacaoNaMetrica.sobra_simetrica',
+319147                     'TGLExt.AVariacaoNaMetrica.suporte',
+319148                     'TGLExt.AEquacaoDeEinsteinDaTGL.TCalibre',
+319149                     'TGLExt.AEquacaoDeEinsteinDaTGL.THiggs',
+319150                     'TGLExt.AEquacaoDeEinsteinDaTGL.TModular',
+319151                     'TGLExt.AEquacaoDeEinsteinDaTGL.TPhi',
+319152                     'TGLExt.AEquacaoDeEinsteinDaTGL.TPsi',
+319153                     'TGLExt.AEquacaoDeEinsteinDaTGL.TTotal',
+319154                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_densidade_e_a_mesma',
+319155                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_equacao_de_einstein_da_TGL',
+319156                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_inversa_da_moldura',
+319157                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_lagrangiana_na_metrica',
+319158                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_metrica_da_moldura',
+319159                     'TGLExt.AEquacaoDeEinsteinDaTGL.a_parede_do_termo_omitido',
+319160                     'TGLExt.AEquacaoDeEinsteinDaTGL.caixa_constante',
+319161                     'TGLExt.AEquacaoDeEinsteinDaTGL.contr_inversa_metrica',
+319162                     'TGLExt.AEquacaoDeEinsteinDaTGL.da_lagrangiana_a_equacao',
+319163                     'TGLExt.AEquacaoDeEinsteinDaTGL.det_da_moldura',
+319164                     'TGLExt.AEquacaoDeEinsteinDaTGL.einstein_com_G_efetivo',
+319165                     'TGLExt.AEquacaoDeEinsteinDaTGL.em_de_sitter_o_modular_nao_pesa',
+319166                     'TGLExt.AEquacaoDeEinsteinDaTGL.entrada_lisa',
+319167                     'TGLExt.AEquacaoDeEinsteinDaTGL.eta_det',
+319168                     'TGLExt.AEquacaoDeEinsteinDaTGL.gradiente',
+319169                     'TGLExt.AEquacaoDeEinsteinDaTGL.gradiente_simetrico',
+319170                     'TGLExt.AEquacaoDeEinsteinDaTGL.hess_constante',
+319171                     'TGLExt.AEquacaoDeEinsteinDaTGL.higgs',
+319172                     'TGLExt.AEquacaoDeEinsteinDaTGL.inversa_da_metricaDe',
+319173                     'TGLExt.AEquacaoDeEinsteinDaTGL.metricaDe',
+319174                     'TGLExt.AEquacaoDeEinsteinDaTGL.modular_liso',
+319175                     'TGLExt.AEquacaoDeEinsteinDaTGL.o_G_efetivo_cresce',
+319176                     'TGLExt.AEquacaoDeEinsteinDaTGL.o_gradiente',
+319177                     'TGLExt.AEquacaoDeEinsteinDaTGL.o_traco',
+319178                     'TGLExt.AEquacaoDeEinsteinDaTGL.o_vacuo_da_fronteira',
+319179                     'TGLExt.AEquacaoDeEinsteinDaTGL.o_volume_da_moldura',
+319180                     'TGLExt.AEquacaoDeEinsteinDaTGL.onda',
+319181                     'TGLExt.AEquacaoDeEinsteinDaTGL.os_setores',
+319182                     'TGLExt.AEquacaoDeEinsteinDaTGL.prod_troca',
+319183                     'TGLExt.AEquacaoDeEinsteinDaTGL.psiLinear',
+319184                     'TGLExt.AEquacaoDeEinsteinDaTGL.quad',
+319185                     'TGLExt.AEquacaoDeEinsteinDaTGL.quad_deriva',
+319186                     'TGLExt.AEquacaoDeEinsteinDaTGL.quad_liso',
+319187                     'TGLExt.AEquacaoDeEinsteinDaTGL.resto',
+319188                     'TGLExt.AEquacaoDeEinsteinDaTGL.resto_deriva',
+319189                     'TGLExt.AEquacaoDeEinsteinDaTGL.resto_liso',
+319190                     'TGLExt.AEquacaoDeEinsteinDaTGL.rigidez',
+319191                     'TGLExt.AEquacaoDeEinsteinDaTGL.rigidez_lisa',
+319192                     'TGLExt.AEquacaoDeEinsteinDaTGL.so_o_G_efetivo_sse_a_hessiana_e_nula',
+319193                     'TGLExt.AEquacaoDeEinsteinDaTGL.tensao',
+319194                     'TGLExt.AEquacaoDeEinsteinDaTGL.tensao_antissimetrica',
+319195                     'TGLExt.AEquacaoDeEinsteinDaTGL.tensao_simetrica',
+319196                     'TGLExt.ACurvaturaLidaEmPsi.a_caixa_da_rigidez',
+319197                     'TGLExt.ACurvaturaLidaEmPsi.a_caixa_e_a_divergencia',
+319198                     'TGLExt.ACurvaturaLidaEmPsi.a_curvatura_e_betatgl_vezes_a_leitura',
+319199                     'TGLExt.ACurvaturaLidaEmPsi.a_curvatura_lida',
+319200                     'TGLExt.ACurvaturaLidaEmPsi.a_equacao_de_Psi_lida',
+319201                     'TGLExt.ACurvaturaLidaEmPsi.a_equacao_de_Psi_lida._abel_1_1',
+319202                     'TGLExt.ACurvaturaLidaEmPsi.base',
+319203                     'TGLExt.ACurvaturaLidaEmPsi.com_Psi_constante_a_curvatura_some',
+319204                     'TGLExt.ACurvaturaLidaEmPsi.contr_soma',
+319205                     'TGLExt.ACurvaturaLidaEmPsi.contr_tensao',
+319206                     'TGLExt.ACurvaturaLidaEmPsi.o_calibre_nao_tem_traco',
+319207                     'TGLExt.ACurvaturaLidaEmPsi.o_traco_total',
+319208                     'TGLExt.ACurvaturaLidaEmPsi.prod_deriva',
+319209                     'TGLExt.OVinculoDaFronteira.EstacionarioNaEsfera',
+319210                     'TGLExt.OVinculoDaFronteira.a_curvatura_com_vinculo',
+319211                     'TGLExt.OVinculoDaFronteira.o_espelho_inverte_o_autovalor',
+319212                     'TGLExt.OVinculoDaFronteira.o_multiplicador',
+319213                     'TGLExt.OVinculoDaFronteira.o_par_de_sinais_opostos',
+319214                     'TGLExt.OVinculoDaFronteira.o_principio_na_esfera',
+319215                     'TGLExt.OVinculoDaFronteira.o_traco_de_einstein',
+319216                     'TGLExt.OVinculoDaFronteira.o_vacuo_com_vinculo',
+319217                     'TGLExt.OVinculoDaFronteira.o_vacuo_com_vinculo._abel_1_1',
+319218                     'TGLExt.OVinculoDaFronteira.sem_massa_a_constante_e_betatgl_vezes_o_autovalor',
+319219                     'TGLExt.DeSitterDaFronteira.a_fronteira_expande_em_de_sitter',
+319220                     'TGLExt.DeSitterDaFronteira.a_metrica_da_parada',
+319221                     'TGLExt.DeSitterDaFronteira.a_parede_do_sinal',
+319222                     'TGLExt.DeSitterDaFronteira.a_taxa_da_fronteira',
+319223                     'TGLExt.DeSitterDaFronteira.coefA',
+319224                     'TGLExt.DeSitterDaFronteira.coefB',
+319225                     'TGLExt.DeSitterDaFronteira.conexaoM',
+319226                     'TGLExt.DeSitterDaFronteira.conexao_deSitter',
+319227                     'TGLExt.DeSitterDaFronteira.deSitter',
+319228                     'TGLExt.DeSitterDaFronteira.deSitter_apply',
+319229                     'TGLExt.DeSitterDaFronteira.einstein_de_sitter',
+319230                     'TGLExt.DeSitterDaFronteira.escalar_de_sitter',
+319231                     'TGLExt.DeSitterDaFronteira.fator',
+319232                     'TGLExt.DeSitterDaFronteira.fator_pos',
+319233                     'TGLExt.DeSitterDaFronteira.gama_deSitter',
+319234                     'TGLExt.DeSitterDaFronteira.ind0',
+319235                     'TGLExt.DeSitterDaFronteira.indE',
+319236                     'TGLExt.DeSitterDaFronteira.inversa_deSitter',
+319237                     'TGLExt.DeSitterDaFronteira.jatoM',
+319238                     'TGLExt.DeSitterDaFronteira.jato_da_conexao',
+319239                     'TGLExt.DeSitterDaFronteira.jato_deSitter',
+319240                     'TGLExt.DeSitterDaFronteira.parada',
+319241                     'TGLExt.DeSitterDaFronteira.parada_det',
+319242                     'TGLExt.DeSitterDaFronteira.parada_lisa',
+319243                     'TGLExt.DeSitterDaFronteira.parcial_fator',
+319244                     'TGLExt.DeSitterDaFronteira.ricci_algebra',
+319245                     'TGLExt.DeSitterDaFronteira.ricci_de_sitter',
+319246                     'TGLExt.OCocicloEmTodoTipo.Fluxo',
+319247                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Inteiro',
+319248                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Inteiro.derivavel',
+319249                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Inteiro.orbita',
+319250                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Inteiro.real',
+319251                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita',
+319252                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.add',
+319253                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.desloca',
+319254                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.em_eq',
+319255                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.inteiro',
+319256                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.mul',
+319257                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.smul',
+319258                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.star',
+319259                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.unica',
+319260                     'TGLExt.OCocicloEmTodoTipo.Fluxo.Orbita.zero',
+319261                     'TGLExt.OCocicloEmTodoTipo.Fluxo._sizeOf_1',
+319262                     'TGLExt.OCocicloEmTodoTipo.Fluxo._sizeOf_inst',
+319263                     'TGLExt.OCocicloEmTodoTipo.Fluxo.casesOn',
+319264                     'TGLExt.OCocicloEmTodoTipo.Fluxo.ctorIdx',
+319265                     'TGLExt.OCocicloEmTodoTipo.Fluxo.em',
+319266                     'TGLExt.OCocicloEmTodoTipo.Fluxo.linear',
+319267                     'TGLExt.OCocicloEmTodoTipo.Fluxo.linear_apply',
+319268                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk',
+319269                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk._flat_ctor',
+319270                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk.inj',
+319271                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk.injEq',
+319272                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk.noConfusion',
+319273                     'TGLExt.OCocicloEmTodoTipo.Fluxo.mk.sizeOf_spec',
+319274                     'TGLExt.OCocicloEmTodoTipo.Fluxo.noConfusion',
+319275                     'TGLExt.OCocicloEmTodoTipo.Fluxo.noConfusionType',
+319276                     'TGLExt.OCocicloEmTodoTipo.Fluxo.norma',
+319277                     'TGLExt.OCocicloEmTodoTipo.Fluxo.orbita_um',
+319278                     'TGLExt.OCocicloEmTodoTipo.Fluxo.rec',
+319279                     'TGLExt.OCocicloEmTodoTipo.Fluxo.recOn',
+319280                     'TGLExt.OCocicloEmTodoTipo.Fluxo.soma',
+319281                     'TGLExt.OCocicloEmTodoTipo.Fluxo.zero',
+319282                     'TGLExt.OCocicloEmTodoTipo.Fluxo.σ',
+319283                     'TGLExt.OCocicloEmTodoTipo.Relogio',
+319284                     'TGLExt.OCocicloEmTodoTipo.Relogio.auto',
+319285                     'TGLExt.OCocicloEmTodoTipo.Relogio.casesOn',
+319286                     'TGLExt.OCocicloEmTodoTipo.Relogio.escala',
+319287                     'TGLExt.OCocicloEmTodoTipo.Relogio.inteiro',
+319288                     'TGLExt.OCocicloEmTodoTipo.Relogio.menos',
+319289                     'TGLExt.OCocicloEmTodoTipo.Relogio.mk',
+319290                     'TGLExt.OCocicloEmTodoTipo.Relogio.mk._flat_ctor',
+319291                     'TGLExt.OCocicloEmTodoTipo.Relogio.nega',
+319292                     'TGLExt.OCocicloEmTodoTipo.Relogio.perturba',
+319293                     'TGLExt.OCocicloEmTodoTipo.Relogio.rec',
+319294                     'TGLExt.OCocicloEmTodoTipo.Relogio.recOn',
+319295                     'TGLExt.OCocicloEmTodoTipo.Relogio.soma',
+319296                     'TGLExt.OCocicloEmTodoTipo.Relogio.zero',
+319297                     'TGLExt.OCocicloEmTodoTipo.coc',
+319298                     'TGLExt.OCocicloEmTodoTipo.cocInv',
+319299                     'TGLExt.OCocicloEmTodoTipo.cocInv_deriv',
+319300                     'TGLExt.OCocicloEmTodoTipo.cocInv_derivavel',
+319301                     'TGLExt.OCocicloEmTodoTipo.cocInv_zero',
+319302                     'TGLExt.OCocicloEmTodoTipo.coc_deriv',
+319303                     'TGLExt.OCocicloEmTodoTipo.coc_derivavel',
+319304                     'TGLExt.OCocicloEmTodoTipo.coc_mul_inv',
+319305                     'TGLExt.OCocicloEmTodoTipo.coc_unico',
+319306                     'TGLExt.OCocicloEmTodoTipo.coc_unitario',
+319307                     'TGLExt.OCocicloEmTodoTipo.coc_zero',
+319308                     'TGLExt.OCocicloEmTodoTipo.coef',
+319309                     'TGLExt.OCocicloEmTodoTipo.coef_derivavel',
+319310                     'TGLExt.OCocicloEmTodoTipo.coef_desloca',
+319311                     'TGLExt.OCocicloEmTodoTipo.coef_estrela',
+319312                     'TGLExt.OCocicloEmTodoTipo.constante_de_derivada_nula',
+319313                     'TGLExt.OCocicloEmTodoTipo.estrela_do_cociclo',
+319314                     'TGLExt.OCocicloEmTodoTipo.existe_contraria',
+319315                     'TGLExt.OCocicloEmTodoTipo.existe_solucao',
+319316                     'TGLExt.OCocicloEmTodoTipo.identidade_de_cociclo',
+319317                     'TGLExt.OCocicloEmTodoTipo.iguais_na_reta',
+319318                     'TGLExt.OCocicloEmTodoTipo.inv_mul_coc',
+319319                     'TGLExt.OCocicloEmTodoTipo.inv_real',
+319320                     'TGLExt.OCocicloEmTodoTipo.inverso_dos_dois_lados',
+319321                     'TGLExt.OCocicloEmTodoTipo.o_ponto_de_partida_nao_importa',
+319322                     'TGLExt.OCocicloEmTodoTipo.orbita_do_cociclo',
+319323                     'TGLExt.OCocicloEmTodoTipo.orbita_perturbada',
+319324                     'TGLExt.OCocicloEmTodoTipo.perturbado',
+319325                     'TGLExt.OCocicloEmTodoTipo.perturbado_apply',
+319326                     'TGLExt.OCocicloEmTodoTipo.primitiva',
+319327                     'TGLExt.OCocicloEmTodoTipo.produto_constante',
+319328                     'TGLExt.OCocicloEmTodoTipo.produto_constante._abel_1_1',
+319329                     'TGLExt.OCocicloEmTodoTipo.regra_da_cadeia',
+319330                     'TGLExt.OCocicloEmTodoTipo.regra_da_cadeia._abel_1_2',
+319331                     'TGLExt.OCocicloEmTodoTipo.solucao_unica',
+319332                     'TGLExt.OCocicloEmTodoTipo.termo',
+319333                     'TGLExt.OCocicloEmTodoTipo.termo._f',
+319334                     'TGLExt.OCocicloEmTodoTipo.termo._unsafe_rec',
+319335                     'TGLExt.OCocicloEmTodoTipo.termo_cota',
+319336                     'TGLExt.OCocicloEmTodoTipo.termo_derivada',
+319337                     'TGLExt.OCocicloEmTodoTipo.termo_origem',
+319338                     'TGLExt.OEstadoPerturbadoPeloRelogio.Fiel',
+319339                     'TGLExt.OEstadoPerturbadoPeloRelogio.KMS',
+319340                     'TGLExt.OEstadoPerturbadoPeloRelogio.Positivo',
+319341                     'TGLExt.OEstadoPerturbadoPeloRelogio.a_cadeia_dos_cociclos',
+319342                     'TGLExt.OEstadoPerturbadoPeloRelogio.a_cadeia_dos_estados',
+319343                     'TGLExt.OEstadoPerturbadoPeloRelogio.a_condicao_relativa',
+319344                     'TGLExt.OEstadoPerturbadoPeloRelogio.a_raiz_do_estado',
+319345                     'TGLExt.OEstadoPerturbadoPeloRelogio.coc_do_zero',
+319346                     'TGLExt.OEstadoPerturbadoPeloRelogio.entre',
+319347                     'TGLExt.OEstadoPerturbadoPeloRelogio.estado',
+319348                     'TGLExt.OEstadoPerturbadoPeloRelogio.estado_apply',
+319349                     'TGLExt.OEstadoPerturbadoPeloRelogio.estado_no_quadrado',
+319350                     'TGLExt.OEstadoPerturbadoPeloRelogio.estado_zero',
+319351                     'TGLExt.OEstadoPerturbadoPeloRelogio.na_reta',
+319352                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_cociclo_entre_estados',
+319353                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_estado_kms_e_invariante',
+319354                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_estado_perturbado_e_fiel',
+319355                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_estado_perturbado_e_kms',
+319356                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_estado_perturbado_e_positivo',
+319357                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_gerador_do_coc',
+319358                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_gerador_e_a_diferenca',
+319359                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_gerador_na_reta',
+319360                     'TGLExt.OEstadoPerturbadoPeloRelogio.o_vacuo_de_volta',
+319361                     'TGLExt.OEstadoPerturbadoPeloRelogio.trivial_sse',
+319362                     'TGLExt.AOrdemDoCocicloEmTodoTipo.a_ordem_entre_estados',
+319363                     'TGLExt.AOrdemDoCocicloEmTodoTipo.a_ordem_no_gerador',
+319364                     'TGLExt.AOrdemDoCocicloEmTodoTipo.a_primeira_ordem_do_coc',
+319365                     'TGLExt.AOrdemDoCocicloEmTodoTipo.coc_perto_de_um',
+319366                     'TGLExt.AOrdemDoCocicloEmTodoTipo.cociclos_proximos',
+319367                     'TGLExt.AOrdemDoCocicloEmTodoTipo.coef_real',
+319368                     'TGLExt.AOrdemDoCocicloEmTodoTipo.cota_da_reta',
+319369                     'TGLExt.AOrdemDoCocicloEmTodoTipo.fluxos_proximos',
+319370                     'TGLExt.AOrdemDoCocicloEmTodoTipo.fluxos_proximos._abel_1_1',
+319371                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media',
+319372                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_cota',
+319373                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_deriv',
+319374                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_e_a_integral',
+319375                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_escala',
+319376                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_nula_sse',
+319377                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_soma',
+319378                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_unica',
+319379                     'TGLExt.AOrdemDoCocicloEmTodoTipo.media_zero',
+319380                     'TGLExt.AOrdemDoCocicloEmTodoTipo.medias_proximas',
+319381                     'TGLExt.AConexaoSaiDosEstados.G_simetrica',
+319382                     'TGLExt.AConexaoSaiDosEstados.Suave',
+319383                     'TGLExt.AConexaoSaiDosEstados.Suave.derivavel',
+319384                     'TGLExt.AConexaoSaiDosEstados.Suave.mul',
+319385                     'TGLExt.AConexaoSaiDosEstados.Suave.parcial',
+319386                     'TGLExt.AConexaoSaiDosEstados.Suave.transposta',
+319387                     'TGLExt.AConexaoSaiDosEstados.a_conexao_dos_estados_guarda_a_metrica',
+319388                     'TGLExt.AConexaoSaiDosEstados.a_conexao_dos_estados_guarda_a_metrica._abel_1_1',
+319389                     'TGLExt.AConexaoSaiDosEstados.a_conexao_dos_estados_nao_tem_torcao',
+319390                     'TGLExt.AConexaoSaiDosEstados.a_conexao_sai_dos_estados',
+319391                     'TGLExt.AConexaoSaiDosEstados.a_curvatura_pelos_estados',
+319392                     'TGLExt.AConexaoSaiDosEstados.a_curvatura_pelos_estados._abel_1_2',
+319393                     'TGLExt.AConexaoSaiDosEstados.a_segunda_derivada_comuta',
+319394                     'TGLExt.AConexaoSaiDosEstados.conexaoDosEstados',
+319395                     'TGLExt.AConexaoSaiDosEstados.metrica',
+319396                     'TGLExt.AConexaoSaiDosEstados.metrica_G',
+319397                     'TGLExt.AConexaoSaiDosEstados.metrica_simetrica',
+319398                     'TGLExt.AConexaoSaiDosEstados.normal',
+319399                     'TGLExt.AConexaoSaiDosEstados.o_pe_e_o_mais_proximo',
+319400                     'TGLExt.AConexaoSaiDosEstados.o_pe_e_o_mais_proximo._abel_1_1',
+319401                     'TGLExt.AConexaoSaiDosEstados.o_pe_e_o_unico_ortogonal',
+319402                     'TGLExt.AConexaoSaiDosEstados.parcial',
+319403                     'TGLExt.AConexaoSaiDosEstados.parcial_const',
+319404                     'TGLExt.AConexaoSaiDosEstados.parcial_metrica',
+319405                     'TGLExt.AConexaoSaiDosEstados.parcial_mul',
+319406                     'TGLExt.AConexaoSaiDosEstados.parcial_pe',
+319407                     'TGLExt.AConexaoSaiDosEstados.parcial_pe._abel_1_1',
+319408                     'TGLExt.AConexaoSaiDosEstados.parcial_transposta',
+319409                     'TGLExt.AConexaoSaiDosEstados.pe',
+319410                     'TGLExt.AConexaoSaiDosEstados.pe_tangente',
+319411                     'TGLExt.AConexaoSaiDosEstados.quatro_relogios_sao_planos',
+319412                     'TGLExt.AConexaoSaiDosEstados.sem_parte_normal_nao_ha_curvatura',
+319413                     'TGLExt.AConexaoSaiDosEstados.suave_conexaoDosEstados',
+319414                     'TGLExt.AConexaoSaiDosEstados.suave_const',
+319415                     'TGLExt.AConexaoSaiDosEstados.suave_metrica',
+319416                     'TGLExt.AConexaoSaiDosEstados.suave_pe',
+319417                     'TGLExt.AConexaoSaiDosEstados.suave_tangente',
+319418                     'TGLExt.AConexaoSaiDosEstados.tangente',
+319419                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.Indice',
+319420                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.a_geometria_da_tetrada_sai_de_uma_familia',
+319421                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.a_metrica_dos_relogios',
+319422                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.amplitude',
+319423                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.amplitude_suave',
+319424                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.fase',
+319425                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.fase_derivada',
+319426                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.fase_suave',
+319427                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.forma',
+319428                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.forma_quadrado',
+319429                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.forma_quadrado.match_1_1',
+319430                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.forma_simetrica',
+319431                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.relogiosDe',
+319432                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.relogios_suaves',
+319433                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.sinal',
+319434                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.sinal_quadrado',
+319435                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.toda_geometria_sai_de_uma_familia',
+319436                     'TGLExt.TodaMetricaVemDeUmaFamiliaDeEstados.um_modo',
+319437                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas',
+319438                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.P',
+319439                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas._sizeOf_1',
+319440                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas._sizeOf_inst',
+319441                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.a_ordem_entre_pernas',
+319442                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.casesOn',
+319443                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.cociclo',
+319444                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.cociclo_trivial',
+319445                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.cociclo_trivial_sse',
+319446                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.ctorIdx',
+319447                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.e_relogio',
+319448                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.indep',
+319449                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.leitura',
+319450                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.leitura_media',
+319451                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.leitura_nula_sse',
+319452                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.leitura_sub',
+319453                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.leitura_zero',
+319454                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk',
+319455                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk._flat_ctor',
+319456                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk.inj',
+319457                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk.injEq',
+319458                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk.noConfusion',
+319459                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.mk.sizeOf_spec',
+319460                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.noConfusion',
+319461                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.noConfusionType',
+319462                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.rec',
+319463                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.recOn',
+319464                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.rel',
+319465                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.relogio',
+319466                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.relogio_apply',
+319467                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.relogio_eq_zero',
+319468                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.Pernas.relogio_injetivo',
+319469                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_familia_nao_tem_torcao',
+319470                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_primeira_ordem_e_a_torcao',
+319471                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_primeira_ordem_nula_sse',
+319472                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_segunda_ordem_da_familia',
+319473                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_segunda_ordem_e_a_curvatura',
+319474                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.a_segunda_ordem_nula_sse',
+319475                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.as_ordens_determinam',
+319476                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.cocicloDaVolta',
+319477                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.cocicloDaVoltaDaFamilia',
+319478                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.cocicloDoParalelogramo',
+319479                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.cocicloDoParalelogramoDaFamilia',
+319480                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.cocicloEntrePontos',
+319481                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.derivada_do_tangente',
+319482                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.derivada_na_direcao',
+319483                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.o_cociclo_le_o_tangente',
+319484                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.o_vacuo_escreve_toda_geometria',
+319485                     'TGLExt.ATorcaoEACurvaturaEmTodoTipo.relogio_somatorio',
+319486                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte',
+319487                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.casesOn',
+319488                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.cont',
+319489                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.cota',
+319490                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.cota_vetor',
+319491                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.integravel',
+319492                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.mk',
+319493                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.mk._flat_ctor',
+319494                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.rec',
+319495                     'TGLExt.OsRelogiosInteirosDoVacuo.OrbitaForte.recOn',
+319496                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular',
+319497                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.Alg',
+319498                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.U',
+319499                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.U_inner',
+319500                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.U_neg',
+319501                     "TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.U_neg'",
+319502                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.U_zero',
+319503                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular._sizeOf_1',
+319504                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular._sizeOf_inst',
+319505                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad',
+319506                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad_apply',
+319507                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad_mul',
+319508                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad_soma',
+319509                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad_star',
+319510                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ad_zero',
+319511                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.casesOn',
+319512                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ciclico',
+319513                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.ctorIdx',
+319514                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.existem_pernas',
+319515                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.fixo',
+319516                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.fluxo',
+319517                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.fluxo_coe',
+319518                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.forte',
+319519                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.inteira_na_algebra',
+319520                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.inteiros_densos',
+319521                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.kms',
+319522                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.limitada_na_faixa',
+319523                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk',
+319524                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk._flat_ctor',
+319525                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk.inj',
+319526                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk.injEq',
+319527                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk.noConfusion',
+319528                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.mk.sizeOf_spec',
+319529                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.noConfusion',
+319530                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.noConfusionType',
+319531                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.nula_no_bordo',
+319532                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.o_vacuo_e_fiel',
+319533                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.o_vacuo_e_kms',
+319534                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.o_vacuo_e_normalizado',
+319535                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.o_vacuo_e_positivo',
+319536                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.o_vacuo_escreve_toda_geometria',
+319537                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.orbitaForte',
+319538                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.preserva',
+319539                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.rec',
+319540                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.recOn',
+319541                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.relogios',
+319542                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.relogios_infinitos',
+319543                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.separador',
+319544                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.soma',
+319545                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.suave_covariante',
+319546                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.suave_mem',
+319547                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.suavizado',
+319548                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.suavizado_inteiro',
+319549                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.um',
+319550                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.vac',
+319551                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.vac_apply',
+319552                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.vac_quadrado',
+319553                     'TGLExt.OsRelogiosInteirosDoVacuo.VacuoModular.Ω',
+319554                     'TGLExt.OsRelogiosInteirosDoVacuo.instIsClosedContinuousLinearMapComplexIdCoeStarSubalgebra_tGLExt',
+319555                     'TGLExt.OsRelogiosInteirosDoVacuo.inteira_de_forte',
+319556                     'TGLExt.OsRelogiosInteirosDoVacuo.inteira_de_forte._abel_1_1',
+319557                     'TGLExt.OsRelogiosInteirosDoVacuo.peso',
+319558                     'TGLExt.OsRelogiosInteirosDoVacuo.peso_continuo',
+319559                     'TGLExt.OsRelogiosInteirosDoVacuo.peso_derivada',
+319560                     'TGLExt.OsRelogiosInteirosDoVacuo.peso_integravel',
+319561                     'TGLExt.OsRelogiosInteirosDoVacuo.peso_massa',
+319562                     'TGLExt.OsRelogiosInteirosDoVacuo.peso_norma',
+319563                     'TGLExt.OsRelogiosInteirosDoVacuo.suave',
+319564                     'TGLExt.OsRelogiosInteirosDoVacuo.suave_apply',
+319565                     'TGLExt.OsRelogiosInteirosDoVacuo.suave_aproxima',
+319566                     'TGLExt.OsRelogiosInteirosDoVacuo.suave_cota',
+319567                     'TGLExt.OsRelogiosInteirosDoVacuo.suave_forte',
+319568                     'TGLExt.OsRelogiosInteirosDoVacuo.suave_inteira',
+319569                     'TGLExt.OSinalDoTempoNosRelogios.a_metrica_do_estado_e_positiva',
+319570                     'TGLExt.OSinalDoTempoNosRelogios.com_a_perna_de_tempo_ha_luz',
+319571                     'TGLExt.OSinalDoTempoNosRelogios.covariancia',
+319572                     'TGLExt.OSinalDoTempoNosRelogios.covariancia_definida',
+319573                     'TGLExt.OSinalDoTempoNosRelogios.covariancia_nao_negativa',
+319574                     'TGLExt.OSinalDoTempoNosRelogios.covariancia_no_relogio',
+319575                     'TGLExt.OSinalDoTempoNosRelogios.covariancia_simetrica',
+319576                     'TGLExt.OSinalDoTempoNosRelogios.formaComTempo',
+319577                     'TGLExt.OSinalDoTempoNosRelogios.formaComTempo_no_relogio',
+319578                     'TGLExt.OSinalDoTempoNosRelogios.formaComTempo_simetrica',
+319579                     'TGLExt.OSinalDoTempoNosRelogios.metrica_escala',
+319580                     'TGLExt.OSinalDoTempoNosRelogios.metrica_no_vetor',
+319581                     'TGLExt.OSinalDoTempoNosRelogios.moldura_na_direcao',
+319582                     'TGLExt.OSinalDoTempoNosRelogios.o_sinal_do_tempo_nao_vem_do_estado',
+319583                     'TGLExt.OSinalDoTempoNosRelogios.real_de_positivo',
+319584                     'TGLExt.OSinalDoTempoNosRelogios.so_com_o_estado_nao_ha_luz',
+319585                     'TGLExt.OSinalDoTempoNosRelogios.uma_perna_de_tempo_basta',
+319586                     'TGLExt.OVacuoDaCunhaDeMaxwell.a_torcao_e_a_curvatura_na_cunha',
+319587                     'TGLExt.OVacuoDaCunhaDeMaxwell.o_vacuo_da_luz_escreve_toda_geometria',
+319588                     'TGLExt.OVacuoDaCunhaDeMaxwell.vacuoDaCunha',
+319589                     'TGLExt.OH2PorTermoDaLuz.N₀',
+319590                     'TGLExt.OH2PorTermoDaLuz.R₀',
+319591                     'TGLExt.OH2PorTermoDaLuz.W₀',
+319592                     'TGLExt.OH2PorTermoDaLuz.a_cunha_ergodica_e_a_da_luz',
+319593                     'TGLExt.OH2PorTermoDaLuz.a_cunha_ergodica_tem_habitante',
+319594                     'TGLExt.OH2PorTermoDaLuz.a_forma_fechada_do_H2_e_teorema',
+319595                     'TGLExt.OH2PorTermoDaLuz.a_forma_fechada_do_H3_pede_so_maxwell',
+319596                     'TGLExt.OH2PorTermoDaLuz.no_par_canonico_todo_operador_proprio_e_escalar',
+319597                     'TGLExt.OH2PorTermoDaLuz.o_H2_vale_em_todo_relogio',
+319598                     'TGLExt.OH2PorTermoDaLuz.o_H2v32_vale_em_todo_relogio',
+319599                     'TGLExt.OH2PorTermoDaLuz.o_H3_por_termo_pede_so_maxwell',
+319600                     'TGLExt.OH2PorTermoDaLuz.o_balanco_das_tres_bandeiras',
+319601                     'TGLExt.OH2PorTermoDaLuz.o_fock_tem_habitante',
+319602                     'TGLExt.OH2PorTermoDaLuz.o_par_canonico_e_a_luz',
+319603                     'TGLExt.OH2PorTermoDaLuz.o_relogio_canonico_tem_aceleracao_um',
+319604                     'TGLExt.OH2PorTermoDaLuz.o_tensor_nulo_nao_habita_maxwell_na_luz',
+319605                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula',
+319606                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.Dom',
+319607                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.Dom_unitario',
+319608                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.Q',
+319609                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.Q_coerente',
+319610                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.S',
+319611                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.S_boost',
+319612                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.S_translate',
+319613                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.S_zero',
+319614                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T',
+319615                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_boost_covariant',
+319616                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_conserved',
+319617                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_covariant',
+319618                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_symmetric',
+319619                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_test_integrable',
+319620                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.T_zero',
+319621                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula._sizeOf_1',
+319622                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula._sizeOf_inst',
+319623                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.carga',
+319624                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.carga_coerente',
+319625                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.casesOn',
+319626                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.certificado',
+319627                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.ctorIdx',
+319628                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.elo_da_carga',
+319629                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.energia_coerente',
+319630                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.formaQuadratica',
+319631                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.gamma_coerente',
+319632                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk',
+319633                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk._flat_ctor',
+319634                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk.inj',
+319635                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk.injEq',
+319636                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk.noConfusion',
+319637                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.mk.sizeOf_spec',
+319638                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.nao_trivial',
+319639                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.nao_trivial_no_fock',
+319640                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.noConfusion',
+319641                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.noConfusionType',
+319642                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.rec',
+319643                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.recOn',
+319644                     'TGLExt.AHelicidadeEOCoerenteDaLuz.MaxwellDeUmaParticula.tensor_coerente',
+319645                     'TGLExt.AHelicidadeEOCoerenteDaLuz.RegularUm',
+319646                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_amplitude_modular_do_coerente',
+319647                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_conjugacao_troca_as_helicidades',
+319648                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_energia_modular_do_coerente',
+319649                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_energia_modular_do_coerente_e_a_de_uma_particula',
+319650                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_fase_e_o_giro',
+319651                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_helicidade_da_luz_e_mais_menos_um',
+319652                     'TGLExt.AHelicidadeEOCoerenteDaLuz.a_representacao_estende_o_certificado',
+319653                     'TGLExt.AHelicidadeEOCoerenteDaLuz.cargaNulaUm',
+319654                     'TGLExt.AHelicidadeEOCoerenteDaLuz.coerente',
+319655                     'TGLExt.AHelicidadeEOCoerenteDaLuz.coerente_def',
+319656                     'TGLExt.AHelicidadeEOCoerenteDaLuz.energiaNulaUm',
+319657                     'TGLExt.AHelicidadeEOCoerenteDaLuz.giroA',
+319658                     'TGLExt.AHelicidadeEOCoerenteDaLuz.giroB',
+319659                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_H3_por_termo_pede_so_maxwell_de_uma_particula',
+319660                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_coerente_e_covariante',
+319661                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_coerente_e_unitario',
+319662                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_coerente_sente_o_unitario',
+319663                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_expoente_da_helicidade_e_unico',
+319664                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_maxwell_de_uma_particula_da_o_certificado',
+319665                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_produto_dos_coerentes',
+319666                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_rotulo_da_luz_da_v406',
+319667                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_rotulo_e_o_expoente',
+319668                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_tensor_no_coerente_e_o_de_uma_particula',
+319669                     'TGLExt.AHelicidadeEOCoerenteDaLuz.o_vacuo_e_coerente',
+319670                     'TGLExt.AHelicidadeEOCoerenteDaLuz.os_coerentes_separam',
+319671                     'TGLExt.AHelicidadeEOCoerenteDaLuz.os_controles_da_helicidade',
+319672                     'TGLExt.ABaseDeHorn.EHorn',
+319673                     'TGLExt.ABaseDeHorn.a_propagacao_decide_horn',
+319674                     'TGLExt.ABaseDeHorn.clausulas_cabem_na_fita',
+319675                     'TGLExt.ABaseDeHorn.com_vazia_nao_tem_nome',
+319676                     'TGLExt.ABaseDeHorn.comprimento_da_fita',
+319677                     'TGLExt.ABaseDeHorn.decideHorn',
+319678                     'TGLExt.ABaseDeHorn.decideHornCom',
+319679                     'TGLExt.ABaseDeHorn.decideHorn_eq_decideSAT',
+319680                     'TGLExt.ABaseDeHorn.decideSAT_eq_true_iff',
+319681                     'TGLExt.ABaseDeHorn.eHornBit',
+319682                     'TGLExt.ABaseDeHorn.eHornBit_eq_true',
+319683                     'TGLExt.ABaseDeHorn.eHorn_fixa',
+319684                     'TGLExt.ABaseDeHorn.eHorn_passos',
+319685                     'TGLExt.ABaseDeHorn.eHorn_propaga',
+319686                     'TGLExt.ABaseDeHorn.fita_da_formula',
+319687                     'TGLExt.ABaseDeHorn.fixa',
+319688                     'TGLExt.ABaseDeHorn.fixa_flatten_sublist',
+319689                     'TGLExt.ABaseDeHorn.fixa_length_le',
+319690                     'TGLExt.ABaseDeHorn.fixa_length_lt',
+319691                     'TGLExt.ABaseDeHorn.fixa_nao_alonga_a_fita',
+319692                     'TGLExt.ABaseDeHorn.horn_sem_unidade_e_sem_vazia_tem_nome',
+319693                     'TGLExt.ABaseDeHorn.horn_sem_unidade_e_sem_vazia_tem_nome.match_1_1',
+319694                     'TGLExt.ABaseDeHorn.o_passo_nao_alonga_a_fita',
+319695                     'TGLExt.ABaseDeHorn.positivos',
+319696                     'TGLExt.ABaseDeHorn.propaga',
+319697                     'TGLExt.ABaseDeHorn.propaga_length_le',
+319698                     'TGLExt.ABaseDeHorn.propaga_length_lt',
+319699                     'TGLExt.ABaseDeHorn.propaga_sem_unidade',
+319700                     'TGLExt.ABaseDeHorn.satcru_fixa',
+319701                     'TGLExt.ABaseDeHorn.satcru_passos',
+319702                     'TGLExt.ABaseDeHorn.satcru_propaga',
+319703                     'TGLExt.ABaseDeHorn.sem_unidade',
+319704                     'TGLExt.ABaseDeHorn.sem_unidade_depois_dos_passos',
+319705                     'TGLExt.ABaseDeHorn.temVazia',
+319706                     'TGLExt.ABaseDeHorn.temVazia_fixa',
+319707                     'TGLExt.ABaseDeHorn.unidade',
+319708                     'TGLExt.ABaseDeHorn.unidadeDe',
+319709                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_1',
+319710                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_1.else_eq',
+319711                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_2',
+319712                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_2.else_eq',
+319713                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_3',
+319714                     'TGLExt.ABaseDeHorn.unidadeDe._sparseCasesOn_3.else_eq',
+319715                     'TGLExt.ABaseDeHorn.unidadeDe_eq_some',
+319716                     'TGLExt.ABaseDeHorn.unidadeDe_eq_some.match_1_1',
+319717                     'TGLExt.ABaseDeHorn.unidade_esta_na_formula',
+319718                     'TGLExt.HornDadasAsPassadas.PassadaDaClasse',
+319719                     'TGLExt.HornDadasAsPassadas.PassadaDaMarca',
+319720                     'TGLExt.HornDadasAsPassadas.PassadaDaUnidade',
+319721                     'TGLExt.HornDadasAsPassadas.PassadaDaVazia',
+319722                     'TGLExt.HornDadasAsPassadas.PassadaDoFiltro',
+319723                     'TGLExt.HornDadasAsPassadas.as_setas_o_pombo_e_horn_numa_so_maquina',
+319724                     'TGLExt.HornDadasAsPassadas.as_tres_classes_perdem_a_tautologia',
+319725                     'TGLExt.HornDadasAsPassadas.cabecaMarcada',
+319726                     'TGLExt.HornDadasAsPassadas.caiAClausula',
+319727                     'TGLExt.HornDadasAsPassadas.caiOLado',
+319728                     'TGLExt.HornDadasAsPassadas.clausulaMarcada',
+319729                     'TGLExt.HornDadasAsPassadas.fimMarcado',
+319730                     'TGLExt.HornDadasAsPassadas.fitaDaMarca',
+319731                     'TGLExt.HornDadasAsPassadas.fora_das_setas_do_pombo_e_de_horn_e_a_fronteira',
+319732                     'TGLExt.HornDadasAsPassadas.formulaMarcada',
+319733                     'TGLExt.HornDadasAsPassadas.horn_na_fita',
+319734                     'TGLExt.HornDadasAsPassadas.horn_tem_clausula_de_tres_lados',
+319735                     'TGLExt.HornDadasAsPassadas.ladoMarcado',
+319736                     'TGLExt.HornDadasAsPassadas.o_decisor_de_horn_acerta',
+319737                     'TGLExt.HornDadasAsPassadas.o_decisor_de_horn_tem_maquina',
+319738                     'TGLExt.HornDadasAsPassadas.o_passo_tem_maquina',
+319739                     'TGLExt.HornDadasAsPassadas.os_passos_tem_maquina',
+319740                     'TGLExt.HornDadasAsPassadas.palavraDaUnidade',
+319741                     'TGLExt.HornDadasAsPassadas.propagaCom',
+319742                     'TGLExt.HornDadasAsPassadas.propagaCom_none',
+319743                     'TGLExt.HornDadasAsPassadas.propagaCom_some',
+319744                     'TGLExt.HornDadasAsPassadas.propaga_eq_propagaCom',
+319745                     'TGLExt.HornDadasAsPassadas.tautologiaForaDasTres',
+319746                     'TGLExt.HornDadasAsPassadas.tautologiaForaDasTres_tautologica',
+319747                     'TGLExt.APassadaDaVazia.VaziaLabel',
+319748                     'TGLExt.APassadaDaVazia.VaziaLabel._sizeOf_1',
+319749                     'TGLExt.APassadaDaVazia.VaziaLabel._sizeOf_inst',
+319750                     'TGLExt.APassadaDaVazia.VaziaLabel.casesOn',
+319751                     'TGLExt.APassadaDaVazia.VaziaLabel.ctorElim',
+319752                     'TGLExt.APassadaDaVazia.VaziaLabel.ctorElimType',
+319753                     'TGLExt.APassadaDaVazia.VaziaLabel.ctorIdx',
+319754                     'TGLExt.APassadaDaVazia.VaziaLabel.dentro',
+319755                     'TGLExt.APassadaDaVazia.VaziaLabel.dentro.elim',
+319756                     'TGLExt.APassadaDaVazia.VaziaLabel.dentro.sizeOf_spec',
+319757                     'TGLExt.APassadaDaVazia.VaziaLabel.drena',
+319758                     'TGLExt.APassadaDaVazia.VaziaLabel.drena.elim',
+319759                     'TGLExt.APassadaDaVazia.VaziaLabel.drena.inj',
+319760                     'TGLExt.APassadaDaVazia.VaziaLabel.drena.injEq',
+319761                     'TGLExt.APassadaDaVazia.VaziaLabel.drena.noConfusion',
+319762                     'TGLExt.APassadaDaVazia.VaziaLabel.drena.sizeOf_spec',
+319763                     'TGLExt.APassadaDaVazia.VaziaLabel.emite',
+319764                     'TGLExt.APassadaDaVazia.VaziaLabel.emite.elim',
+319765                     'TGLExt.APassadaDaVazia.VaziaLabel.emite.inj',
+319766                     'TGLExt.APassadaDaVazia.VaziaLabel.emite.injEq',
+319767                     'TGLExt.APassadaDaVazia.VaziaLabel.emite.noConfusion',
+319768                     'TGLExt.APassadaDaVazia.VaziaLabel.emite.sizeOf_spec',
+319769                     'TGLExt.APassadaDaVazia.VaziaLabel.fim',
+319770                     'TGLExt.APassadaDaVazia.VaziaLabel.fim.elim',
+319771                     'TGLExt.APassadaDaVazia.VaziaLabel.fim.sizeOf_spec',
+319772                     'TGLExt.APassadaDaVazia.VaziaLabel.inicio',
+319773                     'TGLExt.APassadaDaVazia.VaziaLabel.inicio.elim',
+319774                     'TGLExt.APassadaDaVazia.VaziaLabel.inicio.sizeOf_spec',
+319775                     'TGLExt.APassadaDaVazia.VaziaLabel.noConfusion',
+319776                     'TGLExt.APassadaDaVazia.VaziaLabel.noConfusionType',
+319777                     'TGLExt.APassadaDaVazia.VaziaLabel.proxyType',
+319778                     'TGLExt.APassadaDaVazia.VaziaLabel.proxyTypeEquiv',
+319779                     'TGLExt.APassadaDaVazia.VaziaLabel.rec',
+319780                     'TGLExt.APassadaDaVazia.VaziaLabel.recOn',
+319781                     'TGLExt.APassadaDaVazia.a_passada_da_vazia',
+319782                     'TGLExt.APassadaDaVazia.instDecidableEqVaziaLabel',
+319783                     'TGLExt.APassadaDaVazia.instDecidableEqVaziaLabel.decEq',
+319784                     'TGLExt.APassadaDaVazia.instFintypeVaziaLabel',
+319785                     'TGLExt.APassadaDaVazia.vaziaCfg',
+319786                     'TGLExt.APassadaDaVazia.vaziaProgram',
+319787                     'TGLExt.APassadaDaVazia.vaziaProgram._sparseCasesOn_1',
+319788                     'TGLExt.APassadaDaVazia.vaziaProgram._sparseCasesOn_1.else_eq',
+319789                     'TGLExt.APassadaDaVazia.vazia_computaEmTempoPolinomial',
+319790                     'TGLExt.APassadaDaVazia.vazia_run',
+319791                     'TGLExt.APassadaDaClasse.ClasseLabel',
+319792                     'TGLExt.APassadaDaClasse.ClasseLabel._sizeOf_1',
+319793                     'TGLExt.APassadaDaClasse.ClasseLabel._sizeOf_inst',
+319794                     'TGLExt.APassadaDaClasse.ClasseLabel.casesOn',
+319795                     'TGLExt.APassadaDaClasse.ClasseLabel.ctorElim',
+319796                     'TGLExt.APassadaDaClasse.ClasseLabel.ctorElimType',
+319797                     'TGLExt.APassadaDaClasse.ClasseLabel.ctorIdx',
+319798                     'TGLExt.APassadaDaClasse.ClasseLabel.drena',
+319799                     'TGLExt.APassadaDaClasse.ClasseLabel.drena.elim',
+319800                     'TGLExt.APassadaDaClasse.ClasseLabel.drena.inj',
+319801                     'TGLExt.APassadaDaClasse.ClasseLabel.drena.injEq',
+319802                     'TGLExt.APassadaDaClasse.ClasseLabel.drena.noConfusion',
+319803                     'TGLExt.APassadaDaClasse.ClasseLabel.drena.sizeOf_spec',
+319804                     'TGLExt.APassadaDaClasse.ClasseLabel.emite',
+319805                     'TGLExt.APassadaDaClasse.ClasseLabel.emite.elim',
+319806                     'TGLExt.APassadaDaClasse.ClasseLabel.emite.inj',
+319807                     'TGLExt.APassadaDaClasse.ClasseLabel.emite.injEq',
+319808                     'TGLExt.APassadaDaClasse.ClasseLabel.emite.noConfusion',
+319809                     'TGLExt.APassadaDaClasse.ClasseLabel.emite.sizeOf_spec',
+319810                     'TGLExt.APassadaDaClasse.ClasseLabel.fim',
+319811                     'TGLExt.APassadaDaClasse.ClasseLabel.fim.elim',
+319812                     'TGLExt.APassadaDaClasse.ClasseLabel.fim.sizeOf_spec',
+319813                     'TGLExt.APassadaDaClasse.ClasseLabel.le',
+319814                     'TGLExt.APassadaDaClasse.ClasseLabel.le.elim',
+319815                     'TGLExt.APassadaDaClasse.ClasseLabel.le.inj',
+319816                     'TGLExt.APassadaDaClasse.ClasseLabel.le.injEq',
+319817                     'TGLExt.APassadaDaClasse.ClasseLabel.le.noConfusion',
+319818                     'TGLExt.APassadaDaClasse.ClasseLabel.le.sizeOf_spec',
+319819                     'TGLExt.APassadaDaClasse.ClasseLabel.noConfusion',
+319820                     'TGLExt.APassadaDaClasse.ClasseLabel.noConfusionType',
+319821                     'TGLExt.APassadaDaClasse.ClasseLabel.proxyType',
+319822                     'TGLExt.APassadaDaClasse.ClasseLabel.proxyTypeEquiv',
+319823                     'TGLExt.APassadaDaClasse.ClasseLabel.rec',
+319824                     'TGLExt.APassadaDaClasse.ClasseLabel.recOn',
 ````

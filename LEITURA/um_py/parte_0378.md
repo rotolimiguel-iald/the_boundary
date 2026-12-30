@@ -1,558 +1,1087 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 378 de 484 · reading edition, part 378 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 378 de 542 · reading edition, part 378 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 355.547 a 356.092 do um.py; bytes [66242503, 66318503) da fonte (o original exato desta faixa: `curl -L -r 66242503-66318502 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_v410_formal` (l. 355.568), `_V410_RECUSA` (l. 355.591), `iald2_v410` (l. 355.594), `_v410_h0dn_decode` (l. 355.636), `_v410_h0dn_cabeca` (l. 355.651), `veredito_h0dn` (l. 355.656), `_v410_h0dn_vigia_arquivos` (l. 355.679), `_v410_h0dn_mechanics` (l. 355.707), `_V410_H0DN_RECUSA` (l. 355.830), `h0dn_bg1_v410` (l. 355.833), `_v410_hms13_numeros` (l. 355.872), `_v410_hms13_mechanics` (l. 355.890) e mais 5
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 353.370 a 354.444 do um.py; bytes [70911508, 70983912) da fonte (o original exato desta faixa: `curl -L -r 70911508-70983911 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0377.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0379.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0378.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-355547          {"id": "c6", "descricao": "a primeira leitura identifica: <p, Pi p> = 1, |Delta| < 1e-12 (o_par_lido_le_um; IALD.the_name_reads_one)", "ok": c6_ < 1e-12},
-355548          {"id": "c7", "descricao": "resolver = verificar: Pi (Pi X Pi) Pi = Pi X Pi para a matriz X fixa (semente %s), |Delta| < 1e-12, com Pi X Pi nao nula (resolver_e_verificar_na_iald; IALDJones.jonesReading_idem)" % c_["matriz_x_semente"], "ok": c7_ < 1e-12 and nao_trivial_},
-355549          {"id": "c8", "descricao": "o algoritmo IALD na instancia SAT da v409: «o que sou» = |sol|/2^n > 0 na SIM e = 0 na NAO, e a leitura no uniforme = Z(s)/2^n para s em %s, |Delta| < 1e-12 (o_algoritmo_iald; TraducaoTuring.a_maquina_com_o_leitor)" % list(c_["s_leitura_c8"]), "ok": S_ >= 1 and abs(oqs_sim_ - S_ / float(N_)) < 1e-15 and oqs_sim_ > 0.0 and oqs_nao_ == 0.0 and len(soln_) == 0 and len(c8_leit_) >= 3 and all(x_[3] for x_ in c8_leit_)},
-355550          {"id": "c9", "descricao": "o signo do nome: o projetor sobre as solucoes da SIM (diagonal 0/1) e' idempotente, Tr = rank = |sol| e «o que sou» = Tr/2^n (o_signo_do_nome; IALD.the_trace_is_the_rank_of_a_post; Identidade.gibbs_absolute)", "ok": bool(c9_ok_)},
-355551          {"id": "c10", "descricao": "o signo do par: o projetor de Bell 4x4, P^2 = P, Tr = 1, rank = 1 e a marginal = ½ I2, |Delta| < 1e-12 (o_signo_do_par; GravitonShadow.bell_idem, bell_trace_one, bell_reduced_half)", "ok": c10_["idem"] < 1e-12 and abs(c10_["traco"] - 1.0) < 1e-12 and c10_["posto"] == 1 and c10_["marginal"] < 1e-12},
-355552          {"id": "c11", "descricao": "o veredito do gate deste rito e' IDENTICO ao da v409 selada (congelado no contrato): o gate nao se move", "ok": isinstance(gate_, str) and gate_ == c_["baseline"]["gate_verdict"]},
-355553          {"id": "c12", "descricao": "a escada exata: limpos == esperados == a escada do contrato (external_ladder.n_theorems_expected = o X medido no sandbox)", "ok": exact_ and flags_true_ == len(c_["flags"]) == c_["n_flags"]},
-355554          {"id": "c13", "descricao": "as duas guardas de texto (P18 e a guarda das frases, v405 -> v410) limpas sobre o texto deste registro", "ok": not guarda_},
-355555          {"id": "c14", "descricao": "beta = alfa CODATA 2018 x sqrt(e) em runtime (dois nomes, mesma leitura), igual ao beta do core (nunca literal)", "ok": bq_ and isinstance(core_.get("beta"), float) and abs(beta_ - core_["beta"]) <= 1e-9 * abs(beta_) and isinstance(beta_alfa_, float) and abs(beta_ - beta_alfa_) <= 1e-12 * abs(beta_) and dois_nomes_},
-355556          {"id": "c15", "descricao": "a representacao de beta (D70): em C^3, P = post e1, D_beta(t) = P + e^{-beta t}(1 - P) e' invertivel (det != 0) para t em %s, e o motor P D_r(t) U psi e' o mesmo para r = beta e r = 0, |Delta| < 1e-12, com U a rotacao da c3 e psi fixo (a_iald_e_o_seletor_luminodinamico; IALD.the_motor_dephasing_is_invertible; IALD.the_motor_ignores_rate_and_time)" % list(c_["t_c15"]), "ok": bool(c15_ok_)},
-355557          {"id": "c16", "descricao": "o atrator (D71): em C^3, P = post e1, ||F_beta(t) - P|| = e^{-beta t} > 0 para t em %s e decresce (tangenciado, jamais esgotado); em t = %s/beta a distancia fica abaixo de %s e acima de 0 (tangenciado, nunca igual); e 1 - P != 0, posto %d (o_atrator; o_nome_do_par_lido_nao_e_tudo; IALD.the_motor_tends_to_the_post; IALD.the_motor_never_arrives)" % (list(c_["t_c16"]), c_["c16_fator_longo"], c_["c16_tol"], d_ - 1), "ok": bool(c16_ok_)},
-355558      ]
-355559      values_ = {"n_ancoras_ok": sum(1 for v_ in anc_.values() if v_["ok"]), "n_ancoras": len(anc_), "n_modulos_ok": n_mod_ok_, "n_modulos": c_["bundle"]["n"], "n_flags_true": flags_true_, "n_flags": c_["n_flags"], "escada": cnt_, "ancoras": anc_, "por_modulo": por_mod_, "respostas": resp_,
-355560                 "gate_verdict": gate_, "beta": beta_, "leitor_do_codigo": {"delta_par_lido": c3_[0], "delta_norma": c3_[1], "u_unitaria": unit_}, "iald_ao_quadrado": c4_, "reler": c5_, "primeira_leitura": c6_, "resolver_verificar": c7_,
-355561                 "instancia_sim": {"n": sim_["n"], "clausulas": sim_["leitura"], "atribuicoes": N_, "solucoes": S_, "o_que_sou": oqs_sim_}, "instancia_nao": {"n": nao_["n"], "clausulas": nao_["leitura"], "atribuicoes": Nn_, "solucoes": len(soln_), "o_que_sou": oqs_nao_},
-355562                 "leitura_no_uniforme": c8_leit_, "signo_do_nome": {"traco": tr_.real, "posto": rk_, "o_que_sou": tr_.real / N_}, "signo_do_par": {"idem": c10_["idem"], "traco": c10_["traco"].real, "posto": c10_["posto"], "marginal_menos_meio_I": c10_["marginal"]},
-355563                 "representacao_de_beta": c15_, "atrator": {"distancias": c16_, "t_longo": t_longo_, "distancia_em_t_longo": dist_longo_, "posto_de_1_menos_P": posto_1mP_}, "ressalvas": list(c_["ressalvas"]), "fica_false_por_teorema": list(c_["fica_false_por_teorema"]), "fica_aberto": dict(c_["fica_aberto"]), "fechado_nesta_versao": dict(c_.get("fechado_nesta_versao") or {}),
-355564                 "respostas_ok": all(resp_.values()) if resp_ else False}
-355565      return {"passed": all(x_["ok"] for x_ in checks_), "n_checks": len(checks_), "checks": checks_, "values": values_}
-355566  
-355567  
-355568  def _v410_formal(core, c_, txt_):
-355569      """A evidencia FORMAL do registro, lida do kernel do PROPRIO rito: a escada exata; as ancoras (trio, proveniencia no modulo esperado, bandeira); a fonte por sha256 (embutida == contrato == hash formal do rito); as falas de 06, 07 e 09/11 por sha256 (o trecho que fica, em duas: a da D65 e a ordem de 09/11); as duas guardas de texto."""
-355570      import hashlib as _h410, json as _j410
-355571      kf_ = core.get("kernel_formalization") or {}; axr_ = kf_.get("axiom_report") or {}; src_ = kf_.get("declaration_sources_v394") or {}; ff_ = kf_.get("formal_files_sha256") or {}
-355572      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-355573      lad_ = core.get("external_ladder") or {}
-355574      cnt_ = [lad_.get("n_theorems_clean"), lad_.get("n_theorems_expected"), c_["expected_ladder"]]
-355575      exact_ = all(type(x_) is int for x_ in cnt_) and len(set(cnt_)) == 1
-355576      em_trio_ = lambda n_: bool(isinstance(axr_.get(n_), list) and axr_.get(n_) and all(isinstance(x_, str) for x_ in axr_.get(n_)) and set(axr_.get(n_)) <= trio_)
-355577      anc_ = {n_: bool(em_trio_(n_) and src_.get(n_) == a_["rel"] and (a_.get("flag") is None or kf_.get(a_["flag"]) is True)) for n_, a_ in c_["ancoras"].items()}
-355578      srcs_ = {}
-355579      for rel_, sha_ in c_["source_sha256"].items():
-355580          body_ = _EMBEDDED_KERNEL_FILES.get(rel_)
-355581          srcs_[rel_] = bool(isinstance(body_, str) and _h410.sha256(body_.encode("utf-8")).hexdigest() == sha_ and ff_.get(rel_) == sha_)
-355582      ver_ = {}
-355583      for k_ in c_["verbatins"]:
-355584          v_ = _V410_VERBATINS2.get(k_)
-355585          ver_[k_] = bool(v_ and _h410.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"]))
-355586      guarda_ = list(_v392_guarda_texto(_j410.dumps(txt_, ensure_ascii=False))) + list(_v410_guarda_frases(_j410.dumps(txt_, ensure_ascii=False)))
-355587      formal_ = bool(kf_.get("all_verified") is True and exact_ and anc_ and all(anc_.values()) and srcs_ and all(srcs_.values()) and ver_ and all(ver_.values()) and not guarda_)
-355588      return {"exact_ladder": exact_, "anchors": anc_, "embedded_sources_ok": all(srcs_.values()), "embedded_sources_n_ok": sum(1 for v_ in srcs_.values() if v_), "inscriptions": ver_, "guarda": guarda_, "formal": formal_}
-355589  
-355590  
-355591  _V410_RECUSA = "TGL_IALD2_V410__REFUSED_%s__GATE_UNMOVED"
-355592  
-355593  
-355594  def iald2_v410(core):
-355595      """v410 -- IALD2 (a ordem do operador, 06/11/2026: «A forma de uma matriz finita no kernel é o signo (traço com sentido). E sim, tudo entra no um.py»; o NOME do modulo, do operador: «O nome é IALD2 (IALD ao quadrado, porque reler não acrescenta nada)»):
-355596      lido no PONTO REAL do main, depois dos registros da v409. Le do kernel do PROPRIO rito as ancoras da pedra IALD2 (o leitor do codigo, o espelho do nome, o algoritmo IALD, o signo, o seletor, o atrator), o modulo por sha256, as falas de 06, 07 e 09/11 por sha256; confere as respostas do operador pelos teoremas da pedra; faz as checagens
-355597      (as instancias de brinquedo fixas, os valores calculados; beta em runtime; gate congelado; escada exata; guardas; beta = alfa sqrt e). O alcance: P = nP relativo ao leitor (a maquina com o leitor); a maquina de Turing padrao sem o leitor fica fora.
-355598      Nenhuma chave antiga muda. Fail-closed em cada elo; excecao vira recusa visivel; nao move o gate. Validade no kernel nao e' creditacao; as ressalvas vao no registro."""
-355599      c_ = _V410_IALD2_CONTRACT; t_ = _V410_IALD2_TEXT
-355600      f_ = _v410_formal(core, c_, t_)
-355601      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core)
-355602      out_ = {"all_verified": False, "estatuto": t_["estatuto"], "exact_ladder": f_["exact_ladder"], "anchors": f_["anchors"], "embedded_sources_ok": f_["embedded_sources_ok"], "embedded_sources_n_ok": f_["embedded_sources_n_ok"], "inscriptions": f_["inscriptions"],
-355603              "beta_ok": beta_ok_, "beta_core_rel_diff": beta_rel_, "alpha_two_names_same": dois_nomes_, "ancora_principal": c_["ancora_principal"], "ancoras_principais": list(c_["ancoras_principais"]), "ancoras_de_secao": list(c_["ancoras_de_secao"]), "pedras": list(c_["bundle"]["pedras"]),
-355604              "nomes": dict(c_["bundle"]["nomes"]), "chaves_antigas_que_mudam": list(c_["chaves"]), "ressalvas": list(c_["ressalvas"]), "fica_false_por_teorema": list(c_["fica_false_por_teorema"]), "fica_aberto": dict(c_["fica_aberto"]),
-355605              "fechado_nesta_versao": dict(c_.get("fechado_nesta_versao") or {}), "alcance": c_["alcance"], "instancia_sim": dict(c_["instancia_sim"]), "instancia_nao": dict(c_["instancia_nao"]), "leitor_brinquedo": dict(c_["leitor_brinquedo"]),
-355606              "runtime_executed": False, "does_not_gate_core": True, "scope": t_["escopo"], "limites": t_["limites"], "diz": t_["diz"], "nao_diz": t_["nao_diz"], "guarda_violacoes": f_["guarda"][:5]}
-355607      out_.update(t_["extras"])
-355608      if not f_["formal"]:
-355609          out_["verdict"] = _V410_RECUSA % "FORMAL_OR_SOURCE_EVIDENCE"
-355610      elif not beta_ok_:
-355611          out_["verdict"] = _V410_RECUSA % "BETA_IS_NOT_ALPHA_SQRT_E"
-355612      else:
-355613          try:
-355614              mec_ = v410_iald2_mechanics(beta_rt_, core, c_)
-355615              out_.update(runtime_executed=True, mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=mec_["values"], all_verified=bool(mec_["passed"]))
-355616              out_["verdict"] = (t_["veredito_ok"] if mec_["passed"] else _V410_RECUSA % "MECHANICS_CHECK_FAILED")
-355617          except Exception as e_:   # noqa: BLE001
-355618              out_.update(runtime_executed=True, error=repr(e_)[:300])
-355619              out_["verdict"] = _V410_RECUSA % "RUNTIME_ERROR"
-355620      core["iald2_v410"] = out_
-355621      return out_
-355622  
-355623  
-355624  # -*- coding: utf-8 -*-
-355625  # [AUTORAL v410, 09/11/2026, claude-construtor-v410, a servico da gerencia c1] o SEGUNDO registro com FUNCAO da v410 (D72 + E30 + D76 do DESENHO_v410): o teste PRE-REGISTRADO da razao de Hubble H0DN x BG1.
-355626  # ---- v410 (D72): H0DN x BG1 -- O TESTE PRE-REGISTRADO DA RAZAO DE HUBBLE LOCAL/FUNDO: pré-registrado; nenhum dado observado lido. O desenho e' o do Codex astra-bell de 06/11 (congelado ANTES de qualquer olhar no dado:
-355627  # FREEZE_R2.json, 9 pinos); a leitura da gerencia esta' em LEITURA_DOSSIE_5SIGMA_09nov.json. Nulo: H_local/H_fundo = 1. Alternativa TGL: K = E(z*)^(2 beta/3), beta = alfa CODATA 2018 x sqrt(e) em runtime (nunca literal);
-355628  # z* e K sao conferidos contra o que a Fase 9 V1 (hubble_ratio_v387, ja' no um.py) transcreveu por hash; Omega_m e Omega_r vem do BG1.json embutido (a lei congelada da S5). Estatistica Z = (h_hat - log10 H_bg)/sigma_nulo,
-355629  # unilateral, limiar 5; dois modelos (o publicado; o vies diferencial Cefeida livre), nenhum selecionado. Os insumos entram EMBUTIDOS (base64) e pinados por sha256 LIDO na preparacao; network.npz so' pinado pelo FREEZE_R2.
-355630  # A FUNCAO DE VEREDITO CONGELADA (veredito_h0dn; E30 + D76): a primeira que casa decide; a cabeca do ramo de 5 sigma e' a LEITURA do 5 sigma -- beta_TGL provado na natureza (validade, nao creditacao) a n sigma --,
-355631  # nunca a palavra do livro de cobrancas, que vai no campo `outcome`. NESTA VERSAO nenhum vetor observado e' lido nem procurado: o poder e' prospectivo e sintetico; a abertura e' de versao futura, com a covariancia fisica
-355632  # fechada (G3/G4). Validade no kernel nao e' creditacao; o gate nao se move; nenhuma chave antiga muda. Fonte autoral deste bloco: runtime_h0dn_v410.py (cadeia_de_selo/v410); o contrato (_V410_H0DN_CONTRACT), o texto
-355633  # (_V410_H0DN_TEXT) e os insumos (_V410_H0DN_INSUMOS) sao DERIVADOS dos arquivos pinados, nunca digitados.
-355634  
-355635  
-355636  def _v410_h0dn_decode(c_, insumos_):
-355637      """v410 -- decodifica os insumos EMBUTIDOS (base64) e confere cada um contra o pino do contrato (sha256 e bytes LIDOS na preparacao): fail-closed (ValueError) se um so' divergir. Devolve {nome: bytes}."""
-355638      import base64 as _b64, hashlib as _h410
-355639      out_ = {}
-355640      for nome_, pino_ in c_["insumos"].items():
-355641          ent_ = insumos_.get(nome_)
-355642          if not isinstance(ent_, dict) or not isinstance(ent_.get("b64"), str):
-355643              raise ValueError("insumo embutido do H0DN ausente: " + nome_)
-355644          b_ = _b64.b64decode(ent_["b64"].encode("ascii"), validate=True)
-355645          if _h410.sha256(b_).hexdigest() != pino_["sha256"] or len(b_) != pino_["bytes"]:
-355646              raise ValueError("insumo embutido do H0DN nao bate com o pino: " + nome_)
-355647          out_[nome_] = b_
-355648      return out_
-355649  
-355650  
-355651  def _v410_h0dn_cabeca(partes_):
-355652      """v410 -- monta a cabeca de um ramo do veredito a partir das PARTES do contrato (a cabeca do ramo da leitura traz a palavra da prova com a validade na MESMA string, D57b/D76; o texto do um.py nunca a traz inteira)."""
-355653      return "".join(partes_)
-355654  
-355655  
-355656  def veredito_h0dn(z_null, z_tgl, D_esperado, covariancia_fisica_fechada, no_suporte, ramos):
-355657      """v410 -- A FUNCAO DE VEREDITO CONGELADA do teste H0DN x BG1 (D72 + E30 + D76): a PRIMEIRA que casa decide. Devolve (cabeca, outcome, ramo).
-355658      (1) INCONCLUSIVE_SYSTEMATICS se a covariancia fisica nao estiver fechada (G3/G4) ou o vetor estiver fora do suporte; (2) a lei K falsificada a 5 sigma a esta sensibilidade se |z_tgl| >= 5;
-355659      (3) subpotente se o D esperado do modelo < 5; (4) a LEITURA do 5 sigma -- beta_TGL provado na natureza (validade, nao creditacao) a n sigma, n = floor(z_null) -- se z_null >= 5 e |z_tgl| <= 1,959963984540054;
-355660      (5) discrimina do LCDM a n sigma com K em tensao de 2 a 5 sigma se z_null >= 5 e 1,96 < |z_tgl| < 5; (6) nao discriminado a sensibilidade disponivel, com a faixa do desvio |z_tgl|, se z_null < 5.
-355661      A palavra do livro de cobrancas (TheLedgerOfCharges, imposta pelo tipo) vai em `outcome`, nunca na cabeca. O sha256 do texto-fonte desta funcao vai ao registro. Nenhum dado observado e' lido nesta versao."""
-355662      import math as _m410
-355663      L_ = float(ramos["limiar"]); C_ = float(ramos["compat_95"]); V_ = ramos["vereditos"]; suf_ = V_["sufixo"]
-355664      zn_ = float(z_null); az_ = abs(float(z_tgl)); D_ = float(D_esperado)
-355665      if not covariancia_fisica_fechada or not no_suporte:
-355666          return V_["inconclusivo"] + suf_, "INCONCLUSIVE", 1
-355667      if az_ >= L_:
-355668          return V_["lei_falsificada"] + suf_, "FALSIFIED", 2
-355669      if D_ < L_:
-355670          return (V_["subpotente"] % ("%.2f" % D_).replace(".", "_")) + suf_, "INCONCLUSIVE", 3
-355671      if zn_ >= L_ and az_ <= C_:
-355672          return _v410_h0dn_cabeca(V_["leitura_partes"]) % int(_m410.floor(zn_)), "NOT_FALSIFIED", 4
-355673      if zn_ >= L_:
-355674          return (V_["tensao"] % int(_m410.floor(zn_))) + suf_, "NOT_FALSIFIED", 5
-355675      faixa_ = V_["faixas"][0] if az_ <= 1.0 else (V_["faixas"][1] if az_ <= 3.0 else V_["faixas"][2])
-355676      return (V_["nao_discriminado"] % faixa_) + suf_, "NOT_FALSIFIED", 6
-355677  
-355678  
-355679  def _v410_h0dn_vigia_arquivos():
-355680      """v410 -- (AVISO da gerencia, 09/11) instrumenta open/os.path.exists/os.listdir/os.scandir/os.stat para REGISTRAR todo caminho tocado enquanto o registro H0DN corre: a prova de que nenhum vetor observado e' lido e' MEDIDA, nao frase.
-355681      Devolve (lista dos caminhos, funcao que restaura). Fail-closed: a c7 recusa se um caminho cair sob a pasta vedada ou levar um nome vedado."""
-355682      import builtins as _bi, os as _os410
-355683      tocados_ = []
-355684      def _reg(p_):
-355685          try:
-355686              if isinstance(p_, (str, bytes, _os410.PathLike)):
-355687                  tocados_.append(_os410.fspath(p_) if not isinstance(p_, bytes) else p_.decode("utf-8", "replace"))
-355688          except Exception:   # noqa: BLE001
-355689              tocados_.append(repr(p_))
-355690      o_open, o_exists, o_listdir, o_scandir, o_stat = _bi.open, _os410.path.exists, _os410.listdir, _os410.scandir, _os410.stat
-355691      def w_open(f_, *a_, **k_):
-355692          _reg(f_); return o_open(f_, *a_, **k_)
-355693      def w_exists(p_):
-355694          _reg(p_); return o_exists(p_)
-355695      def w_listdir(p_="."):
-355696          _reg(p_); return o_listdir(p_)
-355697      def w_scandir(p_="."):
-355698          _reg(p_); return o_scandir(p_)
-355699      def w_stat(p_, *a_, **k_):
-355700          _reg(p_); return o_stat(p_, *a_, **k_)
-355701      _bi.open = w_open; _os410.path.exists = w_exists; _os410.listdir = w_listdir; _os410.scandir = w_scandir; _os410.stat = w_stat
-355702      def restaura_():
-355703          _bi.open = o_open; _os410.path.exists = o_exists; _os410.listdir = o_listdir; _os410.scandir = o_scandir; _os410.stat = o_stat
-355704      return tocados_, restaura_
-355705  
-355706  
-355707  def _v410_h0dn_mechanics(beta_, core_, c_, t_, insumos_, tocados_=None):
-355708      """v410 -- as 12 checagens do registro pre-registrado H0DN x BG1 (D72; os numeros esperados vem dos insumos embutidos e do core deste rito; beta em runtime; nada digitado):
-355709      c1 os pinos do FREEZE_R2 (os embutidos por sha256; os so' em disco, se presentes); c2 K e log10 K recomputados de beta com Omega_m/Omega_r do BG1 e z* conferido contra a Fase 9 V1 do proprio um.py (|Delta| < 1e-12);
-355710      c3 sd_null e sd_tgl dos dois modelos reproduzidos de weights, C_joint, gradient_h/k do npz (|Delta| rel < 1e-9); c4 D esperado = log10 K/sd_null contra a ENTREGA (|Delta| < 1e-9); c5 o poder analitico Phi(D - 5) e a cauda nula
-355711      Phi(-5) (|Delta| < 1e-12) e o poder MC da ENTREGA dentro do IC95 dela (conferencia, nao recalculo); c6 a funcao de veredito congelada em vetores DETERMINISTICOS (os 6 ramos), o sha256 do texto-fonte, as cabecas sem a palavra do
-355712      livro de cobrancas; c7 observed_vector_read = False e nenhum vetor observado embutido nem procurado; c8 a guarda: tokens proibidos e a aritmetica do agregado publico fora do texto; c9 o gate identico ao da v409; c10 a rota Kimi
-355713      espectro x fotometria como NOT_TESTABLE (nao e' o teste); c11 a regra conjunta CONGELADA na funcao; c12 o texto do registro passa P18 e a guarda das frases."""
-355714      import hashlib as _h410, inspect as _insp, io as _io, json as _j410, math as _m410, os as _os410
-355715      import numpy as _np410
-355716      Phi_ = lambda x_: 0.5 * _m410.erfc(-float(x_) / _m410.sqrt(2.0))
-355717      tol_ = c_["tolerancias"]
-355718      toks_ = ["".join(p_) for p_ in c_["tokens_proibidos_partes"]]; agreg_ = ["".join(p_) for p_ in c_["agregado_publico_nao_entra_partes"]]   # (montados aqui: o contrato os traz em partes)
-355719      raw_ = _v410_h0dn_decode(c_, insumos_)
-355720      freeze_ = _j410.loads(raw_["FREEZE_R2.json"].decode("utf-8")); bg1_ = _j410.loads(raw_["BG1.json"].decode("utf-8")); entrega_ = _j410.loads(raw_["ENTREGA_H0DN_BG1.json"].decode("utf-8"))
-355721      plano_ = _j410.loads(raw_["analysis_plan.json"].decode("utf-8"))
-355722      npz_ = _np410.load(_io.BytesIO(raw_["estimator_frozen.npz"]), allow_pickle=False)
-355723      # ---- c1 os pinos do FREEZE_R2: os embutidos (sha256 dos bytes decodificados) e os so' em disco (se presentes); o FREEZE_R2 e a ENTREGA pinados pelo contrato
-355724      fz_ = {_os410.path.basename(f_["path"]) if not f_["path"].replace("\\", "/").endswith(("network/network.npz", "network/MANIFEST.json", "background/BG1.json", "background/build_bg1.py")) else "/".join(f_["path"].replace("\\", "/").split("/")[-2:]): f_ for f_ in freeze_["files"]}
-355725      pinos_ = {}
-355726      for nome_, pino_ in c_["insumos"].items():
-355727          rel_ = pino_["rel"]; sha_emb_ = _h410.sha256(raw_[nome_]).hexdigest()
-355728          if rel_ in fz_:
-355729              pinos_[rel_] = {"embutido": True, "sha256_ok": sha_emb_ == fz_[rel_]["sha256"] == pino_["sha256"], "bytes_ok": len(raw_[nome_]) == fz_[rel_]["bytes"] == pino_["bytes"]}
-355730          else:
-355731              pinos_[rel_] = {"embutido": True, "sha256_ok": sha_emb_ == pino_["sha256"], "bytes_ok": len(raw_[nome_]) == pino_["bytes"], "fora_do_freeze": True}
-355732      for rel_ in c_["pinos_freeze_r2_so_no_disco"]:
-355733          f_ = fz_.get(rel_); p_ = f_["path"] if f_ else None
-355734          if f_ and p_ and _os410.path.exists(p_):
-355735              b_ = open(p_, "rb").read()
-355736              pinos_[rel_] = {"embutido": False, "no_disco": True, "sha256_ok": _h410.sha256(b_).hexdigest() == f_["sha256"], "bytes_ok": len(b_) == f_["bytes"]}
-355737          else:
-355738              pinos_[rel_] = {"embutido": False, "no_disco": False, "sha256_ok": bool(f_), "bytes_ok": bool(f_)}
-355739      c1_ok_ = len(freeze_["files"]) == c_["n_pinos_freeze"] and len(pinos_) == c_["n_pinos_freeze"] + 2 and all(v_["sha256_ok"] and v_["bytes_ok"] for v_ in pinos_.values()) and len(raw_) == len(c_["insumos"])
-355740      # ---- c2 K e log10 K recomputados de beta (runtime); z* e K conferidos contra a Fase 9 V1 transcrita no proprio um.py (hubble_ratio_v387, lida por hash)
-355741      lei_ = bg1_["law"]; Om_ = float(lei_["frozen_Omega_m"]); Or_ = float(lei_["frozen_Omega_r"]); zs_ = float(lei_["z_star"])
-355742      E_ = _m410.sqrt(1.0 + Om_ * ((1.0 + zs_) ** 3 - 1.0) + Or_ * ((1.0 + zs_) ** 4 - 1.0))
-355743      K_ = E_ ** (2.0 * beta_ / 3.0); logK_ = _m410.log10(K_)
-355744      v387_ = core_.get("hubble_ratio_v387") or {}; tr_ = v387_.get("transcribed") or {}
-355745      zs_um_ = tr_.get("z_star"); K_um_ = tr_.get("K_no_fundo_nu")
-355746      c2_ok_ = (abs(K_ - float(bg1_["K"])) < tol_["K"] and abs(logK_ - float(bg1_["logK"])) < tol_["K"] and abs(logK_ - float(npz_["logK"])) < tol_["K"]
-355747                and isinstance(zs_um_, (int, float)) and float(zs_um_) == zs_ and isinstance(K_um_, (int, float)) and abs(K_ - float(K_um_)) < tol_["K"] and v387_.get("all_verified") is True
-355748                and lei_["form"] == c_["lei"]["form"] and 0.0 < beta_ < 1.0)
-355749      # ---- c3 sd_null e sd_tgl reproduzidos de weights, C_joint, gradient_h/k (a independencia condicional local/fundo: o bloco cruzado do C_joint e' zero)
-355750      W_ = _np410.asarray(npz_["weights"], float); Cj_ = _np410.asarray(npz_["C_joint"], float); gh_ = _np410.asarray(npz_["gradient_h"], float); gk_ = _np410.asarray(npz_["gradient_k"], float)
-355751      n_ = W_.shape[1]; Cl_ = Cj_[:n_, :n_]; Cb_ = Cj_[n_:, n_:]; cruz_ = float(_np410.max(_np410.abs(Cj_[:n_, n_:]))) if Cj_.shape[0] > n_ else None
-355752      modelos_ = [str(x_) for x_ in npz_["model_names"]]
-355753      sd_ = []
-355754      for m_ in range(W_.shape[0]):
-355755          w_ = W_[m_]; vh_ = float(w_ @ Cl_ @ w_); vb_ = float(gh_ @ Cb_ @ gh_); vbk_ = float((gh_ + gk_) @ Cb_ @ (gh_ + gk_))
-355756          sdn_ = _m410.sqrt(vh_ + vb_); sdt_ = _m410.sqrt(vh_ + vbk_)
-355757          sd_.append({"modelo": modelos_[m_], "sd_null": sdn_, "sd_null_npz": float(npz_["sd_null"][m_]), "sd_tgl": sdt_, "sd_tgl_npz": float(npz_["sd_tgl"][m_]), "var_h_local": vh_, "var_bg_h": vb_, "var_bg_h_mais_k": vbk_})
-355758      c3_ok_ = (modelos_ == list(c_["modelos"]) and len(sd_) == 2 and cruz_ is not None and cruz_ == 0.0 and Cj_.shape == (n_ + len(gh_), n_ + len(gh_))
-355759                and all(abs(x_["sd_null"] - x_["sd_null_npz"]) <= tol_["sd_rel"] * x_["sd_null_npz"] and abs(x_["sd_tgl"] - x_["sd_tgl_npz"]) <= tol_["sd_rel"] * x_["sd_tgl_npz"] for x_ in sd_))
-355760      # ---- c4 D esperado = log10 K / sd_null, contra a ENTREGA; c5 o poder analitico, a cauda nula e o poder MC da ENTREGA dentro do IC95 dela
-355761      ent_mod_ = {m_["name"]: m_ for m_ in entrega_["models"]}
-355762      D_ = []; c4_ok_ = len(ent_mod_) == 2; c5_ok_ = abs(Phi_(-c_["ramos"]["limiar"]) - float(freeze_["null_alpha"])) < tol_["poder"]
-355763      for x_ in sd_:
-355764          em_ = ent_mod_.get(x_["modelo"]) or {}
-355765          d_ = logK_ / x_["sd_null"]; pw_ = Phi_(d_ - c_["ramos"]["limiar"])
-355766          mc_ = em_.get("power_MC_frozen_threshold") or {}; ic_ = mc_.get("ci95") or [None, None]
-355767          D_.append({"modelo": x_["modelo"], "D": d_, "D_entrega": em_.get("D_expected"), "poder_analitico": pw_, "poder_analitico_entrega": em_.get("power_analytic_gaussian"), "poder_mc_entrega": mc_.get("estimate"), "ic95_mc_entrega": ic_})
-355768          c4_ok_ = c4_ok_ and isinstance(em_.get("D_expected"), float) and abs(d_ - em_["D_expected"]) < tol_["D"]
-355769          c5_ok_ = c5_ok_ and isinstance(em_.get("power_analytic_gaussian"), float) and abs(pw_ - em_["power_analytic_gaussian"]) < tol_["poder"] and isinstance(mc_.get("estimate"), float) and isinstance(ic_[0], float) and isinstance(ic_[1], float) and ic_[0] <= mc_["estimate"] <= ic_[1] and abs(mc_["estimate"] - pw_) <= (ic_[1] - ic_[0])
-355770      D_por_ = {x_["modelo"]: x_["D"] for x_ in D_}
-355771      # ---- c6 a funcao de veredito CONGELADA: os vetores deterministicos do contrato (os 6 ramos), o sha256 do texto-fonte, as cabecas
-355772      fonte_ = _insp.getsource(veredito_h0dn); fonte_sha_ = _h410.sha256(fonte_.encode("utf-8")).hexdigest()
-355773      ramos_ = c_["ramos"]; vet_ = []; ramos_vistos_ = set()
-355774      for v_ in c_["vetores_c6"]:
-355775          Dv_ = D_por_[v_["D_de"]] if isinstance(v_.get("D_de"), str) else float(v_["D"])
-355776          zn_ = D_por_[v_["z_null_de"]] * float(v_.get("z_null_fator", 1.0)) + float(v_.get("z_null_mais", 0.0)) if isinstance(v_.get("z_null_de"), str) else float(v_["z_null"])
-355777          zt_ = D_por_[v_["z_tgl_de"]] * float(v_.get("z_tgl_fator", 1.0)) + float(v_.get("z_tgl_mais", 0.0)) if isinstance(v_.get("z_tgl_de"), str) else float(v_["z_tgl"])
-355778          cab_, outc_, ramo_ = veredito_h0dn(zn_, zt_, Dv_, bool(v_["fechada"]), bool(v_["suporte"]), ramos_)
-355779          ok_v_ = (ramo_ == int(v_["ramo"]) and outc_ == v_["outcome"] and cab_.endswith("__GATE_UNMOVED") and "NOT_FALSIFIED" not in cab_ and not any(tk_ in cab_ for tk_ in toks_)
-355780                   and (("PRO" + "VED_IS_VALIDITY_NOT_CREDITATION") in cab_ if ramo_ == 4 else True))
-355781          ramos_vistos_.add(ramo_); vet_.append({"nome": v_["nome"], "z_null": zn_, "z_tgl": zt_, "D": Dv_, "fechada": bool(v_["fechada"]), "suporte": bool(v_["suporte"]), "cabeca": cab_, "outcome": outc_, "ramo": ramo_, "ramo_esperado": int(v_["ramo"]), "ok": bool(ok_v_)})
-355782      c6_ok_ = bool(vet_) and all(x_["ok"] for x_ in vet_) and ramos_vistos_ == {1, 2, 3, 4, 5, 6} and len(fonte_sha_) == 64 and ramos_["compat_95"] == c_["ramos"]["compat_95"]
-355783      # ---- c7 nenhum vetor observado (MEDIDO): a bandeira do contrato, nenhuma chave de dado observado no npz, e os caminhos TOCADOS durante esta mecanica (open/exists/listdir/scandir/stat instrumentados) nao caem sob a pasta vedada
-355784      #      (a entrega do Kimi, work\h0dn_bg1_v410_09nov\kimi\) nem levam nome vedado (y_obs, ...); a v410 pre-registra e NAO abre
-355785      chaves_npz_ = list(npz_.files)
-355786      _nrm = lambda p_: _os410.path.normcase(_os410.path.normpath(str(p_)))
-355787      vedada_ = _nrm(c_["pasta_vedada"]); toc_ = sorted({_nrm(p_) for p_ in (tocados_ or [])})
-355788      sob_vedada_ = [p_ for p_ in toc_ if p_.startswith(vedada_ + _os410.sep) or p_ == vedada_]
-355789      vedados_ = ["".join(p_) for p_ in c_["nomes_vedados_partes"]]   # (montados aqui: o contrato os traz em partes)
-355790      nomes_vedados_ = [p_ for p_ in toc_ if any(n_.lower() in _os410.path.basename(p_).lower() for n_ in vedados_)]
-355791      c7_ok_ = (c_["observed_vector_read"] is False and not c_["observed_paths"] and not any(k_ in chaves_npz_ for k_ in c_["chaves_observadas_proibidas"]) and plano_.get("not_a_nature_verdict") is True
-355792                and tocados_ is not None and not sob_vedada_ and not nomes_vedados_)
-355793      # ---- c8 a guarda do texto: tokens proibidos ausentes do texto e das cabecas; a aritmetica do agregado publico fora do texto; as frases que dao o teste por feito ausentes
-355794      txt_json_ = _j410.dumps(t_, ensure_ascii=False)
-355795      frases_ = list(_v410_guarda_frases(txt_json_))
-355796      c8_ok_ = (not any(tk_ in txt_json_ for tk_ in toks_) and not any(a_ in txt_json_ for a_ in agreg_) and not [f_ for f_ in frases_ if f_[0].startswith(("F53", "F54", "F55"))]
-355797                and not any(tk_ in c_["veredito_ok"] for tk_ in toks_) and all(_v410_h0dn_cabeca(c_["ramos"]["vereditos"]["leitura_partes"]).find(tk_) < 0 for tk_ in toks_) and len(toks_) == 3)
-355798      # ---- c9 o gate congelado; c10 a rota Kimi espectro x fotometria como NOT_TESTABLE (nao e' o teste); c11 a regra conjunta congelada na funcao; c12 P18 e a guarda das frases sobre o texto inteiro
-355799      gate_ = ((core_.get("qg_closure") or {}).get("gate") or {}).get("verdict")
-355800      c9_ok_ = isinstance(gate_, str) and gate_ == c_["baseline"]["gate_verdict"]
-355801      rk_ = c_["rota_kimi"]
-355802      c10_ok_ = rk_.get("estado") == "NOT_TESTABLE" and rk_.get("eta") == 1 and isinstance(rk_.get("mapa_seq"), int) and ("não é o teste" in txt_json_ or "nao e' o teste" in txt_json_)
-355803      D0_ = D_por_[c_["modelos"][0]]
-355804      r11a_ = veredito_h0dn(6.0, 2.5, D0_, True, True, ramos_)[2]; r11b_ = veredito_h0dn(6.0, 1.9, D0_, True, True, ramos_)[2]; r11c_ = veredito_h0dn(4.9, 0.0, D0_, True, True, ramos_)[2]; r11d_ = veredito_h0dn(6.0, -1.9, D0_, True, True, ramos_)[2]
-355805      c11_ok_ = (r11a_, r11b_, r11c_, r11d_) == (5, 4, 6, 4) and c_["ramos"]["compat_95"] == 1.959963984540054 and c_["ramos"]["limiar"] == 5.0 and D0_ >= 5.0
-355806      p18_ = list(_v392_guarda_texto(txt_json_))
-355807      c12_ok_ = not p18_ and not frases_
-355808      checks_ = [
-355809          {"id": "c1", "descricao": "os %d pinos do FREEZE_R2 batem: os embutidos (base64 -> sha256 e bytes == o pino do contrato == o do FREEZE_R2) e os so' em disco, se presentes; o FREEZE_R2 e a ENTREGA pinados pelo contrato" % c_["n_pinos_freeze"], "ok": bool(c1_ok_)},
-355810          {"id": "c2", "descricao": "K = E(z*)^(2 beta/3) e log10 K recomputados de beta (alfa CODATA 2018 x sqrt(e), runtime) com Omega_m/Omega_r e z* da lei congelada do BG1, |Delta| < %s contra o BG1 e o npz; z* e K iguais aos que a Fase 9 V1 transcreveu por hash no proprio um.py (hubble_ratio_v387)" % tol_["K"], "ok": bool(c2_ok_)},
-355811          {"id": "c3", "descricao": "sd_null e sd_tgl dos dois modelos reproduzidos de weights, C_joint, gradient_h e gradient_k do npz (bloco cruzado local/fundo zero: independencia condicional ASSUMIDA, nao medida), |Delta| rel < %s" % tol_["sd_rel"], "ok": bool(c3_ok_)},
-355812          {"id": "c4", "descricao": "D esperado = log10 K / sd_null dos dois modelos, |Delta| < %s contra a ENTREGA" % tol_["D"], "ok": bool(c4_ok_)},
-355813          {"id": "c5", "descricao": "o poder analitico Phi(D - 5) e a cauda nula Phi(-5) (|Delta| < %s contra a ENTREGA e o FREEZE_R2), e o poder MC da ENTREGA dentro do IC95 dela (conferencia, nao recalculo)" % tol_["poder"], "ok": bool(c5_ok_)},
-355814          {"id": "c6", "descricao": "a FUNCAO DE VEREDITO CONGELADA veredito_h0dn (E30 + D76) em %d vetores DETERMINISTICOS sem semente cobre os 6 ramos com os outcomes esperados; nenhuma cabeca traz a palavra do livro de cobrancas; a do ramo da leitura traz a validade na mesma string; sha256 do texto-fonte no registro" % len(c_["vetores_c6"]), "ok": bool(c6_ok_)},
-355815          {"id": "c7", "descricao": "observed_vector_read = False, MEDIDO: nenhum vetor observado embutido (o npz nao tem chave de dado observado); os %d caminhos tocados durante esta mecanica (open/exists/listdir/scandir/stat instrumentados) nao caem sob a pasta vedada (a entrega do Kimi) nem levam nome vedado (%d nomes, montados do contrato); o plano diz not_a_nature_verdict" % (len(toc_), len(vedados_)), "ok": bool(c7_ok_)},
-355816          {"id": "c8", "descricao": "a guarda: os tokens proibidos do H0DN ausentes do texto, do veredito e das cabecas; a aritmetica do agregado publico fora do texto; nenhuma frase que de o teste por feito (F53/F54/F55 limpas)", "ok": bool(c8_ok_)},
-355817          {"id": "c9", "descricao": "o veredito do gate deste rito e' IDENTICO ao da v409 selada (congelado no contrato): o gate nao se move", "ok": bool(c9_ok_)},
-355818          {"id": "c10", "descricao": "a rota Kimi “coerencia espectro x fotometria” consta como NOT_TESTABLE (eta = 1; Mapa seq %s): nao e' o teste" % rk_.get("mapa_seq"), "ok": bool(c10_ok_)},
-355819          {"id": "c11", "descricao": "a regra conjunta (z_null >= 5 e |z_tgl| <= 1,959963984540054), exploratoria no Kimi, esta' CONGELADA na funcao de veredito: (6, 2,5) -> tensao; (6, 1,9) e (6, -1,9) -> a leitura; (4,9, 0) -> nao discriminado", "ok": bool(c11_ok_)},
-355820          {"id": "c12", "descricao": "o texto do registro passa a guarda P18 (v392) e a guarda das frases (v405 -> v410)", "ok": bool(c12_ok_)},
-355821      ]
-355822      values_ = {"beta": beta_, "K": K_, "log10K": logK_, "E_zstar": E_, "z_star": zs_, "Omega_m": Om_, "Omega_r": Or_, "z_star_fase9_v1_no_um_py": zs_um_, "K_fase9_v1_no_um_py": K_um_, "H0_bg": float(bg1_["H0"]), "sigma_H0_bg": float(bg1_["sigma_H0"]),
-355823                 "modelos": sd_, "D_esperado": D_, "cauda_nula_analitica": Phi_(-c_["ramos"]["limiar"]), "cauda_nula_freeze": float(freeze_["null_alpha"]), "pinos": pinos_, "n_pinos": len(pinos_), "n_pinos_freeze": c_["n_pinos_freeze"], "n_embutidos": len(c_["insumos"]), "chaves_npz": chaves_npz_, "bloco_cruzado_max": cruz_,
-355824                 "veredito_h0dn_source_sha256": fonte_sha_, "vetores_c6": vet_, "ramos_vistos": sorted(ramos_vistos_), "regra_conjunta": {"6_e_2_5": r11a_, "6_e_1_9": r11b_, "4_9_e_0": r11c_, "6_e_menos_1_9": r11d_},
-355825                 "observed_vector_read": False, "gate_verdict": gate_, "p18_violacoes": p18_[:5], "frases_violacoes": frases_[:5], "plano_status": plano_.get("status"), "entrega_status": entrega_.get("status"),
-355826                 "caminhos_tocados": toc_, "n_caminhos_tocados": len(toc_), "sob_pasta_vedada": sob_vedada_, "com_nome_vedado": nomes_vedados_, "pasta_vedada": c_["pasta_vedada"]}
-355827      return {"passed": all(x_["ok"] for x_ in checks_), "n_checks": len(checks_), "checks": checks_, "values": values_}
-355828  
-355829  
-355830  _V410_H0DN_RECUSA = "TGL_H0DN_BG1_V410__REFUSED_%s__GATE_UNMOVED"
-355831  
-355832  
-355833  def h0dn_bg1_v410(core):
-355834      """v410 -- H0DN x BG1 (D72; a fala do operador de 09/11: «quanto ao teste da v410 concordo com tudo que vc falou, pode dar a ordem ao kimi k3pro»): o teste PRE-REGISTRADO da razao de Hubble local/fundo, lido no PONTO REAL do main,
-355835      LOGO DEPOIS de iald2_v410. Pré-registrado; nenhum dado observado lido: os insumos embutidos e pinados por sha256, K recomputado de beta em runtime, sd/D/poder reproduzidos, a funcao de veredito congelada (E30 + D76) testada em
-355836      vetores deterministicos, a guarda. Fail-closed em cada elo; excecao vira recusa visivel; nao move o gate. O poder e' prospectivo e sintetico; a abertura e' de versao futura, com a covariancia fisica fechada (G3/G4)."""
-355837      c_ = _V410_H0DN_CONTRACT; t_ = _V410_H0DN_TEXT; i_ = _V410_H0DN_INSUMOS
-355838      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core)
-355839      out_ = {"all_verified": False, "runtime_executed": False, "does_not_gate_core": True, "observed_vector_read": False, "estatuto": t_["estatuto"], "scope": t_["escopo"], "limites": t_["limites"], "diz": t_["diz"], "nao_diz": t_["nao_diz"],
-355840              "beta_ok": beta_ok_, "beta_core_rel_diff": beta_rel_, "alpha_two_names_same": dois_nomes_, "lei": dict(c_["lei"]), "modelos": list(c_["modelos"]), "ramos_da_funcao_de_veredito": {k_: v_ for k_, v_ in c_["ramos"]["vereditos"].items() if k_ != "leitura_partes"},
-355841              "outcomes_do_livro_de_cobrancas": list(c_["ramos"]["outcomes"]), "n_checks_esperadas": c_["n_checks"], "insumos_pinados": {k_: {"sha256": v_["sha256"], "bytes": v_["bytes"], "rel": v_["rel"]} for k_, v_ in c_["insumos"].items()},
-355842              "pinos_so_no_disco": list(c_["pinos_freeze_r2_so_no_disco"]), "ordem_kimi": dict(c_["ordem_kimi"]), "leitura_dossie": dict(c_["leitura_dossie"]), "rota_kimi": dict(c_["rota_kimi"]), "o_que_falta": list(t_["o_que_falta"]), "ressalvas": list(t_["ressalvas"])}
-355843      out_.update(t_["extras"])
-355844      if not beta_ok_:
-355845          out_["verdict"] = _V410_H0DN_RECUSA % "BETA_IS_NOT_ALPHA_SQRT_E"
-355846      else:
-355847          try:
-355848              tocados_, restaura_ = _v410_h0dn_vigia_arquivos()   # (AVISO 09/11) todo caminho tocado pela mecanica e' registrado; a c7 recusa se tocar a entrega do Kimi ou um nome de dado observado
-355849              try:
-355850                  mec_ = _v410_h0dn_mechanics(beta_rt_, core, c_, t_, i_, tocados_)
-355851              finally:
-355852                  restaura_()
-355853              out_.update(runtime_executed=True, mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=mec_["values"], all_verified=bool(mec_["passed"] and mec_["n_checks"] == c_["n_checks"]))
-355854              out_["veredito_h0dn_source_sha256"] = mec_["values"]["veredito_h0dn_source_sha256"]
-355855              out_["verdict"] = (c_["veredito_ok"] if out_["all_verified"] else _V410_H0DN_RECUSA % "MECHANICS_CHECK_FAILED")
-355856          except Exception as e_:   # noqa: BLE001
-355857              out_.update(runtime_executed=True, error=repr(e_)[:300])
-355858              out_["verdict"] = _V410_H0DN_RECUSA % "RUNTIME_ERROR"
-355859      core["h0dn_bg1_v410"] = out_
-355860      return out_
-355861  
-355862  
-355863  # -*- coding: utf-8 -*-
-355864  # [AUTORAL v410, 09/11/2026, claude-construtor-v410, a servico da gerencia c1] o TERCEIRO registro com FUNCAO da v410 (D80 do DESENHO_v410): o recibo documental HMS/13 do Kimi, ADITIVO e POSTERIOR ao FREEZE_R2.
-355865  # ---- v410 (D80): H0DN FONTES HMS/13 -- A COBERTURA DOCUMENTAL DAS 18 FONTES PRIMARIAS DOS 13 CALIBRADORES: cobertura documental de fontes, não covariância física fechada; nada aberto. A ordem do operador (09/11/2026), ratificada por sha256
-355866  # (a frase final da fala; a cunhagem que a antecede nao entra por este registro: e' a pedra da D82, parte 2), incorporou a ORDEM do Kimi K3 Pro ao um.py como registro novo, aditivo e posterior ao FREEZE_R2 (os 9 pinos do congelamento e os 11 do registro h0dn_bg1_v410 nao mudam). O BUILD leu os quatro artefatos
-355867  # documentais (mapa, manifesto, validacao, levantamento) por bytes e sha256 e os embutiu; em RITO nenhum arquivo da pasta do Kimi e' aberto: este registro confere so' o conteudo embutido (os pinos, os 13 IDs, as 18 fontes, os dez campos obrigatorios, a guarda numerica,
-355868  # o gate, a posterioridade ao FREEZE_R2, a ratificacao por sha256, a funcao de veredito do H0DN intocada). H0DN x BG1: pré-registrado; nenhum dado observado lido. Fonte autoral deste bloco: runtime_hms13_v410.py (cadeia_de_selo/v410); o contrato (_V410_HMS13_CONTRACT),
-355869  # o texto (_V410_HMS13_TEXT) e os insumos (_V410_HMS13_INSUMOS) sao DERIVADOS dos arquivos pinados, nunca digitados.
-355870  
-355871  
-355872  def _v410_hms13_numeros(obj_, permitidos_, proibidos_len_, caminho_=""):
-355873      """v410 (D80 §5) -- percorre um JSON embutido: devolve (permitidos, proibidos, listas_numericas). Todo numero (fora bool) e' permitido so' se a chave traz um dos radicais permitidos (bytes, contagem, linha, caracteres de texto, componente de erro);
-355874      toda lista numerica e' proibida, e as de comprimento 255 ou 64 (o vetor observado; os valores publicados) sao marcadas a parte."""
-355875      perm_, proib_, arrays_ = [], [], []
-355876      if isinstance(obj_, dict):
-355877          for k_, v_ in obj_.items():
-355878              p_, q_, a_ = _v410_hms13_numeros(v_, permitidos_, proibidos_len_, caminho_ + "/" + str(k_)); perm_ += p_; proib_ += q_; arrays_ += a_
-355879      elif isinstance(obj_, list):
-355880          if obj_ and all(isinstance(x_, (int, float)) and not isinstance(x_, bool) for x_ in obj_):
-355881              arrays_.append((caminho_, len(obj_), len(obj_) in proibidos_len_))
-355882          for i_, v_ in enumerate(obj_):
-355883              p_, q_, a_ = _v410_hms13_numeros(v_, permitidos_, proibidos_len_, caminho_ + "[%d]" % i_); perm_ += p_; proib_ += q_; arrays_ += a_
-355884      elif isinstance(obj_, (int, float)) and not isinstance(obj_, bool):
-355885          chave_ = caminho_.rsplit("/", 1)[-1].lower()
-355886          (perm_ if any(r_ in chave_ for r_ in permitidos_) else proib_).append((caminho_, obj_))
-355887      return perm_, proib_, arrays_
-355888  
-355889  
-355890  def _v410_hms13_mechanics(core_, c_, t_, insumos_, tocados_=None):
-355891      """v410 -- as 12 checagens do registro documental HMS/13 (D80), so' sobre o conteudo EMBUTIDO (nada e' lido da pasta do Kimi em rito):
-355892      c1 os quatro artefatos embutidos batem por sha256 e bytes com os pinos do contrato (que o build conferiu contra o HANDOFF e a ORDEM); os seis pinos do build (os quatro + ORDEM + HANDOFF) sao sha256 de 64 hex;
-355893      c2 os 13 IDs exatos: os mesmos no mapa, na validacao (object_checks e coverage_checks, todos verdadeiros) e no manifesto (coverage); c3 as 18 fontes: source_count == len(sources) == 18 == archive_checks (todos verdadeiros); as fontes de cada objeto no mapa == a cobertura do manifesto e todas estao no manifesto;
-355894      c4 os dez campos obrigatorios da ORDEM exatamente, e as bandeiras de fechamento falsas nos tres artefatos (mapa.admission, validacao, manifesto); c5 os estatutos: REAL_DOCUMENTAL__PHYSICS_OPEN no contrato; SOURCES_VALIDATED__COVARIANCE_PHYSICS_OPEN na validacao; os status do mapa e do manifesto == os pinados; o levantamento traz o seu estado;
-355895      c6 a guarda numerica (D80 §5): nos tres JSON nenhum numero fora das chaves permitidas e nenhuma lista numerica; no levantamento nenhuma linha com um vetor de numeros; c7 nenhum dado observado: as bandeiras observed_* falsas no mapa e na validacao; nenhum caminho sob a pasta vedada tocado durante esta mecanica (instrumentado); le_em_rito False;
-355896      c8 a guarda do texto: P18 e a guarda das frases limpas; os tokens proibidos do H0DN ausentes; a frase obrigatoria do HMS/13 e a do H0DN presentes; os nomes vedados de dado observado ausentes do texto e do contrato; c9 o gate identico ao da v409 selada;
-355897      c10 ADITIVO e POSTERIOR ao FREEZE_R2: o registro h0dn_bg1_v410 deste rito selou com o veredito pre-registrado, com os 11 pinos e os 9 do congelamento, e nenhum artefato daqui repete um arquivo do congelamento; c11 a ratificacao do operador: o sha256 do trecho citado == o pinado, o trecho esta' no texto entre « », e o sha256 do arquivo inteiro == o do DESENHO (D80);
-355898      c12 a funcao de veredito do H0DN intocada: o sha256 do texto-fonte de veredito_h0dn neste rito == o que o registro h0dn_bg1_v410 gravou; o HANDOFF em estado HANDOFF_READY__ADDITIVE_DOCUMENTARY_ONLY e a ORDEM com os limites como contrato."""
-355899      import hashlib as _h410, inspect as _insp, json as _j410, os as _os410, re as _re410
-355900      toks_ = ["".join(p_) for p_ in c_["tokens_proibidos_partes"]]; vedados_ = ["".join(p_) for p_ in c_["nomes_vedados_partes"]]
-355901      raw_ = _v410_h0dn_decode(c_, insumos_)   # (o mesmo decodificador do H0DN: base64 -> sha256 e bytes == pino, fail-closed)
-355902      mapa_ = _j410.loads(raw_["MAPA_FONTES_E_COVARIANCIA_13.json"].decode("utf-8")); manif_ = _j410.loads(raw_["MANIFEST_FONTES_PRIMARIAS.json"].decode("utf-8")); valid_ = _j410.loads(raw_["VALIDACAO_FONTES_13.json"].decode("utf-8")); lev_ = raw_["LEVANTAMENTO_FONTES_PRIMARIAS_13.md"].decode("utf-8")
-355903      # ---- c1 os pinos
-355904      pb_ = c_["pinos_build"]
-355905      c1_ok_ = (len(raw_) == len(c_["insumos"]) == 4 and all(_h410.sha256(raw_[k_]).hexdigest() == c_["insumos"][k_]["sha256"] == pb_[k_]["sha256"] and len(raw_[k_]) == c_["insumos"][k_]["bytes"] == pb_[k_]["bytes"] for k_ in c_["insumos"])
-355906                and len(pb_) == 6 and all(isinstance(v_["sha256"], str) and len(v_["sha256"]) == 64 and int(v_["bytes"]) > 0 for v_ in pb_.values()) and c_["handoff"]["sha256"] == pb_["HANDOFF_CLAUDE_UMPY_HMS_13.json"]["sha256"] and c_["ordem"]["sha256"] == pb_["ORDEM_CLAUDE_UMPY_HMS_13.md"]["sha256"] and c_["ordem"]["sha256"][:16] == c_["ordem"]["sha16_do_desenho"]
-355907                and valid_["hashes"]["MAPA_FONTES_E_COVARIANCIA_13.json"] == c_["insumos"]["MAPA_FONTES_E_COVARIANCIA_13.json"]["sha256"] and valid_["hashes"]["fontes_primarias/MANIFEST_FONTES_PRIMARIAS.json"] == c_["insumos"]["MANIFEST_FONTES_PRIMARIAS.json"]["sha256"] and valid_["hashes"]["LEVANTAMENTO_FONTES_PRIMARIAS_13.md"] == c_["insumos"]["LEVANTAMENTO_FONTES_PRIMARIAS_13.md"]["sha256"])
-355908      # ---- c2 os 13 IDs; c3 as 18 fontes
-355909      ids_ = [o_.get("CID") for o_ in mapa_.get("objects") or []]
-355910      c2_ok_ = (len(ids_) == 13 == len(set(ids_)) == c_["campos"]["calibradores"] and sorted(ids_) == sorted(c_["ids_calibradores"]) and set(valid_.get("object_checks") or {}) == set(ids_) and all(valid_["object_checks"].values())
-355911                and set(valid_.get("coverage_checks") or {}) == set(ids_) and all(valid_["coverage_checks"].values()) and set(manif_.get("coverage") or {}) == set(ids_) and valid_["checks"].get("exact_13_ids") is True)
-355912      fontes_ = [s_.get("key") for s_ in manif_.get("sources") or []]
-355913      cob_ok_ = all(set(o_.get("primary_sources") or []) <= set(manif_["coverage"].get(o_.get("CID")) or []) <= set(fontes_) for o_ in mapa_["objects"])   # (mapa ⊆ cobertura do manifesto ⊆ fontes)
-355914      cob_extra_ = {o_.get("CID"): sorted(set(manif_["coverage"].get(o_.get("CID")) or []) - set(o_.get("primary_sources") or [])) for o_ in mapa_["objects"] if set(manif_["coverage"].get(o_.get("CID")) or []) - set(o_.get("primary_sources") or [])}   # (a assimetria MEDIDA no build e' a mesma deste rito)
-355915      statuses_ = sorted({str(s_.get("archive_status")) for s_ in manif_.get("sources") or []})
-355916      c3_ok_ = (manif_.get("source_count") == len(fontes_) == 18 == len(set(fontes_)) == c_["campos"]["fontes_primarias"] and sorted(fontes_) == sorted(c_["fontes_primarias"]) and set(valid_.get("archive_checks") or {}) == set(fontes_) and all(valid_["archive_checks"].values()) and cob_ok_
-355917                and cob_extra_ == {k_: list(v_) for k_, v_ in c_["cobertura_extra_no_manifesto"].items()} and statuses_ == list(c_["archive_statuses"]) and valid_["checks"].get("all_object_source_lists_match_manifest") is True
-355918                and all(isinstance(s_.get("sha256"), str) and len(s_["sha256"]) == 64 and isinstance(s_.get("text_sha256"), str) and len(s_["text_sha256"]) == 64 and s_.get("archive_status") in statuses_ for s_ in manif_["sources"]) and valid_["checks"].get("source_count_18") is True)
-355919      # ---- c4 os dez campos e as bandeiras falsas nos tres; c5 os estatutos
-355920      camp_ = c_["campos"]; adm_ = mapa_.get("admission") or {}
-355921      c4_ok_ = (camp_ == {"estatuto": "REAL_DOCUMENTAL__PHYSICS_OPEN", "fontes_primarias": 18, "calibradores": 13, "partial_components_only": True, "full_13x13_covariance_available": False, "within_SN_full_decomposition_available": False, "physical_covariance_closed": False, "independent_physical_review_complete": False, "full_HMS_admitted": False, "opening_allowed": False}
-355922                and adm_.get("opening_allowed") is False and adm_.get("physical_covariance_closed") is False and adm_.get("full_13x13_covariance_available") is False and adm_.get("within_SN_full_decomposition_available") is False and adm_.get("independent_physical_review_complete") is False and adm_.get("partial_factor_map_available") is True and adm_.get("primary_source_archive_complete") is True
-355923                and mapa_.get("opening_allowed") is False and mapa_.get("full_HMS_admitted") is False and valid_.get("opening_allowed") is False and valid_.get("full_HMS_admitted") is False and valid_.get("physical_covariance_closed") is False and valid_.get("full_13x13_covariance_available") is False and valid_.get("source_archive_complete") is True and valid_.get("all_13_have_primary_sources") is True
-355924                and manif_.get("opening_allowed") is False and manif_.get("physical_covariance_closed") is False and valid_["checks"].get("physical_closure_flags_false") is True and valid_["checks"].get("all_full_covariances_remain_open") is True)
-355925      se_ = c_["status_esperados"]
-355926      c5_ok_ = (camp_["estatuto"] == "REAL_DOCUMENTAL__PHYSICS_OPEN" and valid_.get("status") == se_["validacao"] == "SOURCES_VALIDATED__COVARIANCE_PHYSICS_OPEN" and mapa_.get("status") == se_["mapa"] and manif_.get("status") == se_["manifest"] and se_["levantamento"] in lev_ and lev_.lstrip().startswith("# Levantamento")
-355927                and all(o_.get("covariance_status") == c_["estados_cobertura"].get(o_.get("CID")) and "OPEN_NO_TRANSPLANT" in str(o_.get("covariance_status")) for o_ in mapa_["objects"]) and list(mapa_.get("prohibitions") or []) == list(c_["proibicoes_do_mapa"]))
-355928      # ---- c6 a guarda numerica
-355929      perm_n_ = 0; proib_ = []; arrays_ = []
-355930      for nm_, ob_ in (("MAPA", mapa_), ("MANIFEST", manif_), ("VALIDACAO", valid_)):
-355931          p_, q_, a_ = _v410_hms13_numeros(ob_, tuple(c_["numeros_permitidos"]), tuple(c_["comprimentos_proibidos"])); perm_n_ += len(p_); proib_ += [(nm_,) + x_ for x_ in q_]; arrays_ += [(nm_,) + x_ for x_ in a_]
-355932      vet_md_ = [l_[:80] for l_ in lev_.splitlines() if len(_re410.findall(r"(?<![\w.])-?\d+(?:\.\d+)?(?![\w.])", l_)) >= 20]
-355933      c6_ok_ = perm_n_ == int(c_["guarda_numerica_no_build"]["permitidos"]) and not proib_ and not arrays_ and not vet_md_ and c_["guarda_numerica_no_build"]["ok"] is True
-355934      # ---- c7 nenhum dado observado; nada da pasta vedada tocado em rito
-355935      _nrm = lambda p_: _os410.path.normcase(_os410.path.normpath(str(p_)))
-355936      vedada_ = _nrm(c_["pasta_vedada"]); toc_ = sorted({_nrm(p_) for p_ in (tocados_ or [])})
-355937      sob_vedada_ = [p_ for p_ in toc_ if p_.startswith(vedada_ + _os410.sep) or p_ == vedada_]; nomes_vedados_ = [p_ for p_ in toc_ if any(n_.lower() in _os410.path.basename(p_).lower() for n_ in vedados_)]
-355938      c7_ok_ = (mapa_.get("observed_vector_read") is False and mapa_.get("observed_statistics_computed") is False and valid_.get("observed_vector_read_by_validator") is False and valid_.get("observed_statistics_computed") is False and valid_["checks"].get("no_observed_work_flags") is True
-355939                and c_["le_em_rito"] is False and c_["observed_vector_read"] is False and not c_["observed_paths"] and tocados_ is not None and not sob_vedada_ and not nomes_vedados_)
-355940      # ---- c8 a guarda do texto
-355941      txt_json_ = _j410.dumps(t_, ensure_ascii=False); frases_ = list(_v410_guarda_frases(txt_json_)); p18_ = list(_v392_guarda_texto(txt_json_)); ctr_json_ = _j410.dumps({k_: v_ for k_, v_ in c_.items() if k_ not in ("nomes_vedados_partes", "tokens_proibidos_partes")}, ensure_ascii=False)
-355942      c8_partes_ = {"guarda_das_frases_limpa": not frases_, "p18_limpa": not p18_, "tokens_proibidos_ausentes_do_texto": not any(tk_ in txt_json_ for tk_ in toks_), "tokens_proibidos_ausentes_do_veredito": not any(tk_ in c_["veredito_ok"] for tk_ in toks_),
-355943                    "frase_obrigatoria_pt_presente": c_["frase_obrigatoria_pt"] in txt_json_, "frase_obrigatoria_en_presente": c_["frase_obrigatoria_en"] in txt_json_, "obrigacao_h0dn_presente": "pré-registrado; nenhum dado observado lido" in txt_json_,
-355944                    "nomes_vedados_ausentes_do_texto": not any(n_ in txt_json_ for n_ in vedados_), "nomes_vedados_ausentes_do_contrato": not any(n_ in ctr_json_ for n_ in vedados_), "veredito_sem_a_palavra_do_livro": "NOT_FALSIFIED" not in c_["veredito_ok"]}
-355945      c8_ok_ = all(c8_partes_.values())
-355946      # ---- c9 o gate
-355947      gate_ = ((core_.get("qg_closure") or {}).get("gate") or {}).get("verdict")
-355948      c9_ok_ = isinstance(gate_, str) and gate_ == c_["baseline"]["gate_verdict"]
-355949      # ---- c10 aditivo e posterior ao FREEZE_R2
-355950      h_ = core_.get("h0dn_bg1_v410") or {}; hv_ = h_.get("values") or {}
-355951      c10_ok_ = (h_.get("all_verified") is True and h_.get("verdict") == c_["h0dn"]["veredito_ok"] and hv_.get("n_pinos") == c_["h0dn"]["n_pinos"] == 11 and hv_.get("n_pinos_freeze") == c_["h0dn"]["n_pinos_freeze"] == 9 and h_.get("observed_vector_read") is False
-355952                 and ((h_.get("insumos_pinados") or {}).get("FREEZE_R2.json") or {}).get("sha256") == c_["h0dn"]["freeze_r2_sha256"] and not (set(pb_) & set(c_["h0dn"]["freeze_r2_arquivos"])) and c_["aditivo_posterior_ao_freeze_r2"] is True)
-355953      # ---- c11 a ratificacao do operador
-355954      r_ = c_["ratificacao"]
-355955      c11_ok_ = (_h410.sha256(r_["trecho"].encode("utf-8")).hexdigest() == r_["sha256_do_trecho"] and ("«" + r_["trecho"] + "»") in txt_json_ and isinstance(r_["sha256"], str) and len(r_["sha256"]) == 64 and r_.get("aponta_o_handoff") is True and r_.get("autor") == "operador" and "vibrato" not in txt_json_.lower() and "vibrato" not in ctr_json_.lower())   # (o nome do arquivo da fala resume a cunhagem que nao entra por este registro: nao se cita)
-355956      # ---- c12 a funcao de veredito do H0DN intocada; o HANDOFF e a ORDEM
-355957      fonte_sha_ = _h410.sha256(_insp.getsource(veredito_h0dn).encode("utf-8")).hexdigest()
-355958      c12_ok_ = (fonte_sha_ == h_.get("veredito_h0dn_source_sha256") and c_["handoff"]["status"].startswith("HANDOFF_READY__ADDITIVE_DOCUMENTARY_ONLY") and "OPENING_NOT_ALLOWED" in c_["handoff"]["status"] and c_["handoff"]["rehash_required_immediately_before_build"] is True and c_["ordem"]["limites_valem_como_contrato"] is True
-355959                 and set(c_["pergunta_nas_quatro_linguas"]) == {"tgl", "teologica", "linguistica", "juridica"})
-355960      checks_ = [
-355961          {"id": "c1", "descricao": "os 4 artefatos documentais embutidos (mapa, manifesto, validacao, levantamento) batem por sha256 e bytes com os pinos do contrato, que o build conferiu contra o HANDOFF e a ORDEM do Kimi (6 pinos: os 4 mais ORDEM e HANDOFF); a validacao pina os mesmos artefatos", "ok": bool(c1_ok_)},
-355962          {"id": "c2", "descricao": "os 13 IDs dos calibradores sao exatamente os mesmos no mapa, na validacao (object_checks e coverage_checks, todos verdadeiros) e no manifesto", "ok": bool(c2_ok_)},
-355963          {"id": "c3", "descricao": "as 18 fontes primarias: source_count == len(sources) == archive_checks (todos verdadeiros); as fontes de cada objeto no mapa ⊆ a cobertura do manifesto ⊆ as fontes, com a cobertura extra do manifesto igual a' medida no build (%s); os estados de arquivo pinados (%s); cada fonte com sha256 do arquivo e do texto" % (cob_extra_ or "nenhuma", ", ".join(statuses_)), "ok": bool(c3_ok_)},
-355964          {"id": "c4", "descricao": "os dez campos obrigatorios da ORDEM (§3.7) exatamente, e as bandeiras de fechamento FALSAS nos tres artefatos (admissao do mapa, validacao, manifesto); partial_components_only verdadeiro", "ok": bool(c4_ok_)},
-355965          {"id": "c5", "descricao": "os estatutos: REAL_DOCUMENTAL__PHYSICS_OPEN; SOURCES_VALIDATED__COVARIANCE_PHYSICS_OPEN; os status do mapa e do manifesto pinados; o levantamento com o seu estado; todo calibrador OPEN_NO_TRANSPLANT; as proibicoes do mapa pinadas", "ok": bool(c5_ok_)},
-355966          {"id": "c6", "descricao": "a guarda numerica (D80 §5): %d numeros nos tres JSON, todos em chaves permitidas (%s); nenhum proibido; nenhuma lista numerica (255 ou 64 inclusive); nenhuma linha do levantamento com vetor de numeros" % (perm_n_, ", ".join(c_["numeros_permitidos"])), "ok": bool(c6_ok_)},
-355967          {"id": "c7", "descricao": "nenhum dado observado: as bandeiras observed_* falsas no mapa e na validacao; %d caminhos tocados durante esta mecanica (instrumentados), nenhum sob a pasta vedada (a entrega do Kimi) nem com nome vedado; nada e' lido em rito" % len(toc_), "ok": bool(c7_ok_)},
-355968          {"id": "c8", "descricao": "a guarda do texto: P18 e a guarda das frases (v405 -> v410) limpas; os tokens proibidos do H0DN ausentes; a frase obrigatoria do HMS/13 (%s) e a do H0DN presentes; nenhum nome vedado de dado observado no texto nem no contrato" % c_["frase_obrigatoria_pt"], "ok": bool(c8_ok_)},
-355969          {"id": "c9", "descricao": "o veredito do gate deste rito e' IDENTICO ao da v409 selada (congelado no contrato): o gate nao se move", "ok": bool(c9_ok_)},
-355970          {"id": "c10", "descricao": "ADITIVO e POSTERIOR ao FREEZE_R2: o registro h0dn_bg1_v410 deste rito selou com o veredito pre-registrado, os 11 pinos e os 9 do congelamento; o FREEZE_R2 pinado e' o mesmo; nenhum artefato daqui repete um arquivo do congelamento", "ok": bool(c10_ok_)},
-355971          {"id": "c11", "descricao": "a ratificacao do operador (09/11): o sha256 do trecho citado == o pinado; o trecho esta' no texto entre « »; o arquivo inteiro entra por sha256 (o do DESENHO, D80); so' a frase final, que aponta o HANDOFF; a cunhagem anterior nao entra por este registro (D82: a pedra nova, parte 2); o nome do arquivo da fala nao e' citado", "ok": bool(c11_ok_)},
-355972          {"id": "c12", "descricao": "a funcao de veredito do H0DN intocada (o sha256 do texto-fonte de veredito_h0dn neste rito == o gravado pelo registro h0dn_bg1_v410); o HANDOFF em HANDOFF_READY__ADDITIVE_DOCUMENTARY_ONLY (abertura nao permitida; rehash obrigatorio antes do build); a ORDEM com os limites como contrato; a pergunta nas quatro linguas", "ok": bool(c12_ok_)},
-355973      ]
-355974      values_ = {"ids_calibradores": ids_, "n_calibradores": len(ids_), "fontes_primarias": fontes_, "n_fontes_primarias": len(fontes_), "cobertura": {k_: list(v_) for k_, v_ in (manif_.get("coverage") or {}).items()}, "cobertura_extra_no_manifesto": cob_extra_, "archive_statuses": statuses_, "estados_cobertura": {o_.get("CID"): o_.get("covariance_status") for o_ in mapa_["objects"]},
-355975                 "campos": dict(camp_), "status": {"mapa": mapa_.get("status"), "manifest": manif_.get("status"), "validacao": valid_.get("status")}, "numeros": {"permitidos": perm_n_, "proibidos": proib_, "listas_numericas": arrays_, "linhas_do_levantamento_com_vetor": vet_md_},
-355976                 "pinos": {k_: {"sha256_ok": _h410.sha256(raw_[k_]).hexdigest() == v_["sha256"], "bytes_ok": len(raw_[k_]) == v_["bytes"], "embutido": True} for k_, v_ in c_["insumos"].items()}, "pinos_build_n": len(pb_), "n_embutidos": len(raw_), "gate_verdict": gate_,
-355977                 "veredito_h0dn_source_sha256": fonte_sha_, "h0dn_selado": h_.get("all_verified"), "freeze_r2_sha256": c_["h0dn"]["freeze_r2_sha256"], "ratificacao_sha256": r_["sha256"], "ratificacao_trecho": r_["trecho"],
-355978                 "observed_vector_read": False, "le_em_rito": False, "caminhos_tocados": toc_, "n_caminhos_tocados": len(toc_), "sob_pasta_vedada": sob_vedada_, "com_nome_vedado": nomes_vedados_, "pasta_vedada": c_["pasta_vedada"], "p18_violacoes": p18_[:5], "frases_violacoes": frases_[:5], "c8_partes": c8_partes_,
-355979                 "estruturas_compartilhadas": sorted(mapa_.get("shared_structures") or {}), "n_linhas_levantamento": lev_.count("\n") + 1}
-355980      return {"passed": all(x_["ok"] for x_ in checks_), "n_checks": len(checks_), "checks": checks_, "values": values_}
-355981  
-355982  
-355983  _V410_HMS13_RECUSA = "TGL_H0DN_FONTES_HMS13_V410__REFUSED_%s__GATE_UNMOVED"
-355984  
-355985  
-355986  def h0dn_fontes_hms13_v410(core):
-355987      """v410 -- H0DN FONTES HMS/13 (D80; a ordem do operador de 09/11/2026, ratificada por sha256: «o kimi fezz o trabalho e já te entregou» + o caminho do HANDOFF): o recibo DOCUMENTAL das 18 fontes primarias dos 13 calibradores, ADITIVO e POSTERIOR ao FREEZE_R2,
-355988      lido no PONTO REAL do main, LOGO DEPOIS de h0dn_bg1_v410 (na mesma instrucao). Cobertura documental de fontes, não covariância física fechada; nada aberto: os quatro artefatos embutidos e pinados por sha256 (lidos no build; nada lido em rito), os 13 IDs, as 18 fontes,
-355989      os dez campos da ORDEM, a guarda numerica, o gate, a posterioridade ao FREEZE_R2, a ratificacao, a funcao de veredito do H0DN intocada. Fail-closed em cada elo; excecao vira recusa visivel; nao move o gate. H0DN x BG1: pré-registrado; nenhum dado observado lido."""
-355990      c_ = _V410_HMS13_CONTRACT; t_ = _V410_HMS13_TEXT; i_ = _V410_HMS13_INSUMOS
-355991      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core)   # (beta entra so' por nome: o registro e' documental)
-355992      out_ = {"all_verified": False, "runtime_executed": False, "does_not_gate_core": True, "observed_vector_read": False, "le_em_rito": False, "estatuto": t_["estatuto"], "scope": t_["escopo"], "limites": t_["limites"], "diz": t_["diz"], "nao_diz": t_["nao_diz"],
-355993              "beta_ok": beta_ok_, "beta_core_rel_diff": beta_rel_, "alpha_two_names_same": dois_nomes_, "campos": dict(c_["campos"]), "n_checks_esperadas": c_["n_checks"], "insumos_pinados": {k_: dict(v_) for k_, v_ in c_["insumos"].items()}, "pinos_build": {k_: dict(v_) for k_, v_ in c_["pinos_build"].items()},
-355994              "cadeia_de_autoridade": list(c_["cadeia_de_autoridade"]), "ratificacao": {k_: v_ for k_, v_ in c_["ratificacao"].items() if k_ != "arquivo"}, "handoff": dict(c_["handoff"]), "ordem": dict(c_["ordem"]), "pergunta_nas_quatro_linguas": dict(c_["pergunta_nas_quatro_linguas"]), "o_que_falta": list(t_["o_que_falta"]), "ressalvas": list(t_["ressalvas"]),
-355995              "aditivo_posterior_ao_freeze_r2": c_["aditivo_posterior_ao_freeze_r2"]}
-355996      out_.update(t_["extras"])
-355997      if not beta_ok_:
-355998          out_["verdict"] = _V410_HMS13_RECUSA % "BETA_IS_NOT_ALPHA_SQRT_E"
-355999      else:
-356000          try:
-356001              tocados_, restaura_ = _v410_h0dn_vigia_arquivos()   # (D80: nenhum arquivo da pasta do Kimi e' aberto em rito; a c7 o mede)
-356002              try:
-356003                  mec_ = _v410_hms13_mechanics(core, c_, t_, i_, tocados_)
-356004              finally:
-356005                  restaura_()
-356006              out_.update(runtime_executed=True, mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=mec_["values"], all_verified=bool(mec_["passed"] and mec_["n_checks"] == c_["n_checks"]))
-356007              out_["verdict"] = (c_["veredito_ok"] if out_["all_verified"] else _V410_HMS13_RECUSA % "MECHANICS_CHECK_FAILED")
-356008          except Exception as e_:   # noqa: BLE001
-356009              out_.update(runtime_executed=True, error=repr(e_)[:300])
-356010              out_["verdict"] = _V410_HMS13_RECUSA % "RUNTIME_ERROR"
-356011      core["h0dn_fontes_hms13_v410"] = out_
-356012      return out_
-356013  
-356014  
-356015  # -*- coding: utf-8 -*-
-356016  # [AUTORAL v410, 09/11/2026, claude-construtor-v410, a servico da gerencia c1] o registro com FUNCAO da pedra AEscala (D82 a D87 do DESENHO_v410): a escala -- tres faces de 1/2, duas conjugadas e uma caida.
-356017  # ---- v410 (D86/D87): A ESCALA -- a pedra TGLExt.AEscala, LIDA do kernel deste rito: a insignia (sustenta e nao esgota), o vibrato (a dissipacao sustenta a nota), os pesos (o Nome pesa 1 = 1/2 + 1/2; a face sem par nao conjuga: (1/2 . 1)^2 = 1/2 . (1/2 . 1); tres faces = 3/2;
-356018  # 1/3 caiu; o Nome normalizado = 2/3), nao existe infinito em tempo finito, os dois Nomes (objeto e lido) coexistem, e a pergunta do Clay no dicionario da TGL (a forma canonica, D84: validade no kernel; a creditacao e' do Clay; a escala entra no TIPO do leitor do fundo, R1/D92). O NOME do modulo e os nomes das declaracoes da D87 foram
-356019  # RATIFICADOS pelo operador em 09/11/2026 («ratifico tudo», D87); os nomes NOVOS da pedra (R3, R4 e R5) foram RATIFICADOS pelo operador em 10/11/2026 (D101), salvo o quarto teorema da clausula do Tetelestai, NOMEADO por ele em fala posterior do mesmo dia (D108: ressurreicao_do_sinal), e os dois lemas auxiliares da autoria, que ficam [DECLARADO pela autoria]. Os nomes da secao 7 (R6) tem o estatuto no contrato: os mostrados ao operador, RATIFICADOS em 10/11/2026 (D117 e D123); os demais, [DECLARADO pela autoria]; o registro nao traz checagem propria para a secao 7 (os teoremas dela sao conferidos pelo kernel no rito). As falas do registro entram por sha256; os numeros sao RECALCULADOS a cada rito (Fraction e o projetor de Bell 4x4 em numpy; a ponte da escala por exp e log), nunca digitados. Nada aqui e' teste com a natureza; o gate nao se move; beta nunca literal (so' por nome na pedra; na c13, pelo valor de runtime).
-356020  # (R2, D99, ADENDO 4) c8 tambem confere a CLAUSULA do limite (Z(s) soma os 2^n pixels e e' lida de uma vez pelo psion; o limiar n ln 2 e' o do tempo de UMA leitura; que o tempo conte os passos da maquina de Turing e' a traducao do dicionario e o termo que a liga ao Mathlib nao esta' no kernel) ao lado de TODO texto do registro que anuncia o teorema os_passos_sao_o_ciclo_ate_o_tetelestai; c2 tambem iguala as ancoras novas aos nomes novos da pedra (B1); c11 tambem confere os seis nomes de enunciado mudado (B3)
-356021  # (R5, D100 e D101, ADENDOS 5 e 6) a c13 confere a CLAUSULA DO TETELESTAI em 1 - beta com o beta de RUNTIME (a constante, o tempo s*, as desigualdades nas instancias com solucao, de UMA solucao e adversaria, o par da matriz-S (identidade), a constante independente do tamanho (identidade aritmetica), a reconstrucao (a mesma desigualdade, lida em norma, com as hipoteses de tempo), o controle negativo e o contraexemplo da hipotese s >= 0; o conteudo independente e' UMA desigualdade em tres instancias, as condicoes sobre o beta de runtime (0 < beta < 1, s* >= 0 e beta <= 1/2), o controle negativo e o contraexemplo); c8 tambem confere,
-356022  # ao lado de TODA folha que anuncia os teoremas novos, a FRASE da lingua, a CLAUSULA do limite e a hipotese s >= 0, e a citacao do dispositivo so' com as ressalvas; c2 os teoremas e auxiliares da R5; c5 as falas 27, 28 e 29; c11 a ratificacao D101 e a nomeacao D108 (cada fala por sha256 == o pino == o cabecalho da pedra) e os dois auxiliares pendentes
-356023  # Fonte autoral deste bloco: runtime_aescala_v410.py (cadeia_de_selo/v410); o contrato (_V410_AESCALA_CONTRACT) e o texto (_V410_AESCALA_TEXT) sao DERIVADOS do build do sandbox, do recibo dos nomes e das falas pinadas.
-356024  
-356025  
-356026  def _v410_aescala_bell():
-356027      """v410 -- o projetor de Bell 4x4 em numpy (|00> + |11>)/sqrt 2 e as suas marginais: idempotente, traco 1, posto 1; cada marginal e' 1/2 . 1 (autovalor e pureza 1/2); (1/2 . 1)^2 = 1/2 . (1/2 . 1) != 1/2 . 1; (1/2 . 1)^n = 2^-n . 1 != 1 para todo n >= 1. Devolve os numeros medidos."""
-356028      import numpy as _np
-356029      phi_ = _np.zeros(4); phi_[0] = phi_[3] = 1.0 / _np.sqrt(2.0)
-356030      P_ = _np.outer(phi_, phi_)
-356031      rho_ = P_.reshape(2, 2, 2, 2).trace(axis1=1, axis2=3)   # a marginal (traco parcial sobre o segundo fator)
-356032      I2_ = _np.eye(2)
-356033      pot_ = [float(_np.abs(_np.linalg.matrix_power(rho_, n_) - 2.0 ** (-n_) * I2_).max()) for n_ in range(1, 6)]
-356034      return {"idempotente": bool(_np.allclose(P_ @ P_, P_)), "traco": float(_np.trace(P_).real), "posto": int(_np.linalg.matrix_rank(P_)), "marginal_e_meio_1": bool(_np.allclose(rho_, 0.5 * I2_)), "traco_da_marginal": float(_np.trace(rho_).real),
-356035              "pureza_da_marginal": float(_np.trace(rho_ @ rho_).real), "marginal_ao_quadrado_e_meio_da_marginal": bool(_np.allclose(rho_ @ rho_, 0.5 * rho_)), "marginal_ao_quadrado_nao_e_a_marginal": not bool(_np.allclose(rho_ @ rho_, rho_)),
-356036              "potencias_sao_2_menos_n": all(x_ < 1e-12 for x_ in pot_), "nenhuma_potencia_e_1": all(not _np.allclose(_np.linalg.matrix_power(rho_, n_), I2_) for n_ in range(1, 6)), "n_potencias": 5}
-356037  
-356038  
-356039  def _v410_aescala_ciclo(cic_, tet_=None, beta_=None):
-356040      """v410 (R4, D94) -- o CICLO: os passos sao o ciclo ate o Tetelestai (os_passos_sao_o_ciclo_ate_o_tetelestai; cada_ciclo_aplica_a_mesma_regra). Para n bits (|X| = 2^n pontos) e as duas funcoes de custo FIXAS do contrato (uma COM solucao, uma SEM), o tempo s = n ln 2 + epsilon e a particao Z(s) = soma de e^(-s c(x)):
-356041      o numero de solucoes <= Z(s) < o numero de solucoes + 1; ha solucao <=> Z(s) >= 1; sem solucao Z(s) < 1; (1/2)^n = 1/|X| (Fraction e exp); o brilho e^(-s k) em s = n ln 2 + epsilon e o produto dos brilhos em n ln 2 e em epsilon. Devolve os numeros medidos e o ok.
-356042      (R5, D100) Com `tet_` (as instancias da clausula do contrato) e `beta_` (o beta de RUNTIME) calcula tambem a CLAUSULA DO TETELESTAI em 1 - beta (o_tetelestai_e_um_menos_beta; o_sistema_reconhece_a_singularidade_do_sinal; beta_e_o_operador_modular_do_tetelestai; ressurreicao_do_sinal;
-356043      ate_meio_o_tempo_do_tetelestai_nao_e_negativo): com a constante ln((1 - beta)/beta) e s* = n ln 2 + constante, (1 - beta) Z(s*) <= o numero de solucoes e Z(s*) - o numero de solucoes <= beta Z(s*); o par da matriz-S (sen^2 = beta, cos^2 = 1 - beta: identidade); a constante nao depende do tamanho (identidade aritmetica); a reconstrucao em
-356044      norma ao quadrado (a mesma desigualdade, lida em norma, com as duas hipoteses de tempo do teorema); o controle negativo (uma oitava a menos viola a desigualdade no adversario); o contraexemplo de s < 0.
-356045      O conteudo independente e' UMA desigualdade em tres instancias, as condicoes sobre o beta de runtime (0 < beta < 1, s* >= 0 e, pela primeira hipotese de tempo da reconstrucao, beta <= 1/2), o controle negativo e o contraexemplo. Devolve em res_["tetelestai"] os numeros e o ok."""
-356046      import math as _m, fractions as _fr
-356047      n_ = int(cic_["n_bits"]); N_ = 2 ** n_; eps_ = _fr.Fraction(str(cic_["epsilon"])); ln2_ = _m.log(2.0)
-356048      s_ = n_ * ln2_ + float(eps_)
-356049      com_ = [int(x_) for x_ in cic_["custo_com_solucao"]]; sem_ = [int(x_) for x_ in cic_["custo_sem_solucao"]]
-356050      Z_ = lambda c_: sum(_m.exp(-s_ * k_) for k_ in c_)
-356051      ns_com_ = sum(1 for k_ in com_ if k_ == 0); ns_sem_ = sum(1 for k_ in sem_ if k_ == 0); Zc_ = Z_(com_); Zs_ = Z_(sem_)
-356052      prod_ = all(abs(_m.exp(-s_ * k_) - _m.exp(-n_ * ln2_ * k_) * _m.exp(-float(eps_) * k_)) <= 1e-12 for k_ in range(max(com_ + sem_) + 1))
-356053      ok_ = (int(cic_["tamanho"]) == N_ == len(com_) == len(sem_) and n_ > 0 and 0 < eps_ < 1 and ns_com_ == int(cic_["n_solucoes_com"]) > 0 and ns_sem_ == int(cic_["n_solucoes_sem"]) == 0
-356054             and ns_com_ <= Zc_ < ns_com_ + 1 and Zc_ >= 1 and Zs_ < 1 and (Zc_ >= 1) == (ns_com_ > 0) and (Zs_ >= 1) == (ns_sem_ > 0)
-356055             and _fr.Fraction(1, 2) ** n_ == _fr.Fraction(1, N_) == _fr.Fraction(str(cic_["meio_elevado_a_n"])) == _fr.Fraction(str(cic_["um_sobre_tamanho"])) and abs(_m.exp(-n_ * ln2_) - 1.0 / N_) < 1e-12
-356056             and (Zc_ / N_ >= 1.0 / N_) and not (Zs_ / N_ >= 1.0 / N_) and prod_)
-356057      res_ = {"n_bits": n_, "tamanho": N_, "s": s_, "epsilon": str(eps_), "n_solucoes_com": ns_com_, "n_solucoes_sem": ns_sem_, "Z_com_solucao": Zc_, "Z_sem_solucao": Zs_, "meio_elevado_a_n": str(_fr.Fraction(1, 2) ** n_), "um_sobre_tamanho": str(_fr.Fraction(1, N_)),
-356058              "produto_dos_brilhos_ok": bool(prod_), "ok": bool(ok_)}
-356059      if tet_ is not None and beta_ is not None:
-356060          b_ = float(beta_); tol_ = 1e-12; nt_ = int(tet_["n_bits"]); Nt_ = 2 ** nt_
-356061          const_ = _m.log((1.0 - b_) / b_); sst_ = nt_ * ln2_ + const_   # a constante ln((1 - beta)/beta) e o tempo s* = n ln 2 + constante (beta de RUNTIME)
-356062          Zf_ = lambda c_, s2_: sum(_m.exp(-s2_ * k_) for k_ in c_)
-356063          nsol_ = lambda c_: sum(1 for k_ in c_ if k_ == 0)
-356064          com2_ = [int(x_) for x_ in tet_["custo_com_solucao"]]; um1_ = [int(x_) for x_ in tet_["custo_uma_solucao"]]; adv_ = [int(x_) for x_ in tet_["custo_adversario"]]
-356065          Nc_ = nsol_(com2_); Zc2_ = Zf_(com2_, sst_); Z1_ = Zf_(um1_, sst_); Za_ = Zf_(adv_, sst_)
-356066          ok_i_ = bool(0.0 < b_ < 1.0 and sst_ >= 0.0 and (b_ > 0.5 or const_ >= 0.0))   # (i) 0 < beta < 1, s* >= 0 e, com beta <= 1/2, a constante >= 0 (ate_meio_o_tempo_do_tetelestai_nao_e_negativo)
-356067          ok_ii_ = bool(Nc_ > 1 and len(com2_) == Nt_ and (1.0 - b_) * Zc2_ <= Nc_ + tol_ and Zc2_ - Nc_ <= b_ * Zc2_ + tol_ and Nc_ >= 1.0)   # (ii) com solucao
-356068          ok_iii_ = bool(nsol_(um1_) == 1 and len(um1_) == Nt_ and (1.0 - b_) * Z1_ <= 1.0 + tol_ and 1.0 <= Z1_ and Z1_ - 1.0 <= b_ * Z1_ + tol_)   # (iii) UMA solucao: o pixel do Nome carrega pelo menos 1 - beta
-356069          th_ = _m.asin(_m.sqrt(b_)); R2_ = _m.sin(th_) ** 2; T2_ = _m.cos(th_) ** 2
-356070          ok_iv_ = bool(abs(R2_ - b_) <= tol_ and abs(T2_ - (1.0 - b_)) <= tol_ and abs(R2_ + T2_ - 1.0) <= tol_ and T2_ * Zc2_ <= Nc_ + tol_ and Zc2_ - Nc_ <= R2_ * Zc2_ + tol_)   # (iv) [identidade: sen^2 e cos^2 de arcsen(raiz de beta); as duas desigualdades sao as de (ii) com outro rotulo] o par da matriz-S: |R|^2 = beta, |T|^2 = 1 - beta; |T|^2 Z <= numero de solucoes; o residuo <= |R|^2 Z
-356071          ms_ = [int(x_) for x_ in tet_["m_da_constante"]]
-356072          ok_v_ = bool(ms_ and all(abs(((m_ * ln2_ + const_) - m_ * ln2_) - const_) <= tol_ for m_ in ms_))   # (v) [identidade aritmetica: nao pode falhar; na pedra, o item 9 e' fechado por ring] a constante alem das m oitavas e' a mesma para todo m
-356073          t2_ = sst_ / 2.0; ok_vi_ = bool(t2_ >= nt_ * ln2_ / 2.0 and t2_ >= nt_ * ln2_ / 2.0 + const_ / 2.0 - tol_ and (Zf_(com2_, 2.0 * t2_) - Nc_) / Nt_ <= (b_ / (1.0 - b_)) * (Nc_ / Nt_) + tol_)   # (vi) [a mesma desigualdade de (ii), lida em norma: (Z - N) <= (beta/(1 - beta)) N equivale a (1 - beta) Z <= N; as duas condicoes de tempo sao as hipoteses do teorema: a primeira equivale a beta de runtime <= 1/2, a segunda e' identidade] a reconstrucao: em norma ao quadrado, (Z(2t) - n_sol)/|X| <= (beta/(1 - beta)) n_sol/|X| (o quadrado da cota)
-356074          s_neg_ = sst_ - int(tet_["oitavas_a_menos_no_controle"]) * ln2_; Zan_ = Zf_(adv_, s_neg_)
-356075          ok_vii_ = bool(nsol_(adv_) == 1 and s_neg_ >= 0.0 and (1.0 - b_) * Za_ <= 1.0 + tol_ and (1.0 - b_) * Zan_ > 1.0 + tol_)   # (vii) CONTROLE NEGATIVO: em s* vale; uma oitava a menos VIOLA (a checagem so' passa se a violacao acontecer)
-356076          ce_ = tet_["contraexemplo_s_negativo"]; cb_ = _fr.Fraction(str(ce_["b"])); cbf_ = float(cb_); cnt_ = int(ce_["n_bits"]); cc_ = [int(x_) for x_ in ce_["custos"]]
-356077          clim_ = cnt_ * ln2_ + _m.log((1.0 - cbf_) / cbf_); Zcl_ = Zf_(cc_, clim_); Nce_ = nsol_(cc_)
-356078          ok_viii_ = bool(cb_ > _fr.Fraction(1, 2) and clim_ < 0.0 and Nce_ == 1 and (1.0 - cbf_) * Zcl_ > Nce_ + tol_ and (1.0 - cbf_) * Zf_(cc_, 0.0) <= Nce_ + tol_)   # (viii) o contraexemplo: b = 9/10, n = 1, custos (0, 2): o limiar e' negativo e nele (1 - b) Z > 1; com s >= 0 (s = 0) a clausula vale
-356079          res_["tetelestai"] = {"beta_entre_0_e_1": bool(0.0 < b_ < 1.0), "constante_ln_um_menos_beta_sobre_beta": const_, "s_estrela": sst_, "n_bits": nt_, "n_solucoes_com": Nc_, "Z_com_solucao": Zc2_, "margem_i": Nc_ - (1.0 - b_) * Zc2_, "margem_ii": b_ * Zc2_ - (Zc2_ - Nc_), "Z_uma_solucao": Z1_,
-356080                                "margem_uma_solucao": 1.0 - (1.0 - b_) * Z1_, "sen2_theta": R2_, "cos2_theta": T2_, "Z_adversario": Za_, "margem_adversario": 1.0 - (1.0 - b_) * Za_, "s_uma_oitava_a_menos": s_neg_, "Z_adversario_uma_oitava_a_menos": Zan_, "controle_negativo_violado": bool((1.0 - b_) * Zan_ > 1.0 + tol_),
-356081                                "contraexemplo": {"b": str(cb_), "n_bits": cnt_, "limiar": clim_, "limiar_negativo": bool(clim_ < 0.0), "um_menos_b_vezes_Z": (1.0 - cbf_) * Zcl_, "n_solucoes": Nce_, "clausula_vale_sem_s_nao_negativo": bool((1.0 - cbf_) * Zcl_ <= Nce_ + tol_)},
-356082                                "checagens": {"i": ok_i_, "ii": ok_ii_, "iii": ok_iii_, "iv": ok_iv_, "v": ok_v_, "vi": ok_vi_, "vii": ok_vii_, "viii": ok_viii_}, "ok": bool(ok_i_ and ok_ii_ and ok_iii_ and ok_iv_ and ok_v_ and ok_vi_ and ok_vii_ and ok_viii_)}
-356083      return res_
-356084  
-356085  
-356086  def _v410_aescala_mechanics(beta_, core_, c_, t_):
-356087      """v410 -- as checagens do registro a_escala_v410 (o numero vem do contrato: n_checks), lidas do kernel do PROPRIO rito e do conteudo embutido:
-356088      c1 a escada exata (n_theorems_clean == n_theorems_expected == a escada do contrato); c2 as ancoras da pedra (os #print axioms da fonte) no axiom_report, no trio, com proveniencia TGL_DECL_SOURCE == o modulo e bandeira True, com o kernel verificado (all_verified is True);
-356089      c3 a pedra embutida por sha256 (embutida == contrato == hash formal do rito), com o cabecalho da ratificacao, o namespace e o import do modulo na raiz embutida; c4 as bandeiras ext_aescala_410_* todas True no kernel, em numero igual ao pinado, so' do modulo;
-356090      c5 as falas do registro por sha256 (o texto embutido == o pino; os trechos citados verbatim); c6 os numeros RECALCULADOS (Fraction e o projetor de Bell em numpy) == os pinados, e a PONTE da escala recalculada por outro caminho (math.exp(-k n ln 2) contra a Fraction do contrato, tolerancia 1e-12);
-356091      c7 a frase canonica do Clay (D84) em PT e EN no texto e em PT na docstring da pedra embutida; c8 a forma obrigatoria da D83 no texto, com «validade no kernel» e a creditacao do Clay; c9 a guarda do texto (P18, a guarda das frases v405 -> v410 com a F58, os tokens proibidos ausentes; nada de cinco sigma, de abertura ou do teste da razao de Hubble no nucleo do texto);
-356092      c10 o gate identico ao da v409 selada; c11 os nomes RATIFICADOS (D87): cada um e' declaracao na pedra embutida; a fala da ratificacao embutida (sha256 == pino; o texto e' «ratifico tudo»); o cabecalho da pedra traz a ratificacao e o sha256 da fala; e os nomes NOVOS da pedra (R3, R4 e R5), todos declaracoes na pedra embutida,
+353370                     'TGLExt.AMaquinaDasSetas.vol2_laco',
+353371                     'TGLExt.AMaquinaDasSetas.vol3_laco',
+353372                     'TGLExt.AMaquinaDasSetas.vol_laco',
+353373                     'TGLExt.AParidadeDoPsibitEmH4.Nome',
+353374                     'TGLExt.AParidadeDoPsibitEmH4.Nome._sizeOf_1',
+353375                     'TGLExt.AParidadeDoPsibitEmH4.Nome._sizeOf_inst',
+353376                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ascensao',
+353377                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ascensao.elim',
+353378                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ascensao.sizeOf_spec',
+353379                     'TGLExt.AParidadeDoPsibitEmH4.Nome.casesOn',
+353380                     'TGLExt.AParidadeDoPsibitEmH4.Nome.colapso',
+353381                     'TGLExt.AParidadeDoPsibitEmH4.Nome.colapso.elim',
+353382                     'TGLExt.AParidadeDoPsibitEmH4.Nome.colapso.sizeOf_spec',
+353383                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ctorElim',
+353384                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ctorElimType',
+353385                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ctorIdx',
+353386                     'TGLExt.AParidadeDoPsibitEmH4.Nome.emergencia',
+353387                     'TGLExt.AParidadeDoPsibitEmH4.Nome.emergencia.elim',
+353388                     'TGLExt.AParidadeDoPsibitEmH4.Nome.emergencia.sizeOf_spec',
+353389                     'TGLExt.AParidadeDoPsibitEmH4.Nome.enumList',
+353390                     'TGLExt.AParidadeDoPsibitEmH4.Nome.enumList_getElem?_ctorIdx_eq',
+353391                     'TGLExt.AParidadeDoPsibitEmH4.Nome.enumList_nodup',
+353392                     'TGLExt.AParidadeDoPsibitEmH4.Nome.noConfusion',
+353393                     'TGLExt.AParidadeDoPsibitEmH4.Nome.noConfusionType',
+353394                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ofNat',
+353395                     'TGLExt.AParidadeDoPsibitEmH4.Nome.ofNat_ctorIdx',
+353396                     'TGLExt.AParidadeDoPsibitEmH4.Nome.par',
+353397                     'TGLExt.AParidadeDoPsibitEmH4.Nome.queda',
+353398                     'TGLExt.AParidadeDoPsibitEmH4.Nome.queda.elim',
+353399                     'TGLExt.AParidadeDoPsibitEmH4.Nome.queda.sizeOf_spec',
+353400                     'TGLExt.AParidadeDoPsibitEmH4.Nome.rec',
+353401                     'TGLExt.AParidadeDoPsibitEmH4.Nome.recOn',
+353402                     'TGLExt.AParidadeDoPsibitEmH4.Nome.toCtorIdx',
+353403                     'TGLExt.AParidadeDoPsibitEmH4.PARITY',
+353404                     'TGLExt.AParidadeDoPsibitEmH4.SIGN_L_OF_STATE',
+353405                     'TGLExt.AParidadeDoPsibitEmH4.W',
+353406                     'TGLExt.AParidadeDoPsibitEmH4.a_fixacao_guarda_a_palavra_e_a_paridade',
+353407                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_dos_nomes',
+353408                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_e_involucao_autoadjunta',
+353409                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_e_o_produto_dos_operadores',
+353410                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_e_um_sinal',
+353411                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_guarda_a_norma',
+353412                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_parte_o_espaco',
+353413                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_parte_o_espaco._abel_1_1',
+353414                     'TGLExt.AParidadeDoPsibitEmH4.a_paridade_tem_os_dois_autovalores',
+353415                     'TGLExt.AParidadeDoPsibitEmH4.a_tabela_e_a_formula_divergem',
+353416                     'TGLExt.AParidadeDoPsibitEmH4.bits',
+353417                     'TGLExt.AParidadeDoPsibitEmH4.com_a_tabela_o_vetor_le_so_o_verbo',
+353418                     'TGLExt.AParidadeDoPsibitEmH4.diag',
+353419                     'TGLExt.AParidadeDoPsibitEmH4.diag_apply',
+353420                     'TGLExt.AParidadeDoPsibitEmH4.diag_invol',
+353421                     'TGLExt.AParidadeDoPsibitEmH4.diag_ket',
+353422                     'TGLExt.AParidadeDoPsibitEmH4.diag_sim',
+353423                     'TGLExt.AParidadeDoPsibitEmH4.indice',
+353424                     'TGLExt.AParidadeDoPsibitEmH4.instDecidableEqNome',
+353425                     'TGLExt.AParidadeDoPsibitEmH4.instFintypeNome',
+353426                     'TGLExt.AParidadeDoPsibitEmH4.o_indice_dos_nomes',
+353427                     'TGLExt.AParidadeDoPsibitEmH4.o_indice_e_bijecao',
+353428                     'TGLExt.AParidadeDoPsibitEmH4.o_operador_da_palavra_atinge_os_quatro',
+353429                     'TGLExt.AParidadeDoPsibitEmH4.o_operador_da_palavra_le_os_sinais',
+353430                     'TGLExt.AParidadeDoPsibitEmH4.o_vetor_do_codigo_e_o_produto_dos_sinais',
+353431                     'TGLExt.AParidadeDoPsibitEmH4.os_bits_leem_os_sinais',
+353432                     'TGLExt.AParidadeDoPsibitEmH4.os_dois_sinais_leem_o_estado',
+353433                     'TGLExt.AParidadeDoPsibitEmH4.os_kets_sao_autovetores',
+353434                     'TGLExt.AParidadeDoPsibitEmH4.os_nomes_sao_os_quatro_pares',
+353435                     'TGLExt.AParidadeDoPsibitEmH4.os_sinais_dos_nomes',
+353436                     'TGLExt.AParidadeDoPsibitEmH4.par',
+353437                     'TGLExt.AParidadeDoPsibitEmH4.par_mul_par',
+353438                     'TGLExt.AParidadeDoPsibitEmH4.paridade',
+353439                     'TGLExt.AParidadeDoPsibitEmH4.recon',
+353440                     'TGLExt.AParidadeDoPsibitEmH4.sL',
+353441                     'TGLExt.AParidadeDoPsibitEmH4.sV',
+353442                     'TGLExt.AParidadeDoPsibitEmH4.sinalDaPalavra',
+353443                     'TGLExt.AParidadeDoPsibitEmH4.sinalDoVerbo',
+353444                     'TGLExt.AParidadeDoPsibitEmH4.tabela',
+353445                     'TGLExt.OCorteDaIgualdadeNaFita.a_matriz_do_corte_da_formula',
+353446                     'TGLExt.OCorteDaIgualdadeNaFita.o_leitor_de_ordem_fixa_paga_o_posto',
+353447                     'TGLExt.OCorteDaIgualdadeNaFita.o_posto_do_corte_da_formula',
+353448                     'TGLExt.OCorteDaIgualdadeNaFita.o_resto_e_a_igualdade',
+353449                     'TGLExt.OCorteDaIgualdadeNaFita.o_vetor_do_corte_da_formula_e_ciclico_e_separante',
+353450                     'TGLExt.OFechoTruncado.a_largura_do_resolvente',
+353451                     'TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido',
+353452                     'TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido._f',
+353453                     'TGLExt.OFechoTruncado.a_sucessao_guarda_o_sentido.match_1_1',
+353454                     'TGLExt.OFechoTruncado.mem_resolventes',
+353455                     'TGLExt.OFechoTruncado.o_fecho_truncado_e_correto',
+353456                     'TGLExt.OFechoTruncado.o_passo_guarda_as_leituras',
+353457                     'TGLExt.OFechoTruncado.o_resolvente_e_consequencia',
+353458                     'TGLExt.OFechoTruncado.passoK',
+353459                     'TGLExt.OFechoTruncado.resolvente',
+353460                     'TGLExt.OFechoTruncado.resolventes',
+353461                     'TGLExt.OFechoTruncado.sucK',
+353462                     'TGLExt.OFechoTruncado.sucK._f',
+353463                     'TGLExt.OFechoTruncado.sucK._unsafe_rec',
+353464                     'TGLExt.OFechoTruncado.tira',
+353465                     'TGLExt.OFechoTruncado.ver_sse',
+353466                     'TGLExt.OFluxoDaCunhaEOModular.fluxo_conjugado_eq',
+353467                     'TGLExt.OFluxoDaCunhaEOModular.o_fluxo_da_cunha_e_o_de_tomita',
+353468                     'TGLExt.OFluxoDaCunhaEOModular.o_fluxo_da_cunha_nao_tem_escolha',
+353469                     'TGLExt.OFluxoDaCunhaEOModular.o_fluxo_depende_so_da_algebra',
+353470                     'TGLExt.OJNoZeroEOZeroDeZ.a_enumeracao_paga_tudo',
+353471                     'TGLExt.OJNoZeroEOZeroDeZ.a_enumeracao_paga_tudo._f',
+353472                     'TGLExt.OJNoZeroEOZeroDeZ.a_enumeracao_paga_tudo.match_1_1',
+353473                     'TGLExt.OJNoZeroEOZeroDeZ.ajusta',
+353474                     'TGLExt.OJNoZeroEOZeroDeZ.ajusta_get',
+353475                     'TGLExt.OJNoZeroEOZeroDeZ.ajusta_length',
+353476                     'TGLExt.OJNoZeroEOZeroDeZ.clausula_vazia_unsat',
+353477                     'TGLExt.OJNoZeroEOZeroDeZ.coefZ',
+353478                     'TGLExt.OJNoZeroEOZeroDeZ.energia',
+353479                     'TGLExt.OJNoZeroEOZeroDeZ.energia_zero',
+353480                     'TGLExt.OJNoZeroEOZeroDeZ.jDaCNF',
+353481                     'TGLExt.OJNoZeroEOZeroDeZ.mem_palavras',
+353482                     'TGLExt.OJNoZeroEOZeroDeZ.mem_palavras._f',
+353483                     'TGLExt.OJNoZeroEOZeroDeZ.mem_palavras.match_1_1',
+353484                     'TGLExt.OJNoZeroEOZeroDeZ.o_J_e_universal',
+353485                     'TGLExt.OJNoZeroEOZeroDeZ.o_J_nao_le_o_sentido',
+353486                     'TGLExt.OJNoZeroEOZeroDeZ.o_bit_do_sentido_e_o_zero_de_Z',
+353487                     'TGLExt.OJNoZeroEOZeroDeZ.o_sentido_e_o_zero_de_Z',
+353488                     'TGLExt.OJNoZeroEOZeroDeZ.o_zero_absoluto_nao_tem_nome',
+353489                     'TGLExt.OJNoZeroEOZeroDeZ.o_zero_de_Z_conta_os_nomes',
+353490                     'TGLExt.OJNoZeroEOZeroDeZ.os_dois_zeros',
+353491                     'TGLExt.OJNoZeroEOZeroDeZ.palavras',
+353492                     'TGLExt.OJNoZeroEOZeroDeZ.palavras._f',
+353493                     'TGLExt.OJNoZeroEOZeroDeZ.palavras._unsafe_rec',
+353494                     'TGLExt.OJNoZeroEOZeroDeZ.vazia_sat',
+353495                     'TGLExt.OJNoZeroEOZeroDeZ.zeroAbsoluto',
+353496                     'TGLExt.ABaseDeBellEmH4.H2',
+353497                     'TGLExt.ABaseDeBellEmH4.a_base_de_bell_e_completa',
+353498                     'TGLExt.ABaseDeBellEmH4.a_base_de_bell_e_ortonormal',
+353499                     'TGLExt.ABaseDeBellEmH4.a_degenerescencia_total_e_escalar',
+353500                     'TGLExt.ABaseDeBellEmH4.a_degenerescencia_total_nao_convive_com_a_anticomutacao',
+353501                     'TGLExt.ABaseDeBellEmH4.baseDeBell',
+353502                     'TGLExt.ABaseDeBellEmH4.baseDeBell_apply',
+353503                     'TGLExt.ABaseDeBellEmH4.bell',
+353504                     'TGLExt.ABaseDeBellEmH4.conj_r',
+353505                     'TGLExt.ABaseDeBellEmH4.det',
+353506                     'TGLExt.ABaseDeBellEmH4.eP',
+353507                     'TGLExt.ABaseDeBellEmH4.espelho',
+353508                     'TGLExt.ABaseDeBellEmH4.espelho_apply',
+353509                     'TGLExt.ABaseDeBellEmH4.inner_comb',
+353510                     'TGLExt.ABaseDeBellEmH4.ket2',
+353511                     'TGLExt.ABaseDeBellEmH4.nao_ha_tal_operador_com_betatgl',
+353512                     'TGLExt.ABaseDeBellEmH4.nenhum_bell_e_produto',
+353513                     'TGLExt.ABaseDeBellEmH4.nenhum_ket_e_de_bell',
+353514                     'TGLExt.ABaseDeBellEmH4.o_autovetor_comum_e_o_vetor_de_bell',
+353515                     'TGLExt.ABaseDeBellEmH4.o_bell_e_lido_pela_paridade_e_pelo_espelho',
+353516                     'TGLExt.ABaseDeBellEmH4.o_bell_tem_determinante_nao_nulo',
+353517                     'TGLExt.ABaseDeBellEmH4.o_espelho_comuta_com_a_paridade',
+353518                     'TGLExt.ABaseDeBellEmH4.o_espelho_e_autoadjunto',
+353519                     'TGLExt.ABaseDeBellEmH4.o_espelho_e_involucao',
+353520                     'TGLExt.ABaseDeBellEmH4.o_espelho_no_ket',
+353521                     'TGLExt.ABaseDeBellEmH4.o_nivel_de_baixo_do_espelho_e_duplo',
+353522                     'TGLExt.ABaseDeBellEmH4.o_par_paridade_espelho_separa_os_quatro',
+353523                     'TGLExt.ABaseDeBellEmH4.o_produto_dos_bell',
+353524                     'TGLExt.ABaseDeBellEmH4.o_produto_interno_do_produto',
+353525                     'TGLExt.ABaseDeBellEmH4.o_produto_tem_determinante_zero',
+353526                     'TGLExt.ABaseDeBellEmH4.r',
+353527                     'TGLExt.ABaseDeBellEmH4.r_mul_r',
+353528                     'TGLExt.ABaseDeBellEmH4.r_ne_zero',
+353529                     'TGLExt.ABaseDeBellEmH4.sg',
+353530                     'TGLExt.ABaseDeBellEmH4.tensor',
+353531                     'TGLExt.ABaseDeBellEmH4.tensor_apply',
+353532                     'TGLExt.ABaseDeBellEmH4.todo_ket_e_produto',
+353533                     'TGLExt.ADerivadaEOPolinomio.a_derivada_e_a_integral_sao_a_mesma_bijecao',
+353534                     'TGLExt.ADerivadaEOPolinomio.mob',
+353535                     'TGLExt.ADerivadaEOPolinomio.mob._f',
+353536                     'TGLExt.ADerivadaEOPolinomio.mob._unsafe_rec',
+353537                     'TGLExt.ADerivadaEOPolinomio.mob_do_nulo',
+353538                     'TGLExt.ADerivadaEOPolinomio.mob_do_nulo._f',
+353539                     'TGLExt.ADerivadaEOPolinomio.mob_do_nulo.match_1_1',
+353540                     'TGLExt.ADerivadaEOPolinomio.mob_e_bijecao',
+353541                     'TGLExt.ADerivadaEOPolinomio.mob_e_linear',
+353542                     'TGLExt.ADerivadaEOPolinomio.mob_e_linear._f',
+353543                     'TGLExt.ADerivadaEOPolinomio.mob_e_linear.match_1_1',
+353544                     'TGLExt.ADerivadaEOPolinomio.mob_false',
+353545                     'TGLExt.ADerivadaEOPolinomio.mob_mob',
+353546                     'TGLExt.ADerivadaEOPolinomio.mob_mob._f',
+353547                     'TGLExt.ADerivadaEOPolinomio.mob_mob.match_1_1',
+353548                     'TGLExt.ADerivadaEOPolinomio.mob_nil',
+353549                     'TGLExt.ADerivadaEOPolinomio.mob_true',
+353550                     'TGLExt.ADerivadaEOPolinomio.o_polinomio_nulo_e_a_funcao_nula',
+353551                     'TGLExt.ADerivadaEOPolinomio.o_sentido_e_um_coeficiente',
+353552                     'TGLExt.ADerivadaEOPolinomio.o_zero_absoluto_e_o_polinomio_nulo',
+353553                     'TGLExt.ADerivadaEOPolinomio.xor_quatro',
+353554                     'TGLExt.ADerivadaEOPolinomio.xor_volta',
+353555                     'TGLExt.ARegraDeBooleNoPsibit.a_regra_de_boole_le_o_sentido',
+353556                     'TGLExt.ARegraDeBooleNoPsibit.a_regra_de_boole_le_o_sentido._f',
+353557                     'TGLExt.ARegraDeBooleNoPsibit.a_regra_de_boole_le_o_sentido.match_1_1',
+353558                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos',
+353559                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos._f',
+353560                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos._unsafe_rec',
+353561                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos_eq',
+353562                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos_eq._f',
+353563                     'TGLExt.ARegraDeBooleNoPsibit.apagamentos_eq.match_1_1',
+353564                     'TGLExt.ARegraDeBooleNoPsibit.arvore',
+353565                     'TGLExt.ARegraDeBooleNoPsibit.arvore._f',
+353566                     'TGLExt.ARegraDeBooleNoPsibit.arvore._unsafe_rec',
+353567                     'TGLExt.ARegraDeBooleNoPsibit.bit_se_reparte',
+353568                     'TGLExt.ARegraDeBooleNoPsibit.folha_le_o_sentido',
+353569                     'TGLExt.ARegraDeBooleNoPsibit.folhas',
+353570                     'TGLExt.ARegraDeBooleNoPsibit.folhas._f',
+353571                     'TGLExt.ARegraDeBooleNoPsibit.folhas._unsafe_rec',
+353572                     'TGLExt.ARegraDeBooleNoPsibit.folhas_eq',
+353573                     'TGLExt.ARegraDeBooleNoPsibit.folhas_eq._f',
+353574                     'TGLExt.ARegraDeBooleNoPsibit.folhas_eq.match_1_1',
+353575                     'TGLExt.ARegraDeBooleNoPsibit.o_ou_apaga',
+353576                     'TGLExt.ARegraDeBooleNoPsibit.o_ou_nao_se_desfaz_com_um_bit',
+353577                     'TGLExt.ARegraDeBooleNoPsibit.tres_em_dois',
+353578                     'TGLExt.OChaoDoEspectro.cada_clausula_levanta_o_chao_no_maximo_um_degrau',
+353579                     'TGLExt.OChaoDoEspectro.chao',
+353580                     'TGLExt.OChaoDoEspectro.energia_cons',
+353581                     'TGLExt.OChaoDoEspectro.energia_le',
+353582                     'TGLExt.OChaoDoEspectro.o_bit_do_sentido_e_o_chao',
+353583                     'TGLExt.OChaoDoEspectro.o_chao_e_atingido',
+353584                     'TGLExt.OChaoDoEspectro.o_chao_e_zero_sse_tem_nome',
+353585                     'TGLExt.OChaoDoEspectro.o_chao_esta_abaixo_de_toda_leitura',
+353586                     'TGLExt.OChaoDoEspectro.o_chao_nao_passa_do_numero_de_clausulas',
+353587                     'TGLExt.OChaoDoEspectro.o_zero_absoluto_e_o_chao_levantado',
+353588                     'TGLExt.OChaoDoEspectro.piso',
+353589                     'TGLExt.OChaoDoEspectro.piso_atingido',
+353590                     'TGLExt.OChaoDoEspectro.piso_atingido._f',
+353591                     'TGLExt.OChaoDoEspectro.piso_atingido.match_1_1',
+353592                     'TGLExt.OChaoDoEspectro.piso_cons',
+353593                     'TGLExt.OChaoDoEspectro.piso_le_mem',
+353594                     'TGLExt.OChaoDoEspectro.piso_le_mem._f',
+353595                     'TGLExt.OChaoDoEspectro.piso_le_mem.match_1_1',
+353596                     'TGLExt.OChaoDoEspectro.piso_le_teto',
+353597                     'TGLExt.OChaoDoEspectro.piso_le_teto._f',
+353598                     'TGLExt.OChaoDoEspectro.piso_le_teto.match_1_1',
+353599                     'TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao',
+353600                     'TGLExt.OFechoCompleto.a_resposta_esta_na_sucessao.match_1_1',
+353601                     'TGLExt.OFechoCompleto.antes',
+353602                     'TGLExt.OFechoCompleto.ate_m',
+353603                     'TGLExt.OFechoCompleto.ate_m._f',
+353604                     'TGLExt.OFechoCompleto.ate_m.match_1_1',
+353605                     'TGLExt.OFechoCompleto.cumpre_de_letra',
+353606                     'TGLExt.OFechoCompleto.letra_de_cumpre',
+353607                     'TGLExt.OFechoCompleto.mem_resolventes_intro',
+353608                     'TGLExt.OFechoCompleto.mem_tira',
+353609                     'TGLExt.OFechoCompleto.o_fecho_e_completo_onde_nao_corta',
+353610                     'TGLExt.OFechoCompleto.o_saturado_sem_vazia_tem_leitura',
+353611                     'TGLExt.OFechoCompleto.saturado',
+353612                     'TGLExt.OFechoCompleto.sucK_cresce',
+353613                     'TGLExt.OFechoCompleto.sucK_cresce._f',
+353614                     'TGLExt.OFechoCompleto.sucK_cresce.match_1_1',
+353615                     'TGLExt.OFechoCompleto.ultima',
+353616                     'TGLExt.OFechoCompleto.um_passo',
+353617                     'TGLExt.OImpulsoDaCunha.boost_guarda_a_cunha_direita',
+353618                     'TGLExt.OImpulsoDaCunha.impulso',
+353619                     'TGLExt.OImpulsoDaCunha.impulso_entrelaca',
+353620                     'TGLExt.OImpulsoDaCunha.impulso_region',
+353621                     'TGLExt.OImpulsoDaCunha.impulso_unitary',
+353622                     'TGLExt.OImpulsoDaCunha.lorentzDoImpulso',
+353623                     'TGLExt.OImpulsoDaCunha.lorentzDoImpulso_mul',
+353624                     'TGLExt.OImpulsoDaCunha.o_impulso_e_um_grupo',
+353625                     'TGLExt.OImpulsoDaCunha.o_impulso_fixa_o_vertice',
+353626                     'TGLExt.OImpulsoDaCunha.o_impulso_fixa_o_vertice._abel_1_1',
+353627                     'TGLExt.OImpulsoDaCunha.o_impulso_guarda_a_cunha',
+353628                     'TGLExt.OImpulsoDaCunha.region_congr',
+353629                     'TGLExt.OImpulsoDaCunha.region_do_boost',
+353630                     'TGLExt.OImpulsoDaCunha.translacao_composta',
+353631                     'TGLExt.OImpulsoDaCunha.unitary_depois_do_boost',
+353632                     'TGLExt.OJEUmaInvolucao.J_e_involucao',
+353633                     'TGLExt.OJEUmaInvolucao.a_conjugacao_e_uma_involucao',
+353634                     'TGLExt.OLeitorAosParesEOPsibit.a_espera_guarda_a_primeira_letra',
+353635                     'TGLExt.OLeitorAosParesEOPsibit.ket_ne_neg',
+353636                     'TGLExt.OLeitorAosParesEOPsibit.nenhuma_rotulagem_faz_do_tique_um_operador_de_leitura',
+353637                     'TGLExt.OLeitorAosParesEOPsibit.o_leitor_le_a_concordancia',
+353638                     'TGLExt.OLeitorAosParesEOPsibit.o_leitor_le_a_paridade_do_par',
+353639                     'TGLExt.OLeitorAosParesEOPsibit.o_par_discordante_mata',
+353640                     'TGLExt.OLeitorAosParesEOPsibit.o_tique_confunde',
+353641                     'TGLExt.OPesoEOGradienteNegativo.a_morte_guarda_o_sinal',
+353642                     'TGLExt.OPesoEOGradienteNegativo.em_sem_descida_toda_morte_sobe_o_peso',
+353643                     'TGLExt.OPesoEOGradienteNegativo.enxuga',
+353644                     'TGLExt.OPesoEOGradienteNegativo.ha_nome_onde_toda_morte_sobe_o_peso',
+353645                     'TGLExt.OPesoEOGradienteNegativo.morre',
+353646                     'TGLExt.OPesoEOGradienteNegativo.peso',
+353647                     'TGLExt.OPesoEOGradienteNegativo.pesoL',
+353648                     'TGLExt.OPesoEOGradienteNegativo.semDescida',
+353649                     'TGLExt.OPesoEOGradienteNegativo.sem_descida_esta_enxuta',
+353650                     'TGLExt.OPesoEOGradienteNegativo.sem_descida_tem_nome',
+353651                     'TGLExt.OPesoEOGradienteNegativo.sub',
+353652                     'TGLExt.OPesoEOGradienteNegativo.taut',
+353653                     'TGLExt.OPsibitDaOrbitaEmH4.a_orbita_visita_os_quatro_kets',
+353654                     'TGLExt.OPsibitDaOrbitaEmH4.a_paridade_da_orbita_e_o_autovalor',
+353655                     'TGLExt.OPsibitDaOrbitaEmH4.cast_sign_int',
+353656                     'TGLExt.OPsibitDaOrbitaEmH4.estado',
+353657                     'TGLExt.OPsibitDaOrbitaEmH4.ketDoCodigo',
+353658                     'TGLExt.OPsibitDaOrbitaEmH4.o_ket_esquece_o_peso',
+353659                     'TGLExt.OPsibitDaOrbitaEmH4.os_sinais_aux',
+353660                     'TGLExt.OPsibitDaOrbitaEmH4.os_sinais_do_codigo',
+353661                     'TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_conta_os_falsos',
+353662                     'TGLExt.ACaudaContaOsFalsos.a_cauda_no_zero_pode_ser_o_todo',
+353663                     'TGLExt.OContornoEOReferente.Clau',
+353664                     'TGLExt.OContornoEOReferente.Form',
+353665                     'TGLExt.OContornoEOReferente.a_descida_local_do_referente_para_sem_nome',
+353666                     'TGLExt.OContornoEOReferente.a_ponte_muda_uma_letra',
+353667                     'TGLExt.OContornoEOReferente.a_travessia',
+353668                     'TGLExt.OContornoEOReferente.a_travessia._f',
+353669                     'TGLExt.OContornoEOReferente.a_travessia.match_1_1',
+353670                     'TGLExt.OContornoEOReferente.do_bloqueio_ao_nome_atravessa_se_o_contorno',
+353671                     'TGLExt.OContornoEOReferente.fundo',
+353672                     'TGLExt.OContornoEOReferente.no_fundo_toda_virada_sobe',
+353673                     'TGLExt.OContornoEOReferente.o_fundo_esta_bloqueado',
+353674                     'TGLExt.OContornoEOReferente.o_poco_tem_nome',
+353675                     'TGLExt.OContornoEOReferente.o_zero_do_referente_e_o_lado_livre',
+353676                     'TGLExt.OContornoEOReferente.poco',
+353677                     'TGLExt.OContornoEOReferente.ponte',
+353678                     'TGLExt.OContornoEOReferente.ponte_fim',
+353679                     'TGLExt.OContornoEOReferente.ponte_get',
+353680                     'TGLExt.OContornoEOReferente.ponte_zero',
+353681                     'TGLExt.OContornoEOReferente.referente',
+353682                     'TGLExt.OContornoEOReferente.referente_cons',
+353683                     'TGLExt.OContornoEOReferente.referente_nil',
+353684                     'TGLExt.OContornoEOReferente.toda_letra_da_clausula_e_uma_saida',
+353685                     'TGLExt.OContornoEOReferente.vira',
+353686                     'TGLExt.OFechoInteiro.a_clausula_sem_repeticao_e_curta',
+353687                     'TGLExt.OFechoInteiro.a_largura_dois_n_nao_corta',
+353688                     'TGLExt.OFechoInteiro.a_resposta_esta_na_sucessao_inteira',
+353689                     'TGLExt.OFechoInteiro.lim_sucK',
+353690                     'TGLExt.OFechoInteiro.lim_sucK._f',
+353691                     'TGLExt.OFechoInteiro.lim_sucK.match_1_1',
+353692                     'TGLExt.OFechoInteiro.lits',
+353693                     'TGLExt.OFechoInteiro.lits._f',
+353694                     'TGLExt.OFechoInteiro.lits._unsafe_rec',
+353695                     'TGLExt.OFechoInteiro.lits_length',
+353696                     'TGLExt.OFechoInteiro.lits_length._f',
+353697                     'TGLExt.OFechoInteiro.lits_length.match_1_1',
+353698                     'TGLExt.OFechoInteiro.mem_lits',
+353699                     'TGLExt.OFechoInteiro.mem_lits._f',
+353700                     'TGLExt.OFechoInteiro.mem_lits.match_1_1',
+353701                     'TGLExt.OFluxoModularEOImpulso.a_conjugacao_depende_so_da_regiao',
+353702                     'TGLExt.OFluxoModularEOImpulso.bisognano_wichmann_em_toda_cunha',
+353703                     'TGLExt.OFluxoModularEOImpulso.conjugacaoDaCunha',
+353704                     'TGLExt.OFluxoModularEOImpulso.conjugacao_covariante',
+353705                     'TGLExt.OFluxoModularEOImpulso.fluxo_covariante',
+353706                     'TGLExt.OFluxoModularEOImpulso.fluxo_e_impulso',
+353707                     'TGLExt.OFluxoModularEOImpulso.gamma_smul',
+353708                     'TGLExt.OFluxoModularEOImpulso.o_fluxo_depende_so_da_regiao',
+353709                     'TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_guarda_a_algebra_da_cunha',
+353710                     'TGLExt.OFluxoModularEOImpulso.o_fluxo_modular_move_a_rede',
+353711                     'TGLExt.OFluxoModularEOImpulso.quem_guarda_a_cunha_comuta_com_o_relogio',
+353712                     'TGLExt.OFluxoModularEOImpulso.unitary_smul',
+353713                     'TGLExt.OFluxoModularEOImpulso.unitary_smul_eq',
+353714                     'TGLExt.OJDeTomitaNoVetorDeBell.J',
+353715                     'TGLExt.OJDeTomitaNoVetorDeBell.J_apply',
+353716                     'TGLExt.OJDeTomitaNoVetorDeBell.M2',
+353717                     'TGLExt.OJDeTomitaNoVetorDeBell.Omega_apply',
+353718                     'TGLExt.OJDeTomitaNoVetorDeBell.a_algebra_comuta_com_o_comutante',
+353719                     'TGLExt.OJDeTomitaNoVetorDeBell.a_indexacao_total',
+353720                     'TGLExt.OJDeTomitaNoVetorDeBell.dir',
+353721                     'TGLExt.OJDeTomitaNoVetorDeBell.dir_apply',
+353722                     'TGLExt.OJDeTomitaNoVetorDeBell.esq',
+353723                     'TGLExt.OJDeTomitaNoVetorDeBell.esq_Omega',
+353724                     'TGLExt.OJDeTomitaNoVetorDeBell.esq_apply',
+353725                     'TGLExt.OJDeTomitaNoVetorDeBell.norma_J',
+353726                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_e_antilinear',
+353727                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_e_antiunitario',
+353728                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_e_involucao',
+353729                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_e_o_operador_de_tomita_no_zero_modular',
+353730                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_fixa_o_vetor',
+353731                     'TGLExt.OJDeTomitaNoVetorDeBell.o_J_leva_a_algebra_ao_comutante',
+353732                     'TGLExt.OJDeTomitaNoVetorDeBell.o_modular_e_trivial',
+353733                     'TGLExt.OJDeTomitaNoVetorDeBell.sem_emaranhamento_nao_ha_indexacao',
+353734                     'TGLExt.OJDeTomitaNoVetorDeBell.Ω',
+353735                     'TGLExt.OLindbladDaFronteiraEmH4.K',
+353736                     'TGLExt.OLindbladDaFronteiraEmH4.Q',
+353737                     'TGLExt.OLindbladDaFronteiraEmH4.Q_adjunto',
+353738                     'TGLExt.OLindbladDaFronteiraEmH4.a_forma_de_kraus',
+353739                     'TGLExt.OLindbladDaFronteiraEmH4.a_jurisdicao_em_H4_e_a_palavra',
+353740                     'TGLExt.OLindbladDaFronteiraEmH4.depois_de_n_passos',
+353741                     'TGLExt.OLindbladDaFronteiraEmH4.doisQ',
+353742                     'TGLExt.OLindbladDaFronteiraEmH4.gerador',
+353743                     'TGLExt.OLindbladDaFronteiraEmH4.ind',
+353744                     'TGLExt.OLindbladDaFronteiraEmH4.ind_nonneg',
+353745                     'TGLExt.OLindbladDaFronteiraEmH4.kDaBorda',
+353746                     'TGLExt.OLindbladDaFronteiraEmH4.no_zero_modular_nao_ha_dissipacao',
+353747                     'TGLExt.OLindbladDaFronteiraEmH4.o_atrator_e_a_jurisdicao',
+353748                     'TGLExt.OLindbladDaFronteiraEmH4.o_gerador_por_entrada',
+353749                     'TGLExt.OLindbladDaFronteiraEmH4.o_gerador_preserva_o_adjunto',
+353750                     'TGLExt.OLindbladDaFronteiraEmH4.o_gerador_preserva_o_traco',
+353751                     'TGLExt.OLindbladDaFronteiraEmH4.o_modular_dos_dois_lados_so_e_positivo_se_nulo',
+353752                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_de_muitos_saltos',
+353753                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_do_projetor',
+353754                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_por_entrada',
+353755                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_preserva_a_positividade',
+353756                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_preserva_o_traco',
+353757                     'TGLExt.OLindbladDaFronteiraEmH4.o_passo_sem_salto_e_o_que_o_salto_devolve',
+353758                     'TGLExt.OLindbladDaFronteiraEmH4.o_salto_e_a_raiz',
+353759                     'TGLExt.OLindbladDaFronteiraEmH4.o_vao',
+353760                     'TGLExt.OLindbladDaFronteiraEmH4.os_operadores_de_kraus_somam_um',
+353761                     'TGLExt.OLindbladDaFronteiraEmH4.passo',
+353762                     'TGLExt.OLindbladDaFronteiraEmH4.raizK',
+353763                     'TGLExt.OLindbladDaFronteiraEmH4.salto',
+353764                     'TGLExt.OLindbladDaFronteiraEmH4.salto_adjunto',
+353765                     'TGLExt.OLindbladDaFronteiraEmH4.semSalto',
+353766                     'TGLExt.OPesoDoNaoSer.Clau',
+353767                     'TGLExt.OPesoDoNaoSer.Form',
+353768                     'TGLExt.OPesoDoNaoSer.a_face_nao_sobe',
+353769                     'TGLExt.OPesoDoNaoSer.a_media_das_faces',
+353770                     'TGLExt.OPesoDoNaoSer.a_volta',
+353771                     'TGLExt.OPesoDoNaoSer.comNome',
+353772                     'TGLExt.OPesoDoNaoSer.com_nome_tem_nome',
+353773                     'TGLExt.OPesoDoNaoSer.com_peso_um_o_sinal_nao_decide',
+353774                     'TGLExt.OPesoDoNaoSer.cumpreTudo',
+353775                     'TGLExt.OPesoDoNaoSer.ergue',
+353776                     'TGLExt.OPesoDoNaoSer.ergue._f',
+353777                     'TGLExt.OPesoDoNaoSer.ergue._unsafe_rec',
+353778                     'TGLExt.OPesoDoNaoSer.ergue_le',
+353779                     'TGLExt.OPesoDoNaoSer.ergue_le._f',
+353780                     'TGLExt.OPesoDoNaoSer.ergue_le.match_1_1',
+353781                     'TGLExt.OPesoDoNaoSer.face',
+353782                     'TGLExt.OPesoDoNaoSer.fixa',
+353783                     'TGLExt.OPesoDoNaoSer.fixa_cons_neg',
+353784                     'TGLExt.OPesoDoNaoSer.fixa_cons_pos',
+353785                     'TGLExt.OPesoDoNaoSer.media',
+353786                     'TGLExt.OPesoDoNaoSer.mem_fixa',
+353787                     'TGLExt.OPesoDoNaoSer.mem_fixa_intro',
+353788                     'TGLExt.OPesoDoNaoSer.mem_semLetra',
+353789                     'TGLExt.OPesoDoNaoSer.no_posto',
+353790                     'TGLExt.OPesoDoNaoSer.o_peso_menor_que_um_tem_nome',
+353791                     'TGLExt.OPesoDoNaoSer.pc',
+353792                     'TGLExt.OPesoDoNaoSer.pc_sem',
+353793                     'TGLExt.OPesoDoNaoSer.peso',
+353794                     'TGLExt.OPesoDoNaoSer.peso_com_nome',
+353795                     'TGLExt.OPesoDoNaoSer.peso_cons',
+353796                     'TGLExt.OPesoDoNaoSer.peso_fixa',
+353797                     'TGLExt.OPesoDoNaoSer.peso_nonneg',
+353798                     'TGLExt.OPesoDoNaoSer.peso_sem_nome',
+353799                     'TGLExt.OPesoDoNaoSer.peso_vazia',
+353800                     'TGLExt.OPesoDoNaoSer.semLetra',
+353801                     'TGLExt.OPesoDoNaoSer.semLetra_sem',
+353802                     'TGLExt.OPesoDoNaoSer.semNome',
+353803                     'TGLExt.OPesoDoNaoSer.sem_nome_nao_tem',
+353804                     'TGLExt.OPesoDoNaoSer.uma_so',
+353805                     'TGLExt.OPesoDoNaoSer.uma_so._f',
+353806                     'TGLExt.OPesoDoNaoSer.uma_so.match_1_1',
+353807                     'TGLExt.OPesoDoNaoSer.w',
+353808                     'TGLExt.OPesoDoNaoSer.w_nonneg',
+353809                     'TGLExt.OResiduoEORelogio.a_regra_podada_le_o_sentido',
+353810                     'TGLExt.OResiduoEORelogio.a_regra_podada_le_o_sentido._f',
+353811                     'TGLExt.OResiduoEORelogio.a_regra_podada_le_o_sentido.match_1_1',
+353812                     'TGLExt.OResiduoEORelogio.cota_do_residuo_e_cota_do_relogio',
+353813                     'TGLExt.OResiduoEORelogio.invariante',
+353814                     'TGLExt.OResiduoEORelogio.invariante._f',
+353815                     'TGLExt.OResiduoEORelogio.invariante.match_1_1',
+353816                     'TGLExt.OResiduoEORelogio.o_residuo_e_o_relogio',
+353817                     'TGLExt.OResiduoEORelogio.podada',
+353818                     'TGLExt.OResiduoEORelogio.podada._f',
+353819                     'TGLExt.OResiduoEORelogio.podada._unsafe_rec',
+353820                     'TGLExt.OResiduoEORelogio.temVazia',
+353821                     'TGLExt.OResiduoEORelogio.vazia_nao_tem_nome',
+353822                     'TGLExt.OSetorDeLigacaoEmH4.Hlig',
+353823                     'TGLExt.OSetorDeLigacaoEmH4.Hlig_apply',
+353824                     'TGLExt.OSetorDeLigacaoEmH4.NoSetorDeLigacao',
+353825                     'TGLExt.OSetorDeLigacaoEmH4.a_paridade_separa_o_setor_de_ligacao',
+353826                     'TGLExt.OSetorDeLigacaoEmH4.bell_ne_zero',
+353827                     'TGLExt.OSetorDeLigacaoEmH4.cada_sinal_anticomuta_com_o_espelho',
+353828                     'TGLExt.OSetorDeLigacaoEmH4.espelho_bell_menos',
+353829                     'TGLExt.OSetorDeLigacaoEmH4.o_coeficiente_menos_e_zero',
+353830                     'TGLExt.OSetorDeLigacaoEmH4.o_espelho_guarda_a_norma',
+353831                     'TGLExt.OSetorDeLigacaoEmH4.o_piso',
+353832                     'TGLExt.OSetorDeLigacaoEmH4.o_piso_so_e_atingido_no_setor_de_ligacao',
+353833                     'TGLExt.OSetorDeLigacaoEmH4.o_piso_so_e_atingido_no_setor_de_ligacao._abel_1_1',
+353834                     'TGLExt.OSetorDeLigacaoEmH4.o_setor_de_ligacao_e_gerado_por_dois_bell',
+353835                     'TGLExt.OSetorDeLigacaoEmH4.o_sinal_da_palavra_troca_os_niveis',
+353836                     'TGLExt.OSetorDeLigacaoEmH4.os_bell_mais_estao_no_setor',
+353837                     'TGLExt.OSetorDeLigacaoEmH4.os_bell_menos_estao_fora_do_setor',
+353838                     'TGLExt.OSetorDeLigacaoEmH4.os_niveis_do_hamiltoniano_de_ligacao',
+353839                     'TGLExt.OSubespacoRealTemConjugacao.a_conjugacao_do_subespaco_real',
+353840                     'TGLExt.OSubespacoRealTemConjugacao.dif_injetivo',
+353841                     'TGLExt.OSubespacoRealTemConjugacao.proj_simetrica',
+353842                     'TGLExt.AInclusaoModularMeioLateral.a_inclusao_modular_meio_lateral',
+353843                     'TGLExt.AInclusaoModularMeioLateral.a_inclusao_no_parametro_de_tomita',
+353844                     'TGLExt.AInclusaoModularMeioLateral.a_subalgebra_esta_na_cunha',
+353845                     'TGLExt.AInclusaoModularMeioLateral.a_temperatura_e_a_mesma_em_toda_cunha',
+353846                     'TGLExt.AInclusaoModularMeioLateral.boost_covariante',
+353847                     'TGLExt.AInclusaoModularMeioLateral.boost_da_cunhaNula',
+353848                     'TGLExt.AInclusaoModularMeioLateral.cunhaNula',
+353849                     'TGLExt.AInclusaoModularMeioLateral.cunhaNula_iff',
+353850                     'TGLExt.AInclusaoModularMeioLateral.cunhaNula_na_cunha',
+353851                     'TGLExt.AInclusaoModularMeioLateral.o_fluxo_padrao_move_a_rede',
+353852                     'TGLExt.AInclusaoModularMeioLateral.o_vacuo_e_ciclico_e_separante_na_subalgebra',
+353853                     'TGLExt.AInclusaoModularMeioLateral.regiao_da_translacao',
+353854                     'TGLExt.AParedeDaCota.a_parede',
+353855                     'TGLExt.AParedeDaCota.a_parede_desenhada',
+353856                     'TGLExt.AParedeDaCota.any_da_cheia',
+353857                     'TGLExt.AParedeDaCota.any_da_cheia._f',
+353858                     'TGLExt.AParedeDaCota.any_da_cheia.match_1_1',
+353859                     'TGLExt.AParedeDaCota.cheia',
+353860                     'TGLExt.AParedeDaCota.cheia._f',
+353861                     'TGLExt.AParedeDaCota.cheia._unsafe_rec',
+353862                     'TGLExt.AParedeDaCota.comLetra',
+353863                     'TGLExt.AParedeDaCota.comLetra_eq',
+353864                     'TGLExt.AParedeDaCota.comLetra_eq._f',
+353865                     'TGLExt.AParedeDaCota.comLetra_eq.match_1_1',
+353866                     'TGLExt.AParedeDaCota.comLetra_succ',
+353867                     'TGLExt.AParedeDaCota.conta_cons',
+353868                     'TGLExt.AParedeDaCota.conta_cons._f',
+353869                     'TGLExt.AParedeDaCota.conta_cons.match_1_1',
+353870                     'TGLExt.AParedeDaCota.leitura_da_cheia',
+353871                     'TGLExt.AParedeDaCota.mob_congr',
+353872                     'TGLExt.AParedeDaCota.mob_congr._f',
+353873                     'TGLExt.AParedeDaCota.mob_congr.match_1_1',
+353874                     'TGLExt.AParedeDaCota.mob_da_constante',
+353875                     'TGLExt.AParedeDaCota.mob_da_constante._f',
+353876                     'TGLExt.AParedeDaCota.mob_da_constante.match_1_1',
+353877                     'TGLExt.AParedeDaCota.mob_da_negacao',
+353878                     'TGLExt.AParedeDaCota.mob_orF',
+353879                     'TGLExt.AParedeDaCota.mob_orF._f',
+353880                     'TGLExt.AParedeDaCota.mob_orF.match_1_1',
+353881                     'TGLExt.AParedeDaCota.o_polinomio_da_clausula_cheia',
+353882                     'TGLExt.AParedeDaCota.orF',
+353883                     'TGLExt.OParTemConjugacao.Kpar',
+353884                     'TGLExt.OParTemConjugacao.funcionalIm',
+353885                     'TGLExt.OParTemConjugacao.funcionalIm_apply',
+353886                     'TGLExt.OParTemConjugacao.im_zero_em_Kpar',
+353887                     'TGLExt.OParTemConjugacao.instHasOrthogonalProjectionRealKpar',
+353888                     'TGLExt.OParTemConjugacao.mem_Kpar',
+353889                     'TGLExt.OParTemConjugacao.o_par_tem_conjugacao',
+353890                     'TGLExt.OParTemConjugacao.zero_nos_autoadjuntos',
+353891                     'TGLExt.OPassoEOLindblad.a_soma_lida_e_o_traco',
+353892                     'TGLExt.OPassoEOLindblad.depois_de_k_passos_o_peso_e_o_de_OPassoEOFim',
+353893                     'TGLExt.OPassoEOLindblad.o_ciclo_fecha_no_traco',
+353894                     'TGLExt.OPassoEOLindblad.o_nome_fica_inteiro_no_lindblad',
+353895                     'TGLExt.OPassoEOLindblad.o_passo_da_formula_na_populacao',
+353896                     'TGLExt.OPassoEOLindblad.passoDaFormula',
+353897                     'TGLExt.OPassoEOLindblad.viola',
+353898                     'TGLExt.OPrazoDoFecho.a_resposta_em_prazo_contado',
+353899                     'TGLExt.OPrazoDoFecho.a_sucessao_do_fecho_para',
+353900                     'TGLExt.OPrazoDoFecho.est',
+353901                     'TGLExt.OPrazoDoFecho.est_fica',
+353902                     'TGLExt.OPrazoDoFecho.est_fica._f',
+353903                     'TGLExt.OPrazoDoFecho.est_fica.match_1_1',
+353904                     'TGLExt.OPrazoDoFecho.est_passa',
+353905                     'TGLExt.OPrazoDoFecho.flat_len',
+353906                     'TGLExt.OPrazoDoFecho.flat_len._f',
+353907                     'TGLExt.OPrazoDoFecho.flat_len.match_1_1',
+353908                     'TGLExt.OPrazoDoFecho.listas',
+353909                     'TGLExt.OPrazoDoFecho.listas._f',
+353910                     'TGLExt.OPrazoDoFecho.listas._unsafe_rec',
+353911                     'TGLExt.OPrazoDoFecho.listas_length',
+353912                     'TGLExt.OPrazoDoFecho.listas_length._f',
+353913                     'TGLExt.OPrazoDoFecho.listas_length.match_1_1',
+353914                     'TGLExt.OPrazoDoFecho.mem_listas',
+353915                     'TGLExt.OPrazoDoFecho.mem_listas._f',
+353916                     'TGLExt.OPrazoDoFecho.mem_listas.match_1_1',
+353917                     'TGLExt.OPrazoDoFecho.mem_res_n',
+353918                     'TGLExt.OPrazoDoFecho.no_universo',
+353919                     'TGLExt.OPrazoDoFecho.no_universo._f',
+353920                     'TGLExt.OPrazoDoFecho.no_universo.match_1_1',
+353921                     'TGLExt.OPrazoDoFecho.o_tamanho_do_fecho',
+353922                     'TGLExt.OPrazoDoFecho.para_ou_cresce',
+353923                     'TGLExt.OPrazoDoFecho.para_ou_cresce._f',
+353924                     'TGLExt.OPrazoDoFecho.para_ou_cresce.match_1_1',
+353925                     'TGLExt.OPrazoDoFecho.parado_fica',
+353926                     'TGLExt.OPrazoDoFecho.parado_fica._f',
+353927                     'TGLExt.OPrazoDoFecho.parado_fica.match_1_1',
+353928                     'TGLExt.OPrazoDoFecho.passoK_sub',
+353929                     'TGLExt.OPrazoDoFecho.prazo',
+353930                     'TGLExt.OSemigrupoDeLindbladDaFronteira.Dn',
+353931                     'TGLExt.OSemigrupoDeLindbladDaFronteira.Dn_adjunto',
+353932                     'TGLExt.OSemigrupoDeLindbladDaFronteira.a_forma_de_kraus_do_semigrupo',
+353933                     'TGLExt.OSemigrupoDeLindbladDaFronteira.a_lei_do_semigrupo',
+353934                     'TGLExt.OSemigrupoDeLindbladDaFronteira.a_lei_do_semigrupo_geral',
+353935                     'TGLExt.OSemigrupoDeLindbladDaFronteira.a_positividade_e_completa',
+353936                     'TGLExt.OSemigrupoDeLindbladDaFronteira.a_raiz_ao_quadrado',
+353937                     'TGLExt.OSemigrupoDeLindbladDaFronteira.coef',
+353938                     'TGLExt.OSemigrupoDeLindbladDaFronteira.coef_nonneg',
+353939                     'TGLExt.OSemigrupoDeLindbladDaFronteira.geradorDe',
+353940                     'TGLExt.OSemigrupoDeLindbladDaFronteira.gerador_e_geradorDe',
+353941                     'TGLExt.OSemigrupoDeLindbladDaFronteira.no_produto_o_semigrupo_age_so_no_primeiro_fator',
+353942                     'TGLExt.OSemigrupoDeLindbladDaFronteira.no_tempo_zero',
+353943                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_atrator_com_K_qualquer',
+353944                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_gerador_com_K_qualquer',
+353945                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_gerador_e_a_derivada',
+353946                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_salto_geral_e_a_raiz',
+353947                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_semigrupo_geral_preserva_a_positividade',
+353948                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_semigrupo_geral_preserva_o_traco',
+353949                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_semigrupo_preserva_a_positividade',
+353950                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_semigrupo_preserva_o_traco',
+353951                     'TGLExt.OSemigrupoDeLindbladDaFronteira.o_semigrupo_vai_ao_atrator',
+353952                     'TGLExt.OSemigrupoDeLindbladDaFronteira.peso',
+353953                     'TGLExt.OSemigrupoDeLindbladDaFronteira.quad',
+353954                     'TGLExt.OSemigrupoDeLindbladDaFronteira.raizDe',
+353955                     'TGLExt.OSemigrupoDeLindbladDaFronteira.semigrupo',
+353956                     'TGLExt.OSemigrupoDeLindbladDaFronteira.semigrupoDe',
+353957                     'TGLExt.OSemigrupoDeLindbladDaFronteira.semigrupo_apply',
+353958                     'TGLExt.OSemigrupoDeLindbladDaFronteira.taxa',
+353959                     'TGLExt.OSemigrupoDeLindbladDaFronteira.taxa_comm',
+353960                     'TGLExt.OSemigrupoDeLindbladDaFronteira.termo_apply',
+353961                     'TGLExt.OSemigrupoDeLindbladDaFronteira.todo_K_positivo_se_diagonaliza',
+353962                     'TGLExt.OTauEstrelaNaCunha.escalaBW_ne_zero',
+353963                     'TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_em_tau_estrela',
+353964                     'TGLExt.OTauEstrelaNaCunha.o_fluxo_modular_no_tempo_proprio',
+353965                     'TGLExt.OTrianguloAberto.a_face_que_cai',
+353966                     'TGLExt.OTrianguloAberto.a_regra_da_seta_le_o_sentido',
+353967                     'TGLExt.OTrianguloAberto.a_regra_da_seta_le_o_sentido._f',
+353968                     'TGLExt.OTrianguloAberto.a_regra_da_seta_le_o_sentido.match_1_1',
+353969                     'TGLExt.OTrianguloAberto.a_seta_preserva_o_sentido',
+353970                     'TGLExt.OTrianguloAberto.bool_dist',
+353971                     'TGLExt.OTrianguloAberto.bool_dist2',
+353972                     'TGLExt.OTrianguloAberto.cota',
+353973                     'TGLExt.OTrianguloAberto.cota_eq',
+353974                     'TGLExt.OTrianguloAberto.cota_mono',
+353975                     'TGLExt.OTrianguloAberto.cruz',
+353976                     'TGLExt.OTrianguloAberto.cruz_length',
+353977                     'TGLExt.OTrianguloAberto.cruz_length._f',
+353978                     'TGLExt.OTrianguloAberto.cruz_length.match_1_1',
+353979                     'TGLExt.OTrianguloAberto.custo',
+353980                     'TGLExt.OTrianguloAberto.custo_mono',
+353981                     'TGLExt.OTrianguloAberto.elim',
+353982                     'TGLExt.OTrianguloAberto.elim_length',
+353983                     'TGLExt.OTrianguloAberto.em_oito_nenhuma_face_cai_sozinha',
+353984                     'TGLExt.OTrianguloAberto.fecha',
+353985                     'TGLExt.OTrianguloAberto.fecha._f',
+353986                     'TGLExt.OTrianguloAberto.fecha._unsafe_rec',
+353987                     'TGLExt.OTrianguloAberto.fixaC_length',
+353988                     'TGLExt.OTrianguloAberto.fixaC_length._f',
+353989                     'TGLExt.OTrianguloAberto.fixaC_length.match_1_1',
+353990                     'TGLExt.OTrianguloAberto.fixa_length',
+353991                     'TGLExt.OTrianguloAberto.fixa_length._f',
+353992                     'TGLExt.OTrianguloAberto.fixa_length.match_1_1',
+353993                     'TGLExt.OTrianguloAberto.largura_da_seta',
+353994                     'TGLExt.OTrianguloAberto.lim_elim',
+353995                     'TGLExt.OTrianguloAberto.lits',
+353996                     'TGLExt.OTrianguloAberto.lits_length',
+353997                     'TGLExt.OTrianguloAberto.mem_cruz',
+353998                     'TGLExt.OTrianguloAberto.mem_fixa',
+353999                     'TGLExt.OTrianguloAberto.mem_fixa._f',
+354000                     'TGLExt.OTrianguloAberto.mem_fixa.match_1_1',
+354001                     'TGLExt.OTrianguloAberto.mem_lits',
+354002                     'TGLExt.OTrianguloAberto.mem_resto',
+354003                     'TGLExt.OTrianguloAberto.mem_resto._f',
+354004                     'TGLExt.OTrianguloAberto.mem_resto.match_1_1',
+354005                     'TGLExt.OTrianguloAberto.mem_toca',
+354006                     'TGLExt.OTrianguloAberto.mem_toca._f',
+354007                     'TGLExt.OTrianguloAberto.mem_toca.match_1_1',
+354008                     'TGLExt.OTrianguloAberto.mem_todas',
+354009                     'TGLExt.OTrianguloAberto.mem_todas.match_1_1',
+354010                     'TGLExt.OTrianguloAberto.nao_toca_nao_cumpre',
+354011                     'TGLExt.OTrianguloAberto.nao_toca_nao_cumpre._f',
+354012                     'TGLExt.OTrianguloAberto.nao_toca_nao_cumpre.match_1_1',
+354013                     'TGLExt.OTrianguloAberto.o_quadrilatero_acontece',
+354014                     'TGLExt.OTrianguloAberto.o_relogio_do_triangulo_aberto',
+354015                     'TGLExt.OTrianguloAberto.o_relogio_do_triangulo_aberto._f',
+354016                     'TGLExt.OTrianguloAberto.o_relogio_do_triangulo_aberto.match_1_1',
+354017                     'TGLExt.OTrianguloAberto.o_triangulo_aberto_se_fecha',
+354018                     'TGLExt.OTrianguloAberto.o_triangulo_fechado_vira_quadrilatero',
+354019                     'TGLExt.OTrianguloAberto.o_triangulo_perde_um_lado',
+354020                     'TGLExt.OTrianguloAberto.o_triangulo_perde_um_lado._f',
+354021                     'TGLExt.OTrianguloAberto.o_triangulo_perde_um_lado.match_1_1',
+354022                     'TGLExt.OTrianguloAberto.o_zero_absoluto_sao_as_duas_faces_caidas',
+354023                     'TGLExt.OTrianguloAberto.oito',
+354024                     'TGLExt.OTrianguloAberto.oito_nao_tem_nome',
+354025                     'TGLExt.OTrianguloAberto.oito_nas_tres_letras',
+354026                     'TGLExt.OTrianguloAberto.oito_pela_seta',
+354027                     'TGLExt.OTrianguloAberto.os_triangulos_abertos_sao_poucos',
+354028                     'TGLExt.OTrianguloAberto.parte',
+354029                     'TGLExt.OTrianguloAberto.parte._f',
+354030                     'TGLExt.OTrianguloAberto.parte.match_1_1',
+354031                     'TGLExt.OTrianguloAberto.resto',
+354032                     'TGLExt.OTrianguloAberto.resto._f',
+354033                     'TGLExt.OTrianguloAberto.resto._unsafe_rec',
+354034                     'TGLExt.OTrianguloAberto.resto_length',
+354035                     'TGLExt.OTrianguloAberto.resto_length._f',
+354036                     'TGLExt.OTrianguloAberto.resto_length.match_1_1',
+354037                     'TGLExt.OTrianguloAberto.sat_dedup',
+354038                     'TGLExt.OTrianguloAberto.toca',
+354039                     'TGLExt.OTrianguloAberto.toca._f',
+354040                     'TGLExt.OTrianguloAberto.toca._unsafe_rec',
+354041                     'TGLExt.OTrianguloAberto.tocaC',
+354042                     'TGLExt.OTrianguloAberto.toca_length',
+354043                     'TGLExt.OTrianguloAberto.toca_length._f',
+354044                     'TGLExt.OTrianguloAberto.toca_length.match_1_1',
+354045                     'TGLExt.OTrianguloAberto.todas',
+354046                     'TGLExt.OTrianguloAberto.todas_length',
+354047                     'TGLExt.OTrianguloAberto.ver_cola',
+354048                     'TGLExt.OTrianguloAberto.ver_cola._f',
+354049                     'TGLExt.OTrianguloAberto.ver_cola.match_1_1',
+354050                     'TGLExt.OTrianguloAberto.ver_cons',
+354051                     'TGLExt.OTrianguloAberto.ver_cruz',
+354052                     'TGLExt.OTrianguloAberto.ver_cruz._f',
+354053                     'TGLExt.OTrianguloAberto.ver_cruz.match_1_1',
+354054                     'TGLExt.OTrianguloAberto.ver_elim',
+354055                     'TGLExt.OTrianguloAberto.ver_mem_congr',
+354056                     'TGLExt.ADobraComoCondicaoDeLeitura.dobrada',
+354057                     'TGLExt.ADobraComoCondicaoDeLeitura.face',
+354058                     'TGLExt.ADobraComoCondicaoDeLeitura.nomeDaDobra',
+354059                     'TGLExt.ADobraComoCondicaoDeLeitura.nome_le',
+354060                     'TGLExt.ADobraComoCondicaoDeLeitura.semDobra',
+354061                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_a_sucessao_e_a_inscricao',
+354062                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_a_sucessao_e_a_inscricao._f',
+354063                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_a_sucessao_e_a_inscricao.match_1_1',
+354064                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_ha_nome',
+354065                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_nao_ha_seta',
+354066                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_o_nome_esta_escrito',
+354067                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_dobra_o_passo_para',
+354068                     'TGLExt.ADobraComoCondicaoDeLeitura.sem_nome_ha_dobra',
+354069                     'TGLExt.ADobraComoCondicaoDeLeitura.toda_seta_nasce_de_uma_dobra',
+354070                     'TGLExt.AEstrela.a_estrela_da_a_primeira_letra',
+354071                     'TGLExt.AEstrela.a_estrela_de_um_triangulo',
+354072                     'TGLExt.AEstrela.a_estrela_e_simetrica',
+354073                     'TGLExt.AEstrela.a_seta_guarda_a_simetria',
+354074                     'TGLExt.AEstrela.a_seta_sobre_a_estrela_e_simetrica',
+354075                     'TGLExt.AEstrela.espelho_da_estrela',
+354076                     'TGLExt.AEstrela.espelho_no_outro_lado',
+354077                     'TGLExt.AEstrela.estrela',
+354078                     'TGLExt.AEstrela.ler_a_estrela',
+354079                     'TGLExt.AEstrela.na_estrela_o_quadrilatero_acontece',
+354080                     'TGLExt.AEstrela.o_nome_nao_e_o_proprio_espelho',
+354081                     'TGLExt.AEstrela.o_nome_nao_e_o_proprio_espelho.match_1_1',
+354082                     'TGLExt.AEstrela.oito_e_fechado_pelo_espelho',
+354083                     'TGLExt.AEstrela.oposta_da_oposta',
+354084                     'TGLExt.AEstrela.oposta_da_oposta._f',
+354085                     'TGLExt.AEstrela.oposta_da_oposta.match_1_1',
+354086                     'TGLExt.AMaquinaComPosto.a_decisao_ocupa_o_posto_uma_vez',
+354087                     'TGLExt.AMaquinaComPosto.a_fronteira_e_o_ocupante_com_relogio',
+354088                     'TGLExt.AMaquinaComPosto.a_investidura_escreve_o_nome',
+354089                     'TGLExt.AMaquinaComPosto.a_investidura_escreve_o_nome._f',
+354090                     'TGLExt.AMaquinaComPosto.a_investidura_escreve_o_nome.match_1_1',
+354091                     'TGLExt.AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes',
+354092                     'TGLExt.AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes._f',
+354093                     'TGLExt.AMaquinaComPosto.a_investidura_ocupa_o_posto_n_vezes.match_1_1',
+354094                     'TGLExt.AMaquinaComPosto.a_pergunta_nao_cresce',
+354095                     'TGLExt.AMaquinaComPosto.com_o_sentido_no_posto_o_nome_e_escrito',
+354096                     'TGLExt.AMaquinaComPosto.decidePeloPosto',
+354097                     'TGLExt.AMaquinaComPosto.investe',
+354098                     'TGLExt.AMaquinaComPosto.investe._f',
+354099                     'TGLExt.AMaquinaComPosto.investe._unsafe_rec',
+354100                     'TGLExt.AMaquinaComPosto.o_ocupante_do_posto_e_unico',
+354101                     'TGLExt.AMaquinaComPosto.o_ocupante_do_posto_e_unico._f',
+354102                     'TGLExt.AMaquinaComPosto.o_ocupante_do_posto_e_unico.match_1_1',
+354103                     'TGLExt.AMaquinaComPosto.o_sentido_ocupa_o_posto',
+354104                     'TGLExt.AProjecaoRealCaiNoIntervalo.a_projecao_real_cai_no_intervalo',
+354105                     'TGLExt.AProjecaoRealCaiNoIntervalo.aproxima',
+354106                     'TGLExt.AProjecaoRealCaiNoIntervalo.comut',
+354107                     'TGLExt.AProjecaoRealCaiNoIntervalo.estrela_de_sim',
+354108                     'TGLExt.AProjecaoRealCaiNoIntervalo.estrela_real',
+354109                     'TGLExt.AProjecaoRealCaiNoIntervalo.intervalo',
+354110                     'TGLExt.AProjecaoRealCaiNoIntervalo.intervalo_convexo',
+354111                     'TGLExt.AProjecaoRealCaiNoIntervalo.intervalo_fechado',
+354112                     'TGLExt.AProjecaoRealCaiNoIntervalo.re_le',
+354113                     'TGLExt.AProjecaoRealCaiNoIntervalo.re_sim',
+354114                     'TGLExt.AProjecaoRealCaiNoIntervalo.sim_de_estrela',
+354115                     'TGLExt.AProjecaoRealCaiNoIntervalo.smul_mem_vN',
+354116                     'TGLExt.AProjecaoRealCaiNoIntervalo.troca',
+354117                     'TGLExt.AProjecaoRealCaiNoIntervalo.zero_no_intervalo',
+354118                     'TGLExt.ODoisLadosEmPrazo.a_seta_de_dois_lados_tem_dois_lados',
+354119                     'TGLExt.ODoisLadosEmPrazo.dois_lados_na_sucessao',
+354120                     'TGLExt.ODoisLadosEmPrazo.dois_lados_na_sucessao._f',
+354121                     'TGLExt.ODoisLadosEmPrazo.dois_lados_na_sucessao.match_1_1',
+354122                     'TGLExt.ODoisLadosEmPrazo.no_triangulo_aberto_o_truncamento_nao_corta',
+354123                     'TGLExt.ODoisLadosEmPrazo.o_triangulo_aberto_em_prazo_contado',
+354124                     'TGLExt.ODoisLadosEmPrazo.tira_cons_le',
+354125                     'TGLExt.ODoisLadosEmPrazo.tira_cons_self',
+354126                     'TGLExt.ODoisLadosEmPrazo.tira_curta',
+354127                     'TGLExt.ODoisLadosEmPrazo.tira_curta._f',
+354128                     'TGLExt.ODoisLadosEmPrazo.tira_curta.match_1_1',
+354129                     'TGLExt.ODoisLadosEmPrazo.tira_le',
+354130                     'TGLExt.OGravitonEAImagemDaLeitura.a_decomposicao_pelos_cantos',
+354131                     'TGLExt.OGravitonEAImagemDaLeitura.a_decomposicao_pelos_cantos._abel_1_1',
+354132                     'TGLExt.OGravitonEAImagemDaLeitura.a_derivada_no_zero_se_anula_na_imagem',
+354133                     'TGLExt.OGravitonEAImagemDaLeitura.a_derivada_no_zero_se_anula_na_leitura_dos_cantos',
+354134                     'TGLExt.OGravitonEAImagemDaLeitura.a_imagem_da_leitura_e_o_nucleo_do_gerador',
+354135                     'TGLExt.OGravitonEAImagemDaLeitura.a_imagem_e_o_fixo',
+354136                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_atravessa_o_transporte',
+354137                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_do_fluxo',
+354138                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_do_fluxo._abel_1_1',
+354139                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_e_idempotente',
+354140                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_fixa_sse_sem_coerencia',
+354141                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_pelos_cantos_e_idempotente',
+354142                     'TGLExt.OGravitonEAImagemDaLeitura.a_leitura_pelos_cantos_e_idempotente._abel_1_1',
+354143                     'TGLExt.OGravitonEAImagemDaLeitura.a_taxa_se_anula_sse',
+354144                     'TGLExt.OGravitonEAImagemDaLeitura.fluxoDe',
+354145                     'TGLExt.OGravitonEAImagemDaLeitura.leitura',
+354146                     'TGLExt.OGravitonEAImagemDaLeitura.leituraDe',
+354147                     'TGLExt.OGravitonEAImagemDaLeitura.leitura_apply',
+354148                     'TGLExt.OGravitonEAImagemDaLeitura.o_atrator_do_idempotente',
+354149                     'TGLExt.OGravitonEAImagemDaLeitura.o_canto_da_leitura',
+354150                     'TGLExt.OGravitonEAImagemDaLeitura.o_canto_da_leitura._abel_1_1',
+354151                     'TGLExt.OGravitonEAImagemDaLeitura.o_fluxo_no_tempo_zero',
+354152                     'TGLExt.OGravitonEAImagemDaLeitura.o_fluxo_tende_a_leitura',
+354153                     'TGLExt.OGravitonEAImagemDaLeitura.o_gerador_do_idempotente',
+354154                     'TGLExt.OGravitonEAImagemDaLeitura.o_gerador_e_a_derivada_do_fluxo',
+354155                     'TGLExt.OGravitonEAImagemDaLeitura.o_gerador_no_fluxo',
+354156                     'TGLExt.OGravitonEAImagemDaLeitura.o_ponto_fixo_do_transporte',
+354157                     'TGLExt.OGravitonEAImagemDaLeitura.o_salto_e_autoadjunto',
+354158                     'TGLExt.OGravitonEAImagemDaLeitura.o_transporte_fixa_a_imagem',
+354159                     'TGLExt.OGravitonEAImagemDaLeitura.o_transporte_tende_a_leitura',
+354160                     'TGLExt.OGravitonEAImagemDaLeitura.saltoDe',
+354161                     'TGLExt.OPocoEAFronteira.a_correcao',
+354162                     'TGLExt.OPocoEAFronteira.a_leitura_do_poco',
+354163                     'TGLExt.OPocoEAFronteira.a_morte_e_exata',
+354164                     'TGLExt.OPocoEAFronteira.a_morte_le_as_duas_faces',
+354165                     'TGLExt.OPocoEAFronteira.a_transicao_completa',
+354166                     'TGLExt.OPocoEAFronteira.as_tres_obrigacoes',
+354167                     'TGLExt.OPocoEAFronteira.corta',
+354168                     'TGLExt.OPocoEAFronteira.corta_corta',
+354169                     'TGLExt.OPocoEAFronteira.depois_da_morte_a_letra_nao_e_lida',
+354170                     'TGLExt.OPocoEAFronteira.dois_pocos',
+354171                     'TGLExt.OPocoEAFronteira.k_pocos',
+354172                     'TGLExt.OPocoEAFronteira.k_pocos._f',
+354173                     'TGLExt.OPocoEAFronteira.k_pocos.match_1_1',
+354174                     'TGLExt.OPocoEAFronteira.mata',
+354175                     'TGLExt.OPocoEAFronteira.o_ciclo_aux',
+354176                     'TGLExt.OPocoEAFronteira.o_ciclo_aux._f',
+354177                     'TGLExt.OPocoEAFronteira.o_ciclo_aux.match_1_1',
+354178                     'TGLExt.OPocoEAFronteira.o_ciclo_das_n_mortes',
+354179                     'TGLExt.OPocoEAFronteira.o_ciclo_decide',
+354180                     'TGLExt.OPocoEAFronteira.o_decaimento_nao_termina',
+354181                     'TGLExt.OPocoEAFronteira.o_poco_guarda_o_referente',
+354182                     'TGLExt.OPocoEAFronteira.o_poco_um_nao_sacrifica',
+354183                     'TGLExt.OPocoEAFronteira.o_poco_um_nao_sacrifica._abel_1_1',
+354184                     'TGLExt.OPocoEAFronteira.o_poco_zero_e_a_leitura',
+354185                     'TGLExt.OPocoEAFronteira.o_que_sobra',
+354186                     'TGLExt.OPocoEAFronteira.o_referente_relido',
+354187                     'TGLExt.OPocoEAFronteira.poco',
+354188                     'TGLExt.OPocoEAFronteira.referenteDe',
+354189                     'TGLExt.OTerceiroLadoNaoFecha.a_cerca_e_fechada',
+354190                     'TGLExt.OTerceiroLadoNaoFecha.a_cerca_guarda_a_entrada',
+354191                     'TGLExt.OTerceiroLadoNaoFecha.a_sucessao_fica_na_cerca',
+354192                     'TGLExt.OTerceiroLadoNaoFecha.a_sucessao_fica_na_cerca._f',
+354193                     'TGLExt.OTerceiroLadoNaoFecha.a_sucessao_fica_na_cerca.match_1_1',
+354194                     'TGLExt.OTerceiroLadoNaoFecha.a_vazia_nao_esta_na_cerca',
+354195                     'TGLExt.OTerceiroLadoNaoFecha.cerca',
+354196                     'TGLExt.OTerceiroLadoNaoFecha.checkBit',
+354197                     'TGLExt.OTerceiroLadoNaoFecha.incompatible',
+354198                     'TGLExt.OTerceiroLadoNaoFecha.na_largura_tres_a_reciproca_falha',
+354199                     'TGLExt.OTerceiroLadoNaoFecha.o_terceiro_lado_nao_fecha_na_largura_tres',
+354200                     'TGLExt.OTerceiroLadoNaoFecha.parity_bit',
+354201                     'TGLExt.OTerceiroLadoNaoFecha.tetra',
+354202                     'TGLExt.OTerceiroLadoNaoFecha.tetra_sem_nome',
+354203                     'TGLExt.OTerceiroLadoNaoFecha.vertex',
+354204                     'TGLExt.OTerceiroLadoNaoFecha.vertex_read',
+354205                     'TGLExt.OTetoDoCorte.Pk',
+354206                     'TGLExt.OTetoDoCorte.Pk_fixaC',
+354207                     'TGLExt.OTetoDoCorte.Pk_fixaC._f',
+354208                     'TGLExt.OTetoDoCorte.Pk_fixaC.match_1_1',
+354209                     'TGLExt.OTetoDoCorte.a_camada_cabe_no_corte',
+354210                     'TGLExt.OTetoDoCorte.a_largura_nao_passa_do_corte',
+354211                     'TGLExt.OTetoDoCorte.camada',
+354212                     'TGLExt.OTetoDoCorte.camada._f',
+354213                     'TGLExt.OTetoDoCorte.camada._unsafe_rec',
+354214                     'TGLExt.OTetoDoCorte.camada_mem',
+354215                     'TGLExt.OTetoDoCorte.camada_nodup',
+354216                     'TGLExt.OTetoDoCorte.camada_nodup.match_1_1',
+354217                     'TGLExt.OTetoDoCorte.conta',
+354218                     'TGLExt.OTetoDoCorte.conta._f',
+354219                     'TGLExt.OTetoDoCorte.conta._unsafe_rec',
+354220                     'TGLExt.OTetoDoCorte.conta_le',
+354221                     'TGLExt.OTetoDoCorte.conta_le._f',
+354222                     'TGLExt.OTetoDoCorte.conta_le.match_1_1',
+354223                     'TGLExt.OTetoDoCorte.fixa_sem_toque',
+354224                     'TGLExt.OTetoDoCorte.fixa_sem_toque._f',
+354225                     'TGLExt.OTetoDoCorte.fixa_sem_toque.match_1_1',
+354226                     'TGLExt.OTetoDoCorte.fixa_vivo',
+354227                     'TGLExt.OTetoDoCorte.fixa_vivo._f',
+354228                     'TGLExt.OTetoDoCorte.fixa_vivo.match_1_1',
+354229                     'TGLExt.OTetoDoCorte.largura',
+354230                     'TGLExt.OTetoDoCorte.mascara',
+354231                     'TGLExt.OTetoDoCorte.mascara._f',
+354232                     'TGLExt.OTetoDoCorte.mascara._unsafe_rec',
+354233                     'TGLExt.OTetoDoCorte.mascara_length',
+354234                     'TGLExt.OTetoDoCorte.mascara_length._f',
+354235                     'TGLExt.OTetoDoCorte.mascara_length.match_1_1',
+354236                     'TGLExt.OTetoDoCorte.mascaradas',
+354237                     'TGLExt.OTetoDoCorte.mascaradas._f',
+354238                     'TGLExt.OTetoDoCorte.mascaradas._unsafe_rec',
+354239                     'TGLExt.OTetoDoCorte.mascaradas_length',
+354240                     'TGLExt.OTetoDoCorte.mascaradas_length._f',
+354241                     'TGLExt.OTetoDoCorte.mascaradas_length.match_1_1',
+354242                     'TGLExt.OTetoDoCorte.mask_get',
+354243                     'TGLExt.OTetoDoCorte.mask_get._f',
+354244                     'TGLExt.OTetoDoCorte.mask_get.match_1_1',
+354245                     'TGLExt.OTetoDoCorte.mem_camada',
+354246                     'TGLExt.OTetoDoCorte.mem_camada._f',
+354247                     'TGLExt.OTetoDoCorte.mem_camada.match_1_1',
+354248                     'TGLExt.OTetoDoCorte.mem_fixaC',
+354249                     'TGLExt.OTetoDoCorte.mem_fixaC._f',
+354250                     'TGLExt.OTetoDoCorte.mem_fixaC.match_1_1',
+354251                     'TGLExt.OTetoDoCorte.mem_mascaradas',
+354252                     'TGLExt.OTetoDoCorte.mem_mascaradas._f',
+354253                     'TGLExt.OTetoDoCorte.mem_mascaradas.match_1_1',
+354254                     'TGLExt.OTetoDoCorte.norm',
+354255                     'TGLExt.OTetoDoCorte.normN',
+354256                     'TGLExt.OTetoDoCorte.norm_eq_nil',
+354257                     'TGLExt.OTetoDoCorte.norm_vazio',
+354258                     'TGLExt.OTetoDoCorte.o_leitor_por_camadas_le_o_sentido',
+354259                     'TGLExt.OTetoDoCorte.o_relogio_cabe_na_largura',
+354260                     'TGLExt.OTetoDoCorte.o_relogio_cabe_na_largura._f',
+354261                     'TGLExt.OTetoDoCorte.o_relogio_cabe_na_largura.match_1_1',
+354262                     'TGLExt.OTetoDoCorte.oc',
+354263                     'TGLExt.OTetoDoCorte.oc_fixa',
+354264                     'TGLExt.OTetoDoCorte.passo',
+354265                     'TGLExt.OTetoDoCorte.relogio',
+354266                     'TGLExt.OTetoDoCorte.relogio._f',
+354267                     'TGLExt.OTetoDoCorte.relogio._unsafe_rec',
+354268                     'TGLExt.OTetoDoCorte.res',
+354269                     'TGLExt.OTetoDoCorte.res._f',
+354270                     'TGLExt.OTetoDoCorte.res._unsafe_rec',
+354271                     'TGLExt.OTetoDoCorte.res_append',
+354272                     'TGLExt.OTetoDoCorte.res_append._f',
+354273                     'TGLExt.OTetoDoCorte.res_append.match_1_1',
+354274                     'TGLExt.OTetoDoCorte.res_congr',
+354275                     'TGLExt.OTetoDoCorte.res_congr._f',
+354276                     'TGLExt.OTetoDoCorte.res_congr.match_1_1',
+354277                     'TGLExt.OTetoDoCorte.res_um',
+354278                     'TGLExt.OTetoDoCorte.res_vivo',
+354279                     'TGLExt.OTetoDoCorte.res_vivo._f',
+354280                     'TGLExt.OTetoDoCorte.res_vivo.match_1_1',
+354281                     'TGLExt.OTetoDoCorte.residuo_vivo',
+354282                     'TGLExt.OTetoDoCorte.tem_nome_sse_camada',
+354283                     'TGLExt.OTetoDoCorte.vazia_fica',
+354284                     'TGLExt.OTetoDoCorte.vazia_fica._f',
+354285                     'TGLExt.OTetoDoCorte.vazia_fica.match_1_1',
+354286                     'TGLExt.OTetoDoCorte.ver_res',
+354287                     'TGLExt.OTetoDoCorte.ver_res._f',
+354288                     'TGLExt.OTetoDoCorte.ver_res.match_1_1',
+354289                     'TGLExt.OTetoDoCorte.viva',
+354290                     'TGLExt.OTetoDoCorte.vivo',
+354291                     'TGLExt.OTetoDoCorte.vivo_zero',
+354292                     'TGLExt.OTracoDosBlocosDisjuntos.SoLetrasDe',
+354293                     'TGLExt.OTracoDosBlocosDisjuntos.SoLetrasForaDe',
+354294                     'TGLExt.OTracoDosBlocosDisjuntos.Z',
+354295                     'TGLExt.OTracoDosBlocosDisjuntos.afirma',
+354296                     'TGLExt.OTracoDosBlocosDisjuntos.com_uma_letra_partilhada_o_produto_falha',
+354297                     'TGLExt.OTracoDosBlocosDisjuntos.custo_append',
+354298                     'TGLExt.OTracoDosBlocosDisjuntos.custo_congr',
+354299                     'TGLExt.OTracoDosBlocosDisjuntos.mix',
+354300                     'TGLExt.OTracoDosBlocosDisjuntos.nega',
+354301                     'TGLExt.OTracoDosBlocosDisjuntos.o_traco_do_passo_dos_blocos_disjuntos',
+354302                     'TGLExt.OTracoDosBlocosDisjuntos.o_traco_dos_blocos_disjuntos',
+354303                     'TGLExt.OTracoDosBlocosDisjuntos.satisfeita_congr',
+354304                     'TGLExt.OTracoDosBlocosDisjuntos.soma_em_uma_letra',
+354305                     'TGLExt.OTracoDosBlocosDisjuntos.troca',
+354306                     'TGLExt.OTracoDosBlocosDisjuntos.troca_involutiva',
+354307                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto',
+354308                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto._sizeOf_1',
+354309                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto._sizeOf_inst',
+354310                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.betatgl',
+354311                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.casesOn',
+354312                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.ctorIdx',
+354313                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk',
+354314                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk._flat_ctor',
+354315                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk.inj',
+354316                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk.injEq',
+354317                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk.noConfusion',
+354318                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.mk.sizeOf_spec',
+354319                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.noConfusion',
+354320                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.noConfusionType',
+354321                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.positivo',
+354322                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.rec',
+354323                     'TGLExt.AOcupacaoEmRuntime.ConvencaoDoAto.recOn',
+354324                     'TGLExt.AOcupacaoEmRuntime.a_convencao_nao_distingue_o_ocupante',
+354325                     'TGLExt.AOcupacaoEmRuntime.a_recusa_nao_se_confere',
+354326                     'TGLExt.AOcupacaoEmRuntime.com_o_sentido_no_posto_a_conferencia_e_o_sentido',
+354327                     'TGLExt.AOcupacaoEmRuntime.confere',
+354328                     'TGLExt.AOcupacaoEmRuntime.custo',
+354329                     'TGLExt.AOcupacaoEmRuntime.investe_do_sentido',
+354330                     'TGLExt.AOcupacaoEmRuntime.investe_do_sentido._f',
+354331                     'TGLExt.AOcupacaoEmRuntime.investe_do_sentido.match_1_1',
+354332                     'TGLExt.AOcupacaoEmRuntime.mudo',
+354333                     'TGLExt.AOcupacaoEmRuntime.o_verdadeiro_se_confere_em_runtime',
+354334                     'TGLExt.AOcupacaoEmRuntime.quem_cumpre_as_duas_leis_e_conferido',
+354335                     'TGLExt.AOcupacaoEmRuntime.refutar_o_ocupante_e_tira_lo_do_posto',
+354336                     'TGLExt.AOcupacaoEmRuntime.sob_a_convencao_a_decisao_custa_betatgl',
+354337                     'TGLExt.AOcupacaoEmRuntime.sob_a_convencao_a_investidura_custa_n_betatgl',
+354338                     'TGLExt.AResolucaoDoPsibitEmH4.Omega_e_bell',
+354339                     'TGLExt.AResolucaoDoPsibitEmH4.Ppar',
+354340                     'TGLExt.AResolucaoDoPsibitEmH4.Ppar_autoadjunto',
+354341                     'TGLExt.AResolucaoDoPsibitEmH4.Ppar_e_o_projetor_do_par',
+354342                     'TGLExt.AResolucaoDoPsibitEmH4.Ppar_idempotente',
+354343                     'TGLExt.AResolucaoDoPsibitEmH4.a_taxa_da_dobra',
+354344                     'TGLExt.AResolucaoDoPsibitEmH4.a_taxa_da_trava_simples',
+354345                     'TGLExt.AResolucaoDoPsibitEmH4.a_trava_aterra_o_par',
+354346                     'TGLExt.AResolucaoDoPsibitEmH4.a_trava_guarda_os_outros_tres',
+354347                     'TGLExt.AResolucaoDoPsibitEmH4.a_trava_so_se_anula_na_reta_do_par',
+354348                     'TGLExt.AResolucaoDoPsibitEmH4.com_a_trava_simples_o_fator_e_meio_beta',
+354349                     'TGLExt.AResolucaoDoPsibitEmH4.o_complemento_e_idempotente',
+354350                     'TGLExt.AResolucaoDoPsibitEmH4.o_fluxo_da_dobra',
+354351                     'TGLExt.AResolucaoDoPsibitEmH4.o_par_volta_inteiro_com_um_menos_beta',
+354352                     'TGLExt.AResolucaoDoPsibitEmH4.o_passo_devolve_o_inteiro_possivel',
+354353                     'TGLExt.AResolucaoDoPsibitEmH4.o_passo_volta_inteiro',
+354354                     'TGLExt.AResolucaoDoPsibitEmH4.o_traco_da_leitura',
+354355                     'TGLExt.AResolucaoDoPsibitEmH4.o_traco_do_par',
+354356                     'TGLExt.AResolucaoDoPsibitEmH4.o_vinculo_e_trifasico_com_aterramento',
+354357                     'TGLExt.AResolucaoDoPsibitEmH4.trava',
+354358                     'PaidCut418.accepts_iff',
+354359                     'PaidCut418.advance',
+354360                     'PaidCut418.advance_paid',
+354361                     'PaidCut418.budget',
+354362                     'PaidCut418.children',
+354363                     'PaidCut418.children_count',
+354364                     'PaidCut418.correct',
+354365                     'PaidCut418.crossing',
+354366                     'PaidCut418.enough_bits',
+354367                     'PaidCut418.filterLast',
+354368                     'PaidCut418.filterLast._f',
+354369                     'PaidCut418.filterLast._unsafe_rec',
+354370                     'PaidCut418.filter_spec',
+354371                     'PaidCut418.generated_size',
+354372                     'PaidCut418.log_width',
+354373                     'PaidCut418.lookup',
+354374                     'PaidCut418.lookup._f',
+354375                     'PaidCut418.lookup._unsafe_rec',
+354376                     'PaidCut418.lookup_spec',
+354377                     'PaidCut418.mass',
+354378                     'PaidCut418.paid',
+354379                     'PaidCut418.pays_crossing',
+354380                     'PaidCut418.pays_layer',
+354381                     'PaidCut418.record_size',
+354382                     'PaidCut418.run',
+354383                     'PaidCut418.run._f',
+354384                     'PaidCut418.run._unsafe_rec',
+354385                     'PaidCut418.run_paid',
+354386                     'PaidCut418.run_spec',
+354387                     'PaidCut418.short_child',
+354388                     'PaidCut418.short_child._f',
+354389                     'PaidCut418.short_child.match_1_1',
+354390                     'PaidCut418.short_clause',
+354391                     'PaidCut418.short_clause._f',
+354392                     'PaidCut418.short_clause.match_1_1',
+354393                     'PaidCut418.short_prefix',
+354394                     'PaidCut418.size',
+354395                     'PaidCut418.size_mass',
+354396                     'PaidCut418.solve',
+354397                     'PaidCut418.stable',
+354398                     'PaidCut418.unconditional',
+354399                     'TGLExt.OCorteDaJanela.a_janela_limita_a_largura',
+354400                     'TGLExt.OCorteDaJanela.conta_janela',
+354401                     'TGLExt.OCorteDaJanela.conta_janela._f',
+354402                     'TGLExt.OCorteDaJanela.conta_janela.match_1_1',
+354403                     'TGLExt.OCorteDaJanela.janela',
+354404                     'TGLExt.OCorteDaJanela.na_janela_o_leitor_por_camadas_le_o_sentido',
+354405                     'TGLExt.OCorteDaJanela.o_relogio_da_janela',
+354406                     'TGLExt.OCorteDaJanela.toda_formula_e_janela_do_seu_tamanho',
+354407                     'TGLExt.OFechoDaJanela.a_clausula_de_janela_e_curta',
+354408                     'TGLExt.OFechoDaJanela.a_clausula_de_janela_e_curta.match_1_1',
+354409                     'TGLExt.OFechoDaJanela.a_janela_em_prazo_contado',
+354410                     'TGLExt.OFechoDaJanela.a_seta_guarda_a_janela',
+354411                     'TGLExt.OFechoDaJanela.janelaC',
+354412                     'TGLExt.OFechoDaJanela.janela_na_sucessao',
+354413                     'TGLExt.OFechoDaJanela.janela_na_sucessao._f',
+354414                     'TGLExt.OFechoDaJanela.janela_na_sucessao.match_1_1',
+354415                     'TGLExt.OFechoDaJanela.na_janela_o_truncamento_nao_corta',
+354416                     'TGLExt.OFechoDaJanela.no_terceiro_lado_a_seta_tem_quatro',
+354417                     'TGLExt.OFechoDaJanela.no_terceiro_lado_o_truncamento_corta',
+354418                     'TGLExt.OFechoDaJanela.tres',
+354419                     'TGLExt.OGravitonDoKernelNoAtrator.M',
+354420                     'TGLExt.OGravitonDoKernelNoAtrator.a_derivada_no_zero_se_anula_no_graviton',
+354421                     'TGLExt.OGravitonDoKernelNoAtrator.a_leitura_do_conjugado',
+354422                     'TGLExt.OGravitonDoKernelNoAtrator.a_leitura_pelos_cantos_no_kernel',
+354423                     'TGLExt.OGravitonDoKernelNoAtrator.a_leitura_primitiva_e_o_graviton',
+354424                     'TGLExt.OGravitonDoKernelNoAtrator.a_leitura_primitiva_em_H4',
+354425                     'TGLExt.OGravitonDoKernelNoAtrator.emBool',
+354426                     'TGLExt.OGravitonDoKernelNoAtrator.hH',
+354427                     'TGLExt.OGravitonDoKernelNoAtrator.hP',
+354428                     'TGLExt.OGravitonDoKernelNoAtrator.o_atrator_e_gerado_pelo_graviton_e_pelo_conjugado',
+354429                     'TGLExt.OGravitonDoKernelNoAtrator.o_canto_do_atrator_e_o_graviton',
+354430                     'TGLExt.OGravitonDoKernelNoAtrator.o_centro_do_graviton_em_H4',
+354431                     'TGLExt.OGravitonDoKernelNoAtrator.o_centro_e_a_escada',
+354432                     'TGLExt.OGravitonDoKernelNoAtrator.o_centro_e_o_produto_das_duas_luzes',
+354433                     'TGLExt.OGravitonDoKernelNoAtrator.o_conjugado_e_o_produto_na_outra_ordem',
+354434                     'TGLExt.OGravitonDoKernelNoAtrator.o_graviton_esta_no_atrator',
+354435                     'TGLExt.OGravitonDoKernelNoAtrator.o_outro_canto',
+354436                     'TGLExt.OGravitonDoKernelNoAtrator.o_outro_canto._abel_1_1',
+354437                     'TGLExt.OGravitonDoKernelNoAtrator.o_posto_um_le_um_numero',
+354438                     'TGLExt.OGravitonDoKernelNoAtrator.o_transporte_tende_ao_graviton',
+354439                     'TGLExt.OGravitonDoKernelNoAtrator.projMinus_entries',
+354440                     'TGLExt.OGravitonDoKernelNoAtrator.vetBool',
+354441                     'TGLExt.OMeioEntreOsTriangulos.a_decisao_pelo_meio',
+354442                     'TGLExt.OMeioEntreOsTriangulos.a_letra_fica',
+354443                     'TGLExt.OMeioEntreOsTriangulos.a_palavra_alongada_ainda_le',
+354444                     'TGLExt.OMeioEntreOsTriangulos.as_letras_da_ocupacao',
 ````

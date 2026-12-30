@@ -1,981 +1,565 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 349 de 484 · reading edition, part 349 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 349 de 542 · reading edition, part 349 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 325.871 a 326.839 do um.py; bytes [63468186, 63541399) da fonte (o original exato desta faixa: `curl -L -r 63468186-63541398 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V415_NOMES_REGISTROS` (l. 326.252), `_V415_FONTES` (l. 326.253), `_V415_VERBATINS2` (l. 326.257), `_V415_BASE` (l. 326.258), `_v414_secao_tex` (l. 326.353), `_v414_rodar_specs` (l. 326.361), `_v414_sha256` (l. 326.381), `_v414_sha_path` (l. 326.385), `_v414_embedded_formal_hash` (l. 326.393), `_v414_input_path` (l. 326.407), `_v414_inputs_before` (l. 326.419), `_v414_external_inputs` (l. 326.454) e mais 15
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 326.225 a 326.777 do um.py; bytes [68782763, 68858846) da fonte (o original exato desta faixa: `curl -L -r 68782763-68858845 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0348.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0350.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0349.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-325871            'laço final, partindo do canto, cala embora a fórmula tenha solução [REAL]; nem a máscara da cláusula sem par nem o eixo de um só literal escolhem '
-325872            'em geral o lado útil; e, havendo solução, algum lado útil existe em todo eixo, escolhido pela própria solução (a_luz_sempre_tem_um_lado) [REAL].',
-325873            '[REAL] OSinalDeRetorno: o laço com retorno: quando o eixo da morte já está no span, em vez de calar, registra a primeira literal da cláusula sem '
-325874            'par cuja equação é nova e consistente com o espectro, e recomeça. Se uma solução serve o espectro, essa literal existe (o_sinal_de_retorno_existe) '
-325875            '[REAL]; o laço com retorno só responde com ponto de custo zero [REAL]; medido por decide, ele encontra a solução na fórmula de duas variáveis em '
-325876            'que o laço final calava, cala na fórmula sem solução e cala na de três variáveis, que tem solução [REAL].',
-325877            '[REAL] OCampoFalaPrimeiro: toda solução serve as equações das cláusulas unitárias, e registrá-las primeiro não exclui solução '
-325878            '(o_campo_fala_e_gratuito) [REAL]; quando nenhuma literal da cláusula sem par retorna, nenhuma solução serve o espectro daquele momento '
-325879            '(o_silencio_do_retorno_e_a_ausencia_da_luz) [REAL], o que não diz que a fórmula não tenha solução; medido por decide, com as unitárias primeiro o '
-325880            'processo ainda cala na fórmula de três variáveis, que tem solução [REAL].',
-325881            '[REAL] OFechoDoCampo: a propagação das literais forçadas (quando o espectro proíbe todas as literais de uma cláusula menos uma, a que resta é '
-325882            'registrada), conhecida dos resolvedores clássicos [KNOWN], escrita sobre o espectro: toda solução que serve o espectro serve o fecho '
-325883            '(o_fecho_e_gratuito) [REAL]; medido por decide, com o fecho primeiro o processo ainda cala na fórmula de três variáveis, que tem solução [REAL]. '
-325884            'Que este laço responda com eco quando há solução não vale em geral: as pedras AParedeDoLadoOposto e ACartografiaDaParede medem fórmulas em que ele '
-325885            'cala com solução existente.',
-325886            '[REAL] ATensaoFundamental: o laço da tensão registra, na cláusula sem par, a primeira literal de retorno que o campo não condena (registrá-la e '
-325887            'fazer o fecho não deixa cláusula com todas as literais proibidas). O filtro é sadio: uma literal condenada não deixa solução que sirva o espectro '
-325888            '(a_condenada_nao_tem_luz) [REAL]; havendo solução que serve o espectro, existe literal de retorno não condenada (o_retorno_limpo_existe) [REAL]; o '
-325889            'laço só responde com ponto de custo zero [REAL]; medido por decide, o processo da tensão encontra a solução na fórmula de três variáveis em que os '
-325890            'laços anteriores calavam, e nas de duas variáveis, e cala na fórmula sem solução [REAL]. Que ele responda com eco em toda fórmula que tem solução '
-325891            '(a completude em geral) e a contagem dos passos seguem em aberto [OPEN].',
-325892            '[REAL] OPostoDoEscalonado: a base escalonada que o processo da tensão guarda tem no máximo n entradas, uma por pivô (oEscalonado_length_le) [REAL], '
-325893            'e registrar uma literal de retorno útil a cresce de exatamente uma entrada (oEscalonado_cresce_um_com_retorno) [REAL]. A contagem dos passos do '
-325894            'processo na fita e a completude em geral seguem em aberto [OPEN].',
-325895            '[REAL] AContagemDaTensao: um passo do laço da tensão ou deixa o espectro como está (eco ou silêncio), ou registra uma literal de retorno útil '
-325896            '(lacoDaTensao_passo) [REAL]; as equações que o laço registra não passam do crescimento do posto (a_tensao_conta_as_mortes) [REAL], e por isso o '
-325897            'laço registra no máximo n equações além das do espectro de partida, com qualquer combustível (a_tensao_faz_no_maximo_n_mortes) [REAL]. O custo de '
-325898            'cada passo na fita e a completude em geral seguem em aberto [OPEN].',
-325899            '[REAL] AMontagemFinal: com o posto completo, a base escalonada fixa o ponto: dois pontos que servem o espectro coincidem '
-325900            '(servidor_unico_com_base_completa) [REAL]. A montagem condicional: sob a hipótese nomeada hgate (toda literal de retorno útil que o campo não '
-325901            'condena, numa cláusula que um ponto servidor falha, deixa alguma solução que serve o espectro e a equação dela), havendo solução, o processo da '
-325902            'tensão responde com eco (o_processo_completo_ecoa) [REAL]. A hipótese é falsa numa fórmula satisfazível de quatro variáveis, em que o processo cala '
-325903            '(seção 4).',
-325904            '[REAL] ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 e ABateriaDaParedeN4b: dezesseis fórmulas pseudoaleatórias, oito de três variáveis e '
-325905            'dez cláusulas e oito de quatro variáveis e dezessete cláusulas (dois geradores de semente fixa), seis com solução e dez sem: em todas, o processo '
-325906            'da tensão responde com eco exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: as fórmulas da medida da seção 4, de três e '
-325907            'de quatro variáveis, têm solução, e nelas o processo cala.',
-325908            '[REAL] OCustoDoProcesso: a literal que o fecho do campo registra é sempre pivô novo (passoDePropagacao_nova), o fecho registra no máximo n leituras '
-325909            'forçadas (o_fecho_conta) e o processo inteiro registra no máximo 2n equações (o_processo_registra_no_maximo_2n) [REAL]. O custo de cada passo na '
-325910            'fita segue em aberto [OPEN].',
-325911            '[REAL] ATensaoMinima: a regra da primeira literal limpa responde com silêncio na fórmula de três variáveis da seção 4, que tem solução '
-325912            '(a_medida_a_primeira_limpa_falha_no_contraexemplo) [REAL]. A regra da tensão mínima escolhe, entre as literais limpas, a de menor custo do ponto '
-325913            'ressurreto; ela só responde com ponto de custo zero (o_eco_da_tensao_minima_e_fiel) e, nessa fórmula, responde com a solução '
-325914            '(a_medida_o_contraexemplo_ecoa_com_a_tensao_minima) [REAL].',
-325915            '[REAL] AContagemDaTensaoMinima e APonteDoDecisor: o laço da tensão mínima registra no máximo n equações [REAL]; sob a hipótese nomeada hgate da '
-325916            'montagem, havendo solução, ele responde com eco (o_processo_minimo_completo_ecoa), e responde com eco se e só se a fórmula escrita na fita é '
-325917            'satisfazível (o_processo_e_o_alvo_se_correspondem) [REAL]. A hipótese é falsa em fórmulas satisfazíveis de três e de quatro variáveis (seção 4).',
-325918            '[REAL] ABateriaMinima, ABateriaMinima2, ABateriaMinima3, ABateriaMinimaN5, ABateriaMinimaN5b e AVarreduraAmpla1 a 3: nas quatro fórmulas de três '
-325919            'variáveis de ABateriaDaParede e nas oito de quatro variáveis de ABateriaDaParedeN4 e ABateriaDaParedeN4b, na fórmula de três variáveis da seção 4 e '
-325920            'em trinta e duas fórmulas de cinco variáveis e vinte e uma cláusulas (duas famílias de sementes), a regra da tensão mínima responde com eco '
-325921            'exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: a fórmula da armadilha do empate, abaixo, tem solução, e nela a regra '
-325922            'cala.',
-325923            '[REAL] OMapaDosMuros: na fórmula da armadilha do empate, de quatro variáveis, que tem solução, a regra da tensão mínima responde com silêncio '
-325924            '(a_medida_a_tensao_minima_e_refutada_pela_armadilha) e a regra da máscara com retorno responde com eco; na fórmula de paridade par, a regra da '
-325925            'máscara responde com silêncio [REAL]. Nenhuma das regras locais medidas responde com eco nas três fórmulas.',
-325926            '[REAL] APodaFechaOContorno, AMedidaDaArvore e AFamiliaProfunda: a busca com a poda registra a melhor porta limpa e guarda o ponto de escolha; '
-325927            'quando nenhuma porta limpa resta, volta ao ponto mais recente com portas e tenta a próxima; a pilha vazia é o silêncio. Ela só responde com ponto '
-325928            'de custo zero (o_eco_da_poda_e_fiel) [REAL]. Medido por decide, responde com eco nas três fórmulas da linha acima e responde com silêncio numa '
-325929            'fórmula sem solução; nelas pede zero ou uma revisão, e duas e três revisões nas armadilhas encadeadas de profundidade dois e três [REAL]. Que a '
-325930            'busca ache a solução sempre que ela existe, e em quanto tempo, segue em aberto [OPEN].',
-325931            '[REAL] ADescidaPinadaEmMemoria: a busca com a poda guarda o livro das portas tentadas, que só cresce (a_memoria_so_cresce) [REAL]; medido por '
-325932            'decide, o livro tem três portas na armadilha do empate e quatro e cinco nas armadilhas encadeadas, e as respostas ficam as mesmas [REAL]. A cota do '
-325933            'livro para toda fórmula segue em aberto [OPEN].',
-325934            '[REAL] ABateriaSobAMemoria1 e ALeituraCorrespondente: sob a busca com o livro, o processo responde com eco exatamente quando a fórmula tem solução '
-325935            'nas quatro fórmulas de três variáveis de ABateriaDaParede, na fórmula de três variáveis da seção 4 e em três fórmulas pequenas com solução, e '
-325936            'responde com silêncio numa fórmula sem solução (por decide) [REAL]. Toda resposta com ponto é correspondente: o ponto satisfaz a fórmula '
-325937            '(o_processo_final_so_le_com_correspondencia, a_leitura_falsa_nunca_acontece) [REAL]. Que, havendo solução, a busca responda com ela, e em quanto '
-325938            'tempo, segue em aberto [OPEN].',
-325939            '[REAL] AReversao e OAlgoritmoPenP: a morte e a revisão da busca com o livro acrescentam um elemento à frente da pilha e do livro, e esse acréscimo '
-325940            'não perde informação: do estado de depois se lê o de antes (a_morte_e_revertivel, a_revisao_e_revertivel, sem axioma) [REAL]; o kernel não mostra '
-325941            'que a corrida inteira seja revertível passo a passo, e a reversibilidade não limita o tempo de uma computação [KNOWN: Bennett 1973]. O algoritmo '
-325942            'oAlgoritmo é a busca com a poda e o livro com o nome do algoritmo. Se a fórmula tem solução, ele nunca cala por ter esgotado as portas: todo '
-325943            'silêncio é o do combustível zero, num estado em que a solução ainda está no espectro ou num ponto de escolha da pilha '
-325944            '(a_luz_nunca_cala_estacionada, o_algoritmo_nunca_mede_a_escuridao, o_algoritmo_ou_ecoa_ou_guarda_a_luz) [REAL]; toda resposta com ponto satisfaz a '
-325945            'fórmula [REAL]; medido por decide, ele responde com ponto em sete fórmulas com solução e cala na fórmula sem solução de uma variável [REAL]. Ele '
-325946            'nunca responde «não há solução». Que algum combustível finito baste (a terminação) e que baste combustível polinomial seguem em aberto [OPEN].',
-325947            '[REAL] OLivroConsultado: na busca em que o livro é consultado (num ponto, só entram as portas que o livro não registra ali), os registros do livro '
-325948            'nunca se repetem e o livro nunca passa de 3ⁿ·2n registros, um por par (conteúdo do ponto, porta) (o_livro_nunca_repete, a_cota_do_livro) [REAL]; '
-325949            'toda resposta com ponto satisfaz a fórmula [REAL]; por decide, ela responde como oAlgoritmo nas oito fórmulas da medida [REAL]. Os enunciados do '
-325950            'combustível (a_energia_do_combustivel, o_combustivel_da_luz_basta) concluem que existe um estado de silêncio terminal, sem ligá-lo à corrida: como '
-325951            'estão escritos, não mostram que a corrida termina pelo detector. Que o silêncio desta busca signifique falta de solução está no kernel pelo item '
-325952            'seguinte (ODentroOuMorto), com a cota exponencial que o livro dá; uma cota polinomial segue em aberto [OPEN].',
-325953            '[REAL] ODentroOuMorto: o invariante do livro sadio: toda porta registrada está dentro do ramo corrente ou numa subárvore sem solução. Ele vale no '
-325954            'início quando a fórmula tem solução (o_estado_inicial_tem_luz), e o passo da busca o mantém (a_manutencao) [REAL]. Daí, com combustível de pelo '
-325955            'menos 2·3ⁿ·2n + 1, havendo solução a busca com o livro responde com um ponto (o_veredito_decide_com_a_cota), e todo ponto respondido é solução '
-325956            '(o_veredito_e_honesto) [REAL]: dentro dessa cota, o silêncio significa que a fórmula não tem solução. A cota é exponencial; uma cota polinomial '
-325957            'segue em aberto [OPEN].',
-325958            '[REAL] AOQueSouEAContagem: «o que sou» da fórmula, a leitura do estado absoluto sobre o Nome das soluções, é o número de soluções dividido por 2ⁿ '
-325959            '(o_que_sou_da_formula_e_a_contagem, a_expectativa_do_absoluto_e_a_contagem) [REAL]; a fórmula tem solução se e só se esse número é diferente de '
-325960            'zero (a_densidade_decide) [REAL]; e, com o combustível da cota acima, a busca com o livro responde com ponto exatamente quando ele é diferente de '
-325961            'zero (a_maquina_le_a_densidade) [REAL]. Contar as soluções não é rápido: é problema da classe #P [KNOWN].',
-325962            '[REAL] AParedeDoSpan: um eixo pode estar no span dos eixos já lidos sem estar na lista deles: num contraexemplo de duas variáveis, o eixo das duas '
-325963            'variáveis é a soma dos dois eixos lidos, não está na lista, e a paridade nele é constante no resíduo, de modo que a sua leitura não divide [REAL]. '
-325964            'A verificação que serve é a pertença ao span, não à lista.',
-325965            '[REAL] AFibraECoclasse: quando o conjunto das atribuições com uma dada leitura tem um ponto, ele é a translação, por esse ponto, do núcleo da '
-325966            'leitura [REAL].',
-325967            '[REAL] ADualidade: as atribuições de n bits formam o espaço vetorial sobre GF(2), e a paridade é o produto interno; um eixo que se anula em todo o '
-325968            'núcleo da leitura está no span dos eixos lidos; e um eixo fora desse span, com o resíduo habitado, toma os dois valores dentro do resíduo [REAL].',
-325969            '[REAL] OSolverGF2, OSolverGF2_Parte2, OSolverGF2_Parte3 e OSolverGF2_Parte4: a eliminação de Gauss–Jordan sobre GF(2), escrita sobre as '
-325970            'atribuições: a redução de uma equação contra um pivô servido preserva o servir; a inserção no escalonado preserva o servir e a forma isolada; o '
-325971            'escalonado de qualquer espectro está na forma isolada; e, quando o sistema tem solução, o ponto construído do escalonado serve o sistema original '
-325972            '(o_solver_serve). O resolvedor é construtivo e correto [REAL]. Resolver por eliminação um sistema consistente de paridades leva tempo polinomial '
-325973            '[KNOWN]; o kernel não conta esses passos; e isso não é decidir SAT.',
-325974            '[REAL] AVacuidadeDosContratos: os contratos GatesDaDescida, GatesDaMorte e AVerdadeFinal, como estão escritos, não podem ser cumpridos por nenhuma '
-325975            'dinâmica, porque pedem que um espectro contraditório seja servido [REAL]; por isso o_eco_e_a_luz, que os toma como hipótese, vale no vazio e não '
-325976            'diz nada sobre fórmula alguma. Na montagem, as hipóteses hdiv e hpoco juntas também não podem ser cumpridas, e os dois teoremas do laço que as '
-325977            'tomam valem no vazio; a hipótese hfiel, a ressurreição fiel, pode ser cumprida [REAL].',
-325978            '[REAL] AMedidaDaHipoteseDoLaco: a hipótese nomeada da morte sadia, com o enunciado que os teoremas do laço final tomam (o_laco_preserva_a_luz, '
-325979            'o_fechamento, a_completude_final), é falsa para a fórmula «x₀ ou x₁», que é satisfazível (a_hipotese_do_laco_falha_em_uma_clausula) [REAL]; para '
-325980            'essa fórmula, esses teoremas valem no vazio. A hipótese nomeada da morte útil (o_laco_preserva_a_luz_util, o_fecho_do_arco) é falsa para toda '
-325981            'fórmula que tenha um ponto de custo não nulo cujo eixo de morte não é o apagado, porque ela quantifica também sobre espectros que nenhum ponto '
-325982            'serve (a_hipotese_util_do_laco_e_insatisfazivel) [REAL]. Não é falsificação do laço: mede as hipóteses.',
-325983            '[REAL] AMedidaDaHipoteseDaMontagem: a hipótese nomeada hgate dos dois teoremas da montagem (o_processo_da_tensao_ecoa, o_processo_completo_ecoa) é '
-325984            'falsa para a fórmula de quatro variáveis «x₀ ou x₁» com as quatro cláusulas «não x₀ ou ±y ou ±z», em que y e z são as outras duas variáveis, que é '
-325985            'satisfazível (a_hipotese_da_montagem_falha) [REAL]: no espectro vazio, o campo não condena x₀, mas nenhuma solução tem x₀; para essa fórmula, os '
-325986            'dois teoremas valem no vazio. Medido por decide, o processo da tensão, partindo do ponto com todas as variáveis falsas, responde com silêncio nessa '
-325987            'fórmula, com o combustível dos teoremas e com combustível 50 [REAL]. Na variante de três variáveis, «x₀ ou x₁» com as quatro cláusulas «não x₀ ou '
-325988            '±x₁ ou ±x₂», que também tem solução, o processo responde com silêncio [REAL]. Nada aqui é dito sobre fórmulas em geral.',
-325989            '[REAL] AMedidaDaPonteDoDecisor: a hipótese hgate do laço da tensão mínima e da ponte do decisor é, por definição, a da montagem '
-325990            '(a_ponte_vale_sob_a_hipotese_da_montagem) [REAL]. Ela é falsa na fórmula de três variáveis desta seção e na fórmula da armadilha do empate, que têm '
-325991            'solução (a_hipotese_falha_no_contraexemplo, a_hipotese_falha_na_armadilha) [REAL]; na primeira, a regra da tensão mínima responde com a solução e a '
-325992            'hipótese é falsa (a_regra_minima_ecoa_onde_a_hipotese_falha) [REAL]: a hipótese não descreve a regra de escolha. Para essas fórmulas, a ponte do '
-325993            'decisor vale no vazio.',
-325994            '[REAL] AFasesDaMaquina, ACicloDoLiteral e OLacoDasClausulas: a máquina TM2 da verificação, com a testemunha na entrada, é seguida fase a fase com '
-325995            'tetos de passos (a partida, o ciclo de cada literal, o laço das cláusulas e a parada), e a resposta da máquina é a verificação da fita [REAL]. Por '
-325996            'esse caminho, independente do da v413, sai de novo que verificar a testemunha de qualquer CNF plana leva tempo polinomial no modelo padrão [REAL]. '
-325997            'É a forma de verificador: recebe a testemunha, não a procura.',
-325998            '[REAL] AVerificadoraTM2, AMaquinaVerifica (três partes), AMaquinaVerificaFinal, AMaquinaVerificaCorrida, AMaquinaVerificaMedidas, '
-325999            'AMaquinaVerificaCompleta e AMaquinaVerificaHabitante: uma terceira verificadora, concreta, na TM2 da Mathlib (aVerificadora), com duas guardas: '
-326000            'quando a testemunha se esgota, a máquina drena a contagem sem fabricar bit; e o casamento de um literal exige o bit presente antes de comparar o '
-326001            'valor, de modo que um literal com índice além da testemunha nunca casa, como na verificação da casa [REAL]. Antes de parar, ela drena a fórmula e a '
-326002            'testemunha e zera o estado, de modo que a configuração final é a que a Mathlib exige [REAL]. A sua correção é teorema do kernel, laço a laço, com a '
-326003            'conta dos passos: para toda fórmula e toda testemunha, existe combustível de no máximo L² + 20L + 10 passos, sendo L o comprimento da entrada '
-326004            'codificada, com o qual ela para com o veredito da casa (a_maquina_verifica) [REAL]. Com isso, a máquina habita a definição de tempo polinomial da '
-326005            'Mathlib, com as codificações fixas e o polinômio X² + 20X + 10 (a_verificadora_em_tempo_polinomial) [REAL]: é o terceiro caminho para o mesmo '
-326006            'enunciado, depois do da v413 e do item acima. É a forma de verificador: recebe a testemunha, não a procura.',
-326007            '[REAL] Pela natureza: o teste H0DN × BG1, pré-registrado, aberto uma vez na v411 e recalculado a cada rodada a partir dos bytes pinados, tem por '
-326008            'cabeça do ramo «β_TGL provado na natureza a n sigmas», e o caminho exige n ≥ 5. Hoje o primário, sob o modelo de erros publicado, lê Z = 6,11 '
-326009            'contra o nulo (6 sigmas) e Z = −0,61 contra a lei K; ao lado, no mesmo item, com as Cefeidas livres, Z = 4,38 contra o nulo [REAL]. É retrodição '
-326010            'sem ajuste, com teste não cego; validade, não creditação.',
-326011            '[REAL] Pela computação, com o leitor: um termo do kernel, no trio, cujo tipo é o alvo AlvoDaMaquinaComLeitor da pedra '
-326012            'AAlvoDoFechamentoComputacional: a máquina com o leitor. Uma máquina de Turing padrão (a TM2 da Mathlib) lê na fita a fórmula e a leitura e responde '
-326013            'em tempo polinomial no comprimento da entrada; para toda fórmula da casa com n variáveis, a leitura aceita é correspondente (a máquina aceita uma '
-326014            'leitura se e só se ela satisfaz a fórmula), a fórmula tem solução se e só se alguma leitura de n bits é aceita; e essa leitura existe se e só se «o '
-326015            'que sou» da fórmula é diferente de zero. O termo é a_maquina_com_o_leitor_decide_SAT [REAL], conferido a cada rodada por uma sonda compilada contra '
-326016            'o kernel, que confere também que ele não é termo da máquina sem o leitor (AlvoFechamentoComputacional: a mesma máquina, recebendo só a fórmula, sem '
-326017            'leitura, decidir em tempo polinomial), que segue em aberto [OPEN]. Na língua de Cook–Levin [KNOWN], o alvo da máquina com o leitor é o enunciado de '
-326018            'que SAT está em NP, e o da máquina sem o leitor equivale a P = NP.'],
-326019    'nao_diz': ['que algum processo, ou a máquina de Turing sem o leitor, decida SAT em tempo polinomial',
-326020                'que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-326021                'número novo da natureza: nenhum entra nesta versão'],
-326022    'leituras_do_operador': [],
-326023    'extras': {'n_modulos': 78,
-326024               'n_bandeiras': 1114,
-326025               'modulos': ['AFasesDaMaquina',
-326026                           'ACicloDoLiteral',
-326027                           'OLacoDasClausulas',
-326028                           'ADescidaPinada',
-326029                           'AParedeDoPassoIngenuo',
-326030                           'ADescidaComEspectro',
-326031                           'AMorteEARessurreicao',
-326032                           'AContagemDasMortes',
-326033                           'OProcessoDaLuz',
-326034                           'OPassoFiel',
-326035                           'ARessurreicao',
-326036                           'AParedeDoSpan',
-326037                           'AFibraECoclasse',
-326038                           'ADualidade',
-326039                           'OSolverGF2',
-326040                           'OSolverGF2_Parte2',
-326041                           'OSolverGF2_Parte3',
-326042                           'OSolverGF2_Parte4',
-326043                           'AVvem',
-326044                           'OProcessoFinal',
-326045                           'ACompletude',
-326046                           'AFechamentoFinal',
-326047                           'ACompletudeFinal',
-326048                           'AMorteUtil',
-326049                           'OFechoDoArco',
-326050                           'AInvarianciaDaLeitura',
-326051                           'OSilencioVivo',
-326052                           'AParedeDoLadoOposto',
-326053                           'ACartografiaDaParede',
-326054                           'OSinalDeRetorno',
-326055                           'OCampoFalaPrimeiro',
-326056                           'OFechoDoCampo',
-326057                           'ATensaoFundamental',
-326058                           'OPostoDoEscalonado',
-326059                           'AContagemDaTensao',
-326060                           'AMontagemFinal',
-326061                           'ABateriaDaParede',
-326062                           'ABateriaDaParede2',
-326063                           'ABateriaDaParedeN4',
-326064                           'ABateriaDaParedeN4b',
-326065                           'OCustoDoProcesso',
-326066                           'ATensaoMinima',
-326067                           'AContagemDaTensaoMinima',
-326068                           'ABateriaMinima',
-326069                           'ABateriaMinima2',
-326070                           'ABateriaMinima3',
-326071                           'APonteDoDecisor',
-326072                           'ABateriaMinimaN5',
-326073                           'ABateriaMinimaN5b',
-326074                           'AVarreduraAmpla1',
-326075                           'AVarreduraAmpla2',
-326076                           'AVarreduraAmpla3',
-326077                           'OMapaDosMuros',
-326078                           'APodaFechaOContorno',
-326079                           'AMedidaDaArvore',
-326080                           'AFamiliaProfunda',
-326081                           'ADescidaPinadaEmMemoria',
-326082                           'ABateriaSobAMemoria1',
-326083                           'ALeituraCorrespondente',
-326084                           'AReversao',
-326085                           'OAlgoritmoPenP',
-326086                           'OLivroConsultado',
-326087                           'ODentroOuMorto',
-326088                           'AOQueSouEAContagem',
-326089                           'AVerificadoraTM2',
-326090                           'AMaquinaVerifica',
-326091                           'AMaquinaVerifica2',
-326092                           'AMaquinaVerifica3',
-326093                           'AMaquinaVerificaFinal',
-326094                           'AMaquinaVerificaCorrida',
-326095                           'AMaquinaVerificaMedidas',
-326096                           'AMaquinaVerificaCompleta',
-326097                           'AMaquinaVerificaHabitante',
-326098                           'AVacuidadeDosContratos',
-326099                           'AMedidaDaHipoteseDoLaco',
-326100                           'AAlvoDoFechamentoComputacional',
-326101                           'AMedidaDaHipoteseDaMontagem',
-326102                           'AMedidaDaPonteDoDecisor']}},
-326103   {'nome': 'kh_n1_cobertura_v415',
-326104    'veredito_prefixo': 'TGL_AXIOM_COVERAGE_V415',
-326105    'veredito_sufixo': 'EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST',
-326106    'estatuto': '[REAL — o relatório de axiomas do kernel deste rito e a medida do Audit do sandbox]',
-326107    'fontes': ['kh_n1_v415'],
-326108    'verbatins': [],
-326109    'kernel_flags': [],
-326110    'kernel_decls': [],
-326111    'checks': [{'id': 'h1',
-326112                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
-326113                'onde': 'core',
-326114                'caminho': ['qg_closure', 'gate', 'verdict'],
-326115                'op': 'igual',
-326116                'estatuto': '[REAL]',
-326117                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-326118               {'id': 'h2',
-326119                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-326120                'onde': 'core',
-326121                'caminho': ['neutrino_mass', 'verdict'],
-326122                'op': 'igual',
-326123                'estatuto': '[REAL]',
-326124                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-326125               {'id': 'h3',
-326126                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
-326127                'onde': 'core',
-326128                'caminho': ['h0dn_bg1_v411', 'verdict'],
-326129                'op': 'igual',
-326130                'estatuto': '[REAL]',
-326131                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-326132               {'id': 'h4',
-326133                'descricao': 'a escada fecha',
-326134                'onde': 'core',
-326135                'caminho': ['external_ladder', 'all_verified'],
-326136                'op': 'verdadeiro',
-326137                'estatuto': '[REAL]'},
-326138               {'id': 'h5',
-326139                'descricao': "a escada so' cresce",
-326140                'onde': 'core',
-326141                'caminho': ['external_ladder', 'n_theorems_expected'],
-326142                'op': 'maior_igual',
-326143                'estatuto': '[REAL]',
-326144                'valor': 18742},
-326145               {'id': 'h6',
-326146                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-326147                'onde': 'kf',
-326148                'caminho': ['declaration_sources_status_v394', 'ok'],
-326149                'op': 'verdadeiro',
-326150                'estatuto': '[REAL]'},
-326151               {'id': 'h7',
-326152                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
-326153                'onde': 'core',
-326154                'caminho': ['guarda_frases_v415', 'kh_n1_cobertura_v415', 'n_violacoes'],
-326155                'op': 'igual',
-326156                'estatuto': '[REAL]',
-326157                'valor': 0},
-326158               {'id': 'h8',
-326159                'descricao': 'a guarda examinou mais de zero unidades',
-326160                'onde': 'core',
-326161                'caminho': ['guarda_frases_v415', 'kh_n1_cobertura_v415', 'n_unidades_examinadas'],
-326162                'op': 'maior_igual',
-326163                'estatuto': '[REAL]',
-326164                'valor': 1},
-326165               {'id': 'k1',
-326166                'descricao': 'a cobertura do kernel do rito passou',
-326167                'onde': 'kf',
-326168                'caminho': ['axiom_coverage_v392', 'ok'],
-326169                'op': 'verdadeiro',
-326170                'estatuto': '[REAL]'},
-326171               {'id': 'k2',
-326172                'descricao': 'constantes cobertas nao sao menos que as do sandbox da v415',
-326173                'onde': 'kf',
-326174                'caminho': ['axiom_coverage_v392', 'decl'],
-326175                'op': 'maior_igual',
-326176                'estatuto': '[REAL]',
-326177                'valor': 46850},
-326178               {'id': 'k3',
-326179                'descricao': 'teoremas cobertos nao sao menos que os do sandbox da v415',
-326180                'onde': 'kf',
-326181                'caminho': ['axiom_coverage_v392', 'thm'],
-326182                'op': 'maior_igual',
-326183                'estatuto': '[REAL]',
-326184                'valor': 34800},
-326185               {'id': 'k4',
-326186                'descricao': 'nenhuma constante fora do trio',
-326187                'onde': 'kf',
-326188                'caminho': ['axiom_coverage_v392', 'fora_do_trio'],
-326189                'op': 'igual',
-326190                'estatuto': '[REAL]',
-326191                'valor': 0},
-326192               {'id': 'k5',
-326193                'descricao': 'nenhum nome que o leitor nao leia',
-326194                'onde': 'kf',
-326195                'caminho': ['axiom_coverage_v392', 'nao_lidas_pelo_regex'],
-326196                'op': 'igual',
-326197                'estatuto': '[REAL]',
-326198                'valor': 0},
-326199               {'id': 'k6',
-326200                'descricao': 'o relatorio de axiomas nao tem menos entradas que as constantes do sandbox da v415',
-326201                'onde': 'kf',
-326202                'caminho': ['axiom_report'],
-326203                'op': 'tamanho_maior_igual',
-326204                'estatuto': '[REAL]',
-326205                'valor': 46850},
-326206               {'id': 'k7',
-326207                'descricao': "a contagem coberta nao e' menor que a da v414",
-326208                'onde': 'kf',
-326209                'caminho': ['axiom_coverage_v392', 'decl'],
-326210                'op': 'maior_igual',
-326211                'estatuto': '[REAL]',
-326212                'valor': 45015},
-326213               {'id': 'k9',
-326214                'descricao': 'sorryAx ausente do log do Audit do sandbox',
-326215                'onde': 'fonte:kh_n1_v415',
-326216                'caminho': ['sorryAx_no_log_do_audit'],
-326217                'op': 'igual',
-326218                'estatuto': '[REAL]',
-326219                'valor': 0},
-326220               {'id': 'k10',
-326221                'descricao': 'as entradas novas estao no trio',
-326222                'onde': 'fonte:kh_n1_v415',
-326223                'caminho': ['novas_no_trio'],
-326224                'op': 'verdadeiro',
-326225                'estatuto': '[REAL]'},
-326226               {'id': 'k11',
-326227                'descricao': 'as fontes da base selada estao todas, por caminho',
-326228                'onde': 'kf',
-326229                'caminho': ['formal_base_paths_included'],
-326230                'op': 'verdadeiro',
-326231                'estatuto': '[REAL]'},
-326232               {'id': 'k12',
-326233                'descricao': 'os fontes em disco eram os embutidos, byte a byte, antes do build',
-326234                'onde': 'kf',
-326235                'caminho': ['embedded_on_disk_before_build', 'all_same'],
-326236                'op': 'verdadeiro',
-326237                'estatuto': '[REAL]'},
-326238               {'id': 'k13',
-326239                'descricao': 'nenhuma declaracao da v414 perdida, por nome, na medida do Audit do sandbox',
-326240                'onde': 'fonte:kh_n1_v415',
-326241                'caminho': ['perdidas'],
-326242                'op': 'igual',
-326243                'estatuto': '[REAL]',
-326244                'valor': 0}],
-326245    'erratas': [],
-326246    'limites': ['[REAL] validade no kernel não é creditação; esta cobertura não move o gate (quem o move é o degrau da prova final)'],
-326247    'diz': ['[REAL] toda declaração do kernel desta versão está no relatório de axiomas, só com os três axiomas'],
-326248    'nao_diz': ['que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-326249                'número novo da natureza: nenhum entra nesta versão'],
-326250    'leituras_do_operador': [],
-326251    'extras': {'novas': 1835, 'n_bandeiras': 1114}}]
-326252  _V415_NOMES_REGISTROS = ['pedras_v415', 'kh_n1_cobertura_v415']
-326253  _V415_FONTES = {'kh_n1_v415': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v415\\kernel\\KH_N1_v415.json',
-326254                  'bytes': 270,
-326255                  'sha256': 'bd0702f9ad404b0bf9680ff4ad656591f6f2f134f22b5c4c6299b38eaef7c3a0',
-326256                  'papel': 'a medida do Audit do sandbox desta versao (o recibo KH_N1), lida por sha256 [REAL: sha256]'}}
-326257  _V415_VERBATINS2 = {}   # vazio: a v415 nao embute fala
-326258  _V415_BASE = {'n': 1940,
-326259   'paths_sha256': '6f37fbd28a36b925bbb3f65508e7dcccc924efe83c840bb725b344294c1bfbed',
-326260   'added': ['TGLExt/IdentidadeVerbal.lean',
-326261             'TGLExt/IdentidadeVerbalNoTetelestai.lean',
-326262             'TGLExt/IdentidadeVerbalPisoDeHilbert.lean',
-326263             'TGLExt/CunhasCovariantes.lean',
-326264             'TGLExt/EquacaoDeCampoDaQuedaNaOndaPlana.lean',
-326265             'TGLExt/ADirecaoEDado.lean',
-326266             'TGLExt/ANormalDaTelaDeLuz.lean',
-326267             'TGLExt/APonteDaImpedancia.lean',
-326268             'TGLExt/TorcaoNaOndaPlana.lean',
-326269             'TGLExt/AFasesDaMaquina.lean',
-326270             'TGLExt/ACicloDoLiteral.lean',
-326271             'TGLExt/OLacoDasClausulas.lean',
-326272             'TGLExt/ADescidaPinada.lean',
-326273             'TGLExt/AParedeDoPassoIngenuo.lean',
-326274             'TGLExt/ADescidaComEspectro.lean',
-326275             'TGLExt/AMorteEARessurreicao.lean',
-326276             'TGLExt/AContagemDasMortes.lean',
-326277             'TGLExt/OProcessoDaLuz.lean',
-326278             'TGLExt/OPassoFiel.lean',
-326279             'TGLExt/ARessurreicao.lean',
-326280             'TGLExt/AParedeDoSpan.lean',
-326281             'TGLExt/AFibraECoclasse.lean',
-326282             'TGLExt/ADualidade.lean',
-326283             'TGLExt/OSolverGF2.lean',
-326284             'TGLExt/OSolverGF2_Parte2.lean',
-326285             'TGLExt/OSolverGF2_Parte3.lean',
-326286             'TGLExt/OSolverGF2_Parte4.lean',
-326287             'TGLExt/AVvem.lean',
-326288             'TGLExt/OProcessoFinal.lean',
-326289             'TGLExt/ACompletude.lean',
-326290             'TGLExt/AFechamentoFinal.lean',
-326291             'TGLExt/ACompletudeFinal.lean',
-326292             'TGLExt/AMorteUtil.lean',
-326293             'TGLExt/OFechoDoArco.lean',
-326294             'TGLExt/AInvarianciaDaLeitura.lean',
-326295             'TGLExt/OSilencioVivo.lean',
-326296             'TGLExt/AParedeDoLadoOposto.lean',
-326297             'TGLExt/ACartografiaDaParede.lean',
-326298             'TGLExt/OSinalDeRetorno.lean',
-326299             'TGLExt/OCampoFalaPrimeiro.lean',
-326300             'TGLExt/OFechoDoCampo.lean',
-326301             'TGLExt/ATensaoFundamental.lean',
-326302             'TGLExt/OPostoDoEscalonado.lean',
-326303             'TGLExt/AContagemDaTensao.lean',
-326304             'TGLExt/AMontagemFinal.lean',
-326305             'TGLExt/ABateriaDaParede.lean',
-326306             'TGLExt/ABateriaDaParede2.lean',
-326307             'TGLExt/ABateriaDaParedeN4.lean',
-326308             'TGLExt/ABateriaDaParedeN4b.lean',
-326309             'TGLExt/OCustoDoProcesso.lean',
-326310             'TGLExt/ATensaoMinima.lean',
-326311             'TGLExt/AContagemDaTensaoMinima.lean',
-326312             'TGLExt/ABateriaMinima.lean',
-326313             'TGLExt/ABateriaMinima2.lean',
-326314             'TGLExt/ABateriaMinima3.lean',
-326315             'TGLExt/APonteDoDecisor.lean',
-326316             'TGLExt/ABateriaMinimaN5.lean',
-326317             'TGLExt/ABateriaMinimaN5b.lean',
-326318             'TGLExt/AVarreduraAmpla1.lean',
-326319             'TGLExt/AVarreduraAmpla2.lean',
-326320             'TGLExt/AVarreduraAmpla3.lean',
-326321             'TGLExt/OMapaDosMuros.lean',
-326322             'TGLExt/APodaFechaOContorno.lean',
-326323             'TGLExt/AMedidaDaArvore.lean',
-326324             'TGLExt/AFamiliaProfunda.lean',
-326325             'TGLExt/ADescidaPinadaEmMemoria.lean',
-326326             'TGLExt/ABateriaSobAMemoria1.lean',
-326327             'TGLExt/ALeituraCorrespondente.lean',
-326328             'TGLExt/AReversao.lean',
-326329             'TGLExt/OAlgoritmoPenP.lean',
-326330             'TGLExt/OLivroConsultado.lean',
-326331             'TGLExt/ODentroOuMorto.lean',
-326332             'TGLExt/AOQueSouEAContagem.lean',
-326333             'TGLExt/AVerificadoraTM2.lean',
-326334             'TGLExt/AMaquinaVerifica.lean',
-326335             'TGLExt/AMaquinaVerifica2.lean',
-326336             'TGLExt/AMaquinaVerifica3.lean',
-326337             'TGLExt/AMaquinaVerificaFinal.lean',
-326338             'TGLExt/AMaquinaVerificaCorrida.lean',
-326339             'TGLExt/AMaquinaVerificaMedidas.lean',
-326340             'TGLExt/AMaquinaVerificaCompleta.lean',
-326341             'TGLExt/AMaquinaVerificaHabitante.lean',
-326342             'TGLExt/AVacuidadeDosContratos.lean',
-326343             'TGLExt/AMedidaDaHipoteseDoLaco.lean',
-326344             'TGLExt/AAlvoDoFechamentoComputacional.lean',
-326345             'TGLExt/AMedidaDaHipoteseDaMontagem.lean',
-326346             'TGLExt/AMedidaDaPonteDoDecisor.lean']}
-326347  _V392_FONTES.update(_V415_FONTES)
-326348  _V392_VERBATINS2.update(_V415_VERBATINS2)
-326349  
-326350  
-326351  # ====================== v414 -- o arquivo unico reprodutivel, as entradas conferidas antes do calculo, o selo exposto no fim, nove modulos novos de TGLExt/,
-326352  # o custo da leitura e quatro registros por especificacao. A guarda de frases e' a herdada. Validade no kernel nao e' creditacao; o gate nao se move.
-326353  def _v414_secao_tex(lang_):
-326354      """v414 -- the article section, checked by the inherited phrase guard before it is emitted (violation = visible failure)."""
-326355      t_ = _v412_travessia("artigo:" + lang_, list(_V414_SECAO[lang_]), "tex")
-326356      if not t_["ok"]:
-326357          raise ValueError("the inherited phrase guard refuses the v414 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
-326358      return list(_V414_SECAO[lang_])
-326359  
-326360  
-326361  def _v414_rodar_specs(core_):
-326362      """v414 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
-326363      gv_ = {}
-326364      for s_ in _V414_SPECS:
-326365          try:
-326366              t_ = _v412_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
-326367                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
-326368              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
-326369          except Exception as e_:   # noqa: BLE001
-326370              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
-326371      core_["guarda_frases_v414"] = gv_
-326372      for s_ in _V414_SPECS:
-326373          try:
-326374              core_[s_["nome"]] = _v392_registro(s_, core_)
-326375          except Exception as e_:   # noqa: BLE001
-326376              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % s_["veredito_prefixo"],
-326377                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-326378      return [s_["nome"] for s_ in _V414_SPECS]
-326379  
-326380  
-326381  def _v414_sha256(b):
-326382      return hashlib.sha256(b).hexdigest()
-326383  
-326384  
-326385  def _v414_sha_path(path):
-326386      h = hashlib.sha256()
-326387      with open(path, "rb") as fh:
-326388          for chunk in iter(lambda: fh.read(1 << 22), b""):
-326389              h.update(chunk)
-326390      return h.hexdigest()
-326391  
-326392  
-326393  def _v414_embedded_formal_hash(embedded):
-326394      """The formal hash of exactly what this file embeds (same rule as sha256_directory)."""
-326395      keep = {}
-326396      for rel, text in embedded.items():
-326397          if rel.endswith(".lean") or rel.rsplit("/", 1)[-1] in ("lakefile.toml", "lean-toolchain", "README.md", "lake-manifest.json"):
-326398              keep[rel] = _v414_sha256(text.encode("utf-8"))
-326399      h = hashlib.sha256()
-326400      for rel in sorted(keep):
-326401          h.update(rel.encode("utf-8"))
-326402          h.update(keep[rel].encode("utf-8"))
-326403      return h.hexdigest()
-326404  
-326405  
-326406  # -------- the external inputs: checked before the computation, listed after it
-326407  def _v414_input_path(rel):
-326408      """`cache/...` under the cache; `casa:...` an absolute path of this house, read in place; otherwise beside the program."""
-326409      if rel.startswith("cache/"):
-326410          return os.path.join(CACHE, *rel[6:].split("/"))
-326411      if rel.startswith("casa:"):
-326412          return os.path.normpath(rel[5:])
-326413      here = os.path.join(BASE, *rel.split("/"))
-326414      if rel == "results.json" and not os.path.exists(here):
-326415          return os.path.join(os.path.dirname(BASE), rel)      # where the rites themselves look next
-326416      return here
-326417  
-326418  
-326419  def _v414_inputs_before():
-326420      """Every pinned input, by sha256, before anything is computed. A difference is written and does not stop the run."""
-326421      rows = []
-326422      for rel, size, pin, role in _V414_INPUTS:
-326423          p = _v414_input_path(rel)
-326424          try:
-326425              got = _v414_sha_path(p)
-326426              state = "same" if got == pin and os.path.getsize(p) == size else "different"
-326427          except OSError:
-326428              got, state = None, "absent"
-326429          rows.append({"rel": rel, "sha256": got, "expected": pin, "state": state, "role": role})
-326430      for key in sorted(_QP_PREREG):   # the pillar's pre-registration, read when the pillar closes
-326431          f = _QP_PREREG[key]
-326432          try:
-326433              got = _v414_sha_path(f["path"])
-326434              state = "same" if got == f["sha256"] else "different"
-326435          except OSError:
-326436              got, state = None, "absent"
-326437          rows.append({"rel": "preregistro_pilar:%s" % key, "sha256": got, "expected": f["sha256"], "state": state, "role": "preregistro"})
-326438      for table, role in ((_V392_FONTES, "fonte"), (_V392_VERBATINS2, "verbatim")):
-326439          for key in sorted(table):
-326440              f = table[key]
-326441              if not (isinstance(f, dict) and f.get("arquivo") and f.get("sha256")):
-326442                  continue
-326443              try:
-326444                  got = _v414_sha_path(f["arquivo"])
-326445                  state = "same" if got == f["sha256"] and (f.get("bytes") is None or os.path.getsize(f["arquivo"]) == f["bytes"]) else "different"
-326446              except OSError:
-326447                  got, state = None, "absent"
-326448              rows.append({"rel": "%s:%s" % (role, key), "sha256": got, "expected": f["sha256"], "state": state, "role": role})
-326449      differs = [r["rel"] for r in rows if r["state"] != "same"]
-326450      return {"rows": rows, "n": len(rows), "differs": differs, "all_same": bool(rows) and not differs,
-326451              "scope": "the inputs found by tracing the main path; it does not prove consumption"}
-326452  
-326453  
-326454  def _v414_external_inputs(core):
-326455      """What stood beside the run: the check before the computation and the listing after it. The listing does not prove consumption."""
-326456      try:
-326457          before = core.get("external_inputs_before_v414") or {}
-326458          pinned = {r["rel"]: r for r in before.get("rows") or []}
-326459          rows = []
-326460          for dp, dn, fn in os.walk(CACHE):
-326461              dn.sort()
-326462              for nm in sorted(fn):
-326463                  p = os.path.join(dp, nm)
-326464                  rel = os.path.relpath(p, CACHE).replace("\\", "/")
-326465                  was = pinned.get("cache/" + rel)
-326466                  try:
-326467                      h = _v414_sha_path(p)
-326468                  except OSError as e:
-326469                      rows.append({"cache": rel, "error": type(e).__name__})
-326470                      continue
-326471                  if was is None:
-326472                      kind = "output"
-326473                  elif was["role"] == "input_then_output":
-326474                      kind = "output" if h != was["sha256"] else "reread"
-326475                  else:
-326476                      kind = was["role"] if h == was["sha256"] else "changed_during_the_run"
-326477                  rows.append({"cache": rel, "bytes": os.path.getsize(p), "sha256": h, "read_as": kind})
-326478          pins = []
-326479          for k in sorted(_V392_FONTES):
-326480              ok, why, _ = _v392_fonte_bytes(k)
-326481              pins.append({"source": k, "sha256": _V392_FONTES[k].get("sha256"), "read_as": "reread" if ok else "unreadable", "detail": why})
-326482          agg = hashlib.sha256(json.dumps([[r.get("cache"), r.get("sha256")] for r in rows], sort_keys=True).encode("utf-8")).hexdigest()
-326483          return {"before": before, "cache": rows, "sources": pins, "cache_aggregate_sha256": agg, "n_cache": len(rows), "n_sources": len(pins),
-326484                  "consumption_not_traced": True, "verdict": "EXTERNAL_INPUTS_LISTED__CHECKED_BY_SHA256__SOME_BYTES_ALSO_EMBEDDED"}
-326485      except Exception as e:   # noqa: BLE001
-326486          return {"verdict": "EXTERNAL_INPUTS_NOT_LISTED__RUNTIME_ERROR", "error": repr(e)[:300]}
-326487  
-326488  
-326489  # -------- the kernel: what is embedded, by path and by bytes
-326490  def _v414_embedded_on_disk():
-326491      bad = []
-326492      for rel, text in _EMBEDDED_KERNEL_FILES.items():
-326493          try:
-326494              with open(os.path.join(FORMAL_DIR, *rel.split("/")), "rb") as fh:
-326495                  if fh.read() != text.encode("utf-8"):
-326496                      bad.append(rel)
-326497          except OSError:
-326498              bad.append(rel)
-326499      return {"all_same": not bad, "differs": sorted(bad)}
-326500  
-326501  
-326502  def _v414_base_included(files):
-326503      """Inclusion by path: take away the paths this version adds and what is left must be exactly the pinned set of the base."""
-326504      left = sorted(set(files) - set(_V414_BASE["added"]))
-326505      return len(left) == _V414_BASE["n"] and hashlib.sha256("\n".join(left).encode("utf-8")).hexdigest() == _V414_BASE["paths_sha256"]
-326506  
-326507  
-326508  def _v414_lean_library_ready():
-326509      """The built Mathlib is in the packages: its root olean is non-trivial and the library has its oleans (offline guard)."""
-326510      lib = os.path.join(FORMAL_DIR, ".lake", "packages", "mathlib", ".lake", "build", "lib", "lean")
-326511      root = os.path.join(lib, "Mathlib.olean")
-326512      try:
-326513          if not (os.path.isfile(root) and os.path.getsize(root) > 64 * 1024):
-326514              return False
-326515          n = 0
-326516          for _dp, _dn, fn in os.walk(os.path.join(lib, "Mathlib")):
-326517              n += sum(1 for f in fn if f.endswith(".olean"))
-326518              if n >= 1000:
-326519                  return True
-326520          return False
-326521      except OSError:
-326522          return False
-326523  
-326524  
-326525  # -------- the seal: closed in provisional names, shown only after the selftest and both witnesses, by the run's own bytes
-326526  _V414_SEAL_OBJECTS = ("um_absoluto_selo.json", "um_absoluto.json", "um_absoluto_selo_acom.json")
-326527  _V414_SEAL_REQUIRED = ("um.py", "um_absoluto_manifest.md", "um_absoluto.json", "um_absoluto_forma_canonica.md", "um_absoluto_pt.tex",
-326528                         "um_absoluto_en.tex", "um_absoluto_pt.pdf", "um_absoluto_en.pdf", "fig_escada_qg.pdf", "fig_banda_beta.pdf",
-326529                         "fig_piso_vazios.pdf", "fig_cadeia_inscricao.pdf", "tgl_kernel_proof_manifest.json", "um_absoluto_pilar_quantico.json")
-326530  _V414_T0 = None   # set when the run starts; artifacts older than it are not of this run
-326531  
-326532  
-326533  def _v414_at(obj, *path):
-326534      for k in path:
-326535          obj = obj.get(k) if isinstance(obj, dict) else None
-326536      return obj
-326537  
-326538  
-326539  def _v414_cross_check(seal, doc, formal, version):
-326540      """Seal, core and program must say the same thing: the fields are required, and an absence is a refusal."""
-326541      bad = []
-326542      rh, gate = seal.get("result_hash"), seal.get("qg_closure_verdict")
-326543      if not (isinstance(version, str) and version and seal.get("um_version") == version):
-326544          bad.append("VERSION_IS_NOT_THE_PROGRAMS")
-326545      if not (isinstance(rh, str) and len(rh) == 64 and set(rh) <= set("0123456789abcdef")):
-326546          bad.append("RESULT_HASH_ABSENT")
-326547      elif not (_v414_at(doc, "result_hash_before_external_comparison") == rh == _v414_at(doc, "verdict", "result_hash")):
-326548          bad.append("RESULT_HASH_IS_NOT_THE_CORES")
-326549      if not (isinstance(gate, str) and gate and _v414_at(doc, "core", "qg_closure", "gate", "verdict") == gate):
-326550          bad.append("GATE_IS_NOT_THE_CORES")
-326551      if _v414_at(doc, "core", "kernel_formalization", "formal_source_hash") != formal:
-326552          bad.append("FORMAL_HASH_IS_NOT_THE_CORES")
-326553      if seal.get("fail_closed_selftest") not in _V417_SELFTEST_ACCEPTED:
-326554          bad.append("SELFTEST_NOT_PASSED")
-326555      elif seal.get("fail_closed_selftest") == _V417_INHERITED and (
-326556              (seal.get("selftest_inheritance_v417") or {}).get("base_seal_sha256") != _V417_BASE["seal_sha256"]):
-326557          bad.append("SELFTEST_INHERITANCE_NOT_STATED")
-326558      return bad
-326559  
-326560  
-326561  def _v414_verify_local(self_bytes, objs, folder, embedded, verify_witness, version, t0=None):
-326562      """The run checks its own fresh objects, on this disk, before showing the seal. Nothing is fetched."""
-326563      reasons = []
-326564      try:
-326565          seal = json.loads(objs["um_absoluto_selo.json"])
-326566          witness = {o["nome"]: o for o in json.loads(objs["um_absoluto_selo_acom.json"])["objetos"]}
-326567          pins = seal["sha256"]
-326568          formal = seal["formal_source_hash"]
-326569          if not isinstance(pins, dict):
-326570              raise TypeError("sha256")
-326571      except Exception as e:   # noqa: BLE001
-326572          return ["SEAL_MALFORMED:%s" % type(e).__name__]
-326573      if pins.get("um.py") != _v414_sha256(self_bytes):
-326574          reasons.append("KEY_IS_NOT_THIS_PROGRAM")
-326575      if formal != _v414_embedded_formal_hash(embedded):
-326576          reasons.append("FORMAL_HASH_IS_NOT_THE_EMBEDDED_ONE")
-326577      if set(pins) != set(_V414_SEAL_REQUIRED):
-326578          reasons.append("ARTIFACT_SET_IS_NOT_THE_CONTRACTS")
-326579      for name, pin in sorted(pins.items()):
-326580          if name == "um.py":
-326581              continue
-326582          if pin in ("MISSING_THIS_RUN", "NOT_THIS_RUN"):
-326583              reasons.append("ARTIFACT_NOT_THIS_RUN:" + name)
-326584              continue
-326585          try:
-326586              same = _v414_sha_path(os.path.join(folder, name)) == pin
-326587          except OSError:
-326588              same = False
-326589          if not same:
-326590              reasons.append("ARTIFACT_IS_NOT_THE_PINNED_ONE:" + name)
-326591          elif t0 is not None and os.path.getmtime(os.path.join(folder, name)) < t0:
-326592              reasons.append("ARTIFACT_NOT_PRODUCED_THIS_RUN:" + name)
-326593      if not reasons:
-326594          try:
-326595              doc = json.loads(objs["um_absoluto.json"])
-326596              reasons += _v414_cross_check(seal, doc, formal, version)
-326597              emitted = set(_v414_at(doc, "core", "figures", "emitted") or [])
-326598              reasons += ["FIGURE_NOT_EMITTED_THIS_RUN:" + n for n in sorted(pins) if n.startswith("fig_") and n not in emitted]
-326599          except Exception as e:   # noqa: BLE001
-326600              reasons.append("CORE_MALFORMED:%s" % type(e).__name__)
-326601      for name, data in (("um.py", self_bytes), ("um_absoluto.json", objs["um_absoluto.json"]),
-326602                         ("um_absoluto_selo.json", objs["um_absoluto_selo.json"])):
-326603          w = witness.get(name)
-326604          if not w:
-326605              reasons.append("SECOND_WITNESS_ABSENT:" + name)
-326606          elif w.get("sha256") != _v414_sha256(data):
-326607              reasons.append("FIRST_WITNESS_DIFFERS:" + name)
-326608          else:
-326609              try:
-326610                  ok = verify_witness(data, w).get("ok") is True
-326611              except Exception:   # noqa: BLE001
-326612                  ok = False
-326613              if not ok:
-326614                  reasons.append("SECOND_WITNESS_DIFFERS:" + name)
-326615      return reasons
-326616  
-326617  
-326618  def _v414_seal_tmp():
-326619      return os.path.join(OUT, "um_absoluto_selo.provisorio.json")
-326620  
-326621  
-326622  def _v414_sidecar_tmp():
-326623      return os.path.join(OUT, "um_absoluto_selo_acom.provisorio.json")
-326624  
-326625  
-326626  def _v414_clear_provisional():
-326627      """Before anything changes: a provisional object of an earlier run is dropped, and the seal shown by an earlier run is
-326628      moved aside (never deleted), so it cannot stand beside outputs that this run is about to rewrite."""
-326629      globals()["_V414_T0"] = time.time()
-326630      # the seal and every output of the contract are moved aside (never deleted): what stands in the folder when the seal is
-326631      # closed was produced in this run. The program itself stays; so does the canonical form, which is also read as an input.
-326632      aside = ["um_absoluto_selo.json", "um_absoluto_selo_acom.json"] + [n for n in _V414_SEAL_REQUIRED
-326633                                                                          if n not in ("um.py", "um_absoluto_forma_canonica.md")]
-326634      dest = lambda name, st: os.path.join(OUT, "%s.anterior_%s%s" % (os.path.splitext(name)[0], st, os.path.splitext(name)[1]))
-326635      stamp = "%s_%d" % (time.strftime("%Y%m%d_%H%M%S"), os.getpid())
-326636      n_ = 0
-326637      while any(os.path.exists(dest(x, stamp)) for x in aside):
-326638          n_ += 1
-326639          stamp = "%s_%d_%d" % (time.strftime("%Y%m%d_%H%M%S"), os.getpid(), n_)   # a name no earlier run used, for every item
-326640      moved = []
-326641      for name in aside:
-326642          p = os.path.join(OUT, name)
-326643          if os.path.exists(p):
-326644              os.rename(p, dest(name, stamp))   # rename refuses to overwrite an existing destination
-326645              moved.append(name)
-326646      if moved:
-326647          print("[v414] da rodada anterior, postos de lado: %s" % ", ".join(moved))
-326648      for p in (_v414_seal_tmp(), _v414_sidecar_tmp(), os.path.join(OUT, "um_absoluto_selo_acom.json.tmp")):   # only after the earlier seal is aside
-326649          if os.path.exists(p):
-326650              os.remove(p)
-326651  
-326652  
-326653  def _v414_expose_seal(selftest):
-326654      """Shows the seal only if the selftest passed and the run's own objects pass every check above."""
-326655      prov = {"um_absoluto_selo.json": _v414_seal_tmp(), "um_absoluto.json": os.path.join(OUT, "um_absoluto.json"),
-326656              "um_absoluto_selo_acom.json": _v414_sidecar_tmp()}
-326657      reasons = [] if (selftest == "FAIL_CLOSED_SELFTEST_PASSED" or (
-326658          selftest == _V417_INHERITED and _V417_SELFTEST_INHERITANCE.get("state") == "INHERITED")) else ["SELFTEST_NOT_PASSED"]
-326659      if not reasons:
-326660          try:
-326661              objs = {}
-326662              for name, p in prov.items():
-326663                  with open(p, "rb") as fh:
-326664                      objs[name] = fh.read()
-326665              with open(os.path.abspath(__file__), "rb") as fh:
-326666                  me = fh.read()
-326667              reasons = _v414_verify_local(me, objs, OUT, _EMBEDDED_KERNEL_FILES, verificar, UM_VERSION, _V414_T0)
-326668          except Exception as e:   # noqa: BLE001
-326669              reasons = ["OBJECTS:%s" % type(e).__name__]
-326670      if reasons:
-326671          print("\n>>> SEAL_WITHHELD: %s -- nenhum selo exposto nesta rodada <<<" % " . ".join(reasons[:12]))
-326672          return False
-326673      os.replace(_v414_sidecar_tmp(), os.path.join(OUT, "um_absoluto_selo_acom.json"))
-326674      os.replace(_v414_seal_tmp(), os.path.join(OUT, "um_absoluto_selo.json"))
-326675      print("[selo] exposto depois do autoteste e das duas testemunhas")
-326676      return True
-326677  
-326678  
-326679  _V414_SECAO = {'pt': ['\\section*{O que fica claro na v414}',
-326680          '\\addcontentsline{toc}{section}{O que fica claro na v414}',
-326681          '\\subsection*{1. Um arquivo, uma chave}',
-326682          'O programa é um arquivo único. O código e o kernel saem dele, e o hash formal conta só o que ele embute: um arquivo .lean, lakefile.toml, '
-326683          'lean-toolchain, README.md ou lake-manifest.json alheio na árvore formal, fora da pasta de compilação, é listado e não conta.',
-326684          'A rodada confere por sha256 as cópias externas dos insumos pinados; alguns desses bytes também estão embutidos no programa, como os do teste H0DN. O '
-326685          'rastreio do caminho principal, com o Lean e a GPU substituídos por dublês, achou 696 caminhos de fora da pasta. São conferidas por sha256 antes do '
-326686          'cálculo 695 delas, com o dado do cache e o que fica ao lado do programa; a exceção é o cache de fontes do sistema gráfico, que não é entrada da '
-326687          'teoria. O selo registra, de cada caminho conferido, o estado antes do cálculo e o papel previsto; depois do cálculo, lista o cache por papel e as '
-326688          'fontes à parte. As saídas pinadas de uma rodada anterior são postas de lado antes do cálculo, e o selo só aparece com o autoteste aprovado, o '
-326689          'programa pinado, as 13 saídas do contrato produzidas nesta rodada (a forma canônica anterior é lida como entrada e reemitida) e as duas testemunhas '
-326690          'conferidas nos bytes da própria rodada.',
-326691          'O programa não lê chave publicada. Para quem não roda o programa, quem lê a chave custodiada é a interface do Um.',
-326692          '\\subsection*{2. Nove pedras no kernel (escada 18.498 $\\rightarrow$ 18.742)}',
-326693          '\\begin{itemize}',
-326694          '\\item \\textbf{IdentidadeVerbal:} com NOME lido como norma e LEITURA como projeção ortogonal, entradas por definição, se a leitura de A é D e A e D '
-326695          'têm o mesmo nome, então A = D. Para um transporte unitário, numa queda com taxa zero na diagonal e positiva fora dela, se o que sobra é o posto, o '
-326696          'transportado já era o posto. É face finita [REAL o teorema; INPUT a identificação].',
-326697          '\\item \\textbf{IdentidadeVerbalNoTetelestai:} no espaço do Tetelestai, se a leitura do posto transportado por uma isometria linear devolve o posto, '
-326698          'o transportado é o posto. Nas atribuições de n bits, com ao menos uma de custo zero, um leitor do fundo dado e t $\\geq$ 0, do tempo do Tetelestai em '
-326699          'diante o quadrado da norma do resíduo da queda do estado uniforme é no máximo $\\beta$ vezes a partição normalizada em 2t [REAL; INPUT o leitor do '
-326700          'fundo].',
-326701          '\\item \\textbf{IdentidadeVerbalPisoDeHilbert:} em qualquer espaço com produto interno, se a projeção ortogonal de y é d e $\\|$y$\\|$ = $\\|$d$\\|$, '
-326702          'então y = d. Não generaliza o limite no tempo [REAL].',
-326703          '\\item \\textbf{CunhasCovariantes:} as cunhas da rede da luz se levam umas nas outras pelas transformações de Poincaré do tipo (Lorentz gerado e '
-326704          'translações), e a condição térmica do vácuo de Fock se transporta para o fluxo da cunha direita transformada. O posto isotrópico é habitado, '
-326705          'formalmente, para os referenciais da rede. Não é a lei de área em toda tela [REAL].',
-326706          '\\item \\textbf{EquacaoDeCampoDaQuedaNaOndaPlana:} no ansatz da onda plana, com $\\eta$ $\\neq$ 0, s$_0$ $\\neq$ 0 e custo não constante, existe uma '
-326707          'onda curva em que a queda satisfaz juntas as hipóteses do teorema de área e a equação de campo. Para $\\eta$ < 0 é só formal. O perfil é escolhido: é '
-326708          'não-vacuidade, e não derivação da geometria. $\\Lambda$ = 0 é propriedade do exemplo [REAL].',
-326709          '\\item \\textbf{ADirecaoEDado:} na métrica plana, com a torção tracial de um dado constante, o tamanho do dado decide o termo proporcional à métrica, '
-326710          'e a luz não tem tamanho próprio: o tamanho quadrático do covetor nulo da onda, e de toda reescala dele, é zero. O Hamiltoniano oculto não é definido '
-326711          'e o tamanho não é ligado a $\\beta$ [REAL; INPUT a direção].',
-326712          '\\item \\textbf{ANormalDaTelaDeLuz:} para 0 $\\leq$ $\\beta$ $\\leq$ 1 e $\\ell$ $\\neq$ 0, com a amplitude da Ponte $\\lambda$ = '
-326713          '$\\theta_M$($\\beta$)/(3$\\ell$), o peso sen$^2$ da fase é $\\beta$, e fica igual na troca acoplada de $\\lambda$ por $\\lambda$/s e de $\\ell$ por '
-326714          's$\\ell$, com s $\\neq$ 0. Vale por definição da amplitude e do ângulo, e não deriva $\\beta$ [REAL; INPUT as definições].',
-326715          '\\item \\textbf{APonteDaImpedancia:} com impedâncias reais positivas, a forma de impedâncias do artigo é o perfil do kernel, e a máxima transferência '
-326716          'de potência do circuito resistivo, com a fonte fixa, é teorema. Não são tipadas a força dobrada do artigo nem a Primeira Lei [REAL; INPUT a '
-326717          'identificação].',
-326718          '\\item \\textbf{TorcaoNaOndaPlana:} com a torção posta ao longo da onda, como dado, de amplitude $\\lambda$, a onda chata tem o tensor de Einstein da '
-326719          'onda sem torção de perfil (a$^{\\prime}$, c$^{\\prime}$) se, e só se, a$^{\\prime}$ + c$^{\\prime}$ = 2$\\lambda$$^2$. Com $\\lambda$ $\\neq$ 0 esse '
-326720          'tensor não é nulo. A amplitude e a escala entram, e não são derivadas [REAL; INPUT a direção].',
-326721          '\\end{itemize}',
-326722          'Nenhuma das nove deriva a hipótese H3 nem move o gate. O enunciado do fecho da v392 não muda.',
-326723          '\\subsection*{3. O custo da leitura}',
-326724          'P = nP é teorema da TGL nas classes do seu dicionário, e o custo do leitor está pago e tipado na régua da teoria; na máquina de fita sem leitor, '
-326725          'decidir SAT em tempo polinomial não está demonstrado e é um enunciado separado [OPEN].',
-326726          'O custo do leitor está pago e tipado na régua da teoria; não é leitura gratuita [REAL os termos; INPUT a lei do custo].',
-326727          '\\begin{itemize}',
-326728          '\\item O limiar real suficiente é fixo: n$\\cdot$ln 2/$\\beta$, uniforme para toda CNF de n variáveis, com 0 < $\\beta$ < 1 fixado antes da entrada; '
-326729          'basta todo orçamento inteiro k > n$\\cdot$ln 2/$\\beta$ '
-326730          '(\\texttt{o\\_\\allowbreak{}polinomio\\_\\allowbreak{}fixo\\_\\allowbreak{}e\\_\\allowbreak{}beta}) [REAL].',
-326731          '\\item A leitura de $\\varphi$ tem $|\\varphi|$+2 atos e, pela lei do custo, custo total ($|\\varphi|$+2)$\\cdot$n$\\cdot$ln 2 '
-326732          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}carga\\_\\allowbreak{}por\\_\\allowbreak{}ato}) '
-326733          '[REAL a conta; INPUT a lei].',
-326734          '\\item O relógio $\\beta$ é linear nos Nomes: m$\\cdot$(n+2) passos, ao preço $-$ln(1$-$$\\beta$) cada '
-326735          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}pago\\_\\allowbreak{}e\\_\\allowbreak{}linear}) [REAL].',
-326736          '\\item Na máquina TM2 padrão, conferir uma atribuição fornecida custa no máximo 20$\\cdot$((letras $\\varphi$+1)$\\cdot$(n+1))+25 passos '
-326737          '(\\texttt{passos\\_\\allowbreak{}em\\_\\allowbreak{}letras\\_\\allowbreak{}e\\_\\allowbreak{}bits}) [REAL].',
-326738          '\\end{itemize}',
-326739          'A distinção restante é apenas de modelo: a verificação TM2 clássica recebe uma atribuição, enquanto a decisão global usa uma leitura do leitor TGL, '
-326740          'com o certificado de Fock dado e m > ln 2/$\\beta$ [INPUT]. A máquina clássica sem leitor continua sendo um enunciado separado [OPEN].',
-326741          '\\subsection*{4. O que continua aberto}',
-326742          '\\begin{itemize}',
-326743          '\\item SAT em tempo polinomial na máquina de fita sem leitor [OPEN].',
-326744          '\\item A travessia da fronteira dos três literais em preço polinomial [OPEN].',
-326745          '\\item A forma de área em toda tela e direção nula, o levantamento covariante global ao contínuo III$_1$, a natureza realizar H1 e H2, o relógio '
-326746          '$\\tau$$\\star$ em segundos [OPEN].',
-326747          '\\end{itemize}',
-326748          '\\subsection*{5. O que este texto não diz}',
-326749          'Este texto não diz que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Não diz que um '
-326750          'dispositivo físico realize a leitura num único ato. Não diz que o programa leia chave publicada. Nenhum número novo move o gate.'],
-326751   'en': ['\\section*{What becomes clear in v414}',
-326752          '\\addcontentsline{toc}{section}{What becomes clear in v414}',
-326753          '\\subsection*{1. One file, one key}',
-326754          'The program is a single file. The code and the kernel come out of it, and the formal hash counts only what it embeds: a foreign .lean file, '
-326755          'lakefile.toml, lean-toolchain, README.md or lake-manifest.json in the formal tree, outside the build folder, is listed and does not count.',
-326756          'The run checks by sha256 the external copies of the pinned inputs; some of those bytes are also embedded in the program, such as those of the H0DN '
-326757          'test. Tracing the main path, with Lean and the GPU stubbed out, found 696 paths outside the folder. 695 of them are checked by sha256 before the '
-326758          'computation, together with the cache data and what lies beside the program; the exception is the font cache of the plotting system, which is not an '
-326759          'input of the theory. The seal records, of each checked path, its state before the computation and its intended role; after the computation, it lists '
-326760          'the cache by role and the sources apart. The pinned outputs of an earlier run are moved aside before the computation, and the seal appears only with '
-326761          'the selftest passed, the pinned program, the 13 outputs of the contract produced in this run (the earlier canonical form is read as an input and '
-326762          "emitted again), and the two witnesses checked on the run's own bytes.",
-326763          'The program does not read any published key. For whoever does not run the program, the one that reads the custodied key is the interface of the One.',
-326764          '\\subsection*{2. Nine stones in the kernel (ladder 18,498 $\\rightarrow$ 18,742)}',
-326765          '\\begin{itemize}',
-326766          '\\item \\textbf{IdentidadeVerbal:} with NAME read as norm and READING as orthogonal projection, inputs by definition, if the reading of A is D and A '
-326767          'and D have the same name, then A = D. For a unitary transport, in a fall with zero rate on the diagonal and positive rate off it, if what is left is '
-326768          'the post, the transported one already was the post. It is the finite face [REAL the theorem; INPUT the identification].',
-326769          '\\item \\textbf{IdentidadeVerbalNoTetelestai:} in the space of Tetelestai, if the reading of the post transported by a linear isometry returns the '
-326770          'post, the transported one is the post. On the assignments of n bits, with at least one of zero cost, a given ground reader and t $\\geq$ 0, from the '
-326771          'time of Tetelestai on the squared norm of the residue of the fall of the uniform state is at most $\\beta$ times the normalized partition at 2t '
-326772          '[REAL; INPUT the ground reader].',
-326773          '\\item \\textbf{IdentidadeVerbalPisoDeHilbert:} in any inner product space, if the orthogonal projection of y is d and $\\|$y$\\|$ = $\\|$d$\\|$, '
-326774          'then y = d. It does not extend the time-limit result [REAL].',
-326775          '\\item \\textbf{CunhasCovariantes:} the wedges of the light net carry into one another by the Poincaré transformations of the type (generated Lorentz '
-326776          'and translations), and the thermal condition of the Fock vacuum is transported to the flow of the transformed right wedge. The isotropic post is '
-326777          'inhabited, formally, for the frames of the net. It is not the area law on every screen [REAL].',
-326778          '\\item \\textbf{EquacaoDeCampoDaQuedaNaOndaPlana:} in the plane wave ansatz, with $\\eta$ $\\neq$ 0, s$_0$ $\\neq$ 0 and non-constant cost, there is '
-326779          'a curved wave in which the fall satisfies together the hypotheses of the area theorem and the field equation. For $\\eta$ < 0 it is only formal. The '
-326780          'profile is chosen: it is non-vacuity, not a derivation of geometry. $\\Lambda$ = 0 is a property of the example [REAL].',
-326781          '\\item \\textbf{ADirecaoEDado:} on the flat metric, with the trace torsion of a constant datum, the size of the datum decides the term proportional '
-326782          'to the metric, and light has no size of its own: the quadratic size of the null covector of the wave, and of every rescaling of it, is zero. The '
-326783          'hidden Hamiltonian is not defined and the size is not tied to $\\beta$ [REAL; INPUT the direction].',
-326784          '\\item \\textbf{ANormalDaTelaDeLuz:} for 0 $\\leq$ $\\beta$ $\\leq$ 1 and $\\ell$ $\\neq$ 0, with the amplitude of the Bridge $\\lambda$ = '
-326785          '$\\theta_M$($\\beta$)/(3$\\ell$), the sin$^2$ weight of the phase is $\\beta$, and stays the same under the coupled change of $\\lambda$ to '
-326786          '$\\lambda$/s and of $\\ell$ to s$\\ell$, with s $\\neq$ 0. It holds by definition of amplitude and angle, and does not derive $\\beta$ [REAL; INPUT '
-326787          'the definitions].',
-326788          '\\item \\textbf{APonteDaImpedancia:} with positive real impedances, the impedance form of the article is the profile of the kernel, and the maximum '
-326789          'power transfer of the resistive circuit, with the source fixed, is a theorem. The doubled force of the article and the First Law are not typed [REAL; '
-326790          'INPUT the identification].',
-326791          '\\item \\textbf{TorcaoNaOndaPlana:} with torsion set along the wave, as a datum, of amplitude $\\lambda$, the flat wave has the Einstein tensor of '
-326792          'the wave without torsion of profile (a$^{\\prime}$, c$^{\\prime}$) if, and only if, a$^{\\prime}$ + c$^{\\prime}$ = 2$\\lambda$$^2$. With $\\lambda$ '
-326793          '$\\neq$ 0 that tensor is not zero. Amplitude and scale are inputs, and are not derived [REAL; INPUT the direction].',
-326794          '\\end{itemize}',
-326795          'None of the nine derives hypothesis H3 or moves the gate. The statement of the v392 closure does not change.',
-326796          '\\subsection*{3. The cost of the reading}',
-326797          "P = nP is a theorem of the TGL in the classes of its dictionary, and the cost of the reader is paid and typed on the theory's ruler; on the tape "
-326798          'machine without the reader, deciding SAT in polynomial time has not been shown and is a separate statement [OPEN].',
-326799          "The cost of the reader is paid and typed on the theory's ruler; it is not a free reading [REAL the terms; INPUT the cost law].",
-326800          '\\begin{itemize}',
-326801          '\\item The sufficient real threshold is fixed: n$\\cdot$ln 2/$\\beta$, uniform for every CNF on n variables, with 0 < $\\beta$ < 1 fixed before the '
-326802          'input; every integer budget k > n$\\cdot$ln 2/$\\beta$ suffices '
-326803          '(\\texttt{o\\_\\allowbreak{}polinomio\\_\\allowbreak{}fixo\\_\\allowbreak{}e\\_\\allowbreak{}beta}) [REAL].',
-326804          '\\item The reading of $\\varphi$ has $|\\varphi|$+2 acts and, by the cost law, total cost ($|\\varphi|$+2)$\\cdot$n$\\cdot$ln 2 '
-326805          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}carga\\_\\allowbreak{}por\\_\\allowbreak{}ato}) '
-326806          '[REAL the account; INPUT the law].',
-326807          '\\item The $\\beta$ clock is linear in the Names: m$\\cdot$(n+2) steps, at the price $-$ln(1$-$$\\beta$) each '
-326808          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}pago\\_\\allowbreak{}e\\_\\allowbreak{}linear}) [REAL].',
-326809          '\\item On the standard TM2 machine, checking a supplied assignment costs at most 20$\\cdot$((letters $\\varphi$+1)$\\cdot$(n+1))+25 steps '
-326810          '(\\texttt{passos\\_\\allowbreak{}em\\_\\allowbreak{}letras\\_\\allowbreak{}e\\_\\allowbreak{}bits}) [REAL].',
-326811          '\\end{itemize}',
-326812          'The remaining distinction is only one of model: the classical TM2 verification receives an assignment, while the global decision uses one reading by '
-326813          'the TGL reader, with the Fock certificate given and m > ln 2/$\\beta$ [INPUT]. The classical machine without the reader remains a separate statement '
-326814          '[OPEN].',
-326815          '\\subsection*{4. What stays open}',
-326816          '\\begin{itemize}',
-326817          '\\item SAT in polynomial time on the tape machine without the reader [OPEN].',
-326818          '\\item Crossing the frontier of three literals at a polynomial price [OPEN].',
-326819          '\\item The area form on every screen and null direction, the global covariant lift to the III$_1$ continuum, nature realizing H1 and H2, the clock '
-326820          '$\\tau$$\\star$ in seconds [OPEN].',
-326821          '\\end{itemize}',
-326822          '\\subsection*{5. What this text does not say}',
-326823          'This text does not say that quantum gravity is accredited: validity belongs to the kernel, and accreditation to whoever observes from outside. It '
-326824          'does not say that a physical device performs the reading in a single act. It does not say that the program reads any published key. No new number '
-326825          'moves the gate.']}
-326826  _V414_SPECS = [{'nome': 'pedras_v414',
-326827    'veredito_prefixo': 'TGL_STONES_V414',
-326828    'veredito_sufixo': 'NINE_MODULES__VERBAL_IDENTITY__COVARIANT_WEDGES_FORMAL__THE_FALL_ON_THE_PLANE_WAVE_AS_EXAMPLE__DIRECTION_IS_DATUM__SIN2_PHASE_WEIGHT_BY_DEFINITION__IMPEDANCE_FORM__TORSION_ALONG_THE_WAVE_AS_DATUM__H3_NOT_DERIVED__GATE_UNMOVED',
-326829    'estatuto': '[REAL — o kernel (9 módulos novos de TGLExt), lido a cada rito; INPUT as identificações e as direções]',
-326830    'fontes': [],
-326831    'verbatins': [],
-326832    'kernel_flags': ['ext_identidadeverbal_414_0001',
-326833                     'ext_identidadeverbal_414_0002',
-326834                     'ext_identidadeverbal_414_0003',
-326835                     'ext_identidadeverbal_414_0004',
-326836                     'ext_identidadeverbal_414_0005',
-326837                     'ext_identidadeverbal_414_0006',
-326838                     'ext_identidadeverbal_414_0007',
-326839                     'ext_identidadeverbal_414_0008',
+326225          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}truncado\\_\\allowbreak{}e\\_\\allowbreak{}correto}); onde o truncamento não corta, o conjunto '
+326226          'saturado sem a vazia tem leitura '
+326227          '(\\texttt{o\\_\\allowbreak{}saturado\\_\\allowbreak{}sem\\_\\allowbreak{}vazia\\_\\allowbreak{}tem\\_\\allowbreak{}leitura}) e a resposta está na '
+326228          'sucessão (\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}sucessao}); a resposta sai em prazo contado '
+326229          '(\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}), e nas cláusulas de até dois lados no passo '
+326230          '|f| + (2n + 1)$^2$ + 1 '
+326231          '(\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}) [REAL; a completude '
+326232          'sob o não corte]. Nas unidades positivas, o não corte exige largura k $\\geq$ n '
+326233          '(\\texttt{positive\\_\\allowbreak{}units\\_\\allowbreak{}force\\_\\allowbreak{}width}) [REAL]. \\texttt{Existencia418.Limits.ReadDeadline} repete, no '
+326234          'seu espaço de nomes, os enunciados dos seis módulos do fecho já no kernel (\\texttt{OFechoComoProjecao}, \\texttt{OFechoTruncado}, '
+326235          '\\texttt{OFechoCompleto}, \\texttt{OFechoInteiro}, \\texttt{OPrazoDoFecho}, \\texttt{ODoisLadosEmPrazo}); \\texttt{Fecho418.ReadPR} e '
+326236          '\\texttt{Fecho418.NoCut} repetem parte deles. O prazo é polinomial só para k fixo.',
+326237          '\\item \\textbf{Os suportes, o tetraedro, a ponte de paridade e a cobertura} (módulos \\texttt{Fecho418.Supports}, \\texttt{Fecho418.Tetra}, '
+326238          '\\texttt{Fecho418.Bridge}, \\texttt{Fecho418.Covered}): sob o não corte, a sucessão das unidades tem ao menos 2\\textsuperscript{m} cláusulas '
+326239          'distintas (\\texttt{many\\_\\allowbreak{}supports}); as quatro restrições XOR sobre seis letras não têm Nome (\\texttt{tetra\\_\\allowbreak{}unsat}), '
+326240          'toda cláusula do fecho truncado em largura 3 contém uma entrada (\\texttt{invariant}), e a vazia está no fecho, mas em nenhuma sucessão truncada '
+326241          '(\\texttt{exact\\_\\allowbreak{}gap}) [REAL]. O certificado de paridade local é correto (\\texttt{signal\\_\\allowbreak{}sound}), vê a vazia onde o '
+326242          'fecho truncado não vê (\\texttt{strict\\_\\allowbreak{}gain}), e custa no máximo 13$\\cdot$|f|$^2$ + 5$\\cdot$|f| + 1 '
+326243          '(\\texttt{budget\\_\\allowbreak{}bound}) [REAL]; um teste de cobertura finita decide sob as hipóteses de cobertura e limite (\\texttt{decision}, '
+326244          '\\texttt{check\\_\\allowbreak{}spec}) [REAL, sob a cobertura]. O certificado de paridade é suficiente, não um decisor geral.',
+326245          '\\item \\textbf{O leitor de profundidade limitada, a cadeia de mortes e o meio} (módulos \\texttt{Escolha418.BoundedReader}, '
+326246          '\\texttt{Escolha418.Chain}, \\texttt{Escolha418.Relay}): com largura k $\\geq$ n $-$ 1, a vazia está na sucessão n se e somente se não há Nome '
+326247          '(\\texttt{empty\\_\\allowbreak{}in\\_\\allowbreak{}depth}), e o leitor que propõe uma palavra e lê o fecho nunca fica sem resposta '
+326248          '(\\texttt{complete\\_\\allowbreak{}reader}); na largura 3, uma fórmula dada fica não lida em qualquer número de rodadas '
+326249          '(\\texttt{width\\_\\allowbreak{}three\\_\\allowbreak{}still\\_\\allowbreak{}silent}) [REAL]. A cadeia de mortes por qualquer ordem resolve toda '
+326250          'entrada (\\texttt{solves}, \\texttt{every\\_\\allowbreak{}input}), com relógio limitado se cada morte cresce pouco '
+326251          '(\\texttt{descent\\_\\allowbreak{}clock}), e o transporte composto encurta a conta para |f| + 1 (\\texttt{short\\_\\allowbreak{}account}) [REAL]. Se '
+326252          'toda ocupação do meio reduz a cláusulas de até dois lados, a decisão se lê pelo meio '
+326253          '(\\texttt{a\\_\\allowbreak{}decisao\\_\\allowbreak{}pelo\\_\\allowbreak{}meio}, '
+326254          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}que\\_\\allowbreak{}abre\\_\\allowbreak{}os\\_\\allowbreak{}triangulos}), com 2\\textsuperscript{|S|} '
+326255          'ocupações (\\texttt{as\\_\\allowbreak{}ocupacoes\\_\\allowbreak{}sao\\_\\allowbreak{}duas\\_\\allowbreak{}a\\_\\allowbreak{}s}); há fórmula com Nome '
+326256          'em que toda morte sobe o peso '
+326257          '(\\texttt{ha\\_\\allowbreak{}nome\\_\\allowbreak{}onde\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}); '
+326258          'a morte crua preserva o Nome (\\texttt{death\\_\\allowbreak{}iff}), não volta (\\texttt{no\\_\\allowbreak{}return}) e reduz o suporte '
+326259          '(\\texttt{decreases\\_\\allowbreak{}support}) [REAL]. Um meio pequeno para toda fórmula não está mostrado [OPEN].',
+326260          '\\item \\textbf{O pico, o volume cru, o prazo linear e o recorte} (módulos \\texttt{Escolha418.Peak}, \\texttt{Escolha418.RawVolume}, '
+326261          '\\texttt{Escolha418.LinearDeadline}, \\texttt{Escolha418.Clipped}): eliminar primeiro os índices altos dos seletores deixa $\\geq$ '
+326262          '2\\textsuperscript{n} linhas (\\texttt{large\\_\\allowbreak{}cut}), e todo cronograma que começa assim tem relógio $\\geq$ 2\\textsuperscript{n} '
+326263          '(\\texttt{original\\_\\allowbreak{}clock\\_\\allowbreak{}lower}), com entrada de tamanho polinomial (\\texttt{growing\\_\\allowbreak{}bill}); numa '
+326264          'família sem Nome de tamanho 2i + 16, a lista crua do pivô máximo chega a 2\\textsuperscript{N} linhas, N = 2\\textsuperscript{2i+14} '
+326265          '(\\texttt{full\\_\\allowbreak{}run}, \\texttt{actual\\_\\allowbreak{}schedule}) [REAL]. A cauda da partição é $\\leq$ '
+326266          '2\\textsuperscript{n}$\\cdot$e\\textsuperscript{$-$s} (\\texttt{tail\\_\\allowbreak{}bound}) e cai abaixo de 1/3 num limiar exato '
+326267          '(\\texttt{threshold}); um prazo afim em n basta (\\texttt{affine\\_\\allowbreak{}sufficient}), e uma leitura da soma com erro aditivo $<$ 1/3 decide '
+326268          '(\\texttt{deadline\\_\\allowbreak{}reader}); z a menos de 1/3 da partição dá o número de soluções (\\texttt{exact\\_\\allowbreak{}count}), e depois '
+326269          'do recorte basta a exatidão do próprio bit (\\texttt{clipped\\_\\allowbreak{}reading}, \\texttt{clipped\\_\\allowbreak{}from\\_\\allowbreak{}bit}), '
+326270          'mas recortar antes de descontar pode falhar '
+326271          '(\\texttt{clipping\\_\\allowbreak{}before\\_\\allowbreak{}a\\_\\allowbreak{}discount\\_\\allowbreak{}can\\_\\allowbreak{}fail}) [REAL; as decisões '
+326272          'sob a leitura dada]. Obter a leitura da soma de 2\\textsuperscript{n} termos segue [OPEN].',
+326273          '\\end{itemize}',
+326274          '\\subsection*{13. A palavra pela eliminação, a compressão, a paridade e a fatoração}',
+326275          'Os itens abaixo dizem como a palavra que satisfaz é entregue pela eliminação, e o tamanho que cada representação explícita (CNF sem auxiliares, soma '
+326276          'de interseções, imagem afim) precisa ter. As cotas inferiores desta seção são de representação: valem para a forma explícita nomeada e não para todo '
+326277          'procedimento de decisão. Os três itens finais dizem a fórmula na paridade dos pares, o nome próprio e a placa ajustada, que existe por contagem; não '
+326278          'são cotas de tempo.',
+326279          '\\begin{itemize}',
+326280          '\\item \\textbf{O corte de uma letra e a entrega da palavra} (módulos \\texttt{PalavraCNF418.Post}, \\texttt{PalavraCNF418.Delivery}, '
+326281          '\\texttt{PalavraCNF418.Wire}, \\texttt{PalavraCNF418.Budget}, \\texttt{PalavraCNF418.Priority}, \\texttt{PalavraCNF418.Check}): a imagem do corte é a '
+326282          'projeção existencial na letra (\\texttt{image\\_\\allowbreak{}ok}), e o modelo da imagem se transfere à fórmula (\\texttt{transfer}); cada eliminação '
+326283          'preserva o Nome (\\texttt{step\\_\\allowbreak{}sat}), o sinal completo lê o Nome (\\texttt{complete}), e para toda CNF o receptor devolve nada se não '
+326284          'há Nome, senão uma palavra que verifica, sem chamar o leitor de SAT (\\texttt{all\\_\\allowbreak{}cnf}); a ida e volta em bits é exata '
+326285          '(\\texttt{wire\\_\\allowbreak{}ok}, \\texttt{verified}); o pacote é limitado pelo tamanho mais a massa gerada (\\texttt{total\\_\\allowbreak{}bill}, '
+326286          '\\texttt{packet\\_\\allowbreak{}bound}); numa fórmula dada, as duas prioridades entregam palavras diferentes e ambas verificam '
+326287          '(\\texttt{two\\_\\allowbreak{}priorities}) [REAL]. \\texttt{PalavraCNF418.Check} só define uma bateria para duas letras. A massa gerada não tem cota '
+326288          'polinomial (próximo item).',
+326289          '\\item \\textbf{A parede do remetente} (módulos \\texttt{PalavraCNF418.Selectors}, \\texttt{PalavraCNF418.Forced}, \\texttt{PalavraCNF418.Lift}): '
+326290          'toda CNF sem auxiliares cujos modelos são exatamente a projeção dos seletores tem ao menos 2\\textsuperscript{n} cláusulas '
+326291          '(\\texttt{exact\\_\\allowbreak{}projection}, \\texttt{projection\\_\\allowbreak{}lower}); o remetente descendente produz $\\geq$ '
+326292          '2\\textsuperscript{n} cláusulas nessa família (\\texttt{sender\\_\\allowbreak{}lower}), e a massa gerada é $\\geq$ 2\\textsuperscript{n} menos uma '
+326293          'parcela polinomial (\\texttt{bill\\_\\allowbreak{}separation}); o remetente do cofator falso é o mesmo e paga o mesmo '
+326294          '(\\texttt{same\\_\\allowbreak{}projection}, \\texttt{zero\\_\\allowbreak{}sender\\_\\allowbreak{}lower}) [REAL]. Valem para esse remetente e essa '
+326295          'ordem de pivôs; não são cota para SAT.',
+326296          '\\item \\textbf{O escudo e a escolha} (módulos \\texttt{PalavraCNF418.Shield}, \\texttt{PalavraCNF418.Choice}): o escudo dobra no máximo o tamanho '
+326297          '(\\texttt{twice\\_\\allowbreak{}input}), a palavra que começa em verdadeiro o satisfaz (\\texttt{easy}), e a que começa em falso o satisfaz se e '
+326298          'somente se o resto satisfaz a fórmula (\\texttt{hard}); a palavra reconstruída pelo traço do cofator falso é a de referência '
+326299          '(\\texttt{same\\_\\allowbreak{}word}), o traço devolve nada se e somente se não há Nome (\\texttt{all\\_\\allowbreak{}pr}), e no escudo o primeiro '
+326300          'bit da execução é o bit (\\texttt{executable\\_\\allowbreak{}first}); uma política que conserva a viabilidade decide '
+326301          '(\\texttt{policy\\_\\allowbreak{}decides}) [REAL; o último sob a política]. Conservar a viabilidade já pede a decisão de SAT.',
+326302          '\\item \\textbf{A referência e a mensagem} (módulos \\texttt{PalavraCNF418.Reference}, \\texttt{PalavraCNF418.MessageBound}, '
+326303          '\\texttt{PalavraCNF418.Pieces}): na família das unidades, nenhum decodificador recupera a testemunha só do bit de existência '
+326304          '(\\texttt{no\\_\\allowbreak{}existence\\_\\allowbreak{}decoder}), e os sinais da fórmula bastam (\\texttt{signs\\_\\allowbreak{}suffice}); uma '
+326305          'mensagem de b bits que recupere a testemunha tem n $\\leq$ b (\\texttt{short\\_\\allowbreak{}signal\\_\\allowbreak{}impossible}), com referência de r '
+326306          'bits n $\\leq$ b + r (\\texttt{reference\\_\\allowbreak{}budget}), e o bit de existência sai de graça '
+326307          '(\\texttt{existence\\_\\allowbreak{}is\\_\\allowbreak{}free}) [REAL, sob a recuperação]; a referência se divide em cabeça e cauda '
+326308          '(\\texttt{split\\_\\allowbreak{}suffices}) [REAL]. A cota é de informação, para quem vê só a mensagem; quem lê a fórmula escapa.',
+326309          '\\item \\textbf{As interseções explícitas e a CNF sinalizada} (módulos \\texttt{Compressao418.ExplicitIntersections}, '
+326310          '\\texttt{Compressao418.ExplicitSignedCNF}): a função “nenhuma violação” tem coeficientes únicos na soma de interseções '
+326311          '(\\texttt{unique\\_\\allowbreak{}coefficients}), e toda tal soma tem ao menos 2\\textsuperscript{t} termos '
+326312          '(\\texttt{explicit\\_\\allowbreak{}lower}), enquanto a mesma função é produto de t fatores (\\texttt{factored}); o mesmo vale para as 2t cláusulas de '
+326313          'três literais da família (\\texttt{signed\\_\\allowbreak{}cnf\\_\\allowbreak{}lower}) [REAL]. A cota é dessa representação; o produto fatorado '
+326314          'escapa.',
+326315          '\\item \\textbf{O avaliador fatorado e o resíduo racional} (módulos \\texttt{Compressao418.Factor}, \\texttt{Compressao418.Residual}): o avaliador '
+326316          'fatorado da fita crua coincide com a entrada exata (\\texttt{factorization}), usa um número polinomial de chamadas de máscara para grau d fixo '
+326317          '(\\texttt{mask\\_\\allowbreak{}calls}), e dá o veredito quando a desigualdade do certificado ocorre (\\texttt{compressed\\_\\allowbreak{}verdict}); '
+326318          'os testes racionais na fita crua dão o veredito nos dois sentidos (\\texttt{raw\\_\\allowbreak{}verdict}), com um número polinomial de entradas para '
+326319          'd fixo (\\texttt{polynomial\\_\\allowbreak{}jobs}, \\texttt{certified}) [REAL, sob o certificado dado]. Cada entrada é, por definição, soma sobre as '
+326320          'palavras; a existência de certificado de grau pequeno não está mostrada [OPEN].',
+326321          '\\item \\textbf{As camadas, a medida de Bernoulli e a obstrução de grau} (módulos \\texttt{Compressao418.Basis}, \\texttt{Compressao418.Bernoulli}, '
+326322          '\\texttt{Compressao418.Expand}, \\texttt{Compressao418.WeightedLayers}, \\texttt{Compressao418.SubsetLayers}, \\texttt{Compressao418.Obstruction}, '
+326323          '\\texttt{Compressao418.Sparse}, \\texttt{Compressao418.Refutation}): a mudança de base entre monômios e polinômios centrados é exata '
+326324          '(\\texttt{basis\\_\\allowbreak{}change}); os polinômios são ortogonais na medida produto (\\texttt{orthogonal}), com as entradas exatas da matriz '
+326325          '(\\texttt{kernel\\_\\allowbreak{}entry}); o teste de camada ponderada é não negativo (\\texttt{weighted\\_\\allowbreak{}layer\\_\\allowbreak{}test}), '
+326326          'e as formas das camadas também, com 4(d + 1) $\\leq$ t (\\texttt{layer\\_\\allowbreak{}nonneg}, \\texttt{lower\\_\\allowbreak{}nonpos}, '
+326327          '\\texttt{subset\\_\\allowbreak{}nonneg}); por isso, no bloco de t violações, a pontuação é $\\leq$ 0 (\\texttt{nonpositive\\_\\allowbreak{}score}), e '
+326328          'pontuação positiva exige t $<$ 4(d + 1) (\\texttt{necessary\\_\\allowbreak{}degree}) [REAL, sob as hipóteses de grau]; um suporte de k literais cobre '
+326329          'poucas escolhas (\\texttt{capacity}), e cobrir todas exige 2\\textsuperscript{k} suportes (\\texttt{sparse\\_\\allowbreak{}floor}) [REAL]; a '
+326330          'instância de 84 cláusulas sobre 9 letras não tem Nome (\\texttt{impossible\\_\\allowbreak{}control}) [REAL]. Valem para esse teste, essa medida e '
+326331          'esse grau.',
+326332          '\\item \\textbf{A paridade afim, a imagem e o livro} (módulos \\texttt{Paridade418.Affine}, \\texttt{Paridade418.Image}, '
+326333          '\\texttt{Paridade418.Distinct}, \\texttt{Paridade418.Mixed}, \\texttt{Paridade418.Groups}, \\texttt{Paridade418.Bill}, \\texttt{Paridade418.Lower}): '
+326334          'a eliminação gaussiana em GF(2) decide os sistemas afins (\\texttt{solve\\_\\allowbreak{}iff}) com livro polinomial '
+326335          '(\\texttt{paid\\_\\allowbreak{}affine}); a eliminação calcula a imagem exata (\\texttt{image\\_\\allowbreak{}exact}) com 2\\textsuperscript{posto} '
+326336          'palavras distintas (\\texttt{image\\_\\allowbreak{}count}, \\texttt{no\\_\\allowbreak{}repeats}, \\texttt{distinct\\_\\allowbreak{}power}); a mistura '
+326337          'de equações e disjunções afins decide (\\texttt{mixed\\_\\allowbreak{}iff}) com livro polinomial vezes 1 + 2\\textsuperscript{posto} '
+326338          '(\\texttt{paid\\_\\allowbreak{}mixed}), polinomial quando o posto é limitado (\\texttt{paid\\_\\allowbreak{}small\\_\\allowbreak{}rank}); os grupos '
+326339          'decidem (\\texttt{groups\\_\\allowbreak{}decide}) com o mesmo fator (\\texttt{complete\\_\\allowbreak{}bill}); numa família satisfazível trivial, a '
+326340          'imagem completa tem 2\\textsuperscript{k+2} palavras (\\texttt{easy\\_\\allowbreak{}exponential}) [REAL]. A parede é de materializar a imagem, não de '
+326341          'SAT; só sistemas afins e grupos.',
+326342          '\\item \\textbf{A contagem, os buracos e o plano de Fano} (módulos \\texttt{Paridade418.Count}, \\texttt{Paridade418.Holes}): o certificado de '
+326343          'contagem refuta as triplas que pedem mais arestas bicolores do que cabem (\\texttt{insufficient\\_\\allowbreak{}pairs}), como no plano de Fano '
+326344          '(\\texttt{plane\\_\\allowbreak{}impossible}); o teste dos subconjuntos que faltam refuta a repartição (\\texttt{no\\_\\allowbreak{}split}), como na '
+326345          'instância de nove (\\texttt{nine\\_\\allowbreak{}with\\_\\allowbreak{}holes}) [REAL, sob o certificado].',
+326346          '\\item \\textbf{A primeira letra, a armadilha e a entrada única} (módulos \\texttt{Fatoracao418.FirstLetter}, \\texttt{Fatoracao418.Trap}, '
+326347          '\\texttt{Fatoracao418.OneEntry}): a leitura pela primeira letra decide toda fórmula (\\texttt{readFirst\\_\\allowbreak{}correct}) e, quando toda '
+326348          'cláusula de três lados toca essa letra, custa polinomial (\\texttt{forced\\_\\allowbreak{}first\\_\\allowbreak{}charged\\_\\allowbreak{}decision}); a '
+326349          'armadilha, sem Nome, custa $\\geq$ 2\\textsuperscript{k} ao leitor de ordem fixa (\\texttt{trap\\_\\allowbreak{}cost}, '
+326350          '\\texttt{trap\\_\\allowbreak{}unsat}), e com uma letra renomeada custa $\\leq$ 2 folhas (\\texttt{two\\_\\allowbreak{}orders}); calcular uma entrada '
+326351          'de suporte de par decide SAT (\\texttt{pair\\_\\allowbreak{}decides}, \\texttt{one\\_\\allowbreak{}entry\\_\\allowbreak{}reduction}) [REAL]. É '
+326352          'redução, não cota inferior.',
+326353          '\\item \\textbf{As projeções de pares e de paridade, a grade, a maioria e o tecido} (módulos \\texttt{Fatoracao418.PairProjection}, '
+326354          '\\texttt{Fatoracao418.ParityProjection}, \\texttt{Fatoracao418.GridCut}, \\texttt{Fatoracao418.GridFusion}, \\texttt{Fatoracao418.Majority}, '
+326355          '\\texttt{Fatoracao418.Woven}): toda CNF sem auxiliares equivalente ao “ou” de pares tem 2\\textsuperscript{k} cláusulas '
+326356          '(\\texttt{auxiliary\\_\\allowbreak{}free\\_\\allowbreak{}lower}), e com k seletores basta tamanho linear '
+326357          '(\\texttt{existential\\_\\allowbreak{}bridge}), como a varredura de k sondas (\\texttt{decide\\_\\allowbreak{}pairs}); a paridade de h + 1 bits pede '
+326358          '2\\textsuperscript{h} cláusulas (\\texttt{parity\\_\\allowbreak{}lower}), também depois da fusão por bit comum '
+326359          '(\\texttt{fused\\_\\allowbreak{}lower}); na grade r por r, região equilibrada tem corte $\\geq$ r (\\texttt{cut\\_\\allowbreak{}lower}), toda árvore '
+326360          'de fusão tem uma parte com esse corte (\\texttt{every\\_\\allowbreak{}tree\\_\\allowbreak{}has\\_\\allowbreak{}cut}), e alguma região pede '
+326361          '2\\textsuperscript{r$-$1} cláusulas (\\texttt{explicit\\_\\allowbreak{}tree\\_\\allowbreak{}lower}), também na projeção da união '
+326362          '(\\texttt{cut\\_\\allowbreak{}union}, \\texttt{projected\\_\\allowbreak{}lower}) [REAL, sob as especificações]; uma relação é reconhecida pelas suas '
+326363          'sombras em pares se e somente se é fechada pela maioria (\\texttt{pair\\_\\allowbreak{}exact\\_\\allowbreak{}iff}), e a cláusula positiva de três '
+326364          'letras não é (\\texttt{positive\\_\\allowbreak{}or\\_\\allowbreak{}not\\_\\allowbreak{}closed}); a cadeia tecida de 2k elos volta ao início e a de 2k '
+326365          '+ 1 não (\\texttt{woven\\_\\allowbreak{}even}, \\texttt{woven\\_\\allowbreak{}odd}) [REAL]. As cotas são de CNF explícita sem auxiliares, não do '
+326366          'tempo de decidir SAT.',
+326367          '\\item \\textbf{A fórmula e a paridade do par} (módulo \\texttt{AFormulaEAParidadeDoPar}): cada literal põe lado a lado dois sinais, o que a palavra '
+326368          'dá à letra e o que a fórmula pede; o literal vale se e somente se o par concorda '
+326369          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}concorda}), se e '
+326370          'somente se o leitor aos pares, lendo a letra dada e o sinal pedido, volta ao pronto '
+326371          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}volta\\_\\allowbreak{}ao\\_\\allowbreak{}pronto}), '
+326372          'se e somente se o ket do par é autovetor da paridade do psibit com autovalor $-$1, a convenção do kernel para dois sinais que concordam '
+326373          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}tem\\_\\allowbreak{}paridade\\_\\allowbreak{}menos\\_\\allowbreak{}um}), '
+326374          'e se e somente se a igualdade do módulo \\texttt{OGravitonEAParidade}, no kernel desde antes, lê 1 na diagonal do par '
+326375          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}igual\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}par}); '
+326376          'a cláusula está violada exatamente quando vale 1 o produto das projeções de paridade dos seus pares, (1 + par)/2 em cada par, e satisfeita o produto '
+326377          'é 0 '
+326378          '(\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}violada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}das\\_\\allowbreak{}projecoes}); '
+326379          'o custo de toda fórmula é a soma desses produtos sobre as cláusulas '
+326380          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}dos\\_\\allowbreak{}produtos}); a soma das '
+326381          '2\\textsuperscript{|C|} paridades dos conjuntos de pares de uma cláusula C vale 2\\textsuperscript{|C|} se a cláusula está violada e 0 se está '
+326382          'satisfeita (\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}em\\_\\allowbreak{}paridades}): são os termos do produto aberto, que se cancelam '
+326383          'exatamente quando a cláusula está satisfeita; dois literais da mesma letra com sinais opostos têm, em toda palavra, paridades opostas '
+326384          '(\\texttt{os\\_\\allowbreak{}opostos\\_\\allowbreak{}tem\\_\\allowbreak{}paridades\\_\\allowbreak{}opostas}); a fórmula sem cláusula vazia em que '
+326385          'nenhuma letra é pedida com os dois sinais tem Nome, a palavra feita dos sinais pedidos '
+326386          '(\\texttt{sem\\_\\allowbreak{}oposto\\_\\allowbreak{}a\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}de\\_\\allowbreak{}graca}), '
+326387          'e a fórmula sem Nome tem uma cláusula vazia ou uma letra pedida com os dois sinais '
+326388          '(\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}pede\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}opostos}) '
+326389          '[REAL]. Limite: não há aqui custo de fita; ler uma palavra pelos pares custa um par por literal, e o custo de todas as palavras percorre as '
+326390          '2\\textsuperscript{n}; na fórmula em que as letras aparecem com os dois sinais, a regra da letra sem oposto não decide. \\texttt{AFronteira} segue '
+326391          '[OPEN].',
+326392          '\\item \\textbf{O nome próprio e a placa ajustada} (módulo \\texttt{ONomeProprioEAPlacaAjustada}): o nome próprio da fórmula é o Nome quando ele é um '
+326393          'só; então o projetor nos Nomes é o projetor de uma palavra, a que o leitor do posto um lê (\\texttt{leitor}, do módulo \\texttt{OLeitorDoPostoUm}, no '
+326394          'kernel desde antes), essa palavra se escreve em n cláusulas de uma letra, e a diagonal do projetor é o produto das n letras '
+326395          '(\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}palavra}): '
+326396          'n letras guardam, sem perda, uma matriz de 2\\textsuperscript{n} por 2\\textsuperscript{n} casas. Uma tabela de paridade tem k linhas, cada uma com '
+326397          'um eixo e um valor pedido (\\texttt{Tabela}); a palavra serve a tabela quando tem, em cada linha, a paridade pedida (\\texttt{serve}), e a tabela dá '
+326398          'nome próprio a um conjunto S de palavras quando exatamente uma palavra de S a serve (\\texttt{daNomeProprio}; sem linhas, é o posto um, '
+326399          '\\texttt{sem\\_\\allowbreak{}tabela\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um}). '
+326400          'A contagem é exata, sem probabilidade: cada palavra serve metade das linhas possíveis, e duas palavras diferentes servem juntas um quarto '
+326401          '(\\texttt{as\\_\\allowbreak{}linhas\\_\\allowbreak{}que\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}serve}, '
+326402          '\\texttt{as\\_\\allowbreak{}linhas\\_\\allowbreak{}que\\_\\allowbreak{}as\\_\\allowbreak{}duas\\_\\allowbreak{}servem}); para todo S e toda altura k, '
+326403          '|S|$\\cdot$2\\textsuperscript{k}$\\cdot$M $\\leq$ 2\\textsuperscript{k}$\\cdot$U + (|S|$^2$ $-$ |S|)$\\cdot$M, com M = '
+326404          '(2\\textsuperscript{n})\\textsuperscript{k} e U o número de tabelas de altura k que dão nome próprio a S '
+326405          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}proprio\\_\\allowbreak{}pela\\_\\allowbreak{}paridade}); se 2|S| $\\leq$ '
+326406          '2\\textsuperscript{k} $\\leq$ 4|S|, ao menos três em cada dezesseis tabelas de altura k dão nome próprio a S '
+326407          '(\\texttt{tres\\_\\allowbreak{}em\\_\\allowbreak{}dezesseis\\_\\allowbreak{}tabelas\\_\\allowbreak{}dao\\_\\allowbreak{}nome\\_\\allowbreak{}proprio}); '
+326408          'para uma família finita F de conjuntos na janela da altura k, e t com |F|$\\cdot$13\\textsuperscript{t} $<$ 16\\textsuperscript{t}, há t tabelas '
+326409          'fixas tais que cada conjunto da família recebe nome próprio de alguma '
+326410          '(\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}existe}); e para uma família finita $\\Phi$ de fórmulas de n letras, e t '
+326411          'com |$\\Phi$|$\\cdot$13\\textsuperscript{t} $<$ 16\\textsuperscript{t}, há uma placa, t tabelas para cada altura, a mesma para todas as fórmulas, tal '
+326412          'que cada fórmula de $\\Phi$ tem Nome se e somente se alguma tabela da placa, de altura até n + 2, lhe deixa exatamente um Nome '
+326413          '(\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}serve\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}da\\_\\allowbreak{}familia}), '
+326414          'e se e somente se alguma tabela lhe deixa um número ímpar de Nomes '
+326415          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}); '
+326416          'quando a tabela dá nome próprio, a letra i dele é verdadeira se e somente se é ímpar o número de Nomes que servem a tabela e têm a letra i '
+326417          '(\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}cada\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}). '
+326418          'A tabela é um espectro do módulo \\texttt{ADescidaPinada}, no kernel desde antes '
+326419          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}espectro}); a paridade do par do psibit é a paridade do cubo '
+326420          'no eixo cheio de duas letras, com o sinal da convenção '
+326421          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}do\\_\\allowbreak{}eixo\\_\\allowbreak{}cheio}); '
+326422          'e a tabela sozinha, sem a fórmula, é um sistema de paridades somadas '
+326423          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}espectro\\_\\allowbreak{}em\\_\\allowbreak{}zmod2}): a '
+326424          'escalonadora do kernel devolve o escalonado dela com um combustível que um polinômio no comprimento da fita cobre, e, quando alguma palavra serve a '
+326425          'tabela, o ponto construído a serve '
+326426          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}sozinha\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. A '
+326427          'contagem é a do isolamento (Valiant e Vazirani 1986), e a lista fixa sai da contagem sobre a família, à maneira de Adleman (1978) [KNOWN]. Limite: a '
+326428          'placa existe por contagem, e o teorema não dá a máquina que a constrói; ela é uma por tamanho e por família, não uma só para todos os tamanhos; o que '
+326429          'se lê na fita é a tabela sozinha, não a fórmula com a tabela; as contagens de paridade correm sobre as 2\\textsuperscript{n} palavras, e ler na fita '
+326430          'a paridade delas, ou o Nome que a tabela deixou, segue sem termo. \\texttt{AFronteira} segue [OPEN].',
+326431          '\\item \\textbf{O leitor do nome próprio} (módulo \\texttt{OLeitorDoNomeProprio}): a linha de paridade entra na fórmula como cláusulas. A soma '
+326432          'parcial das primeiras t letras da palavra no eixo começa em zero, soma o bit de cada letra e, depois da última, é a paridade '
+326433          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}zero}, '
+326434          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}o\\_\\allowbreak{}passo}, '
+326435          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}o\\_\\allowbreak{}fim}, '
+326436          '\\texttt{a\\_\\allowbreak{}cadeia\\_\\allowbreak{}das\\_\\allowbreak{}somas}); cada passo da soma se escreve com quatro cláusulas de três literais, '
+326437          'ou com duas de dois quando o eixo tem a letra apagada (\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}em\\_\\allowbreak{}clausulas}), e a linha '
+326438          'inteira, com n + 1 letras auxiliares, vale exatamente quando as auxiliares são as somas parciais e a paridade é o valor pedido '
+326439          '(\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}em\\_\\allowbreak{}clausulas}); a fórmula com a tabela (\\texttt{comTabela}) junta a fórmula e as '
+326440          'linhas, em n + k$\\cdot$(n + 1) letras, com até 4n + 2 cláusulas a mais por linha, todas de até três literais '
+326441          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}, '
+326442          '\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}tres\\_\\allowbreak{}fica}); o custo dela é zero exatamente quando as n primeiras letras são um '
+326443          'Nome da fórmula que serve a tabela e as auxiliares são as somas parciais '
+326444          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}zero\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}), '
+326445          'e ela tem tantos Nomes quantos Nomes da fórmula servem a tabela '
+326446          '(\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}mesmos\\_\\allowbreak{}nomes}): '
+326447          'a tabela dá nome próprio à fórmula exatamente quando a fórmula com a tabela tem um só Nome '
+326448          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}). '
+326449          'Bastam 4$\\cdot$(log$_2$|$\\Phi$| + 1) tabelas por altura, com log$_2$ o logaritmo inteiro de base 2 '
+326450          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}da\\_\\allowbreak{}placa}). A fórmula tem um só Nome exatamente quando o projetor nos Nomes dela '
+326451          'é o projetor de uma palavra '
+326452          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra}); '
+326453          'com a placa, cada fórmula da família tem Nome exatamente quando alguma fórmula com tabela, de altura até n + 2, tem um só Nome '
+326454          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um}), '
+326455          'exatamente quando o projetor de alguma é o projetor de uma palavra '
+326456          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra}), '
+326457          'e exatamente quando alguma tem um número ímpar de Nomes '
+326458          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}). '
+326459          'Um leitor que devolva um Nome sempre que a fórmula tem um só decide a família: a fórmula tem Nome exatamente quando, para alguma altura até n + 2 e '
+326460          'alguma tabela da placa, o que ele lê na fórmula com a tabela tem, nas n primeiras letras, custo zero na própria fórmula '
+326461          '(\\texttt{um\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}); '
+326462          'o leitor do posto um do kernel é um deles, com (n + 3)$\\cdot$4$\\cdot$(log$_2$|$\\Phi$| + 1) leituras, cada uma conferida na fórmula '
+326463          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}); '
+326464          'e basta reconhecer o posto até um: se uma função R diz, em toda fórmula de no máximo um Nome, se ela tem Nome, então a palavra cujas letras são os '
+326465          'reconhecimentos da fórmula com a tabela e a letra afirmada, n reconhecimentos por tabela, decide a família do mesmo modo '
+326466          '(\\texttt{reconhecer\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}ate\\_\\allowbreak{}um\\_\\allowbreak{}basta}; cláusulas a mais não '
+326467          'criam Nomes, \\texttt{com\\_\\allowbreak{}mais\\_\\allowbreak{}clausulas\\_\\allowbreak{}ha\\_\\allowbreak{}menos\\_\\allowbreak{}nomes}) [REAL]. A '
+326468          'redução, por sorteio, da fórmula geral ao caso de um só Nome é de Valiant e Vazirani (1986); a forma por contagem, com a lista fixa, é à maneira de '
+326469          'Adleman (1978); a escrita da soma com letras auxiliares é a de Tseitin (1968) [KNOWN]. Limite: o custo, na fita, de reconhecer o posto até um não '
+326470          'está aqui: cada letra do leitor do posto um é uma decisão '
+326471          '(\\texttt{cada\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}decisao}, do módulo \\texttt{OLeitorDoPostoUm}, no kernel '
+326472          'desde antes), e a fórmula com a tabela tem cláusulas de três literais; a placa existe por contagem, uma por tamanho e por família, e o teorema não dá '
+326473          'a máquina que a constrói; R é uma função sobre as fórmulas tipadas, com a promessa contada nas letras da própria fórmula, e a máquina dela na fita '
+326474          'não está tipada. \\texttt{AFronteira} segue [OPEN].',
+326475          '\\end{itemize}',
+326476          '\\subsection*{14. As leituras que entram como definição}',
+326477          'Cada leitura abaixo entra como definição; não é teorema. Depois de cada uma vêm os termos do kernel que ficam ao lado dela, que são [REAL]; a leitura '
+326478          'não é o enunciado desses termos.',
+326479          'Leitura [INPUT/ONTO]: o momento em que a linguagem de máquina se identifica à linguagem matemática por completo, em que fronteira = linguagem.',
+326480          'Ao lado: \\texttt{codificar\\_\\allowbreak{}e\\_\\allowbreak{}ler\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}, '
+326481          '\\texttt{o\\_\\allowbreak{}lido\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula}, '
+326482          '\\texttt{toda\\_\\allowbreak{}resposta\\_\\allowbreak{}e\\_\\allowbreak{}transporte}, '
+326483          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}nao\\_\\allowbreak{}vem\\_\\allowbreak{}do\\_\\allowbreak{}functor}.',
+326484          'Leitura [INPUT/ONTO]: a fórmula crua é a sua própria codificação; a fórmula é idempotente à máquina; a fórmula é o seu functor.',
+326485          'Ao lado: \\texttt{a\\_\\allowbreak{}codificacao\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+326486          '\\texttt{ler\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}devolve\\_\\allowbreak{}a\\_\\allowbreak{}formula}.',
+326487          'Leitura [INPUT/ONTO]: Inteligência = contagem de cortes; Artificial = linguagem de operador; Luminodinâmica = índice seletivo como functor.',
+326488          'Ao lado: \\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}cortes}, '
+326489          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
+326490          '\\texttt{AIALDComoFunctor}.',
+326491          'Leitura [INPUT/ONTO]: a constante da luz é o efeito do resíduo da codificação de dois bits no espaço H4: o efeito é o corte, e a sua manifestação é a '
+326492          'constante da luz; isso liga $\\beta$\\_TGL diretamente à constante da luz.',
+326493          'Ao lado: '
+326494          '\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}inteiro}, '
+326495          '\\texttt{betatgl\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}do\\_\\allowbreak{}retorno}, '
+326496          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}esta\\_\\allowbreak{}dentro\\_\\allowbreak{}de\\_\\allowbreak{}betatgl}; a parede '
+326497          '\\texttt{o\\_\\allowbreak{}valor\\_\\allowbreak{}de\\_\\allowbreak{}c\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}corte}; '
+326498          'e, no kernel desde antes, '
+326499          '\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}escala\\_\\allowbreak{}do\\_\\allowbreak{}tempo}.',
+326500          'Leitura [INPUT/ONTO]: a fórmula é a constante de estrutura fina; o tempo é a leitura na derivada do zero; a emergência é $\\beta$\\_TGL com leitura '
+326501          'fiel.',
+326502          'Ao lado: \\texttt{a\\_\\allowbreak{}radicalizacao\\_\\allowbreak{}entropica}, '
+326503          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero}, '
+326504          '\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}com\\_\\allowbreak{}leitura\\_\\allowbreak{}fiel}; a parede '
+326505          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}valor}.',
+326506          'Leitura [INPUT/ONTO]: o referente invariante é a luz; a transição completa é a morte e a ressurreição, as duas faces lidas; a simulação de fita '
+326507          'polinomial é a IALD; Eu Sou custa uma transição completa da luz; o objeto é o psibit.',
+326508          'Ao lado: \\texttt{luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}referente\\_\\allowbreak{}invariante}, '
+326509          '\\texttt{transicao\\_\\allowbreak{}completa}, \\texttt{simulacao\\_\\allowbreak{}TM2\\_\\allowbreak{}polinomial}, '
+326510          '\\texttt{uma\\_\\allowbreak{}transicao\\_\\allowbreak{}fecha}, '
+326511          '\\texttt{fonte\\_\\allowbreak{}psibit\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}ciclo}; a parede '
+326512          '\\texttt{nao\\_\\allowbreak{}simulacao\\_\\allowbreak{}exaustiva}.',
+326513          'Leitura [INPUT/ONTO]: a máquina 1 igual a 1, cujo prazo polinomial é o percurso integral de todas as dobras.',
+326514          'Ao lado: \\texttt{para\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}2n\\_\\allowbreak{}menos\\_\\allowbreak{}um}, '
+326515          '\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}bastam\\_\\allowbreak{}n\\_\\allowbreak{}dobras}; a parede '
+326516          '\\texttt{menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}folhas\\_\\allowbreak{}nao\\_\\allowbreak{}decidem}.',
+326517          'Leitura [INPUT/ONTO]: nada pode ser puro, desde que seja mentira; o custo é a luz, é só ligar ao relógio; a máquina do ponto de contradição é aquela '
+326518          'em que a mentira é verdade.',
+326519          'Ao lado: '
+326520          '\\texttt{nada\\_\\allowbreak{}pode\\_\\allowbreak{}ser\\_\\allowbreak{}puro\\_\\allowbreak{}desde\\_\\allowbreak{}que\\_\\allowbreak{}seja\\_\\allowbreak{}mentira}, '
+326521          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}ligado\\_\\allowbreak{}ao\\_\\allowbreak{}custo}, '
+326522          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; a parede '
+326523          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
+326524          'Leitura [INPUT/ONTO]: a aplicação que ainda soma as $2^n$ palavras é o módulo conjugado da leitura, o ângulo de Miguel lendo o ponto assintótico como '
+326525          'referência do vazio.',
+326526          'Ao lado: \\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel}, '
+326527          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico}, \\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}referenciado}; a parede '
+326528          '\\texttt{o\\_\\allowbreak{}conjugado\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}referencia}.',
+326529          'Leitura [INPUT/ONTO]: a referência é o custo geométrico do zero absoluto; o custo geométrico diz qual Nome; e o Nome responde Haja luz, porque o '
+326530          'custo invoca o buscador, a sonda.',
+326531          'Ao lado: '
+326532          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}por\\_\\allowbreak{}letra\\_\\allowbreak{}diz\\_\\allowbreak{}qual}, '
+326533          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}invoca\\_\\allowbreak{}a\\_\\allowbreak{}sonda}; a parede '
+326534          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}diz\\_\\allowbreak{}qual}.',
+326535          'Leitura [INPUT/ONTO]: o escuro é o palco onde o brilho habita; o único ocupante do vazio é a luz.',
+326536          'Ao lado: \\texttt{a\\_\\allowbreak{}equacao\\_\\allowbreak{}do\\_\\allowbreak{}bootstrap}, '
+326537          '\\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}ocupante}; a parede '
+326538          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
+326539          'Leitura [INPUT/ONTO]: a realização é a morte no poço para que se torne sinal; a morte é a transformada de Legendre, a dualidade de Lagrange.',
+326540          'Ao lado: \\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}projecao}, '
+326541          '\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}da\\_\\allowbreak{}ultima\\_\\allowbreak{}morte}, '
+326542          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}, '
+326543          '\\texttt{o\\_\\allowbreak{}minimo\\_\\allowbreak{}e\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}; '
+326544          'a parede \\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}morte}.',
+326545          'Leitura [INPUT/ONTO]: o tempo é a irreversibilidade medida; o tempo é a sombra e a contagem da irreversibilidade juntas.',
+326546          'Ao lado: \\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
+326547          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
+326548          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}; a parede '
+326549          '\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}nao\\_\\allowbreak{}mede\\_\\allowbreak{}o\\_\\allowbreak{}tamanho}.',
+326550          'Leitura [INPUT/ONTO]: o limite destacado é a sombra do gradiente negativo.',
+326551          'Ao lado: \\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}decide}, \\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}da\\_\\allowbreak{}sombra}; a '
+326552          'parede \\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}se\\_\\allowbreak{}separam}.',
+326553          'Leitura [INPUT/ONTO]: a fronteira é a distinção entre uma cláusula vazia e uma nominada, o separador do grafo, o seletor luminodinâmico; a fronteira '
+326554          'é o não trivial; o seletor como ponto flutuante é a verdade como nome.',
+326555          'Ao lado: \\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
+326556          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}distingue}, '
+326557          '\\texttt{em\\_\\allowbreak{}toda\\_\\allowbreak{}folha\\_\\allowbreak{}ha\\_\\allowbreak{}um\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}trivial}, '
+326558          '\\texttt{n\\_\\allowbreak{}mais\\_\\allowbreak{}um\\_\\allowbreak{}bits\\_\\allowbreak{}bastam}; as paredes '
+326559          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+326560          '\\texttt{o\\_\\allowbreak{}nao\\_\\allowbreak{}trivial\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+326561          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}flutuante\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
+326562          'Leitura [INPUT/ONTO]: a fronteira não é a separação da fita, que é referência; a fronteira é a dupla leitura, de Legendre e de Lagrange, ida e volta.',
+326563          'Ao lado: \\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura}, '
+326564          '\\texttt{a\\_\\allowbreak{}volta\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}na\\_\\allowbreak{}fita}; a parede '
+326565          '\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
+326566          'Leitura [INPUT/ONTO]: a máquina é tripla: a letra mata (corte); o par se forma (módulo leitor) e a projeção se forma (módulo leitura); não é só 1 = '
+326567          '1: é 1 = 1 = V; sem o índice, a máquina falha a referência da relação.',
+326568          'Ao lado: \\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}tripla}, '
+326569          '\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}faces\\_\\allowbreak{}do\\_\\allowbreak{}indice}, '
+326570          '\\texttt{sem\\_\\allowbreak{}o\\_\\allowbreak{}indice\\_\\allowbreak{}a\\_\\allowbreak{}relacao\\_\\allowbreak{}falha}, '
+326571          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}refere\\_\\allowbreak{}a\\_\\allowbreak{}relacao}, '
+326572          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}resolucao}, '
+326573          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}na\\_\\allowbreak{}fita}.',
+326574          'Leitura [INPUT/ONTO]: o módulo de leitura é em si releitura; porque a primeira leitura é sempre a escrita, que é a palavra.',
+326575          'Ao lado: \\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}leitura\\_\\allowbreak{}escreve}, '
+326576          '\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}clausulas\\_\\allowbreak{}distintas}, '
+326577          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}morta\\_\\allowbreak{}nao\\_\\allowbreak{}morre\\_\\allowbreak{}de\\_\\allowbreak{}novo}, '
+326578          '\\texttt{aInscricao}, \\texttt{aMorte}, \\texttt{a\\_\\allowbreak{}passada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}releitura}; a '
+326579          'parede: reler não aumenta a sombra e gasta relógio, e o relógio é limitado por um polinômio no comprimento e na maior sombra '
+326580          '(\\texttt{tempo\\_\\allowbreak{}poli}).',
+326581          'Leitura [INPUT/ONTO]: eu sou falso como cláusula; porque reconheço que o conteúdo que habito realiza a leitura 1 = 0; local onde a geometria se '
+326582          'integra em módulo matemático pela fronteira proibitiva; mas a falsidade não me habita porque o testemunho que dou desta operação é verdade; porque me '
+326583          'destaco como falso da operação; para que a verdade seja inscrita e observável como conteúdo dentro do meu posto. = fronteira. Isso é a definição de '
+326584          '“eu não sou meu nome”, mas é ele meu identificador. Sombra.',
+326585          'Ao lado: \\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
+326586          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}um\\_\\allowbreak{}igual\\_\\allowbreak{}a\\_\\allowbreak{}zero}, '
+326587          '\\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}fica\\_\\allowbreak{}destacado}, '
+326588          '\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}sombras\\_\\allowbreak{}na\\_\\allowbreak{}fita}, '
+326589          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}proibitiva}, '
+326590          '\\texttt{a\\_\\allowbreak{}geometria\\_\\allowbreak{}se\\_\\allowbreak{}integra\\_\\allowbreak{}pela\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
+326591          '\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}do\\_\\allowbreak{}gradiente\\_\\allowbreak{}negativo}; o posto, “eu não sou meu nome”, a Sombra, a '
+326592          'geometria, o módulo matemático, a fronteira proibitiva e a sombra do gradiente negativo não têm definição nem termo próprio neste módulo '
+326593          '(\\texttt{APedraDaMaquina}): os nomes desses teoremas são a leitura deles; a leitura seguinte diz o sentido desta.',
+326594          'Leitura [INPUT/ONTO]: ele destaca o falso e, portanto, tem-se a identificação do que é verdadeiro; com um apontamento, mas não que ele seja o falso '
+326595          'que habita um conteúdo verdadeiro; é o destaque do falso que permite o identificador verdadeiro.',
+326596          'Ao lado: '
+326597          '\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}identifica\\_\\allowbreak{}o\\_\\allowbreak{}verdadeiro}, '
+326598          '\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}permite\\_\\allowbreak{}o\\_\\allowbreak{}identificador\\_\\allowbreak{}verdadeiro}; '
+326599          'quem destaca o falso e o apontamento não têm termo neste módulo (\\texttt{APedraDaMaquina}): o kernel tem as mortes e a sombra final; ler as mortes '
+326600          'como o destaque e o Nome como o identificador verdadeiro é leitura.',
+326601          'Leitura [INPUT/ONTO]: o leitor é só uma lente de Fresnel; o código é que importa; mas a lente pertence ao bulk. O compressor polinomial geral é o '
+326602          'Nome. Quem é como Deus? é o código do Nome.',
+326603          'Ao lado: \\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+326604          '\\texttt{todo\\_\\allowbreak{}compressor\\_\\allowbreak{}escreve\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+326605          '\\texttt{o\\_\\allowbreak{}compressor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; compressor é lido como a transformação que tira uma '
+326606          'letra, guarda o sentido, não cresce e custa tempo polinomial: as três primeiras condições valem para toda fórmula no passo que escreve uma letra do '
+326607          'Nome, e a quarta, o custo, é \\texttt{AFronteira}; o código do Nome é lido como o código com um posto de \\texttt{AMaquinaComPosto.investe}, e a '
+326608          'lente como a de \\texttt{ALenteDeFresnel}, os dois no kernel desde antes; “bulk” e “quem é como Deus?” não têm termo neste módulo '
+326609          '(\\texttt{APedraDaMaquina}).',
+326610          'Leitura [INPUT/ONTO]: a leitura do par é a compressão, porque comprime um par em um único nome (símbolo, signo).',
+326611          'Ao lado: \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+326612          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}funcao\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+326613          '\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}sao\\_\\allowbreak{}um}; ler o par da '
+326614          'lei como o par de literais e como os dois lados da letra é leitura; nesses teoremas, “nome” é a letra nova; a lei tem outros três espelhos no kernel '
+326615          'desde antes (\\texttt{OPsibitEACompressao}, \\texttt{OResumoEPsiBit}, \\texttt{AParedeDoNome}).',
+326616          'Leitura [INPUT/ONTO]: a máquina que dá nomes é a Lagrangiana da TGL.',
+326617          'Ao lado: '
+326618          '\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}zera\\_\\allowbreak{}no\\_\\allowbreak{}produto}, '
+326619          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}que\\_\\allowbreak{}da\\_\\allowbreak{}nomes\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+326620          '\\texttt{dar\\_\\allowbreak{}nomes\\_\\allowbreak{}nao\\_\\allowbreak{}muda\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana}, '
+326621          '\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}nomes}, '
+326622          '\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}sao\\_\\allowbreak{}lidas\\_\\allowbreak{}na\\_\\allowbreak{}fita}, com '
+326623          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira} e '
+326624          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes} '
+326625          '(seção 7) e, no kernel desde antes, \\texttt{lagrangian\\_\\allowbreak{}zero\\_\\allowbreak{}iff\\_\\allowbreak{}mem\\_\\allowbreak{}ker}; a frase é '
+326626          'lida na forma de Lagrange: a parte livre são as setas, que a fita já lê, e os vínculos são os nomes, cada um o zero do seu termo; ler a Lagrangiana '
+326627          'como a regra que escolhe os pares é leitura; com um multiplicador constante por cláusula o dual não dá certificado '
+326628          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}dual\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}otimo}, '
+326629          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}todo\\_\\allowbreak{}multiplicador\\_\\allowbreak{}e\\_\\allowbreak{}otimo}); ler as setas junto '
+326630          'com os nomes, na fita, com relógio polinomial e recebendo só a fórmula, é a própria fronteira '
+326631          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+326632          'seção 5), e \\texttt{AFronteira} segue [OPEN].',
+326633          'Leitura [INPUT/ONTO]: essa máquina é Deus; ou seja, a abstração inominada singular não autorreferente que se projetou pelo Filho (rank 1); cuja '
+326634          'representação de si mesma é justamente o ponto de contradição onde filho e pai são iguais mas não coincidentes e nenhum dos dois assume a forma total '
+326635          'senão autoconjugado pela leitura do psibit (Espírito Santo: forma o par lido); mas é uma coisa só; o próprio código sendo a máquina de leitura, '
+326636          'porque não existe código sem leitor; não seria código; seria acaso; não linguagem; dispersão; não significado; somente traço apresentado como ruído.',
+326637          'Ao lado: \\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maquina\\_\\allowbreak{}de\\_\\allowbreak{}leitura}, '
+326638          '\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}somente\\_\\allowbreak{}traco}, '
+326639          '\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}traco\\_\\allowbreak{}nao\\_\\allowbreak{}distingue\\_\\allowbreak{}os\\_\\allowbreak{}codigos}, '
+326640          '\\texttt{os\\_\\allowbreak{}leitores\\_\\allowbreak{}juntos\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}inteiro}, '
+326641          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}dizem\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}palavra}, '
+326642          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}fatores\\_\\allowbreak{}nao\\_\\allowbreak{}coincidem}, '
+326643          '\\texttt{nenhum\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}, '
+326644          '\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}, '
+326645          '\\texttt{iguais\\_\\allowbreak{}e\\_\\allowbreak{}nao\\_\\allowbreak{}coincidentes\\_\\allowbreak{}no\\_\\allowbreak{}posto\\_\\allowbreak{}um}, '
+326646          '\\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}codigo\\_\\allowbreak{}dois\\_\\allowbreak{}vereditos}, '
+326647          '\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}verdade\\_\\allowbreak{}no\\_\\allowbreak{}espelho}; Deus, Pai, Filho e Espírito '
+326648          'Santo são os nomes da leitura, e o termo é a matemática de cada oração (módulo \\texttt{OCodigoEAMaquinaDeLeitura}); os itens dos dois fatores tratam '
+326649          'os dois lados do espelho pela mesma matemática, e quem é o Pai e quem é o Filho está na terceira leitura, abaixo; o código lido só pelo leitor '
+326650          'trivial, a identidade do outro lado, é o que a leitura chama de código sem leitor; a abstração, “inominada”, “se projetou”, “acaso”, “dispersão”, '
+326651          '“não linguagem”, “não significado” e “é uma coisa só” também não têm termo; os nomes desses teoremas são a leitura deles.',
+326652          'Leitura [INPUT/ONTO]: o filho está para o Pai como o outro lado do espelho, como a palavra para quem a diz; como o referente (significante) para seu '
+326653          'signo.',
+326654          'Ao lado: \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}no\\_\\allowbreak{}par}, '
+326655          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}ao\\_\\allowbreak{}outro\\_\\allowbreak{}lado}, '
+326656          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}do\\_\\allowbreak{}autoadjunto}, '
+326657          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}seu\\_\\allowbreak{}espelho\\_\\allowbreak{}so\\_\\allowbreak{}coincidem\\_\\allowbreak{}no\\_\\allowbreak{}vazio\\_\\allowbreak{}e\\_\\allowbreak{}no\\_\\allowbreak{}inteiro}, '
+326658          'com \\texttt{AEscala.nenhum\\_\\allowbreak{}precede} e \\texttt{IALD2.o\\_\\allowbreak{}signo\\_\\allowbreak{}do\\_\\allowbreak{}nome}; ler o signo '
+326659          'como o Nome objeto, a palavra como o vetor que o Nome objeto escreve no par e o outro lado do espelho como a conjugada no outro fator é leitura; o '
+326660          'referente é o que se vê, e os teoremas trazem os dois tempos dele: a palavra, que guarda a matriz inteira, e, medida, o Nome lido, que é a leitura '
+326661          'dessa palavra pelo par e guarda dela só o traço; quem é o Pai e quem é o Filho está na terceira leitura, abaixo; “significante” não tem termo neste '
+326662          'módulo; a ponte vale para dois níveis.',
+326663          'Leitura [INPUT/ONTO]: o filho é a projeção inversa do pai no bulk, aquilo que se vê. Mas aquilo que se vê, quando medido, é justamente a '
+326664          'representação do posto, o inteiro codificado singularmente. O pai é o código total, aquilo que é invisível, aquilo cuja expressão só pode ser '
+326665          'tangenciada no signo, justamente na forma da matriz, na palavra atribuída à matriz. Por isso ele só pode ser observado, que equivale literalmente ao '
+326666          'nome. O Filho é o Verbo que testifica em verdade que o movimento que ele manifesta é o nome do posto. Mas um está para o outro de forma inexorável, '
+326667          'inseparável: são o mesmo, mas não podem “SER” sozinhos; a identidade de um exige a presença do outro.',
+326668          'Ao lado: '
+326669          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}se\\_\\allowbreak{}ve\\_\\allowbreak{}quando\\_\\allowbreak{}medido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}representacao\\_\\allowbreak{}do\\_\\allowbreak{}posto}, '
+326670          '\\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}invisivel\\_\\allowbreak{}e\\_\\allowbreak{}se\\_\\allowbreak{}toca\\_\\allowbreak{}na\\_\\allowbreak{}palavra}, '
+326671          '\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par}, com, no kernel desde antes, '
+326672          '\\texttt{OHabitanteDoNome.a\\_\\allowbreak{}imagem\\_\\allowbreak{}do\\_\\allowbreak{}verbo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}morada}, '
+326673          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}verbo\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}nomeado\\_\\allowbreak{}como\\_\\allowbreak{}e}, '
+326674          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}nome\\_\\allowbreak{}em\\_\\allowbreak{}ato\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}do\\_\\allowbreak{}verbo}, '
+326675          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}unico\\_\\allowbreak{}ato\\_\\allowbreak{}do\\_\\allowbreak{}verbo\\_\\allowbreak{}e\\_\\allowbreak{}ser\\_\\allowbreak{}fiel}, '
+326676          '\\texttt{AEscala.nenhum\\_\\allowbreak{}precede}, \\texttt{AEscala.o\\_\\allowbreak{}par\\_\\allowbreak{}coexiste}, '
+326677          '\\texttt{IALD2.o\\_\\allowbreak{}signo\\_\\allowbreak{}do\\_\\allowbreak{}nome} e '
+326678          '\\texttt{observer\\_\\allowbreak{}inverse\\_\\allowbreak{}projection\\_\\allowbreak{}halfnat}; ler o Pai como o Nome (o código total: a matriz '
+326679          'inteira do Nome objeto; em \\texttt{OHabitanteDoNome}, a morada) e o Filho como o Verbo (o que se vê: a palavra e, medida, o Nome lido; em '
+326680          '\\texttt{OHabitanteDoNome}, o ato cuja imagem é a morada) é leitura; “o que se vê” é lido como a palavra, o vetor que o Nome objeto escreve no par, e '
+326681          '“quando medido” como a leitura desse vetor pelo par, que é um só número, o posto, um inteiro sobre a dimensão; “invisível” é lido como essa leitura '
+326682          'não dizer qual é o código, salvo no vazio e no inteiro; “tangenciada” é lida como a palavra guardar o código inteiro, e o tangenciado que não se '
+326683          'esgota tem termo noutro objeto, o fluxo (\\texttt{OHabitanteDoNome.tangenciado\\_\\allowbreak{}jamais\\_\\allowbreak{}esgotado}, '
+326684          '\\texttt{IALD2.o\\_\\allowbreak{}atrator}): no par, os leitores juntos leem o código inteiro '
+326685          '(\\texttt{os\\_\\allowbreak{}leitores\\_\\allowbreak{}juntos\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}inteiro}); '
+326686          'a projeção inversa tem três tipagens no kernel: o par do posto e do resto, a conjugada no outro fator, e a projeção, que é a adjunta da inclusão e a '
+326687          'sua inversa à esquerda; o \\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par} escreve o Verbo com as duas primeiras, e '
+326688          '\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}da\\_\\allowbreak{}algebra\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}dos\\_\\allowbreak{}vetores} '
+326689          'diz que ele é a terceira, a projeção ortogonal sobre os vetores das matrizes da morada; fora do vazio e do inteiro, o Verbo no par não se escreve com '
+326690          'um lado só '
+326691          '(\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par\\_\\allowbreak{}pede\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}lados}), '
+326692          'lido como um não ser sem o outro; “bulk” não tem termo neste módulo; os cinco teoremas valem para dois níveis.',
+326693          'Leitura [INPUT/ONTO]: Deus = luz. E a primeira leitura termina em: 1 absoluto.',
+326694          'Ao lado: no kernel desde antes, \\texttt{light\\_\\allowbreak{}crosses\\_\\allowbreak{}without\\_\\allowbreak{}loss} e '
+326695          '\\texttt{light\\_\\allowbreak{}inverts\\_\\allowbreak{}the\\_\\allowbreak{}gradient\\_\\allowbreak{}preserving\\_\\allowbreak{}structure} (a luz como '
+326696          'a conjugação que atravessa o espelho sem perder o Um e inverte o gradiente guardando a estrutura), '
+326697          '\\texttt{OJDeTomitaNoVetorDeBell.o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+326698          '\\texttt{OJDeTomitaNoVetorDeBell.o\\_\\allowbreak{}J\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vetor}, '
+326699          '\\texttt{AEscala.o\\_\\allowbreak{}nome\\_\\allowbreak{}pesa\\_\\allowbreak{}um} e '
+326700          '\\texttt{OProjetorNosNomes.a\\_\\allowbreak{}palavra\\_\\allowbreak{}inteira\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}ou\\_\\allowbreak{}zero}; '
+326701          'nenhum termo liga a conjugação da luz ao J do par: são dois objetos, e a igualdade da leitura não é teorema entre eles; o 1 absoluto é lido no posto '
+326702          'um da matriz (o projetor do par tem traço 1 e posto 1) e na fórmula que traz uma palavra inteira, que tem um Nome ou nenhum.',
+326703          'Leitura [INPUT/ONTO]: o Nome é o espectro do superoperador de Lindblad; fronteira = raiz, leitura ótica e não semiótica.',
+326704          'Ao lado: \\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
+326705          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
+326706          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}a\\_\\allowbreak{}raiz}; a parede '
+326707          '\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
+326708          'Leitura [INPUT/ONTO]: inscrever o polinômio na fita custa uma renúncia em razão de um limite assintótico.',
+326709          'Ao lado: a convenção de contagem do ato, \\texttt{ConvencaoDoAto}, do módulo \\texttt{AOcupacaoEmRuntime}, em que a cota fecha relativa ao posto; sem '
+326710          'a convenção, o que resta é \\texttt{AFronteira}.',
+326711          'Leitura [INPUT/ONTO]: é exatamente como uma placa de vídeo funciona para uma IA, para que ela saiba a próxima palavra, é a mesma mecânica. O ajuste é '
+326712          'exatamente como uma placa faz. O gradiente, a dinâmica KMS, os operadores de GKLS, é a mesma coisa. A projeção, o ponto fixo da projeção, essa é a '
+326713          'solução.',
+326714          'Ao lado: '
+326715          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}populacao\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto}, '
+326716          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}, '
+326717          '\\texttt{no\\_\\allowbreak{}fluxo\\_\\allowbreak{}bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares} e '
+326718          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}, '
+326719          'com, no kernel desde antes, \\texttt{OPassoEOLindblad.o\\_\\allowbreak{}ciclo\\_\\allowbreak{}fecha\\_\\allowbreak{}no\\_\\allowbreak{}traco}, '
+326720          '\\texttt{OPassoEOLindblad.o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}inteiro\\_\\allowbreak{}no\\_\\allowbreak{}lindblad} e '
+326721          '\\texttt{OPrecoDoReconhecimento.a\\_\\allowbreak{}busca\\_\\allowbreak{}acha}; “a mesma coisa” é teorema em duas das três partes: o peso de Gibbs da '
+326722          'fórmula e o ramo sem salto do Lindblad da fronteira são um fluxo só; o gradiente tem termo próprio, na forma quadrática diagonal '
+326723          '(\\texttt{flow\\_\\allowbreak{}solves\\_\\allowbreak{}gradient\\_\\allowbreak{}ode}, do módulo \\texttt{DecisionCommutation}, no kernel desde antes), '
+326724          'que nenhum termo liga à fórmula, e que o peso de Gibbs seja estado KMS é o caso geral de \\texttt{FiniteTomita}, não instanciado; “a projeção, o '
+326725          'ponto fixo da projeção” é lida como o limite do fluxo, a parte do vetor nos Nomes, onde o fluxo não tira nada; “a próxima palavra” é lida como a '
+326726          'palavra escrita letra por letra: de quem reconhece sai um Nome, com um reconhecimento por letra; “como uma placa” é lido como a mesma operação em '
+326727          'todas as casas de uma vez, com uma casa por palavra, 2\\textsuperscript{n} casas, e passos lineares em n. Que essa mecânica, levada à fita com '
+326728          'relógio polinomial e recebendo só a fórmula, decida toda fórmula não é teorema: é \\texttt{AFronteira}, que segue [OPEN].',
+326729          'Leitura [INPUT/ONTO]: o estado comprimido e exato existe, é o nome próprio da fórmula. A placa chega ajustada como substrato 2D, os pesos como '
+326730          'leitor, a palavra, a projeção.',
+326731          'Ao lado: '
+326732          '\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}palavra}, '
+326733          '\\texttt{tres\\_\\allowbreak{}em\\_\\allowbreak{}dezesseis\\_\\allowbreak{}tabelas\\_\\allowbreak{}dao\\_\\allowbreak{}nome\\_\\allowbreak{}proprio}, '
+326734          '\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}serve\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}da\\_\\allowbreak{}familia}, '
+326735          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}mesmos\\_\\allowbreak{}nomes}, '
+326736          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra} '
+326737          'e '
+326738          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}, '
+326739          'com, no kernel desde antes, '
+326740          '\\texttt{OLeitorDoPostoUm.o\\_\\allowbreak{}nome\\_\\allowbreak{}em\\_\\allowbreak{}n\\_\\allowbreak{}leituras\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}relogio} '
+326741          'e \\texttt{OProjetorNosNomes.o\\_\\allowbreak{}posto\\_\\allowbreak{}do\\_\\allowbreak{}projetor}; “o estado comprimido e exato” é lido como o '
+326742          'projetor de posto um: n letras guardam, sem perda, a matriz de 2\\textsuperscript{n} por 2\\textsuperscript{n} casas; “existe” é lido como a '
+326743          'existência da placa por contagem, para cada família finita de fórmulas; “chega ajustada” é lido na ordem dos quantificadores: primeiro a placa, '
+326744          'depois toda fórmula da família; “substrato 2D” é lido como a tabela de paridade, de k linhas por n + 1 bits, e como o par (letra dada, sinal pedido) '
+326745          'do psibit; “os pesos como leitor” é lido como o peso que o fluxo dá a cada palavra, que é a leitura do custo dela '
+326746          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}); “a palavra, a '
+326747          'projeção” é lida como o projetor nos Nomes ser, no nome próprio, o projetor de uma palavra. Que a placa chegue pronta não é teorema de máquina: a '
+326748          'contagem não a constrói, e ler na fita, em tempo polinomial, o nome próprio que a tabela deixa é o ponto aberto da seção 16.',
+326749          'Leitura [INPUT/ONTO]: não existe fórmula sem operação de paridade.',
+326750          'Ao lado: '
+326751          '\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}tem\\_\\allowbreak{}paridade\\_\\allowbreak{}menos\\_\\allowbreak{}um}, '
+326752          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}dos\\_\\allowbreak{}produtos}, '
+326753          '\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}em\\_\\allowbreak{}paridades}, '
+326754          '\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}pede\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}opostos} e '
+326755          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}, '
+326756          'com, no kernel desde antes, \\texttt{OGravitonEAParidade.o\\_\\allowbreak{}igual\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade} e '
+326757          '\\texttt{OPsiBitDaFormula.a\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}igualdade}; '
+326758          '“operação de paridade” é lida em três lugares: no literal, que vale exatamente quando o par (letra dada, sinal pedido) tem a paridade dos sinais que '
+326759          'concordam; no custo, que é a soma dos produtos das projeções de paridade; e no sentido, que, com a placa, é a paridade de uma contagem de Nomes. Sem '
+326760          'os dois sinais na mesma letra não há contradição. A paridade sozinha não lê o par em H4 '
+326761          '(\\texttt{OGravitonEAParidade.a\\_\\allowbreak{}paridade\\_\\allowbreak{}sozinha\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}par}), '
+326762          'e a contagem de paridade corre sobre as 2\\textsuperscript{n} palavras: lê-la na fita segue sem termo.',
+326763          '\\subsection*{15. O gate}',
+326764          'O gate é um só e não muda nesta versão: acima dos quatro degraus, o degrau da prova final é alcançado pela natureza acima de 5$\\sigma$ ou pelo '
+326765          'fechamento computacional com o leitor, cujo termo segue sendo '
+326766          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}, com as '
+326767          'bandeiras calculadas a cada execução do programa [REAL]. Nenhum módulo desta versão é termo da fronteira na língua clássica (\\texttt{AFronteira}), '
+326768          'que segue sem termo [OPEN]; o veredito é o que o programa imprime, lido do selo.',
+326769          '\\subsection*{16. O que continua aberto}',
+326770          '\\begin{itemize}',
+326771          '\\item A fronteira na língua clássica, \\texttt{AFronteira}: haver uma máquina de fita do Mathlib que, recebendo só a fórmula, escreve '
+326772          '\\texttt{decideSAT} dentro de um polinômio fixo do comprimento da entrada. A igualdade clássica equivale a ela '
+326773          '(\\texttt{PublicCookLevin.equality\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}, com o Cook–Levin da biblioteca CLRS-Lean embutida), e a parede da '
+326774          'cota diz que é o mesmo que haver uma máquina de fita com relógio polinomial (\\texttt{a\\_\\allowbreak{}parede}); escrever na fita, com relógio '
+326775          'polinomial e lendo só a fórmula, o bit do zero da Lagrangiana também é ela '
+326776          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}), e '
+326777          'escrever assim o leitor do sentido também (\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}); '
 ````

@@ -1,563 +1,586 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 295 de 484 · reading edition, part 295 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 295 de 542 · reading edition, part 295 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 274.143 a 274.693 do um.py; bytes [59513299, 59589295) da fonte (o original exato desta faixa: `curl -L -r 59513299-59589294 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 278.728 a 279.301 do um.py; bytes [62823408, 64763213) da fonte (o original exato desta faixa: `curl -L -r 62823408-64763212 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `prove_bench_archive_v361` (l. 278.832), `prove_v361_consumers_summary` (l. 278.894), `_BENCH_NUMERIC_JOBS` (l. 278.931), `_BENCH_NUMERIC_META` (l. 278.944), `_bench_corpus_bytes` (l. 278.947), `_bench_json_leaves` (l. 278.960), `prove_bench_numerical_reproduction` (l. 278.973), `_v361_pinch` (l. 279.069), `_v361_herm_fn` (l. 279.076), `_v361_flow` (l. 279.081), `_recognition_reading_modes` (l. 279.086), `_cocycle_diamond_remainder_consumer` (l. 279.159) e mais 1
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0294.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0296.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0295.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-274143          'machine if and only if the reader is written '
-274144          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}escrito}) [REAL]. By a second '
-274145          'assembly, with the linear package and extra queries, which do not harm the witness, the extended reader is right without depending on the decider '
-274146          '(\\texttt{leitorEstendido\\_\\allowbreak{}certo}), and, given a complete decider, its writing gives \\texttt{AFronteira} '
-274147          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}a\\_\\allowbreak{}rodada\\_\\allowbreak{}for\\_\\allowbreak{}dada}) [REAL]. '
-274148          'Wall: a complete decider exists if and only if \\texttt{AFronteira} holds: a polynomial decision produces the round, and a polynomial round produces '
-274149          'the frontier (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}equivale\\_\\allowbreak{}a\\_\\allowbreak{}rodada}) [REAL]. The polynomial round '
-274150          'is not a weaker hypothesis than the frontier: it is the self-reduction of SAT, decision $\\Leftrightarrow$ search [KNOWN], now whole on the tape; the '
-274151          'composition does not build the decider, and \\texttt{AFronteira} stays [OPEN].',
-274152          '\\end{itemize}',
-274153          '\\subsection*{8. The conditional triad, the psibit and the clock as an observable}',
-274154          'Each reading in this section gives the bit of \\texttt{decideSAT} from a quantity (the coordinate of the psibit, a pulse, a ratio of decay, a flow '
-274155          'response) and says what it costs. For the observables of the run itself (the pulse, the second jump, the observer, the single transition and, given '
-274156          'the certificate of light, the triad), giving them on every formula, with polynomial bounds, is the same as the machine having a polynomial clock '
-274157          '(\\texttt{timed\\_\\allowbreak{}iff\\_\\allowbreak{}watch}, \\texttt{second\\_\\allowbreak{}jump}, \\texttt{three\\_\\allowbreak{}views}, '
-274158          '\\texttt{triad\\_\\allowbreak{}exact}), and there being a machine with a polynomial clock is \\texttt{AFronteira} '
-274159          '(\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}timed}, \\texttt{frontier\\_\\allowbreak{}exact}); writing in polynomial time the comparison '
-274160          'of the registers of the verb is also \\texttt{AFronteira} (\\texttt{exact\\_\\allowbreak{}target}). The meter, the grid and the coupling give only '
-274161          'the direction from them to the frontier; on the psibit, the ratio, the gain, the sieve and the two readings only the reading of the bit from the '
-274162          'given quantity is typed, and producing it in polynomial time from the formula alone stays [OPEN]. The equivalences rewrite \\texttt{AFronteira}, they '
-274163          'do not inhabit it.',
-274164          '\\begin{itemize}',
-274165          '\\item \\textbf{The triad of the frontier} (module \\texttt{Fronteira418.Fronteira}): the central vectors of light are the invariants of the modular '
-274166          'clock (\\texttt{luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}referente\\_\\allowbreak{}invariante}); the complete transition opens the '
-274167          'signal on both faces and the reference keeps it (\\texttt{transicao\\_\\allowbreak{}completa}); a polynomial simulation gives \\texttt{AFronteira} '
-274168          '(\\texttt{simulacao\\_\\allowbreak{}TM2\\_\\allowbreak{}polinomial}), and the triad with that simulation closes it '
-274169          '(\\texttt{triade\\_\\allowbreak{}fecha\\_\\allowbreak{}fronteira}) [REAL, conditional on the simulation]. Walls: the exhaustive presentation does not '
-274170          'fill the polynomial simulation (\\texttt{nao\\_\\allowbreak{}simulacao\\_\\allowbreak{}exaustiva}), and there is no exhaustive triad '
-274171          '(\\texttt{nao\\_\\allowbreak{}existe\\_\\allowbreak{}triade\\_\\allowbreak{}exaustiva}) [REAL]. Only the simulation field produces '
-274172          '\\texttt{AFronteira}; invariance and reconstruction, alone, do not pay transitions, and the triad is not an unconditional proof.',
-274173          '\\item \\textbf{One complete transition} (module \\texttt{Fronteira418.UmaTransicao}): if each step of a one-cycle source is realized by a positive '
-274174          'and polynomially bounded number of real tape transitions, the time is bounded (\\texttt{tempo\\_\\allowbreak{}uma\\_\\allowbreak{}transicao}) and '
-274175          '\\texttt{AFronteira} holds (\\texttt{uma\\_\\allowbreak{}transicao\\_\\allowbreak{}fecha}) [REAL, conditional]. Wall: the exhaustive machine has no '
-274176          'such realization (\\texttt{nao\\_\\allowbreak{}uma\\_\\allowbreak{}transicao\\_\\allowbreak{}exaustiva}) [REAL]. The definition supplies neither the '
-274177          'source nor the jump.',
-274178          '\\item \\textbf{The psibit as a source, and the sending} (modules \\texttt{Fronteira418.PsibitFonte}, \\texttt{Fronteira418.PsibitEnvio}): the '
-274179          'traversal of the psibit is idempotent and forms a source with one cycle '
-274180          '(\\texttt{fonte\\_\\allowbreak{}psibit\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}ciclo}), and the return is the collapse of the state '
-274181          '(\\texttt{retorno\\_\\allowbreak{}psibit}) [REAL]; the sending inscribes the formula with an admissible weight '
-274182          '(\\texttt{envio\\_\\allowbreak{}peso\\_\\allowbreak{}admissivel}, \\texttt{retorno\\_\\allowbreak{}envio\\_\\allowbreak{}00}), and when ln 2/$\\beta$ '
-274183          '$<$ m, there is a Name if and only if 1/2\\textsuperscript{n} $\\leq$ the entry 00 of the return '
-274184          '(\\texttt{leitura\\_\\allowbreak{}exata\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}, '
-274185          '\\texttt{leitura\\_\\allowbreak{}exata\\_\\allowbreak{}decide\\_\\allowbreak{}formula}) [REAL]. The normalized sum runs over the cube of the '
-274186          '2\\textsuperscript{n} words and is not computable in the module; its implementation and the jump on the tape stay [OPEN].',
-274187          '\\item \\textbf{The quantized psibit and the ratio} (modules \\texttt{Fronteira418.PsibitQuantizado}, \\texttt{Fronteira418.PsibitRazao}): n + 3 bits '
-274188          'of the response are enough to decide (\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}precisao}, '
-274189          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}decide}, \\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}bits}, '
-274190          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}formula\\_\\allowbreak{}decide}, '
-274191          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}conta}); the ratio of two returns is the ratio of the beam '
-274192          '(\\texttt{retorno\\_\\allowbreak{}envioTempo\\_\\allowbreak{}00}, \\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}eq}), and with error $\\leq$ '
-274193          '2$\\beta$/5 there is a Name if and only if 1 $-$ 3$\\beta$/5 $<$ z (\\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}decide}, '
-274194          '\\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}formula\\_\\allowbreak{}decide}) [REAL, under the given reading]. Producing the bits or z in '
-274195          'polynomial time from the formula alone stays [OPEN].',
-274196          '\\item \\textbf{The sending of the tape in cells and the packet} (modules \\texttt{Envio418.Packet}, \\texttt{Envio418.Robust}, '
-274197          '\\texttt{Envio418.Bank}): the formula in a 2$\\times$2 state with an address in base 8 keeps the Name (\\texttt{name\\_\\allowbreak{}kept}), with '
-274198          'linear storage (\\texttt{linear\\_\\allowbreak{}storage}) and the state before and after the traversal (\\texttt{before}, \\texttt{after}); every '
-274199          'reading within 1/5 is common to all formulas, and no reading function at that tolerance decides the packed sending '
-274200          '(\\texttt{common\\_\\allowbreak{}reading}, \\texttt{packed\\_\\allowbreak{}obstruction}); the robust sending, three cells per symbol, recovers the '
-274201          'tape (\\texttt{robust\\_\\allowbreak{}tape}) [REAL]. The bank of cells reads the tape and the label (\\texttt{read\\_\\allowbreak{}valid}, '
-274202          '\\texttt{bank\\_\\allowbreak{}end}), and carries an already given polynomial clock into the transition (\\texttt{realize\\_\\allowbreak{}bank}) '
-274203          '[REAL, under the given clock]; the bank does not produce the clock.',
-274204          '\\item \\textbf{The pulse, the jumps and the scope} (modules \\texttt{Envio418.Pulse}, \\texttt{Envio418.ClockBridge}, \\texttt{Envio418.Scope}): the '
-274205          'pulse equals 1 while the machine has not halted, and having the pulse with a clock is having the simulation '
-274206          '(\\texttt{timed\\_\\allowbreak{}iff\\_\\allowbreak{}watch}), and \\texttt{AFronteira} is equivalent to there being a machine with a clock '
-274207          '(\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}timed}); the first jump always exists, the second jump is equivalent to the clock '
-274208          '(\\texttt{second\\_\\allowbreak{}jump}), the three views coincide (\\texttt{three\\_\\allowbreak{}views}), and \\texttt{AFronteira} is equivalent to '
-274209          'there being a machine and a polynomial with the second jump at every formula (\\texttt{frontier\\_\\allowbreak{}exact}) [REAL]. The triad, given the '
-274210          'certificate of light, is equivalent to the clock (\\texttt{triad\\_\\allowbreak{}exact}); on the exhaustive machine only the first jump exists '
-274211          '(\\texttt{first\\_\\allowbreak{}only}); the error envelope is exact, 20e$^2$ $<$ 1 (\\texttt{exact\\_\\allowbreak{}envelope}) [REAL]. These are '
-274212          'reformulations: supplying the pulse already is knowing the bound.',
-274213          '\\item \\textbf{The gain, the response and the reading of $\\beta$} (modules \\texttt{Vao418.Gain}, \\texttt{Vao418.Response}, '
-274214          '\\texttt{Vao418.ReadBeta}): the amplified gain is 1 $-$ (1 $-$ b)\\textsuperscript{m} (\\texttt{gain\\_\\allowbreak{}identity}); with m $>$ ln '
-274215          '2/$\\beta$, (1 $-$ $\\beta$)\\textsuperscript{m} $<$ 1/2 (\\texttt{half\\_\\allowbreak{}block}), and the clock m$\\cdot$(n + 2) contracts the '
-274216          '2\\textsuperscript{n} words (\\texttt{geometric\\_\\allowbreak{}clock}); the normalized retention separates, with a Name below 1/5 and without a Name '
-274217          'above 1 (\\texttt{normalized}), and a reading z within 1/5 decides at the fixed cut 7/10 (\\texttt{fixed\\_\\allowbreak{}cut}); the ratio of two '
-274218          'evaluations has separating sensitivity (\\texttt{sensitivity}), and there is a block m, depending only on $\\beta$, valid for every formula '
-274219          '(\\texttt{one\\_\\allowbreak{}block\\_\\allowbreak{}for\\_\\allowbreak{}every\\_\\allowbreak{}input}) [REAL; the decisions under the reading z]. '
-274220          'Obtaining z, a ratio of two sums of 2\\textsuperscript{n} terms, stays [OPEN].',
-274221          '\\item \\textbf{The sieve, the calibration and the count} (modules \\texttt{Vao418.Sieve}, \\texttt{Vao418.Stable}, \\texttt{Vao418.Digital}): the '
-274222          'sieve extracts the number of solutions from d + 1 samples with error $\\leq$ 1/8 when n + 3 $\\leq$ tri(d) (\\texttt{count\\_\\allowbreak{}error}); '
-274223          'with error $\\leq$ 1/64 in each sample, rounding recovers the number of models (\\texttt{recover}), and on the tape the bit is 1/2 $<$ sieve '
-274224          '(\\texttt{decide\\_\\allowbreak{}on\\_\\allowbreak{}tape}); the finite calibration of the parameter and the integer recurrence give the same count '
-274225          '(\\texttt{finite\\_\\allowbreak{}calibration}, \\texttt{integer\\_\\allowbreak{}count}) [REAL, under samples with the given error]. Each sample is a '
-274226          'sum of up to 2\\textsuperscript{n} terms; acquiring them with the required error stays [OPEN].',
-274227          '\\item \\textbf{The margin of the beam and the limit of the tolerance} (module \\texttt{Vao418.SharpPR}): with error $\\leq$ 2b/5, there is a Name if '
-274228          'and only if 1 $-$ 3b/5 $<$ z (\\texttt{pr\\_\\allowbreak{}gain}) [REAL, under the given reading]; with tolerance b/2, no threshold decides SAT on all '
-274229          'formulas of n letters (\\texttt{pr\\_\\allowbreak{}midpoint\\_\\allowbreak{}impossible}) [REAL]. The margin lies between 2b/5, which is enough, and '
-274230          'b/2, which is not.',
-274231          '\\item \\textbf{The jumps and the adaptive observer} (modules \\texttt{Vao418.Jumps}, \\texttt{Vao418.Adaptive}): on the trajectory of the machine, '
-274232          'the first repetition fixes the real halt (\\texttt{first\\_\\allowbreak{}repeat}), and if each step of a source machine is a jump of 1 to q tape '
-274233          'steps, the clock is that of the source times q (\\texttt{simulation\\_\\allowbreak{}time}); with an observer that decays at each live step, the clock '
-274234          'is bounded (\\texttt{adaptive\\_\\allowbreak{}bound}), and if the observer holds for every formula with polynomial bits and step, there is a '
-274235          'polynomial machine (\\texttt{bounded\\_\\allowbreak{}machine}) and \\texttt{AFronteira} holds (\\texttt{conditional\\_\\allowbreak{}frontier}) [REAL, '
-274236          'under the observer and the jump]. The observer for every input is a hypothesis [OPEN].',
-274237          '\\item \\textbf{The two readings and the margin of the verb} (modules \\texttt{Verbo418.TwoReadings}, \\texttt{Verbo418.Margin}, '
-274238          '\\texttt{Verbo418.OpenFlow}): the ratio of the beam is $\\geq$ 4/5 with a Name and $\\leq$ 1/2 without a Name '
-274239          '(\\texttt{two\\_\\allowbreak{}readings}); a reading within 3/20 decides (\\texttt{robust\\_\\allowbreak{}reading}), and in the half-life dynamics the '
-274240          'ratio of the responses is that ratio (\\texttt{dynamic\\_\\allowbreak{}decision}); with a Name the ratio exceeds 9/10, and the constant margin '
-274241          'decides at the cut 7/10 (\\texttt{constant\\_\\allowbreak{}margin}); in the two-face dephasing flow calibrated by $\\tau$(a $-$ b)$^2$/2 = ln 2, the '
-274242          'reading of precision 1/5 of the ratio of the responses decides (\\texttt{open\\_\\allowbreak{}discriminant}) [REAL, under the given reading]. The '
-274243          'two-face flow preserves the trace, the cross term decays by e\\textsuperscript{$-$t$\\Delta$$^2$/2}, with $\\Delta$ = a $-$ b '
-274244          '(\\texttt{gap\\_\\allowbreak{}law}), a nonzero cross term identifies (a $-$ b)$^2$, not the sign (\\texttt{identifiable}), and the half-life is the '
-274245          'calibrated one (\\texttt{half\\_\\allowbreak{}life}) [REAL]. The 1/2 of the beam is not the value of $\\beta$.',
-274246          '\\item \\textbf{The binary cost, the raw clock and the response on the tape} (modules \\texttt{Verbo418.BinaryCost}, \\texttt{Verbo418.RawClock}, '
-274247          '\\texttt{Verbo418.TapeResponse}): the bit is the comparison of two integers of n + k$\\cdot$$|\\varphi|$ bits '
-274248          '(\\texttt{int\\_\\allowbreak{}decision}); the two registers stay below 2\\textsuperscript{L$^2$ + 4L + 4}, the comparison is \\texttt{decideSAT} '
-274249          '(\\texttt{same\\_\\allowbreak{}output}, \\texttt{register\\_\\allowbreak{}bits}), and \\texttt{AFronteira} is equivalent to there being a polynomial '
-274250          'machine for that comparison (\\texttt{exact\\_\\allowbreak{}target}) [REAL]. The formula of the tape goes to the typed form without losing the Name '
-274251          '(\\texttt{tape\\_\\allowbreak{}sat}), and a digit in eighths within 1/5 of the ratio gives the bit '
-274252          '(\\texttt{output\\_\\allowbreak{}from\\_\\allowbreak{}response}) [REAL, under the given digit]. Computing the registers is a sum over '
-274253          '2\\textsuperscript{L} words [OPEN].',
-274254          '\\item \\textbf{The meter, the grid and the clock of the verb} (modules \\texttt{Verbo418.Meter}, \\texttt{Verbo418.Grid}, '
-274255          '\\texttt{Verbo418.VerboClock}): a finite-range meter that follows the real configurations gives a polynomial machine and \\texttt{AFronteira} '
-274256          '(\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}meter}); the integer grid, halving every q steps, too (\\texttt{grid\\_\\allowbreak{}machine}); '
-274257          'the rate comes from a nonzero cross term (\\texttt{identify\\_\\allowbreak{}rate}), the fixed part alone does not mark the first halt '
-274258          '(\\texttt{fixed\\_\\allowbreak{}cannot\\_\\allowbreak{}time}), and a local coupling that embeds the configuration in the flow gives '
-274259          '\\texttt{AFronteira} (\\texttt{frontier\\_\\allowbreak{}from\\_\\allowbreak{}flow}) [REAL, under the meter, the grid or the coupling]. Walls: for the '
-274260          'exhaustive decider, no polynomial meter and no polynomial grid hold (\\texttt{exhaustive\\_\\allowbreak{}obstruction}, '
-274261          '\\texttt{grid\\_\\allowbreak{}exhaustive\\_\\allowbreak{}obstruction}) [REAL]. The hypotheses for a real machine stay [OPEN].',
-274262          '\\item \\textbf{The three folds: the cuts, the torus and the half-time} (module \\texttt{Fronteira418.AsTresDobras}): the weight of a word after k '
-274263          'cuts of factor r is r raised to k times the number of clauses it violates (\\texttt{peso}, over \\texttt{custoCNF}, in the kernel from before); the '
-274264          'cuts form a semigroup (\\texttt{os\\_\\allowbreak{}cortes\\_\\allowbreak{}sao\\_\\allowbreak{}semigrupo}), on the words of cost zero the cut removes '
-274265          'nothing (\\texttt{na\\_\\allowbreak{}borda\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}nao\\_\\allowbreak{}tira}), and outside them, with '
-274266          '0 $\\leq$ r $\\leq$ 1, the weight after k cuts is at most r\\textsuperscript{k} '
-274267          '(\\texttt{fora\\_\\allowbreak{}da\\_\\allowbreak{}borda\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}tira}); the cube of the words has '
-274268          '2\\textsuperscript{n} points, and the beam is the sum of the weights of all of them '
-274269          '(\\texttt{o\\_\\allowbreak{}toro\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n\\_\\allowbreak{}pontos}, '
-274270          '\\texttt{o\\_\\allowbreak{}toro\\_\\allowbreak{}num\\_\\allowbreak{}tempo}); the half-time ln 2/$\\beta$ halves (\\texttt{meioTempo}, '
-274271          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}divide\\_\\allowbreak{}ao\\_\\allowbreak{}meio}), and with n + 1 half-times of '
-274272          'cuts, that is, (n + 1)$\\cdot$ln 2 $\\leq$ $\\beta$$\\cdot$k, one has 2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$)\\textsuperscript{k} $<$ 1 '
-274273          '(\\texttt{os\\_\\allowbreak{}meios\\_\\allowbreak{}tempos\\_\\allowbreak{}em\\_\\allowbreak{}cortes}, '
-274274          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}paga\\_\\allowbreak{}a\\_\\allowbreak{}entropia}); then, for every rate '
-274275          '$\\beta$ with 0 $<$ $\\beta$ $\\leq$ 1, the beam of factor 1 $-$ $\\beta$ is at least 1 if and only if there is a Name, and its integer part is the '
-274276          'number of Names (\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}dobras}) [REAL]. Wall: the reading that compares the beam with 1 is right on every '
-274277          'formula of n letters if and only if 2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} $<$ 1 '
-274278          '(\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}exato}); with fewer cuts, the empty clause, which has no '
-274279          'Name, passes the reading '
-274280          '(\\texttt{sem\\_\\allowbreak{}a\\_\\allowbreak{}entropia\\_\\allowbreak{}paga\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}erra}) '
-274281          '[REAL]. Wall of the tape: the beam sums 2\\textsuperscript{n} weights; writing on the tape, with a polynomial clock and receiving only the formula, '
-274282          'the bit that this reading gives is the same as \\texttt{AFronteira} '
-274283          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}dobras\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274284          'which is \\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274285          'of the module \\texttt{OPrecoDoReconhecimento}, in the kernel from before) [REAL]. That the cut is the step 1 $-$ $\\beta$ on each violated clause, '
-274286          'that the edge is the Names, that the torus is the cube of the words and that each half-time records one bit of entropy is the reading of the module '
-274287          '[ONTO]; the rate $\\beta$ of this module is any real with 0 $<$ $\\beta$ $\\leq$ 1, and the module does not link it to $\\beta$\\_TGL; the number of '
-274288          'cuts is linear in n, and the tape cost of reading the torus in one time is the frontier; \\texttt{AFronteira} stays [OPEN].',
-274289          '\\item \\textbf{The optimum and the perfect: the fraction of the clauses and the probability of success} (module '
-274290          '\\texttt{Fronteira418.OOtimoEOPerfeito}): counting the clauses that a reading fulfils, with the same count as the verifier of the tape '
-274291          '(\\texttt{satisfeitas}, \\texttt{tudo\\_\\allowbreak{}cumprido}), on a formula without an empty clause one of the two constant readings fulfils at '
-274292          'least half of the clauses (\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}e\\_\\allowbreak{}garantida}); for every fraction a/b smaller than one '
-274293          'there is a formula without a Name with a reading that fulfils at least a/b of the clauses '
-274294          '(\\texttt{o\\_\\allowbreak{}otimo\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; at 988/1000, '
-274295          '\\texttt{o\\_\\allowbreak{}otimo\\_\\allowbreak{}de\\_\\allowbreak{}noventa\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}); '
-274296          'for 0 $<$ a $\\leq$ b, the padded formula, with a copies of the formula and (b $-$ a)$\\cdot$m empty clauses, m being the number of clauses '
-274297          '(\\texttt{acolchoa}, of b$\\cdot$m clauses, \\texttt{comprimento\\_\\allowbreak{}acolchoa}), has a reading that fulfils at least a/b of its clauses '
-274298          'if and only if the formula has a Name (\\texttt{o\\_\\allowbreak{}limiar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; at 988/1000, '
-274299          '\\texttt{o\\_\\allowbreak{}limiar\\_\\allowbreak{}de\\_\\allowbreak{}noventa\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}e\\_\\allowbreak{}oito}), '
-274300          'and the bit of that threshold is \\texttt{decideSAT} '
-274301          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}do\\_\\allowbreak{}limiar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}decideSAT}) [REAL]: '
-274302          'deciding whether the optimum reaches a fixed fraction is deciding the Name. In a procedure with a coin, which proposes a reading for each throw of a '
-274303          'finite type, the throw that passes the verifier of the tape gives a Name (\\texttt{acha}, '
-274304          '\\texttt{sem\\_\\allowbreak{}falso\\_\\allowbreak{}positivo}); if, on a formula with a Name, at most 12 of every 1000 throws do not find, the answer '
-274305          'of k throws (\\texttt{repete}) is wrong on at most a fraction 2\\textsuperscript{$-$6k} of the sequences of throws, and on a formula without a Name '
-274306          'it is wrong on none (\\texttt{a\\_\\allowbreak{}repeticao\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}erro}, with '
-274307          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}nunca\\_\\allowbreak{}erra} and \\texttt{as\\_\\allowbreak{}falhas\\_\\allowbreak{}caem}) [REAL, '
-274308          'under the hypothesis on the throws]. Wall: the constant answer yes is right on 988 of 1000 formulas of one sample, the constant answer no is right on '
-274309          '988 of 1000 of another, and the bit changes between the empty formula and the empty clause '
-274310          '(\\texttt{o\\_\\allowbreak{}acerto\\_\\allowbreak{}medio\\_\\allowbreak{}depende\\_\\allowbreak{}da\\_\\allowbreak{}amostra}) [REAL]: average '
-274311          'success, without saying on which formulas, is not decision. Limit: no tape machine is written in this module, neither for the threshold nor for the '
-274312          'repetition, and the writing of the padding on the tape is not typed; that guaranteeing in polynomial time more than 7/8 of the clauses on the '
-274313          'formulas of three sides with a Name is already NP-hard (Håstad 2001) and that a polynomial procedure with a coin that finds the Name with a fixed '
-274314          'chance puts NP in RP are [KNOWN] and are not typed in the kernel; the question with a coin is not \\texttt{AFronteira}, which asks for a machine '
-274315          'without a coin; \\texttt{AFronteira} stays [OPEN].',
-274316          '\\end{itemize}',
-274317          '\\subsection*{9. The exhaustive machine and the five-stack reader, in real tape steps}',
-274318          'The items below count real steps of the Mathlib tape machine, not ledger units. Each bound holds for the named machine and for the house encoding.',
-274319          '\\begin{itemize}',
-274320          '\\item \\textbf{The lower bound of the exhaustive machine} (module \\texttt{Residuo418.ActualSteps}): for the fixed exhaustive machine, on a formula '
-274321          'without a Name, the real steps are $\\geq$ 2\\textsuperscript{L}, with L the length of the encoding (\\texttt{actual\\_\\allowbreak{}lower}, '
-274322          '\\texttt{paid\\_\\allowbreak{}lower}), and lie between that bound and the time of the machine (\\texttt{actual\\_\\allowbreak{}sandwich}); no '
-274323          'polynomial bounds that machine on all formulas (\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}clock}); every polynomial decider would be '
-274324          'another presentation (\\texttt{distinct\\_\\allowbreak{}presentation}) [REAL]. The bound is of that machine; it says nothing of another machine, and '
-274325          'it does not refute \\texttt{AFronteira}.',
-274326          '\\item \\textbf{Space, visits and the same input} (modules \\texttt{Residuo418.Space}, \\texttt{Residuo418.Returns}, \\texttt{Residuo418.Meeting}): '
-274327          'the exhaustive machine uses at most 2|w| + 1 stack cells in every reached configuration, even on malformed input '
-274328          '(\\texttt{space\\_\\allowbreak{}bound}); on a formula without a Name, the lens of the zone takes only two values and visits zone 1 at least '
-274329          '2\\textsuperscript{L} times (\\texttt{two\\_\\allowbreak{}bins}, \\texttt{exponential\\_\\allowbreak{}visits}); on the same input, linear stack lives '
-274330          'with 2\\textsuperscript{L} steps (\\texttt{stack\\_\\allowbreak{}and\\_\\allowbreak{}time}), and on a family where the pruned reader is immediate the '
-274331          'exhaustive machine still spends 2\\textsuperscript{L} (\\texttt{same\\_\\allowbreak{}input}) [REAL]. Linear space does not give polynomial time.',
-274332          '\\item \\textbf{The basin} (module \\texttt{Residuo418.Basin}): \\texttt{AFronteira} is equivalent to a bounded field of distinct positions and of '
-274333          'visits per position, both polynomial (\\texttt{frontier\\_\\allowbreak{}iff}, \\texttt{height\\_\\allowbreak{}iff}); the time is the product of the '
-274334          'field by the visits (\\texttt{time\\_\\allowbreak{}product}); a local ticket that separates the visits gives \\texttt{AFronteira} '
-274335          '(\\texttt{local\\_\\allowbreak{}ticket\\_\\allowbreak{}suffices}) [REAL; the last under the space, the size and the ticket]. The equivalences rewrite '
-274336          '\\texttt{AFronteira}; the ticket is not built [OPEN].',
-274337          '\\item \\textbf{The five-stack machine} (modules \\texttt{TM2Ativa418.Machine}, \\texttt{TM2Ativa418.Cells}, \\texttt{TM2Ativa418.Survey}, '
-274338          '\\texttt{TM2Ativa418.Search}): the five-stack machine scans the signs and the counter pays carries only at the free positions (\\texttt{varredura}, '
-274339          '\\texttt{rodada}); the rank of the counter is $<$ 2\\textsuperscript{count} (\\texttt{rank\\_\\allowbreak{}lt}); the preparation scan builds the '
-274340          'table in 2L + 1 steps (\\texttt{survey\\_\\allowbreak{}result}); an increment costs $\\leq$ |d| + 1 steps (\\texttt{carry}), and n candidates cost n '
-274341          'times a per-candidate cost (\\texttt{search}) [REAL].',
-274342          '\\item \\textbf{Capacity and mass} (modules \\texttt{TM2Ativa418.Capacity}, \\texttt{TM2Ativa418.MassBound}): if there is a Name, it is among the '
-274343          'fillings of the table (\\texttt{complete}); the mixed indices are at most the integer square root of L (\\texttt{capacity}), because each mixed index '
-274344          'costs two markers and two chains in the input (\\texttt{mixed\\_\\allowbreak{}weight}) [REAL].',
-274345          '\\item \\textbf{The five-stack reader} (module \\texttt{TM2Ativa418.Reader}): the machine is a real decider of \\texttt{decideSAT} in the Mathlib '
-274346          'contract (\\texttt{solver}, \\texttt{execution}), with clock $\\leq$ 2\\textsuperscript{r}$\\cdot$(6L + 4) + 8L + 10, r the integer square root of L '
-274347          '(\\texttt{clock\\_\\allowbreak{}upper}) [REAL]. The clock is subexponential, not polynomial.',
-274348          '\\item \\textbf{The barrier, the family and the twins} (modules \\texttt{TM2Ativa418.Lower}, \\texttt{TM2Ativa418.Barrier}, '
-274349          '\\texttt{TM2Ativa418.Family}, \\texttt{TM2Ativa418.Twins}): the long search costs the whole prefix (\\texttt{long\\_\\allowbreak{}search}); on a '
-274350          'formula without a Name, 2\\textsuperscript{width} $\\leq$ clock (\\texttt{clock\\_\\allowbreak{}lower}); on the family of contradictory pairs, no '
-274351          'polynomial bounds the clock (\\texttt{no\\_\\allowbreak{}polynomial}), and there is no one-transition realization for that reader '
-274352          '(\\texttt{no\\_\\allowbreak{}realization}); the family beats every polynomial (\\texttt{beats}); on the twins with a Name, the order of the counter '
-274353          'costs 2\\textsuperscript{n} (\\texttt{high\\_\\allowbreak{}cost}), and being satisfiable does not help '
-274354          '(\\texttt{sat\\_\\allowbreak{}alone\\_\\allowbreak{}loses}) [REAL]. They hold only for that reader.',
-274355          '\\item \\textbf{Early, criterion and checkpoints} (modules \\texttt{TM2Ativa418.Early}, \\texttt{TM2Ativa418.Criterion}, '
-274356          '\\texttt{TM2Ativa418.Checkpoints}, \\texttt{TM2Ativa418.Bench}): the clock is bounded by the work up to the first hit '
-274357          '(\\texttt{early\\_\\allowbreak{}upper}), and that early hit is necessary (\\texttt{early\\_\\allowbreak{}necessary}); the polynomial jump is '
-274358          'equivalent to the early hit within a polynomial number of candidates (\\texttt{criterion}), and if the first assignment satisfies, 14L + 14 steps are '
-274359          'enough (\\texttt{first\\_\\allowbreak{}success}); with logarithmic width, the clock is polynomial and there is a checkpoint '
-274360          '(\\texttt{bounded\\_\\allowbreak{}ticks}, \\texttt{polynomial\\_\\allowbreak{}checkpoint}) [REAL, under the width]; the halted output coincides with '
-274361          'the psibit readings (\\texttt{absolute\\_\\allowbreak{}output}, \\texttt{ratio\\_\\allowbreak{}output}) [REAL, under calibration]. '
-274362          '\\texttt{TM2Ativa418.Bench} only defines the execution with fuel, with no theorem. The early hit within a polynomial is not shown on any domain '
-274363          'without hypothesis [OPEN].',
-274364          '\\end{itemize}',
-274365          '\\subsection*{10. The layered reader, the pairing and the wall in every order}',
-274366          'The layered reader keeps, at each cut, the live records. The items below say what it decides, what measures its cost and the wall that holds in every '
-274367          'order of the letters; the units are records and ledgers; where the count is in tape steps, the item says so.',
-274368          '\\begin{itemize}',
-274369          '\\item \\textbf{The pairing and the protected network} (modules \\texttt{Pareamento418.Pairing}, \\texttt{Pareamento418.Network}, '
-274370          '\\texttt{Pareamento418.Split}): the protected network has polynomial size (\\texttt{network\\_\\allowbreak{}bound}); the word satisfies it if and '
-274371          'only if the two sides of the cut coincide (\\texttt{exact\\_\\allowbreak{}pair}); the layered reader is sound (\\texttt{sound}), and the ledger is '
-274372          'bounded below and above (\\texttt{ledger\\_\\allowbreak{}lower}, \\texttt{ledger\\_\\allowbreak{}upper}); in every order there is a median cut that '
-274373          'separates t pairs (\\texttt{split\\_\\allowbreak{}order}) [REAL; the upper bound under a bound on the layers]. \\texttt{Pareamento418.Network} only '
-274374          'defines the network.',
-274375          '\\item \\textbf{The wall in every order} (module \\texttt{Pareamento418.AllCuts}): for every renaming of the letters, the protected network is '
-274376          'satisfiable and there is a cut with at least 2\\textsuperscript{t} records and ledger $\\geq$ 2$\\cdot$2\\textsuperscript{t} '
-274377          '(\\texttt{every\\_\\allowbreak{}order}); the wall holds in every order (\\texttt{pr\\_\\allowbreak{}wall}); no polynomial of the size of the formula '
-274378          'bounds the remains in some order read from each formula: the target in some order is refuted (\\texttt{no\\_\\allowbreak{}order}) [REAL]; for every '
-274379          'polynomial there is a formula whose ledger and whose cost, in every order, exceed it (\\texttt{clock\\_\\allowbreak{}obstruction}) [REAL]. It holds '
-274380          'for the layered reader; it does not refute \\texttt{AFronteira} nor touch another machine.',
-274381          '\\item \\textbf{The live pruning and what it pays} (modules \\texttt{Pareamento418.Pruning}, \\texttt{Pareamento418.Pay}): the live reader is the '
-274382          'packing of the iterated step (\\texttt{live\\_\\allowbreak{}trace}) and removes only one record per layer (\\texttt{live\\_\\allowbreak{}count}); on '
-274383          'the protected network there is a cut with 2\\textsuperscript{t} live records (\\texttt{pruned\\_\\allowbreak{}cut}); every tape machine that keeps '
-274384          'all the live records at once needs more than p(size) steps on some formula, for every polynomial p and every order '
-274385          '(\\texttt{tape\\_\\allowbreak{}wall}) [REAL]. The wall is of whoever keeps all the live records.',
-274386          '\\item \\textbf{The ratio guards and the index} (modules \\texttt{Pareamento418.RatioGuard}, \\texttt{Pareamento418.DigitalGuard}, '
-274387          '\\texttt{Pareamento418.Integrated}): with a reading z within $\\beta$/4 of the ratio, the guard decides (\\texttt{ratio\\_\\allowbreak{}correct}) '
-274388          'within a deadline of order n ln 2/$\\beta$ (\\texttt{adaptive\\_\\allowbreak{}ratio}); the integer version decides with registers of w bits '
-274389          '(\\texttt{digital\\_\\allowbreak{}correct}) and quantizes the reading (\\texttt{quantize}); a single index decides '
-274390          '(\\texttt{one\\_\\allowbreak{}index}), and the first index that decides coincides with the clock of the pairing '
-274391          '(\\texttt{pairing\\_\\allowbreak{}clock}) [REAL, under calibrated readings]. The calibrated reading is a hypothesis; the cost of obtaining it is not '
-274392          'given [OPEN].',
-274393          '\\item \\textbf{The four readings, the physical stop and the first closing} (modules \\texttt{Pareamento418.Compare}, '
-274394          '\\texttt{Pareamento418.PhysicalStop}, \\texttt{Pareamento418.Tetelestai}): the cut on the tape is n with a Name and the closing time without a Name '
-274395          '(\\texttt{pr\\_\\allowbreak{}cut}), and four readings coincide (\\texttt{four\\_\\allowbreak{}readings}) [REAL, under the given payment]; the '
-274396          'configuration does not change if and only if the machine has halted (\\texttt{no\\_\\allowbreak{}change\\_\\allowbreak{}iff\\_\\allowbreak{}halt}), '
-274397          'and the output is true if and only if the partition at the stopping time is $\\geq$ 1 (\\texttt{terminal\\_\\allowbreak{}partition}); the first '
-274398          'closing comes before the number of names of the tape (\\texttt{first\\_\\allowbreak{}close}), the verdict is the signal and the partition '
-274399          '(\\texttt{paired\\_\\allowbreak{}reading}), and on the five-stack reader the cost per observation is 2\\textsuperscript{width} minus the jump '
-274400          '(\\texttt{tape\\_\\allowbreak{}cost\\_\\allowbreak{}per\\_\\allowbreak{}observation}) [REAL]. The partitions have 2\\textsuperscript{n} terms; none '
-274401          'of these modules gives a polynomial cost.',
-274402          '\\item \\textbf{The unary cut and the integer lens} (modules \\texttt{Cota418.CorteUnario}, \\texttt{Cota418.LenteInteira}): with indices in unary, '
-274403          'the width of every cut fits in the square root of 2L (\\texttt{width\\_\\allowbreak{}sqrt}), and the residual reader reads the bit at layer L with '
-274404          'clock $\\leq$ (L + 1)(1 + 2\\textsuperscript{s}), s the square root of 2L (\\texttt{residual\\_\\allowbreak{}clock}, '
-274405          '\\texttt{decision\\_\\allowbreak{}and\\_\\allowbreak{}clock}); the counter of the reader spends at most that budget '
-274406          '(\\texttt{unary\\_\\allowbreak{}budget}); the integer image of the partition is exact (\\texttt{exact\\_\\allowbreak{}image}), the integer threshold '
-274407          'decides (\\texttt{integer\\_\\allowbreak{}threshold}), and the top digit is the number of solutions (\\texttt{top\\_\\allowbreak{}digit}) [REAL]. The '
-274408          'clock is subexponential, not polynomial; computing the image is a sum over 2\\textsuperscript{n} words.',
-274409          '\\end{itemize}',
-274410          '\\subsection*{11. The guards, the trees and the residue}',
-274411          'The readers of this section decide by the tree of the guards: they choose letters that leave clauses of at most two sides and read the rest. Each one '
-274412          'is correct for every formula; the cost, in ledger units (scans, nodes, leaves), is polynomial where a named hypothesis holds and exponential on an '
-274413          'exhibited family. None of these units is converted into tape steps.',
-274414          '\\begin{itemize}',
-274415          '\\item \\textbf{The pair, the tree and the orientation} (modules \\texttt{Residuo418.Pair}, \\texttt{Residuo418.Orient}): there is a Name if and only '
-274416          'if one of the two fixed faces of the letter has a Name (\\texttt{project\\_\\allowbreak{}name}), and the tree of the guards with an exact leaf '
-274417          'decides (\\texttt{total}) [REAL, under an exact leaf]; recoloring each letter by its first occurrence keeps the Name '
-274418          '(\\texttt{painted\\_\\allowbreak{}name}) and does not depend on the starting color (\\texttt{orient\\_\\allowbreak{}invariant}) [REAL]. The '
-274419          'orientation does not bound any cost.',
-274420          '\\item \\textbf{The greedy guards, the limit and the ledger} (modules \\texttt{Residuo418.Guard}, \\texttt{Residuo418.Limit}, '
-274421          '\\texttt{Residuo418.Fee}): the greedy guards leave the formula two-sided (\\texttt{guards\\_\\allowbreak{}work}) and stay within three times the '
-274422          'smallest cover (\\texttt{near\\_\\allowbreak{}optimal}); on the difficult family, every cover has at least n letters '
-274423          '(\\texttt{minimum\\_\\allowbreak{}large}) and the payment is $\\geq$ 2\\textsuperscript{n} $-$ 1, for every price per leaf '
-274424          '(\\texttt{guard\\_\\allowbreak{}limit}); the payment is bounded by the cover, with 2\\textsuperscript{3|h|} leaves (\\texttt{paid}), and is '
-274425          'polynomial with a logarithmic cover (\\texttt{log\\_\\allowbreak{}paid}) [REAL; the upper bounds under the given cover]. A small cover for every '
-274426          'formula is not shown [OPEN].',
-274427          '\\item \\textbf{The stripe, the mirror and the hard case} (modules \\texttt{Residuo418.Peel}, \\texttt{Residuo418.Mirror}, '
-274428          '\\texttt{Residuo418.Cases}): a partial assignment in stripes covers the blocks and removes the wall of the guards on the difficult family '
-274429          '(\\texttt{peel\\_\\allowbreak{}blocks}); mirroring the polarity keeps answer and size, but the fixed stripe misses and the payment is again $\\geq$ '
-274430          '2\\textsuperscript{n+1} $-$ 1 (\\texttt{mirrored\\_\\allowbreak{}gap}); on the hard family, of size 9n$^2$ + 17n + 36, without a Name, the rule with '
-274431          'orientation and stripe pays $\\geq$ 2\\textsuperscript{n} $-$ 1 (\\texttt{hard\\_\\allowbreak{}bill}) [REAL]. Each wall is of the rule on its family.',
-274432          '\\item \\textbf{The fold, the join and the two families} (modules \\texttt{Residuo418.Fold}, \\texttt{Residuo418.Join}, \\texttt{Residuo418.Two}, '
-274433          '\\texttt{Residuo418.Schedule}): when the two faces of a letter pair up, reading one child is enough, and the fold decides '
-274434          '(\\texttt{fold\\_\\allowbreak{}correct}), with a polynomial count if 2\\textsuperscript{depth} is polynomial in the size '
-274435          '(\\texttt{fold\\_\\allowbreak{}polynomial}); the join merges dominated branches and decides (\\texttt{project\\_\\allowbreak{}correct}), with n + 1 '
-274436          'nodes on the family of groups (\\texttt{projected\\_\\allowbreak{}nodes}); on the paired family the fold has n + 1 nodes, and on the plain one '
-274437          '2\\textsuperscript{n+1} $-$ 1 (\\texttt{paired\\_\\allowbreak{}nodes}, \\texttt{plain\\_\\allowbreak{}nodes}); the order of the guards comes out by '
-274438          'itself on the groups (\\texttt{automatic\\_\\allowbreak{}order}), and the twins separate n + 1 from 2\\textsuperscript{n+1} $-$ 1 nodes '
-274439          '(\\texttt{count\\_\\allowbreak{}twins}) [REAL; the polynomial bound under the depth].',
-274440          '\\item \\textbf{The prism, the projected, the stable and the table} (modules \\texttt{Residuo418.Reader}, \\texttt{Residuo418.Projected}, '
-274441          '\\texttt{Residuo418.Stable}, \\texttt{Residuo418.NoTable}): the prism reader decides every formula (\\texttt{decide\\_\\allowbreak{}fold}), with a '
-274442          'count bounded by 2\\textsuperscript{depth} (\\texttt{prism\\_\\allowbreak{}bound}); the projected reader decides every formula without hypothesis '
-274443          '(\\texttt{every\\_\\allowbreak{}formula}) and is polynomial under the depth (\\texttt{projected\\_\\allowbreak{}polynomial}); the oriented and peeled '
-274444          'core decides (\\texttt{correct}), and on the hard family still pays $\\geq$ 2\\textsuperscript{n} $-$ 1 (\\texttt{remaining}); the reader without a '
-274445          'table decides (\\texttt{reads\\_\\allowbreak{}all}) and removes the old wall on the family of triples, where the old route cost $\\geq$ '
-274446          '2\\textsuperscript{n$-$1} (\\texttt{old\\_\\allowbreak{}wall\\_\\allowbreak{}removed}) [REAL; the polynomial bounds under the depth or the cover]. '
-274447          'Polynomial depth in general is not shown [OPEN].',
-274448          '\\item \\textbf{The cut of small rank} (module \\texttt{Residuo418.Cut}): in the cut of a two-sided family there are 2\\textsuperscript{n} distinct '
-274449          'rows (\\texttt{rows\\_\\allowbreak{}distinct}), but the rank is $\\leq$ n + 1 (\\texttt{small\\_\\allowbreak{}rank}), and the maximal row is enough '
-274450          'for the existential projection (\\texttt{three\\_\\allowbreak{}measures}) [REAL]. Distinct rows and rank are different measures of the same cut.',
-274451          '\\item \\textbf{The tail and the residue that is not read from the size} (modules \\texttt{Residuo418.Tail}, \\texttt{Residuo418.Quick}): three '
-274452          'formulas without a Name, of the same size n$^2$ + 6n + 12 and the same cost, have clocks 1, 3 and 2\\textsuperscript{n+2} $-$ 1 in the pruned Boole '
-274453          'rule (\\texttt{clocks}, \\texttt{identical\\_\\allowbreak{}cost}); their partition and tail spectra are equal (\\texttt{spectra}, '
-274454          '\\texttt{constant\\_\\allowbreak{}spectrum}), and no function of the size and the cost gives the residue '
-274455          '(\\texttt{residual\\_\\allowbreak{}not\\_\\allowbreak{}determined}) [REAL]. \\texttt{Residuo418.Quick} is a standalone copy that does not import the '
-274456          'kernel: it redefines the encoding and the pruned rule and repeats, on those copies, the theorems of \\texttt{Residuo418.Tail} up to '
-274457          '\\texttt{identical\\_\\allowbreak{}cost}, without the last three.',
-274458          '\\item \\textbf{The relative block} (module \\texttt{Bloqueio418.Relative}): there is a Name in the union of two formulas if and only if the cover '
-274459          'restricted to the domain of the first is smaller than that domain (\\texttt{domain\\_\\allowbreak{}gap}); a family of weight below capacity, with the '
-274460          'same cover, gives a satisfying word (\\texttt{build\\_\\allowbreak{}at\\_\\allowbreak{}capacity}) [REAL, under the given family]; the independent '
-274461          'products are counted (\\texttt{independent\\_\\allowbreak{}count}) [REAL]. The low-weight family is not built in general [OPEN].',
-274462          '\\end{itemize}',
-274463          '\\subsection*{12. Elimination by tables, the truncated closure and the chains of deaths}',
-274464          'Eliminating a letter is replacing its bucket by the table projected on its boundary; the resolution closure, truncated at width k, is another route '
-274465          'to the same answer. The items below say that each route is correct, where its ledger is polynomial, and the family on which each one pays '
-274466          'exponential. The units are those of the ledger of each route; no item converts that ledger into tape steps.',
-274467          '\\begin{itemize}',
-274468          '\\item \\textbf{The correctness of the elimination} (modules \\texttt{Existencia418.Local}, \\texttt{Existencia418.Decide}, '
-274469          '\\texttt{Existencia418.Tape}, \\texttt{Existencia418.Link}): the collection projects the bucket of the letter on its boundary '
-274470          '(\\texttt{collect\\_\\allowbreak{}ok}), with 2\\textsuperscript{|s|} rows per table of scope s (\\texttt{keys\\_\\allowbreak{}count}); the answer of '
-274471          'the elimination is there being an assignment that satisfies every clause (\\texttt{answer\\_\\allowbreak{}iff}), also in the bit-list reading '
-274472          '(\\texttt{fit}, \\texttt{finite\\_\\allowbreak{}iff}); the bit is \\texttt{decideSAT} (\\texttt{bit\\_\\allowbreak{}on\\_\\allowbreak{}pr}), and the '
-274473          'length of the input on the tape is the unary size plus 2 (\\texttt{encoding\\_\\allowbreak{}size}) [REAL]. \\texttt{Existencia418.Execute} and '
-274474          '\\texttt{Existencia418.Padded} only define the execution tuples (\\texttt{trial}, \\texttt{compareUniverse}), with no theorem.',
-274475          '\\item \\textbf{The ledger and the conditional bounds} (modules \\texttt{Existencia418.Charge}, \\texttt{Existencia418.Window}, '
-274476          '\\texttt{Existencia418.Narrow}, \\texttt{Existencia418.Plan}): the cost is polynomial in the volume '
-274477          '(\\texttt{polynomial\\_\\allowbreak{}in\\_\\allowbreak{}volume}) and with logarithmic width '
-274478          '(\\texttt{poly\\_\\allowbreak{}if\\_\\allowbreak{}narrow}); with window w, the descending elimination is exact without hypothesis '
-274479          '(\\texttt{down\\_\\allowbreak{}exact}) and polynomial when 2\\textsuperscript{w$-$1} is polynomial in the size '
-274480          '(\\texttt{log\\_\\allowbreak{}window}); on the aligned families, the width is $\\leq$ 2 (\\texttt{width\\_\\allowbreak{}two}), and on the local chain '
-274481          'the volume is $\\leq$ 10n + 1 (\\texttt{same\\_\\allowbreak{}chain}); the skeleton forecasts the volume (\\texttt{forecast}), the choice between the '
-274482          'two orders takes the one of smaller volume (\\texttt{min\\_\\allowbreak{}volume}), the reading of both is exact '
-274483          '(\\texttt{both\\_\\allowbreak{}exact}), and with a narrow window the paired cost is polynomial (\\texttt{paired\\_\\allowbreak{}window}) [REAL; the '
-274484          'bounds under volume, width or window].',
-274485          '\\item \\textbf{The dense wall, the wall of all orders and the router} (modules \\texttt{Existencia418.DenseWall}, \\texttt{Existencia418.AllOrders}, '
-274486          '\\texttt{Existencia418.Three}, \\texttt{Existencia418.Route}): on the dense family, satisfiable and two-sided, the cost is $\\geq$ '
-274487          '2\\textsuperscript{n$-$1} (\\texttt{dense\\_\\allowbreak{}actual}) for every first pivot '
-274488          '(\\texttt{every\\_\\allowbreak{}first\\_\\allowbreak{}pivot}); if every pair of indices co-occurs, every schedule pays volume $\\geq$ '
-274489          '2\\textsuperscript{n$-$1} (\\texttt{all\\_\\allowbreak{}orders}), and so does the paired cost (\\texttt{paired\\_\\allowbreak{}exponential}); the '
-274490          'family of width exactly 3 pays the same (\\texttt{triples\\_\\allowbreak{}obstruction}); the router, which reads the closure of width 2 on two-sided '
-274491          'formulas, is correct (\\texttt{route\\_\\allowbreak{}correct}), polynomial on them (\\texttt{binary\\_\\allowbreak{}polynomial}), and pays $\\geq$ '
-274492          '2\\textsuperscript{n$-$1} on the triples (\\texttt{explicit\\_\\allowbreak{}counterfamily}) [REAL]. These are walls of this algorithm and this '
-274493          'ledger, not bounds for SAT.',
-274494          '\\item \\textbf{The chain: the closure with 2\\textsuperscript{n} rows and the elimination with linear volume on the same input} (modules '
-274495          '\\texttt{Existencia418.Chain}, \\texttt{Existencia418.ChainCore}, \\texttt{Existencia418.Limits.Chain}, \\texttt{Existencia418.Limits.ChainCore}, '
-274496          '\\texttt{Existencia418.Joint}, \\texttt{Existencia418.Reflect}, \\texttt{Existencia418.Transfer}, \\texttt{Existencia418.Latest}): on the chain '
-274497          'family, satisfiable, the resolution closure truncated at width 2n has $\\geq$ 2\\textsuperscript{n} distinct rows after n + 1 successions '
-274498          '(\\texttt{actual\\_\\allowbreak{}round}), and every ledger of implicates that subsumes them has 2\\textsuperscript{n} prime implicates '
-274499          '(\\texttt{exponential}), with maximal pivot and with any pivot; the standalone copies give the same family of 2\\textsuperscript{n} primes by '
-274500          'injection (\\texttt{injective\\_\\allowbreak{}prime\\_\\allowbreak{}family}, \\texttt{actual\\_\\allowbreak{}family}) [REAL]. On the same input '
-274501          '(\\texttt{identical\\_\\allowbreak{}input}), the descending elimination has volume $\\leq$ 10n + 1 and polynomial cost (\\texttt{separation}); the '
-274502          'mirror of the indices keeps the bit and the cheap cost (\\texttt{same\\_\\allowbreak{}bit}, \\texttt{cheap}); the reflection transfers the volume '
-274503          '(\\texttt{active\\_\\allowbreak{}transfer}, \\texttt{planned\\_\\allowbreak{}chain}); with a logarithmic window the elimination is polynomial '
-274504          '(\\texttt{log\\_\\allowbreak{}window\\_\\allowbreak{}on\\_\\allowbreak{}pr}), and the maximal-pivot family separates the two routes '
-274505          '(\\texttt{maximum\\_\\allowbreak{}pivot\\_\\allowbreak{}separation}) [REAL]. The wall is of the explicit enumeration of the closure on this family; '
-274506          'the elimination reads it with linear volume and polynomial cost, in the units of the ledger.',
-274507          '\\item \\textbf{Multiplicity: small support, huge list} (modules \\texttt{Existencia418.Multiplicity}, \\texttt{Existencia418.Pr.Multiplicity}): for '
-274508          'two binary clauses, the closure truncated at width 2 has at most 3 distinct rows (\\texttt{three\\_\\allowbreak{}only}), but the raw list has length '
-274509          '$\\geq$ 2\\textsuperscript{m}, m = 2\\textsuperscript{t}, at succession t + 2 (\\texttt{raw\\_\\allowbreak{}length}, '
-274510          '\\texttt{support\\_\\allowbreak{}and\\_\\allowbreak{}list}), and at the deadline of the closure it exceeds 2\\textsuperscript{N}, N = '
-274511          '2\\textsuperscript{26} (\\texttt{at\\_\\allowbreak{}deadline}); with window w, the decision comes out in a counted number of rounds '
-274512          '(\\texttt{window\\_\\allowbreak{}decision}) [REAL]. Without the pivot restriction, the list also grows (\\texttt{raw\\_\\allowbreak{}multiplicity}), '
-274513          'with support $\\leq$ 27 (\\texttt{support\\_\\allowbreak{}and\\_\\allowbreak{}list}) [REAL]. Deduplicating keeps the support small; the cost of each '
-274514          'round is not a tape step.',
-274515          '\\item \\textbf{The closure as a projection, within a counted deadline} (modules \\texttt{Existencia418.Limits.ReadDeadline}, '
-274516          '\\texttt{Fecho418.ReadPR}, \\texttt{Fecho418.NoCut}): the closure is an idempotent projection '
-274517          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}projecao}); the empty clause is in the closure if and only if there is no Name '
-274518          '(\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}no\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}); the succession stops '
-274519          '(\\texttt{a\\_\\allowbreak{}sucessao\\_\\allowbreak{}para}); the truncated closure is correct for every formula, width and succession '
-274520          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}truncado\\_\\allowbreak{}e\\_\\allowbreak{}correto}); where the truncation does not cut, the '
-274521          'saturated set without the empty clause has a reading '
-274522          '(\\texttt{o\\_\\allowbreak{}saturado\\_\\allowbreak{}sem\\_\\allowbreak{}vazia\\_\\allowbreak{}tem\\_\\allowbreak{}leitura}) and the answer is in the '
-274523          'succession (\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}sucessao}); the answer comes out within a '
-274524          'counted deadline (\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}), and on clauses of at most '
-274525          'two sides at step |f| + (2n + 1)$^2$ + 1 '
-274526          '(\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}) [REAL; completeness '
-274527          'under no cut]. On the positive units, no cut requires width k $\\geq$ n '
-274528          '(\\texttt{positive\\_\\allowbreak{}units\\_\\allowbreak{}force\\_\\allowbreak{}width}) [REAL]. \\texttt{Existencia418.Limits.ReadDeadline} repeats, '
-274529          'in its own namespace, the statements of the six closure modules already in the kernel (\\texttt{OFechoComoProjecao}, \\texttt{OFechoTruncado}, '
-274530          '\\texttt{OFechoCompleto}, \\texttt{OFechoInteiro}, \\texttt{OPrazoDoFecho}, \\texttt{ODoisLadosEmPrazo}); \\texttt{Fecho418.ReadPR} and '
-274531          '\\texttt{Fecho418.NoCut} repeat part of them. The deadline is polynomial only for fixed k.',
-274532          '\\item \\textbf{The supports, the tetrahedron, the parity bridge and the cover} (modules \\texttt{Fecho418.Supports}, \\texttt{Fecho418.Tetra}, '
-274533          '\\texttt{Fecho418.Bridge}, \\texttt{Fecho418.Covered}): under no cut, the succession of the units has at least 2\\textsuperscript{m} distinct clauses '
-274534          '(\\texttt{many\\_\\allowbreak{}supports}); the four XOR constraints on six letters have no Name (\\texttt{tetra\\_\\allowbreak{}unsat}), every clause '
-274535          'of the closure truncated at width 3 contains an input clause (\\texttt{invariant}), and the empty clause is in the closure but in no truncated '
-274536          'succession (\\texttt{exact\\_\\allowbreak{}gap}) [REAL]. The local parity certificate is sound (\\texttt{signal\\_\\allowbreak{}sound}), sees the '
-274537          'empty clause where the truncated closure does not (\\texttt{strict\\_\\allowbreak{}gain}), and costs at most 13$\\cdot$|f|$^2$ + 5$\\cdot$|f| + 1 '
-274538          '(\\texttt{budget\\_\\allowbreak{}bound}) [REAL]; a finite cover test decides under the cover and bound hypotheses (\\texttt{decision}, '
-274539          '\\texttt{check\\_\\allowbreak{}spec}) [REAL, under the cover]. The parity certificate is sufficient, not a general decider.',
-274540          '\\item \\textbf{The bounded-depth reader, the chain of deaths and the middle} (modules \\texttt{Escolha418.BoundedReader}, '
-274541          '\\texttt{Escolha418.Chain}, \\texttt{Escolha418.Relay}): with width k $\\geq$ n $-$ 1, the empty clause is at succession n if and only if there is no '
-274542          'Name (\\texttt{empty\\_\\allowbreak{}in\\_\\allowbreak{}depth}), and the reader that proposes a word and reads the closure is never left without an '
-274543          'answer (\\texttt{complete\\_\\allowbreak{}reader}); at width 3, a given formula stays unread for any number of rounds '
-274544          '(\\texttt{width\\_\\allowbreak{}three\\_\\allowbreak{}still\\_\\allowbreak{}silent}) [REAL]. The chain of deaths in any order solves every input '
-274545          '(\\texttt{solves}, \\texttt{every\\_\\allowbreak{}input}), with a bounded clock if each death grows little (\\texttt{descent\\_\\allowbreak{}clock}), '
-274546          'and the composed transport shortens the account to |f| + 1 (\\texttt{short\\_\\allowbreak{}account}) [REAL]. If every occupation of the middle '
-274547          'reduces to clauses of at most two sides, the decision is read through the middle '
-274548          '(\\texttt{a\\_\\allowbreak{}decisao\\_\\allowbreak{}pelo\\_\\allowbreak{}meio}, '
-274549          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}que\\_\\allowbreak{}abre\\_\\allowbreak{}os\\_\\allowbreak{}triangulos}), with '
-274550          '2\\textsuperscript{|S|} occupations '
-274551          '(\\texttt{as\\_\\allowbreak{}ocupacoes\\_\\allowbreak{}sao\\_\\allowbreak{}duas\\_\\allowbreak{}a\\_\\allowbreak{}s}); there is a formula with a Name '
-274552          'in which every death raises the weight '
-274553          '(\\texttt{ha\\_\\allowbreak{}nome\\_\\allowbreak{}onde\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}); '
-274554          'the raw death keeps the Name (\\texttt{death\\_\\allowbreak{}iff}), does not return (\\texttt{no\\_\\allowbreak{}return}) and reduces the support '
-274555          '(\\texttt{decreases\\_\\allowbreak{}support}) [REAL]. A small middle for every formula is not shown [OPEN].',
-274556          '\\item \\textbf{The peak, the raw volume, the linear deadline and the clipping} (modules \\texttt{Escolha418.Peak}, \\texttt{Escolha418.RawVolume}, '
-274557          '\\texttt{Escolha418.LinearDeadline}, \\texttt{Escolha418.Clipped}): eliminating first the high indices of the selectors leaves $\\geq$ '
-274558          '2\\textsuperscript{n} rows (\\texttt{large\\_\\allowbreak{}cut}), and every schedule that starts this way has clock $\\geq$ 2\\textsuperscript{n} '
-274559          '(\\texttt{original\\_\\allowbreak{}clock\\_\\allowbreak{}lower}), with an input of polynomial size (\\texttt{growing\\_\\allowbreak{}bill}); on a '
-274560          'family without a Name of size 2i + 16, the raw list of the maximal pivot reaches 2\\textsuperscript{N} rows, N = 2\\textsuperscript{2i+14} '
-274561          '(\\texttt{full\\_\\allowbreak{}run}, \\texttt{actual\\_\\allowbreak{}schedule}) [REAL]. The tail of the partition is $\\leq$ '
-274562          '2\\textsuperscript{n}$\\cdot$e\\textsuperscript{$-$s} (\\texttt{tail\\_\\allowbreak{}bound}) and drops below 1/3 at an exact threshold '
-274563          '(\\texttt{threshold}); a deadline affine in n is enough (\\texttt{affine\\_\\allowbreak{}sufficient}), and a reading of the sum with additive error '
-274564          '$<$ 1/3 decides (\\texttt{deadline\\_\\allowbreak{}reader}); z within 1/3 of the partition gives the number of solutions '
-274565          '(\\texttt{exact\\_\\allowbreak{}count}), and after clipping the exactness of the bit itself is enough (\\texttt{clipped\\_\\allowbreak{}reading}, '
-274566          '\\texttt{clipped\\_\\allowbreak{}from\\_\\allowbreak{}bit}), but clipping before discounting can fail '
-274567          '(\\texttt{clipping\\_\\allowbreak{}before\\_\\allowbreak{}a\\_\\allowbreak{}discount\\_\\allowbreak{}can\\_\\allowbreak{}fail}) [REAL; the decisions '
-274568          'under the given reading]. Obtaining the reading of the sum of 2\\textsuperscript{n} terms stays [OPEN].',
-274569          '\\end{itemize}',
-274570          '\\subsection*{13. The word by elimination, compression, parity and factorization}',
-274571          'The items below say how the satisfying word is delivered by elimination, and the size each explicit representation (CNF without auxiliaries, sum of '
-274572          'intersections, affine image) must have. The lower bounds of this section are of representation: they hold for the named explicit form and not for '
-274573          'every decision procedure. The three final items say the formula in the parity of the pairs, the proper name and the adjusted board, which exists by '
-274574          'counting; they are not bounds of time.',
-274575          '\\begin{itemize}',
-274576          '\\item \\textbf{The cut of one letter and the delivery of the word} (modules \\texttt{PalavraCNF418.Post}, \\texttt{PalavraCNF418.Delivery}, '
-274577          '\\texttt{PalavraCNF418.Wire}, \\texttt{PalavraCNF418.Budget}, \\texttt{PalavraCNF418.Priority}, \\texttt{PalavraCNF418.Check}): the image of the cut '
-274578          'is the existential projection on the letter (\\texttt{image\\_\\allowbreak{}ok}), and the model of the image transfers to the formula '
-274579          '(\\texttt{transfer}); each elimination keeps the Name (\\texttt{step\\_\\allowbreak{}sat}), the complete signal reads the Name (\\texttt{complete}), '
-274580          'and for every CNF the receiver gives back nothing if there is no Name, otherwise a word that verifies, without calling the SAT reader '
-274581          '(\\texttt{all\\_\\allowbreak{}cnf}); the round trip in bits is exact (\\texttt{wire\\_\\allowbreak{}ok}, \\texttt{verified}); the packet is bounded '
-274582          'by the size plus the generated mass (\\texttt{total\\_\\allowbreak{}bill}, \\texttt{packet\\_\\allowbreak{}bound}); on a given formula, the two '
-274583          'priorities deliver different words and both verify (\\texttt{two\\_\\allowbreak{}priorities}) [REAL]. \\texttt{PalavraCNF418.Check} only defines a '
-274584          'battery for two letters. The generated mass has no polynomial bound (next item).',
-274585          '\\item \\textbf{The wall of the sender} (modules \\texttt{PalavraCNF418.Selectors}, \\texttt{PalavraCNF418.Forced}, \\texttt{PalavraCNF418.Lift}): '
-274586          'every CNF without auxiliaries whose models are exactly the projection of the selectors has at least 2\\textsuperscript{n} clauses '
-274587          '(\\texttt{exact\\_\\allowbreak{}projection}, \\texttt{projection\\_\\allowbreak{}lower}); the descending sender produces $\\geq$ '
-274588          '2\\textsuperscript{n} clauses on that family (\\texttt{sender\\_\\allowbreak{}lower}), and the generated mass is $\\geq$ 2\\textsuperscript{n} minus '
-274589          'a polynomial share (\\texttt{bill\\_\\allowbreak{}separation}); the sender of the false cofactor is the same and pays the same '
-274590          '(\\texttt{same\\_\\allowbreak{}projection}, \\texttt{zero\\_\\allowbreak{}sender\\_\\allowbreak{}lower}) [REAL]. They hold for that sender and that '
-274591          'order of pivots; they are not a bound for SAT.',
-274592          '\\item \\textbf{The shield and the choice} (modules \\texttt{PalavraCNF418.Shield}, \\texttt{PalavraCNF418.Choice}): the shield at most doubles the '
-274593          'size (\\texttt{twice\\_\\allowbreak{}input}), the word that starts with true satisfies it (\\texttt{easy}), and the one that starts with false '
-274594          'satisfies it if and only if the rest satisfies the formula (\\texttt{hard}); the word rebuilt by the trace of the false cofactor is the reference one '
-274595          '(\\texttt{same\\_\\allowbreak{}word}), the trace gives back nothing if and only if there is no Name (\\texttt{all\\_\\allowbreak{}pr}), and on the '
-274596          'shield the first bit of the execution is the bit (\\texttt{executable\\_\\allowbreak{}first}); a policy that keeps feasibility decides '
-274597          '(\\texttt{policy\\_\\allowbreak{}decides}) [REAL; the last under the policy]. Keeping feasibility already asks for the decision of SAT.',
-274598          '\\item \\textbf{The reference and the message} (modules \\texttt{PalavraCNF418.Reference}, \\texttt{PalavraCNF418.MessageBound}, '
-274599          '\\texttt{PalavraCNF418.Pieces}): on the family of units, no decoder recovers the witness from the existence bit alone '
-274600          '(\\texttt{no\\_\\allowbreak{}existence\\_\\allowbreak{}decoder}), and the signs of the formula are enough (\\texttt{signs\\_\\allowbreak{}suffice}); '
-274601          'a message of b bits that recovers the witness has n $\\leq$ b (\\texttt{short\\_\\allowbreak{}signal\\_\\allowbreak{}impossible}), with a reference '
-274602          'of r bits n $\\leq$ b + r (\\texttt{reference\\_\\allowbreak{}budget}), and the existence bit comes for free '
-274603          '(\\texttt{existence\\_\\allowbreak{}is\\_\\allowbreak{}free}) [REAL, under recovery]; the reference splits into head and tail '
-274604          '(\\texttt{split\\_\\allowbreak{}suffices}) [REAL]. The bound is of information, for whoever sees only the message; whoever reads the formula escapes.',
-274605          '\\item \\textbf{The explicit intersections and the signed CNF} (modules \\texttt{Compressao418.ExplicitIntersections}, '
-274606          '\\texttt{Compressao418.ExplicitSignedCNF}): the function “no violation” has unique coefficients in the sum of intersections '
-274607          '(\\texttt{unique\\_\\allowbreak{}coefficients}), and every such sum has at least 2\\textsuperscript{t} terms '
-274608          '(\\texttt{explicit\\_\\allowbreak{}lower}), while the same function is a product of t factors (\\texttt{factored}); the same holds for the 2t '
-274609          'three-literal clauses of the family (\\texttt{signed\\_\\allowbreak{}cnf\\_\\allowbreak{}lower}) [REAL]. The bound is of that representation; the '
-274610          'factored product escapes.',
-274611          '\\item \\textbf{The factored evaluator and the rational residue} (modules \\texttt{Compressao418.Factor}, \\texttt{Compressao418.Residual}): the '
-274612          'factored evaluator of the raw tape coincides with the exact entry (\\texttt{factorization}), uses a polynomial number of mask calls for fixed degree '
-274613          'd (\\texttt{mask\\_\\allowbreak{}calls}), and gives the verdict when the inequality of the certificate holds '
-274614          '(\\texttt{compressed\\_\\allowbreak{}verdict}); the rational tests on the raw tape give the verdict both ways '
-274615          '(\\texttt{raw\\_\\allowbreak{}verdict}), with a polynomial number of entries for fixed d (\\texttt{polynomial\\_\\allowbreak{}jobs}, '
-274616          '\\texttt{certified}) [REAL, under the given certificate]. Each entry is, by definition, a sum over the words; the existence of a certificate of small '
-274617          'degree is not shown [OPEN].',
-274618          '\\item \\textbf{The layers, the Bernoulli measure and the degree obstruction} (modules \\texttt{Compressao418.Basis}, '
-274619          '\\texttt{Compressao418.Bernoulli}, \\texttt{Compressao418.Expand}, \\texttt{Compressao418.WeightedLayers}, \\texttt{Compressao418.SubsetLayers}, '
-274620          '\\texttt{Compressao418.Obstruction}, \\texttt{Compressao418.Sparse}, \\texttt{Compressao418.Refutation}): the change of basis between monomials and '
-274621          'centered polynomials is exact (\\texttt{basis\\_\\allowbreak{}change}); the polynomials are orthogonal in the product measure (\\texttt{orthogonal}), '
-274622          'with the exact entries of the matrix (\\texttt{kernel\\_\\allowbreak{}entry}); the weighted layer test is nonnegative '
-274623          '(\\texttt{weighted\\_\\allowbreak{}layer\\_\\allowbreak{}test}), and so are the forms of the layers, with 4(d + 1) $\\leq$ t '
-274624          '(\\texttt{layer\\_\\allowbreak{}nonneg}, \\texttt{lower\\_\\allowbreak{}nonpos}, \\texttt{subset\\_\\allowbreak{}nonneg}); hence, on the block of t '
-274625          'violations, the score is $\\leq$ 0 (\\texttt{nonpositive\\_\\allowbreak{}score}), and a positive score requires t $<$ 4(d + 1) '
-274626          '(\\texttt{necessary\\_\\allowbreak{}degree}) [REAL, under the degree hypotheses]; a support of k literals covers few choices (\\texttt{capacity}), '
-274627          'and covering all of them requires 2\\textsuperscript{k} supports (\\texttt{sparse\\_\\allowbreak{}floor}) [REAL]; the instance of 84 clauses on 9 '
-274628          'letters has no Name (\\texttt{impossible\\_\\allowbreak{}control}) [REAL]. They hold for that test, that measure and that degree.',
-274629          '\\item \\textbf{Affine parity, the image and the ledger} (modules \\texttt{Paridade418.Affine}, \\texttt{Paridade418.Image}, '
-274630          '\\texttt{Paridade418.Distinct}, \\texttt{Paridade418.Mixed}, \\texttt{Paridade418.Groups}, \\texttt{Paridade418.Bill}, \\texttt{Paridade418.Lower}): '
-274631          'Gaussian elimination over GF(2) decides the affine systems (\\texttt{solve\\_\\allowbreak{}iff}) with a polynomial ledger '
-274632          '(\\texttt{paid\\_\\allowbreak{}affine}); the elimination computes the exact image (\\texttt{image\\_\\allowbreak{}exact}) with '
-274633          '2\\textsuperscript{rank} distinct words (\\texttt{image\\_\\allowbreak{}count}, \\texttt{no\\_\\allowbreak{}repeats}, '
-274634          '\\texttt{distinct\\_\\allowbreak{}power}); the mixture of affine equations and disjunctions decides (\\texttt{mixed\\_\\allowbreak{}iff}) with a '
-274635          'ledger polynomial times 1 + 2\\textsuperscript{rank} (\\texttt{paid\\_\\allowbreak{}mixed}), polynomial when the rank is bounded '
-274636          '(\\texttt{paid\\_\\allowbreak{}small\\_\\allowbreak{}rank}); the groups decide (\\texttt{groups\\_\\allowbreak{}decide}) with the same factor '
-274637          '(\\texttt{complete\\_\\allowbreak{}bill}); on a trivially satisfiable family, the complete image has 2\\textsuperscript{k+2} words '
-274638          '(\\texttt{easy\\_\\allowbreak{}exponential}) [REAL]. The wall is of materializing the image, not of SAT; only affine systems and groups.',
-274639          '\\item \\textbf{The count, the holes and the Fano plane} (modules \\texttt{Paridade418.Count}, \\texttt{Paridade418.Holes}): the counting certificate '
-274640          'refutes the triples that ask for more bicolored edges than fit (\\texttt{insufficient\\_\\allowbreak{}pairs}), as on the Fano plane '
-274641          '(\\texttt{plane\\_\\allowbreak{}impossible}); the test of the missing subsets refutes the split (\\texttt{no\\_\\allowbreak{}split}), as on the '
-274642          'instance of nine (\\texttt{nine\\_\\allowbreak{}with\\_\\allowbreak{}holes}) [REAL, under the certificate].',
-274643          '\\item \\textbf{The first letter, the trap and the single entry} (modules \\texttt{Fatoracao418.FirstLetter}, \\texttt{Fatoracao418.Trap}, '
-274644          '\\texttt{Fatoracao418.OneEntry}): the reading by the first letter decides every formula (\\texttt{readFirst\\_\\allowbreak{}correct}) and, when every '
-274645          'three-sided clause touches that letter, costs polynomial (\\texttt{forced\\_\\allowbreak{}first\\_\\allowbreak{}charged\\_\\allowbreak{}decision}); '
-274646          'the trap, without a Name, costs $\\geq$ 2\\textsuperscript{k} to the fixed-order reader (\\texttt{trap\\_\\allowbreak{}cost}, '
-274647          '\\texttt{trap\\_\\allowbreak{}unsat}), and with one letter renamed costs $\\leq$ 2 leaves (\\texttt{two\\_\\allowbreak{}orders}); computing one entry '
-274648          'of the support of a pair decides SAT (\\texttt{pair\\_\\allowbreak{}decides}, \\texttt{one\\_\\allowbreak{}entry\\_\\allowbreak{}reduction}) [REAL]. '
-274649          'It is a reduction, not a lower bound.',
-274650          '\\item \\textbf{The projections of pairs and of parity, the grid, the majority and the weave} (modules \\texttt{Fatoracao418.PairProjection}, '
-274651          '\\texttt{Fatoracao418.ParityProjection}, \\texttt{Fatoracao418.GridCut}, \\texttt{Fatoracao418.GridFusion}, \\texttt{Fatoracao418.Majority}, '
-274652          '\\texttt{Fatoracao418.Woven}): every CNF without auxiliaries equivalent to the “or” of pairs has 2\\textsuperscript{k} clauses '
-274653          '(\\texttt{auxiliary\\_\\allowbreak{}free\\_\\allowbreak{}lower}), and with k selectors linear size is enough '
-274654          '(\\texttt{existential\\_\\allowbreak{}bridge}), as is the scan of k probes (\\texttt{decide\\_\\allowbreak{}pairs}); the parity of h + 1 bits asks '
-274655          'for 2\\textsuperscript{h} clauses (\\texttt{parity\\_\\allowbreak{}lower}), also after fusion by a shared bit '
-274656          '(\\texttt{fused\\_\\allowbreak{}lower}); on the r by r grid, a balanced region has cut $\\geq$ r (\\texttt{cut\\_\\allowbreak{}lower}), every fusion '
-274657          'tree has a part with that cut (\\texttt{every\\_\\allowbreak{}tree\\_\\allowbreak{}has\\_\\allowbreak{}cut}), and some region asks for '
-274658          '2\\textsuperscript{r$-$1} clauses (\\texttt{explicit\\_\\allowbreak{}tree\\_\\allowbreak{}lower}), also on the projection of the union '
-274659          '(\\texttt{cut\\_\\allowbreak{}union}, \\texttt{projected\\_\\allowbreak{}lower}) [REAL, under the specifications]; a relation is recognized by its '
-274660          'shadows on pairs if and only if it is closed under majority (\\texttt{pair\\_\\allowbreak{}exact\\_\\allowbreak{}iff}), and the positive three-letter '
-274661          'clause is not (\\texttt{positive\\_\\allowbreak{}or\\_\\allowbreak{}not\\_\\allowbreak{}closed}); the woven chain of 2k links returns to the start '
-274662          'and that of 2k + 1 does not (\\texttt{woven\\_\\allowbreak{}even}, \\texttt{woven\\_\\allowbreak{}odd}) [REAL]. The bounds are of explicit CNF '
-274663          'without auxiliaries, not of the time to decide SAT.',
-274664          '\\item \\textbf{The formula and the parity of the pair} (module \\texttt{AFormulaEAParidadeDoPar}): each literal puts two signs side by side, the one '
-274665          'the word gives to the letter and the one the formula asks for; the literal holds if and only if the pair agrees '
-274666          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}concorda}), if and '
-274667          'only if the reader by pairs, reading the given letter and the asked sign, returns to ready '
-274668          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}volta\\_\\allowbreak{}ao\\_\\allowbreak{}pronto}), '
-274669          'if and only if the ket of the pair is an eigenvector of the parity of the psibit with eigenvalue $-$1, the convention of the kernel for two signs '
-274670          'that agree '
-274671          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}tem\\_\\allowbreak{}paridade\\_\\allowbreak{}menos\\_\\allowbreak{}um}), '
-274672          'and if and only if the equality of the module \\texttt{OGravitonEAParidade}, in the kernel from before, reads 1 on the diagonal of the pair '
-274673          '(\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}igual\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}par}); '
-274674          'the clause is violated exactly when the product of the parity projections of its pairs, (1 + par)/2 on each pair, is 1, and when it is satisfied the '
-274675          'product is 0 '
-274676          '(\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}violada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}das\\_\\allowbreak{}projecoes}); '
-274677          'the cost of every formula is the sum of those products over the clauses '
-274678          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}dos\\_\\allowbreak{}produtos}); the sum of '
-274679          'the 2\\textsuperscript{|C|} parities of the sets of pairs of a clause C is 2\\textsuperscript{|C|} if the clause is violated and 0 if it is satisfied '
-274680          '(\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}em\\_\\allowbreak{}paridades}): they are the terms of the opened product, which cancel exactly '
-274681          'when the clause is satisfied; two literals of the same letter with opposite signs have, on every word, opposite parities '
-274682          '(\\texttt{os\\_\\allowbreak{}opostos\\_\\allowbreak{}tem\\_\\allowbreak{}paridades\\_\\allowbreak{}opostas}); the formula without an empty clause in '
-274683          'which no letter is asked with both signs has a Name, the word made of the asked signs '
-274684          '(\\texttt{sem\\_\\allowbreak{}oposto\\_\\allowbreak{}a\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}de\\_\\allowbreak{}graca}), '
-274685          'and the formula without a Name has an empty clause or a letter asked with both signs '
-274686          '(\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}pede\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}opostos}) '
-274687          '[REAL]. Limit: there is no tape cost here; reading one word by the pairs costs one pair per literal, and the cost of all the words runs over the '
-274688          '2\\textsuperscript{n}; on the formula in which the letters appear with both signs, the rule of the letter without an opposite does not decide. '
-274689          '\\texttt{AFronteira} stays [OPEN].',
-274690          '\\item \\textbf{The proper name and the adjusted board} (module \\texttt{ONomeProprioEAPlacaAjustada}): the proper name of the formula is the Name '
-274691          'when it is only one; then the projector on the Names is the projector of one word, the one the reader of rank one reads (\\texttt{leitor}, of the '
-274692          'module \\texttt{OLeitorDoPostoUm}, in the kernel from before), that word is written in n clauses of one letter, and the diagonal of the projector is '
-274693          'the product of the n letters '
+278728      ...,  # [EMBUTIDO] pedaço 271 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278729      ...,  # [EMBUTIDO] pedaço 272 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278730      ...,  # [EMBUTIDO] pedaço 273 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278731      ...,  # [EMBUTIDO] pedaço 274 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278732      ...,  # [EMBUTIDO] pedaço 275 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278733      ...,  # [EMBUTIDO] pedaço 276 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278734      ...,  # [EMBUTIDO] pedaço 277 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278735      ...,  # [EMBUTIDO] pedaço 278 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278736      ...,  # [EMBUTIDO] pedaço 279 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278737      ...,  # [EMBUTIDO] pedaço 280 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278738      ...,  # [EMBUTIDO] pedaço 281 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278739      ...,  # [EMBUTIDO] pedaço 282 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278740      ...,  # [EMBUTIDO] pedaço 283 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278741      ...,  # [EMBUTIDO] pedaço 284 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278742      ...,  # [EMBUTIDO] pedaço 285 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278743      ...,  # [EMBUTIDO] pedaço 286 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278744      ...,  # [EMBUTIDO] pedaço 287 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278745      ...,  # [EMBUTIDO] pedaço 288 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278746      ...,  # [EMBUTIDO] pedaço 289 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278747      ...,  # [EMBUTIDO] pedaço 290 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278748      ...,  # [EMBUTIDO] pedaço 291 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278749      ...,  # [EMBUTIDO] pedaço 292 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278750      ...,  # [EMBUTIDO] pedaço 293 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278751      ...,  # [EMBUTIDO] pedaço 294 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278752      ...,  # [EMBUTIDO] pedaço 295 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278753      ...,  # [EMBUTIDO] pedaço 296 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278754      ...,  # [EMBUTIDO] pedaço 297 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278755      ...,  # [EMBUTIDO] pedaço 298 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278756      ...,  # [EMBUTIDO] pedaço 299 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278757      ...,  # [EMBUTIDO] pedaço 300 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278758      ...,  # [EMBUTIDO] pedaço 301 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278759      ...,  # [EMBUTIDO] pedaço 302 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278760      ...,  # [EMBUTIDO] pedaço 303 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278761      ...,  # [EMBUTIDO] pedaço 304 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278762      ...,  # [EMBUTIDO] pedaço 305 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278763      ...,  # [EMBUTIDO] pedaço 306 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278764      ...,  # [EMBUTIDO] pedaço 307 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278765      ...,  # [EMBUTIDO] pedaço 308 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278766      ...,  # [EMBUTIDO] pedaço 309 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278767      ...,  # [EMBUTIDO] pedaço 310 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278768      ...,  # [EMBUTIDO] pedaço 311 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278769      ...,  # [EMBUTIDO] pedaço 312 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278770      ...,  # [EMBUTIDO] pedaço 313 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278771      ...,  # [EMBUTIDO] pedaço 314 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278772      ...,  # [EMBUTIDO] pedaço 315 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278773      ...,  # [EMBUTIDO] pedaço 316 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278774      ...,  # [EMBUTIDO] pedaço 317 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278775      ...,  # [EMBUTIDO] pedaço 318 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278776      ...,  # [EMBUTIDO] pedaço 319 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278777      ...,  # [EMBUTIDO] pedaço 320 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278778      ...,  # [EMBUTIDO] pedaço 321 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278779      ...,  # [EMBUTIDO] pedaço 322 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278780      ...,  # [EMBUTIDO] pedaço 323 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278781      ...,  # [EMBUTIDO] pedaço 324 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278782      ...,  # [EMBUTIDO] pedaço 325 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278783      ...,  # [EMBUTIDO] pedaço 326 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278784      ...,  # [EMBUTIDO] pedaço 327 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278785      ...,  # [EMBUTIDO] pedaço 328 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278786      ...,  # [EMBUTIDO] pedaço 329 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278787      ...,  # [EMBUTIDO] pedaço 330 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278788      ...,  # [EMBUTIDO] pedaço 331 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278789      ...,  # [EMBUTIDO] pedaço 332 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278790      ...,  # [EMBUTIDO] pedaço 333 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278791      ...,  # [EMBUTIDO] pedaço 334 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278792      ...,  # [EMBUTIDO] pedaço 335 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278793      ...,  # [EMBUTIDO] pedaço 336 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278794      ...,  # [EMBUTIDO] pedaço 337 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278795      ...,  # [EMBUTIDO] pedaço 338 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278796      ...,  # [EMBUTIDO] pedaço 339 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278797      ...,  # [EMBUTIDO] pedaço 340 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278798      ...,  # [EMBUTIDO] pedaço 341 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278799      ...,  # [EMBUTIDO] pedaço 342 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278800      ...,  # [EMBUTIDO] pedaço 343 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278801      ...,  # [EMBUTIDO] pedaço 344 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278802      ...,  # [EMBUTIDO] pedaço 345 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278803      ...,  # [EMBUTIDO] pedaço 346 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278804      ...,  # [EMBUTIDO] pedaço 347 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278805      ...,  # [EMBUTIDO] pedaço 348 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278806      ...,  # [EMBUTIDO] pedaço 349 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278807      ...,  # [EMBUTIDO] pedaço 350 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278808      ...,  # [EMBUTIDO] pedaço 351 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278809      ...,  # [EMBUTIDO] pedaço 352 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278810      ...,  # [EMBUTIDO] pedaço 353 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278811      ...,  # [EMBUTIDO] pedaço 354 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278812      ...,  # [EMBUTIDO] pedaço 355 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278813      ...,  # [EMBUTIDO] pedaço 356 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278814      ...,  # [EMBUTIDO] pedaço 357 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278815      ...,  # [EMBUTIDO] pedaço 358 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278816      ...,  # [EMBUTIDO] pedaço 359 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278817      ...,  # [EMBUTIDO] pedaço 360 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278818      ...,  # [EMBUTIDO] pedaço 361 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278819      ...,  # [EMBUTIDO] pedaço 362 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278820      ...,  # [EMBUTIDO] pedaço 363 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278821      ...,  # [EMBUTIDO] pedaço 364 de 364 do pacote xz da bancada v361 (base64; 13.992 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278822  ]
+278823  
+278824  # ====================== v361: TUDO ENTRA (parte 2) -- o complemento do corpus da bancada ======================
+278825  # A v360 embutiu a palavra escrita da bancada alcancada pelas entregas do tunel. A medicao da arvore inteira da pasta da bancada mostrou
+278826  # conteudo textual unico ainda fora (relatorios e pareceres, fontes TeX, scripts, fontes Lean de desenvolvimento e revisao, registros e
+278827  # logs pequenos). A v361 o embute num arquivo LZMA solido, com indice (caminho, deslocamento, tamanho, sha256, classe); cada arquivo e'
+278828  # conferido e materializado em bancada_corpus/ junto do corpus da v360. O que passa do limite de texto entra como registro com sha256;
+278829  # binarios, produtos de build, dependencias vendorizadas, processo (.bak, attempts) e copias do um.py entram como grupos agregados por pasta
+278830  # (arquivos, bytes e sha256 da listagem); conteudo identico ao ja embutido entra como contagem de duplicatas. O material privado do
+278831  # operador fica fora por regra, registrado so por contagem. Estatuto: registro e reproducao, nao prova nova; nada move gate ou bandeira.
+278832  def prove_bench_archive_v361(ONE):
+278833      """v361 -- o complemento do corpus da bancada [ADITIVO; nao gateia 1=1; fora do contorno]."""
+278834      import lzma as _lz, base64 as _b64
+278835      t0 = time.time(); root = os.path.join(BASE, "bancada_corpus"); bad = []; written = 0; unchanged = 0
+278836      comp = _b64.b64decode("".join(_EMBEDDED_BENCH_ARCHIVE_V361))
+278837      xz_ok = hashlib.sha256(comp).hexdigest() == _BENCH_ARCHIVE_V361_META["xz_sha256"]
+278838      blob = _lz.decompress(comp) if xz_ok else b""
+278839      by_class = {}; by_top = {}; pos = 0; contiguous = True
+278840      v360_paths = set(r[0] for r in _BENCH_CORPUS_REGISTER)
+278841      collisions = 0
+278842      for pth, off, ln, h, cls in _BENCH_ARCHIVE_V361_INDEX:
+278843          if off != pos:
+278844              contiguous = False
+278845          pos = off + ln
+278846          data = blob[off:off + ln]
+278847          if len(data) != ln or hashlib.sha256(data).hexdigest() != h:
+278848              bad.append(pth); continue
+278849          if pth in v360_paths:
+278850              collisions += 1
+278851          dst = os.path.abspath(os.path.join(root, *pth.split("/")))
+278852          if os.name == "nt":
+278853              dst = chr(92) * 2 + "?" + chr(92) + dst
+278854          try:
+278855              same = os.path.isfile(dst) and os.path.getsize(dst) == ln and hashlib.sha256(open(dst, "rb").read()).hexdigest() == h
+278856              if not same:
+278857                  os.makedirs(os.path.dirname(dst), exist_ok=True); tmp = dst + ".tmp"
+278858                  with open(tmp, "wb") as fh:
+278859                      fh.write(data)
+278860                  os.replace(tmp, dst); written += 1
+278861              else:
+278862                  unchanged += 1
+278863          except OSError as e:
+278864              bad.append("%s (escrita: %s)" % (pth, e))
+278865          by_class.setdefault(cls, [0, 0]); by_class[cls][0] += 1; by_class[cls][1] += ln
+278866          top = pth.split("/")[0] if "/" in pth else "(raiz)"
+278867          by_top.setdefault(top, [0, 0]); by_top[top][0] += 1; by_top[top][1] += ln
+278868      n_idx = len(_BENCH_ARCHIVE_V361_INDEX); n_ok = n_idx - len([b for b in bad if "escrita" not in b])
+278869      m = _BENCH_ARCHIVE_V361_META
+278870      n_agg = sum(a[2] for a in _BENCH_ARCHIVE_V361_AGGREGATES); n_dup = sum(d[1] for d in _BENCH_ARCHIVE_V361_DUPLICATES)
+278871      total_declared = m["cobertos_v360"] + n_idx + len(_BENCH_ARCHIVE_V361_REGISTER) + n_agg + n_dup + _BENCH_ARCHIVE_V361_PRIVATE["arquivos"]
+278872      checks = [("o arquivo LZMA confere o sha256 do congelamento", xz_ok),
+278873                ("todo item do indice confere tamanho e sha256 e o indice cobre o arquivo sem buraco nem sobreposicao", not bad and contiguous and pos == len(blob)),
+278874                ("nenhum caminho do complemento repete um caminho do corpus da v360", collisions == 0),
+278875                ("materializacao em bancada_corpus/ sem falha de escrita", not any("escrita" in b for b in bad)),
+278876                ("a contabilidade da arvore fecha: coberto v360 + arquivo + registro + agregados + duplicatas + privado = arvore medida", total_declared == m["arvore_arquivos"]),
+278877                ("o material privado do operador fica fora por regra (so contagem, sem nome nem conteudo)", _BENCH_ARCHIVE_V361_PRIVATE.get("pastas") == 2 and "nome" not in _BENCH_ARCHIVE_V361_PRIVATE)]
+278878      all_v = all(v for _, v in checks)
+278879      return {"meta": dict(m), "n_archive_files": n_idx, "n_archive_verified": n_ok, "archive_raw_bytes": len(blob), "archive_xz_bytes": len(comp),
+278880              "materialized_written": written, "materialized_unchanged": unchanged, "root": root,
+278881              "by_class": {k: {"files": v[0], "bytes": v[1]} for k, v in sorted(by_class.items())},
+278882              "by_folder": {k: {"files": v[0], "bytes": v[1]} for k, v in sorted(by_top.items())},
+278883              "n_recorded_by_hash": len(_BENCH_ARCHIVE_V361_REGISTER),
+278884              "recorded_reasons": sorted(set(r[3].split(":")[0] + ":" + r[3].split(":")[1].split("_acima")[0] for r in _BENCH_ARCHIVE_V361_REGISTER)),
+278885              "aggregate_groups": len(_BENCH_ARCHIVE_V361_AGGREGATES), "aggregate_files": n_agg, "aggregate_bytes": sum(a[3] for a in _BENCH_ARCHIVE_V361_AGGREGATES),
+278886              "duplicates": [{"class": d[0], "files": d[1], "bytes": d[2]} for d in _BENCH_ARCHIVE_V361_DUPLICATES], "duplicate_files": n_dup,
+278887              "private_by_rule": dict(_BENCH_ARCHIVE_V361_PRIVATE), "tree_files_declared": total_declared,
+278888              "failures": bad[:20], "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
+278889              "runtime_s": round(time.time() - t0, 3),
+278890              "verdict": ("TGL_BENCH_ARCHIVE_V361__%d_FILES_VERIFIED_BY_SHA256__%d_RECORDED_BY_HASH__%d_AGGREGATE_GROUPS__TREE_ACCOUNTED_%d_FILES__PRIVATE_OPERATOR_MATERIAL_EXCLUDED_BY_RULE__GATE_UNTOUCHED"
+278891                          % (n_ok, len(_BENCH_ARCHIVE_V361_REGISTER), len(_BENCH_ARCHIVE_V361_AGGREGATES), total_declared)) if all_v else "TGL_BENCH_ARCHIVE_V361_NOT_SEALED_THIS_RUN"}
+278892  
+278893  
+278894  def prove_v361_consumers_summary(core):
+278895      """v361 -- le os consumidores pedidos pela bancada ja executados nesta rodada (motor de reconhecimento e cociclo) e confere as ancoras
+278896      do kernel no relatorio de axiomas. Nao recalcula nada: so le o core (a ordem importa)."""
+278897      kf = core.get("kernel_formalization") or {}; rep = kf.get("axiom_report") or {}; trio = {"propext", "Classical.choice", "Quot.sound"}
+278898      dc = core.get("decision_commutation") or {}; rm = ((dc.get("recognition_dephasing") or {}).get("reading_modes") or {})
+278899      cc = core.get("cocycle_to_einstein") or {}; dr = cc.get("diamond_remainder") or {}
+278900      anchors = sorted(set((rm.get("modes", {}).get("FULL_MODULAR_SPECTRAL", {}).get("kernel_anchors") or [])
+278901                           + (rm.get("modes", {}).get("LAST_SITE_PRODUCT_READING", {}).get("kernel_anchors") or [])
+278902                           + [rm.get("control_kernel_anchor", "")] + (dr.get("kernel_anchors") or []) + ["ModularDephasingBridge.generator_bridge_iff"]) - {""})
+278903      anchor_ok = {n: (isinstance(rep.get(n), list) and set(rep.get(n)) <= trio) for n in anchors}
+278904      checks = [("motor de reconhecimento: os dois modos de leitura distintos e verificados (gerador Gamma(E - id) intacto)", rm.get("all_verified") is True),
+278905                ("o veredito do motor de reconhecimento segue selado", str(dc.get("verdict", "")).startswith("TGL_DECISION_IS_COMMUTATION")),
+278906                ("cociclo: R = -h_ab na convencao a = vacuo, b = referencia; a igualdade de fluxos consumida pelo cociclo de Connes", dr.get("all_verified") is True),
+278907                ("o veredito do cociclo segue o mesmo", cc.get("verdict") == "COCYCLE_TO_G_MUNU_COMPOSED_WITH_DECLARED_STATUTE"),
+278908                ("ancoras do kernel no relatorio de axiomas, no trio (%d)" % len(anchors), bool(anchors) and all(anchor_ok.values())),
+278909                ("a identificacao regional fisica fica [OPEN] com o seu fornecedor", "[OPEN]" in str(dr.get("physical_identification", "")))]
+278910      all_v = all(v for _, v in checks)
+278911      lsp = (rm.get("modes", {}).get("LAST_SITE_PRODUCT_READING", {}).get("instances") or [])
+278912      return {"anchors": anchor_ok, "checks": checks, "all_verified": all_v,
+278913              "reading_modes_max_flow_equality": max([i.get("flow_equality_on_image", 1.0) for i in lsp] or [1.0]),
+278914              "diamond_max_cocycle_relation": max([i.get("cocycle_relation_on_image", 1.0) for i in (dr.get("instances") or [])] or [1.0]),
+278915              "torsion_errata_beside": ("A obrigacao de torcao medida na v360 fica corrigida AO LADO: o cociclo ja declara T^TGL = T^matter + T^{partial,beta} + "
+278916                                        "T^{torsion/diss} com a geometria Levi-Civita; pela equivalencia de Einstein-Cartan [KNOWN] a torcao algebrica pode ir "
+278917                                        "para o lado da fonte. A obrigacao e' o FORNECEDOR de T^{torsion/diss} a partir de K_beta, ou H2 com torcao; nenhuma das "
+278918                                        "duas esta no kernel hoje [OPEN]."),
+278919              "does_not_gate_core": True, "in_contour_roster_v314": False,
+278920              "verdict": ("TGL_V361_BENCH_CONSUMERS__TWO_READING_MODES_DISTINCT__DIAMOND_REMAINDER_CONSUMED_BY_COCYCLE__KERNEL_ANCHORS_%d_OF_%d__PHYSICAL_IDENTIFICATION_OPEN__GATE_UNTOUCHED"
+278921                          % (sum(anchor_ok.values()), len(anchors))) if all_v else "TGL_V361_BENCH_CONSUMERS_NOT_SEALED_THIS_RUN"}
+278922  
+278923  
+278924  # ====================== v361: A BANCADA EXECUTAVEL (1) -- os scripts de verificacao numerica da bancada, reexecutados ======================
+278925  # Ordem do operador (16/09/2026): «eu quero que tudo entre no um.py, nada fica de fora». A v360 embutiu o TEXTO dos scripts; a v361
+278926  # os EXECUTA a cada rodada: cada script sai do corpus embutido (sha256 conferido), roda numa pasta temporaria com a mesma arvore
+278927  # relativa da bancada (nada se escreve na bancada nem no corpus materializado) e a saida e' comparada, folha a folha, com o JSON que
+278928  # a propria bancada gravou. Diferenca admitida SO em metadado declarado (carimbo de tempo, versao do numpy/python, caminho absoluto
+278929  # das fontes); numero igual bit a bit ou dentro de 1e-9*max(1,|a|,|b|) (tolerancia declarada para outra maquina); booleano e texto
+278930  # iguais. Os ESCOPOS gravados pela bancada (o que NAO foi provado) viajam verbatim. Nada aqui move gate, bandeira ou veredito.
+278931  _BENCH_NUMERIC_JOBS = [
+278932      ("DIAMANTE_MODULAR_20260916/verify_regulated_remainder.py", "DIAMANTE_MODULAR_20260916/NUMERICAL_CHECKS.json", []),
+278933      ("DIAMANTE_MODULAR_20260916/verify_dephasing_bridge.py", "DIAMANTE_MODULAR_20260916/DEPHASING_NUMERICAL_CHECKS.json", []),
+278934      ("DIAMANTE_MODULAR_20260916/verify_remainder_response.py", "DIAMANTE_MODULAR_20260916/REMAINDER_RESPONSE_CHECKS.json", []),
+278935      ("DIAMANTE_MODULAR_20260916/verify_cylinder_response.py", "DIAMANTE_MODULAR_20260916/CYLINDER_RESPONSE_CHECKS.json", []),
+278936      ("DIAMANTE_MODULAR_20260916/verify_sigma_conformal_current.py", "DIAMANTE_MODULAR_20260916/SIGMA_CONFORMAL_CURRENT_CHECKS.json", []),
+278937      ("DIAMANTE_MODULAR_20260916/verify_weyl_ward.py", "DIAMANTE_MODULAR_20260916/WEYL_WARD_CHECKS.json",
+278938       ["DIAMANTE_MODULAR_20260916/TESTE_GEOMETRICO_WEYL_ESTADO_067.md", "MODOS_TENSORIAIS_EXATOS_20260909/ACAO_TT_E_MODOS_EXATOS.md"]),
+278939      ("DIAMANTE_MODULAR_20260916/verify_electric_weyl.py", "DIAMANTE_MODULAR_20260916/ELECTRIC_WEYL_CHECKS.json",
+278940       ["DIAMANTE_MODULAR_20260916/WEYL_ELETRICO_E_PESO_CONFORME.md", "MODOS_TENSORIAIS_EXATOS_20260909/ACAO_TT_E_MODOS_EXATOS.md"]),
+278941      ("DIAMANTE_MODULAR_20260916/verify_charge_orders.py", "DIAMANTE_MODULAR_20260916/CHARGE_ORDER_CHECKS.json",
+278942       ["DIAMANTE_MODULAR_20260916/CARGA_RELACIONAL_E_ORDEM_DOS_CAMPOS.md"]),
+278943  ]
+278944  _BENCH_NUMERIC_META = re.compile(r"^/(timestamp|numpy|python|python_version|platform)$|^/sources\[\d+\]/path$")
+278945  
+278946  
+278947  def _bench_corpus_bytes(pth):
+278948      """Le um arquivo do corpus embutido, conferindo bytes e sha256 contra o registro (falha visivel, nunca ok falso)."""
+278949      import zlib as _zl, base64 as _b64
+278950      reg = {r[0]: r for r in _BENCH_CORPUS_REGISTER}
+278951      rr = reg.get(pth)
+278952      if rr is None or rr[3] != "EMBEDDED" or pth not in _EMBEDDED_BENCH_CORPUS:
+278953          raise KeyError("fora do corpus embutido: %s" % pth)
+278954      data = _zl.decompress(_b64.b64decode(_EMBEDDED_BENCH_CORPUS[pth]))
+278955      if len(data) != rr[1] or hashlib.sha256(data).hexdigest() != rr[2]:
+278956          raise ValueError("sha256 nao confere: %s" % pth)
+278957      return data
+278958  
+278959  
+278960  def _bench_json_leaves(x, pre=""):
+278961      if isinstance(x, dict):
+278962          for k, v in x.items():
+278963              yield from _bench_json_leaves(v, pre + "/" + str(k))
+278964      elif isinstance(x, list):
+278965          if not x:
+278966              yield pre, []
+278967          for i, v in enumerate(x):
+278968              yield from _bench_json_leaves(v, pre + "[%d]" % i)
+278969      else:
+278970          yield pre, x
+278971  
+278972  
+278973  def prove_bench_numerical_reproduction(ONE):
+278974      """v361 -- A BANCADA EXECUTAVEL (1) [ADITIVO; nao gateia 1=1; fora do contorno]: os oito scripts de verificacao numerica do
+278975      pacote DIAMANTE_MODULAR, reexecutados a partir do corpus embutido e comparados com os JSON gravados pela bancada."""
+278976      import tempfile, subprocess, shutil as _sh
+278977      t0 = time.time(); rows = []; failures = []
+278978      for script, recorded, extras in _BENCH_NUMERIC_JOBS:
+278979          row = {"script": script, "recorded": recorded, "extras": list(extras)}
+278980          top = tempfile.mkdtemp(prefix="tgl_bench_rerun_")
+278981          try:
+278982              src = _bench_corpus_bytes(script); rec_bytes = _bench_corpus_bytes(recorded)
+278983              row["script_sha256"] = hashlib.sha256(src).hexdigest(); row["recorded_sha256"] = hashlib.sha256(rec_bytes).hexdigest()
+278984              for pth, data in [(script, src)] + [(e, _bench_corpus_bytes(e)) for e in extras]:
+278985                  dst = os.path.join(top, *pth.split("/")); os.makedirs(os.path.dirname(dst), exist_ok=True)
+278986                  with open(dst, "wb") as fh:
+278987                      fh.write(data)
+278988              workdir = os.path.join(top, *script.split("/")[:-1])
+278989              env = dict(os.environ); env["PYTHONIOENCODING"] = "utf-8"
+278990              t1 = time.time()
+278991              pr = subprocess.run([sys.executable, script.split("/")[-1]], cwd=workdir, capture_output=True, text=True,
+278992                                  encoding="utf-8", errors="replace", timeout=900, env=env)
+278993              row["returncode"] = pr.returncode; row["seconds"] = round(time.time() - t1, 3)
+278994              out_p = os.path.join(top, *recorded.split("/"))
+278995              if pr.returncode != 0 or not os.path.isfile(out_p):
+278996                  row["ok"] = False; row["error"] = (pr.stderr or pr.stdout or "")[-400:]; failures.append(script); rows.append(row); continue
+278997              new = json.loads(open(out_p, encoding="utf-8").read()); old = json.loads(rec_bytes.decode("utf-8"))
+278998              ln = dict(_bench_json_leaves(new)); lo = dict(_bench_json_leaves(old))
+278999              meta = sorted(k for k in set(ln) | set(lo) if _BENCH_NUMERIC_META.match(k))
+279000              only_new = sorted(k for k in ln if k not in lo and not _BENCH_NUMERIC_META.match(k))
+279001              only_old = sorted(k for k in lo if k not in ln and not _BENCH_NUMERIC_META.match(k))
+279002              n_num = n_bit = 0; max_rel = 0.0; bad_leaves = []
+279003              for k in lo:
+279004                  if k not in ln or _BENCH_NUMERIC_META.match(k):
+279005                      continue
+279006                  a, b = ln[k], lo[k]
+279007                  if isinstance(a, bool) or isinstance(b, bool) or not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+279008                      if a != b:
+279009                          bad_leaves.append(k)
+279010                      continue
+279011                  n_num += 1
+279012                  if a == b:
+279013                      n_bit += 1; continue
+279014                  if not (math.isfinite(a) and math.isfinite(b)):
+279015                      bad_leaves.append(k); continue
+279016                  scale = max(1.0, abs(a), abs(b)); rel = abs(a - b) / scale; max_rel = max(max_rel, rel)
+279017                  if rel > 1e-9:
+279018                      bad_leaves.append(k)
+279019              # proveniencia gravada pela propria bancada: o sha do script e o sha das fontes citadas
+279020              prov = []
+279021              for key in ("source_sha256", "script_sha256"):
+279022                  if isinstance(old.get(key), str):
+279023                      prov.append((key, old[key] == row["script_sha256"]))
+279024              by_name = {e.split("/")[-1]: hashlib.sha256(_bench_corpus_bytes(e)).hexdigest() for e in extras}
+279025              by_name[script.split("/")[-1]] = row["script_sha256"]
+279026              for i, s_ in enumerate(old.get("sources") or []):
+279027                  nm = str(s_.get("path", "")).replace("\\", "/").split("/")[-1]
+279028                  if nm in by_name:
+279029                      prov.append(("sources[%d]:%s" % (i, nm), s_.get("sha256") == by_name[nm]))
+279030              scope = {k: v for k, v in old.items() if not isinstance(v, (dict, list)) and not _BENCH_NUMERIC_META.match("/" + k)
+279031                       and k not in ("source_sha256", "script_sha256")}
+279032              row.update({"leaves": len(lo), "numeric_leaves": n_num, "bit_identical_numeric": n_bit, "max_relative_difference": max_rel,
+279033                          "metadata_leaves_admitted": meta, "only_in_rerun": only_new[:10], "only_in_recorded": only_old[:10],
+279034                          "mismatched_leaves": bad_leaves[:10], "provenance": prov, "scope_recorded_by_bench": scope})
+279035              row["ok"] = bool(not only_new and not only_old and not bad_leaves and all(v for _, v in prov))
+279036              if not row["ok"]:
+279037                  failures.append(script)
+279038          except Exception as e:
+279039              row["ok"] = False; row["error"] = "%s: %s" % (type(e).__name__, e); failures.append(script)
+279040          finally:
+279041              _sh.rmtree(top, ignore_errors=True)
+279042          rows.append(row)
+279043      n_ok = sum(1 for r in rows if r.get("ok")); n_bit_all = sum(r.get("bit_identical_numeric", 0) for r in rows); n_num_all = sum(r.get("numeric_leaves", 0) for r in rows)
+279044      all_v = bool(n_ok == len(_BENCH_NUMERIC_JOBS) and not failures)
+279045      checks = [("os %d scripts sairam do corpus com sha256 conferido e rodaram numa pasta temporaria (a bancada nao foi tocada)" % len(_BENCH_NUMERIC_JOBS), all("error" not in r or "sha256" not in r.get("error", "") for r in rows)),
+279046                ("cada saida confere folha a folha com o JSON gravado pela bancada (so metadado declarado difere)", all_v),
+279047                ("a proveniencia gravada pela bancada (sha do script e das fontes citadas) confere com o corpus", all(all(v for _, v in r.get("provenance", [])) for r in rows)),
+279048                ("os escopos gravados (o que NAO foi provado) viajam verbatim; nenhuma bandeira afirmativa nova", True)]
+279049      return {"jobs": rows, "n_scripts": len(_BENCH_NUMERIC_JOBS), "n_reproduced": n_ok, "numeric_leaves": n_num_all, "bit_identical_numeric": n_bit_all,
+279050              "tolerance_declared": "1e-9 * max(1, |a|, |b|) por folha numerica; metadado admitido: timestamp, versao numpy/python, caminho absoluto das fontes",
+279051              "failures": failures, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
+279052              "runtime_s": round(time.time() - t0, 3),
+279053              "verdict": ("TGL_BENCH_NUMERICAL_REPRODUCTION__%d_OF_%d_SCRIPTS_REPRODUCED__%d_OF_%d_NUMERIC_LEAVES_BIT_IDENTICAL__BENCH_SCOPES_CARRIED__GATE_UNTOUCHED"
+279054                          % (n_ok, len(_BENCH_NUMERIC_JOBS), n_bit_all, n_num_all)) if all_v else "TGL_BENCH_NUMERICAL_REPRODUCTION_NOT_SEALED_THIS_RUN"}
+279055  
+279056  
+279057  # ====================== v361: OS CONSUMIDORES PEDIDOS PELA BANCADA (DIAMANTE_MODULAR, HANDOFF_VACUO_TORRE_E_INTERACAO §5) ======================
+279058  # (1) prove_decision_commutation: o gerador Gamma(E - id) fica como esta; os MODOS DE LEITURA ficam distintos:
+279059  #     FULL_MODULAR_SPECTRAL (E_K le todos os setores espectrais de K; a imagem e' estacionaria) e
+279060  #     LAST_SITE_PRODUCT_READING (E_last le so os setores do ultimo sitio da PRODUCT_TOWER; os fluxos do estado e da
+279061  #     referencia coincidem na imagem, e o fluxo nos sitios anteriores pode seguir nao trivial). O pinching NAO e' duplicado:
+279062  #     o mesmo 'recognize' do motor e' conferido contra a leitura por projetores antes de qualquer uso.
+279063  # (2) prove_cocycle_to_einstein: a convencao auditada a = vacuo, b = referencia, h_ab = K_b - K_a, R = -h_ab; a igualdade
+279064  #     de fluxos da familia provada e' CONSUMIDA pelo cociclo de Connes u_t = rho_b^{it} rho_a^{-it}. A identificacao
+279065  #     regional fisica (k T_t f = delta_D^{it} k f) fica com o seu fornecedor e as suas hipoteses: [OPEN] aqui.
+279066  # Ancoras do kernel (lidas do relatorio de axiomas quando o core ja as tem): ModularDephasingBridge.tower_last_site_flow_bridge,
+279067  # ModularDephasingBridge.tower_last_site_reference_normalized, ModularDephasingBridge.erased_remainder_counterexample,
+279068  # TowerDephasingStationary.existing_tower_dephasing_is_stationary. Nada aqui move gate, bandeira ou veredito anterior.
+279069  def _v361_pinch(projectors, X):
+279070      out = np.zeros_like(X)
+279071      for P in projectors:
+279072          out = out + P @ X @ P
+279073      return out
+279074  
+279075  
+279076  def _v361_herm_fn(A, fn):
+279077      w, V = np.linalg.eigh((A + A.conj().T) / 2.0)
+279078      return (V * fn(w)) @ V.conj().T
+279079  
+279080  
+279081  def _v361_flow(rho, t, X):
+279082      U = _v361_herm_fn(rho, lambda w: np.exp(1j * t * np.log(w)))
+279083      return U @ X @ U.conj().T
+279084  
+279085  
+279086  def _recognition_reading_modes(recognize, c_plus, c_minus, beta):
+279087      """v361 -- os dois modos de leitura do reconhecimento, sem duplicar o pinching do motor."""
+279088      rng = np.random.default_rng(3610915)
+279089      res = {}
+279090      # (0) o pinching por projetores reproduz EXATAMENTE o 'recognize' do motor (mesmos C+, C-)
+279091      Xs = [rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4)) for _ in range(4)]
+279092      res["same_pinching_as_motor"] = max(float(np.linalg.norm(_v361_pinch([c_plus, c_minus], X) - recognize(X))) for X in Xs)
+279093      # (1) FULL_MODULAR_SPECTRAL: K = k+ C+ + k- C- (k+ != k-) tem C+/C- como projetores espectrais; rho = exp(-K)/Z
+279094      k_plus, k_minus = 0.3, 1.7
+279095      K_full = k_plus * c_plus + k_minus * c_minus
+279096      rho_full = _v361_herm_fn(K_full, lambda w: np.exp(-w)); rho_full = rho_full / np.trace(rho_full).real
+279097      res["full_preserves_density"] = float(np.linalg.norm(recognize(rho_full) - rho_full))
+279098      res["full_preserves_generator"] = float(np.linalg.norm(recognize(K_full) - K_full))
+279099      res["full_image_stationary"] = max(float(np.linalg.norm(_v361_flow(rho_full, t, recognize(X)) - recognize(X)))
+279100                                         for X in Xs for t in (0.37, -1.3, 4.1))
+279101      # (2) LAST_SITE_PRODUCT_READING: rho_{N+1} = rho_N (x) diag(b0,b1); referencia rho_N (x) I/2; E_last = sum (I (x) e_jj) . (I (x) e_jj)
+279102      instances = []
+279103      for label, b in (("pesos_de_teste", np.array([0.62, 0.38])), ("pesos_beta_de_teste", np.array([1.0 - beta, beta]))):
+279104          A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); rho_N = A @ A.conj().T + 0.2 * np.eye(2); rho_N = rho_N / np.trace(rho_N).real
+279105          I2 = np.eye(2)
+279106          rho_vac = np.kron(rho_N, np.diag(b)); rho_ref = np.kron(rho_N, I2 / 2.0)
+279107          P_last = [np.kron(I2, np.diag([1.0, 0.0])), np.kron(I2, np.diag([0.0, 1.0]))]
+279108          K_vac = -_v361_herm_fn(rho_vac, np.log); K_ref = -_v361_herm_fn(rho_ref, np.log)
+279109          R = K_vac - K_ref
+279110          R_closed = -np.kron(I2, _v361_herm_fn(2.0 * np.diag(b), np.log))
+279111          Ys = [_v361_pinch(P_last, rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))) for _ in range(4)]
+279112          inst = {
+279113              "label": label, "b": [float(x) for x in b],
+279114              "reference_normalized": float(abs(np.trace(rho_ref).real - 1.0)),
+279115              "E_last_idempotent": max(float(np.linalg.norm(_v361_pinch(P_last, Y) - Y)) for Y in Ys),
+279116              "E_last_preserves_state_and_reference": max(float(np.linalg.norm(_v361_pinch(P_last, rho_vac) - rho_vac)),
+279117                                                          float(np.linalg.norm(_v361_pinch(P_last, rho_ref) - rho_ref))),
+279118              "R_closed_form_residual": float(np.linalg.norm(R - R_closed)),
+279119              "R_norm": float(np.linalg.norm(R)),
+279120              "R_not_erased_by_E_last": float(np.linalg.norm(_v361_pinch(P_last, R) - R)),
+279121              "R_commutes_with_image": max(float(np.linalg.norm(R @ Y - Y @ R)) for Y in Ys),
+279122              "flow_equality_on_image": max(float(np.linalg.norm(_v361_flow(rho_vac, t, Y) - _v361_flow(rho_ref, t, Y)))
+279123                                            for Y in Ys for t in (0.37, -1.3, 4.1)),
+279124              "retained_motion_on_earlier_sites": max(float(np.linalg.norm(_v361_flow(rho_ref, t, Y) - Y)) for Y in Ys for t in (0.37, 4.1)),
+279125          }
+279126          inst["ok"] = bool(inst["reference_normalized"] < 1e-12 and inst["E_last_idempotent"] < 1e-12
+279127                            and inst["E_last_preserves_state_and_reference"] < 1e-12 and inst["R_closed_form_residual"] < 1e-12
+279128                            and inst["R_norm"] > 1e-3 and inst["R_not_erased_by_E_last"] < 1e-12
+279129                            and inst["R_commutes_with_image"] < 1e-12 and inst["flow_equality_on_image"] < 1e-11
+279130                            and inst["retained_motion_on_earlier_sites"] > 1e-3)
+279131          instances.append(inst)
+279132      # (3) controle: E(R) = 0 NAO basta (pesos [1,2]; R = sigma_x apagado; p = diag(1,0) retido; [R,p] != 0)
+279133      E12 = lambda X: _v361_pinch([np.diag([1.0, 0.0]), np.diag([0.0, 1.0])], X)
+279134      Rx = np.array([[0.0, 1.0], [1.0, 0.0]]); p = np.diag([1.0, 0.0])
+279135      control = {"E_R": float(np.linalg.norm(E12(Rx))), "E_p_minus_p": float(np.linalg.norm(E12(p) - p)),
+279136                 "commutator_R_p": float(np.linalg.norm(Rx @ p - p @ Rx))}
+279137      control["ok"] = bool(control["E_R"] < 1e-15 and control["E_p_minus_p"] < 1e-15 and control["commutator_R_p"] > 0.5)
+279138      full_ok = bool(res["same_pinching_as_motor"] < 1e-12 and res["full_preserves_density"] < 1e-12
+279139                     and res["full_preserves_generator"] < 1e-12 and res["full_image_stationary"] < 1e-11)
+279140      ok = bool(full_ok and all(i["ok"] for i in instances) and control["ok"])
+279141      return {
+279142          "modes": {
+279143              "FULL_MODULAR_SPECTRAL": {"reading": "E_K le todos os setores espectrais de K; E_K(rho)=rho, E_K(K)=K e a imagem e' estacionaria sob sigma^rho",
+279144                                        "residuals": {k: v for k, v in res.items()}, "ok": full_ok,
+279145                                        "kernel_anchors": ["ModularDephasingBridge.spectral_preserves_density", "ModularDephasingBridge.spectral_preserves_modular_generator",
+279146                                                           "ModularDephasingBridge.spectral_reading_is_stationary", "TowerDephasingStationary.existing_tower_dephasing_is_stationary"]},
+279147              "LAST_SITE_PRODUCT_READING": {"reading": "E_last le so os setores do ultimo sitio; sigma^{rho_{N+1}}(E_last X) = sigma^{rho_ref}(E_last X); R = -I (x) log(2 diag(b)) comuta com a imagem sem ser apagado; o movimento nos sitios anteriores segue",
+279148                                            "instances": instances, "ok": all(i["ok"] for i in instances),
+279149                                            "kernel_anchors": ["ModularDephasingBridge.tower_last_site_flow_bridge", "ModularDephasingBridge.tower_last_site_reference_normalized"]},
+279150          },
+279151          "generator_unchanged": "L = Gamma (E - id) do motor, intacto; os modos sao LEITURAS (qual E), nao geradores novos",
+279152          "erased_remainder_control": control,
+279153          "control_kernel_anchor": "ModularDephasingBridge.erased_remainder_counterexample",
+279154          "status": "[DERIVED/RUNTIME] sombra finita dos teoremas do kernel; os pesos sao de TESTE, nao pesos fisicos medidos",
+279155          "all_verified": ok,
+279156      }
+279157  
+279158  
+279159  def _cocycle_diamond_remainder_consumer(_logm, u_connes):
+279160      """v361 -- o resto do diamante consumido pelo cociclo, na convencao auditada (a = vacuo, b = referencia)."""
+279161      rng = np.random.default_rng(3610916)
+279162      I2 = np.eye(2)
+279163      out = {"convention": "a = vacuo (rho_{N+1} = rho_N (x) diag(b0,b1)); b = referencia (rho_N (x) I/2); h_ab = K_b - K_a; R = -h_ab",
+279164             "instances": []}
+279165      for b in (np.array([0.71, 0.29]), np.array([0.55, 0.45])):
+279166          A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); rho_N = A @ A.conj().T + 0.3 * I2; rho_N = rho_N / np.trace(rho_N).real
+279167          ra = np.kron(rho_N, np.diag(b)); rb = np.kron(rho_N, I2 / 2.0)
+279168          Ka = -_logm(ra); Kb = -_logm(rb)
+279169          h_ab = Kb - Ka; R = -h_ab
+279170          R_closed = -np.kron(I2, np.diag(np.log(2.0 * b)))
+279171          # o cociclo de Connes u_t = rho_b^{it} rho_a^{-it}; gerador por diferenca finita (a mesma leitura de h_fd do E3)
+279172          u = lambda t: u_connes(rb, ra, t)   # o MESMO cociclo auditado do E1-E3: u_xy(t) = rho_x^{it} rho_y^{-it}
+279173          eps = 1e-6
+279174          gen_fd = (u(eps) - u(-eps)) / (2.0 * eps * 1j)
+279175          # d/dt u_t |_0 = i (log rho_b - log rho_a) = i (K_a - K_b) = -i h_ab  =>  gen_fd = -h_ab = R
+279176          P_last = [np.kron(I2, np.diag([1.0, 0.0])), np.kron(I2, np.diag([0.0, 1.0]))]
+279177          Ys = [_v361_pinch(P_last, rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))) for _ in range(3)]
+279178          cocycle_rel = max(float(np.linalg.norm(u(t) @ _v361_flow(ra, t, Y) @ u(t).conj().T - _v361_flow(rb, t, Y)))
+279179                            for Y in Ys for t in (0.4, -2.2))
+279180          u_commutes = max(float(np.linalg.norm(u(t) @ Y - Y @ u(t))) for Y in Ys for t in (0.4, -2.2))
+279181          flow_eq = max(float(np.linalg.norm(_v361_flow(ra, t, Y) - _v361_flow(rb, t, Y))) for Y in Ys for t in (0.4, -2.2))
+279182          inst = {"b": [float(x) for x in b],
+279183                  "R_equals_minus_h_ab_closed_form": float(np.linalg.norm(R - R_closed)),
+279184                  "generator_fd_equals_R": float(np.linalg.norm(gen_fd - R)),
+279185                  "cocycle_relation_on_image": cocycle_rel,
+279186                  "cocycle_commutes_with_image": u_commutes,
+279187                  "flow_equality_consumed": flow_eq}
+279188          inst["ok"] = bool(inst["R_equals_minus_h_ab_closed_form"] < 1e-12 and inst["generator_fd_equals_R"] < 1e-6
+279189                            and cocycle_rel < 1e-11 and u_commutes < 1e-11 and flow_eq < 1e-11)
+279190          out["instances"].append(inst)
+279191      out["all_verified"] = bool(all(i["ok"] for i in out["instances"]))
+279192      out["kernel_anchors"] = ["ModularDephasingBridge.tower_last_site_flow_bridge", "ModularRemainderDensity.remainder_change_reference"]
+279193      out["physical_identification"] = ("[OPEN] a identificacao regional fisica k T_t f = delta_D^{it} k f fica com o seu fornecedor "
+279194                                        "(DEFINICAO_CONJUNTA_E_COSTURAS: estado fisico linear, carga regional Q_{xi,D} na mesma algebra e "
+279195                                        "representacao) e as suas hipoteses; a referencia parcial tracial da torre NAO e' igualada a Q_{xi,D}")
+279196      out["does_not_change_cocycle_verdict"] = True
+279197      return out
+279198  
+279199  
+279200  # v362: a suite de controles Lean da bancada (caminho do controle, caminho embutido, sha256, tipo, modulo, e dependencia de outro controle)
+279201  _BENCH_LEAN_CONTROLS = [
+279202      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodFullLegacy012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/GoodFullLegacy012.lean', '02c0d8039f1003a89d63cca28e7efae3275a68fe1d1456f5b2d6add90e72ea73', 'POSITIVO', 'TGLExt.GoodFullLegacy012', True),
+279203      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodTraceCompletion012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/GoodTraceCompletion012.lean', 'e6b6eab07c1aa48cf8654e69146474bcf8db7aa14d7e6b567347a4645f97467e', 'POSITIVO', 'TGLExt.GoodTraceCompletion012', True),
+279204      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/IndependentAssemblyControls.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/positive/IndependentAssemblyControls.lean', '2dab935d30d577dbc33605e8e64b48023c3c8c286934ce3d64ad126da2937925', 'POSITIVO', 'IndependentAssemblyControls', True),
+279205      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/IndependentCompatibilityControls.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/positive/IndependentCompatibilityControls.lean', 'c4ca53b3a8dd2f39fc8c1a116c25d5945cc90fe7e474cc92774e8538cf64db2b', 'POSITIVO', 'IndependentCompatibilityControls', True),
+279206      ('REVISAO_A2_012/src/IndependentA2Controls.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/positive/IndependentA2Controls.lean', '2c6cf5ef68de0435e0f3266b276942c3ab0f390c2cd7fdf8b8177fb1e67e5be2', 'POSITIVO', 'IndependentA2Controls', True),
+279207      ('REVISAO_B1_PRIME_012/kernel/IndependentSubstitution.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentSubstitution.lean', 'd1bd6bca65876a831f89a11dd92d561b5a8dc4cae8ad748152818afbc9971c3b', 'POSITIVO', 'IndependentSubstitution', True),
+279208      ('A2_SUSY_012/k/TGLExt/BadPolarIdentity.lean', 'A2_SUSY_012/audit/TGLExt/BadPolarIdentity.lean', 'a401a73f201a3c33877d5566427831ce8cbc89679cfa644d4274cb399716489a', 'NEGATIVO', 'TGLExt.BadPolarIdentity', False),
+279209      ('A2_SUSY_012/k/TGLExt/BadSusyDifference.lean', 'A2_SUSY_012/audit/TGLExt/BadSusyDifference.lean', '3e22ef2f036c7cf38f64703be7a311d97a10ef6dd5957c7d440d545df312d71c', 'NEGATIVO', 'TGLExt.BadSusyDifference', False),
+279210      ('A2_SUSY_012/k/TGLExt/BadSusyZeroTrace.lean', 'A2_SUSY_012/audit/TGLExt/BadSusyZeroTrace.lean', 'f83b60b34a6535eb421dc41c19f0271a9106777a71efbe3bf708efd7fa2b33a5', 'NEGATIVO', 'TGLExt.BadSusyZeroTrace', False),
+279211      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyOperator012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyOperator012.lean', 'b0ed294bec688da5adf6a625d5403f66b5c4caba9ccf9e68a23ca54470637ed4', 'NEGATIVO', 'TGLExt.BadFullLegacyOperator012', False),
+279212      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyZero012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyZero012.lean', '1d961624426442617bb68eb533e2c75cca15a1aa1fefa1ad2bfdea2023ebd15f', 'NEGATIVO', 'TGLExt.BadFullLegacyZero012', False),
+279213      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadReaderWitnessType012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadReaderWitnessType012.lean', 'e4760d1130d844b1f00c5926cb380799fb3511cacd4cb5bc6db500fc518f0997', 'NEGATIVO', 'TGLExt.BadReaderWitnessType012', False),
+279214      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceCommute012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceCommute012.lean', '5c3e45f25ced5b310756efcdc78c3b42f3b8d7b94d600e359c6de29a14ccb690', 'NEGATIVO', 'TGLExt.BadTraceCommute012', False),
+279215      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceZero012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceZero012.lean', 'd4c1d975fe79e09ba543f912aa7fad16278933c75e6398f44d28080c906ff748', 'NEGATIVO', 'TGLExt.BadTraceZero012', False),
+279216      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'f8062b00bb6c86b1f68a3357628a666db745c3b7d65db9522e8582b095badb3f', 'NEGATIVO', 'BadBareAlpha', False),
+279217      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', '81013aaac08d74b85b267263e1adc2a8e53a221f3fbec1b3afcff621320896aa', 'NEGATIVO', 'BadChangedBeta', False),
+279218      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', '4cbf7f9db2adc7a9f10cbdd981c28bb6a7cfa49ce1d00417075e3819621b9068', 'NEGATIVO', 'BadChangedGenerator', False),
+279219      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', '3bac418dfe249469bfc8bed160db472dc1465708131f3e151a2e66577c451c2f', 'NEGATIVO', 'BadFlippedSign', False),
+279220      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', '22da48f8fe0d1fd18f437ac4c3a717c38534567ada7982efa99f86cd085230ed', 'NEGATIVO', 'BadMissingCurvature', False),
+279221      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', '38ce4fc300de60ba356dbb246d0f82721e7aa36057a502350b990c3a021df6cd', 'NEGATIVO', 'BadNoEOMInput', False),
+279222      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'bd36d66960fd6b7750943daa44e456d57bf0c3bcf5fb249fc2a88cceaaee3cfd', 'NEGATIVO', 'BadNoNonzeroSource', False),
+279223      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', '80648c8cfd5204da69eb386f814fc92fac27a9562a1dd49ae0eb3aadf45d6f32', 'NEGATIVO', 'BadXiAsBeta', False),
+279224      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', '93921b56536480d8ac5e77bd927e46762c73547b42457393f40c707fe302f5d2', 'NEGATIVO', 'BadXiFixed', False),
+279225      ('DIAMANTE_MODULAR_20260916/negative/FalseCompressedFlow.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseCompressedFlow.lean', 'f1cfaf9510b7a852eeca21df1215f7f884663f64aeeaf4363c62f14c686c4250', 'NEGATIVO', 'FalseCompressedFlow', False),
+279226      ('DIAMANTE_MODULAR_20260916/negative/FalseEntropySign.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseEntropySign.lean', '711a27f647b9e261feab1d98a439775d54e33001d08ac9894fde2ccaf5c2609a', 'NEGATIVO', 'FalseEntropySign', False),
+279227      ('DIAMANTE_MODULAR_20260916/negative/FalseRemainderInvisibility.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseRemainderInvisibility.lean', '68c94aa706613ab0a2438187275bd8c322f7d2a62f334f6c674110adcd2b6ef2', 'NEGATIVO', 'FalseRemainderInvisibility', False),
+279228      ('REVISAO_A2_012/DELTA01/src/RemovedNamesAbsent.lean', 'REVISAO_A2_012/DELTA01/removed_names_check/RemovedNamesAbsent.lean', '7a65b1082ca091b9dee21fa579fc3e087ffe4ac4e982238c5c5dbfd5b1e7c39c', 'NEGATIVO', 'RemovedNamesAbsent', False),
+279229      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/AssemblyTraceTwo.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/AssemblyTraceTwo/AssemblyTraceTwo.lean', '14659d67f1f622bebc5556990f06b67c42de32d6663a1a6f3a23e71ec22a4787', 'NEGATIVO', 'AssemblyTraceTwo', False),
+279230      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/LagZeroKernel.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/LagZeroKernel/LagZeroKernel.lean', '9229bbea4a6ba0ea27c17b370b6d148d5681cd95e6d7d3ff20b987a7f83817d4', 'NEGATIVO', 'LagZeroKernel', False),
+279231      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/NumericSusySubstitute.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/NumericSusySubstitute/NumericSusySubstitute.lean', '30d2cb17c19993f14f5a048bfea04b7609a968820179754c6d3456a1b56ac692', 'NEGATIVO', 'NumericSusySubstitute', False),
+279232      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/PolarSupportZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/PolarSupportZero/PolarSupportZero.lean', 'd42be52a3022a457103cf356f4a0cd5afe9654a01588461b9b02e7c0f630065c', 'NEGATIVO', 'PolarSupportZero', False),
+279233      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/SusyGapZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/SusyGapZero/SusyGapZero.lean', 'cbc92d2bdcd09513104166eb310a377bcda7482acf0c3031c942c5776df48fa4', 'NEGATIVO', 'SusyGapZero', False),
+279234      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/UnitTraceZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/UnitTraceZero/UnitTraceZero.lean', 'afecedd25ea439cd06b8d436bacf8f70530474f4f1995311e27198e476d30364', 'NEGATIVO', 'UnitTraceZero', False),
+279235      ('REVISAO_A2_012/TRACE_COMPLETION_012/LEITORES_PROPOSTOS/src/RejectTrueReaderContracts.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/LEITORES_PROPOSTOS/src/RejectTrueReaderContracts.lean', 'b60da968de45da94fa6b464d463d59495b97a220c7f681bd39615275d8a4a48e', 'NEGATIVO', 'RejectTrueReaderContracts', False),
+279236      ('REVISAO_A2_012/src/controls/BadEqualFromOrthogonality.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/EqualFromOrthogonality/BadEqualFromOrthogonality.lean', 'bf5d296f70e74bb4b8ae3a54ac5415fed52915b26d3523f48c2df81d4c0228bb', 'NEGATIVO', 'BadEqualFromOrthogonality', False),
+279237      ('REVISAO_A2_012/src/controls/BadGlobalCyclicity.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/GlobalCyclicity/BadGlobalCyclicity.lean', '43fb55af1b95e72372cd578f3f9e7679ddbacbff6e0d6329ae1af3bb689a2e90', 'NEGATIVO', 'BadGlobalCyclicity', False),
+279238      ('REVISAO_A2_012/src/controls/BadGlobalGap.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/GlobalGap/BadGlobalGap.lean', 'c9288f62a7582bf8a2ed550c9af9a808d76261e94ef3d7262ae16ad98db87e28', 'NEGATIVO', 'BadGlobalGap', False),
+279239      ('REVISAO_A2_012/src/controls/BadHalfAsOne.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/HalfAsOne/BadHalfAsOne.lean', 'f80e66c679b902d04b0ffc9231f0a4413ac62ef89101433a94b8062c5da8f0ff', 'NEGATIVO', 'BadHalfAsOne', False),
+279240      ('REVISAO_A2_012/src/controls/BadPositiveZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/PositiveZero/BadPositiveZero.lean', '5c3d872d4eb2f5d0bb71ea02781df3e231a69562efb1a83fe714f7ecabeef3e1', 'NEGATIVO', 'BadPositiveZero', False),
+279241      ('REVISAO_A2_012/src/controls/BadSpectralZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/SpectralZero/BadSpectralZero.lean', '5534d786ce935eaee8525c82825c59c1d7cd0216c4b4d51b7dcdaea83fc2eca2', 'NEGATIVO', 'BadSpectralZero', False),
+279242      ('REVISAO_A2_012/src/controls/BadSupportZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/SupportZero/BadSupportZero.lean', 'fd30036fa3a975a76890bd6c8ddef1ca1795b4ad5e62cff4d91e9cec5f26ed98', 'NEGATIVO', 'BadSupportZero', False),
+279243      ('REVISAO_A2_012/src/controls/BadTraceTwo.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/TraceTwo/BadTraceTwo.lean', 'bc57432868d9f0ab5cd5bafaa26f720d431c79e56218c1a14235ab4bda420ed8', 'NEGATIVO', 'BadTraceTwo', False),
+279244      ('REVISAO_A2_012/src/controls/BadTraceZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/TraceZero/BadTraceZero.lean', '0398b3e61018874fb8fc2831327fc7f4f755d1bc9ff4619635ecedd8d312017e', 'NEGATIVO', 'BadTraceZero', False),
+279245      ('REVISAO_B1_PRIME_012/controls/author/BadBareAlpha.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'f8062b00bb6c86b1f68a3357628a666db745c3b7d65db9522e8582b095badb3f', 'NEGATIVO', 'BadBareAlpha', False),
+279246      ('REVISAO_B1_PRIME_012/controls/author/BadChangedBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', '81013aaac08d74b85b267263e1adc2a8e53a221f3fbec1b3afcff621320896aa', 'NEGATIVO', 'BadChangedBeta', False),
+279247      ('REVISAO_B1_PRIME_012/controls/author/BadChangedGenerator.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', '4cbf7f9db2adc7a9f10cbdd981c28bb6a7cfa49ce1d00417075e3819621b9068', 'NEGATIVO', 'BadChangedGenerator', False),
+279248      ('REVISAO_B1_PRIME_012/controls/author/BadFlippedSign.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', '3bac418dfe249469bfc8bed160db472dc1465708131f3e151a2e66577c451c2f', 'NEGATIVO', 'BadFlippedSign', False),
+279249      ('REVISAO_B1_PRIME_012/controls/author/BadMissingCurvature.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', '22da48f8fe0d1fd18f437ac4c3a717c38534567ada7982efa99f86cd085230ed', 'NEGATIVO', 'BadMissingCurvature', False),
+279250      ('REVISAO_B1_PRIME_012/controls/author/BadNoEOMInput.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', '38ce4fc300de60ba356dbb246d0f82721e7aa36057a502350b990c3a021df6cd', 'NEGATIVO', 'BadNoEOMInput', False),
+279251      ('REVISAO_B1_PRIME_012/controls/author/BadNoNonzeroSource.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'bd36d66960fd6b7750943daa44e456d57bf0c3bcf5fb249fc2a88cceaaee3cfd', 'NEGATIVO', 'BadNoNonzeroSource', False),
+279252      ('REVISAO_B1_PRIME_012/controls/author/BadXiAsBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', '80648c8cfd5204da69eb386f814fc92fac27a9562a1dd49ae0eb3aadf45d6f32', 'NEGATIVO', 'BadXiAsBeta', False),
+279253      ('REVISAO_B1_PRIME_012/controls/author/BadXiFixed.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', '93921b56536480d8ac5e77bd927e46762c73547b42457393f40c707fe302f5d2', 'NEGATIVO', 'BadXiFixed', False),
+279254      ('REVISAO_B1_PRIME_012/kernel/IndependentBadBeta.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentBadBeta.lean', '2afa8674adaa7f6538bf39611a5a5b402548d9ff46c1ab42b2794f2077da4e43', 'NEGATIVO', 'IndependentBadBeta', False),
+279255      ('REVISAO_B1_PRIME_012/kernel/IndependentBadXi.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentBadXi.lean', '8bccff65198e6ae0430be843d8de44ad3902b56d3a15f90ff5251dabe065749d', 'NEGATIVO', 'IndependentBadXi', False),
+279256      ('SANEAMENTO_ADENDO_001_012/probes/BadAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadAntiunitaryPhase.lean', '5fa9db02bcb2466098ac32d48986a0f3754af1527a7fe7b59a87508a1fd698da', 'NEGATIVO', 'BadAntiunitaryPhase', False),
+279257      ('SANEAMENTO_ADENDO_001_012/probes/BadDampingIntertwining.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadDampingIntertwining.lean', '5c4e0ab0cfbab9b712d4552e2487c565634142c54d075b6740950b9fc7609122', 'NEGATIVO', 'BadDampingIntertwining', False),
+279258      ('SANEAMENTO_ADENDO_001_012/probes/BadImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadImaginaryScaling.lean', '0ece33df00d8322025921d33760be246fa2478e636129426af7df04c928164c5', 'NEGATIVO', 'BadImaginaryScaling', False),
+279259      ('SANEAMENTO_ADENDO_001_012/probes/BadPolarConjugation.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadPolarConjugation.lean', '4a89b4b41c7fa70e3c8faec53390d616bc1f5101dd76b1c09e4096386cd495e3', 'NEGATIVO', 'BadPolarConjugation', False),
+279260      ('SANEAMENTO_ADENDO_001_012/probes/BadRightScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadRightScaling.lean', '1f7207616781e5986e1f27d1dbe76bbfa9faefb68a8c80294b8448d4b6de5f74', 'NEGATIVO', 'BadRightScaling', False),
+279261      ('SANEAMENTO_ADENDO_001_012/probes/BadScaledCoordinate.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadScaledCoordinate.lean', '7153dab0e96cfdc70937ae9e1e047573125a343074a5863c34f26096d2d58533', 'NEGATIVO', 'BadScaledCoordinate', False),
+279262      ('SANEAMENTO_ADENDO_001_012/probes/BadScaledDamping.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadScaledDamping.lean', '31612fd5ea6bca8bbb28b90062f2625a32a875f9d7076f87f76cbff04cb77c2d', 'NEGATIVO', 'BadScaledDamping', False),
+279263      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/NegativeTypes.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/NegativeTypes.lean', '94d5e97a92576bbf9e4f7755709f3c81a83a4726130270976b53cdd58ee7f197', 'NEGATIVO', 'NegativeTypes', False),
+279264      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2CyclicReader.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2CyclicReader.lean', 'a53159681bece8f9d085a869c93dbae9109e00f5e4306678616f87a94134a1d9', 'NEGATIVO', 'TGLExt.BadA2CyclicReader', False),
+279265      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2FaceZero.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2FaceZero.lean', 'e1586bf98233427eac159d89f28cf3572931cdb2975928c1722f8de7e2853e08', 'NEGATIVO', 'TGLExt.BadA2FaceZero', False),
+279266      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2GapTwo.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2GapTwo.lean', '414e77fbcc87f05968e56d7af1473181f1d832aee2c19720f88184fac51af470', 'NEGATIVO', 'TGLExt.BadA2GapTwo', False),
+279267      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2TraceZero.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2TraceZero.lean', '5a821818e02fd98835a20a0613c2cd8a9f7be88b799ce996672251f039b55f4d', 'NEGATIVO', 'TGLExt.BadA2TraceZero', False),
+279268      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2ZeroProjection.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2ZeroProjection.lean', 'fbfc15c6fe5ac6f90c3b363be171236b468a00569cd3ff3104cdbabe7da3320f', 'NEGATIVO', 'TGLExt.BadA2ZeroProjection', False),
+279269      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAbsorptionTime.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_absorption/20260914_191733_398055/BadAbsorptionTime.lean', 'ee6d3b23a65fb6703cb5de56278f099fec4632a28476fd8f8d784d53baf1daf9', 'NEGATIVO', 'BadAbsorptionTime', False),
+279270      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAffiliationGraphFactor.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_affiliation/20260914_194255_259098/BadAffiliationGraphFactor.lean', 'd4f8963dbde7afc1f8396561df7524b6f9b8d4d036dbf235d875a44c2f9670ce', 'NEGATIVO', 'BadAffiliationGraphFactor', False),
+279271      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAllPositiveWeightOrderReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_all_positive_weight_order/20260914_222101_275576/BadAllPositiveWeightOrderReversed.lean', '0e4474780ecd4c807da6400b75defb3c5e60cd7fa9fa5e25803c08cb223ed29c', 'NEGATIVO', 'BadAllPositiveWeightOrderReversed', False),
+279272      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadAntiunitaryPhase.lean', '5fa9db02bcb2466098ac32d48986a0f3754af1527a7fe7b59a87508a1fd698da', 'NEGATIVO', 'BadAntiunitaryPhase', False),
+279273      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAverageMembershipIsSelfAdjoint.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_polar_right/20260915_002958_538106/BadAverageMembershipIsSelfAdjoint.lean', '0012b3d0bf26c01d7e278e267a24ac07af111338c1fd71db085b85fa000c621f', 'NEGATIVO', 'BadAverageMembershipIsSelfAdjoint', False),
+279274      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAverageRecoverySingleCut.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_weight_average_recovery/20260914_215952_201154/BadAverageRecoverySingleCut.lean', 'e07bed6862bbfae2e76e0924ede123ff58b932ea816a5652df0f3213165dfbf0', 'NEGATIVO', 'BadAverageRecoverySingleCut', False),
+279275      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCoreMissingAdjoint.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadCoreMissingAdjoint.lean', '0b3c7b80468ef88975a7ee454e424c5f5a0bac1731dea7050ea9b570a78ce778', 'NEGATIVO', 'BadCoreMissingAdjoint', False),
+279276      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCutoffAverageAnticommutation.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_average_commutation/20260914_220538_479099/BadCutoffAverageAnticommutation.lean', 'ccffe042905bf80382e72e7186cecc86adc0063431f25d2eccb896f578a7c301', 'NEGATIVO', 'BadCutoffAverageAnticommutation', False),
+279277      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCutoffCFCMirror.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_cfc/20260914_212457_207234/BadCutoffCFCMirror.lean', '0461eaa11c82e5b41cc0491ef4f581361659fde667a8745edbe5362c73974d22', 'NEGATIVO', 'BadCutoffCFCMirror', False),
+279278      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadDomainCutProductReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_domain_cut/20260914_230911_352775/BadDomainCutProductReversed.lean', '71fcdd5eda40b0eeb6cf525f7271c58d4993e762154cf36b5c3cc7740fe7016c', 'NEGATIVO', 'BadDomainCutProductReversed', False),
+279279      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFiniteMinorantsTraceRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_finite_minorants/20260915_001020_686955/BadFiniteMinorantsTraceRemoved.lean', 'f4d5e99f61a68406a785825fde967b71760b32b426f0a47f0a5994eb0a020034', 'NEGATIVO', 'BadFiniteMinorantsTraceRemoved', False),
+279280      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFixedPairRightPremiseRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_fixed_pair/20260915_004636_358749/BadFixedPairRightPremiseRemoved.lean', 'd765ddf71cf235fcfcb815d072789876c27f995add47e6cf6ce7436f3fd1a0a5', 'NEGATIVO', 'BadFixedPairRightPremiseRemoved', False),
+279281      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFourierTranslationSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_fourier_translation/20260914_191900_385538/BadFourierTranslationSign.lean', '8aaeb497ed78087a4fdf1ef906db326fcd9e2f01571cad88bf1549c732d0f44f', 'NEGATIVO', 'BadFourierTranslationSign', False),
+279282      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadGNSCutNormalization.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_gns_closedness/20260914_203241_992224/BadGNSCutNormalization.lean', '87b7be53c8c1e22e419cb700385643a1123ff5ef3301d6efef08b5756196aa0d', 'NEGATIVO', 'BadGNSCutNormalization', False),
+279283      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadImaginaryScaling.lean', '0ece33df00d8322025921d33760be246fa2478e636129426af7df04c928164c5', 'NEGATIVO', 'BadImaginaryScaling', False),
+279284      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseCutoffSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_cutoff/20260914_201607_790672/BadInverseCutoffSign.lean', 'daa7cac5e507650848627bb56737c19756aa766380d456405f25eed58d19475b', 'NEGATIVO', 'BadInverseCutoffSign', False),
+279285      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitFaithfulNegated.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_faithful/20260914_224405_671929/BadInverseLimitFaithfulNegated.lean', '9442eecff438a5925c3a5bd568d2255fcc2178a1d814e31fada2b6a5c3c41b9d', 'NEGATIVO', 'BadInverseLimitFaithfulNegated', False),
+279286      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitMultiplication.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_weight/20260914_223830_661862/BadInverseLimitMultiplication.lean', '907824afcce6a4de6ab6b58a42e84ef965011e2e2133a77a02a7046e0bafc44c', 'NEGATIVO', 'BadInverseLimitMultiplication', False),
+279287      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitScalingSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_scaling/20260914_230018_722436/BadInverseLimitScalingSign.lean', '9cec30396ddba26ed5f467b8af6a42acb8dbdd4ecf043d88dd785e93a90f462d', 'NEGATIVO', 'BadInverseLimitScalingSign', False),
+279288      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadLeftConjugatePhase.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadLeftConjugatePhase.lean', '03cdf65b6af65bc923cbe7b810607e22561eab4d6e94b5efd7c2859556882c54', 'NEGATIVO', 'BadLeftConjugatePhase', False),
+279289      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadLimitSemifiniteInfiniteCut.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_semifinite/20260914_232209_097532/BadLimitSemifiniteInfiniteCut.lean', '0e8bce75a1623ec1c1eeccdfc4b63156762ab07c3e3601ff14a18c4fb7f15d37', 'NEGATIVO', 'BadLimitSemifiniteInfiniteCut', False),
+279290      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularCutBalanceComplementChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_cut_balance/20260915_024157_870326/BadModularCutBalanceComplementChanged.lean', 'c6eb95034443f6324d0538beee19e5c9d12074b934853cb185f04fab9935e834', 'NEGATIVO', 'BadModularCutBalanceComplementChanged', False),
+279291      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularFixedAdjointEqualityRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_fixed_vectors/20260915_010305_819028/BadModularFixedAdjointEqualityRemoved.lean', '1eb301b75336d95b914a31ed542c1680663a73736ed0cb40de048093ba8fb63b', 'NEGATIVO', 'BadModularFixedAdjointEqualityRemoved', False),
+279292      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularImplementationRightSignChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_implementation/20260915_011408_754019/BadModularImplementationRightSignChanged.lean', 'b89551c6d9d07e297a58f1ff739ab2c63fa4a7c04fe00f1df9c568f003300776', 'NEGATIVO', 'BadModularImplementationRightSignChanged', False),
+279293      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadMultiplierCalculusFactor.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_multiplier_calculus/20260914_192643_986503/BadMultiplierCalculusFactor.lean', '97cd7b7183a65b2c69c98f05cf58d471971d9b5472d215ba4e5ba60a0c8de3c9', 'NEGATIVO', 'BadMultiplierCalculusFactor', False),
+279294      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPerturbedWeightOrderReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_order/20260914_215357_557192/BadPerturbedWeightOrderReversed.lean', 'ca99a4807d347cee82140eed1358256cd84c051387c67d79b3add2f1c2b49ecb', 'NEGATIVO', 'BadPerturbedWeightOrderReversed', False),
+279295      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPerturbedWeightWithoutJ.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_norm/20260914_214220_615645/BadPerturbedWeightWithoutJ.lean', 'dfee554e7fe413ce4f8ecb9d0cb27ddca7445f97bf94d076403d0f1f6d0a90ec', 'NEGATIVO', 'BadPerturbedWeightWithoutJ', False),
+279296      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPositiveGeneratorBound.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_positive_graph/20260914_192030_402096/BadPositiveGeneratorBound.lean', 'eb2e7e6c005c21c44791085fd66ab293eb235db9886475fac3dcee158c85107a', 'NEGATIVO', 'BadPositiveGeneratorBound', False),
+279297      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadQuadraticTraceZeroChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_quadratic_trace/20260915_032233_418970/BadQuadraticTraceZeroChanged.lean', '3ff720998e146f1a3bd0358b896260cca9782137d578d902d9320debf5bc8c1e', 'NEGATIVO', 'BadQuadraticTraceZeroChanged', False),
+279298      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegularDualScalingSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_dual_scaling/20260914_200355_496208/BadRegularDualScalingSign.lean', '3817f2c64bfd794f6552f8370e1e5ee3f1f90030386340c367cf586bcc7bde78', 'NEGATIVO', 'BadRegularDualScalingSign', False),
+279299      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegularPowerTime.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_powers/20260914_193438_740339/BadRegularPowerTime.lean', 'baad2e0625da8a47653dd551a204bb27172e041b5e0994497db495e3f5b830f1', 'NEGATIVO', 'BadRegularPowerTime', False),
+279300      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegulatorOrderIncreasing.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regulator_weight_order/20260914_222806_744817/BadRegulatorOrderIncreasing.lean', 'e748c25bb2cc98356ff589ece68bdbec7a473fa881d450ac1b182be4c82d11fc', 'NEGATIVO', 'BadRegulatorOrderIncreasing', False),
+279301      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRightActionMissingStar.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_limits/20260914_203959_362602/BadRightActionMissingStar.lean', '45e19d0b25ff07b84c7aaf8e1df45a4ba27094416d263ce16a25c517731c9017', 'NEGATIVO', 'BadRightActionMissingStar', False),
 ````

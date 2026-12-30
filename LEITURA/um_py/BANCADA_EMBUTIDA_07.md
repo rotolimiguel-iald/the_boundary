@@ -1,7 +1,7 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# A bancada embutida no `um.py` (v420) · the embedded bench
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# A bancada embutida no `um.py` (v421) · the embedded bench
 
-O um.py carrega, comprimido, o corpus da bancada (v360: zlib+base64, arquivo a arquivo) e o pacote da bancada (v361: um xz em base64, com índice). Ao rodar, ele os materializa em `bancada_corpus/`. Aqui, cada arquivo com origem, caminho, classe, bytes e sha256 (conferidos com o registro e o índice do próprio um.py). Todos, decodificados, num zip: https://teoriadagravitacaoluminodinamica.com/um-py/bancada_embutida_v420.zip (40.761.212 bytes, sha256 `d108841d02a0570faf0826add987ef0fc0a2cbb4ab153b79e0eccc024a77ecfe`).
+O um.py carrega, comprimido, o corpus da bancada (v360: zlib+base64, arquivo a arquivo) e o pacote da bancada (v361: um xz em base64, com índice). Ao rodar, ele os materializa em `bancada_corpus/`. Aqui, cada arquivo com origem, caminho, classe, bytes e sha256 (conferidos com o registro e o índice do próprio um.py). Todos, decodificados, num zip: https://teoriadagravitacaoluminodinamica.com/um-py/bancada_embutida_v421.zip (40.761.212 bytes, sha256 `d108841d02a0570faf0826add987ef0fc0a2cbb4ab153b79e0eccc024a77ecfe`).
 
 *bancada embutida — 7 de 25 · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_06.md · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/BANCADA_EMBUTIDA_08.md · índice: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md*
 

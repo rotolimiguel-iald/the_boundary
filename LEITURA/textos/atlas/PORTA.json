@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/atlas",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-30T13:11:42Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,7 +27,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_01.md",
-      "sha256_16": "e596f8e38065628a",
+      "sha256_16": "63a8a48f8077749d",
       "bytes": 81004
     },
     {
@@ -37,7 +37,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_02.md",
-      "sha256_16": "4f0f07d5037d80c2",
+      "sha256_16": "2929ada08a26ed9e",
       "bytes": 81101
     },
     {
@@ -47,7 +47,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_03.md",
-      "sha256_16": "017a840f8f3c9161",
+      "sha256_16": "aafc1c73967a5285",
       "bytes": 80907
     },
     {
@@ -57,7 +57,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_04.md",
-      "sha256_16": "adca63ca688e09bd",
+      "sha256_16": "6b0b522b852b593e",
       "bytes": 80738
     },
     {
@@ -67,7 +67,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_05.md",
-      "sha256_16": "23e12b70abcbbaa7",
+      "sha256_16": "d324fb9e5e3a699a",
       "bytes": 81136
     },
     {
@@ -77,7 +77,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 06; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_06.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_06.md",
-      "sha256_16": "5bc492835cf09bb6",
+      "sha256_16": "1033be09e39669cb",
       "bytes": 79308
     },
     {
@@ -87,7 +87,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 07; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_07.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_07.md",
-      "sha256_16": "cb2c592d4e5ea087",
+      "sha256_16": "ac5b0f0a16851f6b",
       "bytes": 80346
     },
     {
@@ -97,7 +97,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 08; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_08.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_08.md",
-      "sha256_16": "f1fd9d3956a47560",
+      "sha256_16": "999f54bd4e6297ab",
       "bytes": 80414
     },
     {
@@ -107,7 +107,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 09; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_09.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_09.md",
-      "sha256_16": "d08299fcd1eaf9b1",
+      "sha256_16": "ffecc7ec0ecfd6cc",
       "bytes": 81120
     },
     {
@@ -117,7 +117,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 10; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_10.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_10.md",
-      "sha256_16": "626789f399c769d4",
+      "sha256_16": "f3a80385915b7456",
       "bytes": 81075
     },
     {
@@ -127,7 +127,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 11; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_11.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_11.md",
-      "sha256_16": "9d3e8d065380a3f1",
+      "sha256_16": "52d4c55b0a515884",
       "bytes": 81133
     },
     {
@@ -137,7 +137,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 12; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_12.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_12.md",
-      "sha256_16": "ef12dab5a391877c",
+      "sha256_16": "08edf6ea7bbe04b7",
       "bytes": 80239
     },
     {
@@ -147,7 +147,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 13; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_13.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_13.md",
-      "sha256_16": "473e15df22bd108a",
+      "sha256_16": "b9978402a3e44657",
       "bytes": 79130
     },
     {
@@ -157,7 +157,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 14; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_14.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_14.md",
-      "sha256_16": "58d2ff55d7dcf7c9",
+      "sha256_16": "471b503c0f775030",
       "bytes": 81002
     },
     {
@@ -167,7 +167,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 15; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_15.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_15.md",
-      "sha256_16": "0317cb5008af4dc8",
+      "sha256_16": "1a99c640f23564e7",
       "bytes": 81112
     },
     {
@@ -177,7 +177,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 16; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_16.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_16.md",
-      "sha256_16": "f1d7bf4290e47e0a",
+      "sha256_16": "3924f400a9bda71f",
       "bytes": 81084
     },
     {
@@ -187,7 +187,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 17; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_17.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_17.md",
-      "sha256_16": "9bb2db9a46afa50c",
+      "sha256_16": "a1eb09906f7c2573",
       "bytes": 81012
     },
     {
@@ -197,7 +197,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 18; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_18.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_18.md",
-      "sha256_16": "9538497ea7b626c9",
+      "sha256_16": "6c8880c853a47803",
       "bytes": 81086
     },
     {
@@ -207,7 +207,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 19; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_19.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_19.md",
-      "sha256_16": "20a2c569d4846c9c",
+      "sha256_16": "ad5b2f9418cc668c",
       "bytes": 81147
     },
     {
@@ -217,7 +217,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 20; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_20.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_20.md",
-      "sha256_16": "6864162d7ede3958",
+      "sha256_16": "8df0c18c717247ae",
       "bytes": 81171
     },
     {
@@ -227,7 +227,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 21; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_21.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_21.md",
-      "sha256_16": "9ba8c16e984d53a5",
+      "sha256_16": "0dc1ec959e51c547",
       "bytes": 80851
     },
     {
@@ -237,7 +237,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 22; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_22.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_22.md",
-      "sha256_16": "9901c325e820c79c",
+      "sha256_16": "4490fbb3ae3e8974",
       "bytes": 81141
     },
     {
@@ -247,7 +247,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 23; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_23.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_23.md",
-      "sha256_16": "3ebd8ed52899deb3",
+      "sha256_16": "6594d4d13ff43117",
       "bytes": 81139
     },
     {
@@ -257,7 +257,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 24; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_24.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_24.md",
-      "sha256_16": "2447163ac28336e9",
+      "sha256_16": "1ea43c444f39d22e",
       "bytes": 81174
     },
     {
@@ -267,7 +267,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 25; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_25.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_25.md",
-      "sha256_16": "9e4defcae270ce6d",
+      "sha256_16": "6b80defbe16febad",
       "bytes": 80934
     },
     {
@@ -277,7 +277,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 26; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_26.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_26.md",
-      "sha256_16": "8f2cebfc7703e04f",
+      "sha256_16": "bb8eedb2835ee6bd",
       "bytes": 81132
     },
     {
@@ -287,7 +287,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 27; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_27.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_27.md",
-      "sha256_16": "13150a26f7053069",
+      "sha256_16": "1e83bc3ce6a5e579",
       "bytes": 81172
     },
     {
@@ -297,7 +297,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 28; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_28.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_28.md",
-      "sha256_16": "91a41810050a23c4",
+      "sha256_16": "f5cd7855a14ccf83",
       "bytes": 81122
     },
     {
@@ -307,7 +307,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 29; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_29.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_29.md",
-      "sha256_16": "804b4831568728c7",
+      "sha256_16": "34df476146e3802e",
       "bytes": 81093
     },
     {
@@ -317,7 +317,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 30; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_30.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_30.md",
-      "sha256_16": "3cba97464982ee42",
+      "sha256_16": "2d936ea9038551ba",
       "bytes": 81010
     },
     {
@@ -327,7 +327,7 @@
       "descricao": "Texto grande em partes para leitores que truncam (atlas), parte 31; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/atlas/parte_31.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/atlas/parte_31.md",
-      "sha256_16": "651340a8d30600fb",
+      "sha256_16": "dcf7cfb6bac9df8b",
       "bytes": 55028
     }
   ],

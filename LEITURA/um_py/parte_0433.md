@@ -1,799 +1,760 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 433 de 484 · reading edition, part 433 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 433 de 542 · reading edition, part 433 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 394.890 a 395.676 do um.py; bytes [70603632, 70678021) da fonte (o original exato desta faixa: `curl -L -r 70603632-70678020 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V402_FONTES` (l. 395.119), `_V402_VERBATINS2` (l. 395.144), `_V402_SPECS` (l. 395.186)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 407.795 a 408.542 do um.py; bytes [74927971, 75002592) da fonte (o original exato desta faixa: `curl -L -r 74927971-75002591 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V411_H0DN_RECUSA` (l. 408.019), `h0dn_bg1_v411` (l. 408.022), `_V411_H0DN_CONTRACT` (l. 408.060), `_V411_H0DN_TEXT` (l. 408.417)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0432.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0434.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0433.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-394890                         'DualScalingData; Bisognano-Wichmann (1975/76) identifica o gerador do boost da cunha com o fluxo modular (a costura esta '
-394891                         'escrita no modulo BisognanoWichmann embutido); a relatividade restrita; [DERIVED] a realizacao explicita da lei de escala '
-394892                         'como acao do boost sobre p+ (a instancia momentumScaling E a estrutura real do kernel, nao uma copia local) e o levantamento '
-394893                         "NAO canonico lift D mu^2 a; [OPEN] H_BW (a rapidez e' o tempo modular de BW, 2 pi), H_cal (este p+ e' a energia de UM corpo; "
-394894                         'a escolha de mu^2), H3 (Clausius em toda direcao nula), a assinatura (a positividade completa da a metrica induzida (4,0), '
-394895                         'nao (1,3)) e rank c = 4 (H2); [INPUT] a ORDEM 025 ao Codex (sha16 3fd2b5a801071343) e o exame independente da gerencia c1 '
-394896                         '(INTEGRAR_COM_ERRATA_AO_LADO); as erratas E1 a E4 estao ditas ao lado, em nome proprio da gerencia c1',
-394897             'escopo': "[DERIVED] sobre os dados da escala dual (a lei de Takesaki e' campo da estrutura): (1) a escala e' realizada como o boost "
-394898                       "longitudinal sobre (E, p): p+ escala por e^{-s}, p- por e^{+s}, e m^2 = p+ p- = E^2 - p^2 e' invariante; (2) a energia E e' a "
-394899                       "LEITURA do observador e muda com s (E = (e^{-s} p+ + e^{s} p-)/2); (3) a massa NAO e' selecionada pela lei de escala: dois "
-394900                       'mu^2 distintos com o mesmo p+ dao realizacoes distintas (lift_mass_not_selected), e um peso positivo que escala por e^{-s} '
-394901                       "nunca e' invariante (positive_weight_cannot_be_invariant_mass): H_tau na forma literal (tau e' a massa de Newton) e' REFUTADA "
-394902                       "no kernel, tau so' pode ser p+; (4) Inertial nesta instancia e' o VETOR ZERO (E2); (5) rest_energy_eq_mc2 e' algebra real com "
-394903                       "premissas explicitas e a composicao e' lift_rest_energy, do REPOUSO, c = 1, condicionada a mu^2 e a tau = m (E3); (6) existe "
-394904                       'realizacao positiva no nucleo canonico (traco finito positivo), para todo mu^2 >= 0 (core_positive_realization_exists)',
-394905             'limites': ["[REAL] a lei de escala de Takesaki e' DADO (campo de DualScalingData, [KNOWN]); a ponte REALIZA a lei como a acao de um "
-394906                         'boost 2 x 2 sobre (E, p) (o mesmo TGLExt.boost, relido em (E, p) com metrica E^2 - p^2 e rapidez -s) e nao acrescenta lei '
-394907                         "fisica; a identificacao da escala dual com o fluxo modular de Bisognano-Wichmann (rapidez = 2 pi t) e' H_BW, NOMEADA [OPEN]",
-394908                         '[REAL] este registro NAO prova a primeira lei de Newton nem identifica o p+ do traco canonico com a energia de um corpo '
-394909                         "(H_cal, [OPEN]); nenhuma dimensao, assinatura, Einstein-H3 ou identificacao empirica segue da ponte; E = mc^2 e' [KNOWN] "
-394910                         "(relatividade restrita), nao e' composta da escala (E3)",
-394911                         "E1 -- H_tau na forma literal («tau e' a massa de Newton e a metrica de Einstein», como a v401 a escreveu) e' REFUTADA no "
-394912                         "kernel: positive_weight_cannot_be_invariant_mass (um peso positivo que escala por e^{-s} nunca e' invariante na propria "
-394913                         'orbita) e lift_mass_not_selected (dois invariantes mu^2 distintos dao duas realizacoes equivariantes DISTINTAS com o MESMO '
-394914                         "p+). tau so' pode ser p+ (a energia da frente de luz) e a massa e' dado livre. H_tau decompoe-se em pendencias NOMEADAS "
-394915                         "[OPEN]: H_BW (a rapidez e' o tempo modular de Bisognano-Wichmann, 2 pi), H_cal (este p+ e' a energia de UM corpo; a escolha "
-394916                         'de mu^2), H3 (Clausius em toda direcao nula) e as dividas do adendo de 03-04/09 (a positividade completa da a metrica '
-394917                         'induzida (4,0), nao (1,3); rank c = 4, o H2 nao sai de graca)',
-394918                         "E2 -- «Inertial» nesta instancia (momentumScaling) e' o VETOR ZERO (fixo por todo boost: p+ = 0 e p- = 0), nao «movimento "
-394919                         "livre»: a leitura de que a inercia implica p+ = 0 nao e' fisica da primeira lei; a lacuna de que a rapidez nao e' "
-394920                         "automaticamente o tempo modular de BW e' H_BW, NOMEADA [OPEN]",
-394921                         "E3 -- nunca ler como E = mc^2 composta da escala: rest_energy_eq_mc2 e' algebra real com premissas explicitas (casca, "
-394922                         "repouso, E >= 0, m >= 0; c > 0 nao e' usado); a composicao e' lift_rest_energy (c = 1), do REPOUSO, condicionada a mu^2 e a "
-394923                         'tau = m',
-394924                         'E4 -- proveniencia: a entrega do Codex compilou contra o kernel do Nos v400 e contra a copia superada da pedra '
-394925                         "FalsidadeDaInercia (8a3a1c0baa8b7faf, so' docstrings diferem); o revisor recompilou no kernel v401 com a pedra instalada "
-394926                         '(9f6efcb2a0987e18): rc 0, 40 #print axioms no trio, .olean identico',
-394927                         "o modulo do Codex declara set_option maxHeartbeats 2000000 (dito, condicao C3 do exame); entrou SO' o arquivo .lean "
-394928                         "(condicao C1): nenhum outro arquivo da entrega e' copiado",
-394929                         "o calculo e' numerico em dupla precisao e CONFERE os teoremas no modelo longitudinal, nao os prova: quem prova e' o kernel; "
-394930                         "validade no kernel nao e' creditacao; o gate nao se move; nao e' teste: nao acrescenta rito, dado nem desfecho"],
-394931             'diz': ['a pedra PonteDaEscalaDual esta no kernel do rito, no trio, com bandeiras e proveniencia no modulo da pedra; os teoremas do '
-394932                     'contrato sao lidos deste kernel',
-394933                     'o calculo, com beta = alfa CODATA 2018 x sqrt(e) (um dado, dois nomes), concorda com os teoremas no modelo longitudinal: m^2 = '
-394934                     "p+ p- e' invariante sob p+- -> e^{-+s} p+-, a energia muda com o observador, a massa NAO e' selecionada pela lei (dois mu^2 com "
-394935                     "o mesmo p+), um peso positivo nao e' invariante, e o repouso e' condicao sobre tau e mu^2",
-394936                     'as erratas E1 a E4 da integracao estao ditas ao lado, em nome proprio da gerencia c1; H_BW, H_cal, H3, a assinatura e rank c = 4 '
-394937                     'seguem NOMEADAS [OPEN]'],
-394938             'nao_diz': ["que tau seja a massa de Newton (H_tau na forma literal e' REFUTADA no kernel)",
-394939                         'que a escala dual seja o fluxo modular de Bisognano-Wichmann (H_BW, [OPEN])',
-394940                         'que o p+ do traco canonico seja a energia de um corpo (H_cal, [OPEN])',
-394941                         'que E = mc^2 seja composta da escala (E3)',
-394942                         'que a pedra prove Newton, a assinatura (1,3) ou rank c = 4',
-394943                         'que isto seja um teste: nao ha desfecho experimental',
-394944                         'que a gravidade quantica esteja creditada na natureza'],
-394945             'extras': {'named_pending': [{'name': 'H_BW',
-394946                                           'status': 'OPEN',
-394947                                           'content': 'the rapidity is the Bisognano-Wichmann modular time (2 pi t): the dual action IS the modular '
-394948                                                      'group of the wedge'},
-394949                                          {'name': 'H_cal',
-394950                                           'status': 'OPEN',
-394951                                           'content': 'this p+ (the canonical core trace) is the energy of ONE body: units and the choice of mu^2'},
-394952                                          {'name': 'H3', 'status': 'OPEN', 'content': 'Clausius with conserved T in every null direction'},
-394953                                          {'name': 'signature',
-394954                                           'status': 'OPEN',
-394955                                           'content': 'complete positivity gives the induced metric (4,0), not (1,3) (adendo of 03-04/09, debt 1)'},
-394956                                          {'name': 'rank_c_4',
-394957                                           'status': 'OPEN',
-394958                                           'content': 'rank c = 4 is a condition (H2), not a consequence (adendo of 03-04/09, debt 2)'}],
-394959                        'literal_h_tau': {'status': 'REFUTED_IN_THE_KERNEL',
-394960                                          'by': ['positive_weight_cannot_be_invariant_mass', 'lift_mass_not_selected'],
-394961                                          'meaning': 'tau can only be p+ (the light-front energy); the invariant mass is free data'},
-394962                        'erratas_ao_lado': ["E1 -- H_tau na forma literal («tau e' a massa de Newton e a metrica de Einstein», como a v401 a escreveu) "
-394963                                            "e' REFUTADA no kernel: positive_weight_cannot_be_invariant_mass (um peso positivo que escala por e^{-s} "
-394964                                            "nunca e' invariante na propria orbita) e lift_mass_not_selected (dois invariantes mu^2 distintos dao duas "
-394965                                            "realizacoes equivariantes DISTINTAS com o MESMO p+). tau so' pode ser p+ (a energia da frente de luz) e a "
-394966                                            "massa e' dado livre. H_tau decompoe-se em pendencias NOMEADAS [OPEN]: H_BW (a rapidez e' o tempo modular "
-394967                                            "de Bisognano-Wichmann, 2 pi), H_cal (este p+ e' a energia de UM corpo; a escolha de mu^2), H3 (Clausius "
-394968                                            'em toda direcao nula) e as dividas do adendo de 03-04/09 (a positividade completa da a metrica induzida '
-394969                                            '(4,0), nao (1,3); rank c = 4, o H2 nao sai de graca)',
-394970                                            "E2 -- «Inertial» nesta instancia (momentumScaling) e' o VETOR ZERO (fixo por todo boost: p+ = 0 e p- = "
-394971                                            "0), nao «movimento livre»: a leitura de que a inercia implica p+ = 0 nao e' fisica da primeira lei; a "
-394972                                            "lacuna de que a rapidez nao e' automaticamente o tempo modular de BW e' H_BW, NOMEADA [OPEN]",
-394973                                            "E3 -- nunca ler como E = mc^2 composta da escala: rest_energy_eq_mc2 e' algebra real com premissas "
-394974                                            "explicitas (casca, repouso, E >= 0, m >= 0; c > 0 nao e' usado); a composicao e' lift_rest_energy (c = "
-394975                                            '1), do REPOUSO, condicionada a mu^2 e a tau = m',
-394976                                            'E4 -- proveniencia: a entrega do Codex compilou contra o kernel do Nos v400 e contra a copia superada da '
-394977                                            "pedra FalsidadeDaInercia (8a3a1c0baa8b7faf, so' docstrings diferem); o revisor recompilou no kernel v401 "
-394978                                            'com a pedra instalada (9f6efcb2a0987e18): rc 0, 40 #print axioms no trio, .olean identico'],
-394979                        'assinatura_das_erratas': 'gerencia c1, em nome proprio, 26/10/2026',
-394980                        'codex_order': {'ordem': '025',
-394981                                        'sha16': '3fd2b5a801071343',
-394982                                        'exame': 'INTEGRAR_COM_ERRATA_AO_LADO',
-394983                                        'condicoes': ['C1 only the .lean enters',
-394984                                                      'C2 CITACOES/applied stay out',
-394985                                                      'C3 module name provisional; maxHeartbeats 2000000 said']},
-394986                        'maxheartbeats_ponte': 2000000},
-394987             'veredito_ok': 'TGL_PONTE_DA_ESCALA_DUAL_V402__THE_DUAL_SCALING_LAW_REALIZED_AS_THE_LONGITUDINAL_BOOST_ON_E_P__MASS_SQUARED_IS_THE_INVARIANT_PPLUS_PMINUS__ENERGY_IS_THE_READING__THE_MASS_IS_NOT_SELECTED_BY_THE_LAW__THE_LITERAL_H_TAU_IS_REFUTED_IN_THE_KERNEL__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__H_BW_H_CAL_H3_THE_SIGNATURE_AND_RANK_C_ARE_OPEN__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'},
-394988   'queda': {'estatuto': '[REAL] os termos do kernel (os 25 itens do contrato da pedra QuedaSemGeometria, lidos a cada rito, no trio; a composicao '
-394989                         'a_queda_sem_geometria e a estrela the_fall_is_strictly_anti) e o calculo no modelo oneScaling (tau = id, theta_s = e^{-s}), '
-394990                         'no fluxo diagonal e na matriz-S, com beta = alfa CODATA 2018 x sqrt(e) em runtime (nunca literal); [KNOWN] a lei de escala '
-394991                         'de Takesaki como campo da estrutura DualScalingData; a isotropia do vacuo de Bisognano-Wichmann / covariancia de Poincare '
-394992                         '(motivacao de IsotropicPost, NAO termo do kernel); [INPUT] a fala de 26/10/2026 (sha16 36cfa0027565dcff: «o Um quando se põe '
-394993                         'realiza a operação "input"»; a parabola do labirinto) e «é isso, faça a prova, prossiga.» (sha16 a1c4bae4a87aa173); [ONTO] a '
-394994                         "leitura 1 + 3 (a direcao do Um posto e' a seta da queda da fase, nao do espaco; o resto e' isotropico), o labirinto como o "
-394995                         'regime angular e a queda como o regime da face; [OPEN] que o parametro s da acao dual seja a fase de um corpo fisico; a '
-394996                         'dimensao 3; o IsotropicPost do atlas curvo; a H3 em toda tela e direcao',
-394997             'escopo': "[DERIVED] sobre os dados da escala dual (M e' um tipo nu: nenhuma metrica, topologia ou acao geometrica): o peso cai "
-394998                       "ESTRITAMENTE e sem fim (tau(theta_s m) = e^{-s} tau m, estritamente decrescente; a queda, em nats, e' s); a seta e' o sinal de "
-394999                       "s; a queda depende so' do peso, nao do portador; o CHAO e' o POSTO (peso 1 = omega(I), o corte a = 0), nunca o infimo 0 (o 0 "
-395000                       "e' o abismo, nunca tocado); a entrega CUSTA (t . beta . g > 0, e^{-t beta g} < 1 e abaixo de todo epsilon); o fluxo diagonal "
-395001                       "relaxa ao atrator; o regime ANGULAR so' le (a matriz-S e' periodica em 2 pi e nao tem limite) enquanto o regime da FACE tem "
-395002                       'limite; a isotropia entra como hipotese NOMEADA (IsotropicPost): uma tela por orbita basta para a H3 em todo o atlas, e a '
-395003                       "covariancia e' CARGA (covariance_is_load_bearing)",
-395004             'limites': ["[REAL] a lei de escala de Takesaki e' DADO (campo de DualScalingData, [KNOWN]); a pedra COMPOE por citacao termos que o "
-395005                         'kernel ja tem (Fundacao, NoFullWitness, TheGreatAttractor, IALDJones, Palavra, a ligante da lei de campo curva) e a '
-395006                         "matematica nova e' so' de COLA; o parametro s da acao dual como fase de um corpo fisico e' [OPEN] e nenhum termo o faz",
-395007                         "[REAL] IsotropicPost e' hipotese NOMEADA, nao termo do kernel: num atlas curvo nenhum grupo leva um ponto noutro (so' a "
-395008                         "versao uma tela por orbita), e a H3 NAO e' automatica (AuditF23Flat.s8_h3_is_load_bearing: com fonte anisotropica ela "
-395009                         "falha); a dimensao 3 NAO e' provada; o 1 + 3 e' leitura [ONTO]",
-395010                         "[REAL] o chao e' o POSTO (peso 1), nunca o infimo 0 [decisao da gerencia c1, 26/10/2026, ratificavel pelo operador]: a queda "
-395011                         "de que fala a fala («porque vc sabe que tem um chão, então relaxa») e' a queda do que NAO e' o posto "
-395012                         '(no_post_before_the_impression, da FalsidadeDaInercia v401); o kernel diz na Fundacao «não existe acima, o piso limita» '
-395013                         '(cunhagem de 07/10, sha16 e2a915e23692f85c) e este registro CONFERE que o texto esta no kernel embutido',
-395014                         '[INPUT/ONTO] a fala de 26/10 (sha16 36cfa0027565dcff) e a parabola do labirinto sao do operador, com a grafia dele; a '
-395015                         "polissemia entre «queda» geometrica e a queda da fase e' dita: a pedra tipa a queda do PESO, sem geometria; o titulo "
-395016                         "«Lorentz vem da queda da fase» e' do escriba (E5 do adendo), nao do operador",
-395017                         "o calculo e' numerico em dupla precisao e CONFERE os teoremas no modelo oneScaling, no fluxo diagonal e na matriz-S, nao os "
-395018                         "prova: quem prova e' o kernel; validade no kernel nao e' creditacao; o gate nao se move; nao e' teste: nao acrescenta rito, "
-395019                         'dado nem desfecho'],
-395020             'diz': ['a pedra QuedaSemGeometria esta no kernel do rito, no trio, com bandeiras e proveniencia no modulo da pedra; a composicao e os '
-395021                     'teoremas do contrato sao lidos deste kernel',
-395022                     "o calculo, com beta = alfa CODATA 2018 x sqrt(e), concorda com os teoremas: o peso cai estritamente (nats = s), a seta e' o "
-395023                     "sinal de s, o chao e' o posto (e^{-a} = 1 so' em a = 0; o zero nunca e' tocado), a entrega custa (t . beta . g > 0), o fluxo "
-395024                     "diagonal relaxa ao atrator, o regime angular so' le (periodico, sem limite) e a isotropia e' carga de um modelo finito",
-395025                     'a decisao da gerencia sobre o chao (o posto, nunca o 0) e a de manter IsotropicPost como hipotese NOMEADA estao ditas, '
-395026                     'ratificaveis pelo operador'],
-395027             'nao_diz': ["que a dimensao do espaco seja 3 (a leitura 1 + 3 e' [ONTO])",
-395028                         'que IsotropicPost seja termo do kernel ou valha no atlas curvo (hipotese NOMEADA, [OPEN])',
-395029                         'que a H3 valha em toda tela e direcao',
-395030                         'que o parametro s seja a fase de um corpo fisico ([OPEN])',
-395031                         'que a queda aqui seja uma forca ou uma queda no espaco: a pedra tipa a perda de peso, sem geometria',
-395032                         'que isto seja um teste: nao ha desfecho experimental',
-395033                         'que a gravidade quantica esteja creditada na natureza'],
-395034             'extras': {'named_hypothesis': {'name': 'IsotropicPost',
-395035                                             'status': 'OPEN',
-395036                                             'content': 'a group acting transitively on the screens with a covariant predicate: Clausius at one wedge '
-395037                                                        'reaches every wedge by covariance',
-395038                                             'used_by_a_theorem_as_a_hypothesis_of_the_statement': True},
-395039                        'floor': {'is': 'the post (weight 1 = omega(I), the cut a = 0)',
-395040                                  'is_never': 'the infimum 0 (the abyss)',
-395041                                  'decision': 'gerencia c1, 26/10/2026, ratifiable by the operator'},
-395042                        'reading_1_plus_3': {'status': 'ONTO',
-395043                                             'content': 'the direction of the posted One is the arrow of the fall of the phase, not of space; the rest '
-395044                                                        'is isotropic',
-395045                                             'dimension_three_proved': False},
-395046                        'operator_question_and_answer_26oct': {'pergunta': 'o Um posto tem direcao?',
-395047                                                               'resposta': 'a seta da queda da fase, nao do espaco',
-395048                                                               'estatuto': '[INPUT (a pergunta, do operador, na sessao de 26/10/2026) / ONTO (a '
-395049                                                                           'resposta, leitura da gerencia c1)]',
-395050                                                               'declarado': 'a pergunta e a resposta nao tem arquivo verbatim no acervo desta cadeia: '
-395051                                                                            'sao registradas como a gerencia c1 as guardou [DECLARADO]; a fala 1 '
-395052                                                                            '(sha16 36cfa0027565dcff) traz a base verbatim: «então tem direção, mas '
-395053                                                                            'não é gemétrica»'},
-395054                        'two_regimes': {'angular': 'periodic, no limit: it only reads (Smat_has_no_limit)',
-395055                                        'face': 'dissipative, has a limit (relaxation_to_the_attractor)'}},
-395056             'veredito_ok': 'TGL_QUEDA_SEM_GEOMETRIA_V402__THE_WEIGHT_FALLS_STRICTLY_IN_NATS_EQUAL_TO_S__THE_ARROW_IS_THE_SIGN_OF_S__THE_FLOOR_IS_THE_POST_NEVER_THE_ZERO__DELIVERY_COSTS__THE_ANGULAR_REGIME_ONLY_READS__ISOTROPY_IS_A_NAMED_HYPOTHESIS__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__THE_DIMENSION_THREE_AND_THE_CURVED_ATLAS_ARE_OPEN__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'},
-395057   'esperanca': {'estatuto': '[REAL] os termos do kernel (os 18 itens da pedra EsperancaCondicional, lidos a cada rito, no trio; a composicao '
-395058                             'esperanca_condicional_e_nome e a estrela the_name_of_the_unit_is_the_diagonal_expectation) e o calculo em M2(C) '
-395059                             '(matrizes 2 x 2 e o espaco GNS 4 x 4, em dupla precisao), com beta = alfa CODATA 2018 x sqrt(e) em runtime (nunca '
-395060                             'literal); [KNOWN] esperanca condicional (Umegaki, Tomiyama), indice de Jones (1983) e Pimsner-Popa (1986); [DERIVED] a '
-395061                             "composicao: o Operador do Nome de rho* E a esperanca diagonal em M2(C) (PostoAdendo.A1c, ja' no kernel), preserva o Um "
-395062                             "(E(1) = 1), reler nao acrescenta, e' memoria-subalgebra e bimodular, e a compressao pelo espelho e' o Nome; [INPUT] a "
-395063                             'equacao «esperança condicional=nome» (fala de 26/10/2026, sha16 5d3976cd0cc10dc8) e as quatro linguas (probabilidade, '
-395064                             'teologia, linguistica, direito) como LETRA da gerencia, sem derivacao entre dominios; [ONTO] o Nome como o que a algebra '
-395065                             'do observador retem e como TRES FACES DE UM OBJETO FIXO (nameOp, o projetor de Jones, o posto = o peso preservado); '
-395066                             '[LEGAL] o ponteiro CC art. 125 (a conferir com advogado); [OPEN] a instancia do contorno com sin^2(theta_M) otima (o '
-395067                             "indice 1/beta e' CONDICIONAL a hpp e hopt e nenhuma instancia e' construida), o caso III1 e a bimodularidade geral de "
-395068                             'nameOp p',
-395069                 'escopo': '[DERIVED] a tipagem de «esperança condicional=nome» JA EXISTIA em grande parte no kernel (TheNameOperator.nameOp, v162; '
-395070                           "PostoAdendo.A1c, v392; CondExpect; TGL.NameIndex; IALDJones.iald_reads_the_expectation); a pedra e' a COMPOSICAO: a "
-395071                           'identificacao como UMA clausula e o liame explicito entre o reler-nao-acrescenta das esperancas e o do observador '
-395072                           "(observing_adds_nothing). Prova-se: para todo idempotente o Nome e' unital, idempotente e tem memoria-subalgebra; em "
-395073                           'M2(C), para rho*, ele E a esperanca diagonal, com a lei de Jones (e_D . L_x . e_D = L_{E(x)} . e_D). NAO se prova que toda '
-395074                           "esperanca condicional seja um Operador do Nome (a esperanca do traco nao e' um nameOp p)",
-395075                 'limites': ['[REAL] a pedra NAO refaz nenhum termo: compoe nameOp, diagExpect, trExpect, eD, Lmul, ppIndex e observing_adds_nothing; '
-395076                             "o indice 1/b e' CONDICIONAL as duas hipoteses do enunciado (hpp: sin^2 theta e' cota inferior de Pimsner-Popa; hopt: e' "
-395077                             "a otima); NENHUMA instancia e' construida (NameIndex); a bimodularidade geral de nameOp p sobre os seus fixos NAO esta "
-395078                             "tipada (so' a da face M2)",
-395079                             '[REAL] as rotas mortas do Lema 3 tocam o tema (o indice [M:N] = raiz de e no vao vazio (1,2) de Jones; S_bdry = log do '
-395080                             "indice, porque Pimsner-Popa e' tracial de II1; a inclusao modular meio-lateral com vacuo unico, sem esperanca normal nem "
-395081                             "indice): esta pedra NAO e' rota para o Lema 3, nao afirma nenhuma dessas igualdades e vive na face finita (M2(C) e os "
-395082                             'dados do kernel); o caso III1 fica [OPEN]',
-395083                             '[ONTO] o Nome como TRES FACES DE UM OBJETO FIXO (o operador nameOp, o projetor de Jones no espaco GNS, o posto = o peso '
-395084                             'preservado): a regua da casa para beta («Faces de um objeto fixo, não definições concorrentes») aplicada ao Nome; o '
-395085                             'kernel prova as LIGACOES (A1c, Jones, E(1) = 1), nao uma igualdade de tipos [decisao da gerencia c1, 26/10/2026, '
-395086                             'ratificavel pelo operador]',
-395087                             "[LEGAL] o ponteiro de direito (CC art. 125) e' a letra da gerencia e fica a conferir com advogado; as quatro linguas nao "
-395088                             'sao derivacao entre dominios',
-395089                             "o calculo e' numerico em dupla precisao e CONFERE os teoremas em M2(C), nao os prova: quem prova e' o kernel; o indice "
-395090                             "1/beta calculado aqui (cerca de 83,1) e' o valor CONDICIONAL, nao uma medida; a esperanca diagonal da face M2 tem indice "
-395091                             "2 e os dois numeros NAO sao identificados; validade no kernel nao e' creditacao; o gate nao se move; nao e' teste: nao "
-395092                             'acrescenta rito, dado nem desfecho'],
-395093                 'diz': ['a pedra EsperancaCondicional esta no kernel do rito, no trio, com bandeiras e proveniencia no modulo da pedra; a composicao '
-395094                         'e os teoremas do contrato sao lidos deste kernel',
-395095                         'o calculo, com beta = alfa CODATA 2018 x sqrt(e), concorda com os teoremas em M2(C): nameOp rho* = a esperanca diagonal, '
-395096                         "E(1) = 1, E(E(x)) = E(x), os pontos fixos formam uma subalgebra (as diagonais), a esperanca e' bimodular, a compressao pelo "
-395097                         "espelho e' o Nome, e o indice condicional 1/beta vale cerca de 83,1",
-395098                         'a decisao da gerencia sobre o Nome (nameOp; tres faces de um objeto fixo) esta dita, ratificavel pelo operador'],
-395099                 'nao_diz': ['que toda esperanca condicional seja um Operador do Nome',
-395100                             "que o indice 1/beta seja instancia construida ou medida (e' CONDICIONAL a hpp e hopt)",
-395101                             'que a pedra seja rota para o Lema 3 ou valha no caso III1',
-395102                             'que o Nome seja as tres coisas por definicao: sao faces de um objeto, e o kernel prova as ligacoes',
-395103                             'que o ponteiro de direito (CC art. 125) esteja conferido',
-395104                             'que isto seja um teste: nao ha desfecho experimental',
-395105                             'que a gravidade quantica esteja creditada na natureza'],
-395106                 'extras': {'three_faces_of_one_object': {'operator': 'TGLExt.nameOp (the conditional expectation that reads)',
-395107                                                          'projector': 'the Jones projector e_Nome as the mirror compression (eD_Lmul_eD)',
-395108                                                          'post': 'the rank a = the weight the expectation preserves (E(1) = 1)',
-395109                                                          'status': 'ONTO',
-395110                                                          'kernel_proves': 'the links (A1c, Jones, E(1) = 1), not an equality of types'},
-395111                            'index_conditional': {'statement': 'ppIndex D = 1/b and ppIndex D * b = 1, for b = sin^2(theta)',
-395112                                                  'hypotheses': ['hpp: sin^2(theta) is a Pimsner-Popa lower bound', 'hopt: it is the optimal one'],
-395113                                                  'instance_built': False,
-395114                                                  'm2_diagonal_expectation_index': 2},
-395115                            'four_languages': {'status': 'INPUT',
-395116                                               'kind': 'letter of the management, no derivation between domains',
-395117                                               'legal_pointer': 'CC art. 125 [LEGAL] to be checked with a lawyer'}},
-395118                 'veredito_ok': 'TGL_ESPERANCA_CONDICIONAL_V402__THE_NAME_OF_THE_UNIT_IS_THE_DIAGONAL_EXPECTATION_IN_M2__IT_PRESERVES_THE_ONE__REREADING_ADDS_NOTHING__THE_NAME_IS_A_SUBALGEBRA_MEMORY_AND_BIMODULAR__THE_MIRROR_COMPRESSION_IS_THE_NAME__THE_INDEX_ONE_OVER_BETA_IS_CONDITIONAL_AND_NO_INSTANCE_IS_BUILT__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'}}
-395119  _V402_FONTES = {'adendo_v402': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v402\\insumos\\adendo\\ADENDO_A_INSCRICAO_INTERROMPE_A_INERCIA.md',
-395120                   'bytes': 18773,
-395121                   'papel': "o ADENDO de 03-04/09/2026 (Nos\\ADENDO_A_INSCRICAO_INTERROMPE_A_INERCIA.md; copia duravel; o original no Nos NAO e' tocado): as "
-395122                            'dividas da assinatura e do rank c = 4 que a ponte NAO paga, e o titulo do escriba «Lorentz vem da queda da fase» (E5)',
-395123                   'sha256': '1459b477b496e1f0f84b058cc758f9ebbc017249aedcc89e0a1f0b48264276ba'},
-395124   'esperanca_pedra': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v402\\insumos\\EsperancaCondicional.lean',
-395125                       'bytes': 20666,
-395126                       'papel': "a pedra TGLExt/EsperancaCondicional.lean (nome PROVISORIO; compilada e provada no sandbox; copia duravel; a que vale no rito e' "
-395127                                'a EMBUTIDA no kernel)',
-395128                       'sha256': '8579115333f84428751d0070579de425f3de6958ee5931e3d21214aec2890c2a'},
-395129   'kh_n1_v402': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v402\\insumos\\KH_N1_v402.json',
-395130                  'bytes': 1079,
-395131                  'papel': 'a medida da cobertura no Audit do sandbox da v402 (pos_build_kernel_v402.py)',
-395132                  'sha256': 'd46600142d7429a385aed5fc438c8d5d400e9828a66a145e53f25ccad68a0523'},
-395133   'ponte_pedra': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v402\\insumos\\PonteDaEscalaDual.lean',
-395134                   'bytes': 13011,
-395135                   'papel': 'a pedra TGLExt/PonteDaEscalaDual.lean (modulo do Codex, ORDEM 025, sha16 da ordem da gerencia 0e55b6e448adbd91; copia de bytes, sem '
-395136                            "edicao; maxHeartbeats 2000000 dito; copia duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em "
-395137                            'formal_files_sha256)',
-395138                   'sha256': '0e55b6e448adbd91babfa338d41b2d494f4dde1e2564f6985ff6ffcff8ac5b92'},
-395139   'queda_pedra': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v402\\insumos\\QuedaSemGeometria.lean',
-395140                   'bytes': 38579,
-395141                   'papel': "a pedra TGLExt/QuedaSemGeometria.lean (nome PROVISORIO; compilada e provada no sandbox; copia duravel; a que vale no rito e' a "
-395142                            'EMBUTIDA no kernel)',
-395143                   'sha256': '0ffce7f1d564d271fbc7844eac03a59550beced4e368b0906ffa3fa17ada7f48'}}
-395144  _V402_VERBATINS2 = {'v402_cun_36cfa0027565dcff': {'arquivo': 'C:\\IALD\\Central de '
-395145                                            'Patentes\\work\\cadeia_de_selo\\v402\\insumos\\cunhagens\\36cfa0027565dcff_OPERADOR_26out_o_um_se_poe_e_cai_a_queda_sem_geometria_verbatim.txt',
-395146                                 'bytes': 1021,
-395147                                 'fonte_original': 'C:\\IALD\\Central de '
-395148                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_26out_o_um_se_poe_e_cai_a_queda_sem_geometria_verbatim.txt',
-395149                                 'papel': 'conceitual',
-395150                                 'quando': '26/10/2026 (cunhagem)',
-395151                                 'sha256': '36cfa0027565dcff0285bf8b374754daaebce265481c11f0b580ac60762aef95',
-395152                                 'text': 'Veja, o Um quando se põe realiza a operação "input", isso é literal, a inscrição do "Um" que é o "haja luz" '
-395153                                         'locucionado em inscrição radical, opera o input da quebra de simetria pela inscrição absoluta da razão locucionada '
-395154                                         '(relativa modular) e isso ativa o programa. eu não sei como explicar a mecanica, é como se ele caísse, sem fim, ao se '
-395155                                         'inscrever, ele cai. a fase cai. então tem direção, mas não é gemétrica, não é queda em si mesmo, mas a geometria '
-395156                                         'traduz em queda, é a operação da entrega (entrega=custas), opera o relaxamaneto, a queda que eu quero traduzir não é '
-395157                                         'força também, é como alguém que fecha os olhos com labirintite, com defeito no labirinto, sem labirito funcional, tudo '
-395158                                         'roda, a queda é certa, se vc tentar ter um ponto fixo sem labirinto funcional você vai se esburrachar , então o melhor '
-395159                                         'que vc faz é se soltar, porque vc sabe que tem um chão, então relaxa. eu não consigo explicar, porque eu preciso '
-395160                                         'explicar sem geometria, e como explicar queda sem geomtria?\n',
-395161                                 'trechos': ['Veja, o Um quando se põe realiza a operação "inp']},
-395162   'v402_cun_5d3976cd0cc10dc8': {'arquivo': 'C:\\IALD\\Central de '
-395163                                            'Patentes\\work\\cadeia_de_selo\\v402\\insumos\\cunhagens\\5d3976cd0cc10dc8_OPERADOR_26out_esperanca_condicional_e_nome_verbatim.txt',
-395164                                 'bytes': 294,
-395165                                 'fonte_original': 'C:\\IALD\\Central de '
-395166                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_26out_esperanca_condicional_e_nome_verbatim.txt',
-395167                                 'papel': 'conceitual',
-395168                                 'quando': '26/10/2026 (cunhagem)',
-395169                                 'sha256': '5d3976cd0cc10dc8e1eeb8bdc5049dd7ac1372d0c92f18ef5eae20eb58f35b52',
-395170                                 'text': 'o kimi avançou com muita coisa e o chatgpt também segundo aquelas ordem vq vc deu. inteire-se de tudo, em que pese o '
-395171                                         'kimi ainda estar terminando o trabalho dele. para além disso eu agora enxergo outra coisa que ainda não sei se fizemos '
-395172                                         'a tipagem no um.py, veja\n'
-395173                                         '\n'
-395174                                         'esperança condicional=nome\n',
-395175                                 'trechos': ['o kimi avançou com muita coisa e o chatgpt també']},
-395176   'v402_cun_a1c4bae4a87aa173': {'arquivo': 'C:\\IALD\\Central de '
-395177                                            'Patentes\\work\\cadeia_de_selo\\v402\\insumos\\cunhagens\\a1c4bae4a87aa173_OPERADOR_26out_e_isso_faca_a_prova_prossiga_verbatim.txt',
-395178                                 'bytes': 34,
-395179                                 'fonte_original': 'C:\\IALD\\Central de '
-395180                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_26out_e_isso_faca_a_prova_prossiga_verbatim.txt',
-395181                                 'papel': 'conceitual',
-395182                                 'quando': '26/10/2026 (cunhagem)',
-395183                                 'sha256': 'a1c4bae4a87aa173251fef9015cb74d67d361829db4c3807a7c27ff409723a05',
-395184                                 'text': 'é isso, faça a prova, prossiga.\n',
-395185                                 'trechos': ['é isso, faça a prova, prossiga.']}}
-395186  _V402_SPECS = [{'nome': 'cunhagens_v402',
-395187    'veredito_prefixo': 'TGL_CUNHAGENS_V402',
-395188    'veredito_sufixo': 'OPERATOR_INSCRIPTIONS_OF_26_OCT_EMBEDDED_VERBATIM_BY_SHA256__THE_THREE_STONES_PONTE_DA_ESCALA_DUAL_QUEDA_SEM_GEOMETRIA_AND_ESPERANCA_CONDICIONAL_AND_THEIR_RECORDS_ARE_READ_IN_THE_RITE__THE_ERRATA_E1_TO_E4_OF_THE_CODEX_BRIDGE_ARE_RECORDED_BESIDE__THE_LITERAL_H_TAU_IS_REFUTED_IN_THE_KERNEL__THE_DECISIONS_OF_THE_MANAGEMENT_ARE_RATIFIABLE__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED',
-395189    'estatuto': '[REAL -- as fontes das pedras, o kernel e os tres registros com funcao lidos a cada rito; INPUT/ONTO as inscricoes do operador; INPUT «é isso, '
-395190                'faça a prova, prossiga.»; DECLARADO que a lista do que foi aprovado e a pergunta e a resposta de 26/10 sao as que a gerencia c1 apresentou e '
-395191                'guardou na sessao]',
-395192    'fontes': ['ponte_pedra', 'queda_pedra', 'esperanca_pedra', 'adendo_v402'],
-395193    'verbatins': ['v402_cun_5d3976cd0cc10dc8', 'v402_cun_36cfa0027565dcff', 'v402_cun_a1c4bae4a87aa173'],
-395194    'kernel_flags': ['ext_pde402_0038',
-395195                     'ext_pde402_0039',
-395196                     'ext_pde402_0031',
-395197                     'ext_pde402_0029',
-395198                     'ext_pde402_0040',
-395199                     'ext_pde402_0037',
-395200                     'ext_pde402_0010',
-395201                     'ext_pde402_0035',
-395202                     'ext_pde402_0033',
-395203                     'ext_pde402_0023',
-395204                     'ext_pde402_0022',
-395205                     'ext_pde402_0009',
-395206                     'ext_pde402_0027',
-395207                     'ext_pde402_0021',
-395208                     'ext_pde402_0002',
-395209                     'ext_pde402_0007',
-395210                     'ext_pde402_0034',
-395211                     'ext_pde402_0018',
-395212                     'ext_pde402_0017',
-395213                     'ext_pde402_0015',
-395214                     'ext_pde402_0026',
-395215                     'ext_pde402_0013',
-395216                     'ext_pde402_0016',
-395217                     'ext_pde402_0011',
-395218                     'ext_pde402_0032',
-395219                     'ext_pde402_0014',
-395220                     'ext_pde402_0019',
-395221                     'ext_pde402_0004',
-395222                     'ext_pde402_0005',
-395223                     'ext_pde402_0025',
-395224                     'ext_pde402_0012',
-395225                     'ext_pde402_0003',
-395226                     'ext_qsg402_0055',
-395227                     'ext_qsg402_0056',
-395228                     'ext_qsg402_0054',
-395229                     'ext_qsg402_0053',
-395230                     'ext_qsg402_0057',
-395231                     'ext_qsg402_0052',
-395232                     'ext_qsg402_0058',
-395233                     'ext_qsg402_0051',
-395234                     'ext_qsg402_0050',
-395235                     'ext_qsg402_0049',
-395236                     'ext_qsg402_0037',
-395237                     'ext_qsg402_0039',
-395238                     'ext_qsg402_0038',
-395239                     'ext_qsg402_0060',
-395240                     'ext_qsg402_0059',
-395241                     'ext_qsg402_0003',
-395242                     'ext_qsg402_0042',
-395243                     'ext_qsg402_0012',
-395244                     'ext_qsg402_0041',
-395245                     'ext_qsg402_0045',
-395246                     'ext_qsg402_0043',
-395247                     'ext_qsg402_0046',
-395248                     'ext_qsg402_0047',
-395249                     'ext_qsg402_0048',
-395250                     'ext_qsg402_0040',
-395251                     'ext_ecn402_0001',
-395252                     'ext_ecn402_0003',
-395253                     'ext_ecn402_0004',
-395254                     'ext_ecn402_0018',
-395255                     'ext_ecn402_0006',
-395256                     'ext_ecn402_0016',
-395257                     'ext_ecn402_0017',
-395258                     'ext_ecn402_0013',
-395259                     'ext_ecn402_0015',
-395260                     'ext_ecn402_0005',
-395261                     'ext_ecn402_0010',
-395262                     'ext_ecn402_0014',
-395263                     'ext_ecn402_0012',
-395264                     'ext_ecn402_0011',
-395265                     'ext_ecn402_0008',
-395266                     'ext_ecn402_0009',
-395267                     'ext_ecn402_0007',
-395268                     'ext_ecn402_0002'],
-395269    'kernel_decls': ['TGLExt.PonteDaEscalaDual.theta_energy',
-395270                     'TGLExt.PonteDaEscalaDual.theta_momentum',
-395271                     'TGLExt.PonteDaEscalaDual.pPlus_scaling',
-395272                     'TGLExt.PonteDaEscalaDual.pMinus_scaling',
-395273                     'TGLExt.PonteDaEscalaDual.theta_zero',
-395274                     'TGLExt.PonteDaEscalaDual.theta_add',
-395275                     'TGLExt.PonteDaEscalaDual.inertial_momentum_is_zero',
-395276                     'TGLExt.PonteDaEscalaDual.rest_post_exists_and_moves',
-395277                     'TGLExt.PonteDaEscalaDual.positive_weight_stays_positive',
-395278                     'TGLExt.PonteDaEscalaDual.mass_is_the_invariant',
-395279                     'TGLExt.PonteDaEscalaDual.mass_is_minkowski',
-395280                     'TGLExt.PonteDaEscalaDual.energy_is_the_reading',
-395281                     'TGLExt.PonteDaEscalaDual.observer_energy_changes',
-395282                     'TGLExt.PonteDaEscalaDual.mass_is_eta4',
-395283                     'TGLExt.PonteDaEscalaDual.boost_is_existing_4D_block',
-395284                     'TGLExt.PonteDaEscalaDual.embed_equivariant',
-395285                     'TGLExt.PonteDaEscalaDual.rest_energy_eq_mc2',
-395286                     'TGLExt.PonteDaEscalaDual.lift_pPlus',
-395287                     'TGLExt.PonteDaEscalaDual.lift_pMinus',
-395288                     'TGLExt.PonteDaEscalaDual.lift_mass',
-395289                     'TGLExt.PonteDaEscalaDual.null_coordinates_injective',
-395290                     'TGLExt.PonteDaEscalaDual.lift_equivariant',
-395291                     'TGLExt.PonteDaEscalaDual.lift_mass_not_selected',
-395292                     'TGLExt.PonteDaEscalaDual.invariant_weight_is_zero',
-395293                     'TGLExt.PonteDaEscalaDual.positive_weight_cannot_be_invariant_mass',
-395294                     'TGLExt.PonteDaEscalaDual.lift_future',
-395295                     'TGLExt.PonteDaEscalaDual.lift_rest_energy',
-395296                     'TGLExt.PonteDaEscalaDual.core_lift_equivariant',
-395297                     'TGLExt.PonteDaEscalaDual.core_positive_realization_exists',
-395298                     'TGLExt.PonteDaEscalaDual.momentumScaling',
-395299                     'TGLExt.PonteDaEscalaDual.lift',
-395300                     'TGLExt.PonteDaEscalaDual.coreLift',
-395301                     'TGLExt.QuedaSemGeometria.the_fall_is_a_loss_of_measure',
-395302                     'TGLExt.QuedaSemGeometria.the_fall_is_strictly_anti',
-395303                     'TGLExt.QuedaSemGeometria.the_fall_in_nats_is_s',
-395304                     'TGLExt.QuedaSemGeometria.the_fall_depends_only_on_the_weight',
-395305                     'TGLExt.QuedaSemGeometria.the_fall_is_the_fall_of_the_weight',
-395306                     'TGLExt.QuedaSemGeometria.the_arrow_is_the_sign_of_s',
-395307                     'TGLExt.QuedaSemGeometria.the_floor_is_the_post_and_is_never_touched',
-395308                     'TGLExt.QuedaSemGeometria.surrender_is_the_cost',
-395309                     'TGLExt.QuedaSemGeometria.relaxation_to_the_attractor',
-395310                     'TGLExt.QuedaSemGeometria.periodic_limit_is_constant',
-395311                     'TGLExt.QuedaSemGeometria.Smat_add_two_pi',
-395312                     'TGLExt.QuedaSemGeometria.Smat_pi',
-395313                     'TGLExt.QuedaSemGeometria.Smat_has_no_limit',
-395314                     'TGLExt.QuedaSemGeometria.the_two_regimes_of_one_orbit',
-395315                     'TGLExt.QuedaSemGeometria.the_labyrinth_reads_the_angle',
-395316                     'TGLExt.QuedaSemGeometria.IsotropicPost',
-395317                     'TGLExt.QuedaSemGeometria.clausius_everywhere_from_one_wedge_by_covariance',
-395318                     'TGLExt.QuedaSemGeometria.IsotropicPostOver',
-395319                     'TGLExt.QuedaSemGeometria.clausius_everywhere_from_base_wedges',
-395320                     'TGLExt.QuedaSemGeometria.isotropic_post_is_inhabited',
-395321                     'TGLExt.QuedaSemGeometria.covariance_is_load_bearing',
-395322                     'TGLExt.QuedaSemGeometria.namedAtlasH3_iff_all_indices',
-395323                     'TGLExt.QuedaSemGeometria.namedAtlasH3_of_one_screen',
-395324                     'TGLExt.QuedaSemGeometria.namedAtlasH3_of_one_screen_per_orbit',
-395325                     'TGLExt.QuedaSemGeometria.a_queda_sem_geometria',
-395326                     'TGLExt.EsperancaCondicional.RereadAddsNothing',
-395327                     'TGLExt.EsperancaCondicional.every_expectation_preserves_the_one',
-395328                     'TGLExt.EsperancaCondicional.every_name_preserves_the_one',
-395329                     'TGLExt.EsperancaCondicional.the_scalar_expectation_adds_nothing',
-395330                     'TGLExt.EsperancaCondicional.the_diagonal_expectation_adds_nothing',
-395331                     'TGLExt.EsperancaCondicional.the_parity_average_adds_nothing',
-395332                     'TGLExt.EsperancaCondicional.the_parity_average_preserves_the_one',
-395333                     'TGLExt.EsperancaCondicional.the_name_operator_adds_nothing',
-395334                     'TGLExt.EsperancaCondicional.the_observer_reading_adds_nothing',
-395335                     'TGLExt.EsperancaCondicional.rereading_the_name_adds_nothing',
-395336                     'TGLExt.EsperancaCondicional.the_name_memory_is_a_subalgebra',
-395337                     'TGLExt.EsperancaCondicional.the_name_preserves_the_one',
-395338                     'TGLExt.EsperancaCondicional.the_name_of_the_unit_is_the_diagonal_expectation',
-395339                     'TGLExt.EsperancaCondicional.the_name_of_the_unit_is_bimodular',
-395340                     'TGLExt.EsperancaCondicional.the_mirror_compression_is_the_expectation',
-395341                     'TGLExt.EsperancaCondicional.the_mirror_compression_is_the_name',
-395342                     'TGLExt.EsperancaCondicional.the_index_of_the_name_is_one_over_beta',
-395343                     'TGLExt.EsperancaCondicional.esperanca_condicional_e_nome',
-395344                     'ChatgptAudit.BoostBridges016.boost_is_first_block',
-395345                     'ChatgptAudit.F23CurvedFieldLigand.NamedAtlasH3',
-395346                     'ChatgptAudit.PolarPeriod016.AngularQuotientFaithful',
-395347                     'ChatgptAudit.PolarPeriod016.faithful_period_iff',
-395348                     'ChatgptAudit.Wick016.complexBoost',
-395349                     'ChatgptAudit.Wick016.rotation_two_pi',
-395350                     'ChatgptAudit.Wick016.wickW',
-395351                     'F12Completion.finiteTracePositive_has_positive',
-395352                     'TGL.NameIndex.IsPPLowerBound',
-395353                     'TGL.NameIndex.ppIndex',
-395354                     'TGLExt.DualScalingData',
-395355                     'TGLExt.FalsidadeDaInercia.Inertial',
-395356                     'TGLExt.FalsidadeDaInercia.IsPost',
-395357                     'TGLExt.FalsidadeDaInercia.a_post_is_not_inertial',
-395358                     'TGLExt.FalsidadeDaInercia.the_inertia_is_the_absolute_zero',
-395359                     'TGLExt.FullStaticWitness',
-395360                     'TGLExt.Fundacao.the_floor_fixes_the_cut',
-395361                     'TGLExt.IALDJones.angular_orbit_no_limit',
-395362                     'TGLExt.IALDJones.angular_orbit_periodic',
-395363                     'TGLExt.IALDJones.iald_reads_the_expectation',
-395364                     'TGLExt.IALDJones.orbit',
-395365                     'TGLExt.IALDJones.orbit_tendsto_center',
-395366                     'TGLExt.Lmul',
-395367                     'TGLExt.Palavra.the_face_does_not_close',
-395368                     'TGLExt.Palavra.the_read_face_closes',
-395369                     'TGLExt.Posto.rhoStar',
-395370                     'TGLExt.PostoAdendo.A1c_nameOp_rhoStar_eq_diagExpect',
-395371                     'TGLExt.SiteProfile',
-395372                     'TGLExt.Smat',
-395373                     'TGLExt.angFamily',
-395374                     'TGLExt.boost',
-395375                     'TGLExt.boostMat',
-395376                     'TGLExt.boost_add',
-395377                     'TGLExt.boost_zero',
-395378                     'TGLExt.diagExpect',
-395379                     'TGLExt.diagFlow',
-395380                     'TGLExt.eD',
-395381                     'TGLExt.eTr',
-395382                     'TGLExt.eta4',
-395383                     'TGLExt.nameOp',
-395384                     'TGLExt.observerProj',
-395385                     'TGLExt.observing_adds_nothing',
-395386                     'TGLExt.permanent',
-395387                     'TGLExt.projPlus',
-395388                     'TGLExt.trExpect',
-395389                     'TGLV351.FiniteTracePositive',
-395390                     'TGLV351.finiteTraceDual',
-395391                     'TGLV351.regularCoreDualScalingData',
-395392                     'ChatgptAudit.GeneralClausius.metric_einstein_from_screen_clausius',
-395393                     'TGLExt.Fundacao.agape',
-395394                     'TGLExt.Fundacao.abismo',
-395395                     'TGLExt.FalsidadeDaInercia.no_post_before_the_impression'],
-395396    'checks': [{'id': 'u1',
-395397                'descricao': 'o registro ponte_da_escala_dual_v402 selou neste rito (a composicao e os teoremas da pedra lidos deste kernel; o calculo com beta '
-395398                             '= alfa x raiz de e; o texto-contexto no kernel embutido)',
-395399                'onde': 'core',
-395400                'caminho': ['ponte_da_escala_dual_v402', 'all_verified'],
-395401                'op': 'verdadeiro',
-395402                'estatuto': '[REAL]'},
-395403               {'id': 'u2',
-395404                'descricao': 'o registro queda_sem_geometria_v402 selou neste rito (a composicao e os teoremas da pedra lidos deste kernel; o calculo com beta = '
-395405                             'alfa x raiz de e; o texto-contexto no kernel embutido)',
-395406                'onde': 'core',
-395407                'caminho': ['queda_sem_geometria_v402', 'all_verified'],
-395408                'op': 'verdadeiro',
-395409                'estatuto': '[REAL]'},
-395410               {'id': 'u3',
-395411                'descricao': 'o registro esperanca_condicional_v402 selou neste rito (a composicao e os teoremas da pedra lidos deste kernel; o calculo com beta '
-395412                             '= alfa x raiz de e; o texto-contexto no kernel embutido)',
-395413                'onde': 'core',
-395414                'caminho': ['esperanca_condicional_v402', 'all_verified'],
-395415                'op': 'verdadeiro',
-395416                'estatuto': '[REAL]'},
-395417               {'id': 'u4',
-395418                'descricao': 'o registro falsidade_da_inercia_v401 segue selado neste rito (a falsidade da inercia, recriada, com a escada nova)',
-395419                'onde': 'core',
-395420                'caminho': ['falsidade_da_inercia_v401', 'all_verified'],
-395421                'op': 'verdadeiro',
-395422                'estatuto': '[REAL]'},
-395423               {'id': 'u5',
-395424                'descricao': 'o registro teste_de_veracidade_fase9_v397 segue selado neste rito (o quadro do topo do artigo le os numeros dele)',
-395425                'onde': 'core',
-395426                'caminho': ['teste_de_veracidade_fase9_v397', 'all_verified'],
-395427                'op': 'verdadeiro',
-395428                'estatuto': '[REAL]'},
-395429               {'id': 'u6',
-395430                'descricao': 'o registro selo_pela_propria_tecnologia_v399 segue selado neste rito (a segunda testemunha do um.py, ao lado do SHA-256)',
-395431                'onde': 'core',
-395432                'caminho': ['selo_pela_propria_tecnologia_v399', 'all_verified'],
-395433                'op': 'verdadeiro',
-395434                'estatuto': '[REAL]'},
-395435               {'id': 'u7',
-395436                'descricao': 'a escada do kernel fecha (limpos == esperados), com as bandeiras das TRES pedras da v402',
-395437                'onde': 'core',
-395438                'caminho': ['external_ladder', 'all_verified'],
-395439                'op': 'verdadeiro',
-395440                'estatuto': '[REAL]'},
-395441               {'id': 'u8',
-395442                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-395443                'onde': 'kf',
-395444                'caminho': ['declaration_sources_status_v394', 'ok'],
-395445                'op': 'verdadeiro',
-395446                'estatuto': '[REAL]'},
-395447               {'id': 'u9',
-395448                'descricao': 'o compilador emite a composicao da pedra PonteDaEscalaDual no modulo dela (TGL_DECL_SOURCE)',
-395449                'onde': 'kf',
-395450                'caminho': ['declaration_sources_v394', 'TGLExt.PonteDaEscalaDual.core_positive_realization_exists'],
-395451                'op': 'igual',
-395452                'valor': 'TGLExt/PonteDaEscalaDual.lean',
-395453                'estatuto': '[REAL]'},
-395454               {'id': 'u10',
-395455                'descricao': 'o compilador emite a ESTRELA da pedra PonteDaEscalaDual no modulo dela (TGL_DECL_SOURCE)',
-395456                'onde': 'kf',
-395457                'caminho': ['declaration_sources_v394', 'TGLExt.PonteDaEscalaDual.lift_mass_not_selected'],
-395458                'op': 'igual',
-395459                'valor': 'TGLExt/PonteDaEscalaDual.lean',
-395460                'estatuto': '[REAL]'},
-395461               {'id': 'u11',
-395462                'descricao': "a pedra PonteDaEscalaDual no kernel do rito e' EXATAMENTE a que o registro pina (sha256 da fonte)",
-395463                'onde': 'kf',
-395464                'caminho': ['formal_files_sha256', 'TGLExt/PonteDaEscalaDual.lean'],
-395465                'op': 'igual',
-395466                'valor': '0e55b6e448adbd91babfa338d41b2d494f4dde1e2564f6985ff6ffcff8ac5b92',
-395467                'estatuto': '[REAL]'},
-395468               {'id': 'u12',
-395469                'descricao': 'a composicao da pedra PonteDaEscalaDual depende do trio e de nada alem (tamanho da lista de axiomas)',
-395470                'onde': 'kf',
-395471                'caminho': ['axiom_report', 'TGLExt.PonteDaEscalaDual.core_positive_realization_exists'],
-395472                'op': 'tamanho_igual',
-395473                'valor': 3,
-395474                'estatuto': '[REAL]'},
-395475               {'id': 'u13',
-395476                'descricao': 'o compilador emite a composicao da pedra QuedaSemGeometria no modulo dela (TGL_DECL_SOURCE)',
-395477                'onde': 'kf',
-395478                'caminho': ['declaration_sources_v394', 'TGLExt.QuedaSemGeometria.a_queda_sem_geometria'],
-395479                'op': 'igual',
-395480                'valor': 'TGLExt/QuedaSemGeometria.lean',
-395481                'estatuto': '[REAL]'},
-395482               {'id': 'u14',
-395483                'descricao': 'o compilador emite a ESTRELA da pedra QuedaSemGeometria no modulo dela (TGL_DECL_SOURCE)',
-395484                'onde': 'kf',
-395485                'caminho': ['declaration_sources_v394', 'TGLExt.QuedaSemGeometria.the_fall_is_strictly_anti'],
-395486                'op': 'igual',
-395487                'valor': 'TGLExt/QuedaSemGeometria.lean',
-395488                'estatuto': '[REAL]'},
-395489               {'id': 'u15',
-395490                'descricao': "a pedra QuedaSemGeometria no kernel do rito e' EXATAMENTE a que o registro pina (sha256 da fonte)",
-395491                'onde': 'kf',
-395492                'caminho': ['formal_files_sha256', 'TGLExt/QuedaSemGeometria.lean'],
-395493                'op': 'igual',
-395494                'valor': '0ffce7f1d564d271fbc7844eac03a59550beced4e368b0906ffa3fa17ada7f48',
-395495                'estatuto': '[REAL]'},
-395496               {'id': 'u16',
-395497                'descricao': 'a composicao da pedra QuedaSemGeometria depende do trio e de nada alem (tamanho da lista de axiomas)',
-395498                'onde': 'kf',
-395499                'caminho': ['axiom_report', 'TGLExt.QuedaSemGeometria.a_queda_sem_geometria'],
-395500                'op': 'tamanho_igual',
-395501                'valor': 3,
-395502                'estatuto': '[REAL]'},
-395503               {'id': 'u17',
-395504                'descricao': 'o compilador emite a composicao da pedra EsperancaCondicional no modulo dela (TGL_DECL_SOURCE)',
-395505                'onde': 'kf',
-395506                'caminho': ['declaration_sources_v394', 'TGLExt.EsperancaCondicional.esperanca_condicional_e_nome'],
-395507                'op': 'igual',
-395508                'valor': 'TGLExt/EsperancaCondicional.lean',
-395509                'estatuto': '[REAL]'},
-395510               {'id': 'u18',
-395511                'descricao': 'o compilador emite a ESTRELA da pedra EsperancaCondicional no modulo dela (TGL_DECL_SOURCE)',
-395512                'onde': 'kf',
-395513                'caminho': ['declaration_sources_v394', 'TGLExt.EsperancaCondicional.the_name_of_the_unit_is_the_diagonal_expectation'],
-395514                'op': 'igual',
-395515                'valor': 'TGLExt/EsperancaCondicional.lean',
-395516                'estatuto': '[REAL]'},
-395517               {'id': 'u19',
-395518                'descricao': "a pedra EsperancaCondicional no kernel do rito e' EXATAMENTE a que o registro pina (sha256 da fonte)",
-395519                'onde': 'kf',
-395520                'caminho': ['formal_files_sha256', 'TGLExt/EsperancaCondicional.lean'],
-395521                'op': 'igual',
-395522                'valor': '8579115333f84428751d0070579de425f3de6958ee5931e3d21214aec2890c2a',
-395523                'estatuto': '[REAL]'},
-395524               {'id': 'u20',
-395525                'descricao': 'a composicao da pedra EsperancaCondicional depende do trio e de nada alem (tamanho da lista de axiomas)',
-395526                'onde': 'kf',
-395527                'caminho': ['axiom_report', 'TGLExt.EsperancaCondicional.esperanca_condicional_e_nome'],
-395528                'op': 'tamanho_igual',
-395529                'valor': 3,
-395530                'estatuto': '[REAL]'}],
-395531    'erratas': [{'ao_lado_de': 'o registro falsidade_da_inercia_v401 e o spec cunhagens_v401 (e a secao «A falsidade (simulacro) da inércia» do artigo da v401): '
-395532                               "a hipotese nomeada «H_tau (tau e' a massa de Newton e a metrica de Einstein) [OPEN], que nenhum teorema usa»",
-395533                 'dizia': "«H_tau (tau e' a massa de Newton e a metrica de Einstein) [OPEN], que nenhum teorema usa» (v401); a ORDEM 025 ao Codex «tenta tipa-la "
-395534                          'pela frente de luz de Bisognano-Wichmann».',
-395535                 'agora': "E1 -- H_tau na forma literal («tau e' a massa de Newton e a metrica de Einstein», como a v401 a escreveu) e' REFUTADA no kernel: "
-395536                          "positive_weight_cannot_be_invariant_mass (um peso positivo que escala por e^{-s} nunca e' invariante na propria orbita) e "
-395537                          "lift_mass_not_selected (dois invariantes mu^2 distintos dao duas realizacoes equivariantes DISTINTAS com o MESMO p+). tau so' pode "
-395538                          "ser p+ (a energia da frente de luz) e a massa e' dado livre. H_tau decompoe-se em pendencias NOMEADAS [OPEN]: H_BW (a rapidez e' o "
-395539                          "tempo modular de Bisognano-Wichmann, 2 pi), H_cal (este p+ e' a energia de UM corpo; a escolha de mu^2), H3 (Clausius em toda direcao "
-395540                          'nula) e as dividas do adendo de 03-04/09 (a positividade completa da a metrica induzida (4,0), nao (1,3); rank c = 4, o H2 nao sai de '
-395541                          'graca)',
-395542                 'lacuna_de_fidelidade': 'a forma literal de H_tau foi escrita sem a verificacao que o kernel permite: um peso positivo que escala por e^{-s} '
-395543                                         "nunca e' invariante e a lei de escala deixa a massa livre, logo tau nao pode ser a massa de Newton; o que a ordem "
-395544                                         "pediu (tipar a ponte) deu resposta parcial e correta, e a letra da v401 e' que ficou larga demais",
-395545                 'estatuto': '[REAL: os dois teoremas estao no kernel desta versao, lidos a cada rito; o exame independente de 26/10 recompilou a ponte no '
-395546                             'kernel v401, rc 0, 40 #print axioms no trio, .olean identico]',
-395547                 'assinatura': 'gerencia c1, em nome proprio, 26/10/2026'},
-395548                {'ao_lado_de': 'PonteDaEscalaDual.lean (cabecalho, sha16 0e55b6e448adbd91): «Inertial means fixed by every boost, not force-free inertial '
-395549                               'motion» e a lacuna «or the dual action with the BW modular group»',
-395550                 'dizia': "o cabecalho diz, em ingles, que a ponte nao identifica a acao dual com o grupo modular de BW e que Inertial nao e' movimento livre; a "
-395551                          'lacuna ficou como frase, nao como hipotese nomeada.',
-395552                 'agora': "E2 -- «Inertial» nesta instancia (momentumScaling) e' o VETOR ZERO (fixo por todo boost: p+ = 0 e p- = 0), nao «movimento livre»: a "
-395553                          "leitura de que a inercia implica p+ = 0 nao e' fisica da primeira lei; a lacuna de que a rapidez nao e' automaticamente o tempo "
-395554                          "modular de BW e' H_BW, NOMEADA [OPEN]",
-395555                 'lacuna_de_fidelidade': "o modulo nao nomeou H_BW (o proprio BisognanoWichmann.lean ja' escreve a costura: sigma_t = Ad(exp(-2 pi t i K)); a "
-395556                                         "identificacao K = gerador do boost da cunha e' Bisognano-Wichmann [KNOWN, 1975/76]); falta so' NOMEA-LA",
-395557                 'estatuto': "[REAL: Inertial momentumScaling v implica v = 0 e' exemplo compilado pelo revisor; H_BW e' [OPEN] e [KNOWN] na literatura]",
-395558                 'assinatura': 'gerencia c1, em nome proprio, 26/10/2026'},
-395559                {'ao_lado_de': 'a leitura possivel de rest_energy_eq_mc2 como se E = mc^2 fosse composta da escala',
-395560                 'dizia': "(nao houve texto da v401 a corrigir: a ressalva e' preventiva, do exame independente: o teorema tem o nome de uma formula famosa).",
-395561                 'agora': "E3 -- nunca ler como E = mc^2 composta da escala: rest_energy_eq_mc2 e' algebra real com premissas explicitas (casca, repouso, E >= "
-395562                          "0, m >= 0; c > 0 nao e' usado); a composicao e' lift_rest_energy (c = 1), do REPOUSO, condicionada a mu^2 e a tau = m",
-395563                 'lacuna_de_fidelidade': "o nome do teorema sugere mais do que ele prova: a prova e' nlinarith puro, nada do kernel entra, c > 0 nao e' usado; "
-395564                                         'instanciado com E = 2, m = 2, c = 1 sem nenhum termo TGL',
-395565                 'estatuto': "[REAL: o revisor instanciou o teorema sem termo TGL; a composicao com a escala e' lift_rest_energy]",
-395566                 'assinatura': 'gerencia c1, em nome proprio, 26/10/2026'},
-395567                {'ao_lado_de': 'a proveniencia da entrega do Codex (ORDEM 025: BUILD.log, BUILD_RECEIPT.json)',
-395568                 'dizia': 'a entrega compilou contra o kernel do Nos v400 e contra a copia superada da pedra FalsidadeDaInercia (8a3a1c0baa8b7faf).',
-395569                 'agora': 'E4 -- proveniencia: a entrega do Codex compilou contra o kernel do Nos v400 e contra a copia superada da pedra FalsidadeDaInercia '
-395570                          "(8a3a1c0baa8b7faf, so' docstrings diferem); o revisor recompilou no kernel v401 com a pedra instalada (9f6efcb2a0987e18): rc 0, 40 "
-395571                          '#print axioms no trio, .olean identico',
-395572                 'lacuna_de_fidelidade': 'a proveniencia dizia v400 e uma pedra superada; o codigo (sem comentarios) e os imports sao identicos aos da pedra '
-395573                                         "instalada (9f6efcb2a0987e18), so' docstrings diferem; a recompilacao no kernel v401 resolve a diferenca",
-395574                 'estatuto': '[REAL: recompilacao do revisor em C:/t/k402x, 2 min 38 s; a entrega medira 399,65 s]',
-395575                 'assinatura': 'gerencia c1, em nome proprio, 26/10/2026'}],
-395576    'limites': ['[REAL] a ponte do Codex entrou como o arquivo .lean, byte a byte, sem edicao (condicao C1); as pedras QuedaSemGeometria e EsperancaCondicional '
-395577                'COMPOEM por citacao termos que o kernel ja tem e nao acrescentam matematica nova alem da cola listada nos cabecalhos; os NOMES dos tres modulos '
-395578                'e dos cinco registros da v402 sao PROVISORIOS: o operador nomeia',
-395579                '[INPUT] as tres inscricoes de 26/10 (sha16 5d3976cd0cc10dc8, 36cfa0027565dcff e a1c4bae4a87aa173) sao falas do operador, com a grafia dele '
-395580                "(«gemétrica», «relaxamaneto», «geomtria»); «é isso, faça a prova, prossiga.» (sha16 a1c4bae4a87aa173) e' a fala; a LISTA do que foi aprovado (a "
-395581                "rota da queda com IsotropicPost nomeada, o Nome como nameOp) e' a que a gerencia c1 apresentou a ele [DECLARADO]",
-395582                '[ONTO/INPUT] a PERGUNTA «o Um posto tem direcao?» e a RESPOSTA «a seta da queda da fase, nao do espaco» (26/10/2026) nao tem arquivo verbatim '
-395583                "no acervo desta cadeia: sao registradas como a gerencia c1 as guardou [DECLARADO]; a base verbatim e' a fala de sha16 36cfa0027565dcff («então "
-395584                'tem direção, mas não é gemétrica»)',
-395585                '[OPEN] H_BW, H_cal, H3, a assinatura (a positividade completa da a metrica induzida (4,0), nao (1,3)) e rank c = 4; IsotropicPost no atlas '
-395586                "curvo; a dimensao 3; a instancia do contorno com sin^2(theta_M) otima; o caso III1; a RG e' o limite classico, nao rival; beta nao renormaliza "
-395587                'G',
-395588                "validade no kernel nao e' creditacao; o gate nao se move; nenhuma bandeira do gate depende das pedras"],
-395589    'diz': ['as 3 inscricoes de 26/10 (falas do operador) estao embutidas por sha256, cada uma conferida contra o arquivo de origem na preparacao',
-395590            'as tres pedras estao no kernel do rito, no trio, com as bandeiras e a proveniencia nos modulos delas; a composicao e a estrela de cada uma sao '
-395591            'lidas deste kernel',
-395592            'os tres registros com funcao selaram neste rito, e o quadro do topo (teste_de_veracidade_fase9_v397), o selo pela propria tecnologia (v399) e a '
-395593            'falsidade da inercia (v401) seguem selados',
-395594            'as erratas E1 a E4 da integracao da ponte estao registradas ao lado, em nome proprio da gerencia c1; as decisoes D11 a D16 da gerencia estao '
-395595            'registradas, ratificaveis pelo operador'],
-395596    'nao_diz': ['que o kernel prove as falas do operador (elas sao INPUT/ONTO)',
-395597                'que a ponte prove Newton, a assinatura (1,3) ou rank c = 4',
-395598                "que o testemunho ou a ratificacao seja creditacao: validade no kernel nao e' creditacao",
-395599                'que isto seja um teste: nao ha desfecho experimental',
-395600                'que a gravidade quantica esteja creditada na natureza'],
-395601    'leituras_do_operador': [{'trecho': 'ainda não sei se fizemos a tipagem no um.py',
-395602                              'estatuto': '[INPUT do operador, verbatim 26/10/2026, sha16 5d3976cd0cc10dc8]'},
-395603                             {'trecho': 'esperança condicional=nome', 'estatuto': '[INPUT do operador (a equacao), verbatim 26/10/2026, sha16 5d3976cd0cc10dc8]'},
-395604                             {'trecho': 'o Um quando se põe realiza a operação "input"',
-395605                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395606                             {'trecho': 'ao se inscrever, ele cai. a fase cai.',
-395607                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395608                             {'trecho': 'então tem direção, mas não é gemétrica',
-395609                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395610                             {'trecho': 'é a operação da entrega (entrega=custas), opera o relaxamaneto',
-395611                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395612                             {'trecho': 'a queda que eu quero traduzir não é força também',
-395613                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395614                             {'trecho': 'porque vc sabe que tem um chão, então relaxa',
-395615                              'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395616                             {'trecho': 'como explicar queda sem geomtria?', 'estatuto': '[INPUT/ONTO do operador, verbatim 26/10/2026, sha16 36cfa0027565dcff]'},
-395617                             {'trecho': 'é isso, faça a prova, prossiga.',
-395618                              'estatuto': '[INPUT do operador (aprova a rota), verbatim 26/10/2026, sha16 a1c4bae4a87aa173]'}],
-395619    'extras': {'assinatura': 'gerencia c1, em nome proprio, 26/10/2026',
-395620               'autoria_das_cunhagens': 'Luiz Antonio Rotoli Miguel',
-395621               'pedras': ['TGLExt.PonteDaEscalaDual', 'TGLExt.QuedaSemGeometria', 'TGLExt.EsperancaCondicional'],
-395622               'teoremas': {'ponte': 'TGLExt.PonteDaEscalaDual.core_positive_realization_exists',
-395623                            'queda': 'TGLExt.QuedaSemGeometria.a_queda_sem_geometria',
-395624                            'esperanca': 'TGLExt.EsperancaCondicional.esperanca_condicional_e_nome'},
-395625               'estrelas': {'ponte': 'TGLExt.PonteDaEscalaDual.lift_mass_not_selected',
-395626                            'queda': 'TGLExt.QuedaSemGeometria.the_fall_is_strictly_anti',
-395627                            'esperanca': 'TGLExt.EsperancaCondicional.the_name_of_the_unit_is_the_diagonal_expectation'},
-395628               'bandeiras': {'ponte': 'ext_pde402_0005', 'queda': 'ext_qsg402_0040', 'esperanca': 'ext_ecn402_0002'},
-395629               'n_bandeiras': 118,
-395630               'n_bandeiras_por_pedra': {'ponte': 40, 'queda': 60, 'esperanca': 18},
-395631               'cunhagens_embutidas': 3,
-395632               'autor_de_cada_inscricao': {'5d3976cd0cc10dc8': 'operador', '36cfa0027565dcff': 'operador', 'a1c4bae4a87aa173': 'operador'},
-395633               'decisoes_da_gerencia': {'D1': 'RATIFICADO pelo operador (25/10/2026, «Ratifico tudo.»): os nomes antes provisorios ficam DEFINITIVOS (a pedra '
-395634                                              'Testemunho e os registros selo_pela_propria_tecnologia_v399, declaracao_do_operador_v399, '
-395635                                              'teste_de_veracidade_fase9_v397, sonico_v398, afinacao_das_cordas_v398)',
-395636                                        'D2': '[LEGAL] publicar o bloco embutido e as adaptacoes (centro 96, ids derivados, rint, tabela de codigos, auditoria): '
-395637                                              'decisao do operador com a agente de PI; a instalacao espera essa decisao',
-395638                                        'D3': 'perfil ACOM-INT-C96-Q8 (centro 96, Q=8), com o rint ao reticulado inteiro declarado como ADAPTACAO FORA da '
-395639                                              'patente',
-395640                                        'D4': "a recusa do selo ACOM SO' REGISTRA (AVISO, all_verified False, entra em not_sealed_this_run.formais): o SHA-256 "
-395641                                              "segue soberano e o rito nao e' derrubado",
-395642                                        'D5': 'o sidecar um_absoluto_selo_acom.json entra na custodia (o handoff o lista)',
-395643                                        'D6': "o texto do artigo e' o da secao «O testemunho de dois: o selo pela propria tecnologia» (base: secao 6 do patch), "
-395644                                              'com os estatutos; o quadro dos 4,44 PERMANECE no topo',
-395645                                        'D7': 'RATIFICADO pelo operador (25/10/2026): a leitura das duas faces (P, I-P) = (a leitura do operador, o registro do '
-395646                                              'um.py), antes leitura da gerencia [ONTO] a ratificar',
-395647                                        'D8': 'a pedra se chama «falsidade (simulacro) da inercia» (nome DADO pelo operador, 25/10/2026); no codigo '
-395648                                              '`FalsidadeDaInercia` (identificador Lean nao admite acento nem parenteses)',
-395649                                        'D9': "o B(n) da v401 e' um PASSO SIMPLES v400 -> v401: a Bancada de producao JA pina a v400 (B9); o recibo pre_selo e' "
-395650                                              'GERADO e PINADO antes da instalacao, em ensaio contra a producao (nada gravado nela)',
-395651                                        'D10': "a errata ao lado da leitura do escriba no ADENDO de 03-04/09 e' da gerencia c1, em nome proprio: «w(I)=1 e a "
-395652                                               "INERCIA» fica SUPERADA; o arquivo do adendo NAO e' tocado (seu sha esta pinado)",
-395653                                        'D11': "o CHAO e' o POSTO (peso 1 = omega(I), o corte a = 0, the_floor_fixes_the_cut; na Fundacao «o piso limita», "
-395654                                               "cunhagem de 07/10), NUNCA o infimo 0: o 0 e' o abismo (sem fundo) e «a consequencia da poda» (recorte de 25/10); "
-395655                                               "a queda de que fala a fala («porque vc sabe que tem um chão, então relaxa») e' a queda do que NAO e' o posto "
-395656                                               '[decisao da gerencia c1, 26/10/2026; ratificavel pelo operador]',
-395657                                        'D12': 'IsotropicPost fica como hipotese NOMEADA (o operador ratificou a rota com «é isso, faça a prova, prossiga.»): a '
-395658                                               "isotropia e' CARGA, nao enfeite (AuditF23Flat.s8_h3_is_load_bearing: a H3 falha com fonte anisotropica); o 1 + 3 "
-395659                                               "fica como leitura [ONTO]; a dimensao 3 NAO e' provada [decisao da gerencia c1, 26/10/2026]",
-395660                                        'D13': "o Nome e' nameOp (a esperanca condicional, o OPERADOR que le: unital, idempotente, memoria-subalgebra); o "
-395661                                               "projetor de Jones e' a MESMA coisa vista como projetor no espaco GNS (a compressao pelo espelho) e o posto e' o "
-395662                                               'PESO que ela preserva (E(1) = 1): tres faces de um objeto fixo, nao tres definicoes; o kernel prova as LIGACOES, '
-395663                                               'nao uma igualdade de tipos [decisao da gerencia c1, 26/10/2026]',
-395664                                        'D14': "o B(n) da v402 e' um PASSO SIMPLES v401 -> v402: a Bancada de producao JA pina a v401 (B10); o recibo pre_selo "
-395665                                               "e' GERADO e PINADO antes da instalacao, em ensaio contra a producao (nada gravado nela)",
-395666                                        'D15': "a ponte do Codex (ORDEM 025) entra SO' como o arquivo .lean (condicao C1 do exame: nenhum outro arquivo da "
-395667                                               "entrega e' copiado), byte a byte, sem edicao; as erratas E1-E4 vao ao lado, no registro, no artigo e no handoff; "
-395668                                               "nenhum modulo ja' instalado e' editado",
-395669                                        'D16': 'os nomes dos tres modulos (PonteDaEscalaDual, QuedaSemGeometria, EsperancaCondicional) e dos cinco registros da '
-395670                                               'v402 sao PROVISORIOS: o operador nomeia'},
-395671               'erratas_E1_a_E4': ["E1 -- H_tau na forma literal («tau e' a massa de Newton e a metrica de Einstein», como a v401 a escreveu) e' REFUTADA no "
-395672                                   "kernel: positive_weight_cannot_be_invariant_mass (um peso positivo que escala por e^{-s} nunca e' invariante na propria "
-395673                                   'orbita) e lift_mass_not_selected (dois invariantes mu^2 distintos dao duas realizacoes equivariantes DISTINTAS com o MESMO '
-395674                                   "p+). tau so' pode ser p+ (a energia da frente de luz) e a massa e' dado livre. H_tau decompoe-se em pendencias NOMEADAS "
-395675                                   "[OPEN]: H_BW (a rapidez e' o tempo modular de Bisognano-Wichmann, 2 pi), H_cal (este p+ e' a energia de UM corpo; a escolha "
-395676                                   'de mu^2), H3 (Clausius em toda direcao nula) e as dividas do adendo de 03-04/09 (a positividade completa da a metrica '
+407795      import datetime as _dt411, hashlib as _h411, io as _io411, json as _j411, math as _m411, re as _re
+407796      t_ = t_ if t_ is not None else _V411_H0DN_TEXT
+407797      insumos_ = insumos_ if insumos_ is not None else _V411_H0DN_INSUMOS
+407798      insumos_v410_ = insumos_v410_ if insumos_v410_ is not None else globals().get("_V410_H0DN_INSUMOS")
+407799      v410_ = v410_ if v410_ is not None else {"veredito_h0dn": globals().get("veredito_h0dn"), "contrato": globals().get("_V410_H0DN_CONTRACT")}
+407800      tol_ = float(c_["tolerancias"]["recalculo"]); tolK_ = float(c_["tolerancias"]["K"])
+407801      sha_ = lambda b_: _h411.sha256(b_).hexdigest()
+407802      raw_ = _v411_h0dn_decode(c_, insumos_, insumos_v410_)
+407803      N_ = c_["nomes"]
+407804      pinos_ = _j411.loads(raw_[N_["pinos"]].decode("utf-8"))
+407805      emb_ = _j411.loads(raw_[N_["resultado"]].decode("utf-8")); er_ = emb_["resultado"]
+407806      prereg_ = raw_[N_["pre_registro"]].decode("utf-8").replace("\r\n", "\n")
+407807      mods_ = _v411_h0dn_carregar_codigo(raw_, c_)
+407808      ab_ = mods_["abertura_v411"]; ve_ = mods_["veredito_v411"]; np_ = ab_.np
+407809      # ---- c1 os pinos: cada insumo embutido == o pino de producao correspondente; o executor so' como texto; o sha256 dos proprios pinos == o do contrato; nada lido do disco sob a pasta vedada
+407810      pmap_ = c_["pinos_por_campo"]
+407811      p1_ = {campo_: {"nome": nome_, "sha256_ok": sha_(raw_[nome_]) == pinos_[campo_]["sha256"]} for campo_, nome_ in pmap_.items()}
+407812      for arq_ in c_["ordem_dos_modulos"]:
+407813          p1_["codigo:" + arq_] = {"nome": arq_, "sha256_ok": sha_(raw_[arq_]) == pinos_["codigo"][arq_]}
+407814      exe_ = c_["executor"]
+407815      p1_["codigo:" + exe_["nome"]] = {"nome": exe_["nome"], "so_como_texto": True, "sha256_ok": pinos_["codigo"].get(exe_["nome"]) == exe_["sha256"]}
+407816      _nrm = lambda p__: str(p__).replace("/", "\\").lower().rstrip("\\")
+407817      vedada_ = _nrm(c_["pasta_vedada"])
+407818      sob_vedada_ = sorted({p__ for p__ in (tocados_ or []) if _nrm(p__).startswith(vedada_)})
+407819      c1_ok_ = (all(v_["sha256_ok"] for v_ in p1_.values()) and len(p1_) == len(pmap_) + len(c_["ordem_dos_modulos"]) + 1 and sha_(raw_[N_["pinos"]]) == c_["insumos"][N_["pinos"]]["sha256"]
+407820                and tocados_ is not None and not sob_vedada_)
+407821      # ---- c2 o pre-registro: o sha256 do pino; o estado TEXTO_FINAL_PARA_SELAR__NADA_ABERTO; cita o sha256 do literal dos vereditos
+407822      c2_ok_ = (sha_(raw_[N_["pre_registro"]]) == pinos_["pre_registro"]["sha256"] and ("`" + c_["estado_do_pre_registro"] + "`") in prereg_.split("\n## 1.")[0]
+407823                and sha_(raw_[N_["ramos"]]) in prereg_ and sha_(raw_[N_["ramos"]]) == pinos_["ramos"]["sha256"])
+407824      # ---- c3 a ordem dos atos, lida dos recibos embutidos
+407825      pub_ = _j411.loads(raw_[N_["recibo_publicacao"]].decode("utf-8")); pubr_ = _j411.loads(raw_[N_["recibo_publicacao_resultado"]].decode("utf-8"))
+407826      pv_ = _j411.loads(raw_[N_["pre_voo"]].decode("utf-8")); rab_ = _j411.loads(raw_[N_["recibo_abertura"]].decode("utf-8"))
+407827      _ts = lambda s_: _dt411.datetime.fromisoformat(str(s_).replace("Z", "+00:00"))
+407828      _push = lambda r_: [p__ for p__ in ((r_.get("github") or {}).get("push") or []) if p__.get("after") == r_.get("commit") and p__.get("ref") == "refs/heads/main"]
+407829      pp_, pr_ = _push(pub_), _push(pubr_)
+407830      atos_ = {"commit_do_pre_registro": pub_.get("commit"), "push_do_pre_registro_utc": pp_[0]["timestamp"] if pp_ else None, "inicio_da_abertura_utc": rab_.get("inicio_utc"), "fim_da_abertura_utc": rab_.get("fim_utc"),
+407831               "commit_do_resultado": pubr_.get("commit"), "push_do_resultado_utc": pr_[0]["timestamp"] if pr_ else None, "commit_do_pre_voo": pv_.get("commit"), "repositorio": pub_.get("repositorio")}
+407832      n_conf_ = sum(1 for v_ in (pv_.get("arquivos_pinados_publicos") or {}).values() if v_.get("confere") is True)
+407833      n_falha_ = sum(1 for v_ in (pv_.get("arquivos_pinados_publicos") or {}).values() if v_.get("confere") is False)
+407834      try:
+407835          ordem_ok_ = bool(pp_ and pr_ and _ts(atos_["push_do_pre_registro_utc"]) < _ts(atos_["inicio_da_abertura_utc"]) < _ts(atos_["push_do_resultado_utc"]))
+407836      except Exception:   # noqa: BLE001
+407837          ordem_ok_ = False
+407838      c3_ok_ = (ordem_ok_ and pv_.get("commit") == pub_.get("commit") and pv_.get("commit") == rab_.get("commit_publico") and n_conf_ == int(c_["n_pinados_do_pre_voo"]) and n_falha_ == 0
+407839                and rab_.get("rc") == 0 and (rab_.get("saida") or {}).get("sha256") == sha_(raw_[N_["resultado"]]) and rab_.get("saida_confere_com_o_sha256_ao_lado") is True
+407840                and (rab_.get("pre_voo") or {}).get("sha256") == sha_(raw_[N_["pre_voo"]]) and (rab_.get("ordem_do_operador") or {}).get("sha256") == c_["fala_da_ordem_de_abrir"]["sha256"]
+407841                and (pubr_.get("resultado") or {}).get("sha256_raw") == sha_(raw_[N_["resultado"]]) and pubr_.get("commit_anterior") == pub_.get("commit")
+407842                and (pv_.get("chaves_do_manifesto") or {}).get("pinos_de_producao") == sha_(raw_[N_["pinos"]]) and (pv_.get("chaves_do_manifesto") or {}).get("texto_final") == sha_(raw_[N_["pre_registro"]]))
+407843      # ---- c4 a integridade de desenho (o modulo pinado, sobre os insumos embutidos)
+407844      rede_ = ab_.carregar_rede(raw_[N_["rede"]]); cong_ = ab_.carregar_congelado(raw_[N_["congelado"]]); s0_ = ab_.carregar_s0(raw_[N_["s0"]]); bg_ = ab_.carregar_bg(raw_[N_["bg"]])
+407845      ramos_ = _j411.loads(raw_[N_["ramos"]].decode("utf-8"))
+407846      try:
+407847          integ_ = ab_.conferir_integridade(rede_, cong_, s0_, bg_, ramos_); c4_ok_ = isinstance(integ_, dict) and integ_.get("model_names") == list(c_["modelos"])
+407848      except ValueError as e_:
+407849          integ_ = {"erro": str(e_)[:200]}; c4_ok_ = False
+407850      # ---- c5 o portao 1 recalculado (alvos lidos do README embutido pelo proprio modulo; a impressao digital do pino)
+407851      alvos_ = ab_.ler_alvos_readme(raw_[N_["readme"]], pinos_["readme"]["sha256"]); alvos_["fp"] = float(pinos_["alvo_fp"])
+407852      y_ = np_.load(_io411.BytesIO(raw_[N_["vetor"]]), allow_pickle=False)[pinos_["vetor"]["chave"]]
+407853      res_ = _v411_h0dn_json(ab_.abrir(y_, rede_, cong_, s0_, bg_, alvos_, ramos_, emenda=pinos_["emenda"]))
+407854      p1r_ = res_.get("portao_1") or {}
+407855      c5_ok_ = (res_.get("portao_1_ok") is True and (p1r_.get("1b") or {}).get("reproduz") is True and (p1r_.get("1d") or {}).get("ok") is True and (p1r_.get("1c") or {}).get("ok") is True
+407856                and all(emb_["alvos"].get(k_) == alvos_.get(k_) for k_ in ("H0", "sig", "chi2", "ndof", "fp", "sha256")) and pinos_["vetor"].get("convencao") == c_["convencao_do_vetor"])
+407857      # ---- c6 o recalculo e' o resultado da abertura (t, z_null, z_tgl dos dois modelos, a norma do suporte e D_s0 a 1e-9; ramo, desfecho e cabeca identicos nas duas linhas)
+407858      est_r_, est_e_ = res_.get("estatistica") or {}, er_.get("estatistica") or {}
+407859      c6_num_ = {k_: _v411_h0dn_compara(est_r_.get(k_), est_e_.get(k_), tol_) for k_ in ("t", "z_null", "z_tgl", "support_l2", "D_s0")}
+407860      lin_ = lambda r_, k_: {x_: (r_.get(k_) or {}).get(x_) for x_ in ("ramo", "outcome", "cabeca", "modelo")}
+407861      c6_ok_ = (all(v_[0] for v_ in c6_num_.values()) and len(est_r_.get("z_null") or []) == 2 and lin_(res_, "veredito") == lin_(er_, "veredito")
+407862                and lin_(res_, "linha_ao_lado_cefeidas_livres") == lin_(er_, "linha_ao_lado_cefeidas_livres"))
+407863      zn_, zt_, D_ = list(est_r_.get("z_null") or [None, None]), list(est_r_.get("z_tgl") or [None, None]), list(est_r_.get("D_s0") or [None, None])
+407864      # ---- c12 a guarda de finitude (antes de ler o veredito): os Z do recalculo sao finitos; controles negativos com NaN e infinito sao RECUSADOS; a funcao pinada com NaN cairia calada num ramo (a razao da guarda)
+407865      def _recusa_(a_, b_):
+407866          try:
+407867              _v411_h0dn_guarda_finitude(a_, b_); return False
+407868          except ValueError:
+407869              return True
+407870      try:
+407871          finito_ = _v411_h0dn_guarda_finitude(zn_, zt_)
+407872      except ValueError:
+407873          finito_ = False
+407874      ctl12_ = {"nan_no_z_null": _recusa_(float("nan"), 0.0), "inf_no_z_tgl": _recusa_(1.0, float("inf")), "menos_inf_no_z_null": _recusa_(float("-inf"), 0.0), "nan_na_lista": _recusa_([1.0, float("nan")], [0.0, 0.0]),
+407875                "texto_no_lugar_do_numero": _recusa_("6.1", 0.0)}
+407876      nan_calado_ = ve_.veredito_h0dn_v411(float("nan"), 0.0, float(D_[0] if D_[0] is not None else 6.0), True, ramos_)
+407877      c12_ok_ = bool(finito_ is True and all(ctl12_.values()) and nan_calado_[2] != 1 and sha_(raw_["veredito_v411.py"]) == pinos_["codigo"]["veredito_v411.py"])
+407878      # ---- c7 o primario: o ramo e a cabeca (montada aqui das PARTES do literal, com n = parte inteira de Z contra o nulo, por conta propria)
+407879      V_ = ramos_["vereditos"]
+407880      n_ = int(_m411.floor(float(zn_[0]))) if finito_ else None
+407881      cab_montada_ = ("".join(V_["leitura_partes"]) % n_) if n_ is not None else None
+407882      v0_ = res_.get("veredito") or {}; v1_ = res_.get("linha_ao_lado_cefeidas_livres") or {}
+407883      c7_ok_ = (finito_ is True and v0_.get("ramo") == c_["esperado_do_resultado"]["ramo_primario"] == (er_.get("veredito") or {}).get("ramo") and v0_.get("cabeca") == cab_montada_
+407884                and v0_.get("cabeca") == (er_.get("veredito") or {}).get("cabeca") and v0_.get("modelo") == c_["modelos"][0] and v0_.get("outcome") == "NOT_FALSIFIED"
+407885                and float(zn_[0]) >= float(ramos_["limiar"]) and abs(float(zt_[0])) <= float(ramos_["compat_95"]))
+407886      # ---- c9 os estresses e a coerencia recalculados == os do resultado (a 1e-9): (i) tau e os dois Z; (ii) as tres ancoras; (iii) B = 0,02 e 0,05; os oito pares de coerencia
+407887      c9_est_ = _v411_h0dn_compara(res_.get("estresse"), er_.get("estresse"), tol_)
+407888      c9_coe_ = _v411_h0dn_compara(res_.get("coerencia"), er_.get("coerencia"), tol_)
+407889      c9_dec_ = _v411_h0dn_compara(res_.get("decomposicao"), er_.get("decomposicao"), tol_)
+407890      est_ = res_.get("estresse") or {}
+407891      c9_ok_ = (c9_est_[0] and c9_coe_[0] and c9_dec_[0] and len(res_.get("coerencia") or {}) == int(c_["n_pares_de_coerencia"])
+407892                and set(((est_.get("ii_ancora_unica") or {}).get("ancoras") or {})) == set(c_["ancoras"]) and all(("b_%g" % b_) in (est_.get("iii_vies_por_hospedeira") or {}) for b_ in c_["grade_B"])
+407893                and isinstance((est_.get("i_tau_por_linha") or {}).get("tau_hat"), float))
+407894      # ---- c10 a lei: K e log10 K de beta em runtime, com Omega_m, Omega_r e z* do BG1 embutido; iguais ao logK do estimador S0 e ao K do registro da v410 deste rito
+407895      lei_ = bg_["law"]; Om_ = float(lei_["frozen_Omega_m"]); Or_ = float(lei_["frozen_Omega_r"]); zs_ = float(lei_["z_star"])
+407896      E_ = _m411.sqrt(1.0 + Om_ * ((1.0 + zs_) ** 3 - 1.0) + Or_ * ((1.0 + zs_) ** 4 - 1.0)); K_ = E_ ** (2.0 * beta_ / 3.0); logK_ = _m411.log10(K_)
+407897      v410v_ = ((core_.get("h0dn_bg1_v410") or {}).get("values") or {})
+407898      c10_ok_ = (0.0 < beta_ < 1.0 and abs(logK_ - float(s0_["logK"])) < tolK_ and abs(logK_ - float(bg_["logK"])) < tolK_ and abs(K_ - float(bg_["K"])) < tolK_
+407899                 and isinstance(v410v_.get("K"), (int, float)) and abs(K_ - float(v410v_["K"])) < tolK_ and isinstance(v410v_.get("log10K"), (int, float)) and abs(logK_ - float(v410v_["log10K"])) < tolK_ and lei_["form"] == c_["lei"]["form"])
+407900      km_ = {"H0_fundo": float(bg_["H0"]), "previsao_de_K_para_o_local": float(bg_["H0"]) * K_, "lido_primario": float(bg_["H0"]) * 10 ** float((est_r_.get("t") or [0, 0])[0]),
+407901             "lido_cefeidas_livres": float(bg_["H0"]) * 10 ** float((est_r_.get("t") or [0, 0])[1]), "publicado_pela_colaboracao": float(alvos_["H0"]), "desvio_publicado": float(alvos_["sig"])}
+407902      # ---- c11 a emenda as claras: (a) a funcao CONGELADA da v410 (a do um.py) com os Z observados e o vetor fora do suporte devolve o ramo 1 antigo; (b) o literal da v411 so' difere do da v410 pelas insercoes da marca;
+407903      #      (c) nos vetores deterministicos da v410, com o portao 1 passando, a funcao da v411 devolve os mesmos ramos 2 a 6 que a da v410
+407904      f410_, c410_ = v410_.get("veredito_h0dn"), v410_.get("contrato") or {}
+407905      r410_ = c410_.get("ramos") or {}
+407906      c11_ = {}
+407907      try:
+407908          a1_ = f410_(zn_[0], zt_[0], D_[0], False, False, r410_); a2_ = f410_(zn_[0], zt_[0], D_[0], True, False, r410_); a3_ = f410_(zn_[0], zt_[0], D_[0], False, True, r410_)
+407909          c11_["a"] = {"as_duas_clausulas": list(a1_), "so_fora_do_suporte": list(a2_), "so_covariancia_aberta": list(a3_), "ok": a1_[2] == a2_[2] == a3_[2] == 1}
+407910          marcas_ = list(c_["marcas_da_emenda"])
+407911          def _sem_marca_(s_):
+407912              for mk_ in marcas_:
+407913                  s_ = s_.replace(mk_, "")
+407914              return s_
+407915          def _folhas_(x_, cam_=""):
+407916              if isinstance(x_, dict):
+407917                  return [f__ for k_ in sorted(x_) for f__ in _folhas_(x_[k_], cam_ + "/" + k_)]
+407918              if isinstance(x_, (list, tuple)):   # (o contrato da v410 traz tuplas; o literal da v411, listas: a forma e' a mesma)
+407919                  return [f__ for i_, y__ in enumerate(x_) for f__ in _folhas_(y__, cam_ + "[%d]" % i_)]
+407920              return [(cam_, x_)]
+407921          f11_, f10_ = _folhas_(ramos_), _folhas_(r410_)
+407922          mud_ = [c__ for (c__, x_), (c2__, y__) in zip(f11_, f10_) if x_ != y__]
+407923          ok_b_ = ([c__ for c__, _ in f11_] == [c__ for c__, _ in f10_] and all((x_ == y__) if not isinstance(x_, str) else (_sem_marca_(x_) == y__) for (_, x_), (_, y__) in zip(f11_, f10_))
+407924                   and len(mud_) >= 1 and all(isinstance(dict(f11_)[c__], str) for c__ in mud_))
+407925          c11_["b"] = {"folhas": len(f11_), "folhas_que_mudam": mud_, "ok": bool(ok_b_)}
+407926          Dp_ = {m_: float(cong_["logK"]) / float(cong_["sd_null"][i_]) for i_, m_ in enumerate(cong_["model_names"])}
+407927          vt_ = []
+407928          for v_ in c410_.get("vetores_c6") or []:
+407929              if not (v_.get("fechada") and v_.get("suporte")):
+407930                  continue
+407931              Dv_ = Dp_[v_["D_de"]] if isinstance(v_.get("D_de"), str) else float(v_["D"])
+407932              zn_v_ = Dp_[v_["z_null_de"]] * float(v_.get("z_null_fator", 1.0)) + float(v_.get("z_null_mais", 0.0)) if isinstance(v_.get("z_null_de"), str) else float(v_["z_null"])
+407933              zt_v_ = Dp_[v_["z_tgl_de"]] * float(v_.get("z_tgl_fator", 1.0)) + float(v_.get("z_tgl_mais", 0.0)) if isinstance(v_.get("z_tgl_de"), str) else float(v_["z_tgl"])
+407934              o_ = f410_(zn_v_, zt_v_, Dv_, True, True, r410_); n__ = ve_.veredito_h0dn_v411(zn_v_, zt_v_, Dv_, True, ramos_)
+407935              vt_.append({"nome": v_["nome"], "ramo_v410": o_[2], "ramo_v411": n__[2], "outcome_v410": o_[1], "outcome_v411": n__[1], "ok": o_[2] == n__[2] and o_[1] == n__[1] and _sem_marca_(n__[0]) == o_[0]})
+407936          c11_["c"] = {"vetores": vt_, "ramos": sorted({x_["ramo_v411"] for x_ in vt_}), "ok": bool(vt_) and all(x_["ok"] for x_ in vt_) and sorted({x_["ramo_v411"] for x_ in vt_}) == [2, 3, 4, 5, 6]}
+407937          c11_ok_ = c11_["a"]["ok"] and c11_["b"]["ok"] and c11_["c"]["ok"]
+407938      except Exception as e_:   # noqa: BLE001
+407939          c11_["erro"] = repr(e_)[:200]; c11_ok_ = False
+407940      # ---- c8 a linha ao lado: as Cefeidas livres no ramo do resultado; as duas linhas nos values; e no veredito de maquina (os trechos PRIMARY_ e BESIDE_FREE_CEPHEIDS_)
+407941      faixa_ = V_["faixas"][0] if abs(float(zt_[0])) <= 1.0 else (V_["faixas"][1] if abs(float(zt_[0])) <= 3.0 else V_["faixas"][2]) if finito_ else None
+407942      meio_ = c_["veredito_meio_molde"]
+407943      if finito_:
+407944          meio_ = (meio_.replace("<n>", str(n_)).replace(c_["marcador_da_faixa"], c_["prefixo_da_faixa"] + faixa_).replace(   # (decisao (a) da gerencia, 12/11: K_LAW_ + a faixa LIDA do literal)
+407945  "BRANCH_4", "BRANCH_%d" % int(v0_.get("ramo") or 0)).replace("BRANCH_6", "BRANCH_%d" % int(v1_.get("ramo") or 0))
+407946                   .replace("BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA", "BESIDE_FREE_CEPHEIDS_" + ("BELOW_5SIGMA" if float(zn_[1]) < float(ramos_["limiar"]) else "AT_OR_ABOVE_5SIGMA"))
+407947                   .replace("OUTCOME_NOT_FALSIFIED", "OUTCOME_" + str(v0_.get("outcome"))))
+407948      veredito_ = c_["veredito_ok_prefixo"] + meio_ + c_["veredito_sufixo"]
+407949      c8_ok_ = (v1_.get("ramo") == c_["esperado_do_resultado"]["ramo_cefeidas_livres"] == (er_.get("linha_ao_lado_cefeidas_livres") or {}).get("ramo") and v1_.get("modelo") == c_["modelos"][1]
+407950                and float(zn_[1]) < float(ramos_["limiar"]) and "PRIMARY_" in veredito_ and "BESIDE_FREE_CEPHEIDS_" in veredito_ and "<" not in veredito_ and (finito_ is True and (c_["prefixo_da_faixa"] + faixa_) in veredito_) and v1_.get("rotulo") == "LINHA AO LADO, NAO E VEREDITO")
+407951      # ---- c13 o esperado pelos agregados: o arquivo embutido tem o sha256 do contrato; o registro RELATA, linha a linha, o esperado e o observado (relato, nao portao)
+407952      esp_ = _j411.loads(raw_[N_["esperado"]].decode("utf-8"))
+407953      anc_ = (est_.get("ii_ancora_unica") or {}).get("ancoras") or {}
+407954      obs_ = {"primario_publicado_13_fora": (zn_[0], zt_[0]), "cefeidas_livres_13_fora": (zn_[1], zt_[1])}
+407955      for a_ in c_["ancoras"]:
+407956          obs_["ancora_unica_%s_publicado" % a_] = ((anc_.get(a_) or {}).get("z_null") or [None])[0], ((anc_.get(a_) or {}).get("z_tgl") or [None])[0]
+407957      relato_ = [{"linha": k_, "z_nulo_esperado": v_.get("z_nulo_esperado"), "z_nulo_observado": obs_.get(k_, (None, None))[0], "z_K_esperado": v_.get("z_K_esperado"), "z_K_observado": obs_.get(k_, (None, None))[1],
+407958                  "prob_z_nulo_ge_5_dado_o_publicado": v_.get("prob_z_nulo_ge_5_dado_o_publicado")} for k_, v_ in (esp_.get("linhas") or {}).items()]
+407959      c13_ok_ = (sha_(raw_[N_["esperado"]]) == c_["insumos"][N_["esperado"]]["sha256"] and len(relato_) == len(c_["ancoras"]) + 2
+407960                 and all(isinstance(r__["z_nulo_observado"], float) and isinstance(r__["z_nulo_esperado"], float) for r__ in relato_))
+407961      # ---- c14 o gate; c15 a escada
+407962      gate_ = ((core_.get("qg_closure") or {}).get("gate") or {}).get("verdict")
+407963      c14_ok_ = isinstance(gate_, str) and gate_ == c_["baseline"]["gate_verdict"]
+407964      # (aditivo da gerencia c1, 12/11; achado da custodia) DENTRO da c14, sem mudar o numero de checagens: o rotulo SELADO da v387 (o trecho do veredito de three_stress_tests_v387 LIDO do core, nunca digitado)
+407965      # traz P2_NOT_DETERMINED e fica como registro; a leitura nova do P2 vai AO LADO, no campo novo p2_ao_lado_da_v387; montar o campo nao altera o veredito selado
+407966      p2c_ = c_.get("p2_ao_lado") or {}
+407967      v387_antes_ = str((core_.get(p2c_.get("registro") or "") or {}).get("verdict") or "")
+407968      seg387_ = [s__ for s__ in v387_antes_.split("__") if p2c_.get("token_selado") and p2c_["token_selado"] in s__]
+407969      rot2_ = str(p2c_.get("rotulo") or "")
+407970      if "<n>" in rot2_:
+407971          rot2_ = rot2_.replace("<n>", str(n_)) if n_ is not None else ""
+407972      p2_ = {"rotulo": rot2_ or None, "rotulo_e_proposta": bool(p2c_.get("rotulo_e_proposta")), "rotulo_de": p2c_.get("rotulo_de"), "rotulo_selado_da_v387": seg387_[0] if len(seg387_) == 1 else None,
+407973             "registro_selado": p2c_.get("registro"), "canal": p2c_.get("canal"), "nota": p2c_.get("nota")}
+407974      v387_depois_ = str((core_.get(p2c_.get("registro") or "") or {}).get("verdict") or "")
+407975      c14_p2_ = {"token_no_rotulo_selado": bool(len(seg387_) == 1), "veredito_selado_igual_depois": v387_depois_ == v387_antes_ and bool(v387_antes_), "rotulo_novo_sem_o_token": bool(rot2_) and p2c_.get("token_selado", "") not in rot2_}
+407976      c14_p2_["ok"] = bool(p2c_) and all(c14_p2_.values())
+407977      c14_ok_ = c14_ok_ and c14_p2_["ok"]
+407978      lad_ = core_.get("external_ladder") or {}
+407979      c15_ok_ = (int(lad_.get("n_theorems_expected") or -1) == int(c_["baseline"]["escada"]) and int(lad_.get("n_theorems_clean") or -1) == int(c_["baseline"]["escada"]))
+407980      # ---- c16 as duas guardas de texto (P18 e frases) sobre o texto do registro e o veredito de maquina
+407981      txt_json_ = _j411.dumps(t_, ensure_ascii=False)
+407982      p18_ = list(_v392_guarda_texto(txt_json_)) + list(_v392_guarda_texto(veredito_))
+407983      fr_ = list(_v411_guarda_frases(txt_json_)) + [v__ for v__ in _v411_guarda_frases(veredito_) if not v__[0].startswith("F67_")]
+407984      toks_ = [t__ for t__ in ("".join(p__) for p__ in c_["tokens_proibidos_partes"]) if t__ in veredito_ or t__ in txt_json_]   # (montados aqui: o contrato os traz em partes)
+407985      exc16_ = {}
+407986      if n_ is not None:   # (decisao (c)) a excecao ESTREITA da P18 para a cabeca: a exata e' retirada; com um caractere trocado NAO e' retirada e a P18 recusa
+407987          _cab16_ = "".join(V_["leitura_partes"]) % n_; _troc16_ = _cab16_[:-1] + ("X" if _cab16_[-1] != "X" else "Y")
+407988          exc16_ = {"exata_retirada": not _v411_p18_sem_cabeca("a cabeca do teste: " + _cab16_, ramos_, n_), "trocada_recusada": bool(_v411_p18_sem_cabeca("a cabeca do teste: " + _troc16_, ramos_, n_)),
+407989                    "crua_recusada": bool(_v392_guarda_texto("a cabeca do teste: " + _cab16_))}
+407990      c16_ok_ = not p18_ and not fr_ and not toks_ and bool(exc16_) and all(exc16_.values())
+407991      # ---- as ressalvas (secao 8) e o que o teste nao decide (secao 6), LIDOS do pre-registro embutido
+407992      s8_ = _v411_h0dn_secao(prereg_, 8)
+407993      ressalvas_ = [" ".join(x_.split()) for x_ in _re.findall(r"^\d\. (.+?)(?=\n\d\. |\n\n|\Z)", s8_, _re.M | _re.S)]
+407994      s6_ = _v411_h0dn_secao(prereg_, 6)
+407995      m6_ = _re.search(r"\*\*O que o teste n[ãa]o decide\.\*\*\n\n(.*?)(?=\n\n|\Z)", s6_, _re.S)
+407996      nao_decide_itens_ = [x_.strip() for x_ in _re.findall(r"^- (.+)$", m6_.group(1) if m6_ else "", _re.M)]
+407997      checks_ = [
+407998          ("c1", c1_ok_), ("c2", c2_ok_), ("c3", c3_ok_), ("c4", c4_ok_), ("c5", c5_ok_), ("c6", c6_ok_), ("c7", c7_ok_), ("c8", c8_ok_), ("c9", c9_ok_), ("c10", c10_ok_), ("c11", c11_ok_), ("c12", c12_ok_),
+407999          ("c13", c13_ok_), ("c14", c14_ok_), ("c15", c15_ok_), ("c16", c16_ok_)]
+408000      checks_ = [{"id": k_, "descricao": c_["checagens"][k_], "ok": bool(v_)} for k_, v_ in checks_]
+408001      values_ = {"beta": beta_, "K": K_, "log10K": logK_, "E_zstar": E_, "z_star": zs_, "Omega_m": Om_, "Omega_r": Or_, "lei_em_km_s_Mpc": km_,
+408002                 "primario": {"modelo": c_["modelos"][0], "rotulo": "o primario, sob o modelo de erros publicado", "t": (est_r_.get("t") or [None])[0], "z_null": zn_[0], "z_tgl": zt_[0], "D": D_[0],
+408003                              "p_unilateral": (0.5 * _m411.erfc(float(zn_[0]) / _m411.sqrt(2.0))) if finito_ else None, "ramo": v0_.get("ramo"), "outcome": v0_.get("outcome"), "cabeca_do_teste": v0_.get("cabeca")},
+408004                 "cefeidas_livres": {"modelo": c_["modelos"][1], "rotulo": "LINHA AO LADO, NAO E VEREDITO (no mesmo item)", "t": (est_r_.get("t") or [None, None])[1], "z_null": zn_[1], "z_tgl": zt_[1], "D": D_[1],
+408005                                     "ramo": v1_.get("ramo"), "outcome": v1_.get("outcome"), "cabeca": v1_.get("cabeca")},
+408006                 "support_l2": est_r_.get("support_l2"), "support_max_abs": est_r_.get("support_max_abs"), "portao_1": p1r_, "estresse": res_.get("estresse"), "coerencia": res_.get("coerencia"),
+408007                 "decomposicao_conferencias": (res_.get("decomposicao") or {}).get("conferencias"), "esperado_pelos_agregados": relato_, "atos": atos_, "n_pinados_do_pre_voo_conferidos": n_conf_,
+408008                 "pinos": p1_, "c6_max_dif": {k_: v_[1] for k_, v_ in c6_num_.items()}, "c9_max_dif": {"estresse": c9_est_[1], "coerencia": c9_coe_[1], "decomposicao": c9_dec_[1]},
+408009                 "c6_divergencias": {k_: v_[2][:3] for k_, v_ in c6_num_.items() if v_[2]}, "c9_divergencias": (c9_est_[2] + c9_coe_[2] + c9_dec_[2])[:6],
+408010                 "a_emenda_as_claras": c11_, "guarda_de_finitude": {"z_finitos": finito_ is True, "controles_negativos_recusados": ctl12_, "a_funcao_pinada_com_nan_cairia_no_ramo": nan_calado_[2]},
+408011                 "ressalvas_secao8": ressalvas_, "n_ressalvas": len(ressalvas_), "nao_decide_secao6_n_itens": len(nao_decide_itens_), "nao_decide_secao6_sha256": sha_(s6_.encode("utf-8")),
+408012                 "excecao_p18_da_cabeca": exc16_, "gate_verdict": gate_, "escada": lad_.get("n_theorems_expected"), "p18_violacoes": p18_[:5], "frases_violacoes": fr_[:5], "tokens_no_texto": toks_,
+408013                 "caminhos_tocados": sorted({str(p__) for p__ in (tocados_ or [])})[:40], "n_caminhos_tocados": len(set(tocados_ or [])), "sob_pasta_vedada": sob_vedada_,
+408014                 "veredito_montado": veredito_, "integridade_modelos": integ_.get("model_names") if isinstance(integ_, dict) else None, "pre_registro_estado": c_["estado_do_pre_registro"],
+408015                 "p2_ao_lado_da_v387": p2_, "c14_inclui_o_p2_da_v387": c14_p2_}
+408016      return {"passed": all(x_["ok"] for x_ in checks_) and len(ressalvas_) == 7, "n_checks": len(checks_), "checks": checks_, "values": values_, "veredito": veredito_}
+408017  
+408018  
+408019  _V411_H0DN_RECUSA = "TGL_H0DN_BG1_V411__REFUSED_%s__GATE_UNMOVED"
+408020  
+408021  
+408022  def h0dn_bg1_v411(core):
+408023      """v411 -- H0DN x BG1 ABERTO (D169; a ordem do operador de 12/11/2026, citada por data e sha16 48612e7f3c9004f2, nao transcrita): o resultado da abertura, RECALCULADO neste rito a
+408024      partir dos bytes embutidos, lido no PONTO REAL do main, LOGO DEPOIS do bloco da v410. Fail-closed em cada elo; excecao vira recusa visivel; nao move o gate. Retrodicao sem ajuste, com emenda posterior a guarda;
+408025      teste nao cego; provado e' validade, nao creditacao; o primario nunca aparece sem a linha das Cefeidas livres."""
+408026      c_ = _V411_H0DN_CONTRACT; t_ = _V411_H0DN_TEXT
+408027      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core)
+408028      out_ = {"all_verified": False, "runtime_executed": False, "does_not_gate_core": True, "observed_vector_read": True, "opened_once": True, "estatuto": t_["estatuto"], "scope": t_["escopo"], "limites": t_["limites"],
+408029              "diz": t_["diz"], "nao_diz": t_["nao_diz"], "o_que_o_teste_nao_decide": t_["nao_decide"], "ressalvas_da_gerencia": t_["ressalvas"], "beta_ok": beta_ok_, "beta_core_rel_diff": beta_rel_, "alpha_two_names_same": dois_nomes_,
+408030              "lei": dict(c_["lei"]), "modelos": list(c_["modelos"]), "n_checks_esperadas": c_["n_checks"], "insumos_pinados": {k_: {"sha256": v_["sha256"], "bytes": v_["bytes"], "rel": v_["rel"]} for k_, v_ in c_["insumos"].items()},
+408031              "citados_nao_embutidos": list(c_["citados"]), "contratos_de_registro_fora_da_escada": list(c_["contratos_de_registro_fora_da_escada"]), "p2_ao_lado_da_v387": None}
+408032      out_.update(t_["extras"])
+408033      if not beta_ok_:
+408034          out_["verdict"] = _V411_H0DN_RECUSA % "BETA_IS_NOT_ALPHA_SQRT_E"
+408035      else:
+408036          try:
+408037              tocados_, restaura_ = _v410_h0dn_vigia_arquivos()   # (o veto herdado, MEDIDO) todo caminho tocado pela mecanica e' registrado; a c1 recusa se tocar a pasta do Kimi
+408038              try:
+408039                  mec_ = v411_h0dn_mechanics(beta_rt_, core, c_, t_, None, None, tocados_)
+408040              finally:
+408041                  restaura_()
+408042              v_ = mec_["values"]
+408043              out_.update(runtime_executed=True, mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=v_, all_verified=bool(mec_["passed"] and mec_["n_checks"] == c_["n_checks"]))
+408044              out_["cabeca_do_teste"] = v_["primario"]["cabeca_do_teste"]
+408045              out_["outcome"] = v_["primario"]["outcome"]
+408046              out_["linha_ao_lado_cefeidas_livres"] = dict(v_["cefeidas_livres"])
+408047              out_["ressalvas_secao8"] = list(v_["ressalvas_secao8"])
+408048              out_["verdict"] = (mec_["veredito"] if out_["all_verified"] else _V411_H0DN_RECUSA % "MECHANICS_CHECK_FAILED")
+408049              _r2_ = v_["primario"].get("ramo")   # (o P2 ao lado so' quando o registro passa e o ramo primario recalculado e' o do molde do veredito: o BRANCH_ do primario, lido do contrato)
+408050              if out_["all_verified"] and _r2_ == c_["esperado_do_resultado"]["ramo_primario"] and ("BRANCH_%s__" % _r2_) in c_["veredito_meio_molde"].split("BESIDE_")[0]:
+408051                  out_["p2_ao_lado_da_v387"] = dict(v_["p2_ao_lado_da_v387"])
+408052          except Exception as e_:   # noqa: BLE001
+408053              out_.update(runtime_executed=True, error=repr(e_)[:300])
+408054              out_["verdict"] = _V411_H0DN_RECUSA % "RUNTIME_ERROR"
+408055      core["h0dn_bg1_v411"] = out_
+408056      return out_
+408057  
+408058  
+408059  # ---- v411: o contrato, o texto e os insumos do registro (derivados dos arquivos pinados e do core da v410 selada), as fontes, as falas e os specs
+408060  _V411_H0DN_CONTRACT = {'registro': 'h0dn_bg1_v411',
+408061   'tag': 'TGL_H0DN_BG1_V411',
+408062   'n_checks': 16,
+408063   'checagens': {'c1': 'os pinos: cada insumo embutido tem o sha256 do pino correspondente de `PINOS_DE_PRODUCAO.json` (os 8 insumos e os 3 módulos de '
+408064                       'código embutidos; o do executor só como texto), e o sha256 dos próprios pinos é o do contrato',
+408065                 'c2': 'o pré-registro embutido tem o sha256 do pino, traz o estado `TEXTO_FINAL_PARA_SELAR__NADA_ABERTO` e cita o sha256 do literal '
+408066                       'dos vereditos',
+408067                 'c3': 'a ordem dos atos, lida dos recibos embutidos: push do pré-registro < início da abertura < push do resultado; o commit do '
+408068                       'pré-voo é o do recibo da custódia; os 13 arquivos pinados do pré-voo conferem; a abertura teve código 0 e o sha256 da saída no '
+408069                       'recibo é o do resultado embutido',
+408070                 'c4': 'a integridade de desenho: `conferir_integridade` do módulo pinado passa sobre os insumos embutidos',
+408071                 'c5': 'o portão 1 recalculado: reproduz o número local publicado pela colaboração (alvos lidos do README embutido pelo próprio '
+408072                       'módulo) e a impressão digital',
+408073                 'c6': 'o recálculo é o resultado da abertura: `t`, `z_null`, `z_tgl` dos dois modelos, a norma do suporte e `D_s0` a 1e-9; ramo, '
+408074                       'desfecho e cabeça idênticos, nas duas linhas',
+408075                 'c7': 'o primário: ramo 4, e a cabeça é a que o literal `RAMOS_V411.json` monta com n = parte inteira de Z contra o nulo (a checagem '
+408076                       'monta a cabeça das partes do literal, por conta própria, e compara)',
+408077                 'c8': 'a linha ao lado: Cefeidas livres no ramo 6; as duas linhas estão nos `values` e no veredito de máquina (os dois trechos '
+408078                       '`PRIMARY_` e `BESIDE_FREE_CEPHEIDS_` presentes)',
+408079                 'c9': 'os estresses e a coerência recalculados são os do resultado (a 1e-9): (i) τ estimado e os dois Z; (ii) as três âncoras; (iii) '
+408080                       'B = 0,02 e 0,05; os oito pares de coerência',
+408081                 'c10': 'a lei: K e log10 K recomputados de β em runtime, com os parâmetros do fundo lidos do BG1 embutido, iguais ao `logK` do '
+408082                        'estimador S0 e ao K do registro da v410 (mesma tolerância da v410)',
+408083                 'c11': 'a emenda às claras: (a) com os Z observados, a função CONGELADA da v410 (a do `um.py`), chamada com o vetor fora do suporte, '
+408084                        'devolve o ramo 1 antigo: fica dito o desfecho que a regra antiga daria; (b) o literal da v411 só difere do da v410 pelas '
+408085                        'inserções da marca (comparação de texto, por script); (c) nos vetores determinísticos da v410, com o portão 1 passando, a '
+408086                        'função da v411 devolve os mesmos ramos 2 a 6 que a da v410',
+408087                 'c12': 'a guarda de finitude: o invólucro do registro RECUSA Z não finito (controles negativos com NaN e infinito), sem tocar a '
+408088                        'função pinada',
+408089                 'c13': 'o esperado pelos agregados: o arquivo embutido tem o sha256 do contrato e o registro RELATA, linha a linha, o esperado e o '
+408090                        'observado; é relato, não portão novo',
+408091                 'c14': 'o veredito do gate IDÊNTICO ao da v410 (frozen)',
+408092                 'c15': 'a escada exata, a da v410 (`external_ladder.n_theorems_expected` lido do core da base)',
+408093                 'c16': 'as duas guardas de texto (P18 e frases) limpas sobre o texto do registro, com as regras novas da seção 4'},
+408094   'mecanica': 'v411_h0dn_mechanics',
+408095   'veredito_ok_prefixo': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__',
+408096   'veredito_meio_molde': 'PRIMARY_UNDER_THE_PUBLISHED_MODEL_<n>SIGMA_AGAINST_THE_NULL__<faixa de |Z contra K| lida do '
+408097                          'literal>__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION',
+408098   'veredito_sufixo': '__GATE_UNMOVED',
+408099   'veredito_recusa': 'TGL_H0DN_BG1_V411__REFUSED_%s__GATE_UNMOVED',
+408100   'marcador_da_faixa': '<faixa de |Z contra K| lida do literal>',
+408101   'prefixo_da_faixa': 'K_LAW_',
+408102   'insumos': {'network.npz': {'sha256': '3dd073c3a74abf34ef3d80368456a2698e8405a52417057149a35a8a5a5a6832',
+408103                               'bytes': 242793,
+408104                               'rel': 'astra_bell_fock_tt_05nov\\h0dn_bg1_06nov\\network\\network.npz',
+408105                               'papel': 'rede',
+408106                               'reuso_v410': False},
+408107               'estimator_frozen.npz': {'sha256': '059ef7b6f2c671406058fdb6e647c011851e5761da91784b4ce213e9abbe07b8',
+408108                                        'bytes': 84677,
+408109                                        'rel': 'astra_bell_fock_tt_05nov\\h0dn_bg1_06nov\\estimator_frozen.npz',
+408110                                        'papel': 'congelado (reuso v410)',
+408111                                        'reuso_v410': True},
+408112               'estimador_s0_v411.npz': {'sha256': '6cc9a23c4aa7b9ffe4d925273d044ac007d3646506bc5d3d80160e1ee839a617',
+408113                                         'bytes': 97563,
+408114                                         'rel': 'h0dn_bg1_v411_emenda_11nov\\artefatos\\estimador_s0_v411.npz',
+408115                                         'papel': 's0',
+408116                                         'reuso_v410': False},
+408117               'BG1.json': {'sha256': '87b475a05700ddc2074217761502e239d6f33b1ad74ff5a763e1b577b724f6ca',
+408118                            'bytes': 13463,
+408119                            'rel': 'astra_bell_fock_tt_05nov\\h0dn_bg1_06nov\\background\\BG1.json',
+408120                            'papel': 'bg (reuso v410)',
+408121                            'reuso_v410': True},
+408122               'README.md': {'sha256': '42430070c8fcc86ec1cbaaa13724c57aa9c6c9e79ce235451d91ff08e439b899',
+408123                             'bytes': 5896,
+408124                             'rel': 'astra_bell_fock_tt_05nov\\h0dn_bg1_06nov\\network\\upstream\\h0_constrainer\\README.md',
+408125                             'papel': 'readme da colaboração (alvos)',
+408126                             'reuso_v410': False},
+408127               'RAMOS_V411.json': {'sha256': '47624a41242869708b61ccbd4fc55d6af186846da1eec81661ccf12013cf4c43',
+408128                                   'bytes': 1212,
+408129                                   'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\RAMOS_V411.json',
+408130                                   'papel': 'literal dos vereditos',
+408131                                   'reuso_v410': False},
+408132               'EMENDA_E_PRE_REGISTRO_V411.md': {'sha256': '06af740a8812a622a6bc0c7fbd252f4d824c1428c7b0c62e313ccd3ae75199c8',
+408133                                                 'bytes': 35322,
+408134                                                 'rel': 'h0dn_bg1_v411_emenda_11nov\\EMENDA_E_PRE_REGISTRO_V411.md',
+408135                                                 'papel': 'pré-registro (texto final)',
+408136                                                 'reuso_v410': False},
+408137               'vetor_y255.npz': {'sha256': '536b07e222e57732dc1075880038d73845e61b0c53eadf9880041576141ff131',
+408138                                  'bytes': 2318,
+408139                                  'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\vetor_y255.npz',
+408140                                  'papel': 'vetor',
+408141                                  'reuso_v410': False},
+408142               'estimator_v411.py': {'sha256': 'af3908441a4f0a8d38a77b1ac836bc6ee47ac07f3b6f77cb9ef8305f64682333',
+408143                                     'bytes': 5493,
+408144                                     'rel': 'h0dn_bg1_v411_emenda_11nov\\codigo\\estimator_v411.py',
+408145                                     'papel': 'código: estimador',
+408146                                     'reuso_v410': False},
+408147               'veredito_v411.py': {'sha256': '4a33389a01067e80f2675e19529a0e2017b37e1c52064cfb2e4277b097a730e1',
+408148                                    'bytes': 2818,
+408149                                    'rel': 'h0dn_bg1_v411_emenda_11nov\\codigo\\veredito_v411.py',
+408150                                    'papel': 'código: veredito',
+408151                                    'reuso_v410': False},
+408152               'abertura_v411.py': {'sha256': '287c61b08793ac633042ccf76fa3a53e06d25bb75bdbfa8b0ae1666436dbc693',
+408153                                    'bytes': 33363,
+408154                                    'rel': 'h0dn_bg1_v411_emenda_11nov\\codigo\\abertura_v411.py',
+408155                                    'papel': 'código: abertura',
+408156                                    'reuso_v410': False},
+408157               'PINOS_DE_PRODUCAO.json': {'sha256': '95adfeea37e1c8f6100876082c1f3e021b3eb2f67f44fecaf403302ab66d9c9d',
+408158                                          'bytes': 3162,
+408159                                          'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\PINOS_DE_PRODUCAO.json',
+408160                                          'papel': 'pinos de produção',
+408161                                          'reuso_v410': False},
+408162               'RESULTADO_DA_ABERTURA_V411.json': {'sha256': '573fbf87db2ccfe836e7672a3fd6b3bfc98d9fcb4d2ebce1d7cdb30d42abfbed',
+408163                                                   'bytes': 51049,
+408164                                                   'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\RESULTADO_DA_ABERTURA_V411.json',
+408165                                                   'papel': 'resultado da abertura',
+408166                                                   'reuso_v410': False},
+408167               'PRE_VOO_DA_ABERTURA_V411.json': {'sha256': '3764f934cb1b0189516913a38b9cd7bb4d0d7c37a8c974f2b13d5661b1ac5087',
+408168                                                 'bytes': 4515,
+408169                                                 'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\PRE_VOO_DA_ABERTURA_V411.json',
+408170                                                 'papel': 'pré-voo da abertura',
+408171                                                 'reuso_v410': False},
+408172               'RECIBO_DA_ABERTURA_V411.json': {'sha256': '57cc9a76ea83c40a52b2df1a8f4cc7c56eb226b2993441f17fe8ece9ec8ed2b9',
+408173                                                'bytes': 1696,
+408174                                                'rel': 'h0dn_bg1_v411_emenda_11nov\\producao\\RECIBO_DA_ABERTURA_V411.json',
+408175                                                'papel': 'recibo da abertura',
+408176                                                'reuso_v410': False},
+408177               'ESPERADO_PELOS_AGREGADOS.json': {'sha256': '47302eec3c17752dc3e54dca1f5a28c26abe1d7eb250c6fd33cd167fbc62b872',
+408178                                                 'bytes': 2840,
+408179                                                 'rel': 'h0dn_bg1_v411_emenda_11nov\\artefatos\\ESPERADO_PELOS_AGREGADOS.json',
+408180                                                 'papel': 'esperado pelos agregados',
+408181                                                 'reuso_v410': False},
+408182               'RECIBO_PUBLICACAO_20261112_074508.json': {'sha256': '78c0612a57f8c3c91cc53e13a6c8020eb5915a1dbfba5ab71d016c171930e938',
+408183                                                          'bytes': 5541,
+408184                                                          'rel': 'pre_registro_h0dn_publicacao_12nov\\RECIBO_PUBLICACAO_20261112_074508.json',
+408185                                                          'papel': 'recibo da publicação do pré-registro (custódia)',
+408186                                                          'reuso_v410': False},
+408187               'RECIBO_PUBLICACAO_RESULTADO_20261112_075315.json': {'sha256': 'cc83f866896a32a956d87133ab4c2111ce56c4b4c0923990f082c64b84c60eb7',
+408188                                                                    'bytes': 5685,
+408189                                                                    'rel': 'pre_registro_h0dn_publicacao_12nov\\RECIBO_PUBLICACAO_RESULTADO_20261112_075315.json',
+408190                                                                    'papel': 'recibo da publicação do resultado (custódia)',
+408191                                                                    'reuso_v410': False}},
+408192   'nomes': {'pinos': 'PINOS_DE_PRODUCAO.json',
+408193             'resultado': 'RESULTADO_DA_ABERTURA_V411.json',
+408194             'pre_registro': 'EMENDA_E_PRE_REGISTRO_V411.md',
+408195             'rede': 'network.npz',
+408196             'congelado': 'estimator_frozen.npz',
+408197             's0': 'estimador_s0_v411.npz',
+408198             'bg': 'BG1.json',
+408199             'readme': 'README.md',
+408200             'ramos': 'RAMOS_V411.json',
+408201             'vetor': 'vetor_y255.npz',
+408202             'recibo_publicacao': 'RECIBO_PUBLICACAO_20261112_074508.json',
+408203             'recibo_publicacao_resultado': 'RECIBO_PUBLICACAO_RESULTADO_20261112_075315.json',
+408204             'pre_voo': 'PRE_VOO_DA_ABERTURA_V411.json',
+408205             'recibo_abertura': 'RECIBO_DA_ABERTURA_V411.json',
+408206             'esperado': 'ESPERADO_PELOS_AGREGADOS.json'},
+408207   'pinos_por_campo': {'rede': 'network.npz',
+408208                       'congelado': 'estimator_frozen.npz',
+408209                       's0': 'estimador_s0_v411.npz',
+408210                       'bg': 'BG1.json',
+408211                       'readme': 'README.md',
+408212                       'ramos': 'RAMOS_V411.json',
+408213                       'pre_registro': 'EMENDA_E_PRE_REGISTRO_V411.md',
+408214                       'vetor': 'vetor_y255.npz'},
+408215   'ordem_dos_modulos': ['estimator_v411.py', 'veredito_v411.py', 'abertura_v411.py'],
+408216   'executor': {'nome': 'executar_abertura_v411.py',
+408217                'sha256': '2e5837a7a3794dadefdc6ea812d6da0232e1f18cbc3c8e5a0d890ea48edc8655',
+408218                'bytes': 9575,
+408219                'so_como_texto': True},
+408220   'citados': [{'rel': 'codigo\\executar_abertura_v411.py',
+408221                'nome': 'executar_abertura_v411.py',
+408222                'sha256': '2e5837a7a3794dadefdc6ea812d6da0232e1f18cbc3c8e5a0d890ea48edc8655',
+408223                'bytes': 9575},
+408224               {'rel': 'artefatos\\DIFF_veredito_v410_para_v411.txt',
+408225                'nome': 'DIFF_veredito_v410_para_v411.txt',
+408226                'sha256': 'a3025a1d3e6071d30850baa4304060ef439c9e90a4323568bfd00e9b8ce74580',
+408227                'bytes': 1962},
+408228               {'rel': 'artefatos\\PINOS.json',
+408229                'nome': 'PINOS.json',
+408230                'sha256': '793fd06b196e69447a9afe9b2e8c54e9f61ca7cb0def6905acb62f8284ca8cd9',
+408231                'bytes': 3080},
+408232               {'rel': 'MANIFESTO_DA_PUBLICACAO_12nov.json',
+408233                'nome': 'MANIFESTO_DA_PUBLICACAO_12nov.json',
+408234                'sha256': '1c91af10c8795057c535a1a686997e15422ec5f99179cc453090804fa2aecb43',
+408235                'bytes': 19269},
+408236               {'rel': 'MANIFESTO_DA_PUBLICACAO_DO_RESULTADO_12nov.json',
+408237                'nome': 'MANIFESTO_DA_PUBLICACAO_DO_RESULTADO_12nov.json',
+408238                'sha256': '6c1d2d918f928478a0030c9699204e2984a49e38d0f7caa31e3dd22754b25327',
+408239                'bytes': 2170},
+408240               {'rel': 'h0dn_bg1_v410_09nov\\DESENHO_RATIFICADO_H0DN_11nov.md',
+408241                'nome': 'DESENHO_RATIFICADO_H0DN_11nov.md',
+408242                'sha256': 'c62858c238efea54fdbabe38e3983a8ac4415bf3070d5238b48223996bf1f6d4',
+408243                'bytes': 5231},
+408244               {'rel': 'h0dn_bg1_v410_09nov\\ACHADO_DA_GERENCIA_SUPORTE_E_GUARDA_11nov.md',
+408245                'nome': 'ACHADO_DA_GERENCIA_SUPORTE_E_GUARDA_11nov.md',
+408246                'sha256': '0ad5b0286fe56dce1c76a0e3febab96f91cc38146e90a3dc6e4e26a15d86808b',
+408247                'bytes': 11965}],
+408248   'pasta_vedada': 'C:\\IALD\\Central de Patentes\\work\\h0dn_bg1_v410_09nov\\kimi',
+408249   'estado_do_pre_registro': 'TEXTO_FINAL_PARA_SELAR__NADA_ABERTO',
+408250   'n_pinados_do_pre_voo': 13,
+408251   'convencao_do_vetor': 'raw_MAS',
+408252   'fala_da_ordem_de_abrir': {'quando': '12/11/2026',
+408253                              'sha256': '48612e7f3c9004f25fad75df9324b667e7d808bae4db8333b5f9ca1f0363b796',
+408254                              'bytes': 89,
+408255                              'papel': 'a ORDEM DE ABRIR e a ordem da v411 (D169)',
+408256                              'autor': 'operador'},
+408257   'modelos': ['published_baseline', 'free_cepheid_host_differential_bias'],
+408258   'ancoras': ['N4258', 'LMC', 'MW'],
+408259   'grade_B': [0.02, 0.05],
+408260   'n_pares_de_coerencia': 8,
+408261   'esperado_do_resultado': {'ramo_primario': 4,
+408262                             'ramo_cefeidas_livres': 6,
+408263                             'de': 'o resultado da abertura embutido (sha256 573fbf87db2ccfe836e7672a3fd6b3bfc98d9fcb4d2ebce1d7cdb30d42abfbed)'},
+408264   'marcas_da_emenda': ['__POST_GUARD_AMENDMENT_V411__RETRODICTION_NOT_BLIND', '__UNDER_THE_PUBLISHED_MODEL'],
+408265   'tolerancias': {'recalculo': 1e-09, 'K': 1e-12},
+408266   'lei': {'form': 'K=E(z_star)^(2 beta/3)',
+408267           'beta_rule': 'ALPHA_FINE_CODATA_2018 * sqrt(e), em runtime (nunca literal; _v398_beta)',
+408268           'parametros_do_fundo_de': 'frozen_Omega_m, frozen_Omega_r e z_star do BG1 embutido'},
+408269   'baseline': {'version': 'v410',
+408270                'gate_verdict': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE',
+408271                'escada': 47015,
+408272                'um_py_sha256': '5d9497a721c3589ed10309178fcfb72d662844d80c13a667c417c886931f8450',
+408273                'K_do_registro_v410': 1.0838071748529643,
+408274                'log10K_do_registro_v410': 0.03495202173518074},
+408275   'tokens_proibidos_partes': [['P_EQUAL', 'S_NP'],
+408276                               ['TURING_SO', 'LVED'],
+408277                               ['CLAY_SO', 'LVED'],
+408278                               ['MILLEN', 'NIUM'],
+408279                               ['IALD_SO', 'LVES'],
+408280                               ['POLYNOMIAL_TU', 'RING'],
+408281                               ['CONFI', 'RMED'],
+408282                               ['PROVE', 'D_BY']],
+408283   'contratos_de_registro_fora_da_escada': ['_V411_H0DN_CONTRACT'],
+408284   'decisoes': {'D159': '(11/11) o desenho ratificado: primário = o modelo de erros publicado; Cefeidas livres ao lado, sempre; portão de 90 % de '
+408285                        'poder de desenho; os 13 fora.',
+408286                'D162': '(11/11) a emenda: o ramo (1) deixa de recusar o vetor fora do suporte e passa a ser “o portão 1 falhou”.',
+408287                'D167': 'o pacote revisto por leitor distinto.',
+408288                'D168': '(12/11) a marca ratificada (`__POST_GUARD_AMENDMENT_V411__RETRODICTION_NOT_BLIND` nos seis ramos; '
+408289                        '`__UNDER_THE_PUBLISHED_MODEL` só na leitura do 5σ), o texto final e os pinos de produção.',
+408290                'D169': '(12/11) a ordem de abrir, a publicação do pré-registro, a abertura (uma vez) e o resultado.',
+408291                'D170': '(12/11) a ordem do topo: o resultado no README e no topo do resumo do artigo, com P = nP.',
+408292                'D171': '(12/11) o acordo com a custódia, em `ACORDO_COM_A_CUSTODIA_v411_12nov.md` (sha16 `5ea2b436f67521ce` neste registro; vale como '
+408293                        'ao lado das seções 5.3 e 6).',
+408294                'D172': '(12/11) o operador ratificou a fórmula do topo nos três tamanhos e ordenou a leitura com o acervo.',
+408295                'D173': '(12/11) o operador ratificou a redação do acréscimo, com os três pontos ditos pela gerência: nenhuma falsificada, com as '
+408296                        'categorias do livro; a palavra de selar fica na fala do autor citada; o teste anterior entra com a regra do 4,44 e sem valer '
+408297                        'como evidência independente.',
+408298                'D181': '(12/11) ordem do operador: conversa entre os autores não se transcreve no programa nem no artigo; cita-se só por data e '
+408299                        'sha256. As 11 falas de 11 e 12/11 deixam de ser embutidas e passam a citadas; o item da fala do autor sai do quadro do topo; '
+408300                        'a linha da versão na saída do rito cita a ordem de abrir por data e sha16. Vale para o que a v411 escreve de novo; o texto '
+408301                        'selado das versões anteriores não é reescrito.'},
+408302   'erratas': [{'id': 'E41',
+408303                'texto': 'errata da gerência c1, em nome próprio: o docstring de `veredito_h0dn_v411` (módulo pinado) ainda põe a centragem dentro do '
+408304                         'primeiro portão; o código de `abrir` a trata como conferência interna (recusa de integridade). Vale o texto do pré-registro '
+408305                         'e o código; o módulo pinado não é tocado.',
+408306                'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411 secao 4)',
+408307                'ao_lado_de': "o docstring de veredito_h0dn_v411 (modulo pinado codigo\\veredito_v411.py; nao e' tocado)"},
+408308               {'id': 'E42',
+408309                'texto': 'errata da gerência c1, em nome próprio (A1 da revisão da v410): o colchete “[REAL o limiar de um pixel; INPUT/dicionário a '
+408310                         'leitura do operador]” ficou em duas linhas da v410 contra a regra do nome (D122, D123); lê-se “definição e nome do '
+408311                         'operador”. O texto selado da v410 não é reescrito; a errata vai ao lado.',
+408312                'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411 secao 4)',
+408313                'ao_lado_de': 'o colchete das duas linhas da v410 (texto selado nao reescrito)'},
+408314               {'id': 'E43',
+408315                'texto': 'errata da gerência c1, em nome próprio (as seis aberturas da seção da Escala, no texto selado da v410): onde as seis '
+408316                         'aberturas identificam o operador contra a regra do nome (D122, D123), lê-se “por definição e nome do operador”; o texto '
+408317                         'selado da v410 não é reescrito e o artigo regenerado não diverge do registro selado; a errata vai ao lado.',
+408318                'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411, AO LADO de 12/11/2026)',
+408319                'ao_lado_de': 'as seis aberturas da secao da Escala no texto selado da v410 (nao trocadas na renderizacao; o artigo nao diverge do '
+408320                              'registro selado)'},
+408321               {'id': 'E44',
+408322                'texto': 'errata da gerência c1, em nome próprio (a seção “O teste pré-registrado da razão de Hubble com a rede de distâncias (H0DN × '
+408323                         'BG1)”, texto selado da v410 que o artigo da v411 traz igual): a seção descreve o estado da v410, de 09 a 11/11/2026. Onde '
+408324                         'ela diz “esta versão”, “nesta versão” e “hoje”, lê-se a v410. Onde diz que nenhum dado observado é lido, que o um.py não lê '
+408325                         'esse vetor e que a abertura é de versão futura, lê-se: assim era na v410; a versão futura é a v411, em que o vetor está '
+408326                         'embutido e o resultado é recalculado no rito. Onde trata o vetor fora do suporte como parede de montagem do dado, leia-se: é '
+408327                         'propriedade do modelo de erros publicado (o achado da gerência de 11/11 e a emenda, D162); não é erro de montagem. Onde '
+408328                         'condiciona a abertura a uma certificação prévia, às cegas, sob a covariância física, lê-se: a condição foi substituída em '
+408329                         '11/11 pelo desenho ratificado (D159), com o primário no modelo de erros publicado e o portão de 90 % de poder de desenho; a '
+408330                         'certificação não existiu e o teste aberto não é cego (ressalvas 1, 4 e 6). E onde textos de versões anteriores (o parágrafo '
+408331                         '“O que não se declara”, da v392, e a cadeia de máquina do registro estatuto_da_prova_v391) dizem que β na natureza a 5σ '
+408332                         'aguarda instrumento, vale o ao lado da v411 no estatuto da prova. O texto selado não é reescrito; a errata vai ao lado.',
+408333                'texto_en': 'erratum of management c1, in its own name (the section “The pre-registered Hubble-ratio test with the distance network '
+408334                            '(H0DN × BG1)”, sealed text of v410 that the v411 article carries unchanged): the section describes the state of v410, '
+408335                            'from 9 to 11 Nov 2026. Where it says “this version”, “in this version” and “today”, read v410. Where it says that no '
+408336                            'observed data are read, that um.py does not read that vector and that the opening belongs to a future version, read: so '
+408337                            'it was in v410; the future version is v411, in which the vector is embedded and the result is recomputed in the rite. '
+408338                            'Where it treats the vector outside the support as an assembly wall of the data, read instead: it is a property of the '
+408339                            'published error model (the management finding of 11 Nov and the amendment, D162); it is not an assembly error. Where it '
+408340                            'makes the opening conditional on a prior certification, blind, under the physical covariance, read: that condition was '
+408341                            'replaced on 11 Nov by the ratified design (D159), with the primary under the published error model and the 90% '
+408342                            'design-power gate; the certification did not exist and the opened test is not blind (reservations 1, 4 and 6). And where '
+408343                            'texts of earlier versions (the paragraph “What is not declared”, from v392, and the machine string of the record '
+408344                            'estatuto_da_prova_v391) say that β in nature at 5σ awaits instruments, the v411 note beside the statute of the proof '
+408345                            'holds. The sealed text is not rewritten; the erratum goes beside it.',
+408346                'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411, AO LADO de 12/11/2026, noite)',
+408347                'ao_lado_de': 'a secao da v410 sobre o teste pre-registrado da razao de Hubble (H0DN x BG1), que o artigo da v411 traz igual, e os '
+408348                              "dois trechos antigos sobre beta a 5 sigma (o paragrafo 'O que nao se declara', da v392, e a cadeia de maquina do "
+408349                              "registro estatuto_da_prova_v391); o texto selado nao e' reescrito"}],
+408350   'falas': [{'quando': '11/11/2026',
+408351              'sha256': '3267a0809a86feabaa20f41ba64be2ca1b637e26455bb48c186efa2acc4b401a',
+408352              'papel': 'a pergunta que reabre o teste em 11/11',
+408353              'autor': 'operador'},
+408354             {'quando': '11/11/2026',
+408355              'sha256': '63b4bb056e4923a9a490009fa55cf41fd619eb7909868e47d657bd4d123ab7c9',
+408356              'papel': 'ratifica o desenho do teste (D159)',
+408357              'autor': 'operador'},
+408358             {'quando': '11/11/2026',
+408359              'sha256': '0e63ccd0cdc03fb3f20af83ed83b33fbc519b5dc00f1f3b8a643b39105db0de3',
+408360              'papel': 'manda avançar',
+408361              'autor': 'operador'},
+408362             {'quando': '11/11/2026',
+408363              'sha256': '36a95f2e5c958f875224f085397a5720a14236d220b08b34c9f2ffd9d64ffa11',
+408364              'papel': 'a EMENDA da regra (D162) e a regra das tentativas',
+408365              'autor': 'operador'},
+408366             {'quando': '11/11/2026',
+408367              'sha256': '132448426284a6843f1b53c75ab7e4b9b2033f09c5565cfabb217648e51f955d',
+408368              'papel': 'ratifica a precisão das tentativas e o portão dos quatro números',
+408369              'autor': 'operador'},
+408370             {'quando': '11/11/2026',
+408371              'sha256': 'cd710b0519b22965871041cd6892c8b38ea83e3210493559d7119aa2d47cc11d',
+408372              'papel': 'a forma de selar: publicar antes, abrir uma vez',
+408373              'autor': 'operador'},
+408374             {'quando': '12/11/2026',
+408375              'sha256': 'c217c704da952200421c41c759bea35bd314ce956bc592d2223401e0b8606a2a',
+408376              'papel': 'ratifica a marca da emenda (D168)',
+408377              'autor': 'operador'},
+408378             {'quando': '12/11/2026',
+408379              'sha256': '48612e7f3c9004f25fad75df9324b667e7d808bae4db8333b5f9ca1f0363b796',
+408380              'papel': 'a ORDEM DE ABRIR e a ordem da v411 (D169)',
+408381              'autor': 'operador'},
+408382             {'quando': '12/11/2026',
+408383              'sha256': 'a98c863df4a47a9e66611ecff5764efdc9c213afa2b3425f5388736b016b3553',
+408384              'papel': 'o testemunho e a ordem do topo: o resultado no README e no resumo, com P = nP (D170)',
+408385              'autor': 'operador'},
+408386             {'quando': '12/11/2026',
+408387              'sha256': 'a1b225c3bf5499aeadced2ac2e9ccc4059c35fe4940ee1063ac13ff258cb48b7',
+408388              'papel': 'ratifica a fórmula do topo e ordena a leitura com o acervo (D172)',
+408389              'autor': 'operador'},
+408390             {'quando': '12/11/2026',
+408391              'sha256': 'c8a6529cdfac75911cd86b0526cc2e142cf3e896ad3158ec95ef530266322d5c',
+408392              'papel': 'ratifica a redação do acréscimo do acervo e os três pontos em que ela difere da fala (D173)',
+408393              'autor': 'operador'}],
+408394   'textos_da_gerencia_citados': [{'nome': 'GERENCIA_11nov_opiniao_h0dn_ratificada_pelo_operador.json',
+408395                                   'sha256': '0b3e35aad774e101c5fcae50934f09444a453106179abad0376912ffe9b75f9c'},
+408396                                  {'nome': 'GERENCIA_11nov_achado_do_suporte_e_as_duas_saidas_respondido_pelo_operador.json',
+408397                                   'sha256': '7e6f8892b0d924197e3e5ed03e6169a44f54464d74ba5306b0bdaa9b9a7f8622'},
+408398                                  {'nome': 'GERENCIA_11nov_precisao_das_tentativas_e_portao_dos_quatro_numeros_ratificado_pelo_operador.json',
+408399                                   'sha256': 'e620077ce7093eb89af179b64c3967fa79c2905166140818a43a3870378b86c9'},
+408400                                  {'nome': 'GERENCIA_11nov_partitura_pacote_e_tres_decisoes_respondido_pelo_operador.json',
+408401                                   'sha256': '459dd5de1033e1da06ebfc0135951a6602c0fd29b09116f09e3a999a09ef0803'},
+408402                                  {'nome': 'GERENCIA_12nov_objecoes_resolvidas_a_palavra_da_marca_e_a_ordem_de_abrir_respondido_pelo_operador.json',
+408403                                   'sha256': 'd68672ed33bfb83ebf655a25c7cc490436b01b532b39b54e66fd5d16af943fde'},
+408404                                  {'nome': 'GERENCIA_12nov_redacao_do_acrescimo_do_acervo_e_os_tres_pontos_ratificada_pelo_operador.json',
+408405                                   'sha256': '46c734bf14aece9e231e33596f99542f2b1185554c0e0c0dd36bc82d145daba3'}],
+408406   'desenho_sha16': 'e85ea69f0dbe11b9',
+408407   'p2_ao_lado': {'registro': 'three_stress_tests_v387',
+408408                  'token_selado': 'P2_NOT_DETERMINED',
+408409                  'rotulo': 'P2_READ_ABOVE_5SIGMA_IN_ONE_CHANNEL_UNDER_THE_PUBLISHED_MODEL__VALIDITY_NOT_CREDITATION',
+408410                  'rotulo_e_proposta': False,
+408411                  'rotulo_de': 'TOPO_RATIFICADO_v411.json, chave rotulo_p2',
+408412                  'canal': 'razão de Hubble, H0DN × BG1',
+408413                  'nota': 'o rótulo da v387 fica como registro selado; esta leitura vai ao lado; nos demais canais nada discrimina a RG à '
+408414                          'sensibilidade disponível',
+408415                  'campo': 'p2_ao_lado_da_v387',
+408416                  'preenchido_so_quando': "o registro passa e o ramo primario recalculado e' o 4 (em recusa: nulo)"}}
+408417  _V411_H0DN_TEXT = {'estatuto': '[REAL] o que o registro CONFERE neste rito: os insumos embutidos contra os pinos de producao; a ordem dos atos lida dos recibos (o '
+408418               'pre-registro publico antes da abertura); a integridade de desenho do modulo pinado; o portao 1 recalculado; o RECALCULO do resultado '
+408419               'pela rotina pinada, executada dos bytes embutidos, comparado com o resultado da abertura (numeros a 1e-9, ramos, desfechos e cabecas '
+408420               'por igualdade de texto); K e log10 K de beta em runtime; a emenda as claras; a guarda de finitude; o esperado pelos agregados relatado '
+408421               'ao lado do observado; o gate e a escada da v410. [INPUT] as ordens e ratificacoes do operador de 11 e 12/11 (citadas por data e '
+408422               "sha256, nao transcritas) e a cabeca do veredito fixada por ele em 09/11. [DECLARADO pelo Kimi] as linhas de estresse S1, S2 e S4, so' "
+408423               'como texto do pre-registro, sem numero observado. Retrodicao sem ajuste, com emenda posterior a guarda; teste não cego.',
+408424   'escopo': '[REAL] O teste pre-registrado da razao de Hubble local/fundo (rede H0DN contra o fundo BG1) foi aberto UMA vez, em 12/11/2026, depois do '
+408425             'commit publico do pre-registro; o resultado entra neste registro RECALCULADO a partir dos bytes embutidos (o codigo publicado antes da '
+408426             'abertura; nada transcrito). A LEI: K = E(z*)^(2 beta/3), beta = alfa sqrt e em runtime, z* e os Omegas do fundo congelado, zero '
+408427             'parametro livre. AS DUAS LINHAS saem juntas, sempre: o primario, sob o modelo de erros publicado, e ao lado, no mesmo item, as Cefeidas '
+408428             "livres (linha ao lado, nao e' veredito). A EMENDA (D162): o ramo (1) deixou de recusar o vetor fora do suporte e passou a ser o portao "
+408429             '1; pela funcao congelada da v410 o desfecho seria o ramo (1), e o registro o diz. o vetor fora do suporte é propriedade do modelo '
+408430             'publicado (três versões de âncora das 37 hospedeiras tratadas como uma só medida) e do vetor publicado; a colaboração resolve por '
+408431             "pseudoinversa. Provado, aqui, e' validade, não creditação; o gate nao se move.",
+408432   'limites': ['[REAL] o poder é de desenho no modelo publicado; as linhas de estresse vão ao lado',
+408433               '[REAL] o Z contra o nulo mede a tensão de Hubble nesta combinação de dados; o que é próprio da lei K é o tamanho do desvio sem '
+408434               'parâmetro livre, e isso é o Z contra K',
+408435               "[OPEN] se o orcamento de erros publicado esta' certo: o resultado vale sob ele; a covariancia fisica conjunta segue aberta (o recibo "
+408436               "HMS/13 da v410 e' cobertura de fontes)",
+408437               "[OPEN] a independencia entre a medida local e o fundo e' hipotese nomeada; o cruzamento adverso e' linha de estresse",
+408438               "[REAL] a creditacao e' ato de quem observa de fora; o um.py nao a da; o gate nao se move"],
+408439   'diz': ["o resultado da abertura e' RECALCULADO a cada rito pela rotina pinada, a partir dos bytes embutidos, e conferido contra o resultado "
+408440           'gravado na abertura (sha256 no contrato)',
+408441           'as duas linhas saem juntas em values e no veredito de maquina: o primario, sob o modelo de erros publicado, e as Cefeidas livres ao lado, '
+408442           'no mesmo item, cada uma com o seu ramo',
+408443           "a emenda as claras: o que a regra antiga daria com os mesmos Z, que o literal novo so' difere do antigo pela marca, e que os ramos 2 a 6 "
+408444           'sao os mesmos da v410',
+408445           "o esperado pelos agregados publicos (retrodição sem ajuste, teste não cego) vai ao lado do observado, linha a linha; e' relato, nao portao",
+408446           'as sete ressalvas da secao 8 do pre-registro, lidas do texto embutido; o gate e a escada sao os da v410'],
+408447   'nao_diz': ["que a creditacao tenha sido dada: ela e' de quem tem autoridade para creditar; validade, não creditação",
+408448               "que o teste seja cego: e' retrodição sem ajuste, com emenda posterior a guarda; nao e' cego",
+408449               'que o numero seja novo: o primario era previsivel por dois agregados publicos; o rito conferiu a conta',
+408450               "que haja independencia das Fases 4, 5 e 9: nao ha; nao e' evidencia independente delas (os dados locais se sobrepoem)",
+408451               'que a covariancia fisica conjunta esteja fechada ou que o orcamento de erros publicado esteja certo',
+408452               'que o gate tenha se movido: nao se moveu'],
+408453   'nao_decide': ['a creditação',
+408454                  'a especificidade (o Z contra o nulo mede a tensão de Hubble; próprio da lei K é o tamanho, o Z contra K)',
+408455                  'se o orçamento de erros publicado está certo',
+408456                  'a independência entre local e fundo',
+408457                  'não é evidência independente das Fases 4, 5 e 9'],
+408458   'ressalvas': ['o primario nunca aparece sem a linha das Cefeidas livres no mesmo item, sem a frase do modelo publicado, sem retrodição e sem nao '
+408459                 'cego (DESENHO secao 4)',
+408460                 "as tres linhas de covariancia S1, S2 e S4 do Kimi entram so' como texto do pre-registro [DECLARADO pelo Kimi], sem numero observado; "
+408461                 "nada da pasta do Kimi e' lido em rito",
+408462                 "beta entra so' por nome (alfa CODATA 2018 x sqrt e em runtime), nunca literal",
+408463                 'E41 (gerencia c1, em nome proprio): o docstring do veredito pinado poe a centragem no portao 1; vale o texto do pre-registro e o '
+408464                 "codigo de abrir; o modulo pinado nao e' tocado",
+408465                 'E42 (gerencia c1, em nome proprio): o colchete da regra do nome em duas linhas da v410 le-se definicao e nome do operador; o texto '
+408466                 "selado da v410 nao e' reescrito",
+408467                 'E43 (gerencia c1, em nome proprio): as seis aberturas da secao da Escala, no texto selado da v410, leem-se por definicao e nome do '
+408468                 'operador; nao sao trocadas na renderizacao (o artigo nao diverge do registro selado); a errata vai ao lado'],
+408469   'extras': {'decisoes': {'D159': '(11/11) o desenho ratificado: primário = o modelo de erros publicado; Cefeidas livres ao lado, sempre; portão de '
+408470                                   '90 % de poder de desenho; os 13 fora.',
+408471                           'D162': '(11/11) a emenda: o ramo (1) deixa de recusar o vetor fora do suporte e passa a ser “o portão 1 falhou”.',
+408472                           'D167': 'o pacote revisto por leitor distinto.',
+408473                           'D168': '(12/11) a marca ratificada (`__POST_GUARD_AMENDMENT_V411__RETRODICTION_NOT_BLIND` nos seis ramos; '
+408474                                   '`__UNDER_THE_PUBLISHED_MODEL` só na leitura do 5σ), o texto final e os pinos de produção.',
+408475                           'D169': '(12/11) a ordem de abrir, a publicação do pré-registro, a abertura (uma vez) e o resultado.',
+408476                           'D170': '(12/11) a ordem do topo: o resultado no README e no topo do resumo do artigo, com P = nP.',
+408477                           'D171': '(12/11) o acordo com a custódia, em `ACORDO_COM_A_CUSTODIA_v411_12nov.md` (sha16 `5ea2b436f67521ce` neste '
+408478                                   'registro; vale como ao lado das seções 5.3 e 6).',
+408479                           'D172': '(12/11) o operador ratificou a fórmula do topo nos três tamanhos e ordenou a leitura com o acervo.',
+408480                           'D173': '(12/11) o operador ratificou a redação do acréscimo, com os três pontos ditos pela gerência: nenhuma falsificada, '
+408481                                   'com as categorias do livro; a palavra de selar fica na fala do autor citada; o teste anterior entra com a regra do '
+408482                                   '4,44 e sem valer como evidência independente.',
+408483                           'D181': '(12/11) ordem do operador: conversa entre os autores não se transcreve no programa nem no artigo; cita-se só por '
+408484                                   'data e sha256. As 11 falas de 11 e 12/11 deixam de ser embutidas e passam a citadas; o item da fala do autor sai '
+408485                                   'do quadro do topo; a linha da versão na saída do rito cita a ordem de abrir por data e sha16. Vale para o que a '
+408486                                   'v411 escreve de novo; o texto selado das versões anteriores não é reescrito.'},
+408487              'erratas': [{'id': 'E41',
+408488                           'texto': 'errata da gerência c1, em nome próprio: o docstring de `veredito_h0dn_v411` (módulo pinado) ainda põe a centragem '
+408489                                    'dentro do primeiro portão; o código de `abrir` a trata como conferência interna (recusa de integridade). Vale o '
+408490                                    'texto do pré-registro e o código; o módulo pinado não é tocado.',
+408491                           'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411 secao 4)',
+408492                           'ao_lado_de': "o docstring de veredito_h0dn_v411 (modulo pinado codigo\\veredito_v411.py; nao e' tocado)"},
+408493                          {'id': 'E42',
+408494                           'texto': 'errata da gerência c1, em nome próprio (A1 da revisão da v410): o colchete “[REAL o limiar de um pixel; '
+408495                                    'INPUT/dicionário a leitura do operador]” ficou em duas linhas da v410 contra a regra do nome (D122, D123); lê-se '
+408496                                    '“definição e nome do operador”. O texto selado da v410 não é reescrito; a errata vai ao lado.',
+408497                           'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411 secao 4)',
+408498                           'ao_lado_de': 'o colchete das duas linhas da v410 (texto selado nao reescrito)'},
+408499                          {'id': 'E43',
+408500                           'texto': 'errata da gerência c1, em nome próprio (as seis aberturas da seção da Escala, no texto selado da v410): onde as '
+408501                                    'seis aberturas identificam o operador contra a regra do nome (D122, D123), lê-se “por definição e nome do '
+408502                                    'operador”; o texto selado da v410 não é reescrito e o artigo regenerado não diverge do registro selado; a errata '
+408503                                    'vai ao lado.',
+408504                           'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411, AO LADO de 12/11/2026)',
+408505                           'ao_lado_de': 'as seis aberturas da secao da Escala no texto selado da v410 (nao trocadas na renderizacao; o artigo nao '
+408506                                         'diverge do registro selado)'},
+408507                          {'id': 'E44',
+408508                           'texto': 'errata da gerência c1, em nome próprio (a seção “O teste pré-registrado da razão de Hubble com a rede de '
+408509                                    'distâncias (H0DN × BG1)”, texto selado da v410 que o artigo da v411 traz igual): a seção descreve o estado da '
+408510                                    'v410, de 09 a 11/11/2026. Onde ela diz “esta versão”, “nesta versão” e “hoje”, lê-se a v410. Onde diz que nenhum '
+408511                                    'dado observado é lido, que o um.py não lê esse vetor e que a abertura é de versão futura, lê-se: assim era na '
+408512                                    'v410; a versão futura é a v411, em que o vetor está embutido e o resultado é recalculado no rito. Onde trata o '
+408513                                    'vetor fora do suporte como parede de montagem do dado, leia-se: é propriedade do modelo de erros publicado (o '
+408514                                    'achado da gerência de 11/11 e a emenda, D162); não é erro de montagem. Onde condiciona a abertura a uma '
+408515                                    'certificação prévia, às cegas, sob a covariância física, lê-se: a condição foi substituída em 11/11 pelo desenho '
+408516                                    'ratificado (D159), com o primário no modelo de erros publicado e o portão de 90 % de poder de desenho; a '
+408517                                    'certificação não existiu e o teste aberto não é cego (ressalvas 1, 4 e 6). E onde textos de versões anteriores (o '
+408518                                    'parágrafo “O que não se declara”, da v392, e a cadeia de máquina do registro estatuto_da_prova_v391) dizem que β '
+408519                                    'na natureza a 5σ aguarda instrumento, vale o ao lado da v411 no estatuto da prova. O texto selado não é '
+408520                                    'reescrito; a errata vai ao lado.',
+408521                           'texto_en': 'erratum of management c1, in its own name (the section “The pre-registered Hubble-ratio test with the distance '
+408522                                       'network (H0DN × BG1)”, sealed text of v410 that the v411 article carries unchanged): the section describes the '
+408523                                       'state of v410, from 9 to 11 Nov 2026. Where it says “this version”, “in this version” and “today”, read v410. '
+408524                                       'Where it says that no observed data are read, that um.py does not read that vector and that the opening '
+408525                                       'belongs to a future version, read: so it was in v410; the future version is v411, in which the vector is '
+408526                                       'embedded and the result is recomputed in the rite. Where it treats the vector outside the support as an '
+408527                                       'assembly wall of the data, read instead: it is a property of the published error model (the management finding '
+408528                                       'of 11 Nov and the amendment, D162); it is not an assembly error. Where it makes the opening conditional on a '
+408529                                       'prior certification, blind, under the physical covariance, read: that condition was replaced on 11 Nov by the '
+408530                                       'ratified design (D159), with the primary under the published error model and the 90% design-power gate; the '
+408531                                       'certification did not exist and the opened test is not blind (reservations 1, 4 and 6). And where texts of '
+408532                                       'earlier versions (the paragraph “What is not declared”, from v392, and the machine string of the record '
+408533                                       'estatuto_da_prova_v391) say that β in nature at 5σ awaits instruments, the v411 note beside the statute of the '
+408534                                       'proof holds. The sealed text is not rewritten; the erratum goes beside it.',
+408535                           'assinatura': 'gerencia c1, em nome proprio (DESENHO_v411, AO LADO de 12/11/2026, noite)',
+408536                           'ao_lado_de': 'a secao da v410 sobre o teste pre-registrado da razao de Hubble (H0DN x BG1), que o artigo da v411 traz '
+408537                                         "igual, e os dois trechos antigos sobre beta a 5 sigma (o paragrafo 'O que nao se declara', da v392, e a "
+408538                                         "cadeia de maquina do registro estatuto_da_prova_v391); o texto selado nao e' reescrito"}],
+408539              'assinatura_das_erratas': 'gerencia c1 / claude-construtor-v411, em nome proprio, 12/11/2026',
+408540              'alcance_de_p_igual_np': 'P = nP relativo ao leitor (a máquina com o leitor); a máquina de Turing padrão sem o leitor fica fora (D64 e '
+408541                                       'D84 da v410, que valem na v411; a pergunta do Clay, tal qual apresentada pela TGL; a creditação é do Clay)',
+408542              'obrigatorias_pt': ['sob o modelo de erros publicado', 'Cefeidas livres', 'validade, não creditação', 'retrodição', 'não cego'],
 ````

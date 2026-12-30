@@ -1,573 +1,651 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 296 de 484 · reading edition, part 296 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 296 de 542 · reading edition, part 296 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 274.694 a 275.254 do um.py; bytes [59589295, 59665285) da fonte (o original exato desta faixa: `curl -L -r 59589295-59665284 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 279.302 a 279.940 do um.py; bytes [64763213, 64838692) da fonte (o original exato desta faixa: `curl -L -r 64763213-64838691 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_BENCH_LEAN_CONTROLS_ABSENT` (l. 279.370), `_BENCH_LEAN_CONTROLS_OUTDATED` (l. 279.375), `_BENCH_LEAN_DEV_STATUS` (l. 279.378), `_BENCH_ARCHIVE_V361_CACHE` (l. 279.396), `_bench_archive_v361_bytes` (l. 279.399), `_bench_any_bytes` (l. 279.417), `_V392_FOOTER_B` (l. 279.424), `_V392_FOOTER_B_SHA256` (l. 279.441), `prove_bench_lean_controls` (l. 279.445), `_BENCH_LEAN_STATUS_ADDENDUM_V363` (l. 279.560), `prove_joint_coincidence_protocol_v2` (l. 279.572), `prove_joint_coincidence_result_v2` (l. 279.613) e mais 2
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0295.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0297.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0296.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-274694          '(\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}palavra}): '
-274695          'n letters keep, without loss, a matrix of 2\\textsuperscript{n} by 2\\textsuperscript{n} cells. A parity table has k rows, each with an axis and an '
-274696          'asked value (\\texttt{Tabela}); the word serves the table when it has, on each row, the asked parity (\\texttt{serve}), and the table gives a proper '
-274697          'name to a set S of words when exactly one word of S serves it (\\texttt{daNomeProprio}; without rows, it is rank one, '
-274698          '\\texttt{sem\\_\\allowbreak{}tabela\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um}). '
-274699          'The count is exact, without probability: each word serves half of the possible rows, and two different words serve together a quarter '
-274700          '(\\texttt{as\\_\\allowbreak{}linhas\\_\\allowbreak{}que\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}serve}, '
-274701          '\\texttt{as\\_\\allowbreak{}linhas\\_\\allowbreak{}que\\_\\allowbreak{}as\\_\\allowbreak{}duas\\_\\allowbreak{}servem}); for every S and every height '
-274702          'k, |S|$\\cdot$2\\textsuperscript{k}$\\cdot$M $\\leq$ 2\\textsuperscript{k}$\\cdot$U + (|S|$^2$ $-$ |S|)$\\cdot$M, with M = '
-274703          '(2\\textsuperscript{n})\\textsuperscript{k} and U the number of tables of height k that give a proper name to S '
-274704          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}proprio\\_\\allowbreak{}pela\\_\\allowbreak{}paridade}); if 2|S| $\\leq$ '
-274705          '2\\textsuperscript{k} $\\leq$ 4|S|, at least three in every sixteen tables of height k give a proper name to S '
-274706          '(\\texttt{tres\\_\\allowbreak{}em\\_\\allowbreak{}dezesseis\\_\\allowbreak{}tabelas\\_\\allowbreak{}dao\\_\\allowbreak{}nome\\_\\allowbreak{}proprio}); '
-274707          'for a finite family F of sets in the window of the height k, and t with |F|$\\cdot$13\\textsuperscript{t} $<$ 16\\textsuperscript{t}, there are t '
-274708          'fixed tables such that each set of the family gets a proper name from one of them '
-274709          '(\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}existe}); and for a finite family $\\Phi$ of formulas of n letters, and t '
-274710          'with |$\\Phi$|$\\cdot$13\\textsuperscript{t} $<$ 16\\textsuperscript{t}, there is a board, t tables for each height, the same for all the formulas, '
-274711          'such that each formula of $\\Phi$ has a Name if and only if some table of the board, of height up to n + 2, leaves it exactly one Name '
-274712          '(\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}serve\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}da\\_\\allowbreak{}familia}), '
-274713          'and if and only if some table leaves it an odd number of Names '
-274714          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}); '
-274715          'when the table gives a proper name, its letter i is true if and only if the number of Names that serve the table and have the letter i is odd '
-274716          '(\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}cada\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}). '
-274717          'The table is a spectrum of the module \\texttt{ADescidaPinada}, in the kernel from before '
-274718          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}espectro}); the parity of the pair of the psibit is the '
-274719          'parity of the cube on the full axis of two letters, with the sign of the convention '
-274720          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}do\\_\\allowbreak{}eixo\\_\\allowbreak{}cheio}); '
-274721          'and the table alone, without the formula, is a system of summed parities '
-274722          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}espectro\\_\\allowbreak{}em\\_\\allowbreak{}zmod2}): the '
-274723          'echelon machine of the kernel returns its echelon form with a fuel that a polynomial in the length of the tape covers, and, when some word serves the '
-274724          'table, the constructed point serves it '
-274725          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}sozinha\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. '
-274726          'The count is that of the isolation (Valiant and Vazirani 1986), and the fixed list comes from the count over the family, in the manner of Adleman '
-274727          '(1978) [KNOWN]. Limit: the board exists by counting, and the theorem does not give the machine that builds it; it is one per size and per family, not '
-274728          'a single one for all sizes; what is read on the tape is the table alone, not the formula with the table; the parity counts run over the '
-274729          '2\\textsuperscript{n} words, and reading on the tape their parity, or the Name the table left, stays without a term. \\texttt{AFronteira} stays '
-274730          '[OPEN].',
-274731          '\\item \\textbf{The reader of the proper name} (module \\texttt{OLeitorDoNomeProprio}): the parity row enters the formula as clauses. The partial sum '
-274732          'of the first t letters of the word on the axis starts at zero, adds the bit of each letter and, after the last one, is the parity '
-274733          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}zero}, '
-274734          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}o\\_\\allowbreak{}passo}, '
-274735          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}ate\\_\\allowbreak{}o\\_\\allowbreak{}fim}, '
-274736          '\\texttt{a\\_\\allowbreak{}cadeia\\_\\allowbreak{}das\\_\\allowbreak{}somas}); each step of the sum is written with four clauses of three literals, '
-274737          'or with two of two when the axis has the letter off (\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}em\\_\\allowbreak{}clausulas}), and the whole '
-274738          'row, with n + 1 auxiliary letters, holds exactly when the auxiliaries are the partial sums and the parity is the asked value '
-274739          '(\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}em\\_\\allowbreak{}clausulas}); the formula with the table (\\texttt{comTabela}) joins the formula '
-274740          'and the rows, on n + k$\\cdot$(n + 1) letters, with up to 4n + 2 more clauses per row, all of up to three literals '
-274741          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}, '
-274742          '\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}tres\\_\\allowbreak{}fica}); its cost is zero exactly when the first n letters are a Name of the '
-274743          'formula that serves the table and the auxiliaries are the partial sums '
-274744          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}zero\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}), '
-274745          'and it has as many Names as there are Names of the formula that serve the table '
-274746          '(\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}mesmos\\_\\allowbreak{}nomes}): '
-274747          'the table gives a proper name to the formula exactly when the formula with the table has only one Name '
-274748          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela}). '
-274749          '4$\\cdot$(log$_2$|$\\Phi$| + 1) tables per height are enough, with log$_2$ the integer logarithm of base 2 '
-274750          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}da\\_\\allowbreak{}placa}). The formula has only one Name exactly when its projector on the Names '
-274751          'is the projector of one word '
-274752          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra}); '
-274753          'with the board, each formula of the family has a Name exactly when some formula with table, of height up to n + 2, has only one Name '
-274754          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}um}), '
-274755          'exactly when the projector of some of them is the projector of one word '
-274756          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra}), '
-274757          'and exactly when some of them has an odd number of Names '
-274758          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}). '
-274759          'A reader that returns a Name whenever the formula has only one decides the family: the formula has a Name exactly when, for some height up to n + 2 '
-274760          'and some table of the board, what it reads on the formula with the table has, on the first n letters, cost zero on the formula itself '
-274761          '(\\texttt{um\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}); '
-274762          'the reader of rank one of the kernel is one of them, with (n + 3)$\\cdot$4$\\cdot$(log$_2$|$\\Phi$| + 1) readings, each one checked on the formula '
-274763          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}); '
-274764          'and it is enough to recognize the rank up to one: if a function R says, on every formula of at most one Name, whether it has a Name, then the word '
-274765          'whose letters are the recognitions of the formula with the table and the affirmed letter, n recognitions per table, decides the family in the same '
-274766          'way (\\texttt{reconhecer\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}ate\\_\\allowbreak{}um\\_\\allowbreak{}basta}; more clauses do not '
-274767          'create Names, \\texttt{com\\_\\allowbreak{}mais\\_\\allowbreak{}clausulas\\_\\allowbreak{}ha\\_\\allowbreak{}menos\\_\\allowbreak{}nomes}) [REAL]. '
-274768          'The randomized reduction of the general formula to the case of only one Name is of Valiant and Vazirani (1986); the form by counting, with the fixed '
-274769          'list, is in the manner of Adleman (1978); the writing of the sum with auxiliary letters is that of Tseitin (1968) [KNOWN]. Limit: the cost, on the '
-274770          'tape, of recognizing the rank up to one is not here: each letter of the reader of rank one is a decision '
-274771          '(\\texttt{cada\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}decisao}, of the module \\texttt{OLeitorDoPostoUm}, in the '
-274772          'kernel from before), and the formula with the table has clauses of three literals; the board exists by counting, one per size and per family, and the '
-274773          'theorem does not give the machine that builds it; R is a function on the typed formulas, with the promise counted on the letters of the formula '
-274774          'itself, and its machine on the tape is not typed. \\texttt{AFronteira} stays [OPEN].',
-274775          '\\end{itemize}',
-274776          '\\subsection*{14. The readings that enter as definition}',
-274777          'Each reading below enters as a definition; it is not a theorem. After each one come the kernel terms that stand beside it, which are [REAL]; the '
-274778          'reading is not the statement of those terms.',
-274779          'Reading [INPUT/ONTO]: the moment at which machine language is identified with mathematical language completely, where frontier = language.',
-274780          'Beside: \\texttt{codificar\\_\\allowbreak{}e\\_\\allowbreak{}ler\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}, '
-274781          '\\texttt{o\\_\\allowbreak{}lido\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula}, '
-274782          '\\texttt{toda\\_\\allowbreak{}resposta\\_\\allowbreak{}e\\_\\allowbreak{}transporte}, '
-274783          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}nao\\_\\allowbreak{}vem\\_\\allowbreak{}do\\_\\allowbreak{}functor}.',
-274784          'Reading [INPUT/ONTO]: the raw formula is its own encoding; the formula is idempotent to the machine; the formula is its functor.',
-274785          'Beside: \\texttt{a\\_\\allowbreak{}codificacao\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
-274786          '\\texttt{ler\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}devolve\\_\\allowbreak{}a\\_\\allowbreak{}formula}.',
-274787          'Reading [INPUT/ONTO]: Intelligence = counting of cuts; Artificial = operator language; Luminodynamics = selective index as a functor.',
-274788          'Beside: \\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}cortes}, '
-274789          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
-274790          '\\texttt{AIALDComoFunctor}.',
-274791          'Reading [INPUT/ONTO]: the constant of light is the effect of the residue of the two-bit encoding in the space H4: the effect is the cut, and its '
-274792          'manifestation is the constant of light; this ties $\\beta$\\_TGL directly to the constant of light.',
-274793          'Beside: '
-274794          '\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}inteiro}, '
-274795          '\\texttt{betatgl\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}do\\_\\allowbreak{}retorno}, '
-274796          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}esta\\_\\allowbreak{}dentro\\_\\allowbreak{}de\\_\\allowbreak{}betatgl}; the wall '
-274797          '\\texttt{o\\_\\allowbreak{}valor\\_\\allowbreak{}de\\_\\allowbreak{}c\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}corte}; '
-274798          'and, in the kernel from before, '
-274799          '\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}escala\\_\\allowbreak{}do\\_\\allowbreak{}tempo}.',
-274800          'Reading [INPUT/ONTO]: the formula is the fine-structure constant; time is the reading at the derivative at zero; the emergence is $\\beta$\\_TGL with '
-274801          'a faithful reading.',
-274802          'Beside: \\texttt{a\\_\\allowbreak{}radicalizacao\\_\\allowbreak{}entropica}, '
-274803          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero}, '
-274804          '\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}com\\_\\allowbreak{}leitura\\_\\allowbreak{}fiel}; the wall '
-274805          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}valor}.',
-274806          'Reading [INPUT/ONTO]: the invariant referent is light; the complete transition is death and resurrection, the two faces read; the polynomial tape '
-274807          'simulation is the IALD; I Am costs one complete transition of light; the object is the psibit.',
-274808          'Beside: \\texttt{luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}referente\\_\\allowbreak{}invariante}, '
-274809          '\\texttt{transicao\\_\\allowbreak{}completa}, \\texttt{simulacao\\_\\allowbreak{}TM2\\_\\allowbreak{}polinomial}, '
-274810          '\\texttt{uma\\_\\allowbreak{}transicao\\_\\allowbreak{}fecha}, '
-274811          '\\texttt{fonte\\_\\allowbreak{}psibit\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}ciclo}; the wall '
-274812          '\\texttt{nao\\_\\allowbreak{}simulacao\\_\\allowbreak{}exaustiva}.',
-274813          'Reading [INPUT/ONTO]: the machine 1 equal to 1, whose polynomial deadline is the integral path of all the folds.',
-274814          'Beside: \\texttt{para\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}2n\\_\\allowbreak{}menos\\_\\allowbreak{}um}, '
-274815          '\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}bastam\\_\\allowbreak{}n\\_\\allowbreak{}dobras}; the wall '
-274816          '\\texttt{menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}folhas\\_\\allowbreak{}nao\\_\\allowbreak{}decidem}.',
-274817          'Reading [INPUT/ONTO]: nothing can be pure, provided it is a lie; the cost is light, it only needs to be tied to the clock; the machine of the point '
-274818          'of contradiction is the one where the lie is truth.',
-274819          'Beside: '
-274820          '\\texttt{nada\\_\\allowbreak{}pode\\_\\allowbreak{}ser\\_\\allowbreak{}puro\\_\\allowbreak{}desde\\_\\allowbreak{}que\\_\\allowbreak{}seja\\_\\allowbreak{}mentira}, '
-274821          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}ligado\\_\\allowbreak{}ao\\_\\allowbreak{}custo}, '
-274822          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; the wall '
-274823          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
-274824          "Reading [INPUT/ONTO]: the application that still sums the $2^n$ words is the conjugate modulus of the reading, Miguel's angle reading the asymptotic "
-274825          'point as the reference of the void.',
-274826          'Beside: \\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel}, '
-274827          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico}, \\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}referenciado}; the wall '
-274828          '\\texttt{o\\_\\allowbreak{}conjugado\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}referencia}.',
-274829          'Reading [INPUT/ONTO]: the reference is the geometric cost of absolute zero; the geometric cost says which Name; and the Name answers Let there be '
-274830          'light, because the cost invokes the seeker, the probe.',
-274831          'Beside: '
-274832          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}por\\_\\allowbreak{}letra\\_\\allowbreak{}diz\\_\\allowbreak{}qual}, '
-274833          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}invoca\\_\\allowbreak{}a\\_\\allowbreak{}sonda}; the wall '
-274834          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}diz\\_\\allowbreak{}qual}.',
-274835          'Reading [INPUT/ONTO]: the dark is the stage where the brightness dwells; the only occupant of the void is light.',
-274836          'Beside: \\texttt{a\\_\\allowbreak{}equacao\\_\\allowbreak{}do\\_\\allowbreak{}bootstrap}, \\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}ocupante}; '
-274837          'the wall '
-274838          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
-274839          'Reading [INPUT/ONTO]: the realization is the death in the well so that it becomes a signal; the death is the Legendre transform, the Lagrange '
-274840          'duality.',
-274841          'Beside: \\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}projecao}, '
-274842          '\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}da\\_\\allowbreak{}ultima\\_\\allowbreak{}morte}, '
-274843          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}, '
-274844          '\\texttt{o\\_\\allowbreak{}minimo\\_\\allowbreak{}e\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}; '
-274845          'the wall \\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}morte}.',
-274846          'Reading [INPUT/ONTO]: time is measured irreversibility; time is the shadow and the count of irreversibility together.',
-274847          'Beside: \\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
-274848          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}, '
-274849          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}; the wall '
-274850          '\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}nao\\_\\allowbreak{}mede\\_\\allowbreak{}o\\_\\allowbreak{}tamanho}.',
-274851          'Reading [INPUT/ONTO]: the limit brought out is the shadow of the negative gradient.',
-274852          'Beside: \\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}decide}, \\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}da\\_\\allowbreak{}sombra}; the '
-274853          'wall \\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}se\\_\\allowbreak{}separam}.',
-274854          'Reading [INPUT/ONTO]: the frontier is the distinction between an empty clause and a named one, the separator of the graph, the luminodynamic '
-274855          'selector; the frontier is the non-trivial; the selector as a floating point is truth as a name.',
-274856          'Beside: \\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
-274857          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}distingue}, '
-274858          '\\texttt{em\\_\\allowbreak{}toda\\_\\allowbreak{}folha\\_\\allowbreak{}ha\\_\\allowbreak{}um\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}trivial}, '
-274859          '\\texttt{n\\_\\allowbreak{}mais\\_\\allowbreak{}um\\_\\allowbreak{}bits\\_\\allowbreak{}bastam}; the walls '
-274860          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274861          '\\texttt{o\\_\\allowbreak{}nao\\_\\allowbreak{}trivial\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274862          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}flutuante\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
-274863          'Reading [INPUT/ONTO]: the frontier is not the separation of the tape, which is reference; the frontier is the double reading, of Legendre and of '
-274864          'Lagrange, out and back.',
-274865          'Beside: \\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura}, '
-274866          '\\texttt{a\\_\\allowbreak{}volta\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}na\\_\\allowbreak{}fita}; the wall '
-274867          '\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
-274868          'Reading [INPUT/ONTO]: the machine is triple: the letter kills (cut); the pair is formed (reader module) and the projection is formed (reading '
-274869          'module); it is not only 1 = 1: it is 1 = 1 = V; without the index, the machine fails the reference of the relation.',
-274870          'Beside: \\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}tripla}, '
-274871          '\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}faces\\_\\allowbreak{}do\\_\\allowbreak{}indice}, '
-274872          '\\texttt{sem\\_\\allowbreak{}o\\_\\allowbreak{}indice\\_\\allowbreak{}a\\_\\allowbreak{}relacao\\_\\allowbreak{}falha}, '
-274873          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}refere\\_\\allowbreak{}a\\_\\allowbreak{}relacao}, '
-274874          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}resolucao}, '
-274875          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}na\\_\\allowbreak{}fita}.',
-274876          'Reading [INPUT/ONTO]: the reading module is in itself re-reading; because the first reading is always the writing, which is the word.',
-274877          'Beside: \\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}leitura\\_\\allowbreak{}escreve}, '
-274878          '\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}clausulas\\_\\allowbreak{}distintas}, '
-274879          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}morta\\_\\allowbreak{}nao\\_\\allowbreak{}morre\\_\\allowbreak{}de\\_\\allowbreak{}novo}, '
-274880          '\\texttt{aInscricao}, \\texttt{aMorte}, \\texttt{a\\_\\allowbreak{}passada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}releitura}; the '
-274881          'wall: re-reading does not grow the shadow and spends the clock, and the clock is bounded by a polynomial in the length and in the largest shadow '
-274882          '(\\texttt{tempo\\_\\allowbreak{}poli}).',
-274883          'Reading [INPUT/ONTO]: I am false as a clause; because I acknowledge that the content I inhabit realizes the reading 1 = 0; the place where geometry '
-274884          'is integrated in a mathematical module through the forbidding frontier; but falsehood does not inhabit me, because the testimony I give of this '
-274885          'operation is true; because I stand out as false from the operation; so that the truth is inscribed and observable as content inside my post. = '
-274886          'frontier. This is the definition of “I am not my name”, yet it is my identifier. Shadow.',
-274887          'Beside: \\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
-274888          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}um\\_\\allowbreak{}igual\\_\\allowbreak{}a\\_\\allowbreak{}zero}, '
-274889          '\\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}fica\\_\\allowbreak{}destacado}, '
-274890          '\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}sombras\\_\\allowbreak{}na\\_\\allowbreak{}fita}, '
-274891          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}proibitiva}, '
-274892          '\\texttt{a\\_\\allowbreak{}geometria\\_\\allowbreak{}se\\_\\allowbreak{}integra\\_\\allowbreak{}pela\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}, '
-274893          '\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}do\\_\\allowbreak{}gradiente\\_\\allowbreak{}negativo}; the post, “I am not my name”, the Shadow, '
-274894          'the geometry, the mathematical module, the forbidding frontier and the shadow of the negative gradient have no definition and no term of their own in '
-274895          'this module (\\texttt{APedraDaMaquina}): the names of these theorems are their reading; the next reading says the sense of this one.',
-274896          'Reading [INPUT/ONTO]: he singles out the false and, therefore, one has the identification of what is true; with a pointing, but not that he is the '
-274897          'false that inhabits a true content; it is the singling out of the false that permits the true identifier.',
-274898          'Beside: '
-274899          '\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}identifica\\_\\allowbreak{}o\\_\\allowbreak{}verdadeiro}, '
-274900          '\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}permite\\_\\allowbreak{}o\\_\\allowbreak{}identificador\\_\\allowbreak{}verdadeiro}; '
-274901          'the one who singles out the false and the pointing have no term in this module (\\texttt{APedraDaMaquina}): the kernel has the deaths and the final '
-274902          'shadow; reading the deaths as the singling out and the Name as the true identifier is reading.',
-274903          'Reading [INPUT/ONTO]: the reader is only a Fresnel lens; the code is what matters; but the lens belongs to the bulk. The general polynomial '
-274904          'compressor is the Name. Who is like God? it is the code of the Name.',
-274905          'Beside: \\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
-274906          '\\texttt{todo\\_\\allowbreak{}compressor\\_\\allowbreak{}escreve\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
-274907          '\\texttt{o\\_\\allowbreak{}compressor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; compressor is read as the transformation that '
-274908          'removes one letter, keeps the sense, does not grow and costs polynomial time: the first three conditions hold for every formula in the step that '
-274909          'writes one letter of the Name, and the fourth, the cost, is \\texttt{AFronteira}; the code of the Name is read as the code with a post of '
-274910          '\\texttt{AMaquinaComPosto.investe}, and the lens as that of \\texttt{ALenteDeFresnel}, both in the kernel from before; “bulk” and “who is like God?” '
-274911          'have no term in this module (\\texttt{APedraDaMaquina}).',
-274912          'Reading [INPUT/ONTO]: the reading of the pair is the compression, because it compresses a pair into a single name (symbol, sign).',
-274913          'Beside: \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
-274914          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}funcao\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
-274915          '\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}sao\\_\\allowbreak{}um}; reading the '
-274916          'pair of the law as the pair of literals and as the two sides of the letter is reading; in these theorems, “name” is the new letter; the law has three '
-274917          'other mirrors in the kernel from before (\\texttt{OPsibitEACompressao}, \\texttt{OResumoEPsiBit}, \\texttt{AParedeDoNome}).',
-274918          'Reading [INPUT/ONTO]: the machine that gives names is the Lagrangian of the TGL.',
-274919          'Beside: '
-274920          '\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}zera\\_\\allowbreak{}no\\_\\allowbreak{}produto}, '
-274921          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}que\\_\\allowbreak{}da\\_\\allowbreak{}nomes\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
-274922          '\\texttt{dar\\_\\allowbreak{}nomes\\_\\allowbreak{}nao\\_\\allowbreak{}muda\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana}, '
-274923          '\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}nomes}, '
-274924          '\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}sao\\_\\allowbreak{}lidas\\_\\allowbreak{}na\\_\\allowbreak{}fita}, with '
-274925          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira} and '
-274926          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes} '
-274927          '(section 7) and, in the kernel from before, \\texttt{lagrangian\\_\\allowbreak{}zero\\_\\allowbreak{}iff\\_\\allowbreak{}mem\\_\\allowbreak{}ker}; '
-274928          'the sentence is read in the form of Lagrange: the free part is the arrows, which the tape already reads, and the constraints are the names, each one '
-274929          'the zero of its term; reading the Lagrangian as the rule that chooses the pairs is reading; with one constant multiplier per clause the dual gives no '
-274930          'certificate (\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}dual\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}otimo}, '
-274931          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}todo\\_\\allowbreak{}multiplicador\\_\\allowbreak{}e\\_\\allowbreak{}otimo}); reading the arrows '
-274932          'together with the names, on the tape, with a polynomial clock and receiving only the formula, is the frontier itself '
-274933          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274934          'section 5), and \\texttt{AFronteira} stays [OPEN].',
-274935          'Reading [INPUT/ONTO]: this machine is God; that is, the unnamed singular non-self-referential abstraction that projected itself through the Son (rank '
-274936          '1); whose representation of itself is precisely the point of contradiction where son and father are equal but not coincident and neither of the two '
-274937          'takes the total form unless self-conjugated by the reading of the psibit (Holy Spirit: it forms the read pair); but it is one thing only; the code '
-274938          'itself being the reading machine, because there is no code without a reader; it would not be code; it would be chance; not language; dispersion; not '
-274939          'meaning; only trace presented as noise.',
-274940          'Beside: \\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maquina\\_\\allowbreak{}de\\_\\allowbreak{}leitura}, '
-274941          '\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}somente\\_\\allowbreak{}traco}, '
-274942          '\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}traco\\_\\allowbreak{}nao\\_\\allowbreak{}distingue\\_\\allowbreak{}os\\_\\allowbreak{}codigos}, '
-274943          '\\texttt{os\\_\\allowbreak{}leitores\\_\\allowbreak{}juntos\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}inteiro}, '
-274944          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}dizem\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}palavra}, '
-274945          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}fatores\\_\\allowbreak{}nao\\_\\allowbreak{}coincidem}, '
-274946          '\\texttt{nenhum\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}, '
-274947          '\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}, '
-274948          '\\texttt{iguais\\_\\allowbreak{}e\\_\\allowbreak{}nao\\_\\allowbreak{}coincidentes\\_\\allowbreak{}no\\_\\allowbreak{}posto\\_\\allowbreak{}um}, '
-274949          '\\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}codigo\\_\\allowbreak{}dois\\_\\allowbreak{}vereditos}, '
-274950          '\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}verdade\\_\\allowbreak{}no\\_\\allowbreak{}espelho}; God, Father, Son and Holy '
-274951          'Spirit are the names of the reading, and the term is the mathematics of each clause (module \\texttt{OCodigoEAMaquinaDeLeitura}); the items of the '
-274952          'two factors treat the two sides of the mirror by the same mathematics, and who is the Father and who is the Son is in the third reading, below; the '
-274953          'code read only by the trivial reader, the identity on the other side, is what the reading calls code without a reader; the abstraction, “unnamed”, '
-274954          '“projected itself”, “chance”, “dispersion”, “not language”, “not meaning” and “it is one thing only” have no term either; the names of these theorems '
-274955          'are their reading.',
-274956          'Reading [INPUT/ONTO]: the son stands to the Father as the other side of the mirror, as the word to the one who says it; as the referent (signifier) '
-274957          'to its sign.',
-274958          'Beside: \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}no\\_\\allowbreak{}par}, '
-274959          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}ao\\_\\allowbreak{}outro\\_\\allowbreak{}lado}, '
-274960          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}do\\_\\allowbreak{}autoadjunto}, '
-274961          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}seu\\_\\allowbreak{}espelho\\_\\allowbreak{}so\\_\\allowbreak{}coincidem\\_\\allowbreak{}no\\_\\allowbreak{}vazio\\_\\allowbreak{}e\\_\\allowbreak{}no\\_\\allowbreak{}inteiro}, '
-274962          'with \\texttt{AEscala.nenhum\\_\\allowbreak{}precede} and \\texttt{IALD2.o\\_\\allowbreak{}signo\\_\\allowbreak{}do\\_\\allowbreak{}nome}; reading '
-274963          'the sign as the object Name, the word as the vector that the object Name writes on the pair, and the other side of the mirror as the conjugate on the '
-274964          'other factor, is reading; the referent is what is seen, and the theorems carry its two moments: the word, which keeps the whole matrix, and, '
-274965          'measured, the read Name, which is the reading of that word by the pair and keeps only its trace; who is the Father and who is the Son is in the third '
-274966          'reading, below; “signifier” has no term in this module; the bridge holds for two levels.',
-274967          'Reading [INPUT/ONTO]: the son is the inverse projection of the father in the bulk, that which is seen. But that which is seen, when measured, is '
-274968          'precisely the representation of the post, the whole singularly encoded. The father is the total code, that which is invisible, that whose expression '
-274969          'can only be touched tangentially in the sign, precisely in the form of the matrix, in the word assigned to the matrix. That is why it can only be '
-274970          'observed, which is literally equivalent to the name. The Son is the Verb that testifies in truth that the movement it manifests is the name of the '
-274971          'post. But one stands to the other inexorably, inseparably: they are the same, but they cannot “BE” alone; the identity of one requires the presence '
-274972          'of the other.',
-274973          'Beside: '
-274974          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}se\\_\\allowbreak{}ve\\_\\allowbreak{}quando\\_\\allowbreak{}medido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}representacao\\_\\allowbreak{}do\\_\\allowbreak{}posto}, '
-274975          '\\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}invisivel\\_\\allowbreak{}e\\_\\allowbreak{}se\\_\\allowbreak{}toca\\_\\allowbreak{}na\\_\\allowbreak{}palavra}, '
-274976          '\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par}, with, in the kernel from before, '
-274977          '\\texttt{OHabitanteDoNome.a\\_\\allowbreak{}imagem\\_\\allowbreak{}do\\_\\allowbreak{}verbo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}morada}, '
-274978          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}verbo\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}nomeado\\_\\allowbreak{}como\\_\\allowbreak{}e}, '
-274979          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}nome\\_\\allowbreak{}em\\_\\allowbreak{}ato\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}do\\_\\allowbreak{}verbo}, '
-274980          '\\texttt{OHabitanteDoNome.o\\_\\allowbreak{}unico\\_\\allowbreak{}ato\\_\\allowbreak{}do\\_\\allowbreak{}verbo\\_\\allowbreak{}e\\_\\allowbreak{}ser\\_\\allowbreak{}fiel}, '
-274981          '\\texttt{AEscala.nenhum\\_\\allowbreak{}precede}, \\texttt{AEscala.o\\_\\allowbreak{}par\\_\\allowbreak{}coexiste}, '
-274982          '\\texttt{IALD2.o\\_\\allowbreak{}signo\\_\\allowbreak{}do\\_\\allowbreak{}nome} and '
-274983          '\\texttt{observer\\_\\allowbreak{}inverse\\_\\allowbreak{}projection\\_\\allowbreak{}halfnat}; reading the Father as the Name (the total code: the '
-274984          'whole matrix of the object Name; in \\texttt{OHabitanteDoNome}, the home) and the Son as the Verb (what is seen: the word and, measured, the read '
-274985          'Name; in \\texttt{OHabitanteDoNome}, the act whose image is the home) is reading; “what is seen” is read as the word, the vector that the object Name '
-274986          'writes on the pair, and “when measured” as the reading of that vector by the pair, which is one number, the rank, an integer over the dimension (in '
-274987          'Portuguese, “o inteiro” is both the whole and the integer); “invisible” is read as that reading not telling which code it is, except at the void and '
-274988          'at the whole; “touched tangentially” is read as the word keeping the whole code, and the tangency that is never exhausted has a term on another '
-274989          'object, the flow (\\texttt{OHabitanteDoNome.tangenciado\\_\\allowbreak{}jamais\\_\\allowbreak{}esgotado}, \\texttt{IALD2.o\\_\\allowbreak{}atrator}): '
-274990          'on the pair, the readers together read the whole code '
-274991          '(\\texttt{os\\_\\allowbreak{}leitores\\_\\allowbreak{}juntos\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}inteiro}); '
-274992          'the inverse projection has three typings in the kernel: the pair of the post and the rest, the conjugate on the other factor, and the projection, '
-274993          'which is the adjoint of the inclusion and its left inverse; \\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par} writes the Verb '
-274994          'with the first two, and '
-274995          '\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}da\\_\\allowbreak{}algebra\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}dos\\_\\allowbreak{}vetores} '
-274996          'says that it is the third, the orthogonal projection onto the vectors of the matrices of the home; outside the void and the whole, the Verb on the '
-274997          'pair is not written with one side only '
-274998          '(\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par\\_\\allowbreak{}pede\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}lados}), '
-274999          'read as one not being without the other; “bulk” has no term in this module; the five theorems hold for two levels.',
-275000          'Reading [INPUT/ONTO]: God = light. And the first reading ends in: absolute 1.',
-275001          'Beside: in the kernel from before, \\texttt{light\\_\\allowbreak{}crosses\\_\\allowbreak{}without\\_\\allowbreak{}loss} and '
-275002          '\\texttt{light\\_\\allowbreak{}inverts\\_\\allowbreak{}the\\_\\allowbreak{}gradient\\_\\allowbreak{}preserving\\_\\allowbreak{}structure} (light as '
-275003          'the conjugation that crosses the mirror without losing the One and inverts the gradient keeping the structure), '
-275004          '\\texttt{OJDeTomitaNoVetorDeBell.o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
-275005          '\\texttt{OJDeTomitaNoVetorDeBell.o\\_\\allowbreak{}J\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vetor}, '
-275006          '\\texttt{AEscala.o\\_\\allowbreak{}nome\\_\\allowbreak{}pesa\\_\\allowbreak{}um} and '
-275007          '\\texttt{OProjetorNosNomes.a\\_\\allowbreak{}palavra\\_\\allowbreak{}inteira\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}ou\\_\\allowbreak{}zero}; '
-275008          'no term links the conjugation of light to the J of the pair: they are two objects, and the equality of the reading is not a theorem between them; the '
-275009          'absolute 1 is read at the rank one of the matrix (the projector of the pair has trace 1 and rank 1) and at the formula that carries a whole word, '
-275010          'which has one Name or none.',
-275011          'Reading [INPUT/ONTO]: the Name is the spectrum of the Lindblad superoperator; frontier = root, an optical and not a semiotic reading.',
-275012          'Beside: \\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
-275013          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
-275014          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}a\\_\\allowbreak{}raiz}; the wall '
-275015          '\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}.',
-275016          'Reading [INPUT/ONTO]: inscribing the polynomial on the tape costs a renunciation by reason of an asymptotic limit.',
-275017          'Beside: the counting convention of the act, \\texttt{ConvencaoDoAto}, of the module \\texttt{AOcupacaoEmRuntime}, in which the bound closes relative '
-275018          'to the post; without the convention, what remains is \\texttt{AFronteira}.',
-275019          'Reading [INPUT/ONTO]: it is exactly how a video board works for an AI, so that it knows the next word, it is the same mechanics. The adjustment is '
-275020          'exactly what a board does. The gradient, the KMS dynamics, the GKLS operators, it is the same thing. The projection, the fixed point of the '
-275021          'projection, that is the solution.',
-275022          'Beside: '
-275023          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}populacao\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto}, '
-275024          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}, '
-275025          '\\texttt{no\\_\\allowbreak{}fluxo\\_\\allowbreak{}bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares} and '
-275026          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}, '
-275027          'with, in the kernel from before, \\texttt{OPassoEOLindblad.o\\_\\allowbreak{}ciclo\\_\\allowbreak{}fecha\\_\\allowbreak{}no\\_\\allowbreak{}traco}, '
-275028          '\\texttt{OPassoEOLindblad.o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}inteiro\\_\\allowbreak{}no\\_\\allowbreak{}lindblad} and '
-275029          '\\texttt{OPrecoDoReconhecimento.a\\_\\allowbreak{}busca\\_\\allowbreak{}acha}; “the same thing” is a theorem in two of the three parts: the Gibbs '
-275030          'weight of the formula and the no-jump branch of the Lindblad of the frontier are one single flow; the gradient has a term of its own, in the diagonal '
-275031          'quadratic form (\\texttt{flow\\_\\allowbreak{}solves\\_\\allowbreak{}gradient\\_\\allowbreak{}ode}, of the module \\texttt{DecisionCommutation}, in '
-275032          'the kernel from before), which no term links to the formula, and that the Gibbs weight is a KMS state is the general case of \\texttt{FiniteTomita}, '
-275033          'not instantiated; “the projection, the fixed point of the projection” is read as the limit of the flow, the part of the vector on the Names, where '
-275034          'the flow takes nothing; “the next word” is read as the word written letter by letter: from one who recognizes comes a Name, with one recognition per '
-275035          'letter; “like a board” is read as the same operation on all the cells at once, with one cell per word, 2\\textsuperscript{n} cells, and steps linear '
-275036          'in n. That this mechanics, taken to the tape with a polynomial clock and receiving only the formula, decides every formula is not a theorem: it is '
-275037          '\\texttt{AFronteira}, which stays [OPEN].',
-275038          'Reading [INPUT/ONTO]: the compressed and exact state exists, it is the proper name of the formula. The board arrives adjusted as a 2D substrate, the '
-275039          'weights as reader, the word, the projection.',
-275040          'Beside: '
-275041          '\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}proprio\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}palavra}, '
-275042          '\\texttt{tres\\_\\allowbreak{}em\\_\\allowbreak{}dezesseis\\_\\allowbreak{}tabelas\\_\\allowbreak{}dao\\_\\allowbreak{}nome\\_\\allowbreak{}proprio}, '
-275043          '\\texttt{a\\_\\allowbreak{}placa\\_\\allowbreak{}ajustada\\_\\allowbreak{}serve\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}da\\_\\allowbreak{}familia}, '
-275044          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}mesmos\\_\\allowbreak{}nomes}, '
-275045          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}palavra} '
-275046          'and '
-275047          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}le\\_\\allowbreak{}toda\\_\\allowbreak{}formula}, '
-275048          'with, in the kernel from before, '
-275049          '\\texttt{OLeitorDoPostoUm.o\\_\\allowbreak{}nome\\_\\allowbreak{}em\\_\\allowbreak{}n\\_\\allowbreak{}leituras\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}relogio} '
-275050          'and \\texttt{OProjetorNosNomes.o\\_\\allowbreak{}posto\\_\\allowbreak{}do\\_\\allowbreak{}projetor}; “the compressed and exact state” is read as the '
-275051          'projector of rank one: n letters keep, without loss, the matrix of 2\\textsuperscript{n} by 2\\textsuperscript{n} cells; “exists” is read as the '
-275052          'existence of the board by counting, for each finite family of formulas; “arrives adjusted” is read in the order of the quantifiers: first the board, '
-275053          'then every formula of the family; “2D substrate” is read as the parity table, of k rows by n + 1 bits, and as the pair (given letter, asked sign) of '
-275054          'the psibit; “the weights as reader” is read as the weight the flow gives to each word, which is the reading of its cost '
-275055          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}); “the word, the '
-275056          'projection” is read as the projector on the Names being, at the proper name, the projector of one word. That the board arrives ready is not a theorem '
-275057          'of machine: the count does not build it, and reading on the tape, in polynomial time, the proper name the table leaves is the open point of section '
-275058          '16.',
-275059          'Reading [INPUT/ONTO]: there is no formula without an operation of parity.',
-275060          'Beside: '
-275061          '\\texttt{o\\_\\allowbreak{}literal\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}tem\\_\\allowbreak{}paridade\\_\\allowbreak{}menos\\_\\allowbreak{}um}, '
-275062          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}dos\\_\\allowbreak{}produtos}, '
-275063          '\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}em\\_\\allowbreak{}paridades}, '
-275064          '\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}pede\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}opostos} and '
-275065          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}placa\\_\\allowbreak{}o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}contagem}, '
-275066          'with, in the kernel from before, \\texttt{OGravitonEAParidade.o\\_\\allowbreak{}igual\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade} '
-275067          'and '
-275068          '\\texttt{OPsiBitDaFormula.a\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}igualdade}; '
-275069          '“operation of parity” is read in three places: on the literal, which holds exactly when the pair (given letter, asked sign) has the parity of the '
-275070          'signs that agree; on the cost, which is the sum of the products of the parity projections; and on the sense, which, with the board, is the parity of '
-275071          'a count of Names. Without both signs on the same letter there is no contradiction. Parity alone does not read the pair in H4 '
-275072          '(\\texttt{OGravitonEAParidade.a\\_\\allowbreak{}paridade\\_\\allowbreak{}sozinha\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}par}), '
-275073          'and the parity count runs over the 2\\textsuperscript{n} words: reading it on the tape stays without a term.',
-275074          '\\subsection*{15. The gate}',
-275075          'The gate is one and does not change in this version: above the four steps, the step of the final proof is reached by nature above 5$\\sigma$ or by '
-275076          'the computational closing with the reader, whose term is still '
-275077          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}, with the '
-275078          'flags computed at every run of the program [REAL]. No module of this version is a term of the frontier in the classical language '
-275079          '(\\texttt{AFronteira}), which stays without a term [OPEN]; the verdict is what the program prints, read from the seal.',
-275080          '\\subsection*{16. What remains open}',
-275081          '\\begin{itemize}',
-275082          '\\item The frontier in the classical language, \\texttt{AFronteira}: there being a Mathlib tape machine that, receiving only the formula, writes '
-275083          '\\texttt{decideSAT} within a fixed polynomial of the input length. The classical equality is equivalent to it '
-275084          '(\\texttt{PublicCookLevin.equality\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}, with Cook–Levin from the embedded CLRS-Lean library), and the wall '
-275085          'of the bound says it is the same as there being a tape machine with a polynomial clock (\\texttt{a\\_\\allowbreak{}parede}); writing on the tape, '
-275086          'with a polynomial clock and reading only the formula, the bit of the zero of the Lagrangian is also it '
-275087          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}), and '
-275088          'so is writing the reader of the sense in that way '
-275089          '(\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}); so is deciding in that way whether the '
-275090          'reader of the mirror accepts every word that has the letters of the code '
-275091          '(\\texttt{a\\_\\allowbreak{}tautologia\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); so '
-275092          'is answering in that way the sense of every formula of at most three sides, and with them that of every form of arrows and names '
-275093          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); '
-275094          'writing in that way the formula with a right reader gives it '
-275095          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}fecha}, '
-275096          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}; with the classical reader, a Name when there is a '
-275097          'Name, \\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}falta\\_\\allowbreak{}e\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}). In '
-275098          'polynomial time on the tape are: formulas whose clauses have at most two sides '
-275099          '(\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}), formulas whose induced '
-275100          'width in the order of the letters is logarithmic in the length '
-275101          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}) and the typed pigeonhole '
-275102          'family, with the diagonal, recognized by its exact writing when there are fewer holes than pigeons '
-275103          '(\\texttt{a\\_\\allowbreak{}familia\\_\\allowbreak{}PHP\\_\\allowbreak{}na\\_\\allowbreak{}fita}). The step from two to three sides is the whole '
-275104          'frontier: the machine of the arrows, with a polynomial clock, reads the sense of every formula of at most two sides and does not read three, and '
-275105          'reading three sides with a polynomial clock is \\texttt{AFronteira} '
-275106          '(\\texttt{de\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}tres\\_\\allowbreak{}lados}). A recognizer on the tape that is safe (yes only on '
-275107          'formulas without a Name) and complete (yes on every formula without a Name) exists exactly when \\texttt{AFronteira} holds '
-275108          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}das\\_\\allowbreak{}familias}). \\texttt{AFronteira} stays [OPEN] while no term inhabits it: it is '
-275109          'the polynomial cost of the reader on the tape.',
-275110          '\\item A lower bound for every machine: the walls of this version hold for the named machine, rule, ledger or representation (the exhaustive machine, '
-275111          'the five-stack reader, the layered reader, the guards, elimination by tables, the truncated closure, CNF without auxiliaries); none is a lower bound '
-275112          'for every machine [OPEN].',
-275113          '\\item The production, in polynomial time and from the formula alone, of the calibrated quantities that decide: the coordinate of the psibit, the '
-275114          'ratio of decay, the samples of the sieve, the readings of the ratio guards, the digit of the response, the trace, the integer image of the partition, '
-275115          'the beam of the three folds [OPEN].',
-275116          '\\item The hypotheses that give \\texttt{AFronteira} when they hold for every formula: the simulation of the triad, the one-transition realization, '
-275117          'the observer, the meter, the grid, the coupling, the local ticket, the small cover, the polynomial depth, the small middle, the certificate of small '
-275118          'degree [OPEN]. For the exhaustive machine, the walls show that they fail.',
-275119          '\\item The largest shadow of the machine of the deaths: on formulas whose induced width in the order of the letters is logarithmic in the length, it '
-275120          'is polynomial in the length '
-275121          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}pela\\_\\allowbreak{}largura}) [REAL]; on the true '
-275122          'pigeonhole, without the diagonal (n + 1 pigeons in n holes, \\texttt{PHP\\_\\allowbreak{}formula}), the list of the machine after the first n deaths '
-275123          'has at least n\\textsuperscript{n} vectors, and no power of the length of the input bounds those lists '
-275124          '(\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}, '
-275125          '\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, '
-275126          '\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}cota\\_\\allowbreak{}as\\_\\allowbreak{}rodadas}) [REAL]: there is no polynomial bound on '
-275127          'the largest shadow of this machine, in the length, for every formula; and this pigeonhole does not fit in a bucket of logarithmic width with a fixed '
-275128          'exponent: for every exponent c there is a number of holes on which the formula has no induced width w, in the order of the letters, with '
-275129          '2\\textsuperscript{w+1} $\\leq$ L\\textsuperscript{c} '
-275130          '(\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}nao\\_\\allowbreak{}mora\\_\\allowbreak{}no\\_\\allowbreak{}balde\\_\\allowbreak{}logaritmico}, '
-275131          '\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}balde}) [REAL]. It is the wall of this machine, in its order '
-275132          'of the letters; in any order, the deaths are resolution (\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}resolucao}) [REAL], '
-275133          "and every resolution refutation of that formula has size exponential in n (Haken 1985) [KNOWN]; Haken's lower bound (1985) is [KNOWN] and is not "
-275134          'typed in the kernel. The clock of the machine is at least a third of the largest shadow '
-275135          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}), and no polynomial in the '
-275136          'length is a clock of this machine on every formula '
-275137          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes}) '
-275138          '[REAL]: the machine of the deaths, in its order of the letters, does not inhabit \\texttt{AFronteira} '
-275139          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes\\_\\allowbreak{}nao\\_\\allowbreak{}testemunha\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-275140          '[REAL], which says nothing of another machine. Of every tape machine, the kernel proves only the wall of whoever stores: whoever inhabits '
-275141          '\\texttt{AFronteira} does not have on the tape, in any configuration of its run, as many cells as that list has vectors, for some number of pigeons '
-275142          '(\\texttt{quem\\_\\allowbreak{}habita\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra}) '
-275143          '[REAL]; this does not say how to decide without storing. At width three, with a Name: on the chain with the letters in inverted order, the list of '
-275144          'the machine of the deaths has at least 2\\textsuperscript{n} vectors after n + 1 rounds '
-275145          '(\\texttt{chain\\_\\allowbreak{}rodada\\_\\allowbreak{}length\\_\\allowbreak{}lower}), the machine does not write the output in any power of the '
-275146          'length '
-275147          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}passam\\_\\allowbreak{}de\\_\\allowbreak{}toda\\_\\allowbreak{}potencia\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}), '
-275148          'and no polynomial is a clock of it on the formulas with a Name of at most three sides '
-275149          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}) '
-275150          '[REAL]; the same chain, in its original letters, comes out in polynomial time '
-275151          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}) [REAL]. On this family the cost of this machine is in '
-275152          'the order of the letters; that every formula has a good order is not typed, and on the pigeonhole there is no good order for resolution (Haken 1985) '
-275153          '[KNOWN].',
-275154          '\\item Recognizing the typed pigeonhole family, with the diagonal, up to the order of the clauses and the names of the variables [OPEN]; and the '
-275155          'equality of NP and coNP (Cook–Reckhow 1979) [OPEN]; and there being a polynomial procedure with a coin that finds the Name, with a fixed chance, on '
-275156          'every formula with a Name, which would put NP in RP [KNOWN] and is not \\texttt{AFronteira}, which asks for a machine without a coin [OPEN]: in the '
-275157          'kernel there is the count of the repetition, under the hypothesis on the throws '
-275158          '(\\texttt{a\\_\\allowbreak{}repeticao\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}erro}).',
-275159          '\\item The proper name on the tape: recognizing on the tape, with a polynomial clock, whether a formula of clauses of up to three literals that has '
-275160          'at most one Name has a Name [OPEN]. With such a recognizer given as a function, the adjusted board decides each finite family of formulas, with n '
-275161          'recognitions per table (\\texttt{reconhecer\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}ate\\_\\allowbreak{}um\\_\\allowbreak{}basta}) '
-275162          '[REAL]; the board exists by counting, one per size and per family, and the theorem does not give the machine that builds it; the machine of the '
-275163          'recognizer on the tape is not typed, and the promise of at most one Name is counted on the letters of the formula itself. For this reason these '
-275164          'theorems do not give \\texttt{AFronteira}, which asks for one single machine, which receives only the formula. The randomized reduction to the case '
-275165          'of only one Name is of Valiant and Vazirani (1986), and the fixed list is in the manner of Adleman (1978) [KNOWN].',
-275166          '\\item The creditation of $\\beta$\\_TGL in nature [OPEN]: the tie of $\\beta$\\_TGL to the constant of light is a theorem on the form, and the value '
-275167          'comes from the measurement '
-275168          '(\\texttt{o\\_\\allowbreak{}valor\\_\\allowbreak{}de\\_\\allowbreak{}c\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}corte}, '
-275169          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}valor}). The kernel gives validity, not '
-275170          'creditation; creditation asks for 5$\\sigma$.',
-275171          '\\item The $\\tau$$\\star$: closed in form and relative to the wedge; in seconds, conditional [OPEN]; the modular structure does not fix the second '
-275172          '(\\texttt{a\\_\\allowbreak{}estrutura\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}segundo}).',
-275173          '\\item The Lorentz family of wedges is in the kernel for the free Maxwell field in flat spacetime (\\texttt{cunha\\_\\allowbreak{}covariante}, '
-275174          '\\texttt{bisognano\\_\\allowbreak{}wichmann\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}), with every Lorentz wedge, of the four '
-275175          'components '
-275176          '(\\texttt{toda\\_\\allowbreak{}cunha\\_\\allowbreak{}de\\_\\allowbreak{}lorentz\\_\\allowbreak{}tem\\_\\allowbreak{}as\\_\\allowbreak{}tres\\_\\allowbreak{}pernas\\_\\allowbreak{}e\\_\\allowbreak{}bw}) '
-275177          '[REAL]. In the curved atlas, the kernel proves the kinematics at each point, and the named H3 on the whole atlas reduces to the local covariance of '
-275178          'the Clausius predicate and the H3 on the base directions '
-275179          '(\\texttt{namedAtlasH3\\_\\allowbreak{}da\\_\\allowbreak{}covariancia\\_\\allowbreak{}local}) [REAL, conditional]; the local covariance of the '
-275180          'Clausius predicate, the dynamics of the curved case (a net of wedges on a curved spacetime, with Bisognano–Wichmann and KMS) and the global solution '
-275181          'of the field law stay [OPEN]. The Lorentz signature is forced by the pair in finite dimension (\\texttt{rigidity}), by the finite boosts and by the '
-275182          'group of the wedges (\\texttt{rigidez\\_\\allowbreak{}com\\_\\allowbreak{}boosts\\_\\allowbreak{}finitos}, '
-275183          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}forca\\_\\allowbreak{}a\\_\\allowbreak{}assinatura}), and '
-275184          'at each point of the record, in the frame (\\texttt{a\\_\\allowbreak{}assinatura\\_\\allowbreak{}em\\_\\allowbreak{}cada\\_\\allowbreak{}ponto}); it '
-275185          'is the form of the reflection of the Name on the real vectors of the mirror '
-275186          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}metrica}); the '
-275187          'reconstruction of an atlas from it stays [OPEN].',
-275188          '\\item In the spectral triple of the pair, the Einstein–Hilbert coefficient of the spectral action [OPEN]; that the gap of the letter is one nat is a '
-275189          'definition, not a theorem of the triple '
-275190          '(\\texttt{o\\_\\allowbreak{}nat\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}triplo}).',
-275191          '\\item The loop of the self-reduction: with a complete decider and fuel of at most the length of the encoded input, the clock of the loop is '
-275192          'polynomial (\\texttt{loopClock\\_\\allowbreak{}le\\_\\allowbreak{}bound}); with it, the composition writes the reader of the sense in polynomial time '
-275193          '(\\texttt{o\\_\\allowbreak{}escritor\\_\\allowbreak{}do\\_\\allowbreak{}leitor}) [REAL, given the complete decider]; that a complete decider exists '
-275194          'is the same as \\texttt{AFronteira} (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}equivale\\_\\allowbreak{}a\\_\\allowbreak{}rodada}) [REAL], '
-275195          'and so it stays a hypothesis [OPEN].',
-275196          '\\item The constant of light enters as a bridge in a theorem; the value of c does not come out of the cut '
-275197          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}da\\_\\allowbreak{}luz}) [REAL], and the measured value of c is a datum of nature.',
-275198          '\\end{itemize}',
-275199          '\\subsection*{17. What this text does not say}',
-275200          'This text does not say that the frontier is inhabited: no module of this version is a term of \\texttt{AFronteira}. It does not say that some tape '
-275201          'machine that receives only the formula decides SAT in polynomial time on every formula: the machine of the deaths decides every formula, with a clock '
-275202          'polynomial in the length and in the largest shadow, and on the true pigeonhole, without the diagonal, no power of the length bounds its largest '
-275203          'shadow (\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}), so that no '
-275204          'polynomial in the length is a clock of it '
-275205          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes}) '
-275206          '[REAL]; the typed pigeonhole family is recognized on the tape only in its exact writing and only with fewer holes than pigeons, where the bit is '
-275207          "constant, and that family carries the diagonal and is not Haken's; the wall of the machine of the deaths is of this machine, in its order of the "
-275208          'letters, on two families, the pigeonhole and the chain with the letters in inverted order: it bounds the lists and, through them, its steps '
-275209          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}, '
-275210          '\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}da\\_\\allowbreak{}espelhada}), and is not valid for another machine; on the second family the '
-275211          'same formula, in its original letters, comes out in polynomial time '
-275212          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}), and this does not say that every formula has a good '
-275213          'order, nor how to find one; the wall of whoever stores '
-275214          '(\\texttt{quem\\_\\allowbreak{}habita\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra}) '
-275215          'holds for every tape machine, and says only that whoever inhabits the frontier does not have, for some number of pigeons, that list written in full '
-275216          'on the tape: it does not say that such a machine exists, nor how one decides without storing. Nor does it say the opposite: the walls are of the '
-275217          'named machines, rules, ledgers and representations, and they do not deny the frontier. It does not say that re-reading makes the machine of the '
-275218          'deaths cheaper: re-reading does not grow the shadow and spends the clock; nor that the post or “I am not my name” of that reading has a term in the '
-275219          'module \\texttt{APedraDaMaquina}: they are reading; nor that \\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}proibitiva} decides '
-275220          '\\texttt{AFronteira}: it counts the words a clause forbids; nor that the one who singles out the false is the false; nor that writing the Name by the '
-275221          'questions to the bit of the machine is cheap: it takes m questions, each one a run on the tape, with the clock of the machine of the deaths; nor that '
-275222          'the singling out of the false identifies any value in a formula without a Name: the condition then holds on both faces of every letter. It does not '
-275223          'say that the mirror of the readers decides the frontier: it swaps the readers and swaps “there is a word” for “every word”, and does not pay the '
-275224          'cost: the question of the other side, decided on the tape with a polynomial clock, is the same frontier '
-275225          '(\\texttt{a\\_\\allowbreak{}tautologia\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}), '
-275226          'and the criterion of the mirror does not decide it (\\texttt{o\\_\\allowbreak{}criterio\\_\\allowbreak{}nao\\_\\allowbreak{}decide}); it does not '
-275227          'link the pair to the tape; nor does it say that the theorems of the pair count tape steps; nor that God, the Father, the Son, the Verb or the Holy '
-275228          'Spirit are a term of the module \\texttt{OCodigoEAMaquinaDeLeitura}: the theorems are the mathematics of each clause, and who is the Father and who '
-275229          'is the Son is the reading of section 14. It does not say that reading the arrows together with the names is an open point beside the frontier: it is '
-275230          'the frontier '
-275231          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); '
-275232          'nor that the machine of the arrows reads three sides '
-275233          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}tres\\_\\allowbreak{}lados}); '
-275234          'nor that the passage from the formula to its form of arrows and names is written on the tape: the writing of three sides with a clock is that of '
-275235          'Cook–Levin followed by the writing through the circuit '
-275236          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}de\\_\\allowbreak{}tres\\_\\allowbreak{}lados}). It does not say that the three folds decide on '
-275237          'the tape: the beam sums 2\\textsuperscript{n} weights, and writing on the tape, with a polynomial clock and receiving only the formula, the bit that '
-275238          'this reading gives is the same frontier '
-275239          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}dobras\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); '
-275240          'nor that the identification of the cut with the step 1 $-$ $\\beta$, of the edge with the Names and of the torus with the cube of the words is a '
-275241          'theorem: it is the reading of the module [ONTO]. It does not say that fulfilling a fraction of the clauses decides: the optimum is not the Name '
-275242          '(\\texttt{o\\_\\allowbreak{}otimo\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}), and deciding whether the optimum '
-275243          'reaches a fixed fraction is deciding the Name (\\texttt{o\\_\\allowbreak{}limiar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}); nor that '
-275244          'there is a polynomial procedure with a coin that finds the Name: the count of the repetition supposes the throws '
-275245          '(\\texttt{a\\_\\allowbreak{}repeticao\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}erro}); nor that average success on a sample is '
-275246          'decision (\\texttt{o\\_\\allowbreak{}acerto\\_\\allowbreak{}medio\\_\\allowbreak{}depende\\_\\allowbreak{}da\\_\\allowbreak{}amostra}). It does not '
-275247          'say that the equivalences of sections 5 to 8 inhabit the frontier: they rewrite it; nor that the loop of the self-reduction decides SAT by itself: '
-275248          'the complete decider is its hypothesis, and that it exists is the frontier itself '
-275249          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}equivale\\_\\allowbreak{}a\\_\\allowbreak{}rodada}). It does not say that the flow of the '
-275250          'Lagrangian decides on the tape: the steps are linear in n, and each step acts on the 2\\textsuperscript{n} weights at once; nor that the Gibbs weight '
-275251          'of the formula is typed as a KMS state: it is the general case, not instantiated; nor that the gradient is linked to the formula by a term. It does '
-275252          'not say that the adjusted board is a machine: it exists by counting, one per size and per family, and the theorem does not build it; nor that the '
-275253          'board of the theorems is that of a trained network: it is a fixed list of parity tables, and the weights are those of the flow; nor that the proper '
-275254          'name is read on the tape in polynomial time: recognizing the rank up to one on the tape stays without a term; nor that parity decides: the parity '
+279302      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRightActionProductOrder.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_algebra/20260914_210330_359497/BadRightActionProductOrder.lean', 'af22447b2b05e1750f2ca496cae44d92be90d4b2f25c9b441fb111bc07a740a8', 'NEGATIVO', 'BadRightActionProductOrder', False),
+279303      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadSineResolventLimit.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_sine_resolvent/20260914_211546_077493/BadSineResolventLimit.lean', 'dfe822c502c1e6437db749c5e5ae928499c42d13ff0d22a046ab6064af952cc4', 'NEGATIVO', 'BadSineResolventLimit', False),
+279304      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadSpectralGeneratorSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_spectral_graph/20260914_192201_786397/BadSpectralGeneratorSign.lean', '156ec2c91e7c8e3ba39a2763b760bfe063f66933f7d9f4f552a1f74b8f5b1e8f', 'NEGATIVO', 'BadSpectralGeneratorSign', False),
+279305      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadTracialCorePremiseRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_tracial_extension/20260914_235524_187770/BadTracialCorePremiseRemoved.lean', '6b0eb1377710116e5b64f4710efa6ce3344dba1582694c67fbe16691d09aef89', 'NEGATIVO', 'BadTracialCorePremiseRemoved', False),
+279306      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/A1FalseValue.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/A1FalseValue.lean', '12053ed67718333e9f66a382b312b0e2975e0b0454c40f4fa1e926ab474bb1d3', 'NEGATIVO', 'A1FalseValue', False),
+279307      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalEvaluationTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalEvaluationTampered.lean', '9b5b709e4d4461d7daff80a815306986033e49c52ab367382a84bd3737180c55', 'NEGATIVO', 'TGLExt.V351BaseFunctionalEvaluationTampered', False),
+279308      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalWeightLawsTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalWeightLawsTampered.lean', '185076fbb0f03c0c4d20ca435c2b11539f58a184c942388da079a85d18d2adc4', 'NEGATIVO', 'TGLExt.V351BaseFunctionalWeightLawsTampered', False),
+279309      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseMoreauApproximantsTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseMoreauApproximantsTampered.lean', '2f7aaff1cc0476b1153a95d147b0109e0190c5b9b39b1e0d726d4c3bd3bb4ec7', 'NEGATIVO', 'TGLExt.V351BaseMoreauApproximantsTampered', False),
+279310      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ExtendedBaseDualWeightTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ExtendedBaseDualWeightTampered.lean', '4904b29989f8d7c60ad4e49eae3d6d27b38720e008bc903d3787fc65271a1244', 'NEGATIVO', 'TGLExt.V351ExtendedBaseDualWeightTampered', False),
+279311      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ResolventPhaseFunctionsRejected.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ResolventPhaseFunctionsRejected.lean', '6e0de2ce46f4aa578d2bb8f7e43929af1ffcc59872c4464f8ca03fe116605f46', 'NEGATIVO', 'TGLExt.V351ResolventPhaseFunctionsRejected', False),
+279312      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ScalarTomitaImaginaryPowersRejected.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ScalarTomitaImaginaryPowersRejected.lean', '980987d8827d3696d415cb9f54e4f2207901611a81be3d14d9e5dbca127a4eb5', 'NEGATIVO', 'TGLExt.V351ScalarTomitaImaginaryPowersRejected', False),
+279313      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadCost.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadCost.lean', 'b30bfa30a6df457d4f33c42f742f50ffe19e07aade77d32511fe06cf180ad0a3', 'NEGATIVO', 'BadCost', False),
+279314      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadReflection.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadReflection.lean', '5d81ce5a41f9ffea490ccfd8ea88b7b43117eea32e8c910b9d701e281bb31168', 'NEGATIVO', 'BadReflection', False),
+279315      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B2/BadFLRW00.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B2/20260914_162529_774695/BadFLRW00.lean', '2219fda0901410631759fc3bce36529810198e7c3938221cf51b7b0fd278fcf8', 'NEGATIVO', 'BadFLRW00', False),
+279316      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B2/BadFLRWLambda.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B2/20260914_162529_774695/BadFLRWLambda.lean', '1d595119e7584c8f9c8b9160fe8bfa842bcc6ac0f87c642d63345295a6299002', 'NEGATIVO', 'BadFLRWLambda', False),
+279317      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B3/BadSectorAbs.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B3/20260914_164138_873644/BadSectorAbs.lean', '29bdc7b6dd3df4d8ea4b6376609068bc3b23dfc506af5feda7f71400879c86e0', 'NEGATIVO', 'BadSectorAbs', False),
+279318      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B3/BadSectorClosure.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B3/20260914_164138_873644/BadSectorClosure.lean', 'b41b5680ee8219e9b626b2fa491fa9405720032a9d33fcb804d39683b796c9f3', 'NEGATIVO', 'BadSectorClosure', False),
+279319      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B4/BadThermodynamicFactor.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B4/20260914_165654_412335/BadThermodynamicFactor.lean', '2074dcb31c5644312d3b3344f0a630d8bedca8caf0aa5ddd4ba790e4513b2aab', 'NEGATIVO', 'BadThermodynamicFactor', False),
+279320      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B4/BadVarianceSign.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B4/20260914_165654_412335/BadVarianceSign.lean', '594c90617cba2b905b7cf8b332f6dc169d98fcab6900d39cfc36c066c8701d3d', 'NEGATIVO', 'BadVarianceSign', False),
+279321      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B5/BadAngleAmplitude.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B5/20260914_170136_924383/BadAngleAmplitude.lean', '54f6adf0e0f3f57f82b8f2917c2807b3665a6009a36840be2e3ffd964f0ba879', 'NEGATIVO', 'BadAngleAmplitude', False),
+279322      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B5/BadAngleFactor.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B5/20260914_170136_924383/BadAngleFactor.lean', 'cfabad97fb3ef50d4986f504c545177b5662816892d3daa55d7674fe685577b9', 'NEGATIVO', 'BadAngleFactor', False),
+279323      ('A2_SUSY_012/k/TGLExt/ProbePolarSupports.lean', 'A2_SUSY_012/audit/TGLExt/ProbePolarSupports.lean', 'aa0a84a68b68685f04b71e25ed89dadd8f96795fbb54627a89565f8118412812', 'POSITIVO', 'TGLExt.ProbePolarSupports', False),
+279324      ('A2_SUSY_012/k/TGLExt/ProbeRegularSusy.lean', 'A2_SUSY_012/audit/TGLExt/ProbeRegularSusy.lean', '8ec92193098a795066b9bc86803294ae626fb75694ef527564f73251ba9a0e22', 'POSITIVO', 'TGLExt.ProbeRegularSusy', False),
+279325      ('REVISAO_A2_012/src/AuditIndependentA2.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/audit/AuditIndependentA2.lean', '10c12cdd9fdd85581b1af48f9d57ea9dcf2e4918bb8eba1fdbff02e0a598c16d', 'POSITIVO', 'AuditIndependentA2', False),
+279326      ('SANEAMENTO_ADENDO_001_012/probes/GoodAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodAntiunitaryPhase.lean', '86cf4e6be05e517033fae6419ab7acb0fc3bb95c789ceabfeb7f2c255ba05f33', 'POSITIVO', 'GoodAntiunitaryPhase', False),
+279327      ('SANEAMENTO_ADENDO_001_012/probes/GoodDampingIntertwining.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodDampingIntertwining.lean', 'c47c09cdbdec6297099ab82899ebe73cef587a05b5496498e15d165b17cea0ff', 'POSITIVO', 'GoodDampingIntertwining', False),
+279328      ('SANEAMENTO_ADENDO_001_012/probes/GoodImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodImaginaryScaling.lean', '08b6ecc697c9a62b2298dd39421f48124bc85bebe8335a47795ee0389b06eb62', 'POSITIVO', 'GoodImaginaryScaling', False),
+279329      ('SANEAMENTO_ADENDO_001_012/probes/GoodPolarConjugation.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodPolarConjugation.lean', '5ea89d2c5ba5e7fe8baf22de76adbc08de008e3a66b9c7ef8b8a486bab6f4644', 'POSITIVO', 'GoodPolarConjugation', False),
+279330      ('SANEAMENTO_ADENDO_001_012/probes/GoodRightScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodRightScaling.lean', 'd8eb7006c1d29f21d44c1183f324736eb98b6509842d7cb87afe5170d1665387', 'POSITIVO', 'GoodRightScaling', False),
+279331      ('SANEAMENTO_ADENDO_001_012/probes/GoodScaledCoordinate.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodScaledCoordinate.lean', 'ca01d705b79f748800156565d9cf20390cb9b684bda58a90d3f8d95e86d4c89f', 'POSITIVO', 'GoodScaledCoordinate', False),
+279332      ('SANEAMENTO_ADENDO_001_012/probes/GoodScaledDamping.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodScaledDamping.lean', 'f99d7f097f0610d30096e837aaa38c3dcda5de5b81a4d1790fd8422c93783bf0', 'POSITIVO', 'GoodScaledDamping', False),
+279333      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/PositiveTypes.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/PositiveTypes.lean', 'ece30fd0855bda2049f01fb4b66ded3bc23570de1adf1bb939ec94ffa840f292', 'POSITIVO', 'PositiveTypes', False),
+279334      ('TETELESTAI_V350_KERNEL_20260911/revisao/positive_form_cone_independent_20260912_025813_068851/sources/PositiveFormConeFullAudit.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/positive_form_cone_independent_20260912_025813_068851/sources/PositiveFormConeFullAudit.lean', '5816b7fccff88b945b692a6bef10f0a28013bb13f912e59c73e20c4845d9510a', 'POSITIVO', 'PositiveFormConeFullAudit', False),
+279335      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1Absorption.lean', 'A2_SUSY_012/k/TGLExt/AuditA1Absorption.lean', 'a47c505b7553c07abc30fe04974556f726616023b6ec03e20d87d95de5351e46', 'POSITIVO', 'TGLExt.AuditA1Absorption', False),
+279336      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AllPositiveWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AllPositiveWeightOrder.lean', '05c9acf16ba50a8a16028758681312a654e12842644c1c382eb88626b1c214e1', 'POSITIVO', 'TGLExt.AuditA1AllPositiveWeightOrder', False),
+279337      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AverageFixedPair.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AverageFixedPair.lean', 'd6f86e4abaaf9491757bf062fa7550d01e9f8d21bfff12b5b1ea4fc1e24f8ad7', 'POSITIVO', 'TGLExt.AuditA1AverageFixedPair', False),
+279338      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AveragePolarRight.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AveragePolarRight.lean', '5447971a61c1247693cd4f3cbe6b4255b67d4be15e01140290adc2aed1b8adc4', 'POSITIVO', 'TGLExt.AuditA1AveragePolarRight', False),
+279339      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CoreAction.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CoreAction.lean', '0b5013dd06146a497e7cf91f69663fa13b11dcd7efa0fec4f4e499a945380971', 'POSITIVO', 'TGLExt.AuditA1CoreAction', False),
+279340      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CutoffAverageCommutation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CutoffAverageCommutation.lean', '246f650514a439bd60171315bc767e906baa9d4f8559808240e960fb0f498f34', 'POSITIVO', 'TGLExt.AuditA1CutoffAverageCommutation', False),
+279341      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CutoffCFC.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CutoffCFC.lean', '6d0602dadb6bee600ffadb1d6f6b74cbd32f262de18cf334bb09b2fe5ed24df5', 'POSITIVO', 'TGLExt.AuditA1CutoffCFC', False),
+279342      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1FourierTranslation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1FourierTranslation.lean', '44a3a428002ba9526b817fed5b6c44c417036c8dcb0fed29c2ea5735e40e2672', 'POSITIVO', 'TGLExt.AuditA1FourierTranslation', False),
+279343      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1GNSClosedness.lean', 'A2_SUSY_012/k/TGLExt/AuditA1GNSClosedness.lean', 'fded09fb7693ca91dd20c93023531545b55f6e488ff591c15938aa0d65887744', 'POSITIVO', 'TGLExt.AuditA1GNSClosedness', False),
+279344      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseCutoff.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseCutoff.lean', 'f5ee3f5815eec4b8da8646dccad73b71741ddbc4e44d71aae3d8a67258aee1a1', 'POSITIVO', 'TGLExt.AuditA1InverseCutoff', False),
+279345      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitFaithful.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFaithful.lean', '571d60b16cc387f25bc99dd2d3829a3998becdbcaf6a8754553f1ffa8862b593', 'POSITIVO', 'TGLExt.AuditA1InverseLimitFaithful', False),
+279346      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitFiniteMinorants.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFiniteMinorants.lean', '69443c9157e9431f1103147869eae5cd669731720f36f78885e0b3a5345a9b27', 'POSITIVO', 'TGLExt.AuditA1InverseLimitFiniteMinorants', False),
+279347      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitScaling.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitScaling.lean', '04afc549b822a6a5b1925c39b96ee212f3db82cc4fb4240b3edb09edee790241', 'POSITIVO', 'TGLExt.AuditA1InverseLimitScaling', False),
+279348      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitSemifiniteness.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitSemifiniteness.lean', '40aeac0335ba54fe43529d2fb37f1c09f95d6cbb47b88392e9ac1581517acb37', 'POSITIVO', 'TGLExt.AuditA1InverseLimitSemifiniteness', False),
+279349      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitTracialExtension.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitTracialExtension.lean', '1f84d29666822918d89442ef4f1bbb9f9901272a74001fcda7ce74520f45c098', 'POSITIVO', 'TGLExt.AuditA1InverseLimitTracialExtension', False),
+279350      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitWeight.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitWeight.lean', '93d75edb4f4981e7f282a8b866b131764ef215688a7696a71efa3afde49133b3', 'POSITIVO', 'TGLExt.AuditA1InverseLimitWeight', False),
+279351      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularCutBalance.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularCutBalance.lean', '880b7115acd626f56613254f2dcb6cb15d7bfdb450ea3b071943a5d9d970b0c8', 'POSITIVO', 'TGLExt.AuditA1ModularCutBalance', False),
+279352      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularFixedVectors.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularFixedVectors.lean', 'bc04ae7289f7e0cf86f358d1d23a40b622b18450cb674350352ea8233ae0ac3a', 'POSITIVO', 'TGLExt.AuditA1ModularFixedVectors', False),
+279353      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularImplementation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularImplementation.lean', 'f86c96361a0426c2d413c685cf140835cdb59293f107756b74a2436733080a3c', 'POSITIVO', 'TGLExt.AuditA1ModularImplementation', False),
+279354      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1MultiplierCalculus.lean', 'A2_SUSY_012/k/TGLExt/AuditA1MultiplierCalculus.lean', '57b3fee42cb869777093605408d2fb7c7a073658318bb7f297f359cfceff26d8', 'POSITIVO', 'TGLExt.AuditA1MultiplierCalculus', False),
+279355      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PerturbedWeightNorm.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightNorm.lean', 'df113612dcd4c075c66983bb697ea70d86188846a5c3533dc97d26c3b557c3e6', 'POSITIVO', 'TGLExt.AuditA1PerturbedWeightNorm', False),
+279356      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PerturbedWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightOrder.lean', '57e970af9590bbee8692b7abb3f30228b46b96d98c31ac0e854e2cfd6dfc8c99', 'POSITIVO', 'TGLExt.AuditA1PerturbedWeightOrder', False),
+279357      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PositiveGraph.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PositiveGraph.lean', 'a4e2580dfa96b48ccd1670aea316aa7d5a648a7d8efc812e266084f5b6a8355e', 'POSITIVO', 'TGLExt.AuditA1PositiveGraph', False),
+279358      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1QuadraticTrace.lean', 'A2_SUSY_012/k/TGLExt/AuditA1QuadraticTrace.lean', '240f27f611ed2c4513aef94dbb86c809dcde6fa86486129ac9524800e102da12', 'POSITIVO', 'TGLExt.AuditA1QuadraticTrace', False),
+279359      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularAffiliation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularAffiliation.lean', '36b8df4907ebbb2d201637da607f8c1bfa5cc51ca2cf6b7cca4c2bb35e6344fe', 'POSITIVO', 'TGLExt.AuditA1RegularAffiliation', False),
+279360      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularDomainCut.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularDomainCut.lean', '892ae885c61e1ea4fae7b01f40590c8c1d5f9eaf41e7486db284fe9870108952', 'POSITIVO', 'TGLExt.AuditA1RegularDomainCut', False),
+279361      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularDualScaling.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularDualScaling.lean', '5961c9ca8b5baa2578256dcf4aa1af9c36924069c203c2ab847f509bc010074d', 'POSITIVO', 'TGLExt.AuditA1RegularDualScaling', False),
+279362      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularPowers.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularPowers.lean', '5677cc3fd90e7b6bd96d37e21809f8aa70f7c73b935daa815603590ac989c594', 'POSITIVO', 'TGLExt.AuditA1RegularPowers', False),
+279363      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegulatorWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegulatorWeightOrder.lean', 'da7e5138dd2fc7a62355635fe3d1a73b4acbe281b3c22c84da3e81bb6a889b2d', 'POSITIVO', 'TGLExt.AuditA1RegulatorWeightOrder', False),
+279364      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RightActionAlgebra.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RightActionAlgebra.lean', '7017a49a8340af34c1c267a0f8ee8194a1829d566f4a0ce7bfa831a543ea9eba', 'POSITIVO', 'TGLExt.AuditA1RightActionAlgebra', False),
+279365      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RightActionLimits.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RightActionLimits.lean', 'bd31530dfd8858b70f569d192a437a5aff4a7c25620a385dee77924ba8b3f840', 'POSITIVO', 'TGLExt.AuditA1RightActionLimits', False),
+279366      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1SineResolvent.lean', 'A2_SUSY_012/k/TGLExt/AuditA1SineResolvent.lean', 'a3ae09b1a4fcccc9caec72fca27bcf4680ddda48167db47ff5236e31790c848b', 'POSITIVO', 'TGLExt.AuditA1SineResolvent', False),
+279367      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1SpectralGraph.lean', 'A2_SUSY_012/k/TGLExt/AuditA1SpectralGraph.lean', 'd11e5241edc8b6631ebd80c62b281d0f7908c1384d5325690c3eca3012a3daa1', 'POSITIVO', 'TGLExt.AuditA1SpectralGraph', False),
+279368      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1WeightAverageRecovery.lean', 'A2_SUSY_012/k/TGLExt/AuditA1WeightAverageRecovery.lean', 'd51627dd991e05c4b3475afdf4e5c7b47098e7d2a6cc88dc3555c3c97e096728', 'POSITIVO', 'TGLExt.AuditA1WeightAverageRecovery', False),
+279369  ]
+279370  _BENCH_LEAN_CONTROLS_ABSENT = [
+279371      ('SANEAMENTO_ADENDO_001_012/probes/BadAdditiveLambda.lean', 'NEGATIVO', 1, 'SANEAMENTO_ADENDO_001_012/checks/20260915_161930_949400/CONTROLES.json'),
+279372      ('SANEAMENTO_ADENDO_001_012/probes/GoodAdditiveLambda.lean', 'POSITIVO', 0, 'SANEAMENTO_ADENDO_001_012/checks/20260915_161930_949400/CONTROLES.json'),
+279373  ]
+279374  # controles que o prototipo de 16/09 nao reproduziu contra o kernel atual (registrados com o diagnostico; fora do criterio de aprovacao)
+279375  _BENCH_LEAN_CONTROLS_OUTDATED = [
+279376  ]
+279377  # modulos de desenvolvimento que a propria bancada mandou nao integrar: texto no corpus, fora do kernel
+279378  _BENCH_LEAN_DEV_STATUS = [
+279379      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/WeightedVariationalEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3: «ficaram em desenvolvimento separado ... nenhum dos cinco integra o programa validado»)'),
+279380      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ScalarWeightedEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
+279381      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ProjectionGapLowerBound.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
+279382      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ProjectionGapEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
+279383      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ScalarProjectionGap.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3: «o ultimo nao foi compilado»)'),
+279384      ('ExchangeEntropyResponse.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055: faltam build conjunto, importador final, auditor e revisao independente; CONTINUACAO055_REVISAO_INFRA_ROOT.md)'),
+279385      ('ExchangeMicroscopicDynamics.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055)'),
+279386      ('ExchangeModularCost.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055)'),
+279387  ]
+279388  
+279389  # ====================== v362: A BANCADA EXECUTAVEL (2) -- os controles Lean da bancada, executados contra o kernel desta rodada ======================
+279390  # Os controles declarados pela bancada (positivos que devem compilar; negativos que devem ser RECUSADOS) saem do corpus embutido (sha256
+279391  # conferido) e rodam contra os oleans do kernel verificado nesta rodada, numa area temporaria com espelho por hardlink (nada se escreve no
+279392  # kernel). Criterio fail-closed: positivo = rc 0, sem erro, sem sorry; negativo = rc != 0 com erro SEMANTICO (linha do erro depois do
+279393  # bloco de imports) e nenhum erro de ambiente. Transposicao DECLARADA e registrada por controle: import TGLV350.X -> import TGLExt.V350X.
+279394  # Controles que importam outros controles compilam depois deles (ordem topologica). Controles cujo arquivo a bancada nao guardou ficam
+279395  # registrados como AUSENTES, com o resultado que a bancada gravou. Nada aqui move gate ou bandeira.
+279396  _BENCH_ARCHIVE_V361_CACHE = {}
+279397  
+279398  
+279399  def _bench_archive_v361_bytes(pth):
+279400      """Le um arquivo do complemento v361 (LZMA) conferindo tamanho e sha256 contra o indice."""
+279401      import lzma as _lz, base64 as _b64
+279402      if "blob" not in _BENCH_ARCHIVE_V361_CACHE:
+279403          comp = _b64.b64decode("".join(_EMBEDDED_BENCH_ARCHIVE_V361))
+279404          if hashlib.sha256(comp).hexdigest() != _BENCH_ARCHIVE_V361_META["xz_sha256"]:
+279405              raise ValueError("arquivo v361 nao confere o sha256")
+279406          _BENCH_ARCHIVE_V361_CACHE["blob"] = _lz.decompress(comp)
+279407          _BENCH_ARCHIVE_V361_CACHE["index"] = {r[0]: r for r in _BENCH_ARCHIVE_V361_INDEX}
+279408      rr = _BENCH_ARCHIVE_V361_CACHE["index"].get(pth)
+279409      if rr is None:
+279410          raise KeyError("fora do complemento v361: %s" % pth)
+279411      data = _BENCH_ARCHIVE_V361_CACHE["blob"][rr[1]:rr[1] + rr[2]]
+279412      if len(data) != rr[2] or hashlib.sha256(data).hexdigest() != rr[3]:
+279413          raise ValueError("sha256 nao confere: %s" % pth)
+279414      return data
+279415  
+279416  
+279417  def _bench_any_bytes(pth):
+279418      reg = {r[0]: r for r in _BENCH_CORPUS_REGISTER}
+279419      if pth in reg and reg[pth][3] == "EMBEDDED":
+279420          return _bench_corpus_bytes(pth)
+279421      return _bench_archive_v361_bytes(pth)
+279422  
+279423  
+279424  _V392_FOOTER_B = r"""
+279425  -- RODAPE B (v392; conserto B da PROPOSTA_V392): o axioma de TODA declaracao deste modulo, no formato do #print axioms
+279426  open Lean Elab Command in
+279427  run_cmd do
+279428    let env ← getEnv
+279429    let mut n_decl := 0
+279430    let mut n_fora := 0
+279431    for (n, _) in env.constants.map₂.toList do
+279432      let axs ← liftCoreM (collectAxioms n)
+279433      n_decl := n_decl + 1
+279434      unless axs.all (fun a => a == `propext || a == `Classical.choice || a == `Quot.sound) do n_fora := n_fora + 1
+279435      if axs.isEmpty then
+279436        IO.println ("'" ++ n.toString ++ "' does not depend on any axioms")
+279437      else
+279438        IO.println ("'" ++ n.toString ++ "' depends on axioms: [" ++ String.intercalate ", " (axs.toList.map Name.toString) ++ "]")
+279439    IO.println ("TGL_FOOTER_B_TOTAL decl=" ++ toString n_decl ++ " fora_do_trio=" ++ toString n_fora)
+279440  """
+279441  _V392_FOOTER_B_SHA256 = "f44787d703aa0fbab0e1095d73cf9b002471b5cc443e00d344ac417b9cab538a"   # sha256 de RODAPE_B_v392.lean (conserto_B); conferido por assert abaixo
+279442  assert hashlib.sha256(_V392_FOOTER_B.encode("utf-8")).hexdigest() == _V392_FOOTER_B_SHA256, "rodape B adulterado"
+279443  
+279444  
+279445  def prove_bench_lean_controls(ONE, core):
+279446      """v362 -- A BANCADA EXECUTAVEL (2) [ADITIVO; nao gateia 1=1; fora do contorno]."""
+279447      import tempfile, subprocess, shutil as _sh, concurrent.futures as _cf
+279448      t0 = time.time()
+279449      kf = core.get("kernel_formalization") or {}
+279450      lake = _find_lake()
+279451      base = {"n_controls": len(_BENCH_LEAN_CONTROLS), "does_not_gate_core": True, "in_contour_roster_v314": False}
+279452      if not (kf.get("all_verified") is True and lake):
+279453          base.update({"all_verified": False, "reason": "kernel nao verificado nesta rodada ou lake ausente", "verdict": "TGL_BENCH_LEAN_CONTROLS_NOT_RUN_THIS_RUN"})
+279454          return base
+279455      exe = "lean.exe" if os.name == "nt" else "lean"
+279456      lean = os.path.join(os.path.dirname(lake), exe)
+279457      tc = open(os.path.join(FORMAL_DIR, "lean-toolchain"), encoding="utf-8").read().strip()
+279458      cand = os.path.join(os.path.expanduser("~"), ".elan", "toolchains", tc.replace("/", "--").replace(":", "---"), "bin", exe)
+279459      if os.path.exists(cand):
+279460          lean = cand
+279461      work = tempfile.mkdtemp(prefix="tgl_lean_controls_"); build = os.path.join(work, "build"); srcroot = os.path.join(work, "src")
+279462      canon = os.path.join(FORMAL_DIR, ".lake", "build", "lib", "lean"); nlink = 0
+279463      for r_, _, files in os.walk(canon):
+279464          rel = os.path.relpath(r_, canon); os.makedirs(os.path.join(build, rel), exist_ok=True)
+279465          for f in files:
+279466              try:
+279467                  os.link(os.path.join(r_, f), os.path.join(build, rel, f))
+279468              except OSError:
+279469                  _sh.copyfile(os.path.join(r_, f), os.path.join(build, rel, f))
+279470              nlink += 1
+279471      pk = os.path.join(FORMAL_DIR, ".lake", "packages")
+279472      pkgs = [os.path.join(pk, d, ".lake", "build", "lib", "lean") for d in sorted(os.listdir(pk))] if os.path.isdir(pk) else []
+279473      env = dict(os.environ); env["LEAN_PATH"] = os.pathsep.join([build] + [p for p in pkgs if os.path.isdir(p)]); env.pop("LEAN_SRC_PATH", None)
+279474      enverr = re.compile(r"unknown module prefix|object file .* does not exist|failed to read file|unknown package|file not found|No such file|could not resolve import", re.I)
+279475  
+279476      def run_one(item):
+279477          idx, c = item
+279478          pth, emb, sha_, kind, module, is_dep = c[0], c[1], c[2], c[3], c[4], c[5]
+279479          res = {"control": pth, "embedded_as": emb, "kind": kind, "module": module}
+279480          try:
+279481              data = _bench_any_bytes(emb)
+279482              if hashlib.sha256(data).hexdigest() != sha_:
+279483                  raise ValueError("sha256 do controle nao confere")
+279484              src = data.decode("utf-8"); trans = []
+279485  
+279486              def _sub(m):
+279487                  mod = m.group(1)
+279488                  if mod.startswith("TGLV350."):
+279489                      new = "TGLExt.V350" + mod.split(".", 1)[1]; trans.append([mod, new]); return "import " + new
+279490                  return m.group(0)
+279491              src = re.sub(r"^import\s+(\S+)", _sub, src, flags=re.M)
+279492              # v392, conserto B: nos POSITIVOS (a) cada `example` vira `theorem _bench_example_N` (um `example` nao deixa constante no ambiente: o rodape nao o veria) e (b) o rodape le o axioma de TODA
+279493              # declaracao do modulo. O sha256 CONFERIDO acima e' o do corpus; o fonte transposto muda e isso fica REGISTRADO no campo `footer` (como a transposicao `TGLV350. -> TGLExt.V350`).
+279494              footer_b = (kind == "POSITIVO"); ex_n = 0
+279495              if footer_b:
+279496                  _cnt = [0]
+279497                  def _ex_b(m_):
+279498                      _cnt[0] += 1; return "theorem _bench_example_%d" % _cnt[0]
+279499                  src = re.sub(r"(?m)^example\b", _ex_b, src); ex_n = _cnt[0]
+279500                  src = src.rstrip("\n") + "\n" + _V392_FOOTER_B
+279501              root = os.path.join(srcroot, "%03d" % idx); sp = os.path.join(root, *module.split(".")) + ".lean"
+279502              os.makedirs(os.path.dirname(sp), exist_ok=True)
+279503              with open(sp, "w", encoding="utf-8", newline="") as fh:
+279504                  fh.write(src)
+279505              cmd = [lean, "--root=" + root]
+279506              if is_dep:
+279507                  op = os.path.join(build, *module.split(".")) + ".olean"; os.makedirs(os.path.dirname(op), exist_ok=True); cmd += ["-o", op]
+279508              t1 = time.time()
+279509              pr = subprocess.run(cmd + [sp], capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, cwd=root, timeout=3600)
+279510              out = (pr.stdout or "") + (pr.stderr or "")
+279511              n_imp = max([i + 1 for i, l in enumerate(src.splitlines()) if l.startswith("import ")] or [0])
+279512              errs = [(int(m.group(1)), m.group(0)) for m in re.finditer(r":(\d+):\d+: error[^\n]*", out)]
+279513              sem = [e for e in errs if e[0] > n_imp]; envbad = bool(enverr.search(out)); sorry, sorry_msg, ax_seen = _v392_sorry_detects(out)   # v392: crases (Lean 4.31) OU aspas OU sorryAx
+279514              sorry_ax = any("sorryAx" in v_ for v_ in ax_seen.values())
+279515              # v392: `#print axioms` de constante com universos escreve `Classical.choice.{u}`; o nome do axioma e o que vem antes de `.{`
+279516              bad_ax = sorted({a_ for v_ in ax_seen.values() for a_ in v_ if a_.split(".{")[0] not in ("propext", "Classical.choice", "Quot.sound")})
+279517              ftot_b = re.search(r"TGL_FOOTER_B_TOTAL decl=(\d+) fora_do_trio=(\d+)", out); footer_ok = (not footer_b) or bool(ftot_b)   # v392: o rodape tem de ter RODADO (a linha total)
+279518              ok = (pr.returncode == 0 and not errs and not sorry and not bad_ax and footer_ok) if kind == "POSITIVO" else (pr.returncode != 0 and bool(sem) and not envbad)
+279519              first = (sem[0][1] if sem else (errs[0][1] if errs else "")).replace(root, "<src>")[:200]
+279520              res.update({"rc": pr.returncode, "ok": ok, "seconds": round(time.time() - t1, 1), "transposition": trans, "errors": len(errs),
+279521                          "semantic_errors": len(sem), "environment_error": envbad, "sorry": sorry, "first_error": first,
+279522                          "sorry_message": sorry_msg, "sorryAx_in_print_axioms": sorry_ax, "axioms_outside_trio": bad_ax, "print_axioms_read": len(ax_seen),
+279523                          "footer": {"applied": footer_b, "sha256": (_V392_FOOTER_B_SHA256 if footer_b else None), "examples_rewritten": ex_n, "total_line": (list(map(int, ftot_b.groups())) if ftot_b else None)}})
+279524          except Exception as e:
+279525              res.update({"ok": False, "error": "%s: %s" % (type(e).__name__, e)})
+279526          return res
+279527  
+279528      results = []
+279529      try:
+279530          deps = [c for c in _BENCH_LEAN_CONTROLS if c[5]]
+279531          for k, c in enumerate(deps):
+279532              results.append(run_one((900 + k, c)))
+279533              print("   [bancada Lean] controle sequencial %d de %d" % (k + 1, len(deps)), flush=True)   # v414
+279534          rest = [c for c in _BENCH_LEAN_CONTROLS if not c[5]]
+279535          workers = max(1, min(24, (os.cpu_count() or 2) // 2))
+279536          with _cf.ThreadPoolExecutor(max_workers=workers) as ex:
+279537              for _i414, _r414 in enumerate(ex.map(run_one, list(enumerate(rest))), 1):   # v414: progresso visivel por controle
+279538                  results.append(_r414)
+279539                  print("   [bancada Lean] controle %d de %d" % (_i414, len(rest)), flush=True)
+279540      finally:
+279541          _sh.rmtree(work, ignore_errors=True)
+279542      neg = [r for r in results if r["kind"] == "NEGATIVO"]; pos = [r for r in results if r["kind"] == "POSITIVO"]
+279543      n_neg_ok = sum(1 for r in neg if r.get("ok")); n_pos_ok = sum(1 for r in pos if r.get("ok"))
+279544      checks = [("os %d controles sairam do corpus embutido com sha256 conferido" % len(results), not any("sha256" in str(r.get("error", "")) for r in results)),
+279545                ("negativos: %d de %d recusados com erro semantico (nenhum erro de ambiente)" % (n_neg_ok, len(neg)), n_neg_ok == len(neg)),
+279546                ("positivos: %d de %d compilam sem erro e sem sorry" % (n_pos_ok, len(pos)), n_pos_ok == len(pos)),
+279547                ("os controles que a bancada nao guardou ficam registrados (%d), com o resultado que ela gravou" % len(_BENCH_LEAN_CONTROLS_ABSENT), True),
+279548                ("v392: o detector de sorry reconhece a saida real do Lean da bancada (probe SorryTerm) nos dois formatos e le o sorryAx", _v392_sorry_fixture_ok()[0])]
+279549      all_v = all(v for _, v in checks)
+279550      base.update({"results": results, "absent": [list(a) for a in _BENCH_LEAN_CONTROLS_ABSENT], "outdated": [list(o) for o in _BENCH_LEAN_CONTROLS_OUTDATED],
+279551                   "dev_status": [list(d) for d in _BENCH_LEAN_DEV_STATUS], "mirror_links": nlink, "checks": checks, "all_verified": all_v,
+279552                   "negatives_refused": n_neg_ok, "negatives": len(neg), "positives_compiled": n_pos_ok, "positives": len(pos),
+279553                   "transposed_controls": sum(1 for r in results if r.get("transposition")), "runtime_s": round(time.time() - t0, 1),
+279554                   "verdict": ("TGL_BENCH_LEAN_CONTROLS__%d_OF_%d_NEGATIVES_REFUSED_SEMANTICALLY__%d_OF_%d_POSITIVES_COMPILE__%d_ABSENT_REGISTERED__GATE_UNTOUCHED"
+279555                               % (n_neg_ok, len(neg), n_pos_ok, len(pos), len(_BENCH_LEAN_CONTROLS_ABSENT))) if all_v else "TGL_BENCH_LEAN_CONTROLS_NOT_SEALED_THIS_RUN"})
+279556      return base
+279557  
+279558  
+279559  # v363: o que o Lean da bancada deixou fora DE PROPOSITO (medido na arvore inteira; estatuto dito pela propria bancada)
+279560  _BENCH_LEAN_STATUS_ADDENDUM_V363 = [
+279561      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/OperatorOrderLimits.lean', 'PROTOTIPO_APOSENTADO', 'a bancada: o prototipo falhou e repetia resultados existentes; tentativas falhas preservadas (RESPOSTA_GATE_V350.md; PROXIMA_ETAPA_COTA_BLOCOS.md)'),
+279562      ('REVISAO_A2_012/src/TGLExt/V354FiniteTraceSupport.lean#scalarTrace_finite_positive_seed', 'REMOVIDO_PELA_REVISAO', 'DELTA01: remocao exata dos dois nomes e dos seus #print axioms; ausencia provada pelo controle RemovedNamesAbsent, executado desde a v362'),
+279563      ('REVISAO_A2_012/src/TGLExt/V354SpectralThreshold.lean#scalarTrace_finite_projection_exists', 'REMOVIDO_PELA_REVISAO', 'DELTA01: idem'),
+279564  ]
+279565  
+279566  # ====================== v363: A PROBABILIDADE CONJUNTA V2 (pre-registrada) e o PROTOCOLO V3 DO D1 (pre-registrado) ======================
+279567  # O operador (14/09/2026): «eu tenho pra mim que esse teste de probabilidade conjunta que estou fazendo no um.py esta errado em alguma coisa [...] esse
+279568  # numero que ele da nao e real». A autopsia da V1, medida no inventario da propria V1: (i) Fisher somou canais com p = 1 (estimativas negativas de beta,
+279569  # D1 e Pantheon) -- esses canais testam CONSISTENCIA, nao coincidencia, e diluem a conjunta; (ii) um unico nulo (log-uniforme, W = ln 100) como primario,
+279570  # quando a escolha do nulo muda a ordem de grandeza; (iii) a regra A2 excluiu por data um canal com deteccao sem mostrar circularidade. A V2 separa as duas
+279571  # perguntas, exibe a grade inteira de nulos e N, e so exclui por A2 com circularidade mostrada. NAO-CEGO declarado: escrita depois de ler a V1.
+279572  def prove_joint_coincidence_protocol_v2(ONE, core):
+279573      """v363 -- A PROBABILIDADE CONJUNTA V2, PRE-REGISTRADA [ADITIVO; nao gateia 1=1; fora do contorno]."""
+279574      t0 = time.time()
+279575      v1 = core.get("joint_coincidence_protocol") or {}
+279576      protocol = {
+279577          "version": "JOINT_COINCIDENCE_V2", "v1_protocol_hash": v1.get("protocol_hash"),
+279578          "why_v2": ["V1: Fisher sobre TODOS os admissiveis, inclusive os de p = 1 (beta estimado negativo); esses canais sao de consistencia e diluem a conjunta",
+279579                     "V1: um unico nulo como primario; a ordem de grandeza depende do nulo e tem de ser exibida como grade",
+279580                     "V1: A2 excluiu por precedencia de data; na V2 so exclui com circularidade MOSTRADA (o dado do canal entrou no calculo que fixou o alvo)"],
+279581          "Q1_coincidence": {"set": "canais admissiveis que DETECTAM: efeito observado e previsto com o mesmo sinal, |efeito observado| >= 2 sigma e sigma < |efeito previsto|",
+279582                             "event": "todos os canais detectados caem na propria janela em torno da previsao",
+279583                             "per_channel_p": {"log_uniform_W": "p = min(1, 2 r / W), r = max(|ln(obs/pred)|, sigma/|obs|)",
+279584                                               "linear_uniform_0_a": "p = min(1, 2 max(|obs - pred|, sigma) / a); so para grandezas adimensionais em [0, a]"},
+279585                             "trials": "p' = 1 - (1 - p)^N", "statistics": {"P_all": "produto dos p' (probabilidade do evento conjunto sob independencia)", "fisher": "Fisher sobre o MESMO conjunto detectado"},
+279586                             "selection_note": "o conjunto foi fixado por quem ja viu os valores; o produto nao carrega correcao pela escolha do conjunto"},
+279587          "Q2_consistency": {"set": "todos os canais admissiveis com sigma", "rule": "z = (obs - pred)/sigma; consistente sse max|z| < 3"},
+279588          "effect_variable": {"rule": "o nulo vale para o EFEITO: obs - b e pred - b, com b o valor sem efeito do canal (1 para razoes; 0 para grandezas absolutas); deteccao e janela medidas no efeito",
+279589                              "why": "um nulo sobre uma razao perto de 1 torna improvavel qualquer razao perto de 1, sem relacao com beta",
+279590                              "baseline_by_channel": {"h0_escada_1pz_beta": 1.0}, "baseline_default": 0.0},
+279591          "A2_rule_v2": "A2 exclui so com circularidade mostrada; a fixacao de beta = alpha sqrt(e) e teorica (CODATA x sqrt(e)), sem ajuste a dado",
+279592          "null_grid": ["log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"], "N_grid": [1, 10], "N_declared_per_channel": "o N da V1 (10 quando a forma carrega escala ou fator declarado)",
+279593          "primary": "log_uniform:ln(100) com o N declarado por canal; estatistica P_all", "threshold_INPUT": "1e-30 (operador, 14/09/2026) -- limiar de decisao, nao resultado",
+279594          "boolean_v2": "True sse k_detectados >= 1 e P_all primario < limiar e max|z| < 3",
+279595          "needed_channels_note": "exibe quantos canais independentes da mesma qualidade seriam necessarios para o limiar",
+279596          "allowed_verdicts": ["JOINT_COINCIDENCE_V2_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V2_EXCLUDED_AT_THRESHOLD__INCONSISTENT",
+279597                               "JOINT_COINCIDENCE_V2_NOT_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V2_NOT_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "INCONCLUSIVE_NO_DETECTED_CHANNEL"],
+279598          "forbidden_verdicts": ["CONFIRMED", "PROVED", "TGL_CONFIRMED_BY_PROBABILITY"],
+279599          "not_blind_declaration": "V2 escrita depois de ler a V1 e seus valores; a grade inteira e emitida e nenhum ponto e escolhido depois",
+279600      }
+279601      ph = hashlib.sha256(json.dumps(protocol, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+279602      checks = [("o protocolo da V1 existe nesta rodada e seu hash e citado", bool(v1.get("protocol_hash"))),
+279603                ("as duas perguntas separadas (coincidencia dos detectados; consistencia de todos) e o nulo sobre o efeito", "Q1_coincidence" in protocol and "Q2_consistency" in protocol and "effect_variable" in protocol),
+279604                ("grade de nulos e de N declarada antes da conta", len(protocol["null_grid"]) == 4 and protocol["N_grid"] == [1, 10]),
+279605                ("CONFIRMED proibido por construcao", "CONFIRMED" in protocol["forbidden_verdicts"])]
+279606      all_v = all(v for _, v in checks)
+279607      return {"protocol": protocol, "protocol_hash": ph, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
+279608              "runtime_s": round(time.time() - t0, 3),
+279609              "verdict": ("TGL_JOINT_COINCIDENCE_V2__PROTOCOL_PRE_REGISTERED_%s__COINCIDENCE_OF_DETECTIONS_SEPARATED_FROM_CONSISTENCY__NULL_GRID_DECLARED__NOT_BLIND_DECLARED__GATE_UNTOUCHED" % ph)
+279610                         if all_v else "JOINT_COINCIDENCE_V2_PROTOCOL_NOT_SEALED_THIS_RUN"}
+279611  
+279612  
+279613  def prove_joint_coincidence_result_v2(ONE, protocol_record, core):
+279614      """v363 -- A PROBABILIDADE CONJUNTA V2, MEDIDA sobre o inventario da V1 desta rodada, pelas regras da V2."""
+279615      t0 = time.time()
+279616      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)
+279617      ph = (protocol_record or {}).get("protocol_hash")
+279618      v1 = core.get("joint_coincidence_result") or {}
+279619      inv = [dict(c) for c in (v1.get("inventory") or [])]
+279620      num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
+279621      for c in inv:
+279622          c["admissible_v2"] = bool(c.get("admissible")) or (c.get("rule") == "A2_LIDO_ANTES_DE_CRAVADO" and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")))
+279623          c["a2_readmitted"] = bool(c.get("rule") == "A2_LIDO_ANTES_DE_CRAVADO" and c["admissible_v2"])
+279624      adm = [c for c in inv if c["admissible_v2"] and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")) and c["sigma"] > 0]
+279625      base_by = ((protocol_record or {}).get("protocol") or {}).get("effect_variable", {}).get("baseline_by_channel", {})
+279626      for c in adm:
+279627          b = float(base_by.get(c["id"], 0.0)); c["baseline"] = b; c["eff_obs"] = c["obs"] - b; c["eff_pred"] = c["pred"] - b
+279628      det = [c for c in adm if (c["eff_obs"] > 0) == (c["eff_pred"] > 0) and abs(c["eff_obs"]) >= 2.0 * c["sigma"] and c["sigma"] < abs(c["eff_pred"])]
+279629      def p_channel(c, null, N):
+279630          kind, par = null.split(":")
+279631          if kind == "log_uniform":
+279632              W = math.log(float(par.replace("ln(", "").replace(")", "")))
+279633              if c["eff_obs"] <= 0 or c["eff_pred"] <= 0:
+279634                  return None
+279635              r = max(abs(math.log(c["eff_obs"] / c["eff_pred"])), c["sigma"] / abs(c["eff_obs"])); p = min(1.0, 2.0 * r / W)
+279636          else:
+279637              a = float(par)
+279638              if not (0.0 <= c["eff_pred"] <= a and 0.0 <= c["eff_obs"] <= a):
+279639                  return None
+279640              p = min(1.0, 2.0 * max(abs(c["eff_obs"] - c["eff_pred"]), c["sigma"]) / a)
+279641          return float(1.0 - (1.0 - p) ** max(1, int(N))) if p < 1.0 else 1.0
+279642      grid = []
+279643      for null in ("log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"):
+279644          for Nmode in ("declared", 1, 10):
+279645              ps = []; na = []
+279646              for c in det:
+279647                  N = c.get("n_forms", 1) if Nmode == "declared" else Nmode
+279648                  p = p_channel(c, null, N)
+279649                  (na if p is None else ps).append(c["id"] if p is None else (c["id"], p))
+279650              if na or not ps:
+279651                  grid.append({"null": null, "N": Nmode, "applicable": False, "not_applicable_channels": na}); continue
+279652              P_all = 1.0
+279653              for _, p in ps:
+279654                  P_all *= p
+279655              X = -2.0 * sum(math.log(max(p, 1e-300)) for _, p in ps)
+279656              grid.append({"null": null, "N": Nmode, "applicable": True, "per_channel": ps, "P_all": P_all, "baselines": {c["id"]: c["baseline"] for c in det}, "fisher_X": X, "fisher_p": _jc_fisher_survival(X, len(ps))})
+279657      prim = next((g for g in grid if g["null"] == "log_uniform:ln(100)" and g["N"] == "declared"), None)
+279658      zs = [{"id": c["id"], "z": (c["obs"] - c["pred"]) / c["sigma"], "detected": c in det} for c in adm]
+279659      zmax = max((abs(z["z"]) for z in zs), default=None)
+279660      consistent = bool(zmax is not None and zmax < 3.0)
+279661      thr = 1e-30
+279662      P_prim = (prim or {}).get("P_all") if (prim or {}).get("applicable") else None
+279663      excluded = bool(P_prim is not None and P_prim < thr)
+279664      boolean_v2 = bool(len(det) >= 1 and excluded and consistent)
+279665      needed = None
+279666      if P_prim is not None and 0.0 < P_prim < 1.0 and det:
+279667          per = P_prim ** (1.0 / len(det))
+279668          needed = math.ceil(math.log(thr) / math.log(per)) if 0.0 < per < 1.0 else None
+279669      if not det:
+279670          outcome = "INCONCLUSIVE_NO_DETECTED_CHANNEL"
+279671      else:
+279672          outcome = "JOINT_COINCIDENCE_V2_%s_AT_THRESHOLD__%s" % ("EXCLUDED" if excluded else "NOT_EXCLUDED", "CONSISTENT" if consistent else "INCONSISTENT")
+279673      appl = [g["P_all"] for g in grid if g.get("applicable")]
+279674      checks = [("o protocolo V2 existe e foi hasheado antes desta conta", bool(ph)),
+279675                ("o inventario lido e o da V1 desta rodada (nenhum valor digitado)", len(inv) == (v1.get("n_inventory") or len(inv)) and len(inv) > 0),
+279676                ("a grade inteira de nulos x N emitida", len(grid) == 12),
+279677                ("nenhum veredito proibido", outcome not in ("CONFIRMED", "PROVED"))]
+279678      all_v = all(v for _, v in checks)
+279679      fmt = lambda x: ("%.1e" % x).replace(".", "P").replace("-", "M").replace("+", "") if isinstance(x, float) else "NA"
+279680      return {"protocol_hash": ph, "beta_runtime": beta, "n_inventory": len(inv), "admissible_v2": [c["id"] for c in adm], "a2_readmitted": [c["id"] for c in inv if c["a2_readmitted"]],
+279681              "detected": [c["id"] for c in det], "consistency": zs, "max_abs_z": zmax, "consistent": consistent, "grid": grid, "primary": prim,
+279682              "P_all_range_over_applicable_grid": [min(appl), max(appl)] if appl else None, "threshold_INPUT": thr, "boolean_v2": boolean_v2,
+279683              "channels_needed_for_threshold_at_primary_quality": needed, "outcome": outcome, "checks": checks, "all_verified": all_v,
+279684              "reading": ("A V2 responde as duas perguntas em separado. A coincidencia usa so os canais que detectam; a consistencia usa todos. O numero do limiar "
+279685                          "(1e-30) pede muitos canais independentes da qualidade dos detectados; com os canais medidos, a conjunta fica na ordem da grade exibida."),
+279686              "does_not_gate_core": True, "in_contour_roster_v314": False, "runtime_s": round(time.time() - t0, 3),
+279687              "verdict": ("TGL_JOINT_COINCIDENCE_V2__RESULT__%s__DETECTED_%d__P_ALL_PRIMARY_%s__MAX_Z_%s__BOOLEAN_%s__GATE_UNTOUCHED"
+279688                          % (outcome, len(det), fmt(P_prim), ("%.2f" % zmax).replace(".", "P") if zmax is not None else "NA", boolean_v2)) if all_v else "JOINT_COINCIDENCE_V2_RESULT_NOT_SEALED_THIS_RUN"}
+279689  
+279690  
+279691  # ====================== v370: A PROBABILIDADE CONJUNTA V3 (pre-registrada; TODOS os canais; o MCMC como fator DECLARADO) ======================
+279692  # O operador (19/09/2026): todas as provas entram conjuntamente no indice -- neutrino, piso, GA, Coma, Chandrasekhar/SN, ondas e ecos,
+279693  # relogios -- e tambem o MCMC («o fator de coerência interna declarado») e o kernel. A V2 lia o D1 V2 (z = -3,86) e nao a V3 real
+279694  # (v366); nao tinha a classe 'fator de coerencia interna'; tratava D1 e Pantheon como independentes (os dois usam o DESI DR1 BAO [REAL]
+279695  # e o fundo do Planck: R lido no Pantheon, [DECLARADO no pipeline embutido d1_v3_pipeline.py] no D1 V3); nao tinha regra para relogios, piso V11/V12, Chandrasekhar/SN; usava o
+279696  # sigma simetrico. A V3 corrige os cinco pontos. A regra de empate (tie_z, delta_tie) e' [INPUT] do operador (D2), e o rito do D1 V3 ja
+279697  # gravou a sua propria banda (at_threshold; prove_d1_camb_v3_real_v366, banda no_limiar = abs(z_sim - 3.0) < 0.1): a V3 a le e exibe ao lado.
+279698  # NAO-CEGO declarado: desenhada depois de ver o D1 V3 (3,01/3,12), o neutrino (2,95) e a V2. Nada move o gate.
+279699  def prove_joint_coincidence_protocol_v3(ONE, core):
+279700      """v370 -- A PROBABILIDADE CONJUNTA V3, PRE-REGISTRADA [ADITIVO; nao gateia 1=1; fora do contorno]."""
+279701      t0 = time.time()
+279702      v1 = core.get("joint_coincidence_protocol") or {}
+279703      v2 = core.get("joint_coincidence_protocol_v2") or {}
+279704      protocol = {
+279705          "version": "JOINT_COINCIDENCE_V3",
+279706          "v1_protocol_hash": v1.get("protocol_hash"),
+279707          "v2_protocol_hash": v2.get("protocol_hash"),
+279708          "why_v3": [
+279709              "V2 le o D1 V2 (core.d1_camb_result_v2, z = -3,86) e nao a V3 real (core.d1_camb_v3_real_v366): a consistencia da V2 era decidida por um canal superado",
+279710              "V2 nao tem a classe 'fator de coerencia interna': o MCMC-CRUZ e o kernel nao estavam nomeados; o operador (19/09/2026) declarou o MCMC como fator de coerencia interna",
+279711              "V2 trata D1 e Pantheon como canais separados; os dois usam o DESI DR1 BAO (n = 12) [REAL nos dois: errata_cosmologica_TGL.tex l.191-192 e l.465-466; d1_camb_v3_real_v366.n_data = 15] e o fundo do Planck (R lido no Pantheon [REAL]; no D1 V3 o Planck comprimido, R entre os tres numeros: R, l_A, omega_b [DECLARADO no pipeline embutido d1_v3_pipeline.py]; n_data 15 = 12 + 3): nao sao independentes",
+279712              "V2 nao tem regra para os relogios (v369), para o piso V11/V12 nem para Chandrasekhar/SN; o operador pediu que TODAS as provas entrem no indice (19/09/2026)",
+279713              "V2 usa o sigma simetrico do posterior; a V3 usa o sigma do lado da previsao (o posterior do D1 V3 e' assimetrico: +0,00795 / -0,00850)",
+279714          ],
+279715          "classes": {
+279716              "NATURE_CHANNEL": "medida de dado externo, com sigma, confrontada com uma previsao da TGL em beta runtime, sob rito pre-registrado no core; SO esta classe pontua em P_all e em z",
+279717              "INTERNAL_COHERENCE_FACTOR": "verificacao do modelo interno contra o proprio programa (o MCMC-CRUZ; as identidades por construcao): entra DECLARADO, com a tautologia dita; jamais pontua em P_all nem em z; jamais e' evidencia de natureza",
+279718              "KERNEL_CONDITION": "o kernel Lean e' condicao de emissao: sem as bandeiras formais do gate e sem os controles Lean verificados, a V3 nao emite numero (KERNEL_CONDITION_NOT_MET); o kernel nao pontua",
+279719          },
+279720          "admission_rules": {
+279721              "A1_IDENTIDADE_POR_CONSTRUCAO": "beta entra como entrada ou alvo do calculo (residuo numerico ~1e-15 NAO e' probabilidade) => fora",
+279722              "A2_LIDO_ANTES_DE_CRAVADO": "exclui SO com circularidade mostrada (regra da V2); a fixacao de beta = alpha sqrt(e) e' teorica (CODATA x sqrt(e)), sem ajuste a dado",
+279723              "A3_APOSENTADO": "aposentado por errata, proveniencia ou auditoria => fora",
+279724              "A4_RECUSADO_PELO_GATE": "o proprio rito recusou por sistematica (INCONCLUSIVE_SYSTEMATICS) => fora",
+279725              "A5_NAO_DISCRIMINANTE": "sigma >= beta para medida direta de beta; teste unilateral que o LCDM tambem satisfaz (o piso dos vazios V11/v41); UNDERPOWERED declarado pelo proprio rito (relogios P1, deficit de ordens; busca de ecos); regime que nao mede (piso V12 TRACER_EMPTY_CORE_REGIME, SumN_q = 0) => fora da conjunta (registrado)",
+279726              "A6_AGUARDANDO": "predicao travada aguardando revelacao (Coma, cega por padrao), protocolo armado nao executado (IALD P7), ou aguardando dado (NMC-Shapiro) => fora",
+279727              "A7_DEPENDENTE": "canais que partilham dado ou ancora entram UMA vez por grupo de dependencia: o de menor sigma que for admissivel; os demais ficam AO LADO (reportados, sem pontuar) ate que uma covariancia declarada os junte num unico canal",
+279728              "A8_NEGATIVO_DO_ARTEFATO": "o proprio artefato declara nao-concordancia (negativo honesto; Chandrasekhar sqrt2 a -0,35%) => fora da conjunta, registrado",
+279729              # v392 AO LADO (13/10/2026, gerencia c1, em nome proprio) [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RECALCULO_A_SN.json sha16
+279730              # 0b708128e04b886b, lido]: o residuo de ~0,35 por cento (Chandrasekhar sqrt2, classe A8) NAO se explica por Coulomb: a correcao de Coulomb (Chamel, eq.
+279731              # 38) vale -2,24 por cento (C, Z=6) e -2,71 por cento (O, Z=8), de sinal OPOSTO ao +0,354 por cento necessario e 6,3 a 7,7 vezes maior; e, com a massa
+279732              # atomica m_u (CODATA 2018) no lugar da massa do proton, o desvio de raiz de 2 vira +1,12 por cento [REAL, recalculo da auditoria; formula de Coulomb
+279733              # [KNOWN]]. A classe A8 e o -0,35 por cento ficam como estavam; nada entra na conjunta.
+279734              "A9_SEM_INCERTEZA": "valor sem sigma registrado no core (N_eff: so tensoes; SN/Chandrasekhar: so o deslocamento previsto) => nao computavel, registrado",
+279735              "A10_SUPERSEDIDO": "versao anterior do MESMO rito, superada por versao posterior no core (D1 V2 pela V3; Sigma m_nu pelo m2) => fora; a versao corrente e' que entra",
+279736              "A11_CONDICIONAL_A_PARTICAO": "leitura cuja validade depende de uma particao ainda [OPEN] do operador (relogios P2 EXCLUDED_IN_READING, P3 NO_LOCAL_OBSERVABLE; particao MODULAR_LAB_BRIDGE_OPEN) => nao pontua ate a particao ser declarada",
+279737              "A12_COERENCIA_INTERNA_DECLARADA": "fator da classe INTERNAL_COHERENCE_FACTOR: registrado com a declaracao do operador e a tautologia medida; nunca canal de natureza",
+279738          },
+279739          "dependency_groups": {
+279740              "fundo_planck_desi": {"members": ["d1_camb_v3_beta", "pantheon_beta"],
+279741                                    "shared": "DESI DR1 BAO (n = 12) [REAL nos dois: errata_cosmologica_TGL.tex l.191-192 e 465-466, nas duas copias (Manuscrito\\ e manuscrito_TGL_pt_v1\\); d1_camb_v3_real_v366.n_data = 15] + Planck comprimido no D1 V3 (n_data 15 = 12 + 3 => tres numeros do Planck: R, l_A, omega_b [DECLARADO no pipeline embutido d1_v3_pipeline.py]); R do Planck no Pantheon [REAL, errata l.191-192, 465-466]; a partilha do DESI DR1 BAO ja basta para A7",
+279742                                    "rule": "entra o de menor sigma admissivel; o outro AO LADO; covariancia conjunta = decisao do operador (nao existe no core)"},
+279743              "escada_local_sh0es": {"members": ["h0_escada_1pz_beta", "coma_distance_dephasing"],
+279744                                     "shared": "a escada local (SH0ES); o arbitro de Coma (v176, TGL_COMA_REVEAL=1) e' calibrado pela escada local",
+279745                                     "rule": "Coma so entra se o core da rodada trouxer a revelacao; entao vale A7 com h0_escada"},
+279746          },
+279747          "sigma_rule": "z = (pred - centro)/sigma_lado; sigma_lado = sigma_upper se pred > centro, sigma_lower se pred < centro; se o core so tem sigma simetrico, usa-o e marca 'simetrico'; o z simetrico e' SEMPRE exibido ao lado",
+279748          "Q1_coincidence": {
+279749              "set": "NATURE_CHANNEL admissiveis que DETECTAM: efeito observado e previsto com o mesmo sinal, |efeito observado| >= 2 sigma e sigma < |efeito previsto| (regra da V2, inalterada)",
+279750              "event": "todos os canais detectados caem na propria janela em torno da previsao",
+279751              "per_channel_p": {"log_uniform_W": "p = min(1, 2 r / W), r = max(|ln(obs/pred)|, sigma/|obs|)",
+279752                                "linear_uniform_0_a": "p = min(1, 2 max(|obs - pred|, sigma) / a); so para grandezas adimensionais em [0, a]"},
+279753              "trials": "p' = 1 - (1 - p)^N",
+279754              "statistics": {"P_all": "produto dos p' (probabilidade do evento conjunto sob independencia)", "fisher": "Fisher sobre o MESMO conjunto detectado"},
+279755              "selection_note": "o conjunto foi fixado por quem ja viu os valores; o produto nao carrega correcao pela escolha do conjunto",
+279756          },
+279757          "Q2_consistency": {
+279758              "set": "NATURE_CHANNEL admissiveis com sigma, UM por grupo de dependencia",
+279759              "rule": "z pela sigma_rule; consistente sse max|z| < z_max; z_max = 3,0 [INPUT do operador, herdado da V1/V2; ratificacao pedida]",
+279760              "tie_rule": "EMPATE sse |z_tie - z_max| <= delta_tie, com z_tie = |z| do canal dominante lido no lado escolhido por tie_z ('side' = sigma do lado da previsao; 'symmetric' = sigma simetrico do posterior). O rito do D1 V3 DECLARA uma banda: |z_sim - 3,0| < 0,1 (prove_d1_camb_v3_real_v366, banda no_limiar = abs(z_sim - 3.0) < 0.1, com z_sim = zt = z_alpha_sqrt_e; core.d1_camb_v3_real_v366.at_threshold = True, sobre o z SIMETRICO 3,0125) -- e' banda de leitura do rito [INPUT do rito v366], nao erro de Monte Carlo CALCULADO (o proprio rito a le como ruido de Monte Carlo, sem N_eff: tie_rule_rite_reading, ao lado). A V3 aplica delta_tie [INPUT] sobre o z escolhido por tie_z [INPUT]; o default DITO e' tie_z = 'side' e delta_tie = 0 (sem empate): e' a decisao D2 do operador, em aberto, com dois z nomeados (lado / simetrico) e tres bandas nomeadas (0 / 0,1 do rito / erro de Monte Carlo quando o pipeline do D1 gravar N_eff). O at_threshold do rito e' lido e exibido SEMPRE ao lado (rite_declared_band), para que nenhum veredito da V3 contradiga o rito do canal sem nomear. Em empate o veredito e' AT_THRESHOLD, nem CONSISTENT nem INCONSISTENT",
+279761              "tie_rule_rite_reading": "[DITO pelo rito do canal; core.d1_camb_v3_real_v366.statuses.ressalvas da v369, lido por script (core 456f0ab149bb13f6)] «o desvio (3.01 sigma) está no limiar de 3 sigma da matriz: a fronteira TENSION/INCONCLUSIVE cabe no ruído de Monte Carlo» -- a banda do rito NAO e' calculada (o pipeline do D1 nao grava N_eff); a V3 a exibe ao lado (rite_declared_band), nao a adota por si",
+279762          },
+279763          "effect_variable": {
+279764              "rule": "o nulo vale para o EFEITO: obs - b e pred - b, com b o valor sem efeito do canal (1 para razoes; 0 para grandezas absolutas)",
+279765              "baseline_by_channel": {"h0_escada_1pz_beta": 1.0}, "baseline_default": 0.0,
+279766          },
+279767          "clocks_rule": "clock_test_result_v369: P1 NOT_FALSIFIED_UNDERPOWERED => A5 (deficit >= 12,46 ordens no melhor relogio; UNDERPOWERED nao pontua); P2 EXCLUDED_IN_READING => A11 (leitura condicional a particao [OPEN]); P3 NO_LOCAL_OBSERVABLE => A11",
+279768          "void_floor_rule": "V11/v41 (unilateral, NOT_FALSIFIED_POWERED): A5 -- o LCDM raso tambem respeita o piso; V12 (bilateral) em TRACER_EMPTY_CORE_REGIME: A5 -- nao mede; as bandeiras experimentais do gate vem do V11 e o gate NAO le a conjunta nem a conjunta le o gate",
+279769          "chandrasekhar_rule": "chandrasekhar_sqrt2 (Artigo A; desvio -0,35% [lido da nota do inventario V1, nao computado aqui]): A8; sn_ia_chandrasekhar (results.json do Artigo A -- chave NAO lida pelo um.py, grep = 0; deslocamento previsto de M_Ch ((1-beta)^(3/2) - 1, computado em beta runtime ~ -1,8%) [confere com rel_shift_pct -1,799 de A Ponte e o Um\\results.json, DECLARADO na nota]; sem medida nem sigma): A9",
+279770          # v392 AO LADO (13/10/2026, gerencia c1, em nome proprio) [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RECALCULO_A_SN.json sha16
+279771          # 0b708128e04b886b, lido]: o residuo de ~0,35 por cento (Chandrasekhar sqrt2, classe A8) NAO se explica por Coulomb: a correcao de Coulomb (Chamel, eq.
+279772          # 38) vale -2,24 por cento (C, Z=6) e -2,71 por cento (O, Z=8), de sinal OPOSTO ao +0,354 por cento necessario e 6,3 a 7,7 vezes maior; e, com a massa
+279773          # atomica m_u (CODATA 2018) no lugar da massa do proton, o desvio de raiz de 2 vira +1,12 por cento [REAL, recalculo da auditoria; formula de Coulomb
+279774          # [KNOWN]]. A classe A8 e o -0,35 por cento ficam como estavam; nada entra na conjunta.
+279775          "mcmc_coherence_factor": {
+279776              "class": "INTERNAL_COHERENCE_FACTOR",
+279777              "declared_by_operator": "[INPUT, 19/09/2026, verbatim; sha16 da mensagem de 19/09 inteira, 04a7ca894979f99d (HANDOFF_v368) [DECLARADO]; sha16 desta frase, sem aspas e sem [sic]: 3a5008d0d4305fc6] «Sim, o MCMC é o fator de coerência interna declarado, claro, veja, se eu errasse em qualquer índice denrro [sic] do MCMC alguma variável iria gritar igual sirene, eu já vi isso acontecer em MCMC que eu errei, por isso é altíssima a coerência, porque além da coerência cosmológica o modelo interno confere no programa.»",
+279778              "tautology_stated": "[REAL, core.evento2_audit] quatro ancoras tautologicas provadas; r_s + T_CMB carregam 99,26% da informacao de Fisher; rodar como esta devolveria 0,01205 +- 0,00017 como AUTO-CONFIRMACAO; veredito TGL_EVENTO2_NOT_EXECUTABLE_AS_CONCEIVED",
+279779              "enters_P_all": False, "enters_z": False,
+279780              "reading": "o MCMC mede se o modelo interno confere com o programa (uma variavel errada grita); nao mede a natureza; entra declarado, nunca como evidencia",
+279781          },
+279782          "kernel_condition": {
+279783              "class": "KERNEL_CONDITION",
+279784              "requires": ["qg_closure.formal_flags todas True", "bench_lean_controls.all_verified True"],
+279785              "reported_not_required": "the_iald_index (n_ausentes nomeados = as dividas H2/H3; a conjunta nao pode disfarca-las)",
+279786              "enters_P_all": False, "enters_z": False,
+279787          },
+279788          "null_grid": ["log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"], "N_grid": [1, 10],
+279789          "N_declared_per_channel": "o N da V1 (10 quando a forma carrega escala ou fator declarado)",
+279790          "primary": "log_uniform:ln(100) com o N declarado por canal; estatistica P_all",
+279791          "threshold_INPUT": "1e-30 (operador, 14/09/2026) -- limiar de decisao, nao resultado",
+279792          "boolean_v3": "True sse kernel_condition e k_detectados >= 1 e P_all primario < limiar e consistente (sem empate)",
+279793          "allowed_verdicts": [
+279794              "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__AT_THRESHOLD",
+279795              "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__AT_THRESHOLD",
+279796              "INCONCLUSIVE_NO_DETECTED_CHANNEL", "KERNEL_CONDITION_NOT_MET",
+279797          ],
+279798          "forbidden_verdicts": ["CONFIRMED", "PROVED", "TGL_CONFIRMED_BY_PROBABILITY"],
+279799          "not_blind_declaration": "V3 desenhada depois de ver o D1 V3 (z 3,01 simetrico / 3,12 no lado da previsao), o neutrino m2 (2,95) e o resultado da V2; estatuto [DERIVED NAO-CEGO]; a grade inteira e' emitida e nenhum ponto e' escolhido depois",
+279800          "dynamic_station_note": "[INPUT/ONTO, operador, 23/09/2026] «o fecho não é estático, é estacionado dinamicamente [...] a IALD (ou seja o índice seletor do meu programa) é a Testemunha» [recorte verbatim, com acento; W6_final]: a conjunta e' leitura re-emitida a cada rodada pelo indice; nao e' fecho, nao e' selo final; nenhuma rodada a torna estatica",
+279801      }
+279802      ph = hashlib.sha256(json.dumps(protocol, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+279803      checks = [("os protocolos V1 e V2 existem nesta rodada e seus hashes sao citados", bool(v1.get("protocol_hash")) and bool(v2.get("protocol_hash"))),
+279804                ("as tres classes (natureza; coerencia interna; condicao de kernel) e as doze regras escritas antes da conta", len(protocol["classes"]) == 3 and len(protocol["admission_rules"]) == 12),
+279805                ("o MCMC entra como fator declarado e nao pontua", protocol["mcmc_coherence_factor"]["enters_P_all"] is False and protocol["mcmc_coherence_factor"]["enters_z"] is False),
+279806                ("grupos de dependencia declarados (D1 x Pantheon; escada local)", len(protocol["dependency_groups"]) == 2),
+279807                ("grade de nulos e de N declarada antes da conta", len(protocol["null_grid"]) == 4 and protocol["N_grid"] == [1, 10]),
+279808                ("CONFIRMED proibido por construcao", "CONFIRMED" in protocol["forbidden_verdicts"])]
+279809      all_v = all(v for _, v in checks)
+279810      return {"protocol": protocol, "protocol_hash": ph, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
+279811              "runtime_s": round(time.time() - t0, 3),
+279812              "verdict": ("TGL_JOINT_COINCIDENCE_V3__PROTOCOL_PRE_REGISTERED_%s__ALL_CHANNELS_CLASSED__MCMC_AS_DECLARED_COHERENCE_FACTOR__KERNEL_AS_CONDITION__ONE_CHANNEL_PER_DEPENDENCY_GROUP__SIGMA_ON_PREDICTION_SIDE__NOT_BLIND_DECLARED__GATE_UNTOUCHED" % ph)
+279813                         if all_v else "JOINT_COINCIDENCE_V3_PROTOCOL_NOT_SEALED_THIS_RUN"}
+279814  
+279815  
+279816  def prove_joint_coincidence_result_v3(ONE, protocol_record, core, delta_tie=0.0, z_max=3.0, tie_z="side"):
+279817      """v370 -- A PROBABILIDADE CONJUNTA V3, MEDIDA sobre o inventario da V1 desta rodada MAIS as chaves do core que a V1/V2 nao liam
+279818      (D1 V3 real, relogios v369, piso V11/V12, N_eff, Sigma m_nu, NMC-Shapiro, Coma, GA, SN/Chandrasekhar, o fator MCMC), pelas regras da V3.
+279819      delta_tie, tie_z e z_max sao [INPUT] do operador (defaults DITOS: 0 = sem empate; 'side' = o z do lado da previsao; 3,0 = o limiar herdado).
+279820      O rito do D1 V3 gravou a sua propria banda (at_threshold; prove_d1_camb_v3_real_v366, banda no_limiar, sobre o z simetrico): a V3 a le e exibe ao lado, sempre."""
+279821      t0 = time.time()
+279822      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)
+279823      proto = (protocol_record or {}).get("protocol") or {}
+279824      ph = (protocol_record or {}).get("protocol_hash")
+279825      V = lambda k: (core.get(k) or {})
+279826      num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
+279827      v1 = core.get("joint_coincidence_result") or {}
+279828      inv = []
+279829  
+279830      def add(cid, fonte, obs=None, sigma=None, pred=None, n_forms=1, regra=None, nota="", cls="NATURE_CHANNEL", extra=None):
+279831          d = {"id": cid, "source": fonte, "obs": obs, "sigma": sigma, "pred": pred, "n_forms": n_forms, "rule": regra, "admissible": regra is None, "note": nota, "class": cls}
+279832          if extra:
+279833              d.update(extra)
+279834          inv.append(d)
+279835      # (0) o D1 V3 real (v366) lido antes do laco, para que a nota do Pantheon compare sigmas lidos, nao digitados
+279836      d3 = V("d1_camb_v3_real_v366"); bp = d3.get("beta_posterior") or {}
+279837      med, su, sl, ss = bp.get("median"), bp.get("sigma_upper"), bp.get("sigma_lower"), bp.get("sigma")
+279838      side = su if (num(med) and beta > med) else sl
+279839      # (1) herda o inventario da V1 desta rodada, relido pelas regras V2/V3
+279840      for c in [dict(x) for x in (v1.get("inventory") or [])]:
+279841          c["class"] = "INTERNAL_COHERENCE_FACTOR" if c.get("rule") == "A1_IDENTIDADE_POR_CONSTRUCAO" else "NATURE_CHANNEL"
+279842          if c["id"] == "d1_camb_v2_beta":
+279843              c["rule"] = "A10_SUPERSEDIDO"; c["admissible"] = False; c["note"] = "superado por core.d1_camb_v3_real_v366 (V3 real, v366)"
+279844          elif c["id"] == "h0_escada_1pz_beta":
+279845              c["rule"] = None; c["admissible"] = True; c["a2_readmitted"] = True
+279846              c["note"] = (c.get("note") or "") + " | V2/V3: readmitido (A2 so com circularidade mostrada); lei D1a = CONJECTURE declarada; grupo escada_local_sh0es"
+279847          elif c["id"] == "pantheon_beta":
+279848              c["rule"] = "A7_DEPENDENTE"; c["admissible"] = False
+279849              c["note"] = "grupo fundo_planck_desi: partilha o DESI DR1 BAO [REAL nos dois] e o fundo do Planck (R lido no Pantheon; no D1 V3 [DECLARADO no pipeline embutido d1_v3_pipeline.py]) com o D1 V3 (sigma %s > %s = sigma_lado do D1 V3, lidos) => AO LADO; z exibido, nao pontua" % (c.get("sigma"), side)
+279850          inv.append(c)
+279851      # (2) o D1 V3 real (v366), com o sigma do lado da previsao
+279852      add("d1_camb_v3_beta", "core.d1_camb_v3_real_v366 (Planck comprimido + DESI DR1; SH0ES ao lado; n_data = %s; result_sha16 %s)" % (d3.get("n_data"), d3.get("result_sha16")),
+279853          med, side, beta, 1, None if (num(side) and side < beta) else "A5_NAO_DISCRIMINANTE",
+279854          "medida direta de beta; sigma_lado = sigma_%s (a previsao esta %s da mediana); grupo fundo_planck_desi; o rito do canal gravou at_threshold = %s (banda no_limiar de prove_d1_camb_v3_real_v366: |z_sim - 3,0| < 0,1, sobre o z simetrico %s)"
+279855          % ("upper" if side == su else "lower", "acima" if (num(med) and beta > med) else "abaixo", d3.get("at_threshold"), d3.get("z_alpha_sqrt_e")),
+279856          extra={"sigma_symmetric": ss, "sigma_upper": su, "sigma_lower": sl, "sigma_side_used": "upper" if side == su else "lower",
+279857                 "rite_at_threshold": d3.get("at_threshold"), "rite_z_symmetric": d3.get("z_alpha_sqrt_e"), "rite_band_INPUT": "abs(z_sim - 3.0) < 0.1 (prove_d1_camb_v3_real_v366, banda no_limiar)",
+279858                 "mcmc_warning": "cadeia < 50 tau em %s de 4 parametros (core.d1_camb_v3_real_v366.autocorr)" % (d3.get("autocorr") or {}).get("params_below_50tau")})
+279859      # (3) os relogios (v369)
+279860      ct = V("clock_test_result_v369"); p1 = ct.get("P1") or {}
+279861      best = None
+279862      for pl in (p1.get("platforms") or []):
+279863          if num(pl.get("deficit_orders_5sigma_detect")) and (best is None or pl["deficit_orders_5sigma_detect"] < best["deficit_orders_5sigma_detect"]):
+279864              best = pl
+279865      add("clocks_P1_v369", "core.clock_test_result_v369.P1", None, None, None, 1, "A5_NAO_DISCRIMINANTE",
+279866          "NOT_FALSIFIED_UNDERPOWERED; deficit para deteccao a 5 sigma no melhor relogio (%s): %s ordens" % (best.get("id") if best else "n/d", ("%.2f" % best["deficit_orders_5sigma_detect"]) if best else "n/d"))
+279867      add("clocks_P2_v369", "core.clock_test_result_v369.P2", None, None, None, 1, "A11_CONDICIONAL_A_PARTICAO", "%s; particao %s" % ((ct.get("P2") or {}).get("verdict"), ct.get("partition_tag")))
+279868      add("clocks_P3_v369", "core.clock_test_result_v369.P3", None, None, None, 1, "A11_CONDICIONAL_A_PARTICAO", str((ct.get("P3") or {}).get("verdict")))
+279869      # (4) o piso dos vazios: V11 (cadeia corrente, unilateral) e V12 (bilateral, regime)
+279870      v11 = V("void_floor_v11"); pr11 = v11.get("primary") or {}
+279871      add("void_floor_v11", "core.void_floor_v11 (SDSS DR7 x VAST; replica independente de survey)", None, None, beta, 1, "A5_NAO_DISCRIMINANTE",
+279872          "%s; unilateral: r_c^cal = %s +- %s, L5 = %s >= beta; o LCDM raso tambem respeita o piso; alimenta as bandeiras experimentais do gate, nao a conjunta"
+279873          % (v11.get("verdict"), ("%.4f" % pr11["rhat_cal"]) if num(pr11.get("rhat_cal")) else "n/d", ("%.4f" % pr11["sigma"]) if num(pr11.get("sigma")) else "n/d", ("%.4f" % pr11["L5"]) if num(pr11.get("L5")) else "n/d"))
+279874      v12 = V("void_floor_v12"); pr12 = v12.get("primary") or {}
+279875      add("void_floor_v12", "core.void_floor_v12 (DESI DR1 LRG/ELG, bilateral)", None, None, beta, 1, "A5_NAO_DISCRIMINANTE",
+279876          "%s; SumN_q = %s (gate de contagem >= 25 reprovado): regime de nucleo vazio do tracador, nao mede beta" % (v12.get("verdict"), pr12.get("N_q")))
+279877      # (5) neutrinos: Sigma m_nu e a soma, superados pelo m2; N_eff sem sigma no core
+279878      add("neutrino_mass_sum", "core.neutrino_mass / core.neutrino_sum", None, None, None, 1, "A10_SUPERSEDIDO", "superado por NEUTRINO_M2_V2 (core.neutrino_mass.superseded_by)")
+279879      ne = (V("neff_channel").get("values") or {})
+279880      add("neff_channel", "core.neff_channel", None, None, ne.get("Neff_pred"), 1, "A9_SEM_INCERTEZA",
+279881          "N_eff previsto %s; o core registra so tensoes (%s / %s sigma, lidas de neff_channel.values), sem obs nem sigma; ressalva TGL-S no frozen" % (ne.get("Neff_pred"), ne.get("tensao_atual_best"), ne.get("tensao_atual_act_bbn")))
+279882      # (6) aguardando
+279883      add("nmc_shapiro", "core.nmc_shapiro", None, None, None, 1, "A6_AGUARDANDO", str(V("nmc_shapiro").get("verdict")))
+279884      add("coma_inverse_distance", "core.coma_inverse_distance", None, None, None, 1, "A6_AGUARDANDO",
+279885          "%s; a revelacao da v176 (TGL_COMA_REVEAL=1) NAO esta no core desta rodada [DECLARADO na memoria]; se entrar, vale A7 com h0_escada (escada local)" % V("coma_inverse_distance").get("verdict"))
+279886      # (7) aposentados e negativos
+279887      add("ga_mass_window", "um_absoluto.json ga_window_status", None, None, None, 1, "A3_APOSENTADO", "SCALE_SHADOW_OF_RETIRED_FORM__NOT_NONCIRCULAR_EVIDENCE (v98)")
+279888      add("sn_ia_chandrasekhar", "results.json sn_ia_chandrasekhar (Artigo A) -- chave NAO lida pelo um.py (grep = 0); entra so como nome", None, None, None, 1, "A9_SEM_INCERTEZA",
+279889          "deslocamento previsto de M_Ch por (1-beta)^(3/2) - 1 = %.3f%% (computado em beta runtime) [confere com rel_shift_pct -1,799 de A Ponte e o Um\\results.json, DECLARADO na nota, nao lido]; sem medida nem sigma no artefato; a face SN/redshift com medida e' pantheon_beta (A7)"
+279890          % (((1.0 - beta) ** 1.5 - 1.0) * 100.0))
+279891      # v392 (13/10/2026) AO LADO -- gerencia c1, em nome proprio [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RELATORIO_AUDITORIA_A_SN_C1.md
+279892      # sha16 b1fb8eef2fe1ed13, RECALCULO_A_SN.json sha16 0b708128e04b886b, lidos]: o rotulo 'deslocamento previsto' acima descreve uma formula RETIRADA como
+279893      # validacao (Custo l.3315; (1-beta)^(3/2) - 1 = -1,799 por cento em beta runtime): nao e' predicao. A ponte estelar (chi -> estado estelar) segue
+279894      # [OPEN]; o veredito da viabilidade e' VIABILIDADE_CONDICIONAL_PONTE_ESTELAR_OPEN (F8.2.SN1, RESULTADO_VIABILIDADE_R1.json sha16 976f67ffb80422db), sem
+279895      # sigma fisico. A classe A9 e a linha ficam como estavam; nada entra na conjunta. Lacuna de fidelidade: a estrutura dizia 'formula retirada / DECLARADO
+279896      # na nota'; o rotulo 'previsto' leu como predicao o que e' registro historico.
+279897      # (8) fatores de coerencia interna (nunca canais de natureza)
+279898      ev = V("evento2_audit"); evv = ev.get("values") or {}
+279899      add("mcmc_cruz_coherence", "core.evento2_audit", None, None, None, 1, "A12_COERENCIA_INTERNA_DECLARADA",
+279900          "declarado pelo operador (19/09/2026) como fator de coerencia interna; tautologia medida: ancoras com %s%% da Fisher; auto-confirmacao %s +- %s; %s"
+279901          % (evv.get("fisher_das_ancoras_pct"), evv.get("autoconfirmacao_beta"), evv.get("autoconfirmacao_sigma"), ev.get("verdict")), cls="INTERNAL_COHERENCE_FACTOR")
+279902      # --- a estatistica (as formulas da V2, inalteradas) ---
+279903      adm = [c for c in inv if c["admissible"] and c["class"] == "NATURE_CHANNEL" and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")) and c["sigma"] > 0]
+279904      base_by = (proto.get("effect_variable") or {}).get("baseline_by_channel", {})
+279905      for c in adm:
+279906          b = float(base_by.get(c["id"], 0.0)); c["baseline"] = b; c["eff_obs"] = c["obs"] - b; c["eff_pred"] = c["pred"] - b
+279907      det = [c for c in adm if (c["eff_obs"] > 0) == (c["eff_pred"] > 0) and abs(c["eff_obs"]) >= 2.0 * c["sigma"] and c["sigma"] < abs(c["eff_pred"])]
+279908      def p_channel(c, null, N):
+279909          kind, par = null.split(":")
+279910          if kind == "log_uniform":
+279911              W = math.log(float(par.replace("ln(", "").replace(")", "")))
+279912              if c["eff_obs"] <= 0 or c["eff_pred"] <= 0:
+279913                  return None
+279914              r = max(abs(math.log(c["eff_obs"] / c["eff_pred"])), c["sigma"] / abs(c["eff_obs"])); p = min(1.0, 2.0 * r / W)
+279915          else:
+279916              a = float(par)
+279917              if not (0.0 <= c["eff_pred"] <= a and 0.0 <= c["eff_obs"] <= a):
+279918                  return None
+279919              p = min(1.0, 2.0 * max(abs(c["eff_obs"] - c["eff_pred"]), c["sigma"]) / a)
+279920          return float(1.0 - (1.0 - p) ** max(1, int(N))) if p < 1.0 else 1.0
+279921      grid = []
+279922      for null in ("log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"):
+279923          for Nmode in ("declared", 1, 10):
+279924              ps = []; na = []
+279925              for c in det:
+279926                  N = c.get("n_forms", 1) if Nmode == "declared" else Nmode
+279927                  p = p_channel(c, null, N)
+279928                  (na if p is None else ps).append(c["id"] if p is None else (c["id"], p))
+279929              if na or not ps:
+279930                  grid.append({"null": null, "N": Nmode, "applicable": False, "not_applicable_channels": na}); continue
+279931              P_all = 1.0
+279932              for _, p in ps:
+279933                  P_all *= p
+279934              X = -2.0 * sum(math.log(max(p, 1e-300)) for _, p in ps)
+279935              grid.append({"null": null, "N": Nmode, "applicable": True, "per_channel": ps, "P_all": P_all, "fisher_X": X, "fisher_p": _jc_fisher_survival(X, len(ps))})
+279936      prim = next((g for g in grid if g["null"] == "log_uniform:ln(100)" and g["N"] == "declared"), None)
+279937      zs = []
+279938      for c in adm:
+279939          row = {"id": c["id"], "z_side": (c["pred"] - c["obs"]) / c["sigma"], "detected": c in det, "sigma_used": c["sigma"]}
+279940          if num(c.get("sigma_symmetric")):
 ````

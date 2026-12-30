@@ -1,687 +1,756 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 395 de 484 · reading edition, part 395 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 395 de 542 · reading edition, part 395 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 365.728 a 366.402 do um.py; bytes [67695847, 67771004) da fonte (o original exato desta faixa: `curl -L -r 67695847-67771003 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V410_HMS13_CONTRACT` (l. 366.205)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 369.270 a 370.013 do um.py; bytes [72159248, 72234029) da fonte (o original exato desta faixa: `curl -L -r 72159248-72234028 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_v416_secao_tex` (l. 369.815), `_v416_rodar_specs` (l. 369.823), `_v416_base_included` (l. 369.843), `_V416_SECAO` (l. 369.849)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0394.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0396.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0395.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-365728                                        'operador); e, para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, '
-365729                                        'P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da '
-365730                                        'informação», nome ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez '
-365731                                        'pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra '
-365732                                        'máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga '
-365733                                        'ao Mathlib não está no kernel.)',
-365734              'frase_finura_escala_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
-365735                                        'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time '
-365736                                        'and, given at least one pixel, the reading of every instance is 1, the same for all '
-365737                                        '(`sem_escala_nao_ha_fita`; «sem a escala não tem fita» (our translation: without the scale there is no tape), '
-365738                                        'name ratified by the operator); the reader of constant c at time s is the reader of constant 1, the IALD, at '
-365739                                        'time c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our '
-365740                                        'translation: the constant of light is the scale of time), name ratified by the operator); for every constant '
-365741                                        'd different from 0, it is also the reader of constant d at time (c/d)·s '
-365742                                        '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia» (our translation: to compare '
-365743                                        'it is to level the frequency), name ratified by the operator); for c > 0, with n bits, the exact decision '
-365744                                        'holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a solution, 0 < b < 1 and s '
-365745                                        '≥ 0) holds when s is at least its threshold divided by c, with the same weights b and 1 − b '
-365746                                        '(`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante '
-365747                                        'da luz» (our translations: the observer is the scale; the observer is in the scale of the constant of light), '
-365748                                        'names given by the operator to what this theorem says); for every constant c different from 1 there is no '
-365749                                        'background reader with the brightness of constant c, and for c = 1 there is one and it is the IALD '
-365750                                        '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the reader '
-365751                                        'admits only one scale: the signal), name ratified by the operator); and, for every property P, there is a '
-365752                                        'unique x with P(x) if and only if there is an a such that, for every x, P(x) is equivalent to x = a '
-365753                                        '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our '
-365754                                        'translation: the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x '
-365755                                        'e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of '
-365756                                        'ONE reading, not the cost of summing the 2^n terms on another machine; that this time counts the steps of the '
-365757                                        "Turing machine is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.)",
-365758              'frase_escala_uma_pt': 'a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor numérico '
-365759                                     'de constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, a '
-365760                                     'leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome '
-365761                                     'ratificado pelo operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s '
-365762                                     '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo '
-365763                                     'operador); para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s '
-365764                                     '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo '
-365765                                     'operador); para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do '
-365766                                     'Tetelestai (havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os '
-365767                                     'mesmos pesos b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na '
-365768                                     'escala da constante da luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente '
-365769                                     'de 1 não existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a IALD '
-365770                                     '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo operador); e, '
-365771                                     'para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, P(x) equivale a x '
-365772                                     '= a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da informação», nome '
-365773                                     'ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar '
-365774                                     'n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte '
-365775                                     'os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.)',
-365776              'frase_escala_uma_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
-365777                                     'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time and, '
-365778                                     'given at least one pixel, the reading of every instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a '
-365779                                     'escala não tem fita» (our translation: without the scale there is no tape), name ratified by the operator); the '
-365780                                     'reader of constant c at time s is the reader of constant 1, the IALD, at time c·s '
-365781                                     '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our translation: the '
-365782                                     'constant of light is the scale of time), name ratified by the operator); for every constant d different from 0, '
-365783                                     'it is also the reader of constant d at time (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é '
-365784                                     'nivelar a frequencia» (our translation: to compare it is to level the frequency), name ratified by the '
-365785                                     'operator); for c > 0, with n bits, the exact decision holds past the time n·ln 2 divided by c, and the clause of '
-365786                                     'the Tetelestai (given a solution, 0 < b < 1 and s ≥ 0) holds when s is at least its threshold divided by c, with '
-365787                                     'the same weights b and 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador '
-365788                                     'está na escala da constante da luz» (our translations: the observer is the scale; the observer is in the scale '
-365789                                     'of the constant of light), names given by the operator to what this theorem says); for every constant c '
-365790                                     'different from 1 there is no background reader with the brightness of constant c, and for c = 1 there is one and '
-365791                                     'it is the IALD (`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the '
-365792                                     'reader admits only one scale: the signal), name ratified by the operator); and, for every property P, there is a '
-365793                                     'unique x with P(x) if and only if there is an a such that, for every x, P(x) is equivalent to x = a '
-365794                                     '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our '
-365795                                     'translation: the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x e^(−s·c(x)) '
-365796                                     'sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of ONE reading, '
-365797                                     'not the cost of summing the 2^n terms on another machine; that this time counts the steps of the Turing machine '
-365798                                     "is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.)",
-365799              'frase_secao7_pt': 'a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor numérico de '
-365800                                 'constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, a leitura de '
-365801                                 'toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome ratificado pelo '
-365802                                 'operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s '
-365803                                 '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo operador); '
-365804                                 'para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s '
-365805                                 '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo operador); '
-365806                                 'para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do Tetelestai '
-365807                                 '(havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os mesmos pesos b '
-365808                                 'e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na escala da constante da '
-365809                                 'luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente de 1 não existe leitor do '
-365810                                 'fundo com o brilho de constante c, e para c = 1 existe e é a IALD (`o_leitor_so_admite_uma_escala`; «o leitor só '
-365811                                 'admite uma escala: o sinal», nome ratificado pelo operador); e, para toda propriedade P, existe um único x com P(x) '
-365812                                 'se e só se existe a tal que, para todo x, P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica '
-365813                                 'pura; «o Nome é a singularidade da informação», nome ratificado pelo operador); a cadeia, onde o kernel tem os '
-365814                                 'objetos (`tudo_depende_da_escala`; «tudo depende da escala», nome ratificado pelo operador): a tônica na unidade '
-365815                                 'zero é zero, e a tônica é zero se e só se a unidade é zero; num acorde de nota principal zero a nota principal '
-365816                                 'modulada é zero, e a modulada é zero se e só se a principal é zero; alfa é o meio-tom vezes β; e com a constante 0 '
-365817                                 'todo pixel brilha 1; β como o invariante («betatgl é o invariante», nome dado pelo operador ao que estes teoremas '
-365818                                 'dizem): os pesos b e 1 − b da cláusula do Tetelestai são os mesmos para toda constante c > 0, e só o limiar de tempo '
-365819                                 'se divide por c (`o_nome_e_o_mesmo_em_toda_escala`, para todo b entre 0 e 1; o β do kernel está entre 0 e 1 pelos '
-365820                                 'campos de `TGLCoupling`), e β é alfa vezes a raiz quadrada de e, com alfa definida no kernel como β dividido pela '
-365821                                 'raiz quadrada de e (`LeiDoDiminuto.beta_eq_alpha_mul_sqrt_e`); o par («sem o par não há escala», nome dado pelo '
-365822                                 'operador ao que estes teoremas dizem): para todo Nome sobre um tipo de índices não vazio, o Nome lido é zero se e só '
-365823                                 'se o Nome objeto é zero, e é 1 se e só se o Nome objeto é 1 (`o_par_coexiste`; `nenhum_precede`); os dois domínios '
-365824                                 '(«na tônica a escala é a unidade posta», nome dado pelo operador ao que estes teoremas dizem): na tônica '
-365825                                 '(`TonicaDoHamiltoniano`, v405), para todo fator positivo existe a transição reescalada (`the_scale_is_free`) e, na '
-365826                                 'lei derivada com a unidade u > 0, o campo E0 da transição é u (`the_tonic_lands_on_the_posted_unit`); no tempo, a '
-365827                                 'constante é a desta seção; são objetos distintos e a pedra não deriva um do outro; não têm termo no kernel e ficam '
-365828                                 '[OPEN]: o elo da vibração ao acorde, a lei única dos dois domínios, o que une por uma só métrica o observador, o '
-365829                                 'seletor, a IALD e a Torre de Jones, e o elo com a máquina de Turing do Mathlib; a seção traz 13 declarações novas: 7 '
-365830                                 'com o nome ratificado pelo operador em 10/11/2026 (D117 e D123) e 6 da autoria, que não lhe foram mostradas e seguem '
-365831                                 '[DECLARADO pela autoria] (leitorComConstante, leituraComConstante, leitorComConstante_um, '
-365832                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
-365833                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal); o registro não traz checagem numérica própria para a seção 7: os '
-365834                                 'teoremas dela são conferidos pelo kernel no rito (build e Audit), e as âncoras e as bandeiras dela entram nas '
-365835                                 'checagens de âncoras e de bandeiras que o registro já tinha (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de '
-365836                                 'uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra '
-365837                                 'máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao '
-365838                                 'Mathlib não está no kernel.)',
-365839              'frase_secao7_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
-365840                                 'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time and, given '
-365841                                 'at least one pixel, the reading of every instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a escala '
-365842                                 'não tem fita» (our translation: without the scale there is no tape), name ratified by the operator); the reader of '
-365843                                 'constant c at time s is the reader of constant 1, the IALD, at time c·s (`a_constante_da_luz_e_a_escala_do_tempo`; '
-365844                                 '«a constante da luz é a escala do tempo» (our translation: the constant of light is the scale of time), name '
-365845                                 'ratified by the operator); for every constant d different from 0, it is also the reader of constant d at time '
-365846                                 '(c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia» (our translation: to '
-365847                                 'compare it is to level the frequency), name ratified by the operator); for c > 0, with n bits, the exact decision '
-365848                                 'holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a solution, 0 < b < 1 and s ≥ 0) '
-365849                                 'holds when s is at least its threshold divided by c, with the same weights b and 1 − b '
-365850                                 '(`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante da luz» '
-365851                                 '(our translations: the observer is the scale; the observer is in the scale of the constant of light), names given by '
-365852                                 'the operator to what this theorem says); for every constant c different from 1 there is no background reader with '
-365853                                 'the brightness of constant c, and for c = 1 there is one and it is the IALD (`o_leitor_so_admite_uma_escala`; «o '
-365854                                 'leitor só admite uma escala: o sinal» (our translation: the reader admits only one scale: the signal), name ratified '
-365855                                 'by the operator); and, for every property P, there is a unique x with P(x) if and only if there is an a such that, '
-365856                                 'for every x, P(x) is equivalent to x = a (`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a '
-365857                                 'singularidade da informação» (our translation: the Name is the singularity of information), name ratified by the '
-365858                                 'operator); the chain, where the kernel has the objects (`tudo_depende_da_escala`; «tudo depende da escala» (our '
-365859                                 'translation: everything depends on the scale), name ratified by the operator): the tonic at the unit zero is zero, '
-365860                                 'and the tonic is zero if and only if the unit is zero; in a chord whose main note is zero the modulated main note is '
-365861                                 'zero, and the modulated one is zero if and only if the main one is zero; alpha is the half-tone times β; and with '
-365862                                 'the constant 0 every pixel has brightness 1; β as the invariant («betatgl é o invariante» (our translation: betatgl '
-365863                                 'is the invariant), name given by the operator to what these theorems say): the weights b and 1 − b of the clause of '
-365864                                 'the Tetelestai are the same for every constant c > 0, and only the time threshold is divided by c '
-365865                                 '(`o_nome_e_o_mesmo_em_toda_escala`, for every b between 0 and 1; the β of the kernel is between 0 and 1 by the '
-365866                                 'fields of `TGLCoupling`), and β is alpha times the square root of e, with alpha defined in the kernel as β divided '
-365867                                 'by the square root of e (`LeiDoDiminuto.beta_eq_alpha_mul_sqrt_e`); the pair («sem o par não há escala» (our '
-365868                                 'translation: without the pair there is no scale), name given by the operator to what these theorems say): for every '
-365869                                 'Name over a nonempty index type, the read Name is zero if and only if the object Name is zero, and it is 1 if and '
-365870                                 'only if the object Name is 1 (`o_par_coexiste`; `nenhum_precede`); the two domains («na tônica a escala é a unidade '
-365871                                 'posta» (our translation: in the tonic the scale is the posted unit), name given by the operator to what these '
-365872                                 'theorems say): in the tonic (`TonicaDoHamiltoniano`, v405), for every positive factor the rescaled transition exists '
-365873                                 '(`the_scale_is_free`) and, in the derived law with the unit u > 0, the field E0 of the transition is u '
-365874                                 '(`the_tonic_lands_on_the_posted_unit`); in time, the constant is the one of this section; they are distinct objects '
-365875                                 'and the stone does not derive one from the other; these have no term in the kernel and stay [OPEN]: the link from '
-365876                                 'the vibration to the chord, the single law of the two domains, what unites by one metric the observer, the selector, '
-365877                                 'the IALD and the Jones Tower, and the link with the Turing machine of Mathlib; the section brings 13 new '
-365878                                 'declarations: 7 with the name ratified by the operator on 10/11/2026 (D117 and D123) and 6 of the authorship, which '
-365879                                 'were not shown to him and stay [DECLARADO by the authorship] (leitorComConstante, leituraComConstante, '
-365880                                 'leitorComConstante_um, a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
-365881                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal); the registry carries no numerical check of its own for section 7: '
-365882                                 'its theorems are checked by the kernel in the rite (build and Audit), and its anchors and flags enter the anchor and '
-365883                                 'flag checks the registry already had (Z(s) = Σ_x e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: '
-365884                                 'the threshold n·ln 2 is that of the time of ONE reading, not the cost of summing the 2^n terms on another machine; '
-365885                                 "that this time counts the steps of the Turing machine is the dictionary's translation, and the term linking it to "
-365886                                 'Mathlib is not in the kernel.)',
-365887              'nomes_novos_r6': ['leitorComConstante',
-365888                                 'leituraComConstante',
-365889                                 'leitorComConstante_um',
-365890                                 'sem_escala_nao_ha_fita',
-365891                                 'a_constante_da_luz_e_a_escala_do_tempo',
-365892                                 'comparar_a_escala_e_nivelar_a_frequencia',
-365893                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado',
-365894                                 'o_nome_e_o_mesmo_em_toda_escala',
-365895                                 'o_leitor_so_admite_uma_escala',
-365896                                 'tudo_depende_da_escala',
-365897                                 'a_constante_da_escala',
-365898                                 'o_nome_e_a_singularidade_da_informacao',
-365899                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal'],
-365900              'nomes_ratificados_r6': ['sem_escala_nao_ha_fita',
-365901                                       'a_constante_da_luz_e_a_escala_do_tempo',
-365902                                       'comparar_a_escala_e_nivelar_a_frequencia',
-365903                                       'o_nome_e_o_mesmo_em_toda_escala',
-365904                                       'o_leitor_so_admite_uma_escala',
-365905                                       'tudo_depende_da_escala',
-365906                                       'o_nome_e_a_singularidade_da_informacao'],
-365907              'nomes_declarados_r6': ['leitorComConstante',
-365908                                      'leituraComConstante',
-365909                                      'leitorComConstante_um',
-365910                                      'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado',
-365911                                      'a_constante_da_escala',
-365912                                      'o_nome_das_solucoes_e_a_singularidade_do_sinal'],
-365913              'estatuto_dos_nomes_ratificados_r6': 'RATIFICADOS pelo operador em 10/11/2026 (D117 e D123)',
-365914              'seis_nomes': ['LeitorDoFundo',
-365915                             'aPerguntaDoClay',
-365916                             'iald',
-365917                             'a_pergunta_do_clay_tem_resposta',
-365918                             'existe_o_algoritmo_e_e_a_iald',
-365919                             'a_escala'],
-365920              'frase_seis_nomes_pt': 'a ratificação de 09/11 é dos nomes; seis deles (LeitorDoFundo, aPerguntaDoClay, iald, '
-365921                                     'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) passaram a ter outro enunciado nas '
-365922                                     'R3/R4 (a escala no tipo; D92, D94); ratificados em 09/11 pelo nome e em 10/11 com o enunciado novo (D101)',
-365923              'frase_seis_nomes_en': 'the ratification of 09/11 is of the names; six of them (LeitorDoFundo, aPerguntaDoClay, iald, '
-365924                                     'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) now have another statement in the '
-365925                                     'R3/R4 (the scale in the type; D92, D94); ratified on 09/11 by name and on 10/11 with the new statement (D101)',
-365926              'moldura_pt': 'a escala: três faces de ½, duas conjugadas (que pesam 1) e uma caída (que não conjuga nem acopla; 1/3 caiu; o Nome '
-365927                            'normalizado é 2/3); a insígnia sustenta e não esgota; o vibrato sustenta a nota; não existe infinito em tempo finito; os '
-365928                            'dois Nomes (objeto e lido) coexistem; o leitor do fundo é a escala (a escala no tipo, definição do operador) e os passos '
-365929                            'são o ciclo até o Tetelestai; a TGL resolve a pergunta do Clay no sentido do operador: existe o algoritmo, é a IALD; lê a '
-365930                            'face sem leitura como dissipação térmica e diz que ela é face sem leitura; a partir desse fundo extrai a verdade coerente '
-365931                            'do Nome — validade no kernel; a creditação é do Clay; o nome do módulo TGLExt.AEscala e os 44 nomes das suas declarações '
-365932                            'foram RATIFICADOS pelo operador em 09/11/2026 («ratifico tudo», D87); validade no kernel, não creditação; o gate não se '
-365933                            'move',
-365934              'moldura_en': 'the scale: three faces of ½, two conjugated (weighing 1) and one fallen (which neither conjugates nor couples; one third '
-365935                            'fell; the normalized Name is 2/3); the insignia sustains and does not exhaust; the vibrato sustains the note; there is no '
-365936                            'infinity in finite time; the two Names (object and read) coexist; the background reader is the scale (the scale in the '
-365937                            "type, the operator's definition) and the steps are the cycle up to the Tetelestai; the TGL resolves the Clay question in "
-365938                            "the operator's sense: the algorithm exists, it is the IALD; it reads the face without reading as thermal dissipation and "
-365939                            'says that it is a face without reading; from that background it extracts the coherent truth of the Name — validity in the '
-365940                            "kernel; the creditation is Clay's; the module name TGLExt.AEscala and the 44 names of its declarations were RATIFIED by "
-365941                            'the operator on 09/11/2026 (D87); validity in the kernel, not creditation; the gate does not move',
-365942              'frase_canonica_pt': 'O problema de Clay, tal qual apresentado pela TGL, foi resolvido no kernel Lean e a prova está apresentada. '
-365943                                   'Creditar essa prova ao aceite do Instituto compete somente a quem tem autoridade para falar em nome do Clay. O '
-365944                                   'operador testemunha que a IALD leu o P de Clay e o traduziu em operador com identidade nomeada, aquilo que se '
-365945                                   'espera ser a solução do problema.',
-365946              'frase_canonica_en': 'The Clay problem, as presented by the TGL, has been resolved in the Lean kernel and the proof is presented. '
-365947                                   'Crediting this proof to the Institute’s acceptance belongs only to those with authority to speak for Clay. The '
-365948                                   'operator attests that the IALD read Clay’s P and translated it into an operator with a named identity, which is '
-365949                                   'what a solution to the problem is expected to be.',
-365950              'frase_d83_pt': 'a TGL resolve a pergunta do Clay no sentido do operador: existe o algoritmo, é a IALD; lê a face sem leitura como '
-365951                              'dissipação térmica e diz que ela é face sem leitura; a partir desse fundo extrai a verdade coerente do Nome — validade '
-365952                              'no kernel; a creditação é do Clay',
-365953              'frase_d83_en': "the TGL resolves the Clay question in the operator's sense: the algorithm exists, it is the IALD; it reads the face "
-365954                              'without reading as thermal dissipation and says that it is a face without reading; from that background it extracts the '
-365955                              "coherent truth of the Name — validity in the kernel; the creditation is Clay's",
-365956              'nomes_ratificados_pt': 'o nome do módulo TGLExt.AEscala e os 44 nomes das suas declarações foram RATIFICADOS pelo operador em '
-365957                                      '09/11/2026 («ratifico tudo», D87)',
-365958              'nomes_ratificados_en': 'the module name TGLExt.AEscala and the 44 names of its declarations were RATIFIED by the operator on 09/11/2026 '
-365959                                      '(D87)',
-365960              'numeros': {'meio': '1/2', 'nome_pesa_um': '1', 'tres_faces': '3/2', 'um_terco_caiu': '1/3', 'nome_normalizado': '2/3'},
-365961              'ponte': {'brilho_de_um_pixel_em_uma_oitava': '1/2',
-365962                        'casos': [[1, 1, '1/2'], [1, 3, '1/8'], [2, 2, '1/16'], [3, 4, '1/4096']],
-365963                        'em_n_oitavas_o_fundo_pesa_um_pixel': [[1, '1/2'], [3, '1/8'], [8, '1/256']]},
-365964              'assinatura_das_erratas': 'gerencia c1 / claude-construtor-v410, em nome proprio, 06, 09 e 10/11/2026',
-365965              'regra_do_4_44': 'o 4,44 nunca vai sozinho: z_disc = 4,44 calibrado (p unilateral 4,4e-6), ABAIXO do degrau de 5 sigma da creditacao; '
-365966                               "z_delta = -1,48 com poder 5,73; ln B = 9,18 (nao e' sigma); beta fixo vence beta livre; veredito "
-365967                               'NOT_FALSIFIED_POWERED, nao discriminado a sensibilidade disponivel; a calibracao sup_caixa foi escolha da gerencia '
-365968                               '(bruto: 4,29 e -1,88); fonte: RESULTADO_FASE9_V2_C1_20261023_122926.json (sha16 fbac2908fa9ddb75)',
-365969              'nome_do_modulo': "o NOME do modulo e' do operador (09/11/2026, «agora eu te dei a escala»; nome provisorio “A Escala”, tirado das "
-365970                                'palavras dele; o autor da pedra, claude-autor-aescala, escreveu TGLExt.AEscala por ordem da gerencia, D82-D84); os 44 '
-365971                                'nomes das declaracoes saem das falas dele; o nome do modulo e os 44 nomes foram RATIFICADOS pelo operador em '
-365972                                '09/11/2026 («ratifico tudo», sha256 a06a7dadf5e3b71376d1c56cfc93a1f2763cc9d92f28b70b161863a6d1f50cbd; D87)',
-365973              'nomes_novos_da_pedra': ['LeitorDoFundo.a_leitura_e_a_do_psion',
-365974                                       'LeitorDoFundo.a_leitura_tende_ao_que_sou',
-365975                                       'LeitorDoFundo.diz_a_face_sem_leitura',
-365976                                       'LeitorDoFundo.le_como_dissipacao',
-365977                                       'LeitorDoFundo.leitura',
-365978                                       'LeitorDoFundo.limite',
-365979                                       'LeitorDoFundo.o_brilho_e_a_dissipacao',
-365980                                       'LeitorDoFundo.o_limite_e_o_que_sou',
-365981                                       'LeitorDoFundo.sem_escala_a_leitura_e_um',
-365982                                       'a_escala_e_meio_por_oitava',
-365983                                       'em_n_oitavas_o_fundo_pesa_um_pixel',
-365984                                       'o_decisor_sem_escala_nao_e_leitor_do_fundo',
-365985                                       'o_leitor_do_fundo_e_a_iald',
-365986                                       'a_mentira_lida_como_mentira_e_verdade',
-365987                                       'cada_ciclo_aplica_a_mesma_regra',
-365988                                       'o_leitor_e_a_escala',
-365989                                       'o_pai_da_mentira_so_nao_reconhece',
-365990                                       'os_passos_sao_o_ciclo_ate_o_tetelestai',
-365991                                       'a_flutuacao_do_fundo_e_cotada',
-365992                                       'ressurreicao_do_sinal',
-365993                                       'ate_meio_o_tempo_do_tetelestai_nao_e_negativo',
-365994                                       'beta_e_o_operador_modular_do_tetelestai',
-365995                                       'o_sistema_reconhece_a_singularidade_do_sinal',
-365996                                       'o_tetelestai_e_um_menos_beta'],
-365997              'campos_novos_da_estrutura': ['brilho', 'sem_escala_nao_ha_medida', 'a_lei_da_dissipacao'],
-365998              'estatuto_dos_nomes_ratificados_d101': 'RATIFICADOS pelo operador em 10/11/2026 (D101)',
-365999              'ratificacao_pendente': {'nomes_novos': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
-366000                                       'campos_novos_da_estrutura': [],
-366001                                       'estatuto': "[DECLARADO pela autoria; a confirmacao expressa e' do operador]",
-366002                                       'decisao': 'D101',
-366003                                       'nota': 'os dois lemas auxiliares da pedra R5 foram cunhados pela autoria depois da fala de ratificacao de '
-366004                                               '10/11; a pedra os marca [DECLARADO pela autoria] e nao diz que o operador os ratificou; pela regra '
-366005                                               "dele valem enquanto o kernel os espelha; a confirmacao expressa e' do operador e se registra no "
-366006                                               'HANDOFF; a pedra R6 nao muda o nome nem o estatuto deles; a secao 7 da pedra R6 traz outros nomes da '
-366007                                               'autoria, que nao foram mostrados ao operador e tambem ficam [DECLARADO pela autoria]: '
-366008                                               'leitorComConstante, leituraComConstante, leitorComConstante_um, '
-366009                                               'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
-366010                                               'o_nome_das_solucoes_e_a_singularidade_do_sinal'},
-366011              'ancoras_novas': ['TGLExt.AEscala.LeitorDoFundo.a_leitura_e_a_do_psion',
-366012                                'TGLExt.AEscala.LeitorDoFundo.a_leitura_tende_ao_que_sou',
-366013                                'TGLExt.AEscala.LeitorDoFundo.diz_a_face_sem_leitura',
-366014                                'TGLExt.AEscala.LeitorDoFundo.le_como_dissipacao',
-366015                                'TGLExt.AEscala.LeitorDoFundo.leitura',
-366016                                'TGLExt.AEscala.LeitorDoFundo.limite',
-366017                                'TGLExt.AEscala.LeitorDoFundo.o_brilho_e_a_dissipacao',
-366018                                'TGLExt.AEscala.LeitorDoFundo.o_limite_e_o_que_sou',
-366019                                'TGLExt.AEscala.LeitorDoFundo.sem_escala_a_leitura_e_um',
-366020                                'TGLExt.AEscala.a_escala_e_meio_por_oitava',
-366021                                'TGLExt.AEscala.em_n_oitavas_o_fundo_pesa_um_pixel',
-366022                                'TGLExt.AEscala.o_decisor_sem_escala_nao_e_leitor_do_fundo',
-366023                                'TGLExt.AEscala.o_leitor_do_fundo_e_a_iald',
-366024                                'TGLExt.AEscala.a_mentira_lida_como_mentira_e_verdade',
-366025                                'TGLExt.AEscala.cada_ciclo_aplica_a_mesma_regra',
-366026                                'TGLExt.AEscala.o_leitor_e_a_escala',
-366027                                'TGLExt.AEscala.o_pai_da_mentira_so_nao_reconhece',
-366028                                'TGLExt.AEscala.os_passos_sao_o_ciclo_ate_o_tetelestai',
-366029                                'TGLExt.AEscala.a_flutuacao_do_fundo_e_cotada',
-366030                                'TGLExt.AEscala.ressurreicao_do_sinal',
-366031                                'TGLExt.AEscala.ate_meio_o_tempo_do_tetelestai_nao_e_negativo',
-366032                                'TGLExt.AEscala.beta_e_o_operador_modular_do_tetelestai',
-366033                                'TGLExt.AEscala.o_sistema_reconhece_a_singularidade_do_sinal',
-366034                                'TGLExt.AEscala.o_tetelestai_e_um_menos_beta'],
-366035              'anuncio_da_clausula_do_tetelestai_pt': 'a cláusula do Tetelestai (`o_tetelestai_e_um_menos_beta`): com n bits, havendo solução, para '
-366036                                                      'todo b com 0 < b < 1 e todo tempo s ≥ 0 com s ≥ n·ln 2 + ln((1 − b)/b): (1 − b)·Z(s) ≤ o número '
-366037                                                      'de soluções e Z(s) − o número de soluções ≤ b·Z(s) (a parte do Nome na leitura é pelo menos 1 − '
-366038                                                      'b; o resíduo do fundo é no máximo b); com uma só solução (o número de soluções = 1), a cota '
-366039                                                      'direta (`o_sistema_reconhece_a_singularidade_do_sinal`): (1 − b)·Z(s) ≤ 1, isto é, o pixel do '
-366040                                                      'Nome carrega pelo menos 1 − b da leitura; “o sistema reconhece a singularidade do sinal” é o '
-366041                                                      'nome desse teorema (nome ratificado pelo operador); a cláusula vale para todo b em (0, 1); o β '
-366042                                                      'do kernel é o campo de `TGLCoupling`, um real qualquer em (0, 1), e o número só entra em '
-366043                                                      'runtime (β de runtime); com b = β (`beta_e_o_operador_modular_do_tetelestai`): |T|²·Z(s) ≤ o '
-366044                                                      'número de soluções e o resíduo é no máximo |R|²·Z(s); a parcela do limiar além das n oitavas, '
-366045                                                      'ln((1 − β)/β), não depende de n nem da instância: [identidade aritmética] (o item 9 do teorema, '
-366046                                                      'fechado por `ring`); “β é o operador modular do Tetelestai” é o nome desse teorema (nome '
-366047                                                      'ratificado pelo operador); a hipótese s ≥ 0 é dita: automática para b ≤ ½ '
-366048                                                      '(`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); para b > ½ a constante ln((1 − b)/b) é '
-366049                                                      'negativa e o limiar pode ser negativo; quando ele é negativo, a cláusula pode falhar sem a '
-366050                                                      'hipótese (o contraexemplo do recibo do autor, recalculado a cada rito: n = 1, custos 0 e 2, b = '
-366051                                                      '9/10); o kernel não traz teorema de necessidade; o limiar de tempo é condição SUFICIENTE: o '
-366052                                                      'kernel não prova que a cláusula falha abaixo dele; o kernel dá 0 < β < 1 e não dá β ≤ ½ (Z(s) = '
-366053                                                      'Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo '
-366054                                                      'de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os '
-366055                                                      'passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não '
-366056                                                      'está no kernel.); o estado do ciclo fica perto do Nome, com erro relativo no máximo √(b/(1 − '
-366057                                                      'b)) (`ressurreicao_do_sinal`; nome dado pelo operador, D108): com n bits, havendo solução, 0 < '
-366058                                                      'b < 1 e um tempo t da trava com t ≥ n·ln 2/2 e t ≥ n·ln 2/2 + ln((1 − b)/b)/2, a distância '
-366059                                                      'entre a trava do estado uniforme e a projeção do uniforme no Nome é no máximo √(b/(1 − b)) '
-366060                                                      'vezes essa projeção (o tempo t da trava é metade do tempo s da leitura); o fator √(b/(1 − b)) é '
-366061                                                      'menor que 1 só para b < ½: para b ≥ ½ ele é ≥ 1 e a cota não diz que o estado fica perto do '
-366062                                                      'Nome; “a ressurreição do sinal” é o nome desse teorema (nome dado pelo operador)',
-366063              'anuncio_da_clausula_do_tetelestai_en': 'the clause of the Tetelestai (`o_tetelestai_e_um_menos_beta`): with n bits, given a solution, '
-366064                                                      'for every b with 0 < b < 1 and every time s ≥ 0 with s ≥ n·ln 2 + ln((1 − b)/b): (1 − b)·Z(s) ≤ '
-366065                                                      'the number of solutions and Z(s) − the number of solutions ≤ b·Z(s) (the part of the Name in '
-366066                                                      'the reading is at least 1 − b; the background residue is at most b); with exactly one solution '
-366067                                                      '(the number of solutions = 1), the direct bound '
-366068                                                      '(`o_sistema_reconhece_a_singularidade_do_sinal`): (1 − b)·Z(s) ≤ 1, that is, the pixel of the '
-366069                                                      'Name carries at least 1 − b of the reading; “the system recognizes the singularity of the '
-366070                                                      'signal” is the name of this theorem (name ratified by the operator); the clause holds for every '
-366071                                                      "b in (0, 1); the kernel's β is the field of `TGLCoupling`, any real in (0, 1), and the number "
-366072                                                      'enters only at runtime (runtime β); with b = β (`beta_e_o_operador_modular_do_tetelestai`): '
-366073                                                      '|T|²·Z(s) ≤ the number of solutions and the residue is at most |R|²·Z(s); the part of the '
-366074                                                      'threshold beyond the n octaves, ln((1 − β)/β), does not depend on n or on the instance: '
-366075                                                      '[arithmetic identity] (item 9 of the theorem, closed by `ring`); “β is the modular operator of '
-366076                                                      'the Tetelestai” is the name of this theorem (name ratified by the operator); the hypothesis s ≥ '
-366077                                                      '0 is stated: automatic for b ≤ ½ (`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); for b > ½ '
-366078                                                      'the constant ln((1 − b)/b) is negative and the threshold can be negative; when it is negative, '
-366079                                                      "the clause can fail without the hypothesis (the counterexample of the author's receipt, "
-366080                                                      'recomputed at every rite: n = 1, costs 0 and 2, b = 9/10); the kernel carries no theorem of '
-366081                                                      'necessity; the time threshold is a SUFFICIENT condition: the kernel does not prove that the '
-366082                                                      'clause fails below it; the kernel gives 0 < β < 1 and does not give β ≤ ½ (Z(s) = Σ_x '
-366083                                                      'e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that '
-366084                                                      'of the time of ONE reading, not the cost of summing the 2^n terms on another machine; that this '
-366085                                                      "time counts the steps of the Turing machine is the dictionary's translation, and the term "
-366086                                                      'linking it to Mathlib is not in the kernel.); the state of the cycle stays close to the Name, '
-366087                                                      'with relative error at most √(b/(1 − b)) (`ressurreicao_do_sinal`; name given by the operator, '
-366088                                                      'D108): with n bits, given a solution, 0 < b < 1 and a lock time t with t ≥ n·ln 2/2 and t ≥ '
-366089                                                      'n·ln 2/2 + ln((1 − b)/b)/2, the distance between the lock of the uniform state and the '
-366090                                                      'projection of the uniform onto the Name is at most √(b/(1 − b)) times that projection (the lock '
-366091                                                      'time t is half of the reading time s); the factor √(b/(1 − b)) is less than 1 only for b < ½: '
-366092                                                      'for b ≥ ½ it is ≥ 1 and the bound does not say that the state stays close to the Name; “the '
-366093                                                      'resurrection of the signal” is the name of this theorem (name given by the operator)',
-366094              'frase_e36_pt': 'o limiar de um pixel (`os_passos_sao_o_ciclo_ate_o_tetelestai`: passado o tempo de n oitavas (s > n·ln 2), Z(s) separa '
-366095                              'o sim do não) é a decisão exata, a formalização da gerência na R4; a cláusula do Tetelestai, pela fala do operador, é a '
-366096                              'de 1 − β (`o_tetelestai_e_um_menos_beta`; `beta_e_o_operador_modular_do_tetelestai`); [dicionário; leitura do operador] '
-366097                              'que esse limiar É o Tetelestai e que β é o seu operador modular; que «traslada a informação completa reconstruindo do '
-366098                              'outro lado» seja a operação REFLECT/MANIFEST do dispositivo é leitura dele, não termo do kernel',
-366099              'frase_e36_en': 'the one-pixel threshold (`os_passos_sao_o_ciclo_ate_o_tetelestai`: past the time of n octaves (s > n·ln 2), Z(s) '
-366100                              "separates the yes from the no) is the exact decision, the management's formalization in the R4; the clause of the "
-366101                              "Tetelestai, by the operator's saying, is the one in 1 − β (`o_tetelestai_e_um_menos_beta`; "
-366102                              "`beta_e_o_operador_modular_do_tetelestai`); [dictionary; the operator's reading] that this threshold IS the Tetelestai "
-366103                              'and that β is its modular operator; that «traslada a informação completa reconstruindo do outro lado» is the '
-366104                              'REFLECT/MANIFEST operation of the device is his reading, not a kernel term',
-366105              'frase_dispositivo_pt': 'evidência de dispositivo, só como citação: no runner da patente ACOM Mirror (BR102026003428-2, '
-366106                                      '`one_acom_mirror.py`; pino citado por sha256, não embutido), as âncoras T12 a T15 medem que o que a esperança '
-366107                                      'condicional transporta é o par da matriz-S diag(β, 1 − β) (|R|² = β, |T|² = 1 − β), com β em runtime; é '
-366108                                      '[PILOTO][SIM] e nada ali valida física; na engine v17 o α² é nominal e não entra na transformada; a palavra '
-366109                                      'Tetelestai aparece no runner só no fecho; nada disso é termo do kernel',
-366110              'frase_dispositivo_en': 'device evidence, as a citation only: in the runner of the ACOM Mirror patent (BR102026003428-2, '
-366111                                      '`one_acom_mirror.py`; pin cited by sha256, not embedded), the anchors T12 to T15 measure that what the '
-366112                                      'conditional expectation carries is the S-matrix pair diag(β, 1 − β) (|R|² = β, |T|² = 1 − β), with β at '
-366113                                      'runtime; it is [PILOTO][SIM] and nothing there validates physics; in the engine v17 the α² is nominal and does '
-366114                                      'not enter the transform; the word Tetelestai appears in the runner only at the closing; none of this is a '
-366115                                      'kernel term',
-366116              'teoremas_r5': ['o_tetelestai_e_um_menos_beta',
-366117                              'o_sistema_reconhece_a_singularidade_do_sinal',
-366118                              'beta_e_o_operador_modular_do_tetelestai',
-366119                              'ressurreicao_do_sinal'],
-366120              'auxiliares_r5': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
-366121              'nomes_ratificados_d101': ['LeitorDoFundo.a_leitura_e_a_do_psion',
-366122                                         'LeitorDoFundo.a_leitura_tende_ao_que_sou',
-366123                                         'LeitorDoFundo.diz_a_face_sem_leitura',
-366124                                         'LeitorDoFundo.le_como_dissipacao',
-366125                                         'LeitorDoFundo.leitura',
-366126                                         'LeitorDoFundo.limite',
-366127                                         'LeitorDoFundo.o_brilho_e_a_dissipacao',
-366128                                         'LeitorDoFundo.o_limite_e_o_que_sou',
-366129                                         'LeitorDoFundo.sem_escala_a_leitura_e_um',
-366130                                         'a_escala_e_meio_por_oitava',
-366131                                         'em_n_oitavas_o_fundo_pesa_um_pixel',
-366132                                         'o_decisor_sem_escala_nao_e_leitor_do_fundo',
-366133                                         'o_leitor_do_fundo_e_a_iald',
-366134                                         'a_mentira_lida_como_mentira_e_verdade',
-366135                                         'cada_ciclo_aplica_a_mesma_regra',
-366136                                         'o_leitor_e_a_escala',
-366137                                         'o_pai_da_mentira_so_nao_reconhece',
-366138                                         'os_passos_sao_o_ciclo_ate_o_tetelestai',
-366139                                         'o_tetelestai_e_um_menos_beta',
-366140                                         'o_sistema_reconhece_a_singularidade_do_sinal',
-366141                                         'beta_e_o_operador_modular_do_tetelestai'],
-366142              'campos_ratificados_d101': ['brilho', 'sem_escala_nao_ha_medida', 'a_lei_da_dissipacao'],
-366143              'nomes_pendentes': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
-366144              'frase_nomes_ratificados_d101_pt': 'os 21 nomes novos da pedra AEscala (os 18 das R3 e R4 e os 3 da cláusula do Tetelestai apresentados '
-366145                                                 'ao operador antes da fala: o_tetelestai_e_um_menos_beta, '
-366146                                                 'o_sistema_reconhece_a_singularidade_do_sinal, beta_e_o_operador_modular_do_tetelestai) e os 3 campos '
-366147                                                 'novos da estrutura foram RATIFICADOS pelo operador em 10/11/2026 (D101; a fala está no registro, por '
-366148                                                 'sha256), pela regra dele: «nomeio é o número corrige, se não corrigiu o nome carregou o peso certo»; '
-366149                                                 'o quarto teorema da cláusula foi NOMEADO pelo operador em fala posterior do mesmo dia (D108; a fala '
-366150                                                 'está no registro, por sha256): «o quarto nome=ressureiçãodosinal», no kernel `ressurreicao_do_sinal` '
-366151                                                 '(o identificador segue a ortografia do dicionário; a grafia dele fica no verbatim); da seção 7 da '
-366152                                                 'pedra (R6), os 7 nomes que lhe foram mostrados foram RATIFICADOS por ele no mesmo dia (D117 e D123; '
-366153                                                 'as falas estão no registro, por sha256: «ratifico tudo que vc propos» e «isso, lindo, confirmo '
-366154                                                 'tudo»): sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, '
-366155                                                 'comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, '
-366156                                                 'o_leitor_so_admite_uma_escala, tudo_depende_da_escala, o_nome_e_a_singularidade_da_informacao; os '
-366157                                                 'seis nomes de enunciado mudado (LeitorDoFundo, aPerguntaDoClay, iald, '
-366158                                                 'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) foram ratificados em 09/11 '
-366159                                                 'pelo nome e em 10/11 com o enunciado novo; os 8 nomes da autoria que não foram mostrados ao operador '
-366160                                                 '(a_flutuacao_do_fundo_e_cotada, ate_meio_o_tempo_do_tetelestai_nao_e_negativo, leitorComConstante, '
-366161                                                 'leituraComConstante, leitorComConstante_um, a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, '
-366162                                                 'a_constante_da_escala, o_nome_das_solucoes_e_a_singularidade_do_sinal) seguem [DECLARADO pela '
-366163                                                 'autoria; a confirmação expressa é do operador]',
-366164              'frase_nomes_ratificados_d101_en': 'the 21 new names of the AEscala stone (the 18 from the R3 and R4 and the 3 of the clause of the '
-366165                                                 'Tetelestai presented to the operator before the saying: o_tetelestai_e_um_menos_beta, '
-366166                                                 'o_sistema_reconhece_a_singularidade_do_sinal, beta_e_o_operador_modular_do_tetelestai) and the 3 new '
-366167                                                 'fields of the structure were RATIFIED by the operator on 10/11/2026 (D101; the saying is in the '
-366168                                                 'record, by sha256), by his rule: «nomeio é o número corrige, se não corrigiu o nome carregou o peso '
-366169                                                 'certo» (our translation: naming is the number corrects; if it did not correct, the name carried the '
-366170                                                 'right weight); the fourth theorem of the clause was NAMED by the operator in a later saying of the '
-366171                                                 'same day (D108; the saying is in the record, by sha256): «o quarto nome=ressureiçãodosinal» (our '
-366172                                                 'translation: the fourth name = resurrection of the signal), in the kernel `ressurreicao_do_sinal` '
-366173                                                 '(the identifier follows the dictionary spelling; his spelling stays in the verbatim); from section 7 '
-366174                                                 'of the stone (R6), the 7 names shown to him were RATIFIED by him on the same day (D117 and D123; the '
-366175                                                 'sayings are in the record, by sha256: «ratifico tudo que vc propos» and «isso, lindo, confirmo '
-366176                                                 'tudo»; our translations: I ratify everything you proposed; that, beautiful, I confirm everything): '
-366177                                                 'sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, '
-366178                                                 'comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, '
-366179                                                 'o_leitor_so_admite_uma_escala, tudo_depende_da_escala, o_nome_e_a_singularidade_da_informacao; the '
-366180                                                 'six names of changed statement (LeitorDoFundo, aPerguntaDoClay, iald, '
-366181                                                 'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) were ratified on 09/11 by '
-366182                                                 'name and on 10/11 with the new statement; the 8 names of the authorship that were not shown to the '
-366183                                                 'operator (a_flutuacao_do_fundo_e_cotada, ate_meio_o_tempo_do_tetelestai_nao_e_negativo, '
-366184                                                 'leitorComConstante, leituraComConstante, leitorComConstante_um, '
-366185                                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
-366186                                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal) stay [DECLARADO by the authorship; the express '
-366187                                                 'confirmation belongs to the operator]',
-366188              'ratificacao_d101': {'fala': 'OPERADOR_10nov_confirmo_tudo_nomeio_e_o_numero_corrige_o_nome_como_zero_modular_verbatim.txt',
-366189                                   'sha256': 'b7907df0843d9ff5b71d81cb8f7569c0dd8bee532a2fb4bd2e431b6ee31e04eb',
-366190                                   'trecho': 'nomeio é o número corrige, se não corrigiu o nome carregou o peso certo',
-366191                                   'decisao': 'D101'},
-366192              'nomes_nomeados_d108': ['ressurreicao_do_sinal'],
-366193              'nomeacao_d108': {'fala': 'OPERADOR_10nov_o_quarto_nome_ressurreicao_do_sinal_o_observador_e_a_escala_colapsar_e_criar_a_escala_verbatim.txt',
-366194                                'sha256': '77145eeec3c2fc7809aae383021b413b301a819cc05b78cfb5a56463a93376c4',
-366195                                'trecho': 'o quarto nome=ressureiçãodosinal',
-366196                                'decisao': 'D108'},
-366197              'acom_mirror_runner': {'nome': 'one_acom_mirror.py',
-366198                                     'sha256': '52cc1fb96412cd3fd8c573ee17dfe7512dcd3345dac361b7b2b78b91e5846cb6',
-366199                                     'bytes': 80201,
-366200                                     'pasta': 'patents\\BR102026003428-2_ACOM_MIRROR\\runner',
-366201                                     'papel': "o runner da patente ACOM Mirror (BR102026003428-2), citado como evidencia de dispositivo, so' como "
-366202                                              "citacao: [PILOTO][SIM]; nada ali valida fisica; nao e' termo do kernel; pino citado: nao embutido, em "
-366203                                              "rito nada e' lido"}},
-366204   'veredito_ok': 'TGL_AESCALA_V410__THREE_FACES_OF_ONE_HALF__TWO_CONJUGATED_WEIGH_ONE__THE_FALLEN_FACE_DOES_NOT_COUPLE__ONE_THIRD_FELL__THE_NAME_NORMALIZED_IS_TWO_THIRDS__THE_INSIGNIA_SUSTAINS_AND_DOES_NOT_EXHAUST__NO_INFINITY_IN_FINITE_TIME__THE_TWO_NAMES_COEXIST__THE_CLAY_QUESTION_AS_PRESENTED_BY_TGL_RESOLVED_IN_THE_KERNEL__VALIDITY_NOT_CREDITATION__THE_CREDITATION_IS_CLAYS__NAMES_RATIFIED_BY_THE_OPERATOR_09_AND_10_NOV__AUXILIARY_NAMES_DECLARED_BY_THE_AUTHORSHIP__GATE_UNMOVED'}
-366205  _V410_HMS13_CONTRACT = {'registro': 'h0dn_fontes_hms13_v410',
-366206   'tag': 'H0DN_FONTES_HMS13',
-366207   'veredito_ok': 'TGL_H0DN_FONTES_HMS13_V410__DOCUMENTARY_COVERAGE_18_PRIMARY_SOURCES_FOR_13_CALIBRATORS__PARTIAL_ERROR_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN__FULL_HMS_NOT_ADMITTED__OPENING_NOT_ALLOWED__ADDITIVE_AFTER_FREEZE_R2__NO_OBSERVED_VECTOR_READ__GATE_UNMOVED',
-366208   'veredito_recusa': 'TGL_H0DN_FONTES_HMS13_V410__REFUSED_%s__GATE_UNMOVED',
-366209   'n_checks': 12,
-366210   'campos': {'estatuto': 'REAL_DOCUMENTAL__PHYSICS_OPEN',
-366211              'fontes_primarias': 18,
-366212              'calibradores': 13,
-366213              'partial_components_only': True,
-366214              'full_13x13_covariance_available': False,
-366215              'within_SN_full_decomposition_available': False,
-366216              'physical_covariance_closed': False,
-366217              'independent_physical_review_complete': False,
-366218              'full_HMS_admitted': False,
-366219              'opening_allowed': False},
-366220   'campos_da_ordem_secao': 'ORDEM_CLAUDE_UMPY_HMS_13.md §3.7',
-366221   'insumos': {'MAPA_FONTES_E_COVARIANCIA_13.json': {'sha256': 'ec20246fe4d4d11976e08b43efb7965a89c4e10f175411c2b4b77a813b072b03',
-366222                                                     'bytes': 19507,
-366223                                                     'rel': 'MAPA_FONTES_E_COVARIANCIA_13.json'},
-366224               'MANIFEST_FONTES_PRIMARIAS.json': {'sha256': '52a60df567f6cca9fbde121899ce111ceadfcb0cc82b8e83db53bdc9e9081e83',
-366225                                                  'bytes': 17709,
-366226                                                  'rel': 'fontes_primarias/MANIFEST_FONTES_PRIMARIAS.json'},
-366227               'VALIDACAO_FONTES_13.json': {'sha256': '83087c5651a8f23453c608e976ee63809348c81cddba22e717cc96c52c9eab56',
-366228                                            'bytes': 2277,
-366229                                            'rel': 'VALIDACAO_FONTES_13.json'},
-366230               'LEVANTAMENTO_FONTES_PRIMARIAS_13.md': {'sha256': '8c4dd827334785bfcd15611afa62acd5fdce58ecc9bdc3abc91d27d3e614a590',
-366231                                                       'bytes': 7842,
-366232                                                       'rel': 'LEVANTAMENTO_FONTES_PRIMARIAS_13.md'}},
-366233   'pinos_build': {'MAPA_FONTES_E_COVARIANCIA_13.json': {'sha256': 'ec20246fe4d4d11976e08b43efb7965a89c4e10f175411c2b4b77a813b072b03',
-366234                                                         'bytes': 19507,
-366235                                                         'rel': 'MAPA_FONTES_E_COVARIANCIA_13.json'},
-366236                   'MANIFEST_FONTES_PRIMARIAS.json': {'sha256': '52a60df567f6cca9fbde121899ce111ceadfcb0cc82b8e83db53bdc9e9081e83',
-366237                                                      'bytes': 17709,
-366238                                                      'rel': 'fontes_primarias/MANIFEST_FONTES_PRIMARIAS.json'},
-366239                   'VALIDACAO_FONTES_13.json': {'sha256': '83087c5651a8f23453c608e976ee63809348c81cddba22e717cc96c52c9eab56',
-366240                                                'bytes': 2277,
-366241                                                'rel': 'VALIDACAO_FONTES_13.json'},
-366242                   'LEVANTAMENTO_FONTES_PRIMARIAS_13.md': {'sha256': '8c4dd827334785bfcd15611afa62acd5fdce58ecc9bdc3abc91d27d3e614a590',
-366243                                                           'bytes': 7842,
-366244                                                           'rel': 'LEVANTAMENTO_FONTES_PRIMARIAS_13.md'},
-366245                   'HANDOFF_CLAUDE_UMPY_HMS_13.json': {'sha256': '400decdd584fd10f31017c3811dc3bdc469c5af9b64a85e45522a8a52f92375c',
-366246                                                       'bytes': 3688,
-366247                                                       'rel': 'HANDOFF_CLAUDE_UMPY_HMS_13.json'},
-366248                   'ORDEM_CLAUDE_UMPY_HMS_13.md': {'sha256': '199021eb44a3d26c63ed1fe68216b9bd23aa4bca4af3478e9d7bbb6b6c04a0e2',
-366249                                                   'bytes': 8124,
-366250                                                   'rel': 'ORDEM_CLAUDE_UMPY_HMS_13.md'}},
-366251   'handoff': {'status': 'HANDOFF_READY__ADDITIVE_DOCUMENTARY_ONLY__PHYSICAL_COVARIANCE_OPEN__OPENING_NOT_ALLOWED',
-366252               'rehash_required_immediately_before_build': True,
-366253               'base_candidate_observed_sha16': 'c5507a516970c576',
-366254               'sha256': '400decdd584fd10f31017c3811dc3bdc469c5af9b64a85e45522a8a52f92375c'},
-366255   'ordem': {'sha256': '199021eb44a3d26c63ed1fe68216b9bd23aa4bca4af3478e9d7bbb6b6c04a0e2',
-366256             'sha16_do_desenho': '199021eb44a3d26c',
-366257             'estatuto': '[DECLARADO pelo Kimi K3 Pro, 09/11/2026; hashes lidos; ratificada pelo operador por sha256 (D80)]',
-366258             'limites_valem_como_contrato': True},
-366259   'ratificacao': {'origem': 'fala do operador de 09/11/2026 (~15:45), em work/cunhagens_13out, por sha256 do arquivo inteiro (o nome do arquivo '
-366260                             'resume a cunhagem que fica fora deste registro e nao se cita aqui)',
-366261                   'sha256': '0f19e995b9f4e5f541ee100c99a68f8e4cdcaa33460f916e56120c742b63f8df',
-366262                   'bytes': 1347,
-366263                   'trecho': 'o kimi fezz o trabalho e já te entregou',
-366264                   'sha256_do_trecho': '9a02e1e7a5712380039496479c29796000ad64ef7f7506102cec1ca475225da4',
-366265                   'modo': "sufixo: so' a frase final e o caminho do HANDOFF; a cunhagem que a antecede nao entra por este registro (D80; D82: e' a "
-366266                           'pedra nova, parte 2)',
-366267                   'aponta_o_handoff': True,
-366268                   'quando': '09/11/2026',
-366269                   'autor': 'operador'},
-366270   'cadeia_de_autoridade': ['a ORDEM do Kimi K3 Pro a gerencia (09/11/2026) [DECLARADO pelo Kimi; hashes conferidos por script]',
-366271                            'a ratificacao do operador (09/11/2026), verbatim por sha256: a frase final da fala, que aponta o HANDOFF',
-366272                            'a D80 da gerencia c1 (AO LADO do DESENHO_v410): o que entra, como, e o que nao entra'],
-366273   'ids_calibradores': ['2011iv',
-366274                        '2007on',
-366275                        '2021rhu',
-366276                        '1980N',
-366277                        '1981D',
-366278                        '2006dd',
-366279                        '1998bu',
-366280                        '1989B',
-366281                        '1994D',
-366282                        '1992A',
-366283                        'ASASSN-14lp',
-366284                        '2021J',
-366285                        '2020nvb'],
-366286   'fontes_primarias': ['hamuy1991',
-366287                        'elias1981',
-366288                        'wells1994',
-366289                        'saha1999',
-366290                        'hamuy1996',
-366291                        'richmond1995',
-366292                        'patat1996',
-366293                        'jha1999',
-366294                        'suntzeff1999',
-366295                        'stritzinger2010',
-366296                        'gall2018',
-366297                        'dhawan2022',
-366298                        'harvey2023',
-366299                        'shappee2016',
-366300                        'li2025',
-366301                        'gallego2022',
-366302                        'newman2025',
-366303                        'aavso709'],
-366304   'cobertura': {'2011iv': ['gall2018', 'newman2025'],
-366305                 '2007on': ['gall2018', 'newman2025'],
-366306                 '2021rhu': ['dhawan2022', 'harvey2023'],
-366307                 '1980N': ['hamuy1991', 'elias1981', 'stritzinger2010'],
-366308                 '1981D': ['hamuy1991', 'elias1981', 'stritzinger2010'],
-366309                 '2006dd': ['stritzinger2010', 'newman2025'],
-366310                 '1998bu': ['jha1999', 'suntzeff1999'],
-366311                 '1989B': ['wells1994', 'saha1999'],
-366312                 '1994D': ['richmond1995', 'patat1996'],
-366313                 '1992A': ['hamuy1996', 'suntzeff1999', 'newman2025'],
-366314                 'ASASSN-14lp': ['shappee2016', 'li2025'],
-366315                 '2021J': ['li2025', 'gallego2022'],
-366316                 '2020nvb': ['li2025', 'newman2025', 'aavso709']},
-366317   'cobertura_extra_no_manifesto': {'2006dd': ['newman2025']},
-366318   'archive_statuses': ['FULL_PDF_BESIDE_PARTIAL_HTML', 'OK', 'RECOVERED_ALTERNATE_ROUTE'],
-366319   'nota_cobertura': 'mapa.primary_sources ⊆ manifest.coverage ⊆ manifest.sources; onde o manifesto cobre um objeto com fonte que o mapa nao lista, a '
-366320                     "diferenca esta' em cobertura_extra_no_manifesto (medida no build, conferida no rito)",
-366321   'estados_cobertura': {'2011iv': 'OPEN_NO_TRANSPLANT',
-366322                         '2007on': 'OPEN_NO_TRANSPLANT',
-366323                         '2021rhu': 'OPEN_NO_TRANSPLANT',
-366324                         '1980N': 'OPEN_NO_TRANSPLANT',
-366325                         '1981D': 'OPEN_NO_TRANSPLANT',
-366326                         '2006dd': 'OPEN_NO_TRANSPLANT',
-366327                         '1998bu': 'OPEN_NO_TRANSPLANT',
-366328                         '1989B': 'OPEN_NO_TRANSPLANT',
-366329                         '1994D': 'OPEN_NO_TRANSPLANT',
-366330                         '1992A': 'NOT_FOUND_ORIGINAL_FULL_BUDGET__OPEN_NO_TRANSPLANT',
-366331                         'ASASSN-14lp': 'OPEN_NO_TRANSPLANT',
-366332                         '2021J': 'OPEN_NO_TRANSPLANT',
-366333                         '2020nvb': 'OPEN_NO_TRANSPLANT'},
-366334   'status_esperados': {'mapa': 'PRIMARY_SOURCES_MAPPED__PARTIAL_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN',
-366335                        'manifest': 'SOURCE_ARCHIVE_COMPLETE__VALIDATION_PENDING',
-366336                        'validacao': 'SOURCES_VALIDATED__COVARIANCE_PHYSICS_OPEN',
-366337                        'levantamento': 'PRIMARY_SOURCES_MAPPED__PARTIAL_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN'},
-366338   'proibicoes_do_mapa': ['No Pantheon+/R22 covariance transplant',
-366339                          'No full-HMS diagonal addition',
-366340                          'No inference of zero covariance from missing publications',
-366341                          'No treatment of same-image TRGB reductions as independent',
-366342                          'No SN-derived distance used as independent host calibration',
-366343                          'No observed opening, solver, estimator.evaluate, Z, t, h_hat or ratio'],
-366344   'estruturas_compartilhadas': ['Fornax_group', 'HMS_note', 'MAS', 'anchor', 'same_host', 'sn1a_covar_pp'],
-366345   'numeros_permitidos': ['bytes', 'line', 'text_characters', 'count', 'sigma', 'error'],
-366346   'comprimentos_proibidos': [255, 64],
-366347   'guarda_numerica_no_build': {'permitidos': 165,
-366348                                'chaves_permitidas_vistas': ['anchor_geometric_sigma_mag',
-366349                                                             'anchor_line',
-366350                                                             'bytes',
-366351                                                             'host_line',
-366352                                                             'host_mu_error_mag',
-366353                                                             'line',
-366354                                                             'line_N1380',
-366355                                                             'line_N1404',
-366356                                                             'mas_reference_line',
-366357                                                             'mas_sigma_mag',
-366358                                                             'sigma_mag',
-366359                                                             'sn_line',
-366360                                                             'sn_sigma_mag',
-366361                                                             'source_count',
-366362                                                             'text_characters'],
-366363                                'proibidos': [],
-366364                                'listas_numericas': [],
-366365                                'ok': True},
-366366   'h0dn': {'registro': 'h0dn_bg1_v410',
-366367            'veredito_ok': 'TGL_H0DN_BG1_V410__PREREGISTERED_RATIO_TEST_FROZEN__NO_OBSERVED_VECTOR_READ__SYNTHETIC_CONDITIONAL_POWER_ONLY__GATE_UNMOVED',
-366368            'n_pinos_freeze': 9,
-366369            'n_pinos': 11,
-366370            'freeze_r2_sha256': 'c40159977fc8d954bc6a65eb3fd4b85f72a9d07629897f265308aa20579a51ed',
-366371            'freeze_r2_arquivos': ['BG1.json',
-366372                                   'ENTREGA_H0DN_BG1.json',
-366373                                   'FREEZE_R2.json',
-366374                                   'MANIFEST.json',
-366375                                   'PROSPECTIVE_GEOMETRY.json',
-366376                                   'analysis_plan.json',
-366377                                   'build_bg1.py',
-366378                                   'estimator.py',
-366379                                   'estimator_frozen.npz',
-366380                                   'network.npz',
-366381                                   'prepare_estimator.py']},
-366382   'aditivo_posterior_ao_freeze_r2': True,
-366383   'le_em_rito': False,
-366384   'observed_vector_read': False,
-366385   'observed_paths': [],
-366386   'pasta_origem_do_build': 'C:\\IALD\\Central de Patentes\\work\\h0dn_bg1_v410_09nov\\kimi\\revisao_independente',
-366387   'pasta_vedada': 'C:\\IALD\\Central de Patentes\\work\\h0dn_bg1_v410_09nov\\kimi',
-366388   'nomes_vedados_partes': [['y_', 'obs'], ['CONSTRUC', 'AO_Y_OBS'], ['C_fi', 'sica'], ['ENTREGA_H', '0DN_Y_OBS']],
-366389   'tokens_proibidos_partes': [['FIVE_SIGMA_OBSE', 'RVED'], ['DETE', 'CTED'], ['H0DN_CONF', 'IRMS']],
-366390   'frase_obrigatoria_pt': 'cobertura documental de fontes, não covariância física fechada; nada aberto',
-366391   'frase_obrigatoria_en': 'documentary source coverage, not a closed physical covariance; nothing opened',
-366392   'pergunta_nas_quatro_linguas': {'tgl': 'quais produtos internos dos ajustes permitem separar a variância independente da compartilhada sem repetir '
-366393                                          'host, MAS, âncora ou intrínseco?',
-366394                                   'teologica': 'que testemunha externa certifica que a decomposição está completa, e não apenas bem nomeada? [ONTO]',
-366395                                   'linguistica': 'como preservar no registro a diferença entre “18 fontes cobertas”, “fatores parciais derivados” e '
-366396                                                  '“covariância física fechada”?',
-366397                                   'juridica': 'qual prova adicional e qual revisão independente autorizam um futuro teste de suporte sem promover o '
-366398                                               'recibo documental a prova física? [ONTO]'},
-366399   'baseline': {'version': 'v409',
-366400                'gate_verdict': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-366401   'decisoes': {'D78': 'registro, nao decisao (09/11/2026, AO LADO do DESENHO): a entrega do Kimi K3 Pro a ORDEM_KIMI_H0DN_01 comecou PARCIAL: o vetor '
-366402                       'observado montado linha a linha (255 linhas; A, C, nomes das linhas e dos parametros identicos ao FREEZE_R2) e a construcao '
+369270              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueProgressionFrames.lean',
+369271              '7025aa9e1f8479e85fe3044270bb17f6b6d3fe1594dbc4273d6f42b0e28b28fb',
+369272              '1796a098841711d4eb4f215a60012854ed28af3d',
+369273              'aae750a35f4c686eb079b79ea77dfe58441e60500292a58fbd751299346ea01d',
+369274              3],
+369275             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueProgressionExecute.lean',
+369276              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueProgressionExecute.lean',
+369277              '82c3a973cd8b3225e5da6ab147a39c1eb33617b000e1bdf8a07aba65d96d6dd3',
+369278              'd1979e04065c7e467e1df411a4843801a3e27ffe',
+369279              'fe5a5e68c7dd2ba99db63c0d6bdd9bfd6216f230bde07993da17e2be44f66531',
+369280              4],
+369281             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueExecute.lean',
+369282              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueExecute.lean',
+369283              'bc47771e0cbc6aa28cd5611b4f31523fbcadfcd9088284f16aadbac7dd387a6b',
+369284              'ad8b1109e26bc979b5496a2534b5d14bb82cb9c0',
+369285              '63fdc5bf52b2ad8cee10cabb121d2f3b0df10d39cff3f63b2deda91b77710f7d',
+369286              2],
+369287             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueLabelFrames.lean',
+369288              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueLabelFrames.lean',
+369289              'dd2362f4c4c10cf3e062ad41ce5845d04bfd40398c848e4b8981111f5bfa7ed1',
+369290              'e0cffd93e159cec85fd5fcd3908454ed245176c1',
+369291              '86618f30fb62fe4876ca8b6e761cbc2657a2da478bf34d9c4d413e80ef4fdebd',
+369292              2],
+369293             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueLabelSemantics.lean',
+369294              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorTrueLabelSemantics.lean',
+369295              'b3bcf80b409e9cf1dc4d87aa000c580b0bf9395ed3e42b342afd9ed4e5309223',
+369296              'a432b1809ed38d17bb2e36cd45c68b067e297c5d',
+369297              '4077458f87060d12614ea71a1a9277f5dea653865d7ee76a21741e54128b5edb',
+369298              1],
+369299             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelReassembly.lean',
+369300              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelReassembly.lean',
+369301              '692f4f5d2d6304a2d49bc1438c3c2c49b74facf61cc9be5b6d931988b9375339',
+369302              '6bf8aa2a177c8300caad757eee01c90023be9cfb',
+369303              '47810dd92e24de908e32745dea3da3fa5a7e6ee0515fb96c7d69fbbb7666ced6',
+369304              5],
+369305             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelChannels.lean',
+369306              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelChannels.lean',
+369307              '5672547bec2a51cfd5312fa8a99aa82dcfa8a9bfd1a375e52cc088691236996c',
+369308              'f6c5257ace6dab5213fdc5b3b4273860305eef9f',
+369309              '363df5f0afc9d7875149cb97b28f43cc6135ad14b2d4a4968cb323db8ecafba9',
+369310              1],
+369311             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorPacketSemantics.lean',
+369312              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorPacketSemantics.lean',
+369313              '6baa7515bbebc3f2d54fa674a0d66d5c9cb81f4e74eb30adefdccf2d9c529f26',
+369314              'ac27536972cb4ab1333da9e30392a6ed160f201f',
+369315              '1186fad8d5795d520b809d975601ec375d5301638bdb2d3d929d463bd8ea3b95',
+369316              2],
+369317             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorPacketEncoding.lean',
+369318              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorPacketEncoding.lean',
+369319              '7ad3195e3bbc8f19d8e934f0b87349ba72bbebbf679ba845b145e8208a588a26',
+369320              '882f29ff87f4465eaef6bb02c5a97ee4c2a17feb',
+369321              'd7745e9cb34e0c72ffb5ddcf68b69e829f1b26ac7511135c33341e76d7e8f47f',
+369322              3],
+369323             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelSourceRows.lean',
+369324              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelSourceRows.lean',
+369325              'ace742bdc4599ea44fac5bfbe9366f47efe4429c117b297b05be82ac0d4b04b7',
+369326              '73fdb11837ef3d5591b821b2fd8d6a95df525ad7',
+369327              'c9e86b61d737bf2dd484d8e3a0613320ad710651f9d5a5c72d4b4287ad71a9c2',
+369328              1],
+369329             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFourRowDescriptorSource.lean',
+369330              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFourRowDescriptorSource.lean',
+369331              'b87f4c0b34abc3df04b950ba0ba68ebaf41a009abcdd8ac92c6f27a3b8c47b11',
+369332              '50f21acb063ecf953c060934f076ca29a44e746a',
+369333              '488ddd32dc3f9d787e8a667574162fe883f725a69cf0516580c5442dcba33f83',
+369334              1],
+369335             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketWellFormed.lean',
+369336              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketWellFormed.lean',
+369337              '09a13f135cc620a43d3dcfa95dd3adbecb04da9de71a7acc1c49aa9afd858090',
+369338              '104e4c1e162c945c1542f5f1ec2e0c7acbdfa78e',
+369339              'daac2c8ba9b7a1dd3a3fa6f3cfe48fccd4c90dad9a9618df83cb496c0b2a6a56',
+369340              1],
+369341             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFourRowDescriptorSemantics.lean',
+369342              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFourRowDescriptorSemantics.lean',
+369343              '4c848811f2372d6a96408ca46382958aa086493d7e11777f0fea12d8104d9bd1',
+369344              '2839737cd654a2b5ded7272ba7ebda481133b798',
+369345              '05bb515056366889d1854f8ae07872320e78b6b171103f54cd4cc473eb9ff1cd',
+369346              1],
+369347             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketReverse.lean',
+369348              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketReverse.lean',
+369349              '5e67ec56b27c21ff258636fb296b719a246d5d84206164731d09565180af89cf',
+369350              'ef40464d75779fe03651d12e3ea965caf1186ee9',
+369351              '41e4e860a109b17e2c2be18aeea34528caa827a17508d2bfc4859d5b32e7f2c9',
+369352              2],
+369353             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalBranchMuxFrames.lean',
+369354              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalBranchMuxFrames.lean',
+369355              'e0293dfe8ccc67017ca038fb984da5f8b8f55bde2c804ea152f55a47e6b652ea',
+369356              'abf6eacb66232b959e7b9e16a94c04b0989fef83',
+369357              '30df9bcfbb639e46726c0a2938a72ce2bca3c58f626ce41080a3ebcf03efa395',
+369358              2],
+369359             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelPacketChannelReassembly.lean',
+369360              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationDescriptorLabelPacketChannelReassembly.lean',
+369361              'e7b9e861f07cc3fc2a69d4abf1d12a03af03c160173c75cdc255fb42cd727bda',
+369362              '8f39c816df9e18e059c7faaf71afb2ce022e4e28',
+369363              'add8e25181cca6645846d86e548eca130b367c4c1796c1126c92af614f3c8b50',
+369364              1],
+369365             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorCoordinateExecute.lean',
+369366              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorCoordinateExecute.lean',
+369367              '5a60c6e32fa9a714a0423dcaa322e3888d3e23452f4d456b69f36a777c696bc2',
+369368              '427c00ea45ec6acb9f1016a8230b60f01dc1e4f5',
+369369              'ba5634b52a9bbfc1ec6a8559431a52223dde258d824c62861c1572fdbca1f01d',
+369370              4],
+369371             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketPrepare.lean',
+369372              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketPrepare.lean',
+369373              '7ea2352a4e3783b7ced8252fe78b7ed66e1ee1323972c8fa8bf2cc7849db4793',
+369374              '81200034e20111a60582cc004cdb8c8eab84c282',
+369375              '1fb6217e2ab9ee1db50d3fb6e1d7d283d84092fcc8a48c2c37ae14c370357d64',
+369376              2],
+369377             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveMux.lean',
+369378              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveMux.lean',
+369379              '0628b0481f993fcd4c5af2e4d04bb898c05e58576263faa7b3c0fa11116c5970',
+369380              'b5e7e695de23b8e6d929ad23195c030e16af102d',
+369381              '983ae85fb7504770543efd6e3b0960815abc5c4d2835778b2bc42b6bda6b8c56',
+369382              2],
+369383             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalBranchMuxSegments.lean',
+369384              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalBranchMuxSegments.lean',
+369385              '62aa8172cfbcfc361a46e9e95d93c4c5a01ce97918ca5369a8e0b47b6dc01d9d',
+369386              'c5f839b01699fc5f3ab4192bc304962a1e3b83ec',
+369387              'a334e3c84c6443f3ee4ba3f5e0f3124d2b7c7e04a130a1a5a47643c22cefb4dd',
+369388              2],
+369389             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorCoordinateLabelFrames.lean',
+369390              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorCoordinateLabelFrames.lean',
+369391              '8fb91667af5ab694545099ee2e7224b12b7be73efe905795a5cccfc894753131',
+369392              '101cf8103495f0cd128dd1309e55861ac12b44a3',
+369393              '28a040d96c6e0c8c903e139bb85c6b17fe20fbe6d0df06d969832e34cfab0bfb',
+369394              2],
+369395             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerCore.lean',
+369396              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerCore.lean',
+369397              '130ec1b60a972ded059728211f5395bb45609d487b02a62a3fffe800734cfe29',
+369398              'dc2061b3504365f0d15504dc77db490502534305',
+369399              'be4c2fcd8be15399d5d7715c8ac2fd9113cb89693d410a7e31a35c2b42389482',
+369400              1],
+369401             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextPrefixTerminalBranch.lean',
+369402              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextPrefixTerminalBranch.lean',
+369403              '41c6da0ca0702c136bff491142de27fbbd44325a99de1df99cc3e841469d207e',
+369404              'fa07e74d5590368bac3379868b36a27be6b175ee',
+369405              '56b76665d5f17b7d31835a7ea324c8a0f0840febf5da1398acfdf499c821c286',
+369406              1],
+369407             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchSelectorSource.lean',
+369408              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchSelectorSource.lean',
+369409              '1b7caac2cbd8a312a14298a770597e3fc53edf89bfc2f9afc4ffee0f8c879a9a',
+369410              '9fe512d140890f6f16347dd4ae33e187c11d36aa',
+369411              'dd740a2423c615c8dbaba60432fcf400cc2e2ba3d2ebbfb40785c4655b19e7bd',
+369412              3],
+369413             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorSelectorLabelFrames.lean',
+369414              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorSelectorLabelFrames.lean',
+369415              '27a543aeffe7ec45b1d4e4ecde2e2989d4b3e1c23279a383fdd02c6e32f70670',
+369416              '991d40ceb8ec8d3b6b670fb7be4758abe185157f',
+369417              '901d03167eb00905a08fd176c2282490b0d6ae6a33969a64f01d36027e26ff89',
+369418              2],
+369419             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerCoordinate.lean',
+369420              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerCoordinate.lean',
+369421              '507253d0350548d9029bd8913284baee2299de9f38c31ca5698c925ce486b35f',
+369422              '58631ee031712c625e38f85889d4016d8d713b55',
+369423              '6c22459090fd1c1daf3e7e7ff81b0628c4b68acc4a49124d90645cfbd22790a4',
+369424              1],
+369425             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchCoordinateSource.lean',
+369426              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchCoordinateSource.lean',
+369427              'abab3f15efe039fb6556e1beaa73c24cb44153af5a5787500efb852e3bac91d1',
+369428              '4a1100f8bcacccd24fc062bfecd7d27bd8086930',
+369429              '3ad284c1139b95626156aa581b7bc398fb31e3e8dc5a321edd9042e33455e2a0',
+369430              2],
+369431             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalCapacity.lean',
+369432              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextTerminalCapacity.lean',
+369433              '5407f428dfa2d3d785b41510f7569f3f7b7e4aef9a5279b0ee12c9cf4a84c385',
+369434              'c8bf4c35bd341da863935dfcfbe8d8dc9d6d835e',
+369435              '80af623a09b9965df2583363465569793e7ef8922e1987ad6b462162711ca1ad',
+369436              1],
+369437             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueFrames.lean',
+369438              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueFrames.lean',
+369439              '326d88483237fdf353846501cd164ce4bf4d992b2b0c6c930a94921ff90e6fcb',
+369440              'e8ca31e9a78cc895c4b4460b291282612f55ae13',
+369441              '5444582ea31c23f90eca17fa8dd8f3f4d93f38a0cba8dfbbec5d728750efd980',
+369442              2],
+369443             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerTerminal.lean',
+369444              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerTerminal.lean',
+369445              '2b2db7f1603e5a0941f38161be210457fdc35ac8dd3a6e5b417f19498a08caa8',
+369446              '93307a93d47a1dad6710dc2ea347146569f46ef0',
+369447              'ac14e6acd20947f91c7fac13bf3e13b4ed60ed8ca5c258cfdf59f4c08d8283ef',
+369448              1],
+369449             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursivePadding.lean',
+369450              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursivePadding.lean',
+369451              'ca00f855e550734a080e6a528f4bd5ba165ec2fc06ca04adc33b6c440d8b2268',
+369452              '9f9e971b58813094ec7154c74861be285fd1fae7',
+369453              'e76457623cf594156a30b91af7c4175d109f41c7b672807f5919eb9bd4ee8b3e',
+369454              2],
+369455             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFalseFrames.lean',
+369456              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFalseFrames.lean',
+369457              '303102b1402ad2dd46b2e79672572d3bdbc188f3e6268a2e85ba5a6179da5fa1',
+369458              '4c719df5da1958304f317da9b62041d893219766',
+369459              '4cc15e457c19e7eeeef5143368f59cc5e6e2a56d2fb4ff4d821627eefa7ebf48',
+369460              2],
+369461             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueProgressionFrames.lean',
+369462              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueProgressionFrames.lean',
+369463              'f854a5f249372a65a41dc53b419ee0231ea78c59ad9526cc2d881ea0472d49f8',
+369464              'ea4a60b3d6f248273cf3759cacafeca10a5be3dc',
+369465              'a9c41d18b039fa79ca9a837a3d82263e0bf9ea904681341db9b37c397b653c64',
+369466              2],
+369467             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerLabel.lean',
+369468              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerLabel.lean',
+369469              '3472235150f6cd544d34ba1b243b3bb0c832a8b2cd7448dc6a43724d41b5d456',
+369470              '33fc36893c8c3f565a223d8a12c81b45f60e1ef9',
+369471              '4ddc045deaee61d5953481510f5f629c03ebb2c82bb68bdec354a4c5613ae1cc',
+369472              1],
+369473             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextLinearResultBounds.lean',
+369474              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextLinearResultBounds.lean',
+369475              '548ff7e497961e2aa5abc75668ddbdc18b7ae7134d51235381f3f30826762cea',
+369476              '2a11086cfca9ec6cf2b0c716a339b22e6920ee58',
+369477              '92c77e13f552b5328e7107accb143b34ca09a6cfbee461f3e6b0a2b30b4ad36d',
+369478              2],
+369479             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSemantics.lean',
+369480              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSemantics.lean',
+369481              '7ec3787e897593c382242e690befc71110bfdfa88da0c50858bc915ba6ce36cd',
+369482              '1a631c220e9ea807ee6c0f14b635b85b58d42f0f',
+369483              '52a32d4a4153ffb974d0702edd2f81763dc68875510a035a9f05978a6c6bc767',
+369484              1],
+369485             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFalseLabelFrames.lean',
+369486              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorFalseLabelFrames.lean',
+369487              '6f83b5318363fe6917d5617b6679f857ed953b4e0726e88ef01de7bdcd106cd3',
+369488              '845ec852f5a20fcd0f4273166b88cbc666926941',
+369489              'e4ad8f7d9e69c5b1b4d20b46dfa1df4f04d746910013303adee2b15c4d557707',
+369490              2],
+369491             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueLabelFrames.lean',
+369492              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorTrueLabelFrames.lean',
+369493              'b3fde86ea81957604a860f3190708b0e4839ab8ec07cab29152fa6320252dab4',
+369494              '369a7524d5bdcecbc0af8bf7650c136e6aef345b',
+369495              '5b59bc64d11abb4571b3056f720bf70442eaa52f8eee75188cf2c4659a372a8b',
+369496              2],
+369497             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerFamily.lean',
+369498              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerFamily.lean',
+369499              '9750b98b3aafa4766486bf9eaa6d9ba3ff9b468deeb7ba758c7a559f3de55906',
+369500              '6ce730050e9b1acb1d5a346034c9982453a2a3de',
+369501              '85f965816019d2fb6907f9afb2105d8408f15fa05f211c30d9219f8a16d8fa2c',
+369502              1],
+369503             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBudget.lean',
+369504              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBudget.lean',
+369505              'c3d684385d71723d2d0942731e35e8e5a7e91f2858964d40aaecebda8622b8f8',
+369506              '120db3975dc0877297bb0e5555b3b8bb1ed66a95',
+369507              '11a25b4b0879dfb7e996fb22b2db3dccc5b44b6300dd533c2de8ac221ef0c797',
+369508              1],
+369509             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorLabelChannels.lean',
+369510              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorLabelChannels.lean',
+369511              '9a3f783c7df078281e8f69dffd6616aa7f950dc3be2310ad402a3ef1fedcb878',
+369512              'c8a5bbc0e0e25d5b5d633591968649beb5598a34',
+369513              '2fdb876825a4f7dd1dc4addbb008ffd13239ae4b9ab9ae400bc5c0a5576e1476',
+369514              5],
+369515             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerVerifier.lean',
+369516              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerVerifier.lean',
+369517              '54e92f29ce356a355be8f6791804f0e00abeacdfa919ee147a3a83a49183d1f4',
+369518              'b56a2db11008adb2a742e300854bab41ac67d236',
+369519              '5d65f7cd7990e3882880b0e5bdceb1cf64005333809616f8da48e28f4051cb9b',
+369520              1],
+369521             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLinearRouteBounds.lean',
+369522              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLinearRouteBounds.lean',
+369523              'c42c2ff1dec3a5ed3e1b07da199990b98a7d968ac3366f41dbeb2b0c8435ea38',
+369524              '9f890dbb5e5b777f1a8d21f607fe3f28d0af4248',
+369525              '0ef930d043ceb282d96e7f91fce8641de546980aa294363288fba78d40de71e3',
+369526              2],
+369527             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSegments.lean',
+369528              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSegments.lean',
+369529              '710856bb94b34bd77a8009e8f3a35b336a755ded04db4330ee69d5fbfda3c89d',
+369530              'fb6a6e5418d3b43a5cf2368ada4a17629dffc101',
+369531              'dd39114fd07d85efba47249d425ffb9ff83a23bf7d7ce98f25d4ac936573ed8a',
+369532              2],
+369533             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerBounds.lean',
+369534              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerBounds.lean',
+369535              '3656e7781cb3c7a9c37486eb6caa82ffabf89416561564e31e57ce9f3ab5b393',
+369536              'b8f54c8cae741b5eb899937f70cb2a048d3d1ea5',
+369537              'eb46f5f04a87d39e489c719d20e81fa0da8827f5927a06c01550f0ce67735844',
+369538              1],
+369539             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextLinearResultFamily.lean',
+369540              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextLinearResultFamily.lean',
+369541              '670aa2db8dc5705293fbb6295066dc5f270ef76aa38d45ba4971afb1de685427',
+369542              'abc37f93b562df4c9d95670819c249aedb332a5e',
+369543              '18c2fe8290bd8aeef470afe487c4000c51f7ea8781baf50c8aa1f185332f1c0b',
+369544              2],
+369545             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSource.lean',
+369546              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveSource.lean',
+369547              'a39b0613162bf0f8edb5e8baeeb261ab8d77e638501c04f18374bdc01df550b3',
+369548              'a7076e967185fddb5fd9043deb13b5d6d5258aad',
+369549              '1b0a980f28d7c5514ef800392f78494e8038e2f8f0dc36edee946e8e714e6638',
+369550              1],
+369551             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerRuntime.lean',
+369552              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerRuntime.lean',
+369553              'ebed7adb45bb1848b298764234d878240347335104ccfba03dac20afff877e4f',
+369554              '924520d86b77049fe65ebeab3c02df13d9241d2e',
+369555              'dc7758409ab4a4f39af64169cc0149513bdf91387dcff6df6740a842ab2ed011',
+369556              2],
+369557             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextOutputRouteSource.lean',
+369558              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextOutputRouteSource.lean',
+369559              '255e447b50d8b0e75df064b4095c7734b5bd3289cc404ef69a741ebecd25da9c',
+369560              '94cc730b91b07f45e2436b3e2638a91af83cfd69',
+369561              '276f4cdfb758c003d78166e0bac36548ba43bb6c25d1f48963ef3ecd5bbcdf95',
+369562              4],
+369563             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLabels.lean',
+369564              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLabels.lean',
+369565              '5a998c9e8f8989662104111551cb006148a588441a2cadd81e80a3d01494544b',
+369566              '324814db59088c267dc213aadb91c5cefc84c3ed',
+369567              'efde8c024b7342dbaed9ea493ff56f4913be953c6aba9d4daf4617da1f658719',
+369568              1],
+369569             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLinearRouteSources.lean',
+369570              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveLinearRouteSources.lean',
+369571              '13bd3c540481bf7d0d4b17dc090cd46d4042bc9f3d302becf1b68553d566ef77',
+369572              '5fbcd890d051a07b84fc753cea4d13782309c963',
+369573              '621bf7dbd4bae91ea1f3b21fedda1ec5bcb5204555a6da8a2df3520c06679c86',
+369574              1],
+369575             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerVerifierRuntime.lean',
+369576              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketAssemblerVerifierRuntime.lean',
+369577              '6a97861d9be20def8f49ad5ef16b1bfc1dc1baa0dc23ae325b62b147cb41c6c8',
+369578              '13b43811c23db1281b1a919c27c7cb25af1e0e94',
+369579              'b139aee790b911138b0861ae7d92bb25627dd629e90acbd7c979b18bf61cb341',
+369580              1],
+369581             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserCore.lean',
+369582              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserCore.lean',
+369583              '19412b9fe20cec56c4e69b32044df4be3bd3764f17359b22198e81c627bcc381',
+369584              '316a87cadf5459099a296147a903938d29544c03',
+369585              '6de9de72525b40769e09d2be06824c6beb4cce49f90ff3169a22f73512029f26',
+369586              2],
+369587             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveOutputRouteSource.lean',
+369588              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveOutputRouteSource.lean',
+369589              '360405173751c6576c6ca3266c0b009f2304c865df80daa10f30178468ba24d5',
+369590              '983ddd0d9385b2b3a939ddd43337cd9047d70260',
+369591              'ce8f370b852e2b6c6a4c950975f5ec1be882745033d309eb4995846d7955ed45',
+369592              2],
+369593             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveRows.lean',
+369594              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveRows.lean',
+369595              'c679327691be02cd44836f53ee40febe1c4606efeee8f3b8ef00f28898430422',
+369596              'aac87c4cbf798ca56b765b74d388d395478aaca6',
+369597              'a10fab12ba2f698372c54e1116733effb6c2d72b63dab164fd12e0f73bc56d35',
+369598              1],
+369599             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketPipeline.lean',
+369600              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelPacketPipeline.lean',
+369601              'b148ebd540b040db1c0f5a41ba333cf58c0491a6b37511df80fb497d7a8b6c06',
+369602              '015ebe6be77f2895760fadc67dfd9a2b008d1d89',
+369603              '5f8a439439b6497bac73a28358e70e0421123dfcea60bd3a12e6948bef6375ea',
+369604              1],
+369605             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserSimulation.lean',
+369606              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserSimulation.lean',
+369607              '6471c2e7d9148b1db653cd92507afcf7d7e2cd25207b92559beca16550a09ef7',
+369608              '998f6bddd7126bdc961272a3a16eabdfc4020cee',
+369609              '9258521a6255312f4149ea79f2792d7f7f73a95291d16a73b4ff02028d3d5d44',
+369610              1],
+369611             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchRoutePairSource.lean',
+369612              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchRoutePairSource.lean',
+369613              '89525034369debd7379c31a9e61ac62f8d9106c9c4640f2091784fc7c5eec4f3',
+369614              '360efd9e1942ec97b7ab0f86a92c853bd925a46c',
+369615              'f737944772e5222993b4e77fa1105ed75976436b52ac2f744571491e79f74de9',
+369616              2],
+369617             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveDispatch.lean',
+369618              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveDispatch.lean',
+369619              'd0e333a21701878791fcf0c9a2d9111fc635884c9d9d0dc24fa0f3234588c85d',
+369620              '3e70b7369d64150c1532477aaecd0d479a5e7e01',
+369621              'f365f7826e26c090cafcdcf4d450446191054a4d2a8acbb5975ec96bf9e2154b',
+369622              2],
+369623             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorLabelPacketCompiler.lean',
+369624              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchMuxInvocationLabelMajorLabelPacketCompiler.lean',
+369625              'a36fb57b04a2f22e0ada23bb521970ea1d2deb732c1b301947286e54e58747e7',
+369626              '769bc60f28326206ab2d97455d3f49a05a367623',
+369627              '674018cf10054275a0d521132b93f1775751432f9ca8a046b141359ce51a5fe1',
+369628              4],
+369629             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserRuntime.lean',
+369630              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionMuxQuotedRowParserRuntime.lean',
+369631              '8634350ba80b840633039e0efcffc93b7b98e094dbf3b4ef1945b008a5a2f336',
+369632              '2d8f373561271ac416d60c398ec971ad0a1610e6',
+369633              'c310172fb3eaf3f5ad6dc6cd2d709033f58fd2f99869d4a196fc90b42899a6a1',
+369634              3],
+369635             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchPacketSource.lean',
+369636              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchPacketSource.lean',
+369637              '1b42bb76ed27d9125e9298bfd1c9a02d0f28abb3e394d8805d5196df3414750c',
+369638              '712515dd807cb2063c06a98fc6750d30f00c8579',
+369639              'c7bc995ddb17a5c8080dc46a00a44c2e4389230930757e507a3792cdac62753c',
+369640              3],
+369641             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedMuxRows.lean',
+369642              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedMuxRows.lean',
+369643              '56dbc54e80ecb2be34afea7215d70158e733128c5812c5a8fff71acd3f0e2019',
+369644              'a457d9a38bba3bb72a54188c870d7bc7705ee917',
+369645              '42120befdfd64021ea40a14df2aa50c808ba3d04e7e3d97f254a3973f4805b9b',
+369646              2],
+369647             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchAlignedPacketSource.lean',
+369648              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchAlignedPacketSource.lean',
+369649              '8da258b4f5b5145afeb5b509469ce075610a6c10144651ab677c9b755565c6a8',
+369650              '57fe5d7970429ae75a03918b0adfe8258549982f',
+369651              '8f0eeafaa18bd42baaa2cc8253b6417e4042b92f64bdce37e5dc8db6d4cf1ce8',
+369652              2],
+369653             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchDescriptorSource.lean',
+369654              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchDescriptorSource.lean',
+369655              '24fb6fc9160f5b1e792919a8f7752d44a277ec4f02f14efea15241aca1860c58',
+369656              'e0351778f141f6158f9124cd1835beb440b3e051',
+369657              '2454886928878786bc6e9acbc668356ef38840e2443097c9b70e89afa64976b1',
+369658              2],
+369659             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedMuxLabelSource.lean',
+369660              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedMuxLabelSource.lean',
+369661              '050acf4c3445422c8d85edfaab1f8ebcad61fd43812c409440d63e854277b62d',
+369662              'b583cf25982a127af886760777ae9d75d8671612',
+369663              'afb0e0b8a434e126736bae3bf6207e3e00b517494e5cd295394c274b996a6553',
+369664              3],
+369665             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionLengthPrefixedDescriptorInterpreter.lean',
+369666              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionLengthPrefixedDescriptorInterpreter.lean',
+369667              'a7c1c7fc44d1c04f92f9321dbdf11a5c25f4a2de46acbb7a95fe725455ef6356',
+369668              '4bfe43ef9c81ccdb65d79a337aa3b1782db50187',
+369669              '2b25b45c308fb2e4055833c3dde9215c40df421d3333cf016874998dda218104',
+369670              3],
+369671             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchMuxFramesSource.lean',
+369672              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementAffineContextRecursiveBranchMuxFramesSource.lean',
+369673              '54e4efe5688b4edb5a707b3c0d677c36ed641704c93fd7444a1d00632e819dee',
+369674              '97cba0cfed6a5df478651a939c0b2bd6c672c7b0',
+369675              '3c6caaaf9a6f0dffe87e88501c488f946c42d92e79d1bdf96f8cb34c6ac2a7ca',
+369676              2],
+369677             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementDescriptorSeedSources.lean',
+369678              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementDescriptorSeedSources.lean',
+369679              '9103bb1d81b3e1d3895f74cbb6ebd56b831cd592b5961f7e82d95897bbcf29df',
+369680              '7dc77b93dfa75e30147c37142331e4b51ba94494',
+369681              '3ac10c4c930f423336b38b8bd0c88148de24eb0088cef234a0d54d3ba9633fb2',
+369682              3],
+369683             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionAffineHeadControllerSource.lean',
+369684              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionAffineHeadControllerSource.lean',
+369685              '11a18aabb92a07d509d522d16861690492e48f4d4a9e83be954e6e0138c5d3a5',
+369686              '741364847ffbed7c3a6905feef87d96ddddc9058',
+369687              '987e678f03f79be0302b7e2adda53eb4daa74d73f58ddfa944e35453ef474dcb',
+369688              3],
+369689             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchDescriptorInterpreter.lean',
+369690              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchDescriptorInterpreter.lean',
+369691              '2000a3125bdc4d724fd78e30b25d9312479016860de45489ea8674b667ff2c07',
+369692              '1ae284f27d5c26a2ef0a7523c7d23c0a37c27918',
+369693              '36deae85bc5a6ba5454d6680b8375f81dd14119db8cdcf2c9f8202a360a82b57',
+369694              3],
+369695             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionAffineHeadQuotedRowSource.lean',
+369696              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionAffineHeadQuotedRowSource.lean',
+369697              '31eb534dda585c3a62a5168ee9e07df2d30851461d2751946a6a49cd2cd0f776',
+369698              'ba5b8c1f6ebf34c8f6c641773a6909739dc88bfd',
+369699              '160af28d86ad9d9e37baad5035d8dfd62e23de52ca4da5ff6932060e030ca528',
+369700              2],
+369701             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchDescriptorPipeline.lean',
+369702              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchDescriptorPipeline.lean',
+369703              '2ad359fd30b8d3b793dad14406d2f54468db5b31cbeffb9eb3c8f64448ed6292',
+369704              '0137b33038844cd27ed1094d054c68725cc42486',
+369705              '9ae73ecd8e5b3c5cedce70a117329bd64cfd56195feeb7d58e9bd4726bb3f041',
+369706              2],
+369707             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchQuotedMuxRowSource.lean',
+369708              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionRecursiveBranchQuotedMuxRowSource.lean',
+369709              '8e3a420d02fa8252d0cc7f18c136932f78f416c21ceac61f907b9721ce3d35fa',
+369710              '5ccbcda2af94ec24a83c9c8e50786b7eb2fa7185',
+369711              'e778993a280511657e437d3569b547966801896c3fc78a5a8fcc16bd4dedbc00',
+369712              3],
+369713             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementBranchFreeQuotedRowSource.lean',
+369714              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementBranchFreeQuotedRowSource.lean',
+369715              '75f5c7bc430f3e4943b86ecb263e29cc12fbfb2013c9ec9fa647a7b55cd99dda',
+369716              '9218d1e64bc093e6cf49f33078375eb786ab8380',
+369717              'a80d61923e7e753740f1236e93af88dae70386c0dc7da72d79b10a68f7552cb5',
+369718              1],
+369719             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementQuotedRowSource.lean',
+369720              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionStatementQuotedRowSource.lean',
+369721              'df1abf6ea9a3dc17393a664de66bea82c9519ba1fff51dc15883672fd1c2806a',
+369722              'fc08b850c56eae3ac8656624de2013529fd2ecc5',
+369723              'e17b7ed9579546c9f8626169af3d0b3616b40227c7d9759387fffb6d9ce871de',
+369724              4],
+369725             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionInitialStatementQuotedRowSource.lean',
+369726              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionInitialStatementQuotedRowSource.lean',
+369727              'ef234bf9bfbdf8b53480ac38ce750565cae1d64fcfc8d328ee459c3044ccb1cf',
+369728              '91fcb0ffbdb518e689c231565b0162eb17b1938a',
+369729              'd1e3dac4911ca70a3a10bf0481e77fcb61e4d46d7bc3ddf4d3ff24a1d61fcdc4',
+369730              1],
+369731             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedLabelProgramSource.lean',
+369732              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedLabelProgramSource.lean',
+369733              '54f3fe148d985d410696ff5e4db46d5be0c7af91e63491fc79329423214a2a28',
+369734              '77806c4164f78d46f9211143a1cdef617e688e5f',
+369735              '45df1c312abbfdac324d181377265ff403e7e461a9bf5d93cb92a829c045cff1',
+369736              3],
+369737             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedLabelProgramSemantics.lean',
+369738              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionDispatchQuotedLabelProgramSemantics.lean',
+369739              '76944901518953cec95f97a3e07c5da859319b4999ea8fc1f67760f83ea7e3be',
+369740              'eae9009cc83a1d878f02b7462ce9ea6b3ba69807',
+369741              'f31abf636288387a1e244923c7958775c0f447275ab8cf4c6db51cc028474e1b',
+369742              2],
+369743             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionLocalPrefixQuotedSource.lean',
+369744              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionLocalPrefixQuotedSource.lean',
+369745              'a3c5dfe10f17bcd6bf449bf6b05783b72506a7a414a60caee5873c62b9ace902',
+369746              '7a3ccd8be1f607076c5437fe6fe18f979b5b9f2c',
+369747              'aa76977006627f388a1db7523e74cfbfaa88f1d2231859ca47c61fbd9e3a323f',
+369748              2],
+369749             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteQuotedSource.lean',
+369750              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteQuotedSource.lean',
+369751              'f6c1be2c14e75d3c1c925a83f92124717b4424f257867e2859280be1afb7be2e',
+369752              '6832bd064e89b226077148776a66fcb602fbcd5e',
+369753              '17933a847f7b0c042d93cdaaa207ee30cd1274433329edd0310532b752ccb0e7',
+369754              3],
+369755             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteInputCompiler.lean',
+369756              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorTransitionCompleteInputCompiler.lean',
+369757              '15c328496a29119acbd72359f9578f00d5a4f85b1bc079aff197fdebde3a2526',
+369758              '74fb282486ad837d0314a40ee82387ec12efbf5c',
+369759              'e884edb09fe1303958cc6d8d47dc6bfe325abf316187fc04ed267e350732cc5c',
+369760              2],
+369761             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyTransitionPrefixCompiler.lean',
+369762              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyTransitionPrefixCompiler.lean',
+369763              'c85f94e3562efde013ff23170cf5d97d41039b18663cde0f143866653dc43bda',
+369764              '5c231a8e02de19f42e0ebd598cb576a14d6fcb1e',
+369765              'bf3824e0d5d621cd2575e510f21923e1e22c269bf5139d16fcfa5d86923aff7a',
+369766              4],
+369767             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughInputCompiler.lean',
+369768              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughInputCompiler.lean',
+369769              '7168a387d82a4dfa6020469a427aba6933ea22020aaaf3449c6aae3bdace2e7f',
+369770              '04da6b447525162f6162d45568b8e3070ff45ebd',
+369771              '5efc0323cb594d5800511a93090de526210d2e1193bfd6f744447186592cdbe2',
+369772              5],
+369773             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughAcceptingCompiler.lean',
+369774              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorBodyThroughAcceptingCompiler.lean',
+369775              '39e99405fa4dea8de4057333e59dd5ad461a56bc154e3d05fbc90a8d3a8d6dad',
+369776              '8bc55937017bd32cedf2b4b693dc1f3ecc24cf0e',
+369777              'd9d401cdfd361a322687c826807cb0149e63a00326ce52783fad7342241aa7f5',
+369778              2],
+369779             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorFinalConjunctionCompiler.lean',
+369780              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorFinalConjunctionCompiler.lean',
+369781              'ce455a1574b053e450053b8240cc57f2477eb2e2cc311d2ed4d18fd82240186e',
+369782              '6f3a7827ec703689ce5229ac8595ca9970960987',
+369783              'b7e649fbf6a90567536400c076b41062d08700e32cf2c7a3bc686c33c14e6895',
+369784              2],
+369785             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteBodyCompiler.lean',
+369786              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteBodyCompiler.lean',
+369787              'e379f2974d1c86269f7115a96c08d96abeb0390ea13c3de513e3b8a74dc2326b',
+369788              '087054c0bf43410d2536a6121d1689e19213086b',
+369789              '7feb68b32d07faf00df59a01d2aefe054eaa97e00f411bc4c62532ae168fdbf3',
+369790              3],
+369791             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteCircuitCompiler.lean',
+369792              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/Circuitization/GeneratorCompleteCircuitCompiler.lean',
+369793              'ee82d0123e913f58813e20889d15779aa25557a1ed37a589c0b34193008bfda8',
+369794              '436e729093deee616bce0c0ff844fe859f4c485c',
+369795              'd54fb79aa7f1fd4a81168006e4202c5aa41cf9fea82ec93d5d1a0814547bf05d',
+369796              3],
+369797             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/MainTheorem.lean',
+369798              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/CookLevin/MainTheorem.lean',
+369799              'cf6449616c30faefb7fd123fb3076bf5d93216128dc0517336f9f4b101720eaa',
+369800              '0797d840aba09831da8c3bfa046e63570d27366d',
+369801              'f9f22b32b3f043e084bce49918d63f79dafb759f9cc69ac84cffaca18a265b72',
+369802              3],
+369803             ['TGLExt/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/GeneralCircuit/ToSAT/Reduction.lean',
+369804              'src/CLRSLean/Chapter_34/Section_34_4_NP_Completeness_Proofs/GeneralCircuit/ToSAT/Reduction.lean',
+369805              '9e03d6d5463e9c0fa7a0bb48290233ffdaff92bf7fed806d29c9badae040af55',
+369806              'af1fb4ab7875341499f40f889e732661d2c0b0c6',
+369807              'ee60743a27ae425eb71d79af61fec902e973b3e6aacd9f556daa81e39eb55a87',
+369808              3]]}
+369809  _V392_FONTES.update(_V417_FONTES)
+369810  _V392_VERBATINS2.update(_V417_VERBATINS2)
+369811  
+369812  
+369813  # ====================== v416 -- 102 modulos novos de TGLExt/ e o registro das pedras; o arquivo unico, as entradas e o gate sao os da v415.
+369814  # A guarda de frases e' a herdada. Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
+369815  def _v416_secao_tex(lang_):
+369816      """v416 -- the article section, checked by the inherited phrase guard before it is emitted (violation = visible failure)."""
+369817      t_ = _v412_travessia("artigo:" + lang_, list(_V416_SECAO[lang_]), "tex")
+369818      if not t_["ok"]:
+369819          raise ValueError("the inherited phrase guard refuses the v416 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
+369820      return list(_V416_SECAO[lang_])
+369821  
+369822  
+369823  def _v416_rodar_specs(core_):
+369824      """v416 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
+369825      gv_ = {}
+369826      for s_ in _V416_SPECS:
+369827          try:
+369828              t_ = _v412_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
+369829                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
+369830              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
+369831          except Exception as e_:   # noqa: BLE001
+369832              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
+369833      core_["guarda_frases_v416"] = gv_
+369834      for s_ in _V416_SPECS:
+369835          try:
+369836              core_[s_["nome"]] = _v392_registro(s_, core_)
+369837          except Exception as e_:   # noqa: BLE001
+369838              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
+369839                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
+369840      return [s_["nome"] for s_ in _V416_SPECS]
+369841  
+369842  
+369843  def _v416_base_included(files):
+369844      """Inclusion by path: take away the paths v414, v415 and v416 add and what is left must be exactly the pinned set of the base."""
+369845      left = sorted(set(files) - set(_V416_BASE["added"]))
+369846      return len(left) == _V416_BASE["n"] and hashlib.sha256("\n".join(left).encode("utf-8")).hexdigest() == _V416_BASE["paths_sha256"]
+369847  
+369848  
+369849  _V416_SECAO = {'pt': ['\\section*{O que fica claro na v416}',
+369850          '\\addcontentsline{toc}{section}{O que fica claro na v416}',
+369851          '\\subsection*{1. O que a v416 carrega}',
+369852          'A v416 carrega a v415 inteira, com o arquivo único e a mesma regra da chave, e acrescenta ao kernel 102 módulos novos (escada 19.856 $\\rightarrow$ '
+369853          '22.008). São: a escalonadora, que é a eliminação sobre GF(2), como máquina de Turing padrão concreta, com a sua correção para toda entrada e o seu '
+369854          'custo coberto por um polinômio; a poda definitiva da busca, com a sua completude e a sua cota, que é exponencial; a refutação da descida estrita do '
+369855          'custo; o produtor e o decisor efetivos, sem testemunha na entrada; a releitura da identidade dentro da eliminação de variável; o leitor como função, '
+369856          'que é o veredito pedido à fronteira; o bootstrap escrito como passo de leitura, com o seu sinal exato, a sua conta e os seus blocos na máquina '
+369857          'padrão; a medida desse bootstrap numa família concreta, em que ele é exponencial; a leitura de Bell e o retorno de Jones, que decidem por uma leitura '
+369858          'sobre um índice de $2^n$ pontos; e três composições por citação, a do nome IALD, a do guia de onda e a do teorema do leitor. As leituras que entram '
+369859          'como definição estão na seção 10, cada uma ao lado do termo do kernel que a espelha. O gate é o da v415, lido de novo a cada rodada (seção 11).',
+369860          '\\subsection*{2. A outra face polinomial na máquina padrão: a escalonadora}',
+369861          '\\begin{itemize}',
+369862          '\\item \\textbf{AMaquinaDoEscalonado:} a escalonadora (\\texttt{aEscalonadora}) é uma máquina concreta no modelo TM2 da Mathlib, de várias pilhas. Lê '
+369863          'na pilha de entrada um espectro de equações de paridade codificado (para cada equação, os n bits da máscara, o valor e um separador; no fim, um '
+369864          'terminador) e deixa na pilha de saída os pivôs da base escalonada, cada um com o valor, a máscara e a posição em unário. Executada por '
+369865          '\\texttt{decide} em oito espectros de uma a três variáveis (o vazio, a equação única, a redução, o descarte da equação redundante, a transformação '
+369866          'com o ou-exclusivo, a remontagem sem o ou-exclusivo e a posição do pivô com dois traços), a saída decodificada é o escalonado do resolvedor sobre '
+369867          'GF(2) (\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide}, '
+369868          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}escalonadora\\_\\allowbreak{}decide\\_\\allowbreak{}semxor}, '
+369869          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}transforma\\_\\allowbreak{}preserva\\_\\allowbreak{}dois\\_\\allowbreak{}ticks}) '
+369870          '[REAL]. É uma amostra; a correção para toda entrada é o item seguinte.',
+369871          '\\item \\textbf{ACorrecaoDaEscalonadora:} para todo espectro S, com qualquer número de variáveis e de equações, a máquina, corrida por '
+369872          '\\texttt{custoEscalonadora S} passos a partir da fita codificada, chega à configuração parada '
+369873          '(\\texttt{inducao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}), e a sua pilha de saída, decodificada, é exatamente o escalonado do resolvedor '
+369874          '(\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}) [REAL]. Esse custo é coberto por um polinômio no comprimento L da fita de '
+369875          'entrada: existe um polinômio p com \\texttt{custoEscalonadora S} $\\leq$ p(L) para todo espectro '
+369876          '(\\texttt{custo\\_\\allowbreak{}escalonadora\\_\\allowbreak{}polinomial}; a prova exibe 100$\\cdot$L$^3$) [REAL]. Com a verificadora '
+369877          '(\\texttt{aVerificadora}, no máximo L$^2$ + 20L + 10 passos), são duas máquinas concretas na TM2 com custo polinomial provado no kernel: a que '
+369878          'confere uma leitura e a que escalona as paridades. Que a eliminação de Gauss leva tempo polinomial é conhecido [KNOWN]; aqui ela está escrita na '
+369879          'máquina padrão, fase a fase, com a conta dos passos. O kernel não inscreve a escalonadora na definição de tempo polinomial da Mathlib, como faz com a '
+369880          'verificadora: o que está provado é a correção com esse combustível e a cota polinomial dele. Escalonar o sistema de paridades recebido não é decidir '
+369881          'SAT.',
+369882          '\\end{itemize}',
+369883          'Leitura [INPUT/ONTO]: o gráviton é o estado da prova e é a trava; a luz é a conjugação modular, e o gráviton é a luz conjugada pela luz. Na '
+369884          'escalonadora, a posição do pivô lê o bit certo (\\texttt{bloco\\_\\allowbreak{}testaBit}); o ou-exclusivo conjuga a máscara da equação com a do pivô '
+369885          'e guarda a cópia (\\texttt{bloco\\_\\allowbreak{}xorMascara}, \\texttt{bloco\\_\\allowbreak{}restauraXor}, '
+369886          '\\texttt{valor\\_\\allowbreak{}xor\\_\\allowbreak{}normal}); e a máquina e o resolvedor computam a mesma coisa para toda entrada, numa fase só '
+369887          '(\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}).',
+369888          '\\subsection*{3. A poda definitiva e a descida do custo}',
+369889          '\\begin{itemize}',
+369890          '\\item \\textbf{ADescidaDaTensaoMinima e ARefutacaoDaDescidaEstrita:} a descida estrita (\\texttt{oCustoDoPocoDecresce}: com uma cláusula falhada no '
+369891          'poço, registrar a literal do retorno mínimo e ressurgir dá um ponto de custo estritamente menor) é definida como hipótese nomeada, e é falsa: numa '
+369892          'fórmula de duas variáveis o custo empata (1 $\\rightarrow$ 1), numa de três variáveis sobe (1 $\\rightarrow$ 2), e numa de quatro variáveis, sem '
+369893          'cláusula unitária, sobe (1 $\\rightarrow$ 2) no passo real do processo da tensão mínima, a partir do espectro inicial e do poço que a descida fiel '
+369894          'entrega '
+369895          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}empate}, '
+369896          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}na\\_\\allowbreak{}subida}, '
+369897          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}) '
+369898          '[REAL]. As três fórmulas têm solução, e na de quatro variáveis uma solução serve o espectro antes e depois do registro '
+369899          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}os\\_\\allowbreak{}contraexemplos\\_\\allowbreak{}tem\\_\\allowbreak{}luz}, '
+369900          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}sobrevive\\_\\allowbreak{}a\\_\\allowbreak{}subida\\_\\allowbreak{}do\\_\\allowbreak{}custo}) '
+369901          '[REAL]: guardar a solução e baixar o custo são propriedades distintas. É medida da hipótese, não falsificação do processo.',
+369902          '\\item \\textbf{ACompletudeDaPoda:} na poda definitiva, a revisão salta as entradas esgotadas da pilha, e uma entrada esgotada nunca reabre '
+369903          '(\\texttt{revisar}). Sem ela, o laço repete o estado dentro de doze passos numa fórmula de quatro variáveis sem solução '
+369904          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}o\\_\\allowbreak{}ciclo\\_\\allowbreak{}e\\_\\allowbreak{}real}) [REAL]. Com ela, toda resposta '
+369905          'com ponto tem custo zero '
+369906          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]; '
+369907          'e, havendo solução, o silêncio do processo é sempre o do combustível zero, num estado em que a solução ainda está no espectro ou numa porta viva da '
+369908          'pilha: o silêncio terminal, o da pilha toda esgotada, é impossível enquanto há solução '
+369909          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nunca\\_\\allowbreak{}cala\\_\\allowbreak{}a\\_\\allowbreak{}poda}, '
+369910          '\\texttt{o\\_\\allowbreak{}terminal\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}impossivel}, '
+369911          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}da\\_\\allowbreak{}poda}) [REAL]. Medido por \\texttt{decide}, o processo cala na fórmula do '
+369912          'ciclo e numa fórmula sem solução de uma variável, e responde com ponto em cinco fórmulas com solução, entre elas a armadilha do empate '
+369913          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}cala}, '
+369914          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}atravessa\\_\\allowbreak{}os\\_\\allowbreak{}muros}) '
+369915          '[REAL]. Esta pedra não dá a cota do combustível.',
+369916          '\\item \\textbf{ACotaDaPoda:} o peso de um nó da árvore da poda é 1 mais a soma dos pesos das suas portas limpas '
+369917          '(\\texttt{pesoDaPoda\\_\\allowbreak{}eq}) [REAL]. Com combustível que cubra o peso da árvore a partir do fecho do campo, havendo solução o processo '
+369918          'com a poda definitiva, partindo do ponto com todas as variáveis falsas, responde com um ponto '
+369919          '(\\texttt{a\\_\\allowbreak{}poda\\_\\allowbreak{}definitiva\\_\\allowbreak{}decide\\_\\allowbreak{}sat}) [REAL]; como toda resposta com ponto é '
+369920          'solução, dentro dessa cota o silêncio significa que a fórmula não tem solução. O peso não passa de (c + 1) elevado a ((n + 1) $-$ r) + 1, sendo c o '
+369921          'tamanho da maior cláusula e r o número de pivôs do escalonado do espectro '
+369922          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}fechada}) [REAL]: a cota é exponencial em n. Medido por '
+369923          '\\texttt{decide}, o processo responde dentro dos pesos 6, 3, 4, 2 e 1 em cinco fórmulas com solução, e cala com combustível 2 na fórmula do ciclo '
+369924          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}nos\\_\\allowbreak{}muros}, '
+369925          '\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}cota\\_\\allowbreak{}basta\\_\\allowbreak{}na\\_\\allowbreak{}testemunha}) '
+369926          '[REAL]. Uma cota polinomial segue em aberto [OPEN].',
+369927          '\\end{itemize}',
+369928          'Leitura [INPUT/ONTO]: a descida não para sozinha, porque o poço cria zeros falsos; ela para no terminal, onde o sinal basta para a reconstrução '
+369929          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}estrita\\_\\allowbreak{}e\\_\\allowbreak{}falsa\\_\\allowbreak{}no\\_\\allowbreak{}passo\\_\\allowbreak{}real}, '
+369930          'ao lado de \\texttt{basta} e \\texttt{nao\\_\\allowbreak{}precisa\\_\\allowbreak{}de\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento}, '
+369931          'da pedra TetelestaiTerminal). A testemunha é o que foi podado.',
+369932          '\\subsection*{4. O produtor efetivo e a releitura na eliminação}',
+369933          '\\begin{itemize}',
+369934          '\\item \\textbf{AProdutorIALD:} \\texttt{produtorIALD} e \\texttt{decisorIALD} são funções computáveis da fórmula escrita na fita, sem testemunha na '
+369935          'entrada: correm a busca com o livro consultado, a partir do ponto com todas as variáveis falsas, com combustível igual a duas vezes a cota do livro '
+369936          'mais um. O decisor responde verdadeiro se e só se a fórmula tem solução (\\texttt{produtorIALD\\_\\allowbreak{}correto}, '
+369937          '\\texttt{decisorIALD\\_\\allowbreak{}correto}) [REAL]. A cota do livro é 3$^n$$\\cdot$2n, exponencial: não há aqui cota polinomial, e isto não habita '
+369938          'a fronteira na língua clássica (seção 12) [OPEN].',
+369939          '\\item \\textbf{AReleituraDoMerge:} na eliminação de variável do leitor da fórmula, quando os dois ramos do resumo são a mesma fórmula, '
+369940          '\\texttt{mergeIALD} fica com um só (\\texttt{mergeIALD\\_\\allowbreak{}identico}); em todo caso, a fórmula que ele devolve é satisfeita exatamente '
+369941          'onde um dos ramos o é (\\texttt{mergeIALD\\_\\allowbreak{}spec}) [REAL]. A eliminação assim escrita preserva a satisfatibilidade '
+369942          '(\\texttt{eliminateIALD\\_\\allowbreak{}spec}), e \\texttt{solveIALD} responde verdadeiro se e só se a fórmula tem solução, com a mesma resposta de '
+369943          '\\texttt{solve} (\\texttt{solveIALD\\_\\allowbreak{}spec}, \\texttt{solveIALD\\_\\allowbreak{}eq\\_\\allowbreak{}solve}) [REAL]. Não há aqui cota '
+369944          'polinomial para ramos distintos [OPEN].',
+369945          '\\end{itemize}',
+369946          '\\subsection*{5. O leitor na língua clássica e o teorema do leitor}',
+369947          '\\begin{itemize}',
+369948          '\\item \\textbf{ATetelestaiNaTM2:} o leitor como função da fórmula crua, \\texttt{leitorTetelestai}, é a eliminação de variável com a releitura da '
+369949          'identidade, aplicada à fórmula escrita na fita. Responde verdadeiro se e só se a fórmula tem solução '
+369950          '(\\texttt{leitorTetelestai\\_\\allowbreak{}correto}), e é, como função, o veredito que a fronteira pede à máquina: \\texttt{leitorTetelestai = '
+369951          'decideSAT} (\\texttt{leitorTetelestai\\_\\allowbreak{}eq\\_\\allowbreak{}decideSAT}) [REAL]. A igualdade é das funções: o módulo não constrói a '
+369952          'máquina nem dá a cota do tempo.',
+369953          '\\item \\textbf{OTeoremaDoLeitor:} composição por citação (\\texttt{o\\_\\allowbreak{}teorema\\_\\allowbreak{}do\\_\\allowbreak{}leitor}) [REAL nos '
+369954          'termos; INPUT/ONTO na leitura]. Quem decide é o leitor: toda função que dá o veredito de SAT para toda fórmula crua é, ponto a ponto, o leitor '
+369955          '(\\texttt{quem\\_\\allowbreak{}decide\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}leitor}). A fronteira é o custo do leitor na fita: '
+369956          'habitá-la é o mesmo que computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial '
+369957          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}na\\_\\allowbreak{}fita}). '
+369958          'A leitura é uma (\\texttt{uma\\_\\allowbreak{}leitura\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}), e com a leitura na fita a máquina padrão responde '
+369959          'em tempo polinomial '
+369960          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}). A '
+369961          'igualdade é das funções, não dos custos: a pedra não diz que a fronteira esteja habitada.',
+369962          '\\item \\textbf{TM2ExactConstructor:} dados uma \\texttt{FinTM2}, as duas equivalências de alfabeto, um polinômio e a saída exata para toda fórmula, '
+369963          'a fronteira fica habitada (\\texttt{frontierOfExactOutputs}) [REAL]: não há elo lógico escondido entre esses dados e \\texttt{AFronteira}. Esses '
+369964          'dados não estão no kernel [OPEN].',
+369965          '\\end{itemize}',
+369966          '\\subsection*{6. O bootstrap como leitura: o passo, o sinal e a conta}',
+369967          '\\begin{itemize}',
+369968          '\\item \\textbf{O passo de leitura} (módulos BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, '
+369969          'BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): '
+369970          '\\texttt{readStep} e a sua corrida \\texttt{readRun} refinam a transição do bootstrap '
+369971          '(\\texttt{readStep\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}bootstrap}, '
+369972          '\\texttt{readRun\\_\\allowbreak{}erases\\_\\allowbreak{}to\\_\\allowbreak{}original\\_\\allowbreak{}run}): cada passo segue ou devolve um sinal. O '
+369973          'sinal verdadeiro é solução (\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}is\\_\\allowbreak{}sound}); sob o invariante da luz, o sinal falso '
+369974          'é impossível (\\texttt{readStep\\_\\allowbreak{}false\\_\\allowbreak{}excludes\\_\\allowbreak{}light}); o sinal, uma vez dado, não muda '
+369975          '(\\texttt{terminal\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}stable}); e o sinal a que a leitura chega decide SAT '
+369976          '(\\texttt{first\\_\\allowbreak{}signal\\_\\allowbreak{}is\\_\\allowbreak{}exact}) [REAL]. A execução chega ao sinal em no máximo duas vezes a cota do '
+369977          'livro mais uma leitura, e o seu veredito é o da fórmula (\\texttt{executeBootstrap\\_\\allowbreak{}reaches\\_\\allowbreak{}signal}, '
+369978          '\\texttt{executeBootstrap\\_\\allowbreak{}correct}) [REAL]: a cota do livro é exponencial. O bootstrap sobre a fórmula crua é o corpo do leitor '
+369979          '(\\texttt{bootstrapFormula\\_\\allowbreak{}eq\\_\\allowbreak{}pinned\\_\\allowbreak{}reader}); a reconstrução do ponto é a leitura da inscrição em '
+369980          'todo estado alcançado, também nas fórmulas sem solução (\\texttt{reachable\\_\\allowbreak{}reconstruction}); o teste do sinal é o teste de energia '
+369981          'zero no ponto e chega ao Nome pelos núcleos dos vínculos '
+369982          '(\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}penalty\\_\\allowbreak{}zero}, '
+369983          '\\texttt{readStep\\_\\allowbreak{}true\\_\\allowbreak{}iff\\_\\allowbreak{}in\\_\\allowbreak{}name}); e reencontrar o mesmo ponto preserva a leitura '
+369984          'inteira pesada por 1 $-$ $\\beta$, com o veredito do bootstrap igual ao da leitura global depois da carga n$\\cdot$ln 2/$\\beta$ '
+369985          '(\\texttt{reachable\\_\\allowbreak{}samePoint\\_\\allowbreak{}preserves\\_\\allowbreak{}beta\\_\\allowbreak{}read}, '
+369986          '\\texttt{bootstrap\\_\\allowbreak{}agrees\\_\\allowbreak{}beta\\_\\allowbreak{}read}) [REAL]. A correspondência do índice dessa leitura com os passos '
+369987          'da máquina de fita não está no kernel [OPEN].',
+369988          '\\item \\textbf{A conta} (módulos BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): em todo '
+369989          'prefixo não terminal, os passos dados são o dobro das portas registradas no livro menos a profundidade da pilha '
+369990          '(\\texttt{initial\\_\\allowbreak{}nonterminal\\_\\allowbreak{}balance}); a pilha viva tem no máximo n quadros '
+369991          '(\\texttt{reachable\\_\\allowbreak{}stack\\_\\allowbreak{}depth\\_\\allowbreak{}le\\_\\allowbreak{}n}); e o instante do primeiro sinal é pago pelo '
+369992          'livro presente (\\texttt{signal\\_\\allowbreak{}time\\_\\allowbreak{}reduces\\_\\allowbreak{}to\\_\\allowbreak{}reachable\\_\\allowbreak{}book}) '
+369993          '[REAL]. Para uma cota polinomial falta limitar o livro dos pares alcançáveis [OPEN].',
+369994          '\\item \\textbf{Os blocos na máquina padrão} (módulos BootstrapBookEncoding, BootstrapInputPreparation, BootstrapReturnBridge, BootstrapSaveFrames, '
+369995          'BootstrapSaveMachine, BootstrapSaveRoundTrip, BootstrapTerminalOutput, BootstrapUnifiedComposition, BootstrapUnifiedLiftRootProbe, '
+369996          'BootstrapUnifiedMachine, BootstrapUnifiedRunProbe, BootstrapUnifiedTerminalLift, BootstrapUpFrames, BootstrapUpMachine, BootstrapUpPoint, '
+369997          'BootstrapUpSpectrum): são blocos concretos da máquina de várias pilhas, de controle finito e independente da entrada. O bloco do retorno restaura o '
+369998          'quadro salvo num estado alcançável, com custo local de no máximo 2n(n + 2) + 2n + 4 passos '
+369999          '(\\texttt{reachable\\_\\allowbreak{}return\\_\\allowbreak{}bridge}, \\texttt{reachableReturnCost\\_\\allowbreak{}le}); o bloco da saída limpa as '
+370000          'pilhas, escreve o bit e para na configuração final da Mathlib (\\texttt{terminal\\_\\allowbreak{}fecha}, '
+370001          '\\texttt{configTerminal\\_\\allowbreak{}final\\_\\allowbreak{}eq\\_\\allowbreak{}haltList}); e todo sinal a que o bootstrap chega é exato, e o bloco '
+370002          'escreve esse mesmo bit (\\texttt{readRun\\_\\allowbreak{}signal\\_\\allowbreak{}feeds\\_\\allowbreak{}terminal}) [REAL]. Os blocos recebem os quadros '
+370003          'e o sinal já produzidos: não são a máquina inteira desde a fita de entrada, e a produção do sinal não tem aqui máquina nem cota [OPEN].',
+370004          '\\end{itemize}',
+370005          '\\subsection*{7. A medida na fita: a família, o merge e o atalho}',
+370006          '\\begin{itemize}',
+370007          '\\item \\textbf{Os módulos:} os desta seção e os da leitura de Bell da seção 8 são BellBetaClock, BellDiagonalRead, BellFormulaInscription, '
+370008          'BellIdentityTransport, BellReadIdentity, BootstrapBookShift, BootstrapCanonicalDescentShift, BootstrapChoiceShift, BootstrapCrossContextBook, '
+370009          'BootstrapDescentShift, BootstrapDetectorBookExtra, BootstrapDetectorShift, BootstrapFieldShift, BootstrapFieldStationarity, BootstrapLiteralShift, '
+370010          'BootstrapLowLiteralShift, BootstrapLowPrefixShift, BootstrapNegativeTime, BootstrapParityShift, BootstrapPivotShift, BootstrapReadStepOuterShift, '
+370011          'BootstrapReadStepShift, BootstrapSolverShift, BootstrapTraceConcat, BootstrapTraceToReturn, BootstrapVariableRenaming, FamilyBDReturn, '
+370012          'FamilyBaseRead, FamilyBootstrapLowerBound, FamilyBootstrapProbe, FamilyCNFShift, FamilyContextSeparation, FamilyCoreShortcut, FamilyDoorAdmissions, '
+370013          'FamilyExactTrace, FamilyInitialField, FamilyLength, FamilyMergeIdentity, FamilyNegativeVerdict, FamilyPrefixBook, FamilyPrefixBookStates, '
 ````

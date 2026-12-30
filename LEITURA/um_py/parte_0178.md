@@ -1,1017 +1,2291 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 178 de 484 · reading edition, part 178 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 178 de 542 · reading edition, part 178 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 203.272 a 204.276 do um.py; bytes [36973986, 37046907) da fonte (o original exato desta faixa: `curl -L -r 36973986-37046906 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_crossed_product_dual_weight` (l. 203.696), `prove_global_lift_core` (l. 203.920), `prove_corner_family` (l. 204.090), `prove_bw_shadow` (l. 204.257)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 188.988 a 191.266 do um.py; bytes [42387973, 42452010) da fonte (o original exato desta faixa: `curl -L -r 42387973-42452009 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0177.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0179.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0178.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-203272      ff_keys = ["ext_ff_frame_is_boost_orbit_kernel_proved", "ext_ff_det_isunit_kernel_proved",
-203273                 "ext_ff_four_frame_fires_kernel_proved"]
-203274      mf_keys = ["ext_mf_trace_subadd_kernel_proved", "ext_mf_subadd_layer_kernel_proved",
-203275                 "ext_mf_h1_level4_real_lattice_kernel_proved", "ext_mf_h3_horizon_inhabited_kernel_proved",
-203276                 "ext_mf_master_fires_kernel_proved", "ext_mf_corner_weighs_one_kernel_proved"]
-203277      pr_keys = ["ext_pr_coexistence_kernel_proved", "ext_pr_not_autonomous_kernel_proved",
-203278                 "ext_pr_rule_inhabited_kernel_proved"]
-203279      in_keys = ["ext_in_not_surjective_kernel_proved", "ext_in_flip_involution_kernel_proved",
-203280                 "ext_in_flip_commutes_kernel_proved", "ext_in_net_inhabited_kernel_proved"]
-203281      il_keys = ["ext_il_flow_law_kernel_proved"]
-203282      bc_keys = ["ext_bc_dirac_inhabited_kernel_proved", "ext_bc_dirac_selfadjoint_kernel_proved",
-203283                 "ext_bc_certificate_v1_bench_kernel_proved", "ext_bc_bench_bounded_kernel_proved",
-203284                 "ext_bc_cannot_feed_dirac_kernel_proved", "ext_bc_cannot_feed_core_kernel_proved",
-203285                 "ext_bc_cannot_feed_frame_kernel_proved"]
-203286      sfwv_keys = ["ext_sf_curved_frame_kernel_proved", "ext_sf_nonconstant_kernel_proved",
-203287                   "ext_sf_det_everywhere_kernel_proved", "ext_wv_reduction_kernel_proved",
-203288                   "ext_wv_geometry_open_kernel_proved"]
-203289      ns_keys = ["ext_no_symmetric_kernel_proved", "ext_no_unbounded_kernel_proved",
-203290                 "ext_no_dense_kernel_proved", "ext_ns_adjoint_domain_kernel_proved",
-203291                 "ext_ns_selfadjoint_kernel_proved", "ext_ns_quad_gap_kernel_proved",
-203292                 "ext_ns_genuine_dirac_kernel_proved"]
-203293      ta_keys = ["ext_tn_infinite_kernel_proved", "ext_tn_not_surjective_kernel_proved",
-203294                 "ext_tn_net_kernel_proved", "ext_sa_kersub_atom_kernel_proved",
-203295                 "ext_sa_strong_assembled_kernel_proved"]
-203296      so_keys = ["ext_so_solder_data_kernel_proved", "ext_so_det_neg_kernel_proved",
-203297                 "ext_so_nonconstant_kernel_proved"]
-203298      fc_keys = ["ext_fc_gamma001_metric_kernel_proved", "ext_fc_gamma100_metric_kernel_proved",
-203299                 "ext_fc_riemann_eq_kernel_proved", "ext_fc_riemann_neg_kernel_proved",
-203300                 "ext_fc_time_flat_kernel_proved", "ext_fc_static_solder_kernel_proved"]
-203301      ae_keys = ["ext_ae_riemann_closed_kernel_proved", "ext_ae_g00_zero_kernel_proved",
-203302                 "ext_ae_g11_zero_kernel_proved", "ext_ae_vacuum_flat_kernel_proved",
-203303                 "ext_ae_rindler_flat_kernel_proved", "ext_ae_static_not_vacuum_kernel_proved",
-203304                 "ext_ae_recovers_v108_kernel_proved"]
-203305      fl_keys = ["ext_fl_constant_flat_kernel_proved", "ext_fl_curvature_fall_kernel_proved",
-203306                 "ext_fl_fall_source_kernel_proved", "ext_fl_geometry_iff_kernel_proved",
-203307                 "ext_fl_projection_kernel_proved"]
-203308      se_keys = ["ext_se_solves_kernel_proved", "ext_se_curvature_kernel_proved",
-203309                 "ext_se_source_curves_kernel_proved", "ext_se_zero_source_flat_kernel_proved",
-203310                 "ext_se_solved_data_kernel_proved", "ext_se_weak_contract_kernel_proved"]
-203311      wa_keys = ["ext_wa_null_reads_source_kernel_proved", "ext_wa_emergence_forces_kernel_proved",
-203312                 "ext_wa_emergence_zero_flat_kernel_proved", "ext_wa_reduced_emergence_kernel_proved",
-203313                 "ext_wa_geometric_net_kernel_proved", "ext_wa_geometric_witness_kernel_proved",
-203314                 "ext_wa_regions_not_fibers_kernel_proved"]
-203315      gr_keys = ["ext_gr_first_not_decide_kernel_proved", "ext_gr_rides_zeros_kernel_proved"]
-203316      cs_keys = ["ext_cs_lightwave_pd_kernel_proved", "ext_cs_wave_equation_kernel_proved",
-203317                 "ext_cs_sensitive_net_kernel_proved", "ext_cs_sensitive_witness_kernel_proved",
-203318                 "ext_cs_fiber_sensitive_kernel_proved"]
-203319      ee_keys = [k for k in ext_flags if k.startswith("ext_ee_")]
-203320      pg_keys = [k for k in ext_flags if k.startswith("ext_pg_")]
-203321      pw_keys = [k for k in ext_flags if k.startswith("ext_pw_")]
-203322      rr_keys = [k for k in ext_flags if k.startswith("ext_rr_")]
-203323      ta2_keys = [k for k in ext_flags if k.startswith("ext_ta_")]
-203324      sw2_keys = [k for k in ext_flags if k.startswith("ext_sw_")]
-203325      fw_keys = [k for k in ext_flags if k.startswith("ext_fw_")]
-203326      pl_keys = [k for k in ext_flags if k.startswith("ext_pl_")]
-203327      ml_keys = [k for k in ext_flags if k.startswith("ext_ml_")]
-203328      ct_keys = [k for k in ext_flags if k.startswith("ext_ct_")]
-203329      tw_keys = [k for k in ext_flags if k.startswith("ext_tw_")]
-203330      ts_keys = [k for k in ext_flags if k.startswith("ext_ts_")]
-203331      gt_keys = [k for k in ext_flags if k.startswith("ext_gt_")]
-203332      sc_keys = [k for k in ext_flags if k.startswith("ext_sc_")]
-203333      gq_keys = [k for k in ext_flags if k.startswith("ext_gq_")]
-203334      tc_keys = [k for k in ext_flags if k.startswith("ext_tc_")]
-203335      gnl_keys = [k for k in ext_flags if k.startswith("ext_gnl_")]
-203336      tt2_keys = [k for k in ext_flags if k.startswith("ext_tt2_")]
-203337      tm2_keys = [k for k in ext_flags if k.startswith("ext_tm2_")]
-203338      jcur_keys = [k for k in ext_flags if k.startswith(("ext_sw2_", "ext_cw2_", "ext_mc2_", "ext_sc2_"))]
-203339      fob_keys = [k for k in ext_flags if k.startswith(("ext_td2_", "ext_th2_", "ext_ta2_", "ext_fo2_", "ext_sg2_"))]
-203340      d0 = all(per_theorem[k] for k in degrau0_keys)
-203341      d1 = all(per_theorem[k] for k in degrau1_keys)
-203342      d2 = all(per_theorem[k] for k in degrau2_keys)
-203343      dS = all(per_theorem[k] for k in smatrix_keys)
-203344      dC = all(per_theorem[k] for k in cocycle_keys)
-203345      dE = all(per_theorem[k] for k in ergo_keys)
-203346      dX = all(per_theorem[k] for k in crossed_keys)
-203347      dL = all(per_theorem[k] for k in lift_keys)
-203348      dK = all(per_theorem[k] for k in corner_keys)
-203349      dB = all(per_theorem[k] for k in bw_keys)
-203350      dG = all(per_theorem[k] for k in grav_keys)
-203351      dF = all(per_theorem[k] for k in fluct_keys)
-203352      dP = all(per_theorem[k] for k in page_keys)
-203353      dEi = all(per_theorem[k] for k in einstein_keys)
-203354      dR = all(per_theorem[k] for k in rg_keys)
-203355      dV = all(per_theorem[k] for k in var_keys)
-203356      dGn = all(per_theorem[k] for k in gns_keys)
-203357      dFg = all(per_theorem[k] for k in fgns_keys)
-203358      dTw = all(per_theorem[k] for k in tw_keys)
-203359      dCc = all(per_theorem[k] for k in cc_keys)
-203360      dHh = all(per_theorem[k] for k in hh_keys)
-203361      dPs = all(per_theorem[k] for k in psi_keys)
-203362      dAb = all(per_theorem[k] for k in abs_keys)
-203363      dCz = all(per_theorem[k] for k in cmz_keys)
-203364      dMs = all(per_theorem[k] for k in ms_keys)
-203365      dNf = all(per_theorem[k] for k in nfw_keys)
-203366      dS4 = all(per_theorem[k] for k in s4_keys)
-203367      dLbg = all(per_theorem[k] for k in lbg_keys)
-203368      dSrg = all(per_theorem[k] for k in srg_keys)
-203369      dEt = all(per_theorem[k] for k in et_keys)
-203370      dTm = all(per_theorem[k] for k in tm_keys)
-203371      dLs2 = all(per_theorem[k] for k in ls2_keys)
-203372      dSs = all(per_theorem[k] for k in ss_keys)
-203373      dDt = all(per_theorem[k] for k in dt_keys)
-203374      dTlc = all(per_theorem[k] for k in tlc_keys)
-203375      dSfl = all(per_theorem[k] for k in sfl_keys)
-203376      dCl = all(per_theorem[k] for k in cl_keys)
-203377      dIp = all(per_theorem[k] for k in ip_keys)
-203378      dBs = all(per_theorem[k] for k in bs_keys)
-203379      dSr = all(per_theorem[k] for k in sr_keys)
-203380      dWs = all(per_theorem[k] for k in ws_keys)
-203381      dEw = all(per_theorem[k] for k in ew_keys)
-203382      dWe = all(per_theorem[k] for k in we_keys)
-203383      dIw = all(per_theorem[k] for k in iw_keys)
-203384      dHi = all(per_theorem[k] for k in hi_keys)
-203385      dAc = all(per_theorem[k] for k in ac_keys)
-203386      dFf = all(per_theorem[k] for k in ff_keys)
-203387      dMf = all(per_theorem[k] for k in mf_keys)
-203388      dPr = all(per_theorem[k] for k in pr_keys)
-203389      dIn = all(per_theorem[k] for k in in_keys)
-203390      dIl = all(per_theorem[k] for k in il_keys)
-203391      dBc = all(per_theorem[k] for k in bc_keys)
-203392      dSw = all(per_theorem[k] for k in sfwv_keys)
-203393      dNs = all(per_theorem[k] for k in ns_keys)
-203394      dTa = all(per_theorem[k] for k in ta_keys)
-203395      dSo = all(per_theorem[k] for k in so_keys)
-203396      dFc = all(per_theorem[k] for k in fc_keys)
-203397      dAe = all(per_theorem[k] for k in ae_keys)
-203398      dFl = all(per_theorem[k] for k in fl_keys)
-203399      dSe = all(per_theorem[k] for k in se_keys)
-203400      dWa = all(per_theorem[k] for k in wa_keys)
-203401      dGr = all(per_theorem[k] for k in gr_keys)
-203402      dCs = all(per_theorem[k] for k in cs_keys)
-203403      dEe = all(per_theorem[k] for k in ee_keys)
-203404      dPg = all(per_theorem[k] for k in pg_keys)
-203405      dPw = all(per_theorem[k] for k in pw_keys)
-203406      dRr = all(per_theorem[k] for k in rr_keys)
-203407      dTa2 = all(per_theorem[k] for k in ta2_keys)
-203408      dSw2 = all(per_theorem[k] for k in sw2_keys)
-203409      dFw = all(per_theorem[k] for k in fw_keys)
-203410      dPl = all(per_theorem[k] for k in pl_keys)
-203411      dMl = all(per_theorem[k] for k in ml_keys)
-203412      dCt = all(per_theorem[k] for k in ct_keys)
-203413      dTw = all(per_theorem[k] for k in tw_keys)
-203414      dTs = all(per_theorem[k] for k in ts_keys)
-203415      dGt = all(per_theorem[k] for k in gt_keys)
-203416      dSc = all(per_theorem[k] for k in sc_keys)
-203417      dGq = all(per_theorem[k] for k in gq_keys)
-203418      dTc = all(per_theorem[k] for k in tc_keys)
-203419      dGnl = all(per_theorem[k] for k in gnl_keys)
-203420      dTt2 = all(per_theorem[k] for k in tt2_keys)
-203421      dTm2 = all(per_theorem[k] for k in tm2_keys)
-203422      dJc2 = all(per_theorem[k] for k in jcur_keys)
-203423      dFo2 = all(per_theorem[k] for k in fob_keys)
-203424      nnt_keys = [k for k in ext_flags if k.startswith("ext_nnt_")]
-203425      wv3_keys = [k for k in ext_flags if k.startswith("ext_wv3_")]
-203426      coin_keys = [k for k in ext_flags if k.startswith("ext_coin_")]
-203427      dNn2 = all(per_theorem[k] for k in nnt_keys)
-203428      dWv2 = all(per_theorem[k] for k in wv3_keys)
-203429      dCn2 = all(per_theorem[k] for k in coin_keys)
-203430      ph_keys = [k for k in ext_flags if k.startswith("ext_ph_")]
-203431      dPh2 = all(per_theorem[k] for k in ph_keys)
-203432      rm_keys = [k for k in ext_flags if k.startswith("ext_rm_")]
-203433      wn_keys = [k for k in ext_flags if k.startswith("ext_wn_")]
-203434      dRm2 = all(per_theorem[k] for k in rm_keys)
-203435      dWn2 = all(per_theorem[k] for k in wn_keys)
-203436      checks = [
-203437          ("kernel_round_green", bool(kf.get("all_verified") is True)),
-203438          ("all_ext_theorems_axiom_clean", bool(n_ok == len(ext_flags))),
-203439          ("degrau0_closed_in_kernel", d0),
-203440          ("degrau1_core_closed_in_kernel", d1),
-203441          ("degrau2_concrete_pp_index_computed", d2),
-203442          ("smatrix_boundary_theorem_closed", dS),
-203443          ("cocycle_finite_face_closed", dC),
-203444          ("ergodicity_finite_face_closed", dE),
-203445          ("crossed_product_dual_weight_closed", dX),
-203446          ("global_lift_ladder_skeleton_closed", dL),
-203447          ("corner_family_constructed_finite_face", dK),
-203448          ("bw_two_halves_in_kernel", dB),
-203449          ("graviton_spin2_kinematics_closed", dG),
-203450          ("geometry_fluctuation_skeleton_closed", dF),
-203451          ("page_information_mechanism_closed", dP),
-203452          ("einstein_first_law_and_clausius_closed", dEi),
-203453          ("rg_corner_stability_closed", dR),
-203454          ("variational_inhabitant_closed", dV),
-203455          ("gns_functional_typed", dGn),
-203456          ("finite_gns_term_constructed", dFg),
-203457          ("transport_witness_typed", dTw),
-203458          ("covariant_corner_finite_face", dCc),
-203459          ("hilbert_home_properties_derived", dHh),
-203460          ("psi_field_defines_home", dPs),
-203461          ("absolute_one_canonical_construction", dAb),
-203462          ("continuous_modular_zero", dCz),
-203463          ("minimal_solder_2d", dMs),
-203464          ("no_full_witness_theorem", dNf),
-203465          ("solder_4d_skeleton", dS4),
-203466          ("local_breuer_gap_package", dLbg),
-203467          ("susy_relative_level4", dSrg),
-203468          ("emergence_triad", dEt),
-203469          ("triad_master_full", dTm),
-203470          ("linearized_spin2_finite_face", dLs2),
-203471          ("semifinite_seed_increment1", dSs),
-203472          ("dimension_trace_bridge", dDt),
-203473          ("three_locks_corner_kernel", dTlc),
-203474          ("semifinite_lattice_infinite", dSfl),
-203475          ("closed_lattice_hilbert_face", dCl),
-203476          ("invariant_projection_commutant", dIp),
-203477          ("bicommutant_skeleton_normality", dBs),
-203478          ("spectral_reduction_one_witness", dSr),
-203479          ("witness_seed_verb_word", dWs),
-203480          ("exact_witness_identification", dEw),
-203481          ("word_existence_finite_face", dWe),
-203482          ("infinite_word_cfc_isolated_zero", dIw),
-203483          ("hilbert_inhabitant_corner_fires", dHi),
-203484          ("aqft_core_package_inhabited", dAc),
-203485          ("four_frame_from_modular_boosts", dFf),
-203486          ("master_theorem_fires_on_inhabitants", dMf),
-203487          ("programmer_rule_superposition", dPr),
-203488          ("isotone_physical_net_inhabited", dIn),
-203489          ("ideal_limit_flow_law", dIl),
-203490          ("bench_certificate_and_hardening", dBc),
-203491          ("curved_frame_and_witness_type", dSw),
-203492          ("number_operator_selfadjoint", dNs),
-203493          ("tail_net_and_strong_assembly", dTa),
-203494          ("continuous_solder_field", dSo),
-203495          ("first_curvature", dFc),
-203496          ("ansatz_einstein_tensor", dAe),
-203497          ("fallen_light", dFl),
-203498          ("solved_field_equation", dSe),
-203499          ("walls_assault", dWa),
-203500          ("graviton_reading", dGr),
-203501          ("continuum_shards", dCs),
-203502      ]
-203503      all_v = bool(all(v for _, v in checks))
-203504      return {
-203505          "theorem": ("A ESCADA DOS EXTERNOS (sombra finita): Tomita-Takesaki finito-dimensional "
-203506                      "COMPLETO + bicomutante concreto + Tomiyama + relacoes de Jones + MASA, "
-203507                      "todos verificados pelo kernel na lib TGLExt (mesma auditoria fail-closed)."),
-203508          "ladder": {
-203509              "degrau_0_finite_tomita_takesaki": ("CLOSED_IN_KERNEL" if d0 else "NOT_VERIFIED_THIS_RUN"),
-203510              "degrau_1_von_neumann_basics": ("CLOSED_IN_KERNEL__INCLUDING_GENERAL_BICOMMUTANT" if d1
-203511                                              else "NOT_VERIFIED_THIS_RUN"),
-203512              "degrau_2_finite_jones_index": ("CONCRETE_PP_INDEX_AND_MARKOV_WEIGHTS_COMPUTED__MULTIMATRIX_GENERAL_OPEN" if d2
-203513                                              else "NOT_VERIFIED_THIS_RUN"),
-203514              "degrau_3_continuum_III1_BW": "OPEN__RESEARCH (documentado; nada reivindicado)",
-203515              "s_matrix_boundary_theorem": ("CLOSED_IN_KERNEL__THETA_GENERIC_BETA_RUNTIME" if dS
-203516                                            else "NOT_VERIFIED_THIS_RUN"),
-203517              "connes_cocycle_finite_face": ("CLOSED_IN_KERNEL__GLOBAL_LIFT_REMAINS_OPEN" if dC
-203518                                             else "NOT_VERIFIED_THIS_RUN"),
-203519              "ergodicity_T1_finite_face": ("CLOSED_IN_KERNEL__N3_AND_III1_REMAIN_OPEN" if dE
-203520                                            else "NOT_VERIFIED_THIS_RUN"),
-203521              "crossed_product_dual_weight_finite_face": ("CLOSED_IN_KERNEL__GLOBAL_LIFT_REMAINS_OPEN" if dX
-203522                                                          else "NOT_VERIFIED_THIS_RUN"),
-203523              "global_lift_ladder_skeleton": ("CLOSED_IN_KERNEL__CONTINUOUS_CLOSURE_EXTERNAL_KNOWN__WITNESS_AND_PF_OPEN" if dL
-203524                                              else "NOT_VERIFIED_THIS_RUN"),
-203525              "corner_family_P_F": ("CONSTRUCTED_IN_KERNEL_FINITE_FACE__ZERO_KERNEL_IN_GENUINE_CORE_CONDITIONAL" if dK
-203526                                    else "NOT_VERIFIED_THIS_RUN"),
-203527              "bw_gate4_two_halves": ("TWO_HALVES_IN_KERNEL__WEDGE_IDENTIFICATION_KNOWN_BW1975__BEYOND_WEDGES_OPEN" if dB
-203528                                      else "NOT_VERIFIED_THIS_RUN"),
-203529              "graviton_gate7_kinematics": ("SPIN2_KINEMATICS_CLOSED_IN_KERNEL__DYNAMICS_AND_INTERACTIONS_OPEN" if dG
-203530                                            else "NOT_VERIFIED_THIS_RUN"),
-203531              "geometry_gate6_fluctuations": ("FLUCTUATION_SKELETON_CLOSED_IN_KERNEL__FULL_QUANTUM_GEOMETRY_OPEN" if dF
-203532                                              else "NOT_VERIFIED_THIS_RUN"),
-203533              "page_gate9_information": ("MECHANISM_CLOSED_IN_KERNEL__HORIZON_MODEL_AND_AREA_LAW_OPEN" if dP
-203534                                         else "NOT_VERIFIED_THIS_RUN"),
-203535              "einstein_gate5_composition": ("ALL_HOUSE_LINKS_IN_KERNEL__LOVELOCK_KNOWN__KILLING_RESIDUE_NAMED" if dEi
-203536                                             else "NOT_VERIFIED_THIS_RUN"),
-203537              "rg_gate8_corner_stability": ("CORNER_IS_RG_FIXED_POINT_FINITE_FACE__INTERACTIONS_AND_ANOMALIES_OPEN" if dR
-203538                                            else "NOT_VERIFIED_THIS_RUN"),
-203539              "variational_inhabitant": ("INHABITANT_IS_THE_FUNCTIONAL__GIBBS_UNIQUE_LEGENDRE_CRITICAL__EXISTENCE_VARIATIONAL" if dV
-203540                                         else "NOT_VERIFIED_THIS_RUN"),
-203541              "gns_bridge_degrau3": ("FUNCTIONAL_TYPED_IN_MATHLIB_PREDUAL__GNS_INSTANTIATION_BLOCKED_NAMED_gns_matrix_instance_whnf_timeout" if dGn
-203542                                     else "NOT_VERIFIED_THIS_RUN"),
-203543              "finite_gns_no_completion": ("NAME_GNS_TERM_CONSTRUCTED_FINITE__NEGATIVE_UNDONE_ON_FINITE_FACE__GENERIC_API_COMPOSITION_REMAINS" if dFg
-203544                                           else "NOT_VERIFIED_THIS_RUN"),
-203545              "transport_witness": ("WITNESS_IS_THE_TRANSPORT_LAW__EL_GENUINE__HOLONOMY_CLOSES_IN_COMMUTATOR__CONTINUOUS_COVARIANT_FAMILY_OPEN" if dTw
-203546                                    else "NOT_VERIFIED_THIS_RUN"),
-203547              "covariant_corner_finite_face": ("MEMO_FOUR_CONDITIONS_TYPED_AND_TERM_CONSTRUCTED_FINITE_FACE__GENUINE_CORE_R_ACTION_POINCARE_OPEN" if dCc
-203548                                               else "NOT_VERIFIED_THIS_RUN"),
-203549              "hilbert_home_morada": ("FOUR_CORNER_PROPERTIES_DERIVED_FROM_INTERTWININGS_INFINITE_DIM__PACKAGE_CONSTRUCTION_FROM_III1_NET_OPEN__SINGLE_HYPOTHESIS_NAMED_TGL_SOLDERED_BREUER_HILBERT_PACKAGE" if dHh
-203550                                      else "NOT_VERIFIED_THIS_RUN"),
-203551              "psi_emergence": ("OMEGA_ONE_UNDERDETERMINES_HOME_IN_KERNEL__PSI_FIELD_IS_THE_PRIMITIVE__NAME_HOME_FLOW_KMS_CORNER_ALL_DERIVED__OPEN_IS_EMERGENT_QG_OF_PSI" if dPs
-203552                                else "NOT_VERIFIED_THIS_RUN"),
-203553              "absolute_one": ("PSI_EQ_ONE_ABS__CANONICAL_TERM_NO_CHOICE__NAME_IS_TRACE__ABSOLUTE_FLOW_TRIVIAL__KER_NONZERO_DERIVED__PF_FIXES_THE_ONE__CONTINUUM_PACKAGE_OPEN" if dAb
-203554                               else "NOT_VERIFIED_THIS_RUN"),
-203555              "continuous_modular_zero": ("INVERSE_PARITY_JKJ_EQ_NEG_K__ZERO_MODE_K_OMEGA_ZERO__FACES_HALF_HALF__PYTHAGORAS_CONTINUOUS__TRANSPORT_ALPHA__SUSY_QUARTER_THRESHOLD__OPEN_IS_BREUER_FREDHOLM_DIRAC" if dCz
-203556                                           else "NOT_VERIFIED_THIS_RUN"),
-203557              "minimal_solder_2d": ("TWO_DIRECTIONS_NONCOMMUTING_GENERATORS_GIVE_NONZERO_CURVATURE__SOLDERED_METRIC_LORENTZIAN__FIRST_CURVATURE_RECOVERED_R_EQ_2C1C2__4D_OPERADIC_SOLDER_FROM_PSI_DYNAMICS_OPEN" if dMs
-203558                                     else "NOT_VERIFIED_THIS_RUN"),
-203559              "no_full_witness": ("FULL_WITNESS_FALSE_IS_TRUE_BY_THEOREM__BETA_FORBIDS_FULL_STATIC_WITNESS__CANONICAL_WITNESS_IS_HALF_NAT_BOUNDARY__LEAKAGE_RATE_UNIQUE_GKLS_FACE" if dNf
-203560                                   else "NOT_VERIFIED_THIS_RUN"),
-203561              "solder_4d": ("SO13_DEFINING_PROPERTY_AND_BRACKET_CLOSURE_IN_KERNEL__NONCOMPACT_MARK_KK_EQ_MINUS_J__THOMAS_WIGNER_FACE__FAITHFUL_REP_AND_4D_CURVATURE_RECOVERED__SOLDER_AS_FIELD_AND_SYLVESTER_AND_BREUER_OPEN" if dS4
-203562                             else "NOT_VERIFIED_THIS_RUN"),
-203563              "local_breuer_gap": ("WALL_CORRECTED_ANSWER8__GLOBAL_TAU_COMPACTNESS_REFUTED_TYPED__LOCAL_GAP_PACKAGE_GIVES_B3_AS_COMPOSITION__NO_FINITE_WEYL_PAIR__ZERO_MODE_WEIGHT_IS_ONE_EQ_OMEGA_I__HOME_IS_SEMIFINITE_CORE_AMPLIFICATION_ANSWER9" if dLbg
-203564                                    else "NOT_VERIFIED_THIS_RUN"),
-203565              "susy_relative_gap": ("LEVEL4_TYPED_AND_COMPOSED__SUSY_RELATIVE_GIVES_LOCAL_BREUER_GAP__KERNEL_DIM_LE_RANK_OF_INSCRIPTION_DISCRETE_BS_FACE__TRANSPORTED_SOLDER_INSCRIBES_SAME_METRIC__ONLY_INTERNAL_GAP_H1_REMAINS" if dSrg
-203566                                     else "NOT_VERIFIED_THIS_RUN"),
-203567              "emergence_triad": ("TGL_QUANTUM_GRAVITY_EMERGENCE_REDUCED_TO_THREE_NAMED_HYPOTHESES__H1_INTERNAL_SUSY_RELATIVE_GAP_MIGUEL__H2_SMOOTH_MODULAR_FOUR_FRAME_CARTAN__H3_LOCAL_HORIZON_EQUILIBRIUM_EINSTEIN__MASTER_THEOREM_COMPOSED_IN_KERNEL__F3_CLOSED_BY_CONGRUENCE__F4_SECTION_FROM_GLOBAL_NAME__NATURE_DECIDES" if dEt
-203568                                   else "NOT_VERIFIED_THIS_RUN"),
-203569              "triad_master": ("FULL_TRIAD_COMPOSED_H1_AND_H2_AND_H3_IMPLY_PENTAD__BREUER_NAME_COFRAME_LORENTZ_AND_CLAUSIUS_SIDE__EINSTEIN_COEFFICIENT_8PIG_EMERGES_FROM_UNRUH_TIMES_BEKENSTEIN_HAWKING__JACOBI_BIANCHI_SEED_IN_KERNEL__HYPOTHESES_ARE_THE_FRONTIER" if dTm
-203570                                else "NOT_VERIFIED_THIS_RUN"),
-203571              "linearized_spin2": ("DOUBLE_ANGLE_HELICITY_LAW_IN_KERNEL__TT_SECTOR_POSITIVE_NO_NEGATIVE_NORM__EXACTLY_TWO_POLARIZATIONS__FINITE_FACE_OF_ITEM6__FIERZ_PAULI_EL_AND_FULL_GHOST_FREEDOM_NEED_THE_CONTINUUM" if dLs2
-203572                                    else "NOT_VERIFIED_THIS_RUN"),
-203573              "semifinite_seed": ("SEMIFINITE_ANALYSIS_INCREMENT_1__TRACE_FAITHFULNESS_ON_PSD_CONE_PROVED__MONOTONE_AND_POSITIVE__FIRST_CONCRETE_INHABITANT_OF_FAITHFUL_WEIGHT_AXIOMS__CONTINUUM_AFFILIATION_AND_NORMALITY_REMAIN" if dSs
-203574                                   else "NOT_VERIFIED_THIS_RUN"),
-203575              "dimension_trace": ("SEMIFINITE_ANALYSIS_INCREMENT_2__DIMENSION_TRACE_ON_REAL_SUBSPACE_LATTICE_IS_GENUINE_INSTANCE_OF_V64_LAYER__ABSTRACT_BREUER_THEOREM_FIRES_ON_CONCRETE_KERNEL__FULL_PROFILE_POSITIVE_FINITE_RANK_BOUNDED__INFINITE_DIM_CLOSED_SUBSPACES_REMAIN" if dDt
-203576                                   else "NOT_VERIFIED_THIS_RUN"),
-203577              "three_locks_corner": ("CERTIFICATE_II_FINITE_FACE_ELEVATED_TO_KERNEL_THEOREM__ABSTRACT_BREUER_FIRES_ON_H3L_THREE_LOCKS_OPERATOR__WITNESS_IN_THREE_LOCKS_FORCES_NONTRIVIAL_CORNER__WEIGHT_EQUALS_TR_PF_BY_DEFINITION__NAME_IS_ONE_DERIVED__DIM_BOUNDED_BY_INSCRIPTION__III1_REMAINS" if dTlc
-203578                                      else "NOT_VERIFIED_THIS_RUN"),
-203579              "semifinite_lattice": ("SEMIFINITE_ANALYSIS_INCREMENT_3__GENUINELY_SEMIFINITE_DIMENSION_TRACE_WITHOUT_AMBIENT_FINITENESS__ATOM_WEIGHS_ONE_EQ_OMEGA_I__TOP_WEIGHS_INFINITY__GLOBAL_GAP_IMPOSSIBLE_BY_THEOREM_IN_INFINITE_DIM_ANSWER8_FORCED__LOCAL_BREUER_FIRES_WITH_FINITE_KERNEL__INHABITED_IN_GENUINE_INFINITE_HOME__CLOSED_SUBSPACES_AND_NORMALITY_REMAIN" if dSfl
-203580                                      else "NOT_VERIFIED_THIS_RUN"),
-203581              "closed_lattice": ("SEMIFINITE_ANALYSIS_INCREMENT_4__HILBERT_FACE__ATOM_IS_CLOSED__SEMIFINITENESS_INSIDE_PROJECTION_LATTICE__DOUBLE_ORTHOCOMPLEMENT_AND_ISCOMPL_FOR_CLOSED__INFINITY_LIVES_IN_COMPLEMENT_OF_INSCRIPTION__BREUER_CORNER_IS_CLOSED_FINITE_PROJECTOR_WITH_INFINITE_COMPLEMENT__VON_NEUMANN_SUBALGEBRA_AND_NORMALITY_REMAIN" if dCl
-203582                                  else "NOT_VERIFIED_THIS_RUN"),
-203583              "invariant_projection": ("SEMIFINITE_ANALYSIS_INCREMENT_5__VON_NEUMANN_DICTIONARY__INVARIANT_SUBSPACE_IFF_PROJECTION_IN_COMMUTANT__ADJOINT_SWAPS_FACE_AND_COUNTERFACE__SELFADJOINT_KERNEL_PROJECTION_COMMUTES__BREUER_CORNER_IS_FINITE_PROJECTION_OF_THE_COMMUTANT_IN_INFINITE_COMPLEMENT__FULL_VN_ALGEBRA_BICOMMUTANT_AND_NORMALITY_REMAIN" if dIp
-203584                                        else "NOT_VERIFIED_THIS_RUN"),
-203585              "bicommutant_skeleton": ("SEMIFINITE_ANALYSIS_INCREMENT_6__DIMENSION_TRACE_IS_NORMAL_ON_CHAINS_THE_RULE_IS_CAUSAL__SET_IN_DOUBLE_COMMUTANT_FREE__TRIPLE_COMMUTANT_COLLAPSES__COMMUTANT_IS_UNITAL_MONOID__CORNER_IN_CENTRALIZER_AND_RESPECTS_ALGEBRAIC_BICOMMUTANT__CONTINUOUS_BICOMMUTANT_AND_SPECTRAL_MEMBERSHIP_REMAIN" if dBs
-203586                                        else "NOT_VERIFIED_THIS_RUN"),
-203587              "spectral_reduction": ("SEMIFINITE_ANALYSIS_INCREMENT_7__COMMUTANT_IS_SOT_CLOSED_TOPOLOGICAL_HALF_OF_VON_NEUMANN__COMMUTANT_IS_SOT_CLOSED_SUBALGEBRA_PIECE_BY_PIECE__POLYNOMIALS_AND_THEIR_POINTWISE_LIMITS_LIVE_IN_DOUBLE_COMMUTANT__RESIDUE_REDUCED_TO_ONE_NAMED_WITNESS_SPECTRAL_APPROXIMATION__CONCRETE_BREUER_CORNER_CONDITIONAL_ON_THE_WITNESS__WITNESS_IS_KNOWN_FOR_SELFADJOINT_WITH_ISOLATED_ZERO__BUILDING_IT_IN_KERNEL_IS_THE_PROGRAM" if dSr
-203588                                      else "NOT_VERIFIED_THIS_RUN"),
-203589              "witness_seed": ("SEMIFINITE_ANALYSIS_INCREMENT_8__THE_VERB_ANNIHILATING_WORD_MINTS_THE_NAME_CANDIDATE__LANDS_IN_CORNER__FIXES_CORNER__IDEMPOTENT_VERB_OF_NAME_IS_NAME__NO_SPECTRAL_THEOREM_USED_PURE_WORD_ALGEBRA__REMAINING_SELFADJOINTNESS_PLUS_UNIQUENESS_OF_ORTHOGONAL_PROJECTION_AND_EXISTENCE_OF_ANNIHILATING_WORD_IN_INFINITE_DIM" if dWs
-203590                                else "NOT_VERIFIED_THIS_RUN"),
-203591              "exact_witness": ("SEMIFINITE_ANALYSIS_INCREMENT_9__REAL_WORD_IS_SELFADJOINT__SELFADJOINT_IDEMPOTENT_LANDING_FIXING_IS_THE_ORTHOGONAL_PROJECTION_UNIQUENESS__THE_IDENTIFICATION_STARPROJECTION_EQUALS_NORMALIZED_WORD__SPECTRAL_WITNESS_PROVED_CONSTANT_SEQUENCE__BREUER_CORNER_WITH_WITNESS_DISCHARGED_TO_ANNIHILATING_WORD__REMAINING_EXISTENCE_OF_WORD_MINIMAL_POLYNOMIAL_OR_CFC_KNOWN" if dEw
-203592                                 else "NOT_VERIFIED_THIS_RUN"),
-203593              "word_existence": ("SEMIFINITE_ANALYSIS_INCREMENT_10__MINPOLY_OF_SELFADJOINT_IS_REAL__ZERO_HAS_SIMPLE_MULTIPLICITY_BY_NORM_ARGUMENT_NO_DIAGONALIZATION__ANNIHILATING_WORD_EXISTS_ON_FINITE_FACE__SPECTRAL_WITNESS_UNCONDITIONAL_THEOREM_ON_FINITE_FACE__CORNER_IN_ALGEBRA_NO_EXTRA_HYPOTHESIS__REMAINING_INFINITE_DIM_WORD_VIA_CFC_WITH_ISOLATED_ZERO_KNOWN" if dWe
-203594                                  else "NOT_VERIFIED_THIS_RUN"),
-203595              "infinite_word": ("SEMIFINITE_ANALYSIS_INCREMENT_11__KER_OF_SQUARE_EQUALS_KER__CFC_OF_POLYNOMIAL_IS_AEVAL__SPECTRAL_PROJECTION_IS_THE_NAME_CFC_HAT_EQUALS_STARPROJECTION__WEIERSTRASS_GIVES_THE_WORD_IN_INFINITE_DIM__SPECTRAL_WITNESS_THEOREM_FOR_ISOLATED_ZERO__CONCRETE_BREUER_CORNER_INFINITE_WITH_STRUCTURAL_HYPOTHESES__GATE_UNMOVED_FIVE_FORMAL_SEALS_REMAIN" if dIw
-203596                                 else "NOT_VERIFIED_THIS_RUN"),
-203597              "hilbert_inhabitant": ("SEMIFINITE_ANALYSIS_INCREMENT_12__ELL_TWO_GENUINELY_INFINITE_DIMENSIONAL__CONCRETE_OPERATOR_ONE_MINUS_ATOM_PROJECTION__SPECTRUM_IN_ZERO_ONE_GAP_ONE__BREUER_CORNER_FIRES_FULLY_CONSTRUCTED_NO_PENDING_HYPOTHESIS__CORNER_WEIGHS_THE_NAME_TAU_EQUALS_ONE__TYPE_I_INFINITY_INHABITANT_NOT_THE_MODULAR_DIRAC__GATE_UNMOVED" if dHi
-203598                                      else "NOT_VERIFIED_THIS_RUN"),
-203599              "aqft_core_inhabitant": ("SEMIFINITE_ANALYSIS_INCREMENT_13__FIRST_INHABITANT_OF_HILBERT_HOME_PACKAGE_AS_TERM_NOT_NONEMPTY__GENERIC_LOCKNET_CONSTRUCTOR_REUSABLE_FOR_FUTURE_DIRAC__GENUINE_INTERNAL_FLOW_EXP_IST_NOT_IDENTITY__INTERTWINING_BY_COMMUTE_EXP__NAME_FIXED_BY_FLOW_IN_EVERY_REGION__BREUER_LAYER_INHABITED_TAU_PF_EQUALS_ONE_EVERY_REGION__CONSTANT_NET_TRIVIAL_EXTERNAL_GROUP_HONESTLY_DECLARED__III1_NET_REMAINS_THE_HYPOTHESIS__GATE_UNMOVED" if dAc
-203600                                        else "NOT_VERIFIED_THIS_RUN"),
-203601              "concrete_four_frame": ("SEMIFINITE_ANALYSIS_INCREMENT_14__FOUR_DIRECTIONS_BORN_FROM_MODULAR_BOOST_GENERATORS_K1_K2_K3_OF_V63_APPLIED_TO_NAME_FIDUCIAL__NOT_INSERTED_BY_HAND__DETERMINANT_ONE_BY_THEOREM__H2_FINITE_FACE_FIRES_DUAL_COFRAME_AND_LORENTZ_METRIC_BY_CONGRUENCE__SMOOTH_FIELD_OVER_SPACETIME_REMAINS_H2_CONTENT__GATE_UNMOVED" if dFf
-203602                                       else "NOT_VERIFIED_THIS_RUN"),
-203603              "the_master_fires": ("SEMIFINITE_ANALYSIS_INCREMENT_15__DIMENSION_TRACE_SUBADDITIVITY_PROVED_GRASSMANN_PLUS_HONEST_TOP_CASES__H1_LEVEL4_CERTIFICATE_INHABITED_ON_REAL_SUBSPACE_LATTICE_OF_THE_INHABITANT_NOT_THE_TOY__H3_HORIZON_EQUILIBRIUM_INHABITED_EXACT_CLAUSIUS_BEKENSTEIN_HAWKING__MASTER_THEOREM_V74_FIRES_WITH_ALL_FOUR_DATA_CONSTRUCTED__FULL_PENTAD_BREUER_NAME_ONE_BOOST_COFRAME_LORENTZ_EINSTEIN_COEFFICIENT__H3_IS_NUMERIC_CERTIFICATE_PHYSICS_REMAINS_HYPOTHESIS__GATE_UNMOVED" if dMf
-203604                                    else "NOT_VERIFIED_THIS_RUN"),
-203605              "programmer_rule": ("SEMIFINITE_ANALYSIS_INCREMENT_17__PROGRAMMER_RULE_TYPE_INHABITED_BY_BEAM_SPLITTER__COEXISTENCE_IS_UNITARITY_SIN2_PLUS_COS2_EQ_ONE_EQ_OMEGA_I__SUPERPOSITION_NOT_AUTONOMOUS_ANGLE_UNIQUE_GIVEN_BRANCH_WEIGHT__COEFFICIENTS_FORCED_BY_BOUNDARY_PARAMETER__NAMING_ONTO_TYPED_INEQUALITY_BY_OPERATOR" if dPr
-203606                                   else "NOT_VERIFIED_THIS_RUN"),
-203607              "isotone_net": ("SEMIFINITE_ANALYSIS_INCREMENT_18__PHYSICAL_NET_DATA_INHABITED__GROWING_FIBERS_SPAN_OF_INSCRIPTIONS__INCLUSION_ZERO_TO_ONE_NOT_SURJECTIVE_BY_ORTHONORMALITY__RESTRICTED_LOCKS_INTERTWINE_WITH_INCLUSIONS__GENUINE_FLOW_PER_FIBER__BOOL_FLIP_GROUP_NONTRIVIAL_U_EQ_ONE_MINUS_TWO_P__FINITE_DIM_FIBERS_AND_NONGEOMETRIC_ACTION_DECLARED__III1_LEVEL_RESERVED_FOR_V2__GATE_UNMOVED" if dIn
-203608                               else "NOT_VERIFIED_THIS_RUN"),
-203609              "ideal_limit": ("SEMIFINITE_ANALYSIS_INCREMENT_19__IDEAL_ZERO_NAMED_NOT_INHABITED_OPTION_TYPE__CHANNEL_NEVER_REACHES_IDEAL_ZERO_AXIOM_PURE_AUDIT_ONLY__FLOW_LAW_PHI_S_PLUS_T_EQ_PHI_S_COMPOSE_PHI_T_PROVED__OMEGA_INFINITY_OUTSIDE_PREDUAL_FROZEN_AS_V2_SPEC__GATE_UNMOVED" if dIl
-203610                              else "NOT_VERIFIED_THIS_RUN"),
-203611              "bench_certificate": ("SEMIFINITE_ANALYSIS_INCREMENT_20__V1_CERTIFICATE_INHABITED_ON_THE_BENCH_ON_PURPOSE_NON_RESERVED_NAME__TYPE_LETTER_DOES_NOT_FORCE_SPIRIT_PROVED_THREE_FACES__STRONG_TYPES_TYPED_UNBOUNDED_INFINITE_FIBER_NONCONSTANT_FRAME__BENCH_CANNOT_FEED_STRONG_BY_THEOREM__GATE_REPOINTED_STRICTLY_TIGHTER__GATE_UNMOVED" if dBc
-203612                                    else "NOT_VERIFIED_THIS_RUN"),
-203613              "witness_v2": ("SEMIFINITE_ANALYSIS_INCREMENTS_21_22__CURVED_FRAME_FEEDS_FIRST_STRONG_FACE_NONCONSTANT_SMOOTH_DET_UNIT__FULL_WITNESS_DATA_TYPED_GROUP_ACTION_COVARIANT_INCLUSIONS_FLOW_LAW__UNTYPABLE_HALF_NAMED_III1_AFFILIATION_H3_SPIN2_POINCARE__FREE_SCALAR_KNOWN_EXTERNAL__GATE_UNMOVED" if dSw
-203614                             else "NOT_VERIFIED_THIS_RUN"),
-203615              "number_operator": ("SEMIFINITE_ANALYSIS_INCREMENTS_23_24__NUMBER_OPERATOR_N_ON_ELL2_PROPER_DENSE_DOMAIN__SYMMETRIC_UNBOUNDED_NAME_IN_KERNEL__HARD_INCLUSION_BY_TRUNCATION_S_LE_C_SQRT_S__STAR_N_EQ_N_PROVED_FIRST_CONCRETE_UNBOUNDED_SELFADJOINT__GENUINELY_UNBOUNDED_DIRAC_INHABITED__GATE_UNMOVED" if dNs
-203616                                  else "NOT_VERIFIED_THIS_RUN"),
-203617              "strong_assembly": ("SEMIFINITE_ANALYSIS_INCREMENTS_25_26__TAIL_NET_INFINITE_DIM_FIBERS_CLOSED_GENUINE_ISOTONY__KER_N_EQ_NAME_ATOM_TAU_ONE__STRONG_CERTIFICATE_ASSEMBLED_NON_RESERVED_FIRST__THREE_RESERVED_NAMES_MINTED_CORE_CORNER_FRAME__SEAL_STAYS_CONDITIONAL" if dTa
-203618                                  else "NOT_VERIFIED_THIS_RUN"),
-203619              "solder_field": ("SEMIFINITE_ANALYSIS_INCREMENT_27__CONTINUOUS_SOLDER_G_EQ_ET_ETA_E_ON_CURVED_FRAME__SYMMETRIC_SMOOTH_NONCONSTANT__LORENTZIAN_DET_NEG_EVERYWHERE__FOURTH_RESERVED_NAME_MINTED__EINSTEIN_NOT_TYPED_ON_PURPOSE_CURVATURE_WALL_NAMED__SEAL_STAYS_CONDITIONAL" if dSo
-203620                               else "NOT_VERIFIED_THIS_RUN"),
-203621              "first_curvature": ("SEMIFINITE_ANALYSIS_INCREMENT_28__CURVATURE_LAYER_BY_HAND__CHRISTOFFELS_DERIVED_FROM_METRIC__R1001_EQ_MINUS_TWO_Q_NEGATIVE_EVERYWHERE__RULER_PAIR_TIME_ANSATZ_FLAT__STATIC_SOLDER_INHABITS_CONTRACT__SEAL_STAYS_CONDITIONAL" if dFc
-203622                                  else "NOT_VERIFIED_THIS_RUN"),
-203623              "ansatz_einstein": ("SEMIFINITE_ANALYSIS_INCREMENT_29__EINSTEIN_TENSOR_OF_THE_ANSATZ__BIANCHI_ZEROS_IDENTICAL_G00_G11__TRANSVERSE_SOURCE_DEMAND_G22__FIRST_FIELD_EQUATION_THEOREM_VACUUM_IMPLIES_FLAT__RINDLER_FLAT_VACUUM_MEMBER_HORIZON_EXCLUDED_BY_TYPE__SEAL_STAYS_CONDITIONAL" if dAe
-203624                                  else "NOT_VERIFIED_THIS_RUN"),
-203625              "fallen_light": ("SEMIFINITE_ANALYSIS_INCREMENT_30__SECTOR_HAS_NO_GEOMETRY_IN_ITSELF_CONSTANT_FLAT__GEOMETRY_IS_SECOND_VARIATION_INSCRIBED_IFF__EVERYTHING_GEOMETRIC_IS_PROJECTED_BY_TYPE__FALL_DEMANDS_SOURCE__SEAL_STAYS_CONDITIONAL" if dFl
-203626                               else "NOT_VERIFIED_THIS_RUN"),
-203627              "solved_equation": ("SEMIFINITE_ANALYSIS_INCREMENT_31__FIRST_SOLVED_FIELD_EQUATION__COSH_SOLVES_G22_EQ_KAPPA_SQ_GLOBALLY__SOURCE_IMPLIES_CURVATURE__WEAK_CONTRACT_INHABITED_AS_PROBE__FIFTH_FLIP_RESERVED_FOR_EMERGENCE__SEAL_STAYS_CONDITIONAL" if dSe
-203628                                  else "NOT_VERIFIED_THIS_RUN"),
-203629              "walls_assault": ("SEMIFINITE_ANALYSIS_INCREMENTS_32_33__REDUCED_JACOBSON_EMERGENCE_CLAUSIUS_FORCES_FIELD_EQUATION_VIA_BIANCHI_ZERO__TYPABLE_HALF_OF_FULL_WITNESS_INHABITED_GENUINE_GROUP_ACTION__WALLS_SHRUNK_TO_RAYCHAUDHURI_AND_POINCARE_III1__V2_RESERVED__SEAL_STAYS_CONDITIONAL" if dWa
-203630                                else "NOT_VERIFIED_THIS_RUN"),
-203631              "graviton_reading": ("SEMIFINITE_ANALYSIS_INCREMENT_34__READER_RIDES_BIANCHI_ZEROS__PHYSICAL_IN_SECOND_DERIVATIVE_FIRST_IS_GAUGE_SAME_POINT__HYPERBOLIC_GEAR_TWO_TO_ONE_READING_ONTO__SEAL_STAYS_CONDITIONAL" if dGr
-203632                                   else "NOT_VERIFIED_THIS_RUN"),
-203633              "continuum_shards": ("SEMIFINITE_ANALYSIS_INCREMENT_35__GRAVITON_WAVE_EQUATION_IN_CONTINUUM_DALEMBERT_ANY_C2__FIBER_FEELS_THE_GROUP_FLIP_FIXES_REGION__WALLS_SHRUNK_TT_GHOST_POINCARE10_III1__BENCH_TEST_EMITTED__SEAL_STAYS_CONDITIONAL" if dCs
-203634                                   else "NOT_VERIFIED_THIS_RUN"),
-203635              "master_continuum": ("SEMIFINITE_ANALYSIS_INCREMENTS_36_37_38__CONTINUOUS_MASTER_CONTRACT_ON_THE_SOLDER__FULL_NULL_CONE_CLAUSIUS_IFF_FIELD_EQUATION__FIFTH_RESERVED_NAME_MINTED_EINSTEIN__LORENTZ_GROUP_BY_HAND_DEFINING_RELATION__BOOST_LAW_IS_HYPERBOLIC_GEAR__POINCARE_TEN_DIRECTIONS_FAITHFUL__PARITY_MOVES_FIBER_FIXING_ORIGIN__PROPER_SECTOR_FIBERS_BLIND__WITNESS_WALL_NAMED_UNITARY_REP_PLUS_III1__SEAL_STAYS_CONDITIONAL" if (dEe and dPg and dPw)
-203636                                    else "NOT_VERIFIED_THIS_RUN"),
-203637              "regular_rep": ("SEMIFINITE_ANALYSIS_INCREMENT_39__REGULAR_REPRESENTATION_OF_POINCARE_ON_L2_SPACETIME__UNITARITY_BORN_FROM_DEFINING_RELATION_ABS_DET_ONE__GROUP_LAW_PROVED__FAITHFUL_EVERY_NONIDENTITY_MOVES_A_VECTOR__BOOST_NOW_SEEN__WITNESS_RESIDUE_FIBER_FUSION_PLUS_III1__SEAL_STAYS_CONDITIONAL" if dRr
-203638                               else "NOT_VERIFIED_THIS_RUN"),
-203639              "traceless_algebra": ("SEMIFINITE_ANALYSIS_INCREMENT_40__BIPARTITION_OF_ELL2_IN_KERNEL__EVERY_TRACIAL_STATE_ON_B_L2_IS_ZERO__ONLY_TRACE_IS_ZERO_AT_ALGEBRA_LEVEL__FIRST_VON_NEUMANN_OBJECT_OF_THE_PROGRAM__TWO_INDEPENDENT_TRACE_KILLERS_FLOW_AND_ALGEBRA__III1_WALL_NAMED_WEIGHTS_NORMALITY_ARAKI_WOODS__SEAL_STAYS_CONDITIONAL" if dTa2
-203640                                     else "NOT_VERIFIED_THIS_RUN"),
-203641              "semifinite_weight": ("SEMIFINITE_ANALYSIS_INCREMENT_41__TR_IN_KERNEL__TR_ONE_INFINITE__NAME_ATOM_WEIGHS_ONE_THIRD_FACE__WEIGHT_ABSORBS_BIPARTITION_INF_EQ_TWO_INF__TYPE_DECIDED_WHERE_RULER_BREAKS__SEAL_STAYS_CONDITIONAL" if dSw2
-203642                                     else "NOT_VERIFIED_THIS_RUN"),
-203643              "fused_witness": ("SEMIFINITE_ANALYSIS_INCREMENT_42__FAITHFUL_REP_FUSED_INTO_NET_FIBERS__FIBER_IS_TAIL_TIMES_L2_SPACETIME__POINCARE_ACTS_ON_REGIONS_AND_INSIDE_FIBERS__NO_BLIND_DIRECTION_IN_FIBERS__BOOST_MOVES_FIBER_VECTORS_V116_HONESTY_SUPERSEDED__WITNESS_RESIDUE_III1_ALONE__SEAL_STAYS_CONDITIONAL" if dFw
-203644                                 else "NOT_VERIFIED_THIS_RUN"),
-203645              "powers_ladder": ("SEMIFINITE_ANALYSIS_INCREMENT_43__ARAKI_WOODS_SEED__TOMITA_BLOCK_IDENTITY_BY_TRACE_CYCLICITY__POWERS_STATE_RATIO_WITNESS_KILLS_TRACIALITY__KRONECKER_MULTIPLIES_RATIOS__CHAIN_CARRIES_LAMBDA_POW_N__ZERO_IN_CLOSURE_MARK_OF_TYPE_III__NO_TRACE_FLOOR__INFINITE_FACTOR_REMAINS__SEAL_STAYS_CONDITIONAL" if dPl
-203646                                 else "NOT_VERIFIED_THIS_RUN"),
-203647              "mixed_ladder": ("SEMIFINITE_ANALYSIS_INCREMENT_44__MARK_OF_III_ONE__INCOMMENSURABLE_RATIOS_GIVE_LOG_DENSE_SPECTRUM__DENSE_OR_CYCLIC__CONCRETE_PAIR_HALF_THIRD__FACTOR_LIMIT_REMAINS__SEAL_STAYS_CONDITIONAL" if dMl
-203648                                else "NOT_VERIFIED_THIS_RUN"),
-203649              "continuum_tt": ("SEMIFINITE_ANALYSIS_INCREMENT_45__PLANE_WAVE_TT_SECTOR__TT_SOLVES_LINEARIZED_VACUUM_ANY_C2_PROFILE__DALEMBERT_COMPONENTWISE__KINETIC_POSITIVE_DEFINITE_NO_GHOST__GENERAL_PERTURBATIONS_AND_ANOMALIES_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_STAYS_CONDITIONAL" if dCt
-203650                                else "NOT_VERIFIED_THIS_RUN"),
-203651              "colimit_seed": ("SEMIFINITE_ANALYSIS_INCREMENT_46__ITPFI_TOWER__STAR_HOMOMORPHIC_UNITAL_INJECTIVE_STEPS__PRODUCT_STATE_COHERENT__MODULAR_ASYMMETRY_STABLE_UP_COLIMIT__GNS_WEAK_CLOSURE_REMAIN__SEAL_STAYS_CONDITIONAL" if dTw
-203652                                else "NOT_VERIFIED_THIS_RUN"),
-203653              "tt_superposition": ("SEMIFINITE_ANALYSIS_INCREMENT_47__SOLUTION_SET_IS_A_SPACE__ANY_TT_PAIR_SOLVES__SPAN_ON_THE_CONE__MULTI_DIRECTION_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_STAYS_CONDITIONAL" if dTs
-203654                                    else "NOT_VERIFIED_THIS_RUN"),
-203655              "gns_tower": ("SEMIFINITE_ANALYSIS_INCREMENT_48__PRE_HILBERT_OF_FACTOR__DIAGONAL_POSITIVE_DENSITY__STATE_POSITIVE_WHOLE_TOWER__GNS_STEPS_ISOMETRIC__QUOTIENT_COMPLETION_WEAK_CLOSURE_REMAIN__SEAL_STAYS_CONDITIONAL" if dGt
-203656                             else "NOT_VERIFIED_THIS_RUN"),
-203657              "second_cone": ("SEMIFINITE_ANALYSIS_INCREMENT_49__SECOND_NULL_DIRECTION_SOLVES__CROSS_DIRECTION_SUPERPOSITION_SOLVES__SOLUTION_SPACE_CROSSES_DIRECTIONS__GENERAL_DECOMPOSITION_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_STAYS_CONDITIONAL" if dSc
-203658                               else "NOT_VERIFIED_THIS_RUN"),
-203659              "gns_quotient": ("SEMIFINITE_ANALYSIS_INCREMENT_50__RADICAL_IS_LEFT_IDEAL__HERMITIAN_FORM__INNER_AND_ACTION_DESCEND_TO_QUOTIENT__PRE_FACTOR_REPRESENTED__COMPLETION_AND_WEAK_CLOSURE_REMAIN__SEAL_STAYS_CONDITIONAL" if dGq
-203660                               else "NOT_VERIFIED_THIS_RUN"),
-203661              "third_cone": ("SEMIFINITE_ANALYSIS_INCREMENT_51__THIRD_NULL_DIRECTION_SOLVES__TRIPLE_SUPERPOSITION_SOLVES__SOLUTION_SPACE_SPANS_THREE_AXES__CONTINUOUS_CONE_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_STAYS_CONDITIONAL" if dTc
-203662                              else "NOT_VERIFIED_THIS_RUN"),
-203663              "general_null": ("SEMIFINITE_ANALYSIS_INCREMENT_52__CONTINUOUS_CONE__ANY_NULL_DIRECTION_TT_SOLVES__THREE_CONDITIONS_KILL_THREE_TERMS__PLANE_WAVE_TT_SECTOR_CLOSED__GENERAL_PERTURBATIONS_OPEN__PHYSICS_FLAGS_UNMOVED__SEAL_STAYS_CONDITIONAL" if dGnl
-203664                               else "NOT_VERIFIED_THIS_RUN"),
-203665              "tower_traceless": ("SEMIFINITE_ANALYSIS_INCREMENT_53__TYPE_III_ON_CONCRETE_TOWER__STATE_NOT_TRACIAL_EVERY_FLOOR__MODULAR_RATIO_TIMES_POSITIVE_WITNESS__WITH_LOG_DENSE_MARK_LIMIT_IS_III1__WEAK_STAR_COMPLETION_REMAINS__SEAL_STAYS_CONDITIONAL" if dTt2
-203666                                 else "NOT_VERIFIED_THIS_RUN"),
-203667              "tower_modular": ("SEMIFINITE_ANALYSIS_INCREMENT_54__TOMITA_FLOW_AND_KMS_ON_THE_TOWER__DENSITY_INVERTIBLE__KMS_EVERY_FLOOR__MODULAR_SPECTRUM_IS_RATIO_LATTICE__STRUCTURE_REPLACES_DEAD_TRACE__WEAK_STAR_LIMIT_REMAINS__SEAL_STAYS_CONDITIONAL" if dTm2
-203668                               else "NOT_VERIFIED_THIS_RUN"),
-203669              "modular_current": ("SEMIFINITE_ANALYSIS_INCREMENT_55__THE_J_CURRENT__WITNESS_SATURATED_NEVER_COMPLETE__CONJUGATED_STATE_IS_THE_COMPLETE_WITNESS__PARTIAL_ISOMETRY_IMPLEMENTS_BOUNDARY_EQUIVALENCE__RATIO_AT_EVERY_SCALE_LOG_DENSE__SEAL_STAYS_CONDITIONAL" if dJc2
-203670                                  else "NOT_VERIFIED_THIS_RUN"),
-203671              "factor_object": ("SEMIFINITE_ANALYSIS_INCREMENT_56__THE_FACTOR_AS_OBJECT__TOWER_COLIMIT_DEFINITE_PREHILBERT__H_PHI_COMPLETE__PI_STARRED_BOUNDED_OMEGA_CYCLIC__M_TGL_VON_NEUMANN_ALGEBRA_TERM__GNS_IDENTITY__SIGNATURE_IN_THE_OBJECT__NORMALITY_AND_FLIP_REMAIN__SEAL_STAYS_CONDITIONAL" if dFo2
-203672                                else "NOT_VERIFIED_THIS_RUN"),
-203673              "the_coinage": ("SEMIFINITE_ANALYSIS_INCREMENT_57__THE_COINAGE__NO_NORMAL_TRACIAL_STATE_ON_THE_OBJECT__SITE_MARKS_WOT_TO_MU__TRACIAL_HALVING_REFUSES_MU_NE_HALF__OMEGA_IS_SEQ_NORMAL__V3_TYPE_HARDENED_WITH_FACTOR_INSIDE__FINITE_BENCH_TOOTH__QG_CLOSURE_CERTIFICATE_V2_COINED__PARSER_FLIPS_ALONE__SEAL_SCALES_ONE_STEP" if (dNn2 and dWv2 and dCn2)
-203674                              else "NOT_VERIFIED_THIS_RUN"),
-203675              "the_spectrum": ("PHYSICS_INCREMENT_1__THE_SPECTRUM__MASSLESS_FORCED_BY_THE_CONE__EXACTLY_TWO_HELICITIES_TT_MOD_GAUGE_IS_R2__GHOST_FREE_ON_PHYSICAL_CLASS__LINEARIZED_BIANCHI_IDENTITY_ON_SYMBOL__LINEARIZED_WARD_NO_ANOMALY__FIVE_PHYSICS_FLAGS_READ_FROM_KERNEL__PLANE_WAVE_FAMILY_SCOPE_NAMED" if dPh2
-203676                               else "NOT_VERIFIED_THIS_RUN"),
-203677              "wedge_net": ("SEMIFINITE_ANALYSIS_INCREMENT_58__THE_WEDGE_KEY_AND_THE_WEDGE_NET__KMS_LAW_EXPLICIT__RIGHT_MULT_BOUNDED_WITH_MODULAR_ADJOINT__COMMUTANT_INHABITED__OMEGA_SEPARATING_REEH_SCHLIEDER_PAIR__WEDGE_GEOMETRY_PROVED__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__U_TRIVIAL_OPENNESS_NAMED" if (dRm2 and dWn2)
-203678                            else "NOT_VERIFIED_THIS_RUN"),
-203679          },
-203680          "per_theorem": per_theorem,
-203681          "n_theorems_clean": n_ok, "n_theorems_expected": len(ext_flags),
-203682          "statuses": {
-203683              "finite_dimensional_only": True,
-203684              "nothing_here_is_III1": True,
-203685              "continuous_external_theorems_unchanged_in_ledger": True,
-203686              "beta_absent_from_ext_files_by_design": True,
-203687              # v135 [duplo estatuto]: o termo pleno existe desde a cunhagem v132; lido do parser
-203688              "lean_kernel_full_witness_constructed": bool((kf or {}).get("qgc_canonical_boundary_transport_witness_constructed") is True),
-203689          },
-203690          "checks": checks, "all_verified": all_v,
-203691          "verdict": ("EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED" if all_v
-203692                      else "EXTERNAL_LADDER_NOT_VERIFIED_THIS_RUN"),
-203693      }
-203694  
-203695  
-203696  def prove_crossed_product_dual_weight(ONE, kernel_formalization=None):
-203697      """MODULO v44 -- O PRODUTO CRUZADO FINITO COM COCICLO DUAL (peso dual de
-203698      Takesaki na sombra finita): a COVARIANCIA ALEM DOS UNITARIOS INTERNOS.
-203699      [KERNEL(finito, TGLExt/FiniteCrossedProduct.lean) + REAL(sombra numerica)]
-203700      ADITIVO, nao gateia 1=1.
-203701  
-203702      A pedra nomeada pelo §119 para o teorema aberto GLOBAL_LIFT: em
-203703      M = M_n x|_alpha G (realizado em M_{G x n}, embedding pi diagonal-torcido,
-203704      unitarios lambda_g da regular esquerda), o fluxo modular do ESTADO DUAL
-203705      phi_hat = phi o E move um unitario DE FORA de pi(A) e o desvio e'
-203706      EXATAMENTE o cociclo de Connes do estado transportado:
-203707  
-203708          sigma^{phi_hat}_t(lambda_g) = lambda_g . pi([D(phi o alpha_g) : D phi]_t)
-203709  
-203710      (Takesaki Vol. II X.1.17 / Haagerup 1978 -- aqui verificada numericamente
-203711      E provada no kernel Lean com rho/u/chi GENERICOS). Casos: Z2 x| M_2 com a
-203712      acao de PARIDADE e o estado do par da matriz-S rho = diag(beta, 1-beta)
-203713      -- o cociclo da paridade e' diag(lambda_beta^{it}, lambda_beta^{-it}) com
-203714      lambda_beta = beta/(1-beta), a MESMA razao de Powers do v27; e S3 x| M_3
-203715      (nao-abeliano, rho aleatoria com seed da casa). Controles anti-trucagem
-203716      (padrao tgl_cech [4]): o caso invariante DEGENERA (lei vazia detectada);
-203717      o argumento ERRADO do cociclo (alpha_g em vez de alpha_{g^-1}) FALHA no
-203718      nao-abeliano em O(1).
-203719  
-203720      HONESTIDADES: sombra FINITA; no grupo finito NAO ha escala de traco (nao
-203721      confundir com o core R e o no-go dualInvariant_PF_no_go); GLOBAL_LIFT
-203722      (III_1 sem projecoes minimais; U/T1/T3; covariancia => G_mu_nu) SEGUE O
-203723      TEOREMA ABERTO. beta JAMAIS literal: ALPHA_FINE_CODATA_2018 * SQRT_E."""
-203724      import numpy as _np
-203725      kf = kernel_formalization if isinstance(kernel_formalization, dict) else {}
-203726      beta = SEALED_CODATA_ALPHA * math.sqrt(math.e)   # beta nunca literal
-203727      TOL = 1e-12
-203728      rng = _np.random.default_rng(11)                 # seed da casa
-203729  
-203730      def dag(x):
-203731          return x.conj().T
-203732  
-203733      def herm_fun(rho, f):
-203734          w, v = _np.linalg.eigh(rho)
-203735          return v @ _np.diag(f(w.astype(complex))) @ dag(v)
-203736  
-203737      def mpow(rho, t):                                # rho^{it} por eigh (padrao v25)
-203738          return herm_fun(rho, lambda w: _np.exp(1j * t * _np.log(w.real)))
-203739  
-203740      def cocycle(phi, psi, t):                        # [Dphi:Dpsi]_t = phi^{it} psi^{-it}
-203741          return mpow(phi, t) @ mpow(psi, -t)
-203742  
-203743      def rand_posdef(nn):
-203744          a = rng.normal(size=(nn, nn)) + 1j * rng.normal(size=(nn, nn))
-203745          rho = a @ dag(a) + 0.1 * _np.eye(nn)
-203746          return rho / _np.trace(rho).real
-203747  
-203748      def crossed(mul, inv, w, nn):
-203749          """Constroi lam/pi/E do produto cruzado por entradas (a MESMA forma do Lean)."""
-203750          N = mul.shape[0]
-203751  
-203752          def alpha(g, a):
-203753              return w[g] @ a @ dag(w[g])
-203754  
-203755          def pi(a):
-203756              out = _np.zeros((N * nn, N * nn), dtype=complex)
-203757              for g in range(N):
-203758                  out[g * nn:(g + 1) * nn, g * nn:(g + 1) * nn] = alpha(inv[g], a)
-203759              return out
-203760  
-203761          def lam(u):
-203762              out = _np.zeros((N * nn, N * nn), dtype=complex)
-203763              for h in range(N):
-203764                  g = mul[u, h]
-203765                  out[g * nn:(g + 1) * nn, h * nn:(h + 1) * nn] = _np.eye(nn)
-203766              return out
-203767  
-203768          return alpha, pi, lam
-203769  
-203770      def run_case(mul, inv, w, nn, rho):
-203771          N = mul.shape[0]
-203772          alpha, pi, lam = crossed(mul, inv, w, nn)
-203773          rs = []
-203774          # covariancia lambda_g pi(a) lambda_g^H = pi(alpha_g a)
-203775          a = rand_posdef(nn) + 1j * rng.normal(size=(nn, nn))
-203776          rs.append(max(float(_np.max(_np.abs(lam(u) @ pi(a) @ dag(lam(u)) - pi(alpha(u, a)))))
-203777                        for u in range(N)))
-203778          # transporte modular (pi rho)^{it} = pi(rho^{it})
-203779          rs.append(max(float(_np.max(_np.abs(mpow(pi(rho), t) - pi(mpow(rho, t)))))
-203780                        for t in (0.7, -1.3)))
-203781          # O PESO DUAL, formas esquerda e direita (Takesaki)
-203782          worst_dw = 0.0
-203783          for t in (0.7, -1.3, 2.9):
-203784              Mt = mpow(pi(rho), t)
-203785              for u in range(N):
-203786                  lhs = Mt @ lam(u) @ mpow(pi(rho), -t)
-203787                  r1 = float(_np.max(_np.abs(lhs - pi(cocycle(rho, alpha(u, rho), t)) @ lam(u))))
-203788                  r2 = float(_np.max(_np.abs(lhs - lam(u) @ pi(cocycle(alpha(inv[u], rho), rho, t)))))
-203789                  worst_dw = max(worst_dw, r1, r2)
-203790          rs.append(worst_dw)
-203791          # naturalidade dual [D pi(phi):D pi(psi)]_t = pi([Dphi:Dpsi]_t)
-203792          psi = rand_posdef(nn)
-203793          t = 1.7
-203794          rs.append(float(_np.max(_np.abs(cocycle(pi(rho), pi(psi), t) - pi(cocycle(rho, psi, t))))))
-203795          # covariancia do cociclo sob lambda_g (alem dos internos de pi(A))
-203796          rs.append(max(float(_np.max(_np.abs(
-203797              cocycle(pi(alpha(u, rho)), pi(alpha(u, psi)), t)
-203798              - lam(u) @ cocycle(pi(rho), pi(psi), t) @ dag(lam(u))))) for u in range(N)))
-203799          return alpha, pi, lam, rs
-203800  
-203801      # ---- caso 1: Z2 x| M_2, acao de PARIDADE, estado do par da matriz-S ----
-203802      mul2 = _np.array([[0, 1], [1, 0]]); inv2 = _np.array([0, 1])
-203803      X = _np.array([[0, 1], [1, 0]], dtype=complex)
-203804      w2 = _np.stack([_np.eye(2, dtype=complex), X])
-203805      rho_b = _np.diag([beta, 1.0 - beta]).astype(complex)
-203806      alpha2, pi2, lam2, rs2 = run_case(mul2, inv2, w2, 2, rho_b)
-203807      # a conexao de Powers: cociclo da paridade = diag(lam_beta^{it}, lam_beta^{-it})
-203808      lam_beta = beta / (1.0 - beta)
-203809      t0 = 0.7
-203810      coc_par = cocycle(rho_b, X @ rho_b @ X, t0)
-203811      powers_expect = _np.diag([lam_beta ** (1j * t0), lam_beta ** (-1j * t0)])
-203812      r_powers = float(_np.max(_np.abs(coc_par - powers_expect)))
-203813      # acao dual de Z2 (caractere nao-trivial): fixa pi(A), torce lambda, comuta com o fluxo
-203814      chi = _np.array([1.0, -1.0])
-203815      D = _np.zeros((4, 4), dtype=complex)
-203816      for g in range(2):
-203817          D[g * 2:(g + 1) * 2, g * 2:(g + 1) * 2] = chi[g] * _np.eye(2)
-203818      a2 = rand_posdef(2)
-203819      r_dual = max(
-203820          float(_np.max(_np.abs(D @ pi2(a2) @ dag(D) - pi2(a2)))),
-203821          max(float(_np.max(_np.abs(D @ lam2(u) @ dag(D) - chi[u] * lam2(u)))) for u in range(2)),
-203822          float(_np.max(_np.abs(D @ mpow(pi2(rho_b), 0.7) - mpow(pi2(rho_b), 0.7) @ D))))
-203823      # nao-trivialidade do caso principal: o cociclo da paridade NAO e' 1
-203824      coc_nontrivial = float(_np.max(_np.abs(coc_par - _np.eye(2)))) > 1e-3
-203825  
-203826      # ---- caso 2: S3 x| M_3 (nao-abeliano), rho aleatoria ----
-203827      import itertools as _it
-203828      perms = sorted(_it.permutations(range(3)), key=lambda p: p != (0, 1, 2))
-203829      idx = {p: i for i, p in enumerate(perms)}
-203830      mul3 = _np.zeros((6, 6), dtype=int)
-203831      for i, p in enumerate(perms):
-203832          for j, q in enumerate(perms):
-203833              mul3[i, j] = idx[tuple(p[q[x]] for x in range(3))]
-203834      inv3 = _np.zeros(6, dtype=int)
-203835      for g in range(6):
-203836          for h in range(6):
-203837              if mul3[g, h] == 0:
-203838                  inv3[g] = h
-203839      w3 = _np.zeros((6, 3, 3), dtype=complex)
-203840      for i, p in enumerate(perms):
-203841          for x in range(3):
-203842              w3[i, p[x], x] = 1.0
-203843      rho3 = rand_posdef(3)
-203844      alpha3, pi3, lam3, rs3 = run_case(mul3, inv3, w3, 3, rho3)
-203845  
-203846      # ---- CONTROLES anti-trucagem (DEVEM se comportar como previsto) ----
-203847      # (a) degenerescencia: estado alpha-invariante => sigma^hat_t(lambda_g) = lambda_g
-203848      rho_inv = _np.eye(2, dtype=complex) / 2.0
-203849      t0c = 1.1
-203850      r_degen = max(float(_np.max(_np.abs(
-203851          mpow(pi2(rho_inv), t0c) @ lam2(u) @ mpow(pi2(rho_inv), -t0c) - lam2(u))))
-203852          for u in range(2))
-203853      degenerate_detected = r_degen <= TOL
-203854      # (b) argumento ERRADO do cociclo (alpha_g em vez de alpha_g^-1) FALHA no nao-abeliano
-203855      worst_wrong = 0.0
-203856      t0w = 0.9
-203857      for u in (1, 3):   # elementos nao-centrais de S3
-203858          lhs = mpow(pi3(rho3), t0w) @ lam3(u) @ mpow(pi3(rho3), -t0w)
-203859          wrong = lam3(u) @ pi3(cocycle(alpha3(u, rho3), rho3, t0w))
-203860          worst_wrong = max(worst_wrong, float(_np.max(_np.abs(lhs - wrong))))
-203861      wrong_argument_fails = worst_wrong > 1e-3
-203862  
-203863      residuals = {
-203864          "z2_covariance": rs2[0], "z2_modular_transport": rs2[1],
-203865          "z2_dual_weight_both_forms": rs2[2], "z2_dual_naturality": rs2[3],
-203866          "z2_cocycle_covariance_beyond_inner": rs2[4],
-203867          "z2_powers_ratio": r_powers, "z2_dual_action_laws": r_dual,
-203868          "s3_covariance": rs3[0], "s3_modular_transport": rs3[1],
-203869          "s3_dual_weight_both_forms": rs3[2], "s3_dual_naturality": rs3[3],
-203870          "s3_cocycle_covariance_beyond_inner": rs3[4],
-203871          "control_degenerate_residual": r_degen,
-203872          "control_wrong_argument_deviation": worst_wrong,
-203873      }
-203874      checks = [
-203875          ("z2_parity_case_all_laws", all(r <= TOL for r in rs2)),
-203876          ("s3_nonabelian_case_all_laws", all(r <= TOL for r in rs3)),
-203877          ("powers_ratio_matches_v27_lambda_beta", r_powers <= TOL),
-203878          ("dual_action_fixes_base_twists_lambda", r_dual <= TOL),
-203879          ("main_case_nontrivial_cocycle", coc_nontrivial),
-203880          ("control_invariant_state_degenerates", degenerate_detected),
-203881          ("control_wrong_cocycle_argument_fails", wrong_argument_fails),
-203882          ("kernel_dual_weight_theorem", bool(kf.get("ext_crossed_dual_weight_theorem_kernel_proved") is True)),
-203883          ("kernel_covariance_beyond_inner", bool(kf.get("ext_crossed_cocycle_covariance_beyond_inner_kernel_proved") is True)),
-203884          ("kernel_takesaki_state_criterion", bool(kf.get("ext_crossed_takesaki_state_criterion_kernel_proved") is True)),
-203885      ]
-203886      all_v = bool(all(v for _, v in checks))
-203887      return {
-203888          "theorem": ("O PESO DUAL DE TAKESAKI NA SOMBRA FINITA: sigma^{phi_hat}_t(lambda_g) "
-203889                      "= lambda_g . pi([D(phi o alpha_g):D phi]_t) -- o fluxo modular do estado "
-203890                      "dual move o unitario do grupo (FORA de pi(A)) e o desvio e' o cociclo de "
-203891                      "Connes do estado transportado: covariancia ALEM dos unitarios internos."),
-203892          "what_closed": ("face finita da maquinaria de pesos duais (D1 restricao, D2 peso dual, "
-203893                          "D3 naturalidade, D4 criterio de Takesaki construtivo, D5 acao dual) "
-203894                          "-- kernel Lean + sombra numerica Z2/S3"),
-203895          "what_remains_named": ("GLOBAL_LIFT: III_1 genuina sem projecoes minimais; core R com "
-203896                                 "escala de traco; hipoteses U/T1/T3; covariancia => G_mu_nu"),
-203897          "values": {"beta_runtime": beta, "lambda_beta_powers": lam_beta,
-203898                     "n_cases": 2, "groups": "Z2 (paridade), S3 (nao-abeliano)"},
-203899          "residuals": residuals,
-203900          "checks": checks, "all_verified": all_v,
-203901          "statuses": {
-203902              "finite_shadow_only": True,
-203903              "no_trace_scale_in_finite_group": True,
-203904              "beta_never_literal": True,
-203905              "global_lift_remains_open": True,
-203906          },
-203907          "seals": (["DUAL_WEIGHT_TWISTS_LAMBDA_BY_THE_CONNES_COCYCLE",
-203908                     "COVARIANCE_BEYOND_INNER_UNITARIES_FINITE_FACE",
-203909                     "THE_PARITY_COCYCLE_IS_THE_POWERS_RATIO_OF_BETA"] if all_v else []),
-203910          "not_claimed": [
-203911              "NAO se afirma o GLOBAL_LIFT: III_1 genuina, U/T1/T3 e a ponte a G_mu_nu seguem O teorema aberto",
-203912              "NAO ha escala de traco no grupo finito (o core R de Takesaki e' outro objeto; no-go dualInvariant_PF_no_go intacto)",
-203913              "acao interna alpha=Ad(u) e' WLOG em M_n [KNOWN Skolem-Noether]; em algebras gerais o enunciado pede pesos de Haagerup",
-203914          ],
-203915          "verdict": ("CROSSED_PRODUCT_DUAL_WEIGHT_FINITE_FACE_CLOSED" if all_v
-203916                      else "CROSSED_PRODUCT_DUAL_WEIGHT_NOT_VERIFIED_THIS_RUN"),
-203917      }
-203918  
-203919  
-203920  def prove_global_lift_core(ONE, kernel_formalization=None):
-203921      """MODULO v45 -- O NUCLEO CONTINUO DO GLOBAL_LIFT PELA ESCADA DIADICA
-203922      (derivacao do OPERADOR, 13/07/2026; harness do operador incorporado e
-203923      auditado; correcoes fiscais encodadas). ADITIVO, nao gateia 1=1.
-203924  
-203925      A derivacao: (1) a ESCADA Z -> U_n 2^{-n}Z -> R: densidade diadica +
-203926      continuidade forte de lambda => (U_n C_n)'' = M x|_sigma R [o fecho de
-203927      von Neumann e' EXTERNO; iso de estagio C_n ~ M x| Z e' KNOWN, acao
-203928      induzida Takesaki/Dykema]; (2) A OBSTRUCAO DO TRACO DISCRETO (a joia):
-203929      s_h = 2pi/h fixa o estagio ponto a ponto, mas tau o theta_s = e^{-s} tau
-203930      => tau = 0 em todo elemento fixo -- A SEMIFINITUDE DO TRACO E' IMPOSSIVEL
-203931      EM CADA ESTAGIO DISCRETO; ela so' emerge no fecho continuo [passo
-203932      algebrico KERNEL: DualScalingData.fixed_tau_zero]; (3) T1 continuo =
-203933      PROJECAO DE POISSON sobre o centralizador (e^{-t|K|} -> 1_{0}(K), SEM
-203934      hipotese de atomos) [KNOWN-COMPOSED]; CORRECAO FISCAL: o COLAPSO ao KMS
-203935      exige adicionalmente M_phi = C.1 (ergodicidade do ESTADO) -- NOMEADO,
-203936      condicional, nao fechado; (4) o CANAL DE MEDICAO no referencial-S:
-203937      T^S_t = Ad(S^H) o D_t o Ad(S) e' semigrupo genuino e converge
-203938      [KERNEL: sFrame_add/sFrame_tendsto -- v41+v43 encaixados]; endpoint
-203939      (1-beta, beta) no runtime; (5) DISCIPLINA DO CORE: P_F deve ser fixado
-203940      pelo fluxo INTERNALIZADO Ad(lambda(s)) (tau-preservante), JAMAIS pela
-203941      acao dual theta_s -- o no-go dualInvariant_PF_no_go vira bussola.
-203942  
-203943      VEREDITO CANONICO da derivacao (auditado): GLOBAL_LIFT algebrico-
-203944      analitico FECHADO como teorema externo composto; GLOBAL_LIFT formal Lean
-203945      pleno ABERTO (canonicalFullTGLWitness); GLOBAL_LIFT fisico CONDICIONADO
-203946      a P_F = 1_{0}(H_3L) localizado, covariante, Ad-lambda-invariante com
-203947      0 < tau(P_F) < infty (+ Lovelock/Jacobson para Einstein -- estatuto E7
-203948      INALTERADO). beta JAMAIS literal."""
-203949      import numpy as _np
-203950      kf = kernel_formalization if isinstance(kernel_formalization, dict) else {}
-203951      beta = SEALED_CODATA_ALPHA * math.sqrt(math.e)   # beta nunca literal
-203952      theta = math.asin(math.sqrt(beta))
-203953      TOL = 1e-12
-203954  
-203955      def _smat(th):
-203956          c, s = math.cos(th), math.sin(th)
-203957          return _np.array([[c, s], [-s, c]], dtype=complex)
-203958  
-203959      def _dephase(x, t, gap=1.0):
-203960          r = math.exp(-t * abs(gap))
-203961          y = x.copy().astype(complex)
-203962          y[0, 1] *= r
-203963          y[1, 0] *= r
-203964          return y
-203965  
-203966      def _ad(u, x):
-203967          return u @ x @ u.conj().T
-203968  
-203969      S = _smat(theta)
-203970      e00 = _np.diag([1.0, 0.0]).astype(complex)
-203971      rho_out = _ad(S, e00)
-203972      rho_inf = _dephase(rho_out, 80.0)
-203973      target = _np.diag([1.0 - beta, beta]).astype(complex)
-203974  
-203975      # canal de medicao Phi_t = D_t o Ad(S) e semigrupo no referencial-S
-203976      def phi_t(t):
-203977          return lambda x: _dephase(_ad(S, x), t)
-203978  
-203979      def sem_t(t):
-203980          return lambda x: _ad(S.conj().T, _dephase(_ad(S, x), t))
-203981  
-203982      rng = _np.random.default_rng(45)                 # seed do harness do operador
-203983      x = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2))
-203984      x = 0.5 * (x + x.conj().T)
-203985      a, b = 0.37, 0.91
-203986      r_semigroup = float(_np.linalg.norm(sem_t(a + b)(x) - sem_t(a)(sem_t(b)(x))))
-203987  
-203988      # Choi do canal (CP), preservacao do traco, unitalidade
-203989      J = _np.zeros((4, 4), dtype=complex)
-203990      ch = phi_t(0.73)
-203991      for i in range(2):
-203992          for k in range(2):
-203993              e = _np.zeros((2, 2), dtype=complex)
-203994              e[i, k] = 1.0
-203995              J += _np.kron(e, ch(e))
-203996      choi_min = float(_np.linalg.eigvalsh(J).real.min())
-203997      r_trace = max(abs(_np.trace(phi_t(t)(x)) - _np.trace(x)) for t in (0.0, 0.2, 1.0, 5.0))
-203998      r_unital = max(float(_np.linalg.norm(phi_t(t)(_np.eye(2)) - _np.eye(2)))
-203999                     for t in (0.0, 0.2, 1.0, 5.0))
-204000  
-204001      # a malha diadica (a densidade quantitativa -- espelho numerico do KERNEL)
-204002      targets_t = [-math.pi, -1.23456789, -0.01, 0.0, 0.314159, 2.7182818, math.pi]
-204003      dyadic_ok, dyadic_first, dyadic_last = True, None, None
-204004      for n in range(1, 13):
-204005          h = 2.0 ** (-n)
-204006          err = max(abs(t - round(t / h) * h) for t in targets_t)
-204007          if dyadic_first is None:
-204008              dyadic_first = err
-204009          dyadic_last = err
-204010          dyadic_ok = dyadic_ok and (err <= h / 2.0 + 1e-15)
-204011  
-204012      # a obstrucao do traco discreto (o espelho numerico do teorema KERNEL)
-204013      obstruction_ok = True
-204014      for n in range(0, 7):
-204015          s_ann = 2.0 * math.pi * (2.0 ** n)
-204016          scale = math.exp(-s_ann) if s_ann < 745 else 0.0
-204017          obstruction_ok = obstruction_ok and (scale != 1.0)
-204018  
-204019      checks = [
-204020          ("S_unitary", float(_np.linalg.norm(S.conj().T @ S - _np.eye(2))) < TOL),
-204021          ("reflection_weight_beta", abs(abs(S[1, 0]) ** 2 - beta) < TOL),
-204022          ("transmission_weight_one_minus_beta", abs(abs(S[0, 0]) ** 2 - (1.0 - beta)) < TOL),
-204023          ("dephased_endpoint_one_minus_beta_beta", float(_np.linalg.norm(rho_inf - target)) < TOL),
-204024          ("S_frame_semigroup", r_semigroup < TOL),
-204025          ("channel_completely_positive", choi_min >= -TOL),
-204026          ("channel_trace_preserving", float(abs(r_trace)) < TOL),
-204027          ("channel_unital", r_unital < TOL),
-204028          ("dyadic_mesh_within_half_h_and_converges", bool(dyadic_ok and dyadic_last < dyadic_first)),
-204029          ("discrete_trace_obstruction_visible", obstruction_ok),
-204030          ("kernel_dyadic_mesh", bool(kf.get("ext_lift_dyadic_mesh_kernel_proved") is True)),
-204031          ("kernel_discrete_trace_obstruction", bool(kf.get("ext_lift_discrete_trace_obstruction_kernel_proved") is True)),
-204032          ("kernel_sframe_semigroup", bool(kf.get("ext_lift_sframe_semigroup_kernel_proved") is True)),
-204033          ("kernel_measurement_endpoint", bool(kf.get("ext_lift_measurement_endpoint_kernel_proved") is True)),
-204034      ]
-204035      all_v = bool(all(v for _, v in checks))
-204036      return {
-204037          "theorem": ("O NUCLEO CONTINUO DO GLOBAL_LIFT PELA ESCADA DIADICA: "
-204038                      "(U_n M x|_{2^{-n}Z})'' = M x|_sigma R [EXTERNO, KNOWN-COMPOSED]; "
-204039                      "a semifinitude do traco e' IMPOSSIVEL em cada estagio discreto e "
-204040                      "so' emerge no fecho continuo [passo algebrico KERNEL]; "
-204041                      "T1 = projecao de Poisson sobre o centralizador [KNOWN-COMPOSED]; "
-204042                      "U+T1 = canal modular de medicao no referencial-S [KERNEL]."),
-204043          "what_closed": ("GLOBAL_LIFT algebrico-analitico (core): FECHADO como teorema "
-204044                          "externo composto sobre pecas [KERNEL]+[KNOWN] nomeadas"),
-204045          "what_remains_named": ("canonicalFullTGLWitness (termo Lean pleno, INALTERADO); "
-204046                                 "P_F = 1_{0}(H_3L) localizado+covariante+Ad-lambda-invariante "
-204047                                 "com 0<tau(P_F)<infty (o residuo fisico PRECISO); "
-204048                                 "ergodicidade do estado (M_phi=C.1) para o T1-colapso pleno; "
-204049                                 "Einstein via Lovelock/Jacobson (estatuto E7 inalterado)"),
-204050          "values": {"beta_runtime": beta, "theta_M_rad": theta,
-204051                     "endpoint": "(1-beta, beta)", "dyadic_stages": 12,
-204052                     "obstruction_stages": 7},
-204053          "residuals": {
-204054              "S_frame_semigroup": r_semigroup,
-204055              "dephased_endpoint": float(_np.linalg.norm(rho_inf - target)),
-204056              "trace_preservation": float(abs(r_trace)),
-204057              "unitality": r_unital,
-204058              "choi_min_eigenvalue": choi_min,
-204059              "dyadic_last_mesh_error": dyadic_last,
-204060          },
-204061          "statuses": {
-204062              "dyadic_ladder_generates_core": "KNOWN_COMPOSED_EXTERNAL (densidade KERNEL-quantitativa + continuidade forte de lambda + acao induzida Takesaki/Dykema)",
-204063              "stage_iso_discrete_crossed_product": "KNOWN (nao exigido pela geracao)",
-204064              "discrete_trace_obstruction": "KERNEL (DualScalingData.fixed_tau_zero) + KNOWN (escala de Takesaki)",
-204065              "t1_poisson_projection_onto_centralizer": "KNOWN_COMPOSED (Cauchy char-fn + calculo espectral; SEM hipotese de atomos)",
-204066              "t1_collapse_to_KMS": "CONDITIONAL__REQUIRES_STATE_ERGODICITY (M_phi = C.1; correcao fiscal, NOMEADA)",
-204067              "s_channel_fit_U_plus_T1": "KERNEL (sFrame_add + sFrame_tendsto + measurement_channel_endpoint)",
-204068              "core_action_discipline": "P_F fixado por Ad(lambda(s)) tau-preservante; JAMAIS por theta_s (o no-go vira bussola)",
-204069              "physical_einstein_implication": "CONDITIONAL (Lovelock/Jacobson; estatuto E7 INALTERADO)",
-204070              # v135 [duplo estatuto]: o termo pleno existe desde a cunhagem v132; lido do parser
-204071              "lean_kernel_full_witness_constructed": bool((kf or {}).get("qgc_canonical_boundary_transport_witness_constructed") is True),
-204072              "beta_never_literal": True,
-204073          },
-204074          "checks": checks, "all_verified": all_v,
-204075          "seals": (["DYADIC_Z_LADDER_STRONGLY_GENERATES_THE_R_CORE__EXTERNAL",
-204076                     "FINITE_TRACE_APPEARS_ONLY_AFTER_CONTINUOUS_CLOSURE",
-204077                     "T1_IS_POISSON_PROJECTION_ONTO_THE_CENTRALIZER",
-204078                     "U_PLUS_T1_IS_THE_MODULAR_MEASUREMENT_CHANNEL"] if all_v else []),
-204079          "not_claimed": [
-204080              "NENHUM fator III_1 e' construido por esta auditoria numerica",
-204081              "NENHUM P_F canonico no core continuo e' construido",
-204082              "NENHUMA equacao de Einstein decorre dos checks numericos sozinhos",
-204083              "o colapso T1 ao KMS NAO esta' fechado sem ergodicidade do estado (correcao fiscal)",
-204084          ],
-204085          "verdict": ("GLOBAL_LIFT_CORE_CLOSED_AS_EXTERNAL_COMPOSED_THEOREM" if all_v
-204086                      else "GLOBAL_LIFT_CORE_NOT_VERIFIED_THIS_RUN"),
-204087      }
-204088  
-204089  
-204090  def prove_corner_family(ONE, kernel_formalization=None):
-204091      """MODULO v46 -- A FAMILIA DO CANTO P_F: CONSTRUIDA na face finita,
-204092      ADJUDICADA no continuo (gate do operador: 'a existencia do canto ja foi
-204093      provada, nao e' residuo' -- CONFIRMADO contra FECHAMENTO_MATRIZ_S_CORE_II.md).
-204094      ADITIVO, nao gateia 1=1.
-204095  
-204096      ADJUDICACAO (a regua, contra o material da casa): (a) existencia de P com
-204097      tau(P)=1 em II_inf: [REAL -- teoria classica]; (b) canonicidade de
-204098      P_F = s(ker H_3L): CLASSE UNITARIA [REAL] (o representante e' gauge, a
-204099      familia e' canonica); (c) tau(P_F)=1: [POSTULATE omega(I)=1 em forma
-204100      tracial -- por DESIGN, nao e' lacuna]; (d) nao-trivialidade de ker H_3L
-204101      no core GENUINO: [CONDITIONAL -- falha nomeada no_zero_lock_kernel];
-204102      (e) rede AQFT continua de regioes: [OPEN -- a testemunha plena].
-204103  
-204104      O QUE ESTE MODULO PROVA/VERIFICA: (1) KERNEL -- a familia do canto
-204105      cornerProj S no produto cruzado v44 com TODOS os axiomas de rede
-204106      (projecao, ISOTONIA, COVARIANCIA lambda_g P(S) lambda_g^H = P(gS),
-204107      traco |S|.n, invariancia modular); (2) KERNEL -- [P_F,lambda(s)]=0 DE
-204108      GRACA (corner_fixed_by_flow: canto espectral de H que comuta com o
-204109      estado e' fixo pelo fluxo); (3) KERNEL -- traco finito => NAO theta-fixo
-204110      (finite_trace_not_fixed: o requisito theta_s(P_F) != P_F e' TEOREMA);
-204111      (4) sombra numerica de tudo + ker H_3L nao-trivial na sombra finita.
-204112      beta JAMAIS literal."""
-204113      import numpy as _np
-204114      kf = kernel_formalization if isinstance(kernel_formalization, dict) else {}
-204115      beta = SEALED_CODATA_ALPHA * math.sqrt(math.e)
-204116      TOL = 1e-12
-204117      rng = _np.random.default_rng(46)
-204118  
-204119      def dag(x):
-204120          return x.conj().T
-204121  
-204122      # ---- o produto cruzado S3 x| M_3 (a mesma construcao v44) ----
-204123      import itertools as _it
-204124      perms = sorted(_it.permutations(range(3)), key=lambda p: p != (0, 1, 2))
-204125      idx = {p: i for i, p in enumerate(perms)}
-204126      N, nn = 6, 3
-204127      mul = _np.zeros((N, N), dtype=int)
-204128      for i, p in enumerate(perms):
-204129          for j, q in enumerate(perms):
-204130              mul[i, j] = idx[tuple(p[q[x]] for x in range(3))]
-204131      w = _np.zeros((N, nn, nn), dtype=complex)
-204132      for i, p in enumerate(perms):
-204133          for x in range(3):
-204134              w[i, p[x], x] = 1.0
-204135      inv = _np.zeros(N, dtype=int)
-204136      for g in range(N):
-204137          for h in range(N):
-204138              if mul[g, h] == 0:
-204139                  inv[g] = h
-204140  
-204141      def alpha(g, a):
-204142          return w[g] @ a @ dag(w[g])
-204143  
-204144      def pi(a):
-204145          out = _np.zeros((N * nn, N * nn), dtype=complex)
-204146          for g in range(N):
-204147              out[g * nn:(g + 1) * nn, g * nn:(g + 1) * nn] = alpha(inv[g], a)
-204148          return out
-204149  
-204150      def lam(u):
-204151          out = _np.zeros((N * nn, N * nn), dtype=complex)
-204152          for h in range(N):
-204153              g = mul[u, h]
-204154              out[g * nn:(g + 1) * nn, h * nn:(h + 1) * nn] = _np.eye(nn)
-204155          return out
-204156  
-204157      def cornerP(S):
-204158          d = _np.zeros(N * nn, dtype=complex)
-204159          for g in S:
-204160              d[g * nn:(g + 1) * nn] = 1.0
-204161          return _np.diag(d)
-204162  
-204163      a = rng.normal(size=(nn, nn)) + 1j * rng.normal(size=(nn, nn))
-204164      rho = a @ dag(a) + 0.1 * _np.eye(nn)
-204165      rho = rho / _np.trace(rho).real
-204166  
-204167      def herm_fun(r, f):
-204168          ev, V = _np.linalg.eigh(r)
-204169          return V @ _np.diag(f(ev.astype(complex))) @ dag(V)
-204170  
-204171      def mpow(r, t):
-204172          return herm_fun(r, lambda z: _np.exp(1j * t * _np.log(z.real)))
-204173  
-204174      S1, S2 = [1, 3], [0, 1, 3, 4]       # regioes: S1 c S2
-204175      P1, P2 = cornerP(S1), cornerP(S2)
-204176      g0 = 2
-204177      gS1 = sorted(int(mul[g0, s]) for s in S1)
-204178      r_proj = float(_np.max(_np.abs(P1 @ P1 - P1)))
-204179      r_sa = float(_np.max(_np.abs(dag(P1) - P1)))
-204180      r_iso = float(_np.max(_np.abs(P1 @ P2 - P1)))
-204181      r_cov = float(_np.max(_np.abs(lam(g0) @ P1 @ dag(lam(g0)) - cornerP(gS1))))
-204182      r_trace = abs(_np.trace(P1).real - len(S1) * nn)
-204183      Mt = mpow(pi(rho), 0.7)
-204184      r_mod = float(_np.max(_np.abs(P1 @ Mt - Mt @ P1)))
-204185  
-204186      # ---- [P_F, fluxo]=0 de graca: canto espectral de H que comuta com rho ----
-204187      d_spec = _np.array([0.0, 0.0, 0.7, 1.9])          # H com nucleo 2D
-204188      H = _np.diag(d_spec).astype(complex)
-204189      rho4 = _np.diag(_np.array([0.5, 0.2, 0.2, 0.1])).astype(complex)  # comuta com H
-204190      PF = _np.diag((d_spec <= 1e-9).astype(complex))    # 1_{0}(H)
-204191      Mt4 = mpow(rho4, 1.3)
-204192      r_flow = float(_np.max(_np.abs(PF @ Mt4 - Mt4 @ PF)))
-204193      tau_PF = float(_np.trace(PF).real)                 # 0 < tau < inf na sombra
-204194  
-204195      # ---- traco finito => nao theta-fixo (contrapositiva v45, eco numerico) ----
-204196      s0 = 2.0 * math.pi
-204197      scale = math.exp(-s0)
-204198      theta_moves_finite_trace = abs(scale * tau_PF - tau_PF) > 1e-6  # tau(theta(P)) != tau(P)
-204199  
-204200      # ---- ker H_3L nao-trivial na sombra (tres travas com nucleo comum) ----
-204201      L1 = _np.diag([0.0, 0.0, 1.0, 2.0]).astype(complex)
-204202      L2 = _np.diag([0.0, 0.0, 0.5, 1.5]).astype(complex)
-204203      L3 = _np.diag([0.0, 0.0, 2.0, 0.3]).astype(complex)
-204204      H3L = dag(L1) @ L1 + dag(L2) @ L2 + dag(L3) @ L3
-204205      ev = _np.linalg.eigvalsh(H3L).real
-204206      ker_dim = int(_np.sum(ev < 1e-12))
-204207  
-204208      checks = [
-204209          ("corner_is_projection", r_proj <= TOL and r_sa <= TOL),
-204210          ("corner_isotony_S1_in_S2", r_iso <= TOL),
-204211          ("corner_covariance_lam_moves_region", r_cov <= TOL),
-204212          ("corner_trace_card_times_n", r_trace <= TOL),
-204213          ("corner_commutes_dual_flow", r_mod <= TOL),
-204214          ("spectral_corner_fixed_by_flow", r_flow <= TOL),
-204215          ("corner_trace_positive_finite_shadow", 0.0 < tau_PF < float("inf")),
-204216          ("finite_trace_forbids_dual_fixing", theta_moves_finite_trace),
-204217          ("three_locks_kernel_nontrivial_shadow", ker_dim >= 1),
-204218          ("kernel_corner_isotony", bool(kf.get("ext_corner_isotony_kernel_proved") is True)),
-204219          ("kernel_corner_covariance", bool(kf.get("ext_corner_covariance_kernel_proved") is True)),
-204220          ("kernel_corner_modular_invariance", bool(kf.get("ext_corner_modular_invariance_kernel_proved") is True)),
-204221          ("kernel_corner_fixed_by_flow", bool(kf.get("ext_corner_fixed_by_flow_kernel_proved") is True)),
-204222          ("kernel_finite_trace_not_dual_fixed", bool(kf.get("ext_corner_finite_trace_not_dual_fixed_kernel_proved") is True)),
-204223      ]
-204224      all_v = bool(all(v for _, v in checks))
-204225      return {
-204226          "theorem": ("A FAMILIA DO CANTO P_F: projecao local ISOTONA e COVARIANTE de traco "
-204227                      "finito, comutando com o fluxo modular do peso dual -- CONSTRUIDA no "
-204228                      "produto cruzado finito [KERNEL]; [P_F,lambda(s)]=0 automatico para "
-204229                      "cantos espectrais [KERNEL]; traco finito => nao theta-fixo [KERNEL]."),
-204230          "adjudication": {
-204231              "corner_existence_in_IIinfty": "REAL_CLASSICAL (P com tau(P)=1 existe em II_inf; FECHAMENTO_MATRIZ_S_CORE_II.md)",
-204232              "canonicity_of_P_F": "UNITARY_CLASS_REAL (P_F = s(ker H_3L); representante = gauge)",
-204233              "tau_normalization": "POSTULATE_OMEGA_I_EQUALS_ONE (por design; a acao dual permite reescalar, o Um fixa)",
-204234              "zero_kernel_in_genuine_core": "CONDITIONAL (falha nomeada: no_zero_lock_kernel)",
-204235              "continuum_AQFT_net": "OPEN (a testemunha plena; canonicalFullTGLWitness)",
-204236          },
-204237          "values": {"beta_runtime": beta, "regions": "S1={1,3} c S2={0,1,3,4} em S3",
-204238                     "tau_PF_shadow": tau_PF, "ker_H3L_dim_shadow": ker_dim},
-204239          "residuals": {"projection": max(r_proj, r_sa), "isotony": r_iso,
-204240                        "covariance": r_cov, "trace": r_trace,
-204241                        "modular_invariance": r_mod, "spectral_corner_flow": r_flow},
-204242          "checks": checks, "all_verified": all_v,
-204243          "seals": (["CORNER_FAMILY_CONSTRUCTED_LOCAL_COVARIANT_FINITE_TRACE",
-204244                     "MODULAR_INVARIANCE_OF_SPECTRAL_CORNERS_IS_FREE",
-204245                     "FINITE_TRACE_FORBIDS_DUAL_FIXING_BY_THEOREM",
-204246                     "CORNER_EXISTENCE_WAS_ALREADY_REAL__OPERATOR_ADJUDICATED"] if all_v else []),
-204247          "not_claimed": [
-204248              "a nao-trivialidade de ker H_3L no core GENUINO (III x| R) segue CONDITIONAL (no_zero_lock_kernel)",
-204249              "a rede AQFT continua (regioes de Minkowski) segue OPEN -- esta e' a sombra finita da familia",
-204250              "tau(P_F)=1 e' o POSTULATE omega(I)=1 em forma tracial -- inscrito, nao derivado",
-204251          ],
-204252          "verdict": ("CORNER_FAMILY_CONSTRUCTED_FINITE_FACE__EXISTENCE_ADJUDICATED" if all_v
-204253                      else "CORNER_FAMILY_NOT_VERIFIED_THIS_RUN"),
-204254      }
-204255  
-204256  
-204257  def prove_bw_shadow(ONE, kernel_formalization=None):
-204258      """MODULO v47 -- BISOGNANO-WICHMANN NA FACE FINITA (gate 4 do roadmap:
-204259      'fluxo modular local = fluxo causal geometrico local'). ADITIVO.
-204260  
-204261      AS DUAS METADES [KERNEL, TGLExt/BisognanoWichmann.lean]:
-204262      (1) GEOMETRIA DO BOOST em 1+1: grupo B(s)B(t)=B(s+t); isometria de
-204263          Minkowski B^T.eta.B=eta; det=1; raios nulos = autodirecoes com
-204264          dilatacao e^{+-s} (A MESMA forma exponencial da escala do traco
-204265          tau o theta_s = e^{-s} tau do v45 -- a face geometrica da escala
-204266          de Takesaki [leitura]); preservacao da cunha |t|<x.
-204267      (2) GERADOR MODULAR A 2pi: para rho = exp(-2pi.K), log rho = -2pi.K
-204268          e rho^{it} = exp(-2pi.t.i.K) -- o fluxo modular percorre o grupo
-204269          de K a velocidade 2pi (a temperatura de Unruh T=1/(2pi) como
-204270          TEOREMA da face finita); sigma_t = Ad(e^{-2pi.t.i.K}).
-204271  
-204272      A COSTURA (honestidade): a identificacao K = gerador do boost da cunha
-204273      com Delta^{it}_W = U(Lambda_W(2pi t)) e' [KNOWN -- Bisognano-Wichmann
-204274      1975/76, campos de Wightman, WEDGES]. O residuo real do gate 4:
-204275      regioes gerais/nao-Killing (rota nomeada: inclusoes modulares
-204276      meio-laterais de Wiesbrock / CGMA de Buchholz-Summers) e a
+188988          "ext_qsg402_0011",
+188989          "ext_qsg402_0012",
+188990          "ext_qsg402_0013",
+188991          "ext_qsg402_0014",
+188992          "ext_qsg402_0015",
+188993          "ext_qsg402_0016",
+188994          "ext_qsg402_0017",
+188995          "ext_qsg402_0018",
+188996          "ext_qsg402_0019",
+188997          "ext_qsg402_0020",
+188998          "ext_qsg402_0021",
+188999          "ext_qsg402_0022",
+189000          "ext_qsg402_0023",
+189001          "ext_qsg402_0024",
+189002          "ext_qsg402_0025",
+189003          "ext_qsg402_0026",
+189004          "ext_qsg402_0027",
+189005          "ext_qsg402_0028",
+189006          "ext_qsg402_0029",
+189007          "ext_qsg402_0030",
+189008          "ext_qsg402_0031",
+189009          "ext_qsg402_0032",
+189010          "ext_qsg402_0033",
+189011          "ext_qsg402_0034",
+189012          "ext_qsg402_0035",
+189013          "ext_qsg402_0036",
+189014          "ext_qsg402_0037",
+189015          "ext_qsg402_0038",
+189016          "ext_qsg402_0039",
+189017          "ext_qsg402_0040",
+189018          "ext_qsg402_0041",
+189019          "ext_qsg402_0042",
+189020          "ext_qsg402_0043",
+189021          "ext_qsg402_0044",
+189022          "ext_qsg402_0045",
+189023          "ext_qsg402_0046",
+189024          "ext_qsg402_0047",
+189025          "ext_qsg402_0048",
+189026          "ext_qsg402_0049",
+189027          "ext_qsg402_0050",
+189028          "ext_qsg402_0051",
+189029          "ext_qsg402_0052",
+189030          "ext_qsg402_0053",
+189031          "ext_qsg402_0054",
+189032          "ext_qsg402_0055",
+189033          "ext_qsg402_0056",
+189034          "ext_qsg402_0057",
+189035          "ext_qsg402_0058",
+189036          "ext_qsg402_0059",
+189037          "ext_qsg402_0060",
+189038          "ext_ecn402_0001",
+189039          "ext_ecn402_0002",
+189040          "ext_ecn402_0003",
+189041          "ext_ecn402_0004",
+189042          "ext_ecn402_0005",
+189043          "ext_ecn402_0006",
+189044          "ext_ecn402_0007",
+189045          "ext_ecn402_0008",
+189046          "ext_ecn402_0009",
+189047          "ext_ecn402_0010",
+189048          "ext_ecn402_0011",
+189049          "ext_ecn402_0012",
+189050          "ext_ecn402_0013",
+189051          "ext_ecn402_0014",
+189052          "ext_ecn402_0015",
+189053          "ext_ecn402_0016",
+189054          "ext_ecn402_0017",
+189055          "ext_ecn402_0018",
+189056          # v403: as tres pedras (5, so' declaracao nomeada)
+189057          "ext_cam403_0001",
+189058          "ext_vid403_0001",
+189059          "ext_vad403_0001",
+189060          "ext_vad403_0002",
+189061          "ext_vad403_0003",
+189062          # v404: as duas pedras (14, so' declaracao nomeada)
+189063          "ext_ptm404_0001",
+189064          "ext_ptm404_0002",
+189065          "ext_ptm404_0003",
+189066          "ext_ptm404_0004",
+189067          "ext_ptm404_0005",
+189068          "ext_ptm404_0006",
+189069          "ext_ptm404_0007",
+189070          "ext_ptm404_0008",
+189071          "ext_ptm404_0009",
+189072          "ext_ptm404_0010",
+189073          "ext_ptm404_0011",
+189074          "ext_ptm404_0012",
+189075          "ext_ptm404_0013",
+189076          "ext_jo8404_0001",
+189077          # v405: as oito pedras (368, so' declaracao nomeada)
+189078          "ext_pdm405_0001",
+189079          "ext_pdm405_0002",
+189080          "ext_pdm405_0003",
+189081          "ext_pdm405_0004",
+189082          "ext_pdm405_0005",
+189083          "ext_pdm405_0006",
+189084          "ext_pdm405_0007",
+189085          "ext_pdm405_0008",
+189086          "ext_pdm405_0009",
+189087          "ext_pdm405_0010",
+189088          "ext_pdm405_0011",
+189089          "ext_pdm405_0012",
+189090          "ext_pdm405_0013",
+189091          "ext_pdm405_0014",
+189092          "ext_pdm405_0015",
+189093          "ext_pdm405_0016",
+189094          "ext_pdm405_0017",
+189095          "ext_pdm405_0018",
+189096          "ext_pdm405_0019",
+189097          "ext_pdm405_0020",
+189098          "ext_pdm405_0021",
+189099          "ext_pdm405_0022",
+189100          "ext_pdm405_0023",
+189101          "ext_pdm405_0024",
+189102          "ext_pdm405_0025",
+189103          "ext_pdm405_0026",
+189104          "ext_pdm405_0027",
+189105          "ext_pdm405_0028",
+189106          "ext_pdm405_0029",
+189107          "ext_pdm405_0030",
+189108          "ext_pdm405_0031",
+189109          "ext_pdm405_0032",
+189110          "ext_pdm405_0033",
+189111          "ext_pdm405_0034",
+189112          "ext_pdm405_0035",
+189113          "ext_pdm405_0036",
+189114          "ext_pdm405_0037",
+189115          "ext_pdm405_0038",
+189116          "ext_pdm405_0039",
+189117          "ext_pdm405_0040",
+189118          "ext_pdm405_0041",
+189119          "ext_pdm405_0042",
+189120          "ext_pdm405_0043",
+189121          "ext_pdm405_0044",
+189122          "ext_pdm405_0045",
+189123          "ext_pdm405_0046",
+189124          "ext_pdm405_0047",
+189125          "ext_pdm405_0048",
+189126          "ext_pdm405_0049",
+189127          "ext_pdm405_0050",
+189128          "ext_pdm405_0051",
+189129          "ext_mtp405_0001",
+189130          "ext_mtp405_0002",
+189131          "ext_mtp405_0003",
+189132          "ext_mtp405_0004",
+189133          "ext_mtp405_0005",
+189134          "ext_mtp405_0006",
+189135          "ext_mtp405_0007",
+189136          "ext_mtp405_0008",
+189137          "ext_mtp405_0009",
+189138          "ext_mtp405_0010",
+189139          "ext_mtp405_0011",
+189140          "ext_mtp405_0012",
+189141          "ext_mtp405_0013",
+189142          "ext_mtp405_0014",
+189143          "ext_mtp405_0015",
+189144          "ext_mtp405_0016",
+189145          "ext_mtp405_0017",
+189146          "ext_mtp405_0018",
+189147          "ext_mtp405_0019",
+189148          "ext_mtp405_0020",
+189149          "ext_mtp405_0021",
+189150          "ext_mtp405_0022",
+189151          "ext_mtp405_0023",
+189152          "ext_mtp405_0024",
+189153          "ext_mtp405_0025",
+189154          "ext_mtp405_0026",
+189155          "ext_mtp405_0027",
+189156          "ext_mtp405_0028",
+189157          "ext_mtp405_0029",
+189158          "ext_mtp405_0030",
+189159          "ext_mtp405_0031",
+189160          "ext_mtp405_0032",
+189161          "ext_mtp405_0033",
+189162          "ext_mtp405_0034",
+189163          "ext_mtp405_0035",
+189164          "ext_mtp405_0036",
+189165          "ext_mtp405_0037",
+189166          "ext_mtp405_0038",
+189167          "ext_mtp405_0039",
+189168          "ext_mtp405_0040",
+189169          "ext_mtp405_0041",
+189170          "ext_mtp405_0042",
+189171          "ext_mtp405_0043",
+189172          "ext_idt405_0001",
+189173          "ext_idt405_0002",
+189174          "ext_idt405_0003",
+189175          "ext_idt405_0004",
+189176          "ext_idt405_0005",
+189177          "ext_idt405_0006",
+189178          "ext_idt405_0007",
+189179          "ext_idt405_0008",
+189180          "ext_idt405_0009",
+189181          "ext_idt405_0010",
+189182          "ext_idt405_0011",
+189183          "ext_idt405_0012",
+189184          "ext_idt405_0013",
+189185          "ext_idt405_0014",
+189186          "ext_idt405_0015",
+189187          "ext_idt405_0016",
+189188          "ext_idt405_0017",
+189189          "ext_idt405_0018",
+189190          "ext_idt405_0019",
+189191          "ext_idt405_0020",
+189192          "ext_idt405_0021",
+189193          "ext_idt405_0022",
+189194          "ext_idt405_0023",
+189195          "ext_idt405_0024",
+189196          "ext_idt405_0025",
+189197          "ext_idt405_0026",
+189198          "ext_idt405_0027",
+189199          "ext_idt405_0028",
+189200          "ext_idt405_0029",
+189201          "ext_idt405_0030",
+189202          "ext_idt405_0031",
+189203          "ext_idt405_0032",
+189204          "ext_idt405_0033",
+189205          "ext_idt405_0034",
+189206          "ext_idt405_0035",
+189207          "ext_idt405_0036",
+189208          "ext_idt405_0037",
+189209          "ext_idt405_0038",
+189210          "ext_idt405_0039",
+189211          "ext_obt405_0001",
+189212          "ext_obt405_0002",
+189213          "ext_obt405_0003",
+189214          "ext_obt405_0004",
+189215          "ext_obt405_0005",
+189216          "ext_obt405_0006",
+189217          "ext_obt405_0007",
+189218          "ext_obt405_0008",
+189219          "ext_obt405_0009",
+189220          "ext_obt405_0010",
+189221          "ext_obt405_0011",
+189222          "ext_obt405_0012",
+189223          "ext_obt405_0013",
+189224          "ext_obt405_0014",
+189225          "ext_obt405_0015",
+189226          "ext_obt405_0016",
+189227          "ext_obt405_0017",
+189228          "ext_obt405_0018",
+189229          "ext_obt405_0019",
+189230          "ext_obt405_0020",
+189231          "ext_obt405_0021",
+189232          "ext_obt405_0022",
+189233          "ext_obt405_0023",
+189234          "ext_obt405_0024",
+189235          "ext_obt405_0025",
+189236          "ext_obt405_0026",
+189237          "ext_obt405_0027",
+189238          "ext_obt405_0028",
+189239          "ext_obt405_0029",
+189240          "ext_obt405_0030",
+189241          "ext_obt405_0031",
+189242          "ext_obt405_0032",
+189243          "ext_obt405_0033",
+189244          "ext_obt405_0034",
+189245          "ext_obt405_0035",
+189246          "ext_obt405_0036",
+189247          "ext_obt405_0037",
+189248          "ext_obt405_0038",
+189249          "ext_obt405_0039",
+189250          "ext_obt405_0040",
+189251          "ext_obt405_0041",
+189252          "ext_obt405_0042",
+189253          "ext_obt405_0043",
+189254          "ext_obt405_0044",
+189255          "ext_obt405_0045",
+189256          "ext_obt405_0046",
+189257          "ext_obt405_0047",
+189258          "ext_obt405_0048",
+189259          "ext_obt405_0049",
+189260          "ext_obt405_0050",
+189261          "ext_obt405_0051",
+189262          "ext_obt405_0052",
+189263          "ext_obt405_0053",
+189264          "ext_obt405_0054",
+189265          "ext_obt405_0055",
+189266          "ext_obt405_0056",
+189267          "ext_obt405_0057",
+189268          "ext_obt405_0058",
+189269          "ext_ldd405_0001",
+189270          "ext_ldd405_0002",
+189271          "ext_ldd405_0003",
+189272          "ext_ldd405_0004",
+189273          "ext_ldd405_0005",
+189274          "ext_ldd405_0006",
+189275          "ext_ldd405_0007",
+189276          "ext_ldd405_0008",
+189277          "ext_ldd405_0009",
+189278          "ext_ldd405_0010",
+189279          "ext_ldd405_0011",
+189280          "ext_ldd405_0012",
+189281          "ext_ldd405_0013",
+189282          "ext_ldd405_0014",
+189283          "ext_ldd405_0015",
+189284          "ext_ldd405_0016",
+189285          "ext_ldd405_0017",
+189286          "ext_ldd405_0018",
+189287          "ext_ldd405_0019",
+189288          "ext_ldd405_0020",
+189289          "ext_ldd405_0021",
+189290          "ext_ldd405_0022",
+189291          "ext_ldd405_0023",
+189292          "ext_ldd405_0024",
+189293          "ext_ldd405_0025",
+189294          "ext_ldd405_0026",
+189295          "ext_ldd405_0027",
+189296          "ext_ldd405_0028",
+189297          "ext_ldd405_0029",
+189298          "ext_ldd405_0030",
+189299          "ext_ldd405_0031",
+189300          "ext_ldd405_0032",
+189301          "ext_ldd405_0033",
+189302          "ext_ldd405_0034",
+189303          "ext_ldd405_0035",
+189304          "ext_ldd405_0036",
+189305          "ext_ldd405_0037",
+189306          "ext_ldd405_0038",
+189307          "ext_ldd405_0039",
+189308          "ext_ldd405_0040",
+189309          "ext_ldd405_0041",
+189310          "ext_ldd405_0042",
+189311          "ext_ldd405_0043",
+189312          "ext_ldd405_0044",
+189313          "ext_ldd405_0045",
+189314          "ext_ldd405_0046",
+189315          "ext_ldd405_0047",
+189316          "ext_ldd405_0048",
+189317          "ext_ldd405_0049",
+189318          "ext_ldd405_0050",
+189319          "ext_ldd405_0051",
+189320          "ext_ldd405_0052",
+189321          "ext_ldd405_0053",
+189322          "ext_ldd405_0054",
+189323          "ext_ldd405_0055",
+189324          "ext_ldd405_0056",
+189325          "ext_ldd405_0057",
+189326          "ext_ldd405_0058",
+189327          "ext_ldd405_0059",
+189328          "ext_ldd405_0060",
+189329          "ext_ldd405_0061",
+189330          "ext_ldd405_0062",
+189331          "ext_ldd405_0063",
+189332          "ext_ldd405_0064",
+189333          "ext_ldd405_0065",
+189334          "ext_ldd405_0066",
+189335          "ext_ldd405_0067",
+189336          "ext_ldd405_0068",
+189337          "ext_ldd405_0069",
+189338          "ext_ldd405_0070",
+189339          "ext_ldd405_0071",
+189340          "ext_ldd405_0072",
+189341          "ext_ldd405_0073",
+189342          "ext_ldd405_0074",
+189343          "ext_ldd405_0075",
+189344          "ext_ldd405_0076",
+189345          "ext_ldd405_0077",
+189346          "ext_ldd405_0078",
+189347          "ext_ldd405_0079",
+189348          "ext_ldd405_0080",
+189349          "ext_ldd405_0081",
+189350          "ext_ldd405_0082",
+189351          "ext_ldd405_0083",
+189352          "ext_ldd405_0084",
+189353          "ext_ldd405_0085",
+189354          "ext_ldd405_0086",
+189355          "ext_ldd405_0087",
+189356          "ext_ldd405_0088",
+189357          "ext_ldd405_0089",
+189358          "ext_tdh405_0001",
+189359          "ext_tdh405_0002",
+189360          "ext_tdh405_0003",
+189361          "ext_tdh405_0004",
+189362          "ext_tdh405_0005",
+189363          "ext_tdh405_0006",
+189364          "ext_tdh405_0007",
+189365          "ext_tdh405_0008",
+189366          "ext_tdh405_0009",
+189367          "ext_tdh405_0010",
+189368          "ext_tdh405_0011",
+189369          "ext_tdh405_0012",
+189370          "ext_tdh405_0013",
+189371          "ext_tdh405_0014",
+189372          "ext_tdh405_0015",
+189373          "ext_tdh405_0016",
+189374          "ext_dde405_0001",
+189375          "ext_dde405_0002",
+189376          "ext_dde405_0003",
+189377          "ext_dde405_0004",
+189378          "ext_dde405_0005",
+189379          "ext_dde405_0006",
+189380          "ext_dde405_0007",
+189381          "ext_dde405_0008",
+189382          "ext_dde405_0009",
+189383          "ext_dde405_0010",
+189384          "ext_dde405_0011",
+189385          "ext_dde405_0012",
+189386          "ext_dde405_0013",
+189387          "ext_dde405_0014",
+189388          "ext_dde405_0015",
+189389          "ext_dde405_0016",
+189390          "ext_dde405_0017",
+189391          "ext_dde405_0018",
+189392          "ext_dde405_0019",
+189393          "ext_dde405_0020",
+189394          "ext_dde405_0021",
+189395          "ext_dde405_0022",
+189396          "ext_dde405_0023",
+189397          "ext_dde405_0024",
+189398          "ext_dde405_0025",
+189399          "ext_dde405_0026",
+189400          "ext_dde405_0027",
+189401          "ext_dde405_0028",
+189402          "ext_dde405_0029",
+189403          "ext_dde405_0030",
+189404          "ext_dde405_0031",
+189405          "ext_dde405_0032",
+189406          "ext_dde405_0033",
+189407          "ext_dde405_0034",
+189408          "ext_dde405_0035",
+189409          "ext_dde405_0036",
+189410          "ext_dde405_0037",
+189411          "ext_dde405_0038",
+189412          "ext_dde405_0039",
+189413          "ext_dde405_0040",
+189414          "ext_dde405_0041",
+189415          "ext_dde405_0042",
+189416          "ext_pzp405_0001",
+189417          "ext_pzp405_0002",
+189418          "ext_pzp405_0003",
+189419          "ext_pzp405_0004",
+189420          "ext_pzp405_0005",
+189421          "ext_pzp405_0006",
+189422          "ext_pzp405_0007",
+189423          "ext_pzp405_0008",
+189424          "ext_pzp405_0009",
+189425          "ext_pzp405_0010",
+189426          "ext_pzp405_0011",
+189427          "ext_pzp405_0012",
+189428          "ext_pzp405_0013",
+189429          "ext_pzp405_0014",
+189430          "ext_pzp405_0015",
+189431          "ext_pzp405_0016",
+189432          "ext_pzp405_0017",
+189433          "ext_pzp405_0018",
+189434          "ext_pzp405_0019",
+189435          "ext_pzp405_0020",
+189436          "ext_pzp405_0021",
+189437          "ext_pzp405_0022",
+189438          "ext_pzp405_0023",
+189439          "ext_pzp405_0024",
+189440          "ext_pzp405_0025",
+189441          "ext_pzp405_0026",
+189442          "ext_pzp405_0027",
+189443          "ext_pzp405_0028",
+189444          "ext_pzp405_0029",
+189445          "ext_pzp405_0030",
+189446          # v406: o fechamento (1794, so' declaracao nomeada dos 301 modulos do bundle)
+189447          "ext_fch406_0001",
+189448          "ext_fch406_0002",
+189449          "ext_fch406_0003",
+189450          "ext_fch406_0004",
+189451          "ext_fch406_0005",
+189452          "ext_fch406_0006",
+189453          "ext_fch406_0007",
+189454          "ext_fch406_0008",
+189455          "ext_fch406_0009",
+189456          "ext_fch406_0010",
+189457          "ext_fch406_0011",
+189458          "ext_fch406_0012",
+189459          "ext_fch406_0013",
+189460          "ext_fch406_0014",
+189461          "ext_fch406_0015",
+189462          "ext_fch406_0016",
+189463          "ext_fch406_0017",
+189464          "ext_fch406_0018",
+189465          "ext_fch406_0019",
+189466          "ext_fch406_0020",
+189467          "ext_fch406_0021",
+189468          "ext_fch406_0022",
+189469          "ext_fch406_0023",
+189470          "ext_fch406_0024",
+189471          "ext_fch406_0025",
+189472          "ext_fch406_0026",
+189473          "ext_fch406_0027",
+189474          "ext_fch406_0028",
+189475          "ext_fch406_0029",
+189476          "ext_fch406_0030",
+189477          "ext_fch406_0031",
+189478          "ext_fch406_0032",
+189479          "ext_fch406_0033",
+189480          "ext_fch406_0034",
+189481          "ext_fch406_0035",
+189482          "ext_fch406_0036",
+189483          "ext_fch406_0037",
+189484          "ext_fch406_0038",
+189485          "ext_fch406_0039",
+189486          "ext_fch406_0040",
+189487          "ext_fch406_0041",
+189488          "ext_fch406_0042",
+189489          "ext_fch406_0043",
+189490          "ext_fch406_0044",
+189491          "ext_fch406_0045",
+189492          "ext_fch406_0046",
+189493          "ext_fch406_0047",
+189494          "ext_fch406_0048",
+189495          "ext_fch406_0049",
+189496          "ext_fch406_0050",
+189497          "ext_fch406_0051",
+189498          "ext_fch406_0052",
+189499          "ext_fch406_0053",
+189500          "ext_fch406_0054",
+189501          "ext_fch406_0055",
+189502          "ext_fch406_0056",
+189503          "ext_fch406_0057",
+189504          "ext_fch406_0058",
+189505          "ext_fch406_0059",
+189506          "ext_fch406_0060",
+189507          "ext_fch406_0061",
+189508          "ext_fch406_0062",
+189509          "ext_fch406_0063",
+189510          "ext_fch406_0064",
+189511          "ext_fch406_0065",
+189512          "ext_fch406_0066",
+189513          "ext_fch406_0067",
+189514          "ext_fch406_0068",
+189515          "ext_fch406_0069",
+189516          "ext_fch406_0070",
+189517          "ext_fch406_0071",
+189518          "ext_fch406_0072",
+189519          "ext_fch406_0073",
+189520          "ext_fch406_0074",
+189521          "ext_fch406_0075",
+189522          "ext_fch406_0076",
+189523          "ext_fch406_0077",
+189524          "ext_fch406_0078",
+189525          "ext_fch406_0079",
+189526          "ext_fch406_0080",
+189527          "ext_fch406_0081",
+189528          "ext_fch406_0082",
+189529          "ext_fch406_0083",
+189530          "ext_fch406_0084",
+189531          "ext_fch406_0085",
+189532          "ext_fch406_0086",
+189533          "ext_fch406_0087",
+189534          "ext_fch406_0088",
+189535          "ext_fch406_0089",
+189536          "ext_fch406_0090",
+189537          "ext_fch406_0091",
+189538          "ext_fch406_0092",
+189539          "ext_fch406_0093",
+189540          "ext_fch406_0094",
+189541          "ext_fch406_0095",
+189542          "ext_fch406_0096",
+189543          "ext_fch406_0097",
+189544          "ext_fch406_0098",
+189545          "ext_fch406_0099",
+189546          "ext_fch406_0100",
+189547          "ext_fch406_0101",
+189548          "ext_fch406_0102",
+189549          "ext_fch406_0103",
+189550          "ext_fch406_0104",
+189551          "ext_fch406_0105",
+189552          "ext_fch406_0106",
+189553          "ext_fch406_0107",
+189554          "ext_fch406_0108",
+189555          "ext_fch406_0109",
+189556          "ext_fch406_0110",
+189557          "ext_fch406_0111",
+189558          "ext_fch406_0112",
+189559          "ext_fch406_0113",
+189560          "ext_fch406_0114",
+189561          "ext_fch406_0115",
+189562          "ext_fch406_0116",
+189563          "ext_fch406_0117",
+189564          "ext_fch406_0118",
+189565          "ext_fch406_0119",
+189566          "ext_fch406_0120",
+189567          "ext_fch406_0121",
+189568          "ext_fch406_0122",
+189569          "ext_fch406_0123",
+189570          "ext_fch406_0124",
+189571          "ext_fch406_0125",
+189572          "ext_fch406_0126",
+189573          "ext_fch406_0127",
+189574          "ext_fch406_0128",
+189575          "ext_fch406_0129",
+189576          "ext_fch406_0130",
+189577          "ext_fch406_0131",
+189578          "ext_fch406_0132",
+189579          "ext_fch406_0133",
+189580          "ext_fch406_0134",
+189581          "ext_fch406_0135",
+189582          "ext_fch406_0136",
+189583          "ext_fch406_0137",
+189584          "ext_fch406_0138",
+189585          "ext_fch406_0139",
+189586          "ext_fch406_0140",
+189587          "ext_fch406_0141",
+189588          "ext_fch406_0142",
+189589          "ext_fch406_0143",
+189590          "ext_fch406_0144",
+189591          "ext_fch406_0145",
+189592          "ext_fch406_0146",
+189593          "ext_fch406_0147",
+189594          "ext_fch406_0148",
+189595          "ext_fch406_0149",
+189596          "ext_fch406_0150",
+189597          "ext_fch406_0151",
+189598          "ext_fch406_0152",
+189599          "ext_fch406_0153",
+189600          "ext_fch406_0154",
+189601          "ext_fch406_0155",
+189602          "ext_fch406_0156",
+189603          "ext_fch406_0157",
+189604          "ext_fch406_0158",
+189605          "ext_fch406_0159",
+189606          "ext_fch406_0160",
+189607          "ext_fch406_0161",
+189608          "ext_fch406_0162",
+189609          "ext_fch406_0163",
+189610          "ext_fch406_0164",
+189611          "ext_fch406_0165",
+189612          "ext_fch406_0166",
+189613          "ext_fch406_0167",
+189614          "ext_fch406_0168",
+189615          "ext_fch406_0169",
+189616          "ext_fch406_0170",
+189617          "ext_fch406_0171",
+189618          "ext_fch406_0172",
+189619          "ext_fch406_0173",
+189620          "ext_fch406_0174",
+189621          "ext_fch406_0175",
+189622          "ext_fch406_0176",
+189623          "ext_fch406_0177",
+189624          "ext_fch406_0178",
+189625          "ext_fch406_0179",
+189626          "ext_fch406_0180",
+189627          "ext_fch406_0181",
+189628          "ext_fch406_0182",
+189629          "ext_fch406_0183",
+189630          "ext_fch406_0184",
+189631          "ext_fch406_0185",
+189632          "ext_fch406_0186",
+189633          "ext_fch406_0187",
+189634          "ext_fch406_0188",
+189635          "ext_fch406_0189",
+189636          "ext_fch406_0190",
+189637          "ext_fch406_0191",
+189638          "ext_fch406_0192",
+189639          "ext_fch406_0193",
+189640          "ext_fch406_0194",
+189641          "ext_fch406_0195",
+189642          "ext_fch406_0196",
+189643          "ext_fch406_0197",
+189644          "ext_fch406_0198",
+189645          "ext_fch406_0199",
+189646          "ext_fch406_0200",
+189647          "ext_fch406_0201",
+189648          "ext_fch406_0202",
+189649          "ext_fch406_0203",
+189650          "ext_fch406_0204",
+189651          "ext_fch406_0205",
+189652          "ext_fch406_0206",
+189653          "ext_fch406_0207",
+189654          "ext_fch406_0208",
+189655          "ext_fch406_0209",
+189656          "ext_fch406_0210",
+189657          "ext_fch406_0211",
+189658          "ext_fch406_0212",
+189659          "ext_fch406_0213",
+189660          "ext_fch406_0214",
+189661          "ext_fch406_0215",
+189662          "ext_fch406_0216",
+189663          "ext_fch406_0217",
+189664          "ext_fch406_0218",
+189665          "ext_fch406_0219",
+189666          "ext_fch406_0220",
+189667          "ext_fch406_0221",
+189668          "ext_fch406_0222",
+189669          "ext_fch406_0223",
+189670          "ext_fch406_0224",
+189671          "ext_fch406_0225",
+189672          "ext_fch406_0226",
+189673          "ext_fch406_0227",
+189674          "ext_fch406_0228",
+189675          "ext_fch406_0229",
+189676          "ext_fch406_0230",
+189677          "ext_fch406_0231",
+189678          "ext_fch406_0232",
+189679          "ext_fch406_0233",
+189680          "ext_fch406_0234",
+189681          "ext_fch406_0235",
+189682          "ext_fch406_0236",
+189683          "ext_fch406_0237",
+189684          "ext_fch406_0238",
+189685          "ext_fch406_0239",
+189686          "ext_fch406_0240",
+189687          "ext_fch406_0241",
+189688          "ext_fch406_0242",
+189689          "ext_fch406_0243",
+189690          "ext_fch406_0244",
+189691          "ext_fch406_0245",
+189692          "ext_fch406_0246",
+189693          "ext_fch406_0247",
+189694          "ext_fch406_0248",
+189695          "ext_fch406_0249",
+189696          "ext_fch406_0250",
+189697          "ext_fch406_0251",
+189698          "ext_fch406_0252",
+189699          "ext_fch406_0253",
+189700          "ext_fch406_0254",
+189701          "ext_fch406_0255",
+189702          "ext_fch406_0256",
+189703          "ext_fch406_0257",
+189704          "ext_fch406_0258",
+189705          "ext_fch406_0259",
+189706          "ext_fch406_0260",
+189707          "ext_fch406_0261",
+189708          "ext_fch406_0262",
+189709          "ext_fch406_0263",
+189710          "ext_fch406_0264",
+189711          "ext_fch406_0265",
+189712          "ext_fch406_0266",
+189713          "ext_fch406_0267",
+189714          "ext_fch406_0268",
+189715          "ext_fch406_0269",
+189716          "ext_fch406_0270",
+189717          "ext_fch406_0271",
+189718          "ext_fch406_0272",
+189719          "ext_fch406_0273",
+189720          "ext_fch406_0274",
+189721          "ext_fch406_0275",
+189722          "ext_fch406_0276",
+189723          "ext_fch406_0277",
+189724          "ext_fch406_0278",
+189725          "ext_fch406_0279",
+189726          "ext_fch406_0280",
+189727          "ext_fch406_0281",
+189728          "ext_fch406_0282",
+189729          "ext_fch406_0283",
+189730          "ext_fch406_0284",
+189731          "ext_fch406_0285",
+189732          "ext_fch406_0286",
+189733          "ext_fch406_0287",
+189734          "ext_fch406_0288",
+189735          "ext_fch406_0289",
+189736          "ext_fch406_0290",
+189737          "ext_fch406_0291",
+189738          "ext_fch406_0292",
+189739          "ext_fch406_0293",
+189740          "ext_fch406_0294",
+189741          "ext_fch406_0295",
+189742          "ext_fch406_0296",
+189743          "ext_fch406_0297",
+189744          "ext_fch406_0298",
+189745          "ext_fch406_0299",
+189746          "ext_fch406_0300",
+189747          "ext_fch406_0301",
+189748          "ext_fch406_0302",
+189749          "ext_fch406_0303",
+189750          "ext_fch406_0304",
+189751          "ext_fch406_0305",
+189752          "ext_fch406_0306",
+189753          "ext_fch406_0307",
+189754          "ext_fch406_0308",
+189755          "ext_fch406_0309",
+189756          "ext_fch406_0310",
+189757          "ext_fch406_0311",
+189758          "ext_fch406_0312",
+189759          "ext_fch406_0313",
+189760          "ext_fch406_0314",
+189761          "ext_fch406_0315",
+189762          "ext_fch406_0316",
+189763          "ext_fch406_0317",
+189764          "ext_fch406_0318",
+189765          "ext_fch406_0319",
+189766          "ext_fch406_0320",
+189767          "ext_fch406_0321",
+189768          "ext_fch406_0322",
+189769          "ext_fch406_0323",
+189770          "ext_fch406_0324",
+189771          "ext_fch406_0325",
+189772          "ext_fch406_0326",
+189773          "ext_fch406_0327",
+189774          "ext_fch406_0328",
+189775          "ext_fch406_0329",
+189776          "ext_fch406_0330",
+189777          "ext_fch406_0331",
+189778          "ext_fch406_0332",
+189779          "ext_fch406_0333",
+189780          "ext_fch406_0334",
+189781          "ext_fch406_0335",
+189782          "ext_fch406_0336",
+189783          "ext_fch406_0337",
+189784          "ext_fch406_0338",
+189785          "ext_fch406_0339",
+189786          "ext_fch406_0340",
+189787          "ext_fch406_0341",
+189788          "ext_fch406_0342",
+189789          "ext_fch406_0343",
+189790          "ext_fch406_0344",
+189791          "ext_fch406_0345",
+189792          "ext_fch406_0346",
+189793          "ext_fch406_0347",
+189794          "ext_fch406_0348",
+189795          "ext_fch406_0349",
+189796          "ext_fch406_0350",
+189797          "ext_fch406_0351",
+189798          "ext_fch406_0352",
+189799          "ext_fch406_0353",
+189800          "ext_fch406_0354",
+189801          "ext_fch406_0355",
+189802          "ext_fch406_0356",
+189803          "ext_fch406_0357",
+189804          "ext_fch406_0358",
+189805          "ext_fch406_0359",
+189806          "ext_fch406_0360",
+189807          "ext_fch406_0361",
+189808          "ext_fch406_0362",
+189809          "ext_fch406_0363",
+189810          "ext_fch406_0364",
+189811          "ext_fch406_0365",
+189812          "ext_fch406_0366",
+189813          "ext_fch406_0367",
+189814          "ext_fch406_0368",
+189815          "ext_fch406_0369",
+189816          "ext_fch406_0370",
+189817          "ext_fch406_0371",
+189818          "ext_fch406_0372",
+189819          "ext_fch406_0373",
+189820          "ext_fch406_0374",
+189821          "ext_fch406_0375",
+189822          "ext_fch406_0376",
+189823          "ext_fch406_0377",
+189824          "ext_fch406_0378",
+189825          "ext_fch406_0379",
+189826          "ext_fch406_0380",
+189827          "ext_fch406_0381",
+189828          "ext_fch406_0382",
+189829          "ext_fch406_0383",
+189830          "ext_fch406_0384",
+189831          "ext_fch406_0385",
+189832          "ext_fch406_0386",
+189833          "ext_fch406_0387",
+189834          "ext_fch406_0388",
+189835          "ext_fch406_0389",
+189836          "ext_fch406_0390",
+189837          "ext_fch406_0391",
+189838          "ext_fch406_0392",
+189839          "ext_fch406_0393",
+189840          "ext_fch406_0394",
+189841          "ext_fch406_0395",
+189842          "ext_fch406_0396",
+189843          "ext_fch406_0397",
+189844          "ext_fch406_0398",
+189845          "ext_fch406_0399",
+189846          "ext_fch406_0400",
+189847          "ext_fch406_0401",
+189848          "ext_fch406_0402",
+189849          "ext_fch406_0403",
+189850          "ext_fch406_0404",
+189851          "ext_fch406_0405",
+189852          "ext_fch406_0406",
+189853          "ext_fch406_0407",
+189854          "ext_fch406_0408",
+189855          "ext_fch406_0409",
+189856          "ext_fch406_0410",
+189857          "ext_fch406_0411",
+189858          "ext_fch406_0412",
+189859          "ext_fch406_0413",
+189860          "ext_fch406_0414",
+189861          "ext_fch406_0415",
+189862          "ext_fch406_0416",
+189863          "ext_fch406_0417",
+189864          "ext_fch406_0418",
+189865          "ext_fch406_0419",
+189866          "ext_fch406_0420",
+189867          "ext_fch406_0421",
+189868          "ext_fch406_0422",
+189869          "ext_fch406_0423",
+189870          "ext_fch406_0424",
+189871          "ext_fch406_0425",
+189872          "ext_fch406_0426",
+189873          "ext_fch406_0427",
+189874          "ext_fch406_0428",
+189875          "ext_fch406_0429",
+189876          "ext_fch406_0430",
+189877          "ext_fch406_0431",
+189878          "ext_fch406_0432",
+189879          "ext_fch406_0433",
+189880          "ext_fch406_0434",
+189881          "ext_fch406_0435",
+189882          "ext_fch406_0436",
+189883          "ext_fch406_0437",
+189884          "ext_fch406_0438",
+189885          "ext_fch406_0439",
+189886          "ext_fch406_0440",
+189887          "ext_fch406_0441",
+189888          "ext_fch406_0442",
+189889          "ext_fch406_0443",
+189890          "ext_fch406_0444",
+189891          "ext_fch406_0445",
+189892          "ext_fch406_0446",
+189893          "ext_fch406_0447",
+189894          "ext_fch406_0448",
+189895          "ext_fch406_0449",
+189896          "ext_fch406_0450",
+189897          "ext_fch406_0451",
+189898          "ext_fch406_0452",
+189899          "ext_fch406_0453",
+189900          "ext_fch406_0454",
+189901          "ext_fch406_0455",
+189902          "ext_fch406_0456",
+189903          "ext_fch406_0457",
+189904          "ext_fch406_0458",
+189905          "ext_fch406_0459",
+189906          "ext_fch406_0460",
+189907          "ext_fch406_0461",
+189908          "ext_fch406_0462",
+189909          "ext_fch406_0463",
+189910          "ext_fch406_0464",
+189911          "ext_fch406_0465",
+189912          "ext_fch406_0466",
+189913          "ext_fch406_0467",
+189914          "ext_fch406_0468",
+189915          "ext_fch406_0469",
+189916          "ext_fch406_0470",
+189917          "ext_fch406_0471",
+189918          "ext_fch406_0472",
+189919          "ext_fch406_0473",
+189920          "ext_fch406_0474",
+189921          "ext_fch406_0475",
+189922          "ext_fch406_0476",
+189923          "ext_fch406_0477",
+189924          "ext_fch406_0478",
+189925          "ext_fch406_0479",
+189926          "ext_fch406_0480",
+189927          "ext_fch406_0481",
+189928          "ext_fch406_0482",
+189929          "ext_fch406_0483",
+189930          "ext_fch406_0484",
+189931          "ext_fch406_0485",
+189932          "ext_fch406_0486",
+189933          "ext_fch406_0487",
+189934          "ext_fch406_0488",
+189935          "ext_fch406_0489",
+189936          "ext_fch406_0490",
+189937          "ext_fch406_0491",
+189938          "ext_fch406_0492",
+189939          "ext_fch406_0493",
+189940          "ext_fch406_0494",
+189941          "ext_fch406_0495",
+189942          "ext_fch406_0496",
+189943          "ext_fch406_0497",
+189944          "ext_fch406_0498",
+189945          "ext_fch406_0499",
+189946          "ext_fch406_0500",
+189947          "ext_fch406_0501",
+189948          "ext_fch406_0502",
+189949          "ext_fch406_0503",
+189950          "ext_fch406_0504",
+189951          "ext_fch406_0505",
+189952          "ext_fch406_0506",
+189953          "ext_fch406_0507",
+189954          "ext_fch406_0508",
+189955          "ext_fch406_0509",
+189956          "ext_fch406_0510",
+189957          "ext_fch406_0511",
+189958          "ext_fch406_0512",
+189959          "ext_fch406_0513",
+189960          "ext_fch406_0514",
+189961          "ext_fch406_0515",
+189962          "ext_fch406_0516",
+189963          "ext_fch406_0517",
+189964          "ext_fch406_0518",
+189965          "ext_fch406_0519",
+189966          "ext_fch406_0520",
+189967          "ext_fch406_0521",
+189968          "ext_fch406_0522",
+189969          "ext_fch406_0523",
+189970          "ext_fch406_0524",
+189971          "ext_fch406_0525",
+189972          "ext_fch406_0526",
+189973          "ext_fch406_0527",
+189974          "ext_fch406_0528",
+189975          "ext_fch406_0529",
+189976          "ext_fch406_0530",
+189977          "ext_fch406_0531",
+189978          "ext_fch406_0532",
+189979          "ext_fch406_0533",
+189980          "ext_fch406_0534",
+189981          "ext_fch406_0535",
+189982          "ext_fch406_0536",
+189983          "ext_fch406_0537",
+189984          "ext_fch406_0538",
+189985          "ext_fch406_0539",
+189986          "ext_fch406_0540",
+189987          "ext_fch406_0541",
+189988          "ext_fch406_0542",
+189989          "ext_fch406_0543",
+189990          "ext_fch406_0544",
+189991          "ext_fch406_0545",
+189992          "ext_fch406_0546",
+189993          "ext_fch406_0547",
+189994          "ext_fch406_0548",
+189995          "ext_fch406_0549",
+189996          "ext_fch406_0550",
+189997          "ext_fch406_0551",
+189998          "ext_fch406_0552",
+189999          "ext_fch406_0553",
+190000          "ext_fch406_0554",
+190001          "ext_fch406_0555",
+190002          "ext_fch406_0556",
+190003          "ext_fch406_0557",
+190004          "ext_fch406_0558",
+190005          "ext_fch406_0559",
+190006          "ext_fch406_0560",
+190007          "ext_fch406_0561",
+190008          "ext_fch406_0562",
+190009          "ext_fch406_0563",
+190010          "ext_fch406_0564",
+190011          "ext_fch406_0565",
+190012          "ext_fch406_0566",
+190013          "ext_fch406_0567",
+190014          "ext_fch406_0568",
+190015          "ext_fch406_0569",
+190016          "ext_fch406_0570",
+190017          "ext_fch406_0571",
+190018          "ext_fch406_0572",
+190019          "ext_fch406_0573",
+190020          "ext_fch406_0574",
+190021          "ext_fch406_0575",
+190022          "ext_fch406_0576",
+190023          "ext_fch406_0577",
+190024          "ext_fch406_0578",
+190025          "ext_fch406_0579",
+190026          "ext_fch406_0580",
+190027          "ext_fch406_0581",
+190028          "ext_fch406_0582",
+190029          "ext_fch406_0583",
+190030          "ext_fch406_0584",
+190031          "ext_fch406_0585",
+190032          "ext_fch406_0586",
+190033          "ext_fch406_0587",
+190034          "ext_fch406_0588",
+190035          "ext_fch406_0589",
+190036          "ext_fch406_0590",
+190037          "ext_fch406_0591",
+190038          "ext_fch406_0592",
+190039          "ext_fch406_0593",
+190040          "ext_fch406_0594",
+190041          "ext_fch406_0595",
+190042          "ext_fch406_0596",
+190043          "ext_fch406_0597",
+190044          "ext_fch406_0598",
+190045          "ext_fch406_0599",
+190046          "ext_fch406_0600",
+190047          "ext_fch406_0601",
+190048          "ext_fch406_0602",
+190049          "ext_fch406_0603",
+190050          "ext_fch406_0604",
+190051          "ext_fch406_0605",
+190052          "ext_fch406_0606",
+190053          "ext_fch406_0607",
+190054          "ext_fch406_0608",
+190055          "ext_fch406_0609",
+190056          "ext_fch406_0610",
+190057          "ext_fch406_0611",
+190058          "ext_fch406_0612",
+190059          "ext_fch406_0613",
+190060          "ext_fch406_0614",
+190061          "ext_fch406_0615",
+190062          "ext_fch406_0616",
+190063          "ext_fch406_0617",
+190064          "ext_fch406_0618",
+190065          "ext_fch406_0619",
+190066          "ext_fch406_0620",
+190067          "ext_fch406_0621",
+190068          "ext_fch406_0622",
+190069          "ext_fch406_0623",
+190070          "ext_fch406_0624",
+190071          "ext_fch406_0625",
+190072          "ext_fch406_0626",
+190073          "ext_fch406_0627",
+190074          "ext_fch406_0628",
+190075          "ext_fch406_0629",
+190076          "ext_fch406_0630",
+190077          "ext_fch406_0631",
+190078          "ext_fch406_0632",
+190079          "ext_fch406_0633",
+190080          "ext_fch406_0634",
+190081          "ext_fch406_0635",
+190082          "ext_fch406_0636",
+190083          "ext_fch406_0637",
+190084          "ext_fch406_0638",
+190085          "ext_fch406_0639",
+190086          "ext_fch406_0640",
+190087          "ext_fch406_0641",
+190088          "ext_fch406_0642",
+190089          "ext_fch406_0643",
+190090          "ext_fch406_0644",
+190091          "ext_fch406_0645",
+190092          "ext_fch406_0646",
+190093          "ext_fch406_0647",
+190094          "ext_fch406_0648",
+190095          "ext_fch406_0649",
+190096          "ext_fch406_0650",
+190097          "ext_fch406_0651",
+190098          "ext_fch406_0652",
+190099          "ext_fch406_0653",
+190100          "ext_fch406_0654",
+190101          "ext_fch406_0655",
+190102          "ext_fch406_0656",
+190103          "ext_fch406_0657",
+190104          "ext_fch406_0658",
+190105          "ext_fch406_0659",
+190106          "ext_fch406_0660",
+190107          "ext_fch406_0661",
+190108          "ext_fch406_0662",
+190109          "ext_fch406_0663",
+190110          "ext_fch406_0664",
+190111          "ext_fch406_0665",
+190112          "ext_fch406_0666",
+190113          "ext_fch406_0667",
+190114          "ext_fch406_0668",
+190115          "ext_fch406_0669",
+190116          "ext_fch406_0670",
+190117          "ext_fch406_0671",
+190118          "ext_fch406_0672",
+190119          "ext_fch406_0673",
+190120          "ext_fch406_0674",
+190121          "ext_fch406_0675",
+190122          "ext_fch406_0676",
+190123          "ext_fch406_0677",
+190124          "ext_fch406_0678",
+190125          "ext_fch406_0679",
+190126          "ext_fch406_0680",
+190127          "ext_fch406_0681",
+190128          "ext_fch406_0682",
+190129          "ext_fch406_0683",
+190130          "ext_fch406_0684",
+190131          "ext_fch406_0685",
+190132          "ext_fch406_0686",
+190133          "ext_fch406_0687",
+190134          "ext_fch406_0688",
+190135          "ext_fch406_0689",
+190136          "ext_fch406_0690",
+190137          "ext_fch406_0691",
+190138          "ext_fch406_0692",
+190139          "ext_fch406_0693",
+190140          "ext_fch406_0694",
+190141          "ext_fch406_0695",
+190142          "ext_fch406_0696",
+190143          "ext_fch406_0697",
+190144          "ext_fch406_0698",
+190145          "ext_fch406_0699",
+190146          "ext_fch406_0700",
+190147          "ext_fch406_0701",
+190148          "ext_fch406_0702",
+190149          "ext_fch406_0703",
+190150          "ext_fch406_0704",
+190151          "ext_fch406_0705",
+190152          "ext_fch406_0706",
+190153          "ext_fch406_0707",
+190154          "ext_fch406_0708",
+190155          "ext_fch406_0709",
+190156          "ext_fch406_0710",
+190157          "ext_fch406_0711",
+190158          "ext_fch406_0712",
+190159          "ext_fch406_0713",
+190160          "ext_fch406_0714",
+190161          "ext_fch406_0715",
+190162          "ext_fch406_0716",
+190163          "ext_fch406_0717",
+190164          "ext_fch406_0718",
+190165          "ext_fch406_0719",
+190166          "ext_fch406_0720",
+190167          "ext_fch406_0721",
+190168          "ext_fch406_0722",
+190169          "ext_fch406_0723",
+190170          "ext_fch406_0724",
+190171          "ext_fch406_0725",
+190172          "ext_fch406_0726",
+190173          "ext_fch406_0727",
+190174          "ext_fch406_0728",
+190175          "ext_fch406_0729",
+190176          "ext_fch406_0730",
+190177          "ext_fch406_0731",
+190178          "ext_fch406_0732",
+190179          "ext_fch406_0733",
+190180          "ext_fch406_0734",
+190181          "ext_fch406_0735",
+190182          "ext_fch406_0736",
+190183          "ext_fch406_0737",
+190184          "ext_fch406_0738",
+190185          "ext_fch406_0739",
+190186          "ext_fch406_0740",
+190187          "ext_fch406_0741",
+190188          "ext_fch406_0742",
+190189          "ext_fch406_0743",
+190190          "ext_fch406_0744",
+190191          "ext_fch406_0745",
+190192          "ext_fch406_0746",
+190193          "ext_fch406_0747",
+190194          "ext_fch406_0748",
+190195          "ext_fch406_0749",
+190196          "ext_fch406_0750",
+190197          "ext_fch406_0751",
+190198          "ext_fch406_0752",
+190199          "ext_fch406_0753",
+190200          "ext_fch406_0754",
+190201          "ext_fch406_0755",
+190202          "ext_fch406_0756",
+190203          "ext_fch406_0757",
+190204          "ext_fch406_0758",
+190205          "ext_fch406_0759",
+190206          "ext_fch406_0760",
+190207          "ext_fch406_0761",
+190208          "ext_fch406_0762",
+190209          "ext_fch406_0763",
+190210          "ext_fch406_0764",
+190211          "ext_fch406_0765",
+190212          "ext_fch406_0766",
+190213          "ext_fch406_0767",
+190214          "ext_fch406_0768",
+190215          "ext_fch406_0769",
+190216          "ext_fch406_0770",
+190217          "ext_fch406_0771",
+190218          "ext_fch406_0772",
+190219          "ext_fch406_0773",
+190220          "ext_fch406_0774",
+190221          "ext_fch406_0775",
+190222          "ext_fch406_0776",
+190223          "ext_fch406_0777",
+190224          "ext_fch406_0778",
+190225          "ext_fch406_0779",
+190226          "ext_fch406_0780",
+190227          "ext_fch406_0781",
+190228          "ext_fch406_0782",
+190229          "ext_fch406_0783",
+190230          "ext_fch406_0784",
+190231          "ext_fch406_0785",
+190232          "ext_fch406_0786",
+190233          "ext_fch406_0787",
+190234          "ext_fch406_0788",
+190235          "ext_fch406_0789",
+190236          "ext_fch406_0790",
+190237          "ext_fch406_0791",
+190238          "ext_fch406_0792",
+190239          "ext_fch406_0793",
+190240          "ext_fch406_0794",
+190241          "ext_fch406_0795",
+190242          "ext_fch406_0796",
+190243          "ext_fch406_0797",
+190244          "ext_fch406_0798",
+190245          "ext_fch406_0799",
+190246          "ext_fch406_0800",
+190247          "ext_fch406_0801",
+190248          "ext_fch406_0802",
+190249          "ext_fch406_0803",
+190250          "ext_fch406_0804",
+190251          "ext_fch406_0805",
+190252          "ext_fch406_0806",
+190253          "ext_fch406_0807",
+190254          "ext_fch406_0808",
+190255          "ext_fch406_0809",
+190256          "ext_fch406_0810",
+190257          "ext_fch406_0811",
+190258          "ext_fch406_0812",
+190259          "ext_fch406_0813",
+190260          "ext_fch406_0814",
+190261          "ext_fch406_0815",
+190262          "ext_fch406_0816",
+190263          "ext_fch406_0817",
+190264          "ext_fch406_0818",
+190265          "ext_fch406_0819",
+190266          "ext_fch406_0820",
+190267          "ext_fch406_0821",
+190268          "ext_fch406_0822",
+190269          "ext_fch406_0823",
+190270          "ext_fch406_0824",
+190271          "ext_fch406_0825",
+190272          "ext_fch406_0826",
+190273          "ext_fch406_0827",
+190274          "ext_fch406_0828",
+190275          "ext_fch406_0829",
+190276          "ext_fch406_0830",
+190277          "ext_fch406_0831",
+190278          "ext_fch406_0832",
+190279          "ext_fch406_0833",
+190280          "ext_fch406_0834",
+190281          "ext_fch406_0835",
+190282          "ext_fch406_0836",
+190283          "ext_fch406_0837",
+190284          "ext_fch406_0838",
+190285          "ext_fch406_0839",
+190286          "ext_fch406_0840",
+190287          "ext_fch406_0841",
+190288          "ext_fch406_0842",
+190289          "ext_fch406_0843",
+190290          "ext_fch406_0844",
+190291          "ext_fch406_0845",
+190292          "ext_fch406_0846",
+190293          "ext_fch406_0847",
+190294          "ext_fch406_0848",
+190295          "ext_fch406_0849",
+190296          "ext_fch406_0850",
+190297          "ext_fch406_0851",
+190298          "ext_fch406_0852",
+190299          "ext_fch406_0853",
+190300          "ext_fch406_0854",
+190301          "ext_fch406_0855",
+190302          "ext_fch406_0856",
+190303          "ext_fch406_0857",
+190304          "ext_fch406_0858",
+190305          "ext_fch406_0859",
+190306          "ext_fch406_0860",
+190307          "ext_fch406_0861",
+190308          "ext_fch406_0862",
+190309          "ext_fch406_0863",
+190310          "ext_fch406_0864",
+190311          "ext_fch406_0865",
+190312          "ext_fch406_0866",
+190313          "ext_fch406_0867",
+190314          "ext_fch406_0868",
+190315          "ext_fch406_0869",
+190316          "ext_fch406_0870",
+190317          "ext_fch406_0871",
+190318          "ext_fch406_0872",
+190319          "ext_fch406_0873",
+190320          "ext_fch406_0874",
+190321          "ext_fch406_0875",
+190322          "ext_fch406_0876",
+190323          "ext_fch406_0877",
+190324          "ext_fch406_0878",
+190325          "ext_fch406_0879",
+190326          "ext_fch406_0880",
+190327          "ext_fch406_0881",
+190328          "ext_fch406_0882",
+190329          "ext_fch406_0883",
+190330          "ext_fch406_0884",
+190331          "ext_fch406_0885",
+190332          "ext_fch406_0886",
+190333          "ext_fch406_0887",
+190334          "ext_fch406_0888",
+190335          "ext_fch406_0889",
+190336          "ext_fch406_0890",
+190337          "ext_fch406_0891",
+190338          "ext_fch406_0892",
+190339          "ext_fch406_0893",
+190340          "ext_fch406_0894",
+190341          "ext_fch406_0895",
+190342          "ext_fch406_0896",
+190343          "ext_fch406_0897",
+190344          "ext_fch406_0898",
+190345          "ext_fch406_0899",
+190346          "ext_fch406_0900",
+190347          "ext_fch406_0901",
+190348          "ext_fch406_0902",
+190349          "ext_fch406_0903",
+190350          "ext_fch406_0904",
+190351          "ext_fch406_0905",
+190352          "ext_fch406_0906",
+190353          "ext_fch406_0907",
+190354          "ext_fch406_0908",
+190355          "ext_fch406_0909",
+190356          "ext_fch406_0910",
+190357          "ext_fch406_0911",
+190358          "ext_fch406_0912",
+190359          "ext_fch406_0913",
+190360          "ext_fch406_0914",
+190361          "ext_fch406_0915",
+190362          "ext_fch406_0916",
+190363          "ext_fch406_0917",
+190364          "ext_fch406_0918",
+190365          "ext_fch406_0919",
+190366          "ext_fch406_0920",
+190367          "ext_fch406_0921",
+190368          "ext_fch406_0922",
+190369          "ext_fch406_0923",
+190370          "ext_fch406_0924",
+190371          "ext_fch406_0925",
+190372          "ext_fch406_0926",
+190373          "ext_fch406_0927",
+190374          "ext_fch406_0928",
+190375          "ext_fch406_0929",
+190376          "ext_fch406_0930",
+190377          "ext_fch406_0931",
+190378          "ext_fch406_0932",
+190379          "ext_fch406_0933",
+190380          "ext_fch406_0934",
+190381          "ext_fch406_0935",
+190382          "ext_fch406_0936",
+190383          "ext_fch406_0937",
+190384          "ext_fch406_0938",
+190385          "ext_fch406_0939",
+190386          "ext_fch406_0940",
+190387          "ext_fch406_0941",
+190388          "ext_fch406_0942",
+190389          "ext_fch406_0943",
+190390          "ext_fch406_0944",
+190391          "ext_fch406_0945",
+190392          "ext_fch406_0946",
+190393          "ext_fch406_0947",
+190394          "ext_fch406_0948",
+190395          "ext_fch406_0949",
+190396          "ext_fch406_0950",
+190397          "ext_fch406_0951",
+190398          "ext_fch406_0952",
+190399          "ext_fch406_0953",
+190400          "ext_fch406_0954",
+190401          "ext_fch406_0955",
+190402          "ext_fch406_0956",
+190403          "ext_fch406_0957",
+190404          "ext_fch406_0958",
+190405          "ext_fch406_0959",
+190406          "ext_fch406_0960",
+190407          "ext_fch406_0961",
+190408          "ext_fch406_0962",
+190409          "ext_fch406_0963",
+190410          "ext_fch406_0964",
+190411          "ext_fch406_0965",
+190412          "ext_fch406_0966",
+190413          "ext_fch406_0967",
+190414          "ext_fch406_0968",
+190415          "ext_fch406_0969",
+190416          "ext_fch406_0970",
+190417          "ext_fch406_0971",
+190418          "ext_fch406_0972",
+190419          "ext_fch406_0973",
+190420          "ext_fch406_0974",
+190421          "ext_fch406_0975",
+190422          "ext_fch406_0976",
+190423          "ext_fch406_0977",
+190424          "ext_fch406_0978",
+190425          "ext_fch406_0979",
+190426          "ext_fch406_0980",
+190427          "ext_fch406_0981",
+190428          "ext_fch406_0982",
+190429          "ext_fch406_0983",
+190430          "ext_fch406_0984",
+190431          "ext_fch406_0985",
+190432          "ext_fch406_0986",
+190433          "ext_fch406_0987",
+190434          "ext_fch406_0988",
+190435          "ext_fch406_0989",
+190436          "ext_fch406_0990",
+190437          "ext_fch406_0991",
+190438          "ext_fch406_0992",
+190439          "ext_fch406_0993",
+190440          "ext_fch406_0994",
+190441          "ext_fch406_0995",
+190442          "ext_fch406_0996",
+190443          "ext_fch406_0997",
+190444          "ext_fch406_0998",
+190445          "ext_fch406_0999",
+190446          "ext_fch406_1000",
+190447          "ext_fch406_1001",
+190448          "ext_fch406_1002",
+190449          "ext_fch406_1003",
+190450          "ext_fch406_1004",
+190451          "ext_fch406_1005",
+190452          "ext_fch406_1006",
+190453          "ext_fch406_1007",
+190454          "ext_fch406_1008",
+190455          "ext_fch406_1009",
+190456          "ext_fch406_1010",
+190457          "ext_fch406_1011",
+190458          "ext_fch406_1012",
+190459          "ext_fch406_1013",
+190460          "ext_fch406_1014",
+190461          "ext_fch406_1015",
+190462          "ext_fch406_1016",
+190463          "ext_fch406_1017",
+190464          "ext_fch406_1018",
+190465          "ext_fch406_1019",
+190466          "ext_fch406_1020",
+190467          "ext_fch406_1021",
+190468          "ext_fch406_1022",
+190469          "ext_fch406_1023",
+190470          "ext_fch406_1024",
+190471          "ext_fch406_1025",
+190472          "ext_fch406_1026",
+190473          "ext_fch406_1027",
+190474          "ext_fch406_1028",
+190475          "ext_fch406_1029",
+190476          "ext_fch406_1030",
+190477          "ext_fch406_1031",
+190478          "ext_fch406_1032",
+190479          "ext_fch406_1033",
+190480          "ext_fch406_1034",
+190481          "ext_fch406_1035",
+190482          "ext_fch406_1036",
+190483          "ext_fch406_1037",
+190484          "ext_fch406_1038",
+190485          "ext_fch406_1039",
+190486          "ext_fch406_1040",
+190487          "ext_fch406_1041",
+190488          "ext_fch406_1042",
+190489          "ext_fch406_1043",
+190490          "ext_fch406_1044",
+190491          "ext_fch406_1045",
+190492          "ext_fch406_1046",
+190493          "ext_fch406_1047",
+190494          "ext_fch406_1048",
+190495          "ext_fch406_1049",
+190496          "ext_fch406_1050",
+190497          "ext_fch406_1051",
+190498          "ext_fch406_1052",
+190499          "ext_fch406_1053",
+190500          "ext_fch406_1054",
+190501          "ext_fch406_1055",
+190502          "ext_fch406_1056",
+190503          "ext_fch406_1057",
+190504          "ext_fch406_1058",
+190505          "ext_fch406_1059",
+190506          "ext_fch406_1060",
+190507          "ext_fch406_1061",
+190508          "ext_fch406_1062",
+190509          "ext_fch406_1063",
+190510          "ext_fch406_1064",
+190511          "ext_fch406_1065",
+190512          "ext_fch406_1066",
+190513          "ext_fch406_1067",
+190514          "ext_fch406_1068",
+190515          "ext_fch406_1069",
+190516          "ext_fch406_1070",
+190517          "ext_fch406_1071",
+190518          "ext_fch406_1072",
+190519          "ext_fch406_1073",
+190520          "ext_fch406_1074",
+190521          "ext_fch406_1075",
+190522          "ext_fch406_1076",
+190523          "ext_fch406_1077",
+190524          "ext_fch406_1078",
+190525          "ext_fch406_1079",
+190526          "ext_fch406_1080",
+190527          "ext_fch406_1081",
+190528          "ext_fch406_1082",
+190529          "ext_fch406_1083",
+190530          "ext_fch406_1084",
+190531          "ext_fch406_1085",
+190532          "ext_fch406_1086",
+190533          "ext_fch406_1087",
+190534          "ext_fch406_1088",
+190535          "ext_fch406_1089",
+190536          "ext_fch406_1090",
+190537          "ext_fch406_1091",
+190538          "ext_fch406_1092",
+190539          "ext_fch406_1093",
+190540          "ext_fch406_1094",
+190541          "ext_fch406_1095",
+190542          "ext_fch406_1096",
+190543          "ext_fch406_1097",
+190544          "ext_fch406_1098",
+190545          "ext_fch406_1099",
+190546          "ext_fch406_1100",
+190547          "ext_fch406_1101",
+190548          "ext_fch406_1102",
+190549          "ext_fch406_1103",
+190550          "ext_fch406_1104",
+190551          "ext_fch406_1105",
+190552          "ext_fch406_1106",
+190553          "ext_fch406_1107",
+190554          "ext_fch406_1108",
+190555          "ext_fch406_1109",
+190556          "ext_fch406_1110",
+190557          "ext_fch406_1111",
+190558          "ext_fch406_1112",
+190559          "ext_fch406_1113",
+190560          "ext_fch406_1114",
+190561          "ext_fch406_1115",
+190562          "ext_fch406_1116",
+190563          "ext_fch406_1117",
+190564          "ext_fch406_1118",
+190565          "ext_fch406_1119",
+190566          "ext_fch406_1120",
+190567          "ext_fch406_1121",
+190568          "ext_fch406_1122",
+190569          "ext_fch406_1123",
+190570          "ext_fch406_1124",
+190571          "ext_fch406_1125",
+190572          "ext_fch406_1126",
+190573          "ext_fch406_1127",
+190574          "ext_fch406_1128",
+190575          "ext_fch406_1129",
+190576          "ext_fch406_1130",
+190577          "ext_fch406_1131",
+190578          "ext_fch406_1132",
+190579          "ext_fch406_1133",
+190580          "ext_fch406_1134",
+190581          "ext_fch406_1135",
+190582          "ext_fch406_1136",
+190583          "ext_fch406_1137",
+190584          "ext_fch406_1138",
+190585          "ext_fch406_1139",
+190586          "ext_fch406_1140",
+190587          "ext_fch406_1141",
+190588          "ext_fch406_1142",
+190589          "ext_fch406_1143",
+190590          "ext_fch406_1144",
+190591          "ext_fch406_1145",
+190592          "ext_fch406_1146",
+190593          "ext_fch406_1147",
+190594          "ext_fch406_1148",
+190595          "ext_fch406_1149",
+190596          "ext_fch406_1150",
+190597          "ext_fch406_1151",
+190598          "ext_fch406_1152",
+190599          "ext_fch406_1153",
+190600          "ext_fch406_1154",
+190601          "ext_fch406_1155",
+190602          "ext_fch406_1156",
+190603          "ext_fch406_1157",
+190604          "ext_fch406_1158",
+190605          "ext_fch406_1159",
+190606          "ext_fch406_1160",
+190607          "ext_fch406_1161",
+190608          "ext_fch406_1162",
+190609          "ext_fch406_1163",
+190610          "ext_fch406_1164",
+190611          "ext_fch406_1165",
+190612          "ext_fch406_1166",
+190613          "ext_fch406_1167",
+190614          "ext_fch406_1168",
+190615          "ext_fch406_1169",
+190616          "ext_fch406_1170",
+190617          "ext_fch406_1171",
+190618          "ext_fch406_1172",
+190619          "ext_fch406_1173",
+190620          "ext_fch406_1174",
+190621          "ext_fch406_1175",
+190622          "ext_fch406_1176",
+190623          "ext_fch406_1177",
+190624          "ext_fch406_1178",
+190625          "ext_fch406_1179",
+190626          "ext_fch406_1180",
+190627          "ext_fch406_1181",
+190628          "ext_fch406_1182",
+190629          "ext_fch406_1183",
+190630          "ext_fch406_1184",
+190631          "ext_fch406_1185",
+190632          "ext_fch406_1186",
+190633          "ext_fch406_1187",
+190634          "ext_fch406_1188",
+190635          "ext_fch406_1189",
+190636          "ext_fch406_1190",
+190637          "ext_fch406_1191",
+190638          "ext_fch406_1192",
+190639          "ext_fch406_1193",
+190640          "ext_fch406_1194",
+190641          "ext_fch406_1195",
+190642          "ext_fch406_1196",
+190643          "ext_fch406_1197",
+190644          "ext_fch406_1198",
+190645          "ext_fch406_1199",
+190646          "ext_fch406_1200",
+190647          "ext_fch406_1201",
+190648          "ext_fch406_1202",
+190649          "ext_fch406_1203",
+190650          "ext_fch406_1204",
+190651          "ext_fch406_1205",
+190652          "ext_fch406_1206",
+190653          "ext_fch406_1207",
+190654          "ext_fch406_1208",
+190655          "ext_fch406_1209",
+190656          "ext_fch406_1210",
+190657          "ext_fch406_1211",
+190658          "ext_fch406_1212",
+190659          "ext_fch406_1213",
+190660          "ext_fch406_1214",
+190661          "ext_fch406_1215",
+190662          "ext_fch406_1216",
+190663          "ext_fch406_1217",
+190664          "ext_fch406_1218",
+190665          "ext_fch406_1219",
+190666          "ext_fch406_1220",
+190667          "ext_fch406_1221",
+190668          "ext_fch406_1222",
+190669          "ext_fch406_1223",
+190670          "ext_fch406_1224",
+190671          "ext_fch406_1225",
+190672          "ext_fch406_1226",
+190673          "ext_fch406_1227",
+190674          "ext_fch406_1228",
+190675          "ext_fch406_1229",
+190676          "ext_fch406_1230",
+190677          "ext_fch406_1231",
+190678          "ext_fch406_1232",
+190679          "ext_fch406_1233",
+190680          "ext_fch406_1234",
+190681          "ext_fch406_1235",
+190682          "ext_fch406_1236",
+190683          "ext_fch406_1237",
+190684          "ext_fch406_1238",
+190685          "ext_fch406_1239",
+190686          "ext_fch406_1240",
+190687          "ext_fch406_1241",
+190688          "ext_fch406_1242",
+190689          "ext_fch406_1243",
+190690          "ext_fch406_1244",
+190691          "ext_fch406_1245",
+190692          "ext_fch406_1246",
+190693          "ext_fch406_1247",
+190694          "ext_fch406_1248",
+190695          "ext_fch406_1249",
+190696          "ext_fch406_1250",
+190697          "ext_fch406_1251",
+190698          "ext_fch406_1252",
+190699          "ext_fch406_1253",
+190700          "ext_fch406_1254",
+190701          "ext_fch406_1255",
+190702          "ext_fch406_1256",
+190703          "ext_fch406_1257",
+190704          "ext_fch406_1258",
+190705          "ext_fch406_1259",
+190706          "ext_fch406_1260",
+190707          "ext_fch406_1261",
+190708          "ext_fch406_1262",
+190709          "ext_fch406_1263",
+190710          "ext_fch406_1264",
+190711          "ext_fch406_1265",
+190712          "ext_fch406_1266",
+190713          "ext_fch406_1267",
+190714          "ext_fch406_1268",
+190715          "ext_fch406_1269",
+190716          "ext_fch406_1270",
+190717          "ext_fch406_1271",
+190718          "ext_fch406_1272",
+190719          "ext_fch406_1273",
+190720          "ext_fch406_1274",
+190721          "ext_fch406_1275",
+190722          "ext_fch406_1276",
+190723          "ext_fch406_1277",
+190724          "ext_fch406_1278",
+190725          "ext_fch406_1279",
+190726          "ext_fch406_1280",
+190727          "ext_fch406_1281",
+190728          "ext_fch406_1282",
+190729          "ext_fch406_1283",
+190730          "ext_fch406_1284",
+190731          "ext_fch406_1285",
+190732          "ext_fch406_1286",
+190733          "ext_fch406_1287",
+190734          "ext_fch406_1288",
+190735          "ext_fch406_1289",
+190736          "ext_fch406_1290",
+190737          "ext_fch406_1291",
+190738          "ext_fch406_1292",
+190739          "ext_fch406_1293",
+190740          "ext_fch406_1294",
+190741          "ext_fch406_1295",
+190742          "ext_fch406_1296",
+190743          "ext_fch406_1297",
+190744          "ext_fch406_1298",
+190745          "ext_fch406_1299",
+190746          "ext_fch406_1300",
+190747          "ext_fch406_1301",
+190748          "ext_fch406_1302",
+190749          "ext_fch406_1303",
+190750          "ext_fch406_1304",
+190751          "ext_fch406_1305",
+190752          "ext_fch406_1306",
+190753          "ext_fch406_1307",
+190754          "ext_fch406_1308",
+190755          "ext_fch406_1309",
+190756          "ext_fch406_1310",
+190757          "ext_fch406_1311",
+190758          "ext_fch406_1312",
+190759          "ext_fch406_1313",
+190760          "ext_fch406_1314",
+190761          "ext_fch406_1315",
+190762          "ext_fch406_1316",
+190763          "ext_fch406_1317",
+190764          "ext_fch406_1318",
+190765          "ext_fch406_1319",
+190766          "ext_fch406_1320",
+190767          "ext_fch406_1321",
+190768          "ext_fch406_1322",
+190769          "ext_fch406_1323",
+190770          "ext_fch406_1324",
+190771          "ext_fch406_1325",
+190772          "ext_fch406_1326",
+190773          "ext_fch406_1327",
+190774          "ext_fch406_1328",
+190775          "ext_fch406_1329",
+190776          "ext_fch406_1330",
+190777          "ext_fch406_1331",
+190778          "ext_fch406_1332",
+190779          "ext_fch406_1333",
+190780          "ext_fch406_1334",
+190781          "ext_fch406_1335",
+190782          "ext_fch406_1336",
+190783          "ext_fch406_1337",
+190784          "ext_fch406_1338",
+190785          "ext_fch406_1339",
+190786          "ext_fch406_1340",
+190787          "ext_fch406_1341",
+190788          "ext_fch406_1342",
+190789          "ext_fch406_1343",
+190790          "ext_fch406_1344",
+190791          "ext_fch406_1345",
+190792          "ext_fch406_1346",
+190793          "ext_fch406_1347",
+190794          "ext_fch406_1348",
+190795          "ext_fch406_1349",
+190796          "ext_fch406_1350",
+190797          "ext_fch406_1351",
+190798          "ext_fch406_1352",
+190799          "ext_fch406_1353",
+190800          "ext_fch406_1354",
+190801          "ext_fch406_1355",
+190802          "ext_fch406_1356",
+190803          "ext_fch406_1357",
+190804          "ext_fch406_1358",
+190805          "ext_fch406_1359",
+190806          "ext_fch406_1360",
+190807          "ext_fch406_1361",
+190808          "ext_fch406_1362",
+190809          "ext_fch406_1363",
+190810          "ext_fch406_1364",
+190811          "ext_fch406_1365",
+190812          "ext_fch406_1366",
+190813          "ext_fch406_1367",
+190814          "ext_fch406_1368",
+190815          "ext_fch406_1369",
+190816          "ext_fch406_1370",
+190817          "ext_fch406_1371",
+190818          "ext_fch406_1372",
+190819          "ext_fch406_1373",
+190820          "ext_fch406_1374",
+190821          "ext_fch406_1375",
+190822          "ext_fch406_1376",
+190823          "ext_fch406_1377",
+190824          "ext_fch406_1378",
+190825          "ext_fch406_1379",
+190826          "ext_fch406_1380",
+190827          "ext_fch406_1381",
+190828          "ext_fch406_1382",
+190829          "ext_fch406_1383",
+190830          "ext_fch406_1384",
+190831          "ext_fch406_1385",
+190832          "ext_fch406_1386",
+190833          "ext_fch406_1387",
+190834          "ext_fch406_1388",
+190835          "ext_fch406_1389",
+190836          "ext_fch406_1390",
+190837          "ext_fch406_1391",
+190838          "ext_fch406_1392",
+190839          "ext_fch406_1393",
+190840          "ext_fch406_1394",
+190841          "ext_fch406_1395",
+190842          "ext_fch406_1396",
+190843          "ext_fch406_1397",
+190844          "ext_fch406_1398",
+190845          "ext_fch406_1399",
+190846          "ext_fch406_1400",
+190847          "ext_fch406_1401",
+190848          "ext_fch406_1402",
+190849          "ext_fch406_1403",
+190850          "ext_fch406_1404",
+190851          "ext_fch406_1405",
+190852          "ext_fch406_1406",
+190853          "ext_fch406_1407",
+190854          "ext_fch406_1408",
+190855          "ext_fch406_1409",
+190856          "ext_fch406_1410",
+190857          "ext_fch406_1411",
+190858          "ext_fch406_1412",
+190859          "ext_fch406_1413",
+190860          "ext_fch406_1414",
+190861          "ext_fch406_1415",
+190862          "ext_fch406_1416",
+190863          "ext_fch406_1417",
+190864          "ext_fch406_1418",
+190865          "ext_fch406_1419",
+190866          "ext_fch406_1420",
+190867          "ext_fch406_1421",
+190868          "ext_fch406_1422",
+190869          "ext_fch406_1423",
+190870          "ext_fch406_1424",
+190871          "ext_fch406_1425",
+190872          "ext_fch406_1426",
+190873          "ext_fch406_1427",
+190874          "ext_fch406_1428",
+190875          "ext_fch406_1429",
+190876          "ext_fch406_1430",
+190877          "ext_fch406_1431",
+190878          "ext_fch406_1432",
+190879          "ext_fch406_1433",
+190880          "ext_fch406_1434",
+190881          "ext_fch406_1435",
+190882          "ext_fch406_1436",
+190883          "ext_fch406_1437",
+190884          "ext_fch406_1438",
+190885          "ext_fch406_1439",
+190886          "ext_fch406_1440",
+190887          "ext_fch406_1441",
+190888          "ext_fch406_1442",
+190889          "ext_fch406_1443",
+190890          "ext_fch406_1444",
+190891          "ext_fch406_1445",
+190892          "ext_fch406_1446",
+190893          "ext_fch406_1447",
+190894          "ext_fch406_1448",
+190895          "ext_fch406_1449",
+190896          "ext_fch406_1450",
+190897          "ext_fch406_1451",
+190898          "ext_fch406_1452",
+190899          "ext_fch406_1453",
+190900          "ext_fch406_1454",
+190901          "ext_fch406_1455",
+190902          "ext_fch406_1456",
+190903          "ext_fch406_1457",
+190904          "ext_fch406_1458",
+190905          "ext_fch406_1459",
+190906          "ext_fch406_1460",
+190907          "ext_fch406_1461",
+190908          "ext_fch406_1462",
+190909          "ext_fch406_1463",
+190910          "ext_fch406_1464",
+190911          "ext_fch406_1465",
+190912          "ext_fch406_1466",
+190913          "ext_fch406_1467",
+190914          "ext_fch406_1468",
+190915          "ext_fch406_1469",
+190916          "ext_fch406_1470",
+190917          "ext_fch406_1471",
+190918          "ext_fch406_1472",
+190919          "ext_fch406_1473",
+190920          "ext_fch406_1474",
+190921          "ext_fch406_1475",
+190922          "ext_fch406_1476",
+190923          "ext_fch406_1477",
+190924          "ext_fch406_1478",
+190925          "ext_fch406_1479",
+190926          "ext_fch406_1480",
+190927          "ext_fch406_1481",
+190928          "ext_fch406_1482",
+190929          "ext_fch406_1483",
+190930          "ext_fch406_1484",
+190931          "ext_fch406_1485",
+190932          "ext_fch406_1486",
+190933          "ext_fch406_1487",
+190934          "ext_fch406_1488",
+190935          "ext_fch406_1489",
+190936          "ext_fch406_1490",
+190937          "ext_fch406_1491",
+190938          "ext_fch406_1492",
+190939          "ext_fch406_1493",
+190940          "ext_fch406_1494",
+190941          "ext_fch406_1495",
+190942          "ext_fch406_1496",
+190943          "ext_fch406_1497",
+190944          "ext_fch406_1498",
+190945          "ext_fch406_1499",
+190946          "ext_fch406_1500",
+190947          "ext_fch406_1501",
+190948          "ext_fch406_1502",
+190949          "ext_fch406_1503",
+190950          "ext_fch406_1504",
+190951          "ext_fch406_1505",
+190952          "ext_fch406_1506",
+190953          "ext_fch406_1507",
+190954          "ext_fch406_1508",
+190955          "ext_fch406_1509",
+190956          "ext_fch406_1510",
+190957          "ext_fch406_1511",
+190958          "ext_fch406_1512",
+190959          "ext_fch406_1513",
+190960          "ext_fch406_1514",
+190961          "ext_fch406_1515",
+190962          "ext_fch406_1516",
+190963          "ext_fch406_1517",
+190964          "ext_fch406_1518",
+190965          "ext_fch406_1519",
+190966          "ext_fch406_1520",
+190967          "ext_fch406_1521",
+190968          "ext_fch406_1522",
+190969          "ext_fch406_1523",
+190970          "ext_fch406_1524",
+190971          "ext_fch406_1525",
+190972          "ext_fch406_1526",
+190973          "ext_fch406_1527",
+190974          "ext_fch406_1528",
+190975          "ext_fch406_1529",
+190976          "ext_fch406_1530",
+190977          "ext_fch406_1531",
+190978          "ext_fch406_1532",
+190979          "ext_fch406_1533",
+190980          "ext_fch406_1534",
+190981          "ext_fch406_1535",
+190982          "ext_fch406_1536",
+190983          "ext_fch406_1537",
+190984          "ext_fch406_1538",
+190985          "ext_fch406_1539",
+190986          "ext_fch406_1540",
+190987          "ext_fch406_1541",
+190988          "ext_fch406_1542",
+190989          "ext_fch406_1543",
+190990          "ext_fch406_1544",
+190991          "ext_fch406_1545",
+190992          "ext_fch406_1546",
+190993          "ext_fch406_1547",
+190994          "ext_fch406_1548",
+190995          "ext_fch406_1549",
+190996          "ext_fch406_1550",
+190997          "ext_fch406_1551",
+190998          "ext_fch406_1552",
+190999          "ext_fch406_1553",
+191000          "ext_fch406_1554",
+191001          "ext_fch406_1555",
+191002          "ext_fch406_1556",
+191003          "ext_fch406_1557",
+191004          "ext_fch406_1558",
+191005          "ext_fch406_1559",
+191006          "ext_fch406_1560",
+191007          "ext_fch406_1561",
+191008          "ext_fch406_1562",
+191009          "ext_fch406_1563",
+191010          "ext_fch406_1564",
+191011          "ext_fch406_1565",
+191012          "ext_fch406_1566",
+191013          "ext_fch406_1567",
+191014          "ext_fch406_1568",
+191015          "ext_fch406_1569",
+191016          "ext_fch406_1570",
+191017          "ext_fch406_1571",
+191018          "ext_fch406_1572",
+191019          "ext_fch406_1573",
+191020          "ext_fch406_1574",
+191021          "ext_fch406_1575",
+191022          "ext_fch406_1576",
+191023          "ext_fch406_1577",
+191024          "ext_fch406_1578",
+191025          "ext_fch406_1579",
+191026          "ext_fch406_1580",
+191027          "ext_fch406_1581",
+191028          "ext_fch406_1582",
+191029          "ext_fch406_1583",
+191030          "ext_fch406_1584",
+191031          "ext_fch406_1585",
+191032          "ext_fch406_1586",
+191033          "ext_fch406_1587",
+191034          "ext_fch406_1588",
+191035          "ext_fch406_1589",
+191036          "ext_fch406_1590",
+191037          "ext_fch406_1591",
+191038          "ext_fch406_1592",
+191039          "ext_fch406_1593",
+191040          "ext_fch406_1594",
+191041          "ext_fch406_1595",
+191042          "ext_fch406_1596",
+191043          "ext_fch406_1597",
+191044          "ext_fch406_1598",
+191045          "ext_fch406_1599",
+191046          "ext_fch406_1600",
+191047          "ext_fch406_1601",
+191048          "ext_fch406_1602",
+191049          "ext_fch406_1603",
+191050          "ext_fch406_1604",
+191051          "ext_fch406_1605",
+191052          "ext_fch406_1606",
+191053          "ext_fch406_1607",
+191054          "ext_fch406_1608",
+191055          "ext_fch406_1609",
+191056          "ext_fch406_1610",
+191057          "ext_fch406_1611",
+191058          "ext_fch406_1612",
+191059          "ext_fch406_1613",
+191060          "ext_fch406_1614",
+191061          "ext_fch406_1615",
+191062          "ext_fch406_1616",
+191063          "ext_fch406_1617",
+191064          "ext_fch406_1618",
+191065          "ext_fch406_1619",
+191066          "ext_fch406_1620",
+191067          "ext_fch406_1621",
+191068          "ext_fch406_1622",
+191069          "ext_fch406_1623",
+191070          "ext_fch406_1624",
+191071          "ext_fch406_1625",
+191072          "ext_fch406_1626",
+191073          "ext_fch406_1627",
+191074          "ext_fch406_1628",
+191075          "ext_fch406_1629",
+191076          "ext_fch406_1630",
+191077          "ext_fch406_1631",
+191078          "ext_fch406_1632",
+191079          "ext_fch406_1633",
+191080          "ext_fch406_1634",
+191081          "ext_fch406_1635",
+191082          "ext_fch406_1636",
+191083          "ext_fch406_1637",
+191084          "ext_fch406_1638",
+191085          "ext_fch406_1639",
+191086          "ext_fch406_1640",
+191087          "ext_fch406_1641",
+191088          "ext_fch406_1642",
+191089          "ext_fch406_1643",
+191090          "ext_fch406_1644",
+191091          "ext_fch406_1645",
+191092          "ext_fch406_1646",
+191093          "ext_fch406_1647",
+191094          "ext_fch406_1648",
+191095          "ext_fch406_1649",
+191096          "ext_fch406_1650",
+191097          "ext_fch406_1651",
+191098          "ext_fch406_1652",
+191099          "ext_fch406_1653",
+191100          "ext_fch406_1654",
+191101          "ext_fch406_1655",
+191102          "ext_fch406_1656",
+191103          "ext_fch406_1657",
+191104          "ext_fch406_1658",
+191105          "ext_fch406_1659",
+191106          "ext_fch406_1660",
+191107          "ext_fch406_1661",
+191108          "ext_fch406_1662",
+191109          "ext_fch406_1663",
+191110          "ext_fch406_1664",
+191111          "ext_fch406_1665",
+191112          "ext_fch406_1666",
+191113          "ext_fch406_1667",
+191114          "ext_fch406_1668",
+191115          "ext_fch406_1669",
+191116          "ext_fch406_1670",
+191117          "ext_fch406_1671",
+191118          "ext_fch406_1672",
+191119          "ext_fch406_1673",
+191120          "ext_fch406_1674",
+191121          "ext_fch406_1675",
+191122          "ext_fch406_1676",
+191123          "ext_fch406_1677",
+191124          "ext_fch406_1678",
+191125          "ext_fch406_1679",
+191126          "ext_fch406_1680",
+191127          "ext_fch406_1681",
+191128          "ext_fch406_1682",
+191129          "ext_fch406_1683",
+191130          "ext_fch406_1684",
+191131          "ext_fch406_1685",
+191132          "ext_fch406_1686",
+191133          "ext_fch406_1687",
+191134          "ext_fch406_1688",
+191135          "ext_fch406_1689",
+191136          "ext_fch406_1690",
+191137          "ext_fch406_1691",
+191138          "ext_fch406_1692",
+191139          "ext_fch406_1693",
+191140          "ext_fch406_1694",
+191141          "ext_fch406_1695",
+191142          "ext_fch406_1696",
+191143          "ext_fch406_1697",
+191144          "ext_fch406_1698",
+191145          "ext_fch406_1699",
+191146          "ext_fch406_1700",
+191147          "ext_fch406_1701",
+191148          "ext_fch406_1702",
+191149          "ext_fch406_1703",
+191150          "ext_fch406_1704",
+191151          "ext_fch406_1705",
+191152          "ext_fch406_1706",
+191153          "ext_fch406_1707",
+191154          "ext_fch406_1708",
+191155          "ext_fch406_1709",
+191156          "ext_fch406_1710",
+191157          "ext_fch406_1711",
+191158          "ext_fch406_1712",
+191159          "ext_fch406_1713",
+191160          "ext_fch406_1714",
+191161          "ext_fch406_1715",
+191162          "ext_fch406_1716",
+191163          "ext_fch406_1717",
+191164          "ext_fch406_1718",
+191165          "ext_fch406_1719",
+191166          "ext_fch406_1720",
+191167          "ext_fch406_1721",
+191168          "ext_fch406_1722",
+191169          "ext_fch406_1723",
+191170          "ext_fch406_1724",
+191171          "ext_fch406_1725",
+191172          "ext_fch406_1726",
+191173          "ext_fch406_1727",
+191174          "ext_fch406_1728",
+191175          "ext_fch406_1729",
+191176          "ext_fch406_1730",
+191177          "ext_fch406_1731",
+191178          "ext_fch406_1732",
+191179          "ext_fch406_1733",
+191180          "ext_fch406_1734",
+191181          "ext_fch406_1735",
+191182          "ext_fch406_1736",
+191183          "ext_fch406_1737",
+191184          "ext_fch406_1738",
+191185          "ext_fch406_1739",
+191186          "ext_fch406_1740",
+191187          "ext_fch406_1741",
+191188          "ext_fch406_1742",
+191189          "ext_fch406_1743",
+191190          "ext_fch406_1744",
+191191          "ext_fch406_1745",
+191192          "ext_fch406_1746",
+191193          "ext_fch406_1747",
+191194          "ext_fch406_1748",
+191195          "ext_fch406_1749",
+191196          "ext_fch406_1750",
+191197          "ext_fch406_1751",
+191198          "ext_fch406_1752",
+191199          "ext_fch406_1753",
+191200          "ext_fch406_1754",
+191201          "ext_fch406_1755",
+191202          "ext_fch406_1756",
+191203          "ext_fch406_1757",
+191204          "ext_fch406_1758",
+191205          "ext_fch406_1759",
+191206          "ext_fch406_1760",
+191207          "ext_fch406_1761",
+191208          "ext_fch406_1762",
+191209          "ext_fch406_1763",
+191210          "ext_fch406_1764",
+191211          "ext_fch406_1765",
+191212          "ext_fch406_1766",
+191213          "ext_fch406_1767",
+191214          "ext_fch406_1768",
+191215          "ext_fch406_1769",
+191216          "ext_fch406_1770",
+191217          "ext_fch406_1771",
+191218          "ext_fch406_1772",
+191219          "ext_fch406_1773",
+191220          "ext_fch406_1774",
+191221          "ext_fch406_1775",
+191222          "ext_fch406_1776",
+191223          "ext_fch406_1777",
+191224          "ext_fch406_1778",
+191225          "ext_fch406_1779",
+191226          "ext_fch406_1780",
+191227          "ext_fch406_1781",
+191228          "ext_fch406_1782",
+191229          "ext_fch406_1783",
+191230          "ext_fch406_1784",
+191231          "ext_fch406_1785",
+191232          "ext_fch406_1786",
+191233          "ext_fch406_1787",
+191234          "ext_fch406_1788",
+191235          "ext_fch406_1789",
+191236          "ext_fch406_1790",
+191237          "ext_fch406_1791",
+191238          "ext_fch406_1792",
+191239          "ext_fch406_1793",
+191240          "ext_fch406_1794",
+191241          # v407: o psion, o canto e o par (98, so' declaracao nomeada dos 9 modulos do bundle)
+191242          "ext_psi407_0001",
+191243          "ext_psi407_0002",
+191244          "ext_psi407_0003",
+191245          "ext_psi407_0004",
+191246          "ext_psi407_0005",
+191247          "ext_psi407_0006",
+191248          "ext_psi407_0007",
+191249          "ext_psi407_0008",
+191250          "ext_psi407_0009",
+191251          "ext_psi407_0010",
+191252          "ext_psi407_0011",
+191253          "ext_psi407_0012",
+191254          "ext_psi407_0013",
+191255          "ext_psi407_0014",
+191256          "ext_psi407_0015",
+191257          "ext_psi407_0016",
+191258          "ext_psi407_0017",
+191259          "ext_psi407_0018",
+191260          "ext_psi407_0019",
+191261          "ext_psi407_0020",
+191262          "ext_psi407_0021",
+191263          "ext_psi407_0022",
+191264          "ext_psi407_0023",
+191265          "ext_psi407_0024",
+191266          "ext_psi407_0025",
 ````

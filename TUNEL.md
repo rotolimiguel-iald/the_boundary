@@ -6,7 +6,7 @@ porque as pastas canonicas tem acento, travessao e parenteses. O tunel entrega t
 uma vez: **[`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json)** traz cada arquivo com a URL raw direta, o tamanho, o
 hash e o papel. **Uma requisicao, zero navegacao, zero adivinhacao.**
 
-**Deposito citavel do Um: Absoluto:** Zenodo [10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628) guarda a **v420** (um.py 7ff19b347d9aac2b, depositada em 2026-12-24), byte-identica AQUELE selo.
+**Deposito citavel do Um: Absoluto:** Zenodo [10.5281/zenodo.25807596](https://doi.org/10.5281/zenodo.25807596) guarda a **v421** (um.py 04474f40a56010b6, depositada em 2026-12-30), byte-identica AQUELE selo.
 
 ## Os atalhos (ASCII, sem acento)
 
@@ -45,4 +45,4 @@ hash e o papel. **Uma requisicao, zero navegacao, zero adivinhacao.**
 Porta acima: [`PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md) · [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt) · site: <https://teoriadagravitacaoluminodinamica.com>
 
 *Gerado por `tools/gerar_portas.py` a partir de `git ls-files`. URL nunca digitada,
-hash lido do arquivo. 6689 arquivos mapeados.*
+hash lido do arquivo. 7013 arquivos mapeados.*

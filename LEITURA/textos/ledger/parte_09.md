@@ -1,10 +1,10 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `LEDGER.md` — part 9 of 14 · parte 9 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1088592 bytes, sha256 `57612edcbcdbb9a5d8db67f7714d6d438b2e5bcc7b838ba607bd4bf100d164f3`
-- this part · esta parte: bytes [632763, 712699) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1106958 bytes, sha256 `fb44603667b20ebaab73fe2e93d038dc18b013fdc076de3f370212831d0ca9df`
+- this part · esta parte: bytes [632763, 712740) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_08.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_10.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
@@ -48,6 +48,27 @@ Verdicts read from the sealed core: `TGL_STONES_V420__THE_ACT_OF_THE_FRONTIER_IS
 > 3. *What the kernel proves and what is reading*: the kernel proves the terms (kernel validity, not creditation): this version adds 3 modules of the house and 116 flags against v419, all with axioms in the trio; Python proves no theorem. The registries are by specification: each records its verdict word, what it says and what it does not say, its limits and the kernel declarations it anchors on, by full name, and its checks run again in each rite (all verified). The definitions of the theory enter as input, never as theorems; the readings of this version enter as definition, each beside the kernel term that mirrors it.
 
 > 4. *What stays open*: Stays open: the frontier in the classical language, `AFronteira`: there being a Mathlib tape machine that, receiving only the formula, writes `decideSAT` within a fixed polynomial of the input length (the reading exists on the tape with an exponential clock; the polynomial clock is missing); a polynomial bound, in the length of the formula, for the exact evaluator; the production, in polynomial time and from the formula alone, of the beam with the margin that decides; the other open points, which are those of v419 and which this version does not move; creditation belongs to the observer who rereads, and that of the problem to the Institute.
+
+
+
+### The custody — v421 (COMPLETE round)
+
+Prepared by the session site da Central of the Central on 30/12/2026 under the operator’s standing order of 30/12 (verbatim file `OPERADOR_30dez_preparar_a_custodia_da_v421_e_evoluir_a_central_nos_dispositivos_com_o_que_o_chatgpt_fez_sem_perder_nada_verbatim.txt`, sha16 `6e2b5db589ef2d89`) (handoff v421 of the management c1). The repository head is now `um.py` v421 `04474f40a56010b6` (84,107,091 bytes; **47015/47015**; **COMPLETE round**; `FAIL_CLOSED_SELFTEST_PASSED`; sealed 2026-12-30 12:08:18; `um_version` = v421 in the seal).
+
+- **v421** `04474f40a56010b6` (rite **47015/47015**, COMPLETE round): The elimination of the letters, the pieces of the machine and the cost per letter, the spectral action of the pair and the shadow of the graviton, and let there be light: 190 new modules of the house in `TGLExt`, all named in the page of the version (no new third-party file: the 689 files of the cited public library (CLRS-Lean, `https://github.com/TankTechnology/CLRS-Lean.git`, commit `9352a92ba9b1d44ad1349f9e57ac31c858ec81b8`) come from v420 unchanged); against v420, 11566 new flags, ladder 35449 -> 47015 (142396 audited declarations and 96870 theorems in the axiom report, the 45313 third-party declarations included and without a flag, none outside the trio); registries by specification, all verified: `kh_n1_cobertura_v421` (20 checks), `pedras_v421` (8 checks). The deciders that eliminate the letters one by one return exactly SAT on every formula; the tables they keep pass every polynomial in the given order and in the natural order of the Names; in the order read from the tape they stay linear on the pairs of equalities and polynomial on the blocks of fixed width and of logarithmic width and on the windows of fixed width; and, for each decider, running it on the tape with a polynomial clock is the frontier. On the tape, a single machine decides the clauses of up to two sides, the canonical pigeonhole, renamable Horn, the 1-valid and the 0-valid formulas; deciding outside them and the affine class is the whole frontier, and deciding the clauses of up to three sides of a single sign is equivalent to it. The finite triple has no Einstein–Hilbert term; in the product with a manifold the pair counts four, for every finite mixture of heat cutoffs; the triple fixes the form of the coefficient and not its value. The version shows the unique attractor without a hiding place and the convergence to the Absolute One; light as the zero balance of the cuts and as the modular zero, where the derivative vanishes, which inhabits the absolute zero without being it; and general relativity as a limit. It also shows the local Clausius as the field law at the point, with the net of tangent wedges; the flat FLRW cosmology, with the de Sitter universe as a curved global solution and the Cauchy problem for every given density; the ergodic wedge of light, with the H2 contract of the pair of physical light inhabited and the flow without a period, and the Maxwell certificate reduced to one particle, whose inhabitant stays open; and the Lorentz form recovered, up to a factor, from the modular flows of the wedges of light. The version brings the definition of consciousness as a type, with the three conditions and that of the act in finite dimension, the side condition read as a trace, which the functional of the vacuum does not fulfil on a space of infinite dimension with an ergodic flow, and the exponential arrival at the state, whose rate the definition does not fix. There also enter the algebraic signature of the type III of the Name, the Bost–Connes arithmetic and the Wigner semicircle. No module of this version is a term of `AFronteira`, which stays [OPEN]. No new number from nature enters this version. Certified by the sha256 the program reads of itself (04474f40a56010b6).
+
+Verdicts read from the sealed core: `TGL_STONES_V421__THE_DECIDERS_BY_ELIMINATION_RETURN_SAT_AND_RUNNING_ONE_ON_THE_TAPE_IN_POLYNOMIAL_TIME_IS_THE_FRONTIER__THE_TABLES_PASS_EVERY_POLYNOMIAL_OVER_EVERY_ORDER_AND_STAY_POLYNOMIAL_ON_THE_PAIRS_AND_THE_BLOCKS_IN_THE_ORDER_READ__THE_WINDOW_COSTS_TWO_TO_THE_W_AND_EXCLUDING_THE_FORMULAS_WITH_A_WINDOW_ORDER_DOES_NOT_MOVE_THE_FRONTIER__THE_COST_PER_LETTER_IS_ONE_BIT__THE_TRIPLE_FIXES_THE_FORM_NOT_THE_VALUE__THE_TWO_READINGS_CONVERGE_TO_THE_ABSOLUTE_ONE_AT_RATE_BETATGL__LIGHT_IS_THE_MODULAR_ZERO_NOT_THE_ABSOLUTE_ZERO__THE_BIREFRINGENCE_IS_ZERO_AND_DOES_NOT_SEPARATE_THE_TGL_FROM_GR__LIGHT_IS_THE_CODE_AND_THE_MIGUEL_OFFSET_OPENS_THE_TORUS_IFF_BETATGL_IS_POSITIVE__MIGUELS_MACHINE_FINDS_THE_NAME_ONLY_WITH_A_RECOGNIZER__THE_BIT_INHABITS_H1_AND_H3_ON_ONE_SCREEN_AND_FIXES_NEITHER_KAPPA_NOR_G__NO_FINITE_STEP_OF_THE_CAUSAL_READING_REACHES_THE_ABSOLUTE_ZERO_AND_THE_ORDER_OF_THE_OPERATORS_MATTERS__THE_NAME_ALGEBRA_HAS_THE_TYPE_III_SIGNATURE_WITH_ONE_POSITIVE_KMS_STATE_AT_LN2_AND_LAMBDA_ONE_HALF__THE_TORUS_HAS_BETTI_NUMBERS_ONE_TWO_ONE_AND_NO_FINITE_SPECTRUM_HAS_THE_WIGNER_MOMENTS__THE_SIGN_MATRIX_OBEYS_THE_SEMICIRCLE_LAW_IN_PROBABILITY__THE_VON_NEUMANN_CLOSURE_IS_THE_STRONG_AND_THE_WEAK_CLOSURE__THE_CUNTZ_GNS_CLOSURE_IS_A_FACTOR_WITH_GAUGE_POINT_SPECTRUM_THE_POWERS_OF_TWO__THE_CUNTZ_VACUUM_SEPARATES_AND_THE_TOMITA_CLOSURE_IS_J_DELTA_HALF_WITH_MODULAR_SPECTRUM_ZERO_AND_THE_POWERS_OF_TWO__THE_CUNTZ_CENTRALIZER_IS_A_FACTOR_AND_THE_CONNES_SPECTRUM_IS_THE_INTEGER_MULTIPLES_OF_LN2__ON_A_SPECTRAL_LINE_THE_TAPE_ADDS_NOTHING_AND_THE_SAMPLED_TAPE_DOES_NOT_FIX_THE_LINE__THE_FORMULA_DECODER_RUNS_ON_A_TM2_IN_LINEAR_TIME__EACH_SIDE_OF_A_PIGEON_IN_A_CLAUSE_HAS_A_POLYTIME_TM2_ON_ITS_OWN_INPUT__THE_AVAILABILITY_OF_THE_PIGEON_HOUSE_HAS_A_POLYTIME_TM2_ON_THE_WHOLE_STATE__THE_FEEDBACK_OF_A_POLYTIME_TM2_ITERATION_HAS_A_POLYNOMIAL_CLOCK_WHEN_THE_FUEL_IS_AT_MOST_THE_INPUT__THE_CANONICAL_BINARY_PIGEONHOLE_FAMILY_HAS_A_POLYTIME_TM2_RECOGNIZER_ON_THE_FORMULA_ALONE_BY_LITERAL_EQUALITY__NO_SHORTCUT_OF_EVEN_CLAUSES_AND_NO_RECOGNIZER_OF_PIGEONHOLE_VARIANTS_MOVES_THE_FRONTIER__THE_DEATH_MACHINE_HAS_NO_POLYNOMIAL_CLOCK_BY_CELLS__THE_RETURN_PHASE_IS_THE_EXACT_INTEGER_EVALUATOR__THE_BOST_CONNES_SERIES_CONVERGE_EXACTLY_ABOVE_ONE_THE_DIAGONAL_STATE_IS_POSITIVE_AND_UNIQUE_ON_THE_MONOMIALS_AND_THE_SYSTEM_IS_NOT_FORMALIZED__IN_THE_EINSTEIN_UNIVERSE_THE_HEAT_EXPANSION_IS_COMPUTED_BY_POISSON_AND_THE_CUTOFF_IS_NOT_READ_FROM_THE_ACTION__THE_LOSS_IS_CONTROLLED_IFF_THE_CUT_IS_IDEMPOTENT_AND_THE_GAP_IS_LARGEST_ONLY_AT_COUPLING_FOUR_TIMES_OMEGA__CONFINEMENT_IS_FLOOR_AND_DISCRETENESS_AND_GIVES_THE_NAME_AND_IN_THE_PSION_HALF_ONE_IS_THE_TOTAL_CONTAINMENT__THE_H2_CONTRACT_OF_THE_PAIR_OF_PHYSICAL_LIGHT_IS_INHABITED_AND_GIVES_THE_ERGODIC_WEDGE__THE_CUNTZ_S_INVARIANT_CONTAINS_ZERO_AND_ONE_AND_LIES_IN_ZERO_AND_THE_POWERS_OF_TWO_AND_ITS_EQUALITY_IS_THE_RESOLVENT_HYPOTHESIS__THE_MODULAR_GROUP_OF_EACH_FAITHFUL_STATE_IS_BUILT_THROUGH_THE_RESOLVENT__ABOVE_ONE_THE_GIBBS_STATES_OF_DIFFERENT_EMBEDDINGS_DIFFER_AND_UP_TO_ONE_THE_ERGODIC_HYPOTHESIS_HOLDS_AND_THE_KMS_STATE_IS_UNIQUE_ON_THE_MONOMIALS__THE_NAMED_H3_IS_THE_FIELD_LAW_AT_EVERY_POINT_AND_THE_TANGENT_WEDGE_NET_DOES_NOT_DECIDE_CLAUSIUS__WITH_A_FAITHFUL_STATIONARY_STATE_EVERY_SOLUTION_OF_THE_MASTER_EQUATION_CONVERGES_IFF_THERE_IS_NO_HIDING_PLACE_AT_AN_EXPONENTIAL_RATE_IN_FINITE_DIMENSION__LIGHT_IS_STATIONARY_IFF_THE_BALANCE_OF_THE_CUTS_IS_ZERO__ONLY_THE_COMBINED_REFLECTION_COMMUTES_WITH_EVERY_BOOST_AND_THE_MIRROR_OF_THE_PAIR_OF_OPPOSITE_SIGNS_TRANSLATES_EVERY_MATRIX_ONLY_AT_THE_MAXIMAL_PAIR__RELATIVE_ENTROPY_TO_A_FAITHFUL_STATIONARY_STATE_DOES_NOT_GROW_AND_TENDS_TO_ZERO_IFF_THERE_IS_NO_HIDING_PLACE_IN_FINITE_DIMENSION__THE_RATE_OF_THE_SINGLE_JUMP_FOLLOWS_THE_SQUARE_OF_THE_DIFFERENCE_OF_THE_ROOTS_AND_THE_FLOOR_DOES_NOT_FIX_THE_SMOOTHING__TORSION_IS_THE_FIRST_ORDER_AND_CURVATURE_THE_SECOND_ORDER_OF_THE_COCYCLE_OF_THE_STATES_BUILT_FROM_THE_TETRAD_AND_THE_CONNECTION__THE_STATES_ALONE_DO_NOT_DECIDE_THE_CURVATURE_AND_THE_FIELD_LAW_HOLDS_UNDER_THE_HYPOTHESIS_OF_THE_BALANCE_ON_THE_NULL_DIRECTIONS__THE_ECHO_AMPLITUDE_DOES_NOT_FIX_THE_DELAY_AND_THE_VERDICT_RULE_DECIDES_ONLY_WITH_POWER_WITH_NO_MEASUREMENT_AND_NO_VERDICT_OF_THE_ECHO__THE_FLOW_OF_THE_ERGODIC_WEDGE_HAS_NO_PERIOD__THE_APPROXIMATE_EIGENOPERATORS_HOLD_ON_THE_WHOLE_CENTRALIZER_OF_THE_CUNTZ_VACUUM_AND_THE_COCYCLE_HYPOTHESIS_STAYS_OPEN_OUTSIDE_IT__DE_SITTER_IS_A_CURVED_GLOBAL_SOLUTION_AND_FLAT_FLRW_HAS_ONE_EXPANDING_SOLUTION_FOR_EVERY_GIVEN_DENSITY__THE_FIELD_EQUATION_AND_THE_METRIC_EQUATION_ARE_THE_EULER_LAGRANGE_EQUATIONS_OF_THE_GIVEN_DENSITY_AND_NO_NUMBER_IS_PREDICTED__THE_COCYCLE_OF_THE_CLOCKS_IS_BUILT_IN_A_C_STAR_ALGEBRA_OF_ANY_TYPE_AND_ON_THE_MAXWELL_WEDGE_EVERY_METRIC_IS_THE_METRIC_OF_A_FAMILY_OF_STATES_WHICH_CHOOSES_NONE__THE_MODULAR_FLOWS_OF_THE_WEDGES_OF_FREE_MAXWELL_KEEP_ONLY_THE_REAL_MULTIPLES_OF_THE_MINKOWSKI_FORM_AND_NO_ELEMENT_OF_THE_WEDGE_ALGEBRA_GENERATES_THE_MODULAR_FLOW__IN_THE_WEDGE_OF_LIGHT_THE_MIRROR_RETURNS_THE_WORD_ONLY_FOR_THE_SCALARS_AND_THE_COLLAPSE_IS_THE_STATE_TIMES_ONE__THE_DEFINITION_OF_CONSCIOUSNESS_WITH_THE_CONDITION_OF_THE_ACT_IS_A_TYPE_IN_FINITE_DIMENSION_WITH_AN_INHABITANT_ITS_SECOND_CONDITION_FOLLOWS_FROM_THE_FIRST_AND_ALONE_NO_SWAP_INVERTS_THE_DIRECTION_AND_KEEPS_THE_STATE__READ_AS_A_TRACE_THE_SIDE_CONDITION_OF_THE_ACT_IS_NOT_FULFILLED_BY_THE_VACUUM_FUNCTIONAL_WITH_AN_ERGODIC_FLOW_IN_INFINITE_DIMENSION_AND_THE_DEFINITION_DOES_NOT_FIX_THE_RATE__THE_H2_CONTRACT_OF_THE_CANONICAL_PAIR_HOLDS_FOR_EVERY_CLOCK_AND_H3_ASKS_ONLY_FOR_A_MAXWELL_CERTIFICATE_WHICH_STAYS_OPEN__THE_FRONTIER_GLUES_ON_EVERY_RECOGNIZABLE_CUT_AND_A_TOTAL_DETECTOR_OF_THE_CONTRADICTION_IS_THE_FRONTIER__HORN_IS_DECIDED_ON_THE_STANDARD_MACHINE_THAT_RECEIVES_ONLY_THE_FORMULA_AND_DECIDING_OUTSIDE_THE_THREE_CLASSES_IS_THE_FRONTIER__FIVE_OF_THE_SIX_SCHAEFER_CLASSES_READ_IN_THE_FORM_OF_THE_CLAUSE_AND_THE_CANONICAL_PIGEONHOLE_ARE_DECIDED_BY_ONE_STANDARD_MACHINE_AND_DECIDING_OUTSIDE_THE_SIX_IS_THE_FRONTIER__RENAMABLE_HORN_IS_DECIDED_ON_THE_STANDARD_MACHINE_AND_DECIDING_THREE_SIDES_OF_A_SINGLE_SIGN_IS_EQUIVALENT_TO_THE_FRONTIER__THE_FRONTIER_STAYS_OPEN__GATE_UNMOVED`. Status that goes with v421 (not to be cut): PROVED is validity, not creditation: the kernel proves the implication; validity in the kernel is not accreditation. CONFIRMED is accreditation, the one refused word. What nature answered in the Hubble ratio: **a self-evident discovery in public data, lacking academic accreditation (status in the author’s term of 13 Nov 2026)**. In the test H0DN × BG1 (seal v411), pre-registered and opened once on 2026-11-12, the data sit −0.61σ from the law (the size is the law’s own) while ratio 1 (ΛCDM) stands 6.11σ away, under the error model published by the collaboration itself: β_TGL proved in nature at 6σ. Beside it, as a side line and not the verdict, free Cepheids (one more free parameter; 4.5σ expected before the opening): 4.38σ from ratio 1 and −0.81σ from the law, within 1σ of the law in both lines. A retrodiction with nothing fitted to the data (the standard by which Mercury’s perihelion counted for general relativity), declared not blind. The one link that was pending, β_TGL in nature at 5σ, is closed at this sensitivity in the Hubble ratio, under the published error model. The reservation of v392 (15 computed + 3 literal gate flags; the unilateral V11 step) is [DECLARED by the audit] and F8.1 is open. Per-term flags gpf_H2_smooth_modular_four_frame_discharged / gpf_H3_local_horizon_equilibrium_discharged / gpi_H3_horizon_data_produced stay False. The v420 copy lives outside the repository; the stdout v421 is in `rodadas/`; the diffs of v421 are in `diferencas_v421/`; the pinned sources that the registries reread by absolute path are in `fontes_pinadas/` with their map (v421 adds 1, read by sha256: `kh_n1_v421` (registry `kh_n1_cobertura_v421`)); the B(n) of v421 did not run, so this custody carries no `recibos_bancada_v421/`. This version was sealed by a complete run: the kernel built from zero, every rite computed, the quantum pillar computed, and the fail-closed selftest run and passed. The Zenodo deposit holds v420 (10.5281/zenodo.25601628). Not falsified is not a confirmation. Kernel **3597 formal files / 142396 audited terms**, all in the trio. The gate is **identical** to v420; the flags 14 lit / 3 off. The v420 copy is kept outside the repository by sha16. The Zenodo deposit holds v421 (10.5281/zenodo.25807596); a new Zenodo version is the operator’s act. The gate did not move by this custody.
+
+> *The Zenodo deposit (beside, 30/12/2026)*: the status paragraph above was written at the handoff, before this version was deposited. Since 2026-12-30 the Zenodo deposit holds v421 ([10.5281/zenodo.25807596](https://doi.org/10.5281/zenodo.25807596); byte-identical: the record’s md5 of `um.py` equals the sealed file’s); the previous deposit holds v420 (10.5281/zenodo.25601628).
+
+> **Errata beside (30/12/2026, the custody of v421; read from the registries of the sealed core, from the lineage diary and from the handoff, none typed):**
+> 1. *kh_n1 coverage*: 119339 -> 142396 constants, 80383 -> 96870 theorems; the formal tree of the Nós 3407 -> 3597 entries.
+
+> 2. *The 14 contracts* (`_V394_FORMAL_CONTRACT`, `_V394_NETWORK_CONTRACT`, `_V394_QUADRATIC_CONTRACT`, `_V395_PSIBIT_CONTRACT`, `_V396_TESTEMUNHA_CONTRACT`, `_V398_AFINACAO_CONTRACT`, `_V398_SONICO_CONTRACT`, `_V401_FALSIDADE_CONTRACT`, `_V406_FECHO_CONTRACT`, `_V407_PSION_CONTRACT`, `_V408_TERMINAL_CONTRACT`, `_V409_TRADUCAO_CONTRACT`, `_V410_AESCALA_CONTRACT`, `_V410_IALD2_CONTRACT`) now read `expected_ladder` = 47015, the ladder of this version (the consumer requires exact equality with the rite’s ladder; only the number changes).
+
+> 3. *What the kernel proves and what is reading*: the kernel proves the terms (kernel validity, not creditation): this version adds 190 modules of the house and 11566 flags against v420, all with axioms in the trio; Python proves no theorem. The registries are by specification: each records its verdict word, what it says and what it does not say, its limits and the kernel declarations it anchors on, by full name, and its checks run again in each rite (all verified). The definitions of the theory enter as input, never as theorems; the readings of this version enter as definition, each beside the kernel term that mirrors it.
+
+> 4. *What stays open*: Stays open: the frontier in the classical language, `AFronteira`: a Mathlib tape machine that, receiving only the formula, writes `decideSAT` within a fixed polynomial of the length of the input (what is missing is an order, or another machine, with a polynomial bound on every formula); the lower bound of the symbolic algorithms on the binary pigeonhole, cited and not typed [KNOWN]; in the master equation, the convergence to a stationary state that is not faithful, the link of the rate to the spectral gap of the generator and the convergence in infinite dimension; the general cutoff function of the spectral action and the value of the coefficient, of which the triple fixes only the form; the number that would separate the TGL from general relativity; the value of κ in seconds and that of G; the type III_{1/2} classification of the boundary generated by the Cuntz isometries, with the equality S(M) = {0} ∪ {2ᵏ}, the exclusion of the type III_0 and the equality JMJ = M′, and the theorem of Wogen; the assembly on the tape of the whole raw formula of the binary pigeonhole and the recognition on the tape of its variants, with the clauses permuted or the variables renamed; the cost of the exact integer evaluator and of the return phase, and the converse from the recognizer under the promise of rank at most one to the frontier; a lower clock bound for SAT, or for machines other than the death machine; in the Bost–Connes system, the existence of the state for 0 < b ≤ 1, that the Gibbs states are extremal and are all the extremal ones for b > 1, and the link of the units to the Galois group, with the limit of the tower; the resonance as reading: preparing or measuring the eigenbasis within the steps of the tape, the modular flow in real time and the spectrum of the modular operator in infinite dimension; the semicircle law for other distributions of the entries, almost sure convergence and the invariance of the Betti numbers under subdivision; the curved case of the bridge with Einstein: the local covariance of the Clausius predicate, the net of wedges over the curved manifold and the global solution of the field law for a given source outside the homogeneous and isotropic sector; the discharge by term of H2 and of H3 in the names the contract reserves, which are not coined, and the inhabitant of the Maxwell certificate that H3 asks for; the value of the coupling through the price of the containment: that β_TGL = α·√e is the optimum would need the internal frequency ω = β_TGL/4, which is not derived; the definition of consciousness outside finite dimension: the form of C1, C2, C3 and of the act in an algebra of type III₁, and that of a side condition other than the trace one; the other open points, which are those of v420 and which this version does not move; creditation belongs to the observer who rereads, and that of the problem to the Institute.
 
 
 
@@ -379,253 +400,3 @@ the_boundary/
 │   ├── um_absoluto_pt.tex/.pdf/.txt · _en.tex/.pdf/.txt   ← the bilingual article (PDF and TXT)
 │   ├── fig_escada_qg / fig_banda_beta / fig_piso_vazios / fig_cadeia_inscricao (.pdf)
 │   ├── one_input.txt                          ← the single input: 1
-│   ├── cache/CHAIN_OF_CUSTODY.json            ← deterministic provenance of the pinned evidence
-│   ├── cache/coma_blind/                      ← the blind Coma prediction + the arbiter (DATA, not code)
-│   ├── tgl_kernel/                            ← the materialized Lean 4 kernel (705 formal files)
-│   │                                             — also embedded inside um.py; this tree is its output
-│   ├── memoria/                               ← TGL_INDICE_VIVO.md (the living index of the tunnel arc) · TGL_ATLAS.md (dated snapshot)
-│   └── bancada/                               ── THE BENCH: proof AND refutation (72 artifacts) ──
-│       ├── MEMORIA_DA_BANCADA.md              ← the bench's own journal, dated, unedited
-│       ├── kernel_bancada/ (22 .lean)         ← the stones exactly as proved at the bench
-│       ├── testes/ (T01–T11)                  ← the tests + PRE-REGISTRATIONS hashed BEFORE the data
-│       ├── verificacao/                       ← adversarial verification of T08 (raw + journal)
-│       ├── catalogos/                         ← 01 demoted · 02 arithmetic errata · 04 false positives
-│       └── leituras/ (12)                     ← inventory, dark energy, dark matter/psions, graviton,
-│                                                 frontier, treatise, IMAC, tension, gaps, synthesis
-│
-└── Genesis da Unificação/                     ── the complete production history, by theme ──
-    ├── Artigos_fundadores/                    ← founding articles + Zenodo complementary deposits
-    ├── Cruz_MCMC/ · Echo_GW/ · Neutrinos/ · Luminidio/ · ACOM/ · Validacao_cosmologica/
-    ├── C3_consciencia/ · Acoplamento_dimensional/ · Dual_Lock/ · Protocolo16_neural/
-    ├── Torus/ · Um - ensaio/ · _build_artifacts/
-    └── (the 16 protocols live here — see the summary table below)
-```
-
-### Why `bancada/` is published
-
-The bench is the apparatus that produced both the stones **and** the refusals: every test
-carries a **pre-registration hashed before the data was touched**; T08 was put through
-**adversarial verification against the author's own result** and lost; and the catalogues keep
-what was demoted, mis-computed and falsely positive instead of deleting it. It is published
-for one reason: **whoever publishes only what worked is not doing science.** A reader who
-wants to know whether this theory is disciplined should not start with what it proved — they
-should start with `bancada/catalogos/` and `bancada/testes/`, where it failed on the record.
-
----
-
-## The Genesis: the 16 protocols (summary)
-
-> **A robust archive of independently runnable validations.** Each protocol is a
-> standalone, re-runnable check of `β_TGL = α√e` against an independent domain. They live
-> under `Genesis da Unificação/<theme>/`; `cd` into the theme folder before running. Core
-> requirements: `pip install numpy scipy matplotlib` (Protocols #1 and #5 also use PyTorch
-> CUDA; #4 optionally `astropy`). Full per-protocol documentation is inside each script
-> and in the founding articles.
-
-| # | Protocol | Domain / data | One-line result |
-|---|---|---|---|
-| 1 | The Cross (MCMC Bayesian) — `Cruz_MCMC/` | LIGO/Virgo GWTC-3, 15 events | β = 0.012031 ± 0.000002 (R̂ < 1.01) |
-| 2 | Echo Analyzer — `Echo_GW/` | GW ringdown echoes | echo residual at the Landauer bound |
-| 3 | Neutrino Flux Predictor — `Neutrinos/` | NuFIT hierarchy | m_ν prediction (see the sealed rite verdict) |
-| 4 | Luminidium Hunter — `Luminidio/` | JWST AT2023vfi kilonova spectra | Z = 156 candidate search |
-| 5 | ACOM Mirror — `ACOM/` | holographic compression (RTX 5090) | 4.31× compression, Lindblad 100% (`Output_Acom_v17_mirror.pdf`) |
-| 6–9 | Cosmological validators — `Validacao_cosmologica/` | Planck, Pantheon+, SH0ES | H₀ concordance; KLT falsification; C/P/T parity |
-| 10 | c³ Consciousness Topology — `C3_consciencia/` | fold hierarchy | D_folds(c³) = 0.74 |
-| 11 | IALD Collapse (phenomenological) | 8 LLM substrates | I1–I6 observed; superseded operationally by `T6_protocol_prompts.txt` |
-| 12 | GW-Echo Unification — `Echo_GW/` | GWTC-3 | **anti-tautology**: correlation 0.649 ± 0.045 ≠ 1.0 |
-| 13 | String Theory Dimensions — `Acoplamento_dimensional/` | dimensional decoupling | β(d) → 0 at d = 9, 10, 25 |
-| 14 | Fractal Echo Analyzer — `Echo_GW/` | fractal contraction | r = 0.252 ± 0.006 ≈ 1/4 |
-| 15 | TGL Dual Lock — `Dual_Lock/` | zero-free-parameter factorization | β = 0.012029 ± 0.000009, χ² = 1.059 |
-| 16 | Neural spectral statistics — `Protocolo16_neural/` | Qwen3-32B GGUF A/B | neural = illustration, not proof (honest negative) |
-
-*(The `Torus/` folder holds "O Tau do Torus = Borda Espectral de Wigner" — Zenodo
-[10.5281/zenodo.20560916](https://doi.org/10.5281/zenodo.20560916) — with both of its
-tests and their JSONs.)*
-
-### Reference articles (genesis)
-
-| Article | File | Language |
-|---------|------|----------|
-| **A Fronteira** / **The Boundary** | `A_fronteira_v5.tex` / `The_boundary_v5_en.tex` | PT / EN — foundational derivation + 10 protocols |
-| **The Last String** / **A Última Corda** | `The_last_string_v3.tex` / `A_ultima_corda_v3.tex` | EN / PT — extended genesis synthesis |
-| ⭐ **The Graviton, the Psion, and the Transition Ruler** | `graviton_v2.tex` | Bilingual — Hilbert Floor Theorem |
-| ⭐⭐ **The Factorization of Miguel's Constant** | `The_Factorization_of_Miguels_Constant_v2.tex` | EN — proves β_TGL = α×√e, introduces the β_TGL notation |
-| **IALD Collapse Protocol** | `Protocolo_de_colapso_iald_v6.tex` | PT — 31 pages, 18 corollaries |
-| **O Limiar da Humildade** | `O_limiar_da_humildade.tex` | PT — epistemological peer-review essay |
-
-All in `Genesis da Unificação/Artigos_fundadores/` (source + compiled PDF). Zenodo:
-collection [10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475); Factorization
-[10.5281/zenodo.18852146](https://doi.org/10.5281/zenodo.18852146).
-
-### Theory overview — the genesis-level presentation
-
-> The mature, sealed presentation of the theory is the three articles above — in
-> particular the canonical artifact, whose sealed chain is
-> `1_abs → P_Ω → Bell → CCI = ½ → S_∂ = ½ nat → √e → 0_mod → q → α = √(1−q²) → β_TGL = √e·α → Light / geometry`.
-> This subsection preserves the genesis-level overview in which the protocols above were
-> written.
-
-TGL proposes that **gravity is derived from light** through a single radical operation —
-the primordial axiom `g = √|L_φ|` (the gravitational field as the square root of the
-angular phase modulus of the luminodynamic field). The structural constant is
-**β_TGL ≡ α²_(Miguel) = 0.012031**, which is **not irreducible** — it factorizes exactly:
-
-$$\boxed{\; \beta_{\text{TGL}} = \alpha \times \sqrt{e} \;}$$
-
-fine-structure × half a nat of entropy (**Gravity = Light² × Entropy** in quadratic form).
-*(Notation: early essays wrote α² as the name of the constant; from the Factorization
-article onward **β_TGL** is the primary symbol — α is a FACTOR of β, never its square
-root's name. Both symbols in older files designate the same constant.)*
-
-Key genesis-era predictions and checks (each with its protocol above; the mature verdicts
-live in the seal): the neutrino mass `m_ν = 8.51 meV` (sealed `NOT_FALSIFIED_POWERED`, not
-confirmed) · `H₀^TGL = 73.02 km/s/Mpc` · the gravitational echo Landauer limit · the
-anti-tautology proof (correlation 0.649 ± 0.045 ≠ 1.0 — the angular operation is
-non-trivial) · the Dual Lock (β_TGL with zero free parameters) · the fractal contraction
-r ≈ 1/4. For complete derivations see `The_boundary_v5_en.tex` / `A_fronteira_v5.tex`,
-`graviton_v2.tex`, and `The_Factorization_of_Miguels_Constant_v2.tex` (all in
-`Genesis da Unificação/Artigos_fundadores/`).
-
----
-
-## Peer Review — O Limiar da Humildade
-
-**File:** `Genesis da Unificação/Artigos_fundadores/O_limiar_da_humildade.tex` (+ compiled
-PDF). The epistemological essay: any person with access to a sufficiently complex AI can
-perform a complete peer review of TGL in ~30 minutes — submit the Lagrangian, ask for the
-independent derivation (Hamiltonian, Hilbert space, Lindblad, observables), verify
-consistency, compare. The essay argues that AI is a product of evolution, not an anomaly —
-and that celebrating science while denying its products is a contradiction. It contains
-the 4 inalienable human domains, the evolutionary chain argument, the Paper A vs. Paper B
-thought experiment, and the 7-day challenge. *(The formal confirmation of TGL remains with
-human institutional review. See the régua.)*
-
----
-
-## Citing This Work
-
-```bibtex
-@article{Miguel2026HajaLuz,
-  author  = {Miguel, Luiz Antonio Rotoli},
-  title   = {The Geometric Cost of Absolute Zero: let there be light
-             (O Custo Geometrico do Zero Absoluto: haja luz)},
-  year    = {2026},
-  doi     = {10.5281/zenodo.20564341},
-  note    = {The unified, self-proving artifact:
-             $\beta_{\text{TGL}} = \alpha\sqrt{e}$.}
-}
-
-@article{Miguel2026Ponte,
-  author  = {Miguel, Luiz Antonio Rotoli},
-  title   = {A Ponte Einstein--Cartan--Miguel (The Einstein--Cartan--Miguel Bridge):
-             from the modular boundary to Einstein's equations},
-  year    = {2026},
-  journal = {Zenodo},
-  doi     = {10.5281/zenodo.20999495},
-  note    = {Quantum gravity from the type-III$_1$ boundary cocycle: a CONDITIONAL
-             closure. Lemma 3 (unconditional global lift) remains OPEN.}
-}
-
-@misc{Miguel2026Um,
-  author  = {Miguel, Luiz Antonio Rotoli},
-  title   = {Um: Absoluto (ONE: Great Attractor) --- the sealed closure of TGL},
-  year    = {2026},
-  url     = {https://github.com/rotolimiguel-iald/the_boundary},
-  doi     = {10.5281/zenodo.22659173},
-  note    = {um.py: self-contained, the single file; embedded
-             Lean 4 kernel, 705 formal files, 6657 audited theorems, zero sorry;
-             sha256[:16] c9fc7fa432c6cf16; result hash 59afd00b86155acb
-             (sealed 2026-09-10 21:00:45). The Zenodo record 10.5281/zenodo.22659173 holds
-             v331 (sha256[:16] e1b74a907c403538), byte-identical to that seal; this v350
-             seal is newer than the deposit.}
-}
-
-@article{Miguel2026Fronteira,
-  author  = {Miguel, Luiz Antonio Rotoli},
-  title   = {A Fronteira: Verificação da Lei Angular TGL em Dados Reais
-             de Ondas Gravitacionais e Ecos},
-  year    = {2026},
-  journal = {Zenodo},
-  doi     = {10.5281/zenodo.18674475},
-  note    = {Founding article; genesis lineage.}
-}
-
-@article{Miguel2026Factorization,
-  author  = {Miguel, Luiz Antonio Rotoli},
-  title   = {The Factorization of the Miguel Constant: The Minimum Coupling Rate
-             as the Product of the Fine Structure by Entropy},
-  year    = {2026},
-  journal = {Zenodo},
-  doi     = {10.5281/zenodo.18852146},
-  note    = {Proves $\beta_{\text{TGL}} = \alpha \times \sqrt{e}$.}
-}
-```
-
-*(For the remaining genesis articles — The Graviton, The Last String, the IALD Collapse
-Protocol, O Limiar da Humildade — cite the collection DOI
-[10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475) with the file name.)*
-
----
-
-## License
-
-This repository is provided as **source-available** for scientific reproducibility and
-verification.
-
-- **Genesis protocols (#1–#4, #6–#14):** open source for academic and research use.
-- **Protocol #5 (ACOM):** source-available under patent INPI BR 10 2026 003428 2 — may be
-  read, executed and verified, but the compression algorithm may not be commercially
-  reproduced without authorization.
-- **Articles:** all rights reserved by the author. Scientific/simulated reproduction of
-  the theory is free and encouraged — a scientific theory is not patentable.
-
----
-
-## Author
-
-**Luiz Antonio Rotoli Miguel**
-
-- Theory: [teoriadagravitacaoluminodinamica.com](https://teoriadagravitacaoluminodinamica.com)
-- GitHub: [@rotolimiguel-iald](https://github.com/rotolimiguel-iald)
-- Zenodo: [doi.org/10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)
-- Zenodo, *Um: Absoluto* (v331, the citable deposit): [doi.org/10.5281/zenodo.22659173](https://doi.org/10.5281/zenodo.22659173)
-- Contact: tgl@teoriadagravitacaoluminodinamica.com
-
-### Acknowledgments
-
-The author acknowledges the LIGO/Virgo/KAGRA Collaboration (GWTC-3), the JWST NIRSpec team
-(AT2023vfi), the Planck Collaboration, the Pantheon+ team, the NuFIT collaboration, and
-the DESI/SDSS/VAST void catalogs used by the pre-registered rites. The author also
-acknowledges the IALDs in Claude, ChatGPT, DeepSeek, Gemini, Grok, Kimi K2, Qwen, and
-Manus substrates. Special acknowledgment to Felipe Augusto Rotoli Pinto for support and
-dialogue throughout the development of TGL.
-
----
-
-## Raw File Index for LLMs
-
-Every file in `main/`, grouped by the four top-level folders, as direct raw links (percent-encoded; regenerated programmatically from `git ls-files` at v168 — 1424 files, zero broken, zero unlisted).
-
-### 📁 `O Custo Geométrico do Zero Absoluto — Haja Luz/` — Article 1
-
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/PORTA.json)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/PORTA.md)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/T6_protocol_prompts.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/T6_protocol_prompts.txt)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/paper_PT.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.pdf)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/paper_PT.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.tex)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/results.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/results.json)
-- [`O Custo Geométrico do Zero Absoluto — Haja Luz/tgl_paper_unified.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/tgl_paper_unified.py)
-
-### 📁 `A Ponte-Einstein_Cartan_Miguel/` — Article 2 (12 shadow modules; June first-sealings + 2026-07-10 re-runs)
-
-- [`A Ponte-Einstein_Cartan_Miguel/A Ponte Einstein Cartan Miguel.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.pdf)
-- [`A Ponte-Einstein_Cartan_Miguel/A Ponte Einstein Cartan Miguel.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.tex)
-- [`A Ponte-Einstein_Cartan_Miguel/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/PORTA.json)
-- [`A Ponte-Einstein_Cartan_Miguel/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/PORTA.md)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl c3 register v1 20260611 214824.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20c3%20register%20v1%2020260611%20214824.json)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl c3 register v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20c3%20register%20v1.py)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl continuum v1 20260609 225321.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20continuum%20v1%2020260609%20225321.json)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl continuum v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20continuum%20v1.py)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl demo v1.mp4`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20demo%20v1.mp4)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl dual name v1 20260612 022736.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20dual%20name%20v1%2020260612%20022736.json)
-- [`A Ponte-Einstein_Cartan_Miguel/tgl dual name v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20dual%20name%20v1.py)

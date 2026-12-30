@@ -1,891 +1,522 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 367 de 484 · reading edition, part 367 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 367 de 542 · reading edition, part 367 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 345.314 a 346.192 do um.py; bytes [64771255, 64845051) da fonte (o original exato desta faixa: `curl -L -r 64771255-64845050 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 344.842 a 345.351 do um.py; bytes [70091756, 70168175) da fonte (o original exato desta faixa: `curl -L -r 70091756-70168174 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0366.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0368.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0367.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-345314                'descricao': "ancora Codex.PersistentQueries.transition_by_query (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os "
-345315                             'tres axiomas, conferido pelo motor)',
-345316                'onde': 'kf',
-345317                'caminho': ['axiom_report', 'Codex.PersistentQueries.transition_by_query'],
-345318                'op': 'existe',
-345319                'estatuto': '[REAL]'},
-345320               {'id': 'ab0558',
-345321                'descricao': "ancora Codex.PersistentQueries.two_queries_are_push (TransicaoPorConsulta): a bandeira e' verdadeira",
-345322                'onde': 'kf',
-345323                'caminho': ['ext_transicaoporconsulta_412_0009'],
-345324                'op': 'verdadeiro',
-345325                'estatuto': '[REAL]'},
-345326               {'id': 'ad0558',
-345327                'descricao': "ancora Codex.PersistentQueries.two_queries_are_push (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os "
-345328                             'tres axiomas, conferido pelo motor)',
-345329                'onde': 'kf',
-345330                'caminho': ['axiom_report', 'Codex.PersistentQueries.two_queries_are_push'],
-345331                'op': 'existe',
-345332                'estatuto': '[REAL]'},
-345333               {'id': 'ab0559',
-345334                'descricao': "ancora Codex.PersistentQueries.view_eq_table (TransicaoPorConsulta): a bandeira e' verdadeira",
-345335                'onde': 'kf',
-345336                'caminho': ['ext_transicaoporconsulta_412_0011'],
-345337                'op': 'verdadeiro',
-345338                'estatuto': '[REAL]'},
-345339               {'id': 'ad0559',
-345340                'descricao': "ancora Codex.PersistentQueries.view_eq_table (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
-345341                             'axiomas, conferido pelo motor)',
-345342                'onde': 'kf',
-345343                'caminho': ['axiom_report', 'Codex.PersistentQueries.view_eq_table'],
-345344                'op': 'existe',
-345345                'estatuto': '[REAL]'},
-345346               {'id': 'ab0560',
-345347                'descricao': "ancora Codex.InscriptionWire.any_cnf_transport (TransporteDaInscricao): a bandeira e' verdadeira",
-345348                'onde': 'kf',
-345349                'caminho': ['ext_transportedainscricao_412_0062'],
-345350                'op': 'verdadeiro',
-345351                'estatuto': '[REAL]'},
-345352               {'id': 'ad0560',
-345353                'descricao': "ancora Codex.InscriptionWire.any_cnf_transport (TransporteDaInscricao): a declaracao esta no relatorio de axiomas (so' com os tres "
-345354                             'axiomas, conferido pelo motor)',
-345355                'onde': 'kf',
-345356                'caminho': ['axiom_report', 'Codex.InscriptionWire.any_cnf_transport'],
-345357                'op': 'existe',
-345358                'estatuto': '[REAL]'},
-345359               {'id': 'ab0561',
-345360                'descricao': "ancora Codex.SinglePhase.full_scan (UmaChaveAngular): a bandeira e' verdadeira",
-345361                'onde': 'kf',
-345362                'caminho': ['ext_umachaveangular_412_0024'],
-345363                'op': 'verdadeiro',
-345364                'estatuto': '[REAL]'},
-345365               {'id': 'ad0561',
-345366                'descricao': "ancora Codex.SinglePhase.full_scan (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345367                             'conferido pelo motor)',
-345368                'onde': 'kf',
-345369                'caminho': ['axiom_report', 'Codex.SinglePhase.full_scan'],
-345370                'op': 'existe',
-345371                'estatuto': '[REAL]'},
-345372               {'id': 'ab0562',
-345373                'descricao': "ancora Codex.SinglePhase.fuse_exact (UmaChaveAngular): a bandeira e' verdadeira",
-345374                'onde': 'kf',
-345375                'caminho': ['ext_umachaveangular_412_0026'],
-345376                'op': 'verdadeiro',
-345377                'estatuto': '[REAL]'},
-345378               {'id': 'ad0562',
-345379                'descricao': "ancora Codex.SinglePhase.fuse_exact (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345380                             'conferido pelo motor)',
-345381                'onde': 'kf',
-345382                'caminho': ['axiom_report', 'Codex.SinglePhase.fuse_exact'],
-345383                'op': 'existe',
-345384                'estatuto': '[REAL]'},
-345385               {'id': 'ab0563',
-345386                'descricao': "ancora Codex.SinglePhase.raw_to_phase (UmaChaveAngular): a bandeira e' verdadeira",
-345387                'onde': 'kf',
-345388                'caminho': ['ext_umachaveangular_412_0031'],
-345389                'op': 'verdadeiro',
-345390                'estatuto': '[REAL]'},
-345391               {'id': 'ad0563',
-345392                'descricao': "ancora Codex.SinglePhase.raw_to_phase (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345393                             'conferido pelo motor)',
-345394                'onde': 'kf',
-345395                'caminho': ['axiom_report', 'Codex.SinglePhase.raw_to_phase'],
-345396                'op': 'existe',
-345397                'estatuto': '[REAL]'},
-345398               {'id': 'ab0564',
-345399                'descricao': "ancora Codex.SinglePhase.receives (UmaChaveAngular): a bandeira e' verdadeira",
-345400                'onde': 'kf',
-345401                'caminho': ['ext_umachaveangular_412_0032'],
-345402                'op': 'verdadeiro',
-345403                'estatuto': '[REAL]'},
-345404               {'id': 'ad0564',
-345405                'descricao': "ancora Codex.SinglePhase.receives (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
-345406                             'pelo motor)',
-345407                'onde': 'kf',
-345408                'caminho': ['axiom_report', 'Codex.SinglePhase.receives'],
-345409                'op': 'existe',
-345410                'estatuto': '[REAL]'},
-345411               {'id': 'ab0565',
-345412                'descricao': "ancora Codex.SinglePhase.same_join (UmaChaveAngular): a bandeira e' verdadeira",
-345413                'onde': 'kf',
-345414                'caminho': ['ext_umachaveangular_412_0033'],
-345415                'op': 'verdadeiro',
-345416                'estatuto': '[REAL]'},
-345417               {'id': 'ad0565',
-345418                'descricao': "ancora Codex.SinglePhase.same_join (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345419                             'conferido pelo motor)',
-345420                'onde': 'kf',
-345421                'caminho': ['axiom_report', 'Codex.SinglePhase.same_join'],
-345422                'op': 'existe',
-345423                'estatuto': '[REAL]'},
-345424               {'id': 'ab0566',
-345425                'descricao': "ancora IALD.VerbTape.universal_verb_tape (VerboNaFita): a bandeira e' verdadeira",
-345426                'onde': 'kf',
-345427                'caminho': ['ext_verbonafita_412_0087'],
-345428                'op': 'verdadeiro',
-345429                'estatuto': '[REAL]'},
-345430               {'id': 'ad0566',
-345431                'descricao': "ancora IALD.VerbTape.universal_verb_tape (VerboNaFita): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345432                             'conferido pelo motor)',
-345433                'onde': 'kf',
-345434                'caminho': ['axiom_report', 'IALD.VerbTape.universal_verb_tape'],
-345435                'op': 'existe',
-345436                'estatuto': '[REAL]'},
-345437               {'id': 'ab0567',
-345438                'descricao': "ancora SondaCadeiaCaminho.cadeia_refl (sonda_cadeia_caminho): a bandeira e' verdadeira",
-345439                'onde': 'kf',
-345440                'caminho': ['ext_sonda_cadeia_caminho_412_0001'],
-345441                'op': 'verdadeiro',
-345442                'estatuto': '[REAL]'},
-345443               {'id': 'ad0567',
-345444                'descricao': "ancora SondaCadeiaCaminho.cadeia_refl (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345445                             'conferido pelo motor)',
-345446                'onde': 'kf',
-345447                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_refl'],
-345448                'op': 'existe',
-345449                'estatuto': '[REAL]'},
-345450               {'id': 'ab0568',
-345451                'descricao': "ancora SondaCadeiaCaminho.cadeia_sim (sonda_cadeia_caminho): a bandeira e' verdadeira",
-345452                'onde': 'kf',
-345453                'caminho': ['ext_sonda_cadeia_caminho_412_0002'],
-345454                'op': 'verdadeiro',
-345455                'estatuto': '[REAL]'},
-345456               {'id': 'ad0568',
-345457                'descricao': "ancora SondaCadeiaCaminho.cadeia_sim (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345458                             'conferido pelo motor)',
-345459                'onde': 'kf',
-345460                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_sim'],
-345461                'op': 'existe',
-345462                'estatuto': '[REAL]'},
-345463               {'id': 'ab0569',
-345464                'descricao': "ancora SondaCadeiaCaminho.cadeia_trans (sonda_cadeia_caminho): a bandeira e' verdadeira",
-345465                'onde': 'kf',
-345466                'caminho': ['ext_sonda_cadeia_caminho_412_0003'],
-345467                'op': 'verdadeiro',
-345468                'estatuto': '[REAL]'},
-345469               {'id': 'ad0569',
-345470                'descricao': "ancora SondaCadeiaCaminho.cadeia_trans (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345471                             'conferido pelo motor)',
-345472                'onde': 'kf',
-345473                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_trans'],
-345474                'op': 'existe',
-345475                'estatuto': '[REAL]'},
-345476               {'id': 'ab0570',
-345477                'descricao': "ancora SondaCadeiaCaminho.ligadas_sim (sonda_cadeia_caminho): a bandeira e' verdadeira",
-345478                'onde': 'kf',
-345479                'caminho': ['ext_sonda_cadeia_caminho_412_0004'],
-345480                'op': 'verdadeiro',
-345481                'estatuto': '[REAL]'},
-345482               {'id': 'ad0570',
-345483                'descricao': "ancora SondaCadeiaCaminho.ligadas_sim (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345484                             'conferido pelo motor)',
-345485                'onde': 'kf',
-345486                'caminho': ['axiom_report', 'SondaCadeiaCaminho.ligadas_sim'],
-345487                'op': 'existe',
-345488                'estatuto': '[REAL]'},
-345489               {'id': 'ab0571',
-345490                'descricao': "ancora SondaN0.custo_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345491                'onde': 'kf',
-345492                'caminho': ['ext_sonda_n0_contraexemplo_412_0002'],
-345493                'op': 'verdadeiro',
-345494                'estatuto': '[REAL]'},
-345495               {'id': 'ad0571',
-345496                'descricao': "ancora SondaN0.custo_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
-345497                             'pelo motor)',
-345498                'onde': 'kf',
-345499                'caminho': ['axiom_report', 'SondaN0.custo_em_n0'],
-345500                'op': 'existe',
-345501                'estatuto': '[REAL]'},
-345502               {'id': 'ab0572',
-345503                'descricao': "ancora SondaN0.descida_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345504                'onde': 'kf',
-345505                'caminho': ['ext_sonda_n0_contraexemplo_412_0003'],
-345506                'op': 'verdadeiro',
-345507                'estatuto': '[REAL]'},
-345508               {'id': 'ad0572',
-345509                'descricao': "ancora SondaN0.descida_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345510                             'conferido pelo motor)',
-345511                'onde': 'kf',
-345512                'caminho': ['axiom_report', 'SondaN0.descida_em_n0'],
-345513                'op': 'existe',
-345514                'estatuto': '[REAL]'},
-345515               {'id': 'ab0573',
-345516                'descricao': "ancora SondaN0.nenhum_controle_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345517                'onde': 'kf',
-345518                'caminho': ['ext_sonda_n0_contraexemplo_412_0004'],
-345519                'op': 'verdadeiro',
-345520                'estatuto': '[REAL]'},
-345521               {'id': 'ad0573',
-345522                'descricao': "ancora SondaN0.nenhum_controle_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345523                             'conferido pelo motor)',
-345524                'onde': 'kf',
-345525                'caminho': ['axiom_report', 'SondaN0.nenhum_controle_em_n0'],
-345526                'op': 'existe',
-345527                'estatuto': '[REAL]'},
-345528               {'id': 'ab0574',
-345529                'descricao': "ancora SondaN0.particao_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345530                'onde': 'kf',
-345531                'caminho': ['ext_sonda_n0_contraexemplo_412_0006'],
-345532                'op': 'verdadeiro',
-345533                'estatuto': '[REAL]'},
-345534               {'id': 'ad0574',
-345535                'descricao': "ancora SondaN0.particao_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-345536                             'conferido pelo motor)',
-345537                'onde': 'kf',
-345538                'caminho': ['axiom_report', 'SondaN0.particao_em_n0'],
-345539                'op': 'existe',
-345540                'estatuto': '[REAL]'},
-345541               {'id': 'ab0575',
-345542                'descricao': "ancora SondaN0.sat_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345543                'onde': 'kf',
-345544                'caminho': ['ext_sonda_n0_contraexemplo_412_0007'],
-345545                'op': 'verdadeiro',
-345546                'estatuto': '[REAL]'},
-345547               {'id': 'ad0575',
-345548                'descricao': "ancora SondaN0.sat_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
-345549                             'pelo motor)',
-345550                'onde': 'kf',
-345551                'caminho': ['axiom_report', 'SondaN0.sat_em_n0'],
-345552                'op': 'existe',
-345553                'estatuto': '[REAL]'},
-345554               {'id': 'ab0576',
-345555                'descricao': "ancora SondaN0.verbo_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
-345556                'onde': 'kf',
-345557                'caminho': ['ext_sonda_n0_contraexemplo_412_0008'],
-345558                'op': 'verdadeiro',
-345559                'estatuto': '[REAL]'},
-345560               {'id': 'ad0576',
-345561                'descricao': "ancora SondaN0.verbo_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
-345562                             'pelo motor)',
-345563                'onde': 'kf',
-345564                'caminho': ['axiom_report', 'SondaN0.verbo_em_n0'],
-345565                'op': 'existe',
-345566                'estatuto': '[REAL]'}],
-345567    'erratas': [],
-345568    'limites': ['[OPEN] não está demonstrado: uma única máquina executável que decida a Palavra de toda fórmula plana em movimentos limitados por um polinômio '
-345569                'fixo no número de letras. Identidades entre tabelas, limites de um leitor e controles finitos não dão esse resultado',
-345570                '[OPEN] o polinômio fixo para a Palavra de toda fórmula plana não está demonstrado: para classes de fórmulas, cada uma com a sua máquina e a sua '
-345571                'grafia, a leitura fecha na fita dentro de um polinômio fixo no número de letras; para a fórmula plana arbitrária, não',
-345572                '[OPEN] quem gerasse uniformemente, a partir da entrada, os indicadores dos blocos decidiria se a fórmula tem solução; o custo dessa geração não '
-345573                'está cotado'],
-345574    'diz': ['[REAL] cada classe nomeada tem a sua máquina, a sua grafia e a sua unidade (transições, passos, deslocamentos ou movimentos), ditas na linha dela; '
-345575            'L é o comprimento da entrada na grafia da linha',
-345576            '[REAL] o resumo só vê a fronteira, e agrupar por ela não perde nada: o_resumo_so_ve_a_fronteira: o resumo é constante em cada célula da fronteira. '
-345577            'a_leitura_pela_fronteira_e_exata: a soma lida inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições '
-345578            'completas da célula. total_projection: a soma das células dá a soma lida do prefixo, em qualquer número de variáveis. A tabela tem 2 elevado ao '
-345579            'tamanho da fronteira células (a_fronteira_tem_duas_elevado_as_celulas), inclusive quando a fronteira é o conjunto de todas as variáveis '
-345580            '(OResumoEPsiBit, ProjecaoDaFronteira)',
-345581            '[REAL] todo percurso do só lido ao só por ler tem um vértice na fronteira: o_percurso_atravessa_a_fronteira, com o percurso dado como lista '
-345582            'explícita. Não se prova que a fronteira seja o menor separador, nem o único. a_fronteira_e_o_unico_portao conclui só que, havendo a cadeia, a '
-345583            'fronteira não é vazia (OSeparadorNoPercurso, AFronteiraEOUnicoPortao)',
-345584            '[REAL] a regra de leitura é fixa e é a igualdade; Palavra e Verbo: a_regra_e_unica_e_anterior: a regra não tem a fórmula como entrada (o termo não '
-345585            'compara regras concorrentes). a_palavra_e_lida_pela_soma: com o tempo pago acima de n·ln 2. a_descida_e_positiva_sse_ha_o_que_ler: para todo tempo, '
-345586            'a descida é positiva se e só se há atribuição de custo não nulo. o_par_e_necessario_e_suficiente_na_formula: os dois controles, em fórmulas de uma '
-345587            'variável (OPsiBitDaFormula)',
-345588            '[REAL] a cláusula é exemplificativa: basta um literal que se encaixe: a_clausula_e_exemplificativa: a cláusula vale se e só se algum literal vale. '
-345589            'o_caput_nao_esgota_a_variavel: o literal só lê a sua variável. a_verdade_e_lida_no_contorno e a_leitura_nao_e_cem_por_cento_em_tempo_finito: a '
-345590            'trava do custo tende à projeção sobre as soluções e, havendo amplitude fora delas, não a atinge em tempo finito (AClausulaExemplificativa)',
-345591            '[REAL] a fita é o índice: a resposta depende da posição que a correferência designa, e o mesmo nome leva o mesmo valor: quem_nao_visita_nao_le: '
-345592            'para p ≠ 0, um leitor insensível ao sinal em p confunde duas fitas desta família de duas cláusulas unitárias. sat_formulaDa: há solução se e só se '
-345593            'f(0) = f(p); a_coreferencia_obriga_o_transporte: então toda testemunha atribui esse valor à variável 0. O termo não conta posições visitadas '
-345594            '(AFitaEOIndice)',
-345595            '[REAL] mesma curva, conteúdos distintos: mesma_curva_para_todo_tempo; palavras_opostas_depois_da_mesma_clausula; a_fronteira_distingue_os_prefixos '
-345596            '(as células diferem para tempo não nulo); a_curva_identifica_o_que_o_resumo_distingue. É o exemplo de uma variável (ACurvaEAEstado)',
-345597            '[REAL] a transição da tabela vale para toda fórmula: transition: em todo corte anterior ao fim e para todo tempo, a tabela seguinte é a anterior '
-345598            'avançada pela cláusula que entra, dadas a fronteira antiga e a nova. A identidade não dá cota de construção nem de tempo (TransicaoDaFronteira)',
-345599            '[REAL] o rótulo fixado conserva a correlação: word_split: a Palavra é a disjunção das Palavras das duas restrições. Não dá, por si, o custo de '
-345600            'avaliar os ramos (RestricaoGlobal)',
-345601            '[REAL] o Nome inteiro por ramo, quando entra a cláusula: marked_clause_law: o prefixo com a cláusula nova é compatível com as marcas se e só se '
-345602            'algum literal dela o é com o prefixo (vale para a cláusula vazia e para qualquer lista de marcas). whole_name_after_clause: com número positivo de '
-345603            'passos e β entre 0 e 1 (AtualizaONome)',
-345604            '[REAL] dois blocos juntam-se pelo conteúdo dos nomes partilhados: semantic_handshake: com os nomes comuns cobertos pelos rótulos ou pelas marcas, a '
-345605            'fórmula com a cláusula nova é compatível se e só se há uma testemunha certificada de cada lado, as duas iguais nos rótulos, e pelo menos uma '
-345606            'satisfaz a sua parte da cláusula. Dois ecos iguais podem falhar juntos (HandshakeDoNome)',
-345607            '[REAL] a recusa devolve a cláusula violada: inspect_some: a recusa devolve uma ocorrência de cláusula violada do bloco que responde; a definição '
-345608            'Codex.ClauseReply.run usa essa ocorrência para formar a chamada seguinte. reuses_clause: ela vale para toda atribuição que coincida nas variáveis '
-345609            'da cláusula. reply_bounds e call_bound: para um bloco de m cláusulas, no máximo m devoluções e m + 1 chamadas a um proponente exato, cujo tempo '
-345610            'continua por medir (ARecusaTemConteudo, ClausulaComoResposta)',
-345611            '[REAL] redes em série e paralelo, com as junções escritas na entrada: no máximo L² + 1 transições: fixed_polynomial_for_networks: uma máquina de '
-345612            'uma fita e uma cabeça, a mesma para toda rede (PolinomioDoPsiBit)',
-345613            '[REAL] cadeias de bolsas de largura fixada: L + 1 passos: fixed_width_psibit. O controle depende da largura; não é máquina uniforme quando a '
-345614            'largura faz parte da entrada (PolinomioDoPsiBit)',
-345615            '[REAL] fórmulas em que as duas restrições da primeira variável são de Horn: cota quadrática em L: fixed_zero_two_horn: os deslocamentos somam no '
-345616            'máximo 27L + 16 + 4(L + 1)(3L + 2). Não inclui achar um pivô que sirva (CircuitoNaFita)',
-345617            '[REAL] a classe do perfil de sinais: no máximo 7L movimentos, em duas passagens: seven_movements_per_letter: a cota vale para toda fita. '
-345618            'word_exact: a saída é a Palavra quando toda variável, fora o pivô, que aparece com os dois sinais aparece também numa cláusula unitária '
-345619            '(SegundaLeitura)',
-345620            '[REAL] cadeia binária na ordem prometida (cada ponta nova ainda não ocorreu; as paridades dos endereços alternam): a correlação entre as pontas '
-345621            'cabe em quatro bits e sai das letras em exatamente L deslocamentos: one_head: L deslocamentos em L + 1 transições. closed_path: os quatro valores '
-345622            'entre as pontas em L deslocamentos, incluída a cláusula que liga as duas pontas. A ordenação e o reconhecimento da classe em entradas arbitrárias '
-345623            'não estão contados (CadeiaNaFita, DuasPontasLivres)',
-345624            '[REAL] cláusulas binárias em que o primeiro literal é um de dois pivôs (o do endereço zero e outro) e o segundo é um nome fora dos dois: os quatro '
-345625            'ramos em exatamente 7L + 8T movimentos, T o número de marcas de endereço: exact_movements: quatro passagens, com os retornos. branch_exact: cada '
-345626            'ramo responde se há atribuição com aqueles dois valores. Os nomes livres podem repetir-se (ReguaNaFita)',
-345627            '[REAL] uma família de 6k + 14 letras: a busca por literais faz pelo menos 2 elevado a k verificações; outro leitor lê a mesma família em exatamente '
-345628            '66k + 166 movimentos: delayed_letters; delayed_checks; exact_delayed_moves. São contagens de leitores e de operações diferentes '
-345629            '(CustoDaBuscaLiteral, LeitorDeReuso)',
-345630            '[REAL] o Verbo de qualquer fórmula: no máximo 3L + 1 passos: universal_verb_tape: máquina de duas pilhas, com endereços unários. É o Verbo, não a '
-345631            'Palavra (VerboNaFita)',
-345632            '[REAL] o transporte da inscrição em dois bits por letra: 6L deslocamentos, somadas a transmissão e a recepção: any_cnf_transport (8L com a '
-345633            'rebobinagem do canal). A reconstrução entrega a inscrição; a Palavra pede leitura adicional (TransporteDaInscricao)',
-345634            '[REAL] limite: a lista explícita de linhas da tabela excede todo polinômio numa família: no_uniform_row_polynomial (CustoDaTabela)',
-345635            '[REAL] limite: toda execução completa do plano de ramos tirado da sintaxe excede todo polinômio numa família acoplada: exceeds_each_polynomial '
-345636            '(LimiteDoLeitor)',
-345637            '[REAL] limite: as projeções sozinhas não se atualizam: no_profile_update: com pelo menos uma variável, não há função que, do perfil de projeções do '
-345638            'prefixo e da cláusula inteira, dê o perfil seguinte para todo prefixo e toda cláusula (LimiteDasProjecoes)',
-345639            '[REAL] limite: registros conjuntivos que representem exatamente as soluções de k pares disjuntos pedem pelo menos 2 elevado a k registros: '
-345640            'any_exact_cube_layer (LimiteDoReuso)',
-345641            '[REAL] limite: cobrir exatamente, com k rótulos afins, a conjunção de n cláusulas de dois literais positivos sobre pares disjuntos pede 3ⁿ ≤ k·2ⁿ: '
-345642            'cover_lower_bound (CoberturaAfin)',
-345643            '[REAL] limite: uma chave de b bits, exata para todo prefixo e para toda continuação que fixa os w rótulos livres, tem b ≥ 2 elevado a w: '
-345644            'binary_key_bound. As fórmulas que realizam relações arbitrárias podem ser longas: não é cota no comprimento L (CapacidadeDosRotulos)',
-345645            '[REAL] limite: a chave em fase densa excede todo polinômio numa família: charged_lower: o percurso da cabeça até o dígito que decide. '
-345646            'no_fixed_dense_budget: esse piso excede todo polinômio no comprimento da fonte (CustoDaFaseDensa)',
-345647            '[REAL] limite: um registrador de p bits, exato para toda continuação de toda fórmula em n variáveis, tem p ≥ 2ⁿ: o_nome_exato_pede_dois_a_n_bits. É '
-345648            'piso de espaço no pior caso, em n; não estima tempo nem o comprimento L (AParedeDoNome)',
-345649            '[REAL] a redução: toda fórmula se embute, em no máximo 5L + 15 ações de leitura e escrita, numa instância de dois blocos com uma ponte, compatível '
-345650            'se e só se a original é: linear_embedding. genuinely_shared e packet_decides ligam a ponte aos indicadores dos blocos. Quem gerasse esses '
-345651            'indicadores uniformemente, a partir da entrada, decidiria se a fórmula tem solução; o custo dessa geração não está cotado (ClausulaNoSeparador)',
-345652            '[REAL] na máquina da teoria, com passos que são atos sobre o todo e não movimentos de cabeça na fita: o polinômio fixo dos passos, p(n) = (ln '
-345653            '2/β)·n, é dado por β antes de qualquer fórmula e é o mesmo teto para toda fórmula de n variáveis (o_polinomio_fixo_e_beta, '
-345654            'o_mesmo_teto_para_duas_formulas, em OPolinomioFixoEBeta); sem o pagamento o ciclo não fecha, e com o passo 1 − β ele fecha linearmente na carga '
-345655            '(a_razao_do_colapso, em ORazaoDoColapsoEBeta); decidir custa a carga, nem mais nem menos (o_custo_de_decidir_e_a_carga, em OCustoEAIsometria); β é '
-345656            'parâmetro real entre 0 e 1 e a identificação com o β da teoria é entrada; 1 − β é o fator de cada passo, não um polinômio no número de letras',
-345657            '[REAL] cada limite acima é do leitor ou da representação que o teorema examina; nenhum é cota para todo procedimento'],
-345658    'nao_diz': ['que haja um polinômio fixo em letras para a Palavra de toda fórmula plana',
-345659                'que algum dos limites seja cota para todo procedimento',
-345660                'que a fronteira seja o menor separador, ou o único',
-345661                'que a creditação esteja feita: a creditação é do Instituto e de quem observa de fora',
-345662                'que o gate tenha se movido',
-345663                'número novo da natureza'],
-345664    'leituras_do_operador': [],
-345665    'extras': {'n_ancoras': 576,
-345666               'n_modulos': 112,
-345667               'modulos': ['AClausulaExemplificativa',
-345668                           'ACurvaEAEstado',
-345669                           'AFitaEOIndice',
-345670                           'AFronteiraEOUnicoPortao',
-345671                           'AParedeDoNome',
-345672                           'ARecusaTemConteudo',
-345673                           'AtalhosNaFita',
-345674                           'AtualizaONome',
-345675                           'BlocosIndependentes',
-345676                           'BuscaEmCruzamentos',
-345677                           'CacheDeRamos',
-345678                           'CadeiaNaFita',
-345679                           'CadeiasDeBolsas',
-345680                           'CamadaAlcancada',
-345681                           'CanalDaClausula',
-345682                           'CapacidadeDosRotulos',
-345683                           'CaudaDisjunta',
-345684                           'ChecagemHorn',
-345685                           'CircuitoNaFita',
-345686                           'ClausulaComoResposta',
-345687                           'ClausulaNoSeparador',
-345688                           'CoberturaAfin',
-345689                           'CompilaHornNaFita',
-345690                           'ConsultaPonderada',
-345691                           'ConsultasRotuladas',
-345692                           'ConteudoNaFita',
-345693                           'CorrelacoesDistintas',
-345694                           'CorteDosPares',
-345695                           'CorteDosParesCruzados',
-345696                           'CorteDosParesIntercalados',
-345697                           'CruzamentosUniversais',
-345698                           'CustoDaBuscaLiteral',
-345699                           'CustoDaFaseDensa',
-345700                           'CustoDaTabela',
-345701                           'CustoDoPlano',
-345702                           'DesafioNaFitaOriginal',
-345703                           'DespachoDeReuso',
-345704                           'DivisaoUniforme',
-345705                           'DuasPassagens',
-345706                           'DuasPontasLivres',
-345707                           'EcoDaAtribuicao',
-345708                           'EliminacaoDePares',
-345709                           'EscolhasGlobais',
-345710                           'FatoresCruzados',
-345711                           'FatoresIndependentes',
-345712                           'FechoNaFita',
-345713                           'FitaComCusto',
-345714                           'FitaCruzada',
-345715                           'FitaDeUmaCabeca',
-345716                           'FitaDoResiduo',
-345717                           'FitaHornEsparsa',
-345718                           'FitaPlanaAnterior',
-345719                           'FronteiraDeTresLiterais',
-345720                           'GuardaDoPerfil',
-345721                           'GuardasNaFita',
-345722                           'HandshakeDoNome',
-345723                           'ImplicacoesCruzadas',
-345724                           'InformacaoDoResumo',
-345725                           'LeitorDaFamilia',
-345726                           'LeitorDaFormula',
-345727                           'LeitorDeReuso',
-345728                           'LeitorGlobal',
-345729                           'LeituraCertificada',
-345730                           'LeituraComReuso',
-345731                           'LeituraDosPares',
-345732                           'LeituraIntegrada',
-345733                           'LeiturasComFolga',
-345734                           'LimiteDasProjecoes',
-345735                           'LimiteDoCacheExplicito',
-345736                           'LimiteDoLeitor',
-345737                           'LimiteDoReuso',
-345738                           'LocalizaARecusa',
-345739                           'MascarasDistintas',
-345740                           'MovimentosDoPlano',
-345741                           'OCustoEAIsometria',
-345742                           'OPolinomioFixoEBeta',
-345743                           'OPsiBitDaFormula',
-345744                           'ORazaoDoColapsoEBeta',
-345745                           'OResumoEPsiBit',
-345746                           'OSeparadorNoPercurso',
-345747                           'ObrigacoesJaSatisfeitas',
-345748                           'PalavrasResiduais',
-345749                           'ParPonderado',
-345750                           'ParesIndependentes',
-345751                           'PerfilDeSinais',
-345752                           'PlanoDaFormula',
-345753                           'PolinomioDoPsiBit',
-345754                           'PolinomioPorEscolha',
-345755                           'PontePalavraVerbo',
-345756                           'PrecisaoDaChave',
-345757                           'ProjecaoDaFronteira',
-345758                           'PsiBitNaFronteira',
-345759                           'Reagrupar',
-345760                           'RedeComoCNF',
-345761                           'RedesDeCadeias',
-345762                           'ReguaNaFita',
-345763                           'RelacaoEmFase',
-345764                           'RelacaoFronteira',
-345765                           'RestricaoGlobal',
-345766                           'RotulosAfins',
-345767                           'RotulosCompartilhados',
-345768                           'SegundaLeitura',
-345769                           'SeletorCompartilhado',
-345770                           'TamanhoDoEco',
-345771                           'TrabalhoPorCorte',
-345772                           'TransicaoDaFronteira',
-345773                           'TransicaoPorConsulta',
-345774                           'TransporteDaInscricao',
-345775                           'UmaChaveAngular',
-345776                           'VerboNaFita',
-345777                           'sonda_cadeia_caminho',
-345778                           'sonda_n0_contraexemplo'],
-345779               'ancoras_por_modulo': {'AClausulaExemplificativa': ['TGLExt.AClausulaExemplificativa.a_clausula_e_exemplificativa',
-345780                                                                   'TGLExt.AClausulaExemplificativa.a_clausula_so_le_a_sua_borda',
-345781                                                                   'TGLExt.AClausulaExemplificativa.a_leitura_nao_e_cem_por_cento_em_tempo_finito',
-345782                                                                   'TGLExt.AClausulaExemplificativa.a_verdade_e_lida_no_contorno',
-345783                                                                   'TGLExt.AClausulaExemplificativa.o_caput_nao_esgota_a_variavel',
-345784                                                                   'TGLExt.AClausulaExemplificativa.o_fecho_exemplificativo'],
-345785                                      'ACurvaEAEstado': ['TGLExt.ACurvaEAEstado.a_curva_e_a_soma_das_celulas',
-345786                                                         'TGLExt.ACurvaEAEstado.a_curva_identifica_o_que_o_resumo_distingue',
-345787                                                         'TGLExt.ACurvaEAEstado.a_fronteira_distingue_os_prefixos',
-345788                                                         'TGLExt.ACurvaEAEstado.custo_flip1',
-345789                                                         'TGLExt.ACurvaEAEstado.flip1_involutive',
-345790                                                         'TGLExt.ACurvaEAEstado.mesma_curva_para_todo_tempo',
-345791                                                         'TGLExt.ACurvaEAEstado.palavras_opostas_depois_da_mesma_clausula',
-345792                                                         'TGLExt.ACurvaEAEstado.sat_clausula_false_em_1',
-345793                                                         'TGLExt.ACurvaEAEstado.sat_clausula_true_em_1'],
-345794                                      'AFitaEOIndice': ['TGLExt.AFitaEOIndice.a_coreferencia_obriga_o_transporte',
-345795                                                        'TGLExt.AFitaEOIndice.a_fita_e_o_indice',
-345796                                                        'TGLExt.AFitaEOIndice.quem_nao_visita_nao_le',
-345797                                                        'TGLExt.AFitaEOIndice.sat_formulaDa',
-345798                                                        'TGLExt.AFitaEOIndice.sat_formulaDa_cell'],
-345799                                      'AFronteiraEOUnicoPortao': ['TGLExt.AFronteiraEOUnicoPortao.a_fronteira_e_o_unico_portao',
-345800                                                                  'TGLExt.AFronteiraEOUnicoPortao.a_leitura_tem_um_so_portao'],
-345801                                      'AParedeDoNome': ['TGLExt.AParedeDoNome.a_parede_do_nome',
-345802                                                        'TGLExt.AParedeDoNome.o_nome_exato_pede_dois_a_n_bits',
-345803                                                        'TGLExt.AParedeDoNome.passes_formulaDe',
-345804                                                        'TGLExt.AParedeDoNome.satisfeita_excluir'],
-345805                                      'ARecusaTemConteudo': ['Codex.FailedChallenge.reuses_clause'],
-345806                                      'AtalhosNaFita': ['Codex.FastScan.disjoint_family',
-345807                                                        'Codex.FastScan.fast_sound',
-345808                                                        'Codex.FastScan.fast_spec',
-345809                                                        'Codex.FastScan.guarded_family',
-345810                                                        'Codex.FastScan.one_pass'],
-345811                                      'AtualizaONome': ['Codex.BranchPresence.marked_clause_law', 'Codex.BranchPresence.whole_name_after_clause'],
-345812                                      'BlocosIndependentes': ['Codex.IndependentBlocks.actual_visits',
-345813                                                              'Codex.IndependentBlocks.additive_bound',
-345814                                                              'Codex.IndependentBlocks.pair_partition',
-345815                                                              'Codex.IndependentBlocks.pair_partition_passes',
-345816                                                              'Codex.IndependentBlocks.pair_visits',
-345817                                                              'Codex.IndependentBlocks.pair_whole_candidates',
-345818                                                              'Codex.IndependentBlocks.read_word',
-345819                                                              'Codex.IndependentBlocks.whole_candidates',
-345820                                                              'Codex.IndependentBlocks.word_append'],
-345821                                      'BuscaEmCruzamentos': ['IALD.BuscaEmCruzamentos.actual_visits',
-345822                                                             'IALD.BuscaEmCruzamentos.crossing',
-345823                                                             'IALD.BuscaEmCruzamentos.distinct_clauses',
-345824                                                             'IALD.BuscaEmCruzamentos.distinct_programs',
-345825                                                             'IALD.BuscaEmCruzamentos.exact_count',
-345826                                                             'IALD.BuscaEmCruzamentos.guard_count',
-345827                                                             'IALD.BuscaEmCruzamentos.guard_values',
-345828                                                             'IALD.BuscaEmCruzamentos.padded_count',
-345829                                                             'IALD.BuscaEmCruzamentos.tape_bound'],
-345830                                      'CacheDeRamos': ['Codex.BranchCache.advance_models',
-345831                                                       'Codex.BranchCache.attempt_bound',
-345832                                                       'Codex.BranchCache.delayed_branches',
-345833                                                       'Codex.BranchCache.delayed_exact_attempts',
-345834                                                       'Codex.BranchCache.delayed_stabilizes',
-345835                                                       'Codex.BranchCache.distinct_layers',
-345836                                                       'Codex.BranchCache.pair_correct',
-345837                                                       'Codex.BranchCache.run_models'],
-345838                                      'CadeiaNaFita': ['Codex.ChainTape.one_head'],
-345839                                      'CadeiasDeBolsas': ['IALD.CadeiasDeBolsas.charged_length',
-345840                                                          'IALD.CadeiasDeBolsas.exact_steps',
-345841                                                          'IALD.CadeiasDeBolsas.finite_control',
-345842                                                          'IALD.CadeiasDeBolsas.formula_spec',
-345843                                                          'IALD.CadeiasDeBolsas.join_is_pair',
-345844                                                          'IALD.CadeiasDeBolsas.join_psibit',
-345845                                                          'IALD.CadeiasDeBolsas.prefix_steps',
-345846                                                          'IALD.CadeiasDeBolsas.quiet_spec',
-345847                                                          'IALD.CadeiasDeBolsas.relation_spec',
-345848                                                          'IALD.CadeiasDeBolsas.sat_spec',
-345849                                                          'IALD.CadeiasDeBolsas.scan_spec',
-345850                                                          'IALD.CadeiasDeBolsas.state_space',
-345851                                                          'IALD.CadeiasDeBolsas.tape_reads_both'],
-345852                                      'CamadaAlcancada': ['Codex.ReachedLayer.actual_layer_lower',
-345853                                                          'Codex.ReachedLayer.actual_member',
-345854                                                          'Codex.ReachedLayer.attempts_after_pairs',
-345855                                                          'Codex.ReachedLayer.attempts_append',
-345856                                                          'Codex.ReachedLayer.calls_shared_fallback',
-345857                                                          'Codex.ReachedLayer.charged_attempts',
-345858                                                          'Codex.ReachedLayer.concrete_bit',
-345859                                                          'Codex.ReachedLayer.dispatch_misses',
-345860                                                          'Codex.ReachedLayer.gate_fails',
-345861                                                          'Codex.ReachedLayer.gate_input_letters',
-345862                                                          'Codex.ReachedLayer.gate_uncovered',
-345863                                                          'Codex.ReachedLayer.has_ternary',
-345864                                                          'Codex.ReachedLayer.no_fixed_attempt_polynomial',
-345865                                                          'Codex.ReachedLayer.reached_key',
-345866                                                          'Codex.ReachedLayer.run_append'],
-345867                                      'CanalDaClausula': ['Codex.ClauseChannel.feedback_budget',
-345868                                                          'Codex.ClauseChannel.no_pending_challenge',
-345869                                                          'Codex.ClauseChannel.receive_clause'],
-345870                                      'CapacidadeDosRotulos': ['Codex.LabelCapacity.binary_key_bound'],
-345871                                      'CaudaDisjunta': ['Codex.CaudaDisjunta.all_false_requires',
-345872                                                        'Codex.CaudaDisjunta.every_residual_requires',
-345873                                                        'Codex.CaudaDisjunta.simple_witness'],
-345874                                      'ChecagemHorn': ['Codex.HornResidual.parse_clause_iff',
-345875                                                       'Codex.HornResidual.parse_iff',
-345876                                                       'Codex.HornResidual.parse_size',
-345877                                                       'Codex.HornResidual.parse_word',
-345878                                                       'Codex.HornResidual.parsed_parts',
-345879                                                       'Codex.HornResidual.sole_program'],
-345880                                      'CircuitoNaFita': ['Codex.BranchCircuit.fixed_zero_two_horn'],
-345881                                      'ClausulaComoResposta': ['Codex.ClauseReply.call_bound',
-345882                                                               'Codex.ClauseReply.inspect_some',
-345883                                                               'Codex.ClauseReply.reply_bounds',
-345884                                                               'Codex.ClauseReply.run'],
-345885                                      'ClausulaNoSeparador': ['Codex.FreeSeparator.genuinely_shared',
-345886                                                              'Codex.FreeSeparator.linear_embedding',
-345887                                                              'Codex.FreeSeparator.packet_decides'],
-345888                                      'CoberturaAfin': ['IALD.CoberturaAfin.cover_lower_bound'],
-345889                                      'CompilaHornNaFita': ['IALD.CompilaHornNaFita.compile',
-345890                                                            'IALD.CompilaHornNaFita.flat_horn_stages',
-345891                                                            'IALD.CompilaHornNaFita.horn_select',
-345892                                                            'IALD.CompilaHornNaFita.one_step',
-345893                                                            'IALD.CompilaHornNaFita.physical_compilation',
-345894                                                            'IALD.CompilaHornNaFita.semantic',
-345895                                                            'IALD.CompilaHornNaFita.time_bound'],
-345896                                      'ConsultaPonderada': ['Codex.WeightedQueries.compatible_pin',
-345897                                                            'Codex.WeightedQueries.readReal_correct',
-345898                                                            'Codex.WeightedQueries.reads_frontier_cell'],
-345899                                      'ConsultasRotuladas': ['Codex.LabeledQueries.allowed_ban',
-345900                                                             'Codex.LabeledQueries.compatible_ban',
-345901                                                             'Codex.LabeledQueries.compatible_miss',
-345902                                                             'Codex.LabeledQueries.count_split',
-345903                                                             'Codex.LabeledQueries.reads_word',
-345904                                                             'Codex.LabeledQueries.run_exact',
-345905                                                             'Codex.LabeledQueries.volume_correct'],
-345906                                      'ConteudoNaFita': ['Codex.NamedTape.branch_exact',
-345907                                                         'Codex.NamedTape.common_name_parity',
-345908                                                         'Codex.NamedTape.demands_on_tape',
-345909                                                         'Codex.NamedTape.head_moves',
-345910                                                         'Codex.NamedTape.prediction_semantics',
-345911                                                         'Codex.NamedTape.roundTrip_spec',
-345912                                                         'Codex.NamedTape.two_names_control'],
-345913                                      'CorrelacoesDistintas': ['IALD.CorrelacoesDistintas.equalCNF_spec',
-345914                                                               'IALD.CorrelacoesDistintas.fixed_order_width',
-345915                                                               'IALD.CorrelacoesDistintas.interleaved_reader',
-345916                                                               'IALD.CorrelacoesDistintas.residual_injective',
-345917                                                               'IALD.CorrelacoesDistintas.syntax_size'],
-345918                                      'CorteDosPares': ['Codex.PairCut.exact_cover_iff',
-345919                                                        'Codex.PairCut.rectangle_bound',
-345920                                                        'Codex.PairCut.signed_product_bound',
-345921                                                        'Codex.PairCut.truthMatrix_eq_one',
-345922                                                        'Codex.PairCut.unique_diagonal'],
-345923                                      'CorteDosParesCruzados': ['Codex.CrossedPairCut.clause_count',
-345924                                                                'Codex.CrossedPairCut.crossed_cover_bound',
-345925                                                                'Codex.CrossedPairCut.crossed_signed_bound',
-345926                                                                'Codex.CrossedPairCut.crossed_spec',
-345927                                                                'Codex.CrossedPairCut.quartet_spec',
-345928                                                                'Codex.CrossedPairCut.transform_twice'],
-345929                                      'CorteDosParesIntercalados': ['Codex.CrossedPairStream.interleaved_exact', 'Codex.CrossedPairStream.pinned_word'],
-345930                                      'CruzamentosUniversais': ['IALD.CruzamentosUniversais.clause_count',
-345931                                                                'IALD.CruzamentosUniversais.encoded_size',
-345932                                                                'IALD.CruzamentosUniversais.every_clause_crosses',
-345933                                                                'IALD.CruzamentosUniversais.guarded',
-345934                                                                'IALD.CruzamentosUniversais.linear_head_moves',
-345935                                                                'IALD.CruzamentosUniversais.linear_size',
-345936                                                                'IALD.CruzamentosUniversais.movement_identity',
-345937                                                                'IALD.CruzamentosUniversais.project_extend',
-345938                                                                'IALD.CruzamentosUniversais.transduction',
-345939                                                                'IALD.CruzamentosUniversais.witness_exact',
-345940                                                                'IALD.CruzamentosUniversais.word_preserved'],
-345941                                      'CustoDaBuscaLiteral': ['Codex.LiteralSearchCost.delayed_checks', 'Codex.LiteralSearchCost.delayed_letters'],
-345942                                      'CustoDaFaseDensa': ['Codex.DenseWireCost.charged_lower', 'Codex.DenseWireCost.no_fixed_dense_budget'],
-345943                                      'CustoDaTabela': ['IALD.CustoDaTabela.no_uniform_row_polynomial'],
-345944                                      'CustoDoPlano': ['Codex.PlanCounter.counted_spec',
-345945                                                       'Codex.PlanCounter.disjoint_input_size',
-345946                                                       'Codex.PlanCounter.many_visits',
-345947                                                       'Codex.PlanCounter.ready_all'],
-345948                                      'DesafioNaFitaOriginal': ['Codex.FixedChallenge.all_sweeps',
-345949                                                                'Codex.FixedChallenge.packet_execution',
-345950                                                                'Codex.FixedChallenge.raw_reply',
-345951                                                                'Codex.FixedChallenge.same_protocol'],
-345952                                      'DespachoDeReuso': ['Codex.ReuseDispatch.before_cache_bound',
-345953                                                          'Codex.ReuseDispatch.branch_exact',
-345954                                                          'Codex.ReuseDispatch.decision_exact',
-345955                                                          'Codex.ReuseDispatch.delayed_avoids_cache',
-345956                                                          'Codex.ReuseDispatch.delayed_cost',
-345957                                                          'Codex.ReuseDispatch.old_answer_preserved',
-345958                                                          'Codex.ReuseDispatch.physical_valid'],
-345959                                      'DivisaoUniforme': ['Codex.Fresh.split_mass'],
-345960                                      'DuasPassagens': ['Codex.TwoSweeps.builds_from_letters',
-345961                                                        'Codex.TwoSweeps.count_le',
-345962                                                        'Codex.TwoSweeps.raw_clauses',
-345963                                                        'Codex.TwoSweeps.returned_spec'],
-345964                                      'DuasPontasLivres': ['Codex.ClosingEdge.closed_path'],
-345965                                      'EcoDaAtribuicao': ['Codex.EcoDaAtribuicao.at_most_three',
-345966                                                          'Codex.EcoDaAtribuicao.verify_assignment',
-345967                                                          'Codex.EcoDaAtribuicao.word_iff_echo'],
-345968                                      'EliminacaoDePares': ['Codex.PairElimination.binary_closed',
-345969                                                            'Codex.PairElimination.binary_decision_correct',
-345970                                                            'Codex.PairElimination.eliminate_exact',
-345971                                                            'Codex.PairElimination.key_count',
-345972                                                            'Codex.PairElimination.pack_bound',
-345973                                                            'Codex.PairElimination.pack_exact',
-345974                                                            'Codex.PairElimination.reduce_exact'],
-345975                                      'EscolhasGlobais': ['Codex.CrossSelectors.alternatives_read',
-345976                                                          'Codex.CrossSelectors.joint_read',
-345977                                                          'Codex.CrossSelectors.selector_word',
-345978                                                          'Codex.CrossSelectors.visits_obstruction'],
-345979                                      'FatoresCruzados': ['IALD.FatoresCruzados.closePairs_spec',
-345980                                                          'IALD.FatoresCruzados.closePairs_steps',
-345981                                                          'IALD.FatoresCruzados.contract_clause',
-345982                                                          'IALD.FatoresCruzados.contract_segments',
-345983                                                          'IALD.FatoresCruzados.core_psibit',
-345984                                                          'IALD.FatoresCruzados.crossing_charge',
-345985                                                          'IALD.FatoresCruzados.crossing_contradiction',
-345986                                                          'IALD.FatoresCruzados.encoded_size',
-345987                                                          'IALD.FatoresCruzados.flag_product',
-345988                                                          'IALD.FatoresCruzados.flat_exact',
-345989                                                          'IALD.FatoresCruzados.global_probes',
-345990                                                          'IALD.FatoresCruzados.global_word',
-345991                                                          'IALD.FatoresCruzados.intersect_any',
-345992                                                          'IALD.FatoresCruzados.linear_encoding',
-345993                                                          'IALD.FatoresCruzados.metered_exact',
-345994                                                          'IALD.FatoresCruzados.one_flat_word',
-345995                                                          'IALD.FatoresCruzados.regroup'],
-345996                                      'FatoresIndependentes': ['Codex.IndependentFactors.chain_factors',
-345997                                                               'Codex.IndependentFactors.compatible_factors',
-345998                                                               'Codex.IndependentFactors.exact_pair_query',
-345999                                                               'Codex.IndependentFactors.factor_bits',
-346000                                                               'Codex.IndependentFactors.glue',
-346001                                                               'Codex.IndependentFactors.split_query_bound'],
-346002                                      'FechoNaFita': ['Codex.SparseHornTape.halts_from',
-346003                                                      'Codex.SparseHornTape.one_tick',
-346004                                                      'Codex.SparseHornTape.pass_length',
-346005                                                      'Codex.SparseHornTape.sparse_horn_tape'],
-346006                                      'FitaComCusto': ['IALD.FitaComCusto.boundary_cell_count',
-346007                                                       'IALD.FitaComCusto.clause_tape_reads_word',
-346008                                                       'IALD.FitaComCusto.erasePair_spec',
-346009                                                       'IALD.FitaComCusto.exact_steps',
-346010                                                       'IALD.FitaComCusto.feasible_pair_on_orbit',
-346011                                                       'IALD.FitaComCusto.finish_spec',
-346012                                                       'IALD.FitaComCusto.full_frontier',
-346013                                                       'IALD.FitaComCusto.mixed_examples',
-346014                                                       'IALD.FitaComCusto.raw_prefix',
-346015                                                       'IALD.FitaComCusto.scan_raw',
-346016                                                       'IALD.FitaComCusto.summary_spec',
-346017                                                       'IALD.FitaComCusto.tape_reads_word'],
-346018                                      'FitaCruzada': ['IALD.FitaCruzada.exact_steps',
-346019                                                      'IALD.FitaCruzada.full_round',
-346020                                                      'IALD.FitaCruzada.physical_word',
-346021                                                      'IALD.FitaCruzada.round_take',
-346022                                                      'IALD.FitaCruzada.sat_spec',
-346023                                                      'IALD.FitaCruzada.tape_length'],
-346024                                      'FitaDeUmaCabeca': ['PsiNetworks.Tape.eval_tape',
-346025                                                          'PsiNetworks.Tape.junction_control',
-346026                                                          'PsiNetworks.Tape.one_head_fixed_polynomial',
-346027                                                          'PsiNetworks.Tape.square_bound'],
-346028                                      'FitaDoResiduo': ['Codex.ResidualTape.restrict_on_tape', 'Codex.ResidualTape.travel_le'],
-346029                                      'FitaHornEsparsa': ['Codex.SparseHornTape.line_trace', 'Codex.SparseHornTape.pass_trace'],
-346030                                      'FitaPlanaAnterior': ['Codex.FlatTapeBridge.same_alphabet',
-346031                                                            'Codex.FlatTapeBridge.same_tape',
-346032                                                            'Codex.FlatTapeBridge.word_on_previous_letters'],
-346033                                      'FronteiraDeTresLiterais': ['Codex.BinaryLimit.binary_majority',
-346034                                                                  'Codex.BinaryLimit.free_pivot',
-346035                                                                  'Codex.BinaryLimit.no_binary_replacement',
-346036                                                                  'Codex.BinaryLimit.projected_majority'],
-346037                                      'GuardaDoPerfil': ['Codex.ProfileGuard.guard_exact',
-346038                                                         'Codex.ProfileGuard.letters_guard',
-346039                                                         'Codex.ProfileGuard.unvisited_blank'],
-346040                                      'GuardasNaFita': ['IALD.GuardasNaFita.detect_exact',
-346041                                                        'IALD.GuardasNaFita.detection_safe',
-346042                                                        'IALD.GuardasNaFita.family_steps',
-346043                                                        'IALD.GuardasNaFita.finite_control',
-346044                                                        'IALD.GuardasNaFita.tape_detects'],
-346045                                      'HandshakeDoNome': ['Codex.NamedHandshake.semantic_handshake'],
-346046                                      'ImplicacoesCruzadas': ['Codex.HornCross.clause_eq',
-346047                                                              'Codex.HornCross.closure_stable',
-346048                                                              'Codex.HornCross.horn_word',
-346049                                                              'Codex.HornCross.sweep_le_model'],
-346050                                      'InformacaoDoResumo': ['IALD.InformacaoDoResumo.all_continuations_iff',
-346051                                                             'IALD.InformacaoDoResumo.append_isolate',
-346052                                                             'IALD.InformacaoDoResumo.prefix_size',
-346053                                                             'IALD.InformacaoDoResumo.same_state_preserves_assignments'],
-346054                                      'LeitorDaFamilia': ['Codex.FamilyHead.answer_spec',
-346055                                                          'Codex.FamilyHead.branch_witness',
-346056                                                          'Codex.FamilyHead.coupled_exact_lanes',
-346057                                                          'Codex.FamilyHead.coupled_linear',
-346058                                                          'Codex.FamilyHead.coupled_outputs',
-346059                                                          'Codex.FamilyHead.exactly_one_pass',
-346060                                                          'Codex.FamilyHead.next_clause',
-346061                                                          'Codex.FamilyHead.scan_accepts',
-346062                                                          'Codex.FamilyHead.survivor_transition'],
-346063                                      'LeitorDaFormula': ['IALD.LeitorDaFormula.leitura_psibit',
-346064                                                          'IALD.LeitorDaFormula.merge_size',
-346065                                                          'IALD.LeitorDaFormula.solve_spec',
-346066                                                          'IALD.LeitorDaFormula.stream_spec'],
-346067                                      'LeitorDeReuso': ['Codex.ReuseReader.exact_delayed_moves'],
-346068                                      'LeitorGlobal': ['Codex.SharedReader.cost_on_horn_tapes',
-346069                                                       'Codex.SharedReader.psibit_with_continuation',
-346070                                                       'Codex.SharedReader.reader_spec'],
-346071                                      'LeituraCertificada': ['Codex.CertifiedRead.at_most_seven_per_letter',
-346072                                                             'Codex.CertifiedRead.before_unit_both_branches',
-346073                                                             'Codex.CertifiedRead.branch_search_exact',
-346074                                                             'Codex.CertifiedRead.classified_when_covered',
-346075                                                             'Codex.CertifiedRead.decision_exact',
-346076                                                             'Codex.CertifiedRead.guard_projection',
-346077                                                             'Codex.CertifiedRead.mixed_outcomes',
-346078                                                             'Codex.CertifiedRead.negative_iff',
-346079                                                             'Codex.CertifiedRead.negative_sound',
-346080                                                             'Codex.CertifiedRead.positive_iff',
-346081                                                             'Codex.CertifiedRead.positive_sound',
-346082                                                             'Codex.CertifiedRead.resolve_exact',
-346083                                                             'Codex.CertifiedRead.unit_selects_opposite_branches',
-346084                                                             'Codex.CertifiedRead.unknown_iff',
-346085                                                             'Codex.CertifiedRead.whole_word_exact',
-346086                                                             'Codex.CertifiedRead.witness_projection'],
-346087                                      'LeituraComReuso': ['Codex.CachedDispatch.finish_eq',
-346088                                                          'Codex.CachedDispatch.no_extension_on_first_family',
-346089                                                          'Codex.CachedDispatch.reached_cost',
-346090                                                          'Codex.CachedDispatch.word_exact'],
-346091                                      'LeituraDosPares': ['Codex.PairTape.last_unit',
-346092                                                          'Codex.PairTape.one_head',
-346093                                                          'Codex.PairTape.pair_bits',
-346094                                                          'Codex.PairTape.pair_on_tape',
-346095                                                          'Codex.PairTape.pivot_is_zero'],
-346096                                      'LeituraIntegrada': ['Codex.IntegratedRead.common_label',
-346097                                                           'Codex.IntegratedRead.coupled_size',
-346098                                                           'Codex.IntegratedRead.coupled_visits',
-346099                                                           'Codex.IntegratedRead.exact_read',
-346100                                                           'Codex.IntegratedRead.first_pass_undecided',
-346101                                                           'Codex.IntegratedRead.mixed_witness'],
-346102                                      'LeiturasComFolga': ['IALD.LeiturasComFolga.cauda_uniforme',
-346103                                                           'IALD.LeiturasComFolga.leitura_com_folga',
-346104                                                           'IALD.LeiturasComFolga.n_mais_uma_leituras',
-346105                                                           'IALD.LeiturasComFolga.sinal_do_passo'],
-346106                                      'LimiteDasProjecoes': ['Codex.ProjectionLimit.no_profile_update'],
-346107                                      'LimiteDoCacheExplicito': ['Codex.ExplicitCache.addr_eq',
-346108                                                                 'Codex.ExplicitCache.continuation_reads_key',
-346109                                                                 'Codex.ExplicitCache.distinct_row_count',
-346110                                                                 'Codex.ExplicitCache.distinguishable',
-346111                                                                 'Codex.ExplicitCache.exceeds_polynomial',
-346112                                                                 'Codex.ExplicitCache.explicit_cache_length',
-346113                                                                 'Codex.ExplicitCache.explicit_storage_cells',
-346114                                                                 'Codex.ExplicitCache.full_probe_letters',
-346115                                                                 'Codex.ExplicitCache.keys_reachable',
-346116                                                                 'Codex.ExplicitCache.live_address',
-346117                                                                 'Codex.ExplicitCache.marked_iff',
-346118                                                                 'Codex.ExplicitCache.no_mark_forgotten',
-346119                                                                 'Codex.ExplicitCache.pair_condition',
-346120                                                                 'Codex.ExplicitCache.prefix_letters',
-346121                                                                 'Codex.ExplicitCache.row_value'],
-346122                                      'LimiteDoLeitor': ['Codex.ReaderBound.exceeds_each_polynomial'],
-346123                                      'LimiteDoReuso': ['Codex.CubeLimit.any_exact_cube_layer'],
-346124                                      'LocalizaARecusa': ['Codex.ClauseLocator.first_failed', 'Codex.ClauseLocator.input_budget'],
-346125                                      'MascarasDistintas': ['Codex.QueryWidth.allow_true_after_miss',
-346126                                                            'Codex.QueryWidth.distinct_terminal_masks',
-346127                                                            'Codex.QueryWidth.finalMask_injective',
-346128                                                            'Codex.QueryWidth.follow_is_terminal',
-346129                                                            'Codex.QueryWidth.label_on_path',
-346130                                                            'Codex.QueryWidth.retained_choice'],
-346131                                      'MovimentosDoPlano': ['Codex.PlanTravel.coupled_physical_lower', 'Codex.PlanTravel.trace_moves_of_surviving_clause'],
-346132                                      'OCustoEAIsometria': ['TGLExt.OCustoEAIsometria.a_isometria_e_a_carga',
-346133                                                            'TGLExt.OCustoEAIsometria.a_maquina_decide_com_os_atos',
-346134                                                            'TGLExt.OCustoEAIsometria.o_custo_de_decidir_e_a_carga',
-346135                                                            'TGLExt.OCustoEAIsometria.o_custo_total_e_a_carga_por_ato'],
-346136                                      'OPolinomioFixoEBeta': ['TGLExt.OPolinomioFixoEBeta.o_mesmo_teto_para_duas_formulas',
-346137                                                              'TGLExt.OPolinomioFixoEBeta.o_polinomio_e_linear_na_carga',
-346138                                                              'TGLExt.OPolinomioFixoEBeta.o_polinomio_fixo_e_beta'],
-346139                                      'OPsiBitDaFormula': ['TGLExt.OPsiBitDaFormula.a_descida_e_positiva_sse_ha_o_que_ler',
-346140                                                           'TGLExt.OPsiBitDaFormula.a_descida_nunca_e_negativa',
-346141                                                           'TGLExt.OPsiBitDaFormula.a_formula_central_e_a_funcao_da_igualdade',
-346142                                                           'TGLExt.OPsiBitDaFormula.a_leitura_da_letra_e_a_igualdade',
-346143                                                           'TGLExt.OPsiBitDaFormula.a_palavra_e_lida_pela_soma',
-346144                                                           'TGLExt.OPsiBitDaFormula.a_parede_fica_de_pe',
-346145                                                           'TGLExt.OPsiBitDaFormula.a_regra_e_unica_e_anterior',
-346146                                                           'TGLExt.OPsiBitDaFormula.o_par_da_formula_se_le_do_produto_dos_pares',
-346147                                                           'TGLExt.OPsiBitDaFormula.o_par_e_necessario_e_suficiente_na_formula'],
-346148                                      'ORazaoDoColapsoEBeta': ['TGLExt.ORazaoDoColapsoEBeta.a_razao_do_colapso',
-346149                                                               'TGLExt.ORazaoDoColapsoEBeta.com_colapso_ha_fim_linear',
-346150                                                               'TGLExt.ORazaoDoColapsoEBeta.sem_colapso_nao_ha_fim'],
-346151                                      'OResumoEPsiBit': ['TGLExt.OResumoEPsiBit.a_atualizacao_pela_clausula_seguinte',
-346152                                                         'TGLExt.OResumoEPsiBit.a_fronteira_basta_ao_resumo',
-346153                                                         'TGLExt.OResumoEPsiBit.a_fronteira_tem_duas_elevado_as_celulas',
-346154                                                         'TGLExt.OResumoEPsiBit.a_leitura_pela_fronteira_e_exata',
-346155                                                         'TGLExt.OResumoEPsiBit.a_parede_de_todas_as_variaveis',
-346156                                                         'TGLExt.OResumoEPsiBit.o_resumo_so_ve_a_fronteira',
-346157                                                         'TGLExt.OResumoEPsiBit.particao_e_a_soma_dos_pesos',
-346158                                                         'TGLExt.OResumoEPsiBit.peso_e_o_produto_dos_fatores',
-346159                                                         'TGLExt.OResumoEPsiBit.peso_so_ve_as_variaveis_lidas',
-346160                                                         'TGLExt.OResumoEPsiBit.satisfeita_so_ve_as_suas_variaveis'],
-346161                                      'OSeparadorNoPercurso': ['TGLExt.OSeparadorNoPercurso.a_cadeia_atravessa_a_fronteira',
-346162                                                               'TGLExt.OSeparadorNoPercurso.o_percurso_atravessa_a_fronteira',
-346163                                                               'TGLExt.OSeparadorNoPercurso.toda_cadeia_tem_percurso'],
-346164                                      'ObrigacoesJaSatisfeitas': ['Codex.CoverCache.all_copies_covered',
-346165                                                                  'Codex.CoverCache.delayed_cached',
-346166                                                                  'Codex.CoverCache.query_exact',
-346167                                                                  'Codex.CoverCache.read_as_psibit',
-346168                                                                  'Codex.CoverCache.read_exact',
-346169                                                                  'Codex.CoverCache.scan_exact',
-346170                                                                  'Codex.CoverCache.step_exact'],
-346171                                      'PalavrasResiduais': ['IALD.PalavrasResiduais.cost_permutation',
-346172                                                            'IALD.PalavrasResiduais.distinguish_pins',
-346173                                                            'IALD.PalavrasResiduais.necessary_states',
-346174                                                            'IALD.PalavrasResiduais.no_context_free_product',
-346175                                                            'IALD.PalavrasResiduais.no_unmasked_curve_update',
-346176                                                            'IALD.PalavrasResiduais.partition_curves_equal',
-346177                                                            'IALD.PalavrasResiduais.pin_psibits_equal',
-346178                                                            'IALD.PalavrasResiduais.suffix_tests_name'],
-346179                                      'ParPonderado': ['IALD.ParPonderado.no_marginal_update', 'IALD.ParPonderado.round_trip', 'IALD.ParPonderado.update_spec'],
-346180                                      'ParesIndependentes': ['IALD.ParesIndependentes.actual_literal_visits',
-346181                                                             'IALD.ParesIndependentes.actual_scans',
-346182                                                             'IALD.ParesIndependentes.address_visits',
-346183                                                             'IALD.ParesIndependentes.checked_complete',
-346184                                                             'IALD.ParesIndependentes.checked_sound',
-346185                                                             'IALD.ParesIndependentes.decode_spec',
-346186                                                             'IALD.ParesIndependentes.encoding_size',
-346187                                                             'IALD.ParesIndependentes.flat_pass',
-346188                                                             'IALD.ParesIndependentes.insert_spec',
-346189                                                             'IALD.ParesIndependentes.linear_charge',
-346190                                                             'IALD.ParesIndependentes.storage',
-346191                                                             'IALD.ParesIndependentes.stream_spec',
-346192                                                             'IALD.ParesIndependentes.three_then_none',
+344842            '[REAL] As setas com os nomes, na fita, com relógio (módulo Fronteira418.AsSetasComOsNomes): com as setas e os nomes da pedra da máquina, a forma '
+344843            'com os nomes de uma fórmula (formaComNomes: as setas da fórmula com as três cláusulas de cada nome) tem até três lados em toda cláusula '
+344844            '(as_setas_com_os_nomes_tem_ate_tres_lados, com o_nome_tem_ate_tres_lados e os_nomes_tem_ate_tres_lados); há uma máquina de fita do Mathlib, da fita '
+344845            'na fita, com relógio polinomial, que leva toda fórmula a uma fórmula de até três lados que tem Nome se e somente se a dada tem '
+344846            '(a_escrita_de_tres_lados: a redução de Cook–Levin da biblioteca CLRS-Lean embutida seguida da escrita pelo circuito, que dá um nome a cada porta; '
+344847            'os nomes dela não são os de paresDe); ler as setas junto com os nomes, na fita, com relógio, é haver uma máquina polinomial que, recebendo só a '
+344848            'fórmula, responde decideSAT em toda fórmula de até três lados (LeSetasComNomes), e isso é o mesmo que AFronteira '
+344849            '(ler_as_setas_com_os_nomes_e_a_fronteira, com a_fronteira_le_as_setas_com_os_nomes e quem_le_as_setas_com_os_nomes_habita_a_fronteira); quem lê '
+344850            'três lados lê toda forma com os nomes (quem_le_tres_lados_le_as_formas_com_nomes) [REAL]. Parede: a máquina das setas, que tem relógio polinomial e '
+344851            'lê o sentido de toda fórmula de até dois lados, responde que não há Nome numa fórmula de três lados que tem Nome, e na forma com os nomes dela '
+344852            '(duplaSobXZero, a_maquina_das_setas_nao_le_os_nomes); ela não lê três lados (a_maquina_das_setas_nao_le_tres_lados), e o degrau de dois a três '
+344853            'lados é a fronteira inteira (de_dois_a_tres_lados) [REAL]. Limite: a equivalência é com a leitura de toda fórmula de até três lados; a passagem da '
+344854            'fórmula à sua forma com os nomes de paresDe não está escrita na fita neste módulo; ler as setas junto com os nomes não é um ponto aberto ao lado de '
+344855            'AFronteira: é ela, e ela segue [OPEN].',
+344856            '[REAL] A parede dos Nomes na fita (módulo Fronteira418.AsSetasComOsNomesNaFita): na forma com os nomes da fórmula de três lados do item anterior, '
+344857            'que tem Nome, a máquina das setas setTM para e escreve que não há Nome, dentro do seu relógio polinomial (a_parede_dos_nomes_na_fita) [REAL]: é a '
+344858            'parede do item anterior, lida na corrida da própria máquina na fita, com a saída e o relógio. Limite: é a parede da máquina das setas; não diz nada '
+344859            'de outra máquina.',
+344860            '[REAL] A família, o poço e a escrita (módulos Fronteira418.PombosPHP, Fronteira418.PombosNoPoco, Fronteira418.PombosReconhecimento, '
+344861            'Fronteira418.PombosCusto, Fronteira418.PombosSerial): a fórmula dos pombos com menos buracos que pombos não tem Nome (php_sem_nome, decideSAT_php), '
+344862            'e a validação da escrita a lê (validaPHP); a máquina do poço a recusa (php_no_poco_execucao) dentro do prazo explícito 2(p + b) + 3 '
+344863            '(php_prazo_explicito); o certificado positivo, disjunto e negativo com b < p dá a falta de Nome e o bit falso na fita crua, e a máquina do poço dá '
+344864            'esse veredito em tempo linear no número de símbolos (pombo_sem_nome, decideSAT_pombo_false, tokensPoco_recusa, pombo_no_poco_execucao), com a ponte '
+344865            'entre os símbolos do poço e a codificação da fita fora desse enunciado; a validação booleana vale se e somente se existe o certificado '
+344866            '(valida_sse_existe_certificado), e o validado é sem Nome e recusado (valido_decideSAT_false, valido_no_poco_execucao), como no teste de dois pombos '
+344867            'e um buraco (phi2_sem_nome); o comprimento da escrita cabe em (L + L^4)(L + 2) (clausula_php_length, phpCNF_length_le, php_raw_flatten_le_L), e a '
+344868            'forma serial é a da fita (phpCNF_serial, codificaFormula_php_serial) [REAL].',
+344869            '[REAL] O poço e a igualdade de listas na classe do Mathlib (módulos Fronteira418.PocoContratoTM2, Fronteira418.ListaIgualdadeTM2): o poço limpo '
+344870            'executa no contrato polinomial do Mathlib, com relógio linear (limpeza_do_poco, pocoLimpo_execucao, oPocoNaClasseDoMathlib); a comparação de duas '
+344871            'listas na fita executa em 6X + 12 passos (listEq_execucao, listEq_computableInPolyTime) [REAL].',
+344872            '[REAL] O detector, o tradutor e a montagem dos marcados (módulos Fronteira418.PombosDetector, Fronteira418.PombosTradutor, '
+344873            'Fronteira418.PombosEscritorTM2, Fronteira418.PombosPipelineTM2, Fronteira418.PombosRelogioProduto): o detector reconhecePHP reconhece a família e, '
+344874            'quando reconhece, o bit é falso (decideSAT_de_reconhecePHP, reconhecePHP_da_familia, execucao_de_reconhecePHP); o tradutor acha os parâmetros da '
+344875            'família e o bit segue deles (encontraPHP_da_familia, decideSAT_de_encontraPHP, execucao_de_encontraPHP); o escritor na fita escreve os marcados '
+344876            '(escreveTokens_marcadosPHP); os marcados realizam decideSAT na família (pombosMarcados_realizam_decideSAT); o relógio de produto e os índices das '
+344877            'variáveis são os dos marcados (relogioProdutoPHP_marcadosPHP, indicesVariaveisPHP_marcadosPHP) [REAL].',
+344878            '[REAL] Os positivos e os pares, com cotas (módulos Fronteira418.PombosPositivosTM2, Fronteira418.PombosPositivosCota, Fronteira418.ParesUnariosTM2, '
+344879            'Fronteira418.ParesUnariosCota, Fronteira418.PombosParesPipeline, Fronteira418.PombosMontagem, Fronteira418.PombosModuloTick, '
+344880            'Fronteira418.PombosComparacao, Fronteira418.PombosNegativosSerial): o programa dos positivos escreve as cláusulas positivas dos marcados '
+344881            '(positivosProgram_marcadosPHP) em no máximo 100(X + 1)^4 passos (positivosInputSteps_le, positivos_outputs, positivos_computableInPolyTime); os '
+344882            'pares unários se escrevem linha a linha e bloco a bloco (linhaPares_succ, blocoPares_succ) em no máximo 50(X + 1)^3 passos (paresTotalSteps_le, '
+344883            'pares_outputs, paresUnarios_TM2), e são os pares dos marcados (paresPHP_marcadosPHP); a montagem serial junta as partes (montagem_serial); o '
+344884            'incremento do módulo, sem envolvente, cabe em cinco transições (modTick_sem_envolvente); depois da montagem, o bit do comparador é a igualdade com '
+344885            'o candidato cru (comparador_montagem); a forma serial dos negativos é a da família (negativosPHPSerial_eq) [REAL].',
+344886            '[REAL] As fases da máquina dos negativos (módulos Fronteira418.NegativosTM2, Fronteira418.NegativosReset, Fronteira418.NegativosCopia, '
+344887            'Fronteira418.NegativosComparacao, Fronteira418.NegativosModulo, Fronteira418.NegativosEmissao, Fronteira418.NegativosLeituraU, '
+344888            'Fronteira418.NegativosModuloV, Fronteira418.NegativosLeituraV, Fronteira418.NegativosResiduos, Fronteira418.NegativosProcessaPar, '
+344889            'Fronteira418.NegativosCicloPar): a máquina de fita dos negativos e as suas fases (carga, reinício, cópia, comparação, módulo, emissão, as leituras '
+344890            'dos dois índices, os resíduos, o processamento e o ciclo do par) estão definidas, com a avaliação da carga (finTM2_Negativos, neg_carga_eval) '
+344891            '[REAL]; os teoremas de execução de cada fase estão nos módulos do item seguinte.',
+344892            '[REAL] A corrente, a cota e o fecho dos negativos (módulos Fronteira418.NegativosCorrente, Fronteira418.NegativosFinal, Fronteira418.NegativosCota, '
+344893            'Fronteira418.NegativosPrefixo, Fronteira418.NegativosValida, Fronteira418.NegativosEntradaPHP, Fronteira418.NegativosPHP): o resto lido é o resto '
+344894            'da divisão, e a saída da lista é a esperada (restoNeg_eq_mod, saidaListaAux_eq); a máquina para na lista final (neg_haltList); nas entradas '
+344895            'válidas, os passos cabem em 100(X + 1)^2 (negativosSteps_le_valid); o prefixo dos marcados está no contrato polinomial (prefixoNegSpec_marcadosPHP, '
+344896            'prefixoNeg_computableInPolyTime); a entrada válida inicia a lista (neg_initList, negativosValid_TM2), e a codificação válida é a entrada da família '
+344897            '(validNegEncoding_entradaValidPHP); as cláusulas negativas são o produto dos pares (clausulasNegativas_paresProduto, reverse_negativosReversaSpec), '
+344898            'e a máquina dos negativos da família está no contrato polinomial do Mathlib (negativosPHP_TM2), com o candidato da família (candidatoPHP_TM2) '
+344899            '[REAL].',
+344900            '[REAL] O parser e o poço pelo parser (módulos Fronteira418.NegativosParser, Fronteira418.NegativosParserPHP, Fronteira418.NegativosParserComp, '
+344901            'Fronteira418.PombosFechamento): o parser da fita crua executa em no máximo 2L + 2 passos (parseAuxSteps_le, parseRaw_computableInPolyTime) e lê a '
+344902            'família (parseRawSpec_php); o candidato e o poço compostos pelo parser leem a família (candidateViaParser_php, pocoViaParser_php, '
+344903            'pocoViaParser_TM2), e o poço pelo parser é válido (pocoViaParser_valid); no subtipo das fórmulas que são literalmente a família, com menos buracos '
+344904            'que pombos (PHPInput), a decisão está na fita em tempo polinomial (phpDecide_TM2) [REAL].',
+344905            '[REAL] A busca e o reconhecedor (módulos PombosNaFita418.Busca, PombosNaFita418.Reconhecedor): a busca na fita lê o par de parâmetros da família '
+344906            '(busca_na_fita_PHP, buscaPar_PHP) em no máximo 20L + 40 passos (busca_execucao, buscaPar_TM2); comparar a fita com o candidato do par lido é '
+344907            'reconhecer a família, para toda fórmula (reconhecedor_correto), sem falso positivo (reconhecePHP_TM2_sem_falso_positivo); dada a máquina dos '
+344908            'negativos, o reconhecedor está no contrato polinomial do Mathlib (reconhecePHP_TM2) [REAL]. A busca não decide SAT.',
+344909            '[REAL] O reconhecedor na fita, sem hipótese (módulo PombosNaFita418.Fechamento): com a máquina dos negativos, o reconhecedor da família está na '
+344910            'fita, no contrato polinomial do Mathlib, para toda fórmula (reconhecePHP_naFita); pertencer ao subtipo é ser reconhecido (PHPInput_sse); a família '
+344911            'com menos buracos que pombos, como linguagem, é decidida na fita, sem falso positivo e completa na escrita exata (a_familia_PHP_na_fita) [REAL]. '
+344912            'Parede: no subtipo, o bit é constante, sempre falso (no_subtipo_o_bit_e_constante) [REAL]; o que a fita faz em tempo polinomial é reconhecer a '
+344913            'escrita, não decidir um bit que varie.',
+344914            '[REAL] A parede das famílias (módulo PombosNaFita418.AParedeDaFamilia): um reconhecedor seguro (só diz sim em fórmula sem Nome) e completo (diz sim '
+344915            'em toda fórmula sem Nome) é exatamente o complemento do bit (seguro_e_completo_e_o_complemento); um reconhecedor na fita, seguro e completo, existe '
+344916            'se e somente se vale AFronteira (a_parede_das_familias) [REAL]. O reconhecedor dos pombos está na fita e é seguro (o_reconhecedor_PHP_e_seguro), '
+344917            'mas não é completo (o_reconhecedor_PHP_nao_e_completo): com menos buracos que pombos e ao menos um buraco, a família com os dois grupos de '
+344918            'cláusulas trocados não tem Nome (phpTrocada_sem_nome) e escapa ao reconhecedor (phpTrocada_escapa); a escrita exata não é fechada por permutação '
+344919            'das cláusulas (a_escrita_exata_nao_e_fechada_por_permutacao) [REAL]. A cadeia reconhece na fita, pela escrita exata, a família tipada com menos '
+344920            'buracos que pombos; a família tipada traz a diagonal e não é a de Haken (próximo item); a cadeia não decide decideSAT para toda fórmula, e '
+344921            'reconhecer a família a menos da ordem das cláusulas e do nome das variáveis segue [OPEN].',
+344922            '[REAL] A diagonal dos negativos (módulo PombosNaFita418.ADiagonalDosNegativos): a lista dos negativos da família phpCNF traz, para toda variável u, '
+344923            'o par diagonal ¬u ∨ ¬u, isto é, a cláusula unitária ¬u (a_diagonal_esta_nos_negativos); com pelo menos um pombo, o bloco do primeiro pombo também '
+344924            'está na fórmula (o_primeiro_bloco_esta_na_formula), e a fórmula é sem Nome para todo número de buracos, inclusive com buracos de sobra '
+344925            '(php_sem_nome_para_todo_b); um pombo num buraco já é sem Nome, e sem a diagonal ele cabe (um_pombo_num_buraco, sem_a_diagonal_um_pombo_cabe) '
+344926            '[REAL]. A família tipada não é a casa dos pombos de Haken: é refutada já pelas cláusulas unitárias da diagonal com o bloco de um pombo. A parede de '
+344927            'resolução de Haken vale para a casa dos pombos sem a diagonal, com n + 1 pombos em n buracos (PHP_formula) [KNOWN]; o reconhecimento e a parede das '
+344928            'famílias não mudam.',
+344929            '[REAL] A casa dos pombos verdadeira (módulo Fronteira418.QWEN.PombosFechamento): a casa dos pombos verdadeira, com os blocos positivos e os pares '
+344930            '¬u ∨ ¬v no mesmo buraco com u ≠ v, é escrita com as peças da família (bloco_na_verdadeira, par_na_verdadeira); com mais pombos que buracos ela é '
+344931            'sem Nome (phpVerdadeira_sem_nome, PHP_insatisfativel), e com buracos que bastem tem Nome (phpVerdadeira_tem_nome); com 1 ≤ p ≤ b, a verdadeira tem '
+344932            'Nome e a família phpCNF não tem: a diagonal muda o sentido (a_diagonal_muda_o_sentido); com mais pombos que buracos, a Lagrangiana da seção 7 nunca '
+344933            'zera: vale ao menos 1 em toda palavra e com todo multiplicador não negativo (na_casa_dos_pombos_a_lagrangiana_nunca_zera) [REAL]. A cota de Haken '
+344934            '(1985) para a resolução é [KNOWN] e não está tipada no kernel.',
+344935            '[REAL] A parede da máquina das mortes na casa dos pombos (módulo PombosNaFita418.AParedeDaMaquinaDasMortes): na casa dos pombos verdadeira, sem a '
+344936            'diagonal, com b + 1 pombos e b buracos (PHP_formula), matando na ordem da máquina as letras do primeiro pombo, a sombra depois de k mortes contém, '
+344937            'para cada escolha de um outro pombo em cada buraco já morto, a face com as letras vivas do primeiro pombo afirmadas e, em cada buraco morto, a '
+344938            'negação do pombo escolhido (invariante_dos_pombos); depois das b mortes, a sombra tem ao menos q^b faces, com q o número de outros pombos '
+344939            '(a_sombra_cresce); na entrada dessa fórmula na fita (aEntradaDosPombos), a lista da máquina das mortes depois das b primeiras mortes tem ao menos '
+344940            'b^b vetores (a_rodada_dos_pombos); com b ≥ 1, o comprimento L dessa entrada é no máximo 8·(b + 1)^7 (o_comprimento_dos_pombos); para todo expoente '
+344941            'c há b com L^c menor que o tamanho dessa lista (a_maior_rodada_nao_e_polinomial), e nenhuma potência do comprimento cota essas listas em todo b '
+344942            '(nenhum_polinomio_cota_as_rodadas) [REAL]. Limite: é a parede desta máquina, na ordem das letras dela; a cota do relógio pela maior sombra '
+344943            '(tempo_poli) não dá, por isso, prazo polinomial no comprimento nessa família; este módulo mede as listas, e os passos estão no item seguinte; não '
+344944            'diz nada de outra máquina; a cota de Haken (1985) para a resolução em geral é [KNOWN] e não está tipada no kernel; AFronteira segue [OPEN].',
+344945            '[REAL] A casa dos pombos fora do balde logarítmico (módulo PombosNaFita418.ACasaForaDoBalde): na entrada da casa dos pombos verdadeira, sem a '
+344946            'diagonal, com b + 1 pombos e b buracos (aEntradaDosPombos), o número de buracos não passa do comprimento L da entrada (os_buracos_cabem); para todo '
+344947            'expoente c há um b em que essa fórmula não tem largura induzida w, na ordem das letras, com 2^(w+1) ≤ L^c (a_casa_nao_mora_no_balde_logaritmico), e '
+344948            'por isso, para todo c, há uma casa que não é fórmula do balde de largura logarítmica de expoente c (a_casa_fora_do_balde, com LarguraLogaritmica) '
+344949            '[REAL]: o teorema que põe a largura logarítmica em P na fita (a_largura_logaritmica_esta_em_P, seção 5) não cobre, com um expoente fixo, a família '
+344950            'inteira. A prova junta a cota das listas pela largura (a_sombra_da_maquina_pela_largura) e a parede das listas (a_maior_rodada_nao_e_polinomial). '
+344951            'Limite: é a largura na ordem das letras desta máquina; não é a cota de Haken (1985), que é [KNOWN] e não está tipada no kernel; nessa família o bit '
+344952            'é constante (PHP_insatisfativel) e se decide por outra via, o que não toca AFronteira, que segue [OPEN].',
+344953            '[REAL] Os passos da máquina das mortes (módulo PombosNaFita418.OsPassosDaMaquinaDasMortes): nenhum rótulo do programa da máquina mortesTM empilha '
+344954            'mais de três vezes (a_maquina_das_mortes_empilha_ate_tres); o crescimento das pilhas por passo vem do lema geral run_growth (módulo TM2WordBudget, '
+344955            'do kernel selado); no contrato do Mathlib, toda configuração da corrida que escreve a saída em n passos é alcançada em no máximo n passos '
+344956            '(antes_da_parada, a_corrida_cabe_no_relogio), de modo que uma pilha que começa vazia tem no máximo 3·n células (a_pilha_cota_o_relogio); para toda '
+344957            'fórmula e todo b até o comprimento L da entrada, a corrida passa pela configuração em que a pilha S guarda a lista depois de b rodadas '
+344958            '(a_rodada_e_alcancada); por isso, se a máquina escreve a saída em n passos, essa lista tem no máximo 3·n vetores (a_rodada_cota_os_passos), e a '
+344959            'maior sombra M é no máximo 3·n (a_maior_sombra_cota_os_passos); com a cota de cima, o relógio da máquina fica entre M/3 e 400·(L + 1)³·(M + 1)³ '
+344960            'passos (o_relogio_e_a_maior_sombra); na casa dos pombos verdadeira, sem a diagonal, com b + 1 pombos e b buracos, se a máquina escreve a saída em n '
+344961            'passos, então b^b ≤ 3·n (os_passos_dos_pombos); para todo expoente c há b em que a máquina não escreve a saída em L^c passos '
+344962            '(os_passos_passam_de_toda_potencia); nenhum polinômio no comprimento é relógio da máquina das mortes: não há polinômio p tal que, em toda fórmula, '
+344963            'ela escreva alguma saída em p(L) passos (nenhum_polinomio_e_relogio_da_maquina_das_mortes); e nenhum habitante do tipo de AFronteira é a máquina '
+344964            'das mortes com os alfabetos da identidade (a_maquina_das_mortes_nao_testemunha_a_fronteira) [REAL]. De toda máquina de fita, o módulo prova a '
+344965            'parede de quem guarda: para toda máquina e todo polinômio p há um b tal que, na casa dos pombos com b + 1 pombos e b buracos, de comprimento L, a '
+344966            'máquina não vai em p(L) passos de uma fita com no máximo L células a uma fita com tantas células, somando todas as pilhas, quantos são os vetores '
+344967            'da lista depois de b rodadas (quem_guarda_a_sombra_dos_pombos_passa_de_todo_polinomio; o crescimento da fita é tape_growth, do módulo '
+344968            'Pareamento418.Pay, seção 10); a fita começa com a entrada (a_fita_comeca_com_a_entrada), e por isso, para todo habitante do tipo de AFronteira, há '
+344969            'um b em que nenhuma configuração da sua corrida tem na fita tantas células quantos são esses vetores (quem_habita_a_fronteira_nao_guarda_a_sombra) '
+344970            '[REAL]. Limite: a parede dos passos é desta máquina, nesta ordem das letras, e não diz nada de outra máquina: matar as letras noutra ordem ou dar '
+344971            'nomes novos antes de matar é outra máquina; a parede de quem guarda é de quem escreve a lista inteira na fita, uma célula por vetor ao menos: não '
+344972            'diz que não há máquina de relógio polinomial, não diz como decidir sem guardar, e vale para todo habitante do tipo, haja ou não habitante; que o '
+344973            'tempo cota o espaço é [KNOWN]; a cota de Haken (1985) para a resolução em geral é [KNOWN] e não está tipada no kernel; AFronteira segue [OPEN].',
+344974            '[REAL] A cadeia na sombra das mortes, até a fita (módulos Fronteira418.ChainMortesS, Fronteira418.ChainMortesSCanonico, '
+344975            'Fronteira418.ChainMortesSNaMaquina): na cadeia da seção 12 (chainCNF), matando os pivôs na ordem elim, cada escolha de lados deixa na sombra a sua '
+344976            'cláusula final (finalS_mem_mortesS_elim), e escolhas diferentes deixam cláusulas diferentes (finalS_injective): depois dessas n + 1 mortes a sombra '
+344977            'tem ao menos 2^n cláusulas (chain_mortesS_lower, chain_sombra_mortes_lower); a troca da letra i pela letra dim − 1 − i leva o pivô da etapa t ao '
+344978            'índice t (mirror_X, mirror_elim), comuta com cada morte (morteS_shadowMap, mortesS_shadowMap) e guarda o número de cláusulas (card_shadowMap), de '
+344979            'modo que a cadeia com as letras assim trocadas (canonCNF) tem ao menos 2^n cláusulas na sombra depois das n + 1 primeiras mortes na ordem das '
+344980            'letras (chain_mortesS_canonico_lower); essa cadeia é a conversão de uma fórmula crua (canonRaw, canonCNF_eq_comoCNF), cujas letras cabem no '
+344981            'comprimento da entrada (dim_le_tapeL), e as letras que a fita tem a mais não mudam a conta (mortesS_padShadow, sombra_cnf_canonRaw): na fórmula que '
+344982            'a máquina das mortes lê da fita, a sombra depois das n + 1 primeiras mortes tem ao menos 2^n cláusulas (chain_mortesS_naMaquina_lower), e a lista '
+344983            'da máquina depois de n + 1 rodadas tem ao menos 2^n vetores (chain_rodada_length_lower) [REAL]. Limite: é a cota das n + 1 primeiras rodadas desta '
+344984            'máquina, nesta ordem das letras, nesta família; não é cota de tempo para outra máquina.',
+344985            '[REAL] O custo e a ordem das mortes (módulo Fronteira418.OCustoEAOrdemDasMortes): a cadeia com a letra i trocada por dim − 1 − i (cadeiaEspelhada) '
+344986            'é a fórmula crua do item anterior (a_espelhada_e_a_forma_crua); ela tem cláusulas de até três lados (a_espelhada_tem_ate_tres_lados), tem Nome para '
+344987            'n > 0 (a_espelhada_tem_solucao, a_espelhada_decide_verdadeiro), e o seu comprimento na fita é no máximo 20·(n + 1)² (o_comprimento_da_espelhada); '
+344988            'as operações da máquina das mortes nela são ao menos 2^n (as_operacoes_dobram), e, no contrato do Mathlib, se a máquina mortesTM escreve a saída em '
+344989            'm passos, então 2^n ≤ 3·m (os_passos_da_espelhada, pela cota das rodadas do item anterior e por a_rodada_cota_os_passos); para todo expoente c há n '
+344990            'em que ela não escreve a saída em L^c passos (os_passos_passam_de_toda_potencia_na_largura_tres), e não há polinômio p tal que, em toda fórmula com '
+344991            'Nome e de cláusulas de até três lados, a máquina das mortes escreva alguma saída em p(L) passos (nenhum_polinomio_e_relogio_na_largura_tres) '
+344992            '[REAL]. Do outro lado: se a menor letra de uma cláusula nunca é, com o sinal oposto, a menor letra de outra (puraNaOrdem), cada morte na ordem da '
+344993            'fita só apaga cláusulas (a_sombra_so_encolhe), nenhuma rodada tem mais vetores que as cláusulas da entrada (na_ordem_pura_as_rodadas_nao_crescem), '
+344994            'e a máquina escreve a resposta em 400·((L + 1)³)² passos (na_ordem_pura_o_relogio_e_polinomial); a cadeia, nas letras originais, é assim para n > 0 '
+344995            '(a_cadeia_e_pura_na_ordem, na_ordem_original_a_cadeia_sai_em_tempo_polinomial), e a cadeia espelhada é a mesma cadeia com as letras renomeadas por '
+344996            'uma involução (espelhar_duas_vezes). As duas medidas juntas: para todo expoente c há n em que a cadeia sai em 400·((L₀ + 1)³)² passos nas letras '
+344997            'originais e, com as letras em ordem invertida, tendo Nome, não sai em L₁^c passos (a_ordem_e_o_custo) [REAL]. Limite: a cota é da máquina das '
+344998            'mortes, que mata as letras na ordem da fita; não é cota para outra máquina, e não diz que toda fórmula tenha uma ordem boa, nem como achá-la: na '
+344999            'casa dos pombos as mortes, em qualquer ordem, são resolução (as_mortes_sao_resolucao), e toda refutação por resolução dela tem tamanho exponencial '
+345000            '(Haken 1985) [KNOWN], fora do kernel; AFronteira segue [OPEN].',
+345001            '[REAL] As mortes não guardam os três lados (módulo Fronteira418.MortesEmTresLados): há duas cláusulas de três lados (inicial_tem_ate_tres) em que a '
+345002            'morte da primeira letra produz uma cláusula de quatro lados (a_primeira_morte_produz_quatro_lados); a sombra depois de uma morte não fica nas '
+345003            'cláusulas de até três lados (a_sombra_nao_permanece_em_tres_lados) [REAL]: contar as cláusulas de até três lados não cota a sombra.',
+345004            '[REAL] As constantes e os tipos, ligados ao kernel (módulos Fronteira418.QWEN.ConstantesTGL, Fronteira418.QWEN.TiposBase): o acoplamento é betatgl, '
+345005            'lido do acoplamento do kernel, nunca um literal; 0 < β_TGL < 1 em todo acoplamento (β_TGL_pos, β_TGL_lt_one), e no acoplamento construído de α, com '
+345006            '0 < α < e^{−1/2}, vale β_TGL = α·√e (β_TGL_da_emergencia); o bit decideSAT é o da casa: vale verdadeiro se e somente se a fórmula tem Nome, uma '
+345007            'palavra que satisfaz toda cláusula (decideSAT_iff, decideSAT_true_iff, decideSAT_false_iff); o valor de uma cláusula numa palavra é 0 ou 1, e é 1 '
+345008            'se e somente se a palavra satisfaz a cláusula (maxLiteral_mem, maxLiteral_le_one, maxLiteral_eq_one_iff) [REAL].',
+345009            '[REAL] A Lagrangiana, o gap e o dual (módulo Fronteira418.QWEN.ALagrangianaDaTGL): com multiplicadores não negativos, cada termo e a Lagrangiana '
+345010            'são não negativos (termo_nonneg, lagrangiana_nonneg); a Lagrangiana é zero numa palavra se e somente se a palavra satisfaz toda cláusula '
+345011            '(lagrangiana_eq_zero_iff), e uma cláusula violada a põe em ao menos 1 (um_le_lagrangiana); sem Nome ela vale ao menos 1 em toda palavra e com todo '
+345012            'multiplicador do domínio: o gap é 1, uniforme em toda fórmula (o_gap_e_um); o teorema do gap, com o β_TGL do acoplamento, junta as duas faces: com '
+345013            'Nome há par KKT de resíduo zero, e sem Nome a Lagrangiana fica ao menos em β_TGL (com_nome_ha_kkt_de_residuo_zero, teoremaDoGap); o resíduo zero '
+345014            'num par KKT existe se e somente se há Nome (eusounadaEresiduoZero); sem Nome, o dual nos multiplicadores constantes t ≥ 0 vale ao menos 1 + t e não '
+345015            'tem máximo (dual_sem_nome, sem_nome_o_dual_nao_tem_otimo), e com Nome todo multiplicador não negativo é ótimo '
+345016            '(com_nome_todo_multiplicador_e_otimo); o zero do dual em μ = 0 é o bit da fronteira (ponteComDecideSAT) [REAL]. Paredes: numa palavra que satisfaz '
+345017            'toda cláusula, todo μ ≥ 0 cumpre as condições KKT, que não fixam os multiplicadores (kkt_no_nome); a ponte que iguala o Nome a uma cota polinomial '
+345018            'da soma dos multiplicadores nos pares KKT, e a equivalência entre L = 0 e o Nome em todo par KKT, são falsas já na fórmula [[x₀]] '
+345019            '(ponteComDecideSAT_enunciado_original_falha, eusounadaEresiduoZero_enunciado_original_falha), e a conjectura da cota polinomial, assim enunciada, é '
+345020            'falsa (conjecturaCotaPolinomial_falsa) [REAL].',
+345021            '[REAL] A estrela, o peso e o resíduo zero: as paredes e a forma correta (módulos Fronteira418.ParedeEstrela, Fronteira418.PesoEstrela, '
+345022            'Fronteira418.ParedeEusounada, Fronteira418.EusounadaCorrigida): há fórmula com Nome cuja estrela não tem Nome, e a estrela não serve, sem outra '
+345023            'prova, como redução que preserve SAT (estrela_nao_preserva_satisfacao); a satisfação não força o zero da soma ponderada: a recíproca universal é '
+345024            'falsa (ponderada_nao_tem_zero_universal); a equivalência entre L = 0 e o bit verdadeiro não vale para toda solução KKT '
+345025            '(eusounada_universal_e_falso) [REAL]. A forma correta é existencial, sem unicidade: com Nome há solução KKT de resíduo zero, e um zero com '
+345026            'multiplicadores não negativos dá o bit verdadeiro (eusounada_existencial, lagrange_zero_de_decideSAT, decideSAT_de_lagrange_zero) [REAL].',
+345027            '[REAL] A Lagrangiana na fita e o leitor (módulo Fronteira418.QWEN.ALagrangianaDaTGL): o bit que diz se a Lagrangiana tem zero, lido na fórmula da '
+345028            'fita, é decideSAT (zeroDaLagrangiana_eq_decideSAT), e uma máquina de fita do Mathlib com relógio polinomial que o escreva, lendo só a fórmula, '
+345029            'existe se e somente se vale AFronteira; o tipo dessas máquinas é a escrita, AEscrita (a_lagrangiana_na_fita_e_a_fronteira, '
+345030            'a_escrita_e_a_fronteira); com o leitor na fita, a escrita da Lagrangiana está no contrato polinomial do Mathlib '
+345031            '(a_escrita_com_o_leitor_e_polinomial); o leitor existe: para toda fórmula há uma palavra com a qual a escrita é a da Lagrangiana (o_leitor_existe); '
+345032            'e uma máquina com relógio polinomial que, da fórmula, escreva a fórmula com um leitor certo dá AFronteira (a_escrita_do_leitor_fecha, '
+345033            'o_que_falta_e_escrever_o_leitor) [REAL]. O que falta é escrever, a partir só da fórmula e em tempo polinomial, a fórmula com um leitor certo: isso '
+345034            'dá AFronteira (a_escrita_do_leitor_fecha), e, para o leitor do sentido, é o mesmo que ela (decidir_sse_escrever_o_leitor) [REAL]; AFronteira segue '
+345035            '[OPEN].',
+345036            '[REAL] O gerador da TGL na fórmula: o gap é β_TGL por definição, e os passos tendem à parte nos Nomes (módulo Fronteira418.QWEN.ConexaoKMSGKLS, '
+345037            'cujo nome é leitura [ONTO]: nenhum estado KMS nem semigrupo GKLS está tipado no módulo; a ligação do fluxo ao Lindblad da fronteira é o item '
+345038            'seguinte): no espaço das funções das 2^n palavras, com o hamiltoniano diagonal que soma as cláusulas violadas e P o projetor nos Nomes, o gerador G '
+345039            '= β_TGL(P − 1) anula os Nomes e vale −β_TGL no complemento (gerador_anula_os_nomes, gerador_no_complemento); os Nomes são exatamente o núcleo do '
+345040            'gerador: G w = 0 se e somente se P w = w (gerador_anula_so_os_nomes); se G w = μ w com w ≠ 0, então μ = 0 e há Nome, ou μ = −β_TGL e alguma palavra '
+345041            'não é Nome (os_autovalores_do_gerador), e cada vetor |x⟩ da base computacional é autovetor, de autovalor 0 se x é Nome e −β_TGL se não é '
+345042            '(a_base_e_autovetor); o gap é β_TGL por definição, o mesmo em toda fórmula e em todo n, e o enunciado gap ≥ 1/p(n), com p(n) > 0, é só a '
+345043            'positividade dele (gapEspectralPolinomial_iff); a seletora A_C = −H anula exatamente o que mora nos Nomes (a_seletora_anula_so_os_nomes); k passos '
+345044            'v ↦ v + Gv dão Pv + (1 − β_TGL)ᵏ(v − Pv), e os passos tendem a Pv (passo_iterado, o_sinal_negativo_apaga_o_que_nao_e_nome); o fluxo da própria '
+345045            'Lagrangiana, que multiplica cada palavra por 1 − β_TGL elevado ao seu custo, deixa só os Nomes, sem usar P (fluxo_iterado, '
+345046            'o_fluxo_da_lagrangiana_deixa_so_os_nomes) [REAL]. Parede: o projetor nos Nomes lê o Nome: P aplicado à função constante 1 é não nulo se e somente '
+345047            'se há Nome (o_projetor_le_o_nome) [REAL]. O gap é o mesmo em toda fórmula; o vetor tem uma coordenada por palavra, 2^n ao todo, e que o custo '
+345048            'esteja em escrever P, que lê o Nome, é leitura [ONTO]; escrever na fita, com relógio polinomial, o bit que diz se há Nome é a própria AFronteira '
+345049            '(a_lagrangiana_na_fita_e_a_fronteira) [REAL], que segue [OPEN].',
+345050            '[REAL] O fluxo é o passo sem salto do Lindblad da fronteira, e é o peso de Gibbs (módulo Fronteira418.OFluxoEOLindblad): a Lagrangiana sem '
+345051            'multiplicadores é o número de cláusulas violadas, o custoCNF do kernel (a_lagrangiana_sem_multiplicadores_e_o_custo); aplicado k vezes à diagonal '
+345052            'de um estado, o fluxo do item anterior dá a diagonal desse estado depois de k passos sem salto do Lindblad da fronteira, que tem um salto '
+345053            '√β_TGL·K_C por cláusula, com K_C o projetor das palavras que a violam (o_fluxo_e_a_populacao_do_passo_sem_salto, sobre passoDaFormula, do módulo '
+345054            'OPassoEOLindblad, no kernel desde antes): o fluxo é a evolução das populações no ramo sem salto; partindo do vetor de uns, o peso de uma palavra '
+345055            'depois de k passos é exp(−s·c), com c o número de cláusulas que ela viola e s = k·(−ln(1 − β_TGL)): é o peso de Gibbs da fórmula no tempo s '
+345056            '(o_fluxo_e_o_peso_de_gibbs); a soma desses pesos é a partição da casa nesse tempo e é o traço do estado depois de k passos sem salto, partindo da '
+345057            'identidade (a_soma_do_fluxo_e_a_particao, a_soma_do_fluxo_e_o_traco); com k > n·ln 2/β_TGL, há Nome se e somente se essa soma é ao menos 1 '
+345058            '(no_fluxo_bastam_passos_lineares, que é bastam_passos_lineares, do módulo OPassoEOFim, no kernel desde antes, dito no fluxo) [REAL]. Limite: o ramo '
+345059            'sem salto não preserva o traço, e o gerador completo devolve no salto o que o passo tirou (o_passo_sem_salto_e_o_que_o_salto_devolve, do módulo '
+345060            'OLindbladDaFronteiraEmH4, no kernel desde antes); que o peso de Gibbs seja um estado KMS é o caso geral do módulo FiniteTomita, no kernel desde '
+345061            'antes, não instanciado aqui; os passos são lineares em n, e cada passo age sobre os 2^n pesos de uma vez: contar passos do fluxo não é contar '
+345062            'passos de fita. AFronteira segue [OPEN].',
+345063            '[REAL] A Hessiana nos negativos e o mapa dos bloqueios (módulos Fronteira418.QWEN.ADagonalDosNegativos, Fronteira418.QWEN.MapaDeBloqueios): a '
+345064            'Hessiana da extensão multilinear da Lagrangiana, restrita às letras que aparecem negadas, é escrita com diagonal zero, porque a extensão '
+345065            'multilinear é afim em cada letra [KNOWN], e, fora da diagonal, com a diferença mista das duas letras (a_diagonal_e_zero, '
+345066            'diagonalNegativos_naoNegativa); na cláusula ¬x₀ ∨ ¬x₁, com multiplicadores nulos, a diferença mista das duas letras vale 1 (diferencaMista_do_par) '
+345067            '[REAL]. Parede: nessa cláusula, com multiplicadores nulos, a Hessiana é [[0, 1], [1, 0]] (a_diagonal_e_zero, hessiana_do_par_01, '
+345068            'hessiana_do_par_10), e a forma quadrática, negativa em algum vetor (hessiana_nao_e_semidefinida), vale −2 em (1, −1) [REAL]; que a extensão, por '
+345069            'isso, não é convexa nos negativos é o passo de cálculo [KNOWN]. O mapa junta num termo só os enunciados das sete entradas: o acoplamento entre 0 e '
+345070            '1, a escrita do zero equivalente à fronteira, a Hessiana que não é semidefinida positiva, a casa dos pombos verdadeira sem Nome, a conjectura da '
+345071            'cota refutada, a ponte do dual e o gerador no complemento (o_mapa_em_teorema) [REAL]. Seis entradas estão marcadas como fechadas e uma como [OPEN], '
+345072            'escrever na fita o bit do zero, que é AFronteira; as marcas são postas na lista do mapa, e contagemBloqueios as conta [REAL].',
+345073            '[REAL] A autorredução: do decisor ao escritor do leitor (módulos Fronteira418.PonteDecisorEscritor, Fronteira418.IteracaoDoSentido, '
+345074            'Fronteira418.NomePorIteracao, Fronteira418.ComputabilidadeDoSentido): o leitor do sentido usa o bit decideSAT para escrever, letra a letra, para '
+345075            'cada fórmula com Nome, uma palavra que a verifica (leitorDoSentido_certo), com uma letra por nome da fita (leitorDoSentido_length); uma máquina com '
+345076            'relógio polinomial que escreva, da fórmula, os bits desse leitor dá AFronteira (a_fronteira_se_o_nome_for_polinomial, a_escrita_do_sentido_fecha); '
+345077            'o leitor é a iteração de um passo sobre um estado de três partes: o contador, que limita as iterações; a fórmula residual, que não cresce; e a '
+345078            'pilha de bits, que recebe uma letra por consulta e cuja leitura final, invertida, é o Nome (leitorDoSentido_eq_iteracao, nome_da_iteracao, '
+345079            'bits_iterate_reverse), e um laço polinomial dessa iteração dá AFronteira, sem hipótese sobre famílias de fórmulas '
+345080            '(a_fronteira_se_o_laco_for_polinomial); a transformação entre duas consultas, que fixa uma letra, é recursiva primitiva (fixa_primrec) [REAL]. A '
+345081            'autorredução de SAT é [KNOWN]; aqui ela está escrita para a fita da casa e troca decidir por escrever o leitor, sem habitar AFronteira.',
+345082            '[REAL] A rodada do sentido na fita (módulos Fronteira418.FixaOnTape, Fronteira418.RodadaDoSentido, Fronteira418.ConsultaComEstado, '
+345083            'Fronteira418.ColetaDoSentido, Fronteira418.FiltrosDaResposta, Fronteira418.GuardaResposta, Fronteira418.SeletorBool, Fronteira418.SeletorLista, '
+345084            'Fronteira418.SelecaoEntreMaquinas, Fronteira418.ColetaOnTape): a máquina que fixa uma letra copia cada cláusula, a percorre de trás para a frente, '
+345085            'escreve a cláusula rebaixada e apaga as satisfeitas; ela está no contrato polinomial do Mathlib, em tempo linear, com relógio 8L + 8 no comprimento '
+345086            'L da entrada (fixaOnTape); o prazo polinomial do decisor na consulta residual (letra fixada em verdadeiro) não passa do seu prazo na fórmula '
+345087            'inicial, porque a fórmula fixada não cresce (custo_decisor_da_consulta); a consulta com o estado preservado escreve o bit da consulta seguido do '
+345088            'estado intacto (consultaComEstado), e o passo parcial da rodada, que acrescenta o bit à pilha e escolhe a fórmula fixada, é a parte de dados do '
+345089            'passo do sentido (passoParcial_eq_passoSentido); os dois filtros recuperam, da resposta parcial codificada, a fórmula e o bit da resposta seguido '
+345090            'da testemunha (soFormula_resposta, soBits_resposta), e a varredura da resposta termina exatamente na guarda armazenada (guardaDriver_pass); o '
+345091            'seletor de listas e a seleção entre duas máquinas conservam exatamente a lista escolhida pela guarda (nestedLoopOutput_corpoPacote, '
+345092            'nestedLoopOutput_corpoPacoteFrame), e o seletor booleano roda numa máquina de fita de uma pilha, em tempo constante (muxComputableInPolyTime); a '
+345093            'rodada concreta na fita, com saída e relógio explícitos, depende apenas do decisor polinomial (maquinaDaRodadaConcreta, round_run_concreto): nela o '
+345094            'único passo que não é construído é o decisor [REAL, com o decisor dado].',
+345095            '[REAL] O laço do sentido e o seu relógio (módulos Fronteira418.LoopEmbed, Fronteira418.LoopMachine, Fronteira418.LoopRun, Fronteira418.LoopBound): '
+345096            'a rodada é imersa num controlador de laço que preserva as pilhas externas, inclusive o combustível: o começo da rodada é o seu início imerso, e o '
+345097            'fim vai à checagem com a saída preservada (loopMap_init, loopMap_halt); a máquina de iteração, com combustível externo e recarga ordenada da saída, '
+345098            'começa na fase de carga e termina na lista de parada (starts, ends); o laço completo, com o combustível canônico de n marcas, define a execução com '
+345099            'saída e relógio explícitos (loop_run, loopClock), e, com combustível de no máximo o comprimento da entrada codificada, o relógio é limitado por um '
+345100            'polinômio fixo na entrada inicial, porque a cada rodada a codificação do estado cresce no máximo uma célula: entra um bit, e a fórmula não cresce '
+345101            '(loopClock_le_bound) [REAL, dado o decisor completo]. O decisor completo, uma máquina de fita com relógio polinomial que executa a rodada com '
+345102            'decideSAT, é hipótese do laço, não construção; a composição que entrega o Nome a partir dele é o item seguinte.',
+345103            '[REAL] A composição: decidir é escrever o leitor (módulos Fronteira418.EscritaDoLeitorNaFita, Fronteira418.NCompleto, '
+345104            'Fronteira418.EquivalenciaDaRodada): sobre a rodada, o laço é uma máquina polinomial: a fórmula é empacotada com uma marca de combustível por '
+345105            'símbolo de cláusula, uma marca a menos que o número de nomes da fita, e o laço faz uma rodada por nome (empacotador, marcas_da_formula, laco); os '
+345106            'bits da última rodada, invertidos, são os do leitor do sentido (os_bits_do_laco); compostos o empacotador, o laço, a projeção dos bits e a '
+345107            'inversão, um decisor completo escreve o leitor numa máquina de fita do Mathlib com relógio polinomial, lendo só a fórmula (o_escritor_do_leitor), e '
+345108            'um decisor polinomial do bit, posto na rodada concreta, também o escreve (o_decisor_escreve_o_leitor); logo AFronteira vale se e somente se uma '
+345109            'máquina polinomial escreve o leitor (decidir_sse_escrever_o_leitor), e a escrita da Lagrangiana tem máquina se e somente se o leitor é escrito '
+345110            '(a_escrita_sse_o_leitor_escrito) [REAL]. Por uma segunda montagem, com o pacote linear e consultas a mais, que não prejudicam a testemunha, o '
+345111            'leitor estendido é certo sem depender do decisor (leitorEstendido_certo), e, dado um decisor completo, a sua escrita dá AFronteira '
+345112            '(a_fronteira_se_a_rodada_for_dada) [REAL]. Parede: o decisor completo existe se e somente se vale AFronteira: uma decisão polinomial produz a '
+345113            'rodada, e uma rodada polinomial produz a fronteira (a_fronteira_equivale_a_rodada) [REAL]. A rodada polinomial não é hipótese mais fraca que a '
+345114            'fronteira: é a autorredução de SAT, decisão ⇔ busca [KNOWN], agora inteira na fita; a composição não constrói o decisor, e AFronteira segue [OPEN].',
+345115            '[REAL] A tríade da fronteira (módulo Fronteira418.Fronteira): os vetores centrais da luz são os invariantes do relógio modular '
+345116            '(luz_e_o_referente_invariante); a transição completa abre o sinal nas duas faces e a referência o conserva (transicao_completa); uma simulação '
+345117            'polinomial dá AFronteira (simulacao_TM2_polinomial), e a tríade com essa simulação a fecha (triade_fecha_fronteira) [REAL, condicional à '
+345118            'simulação]. Paredes: a apresentação exaustiva não preenche a simulação polinomial (nao_simulacao_exaustiva), e não há tríade exaustiva '
+345119            '(nao_existe_triade_exaustiva) [REAL]. Só o campo da simulação produz AFronteira; a invariância e a reconstrução, sozinhas, não pagam transições, e '
+345120            'a tríade não é prova incondicional.',
+345121            '[REAL] Uma transição completa (módulo Fronteira418.UmaTransicao): se cada passo de uma fonte de um ciclo é realizado por um número positivo e '
+345122            'polinomialmente limitado de transições reais da fita, o tempo fica limitado (tempo_uma_transicao) e vale AFronteira (uma_transicao_fecha) [REAL, '
+345123            'condicional]. Parede: a máquina exaustiva não tem essa realização (nao_uma_transicao_exaustiva) [REAL]. A definição não fornece a fonte nem o '
+345124            'salto.',
+345125            '[REAL] O psibit como fonte, e o envio (módulos Fronteira418.PsibitFonte, Fronteira418.PsibitEnvio): a travessia do psibit é idempotente e forma uma '
+345126            'fonte com um ciclo (fonte_psibit_tem_um_ciclo), e o retorno é o colapso do estado (retorno_psibit) [REAL]; o envio inscreve a fórmula com peso '
+345127            'admissível (envio_peso_admissivel, retorno_envio_00), e quando ln 2/β < m, há Nome se e somente se 1/2^n ≤ a entrada 00 do retorno '
+345128            '(leitura_exata_decide_SAT, leitura_exata_decide_formula) [REAL]. A soma normalizada percorre o cubo das 2^n palavras e não é computável no módulo; '
+345129            'a sua implementação e o salto na fita seguem [OPEN].',
+345130            '[REAL] O psibit quantizado e a razão (módulos Fronteira418.PsibitQuantizado, Fronteira418.PsibitRazao): n + 3 bits da resposta bastam para decidir '
+345131            '(resposta_psibit_precisao, resposta_psibit_decide, resposta_psibit_bits, resposta_psibit_formula_decide, resposta_psibit_conta); a razão de dois '
+345132            'retornos é a razão do feixe (retorno_envioTempo_00, razao_psibit_eq), e com erro ≤ 2β/5 há Nome se e somente se 1 − 3β/5 < z (razao_psibit_decide, '
+345133            'razao_psibit_formula_decide) [REAL, sob a leitura dada]. Produzir os bits ou z em tempo polinomial a partir só da fórmula segue [OPEN].',
+345134            '[REAL] O envio da fita em células e o pacote (módulos Envio418.Packet, Envio418.Robust, Envio418.Bank): a fórmula num estado 2×2 com endereço em '
+345135            'base 8 guarda o Nome (name_kept), com armazenamento linear (linear_storage) e o estado antes e depois da travessia (before, after); toda leitura a '
+345136            'menos de 1/5 é comum a todas as fórmulas, e nenhuma função de leitura nessa tolerância decide o envio empacotado (common_reading, '
+345137            'packed_obstruction); o envio robusto, três células por símbolo, recupera a fita (robust_tape) [REAL]. O banco de células lê a fita e a etiqueta '
+345138            '(read_valid, bank_end), e transporta um relógio polinomial já dado para a transição (realize_bank) [REAL, sob o relógio dado]; o banco não produz o '
+345139            'relógio.',
+345140            '[REAL] O pulso, os saltos e o alcance (módulos Envio418.Pulse, Envio418.ClockBridge, Envio418.Scope): o pulso vale 1 enquanto a máquina não para, e '
+345141            'ter o pulso com relógio é ter a simulação (timed_iff_watch), e AFronteira equivale a existir máquina com relógio (frontier_iff_timed); o primeiro '
+345142            'salto existe sempre, o segundo salto equivale ao relógio (second_jump), as três vistas coincidem (three_views), e AFronteira equivale a existir '
+345143            'máquina e polinômio com o segundo salto em toda fórmula (frontier_exact) [REAL]. A tríade, dado o certificado de luz, equivale ao relógio '
+345144            '(triad_exact); na exaustiva só o primeiro salto existe (first_only); o envelope de erro é exato, 20e² < 1 (exact_envelope) [REAL]. São '
+345145            'reformulações: fornecer o pulso já é conhecer a cota.',
+345146            '[REAL] O ganho, a resposta e a leitura de β (módulos Vao418.Gain, Vao418.Response, Vao418.ReadBeta): o ganho amplificado é 1 − (1 − b)^m '
+345147            '(gain_identity); com m > ln 2/β, (1 − β)^m < 1/2 (half_block), e o relógio m·(n + 2) contrai as 2^n palavras (geometric_clock); a retenção '
+345148            'normalizada separa, com Nome abaixo de 1/5 e sem Nome acima de 1 (normalized), e uma leitura z a menos de 1/5 decide no corte fixo 7/10 '
+345149            '(fixed_cut); a razão de duas avaliações tem sensibilidade separadora (sensitivity), e existe um bloco m, que depende só de β, válido para toda '
+345150            'fórmula (one_block_for_every_input) [REAL; as decisões sob a leitura z]. Obter z, razão de duas somas de 2^n termos, segue [OPEN].',
+345151            '[REAL] A peneira, a calibração e a contagem (módulos Vao418.Sieve, Vao418.Stable, Vao418.Digital): a peneira extrai o número de soluções de d + 1 '
+345152            'amostras com erro ≤ 1/8 quando n + 3 ≤ tri(d) (count_error); com erro ≤ 1/64 em cada amostra, o arredondamento recupera o número de modelos '
+345153            '(recover), e na fita o bit é 1/2 < peneira (decide_on_tape); a calibração finita do parâmetro e a recorrência inteira dão a mesma contagem '
+345154            '(finite_calibration, integer_count) [REAL, sob amostras com o erro dado]. Cada amostra é soma de até 2^n termos; adquiri-las com o erro pedido '
+345155            'segue [OPEN].',
+345156            '[REAL] A margem do feixe e o limite da tolerância (módulo Vao418.SharpPR): com erro ≤ 2b/5, há Nome se e somente se 1 − 3b/5 < z (pr_gain) [REAL, '
+345157            'sob a leitura dada]; com tolerância b/2, nenhum limiar decide SAT em todas as fórmulas de n letras (pr_midpoint_impossible) [REAL]. A margem fica '
+345158            'entre 2b/5, que basta, e b/2, que não basta.',
+345159            '[REAL] Os saltos e o observador adaptativo (módulos Vao418.Jumps, Vao418.Adaptive): na trajetória da máquina, a primeira repetição fixa a parada '
+345160            'real (first_repeat), e se cada passo de uma máquina fonte é um salto de 1 a q passos de fita, o relógio é o da fonte vezes q (simulation_time); com '
+345161            'um observador que decai a cada passo vivo, o relógio fica limitado (adaptive_bound), e se o observador vale para toda fórmula com bits e passo '
+345162            'polinomiais, há máquina polinomial (bounded_machine) e vale AFronteira (conditional_frontier) [REAL, sob o observador e o salto]. O observador para '
+345163            'toda entrada é hipótese [OPEN].',
+345164            '[REAL] As duas leituras e a margem do verbo (módulos Verbo418.TwoReadings, Verbo418.Margin, Verbo418.OpenFlow): a razão do feixe é ≥ 4/5 com Nome e '
+345165            '≤ 1/2 sem Nome (two_readings); uma leitura a menos de 3/20 decide (robust_reading), e na dinâmica de meia-vida a razão das respostas é essa razão '
+345166            '(dynamic_decision); com Nome a razão passa de 9/10, e a margem constante decide no corte 7/10 (constant_margin); no fluxo de defasagem de duas '
+345167            'faces calibrado por τ(a − b)²/2 = ln 2, a leitura de precisão 1/5 da razão das respostas decide (open_discriminant) [REAL, sob a leitura dada]. O '
+345168            'fluxo de duas faces preserva o traço, o termo cruzado decai por e^(−tΔ²/2), com Δ = a − b (gap_law), um termo cruzado não nulo identifica (a − b)², '
+345169            'não o sinal (identifiable), e a meia-vida é a calibrada (half_life) [REAL]. O 1/2 do feixe não é o valor de β.',
+345170            '[REAL] O custo binário, o relógio cru e a resposta na fita (módulos Verbo418.BinaryCost, Verbo418.RawClock, Verbo418.TapeResponse): o bit é a '
+345171            'comparação de dois inteiros de n + k·|φ| bits (int_decision); os dois registradores ficam abaixo de 2^(L² + 4L + 4), a comparação é decideSAT '
+345172            '(same_output, register_bits), e AFronteira equivale a existir máquina polinomial para essa comparação (exact_target) [REAL]. A fórmula da fita vai '
+345173            'à forma tipada sem perder o Nome (tape_sat), e um dígito em oitavos a menos de 1/5 da razão dá o bit (output_from_response) [REAL, sob o dígito '
+345174            'dado]. Calcular os registradores é soma sobre 2^L palavras [OPEN].',
+345175            '[REAL] O medidor, a grade e o relógio do verbo (módulos Verbo418.Meter, Verbo418.Grid, Verbo418.VerboClock): um medidor de faixa finita que '
+345176            'acompanha as configurações reais dá máquina polinomial e AFronteira (frontier_of_meter); a grade inteira, com metade a cada q passos, também '
+345177            '(grid_machine); a taxa sai de um termo cruzado não nulo (identify_rate), a parte fixa sozinha não marca a primeira parada (fixed_cannot_time), e um '
+345178            'acoplamento local que incorpora a configuração no fluxo dá AFronteira (frontier_from_flow) [REAL, sob o medidor, a grade ou o acoplamento]. '
+345179            'Paredes: para o decisor exaustivo, nenhum medidor polinomial nem grade polinomial vale (exhaustive_obstruction, grid_exhaustive_obstruction) '
+345180            '[REAL]. As hipóteses para uma máquina real seguem [OPEN].',
+345181            '[REAL] As três dobras: os cortes, o toro e o meio-tempo (módulo Fronteira418.AsTresDobras): o peso de uma palavra depois de k cortes de fator r é r '
+345182            'elevado a k vezes o número de cláusulas que ela viola (peso, sobre custoCNF, no kernel desde antes); os cortes formam semigrupo '
+345183            '(os_cortes_sao_semigrupo), nas palavras de custo zero o corte não tira nada (na_borda_o_corte_nao_tira), e fora delas, com 0 ≤ r ≤ 1, o peso depois '
+345184            'de k cortes é no máximo r^k (fora_da_borda_o_corte_tira); o cubo das palavras tem 2^n pontos, e o feixe é a soma dos pesos de todas elas '
+345185            '(o_toro_tem_dois_a_n_pontos, o_toro_num_tempo); o meio-tempo ln 2/β divide ao meio (meioTempo, o_meio_tempo_divide_ao_meio), e com n + 1 '
+345186            'meios-tempos de cortes, isto é, (n + 1)·ln 2 ≤ β·k, vale 2^n·(1 − β)^k < 1 (os_meios_tempos_em_cortes, o_meio_tempo_paga_a_entropia); então, para '
+345187            'toda taxa β com 0 < β ≤ 1, o feixe de fator 1 − β é ao menos 1 se e somente se há Nome, e a sua parte inteira é o número de Nomes (as_tres_dobras) '
+345188            '[REAL]. Parede: a leitura que compara o feixe com 1 acerta toda fórmula de n letras se e somente se 2^n·r^k < 1 (o_meio_tempo_e_exato); com menos '
+345189            'cortes, a cláusula vazia, que não tem Nome, passa da leitura (sem_a_entropia_paga_a_leitura_erra) [REAL]. Parede da fita: o feixe soma 2^n pesos; '
+345190            'escrever na fita, com relógio polinomial e recebendo só a fórmula, o bit que essa leitura dá é o mesmo que AFronteira '
+345191            '(as_tres_dobras_na_fita_e_a_fronteira, que é a_hipotese_na_fita_e_a_fronteira, do módulo OPrecoDoReconhecimento, no kernel desde antes) [REAL]. Que '
+345192            'o corte seja o passo 1 − β sobre cada cláusula violada, que a borda sejam os Nomes, que o toro seja o cubo das palavras e que cada meio-tempo grave '
+345193            'um bit de entropia é a leitura do módulo [ONTO]; a taxa β deste módulo é um real qualquer com 0 < β ≤ 1, e o módulo não a liga a β_TGL; o número de '
+345194            'cortes é linear em n, e o custo de fita de ler o toro num tempo é a fronteira; AFronteira segue [OPEN].',
+345195            '[REAL] O ótimo e o perfeito: a fração das cláusulas e a probabilidade de acerto (módulo Fronteira418.OOtimoEOPerfeito): contando as cláusulas que '
+345196            'uma leitura cumpre, com a mesma conta do verificador da fita (satisfeitas, tudo_cumprido), numa fórmula sem cláusula vazia uma das duas leituras '
+345197            'constantes cumpre ao menos metade das cláusulas (a_metade_e_garantida); para toda fração a/b menor que um há fórmula sem Nome com uma leitura que '
+345198            'cumpre ao menos a/b das cláusulas (o_otimo_nao_e_o_nome; em 988/1000, o_otimo_de_noventa_e_oito_e_oito_nao_e_o_nome); para 0 < a ≤ b, a fórmula '
+345199            'acolchoada, com a cópias da fórmula e (b − a)·m cláusulas vazias, m o número de cláusulas (acolchoa, de b·m cláusulas, comprimento_acolchoa), tem '
+345200            'leitura que cumpre ao menos a/b das suas cláusulas se e somente se a fórmula tem Nome (o_limiar_e_o_nome; em 988/1000, '
+345201            'o_limiar_de_noventa_e_oito_e_oito), e o bit desse limiar é decideSAT (o_bit_do_limiar_e_o_decideSAT) [REAL]: decidir se o ótimo chega a uma fração '
+345202            'fixa é decidir o Nome. Num procedimento com moeda, que propõe uma leitura para cada lance de um tipo finito, o lance que passa no verificador da '
+345203            'fita dá Nome (acha, sem_falso_positivo); se, numa fórmula com Nome, no máximo 12 de cada 1000 lances não acham, a resposta de k lances (repete) '
+345204            'erra em no máximo uma fração 2^(−6k) das sequências de lances, e numa fórmula sem Nome não erra em nenhuma (a_repeticao_apaga_o_erro, com '
+345205            'sem_nome_nunca_erra e as_falhas_caem) [REAL, sob a hipótese dos lances]. Parede: a resposta constante sim acerta 988 de 1000 fórmulas de uma '
+345206            'amostra, a resposta constante não acerta 988 de 1000 de outra, e o bit muda entre a fórmula vazia e a cláusula vazia '
+345207            '(o_acerto_medio_depende_da_amostra) [REAL]: acerto médio, sem dizer em quais fórmulas, não é decisão. Limite: nenhuma máquina de fita é escrita '
+345208            'neste módulo, nem para o limiar nem para a repetição, e a escrita do acolchoamento na fita não está tipada; que garantir em tempo polinomial mais '
+345209            'de 7/8 das cláusulas nas fórmulas de três lados com Nome já seja NP-difícil (Håstad 2001) e que um procedimento polinomial com moeda que ache o '
+345210            'Nome com chance fixa ponha NP em RP são [KNOWN] e não estão tipados no kernel; a pergunta com moeda não é AFronteira, que pede máquina sem moeda; '
+345211            'AFronteira segue [OPEN].',
+345212            '[REAL] A cota inferior da exaustiva (módulo Residuo418.ActualSteps): para a máquina exaustiva fixa, numa fórmula sem Nome, os passos reais são ≥ '
+345213            '2^L, com L o comprimento da codificação (actual_lower, paid_lower) e ficam entre essa cota e o tempo da máquina (actual_sandwich); nenhum polinômio '
+345214            'limita essa máquina em todas as fórmulas (no_polynomial_clock); todo decisor polinomial seria outra apresentação (distinct_presentation) [REAL]. A '
+345215            'cota é dessa máquina; nada diz de outra máquina, e não refuta AFronteira.',
+345216            '[REAL] O espaço, as visitas e a mesma entrada (módulos Residuo418.Space, Residuo418.Returns, Residuo418.Meeting): a exaustiva usa no máximo 2|w| + '
+345217            '1 células de pilha em toda configuração alcançada, inclusive em entrada malformada (space_bound); numa fórmula sem Nome, a lente da zona toma só '
+345218            'dois valores e visita a zona 1 ao menos 2^L vezes (two_bins, exponential_visits); na mesma entrada, pilha linear convive com 2^L passos '
+345219            '(stack_and_time), e numa família em que o leitor podado é imediato a exaustiva ainda gasta 2^L (same_input) [REAL]. Espaço linear não dá tempo '
+345220            'polinomial.',
+345221            '[REAL] A bacia (módulo Residuo418.Basin): AFronteira equivale a um campo limitado de posições distintas e de visitas por posição, ambos polinomiais '
+345222            '(frontier_iff, height_iff); o tempo é o produto do campo pelas visitas (time_product); um bilhete local que separa as visitas dá AFronteira '
+345223            '(local_ticket_suffices) [REAL; o último sob o espaço, o tamanho e o bilhete]. As equivalências reescrevem AFronteira; o bilhete não está construído '
+345224            '[OPEN].',
+345225            '[REAL] A máquina de cinco pilhas (módulos TM2Ativa418.Machine, TM2Ativa418.Cells, TM2Ativa418.Survey, TM2Ativa418.Search): a máquina de cinco '
+345226            'pilhas varre os sinais e o contador só paga acarretos nas posições livres (varredura, rodada); o posto do contador é < 2^count (rank_lt); a '
+345227            'varredura de preparação monta a tabela em 2L + 1 passos (survey_result); um incremento custa ≤ |d| + 1 passos (carry), e n candidatos custam n '
+345228            'vezes um custo por candidato (search) [REAL].',
+345229            '[REAL] A capacidade e a massa (módulos TM2Ativa418.Capacity, TM2Ativa418.MassBound): se há Nome, ele está entre as preenchidas da tabela '
+345230            '(complete); os índices mistos são no máximo a raiz inteira de L (capacity), porque cada índice misto custa dois marcadores e duas cadeias na '
+345231            'entrada (mixed_weight) [REAL].',
+345232            '[REAL] O leitor de cinco pilhas (módulo TM2Ativa418.Reader): a máquina é um decisor real de decideSAT no contrato do Mathlib (solver, execution), '
+345233            'com relógio ≤ 2^r·(6L + 4) + 8L + 10, r a raiz inteira de L (clock_upper) [REAL]. O relógio é subexponencial, não polinomial.',
+345234            '[REAL] A barreira, a família e os gêmeos (módulos TM2Ativa418.Lower, TM2Ativa418.Barrier, TM2Ativa418.Family, TM2Ativa418.Twins): a busca longa '
+345235            'custa o prefixo inteiro (long_search); numa fórmula sem Nome, 2^largura ≤ relógio (clock_lower); na família dos pares contraditórios, nenhum '
+345236            'polinômio limita o relógio (no_polynomial), e não há realização de uma transição para esse leitor (no_realization); a família vence todo polinômio '
+345237            '(beats); nos gêmeos com Nome, a ordem do contador custa 2^n (high_cost), e ser satisfazível não ajuda (sat_alone_loses) [REAL]. Valem só para esse '
+345238            'leitor.',
+345239            '[REAL] Cedo, critério e pontos de controle (módulos TM2Ativa418.Early, TM2Ativa418.Criterion, TM2Ativa418.Checkpoints, TM2Ativa418.Bench): o '
+345240            'relógio é limitado pelo trabalho até o primeiro acerto (early_upper), e esse acerto cedo é necessário (early_necessary); o salto polinomial '
+345241            'equivale ao acerto cedo em polinômio de candidatos (criterion), e se a primeira atribuição satisfaz, 14L + 14 passos bastam (first_success); com '
+345242            'largura logarítmica, o relógio é polinomial e há ponto de controle (bounded_ticks, polynomial_checkpoint) [REAL, sob a largura]; a saída parada '
+345243            'coincide com as leituras do psibit (absolute_output, ratio_output) [REAL, sob calibração]. TM2Ativa418.Bench só define a execução com combustível, '
+345244            'sem teorema. O acerto cedo em polinômio não está mostrado em nenhum domínio sem hipótese [OPEN].',
+345245            '[REAL] O pareamento e a rede protegida (módulos Pareamento418.Pairing, Pareamento418.Network, Pareamento418.Split): a rede protegida tem tamanho '
+345246            'polinomial (network_bound); a palavra a satisfaz se e somente se os dois lados do corte coincidem (exact_pair); o leitor por camadas é correto '
+345247            '(sound), e o livro é limitado por baixo e por cima (ledger_lower, ledger_upper); em toda ordem há um corte mediano que separa t pares (split_order) '
+345248            '[REAL; a cota de cima sob uma cota das camadas]. Pareamento418.Network só define a rede.',
+345249            '[REAL] A parede em toda ordem (módulo Pareamento418.AllCuts): para toda renomeação das letras, a rede protegida é satisfazível e há um corte com ao '
+345250            'menos 2^t registros e livro ≥ 2·2^t (every_order); a parede vale em toda ordem (pr_wall); nenhum polinômio do tamanho da fórmula limita os restos '
+345251            'em alguma ordem lida de cada fórmula: o alvo em alguma ordem é refutado (no_order) [REAL]; para todo polinômio há uma fórmula cujo livro e cujo '
+345252            'custo, em toda ordem, o excedem (clock_obstruction) [REAL]. Vale para o leitor por camadas; não refuta AFronteira nem toca outra máquina.',
+345253            '[REAL] A poda viva e o que ela paga (módulos Pareamento418.Pruning, Pareamento418.Pay): o leitor vivo é o empacotamento do passo iterado '
+345254            '(live_trace) e tira só um registro por camada (live_count); na rede protegida há um corte com 2^t registros vivos (pruned_cut); toda máquina de '
+345255            'fita que guarda todos os registros vivos de uma vez precisa de mais de p(tamanho) passos numa fórmula, para todo polinômio p e toda ordem '
+345256            '(tape_wall) [REAL]. A parede é de quem guarda todos os registros vivos.',
+345257            '[REAL] As guardas de razão e o índice (módulos Pareamento418.RatioGuard, Pareamento418.DigitalGuard, Pareamento418.Integrated): com uma leitura z a '
+345258            'menos de β/4 da razão, a guarda decide (ratio_correct) dentro de um prazo da ordem de n ln 2/β (adaptive_ratio); a versão em inteiros decide com '
+345259            'registradores de w bits (digital_correct) e quantiza a leitura (quantize); um índice só decide (one_index), e o primeiro índice que decide coincide '
+345260            'com o relógio do pareamento (pairing_clock) [REAL, sob leituras calibradas]. A leitura calibrada é hipótese; o custo de obtê-la não está dado '
+345261            '[OPEN].',
+345262            '[REAL] As quatro leituras, a parada física e o primeiro fecho (módulos Pareamento418.Compare, Pareamento418.PhysicalStop, '
+345263            'Pareamento418.Tetelestai): o corte na fita é n com Nome e o tempo de fecho sem Nome (pr_cut), e quatro leituras coincidem (four_readings) [REAL, '
+345264            'sob o pagamento dado]; a configuração não muda se e somente se a máquina parou (no_change_iff_halt), e a saída é verdadeira se e somente se a '
+345265            'partição no tempo de parada é ≥ 1 (terminal_partition); o primeiro fecho vem antes do número de nomes da fita (first_close), o veredito é o sinal e '
+345266            'a partição (paired_reading), e no leitor de cinco pilhas o custo por observação é 2^largura menos o salto (tape_cost_per_observation) [REAL]. As '
+345267            'partições têm 2^n termos; nenhum desses módulos dá custo polinomial.',
+345268            '[REAL] O corte unário e a lente inteira (módulos Cota418.CorteUnario, Cota418.LenteInteira): com índices em unário, a largura de todo corte cabe na '
+345269            'raiz de 2L (width_sqrt), e o leitor residual lê o bit na camada L com relógio ≤ (L + 1)(1 + 2^s), s a raiz de 2L (residual_clock, '
+345270            'decision_and_clock); o contador do leitor gasta no máximo esse orçamento (unary_budget); a imagem inteira da partição é exata (exact_image), o '
+345271            'limiar inteiro decide (integer_threshold), e o dígito mais alto é o número de soluções (top_digit) [REAL]. O relógio é subexponencial, não '
+345272            'polinomial; calcular a imagem é soma sobre 2^n palavras.',
+345273            '[REAL] O par, a árvore e a orientação (módulos Residuo418.Pair, Residuo418.Orient): há Nome se e somente se uma das duas faces fixadas da letra tem '
+345274            'Nome (project_name), e a árvore das guardas com folha exata decide (total) [REAL, sob folha exata]; recolorir cada letra pela primeira ocorrência '
+345275            'preserva o Nome (painted_name) e não depende da cor de partida (orient_invariant) [REAL]. A orientação não limita custo.',
+345276            '[REAL] As guardas gulosas, o limite e o livro (módulos Residuo418.Guard, Residuo418.Limit, Residuo418.Fee): as guardas gulosas deixam a fórmula de '
+345277            'dois lados (guards_work) e ficam a no máximo três vezes a menor cobertura (near_optimal); na família difícil, toda cobertura tem ao menos n letras '
+345278            '(minimum_large) e o pagamento é ≥ 2^n − 1, para todo preço por folha (guard_limit); o pagamento é limitado pela cobertura, com 2^(3|h|) folhas '
+345279            '(paid), e é polinomial com cobertura logarítmica (log_paid) [REAL; as cotas de cima sob a cobertura dada]. A cobertura pequena para toda fórmula '
+345280            'não está mostrada [OPEN].',
+345281            '[REAL] A listra, o espelho e o caso duro (módulos Residuo418.Peel, Residuo418.Mirror, Residuo418.Cases): uma atribuição parcial em listra cobre os '
+345282            'blocos e remove a parede das guardas na família difícil (peel_blocks); espelhar a polaridade preserva resposta e tamanho, mas a listra fixa erra e '
+345283            'o pagamento volta a ser ≥ 2^(n+1) − 1 (mirrored_gap); na família dura, de tamanho 9n² + 17n + 36, sem Nome, a regra com orientação e listra paga ≥ '
+345284            '2^n − 1 (hard_bill) [REAL]. Cada parede é da regra na sua família.',
+345285            '[REAL] A dobra, a junção e as duas famílias (módulos Residuo418.Fold, Residuo418.Join, Residuo418.Two, Residuo418.Schedule): quando as duas faces '
+345286            'de uma letra se pareiam, basta ler um filho, e a dobra decide (fold_correct), com conta polinomial se 2^profundidade é polinomial no tamanho '
+345287            '(fold_polynomial); a junção funde ramos dominados e decide (project_correct), com n + 1 nós na família dos grupos (projected_nodes); na família '
+345288            'pareada a dobra tem n + 1 nós, e na simples 2^(n+1) − 1 (paired_nodes, plain_nodes); a ordem das guardas sai sozinha nos grupos (automatic_order), '
+345289            'e os gêmeos separam n + 1 de 2^(n+1) − 1 nós (count_twins) [REAL; a cota polinomial sob a profundidade].',
+345290            '[REAL] O prisma, o projetado, o estável e a tabela (módulos Residuo418.Reader, Residuo418.Projected, Residuo418.Stable, Residuo418.NoTable): o '
+345291            'leitor do prisma decide toda fórmula (decide_fold), com conta limitada por 2^profundidade (prism_bound); o projetado decide toda fórmula sem '
+345292            'hipótese (every_formula) e é polinomial sob a profundidade (projected_polynomial); o núcleo orientado e descascado decide (correct), e na família '
+345293            'dura ainda paga ≥ 2^n − 1 (remaining); o leitor sem tabela decide (reads_all) e remove a parede antiga na família das triplas, em que a rota antiga '
+345294            'custava ≥ 2^(n−1) (old_wall_removed) [REAL; as cotas polinomiais sob a profundidade ou a cobertura]. A profundidade polinomial em geral não está '
+345295            'mostrada [OPEN].',
+345296            '[REAL] O corte de posto pequeno (módulo Residuo418.Cut): no corte de uma família de dois lados há 2^n linhas distintas (rows_distinct), mas o posto '
+345297            'é ≤ n + 1 (small_rank), e a linha máxima basta à projeção existencial (three_measures) [REAL]. Linhas distintas e posto são medidas diferentes do '
+345298            'mesmo corte.',
+345299            '[REAL] A cauda e o resíduo que não se lê do tamanho (módulos Residuo418.Tail, Residuo418.Quick): três fórmulas sem Nome, do mesmo tamanho n² + 6n + '
+345300            '12 e do mesmo custo, têm relógios 1, 3 e 2^(n+2) − 1 na regra de Boole podada (clocks, identical_cost); os seus espectros de partição e de cauda '
+345301            'são iguais (spectra, constant_spectrum), e nenhuma função do tamanho e do custo dá o resíduo (residual_not_determined) [REAL]. Residuo418.Quick é '
+345302            'uma cópia autônoma, que não importa o kernel: redefine a codificação e a regra podada e repete, sobre essas cópias, os teoremas de Residuo418.Tail '
+345303            'até identical_cost, sem os três últimos.',
+345304            '[REAL] O bloqueio relativo (módulo Bloqueio418.Relative): há Nome na união de duas fórmulas se e somente se a cobertura restrita ao domínio da '
+345305            'primeira é menor que esse domínio (domain_gap); uma família de peso abaixo da capacidade, com a mesma cobertura, dá uma palavra que satisfaz '
+345306            '(build_at_capacity) [REAL, sob a família dada]; os produtos independentes são contados (independent_count) [REAL]. A família de peso baixo não está '
+345307            'construída em geral [OPEN].',
+345308            '[REAL] A correção da eliminação (módulos Existencia418.Local, Existencia418.Decide, Existencia418.Tape, Existencia418.Link): a coleta projeta o '
+345309            'balde da letra na sua fronteira (collect_ok), com 2^|s| linhas por tabela de escopo s (keys_count); a resposta da eliminação é haver atribuição que '
+345310            'cumpre toda cláusula (answer_iff), também na leitura em lista de bits (fit, finite_iff); o bit é decideSAT (bit_on_pr), e o comprimento da entrada '
+345311            'na fita é o tamanho unário mais 2 (encoding_size) [REAL]. Existencia418.Execute e Existencia418.Padded só definem as tuplas de execução (trial, '
+345312            'compareUniverse), sem teorema.',
+345313            '[REAL] O livro e as cotas condicionais (módulos Existencia418.Charge, Existencia418.Window, Existencia418.Narrow, Existencia418.Plan): o custo é '
+345314            'polinomial no volume (polynomial_in_volume) e na largura logarítmica (poly_if_narrow); com janela w, a eliminação descendente é exata sem hipótese '
+345315            '(down_exact) e polinomial quando 2^(w−1) é polinomial no tamanho (log_window); nas famílias alinhadas, a largura é ≤ 2 (width_two), e na cadeia '
+345316            'local o volume é ≤ 10n + 1 (same_chain); o esqueleto prevê o volume (forecast), a escolha entre as duas ordens toma a de menor volume (min_volume), '
+345317            'a leitura das duas é exata (both_exact), e com janela estreita o custo pareado é polinomial (paired_window) [REAL; as cotas sob volume, largura ou '
+345318            'janela].',
+345319            '[REAL] A parede densa, a de todas as ordens e o roteador (módulos Existencia418.DenseWall, Existencia418.AllOrders, Existencia418.Three, '
+345320            'Existencia418.Route): na família densa, satisfazível e de dois lados, o custo é ≥ 2^(n−1) (dense_actual) para todo primeiro pivô '
+345321            '(every_first_pivot); se toda dupla de índices coocorre, todo cronograma paga volume ≥ 2^(n−1) (all_orders), e o custo pareado também '
+345322            '(paired_exponential); a família de largura exatamente 3 paga o mesmo (triples_obstruction); o roteador, que lê o fecho de largura 2 nas fórmulas de '
+345323            'dois lados, é correto (route_correct), polinomial nelas (binary_polynomial), e paga ≥ 2^(n−1) nas triplas (explicit_counterfamily) [REAL]. São '
+345324            'paredes deste algoritmo e deste livro, não cotas para SAT.',
+345325            '[REAL] A cadeia: o fecho com 2^n linhas e a eliminação de volume linear na mesma entrada (módulos Existencia418.Chain, Existencia418.ChainCore, '
+345326            'Existencia418.Limits.Chain, Existencia418.Limits.ChainCore, Existencia418.Joint, Existencia418.Reflect, Existencia418.Transfer, '
+345327            'Existencia418.Latest): na família da cadeia, satisfazível, o fecho por resolução truncado em largura 2n tem ≥ 2^n linhas distintas depois de n + 1 '
+345328            'sucessões (actual_round), e todo livro de implicados que as subsuma tem 2^n primos implicados (exponential), com pivô máximo e com qualquer pivô; '
+345329            'as cópias autônomas dão a mesma família de 2^n primos por injeção (injective_prime_family, actual_family) [REAL]. Na mesma entrada '
+345330            '(identical_input), a eliminação descendente tem volume ≤ 10n + 1 e custo polinomial (separation); o espelho dos índices preserva o bit e o custo '
+345331            'barato (same_bit, cheap); a reflexão transfere o volume (active_transfer, planned_chain); com janela logarítmica a eliminação é polinomial '
+345332            '(log_window_on_pr), e a família de pivô máximo separa as duas rotas (maximum_pivot_separation) [REAL]. A parede é da enumeração explícita do fecho '
+345333            'nesta família; a eliminação a lê com volume linear e custo polinomial, nas unidades do livro.',
+345334            '[REAL] A multiplicidade: suporte pequeno, lista enorme (módulos Existencia418.Multiplicity, Existencia418.Pr.Multiplicity): para duas cláusulas '
+345335            'binárias, o fecho truncado em largura 2 tem no máximo 3 linhas distintas (three_only), mas a lista crua tem comprimento ≥ 2^m, m = 2^t, na sucessão '
+345336            't + 2 (raw_length, support_and_list), e no prazo do fecho passa de 2^N, N = 2^26 (at_deadline); com janela w, a decisão sai em um número de rodadas '
+345337            'contado (window_decision) [REAL]. Sem a restrição de pivô, a lista também cresce (raw_multiplicity), com suporte ≤ 27 (support_and_list) [REAL]. '
+345338            'Deduplicar mantém o suporte pequeno; o custo de cada rodada não é passo de fita.',
+345339            '[REAL] O fecho como projeção, em prazo contado (módulos Existencia418.Limits.ReadDeadline, Fecho418.ReadPR, Fecho418.NoCut): o fecho é projeção '
+345340            'idempotente (o_fecho_e_projecao); a cláusula vazia está no fecho se e somente se não há Nome (a_resposta_esta_no_ponto_fixo); a sucessão para '
+345341            '(a_sucessao_para); o fecho truncado é correto para toda fórmula, largura e sucessão (o_fecho_truncado_e_correto); onde o truncamento não corta, o '
+345342            'conjunto saturado sem a vazia tem leitura (o_saturado_sem_vazia_tem_leitura) e a resposta está na sucessão (a_resposta_esta_na_sucessao); a '
+345343            'resposta sai em prazo contado (a_resposta_em_prazo_contado), e nas cláusulas de até dois lados no passo |f| + (2n + 1)² + 1 '
+345344            '(o_triangulo_aberto_em_prazo_contado) [REAL; a completude sob o não corte]. Nas unidades positivas, o não corte exige largura k ≥ n '
+345345            '(positive_units_force_width) [REAL]. Existencia418.Limits.ReadDeadline repete, no seu espaço de nomes, os enunciados dos seis módulos do fecho já '
+345346            'no kernel (OFechoComoProjecao, OFechoTruncado, OFechoCompleto, OFechoInteiro, OPrazoDoFecho, ODoisLadosEmPrazo); Fecho418.ReadPR e Fecho418.NoCut '
+345347            'repetem parte deles. O prazo é polinomial só para k fixo.',
+345348            '[REAL] Os suportes, o tetraedro, a ponte de paridade e a cobertura (módulos Fecho418.Supports, Fecho418.Tetra, Fecho418.Bridge, Fecho418.Covered): '
+345349            'sob o não corte, a sucessão das unidades tem ao menos 2^m cláusulas distintas (many_supports); as quatro restrições XOR sobre seis letras não têm '
+345350            'Nome (tetra_unsat), toda cláusula do fecho truncado em largura 3 contém uma entrada (invariant), e a vazia está no fecho, mas em nenhuma sucessão '
+345351            'truncada (exact_gap) [REAL]. O certificado de paridade local é correto (signal_sound), vê a vazia onde o fecho truncado não vê (strict_gain), e '
 ````

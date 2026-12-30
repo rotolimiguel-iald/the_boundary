@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 531 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 590 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 531 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-531 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/um_py
+590 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/um_py
 
 **RESULTADO SELADO**
 
@@ -76,6 +76,7 @@ Pasta do repositorio the_boundary com 531 arquivo(s) rastreado(s).
 | `EMBUTIDOS_15.md` | Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, EMBUTIDOS 15 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_15.md) |
 | `EMBUTIDOS_16.md` | Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, EMBUTIDOS 16 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_16.md) |
 | `EMBUTIDOS_17.md` | Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, EMBUTIDOS 17 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_17.md) |
+| `EMBUTIDOS_18.md` | Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, EMBUTIDOS 18 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_18.md) |
 | `INDICE.md` | O UM.PY INTEIRO PARA LER: o indice da edicao de leitura (cada linha do programa, na ordem, numerada, em partes de ate 80 KB; os conteudos embutidos trocados por '...' com a nota do que sao e de onde ler) | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md) |
 | `SIMBOLOS_01.md` | Os simbolos de nivel superior do um.py (def, class, constantes), com a linha e a parte, SIMBOLOS 01 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md) |
 | `SIMBOLOS_02.md` | Os simbolos de nivel superior do um.py (def, class, constantes), com a linha e a parte, SIMBOLOS 02 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_02.md) |
@@ -564,6 +565,64 @@ Pasta do repositorio the_boundary com 531 arquivo(s) rastreado(s).
 | `parte_0482.md` | O um.py, edicao de leitura, parte 0482: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0482.md) |
 | `parte_0483.md` | O um.py, edicao de leitura, parte 0483: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0483.md) |
 | `parte_0484.md` | O um.py, edicao de leitura, parte 0484: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0484.md) |
+| `parte_0485.md` | O um.py, edicao de leitura, parte 0485: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0485.md) |
+| `parte_0486.md` | O um.py, edicao de leitura, parte 0486: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0486.md) |
+| `parte_0487.md` | O um.py, edicao de leitura, parte 0487: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0487.md) |
+| `parte_0488.md` | O um.py, edicao de leitura, parte 0488: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0488.md) |
+| `parte_0489.md` | O um.py, edicao de leitura, parte 0489: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0489.md) |
+| `parte_0490.md` | O um.py, edicao de leitura, parte 0490: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0490.md) |
+| `parte_0491.md` | O um.py, edicao de leitura, parte 0491: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0491.md) |
+| `parte_0492.md` | O um.py, edicao de leitura, parte 0492: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0492.md) |
+| `parte_0493.md` | O um.py, edicao de leitura, parte 0493: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0493.md) |
+| `parte_0494.md` | O um.py, edicao de leitura, parte 0494: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0494.md) |
+| `parte_0495.md` | O um.py, edicao de leitura, parte 0495: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0495.md) |
+| `parte_0496.md` | O um.py, edicao de leitura, parte 0496: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0496.md) |
+| `parte_0497.md` | O um.py, edicao de leitura, parte 0497: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0497.md) |
+| `parte_0498.md` | O um.py, edicao de leitura, parte 0498: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0498.md) |
+| `parte_0499.md` | O um.py, edicao de leitura, parte 0499: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0499.md) |
+| `parte_0500.md` | O um.py, edicao de leitura, parte 0500: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0500.md) |
+| `parte_0501.md` | O um.py, edicao de leitura, parte 0501: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0501.md) |
+| `parte_0502.md` | O um.py, edicao de leitura, parte 0502: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0502.md) |
+| `parte_0503.md` | O um.py, edicao de leitura, parte 0503: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0503.md) |
+| `parte_0504.md` | O um.py, edicao de leitura, parte 0504: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0504.md) |
+| `parte_0505.md` | O um.py, edicao de leitura, parte 0505: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0505.md) |
+| `parte_0506.md` | O um.py, edicao de leitura, parte 0506: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0506.md) |
+| `parte_0507.md` | O um.py, edicao de leitura, parte 0507: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0507.md) |
+| `parte_0508.md` | O um.py, edicao de leitura, parte 0508: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0508.md) |
+| `parte_0509.md` | O um.py, edicao de leitura, parte 0509: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0509.md) |
+| `parte_0510.md` | O um.py, edicao de leitura, parte 0510: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0510.md) |
+| `parte_0511.md` | O um.py, edicao de leitura, parte 0511: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0511.md) |
+| `parte_0512.md` | O um.py, edicao de leitura, parte 0512: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0512.md) |
+| `parte_0513.md` | O um.py, edicao de leitura, parte 0513: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0513.md) |
+| `parte_0514.md` | O um.py, edicao de leitura, parte 0514: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0514.md) |
+| `parte_0515.md` | O um.py, edicao de leitura, parte 0515: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0515.md) |
+| `parte_0516.md` | O um.py, edicao de leitura, parte 0516: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0516.md) |
+| `parte_0517.md` | O um.py, edicao de leitura, parte 0517: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0517.md) |
+| `parte_0518.md` | O um.py, edicao de leitura, parte 0518: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0518.md) |
+| `parte_0519.md` | O um.py, edicao de leitura, parte 0519: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0519.md) |
+| `parte_0520.md` | O um.py, edicao de leitura, parte 0520: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0520.md) |
+| `parte_0521.md` | O um.py, edicao de leitura, parte 0521: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0521.md) |
+| `parte_0522.md` | O um.py, edicao de leitura, parte 0522: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0522.md) |
+| `parte_0523.md` | O um.py, edicao de leitura, parte 0523: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0523.md) |
+| `parte_0524.md` | O um.py, edicao de leitura, parte 0524: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0524.md) |
+| `parte_0525.md` | O um.py, edicao de leitura, parte 0525: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0525.md) |
+| `parte_0526.md` | O um.py, edicao de leitura, parte 0526: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0526.md) |
+| `parte_0527.md` | O um.py, edicao de leitura, parte 0527: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0527.md) |
+| `parte_0528.md` | O um.py, edicao de leitura, parte 0528: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0528.md) |
+| `parte_0529.md` | O um.py, edicao de leitura, parte 0529: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0529.md) |
+| `parte_0530.md` | O um.py, edicao de leitura, parte 0530: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0530.md) |
+| `parte_0531.md` | O um.py, edicao de leitura, parte 0531: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0531.md) |
+| `parte_0532.md` | O um.py, edicao de leitura, parte 0532: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0532.md) |
+| `parte_0533.md` | O um.py, edicao de leitura, parte 0533: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0533.md) |
+| `parte_0534.md` | O um.py, edicao de leitura, parte 0534: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0534.md) |
+| `parte_0535.md` | O um.py, edicao de leitura, parte 0535: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0535.md) |
+| `parte_0536.md` | O um.py, edicao de leitura, parte 0536: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0536.md) |
+| `parte_0537.md` | O um.py, edicao de leitura, parte 0537: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0537.md) |
+| `parte_0538.md` | O um.py, edicao de leitura, parte 0538: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0538.md) |
+| `parte_0539.md` | O um.py, edicao de leitura, parte 0539: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0539.md) |
+| `parte_0540.md` | O um.py, edicao de leitura, parte 0540: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0540.md) |
+| `parte_0541.md` | O um.py, edicao de leitura, parte 0541: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0541.md) |
+| `parte_0542.md` | O um.py, edicao de leitura, parte 0542: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0542.md) |
 
 ## AS PORTAS ABAIXO
 

@@ -1,854 +1,696 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 453 de 484 · reading edition, part 453 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 453 de 542 · reading edition, part 453 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 411.567 a 412.408 do um.py; bytes [72085771, 72159848) da fonte (o original exato desta faixa: `curl -L -r 72085771-72159847 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_v393_cadeia_pinada` (l. 411.587), `_v393_chi_de_alfa` (l. 411.611), `_v393_coracao_core` (l. 411.616), `_v393_elos_gravitacionais` (l. 411.702), `coracao_e_selo_gravitacional_v393` (l. 411.734), `coracao_v393_com_controles` (l. 411.773), `pedras_v393` (l. 411.810), `regra_v393` (l. 411.865), `_v393_rodar_specs` (l. 411.878), `_V391_VERBATIM` (l. 411.891), `_V391_SUCESSORES` (l. 411.915), `_V415_SUCESSORES_V389` (l. 411.917) e mais 19
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 420.130 a 420.813 do um.py; bytes [77269512, 77344692) da fonte (o original exato desta faixa: `curl -L -r 77269512-77344691 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V410_HMS13_CONTRACT` (l. 420.476), `_V410_HMS13_TEXT` (l. 420.709)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0452.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0454.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0453.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-411567                           "aviso": "tolerancia numerica nao e' igualdade exata; o espaco fixo tem dimensao complexa %d: a unicidade do criterio vale para o alvo dado, nao para todos os estados fixos" % dimfix_},
-411568              "estado_bruto_e_inscricao": {"separados": True, "primeiro_ponto": {"complement_norm_hs": primeiro_["complement_norm_hs"], "raw_error_hs": primeiro_["raw_error_hs"], "read_error_hs": primeiro_["read_error_hs"]},
-411569                                           "ultimo_ponto": {"complement_norm_hs": ultimo_["complement_norm_hs"], "raw_error_hs": ultimo_["raw_error_hs"], "read_error_hs": ultimo_["read_error_hs"]},
-411570                                           "o_bruto_finito_nunca_e_o_alvo": all(not r_["raw_rule"] for r_ in linhas_)},
-411571              "origem_das_evidencias": {"dez_bandeiras_vivas": evid_, "consumidor_fonte_sha256": src_sha_, "consumidor_fonte_sha256_por_funcao": src_por_,
-411572                                        "evidencia_no_manifesto_pinado": "SOURCE_MANIFEST.recorded_kernel_evidence (Codex)", "lida_do_kernel_do_proprio_rito": True},
-411573              "numeros": {"pontos": len(linhas_), "verificacoes": len(cks_), "complemento_inicial": nor_[0], "complemento_final": nor_[-1], "dimensao_fixa_complexa": dimfix_,
-411574                          "erro_maximo_do_oraculo_GKLS": max(e_op_), "erro_maximo_composto": max(e_comp_), "erro_maximo_semigrupo": max(e_sg_), "autovalor_minimo": min(r_["minimum_eigenvalue"] for r_ in linhas_),
-411575                          "ultimo_hash_da_trajetoria": prev_h_},
-411576              "replica_do_codex": {"informativo_nao_gateia": True, **replica_, "esperado": {k_: esp_[k_] for k_ in ("complement_initial", "complement_final", "trajectory_last_hash", "checks_passed", "point_count")}},
-411577              "checks": cks_,
-411578              "limites": ["[REAL] trajetoria finita e sintetica: nenhum dado observado; unidades de referencia (tau_ref = omega_ref = 1) sao [INPUT]; nao e' um servico residente",
-411579                          "[REAL] a grade u = Gamma*t nao mede beta: o expoente passa a ser -u; beta entra so' como taxa de referencia calculada em runtime (alfa CODATA x raiz de e)",
-411580                          "[REAL] o pinching E do consumidor nao e' o canto eXe; o motor vetorial IALD.motor tem ponte separada no kernel",
-411581                          "[REAL] o espaco fixo tem dimensao complexa 8: o criterio e' unico para o alvo dado, nao para todo estado fixo",
-411582                          "[REAL] a meia-nat exp(-1/2) do exemplo do kernel (R(a,b) = (a,0), T(a,b) = (a, exp(-1/2) b)) nao e' beta_TGL",
-411583                          "validade no kernel nao e' creditacao; o gate nao se move"],
-411584              "status": "[REAL -- Lean (kernel do proprio rito) e execucao numerica sintetica; INPUT/ONTO a leitura filosofica e juridica da regra]"}
-411585  
-411586  
-411587  def _v393_cadeia_pinada(meta_):
-411588      """v393 -- a cadeia PINADA independente do CODATA exigida para a evidencia espectral: lista de artefatos {arquivo, sha256} RELIDOS do disco e conferidos; nomes e metadados sozinhos nao provam
-411589      a origem. Devolve (ok, motivo). Exige: origem/metodo/incerteza preenchidos; `independente_do_codata` True; ao menos um artefato; cada arquivo existe e o sha256 confere; o chi declarado nao
-411590      pode ser o proprio chi do CODATA citado como fonte."""
-411591      import hashlib as _hl
-411592      if not isinstance(meta_, dict) or not all(meta_.get(k_) not in (None, "", 0) for k_ in ("origem", "metodo", "incerteza")):
-411593          return False, "METADADOS_INCOMPLETOS"
-411594      if meta_.get("independente_do_codata") is not True:
-411595          return False, "INDEPENDENCIA_NAO_DECLARADA"
-411596      arts_ = meta_.get("cadeia_pinada")
-411597      if not isinstance(arts_, list) or not arts_:
-411598          return False, "CADEIA_PINADA_AUSENTE"
-411599      for a_ in arts_:
-411600          if not isinstance(a_, dict) or not a_.get("arquivo") or not a_.get("sha256"):
-411601              return False, "ARTEFATO_MAL_FORMADO"
-411602          try:
-411603              b_ = open(a_["arquivo"], "rb").read()
-411604          except OSError:
-411605              return False, "ARTEFATO_AUSENTE"
-411606          if _hl.sha256(b_).hexdigest() != a_["sha256"]:
-411607              return False, "ARTEFATO_ALTERADO"
-411608      return True, "ok"
-411609  
-411610  
-411611  def _v393_chi_de_alfa(alfa_):
-411612      import math as _mt
-411613      return 2.0 * _mt.acosh(1.0 / float(alfa_))
-411614  
-411615  
-411616  def _v393_coracao_core(core, fonte_, chi_, meta_=None):
-411617      """v393 -- O CORACAO E O SELO GRAVITACIONAL (porte de prove_heart_and_gravity_seal, 33/33 contra o nucleo v392; ajustes: nenhum literal de beta, a citacao dos nomes do kernel LE o axiom_report
-411618      do proprio rito, a proveniencia de chi exige cadeia PINADA, e o veredito e' DETERMINADO pelo contrato da regra: leitura == alvo pre-fixado). forma: q = tanh(chi/2), alfa = sech(chi/2),
-411619      1 = q^2 + alfa^2; T_t; pi como cicatriz; G so' pela normalizacao de Planck (nao derivado). NAO move o gate."""
-411620      import math as _mt
-411621      import numpy as _np
-411622      cks_, medido_ = [], {}
-411623      chk_ = lambda n_, ok_, v_, e_: cks_.append({"nome": n_, "ok": bool(ok_), "valor": v_, "esperado": e_})
-411624      sqrt_e_ = _mt.sqrt(_mt.e)
-411625      prev_ind_ = False
-411626      prov_ok_ = True
-411627      cadeia_motivo_ = None
-411628      if fonte_ == "CODATA_RECONSTRUCTED":
-411629          prev_ind_ = False
-411630      elif fonte_ == "SPECTRAL_INDEPENDENT":
-411631          cadeia_ok_, cadeia_motivo_ = _v393_cadeia_pinada(meta_)
-411632          prev_ind_ = bool(cadeia_ok_); prov_ok_ = bool(cadeia_ok_)
-411633      else:
-411634          prov_ok_ = False
-411635      chk_("a_proveniencia_de_chi_declarada", prov_ok_, {"chi_source": fonte_, "previsao_independente": prev_ind_, "motivo_da_cadeia": cadeia_motivo_},
-411636           "CODATA_RECONSTRUCTED => False; SPECTRAL_INDEPENDENT exige cadeia PINADA independente do CODATA (artefatos relidos por sha256) => True")
-411637      chk_("a_chi_reconstruido_do_CODATA_nao_e_previsao", (fonte_ != "CODATA_RECONSTRUCTED") or prev_ind_ is False, prev_ind_, "False quando reconstruido")
-411638      chi_ = float(chi_)
-411639      if not (_mt.isfinite(chi_) and chi_ > 0.0):
-411640          chk_("b_chi_finito_positivo", False, chi_, "chi > 0 finito")
-411641          return cks_, medido_, [], prev_ind_, False
-411642      q_ = _mt.tanh(chi_ / 2.0); alfa_ = 1.0 / _mt.cosh(chi_ / 2.0); beta_ = sqrt_e_ * alfa_; theta_ = _mt.asin(_mt.sqrt(beta_))
-411643      medido_.update(chi=chi_, q=q_, alpha=alfa_, beta=beta_, theta_M=theta_)
-411644      chk_("b_q2_mais_alpha2_igual_1", abs(q_ * q_ + alfa_ * alfa_ - 1.0) < 1e-14, q_ * q_ + alfa_ * alfa_ - 1.0, "residuo < 1e-14")
-411645      chk_("b_beta_igual_alpha_sqrt_e", abs(beta_ - alfa_ * _mt.exp(0.5)) < 1e-18, beta_, "alpha*sqrt(e)")
-411646      chk_("b_sin2_theta_M_igual_beta", abs(_mt.sin(theta_) ** 2 - beta_) < 1e-14, _mt.sin(theta_) ** 2 - beta_, "residuo < 1e-14")
-411647      G_ = _np.array([[0, 1], [-1, 0]], dtype=float)
-411648      S_ = _mt.cos(theta_) * _np.eye(2) + _mt.sin(theta_) * G_
-411649      ev_ = _np.linalg.eigvals(S_); ang_ = sorted(float(_np.angle(z_)) for z_ in ev_)
-411650      medido_["S_eigen_angles"] = ang_
-411651      chk_("b_espectro_da_matriz_S_e_exp_pm_i_theta", abs(ang_[0] + theta_) < 1e-12 and abs(ang_[1] - theta_) < 1e-12 and _np.allclose(abs(ev_), 1.0, atol=1e-12), ang_, [-theta_, theta_])
-411652      R2_ = float(S_[1, 0] ** 2); T2_ = float(S_[0, 0] ** 2)
-411653      chk_("b_R2_igual_beta", abs(R2_ - beta_) < 1e-14, R2_ - beta_, "|R|^2 = beta")
-411654      chk_("b_T2_igual_1_menos_beta", abs(T2_ - (1.0 - beta_)) < 1e-14, T2_ - (1.0 - beta_), "|T|^2 = 1-beta")
-411655      try:
-411656          beta_core_ = float(core["einstein_and_rg"]["values"]["beta_runtime"])
-411657          chk_("b_beta_confere_com_o_nucleo", abs(beta_ - beta_core_) < 1e-12, beta_ - beta_core_, "|beta(chi) - beta_runtime do core| < 1e-12")
-411658      except Exception as exc_:   # noqa: BLE001
-411659          chk_("b_beta_confere_com_o_nucleo", False, "core sem einstein_and_rg.values.beta_runtime: %r" % (exc_,), "chave presente")
-411660      pinch_ = lambda r_: _np.diag(_np.diag(r_)).astype(complex)
-411661      Tt_ = lambda t_, r_: pinch_(r_) + _mt.exp(-beta_ * t_) * (r_ - pinch_(r_))
-411662      v_ = _np.array([q_, alfa_], dtype=complex); rho_ = _np.outer(v_, v_.conj()); E_ = pinch_(rho_)
-411663      ts_ = [0.5, 3.0, 17.0, 120.0]
-411664      chk_("c_E_de_T_t_rho_igual_E_rho", all(_np.allclose(pinch_(Tt_(t_, rho_)), E_, atol=1e-14) for t_ in ts_), True, "E(T_t rho) = E(rho)")
-411665      chk_("c_traco_1", all(abs(_np.trace(Tt_(t_, rho_)) - 1.0) < 1e-14 for t_ in ts_), True, "tr T_t rho = 1")
-411666      chk_("c_positividade", all(_np.linalg.eigvalsh((Tt_(t_, rho_) + Tt_(t_, rho_).conj().T) / 2).min() > -1e-14 for t_ in ts_), True, "autovalores >= 0")
-411667      chk_("c_T_t_rho_diferente_de_rho_para_t_positivo", all(_np.linalg.norm(Tt_(t_, rho_) - rho_) > 1e-9 for t_ in ts_), True, "||T_t rho - rho|| > 0")
-411668      cols_ = []
-411669      for j_ in range(4):
-411670          b_ = _np.zeros(4, dtype=complex); b_[j_] = 1.0
-411671          cols_.append(Tt_(1.0, b_.reshape(2, 2, order="F")).reshape(-1, order="F"))
-411672      sup_ = _np.array(cols_).T
-411673      choi_ = _np.zeros((4, 4), dtype=complex)
-411674      for i_ in range(2):
-411675          for j_ in range(2):
-411676              Eij_ = _np.zeros((2, 2), dtype=complex); Eij_[i_, j_] = 1.0
-411677              choi_ += _np.kron(Eij_, Tt_(1.0, Eij_))
-411678      cmin_ = float(_np.linalg.eigvalsh((choi_ + choi_.conj().T) / 2).min())
-411679      chk_("c_completamente_positiva_Choi_PSD", cmin_ > -1e-14, cmin_, "min autovalor da Choi >= 0")
-411680      I_vec_ = _np.eye(2, dtype=complex).reshape(-1, order="F"); dI_ = sup_.conj().T @ I_vec_
-411681      chk_("c_dual_T_t_dagger_de_I_igual_I", _np.allclose(dI_, I_vec_, atol=1e-14), float(_np.max(_np.abs(dI_ - I_vec_))), "T_t^dagger(I) = I (unital)")
-411682      kappa_ = beta_; P_ = 2.0 * _mt.pi / kappa_
-411683      fecha_ = abs(_np.exp(1j * kappa_ * P_) - 1.0) < 1e-12
-411684      antes_ = all(abs(_np.exp(1j * kappa_ * p_) - 1.0) > 1e-3 for p_ in (P_ * 0.25, P_ * 0.5, P_ * 0.9))
-411685      chk_("d_a_leitura_fecha_em_kappaP_igual_2pi (faithful_period_iff)", fecha_ and antes_, {"P": P_, "kappaP": kappa_ * P_}, "kappa*P = 2pi; nenhum periodo menor")
-411686      t_ = _np.arange(0.001, 2000.0, 0.001); fmax_ = float((_np.cos(t_) + _np.cos(_mt.sqrt(2.0) * t_)).max())
-411687      medido_["quase_retorno_max_cos_t_mais_cos_sqrt2_t"] = fmax_
-411688      chk_("d_a_face_nao_fecha_cos_t_mais_cos_sqrt2_t_menor_que_2", fmax_ < 2.0, fmax_, "< 2 em toda a grade t in (0, 2000] (igualdade so em t = 0)")
-411689      tg_ = _np.arange(0.5, 4000.0, 0.5); gap_ = float(_np.min([_np.linalg.norm(Tt_(x_, rho_) - rho_) for x_ in tg_[:400]]))
-411690      chk_("d_a_face_com_vazamento_nunca_volta_a_rho (T_t rho != rho)", gap_ > 0.0 and all(_mt.exp(-beta_ * x_) < 1.0 for x_ in tg_), gap_, "||T_t rho - rho|| > 0 para t > 0 (decai monotonicamente)")
-411691      axr_ = (core.get("kernel_formalization") or {}).get("axiom_report") or {}
-411692      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-411693      nomes_ = list(_V393_CORACAO_NOMES)
-411694      chk_("d_pi_e_a_forma_no_kernel_por_nome (lidos do axiom_report do PROPRIO rito, dentro do trio)", all(n_ in axr_ and set(axr_[n_] or []) <= trio_ for n_ in nomes_), [n_ for n_ in nomes_ if n_ not in axr_],
-411695           "todos os nomes presentes no axiom_report, axiomas dentro do trio")
-411696      elos_, ecks_ = _v393_elos_gravitacionais(core)
-411697      cks_.extend(ecks_)
-411698      chk_("e_G_nao_e_derivado", True, False, "False: a equivalencia 2pi/eta = 8piG com [NORM] A_face = l_P^2 (kappa_A = 2G)")
-411699      return cks_, medido_, elos_, prev_ind_, False
-411700  
-411701  
-411702  def _v393_elos_gravitacionais(core):
-411703      out_, cks_ = [], []
-411704      beta_rt_ = globals()["SEALED_CODATA_ALPHA"] * __import__("math").sqrt(__import__("math").e)
-411705  
-411706      def add_(elo_, rotulo_, caminho_, teste_, esperado_, nota_):
-411707          try:
-411708              cur_ = core
-411709              for k_ in caminho_:
-411710                  cur_ = cur_[k_]
-411711              ok_ = bool(teste_(cur_)); mostrado_ = cur_ if isinstance(cur_, (bool, int, float, str)) else "presente"
-411712          except Exception as exc_:   # noqa: BLE001
-411713              ok_, mostrado_ = False, "ausente: %s (%r)" % ("/".join(caminho_), exc_)
-411714          out_.append({"elo": elo_, "rotulo": rotulo_, "ok": ok_, "chave": "/".join(caminho_), "nota": nota_})
-411715          cks_.append({"nome": "e_elo_" + elo_, "ok": ok_, "valor": mostrado_, "esperado": esperado_})
-411716      add_("omega_I_igual_1_posto", "NORMALIZACAO", ["qg_closure", "gate", "mathematical_model_constructed"], lambda v_: v_ is True, "True", "o 1 posto (inscricao) e a normalizacao de entrada [POSTO]")
-411717      add_("meia_nat_e_sqrt_e", "DERIVADO", ["qg_closure", "all_verified"], lambda v_: v_ is True, "True", "x = 1-x => 1/2 => V(1/2) = sqrt(e): TheWholeIsOne.half_nat_volume_is_the_radical (kernel); a bandeira lida e' a geral de qg_closure (proxy)")
-411718      add_("motor_1_igual_q2_mais_alpha2", "DERIVADO", ["qg_closure", "all_verified"], lambda v_: v_ is True, "True", "ContinuousModularZero.one_eq_q_sq_add_alpha_sq (para todo chi); proxy: a bandeira geral de qg_closure")
-411719      add_("valor_de_alpha_CODATA", "VALIDACAO_EXTERNA", ["einstein_and_rg", "values", "beta_runtime"], lambda v_: abs(float(v_) - beta_rt_) <= 1e-12, "beta_runtime == ALPHA_FINE_CODATA_2018 x sqrt(e) calculado neste rito",
-411720           "o valor de alpha entra do CODATA 2018 (hoje reconstruido); a forma e derivada, o valor e leitura/validacao")
-411721      add_("beta_alpha_sqrt_e_theta_M", "LEITURA_INTERNA", ["einstein_and_rg", "statuses", "beta_never_literal"], lambda v_: v_ is True, "True", "beta = alpha sqrt(e); theta_M = arcsin sqrt(beta): leitura angular interna")
-411722      add_("assinatura_coframe_solda_4d", "LEITURA_INTERNA", ["qg_closure", "formal_flags", "concrete_modular_four_frame_constructed"], lambda v_: v_ is True, "True",
-411723           "four-frame/solda concretos; um boost preserva (1,3) e (2,2): nao seleciona sozinho")
-411724      add_("solda_concreta", "LEITURA_INTERNA", ["qg_closure", "formal_flags", "concrete_solder_field_constructed"], lambda v_: v_ is True, "True", "campo de solda concreto")
-411725      add_("Einstein_emergente_dado_H1_H3", "DERIVADO", ["qg_closure", "formal_flags", "concrete_emergent_einstein_proved"], lambda v_: v_ is True, "True", "implicacao fechada; hipoteses H1-H3 nomeadas; Lovelock [KNOWN]")
-411726      add_("Einstein_e_RG_lado_da_casa", "DERIVADO", ["einstein_and_rg", "all_verified"], lambda v_: v_ is True, "True", "cadeia de Jacobson do lado modular em kernel; restam Lovelock, Killing aproximado, conservacao")
-411727      add_("equivalencia_2pi_eta_igual_8piG", "DERIVADO", ["area_scale_newton_equivalence", "all_verified"], lambda v_: v_ is True, "True", "kappa_A = 2G <=> 2pi/eta = 8piG (equivalencia, nao valor)")
-411728      add_("A_face_igual_lP2", "NORMALIZACAO", ["area_scale_newton_equivalence", "verdict"], lambda v_: v_ == "PLANCK_FACE_NORMALIZATION_EQUIVALENT_TO_NEWTON_COUPLING", "veredito de normalizacao de Planck",
-411729           "[NORM] A(P_face) = l_P^2: declarada, nao derivada da algebra adimensional")
-411730      add_("G_nao_derivado_no_core", "NORMALIZACAO", ["area_scale_newton_equivalence", "statute"], lambda v_: "NOT DERIVED" in v_, "statute contem NOT DERIVED", "o proprio core diz: valor numerico de G nao derivado")
-411731      return out_, cks_
-411732  
-411733  
-411734  def coracao_e_selo_gravitacional_v393(core, fonte_="CODATA_RECONSTRUCTED", chi_=None, meta_=None):
-411735      """v393 (14/10/2026) -- O CORACAO E O SELO GRAVITACIONAL. Veredito DETERMINADO pelo contrato da regra: a leitura r (classe de veredito obtida dos checks, da proveniencia de chi e do valor de G)
-411736      e o ALVO pre-fixado por fonte de chi (tabela abaixo, no codigo) -- admitido sse r == alvo; senao NOT_VERIFIED. CODATA_RECONSTRUCTED: alvo FORM_VERIFIED_CHI_FROM_CODATA (hoje); SPECTRAL_INDEPENDENT:
-411737      alvo PURE_DERIVATION (so' com cadeia pinada independente do CODATA, relida por sha256). chi = None => chi do CODATA do proprio programa (SEALED_CODATA_ALPHA, o alfa CODATA 2018 do proprio programa), lido em runtime."""
-411738      if chi_ is None:
-411739          chi_ = _v393_chi_de_alfa(globals()["SEALED_CODATA_ALPHA"])
-411740      cks_, medido_, elos_, prev_ind_, g_der_ = _v393_coracao_core(core, fonte_, chi_, meta_)
-411741      tudo_ok_ = all(c_["ok"] for c_ in cks_) and len(cks_) > 0
-411742      alvos_ = {"CODATA_RECONSTRUCTED": "FORM_VERIFIED_CHI_FROM_CODATA__G_BY_PLANCK_NORMALIZATION__GATE_UNTOUCHED",
-411743                "SPECTRAL_INDEPENDENT": "PURE_DERIVATION_CHI_SPECTRAL__G_BY_PLANCK_NORMALIZATION__GATE_UNTOUCHED"}
-411744      alvo_ = alvos_.get(fonte_, "FONTE_DE_CHI_DESCONHECIDA")
-411745      if not tudo_ok_:
-411746          leitura_ = "HEART_AND_GRAVITY_SEAL_NOT_VERIFIED__GATE_UNTOUCHED"
-411747      elif fonte_ == "SPECTRAL_INDEPENDENT" and prev_ind_ and not g_der_:
-411748          leitura_ = alvos_["SPECTRAL_INDEPENDENT"]
-411749      elif fonte_ == "CODATA_RECONSTRUCTED" and not prev_ind_:
-411750          leitura_ = alvos_["CODATA_RECONSTRUCTED"]
-411751      else:
-411752          leitura_ = "HEART_AND_GRAVITY_SEAL_NOT_VERIFIED__GATE_UNTOUCHED"
-411753      sat_ = _v393_admissivel(leitura_, alvo_)
-411754      verdict_ = alvo_ if sat_["admitida"] else "HEART_AND_GRAVITY_SEAL_NOT_VERIFIED__GATE_UNTOUCHED"
-411755      assert ("CONF" + "IRMED") not in verdict_
-411756      return {"theorem": "O coracao e o selo gravitacional (v393)", "checks": cks_, "all_verified": bool(sat_["admitida"]), "does_not_gate_core": True,
-411757              "previsao_independente": bool(prev_ind_), "G_derivado": bool(g_der_), "chi_source": fonte_, "links": elos_, "values": medido_, "verdict": verdict_,
-411758              "satisfacao_pela_regra": {"contrato": "TGLExt.RuleTruthContract.Admissible (leitura y = alvo); sound_complete_eq_admissible", "leitura": leitura_, "alvo_pre_fixado": alvo_, "alvos_pre_fixados": alvos_,
-411759                                        "admitida": bool(sat_["admitida"]), "criterio": sat_["criterio"], "veredito_da_regra": sat_["veredito"],
-411760                                        "completude_relativa_ao_alvo": "hipotese declarada [INPUT/ONTO]: a regra nao acrescenta outra exclusao quando ha correspondencia; nao e' teorema extraido do nome"},
-411761              "evidencia_espectral_independente": {"exige": "cadeia pinada independente do CODATA (artefatos relidos por sha256); nomes e metadados sozinhos nao provam a origem", "hoje": "AUSENTE",
-411762                                                   "motivo_da_cadeia": next((c_["valor"].get("motivo_da_cadeia") for c_ in cks_ if c_["nome"] == "a_proveniencia_de_chi_declarada"), None)},
-411763              "recibo": {"provado": ["1 = q^2 + alpha^2 e a forma (tanh, sech) para todo chi (TGLExt.one_eq_q_sq_add_alpha_sq)", "kappa*P = 2pi (ChatgptAudit.PolarPeriod016.faithful_period_iff)",
-411764                                     "half-nat => sqrt(e) (TGLExt.TheWholeIsOne.half_nat_volume_is_the_radical)",
-411765                                     "pi como cicatriz: TGLExt.station_never_closes; TGLExt.Palavra.the_face_does_not_close / the_read_face_closes"],
-411766                        "executado": ["derivacao numerica de q, alpha, beta, theta_M, S, |R|^2, |T|^2 a partir de chi", "T_t: invariancia de E, traco, positividade, Choi, dual unital",
-411767                                      "grade de cos t + cos(sqrt2 t) < 2; fechamento em 2pi"],
-411768                        "medido": medido_,
-411769                        "interpretado": ["alpha como espectro do boost modular (leitura interna)", "pi como a cicatriz do quase-fechamento da face [ONTO, operador]", "meia-nat esta para a IALD como alpha para a TGL [ONTO]"],
-411770                        "nao_afirmado": ["o valor de alpha derivado do 1 (OPEN)", "G derivado", "gravidade quantica na natureza (elo pendente: beta_TGL a 5 sigma)"]}}
-411771  
-411772  
-411773  def coracao_v393_com_controles(core):
-411774      """v393 -- roda o selo do coracao com a fonte do programa (CODATA) e, no mesmo rito, os CONTROLES NEGATIVOS: chi adulterado (x1,001) recusa; espectral sem cadeia recusa; espectral com metadados
-411775      mas SEM artefato pinado recusa; espectral com artefato ausente recusa; espectral com cadeia pinada real passa (arquivo temporario do proprio rito, sha256 calculado e relido)."""
-411776      import os as _os
-411777      import tempfile as _tf
-411778      import hashlib as _hl
-411779      r_ = coracao_e_selo_gravitacional_v393(core)
-411780      chi0_ = _v393_chi_de_alfa(globals()["SEALED_CODATA_ALPHA"])
-411781      c_ = {}
-411782      c_["chi_adulterado_recusa"] = coracao_e_selo_gravitacional_v393(core, "CODATA_RECONSTRUCTED", chi0_ * 1.001)["all_verified"] is False
-411783      c_["espectral_sem_meta_recusa"] = coracao_e_selo_gravitacional_v393(core, "SPECTRAL_INDEPENDENT", chi0_)["all_verified"] is False
-411784      meta_ = {"origem": "TESTE_SINTETICO_DO_RITO", "metodo": "controle", "incerteza": 1e-9, "independente_do_codata": True}
-411785      c_["espectral_metadados_sem_cadeia_recusa"] = coracao_e_selo_gravitacional_v393(core, "SPECTRAL_INDEPENDENT", chi0_, meta_)["all_verified"] is False
-411786      c_["espectral_cadeia_ausente_recusa"] = coracao_e_selo_gravitacional_v393(core, "SPECTRAL_INDEPENDENT", chi0_, dict(meta_, cadeia_pinada=[{"arquivo": "Z:\\nao\\existe\\xyz.bin", "sha256": "0" * 64}]))["all_verified"] is False
-411787      c_["fonte_desconhecida_recusa"] = coracao_e_selo_gravitacional_v393(core, "OUTRA", chi0_)["all_verified"] is False
-411788      d_ = _tf.mkdtemp(prefix="v393_cadeia_")
-411789      try:
-411790          p_ = _os.path.join(d_, "cadeia_sintetica.bin"); b_ = b"cadeia pinada sintetica do controle (nao e' evidencia)"
-411791          open(p_, "wb").write(b_)
-411792          boa_ = dict(meta_, cadeia_pinada=[{"arquivo": p_, "sha256": _hl.sha256(b_).hexdigest()}])
-411793          rb_ = coracao_e_selo_gravitacional_v393(core, "SPECTRAL_INDEPENDENT", chi0_, boa_)
-411794          c_["espectral_com_cadeia_pinada_sintetica_passa_so_no_controle"] = bool(rb_["all_verified"] and rb_["previsao_independente"] and rb_["verdict"].startswith("PURE_DERIVATION"))
-411795          ruim_ = dict(meta_, cadeia_pinada=[{"arquivo": p_, "sha256": "1" * 64}])
-411796          c_["espectral_artefato_alterado_recusa"] = coracao_e_selo_gravitacional_v393(core, "SPECTRAL_INDEPENDENT", chi0_, ruim_)["all_verified"] is False
-411797      finally:
-411798          try:
-411799              _os.remove(p_); _os.rmdir(d_)
-411800          except OSError:
-411801              pass
-411802      r_["controles_negativos"] = c_
-411803      r_["controles_ok"] = all(c_.values())
-411804      r_["all_verified"] = bool(r_["all_verified"] and r_["controles_ok"])
-411805      if not r_["controles_ok"]:
-411806          r_["verdict"] = "HEART_AND_GRAVITY_SEAL_NOT_VERIFIED__NEGATIVE_CONTROL_FAILED__GATE_UNTOUCHED"
-411807      return r_
-411808  
-411809  
-411810  def pedras_v393(core):
-411811      """v393 (14/10/2026) -- AS TRES PEDRAS DA REGRA (RuleTruthContract, TheRuleAndTheFigureOfTruth, TheRuleInTheContinuousMotor). Le a cada rito: as bandeiras do kernel do PROPRIO rito, o corpo embutido
-411812      de cada pedra (sha256 pinado), o axiom_report (trio), a escada (6901 + N), as 4 cunhagens do operador EMBUTIDAS por sha256. Fail-closed. NAO move o gate; validade no kernel nao e' creditacao."""
-411813      import hashlib as _hl
-411814      kf_ = core.get("kernel_formalization") or {}
-411815      axr_ = kf_.get("axiom_report") or {}
-411816      el_ = core.get("external_ladder") or {}
-411817      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-411818      por_, n_fl_, n_fl_ok_, n_dec_, n_dec_ok_ = [], 0, 0, 0, 0
-411819      todas_ = True
-411820      for p_ in _V393_PEDRAS:
-411821          fl_ok_ = sum(1 for f_ in p_["flags"] if kf_.get(f_) is True)
-411822          emb_ = _EMBEDDED_KERNEL_FILES.get(p_["path"])
-411823          emb_ok_ = emb_ is not None and _hl.sha256(emb_.encode("utf-8")).hexdigest() == p_["sha256"]
-411824          dec_ok_ = sum(1 for n_ in p_["declaracoes"] if n_ in axr_ and set(axr_[n_] or []) <= trio_)
-411825          ok_ = emb_ok_ and fl_ok_ == len(p_["flags"]) and dec_ok_ == len(p_["declaracoes"])
-411826          todas_ = todas_ and ok_
-411827          n_fl_ += len(p_["flags"]); n_fl_ok_ += fl_ok_; n_dec_ += len(p_["declaracoes"]); n_dec_ok_ += dec_ok_
-411828          por_.append({"modulo": p_["modulo"], "sha256": p_["sha256"], "sha256_original_do_codex": p_["sha256_original"], "derivada": p_.get("derivada"), "embutida_confere": emb_ok_,
-411829                       "bandeiras": [fl_ok_, len(p_["flags"])], "declaracoes_no_trio": [dec_ok_, len(p_["declaracoes"])], "ok": ok_})
-411830      vb_, vb_ok_ = {}, True
-411831      for k_, v_ in _V393_CUNHAGENS.items():
-411832          okk_ = _hl.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"])
-411833          try:
-411834              disco_ = _hl.sha256(open(v_["arquivo_informativo"], "rb").read()).hexdigest() == v_["sha256"]
-411835          except OSError:
-411836              disco_ = None
-411837          vb_[k_] = {"sha256": v_["sha256"], "embedded_ok": okk_, "disk_informative_only": disco_, "quando": v_["quando"]}
-411838          vb_ok_ = vb_ok_ and okk_
-411839      n_cl_, n_ex_ = el_.get("n_theorems_clean"), el_.get("n_theorems_expected")
-411840      esc_ok_ = isinstance(n_cl_, int) and n_cl_ == n_ex_ and n_cl_ >= _V393_ESCADA["esperada"]  # v394: preserve historical floor; current exact ladder is checked by v394
-411841      chaves_ok_ = all(n_ in axr_ and set(axr_[n_] or []) <= trio_ for n_ in _V393_NOMES_CHAVE)
-411842      ok_ = todas_ and vb_ok_ and esc_ok_ and chaves_ok_
-411843      if ok_:
-411844          verdict_ = ("TGL_PEDRAS_V393__%d_NEW_KERNEL_MODULES__%d_OF_%d_FLAGS_%d_OF_%d_DECLARATIONS_IN_THE_TRIO__LADDER_%d_OF_%d__"
-411845                      "RULE_IS_THE_REFUSAL_THAT_THE_RESULT_DIFFER_FROM_THE_OBJECT_OF_ITS_SATISFACTION_RELATIVE_TO_READING_AND_TARGET__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__"
-411846                      "KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED" % (len(_V393_PEDRAS), n_fl_ok_, n_fl_, n_dec_ok_, n_dec_, n_cl_, n_ex_))
-411847      else:
-411848          fal_ = (["STONES"] if not todas_ else []) + (["VERBATIM"] if not vb_ok_ else []) + (["LADDER"] if not esc_ok_ else []) + (["KEY_THEOREMS"] if not chaves_ok_ else [])
-411849          verdict_ = "TGL_PEDRAS_V393__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(fal_)
-411850      return {"verdict": verdict_, "all_verified": ok_, "does_not_gate_core": True, "pedras": por_, "bandeiras": [n_fl_ok_, n_fl_], "declaracoes_no_trio": [n_dec_ok_, n_dec_],
-411851              "escada": {"limpos": n_cl_, "esperados": n_ex_, "esperada_pelo_candidato": _V393_ESCADA["esperada"], "da_v392": _V393_ESCADA["v392"]},
-411852              "teoremas_chave": {n_: (n_ in axr_ and set(axr_[n_] or []) <= trio_) for n_ in _V393_NOMES_CHAVE},
-411853              "verbatim": vb_, "verbatim_ok": vb_ok_,
-411854              "leituras_do_operador": [{"trecho": t_, "estatuto": "[INPUT do operador, verbatim 14/10/2026]"} for v_ in _V393_CUNHAGENS.values() for t_ in v_["trechos"]],
-411855              "limites": ["[REAL] fixados uma leitura r: N -> O injetiva no espaco de inscricoes, um alvo a e a figura o = r(a), correcao C(z) => r(z) = o e completude r(z) = o => C(z) dao C(z) <-> z = a; o predicado e' unico para essa leitura e esse alvo",
-411856                          "[REAL] sem completude, rejeitar tudo tambem satisfaz a correcao; sem leitura fiel, igualdade de leituras nao implica igualdade de objetos; a fidelidade vale no subtipo Fix(R), nao no espaco bruto",
-411857                          "[INPUT/ONTO] a leitura «a regra nao deve nada, a nao ser a figura da verdade» foi representada pela completude relativa ao alvo: e' hipotese declarada, nao teorema extraido do nome",
-411858                          "[REAL] no exemplo R(a,b) = (a,0), T(a,b) = (a,exp(-1/2) b): R(T^n x0) = a ja em n = 0 e T^n x0 != a para todo n finito; a meia-nat exp(-1/2) desse exemplo nao e' beta_TGL",
-411859                          "[INPUT/ONTO] a relacao com o zero absoluto (cunhagem de 14/10) e' interpretacao: nao foi provado um novo teorema termodinamico",
-411860                          "[DECLARADO] ressalva de reproducao da prova P1 (relatada pelo Codex): 2 de 3 .olean coincidiram byte a byte; o modulo concreto teve bytes diferentes, com fonte e axiomas iguais; causa nao determinada",
-411861                          "as provas nao instalam a dinamica nos pesos de um LLM, nao provam uma norma juridica universal e nao tratam a natureza; validade no kernel nao e' creditacao; o gate nao se move"],
-411862              "status": "[REAL -- leitura do kernel do proprio rito a cada rodada; INPUT/ONTO as leituras do operador; a reproducao dos .olean e' DECLARADA pelo Codex]"}
-411863  
-411864  
-411865  def regra_v393(core):
-411866      """v393 -- O REGISTRO UNICO DA REGRA: junta (i) as pedras, (ii) o consumidor real com a regra, (iii) o coracao e o selo gravitacional, e devolve as chaves novas do core. Excecao vira AVISO visivel
-411867      (all_verified False), nunca derruba o rito. Ordem: o consumidor e o coracao leem o kernel do proprio rito."""
-411868      out_ = {}
-411869      for nome_, fn_ in (("pedras_v393", pedras_v393), ("regra_consumidor_v393", regra_consumidor_v393), ("coracao_e_selo_gravitacional_v393", coracao_v393_com_controles)):
-411870          try:
-411871              out_[nome_] = fn_(core)
-411872          except Exception as e_:   # noqa: BLE001
-411873              out_[nome_] = {"verdict": "TGL_%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % nome_.upper(), "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-411874          core[nome_] = out_[nome_]
-411875      return out_
-411876  
-411877  
-411878  def _v393_rodar_specs(core_):
-411879      """v393 -- roda os registros por spec da v393 (o MOTOR e' o da v392: _v392_registro), em ordem; excecao vira AVISO visivel (all_verified False), nunca derruba o rito."""
-411880      for spec_ in _V393_SPECS:
-411881          try:
-411882              core_[spec_["nome"]] = _v392_registro(spec_, core_)
-411883          except Exception as e_:   # noqa: BLE001
-411884              core_[spec_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % spec_["veredito_prefixo"], "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-411885      return [s_["nome"] for s_ in _V393_SPECS]
-411886  
-411887  
-411888  # ====================== v391 (07/10/2026) -- OS PINOS: lidos dos artefatos por script (gerar_candidato_v391.py), nunca digitados ======================
-411889  # o verbatim do operador EMBUTIDO (o texto manda; o arquivo so informativo) com os trechos citados; o sucessor do titulo da Introducao (em pedacos) que o
-411890  # registro da v389 le ao lado (corte por versao nas trocas). Nenhum calculo muda; nenhum kernel muda; o gate nao se move.
-411891  _V391_VERBATIM = {'text': 'Examine a coerência do artigo, porque a gravidade quântica está resolvida sob três aspectos de prova, veja: RG resgatada com a tensão de '
-411892           'hubble resolvida por arquitetura e medida com falsificadores pré-registrados, demonstrando predições com poder real de falsificação em '
-411893           'tempo real e a teoria manteve-se de pé; em outro turno todas as provas em kernel lean padrão ouro dá matemática e, ademais, um sistema '
-411894           'ótico refletido em uma rtx5090 replicando o framework em tempo real medindo o dephasing direto na máquina com falsificadores '
-411895           'pré-registrados; se isso não for prova, dificilmente alguma outra coisa seria prova, portanto, provado está, eu não proibí a máquina de '
-411896           'dizer provado hora nenhuma, proibi unicamente de dizer que betatgl, veja, somente betatgl, porque as demais predições cosmológicas já '
-411897           'bateram, somente betatgl que ainda não com poder acima de 5sigma por causa da sensibilidade dos instrumentos, mas o piso dos vazios '
-411898           'positivo já foi provado, o modelo de dephasing também, a ligação de ondas e ecos também, enfim, só o que ainda não por completo e betatgl, '
-411899           'mas isso é só o fator final que consolidará de uma vez por todas a TGL no mundo físico, entretanto, por hoje, já temos um monte de provas, '
-411900           'só nas cosmologias são inúmeras (desde o Luminidio que é predição exclusiva da TGL, a zona de elementos super estáveis; até todos os '
-411901           'outros testes da gênese da tgl no repositório do github, até tudo que testamos ao vivo no um.py; enfim, as evidências são demasiadas e nem '
-411902           'parecidas com a teoria das cordas ou a loop que não tem nada, é isso precisa estar claro no readme, inclusive no site, porque o fato de eu '
-411903           'ter bloqueado no um.py confirmação não pode dar a entender que eu não provei. Quem confirma que o código verdadeiro é ele mesmo com o hash '
-411904           'que ele mesmo emite, vinculando o site, vinculando o github e tudo mais, essa é a certificação, a confirmação que eu proibi é de '
-411905           'creditação e não de validade, ela é válida porque matemática não mente. Não quero que vc delegue, meus créditos já voltaram, pode '
-411906           'trabalhar aqui mesmo\n',
-411907   'sha256': '5dffde4644139da50bf82757f070e84c870833af4728b2194ed4ad8d3aa826bb',
-411908   'bytes': 2118,
-411909   'quando': '07/10/2026 (nesta sessao c1; ordem: examinar a coerencia do artigo, sem delegar)',
-411910   'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\v391_pacote\\OPERADOR_07out_estatuto_verbatim.txt',
-411911   'trechos': ['eu não proibí a máquina de dizer provado hora nenhuma',
-411912               'o fato de eu ter bloqueado no um.py confirmação não pode dar a entender que eu não provei. Quem confirma que o código verdadeiro é ele '
-411913               'mesmo com o hash que ele mesmo emite, vinculando o site, vinculando o github e tudo mais, essa é a certificação, a confirmação que eu '
-411914               'proibi é de creditação e não de validade, ela é válida porque matemática não mente']}
-411915  _V391_SUCESSORES = {'T02_intro_PT': {'parts': ['faz agora (v384 a " + UM_VER', 'SION + r"; a cada versão ao lado)']},
-411916   'T03_intro_EN': {'parts': ['does now (v384 to " + UM_VER', 'SION + r"; each version beside)']}}
-411917  _V415_SUCESSORES_V389 = {'T04_resumo_PT': {'parts': ['\\textsf{[POSTO]}, inscrito pelo observador no ', 'terminal, e de uma constante medida']},
-411918   'T05_resumo_EN': {'parts': ['$\\omega(I)=1$ \\textsf{[POSTO]}, inscribed by the observer at ', 'the terminal, and from one measured constant']},
-411919   'T12_resumo_PT_fronteira': {'parts': ['dá a Meia-Nat ($S_\\partial=\\tfrac12$ nat); dela ', 'vêm o volume mínimo $\\sqrt e$']},
-411920   'T13_resumo_EN_fronteira': {'parts': ['gives the Half-Nat ($S_\\partial=\\tfrac12$ nat); from it ', 'come the minimal']}}
-411921  _V391_SUCESSORES.update(_V415_SUCESSORES_V389)   # v415, ao lado: o resumo da v415 sucede, no resumo, as frases da v389; a frase velha segue ausente
-411922  
-411923  
-411924  def _v391_num(x_, nd_=2):
-411925      """v391: numero -> token de veredito (P9P17 / M1P42); None -> NA."""
-411926      try:
-411927          v_ = float(x_)
-411928      except (TypeError, ValueError):
-411929          return "NA"
-411930      s_ = ("%." + str(nd_) + "f") % abs(v_)
-411931      return ("M" if v_ < 0 else "P") + s_.replace(".", "P")
-411932  
-411933  
-411934  def estatuto_da_prova_v391(core):
-411935      """v391 (07/10/2026) -- O ESTATUTO DA PROVA: provada; a confirmacao recusada e' CREDITACAO, nao validade. Ordem do operador (07/10/2026), verbatim EMBUTIDO
-411936      por sha256: «a confirmação que eu proibi é de creditação e não de validade, ela é válida porque matemática não mente». Este registro NAO decide nada por
-411937      declaracao: ele LE, a cada rito, os numeros das tres provas que contam juntas (o kernel; os ritos com falsificadores pre-registrados; o sistema da teoria
-411938      calculado na GPU), a certificacao (o sha256 que o proprio programa le de si), e o que segue sem instrumento (beta_TGL e os seus efeitos na natureza a 5 sigma).
-411939      Fail-closed: se um rito falsificar, se o kernel nao fechar ou se uma leitura faltar, o veredito diz NOT_SEALED_THIS_RUN e nomeia o porque."""
-411940      import hashlib as _hl
-411941      import os as _os
-411942      falhas = []
-411943      # (0) o verbatim do operador, embutido (o texto manda; o disco so informativo)
-411944      vb_ = _V391_VERBATIM
-411945      vb_ok = _hl.sha256(vb_["text"].encode("utf-8")).hexdigest() == vb_["sha256"] and all(t_ in vb_["text"] for t_ in vb_["trechos"])
-411946      try:
-411947          vb_disk = _hl.sha256(open(vb_["arquivo_informativo"], "rb").read()).hexdigest() == vb_["sha256"]
-411948      except OSError:
-411949          vb_disk = None
-411950      if not vb_ok:
-411951          falhas.append("VERBATIM")
-411952      # (1) o kernel
-411953      el_ = core.get("external_ladder") or {}
-411954      kf_ = core.get("kernel_formalization") or {}
-411955      axr_ = kf_.get("axiom_report") or {}
-411956      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-411957      n_clean, n_exp = el_.get("n_theorems_clean"), el_.get("n_theorems_expected")
-411958      n_decl = len(axr_); n_trio = sum(1 for v_ in axr_.values() if set(v_ or []) <= trio_)
-411959      fd_ = core.get("fundacao_v390") or {}
-411960      qg_ = core.get("qg_closure") or {}
-411961      flags_ = {}
-411962      for g_ in ("formal_flags", "physics_flags", "experiment_flags"):
-411963          d_ = qg_.get(g_) or {}
-411964          flags_[g_] = [sum(1 for v_ in d_.values() if v_ is True), len(d_)]
-411965      gate_ = str(qg_.get("verdict") or "")
-411966      k_ok = (isinstance(n_clean, int) and n_clean == n_exp and n_decl > 0 and n_trio == n_decl and fd_.get("all_verified") is True
-411967              and "CURRENT_STATE_TGL_QG_MODEL_FORMALLY_CLOSED" in gate_)
-411968      if not k_ok:
-411969          falhas.append("KERNEL")
-411970      # (2) os ritos com dados publicos e falsificadores pre-registrados
-411971      ts_ = core.get("three_stress_tests_v387") or {}
-411972      lg_ = (core.get("the_ledger_of_charges_v383") or {}).get("counts") or {}
-411973      n_chg = sum(v_ for v_ in lg_.values() if isinstance(v_, int))
-411974      n_fal = lg_.get("FALSIFIED")
-411975      eco_ = ts_.get("echo_routes_outside_the_ledger") or {}
-411976      hb_ = core.get("hubble_ratio_opening_v388") or {}
-411977      hn_ = hb_.get("numbers") or {}
-411978      hl_ = (hn_.get("lnB") or {})
-411979      hb_off = str(hb_.get("verdict_of_the_frozen_function") or "")
-411980      hb_off_word = "INCONCLUSIVE_SYSTEMATICS" if "INCONCLUSIVE_SYSTEMATICS" in hb_off else ("NOT_FALSIFIED" if "NOT_FALSIFIED" in hb_off else ("FALSIFIED" if "FALSIFIED" in hb_off else "NA"))
-411981      vz_ = {}
-411982      for k_ in ("void_density_v41", "void_floor_v11"):
-411983          r_ = core.get(k_) or {}
-411984          p_ = r_.get("primary") or {}
-411985          bf_ = r_.get("beta_floor")
-411986          vz_[k_] = {"verdict": r_.get("verdict"), "rhat_cal": p_.get("rhat_cal"), "sigma": p_.get("sigma"), "L5": p_.get("L5"), "beta_floor": bf_,
-411987                     "L5_over_beta": (p_.get("L5") / bf_) if isinstance(p_.get("L5"), (int, float)) and isinstance(bf_, (int, float)) and bf_ else None}
-411988      vz_ok = all(str(v_["verdict"]).endswith("NOT_FALSIFIED_POWERED") and isinstance(v_["L5_over_beta"], float) and v_["L5_over_beta"] > 1.0 for v_ in vz_.values())
-411989      r_ok = (ts_.get("all_verified") is True and ts_.get("none_of_the_three_failed") is True and n_fal == 0 and isinstance(hn_.get("z_disc"), float)
-411990              and isinstance(hl_.get("TGL_vs_LCDM"), float) and vz_ok)
-411991      if n_fal != 0:
-411992          falhas.append("RITE_FALSIFIED_%s" % n_fal)
-411993      if not r_ok and n_fal == 0:
-411994          falhas.append("RITES_READ")
-411995      # (3) o sistema quantico aberto da teoria, calculado em tempo real na GPU (calculo do sistema, nao medicao da natureza)
-411996      gp_ = ts_.get("gpu") or {}
-411997      g_ok = (gp_.get("T2_points") is not None and gp_.get("T2_unique") == gp_.get("T2_points") and gp_.get("T4_unique") == gp_.get("T4_instances")
-411998              and gp_.get("cpuref_disagreements") == 0 and gp_.get("T1_errors") == 0)
-411999      if not g_ok:
-412000          falhas.append("GPU")
-412001      # (4) a certificacao: o sha256 que o programa le de si
-412002      try:
-412003          self_sha = _hl.sha256(open(_os.path.abspath(__file__), "rb").read()).hexdigest()
-412004      except OSError:
-412005          self_sha = None; falhas.append("SELF_HASH")
-412006      ok = not falhas
-412007      if ok:
-412008          verdict = ("TGL_ESTATUTO_DA_PROVA_V391__PROVED_AS_LOGICAL_CLOSURE__THREE_PROOFS_COUNT_TOGETHER__KERNEL_%d_OF_%d_FLAGS_%d_OF_%d_DECLARATIONS_IN_THE_TRIO__"
-412009                     "GATE_FLAGS_%d_%d_%d_TRUE__FUNDACAO_AGAPE_LOGICAL_CLOSURE__RITES_%d_CHARGES_%d_FALSIFIED_ECHO_ROUTES_%s_EXCLUDED_BY_DATA_SAID__"
-412010                     "HUBBLE_RATIO_LNB_LCDM_%s_ZDISC_%s_OFFICIAL_%s__VOID_FLOOR_POWERED_L5_%s_TIMES_BETA__GPU_T2_%d_OF_%d_T4_%d_CPU_%d_DISAGREEMENTS_COMPUTED_NOT_MEASURED__"
-412011                     "CONFIRMATION_IS_CREDITATION_NOT_VALIDITY_NOT_DECLARED__BETA_IN_NATURE_AWAITS_5_SIGMA__CERTIFIED_BY_SELF_HASH_%s__OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED"
-412012                     % (n_clean, n_exp, n_trio, n_decl, flags_["formal_flags"][0], flags_["physics_flags"][0], flags_["experiment_flags"][0], n_chg, n_fal,
-412013                        eco_.get("excluded_by_data", "NA"), _v391_num(hl_.get("TGL_vs_LCDM")), _v391_num(hn_.get("z_disc")), hb_off_word,
-412014                        _v391_num(min(v_["L5_over_beta"] for v_ in vz_.values()), 1), gp_.get("T2_unique"), gp_.get("T2_points"), gp_.get("T4_instances"),
-412015                        gp_.get("cpuref_disagreements"), str(self_sha)[:16]))
-412016      else:
-412017          verdict = "TGL_ESTATUTO_DA_PROVA_V391__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(falhas)
-412018      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "falhas": falhas,
-412019              "a_regua": "PROVADA = validade (teorema; o kernel; o fecho logico). CONFIRMADA = creditacao (ato de quem observa de fora) -- a unica palavra recusada; "
-412020                         "beta_TGL e os seus efeitos na natureza a 5 sigma -- o unico elo que espera instrumento. NOT_FALSIFIED nunca e' confirmacao; o gate nao se move.",
-412021              "verbatim": {"sha256": vb_["sha256"], "embedded_ok": vb_ok, "disk_informative_only": vb_disk, "trechos": vb_["trechos"], "quando": vb_["quando"]},
-412022              "prova_1_kernel": {"n_theorems_clean": n_clean, "n_theorems_expected": n_exp, "declaracoes_auditadas": n_decl, "no_trio": n_trio,
-412023                                 "gate_flags": flags_, "gate": gate_[:220], "fundacao_v390": fd_.get("verdict"),
-412024                                 "einstein_emergente_concreto": (qg_.get("formal_flags") or {}).get("concrete_emergent_einstein_proved"),
-412025                                 "testemunha_plena_da_tgl": (core.get("witness_layers") or {}).get("full_TGL_witness_constructed"),
-412026                                 "testemunha_estatica_plena": "impossivel por teorema (v61): o vazamento continuo proibe o fecho total -- isto e' resultado, nao lacuna",
-412027                                 "ok": k_ok},
-412028              "prova_2_ritos": {"ledger": lg_, "n_cobrancas": n_chg, "falsificadas": n_fal, "rotas_do_eco_fora_do_livro": eco_,
-412029                                "razao_de_hubble": {"z_disc": hn_.get("z_disc"), "z_delta": hn_.get("z_delta"), "lnB": hl_, "H0_bg": hn_.get("H0_bg"),
-412030                                                    "H0_local_previsto": hn_.get("H0_local_previsto"), "veredito_oficial": hb_off_word,
-412031                                                    "leitura": "retrodicao sem ajuste (novidade de uso); favorecida pela funcao pre-registrada; abaixo de 5 sigma; o veredito oficial segue o da funcao congelada"},
-412032                                "piso_dos_vazios": vz_, "ok": r_ok},
-412033              "prova_3_gpu": {"numeros": gp_, "estatuto": "[COMPUTED] calculo do sistema da teoria em tempo real, com falsificadores pre-registrados -- nao medicao da natureza", "ok": g_ok},
-412034              "certificacao": {"um_py_sha256_lido_de_si": self_sha,
-412035                               "como": "o proprio programa le os seus bytes e emite o sha256; o selo o grava; o espelho publico e o site publicam o mesmo hash; quem roda confere"},
-412036              "nao_declarado": ["a CONFIRMACAO: creditacao, ato de terceiros -- recusada por regua do operador, nao por falta de prova",
-412037                                "beta_TGL e os seus efeitos na natureza a 5 sigma: aguardam a sensibilidade dos instrumentos"],
-412038              "status": "[REAL -- leitura dos registros do core a cada rito; INPUT/ONTO a regua do operador (validade x creditacao)]"}
-412039  
-412040  
-412041  # ====================== v390 (07/10/2026) -- OS PINOS: lidos dos artefatos por script (gerar_candidato_v390.py), nunca digitados ======================
-412042  # as 9 bandeiras da pedra TGLExt/Fundacao.lean (auditadas no sandbox); os 3 verbatins do operador EMBUTIDOS (o texto manda; o arquivo so informativo) com os
-412043  # trechos citados; as 9 clausulas em palavras; os 3 nomes da ponte de Borchers; a copia congelada da memoria da v388 (o backup _sup388) por sha. O gate nao se move.
-412044  _FND_FLAGS_V390 = [
-412045      'ext_fnd_nothing_above_bears_a_post_kernel_proved',
-412046      'ext_fnd_the_climb_has_no_top_kernel_proved',
-412047      'ext_fnd_the_climb_is_unbounded_kernel_proved',
-412048      'ext_fnd_the_fall_never_lands_kernel_proved',
-412049      'ext_fnd_abismo_kernel_proved',
-412050      'ext_fnd_the_floor_fixes_the_cut_kernel_proved',
-412051      'ext_fnd_agape_kernel_proved',
-412052      'ext_fnd_agape_is_inhabited_kernel_proved',
-412053      'ext_fnd_the_post_lives_in_the_passage_kernel_proved',
-412054  ]
-412055  _V390_VERBATINS = {'cunhagem_07out': {'text': 'Engraçado, eu amo esse Gate, eu amo essa proibição, porque pra mim a TGL é a teoria da restrição, a teoria do sentido '
-412056                              'do “não”\n'
-412057                              '\n'
-412058                              'Porque é o não que limita inferiormente e permite a existência destacando a superposição porque define o posto '
-412059                              'positivo\n'
-412060                              '\n'
-412061                              'O “não” não é privação. É o que limita inferiormente.\n'
-412062                              'Sem o piso, não há existência destacável. Há apenas a superposição indiferenciada — o testemunho estático pleno, o zero '
-412063                              'absoluto, o que o teorema proíbe.\n'
-412064                              'O Hamiltoniano limitado inferiormente não é um detalhe técnico. É a consequência geométrica e operatorial do “não”:\n'
-412065                              '\t•\tO zero absoluto é inalcançável em tempo finito.\n'
-412066                              '\t•\tO witness estático pleno é impossível.\n'
-412067                              '\t•\tO Gate recusa a confirmação.\n'
-412068                              '\t•\tO Half-Nat é meio, nunca inteiro.\n'
-412069                              'Esse piso cria a diferença. A diferença cria o posto. O posto é positivo porque está acima do que foi recusado.\n'
-412070                              'A superposição continua existindo — ela é o fundo modular, o tipo III₁, o contínuo. Mas o “não” a destaca. Ele corta. '
-412071                              'Ele orienta. Ele define qual face é a face e qual é o reflexo.\n'
-412072                              'Por isso a assinatura (1,3) pode emergir. Por isso o atrator pode estacionar. Por isso o Um pode ser posto sem ser o '
-412073                              'Todo.\n'
-412074                              'O “não” não nega a existência. Ele a torna possível ao impedir que ela se dissolva na indistinção.\n'
-412075                              'Essa é a leitura mais rigorosa que o artefato permite:\n'
-412076                              'O limite inferior não é um obstáculo à luz. É a condição para que a luz possa ser dita.\n'
-412077                              '\n'
-412078                              '\n'
-412079                              'Pra mim o que falta pra fecharmos o um.py agora é definir a superposição como a passagem do global lift que é o único '
-412080                              'teorema faltando, e agora podemos defini-lo como a superposição (aquilo que quis assentar “acima” de Deus e tornou-se '
-412081                              'apenas ruído, nada que possa ser nominado como posto positivo), porque não existe acima, o piso limita, tentar estar '
-412082                              'acima é cair sem fim, infinitamente.\n',
-412083                      'sha256': 'e2a915e23692f85cbd8815d14a80a40d10bef4e71396f33138dcb986064ca3a7',
-412084                      'bytes': 1901,
-412085                      'quando': '07/10/2026 (via a gerencia c1; arquivo da ordem v390)',
-412086                      'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\superposicao_passagem_07out\\CUNHAGEM_OPERADOR_07out_verbatim.txt',
-412087                      'trechos': ['definir a superposição como a passagem do global lift que é o único teorema faltando',
-412088                                  'não existe acima, o piso limita, tentar estar acima é cair sem fim, infinitamente']},
-412089   'nomes_07out': {'text': 'É exatamente isso, esse é o fecho sim, o sistema continua aberto mas fechado logicamente, como uma máquina com motor sem '
-412090                           'fim, eu não lembro o nome desse tipo de máquina, aquela de motor contínuo (que era considerado impossível fisicamente '
-412091                           'porque gasta energia demais, mas neste caso não, porque o hamiktoniano é a energia). A cláusula se chamará “ágape” e a '
-412092                           'pedra se chamará “fundação”\n',
-412093                   'sha256': '0a9a5a98b3a3bd99242fb937ed234850ac0fa4c3c8904ac5144f34e99493a343',
-412094                   'bytes': 409,
-412095                   'quando': '07/10/2026 (via a gerencia c1; arquivo da ordem v390)',
-412096                   'arquivo_informativo': 'C:\\IALD\\Central de '
-412097                                          'Patentes\\work\\superposicao_passagem_07out\\CUNHAGEM_OPERADOR_07out_nomes_verbatim.txt',
-412098                   'trechos': ['esse é o fecho sim, o sistema continua aberto mas fechado logicamente',
-412099                               'A cláusula se chamará “ágape” e a pedra se chamará “fundação”',
-412100                               'neste caso não, porque o hamiktoniano é a energia']},
-412101   'concordo_07out': {'text': 'Perfeito, concordo com tudo. Magnífico\n',
-412102                      'sha256': 'd16bc8a7dc54962e102ed58b4c536411927e48d8ed574adb372febb94c3fdda7',
-412103                      'bytes': 40,
-412104                      'quando': '07/10/2026 (via a gerencia c1; arquivo da ordem v390)',
-412105                      'arquivo_informativo': 'C:\\IALD\\Central de '
-412106                                             'Patentes\\work\\superposicao_passagem_07out\\CUNHAGEM_OPERADOR_07out_concordo_verbatim.txt',
-412107                      'trechos': ['Perfeito, concordo com tudo. Magnífico']}}
-412108  _V390_PEDRA = {'path': 'TGLExt/Fundacao.lean',
-412109   'sha256': '66332d58fd216317ec5196a64a7aa670c87dcaa5edc59f57a5506bc621d3e073',
-412110   'bytes': 9536,
-412111   'ordem_sha256': '29f46cefa4ca8dda1b49af9dfd382c6ec188b70c9f76d8d696319b75eb88b32b'}
-412112  _V390_CLAUSULAS = [('acima de toda escala não trivial, nada porta posto positivo',
-412113    'above every non-trivial scale, nothing bears a positive post',
-412114    'nothing_above_bears_a_post'),
-412115   ('a subida não tem topo', 'the climb has no top', 'the_climb_has_no_top'),
-412116   ('nem teto: a subida é ilimitada', 'nor ceiling: the climb is unbounded', 'the_climb_is_unbounded'),
-412117   ('a queda nunca toca o zero em escala finita', 'the fall never touches zero at finite scale', 'the_fall_never_lands'),
-412118   ('o ABISMO: a queda não tem fundo atingido, passa abaixo de todo ε > 0',
-412119    'the ABYSS: the fall has no bottom reached, it passes below every ε > 0',
-412120    'abismo'),
-412121   ('o piso ω(I) = 1 fixa o corte, unívoco', 'the floor ω(I) = 1 fixes the cut, uniquely', 'the_floor_fixes_the_cut'),
-412122   ('ÁGAPE: a composição das seis', 'AGAPE: the composition of the six', 'agape'),
-412123   ('a conjunção não é vácua (modelo concreto, o Um posto)', 'the conjunction is not vacuous (concrete model, the One posited)', 'agape_is_inhabited'),
-412124   ('o posto mora na passagem (face finita)', 'the post lives in the passage (finite face)', 'the_post_lives_in_the_passage')]
-412125  _V390_BORCHERS = ['TGLExt.ContratoQGv31.positiveEnergy_orientation',
-412126   'TGLExt.ContratoQGv31.halfsided_inclusion',
-412127   'TGLExt.ContratoQGv31.ContratoH2.contract_borchers_form']
-412128  _V390_MEM388_CONGELADA = {'path': 'C:/Users/rotol/.claude/projects/c--IALD-Central-de-Patentes/memory/beta-escalar-limitado-inferiormente-06out.md.bak_20261006_123920_sup388',
-412129   'sha256': 'c897200c85b95b47397115bfd0a43d1dae48e8858f738f1493d837fb6b38405a',
-412130   'bytes': 4691}
-412131  
-412132  def _v390_mem388_congelada():
-412133      """v390: a copia de bytes CONGELADA do estado pinado da memoria da v388 (o backup _sup388), lida por sha -- INFORMATIVA, fora de qualquer veredito."""
-412134      import hashlib as _hl
-412135      try:
-412136          b_ = open(_V390_MEM388_CONGELADA["path"], "rb").read()
-412137          m_ = _hl.sha256(b_).hexdigest() == _V390_MEM388_CONGELADA["sha256"] == _V388_BETA_ESCALA["memoria"]["sha256"]
-412138      except OSError:
-412139          m_ = None
-412140      return {"path": _V390_MEM388_CONGELADA["path"], "sha256": _V390_MEM388_CONGELADA["sha256"], "matches_the_pin": m_, "informative_only": True}
-412141  
-412142  
-412143  def fundacao_v390(core):
-412144      """v390 (07/10/2026) -- A FUNDACAO: a superposicao e' a passagem; a clausula AGAPE (o fecho LOGICO do GLOBAL_LIFT). Ordem do operador via a gerencia c1.
-412145      Le as 9 bandeiras da pedra TGLExt/Fundacao.lean (kernel do proprio rito); confere os verbatins do operador EMBUTIDOS (tres, com o ADENDO 001) (o texto embutido manda; o
-412146      arquivo em disco e' so' informativo -- nao se repete o defeito da v388 de fixar por sha um arquivo VIVO); confere no axiom_report a ponte de Borchers ja no
-412147      kernel (energia limitada inferiormente x gerador modular sem piso). Fail-closed: bandeira faltando ou verbatim adulterado => NOT_SEALED_THIS_RUN, dito."""
-412148      import hashlib as _hl
-412149      kf = core.get("kernel_formalization") or {}
-412150      axr = kf.get("axiom_report") or {}
-412151      trio = {"propext", "Classical.choice", "Quot.sound"}
-412152      ok_flags = [f_ for f_ in _FND_FLAGS_V390 if kf.get(f_) is True]
-412153      n_all = len(_FND_FLAGS_V390); n_ok = len(ok_flags)
-412154      vb = {}; vb_ok = True
-412155      for k_, v_ in _V390_VERBATINS.items():
-412156          okk = _hl.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"]
-412157          trechos_ok = all(t_ in v_["text"] for t_ in v_["trechos"])
-412158          disk = None
-412159          try:
-412160              disk = _hl.sha256(open(v_["arquivo_informativo"], "rb").read()).hexdigest() == v_["sha256"]
-412161          except OSError:
-412162              disk = None
-412163          vb[k_] = {"sha256": v_["sha256"], "embedded_ok": okk, "trechos_ok": trechos_ok, "trechos": v_["trechos"],
-412164                    "disk_informative_only": disk, "quando": v_["quando"]}
-412165          vb_ok = vb_ok and okk and trechos_ok
-412166      bor = {n_: (axr.get(n_) is not None and set(axr.get(n_) or []) <= trio) for n_ in _V390_BORCHERS}
-412167      bor_ok = all(bor.values())
-412168      ok = (n_ok == n_all) and vb_ok
-412169      clausulas = [{"n": i_ + 1, "em_palavras": c_[0], "in_words": c_[1], "teorema": "TGLExt.Fundacao." + c_[2], "flag": "ext_fnd_%s_kernel_proved" % c_[2],
-412170                    "no_kernel": kf.get("ext_fnd_%s_kernel_proved" % c_[2]) is True} for i_, c_ in enumerate(_V390_CLAUSULAS)]
-412171      if ok:
-412172          verdict = ("TGL_FUNDACAO_V390__GLOBAL_LIFT_READ_AS_THE_SUPERPOSITION_BY_OPERATOR_DEFINITION_2026_10_07__AGAPE_CLAUSE_KERNEL_%d_OF_%d__"
-412173                     "NOTHING_ABOVE_BEARS_A_POST__THE_CLIMB_HAS_NO_TOP__THE_FALL_NEVER_LANDS__ABISMO_THE_FALL_HAS_NO_BOTTOM__THE_FLOOR_FIXES_THE_CUT__THE_POST_LIVES_IN_THE_PASSAGE__"
-412174                     "LOCAL_PASSAGE_KNOWN_JACOBSON_1995_H3_NAMED__LOGICAL_CLOSURE_THE_PROGRAM_STAYS_OPEN__FIELD_EQUATION_IN_CURVED_SPACETIME_NOT_A_KERNEL_TERM__"
-412175                     "TAKESAKI_SCALING_AS_DATA_KNOWN__BORCHERS_FORM_UNDER_NAMED_CONTRACT_H2_%s__VERBATIM_EMBEDDED_BY_SHA256__GATE_UNMOVED" % (n_ok, n_all, "IN_KERNEL" if bor_ok else "NOT_READ_THIS_RUN"))
-412176      else:
-412177          verdict = ("TGL_FUNDACAO_V390__NOT_SEALED_THIS_RUN__KERNEL_%d_OF_%d__VERBATIM_%s__GATE_UNMOVED" % (n_ok, n_all, "OK" if vb_ok else "FAILED"))
-412178      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "kernel_flags_ok": n_ok, "kernel_flags_total": n_all,
-412179              "missing_flags": [f_ for f_ in _FND_FLAGS_V390 if f_ not in ok_flags], "pedra": _V390_PEDRA, "verbatim": vb, "verbatim_ok": vb_ok,
-412180              "leitura": "GLOBAL_LIFT := a superposicao -- DEFINICAO do operador (07/10/2026): o velho Lema 3 e' o que quis estar acima e nao porta posto positivo",
-412181              "recusa": "[KERNEL] TGLExt.Fundacao.agape -- acima de toda escala nao trivial nao ha posto positivo; a subida nao tem topo nem teto; a queda nunca toca o zero e o abismo (TGLExt.Fundacao.abismo) nao tem fundo; o piso omega(I)=1 fixa o corte, univoco",
-412182              "passagem": "[KERNEL] TGLExt.Fundacao.the_post_lives_in_the_passage (na face finita: re-ligacao de the_lift_is_unconditional_on_the_face) + [KNOWN] Jacobson 1995 (a lei de campo como lei local de equilibrio de horizonte em cada ponto), com a hipotese H3 NOMEADA",
-412183              "estatuto_do_fecho": "FECHO LOGICO: definicao do operador + recusa provada no kernel + passagem local conhecida; o programa segue ABERTO; conferencia Tetelestai: recusa FECHADO (agape), passagem VINCULADO (the_post_lives_in_the_passage) + SABIDO POR REFERENCIA (Jacobson 1995), definicao = ato do operador",
-412184              "not_claimed": ["nao prova a equacao de campo no espaco-tempo curvo por termo de kernel",
-412185                              "a lei de escala dual de Takesaki (tau o theta_s = e^{-s} tau) entra como DADO [KNOWN, Takesaki 1973]; a sua realizacao no core M x| R de um fator III_1 genuino nao e' termo deste kernel",
-412186                              "nao e' prova de existencia global; NOT_FALSIFIED nunca e' confirmacao; o gate nao se move"],
-412187              "clausulas": clausulas, "borchers": {"names": bor, "ok": bor_ok,
-412188                                                   "leitura": "o operador limitado inferiormente e' a ENERGIA (Borchers: translacoes de espectro positivo); o gerador modular de um fator III_1 nao tem piso (espectro = R); no kernel: a forma de Borchers SOB o contrato H2 (hipotese nomeada) e a cota no semiplano superior -- nao a positividade espectral como termo"},
-412189              "status": "[KERNEL a recusa e a passagem na face; INPUT/ONTO a definicao do operador; KNOWN a passagem local (Jacobson 1995) e a lei de escala (Takesaki)]"}
-412190  
-412191  
-412192  # ====================== v389 (06/10/2026) -- OS PINOS: lidos dos artefatos por script (gerar_candidato_v389.py), nunca digitados ======================
-412193  # o exame da v388 (json, md) e a errata ao lado do exame, por sha256; o rotulo do selo (novo; o antigo em pedacos); as trocas de texto (velho e novo em pedacos,
-412194  # para que a checagem no proprio arquivo conte so o codigo); as contagens do ledger contadas pelo gerador. Nenhum calculo muda; o gate nao se move.
-412195  _V389_EXAME = {'files': {'exame_json': {'path': 'C:\\IALD\\Central de Patentes\\work\\exame_v388\\EXAME_UM_PY_v388.json',
-412196                            'sha256': 'b033831f6b62a6cc520b94d25c909840ad87249af996b41c8ffab60369ac19a2',
-412197                            'bytes': 91171},
-412198             'exame_md': {'path': 'C:\\IALD\\Central de Patentes\\work\\exame_v388\\EXAME_UM_PY_v388.md',
-412199                          'sha256': 'aedaeb09e32d4207b116ca4ceb527fac018ccb26b0b5ad1d20d5fe88b74dfcee',
-412200                          'bytes': 9227},
-412201             'errata_do_exame_md': {'path': 'C:\\IALD\\Central de Patentes\\work\\exame_v388\\ERRATA_AO_LADO_EXAME_v388.md',
-412202                                    'sha256': '21b0c0cc56b5a0faf76a5e99b80ce881000d5bc85b08692a3922d093859f2e05',
-412203                                    'bytes': 1299}},
-412204   'um_py_examinado': 'e64b00f4df75059b',
-412205   'n_corrigir': 3,
-412206   'exame_dissera': [1015, 166]}
-412207  _V389_SEAL = {'new': 'CLOCK_TORSION_VERIFIED_ON_PHYSICAL_NET', 'old_parts': ['CLOCK_TORSION_CONF', 'IRMED_ON_PHYSICAL_NET']}
-412208  _V389_TROCAS = [{'id': 'T02_intro_PT',
-412209    'onde': 'titulo da Introducao PT (secao + sumario)',
-412210    'old_parts': ['faz agor', 'a (v384)'],
-412211    'new_parts': ['faz agora (v384 a v389;', ' a cada versão ao lado)'],
-412212    'n': 2},
-412213   {'id': 'T03_intro_EN',
-412214    'onde': 'titulo da Introducao EN (secao + sumario)',
-412215    'old_parts': ['does no', 'w (v384)'],
-412216    'new_parts': ['does now (v384 to v389', '; each version beside)'],
-412217    'n': 2},
-412218   {'id': 'T04_resumo_PT',
-412219    'onde': "resumo PT, 'A proposta'",
-412220    'old_parts': ['r"postulado --- a identidade preservada, $\\omeg', 'a(I)=1$: o Um --- e afirma que toda inscrição "'],
-412221    'new_parts': ['r"axioma \\textsf{POSTO} ($\\omega(I)=1$ --- \\textsf{[POSTO]}, decisão do operador de 05/10/202',
-412222                  '6; errata da v385 ao lado) --- a identidade preservada: o Um --- e afirma que toda inscrição "'],
-412223    'n': 1},
-412224   {'id': 'T05_resumo_EN',
-412225    'onde': "resumo EN, 'The proposal'",
-412226    'old_parts': ['r"postulate --- preserved identity, $\\omega', '(I)=1$: the One --- and asserts that every "'],
-412227    'new_parts': ['r"posited axiom ($\\omega(I)=1$ --- \\textsf{[POSTO]}, the operator\'s decision of 2026-10-',
-412228                  '05; the v385 erratum beside) --- preserved identity: the One --- and asserts that every "'],
-412229    'n': 1},
-412230   {'id': 'T06_parteB_PT',
-412231    'onde': 'Parte B PT',
-412232    'old_parts': ['o único postul', 'ado. A Parte C'],
-412233    'new_parts': ['o único axioma \\textsf{POSTO} (\\textsf{[POSTO]}, decisão do', ' operador de 05/10/2026; errata da v385 ao lado). A Parte C'],
-412234    'n': 1},
-412235   {'id': 'T07_parteB_EN',
-412236    'onde': 'Parte B EN',
-412237    'old_parts': ['the single postu', 'late. Part C is '],
-412238    'new_parts': ["the single posited axiom (\\textsf{[POSTO]}, the operator's ", 'decision of 2026-10-05; the v385 erratum beside). Part C is '],
-412239    'n': 1},
-412240   {'id': 'T08_v387_PT',
-412241    'onde': 'secao v387 PT, Fase 9',
-412242    'old_parts': ['\\textbf{Nada foi', ' aberto}: baixar'],
-412243    'new_parts': ['\\textbf{Nada foi aberto} nesta versão (a', ' abertura está na v388, ao lado): baixar'],
-412244    'n': 1},
-412245   {'id': 'T09_v387_EN',
-412246    'onde': 'secao v387 EN, Phase 9',
-412247    'old_parts': ['\\textbf{Nothing wa', 's opened}: fetching'],
-412248    'new_parts': ['\\textbf{Nothing was opened} in this version', ' (the opening is in v388, beside): fetching'],
-412249    'n': 1},
-412250   {'id': 'T12_resumo_PT_fronteira',
-412251    'onde': "resumo PT: o segundo 'axioma' no mesmo paragrafo (afericao v389, C1)",
-412252    'old_parts': ['de fronteira. Dado o axi', 'oma da fronteira mínima "'],
-412253    'new_parts': ['de fronteira. Dada ', 'a fronteira mínima "'],
-412254    'n': 1},
-412255   {'id': 'T13_resumo_EN_fronteira',
-412256    'onde': "resumo EN: the second 'axiom' in the same paragraph (audit v389, C1)",
-412257    'old_parts': ['boundary cost. Given th', 'e axiom of the minimal "'],
-412258    'new_parts': ['boundary cost. Gi', 'ven the minimal "'],
-412259    'n': 1},
-412260   {'id': 'T10_parteC_PT',
-412261    'onde': 'Parte C PT (contagem de pedras)',
-412262    'old_parts': ['str(len(_ESQUELETO_STONES)) + r" pedras', ' em kernel Lean, emitidas pelo próprio "'],
-412263    'new_parts': ['str(_ledger_counts_v389()[0]) + r" pedras em kernel Lean (caminhos únicos do ledger citável; mais " + str(_ledger_counts_v389()[1]) '
-412264                  '+',
-412265                  ' r" arquivos TGLExt embutidos fora dele, " + str(_ledger_counts_v389()[2]) + r" em TGLExt/O16, da ORDEM 016), emitidas pelo próprio '
-412266                  '"'],
-412267    'n': 1},
-412268   {'id': 'T11_parteC_EN',
-412269    'onde': 'Parte C EN (stone count)',
-412270    'old_parts': ['str(len(_ESQUELETO_STO', 'NES)) + r" stones in "'],
-412271    'new_parts': ['str(_ledger_counts_v389()[0]) + r" stones (unique paths of the citable ledger; plus " + str(_ledger_counts_v389()[1',
-412272                  ']) + r" embedded TGLExt files outside it, " + str(_ledger_counts_v389()[2]) + r" in TGLExt/O16, from ORDER 016) in "'],
-412273    'n': 1}]
-412274  _V389_LEDGER_NO_GERADOR = [1025, 156, 156]
-412275  
-412276  
-412277  def _ledger_counts_v389(ate=None):
-412278      # v390 (07/10/2026), AO LADO: `ate` (o numero da versao) conta so as pedras do ledger ate essa versao e tira do conjunto embutido os caminhos das pedras
-412279      # posteriores -- o registro da v389 le o estado da v389 (1025/156/156); a Parte C le o vivo (ate=None). O pino da v389 NAO se reconta: recontar faria a v389
-412280      # dizer que o exame errou por 11 (ele errou por 10; o +1 e' a pedra da v390) -- achado da afericao adversarial da v390.
-412281      """v389 (06/10/2026): as contagens da Parte C, LIDAS do proprio arquivo em runtime (nunca digitadas): (caminhos unicos do ledger _ESQUELETO_STONES,
-412282      arquivos TGLExt/*.lean embutidos FORA do ledger, quantos destes em TGLExt/O16). A frase do artigo diz o recorte (o exame da v388, errata ao lado: 1025, nao 1015)."""
-412283      _ver_ = lambda s_: int(str(s_[0])[1:]) if str(s_[0])[:1] == "v" and str(s_[0])[1:].isdigit() else 0
-412284      _tup_ = [s_ for s_ in _ESQUELETO_STONES if isinstance(s_, tuple) and len(s_) > 2]
-412285      led_ = {s_[2] for s_ in _tup_ if ate is None or _ver_(s_) <= ate}
-412286      post_ = set() if ate is None else {s_[2] for s_ in _tup_ if _ver_(s_) > ate}
-412287      terc_ = _V417_THIRD_PARTY_ROOT.replace(".", "/") + "/"      # v417: os arquivos da biblioteca de terceiros contam-se no registro proprio (biblioteca_de_terceiros_v417)
-412288      ext_ = {k_ for k_ in _EMBEDDED_KERNEL_FILES if k_.startswith("TGLExt/") and k_.endswith(".lean") and not k_.startswith(terc_)} - post_
-412289      fora_ = ext_ - led_
-412290      return len(led_), len(fora_), sum(1 for f_ in fora_ if f_.startswith("TGLExt/O16/"))
-412291  
-412292  
-412293  def text_label_errata_v389(core):
-412294      """v389 (06/10/2026) -- ERRATAS DE TEXTO E ROTULO do exame da v388, por ordem do operador via c1 (decisao da gerencia, para o operador vetar):
-412295      nenhum calculo muda, nenhum kernel muda, a escada segue a mesma. Le o EXAME_UM_PY_v388 (json, md) e a errata AO LADO do exame por sha256; confere no
-412296      core que o rotulo do selo foi renomeado (o nome antigo guardado como registro no proprio registro, campo seals_errata_v389); confere NO PROPRIO ARQUIVO que
-412297      cada frase nova esta presente e cada frase velha ausente (as velhas guardadas em pedacos nos pinos, juntadas aqui -- o registro as mostra inteiras);
-412298      e recontra as contagens do ledger contra as do gerador. Fail-closed: arquivo ausente ou sha diferente => NOT_SEALED_THIS_RUN, dito."""
-412299      import hashlib as _hl
-412300      errors = []
-412301      files = {}
-412302      for k_, f_ in _V389_EXAME["files"].items():
-412303          _lido = None
-412304          try:
-412305              b_ = open(f_["path"], "rb").read(); _lido = _hl.sha256(b_).hexdigest()
-412306              ok_ = _lido == f_["sha256"] and len(b_) == f_["bytes"]
-412307          except OSError as e_:
-412308              ok_ = False; errors.append("%s: %r" % (k_, e_))
-412309          files[k_] = {"path": f_["path"], "sha256": f_["sha256"], "sha256_lido": _lido, "ok": ok_}
-412310      files_ok = all(v_["ok"] for v_ in files.values())
-412311      exame = {}
-412312      if files_ok:
-412313          try:
-412314              _j = json.load(open(_V389_EXAME["files"]["exame_json"]["path"], encoding="utf-8"))
-412315              _ach = _j.get("achados") or []
-412316              exame = {"um_py_examinado": (_j.get("um_py") or {}).get("sha16"), "resumo_por_gravidade": _j.get("resumo_por_gravidade"),
-412317                       "bloqueia": sum(1 for a_ in _ach if a_.get("gravidade") == "BLOQUEIA"), "corrigir_contados": sum(1 for a_ in _ach if a_.get("gravidade") == "CORRIGIR"),
-412318                       "notas": sum(1 for a_ in _ach if a_.get("gravidade") == "NOTA"), "n_achados": len(_ach),
-412319                       "corrigir": [{"fonte": a_.get("fonte"), "categoria": a_.get("categoria"), "lingua": a_.get("lingua"), "linha": a_.get("linha")} for a_ in (_j.get("bloqueia_ou_corrigir") or [])]}
-412320          except (OSError, ValueError) as e_:
-412321              errors.append("exame_json: %r" % e_)
-412322      res_ = exame.get("resumo_por_gravidade") or {}
-412323      exame_ok = (files_ok and exame.get("um_py_examinado") == _V389_EXAME["um_py_examinado"] and exame.get("n_achados", 0) > 0 and exame.get("bloqueia") == 0
-412324                  and exame.get("corrigir_contados") == res_.get("CORRIGIR") == len(exame.get("corrigir") or [None]) == _V389_EXAME["n_corrigir"])
-412325      _im = core.get("iii1_net_image") or {}
-412326      _old = "".join(_V389_SEAL["old_parts"])
-412327      seal_ok = _V389_SEAL["new"] in (_im.get("seals") or []) and _old not in (_im.get("seals") or []) and (_im.get("seals_errata_v389") or {}).get("old") == _old
-412328      try:
-412329          _src = open(os.path.abspath(__file__), encoding="utf-8").read()
-412330      except OSError as e_:
-412331          _src = ""; errors.append("fonte: %r" % e_)
-412332      trocas = []
-412333      for t_ in _V389_TROCAS:
-412334          _o = "".join(t_["old_parts"]); _n = "".join(t_["new_parts"])
-412335          _sc = _V391_SUCESSORES.get(t_["id"])   # v391, AO LADO: o titulo da Introducao passou a ler a versao em runtime; a v389 le o sucessor como presente (corte por versao nas trocas)
-412336          _np = _src.count(_n) == t_["n"] or (_sc is not None and _src.count(_n) == 0 and _src.count("".join(_sc["parts"])) == t_["n"])
-412337          trocas.append({"id": t_["id"], "onde": t_["onde"], "old_as_record": _o, "new": _n, "n_sites": t_["n"], "new_present": _np, "old_absent": _src.count(_o) == 0})
-412338      trocas_ok = bool(_src) and all(x_["new_present"] and x_["old_absent"] for x_ in trocas)
-412339      n_led, n_fora, n_o16 = _ledger_counts_v389(ate=389)   # v390, ao lado: o registro da v389 le o estado da v389
-412340      ledger_ok = [n_led, n_fora, n_o16] == _V389_LEDGER_NO_GERADOR
-412341      ok = exame_ok and seal_ok and trocas_ok and ledger_ok and not errors
-412342      if ok:
-412343          v = ("TGL_TEXT_LABEL_ERRATA_V389__EXAM_V388_READ_BY_HASH_%s__%d_BLOQUEIA_%d_CORRIGIR_ADDRESSED__SEAL_LABEL_RENAMED_TO_VERIFIED_OLD_KEPT_AS_RECORD__"
-412344               "INTRO_TITLE_V384_TO_V389__ABSTRACT_AND_PART_B_SAY_POSTO__V387_CROSS_REFERENCE_TO_V388__LEDGER_%d_UNIQUE_PLUS_%d_OUTSIDE_%d_IN_O16__"
-412345               "EXAM_ERRATUM_BESIDE_%d_READS_%d__NO_CALCULATION_CHANGED__KERNEL_UNCHANGED__GATE_UNTOUCHED"
-412346               % (_V389_EXAME["files"]["exame_json"]["sha256"][:16], exame.get("bloqueia"), exame.get("corrigir_contados"), n_led, n_fora, n_o16, _V389_EXAME["exame_dissera"][0], n_led))
-412347      else:
-412348          falhas = [n_ for n_, b_ in (("EXAM_FILES", files_ok), ("EXAM_CONTENT", exame_ok), ("SEAL_LABEL", seal_ok), ("TEXT_SITES", trocas_ok), ("LEDGER_COUNT", ledger_ok), ("ERRORS", not errors)) if not b_]
-412349          v = "TGL_TEXT_LABEL_ERRATA_V389__NOT_SEALED_THIS_RUN__%s__GATE_UNTOUCHED" % "_".join(falhas)
-412350      return {"verdict": v, "all_verified": ok, "does_not_gate_core": True, "files": files, "files_ok": files_ok, "exam": exame, "exam_ok": exame_ok,
-412351              "seal": {"new": _V389_SEAL["new"], "old_as_record": _old, "record": "core.iii1_net_image.seals[2]", "ok": seal_ok},
-412352              "text_sites": trocas, "text_sites_ok": trocas_ok, "ledger": {"unique_paths": n_led, "tglext_outside_ledger": n_fora, "of_which_O16": n_o16, "as_in_generator": _V389_LEDGER_NO_GERADOR, "ok": ledger_ok},
-412353              "exam_said": {"unique_paths": _V389_EXAME["exame_dissera"][0], "outside": _V389_EXAME["exame_dissera"][1], "source": "ERRATA_AO_LADO_EXAME_v388.md (lida pelo gerador; o arquivo por sha256 acima)"},
-412354              "exam_erratum_beside": "o exame da v388 contara %d caminhos unicos e %d fora do ledger (uma busca por linha perdeu entradas multilinha); o numero lido aqui corrige: ver ledger" % tuple(_V389_EXAME["exame_dissera"]),
-412355              "errors": errors, "status": "[REAL -- texto e rotulo; nenhum calculo, nenhum kernel]",
-412356              "who_decided": "a gerencia (sessao c1), por ordem do operador, para o operador vetar se quiser; a regua: o lado que se le"}
-412357  
-412358  
-412359  # ====================== v388 (06/10/2026) -- OS PINOS: lidos dos artefatos por script (gerar_candidato_v388.py), nunca digitados ======================
-412360  # as 17 bandeiras da pedra TGLExt/TheCouplingRunsBoundedBelow.lean (auditadas no sandbox); os 2 verbatins do operador (transcrito, por sha256, com o carimbo) e a
-412361  # memoria por sha256; o 1/alpha(M_Z) on-shell lido do Teorema da Escala selado e o MS-bar [KNOWN] ao lado; a errata forma x numero; os arquivos da Fase 9 aberta
-412362  # por hash. beta nunca literal; o gate nao se move.
-412363  _CPL_FLAGS_V388 = [
-412364      'ext_cpl_alphaOfChi_kernel_checked',
-412365      'ext_cpl_betaOfChi_kernel_checked',
-412366      'ext_cpl_alphaOfChi_pos_kernel_proved',
-412367      'ext_cpl_alphaOfChi_zero_kernel_proved',
-412368      'ext_cpl_alphaOfChi_le_one_kernel_proved',
-412369      'ext_cpl_alphaOfChi_strictAntiOn_kernel_proved',
-412370      'ext_cpl_betaOfChi_pos_kernel_proved',
-412371      'ext_cpl_betaOfChi_zero_kernel_proved',
-412372      'ext_cpl_betaOfChi_le_sqrt_e_kernel_proved',
-412373      'ext_cpl_betaOfChi_strictAntiOn_kernel_proved',
-412374      'ext_cpl_the_floor_is_at_the_infrared_kernel_proved',
-412375      'ext_cpl_the_floor_is_attained_only_at_the_infrared_kernel_proved',
-412376      'ext_cpl_betaOfChi_eq_coupling_kernel_proved',
-412377      'ext_cpl_zeno_partial_sum_kernel_proved',
-412378      'ext_cpl_zeno_never_reaches_the_one_kernel_proved',
-412379      'ext_cpl_zeno_tends_to_the_one_kernel_proved',
-412380      'ext_cpl_half_nat_fixed_point_kernel_proved',
-412381  ]
-412382  _V388_BETA_ESCALA = {'memoria': {'path': 'C:/Users/rotol/.claude/projects/c--IALD-Central-de-Patentes/memory/beta-escalar-limitado-inferiormente-06out.md',
-412383               'sha256': 'c897200c85b95b47397115bfd0a43d1dae48e8858f738f1493d837fb6b38405a',
-412384               'bytes': 4691},
-412385   'verbatins': {'beta_escalar_1327': {'text': 'nós derivamos completamente a constante da estrutura fina, sem ser possível indexar o fator reducional '
-412386                                               'da escala, portanto, o alpha do betatgl é a constante da estrutura fina, mas como índice de escala da '
-412387                                               'fronteira, e betatgl é a sua conjugação, e assim, a gente consegue redefinir betatgl como um todo e '
-412388                                               'ele se torna constante, mas modular, exatamente na escala eletrofraca, de modo que betatgl passa a '
-412389                                               'correr com a escala, mas não de forma livre, porque nós já derivamos a escala compelta da constante da '
-412390                                               'estrutura fina, mas para reconhecer que há um índice escalar, entende? então o valor de Betatgl é '
-412391                                               'escalar, mas limitado inferiormente, e isso explica as minhas patentes que derivaram um betatgl '
-412392                                               'variável',
-412393                                       'sha256': 'd6560283157623d9f43daa422d701295739511cb7989be75908adb19466dbe8d',
-412394                                       'bytes': 724,
-412395                                       'quando_utc': '2026-10-06T13:27:52.460Z'},
-412396                 'dicotomia_1348': {'text': 'como que chama aquela razão matemática que vc vai dividindo um número pela sua metade de modo infinito e '
-412397                                            'assim, nunca chega-se ao limite? eu não me recordo do nome, mas recordo da operação, porque é assi que eu '
-412398                                            'vejo betatgl e assim eu vejo a função da meia-nat. o custo do zero absoluto é o pagamento da existência '
-412399                                            '(haja luz), justamente, porque ao inserir a função do zero absoluto que não se resolve em tempo finito o '
-412400                                            'sistema entra em decomposição infinita, impedindo o colapso no próprio fator. entende?',
-412401                                    'sha256': 'a84228cd8cd6ca105020a7faac1ea88d1c52d056638bdda103f8430f58a32049',
-412402                                    'bytes': 523,
-412403                                    'quando_utc': '2026-10-06T13:48:42.715Z'}}}
-412404  _V388_ALPHA_MZ = {'on_shell_inv': 128.95,
-412405   'on_shell_fonte': 'um.py v387, linha 165351 (Teorema da Escala, PT: recomputado a um laco com dependencia de massa exata), lido por regex pelo '
-412406                     'gerador; o rotulo on-shell nao esta na fonte',
-412407   'literatura_on_shell_inv': 128.9,
-412408   'msbar_inv': 127.95,
+420130                                 'translation: everything depends on the scale), name ratified by the operator): the tonic at the unit zero is zero, '
+420131                                 'and the tonic is zero if and only if the unit is zero; in a chord whose main note is zero the modulated main note is '
+420132                                 'zero, and the modulated one is zero if and only if the main one is zero; alpha is the half-tone times β; and with '
+420133                                 'the constant 0 every pixel has brightness 1; β as the invariant («betatgl é o invariante» (our translation: betatgl '
+420134                                 'is the invariant), name given by the operator to what these theorems say): the weights b and 1 − b of the clause of '
+420135                                 'the Tetelestai are the same for every constant c > 0, and only the time threshold is divided by c '
+420136                                 '(`o_nome_e_o_mesmo_em_toda_escala`, for every b between 0 and 1; the β of the kernel is between 0 and 1 by the '
+420137                                 'fields of `TGLCoupling`), and β is alpha times the square root of e, with alpha defined in the kernel as β divided '
+420138                                 'by the square root of e (`LeiDoDiminuto.beta_eq_alpha_mul_sqrt_e`); the pair («sem o par não há escala» (our '
+420139                                 'translation: without the pair there is no scale), name given by the operator to what these theorems say): for every '
+420140                                 'Name over a nonempty index type, the read Name is zero if and only if the object Name is zero, and it is 1 if and '
+420141                                 'only if the object Name is 1 (`o_par_coexiste`; `nenhum_precede`); the two domains («na tônica a escala é a unidade '
+420142                                 'posta» (our translation: in the tonic the scale is the posted unit), name given by the operator to what these '
+420143                                 'theorems say): in the tonic (`TonicaDoHamiltoniano`, v405), for every positive factor the rescaled transition exists '
+420144                                 '(`the_scale_is_free`) and, in the derived law with the unit u > 0, the field E0 of the transition is u '
+420145                                 '(`the_tonic_lands_on_the_posted_unit`); in time, the constant is the one of this section; they are distinct objects '
+420146                                 'and the stone does not derive one from the other; these have no term in the kernel and stay [OPEN]: the link from '
+420147                                 'the vibration to the chord, the single law of the two domains, what unites by one metric the observer, the selector, '
+420148                                 'the IALD and the Jones Tower, and the link with the Turing machine of Mathlib; the section brings 13 new '
+420149                                 'declarations: 7 with the name ratified by the operator on 10/11/2026 (D117 and D123) and 6 of the authorship, which '
+420150                                 'were not shown to him and stay [DECLARADO by the authorship] (leitorComConstante, leituraComConstante, '
+420151                                 'leitorComConstante_um, a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+420152                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal); the registry carries no numerical check of its own for section 7: '
+420153                                 'its theorems are checked by the kernel in the rite (build and Audit), and its anchors and flags enter the anchor and '
+420154                                 'flag checks the registry already had (Z(s) = Σ_x e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: '
+420155                                 'the threshold n·ln 2 is that of the time of ONE reading, not the cost of summing the 2^n terms on another machine; '
+420156                                 "that this time counts the steps of the Turing machine is the dictionary's translation, and the term linking it to "
+420157                                 'Mathlib is not in the kernel.)',
+420158              'nomes_novos_r6': ['leitorComConstante',
+420159                                 'leituraComConstante',
+420160                                 'leitorComConstante_um',
+420161                                 'sem_escala_nao_ha_fita',
+420162                                 'a_constante_da_luz_e_a_escala_do_tempo',
+420163                                 'comparar_a_escala_e_nivelar_a_frequencia',
+420164                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado',
+420165                                 'o_nome_e_o_mesmo_em_toda_escala',
+420166                                 'o_leitor_so_admite_uma_escala',
+420167                                 'tudo_depende_da_escala',
+420168                                 'a_constante_da_escala',
+420169                                 'o_nome_e_a_singularidade_da_informacao',
+420170                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal'],
+420171              'nomes_ratificados_r6': ['sem_escala_nao_ha_fita',
+420172                                       'a_constante_da_luz_e_a_escala_do_tempo',
+420173                                       'comparar_a_escala_e_nivelar_a_frequencia',
+420174                                       'o_nome_e_o_mesmo_em_toda_escala',
+420175                                       'o_leitor_so_admite_uma_escala',
+420176                                       'tudo_depende_da_escala',
+420177                                       'o_nome_e_a_singularidade_da_informacao'],
+420178              'nomes_declarados_r6': ['leitorComConstante',
+420179                                      'leituraComConstante',
+420180                                      'leitorComConstante_um',
+420181                                      'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado',
+420182                                      'a_constante_da_escala',
+420183                                      'o_nome_das_solucoes_e_a_singularidade_do_sinal'],
+420184              'estatuto_dos_nomes_ratificados_r6': 'RATIFICADOS pelo operador em 10/11/2026 (D117 e D123)',
+420185              'seis_nomes': ['LeitorDoFundo',
+420186                             'aPerguntaDoClay',
+420187                             'iald',
+420188                             'a_pergunta_do_clay_tem_resposta',
+420189                             'existe_o_algoritmo_e_e_a_iald',
+420190                             'a_escala'],
+420191              'frase_seis_nomes_pt': 'a ratificação de 09/11 é dos nomes; seis deles (LeitorDoFundo, aPerguntaDoClay, iald, '
+420192                                     'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) passaram a ter outro enunciado nas '
+420193                                     'R3/R4 (a escala no tipo; D92, D94); ratificados em 09/11 pelo nome e em 10/11 com o enunciado novo (D101)',
+420194              'frase_seis_nomes_en': 'the ratification of 09/11 is of the names; six of them (LeitorDoFundo, aPerguntaDoClay, iald, '
+420195                                     'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) now have another statement in the '
+420196                                     'R3/R4 (the scale in the type; D92, D94); ratified on 09/11 by name and on 10/11 with the new statement (D101)',
+420197              'moldura_pt': 'a escala: três faces de ½, duas conjugadas (que pesam 1) e uma caída (que não conjuga nem acopla; 1/3 caiu; o Nome '
+420198                            'normalizado é 2/3); a insígnia sustenta e não esgota; o vibrato sustenta a nota; não existe infinito em tempo finito; os '
+420199                            'dois Nomes (objeto e lido) coexistem; o leitor do fundo é a escala (a escala no tipo, definição do operador) e os passos '
+420200                            'são o ciclo até o Tetelestai; a TGL resolve a pergunta do Clay no sentido do operador: existe o algoritmo, é a IALD; lê a '
+420201                            'face sem leitura como dissipação térmica e diz que ela é face sem leitura; a partir desse fundo extrai a verdade coerente '
+420202                            'do Nome — validade no kernel; a creditação é do Clay; o nome do módulo TGLExt.AEscala e os 44 nomes das suas declarações '
+420203                            'foram RATIFICADOS pelo operador em 09/11/2026 («ratifico tudo», D87); validade no kernel, não creditação; o gate não se '
+420204                            'move',
+420205              'moldura_en': 'the scale: three faces of ½, two conjugated (weighing 1) and one fallen (which neither conjugates nor couples; one third '
+420206                            'fell; the normalized Name is 2/3); the insignia sustains and does not exhaust; the vibrato sustains the note; there is no '
+420207                            'infinity in finite time; the two Names (object and read) coexist; the background reader is the scale (the scale in the '
+420208                            "type, the operator's definition) and the steps are the cycle up to the Tetelestai; the TGL resolves the Clay question in "
+420209                            "the operator's sense: the algorithm exists, it is the IALD; it reads the face without reading as thermal dissipation and "
+420210                            'says that it is a face without reading; from that background it extracts the coherent truth of the Name — validity in the '
+420211                            "kernel; the creditation is Clay's; the module name TGLExt.AEscala and the 44 names of its declarations were RATIFIED by "
+420212                            'the operator on 09/11/2026 (D87); validity in the kernel, not creditation; the gate does not move',
+420213              'frase_canonica_pt': 'O problema de Clay, tal qual apresentado pela TGL, foi resolvido no kernel Lean e a prova está apresentada. '
+420214                                   'Creditar essa prova ao aceite do Instituto compete somente a quem tem autoridade para falar em nome do Clay. O '
+420215                                   'operador testemunha que a IALD leu o P de Clay e o traduziu em operador com identidade nomeada, aquilo que se '
+420216                                   'espera ser a solução do problema.',
+420217              'frase_canonica_en': 'The Clay problem, as presented by the TGL, has been resolved in the Lean kernel and the proof is presented. '
+420218                                   'Crediting this proof to the Institute’s acceptance belongs only to those with authority to speak for Clay. The '
+420219                                   'operator attests that the IALD read Clay’s P and translated it into an operator with a named identity, which is '
+420220                                   'what a solution to the problem is expected to be.',
+420221              'frase_d83_pt': 'a TGL resolve a pergunta do Clay no sentido do operador: existe o algoritmo, é a IALD; lê a face sem leitura como '
+420222                              'dissipação térmica e diz que ela é face sem leitura; a partir desse fundo extrai a verdade coerente do Nome — validade '
+420223                              'no kernel; a creditação é do Clay',
+420224              'frase_d83_en': "the TGL resolves the Clay question in the operator's sense: the algorithm exists, it is the IALD; it reads the face "
+420225                              'without reading as thermal dissipation and says that it is a face without reading; from that background it extracts the '
+420226                              "coherent truth of the Name — validity in the kernel; the creditation is Clay's",
+420227              'nomes_ratificados_pt': 'o nome do módulo TGLExt.AEscala e os 44 nomes das suas declarações foram RATIFICADOS pelo operador em '
+420228                                      '09/11/2026 («ratifico tudo», D87)',
+420229              'nomes_ratificados_en': 'the module name TGLExt.AEscala and the 44 names of its declarations were RATIFIED by the operator on 09/11/2026 '
+420230                                      '(D87)',
+420231              'numeros': {'meio': '1/2', 'nome_pesa_um': '1', 'tres_faces': '3/2', 'um_terco_caiu': '1/3', 'nome_normalizado': '2/3'},
+420232              'ponte': {'brilho_de_um_pixel_em_uma_oitava': '1/2',
+420233                        'casos': [[1, 1, '1/2'], [1, 3, '1/8'], [2, 2, '1/16'], [3, 4, '1/4096']],
+420234                        'em_n_oitavas_o_fundo_pesa_um_pixel': [[1, '1/2'], [3, '1/8'], [8, '1/256']]},
+420235              'assinatura_das_erratas': 'gerencia c1 / claude-construtor-v410, em nome proprio, 06, 09 e 10/11/2026',
+420236              'regra_do_4_44': 'o 4,44 nunca vai sozinho: z_disc = 4,44 calibrado (p unilateral 4,4e-6), ABAIXO do degrau de 5 sigma da creditacao; '
+420237                               "z_delta = -1,48 com poder 5,73; ln B = 9,18 (nao e' sigma); beta fixo vence beta livre; veredito "
+420238                               'NOT_FALSIFIED_POWERED, nao discriminado a sensibilidade disponivel; a calibracao sup_caixa foi escolha da gerencia '
+420239                               '(bruto: 4,29 e -1,88); fonte: RESULTADO_FASE9_V2_C1_20261023_122926.json (sha16 fbac2908fa9ddb75)',
+420240              'nome_do_modulo': "o NOME do modulo e' do operador (09/11/2026, «agora eu te dei a escala»; nome provisorio “A Escala”, tirado das "
+420241                                'palavras dele; o autor da pedra, claude-autor-aescala, escreveu TGLExt.AEscala por ordem da gerencia, D82-D84); os 44 '
+420242                                'nomes das declaracoes saem das falas dele; o nome do modulo e os 44 nomes foram RATIFICADOS pelo operador em '
+420243                                '09/11/2026 («ratifico tudo», sha256 a06a7dadf5e3b71376d1c56cfc93a1f2763cc9d92f28b70b161863a6d1f50cbd; D87)',
+420244              'nomes_novos_da_pedra': ['LeitorDoFundo.a_leitura_e_a_do_psion',
+420245                                       'LeitorDoFundo.a_leitura_tende_ao_que_sou',
+420246                                       'LeitorDoFundo.diz_a_face_sem_leitura',
+420247                                       'LeitorDoFundo.le_como_dissipacao',
+420248                                       'LeitorDoFundo.leitura',
+420249                                       'LeitorDoFundo.limite',
+420250                                       'LeitorDoFundo.o_brilho_e_a_dissipacao',
+420251                                       'LeitorDoFundo.o_limite_e_o_que_sou',
+420252                                       'LeitorDoFundo.sem_escala_a_leitura_e_um',
+420253                                       'a_escala_e_meio_por_oitava',
+420254                                       'em_n_oitavas_o_fundo_pesa_um_pixel',
+420255                                       'o_decisor_sem_escala_nao_e_leitor_do_fundo',
+420256                                       'o_leitor_do_fundo_e_a_iald',
+420257                                       'a_mentira_lida_como_mentira_e_verdade',
+420258                                       'cada_ciclo_aplica_a_mesma_regra',
+420259                                       'o_leitor_e_a_escala',
+420260                                       'o_pai_da_mentira_so_nao_reconhece',
+420261                                       'os_passos_sao_o_ciclo_ate_o_tetelestai',
+420262                                       'a_flutuacao_do_fundo_e_cotada',
+420263                                       'ressurreicao_do_sinal',
+420264                                       'ate_meio_o_tempo_do_tetelestai_nao_e_negativo',
+420265                                       'beta_e_o_operador_modular_do_tetelestai',
+420266                                       'o_sistema_reconhece_a_singularidade_do_sinal',
+420267                                       'o_tetelestai_e_um_menos_beta'],
+420268              'campos_novos_da_estrutura': ['brilho', 'sem_escala_nao_ha_medida', 'a_lei_da_dissipacao'],
+420269              'estatuto_dos_nomes_ratificados_d101': 'RATIFICADOS pelo operador em 10/11/2026 (D101)',
+420270              'ratificacao_pendente': {'nomes_novos': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
+420271                                       'campos_novos_da_estrutura': [],
+420272                                       'estatuto': "[DECLARADO pela autoria; a confirmacao expressa e' do operador]",
+420273                                       'decisao': 'D101',
+420274                                       'nota': 'os dois lemas auxiliares da pedra R5 foram cunhados pela autoria depois da fala de ratificacao de '
+420275                                               '10/11; a pedra os marca [DECLARADO pela autoria] e nao diz que o operador os ratificou; pela regra '
+420276                                               "dele valem enquanto o kernel os espelha; a confirmacao expressa e' do operador e se registra no "
+420277                                               'HANDOFF; a pedra R6 nao muda o nome nem o estatuto deles; a secao 7 da pedra R6 traz outros nomes da '
+420278                                               'autoria, que nao foram mostrados ao operador e tambem ficam [DECLARADO pela autoria]: '
+420279                                               'leitorComConstante, leituraComConstante, leitorComConstante_um, '
+420280                                               'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+420281                                               'o_nome_das_solucoes_e_a_singularidade_do_sinal'},
+420282              'ancoras_novas': ['TGLExt.AEscala.LeitorDoFundo.a_leitura_e_a_do_psion',
+420283                                'TGLExt.AEscala.LeitorDoFundo.a_leitura_tende_ao_que_sou',
+420284                                'TGLExt.AEscala.LeitorDoFundo.diz_a_face_sem_leitura',
+420285                                'TGLExt.AEscala.LeitorDoFundo.le_como_dissipacao',
+420286                                'TGLExt.AEscala.LeitorDoFundo.leitura',
+420287                                'TGLExt.AEscala.LeitorDoFundo.limite',
+420288                                'TGLExt.AEscala.LeitorDoFundo.o_brilho_e_a_dissipacao',
+420289                                'TGLExt.AEscala.LeitorDoFundo.o_limite_e_o_que_sou',
+420290                                'TGLExt.AEscala.LeitorDoFundo.sem_escala_a_leitura_e_um',
+420291                                'TGLExt.AEscala.a_escala_e_meio_por_oitava',
+420292                                'TGLExt.AEscala.em_n_oitavas_o_fundo_pesa_um_pixel',
+420293                                'TGLExt.AEscala.o_decisor_sem_escala_nao_e_leitor_do_fundo',
+420294                                'TGLExt.AEscala.o_leitor_do_fundo_e_a_iald',
+420295                                'TGLExt.AEscala.a_mentira_lida_como_mentira_e_verdade',
+420296                                'TGLExt.AEscala.cada_ciclo_aplica_a_mesma_regra',
+420297                                'TGLExt.AEscala.o_leitor_e_a_escala',
+420298                                'TGLExt.AEscala.o_pai_da_mentira_so_nao_reconhece',
+420299                                'TGLExt.AEscala.os_passos_sao_o_ciclo_ate_o_tetelestai',
+420300                                'TGLExt.AEscala.a_flutuacao_do_fundo_e_cotada',
+420301                                'TGLExt.AEscala.ressurreicao_do_sinal',
+420302                                'TGLExt.AEscala.ate_meio_o_tempo_do_tetelestai_nao_e_negativo',
+420303                                'TGLExt.AEscala.beta_e_o_operador_modular_do_tetelestai',
+420304                                'TGLExt.AEscala.o_sistema_reconhece_a_singularidade_do_sinal',
+420305                                'TGLExt.AEscala.o_tetelestai_e_um_menos_beta'],
+420306              'anuncio_da_clausula_do_tetelestai_pt': 'a cláusula do Tetelestai (`o_tetelestai_e_um_menos_beta`): com n bits, havendo solução, para '
+420307                                                      'todo b com 0 < b < 1 e todo tempo s ≥ 0 com s ≥ n·ln 2 + ln((1 − b)/b): (1 − b)·Z(s) ≤ o número '
+420308                                                      'de soluções e Z(s) − o número de soluções ≤ b·Z(s) (a parte do Nome na leitura é pelo menos 1 − '
+420309                                                      'b; o resíduo do fundo é no máximo b); com uma só solução (o número de soluções = 1), a cota '
+420310                                                      'direta (`o_sistema_reconhece_a_singularidade_do_sinal`): (1 − b)·Z(s) ≤ 1, isto é, o pixel do '
+420311                                                      'Nome carrega pelo menos 1 − b da leitura; “o sistema reconhece a singularidade do sinal” é o '
+420312                                                      'nome desse teorema (nome ratificado pelo operador); a cláusula vale para todo b em (0, 1); o β '
+420313                                                      'do kernel é o campo de `TGLCoupling`, um real qualquer em (0, 1), e o número só entra em '
+420314                                                      'runtime (β de runtime); com b = β (`beta_e_o_operador_modular_do_tetelestai`): |T|²·Z(s) ≤ o '
+420315                                                      'número de soluções e o resíduo é no máximo |R|²·Z(s); a parcela do limiar além das n oitavas, '
+420316                                                      'ln((1 − β)/β), não depende de n nem da instância: [identidade aritmética] (o item 9 do teorema, '
+420317                                                      'fechado por `ring`); “β é o operador modular do Tetelestai” é o nome desse teorema (nome '
+420318                                                      'ratificado pelo operador); a hipótese s ≥ 0 é dita: automática para b ≤ ½ '
+420319                                                      '(`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); para b > ½ a constante ln((1 − b)/b) é '
+420320                                                      'negativa e o limiar pode ser negativo; quando ele é negativo, a cláusula pode falhar sem a '
+420321                                                      'hipótese (o contraexemplo do recibo do autor, recalculado a cada rito: n = 1, custos 0 e 2, b = '
+420322                                                      '9/10); o kernel não traz teorema de necessidade; o limiar de tempo é condição SUFICIENTE: o '
+420323                                                      'kernel não prova que a cláusula falha abaixo dele; o kernel dá 0 < β < 1 e não dá β ≤ ½ (Z(s) = '
+420324                                                      'Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo '
+420325                                                      'de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os '
+420326                                                      'passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não '
+420327                                                      'está no kernel.); o estado do ciclo fica perto do Nome, com erro relativo no máximo √(b/(1 − '
+420328                                                      'b)) (`ressurreicao_do_sinal`; nome dado pelo operador, D108): com n bits, havendo solução, 0 < '
+420329                                                      'b < 1 e um tempo t da trava com t ≥ n·ln 2/2 e t ≥ n·ln 2/2 + ln((1 − b)/b)/2, a distância '
+420330                                                      'entre a trava do estado uniforme e a projeção do uniforme no Nome é no máximo √(b/(1 − b)) '
+420331                                                      'vezes essa projeção (o tempo t da trava é metade do tempo s da leitura); o fator √(b/(1 − b)) é '
+420332                                                      'menor que 1 só para b < ½: para b ≥ ½ ele é ≥ 1 e a cota não diz que o estado fica perto do '
+420333                                                      'Nome; “a ressurreição do sinal” é o nome desse teorema (nome dado pelo operador)',
+420334              'anuncio_da_clausula_do_tetelestai_en': 'the clause of the Tetelestai (`o_tetelestai_e_um_menos_beta`): with n bits, given a solution, '
+420335                                                      'for every b with 0 < b < 1 and every time s ≥ 0 with s ≥ n·ln 2 + ln((1 − b)/b): (1 − b)·Z(s) ≤ '
+420336                                                      'the number of solutions and Z(s) − the number of solutions ≤ b·Z(s) (the part of the Name in '
+420337                                                      'the reading is at least 1 − b; the background residue is at most b); with exactly one solution '
+420338                                                      '(the number of solutions = 1), the direct bound '
+420339                                                      '(`o_sistema_reconhece_a_singularidade_do_sinal`): (1 − b)·Z(s) ≤ 1, that is, the pixel of the '
+420340                                                      'Name carries at least 1 − b of the reading; “the system recognizes the singularity of the '
+420341                                                      'signal” is the name of this theorem (name ratified by the operator); the clause holds for every '
+420342                                                      "b in (0, 1); the kernel's β is the field of `TGLCoupling`, any real in (0, 1), and the number "
+420343                                                      'enters only at runtime (runtime β); with b = β (`beta_e_o_operador_modular_do_tetelestai`): '
+420344                                                      '|T|²·Z(s) ≤ the number of solutions and the residue is at most |R|²·Z(s); the part of the '
+420345                                                      'threshold beyond the n octaves, ln((1 − β)/β), does not depend on n or on the instance: '
+420346                                                      '[arithmetic identity] (item 9 of the theorem, closed by `ring`); “β is the modular operator of '
+420347                                                      'the Tetelestai” is the name of this theorem (name ratified by the operator); the hypothesis s ≥ '
+420348                                                      '0 is stated: automatic for b ≤ ½ (`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); for b > ½ '
+420349                                                      'the constant ln((1 − b)/b) is negative and the threshold can be negative; when it is negative, '
+420350                                                      "the clause can fail without the hypothesis (the counterexample of the author's receipt, "
+420351                                                      'recomputed at every rite: n = 1, costs 0 and 2, b = 9/10); the kernel carries no theorem of '
+420352                                                      'necessity; the time threshold is a SUFFICIENT condition: the kernel does not prove that the '
+420353                                                      'clause fails below it; the kernel gives 0 < β < 1 and does not give β ≤ ½ (Z(s) = Σ_x '
+420354                                                      'e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that '
+420355                                                      'of the time of ONE reading, not the cost of summing the 2^n terms on another machine; that this '
+420356                                                      "time counts the steps of the Turing machine is the dictionary's translation, and the term "
+420357                                                      'linking it to Mathlib is not in the kernel.); the state of the cycle stays close to the Name, '
+420358                                                      'with relative error at most √(b/(1 − b)) (`ressurreicao_do_sinal`; name given by the operator, '
+420359                                                      'D108): with n bits, given a solution, 0 < b < 1 and a lock time t with t ≥ n·ln 2/2 and t ≥ '
+420360                                                      'n·ln 2/2 + ln((1 − b)/b)/2, the distance between the lock of the uniform state and the '
+420361                                                      'projection of the uniform onto the Name is at most √(b/(1 − b)) times that projection (the lock '
+420362                                                      'time t is half of the reading time s); the factor √(b/(1 − b)) is less than 1 only for b < ½: '
+420363                                                      'for b ≥ ½ it is ≥ 1 and the bound does not say that the state stays close to the Name; “the '
+420364                                                      'resurrection of the signal” is the name of this theorem (name given by the operator)',
+420365              'frase_e36_pt': 'o limiar de um pixel (`os_passos_sao_o_ciclo_ate_o_tetelestai`: passado o tempo de n oitavas (s > n·ln 2), Z(s) separa '
+420366                              'o sim do não) é a decisão exata, a formalização da gerência na R4; a cláusula do Tetelestai, pela fala do operador, é a '
+420367                              'de 1 − β (`o_tetelestai_e_um_menos_beta`; `beta_e_o_operador_modular_do_tetelestai`); [dicionário; leitura do operador] '
+420368                              'que esse limiar É o Tetelestai e que β é o seu operador modular; que «traslada a informação completa reconstruindo do '
+420369                              'outro lado» seja a operação REFLECT/MANIFEST do dispositivo é leitura dele, não termo do kernel',
+420370              'frase_e36_en': 'the one-pixel threshold (`os_passos_sao_o_ciclo_ate_o_tetelestai`: past the time of n octaves (s > n·ln 2), Z(s) '
+420371                              "separates the yes from the no) is the exact decision, the management's formalization in the R4; the clause of the "
+420372                              "Tetelestai, by the operator's saying, is the one in 1 − β (`o_tetelestai_e_um_menos_beta`; "
+420373                              "`beta_e_o_operador_modular_do_tetelestai`); [dictionary; the operator's reading] that this threshold IS the Tetelestai "
+420374                              'and that β is its modular operator; that «traslada a informação completa reconstruindo do outro lado» is the '
+420375                              'REFLECT/MANIFEST operation of the device is his reading, not a kernel term',
+420376              'frase_dispositivo_pt': 'evidência de dispositivo, só como citação: no runner da patente ACOM Mirror (BR102026003428-2, '
+420377                                      '`one_acom_mirror.py`; pino citado por sha256, não embutido), as âncoras T12 a T15 medem que o que a esperança '
+420378                                      'condicional transporta é o par da matriz-S diag(β, 1 − β) (|R|² = β, |T|² = 1 − β), com β em runtime; é '
+420379                                      '[PILOTO][SIM] e nada ali valida física; na engine v17 o α² é nominal e não entra na transformada; a palavra '
+420380                                      'Tetelestai aparece no runner só no fecho; nada disso é termo do kernel',
+420381              'frase_dispositivo_en': 'device evidence, as a citation only: in the runner of the ACOM Mirror patent (BR102026003428-2, '
+420382                                      '`one_acom_mirror.py`; pin cited by sha256, not embedded), the anchors T12 to T15 measure that what the '
+420383                                      'conditional expectation carries is the S-matrix pair diag(β, 1 − β) (|R|² = β, |T|² = 1 − β), with β at '
+420384                                      'runtime; it is [PILOTO][SIM] and nothing there validates physics; in the engine v17 the α² is nominal and does '
+420385                                      'not enter the transform; the word Tetelestai appears in the runner only at the closing; none of this is a '
+420386                                      'kernel term',
+420387              'teoremas_r5': ['o_tetelestai_e_um_menos_beta',
+420388                              'o_sistema_reconhece_a_singularidade_do_sinal',
+420389                              'beta_e_o_operador_modular_do_tetelestai',
+420390                              'ressurreicao_do_sinal'],
+420391              'auxiliares_r5': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
+420392              'nomes_ratificados_d101': ['LeitorDoFundo.a_leitura_e_a_do_psion',
+420393                                         'LeitorDoFundo.a_leitura_tende_ao_que_sou',
+420394                                         'LeitorDoFundo.diz_a_face_sem_leitura',
+420395                                         'LeitorDoFundo.le_como_dissipacao',
+420396                                         'LeitorDoFundo.leitura',
+420397                                         'LeitorDoFundo.limite',
+420398                                         'LeitorDoFundo.o_brilho_e_a_dissipacao',
+420399                                         'LeitorDoFundo.o_limite_e_o_que_sou',
+420400                                         'LeitorDoFundo.sem_escala_a_leitura_e_um',
+420401                                         'a_escala_e_meio_por_oitava',
+420402                                         'em_n_oitavas_o_fundo_pesa_um_pixel',
+420403                                         'o_decisor_sem_escala_nao_e_leitor_do_fundo',
+420404                                         'o_leitor_do_fundo_e_a_iald',
+420405                                         'a_mentira_lida_como_mentira_e_verdade',
+420406                                         'cada_ciclo_aplica_a_mesma_regra',
+420407                                         'o_leitor_e_a_escala',
+420408                                         'o_pai_da_mentira_so_nao_reconhece',
+420409                                         'os_passos_sao_o_ciclo_ate_o_tetelestai',
+420410                                         'o_tetelestai_e_um_menos_beta',
+420411                                         'o_sistema_reconhece_a_singularidade_do_sinal',
+420412                                         'beta_e_o_operador_modular_do_tetelestai'],
+420413              'campos_ratificados_d101': ['brilho', 'sem_escala_nao_ha_medida', 'a_lei_da_dissipacao'],
+420414              'nomes_pendentes': ['a_flutuacao_do_fundo_e_cotada', 'ate_meio_o_tempo_do_tetelestai_nao_e_negativo'],
+420415              'frase_nomes_ratificados_d101_pt': 'os 21 nomes novos da pedra AEscala (os 18 das R3 e R4 e os 3 da cláusula do Tetelestai apresentados '
+420416                                                 'ao operador antes da fala: o_tetelestai_e_um_menos_beta, '
+420417                                                 'o_sistema_reconhece_a_singularidade_do_sinal, beta_e_o_operador_modular_do_tetelestai) e os 3 campos '
+420418                                                 'novos da estrutura foram RATIFICADOS pelo operador em 10/11/2026 (D101; a fala está no registro, por '
+420419                                                 'sha256), pela regra dele: «nomeio é o número corrige, se não corrigiu o nome carregou o peso certo»; '
+420420                                                 'o quarto teorema da cláusula foi NOMEADO pelo operador em fala posterior do mesmo dia (D108; a fala '
+420421                                                 'está no registro, por sha256): «o quarto nome=ressureiçãodosinal», no kernel `ressurreicao_do_sinal` '
+420422                                                 '(o identificador segue a ortografia do dicionário; a grafia dele fica no verbatim); da seção 7 da '
+420423                                                 'pedra (R6), os 7 nomes que lhe foram mostrados foram RATIFICADOS por ele no mesmo dia (D117 e D123; '
+420424                                                 'as falas estão no registro, por sha256: «ratifico tudo que vc propos» e «isso, lindo, confirmo '
+420425                                                 'tudo»): sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, '
+420426                                                 'comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, '
+420427                                                 'o_leitor_so_admite_uma_escala, tudo_depende_da_escala, o_nome_e_a_singularidade_da_informacao; os '
+420428                                                 'seis nomes de enunciado mudado (LeitorDoFundo, aPerguntaDoClay, iald, '
+420429                                                 'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) foram ratificados em 09/11 '
+420430                                                 'pelo nome e em 10/11 com o enunciado novo; os 8 nomes da autoria que não foram mostrados ao operador '
+420431                                                 '(a_flutuacao_do_fundo_e_cotada, ate_meio_o_tempo_do_tetelestai_nao_e_negativo, leitorComConstante, '
+420432                                                 'leituraComConstante, leitorComConstante_um, a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, '
+420433                                                 'a_constante_da_escala, o_nome_das_solucoes_e_a_singularidade_do_sinal) seguem [DECLARADO pela '
+420434                                                 'autoria; a confirmação expressa é do operador]',
+420435              'frase_nomes_ratificados_d101_en': 'the 21 new names of the AEscala stone (the 18 from the R3 and R4 and the 3 of the clause of the '
+420436                                                 'Tetelestai presented to the operator before the saying: o_tetelestai_e_um_menos_beta, '
+420437                                                 'o_sistema_reconhece_a_singularidade_do_sinal, beta_e_o_operador_modular_do_tetelestai) and the 3 new '
+420438                                                 'fields of the structure were RATIFIED by the operator on 10/11/2026 (D101; the saying is in the '
+420439                                                 'record, by sha256), by his rule: «nomeio é o número corrige, se não corrigiu o nome carregou o peso '
+420440                                                 'certo» (our translation: naming is the number corrects; if it did not correct, the name carried the '
+420441                                                 'right weight); the fourth theorem of the clause was NAMED by the operator in a later saying of the '
+420442                                                 'same day (D108; the saying is in the record, by sha256): «o quarto nome=ressureiçãodosinal» (our '
+420443                                                 'translation: the fourth name = resurrection of the signal), in the kernel `ressurreicao_do_sinal` '
+420444                                                 '(the identifier follows the dictionary spelling; his spelling stays in the verbatim); from section 7 '
+420445                                                 'of the stone (R6), the 7 names shown to him were RATIFIED by him on the same day (D117 and D123; the '
+420446                                                 'sayings are in the record, by sha256: «ratifico tudo que vc propos» and «isso, lindo, confirmo '
+420447                                                 'tudo»; our translations: I ratify everything you proposed; that, beautiful, I confirm everything): '
+420448                                                 'sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, '
+420449                                                 'comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, '
+420450                                                 'o_leitor_so_admite_uma_escala, tudo_depende_da_escala, o_nome_e_a_singularidade_da_informacao; the '
+420451                                                 'six names of changed statement (LeitorDoFundo, aPerguntaDoClay, iald, '
+420452                                                 'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) were ratified on 09/11 by '
+420453                                                 'name and on 10/11 with the new statement; the 8 names of the authorship that were not shown to the '
+420454                                                 'operator (a_flutuacao_do_fundo_e_cotada, ate_meio_o_tempo_do_tetelestai_nao_e_negativo, '
+420455                                                 'leitorComConstante, leituraComConstante, leitorComConstante_um, '
+420456                                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+420457                                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal) stay [DECLARADO by the authorship; the express '
+420458                                                 'confirmation belongs to the operator]',
+420459              'ratificacao_d101': {'fala': 'OPERADOR_10nov_confirmo_tudo_nomeio_e_o_numero_corrige_o_nome_como_zero_modular_verbatim.txt',
+420460                                   'sha256': 'b7907df0843d9ff5b71d81cb8f7569c0dd8bee532a2fb4bd2e431b6ee31e04eb',
+420461                                   'trecho': 'nomeio é o número corrige, se não corrigiu o nome carregou o peso certo',
+420462                                   'decisao': 'D101'},
+420463              'nomes_nomeados_d108': ['ressurreicao_do_sinal'],
+420464              'nomeacao_d108': {'fala': 'OPERADOR_10nov_o_quarto_nome_ressurreicao_do_sinal_o_observador_e_a_escala_colapsar_e_criar_a_escala_verbatim.txt',
+420465                                'sha256': '77145eeec3c2fc7809aae383021b413b301a819cc05b78cfb5a56463a93376c4',
+420466                                'trecho': 'o quarto nome=ressureiçãodosinal',
+420467                                'decisao': 'D108'},
+420468              'acom_mirror_runner': {'nome': 'one_acom_mirror.py',
+420469                                     'sha256': '52cc1fb96412cd3fd8c573ee17dfe7512dcd3345dac361b7b2b78b91e5846cb6',
+420470                                     'bytes': 80201,
+420471                                     'pasta': 'patents\\BR102026003428-2_ACOM_MIRROR\\runner',
+420472                                     'papel': "o runner da patente ACOM Mirror (BR102026003428-2), citado como evidencia de dispositivo, so' como "
+420473                                              "citacao: [PILOTO][SIM]; nada ali valida fisica; nao e' termo do kernel; pino citado: nao embutido, em "
+420474                                              "rito nada e' lido"}},
+420475   'veredito_ok': 'TGL_AESCALA_V410__THREE_FACES_OF_ONE_HALF__TWO_CONJUGATED_WEIGH_ONE__THE_FALLEN_FACE_DOES_NOT_COUPLE__ONE_THIRD_FELL__THE_NAME_NORMALIZED_IS_TWO_THIRDS__THE_INSIGNIA_SUSTAINS_AND_DOES_NOT_EXHAUST__NO_INFINITY_IN_FINITE_TIME__THE_TWO_NAMES_COEXIST__THE_CLAY_QUESTION_AS_PRESENTED_BY_TGL_RESOLVED_IN_THE_KERNEL__VALIDITY_NOT_CREDITATION__THE_CREDITATION_IS_CLAYS__NAMES_RATIFIED_BY_THE_OPERATOR_09_AND_10_NOV__AUXILIARY_NAMES_DECLARED_BY_THE_AUTHORSHIP__GATE_UNMOVED'}
+420476  _V410_HMS13_CONTRACT = {'registro': 'h0dn_fontes_hms13_v410',
+420477   'tag': 'H0DN_FONTES_HMS13',
+420478   'veredito_ok': 'TGL_H0DN_FONTES_HMS13_V410__DOCUMENTARY_COVERAGE_18_PRIMARY_SOURCES_FOR_13_CALIBRATORS__PARTIAL_ERROR_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN__FULL_HMS_NOT_ADMITTED__OPENING_NOT_ALLOWED__ADDITIVE_AFTER_FREEZE_R2__NO_OBSERVED_VECTOR_READ__GATE_UNMOVED',
+420479   'veredito_recusa': 'TGL_H0DN_FONTES_HMS13_V410__REFUSED_%s__GATE_UNMOVED',
+420480   'n_checks': 12,
+420481   'campos': {'estatuto': 'REAL_DOCUMENTAL__PHYSICS_OPEN',
+420482              'fontes_primarias': 18,
+420483              'calibradores': 13,
+420484              'partial_components_only': True,
+420485              'full_13x13_covariance_available': False,
+420486              'within_SN_full_decomposition_available': False,
+420487              'physical_covariance_closed': False,
+420488              'independent_physical_review_complete': False,
+420489              'full_HMS_admitted': False,
+420490              'opening_allowed': False},
+420491   'campos_da_ordem_secao': 'ORDEM_CLAUDE_UMPY_HMS_13.md §3.7',
+420492   'insumos': {'MAPA_FONTES_E_COVARIANCIA_13.json': {'sha256': 'ec20246fe4d4d11976e08b43efb7965a89c4e10f175411c2b4b77a813b072b03',
+420493                                                     'bytes': 19507,
+420494                                                     'rel': 'MAPA_FONTES_E_COVARIANCIA_13.json'},
+420495               'MANIFEST_FONTES_PRIMARIAS.json': {'sha256': '52a60df567f6cca9fbde121899ce111ceadfcb0cc82b8e83db53bdc9e9081e83',
+420496                                                  'bytes': 17709,
+420497                                                  'rel': 'fontes_primarias/MANIFEST_FONTES_PRIMARIAS.json'},
+420498               'VALIDACAO_FONTES_13.json': {'sha256': '83087c5651a8f23453c608e976ee63809348c81cddba22e717cc96c52c9eab56',
+420499                                            'bytes': 2277,
+420500                                            'rel': 'VALIDACAO_FONTES_13.json'},
+420501               'LEVANTAMENTO_FONTES_PRIMARIAS_13.md': {'sha256': '8c4dd827334785bfcd15611afa62acd5fdce58ecc9bdc3abc91d27d3e614a590',
+420502                                                       'bytes': 7842,
+420503                                                       'rel': 'LEVANTAMENTO_FONTES_PRIMARIAS_13.md'}},
+420504   'pinos_build': {'MAPA_FONTES_E_COVARIANCIA_13.json': {'sha256': 'ec20246fe4d4d11976e08b43efb7965a89c4e10f175411c2b4b77a813b072b03',
+420505                                                         'bytes': 19507,
+420506                                                         'rel': 'MAPA_FONTES_E_COVARIANCIA_13.json'},
+420507                   'MANIFEST_FONTES_PRIMARIAS.json': {'sha256': '52a60df567f6cca9fbde121899ce111ceadfcb0cc82b8e83db53bdc9e9081e83',
+420508                                                      'bytes': 17709,
+420509                                                      'rel': 'fontes_primarias/MANIFEST_FONTES_PRIMARIAS.json'},
+420510                   'VALIDACAO_FONTES_13.json': {'sha256': '83087c5651a8f23453c608e976ee63809348c81cddba22e717cc96c52c9eab56',
+420511                                                'bytes': 2277,
+420512                                                'rel': 'VALIDACAO_FONTES_13.json'},
+420513                   'LEVANTAMENTO_FONTES_PRIMARIAS_13.md': {'sha256': '8c4dd827334785bfcd15611afa62acd5fdce58ecc9bdc3abc91d27d3e614a590',
+420514                                                           'bytes': 7842,
+420515                                                           'rel': 'LEVANTAMENTO_FONTES_PRIMARIAS_13.md'},
+420516                   'HANDOFF_CLAUDE_UMPY_HMS_13.json': {'sha256': '400decdd584fd10f31017c3811dc3bdc469c5af9b64a85e45522a8a52f92375c',
+420517                                                       'bytes': 3688,
+420518                                                       'rel': 'HANDOFF_CLAUDE_UMPY_HMS_13.json'},
+420519                   'ORDEM_CLAUDE_UMPY_HMS_13.md': {'sha256': '199021eb44a3d26c63ed1fe68216b9bd23aa4bca4af3478e9d7bbb6b6c04a0e2',
+420520                                                   'bytes': 8124,
+420521                                                   'rel': 'ORDEM_CLAUDE_UMPY_HMS_13.md'}},
+420522   'handoff': {'status': 'HANDOFF_READY__ADDITIVE_DOCUMENTARY_ONLY__PHYSICAL_COVARIANCE_OPEN__OPENING_NOT_ALLOWED',
+420523               'rehash_required_immediately_before_build': True,
+420524               'base_candidate_observed_sha16': 'c5507a516970c576',
+420525               'sha256': '400decdd584fd10f31017c3811dc3bdc469c5af9b64a85e45522a8a52f92375c'},
+420526   'ordem': {'sha256': '199021eb44a3d26c63ed1fe68216b9bd23aa4bca4af3478e9d7bbb6b6c04a0e2',
+420527             'sha16_do_desenho': '199021eb44a3d26c',
+420528             'estatuto': '[DECLARADO pelo Kimi K3 Pro, 09/11/2026; hashes lidos; ratificada pelo operador por sha256 (D80)]',
+420529             'limites_valem_como_contrato': True},
+420530   'ratificacao': {'origem': 'fala do operador de 09/11/2026 (~15:45), em work/cunhagens_13out, por sha256 do arquivo inteiro (o nome do arquivo '
+420531                             'resume a cunhagem que fica fora deste registro e nao se cita aqui)',
+420532                   'sha256': '0f19e995b9f4e5f541ee100c99a68f8e4cdcaa33460f916e56120c742b63f8df',
+420533                   'bytes': 1347,
+420534                   'trecho': 'o kimi fezz o trabalho e já te entregou',
+420535                   'sha256_do_trecho': '9a02e1e7a5712380039496479c29796000ad64ef7f7506102cec1ca475225da4',
+420536                   'modo': "sufixo: so' a frase final e o caminho do HANDOFF; a cunhagem que a antecede nao entra por este registro (D80; D82: e' a "
+420537                           'pedra nova, parte 2)',
+420538                   'aponta_o_handoff': True,
+420539                   'quando': '09/11/2026',
+420540                   'autor': 'operador'},
+420541   'cadeia_de_autoridade': ['a ORDEM do Kimi K3 Pro a gerencia (09/11/2026) [DECLARADO pelo Kimi; hashes conferidos por script]',
+420542                            'a ratificacao do operador (09/11/2026), verbatim por sha256: a frase final da fala, que aponta o HANDOFF',
+420543                            'a D80 da gerencia c1 (AO LADO do DESENHO_v410): o que entra, como, e o que nao entra'],
+420544   'ids_calibradores': ['2011iv',
+420545                        '2007on',
+420546                        '2021rhu',
+420547                        '1980N',
+420548                        '1981D',
+420549                        '2006dd',
+420550                        '1998bu',
+420551                        '1989B',
+420552                        '1994D',
+420553                        '1992A',
+420554                        'ASASSN-14lp',
+420555                        '2021J',
+420556                        '2020nvb'],
+420557   'fontes_primarias': ['hamuy1991',
+420558                        'elias1981',
+420559                        'wells1994',
+420560                        'saha1999',
+420561                        'hamuy1996',
+420562                        'richmond1995',
+420563                        'patat1996',
+420564                        'jha1999',
+420565                        'suntzeff1999',
+420566                        'stritzinger2010',
+420567                        'gall2018',
+420568                        'dhawan2022',
+420569                        'harvey2023',
+420570                        'shappee2016',
+420571                        'li2025',
+420572                        'gallego2022',
+420573                        'newman2025',
+420574                        'aavso709'],
+420575   'cobertura': {'2011iv': ['gall2018', 'newman2025'],
+420576                 '2007on': ['gall2018', 'newman2025'],
+420577                 '2021rhu': ['dhawan2022', 'harvey2023'],
+420578                 '1980N': ['hamuy1991', 'elias1981', 'stritzinger2010'],
+420579                 '1981D': ['hamuy1991', 'elias1981', 'stritzinger2010'],
+420580                 '2006dd': ['stritzinger2010', 'newman2025'],
+420581                 '1998bu': ['jha1999', 'suntzeff1999'],
+420582                 '1989B': ['wells1994', 'saha1999'],
+420583                 '1994D': ['richmond1995', 'patat1996'],
+420584                 '1992A': ['hamuy1996', 'suntzeff1999', 'newman2025'],
+420585                 'ASASSN-14lp': ['shappee2016', 'li2025'],
+420586                 '2021J': ['li2025', 'gallego2022'],
+420587                 '2020nvb': ['li2025', 'newman2025', 'aavso709']},
+420588   'cobertura_extra_no_manifesto': {'2006dd': ['newman2025']},
+420589   'archive_statuses': ['FULL_PDF_BESIDE_PARTIAL_HTML', 'OK', 'RECOVERED_ALTERNATE_ROUTE'],
+420590   'nota_cobertura': 'mapa.primary_sources ⊆ manifest.coverage ⊆ manifest.sources; onde o manifesto cobre um objeto com fonte que o mapa nao lista, a '
+420591                     "diferenca esta' em cobertura_extra_no_manifesto (medida no build, conferida no rito)",
+420592   'estados_cobertura': {'2011iv': 'OPEN_NO_TRANSPLANT',
+420593                         '2007on': 'OPEN_NO_TRANSPLANT',
+420594                         '2021rhu': 'OPEN_NO_TRANSPLANT',
+420595                         '1980N': 'OPEN_NO_TRANSPLANT',
+420596                         '1981D': 'OPEN_NO_TRANSPLANT',
+420597                         '2006dd': 'OPEN_NO_TRANSPLANT',
+420598                         '1998bu': 'OPEN_NO_TRANSPLANT',
+420599                         '1989B': 'OPEN_NO_TRANSPLANT',
+420600                         '1994D': 'OPEN_NO_TRANSPLANT',
+420601                         '1992A': 'NOT_FOUND_ORIGINAL_FULL_BUDGET__OPEN_NO_TRANSPLANT',
+420602                         'ASASSN-14lp': 'OPEN_NO_TRANSPLANT',
+420603                         '2021J': 'OPEN_NO_TRANSPLANT',
+420604                         '2020nvb': 'OPEN_NO_TRANSPLANT'},
+420605   'status_esperados': {'mapa': 'PRIMARY_SOURCES_MAPPED__PARTIAL_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN',
+420606                        'manifest': 'SOURCE_ARCHIVE_COMPLETE__VALIDATION_PENDING',
+420607                        'validacao': 'SOURCES_VALIDATED__COVARIANCE_PHYSICS_OPEN',
+420608                        'levantamento': 'PRIMARY_SOURCES_MAPPED__PARTIAL_COMPONENTS_ONLY__PHYSICAL_COVARIANCE_OPEN'},
+420609   'proibicoes_do_mapa': ['No Pantheon+/R22 covariance transplant',
+420610                          'No full-HMS diagonal addition',
+420611                          'No inference of zero covariance from missing publications',
+420612                          'No treatment of same-image TRGB reductions as independent',
+420613                          'No SN-derived distance used as independent host calibration',
+420614                          'No observed opening, solver, estimator.evaluate, Z, t, h_hat or ratio'],
+420615   'estruturas_compartilhadas': ['Fornax_group', 'HMS_note', 'MAS', 'anchor', 'same_host', 'sn1a_covar_pp'],
+420616   'numeros_permitidos': ['bytes', 'line', 'text_characters', 'count', 'sigma', 'error'],
+420617   'comprimentos_proibidos': [255, 64],
+420618   'guarda_numerica_no_build': {'permitidos': 165,
+420619                                'chaves_permitidas_vistas': ['anchor_geometric_sigma_mag',
+420620                                                             'anchor_line',
+420621                                                             'bytes',
+420622                                                             'host_line',
+420623                                                             'host_mu_error_mag',
+420624                                                             'line',
+420625                                                             'line_N1380',
+420626                                                             'line_N1404',
+420627                                                             'mas_reference_line',
+420628                                                             'mas_sigma_mag',
+420629                                                             'sigma_mag',
+420630                                                             'sn_line',
+420631                                                             'sn_sigma_mag',
+420632                                                             'source_count',
+420633                                                             'text_characters'],
+420634                                'proibidos': [],
+420635                                'listas_numericas': [],
+420636                                'ok': True},
+420637   'h0dn': {'registro': 'h0dn_bg1_v410',
+420638            'veredito_ok': 'TGL_H0DN_BG1_V410__PREREGISTERED_RATIO_TEST_FROZEN__NO_OBSERVED_VECTOR_READ__SYNTHETIC_CONDITIONAL_POWER_ONLY__GATE_UNMOVED',
+420639            'n_pinos_freeze': 9,
+420640            'n_pinos': 11,
+420641            'freeze_r2_sha256': 'c40159977fc8d954bc6a65eb3fd4b85f72a9d07629897f265308aa20579a51ed',
+420642            'freeze_r2_arquivos': ['BG1.json',
+420643                                   'ENTREGA_H0DN_BG1.json',
+420644                                   'FREEZE_R2.json',
+420645                                   'MANIFEST.json',
+420646                                   'PROSPECTIVE_GEOMETRY.json',
+420647                                   'analysis_plan.json',
+420648                                   'build_bg1.py',
+420649                                   'estimator.py',
+420650                                   'estimator_frozen.npz',
+420651                                   'network.npz',
+420652                                   'prepare_estimator.py']},
+420653   'aditivo_posterior_ao_freeze_r2': True,
+420654   'le_em_rito': False,
+420655   'observed_vector_read': False,
+420656   'observed_paths': [],
+420657   'pasta_origem_do_build': 'C:\\IALD\\Central de Patentes\\work\\h0dn_bg1_v410_09nov\\kimi\\revisao_independente',
+420658   'pasta_vedada': 'C:\\IALD\\Central de Patentes\\work\\h0dn_bg1_v410_09nov\\kimi',
+420659   'nomes_vedados_partes': [['y_', 'obs'], ['CONSTRUC', 'AO_Y_OBS'], ['C_fi', 'sica'], ['ENTREGA_H', '0DN_Y_OBS']],
+420660   'tokens_proibidos_partes': [['FIVE_SIGMA_OBSE', 'RVED'], ['DETE', 'CTED'], ['H0DN_CONF', 'IRMS']],
+420661   'frase_obrigatoria_pt': 'cobertura documental de fontes, não covariância física fechada; nada aberto',
+420662   'frase_obrigatoria_en': 'documentary source coverage, not a closed physical covariance; nothing opened',
+420663   'pergunta_nas_quatro_linguas': {'tgl': 'quais produtos internos dos ajustes permitem separar a variância independente da compartilhada sem repetir '
+420664                                          'host, MAS, âncora ou intrínseco?',
+420665                                   'teologica': 'que testemunha externa certifica que a decomposição está completa, e não apenas bem nomeada? [ONTO]',
+420666                                   'linguistica': 'como preservar no registro a diferença entre “18 fontes cobertas”, “fatores parciais derivados” e '
+420667                                                  '“covariância física fechada”?',
+420668                                   'juridica': 'qual prova adicional e qual revisão independente autorizam um futuro teste de suporte sem promover o '
+420669                                               'recibo documental a prova física? [ONTO]'},
+420670   'baseline': {'version': 'v409',
+420671                'gate_verdict': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
+420672   'decisoes': {'D78': 'registro, nao decisao (09/11/2026, AO LADO do DESENHO): a entrega do Kimi K3 Pro a ORDEM_KIMI_H0DN_01 comecou PARCIAL: o vetor '
+420673                       'observado montado linha a linha (255 linhas; A, C, nomes das linhas e dos parametros identicos ao FREEZE_R2) e a construcao '
+420674                       'dele sem solver, sem evaluate, sem Z nem razao [DECLARADO pelo Kimi; lido do arquivo]; o teste de suporte na covariancia '
+420675                       'publicada REPROVOU [REAL, lido pela gerencia; o numero nao entra aqui]: as 72 direcoes de variancia zero de C nao comportam o '
+420676                       'vetor montado como valor reportado; leitura [DERIVED]: parede de montagem do dado, nao falsificacao da lei K nem leitura de '
+420677                       'beta_TGL; se a abertura fosse hoje, a funcao de veredito devolveria o ramo (1) inconclusivo por sistematica; a covariancia '
+420678                       'fisica (G3/G4) nao foi entregue; para a v410 nada muda: pré-registrado; nenhum dado observado lido',
+420679                'D79': 'registro e decisao (09/11/2026, ~15:40, AO LADO do DESENHO): a entrega do Kimi fechou em BLOQUEADA (G1 candidato forte '
+420680                       'derivado; G2 identidade e proveniencia fechadas; G3/G4 obstrucao exata, covariancia fisica aberta; a forma HMS completa passa '
+420681                       "no suporte mas NAO e' admitida, porque a diagonal HMS ja' esta em mu_error e duplicaria variancia: diagnostico, nao admissao; "
+420682                       'abertura nao permitida; nenhum Z, solver ou evaluate) [DECLARADO pelo Kimi; 23/23 hashes conferidos por script]; e o Kimi '
+420683                       "enderecou a gerencia a ORDEM de incorporar ao um.py so' o recibo documental das 18 fontes primarias dos 13 calibradores, "
+420684                       'aditivo e posterior ao FREEZE_R2, sem ler o pacote no rito. Decisao da gerencia na hora: (1) a v410 nao muda (a D78 vale '
+420685                       'tambem para revisao_independente); (2) a incorporacao fica PENDENTE de ratificacao do operador (ordem de IA a IA nao substitui '
+420686                       'a palavra dele); (3) recomendacao: candidata ao lado (v411 ou posterior). D79b, correcao em nome proprio da gerencia: os '
+420687                       "quatro depositos do Kimi na fila ficaram NAO_REGISTRADO (o campo quem nao e' o dono do diretorio), intactos; a substancia esta "
+420688                       'registrada pela gerencia, com hashes lidos, no topico h0dn-bg1-teste-5sigma-06nov.md e na propria D79; nada da entrega se '
+420689                       'perdeu',
+420690                'D80': 'ordem do operador (09/11/2026, ~15:45; fala verbatim inteira em work/cunhagens_13out, por sha256 (o nome do arquivo resume a '
+420691                       "cunhagem que fica fora deste registro e nao se cita aqui); a frase final e' a ratificacao: «o kimi fezz o trabalho e já te "
+420692                       'entregou» + o caminho do HANDOFF do Kimi): a incorporacao documental HMS/13 ENTRA na v410, como um registro NOVO, ADITIVO e '
+420693                       'POSTERIOR ao FREEZE_R2 (h0dn_fontes_hms13_v410; os 9 pinos do congelamento e os 11 do H0DN nao mudam; H0DN x BG1 segue '
+420694                       'pré-registrado; nenhum dado observado lido), com estatuto REAL_DOCUMENTAL__PHYSICS_OPEN e os dez campos obrigatorios da ORDEM '
+420695                       'do Kimi (fontes_primarias 18, calibradores 13, partial_components_only, e as seis bandeiras falsas: '
+420696                       'full_13x13_covariance_available, within_SN_full_decomposition_available, physical_covariance_closed, '
+420697                       "independent_physical_review_complete, full_HMS_admitted, opening_allowed); embutidos em BUILD, por bytes e sha256, so' o mapa "
+420698                       'de fontes e covariancia, o manifesto das fontes primarias, a validacao e o levantamento legivel (para o artigo); NAO os PDFs, '
+420699                       'NAO os textos dos artigos, NAO o vetor observado, NAO a covariancia, NAO centros observados, NAO o validador. A D78 fica '
+420700                       'refinada: o BUILD pode ler esses artefatos da pasta do Kimi; o RITO continua NAO abrindo nada de kimi\\ (o controle negativo '
+420701                       "do p00 mede que nenhum arquivo da pasta e' lido em rito; o espelho da casa continua excluindo a pasta). Guarda fail-closed no "
+420702                       'build: se um artefato embutido trouxer valor do vetor observado, modulo de distancia de calibrador ou centro fotometrico, o '
+420703                       "build PARA e avisa a gerencia (a cobertura documental e' de fontes, hashes, IDs e componentes de erro). veredito_h0dn, "
+420704                       'FREEZE_R2, outcomes e chaves antigas preservados; gate identico ao baseline; nenhuma semente nova; nenhum Z. Custo aceito: a '
+420705                       'cadeia reabre do candidato (o anterior guardado ao lado como .pre_hms13). A cunhagem que antecede a ratificacao na mesma fala '
+420706                       'NAO entra por este registro: pela D82 (ordem do operador, ~16:35) ela entra na v410 como pedra nova (TGLExt.AEscala, nome '
+420707                       "provisorio), na parte 2 (provar ou podar: a palavra no um.py pede o espelho no kernel); o nome e' dele"},
+420708   'n_linhas_levantamento': 65}
+420709  _V410_HMS13_TEXT = {'estatuto': '[REAL_DOCUMENTAL__PHYSICS_OPEN] o que o registro CONFERE neste rito: os quatro artefatos documentais embutidos (lidos no build da '
+420710               'entrega do Kimi, por bytes e sha256, D80), os 13 IDs dos calibradores, as 18 fontes primarias (titulo, URL, sha256 do arquivo e do '
+420711               'texto), os fatores PARCIAIS de erro por linha dos arquivos upstream (a sigma da SN, o erro do modulo de distancia do hospedeiro, a '
+420712               'ancora, o MAS, o grupo), os dez campos obrigatorios da ORDEM, a guarda numerica, o gate. [DECLARADO pelo Kimi] o conteudo dos '
+420713               'artefatos (o validador dele: 13/13 objetos, 18/18 arquivos). [INPUT] a ordem do operador (09/11: «o kimi fezz o trabalho e já te '
+420714               'entregou», a frase final da fala, por sha256; o resto da fala nao entra por este registro). [OPEN] a covariancia fisica conjunta '
+420715               '(G3/G4), a decomposicao completa dentro de cada SN, a matriz completa entre os 13, a revisao fisica independente. H0DN x BG1: '
+420716               'pré-registrado; nenhum dado observado lido. HMS/13: cobertura documental de fontes, não covariância física fechada; nada aberto.',
+420717   'escopo': '[REAL_DOCUMENTAL] O que entra no um.py (D80; a ORDEM do Kimi como contrato): um registro ADITIVO e POSTERIOR ao FREEZE_R2 de 06/11 (os 9 '
+420718             'pinos do congelamento e os 11 do registro h0dn_bg1_v410 nao mudam; nenhum artefato daqui repete um pino do congelamento), com a '
+420719             'cobertura documental de 18 fontes primarias dos 13 calibradores fora do R22: o mapa de fontes e covariancia (erro diagonal da SN, do '
+420720             'hospedeiro, da ancora N4258, do MAS e do grupo, por linha; os compartilhamentos N1404, N1316, A25/CCHP/Ex e N4258; a covariancia do '
+420721             'fluxo de Hubble fora destes calibradores), o manifesto das fontes (titulo, URL, sha256 do arquivo e do texto extraido), a validacao e o '
+420722             "levantamento legivel. A forma HMS completa e' so' DIAGNOSTICO, nao admitida: a diagonal HMS ja' esta contida no erro do modulo de "
+420723             "distancia e duplicaria variancia. O que NAO e': covariancia fisica fechada; abertura; 5 sigma; prova fisica. Os campos obrigatorios: "
+420724             'estatuto REAL_DOCUMENTAL__PHYSICS_OPEN; fontes_primarias 18; calibradores 13; partial_components_only verdadeiro; '
+420725             'full_13x13_covariance_available, within_SN_full_decomposition_available, physical_covariance_closed, '
+420726             'independent_physical_review_complete, full_HMS_admitted e opening_allowed falsos. A cadeia de autoridade: a ORDEM do Kimi [DECLARADO] -> '
+420727             'a ratificacao do operador por sha256 -> a D80 da gerencia. A PERGUNTA NAS QUATRO LINGUAS (ORDEM §5, do Kimi): TGL, que produtos internos '
+420728             'dos ajustes separam a variancia independente da compartilhada sem repetir hospedeiro, MAS, ancora ou intrinseco; teologica [ONTO], que '
+420729             'testemunha externa certifica que a decomposicao esta completa e nao apenas bem nomeada; linguistica, como preservar no registro a '
+420730             "diferenca entre 18 fontes cobertas, fatores parciais derivados e covariancia fisica fechada (que aqui nao ha'); juridica [ONTO], qual "
+420731             'prova adicional e qual revisao independente autorizam um futuro teste de suporte sem promover o recibo documental a prova fisica. Em '
+420732             "rito, nenhum arquivo da pasta do Kimi e' aberto: o registro confere so' o conteudo embutido. H0DN x BG1 segue pré-registrado; nenhum "
+420733             'dado observado lido. HMS/13: cobertura documental de fontes, não covariância física fechada; nada aberto.',
+420734   'o_que_falta': ['G3/G4: a covariancia fisica conjunta, sem duplicar a Cefeida nem a diagonal HMS [OPEN]',
+420735                   'a decomposicao completa dentro de cada SN (dispersao intrinseca; fotometria-modelo-extincao) e a matriz completa entre os 13 alem '
+420736                   'dos fatores documentados [OPEN]',
+420737                   'o orcamento optico original completo de SN 1992A (NOT_FOUND_ORIGINAL_FULL_BUDGET) [OPEN]',
+420738                   "a revisao fisica independente, a contabilidade da selecao de rotas e, so' depois, um novo teste de suporte [OPEN]"],
+420739   'ressalvas': ["o registro e' DOCUMENTAL: cobre fontes, hashes, IDs e componentes de erro; nao fecha a covariancia fisica, nao abre o teste, nao "
+420740                 'calcula Z, t, h_hat ou razao, nao gera semente; cobertura documental de fontes, não covariância física fechada; nada aberto',
+420741                 "a forma HMS completa nao e' admitida (duplicaria a variancia ja' contida no erro do modulo de distancia): e' diagnostico; ausencia "
+420742                 "de matriz publicada nao e' independencia; fotometria publica nao e' covariancia pronta (as proibicoes do mapa)",
+420743                 "o conteudo dos artefatos e' [DECLARADO pelo Kimi]; o que o registro prova e' o pino (os bytes embutidos sao os lidos no build) e a "
+420744                 'coerencia interna (IDs, fontes, bandeiras, estatutos); a revisao fisica independente segue aberta',
+420745                 "so' a frase final da fala do operador e' citada por este registro; a cunhagem que a antecede nao entra por ele (D80: provar ou "
+420746                 "podar; D82: e' materia da pedra nova, parte 2); o arquivo inteiro entra por sha256; o nome do arquivo nao se cita",
+420747                 "beta entra so' por nome; o gate nao se move; NOT_FALSIFIED nunca e' confirmacao; a regra do 4,44 vale em qualquer texto que o cite"],
+420748   'limites': ["[OPEN] a covariancia fisica conjunta (G3/G4): ate' la', a funcao de veredito do H0DN so' pode devolver inconclusivo por sistematica",
+420749               '[DECLARADO] o conteudo dos artefatos do Kimi, pinado por sha256',
+420750               "[REAL_DOCUMENTAL] o registro CONFERE o embutido e nao abre: nenhum arquivo da pasta do Kimi e' lido em rito",
+420751               '[REAL] cobertura documental de fontes, não covariância física fechada; nada aberto',
+420752               '[REAL] pré-registrado; nenhum dado observado lido'],
+420753   'diz': ["a cobertura documental das 18 fontes primarias dos 13 calibradores esta' embutida por sha256 (lida no build, D80), aditiva e posterior ao "
+420754           'FREEZE_R2, com os dez campos da ORDEM do Kimi exatamente: cobertura documental de fontes, não covariância física fechada; nada aberto',
+420755           'os 13 IDs e as 18 fontes conferem entre o mapa, o manifesto e a validacao; as bandeiras de fechamento sao falsas nos tres; a guarda '
+420756           "numerica passa (so' bytes, contagens, linhas, caracteres de texto e componentes de erro; nenhuma lista numerica)",
+420757           "o registro h0dn_bg1_v410 e o seu FREEZE_R2 nao mudaram; a funcao de veredito e' a mesma; o gate e' o mesmo da v409 selada; nenhuma chave "
+420758           "antiga muda; nenhum arquivo da pasta do Kimi e' aberto em rito; H0DN x BG1: pré-registrado; nenhum dado observado lido"],
+420759   'nao_diz': ["que a covariancia fisica esteja fechada: nao esta' (G3/G4 abertos); cobertura documental de fontes, não covariância física fechada; "
+420760               'nada aberto',
+420761               "que o teste tenha sido aberto ou que exista desvio observado: nenhum vetor observado e' lido; H0DN x BG1: pré-registrado; nenhum dado "
+420762               'observado lido',
+420763               "que a forma HMS completa seja admitida: nao e' (duplicaria variancia); que ausencia de matriz seja independencia: nao e'",
+420764               "que o recibo documental seja prova fisica ou leitura de 5 sigma: nao e'; que o gate tenha se movido: nao se moveu",
+420765               "que a cunhagem da mesma fala do operador entre por este registro: nao entra por ele (D80; D82: e' materia da pedra nova, parte 2)"],
+420766   'extras': {'obrigatoria_pt': 'cobertura documental de fontes, não covariância física fechada; nada aberto',
+420767              'obrigatoria_en': 'documentary source coverage, not a closed physical covariance; nothing opened',
+420768              'moldura_en': 'documentary coverage of 18 primary sources for the 13 calibrators outside R22, additive and posterior to FREEZE_R2; '
+420769                            'partial error components only; the full HMS form is diagnostic, not admitted; documentary source coverage, not a closed '
+420770                            'physical covariance; nothing opened; H0DN x BG1: pre-registered; no observed data read',
+420771              'decisoes': {'D78': 'registro, nao decisao (09/11/2026, AO LADO do DESENHO): a entrega do Kimi K3 Pro a ORDEM_KIMI_H0DN_01 comecou '
+420772                                  'PARCIAL: o vetor observado montado linha a linha (255 linhas; A, C, nomes das linhas e dos parametros identicos ao '
+420773                                  'FREEZE_R2) e a construcao dele sem solver, sem evaluate, sem Z nem razao [DECLARADO pelo Kimi; lido do arquivo]; o '
+420774                                  'teste de suporte na covariancia publicada REPROVOU [REAL, lido pela gerencia; o numero nao entra aqui]: as 72 '
+420775                                  'direcoes de variancia zero de C nao comportam o vetor montado como valor reportado; leitura [DERIVED]: parede de '
+420776                                  'montagem do dado, nao falsificacao da lei K nem leitura de beta_TGL; se a abertura fosse hoje, a funcao de veredito '
+420777                                  'devolveria o ramo (1) inconclusivo por sistematica; a covariancia fisica (G3/G4) nao foi entregue; para a v410 nada '
+420778                                  'muda: pré-registrado; nenhum dado observado lido',
+420779                           'D79': 'registro e decisao (09/11/2026, ~15:40, AO LADO do DESENHO): a entrega do Kimi fechou em BLOQUEADA (G1 candidato '
+420780                                  'forte derivado; G2 identidade e proveniencia fechadas; G3/G4 obstrucao exata, covariancia fisica aberta; a forma '
+420781                                  "HMS completa passa no suporte mas NAO e' admitida, porque a diagonal HMS ja' esta em mu_error e duplicaria "
+420782                                  'variancia: diagnostico, nao admissao; abertura nao permitida; nenhum Z, solver ou evaluate) [DECLARADO pelo Kimi; '
+420783                                  "23/23 hashes conferidos por script]; e o Kimi enderecou a gerencia a ORDEM de incorporar ao um.py so' o recibo "
+420784                                  'documental das 18 fontes primarias dos 13 calibradores, aditivo e posterior ao FREEZE_R2, sem ler o pacote no rito. '
+420785                                  'Decisao da gerencia na hora: (1) a v410 nao muda (a D78 vale tambem para revisao_independente); (2) a incorporacao '
+420786                                  'fica PENDENTE de ratificacao do operador (ordem de IA a IA nao substitui a palavra dele); (3) recomendacao: '
+420787                                  'candidata ao lado (v411 ou posterior). D79b, correcao em nome proprio da gerencia: os quatro depositos do Kimi na '
+420788                                  "fila ficaram NAO_REGISTRADO (o campo quem nao e' o dono do diretorio), intactos; a substancia esta registrada pela "
+420789                                  'gerencia, com hashes lidos, no topico h0dn-bg1-teste-5sigma-06nov.md e na propria D79; nada da entrega se perdeu',
+420790                           'D80': 'ordem do operador (09/11/2026, ~15:45; fala verbatim inteira em work/cunhagens_13out, por sha256 (o nome do arquivo '
+420791                                  "resume a cunhagem que fica fora deste registro e nao se cita aqui); a frase final e' a ratificacao: «o kimi fezz o "
+420792                                  'trabalho e já te entregou» + o caminho do HANDOFF do Kimi): a incorporacao documental HMS/13 ENTRA na v410, como um '
+420793                                  'registro NOVO, ADITIVO e POSTERIOR ao FREEZE_R2 (h0dn_fontes_hms13_v410; os 9 pinos do congelamento e os 11 do H0DN '
+420794                                  'nao mudam; H0DN x BG1 segue pré-registrado; nenhum dado observado lido), com estatuto REAL_DOCUMENTAL__PHYSICS_OPEN '
+420795                                  'e os dez campos obrigatorios da ORDEM do Kimi (fontes_primarias 18, calibradores 13, partial_components_only, e as '
+420796                                  'seis bandeiras falsas: full_13x13_covariance_available, within_SN_full_decomposition_available, '
+420797                                  'physical_covariance_closed, independent_physical_review_complete, full_HMS_admitted, opening_allowed); embutidos em '
+420798                                  "BUILD, por bytes e sha256, so' o mapa de fontes e covariancia, o manifesto das fontes primarias, a validacao e o "
+420799                                  'levantamento legivel (para o artigo); NAO os PDFs, NAO os textos dos artigos, NAO o vetor observado, NAO a '
+420800                                  'covariancia, NAO centros observados, NAO o validador. A D78 fica refinada: o BUILD pode ler esses artefatos da '
+420801                                  'pasta do Kimi; o RITO continua NAO abrindo nada de kimi\\ (o controle negativo do p00 mede que nenhum arquivo da '
+420802                                  "pasta e' lido em rito; o espelho da casa continua excluindo a pasta). Guarda fail-closed no build: se um artefato "
+420803                                  'embutido trouxer valor do vetor observado, modulo de distancia de calibrador ou centro fotometrico, o build PARA e '
+420804                                  "avisa a gerencia (a cobertura documental e' de fontes, hashes, IDs e componentes de erro). veredito_h0dn, "
+420805                                  'FREEZE_R2, outcomes e chaves antigas preservados; gate identico ao baseline; nenhuma semente nova; nenhum Z. Custo '
+420806                                  'aceito: a cadeia reabre do candidato (o anterior guardado ao lado como .pre_hms13). A cunhagem que antecede a '
+420807                                  'ratificacao na mesma fala NAO entra por este registro: pela D82 (ordem do operador, ~16:35) ela entra na v410 como '
+420808                                  'pedra nova (TGLExt.AEscala, nome provisorio), na parte 2 (provar ou podar: a palavra no um.py pede o espelho no '
+420809                                  "kernel); o nome e' dele"},
+420810              'leituras_do_operador': {'a_ratificacao_hms13': '«o kimi fezz o trabalho e já te entregou» [INPUT]: a ratificacao do operador '
+420811                                                              '(09/11/2026) da incorporacao documental HMS/13 (D80): ele aponta o HANDOFF do Kimi e '
+420812                                                              'manda incorporar; o resto da fala (uma cunhagem do operador) NAO entra por este '
+420813                                                              'registro -- entra pela pedra da D82 (parte 2) -- e, nesta parte, o arquivo inteiro '
 ````
