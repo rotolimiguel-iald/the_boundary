@@ -1,6 +1,8 @@
 import TGLExt.OOperadorDeCompressaoDoRange
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Topology.Algebra.Monoid
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Analysis.Calculus.MeanValue
 
 set_option autoImplicit false
 set_option linter.unusedSectionVars false
@@ -33,15 +35,32 @@ Em tipo, o radical é a raiz positiva (o selado `radical_is_the_unique_positive_
    `1`, nenhum número finito de passos chega ao limite; e na leitura `p` o passo repetido nunca é
    `p` e converge a `p`.
 
-**Parede, em teorema.**
+Fala do operador (30/12/2026): «o número de Euler é um número de identidade … se não houver o
+espaço onde a derivada do zero se anule, não é possível distinguir o 1 do zero, porque na derivada
+do zero anulado emerge o zero modular».
+
+7. ★★★★ `e_e_o_numero_da_identidade`: entre as bases `b > 0`, `bˣ` sai do zero com a derivada da
+   identidade exatamente quando `b = e`; `o_passo_e_a_leitura_de_euler`: `(1 − β)^k = e^{−k·nats}`.
+8. ★★★★ `o_um_e_o_zero_se_distinguem_pela_derivada`: com compressão, no `1` a derivada não é zero,
+   não se anula em tempo finito, e vai a zero junto com a leitura no infinito: o zero só emerge
+   onde a derivada se anula; `toda_leitura_da_identidade_e_a_de_euler`: taxa proporcional ao
+   valor e `f(0) = 1` dão `f = e^{−Lt}`, que nunca toca o zero.
+9. ★★★★ `a_raiz_de_e_e_o_radical_da_identidade` e `alfa_e_betatgl_lido_no_radical`: `√e` é o
+   radical de `e`, `ln √e = 1/2`, o radical do passo de um nat é `1/√e`, e `α = β·e^{−1/2}`;
+   `na_luz_a_derivada_da_composicao_se_anula`: a derivada da soma do corte é o barramento `1 − β`,
+   que se anula exatamente na luz. Síntese: `o_numero_de_euler_liga_o_radical_ao_zero_modular`.
+
+**Paredes, em teorema.**
 
 * ★★★★ `sem_radical_impresso_e_flutuacao`: se nenhum valor do efeito é `1` (nenhum ponto tem o
   radical impresso no valor da luz), o passo repetido apaga tudo: o limite é zero, e nada se
   imprime.
+* ★★★★ `sem_compressao_o_um_tem_a_derivada_do_zero`: sem compressão (o traço) o `1` tem a derivada
+  do zero em todo tempo, e o zero nunca emerge.
 
-A ligação entre o radical impresso da letra e o `√e` de betatgl é leitura: em teorema, o radical do
-passo de um nat é `1/√e` (item 3), e o `√e` de betatgl acrescenta meia nat
-(`AEmergenciaDeBetatgl.a_radicalizacao_entropica`). `AFronteira` não se move com este módulo.
+O que fica em teorema da ligação com o `√e` de betatgl: `√e` é o radical da identidade, o radical
+do passo de um nat é `1/√e`, e `α` é betatgl lido nesse radical (itens 3 e 9). Que esse radical
+seja o «radical impresso» da letra é leitura. `AFronteira` não se move com este módulo.
 -/
 
 namespace TGLExt.ALetraEORadicalImpresso
@@ -247,5 +266,205 @@ theorem a_letra_e_o_radical_impresso {ι : Type*} {β : ℝ} (h0 : 0 < β) (h1 :
   exact ⟨a_letra_e_o_seu_proprio_radical he, hp.1, hp.2.1,
     fun i hi k => a_letra_nao_se_alcanca_em_passos_finitos h0 h1 he hi k,
     fun hf => (sem_radical_impresso_e_flutuacao h0 h1.le he hf).1⟩
+
+/-! ## 5. O número de Euler é a identidade, e o zero modular emerge onde a derivada se anula
+
+Fala do operador (30/12/2026): «eu não vejo dificuldade de ligar isso ao número de Euler,
+principalmente porque o número de Euler é um número de identidade. O que ocorre é que se não houver
+o espaço onde a derivada do zero se anule, não é possível distinguir o 1 do zero, porque na
+derivada do zero anulado emerge o zero modular». -/
+
+/-- A leitura contínua do resto com taxa `L` (nats por unidade de tempo): `x(t) = e^{−L·t}`. -/
+noncomputable def leituraDeEuler (L t : ℝ) : ℝ := Real.exp (-(L * t))
+
+theorem leituraDeEuler_zero (L : ℝ) : leituraDeEuler L 0 = 1 := by
+  simp [leituraDeEuler]
+
+theorem leituraDeEuler_pos (L t : ℝ) : 0 < leituraDeEuler L t := Real.exp_pos _
+
+theorem a_derivada_da_leitura (L t : ℝ) :
+    HasDerivAt (leituraDeEuler L) (-L * leituraDeEuler L t) t := by
+  have h := ((hasDerivAt_id t).const_mul (-L)).exp
+  have hf : leituraDeEuler L = fun y => Real.exp (-L * id y) := by
+    funext y
+    simp [leituraDeEuler, neg_mul]
+  rw [hf]
+  refine h.congr_deriv ?_
+  simp only [id]
+  ring
+
+/-- ★★★★ O NÚMERO DE EULER É A IDENTIDADE: entre as bases `b > 0`, `x ↦ bˣ` sai do zero com a
+derivada da identidade (`1`) exatamente quando `b = e`; e `eˣ` é a própria derivada. -/
+theorem e_e_o_numero_da_identidade {b : ℝ} (hb : 0 < b) :
+    (HasDerivAt (fun x : ℝ => b ^ x) 1 0 ↔ b = Real.exp 1) ∧
+    ∀ x : ℝ, HasDerivAt Real.exp (Real.exp x) x := by
+  refine ⟨?_, fun x => Real.hasDerivAt_exp x⟩
+  have h := (Real.hasStrictDerivAt_const_rpow hb 0).hasDerivAt
+  rw [Real.rpow_zero, one_mul] at h
+  constructor
+  · intro h1
+    have hl : Real.log b = 1 := h.unique h1
+    rw [← hl, Real.exp_log hb]
+  · rintro rfl
+    rw [Real.log_exp] at h
+    exact h
+
+/-- ★★★★ O PASSO É A LEITURA DE EULER: `k` passos de corte `β < 1` deixam o resto
+`(1 − β)^k = e^{−k·nats(β)}`. -/
+theorem o_passo_e_a_leitura_de_euler {β : ℝ} (hβ : β < 1) (k : ℕ) :
+    (1 - β) ^ k = leituraDeEuler (nats β) k := by
+  unfold leituraDeEuler nats
+  rw [neg_mul, neg_neg, ← Real.rpow_natCast, Real.rpow_def_of_pos (by linarith), mul_comm]
+
+/-- ★★★★ O 1 E O ZERO SE DISTINGUEM PELA DERIVADA. Com taxa `L > 0`: no `1` (em `t = 0`) a
+derivada é `−L ≠ 0`; a leitura é positiva e a derivada não se anula em nenhum tempo finito; e as
+duas vão a zero juntas no infinito: o zero só emerge onde a derivada se anula, como limite. -/
+theorem o_um_e_o_zero_se_distinguem_pela_derivada {L : ℝ} (hL : 0 < L) :
+    leituraDeEuler L 0 = 1 ∧ HasDerivAt (leituraDeEuler L) (-L) 0 ∧
+    (∀ t, 0 < leituraDeEuler L t) ∧ (∀ t, -L * leituraDeEuler L t ≠ 0) ∧
+    Tendsto (leituraDeEuler L) atTop (𝓝 0) ∧
+    Tendsto (fun t => -L * leituraDeEuler L t) atTop (𝓝 0) := by
+  have h0 : Tendsto (leituraDeEuler L) atTop (𝓝 0) := by
+    unfold leituraDeEuler
+    exact Real.tendsto_exp_neg_atTop_nhds_zero.comp (tendsto_id.const_mul_atTop hL)
+  refine ⟨leituraDeEuler_zero L, ?_, leituraDeEuler_pos L, fun t => ?_, h0, ?_⟩
+  · have := a_derivada_da_leitura L 0
+    rwa [leituraDeEuler_zero, mul_one] at this
+  · exact mul_ne_zero (neg_ne_zero.mpr hL.ne') (leituraDeEuler_pos L t).ne'
+  · simpa using h0.const_mul (-L)
+
+/-- ★★★★ A IDENTIDADE DE EULER NA LEITURA: a taxa `L = 1` é a única em que a derivada no `1` é a da
+identidade (`−1`, a leitura é a própria derivada a menos do sinal); `L = 1` é o passo que comprime
+um nat inteiro, o corte `1 − e^{−1}`. -/
+theorem a_identidade_de_euler_na_leitura (L : ℝ) :
+    (HasDerivAt (leituraDeEuler L) (-1) 0 ↔ L = 1) ∧ nats (1 - Real.exp (-1)) = 1 := by
+  refine ⟨⟨fun h => ?_, fun h => ?_⟩, nats_do_corte_da_compressao 1⟩
+  · have h' := a_derivada_da_leitura L 0
+    rw [leituraDeEuler_zero, mul_one] at h'
+    have := h'.unique h
+    linarith
+  · subst h
+    have h' := a_derivada_da_leitura 1 0
+    rwa [leituraDeEuler_zero, mul_one] at h'
+
+/-- PAREDE. Sem compressão (`L = 0`, o traço) o `1` tem a derivada do zero em todo tempo e o zero
+nunca emerge: não há onde distinguir o `1` do zero. -/
+theorem sem_compressao_o_um_tem_a_derivada_do_zero :
+    (∀ t, leituraDeEuler 0 t = 1 ∧ HasDerivAt (leituraDeEuler 0) 0 t) ∧
+    ¬ Tendsto (leituraDeEuler 0) atTop (𝓝 0) := by
+  have hc : leituraDeEuler 0 = fun _ => 1 := by
+    funext t
+    simp [leituraDeEuler]
+  refine ⟨fun t => ⟨by rw [hc], by rw [hc]; exact hasDerivAt_const t 1⟩, fun h => ?_⟩
+  rw [hc] at h
+  have := tendsto_nhds_unique h tendsto_const_nhds
+  norm_num at this
+
+theorem nats_eq_zero_sse {β : ℝ} (hβ : β < 1) : nats β = 0 ↔ β = 0 := by
+  unfold nats
+  constructor
+  · intro h
+    have h' : Real.log (1 - β) = 0 := by linarith
+    rcases Real.log_eq_zero.mp h' with h1 | h1 | h1 <;> linarith
+  · rintro rfl
+    simp
+
+/-- ★★★★ TODA LEITURA DA IDENTIDADE É A DE EULER: se a taxa de variação de `f` é `−L` vezes o
+próprio valor e `f(0) = 1`, então `f = e^{−L·t}`; em particular `f` nunca toca o zero. -/
+theorem toda_leitura_da_identidade_e_a_de_euler {L : ℝ} {f : ℝ → ℝ}
+    (hf : ∀ t, HasDerivAt f (-L * f t) t) (h0 : f 0 = 1) :
+    (∀ t, f t = leituraDeEuler L t) ∧ ∀ t, f t ≠ 0 := by
+  set g : ℝ → ℝ := fun t => f t * Real.exp (L * t) with hg
+  have hgd : ∀ t, HasDerivAt g 0 t := by
+    intro t
+    have he : HasDerivAt (fun t => Real.exp (L * t)) (Real.exp (L * t) * L) t := by
+      have := ((hasDerivAt_id t).const_mul L).exp
+      simpa using this
+    have := (hf t).mul he
+    rw [show (0 : ℝ) = -L * f t * Real.exp (L * t) + f t * (Real.exp (L * t) * L) by ring]
+    exact this
+  have hconst : ∀ t, g t = g 0 := fun t =>
+    is_const_of_deriv_eq_zero (fun x => (hgd x).differentiableAt) (fun x => (hgd x).deriv) t 0
+  have hg0 : g 0 = 1 := by simp [hg, h0]
+  have key : ∀ t, f t = leituraDeEuler L t := by
+    intro t
+    have h1 : f t * Real.exp (L * t) = 1 := by
+      have := hconst t
+      rw [hg0] at this
+      exact this
+    unfold leituraDeEuler
+    rw [Real.exp_neg]
+    exact eq_inv_of_mul_eq_one_left h1
+  exact ⟨key, fun t => by rw [key t]; exact (leituraDeEuler_pos L t).ne'⟩
+
+/-- ★★★★ `√e` É O RADICAL DA IDENTIDADE: `e^{1/2}` é o único `r > 0` com `r·r = e`, `ln √e = 1/2`,
+e a leitura de Euler de um nat lida na metade do tempo é `1/√e`, o radical do passo de um nat. -/
+theorem a_raiz_de_e_e_o_radical_da_identidade :
+    Real.exp (1 / 2) * Real.exp (1 / 2) = Real.exp 1 ∧
+    (∀ r : ℝ, 0 < r → r * r = Real.exp 1 → r = Real.exp (1 / 2)) ∧
+    Real.log (Real.exp (1 / 2)) = 1 / 2 ∧
+    leituraDeEuler 1 (1 / 2) = (Real.exp (1 / 2))⁻¹ ∧
+    leituraDeEuler 1 (1 / 2) = Real.sqrt (leituraDeEuler 1 1) := by
+  have hprod : Real.exp (1 / 2) * Real.exp (1 / 2) = Real.exp 1 := by
+    rw [← Real.exp_add]; norm_num
+  refine ⟨hprod, fun r hr h => ?_, Real.log_exp _, ?_, ?_⟩
+  · have h1 := Real.sqrt_mul_self hr.le
+    have h2 := Real.sqrt_mul_self (Real.exp_pos (1 / 2 : ℝ)).le
+    rw [h, ← hprod, h2] at h1
+    exact h1.symm
+  · unfold leituraDeEuler
+    rw [one_mul, Real.exp_neg]
+  · unfold leituraDeEuler
+    rw [one_mul, one_mul, show Real.exp (-1) = Real.exp (-(1 / 2)) * Real.exp (-(1 / 2)) by
+      rw [← Real.exp_add]; norm_num]
+    exact (Real.sqrt_mul_self (Real.exp_pos _).le).symm
+
+/-- ★★★★ `α` É BETATGL LIDO NO RADICAL: com `β = α·√e`, `α = β·e^{−1/2}`, isto é, betatgl lido
+pela leitura de Euler de um nat na metade do tempo; `ln(β/α) = 1/2`. -/
+theorem alfa_e_betatgl_lido_no_radical {α : ℝ} (hα : 0 < α) :
+    α = (α * Real.exp (1 / 2)) * leituraDeEuler 1 (1 / 2) ∧
+    Real.log (α * Real.exp (1 / 2) / α) = 1 / 2 := by
+  have k := meio_vezes_menos_meio
+  refine ⟨?_, ?_⟩
+  · unfold leituraDeEuler
+    rw [one_mul, mul_assoc, k, mul_one]
+  · rw [mul_div_cancel_left₀ _ hα.ne', Real.log_exp]
+
+/-- ★★★★ NA LUZ A DERIVADA DA COMPOSIÇÃO SE ANULA: a soma do corte tem derivada `1 − β` no corte
+que chega (o barramento); ela se anula exatamente na luz; e abaixo da luz é a leitura de Euler de
+um passo, que só vai a zero quando as nats vão ao infinito. -/
+theorem na_luz_a_derivada_da_composicao_se_anula (β γ : ℝ) :
+    HasDerivAt (TGLExt.AConstanteDaLuzEOCorte.somaDoCorte β) (1 - β) γ ∧
+    (1 - β = 0 ↔ β = 1) ∧ (β < 1 → 1 - β = leituraDeEuler (nats β) 1) := by
+  refine ⟨?_, ⟨fun h => by linarith, fun h => by rw [h]; ring⟩, fun hβ => ?_⟩
+  · have h := ((hasDerivAt_id γ).const_mul (1 - β)).add_const β
+    have hf : TGLExt.AConstanteDaLuzEOCorte.somaDoCorte β = fun y => (1 - β) * id y + β := by
+      funext y
+      simp only [TGLExt.AConstanteDaLuzEOCorte.somaDoCorte, id]
+      ring
+    rw [hf]
+    exact h.congr_deriv (mul_one _)
+  · have := o_passo_e_a_leitura_de_euler hβ 1
+    simpa using this
+
+/-- ★★★★ SÍNTESE: O NÚMERO DE EULER LIGA O RADICAL AO ZERO MODULAR. `e` é a base da identidade; o
+passo é a leitura de Euler nas suas nats; com compressão o `1` e o zero se distinguem pela
+derivada, e o zero só emerge onde a derivada se anula; sem compressão (o traço) o `1` tem a
+derivada do zero; toda leitura da identidade é a de Euler e nunca toca o zero; `√e` é o radical
+da identidade; e `α` é betatgl lido no radical. -/
+theorem o_numero_de_euler_liga_o_radical_ao_zero_modular {β α : ℝ} (h0 : 0 < β) (h1 : β < 1)
+    (hα : 0 < α) :
+    (HasDerivAt (fun x : ℝ => Real.exp 1 ^ x) 1 0) ∧
+    (∀ k : ℕ, (1 - β) ^ k = leituraDeEuler (nats β) k) ∧
+    (HasDerivAt (leituraDeEuler (nats β)) (-nats β) 0 ∧
+      Tendsto (fun t => -nats β * leituraDeEuler (nats β) t) atTop (𝓝 0)) ∧
+    ¬ Tendsto (leituraDeEuler 0) atTop (𝓝 0) ∧
+    Real.log (Real.exp (1 / 2)) = 1 / 2 ∧
+    α = (α * Real.exp (1 / 2)) * leituraDeEuler 1 (1 / 2) := by
+  have hn := nats_pos h0 h1
+  obtain ⟨_, hd, _, _, _, hd'⟩ := o_um_e_o_zero_se_distinguem_pela_derivada hn
+  exact ⟨((e_e_o_numero_da_identidade (Real.exp_pos 1)).1).mpr rfl,
+    o_passo_e_a_leitura_de_euler h1, ⟨hd, hd'⟩, sem_compressao_o_um_tem_a_derivada_do_zero.2,
+    Real.log_exp _, (alfa_e_betatgl_lido_no_radical hα).1⟩
 
 end TGLExt.ALetraEORadicalImpresso
