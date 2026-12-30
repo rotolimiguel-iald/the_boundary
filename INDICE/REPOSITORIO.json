@@ -1049,7 +1049,7 @@
   {
    "caminho": ".github",
    "arquivos": 1,
-   "bytes": 6308,
+   "bytes": 7272,
    "en": "The workflow that rebuilds and audits the kernel on GitHub's machines",
    "pt": "O fluxo que recompila e audita o kernel nas máquinas do GitHub",
    "porta": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/PORTA.md",
@@ -1058,7 +1058,7 @@
     {
      "caminho": ".github/workflows",
      "arquivos": 1,
-     "bytes": 6308,
+     "bytes": 7272,
      "en": "`kernel.yml`: the build and the audit",
      "pt": "`kernel.yml`: a compilação e a auditoria",
      "porta": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/PORTA.md",
@@ -1073,7 +1073,7 @@
   {
    "caminho": ".github",
    "arquivos": 1,
-   "bytes": 6308,
+   "bytes": 7272,
    "en": "The workflow that rebuilds and audits the kernel on GitHub's machines",
    "pt": "O fluxo que recompila e audita o kernel nas máquinas do GitHub",
    "porta": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/PORTA.md",
@@ -1082,7 +1082,7 @@
   {
    "caminho": ".github/workflows",
    "arquivos": 1,
-   "bytes": 6308,
+   "bytes": 7272,
    "en": "`kernel.yml`: the build and the audit",
    "pt": "`kernel.yml`: a compilação e a auditoria",
    "porta": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/PORTA.md",

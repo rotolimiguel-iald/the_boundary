@@ -60,7 +60,7 @@
  },
  "indice": {
   "UM_PY.json": "4e22525f37fb97715358e4bb34a53b954691784670209a434e1e5a6ea44d5080",
-  "REPOSITORIO.json": "a1276d1e30ef6788a11efe9fe05ca3ab198a51ad0ed967e4e1d2ca9327b8e804",
+  "REPOSITORIO.json": "47ddcc386f8350157c18a3b674b8857329b3a9455dc40ee206526c27a528fb0f",
   "partes_do_readme": 4
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
@@ -69,5 +69,5 @@
   "bytes": 2384,
   "sha256": "e5011f1e95ee1d6fe922aeb737d75eb05daccc898b4dfdab65b3a5e1ebb64cd3"
  },
- "gerado_utc": "2026-12-30T07:47:59Z"
+ "gerado_utc": "2026-12-30T08:53:31Z"
 }

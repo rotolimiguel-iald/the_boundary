@@ -4,7 +4,7 @@
   "titulo": "INDICE",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-30T07:48:05Z",
+  "gerado_utc": "2026-12-30T08:53:58Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -95,7 +95,7 @@
       "descricao": "O mapa do repositorio em estrutura de maquina: cada pasta com o que guarda, arquivos, bytes e a porta",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.json",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO.json",
-      "sha256_16": "a1276d1e30ef6788",
+      "sha256_16": "47ddcc386f835015",
       "bytes": 263398
     },
     {
