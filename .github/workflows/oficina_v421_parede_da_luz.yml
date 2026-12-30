@@ -27,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [OOperadorDeCompressaoDoRange, ALuzTemParedePorNecessidade, OTracoEACurvaEliptica]
+        M: [OOperadorDeCompressaoDoRange, ALuzTemParedePorNecessidade, OTracoEACurvaEliptica, ALetraEORadicalImpresso]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
