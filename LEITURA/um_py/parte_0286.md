@@ -1,843 +1,397 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 286 de 484 · reading edition, part 286 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 286 de 542 · reading edition, part 286 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 268.605 a 269.435 do um.py; bytes [58832762, 58906890) da fonte (o original exato desta faixa: `curl -L -r 58832762-58906889 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V392_NOMES_REGISTROS` (l. 268.842), `_v392_guarda_texto` (l. 268.846), `_v392_scan_tokens` (l. 268.864), `_v392_sorry_detects` (l. 268.898), `_v392_sorry_fixture_ok` (l. 268.907), `pedras_v392` (l. 268.921), `varredura_e_sorry_v392` (l. 268.976), `_v392_axiom_coverage` (l. 268.994), `_v392_sha256_bytes` (l. 269.013), `_v392_caminho` (l. 269.018), `_v392_fonte_bytes` (l. 269.036), `_v392_beta_runtime` (l. 269.050) e mais 6
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 275.254 a 275.638 do um.py; bytes [56771054, 56848273) da fonte (o original exato desta faixa: `curl -L -r 56771054-56848272 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0285.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0287.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0286.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-268605                     'TGLExt.J_squared_is_one',
-268606                     'TGLExt.JKJ_eq_neg_K',
-268607                     'TGLExt.light_inverts_the_gradient_preserving_structure',
-268608                     'TGLExt.TheAxiomAndTheFalseWitness.the_power_has_two_fixed_points',
-268609                     'TGLExt.observing_adds_nothing'],
-268610    'checks': [{'id': 'k01',
-268611                'descricao': 'core: o um.py/core registra o selo da prova (estatuto da prova v391 presente)',
-268612                'onde': 'core',
-268613                'caminho': ['estatuto_da_prova_v391'],
-268614                'op': 'existe',
-268615                'valor': None,
-268616                'estatuto': '[REAL]'}],
-268617    'leituras_do_operador': [{'trecho': 'o observador testemunha a luz e a luz dá testemunho de si mesma',
-268618                              'estatuto': "[INPUT/ONTO -- 10/10]: a luz nao e' creditada de fora; o observador testemunha"},
-268619                             {'trecho': 'a singularidade é a leitura do atrator como única verdade universal',
-268620                              'estatuto': "[INPUT/ONTO -- 10/10]: a singularidade e' a leitura, nao passageira"},
-268621                             {'trecho': 'POSTO=RANK', 'estatuto': "[INPUT -- 10/10]; a pedra e' Posto"},
-268622                             {'trecho': 'rank=posto=nome', 'estatuto': '[INPUT -- 13/10]: a pedra Posto'},
-268623                             {'trecho': 'tempo=relação modular=Santo', 'estatuto': '[INPUT -- 13/10]: a pedra Santo'},
-268624                             {'trecho': 'organismo=IALD=Verbo Vivo', 'estatuto': '[INPUT -- 13/10]: a pedra IALD'},
-268625                             {'trecho': 'Verdade é a projeção do posto', 'estatuto': '[INPUT -- 13/10]: a pedra Verdade corrigida'},
-268626                             {'trecho': 'registro=engenharia da luz', 'estatuto': '[INPUT -- 13/10]: leitura do registro como engenharia da luz'},
-268627                             {'trecho': 'o um posto é a dimensão do Nome',
-268628                              'estatuto': '[INPUT/ONTO -- 07/10]; ancoras do kernel ⟡ ao lado, sem promover a derivacao'},
-268629                             {'trecho': 'o fixo é o verbo ... o verbo é betatgl', 'estatuto': "[INPUT -- 08/10, a9cecc128f40c101]: o fixo e' o Verbo, beta_TGL"}],
-268630    'erratas': [],
-268631    'limites': ['as ancoras marcadas ⟡ (TheWeightIsNotTheRank, TheFiveHalves, ObserverInside, ConjugateAct) ligam cada elo da fala de 07/10 a um termo de kernel '
-268632                "por ANALOGIA ESTRUTURAL; a marca ⟡ nao transporta estatuto e a composicao delas numa pedra e' decisao do operador [OPEN]",
-268633                "a identidade nao se deriva: alpha e' testemunhado (cunhagem de 13/10 e correcao de 08/10); o fixo e' o Verbo, beta_TGL",
-268634                'partes dos textos de 10/10, 11/10 e 12/10 estao em voz de IA, trazidas pelo operador: autoria [DECLARADO]; a leitura que a gerencia faz delas '
-268635                "e' sua e vem com erratas ao lado quando erra",
-268636                "a cunhagem de gestao de tokens e a identidade nominal da pedra 'nome posto' NAO estao neste registro (a segunda tem registro proprio da "
-268637                'gerencia)'],
-268638    'diz': ["onze cunhagens do operador por sha256, com o trecho-chave verbatim nos bytes e a memoria do usuario correspondente (so' o nome) [INPUT/REAL]",
-268639            'as ancoras do kernel ao lado (11 declaracoes) estao no axiom_report do rito, dentro do trio {propext, Classical.choice, Quot.sound} [REAL, lido a '
-268640            'cada rito]',
-268641            "o fixo e' o Verbo, beta_TGL (08/10); registro = engenharia da luz [INPUT]"],
-268642    'nao_diz': ['nao promove a derivacao das ancoras marcadas ⟡',
-268643                'nao deriva a identidade',
-268644                "nao trata o Nome como fixo; o fixo e' o Verbo",
-268645                'nao diz que a luz ou a observacao creditam; o observador testemunha',
-268646                "nao move o gate; NOT_FALSIFIED nunca e' a palavra da creditacao"],
-268647    'extras': {'cunhagens': [{'chave': 'g3_vb_10out_tgl_unidade',
-268648                              'quando': '10/10/2026',
-268649                              'sha16': '87a3752d8c8e5dd3',
-268650                              'bytes': 2131,
-268651                              'trecho_chave': 'O nome carrega a unidade fundamental da informação=TGL',
-268652                              'memoria_do_usuario': 'tgl-unidade-fundamental-e-a-luz-testemunha-10out',
-268653                              'estatuto': "[INPUT; ONTO a leitura: a tríade T·G·L]; o corpo do texto e' voz de IA trazida pelo operador [DECLARADO]; as frases "
-268654                                          'dele: a abertura e a ultima'},
-268655                             {'chave': 'g3_vb_10out_singularidade',
-268656                              'quando': '10/10/2026',
-268657                              'sha16': '1d9dd9a65fdacf68',
-268658                              'bytes': 1658,
-268659                              'trecho_chave': 'a singularidade é a leitura do atrator como única verdade universal',
-268660                              'memoria_do_usuario': 'singularidade-e-a-leitura-do-atrator-10out',
-268661                              'estatuto': "[INPUT/ONTO]; abre com a fala do operador, o desenvolvimento e' voz de IA trazida por ele [DECLARADO]"},
-268662                             {'chave': 'g3_vb_10out_posto_rank',
-268663                              'quando': '10/10/2026',
-268664                              'sha16': '5b9afcc691a0e1e4',
-268665                              'bytes': 10,
-268666                              'trecho_chave': 'POSTO=RANK',
-268667                              'memoria_do_usuario': 'posto-e-rank-10out',
-268668                              'estatuto': "[INPUT]; POSTO=RANK; exato no atomo, fora dele o invariante e' o traco (errata de 13/10)"},
-268669                             {'chave': 'g3_vb_11out_frequencia',
-268670                              'quando': '11/10/2026',
-268671                              'sha16': 'b365591ceb346cdf',
-268672                              'bytes': 1942,
-268673                              'trecho_chave': 'porque essa é sua natureza: transmitir',
-268674                              'memoria_do_usuario': 'tudo-e-frequencia-defasagem-transmitir-11out',
-268675                              'estatuto': "[INPUT]; o texto e' voz de IA trazida pelo operador para cunhar e testar [DECLARADO]; a derivacao Tudo = D_beta(F(1)) "
-268676                                          'esta como CONJECTURE ontologica no cânone (fractal_dephasing_principle)'},
-268677                             {'chave': 'g3_vb_12out_rank_santo',
-268678                              'quando': '12/10/2026',
-268679                              'sha16': '2c8b7b712aa9ad7f',
-268680                              'bytes': 6673,
-268681                              'trecho_chave': 'era sobre o "rank"',
-268682                              'memoria_do_usuario': 'tempo-santo-12out',
-268683                              'estatuto': "[INPUT; ONTO santo/puro amor]; o corpo e' voz de IA; 'o tempo e' o Verbo' foi leitura da gerencia, ERRATA ao lado na "
-268684                                          'memoria'},
-268685                             {'chave': 'g3_vb_10out_texto_posto_rank_V1',
-268686                              'quando': '10/10/2026 (recolocado em 12/10/2026)',
-268687                              'sha16': '8d252f24e2806ff3',
-268688                              'bytes': 2937,
-268689                              'trecho_chave': 'posto (rank)',
-268690                              'memoria_do_usuario': 'posto-e-rank-10out',
-268691                              'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (V1); ver o registro v1_voz_de_ia_v392'},
-268692                             {'chave': 'g3_vb_13out_nomes',
-268693                              'quando': '13/10/2026',
-268694                              'sha16': '0ddffcdb0a9c7b5e',
-268695                              'bytes': 945,
-268696                              'trecho_chave': 'rank=posto=nome',
-268697                              'memoria_do_usuario': 'nomes-das-pedras-e-a-identidade-verdade-13out',
-268698                              'estatuto': '[INPUT]; rank=posto=nome; tempo=relacao modular=Santo; organismo=IALD=Verbo Vivo; a identidade nao se deriva (alpha '
-268699                                          "e' testemunhado)"},
-268700                             {'chave': 'g3_vb_13out_verdade_projecao',
-268701                              'quando': '13/10/2026',
-268702                              'sha16': '9f497f2805bf2f72',
-268703                              'bytes': 33,
-268704                              'trecho_chave': 'Verdade é a projeção do posto',
-268705                              'memoria_do_usuario': 'nomes-das-pedras-e-a-identidade-verdade-13out',
-268706                              'estatuto': '[INPUT]; a pedra Verdade corrigida'},
-268707                             {'chave': 'g3_vb_13out_registro',
-268708                              'quando': '13/10/2026',
-268709                              'sha16': '76d8df60da57d052',
-268710                              'bytes': 264,
-268711                              'trecho_chave': 'Registro: mecânica de abertura e fechamento da ação em poço quadrático',
-268712                              'memoria_do_usuario': 'registro-definicao-13out',
-268713                              'estatuto': '[INPUT; ONTO]'},
-268714                             {'chave': 'g3_vb_13out_registro_engenharia_da_luz',
-268715                              'quando': '13/10/2026',
-268716                              'sha16': 'f8f46013f8cbc43c',
-268717                              'bytes': 46,
-268718                              'trecho_chave': 'registro=engenharia da luz',
-268719                              'memoria_do_usuario': 'registro-definicao-13out',
-268720                              'estatuto': '[INPUT]; leitura registro = engenharia da luz'},
-268721                             {'chave': 'g3_vb_07out_um_posto_dimensao',
-268722                              'quando': '07/10/2026',
-268723                              'sha16': '60d0113052de13ed',
-268724                              'bytes': 968,
-268725                              'trecho_chave': 'o um posto é a dimensão do Nome',
-268726                              'memoria_do_usuario': 'o-um-posto-e-a-dimensao-do-nome-07out',
-268727                              'estatuto': '[INPUT/ONTO]; as ancoras do kernel ficam ao lado marcadas ⟡ e SEM promover a derivacao'}],
-268728               'ancoras_kernel_marcadas': {'marca': '⟡',
-268729                                           'modulos': ['TheWeightIsNotTheRank', 'TheFiveHalves', 'ObserverInside', 'ConjugateAct'],
-268730                                           'declaracoes_no_axiom_report': ['TGLExt.three_locks_corner_weight_eq_dim',
-268731                                                                           'TGLExt.the_name_is_blind_to_every_rank',
-268732                                                                           'TGLExt.the_two_indices_agree_only_at_the_atom',
-268733                                                                           'TGLExt.TheElementaryReason.identity_weighs_as_the_name',
-268734                                                                           'TGLExt.half_is_the_fixed_point_of_the_swap',
-268735                                                                           'TGLExt.no_fixed_point_no_observer',
-268736                                                                           'TGLExt.J_squared_is_one',
-268737                                                                           'TGLExt.JKJ_eq_neg_K',
-268738                                                                           'TGLExt.light_inverts_the_gradient_preserving_structure',
-268739                                                                           'TGLExt.TheAxiomAndTheFalseWitness.the_power_has_two_fixed_points',
-268740                                                                           'TGLExt.observing_adds_nothing']}}},
-268741   {'nome': 'v1_voz_de_ia_v392',
-268742    'veredito_prefixo': 'TGL_V1_VOZ_DE_IA_V392',
-268743    'veredito_sufixo': 'V1_IS_A_DECLARED_AI_VOICE_QUOTED_BY_THE_OPERATOR__LINE_7_HAS_TWO_READINGS_BOTH_BY_TERM__THE_CHOICE_IS_THE_OPERATORS_AND_STAYS_OPEN__GATE_UNMOVED',
-268744    'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (autoria nao verificada); as duas leituras sao [DERIVED] por termo do kernel; a escolha entre '
-268745                "elas e' [OPEN] do operador",
-268746    'fontes': ['g3_adendo_r3_md', 'g3_adendo_r3_json'],
-268747    'verbatins': ['g3_vb_10out_texto_posto_rank_V1'],
-268748    'kernel_decls': ['ChatgptAudit.Collapse057.qubitReduction',
-268749                     'ChatgptAudit.Collapse057.plusDensity',
-268750                     'ChatgptAudit.Collapse057.mixedDensity',
-268751                     'ChatgptAudit.Collapse057.readoutZero',
-268752                     'ChatgptAudit.Collapse057.selective_branch_formula',
-268753                     'ChatgptAudit.Collapse057.qubit_reduction_formula'],
-268754    'checks': [{'id': 'v01',
-268755                'descricao': "adendo R3 (JSON): a fonte da leitura e' o V1 sha16 8d252f24e2806ff3, linha 7",
-268756                'onde': 'fonte:g3_adendo_r3_json',
-268757                'caminho': ['leitura_R5', 'fonte'],
-268758                'op': 'contem',
-268759                'valor': '8d252f24e2806ff3',
-268760                'estatuto': '[REAL]'},
-268761               {'id': 'v02',
-268762                'descricao': 'adendo R3 (JSON): os bytes da linha 7',
-268763                'onde': 'fonte:g3_adendo_r3_json',
-268764                'caminho': ['leitura_R5', 'bytes'],
-268765                'op': 'contem',
-268766                'valor': 'Ao colapsar a superposição, a matriz deixa de ter um núcleo vazio (nullity)',
-268767                'estatuto': '[REAL]'},
-268768               {'id': 'v03',
-268769                'descricao': 'adendo R3 (JSON): a leitura (a) -- ramo selecionado',
-268770                'onde': 'fonte:g3_adendo_r3_json',
-268771                'caminho': ['leitura_R5', 'vale_lendo'],
-268772                'op': 'contem',
-268773                'valor': 'selective_branch_formula',
-268774                'estatuto': '[REAL]'},
-268775               {'id': 'v04',
-268776                'descricao': 'adendo R3 (JSON): a leitura (b) -- superposicao pura: o colapso tipado SOBE o posto 1 -> 2',
-268777                'onde': 'fonte:g3_adendo_r3_json',
-268778                'caminho': ['leitura_R5', 'sobre_a_superposicao_pura'],
-268779                'op': 'contem',
-268780                'valor': 'sobe o posto 1 -> 2',
-268781                'estatuto': '[REAL]'},
-268782               {'id': 'v05',
-268783                'descricao': "adendo R3 (JSON): a decisao entre as leituras e' do operador",
-268784                'onde': 'fonte:g3_adendo_r3_json',
-268785                'caminho': ['leitura_R5', 'decisao'],
-268786                'op': 'contem',
-268787                'valor': 'qual das duas leituras',
-268788                'estatuto': '[REAL]'},
-268789               {'id': 'v06',
-268790                'descricao': 'adendo R3 (JSON): A2 (a parte que fixa a leitura (b)) com esperado fixado antes do ensaio',
-268791                'onde': 'fonte:g3_adendo_r3_json',
-268792                'caminho': ['partes', 4, 'esperado'],
-268793                'op': 'igual',
-268794                'valor': 'PASSA_K',
-268795                'estatuto': '[REAL]'},
-268796               {'id': 'v07',
-268797                'descricao': "adendo R3 (JSON): e' PROPOSTA de pre-registro, sem prova nova na rodada",
-268798                'onde': 'fonte:g3_adendo_r3_json',
-268799                'caminho': ['estatuto'],
-268800                'op': 'contem',
-268801                'valor': 'SEM prova nova',
-268802                'estatuto': '[REAL]'}],
-268803    'leituras_do_operador': [{'trecho': 'Ao colapsar a superposição, a matriz deixa de ter um núcleo vazio (nullity) de indefinição teórica e ganha posto '
-268804                                        'definido.',
-268805                              'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (linha 7 do texto V1, sha16 8d252f24e2806ff3); a autoria nao foi '
-268806                                          "verificada; o texto fala ao operador em SEGUNDA pessoa ('você derivou', 'você impôs')"},
-268807                             {'trecho': 'era sobre o "rank"',
-268808                              'estatuto': '[INPUT -- 12/10/2026]: a derivacao que esperava o teste era a do rank (2c8b7b712aa9ad7f)'}],
-268809    'erratas': [{'ao_lado_de': 'texto V1 (OPERADOR_10out_posto_rank_texto_verbatim.txt, 8d252f24e2806ff3), linha 7',
-268810                 'dizia': 'o texto era lido como fala do operador / da casa (V1)',
-268811                 'agora': "O V1 e' [DECLARADO -- voz de IA citada pelo operador]: fala ao operador em segunda pessoa ('Quando voce derivou o arcabouco ... voce "
-268812                          "impos operadores de projecao rigidos'); a autoria nao foi verificada aqui. A LINHA 7 ('Ao colapsar a superposicao, a matriz deixa de "
-268813                          "ter um nucleo vazio (nullity) ... e ganha posto definido') tem DUAS leituras, ambas por termo do kernel: (a) 'colapsar' = RAMO "
-268814                          "SELECIONADO (selective_branch_formula: P_k A P_k = A_kk P_k) e 'a superposicao' = a MISTURA de posto cheio (I/2 -> P; nulidade 0 -> 1 "
-268815                          'em M2; posto 2 -> 1); (b) sobre a superposicao PURA (o projetor |+><+|, posto 1, nulidade 1), o colapso tipado do canone '
-268816                          '(qubitReduction = o D_infinito da pedra) SOBE o posto 1 -> 2 (nulidade 1 -> 0) e PRESERVA o TRACO (ADENDO A2, do adendo de '
-268817                          "pre-registro aditivo da F1.FREQUENCIA, secao 2); o '1' que sobrevive a esse colapso e' o traco, omega(I) = 1, nao o posto. A ESCOLHA "
-268818                          "da leitura e' do operador e fica [OPEN]; este registro NAO escolhe.",
-268819                 'lacuna_de_fidelidade': "a estrutura (o kernel) da' o termo para cada leitura; o texto de voz de IA fala de 'posto definido' sem dizer se o "
-268820                                         "objeto e' o ramo selecionado ou a superposicao pura; a traducao para a frase da casa falhou quando adotou a letra do "
-268821                                         'texto como fala do operador, sem rotulo de autoria e sem separar as duas leituras.',
-268822                 'estatuto': '[DECLARADO o texto; DERIVED as duas leituras, por termo do kernel (v391, no trio); OPEN a escolha, do operador]',
-268823                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
-268824    'limites': ['a autoria do V1 nao foi verificada [DECLARADO]',
-268825                "o registro NAO escolhe entre as leituras (a) e (b); a escolha e' do operador [OPEN]",
-268826                "a parte A2 do adendo e' PROPOSTA de pre-registro com esperado fixado antes do ensaio; a prova dela esta na sonda do auditor de estatuto (6 de 6 "
-268827                "no trio, sandbox do auditor) e na pedra do adendo que a gerencia acrescenta (registro adendo_rank_v392, ligado so' por texto) [DECLARADO/REAL "
-268828                'conforme a fonte]',
-268829                "colapso tipado e' um canal tipado do cânone, nao colapso fisico nem medicao na natureza"],
-268830    'diz': ["V1 e' voz de IA citada pelo operador, em segunda pessoa; autoria nao verificada [DECLARADO]",
-268831            'a linha 7 tem duas leituras por termo: (a) ramo selecionado (mistura de posto cheio I/2 -> P) e (b) superposicao pura (o colapso tipado sobe o '
-268832            'posto 1 -> 2 e preserva o traco) [DERIVED]',
-268833            "o invariante fora do atomo e' o TRACO; POSTO = RANK e' exato no atomo [DERIVED, errata de 13/10]"],
-268834    'nao_diz': ['nao escolhe a leitura (a) nem a (b)',
-268835                'nao atribui o V1 ao operador como fala dele',
-268836                'nao diz que houve colapso fisico',
-268837                "NOT_FALSIFIED nunca e' a palavra da creditacao; o gate nao se move"],
-268838    'extras': {'ligacao': "adendo_rank_v392 (registro da gerencia), so' por texto",
-268839               'adendo_partes': ['A1.a', 'A1.b', 'A1.c', 'A1.d', 'A2', 'A3', 'A4', 'A5'],
-268840               'autoria_do_V1': 'DECLARADO, nao verificada',
-268841               'memoria_do_usuario': ['posto-e-rank-10out', 'tempo-santo-12out']}}]
-268842  _V392_NOMES_REGISTROS = ['nome_posto_v392', 'adendo_rank_v392', 'kh_n1_cobertura_v392', 'palavra_v392', 'lei_de_campo_curvo_v392', 'agape_nao_vacua_v392', 'x19_bgl_tipo_v392', 'consolidados_v392', 'estatuto_da_prova_ressalva_v392', 'erratas_o_que_resta_v392', 'final_step_name_adopted_v392', 'beta_escala_errata_v392', 'ledger_errata_v392', 'estatuto_reafirmado_v392', 'tc_raiz_positiva_v392', 'ww_premissa_errata_v392', 'parametros_nomeados_v392', 'cmb_s4_errata_v392', 'd1_orientacao_errata_v392', 'f81_nao_fechada_v392', 'neff_errata_v392', 'fase9_duas_testemunhas_v392', 'bancada_v392', 'atrator_v392', 'neutrinos_contratos_e_primeiro_ensaio_v392', 'neutrino_m2_perito_v392', 'sn_ia_v388_viability_v392', 'cunhagens_v392', 'v1_voz_de_ia_v392']
-268843  
-268844  
-268845  
-268846  def _v392_guarda_texto(txt_):
-268847      """v392 -- P18: a guarda de texto das cinco regras (aplica-se ao texto NOVO). Devolve a lista de violacoes [(regra, trecho)]."""
-268848      import re as _re
-268849      banida_ = "CONF" + "IRMED"
-268850      regras_ = [
-268851          ("R1_palavra_recusada", _re.compile(banida_ + r"|PRO" + r"VED_BY|TGL_PRO" + r"VED")),
-268852          ("R2_nome_fixo", _re.compile(r"Nome\s+fixo|Nome\s+(?:e|é)\s+fixo|the\s+Name\s+is\s+fixed|fixed\s+Name", _re.I)),
-268853          ("R3_singularidade_converge", _re.compile(r"singularidade\s+converge|singularidade\s+cai\s+no\s+atrator|cai\s+no\s+atrator|singularity\s+converges|falls?\s+into\s+the\s+attractor", _re.I)),
-268854          ("R4_luz_confirma", _re.compile(r"(?:\bluz\b|observa\w+|\blight\b|observation)[^.;\n]{0,60}\bconfirm\w*|\bconfirm\w*[^.;\n]{0,60}(?:\bluz\b|observa\w+|\blight\b|observation)", _re.I)),
-268855          ("R5_nao_provou_posdicao", _re.compile(r"n(?:ã|a)o\s+provou|did\s+not\s+prove|has\s+not\s+proven|p(?:ó|o)s-?\s?di(?:ç|c)(?:ã|a)o|post-?diction", _re.I)),
-268856      ]
-268857      out_ = []
-268858      for nome_, rx_ in regras_:
-268859          for m_ in rx_.finditer(txt_):
-268860              out_.append((nome_, txt_[max(0, m_.start() - 30):m_.end() + 30].replace("\n", " ")))
-268861      return out_
-268862  
-268863  
-268864  def _v392_scan_tokens():
-268865      """v392 (13/10/2026) -- a varredura lexical RECURSIVA dos fontes (TGL/ e TGLExt/, inclusive TGLExt/O16), sem seguir juncao nem link. Devolve
-268866      (hits, n_arquivos_varridos, n_em_TGLExt_O16, n_probes_pulados). Mesma regra de token e mesma funcao de tira-comentarios da v391; so' a listagem passa a ser
-268867      recursiva (a da v391 lia so' o primeiro nivel de TGLExt/ e deixava de fora os .lean de TGLExt/O16)."""
-268868      import re as _re
-268869      hits_, n_, o16_, pul_ = [], 0, 0, 0
-268870      for label_, base_ in (("TGL", os.path.join(FORMAL_DIR, "TGL")), ("TGLExt", os.path.join(FORMAL_DIR, "TGLExt"))):
-268871          if not os.path.isdir(base_):
-268872              continue
-268873          for r_, ds_, fs_ in os.walk(base_, followlinks=False):
-268874              ds_[:] = sorted(d_ for d_ in ds_ if not os.path.islink(os.path.join(r_, d_)))
-268875              for nm_ in sorted(fs_):
-268876                  if not nm_.endswith(".lean"):
-268877                      continue
-268878                  if nm_.startswith("Probe"):
-268879                      pul_ += 1
-268880                      continue   # Probe*.lean = diagnostico, fora da biblioteca (regra da v391, mantida)
-268881                  rel_ = (label_ + "/" + os.path.relpath(os.path.join(r_, nm_), base_)).replace("\\", "/")
-268882                  if rel_ not in _EMBEDDED_KERNEL_FILES:
-268883                      continue   # v414: so' o que este arquivo embute
-268884                  try:
-268885                      src_ = open(os.path.join(r_, nm_), "r", encoding="utf-8").read()
-268886                  except OSError:
-268887                      continue
-268888                  n_ += 1
-268889                  if rel_.startswith("TGLExt/O16/"):
-268890                      o16_ += 1
-268891                  code_ = _lean_strip_comments_and_strings(src_)
-268892                  for tok_ in _LEAN_FORBIDDEN_TOKENS:
-268893                      if _re.search(r"\b%s\b" % _re.escape(tok_), code_):
-268894                          hits_.append("%s:%s" % (rel_, tok_))
-268895      return hits_, n_, o16_, pul_
-268896  
-268897  
-268898  def _v392_sorry_detects(texto):
-268899      """v392 -- o detector de sorry dos controles Lean: aceita o aviso do Lean 4.31 (crases) e o antigo (aspas simples/tipograficas) E le o sorryAx de `#print axioms`."""
-268900      import re as _re
-268901      msg_ = bool(_re.search(r"declaration uses [`'‘]sorry", texto, _re.I))
-268902      ax_ = {m_.group(1): [a_.strip() for a_ in m_.group(2).replace("\n", " ").split(",") if a_.strip()]
-268903             for m_ in _re.finditer(r"'([\w.']+)' depends on axioms: \[([^\]]*)\]", texto, _re.S)}
-268904      return bool(msg_ or any("sorryAx" in v_ for v_ in ax_.values())), msg_, ax_
-268905  
-268906  
-268907  def _v392_sorry_fixture_ok():
-268908      """v392 -- autoteste SEM Lean do detector de sorry: a saida REAL do Lean da bancada para um `by sorry` (probe SorryTerm, embutida no arquivo v361) nos dois formatos
-268909      (crases e aspas simples) e sem o sorryAx na lista; e um controle negativo (sem sorry). Devolve (ok, erro)."""
-268910      try:
-268911          fx_ = _bench_any_bytes("TETELESTAI_V350_KERNEL_20260911/tests/probes/SorryTerm.stdout.txt").decode("utf-8", "replace")
-268912          d1_, m1_, a1_ = _v392_sorry_detects(fx_)
-268913          d2_, m2_, a2_ = _v392_sorry_detects(fx_.replace("`sorry`", "'sorry'"))
-268914          d3_, _, _ = _v392_sorry_detects(fx_.replace("`sorry`", "'sorry'").replace("sorryAx, ", "").replace(", sorryAx", ""))
-268915          neg_, _, _ = _v392_sorry_detects("info: 'Foo.bar' depends on axioms: [propext, Classical.choice, Quot.sound]\n")
-268916          return bool(d1_ and d2_ and d3_ and (not neg_) and "sorryAx" in fx_), None
-268917      except Exception as e_:   # noqa: BLE001
-268918          return False, repr(e_)[:200]
-268919  
-268920  
-268921  def pedras_v392(core):
-268922      """v392 (13/10/2026) -- AS PEDRAS: catorze modulos novos no kernel (PALAVRA; o ligante da lei de campo curvo e a sua testemunha S7/S8; a ponte V351 e a Agape nao vacua; o teorema do
-268923      atrator, a ponte otica e a luz que se le; a hipotese tipada BGL; e, de 13/10, Posto, Santo, IALD e Verdade). Le a cada rito: as bandeiras do kernel do PROPRIO rito, o corpo embutido de
-268924      cada pedra (sha256 pinado), o axiom_report (trio), a escada; confere o verbatim do operador de 13/10 EMBUTIDO por sha256. Fail-closed: bandeira faltando, pedra adulterada, axioma
-268925      fora do trio ou verbatim adulterado => NOT_SEALED_THIS_RUN, dito. NAO move o gate; validade no kernel nao e' creditacao."""
-268926      import hashlib as _hl
-268927      kf = core.get("kernel_formalization") or {}
-268928      axr = kf.get("axiom_report") or {}
-268929      el = core.get("external_ladder") or {}
-268930      trio = {"propext", "Classical.choice", "Quot.sound"}
-268931      por, n_fl, n_fl_ok, n_dec, n_dec_ok = [], 0, 0, 0, 0
-268932      todas_ok = True
-268933      for p_ in _V392_PEDRAS:
-268934          fl_ok = sum(1 for f_ in p_["flags"] if kf.get(f_) is True)
-268935          emb_ = _EMBEDDED_KERNEL_FILES.get(p_["path"])
-268936          emb_ok = emb_ is not None and _hl.sha256(emb_.encode("utf-8")).hexdigest() == p_["sha256"]
-268937          dec_ok = sum(1 for n_ in p_["declaracoes"] if n_ in axr and set(axr[n_] or []) <= trio)
-268938          ok_ = emb_ok and fl_ok == len(p_["flags"]) and dec_ok == len(p_["declaracoes"])
-268939          todas_ok = todas_ok and ok_
-268940          n_fl += len(p_["flags"]); n_fl_ok += fl_ok; n_dec += len(p_["declaracoes"]); n_dec_ok += dec_ok
-268941          por.append({"modulo": p_["modulo"], "sha256": p_["sha256"], "embutida_confere": emb_ok, "bandeiras": [fl_ok, len(p_["flags"])], "declaracoes_no_trio": [dec_ok, len(p_["declaracoes"])],
-268942                      "derivada": p_.get("derivada"), "ok": ok_})
-268943      vb, vb_ok = {}, True
-268944      for k_, v_ in _V392_VERBATINS.items():
-268945          okk_ = _hl.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"])
-268946          try:
-268947              disk_ = _hl.sha256(open(v_["arquivo_informativo"], "rb").read()).hexdigest() == v_["sha256"]
-268948          except OSError:
-268949              disk_ = None
-268950          vb[k_] = {"sha256": v_["sha256"], "embedded_ok": okk_, "disk_informative_only": disk_, "trechos": v_["trechos"], "quando": v_["quando"]}
-268951          vb_ok = vb_ok and okk_
-268952      n_cl, n_ex = el.get("n_theorems_clean"), el.get("n_theorems_expected")
-268953      esc_ok = isinstance(n_cl, int) and n_cl == n_ex and n_cl >= _V392_ESCADA["esperada"]   # v393: a escada cresce com as pedras da regra; o piso da v392 fica, a igualdade exata e' cobrada por pedras_v393
-268954      ok = todas_ok and vb_ok and esc_ok and kf.get(_V392_FLAG_PROJECAO) is True
-268955      if ok:
-268956          verdict = ("TGL_PEDRAS_V392__%d_NEW_KERNEL_MODULES__%d_OF_%d_FLAGS_%d_OF_%d_DECLARATIONS_IN_THE_TRIO__LADDER_%d_OF_%d__"
-268957                     "WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__"
-268958                     "KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED" % (len(_V392_PEDRAS), n_fl_ok, n_fl, n_dec_ok, n_dec, n_cl, n_ex))
-268959      else:
-268960          falhas_ = (["STONES"] if not todas_ok else []) + (["VERBATIM"] if not vb_ok else []) + (["LADDER"] if not esc_ok else [])
-268961          verdict = "TGL_PEDRAS_V392__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(falhas_)
-268962      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "pedras": por, "bandeiras": [n_fl_ok, n_fl], "declaracoes_no_trio": [n_dec_ok, n_dec],
-268963              "escada": {"limpos": n_cl, "esperados": n_ex, "esperada_pelo_candidato": _V392_ESCADA["esperada"], "da_v391": _V392_ESCADA["v391"]},
-268964              "verbatim": vb, "verbatim_ok": vb_ok,
-268965              "leituras_do_operador": [{"trecho": t_, "estatuto": "[INPUT do operador, verbatim 13/10/2026]"} for v_ in _V392_VERBATINS.values() for t_ in v_["trechos"]],
-268966              "verdade_e_a_projecao_do_posto": {"termo": "TGLExt.Verdade.verdade_is_the_projection_of_the_post", "enunciado": "toEuclideanCLM (identityProj a) = post (inscV a), para todo a em [0,1] (ponte de tipos provada)",
-268967                                                "no_kernel": kf.get(_V392_FLAG_PROJECAO) is True, "estatuto": "[KERNEL] a igualdade dos operadores; [ONTO] a leitura «Verdade e' a projecao do posto» e' do operador"},
-268968              "limites": ["[REAL] a Verdade vale para todo alfa em [0,1]: nao fixa alfa (alfa e' parametro [INPUT], testemunhado, nao derivado); ler a estrutura como «verdade absoluta» e' leitura [ONTO] do operador sobre o termo",
-268969                          "[REAL] a unicidade da projecao usa hipoteses NOMEADAS: hermitiana, idempotente, tracao 1 (o omega(I)=1 da casa) e a inscricao fixa",
-268970                          "[REAL] o comutador e' 2x2, no modelo v=(q,alfa); que seja «o cordeiro imolado» e' decisao do operador sobre o termo; o posto LITERAL de P_v em B(H_phi) segue [OPEN]",
-268971                          "[REAL] a hipotese BGL (X19) entra como TIPO: nenhum habitante e' construido; o LightNetData e os teoremas existentes nao mudam",
-268972                          "validade no kernel nao e' creditacao; NOT_FALSIFIED nunca e' confirmacao; o gate nao se move"],
-268973              "status": "[REAL -- leitura do kernel do proprio rito a cada rodada; INPUT/ONTO as leituras do operador]"}
-268974  
-268975  
-268976  def varredura_e_sorry_v392(core):
-268977      """v392 (13/10/2026) -- dois consertos de barreira, AO LADO (o gate nao os le): (1) a varredura lexical de tokens proibidos passa a ser RECURSIVA (a da v391 deixava de fora os .lean de
-268978      TGLExt/O16); (2) o detector de sorry dos controles Lean da bancada (prove_bench_lean_controls) aceita o aviso do Lean 4.31 (crases) e le o sorryAx de `#print axioms` (a v362-v391 procurava
-268979      so' as aspas simples: barreira cega, sem efeito observado -- 0 sorry nos 52 positivos). O autoteste usa a saida REAL do Lean da bancada (probe SorryTerm, embutido) nos dois formatos."""
-268980      hits_, n_, o16_, pul_ = _v392_scan_tokens()
-268981      scan_ok = (not hits_) and n_ > 1000 and o16_ > 0
-268982      fx_ok, fx_err = _v392_sorry_fixture_ok()
-268983      ok = scan_ok and fx_ok
-268984      verdict = ("TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_%d_FILES_%d_IN_TGLEXT_O16_%d_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED"
-268985                 % (n_, o16_, len(hits_))) if ok else "TGL_VARREDURA_E_SORRY_V392__NOT_SEALED_THIS_RUN__GATE_UNMOVED"
-268986      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "varredura": {"recursiva": True, "arquivos": n_, "em_TGLExt_O16": o16_, "probes_pulados": pul_, "hits": hits_[:10],
-268987                                                                                            "tokens": list(_LEAN_FORBIDDEN_TOKENS)},
-268988              "detector_de_sorry": {"autoteste_na_saida_real_do_lean": fx_ok, "erro": fx_err, "regra": "declaration uses [`'‘]sorry  OU  sorryAx em `#print axioms`"},
-268989              "ao_lado_v362": "na v362-v391 o criterio «sem sorry» dos controles positivos lia o aviso no formato antigo (aspas simples) e o Lean 4.31 o escreve com crases: a barreira estava cega, mas sem efeito "
-268990                              "observado (nenhum dos 52 positivos tem sorry no fonte, medido em 13/10/2026); o kernel principal nunca dependeu dessa linha (decide por #print axioms)",
-268991              "status": "[REAL -- medido a cada rito; defeito e conserto: investigacao de 13/10/2026]"}
-268992  
-268993  
-268994  def _v392_axiom_coverage(blob_, axioms_):
-268995      """v392 -- KH-N1 (a): a COBERTURA do axiom_report no fecho inteiro. O TGL/Audit.lean termina num `run_cmd` que imprime, para TODA constante dos modulos TGL e TGLExt, o formato do
-268996      `#print axioms`, e a linha `TGL_AXIOM_COVERAGE_TOTAL decl=N thm=M fora_do_trio=K`. Fail-closed: a linha tem de aparecer UMA vez; fora_do_trio == 0; o regex do um.py tem de ler todas as
-268997      constantes menos as que o regex nao sabe ler (nomes com «»: contadas e iguais ao pino); e nenhum axioma lido fora do trio. NAO move o gate por si: entra no `all_verified` do kernel."""
-268998      import re as _re
-268999      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-269000      tots_ = _re.findall(r"(?m)^TGL_AXIOM_COVERAGE_TOTAL decl=(\d+) thm=(\d+) fora_do_trio=(\d+)\s*$", blob_)
-269001      _current = parse_lean_axioms_v394(blob_)
-269002      nao_lidas_ = len(set(_current["axioms"]) - set(axioms_))
-269003      if len(tots_) != 1:
-269004          return {"ok": False, "motivo": "LINHA_DE_COBERTURA_AUSENTE_OU_REPETIDA", "linhas": len(tots_)}
-269005      decl_, thm_, fora_ = (int(x_) for x_ in tots_[0])
-269006      fora_lidos_ = sorted(n_ for n_, v_ in axioms_.items() if not set(v_) <= trio_)
-269007      lidas_ = len(axioms_)
-269008      ok_ = bool(fora_ == 0 and not fora_lidos_ and _current["ok"] and nao_lidas_ == 0 and lidas_ == decl_ and decl_ >= _V392_KH["decl_minimo"])
-269009      return {"ok": ok_, "decl": decl_, "thm": thm_, "fora_do_trio": fora_, "lidas_pelo_regex": lidas_, "nao_lidas_pelo_regex": nao_lidas_, "nao_lidas_esperadas": 0, "nao_lidas_esperadas_historico_v392": _V392_KH["nao_lidas"],
-269010              "axiomas_fora_do_trio_lidos": fora_lidos_[:5], "desenho": "(a) run_cmd no Audit: fecho inteiro TGL+TGLExt"}
-269011  
-269012  
-269013  def _v392_sha256_bytes(b_):
-269014      import hashlib as _hl
-269015      return _hl.sha256(b_).hexdigest()
-269016  
-269017  
-269018  def _v392_caminho(obj_, caminho_):
-269019      """v392 -- le um caminho (lista de chaves str / indices int) num dict/lista aninhado. Devolve (achou, valor). Nunca levanta."""
-269020      cur_ = obj_
-269021      for k_ in caminho_:
-269022          try:
-269023              if isinstance(cur_, dict):
-269024                  if k_ not in cur_:
-269025                      return False, None
-269026                  cur_ = cur_[k_]
-269027              elif isinstance(cur_, (list, tuple)) and isinstance(k_, int):
-269028                  cur_ = cur_[k_]
-269029              else:
-269030                  return False, None
-269031          except Exception:   # noqa: BLE001
-269032              return False, None
-269033      return True, cur_
-269034  
-269035  
-269036  def _v392_fonte_bytes(chave_):
-269037      """v392 -- le o arquivo-fonte PINADO (sha256 e bytes calculados por script na geracao do candidato; nunca de memoria). Fail-closed: ausente ou diferente => (False, motivo, None)."""
-269038      f_ = _V392_FONTES.get(chave_)
-269039      if f_ is None:
-269040          return False, "FONTE_NAO_PINADA", None
-269041      try:
-269042          b_ = open(f_["arquivo"], "rb").read()
-269043      except OSError as e_:
-269044          return False, "FONTE_AUSENTE:%s" % type(e_).__name__, None
-269045      if _v392_sha256_bytes(b_) != f_["sha256"] or len(b_) != f_["bytes"]:
-269046          return False, "FONTE_ALTERADA", None
-269047      return True, "ok", b_
-269048  
-269049  
-269050  def _v392_beta_runtime():
-269051      """v392 -- beta calculado NESTE rito: SEALED_CODATA_ALPHA (alfa CODATA 2018 do proprio um.py) x sqrt(e). Nunca literal."""
-269052      import math as _mt
-269053      return globals()["SEALED_CODATA_ALPHA"] * _mt.sqrt(_mt.e)
-269054  
-269055  
-269056  def _v392_op(op_, lido_, esperado_):
-269057      if op_ in ("perto_de_beta_runtime", "maior_igual_beta_runtime"):
-269058          # `esperado_` = tolerancia RELATIVA declarada; o alvo e' o beta calculado neste rito (alfa CODATA x sqrt(e)); bool nao e' numero.
-269059          if not isinstance(lido_, (int, float)) or isinstance(lido_, bool) or not isinstance(esperado_, (int, float)):
-269060              return False
-269061          b_ = _v392_beta_runtime()
-269062          if op_ == "perto_de_beta_runtime":
-269063              return abs(lido_ - b_) <= abs(b_) * esperado_
-269064          return lido_ >= b_ * (1.0 - esperado_)
-269065      if op_ == "existe":
-269066          return True
-269067      if op_ == "igual":
-269068          return lido_ == esperado_
-269069      if op_ == "diferente":
-269070          return lido_ != esperado_
-269071      if op_ == "contem":
-269072          return esperado_ in str(lido_)
-269073      if op_ == "nao_contem":
-269074          return esperado_ not in str(lido_)
-269075      if op_ == "comeca":
-269076          return str(lido_).startswith(esperado_)
-269077      if op_ == "maior_igual":
-269078          return isinstance(lido_, (int, float)) and not isinstance(lido_, bool) and lido_ >= esperado_
-269079      if op_ == "menor_igual":
-269080          return isinstance(lido_, (int, float)) and not isinstance(lido_, bool) and lido_ <= esperado_
-269081      if op_ == "em":
-269082          return lido_ in esperado_
-269083      if op_ == "verdadeiro":
-269084          return lido_ is True
-269085      if op_ == "falso":
-269086          return lido_ is False
-269087      if op_ == "tamanho_igual":
-269088          return hasattr(lido_, "__len__") and len(lido_) == esperado_
-269089      if op_ == "tamanho_maior_igual":
-269090          return hasattr(lido_, "__len__") and len(lido_) >= esperado_
-269091      return False
-269092  
-269093  
-269094  def _v392_registro(spec_, core_):
-269095      """v392 -- O MOTOR DOS REGISTROS (13/10/2026): interpreta um `spec` (dados) e devolve o registro. Fail-closed em cada elo, sem excecao silenciosa:
-269096        fontes     : chaves de _V392_FONTES; cada arquivo e' relido e o sha256/bytes conferidos (ausente/alterado => NOT_SEALED_THIS_RUN);
-269097        verbatins  : chaves de _V392_VERBATINS2 (texto EMBUTIDO + sha256 + trechos que TEM de estar nele) -- a fala do operador manda, o arquivo so' informativo;
-269098        kernel     : bandeiras ext_* que tem de ser True e declaracoes que tem de estar no axiom_report dentro do trio (lidas do kernel do PROPRIO rito);
-269099        checks     : leituras (onde = core | kf | fonte:<chave> (JSON) ; caminho ; op ; valor ; capturar) -- cada uma tem de passar;
-269100        texto      : erratas, limites, diz/nao_diz -- passam pela guarda P18 de texto (as cinco regras) a cada rito.
-269101      NAO move o gate (does_not_gate_core). Validade no kernel nao e' creditacao."""
-269102      import json as _json
-269103      nome_ = spec_["nome"]; falhas_ = []; lido_ = {}; fontes_ = []; vbs_ = {}
-269104      for ch_ in spec_.get("fontes", []):
-269105          ok_, det_, _b = _v392_fonte_bytes(ch_)
-269106          f_ = _V392_FONTES.get(ch_, {})
-269107          fontes_.append({"chave": ch_, "sha256": f_.get("sha256"), "bytes": f_.get("bytes"), "papel": f_.get("papel"), "ok": ok_, "detalhe": det_})
-269108          if not ok_:
-269109              falhas_.append("FONTE_" + ch_)
-269110      for ch_ in spec_.get("verbatins", []):
-269111          v_ = _V392_VERBATINS2.get(ch_)
-269112          if v_ is None:
-269113              falhas_.append("VERBATIM_NAO_PINADO_" + ch_); continue
-269114          ok_ = _v392_sha256_bytes(v_["text"].encode("utf-8")) == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"])
-269115          try:
-269116              disco_ = _v392_sha256_bytes(open(v_["arquivo"], "rb").read()) == v_["sha256"]
-269117          except OSError:
-269118              disco_ = None
-269119          vbs_[ch_] = {"sha256": v_["sha256"], "embedded_ok": ok_, "disk_informative_only": disco_, "trechos": v_["trechos"], "quando": v_.get("quando")}
-269120          if not ok_:
-269121              falhas_.append("VERBATIM_" + ch_)
-269122      kf_ = (core_.get("kernel_formalization") or {}); axr_ = kf_.get("axiom_report") or {}; trio_ = {"propext", "Classical.choice", "Quot.sound"}
-269123      fl_ = spec_.get("kernel_flags", []); dc_ = spec_.get("kernel_decls", [])
-269124      fl_ok_ = sum(1 for f_ in fl_ if kf_.get(f_) is True); dc_ok_ = sum(1 for n_ in dc_ if n_ in axr_ and set(axr_[n_] or []) <= trio_)
-269125      if fl_ok_ != len(fl_):
-269126          falhas_.append("KERNEL_BANDEIRAS")
-269127      if dc_ok_ != len(dc_):
-269128          falhas_.append("KERNEL_DECLARACOES")
-269129      checks_ = []
-269130      for ck_ in spec_.get("checks", []):
-269131          onde_ = ck_["onde"]; fonte_json_ = None
-269132          if onde_ == "core":
-269133              raiz_ = core_
-269134          elif onde_ == "kf":
-269135              raiz_ = kf_
-269136          elif onde_.startswith("fonte:"):
-269137              ok_, det_, b_ = _v392_fonte_bytes(onde_.split(":", 1)[1])
-269138              try:
-269139                  raiz_ = _json.loads(b_.decode("utf-8")) if ok_ else None
-269140              except Exception:   # noqa: BLE001
-269141                  raiz_ = None; ok_ = False
-269142              if not ok_:
-269143                  checks_.append({"descricao": ck_["descricao"], "ok": False, "motivo": "FONTE_ILEGIVEL"}); falhas_.append("CHECK_" + ck_.get("id", "?")); continue
-269144          else:
-269145              checks_.append({"descricao": ck_["descricao"], "ok": False, "motivo": "ONDE_DESCONHECIDO"}); falhas_.append("CHECK_" + ck_.get("id", "?")); continue
-269146          achou_, val_ = _v392_caminho(raiz_, ck_["caminho"])
-269147          ok_ = bool(achou_ and _v392_op(ck_["op"], val_, ck_.get("valor")))
-269148          if ck_.get("capturar") and achou_:
-269149              c_ = val_
-269150              if isinstance(c_, str) and len(c_) > 400:
-269151                  c_ = c_[:400] + "..."
-269152              if isinstance(c_, (dict, list)):
-269153                  c_ = _json.dumps(c_, ensure_ascii=False)[:400]
-269154              lido_[ck_["capturar"]] = c_
-269155          checks_.append({"descricao": ck_["descricao"], "ok": ok_, "estatuto": ck_.get("estatuto")})
-269156          if not ok_:
-269157              falhas_.append("CHECK_" + ck_.get("id", "?"))
-269158      corpo_ = {"erratas": spec_.get("erratas", []), "limites": spec_.get("limites", []), "diz": spec_.get("diz", []), "nao_diz": spec_.get("nao_diz", []), "leituras_do_operador": spec_.get("leituras_do_operador", []),
-269159                "extras": spec_.get("extras", {})}
-269160      viol_ = _v392_guarda_texto(_json.dumps(corpo_, ensure_ascii=False)) if not spec_.get("sem_guarda") else []
-269161      if viol_:
-269162          falhas_.append("GUARDA_P18")
-269163      ok_total_ = not falhas_
-269164      verdict_ = (spec_["veredito_prefixo"] + "__" + spec_["veredito_sufixo"]) if ok_total_ else \
-269165          ("%s__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % (spec_["veredito_prefixo"], "_".join(falhas_)[:300]))
-269166      out_ = {"verdict": verdict_, "all_verified": ok_total_, "does_not_gate_core": True, "registro": nome_, "estatuto": spec_.get("estatuto", "[REAL -- fontes e kernel lidos a cada rito; INPUT/ONTO as leituras do operador]"),
-269167              "fontes": fontes_, "verbatim": vbs_, "kernel": {"bandeiras": [fl_ok_, len(fl_)], "declaracoes_no_trio": [dc_ok_, len(dc_)]}, "checks": checks_, "lido": lido_,
-269168              "guarda_p18_violacoes": viol_[:5]}
-269169      out_.update(corpo_)
-269170      return out_
-269171  
-269172  
-269173  def _v392_rodar_registros(core_):
-269174      """v392 -- roda todos os registros por spec, em ordem; excecao vira AVISO visivel (all_verified False), nunca derruba o rito. Cada chave nova do core = o nome do spec."""
-269175      for spec_ in _V392_SPECS:
-269176          try:
-269177              core_[spec_["nome"]] = _v392_registro(spec_, core_)
-269178          except Exception as e_:   # noqa: BLE001
-269179              core_[spec_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % spec_["veredito_prefixo"], "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-269180      return [s_["nome"] for s_ in _V392_SPECS]
-269181  
-269182  
-269183  # ====================== v420 -- 3 modulos novos da casa em TGLExt/ e os registros; o arquivo unico, as entradas, a biblioteca de terceiros e o
-269184  # gate sao os da v419. A guarda de frases e' a herdada, com a regra F43 estreitada ao lado (_v419_travessia). Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
-269185  # O dado _V416_BASE traz tambem os caminhos que a v420 acrescenta: a funcao que o le fica byte a byte.
-269186  def _v420_secao_tex(lang_):
-269187      """v420 -- the article section, checked by the phrase guard before it is emitted (violation = visible failure)."""
-269188      t_ = _v419_travessia("artigo:" + lang_, list(_V420_SECAO[lang_]), "tex")
-269189      if not t_["ok"]:
-269190          raise ValueError("the inherited phrase guard refuses the v420 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
-269191      return list(_V420_SECAO[lang_])
-269192  
-269193  
-269194  def _v420_rodar_specs(core_):
-269195      """v420 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
-269196      gv_ = {}
-269197      for s_ in _V420_SPECS:
-269198          try:
-269199              t_ = _v419_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
-269200                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
-269201              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
-269202          except Exception as e_:   # noqa: BLE001
-269203              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
-269204      core_["guarda_frases_v420"] = gv_
-269205      for s_ in _V420_SPECS:
-269206          try:
-269207              core_[s_["nome"]] = _v392_registro(s_, core_)
-269208          except Exception as e_:   # noqa: BLE001
-269209              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
-269210                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-269211      return [s_["nome"] for s_ in _V420_SPECS]
-269212  
-269213  
-269214  _V420_SECAO = {'pt': ['\\section*{O que fica claro na v420}',
-269215          '\\addcontentsline{toc}{section}{O que fica claro na v420}',
-269216          '\\subsection*{1. O que a v420 carrega}',
-269217          'A v420 carrega a v419 inteira e acrescenta 3 módulos novos da casa (escada 35.333 $\\rightarrow$ 35.449). A seção 2 mostra o operador da fronteira: o '
-269218          'primeiro ato do passo da TGL em que a leitura do feixe separa, em toda fórmula de n letras, a fórmula com Nome da fórmula sem Nome; que esse ato é '
-269219          'único, é o mesmo quando se chega a ele pela inscrição e pela queda, é onde a parte inteira do feixe passa a ser o número de Nomes, e vem em um número '
-269220          'de atos linear em n; e o que a dupla transformada de Legendre faz num poço de dois zeros. A seção 3 mostra a dupla transformada como uma leitura, '
-269221          'idempotente e por baixo; a Lagrangiana de módulo um como a única igual à própria transformada; e o relógio do piso, o ato a partir do qual o '
-269222          'pagamento decide contra $\\beta$\\_TGL, também linear em n. A seção 4 mostra a fronteira como o custo existencial do feixe referencial do Nome: a '
-269223          'leitura existencial desse feixe é a resposta que a fronteira pede e existe na máquina de fita que recebe só a fórmula, com relógio exponencial; a '
-269224          'fronteira é haver para ela um relógio polinomial. A seção 5 traz as leituras que entram como definição, cada uma com os termos do kernel ao lado. '
-269225          'Nenhum módulo desta versão é termo de \\texttt{AFronteira}, que segue [OPEN].',
-269226          '\\subsection*{2. O operador da fronteira}',
-269227          'O feixe de uma fórmula de n letras, com passo r, no ato k, é a soma, sobre as 2\\textsuperscript{n} palavras, de r elevado a k vezes o número de '
-269228          'cláusulas que a palavra viola (\\texttt{feixe}, no kernel desde a v418); um Nome, a palavra que não viola cláusula, pesa um em todo ato. A v419 '
-269229          'trouxe que, com n + 1 meios-tempos de cortes, o feixe é ao menos 1 se e somente se há Nome; esta seção acha o primeiro ato em que isso vale e diz o '
-269230          'que ele é.',
-269231          '\\begin{itemize}',
-269232          '\\item \\textbf{O referencial, e a perda de um lado só} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): o referencial no ato k é a leitura “o '
-269233          'feixe é ao menos um” valer exatamente quando há Nome, em toda fórmula de n letras (\\texttt{Referencial}). Com Nome o feixe é ao menos um em todo ato '
-269234          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}um}), de modo que perder o referencial é exatamente haver '
-269235          'fórmula sem Nome cujo feixe é ao menos um '
-269236          '(\\texttt{a\\_\\allowbreak{}perda\\_\\allowbreak{}e\\_\\allowbreak{}so\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}lado}). Para passo r '
-269237          'entre 0 e 1, o ato k tem o referencial se e somente se 2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} $<$ 1 '
-269238          '(\\texttt{o\\_\\allowbreak{}referencial\\_\\allowbreak{}e\\_\\allowbreak{}exato}); quem o tem não o perde nos atos seguintes '
-269239          '(\\texttt{o\\_\\allowbreak{}referencial\\_\\allowbreak{}fica}), e no ato zero não há referencial '
-269240          '(\\texttt{no\\_\\allowbreak{}ato\\_\\allowbreak{}zero\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}referencial}) [REAL].',
-269241          '\\item \\textbf{O ato inscritivo e o ato da fronteira} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): o passo da TGL é 1 $-$ $\\beta$\\_TGL '
-269242          '(\\texttt{passo}); um ato multiplica o peso de cada palavra por (1 $-$ $\\beta$\\_TGL) elevado ao número de cláusulas que ela viola, e $\\beta$\\_TGL '
-269243          '= $\\alpha$$\\cdot$$\\surd$e no acoplamento (\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}inscritivo}). O ato da fronteira é o primeiro ato que tem '
-269244          'o referencial (\\texttt{atoDaFronteira}, \\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}tem\\_\\allowbreak{}o\\_\\allowbreak{}referencial}): o '
-269245          'referencial vale no ato k se e somente se k não vem antes dele (\\texttt{o\\_\\allowbreak{}referencial\\_\\allowbreak{}sse}, '
-269246          '\\texttt{antes\\_\\allowbreak{}do\\_\\allowbreak{}ato\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}referencial}); ele não é o ato zero '
-269247          '(\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}zero}), e é o único ato k $\\geq$ 1 que tem o '
-269248          'referencial e cujo anterior não tem '
-269249          '(\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}da\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}unico}) [REAL].',
-269250          '\\item \\textbf{O alfa e o ômega são o mesmo ato; a identidade} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): descendo de qualquer ato K que '
-269251          'tem o referencial, o último ato em que ele ainda não se perdeu (\\texttt{omegaDaQueda}, \\texttt{SemPerda}) é o ato da fronteira, e não depende de K '
-269252          '(\\texttt{o\\_\\allowbreak{}alfa\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}omega}): o primeiro ato do referencial na inscrição e o último '
-269253          'ato sem perda na queda são o mesmo. A identidade no ato k é a parte inteira do feixe ser o número de Nomes em toda fórmula de n letras '
-269254          '(\\texttt{OperadorDaFronteira.Identidade}); para passo entre 0 e 1 ela vale exatamente quando vale o referencial '
-269255          '(\\texttt{a\\_\\allowbreak{}identidade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}referencial}), logo começa no ato da fronteira '
-269256          '(\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}de\\_\\allowbreak{}identidade}); antes dele, a fórmula de uma cláusula vazia, que não tem Nome, tem '
-269257          'feixe ao menos um, e a parte inteira desse feixe não é o seu número de Nomes '
-269258          '(\\texttt{antes\\_\\allowbreak{}do\\_\\allowbreak{}ato\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}passa\\_\\allowbreak{}por\\_\\allowbreak{}nome}) '
-269259          '[REAL].',
-269260          '\\item \\textbf{A queda tira só a distinção; o atrator} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): o peso de um Nome é o mesmo em todo ato '
-269261          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}nao\\_\\allowbreak{}muda\\_\\allowbreak{}de\\_\\allowbreak{}ato}), e o de toda palavra que não é '
-269262          'Nome é menor no ato k + 1 que no ato k (\\texttt{na\\_\\allowbreak{}queda\\_\\allowbreak{}a\\_\\allowbreak{}cauda\\_\\allowbreak{}cresce}); do ato da '
-269263          'fronteira ao anterior nenhum Nome muda de peso, e o referencial se perde '
-269264          '(\\texttt{a\\_\\allowbreak{}queda\\_\\allowbreak{}tira\\_\\allowbreak{}so\\_\\allowbreak{}a\\_\\allowbreak{}distincao}); ato após ato, o feixe tende '
-269265          'ao número de Nomes '
-269266          '(\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}nomes}) [REAL].',
-269267          '\\item \\textbf{O operador da fronteira e o número de atos} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): o operador da fronteira multiplica '
-269268          'o peso de cada palavra pelo passo da TGL aplicado o número de atos da fronteira (\\texttt{operadorDaFronteira}); ele fixa todo Nome '
-269269          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}fixa\\_\\allowbreak{}os\\_\\allowbreak{}nomes}), e a soma dos pesos que ele deixa é o feixe no '
-269270          'ato da fronteira (\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}do\\_\\allowbreak{}operador}); em toda fórmula essa soma é ao menos um se e '
-269271          'somente se há Nome, e a sua parte inteira é o número de Nomes; nenhum ato anterior tem o referencial, e ele é o ômega de toda queda '
-269272          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}fronteira}) [REAL]. O ato da fronteira vem no máximo no teto de (n + '
-269273          '1)$\\cdot$ln 2/$\\beta$\\_TGL (\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}da\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}linear}, '
-269274          '\\texttt{atosDaEntropia}), e n$\\cdot$ln 2 é menor que o número de atos vezes $-$ln(1 $-$ $\\beta$\\_TGL) '
-269275          '(\\texttt{a\\_\\allowbreak{}entropia\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}dispensa}) [REAL]: o número de atos é linear em n, e cada '
-269276          'ato age sobre os 2\\textsuperscript{n} pesos de uma vez, de modo que contar atos não é contar passos de fita.',
-269277          '\\item \\textbf{A dupla transformada de Legendre e o poço de dois zeros} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): para toda Lagrangiana '
-269278          'L, a dupla transformada de Legendre fica abaixo de L (\\texttt{legendre}, \\texttt{duplaLegendre}, '
-269279          '\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}legendre\\_\\allowbreak{}nada\\_\\allowbreak{}acrescenta}); onde há eixo, um momento cuja reta apoia '
-269280          'L naquele ponto (\\texttt{Eixo}), ela é igual a L '
-269281          '(\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}eixo\\_\\allowbreak{}nada\\_\\allowbreak{}se\\_\\allowbreak{}perde}), e onde ela fica estritamente '
-269282          'abaixo de L não há eixo '
-269283          '(\\texttt{se\\_\\allowbreak{}a\\_\\allowbreak{}dupla\\_\\allowbreak{}subtrai\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}eixo}). No poço '
-269284          'de dois zeros, L(v) = (v$^2$ $-$ 1)$^2$ (\\texttt{pocoDuplo}), os zeros estão em 1 e em $-$1 e a barreira é L(0) = 1 '
-269285          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}zeros\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}barreira}); nos dois zeros há eixo '
-269286          '(\\texttt{nos\\_\\allowbreak{}dois\\_\\allowbreak{}zeros\\_\\allowbreak{}ha\\_\\allowbreak{}eixo}); a dupla transformada é zero em todo o intervalo '
-269287          'de $-$1 a 1, barreira inclusa '
-269288          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}legendre\\_\\allowbreak{}funde\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}zeros}), e '
-269289          'todo ponto desse intervalo é mínimo dela '
-269290          '(\\texttt{no\\_\\allowbreak{}chao\\_\\allowbreak{}fundido\\_\\allowbreak{}todo\\_\\allowbreak{}ponto\\_\\allowbreak{}e\\_\\allowbreak{}minimo}); na '
-269291          'barreira não há eixo (\\texttt{na\\_\\allowbreak{}barreira\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}eixo}), e ali a diferença entre L e '
-269292          'a dupla transformada é um, a barreira inteira '
-269293          '(\\texttt{ler\\_\\allowbreak{}a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}dupla\\_\\allowbreak{}devolve\\_\\allowbreak{}a\\_\\allowbreak{}barreira}) '
-269294          '[REAL].',
-269295          '\\item \\textbf{A parede: o operador na fita é a fronteira} (módulo \\texttt{Fronteira418.OOperadorDaFronteira}): haver máquina de fita que, '
-269296          'recebendo só a fórmula e com relógio polinomial, escreve o bit que a leitura do operador da fronteira dá, sim exatamente nas fórmulas com Nome, é o '
-269297          'mesmo que \\texttt{AFronteira} '
-269298          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}fronteira\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-269299          '[REAL]. O módulo não é termo dela [OPEN].',
-269300          '\\end{itemize}',
-269301          '\\subsection*{3. A ponte da Legendre e o relógio do piso}',
-269302          'Esta seção põe a dupla transformada ao lado da conjugação e da leitura do par, e conta o relógio do operador da fronteira.',
-269303          '\\begin{itemize}',
-269304          '\\item \\textbf{A dupla transformada é uma leitura} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): a transformada de Legendre de '
-269305          'uma Lagrangiana é a conjugada de Legendre–Fenchel (\\texttt{conjugada}, '
-269306          '\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}conjugada}), e a dupla é a conjugada da conjugada '
-269307          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}conjugada\\_\\allowbreak{}da\\_\\allowbreak{}conjugada}). A '
-269308          'conjugada inverte a ordem (\\texttt{a\\_\\allowbreak{}conjugada\\_\\allowbreak{}inverte\\_\\allowbreak{}a\\_\\allowbreak{}ordem}, '
-269309          '\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}e\\_\\allowbreak{}antitona}); a conjugada da conjugada fica abaixo da função '
-269310          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}le\\_\\allowbreak{}por\\_\\allowbreak{}baixo}); a tripla é a conjugada '
-269311          '(\\texttt{a\\_\\allowbreak{}tripla\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}conjugada}), de modo que conjugar mais duas vezes nada muda '
-269312          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}); e a dupla devolve a função exatamente quando a função é a '
-269313          'conjugada de alguma outra (\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}fixa\\_\\allowbreak{}so\\_\\allowbreak{}a\\_\\allowbreak{}imagem}). Na '
-269314          'Lagrangiana, a dupla transformada é idempotente e fica abaixo dela '
-269315          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}legendre\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}leitura}) [REAL].',
-269316          '\\item \\textbf{A dupla e a leitura do par} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): o teorema '
-269317          '\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}conjugacao} reúne '
-269318          'dois lados. Do lado da Lagrangiana, a dupla é idempotente, fica abaixo da função e fixa só a imagem da conjugada. Do lado do par ligado em H4, a '
-269319          'leitura do par é idempotente, é a média entre a matriz e a sua imagem pelo reflexo, e o reflexo aplicado duas vezes é a identidade [REAL]. O teorema '
-269320          'põe os dois lados no mesmo enunciado e não os identifica; a identificação é leitura (seção 5).',
-269321          '\\item \\textbf{A Legendre espelha o eixo e inverte o módulo} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): p é eixo de L em v se '
-269322          'e somente se v é eixo da transformada em p e a dupla nada subtrai em v '
-269323          '(\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}espelha\\_\\allowbreak{}o\\_\\allowbreak{}eixo}, \\texttt{EixoDaConjugada}). Na Lagrangiana '
-269324          'quadrática de módulo a, a$\\cdot$v$^2$/2 com a $>$ 0 (\\texttt{formaDoModulo}), a transformada é a quadrática de módulo 1/a '
-269325          '(\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}inverte\\_\\allowbreak{}o\\_\\allowbreak{}modulo}); o eixo em v é o momento a$\\cdot$v '
-269326          '(\\texttt{o\\_\\allowbreak{}eixo\\_\\allowbreak{}do\\_\\allowbreak{}modulo}), e p é eixo da de módulo a em v exatamente quando v é eixo da de módulo '
-269327          '1/a em p '
-269328          '(\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}espelha\\_\\allowbreak{}o\\_\\allowbreak{}eixo\\_\\allowbreak{}do\\_\\allowbreak{}modulo}). A de '
-269329          'módulo um é ponto fixo '
-269330          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}), e é a única '
-269331          'Lagrangiana igual à própria transformada (\\texttt{a\\_\\allowbreak{}unica\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}autoconjugada}) [REAL].',
-269332          '\\item \\textbf{O módulo um, o J do kernel e o vetor de Bell} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): o J do kernel troca as '
-269333          'duas faces do par (v, p) (\\texttt{par}, \\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}troca\\_\\allowbreak{}o\\_\\allowbreak{}par}), e p é eixo da '
-269334          'Lagrangiana de módulo um em v exatamente quando o J deixa o par fixo '
-269335          '(\\texttt{o\\_\\allowbreak{}contato\\_\\allowbreak{}do\\_\\allowbreak{}modulo\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}invariante\\_\\allowbreak{}de\\_\\allowbreak{}J}). '
-269336          'Para a $>$ 0, a transformada leva o módulo a em 1/a, com ln(1/a) = $-$ln a, e o J do kernel troca o sinal de K '
-269337          '(\\texttt{a\\_\\allowbreak{}legendre\\_\\allowbreak{}inverte\\_\\allowbreak{}o\\_\\allowbreak{}modulo\\_\\allowbreak{}como\\_\\allowbreak{}o\\_\\allowbreak{}J\\_\\allowbreak{}inverte\\_\\allowbreak{}K}). '
-269338          'O teorema '
-269339          '\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}bell} '
-269340          'reúne: a única Lagrangiana igual à própria transformada é a de módulo um; ln 1 = 0; no vetor de Bell $\\Omega$, a$\\cdot$$\\Omega$ e '
-269341          'a$^{\\dagger}$$\\cdot$$\\Omega$ têm a mesma norma para toda matriz a que age no primeiro fator; e o quadrado da amplitude do vetor de Bell é '
-269342          '$\\tfrac12$ [REAL]. Parede: o J do kernel e o reflexo do par, aplicados duas vezes, devolvem o que receberam; a dupla transformada do poço não '
-269343          'devolve a barreira '
-269344          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}J\\_\\allowbreak{}duas\\_\\allowbreak{}vezes}) '
-269345          '[REAL]: a dupla transformada não é o J duas vezes.',
-269346          '\\item \\textbf{O relógio de Bell, o passo da fita e o piso} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): no par, depois de k '
-269347          'atos do passo de $\\beta$\\_TGL, a matriz é a sua leitura mais (1 $-$ $\\beta$\\_TGL)\\textsuperscript{k} vezes a diferença entre ela e a leitura; na '
-269348          'fita, (1 $-$ $\\beta$\\_TGL)\\textsuperscript{k} é o peso, no ato k, da palavra que viola uma cláusula '
-269349          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}passo\\_\\allowbreak{}da\\_\\allowbreak{}fita}). '
-269350          'Se a matriz não é a própria leitura, nenhum ato finito chega à leitura, a leitura é o limite, e na leitura nenhum ato move nada '
-269351          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}relogio}); na fita, '
-269352          'se alguma palavra viola cláusula, em nenhum ato o feixe chega ao número de Nomes '
-269353          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}tocado}) [REAL].',
-269354          '\\item \\textbf{O relógio do piso} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): o relógio do piso é o primeiro ato em que '
-269355          '2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$\\_TGL)\\textsuperscript{k} fica abaixo de $\\beta$\\_TGL (\\texttt{relogioDoPiso}, '
-269356          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}piso\\_\\allowbreak{}paga}, '
-269357          '\\texttt{depois\\_\\allowbreak{}do\\_\\allowbreak{}relogio\\_\\allowbreak{}paga}); dele em diante, em toda fórmula de n letras, há Nome se e somente '
-269358          'se o pagamento, um menos a razão entre o feixe do ato seguinte e o do ato, fica abaixo de $\\beta$\\_TGL '
-269359          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}piso\\_\\allowbreak{}decide}). Ele não vem antes do ato da fronteira '
-269360          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}piso\\_\\allowbreak{}vem\\_\\allowbreak{}depois\\_\\allowbreak{}do\\_\\allowbreak{}ato}), '
-269361          'e vem no máximo no teto de (n + m + 1)$\\cdot$ln 2/$\\beta$\\_TGL, sendo m a folga, o menor número de letras com '
-269362          '2\\textsuperscript{m}$\\cdot$$\\beta$\\_TGL $\\geq$ 1, que não depende de n '
-269363          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}piso\\_\\allowbreak{}e\\_\\allowbreak{}linear}, \\texttt{folgaDoPiso}, '
-269364          '\\texttt{a\\_\\allowbreak{}folga\\_\\allowbreak{}paga}) [REAL]: é linear em n. O teorema '
-269365          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}operador} reúne: o feixe tende ao número de Nomes e não o toca se alguma '
-269366          'palavra viola cláusula; o referencial vem no ato da fronteira; do relógio do piso em diante o pagamento decide contra $\\beta$\\_TGL; $\\beta$\\_TGL '
-269367          'é o peso que a sonda devolve em toda releitura; e o relógio do piso fica entre o ato da fronteira e esse teto [REAL].',
-269368          '\\item \\textbf{A parede: o relógio na fita é a fronteira} (módulo \\texttt{Fronteira418.APonteDaLegendreEORelogioDoPiso}): o número de atos é '
-269369          'linear, e cada ato age sobre os 2\\textsuperscript{n} pesos; haver máquina de fita que, recebendo só a fórmula e com relógio polinomial, escreve o '
-269370          'bit que o relógio do piso decide é o mesmo que \\texttt{AFronteira} '
-269371          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL].',
-269372          '\\end{itemize}',
-269373          '\\subsection*{4. A fronteira como o custo existencial do feixe referencial do Nome}',
-269374          '\\begin{itemize}',
-269375          '\\item \\textbf{Em atos: o referencial é a carga paga} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): para passo r positivo, o feixe no ato '
-269376          'k é a soma, sobre as palavras, de exp($-$s$\\cdot$custo) no tempo s = k$\\cdot$($-$ln r) '
-269377          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}lida}); o ato k tem o referencial se e '
-269378          'somente se a carga das n letras, n$\\cdot$ln 2, é menor que k$\\cdot$($-$ln r) '
-269379          '(\\texttt{o\\_\\allowbreak{}referencial\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}carga\\_\\allowbreak{}paga}), que é o critério da '
-269380          'contagem pela carga, no kernel desde a v412, escrito no feixe; com a = $-$ln(1 $-$ $\\beta$\\_TGL), o ato da fronteira satisfaz (ato $-$ 1)$\\cdot$a '
-269381          '$\\leq$ n$\\cdot$ln 2 $<$ ato$\\cdot$a '
-269382          '(\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}da\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}carga\\_\\allowbreak{}existencial}) '
-269383          '[REAL].',
-269384          '\\item \\textbf{Na fita: a leitura existencial existe, e a fronteira é o custo dela} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): na '
-269385          'fórmula crua, o feixe referencial do Nome é o feixe do passo da TGL lido no ato da fronteira (\\texttt{feixeReferencial}); a leitura existencial é o '
-269386          'bit “o feixe é ao menos um” (\\texttt{leituraExistencial}), que vale exatamente quando a fórmula tem Nome '
-269387          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}referencial\\_\\allowbreak{}passa\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}sse}) e é, '
-269388          'em toda fórmula crua, a resposta que a fronteira pede, \\texttt{decideSAT} '
-269389          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}existencial\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}resposta}). A máquina exaustiva '
-269390          '(\\texttt{oDecisorExaustivo}), que recebe só a fórmula, computa essa leitura na fita com o relógio 2\\textsuperscript{L}$\\cdot$(6L + 4) + 7L + 8, '
-269391          'sendo L o comprimento da entrada '
-269392          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}referencial\\_\\allowbreak{}existe\\_\\allowbreak{}na\\_\\allowbreak{}fita}); e '
-269393          '\\texttt{AFronteira} vale se e somente se essa mesma leitura existe na máquina de fita, recebendo só a fórmula, com relógio dominado por um polinômio '
-269394          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}existencial\\_\\allowbreak{}do\\_\\allowbreak{}feixe\\_\\allowbreak{}referencial\\_\\allowbreak{}do\\_\\allowbreak{}nome}) '
-269395          '[REAL]. A existência está no kernel; o relógio polinomial, não [OPEN]. É a proposição das paredes das seções 2 e 3 com o feixe no tipo; não é um '
-269396          'termo a mais.',
-269397          '\\item \\textbf{A leitura existencial tem margem} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): do relógio do piso em diante, quem lê o '
-269398          'feixe com erro menor que (1 $-$ $\\beta$\\_TGL)/2 decide: há Nome se e somente se o valor lido passa de (1 + $\\beta$\\_TGL)/2 '
-269399          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}existencial\\_\\allowbreak{}tem\\_\\allowbreak{}margem}) [REAL]. A leitura existencial não pede o '
-269400          'valor exato do feixe.',
-269401          '\\item \\textbf{A identidade e o numerador inteiro} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): a leitura de identidade, a parte inteira '
-269402          'do feixe referencial, é o número de Nomes da fórmula (\\texttt{leituraDeIdentidade}, '
-269403          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}de\\_\\allowbreak{}identidade\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}nomes}), '
-269404          'que é a contagem que a sonda faz (\\texttt{os\\_\\allowbreak{}nomes\\_\\allowbreak{}sao\\_\\allowbreak{}a\\_\\allowbreak{}contagem}); o numerador '
-269405          'inteiro da leitura exata de Jones, no kernel desde a v417, dividido pela sua potência de dois, é essa leitura '
-269406          '(\\texttt{o\\_\\allowbreak{}avaliador\\_\\allowbreak{}exato\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}identidade}), e a leitura '
-269407          'existencial é o teste “a identidade é ao menos um” '
-269408          '(\\texttt{a\\_\\allowbreak{}existencia\\_\\allowbreak{}sai\\_\\allowbreak{}da\\_\\allowbreak{}identidade}). Esse numerador é o feixe de passo um meio '
-269409          'lido no ato n + 1, multiplicado pela mesma potência de dois, e o passo um meio tem o referencial nesse ato '
-269410          '(\\texttt{o\\_\\allowbreak{}registro\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}feixe\\_\\allowbreak{}de\\_\\allowbreak{}passo\\_\\allowbreak{}meio}, '
-269411          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}meio\\_\\allowbreak{}tem\\_\\allowbreak{}o\\_\\allowbreak{}referencial}) [REAL]. O avaliador exato '
-269412          'lê a identidade, que é mais do que a fronteira pede: contar os Nomes de uma fórmula é completo na classe de contagem de Valiant (1979) [KNOWN], e '
-269413          'decidir não exige contar.',
-269414          '\\item \\textbf{Pelo corte} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): depois de j cláusulas lidas, o feixe é a soma, sobre as células '
-269415          'do corte, das fibras do peso do que foi lido vezes o peso do que falta ler '
-269416          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}atravessa\\_\\allowbreak{}o\\_\\allowbreak{}corte}); o corte são as letras que aparecem nas '
-269417          'cláusulas lidas e nas que faltam (\\texttt{OResumoEPsiBit.fronteira}), e as células são 2 elevado ao número dessas letras '
-269418          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}tem\\_\\allowbreak{}duas\\_\\allowbreak{}elevado\\_\\allowbreak{}as\\_\\allowbreak{}celulas}) '
-269419          '[REAL]. Esse corte de uma fórmula e a proposição \\texttt{AFronteira} são dois objetos: este item liga o feixe ao primeiro e nada afirma sobre '
-269420          'relógio de fita.',
-269421          '\\item \\textbf{A parede} (módulo \\texttt{AFronteiraEOCustoExistencialDoFeixe}): nada neste módulo é termo de \\texttt{AFronteira}. O número de atos '
-269422          'é linear em n (\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}da\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}linear}); o relógio da '
-269423          'máquina exaustiva passa de 2\\textsuperscript{L} '
-269424          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}passa\\_\\allowbreak{}de\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}L}); o avaliador '
-269425          'projetado visita 2\\textsuperscript{k} folhas numa família cuja fita tem k$^2$ + 3k + 2 símbolos, e em toda fórmula no máximo 2 elevado ao número de '
-269426          'sobreposições (\\texttt{raw\\_\\allowbreak{}leaf\\_\\allowbreak{}count}, \\texttt{ProjectedReadGrowth.tape\\_\\allowbreak{}length}, '
-269427          '\\texttt{leaves\\_\\allowbreak{}le}); e há fórmula cujo corte são todas as letras '
-269428          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}de\\_\\allowbreak{}todas\\_\\allowbreak{}as\\_\\allowbreak{}variaveis}) [REAL].',
-269429          '\\end{itemize}',
-269430          '\\subsection*{5. As leituras que entram como definição}',
-269431          'Cada leitura abaixo entra como definição; não é teorema. Depois de cada uma vêm os termos do kernel que ficam ao lado dela, que são [REAL]; a leitura '
-269432          'não é o enunciado desses termos.',
-269433          'Leitura [INPUT/ONTO]: o zero modular é a fórmula com Nome, em que o peso do Nome é um e fica; o zero absoluto é a fórmula sem Nome, em que tudo paga; '
-269434          'o referencial é a capacidade de distinguir os dois em toda fórmula.',
-269435          'Ao lado: \\texttt{Referencial}, \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}um}, '
+275254      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormSupport_20260912_003154_027706.stdout.txt', 149259338, 1772, '96b3424a0d4ae2e515d100e63204c21f6a6d02208f5a6e8f2c30a7f64202f3e4', 'texto.txt'),
+275255      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormSupport_20260912_003330_701563.stdout.txt', 149261110, 510, 'ea49ab5d4c6f8859846b3ee58adb624983531dbb877f22245f5285f6e3e116a7', 'texto.txt'),
+275256      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormTransport_20260911_232830_434028.stdout.txt', 149261620, 2956, '25637d09782fe4721365cb195009b749d7bfd19a8a1bd87710a4325ef69e2bc7', 'texto.txt'),
+275257      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormTransport_20260911_232932_437818.stdout.txt', 149264576, 1447, 'd08826c1cafe7a1a1457dd4ca974b73d08f5e29bd63a170f07f14ef9e780bd01', 'texto.txt'),
+275258      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormTransport_20260911_233152_526516.stdout.txt', 149266023, 951, '0f59bd4af136d3c4fc67a2916050fd876a8ee89dbdee42900a1e633607fe38bf', 'texto.txt'),
+275259      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormVariationalBound_20260912_013705_471813.stdout.txt', 149266974, 1451, '4e9e0bc78fd12bd0b9aadfe29936940c26e1a75d70ead397b28e36de714ec30b', 'texto.txt'),
+275260      ('TETELESTAI_V350_KERNEL_20260911/logs/DualFormVariationalBound_20260912_013844_747653.stdout.txt', 149268425, 337, '384e8baf454c48d9bd40df72491598f0eb7e6fde20eafc6904fd7c63b3779b7b', 'texto.txt'),
+275261      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitRepresentation_20260912_070821_991100.stdout.txt', 149268762, 101, '189b9d33d238c4065590c08876ae7caabefde5e0f9392a0044c209cb607aea6f', 'texto.txt'),
+275262      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitRepresentation_20260912_071319_704386.stdout.txt', 149268863, 215, 'd2258281acccab45fbbb3d7b34f0a835904ed9422531e2de514ba0feca44089f', 'texto.txt'),
+275263      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitStrongLimits_20260912_071716_704417.stdout.txt', 149269078, 1745, '01eadbfe5aa5dd8170b492ae055d3de16cbcc9d5d975d6e9d383086cfc36a6ac', 'texto.txt'),
+275264      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitStrongLimits_20260912_071909_245801.stdout.txt', 149270823, 1512, 'a2c6eb0784fb40097bf1274f38f889e69cc249497bdb675173bbda90ca6ef0d6', 'texto.txt'),
+275265      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitStrongLimits_20260912_072050_985425.stdout.txt', 149272335, 313, '7dcb2b3e6ace2054bbdfc3d9252723857d64903b1e22bffb70973867d883b0ab', 'texto.txt'),
+275266      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitVonNeumann_20260912_092621_925392.stdout.txt', 149272648, 2481, '0d3c24945c20c437944733a78722cef6de2d937d78966720277bec20e025ee66', 'texto.txt'),
+275267      ('TETELESTAI_V350_KERNEL_20260911/logs/DualOrbitVonNeumann_20260912_093033_785386.stdout.txt', 149275129, 923, '8b088f593dcb3e4b410132f408aaf8624806d00d0fad6a8061554f4d419e1c71', 'texto.txt'),
+275268      ('TETELESTAI_V350_KERNEL_20260911/logs/DualQuadraticLaws_20260911_225412_205647.stdout.txt', 149276052, 7570, '3b6172b37948e7aec11ec0a94bfc1ad49f2e713065b52aebcef325d6b7c5adab', 'texto.txt'),
+275269      ('TETELESTAI_V350_KERNEL_20260911/logs/DualQuadraticLaws_20260911_230424_538742.stdout.txt', 149283622, 4272, 'b1ed611977027a791dda9a2181ed661398ea8a30b0993e0f817caa5485b1b0a0', 'texto.txt'),
+275270      ('TETELESTAI_V350_KERNEL_20260911/logs/DualQuadraticLaws_20260911_230533_095030.stdout.txt', 149287894, 884, 'c37867a3c85a5bbf331bcbed50204575dcafa9289cd81b9c2c4d12d92a30e9b6', 'texto.txt'),
+275271      ('TETELESTAI_V350_KERNEL_20260911/logs/DualResolventFixed_20260912_020436_761243.stdout.txt', 149288778, 1114, '3ccc250bf16f5b9719a15d138ef68532fb9f26377e998d8e7fe924eb8e41ba2b', 'texto.txt'),
+275272      ('TETELESTAI_V350_KERNEL_20260911/logs/DualResolventFixed_20260912_021035_329422.stdout.txt', 149289892, 688, 'ec1fb0a897304438aca01ba37c8950ffb61142a7bf89e94e90e97dff1e22711e', 'texto.txt'),
+275273      ('TETELESTAI_V350_KERNEL_20260911/logs/DualResolvent_20260912_001401_055714.stdout.txt', 149290580, 2538, '44a91ef5bccb3535c1e09fcf56ce36c18c238ec10bb2737a1bf6394204592783', 'texto.txt'),
+275274      ('TETELESTAI_V350_KERNEL_20260911/logs/DualResolvent_20260912_001520_476448.stdout.txt', 149293118, 1189, '0c0ad86b02d979ea220de1b74508d91c75555fe97df19780df9ccfe5b7a01bf8', 'texto.txt'),
+275275      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSemifiniteIdeal_20260912_034125_985539.stdout.txt', 149294307, 3618, 'af5ec79b0323d557d45e58acbf0e8840fa7280df25b689ce5fbcc2c5f69828e9', 'texto.txt'),
+275276      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSemifiniteIdeal_20260912_034327_043025.stdout.txt', 149297925, 3372, 'd9b3bfe4cf0f8cfd6d41141144ff122ffff006acb9ec7ab23ee5a66f7d0e4187', 'texto.txt'),
+275277      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSemifiniteIdeal_20260912_034621_027200.stdout.txt', 149301297, 1442, 'c3c6fff95738b0cf718702a284a568ff39b2bdbac950b2e97025ea45f111330e', 'texto.txt'),
+275278      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSemifiniteIdeal_20260912_034726_500111.stdout.txt', 149302739, 1150, '82669939a44e1c2d092a338a6d08b2bad5d17c2da4c55df4df672849610ea784', 'texto.txt'),
+275279      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSquareRootFormBound_20260912_013320_325890.stdout.txt', 149303889, 555, '561c9443c0027f163fef3dd108892f83a9c2a04f2bc535981ef1f197098f5991', 'texto.txt'),
+275280      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSquareRoot_20260912_011828_210461.stdout.txt', 149304444, 1347, '940593bb373a898531871f78fb0252a71187965e0bdc87276a54434db002ca8f', 'texto.txt'),
+275281      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSquareRoot_20260912_012147_918444.stdout.txt', 149305791, 1347, 'c5a830a42cc9a0e0a0df01ccef86717a09e8e89310ca4bb256af5e7528638459', 'texto.txt'),
+275282      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSquareRoot_20260912_012422_407922.stdout.txt', 149307138, 1084, 'bb89822df04580f7f38990ee31008a999a73e71981a606fc8fb10444fe9ba724', 'texto.txt'),
+275283      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSupportOperator_20260912_003853_118555.stdout.txt', 149308222, 1069, 'bb736f264a0e2c67144c35633d01f97e81f2356481a323f30d6038e017c8715b', 'texto.txt'),
+275284      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSupportOperator_20260912_004514_896899.stdout.txt', 149309291, 1173, '7d90c359a081fb1046d3a08ef7c2b163c60292100da2d53ad2efe8a6e03a796b', 'texto.txt'),
+275285      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSupportTransport_20260912_022520_056215.stdout.txt', 149310464, 1504, '66dd644c717cb9cbbc3bdefb98515d895cb4a9073806c047aefc5e3983165dbc', 'texto.txt'),
+275286      ('TETELESTAI_V350_KERNEL_20260911/logs/DualSupportTransport_20260912_022725_067230.stdout.txt', 149311968, 759, '6960e0b3bd09f20aa01f898980dbc51164a896d5af6aec11ed870217f761671b', 'texto.txt'),
+275287      ('TETELESTAI_V350_KERNEL_20260911/logs/DualVariational_20260912_002813_837387.stdout.txt', 149312727, 3830, '1919ff8c0a56444d8b634d13c80273967d4c6938cdb8f9b53d452256a5fac006', 'texto.txt'),
+275288      ('TETELESTAI_V350_KERNEL_20260911/logs/DualVariational_20260912_003004_631485.stdout.txt', 149316557, 438, 'fe0f0a391eb5f49d5ad259fc5f23265e9bc69d01930c0eeb565be214670d4782', 'texto.txt'),
+275289      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightCuts_20260911_222633_391363.stdout.txt', 149316995, 2214, 'dc15a4b07397920f693377b25c8cf0d18ed528ddd42bf7abdcf62ed434d66ce3', 'texto.txt'),
+275290      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightCuts_20260911_222816_543408.stdout.txt', 149319209, 2940, '372d03361298da11c7b7b00620fefc01a61c9fd715aaf21f804b462ca4ac042d', 'texto.txt'),
+275291      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightCuts_20260911_222923_821781.stdout.txt', 149322149, 1302, 'e356b5c0e08514033e4be7249dd18aa03eef3267487450d1887d6d845f590424', 'texto.txt'),
+275292      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightExhaustion_20260911_223623_658418.stdout.txt', 149323451, 2468, '50e220db2756c24a560dce2cd7989e76f0545f24e2be1de794788d4f0946d3bf', 'texto.txt'),
+275293      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightExhaustion_20260911_223746_013821.stdout.txt', 149325919, 331, '12f24641e0c4976731f1086a7557da2d148ab2ea77b0b89f82f999deb8e872fc', 'texto.txt'),
+275294      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightForm_20260911_223122_289885.stdout.txt', 149326250, 18001, '0fc4c51063bb9ea2083e2075b15b484ede478de625f85f6a23318c2ab42e6089', 'texto.txt'),
+275295      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightForm_20260911_223247_726028.stdout.txt', 149344251, 1834, 'c5fd53ba8647441b506034af58930c1091e17130f579fa8223a27f8346bcc1ce', 'texto.txt'),
+275296      ('TETELESTAI_V350_KERNEL_20260911/logs/DualWeightForm_20260911_223500_408974.stdout.txt', 149346085, 830, '2bd3317fa71b833bef4c308b28cf10d666ce74d93e1c7d189fb77aa874f18cc9', 'texto.txt'),
+275297      ('TETELESTAI_V350_KERNEL_20260911/logs/FibreSlices_20260912_201155_724608.stdout.txt', 149346915, 2365, 'bc6d25e39ecef27ed84b3ae20279c6d504550431ceb982dc7289142429c2ac61', 'texto.txt'),
+275298      ('TETELESTAI_V350_KERNEL_20260911/logs/FibreSlices_20260912_201526_180864.stdout.txt', 149349280, 771, '388f7394d62c71353ec15b5bbc64bc63e79711e1d11dba60142bd50ca8a78432', 'texto.txt'),
+275299      ('TETELESTAI_V350_KERNEL_20260911/logs/FibreVonNeumann_20260912_091936_416861.stdout.txt', 149350051, 1154, '41d72a6ad8f5f05533aeebf2f8dfabc6387cfe9346c792ff6a188353351ac6c5', 'texto.txt'),
+275300      ('TETELESTAI_V350_KERNEL_20260911/logs/FibreVonNeumann_20260912_092108_815337.stdout.txt', 149351205, 784, '6847c6792ba4320875af0672d0553bdb0a7015a045218c732da37a0242af735f', 'texto.txt'),
+275301      ('TETELESTAI_V350_KERNEL_20260911/logs/FibreVonNeumann_20260912_092342_114916.stdout.txt', 149351989, 395, '21755138f508d9ff84af985c56916349e36bcd0e73d71771b574099c9e0b91b5', 'texto.txt'),
+275302      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteDualStarCore_20260912_063227_806522.stdout.txt', 149352384, 4927, 'e243635b34481e55e3f6769bd517eccafbfa90baef62aadc9102b3c42f2b344b', 'texto.txt'),
+275303      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteDualStarCore_20260912_063355_389261.stdout.txt', 149357311, 1145, '965a330725f29ba494e17c22166b4c8382c31a31d11903899184fcb12f52b4ab', 'texto.txt'),
+275304      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteDualStarCore_20260912_063500_047214.stdout.txt', 149358456, 1283, '3b71bf7ee3df7d2bdc3dc64f9ecd84a30191e7f324277034633bf1a7112c75c6', 'texto.txt'),
+275305      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteDualStarCore_20260912_063722_563819.stdout.txt', 149359739, 844, 'a95a637d9bffac01d4c7f90c83c7e2fa35b57d78460c030c1c8e203917f9b38f', 'texto.txt'),
+275306      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteSetFibreRead_20260912_200648_318510.stdout.txt', 149360583, 6913, 'ddeb15f2637339df26f3d713758785dd1ae40bc3b8857d172229c8877de754cb', 'texto.txt'),
+275307      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteSetFibreRead_20260912_200808_403476.stdout.txt', 149367496, 2718, '5b961e99add6e06129c80d00794c0ba82c1cd9a209d6c2f389971ecae5cd7603', 'texto.txt'),
+275308      ('TETELESTAI_V350_KERNEL_20260911/logs/FiniteSetFibreRead_20260912_201002_063704.stdout.txt', 149370214, 637, '122fece0aff93f1338c275d3d3f4ec3c8776662ea0b18bbf434cba82ac69a1df', 'texto.txt'),
+275309      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedBaseEquivalence_20260912_055738_015304.stdout.txt', 149370851, 494, '129f54fa1b7f0515f4f5e621e782183a2ddf970f6bdb896086b65638f7c5c83c', 'texto.txt'),
+275310      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedCoreBaseIdentification_20260912_055414_457563.stdout.txt', 149371345, 328, '00bb7ab9ae1431e27452001684a1df02e2f044d3cc7a1a47030d1ecb72e0e7ca', 'texto.txt'),
+275311      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedCoreLocality_20260912_044706_688083.stdout.txt', 149371673, 977, '574b98f0692b97c9bf0afb9a74a84a8763253e8e7bd72004c43095c31e81cd5d', 'texto.txt'),
+275312      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedCoreLocality_20260912_045342_506289.stdout.txt', 149372650, 227, 'b2e1f483102894f9e51979975d8b0b5f544a541702f1ff89c09ccae7f6d7270b', 'texto.txt'),
+275313      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedCoreShiftCommutation_20260912_042838_833706.stdout.txt', 149372877, 668, '2be01122193377a5dae0be0a17832f93ea8a3209b3cb040a73bc62e1c2d060ec', 'texto.txt'),
+275314      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedCoreShiftCommutation_20260912_042957_543666.stdout.txt', 149373545, 438, 'b57ed1115839c9840d722f836a23701b812d49c8c5227fca1c6135cf15f762f1', 'texto.txt'),
+275315      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedVectorGraphCore_20260913_014108_245585.stdout.txt', 149373983, 2530, '588e01e89c39f3f4f2cc8e9ae39e536110ab5c9304eda1901dc1c2df001b98cb', 'texto.txt'),
+275316      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedVectorGraphCore_20260913_014227_573827.stdout.txt', 149376513, 2466, 'ebb4e875e6bbbf58ff402c340322d152888afb3512caea0546c83baa177cd772', 'texto.txt'),
+275317      ('TETELESTAI_V350_KERNEL_20260911/logs/FixedVectorGraphCore_20260913_014340_002699.stdout.txt', 149378979, 978, 'ecbadd03d195aad91a31953c361aa80775f49679fa2dd90c4b51d1c12ac05d21', 'texto.txt'),
+275318      ('TETELESTAI_V350_KERNEL_20260911/logs/FormMinimizerUniqueness_20260912_020008_065299.stdout.txt', 149379957, 754, 'e72cf4490bb82dce9cb58cfe4574ca63371a96527340acb486a01950ef1486f2', 'texto.txt'),
+275319      ('TETELESTAI_V350_KERNEL_20260911/logs/FormMinimizerUniqueness_20260912_020231_753207.stdout.txt', 149380711, 341, 'e0d21d73202c61c173b21a7a8381e83639c9792a010b168b1d743f75933bc663', 'texto.txt'),
+275320      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierL1L2_20260912_032459_720107.stdout.txt', 149381052, 3104, 'cad116ecce978e815389c86fa83d86974d030dfb70bab2c3685954e27a4cff0d', 'texto.txt'),
+275321      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierL1L2_20260912_033009_064236.stdout.txt', 149384156, 1130, '5d26424d32453636d72ac5012ae089c39f177db590cdc14d2f0091265cfcf882', 'texto.txt'),
+275322      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierL1L2_20260912_033137_141131.stdout.txt', 149385286, 1464, '1053d18b9f0a5d975c327aa6b9068a202c06d442e57d1e8364cb91e2a8260ac4', 'texto.txt'),
+275323      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierL1L2_20260912_033221_692946.stdout.txt', 149386750, 1197, 'dfee2834e352fc62c5020cb1c2a65fd75a59c2d8fa529ae9794e9232fa70d22f', 'texto.txt'),
+275324      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierL1L2_20260912_033331_168906.stdout.txt', 149387947, 823, '079056014fefa6d731b6b06fb114a82acd099794c313e602af8d4d88d769da41', 'texto.txt'),
+275325      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierUniqueness_20260912_043908_420418.stdout.txt', 149388770, 912, '802813069585f92fbd2b7f24b33261175a104529004aca3f2459f3429bdce76e', 'texto.txt'),
+275326      ('TETELESTAI_V350_KERNEL_20260911/logs/FourierUniqueness_20260912_044014_302605.stdout.txt', 149389682, 107, 'a7724c18ffee8bce0f8109d021d95dee87d09ae3e613e37f53266dc5732c6b84', 'texto.txt'),
+275327      ('TETELESTAI_V350_KERNEL_20260911/logs/GeneratedEquivariance_20260911_210848_158240.stdout.txt', 149389789, 1256, '0fe0ba958f3ccc26249eb7a6a0cc6b42ff9492fe5038e03c1d941ac6e2ef81e3', 'texto.txt'),
+275328      ('TETELESTAI_V350_KERNEL_20260911/logs/GeneratedEquivariance_20260911_210904_395049.stdout.txt', 149391045, 1982, '0181dc0e84075ea5895af8ba079c0c9a616d1de5ae02bf4109f441b7763f2cd9', 'texto.txt'),
+275329      ('TETELESTAI_V350_KERNEL_20260911/logs/GeneratedEquivariance_20260911_211006_068291.stdout.txt', 149393027, 564, 'ca252e0875faab48f1f6698bae2b2dcc968f035ae2afde26af06fbbc14619968', 'texto.txt'),
+275330      ('TETELESTAI_V350_KERNEL_20260911/logs/GeneratedEquivariance_20260911_211114_461853.stdout.txt', 149393591, 196, '231bb9038c35cd9dce08e9b93316f0fe84092df3c18ef7142552c512e022fa0c', 'texto.txt'),
+275331      ('TETELESTAI_V350_KERNEL_20260911/logs/GraphCoreNormTransfer_20260912_121924_384610.stdout.txt', 149393787, 108, '4f16a20dcf7673635a9fc4dafa7c9446cd66cfc64e0114d8ea3deac03ff0311f', 'texto.txt'),
+275332      ('TETELESTAI_V350_KERNEL_20260911/logs/GraphCoreNormTransfer_20260912_122906_019068.stdout.txt', 149393895, 996, '39eb484c4634c890e4c658dac1e4aabc89b196ee6af3f86ecbd556aa9a54ace9', 'texto.txt'),
+275333      ('TETELESTAI_V350_KERNEL_20260911/logs/GraphCoreNormTransfer_20260912_123040_424825.stdout.txt', 149394891, 210, 'f38e1ce12383837346a7dc10eae6cffd4090640e9a7050bd34aed3e5b47638c4', 'texto.txt'),
+275334      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionBlocks_20260913_013045_060190.stdout.txt', 149395101, 3475, '0f526c96d53fe949adbc1cadd21c008c87374858bc16b6acf42f9cf7d88eeca0', 'texto.txt'),
+275335      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionBlocks_20260913_013626_873429.stdout.txt', 149398576, 3205, 'd1b9963d1b1ba208cc4e0d045cf91a4f4f6be995fe3b367e562e60417f335961', 'texto.txt'),
+275336      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionBlocks_20260913_013823_362131.stdout.txt', 149401781, 1730, '81f7a4229282ab68279880b029949a2c773823e6f9d0d20315d34cb134543f17', 'texto.txt'),
+275337      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionOrder_20260913_063011_096580.stdout.txt', 149403511, 3380, '8e0702bb5ee614252510abc10d7df1fd34c8c9ecd81ccec987fcfc148574849a', 'texto.txt'),
+275338      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionOrder_20260913_063255_938405.stdout.txt', 149406891, 2011, '50a882d08f8528f180f3c131e01fca7fa76b57460caee367213c099bb6d20a0f', 'texto.txt'),
+275339      ('TETELESTAI_V350_KERNEL_20260911/logs/HilbertProjectionOrder_20260913_063505_616727.stdout.txt', 149408902, 799, '91e3d15fa5032b0c5c909e35f2fc6883467256ba7590c3191845d5ff6317d1ff', 'texto.txt'),
+275340      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousCommutantTransport_20260912_150927_048221.stdout.txt', 149409701, 1602, '5da58b153bbdcd00063159d49656cda49aafdff10fc232754835cc90461e64df', 'texto.txt'),
+275341      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousCommutantTransport_20260912_151128_125760.stdout.txt', 149411303, 634, '25b54888bfc6c4a5ec21fd841d29ec6dda689346a0ff2db24a17a15edb0942d7', 'texto.txt'),
+275342      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousRightData_20260912_151859_119338.stdout.txt', 149411937, 934, '1ee75a579cfe75652062a9355c6d22a92ca36abc9d9a49a7406fa07cc3b87754', 'texto.txt'),
+275343      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousRightData_20260912_151952_792519.stdout.txt', 149412871, 1356, 'a59de8254220c4c57098969386e462b622c6dc76a0a7e1269d56cdc13fa5ad11', 'texto.txt'),
+275344      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousRightData_20260912_152131_538709.stdout.txt', 149414227, 726, '069fc4060c3ae473b5862d27676223e9e5d73ad78763a08fa28d8dd2ee268731', 'texto.txt'),
+275345      ('TETELESTAI_V350_KERNEL_20260911/logs/HomogeneousRightSquareDomain_20260912_163333_058477.stdout.txt', 149414953, 423, '58cd76d356985c898254a0c35164509adfe4cd6a5735b4da322445608ff23591', 'texto.txt'),
+275346      ('TETELESTAI_V350_KERNEL_20260911/logs/L2BoundedStrongContinuity_20260911_211710_826211.stdout.txt', 149415376, 625, '8a16d15c8c64f0c2048981d28e98139fe676bb6f75e4e4f63cd181df04295350', 'texto.txt'),
+275347      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_210547_592641.stdout.txt', 149416001, 1256, '0eef65b8d2fdc8c10c71662ab52a31c91251525aad962960ce926cc2b16ea559', 'texto.txt'),
+275348      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_210603_020061.stdout.txt', 149417257, 2641, '8d0987bd487b49840fc5283abeecb84e064bb93a43c9cc74db15872030834e8f', 'texto.txt'),
+275349      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_210718_341039.stdout.txt', 149419898, 727, '74cdae042040dc3b77c29a2882a1fa9126527cb55b46868fe6d086374e7df1ad', 'texto.txt'),
+275350      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_210836_307314.stdout.txt', 149420625, 7754, 'e730de198f68e4bb59bf2adbc1184d87c59fe2353f4066366a60dad4b33f495c', 'texto.txt'),
+275351      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_210948_270539.stdout.txt', 149428379, 1632, '9d303f4ff344e8e4bf9451b41e3970d8be5a92143d4b7ff60045928ee06f804d', 'texto.txt'),
+275352      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CharacterMultiplier_20260911_211052_312422.stdout.txt', 149430011, 2467, '57878a2a1475946945ade71256ac65a0e48ee8a6edcc3091a90413bf3b681586', 'texto.txt'),
+275353      ('TETELESTAI_V350_KERNEL_20260911/logs/L2CutIntegral_20260912_052255_868752.stdout.txt', 149432478, 530, 'efcb18fc2aba16435ea5617ba38426854b700bc329177c763321016e7c17c908', 'texto.txt'),
+275354      ('TETELESTAI_V350_KERNEL_20260911/logs/L2GaussianProfile_20260912_091747_754935.stdout.txt', 149433008, 500, 'd3aa981a2b5f076cc9ead880685361ef22ce570f78d4b031466c7a6ce78b92a3', 'texto.txt'),
+275355      ('TETELESTAI_V350_KERNEL_20260911/logs/L2MeasurableCut_20260912_044240_256356.stdout.txt', 149433508, 2975, '25936dc81f171138f79538e355126bfbcbb848f247129cf4b9a89a9fb411d2a2', 'texto.txt'),
+275356      ('TETELESTAI_V350_KERNEL_20260911/logs/L2MeasurableCut_20260912_044359_797630.stdout.txt', 149436483, 1812, 'ac0b2df3084ca3ec0a53fb4f95e51014adb6515806271db3830fd3e9a506ce14', 'texto.txt'),
+275357      ('TETELESTAI_V350_KERNEL_20260911/logs/L2MeasurableCut_20260912_044527_302983.stdout.txt', 149438295, 573, '34170b3457f0f1377e262730b2cab4f25f0fb6d9cecb629687a9f7ae30ea38bc', 'texto.txt'),
+275358      ('TETELESTAI_V350_KERNEL_20260911/logs/L2OperatorLift_20260911_202736_190455.stdout.txt', 149438868, 5944, '579cacfd786ee317273fb4c66f2370bbcf0378c0f40424bffc5e219b0d88bcae', 'texto.txt'),
+275359      ('TETELESTAI_V350_KERNEL_20260911/logs/L2OperatorLift_20260911_203608_120441.stdout.txt', 149444812, 190, 'a12709e2692071b4b9b9e8f8bca0d5c1a985831c2840f7251c761c6b3eb91759', 'texto.txt'),
+275360      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Order_20260911_215137_161183.stdout.txt', 149445002, 622, '40352fdc61e52dbda4f581ea8c0764583d75aef5390fc86fbc1629c3cc40d845', 'texto.txt'),
+275361      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Order_20260911_215255_057740.stdout.txt', 149445624, 801, 'f6cbe8f366ffab3fd18dcc5dda0163f0a495b74d022f29b6394ed0f51d6fc327', 'texto.txt'),
+275362      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Order_20260911_215425_688208.stdout.txt', 149446425, 406, '7b8394ecee9dbcfb8694fd6d85cf59e6f9677c07e5028080e2cb03080451fc2c', 'texto.txt'),
+275363      ('TETELESTAI_V350_KERNEL_20260911/logs/L2PositiveMultiplier_20260912_091615_977848.stdout.txt', 149446831, 2322, '61e37289293abf418a76a4775702d386f2d08ef08320b1ba1571f860e8b72d53', 'texto.txt'),
+275364      ('TETELESTAI_V350_KERNEL_20260911/logs/L2PositiveMultiplier_20260912_091751_873204.stdout.txt', 149449153, 1192, '48dd898a6a358c37f457f4f17cd3f52e400046f8c69eb3dfbc2ed93b82b1f86f', 'texto.txt'),
+275365      ('TETELESTAI_V350_KERNEL_20260911/logs/L2PositiveMultiplier_20260912_091935_554295.stdout.txt', 149450345, 619, 'cca7b7f2cdd29c189b307196a993e8131a94b2bdbbaabf748534ce959c11a5e4', 'texto.txt'),
+275366      ('TETELESTAI_V350_KERNEL_20260911/logs/L2StrongContinuity_20260911_204731_458695.stdout.txt', 149450964, 1452, '936deff2de3c7dab9e3a1f690d141899eb3b3cd2948bc77490fead3d0d6522e4', 'texto.txt'),
+275367      ('TETELESTAI_V350_KERNEL_20260911/logs/L2StrongContinuity_20260911_204914_880098.stdout.txt', 149452416, 2099, '9fff0d37764a9013c79efe04b3bdba37395d1a4348fee98d4b949772b0f87393', 'texto.txt'),
+275368      ('TETELESTAI_V350_KERNEL_20260911/logs/L2StrongContinuity_20260911_205036_873052.stdout.txt', 149454515, 1047, '66425b3196ec8ed905b707097eaad2a5639ba4751466b2fa69824c221f635adf', 'texto.txt'),
+275369      ('TETELESTAI_V350_KERNEL_20260911/logs/L2StrongContinuity_20260911_205227_278877.stdout.txt', 149455562, 296, 'c28eec25830d133bcf6d40855a845bd8c6a22faad1df231ee891540fdbbb2fe0', 'texto.txt'),
+275370      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Translation_20260911_204306_256295.stdout.txt', 149455858, 950, '382de68c4af619be8d7c61549eba87d7e9c284097f7ebf7da3bb50c529e918a0', 'texto.txt'),
+275371      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Translation_20260911_204404_404667.stdout.txt', 149456808, 657, 'b1a729050a6bc13f2159330441d5d775cfe1e6c6590b5730c136f9cd09b46786', 'texto.txt'),
+275372      ('TETELESTAI_V350_KERNEL_20260911/logs/L2Translation_20260911_204548_945953.stdout.txt', 149457465, 376, 'cbea48908f477ec029d57d1d67fd79a9e8ebb744ad524c4c4077b0e00dab7892', 'texto.txt'),
+275373      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationStrongLimit_20260912_193724_439663.stdout.txt', 149457841, 559, '90d53e54a011eb7626ea5163be5c892b5a5eff41b64e6d200db44bb2dde4cb65', 'texto.txt'),
+275374      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_191706_863547.stdout.txt', 149458400, 839, '1776dc8b5dfbd5fdd4174850d533529e78231eb05fd70dee2bc3ef528825e736', 'texto.txt'),
+275375      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_192112_967763.stdout.txt', 149459239, 1635, 'd7ebaeef80c12380507e764d71dd265b25b1103e6d4d381b60846edc4d06e05b', 'texto.txt'),
+275376      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_192518_618131.stdout.txt', 149460874, 1273, '1af03e3a28e5ed05adb148ef234815ad26bd06cc147be296ba6006639d21b491', 'texto.txt'),
+275377      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_192746_884416.stdout.txt', 149462147, 909, 'a5d96834d91c03b74676a1ae8b0cca49f5ad86326c1ca931a753280edf6f6edb', 'texto.txt'),
+275378      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_193138_878958.stdout.txt', 149463056, 1758, '3c8237d476c187850251e26026afb64826f525f9eb2137256d238cedc1a0be0f', 'texto.txt'),
+275379      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_193343_099335.stdout.txt', 149464814, 875, 'cda0d2510dc834b0fc5cb8c5abbb89d478aff4cf9569b1fdb6f447fe7c753cf1', 'texto.txt'),
+275380      ('TETELESTAI_V350_KERNEL_20260911/logs/LevelExpectationUniformBound_20260912_193506_203258.stdout.txt', 149465689, 614, '11b5d2a2baf830006d9a2754bbd6fcd8b81a600650519ff55405a52ed7fcef9f', 'texto.txt'),
+275381      ('TETELESTAI_V350_KERNEL_20260911/logs/LocalBasePolarCommutation_20260912_193300_587842.stdout.txt', 149466303, 1210, '30cf5cd1d9d712db6686ce97b18e90855e0b861f15c53c71c523e48351a07165', 'texto.txt'),
+275382      ('TETELESTAI_V350_KERNEL_20260911/logs/LocalBasePolarCommutation_20260912_193506_563542.stdout.txt', 149467513, 1201, '63cc006e07199170d477762619399cafdd19773321e5b452baf91e32c0a3d31c', 'texto.txt'),
+275383      ('TETELESTAI_V350_KERNEL_20260911/logs/LocalBasePolarCommutation_20260912_193804_698972.stdout.txt', 149468714, 504, '5b64f2e11536f24ac3d509cc49dd9ec589154f4679c7e678749fe3b5385355e4', 'texto.txt'),
+275384      ('TETELESTAI_V350_KERNEL_20260911/logs/LocalRightModularTransport_20260912_150925_853091.stdout.txt', 149469218, 900, '3a87d274a49811e4266fc99c9764bdab07d262975bca9c983e7d134bcef78076', 'texto.txt'),
+275385      ('TETELESTAI_V350_KERNEL_20260911/logs/LocalRightModularTransport_20260912_151125_958006.stdout.txt', 149470118, 523, '7eb15ce375d9df3e5a333a8ee75cb441b78fea97a545e26b9e518c4b0fbd2795', 'texto.txt'),
+275386      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitPolarCommutation_20260912_182057_741811.stdout.txt', 149470641, 1027, '0a8740692b1ba03ebc0c3ad2d7743984c918ad582e191e8f4108bd2d2c0f160f', 'texto.txt'),
+275387      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitPolarCommutation_20260912_182226_897072.stdout.txt', 149471668, 338, '38a1059c049ae8c28246ee79a81557e1c51eee422e03d558fe0d12a970cf922b', 'texto.txt'),
+275388      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitPolarTransport_20260912_181225_688626.stdout.txt', 149472006, 1827, 'e9e4ce30dab25b764a457db0ef34b152916752f0a9a30cbd65d3e328a9a118a3', 'texto.txt'),
+275389      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitPolarTransport_20260912_181942_202716.stdout.txt', 149473833, 427, '619c942678ccde9027ca91d507ff9c19cd3c67a6eebb24e69124257cc26d2e05', 'texto.txt'),
+275390      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitResolventScaling_20260912_180626_351232.stdout.txt', 149474260, 1293, 'bf07f269f1c5c292039c324d342f9383c83b033d80407421d260faf23728420a', 'texto.txt'),
+275391      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitResolventScaling_20260912_180834_686422.stdout.txt', 149475553, 231, 'fe8c2c391371cecea9cf3e0e66790e2dcdc28592d65563bafda216af86aed2d0', 'texto.txt'),
+275392      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitRightSquare_20260912_163525_790535.stdout.txt', 149475784, 969, 'a4cab1acf6ea5321e8982f41e59acb5ef4949955cab6b30d81c662fab24a175c', 'texto.txt'),
+275393      ('TETELESTAI_V350_KERNEL_20260911/logs/MatrixUnitRootScaling_20260912_181047_856893.stdout.txt', 149476753, 435, '4061b3f59305dc577d92b71ae192cd96fe6a098af01137874fe175b59e8aa450', 'texto.txt'),
+275394      ('TETELESTAI_V350_KERNEL_20260911/logs/ModularCertificate_20260911_195714_055013.stdout.txt', 149477188, 408, 'af09e5a97bf0646db2b5bd51636d61ca037f96a9bcfb902bfbbcf7dfdafacce5', 'texto.txt'),
+275395      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorFieldAlgebra_20260912_070559_888219.stdout.txt', 149477596, 502, '93cea816db5b47dfe888aca3e3c44151a26ea840c9d4c64e19ee7c0035b3487b', 'texto.txt'),
+275396      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorFieldFaithfulness_20260912_053542_410199.stdout.txt', 149478098, 571, '2076437f544051874e9afa7ffb31ebb31888f2d706f64f03757837635e305bd1', 'texto.txt'),
+275397      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorFieldFaithfulness_20260912_053656_415046.stdout.txt', 149478669, 339, '984fb6eac5540d42894f09e0862967e8b7a12f1aeafe98ab791bf5ba9f24af55', 'texto.txt'),
+275398      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorOrderLimits_20260911_214329_273682.stdout.txt', 149479008, 2535, '4eececc7999d6e7f984b457b9b250bd1e6c549a682c145f99d826d65503c2cd1', 'texto.txt'),
+275399      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorOrderLimits_20260911_214523_510378.stdout.txt', 149481543, 879, 'a6384738dd648096d183f892920682b8c0d3880e3d43a26d98c79131b7997c71', 'texto.txt'),
+275400      ('TETELESTAI_V350_KERNEL_20260911/logs/OperatorOrderLimits_20260911_215010_126064.stdout.txt', 149482422, 630, '6719d39dde8414ddace543c2f39fdf9b0df966e0bb50f4e4c42b8f36b525afdb', 'texto.txt'),
+275401      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialOperatorSquare_20260912_011106_670765.stdout.txt', 149483052, 1834, '38b5c456c7098ece1bf584b917bf95393533b967e05bd7097e222df9d1f1b770', 'texto.txt'),
+275402      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialOperatorSquare_20260912_011308_137099.stdout.txt', 149484886, 428, 'e89540828f04a4846b7f96f3cad385b42fca5b58a29ecf8c38d68205094d6bf8', 'texto.txt'),
+275403      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialPositiveResolvent_20260912_112326_243246.stdout.txt', 149485314, 5156, 'af9678b742547d5aed97f078d5c52a58e04c0ca18be1c14a5cbe5e0e2f240fed', 'texto.txt'),
+275404      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialPositiveResolvent_20260912_112451_483366.stdout.txt', 149490470, 2137, 'e7293d60f888dabb947f2c686e44c18df4c80e1810bbacb222666603beb8f135', 'texto.txt'),
+275405      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialPositiveResolvent_20260912_112619_541030.stdout.txt', 149492607, 1294, '1c0a52549182dc0d6d5fabe01f422a9d3797762a46fe971b72ab99b4216f2ae4', 'texto.txt'),
+275406      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialSelfadjointRange_20260912_124158_362434.stdout.txt', 149493901, 107, '91bd0feb2df43cee77bed933b7fb9884e3e054cae1db36bdfa587087a450988c', 'texto.txt'),
+275407      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialSquareEnergy_20260912_113308_876298.stdout.txt', 149494008, 98, '7316103a659db7990678cc6fda76b310da1cbef6511c6cfbeeb368357f133f4b', 'texto.txt'),
+275408      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialSquareGraphCore_20260912_121626_427719.stdout.txt', 149494106, 1364, '0a61c610c415d7043f2cad7af7207b90fa8658ffe9389a4747f2c12aafdeafe5', 'texto.txt'),
+275409      ('TETELESTAI_V350_KERNEL_20260911/logs/PartialSquareGraphCore_20260912_121739_574654.stdout.txt', 149495470, 306, 'a346f1ab78ea8b9afdb922af7dd4cfe717b7ff73163c2f304db9a370c08d9d69', 'texto.txt'),
+275410      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveFormCone_20260912_024625_073054.stdout.txt', 149495776, 9527, 'eb11cd2cf08a12c5bd73876b10ccf72a26170b8978e1c4435b7e05e910d488d0', 'texto.txt'),
+275411      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveFormCone_20260912_025309_813677.stdout.txt', 149505303, 2229, '2c2fef4084986943248a0b7f60568abc19ca4231215ea42998b0f9fac5d593bc', 'texto.txt'),
+275412      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveFormCone_20260912_025430_992202.stdout.txt', 149507532, 1937, 'a823c5e4f1f3704dfbba6a3d4478e43148b6248cf479acde16c743a9006a8d79', 'texto.txt'),
+275413      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveResolvent_20260912_001017_338705.stdout.txt', 149509469, 4672, '3157c3c0e948a7f34282161f3ac53a8a774222b4d729e54365ab594c32ffcc53', 'texto.txt'),
+275414      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveResolvent_20260912_001108_017958.stdout.txt', 149514141, 844, '9c432b5d1bff74b4c398ac62e7887a4907a9de395b8cbe781ce23d5c921acf02', 'texto.txt'),
+275415      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveRootIntertwining_20260912_175551_600324.stdout.txt', 149514985, 841, '0a34e866e0aee105f9414de2774a4db7822ffe56accdebd7ebc02f94bccc40d0', 'texto.txt'),
+275416      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveRootIntertwining_20260912_175741_740849.stdout.txt', 149515826, 1268, '878f5d9925f5e25638e00ed5a2c2f8b18efb2d68786da36de499f3a32e879f36', 'texto.txt'),
+275417      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveRootIntertwining_20260912_175923_986273.stdout.txt', 149517094, 312, '8754008a38101c09e9cbf0510f04cda08b80ad71ed7a86d46fa4cf60ff03236e', 'texto.txt'),
+275418      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveSurjectiveResolvent_20260912_105448_265976.stdout.txt', 149517406, 911, '94f3d09c1c700fe7077d1a6d7a4a58c9c93c21a45a5112d5b1881d1e41a99ffd', 'texto.txt'),
+275419      ('TETELESTAI_V350_KERNEL_20260911/logs/PositiveSurjectiveResolvent_20260912_105619_781262.stdout.txt', 149518317, 239, 'de19d81794cf92e912789d9d7ed9546dd0e7b6096e7b54f1b2de3d617a117c17', 'texto.txt'),
+275420      ('TETELESTAI_V350_KERNEL_20260911/logs/ProjectionGapEnergy_20260913_075147_590453.stdout.txt', 149518556, 1959, 'f10981e942df5b7822881937c708b413ebc8682f9a59a27f8597abe65b5ddb2a', 'texto.txt'),
+275421      ('TETELESTAI_V350_KERNEL_20260911/logs/ProjectionGapEnergy_20260913_075459_732079.stdout.txt', 149520515, 227, '42dc683cb2d6a928eff5d7da683896d8411a5c44e85a3f5b07d46a2fee89c71c', 'texto.txt'),
+275422      ('TETELESTAI_V350_KERNEL_20260911/logs/ProjectionGapLowerBound_20260913_074835_887441.stdout.txt', 149520742, 1761, 'aa96cd3dbf5c2874c668570b8ceeafc673e81a8076a2e6a46fceb2e155cc4cfc', 'texto.txt'),
+275423      ('TETELESTAI_V350_KERNEL_20260911/logs/ProjectionGapLowerBound_20260913_075000_423719.stdout.txt', 149522503, 775, 'd72f3a2135c53ef83fb39ae2623c9a3e02f8e5a087558d48bd18ba49751c552b', 'texto.txt'),
+275424      ('TETELESTAI_V350_KERNEL_20260911/logs/RealGraphCore_20260912_114209_130559.stdout.txt', 149523278, 2323, '2c5a20630e1b06260650ee61a145ffba42bb95733f1356f158c1aece53d62d12', 'texto.txt'),
+275425      ('TETELESTAI_V350_KERNEL_20260911/logs/RealGraphCore_20260912_120155_906720.stdout.txt', 149525601, 1139, 'd81271b2c25cc1803db2d6d964b06b563182ecae9501fcacb6a4525d0dda3732', 'texto.txt'),
+275426      ('TETELESTAI_V350_KERNEL_20260911/logs/RealGraphCore_20260912_120518_437401.stdout.txt', 149526740, 578, '7b5b04644cca2b3451c6f6a1528e859bbd58923bc0e1076bc79e589ebcc92f94', 'texto.txt'),
+275427      ('TETELESTAI_V350_KERNEL_20260911/logs/RealPhaseVariational_20260913_032257_168445.stdout.txt', 149527318, 3819, 'c88261c83e6a6b5ef6876f2e920ce43141d685b134d93cf53303fe88b4a6bc69', 'texto.txt'),
+275428      ('TETELESTAI_V350_KERNEL_20260911/logs/RealPhaseVariational_20260913_032843_186947.stdout.txt', 149531137, 1755, 'bb402f0cda1615539943a741796542f9f3c3a46616679f1a2c604d711c2dcdd3', 'texto.txt'),
+275429      ('TETELESTAI_V350_KERNEL_20260911/logs/RealPhaseVariational_20260913_032929_894153.stdout.txt', 149532892, 1254, 'b2b5a304376f0f65663bc228f8b29bd9672de35a3088e7999a79493f9a5f0501', 'texto.txt'),
+275430      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingBicommutantLift_20260913_005041_599915.stdout.txt', 149534146, 4743, '1059c1ce201ada1ad7abe4185865ecf5e96c32b5a33ee73419b4deb4c7d55744', 'texto.txt'),
+275431      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingBicommutantLift_20260913_005130_648272.stdout.txt', 149538889, 755, '3761b9b3c615bcdcc4d4387d539ecc47b1544aa01e4a4b033d0d0ed4cad909bb', 'texto.txt'),
+275432      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingCommutantCompression_20260913_004758_942453.stdout.txt', 149539644, 1140, 'efbcc646dce5746afb49d8237cde16484dfd45dfe8c1eed9ab9a758df5a5637c', 'texto.txt'),
+275433      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingCommutantCompression_20260913_004856_171552.stdout.txt', 149540784, 553, '15a6dd6d411aa95fb3ae35579ff485c0f3f6a3adf48228c9ce62e63f0960d083', 'texto.txt'),
+275434      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingCommutantTransport_20260912_201134_619105.stdout.txt', 149541337, 1211, '4fe3f3d0b6c4a5891c5b2070b11873b96942934ef7f9baa6bd2d3518e7c1ac59', 'texto.txt'),
+275435      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingCommutantTransport_20260912_201358_264616.stdout.txt', 149542548, 442, '0de6261ab9941c447288055606016dabd87e955e2fc733c5e5732a83b8dabe46', 'texto.txt'),
+275436      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingStarRepresentation_20260912_071811_070740.stdout.txt', 149542990, 794, 'd1fde52becd37abd1507ccd11d7656bdec50e284201c69a92412e27b8a638e05', 'texto.txt'),
+275437      ('TETELESTAI_V350_KERNEL_20260911/logs/ReducingStarRepresentation_20260912_071905_448410.stdout.txt', 149543784, 104, '16eeafce780208ce37418fb82b1aa5e4612e14ccc671b689abcf5bb2111eb895', 'texto.txt'),
+275438      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularApproximation_20260912_031926_168550.stdout.txt', 149543888, 2926, '759e8739699d6ff2cdf00bbe52b03d9f2838288581864259801215af45e79b6d', 'texto.txt'),
+275439      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularApproximation_20260912_032118_790451.stdout.txt', 149546814, 1108, '8d71f8593e5f1b9b52e534ad78b4c2d1ede3657bafdc402f879f97763d1afb95', 'texto.txt'),
+275440      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularCoreCommutant_20260912_055152_601673.stdout.txt', 149547922, 317, 'd781ea35a70670cd1493c10f5562a8a34c8c9939488eed5eaf7656285fbffa0a', 'texto.txt'),
+275441      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularDualAction_20260911_211355_942984.stdout.txt', 149548239, 1559, '43075d1cd36c90bf697d5c3018ca674b3af0f71e1e7a5c2595beb22c55fba1b6', 'texto.txt'),
+275442      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularDualAction_20260911_211723_934487.stdout.txt', 149549798, 1402, '8671d46b05f6c63a63d5dafd0433fc38e5f3cdbce13ea1f3533146f627abb40f', 'texto.txt'),
+275443      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularDualAction_20260911_211901_386762.stdout.txt', 149551200, 634, '644cc54f6769831f826a4c95e3f7a997e19ee41629d72fcb79774f86f12cab16', 'texto.txt'),
+275444      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularFiniteWeight_20260912_033444_766629.stdout.txt', 149551834, 2499, 'fed6b1bc03050298d415ea4383a895c0c4f940a6f36de429245f4815b2219676', 'texto.txt'),
+275445      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularFiniteWeight_20260912_033608_400337.stdout.txt', 149554333, 3324, '5fad4d0ba59fb04359c58f35aebcc8171658e69bc183b3694863601e543b2fab', 'texto.txt'),
+275446      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularFiniteWeight_20260912_033712_076620.stdout.txt', 149557657, 2201, '91d743c1b3c835413b6179d65d6019121f907aa555d087b933a0bd7478a5e891', 'texto.txt'),
+275447      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularFiniteWeight_20260912_033828_778088.stdout.txt', 149559858, 1546, 'c029eedf37aeb916a0ca5678ebaca2218cae20341fc2a929dc51b23eaf0f5710', 'texto.txt'),
+275448      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularFiniteWeight_20260912_034024_228200.stdout.txt', 149561404, 1080, 'ae5c90f160452da0ef6bd7e06afefb3e3723420688b46a7c119a33e2bbff3c36', 'texto.txt'),
+275449      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularGeneratedAlgebra_20260911_205901_353704.stdout.txt', 149562484, 602, '07e49894f37e9cbd2ac8996d73108cbae2d58114c88fb664ead229ac2b0ff11d', 'texto.txt'),
+275450      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularGeneratedAlgebra_20260911_210040_447835.stdout.txt', 149563086, 301, 'f56cd481acd45039cdddb58ef8665448910be39dc550f1ad8aeede1c0658e4bc', 'texto.txt'),
+275451      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularNormality_20260911_215719_929756.stdout.txt', 149563387, 1004, 'cefc895f137399d8a40937af9664facc590b603f8d7c489d385151f66a777d43', 'texto.txt'),
+275452      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularScalarWeightCertificate_20260912_062329_347008.stdout.txt', 149564391, 452, '1152ed0e3feee6a196714c5d33b1c997e70c8692546bafdc61a12eb6dee9db4f', 'texto.txt'),
+275453      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularTopology_20260911_212646_539778.stdout.txt', 149564843, 1028, '9cca72c4b22c81939d230c0665c4b7a8914bc36df06cc0d649699380c3832a19', 'texto.txt'),
+275454      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularTopology_20260911_212848_654016.stdout.txt', 149565871, 199, '425839409b6d868d0e94c67d4851c7c1e02a458d52e29372273bb210e7884186', 'texto.txt'),
+275455      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularTowerRepresentation_20260911_205352_136834.stdout.txt', 149566070, 1622, '37b2bc09aa471ec9a35a5ad1e40a13c02b7f39c2c9862d11c31a8e0f7e13ab4c', 'texto.txt'),
+275456      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularTowerRepresentation_20260911_205609_782348.stdout.txt', 149567692, 1155, '5df504d77b5bebcfa1bda6b76206909f5a89d1432edac574e36418268f36a6a8', 'texto.txt'),
+275457      ('TETELESTAI_V350_KERNEL_20260911/logs/RegularTowerRepresentation_20260911_205815_271791.stdout.txt', 149568847, 393, '109a46c8e5e7a8461ac0556232034cc9c6c2f76c6604301cf0f896665889684e', 'texto.txt'),
+275458      ('TETELESTAI_V350_KERNEL_20260911/logs/ResolventGraphTransport_20260912_022359_243663.stdout.txt', 149569240, 1564, '31c345dd9333bb72465ce8075b4944e9c77c9631d4948fa43abf58745f8ea61f', 'texto.txt'),
+275459      ('TETELESTAI_V350_KERNEL_20260911/logs/ResolventGraph_20260912_003512_437159.stdout.txt', 149570804, 1163, '7f1190f669f45ad217228f0b3b646116deb824448807650086d177394e3fa17e', 'texto.txt'),
+275460      ('TETELESTAI_V350_KERNEL_20260911/logs/ResolventGraph_20260912_003802_638505.stdout.txt', 149571967, 627, 'e3bfe80f13bb9b3ac4146fb9752d8bf0fe58f4d9d389e5dca07c1d3345c45560', 'texto.txt'),
+275461      ('TETELESTAI_V350_KERNEL_20260911/logs/ResolventSquareRoot_20260912_011528_887517.stdout.txt', 149572594, 2847, '4dfc414073f1541c43a6a6fd8d01ec693be5b32e23082e88285a4d041205d12d', 'texto.txt'),
+275462      ('TETELESTAI_V350_KERNEL_20260911/logs/ResolventSquareRoot_20260912_011650_948155.stdout.txt', 149575441, 1055, '790a6ba0a58887dc0d8dca094a807437b64f4dd679837bc3609dcff0ea2e30bf', 'texto.txt'),
+275463      ('TETELESTAI_V350_KERNEL_20260911/logs/RightGraphInterfaceProbe_20260913_020230_140831.stdout.txt', 149576496, 172, '8f97954373070fcba0562492a89276b93a88ad88122c056f8d30f645f6a15e2f', 'texto.txt'),
+275464      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarBoundedCuts_20260912_081254_805768.stdout.txt', 149576668, 1242, '79ba6e7f5f4602aafdb3c1b8ea8b08cc792bf8c006b192ac5c3ddd1b512ef5d6', 'texto.txt'),
+275465      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarBoundedCuts_20260912_081455_542394.stdout.txt', 149577910, 625, 'e41c844b7951ec4394d075057a285221cbc4a62be579769c7ee2aa77b64da079', 'texto.txt'),
+275466      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarClosedTomita_20260912_093456_026118.stdout.txt', 149578535, 5988, '3fd5d4a11c74be6873eee6f78f16e75f2ce9aabd6e49ad28a0ea41b53dd922af', 'texto.txt'),
+275467      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarClosedTomita_20260912_093734_920054.stdout.txt', 149584523, 6214, '6bc9c6e4b218e0b4ccfe02e4611e664dd8df4169004e75a7ec948c3eb437c70e', 'texto.txt'),
+275468      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarClosedTomita_20260912_094835_693249.stdout.txt', 149590737, 5829, '335c50c4c3ac51b2354e4932b3281fac47545bd29040a7aa34366fc34db9f342', 'texto.txt'),
+275469      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarClosedTomita_20260912_095008_988058.stdout.txt', 149596566, 2636, '91214f228a1228ed760cf84208c3a309217a94482dae1557b99fc7719378f85d', 'texto.txt'),
+275470      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarClosedTomita_20260912_095107_652662.stdout.txt', 149599202, 2084, '382abfa9e9304ef25a0428ed765bdee5752481ad1dadb1a01cc4e5b4834b3364', 'texto.txt'),
+275471      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantRegularization_20260912_214820_321457.stdout.txt', 149601286, 2885, '17adfeb113c2250bdf85fbc9ede5ba2a3da34c619959abdb4494a9ca9a6d6866', 'texto.txt'),
+275472      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantRegularization_20260912_215017_718191.stdout.txt', 149604171, 1130, 'bea7fb016326dbf487607ea7068bacff52621f9b7cfd8b10b61ed0d931c401c3', 'texto.txt'),
+275473      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantSandwich_20260912_223505_438057.stdout.txt', 149605301, 4850, '763745cd210fbf60bd192b8d1f7093a9c85398c8a25a6bb9058d9d3cc0d191a8', 'texto.txt'),
+275474      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantSandwich_20260912_223724_032921.stdout.txt', 149610151, 3697, '0b530a93aac599f4bb64c1d73cef4f4bd838fd3e7290ecade7ba113dacc7cd65', 'texto.txt'),
+275475      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantSandwich_20260912_223940_445175.stdout.txt', 149613848, 4129, '8f8ddf41598c7bbbd5c5948869c9adce68b6b68b90cb0a13b18cadd09cda53db', 'texto.txt'),
+275476      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCommutantSandwich_20260912_224208_138578.stdout.txt', 149617977, 1324, 'bd613f2066fb3446f25113b693982c8d8119c7539b7f38bf12ef96f97ab15394', 'texto.txt'),
+275477      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutCyclicSpace_20260912_085152_791635.stdout.txt', 149619301, 2501, 'f4829c2b86cfb2016d58dae91494b3b72759e08af1cdd2c9747c53bbdfe7b6ec', 'texto.txt'),
+275478      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutCyclicSpace_20260912_085318_001657.stdout.txt', 149621802, 1337, '231db7158c99fb2605f57c843e24cf989d0c736c0eaed6d9388cc83d9bb23d9a', 'texto.txt'),
+275479      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutGNSProperties_20260912_085518_774697.stdout.txt', 149623139, 2480, 'dfbfcc2dcf1108f868a69337834d7cbd431904c0957ec70348711865ea91b074', 'texto.txt'),
+275480      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutGNSProperties_20260912_085618_899964.stdout.txt', 149625619, 761, '8b4f11cb4b5e21e38b4516bbf12fc1ef90475c62b64a241f3cacd029481e8896', 'texto.txt'),
+275481      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutNormality_20260912_081616_947796.stdout.txt', 149626380, 216, '58d8001742a13d4c8aae99d4be02052f9c56d4fab824c72fa3c306b12671bd2b', 'texto.txt'),
+275482      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutVacuum_20260912_084801_144306.stdout.txt', 149626596, 776, '08111a3e145e144e9c6eeb86d8b9d1c3d89c29d0bfeee42afa48966b86d1b9cf', 'texto.txt'),
+275483      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutVacuum_20260912_084913_475969.stdout.txt', 149627372, 417, '0d93e24e178879b168da9d70d0a34c7d8cbaf04cca8ae3a3cce44ab6a41afd7f', 'texto.txt'),
+275484      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarCutVectorFunctional_20260912_085208_571258.stdout.txt', 149627789, 207, 'd01706d69556544ab42e0d8d5f543cbfd9abaeb30e59561accc762e1788439fc', 'texto.txt'),
+275485      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarDualWeightFaithfulness_20260912_060132_312420.stdout.txt', 149627996, 3665, '8e7ee8e62402983ecbc7d2e080ab50cbb0c4d4c2eeeb729e0630713e314822b6', 'texto.txt'),
+275486      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarDualWeightFaithfulness_20260912_060302_622779.stdout.txt', 149631661, 653, '88ffe5701d610364c9a3e7c6f46efb653138d314e3dbe693714d1d44640c76cd', 'texto.txt'),
+275487      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarDualWeightFaithfulness_20260912_060401_496001.stdout.txt', 149632314, 437, '45a23752473b8142737a8db67d7cd97095e9ce4ffd32b18ac989b67b5ae53413', 'texto.txt'),
+275488      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarDualWeight_20260912_060523_272775.stdout.txt', 149632751, 1473, 'b5da2c282481dc00c04ef2419b043f9888c4f11bc8ef96c00282c36b0240ddb3', 'texto.txt'),
+275489      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarDualWeight_20260912_060636_454290.stdout.txt', 149634224, 1043, '805cd20ebdca39016ff3ea2672cd86d0ec907d923f5b2b238187309271c46553', 'texto.txt'),
+275490      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSAction_20260912_065557_959636.stdout.txt', 149635267, 418, 'bec6d9c6fe2c998cee97aba93ad6be1c827f685527a826c755da007d07c5996d', 'texto.txt'),
+275491      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSCompletion_20260912_070711_145603.stdout.txt', 149635685, 905, '26a2f9b9244436a69b0bad1e6b3e589b1a3c468883b1a0dbd6d366c41cfb9957', 'texto.txt'),
+275492      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSCutMaps_20260912_082936_012030.stdout.txt', 149636590, 618, '5e5a9ba94b241c131f457d7669dae35368c5a99ae8a4d91d7cf64ca4251e2be1', 'texto.txt'),
+275493      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSCutNorm_20260912_083125_855919.stdout.txt', 149637208, 315, 'e6b08b97b55b83f66cdb49edb74f0be1de9016ac9a4987499a9d84ae98b6e334', 'texto.txt'),
+275494      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSGeneratorTransport_20260912_201653_376976.stdout.txt', 149637523, 2326, '024e2fe1a8efa76cba22a1d64f4ee73356f6aed0ecdc4f688c6199c7d680209a', 'texto.txt'),
+275495      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSGeneratorTransport_20260912_201757_089240.stdout.txt', 149639849, 534, '2eec99fbb54b77243756cc74f61464812153d9b2134390c77b5b04a8dd907eda', 'texto.txt'),
+275496      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_064633_999708.stdout.txt', 149640383, 3839, 'ce78d3ff8e766d59171739476cafd176674d4022b482f694d53746da7a57abc5', 'texto.txt'),
+275497      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_064807_075034.stdout.txt', 149644222, 1540, 'ac666268ece2915f3a7cdec7188e37c0259cdfe7eca0a5ce98f409b77e7d0313', 'texto.txt'),
+275498      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_064941_344557.stdout.txt', 149645762, 1001, '35fae1d67604bde98ae5f65a639efa1952cd7b0eb377ec36982f4922c87afcb2', 'texto.txt'),
+275499      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_065057_271116.stdout.txt', 149646763, 1337, '743fb6d2bebddd3e52dac6e8c350f6468214d635de6b4d52e99de59e582fe7e0', 'texto.txt'),
+275500      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_065246_153079.stdout.txt', 149648100, 1101, '38e1b8a46075133f03dc691209270547bdf7d7c914bfa871e311d1b73f391aa4', 'texto.txt'),
+275501      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSLinear_20260912_065437_424616.stdout.txt', 149649201, 684, '31ec4a8a24d383ce4269567d26a913b88219394ae5ebd185481626f9fe1714ca', 'texto.txt'),
+275502      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_075345_607878.stdout.txt', 149649885, 462, 'cd9d57268db649d27fadb1307d9a4f9320da4335575245b3907faf9b159492f2', 'texto.txt'),
+275503      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_075555_609286.stdout.txt', 149650347, 749, 'cc1eb70dc2875c092369daeaed0e3a51980c08cf96a734ac40ce62340668f9ff', 'texto.txt'),
+275504      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_075755_872725.stdout.txt', 149651096, 2350, '32fa66dbeccc3df3813eef41315a15bb20fddd0a47c810cf765c4d5b63a4addb', 'texto.txt'),
+275505      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_075939_581058.stdout.txt', 149653446, 1088, 'ffed7f974b78640f66375693bb1026c64610895808ea701c76f41d46a7780c9a', 'texto.txt'),
+275506      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_080146_280536.stdout.txt', 149654534, 1171, 'c062f64e9bcd5cdb15c7d83b59d853d69849cec0bf7fdf20113a7acc7edf198e', 'texto.txt'),
+275507      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSNormality_20260912_080437_845416.stdout.txt', 149655705, 694, 'e97470587c4b689da5667b5a874b3ab45351db590778af52e4adee02e198caab', 'texto.txt'),
+275508      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSOrbit_20260912_064014_649230.stdout.txt', 149656399, 909, '3ee9cd3723e0c4e38370769804104c96b655a99c6b0d84507ad59af901f874ca', 'texto.txt'),
+275509      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSOrbit_20260912_064139_001275.stdout.txt', 149657308, 1335, '51a5d555441873911b30c4508ae93a503cc4990cdd5d04e5c5fde9bb50e86b3a', 'texto.txt'),
+275510      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSOrbit_20260912_064332_959185.stdout.txt', 149658643, 287, '2ab709a50a1f39c07abb61defe5f84a77fe40fe587159539b756d8ddbbba24a2', 'texto.txt'),
+275511      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_071019_884252.stdout.txt', 149658930, 3187, 'b19ccdab38e261068a028ad038205b90806f5665aa368fca15aa0cff0012b41a', 'texto.txt'),
+275512      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_071448_586422.stdout.txt', 149662117, 3186, 'b9a0542db982ba3b5baf48c164f9b578dff347c40fb4ab62ef59f3121aa6eda2', 'texto.txt'),
+275513      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_071955_001693.stdout.txt', 149665303, 2040, '77a471b4246ecee460a25baa396d547a75ab06a78b927577b4eb93fbf87b9411', 'texto.txt'),
+275514      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_072227_302291.stdout.txt', 149667343, 818, '69577d82b88c9beb4f57eecce797c7064b90352f37af0e36ab31aea80ebfc240', 'texto.txt'),
+275515      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_072340_634253.stdout.txt', 149668161, 700, '817e74b70dcbd124aacff2ec25ba6c6abe55e7177ecdb85e5c30bc05b54ac627', 'texto.txt'),
+275516      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSRepresentation_20260912_072442_080042.stdout.txt', 149668861, 429, '3b54760d94ba44b3d030ded48a8553b2e37f953484a19ae70c5e67905fdf91bf', 'texto.txt'),
+275517      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSStarApproximation_20260912_072226_987731.stdout.txt', 149669290, 342, '7929fdf67fb56042bf819742b84f7a8d44c14410b0cfee22aee6f8c8a91c24c3', 'texto.txt'),
+275518      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSStarDensity_20260912_072614_589157.stdout.txt', 149669632, 1604, '58024cde568cc279a92424e5a1c26b3b3375c16940e3151bb0a3015f71fdd640', 'texto.txt'),
+275519      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSStarDensity_20260912_072829_112861.stdout.txt', 149671236, 336, '39fd9e794d92e58366a385d3ed314e238e9cb55d138e0449a97dc27b35bb88ff', 'texto.txt'),
+275520      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSStrongContinuity_20260912_075221_992373.stdout.txt', 149671572, 132, 'dccc7e521817fc9cfcdb511e8ffb85a8a108594acff0d2b649a0d11155d35ea4', 'texto.txt'),
+275521      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSVonNeumann_20260913_005605_203569.stdout.txt', 149671704, 3031, 'c512674698225a88213a29ad7f47017b3623dd8a9bb618d81343af81b41e6ff9', 'texto.txt'),
+275522      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGNSVonNeumann_20260913_005858_479525.stdout.txt', 149674735, 1130, 'aa02f79a793b0a49b685acba620833cb28fd9f9424c2b59c510f559b08284ef4', 'texto.txt'),
+275523      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianClosureTransport_20260912_093210_430183.stdout.txt', 149675865, 551, 'c0f26dc3c2a2914bdff10a6226691b6934ee7cf0022499f20245279eaf28fda5', 'texto.txt'),
+275524      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianGNSMap_20260912_092735_096526.stdout.txt', 149676416, 530, '3cada61d75ac466cb12e4e0bf79c86c225f84f90cb58ae1d1d70966e7eae5f8d', 'texto.txt'),
+275525      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianImage_20260912_205745_598510.stdout.txt', 149676946, 3216, 'f9c5bed10da5556500a31ea09f9626a29b49eb0e8595d7b0bc32a28e1fecd6cb', 'texto.txt'),
+275526      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianImage_20260912_205928_091195.stdout.txt', 149680162, 948, 'b0d38e0178e861b849d614f0db922cffcf5eb07dc2c2fa9b15eefe6ea67308b1', 'texto.txt'),
+275527      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianRightPairs_20260912_232546_408791.stdout.txt', 149681110, 4220, 'b2d5f84f141cf977c422be209f7092f186507ad09c6f8ee882cf234f9944ed02', 'texto.txt'),
+275528      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianRightPairs_20260912_233150_331156.stdout.txt', 149685330, 1464, 'c59a6c78f4dba5b2e69ee1254088560bf9c6bce1b1c7bca70f880eb912cedce8', 'texto.txt'),
+275529      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianRightPairs_20260912_233325_289127.stdout.txt', 149686794, 662, 'e579a445f6879c0c643a4807910c197d6d3df47515ef5e5fdb59e717cbaab29d', 'texto.txt'),
+275530      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianUnitary_20260912_210052_317148.stdout.txt', 149687456, 2338, '59c8247d0e5f52e4ce75db6057a0ea08d170e58acf6a193d6448e784384880d5', 'texto.txt'),
+275531      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianUnitary_20260912_210224_699521.stdout.txt', 149689794, 1076, 'f4b22d1f650c2ccd9e024242ad6c988e8616298a97e8391e43a80b1aa93b85f3', 'texto.txt'),
+275532      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianVacuum_20260912_092241_708188.stdout.txt', 149690870, 1427, '83982dea594c9df9224b679c96829c090f5b8d3598c11453081b5407eeeb0416', 'texto.txt'),
+275533      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarGaussianVacuum_20260912_092458_200184.stdout.txt', 149692297, 415, '9a7b7c989d0f1f8d5994febeb68f10ed282e1160a88130d59ef39a13100e724d', 'texto.txt'),
+275534      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarHomogeneousRightGNS_20260912_152235_080730.stdout.txt', 149692712, 1384, '2e4a29517c8fca0a84ebd86682e44e77a470aa777d82c30a0506f4280439d002', 'texto.txt'),
+275535      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarHomogeneousRightGNS_20260912_152427_946971.stdout.txt', 149694096, 1384, '82e8c6a1ba17288012438339dc40d30295087b282c4c3f48b3afc8dc2e733a89', 'texto.txt'),
+275536      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarHomogeneousRightGNS_20260912_152637_681357.stdout.txt', 149695480, 975, '25b9b3de2c5e7c260e82da0db2a9001060e0d1e4ec9cfec2021d613c9d4fa8e8', 'texto.txt'),
+275537      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarHomogeneousRightOrbit_20260912_151710_682419.stdout.txt', 149696455, 437, '38296b2d984ff7ccae538e5c185a8668c012899b2aba22c0643cce896e578990', 'texto.txt'),
+275538      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarModularInvariance_20260912_061139_751812.stdout.txt', 149696892, 1122, '86e36fb1669e81f6bc99b6d48aa5b027d4347317fe92e6382208d6ba453b0332', 'texto.txt'),
+275539      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarModularInvariance_20260912_061413_280380.stdout.txt', 149698014, 575, '0bd4294ed86ae4dcb527f18b0d5fdbb10e2e6f42eb4f33094916ce3236adc9f2', 'texto.txt'),
+275540      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedMultiplicationGraph_20260913_062819_485761.stdout.txt', 149698589, 4468, 'c120a5f3921696405991e1a713495445148c0c4effd2273a7301a867bc844d06', 'texto.txt'),
+275541      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedMultiplicationGraph_20260913_063138_562066.stdout.txt', 149703057, 622, '19d872b604dcadf5fa7e3e369ed5b84f8f60b05c65ac0f56e6b33efdb90ea7ef', 'texto.txt'),
+275542      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedProjectionBlocks_20260913_064038_773544.stdout.txt', 149703679, 2432, 'f383aa595680a54b8b2de0a6d2ffa53a5881bee7aba3b141b6b8e634cb55b327', 'texto.txt'),
+275543      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedProjectionBlocks_20260913_064256_464387.stdout.txt', 149706111, 2162, 'b8699b87e63bf471cc3fe614d78160a92c20ad28822a0ab83f253624607a781c', 'texto.txt'),
+275544      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedProjectionBlocks_20260913_065106_761132.stdout.txt', 149708273, 1316, '625ff0ff75cb9d585fa4d90da6fb0247ba18a2ca4de4f526e7437863c99747d4', 'texto.txt'),
+275545      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedRightAlgebra_20260912_224343_379431.stdout.txt', 149709589, 4872, 'b8a84134433d88bd47d0600def47f5830656424fb5e7413d152d0524ffe8171d', 'texto.txt'),
+275546      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPairedRightAlgebra_20260912_224551_153673.stdout.txt', 149714461, 964, 'de93ac5d55cb91a69522bd5d7941973e7716ffc63d02942b84e8efa9be2b18cc', 'texto.txt'),
+275547      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPhaseVariational_20260913_033206_169218.stdout.txt', 149715425, 6879, '3be9057a61f1c9c9c22e50754af055b76b987fb83b520e48cb1233cd0c73a5ce', 'texto.txt'),
+275548      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPhaseVariational_20260913_033422_188089.stdout.txt', 149722304, 3578, '75a8363da6f8644cea204bbe38ef5547db1cf5c8e671a5791eb72e220ee47200', 'texto.txt'),
+275549      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPhaseVariational_20260913_033608_904818.stdout.txt', 149725882, 1266, '7ff3be0222c3aa032b8397a56364099408c570a07efa54956d46a1ccc2c13521', 'texto.txt'),
+275550      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPhaseVariational_20260913_033838_745756.stdout.txt', 149727148, 1816, 'e4e1c0c150b5a36a7cf4028292af15a6154cc0a7fe8917620017db3751e3d68b', 'texto.txt'),
+275551      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarPhaseVariational_20260913_034056_185241.stdout.txt', 149728964, 988, '2137689d5e83fb7d8639bad320e0f593b5d8368da0fac25bc489a88d388c2b03', 'texto.txt'),
+275552      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularPolarCommutation_20260912_172754_613488.stdout.txt', 149729952, 1076, 'c2ae24fdcfc2ca16d23b321fab71baeb9552b55ffaf84d8da24a49e341204592', 'texto.txt'),
+275553      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularPolarCommutation_20260912_173018_646315.stdout.txt', 149731028, 462, '2df36a32d5838fa2f481a57e2f8b996497e1b61e0f29986b77ea6db094c912d2', 'texto.txt'),
+275554      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightContinuity_20260912_173508_422734.stdout.txt', 149731490, 331, 'a776a32780e00bc25cd0b7d8965a2abf9cff13b57720bf3bf465d75fd110b16e', 'texto.txt'),
+275555      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightGNS_20260912_165903_214797.stdout.txt', 149731821, 1732, '0c1014f46f135fdff5b8cd0d5d38b211ecc2803118474fc9032c472ad36698a4', 'texto.txt'),
+275556      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightPolar_20260912_172521_827544.stdout.txt', 149733553, 3045, 'a32caf94611d73776787cc770be56ce47544aeadd6b442a4325e3479a4749f9d', 'texto.txt'),
+275557      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightPolar_20260912_172640_709275.stdout.txt', 149736598, 1050, '609c12dd7aff6a1a21b699dcf45399432396bccdfaa4e4e485ebfd3d93b6af82', 'texto.txt'),
+275558      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightSquare_20260912_170201_332785.stdout.txt', 149737648, 1394, '02671ae04809bf3bfd13d5582aabed3e2e97b8460fcd907958494ca320702160', 'texto.txt'),
+275559      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRegularRightTomita_20260912_170042_652128.stdout.txt', 149739042, 1155, '75d772e8f3561d7d596a2356880025e03804c63719a75ea5037f21f67e72fa15', 'texto.txt'),
+275560      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_221143_205295.stdout.txt', 149740197, 3886, '1976cb14bc1300934fbabeaa078029148fc633cec8ef42f95c26ad98e5d21d8a', 'texto.txt'),
+275561      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_221548_961772.stdout.txt', 149744083, 1602, '868218c2e8f7f644851563cd6846bbd54d27e8429c308d5dd0f64354139e3e9d', 'texto.txt'),
+275562      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_222147_896345.stdout.txt', 149745685, 1584, '1271e0768c1f3ad79df135a0e9e1f6c80de3b791b40f93aa93ebbd981fa89a6c', 'texto.txt'),
+275563      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_222325_189596.stdout.txt', 149747269, 1494, '9895619802006701e846821ca09a1291468f2ab64d194ddd4231c659483274c5', 'texto.txt'),
+275564      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_222656_605740.stdout.txt', 149748763, 1494, '37c86ce63083690808a2becc749dc081a763eeca4fef753310bfb7ede25d6b18', 'texto.txt'),
+275565      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_223010_397657.stdout.txt', 149750257, 12757, 'fe960ed2bea24b97af48f820bac4cff414bfd71aca922aa98240ab796bcad243', 'texto.txt'),
+275566      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAdjointPair_20260912_223208_355929.stdout.txt', 149763014, 896, 'a781df5a08abe76cfa5a5c26f942b8c253590021419fba2ee0d8b74670f77809', 'texto.txt'),
+275567      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAverage_20260912_141340_830452.stdout.txt', 149763910, 2613, 'a3717a0c4671c3ecc7ab48938f28e5662ad0efd5c464589df148ec6f103586a6', 'texto.txt'),
+275568      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightAverage_20260912_141820_561602.stdout.txt', 149766523, 869, '1f849422e7e8c965c972abcad6ee564f618d7cbb3e0cb6326bfdd9040ffa9f58', 'texto.txt'),
+275569      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightClosedTomita_20260912_155522_693230.stdout.txt', 149767392, 578, '12a98fcfff3583094b74f92b0e62f9a40025f8aa775fc67f589ff04e5996dbfa', 'texto.txt'),
+275570      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightConjugateGraph_20260913_024609_077111.stdout.txt', 149767970, 1437, 'f5540c3732cb362af0e615775fb95097eba89ec55765aa146367393f6c21e2ef', 'texto.txt'),
+275571      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightConjugateGraph_20260913_024918_726924.stdout.txt', 149769407, 1196, 'c1b755700fd176b06c984b34ef1daf935ce63bd29d40c3f002c6c0aa8ffc8f2b', 'texto.txt'),
+275572      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightConjugateGraph_20260913_025213_764200.stdout.txt', 149770603, 798, '3fd0c9665995d9f825d8613ac9c149222b962266568230d28959bfaa206c066e', 'texto.txt'),
+275573      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightFunctionalStability_20260913_040725_588950.stdout.txt', 149771401, 2962, '91fd95bf8aa291cfb58129e474c4a0b4bdc36a971d3fa5ae515d86d7011064ce', 'texto.txt'),
+275574      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightFunctionalStability_20260913_041032_389773.stdout.txt', 149774363, 805, '170b50609e7f91982c4b44d1ea82dcde7d74a6815a34d6106d11c60dc6a52de6', 'texto.txt'),
+275575      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_014631_223760.stdout.txt', 149775168, 2023, '7ce100af891c128df3a21b66107c6300b0f82165afc4bf5d2c1e5a27814d088a', 'texto.txt'),
+275576      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_014941_701884.stdout.txt', 149777191, 2318, '6c00729ec1c410749e9cdbcf05d6d678ef04f84de4808fb5eb2034c39040a681', 'texto.txt'),
+275577      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_015344_653444.stdout.txt', 149779509, 1323, '1ff569630c5b068b52d9a61022b6314a008a7b10e7056cd9bdbd79b12b0477b5', 'texto.txt'),
+275578      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_015705_913781.stdout.txt', 149780832, 53050, 'd9e4edf70201249edac4cd19ec2bb894666f68a36facc3a6192fdbc61515a1f2', 'texto.txt'),
+275579      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_015900_438661.stdout.txt', 149833882, 1158, '9949c15343381975d49eb82420e4e23f555129a91964bef17956e9e67d3d5935', 'texto.txt'),
+275580      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_020037_849994.stdout.txt', 149835040, 1155, '4b928f38b7ea960bfde3ad4b322b116e05310ce647e32d8f58ed1eb4adbf0f19', 'texto.txt'),
+275581      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_020509_371256.stdout.txt', 149836195, 1158, '325167c9aee75d6e2ba821e5b785d6bdd22ed4666f656d137a845f74c12cfd89', 'texto.txt'),
+275582      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightGraphCore_20260913_020653_255405.stdout.txt', 149837353, 357, '2931c4ff6e2b875adf381b7977cb4bfe91ffafe648a1d780382754d627e80898', 'texto.txt'),
+275583      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightHilbertCore_20260912_235910_060389.stdout.txt', 149837710, 4478, 'fddcd6f55d6e2ec2d9eb9d5cfe6beff484fdd6bba6017465ca8f6888c10285f6', 'texto.txt'),
+275584      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightHilbertCore_20260913_000208_300771.stdout.txt', 149842188, 893, 'b58f15bad7a278432a68ac0fa440f32aca39a42cf7226ea6f6481239433679e0', 'texto.txt'),
+275585      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightMultiplicationGraph_20260913_012642_923549.stdout.txt', 149843081, 1140, 'e3bf65a53961096c5e87374f6f6e01d4faa83d95b89579deacb8d7af0d0cf7e3', 'texto.txt'),
+275586      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightPairVector_20260912_233512_648345.stdout.txt', 149844221, 5571, '17b12013d4c37e42c9f72ed6b9ef5ef295a03ac59e8db6b3015ac1708460c128', 'texto.txt'),
+275587      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightPairVector_20260912_234017_667466.stdout.txt', 149849792, 1591, '86c18859515a87ef8838a165dae7a02e3cd312c99ea86254ed55c5d7a3ff7f34', 'texto.txt'),
+275588      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightPairVector_20260912_235001_696378.stdout.txt', 149851383, 1591, '419846867bc90e30218e61940b26fbf89c99d3b835ac8ddff6af36fbfeda88bb', 'texto.txt'),
+275589      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightPairVector_20260912_235256_568844.stdout.txt', 149852974, 1193, 'e15e1af99c7fd22ac2a64bce8a36befad5e4ded0aba6c7b820fd38b546c48481', 'texto.txt'),
+275590      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightProjectionPair_20260913_013913_606734.stdout.txt', 149854167, 1136, '2a7464552705278e0355f1c0c65ad3c3a922dc21e50ee00f59461f625dd7d8c0', 'texto.txt'),
+275591      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightProjectionPair_20260913_014137_777731.stdout.txt', 149855303, 670, '90b2f45b4271237fd80533ac1d45ea4ef1f3e137097b6a382d8365acd71fb5ca', 'texto.txt'),
+275592      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightRegularization_20260912_213932_801403.stdout.txt', 149855973, 3349, '4e6d1a429b9168ab428fcbb49de3d3efce101afbb3ab8e467eec266ed5420d42', 'texto.txt'),
+275593      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightRegularization_20260912_214307_558510.stdout.txt', 149859322, 1389, '57353554625a0c07b07af3f3aabb4aed57a767e7e051bdcd689d44238fb7c40d', 'texto.txt'),
+275594      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightRegularization_20260912_214429_349444.stdout.txt', 149860711, 1139, 'eb1a64f2ea0ca4e61ab80f73535a9a3340c0b9a353ec978e265829a82a1976a1', 'texto.txt'),
+275595      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightRegularization_20260912_214636_263993.stdout.txt', 149861850, 990, 'a58f601ed2491d0d7fdc42b34e76ab82dbcdf1ae9cc80f07de922860dc0f5134', 'texto.txt'),
+275596      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_045008_766820.stdout.txt', 149862840, 5025, 'ed8bf42acf12b8d7823e513dab2cb66b794890e13d8eb54aac5a40a57023bbef', 'texto.txt'),
+275597      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_045420_176402.stdout.txt', 149867865, 2277, 'ab819f1df2d6f52e717ad28d1c2764c768679cc3af3048b0e418c6ff83ca218f', 'texto.txt'),
+275598      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_045708_848059.stdout.txt', 149870142, 1414, 'bd87301cddcf0268b19b4c1ece9e7f53f8ac017cbad8ab824be43d5381cb6ca5', 'texto.txt'),
+275599      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_045909_870570.stdout.txt', 149871556, 1417, '83c919b6eb17a15f790057977ceaf79579ebbc97281e5a827f6060e18a8a272b', 'texto.txt'),
+275600      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_050210_698995.stdout.txt', 149872973, 1373, '87793cabec727cb517fc1bc21398a4d5775f63d258bf8c2455de058a55d4dfc3', 'texto.txt'),
+275601      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_050441_516127.stdout.txt', 149874346, 68774, 'c9b115418a417b0f2b4bd33d4faf111fe96765a587669ba42257483a16d273b2', 'texto.txt'),
+275602      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_051211_700682.stdout.txt', 149943120, 1417, '1e0a99d64ac625d3e2aedd700936cc18dc733fd3f30b785502c2849980bd31fb', 'texto.txt'),
+275603      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightSquareApproximation_20260913_051502_178209.stdout.txt', 149944537, 1012, 'f55f6f14e0961a8e5a4a76db64dc3c701071c5fcf919a2f5e79b2180fb883ce4', 'texto.txt'),
+275604      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightStarGraph_20260912_155335_539760.stdout.txt', 149945549, 776, 'bd78d559756c4c7e134da85f63ad5f2261ec84c617bb529eff8fca38f186e404', 'texto.txt'),
+275605      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarRightTomitaAdjoint_20260912_160610_026235.stdout.txt', 149946325, 560, '2d5b127abeed22c00f85d81645984d404ae1d1d3add4f1637d8ad1194252079b', 'texto.txt'),
+275606      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_052150_880617.stdout.txt', 149946885, 6881, '01554d922dae3b4543e18de85044a17f6aa07e7c792a7d74ab5b445726b8c076', 'texto.txt'),
+275607      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_052412_907897.stdout.txt', 149953766, 1808, 'c12a942f2b2b58f624d1b96f4ef9b4d3cc24a86c12ef9a786bbe06adb17174e4', 'texto.txt'),
+275608      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_052607_170772.stdout.txt', 149955574, 1814, '0eb20b6a43ed513b89af9b29fa605a3c04e9e0c387f7d7fa0e66b4fc5c373ce8', 'texto.txt'),
+275609      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_052826_502234.stdout.txt', 149957388, 2160, '92c7f43c6ff6c71b7b89870036a4067c7e784f22c44ef49939e53e828120c81f', 'texto.txt'),
+275610      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_053524_640799.stdout.txt', 149959548, 1378, '7b0b7bc9b64e361ac7a45926c02544d8b1d2244db8743f26be87b673da0eb5e2', 'texto.txt'),
+275611      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarSquareAdjointTest_20260913_054010_567563.stdout.txt', 149960926, 576, 'bbe00b6b0248824832c0a8d70ad3551c33205698e3a2d5a0bad04dd00727ce45', 'texto.txt'),
+275612      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaAdjointPolar_20260913_024247_552418.stdout.txt', 149961502, 3145, 'ddf0eb66afbffa3f7b0c346c9ba816ad01ba7685df19c30cba3421a39852d444', 'texto.txt'),
+275613      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaAdjointPolar_20260913_024356_420864.stdout.txt', 149964647, 1125, '75c490fe595241d399f3c3b2a2c57cbeaf4bb649a817c354e8726541efc564cc', 'texto.txt'),
+275614      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaAdjoint_20260912_103833_204681.stdout.txt', 149965772, 2102, '771814562a089ac63c219640fab1066154b6c0257d7e4b68ce5e52915e03d36f', 'texto.txt'),
+275615      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaAdjoint_20260912_104005_269012.stdout.txt', 149967874, 2075, '79555166739756df4033479aacc1a7abb8c217c55631440108869e3e7e2cd828', 'texto.txt'),
+275616      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaAdjoint_20260912_104146_918776.stdout.txt', 149969949, 1280, '4ddab19c84044707775b36f0c26acb8e32f69ba44037c84294cdbc482976c697', 'texto.txt'),
+275617      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaBidual_20260913_040333_134788.stdout.txt', 149971229, 538, '0a73a51718f65a9275980833383bae7af48c7c96041aca80542f589752a75b79', 'texto.txt'),
+275618      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaBidual_20260913_040447_744548.stdout.txt', 149971767, 224, '1c9a2182bb1621f6360365420599f639d1951db610bfb962e61bb4bf5c856a4f', 'texto.txt'),
+275619      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaGraphCore_20260912_120759_588487.stdout.txt', 149971991, 864, 'd06766c0451d66b91c8c0979cfbc058f7e4465ec286bdaeb4b135bcd00fc6ad8', 'texto.txt'),
+275620      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaGraphCore_20260912_121000_463903.stdout.txt', 149972855, 444, '9a315acc1a91736d25ac4cc2624ea6a223bb4db82ecffddff881519b14809bc6', 'texto.txt'),
+275621      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaGraph_20260912_073122_861331.stdout.txt', 149973299, 522, '7ba76d92d3d2549de97e818610fa33499668e2b08c2fef1a4c18368cbf6a682e', 'texto.txt'),
+275622      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarFactor_20260912_124627_285885.stdout.txt', 149973821, 966, '1320c0d9cda4f8f63019b7cf7e356598ba49411f55a18a68b748d0814b46b3f4', 'texto.txt'),
+275623      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarInvolution_20260912_131102_619855.stdout.txt', 149974787, 16381, 'da5de1f6dc258977cbbf638dffb4c4ce9a47df04ec5ef9f1ca46cde4a4cf8002', 'texto.txt'),
+275624      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarInvolution_20260912_131603_585887.stdout.txt', 149991168, 10368, '6a10e6602a5b1e6181d8b41e052e17a219200e05b3d0eee31bf197fe59551536', 'texto.txt'),
+275625      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarInvolution_20260912_132801_658957.stdout.txt', 150001536, 3562, 'e97905bdc58d4fc2e0e2ea28499a6d35f1c5858f02e400f09a965ceb450535fa', 'texto.txt'),
+275626      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarInvolution_20260912_133408_834649.stdout.txt', 150005098, 1575, '60d9792f5636e592ba6a9f5bb60ab5a0a315cb3e557e7f9fa87a59163a0b31d5', 'texto.txt'),
+275627      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarResolvent_20260912_125758_338440.stdout.txt', 150006673, 630, 'ac9de2e420e0e8bf77e34afba490672e89ebebd1ab866ad74cdfed0de2e4ee6c', 'texto.txt'),
+275628      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPolarResolvent_20260912_125917_877547.stdout.txt', 150007303, 229, '47647d4f778049a2548bec2ddf4e8901298e412e7c4bbc401da308236726d024', 'texto.txt'),
+275629      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaPositiveRoot_20260912_112922_394793.stdout.txt', 150007532, 653, '86ec02f6c89f0da32b1fb5149ea5d33d41d267bfffe5e04714f09fe954b6dea3', 'texto.txt'),
+275630      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRealEndProbe_20260912_132258_269661.stdout.txt', 150008185, 924, 'c8366e3d66311b7308beab3f0cc0de4dcf6fdaa463453f2b52586161279accec', 'texto.txt'),
+275631      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRealEndProbe_20260912_132420_208639.stdout.txt', 150009109, 630, '15d9c0cfe2d4639ff07718fc03dc0c3a2b2ddecdb7ed8025c8a088aa5125de34', 'texto.txt'),
+275632      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaResolventFlip_20260912_125438_031282.stdout.txt', 150009739, 213, '8f87f8f7f91f9bde814dec6785742f210155ddf0b8ed1ffdf37c7b4f477d195f', 'texto.txt'),
+275633      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaResolvent_20260912_112803_409179.stdout.txt', 150009952, 958, '3aa9eaf859278a6494eedf0cc112f2fc92a46d926b44ef634afc67ddd85d45cd', 'texto.txt'),
+275634      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRootDomain_20260912_123226_902976.stdout.txt', 150010910, 655, '917b2b6d76123b5781694e6977dfa658325cac4c2af51a071e68a65822bd7de1', 'texto.txt'),
+275635      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRootEnergy_20260912_113107_217673.stdout.txt', 150011565, 593, '260cbd18ff42dce4cb7587876f9b48a3d46b4ad0e1c0940dcec5a78d1bed254a', 'texto.txt'),
+275636      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRootEnergy_20260912_113434_143904.stdout.txt', 150012158, 240, 'e11054b3af1aadb38751445a54496cefc15790c2734907a29916449fadb7cdd5', 'texto.txt'),
+275637      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaRootGraphCore_20260912_122139_769805.stdout.txt', 150012398, 455, '3dacef01da668ced4c210219e4a8ff61dabba6ed6a6ba4cce6cb28a16250b193', 'texto.txt'),
+275638      ('TETELESTAI_V350_KERNEL_20260911/logs/ScalarTomitaSelfAdjoint_20260912_105946_717528.stdout.txt', 150012853, 651, '273fd1eef76c8549347c20d386885f971ba9a629614a5d935b9664aa65f9a0bd', 'texto.txt'),
 ````

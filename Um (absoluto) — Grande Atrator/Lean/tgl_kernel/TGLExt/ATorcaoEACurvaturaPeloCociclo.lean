@@ -5,16 +5,19 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A torção na 1ª ordem e a curvatura na 2ª, pelo cociclo de Connes   [TGLExt — v421]
+# A torção na 1ª ordem e a curvatura na 2ª, pelo cociclo de Connes
 
-Frase do operador (29/12/2026): «vamos provar que a torção na 1ª ordem e a curvatura na 2ª». Aqui ela é teorema.
+Para os estados construídos da tétrada e da conexão pela leitura linear `K` (as definições
+abaixo), a torção é a 1ª ordem do gerador do cociclo do paralelogramo, e a curvatura é a 2ª ordem
+do gerador do cociclo da volta.
 
 ## Definições
 
 * `Leitura`: quatro relógios hermitianos `P_a` independentes numa álgebra de matrizes. A perna de componentes `c` tem o
   relógio `K(c) = Σ_a c^a P_a` e o estado fiel `ρ(c) = e^{−K(c)}`. A direção `v` no ponto `x` tem o estado da perna `E(x)v`.
 * O transporte entre pontos vizinhos é o elo `e^{s·ω_u}` da conexão.
-* `cocicloDoParalelogramo`: `[Dρ : Dρ']_t` entre os dois caminhos «`u` depois `w`» e «`w` depois `u`», lidos em `x`.
+* `cocicloDoParalelogramo`: `[Dρ : Dρ']_t` entre os dois caminhos, `u` depois `w` e `w` depois
+  `u`, lidos em `x`.
 * `cocicloDaVolta`: `[Dρ : Dρ']_t` entre a perna `v` levada por uma volta fechada de lado `s` e a própria perna `v`.
 
 O parâmetro das ordens é o lado `s` do deslocamento; o gerador é em `t`. No paralelogramo as pernas são lidas por unidade de

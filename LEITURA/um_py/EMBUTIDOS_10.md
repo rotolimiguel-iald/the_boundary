@@ -1,9 +1,9 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# Os conteúdos embutidos no `um.py` (v420) · embedded payloads
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# Os conteúdos embutidos no `um.py` (v421) · embedded payloads
 
 Cada literal longo que a edição de leitura trocou por `...`: a linha, o tipo, a chave, o tamanho decodificado, o sha256 e onde ler. Tipos: LEAN (fonte Lean 4, com o arquivo idêntico materializado no espelho), DOC_ZLIB (documento da bancada comprimido), PACOTE_XZ (pedaço do pacote xz da bancada v361), BINARIO_ZIP (dado .npz), DOC_B64 (arquivo de texto em base64), TEXTO, BASE64, BYTES.
 
-*embutidos — 10 de 17 · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_09.md · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_11.md · índice: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md*
+*embutidos — 10 de 18 · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_09.md · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_11.md · índice: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md*
 
 | linha | tipo | chave | bytes | sha256 | onde ler |
 |---|---|---|---|---|---|

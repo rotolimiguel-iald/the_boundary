@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 296" width="880" height="296" role="img" aria-labelledby="t d" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">The Hubble ratio: the law and the data</title>
+<desc id="d">Ratio 1 stands at 68.53 and the law at 74.27 km/s/Mpc. The pre-registered design reads 73.74, the line with free Cepheids 73.35.</desc>
+<rect x="0.5" y="0.5" width="879" height="295" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+<line x1="266.7" y1="74" x2="266.7" y2="236" stroke="#e4e8ec"/>
+<text x="266.7" y="256" font-size="13" fill="#59636e" text-anchor="middle">68</text>
+<line x1="369.2" y1="74" x2="369.2" y2="236" stroke="#e4e8ec"/>
+<text x="369.2" y="256" font-size="13" fill="#59636e" text-anchor="middle">70</text>
+<line x1="471.6" y1="74" x2="471.6" y2="236" stroke="#e4e8ec"/>
+<text x="471.6" y="256" font-size="13" fill="#59636e" text-anchor="middle">72</text>
+<line x1="574.0" y1="74" x2="574.0" y2="236" stroke="#e4e8ec"/>
+<text x="574.0" y="256" font-size="13" fill="#59636e" text-anchor="middle">74</text>
+<text x="446.0" y="280" font-size="13" fill="#59636e" text-anchor="middle">local Hubble constant, km/s/Mpc · a constante de Hubble local</text>
+<line x1="293.9" y1="66" x2="293.9" y2="236" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="588.1" y1="66" x2="588.1" y2="236" stroke="#B8860B" stroke-width="2.5"/>
+<text x="293.9" y="30" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">ratio 1 (ΛCDM)</text>
+<text x="293.9" y="50" font-size="14" fill="#59636e" text-anchor="middle">68.53</text>
+<text x="588.1" y="30" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">the law · a lei: K = E(z*)<tspan dy="-5" font-size="10">2β/3</tspan></text>
+<text x="588.1" y="50" font-size="14" fill="#59636e" text-anchor="middle">74.27</text>
+<text x="728" y="30" font-size="13" fill="#59636e" text-anchor="middle">from ratio 1</text>
+<text x="728" y="50" font-size="13" font-style="italic" fill="#59636e" text-anchor="middle">da razão 1</text>
+<text x="822" y="30" font-size="13" fill="#59636e" text-anchor="middle">from the law</text>
+<text x="822" y="50" font-size="13" font-style="italic" fill="#59636e" text-anchor="middle">da lei</text>
+<text x="24" y="116" font-size="15" font-weight="600" fill="#1f2328">pre-registered design</text>
+<text x="24" y="135" font-size="13" font-style="italic" fill="#59636e">o desenho pré-registrado</text>
+<line x1="515.6" y1="118" x2="606.2" y2="118" stroke="#2F6DA8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="560.6" cy="118" r="7" fill="#2F6DA8" stroke="#ffffff" stroke-width="2"/>
+<text x="560.6" y="103" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">73.74</text>
+<text x="728" y="123" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">6.11σ</text>
+<text x="822" y="123" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">−0.61σ</text>
+<text x="24" y="188" font-size="15" font-weight="600" fill="#1f2328">beside it: free Cepheids</text>
+<text x="24" y="207" font-size="13" font-style="italic" fill="#59636e">ao lado: Cefeidas livres</text>
+<line x1="482.7" y1="190" x2="599.2" y2="190" stroke="#2F6DA8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540.5" cy="190" r="7" fill="#2F6DA8" stroke="#ffffff" stroke-width="2"/>
+<text x="540.5" y="175" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">73.35</text>
+<text x="728" y="195" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">4.38σ</text>
+<text x="822" y="195" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">−0.81σ</text>
+</svg>

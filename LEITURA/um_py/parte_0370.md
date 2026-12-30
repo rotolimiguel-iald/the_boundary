@@ -1,1177 +1,572 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 370 de 484 · reading edition, part 370 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 370 de 542 · reading edition, part 370 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 348.322 a 349.486 do um.py; bytes [64990070, 65061850) da fonte (o original exato desta faixa: `curl -L -r 64990070-65061849 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 346.755 a 347.314 do um.py; bytes [70318050, 70394097) da fonte (o original exato desta faixa: `curl -L -r 70318050-70394096 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0369.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0371.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0370.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-348322                'estatuto': '[REAL]'},
-348323               {'id': 'ad0087',
-348324                'descricao': "ancora TGLExt.MontagemDasGamas.matC_inverte_gam_3 (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348325                             'axiomas, conferido pelo motor)',
-348326                'onde': 'kf',
-348327                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.matC_inverte_gam_3'],
-348328                'op': 'existe',
-348329                'estatuto': '[REAL]'},
-348330               {'id': 'ab0088',
-348331                'descricao': "ancora TGLExt.MontagemDasGamas.matC_sq (MontagemDasGamas): a bandeira e' verdadeira",
-348332                'onde': 'kf',
-348333                'caminho': ['ext_montagemdasgamas_412_0043'],
-348334                'op': 'verdadeiro',
-348335                'estatuto': '[REAL]'},
-348336               {'id': 'ad0088',
-348337                'descricao': "ancora TGLExt.MontagemDasGamas.matC_sq (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-348338                             'conferido pelo motor)',
-348339                'onde': 'kf',
-348340                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.matC_sq'],
-348341                'op': 'existe',
-348342                'estatuto': '[REAL]'},
-348343               {'id': 'ab0089',
-348344                'descricao': "ancora TGLExt.MontagemDasGamas.neg_kron (MontagemDasGamas): a bandeira e' verdadeira",
-348345                'onde': 'kf',
-348346                'caminho': ['ext_montagemdasgamas_412_0044'],
-348347                'op': 'verdadeiro',
-348348                'estatuto': '[REAL]'},
-348349               {'id': 'ad0089',
-348350                'descricao': "ancora TGLExt.MontagemDasGamas.neg_kron (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-348351                             'conferido pelo motor)',
-348352                'onde': 'kf',
-348353                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.neg_kron'],
-348354                'op': 'existe',
-348355                'estatuto': '[REAL]'},
-348356               {'id': 'ab0090',
-348357                'descricao': "ancora TGLExt.MontagemDasGamas.one_map_star (MontagemDasGamas): a bandeira e' verdadeira",
-348358                'onde': 'kf',
-348359                'caminho': ['ext_montagemdasgamas_412_0045'],
-348360                'op': 'verdadeiro',
-348361                'estatuto': '[REAL]'},
-348362               {'id': 'ad0090',
-348363                'descricao': "ancora TGLExt.MontagemDasGamas.one_map_star (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348364                             'axiomas, conferido pelo motor)',
-348365                'onde': 'kf',
-348366                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.one_map_star'],
-348367                'op': 'existe',
-348368                'estatuto': '[REAL]'},
-348369               {'id': 'ab0091',
-348370                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_x_map_star (MontagemDasGamas): a bandeira e' verdadeira",
-348371                'onde': 'kf',
-348372                'caminho': ['ext_montagemdasgamas_412_0046'],
-348373                'op': 'verdadeiro',
-348374                'estatuto': '[REAL]'},
-348375               {'id': 'ad0091',
-348376                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_x_map_star (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348377                             'axiomas, conferido pelo motor)',
-348378                'onde': 'kf',
-348379                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_x_map_star'],
-348380                'op': 'existe',
-348381                'estatuto': '[REAL]'},
-348382               {'id': 'ab0092',
-348383                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_xy_anti (MontagemDasGamas): a bandeira e' verdadeira",
-348384                'onde': 'kf',
-348385                'caminho': ['ext_montagemdasgamas_412_0047'],
-348386                'op': 'verdadeiro',
-348387                'estatuto': '[REAL]'},
-348388               {'id': 'ad0092',
-348389                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_xy_anti (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348390                             'axiomas, conferido pelo motor)',
-348391                'onde': 'kf',
-348392                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_xy_anti'],
-348393                'op': 'existe',
-348394                'estatuto': '[REAL]'},
-348395               {'id': 'ab0093',
-348396                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_xz_anti (MontagemDasGamas): a bandeira e' verdadeira",
-348397                'onde': 'kf',
-348398                'caminho': ['ext_montagemdasgamas_412_0048'],
-348399                'op': 'verdadeiro',
-348400                'estatuto': '[REAL]'},
-348401               {'id': 'ad0093',
-348402                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_xz_anti (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348403                             'axiomas, conferido pelo motor)',
-348404                'onde': 'kf',
-348405                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_xz_anti'],
-348406                'op': 'existe',
-348407                'estatuto': '[REAL]'},
-348408               {'id': 'ab0094',
-348409                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_y_map_star (MontagemDasGamas): a bandeira e' verdadeira",
-348410                'onde': 'kf',
-348411                'caminho': ['ext_montagemdasgamas_412_0049'],
-348412                'op': 'verdadeiro',
-348413                'estatuto': '[REAL]'},
-348414               {'id': 'ad0094',
-348415                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_y_map_star (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348416                             'axiomas, conferido pelo motor)',
-348417                'onde': 'kf',
-348418                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_y_map_star'],
-348419                'op': 'existe',
-348420                'estatuto': '[REAL]'},
-348421               {'id': 'ab0095',
-348422                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yxy (MontagemDasGamas): a bandeira e' verdadeira",
-348423                'onde': 'kf',
-348424                'caminho': ['ext_montagemdasgamas_412_0050'],
-348425                'op': 'verdadeiro',
-348426                'estatuto': '[REAL]'},
-348427               {'id': 'ad0095',
-348428                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yxy (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-348429                             'conferido pelo motor)',
-348430                'onde': 'kf',
-348431                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_yxy'],
-348432                'op': 'existe',
-348433                'estatuto': '[REAL]'},
-348434               {'id': 'ab0096',
-348435                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yz_anti (MontagemDasGamas): a bandeira e' verdadeira",
-348436                'onde': 'kf',
-348437                'caminho': ['ext_montagemdasgamas_412_0051'],
-348438                'op': 'verdadeiro',
-348439                'estatuto': '[REAL]'},
-348440               {'id': 'ad0096',
-348441                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yz_anti (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348442                             'axiomas, conferido pelo motor)',
-348443                'onde': 'kf',
-348444                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_yz_anti'],
-348445                'op': 'existe',
-348446                'estatuto': '[REAL]'},
-348447               {'id': 'ab0097',
-348448                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yzy (MontagemDasGamas): a bandeira e' verdadeira",
-348449                'onde': 'kf',
-348450                'caminho': ['ext_montagemdasgamas_412_0052'],
-348451                'op': 'verdadeiro',
-348452                'estatuto': '[REAL]'},
-348453               {'id': 'ad0097',
-348454                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_yzy (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-348455                             'conferido pelo motor)',
-348456                'onde': 'kf',
-348457                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_yzy'],
-348458                'op': 'existe',
-348459                'estatuto': '[REAL]'},
-348460               {'id': 'ab0098',
-348461                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_z_map_star (MontagemDasGamas): a bandeira e' verdadeira",
-348462                'onde': 'kf',
-348463                'caminho': ['ext_montagemdasgamas_412_0053'],
-348464                'op': 'verdadeiro',
-348465                'estatuto': '[REAL]'},
-348466               {'id': 'ad0098',
-348467                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_z_map_star (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348468                             'axiomas, conferido pelo motor)',
-348469                'onde': 'kf',
-348470                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_z_map_star'],
-348471                'op': 'existe',
-348472                'estatuto': '[REAL]'},
-348473               {'id': 'ab0099',
-348474                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_zx_anti (MontagemDasGamas): a bandeira e' verdadeira",
-348475                'onde': 'kf',
-348476                'caminho': ['ext_montagemdasgamas_412_0054'],
-348477                'op': 'verdadeiro',
-348478                'estatuto': '[REAL]'},
-348479               {'id': 'ad0099',
-348480                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_zx_anti (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348481                             'axiomas, conferido pelo motor)',
-348482                'onde': 'kf',
-348483                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_zx_anti'],
-348484                'op': 'existe',
-348485                'estatuto': '[REAL]'},
-348486               {'id': 'ab0100',
-348487                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_zy_anti (MontagemDasGamas): a bandeira e' verdadeira",
-348488                'onde': 'kf',
-348489                'caminho': ['ext_montagemdasgamas_412_0055'],
-348490                'op': 'verdadeiro',
-348491                'estatuto': '[REAL]'},
-348492               {'id': 'ad0100',
-348493                'descricao': "ancora TGLExt.MontagemDasGamas.pauli_zy_anti (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348494                             'axiomas, conferido pelo motor)',
-348495                'onde': 'kf',
-348496                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.pauli_zy_anti'],
-348497                'op': 'existe',
-348498                'estatuto': '[REAL]'},
-348499               {'id': 'ab0101',
-348500                'descricao': "ancora TGLExt.MontagemDasGamas.reordena_produto (MontagemDasGamas): a bandeira e' verdadeira",
-348501                'onde': 'kf',
-348502                'caminho': ['ext_montagemdasgamas_412_0056'],
-348503                'op': 'verdadeiro',
-348504                'estatuto': '[REAL]'},
-348505               {'id': 'ad0101',
-348506                'descricao': "ancora TGLExt.MontagemDasGamas.reordena_produto (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348507                             'axiomas, conferido pelo motor)',
-348508                'onde': 'kf',
-348509                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.reordena_produto'],
-348510                'op': 'existe',
-348511                'estatuto': '[REAL]'},
-348512               {'id': 'ab0102',
-348513                'descricao': "ancora TGLExt.MontagemDasGamas.sinal_por_inversoes (MontagemDasGamas): a bandeira e' verdadeira",
-348514                'onde': 'kf',
-348515                'caminho': ['ext_montagemdasgamas_412_0057'],
-348516                'op': 'verdadeiro',
-348517                'estatuto': '[REAL]'},
-348518               {'id': 'ad0102',
-348519                'descricao': "ancora TGLExt.MontagemDasGamas.sinal_por_inversoes (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348520                             'axiomas, conferido pelo motor)',
-348521                'onde': 'kf',
-348522                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.sinal_por_inversoes'],
-348523                'op': 'existe',
-348524                'estatuto': '[REAL]'},
-348525               {'id': 'ab0103',
-348526                'descricao': "ancora TGLExt.MontagemDasGamas.somaGamas_sq (MontagemDasGamas): a bandeira e' verdadeira",
-348527                'onde': 'kf',
-348528                'caminho': ['ext_montagemdasgamas_412_0059'],
-348529                'op': 'verdadeiro',
-348530                'estatuto': '[REAL]'},
-348531               {'id': 'ad0103',
-348532                'descricao': "ancora TGLExt.MontagemDasGamas.somaGamas_sq (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348533                             'axiomas, conferido pelo motor)',
-348534                'onde': 'kf',
-348535                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.somaGamas_sq'],
-348536                'op': 'existe',
-348537                'estatuto': '[REAL]'},
-348538               {'id': 'ab0104',
-348539                'descricao': "ancora TGLExt.MontagemDasGamas.soma_normalizada_sobre_as_permutacoes_e_chi (MontagemDasGamas): a bandeira e' verdadeira",
-348540                'onde': 'kf',
-348541                'caminho': ['ext_montagemdasgamas_412_0060'],
-348542                'op': 'verdadeiro',
-348543                'estatuto': '[REAL]'},
-348544               {'id': 'ad0104',
-348545                'descricao': 'ancora TGLExt.MontagemDasGamas.soma_normalizada_sobre_as_permutacoes_e_chi (MontagemDasGamas): a declaracao esta no relatorio de '
-348546                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348547                'onde': 'kf',
-348548                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.soma_normalizada_sobre_as_permutacoes_e_chi'],
-348549                'op': 'existe',
-348550                'estatuto': '[REAL]'},
-348551               {'id': 'ab0105',
-348552                'descricao': "ancora TGLExt.MontagemDasGamas.soma_orientacao (MontagemDasGamas): a bandeira e' verdadeira",
-348553                'onde': 'kf',
-348554                'caminho': ['ext_montagemdasgamas_412_0061'],
-348555                'op': 'verdadeiro',
-348556                'estatuto': '[REAL]'},
-348557               {'id': 'ad0105',
-348558                'descricao': "ancora TGLExt.MontagemDasGamas.soma_orientacao (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' com os tres "
-348559                             'axiomas, conferido pelo motor)',
-348560                'onde': 'kf',
-348561                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.soma_orientacao'],
-348562                'op': 'existe',
-348563                'estatuto': '[REAL]'},
-348564               {'id': 'ab0106',
-348565                'descricao': "ancora TGLExt.MontagemDasGamas.soma_permutacoes_anticomutativas (MontagemDasGamas): a bandeira e' verdadeira",
-348566                'onde': 'kf',
-348567                'caminho': ['ext_montagemdasgamas_412_0062'],
-348568                'op': 'verdadeiro',
-348569                'estatuto': '[REAL]'},
-348570               {'id': 'ad0106',
-348571                'descricao': "ancora TGLExt.MontagemDasGamas.soma_permutacoes_anticomutativas (MontagemDasGamas): a declaracao esta no relatorio de axiomas (so' "
-348572                             'com os tres axiomas, conferido pelo motor)',
-348573                'onde': 'kf',
-348574                'caminho': ['axiom_report', 'TGLExt.MontagemDasGamas.soma_permutacoes_anticomutativas'],
-348575                'op': 'existe',
-348576                'estatuto': '[REAL]'},
-348577               {'id': 'ab0107',
-348578                'descricao': "ancora TGLExt.BoostEDissipador.a_anatomia_do_gerador_da_face (BoostEDissipador): a bandeira e' verdadeira",
-348579                'onde': 'kf',
-348580                'caminho': ['ext_boostedissipador_412_0008'],
-348581                'op': 'verdadeiro',
-348582                'estatuto': '[REAL]'},
-348583               {'id': 'ad0107',
-348584                'descricao': "ancora TGLExt.BoostEDissipador.a_anatomia_do_gerador_da_face (BoostEDissipador): a declaracao esta no relatorio de axiomas (so' "
-348585                             'com os tres axiomas, conferido pelo motor)',
-348586                'onde': 'kf',
-348587                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.a_anatomia_do_gerador_da_face'],
-348588                'op': 'existe',
-348589                'estatuto': '[REAL]'},
-348590               {'id': 'ab0108',
-348591                'descricao': "ancora TGLExt.BoostEDissipador.a_forma_de_minkowski_e_o_determinante (BoostEDissipador): a bandeira e' verdadeira",
-348592                'onde': 'kf',
-348593                'caminho': ['ext_boostedissipador_412_0009'],
-348594                'op': 'verdadeiro',
-348595                'estatuto': '[REAL]'},
-348596               {'id': 'ad0108',
-348597                'descricao': 'ancora TGLExt.BoostEDissipador.a_forma_de_minkowski_e_o_determinante (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348598                             "(so' com os tres axiomas, conferido pelo motor)",
-348599                'onde': 'kf',
-348600                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.a_forma_de_minkowski_e_o_determinante'],
-348601                'op': 'existe',
-348602                'estatuto': '[REAL]'},
-348603               {'id': 'ab0109',
-348604                'descricao': "ancora TGLExt.BoostEDissipador.a_forma_e_preservada_por_determinante_um (BoostEDissipador): a bandeira e' verdadeira",
-348605                'onde': 'kf',
-348606                'caminho': ['ext_boostedissipador_412_0010'],
-348607                'op': 'verdadeiro',
-348608                'estatuto': '[REAL]'},
-348609               {'id': 'ad0109',
-348610                'descricao': 'ancora TGLExt.BoostEDissipador.a_forma_e_preservada_por_determinante_um (BoostEDissipador): a declaracao esta no relatorio de '
-348611                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348612                'onde': 'kf',
-348613                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.a_forma_e_preservada_por_determinante_um'],
-348614                'op': 'existe',
-348615                'estatuto': '[REAL]'},
-348616               {'id': 'ab0110',
-348617                'descricao': "ancora TGLExt.BoostEDissipador.a_rotacao_e_menos_i_vezes_o_boost (BoostEDissipador): a bandeira e' verdadeira",
-348618                'onde': 'kf',
-348619                'caminho': ['ext_boostedissipador_412_0011'],
-348620                'op': 'verdadeiro',
-348621                'estatuto': '[REAL]'},
-348622               {'id': 'ad0110',
-348623                'descricao': 'ancora TGLExt.BoostEDissipador.a_rotacao_e_menos_i_vezes_o_boost (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348624                             "(so' com os tres axiomas, conferido pelo motor)",
-348625                'onde': 'kf',
-348626                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.a_rotacao_e_menos_i_vezes_o_boost'],
-348627                'op': 'existe',
-348628                'estatuto': '[REAL]'},
-348629               {'id': 'ab0111',
-348630                'descricao': "ancora TGLExt.BoostEDissipador.as_rotacoes_fecham_com_o_sinal_oposto (BoostEDissipador): a bandeira e' verdadeira",
-348631                'onde': 'kf',
-348632                'caminho': ['ext_boostedissipador_412_0012'],
-348633                'op': 'verdadeiro',
-348634                'estatuto': '[REAL]'},
-348635               {'id': 'ad0111',
-348636                'descricao': 'ancora TGLExt.BoostEDissipador.as_rotacoes_fecham_com_o_sinal_oposto (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348637                             "(so' com os tres axiomas, conferido pelo motor)",
-348638                'onde': 'kf',
-348639                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.as_rotacoes_fecham_com_o_sinal_oposto'],
-348640                'op': 'existe',
-348641                'estatuto': '[REAL]'},
-348642               {'id': 'ab0112',
-348643                'descricao': "ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_e_dilatacao_vezes_boost (BoostEDissipador): a bandeira e' verdadeira",
-348644                'onde': 'kf',
-348645                'caminho': ['ext_boostedissipador_412_0015'],
-348646                'op': 'verdadeiro',
-348647                'estatuto': '[REAL]'},
-348648               {'id': 'ad0112',
-348649                'descricao': 'ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_e_dilatacao_vezes_boost (BoostEDissipador): a declaracao esta no relatorio de '
-348650                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348651                'onde': 'kf',
-348652                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.o_fluxo_do_lock_e_dilatacao_vezes_boost'],
-348653                'op': 'existe',
-348654                'estatuto': '[REAL]'},
-348655               {'id': 'ab0113',
-348656                'descricao': "ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_no_nome_do_eixo_z (BoostEDissipador): a bandeira e' verdadeira",
-348657                'onde': 'kf',
-348658                'caminho': ['ext_boostedissipador_412_0016'],
-348659                'op': 'verdadeiro',
-348660                'estatuto': '[REAL]'},
-348661               {'id': 'ad0113',
-348662                'descricao': 'ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_no_nome_do_eixo_z (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348663                             "(so' com os tres axiomas, conferido pelo motor)",
-348664                'onde': 'kf',
-348665                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.o_fluxo_do_lock_no_nome_do_eixo_z'],
-348666                'op': 'existe',
-348667                'estatuto': '[REAL]'},
-348668               {'id': 'ab0114',
-348669                'descricao': "ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_preserva_a_forma_a_menos_da_dilatacao (BoostEDissipador): a bandeira e' verdadeira",
-348670                'onde': 'kf',
-348671                'caminho': ['ext_boostedissipador_412_0017'],
-348672                'op': 'verdadeiro',
-348673                'estatuto': '[REAL]'},
-348674               {'id': 'ad0114',
-348675                'descricao': 'ancora TGLExt.BoostEDissipador.o_fluxo_do_lock_preserva_a_forma_a_menos_da_dilatacao (BoostEDissipador): a declaracao esta no '
-348676                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348677                'onde': 'kf',
-348678                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.o_fluxo_do_lock_preserva_a_forma_a_menos_da_dilatacao'],
-348679                'op': 'existe',
-348680                'estatuto': '[REAL]'},
-348681               {'id': 'ab0115',
-348682                'descricao': "ancora TGLExt.BoostEDissipador.o_gerador_de_boost_tem_quadrado_um (BoostEDissipador): a bandeira e' verdadeira",
-348683                'onde': 'kf',
-348684                'caminho': ['ext_boostedissipador_412_0018'],
-348685                'op': 'verdadeiro',
-348686                'estatuto': '[REAL]'},
-348687               {'id': 'ad0115',
-348688                'descricao': 'ancora TGLExt.BoostEDissipador.o_gerador_de_boost_tem_quadrado_um (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348689                             "(so' com os tres axiomas, conferido pelo motor)",
-348690                'onde': 'kf',
-348691                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.o_gerador_de_boost_tem_quadrado_um'],
-348692                'op': 'existe',
-348693                'estatuto': '[REAL]'},
-348694               {'id': 'ab0116',
-348695                'descricao': "ancora TGLExt.BoostEDissipador.o_gerador_de_boost_tem_traco_zero (BoostEDissipador): a bandeira e' verdadeira",
-348696                'onde': 'kf',
-348697                'caminho': ['ext_boostedissipador_412_0019'],
-348698                'op': 'verdadeiro',
-348699                'estatuto': '[REAL]'},
-348700               {'id': 'ad0116',
-348701                'descricao': 'ancora TGLExt.BoostEDissipador.o_gerador_de_boost_tem_traco_zero (BoostEDissipador): a declaracao esta no relatorio de axiomas '
-348702                             "(so' com os tres axiomas, conferido pelo motor)",
-348703                'onde': 'kf',
-348704                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.o_gerador_de_boost_tem_traco_zero'],
-348705                'op': 'existe',
-348706                'estatuto': '[REAL]'},
-348707               {'id': 'ab0117',
-348708                'descricao': "ancora TGLExt.BoostEDissipador.os_boosts_fecham_com_o_sinal_de_lorentz (BoostEDissipador): a bandeira e' verdadeira",
-348709                'onde': 'kf',
-348710                'caminho': ['ext_boostedissipador_412_0020'],
-348711                'op': 'verdadeiro',
-348712                'estatuto': '[REAL]'},
-348713               {'id': 'ad0117',
-348714                'descricao': 'ancora TGLExt.BoostEDissipador.os_boosts_fecham_com_o_sinal_de_lorentz (BoostEDissipador): a declaracao esta no relatorio de '
-348715                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348716                'onde': 'kf',
-348717                'caminho': ['axiom_report', 'TGLExt.BoostEDissipador.os_boosts_fecham_com_o_sinal_de_lorentz'],
-348718                'op': 'existe',
-348719                'estatuto': '[REAL]'},
-348720               {'id': 'ab0118',
-348721                'descricao': "ancora TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado (OParFixaORelogio): a bandeira e' verdadeira",
-348722                'onde': 'kf',
-348723                'caminho': ['ext_oparfixaorelogio_412_0001'],
-348724                'op': 'verdadeiro',
-348725                'estatuto': '[REAL]'},
-348726               {'id': 'ad0118',
-348727                'descricao': 'ancora TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado (OParFixaORelogio): a declaracao esta no '
-348728                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348729                'onde': 'kf',
-348730                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado'],
-348731                'op': 'existe',
-348732                'estatuto': '[REAL]'},
-348733               {'id': 'ab0119',
-348734                'descricao': "ancora TGLExt.OParFixaORelogio.fases_iguais_em_todo_tempo_tem_a_mesma_frequencia (OParFixaORelogio): a bandeira e' verdadeira",
-348735                'onde': 'kf',
-348736                'caminho': ['ext_oparfixaorelogio_412_0002'],
-348737                'op': 'verdadeiro',
-348738                'estatuto': '[REAL]'},
-348739               {'id': 'ad0119',
-348740                'descricao': 'ancora TGLExt.OParFixaORelogio.fases_iguais_em_todo_tempo_tem_a_mesma_frequencia (OParFixaORelogio): a declaracao esta no '
-348741                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348742                'onde': 'kf',
-348743                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.fases_iguais_em_todo_tempo_tem_a_mesma_frequencia'],
-348744                'op': 'existe',
-348745                'estatuto': '[REAL]'},
-348746               {'id': 'ab0120',
-348747                'descricao': "ancora TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos (OParFixaORelogio): a bandeira e' verdadeira",
-348748                'onde': 'kf',
-348749                'caminho': ['ext_oparfixaorelogio_412_0003'],
-348750                'op': 'verdadeiro',
-348751                'estatuto': '[REAL]'},
-348752               {'id': 'ad0120',
-348753                'descricao': 'ancora TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos (OParFixaORelogio): a declaracao esta no relatorio de '
-348754                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348755                'onde': 'kf',
-348756                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos'],
-348757                'op': 'existe',
-348758                'estatuto': '[REAL]'},
-348759               {'id': 'ab0121',
-348760                'descricao': "ancora TGLExt.OParFixaORelogio.o_par_fixa_o_relogio (OParFixaORelogio): a bandeira e' verdadeira",
-348761                'onde': 'kf',
-348762                'caminho': ['ext_oparfixaorelogio_412_0005'],
-348763                'op': 'verdadeiro',
-348764                'estatuto': '[REAL]'},
-348765               {'id': 'ad0121',
-348766                'descricao': "ancora TGLExt.OParFixaORelogio.o_par_fixa_o_relogio (OParFixaORelogio): a declaracao esta no relatorio de axiomas (so' com os tres "
-348767                             'axiomas, conferido pelo motor)',
-348768                'onde': 'kf',
-348769                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.o_par_fixa_o_relogio'],
-348770                'op': 'existe',
-348771                'estatuto': '[REAL]'},
-348772               {'id': 'ab0122',
-348773                'descricao': "ancora TGLExt.OParFixaORelogio.o_relogio_do_estado_que_nao_distingue_e_parado (OParFixaORelogio): a bandeira e' verdadeira",
-348774                'onde': 'kf',
-348775                'caminho': ['ext_oparfixaorelogio_412_0006'],
-348776                'op': 'verdadeiro',
-348777                'estatuto': '[REAL]'},
-348778               {'id': 'ad0122',
-348779                'descricao': 'ancora TGLExt.OParFixaORelogio.o_relogio_do_estado_que_nao_distingue_e_parado (OParFixaORelogio): a declaracao esta no relatorio '
-348780                             "de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348781                'onde': 'kf',
-348782                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.o_relogio_do_estado_que_nao_distingue_e_parado'],
-348783                'op': 'existe',
-348784                'estatuto': '[REAL]'},
-348785               {'id': 'ab0123',
-348786                'descricao': "ancora TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue (OParFixaORelogio): a bandeira e' verdadeira",
-348787                'onde': 'kf',
-348788                'caminho': ['ext_oparfixaorelogio_412_0007'],
-348789                'op': 'verdadeiro',
-348790                'estatuto': '[REAL]'},
-348791               {'id': 'ad0123',
-348792                'descricao': 'ancora TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue (OParFixaORelogio): a declaracao esta no '
-348793                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348794                'onde': 'kf',
-348795                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue'],
-348796                'op': 'existe',
-348797                'estatuto': '[REAL]'},
-348798               {'id': 'ab0124',
-348799                'descricao': "ancora TGLExt.OParFixaORelogio.pesos_proporcionais_dao_o_mesmo_relogio (OParFixaORelogio): a bandeira e' verdadeira",
-348800                'onde': 'kf',
-348801                'caminho': ['ext_oparfixaorelogio_412_0008'],
-348802                'op': 'verdadeiro',
-348803                'estatuto': '[REAL]'},
-348804               {'id': 'ad0124',
-348805                'descricao': 'ancora TGLExt.OParFixaORelogio.pesos_proporcionais_dao_o_mesmo_relogio (OParFixaORelogio): a declaracao esta no relatorio de '
-348806                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348807                'onde': 'kf',
-348808                'caminho': ['axiom_report', 'TGLExt.OParFixaORelogio.pesos_proporcionais_dao_o_mesmo_relogio'],
-348809                'op': 'existe',
-348810                'estatuto': '[REAL]'},
-348811               {'id': 'ab0125',
-348812                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.a_trava_e_o_estado_do_custo (OHamiltonianoOcultoEOCusto): a bandeira e' verdadeira",
-348813                'onde': 'kf',
-348814                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0001'],
-348815                'op': 'verdadeiro',
-348816                'estatuto': '[REAL]'},
-348817               {'id': 'ad0125',
-348818                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.a_trava_e_o_estado_do_custo (OHamiltonianoOcultoEOCusto): a declaracao esta no relatorio '
-348819                             "de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348820                'onde': 'kf',
-348821                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.a_trava_e_o_estado_do_custo'],
-348822                'op': 'existe',
-348823                'estatuto': '[REAL]'},
-348824               {'id': 'ab0126',
-348825                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_gap_do_relogio_da_trava (OHamiltonianoOcultoEOCusto): a bandeira e' verdadeira",
-348826                'onde': 'kf',
-348827                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0002'],
-348828                'op': 'verdadeiro',
-348829                'estatuto': '[REAL]'},
-348830               {'id': 'ad0126',
-348831                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_gap_do_relogio_da_trava (OHamiltonianoOcultoEOCusto): a declaracao esta no relatorio de '
-348832                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348833                'onde': 'kf',
-348834                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_gap_do_relogio_da_trava'],
-348835                'op': 'existe',
-348836                'estatuto': '[REAL]'},
-348837               {'id': 'ab0127',
-348838                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_hamiltoniano_oculto_da_trava_e_o_custo (OHamiltonianoOcultoEOCusto): a bandeira e' "
-348839                             'verdadeira',
-348840                'onde': 'kf',
-348841                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0003'],
-348842                'op': 'verdadeiro',
-348843                'estatuto': '[REAL]'},
-348844               {'id': 'ad0127',
-348845                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_hamiltoniano_oculto_da_trava_e_o_custo (OHamiltonianoOcultoEOCusto): a declaracao esta '
-348846                             "no relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348847                'onde': 'kf',
-348848                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_hamiltoniano_oculto_da_trava_e_o_custo'],
-348849                'op': 'existe',
-348850                'estatuto': '[REAL]'},
-348851               {'id': 'ab0128',
-348852                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_if_e_deixado_parado_pelo_relogio (OHamiltonianoOcultoEOCusto): a bandeira e' verdadeira",
-348853                'onde': 'kf',
-348854                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0004'],
-348855                'op': 'verdadeiro',
-348856                'estatuto': '[REAL]'},
-348857               {'id': 'ad0128',
-348858                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_if_e_deixado_parado_pelo_relogio (OHamiltonianoOcultoEOCusto): a declaracao esta no '
-348859                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348860                'onde': 'kf',
-348861                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_if_e_deixado_parado_pelo_relogio'],
-348862                'op': 'existe',
-348863                'estatuto': '[REAL]'},
-348864               {'id': 'ab0129',
-348865                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_nome_fica_parado (OHamiltonianoOcultoEOCusto): a bandeira e' verdadeira",
-348866                'onde': 'kf',
-348867                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0005'],
-348868                'op': 'verdadeiro',
-348869                'estatuto': '[REAL]'},
-348870               {'id': 'ad0129',
-348871                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_nome_fica_parado (OHamiltonianoOcultoEOCusto): a declaracao esta no relatorio de '
-348872                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-348873                'onde': 'kf',
-348874                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_nome_fica_parado'],
-348875                'op': 'existe',
-348876                'estatuto': '[REAL]'},
-348877               {'id': 'ab0130',
-348878                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_operador_do_custo_e_a_matriz_do_custo (OHamiltonianoOcultoEOCusto): a bandeira e' "
-348879                             'verdadeira',
-348880                'onde': 'kf',
-348881                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0006'],
-348882                'op': 'verdadeiro',
-348883                'estatuto': '[REAL]'},
-348884               {'id': 'ad0130',
-348885                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_operador_do_custo_e_a_matriz_do_custo (OHamiltonianoOcultoEOCusto): a declaracao esta '
-348886                             "no relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348887                'onde': 'kf',
-348888                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_operador_do_custo_e_a_matriz_do_custo'],
-348889                'op': 'existe',
-348890                'estatuto': '[REAL]'},
-348891               {'id': 'ab0131',
-348892                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_que_o_relogio_da_trava_deixa_parado (OHamiltonianoOcultoEOCusto): a bandeira e' "
-348893                             'verdadeira',
-348894                'onde': 'kf',
-348895                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0007'],
-348896                'op': 'verdadeiro',
-348897                'estatuto': '[REAL]'},
-348898               {'id': 'ad0131',
-348899                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_que_o_relogio_da_trava_deixa_parado (OHamiltonianoOcultoEOCusto): a declaracao esta no '
-348900                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348901                'onde': 'kf',
-348902                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_que_o_relogio_da_trava_deixa_parado'],
-348903                'op': 'existe',
-348904                'estatuto': '[REAL]'},
-348905               {'id': 'ab0132',
-348906                'descricao': "ancora TGLExt.OHamiltonianoOcultoEOCusto.o_que_tem_o_mesmo_custo_nao_gira (OHamiltonianoOcultoEOCusto): a bandeira e' verdadeira",
-348907                'onde': 'kf',
-348908                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0008'],
-348909                'op': 'verdadeiro',
-348910                'estatuto': '[REAL]'},
-348911               {'id': 'ad0132',
-348912                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_que_tem_o_mesmo_custo_nao_gira (OHamiltonianoOcultoEOCusto): a declaracao esta no '
-348913                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348914                'onde': 'kf',
-348915                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_que_tem_o_mesmo_custo_nao_gira'],
-348916                'op': 'existe',
-348917                'estatuto': '[REAL]'},
-348918               {'id': 'ab0133',
-348919                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_relogio_da_trava_gira_com_a_diferenca_de_custo (OHamiltonianoOcultoEOCusto): a bandeira '
-348920                             "e' verdadeira",
-348921                'onde': 'kf',
-348922                'caminho': ['ext_ohamiltonianoocultoeocusto_412_0009'],
-348923                'op': 'verdadeiro',
-348924                'estatuto': '[REAL]'},
-348925               {'id': 'ad0133',
-348926                'descricao': 'ancora TGLExt.OHamiltonianoOcultoEOCusto.o_relogio_da_trava_gira_com_a_diferenca_de_custo (OHamiltonianoOcultoEOCusto): a '
-348927                             "declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348928                'onde': 'kf',
-348929                'caminho': ['axiom_report', 'TGLExt.OHamiltonianoOcultoEOCusto.o_relogio_da_trava_gira_com_a_diferenca_de_custo'],
-348930                'op': 'existe',
-348931                'estatuto': '[REAL]'},
-348932               {'id': 'ab0134',
-348933                'descricao': "ancora TGLExt.OTestemunhoDeTakesakiEmCasa.a_esperanca_existe_sem_importar (OTestemunhoDeTakesakiEmCasa): a bandeira e' verdadeira",
-348934                'onde': 'kf',
-348935                'caminho': ['ext_otestemunhodetakesakiemcasa_412_0001'],
-348936                'op': 'verdadeiro',
-348937                'estatuto': '[REAL]'},
-348938               {'id': 'ad0134',
-348939                'descricao': 'ancora TGLExt.OTestemunhoDeTakesakiEmCasa.a_esperanca_existe_sem_importar (OTestemunhoDeTakesakiEmCasa): a declaracao esta no '
-348940                             "relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348941                'onde': 'kf',
-348942                'caminho': ['axiom_report', 'TGLExt.OTestemunhoDeTakesakiEmCasa.a_esperanca_existe_sem_importar'],
-348943                'op': 'existe',
-348944                'estatuto': '[REAL]'},
-348945               {'id': 'ab0135',
-348946                'descricao': "ancora TGLExt.OTestemunhoDeTakesakiEmCasa.o_testemunho_de_takesaki_esta_em_casa (OTestemunhoDeTakesakiEmCasa): a bandeira e' "
-348947                             'verdadeira',
-348948                'onde': 'kf',
-348949                'caminho': ['ext_otestemunhodetakesakiemcasa_412_0002'],
-348950                'op': 'verdadeiro',
-348951                'estatuto': '[REAL]'},
-348952               {'id': 'ad0135',
-348953                'descricao': 'ancora TGLExt.OTestemunhoDeTakesakiEmCasa.o_testemunho_de_takesaki_esta_em_casa (OTestemunhoDeTakesakiEmCasa): a declaracao esta '
-348954                             "no relatorio de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348955                'onde': 'kf',
-348956                'caminho': ['axiom_report', 'TGLExt.OTestemunhoDeTakesakiEmCasa.o_testemunho_de_takesaki_esta_em_casa'],
-348957                'op': 'existe',
-348958                'estatuto': '[REAL]'},
-348959               {'id': 'ab0136',
-348960                'descricao': "ancora Vinculo.Controles.a_borda_como_conjunto_nao_determina (TipoIIIControles): a bandeira e' verdadeira",
-348961                'onde': 'kf',
-348962                'caminho': ['ext_tipoiiicontroles_412_0002'],
-348963                'op': 'verdadeiro',
-348964                'estatuto': '[REAL]'},
-348965               {'id': 'ad0136',
-348966                'descricao': "ancora Vinculo.Controles.a_borda_como_conjunto_nao_determina (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-348967                             'com os tres axiomas, conferido pelo motor)',
-348968                'onde': 'kf',
-348969                'caminho': ['axiom_report', 'Vinculo.Controles.a_borda_como_conjunto_nao_determina'],
-348970                'op': 'existe',
-348971                'estatuto': '[REAL]'},
-348972               {'id': 'ab0137',
-348973                'descricao': "ancora Vinculo.Controles.a_borda_determina_a_transformacao_afim (TipoIIIControles): a bandeira e' verdadeira",
-348974                'onde': 'kf',
-348975                'caminho': ['ext_tipoiiicontroles_412_0003'],
-348976                'op': 'verdadeiro',
-348977                'estatuto': '[REAL]'},
-348978               {'id': 'ad0137',
-348979                'descricao': "ancora Vinculo.Controles.a_borda_determina_a_transformacao_afim (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-348980                             'com os tres axiomas, conferido pelo motor)',
-348981                'onde': 'kf',
-348982                'caminho': ['axiom_report', 'Vinculo.Controles.a_borda_determina_a_transformacao_afim'],
-348983                'op': 'existe',
-348984                'estatuto': '[REAL]'},
-348985               {'id': 'ab0138',
-348986                'descricao': "ancora Vinculo.Controles.a_cunha_de_todo_observador_cumpre_o_criterio_do_nucleo (TipoIIIControles): a bandeira e' verdadeira",
-348987                'onde': 'kf',
-348988                'caminho': ['ext_tipoiiicontroles_412_0004'],
-348989                'op': 'verdadeiro',
-348990                'estatuto': '[REAL]'},
-348991               {'id': 'ad0138',
-348992                'descricao': 'ancora Vinculo.Controles.a_cunha_de_todo_observador_cumpre_o_criterio_do_nucleo (TipoIIIControles): a declaracao esta no relatorio '
-348993                             "de axiomas (so' com os tres axiomas, conferido pelo motor)",
-348994                'onde': 'kf',
-348995                'caminho': ['axiom_report', 'Vinculo.Controles.a_cunha_de_todo_observador_cumpre_o_criterio_do_nucleo'],
-348996                'op': 'existe',
-348997                'estatuto': '[REAL]'},
-348998               {'id': 'ab0139',
-348999                'descricao': "ancora Vinculo.Controles.a_leitura_vale_para_todo_real (TipoIIIControles): a bandeira e' verdadeira",
-349000                'onde': 'kf',
-349001                'caminho': ['ext_tipoiiicontroles_412_0006'],
-349002                'op': 'verdadeiro',
-349003                'estatuto': '[REAL]'},
-349004               {'id': 'ad0139',
-349005                'descricao': "ancora Vinculo.Controles.a_leitura_vale_para_todo_real (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' com os "
-349006                             'tres axiomas, conferido pelo motor)',
-349007                'onde': 'kf',
-349008                'caminho': ['axiom_report', 'Vinculo.Controles.a_leitura_vale_para_todo_real'],
-349009                'op': 'existe',
-349010                'estatuto': '[REAL]'},
-349011               {'id': 'ab0140',
-349012                'descricao': "ancora Vinculo.Controles.a_luz_na_cunha_cumpre_o_criterio_do_nucleo (TipoIIIControles): a bandeira e' verdadeira",
-349013                'onde': 'kf',
-349014                'caminho': ['ext_tipoiiicontroles_412_0007'],
-349015                'op': 'verdadeiro',
-349016                'estatuto': '[REAL]'},
-349017               {'id': 'ad0140',
-349018                'descricao': 'ancora Vinculo.Controles.a_luz_na_cunha_cumpre_o_criterio_do_nucleo (TipoIIIControles): a declaracao esta no relatorio de axiomas '
-349019                             "(so' com os tres axiomas, conferido pelo motor)",
-349020                'onde': 'kf',
-349021                'caminho': ['axiom_report', 'Vinculo.Controles.a_luz_na_cunha_cumpre_o_criterio_do_nucleo'],
-349022                'op': 'existe',
-349023                'estatuto': '[REAL]'},
-349024               {'id': 'ab0141',
-349025                'descricao': "ancora Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio (TipoIIIControles): a bandeira e' verdadeira",
-349026                'onde': 'kf',
-349027                'caminho': ['ext_tipoiiicontroles_412_0008'],
-349028                'op': 'verdadeiro',
-349029                'estatuto': '[REAL]'},
-349030               {'id': 'ad0141',
-349031                'descricao': "ancora Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-349032                             'com os tres axiomas, conferido pelo motor)',
-349033                'onde': 'kf',
-349034                'caminho': ['axiom_report', 'Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio'],
-349035                'op': 'existe',
-349036                'estatuto': '[REAL]'},
-349037               {'id': 'ab0142',
-349038                'descricao': "ancora Vinculo.Controles.boosts_de_parametros_diferentes_sao_diferentes (TipoIIIControles): a bandeira e' verdadeira",
-349039                'onde': 'kf',
-349040                'caminho': ['ext_tipoiiicontroles_412_0010'],
-349041                'op': 'verdadeiro',
-349042                'estatuto': '[REAL]'},
-349043               {'id': 'ad0142',
-349044                'descricao': 'ancora Vinculo.Controles.boosts_de_parametros_diferentes_sao_diferentes (TipoIIIControles): a declaracao esta no relatorio de '
-349045                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349046                'onde': 'kf',
-349047                'caminho': ['axiom_report', 'Vinculo.Controles.boosts_de_parametros_diferentes_sao_diferentes'],
-349048                'op': 'existe',
-349049                'estatuto': '[REAL]'},
-349050               {'id': 'ab0143',
-349051                'descricao': "ancora Vinculo.Controles.dois_observadores_iguais_na_borda_sao_o_mesmo (TipoIIIControles): a bandeira e' verdadeira",
-349052                'onde': 'kf',
-349053                'caminho': ['ext_tipoiiicontroles_412_0011'],
-349054                'op': 'verdadeiro',
-349055                'estatuto': '[REAL]'},
-349056               {'id': 'ad0143',
-349057                'descricao': 'ancora Vinculo.Controles.dois_observadores_iguais_na_borda_sao_o_mesmo (TipoIIIControles): a declaracao esta no relatorio de '
-349058                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349059                'onde': 'kf',
-349060                'caminho': ['axiom_report', 'Vinculo.Controles.dois_observadores_iguais_na_borda_sao_o_mesmo'],
-349061                'op': 'existe',
-349062                'estatuto': '[REAL]'},
-349063               {'id': 'ab0144',
-349064                'descricao': "ancora Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator (TipoIIIControles): a bandeira e' verdadeira",
-349065                'onde': 'kf',
-349066                'caminho': ['ext_tipoiiicontroles_412_0012'],
-349067                'op': 'verdadeiro',
-349068                'estatuto': '[REAL]'},
-349069               {'id': 'ad0144',
-349070                'descricao': 'ancora Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator (TipoIIIControles): a declaracao esta no relatorio de '
-349071                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349072                'onde': 'kf',
-349073                'caminho': ['axiom_report', 'Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator'],
-349074                'op': 'existe',
-349075                'estatuto': '[REAL]'},
-349076               {'id': 'ab0145',
-349077                'descricao': "ancora Vinculo.Controles.ha_realizacao_na_cunha (TipoIIIControles): a bandeira e' verdadeira",
-349078                'onde': 'kf',
-349079                'caminho': ['ext_tipoiiicontroles_412_0013'],
-349080                'op': 'verdadeiro',
-349081                'estatuto': '[REAL]'},
-349082               {'id': 'ad0145',
-349083                'descricao': "ancora Vinculo.Controles.ha_realizacao_na_cunha (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' com os tres "
-349084                             'axiomas, conferido pelo motor)',
-349085                'onde': 'kf',
-349086                'caminho': ['axiom_report', 'Vinculo.Controles.ha_realizacao_na_cunha'],
-349087                'op': 'existe',
-349088                'estatuto': '[REAL]'},
-349089               {'id': 'ab0146',
-349090                'descricao': "ancora Vinculo.Controles.marca_do_estado_na_lingua_do_criterio (TipoIIIControles): a bandeira e' verdadeira",
-349091                'onde': 'kf',
-349092                'caminho': ['ext_tipoiiicontroles_412_0014'],
-349093                'op': 'verdadeiro',
-349094                'estatuto': '[REAL]'},
-349095               {'id': 'ad0146',
-349096                'descricao': "ancora Vinculo.Controles.marca_do_estado_na_lingua_do_criterio (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-349097                             'com os tres axiomas, conferido pelo motor)',
-349098                'onde': 'kf',
-349099                'caminho': ['axiom_report', 'Vinculo.Controles.marca_do_estado_na_lingua_do_criterio'],
-349100                'op': 'existe',
-349101                'estatuto': '[REAL]'},
-349102               {'id': 'ab0147',
-349103                'descricao': "ancora Vinculo.Controles.marca_do_estado_no_certificado_fisico (TipoIIIControles): a bandeira e' verdadeira",
-349104                'onde': 'kf',
-349105                'caminho': ['ext_tipoiiicontroles_412_0015'],
-349106                'op': 'verdadeiro',
-349107                'estatuto': '[REAL]'},
-349108               {'id': 'ad0147',
-349109                'descricao': "ancora Vinculo.Controles.marca_do_estado_no_certificado_fisico (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-349110                             'com os tres axiomas, conferido pelo motor)',
-349111                'onde': 'kf',
-349112                'caminho': ['axiom_report', 'Vinculo.Controles.marca_do_estado_no_certificado_fisico'],
-349113                'op': 'existe',
-349114                'estatuto': '[REAL]'},
-349115               {'id': 'ab0148',
-349116                'descricao': "ancora Vinculo.Controles.o_boost_nao_age_por_escalar_no_tempo_um (TipoIIIControles): a bandeira e' verdadeira",
-349117                'onde': 'kf',
-349118                'caminho': ['ext_tipoiiicontroles_412_0017'],
-349119                'op': 'verdadeiro',
-349120                'estatuto': '[REAL]'},
-349121               {'id': 'ad0148',
-349122                'descricao': 'ancora Vinculo.Controles.o_boost_nao_age_por_escalar_no_tempo_um (TipoIIIControles): a declaracao esta no relatorio de axiomas '
-349123                             "(so' com os tres axiomas, conferido pelo motor)",
-349124                'onde': 'kf',
-349125                'caminho': ['axiom_report', 'Vinculo.Controles.o_boost_nao_age_por_escalar_no_tempo_um'],
-349126                'op': 'existe',
-349127                'estatuto': '[REAL]'},
-349128               {'id': 'ab0149',
-349129                'descricao': "ancora Vinculo.Controles.o_cisalhamento_nao_e_afim (TipoIIIControles): a bandeira e' verdadeira",
-349130                'onde': 'kf',
-349131                'caminho': ['ext_tipoiiicontroles_412_0020'],
-349132                'op': 'verdadeiro',
-349133                'estatuto': '[REAL]'},
-349134               {'id': 'ad0149',
-349135                'descricao': "ancora Vinculo.Controles.o_cisalhamento_nao_e_afim (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' com os tres "
-349136                             'axiomas, conferido pelo motor)',
-349137                'onde': 'kf',
-349138                'caminho': ['axiom_report', 'Vinculo.Controles.o_cisalhamento_nao_e_afim'],
-349139                'op': 'existe',
-349140                'estatuto': '[REAL]'},
-349141               {'id': 'ab0150',
-349142                'descricao': "ancora Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio (TipoIIIControles): a bandeira e' verdadeira",
-349143                'onde': 'kf',
-349144                'caminho': ['ext_tipoiiicontroles_412_0022'],
-349145                'op': 'verdadeiro',
-349146                'estatuto': '[REAL]'},
-349147               {'id': 'ad0150',
-349148                'descricao': "ancora Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' com "
-349149                             'os tres axiomas, conferido pelo motor)',
-349150                'onde': 'kf',
-349151                'caminho': ['axiom_report', 'Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio'],
-349152                'op': 'existe',
-349153                'estatuto': '[REAL]'},
-349154               {'id': 'ab0151',
-349155                'descricao': "ancora Vinculo.Controles.o_fluxo_e_a_conjugacao_de_tomita_sao_unicos (TipoIIIControles): a bandeira e' verdadeira",
-349156                'onde': 'kf',
-349157                'caminho': ['ext_tipoiiicontroles_412_0024'],
-349158                'op': 'verdadeiro',
-349159                'estatuto': '[REAL]'},
-349160               {'id': 'ad0151',
-349161                'descricao': 'ancora Vinculo.Controles.o_fluxo_e_a_conjugacao_de_tomita_sao_unicos (TipoIIIControles): a declaracao esta no relatorio de axiomas '
-349162                             "(so' com os tres axiomas, conferido pelo motor)",
-349163                'onde': 'kf',
-349164                'caminho': ['axiom_report', 'Vinculo.Controles.o_fluxo_e_a_conjugacao_de_tomita_sao_unicos'],
-349165                'op': 'existe',
-349166                'estatuto': '[REAL]'},
-349167               {'id': 'ab0152',
-349168                'descricao': "ancora Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre (TipoIIIControles): a bandeira e' verdadeira",
-349169                'onde': 'kf',
-349170                'caminho': ['ext_tipoiiicontroles_412_0027'],
-349171                'op': 'verdadeiro',
-349172                'estatuto': '[REAL]'},
-349173               {'id': 'ad0152',
-349174                'descricao': "ancora Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre (TipoIIIControles): a declaracao esta no relatorio de axiomas (so' "
-349175                             'com os tres axiomas, conferido pelo motor)',
-349176                'onde': 'kf',
-349177                'caminho': ['axiom_report', 'Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre'],
-349178                'op': 'existe',
-349179                'estatuto': '[REAL]'},
-349180               {'id': 'ab0153',
-349181                'descricao': "ancora Vinculo.Controles.todo_boost_da_cunha_leva_a_borda_nela_mesma (TipoIIIControles): a bandeira e' verdadeira",
-349182                'onde': 'kf',
-349183                'caminho': ['ext_tipoiiicontroles_412_0029'],
-349184                'op': 'verdadeiro',
-349185                'estatuto': '[REAL]'},
-349186               {'id': 'ad0153',
-349187                'descricao': 'ancora Vinculo.Controles.todo_boost_da_cunha_leva_a_borda_nela_mesma (TipoIIIControles): a declaracao esta no relatorio de axiomas '
-349188                             "(so' com os tres axiomas, conferido pelo motor)",
-349189                'onde': 'kf',
-349190                'caminho': ['axiom_report', 'Vinculo.Controles.todo_boost_da_cunha_leva_a_borda_nela_mesma'],
-349191                'op': 'existe',
-349192                'estatuto': '[REAL]'},
-349193               {'id': 'ab0154',
-349194                'descricao': "ancora Vinculo.Controles.um_so_numero_da_torre_le_o_vacuo (TipoIIIUmSoBoost): a bandeira e' verdadeira",
-349195                'onde': 'kf',
-349196                'caminho': ['ext_tipoiiiumsoboost_412_0003'],
-349197                'op': 'verdadeiro',
-349198                'estatuto': '[REAL]'},
-349199               {'id': 'ad0154',
-349200                'descricao': "ancora Vinculo.Controles.um_so_numero_da_torre_le_o_vacuo (TipoIIIUmSoBoost): a declaracao esta no relatorio de axiomas (so' com "
-349201                             'os tres axiomas, conferido pelo motor)',
-349202                'onde': 'kf',
-349203                'caminho': ['axiom_report', 'Vinculo.Controles.um_so_numero_da_torre_le_o_vacuo'],
-349204                'op': 'existe',
-349205                'estatuto': '[REAL]'},
-349206               {'id': 'ab0155',
-349207                'descricao': "ancora Vinculo.light_tower_horizon_observer (Classificacao): a bandeira e' verdadeira",
-349208                'onde': 'kf',
-349209                'caminho': ['ext_classificacao_412_0001'],
-349210                'op': 'verdadeiro',
-349211                'estatuto': '[REAL]'},
-349212               {'id': 'ad0155',
-349213                'descricao': "ancora Vinculo.light_tower_horizon_observer (Classificacao): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-349214                             'conferido pelo motor)',
-349215                'onde': 'kf',
-349216                'caminho': ['axiom_report', 'Vinculo.light_tower_horizon_observer'],
-349217                'op': 'existe',
-349218                'estatuto': '[REAL]'},
-349219               {'id': 'ab0156',
-349220                'descricao': "ancora Vinculo.maxwell_right_wedge_type_III1 (Classificacao): a bandeira e' verdadeira",
-349221                'onde': 'kf',
-349222                'caminho': ['ext_classificacao_412_0002'],
-349223                'op': 'verdadeiro',
-349224                'estatuto': '[REAL]'},
-349225               {'id': 'ad0156',
-349226                'descricao': "ancora Vinculo.maxwell_right_wedge_type_III1 (Classificacao): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-349227                             'conferido pelo motor)',
-349228                'onde': 'kf',
-349229                'caminho': ['axiom_report', 'Vinculo.maxwell_right_wedge_type_III1'],
-349230                'op': 'existe',
-349231                'estatuto': '[REAL]'},
-349232               {'id': 'ab0157',
-349233                'descricao': "ancora Vinculo.FockCharacters.fock_character_approximation (FockCharacters): a bandeira e' verdadeira",
-349234                'onde': 'kf',
-349235                'caminho': ['ext_fockcharacters_412_0001'],
-349236                'op': 'verdadeiro',
-349237                'estatuto': '[REAL]'},
-349238               {'id': 'ad0157',
-349239                'descricao': "ancora Vinculo.FockCharacters.fock_character_approximation (FockCharacters): a declaracao esta no relatorio de axiomas (so' com os "
-349240                             'tres axiomas, conferido pelo motor)',
-349241                'onde': 'kf',
-349242                'caminho': ['axiom_report', 'Vinculo.FockCharacters.fock_character_approximation'],
-349243                'op': 'existe',
-349244                'estatuto': '[REAL]'},
-349245               {'id': 'ab0158',
-349246                'descricao': "ancora K07.Horizon.TransportCenter.maxwell_observer_wedge_type_III1 (ObserverClassification): a bandeira e' verdadeira",
-349247                'onde': 'kf',
-349248                'caminho': ['ext_observerclassification_412_0001'],
-349249                'op': 'verdadeiro',
-349250                'estatuto': '[REAL]'},
-349251               {'id': 'ad0158',
-349252                'descricao': 'ancora K07.Horizon.TransportCenter.maxwell_observer_wedge_type_III1 (ObserverClassification): a declaracao esta no relatorio de '
-349253                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349254                'onde': 'kf',
-349255                'caminho': ['axiom_report', 'K07.Horizon.TransportCenter.maxwell_observer_wedge_type_III1'],
-349256                'op': 'existe',
-349257                'estatuto': '[REAL]'},
-349258               {'id': 'ab0159',
-349259                'descricao': "ancora K07.Horizon.TransportCenter.observer_base_center_scalar (ObserverClassification): a bandeira e' verdadeira",
-349260                'onde': 'kf',
-349261                'caminho': ['ext_observerclassification_412_0002'],
-349262                'op': 'verdadeiro',
-349263                'estatuto': '[REAL]'},
-349264               {'id': 'ad0159',
-349265                'descricao': 'ancora K07.Horizon.TransportCenter.observer_base_center_scalar (ObserverClassification): a declaracao esta no relatorio de axiomas '
-349266                             "(so' com os tres axiomas, conferido pelo motor)",
-349267                'onde': 'kf',
-349268                'caminho': ['axiom_report', 'K07.Horizon.TransportCenter.observer_base_center_scalar'],
-349269                'op': 'existe',
-349270                'estatuto': '[REAL]'},
-349271               {'id': 'ab0160',
-349272                'descricao': "ancora K07.Horizon.TransportCenter.observer_core_center_scalar (ObserverClassification): a bandeira e' verdadeira",
-349273                'onde': 'kf',
-349274                'caminho': ['ext_observerclassification_412_0003'],
-349275                'op': 'verdadeiro',
-349276                'estatuto': '[REAL]'},
-349277               {'id': 'ad0160',
-349278                'descricao': 'ancora K07.Horizon.TransportCenter.observer_core_center_scalar (ObserverClassification): a declaracao esta no relatorio de axiomas '
-349279                             "(so' com os tres axiomas, conferido pelo motor)",
-349280                'onde': 'kf',
-349281                'caminho': ['axiom_report', 'K07.Horizon.TransportCenter.observer_core_center_scalar'],
-349282                'op': 'existe',
-349283                'estatuto': '[REAL]'},
-349284               {'id': 'ab0161',
-349285                'descricao': "ancora K07.Horizon.TransportCenter.observer_vacuum_pair_tomita (ObserverClassification): a bandeira e' verdadeira",
-349286                'onde': 'kf',
-349287                'caminho': ['ext_observerclassification_412_0004'],
-349288                'op': 'verdadeiro',
-349289                'estatuto': '[REAL]'},
-349290               {'id': 'ad0161',
-349291                'descricao': 'ancora K07.Horizon.TransportCenter.observer_vacuum_pair_tomita (ObserverClassification): a declaracao esta no relatorio de axiomas '
-349292                             "(so' com os tres axiomas, conferido pelo motor)",
-349293                'onde': 'kf',
-349294                'caminho': ['axiom_report', 'K07.Horizon.TransportCenter.observer_vacuum_pair_tomita'],
-349295                'op': 'existe',
-349296                'estatuto': '[REAL]'},
-349297               {'id': 'ab0162',
-349298                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_all_fibres (PhysicalCoreCenter): a bandeira e' verdadeira",
-349299                'onde': 'kf',
-349300                'caminho': ['ext_physicalcorecenter_412_0004'],
-349301                'op': 'verdadeiro',
-349302                'estatuto': '[REAL]'},
-349303               {'id': 'ad0162',
-349304                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_all_fibres (PhysicalCoreCenter): a declaracao esta no relatorio de axiomas (so' com "
-349305                             'os tres axiomas, conferido pelo motor)',
-349306                'onde': 'kf',
-349307                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_commutes_all_fibres'],
-349308                'op': 'existe',
-349309                'estatuto': '[REAL]'},
-349310               {'id': 'ab0163',
-349311                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_boost (PhysicalCoreCenter): a bandeira e' verdadeira",
-349312                'onde': 'kf',
-349313                'caminho': ['ext_physicalcorecenter_412_0005'],
-349314                'op': 'verdadeiro',
-349315                'estatuto': '[REAL]'},
-349316               {'id': 'ad0163',
-349317                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_boost (PhysicalCoreCenter): a declaracao esta no relatorio de axiomas (so' com os "
-349318                             'tres axiomas, conferido pelo motor)',
-349319                'onde': 'kf',
-349320                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_commutes_boost'],
-349321                'op': 'existe',
-349322                'estatuto': '[REAL]'},
-349323               {'id': 'ab0164',
-349324                'descricao': "ancora K07.PhysicalCoreCenter.central_fibre_slice_scalar (PhysicalCoreCenter): a bandeira e' verdadeira",
-349325                'onde': 'kf',
-349326                'caminho': ['ext_physicalcorecenter_412_0006'],
-349327                'op': 'verdadeiro',
-349328                'estatuto': '[REAL]'},
-349329               {'id': 'ad0164',
-349330                'descricao': "ancora K07.PhysicalCoreCenter.central_fibre_slice_scalar (PhysicalCoreCenter): a declaracao esta no relatorio de axiomas (so' com "
-349331                             'os tres axiomas, conferido pelo motor)',
-349332                'onde': 'kf',
-349333                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_fibre_slice_scalar'],
-349334                'op': 'existe',
-349335                'estatuto': '[REAL]'},
-349336               {'id': 'ab0165',
-349337                'descricao': "ancora K07.PhysicalCoreCenter.commute_wedge_boost_scalar (PhysicalCoreCenter): a bandeira e' verdadeira",
-349338                'onde': 'kf',
-349339                'caminho': ['ext_physicalcorecenter_412_0007'],
-349340                'op': 'verdadeiro',
-349341                'estatuto': '[REAL]'},
-349342               {'id': 'ad0165',
-349343                'descricao': "ancora K07.PhysicalCoreCenter.commute_wedge_boost_scalar (PhysicalCoreCenter): a declaracao esta no relatorio de axiomas (so' com "
-349344                             'os tres axiomas, conferido pelo motor)',
-349345                'onde': 'kf',
-349346                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.commute_wedge_boost_scalar'],
-349347                'op': 'existe',
-349348                'estatuto': '[REAL]'},
-349349               {'id': 'ab0166',
-349350                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_character (PhysicalCoreFactor): a bandeira e' verdadeira",
-349351                'onde': 'kf',
-349352                'caminho': ['ext_physicalcorefactor_412_0001'],
-349353                'op': 'verdadeiro',
-349354                'estatuto': '[REAL]'},
-349355               {'id': 'ad0166',
-349356                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_character (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas (so' com "
-349357                             'os tres axiomas, conferido pelo motor)',
-349358                'onde': 'kf',
-349359                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_commutes_character'],
-349360                'op': 'existe',
-349361                'estatuto': '[REAL]'},
-349362               {'id': 'ab0167',
-349363                'descricao': "ancora K07.PhysicalCoreCenter.coefficientOp_tendsto_character (PhysicalCoreFactor): a bandeira e' verdadeira",
-349364                'onde': 'kf',
-349365                'caminho': ['ext_physicalcorefactor_412_0002'],
-349366                'op': 'verdadeiro',
-349367                'estatuto': '[REAL]'},
-349368               {'id': 'ad0167',
-349369                'descricao': "ancora K07.PhysicalCoreCenter.coefficientOp_tendsto_character (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas (so' "
-349370                             'com os tres axiomas, conferido pelo motor)',
-349371                'onde': 'kf',
-349372                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.coefficientOp_tendsto_character'],
-349373                'op': 'existe',
-349374                'estatuto': '[REAL]'},
-349375               {'id': 'ab0168',
-349376                'descricao': "ancora K07.PhysicalCoreCenter.physical_core_center_eq_scalars (PhysicalCoreFactor): a bandeira e' verdadeira",
-349377                'onde': 'kf',
-349378                'caminho': ['ext_physicalcorefactor_412_0004'],
-349379                'op': 'verdadeiro',
-349380                'estatuto': '[REAL]'},
-349381               {'id': 'ad0168',
-349382                'descricao': "ancora K07.PhysicalCoreCenter.physical_core_center_eq_scalars (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas (so' "
-349383                             'com os tres axiomas, conferido pelo motor)',
-349384                'onde': 'kf',
-349385                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.physical_core_center_eq_scalars'],
-349386                'op': 'existe',
-349387                'estatuto': '[REAL]'},
-349388               {'id': 'ab0169',
-349389                'descricao': "ancora K07.PhysicalCoreCenter.physical_core_center_from_boost_characters (PhysicalCoreFactor): a bandeira e' verdadeira",
-349390                'onde': 'kf',
-349391                'caminho': ['ext_physicalcorefactor_412_0005'],
-349392                'op': 'verdadeiro',
-349393                'estatuto': '[REAL]'},
-349394               {'id': 'ad0169',
-349395                'descricao': 'ancora K07.PhysicalCoreCenter.physical_core_center_from_boost_characters (PhysicalCoreFactor): a declaracao esta no relatorio de '
-349396                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349397                'onde': 'kf',
-349398                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.physical_core_center_from_boost_characters'],
-349399                'op': 'existe',
-349400                'estatuto': '[REAL]'},
-349401               {'id': 'ab0170',
-349402                'descricao': "ancora K07.PhysicalCoreCenter.physical_core_is_factor (PhysicalCoreFactor): a bandeira e' verdadeira",
-349403                'onde': 'kf',
-349404                'caminho': ['ext_physicalcorefactor_412_0006'],
-349405                'op': 'verdadeiro',
-349406                'estatuto': '[REAL]'},
-349407               {'id': 'ad0170',
-349408                'descricao': "ancora K07.PhysicalCoreCenter.physical_core_is_factor (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas (so' com os "
-349409                             'tres axiomas, conferido pelo motor)',
-349410                'onde': 'kf',
-349411                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.physical_core_is_factor'],
-349412                'op': 'existe',
-349413                'estatuto': '[REAL]'},
-349414               {'id': 'ab0171',
-349415                'descricao': "ancora K07.PhysicalCoreCenter.physical_flow_of_weights_spectrum (PhysicalCoreFactor): a bandeira e' verdadeira",
-349416                'onde': 'kf',
-349417                'caminho': ['ext_physicalcorefactor_412_0007'],
-349418                'op': 'verdadeiro',
-349419                'estatuto': '[REAL]'},
-349420               {'id': 'ad0171',
-349421                'descricao': 'ancora K07.PhysicalCoreCenter.physical_flow_of_weights_spectrum (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas '
-349422                             "(so' com os tres axiomas, conferido pelo motor)",
-349423                'onde': 'kf',
-349424                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.physical_flow_of_weights_spectrum'],
-349425                'op': 'existe',
-349426                'estatuto': '[REAL]'},
-349427               {'id': 'ab0172',
-349428                'descricao': "ancora K07.PhysicalCoreCenter.physical_log_periods (PhysicalCoreFactor): a bandeira e' verdadeira",
-349429                'onde': 'kf',
-349430                'caminho': ['ext_physicalcorefactor_412_0008'],
-349431                'op': 'verdadeiro',
-349432                'estatuto': '[REAL]'},
-349433               {'id': 'ad0172',
-349434                'descricao': "ancora K07.PhysicalCoreCenter.physical_log_periods (PhysicalCoreFactor): a declaracao esta no relatorio de axiomas (so' com os "
-349435                             'tres axiomas, conferido pelo motor)',
-349436                'onde': 'kf',
-349437                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.physical_log_periods'],
-349438                'op': 'existe',
-349439                'estatuto': '[REAL]'},
-349440               {'id': 'ab0173',
-349441                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_coefficient (PhysicalCoreMultipliers): a bandeira e' verdadeira",
-349442                'onde': 'kf',
-349443                'caminho': ['ext_physicalcoremultipliers_412_0001'],
-349444                'op': 'verdadeiro',
-349445                'estatuto': '[REAL]'},
-349446               {'id': 'ad0173',
-349447                'descricao': 'ancora K07.PhysicalCoreCenter.central_commutes_coefficient (PhysicalCoreMultipliers): a declaracao esta no relatorio de axiomas '
-349448                             "(so' com os tres axiomas, conferido pelo motor)",
-349449                'onde': 'kf',
-349450                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_commutes_coefficient'],
-349451                'op': 'existe',
-349452                'estatuto': '[REAL]'},
-349453               {'id': 'ab0174',
-349454                'descricao': "ancora K07.PhysicalCoreCenter.central_commutes_orbit_coefficient (PhysicalCoreMultipliers): a bandeira e' verdadeira",
-349455                'onde': 'kf',
-349456                'caminho': ['ext_physicalcoremultipliers_412_0002'],
-349457                'op': 'verdadeiro',
-349458                'estatuto': '[REAL]'},
-349459               {'id': 'ad0174',
-349460                'descricao': 'ancora K07.PhysicalCoreCenter.central_commutes_orbit_coefficient (PhysicalCoreMultipliers): a declaracao esta no relatorio de '
-349461                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-349462                'onde': 'kf',
-349463                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.central_commutes_orbit_coefficient'],
-349464                'op': 'existe',
-349465                'estatuto': '[REAL]'},
-349466               {'id': 'ab0175',
-349467                'descricao': "ancora K07.PhysicalCoreCenter.coefficientCLM (PhysicalCoreMultipliers): a bandeira e' verdadeira",
-349468                'onde': 'kf',
-349469                'caminho': ['ext_physicalcoremultipliers_412_0004'],
-349470                'op': 'verdadeiro',
-349471                'estatuto': '[REAL]'},
-349472               {'id': 'ad0175',
-349473                'descricao': "ancora K07.PhysicalCoreCenter.coefficientCLM (PhysicalCoreMultipliers): a declaracao esta no relatorio de axiomas (so' com os tres "
-349474                             'axiomas, conferido pelo motor)',
-349475                'onde': 'kf',
-349476                'caminho': ['axiom_report', 'K07.PhysicalCoreCenter.coefficientCLM'],
-349477                'op': 'existe',
-349478                'estatuto': '[REAL]'},
-349479               {'id': 'ab0176',
-349480                'descricao': "ancora K07.PhysicalCoreCenter.right_vacuum_cyclic (PhysicalCoreMultipliers): a bandeira e' verdadeira",
-349481                'onde': 'kf',
-349482                'caminho': ['ext_physicalcoremultipliers_412_0009'],
-349483                'op': 'verdadeiro',
-349484                'estatuto': '[REAL]'},
-349485               {'id': 'ad0176',
-349486                'descricao': "ancora K07.PhysicalCoreCenter.right_vacuum_cyclic (PhysicalCoreMultipliers): a declaracao esta no relatorio de axiomas (so' com os "
+346755          'K aplicações, a informação tirada das 2\\textsuperscript{n} palavras, n$\\cdot$ln 2 $-$ ln feixe(K), não passa de $-$ln r vezes a energia somada '
+346756          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}custo}); com o passo 1 $-$ $\\beta$, a energia somada é pelo menos a informação '
+346757          'tirada dividida por $-$ln(1 $-$ $\\beta$) '
+346758          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}custo\\_\\allowbreak{}em\\_\\allowbreak{}beta}) [REAL]. A energia paga fica entre '
+346759          'esse piso e o teto k$\\cdot$m: o teto decorre só de cada energia caber em m, e o piso usa $\\beta$. Os dois estão na unidade do funcional; '
+346760          '\\texttt{AFronteira} segue [OPEN].',
+346761          '\\item \\textbf{A esperança condicional e o A\\_C} (módulo OACEAEsperancaCondicional): H é o operador do custo, com \\texttt{A\\_\\allowbreak{}C = '
+346762          '$-$H}, e E é a esperança condicional, o projetor nos Nomes; os dois são diagonais na mesma base. H$\\cdot$E = 0: a energia é zero em tudo o que a '
+346763          'esperança guarda (\\texttt{o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}anula\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}). Em cada '
+346764          'palavra, r\\textsuperscript{k$\\cdot$custo} $-$ E fica entre 0 e r\\textsuperscript{k}: a esperança é o limite do passo que o A\\_C gera '
+346765          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}tende\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}). Em geral 1 $-$ E $\\leq$ H '
+346766          '(\\texttt{o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}fica\\_\\allowbreak{}abaixo}), e H = 1 $-$ E, isto é, A\\_C = E $-$ 1, se e somente '
+346767          'se nenhuma palavra viola mais de uma cláusula (\\texttt{a\\_\\allowbreak{}identificacao\\_\\allowbreak{}exata}); onde a identificação é exata, o '
+346768          'número de Nomes mais a soma, cláusula a cláusula, do volume proibido é 2\\textsuperscript{n}, e há Nome se e somente se essa soma é menor que '
+346769          '2\\textsuperscript{n}: a leitura local decide '
+346770          '(\\texttt{onde\\_\\allowbreak{}o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}esperanca\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}local\\_\\allowbreak{}decide}); '
+346771          'é o caso das fórmulas cujas cláusulas, duas a duas, trazem uma letra em faces opostas '
+346772          '(\\texttt{num\\_\\allowbreak{}grupo\\_\\allowbreak{}so\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}decide}). '
+346773          'Se nenhuma palavra viola mais de J cláusulas, E é o produto, para j de 1 a J, de 1 $-$ H/j: um polinômio de grau J no A\\_C '
+346774          '(\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}e\\_\\allowbreak{}polinomio\\_\\allowbreak{}do\\_\\allowbreak{}custo}) [REAL]. Parede: numa '
+346775          'fórmula em que uma palavra viola duas cláusulas, a soma por cláusula chega a 2\\textsuperscript{n} e há Nome '
+346776          '(\\texttt{fora\\_\\allowbreak{}da\\_\\allowbreak{}identificacao\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}local\\_\\allowbreak{}erra}) '
+346777          '[REAL]. O grau J pedido é o maior número de cláusulas violadas por uma palavra; \\texttt{AFronteira} segue [OPEN].',
+346778          '\\item \\textbf{O custo geométrico do zero absoluto, na fórmula} (módulo OCustoGeometricoDoZeroAbsoluto): k aplicações do passo r são o peso de Gibbs '
+346779          'do custo na temperatura inversa k$\\cdot$($-$ln r) (\\texttt{a\\_\\allowbreak{}temperatura\\_\\allowbreak{}do\\_\\allowbreak{}passo}): cada aplicação '
+346780          'esfria, e o zero absoluto é o limite das aplicações. O piso é o menor custo de uma palavra; ele é atingido, e é zero se e somente se há Nome '
+346781          '(\\texttt{piso}, \\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}e\\_\\allowbreak{}atingido}, '
+346782          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}e\\_\\allowbreak{}zero\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}nome}). A energia não '
+346783          'desce do piso em nenhuma temperatura e cabe entre o piso e o piso mais m$\\cdot$2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} '
+346784          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}nao\\_\\allowbreak{}desce\\_\\allowbreak{}do\\_\\allowbreak{}piso}, '
+346785          '\\texttt{no\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}piso}); '
+346786          'o que excede o piso é térmico e esfria (\\texttt{o\\_\\allowbreak{}termico\\_\\allowbreak{}esfria}), e em nenhum k finito a energia chega ao piso se '
+346787          'alguma palavra custa mais que ele '
+346788          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}tocado}). Com o passo 1 $-$ $\\beta$, '
+346789          'o pagamento de uma aplicação é \\texttt{1 $-$ razao}: sem Nome, toda aplicação paga pelo menos $\\beta$\\_TGL, em toda temperatura '
+346790          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}sobrevive}); com Nome, o pagamento cai abaixo de '
+346791          '2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$)\\textsuperscript{k} '
+346792          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}esfria}); há Nome se e somente se em alguma aplicação '
+346793          'o pagamento desce de $\\beta$\\_TGL (\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}decide}, '
+346794          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}nunca\\_\\allowbreak{}esfria}). O '
+346795          'piso térmico do kernel selado desce de $\\beta$\\_TGL em alguma temperatura, e o pagamento sem Nome não desce em nenhuma '
+346796          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}pisos\\_\\allowbreak{}na\\_\\allowbreak{}formula}) [REAL]. Parede: duas fórmulas com a mesma '
+346797          'energia local, uma de piso zero e a outra não (\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}local}) [REAL]. '
+346798          'Saber se o piso é zero é saber se há Nome; ler o piso na fita com relógio polinomial é ter o reconhecedor do Nome na fita, que é \\texttt{AFronteira} '
+346799          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}), e '
+346800          '\\texttt{AFronteira} segue [OPEN].',
+346801          '\\item \\textbf{A fórmula primitiva e a leitura do piso} (módulo AFormulaPrimitiva): a fórmula primitiva é o bit de a = b: 1 = 1 dá Verdadeiro e 1 = '
+346802          '0 dá Falso (\\texttt{primitiva}, \\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}primitiva}). As duas primitivas como fórmula: a verdade é a '
+346803          'fórmula sem cláusula, de piso 0 e com Nome; o falso é a cláusula vazia, de piso 1 e sem Nome (\\texttt{verdade}, \\texttt{falso}, '
+346804          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}da\\_\\allowbreak{}verdade}, '
+346805          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}falso}). Toda fórmula tem o mesmo Nome que uma das duas, e o piso dela é zero '
+346806          'exatamente quando o da primitiva é '
+346807          '(\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}se\\_\\allowbreak{}reduz\\_\\allowbreak{}a\\_\\allowbreak{}primitiva}); a redução que preserva '
+346808          'o Nome e cai nas duas primitivas é única: manda a fórmula para a verdade se há Nome e para o falso se não há (\\texttt{reduz}, '
+346809          '\\texttt{a\\_\\allowbreak{}reducao\\_\\allowbreak{}e\\_\\allowbreak{}unica}); há Nome se e somente se a primitiva lê 1 = 1 no bit que diz se o piso é '
+346810          'zero (\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}lido\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva}) [REAL]. Parede: lida contra 1, a '
+346811          'primitiva devolve o bit que recebe (\\texttt{a\\_\\allowbreak{}primitiva\\_\\allowbreak{}nao\\_\\allowbreak{}acrescenta}); todo o custo está em '
+346812          'produzir esse bit, que é o reconhecimento do Nome, e existir leitor na fita com relógio polinomial cuja saída, lida pela primitiva, seja o Nome é '
+346813          'exatamente \\texttt{AFronteira} '
+346814          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+346815          '[REAL]. A redução à primitiva existe e é única; computá-la é reconhecer, e em prazo polinomial na fita ela é \\texttt{AFronteira}, que segue [OPEN].',
+346816          '\\end{itemize}',
+346817          '\\subsection*{6. O triângulo aberto na fita}',
+346818          'Esta seção leva a regra da seta à fita. É a forma de \\texttt{AFronteira} com o domínio restrito às cláusulas de até dois lados.',
+346819          '\\begin{itemize}',
+346820          '\\item \\textbf{A leitura das setas} (módulo ALeituraDasSetas): a leitura que só segue setas, sem colar cláusulas e sem deslocar índices, na forma '
+346821          'exata em que a fita a executa. O que está escrito no posto de cada letra é livre, firmado (\\texttt{T}, \\texttt{F}) ou tentado (\\texttt{Tt}, '
+346822          '\\texttt{Ft}) (\\texttt{Cel}); a leitura de uma cláusula segue se ela já está cumprida ou tem dois lados livres, obriga o lado que sobra se só sobra '
+346823          'um e nenhum está cumprido, e faz a face cair se não sobra lado nenhum (\\texttt{passoC}); a fórmula inteira é repetida até nada mudar '
+346824          '(\\texttt{passe}, \\texttt{prop}); a busca escolhe o primeiro posto livre, tenta \\texttt{true}, desfaz se a face cai, tenta \\texttt{false}, e se as '
+346825          'duas caem não há Nome (\\texttt{busca}). Se toda cláusula tem até dois lados, \\texttt{leSetas f = decideSAT f} '
+346826          '(\\texttt{tentativa\\_\\allowbreak{}nao\\_\\allowbreak{}cai}, \\texttt{busca\\_\\allowbreak{}certa}, '
+346827          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}) [REAL]. '
+346828          'Nada se prova sobre cláusulas de três lados: uma cláusula pode ficar com dois lados livres depois de tocada, e a leitura deixa de ser o sentido '
+346829          '[OPEN].',
+346830          '\\item \\textbf{A máquina das setas} (módulo AMaquinaDasSetas): a leitura das setas escrita como \\texttt{Turing.FinTM2} do Mathlib, no alfabeto da '
+346831          'casa, que recebe só a fórmula (\\texttt{codificaSoFormula}), sem testemunha e sem oráculo. \\texttt{setTM} é uma máquina fixa, com cinco pilhas e '
+346832          'quinze rótulos. Para toda fórmula, ela para em \\texttt{haltList} com \\texttt{[leSetas F]} dentro de \\texttt{tempo L} passos, com L o comprimento '
+346833          'da entrada e \\texttt{tempo} um polinômio de grau três (\\texttt{execucao}, \\texttt{relogio\\_\\allowbreak{}eval}, '
+346834          '\\texttt{setas\\_\\allowbreak{}saida}); \\texttt{aMaquinaDasSetas} habita \\texttt{Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida '
+346835          'leSetas} com esse relógio '
+346836          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, '
+346837          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}das\\_\\allowbreak{}setas}); se toda cláusula tem até dois lados, a saída é \\texttt{[decideSAT '
+346838          'F]} no mesmo relógio (\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}na\\_\\allowbreak{}fita}); e o triângulo aberto está em P, no modelo e na '
+346839          'codificação da fronteira (\\texttt{oTrianguloAbertoNaFita}, '
+346840          '\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}) [REAL]. Que 2-SAT esteja em P '
+346841          'é conhecido [KNOWN]; o que o módulo traz é a máquina de fita do Mathlib, com o relógio provado, na codificação da casa. Com três lados a máquina '
+346842          'ainda para no mesmo relógio, mas o bit que escreve não é o sentido; para três lados a cota não está construída e não está refutada, e '
+346843          '\\texttt{AFronteira} segue [OPEN].',
+346844          '\\end{itemize}',
+346845          '\\subsection*{7. As cunhas, o impulso, a inclusão meio-lateral, o posto do corte e o $\\tau$$\\star$}',
+346846          'A rede é a de Maxwell livre no espaço de Minkowski plano, e a família de cunhas é a órbita da cunha direita pelo grupo de Lorentz gerado, com as '
+346847          'translações. Esta seção diz o que é provado sobre o fluxo modular de cada cunha da família, e o que o $\\tau$$\\star$ é em tempo próprio.',
+346848          '\\begin{itemize}',
+346849          '\\item \\textbf{O vácuo e o fluxo da cunha transformada} (módulos OVacuoNaCunhaTransformada, OFluxoDaCunhaEOModular): se $\\Gamma$ é unitário, fixa o '
+346850          'vácuo $\\Omega$ e leva a álgebra M em M$^{\\prime}$, então $\\Omega$ cíclico (separante) para M é cíclico (separante) para M$^{\\prime}$ '
+346851          '(\\texttt{ciclico\\_\\allowbreak{}por\\_\\allowbreak{}conjugacao}, \\texttt{separante\\_\\allowbreak{}por\\_\\allowbreak{}conjugacao}); para todo '
+346852          'elemento de Poincaré g, o vácuo de Fock é cíclico e separante para a álgebra de Weyl da cunha \\texttt{g.region physicalRightWedge} '
+346853          '(\\texttt{vacuo\\_\\allowbreak{}ciclico\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}transformada}, '
+346854          '\\texttt{vacuo\\_\\allowbreak{}separante\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}transformada}), e em toda cunha da família o vácuo '
+346855          'é cíclico, separante e KMS na temperatura inversa 1 para o fluxo da cunha '
+346856          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}pernas\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}). O fluxo de Fock conjugado '
+346857          'por \\texttt{$\\Gamma$(g.unitary)} é \\texttt{t $\\mapsto$ fluxoDaCunha g (-t)} (\\texttt{fluxo\\_\\allowbreak{}conjugado\\_\\allowbreak{}eq}); para '
+346858          'todo g, o par (conjugação \\texttt{$\\Gamma$ J $\\Gamma$$^{-}$$^1$}, fluxo) é a realização analítica de Tomita da álgebra da cunha com o vácuo, no '
+346859          'predicado do kernel \\texttt{PairTomitaAnalyticRealizationMeasured} '
+346860          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}de\\_\\allowbreak{}tomita}); '
+346861          'qualquer outra realização para a mesma álgebra e o mesmo vácuo tem esse fluxo e essa conjugação, de modo que o fluxo depende só da álgebra e do vácuo '
+346862          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}escolha}, '
+346863          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}algebra}) [REAL]. Tomita, nesse '
+346864          'enunciado, é o predicado do kernel (grafo fechado, polar e resolvente), não uma teoria modular geral; com as três pernas, a identificação com o grupo '
+346865          'modular é o teorema de unicidade de Takesaki [KNOWN], não aplicado aqui [OPEN].',
+346866          '\\item \\textbf{O impulso e o fluxo modular de cada cunha} (módulos OImpulsoDaCunha, OFluxoModularEOImpulso): para g = (M, b), o impulso da cunha de '
+346867          'g é o elemento de Poincaré \\texttt{impulso g s = (M $\\Lambda$(s) M$^{-}$$^1$, b $-$ M $\\Lambda$(s) M$^{-}$$^1$ b)}; o unitário do kernel desse '
+346868          'elemento é o boost conjugado (\\texttt{impulso\\_\\allowbreak{}entrelaca}, \\texttt{impulso\\_\\allowbreak{}unitary}); como mapa do espaço-tempo, '
+346869          'leva \\texttt{g.region O} em \\texttt{g.region ($\\Lambda$(s) O)} (\\texttt{impulso\\_\\allowbreak{}region}); leva a cunha nela mesma, fixa o vértice '
+346870          'b e é um grupo (\\texttt{boost\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}direita}, '
+346871          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha}, '
+346872          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vertice}, '
+346873          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}grupo}). Bisognano–Wichmann para a família: a realização de '
+346874          'Tomita da cunha de g tem por fluxo \\texttt{t $\\mapsto$ $\\Gamma$(U(impulso g ($-$2$\\pi$t)))} '
+346875          '(\\texttt{fluxo\\_\\allowbreak{}e\\_\\allowbreak{}impulso}, '
+346876          '\\texttt{bisognano\\_\\allowbreak{}wichmann\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}); esse fluxo age geometricamente sobre a '
+346877          'rede inteira e guarda a álgebra da própria cunha '
+346878          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}move\\_\\allowbreak{}a\\_\\allowbreak{}rede}, '
+346879          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}algebra\\_\\allowbreak{}da\\_\\allowbreak{}cunha}); '
+346880          'é covariante (\\texttt{fluxo\\_\\allowbreak{}covariante}, \\texttt{conjugacao\\_\\allowbreak{}covariante}); depende só da região '
+346881          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}regiao}, '
+346882          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}regiao}); e todo elemento de '
+346883          'Poincaré que leva a cunha nela mesma comuta, no Fock, com o fluxo modular dela '
+346884          '(\\texttt{quem\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}relogio}) '
+346885          '[REAL]. Não há aqui métrica curva, atlas, cunhas de direções nulas de um espaço-tempo curvo, forma de área (H3), Clausius, nem solução global da lei '
+346886          'de campo [OPEN].',
+346887          '\\item \\textbf{A conjugação troca a cunha pela oposta; a inclusão meio-lateral} (módulos AConjugacaoTrocaACunhaPelaOposta, '
+346888          'AInclusaoModularMeioLateral): a conjugação J do par (álgebra da cunha direita, vácuo) leva a álgebra de Weyl da cunha direita exatamente na da cunha '
+346889          'esquerda, \\texttt{x $\\in$ R(W\\_\\allowbreak{}R) $\\leftrightarrow$ J x J$^{-}$$^1$ $\\in$ R(W\\_\\allowbreak{}L)} '
+346890          '(\\texttt{R\\_\\allowbreak{}por\\_\\allowbreak{}bijecao\\_\\allowbreak{}multiplicativa}, \\texttt{espelho\\_\\allowbreak{}W}, '
+346891          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}troca\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}pela\\_\\allowbreak{}oposta}, '
+346892          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}troca\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}pela\\_\\allowbreak{}oposta\\_\\allowbreak{}compacta}); '
+346893          'vale a localidade \\texttt{R(W\\_\\allowbreak{}L) $\\subseteq$ R(W\\_\\allowbreak{}R)$^{\\prime}$} '
+346894          '(\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}local}); e a dualidade de Haag das cunhas, \\texttt{R(W\\_\\allowbreak{}R)$^{\\prime}$ = '
+346895          'R(W\\_\\allowbreak{}L)}, vale se e somente se a conjugação leva a álgebra no comutante, que é o teorema de Tomita para este par '
+346896          '(\\texttt{a\\_\\allowbreak{}dualidade\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}sse\\_\\allowbreak{}tomita}) [REAL]. O módulo prova '
+346897          'que as duas afirmações são a mesma, e não prova nenhuma das duas [OPEN]. Com \\texttt{cunhaNula l} a cunha direita deslocada de l ao longo da direção '
+346898          'nula do horizonte futuro (\\texttt{cunhaNula\\_\\allowbreak{}iff}), para l $\\geq$ 0 e s $\\geq$ 0 o boost leva \\texttt{cunhaNula l} dentro dela '
+346899          '(\\texttt{cunhaNula\\_\\allowbreak{}na\\_\\allowbreak{}cunha}, \\texttt{boost\\_\\allowbreak{}da\\_\\allowbreak{}cunhaNula}, '
+346900          '\\texttt{a\\_\\allowbreak{}subalgebra\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}cunha}), e a conjugação por \\texttt{$\\Gamma$(B0 s)} '
+346901          'leva a álgebra de \\texttt{cunhaNula l} dentro dela mesma (\\texttt{boost\\_\\allowbreak{}covariante}, '
+346902          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}padrao\\_\\allowbreak{}move\\_\\allowbreak{}a\\_\\allowbreak{}rede}, '
+346903          '\\texttt{a\\_\\allowbreak{}inclusao\\_\\allowbreak{}modular\\_\\allowbreak{}meio\\_\\allowbreak{}lateral}, '
+346904          '\\texttt{a\\_\\allowbreak{}inclusao\\_\\allowbreak{}no\\_\\allowbreak{}parametro\\_\\allowbreak{}de\\_\\allowbreak{}tomita}, '
+346905          '\\texttt{regiao\\_\\allowbreak{}da\\_\\allowbreak{}translacao}); o vácuo é cíclico e separante para essa subálgebra, e a temperatura é a mesma em '
+346906          'toda cunha '
+346907          '(\\texttt{o\\_\\allowbreak{}vacuo\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante\\_\\allowbreak{}na\\_\\allowbreak{}subalgebra}, '
+346908          '\\texttt{a\\_\\allowbreak{}temperatura\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}) '
+346909          '[REAL]. A inclusão é consequência do Bisognano–Wichmann que o kernel já deriva para este campo; o sentido inverso, da inclusão meio-lateral ao '
+346910          'Bisognano–Wichmann, é resultado da literatura [KNOWN] e não é provado aqui [OPEN].',
+346911          '\\item \\textbf{O posto do corte} (módulos OPostoDoCorte, OCorteDaIgualdadeNaFita): a fita cortada é um par (álgebra, vetor). Um sinal \\texttt{F : X '
+346912          '$\\rightarrow$ Y $\\rightarrow$ Bool}, com as letras lidas à esquerda e as por ler à direita, é uma matriz 0/1 (\\texttt{matrizDoCorte}); para todo '
+346913          'sinal e todo leitor de ordem fixa com estados S, o posto da matriz do corte é no máximo o número de estados, de modo que o posto é cota inferior da '
+346914          'memória (\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}fatora\\_\\allowbreak{}pelo\\_\\allowbreak{}leitor}, '
+346915          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}posto}). O sinal que diz que as duas palavras coincidem tem '
+346916          'por matriz a identidade, de posto |X| (\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}igualdade}, '
+346917          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}da\\_\\allowbreak{}igualdade}, '
+346918          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}da\\_\\allowbreak{}igualdade\\_\\allowbreak{}paga\\_\\allowbreak{}tudo}); um sinal produto tem '
+346919          'posto no máximo 1 (\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}produto\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um}); o mesmo '
+346920          'Nome, reagrupado por uma bijeção, tem posto 2\\textsuperscript{a+b} num corte e no máximo 1 noutro, e por isso o posto é do par (Nome, corte) e não '
+346921          'do Nome (\\texttt{reagrupa}, \\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}nome}, '
+346922          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}e\\_\\allowbreak{}relativo\\_\\allowbreak{}ao\\_\\allowbreak{}corte}); o vetor do corte é separante, '
+346923          'e cíclico, se e somente se o posto é cheio (\\texttt{separante\\_\\allowbreak{}sse\\_\\allowbreak{}posto\\_\\allowbreak{}cheio}, '
+346924          '\\texttt{ciclico\\_\\allowbreak{}sse\\_\\allowbreak{}posto\\_\\allowbreak{}cheio}, '
+346925          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}da\\_\\allowbreak{}igualdade\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante}); '
+346926          'e, com vetor hermitiano invertível A, o operador \\texttt{x A $\\mapsto$ x$^{H}$ A} é o adjunto depois da conjugação \\texttt{y $\\mapsto$ A y '
+346927          'A$^{-}$$^1$}, que para a igualdade (A = 1) é a identidade e o fluxo é trivial '
+346928          '(\\texttt{o\\_\\allowbreak{}adjunto\\_\\allowbreak{}no\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}corte}). Na fórmula \\texttt{equalCNF '
+346929          'n}, de 2n cláusulas de dois literais, o resto é a igualdade, a matriz do corte é a identidade, o posto é 2\\textsuperscript{n}, todo leitor de ordem '
+346930          'fixa tem pelo menos 2\\textsuperscript{n} estados e o vetor do corte é cíclico e separante '
+346931          '(\\texttt{o\\_\\allowbreak{}resto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}igualdade}, '
+346932          '\\texttt{a\\_\\allowbreak{}matriz\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
+346933          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
+346934          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}de\\_\\allowbreak{}ordem\\_\\allowbreak{}fixa\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}posto}, '
+346935          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante}) '
+346936          '[REAL]. Nada disto é custo de máquina: o posto limita por baixo a memória de um leitor de ordem fixa e não dá relógio polinomial, e '
+346937          '\\texttt{AFronteira} segue [OPEN]. A ligação com a família de cunhas é de forma, nos dois lados o objeto é um par álgebra/vetor que depende do corte, '
+346938          'e não é implicação entre a fita e o campo; a decomposição do último item só é a polar de Tomita quando A $\\geq$ 0.',
+346939          '\\item \\textbf{O $\\tau$$\\star$ como impressão do gerador e a escala da cunha} (módulos OTauEstrelaEAEscalaDaCunha, OTauEstrelaNaCunha): só com '
+346940          'Mathlib e o fluxo da cunha. Para uma leitura E idempotente e taxa $\\beta$\\_TGL, o relógio t produz \\texttt{T t = E + '
+346941          'e\\textasciicircum{}($-$$\\beta$$\\cdot$t)(1 $-$ E)}; vale a lei do produto, o gerador é o que o semigrupo imprime, a derivada do resíduo no zero é '
+346942          '$-$$\\beta$ e os fixos são os da leitura '
+346943          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}do\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo}, '
+346944          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}gerador\\_\\allowbreak{}impresso}, '
+346945          '\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}taxa}, '
+346946          '\\texttt{os\\_\\allowbreak{}fixos\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}). O único inverso de \\texttt{T t} é \\texttt{T ($-$t)}, e ele amplia '
+346947          'por e\\textsuperscript{$\\beta$$\\cdot$t} $>$ 1 tudo o que a leitura anula '
+346948          '(\\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}inverso\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}relogio\\_\\allowbreak{}ao\\_\\allowbreak{}contrario}, '
+346949          '\\texttt{o\\_\\allowbreak{}inverso\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}contracao}); que uma aplicação positiva que guarda o traço '
+346950          'seja contração na norma do traço é [KNOWN] e não está tipado aqui. \\texttt{tauDoGerador $\\beta$ = 1/$\\beta$} é o único tempo em que o resíduo vale '
+346951          'e$^{-}$$^1$ (\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}e\\_\\allowbreak{}unica}), e o passo discreto (1 $-$ $\\beta$)\\textsuperscript{n} '
+346952          'é o mesmo semigrupo, com taxa $-$ln(1 $-$ $\\beta$) $\\geq$ $\\beta$ '
+346953          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo}, '
+346954          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}cobre\\_\\allowbreak{}a\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
+346955          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}encolhe\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}anula}). '
+346956          'A órbita do impulso de rapidez s por (0, 1/a) é a linha de mundo de aceleração a, com tempo próprio $\\tau$ = s/a '
+346957          '(\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}de\\_\\allowbreak{}mundo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}orbita\\_\\allowbreak{}do\\_\\allowbreak{}impulso}, '
+346958          '\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}e\\_\\allowbreak{}unitaria}); como o fluxo modular da cunha em t é o impulso de rapidez '
+346959          '2$\\pi$t, uma unidade de tempo modular vale \\texttt{escalaBW a = 2$\\pi$/a} de tempo próprio '
+346960          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}proprio\\_\\allowbreak{}do\\_\\allowbreak{}parametro\\_\\allowbreak{}modular}, '
+346961          '\\texttt{escalaBW\\_\\allowbreak{}pos}, \\texttt{escalaBW\\_\\allowbreak{}ne\\_\\allowbreak{}zero}); no parâmetro $\\tau$ / \\texttt{escalaBW a} o '
+346962          'fluxo da cunha é o impulso de rapidez a$\\cdot$$\\tau$, e na constante do gerador é o impulso de rapidez a$\\cdot$$\\tau$$\\star$ '
+346963          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}no\\_\\allowbreak{}tempo\\_\\allowbreak{}proprio}, '
+346964          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}em\\_\\allowbreak{}tau\\_\\allowbreak{}estrela}) [REAL]. Sob a leitura '
+346965          '[ONTO] de que o parâmetro do semigrupo é o parâmetro modular da cunha, \\texttt{tauEstrela $\\beta$ a = (1/$\\beta$)$\\cdot$(2$\\pi$/a)} fecha o '
+346966          'resíduo em e$^{-}$$^1$ (\\texttt{tau\\_\\allowbreak{}estrela\\_\\allowbreak{}fecha\\_\\allowbreak{}o\\_\\allowbreak{}residuo}); ele é relativo à '
+346967          'cunha e o invariante é $\\tau$$\\star$$\\cdot$a = 2$\\pi$/$\\beta$ '
+346968          '(\\texttt{tau\\_\\allowbreak{}estrela\\_\\allowbreak{}e\\_\\allowbreak{}relativo\\_\\allowbreak{}a\\_\\allowbreak{}cunha}, '
+346969          '\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}de\\_\\allowbreak{}tau\\_\\allowbreak{}estrela}) [REAL, sob a leitura]. A parede: a estrutura '
+346970          'modular não fixa o segundo; mudar a unidade (a $\\mapsto$ a/c) muda $\\tau$$\\star$ por c, e todo valor positivo é o $\\tau$$\\star$ de alguma cunha '
+346971          '(\\texttt{a\\_\\allowbreak{}estrutura\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}segundo}, '
+346972          '\\texttt{todo\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}tau\\_\\allowbreak{}estrela\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}cunha}) '
+346973          '[REAL]. A lei de defasagem \\texttt{$\\tfrac12$$\\cdot$$\\beta$$\\cdot$$\\tau$$\\star$$\\cdot$$\\omega$$^2$} sai da forma modular com $\\tau$$\\star$ '
+346974          '= $\\tau$m$\\cdot$\\texttt{escalaBW a} '
+346975          '(\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}de\\_\\allowbreak{}defasagem\\_\\allowbreak{}na\\_\\allowbreak{}escala\\_\\allowbreak{}da\\_\\allowbreak{}cunha}, '
+346976          'só álgebra); no horizonte, \\texttt{escalaBW (1/(4GM)) = 8$\\pi$GM} com c = 1 '
+346977          '(\\texttt{a\\_\\allowbreak{}escala\\_\\allowbreak{}no\\_\\allowbreak{}horizonte}); a lei de atraso $\\tau$ = 2GM$\\cdot$ln(1/$\\beta$) é o tempo em '
+346978          'que e\\textsuperscript{$-$2$\\kappa$$\\tau$} = $\\beta$, tem a escala da cunha e não é a constante do gerador, a que fica estritamente abaixo dela em '
+346979          'toda cunha [REAL]. Não se afirma que a natureza realize a leitura do parâmetro, qual cunha (Planck, horizonte) é a do sistema, nem o valor de '
+346980          '$\\tau$$\\star$ em segundos, que pede a aceleração da cunha em segundos [INPUT] [OPEN].',
+346981          '\\end{itemize}',
+346982          '\\subsection*{8. O eco e o piso dos vazios}',
+346983          'O eco e o piso dos vazios têm a mesma forma: uma razão que não desce abaixo de $\\beta$\\_TGL. O eco satura o piso por teorema; o piso do vazio é '
+346984          'teorema condicional a uma hipótese física escrita por extenso. O módulo não usa dado medido, e cosmologia não vira prova matemática.',
+346985          '\\begin{itemize}',
+346986          '\\item \\textbf{Uma só estrutura, uma hipótese com nome, uma parede} (módulo OEcoEOPisoDosVazios): a forma comum \\texttt{RazaoComPiso b} é uma parte '
+346987          'de um todo positivo com \\texttt{b $\\cdot$ todo $\\leq$ parte}, e o eco e o vazio são dois habitantes do mesmo tipo, com o mesmo b '
+346988          '(\\texttt{piso\\_\\allowbreak{}na\\_\\allowbreak{}razao}, \\texttt{satura\\_\\allowbreak{}iff}). O eco habita a forma pela reflexão já selada: no '
+346989          'ângulo $\\theta_M$ da matriz-S, com $\\theta_M$ = arcsen $\\surd$$\\beta$, o peso refletido é $\\beta$, o transmitido é o que resta, e a razão do eco '
+346990          'satura o piso, em igualdade e não em desigualdade (\\texttt{pesoRefletido\\_\\allowbreak{}eq}, '
+346991          '\\texttt{refletido\\_\\allowbreak{}add\\_\\allowbreak{}transmitido}, \\texttt{pesoTransmitido\\_\\allowbreak{}eq}, '
+346992          '\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}satura}) [REAL]. O vazio habita a forma sob a hipótese física \\texttt{HipoteseDaTravessiaUnica}, '
+346993          'escrita por extenso: o vazio começa na densidade média; a parte que sai cruza a fronteira uma só vez, pelo canal da matriz-S no ângulo $\\theta_M$; o '
+346994          'peso refletido volta. Sob ela, $\\rho$\\_v/$\\bar{\\rho}$ $\\geq$ $\\beta$ '
+346995          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}dos\\_\\allowbreak{}vazios}, '
+346996          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}na\\_\\allowbreak{}razao}); a fração esvaziada tem teto '
+346997          '(\\texttt{o\\_\\allowbreak{}esvaziamento\\_\\allowbreak{}tem\\_\\allowbreak{}teto}); o que saiu é o peso transmitido vezes o que tentou sair '
+346998          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}saiu\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}transmitido}); o piso é tocado se e somente '
+346999          'se tudo tentou sair '
+347000          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}satura\\_\\allowbreak{}sse\\_\\allowbreak{}tudo\\_\\allowbreak{}tentou\\_\\allowbreak{}sair}); e a '
+347001          'razão do vazio nunca fica abaixo da razão do eco '
+347002          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}vazio}) [REAL, '
+347003          'condicional a \\texttt{HipoteseDaTravessiaUnica}]. A parede, em teorema: sem a hipótese, a igualdade |$\\mathcal{R}$|$^2$ = $\\beta$ não limita '
+347004          'densidade nenhuma (\\texttt{a\\_\\allowbreak{}reflexao\\_\\allowbreak{}sozinha\\_\\allowbreak{}nao\\_\\allowbreak{}da\\_\\allowbreak{}piso}); se o '
+347005          'que sai cruzasse a fronteira n $\\geq$ 2 vezes, em ricochete incoerente com resto $\\beta$\\textsuperscript{n}, o piso seria violado, e na família '
+347006          'das n travessias o piso vale se e somente se n $\\leq$ 1 (\\texttt{restoComTravessias\\_\\allowbreak{}um}, '
+347007          '\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}do\\_\\allowbreak{}ricochete}, '
+347008          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}uma\\_\\allowbreak{}travessia}); '
+347009          'duas travessias coerentes refletem 4$\\beta$(1 $-$ $\\beta$), que também não é $\\beta$ '
+347010          '(\\texttt{duas\\_\\allowbreak{}travessias\\_\\allowbreak{}coerentes}) [REAL]. Logo o piso dos vazios pede o eco como retorno único, e não como sinal '
+347011          'que ricocheteia. A supersaturação: com \\texttt{Supersaturated}, já selado, a restrição de ser vazio supersatura a configuração indistinta; há vazio '
+347012          'se e somente se algo tentou sair, todo vazio difere do indistinto, e o vazio nunca é o zero absoluto '
+347013          '(\\texttt{ha\\_\\allowbreak{}vazio\\_\\allowbreak{}sse\\_\\allowbreak{}algo\\_\\allowbreak{}tentou\\_\\allowbreak{}sair}, '
+347014          '\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}supersatura\\_\\allowbreak{}o\\_\\allowbreak{}indistinto}, '
+347015          '\\texttt{todo\\_\\allowbreak{}vazio\\_\\allowbreak{}difere\\_\\allowbreak{}do\\_\\allowbreak{}indistinto}, '
+347016          '\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}nunca\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto}); mas a '
+347017          'equivalência entre haver vazio e algo ter tentado sair vale igual para qualquer número n $\\geq$ 1 de travessias, de modo que o princípio força a '
+347018          'saída e não fixa que a travessia é única '
+347019          '(\\texttt{a\\_\\allowbreak{}supersaturacao\\_\\allowbreak{}nao\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}travessias}) [REAL]. A sonda '
+347020          'é um envio pela fronteira e a leitura do canal de retorno, que é uma projeção: ler é idempotente, e a sonda lida muitas vezes devolve o mesmo peso '
+347021          '$\\beta$, enquanto reenviar o retorno pela fronteira devolve $\\beta$\\textsuperscript{n} (\\texttt{Pret\\_\\allowbreak{}mul\\_\\allowbreak{}Pret}, '
+347022          '\\texttt{ler\\_\\allowbreak{}idem}, \\texttt{ler\\_\\allowbreak{}iterate}, \\texttt{ler\\_\\allowbreak{}trace}, '
+347023          '\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}da\\_\\allowbreak{}sonda}, '
+347024          '\\texttt{pesoRefletido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}da\\_\\allowbreak{}sonda}, '
+347025          '\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}lida\\_\\allowbreak{}muitas\\_\\allowbreak{}vezes}) [REAL]. Que a sonda faça um só envio é '
+347026          'definição, não teorema: a unicidade da travessia mudou de lugar, da hipótese para a definição de máquina, e não foi derivada. O módulo não deriva a '
+347027          'hipótese: que a evacuação de um vazio cósmico seja uma travessia do canal da matriz-S no ângulo $\\theta_M$, e que densidade de matéria se leia como '
+347028          'peso desse canal, é hipótese física sem ascendência no kernel [OPEN]. Não tipa \\texttt{c$^3$} nem a precedência do eco sobre a onda, que ficam como '
+347029          'leitura [ONTO]. O piso contra catálogos de vazios é teste do programa, não deste módulo.',
+347030          '\\end{itemize}',
+347031          '\\subsection*{9. O PsiBit em H4, o Lindblad da fronteira e o gráviton}',
+347032          '\\texttt{H4} é o espaço de Hilbert complexo sobre o par de bits do PsiBit. Esta seção diz o que está provado em H4, em dimensão finita, sobre a '
+347033          'paridade, a base de Bell, o gerador de Lindblad de taxa $\\beta$\\_TGL, com salto \\texttt{$\\surd$$\\beta$\\_\\allowbreak{}TGL $\\cdot$ '
+347034          '$\\surd$K\\_\\allowbreak{}$\\partial$}, e o gráviton. O salto, o gerador e o semigrupo existem aqui só para K\\_$\\partial$ de dimensão finita.',
+347035          '\\begin{itemize}',
+347036          '\\item \\textbf{O par de bits e a paridade} (módulos OPsibitEmH4, AParidadeDoPsibitEmH4): \\texttt{H4} tem dimensão 4, e os quatro estados são '
+347037          'ortonormais e distintos (\\texttt{dim\\_\\allowbreak{}H4}, '
+347038          '\\texttt{os\\_\\allowbreak{}quatro\\_\\allowbreak{}estados\\_\\allowbreak{}sao\\_\\allowbreak{}ortonormais}, '
+347039          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}estados}, '
+347040          '\\texttt{o\\_\\allowbreak{}psibit\\_\\allowbreak{}nao\\_\\allowbreak{}confunde}). A convenção dos bits é a do código: primeiro bit [L $<$ 0], segundo '
+347041          'bit [$\\partial$L $>$ 0], índice 2$\\cdot$[L $<$ 0] + [$\\partial$L $>$ 0] '
+347042          '(\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}e\\_\\allowbreak{}bijecao}). Os quatro nomes ficam presos ao par de sinais, COLAPSO$^{+}$ (+,$-$), '
+347043          'ASCENSÃO$^{+}$ (+,+), QUEDA$^{-}$ ($-$,$-$) e EMERGÊNCIA$^{-}$ ($-$,+), de modo que a ordem é 0 = (+,$-$), 1 = (+,+), 2 = ($-$,$-$), 3 = ($-$,+), e a '
+347044          'paridade é o produto dos sinais: o vetor \\texttt{PARITY = [$-$1,+1,+1,$-$1]} do código é esse produto '
+347045          '(\\texttt{os\\_\\allowbreak{}nomes\\_\\allowbreak{}sao\\_\\allowbreak{}os\\_\\allowbreak{}quatro\\_\\allowbreak{}pares}, '
+347046          '\\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+347047          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+347048          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+347049          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}sinais}, '
+347050          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}sinal}, '
+347051          '\\texttt{par\\_\\allowbreak{}mul\\_\\allowbreak{}par}). Com a numeração de uma tabela que troca as posições 2 e 3, o mesmo vetor leria só o sinal de '
+347052          '$\\partial$L, e a divergência entre a tabela e a fórmula está em teorema '
+347053          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}o\\_\\allowbreak{}vetor\\_\\allowbreak{}le\\_\\allowbreak{}so\\_\\allowbreak{}o\\_\\allowbreak{}verbo}, '
+347054          '\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula\\_\\allowbreak{}divergem}); o kernel segue a fórmula. '
+347055          'Os operadores \\texttt{sinalDaPalavra}, \\texttt{sinalDoVerbo} e \\texttt{paridade} são involuções autoadjuntas que comutam, e os kets são os '
+347056          'autovetores comuns (\\texttt{diag\\_\\allowbreak{}ket}, \\texttt{os\\_\\allowbreak{}kets\\_\\allowbreak{}sao\\_\\allowbreak{}autovetores}, '
+347057          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}operadores}, '
+347058          '\\texttt{diag\\_\\allowbreak{}invol}, \\texttt{diag\\_\\allowbreak{}sim}, '
+347059          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}involucao\\_\\allowbreak{}autoadjunta}, '
+347060          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}norma}, '
+347061          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}parte\\_\\allowbreak{}o\\_\\allowbreak{}espaco}, '
+347062          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}autovalores}, '
+347063          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}sinais\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}estado}, '
+347064          '\\texttt{os\\_\\allowbreak{}bits\\_\\allowbreak{}leem\\_\\allowbreak{}os\\_\\allowbreak{}sinais}); o operador da palavra \\texttt{W L dL} lê os '
+347065          'sinais reais fora dos zeros e atinge os quatro estados '
+347066          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}le\\_\\allowbreak{}os\\_\\allowbreak{}sinais}, '
+347067          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}atinge\\_\\allowbreak{}os\\_\\allowbreak{}quatro}); e, '
+347068          'com 0 $<$ $\\beta$ $<$ 1 e g $\\neq$ 0, a reconstrução \\texttt{L\\_\\allowbreak{}recon = s $\\cdot$ g$^2$ $\\cdot$ (1 + $\\beta$ $\\cdot$ paridade)} '
+347069          'guarda a Palavra, e a paridade se lê de volta '
+347070          '(\\texttt{a\\_\\allowbreak{}fixacao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade}) '
+347071          '[REAL]. $\\beta$ entra só como parâmetro com a hipótese 0 $<$ $\\beta$ $<$ 1; o valor dele não é usado nem afirmado. Quem calcula L e $\\partial$L, a '
+347072          'dinâmica, não está neste módulo [OPEN].',
+347073          '\\item \\textbf{A base de Bell, a parede da degenerescência e o setor de ligação} (módulos ABaseDeBellEmH4, OSetorDeLigacaoEmH4): \\texttt{H4} é o '
+347074          'produto $\\mathbf{C}$$^2$ $\\otimes$ $\\mathbf{C}$$^2$, com \\texttt{$\\langle\\!\\langle$a $\\otimes$ b, c $\\otimes$ d$\\rangle\\!\\rangle$ = '
+347075          '$\\langle\\!\\langle$a, c$\\rangle\\!\\rangle$ $\\cdot$ $\\langle\\!\\langle$b, d$\\rangle\\!\\rangle$}, e todo ket é um produto '
+347076          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}interno\\_\\allowbreak{}do\\_\\allowbreak{}produto}, '
+347077          '\\texttt{todo\\_\\allowbreak{}ket\\_\\allowbreak{}e\\_\\allowbreak{}produto}, '
+347078          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}tem\\_\\allowbreak{}determinante\\_\\allowbreak{}zero}). A base de Bell é ortonormal e completa '
+347079          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}bell}, '
+347080          '\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}ortonormal}, '
+347081          '\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}completa}, '
+347082          '\\texttt{o\\_\\allowbreak{}bell\\_\\allowbreak{}tem\\_\\allowbreak{}determinante\\_\\allowbreak{}nao\\_\\allowbreak{}nulo}); nenhum vetor de Bell é '
+347083          'produto e nenhum ket é de Bell (\\texttt{nenhum\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}produto}, '
+347084          '\\texttt{nenhum\\_\\allowbreak{}ket\\_\\allowbreak{}e\\_\\allowbreak{}de\\_\\allowbreak{}bell}); os vetores de Bell são lidos pelo par (paridade, '
+347085          'espelho), em que o espelho inverte os dois sinais de uma vez, e o autovetor comum aos dois é o vetor de Bell '
+347086          '(\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}no\\_\\allowbreak{}ket}, '
+347087          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+347088          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}, '
+347089          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}paridade}, '
+347090          '\\texttt{r\\_\\allowbreak{}mul\\_\\allowbreak{}r}, \\texttt{conj\\_\\allowbreak{}r}, \\texttt{r\\_\\allowbreak{}ne\\_\\allowbreak{}zero}, '
+347091          '\\texttt{inner\\_\\allowbreak{}comb}, '
+347092          '\\texttt{o\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}lido\\_\\allowbreak{}pela\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}pelo\\_\\allowbreak{}espelho}, '
+347093          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}paridade\\_\\allowbreak{}espelho\\_\\allowbreak{}separa\\_\\allowbreak{}os\\_\\allowbreak{}quatro}, '
+347094          '\\texttt{o\\_\\allowbreak{}autovetor\\_\\allowbreak{}comum\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vetor\\_\\allowbreak{}de\\_\\allowbreak{}bell}). '
+347095          'A parede da degenerescência: se os quatro vetores de Bell são autovetores de um operador A com o mesmo autovalor, A é escalar '
+347096          '(\\texttt{a\\_\\allowbreak{}degenerescencia\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}escalar}); se A anticomuta com um operador não '
+347097          'nulo, como a paridade, o autovalor é 0 '
+347098          '(\\texttt{a\\_\\allowbreak{}degenerescencia\\_\\allowbreak{}total\\_\\allowbreak{}nao\\_\\allowbreak{}convive\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}anticomutacao}); '
+347099          'logo, em H4, não há operador que anticomute com a paridade e tenha os quatro vetores de Bell degenerados com autovalor $\\beta$ $>$ 0 '
+347100          '(\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}tal\\_\\allowbreak{}operador\\_\\allowbreak{}com\\_\\allowbreak{}betatgl}), e para \\texttt{$-$V$_0$ '
+347101          '$\\cdot$ espelho} o nível de baixo é duplo '
+347102          '(\\texttt{o\\_\\allowbreak{}nivel\\_\\allowbreak{}de\\_\\allowbreak{}baixo\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}duplo}) '
+347103          '[REAL]. O subespaço fixo do espelho, que o módulo chama de setor de ligação, tem dimensão dois e é gerado por $\\Phi^{+}$ e $\\Psi$$^{+}$, com '
+347104          '$\\Phi$$^{-}$ e $\\Psi$$^{-}$ fora dele '
+347105          '(\\texttt{os\\_\\allowbreak{}bell\\_\\allowbreak{}mais\\_\\allowbreak{}estao\\_\\allowbreak{}no\\_\\allowbreak{}setor}, '
+347106          '\\texttt{espelho\\_\\allowbreak{}bell\\_\\allowbreak{}menos}, \\texttt{bell\\_\\allowbreak{}ne\\_\\allowbreak{}zero}, '
+347107          '\\texttt{os\\_\\allowbreak{}bell\\_\\allowbreak{}menos\\_\\allowbreak{}estao\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}setor}, '
+347108          '\\texttt{o\\_\\allowbreak{}coeficiente\\_\\allowbreak{}menos\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
+347109          '\\texttt{o\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao\\_\\allowbreak{}e\\_\\allowbreak{}gerado\\_\\allowbreak{}por\\_\\allowbreak{}dois\\_\\allowbreak{}bell}); '
+347110          'o hamiltoniano \\texttt{Hlig $\\beta$ V$_0$ = ($\\beta$ + V$_0$) $\\cdot$ 1 $-$ V$_0$ $\\cdot$ espelho} tem $\\Phi^{+}$ e $\\Psi$$^{+}$ no nível '
+347111          '$\\beta$ e $\\Phi$$^{-}$ e $\\Psi$$^{-}$ no nível $\\beta$ + 2V$_0$ (\\texttt{Hlig\\_\\allowbreak{}apply}, '
+347112          '\\texttt{os\\_\\allowbreak{}niveis\\_\\allowbreak{}do\\_\\allowbreak{}hamiltoniano\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}), com piso $\\beta$, '
+347113          '\\texttt{$\\beta$ $\\cdot$ $\\|$x$\\|$$^2$ $\\leq$ Re $\\langle\\!\\langle$x, Hlig x$\\rangle\\!\\rangle$} para V$_0$ $\\geq$ 0, atingido só nesse '
+347114          'subespaço quando V$_0$ $\\neq$ 0 (\\texttt{o\\_\\allowbreak{}piso}, '
+347115          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}so\\_\\allowbreak{}e\\_\\allowbreak{}atingido\\_\\allowbreak{}no\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}, '
+347116          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}norma}); a anticomutação vale com o sinal de um fator, e '
+347117          'não com a paridade, que comuta com o espelho '
+347118          '(\\texttt{cada\\_\\allowbreak{}sinal\\_\\allowbreak{}anticomuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}espelho}, '
+347119          '\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}troca\\_\\allowbreak{}os\\_\\allowbreak{}niveis}); e, '
+347120          'dentro do setor, a paridade separa $\\Phi^{+}$, de paridade $-$1, de $\\Psi$$^{+}$, de paridade +1 '
+347121          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}separa\\_\\allowbreak{}o\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}) '
+347122          '[REAL]. $\\beta$ é o nível do piso por hipótese do modelo, e não é derivado aqui.',
+347123          '\\item \\textbf{O vínculo de quatro estados, o fator 2 e o leitor aos pares} (módulos AResolucaoDoPsibitEmH4, OParLigadoEOSuperoperadorDeLeitura, '
+347124          'OLeitorAosParesEOPsibit, OPsibitDaOrbitaEmH4): o setor de ligação, na definição adotada, é a reta do par ligado, o vetor de Bell $\\Phi^{+}$, que os '
+347125          'módulos de H4 chamam de $\\Omega$ (nome local de H4, não o vácuo de Fock) e que, dentro do setor do espelho, é o que a paridade $-$1 isola. O vínculo '
+347126          'é de quatro estados, um aterrado: \\texttt{trava x = x $-$ $\\langle\\!\\langle$$\\Omega$, x$\\rangle\\!\\rangle$ $\\Omega$}, o lock sobre o par '
+347127          'ligado, vale 0 em $\\Omega$ e 1 nos outros três vetores de Bell, e só se anula na reta do par; com o acoplamento, um nível 0 e três níveis $\\beta$ '
+347128          '(\\texttt{Omega\\_\\allowbreak{}e\\_\\allowbreak{}bell}, '
+347129          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}aterra\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+347130          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}guarda\\_\\allowbreak{}os\\_\\allowbreak{}outros\\_\\allowbreak{}tres}, '
+347131          '\\texttt{o\\_\\allowbreak{}vinculo\\_\\allowbreak{}e\\_\\allowbreak{}trifasico\\_\\allowbreak{}com\\_\\allowbreak{}aterramento}, '
+347132          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}so\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}na\\_\\allowbreak{}reta\\_\\allowbreak{}do\\_\\allowbreak{}par}). '
+347133          'Para todo idempotente autoadjunto P, com K\\_$\\partial$ = 2(1 $-$ P) e o salto \\texttt{$\\surd$$\\beta$ $\\cdot$ '
+347134          '$\\surd$K\\_\\allowbreak{}$\\partial$}, o passo devolve o inteiro possível, \\texttt{$\\rho$ + D $\\rho$ = E $\\rho$ + (1 $-$ $\\beta$)($\\rho$ $-$ E '
+347135          '$\\rho$)}, o traço fica inteiro e em tempo contínuo o fator é e\\textsuperscript{$-$t$\\cdot$$\\beta$} '
+347136          '(\\texttt{o\\_\\allowbreak{}complemento\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+347137          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}leitura}, '
+347138          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}da\\_\\allowbreak{}dobra}, '
+347139          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}inteiro\\_\\allowbreak{}possivel}, '
+347140          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}volta\\_\\allowbreak{}inteiro}, '
+347141          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}dobra}); com a trava simples K\\_$\\partial$ = 1 $-$ P o fator é 1 $-$ $\\beta$/2 '
+347142          '(\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}da\\_\\allowbreak{}trava\\_\\allowbreak{}simples}, '
+347143          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}trava\\_\\allowbreak{}simples\\_\\allowbreak{}o\\_\\allowbreak{}fator\\_\\allowbreak{}e\\_\\allowbreak{}meio\\_\\allowbreak{}beta}); '
+347144          'no par ligado de H4, \\texttt{Ppar} é o projetor 4$\\times$4 sobre $\\Omega$ e o passo volta inteiro com 1 $-$ $\\beta$ '
+347145          '(\\texttt{Ppar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+347146          '\\texttt{Ppar\\_\\allowbreak{}idempotente}, \\texttt{Ppar\\_\\allowbreak{}autoadjunto}, '
+347147          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+347148          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}volta\\_\\allowbreak{}inteiro\\_\\allowbreak{}com\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}beta}). '
+347149          'Com K\\_$\\partial$ = c(1 $-$ P) o passo devolve a leitura inteira e o resto com fator 1 $-$ c$\\cdot$$\\beta$/2 '
+347150          '(\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}com\\_\\allowbreak{}fator}, '
+347151          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}com\\_\\allowbreak{}fator}); exigir que o sinal volte com tamanho 1 $-$ $\\beta$ força c = 2, desde '
+347152          'que $\\beta$ $\\neq$ 0 e haja coerência a apagar (\\texttt{o\\_\\allowbreak{}fator\\_\\allowbreak{}dois\\_\\allowbreak{}e\\_\\allowbreak{}forcado}); '
+347153          'e 2(1 $-$ P) = 1 $-$ M, com M = 2P $-$ 1 o reflexo em torno do par, involução autoadjunta '
+347154          '(\\texttt{K\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}, '
+347155          '\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+347156          '\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}). A leitura é uma esperança condicional: idempotente, unital, '
+347157          'guarda traço e adjunto, é positiva, é bimodular sobre o que comuta com P, e os seus pontos fixos são exatamente o que comuta com P '
+347158          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}unital}, '
+347159          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+347160          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}adjunto}, '
+347161          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+347162          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}comuta}, '
+347163          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}bimodular}, '
+347164          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}positiva}, '
+347165          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}ligado\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}superoperador\\_\\allowbreak{}de\\_\\allowbreak{}leitura}); '
+347166          'é a média da dobra, \\texttt{$\\tfrac12$($\\rho$ + M $\\rho$ M)}, e o passo é a mistura \\texttt{(1 $-$ $\\beta$/2) $\\rho$ + ($\\beta$/2) M $\\rho$ '
+347167          'M} (\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}da\\_\\allowbreak{}dobra}, '
+347168          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}mistura\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}, '
+347169          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}do\\_\\allowbreak{}reflexo}); com $\\beta$ = 1 o passo é a '
+347170          'leitura, e com $\\beta$ $\\neq$ 1 só coincide com a leitura onde já não havia nada a ler '
+347171          '(\\texttt{com\\_\\allowbreak{}beta\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura}, '
+347172          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}marca}) [REAL]. O leitor aos pares tem quatro estados de '
+347173          'controle, pronto, espera de cada letra e morto, e eles não são os quatro kets: o tique funde estados, e nenhuma rotulagem o faz operador de leitura '
+347174          'que guarde a norma (\\texttt{o\\_\\allowbreak{}tique\\_\\allowbreak{}confunde}, '
+347175          '\\texttt{nenhuma\\_\\allowbreak{}rotulagem\\_\\allowbreak{}faz\\_\\allowbreak{}do\\_\\allowbreak{}tique\\_\\allowbreak{}um\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}leitura}); '
+347176          'o que se identifica é o par que ele lê: a espera guarda a primeira letra, e o leitor volta ao pronto se e somente se as duas letras coincidem, que é '
+347177          'o autovalor $-$1 da paridade no ket do par; o par discordante mata '
+347178          '(\\texttt{a\\_\\allowbreak{}espera\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}letra}, '
+347179          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}concordancia}, '
+347180          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+347181          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}discordante\\_\\allowbreak{}mata}, \\texttt{ket\\_\\allowbreak{}ne\\_\\allowbreak{}neg}) [REAL]. Os '
+347182          'sinais do código de \\texttt{Psibit} são os do par de bits fora dos eixos, a órbita visita os quatro kets, o ket do código de $\\theta$ é autovetor '
+347183          'da paridade com o autovalor \\texttt{rhoParity $\\theta$}, e o ket esquece o peso (\\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}aux}, '
+347184          '\\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}do\\_\\allowbreak{}codigo}, '
+347185          '\\texttt{a\\_\\allowbreak{}orbita\\_\\allowbreak{}visita\\_\\allowbreak{}os\\_\\allowbreak{}quatro\\_\\allowbreak{}kets}, '
+347186          '\\texttt{cast\\_\\allowbreak{}sign\\_\\allowbreak{}int}, '
+347187          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}da\\_\\allowbreak{}orbita\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}autovalor}, '
+347188          '\\texttt{o\\_\\allowbreak{}ket\\_\\allowbreak{}esquece\\_\\allowbreak{}o\\_\\allowbreak{}peso}) [REAL]. K\\_$\\partial$ = 2(1 $-$ P) e a exigência de '
+347189          'que o sinal volte com 1 $-$ $\\beta$ são definição adotada [ONTO], e não lei demonstrada; a parte discreta do código posta como base ortonormal não é '
+347190          'isomorfismo de Hilbert da órbita, que não é espaço vetorial [OPEN].',
+347191          '\\item \\textbf{O J de Tomita no vetor de Bell} (módulo OJDeTomitaNoVetorDeBell): seja M a álgebra das matrizes 2$\\times$2 agindo no primeiro fator '
+347192          'de H4, e seja $\\Omega$ o vetor de Bell $\\Phi^{+}$, nome local de H4. A aplicação \\texttt{a $\\mapsto$ a $\\Omega$} é bijeção entre a álgebra e H4, '
+347193          'de modo que o vetor de Bell é cíclico e separante e cada vetor tem um só índice na álgebra (\\texttt{Omega\\_\\allowbreak{}apply}, '
+347194          '\\texttt{esq\\_\\allowbreak{}Omega}, \\texttt{a\\_\\allowbreak{}indexacao\\_\\allowbreak{}total}); um ket produto não é separante '
+347195          '(\\texttt{sem\\_\\allowbreak{}emaranhamento\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}indexacao}). O J, a conjugação com troca dos dois '
+347196          'fatores, é involução, antilinear, antiunitária e fixa $\\Omega$ (\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+347197          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}antilinear}, '
+347198          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}antiunitario}, '
+347199          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vetor}); vale \\texttt{J (a $\\Omega$) = a$^{H}$ $\\Omega$}, de '
+347200          'modo que o operador de Tomita é o próprio J, sem parte positiva, e o operador modular é trivial, $\\Delta$ = 1 '
+347201          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}modular}, '
+347202          '\\texttt{norma\\_\\allowbreak{}J}, \\texttt{o\\_\\allowbreak{}modular\\_\\allowbreak{}e\\_\\allowbreak{}trivial}); e J leva a álgebra do primeiro '
+347203          'fator no comutante, \\texttt{J (esq a) J = dir (conj a)} '
+347204          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}algebra\\_\\allowbreak{}ao\\_\\allowbreak{}comutante}, '
+347205          '\\texttt{a\\_\\allowbreak{}algebra\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}comutante}) [REAL]. Para estado fiel '
+347206          'não maximal, $\\Delta$ $\\neq$ 1 e S $\\neq$ J, e o grau finito geral é o teorema do comutante em dimensão finita, que o kernel já traz. Que este J '
+347207          'seja o índice da teoria fora de H4 é leitura [ONTO].',
+347208          '\\item \\textbf{O gerador de Lindblad da fronteira e o semigrupo, em dimensão finita} (módulos OLindbladDaFronteiraEmH4, '
+347209          'OSemigrupoDeLindbladDaFronteira): para K\\_$\\partial$ diagonal e não negativo, \\texttt{K = diagonal k}, o salto é \\texttt{$\\surd$$\\beta$ '
+347210          '$\\cdot$ $\\surd$K} e \\texttt{salto$^{H}$ $\\cdot$ salto = $\\beta$ $\\cdot$ K} (\\texttt{salto\\_\\allowbreak{}adjunto}, '
+347211          '\\texttt{o\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}raiz}); o gerador completo tem a forma por entrada '
+347212          '\\texttt{(gerador $\\rho$) p q = $-$($\\beta$/2) $\\cdot$ ($\\surd$k\\_\\allowbreak{}p $-$ $\\surd$k\\_\\allowbreak{}q)$^2$ $\\cdot$ $\\rho$ p q}, '
+347213          'não mexe nas populações, apaga a coerência entre níveis modulares distintos, preserva o traço e o adjunto '
+347214          '(\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}por\\_\\allowbreak{}entrada}, '
+347215          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+347216          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}adjunto}); com $\\beta$ $>$ 0 ele se anula em $\\rho$ '
+347217          'se e somente se $\\rho$ p q = 0 sempre que \\texttt{k p $\\neq$ k q}, e esse é o atrator '
+347218          '(\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}jurisdicao}, '
+347219          '\\texttt{a\\_\\allowbreak{}jurisdicao\\_\\allowbreak{}em\\_\\allowbreak{}H4\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}palavra}); no zero '
+347220          'modular, com k constante, o gerador é nulo, e o gerador modular dos dois lados só é não negativo se for nulo, de modo que K\\_$\\partial$ tem de ser '
+347221          'o gerador de um lado (\\texttt{no\\_\\allowbreak{}zero\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}dissipacao}, '
+347222          '\\texttt{o\\_\\allowbreak{}modular\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}so\\_\\allowbreak{}e\\_\\allowbreak{}positivo\\_\\allowbreak{}se\\_\\allowbreak{}nulo}). '
+347223          'O passo sem salto multiplica a população p por 1 $-$ $\\beta$$\\cdot$k\\_p, e o salto devolve $\\beta$$\\cdot$k\\_p '
+347224          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}salto\\_\\allowbreak{}devolve}); '
+347225          'com K projetor o fator é 1 $-$ $\\beta$ nos violadores e 1 no Nome, e compondo um salto por cláusula é (1 $-$ $\\beta$)\\textsuperscript{número de '
+347226          'cláusulas violadas} (\\texttt{ind\\_\\allowbreak{}nonneg}, '
+347227          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}de\\_\\allowbreak{}muitos\\_\\allowbreak{}saltos}); o passo completo multiplica a coerência (p, q) '
+347228          'por 1 $-$ ($\\beta$/2)($\\surd$k\\_p $-$ $\\surd$k\\_q)$^2$, exatamente 1 $-$ $\\beta$ quando K = 2Q com Q projetor, e (1 $-$ '
+347229          '$\\beta$)\\textsuperscript{n} depois de n passos (\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}por\\_\\allowbreak{}entrada}, '
+347230          '\\texttt{o\\_\\allowbreak{}vao}, \\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}do\\_\\allowbreak{}projetor}, '
+347231          '\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}n\\_\\allowbreak{}passos}); e, nesse caso, tem forma de Kraus, preserva o traço e, com 0 $\\leq$ '
+347232          '$\\beta$ $\\leq$ 1, a positividade (\\texttt{Q\\_\\allowbreak{}adjunto}, \\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}kraus}, '
+347233          '\\texttt{os\\_\\allowbreak{}operadores\\_\\allowbreak{}de\\_\\allowbreak{}kraus\\_\\allowbreak{}somam\\_\\allowbreak{}um}, '
+347234          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+347235          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}). O semigrupo multiplica a entrada (p, q) '
+347236          'por e\\textsuperscript{$-$t $\\cdot$ taxa p q}, com \\texttt{taxa p q = ($\\beta$/2)($\\surd$k\\_\\allowbreak{}p $-$ '
+347237          '$\\surd$k\\_\\allowbreak{}q)$^2$}; o gerador é a derivada dele, o traço é preservado e, para $\\beta$ $>$ 0, o semigrupo vai ao atrator quando t '
+347238          '$\\rightarrow$ $\\infty$ (\\texttt{no\\_\\allowbreak{}tempo\\_\\allowbreak{}zero}, '
+347239          '\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}, '
+347240          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada}, '
+347241          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+347242          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}vai\\_\\allowbreak{}ao\\_\\allowbreak{}atrator}); tem forma de Kraus, com coeficientes '
+347243          '(t$\\cdot$$\\beta$)\\textsuperscript{n}/n! e D\\_n diagonais, preserva a positividade e a positividade completa, com qualquer sistema auxiliar finito '
+347244          '(\\texttt{coef\\_\\allowbreak{}nonneg}, \\texttt{Dn\\_\\allowbreak{}adjunto}, \\texttt{termo\\_\\allowbreak{}apply}, '
+347245          '\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}kraus\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}, \\texttt{quad}, '
+347246          '\\texttt{taxa\\_\\allowbreak{}comm}, \\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}, '
+347247          '\\texttt{a\\_\\allowbreak{}positividade\\_\\allowbreak{}e\\_\\allowbreak{}completa}, '
+347248          '\\texttt{no\\_\\allowbreak{}produto\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}age\\_\\allowbreak{}so\\_\\allowbreak{}no\\_\\allowbreak{}primeiro\\_\\allowbreak{}fator}). '
+347249          'Para K autoadjunto não negativo qualquer em dimensão finita, K = U $\\cdot$ diagonal k $\\cdot$ U$^{H}$ '
+347250          '(\\texttt{todo\\_\\allowbreak{}K\\_\\allowbreak{}positivo\\_\\allowbreak{}se\\_\\allowbreak{}diagonaliza}, '
+347251          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}ao\\_\\allowbreak{}quadrado}), o gerador com o salto qualquer é o do caso diagonal visto na base de '
+347252          'K, e o semigrupo tem lei de semigrupo, preserva traço e positividade e tem o atrator (\\texttt{gerador\\_\\allowbreak{}e\\_\\allowbreak{}geradorDe}, '
+347253          '\\texttt{o\\_\\allowbreak{}salto\\_\\allowbreak{}geral\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}raiz}, '
+347254          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}com\\_\\allowbreak{}K\\_\\allowbreak{}qualquer}, '
+347255          '\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral}, '
+347256          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+347257          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}, '
+347258          '\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}com\\_\\allowbreak{}K\\_\\allowbreak{}qualquer}) [REAL]. Segue fora, sem tipo: K\\_$\\partial$ não '
+347259          'limitado, em dimensão infinita, em que $\\surd$K\\_$\\partial$ é operador fechado com domínio denso, o semigrupo mínimo pode perder traço, a forma de '
+347260          'Kraus passa a ser integral gaussiana sobre o grupo unitário e\\textsuperscript{i$\\xi$$\\surd$K\\_$\\partial$}, e o atrator só existe como aplicação '
+347261          'normal se o espectro for puramente pontual [OPEN]. Que $\\beta$ seja o da natureza não é afirmado: entra como número real com as hipóteses escritas '
+347262          'em cada teorema.',
+347263          '\\item \\textbf{O passo da fórmula é o fluxo sem salto; o traço dos blocos disjuntos} (módulos OPassoEOLindblad, OTracoDosBlocosDisjuntos): os '
+347264          'estados são as atribuições; cada cláusula dá um gerador modular, o projetor das atribuições que a violam, e um salto \\texttt{$\\surd$$\\beta$ '
+347265          '$\\cdot$ K\\_\\allowbreak{}C}; um passo da fórmula compõe os passos sem salto de todas as cláusulas e multiplica a população de x por (1 $-$ '
+347266          '$\\beta$) elevado a \\texttt{custoCNF $\\varphi$ x} '
+347267          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}na\\_\\allowbreak{}populacao}); depois de k passos, por '
+347268          '(1 $-$ $\\beta$) elevado a k $\\cdot$ \\texttt{custoCNF $\\varphi$ x}, que é, letra por letra, o peso do passo da fórmula que o kernel já traz '
+347269          '(\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}k\\_\\allowbreak{}passos\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}de\\_\\allowbreak{}OPassoEOFim}); '
+347270          'o Nome fica inteiro (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}inteiro\\_\\allowbreak{}no\\_\\allowbreak{}lindblad}); '
+347271          'partindo da identidade o traço depois de k passos é a soma lida '
+347272          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}lida\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}); e, com 0 $\\leq$ $\\beta$ $<$ 1, o '
+347273          'traço depois de k passos sem salto decide toda fórmula de n variáveis se e somente se n $\\cdot$ ln 2 $<$ k $\\cdot$ ($-$ln(1 $-$ $\\beta$)) '
+347274          '(\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}fecha\\_\\allowbreak{}no\\_\\allowbreak{}traco}). O passo é a parte sem salto do gerador, por isso '
+347275          'o traço cai; o gerador completo devolve no salto o que o passo tirou. Se $\\varphi$ só usa letras de S e $\\psi$ só usa letras fora de S, '
+347276          '2\\textsuperscript{n} $\\cdot$ Z($\\varphi$ ++ $\\psi$) = Z $\\varphi$ $\\cdot$ Z $\\psi$, e o mesmo vale no traço do passo '
+347277          '(\\texttt{satisfeita\\_\\allowbreak{}congr}, \\texttt{custo\\_\\allowbreak{}congr}, \\texttt{custo\\_\\allowbreak{}append}, '
+347278          '\\texttt{troca\\_\\allowbreak{}involutiva}, \\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}dos\\_\\allowbreak{}blocos\\_\\allowbreak{}disjuntos}, '
+347279          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}dos\\_\\allowbreak{}blocos\\_\\allowbreak{}disjuntos}); com '
+347280          'uma só letra partilhada, x e $\\neg$x, a igualdade do produto vale se e somente se q = 1, isto é, só sem dissipação '
+347281          '(\\texttt{soma\\_\\allowbreak{}em\\_\\allowbreak{}uma\\_\\allowbreak{}letra}, '
+347282          '\\texttt{com\\_\\allowbreak{}uma\\_\\allowbreak{}letra\\_\\allowbreak{}partilhada\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}falha}) '
+347283          '[REAL]. O passo age sobre os 2\\textsuperscript{n} pesos de uma vez, e contar passos não é contar letras de máquina; a cota por condicionamento, com '
+347284          'w letras partilhadas e 2\\textsuperscript{w} produtos, e qualquer cota inferior geral não estão provadas, e a falha do produto é falha desta regra, '
+347285          'não cota inferior de custo [OPEN].',
+347286          '\\item \\textbf{O gráviton, a imagem da leitura e a paridade} (módulos OGravitonEAImagemDaLeitura, OGravitonDoKernelNoAtrator, OGravitonEAParidade): '
+347287          'com K\\_$\\partial$ diagonal em dimensão finita, a leitura guarda a entrada (p, q) quando k p = k q e apaga as outras, e é idempotente '
+347288          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+347289          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}sse\\_\\allowbreak{}sem\\_\\allowbreak{}coerencia}, '
+347290          '\\texttt{a\\_\\allowbreak{}imagem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fixo}); o gerador se anula em $\\rho$ se e somente se a leitura '
+347291          'fixa $\\rho$ '
+347292          '(\\texttt{a\\_\\allowbreak{}imagem\\_\\allowbreak{}da\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nucleo\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
+347293          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}sse}); para todo t $\\neq$ 0 o transporte fixa $\\rho$ se e '
+347294          'somente se a leitura o fixa, a derivada em t = 0 se anula exatamente na imagem da leitura, e o transporte de qualquer $\\rho$ tende à leitura de '
+347295          '$\\rho$ (\\texttt{o\\_\\allowbreak{}transporte\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}imagem}, '
+347296          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}atravessa\\_\\allowbreak{}o\\_\\allowbreak{}transporte}, '
+347297          '\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}do\\_\\allowbreak{}transporte}, '
+347298          '\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}na\\_\\allowbreak{}imagem}, '
+347299          '\\texttt{o\\_\\allowbreak{}transporte\\_\\allowbreak{}tende\\_\\allowbreak{}a\\_\\allowbreak{}leitura}). Sem base, para P idempotente autoadjunto e '
+347300          'K\\_$\\partial$ = a$^2$P + b$^2$(1 $-$ P), com a $\\neq$ b, o gerador é nulo exatamente na soma das duas leituras de canto \\texttt{P $\\rho$ P + (1 '
+347301          '$-$ P) $\\rho$ (1 $-$ P)}, e o fluxo tem o gerador como derivada em todo tempo e tende à leitura '
+347302          '(\\texttt{o\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}, '
+347303          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}do\\_\\allowbreak{}idempotente}, '
+347304          '\\texttt{a\\_\\allowbreak{}decomposicao\\_\\allowbreak{}pelos\\_\\allowbreak{}cantos}, '
+347305          '\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}do\\_\\allowbreak{}idempotente}, '
+347306          '\\texttt{o\\_\\allowbreak{}canto\\_\\allowbreak{}da\\_\\allowbreak{}leitura}, '
+347307          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}pelos\\_\\allowbreak{}cantos\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+347308          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}no\\_\\allowbreak{}tempo\\_\\allowbreak{}zero}, '
+347309          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}do\\_\\allowbreak{}fluxo}, '
+347310          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}no\\_\\allowbreak{}fluxo}, '
+347311          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}do\\_\\allowbreak{}fluxo}, '
+347312          '\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}na\\_\\allowbreak{}leitura\\_\\allowbreak{}dos\\_\\allowbreak{}cantos}, '
+347313          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}tende\\_\\allowbreak{}a\\_\\allowbreak{}leitura}). No kernel, \\texttt{projPlus} é o centro do '
+347314          'gráviton: é o produto das duas fases conjugadas da luz, \\texttt{projPlus = $\\tfrac12$ $\\cdot$ $\\varepsilon$$_{+}$ $\\varepsilon$$_{-}$$^{T}$}, e '
 ````

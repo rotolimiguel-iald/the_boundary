@@ -3,7 +3,7 @@ import TGLExt.GeneralMetricEinstein
 set_option autoImplicit false
 
 /-!
-# A tétrada e a conexão de spin   [TGLExt — v421]
+# A tétrada e a conexão de spin
 
 O lado geométrico, só com definições do kernel (`tensorFieldJet`, `coordinateCurvature`, `frameMetricField`,
 `frameLeviCivita`): uma tétrada `E = (e^a_μ)` com inversa `D` e uma conexão `ω_μ{}^a{}_b` em índices de moldura.

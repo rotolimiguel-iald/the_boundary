@@ -5,17 +5,21 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A lei de campo pelas duas ordens do cociclo   [TGLExt — v421]
+# A lei de campo pelas duas ordens do cociclo
 
-Com `ATorcaoEACurvaturaPeloCociclo`, a geometria de Riemann e a equação de Einstein são lidas do cociclo.
+Com `ATorcaoEACurvaturaPeloCociclo`: se a 1ª ordem é nula, a 2ª ordem é o tensor de Riemann da
+métrica; e, com a hipótese do equilíbrio nas direções de luz e a fonte simétrica e conservada,
+vale a equação de Einstein com uma constante `Λ`.
 
 * ★★★★ `a_primeira_ordem_nula_sse_levi_civita`: entre as conexões de Lorentz, a 1ª ordem é nula se e só se a conexão é a de
   Levi-Civita de `g = Eᵀ η E`.
 * ★★★★★ `a_segunda_ordem_e_riemann`: com a 1ª ordem nula, a 2ª ordem é o tensor de Riemann da métrica.
 * ★★★★ `toda_tetrada_tem_a_primeira_ordem_nula`: toda tétrada suave invertível tem essa conexão.
-* ★★★★★ `a_lei_de_campo_pelas_duas_ordens`: 1ª ordem nula e traço da 2ª ordem em equilíbrio com a matéria nas direções de
-  luz dão `G + Λ g = κ T` com um só `Λ` no aberto conexo. O equilíbrio nas direções de luz é hipótese do teorema (a 1ª lei
-  modular no ponto); a passagem do cone nulo a Einstein é a do kernel (`GeometricEinsteinReconstruction`).
+* ★★★★★ `a_lei_de_campo_pelas_duas_ordens`: 1ª ordem nula e traço da 2ª ordem em equilíbrio com a
+  matéria nas direções de luz, com a fonte simétrica e conservada, dão `G + Λ g = κ T` com a
+  mesma constante `Λ` em todo o aberto conexo (o enunciado é de existência de `Λ`). O equilíbrio
+  nas direções de luz é hipótese do teorema (a 1ª lei modular no ponto); a passagem do cone nulo
+  a Einstein é a de `TGLExt.GeometricEinsteinReconstruction`.
 * ★★★ `leituraDePauli`: a leitura é habitada em `M₂(ℂ)`, e lá `det K(E v) = g(v, v)`; a direção é de luz se e só se o
   relógio é singular (`a_luz_e_o_relogio_singular`).
 
@@ -125,9 +129,10 @@ theorem a_leitura_e_riemann (U : Set Coordinate4) (hU : IsOpen U) (E D : TensorF
   have e2 := congrArg (fun z => D x *ᵥ z) e
   simpa only [Matrix.mulVec_mulVec, ← Matrix.mul_assoc, hDE x hx, Matrix.one_mul] using e2
 
-/-- ★★★★★ **A LEI DE CAMPO PELAS DUAS ORDENS DO COCICLO.** Se a primeira ordem é nula e o traço da segunda ordem equilibra
-o fluxo de matéria em toda direção de luz (a primeira lei modular no ponto), com a fonte simétrica e conservada, então
-existe um só `Λ` com `G + Λ g = κ T` em todo o aberto conexo. -/
+/-- ★★★★★ **A LEI DE CAMPO PELAS DUAS ORDENS DO COCICLO.** Se a primeira ordem é nula e o traço da
+segunda ordem equilibra o fluxo de matéria em toda direção de luz (a primeira lei modular no
+ponto, hipótese), com a fonte simétrica e conservada, então existe uma constante `Λ` com
+`G + Λ g = κ T` em todo o aberto conexo. -/
 theorem a_lei_de_campo_pelas_duas_ordens (U : Set Coordinate4) (hU : IsOpen U) (hconn : IsPreconnected U)
     (E D T : TensorField4) (ω : ConnectionField4) (κ : ℝ) (hE : SmoothMatrixOn U E) (hD : SmoothMatrixOn U D)
     (hω : SmoothConnectionOn U ω) (hED : ∀ x ∈ U, E x * D x = 1) (hDE : ∀ x ∈ U, D x * E x = 1)

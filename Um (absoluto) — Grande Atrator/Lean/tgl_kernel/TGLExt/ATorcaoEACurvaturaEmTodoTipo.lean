@@ -5,17 +5,22 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# Torção na 1ª ordem e curvatura na 2ª, em álgebra de qualquer tipo   [TGLExt — v421]
+# Torção na 1ª ordem e curvatura na 2ª, em álgebra de qualquer tipo
 
-`ATorcaoEACurvaturaPeloCociclo` provava a frase com estados em matrizes (tipo I finito). Aqui os estados são os do vácuo KMS
-de uma álgebra qualquer, perturbado por relógios autoadjuntos inteiros (`Pernas`).
+`ATorcaoEACurvaturaPeloCociclo` prova o enunciado com estados em matrizes (tipo I finito). Aqui o
+dado é um fluxo numa C*-álgebra e relógios autoadjuntos inteiros independentes (`Pernas`). Leitura
+[INPUT]: o fluxo é lido como o do vácuo, e o cociclo entre as pernas como o cociclo de Connes entre
+os estados perturbados; o estado perturbado, quando há um vácuo KMS, está em
+`OEstadoPerturbadoPeloRelogio`.
 
 * ★★★★★ `a_primeira_ordem_e_a_torcao`: 1ª ordem do cociclo do paralelogramo `= −i∫₀ᵗ σ_r(Σ_a T^a(u,w) P_a) dr`.
 * ★★★★★ `a_segunda_ordem_e_a_curvatura`: 1ª ordem da volta nula, 2ª ordem `= −i∫₀ᵗ σ_r(Σ_a (R(u,w)e_v)^a P_a) dr`.
 * ★★★★ `a_primeira_ordem_nula_sse`, `a_segunda_ordem_nula_sse`, `as_ordens_determinam`: o cociclo lê `T` e `R` sem perda.
 * ★★★★ `o_cociclo_le_o_tangente`, `a_familia_nao_tem_torcao`; ★★★★★ `a_segunda_ordem_da_familia`: para uma só família de
   estados, a torção é zero e a 2ª ordem é a curvatura da conexão que a própria família define.
-* ★★★★★ `o_vacuo_escreve_toda_geometria`: com pernas suficientes, toda métrica suave sai de uma família de estados do vácuo.
+* ★★★★★ `o_vacuo_escreve_toda_geometria`: com `Pernas F Indice`, toda métrica suave, simétrica e
+  invertível sai de uma família de estados do vácuo. O teorema vale para toda métrica e não escolhe
+  nenhuma.
 
 ## Estatuto
 
@@ -128,7 +133,7 @@ open scoped Matrix.Norms.Operator
 
 variable (L : Pernas F (Fin 4))
 
-/-- [DEF] O cociclo do paralelogramo: «`u` depois `w`» contra «`w` depois `u`», lidos em `x`. -/
+/-- [DEF] O cociclo do paralelogramo: `u` depois `w` contra `w` depois `u`, lidos em `x`. -/
 def cocicloDoParalelogramo (E : TensorField4) (ω : ConnectionField4) (x u w : Coordinate4) (s : ℝ) : ℝ → A :=
   L.cociclo (caminho E ω x u w s) (caminho E ω x w u s)
 

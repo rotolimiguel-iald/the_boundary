@@ -1,731 +1,907 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 406 de 484 · reading edition, part 406 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 406 de 542 · reading edition, part 406 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 374.201 a 374.919 do um.py; bytes [68577444, 68652367) da fonte (o original exato desta faixa: `curl -L -r 68577444-68652366 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V407_PSION_TEXT` (l. 374.406), `_V407_FONTES` (l. 374.613), `_V407_VERBATINS2` (l. 374.763), `_V407_SPECS` (l. 374.819)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 379.377 a 380.271 do um.py; bytes [72967810, 73041457) da fonte (o original exato desta faixa: `curl -L -r 72967810-73041456 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0405.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0407.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0406.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-374201                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_7': 'TGLExt/KEhATangente.lean',
-374202                           'TGLExt.KEhATangente.miguel_aponta_para_o_posto': 'TGLExt/KEhATangente.lean',
-374203                           'TGLExt.KEhATangente.miguel_e_a_mesma_regra_de_leitura': 'TGLExt/KEhATangente.lean',
-374204                           'TGLExt.KEhATangente.miguel_nao_passa': 'TGLExt/KEhATangente.lean',
-374205                           'TGLExt.KEhATangente.no_posto_o_acorde_e_a_projecao': 'TGLExt/KEhATangente.lean',
-374206                           'TGLExt.KEhATangente.o_angulo_e_lido_do_absoluto': 'TGLExt/KEhATangente.lean',
-374207                           'TGLExt.KEhATangente.transicaoLida': 'TGLExt/KEhATangente.lean',
-374208                           'TGLExt.KEhATangente.transicaoLida._proof_1': 'TGLExt/KEhATangente.lean',
-374209                           'TGLExt.KEhATangente.transicaoLida._proof_2': 'TGLExt/KEhATangente.lean',
-374210                           'TGLExt.KEhATangente.transicaoLida._proof_3': 'TGLExt/KEhATangente.lean',
-374211                           'TGLExt.KEhATangente.transicaoLida._proof_4': 'TGLExt/KEhATangente.lean',
-374212                           'TGLExt.KEhATangente.transicao_lida_eq_derivada': 'TGLExt/KEhATangente.lean',
-374213                           'TGLExt.LeituraPreservada.a_forma_nunca_zera': 'TGLExt/LeituraPreservada.lean',
-374214                           'TGLExt.LeituraPreservada.a_forma_se_reconstroi': 'TGLExt/LeituraPreservada.lean',
-374215                           'TGLExt.LeituraPreservada.a_leitura_preservada': 'TGLExt/LeituraPreservada.lean',
-374216                           'TGLExt.LeituraPreservada.ha_perda': 'TGLExt/LeituraPreservada.lean',
-374217                           'TGLExt.OGuarda.K': 'TGLExt/OGuarda.lean',
-374218                           'TGLExt.OGuarda.K._proof_1': 'TGLExt/OGuarda.lean',
-374219                           'TGLExt.OGuarda.K._proof_2': 'TGLExt/OGuarda.lean',
-374220                           'TGLExt.OGuarda.a_cobranca_nunca_completa': 'TGLExt/OGuarda.lean',
-374221                           'TGLExt.OGuarda.a_cobranca_tende_a_um': 'TGLExt/OGuarda.lean',
-374222                           'TGLExt.OGuarda.a_conta_fecha': 'TGLExt/OGuarda.lean',
-374223                           'TGLExt.OGuarda.antes_do_limite_sempre_falta': 'TGLExt/OGuarda.lean',
-374224                           'TGLExt.OGuarda.falta': 'TGLExt/OGuarda.lean',
-374225                           'TGLExt.OGuarda.o_que_falta_tende_a_um': 'TGLExt/OGuarda.lean',
-374226                           'TGLExt.OGuarda.o_recibo_e_fiel': 'TGLExt/OGuarda.lean',
-374227                           'TGLExt.OGuarda.o_recibo_le_so_as_bordas': 'TGLExt/OGuarda.lean',
-374228                           'TGLExt.OGuarda.quem_desce_paga': 'TGLExt/OGuarda.lean',
-374229                           'TGLExt.OGuarda.so_carimba_quem_atravessa': 'TGLExt/OGuarda.lean',
-374230                           'TGLExt.OIgual.K': 'TGLExt/OIgual.lean',
-374231                           'TGLExt.OIgual.K._proof_1': 'TGLExt/OIgual.lean',
-374232                           'TGLExt.OIgual.K._proof_2': 'TGLExt/OIgual.lean',
-374233                           'TGLExt.OIgual.K_e_a_lei': 'TGLExt/OIgual.lean',
-374234                           'TGLExt.OIgual.K_pos': 'TGLExt/OIgual.lean',
-374235                           'TGLExt.OIgual.K_refl': 'TGLExt/OIgual.lean',
-374236                           'TGLExt.OIgual.K_symm': 'TGLExt/OIgual.lean',
-374237                           'TGLExt.OIgual.K_trans': 'TGLExt/OIgual.lean',
-374238                           'TGLExt.OIgual.K_trans._simp_1_1': 'TGLExt/OIgual.lean',
-374239                           'TGLExt.OIgual.K_trans._simp_1_2': 'TGLExt/OIgual.lean',
-374240                           'TGLExt.OIgual.K_trans._simp_1_3': 'TGLExt/OIgual.lean',
-374241                           'TGLExt.OIgual.K_trans._simp_1_4': 'TGLExt/OIgual.lean',
-374242                           'TGLExt.OIgual.K_trans._simp_1_5': 'TGLExt/OIgual.lean',
-374243                           'TGLExt.OIgual.K_trans._simp_1_6': 'TGLExt/OIgual.lean',
-374244                           'TGLExt.OIgual.K_trans._simp_1_7': 'TGLExt/OIgual.lean',
-374245                           'TGLExt.OIgual.K_triangle': 'TGLExt/OIgual.lean',
-374246                           'TGLExt.OIgual.a_face_em_menos_i': 'TGLExt/OIgual.lean',
-374247                           'TGLExt.OIgual.cociclo_de_um_escalar': 'TGLExt/OIgual.lean',
-374248                           'TGLExt.OIgual.escalar_entre_normalizados_e_um': 'TGLExt/OIgual.lean',
-374249                           'TGLExt.OIgual.leitura': 'TGLExt/OIgual.lean',
-374250                           'TGLExt.OIgual.leitura_chain': 'TGLExt/OIgual.lean',
-374251                           'TGLExt.OIgual.leitura_norm': 'TGLExt/OIgual.lean',
-374252                           'TGLExt.OIgual.o_crivo_tem_testemunha_unica': 'TGLExt/OIgual.lean',
-374253                           'TGLExt.OIgual.o_fundo_e_a_media': 'TGLExt/OIgual.lean',
-374254                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_1': 'TGLExt/OIgual.lean',
-374255                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_2': 'TGLExt/OIgual.lean',
-374256                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_3': 'TGLExt/OIgual.lean',
-374257                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_4': 'TGLExt/OIgual.lean',
-374258                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_5': 'TGLExt/OIgual.lean',
-374259                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_6': 'TGLExt/OIgual.lean',
-374260                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_7': 'TGLExt/OIgual.lean',
-374261                           'TGLExt.OUmInscrito.a_luz_fixa_o_um': 'TGLExt/OUmInscrito.lean',
-374262                           'TGLExt.OUmInscrito.a_luz_tem_autovetor_o_um_inscrito': 'TGLExt/OUmInscrito.lean',
-374263                           'TGLExt.OUmInscrito.na_particula_so_o_zero': 'TGLExt/OUmInscrito.lean',
-374264                           'TGLExt.OUmInscrito.o_par_consigo': 'TGLExt/OUmInscrito.lean',
-374265                           'TGLExt.OUmInscrito.o_um_e_o_unico_fixo_da_luz': 'TGLExt/OUmInscrito.lean',
-374266                           'TGLExt.OUmInscrito.o_um_inscrito_e_a_exponencial_do_zero': 'TGLExt/OUmInscrito.lean',
-374267                           'TGLExt.OUmInscrito.o_um_nao_e_o_zero': 'TGLExt/OUmInscrito.lean',
-374268                           'TGLExt.Par.o_par_de_psions_e_o_graviton': 'TGLExt/Par.lean',
-374269                           'TGLExt.Par.the_corner_is_the_four_by_four': 'TGLExt/Par.lean',
-374270                           'TGLExt.Par.the_pair_is_bound': 'TGLExt/Par.lean',
-374271                           'TGLExt.Par.the_pair_is_read_by_the_graviton': 'TGLExt/Par.lean',
-374272                           'TGLExt.Par.the_pair_never_cancels': 'TGLExt/Par.lean',
-374273                           'TGLExt.PsionCanto.bellVec': 'TGLExt/PsionCanto.lean',
-374274                           'TGLExt.PsionCanto.bellVec._proof_1': 'TGLExt/PsionCanto.lean',
-374275                           'TGLExt.PsionCanto.bellVec.eq_1': 'TGLExt/PsionCanto.lean',
-374276                           'TGLExt.PsionCanto.cornerOf': 'TGLExt/PsionCanto.lean',
-374277                           'TGLExt.PsionCanto.cornerOf.eq_1': 'TGLExt/PsionCanto.lean',
-374278                           'TGLExt.PsionCanto.half_of_sqrt_two': 'TGLExt/PsionCanto.lean',
-374279                           'TGLExt.PsionCanto.jones_reading_of_the_contraction_is_the_corner': 'TGLExt/PsionCanto.lean',
-374280                           'TGLExt.PsionCanto.jones_reading_of_the_light_is_the_corner': 'TGLExt/PsionCanto.lean',
-374281                           'TGLExt.PsionCanto.lightOp': 'TGLExt/PsionCanto.lean',
-374282                           'TGLExt.PsionCanto.lightOp_apply': 'TGLExt/PsionCanto.lean',
-374283                           'TGLExt.PsionCanto.psionCornerF': 'TGLExt/PsionCanto.lean',
-374284                           'TGLExt.PsionCanto.psionCornerF_apply': 'TGLExt/PsionCanto.lean',
-374285                           'TGLExt.PsionCanto.psionCornerF_idem': 'TGLExt/PsionCanto.lean',
-374286                           'TGLExt.PsionCanto.psionCornerF_scalarises': 'TGLExt/PsionCanto.lean',
-374287                           'TGLExt.PsionCanto.psionCorner_is_the_corner_of_bellVec': 'TGLExt/PsionCanto.lean',
-374288                           'TGLExt.PsionCanto.psionCorner_reads_the_contraction': 'TGLExt/PsionCanto.lean',
-374289                           'TGLExt.PsionCanto.the_compressed_reading_is_one': 'TGLExt/PsionCanto.lean',
-374290                           'TGLExt.PsionCanto.the_physical_psion_is_linked_to_the_corner': 'TGLExt/PsionCanto.lean',
-374291                           'TGLExt.PsionCanto.the_physical_psion_passes_under_compression': 'TGLExt/PsionCanto.lean',
-374292                           'TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces': 'TGLExt/PsionCanto.lean',
-374293                           'TGLExt.PsionCanto.the_two_motors_agree_in_the_corner': 'TGLExt/PsionCanto.lean'},
-374294   'n_declarations_public': 131,
-374295   'excluidas_auxiliares': {'n': 33, 'por_classe': {'proof_simp_match_sunfold': 30, 'eq': 3, 'congr_simp': 0}},
-374296   'expected_ladder': 35449,
-374297   'baseline': {'version': 'v406',
-374298                'sha256': 'ddcb91930982d6143f47127d43020ab97cb9f5275331f470f2d0e4caaffd1fc0',
-374299                'gate_verdict': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE',
-374300                'ladder': 11860},
-374301   'chaves': [{'chave': 'testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma',
-374302               'caminho': ['testemunha_estatica_v396', 'fock_face', 'linked_to_the_corner_by_a_lemma'],
-374303               'era': 'literal False (v396 a v406)',
-374304               'agora': 'lida do kernel: o nome TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces no axiom_report, no trio, declarado em '
-374305                        'TGLExt/PsionCanto.lean, fonte por sha256',
-374306               'desde': 'v396'}],
-374307   'fica_false_por_teorema': ['full_static_witness_exists', 'trivial_inhabitant_exists'],
-374308   'fica_aberto': {'par_na_face_de_fock': 'o par de psions na FACE DE FOCK (dois psions sobre o vacuo Omega, o estado |G> = a†a†|0> da patente) segue '
-374309                                          '[OPEN]: o FockCertificate nao tem operadores de criacao como termo',
-374310                   'ponte_bell_tt': "a ponte entre o espaco de Bell (Fin 2 x Fin 2, C) e o setor TT do spin 2 (Fin 4, R) NAO e' termo: a pedra Par "
-374311                                    'justapoe as faces, nao as identifica'},
-374312   'respostas': [{'id': 'a_ligado',
-374313                  'fala': 'o gráviton é o estado ligado de dois psions',
-374314                  'teoremas': [{'curto': 'bell_reduced_half', 'completo': 'TGL.GravitonShadow.bell_reduced_half', 'rel': 'TGL/GravitonShadow.lean'},
-374315                               {'curto': 'the_unbonded_marginal_echoes',
-374316                                'completo': 'TGLExt.TestemunhaEstatica.the_unbonded_marginal_echoes',
-374317                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
-374318                  'diz': 'o par ligado (estado de Bell, emaranhado) tem CCI = 1/2, a Meia-Nat de emaranhamento; o produto, nao ligado, tem CCI = 0 e '
-374319                         'ecoa'},
-374320                 {'id': 'a_nunca_se_cancelam',
-374321                  'fala': 'eles nunca se cancelam porque representam a própria tensão irresolúvel no plano',
-374322                  'teoremas': [{'curto': 'the_pair_echoes',
-374323                                'completo': 'TGLExt.TestemunhaEstatica.the_pair_echoes',
-374324                                'rel': 'TGLExt/TestemunhaEstatica.lean'},
-374325                               {'curto': 'the_individual_does_not_echo',
-374326                                'completo': 'TGLExt.TestemunhaEstatica.the_individual_does_not_echo',
-374327                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
-374328                  'diz': "o par e' idempotente e tem traco 1 (nunca e' zero); o individuo nao ecoa: a marginal e' 1/2 da identidade"},
-374329                 {'id': 'a_lido_pelo_graviton',
-374330                  'fala': 'sua leitura se faz pelo gráviton (fase e retorno de fase)',
-374331                  'teoremas': [{'curto': 'helicity_two_rotation', 'completo': 'TGLExt.helicity_two_rotation', 'rel': 'TGLExt/LinearizedSpin2.lean'}],
-374332                  'diz': "a leitura e' a fase DOBRADA da helicidade 2 (e+ gira por 2 theta) e o retorno de fase e' a volta em theta = pi"},
-374333                 {'id': 'b_projetor_4x4',
-374334                  'fala': 'eu penso que é do projetor 4x4 (confira)',
-374335                  'teoremas': [{'curto': 'the_density_is_the_psion',
-374336                                'completo': 'TGLExt.TestemunhaEstatica.the_density_is_the_psion',
-374337                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
-374338                  'diz': "o canto escalar do psion e' o psionCorner 4x4 = bellProjector = a sombra canonica do graviton; a matriz 2x2 da pedra 92_ e' "
-374339                         'a face de UM psion'}],
-374340   'chaves_v406': [{'chave': 'rede_fock_v394.whole_certificate_inhabited',
-374341                    'caminho': ['rede_fock_v394', 'whole_certificate_inhabited'],
-374342                    'era': 'literal False (v394 a v405)',
-374343                    'agora': 'lida do kernel: physicalFockCertificate no trio, declarado no modulo do topo',
-374344                    'desde': 'v394'},
-374345                   {'chave': 'psibit_v395.conditional_psion_face.inhabitant_exhibited',
-374346                    'caminho': ['psibit_v395', 'conditional_psion_face', 'inhabitant_exhibited'],
-374347                    'era': 'literal False + status CONDITIONAL_ON_AN_UNINHABITED_CERTIFICATE (v395 a v405)',
-374348                    'agora': 'lida do kernel; status INHABITED_BY_physicalFockCertificate_V406 quando True',
-374349                    'desde': 'v395'},
-374350                   {'chave': 'testemunha_estatica_v396.fock_face.inhabitant_exhibited',
-374351                    'caminho': ['testemunha_estatica_v396', 'fock_face', 'inhabitant_exhibited'],
-374352                    'era': 'literal False + status CONDITIONAL_ON_AN_UNINHABITED_CERTIFICATE (v396 a v405)',
-374353                    'agora': 'lida do kernel; linked_to_the_corner_by_a_lemma SEGUE False (nenhum lema liga psion C ao psionCorner)',
-374354                    'desde': 'v396'},
-374355                   {'chave': 'witness_layers.canonical_full_witness_term_constructed',
-374356                    'caminho': ['witness_layers', 'canonical_full_witness_term_constructed'],
-374357                    'era': 'medida: nome ausente do axiom_report => False (v367 a v405)',
-374358                    'agora': 'sem patch: o modulo CanonicalFullTGLWitnessR1 declara o nome exato',
-374359                    'desde': 'v367'}],
-374360   'ressalvas': ["o elo das duas faces do psion e' de ESTRUTURA: Omega (o vacuo de Fock, em F de dimensao infinita) e Phi+ (o vetor de Bell, em C^4) "
-374361                 "NAO sao identificados (espacos distintos); o lema diz que nas duas faces o psion e' o vetor de norma 1 cujo canto e' o projetor "
-374362                 'sobre ele, que escalariza, pesa 1 e devolve o canto sob a leitura de Jones; a chave linked_to_the_corner_by_a_lemma le True nesse '
-374363                 "sentido e SO' nesse; o resultado sob compressao decorre de Omega ser fixo pela luz e de o canto ser projecao de posto 1 (vale para "
-374364                 'qualquer vetor unitario fixo pelo fluxo); o lema NAO relaciona as duas faces por uma aplicacao entre os espacos',
-374365                 'o par de psions na FACE DE FOCK (dois psions sobre Omega, |G> = a†a†|0> da patente) segue [OPEN]: o FockCertificate nao tem '
-374366                 "operadores de criacao como termo; a pedra Par e' sobre o canto de Bell finito",
-374367                 'a ponte entre o espaco do par (Fin 2 x Fin 2, C: o canto de Bell) e o setor TT do spin 2 linearizado (Fin 4, R: ePlus, eCross, rotZ) '
-374368                 "NAO e' termo: a pedra Par justapoe a face ligada e a face de helicidade, e a conjuncao nao e' identificacao; a leitura do canto como "
-374369                 "sombra do graviton e' [ONTO] (sem citacao [KNOWN] ate' haver fonte)",
-374370                 'o psion do acervo de 2025 (a†|0>, o quantum de um modo) e o psion do kernel (psion C = C.Omega, o proprio vacuo) sao leituras de '
-374371                 "datas diferentes; a estratigrafia e' datada: a cunhagem mais nova vale para o termo do kernel; o texto do ACOM/INPI de 2025 (que "
-374372                 'dava o par psi+ psi- como cancelado, igual ao vacuo) e a frase da Fronteira de 02/2026 (que dava |G> como produto nao emaranhado), '
-374373                 'ambos resumidos pelo agente de leitura do acervo [DECLARADO], ficam superados pela cunhagem de 03/11/2026 (E19), nao reescritos',
-374374                 "K(O) != bot para O compacto NAO esta' provado: a nao-trivialidade da rede e' teorema so' na cunha (herdado da v406); «nucleo II_inf» "
-374375                 "[KNOWN/DECLARADO]; o traco do nucleo e' ENNReal e ciclico, nao linear",
-374376                 "as sete pedras de 02/11 trazem as ressalvas ditas nos proprios docstrings; a revisao de terceiro do Sonnet de 02/11 cobriu so' tres "
-374377                 '(KEhATangente, APonteDoAtrito, OUmInscrito); as nove pedras foram conferidas pelo revisor de terceiro desta preparacao em 03/11/2026 '
-374378                 '(Sonnet, rodadas R1 e seguintes: #print axioms no trio, diff contra as origens e docstrings, nao as provas linha a linha; 0 alto e 0 '
-374379                 'medio em todas as rodadas; os baixos ficam ditos no caderno da revisao); a leitura de K como graviton (OIgual) e a chave como K '
-374380                 "(AChaveDaGuarda) sao leituras do operador [ONTO], nao termos; o_fundo_e_a_media rearranja a definicao e nao e' mecanismo",
-374381                 'o motor continuo no pilar quantico NAO entra na v407 (D38): o operador quer conteudo observavel e ainda nao disse o que; nenhum '
-374382                 'teste com a natureza entra nesta versao',
-374383                 "o teste (d) do ramo B do ringdown entra SO' por citacao do pre-registro V1.1 (MANIFESTO_PARAMETRIZACAO_03nov.json, sha16 "
-374384                 '1cd181f9a4ddb6d5): nenhum resultado, nenhuma PE em dado real; o poder de planejamento medido pela parametrizacao (3,7 a 3,9 sigma '
-374385                 "com 10 eventos; 2,1 a 3,2 sigma com a incerteza do vies do aparelho) e' DECLARADO pelo agente da parametrizacao; pela opcao (c) do "
-374386                 "operador o teste so' entra no um.py se tiver poder; os dois intervalos ficam ABAIXO de 5 sigma: parede medida, nao falsificacao; por "
-374387                 "(c) o resultado nao entra; entra so' a citacao do pre-registro",
-374388                 'full_static_witness_exists e trivial_inhabitant_exists seguem False POR TEOREMA (o vazamento continuo proibe o fecho estatico; a '
-374389                 'exclusao Delta^1/2 J Delta^1/2 = J): nao sao lacunas',
-374390                 'os nomes das pedras sao do operador: PsionCanto (aceito), Par (dado) e as sete de 02/11 (ratificados) em 03/11/2026; o nome '
-374391                 'CanonicalFullTGLWitnessR1 (v406, kernel) foi ratificado na mesma fala («concordo com todos os nomes e os ratifico»; DESENHO_v407 '
-374392                 '§5-bis.3) e nao muda de modulo',
-374393                 "nenhum desfecho experimental, nenhum dado novo, nenhuma creditacao: validade no kernel nao e' creditacao; o gate nao se move; "
-374394                 "NOT_FALSIFIED nunca e' confirmacao"],
-374395   'verbatins': ['v407_cun_b89e4c909f37e163', 'v407_cun_73466598d3419fb0', 'v407_cun_57250bbbaca9fd39'],
-374396   'teste_d': {'fonte_chave': 'teste_d_manifesto_parametrizacao_03nov',
-374397               'manifesto_sha16': '1cd181f9a4ddb6d5',
-374398               'manifesto_sha256': '1cd181f9a4ddb6d565fb3d11a9a5a2bf802c9f2abbcbdbb822c3c11afa4bb890',
-374399               'so_citado': True,
-374400               'resultado_no_um_py': None,
-374401               'opcao_do_operador': "c (uma analise sintetica para a convergencia, depois as 10 cegas; so' entra com poder)"},
-374402   'regra_do_4_44': 'o 4,44 nunca vai sozinho: z_disc = 4,44 calibrado (p unilateral 4,4e-6), ABAIXO do degrau de 5 sigma da creditacao; z_delta = '
-374403                    "-1,48 com poder 5,73; ln B = 9,18 (nao e' sigma); beta fixo vence beta livre; veredito NOT_FALSIFIED_POWERED, nao discriminado a "
-374404                    'sensibilidade disponivel; a calibracao sup_caixa foi escolha da gerencia (bruto: 4,29 e -1,88); fonte: '
-374405                    'RESULTADO_FASE9_V2_C1_20261023_122926.json (sha16 fbac2908fa9ddb75)'}
-374406  _V407_PSION_TEXT = {'estatuto': '[REAL] os termos do kernel do rito: as 76 ancoras das nove pedras (TGLExt.PsionCanto.* e TGLExt.Par.* incluidos), no trio, com '
-374407               'proveniencia no modulo esperado, e os 9 modulos por sha256; [REAL] a chave '
-374408               'testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma LIDA do kernel (nao literal) e o que fica False por teorema '
-374409               'conferido False; [REAL] a escada exata e o beta = alfa CODATA 2018 x sqrt(e) em runtime; [INPUT] a ordem do operador (03/11/2026, '
-374410               'sha16 b89e4c909f37e163: «o lema que liga o psion ao canto também já pode ser derivado»), a decisao (sha16 73466598d3419fb0: «Concordo '
-374411               'com o nome»; «concordo com todos os nomes e os ratifico») e o nome do par (sha16 57250bbbaca9fd39: “Par”); [ONTO] as leituras dele (o '
-374412               'graviton como o estado ligado de dois psions; o banho holografico); [DECLARADO] o acervo de 2025, os recibos de compilacao e o '
-374413               'manifesto do teste (d); [KNOWN/OPEN] K(O) != bot para O compacto; [OPEN] o par na face de Fock; o teste com a natureza: beta a 5 sigma',
-374414   'escopo': '[REAL] O que entra no um.py: 9 modulos novos em TGLExt/ -- PsionCanto (nome aceito), Par (nome dado) e as sete pedras de 02/11 de nome '
-374415             'ratificado (APonteDoAtrito, OUmInscrito, KEhATangente, AChaveDaGuarda, OGuarda, LeituraPreservada, OIgual). (A) A PsionCanto prova, para '
-374416             'todo FockCertificate (binder) e sem hipotese no physicalFockCertificate da v406: psionCornerF escalariza, <psi, Delta^{it} psi> = 1, P '
-374417             'Delta^{it} P = P (a leitura de Jones do fluxo da luz pelo canto do psion devolve o canto) e a contracao de Jones e o fluxo da luz leem o '
-374418             "mesmo no canto. (B) O lema das duas faces (the_psion_is_the_corner_on_both_faces): nas duas faces o psion e' o vetor de norma 1 cujo "
-374419             "canto e' o projetor sobre ele; o canto escalariza; pesa 1; o motor comprimido devolve o canto; psionCorner.p = |Phi+><Phi+| (cornerOf "
-374420             "bellVec). (C) A pedra Par compoe, sob a cunhagem do operador de 03/11, so' termos que o kernel ja tinha: o par e' LIGADO (psionCorner = "
-374421             "sombra do graviton, CCI = 1/2; o produto tem CCI = 0), nunca se cancela (idempotente, traco 1; o individuo nao ecoa), a leitura e' a "
-374422             "fase dobrada da helicidade 2 com retorno em theta = pi, e o canto e' o projetor 4x4. Com o lema, a chave que o um.py trazia como literal "
-374423             'False desde a v396 passa a ser LIDA do kernel do proprio rito (errata E18). O registro confere, em runtime: as ancoras; os 9 sha256; a '
-374424             'raiz com os nove imports; a chave; as respostas do operador pelos teoremas que ja existiam; as sete pedras de 02/11; o que fica False '
-374425             'por teorema; a escada; os registros antigos selados; as bandeiras; a proveniencia; o beta; o gate com o mesmo veredito da base; o teste '
-374426             "(d) so' por citacao.",
-374427   'limites': ["[REAL, escopo] o elo das duas faces do psion e' de ESTRUTURA: Omega (o vacuo de Fock, em F de dimensao infinita) e Phi+ (o vetor de "
-374428               "Bell, em C^4) NAO sao identificados (espacos distintos); o lema diz que nas duas faces o psion e' o vetor de norma 1 cujo canto e' o "
-374429               'projetor sobre ele, que escalariza, pesa 1 e devolve o canto sob a leitura de Jones; a chave linked_to_the_corner_by_a_lemma le True '
-374430               "nesse sentido e SO' nesse; o resultado sob compressao decorre de Omega ser fixo pela luz e de o canto ser projecao de posto 1 (vale "
-374431               'para qualquer vetor unitario fixo pelo fluxo); o lema NAO relaciona as duas faces por uma aplicacao entre os espacos',
-374432               '[OPEN] o par de psions na FACE DE FOCK (dois psions sobre Omega, |G> = a†a†|0> da patente) segue [OPEN]: o FockCertificate nao tem '
-374433               "operadores de criacao como termo; a pedra Par e' sobre o canto de Bell finito",
-374434               '[REAL, escopo] a ponte entre o espaco do par (Fin 2 x Fin 2, C: o canto de Bell) e o setor TT do spin 2 linearizado (Fin 4, R: ePlus, '
-374435               "eCross, rotZ) NAO e' termo: a pedra Par justapoe a face ligada e a face de helicidade, e a conjuncao nao e' identificacao; a leitura "
-374436               "do canto como sombra do graviton e' [ONTO] (sem citacao [KNOWN] ate' haver fonte)",
-374437               '[DECLARADO/ONTO] o psion do acervo de 2025 (a†|0>, o quantum de um modo) e o psion do kernel (psion C = C.Omega, o proprio vacuo) sao '
-374438               "leituras de datas diferentes; a estratigrafia e' datada: a cunhagem mais nova vale para o termo do kernel; o texto do ACOM/INPI de "
-374439               '2025 (que dava o par psi+ psi- como cancelado, igual ao vacuo) e a frase da Fronteira de 02/2026 (que dava |G> como produto nao '
-374440               'emaranhado), ambos resumidos pelo agente de leitura do acervo [DECLARADO], ficam superados pela cunhagem de 03/11/2026 (E19), nao '
-374441               'reescritos',
-374442               "[OPEN/KNOWN] K(O) != bot para O compacto NAO esta' provado: a nao-trivialidade da rede e' teorema so' na cunha (herdado da v406); "
-374443               "«nucleo II_inf» [KNOWN/DECLARADO]; o traco do nucleo e' ENNReal e ciclico, nao linear",
-374444               '[DECLARADO] as sete pedras de 02/11 trazem as ressalvas ditas nos proprios docstrings; a revisao de terceiro do Sonnet de 02/11 cobriu '
-374445               "so' tres (KEhATangente, APonteDoAtrito, OUmInscrito); as nove pedras foram conferidas pelo revisor de terceiro desta preparacao em "
-374446               '03/11/2026 (Sonnet, rodadas R1 e seguintes: #print axioms no trio, diff contra as origens e docstrings, nao as provas linha a linha; 0 '
-374447               'alto e 0 medio em todas as rodadas; os baixos ficam ditos no caderno da revisao); a leitura de K como graviton (OIgual) e a chave como '
-374448               "K (AChaveDaGuarda) sao leituras do operador [ONTO], nao termos; o_fundo_e_a_media rearranja a definicao e nao e' mecanismo",
-374449               '[INPUT] o motor continuo no pilar quantico NAO entra na v407 (D38): o operador quer conteudo observavel e ainda nao disse o que; '
-374450               'nenhum teste com a natureza entra nesta versao',
-374451               "[DECLARADO] o teste (d) do ramo B do ringdown entra SO' por citacao do pre-registro V1.1 (MANIFESTO_PARAMETRIZACAO_03nov.json, sha16 "
-374452               '1cd181f9a4ddb6d5): nenhum resultado, nenhuma PE em dado real; o poder de planejamento medido pela parametrizacao (3,7 a 3,9 sigma com '
-374453               "10 eventos; 2,1 a 3,2 sigma com a incerteza do vies do aparelho) e' DECLARADO pelo agente da parametrizacao; pela opcao (c) do "
-374454               "operador o teste so' entra no um.py se tiver poder; os dois intervalos ficam ABAIXO de 5 sigma: parede medida, nao falsificacao; por "
-374455               "(c) o resultado nao entra; entra so' a citacao do pre-registro",
-374456               '[REAL, teorema] full_static_witness_exists e trivial_inhabitant_exists seguem False POR TEOREMA (o vazamento continuo proibe o fecho '
-374457               'estatico; a exclusao Delta^1/2 J Delta^1/2 = J): nao sao lacunas',
-374458               '[INPUT] os nomes das pedras sao do operador: PsionCanto (aceito), Par (dado) e as sete de 02/11 (ratificados) em 03/11/2026; o nome '
-374459               'CanonicalFullTGLWitnessR1 (v406, kernel) foi ratificado na mesma fala («concordo com todos os nomes e os ratifico»; DESENHO_v407 '
-374460               '§5-bis.3) e nao muda de modulo',
-374461               "[REAL] nenhum desfecho experimental, nenhum dado novo, nenhuma creditacao: validade no kernel nao e' creditacao; o gate nao se move; "
-374462               "NOT_FALSIFIED nunca e' confirmacao",
-374463               'E18 -- testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma = False (literal, v396 a v406) registrava o estado de entao: '
-374464               'nenhum lema ligava psion C (a face de Fock: o vetor Omega) ao psionCorner (a face concreta: o projetor de Bell 4x4). Na v407 a chave '
-374465               "e' LIDA do kernel do proprio rito: TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces (no trio, declarado em "
-374466               "TGLExt/PsionCanto.lean). O CONTEUDO do elo e' de ESTRUTURA, nao de vetores: nas duas faces o psion e' o vetor de norma 1 cujo canto e' "
-374467               'o projetor sobre ele; o canto escalariza; pesa 1; o motor comprimido (leitura de Jones) devolve o canto; Omega e Phi+ NAO sao '
-374468               'identificados (espacos distintos). O par de psions na face de Fock segue [OPEN] (o FockCertificate nao tem operadores de criacao como '
-374469               "termo). O texto selado das versoes anteriores nao e' reescrito: onde a v396, a v406 e os registros testemunha_estatica_v396, "
-374470               'cunhagens_v396 e fechamento_v406 dizem no presente que nenhum lema liga psion C ao psionCorner, leia-se: era o estado da data; desde a '
-374471               "v407 o lema esta' no kernel e a chave e' lida",
-374472               'E19 -- a estratigrafia do psion e do par (acervo do iMac, PSION_NO_ACERVO_03nov.md, sha16 823206bc6d5a74af [DECLARADO pelo agente]): o '
-374473               'texto do ACOM/INPI de 2025 (que dava o par psi+ psi- como cancelado, igual ao vacuo, e o graviton como psi+ psi+) e a frase da '
-374474               'Fronteira de 02/2026 (que dava |G> como produto nao emaranhado), resumidos pelo agente de leitura [DECLARADO], ficam SUPERADOS pela '
-374475               "cunhagem do operador de 03/11/2026 (sha16 73466598d3419fb0): o par e' LIGADO (estado de Bell, emaranhado, CCI = 1/2), nunca se "
-374476               "cancela, e a leitura e' pelo graviton (fase dobrada e retorno de fase). A cunhagem mais nova vale para o termo do kernel; os textos de "
-374477               "2025 e de 02/2026 ficam como registro, nao reescritos. O 'psion' do acervo de 2025 (o quantum a†|0> de um modo estacionario) e o psion "
-374478               'do kernel (psion C = C.Omega, o proprio vacuo) sao leituras de datas diferentes',
-374479               'E20 -- o registro fechamento_v406 (selado na v406) cobrava, na checagem c8, que o lema que falta (linked_to_the_corner_by_a_lemma) '
-374480               "SEGUIA False; era verdadeiro na data. Na v407 a checagem c8 do fechamento_v406 fica como registro («ate' a v406») e a vigente exige a "
-374481               'chave lida do kernel (verdadeiro, igual a leitura do lema), junto de full_static_witness_exists e trivial_inhabitant_exists, que '
-374482               'seguem False por teorema. O veredito do fechamento_v406 nao muda de prefixo. A mesma lacuna de fidelidade das versoes anteriores: um '
-374483               'registro preso a um estado que a versao seguinte muda',
-374484               'o registro CONFERE o que o kernel do proprio rito prova (os termos no trio, a proveniencia, as fontes por sha256) e o que o core deste '
-374485               "rito gravou; nao prova nada por si: quem prova e' o kernel; validade no kernel nao e' creditacao; o gate nao se move; nao e' teste: "
-374486               'nao acrescenta rito, dado nem desfecho',
-374487               "[REAL] o que mudou de v406 para v407 nos registros antigos e' SO' o que eles leem: linked_to_the_corner_by_a_lemma deixa de ser "
-374488               'literal False e passa a leitura do kernel (errata E18); o fechamento_v406 c8 e o cunhagens_v406 u7 ganham a versao (errata E20); '
-374489               "nenhum texto selado e' reescrito",
-374490               "[DECLARADO -> REAL] a construcao das nove pedras e' da gerencia c1 (02 e 03/11/2026): o que a v407 faz e' recompila-las no sandbox "
-374491               'k407c e no rito; o parecer do Sonnet sobre tres delas (02/11) e a revisao de terceiro desta preparacao ficam como fontes [DECLARADO]; '
-374492               "o que vale no rito e' o Audit do rito"],
-374493   'diz': ['os 9 modulos estao no kernel do rito, no trio, com bandeira e proveniencia nos modulos deles; as ancoras sao lidas deste kernel; a fonte '
-374494           "de cada modulo e' a pinada (sha256)",
-374495           "o psion e o canto sao a mesma construcao nas duas faces: o lema esta' no kernel e a chave que ligava as duas faces e' lida dele (elo de "
-374496           'estrutura, nao de vetores); a leitura de Jones comprime o fluxo da luz no canto e devolve o canto',
-374497           "o par e' ligado e nunca se cancela; o individuo nao ecoa; a leitura e' pela fase dobrada e pelo retorno em pi; o canto e' o projetor 4x4: "
-374498           'as tres respostas do operador de 03/11 conferem no kernel, pelos teoremas que ja existiam',
-374499           "o veredito do gate e' o mesmo da v406 selada; nenhum dado novo; nenhum rito de natureza alterado; beta = alfa x sqrt e em runtime"],
-374500   'nao_diz': ["que isto seja um teste com a natureza: nao ha' desfecho experimental; nenhum dado novo entra",
-374501               "que a gravidade quantica esteja creditada: a confirmacao segue proibida (creditacao); o que ha' e' validade no kernel",
-374502               "que Omega (o vacuo de Fock) e Phi+ (o vetor de Bell) sejam o mesmo vetor: o elo das duas faces do psion e' de ESTRUTURA (a mesma "
-374503               'construcao «canto escalar de um vetor de norma 1»), em espacos distintos',
-374504               'que o par de psions exista na face de Fock: dois psions sobre o vacuo (a†a†|0>) seguem [OPEN]; o FockCertificate nao tem operadores de '
-374505               'criacao como termo',
-374506               "que o espaco de Bell (Fin 2 x Fin 2, C) seja identificado com o setor TT do spin 2 (Fin 4, R): a conjuncao das faces nao e' "
-374507               'identificacao',
-374508               'que a condicao posta pelo operador («se funcionar sob compressão elevando o potencial do resultado do código final em 1=1=HAJA_LUZ») '
-374509               "tenha sido testada com a natureza: o que o kernel entrega e' a leitura de Jones sob compressao (validade); nao ha' teste de natureza "
-374510               'nesta versao',
-374511               "que o teste (d) do ramo B tenha rodado, tenha resultado ou tenha poder: so' o pre-registro V1.1 e' citado; nenhuma PE em dado real",
-374512               "que o motor continuo tenha entrado no pilar quantico: fica fora (D38); a fala «quero conteúdo observável … banho holográfico» e' "
-374513               'cunhagem [ONTO], sem termo',
-374514               "que o gate tenha se movido: o veredito e' o mesmo da v406 selada, conferido em runtime",
-374515               "que K(O) != bot valha para O compacto: so' na cunha (herdado da v406)",
-374516               'que as pedras tenham revisao de terceiro POR DENTRO das provas: em 02/11 o Sonnet reviu tres das sete (docstrings e enunciados); em '
-374517               '03/11 o revisor desta preparacao conferiu as nove por #print axioms, diff contra as origens e docstrings, nao as provas linha a linha'],
-374518   'extras': {'leituras_do_operador': {'o_par_e_o_graviton': "o graviton e' o estado ligado de dois psions; eles nunca se cancelam porque representam "
-374519                                                             'a propria tensao irresoluvel no plano; a leitura se faz pelo graviton (fase e retorno de '
-374520                                                             'fase) [ONTO]; o kernel entrega, SOB essa leitura e como composicao de termos que ja '
-374521                                                             "existiam, que o par e' ligado (CCI = 1/2), nunca se cancela (idempotente, traco 1), que "
-374522                                                             "o individuo nao ecoa, que a leitura e' a fase dobrada da helicidade 2 com retorno em pi, "
-374523                                                             "e que o canto e' o projetor 4x4 (pedra Par)",
-374524                                       'o_canto_e_o_4x4': "o canto escalar do psion e' o projetor 4x4 (psionCorner = bellProjector = a sombra canonica "
-374525                                                          "do graviton), e nao a matriz 2x2 da pedra 92_ (essa e' a face de UM psion) [REAL: "
-374526                                                          'the_density_is_the_psion e the_corner_is_the_four_by_four]',
-374527                                       'banho_holografico': '«eu quero conteúdo observável, porque a meu ver é o banho holográfico, é a própria '
-374528                                                            'energia escura funcionando, mas ainda não consegui explicar com precisão o que eu quero» '
-374529                                                            '[ONTO/INPUT]: o motor continuo no pilar quantico NAO entra na v407 (D38 segue); a fala '
-374530                                                            'fica registrada como cunhagem; a gerencia ofereceu LINGUA para ele reconhecer ou recusar '
-374531                                                            '(a cobranca contínua charged = 1 - exp(-t beta g); a razao entre o vazamento do canto do '
-374532                                                            'par ligado e o do produto; delta<K_bdry> = beta|1+w|), sem decidir por ele',
-374533                                       'estatuto': "[ONTO/INPUT -- leituras, cunhagens e ordens do operador de 03/11/2026; nada disto e' termo de "
-374534                                                   "kernel; o que e' termo esta nas ancoras e nos 9 modulos; a leitura fisica nao virou teorema]"},
-374535              'ressalvas': ["o elo das duas faces do psion e' de ESTRUTURA: Omega (o vacuo de Fock, em F de dimensao infinita) e Phi+ (o vetor de "
-374536                            "Bell, em C^4) NAO sao identificados (espacos distintos); o lema diz que nas duas faces o psion e' o vetor de norma 1 cujo "
-374537                            "canto e' o projetor sobre ele, que escalariza, pesa 1 e devolve o canto sob a leitura de Jones; a chave "
-374538                            "linked_to_the_corner_by_a_lemma le True nesse sentido e SO' nesse; o resultado sob compressao decorre de Omega ser fixo "
-374539                            'pela luz e de o canto ser projecao de posto 1 (vale para qualquer vetor unitario fixo pelo fluxo); o lema NAO relaciona '
-374540                            'as duas faces por uma aplicacao entre os espacos',
-374541                            'o par de psions na FACE DE FOCK (dois psions sobre Omega, |G> = a†a†|0> da patente) segue [OPEN]: o FockCertificate nao '
-374542                            "tem operadores de criacao como termo; a pedra Par e' sobre o canto de Bell finito",
-374543                            'a ponte entre o espaco do par (Fin 2 x Fin 2, C: o canto de Bell) e o setor TT do spin 2 linearizado (Fin 4, R: ePlus, '
-374544                            "eCross, rotZ) NAO e' termo: a pedra Par justapoe a face ligada e a face de helicidade, e a conjuncao nao e' "
-374545                            "identificacao; a leitura do canto como sombra do graviton e' [ONTO] (sem citacao [KNOWN] ate' haver fonte)",
-374546                            'o psion do acervo de 2025 (a†|0>, o quantum de um modo) e o psion do kernel (psion C = C.Omega, o proprio vacuo) sao '
-374547                            "leituras de datas diferentes; a estratigrafia e' datada: a cunhagem mais nova vale para o termo do kernel; o texto do "
-374548                            'ACOM/INPI de 2025 (que dava o par psi+ psi- como cancelado, igual ao vacuo) e a frase da Fronteira de 02/2026 (que dava '
-374549                            '|G> como produto nao emaranhado), ambos resumidos pelo agente de leitura do acervo [DECLARADO], ficam superados pela '
-374550                            'cunhagem de 03/11/2026 (E19), nao reescritos',
-374551                            "K(O) != bot para O compacto NAO esta' provado: a nao-trivialidade da rede e' teorema so' na cunha (herdado da v406); "
-374552                            "«nucleo II_inf» [KNOWN/DECLARADO]; o traco do nucleo e' ENNReal e ciclico, nao linear",
-374553                            'as sete pedras de 02/11 trazem as ressalvas ditas nos proprios docstrings; a revisao de terceiro do Sonnet de 02/11 '
-374554                            "cobriu so' tres (KEhATangente, APonteDoAtrito, OUmInscrito); as nove pedras foram conferidas pelo revisor de terceiro "
-374555                            'desta preparacao em 03/11/2026 (Sonnet, rodadas R1 e seguintes: #print axioms no trio, diff contra as origens e '
-374556                            'docstrings, nao as provas linha a linha; 0 alto e 0 medio em todas as rodadas; os baixos ficam ditos no caderno da '
-374557                            'revisao); a leitura de K como graviton (OIgual) e a chave como K (AChaveDaGuarda) sao leituras do operador [ONTO], nao '
-374558                            "termos; o_fundo_e_a_media rearranja a definicao e nao e' mecanismo",
-374559                            'o motor continuo no pilar quantico NAO entra na v407 (D38): o operador quer conteudo observavel e ainda nao disse o que; '
-374560                            'nenhum teste com a natureza entra nesta versao',
-374561                            "o teste (d) do ramo B do ringdown entra SO' por citacao do pre-registro V1.1 (MANIFESTO_PARAMETRIZACAO_03nov.json, sha16 "
-374562                            '1cd181f9a4ddb6d5): nenhum resultado, nenhuma PE em dado real; o poder de planejamento medido pela parametrizacao (3,7 a '
-374563                            "3,9 sigma com 10 eventos; 2,1 a 3,2 sigma com a incerteza do vies do aparelho) e' DECLARADO pelo agente da "
-374564                            "parametrizacao; pela opcao (c) do operador o teste so' entra no um.py se tiver poder; os dois intervalos ficam ABAIXO de "
-374565                            "5 sigma: parede medida, nao falsificacao; por (c) o resultado nao entra; entra so' a citacao do pre-registro",
-374566                            'full_static_witness_exists e trivial_inhabitant_exists seguem False POR TEOREMA (o vazamento continuo proibe o fecho '
-374567                            'estatico; a exclusao Delta^1/2 J Delta^1/2 = J): nao sao lacunas',
-374568                            'os nomes das pedras sao do operador: PsionCanto (aceito), Par (dado) e as sete de 02/11 (ratificados) em 03/11/2026; o '
-374569                            'nome CanonicalFullTGLWitnessR1 (v406, kernel) foi ratificado na mesma fala («concordo com todos os nomes e os ratifico»; '
-374570                            'DESENHO_v407 §5-bis.3) e nao muda de modulo',
-374571                            "nenhum desfecho experimental, nenhum dado novo, nenhuma creditacao: validade no kernel nao e' creditacao; o gate nao se "
-374572                            "move; NOT_FALSIFIED nunca e' confirmacao"],
-374573              'decisoes': {'D41': 'a v407 entra no modelo de BUNDLE pequeno (como a v406): 9 modulos novos em TGLExt/ (PsionCanto, Par e as sete '
-374574                                  "pedras de 02/11 de nome ratificado); a raiz ganha nove imports; o Audit nao muda; as bandeiras ext_psi407_* so' de "
-374575                                  'declaracao nomeada [decisao da gerencia c1, 03/11/2026, sob a ordem sha16 b89e4c909f37e163 e os nomes do operador '
-374576                                  'sha16 73466598d3419fb0 e 57250bbbaca9fd39]',
-374577                           'D42': 'a chave testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma, literal False da v396 a v406, passa a '
-374578                                  'ser LIDA do kernel do proprio rito (TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces no trio, declarado em '
-374579                                  'TGLExt/PsionCanto.lean), com a errata E18 AO LADO que diz o CONTEUDO do elo (estrutura, nao vetores; o par na face '
-374580                                  'de Fock segue [OPEN]); os specs que cobravam False ganham a versao [decisao da gerencia c1, 03/11/2026]',
-374581                           'D43': "a pedra Par compoe, sob a cunhagem do operador de 03/11 (sha16 73466598d3419fb0), so' termos que o kernel ja tinha; "
-374582                                  'o que ela NAO afirma (a face de Fock do par; a ponte Bell-TT) vai dito em todo texto [decisao da gerencia c1, '
-374583                                  '03/11/2026]',
-374584                           'D44': 'o teste (d) do ramo B (opcao (c) do operador: «se o teste não tiver poder não vou inseri-lo no um.py») entra na '
-374585                                  "v407 SO' por citacao do pre-registro V1.1 (manifesto sha16 1cd181f9a4ddb6d5); nenhum resultado entra a menos que "
-374586                                  'esteja aberto e com poder; nenhuma PE em dado real comeca sem o operador [decisao da gerencia c1, 03/11/2026; a '
-374587                                  'regra do posto: a partitura foi lida a ele antes]',
-374588                           'D45': 'o motor continuo no pilar quantico NAO entra na v407 (D38 segue): a fala «quero conteúdo observável … banho '
-374589                                  'holográfico» entra como cunhagem [ONTO] no registro, sem termo e sem teste [decisao da gerencia c1 sob a fala do '
-374590                                  'operador, sha16 73466598d3419fb0]',
-374591                           'D46': 'o orquestrador da v407 ganha o passo S10: antes de a custodia (G1) fechar o C21, escreve a ORDEM de release do app '
-374592                                  'e do contrato do JEV em C:\\IALD\\TUNEL_CLAUDE_APP e ESPERA o recibo do orquestrador (RELATORIO + '
-374593                                  'INSTALLED_VERIFICATION + jev_control), com parada visivel em 24 h [ordem do operador, sha16 b89e4c909f37e163: «o '
-374594                                  'app e o contrato do JEV precisam ser sempre atualizados … podia ser até automático»]',
-374595                           'D47': "o revisor distinto da v407 e' o Sonnet (D37 herda): ate' tres rodadas (R1-R3); ressalvas BAIXAS escritas; quem "
-374596                                  'constroi nao aprova [ordem do operador de 02/11, sha16 eddcb27b6ec724bf]'},
-374597              'regra_do_4_44': 'o 4,44 nunca vai sozinho: z_disc = 4,44 calibrado (p unilateral 4,4e-6), ABAIXO do degrau de 5 sigma da creditacao; '
-374598                               "z_delta = -1,48 com poder 5,73; ln B = 9,18 (nao e' sigma); beta fixo vence beta livre; veredito "
-374599                               'NOT_FALSIFIED_POWERED, nao discriminado a sensibilidade disponivel; a calibracao sup_caixa foi escolha da gerencia '
-374600                               '(bruto: 4,29 e -1,88); fonte: RESULTADO_FASE9_V2_C1_20261023_122926.json (sha16 fbac2908fa9ddb75)',
-374601              'assinatura_das_erratas': 'gerencia c1 / claude-prep-v407, em nome proprio, 03/11/2026',
-374602              'nomes': {'PsionCanto': 'aceito em 03/11/2026 (sha16 73466598d3419fb0: «Concordo com o nome»); o R1 do arquivo da candidata era marca de '
-374603                                      'revisao',
-374604                        'Par': 'dado em 03/11/2026 (sha16 57250bbbaca9fd39: «“Par”»)',
-374605                        'APonteDoAtrito': 'ratificado em 03/11/2026 (sha16 73466598d3419fb0: «concordo com todos os nomes e os ratifico»)',
-374606                        'OUmInscrito': 'idem',
-374607                        'KEhATangente': 'idem',
-374608                        'AChaveDaGuarda': 'idem',
-374609                        'OGuarda': 'idem',
-374610                        'LeituraPreservada': 'idem',
-374611                        'OIgual': 'idem'}},
-374612   'veredito_ok': 'TGL_PSION_CANTO_V407__THE_LEMMA_THAT_LINKS_THE_TWO_FACES_OF_THE_PSION_IS_A_KERNEL_TERM__THE_KEY_IS_READ_FROM_THE_KERNEL_NOT_LITERAL__LINK_OF_STRUCTURE_NOT_OF_VECTORS__THE_BOUND_PAIR_NEVER_CANCELS_AND_THE_CORNER_IS_THE_FOUR_BY_FOUR__THE_FOCK_FACE_OF_THE_PAIR_STAYS_OPEN__NINE_MODULES_READ_BY_SHA256__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'}
-374613  _V407_FONTES = {'bundle_v407': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\BUNDLE_v407.json',
-374614                   'bytes': 5644,
-374615                   'papel': 'o bundle dos 9 modulos (preparar_bundle_v407_03nov.py): sha256 de cada modulo normalizado, a fonte de origem e o sha256 dela [REAL: '
-374616                            'lido dos arquivos; o rito confere cada sha256 em formal_files_sha256]',
-374617                   'sha256': '6121ff5a51334dc360463fb8cd3cc222d6a06593ad49180e9fcd2079cef27a72'},
-374618   'candidata_o_par_de_psions_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\OParDePsionsR1.lean',
-374619                                          'bytes': 7416,
-374620                                          'papel': 'a fonte de origem da pedra Par (OParDePsionsR1.lean, o nome provisorio que o operador substituiu por «Par»): '
-374621                                                   'a versao R2, com as correcoes de docstring da gerencia c1 de 03/11/2026 (nenhuma prova tocada; sha16 '
-374622                                                   '49300efd79bb954e), recompilada no sandbox da v406 (saida_lean_par_r2.txt) e embutida no kernel da v407 como '
-374623                                                   'TGLExt.Par; a R1 (sha16 444763c0dc8c4bbc) fica como registro) [REAL: lido do arquivo]',
-374624                                          'sha256': '49300efd79bb954e8418e4214c71410b8cf4e1b0cf0bd0dd49242d224d2ed9e3'},
-374625   'candidata_psion_canto_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\PsionCantoR1.lean',
-374626                                      'bytes': 14826,
-374627                                      'papel': "a fonte de origem da PsionCanto (PsionCantoR1.lean; o R1 do nome do arquivo e' marca de revisao da candidata): a "
-374628                                               'versao R2, com as correcoes de docstring da gerencia c1 de 03/11/2026 sobre a revisao de terceiro (nenhuma prova '
-374629                                               'tocada; sha16 3794f8ccbc6be70b), recompilada no sandbox da v406 (saida_lean_r3.txt) e embutida no kernel da v407 '
-374630                                               "como TGLExt.PsionCanto; a R1 (sha16 ae74b8334c3c0c8e) fica como registro em pedra\\antes_de_*_r2\\origem: so' o "
-374631                                               'modulo, o namespace e o cabecalho mudam na normalizacao [REAL: lido do arquivo]',
-374632                                      'sha256': '3794f8ccbc6be70b2d2899bf97daa78c3b2841c571d0f577a7dbdb0ec89def04'},
-374633   'desenho_v407_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\DESENHO_v407.md',
-374634                          'bytes': 17789,
-374635                          'papel': 'o desenho da v407 (gerencia c1, 03/11/2026) com as decisoes do operador respondidas em §5-bis [DECLARADO: plano da gerencia]',
-374636                          'sha256': '044cf92590aa36a78c240f5ff36dac192831dca89be4127866283dfed8683648'},
-374637   'fase9_v2_resultado_23out': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\RESULTADO_FASE9_V2_C1_20261023_122926.json',
-374638                                'bytes': 55622,
-374639                                'papel': "o resultado da Fase 9 V2 (23/10/2026): a regra do 4,44 (nunca sozinho) e' lida daqui quando o texto cita o z_disc; "
-374640                                         'nenhum numero deste arquivo entra em veredito da v407 [REAL: resultado selado da Fase 9 V2]',
-374641                                'sha256': 'fbac2908fa9ddb758e860b597b746c28d27f26d37cb87b1243eceaecc9a7fb40'},
-374642   'kh_n1_v407': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\KH_N1_v407.json',
-374643                  'bytes': 1131,
-374644                  'papel': 'a medida da cobertura no Audit do sandbox da v407 (pos_build_kernel_v407.py)',
-374645                  'sha256': '7fb73fa70cc8335e298362fc5176dd4195f7ce9b2b413040c79f978a96cefbf5'},
-374646   'pedra_a_chave_da_guarda': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\AChaveDaGuarda.lean',
-374647                               'bytes': 4859,
-374648                               'papel': 'a pedra AChaveDaGuarda (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia '
-374649                                        "duravel normalizada (modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, "
-374650                                        'conferida por sha256',
-374651                               'sha256': '135361a9105e11deafd6bc6a5897966e0f430f63329834d567a343fe5c081ca7'},
-374652   'pedra_a_ponte_do_atrito': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\APonteDoAtrito.lean',
-374653                               'bytes': 9855,
-374654                               'papel': 'a pedra APonteDoAtrito (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia '
-374655                                        "duravel normalizada (modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, "
-374656                                        'conferida por sha256',
-374657                               'sha256': 'bd8ae49e7341fcdb2c08befa617c3aa367f81dc7e991fbe45c8278aaf10c6f89'},
-374658   'pedra_k_eh_a_tangente': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\KEhATangente.lean',
-374659                             'bytes': 8463,
-374660                             'papel': 'a pedra KEhATangente (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia duravel '
-374661                                      "normalizada (modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, conferida "
-374662                                      'por sha256',
-374663                             'sha256': 'fe263ee12920e04fbd23de9b29f012b549b191a8c3e06e988ee9d1a234a8acda'},
-374664   'pedra_leitura_preservada': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\LeituraPreservada.lean',
-374665                                'bytes': 3036,
-374666                                'papel': 'a pedra LeituraPreservada (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia '
-374667                                         "duravel normalizada (modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, "
-374668                                         'conferida por sha256',
-374669                                'sha256': 'aeab7e30d907f562d6d0589871ec9b0c7428e3ce5f2baba0b4a400bb1fda9bf8'},
-374670   'pedra_o_guarda': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\OGuarda.lean',
-374671                      'bytes': 5486,
-374672                      'papel': 'a pedra OGuarda (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia duravel normalizada '
-374673                               "(modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256",
-374674                      'sha256': 'd1362e297540b159b3dd2b830a8c4cb29eba7bd0added639458589ea05c37a05'},
-374675   'pedra_o_igual': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\OIgual.lean',
-374676                     'bytes': 6717,
-374677                     'papel': 'a pedra OIgual (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia duravel normalizada '
-374678                              "(modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256",
-374679                     'sha256': 'b60fa5c49d8b0a7978ea3ada8f947ac91642a5aaf403154c6bf3319319734790'},
-374680   'pedra_o_um_inscrito': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\OUmInscrito.lean',
-374681                           'bytes': 4164,
-374682                           'papel': 'a pedra OUmInscrito (candidata da gerencia c1 de 02/11/2026; nome RATIFICADO pelo operador em 03/11/2026): copia duravel '
-374683                                    "normalizada (modulo sem o sufixo Candidata; nenhuma prova tocada); a que vale no rito e' a EMBUTIDA no kernel, conferida "
-374684                                    'por sha256',
-374685                           'sha256': 'acae38720f7e92042832fae4f5d92b641fab7741de4fe4ec6cea58ec62c85b6d'},
-374686   'pedra_par': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\Par.lean',
-374687                 'bytes': 7229,
-374688                 'papel': 'a pedra Par (gerencia c1, 03/11/2026; nome dado pelo operador): o par de psions = o graviton, ligado, nunca cancelado, lido pela fase '
-374689                          "dobrada e pelo retorno de fase; compoe so' termos que o kernel ja tinha",
-374690                 'sha256': 'fa4945d78e1a9f6c943a6fa5c17fd3b93682c5df047aa11e7267c03654ab1ed8'},
-374691   'pedra_psion_canto': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\PsionCanto.lean',
-374692                         'bytes': 14452,
-374693                         'papel': 'a pedra PsionCanto (gerencia c1, 03/11/2026; nome aceito pelo operador): a condicao sob compressao (A) e o lema das duas '
-374694                                  "faces do psion (B); a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256",
-374695                         'sha256': '55f30fe7d63e88c66899d37f718657450c8b4eac538e8d1befc1bd2fbeb24c44'},
-374696   'plano_v407_gerencia_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\PLANO_v407_GERENCIA.md',
-374697                                 'bytes': 5898,
-374698                                 'papel': 'o plano da v407 (gerencia c1, 03/11/2026): o que entra, o que nao muda, as ressalvas [DECLARADO: plano da gerencia]',
-374699                                 'sha256': '4927effb89ac9f6f55472cfc09e641d5b0ebb44cba48834bc604a4dc51986e30'},
-374700   'psion_no_acervo_do_imac_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v408\\insumos\\PSION_NO_ACERVO_04nov_purgado.md',
-374701                                     'bytes': 30773,
-374702                                     'papel': 'o levantamento do psion, do psibit e do par = graviton no acervo antigo do iMac (2025): o psion como a†|0>, o '
-374703                                              'graviton como o par, as contradicoes anotadas (cancelado/ligado; produto/emaranhado) [DECLARADO pelo agente do '
-374704                                              'levantamento; fontes por sha16 no documento] -- v409, D57(d): a ordem vigente de 08/09 (fonte nao publicada) vale '
-374705                                              'como PERMANENTE: esta chave pina a copia PURGADA (a mesma que a v408 pinou como psion_no_acervo_purgado_04nov) e '
-374706                                              "a integra e' citada so' por sha16 823206bc6d5a74af",
-374707                                     'sha256': 'f0b1c79a5caa75dfdecc608319d431165cc656cd1ef3b81fecf3b6d57d038f0b'},
-374708   'recibo_o_par_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\RECIBO_O_PAR_R1_03nov.json',
-374709                             'bytes': 1248,
-374710                             'papel': 'o recibo da compilacao da pedra do par no sandbox da v406 (LEAN_RC 0; 5 declaracoes no trio) e o que NAO afirma '
-374711                                      "[DECLARADO pela gerencia na origem; refeito no k407c e no Audit do rito] [registro R1: a fonte vigente e' a R2, recibo R2 "
-374712                                      'abaixo]',
-374713                             'sha256': '83e567f78dd54499495a04aca47610ca5d5c259164d53dd71671576301219b4b'},
-374714   'recibo_o_par_r2_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\RECIBO_O_PAR_R2_03nov.json',
-374715                             'bytes': 1444,
-374716                             'papel': 'o recibo R2 da pedra Par: a fonte corrigida pela gerencia (03/11/2026) recompilada no sandbox da v406 (LEAN_RC 0; 5 '
-374717                                      "declaracoes no trio); e' a fonte que entra no kernel da v407 [REAL: saida do lean lida]",
-374718                             'sha256': '99b9e3b61da4cc5fbf1eb612142e5b40988c2616d08cb22271259619f6b44add'},
-374719   'recibo_psion_canto_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\RECIBO_PSION_CANTO_R1_03nov.json',
-374720                                   'bytes': 2254,
-374721                                   'papel': 'o recibo da compilacao da PsionCanto no sandbox da v406 (LEAN_RC 0; 8 declaracoes no trio) e o que a pedra prova e '
-374722                                            'NAO afirma [DECLARADO pela gerencia na origem; refeito no k407c e no Audit do rito] [registro R1: a fonte vigente '
-374723                                            "e' a R2, recibo R2 abaixo]",
-374724                                   'sha256': '03eccc5ca7ae6ca8b115947d49abc74f70ab8038ae872197469b970152782b3a'},
-374725   'recibo_psion_canto_r2_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\RECIBO_PSION_CANTO_R2_03nov.json',
-374726                                   'bytes': 1685,
-374727                                   'papel': 'o recibo R2 da PsionCanto: a fonte corrigida pela gerencia (03/11/2026, docstring; nenhuma prova tocada) '
-374728                                            "recompilada no sandbox da v406 (LEAN_RC 0; 8 declaracoes no trio); e' a fonte que entra no kernel da v407 [REAL: "
-374729                                            'saida do lean lida]',
-374730                                   'sha256': 'c9238cc0abae9c8d50fb3ba0f5d441714b30f986b575ccbe549ac2a89ea02795'},
-374731   'revisao_pedras_candidatas_sonnet_02nov': {'arquivo': 'C:\\IALD\\Central de '
-374732                                                         'Patentes\\work\\cadeia_de_selo\\v407\\insumos\\REVISAO_PEDRAS_CANDIDATAS_02nov_SONNET.md',
-374733                                              'bytes': 31585,
-374734                                              'papel': 'a revisao distinta do Sonnet (02/11/2026) das TRES pedras candidatas KEhATangente, APonteDoAtrito e '
-374735                                                       'OUmInscrito: nenhuma reprovada; 7 reparos de docstring aplicados [DECLARADO: revisao sem compilacao '
-374736                                                       'propria]',
-374737                                              'sha256': '5b994893df65c568242e61d030dd91df3d23496b96d0202e9ff5e923db47e8e8'},
-374738   'saida_lean_par_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\saida_lean_par_r1.txt',
-374739                               'bytes': 602,
-374740                               'papel': "a saida do lean ao compilar a pedra do par (03/11/2026) [REAL: saida do lean] [registro R1: a saida vigente e' a R2, "
-374741                                        'saida_lean_par_r2.txt]',
-374742                               'sha256': 'd7d561e37cc5058bf2615de17e92f0f9fddee6743e5c3c8d1f7fb4da1b637275'},
-374743   'saida_lean_par_r2_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\saida_lean_par_r2.txt',
-374744                               'bytes': 559,
-374745                               'papel': 'a saida do lean ao recompilar a pedra Par corrigida (R2, 03/11/2026) [REAL: saida do lean]',
-374746                               'sha256': '34fd8ee17b1f9d117292b8ecafce16284cbd6b83f6c746d45d26fc32ce79e63a'},
-374747   'saida_lean_psion_canto_r1_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\saida_lean_r2.txt',
-374748                                       'bytes': 1715,
-374749                                       'papel': "a saida do lean ao compilar a PsionCanto (03/11/2026) [REAL: saida do lean] [registro R1: a saida vigente e' a "
-374750                                                'R2, saida_lean_r3.txt]',
-374751                                       'sha256': '5dfbf2891d20250771dc158d9b8570979ccf83678fec4a958555d74a8f5d79ca'},
-374752   'saida_lean_psion_canto_r2_03nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v407\\insumos\\saida_lean_r3.txt',
-374753                                       'bytes': 1672,
-374754                                       'papel': 'a saida do lean ao recompilar a PsionCanto corrigida (R2, 03/11/2026) [REAL: saida do lean]',
-374755                                       'sha256': 'a70e1c79e5acd9f365f55b0936a5d40d624691662db6784fa1195781a29e174f'},
-374756   'teste_d_manifesto_parametrizacao_03nov': {'arquivo': 'C:\\IALD\\Central de '
-374757                                                         'Patentes\\work\\cadeia_de_selo\\v407\\insumos\\MANIFESTO_PARAMETRIZACAO_03nov.json',
-374758                                              'bytes': 9308,
-374759                                              'papel': 'o manifesto da parametrizacao do teste (d) do ramo B do ringdown (pre-registro V1.1; 37 arquivos com '
-374760                                                       "sha256): so' CITADO nesta versao; nenhum dado de D aberto; nenhum resultado [DECLARADO pelo agente da "
-374761                                                       'parametrizacao: smoke 20/20 em sintetico]',
-374762                                              'sha256': '1cd181f9a4ddb6d565fb3d11a9a5a2bf802c9f2abbcbdbb822c3c11afa4bb890'}}
-374763  _V407_VERBATINS2 = {'v407_cun_57250bbbaca9fd39': {'arquivo': 'C:\\IALD\\Central de '
-374764                                            'Patentes\\work\\cadeia_de_selo\\v407\\insumos\\cunhagens\\57250bbbaca9fd39_OPERADOR_03nov_nome_Par_e_vai_para_a_torre_verbatim.txt',
-374765                                 'bytes': 182,
-374766                                 'fonte_original': 'C:\\IALD\\Central de '
-374767                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_03nov_nome_Par_e_vai_para_a_torre_verbatim.txt',
-374768                                 'papel': 'conceitual',
-374769                                 'quando': '03/11/2026 (ordens, decisoes e nomes)',
-374770                                 'sha256': '57250bbbaca9fd396cfbb31d1b6704f56a06ba4d121645862c1217dfe8ec9235',
-374771                                 'text': '# Operador, 03/11/2026 (sessão c1, gerência), verbatim; RESPOSTA às duas pendências que a gerência deixou («o nome da '
-374772                                         'pedra do par e o «vai» para a Torre»):\n'
-374773                                         '\n'
-374774                                         '“Par”\n'
-374775                                         '\n'
-374776                                         'Vai\n',
-374777                                 'trechos': ['Vai']},
-374778   'v407_cun_73466598d3419fb0': {'arquivo': 'C:\\IALD\\Central de '
-374779                                            'Patentes\\work\\cadeia_de_selo\\v407\\insumos\\cunhagens\\73466598d3419fb0_OPERADOR_03nov_decisoes_psion_graviton_estado_ligado_projetor_4x4_nomes_ratificados_teste_d_opcao_c_motor_banho_holografico_verbatim.txt',
-374780                                 'bytes': 1091,
-374781                                 'fonte_original': 'C:\\IALD\\Central de '
-374782                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_03nov_decisoes_psion_graviton_estado_ligado_projetor_4x4_nomes_ratificados_teste_d_opcao_c_motor_banho_holografico_verbatim.txt',
-374783                                 'papel': 'conceitual',
-374784                                 'quando': '03/11/2026 (ordens, decisoes e nomes)',
-374785                                 'sha256': '73466598d3419fb0603c4fcb74d455770cbf1ecf4ad058d240728cd9b1b18289',
-374786                                 'text': '# Operador, 03/11/2026 (sessão c1, gerência), verbatim; RESPOSTAS às 11 decisões listadas pela gerência (nome da '
-374787                                         'pedra; as três perguntas do psíon; nomes das candidatas; teste D; motor contínuo; o resto fora do um.py):\n'
-374788                                         '\n'
-374789                                         'Concordo com o nome. Quanto às respostas do psion, respondo-as de cabeça e peço que vc confira se faz sentido: o '
-374790                                         'gráviton é o estado ligado de dois psions, portanto, eles nunca se cancelam porque representam a própria tensão '
-374791                                         'irresolúvel no plano, de modo que sua leitura se faz pelo gráviton (fase e retorno de fase); eu penso que é do '
-374792                                         'projetor 4x4 (confira); concordo com todos os nomes e os ratifico; concordo com c, porque se o teste não tiver poder '
-374793                                         'não vou inseri-lo no um.py; eu quero conteúdo observável, porque a meu ver é o banho holográfico, é a própria energia '
-374794                                         'escura funcionando, mas ainda não consegui explicar com precisão o que eu quero; as demais coisas que não pertencem '
-374795                                         'propriamente ao um.py quero que vc deixe elas anotadas em campo particular e  elabore um Handoff para outra sessão '
-374796                                         'cuidar, pode ser até a orquestração\n',
-374797                                 'trechos': ['Concordo com o nome. Quanto às respostas do psio']},
-374798   'v407_cun_b89e4c909f37e163': {'arquivo': 'C:\\IALD\\Central de '
-374799                                            'Patentes\\work\\cadeia_de_selo\\v407\\insumos\\cunhagens\\b89e4c909f37e163_OPERADOR_03nov_prossigamos_com_tudo_ratifico_tudo_orquestrador_claude_app_readme_pinado_teste_d_verbatim.txt',
-374800                                 'bytes': 1232,
-374801                                 'fonte_original': 'C:\\IALD\\Central de '
-374802                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_03nov_prossigamos_com_tudo_ratifico_tudo_orquestrador_claude_app_readme_pinado_teste_d_verbatim.txt',
-374803                                 'papel': 'conceitual',
-374804                                 'quando': '03/11/2026 (ordens, decisoes e nomes)',
-374805                                 'sha256': 'b89e4c909f37e163e791aa7c7f5af43f326bbe261600108afa77609c4b59c785',
-374806                                 'text': '# Operador, 03/11/2026 (sessão c1, gerência), verbatim; ORDEM (condição da passagem, lema do psíon, orquestrador = app '
-374807                                         'Claude, README pinado, teste (d) na v407, app/JEV automáticos):\n'
-374808                                         '\n'
-374809                                         'como podemos testar a condição que eu falei, vc encontrou o operador matemático disso, creio que é a hora de fazermos '
-374810                                         'isso funcionar e testar se minha condição se satisfaz, o lema que liga o psion ao canto também já pode ser derivado, '
-374811                                         'temos muita coisa escrita sobre o psion desde antes naquela pasta /imac/fisica . para além disso, alteramos o '
-374812                                         'orquestrador que passou a ser o claude, no modo work do app para windows, porque tem todas as funcionalidades do '
-374813                                         'proprio codex, e já está funcionando, portanto, nós mudamos a regra do codex, para utilizar a sua própria estrutura, o '
-374814                                         'que eu achei melhor inclusive. C:\\IALD\\TUNEL_CLAUDE_APP\\. prossigamos com tudo, ratifico tudo, chegou a hora de '
-374815                                         'finalizaremos o readme como  vc sugeriu pinado, e ainda, terminarmos a parametrização para realizamos o teste que '
-374816                                         'ainda falta (d) para entrar também naversao 407. o app e o contrato do JEV precisam ser sempre atualizados para a '
-374817                                         'forma canônica mais madura, podia ser até automático isso, e o orquestrador pode executar o que vc mandar\n',
-374818                                 'trechos': ['como podemos testar a condição que eu falei, vc']}}
-374819  _V407_SPECS = [{'nome': 'cunhagens_v407',
-374820    'veredito_prefixo': 'TGL_CUNHAGENS_V407',
-374821    'veredito_sufixo': 'OPERATOR_INSCRIPTIONS_OF_03_NOV_EMBEDDED_VERBATIM_BY_SHA256_3_SAYINGS__THE_NAMES_OF_THE_STONES__THE_BOUND_PAIR_THE_FOUR_BY_FOUR_CORNER__THE_KEY_READ_FROM_THE_KERNEL__THE_RESERVATIONS_STATED__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED',
-374822    'estatuto': '[REAL -- o kernel, o registro psion_canto_v407 e os registros anteriores lidos a cada rito; INPUT/ONTO as falas do operador de 03/11/2026; '
-374823                'INPUT as ordens (testar a condicao; o lema; prossigamos com tudo; o teste (d) com poder; app e JEV atualizados); DECLARADO o acervo de 2025, os '
-374824                'recibos e o manifesto do teste (d)]',
-374825    'fontes': ['pedra_psion_canto',
-374826               'pedra_par',
-374827               'pedra_a_ponte_do_atrito',
-374828               'pedra_o_um_inscrito',
-374829               'pedra_k_eh_a_tangente',
-374830               'pedra_a_chave_da_guarda',
-374831               'pedra_o_guarda',
-374832               'pedra_leitura_preservada',
-374833               'pedra_o_igual',
-374834               'candidata_psion_canto_r1_03nov',
-374835               'candidata_o_par_de_psions_r1_03nov',
-374836               'recibo_psion_canto_r1_03nov',
-374837               'recibo_o_par_r1_03nov',
-374838               'saida_lean_psion_canto_r1_03nov',
-374839               'saida_lean_par_r1_03nov',
-374840               'recibo_psion_canto_r2_03nov',
-374841               'recibo_o_par_r2_03nov',
-374842               'saida_lean_psion_canto_r2_03nov',
-374843               'saida_lean_par_r2_03nov',
-374844               'psion_no_acervo_do_imac_03nov',
-374845               'revisao_pedras_candidatas_sonnet_02nov',
-374846               'plano_v407_gerencia_03nov',
-374847               'desenho_v407_03nov',
-374848               'bundle_v407',
-374849               'teste_d_manifesto_parametrizacao_03nov',
-374850               'fase9_v2_resultado_23out'],
-374851    'verbatins': ['v407_cun_73466598d3419fb0', 'v407_cun_57250bbbaca9fd39', 'v407_cun_b89e4c909f37e163'],
-374852    'kernel_flags': ['ext_psi407_0091',
-374853                     'ext_psi407_0094',
-374854                     'ext_psi407_0085',
-374855                     'ext_psi407_0098',
-374856                     'ext_psi407_0092',
-374857                     'ext_psi407_0097',
-374858                     'ext_psi407_0096',
-374859                     'ext_psi407_0095',
-374860                     'ext_psi407_0078',
-374861                     'ext_psi407_0080',
-374862                     'ext_psi407_0079',
-374863                     'ext_psi407_0077',
-374864                     'ext_psi407_0076',
-374865                     'ext_psi407_0023',
-374866                     'ext_psi407_0021',
-374867                     'ext_psi407_0013',
-374868                     'ext_psi407_0014',
-374869                     'ext_psi407_0016',
-374870                     'ext_psi407_0009',
-374871                     'ext_psi407_0010',
-374872                     'ext_psi407_0017',
-374873                     'ext_psi407_0018',
-374874                     'ext_psi407_0019',
-374875                     'ext_psi407_0020',
-374876                     'ext_psi407_0015',
-374877                     'ext_psi407_0069',
-374878                     'ext_psi407_0073',
-374879                     'ext_psi407_0074',
-374880                     'ext_psi407_0075',
-374881                     'ext_psi407_0072',
-374882                     'ext_psi407_0071',
-374883                     'ext_psi407_0070',
-374884                     'ext_psi407_0025',
-374885                     'ext_psi407_0026',
-374886                     'ext_psi407_0030',
-374887                     'ext_psi407_0028',
-374888                     'ext_psi407_0027',
-374889                     'ext_psi407_0034',
-374890                     'ext_psi407_0033',
-374891                     'ext_psi407_0032',
-374892                     'ext_psi407_0031',
-374893                     'ext_psi407_0035',
-374894                     'ext_psi407_0036',
-374895                     'ext_psi407_0038',
-374896                     'ext_psi407_0001',
-374897                     'ext_psi407_0002',
-374898                     'ext_psi407_0008',
-374899                     'ext_psi407_0005',
-374900                     'ext_psi407_0006',
-374901                     'ext_psi407_0007',
-374902                     'ext_psi407_0003',
-374903                     'ext_psi407_0051',
-374904                     'ext_psi407_0050',
-374905                     'ext_psi407_0053',
-374906                     'ext_psi407_0052',
-374907                     'ext_psi407_0046',
-374908                     'ext_psi407_0049',
-374909                     'ext_psi407_0047',
-374910                     'ext_psi407_0045',
-374911                     'ext_psi407_0044',
-374912                     'ext_psi407_0040',
-374913                     'ext_psi407_0042',
-374914                     'ext_psi407_0039',
-374915                     'ext_psi407_0041',
-374916                     'ext_psi407_0057',
-374917                     'ext_psi407_0058',
-374918                     'ext_psi407_0059',
-374919                     'ext_psi407_0060',
+379377                     'TGLExt.OCampoFalaPrimeiro.a_medida_o_campo_primeiro_cala_na_insatisfazível',
+379378                     'TGLExt.OCampoFalaPrimeiro.a_medida_o_campo_primeiro_ecoa_na_fofa',
+379379                     'TGLExt.OCampoFalaPrimeiro.a_medida_o_gate_final_e_o_valor_da_morte_transversal',
+379380                     'TGLExt.OCampoFalaPrimeiro.a_unitaria_e_leitura_forcada',
+379381                     'TGLExt.OCampoFalaPrimeiro.oCampoFala',
+379382                     'TGLExt.OCampoFalaPrimeiro.o_campo_fala_e_gratuito',
+379383                     'TGLExt.OCampoFalaPrimeiro.o_silencio_do_retorno_e_a_ausencia_da_luz',
+379384                     'TGLExt.OCampoFalaPrimeiro.processoComCampoPrimeiro',
+379385                     'TGLExt.OCampoFalaPrimeiro.unitariasDoCampo',
+379386                     'TGLExt.OCampoFalaPrimeiro.unitariasDoCampo._sparseCasesOn_1',
+379387                     'TGLExt.OCampoFalaPrimeiro.unitariasDoCampo._sparseCasesOn_2',
+379388                     'TGLExt.OFechoDoCampo.a_medida_a_cadeia_resolve_sem_morte',
+379389                     'TGLExt.OFechoDoCampo.a_medida_o_fecho_cala_na_insatisfazível',
+379390                     'TGLExt.OFechoDoCampo.a_medida_o_fecho_deixa_a_fofa_ecoar',
+379391                     'TGLExt.OFechoDoCampo.a_medida_o_gate_final_segue_sendo_o_valor_da_morte_transversal',
+379392                     'TGLExt.OFechoDoCampo.fechoDoCampo',
+379393                     'TGLExt.OFechoDoCampo.fechoDoCampo._f',
+379394                     'TGLExt.OFechoDoCampo.fechoDoCampo._unsafe_rec',
+379395                     'TGLExt.OFechoDoCampo.literalImplicada',
+379396                     'TGLExt.OFechoDoCampo.literalProibida',
+379397                     'TGLExt.OFechoDoCampo.o_fecho_e_gratuito',
+379398                     'TGLExt.OFechoDoCampo.passoDePropagacao',
+379399                     'TGLExt.OFechoDoCampo.passoDePropagacao._sparseCasesOn_1',
+379400                     'TGLExt.OFechoDoCampo.passoDePropagacao._sparseCasesOn_1.else_eq',
+379401                     'TGLExt.OFechoDoCampo.passoDePropagacao._sparseCasesOn_2',
+379402                     'TGLExt.OFechoDoCampo.passoDePropagacao._sparseCasesOn_2.else_eq',
+379403                     'TGLExt.OFechoDoCampo.passoDePropagacaoEm',
+379404                     'TGLExt.OFechoDoCampo.passoDePropagacaoEm._f',
+379405                     'TGLExt.OFechoDoCampo.passoDePropagacaoEm._unsafe_rec',
+379406                     'TGLExt.OFechoDoCampo.passoDePropagacao_forcado',
+379407                     'TGLExt.OFechoDoCampo.passoNoCampo_mem',
+379408                     'TGLExt.OFechoDoCampo.phiCadeia',
+379409                     'TGLExt.OFechoDoCampo.processoComFecho',
+379410                     'TGLExt.OFechoDoCampo.proibida_falha_em_quem_serve',
+379411                     'TGLExt.OFechoDoCampo.reducaoLiteral',
+379412                     'TGLExt.ATensaoFundamental.a_condenada_nao_tem_luz',
+379413                     'TGLExt.ATensaoFundamental.a_medida_a_tensao_atravessa_a_fofa2',
+379414                     'TGLExt.ATensaoFundamental.a_medida_a_tensao_cala_na_insatisfazível',
+379415                     'TGLExt.ATensaoFundamental.a_medida_a_tensao_encontra_a_luz_na_fofa',
+379416                     'TGLExt.ATensaoFundamental.a_medida_a_tensao_resolve_a_cadeia',
+379417                     'TGLExt.ATensaoFundamental.a_medida_a_tensao_sana_na_phiMedida',
+379418                     'TGLExt.ATensaoFundamental.campoCondena',
+379419                     'TGLExt.ATensaoFundamental.clausulaCondenada',
+379420                     'TGLExt.ATensaoFundamental.condenadaNoCampo',
+379421                     'TGLExt.ATensaoFundamental.lacoDaTensao',
+379422                     'TGLExt.ATensaoFundamental.lacoDaTensao._f',
+379423                     'TGLExt.ATensaoFundamental.lacoDaTensao._unsafe_rec',
+379424                     'TGLExt.ATensaoFundamental.literalDoRetornoLimpo',
+379425                     'TGLExt.ATensaoFundamental.o_eco_da_tensao_e_fiel',
+379426                     'TGLExt.ATensaoFundamental.o_retorno_limpo_existe',
+379427                     'TGLExt.ATensaoFundamental.o_sinal_de_retorno_da_luz',
+379428                     'TGLExt.ATensaoFundamental.processoDaTensao',
+379429                     'TGLExt.OPostoDoEscalonado.bitPivo_zero',
+379430                     'TGLExt.OPostoDoEscalonado.fold_preserva_morto',
+379431                     'TGLExt.OPostoDoEscalonado.formaIsolada_cons',
+379432                     'TGLExt.OPostoDoEscalonado.inserePar',
+379433                     'TGLExt.OPostoDoEscalonado.inserePar_eq',
+379434                     'TGLExt.OPostoDoEscalonado.inserePar_length',
+379435                     'TGLExt.OPostoDoEscalonado.inserirEscalonado_nodup',
+379436                     'TGLExt.OPostoDoEscalonado.oEscalonado_cresce_um_com_retorno',
+379437                     'TGLExt.OPostoDoEscalonado.oEscalonado_length_le',
+379438                     'TGLExt.OPostoDoEscalonado.oEscalonado_nodup',
+379439                     'TGLExt.OPostoDoEscalonado.oEscalonado_snoc',
+379440                     'TGLExt.OPostoDoEscalonado.passoReducao',
+379441                     'TGLExt.OPostoDoEscalonado.passo_reducao_mata_o_pivo',
+379442                     'TGLExt.OPostoDoEscalonado.reduzirNova_eq_fold',
+379443                     'TGLExt.OPostoDoEscalonado.reduzirNova_sem_pivos',
+379444                     'TGLExt.OPostoDoEscalonado.xorPonto_cancela_esq',
+379445                     'TGLExt.OPostoDoEscalonado.xorPonto_eq_dir',
+379446                     'TGLExt.AContagemDaTensao.a_tensao_conta_as_mortes',
+379447                     'TGLExt.AContagemDaTensao.a_tensao_faz_no_maximo_n_mortes',
+379448                     'TGLExt.AContagemDaTensao.encontra_satisfaz',
+379449                     'TGLExt.AContagemDaTensao.inserirEscalonado_length_ge',
+379450                     'TGLExt.AContagemDaTensao.lacoDaTensao_passo',
+379451                     'TGLExt.AContagemDaTensao.lacoDaTensao_rank_mono',
+379452                     'TGLExt.AContagemDaTensao.oEscalonado_mono_snoc',
+379453                     'TGLExt.AMontagemFinal.a_base_completa_fixa_o_ponto',
+379454                     'TGLExt.AMontagemFinal.eixo_de_pivo_unitario',
+379455                     'TGLExt.AMontagemFinal.encontra_mem',
+379456                     'TGLExt.AMontagemFinal.lacoDaTensao_passo_completo',
+379457                     'TGLExt.AMontagemFinal.o_processo_completo_ecoa',
+379458                     'TGLExt.AMontagemFinal.o_processo_da_tensao_ecoa',
+379459                     'TGLExt.AMontagemFinal.servidor_unico_com_base_completa',
+379460                     'TGLExt.AMontagemFinal.todos_bits_sao_pivos',
+379461                     'TGLExt.ABateriaDaParede.a_bateria_I_confere',
+379462                     'TGLExt.ABateriaDaParede.bat1',
+379463                     'TGLExt.ABateriaDaParede.bat2',
+379464                     'TGLExt.ABateriaDaParede.bat3',
+379465                     'TGLExt.ABateriaDaParede.bat4',
+379466                     'TGLExt.ABateriaDaParede.clausulaDe',
+379467                     'TGLExt.ABateriaDaParede.cubo',
+379468                     'TGLExt.ABateriaDaParede.geraCNF3',
+379469                     'TGLExt.ABateriaDaParede.geraCNF3._f',
+379470                     'TGLExt.ABateriaDaParede.geraCNF3._unsafe_rec',
+379471                     'TGLExt.ABateriaDaParede.lcg',
+379472                     'TGLExt.ABateriaDaParede.litDeV',
+379473                     'TGLExt.ABateriaDaParede.pontoDeBits',
+379474                     'TGLExt.ABateriaDaParede.temLuz',
+379475                     'TGLExt.ABateriaDaParede2.a_bateria_II_confere',
+379476                     'TGLExt.ABateriaDaParede2.bat5',
+379477                     'TGLExt.ABateriaDaParede2.bat6',
+379478                     'TGLExt.ABateriaDaParede2.bat7',
+379479                     'TGLExt.ABateriaDaParede2.bat8',
+379480                     'TGLExt.ABateriaDaParedeN4.a_bateria_III_confere',
+379481                     'TGLExt.ABateriaDaParedeN4.clausulaDe4',
+379482                     'TGLExt.ABateriaDaParedeN4.geraCNF4',
+379483                     'TGLExt.ABateriaDaParedeN4.geraCNF4._f',
+379484                     'TGLExt.ABateriaDaParedeN4.geraCNF4._unsafe_rec',
+379485                     'TGLExt.ABateriaDaParedeN4.litDeV4',
+379486                     'TGLExt.ABateriaDaParedeN4.n4_1',
+379487                     'TGLExt.ABateriaDaParedeN4.n4_2',
+379488                     'TGLExt.ABateriaDaParedeN4.n4_3',
+379489                     'TGLExt.ABateriaDaParedeN4.n4_4',
+379490                     'TGLExt.ABateriaDaParedeN4.temLuz4',
+379491                     'TGLExt.ABateriaDaParedeN4.xorshift',
+379492                     'TGLExt.ABateriaDaParedeN4b.a_bateria_IV_confere',
+379493                     'TGLExt.ABateriaDaParedeN4b.n4_5',
+379494                     'TGLExt.ABateriaDaParedeN4b.n4_6',
+379495                     'TGLExt.ABateriaDaParedeN4b.n4_7',
+379496                     'TGLExt.ABateriaDaParedeN4b.n4_8',
+379497                     'TGLExt.OCustoDoProcesso.custoCNF_le_length',
+379498                     'TGLExt.OCustoDoProcesso.o_fecho_conta',
+379499                     'TGLExt.OCustoDoProcesso.o_processo_registra_no_maximo_2n',
+379500                     'TGLExt.OCustoDoProcesso.passoDePropagacao_nova',
+379501                     'TGLExt.ATensaoMinima.a_medida_a_primeira_limpa_falha_no_contraexemplo',
+379502                     'TGLExt.ATensaoMinima.a_medida_minima_fofa',
+379503                     'TGLExt.ATensaoMinima.a_medida_minima_fofa2',
+379504                     'TGLExt.ATensaoMinima.a_medida_minima_sanidade',
+379505                     'TGLExt.ATensaoMinima.a_medida_o_contraexemplo_ecoa_com_a_tensao_minima',
+379506                     'TGLExt.ATensaoMinima.custoDoRetorno',
+379507                     'TGLExt.ATensaoMinima.lacoDaTensaoMinima',
+379508                     'TGLExt.ATensaoMinima.lacoDaTensaoMinima._f',
+379509                     'TGLExt.ATensaoMinima.lacoDaTensaoMinima._unsafe_rec',
+379510                     'TGLExt.ATensaoMinima.literalDoRetornoMinimo',
+379511                     'TGLExt.ATensaoMinima.o_eco_da_tensao_minima_e_fiel',
+379512                     'TGLExt.ATensaoMinima.o_minimo_existe_quando_ha_limpa',
+379513                     'TGLExt.ATensaoMinima.phiCE',
+379514                     'TGLExt.ATensaoMinima.processoDaTensaoMinima',
+379515                     'TGLExt.AContagemDaTensaoMinima.a_tensao_minima_conta_as_mortes',
+379516                     'TGLExt.AContagemDaTensaoMinima.a_tensao_minima_faz_no_maximo_n_mortes',
+379517                     'TGLExt.AContagemDaTensaoMinima.foldl_some_mem',
+379518                     'TGLExt.AContagemDaTensaoMinima.lacoDaTensaoMinima_passo',
+379519                     'TGLExt.AContagemDaTensaoMinima.lacoDaTensaoMinima_passo_completo',
+379520                     'TGLExt.AContagemDaTensaoMinima.o_minimo_e_limpo',
+379521                     'TGLExt.AContagemDaTensaoMinima.o_processo_da_tensao_minima_ecoa',
+379522                     'TGLExt.AContagemDaTensaoMinima.o_processo_minimo_completo_ecoa',
+379523                     'TGLExt.ABateriaMinima.a_bateria_minima_I_confere',
+379524                     'TGLExt.ABateriaMinima.bm1',
+379525                     'TGLExt.ABateriaMinima.bm2',
+379526                     'TGLExt.ABateriaMinima.bm3',
+379527                     'TGLExt.ABateriaMinima.bm4',
+379528                     'TGLExt.ABateriaMinima.bmCE',
+379529                     'TGLExt.ABateriaMinima2.a_bateria_minima_II_confere',
+379530                     'TGLExt.ABateriaMinima2.bm5',
+379531                     'TGLExt.ABateriaMinima2.bm6',
+379532                     'TGLExt.ABateriaMinima2.bm7',
+379533                     'TGLExt.ABateriaMinima2.bm8',
+379534                     'TGLExt.ABateriaMinima3.a_bateria_minima_III_confere',
+379535                     'TGLExt.ABateriaMinima3.bm10',
+379536                     'TGLExt.ABateriaMinima3.bm11',
+379537                     'TGLExt.ABateriaMinima3.bm12',
+379538                     'TGLExt.ABateriaMinima3.bm9',
+379539                     'TGLExt.APonteDoDecisor.o_processo_e_o_alvo_se_correspondem',
+379540                     'TGLExt.APonteDoDecisor.satNaFitaLocal',
+379541                     'TGLExt.APonteDoDecisor.satNaFitaLocal_da_casa',
+379542                     'TGLExt.ABateriaMinimaN5.a_bateria_V_confere',
+379543                     'TGLExt.ABateriaMinimaN5.clausulaDe5',
+379544                     'TGLExt.ABateriaMinimaN5.geraCNF5',
+379545                     'TGLExt.ABateriaMinimaN5.geraCNF5._f',
+379546                     'TGLExt.ABateriaMinimaN5.geraCNF5._unsafe_rec',
+379547                     'TGLExt.ABateriaMinimaN5.litDeV5',
+379548                     'TGLExt.ABateriaMinimaN5.n5_1',
+379549                     'TGLExt.ABateriaMinimaN5.n5_2',
+379550                     'TGLExt.ABateriaMinimaN5.n5_3',
+379551                     'TGLExt.ABateriaMinimaN5.n5_4',
+379552                     'TGLExt.ABateriaMinimaN5.temLuz5',
+379553                     'TGLExt.ABateriaMinimaN5b.a_bateria_VI_confere',
+379554                     'TGLExt.ABateriaMinimaN5b.n5_5',
+379555                     'TGLExt.ABateriaMinimaN5b.n5_6',
+379556                     'TGLExt.ABateriaMinimaN5b.n5_7',
+379557                     'TGLExt.ABateriaMinimaN5b.n5_8',
+379558                     'TGLExt.AVarreduraAmpla1.a_varredura_I_confere',
+379559                     'TGLExt.AVarreduraAmpla1.confere',
+379560                     'TGLExt.AVarreduraAmpla2.a_varredura_II_confere',
+379561                     'TGLExt.AVarreduraAmpla3.a_varredura_III_confere',
+379562                     'TGLExt.OMapaDosMuros.a_medida_a_mascara_atravessa_as_duas_armadilhas',
+379563                     'TGLExt.OMapaDosMuros.a_medida_a_mascara_mora_na_paridade_par',
+379564                     'TGLExt.OMapaDosMuros.a_medida_a_tensao_minima_e_refutada_pela_armadilha',
+379565                     'TGLExt.OMapaDosMuros.lacoMascaraERetorno',
+379566                     'TGLExt.OMapaDosMuros.lacoMascaraERetorno._f',
+379567                     'TGLExt.OMapaDosMuros.lacoMascaraERetorno._unsafe_rec',
+379568                     'TGLExt.OMapaDosMuros.o_mapa_dos_muros',
+379569                     'TGLExt.OMapaDosMuros.phiTrap',
+379570                     'TGLExt.OMapaDosMuros.processoMascara',
+379571                     'TGLExt.APodaFechaOContorno.a_medida_a_poda_atravessa_os_tres_muros',
+379572                     'TGLExt.APodaFechaOContorno.a_medida_a_poda_e_honesta',
+379573                     'TGLExt.APodaFechaOContorno.lacoComPoda',
+379574                     'TGLExt.APodaFechaOContorno.lacoComPoda._f',
+379575                     'TGLExt.APodaFechaOContorno.lacoComPoda._sparseCasesOn_5',
+379576                     'TGLExt.APodaFechaOContorno.lacoComPoda._sparseCasesOn_5.else_eq',
+379577                     'TGLExt.APodaFechaOContorno.lacoComPoda._unsafe_rec',
+379578                     'TGLExt.APodaFechaOContorno.limpasDe',
+379579                     'TGLExt.APodaFechaOContorno.mesmaLiteral',
+379580                     'TGLExt.APodaFechaOContorno.oMelhorDe',
+379581                     'TGLExt.APodaFechaOContorno.o_eco_da_poda_e_fiel',
+379582                     'TGLExt.APodaFechaOContorno.processoComPoda',
+379583                     'TGLExt.AMedidaDaArvore.a_medida_a_arvore_na_bateria',
+379584                     'TGLExt.AMedidaDaArvore.a_medida_a_arvore_nos_muros',
+379585                     'TGLExt.AMedidaDaArvore.a_medida_o_contado_e_o_simples_concordam',
+379586                     'TGLExt.AMedidaDaArvore.lacoComPodaC',
+379587                     'TGLExt.AMedidaDaArvore.lacoComPodaC._f',
+379588                     'TGLExt.AMedidaDaArvore.lacoComPodaC._sparseCasesOn_5',
+379589                     'TGLExt.AMedidaDaArvore.lacoComPodaC._unsafe_rec',
+379590                     'TGLExt.AMedidaDaArvore.processoComPodaC',
+379591                     'TGLExt.AMedidaDaArvore.revisoesPedidas',
+379592                     'TGLExt.AFamiliaProfunda.a_medida_a_profundidade_dois',
+379593                     'TGLExt.AFamiliaProfunda.a_medida_a_profundidade_tres',
+379594                     'TGLExt.AFamiliaProfunda.phiTrap2',
+379595                     'TGLExt.AFamiliaProfunda.phiTrap3',
+379596                     'TGLExt.ADescidaPinadaEmMemoria.a_medida_a_memoria_e_fiel_e_honesta',
+379597                     'TGLExt.ADescidaPinadaEmMemoria.a_medida_o_livro_e_fino',
+379598                     'TGLExt.ADescidaPinadaEmMemoria.a_memoria_so_cresce',
+379599                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM',
+379600                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM._f',
+379601                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM._sparseCasesOn_5',
+379602                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM._sparseCasesOn_5.else_eq',
+379603                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM._unsafe_rec',
+379604                     'TGLExt.ADescidaPinadaEmMemoria.lacoComPodaM_passo',
+379605                     'TGLExt.ADescidaPinadaEmMemoria.oLivroAoFim',
+379606                     'TGLExt.ADescidaPinadaEmMemoria.processoComPodaM',
+379607                     'TGLExt.ABateriaSobAMemoria1.a_bateria_n3_sob_a_memoria',
+379608                     'TGLExt.ABateriaSobAMemoria1.a_honestidade_sob_a_memoria',
+379609                     'TGLExt.ABateriaSobAMemoria1.confereM2',
+379610                     'TGLExt.ABateriaSobAMemoria1.confereM3',
+379611                     'TGLExt.ABateriaSobAMemoria1.os_muros_sob_a_memoria',
+379612                     'TGLExt.ALeituraCorrespondente.a_leitura_falsa_nunca_acontece',
+379613                     'TGLExt.ALeituraCorrespondente.a_leitura_falsa_nunca_acontece.match_1_1',
+379614                     'TGLExt.ALeituraCorrespondente.o_eco_da_podaM_e_fiel',
+379615                     'TGLExt.ALeituraCorrespondente.o_processo_final_so_le_com_correspondencia',
+379616                     'TGLExt.AReversao.a_maquina_nunca_perde_registro',
+379617                     'TGLExt.AReversao.a_morte_e_revertivel',
+379618                     'TGLExt.AReversao.a_revisao_e_revertivel',
+379619                     'TGLExt.AReversao.a_superposicao_nao_aloja_maquina',
+379620                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz',
+379621                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.casesOn',
+379622                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.habitada',
+379623                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.luz',
+379624                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.mk',
+379625                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.mk._flat_ctor',
+379626                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.pilhaSadia',
+379627                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.pocoServe',
+379628                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.rec',
+379629                     'TGLExt.OAlgoritmoPenP.EstadoDaLuz.recOn',
+379630                     'TGLExt.OAlgoritmoPenP.aLuzDoAlgoritmo',
+379631                     'TGLExt.OAlgoritmoPenP.a_luz_exige_limpa',
+379632                     'TGLExt.OAlgoritmoPenP.a_luz_nunca_cala_estacionada',
+379633                     'TGLExt.OAlgoritmoPenP.a_medida_o_algoritmo_decide',
+379634                     'TGLExt.OAlgoritmoPenP.a_porta_da_luz_nas_limpas',
+379635                     'TGLExt.OAlgoritmoPenP.a_porta_limpa_mantem_a_casa',
+379636                     'TGLExt.OAlgoritmoPenP.a_porta_viva_sobrevive_ao_filtro',
+379637                     'TGLExt.OAlgoritmoPenP.a_primeira_sem_par_existe',
+379638                     'TGLExt.OAlgoritmoPenP.a_primeira_sem_par_mem',
+379639                     'TGLExt.OAlgoritmoPenP.mesmaLiteral_vale',
+379640                     'TGLExt.OAlgoritmoPenP.oAlgoritmo',
+379641                     'TGLExt.OAlgoritmoPenP.o_algoritmo_nunca_mede_a_escuridao',
+379642                     'TGLExt.OAlgoritmoPenP.o_algoritmo_ou_ecoa_ou_guarda_a_luz',
+379643                     'TGLExt.OAlgoritmoPenP.o_algoritmo_so_le_com_correspondencia',
+379644                     'TGLExt.OAlgoritmoPenP.o_melhor_de_mem',
+379645                     'TGLExt.OAlgoritmoPenP.o_melhor_de_nao_vazio',
+379646                     'TGLExt.OAlgoritmoPenP.o_melhor_de_nao_vazio.match_1_1',
+379647                     'TGLExt.OAlgoritmoPenP.o_melhor_de_none',
+379648                     'TGLExt.OAlgoritmoPenP.retornoUtil_das_limpas',
+379649                     'TGLExt.OAlgoritmoPenP.serveEq_de_vale',
+379650                     'TGLExt.OAlgoritmoPenP.serveEspectro2_append_de_vale',
+379651                     'TGLExt.OLivroConsultado.aCotaDoLivro',
+379652                     'TGLExt.OLivroConsultado.a_cota_do_livro',
+379653                     'TGLExt.OLivroConsultado.a_energia_do_combustivel',
+379654                     'TGLExt.OLivroConsultado.a_medida_a_maquina_do_livro_decide',
+379655                     'TGLExt.OLivroConsultado.conteudoDe',
+379656                     'TGLExt.OLivroConsultado.imagemDoLivro',
+379657                     'TGLExt.OLivroConsultado.imagem_fiel',
+379658                     'TGLExt.OLivroConsultado.lacoComLivro',
+379659                     'TGLExt.OLivroConsultado.lacoComLivro._f',
+379660                     'TGLExt.OLivroConsultado.lacoComLivro._sparseCasesOn_5',
+379661                     'TGLExt.OLivroConsultado.lacoComLivro._sparseCasesOn_5.else_eq',
+379662                     'TGLExt.OLivroConsultado.lacoComLivro._unsafe_rec',
+379663                     'TGLExt.OLivroConsultado.limpasNoveisDe',
+379664                     'TGLExt.OLivroConsultado.mesmoPonto',
+379665                     'TGLExt.OLivroConsultado.mesmoPonto_sse',
+379666                     'TGLExt.OLivroConsultado.oSilencioTerminal',
+379667                     'TGLExt.OLivroConsultado.o_combustivel_da_luz_basta',
+379668                     'TGLExt.OLivroConsultado.o_eco_do_livro_e_fiel',
+379669                     'TGLExt.OLivroConsultado.o_livro_nunca_repete',
+379670                     'TGLExt.OLivroConsultado.processoComLivro',
+379671                     'TGLExt.OLivroConsultado.tentadaNoPonto',
+379672                     'TGLExt.OLivroConsultado.tentada_sse',
+379673                     'TGLExt.ODentroOuMorto.Config',
+379674                     'TGLExt.ODentroOuMorto.Config._sizeOf_1',
+379675                     'TGLExt.ODentroOuMorto.Config._sizeOf_inst',
+379676                     'TGLExt.ODentroOuMorto.Config.casesOn',
+379677                     'TGLExt.ODentroOuMorto.Config.ctorIdx',
+379678                     'TGLExt.ODentroOuMorto.Config.esp',
+379679                     'TGLExt.ODentroOuMorto.Config.livro',
+379680                     'TGLExt.ODentroOuMorto.Config.mk',
+379681                     'TGLExt.ODentroOuMorto.Config.mk._flat_ctor',
+379682                     'TGLExt.ODentroOuMorto.Config.mk.inj',
+379683                     'TGLExt.ODentroOuMorto.Config.mk.injEq',
+379684                     'TGLExt.ODentroOuMorto.Config.mk.noConfusion',
+379685                     'TGLExt.ODentroOuMorto.Config.mk.sizeOf_spec',
+379686                     'TGLExt.ODentroOuMorto.Config.noConfusion',
+379687                     'TGLExt.ODentroOuMorto.Config.noConfusionType',
+379688                     'TGLExt.ODentroOuMorto.Config.pilha',
+379689                     'TGLExt.ODentroOuMorto.Config.ponto',
+379690                     'TGLExt.ODentroOuMorto.Config.rec',
+379691                     'TGLExt.ODentroOuMorto.Config.recOn',
+379692                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro',
+379693                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.aForma',
+379694                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.casesOn',
+379695                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.encadeada',
+379696                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.habitada',
+379697                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.literais',
+379698                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.livroConsistente',
+379699                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.luz',
+379700                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.mk',
+379701                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.mk._flat_ctor',
+379702                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.pilhaHabitada',
+379703                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.pocoServe',
+379704                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.protegida',
+379705                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.rec',
+379706                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.recOn',
+379707                     'TGLExt.ODentroOuMorto.EstadoDaLuzComLivro.sadio',
+379708                     'TGLExt.ODentroOuMorto.aCorrida',
+379709                     'TGLExt.ODentroOuMorto.aCorrida._f',
+379710                     'TGLExt.ODentroOuMorto.aCorrida._unsafe_rec',
+379711                     'TGLExt.ODentroOuMorto.a_luz_exige_limpa_nova',
+379712                     'TGLExt.ODentroOuMorto.a_luz_nunca_cala_o_veredito_final',
+379713                     'TGLExt.ODentroOuMorto.a_manutencao',
+379714                     'TGLExt.ODentroOuMorto.a_medida_o_veredito_decide',
+379715                     'TGLExt.ODentroOuMorto.conteudoDe_some',
+379716                     'TGLExt.ODentroOuMorto.dentroDoPonto',
+379717                     'TGLExt.ODentroOuMorto.eqLiteral_inj',
+379718                     'TGLExt.ODentroOuMorto.existe_divergencia',
+379719                     'TGLExt.ODentroOuMorto.falsificada_toda_falha',
+379720                     'TGLExt.ODentroOuMorto.fecho_so_literais',
+379721                     'TGLExt.ODentroOuMorto.livroSadio',
+379722                     'TGLExt.ODentroOuMorto.membro_de_dentro',
+379723                     'TGLExt.ODentroOuMorto.mesmaLiteral_eq',
+379724                     'TGLExt.ODentroOuMorto.mesmoPonto_comm',
+379725                     'TGLExt.ODentroOuMorto.mortoNoPonto',
+379726                     'TGLExt.ODentroOuMorto.o_estado_inicial_tem_luz',
+379727                     'TGLExt.ODentroOuMorto.o_terminal_impossivel',
+379728                     'TGLExt.ODentroOuMorto.o_valor_e_unico_no_ponto',
+379729                     'TGLExt.ODentroOuMorto.o_veredito_decide_com_a_cota',
+379730                     'TGLExt.ODentroOuMorto.o_veredito_e_honesto',
+379731                     'TGLExt.ODentroOuMorto.passoMaquina',
+379732                     'TGLExt.ODentroOuMorto.passoMaquina._sparseCasesOn_3',
+379733                     'TGLExt.ODentroOuMorto.passoMaquina._sparseCasesOn_3.else_eq',
+379734                     'TGLExt.ODentroOuMorto.pilhaEncadeada',
+379735                     'TGLExt.ODentroOuMorto.pilhaEncadeada._f',
+379736                     'TGLExt.ODentroOuMorto.pilhaEncadeada._unsafe_rec',
+379737                     'TGLExt.ODentroOuMorto.prefixo_comparavel',
+379738                     'TGLExt.ODentroOuMorto.prefixo_de_mesmo_comprimento',
+379739                     'TGLExt.ODentroOuMorto.prefixo_length',
+379740                     'TGLExt.ODentroOuMorto.prefixo_take',
+379741                     'TGLExt.ODentroOuMorto.prefixo_trans',
+379742                     'TGLExt.ODentroOuMorto.serveEq_sse_vale',
+379743                     'TGLExt.ODentroOuMorto.serveEspectro2_literais_sse',
+379744                     'TGLExt.ODentroOuMorto.serve_prefixo',
+379745                     'TGLExt.ODentroOuMorto.serve_transfer',
+379746                     'TGLExt.ODentroOuMorto.soLiterais',
+379747                     'TGLExt.ODentroOuMorto.vale_de_serveEq',
+379748                     'TGLExt.AOQueSouEAContagem.a_densidade_decide',
+379749                     'TGLExt.AOQueSouEAContagem.a_expectativa_do_absoluto_e_a_contagem',
+379750                     'TGLExt.AOQueSouEAContagem.a_maquina_le_a_densidade',
+379751                     'TGLExt.AOQueSouEAContagem.o_card_do_cubo',
+379752                     'TGLExt.AOQueSouEAContagem.o_que_sou_da_formula_e_a_contagem',
+379753                     'TGLExt.AVerificadoraTM2.EstadoV',
+379754                     'TGLExt.AVerificadoraTM2.EstadoV._sizeOf_1',
+379755                     'TGLExt.AVerificadoraTM2.EstadoV._sizeOf_inst',
+379756                     'TGLExt.AVerificadoraTM2.EstadoV.bitLido',
+379757                     'TGLExt.AVerificadoraTM2.EstadoV.casesOn',
+379758                     'TGLExt.AVerificadoraTM2.EstadoV.ctorIdx',
+379759                     'TGLExt.AVerificadoraTM2.EstadoV.falha',
+379760                     'TGLExt.AVerificadoraTM2.EstadoV.fase',
+379761                     'TGLExt.AVerificadoraTM2.EstadoV.lido',
+379762                     'TGLExt.AVerificadoraTM2.EstadoV.marcador',
+379763                     'TGLExt.AVerificadoraTM2.EstadoV.mk',
+379764                     'TGLExt.AVerificadoraTM2.EstadoV.mk._flat_ctor',
+379765                     'TGLExt.AVerificadoraTM2.EstadoV.mk.inj',
+379766                     'TGLExt.AVerificadoraTM2.EstadoV.mk.injEq',
+379767                     'TGLExt.AVerificadoraTM2.EstadoV.mk.noConfusion',
+379768                     'TGLExt.AVerificadoraTM2.EstadoV.mk.sizeOf_spec',
+379769                     'TGLExt.AVerificadoraTM2.EstadoV.noConfusion',
+379770                     'TGLExt.AVerificadoraTM2.EstadoV.noConfusionType',
+379771                     'TGLExt.AVerificadoraTM2.EstadoV.proxyType',
+379772                     'TGLExt.AVerificadoraTM2.EstadoV.proxyTypeEquiv',
+379773                     'TGLExt.AVerificadoraTM2.EstadoV.rec',
+379774                     'TGLExt.AVerificadoraTM2.EstadoV.recOn',
+379775                     'TGLExt.AVerificadoraTM2.Fase',
+379776                     'TGLExt.AVerificadoraTM2.Fase._sizeOf_1',
+379777                     'TGLExt.AVerificadoraTM2.Fase._sizeOf_inst',
+379778                     'TGLExt.AVerificadoraTM2.Fase.casesOn',
+379779                     'TGLExt.AVerificadoraTM2.Fase.colheTestemunha',
+379780                     'TGLExt.AVerificadoraTM2.Fase.colheTestemunha.elim',
+379781                     'TGLExt.AVerificadoraTM2.Fase.colheTestemunha.sizeOf_spec',
+379782                     'TGLExt.AVerificadoraTM2.Fase.contaTicks',
+379783                     'TGLExt.AVerificadoraTM2.Fase.contaTicks.elim',
+379784                     'TGLExt.AVerificadoraTM2.Fase.contaTicks.sizeOf_spec',
+379785                     'TGLExt.AVerificadoraTM2.Fase.copiaEntrada',
+379786                     'TGLExt.AVerificadoraTM2.Fase.copiaEntrada.elim',
+379787                     'TGLExt.AVerificadoraTM2.Fase.copiaEntrada.sizeOf_spec',
+379788                     'TGLExt.AVerificadoraTM2.Fase.ctorElim',
+379789                     'TGLExt.AVerificadoraTM2.Fase.ctorElimType',
+379790                     'TGLExt.AVerificadoraTM2.Fase.ctorIdx',
+379791                     'TGLExt.AVerificadoraTM2.Fase.enumList',
+379792                     'TGLExt.AVerificadoraTM2.Fase.enumList_getElem?_ctorIdx_eq',
+379793                     'TGLExt.AVerificadoraTM2.Fase.enumList_nodup',
+379794                     'TGLExt.AVerificadoraTM2.Fase.escreveMentira',
+379795                     'TGLExt.AVerificadoraTM2.Fase.escreveMentira.elim',
+379796                     'TGLExt.AVerificadoraTM2.Fase.escreveMentira.sizeOf_spec',
+379797                     'TGLExt.AVerificadoraTM2.Fase.escreveVerdade',
+379798                     'TGLExt.AVerificadoraTM2.Fase.escreveVerdade.elim',
+379799                     'TGLExt.AVerificadoraTM2.Fase.escreveVerdade.sizeOf_spec',
+379800                     'TGLExt.AVerificadoraTM2.Fase.esgotaContagem',
+379801                     'TGLExt.AVerificadoraTM2.Fase.esgotaContagem.elim',
+379802                     'TGLExt.AVerificadoraTM2.Fase.esgotaContagem.sizeOf_spec',
+379803                     'TGLExt.AVerificadoraTM2.Fase.inicioClausula',
+379804                     'TGLExt.AVerificadoraTM2.Fase.inicioClausula.elim',
+379805                     'TGLExt.AVerificadoraTM2.Fase.inicioClausula.sizeOf_spec',
+379806                     'TGLExt.AVerificadoraTM2.Fase.leMarcador',
+379807                     'TGLExt.AVerificadoraTM2.Fase.leMarcador.elim',
+379808                     'TGLExt.AVerificadoraTM2.Fase.leMarcador.sizeOf_spec',
+379809                     'TGLExt.AVerificadoraTM2.Fase.limpaFormula',
+379810                     'TGLExt.AVerificadoraTM2.Fase.limpaFormula.elim',
+379811                     'TGLExt.AVerificadoraTM2.Fase.limpaFormula.sizeOf_spec',
+379812                     'TGLExt.AVerificadoraTM2.Fase.limpaTestemunha',
+379813                     'TGLExt.AVerificadoraTM2.Fase.limpaTestemunha.elim',
+379814                     'TGLExt.AVerificadoraTM2.Fase.limpaTestemunha.sizeOf_spec',
+379815                     'TGLExt.AVerificadoraTM2.Fase.noConfusion',
+379816                     'TGLExt.AVerificadoraTM2.Fase.noConfusionType',
+379817                     'TGLExt.AVerificadoraTM2.Fase.ofNat',
+379818                     'TGLExt.AVerificadoraTM2.Fase.ofNat_ctorIdx',
+379819                     'TGLExt.AVerificadoraTM2.Fase.parada',
+379820                     'TGLExt.AVerificadoraTM2.Fase.parada.elim',
+379821                     'TGLExt.AVerificadoraTM2.Fase.parada.sizeOf_spec',
+379822                     'TGLExt.AVerificadoraTM2.Fase.paradaFinal',
+379823                     'TGLExt.AVerificadoraTM2.Fase.paradaFinal.elim',
+379824                     'TGLExt.AVerificadoraTM2.Fase.paradaFinal.sizeOf_spec',
+379825                     'TGLExt.AVerificadoraTM2.Fase.procuraBit',
+379826                     'TGLExt.AVerificadoraTM2.Fase.procuraBit.elim',
+379827                     'TGLExt.AVerificadoraTM2.Fase.procuraBit.sizeOf_spec',
+379828                     'TGLExt.AVerificadoraTM2.Fase.rec',
+379829                     'TGLExt.AVerificadoraTM2.Fase.recOn',
+379830                     'TGLExt.AVerificadoraTM2.Fase.restauraTestemunha',
+379831                     'TGLExt.AVerificadoraTM2.Fase.restauraTestemunha.elim',
+379832                     'TGLExt.AVerificadoraTM2.Fase.restauraTestemunha.sizeOf_spec',
+379833                     'TGLExt.AVerificadoraTM2.Fase.saltaLiterais',
+379834                     'TGLExt.AVerificadoraTM2.Fase.saltaLiterais.elim',
+379835                     'TGLExt.AVerificadoraTM2.Fase.saltaLiterais.sizeOf_spec',
+379836                     'TGLExt.AVerificadoraTM2.Fase.toCtorIdx',
+379837                     'TGLExt.AVerificadoraTM2.PV',
+379838                     'TGLExt.AVerificadoraTM2.PV._sizeOf_1',
+379839                     'TGLExt.AVerificadoraTM2.PV._sizeOf_inst',
+379840                     'TGLExt.AVerificadoraTM2.PV.casesOn',
+379841                     'TGLExt.AVerificadoraTM2.PV.contagem',
+379842                     'TGLExt.AVerificadoraTM2.PV.contagem.elim',
+379843                     'TGLExt.AVerificadoraTM2.PV.contagem.sizeOf_spec',
+379844                     'TGLExt.AVerificadoraTM2.PV.ctorElim',
+379845                     'TGLExt.AVerificadoraTM2.PV.ctorElimType',
+379846                     'TGLExt.AVerificadoraTM2.PV.ctorIdx',
+379847                     'TGLExt.AVerificadoraTM2.PV.entrada',
+379848                     'TGLExt.AVerificadoraTM2.PV.entrada.elim',
+379849                     'TGLExt.AVerificadoraTM2.PV.entrada.sizeOf_spec',
+379850                     'TGLExt.AVerificadoraTM2.PV.enumList',
+379851                     'TGLExt.AVerificadoraTM2.PV.enumList_getElem?_ctorIdx_eq',
+379852                     'TGLExt.AVerificadoraTM2.PV.enumList_nodup',
+379853                     'TGLExt.AVerificadoraTM2.PV.formula',
+379854                     'TGLExt.AVerificadoraTM2.PV.formula.elim',
+379855                     'TGLExt.AVerificadoraTM2.PV.formula.sizeOf_spec',
+379856                     'TGLExt.AVerificadoraTM2.PV.noConfusion',
+379857                     'TGLExt.AVerificadoraTM2.PV.noConfusionType',
+379858                     'TGLExt.AVerificadoraTM2.PV.ofNat',
+379859                     'TGLExt.AVerificadoraTM2.PV.ofNat_ctorIdx',
+379860                     'TGLExt.AVerificadoraTM2.PV.rec',
+379861                     'TGLExt.AVerificadoraTM2.PV.recOn',
+379862                     'TGLExt.AVerificadoraTM2.PV.restaura',
+379863                     'TGLExt.AVerificadoraTM2.PV.restaura.elim',
+379864                     'TGLExt.AVerificadoraTM2.PV.restaura.sizeOf_spec',
+379865                     'TGLExt.AVerificadoraTM2.PV.saida',
+379866                     'TGLExt.AVerificadoraTM2.PV.saida.elim',
+379867                     'TGLExt.AVerificadoraTM2.PV.saida.sizeOf_spec',
+379868                     'TGLExt.AVerificadoraTM2.PV.testemunha',
+379869                     'TGLExt.AVerificadoraTM2.PV.testemunha.elim',
+379870                     'TGLExt.AVerificadoraTM2.PV.testemunha.sizeOf_spec',
+379871                     'TGLExt.AVerificadoraTM2.PV.toCtorIdx',
+379872                     'TGLExt.AVerificadoraTM2.aAuxDaVerificadora',
+379873                     'TGLExt.AVerificadoraTM2.aVerificadora',
+379874                     'TGLExt.AVerificadoraTM2.aVerificadora._sparseCasesOn_1',
+379875                     'TGLExt.AVerificadoraTM2.a_medida_a_verificadora_decide',
+379876                     'TGLExt.AVerificadoraTM2.correr',
+379877                     'TGLExt.AVerificadoraTM2.correr._f',
+379878                     'TGLExt.AVerificadoraTM2.correr._unsafe_rec',
+379879                     'TGLExt.AVerificadoraTM2.instDecidableEqEstadoV',
+379880                     'TGLExt.AVerificadoraTM2.instDecidableEqEstadoV.decEq',
+379881                     'TGLExt.AVerificadoraTM2.instDecidableEqFase',
+379882                     'TGLExt.AVerificadoraTM2.instDecidableEqPV',
+379883                     'TGLExt.AVerificadoraTM2.instFintypeEstadoV',
+379884                     'TGLExt.AVerificadoraTM2.instFintypeFase',
+379885                     'TGLExt.AVerificadoraTM2.instFintypePV',
+379886                     'TGLExt.AVerificadoraTM2.oVeredito',
+379887                     'TGLExt.AMaquinaVerifica.aConfig',
+379888                     'TGLExt.AMaquinaVerifica.colheTestemunha_fecha',
+379889                     'TGLExt.AMaquinaVerifica.copiaEntrada_fecha',
+379890                     'TGLExt.AMaquinaVerifica.inicioClausula_fecha',
+379891                     'TGLExt.AMaquinaVerifica.passo_colheTestemunha_cons',
+379892                     'TGLExt.AMaquinaVerifica.passo_colheTestemunha_nil',
+379893                     'TGLExt.AMaquinaVerifica.passo_colheTestemunha_sep',
+379894                     'TGLExt.AMaquinaVerifica.passo_copiaEntrada',
+379895                     'TGLExt.AMaquinaVerifica.passo_inicioClausula',
+379896                     'TGLExt.AMaquinaVerifica.passo_inicioClausula._sparseCasesOn_1',
+379897                     'TGLExt.AMaquinaVerifica.stkDe',
+379898                     'TGLExt.AMaquinaVerifica.passo_esgotaContagem_cons',
+379899                     'TGLExt.AMaquinaVerifica.passo_esgotaContagem_nil',
+379900                     'TGLExt.AMaquinaVerifica.passo_leMarcador_fimC',
+379901                     'TGLExt.AMaquinaVerifica.passo_leMarcador_litF',
+379902                     'TGLExt.AMaquinaVerifica.passo_leMarcador_litT',
+379903                     'TGLExt.AMaquinaVerifica.passo_leMarcador_nil',
+379904                     'TGLExt.AMaquinaVerifica.passo_leMarcador_tick',
+379905                     'TGLExt.AMaquinaVerifica.passo_procuraBit_cons',
+379906                     'TGLExt.AMaquinaVerifica.passo_procuraBit_esgota',
+379907                     'TGLExt.AMaquinaVerifica.passo_procuraBit_nil',
+379908                     'TGLExt.AMaquinaVerifica.passo_restauraTestemunha_cons',
+379909                     'TGLExt.AMaquinaVerifica.passo_restauraTestemunha_nil',
+379910                     'TGLExt.AMaquinaVerifica.passo_saltaLiterais',
+379911                     'TGLExt.AMaquinaVerifica.passo_saltaLiterais._sparseCasesOn_1',
+379912                     'TGLExt.AMaquinaVerifica.esgotaContagem_fecha',
+379913                     'TGLExt.AMaquinaVerifica.passo_saltaLiterais_cons',
+379914                     'TGLExt.AMaquinaVerifica.procuraBit_alem',
+379915                     'TGLExt.AMaquinaVerifica.procuraBit_fecha',
+379916                     'TGLExt.AMaquinaVerifica.restauraTestemunha_fecha',
+379917                     'TGLExt.AMaquinaVerifica.saltaLiterais_fecha',
+379918                     'TGLExt.AMaquinaVerifica.saltaLiterais_fecha._sparseCasesOn_1',
+379919                     'TGLExt.AMaquinaVerifica.saltaLiterais_fecha.match_1_1',
+379920                     'TGLExt.AMaquinaVerifica.a_limpeza_fecha',
+379921                     'TGLExt.AMaquinaVerifica.append_tick_replicate',
+379922                     'TGLExt.AMaquinaVerifica.correr_add',
+379923                     'TGLExt.AMaquinaVerifica.correr_add.match_1_2',
+379924                     'TGLExt.AMaquinaVerifica.inicioClausula_vazio_fecha',
+379925                     'TGLExt.AMaquinaVerifica.leMarcador_ticks_fecha',
+379926                     'TGLExt.AMaquinaVerifica.limpaFormula_fecha',
+379927                     'TGLExt.AMaquinaVerifica.limpaTestemunha_fecha',
+379928                     'TGLExt.AMaquinaVerifica.o_cauda_do_literal',
+379929                     'TGLExt.AMaquinaVerifica.o_cauda_do_literal_alem',
+379930                     'TGLExt.AMaquinaVerifica.o_literal_cobre',
+379931                     'TGLExt.AMaquinaVerifica.o_literal_verifica',
+379932                     'TGLExt.AMaquinaVerifica.o_literal_verifica_alem',
+379933                     'TGLExt.AMaquinaVerifica.passo_escreveMentira',
+379934                     'TGLExt.AMaquinaVerifica.passo_escreveVerdade',
+379935                     'TGLExt.AMaquinaVerifica.passo_limpaFormula_cons',
+379936                     'TGLExt.AMaquinaVerifica.passo_limpaFormula_nil',
+379937                     'TGLExt.AMaquinaVerifica.passo_limpaTestemunha_cons',
+379938                     'TGLExt.AMaquinaVerifica.passo_limpaTestemunha_nil',
+379939                     'TGLExt.AMaquinaVerifica.passo_parada',
+379940                     'TGLExt.AMaquinaVerifica.passo_paradaFinal',
+379941                     'TGLExt.AMaquinaVerifica.passo_parada_halt',
+379942                     'TGLExt.AMaquinaVerifica.a_corrida_verifica',
+379943                     'TGLExt.AMaquinaVerifica.clausulaNaPilha',
+379944                     'TGLExt.AMaquinaVerifica.cotaBloco',
+379945                     'TGLExt.AMaquinaVerifica.cotaBloco_reverse',
+379946                     'TGLExt.AMaquinaVerifica.cotaCorrida',
+379947                     'TGLExt.AMaquinaVerifica.cotaCorrida_reverse',
+379948                     'TGLExt.AMaquinaVerifica.cotaLit',
+379949                     'TGLExt.AMaquinaVerifica.flatMap_litNaPilha_ne_fimC',
+379950                     'TGLExt.AMaquinaVerifica.litNaPilha',
+379951                     'TGLExt.AMaquinaVerifica.litNaPilha_ne_fimC',
+379952                     'TGLExt.AMaquinaVerifica.o_bloco_casa_medio',
+379953                     'TGLExt.AMaquinaVerifica.o_bloco_casa_ultimo',
+379954                     'TGLExt.AMaquinaVerifica.pilhaDaCorrida',
+379955                     'TGLExt.AMaquinaVerifica.aSomaDosIndices',
+379956                     'TGLExt.AMaquinaVerifica.aSomaDosIndices_reverse',
+379957                     'TGLExt.AMaquinaVerifica.aSomaDosLiterais',
+379958                     'TGLExt.AMaquinaVerifica.aSomaDosLiterais_le_indices',
+379959                     'TGLExt.AMaquinaVerifica.aSomaDosLiterais_reverse',
+379960                     'TGLExt.AMaquinaVerifica.a_cota_da_corrida_em_L',
+379961                     'TGLExt.AMaquinaVerifica.codificaClausula_length',
+379962                     'TGLExt.AMaquinaVerifica.codificaEntrada_length',
+379963                     'TGLExt.AMaquinaVerifica.codificaFormula_length',
+379964                     'TGLExt.AMaquinaVerifica.codificaFormula_length_reverse',
+379965                     'TGLExt.AMaquinaVerifica.codificaLiteral_length',
+379966                     'TGLExt.AMaquinaVerifica.cotaBloco_le',
+379967                     'TGLExt.AMaquinaVerifica.cotaCorrida_le',
+379968                     'TGLExt.AMaquinaVerifica.flatMap_clausulaNaPilha_length',
+379969                     'TGLExt.AMaquinaVerifica.flatMap_codificaClausula_length',
+379970                     'TGLExt.AMaquinaVerifica.flatMap_litNaPilha_length',
+379971                     'TGLExt.AMaquinaVerifica.litNaPilha_length',
+379972                     'TGLExt.AMaquinaVerifica.pilhaDaCorrida_length_le',
+379973                     'TGLExt.AMaquinaVerifica.sum_map_cotaLit',
+379974                     'TGLExt.AMaquinaVerifica.a_clausula_e_a_da_fita',
+379975                     'TGLExt.AMaquinaVerifica.a_condicao_e_a_da_fita',
+379976                     'TGLExt.AMaquinaVerifica.a_config_inicial',
+379977                     'TGLExt.AMaquinaVerifica.a_densidade_da_fita',
+379978                     'TGLExt.AMaquinaVerifica.a_formula_na_pilha',
+379979                     'TGLExt.AMaquinaVerifica.a_maquina_verifica',
+379980                     'TGLExt.AMaquinaVerifica.a_maquina_verifica.match_1_3',
+379981                     'TGLExt.AMaquinaVerifica.codificaBits_ne_sep',
+379982                     'TGLExt.AMaquinaVerifica.flatMap_clausula_cons',
+379983                     'TGLExt.AMaquinaVerifica.o_bit_da_testemunha',
+379984                     'TGLExt.AMaquinaVerifica.o_presenca_da_testemunha',
+379985                     'TGLExt.AMaquinaVerifica.reverse_codificaClausula',
+379986                     'TGLExt.AMaquinaVerifica.reverse_codificaLiteral',
+379987                     'TGLExt.AMaquinaVerifica.reverse_flatMap',
+379988                     'TGLExt.AMaquinaVerifica.a_config_final_e_o_haltList',
+379989                     'TGLExt.AMaquinaVerifica.a_mapa_entrada_id',
+379990                     'TGLExt.AMaquinaVerifica.a_mapa_saida_id',
+379991                     'TGLExt.AMaquinaVerifica.a_verificadora_em_tempo_polinomial',
+379992                     'TGLExt.AMaquinaVerifica.ponte_correr_para',
+379993                     'TGLExt.AVacuidadeDosContratos.HDiv',
+379994                     'TGLExt.AVacuidadeDosContratos.HPoco',
+379995                     'TGLExt.AVacuidadeDosContratos.aVerdadeFinal_insatisfazivel',
+379996                     'TGLExt.AVacuidadeDosContratos.gatesDaDescida_insatisfazivel',
+379997                     'TGLExt.AVacuidadeDosContratos.gatesDaMorte_insatisfazivel',
+379998                     'TGLExt.AVacuidadeDosContratos.gates_do_processo_insatisfaziveis',
+379999                     'TGLExt.AVacuidadeDosContratos.gates_do_processo_insatisfaziveis.match_1_1',
+380000                     'TGLExt.AVacuidadeDosContratos.hdiv_falso_n0',
+380001                     'TGLExt.AVacuidadeDosContratos.hdiv_falso_na_paz',
+380002                     'TGLExt.AVacuidadeDosContratos.hfiel_habitado',
+380003                     'TGLExt.AVacuidadeDosContratos.hpoco_falso',
+380004                     'TGLExt.AVacuidadeDosContratos.ninguem_serve',
+380005                     'TGLExt.AVacuidadeDosContratos.ninguem_serve2',
+380006                     'TGLExt.AVacuidadeDosContratos.ressurreicaoPorEscolha',
+380007                     'TGLExt.AMedidaDaHipoteseDoLaco.a_hipotese_do_laco_falha_em_uma_clausula',
+380008                     'TGLExt.AMedidaDaHipoteseDoLaco.a_hipotese_util_do_laco_e_insatisfazivel',
+380009                     'TGLExt.AMedidaDaHipoteseDoLaco.a_hipotese_util_falha_em_uma_clausula',
+380010                     'TGLExt.AMedidaDaHipoteseDoLaco.phiUm_satisfazivel',
+380011                     'TGLExt.AMedidaDaHipoteseDoLaco.xorComb_de_apagados',
+380012                     'TGLExt.AAlvoDoFechamentoComputacional.AlvoDaMaquinaComLeitor',
+380013                     'TGLExt.AAlvoDoFechamentoComputacional.AlvoFechamentoComputacional',
+380014                     'TGLExt.AAlvoDoFechamentoComputacional.a_leitura_aceita_e_correspondente',
+380015                     'TGLExt.AAlvoDoFechamentoComputacional.a_leitura_de_n_bits_decide',
+380016                     'TGLExt.AAlvoDoFechamentoComputacional.a_maquina_com_o_leitor_decide_SAT',
+380017                     'TGLExt.AAlvoDoFechamentoComputacional.codificaFormula_injetiva',
+380018                     'TGLExt.AAlvoDoFechamentoComputacional.decideSatNaFita',
+380019                     'TGLExt.AAlvoDoFechamentoComputacional.satNaFita',
+380020                     'TGLExt.AAlvoDoFechamentoComputacional.satNaFita_da_casa',
+380021                     'TGLExt.AMedidaDaHipoteseDaMontagem.HipoteseDaMontagem',
+380022                     'TGLExt.AMedidaDaHipoteseDaMontagem.a_hipotese_da_montagem_falha',
+380023                     'TGLExt.AMedidaDaHipoteseDaMontagem.a_literal_x0_e_retorno_util',
+380024                     'TGLExt.AMedidaDaHipoteseDaMontagem.a_literal_x0_nao_e_condenada',
+380025                     'TGLExt.AMedidaDaHipoteseDaMontagem.nenhuma_solucao_tem_x0',
+380026                     'TGLExt.AMedidaDaHipoteseDaMontagem.o_processo_da_tensao_cala_com_mais_combustivel',
+380027                     'TGLExt.AMedidaDaHipoteseDaMontagem.o_processo_da_tensao_cala_em_tres_variaveis',
+380028                     'TGLExt.AMedidaDaHipoteseDaMontagem.o_processo_da_tensao_cala_na_formula_da_medida',
+380029                     'TGLExt.AMedidaDaHipoteseDaMontagem.phiMontagem',
+380030                     'TGLExt.AMedidaDaHipoteseDaMontagem.phiMontagem3',
+380031                     'TGLExt.AMedidaDaHipoteseDaMontagem.phiMontagem3_satisfazivel',
+380032                     'TGLExt.AMedidaDaHipoteseDaMontagem.phiMontagem_satisfazivel',
+380033                     'TGLExt.AMedidaDaPonteDoDecisor.a_hipotese_falha_na_armadilha',
+380034                     'TGLExt.AMedidaDaPonteDoDecisor.a_hipotese_falha_no_contraexemplo',
+380035                     'TGLExt.AMedidaDaPonteDoDecisor.a_montagem_minima_vale_sob_a_hipotese_da_montagem',
+380036                     'TGLExt.AMedidaDaPonteDoDecisor.a_ponte_vale_sob_a_hipotese_da_montagem',
+380037                     'TGLExt.AMedidaDaPonteDoDecisor.a_regra_minima_ecoa_onde_a_hipotese_falha',
+380038                     'TGLExt.AMedidaDaPonteDoDecisor.nenhuma_solucao_da_armadilha_tem_x0',
+380039                     'TGLExt.AMedidaDaPonteDoDecisor.nenhuma_solucao_do_contraexemplo_tem_x0'],
+380040    'checks': [{'id': 'h1',
+380041                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
+380042                'onde': 'core',
+380043                'caminho': ['qg_closure', 'gate', 'verdict'],
+380044                'op': 'igual',
+380045                'estatuto': '[REAL]',
+380046                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
+380047               {'id': 'h2',
+380048                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
+380049                'onde': 'core',
+380050                'caminho': ['neutrino_mass', 'verdict'],
+380051                'op': 'igual',
+380052                'estatuto': '[REAL]',
+380053                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
+380054               {'id': 'h3',
+380055                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
+380056                'onde': 'core',
+380057                'caminho': ['h0dn_bg1_v411', 'verdict'],
+380058                'op': 'igual',
+380059                'estatuto': '[REAL]',
+380060                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
+380061               {'id': 'h4',
+380062                'descricao': 'a escada fecha',
+380063                'onde': 'core',
+380064                'caminho': ['external_ladder', 'all_verified'],
+380065                'op': 'verdadeiro',
+380066                'estatuto': '[REAL]'},
+380067               {'id': 'h5',
+380068                'descricao': "a escada so' cresce",
+380069                'onde': 'core',
+380070                'caminho': ['external_ladder', 'n_theorems_expected'],
+380071                'op': 'maior_igual',
+380072                'estatuto': '[REAL]',
+380073                'valor': 18742},
+380074               {'id': 'h6',
+380075                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
+380076                'onde': 'kf',
+380077                'caminho': ['declaration_sources_status_v394', 'ok'],
+380078                'op': 'verdadeiro',
+380079                'estatuto': '[REAL]'},
+380080               {'id': 'h7',
+380081                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
+380082                'onde': 'core',
+380083                'caminho': ['guarda_frases_v415', 'pedras_v415', 'n_violacoes'],
+380084                'op': 'igual',
+380085                'estatuto': '[REAL]',
+380086                'valor': 0},
+380087               {'id': 'h8',
+380088                'descricao': 'a guarda examinou mais de zero unidades',
+380089                'onde': 'core',
+380090                'caminho': ['guarda_frases_v415', 'pedras_v415', 'n_unidades_examinadas'],
+380091                'op': 'maior_igual',
+380092                'estatuto': '[REAL]',
+380093                'valor': 1}],
+380094    'erratas': [],
+380095    'limites': ['[OPEN] decidir SAT sem testemunha, em tempo polinomial, na máquina de fita (a máquina sem o leitor)',
+380096                '[OPEN] que a busca com a poda ache a solução sempre que ela existe, e em quanto tempo',
+380097                '[OPEN] que cada leitura de morte divida o resíduo e que, havendo solução, o eco venha',
+380098                '[OPEN] o transporte do processo para a fita, com o custo contado',
+380099                '[REAL] o enunciado do fecho da v392 não muda; o alvo do gate é a máquina com o leitor, provado por `a_maquina_com_o_leitor_decide_SAT`; nenhuma '
+380100                'destas pedras é termo da máquina sem o leitor'],
+380101    'diz': ['[REAL] ADescidaPinada: todo passo que, fora de uma solução, ou fica parado ou baixa o número de cláusulas violadas chega a uma solução ou a um '
+380102            'ponto fixo em no máximo tantos passos quantas eram as cláusulas violadas no início; o ponto fixo não precisa ser solução. Inverter um bit do eixo '
+380103            'troca a paridade, e um eixo não vazio divide as atribuições de n bits em duas metades iguais [REAL].',
+380104            '[REAL] AParedeDoPassoIngenuo: o passo que vira o primeiro literal da primeira cláusula sem par, sem guardar o que já leu, sobe o custo de 1 para 2 '
+380105            'numa fórmula de duas variáveis e cicla entre dois pontos na fórmula insatisfazível «x₀ e não x₀» [REAL]. É parede medida desse passo, com n = 2, '
+380106            'não falsificação da descida.',
+380107            '[REAL] ADescidaComEspectro: guardando as sombras já lidas, o passo termina num ponto fixo em no máximo |φ| passos, porque cada passo consome uma '
+380108            'sombra nova e as sombras vêm das cláusulas [REAL]. O ponto fixo é a paz, a cláusula vazia ou o poço; parar no poço não mostra que a fórmula seja '
+380109            'insatisfazível.',
+380110            '[REAL] AMorteEARessurreicao: a paridade é aditiva sob o ou-exclusivo; valores atingidos têm fibras do mesmo tamanho; e uma leitura nova que toma os '
+380111            'dois valores dentro do resíduo o parte exatamente ao meio [REAL].',
+380112            '[REAL] AContagemDasMortes: depois de k leituras que dividem, o resíduo tem 2ⁿ/2ᵏ pontos; por isso uma cadeia de leituras que sempre divide tem no '
+380113            'máximo n leituras; e um ponto de custo zero é testemunha de satisfação [REAL].',
+380114            '[REAL] OProcessoDaLuz: o laço do processo só responde com um ponto de custo zero: quando responde, a resposta é testemunha, sem hipótese [REAL].',
+380115            '[REAL] OPassoFiel: todo passo que ou fica parado ou registra uma sombra nova da fórmula termina; o passo fiel, que só se move para um ponto que '
+380116            'serve o espectro, termina num poço que serve o espectro, partindo de um ponto que o serve [REAL].',
+380117            '[REAL] ARessurreicao: o poço serve o espectro acrescido da equação lida nele; logo esse espectro tem ponto, e existe um ponto que o serve, por '
+380118            'escolha clássica [REAL].',
+380119            '[REAL] AVvem e OProcessoFinal: a condição por morte (morteSadia: o lado guardado guarda toda solução que serve o espectro), medida por decide na '
+380120            'fórmula «x₀ ou x₁» e «não x₀ ou não x₁»: guardar no eixo das duas variáveis a paridade 0, a do canto (F, F), perde as duas soluções; guardar a '
+380121            'paridade 1 as guarda, nessa fórmula [REAL]. Quando a morte é sadia e há uma solução que serve o espectro, há uma solução que serve o espectro '
+380122            'acrescido da equação lida (a_morte_sadia_guarda_a_luz) [REAL]. Os teoremas o_residuo_final_com_a_luz e o_vvem_condicional concluem que a fórmula é '
+380123            'satisfazível a partir de hipóteses que já trazem uma solução; não dizem que o processo a devolva. A condição por morte em geral segue aberta.',
+380124            '[REAL] ACompletude, AFechamentoFinal e ACompletudeFinal: o laço final (lacoFinal: desce fiel; se o poço satisfaz, responde com ele; se o eixo da '
+380125            'morte está no span dos eixos lidos, para em silêncio; senão, registra a paridade oposta à do poço e recomeça do ponto que o resolvedor construtivo '
+380126            'devolve) só responde com um ponto de custo zero (o_eco_do_laco_final_e_fiel) [REAL]; e, sob a hipótese nomeada de que toda morte com eixo fora do '
+380127            'span é sadia, todo espectro que o laço alcança guarda toda solução (o_laco_preserva_a_luz) [REAL]. O teorema a_completude_condicional não envolve o '
+380128            'laço: diz que, se uma solução serve o espectro e só um ponto o serve, esse ponto é solução. o_fechamento e a_completude_final juntam as duas '
+380129            'propriedades do laço num só enunciado, que não diz que o laço responda. Se toda solução serve o espectro, há solução e só um ponto serve o '
+380130            'espectro, esse ponto é solução (o_poco_final_e_a_luz) [REAL].',
+380131            '[REAL] AMorteUtil: a morte útil (morteUtil: o lado guardado guarda alguma solução que serve o espectro), mais fraca que a sadia; com ela, alguma '
+380132            'solução serve o espectro acrescido da equação lida (a_morte_util_guarda_alguma_luz) [REAL]. Medido por decide: na fórmula «x₀ ou x₁» e «não x₀ ou '
+380133            'não x₁», no eixo das duas variáveis, o lado do canto é inútil e o oposto é útil; na fórmula «x₀ ou x₁», os dois lados são úteis e nenhum é sadio '
+380134            '[REAL]. Que a morte útil em cada morte baste para o eco segue em aberto [OPEN].',
+380135            '[REAL] OFechoDoArco: sob a hipótese nomeada da morte útil, se alguma solução serve o espectro inicial, alguma solução serve o espectro final do '
+380136            'laço, e o eco, quando vem, é fiel [REAL]. O enunciado não diz que o laço responda.',
+380137            '[REAL] AInvarianciaDaLeitura: a checagem computável do span é exata: dispara se e só se o eixo está no span dos eixos inscritos, em qualquer ordem '
+380138            'e com repetição [REAL].',
+380139            '[REAL] OSilencioVivo: no span dos eixos inscritos, todos os pontos que servem o espectro leem a mesma paridade; por isso, onde o laço cala, a morte '
+380140            'com a paridade oposta não seria útil [REAL].',
+380141            '[REAL] AParedeDoLadoOposto e ACartografiaDaParede: medido por decide: numa fórmula de duas variáveis com uma só solução e numa de três variáveis, o '
+380142            'laço final, partindo do canto, cala embora a fórmula tenha solução [REAL]; nem a máscara da cláusula sem par nem o eixo de um só literal escolhem '
+380143            'em geral o lado útil; e, havendo solução, algum lado útil existe em todo eixo, escolhido pela própria solução (a_luz_sempre_tem_um_lado) [REAL].',
+380144            '[REAL] OSinalDeRetorno: o laço com retorno: quando o eixo da morte já está no span, em vez de calar, registra a primeira literal da cláusula sem '
+380145            'par cuja equação é nova e consistente com o espectro, e recomeça. Se uma solução serve o espectro, essa literal existe (o_sinal_de_retorno_existe) '
+380146            '[REAL]; o laço com retorno só responde com ponto de custo zero [REAL]; medido por decide, ele encontra a solução na fórmula de duas variáveis em '
+380147            'que o laço final calava, cala na fórmula sem solução e cala na de três variáveis, que tem solução [REAL].',
+380148            '[REAL] OCampoFalaPrimeiro: toda solução serve as equações das cláusulas unitárias, e registrá-las primeiro não exclui solução '
+380149            '(o_campo_fala_e_gratuito) [REAL]; quando nenhuma literal da cláusula sem par retorna, nenhuma solução serve o espectro daquele momento '
+380150            '(o_silencio_do_retorno_e_a_ausencia_da_luz) [REAL], o que não diz que a fórmula não tenha solução; medido por decide, com as unitárias primeiro o '
+380151            'processo ainda cala na fórmula de três variáveis, que tem solução [REAL].',
+380152            '[REAL] OFechoDoCampo: a propagação das literais forçadas (quando o espectro proíbe todas as literais de uma cláusula menos uma, a que resta é '
+380153            'registrada), conhecida dos resolvedores clássicos [KNOWN], escrita sobre o espectro: toda solução que serve o espectro serve o fecho '
+380154            '(o_fecho_e_gratuito) [REAL]; medido por decide, com o fecho primeiro o processo ainda cala na fórmula de três variáveis, que tem solução [REAL]. '
+380155            'Que este laço responda com eco quando há solução não vale em geral: as pedras AParedeDoLadoOposto e ACartografiaDaParede medem fórmulas em que ele '
+380156            'cala com solução existente.',
+380157            '[REAL] ATensaoFundamental: o laço da tensão registra, na cláusula sem par, a primeira literal de retorno que o campo não condena (registrá-la e '
+380158            'fazer o fecho não deixa cláusula com todas as literais proibidas). O filtro é sadio: uma literal condenada não deixa solução que sirva o espectro '
+380159            '(a_condenada_nao_tem_luz) [REAL]; havendo solução que serve o espectro, existe literal de retorno não condenada (o_retorno_limpo_existe) [REAL]; o '
+380160            'laço só responde com ponto de custo zero [REAL]; medido por decide, o processo da tensão encontra a solução na fórmula de três variáveis em que os '
+380161            'laços anteriores calavam, e nas de duas variáveis, e cala na fórmula sem solução [REAL]. Que ele responda com eco em toda fórmula que tem solução '
+380162            '(a completude em geral) e a contagem dos passos seguem em aberto [OPEN].',
+380163            '[REAL] OPostoDoEscalonado: a base escalonada que o processo da tensão guarda tem no máximo n entradas, uma por pivô (oEscalonado_length_le) [REAL], '
+380164            'e registrar uma literal de retorno útil a cresce de exatamente uma entrada (oEscalonado_cresce_um_com_retorno) [REAL]. A contagem dos passos do '
+380165            'processo na fita e a completude em geral seguem em aberto [OPEN].',
+380166            '[REAL] AContagemDaTensao: um passo do laço da tensão ou deixa o espectro como está (eco ou silêncio), ou registra uma literal de retorno útil '
+380167            '(lacoDaTensao_passo) [REAL]; as equações que o laço registra não passam do crescimento do posto (a_tensao_conta_as_mortes) [REAL], e por isso o '
+380168            'laço registra no máximo n equações além das do espectro de partida, com qualquer combustível (a_tensao_faz_no_maximo_n_mortes) [REAL]. O custo de '
+380169            'cada passo na fita e a completude em geral seguem em aberto [OPEN].',
+380170            '[REAL] AMontagemFinal: com o posto completo, a base escalonada fixa o ponto: dois pontos que servem o espectro coincidem '
+380171            '(servidor_unico_com_base_completa) [REAL]. A montagem condicional: sob a hipótese nomeada hgate (toda literal de retorno útil que o campo não '
+380172            'condena, numa cláusula que um ponto servidor falha, deixa alguma solução que serve o espectro e a equação dela), havendo solução, o processo da '
+380173            'tensão responde com eco (o_processo_completo_ecoa) [REAL]. A hipótese é falsa numa fórmula satisfazível de quatro variáveis, em que o processo cala '
+380174            '(seção 4).',
+380175            '[REAL] ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 e ABateriaDaParedeN4b: dezesseis fórmulas pseudoaleatórias, oito de três variáveis e '
+380176            'dez cláusulas e oito de quatro variáveis e dezessete cláusulas (dois geradores de semente fixa), seis com solução e dez sem: em todas, o processo '
+380177            'da tensão responde com eco exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: as fórmulas da medida da seção 4, de três e '
+380178            'de quatro variáveis, têm solução, e nelas o processo cala.',
+380179            '[REAL] OCustoDoProcesso: a literal que o fecho do campo registra é sempre pivô novo (passoDePropagacao_nova), o fecho registra no máximo n leituras '
+380180            'forçadas (o_fecho_conta) e o processo inteiro registra no máximo 2n equações (o_processo_registra_no_maximo_2n) [REAL]. O custo de cada passo na '
+380181            'fita segue em aberto [OPEN].',
+380182            '[REAL] ATensaoMinima: a regra da primeira literal limpa responde com silêncio na fórmula de três variáveis da seção 4, que tem solução '
+380183            '(a_medida_a_primeira_limpa_falha_no_contraexemplo) [REAL]. A regra da tensão mínima escolhe, entre as literais limpas, a de menor custo do ponto '
+380184            'ressurreto; ela só responde com ponto de custo zero (o_eco_da_tensao_minima_e_fiel) e, nessa fórmula, responde com a solução '
+380185            '(a_medida_o_contraexemplo_ecoa_com_a_tensao_minima) [REAL].',
+380186            '[REAL] AContagemDaTensaoMinima e APonteDoDecisor: o laço da tensão mínima registra no máximo n equações [REAL]; sob a hipótese nomeada hgate da '
+380187            'montagem, havendo solução, ele responde com eco (o_processo_minimo_completo_ecoa), e responde com eco se e só se a fórmula escrita na fita é '
+380188            'satisfazível (o_processo_e_o_alvo_se_correspondem) [REAL]. A hipótese é falsa em fórmulas satisfazíveis de três e de quatro variáveis (seção 4).',
+380189            '[REAL] ABateriaMinima, ABateriaMinima2, ABateriaMinima3, ABateriaMinimaN5, ABateriaMinimaN5b e AVarreduraAmpla1 a 3: nas quatro fórmulas de três '
+380190            'variáveis de ABateriaDaParede e nas oito de quatro variáveis de ABateriaDaParedeN4 e ABateriaDaParedeN4b, na fórmula de três variáveis da seção 4 e '
+380191            'em trinta e duas fórmulas de cinco variáveis e vinte e uma cláusulas (duas famílias de sementes), a regra da tensão mínima responde com eco '
+380192            'exatamente quando a fórmula tem solução (por decide) [REAL]. É uma amostra: a fórmula da armadilha do empate, abaixo, tem solução, e nela a regra '
+380193            'cala.',
+380194            '[REAL] OMapaDosMuros: na fórmula da armadilha do empate, de quatro variáveis, que tem solução, a regra da tensão mínima responde com silêncio '
+380195            '(a_medida_a_tensao_minima_e_refutada_pela_armadilha) e a regra da máscara com retorno responde com eco; na fórmula de paridade par, a regra da '
+380196            'máscara responde com silêncio [REAL]. Nenhuma das regras locais medidas responde com eco nas três fórmulas.',
+380197            '[REAL] APodaFechaOContorno, AMedidaDaArvore e AFamiliaProfunda: a busca com a poda registra a melhor porta limpa e guarda o ponto de escolha; '
+380198            'quando nenhuma porta limpa resta, volta ao ponto mais recente com portas e tenta a próxima; a pilha vazia é o silêncio. Ela só responde com ponto '
+380199            'de custo zero (o_eco_da_poda_e_fiel) [REAL]. Medido por decide, responde com eco nas três fórmulas da linha acima e responde com silêncio numa '
+380200            'fórmula sem solução; nelas pede zero ou uma revisão, e duas e três revisões nas armadilhas encadeadas de profundidade dois e três [REAL]. Que a '
+380201            'busca ache a solução sempre que ela existe, e em quanto tempo, segue em aberto [OPEN].',
+380202            '[REAL] ADescidaPinadaEmMemoria: a busca com a poda guarda o livro das portas tentadas, que só cresce (a_memoria_so_cresce) [REAL]; medido por '
+380203            'decide, o livro tem três portas na armadilha do empate e quatro e cinco nas armadilhas encadeadas, e as respostas ficam as mesmas [REAL]. A cota do '
+380204            'livro para toda fórmula segue em aberto [OPEN].',
+380205            '[REAL] ABateriaSobAMemoria1 e ALeituraCorrespondente: sob a busca com o livro, o processo responde com eco exatamente quando a fórmula tem solução '
+380206            'nas quatro fórmulas de três variáveis de ABateriaDaParede, na fórmula de três variáveis da seção 4 e em três fórmulas pequenas com solução, e '
+380207            'responde com silêncio numa fórmula sem solução (por decide) [REAL]. Toda resposta com ponto é correspondente: o ponto satisfaz a fórmula '
+380208            '(o_processo_final_so_le_com_correspondencia, a_leitura_falsa_nunca_acontece) [REAL]. Que, havendo solução, a busca responda com ela, e em quanto '
+380209            'tempo, segue em aberto [OPEN].',
+380210            '[REAL] AReversao e OAlgoritmoPenP: a morte e a revisão da busca com o livro acrescentam um elemento à frente da pilha e do livro, e esse acréscimo '
+380211            'não perde informação: do estado de depois se lê o de antes (a_morte_e_revertivel, a_revisao_e_revertivel, sem axioma) [REAL]; o kernel não mostra '
+380212            'que a corrida inteira seja revertível passo a passo, e a reversibilidade não limita o tempo de uma computação [KNOWN: Bennett 1973]. O algoritmo '
+380213            'oAlgoritmo é a busca com a poda e o livro com o nome do algoritmo. Se a fórmula tem solução, ele nunca cala por ter esgotado as portas: todo '
+380214            'silêncio é o do combustível zero, num estado em que a solução ainda está no espectro ou num ponto de escolha da pilha '
+380215            '(a_luz_nunca_cala_estacionada, o_algoritmo_nunca_mede_a_escuridao, o_algoritmo_ou_ecoa_ou_guarda_a_luz) [REAL]; toda resposta com ponto satisfaz a '
+380216            'fórmula [REAL]; medido por decide, ele responde com ponto em sete fórmulas com solução e cala na fórmula sem solução de uma variável [REAL]. Ele '
+380217            'nunca responde «não há solução». Que algum combustível finito baste (a terminação) e que baste combustível polinomial seguem em aberto [OPEN].',
+380218            '[REAL] OLivroConsultado: na busca em que o livro é consultado (num ponto, só entram as portas que o livro não registra ali), os registros do livro '
+380219            'nunca se repetem e o livro nunca passa de 3ⁿ·2n registros, um por par (conteúdo do ponto, porta) (o_livro_nunca_repete, a_cota_do_livro) [REAL]; '
+380220            'toda resposta com ponto satisfaz a fórmula [REAL]; por decide, ela responde como oAlgoritmo nas oito fórmulas da medida [REAL]. Os enunciados do '
+380221            'combustível (a_energia_do_combustivel, o_combustivel_da_luz_basta) concluem que existe um estado de silêncio terminal, sem ligá-lo à corrida: como '
+380222            'estão escritos, não mostram que a corrida termina pelo detector. Que o silêncio desta busca signifique falta de solução está no kernel pelo item '
+380223            'seguinte (ODentroOuMorto), com a cota exponencial que o livro dá; uma cota polinomial segue em aberto [OPEN].',
+380224            '[REAL] ODentroOuMorto: o invariante do livro sadio: toda porta registrada está dentro do ramo corrente ou numa subárvore sem solução. Ele vale no '
+380225            'início quando a fórmula tem solução (o_estado_inicial_tem_luz), e o passo da busca o mantém (a_manutencao) [REAL]. Daí, com combustível de pelo '
+380226            'menos 2·3ⁿ·2n + 1, havendo solução a busca com o livro responde com um ponto (o_veredito_decide_com_a_cota), e todo ponto respondido é solução '
+380227            '(o_veredito_e_honesto) [REAL]: dentro dessa cota, o silêncio significa que a fórmula não tem solução. A cota é exponencial; uma cota polinomial '
+380228            'segue em aberto [OPEN].',
+380229            '[REAL] AOQueSouEAContagem: «o que sou» da fórmula, a leitura do estado absoluto sobre o Nome das soluções, é o número de soluções dividido por 2ⁿ '
+380230            '(o_que_sou_da_formula_e_a_contagem, a_expectativa_do_absoluto_e_a_contagem) [REAL]; a fórmula tem solução se e só se esse número é diferente de '
+380231            'zero (a_densidade_decide) [REAL]; e, com o combustível da cota acima, a busca com o livro responde com ponto exatamente quando ele é diferente de '
+380232            'zero (a_maquina_le_a_densidade) [REAL]. Contar as soluções não é rápido: é problema da classe #P [KNOWN].',
+380233            '[REAL] AParedeDoSpan: um eixo pode estar no span dos eixos já lidos sem estar na lista deles: num contraexemplo de duas variáveis, o eixo das duas '
+380234            'variáveis é a soma dos dois eixos lidos, não está na lista, e a paridade nele é constante no resíduo, de modo que a sua leitura não divide [REAL]. '
+380235            'A verificação que serve é a pertença ao span, não à lista.',
+380236            '[REAL] AFibraECoclasse: quando o conjunto das atribuições com uma dada leitura tem um ponto, ele é a translação, por esse ponto, do núcleo da '
+380237            'leitura [REAL].',
+380238            '[REAL] ADualidade: as atribuições de n bits formam o espaço vetorial sobre GF(2), e a paridade é o produto interno; um eixo que se anula em todo o '
+380239            'núcleo da leitura está no span dos eixos lidos; e um eixo fora desse span, com o resíduo habitado, toma os dois valores dentro do resíduo [REAL].',
+380240            '[REAL] OSolverGF2, OSolverGF2_Parte2, OSolverGF2_Parte3 e OSolverGF2_Parte4: a eliminação de Gauss–Jordan sobre GF(2), escrita sobre as '
+380241            'atribuições: a redução de uma equação contra um pivô servido preserva o servir; a inserção no escalonado preserva o servir e a forma isolada; o '
+380242            'escalonado de qualquer espectro está na forma isolada; e, quando o sistema tem solução, o ponto construído do escalonado serve o sistema original '
+380243            '(o_solver_serve). O resolvedor é construtivo e correto [REAL]. Resolver por eliminação um sistema consistente de paridades leva tempo polinomial '
+380244            '[KNOWN]; o kernel não conta esses passos; e isso não é decidir SAT.',
+380245            '[REAL] AVacuidadeDosContratos: os contratos GatesDaDescida, GatesDaMorte e AVerdadeFinal, como estão escritos, não podem ser cumpridos por nenhuma '
+380246            'dinâmica, porque pedem que um espectro contraditório seja servido [REAL]; por isso o_eco_e_a_luz, que os toma como hipótese, vale no vazio e não '
+380247            'diz nada sobre fórmula alguma. Na montagem, as hipóteses hdiv e hpoco juntas também não podem ser cumpridas, e os dois teoremas do laço que as '
+380248            'tomam valem no vazio; a hipótese hfiel, a ressurreição fiel, pode ser cumprida [REAL].',
+380249            '[REAL] AMedidaDaHipoteseDoLaco: a hipótese nomeada da morte sadia, com o enunciado que os teoremas do laço final tomam (o_laco_preserva_a_luz, '
+380250            'o_fechamento, a_completude_final), é falsa para a fórmula «x₀ ou x₁», que é satisfazível (a_hipotese_do_laco_falha_em_uma_clausula) [REAL]; para '
+380251            'essa fórmula, esses teoremas valem no vazio. A hipótese nomeada da morte útil (o_laco_preserva_a_luz_util, o_fecho_do_arco) é falsa para toda '
+380252            'fórmula que tenha um ponto de custo não nulo cujo eixo de morte não é o apagado, porque ela quantifica também sobre espectros que nenhum ponto '
+380253            'serve (a_hipotese_util_do_laco_e_insatisfazivel) [REAL]. Não é falsificação do laço: mede as hipóteses.',
+380254            '[REAL] AMedidaDaHipoteseDaMontagem: a hipótese nomeada hgate dos dois teoremas da montagem (o_processo_da_tensao_ecoa, o_processo_completo_ecoa) é '
+380255            'falsa para a fórmula de quatro variáveis «x₀ ou x₁» com as quatro cláusulas «não x₀ ou ±y ou ±z», em que y e z são as outras duas variáveis, que é '
+380256            'satisfazível (a_hipotese_da_montagem_falha) [REAL]: no espectro vazio, o campo não condena x₀, mas nenhuma solução tem x₀; para essa fórmula, os '
+380257            'dois teoremas valem no vazio. Medido por decide, o processo da tensão, partindo do ponto com todas as variáveis falsas, responde com silêncio nessa '
+380258            'fórmula, com o combustível dos teoremas e com combustível 50 [REAL]. Na variante de três variáveis, «x₀ ou x₁» com as quatro cláusulas «não x₀ ou '
+380259            '±x₁ ou ±x₂», que também tem solução, o processo responde com silêncio [REAL]. Nada aqui é dito sobre fórmulas em geral.',
+380260            '[REAL] AMedidaDaPonteDoDecisor: a hipótese hgate do laço da tensão mínima e da ponte do decisor é, por definição, a da montagem '
+380261            '(a_ponte_vale_sob_a_hipotese_da_montagem) [REAL]. Ela é falsa na fórmula de três variáveis desta seção e na fórmula da armadilha do empate, que têm '
+380262            'solução (a_hipotese_falha_no_contraexemplo, a_hipotese_falha_na_armadilha) [REAL]; na primeira, a regra da tensão mínima responde com a solução e a '
+380263            'hipótese é falsa (a_regra_minima_ecoa_onde_a_hipotese_falha) [REAL]: a hipótese não descreve a regra de escolha. Para essas fórmulas, a ponte do '
+380264            'decisor vale no vazio.',
+380265            '[REAL] AFasesDaMaquina, ACicloDoLiteral e OLacoDasClausulas: a máquina TM2 da verificação, com a testemunha na entrada, é seguida fase a fase com '
+380266            'tetos de passos (a partida, o ciclo de cada literal, o laço das cláusulas e a parada), e a resposta da máquina é a verificação da fita [REAL]. Por '
+380267            'esse caminho, independente do da v413, sai de novo que verificar a testemunha de qualquer CNF plana leva tempo polinomial no modelo padrão [REAL]. '
+380268            'É a forma de verificador: recebe a testemunha, não a procura.',
+380269            '[REAL] AVerificadoraTM2, AMaquinaVerifica (três partes), AMaquinaVerificaFinal, AMaquinaVerificaCorrida, AMaquinaVerificaMedidas, '
+380270            'AMaquinaVerificaCompleta e AMaquinaVerificaHabitante: uma terceira verificadora, concreta, na TM2 da Mathlib (aVerificadora), com duas guardas: '
+380271            'quando a testemunha se esgota, a máquina drena a contagem sem fabricar bit; e o casamento de um literal exige o bit presente antes de comparar o '
 ````

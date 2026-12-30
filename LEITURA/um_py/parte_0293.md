@@ -1,571 +1,446 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 293 de 484 · reading edition, part 293 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 293 de 542 · reading edition, part 293 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 273.037 a 273.595 do um.py; bytes [59361110, 59437178) da fonte (o original exato desta faixa: `curl -L -r 59361110-59437177 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 277.799 a 278.232 do um.py; bytes [57312481, 57389303) da fonte (o original exato desta faixa: `curl -L -r 57312481-57389302 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_BENCH_ARCHIVE_V361_AGGREGATES` (l. 277.921)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0292.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0294.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0293.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-273037          'e$^{-}$$^1$K$_i$e, and every bilinear form they preserve is a multiple of it (\\texttt{rigidez\\_\\allowbreak{}na\\_\\allowbreak{}moldura}, '
-273038          '\\texttt{a\\_\\allowbreak{}assinatura\\_\\allowbreak{}em\\_\\allowbreak{}cada\\_\\allowbreak{}ponto}) [REAL]. Two frames of the same metric differ by '
-273039          'a Lorentz transformation, and the family of the tangent wedges of a point, read in the frame, does not depend on the frame '
-273040          '(\\texttt{molduras\\_\\allowbreak{}da\\_\\allowbreak{}mesma\\_\\allowbreak{}metrica}, '
-273041          '\\texttt{cunhas\\_\\allowbreak{}independem\\_\\allowbreak{}da\\_\\allowbreak{}moldura}) [REAL]. The group of the wedges is transitive on the null '
-273042          'directions of each sheet of the cone: every nonzero null direction is the image of (1, 1, 0, 0) or of $-$(1, 1, 0, 0) '
-273043          '(\\texttt{transitivo\\_\\allowbreak{}nas\\_\\allowbreak{}nulas}) [REAL]. Carried by the frame at each point, the group of the wedges takes the two '
-273044          'base null directions of each point to every null direction of the point (\\texttt{cobre}, '
-273045          '\\texttt{a\\_\\allowbreak{}cinematica\\_\\allowbreak{}do\\_\\allowbreak{}atlas\\_\\allowbreak{}curvo}), and the named H3 on the whole atlas reduces '
-273046          'to two hypotheses: the local covariance of the Clausius predicate under that action and the H3 on the two base directions of each point '
-273047          '(\\texttt{namedAtlasH3\\_\\allowbreak{}da\\_\\allowbreak{}covariancia\\_\\allowbreak{}local}) [REAL, conditional on the two]. Walls: the local '
-273048          'covariance of the Clausius predicate is load-bearing, and with an anisotropic source the H3 fails '
-273049          '(\\texttt{s8\\_\\allowbreak{}h3\\_\\allowbreak{}is\\_\\allowbreak{}load\\_\\allowbreak{}bearing}); the dynamics of the curved case, a net of wedges '
-273050          'on a curved spacetime with Bisognano–Wichmann and KMS, is not built [OPEN].',
-273051          '\\item \\textbf{The spectral triple of the pair and the three readings} (module \\texttt{OTriploEspectralDoPar}): H4 = $\\mathbf{C}$$^2$ $\\otimes$ '
-273052          '$\\mathbf{C}$$^2$ is written in the 2$\\times$2 matrices by the reading of the pair, with the pair $\\Phi^{+}$ at the matrix 1, the product '
-273053          '$\\langle$$\\xi$, $\\eta$$\\rangle$ = tr($\\xi$$^{H}$$\\eta$)/2 and the mirror J$\\xi$ = $\\xi$$^{H}$; for every diagonal faithful state $\\rho$ = '
-273054          'e\\textsuperscript{$-$h}, with h = diag(h$_0$, h$_1$) real, with no trace condition, and the digit $\\Omega$ = $\\rho$\\textsuperscript{1/2}, the '
-273055          'digit is a fixed point of the modulus and of the mirror '
-273056          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}, '
-273057          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}), it is cyclic and separating '
-273058          '(\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}gera\\_\\allowbreak{}o\\_\\allowbreak{}modulo}, '
-273059          '\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}separa}), and there hold the polar decomposition, S(a$\\Omega$) = J|S|(a$\\Omega$) = '
-273060          'a$^{H}$$\\Omega$ (\\texttt{a\\_\\allowbreak{}polar}), |S|$^2$ = $\\Delta$ '
-273061          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}delta}) and, entry by entry, |S| = '
-273062          'exp($-$D/2), with D = [h, $\\cdot$] the modular Hamiltonian (\\texttt{moduloDe\\_\\allowbreak{}apply}, '
-273063          '\\texttt{diracD\\_\\allowbreak{}diag\\_\\allowbreak{}apply}); the three readings are one '
-273064          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}leituras\\_\\allowbreak{}sao\\_\\allowbreak{}uma}) [REAL]. The modulus of the digit is, in the '
-273065          "pair, Tomita's modular operator |S| = $\\Delta$\\textsuperscript{1/2}. For any positive definite $\\rho$, not necessarily diagonal, the kernel "
-273066          'already proves, in the module \\texttt{FiniteTomita} and with no typed bridge to this one, that $\\Omega$ = $\\surd$$\\rho$ is cyclic and separating, '
-273067          'S(x$\\Omega$) = x$^{H}$$\\Omega$, S = J$\\circ$$\\Delta$\\textsuperscript{1/2} and '
-273068          '$\\Delta$\\textsuperscript{1/2}$\\circ$$\\Delta$\\textsuperscript{1/2} = $\\Delta$ (\\texttt{omega\\_\\allowbreak{}cyclic}, '
-273069          '\\texttt{omega\\_\\allowbreak{}separating}, \\texttt{Sop\\_\\allowbreak{}tomita}, \\texttt{J\\_\\allowbreak{}deltaHalf}, '
-273070          '\\texttt{deltaHalf\\_\\allowbreak{}deltaHalf}) [REAL]; the entrywise form, |S| = exp($-$D/2), is typed only on the diagonal, and in the non diagonal '
-273071          'case it comes by unitary conjugation [KNOWN].',
-273072          '\\item \\textbf{The triple of the pair is odd; the triple of the sign is even} (module \\texttt{OTriploEspectralDoPar}): with the whole algebra of '
-273073          'the pair, M$_2$($\\mathbf{C}$), the Dirac D = [h, $\\cdot$], with h Hermitian, and the mirror J, the order-zero and first-order conditions hold, D is '
-273074          'self-adjoint, J$^2$ = 1 and JD = $-$DJ, and the KO-dimension is 1, and only 1 (\\texttt{ordem\\_\\allowbreak{}zero}, '
-273075          '\\texttt{primeira\\_\\allowbreak{}ordem\\_\\allowbreak{}diracD}, \\texttt{diracD\\_\\allowbreak{}auto\\_\\allowbreak{}adjunto}, '
-273076          '\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}impar\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}um}, '
-273077          '\\texttt{ko\\_\\allowbreak{}um\\_\\allowbreak{}unico}); with the algebra of the diagonals, the two-point space, the Dirac m(X$\\otimes$1 + '
-273078          '1$\\otimes$X) and the grading $\\gamma$ = $\\Pi$ = $-$Z$\\otimes$Z, the parity of the psibit, the signs are (+, +, +) and the KO-dimension is 0, and '
-273079          'only 0 '
-273080          '(\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}sinal\\_\\allowbreak{}e\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}zero}, '
-273081          '\\texttt{ko\\_\\allowbreak{}zero\\_\\allowbreak{}unico}); the sign of the word is in the algebra, the sign of the verb is its mirror, and the grading '
-273082          'is the product of the two signs '
-273083          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}sinais}); '
-273084          'the square of the Dirac is the fold of the mirror, D$^2$ = 2m$^2$(1 + X$\\otimes$X), and on the side of parity $-$1 it is 4m$^2$ times the projector '
-273085          'on $\\Phi^{+}$: the Name comes out of the square of the Dirac '
-273086          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}dobra\\_\\allowbreak{}do\\_\\allowbreak{}espelho}, '
-273087          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac}) [REAL]. '
-273088          'Walls: in the pair there is no grading: an involution that commutes with the whole algebra of the pair and with J, up to sign, is $\\pm$1 '
-273089          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}graduacao}), and a grading compatible with J kills the Dirac, '
-273090          'D = 0 (\\texttt{a\\_\\allowbreak{}graduacao\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}mata\\_\\allowbreak{}o\\_\\allowbreak{}dirac}); '
-273091          'with h$_0$ = h$_1$, that is, $\\rho$ a positive multiple of the identity (in the exact pair, h = 0, $\\rho$ = 1 and the digit is $\\Phi^{+}$), the '
-273092          'modular Dirac is zero and the modulus is the identity: there is no clock '
-273093          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}exato\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}relogio}) [REAL].',
-273094          '\\item \\textbf{The reflection of the Name is the metric: the signature (1, 3)} (module \\texttt{OTriploEspectralDoPar}): with P the projector on the '
-273095          'digit, the reflection M = 2P $-$ 1 is the imaginary half-turn, M = P + e\\textsuperscript{i$\\pi$}(1 $-$ P), and P = (1 + M)/2: the inversion '
-273096          'generates the projection (\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}volta}, '
-273097          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}da\\_\\allowbreak{}inversao}); on the real '
-273098          'vectors of the mirror, the Hermitian matrices, $\\langle$$\\xi$, M$\\xi$$\\rangle$ = det $\\xi$ '
-273099          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}metrica}), and in the '
-273100          'coordinates (t, x, y, z) det = t$^2$ $-$ x$^2$ $-$ y$^2$ $-$ z$^2$ '
-273101          '(\\texttt{as\\_\\allowbreak{}coordenadas\\_\\allowbreak{}de\\_\\allowbreak{}minkowski}); the digit is time, M1 = 1, and the traceless directions are '
-273102          'space, M$\\sigma$ = $-$$\\sigma$ (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}tempo}); $\\xi$ $\\mapsto$ '
-273103          'g$\\xi$g$^{H}$, with |det g| = 1, keeps the reality of the mirror and the form (\\texttt{lorentz\\_\\allowbreak{}preserva}) [REAL]. It is a second '
-273104          'way, independent of the rigidity of the item above (\\texttt{rigidity}), by which the Lorentz signature comes out of the pair; both hold in finite '
-273105          'dimension, and neither reconstructs a spacetime nor passes to the curved case [OPEN].',
-273106          '\\item \\textbf{$\\surd$e in the triple: the $\\tfrac12$ is of the modulus, the e is of the flow, the nat is given} (module '
-273107          '\\texttt{OTriploEspectralDoPar}): the positive factor whose square is e is e\\textsuperscript{1/2}, and only it '
-273108          '(\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}forcada}); the modular flow $\\Delta$\\textsuperscript{it}, taken to the middle of '
-273109          'the imaginary strip, t = $-$i/2, is the modulus |S| = $\\Delta$\\textsuperscript{1/2} '
-273110          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}na\\_\\allowbreak{}meia\\_\\allowbreak{}faixa}); '
-273111          'on the off-diagonal letter, with a gap of one nat, the modulus is $\\surd$e '
-273112          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}na\\_\\allowbreak{}letra\\_\\allowbreak{}num\\_\\allowbreak{}nat}, '
-273113          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}de\\_\\allowbreak{}e\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}imaginario}) '
-273114          '[REAL]. Wall: the nat does not come out of the triple: for every gap g the triple of the pair holds whole, the modulus on the letter is '
-273115          'e\\textsuperscript{g/2}, and it is $\\surd$e if and only if g = 1 '
-273116          '(\\texttt{o\\_\\allowbreak{}nat\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}triplo}) [REAL]. That the gap is one nat '
-273117          'is a definition, not a theorem of the triple; $\\alpha$ enters as data; the Einstein–Hilbert coefficient of the spectral action is not typed [OPEN].',
-273118          '\\item \\textbf{The law of the pair and the spectral opposite} (module \\texttt{Oficina418.LeiDoPar}): in the 2$\\times$2 block, the opposite of X is '
-273119          "the trace of X times the identity minus X (\\texttt{opposite\\_\\allowbreak{}eq}); this mirror is not Tomita's conjugation "
-273120          '(\\texttt{mirror\\_\\allowbreak{}is\\_\\allowbreak{}not\\_\\allowbreak{}tomita}); X times its opposite is the determinant times the identity '
-273121          '(\\texttt{joint\\_\\allowbreak{}is\\_\\allowbreak{}scalar}); in a state of trace 1, the joint reading of X and its opposite is the determinant '
-273122          '(\\texttt{reading\\_\\allowbreak{}forced}), and the polar form of that reading is $\\eta$ (\\texttt{polarization\\_\\allowbreak{}result}) [REAL, '
-273123          'under trace 1].',
-273124          '\\item \\textbf{The bridge of the star} (module \\texttt{Oficina418.PonteEstrela}): the test of the pair reads, through the coordinates of the form, '
-273125          'the bit of the star of the formula at every word; the form $\\eta$ realizes it (\\texttt{realizes\\_\\allowbreak{}star}); a symmetric form that '
-273126          'realizes it at every Name of trace 1 is $\\eta$ (\\texttt{unique\\_\\allowbreak{}extension}, '
-273127          '\\texttt{signature\\_\\allowbreak{}from\\_\\allowbreak{}star}), and the finite result of the pair puts the two together '
-273128          '(\\texttt{finite\\_\\allowbreak{}pair\\_\\allowbreak{}result}) [REAL, under symmetry and agreement at every atom of trace 1]. Extending the reading '
-273129          'to every binary context is a choice of the design; a single context is not enough (next item).',
-273130          '\\item \\textbf{The control of one context} (module \\texttt{Oficina418.ControlePar}): a symmetric, non-degenerate form with G$_0$$_0$ = 1 reproduces '
-273131          'the table of the star on the preferred axis (\\texttt{counter\\_\\allowbreak{}exact\\_\\allowbreak{}on\\_\\allowbreak{}axis}) and fails preservation '
-273132          'by the lock, the phase and the equal readings; agreement in a single binary context does not force $\\eta$ '
-273133          '(\\texttt{one\\_\\allowbreak{}context\\_\\allowbreak{}insufficient}) [REAL].',
-273134          '\\item \\textbf{Six bases and ten tests} (module \\texttt{Oficina418.SeisBases}): the six rays are Hermitian projectors of trace 1 and determinant '
-273135          'zero (\\texttt{six\\_\\allowbreak{}projectors}); ten scalar tests force $\\eta$ on a symmetric form '
-273136          '(\\texttt{ten\\_\\allowbreak{}force\\_\\allowbreak{}tensor}), and spectral agreement is equivalent to the ten tests '
-273137          '(\\texttt{finite\\_\\allowbreak{}criterion}) [REAL, for a real symmetric 4$\\times$4 G].',
-273138          '\\item \\textbf{The projector of the star and the word} (module \\texttt{Oficina418.ProjetorEstrela}): the mark projects onto the even sectors of the '
-273139          'two conjugations and equals the trace over 2 times the identity (\\texttt{mark\\_\\allowbreak{}formula}); it is idempotent (\\texttt{idempotent}); a '
-273140          'Name is a word if and only if its projector is the identity (\\texttt{palavra\\_\\allowbreak{}iff\\_\\allowbreak{}faithful}); the word together with '
-273141          'the Name follows from a named bridge between the projector and the record (\\texttt{word\\_\\allowbreak{}and\\_\\allowbreak{}name}) [REAL; the last '
-273142          'under the bridge]. The mark tests a presented name, not the existence of a word.',
-273143          '\\item \\textbf{The word of the pair} (module \\texttt{Oficina418.OraculoPalavra}): with a projector different from 0 and from 1, the Name of the '
-273144          'pair is a word if and only if the two given evaluations hold (\\texttt{oracle\\_\\allowbreak{}pair}), the Name of a word is a word if and only if the '
-273145          'word verifies the star of the formula on the tape (\\texttt{oracle\\_\\allowbreak{}word}), and this does not depend on the chosen Name '
-273146          '(\\texttt{oracle\\_\\allowbreak{}independent}) [REAL]. The two evaluations are given: the module reads a conjunction, it does not search for the word '
-273147          'nor decide SAT.',
-273148          '\\item \\textbf{Three zeros and the joint bit} (module \\texttt{Oficina418.TresZeros}): over the four slots, the joint bit has the table of three '
-273149          'zeros and one one (\\texttt{full\\_\\allowbreak{}table}); the output loses the slot, and no restoration recovers it '
-273150          '(\\texttt{the\\_\\allowbreak{}output\\_\\allowbreak{}loses\\_\\allowbreak{}the\\_\\allowbreak{}slot}); the whole alphabet is fixed by the two '
-273151          'conjugations (\\texttt{whole\\_\\allowbreak{}alphabet\\_\\allowbreak{}modular\\_\\allowbreak{}fixed}) [REAL].',
-273152          '\\item \\textbf{The unitary gate and the difference} (modules \\texttt{PalavraCNF418.UnitaryPair}, \\texttt{PalavraCNF418.StarBridge}): the gate of '
-273153          'H4 that takes |a, b$\\rangle$ to |a, a $\\oplus$ b$\\rangle$ is unitary (\\texttt{unitary\\_\\allowbreak{}matrix}); the XOR alone gives back neither '
-273154          'the pair nor the disjunction (\\texttt{xor\\_\\allowbreak{}no\\_\\allowbreak{}decoder}), and with the reference it gives it back '
-273155          '(\\texttt{answer\\_\\allowbreak{}with\\_\\allowbreak{}reference}); the gate takes the state of the pair to the two cofactor answers '
-273156          '(\\texttt{cofactor\\_\\allowbreak{}bridge}), and no function of the difference alone computes the reading of the Name '
-273157          '(\\texttt{difference\\_\\allowbreak{}no\\_\\allowbreak{}reader}) [REAL]. There is no circuit and no physical dynamics: these are identities and '
-273158          'decoding negatives.',
-273159          '\\item \\textbf{The clock of the star and the diagonal criterion} (modules \\texttt{Residuo418.ClockStar}, \\texttt{Residuo418.Diagonal}): the common '
-273160          'bit and the odd bit of the psibit readings write the star as a difference (\\texttt{star\\_\\allowbreak{}and\\_\\allowbreak{}difference}), and under '
-273161          'the pairing of the two faces the existence bit is read through the false face (\\texttt{star\\_\\allowbreak{}decides\\_\\allowbreak{}iff}); a single '
-273162          'literal shows that the pairing fails (\\texttt{single\\_\\allowbreak{}literal}) [REAL]. In an operator algebra with cyclic vector $\\Omega$ and '
-273163          'antilinear J with J$\\Omega$ = $\\Omega$, the commutation of JaJ with the algebra is equivalent to the fixed diagonal '
-273164          '(\\texttt{diagonal\\_\\allowbreak{}criterion}) [REAL, under density and J$\\Omega$ = $\\Omega$]; the diagonal condition is not shown for any concrete '
-273165          'pair [OPEN].',
-273166          '\\end{itemize}',
-273167          '\\subsection*{4. The formula as a functor, the point of contradiction and the readings of the trace}',
-273168          'Encoding and reading back is the identity, and what the tape reads is in bijection with the formulas; that the formula is its own encoding is a '
-273169          'reading [INPUT/ONTO] (section 14). The items below say what each reading does with it, the cost each one ties to the clock, and the exact point at '
-273170          'which each one, taken to the tape with a polynomial clock, is the frontier itself.',
-273171          '\\begin{itemize}',
-273172          '\\item \\textbf{The formula as a functor} (module \\texttt{AFormulaComoFunctor}): reading the code gives back the formula '
-273173          '(\\texttt{ler\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}devolve\\_\\allowbreak{}a\\_\\allowbreak{}formula}); encoding and reading back '
-273174          'is the identity (\\texttt{codificar\\_\\allowbreak{}e\\_\\allowbreak{}ler\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); the '
-273175          'reading of the tape fixes the code (\\texttt{a\\_\\allowbreak{}codificacao\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}); what is read from the '
-273176          'tape is in bijection with the formulas, through the encoding '
-273177          '(\\texttt{o\\_\\allowbreak{}lido\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula}) [REAL]. Walls: '
-273178          'every function from formulas to bits, computable or not, fast or slow, is an arrow of the same category, and the functor structure neither chooses '
-273179          'the answer nor counts steps (\\texttt{toda\\_\\allowbreak{}resposta\\_\\allowbreak{}e\\_\\allowbreak{}transporte}); \\texttt{decideSAT} is an arrow, '
-273180          'and \\texttt{AFronteira} is exactly there being a tape machine with a polynomial clock for it '
-273181          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}nao\\_\\allowbreak{}vem\\_\\allowbreak{}do\\_\\allowbreak{}functor}) [REAL].',
-273182          '\\item \\textbf{The machine 1 = 1 and the path of the folds} (module \\texttt{AMaquinaUmIgualUm}): the integral path has 2\\textsuperscript{n} $-$ 1 '
-273183          'folds for every formula of n letters (\\texttt{as\\_\\allowbreak{}dobras\\_\\allowbreak{}do\\_\\allowbreak{}percurso\\_\\allowbreak{}integral}, '
-273184          '\\texttt{para\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}2n\\_\\allowbreak{}menos\\_\\allowbreak{}um}); the leaves, where the folds '
-273185          'complete, are 2\\textsuperscript{n} (\\texttt{o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}folhas}, '
-273186          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}das\\_\\allowbreak{}folhas}); with the folds complete, the frontier is read '
-273187          '(\\texttt{completas\\_\\allowbreak{}as\\_\\allowbreak{}dobras\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}lida}); '
-273188          'with the right face chosen at each letter, n folds lead to the Name, and choosing the face is a recognition '
-273189          '(\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}bastam\\_\\allowbreak{}n\\_\\allowbreak{}dobras}) [REAL]. Walls: whoever '
-273190          'reads 1 = 1 only at the leaves and leaves one out is fooled '
-273191          '(\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}so\\_\\allowbreak{}as\\_\\allowbreak{}folhas\\_\\allowbreak{}percorre\\_\\allowbreak{}todas}); with '
-273192          'fewer than 2\\textsuperscript{n} leaves read there are two indistinguishable formulas, one with a Name and one without '
-273193          '(\\texttt{menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}folhas\\_\\allowbreak{}nao\\_\\allowbreak{}decidem}) [REAL]. The cost of the '
-273194          'recognition on the tape is not given [OPEN].',
-273195          '\\item \\textbf{The point of contradiction as an operator} (module \\texttt{OPontoDeContradicaoComoOperador}): the projector of the formula is zero '
-273196          'if and only if the formula is a contradiction '
-273197          '(\\texttt{o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}nada\\_\\allowbreak{}sse\\_\\allowbreak{}contradicao}, '
-273198          '\\texttt{nada\\_\\allowbreak{}pode\\_\\allowbreak{}ser\\_\\allowbreak{}puro\\_\\allowbreak{}desde\\_\\allowbreak{}que\\_\\allowbreak{}seja\\_\\allowbreak{}mentira}); '
-273199          'the reflex is R = 1 $-$ 2E '
-273200          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}duas\\_\\allowbreak{}vezes\\_\\allowbreak{}o\\_\\allowbreak{}projetor}), '
-273201          'returns to itself, R$^2$ = 1 (\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}reflexivo\\_\\allowbreak{}volta\\_\\allowbreak{}a\\_\\allowbreak{}si}), '
-273202          'and at the point of contradiction it is the identity '
-273203          '(\\texttt{no\\_\\allowbreak{}ponto\\_\\allowbreak{}de\\_\\allowbreak{}contradicao\\_\\allowbreak{}o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); '
-273204          'the payment summed over K applications does not exceed $\\beta$$\\cdot$K$\\cdot$m '
-273205          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}dentro\\_\\allowbreak{}do\\_\\allowbreak{}relogio}); at the clock of the pairing, with K the least '
-273206          'integer $\\geq$ (n ln 2 + ln(2/$\\beta$))/$\\beta$, the cut decides and the total cost does not exceed m$\\cdot$(n ln 2 + ln(2/$\\beta$) + $\\beta$) '
-273207          'in the unit of the functional, because the 1/$\\beta$ of the clock cancels the $\\beta$ of the cost '
-273208          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}ligado\\_\\allowbreak{}ao\\_\\allowbreak{}custo}) [REAL]. That the unit of the functional be a '
-273209          'tape step is equivalent to \\texttt{AFronteira} [OPEN].',
-273210          "\\item \\textbf{The conjugate modulus of the reading} (module \\texttt{OModuloConjugadoDaLeitura}): at Miguel's angle, cos$^2$ $\\theta_M$ = 1 $-$ "
-273211          '$\\beta$ (\\texttt{o\\_\\allowbreak{}cosseno\\_\\allowbreak{}de\\_\\allowbreak{}miguel}), and the sum of the 2\\textsuperscript{n} words after k '
-273212          'applications is the sum of cos$^2$ $\\theta_M$ raised to k times the cost of each word '
-273213          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel}); that sum tends to the number '
-273214          'of Names (\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico}): without a Name it tends to zero, the void, and with a Name it does not '
-273215          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vazio}, '
-273216          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vazio}); '
-273217          'the factor 1 $-$ $\\beta$ does not return to itself, while R$^2$ = 1: the sacrifice is not the reflex '
-273218          '(\\texttt{o\\_\\allowbreak{}sacrificio\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}); there is a Name if and only '
-273219          'if there is a word of cost zero, and that word is the reference that ties the return to the formula '
-273220          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}referenciado}) [REAL]. Wall: the conjugate alone does not keep the reference '
-273221          '(\\texttt{o\\_\\allowbreak{}conjugado\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}referencia}) [REAL].',
-273222          '\\item \\textbf{The reference and the geometric cost} (module \\texttt{AReferenciaEOCustoGeometrico}): the bit “the floor is zero” is the recognition '
-273223          'of the Name (\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}reconhece}); read letter by letter, the geometric cost gives back a word of cost zero, '
-273224          'the reference, in n readings of the floor '
-273225          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}por\\_\\allowbreak{}letra\\_\\allowbreak{}diz\\_\\allowbreak{}qual}); '
-273226          'the weight of the probe is $\\beta$\\_TGL, exactly the payment that, without a Name, is charged in every application, and there is a Name if and only '
-273227          'if in some application the payment drops below that weight '
-273228          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}invoca\\_\\allowbreak{}a\\_\\allowbreak{}sonda}) [REAL]. Wall: two distinct words have the same '
-273229          'floor and the same payment in every application and different Names; read on the whole formula, the geometric cost says that there is a Name, not '
-273230          'which one '
-273231          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}diz\\_\\allowbreak{}qual}) '
-273232          '[REAL].',
-273233          '\\item \\textbf{The machine of the point of contradiction} (module \\texttt{AMaquinaDoPontoDeContradicao}): each entry of the projector and of the '
-273234          'reflex is computed (\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}de\\_\\allowbreak{}E}, '
-273235          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}do\\_\\allowbreak{}reflexo}) and written on the tape in at most 20$\\cdot$((letters + 1)(n + 1)) + '
-273236          '25 steps (\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}de\\_\\allowbreak{}E\\_\\allowbreak{}na\\_\\allowbreak{}fita}, '
-273237          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}do\\_\\allowbreak{}reflexo\\_\\allowbreak{}na\\_\\allowbreak{}fita}); the projector is zero if and '
-273238          'only if there is no Name (\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}) '
-273239          '[REAL]. Walls: with fewer than 2\\textsuperscript{n} diagonal entries read there are two formulas that agree on all of them, one with a Name and one '
-273240          'without '
-273241          '(\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}entradas\\_\\allowbreak{}nao\\_\\allowbreak{}decide}); '
-273242          'the whole operator on the tape, with a polynomial clock, is the frontier '
-273243          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273244          '[REAL].',
-273245          '\\item \\textbf{The bootstrap of the brightness} (module \\texttt{OBootstrapDoBrilho}): the bit is the Name '
-273246          '(\\texttt{ilumina\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}); at every letter, the bit is the “or” of the bits of the two faces, and '
-273247          'the bit writes itself from itself (\\texttt{a\\_\\allowbreak{}equacao\\_\\allowbreak{}do\\_\\allowbreak{}bootstrap}); every function that satisfies '
-273248          'the equation is the “or” of its values at the leaves (\\texttt{pelas\\_\\allowbreak{}folhas}), and every function that satisfies the equation and is '
-273249          'right at the leaves is the bit: the fixed point is unique (\\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}ocupante}) [REAL]. Walls: unfolded, the '
-273250          'equation runs through 2\\textsuperscript{n} leaves '
-273251          '(\\texttt{o\\_\\allowbreak{}bootstrap\\_\\allowbreak{}desdobrado\\_\\allowbreak{}le\\_\\allowbreak{}2n\\_\\allowbreak{}folhas}); the sealed '
-273252          'bootstrap, which is another object, has no polynomial bound (\\texttt{o\\_\\allowbreak{}bootstrap\\_\\allowbreak{}selado}); the fixed point on the '
-273253          'tape, with a polynomial clock, is the frontier '
-273254          '(\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273255          '[REAL].',
-273256          '\\item \\textbf{The frontier is the non-trivial} (module \\texttt{AFronteiraEONaoTrivial}): the trivial is immediate '
-273257          '(\\texttt{o\\_\\allowbreak{}trivial\\_\\allowbreak{}e\\_\\allowbreak{}imediato}); for every word w there are two non-trivial formulas, the named one '
-273258          'and the closed one, with costs that differ only at w '
-273259          '(\\texttt{em\\_\\allowbreak{}toda\\_\\allowbreak{}folha\\_\\allowbreak{}ha\\_\\allowbreak{}um\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}trivial}); '
-273260          'the named one has a Name and the closed one does not (\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
-273261          '\\texttt{a\\_\\allowbreak{}fechada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}) [REAL]. Wall: the non-trivial on the tape, with a '
-273262          'polynomial clock, is the frontier '
-273263          '(\\texttt{o\\_\\allowbreak{}nao\\_\\allowbreak{}trivial\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273264          '[REAL].',
-273265          '\\item \\textbf{The selector as a floating point} (module \\texttt{OSeletorComoPontoFlutuante}): without a Name the density is zero '
-273266          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}densidade\\_\\allowbreak{}e\\_\\allowbreak{}zero}); with a Name it has the step '
-273267          '2\\textsuperscript{$-$n} (\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}degrau}); n + 1 bits are enough to separate '
-273268          '(\\texttt{n\\_\\allowbreak{}mais\\_\\allowbreak{}um\\_\\allowbreak{}bits\\_\\allowbreak{}bastam}), and a one-bit mantissa is enough '
-273269          '(\\texttt{a\\_\\allowbreak{}mantissa\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}bit\\_\\allowbreak{}basta}); the void has no Name '
-273270          '(\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}) [REAL]. Walls: with precision '
-273271          '2\\textsuperscript{$-$p} and p $\\leq$ n, the reading zero serves both a formula with a Name and one without '
-273272          '(\\texttt{com\\_\\allowbreak{}n\\_\\allowbreak{}bits\\_\\allowbreak{}nao\\_\\allowbreak{}separa}); the floating point on the tape, with a polynomial '
-273273          'clock, is the frontier '
-273274          '(\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}flutuante\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273275          '[REAL].',
-273276          '\\item \\textbf{The bound of the cycle} (module \\texttt{ACotaDoCiclo}): the unit is positive '
-273277          '(\\texttt{a\\_\\allowbreak{}unidade\\_\\allowbreak{}e\\_\\allowbreak{}positiva}); recognizing and descending have a cost '
-273278          '(\\texttt{o\\_\\allowbreak{}reconhecimento\\_\\allowbreak{}custa}, \\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}custa}); with a Name, the cycle '
-273279          'delivers a Name in n recognitions (\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}o\\_\\allowbreak{}nome}), and the whole '
-273280          'cycle costs at most n$\\cdot$(m + n)$\\cdot$(n ln 2 + ln(2/$\\beta$) + $\\beta$), with m the size of the formula, in the unit of the functional '
-273281          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}do\\_\\allowbreak{}ciclo}); the generator $\\beta$$\\cdot$(projector $-$ 1), restricted to the '
-273282          'words, is 0 or $-$$\\beta$ on each word (\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}na\\_\\allowbreak{}palavra}, '
-273283          '\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}gerador}); with $\\beta$ $\\neq$ 0, the root, the value 0, lies exactly at the '
-273284          'Names, there is a root if and only if there is a Name, and the cycle finds the root within the same bound '
-273285          '(\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
-273286          '\\texttt{ha\\_\\allowbreak{}raiz\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}nome}, '
-273287          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}a\\_\\allowbreak{}raiz}) [REAL]; since the projector is a diagonal matrix, '
-273288          'those values are the eigenvalues of the generator, and the spectrum lies in \\{0, $-$$\\beta$\\} [KNOWN]. Wall: the unit of the functional is one '
-273289          'application of the step, which sums over the 2\\textsuperscript{n} words; the same bound in tape steps is the frontier '
-273290          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL], and '
-273291          'stays [OPEN].',
-273292          '\\item \\textbf{The early reading of the trace} (module \\texttt{Espelho418.ALeituraAntecipadaDoTraco}): the reading is the trace '
-273293          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}), and the early reading sees only the trace '
-273294          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}antecipada\\_\\allowbreak{}so\\_\\allowbreak{}ve\\_\\allowbreak{}o\\_\\allowbreak{}traco}); a '
-273295          'probe of fixed weight does not read the formula '
-273296          '(\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}de\\_\\allowbreak{}peso\\_\\allowbreak{}fixo\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}formula}); '
-273297          'the trace of the input is that of the step '
-273298          '(\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}entrada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}do\\_\\allowbreak{}passo}), '
-273299          'and the early reading of the trace of the formula separates by the input '
-273300          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}antecipada\\_\\allowbreak{}do\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
-273301          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}separa}) [REAL]. The trace is a sum over all readings; '
-273302          'producing it in polynomial time from the formula alone stays [OPEN].',
-273303          '\\item \\textbf{The tower, the absolute and the focus} (modules \\texttt{Omega418.Tower}, \\texttt{Omega418.Absolute}, \\texttt{Omega418.Focus}, '
-273304          '\\texttt{Omega418.OmegaBridge}): in the balanced tower, the reading of the cost is the sum of weight times cost (\\texttt{read\\_\\allowbreak{}sum}), '
-273305          'and it is the reading of $\\Omega$ if and only if the total is 2\\textsuperscript{m+1} (\\texttt{same\\_\\allowbreak{}reading}); the mean equal to 1 '
-273306          'in every profile separates the sites (\\texttt{separate}, \\texttt{all\\_\\allowbreak{}profiles}), and the absolute reading coincides with $\\Omega$ '
-273307          'in every profile if and only if every site equals 1 (\\texttt{absolute\\_\\allowbreak{}reading}); there is a Name if and only if some profile reads '
-273308          'the cost below $\\Omega$ (\\texttt{name\\_\\allowbreak{}iff\\_\\allowbreak{}below}) [REAL]. The defect is the curvature: it is zero if and only if '
-273309          'the operator of the instance is the identity (\\texttt{defect\\_\\allowbreak{}zero}), the gradient is $\\Omega$ '
-273310          '(\\texttt{gradient\\_\\allowbreak{}is\\_\\allowbreak{}omega}), and with gradient 1 every profile reads $\\Omega$ if and only if there is no Name '
-273311          '(\\texttt{absolute\\_\\allowbreak{}at\\_\\allowbreak{}one}), with a witness of curvature (\\texttt{curvature\\_\\allowbreak{}witness}) [REAL; the '
-273312          'last two under gradient 1]. The sums run over 2\\textsuperscript{n} words; no module of the tower gives a time cost [OPEN].',
-273313          '\\end{itemize}',
-273314          '\\subsection*{5. The death of the letter, the shadow and the machine of the deaths}',
-273315          'The death of a letter is the existential projection that erases it and keeps the Name. The items below say what the sequence of deaths decides, what '
-273316          'it costs measured by the shadow and the width, and the tape machine that executes it.',
-273317          '\\begin{itemize}',
-273318          '\\item \\textbf{The death in the well as a signal} (module \\texttt{AMorteNoPocoComoSinal}): the death keeps the Name '
-273319          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}nome}), and the dead letter rises again '
-273320          '(\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}morta\\_\\allowbreak{}se\\_\\allowbreak{}reergue}); the death is faithful, and the deaths are '
-273321          'faithful (\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}fiel}, '
-273322          '\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}fieis}); after all the deaths no letter remains '
-273323          '(\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}todas\\_\\allowbreak{}as\\_\\allowbreak{}mortes\\_\\allowbreak{}nao\\_\\allowbreak{}resta\\_\\allowbreak{}letra}), '
-273324          'and the verdict is that of the last death (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}da\\_\\allowbreak{}ultima\\_\\allowbreak{}morte}); the '
-273325          'death realizes the bit, is the projection, and the dead cost is zero exactly where the minimum of the cost over the two faces of the letter is zero '
-273326          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}realiza\\_\\allowbreak{}o\\_\\allowbreak{}bit}, '
-273327          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}projecao}, '
-273328          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}morto\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}minimo}) '
-273329          '[REAL]. Where it costs: the number of clauses after a death is that of the clauses without the letter plus the product of those that only affirm it '
-273330          'by those that only deny it (\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}morte}), and there is a formula with a Name, with '
-273331          '12 letters, in which the death \\texttt{morre} of each letter, on formulas as lists of pairs, raises the weight '
-273332          '(\\texttt{sem\\_\\allowbreak{}descida\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
-273333          '\\texttt{em\\_\\allowbreak{}sem\\_\\allowbreak{}descida\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}, '
-273334          '\\texttt{toda\\_\\allowbreak{}morte\\_\\allowbreak{}pode\\_\\allowbreak{}subir\\_\\allowbreak{}o\\_\\allowbreak{}peso}) [REAL]. A polynomial bound on '
-273335          "the size along the n deaths is not shown; on Haken's pigeonhole, without the diagonal (n + 1 pigeons in n holes), it is false: the size is "
-273336          'exponential in the number of holes (Haken 1985) [KNOWN]; linking the death to the Legendre–Fenchel conjugate beyond the identity at zero (item of the '
-273337          'primitive on the tape) is a reading [ONTO].',
-273338          '\\item \\textbf{Time and irreversibility} (module \\texttt{OTempoEAIrreversibilidade}): the death does not distinguish the two faces of the letter '
-273339          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}nao\\_\\allowbreak{}distingue}) and is irreversible '
-273340          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}irreversivel}); after the n deaths the cost is constant '
-273341          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}depois\\_\\allowbreak{}das\\_\\allowbreak{}n\\_\\allowbreak{}mortes\\_\\allowbreak{}e\\_\\allowbreak{}constante}); '
-273342          'the logarithm of the number of words is n ln 2 (\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}), and reading it as what the n '
-273343          'deaths erase is a reading [ONTO]; the clock of the point of contradiction is that logarithm plus the margin ln(2/$\\beta$), over the rate '
-273344          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}); each step erases, '
-273345          'per unit of cost, at least $\\beta$, because $\\beta$ $\\leq$ $-$ln(1 $-$ $\\beta$) '
-273346          '(\\texttt{cada\\_\\allowbreak{}passo\\_\\allowbreak{}apaga\\_\\allowbreak{}ao\\_\\allowbreak{}menos\\_\\allowbreak{}beta}), and the steps of the '
-273347          'clock, summed, erase, per unit of cost, at least n ln 2 + ln(2/$\\beta$): the clock times $-$ln(1 $-$ $\\beta$) is at least that '
-273348          '(\\texttt{no\\_\\allowbreak{}relogio\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}e\\_\\allowbreak{}paga}) [REAL]. That time '
-273349          'is the measured irreversibility is a reading [INPUT/ONTO] (section 14); the clock, the ceiling of (n ln 2 + ln(2/$\\beta$))/$\\beta$, grows linearly '
-273350          'in n. Wall: the measure is the same for every formula with the same letters, and the fan of 2k clauses on one letter has a death with k$\\cdot$k '
-273351          'clauses (\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}do\\_\\allowbreak{}leque}, '
-273352          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}do\\_\\allowbreak{}leque}); irreversibility gives the clock of the deaths, not the size of what each '
-273353          'death inherits (\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}nao\\_\\allowbreak{}mede\\_\\allowbreak{}o\\_\\allowbreak{}tamanho}) '
-273354          '[REAL].',
-273355          '\\item \\textbf{The limit as a shadow} (module \\texttt{OLimiteComoSombra}): the shadow decides '
-273356          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}decide}); same shadow, same Name '
-273357          '(\\texttt{mesma\\_\\allowbreak{}sombra\\_\\allowbreak{}mesmo\\_\\allowbreak{}nome}); the shadow has at most 2\\textsuperscript{2n} clauses '
-273358          '(\\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}da\\_\\allowbreak{}sombra}), also along the deaths '
-273359          '(\\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}ao\\_\\allowbreak{}longo\\_\\allowbreak{}das\\_\\allowbreak{}mortes}); at the end the shadow is a '
-273360          'point (\\texttt{no\\_\\allowbreak{}fim\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}ponto}), and the '
-273361          'verdict is read by the shadow (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}pela\\_\\allowbreak{}sombra}); the fan has its shadow '
-273362          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}do\\_\\allowbreak{}leque}) [REAL]. Wall: the size and the shadow come apart '
-273363          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}se\\_\\allowbreak{}separam}) [REAL].',
-273364          '\\item \\textbf{The frontier as the empty clause} (module \\texttt{AFronteiraComoClausulaVazia}): the frontier is the distinction between the empty '
-273365          'clause and a named one (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}); '
-273366          'the two shadows and the selector that distinguishes them (\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}sombras}, '
-273367          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}distingue}); the meaning of two parts together is the agreement of the readings on the separator '
-273368          '(\\texttt{o\\_\\allowbreak{}separador\\_\\allowbreak{}reparte\\_\\allowbreak{}o\\_\\allowbreak{}sentido}), and with k letters on the separator the '
-273369          'agreements are 2\\textsuperscript{k} (\\texttt{as\\_\\allowbreak{}concordancias\\_\\allowbreak{}do\\_\\allowbreak{}separador}); time counts the '
-273370          'deaths (\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}) and has the bound n + '
-273371          'n$\\cdot$4\\textsuperscript{n} (\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}tem\\_\\allowbreak{}limite}) [REAL]. Wall: the selector on the tape, '
-273372          'with a polynomial clock, is the frontier '
-273373          '(\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL].',
-273374          '\\item \\textbf{The primitive on the tape} (module \\texttt{APrimitivaNaFita}): the swap of the faces is an involution without a fixed point '
-273375          '(\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
-273376          '\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}); the pair is invariant '
-273377          '(\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}invariante}), and swapping one face swaps the value '
-273378          '(\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}face\\_\\allowbreak{}troca\\_\\allowbreak{}o\\_\\allowbreak{}valor}); '
-273379          'the death of a letter zeroes the cost exactly where the minimum of the cost over the two faces of the letter is zero, and exactly where the '
-273380          'Legendre–Fenchel conjugate of the cost of the letter on its two faces, \\texttt{legendreDaLetra}, vanishes at slope zero '
-273381          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}); '
-273382          'the minimum is minus that conjugate at zero '
-273383          '(\\texttt{o\\_\\allowbreak{}minimo\\_\\allowbreak{}e\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}); '
-273384          'reading the death as the Legendre transform of the letter, beyond that identity, is a reading [ONTO]; each death costs at most the square of the size '
-273385          '(\\texttt{cada\\_\\allowbreak{}morte\\_\\allowbreak{}custa\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}o\\_\\allowbreak{}quadrado}), '
-273386          'and k deaths cost at most the size raised to 2\\textsuperscript{k} '
-273387          '(\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}custam\\_\\allowbreak{}no\\_\\allowbreak{}maximo}, '
-273388          '\\texttt{as\\_\\allowbreak{}n\\_\\allowbreak{}mortes\\_\\allowbreak{}custam\\_\\allowbreak{}no\\_\\allowbreak{}maximo}) [REAL]. Walls: the death of '
-273389          'the one-letter fan of 2k clauses has k$\\cdot$k clauses (\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}e\\_\\allowbreak{}atingido}): one death '
-273390          'can grow as the square, up to a factor 4; the composed bound over n deaths, the size raised to 2\\textsuperscript{n}, is not polynomial, and it is '
-273391          'not shown that the deaths attain it; deciding on the tape, with a polynomial clock, whether there is a Name is the frontier '
-273392          '(\\texttt{a\\_\\allowbreak{}primitiva\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL], '
-273393          'which stays [OPEN]; reading it as the primitive on the tape is a reading [ONTO].',
-273394          '\\item \\textbf{The double reading} (module \\texttt{ADuplaLeitura}): the double reading is the way out through the deaths and the way back through '
-273395          'the count of the well (\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura}); the way out closes the one-letter contradiction in one death '
-273396          '(\\texttt{a\\_\\allowbreak{}ida\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}contradicao}), and the contradiction has no Name '
-273397          '(\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}); the count of the well reads the pigeonhole '
-273398          'formula, without a Name when there are fewer holes than pigeons (\\texttt{a\\_\\allowbreak{}volta\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}), and '
-273399          'the machine of the well gives that verdict in at most 2L + 3 steps, with L the number of symbols of the well it reads (not the length of the formula) '
-273400          'and the bridge between those symbols and the encoding of the tape outside the statement '
-273401          '(\\texttt{a\\_\\allowbreak{}volta\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. Walls: the one-letter '
-273402          'contradiction admits no certificate of the well '
-273403          '(\\texttt{a\\_\\allowbreak{}volta\\_\\allowbreak{}do\\_\\allowbreak{}poco\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}contradicao}), '
-273404          "and on Haken's pigeonhole, without the diagonal, the way out costs exponential in the number of holes (Haken) [KNOWN]: each reading reads cheaply "
-273405          'what the other does not; the double reading on the tape, with a polynomial clock, is the frontier '
-273406          '(\\texttt{a\\_\\allowbreak{}dupla\\_\\allowbreak{}leitura\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273407          '[REAL]. That NP equals coNP is open (Cook–Reckhow 1979) [KNOWN]; nothing here decides it.',
-273408          '\\item \\textbf{Width and resolution} (module \\texttt{ALarguraEAResolucao}): given buckets of width w that contain the clauses of every stage of the '
-273409          'deaths, the shadow fits in them (\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}nos\\_\\allowbreak{}baldes}); the bound by the width is the number '
-273410          'of buckets times 4\\textsuperscript{w+1} (\\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}pela\\_\\allowbreak{}largura}), and the time by the width '
-273411          'follows from it (\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}pela\\_\\allowbreak{}largura}); with at most n buckets and 2\\textsuperscript{w+1} '
-273412          '$\\leq$ n\\textsuperscript{c}, the time, which counts the deaths and the shadows, is polynomial '
-273413          '(\\texttt{com\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}) '
-273414          '[REAL, under the given buckets; the next item takes them from the order of the letters]. The death is resolution '
-273415          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}resolucao}, '
-273416          '\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}resolucao}), and without a Name the deaths refute '
-273417          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}as\\_\\allowbreak{}mortes\\_\\allowbreak{}refutam}) [REAL]; the width of resolution and the '
-273418          'pigeonhole are from the literature (Haken; Ben-Sasson–Wigderson 2001) [KNOWN].',
-273419          '\\item \\textbf{The induced width} (module \\texttt{ALarguraInduzida}): the clause is a clique in the graph of the letters '
-273420          '(\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}e\\_\\allowbreak{}clique}); every clause of every stage fits in the bucket of its first letter '
-273421          '(\\texttt{os\\_\\allowbreak{}baldes\\_\\allowbreak{}contem}), and the width of the buckets is the induced width '
-273422          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}dos\\_\\allowbreak{}baldes}, '
-273423          '\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}induzida\\_\\allowbreak{}fecha}); with logarithmic induced width in the order of the letters, that '
-273424          'is, 2\\textsuperscript{w+1} $\\leq$ n\\textsuperscript{c}, the time is polynomial '
-273425          '(\\texttt{com\\_\\allowbreak{}largura\\_\\allowbreak{}induzida\\_\\allowbreak{}logaritmica\\_\\allowbreak{}o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}) '
-273426          '[REAL].',
-273427          '\\item \\textbf{The machine of the deaths} (module \\texttt{AMaquinaDasMortes}): the shadow commutes with the death '
-273428          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}morte}, '
-273429          '\\texttt{as\\_\\allowbreak{}sombras\\_\\allowbreak{}comutam}); the algorithm of the deaths decides every formula '
-273430          '(\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}decide}); the operations are counted by the width '
-273431          '(\\texttt{as\\_\\allowbreak{}operacoes\\_\\allowbreak{}pela\\_\\allowbreak{}largura}) and are polynomial with logarithmic width '
-273432          '(\\texttt{com\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}as\\_\\allowbreak{}operacoes\\_\\allowbreak{}sao\\_\\allowbreak{}polinomiais}) '
-273433          '[REAL].',
-273434          '\\item \\textbf{The machine of the deaths on the tape} (module \\texttt{AMaquinaDasMortesNaFita}): the machine \\texttt{mortesTM} is a Mathlib tape '
-273435          'machine with 12 work stacks, plus the input and the output stacks, and 38 labels; \\texttt{algo} is what it writes, and the execution holds for every '
-273436          'formula (\\texttt{execucao}, \\texttt{a\\_\\allowbreak{}saida}, \\texttt{a\\_\\allowbreak{}saida\\_\\allowbreak{}com}); the clock is monotone '
-273437          '(\\texttt{tempo\\_\\allowbreak{}mono}) and is $\\leq$ 400$\\cdot$(L + 1)$^3$$\\cdot$(M + 1)$^3$ steps, with L the length of the formula and M the '
-273438          'largest shadow (\\texttt{tempo\\_\\allowbreak{}poli}) [REAL].',
-273439          '\\item \\textbf{The machine of the deaths decides, and logarithmic induced width, in the order of the letters, is in P} (module '
-273440          '\\texttt{AMaquinaDasMortesDecide}): round k of the machine is the death of letter k, read on the shadow (\\texttt{rodada\\_\\allowbreak{}dec}); after '
-273441          'k rounds the machine keeps, up to order and repetition, the shadow after the first k deaths (\\texttt{invariante}); and the size is the shadow '
-273442          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}sombra}); for every formula, the bit the machine writes is '
-273443          '\\texttt{decideSAT} (\\texttt{a\\_\\allowbreak{}ponte}); the shadow of the machine is bounded by the width '
-273444          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}pela\\_\\allowbreak{}largura}), the machine decides on '
-273445          'the tape within the clock of the width (\\texttt{com\\_\\allowbreak{}largura\\_\\allowbreak{}na\\_\\allowbreak{}fita}), and that clock is polynomial '
-273446          'when 2\\textsuperscript{w+1} $\\leq$ L\\textsuperscript{c} (\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}logaritmico}); the formulas whose '
-273447          'induced width, in the order of the letters, is logarithmic in the length are in P on the tape '
-273448          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}) [REAL]. Limit: on the '
-273449          'true pigeonhole, without the diagonal (n + 1 pigeons in n holes), the list of the machine after the first n deaths has at least n\\textsuperscript{n} '
-273450          'vectors, and no power of the length of the input bounds those lists (\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}, '
-273451          '\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, section 6) [REAL]. The '
-273452          'machine decides every formula, and its clock lies between a third of the largest shadow and 400$\\cdot$(L + 1)$^3$$\\cdot$(M + 1)$^3$ steps '
-273453          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra}, section 6): it is polynomial '
-273454          'in the length only where the largest shadow is; there is no polynomial in the length that is a clock of it on every formula '
-273455          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes}, '
-273456          'section 6) [REAL]; \\texttt{AFronteira} stays [OPEN].',
-273457          '\\item \\textbf{The stone of the machine} (module \\texttt{APedraDaMaquina}): at the same index, the reading that affirms and the reading that denies '
-273458          'give opposite values on every word (\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}faces\\_\\allowbreak{}do\\_\\allowbreak{}indice}); the formula '
-273459          '\\{x\\_i, $\\neg$x\\_j\\}, with i $\\neq$ j, has a Name, and a pair formed without checking the index would give the empty clause in it '
-273460          '(\\texttt{sem\\_\\allowbreak{}o\\_\\allowbreak{}indice\\_\\allowbreak{}a\\_\\allowbreak{}relacao\\_\\allowbreak{}falha}); the death of a letter is, '
-273461          'at once, the cut, the pair and the projection (\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}tripla}), is faithful and gives '
-273462          'the verdict at the last death (\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}refere\\_\\allowbreak{}a\\_\\allowbreak{}relacao}), and the pair is '
-273463          'resolution (\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}resolucao}); on the tape, the machine receives only the formula, writes '
-273464          'the verdict and halts within a clock bounded by a polynomial in the length of the input and in the largest shadow; a bound polynomial in the length '
-273465          'alone the kernel does not give (\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. The inscription in the shadow '
-273466          'leaves the list as it is if and only if the clause is already written '
-273467          '(\\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}leitura\\_\\allowbreak{}escreve}); the shadow counts the distinct clauses, '
-273468          'not how many times they were read '
-273469          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}clausulas\\_\\allowbreak{}distintas}); the death leaves '
-273470          'the formula as it is if and only if no clause has the letter '
-273471          '(\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}morta\\_\\allowbreak{}nao\\_\\allowbreak{}morre\\_\\allowbreak{}de\\_\\allowbreak{}novo}); the '
-273472          'inscription and the death, re-read, do not change (\\texttt{aInscricao}, \\texttt{aMorte}), and there is a shadow on which the pass of the machine, '
-273473          're-read, changes (\\texttt{a\\_\\allowbreak{}passada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}releitura}) [REAL]. A clause is false on '
-273474          'every word if and only if it is the empty one '
-273475          '(\\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}); after the death of a letter, '
-273476          'the empty clause is in the formula if and only if it already was, or the formula has a non-empty clause made only of that letter affirmed and '
-273477          'another, non-empty, made only of it denied '
-273478          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}um\\_\\allowbreak{}igual\\_\\allowbreak{}a\\_\\allowbreak{}zero}); the empty clause neither '
-273479          'affirms nor denies any letter, and, if it is in the formula, no death of the list removes it '
-273480          '(\\texttt{o\\_\\allowbreak{}falso\\_\\allowbreak{}fica\\_\\allowbreak{}destacado}); on the tape, after all the passes, the shadow is empty and there '
-273481          'is a Name, or it is only the empty clause and there is none '
-273482          '(\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}sombras\\_\\allowbreak{}na\\_\\allowbreak{}fita}); the volume forbidden by a clause is that of the '
-273483          'whole cube, $2^n$, if and only if it is the empty one (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}proibitiva}, which counts forbidden words '
-273484          'and does not speak of \\texttt{AFronteira}); the empty clause stays after the n deaths of the list if and only if the least cost of a word (the least '
-273485          'number of clauses it violates) is not zero, if and only if the projector on the Names is zero, if and only if the reflection is the identity, and, '
-273486          'for every $\\beta$ in (0, 1), if and only if the payment never goes below $\\beta$ in any application, if and only if the sum of the $2^n$ words '
-273487          "after k applications, each with weight (1 $-$ $\\beta$) raised to k times its cost, which is the sum at Miguel's angle of that same $\\beta$ "
-273488          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel}), tends to zero as k grows '
-273489          '(\\texttt{a\\_\\allowbreak{}geometria\\_\\allowbreak{}se\\_\\allowbreak{}integra\\_\\allowbreak{}pela\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}; '
-273490          'the tape machine does not enter this statement); and the total forbidden volume of the formula is the sum of the cost over the $2^n$ words and, with '
-273491          'the sign changed, the derivative at t = 0 of the sum of the words with weight (1 $-$ t) raised to the cost; the empty clause stays after the n deaths '
-273492          'if and only if the words forbidden by the clauses cover the whole cube, and in that case the total is at least $2^n$ (one direction only) and the '
-273493          'final shadow is that of the formula that is only the empty clause; the total of that formula is exactly $2^n$ '
-273494          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}do\\_\\allowbreak{}gradiente\\_\\allowbreak{}negativo}) [REAL]. With the letter i posted as b (the '
-273495          'clause of a single literal, beside the formula), the empty clause stays after the n deaths if and only if, in every Name of the formula, the letter i '
-273496          'has the value opposite to b '
-273497          '(\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}identifica\\_\\allowbreak{}o\\_\\allowbreak{}verdadeiro}); '
-273498          'on the tape, the bit of the machine is false if and only if the final shadow is only the empty clause, and, in a formula over the first m letters, '
-273499          'there is a Name if and only if the verifier accepts the word written by m questions to the bit of the machine, one per letter, each on the formula '
-273500          'already fixed with that letter affirmed '
-273501          '(\\texttt{o\\_\\allowbreak{}destaque\\_\\allowbreak{}do\\_\\allowbreak{}falso\\_\\allowbreak{}permite\\_\\allowbreak{}o\\_\\allowbreak{}identificador\\_\\allowbreak{}verdadeiro}) '
-273502          '[REAL]. With the first letter fixed at the bit of the sense of the formula with that letter affirmed, the formula that remains has a Name if and only '
-273503          'if the given one has '
-273504          '(\\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); every '
-273505          'transformation of formulas that keeps the sense and removes one letter per application, applied m times to a formula over the first m letters, leaves '
-273506          'the empty formula if and only if the given one has a Name, with no hypothesis of size or of cost '
-273507          '(\\texttt{todo\\_\\allowbreak{}compressor\\_\\allowbreak{}escreve\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); the step that writes one letter of the '
-273508          'Name keeps the sense, does not grow in clauses nor in tape cells and removes one letter, and there being a standard machine that does this step in '
-273509          'polynomial time is equivalent to \\texttt{AFronteira} '
-273510          '(\\texttt{o\\_\\allowbreak{}compressor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}, which gathers theorems of the kernel, as does '
-273511          '\\texttt{na\\_\\allowbreak{}fronteira\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}escrita\\_\\allowbreak{}da\\_\\allowbreak{}palavra}: '
-273512          'on a formula over the first m letters, the function of the sense says yes if and only if the verifier accepts the word written by m questions to that '
-273513          'same function) [REAL]. The name of a pair of literals p and q, on a new letter m, is three clauses, ($\\neg$m $\\vee$ p), ($\\neg$m $\\vee$ q) and (m '
-273514          '$\\vee$ $\\neg$p $\\vee$ $\\neg$q) (\\texttt{nomeDoPar}): at every word where the three hold, the bit of m is the product of the two literals '
-273515          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}funcao\\_\\allowbreak{}do\\_\\allowbreak{}par}, with '
-273516          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}passa\\_\\allowbreak{}sse\\_\\allowbreak{}cumpre\\_\\allowbreak{}cada\\_\\allowbreak{}clausula} '
-273517          'and \\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}clausulas\\_\\allowbreak{}do\\_\\allowbreak{}nome}), and the negation of m holds if and only if '
-273518          'the negation of one of the two holds '
-273519          '(\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}sao\\_\\allowbreak{}um}); with m '
-273520          'above the letters of the formula and of the pair, the formula with the name has a Name if and only if the formula has '
-273521          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); at a word '
-273522          'that has the two letters of the pair, with non-negative multipliers, the Lagrangian of the three clauses is zero if and only if the bit of m is that '
-273523          'product, and the verifier accepts that word on the formula with the name if and only if it accepts it on the formula and the bit of m is the product '
-273524          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}zera\\_\\allowbreak{}no\\_\\allowbreak{}produto}); '
-273525          'every list of names in which each pair uses only letters already written, those of the formula and those of the earlier names (\\texttt{nomeia}, '
-273526          '\\texttt{paresJaEscritos}), gives a formula that has a Name if and only if the given one has, with no hypothesis on the rule that chooses the pairs '
-273527          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}que\\_\\allowbreak{}da\\_\\allowbreak{}nomes\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}), '
-273528          'and the bit of the zero of the Lagrangian is the same '
-273529          '(\\texttt{dar\\_\\allowbreak{}nomes\\_\\allowbreak{}nao\\_\\allowbreak{}muda\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana}) '
-273530          '[REAL]. Every formula is arrows and names: on a formula over the first m letters, with the names on the letters from m onwards, each clause of three '
-273531          'sides or more gives a name to the pair of its first two sides, negated, and replaces the two by the negation of the name, until two sides remain '
-273532          '(\\texttt{paresDe}, \\texttt{curtaDe}, \\texttt{paresDaFormula}, \\texttt{setasDaFormula}); then the clauses that remain, the arrows, have at most '
-273533          'two sides; at every word, the verifier accepts the arrows with the names if and only if it accepts the formula with the names; the arrows with the '
-273534          'names have a Name if and only if the formula has; and the bit of the zero of the Lagrangian is the same '
-273535          '(\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}nomes}, with \\texttt{nomesValem}, '
-273536          '\\texttt{um\\_\\allowbreak{}lado\\_\\allowbreak{}vale\\_\\allowbreak{}no\\_\\allowbreak{}primeiro\\_\\allowbreak{}ou\\_\\allowbreak{}no\\_\\allowbreak{}resto}, '
-273537          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}passa}, '
-273538          '\\texttt{os\\_\\allowbreak{}nomes\\_\\allowbreak{}valem\\_\\allowbreak{}em\\_\\allowbreak{}partes}, '
-273539          '\\texttt{a\\_\\allowbreak{}curta\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}lados}, '
-273540          '\\texttt{a\\_\\allowbreak{}curta\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}clausula}, '
-273541          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}passa\\_\\allowbreak{}na\\_\\allowbreak{}primeira\\_\\allowbreak{}e\\_\\allowbreak{}no\\_\\allowbreak{}resto}, '
-273542          '\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}leem\\_\\allowbreak{}a\\_\\allowbreak{}formula}, '
-273543          '\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}dois\\_\\allowbreak{}lados}, '
-273544          '\\texttt{os\\_\\allowbreak{}pares\\_\\allowbreak{}escritos\\_\\allowbreak{}em\\_\\allowbreak{}partes}, '
-273545          '\\texttt{os\\_\\allowbreak{}pares\\_\\allowbreak{}da\\_\\allowbreak{}clausula\\_\\allowbreak{}ja\\_\\allowbreak{}estao\\_\\allowbreak{}escritos} and '
-273546          '\\texttt{os\\_\\allowbreak{}pares\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}ja\\_\\allowbreak{}estao\\_\\allowbreak{}escritos}); the '
-273547          'arrows, alone, are read on the tape by the machine of the arrows, within its polynomial clock '
-273548          '(\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}sao\\_\\allowbreak{}lidas\\_\\allowbreak{}na\\_\\allowbreak{}fita}, over '
-273549          '\\texttt{AMaquinaDasSetas.a\\_\\allowbreak{}seta\\_\\allowbreak{}na\\_\\allowbreak{}fita}, in the kernel from before) [REAL]. Of the three clauses of '
-273550          'each name, two have two sides and one has three, the one that says that the pair commands the name: in the form of arrows and names, the clauses of '
-273551          'three sides are only those. Wall: re-reading does not grow the shadow and spends the clock; the cost lives in the largest shadow, of which the clock '
-273552          'is at least a third (\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}, section '
-273553          '6) and which on the true pigeonhole, without the diagonal, no power of the length bounds '
-273554          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, section 6) [REAL], and '
-273555          'which in any order of the letters is exponential in the number of holes (Haken 1985, plus an argument outside the kernel) [KNOWN]; writing the word '
-273556          'takes m questions to the bit, each one a run on the tape with the clock of the machine of the deaths; giving new names to pairs is the extension rule '
-273557          'of the language of clauses (Tseitin 1968), with which the pigeonhole formulas have a refutation of polynomial size (Cook 1976) [KNOWN]: that is the '
-273558          'size of the written refutation, with the inferences in free order, and not the time of the machine of the deaths on the formula with the names; with '
-273559          'one constant multiplier per clause, the dual of the Lagrangian has no optimal multiplier that serves as a certificate '
-273560          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}dual\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}otimo}, '
-273561          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}todo\\_\\allowbreak{}multiplicador\\_\\allowbreak{}e\\_\\allowbreak{}otimo}, section 7); no '
-273562          'statement says which list of names keeps the following deaths from growing; reading the arrows together with the names, on the tape, with a '
-273563          'polynomial clock and receiving only the formula, is the frontier itself '
-273564          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-273565          'in the item of the arrows with the names, below); \\texttt{AFronteira} stays [OPEN]. That the machine is triple, that the reading module is '
-273566          're-reading, that the singling out of the false permits the true identifier, that the compressor is the Name, that the reading of the pair is the '
-273567          'compression and that the machine that gives names is the Lagrangian are readings [INPUT/ONTO] (section 14).',
-273568          '\\item \\textbf{The code and the reading machine} (module \\texttt{OCodigoEAMaquinaDeLeitura}): in the pair in H4, with the Bell vector $\\Omega$, '
-273569          'the matrix that acts on the second factor writes on the pair the same vector as its transpose acting on the first '
-273570          '(\\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maquina\\_\\allowbreak{}de\\_\\allowbreak{}leitura}), and '
-273571          'every vector of H4 is one single matrix of each side applied to the pair '
-273572          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}fatores\\_\\allowbreak{}indexam}); a matrix of the first factor and one of the second write on the '
-273573          'pair the same vector if and only if one is the transpose of the other '
-273574          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}dizem\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}palavra}); the '
-273575          'conjugation J takes the vector that a matrix writes through one factor to the vector that its conjugate writes through the other, and returns '
-273576          'unchanged the vector that a matrix writes through the first factor exactly when the matrix is self-adjoint '
-273577          '(\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}ao\\_\\allowbreak{}outro\\_\\allowbreak{}lado}, '
-273578          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}do\\_\\allowbreak{}autoadjunto}); '
-273579          'the joint reading, with a on the first factor and b on the second, is tr(a$\\cdot$b$^{T}$)/2 '
-273580          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}pelo\\_\\allowbreak{}par}, with '
-273581          '\\texttt{esq\\_\\allowbreak{}do\\_\\allowbreak{}produto} and \\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}no\\_\\allowbreak{}par}); with the '
-273582          'identity on the other side, each factor reads only the trace, tr a / 2, the same weight on both sides '
-273583          '(\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}somente\\_\\allowbreak{}traco}), and there are two '
-273584          'different matrices with the same reading '
-273585          '(\\texttt{sozinho\\_\\allowbreak{}o\\_\\allowbreak{}traco\\_\\allowbreak{}nao\\_\\allowbreak{}distingue\\_\\allowbreak{}os\\_\\allowbreak{}codigos}); '
-273586          'if two matrices have the same reading with every matrix of the other side, they are the same '
-273587          '(\\texttt{os\\_\\allowbreak{}leitores\\_\\allowbreak{}juntos\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}inteiro}); '
-273588          'an operator of the first factor equals one of the second only when both are the same multiple of the identity '
-273589          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}fatores\\_\\allowbreak{}nao\\_\\allowbreak{}coincidem}), each factor has an operator that is not of '
-273590          'the other '
-273591          '(\\texttt{nenhum\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}), '
-273592          'every operator of H4 is a sum of products of one operator of each factor, and neither factor alone gives them all '
-273593          '(\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}assume\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}total}, with '
-273594          '\\texttt{a\\_\\allowbreak{}unidade\\_\\allowbreak{}do\\_\\allowbreak{}primeiro\\_\\allowbreak{}fator}, '
-273595          '\\texttt{a\\_\\allowbreak{}unidade\\_\\allowbreak{}do\\_\\allowbreak{}segundo\\_\\allowbreak{}fator} and '
+277799      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_import_union/additional_dev_dependencies.json', 145613, '5de6b4007157bca7ed5e1b178aae083e44128132286c1a725a7c3b753f2ada23', 'REGISTRO:registro.json_acima_de_50000_B'),
+277800      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/cache_aesop_pins.json', 381644, 'ae87500941f029225ef2cc2288ee2683af5bceb1e9128427fd5a689a75b1b291', 'REGISTRO:registro.json_acima_de_50000_B'),
+277801      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/cache_batteries_pins.json', 541553, '2ed18e93fb809dfe30250c72cc391ffc9c1884d98164c2f86587404dbacfcda9', 'REGISTRO:registro.json_acima_de_50000_B'),
+277802      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/cache_mathlib_pins.json', 24463578, 'f210fadba8fd82b2416aa7fa1342cb0a1036d99fc724c1209e209bb3ea82c47b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277803      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/cache_proofwidgets_pins.json', 56539, '92214b33e807f623b27b821f79af40cd9265118f51a56e3fa7076e7d53142a8f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277804      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_absorcao/independent_20260914_193845_449577/snapshot.json', 1339727, 'fad3cb34c2a858abb758769a1d4f6e3887f02353ac3f1790ac162275d229b893', 'REGISTRO:registro.json_acima_de_50000_B'),
+277805      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_afiliacao/independent_20260914_195807_303135/snapshot.json', 1402388, '6d562a28f9ef04cbed7a417be307da1b30712e7bbe1aa9bf24048e2695da1ac1', 'REGISTRO:registro.json_acima_de_50000_B'),
+277806      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_algebra_direita/independent_20260914_210431_947693/snapshot.json', 1511695, '53916ffb77747b829a29a627f2a3f6c196d80b79b590b06737e3b64d11044202', 'REGISTRO:registro.json_acima_de_50000_B'),
+277807      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_balanco_dos_cortes/independent_20260915_024700_042435/snapshot.json', 1802969, 'f6b3b4acb1c1acdd43245b5330ca6e3c59e7e9ae3e470c3f08011c6d32673e3b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277808      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_calculo/independent_20260914_195430_882359/snapshot.json', 1362704, 'cc0eb2f078a9cd33515dcd04b29e2d638cc0bf8e17d0e7fea15d2b64e7c1892f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277809      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_cfc_cortes/independent_20260914_212646_190543/snapshot.json', 1535887, '8f459c8de8e48c67e89c12f3c1931c6d61b20c921ad02e533ec6613c688ae4d6', 'REGISTRO:registro.json_acima_de_50000_B'),
+277810      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_comutacao_cortes_medias/compilation.json', 1955345, '95005790296dcd64934702e3d1be698429e35701323601d14404b84e556ef2a9', 'REGISTRO:registro.json_acima_de_50000_B'),
+277811      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_comutacao_cortes_medias/independent_20260914_220558_290545/snapshot.json', 1557317, '6b3556e3508548ced0add81100c8cfb436d432be61c3ed37d13fc168dccaff32', 'REGISTRO:registro.json_acima_de_50000_B'),
+277812      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_consulta_rota_tracial_2/CONSULTA_ROTA_TRACIAL_2.json', 127067, '440b690c32f366adf39ffb9c0905867434ea1af348bc47cc4f936e1c7a277c14', 'REGISTRO:registro.json_acima_de_50000_B'),
+277813      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_core/independent_20260914_190209_340717/snapshot.json', 1307880, 'bfac076d78d2fab0fcc83fd876c8b10d3e028e205c9d09f6ca3a0785be593155', 'REGISTRO:registro.json_acima_de_50000_B'),
+277814      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_corte_dominio/independent_20260914_231000_688102/snapshot.json', 1600883, 'b04e675582b1b8916d90289e140da64985a6d1b4f2718f0d2da7a0992c2d3585', 'REGISTRO:registro.json_acima_de_50000_B'),
+277815      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_cortes_inverso/independent_20260914_201637_202511/snapshot.json', 1414466, 'd6a2f305eddcf40ced0f7b8b235abcd85c483da0f6253624757cd56710587e50', 'REGISTRO:registro.json_acima_de_50000_B'),
+277816      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_escala_dual/independent_20260914_200357_657003/snapshot.json', 1408931, '15956aaf3b29cdf28d4d15824a44432b6f2597a0db38bc548190deda39c448c6', 'REGISTRO:registro.json_acima_de_50000_B'),
+277817      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_escala_peso_limite/independent_20260914_230053_826820/snapshot.json', 1591506, '0a7d11f8dcbbc672ee7392eb2f5696164f98997c7babc905641320cb882110b2', 'REGISTRO:registro.json_acima_de_50000_B'),
+277818      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_extensao_tracial/independent_20260915_000127_955551/snapshot.json', 1613547, '39c56d64598f19767f29ecb8a0fd96c8e7d58998b14600ddd8511c9afe894deb', 'REGISTRO:registro.json_acima_de_50000_B'),
+277819      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fechamento_gns/independent_20260914_203300_093571/snapshot.json', 1451298, 'fbfbc5053d7561a8aca01e60812536e5d179a3035a94dafc360cab75618485fc', 'REGISTRO:registro.json_acima_de_50000_B'),
+277820      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fidelidade_peso_limite/independent_20260914_224649_553739/snapshot.json', 1584122, '9ef8c4a7122f45017b1ccaf208718f299010e0bc3ea280df76f25314c8eca33c', 'REGISTRO:registro.json_acima_de_50000_B'),
+277821      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fourier/independent_20260914_194028_568463/snapshot.json', 1102349, 'a8faa37787661f79d843c1fdca8a5abaefa9fc23423085186df7a03839616fa5', 'REGISTRO:registro.json_acima_de_50000_B'),
+277822      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_grafo/independent_20260914_194239_464992/snapshot.json', 1354797, '6e54baabefe766d0b1c5e117c9c750677d82fc30a66b1b5797dfcacff9f8782f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277823      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_grafo_espectral/independent_20260914_194823_963478/snapshot.json', 1357703, '3ba12eadf07cac8aa13a39e74aa6e1406e72a0dfa995b4b5206847bfa12a6c71', 'REGISTRO:registro.json_acima_de_50000_B'),
+277824      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_implementador_modular/independent_20260915_011914_747974/snapshot.json', 1771759, '529d6fadf8eb4b16eed8f586cbca7111c8664e7772e7824c3ab9296e47e68cbf', 'REGISTRO:registro.json_acima_de_50000_B'),
+277825      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_leis_peso_limite/independent_20260914_224354_013292/snapshot.json', 1580673, '80b18448d205576e55547ef9b2fc7c0916d6bb50d277758b1ee00bb74f379750', 'REGISTRO:registro.json_acima_de_50000_B'),
+277826      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_limites_direita/independent_20260914_204429_089232/snapshot.json', 1504760, '3cd06ee2c34127ad93b9d54eba3dc628dbcf5979d8ab3049f2a165ce3f15a16d', 'REGISTRO:registro.json_acima_de_50000_B'),
+277827      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_acao_direita/independent_20260915_003308_093413/snapshot.json', 1598014, 'c029521dfe713e73daddd95e604626d960cb777c2c2bb7f12f6435acd203973f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277828      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_par_fixo/independent_20260915_005723_661150/snapshot.json', 1611940, 'bf6782369bb3372c18ef681bbea3c5a939392d163ffeffa34bf0a61160ea8caa', 'REGISTRO:registro.json_acima_de_50000_B'),
+277829      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_minorantes_finitos/independent_20260915_001804_103532/snapshot.json', 1624415, 'f9d0758831d169fb9ce21a06f07d0a4fcfdbb6595512a615e96f3b7c7b1bb188', 'REGISTRO:registro.json_acima_de_50000_B'),
+277830      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_peso_perturbado/independent_20260914_215410_263728/snapshot.json', 1547397, '2230cfb68ce97fad6b6fc1d991c5e0e0ad585acce07ab0584935a4fd80f427e1', 'REGISTRO:registro.json_acima_de_50000_B'),
+277831      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_reguladores/independent_20260914_222944_958643/snapshot.json', 1573635, '7daab576b5079e1cfa248fefab72500ee63c014972acca4db84987136f61f52f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277832      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_todos_positivos/independent_20260914_222456_726686/snapshot.json', 1567885, 'd87e99f32e2b5e3cbd6979a5005fe3e8ba7a02493cfa168ad3c8d29f20989a91', 'REGISTRO:registro.json_acima_de_50000_B'),
+277833      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_peso_perturbado_norma/independent_20260914_214502_008278/snapshot.json', 1540826, '725167ddbeca0483e81966f5f0273104181bdc90e74512b2d949640a57f14249', 'REGISTRO:registro.json_acima_de_50000_B'),
+277834      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_potencias/independent_20260914_195640_056744/snapshot.json', 1394877, 'e57b1c06f5809772dc9ca029f3edd0b8c43afc43c05156350d23b570a8efd726', 'REGISTRO:registro.json_acima_de_50000_B'),
+277835      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_recuperacao_medias/independent_20260914_220028_858888/snapshot.json', 1481594, '147e0de2dd8c23e9b45c55202c8d7cd0abcaffd74fd6c38f3f9f1dbf793a63bc', 'REGISTRO:registro.json_acima_de_50000_B'),
+277836      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_semifinitude_peso_limite/independent_20260914_232652_905782/snapshot.json', 1608214, '728110e845979403925ece2b40d727a3e871450cc2be886ac3d2aa501409913e', 'REGISTRO:registro.json_acima_de_50000_B'),
+277837      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_seno_resolvente/compilation.json', 1918585, 'daf7225af3ee0eaf4f7ef19abb17f251020c31684fd62156b27bc70f1775d8cc', 'REGISTRO:registro.json_acima_de_50000_B'),
+277838      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_seno_resolvente/independent_20260914_211936_715768/snapshot.json', 1529486, '518efc19d804c62d8e6b414b135f2ebf84e8189dd1e5e1eef41145fcc5fe9ec5', 'REGISTRO:registro.json_acima_de_50000_B'),
+277839      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_tracialidade_quadratica/author_evidence_read.json', 919326, '67fdb73dd38c068769b55102c67d47c4d305e33830766f8a0d3fb373b6844bbf', 'REGISTRO:registro.json_acima_de_50000_B'),
+277840      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_tracialidade_quadratica/independent_20260915_032531_054971/snapshot.json', 1816455, 'e7c0350667d79aaf006b64ad93d3aa6143a17a0e32886ebc396dd0e2581f4b9e', 'REGISTRO:registro.json_acima_de_50000_B'),
+277841      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_vetores_fixos_modulares/independent_20260915_010532_091042/snapshot.json', 1625398, 'a0da3c37d1e8c134403c9466773099849896526df8170efa9b254d3d277e84c8', 'REGISTRO:registro.json_acima_de_50000_B'),
+277842      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_fourier_translation/20260914_183104_029467/acervo.stdout.txt', 21659397, 'fda43711de26b4970358488727bd0252f9636c8f3c38531f11c811d53c8d5530', 'REGISTRO:texto.txt_acima_de_1000000_B'),
+277843      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_gns_closedness/20260914_202444_467404/acervo.stdout.txt', 8087298, '36385c0ccca06f86b355779f5b497ae509a10cc80d542f0a1ba2c0dc8740b122', 'REGISTRO:texto.txt_acima_de_1000000_B'),
+277844      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_left/06_acervo.retry.stdout.txt', 611329, '10f50a109125e39977cc85e836479bd4183a7c030a53b432b50a4793ae33214e', 'FORA:material_privado_do_operador'),
+277845      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_multiplier_calculus/20260914_191706_280714/acervo.stdout.txt', 10234447, '750f349378fea199f73c7cdedd03579c8fc843e3a51c95146ec8aa443af7c116', 'REGISTRO:texto.txt_acima_de_1000000_B'),
+277846      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_perturbed_weight_order/20260914_214440_512718/acervo.stdout.txt', 3076782, 'acb480e062f50c34edac25bd7c6467a62eff65240741d6bb4839428842641a6d', 'REGISTRO:texto.txt_acima_de_1000000_B'),
+277847      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_sine_resolvent/20260914_210305_572797/acervo.stdout.txt', 6691409, '319c026dcdcc1afd5ae1cd3bed512e05cf1a203158db14500c1ea70eed747316', 'REGISTRO:texto.txt_acima_de_1000000_B'),
+277848      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/REVIEW_A1_FASE_RESOLVENTE_FINAL.json', 105273, '79375e6ada4784fdd7ccfdea54993e3351430a7cb63062c0a24f2292d2134fe5', 'REGISTRO:registro.json_acima_de_50000_B'),
+277849      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/REVIEW_A1_FASE_RESOLVENTE_PARCIAL.json', 320668, '1b57ab0615b1905df51e57dfac5f770bc9d7134f366d8f5bb08b315691d8aed7', 'REGISTRO:registro.json_acima_de_50000_B'),
+277850      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081627_240064/dependencies.json', 267843, 'dbec62bbd07e6af6a7a1de577535e85912f4c33a6005bbf19b0c23ad9ee50009', 'REGISTRO:registro.json_acima_de_50000_B'),
+277851      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081700_584120/dependencies.json', 267843, 'c04b32b1dd60e6df5622c7388a8c8a3d485fa72b7b7fa68c3ffbadcd5bf4820c', 'REGISTRO:registro.json_acima_de_50000_B'),
+277852      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081700_584120/inputs/BASE_E_FONTES.json', 281826, '778d47b54599caef3be54dc0e798f34c6408f53a065193f7be3075d522a5769b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277853      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/dependencies.json', 268218, '4a70999a7bbd712b17ba544fa852c74f186364867537e05547588936bba3ef1b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277854      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/inputs/BASE_E_FONTES.json', 281826, '778d47b54599caef3be54dc0e798f34c6408f53a065193f7be3075d522a5769b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277855      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/dependencies.json', 288607, '8effefc13ca4ec32cbacb523e75de8670d5bd0df424169b05628a6e474a08091', 'REGISTRO:registro.json_acima_de_50000_B'),
+277856      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/inputs/BASE_E_FONTES.json', 281826, '778d47b54599caef3be54dc0e798f34c6408f53a065193f7be3075d522a5769b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277857      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/dependencies.json', 361167, '5e1f58df0a87c735966ff1709a7d2e7bb89219c1b5cec4987db2e0e8ed45e0ad', 'REGISTRO:registro.json_acima_de_50000_B'),
+277858      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/inputs/BASE_E_FONTES.json', 281826, '778d47b54599caef3be54dc0e798f34c6408f53a065193f7be3075d522a5769b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277859      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/inputs/DEPENDENCIAS_A1_MARCO_BASE.json', 324658, '5aecabbd03d2b3ea74bf0e63df8f98a40071b1d41fdefc83caa116b75a7ef618', 'REGISTRO:registro.json_acima_de_50000_B'),
+277860      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/milestone_manifest_verified.json', 324658, '5aecabbd03d2b3ea74bf0e63df8f98a40071b1d41fdefc83caa116b75a7ef618', 'REGISTRO:registro.json_acima_de_50000_B'),
+277861      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/dependencies.json', 476631, '9822efc306dde65c1adfbc67117fd26aa6265790d6c453f5a2d447946181be00', 'REGISTRO:registro.json_acima_de_50000_B'),
+277862      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/inputs/BASE_E_FONTES.json', 281826, '778d47b54599caef3be54dc0e798f34c6408f53a065193f7be3075d522a5769b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277863      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/inputs/DEPENDENCIAS_A1_BASE_ESTENDIDA.json', 151163, '9f55f56e9075f11ba3b119770c8a698981a9ab7a9bac74f1a15ee08e7c2d6125', 'REGISTRO:registro.json_acima_de_50000_B'),
+277864      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/dependencies.json', 305592, '600a77bcd009ca1d1dd22ce34608280398275e5bf007fe36ef483c026a41f482', 'REGISTRO:registro.json_acima_de_50000_B'),
+277865      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/milestone_manifest_verified.json', 324658, '5aecabbd03d2b3ea74bf0e63df8f98a40071b1d41fdefc83caa116b75a7ef618', 'REGISTRO:registro.json_acima_de_50000_B'),
+277866      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/dependencies.json', 307967, 'c80cff9a17239abdfdff506d79c4271979c7b1810918bbec05bffbbbac04a30f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277867      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/compilation.json', 51020, '7942155540ed0e866e3f1fe89a0ccc7a8723bf991e9cca56079d9f583a128de9', 'REGISTRO:registro.json_acima_de_50000_B'),
+277868      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/dependencies.json', 740748, '9607e23e432d391ed6943ec54510ed2351cad5af5d475b34756d7d45cfa683f4', 'REGISTRO:registro.json_acima_de_50000_B'),
+277869      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/inputs/DEPENDENCIAS_A1_FASE_RESOLVENTE.json', 294986, '6967bd397db60e4dd7ec511bc843995a1d58ac271dd70222cf19cfae48b2ee11', 'REGISTRO:registro.json_acima_de_50000_B'),
+277870      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/dependencies.json', 288606, '4d373daf8525f9057e43c28bd1efe343fa8dac5dcd1d8cc1b01794d7e30b592e', 'REGISTRO:registro.json_acima_de_50000_B'),
+277871      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/inputs/DEPENDENCIAS_A1_SEMIFINITUDE.json', 159402, 'a4600d602a27366d9fc0470b2e6f76a31180d500296335b2f0cdd52de9dd7a87', 'REGISTRO:registro.json_acima_de_50000_B'),
+277872      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/dependencies.json', 306885, '80900eafdcd16ff0f9f9ea30ec86e346c318c99eca3e88244e53efe6d79ab61c', 'REGISTRO:registro.json_acima_de_50000_B'),
+277873      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B3_GRUPOS.json', 65279, 'f7fb3a713b3d1f904d4cb2289ae3d1b7378ff9bf485d8cdb5105422d4f5b0111', 'REGISTRO:registro.json_acima_de_50000_B'),
+277874      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B4_GRUPOS.json', 912757, '33d093a4faf7e4f8f66e77cc0b7abe290925c7298a23e6a3db9c00e449620bc4', 'REGISTRO:registro.json_acima_de_50000_B'),
+277875      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/CUSTODIA_V353_FONTES.json', 269252, '97065a33aa44a2aa952889cf1b2173caf69c2fad0163d2b4550e5e217e009e8f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277876      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B2.json', 114747, '7afff992748f9b1b4294b5a71b12e379a2cee642e4724c1512e6943065860a2c', 'REGISTRO:registro.json_acima_de_50000_B'),
+277877      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B3.json', 98540, 'b627b4251af3dc249ab085fd91848f3ed6bd8f7d46edb74c5c4b8dfadec60e01', 'REGISTRO:registro.json_acima_de_50000_B'),
+277878      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B4.json', 98624, '75f5f7439e7db66bc9565363938138a7865d2100b7185cc1f6f451cb9ed634cc', 'REGISTRO:registro.json_acima_de_50000_B'),
+277879      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B5.json', 91659, 'e49db80d8c7c95c88f894e5de517225da7e124f4ead94ef5d8d348a2f634b017', 'REGISTRO:registro.json_acima_de_50000_B'),
+277880      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B6.json', 106346, '52fffa4d77d623530266af7ee2effb5da2b927ffd3b560a48436f8a490c0f769', 'REGISTRO:registro.json_acima_de_50000_B'),
+277881      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/inputs/tgl_kernel_proof_manifest.json', 1168376, '6d36e0e1b80faa3a34727adca9731998832fcb6020964b979e572b73038a44a7', 'REGISTRO:registro.json_acima_de_50000_B'),
+277882      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/inputs/um_absoluto_selo.json', 51910, '52e4712dc315f27b2153cb24c010b491704f902925799d5693beb0dbe0f16dad', 'REGISTRO:registro.json_acima_de_50000_B'),
+277883      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_aesop_pins.json', 361342, '91ab95d85bc3ecce2966639a3e438638ffa401117c0e62cebbad94083373478b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277884      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_batteries_pins.json', 513783, 'ff56ce103941abb92c8b540f4db4d1a1d1349d7670314b4617583b98b52dace4', 'REGISTRO:registro.json_acima_de_50000_B'),
+277885      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_mathlib_pins.json', 23311642, 'a6b1ce2fad1aa38b4234a9bbd6cfc391163b241ab949a38244a5899c6e16481a', 'REGISTRO:registro.json_acima_de_50000_B'),
+277886      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_proofwidgets_pins.json', 53263, '336d2b1cda8c0bb96f3e7f325c1e99a23ee1e710c181c121c9c8dd03210bef65', 'REGISTRO:registro.json_acima_de_50000_B'),
+277887      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/review_inputs/CUSTODIA_V353_FONTES.json', 269252, '97065a33aa44a2aa952889cf1b2173caf69c2fad0163d2b4550e5e217e009e8f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277888      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/snapshot.json', 414628, 'c5a4cbebdd052c8f6e55c56cea5408d06db489d68f07179db2a22e4f44d32642', 'REGISTRO:registro.json_acima_de_50000_B'),
+277889      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/snapshot_remapped.json', 389538, '9b5f14dde860fef5d0fa3c3ea81025cd1e313a86dae4847145a1180e2d3bc2ac', 'REGISTRO:registro.json_acima_de_50000_B'),
+277890      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao/REVIEW_B1_FINAL.json', 188139, '46c54ffb2680abae12b3d96caa5bdffc1ae12db1fd93015465bc452021005446', 'REGISTRO:registro.json_acima_de_50000_B'),
+277891      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/b2_final_20260914_162338_684119/snapshot.json', 81907, '891398acd7c415e1787aa12ff99b415063f469ac13b81626750d9c2397e9860e', 'REGISTRO:registro.json_acima_de_50000_B'),
+277892      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/compilation.json', 158065, '7b7bb4682c3e7cfda77b1eb26bdf92860c820300f4bf5ddc51368fd8de2f9a5d', 'REGISTRO:registro.json_acima_de_50000_B'),
+277893      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_aesop_pins.json', 361342, '23d2389928999456e81cdc760244fa092d391c693d0cc6a6a1cb478a72187124', 'REGISTRO:registro.json_acima_de_50000_B'),
+277894      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_batteries_pins.json', 513783, '03428762caa5512ecb137a7b04b029704a475a8a8ecf53a46b1ea5473346a1ea', 'REGISTRO:registro.json_acima_de_50000_B'),
+277895      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_mathlib_pins.json', 23311642, '6db51e88fee023fa01c6699ba90fce2f5df0d1c6f29975b2e66a055103dec7c1', 'REGISTRO:registro.json_acima_de_50000_B'),
+277896      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_proofwidgets_pins.json', 53263, 'b3ac6221c45f1538bcee601648a9338a1e10968c2a033ffb516282561d768a65', 'REGISTRO:registro.json_acima_de_50000_B'),
+277897      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/snapshot.json', 55874, 'b070852a11a9824c52128463608b62b49b7a6e0b3a64ae4aff21e2e78d206104', 'REGISTRO:registro.json_acima_de_50000_B'),
+277898      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/compilation.json', 120329, '588747431fef8fc6b0813956c2a50c0400e7df9bb76a816986115902f11daf9c', 'REGISTRO:registro.json_acima_de_50000_B'),
+277899      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/snapshot.json', 160778, '10c894d0ef3cfcc70e862114dd5a17e59d9fbea13da918caad8bcf376b4cbb7b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277900      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/compilation.json', 106342, '094361aefa7cfe355ee45c1dd4d82b3c0133b9baceb147a4b1f2442bce5f0854', 'REGISTRO:registro.json_acima_de_50000_B'),
+277901      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/snapshot.json', 173757, '47e8a535f643ab1a5f294474fc16e22d26575250602b6938513ffcf307e988d5', 'REGISTRO:registro.json_acima_de_50000_B'),
+277902      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/compilation.json', 92464, '7a7fc0a8740e717899720b72a6214c8c98c1ef5264def783439bcfa2cde9d1f1', 'REGISTRO:registro.json_acima_de_50000_B'),
+277903      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/snapshot.json', 167547, '964be2f372af9f33b352dc38c8e6634fdf8a46ab755cb8de34af0cb19b5b8f3b', 'REGISTRO:registro.json_acima_de_50000_B'),
+277904      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/BUILD_20260909_195611_307500/BUILD_RESULT.json', 81641, 'bcb1582608fbaefc15ed5dcda4cd8c520cc9aef94cd3565c33e2617e3d302a38', 'REGISTRO:registro.json_acima_de_50000_B'),
+277905      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/BUILD_20260909_195725_608067/BUILD_RESULT.json', 81603, 'facd07106557460438ffec0c6737490fb0b9da6e37730c14fdb66ceebb677bb6', 'REGISTRO:registro.json_acima_de_50000_B'),
+277906      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/BUILD_20260909_195928_969581/BUILD_RESULT.json', 82377, 'c0c0536147be6be02f7ec1efa1f2366f1f50757ebf1a771608f95157595ea0f0', 'REGISTRO:registro.json_acima_de_50000_B'),
+277907      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/BUILD_20260909_200133_050939/BUILD_RESULT.json', 83770, '97363cc2ab1a891ea2994d6380f948e8bbb13cd32fdf3d9b8d9c43ed4ee50bfe', 'REGISTRO:registro.json_acima_de_50000_B'),
+277908      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/BUILD_20260909_200520_881623/BUILD_RESULT.json', 85143, '7c09fa5edb64173ed1153d57d0f0d16e9ad2868ded0df60908730bbdcd2ac881', 'REGISTRO:registro.json_acima_de_50000_B'),
+277909      ('auditoria_fontes.json', 53319, '621314f46200de09ff0e9dc324c37fdce186dd08becca6220d3d9390d86a9e2f', 'REGISTRO:registro.json_acima_de_50000_B'),
+277910      ('dependencias_ordem001_20260905_122502.json', 301391, 'fa0e9863f189c542cd3069af7a71b9c37fcc3c8d63d42a4611303bf5c7a6b0a8', 'REGISTRO:registro.json_acima_de_50000_B'),
+277911      ('inventario_busca.json', 275256, '6924a5ac10f9c753840c19278cd0c6bc2a7f4d07328ea0efefc6c3ae7edd8021', 'REGISTRO:registro.json_acima_de_50000_B'),
+277912      ('manifesto_fontes.json', 94803, 'ea3358c2765e7c2c1cc44caff9de12d641b16bd9e5bfbb14ae76a1c02a3af66d', 'REGISTRO:registro.json_acima_de_50000_B'),
+277913      ('ordem005_um_absoluto.json', 1189614, 'dbaf06def02fa30f9854cdb89fca5add70b1e403a9cfe47798cc0c48858119d9', 'REGISTRO:registro.json_acima_de_50000_B'),
+277914      ('preservacao_JS_20260905_091706.json', 96057, '9ae15b4d68dceee8562545767e3a3d6aea2496462b9f51cd4d2102afd464d276', 'REGISTRO:registro.json_acima_de_50000_B'),
+277915      ('preservacao_delta_20260905_110107.json', 96056, '6308be2db1b24dc9790a90965a100ddd68eadd86c336dfb2940e580eb24d96b3', 'REGISTRO:registro.json_acima_de_50000_B'),
+277916      ('preservacao_fluxo_20260905_112521.json', 96056, '473729d23f7e76a161d65d1dfcf3aa4997954549f468b6b911c8c2265c850f22', 'REGISTRO:registro.json_acima_de_50000_B'),
+277917      ('preservacao_ordem001_20260905_122502.json', 163488, '4fbc494e3c34a1b9d9ba9f6e2949894f47e40e8f7ecaffb4fbf0eb4c3a560304', 'REGISTRO:registro.json_acima_de_50000_B'),
+277918      ('preservacao_originais.json', 97797, '49794617dea0cdbfc0f43e65f81dd42b95c0763d342757d4a281ddb3ce99e153', 'REGISTRO:registro.json_acima_de_50000_B'),
+277919      ('preservacao_polar_20260905_100921.json', 96011, '981fa17f59249d52127248def5a46db2a5972bab71a9f883e45e06629674e48a', 'REGISTRO:registro.json_acima_de_50000_B'),
+277920  ]
+277921  _BENCH_ARCHIVE_V361_AGGREGATES = [
+277922      ('(raiz)', 'binario_ou_outro:sufixo_longo', 12, 110520, '90a60c8094280f104ad069e5ed1dc339454be489b1bd1355292758a99449dc12'),
+277923      ('(raiz)', 'copia_do_um_py', 2, 12749574, 'a14a426fc44038fa1d6e3eb9b636a85014f6a141f99758ca0cae426329021bf8'),
+277924      ('(raiz)', 'processo:bak', 669, 7430474, 'f5a2c83b8f8d7359340992f480474b32274e01302bcb33b7e7c0a47bbadc4b4f'),
+277925      ('(raiz)', 'produto_de_build.olean', 233, 86922456, '81f799fbe57950804e6f597c310720b5c0912dcf5bccde71762ef2c57198bd54'),
+277926      ('A2_SUSY_012', 'binario_ou_outro', 1, 25, 'c7e6d7c84e03594900874d282c977a8f32fe8e22597287be292a4c02f688554e'),
+277927      ('A2_SUSY_012', 'processo:attempts', 143, 3508610, 'e05b19887f2fb18a3a4512b5a93c45f3720cfde99f61c469ec9285febdf19c4a'),
+277928      ('A2_SUSY_012', 'processo:bak', 18, 117901, '15708e1f8338e03b21abc07b2b102fd30bb562cde7a3f1ce950cde7e5b8dbd10'),
+277929      ('A2_SUSY_012', 'produto_de_build.olean', 2, 1504608, '75d4ebdac95f9bf911d033d84397e2dbe889a7dd35779c1afc8417b12cdc7af1'),
+277930      ('A2_TRACE_COMPLETION_012', 'processo:attempts', 222, 537433, 'aff6a22b5fb1fa5d13fbaa72b7849a07748dcddeec64bf7d0b79fcb32d4d6b7c'),
+277931      ('A2_TRACE_COMPLETION_012', 'processo:bak', 2, 4813, 'f8ecb96d2ad471e6443896fbefa82b1bb7e6b25c41e1d482e07442608fed3340'),
+277932      ('A2_TRACE_COMPLETION_012', 'produto_de_build.hash', 718, 11488, '0bdf59a5d3106c8c5862d221d6c1e0c2bd3dbe1c22b05337ade3967f685083ca'),
+277933      ('A2_TRACE_COMPLETION_012', 'produto_de_build.ilean', 718, 11488157, 'f7e570afcf57a1649b602141be6a91969740a237afbc2e3b3eed2ba622ec6201'),
+277934      ('A2_TRACE_COMPLETION_012', 'produto_de_build.olean', 743, 254375608, 'd33383064a1e5eda9a1ffce29a0423486d8e1399b2d249d5a2a3a77ae51996c3'),
+277935      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030', 'produto_de_build.ilean', 66, 2999067, 'e3c7f5d9db33b26c1bcfd71edf6e9c390f95ed66de2e6801b931aa855d9c2f22'),
+277936      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030', 'produto_de_build.olean', 654, 265057560, '99be0ae371ce9bbd7112d98df2115e145f354067e42239befec788c3af79fb3d'),
+277937      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881', 'processo:bak', 3, 41272, 'd3af2b37ea41aef212f8d2000e5bd911fe047610b2cae59cb5a9f194b1fef05f'),
+277938      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881', 'produto_de_build.ilean', 70, 2387256, '33bea0cc0453a58145b91e64e59a86cb29119aa90fab5745e2fd7721169875ec'),
+277939      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881', 'produto_de_build.olean', 70, 25138760, '04a29bd72b60cfd8f3b814aad9877f3dda5a1fe74d52ec99de7536ee94338bb3'),
+277940      ('AUDITORIA_INTEGRACAO_77_20260909_175126_146774', 'processo:bak', 1, 20552, '7c7b142499e9afe718b647cb07dd9ecd7005539c4c5de75a0a16a4dbd532e49b'),
+277941      ('AUDITORIA_PONTE_20260908_145123_320885', 'processo:bak', 1, 3483, 'd2daca51e8cb88ccf818244c00c98b09a169af1adff07059d46ebd0b73bba4ef'),
+277942      ('AVANCO_TRES_FRENTES_20260909_114458_261086', 'processo:bak', 5, 35591, '58319b64e76fcd79e05754d9948a8821d100b3e5caed703f1a9fdc0a1f2c5690'),
+277943      ('B1_PRIME_012', 'binario_ou_outro', 1, 25, 'e4e2792057197b6e776cbb81a0ac60b6f76e459b94baa5012ee07ce4edf8c011'),
+277944      ('B1_PRIME_012', 'processo:attempts', 21, 98309, '76628ba3a79dc1c36bfb239f6dcd215fc2154f0154a24d27fe09304a62602719'),
+277945      ('B1_PRIME_012', 'processo:bak', 21, 84869, '70143d084ee0d0e91fb430348e4594f48c9cbe9f64c1d2e42613d067a86ccfff'),
+277946      ('CALOR_COMPLETO_EINSTEIN_SIGMA_069_20260909_224252_371553', 'processo:bak', 1, 9646, 'd34b87fedecfd14f1a884ce24a4b2864fbec336073f255a2e4e4228e481c7371'),
+277947      ('CARACTERES_LORENTZ_EXATOS_080_20260910_043034_5085368', 'binario_ou_outro.pending', 1, 7970, 'f2a4d2237b938c43882920e01afa38756862909e78e2d78915567b00719ed600'),
+277948      ('CE_LINEAR_WEYL_TODOS_GRAUS_087_20260910', 'processo:bak', 2, 19509, 'fe21d7a9f4a222e2f86cac1db42053efcfecfd378feb51c0f5c36a2cc055f422'),
+277949      ('CLAUSIUS_METRICA_GERAL_20260909_120225_631230', 'produto_de_build.ilean', 3, 55119, '7366826c6aef7092e71394e794e85bb9509b2f8f392d72e611ae0992c2f5fa2b'),
+277950      ('CLAUSIUS_METRICA_GERAL_20260909_120225_631230', 'produto_de_build.olean', 3, 410168, '31e5f04e570059af4af5c42329ffecf89c7f61a6696b67db981c36afb20e8216'),
+277951      ('COBERTURA_COVETORES_20260909_125242_206834', 'processo:bak', 4, 26977, '4722e05d7b21a2394eecd26f1aa5b5d78b3702c9da4849be28f6e950ebeab6a9'),
+277952      ('COBERTURA_COVETORES_20260909_125242_206834', 'produto_de_build.ilean', 10, 251667, '9a93d1caa9fe283d652d6b038cc3218d4851b941838da8fb60fba326333d8a9f'),
+277953      ('COBERTURA_COVETORES_20260909_125242_206834', 'produto_de_build.olean', 10, 2344856, '27b5c661990c7434fff118147d1e560d77b05f600ffdf78700f3420f4140ad66'),
+277954      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152', 'processo:bak', 3, 19223, '2ed43240e7408b80c5cb344070fa3975da5bf74f7ffe0ac150e958d1189508ef'),
+277955      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152', 'produto_de_build.ilean', 7, 163100, 'f0c30d15601b4bfee597944e807b82832c272aefdffa5814f23c34096c95f05c'),
+277956      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152', 'produto_de_build.olean', 7, 2029816, 'ba5b3be6d2645e0fce66d26fddef42055366b395ed8dd2cd845fac13c3e75588'),
+277957      ('CODEC_TENSOR_ANGULAR_20260909_120413_464067', 'processo:bak', 1, 11996, '363a43d9872f580f15d6e26bd269a8fc2c510fdc3778bc5292e671ec55a0d188'),
+277958      ('CODEC_TENSOR_ANGULAR_20260909_120413_464067', 'produto_de_build.ilean', 2, 46477, 'fd80cd006f5b9266507a94857690ea2389fff8fb0bd9b49a7a2da7ef8f8ed9e1'),
+277959      ('CODEC_TENSOR_ANGULAR_20260909_120413_464067', 'produto_de_build.olean', 2, 380536, 'bf0e2f9187eb30d582f85705cfaa25626dc9e4c951b3fb89ec7de346fa444830'),
+277960      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002', 'processo:bak', 1, 7728, '5d7d3dc2b05a93c118af01c564fb9d3cf2163aaefcfefeb5c002f9e29f147ce7'),
+277961      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002', 'produto_de_build.ilean', 82, 2569973, 'd6b2d08b7032e66d0e2f619a339468dd2cb3f05077b0231c7dc3eecfd59189bd'),
+277962      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002', 'produto_de_build.olean', 82, 26687928, '0a39d36d2867969dd80ac0a94e9ddd18a243a988975669fa90d98ecdb5f8a00e'),
+277963      ('COLAGEM_SUAVE_REAL_20260909_164537_702751', 'processo:bak', 1, 8694, '8abd0e849ea4b70f9bf1a9325bef491151db41d4a96bd187c879e9b80b9d50c7'),
+277964      ('COLAGEM_SUAVE_REAL_20260909_164537_702751', 'produto_de_build.ilean', 2, 28409, '5a0951abc857ee228b9a052307b68b0967d360bdab15ad6a0637bb23fda1011c'),
+277965      ('COLAGEM_SUAVE_REAL_20260909_164537_702751', 'produto_de_build.olean', 2, 387752, '77db9b6a06d8a83f395ca524f8da4b9ff13aaed24027e6c3fc26abb6db689b6a'),
+277966      ('COLAPSO_TIPADO_20260908_175047_534231', 'processo:bak', 5, 32528, '1045b725f779a4e71e66e5f7ef89951350ba73fd0a04305eb8db970186b6befe'),
+277967      ('COLAPSO_TIPADO_20260908_175047_534231', 'produto_de_build.ilean', 17, 254640, 'f563590d0cb0cbc7b7dfa7bfb45cdc369525f91b1c0fbcb3c998705f369579b1'),
+277968      ('COLAPSO_TIPADO_20260908_175047_534231', 'produto_de_build.olean', 17, 5465832, '40259523d082d6c9111872c0a089c6a134f643da78d0fa1295431a8529bca63f'),
+277969      ('CONE_VOLUME_20260909_112343_982192', 'processo:bak', 2, 9592, 'b33cf83fefbcf6404279ff36da7cef1110ec1fbb856939af46daeaa0533cb83a'),
+277970      ('CONE_VOLUME_20260909_112343_982192', 'produto_de_build.ilean', 2, 20544, 'f3eedd920e6c69ca57bd5036aaaecccf292266a156411604d04718a497642b7d'),
+277971      ('CONE_VOLUME_20260909_112343_982192', 'produto_de_build.olean', 2, 234032, '25af07436c20af70aa8ed91db9fc43ea79b1dc1b4f47f606d7951fc78afb02a1'),
+277972      ('CONSERVACAO_SIGMA_AGREGADA_20260909_202331_958482', 'processo:bak', 1, 13704, 'c35edfe0924f27a960ac960bf6e9247e6fbae9c0f0cd2a28fc2d5b448225b617'),
+277973      ('CONSERVACAO_SIGMA_AGREGADA_20260909_202331_958482', 'produto_de_build.ilean', 2, 39987, 'e7f1ecb2c51112324914f0df84dd07925d9e372ac7dbc207d0d289bd37a01208'),
+277974      ('CONSERVACAO_SIGMA_AGREGADA_20260909_202331_958482', 'produto_de_build.olean', 2, 253640, '6a11ed75496628478e2c1d5328ebc6cd390ae3b53d3f376ee180bd80a9333860'),
+277975      ('CONTINUACAO035_CLEAN_20260906_162302_421487', 'produto_de_build.olean', 474, 168155320, '55e28d7d76faef219028adbd27793d67301fab4cee08ea1d71352a942facedbc'),
+277976      ('CONTINUACAO036_CLEAN_20260906_164714_568304', 'produto_de_build.olean', 443, 166439696, 'a42a51a8c658d12d0536a9b08c68351aef467c2d89927914fdea235d24716d76'),
+277977      ('CONTINUACAO036_CLEAN_20260906_164943_554098', 'produto_de_build.olean', 444, 168963488, '1e5af4e82380018a4a2352e25a1e9a69f4c782040253420f500f34d809984ce7'),
+277978      ('CONTINUACAO036_CLEAN_20260906_165240_121956', 'produto_de_build.olean', 444, 168963488, 'a2b94fb0bd1c4e80db49d52afaea9384a31019eb57fb95944b253dbfec2fd1e1'),
+277979      ('CONTINUACAO036_CLEAN_20260906_165443_525667', 'produto_de_build.olean', 445, 169246696, 'edf4b230043935437bb5d0b7973d6fc89b478da2508a219985c1f38244938636'),
+277980      ('CONTINUACAO036_CLEAN_20260906_165732_613437', 'produto_de_build.olean', 447, 170526944, 'e7ad36305802445944cde58793850bbca79e60e3c0c91f9d0f0090abf901c55d'),
+277981      ('CONTINUACAO036_CLEAN_20260906_170002_192324', 'produto_de_build.olean', 448, 170527640, 'ba062893b71ae7a5423fbd3c3d51eba7672708a41ddc9afd34e99f02f68eeb30'),
+277982      ('CONTINUACAO037_CLEAN_20260906_172241_830124', 'produto_de_build.olean', 438, 156113160, 'b9548c3e37066f82ab65c72baed527ab2c8bede9737c8777195b1e96c77c3074'),
+277983      ('CONTINUACAO037_CLEAN_20260906_173229_286622', 'produto_de_build.olean', 446, 170242664, '6726ea40c203dc288952e5ab4080b6233c62294fbbe3b08d812816660e9b141a'),
+277984      ('CONTINUACAO037_CLEAN_20260906_173733_680855', 'produto_de_build.olean', 454, 173668728, '12a89d09192dca69a618edbde8e04c2c2ae4efe1f0c0e25577df3e4cc851718f'),
+277985      ('CONTINUACAO037_CLEAN_20260906_173841_206742', 'produto_de_build.olean', 455, 173992016, '138493fae17c95001e47558e11ea22c5197a9d92eead203c714f5255d23fa704'),
+277986      ('CONTINUACAO037_CLEAN_20260906_174105_672502', 'produto_de_build.olean', 456, 174456080, 'a69d10f145b8176d5643ec3ef1d5693088fd382ded368b40ad5fe95accd85945'),
+277987      ('CONTINUACAO037_CLEAN_20260906_174352_304679', 'produto_de_build.olean', 456, 174456080, '3a3423f149c23700f40d3eecf6d491617734d58ded600757516eca08fed397d1'),
+277988      ('CONTINUACAO037_CLEAN_20260906_174707_347426', 'produto_de_build.olean', 458, 175110024, 'b967905355ab717bed078c5b7e377aa4ce7352ee514120035b28ccf23f814b94'),
+277989      ('CONTINUACAO037_CLEAN_20260906_175009_117406', 'produto_de_build.olean', 458, 175108936, '701b77ba6f2a79b1abdae61d9f7fc87d2c2f5c4497116f2d57c3e9a075e3c582'),
+277990      ('CONTINUACAO037_CLEAN_20260906_175426_156612', 'produto_de_build.olean', 458, 175108936, '2fb4bf4189fd6ef030742788d11fa49bed3fe92ab39cba6202e487d8309c70a2'),
+277991      ('CONTINUACAO037_CLEAN_20260906_175816_332156', 'produto_de_build.olean', 459, 175894104, '499a427144795b089ca478b695cae8e4b8e30af8ddff1f4635d307089a648b08'),
+277992      ('CONTINUACAO037_CLEAN_20260906_180156_355601', 'produto_de_build.olean', 461, 176226712, '319ab48fbd6063f162a788130b11889bbcc37929f50b7b80f476ec3fc4661fe9'),
+277993      ('CONTINUACAO039_CLEAN_20260906_183749_001165', 'produto_de_build.olean', 2, 1336296, '08561d09cb7fddcef50a6cd9be743c927716e7e2641e0092d47fdf74fc7c8212'),
+277994      ('CONTINUACAO039_CLEAN_20260906_183900_984510', 'produto_de_build.olean', 2, 1335224, '3e04a6a2cdc553831591ae332d9007d40b98849ede106ca09311a320696c2ed3'),
+277995      ('CONTINUACAO039_CLEAN_20260906_184143_075124', 'produto_de_build.olean', 445, 160296168, 'bddecd5b3b03731140b02a56d54acfe4264bd24e6cd7dbc21b8663883d086bac'),
+277996      ('CONTINUACAO039_CLEAN_20260906_184803_948747', 'produto_de_build.olean', 446, 161705880, '2a41a489446f519e991ed856aef7e611b0da1dfa239f19886e9cb337532a5dc7'),
+277997      ('CONTINUACAO039_CLEAN_20260906_185519_436442', 'produto_de_build.olean', 448, 161938952, '05a0af004f5f178458eaf079ebfa219cc3f64d04ecce1095fc699717fcc7b2ca'),
+277998      ('CONTINUACAO040_CLEAN_20260906_191700_392611', 'produto_de_build.olean', 441, 157318832, 'e9294184a94337633dc5ee8c42993166b8fe7dc37be9aac203dee841670b1430'),
+277999      ('CONTINUACAO040_CLEAN_20260906_192046_309292', 'produto_de_build.olean', 441, 157318832, 'c12e0e3025d91681a2b27d036792aba5deb0560fbe6408fac512f31c40fd029f'),
+278000      ('CONTINUACAO040_CLEAN_20260906_192505_910662', 'produto_de_build.olean', 473, 176928944, '989e1924ddff2cc9a50e59ec9665596fe7f2ded111f069a31d66652a4c649c72'),
+278001      ('CONTINUACAO040_CLEAN_20260906_193429_670834', 'produto_de_build.olean', 475, 178285120, '2ec02c6294751715d603e4ba649b55531e042aeca750c794ce63c60840eec364'),
+278002      ('CONTINUACAO040_CLEAN_20260906_193600_814596', 'produto_de_build.olean', 475, 178283720, '86d6f11222d8d8412d97936da9057100b9017881d3e2b0ca12f478b1480b154f'),
+278003      ('CONTINUACAO040_CLEAN_20260906_193807_902890', 'produto_de_build.olean', 482, 181542120, '22f68c4152da425e58ee5d2c52c9a9aa6a2f3bc34f7378bbb887e82ede74ea29'),
+278004      ('CONTINUACAO040_CLEAN_20260906_194520_489781', 'produto_de_build.olean', 482, 181542120, 'b4f1da04cdf02adb2a5ddb74a63a8155af80c40c7251ffbc4593ecc3fb6fd5a0'),
+278005      ('CONTINUACAO040_CLEAN_20260906_194925_843151', 'produto_de_build.olean', 483, 182913920, '31229d80c799233d4ca828f563d25500220bdf39373e95b9870abf75356518db'),
+278006      ('CONTINUACAO040_CLEAN_20260906_195209_944090', 'produto_de_build.olean', 483, 182911416, '6ae5ad754d899aa20ad5cfb458686fdb00491923693d11eee03347cbacca29c7'),
+278007      ('CONTINUACAO040_CLEAN_20260906_195604_321616', 'produto_de_build.olean', 483, 182911416, 'e8e3e75cc4bcf4d74a7cff2ff0634d00e0548f399e6663e53cc381215a1db7b5'),
+278008      ('CONTINUACAO040_CLEAN_20260906_195847_774611', 'produto_de_build.olean', 484, 183703728, '53013e300041306a6d7b02dbd9ee2ef9607fadce4c4660f16be7caccb257c4c7'),
+278009      ('CONTINUACAO040_CLEAN_20260906_200252_721250', 'produto_de_build.olean', 484, 183703728, '1e02ac5d0da00b74aaadb54fab613302ad2b1238276ff6db6ee4f048d34d8cc6'),
+278010      ('CONTINUACAO040_CLEAN_20260906_200606_757475', 'produto_de_build.olean', 486, 184930680, '2b5e5b722042e70984d6ebda1c952564dd1db7791557c6475fc59c6424ebe009'),
+278011      ('CONTINUACAO041_CLEAN_20260906_202740_903881', 'produto_de_build.olean', 449, 171479968, 'f2c6580a11da3950d9c675360ceaeacc6723d02885ef1e0a8fc18497bc9f5612'),
+278012      ('CONTINUACAO041_CLEAN_20260906_203057_018017', 'produto_de_build.olean', 450, 171919096, '7e537e10b2a92c2c662e27d103c4b3ecb8eaf161a5fe328acbbd06b362c36ea6'),
+278013      ('CONTINUACAO041_CLEAN_20260906_203307_371850', 'produto_de_build.olean', 451, 172513984, '1eb43a1e15e4ac4e65f771ca0089e5e6745f06258241a044b779ccd502c25d08'),
+278014      ('CONTINUACAO041_CLEAN_20260906_203556_136408', 'produto_de_build.olean', 452, 172515160, '8bf834f145ecf64ff0463039e3255337d7ff514237799e924bf91ff6a6c80cbd'),
+278015      ('CONTINUACAO042_CLEAN_20260906_205406_151443', 'produto_de_build.olean', 400, 145035440, '669af684fc4c4e00fc72ab79a0347a4e42fa61226b45287d5db29668d50c0ba8'),
+278016      ('CONTINUACAO042_CLEAN_20260906_205656_579195', 'produto_de_build.olean', 404, 146372544, '60317e203efede2ea1e5a05eb907e8527d5ebc77c3a1572bd29892921a8f583a'),
+278017      ('CONTINUACAO042_CLEAN_20260906_210251_014597', 'produto_de_build.olean', 404, 146372544, '31045026772995aedb40d059989be6b79f17a846dd257d23e881fc250173a647'),
+278018      ('CONTINUACAO042_CLEAN_20260906_210718_782930', 'produto_de_build.olean', 442, 157209712, '2873690ca6ea51cc8bc925e09c1ee0e8a752a5a3630803a185cc061e8aa6d4eb'),
+278019      ('CONTINUACAO042_CLEAN_20260906_211041_859289', 'produto_de_build.olean', 445, 158336128, '768570bfff5cb309e8fa4d445ec2d759ba082299377fec80541a52b0e9df0323'),
+278020      ('CONTINUACAO043_CLEAN_20260906_212915_174094', 'produto_de_build.olean', 446, 170242664, 'b683df2ac86fed0d732beebb6845339985d3bf823b073d553caac4fde5a4f5ea'),
+278021      ('CONTINUACAO043_CLEAN_20260906_213038_795761', 'produto_de_build.olean', 448, 170431464, '8ceb8e837bdabb0a2617dc833a52fc0d7845bffe1c266530462287d36f3db151'),
+278022      ('CONTINUACAO043_CLEAN_20260906_213328_959212', 'produto_de_build.olean', 447, 170430056, 'a95f92889a71b3f80f3907fa08998dd929d5ea98f3af11ee8c4b63c925b1c107'),
+278023      ('CONTINUACAO043_CLEAN_20260906_213901_616894', 'produto_de_build.olean', 452, 172701032, '2fca3fa3c2ad316e6081170c93c24a02b56d32e1d3907169eec9b6b471093157'),
+278024      ('CONTINUACAO043_CLEAN_20260906_214820_493725', 'produto_de_build.olean', 453, 176387752, 'ba57d73bd3c74ac0c9b8152e240bc90c22205fa19b254deac1ce778e406afd9d'),
+278025      ('CONTINUACAO043_CLEAN_20260906_215140_897886', 'produto_de_build.olean', 453, 176387752, '95faba5cdb140e6c849f8bbd82abff97c72326e6f02ffd761cd3116180481397'),
+278026      ('CONTINUACAO043_CLEAN_20260906_215436_584106', 'produto_de_build.olean', 454, 178760736, 'a102a63f4c2c5a0556faf51ff27eea372782dbfb450e367da1280d783d5ce736'),
+278027      ('CONTINUACAO043_CLEAN_20260906_215833_696140', 'produto_de_build.olean', 456, 179164312, 'e272e2aa6ebc7facc50d5a295392e1ce4e152a3918298b28c91ee089d8a4593f'),
+278028      ('CONTINUACAO044_CLEAN_20260906_221939_176148', 'produto_de_build.olean', 455, 179162536, 'd439b2890d0dd5b79d02134d8458a6940888b4e971a598e7e763fdbeea97e744'),
+278029      ('CONTINUACAO044_CLEAN_20260906_222751_559060', 'produto_de_build.olean', 455, 179162536, 'd04ed1ca320aa96952188f10cd6ec716d907b3510781cea0b5b13a43316602d0'),
+278030      ('CONTINUACAO044_CLEAN_20260906_223057_349652', 'produto_de_build.olean', 455, 179162536, '401c04a645fa64681aedd7a7cf4fa0a547d35dfe7d21ec6fedc9987a76a6dff9'),
+278031      ('CONTINUACAO044_CLEAN_20260906_223221_959362', 'produto_de_build.olean', 456, 182622936, '74ab6c4beb9490197c5d5ba4b748f38f74021b6cda4d846e968088216e5a6992'),
+278032      ('CONTINUACAO044_CLEAN_20260906_223446_505545', 'produto_de_build.olean', 457, 183704752, '3ea9e8677a6b89f530ec69865dc9d5b489c266b1cf6a5404272ef988dc93e93f'),
+278033      ('CONTINUACAO044_CLEAN_20260906_223741_319453', 'produto_de_build.olean', 458, 184175240, '7f09dbdc9cf3a8021be29090516671f9ec8a29e24612193226364a4959f65802'),
+278034      ('CONTINUACAO044_CLEAN_20260906_224045_647263', 'produto_de_build.olean', 460, 184452896, '60910decf8c33a96113a5533fc68cbc7c38d9b5c385b5572def966508c9cd0db'),
+278035      ('CONTINUACAO045_CLEAN_20260906_231831_025068', 'produto_de_build.olean', 306, 106624288, '2f085a9982691a8c9a8d8a19bfc2923accd20217ce28c486356df66a91802a5c'),
+278036      ('CONTINUACAO045_CLEAN_20260906_232105_078209', 'produto_de_build.olean', 481, 184171848, '7e635d4ce88a45adc2ad4c4fcf843859add0b2e095d962e4c10007390136ce68'),
+278037      ('CONTINUACAO045_CLEAN_20260906_233647_202656', 'produto_de_build.olean', 497, 188117624, '61213ca229c914c377022e531028aa4be5ff18a9b9ee17cfb14858e29b6f418e'),
+278038      ('CONTINUACAO045_PROBE_20260906_232840_632755', 'produto_de_build.olean', 1, 429288, '60622d8650e9f4cac3275387596bb76c76873f84024c012059231dd31f1e288b'),
+278039      ('CONTINUACAO045_PROBE_20260906_233059_629746', 'produto_de_build.olean', 1, 429288, '73dec187ab2d686d830c3f3e1df28358f3394062f8e7cb43f3b37b1803d04d50'),
+278040      ('CONTINUACAO045_PROBE_20260906_233310_470253', 'produto_de_build.olean', 3, 920872, '0c4bdb08ae7607c03b87d99a5d78a707df0448a8bbed9370864be81c0da65007'),
+278041      ('CONTINUACAO045_PROBE_20260906_233509_531844', 'produto_de_build.olean', 3, 919376, '2c83749e4757c07bc584ba52ebc2b65f7175e4119afe4548bd187de3c5f2954c'),
+278042      ('CONTINUACAO046_CLEAN_20260907_001110_443735', 'produto_de_build.olean', 315, 108211616, '8ddfcde24bf4d5f339c70d06f4c29b58fe237355e38c3c0c6677c6f976750b59'),
+278043      ('CONTINUACAO046_PROBE_20260906_235816_867451', 'produto_de_build.olean', 1, 396744, '8675d4140dfa54e07336cd3cab35042c2f81c5e3c7080a9ebac634cfff13e832'),
+278044      ('CONTINUACAO046_PROBE_20260906_235918_857164', 'produto_de_build.olean', 1, 265560, '3e39b6e092b288862f73595b088ab59c164089cd0d4f83f8a3f1671b959666b2'),
+278045      ('CONTINUACAO046_PROBE_20260907_000118_283013', 'produto_de_build.olean', 2, 662304, '7355298b54e37b0677734f7f5e06d2325e1882957fa9e6948a4b707107c4b82c'),
+278046      ('CONTINUACAO046_PROBE_20260907_000128_508041', 'produto_de_build.olean', 1, 265560, '1d3fc96e38a8b2a0f3210568222771c411fb2b3633d7cfe502ceab34cce9d68d'),
+278047      ('CONTINUACAO046_PROBE_20260907_000329_353769', 'produto_de_build.olean', 1, 265560, 'd3114ed533e155ce4553940d025f6248e40c351adbdf1cac8a7bcae008148970'),
+278048      ('CONTINUACAO046_PROBE_20260907_000347_366871', 'produto_de_build.olean', 3, 949464, '65811d3805607fc76616d6135efe729e66ee15fa83046408e839992cfdb85a40'),
+278049      ('CONTINUACAO046_PROBE_20260907_000648_295195', 'produto_de_build.olean', 2, 415112, '27b3fc922973a15d3964df13d74a408f113deabeaff5bc007d6e59678b812bc1'),
+278050      ('CONTINUACAO046_PROBE_20260907_000741_224964', 'produto_de_build.olean', 6, 1340504, '7a2c88cb210f1afc616f46c87d55a021bced1d5de6742d65677ffa70d3488e75'),
+278051      ('CONTINUACAO047_CLEAN_20260907_010059_552109', 'produto_de_build.olean', 462, 164046920, '3ed6f569b2de4162543b2ddfc3e0a9da3fdec95abb9955fd7303a79faff61b3d'),
+278052      ('CONTINUACAO047_DEV_BOUNDARY_20260907_003129_689594', 'produto_de_build.olean', 504, 189460144, '8b04fb63ec8b349d265d82f2ac01a04dee7d5bf4069fee51c24be15d09057fb4'),
+278053      ('CONTINUACAO047_PROBE_20260907_003352_039438', 'produto_de_build.olean', 1, 426968, '9a5252f3f3b73df7720f07b45d603de1df1a229802bc3da5017997e237f81047'),
+278054      ('CONTINUACAO047_PROBE_20260907_003516_623713', 'produto_de_build.olean', 2, 859384, 'd0d8fb23fd66b1cbb8950d7107b4e27a6ae6c3a16e584965743c1577838d8d5d'),
+278055      ('CONTINUACAO047_PROBE_20260907_003837_256189', 'produto_de_build.olean', 2, 640040, '316445b5c65150097e9b31c42f7204bd2330991ab080ac9905e2686a46be23a2'),
+278056      ('CONTINUACAO047_PROBE_20260907_004131_554857', 'produto_de_build.olean', 2, 640040, 'e4270f3e9b6a9f4ef3bac94c1951634db38fa376339256c92d38fc0a649e49df'),
+278057      ('CONTINUACAO047_PROBE_20260907_004403_093756', 'produto_de_build.olean', 2, 640040, '1e313f4d5f98561952e7d5b21865a18f1d8e617294ee19a0e09a984cca7a528f'),
+278058      ('CONTINUACAO047_PROBE_20260907_004631_324034', 'produto_de_build.olean', 2, 640040, 'e8a7faa53bf948b9b574716bc79c0a03b10289b6d1b6cf23d3b07dbba335133c'),
+278059      ('CONTINUACAO047_PROBE_20260907_004644_262108', 'produto_de_build.olean', 1, 648568, 'd2407aa77a8b145f406d42b8123606e00ca00cc5ce35d0bd511f4cf54a76aa28'),
+278060      ('CONTINUACAO047_PROBE_20260907_004825_083277', 'produto_de_build.olean', 1, 677816, '4d2966ec1bbfc2abf1187ec139a21f7d329859961ccf0e7a9da6a061d18ddbd3'),
+278061      ('CONTINUACAO047_PROBE_20260907_004912_888309', 'produto_de_build.olean', 2, 640040, '5c599973957ee038890d397771e14501a8bd83b8544b6db6b693a40ced0de44f'),
+278062      ('CONTINUACAO047_PROBE_20260907_004943_669307', 'produto_de_build.olean', 5, 2070080, '2d313ab8d647ac4232766a803586f9744588b19405bc05afff2f0c79d1bbaf9e'),
+278063      ('CONTINUACAO047_PROBE_20260907_005203_489393', 'produto_de_build.olean', 4, 1552384, '220ffca88b2ef0e5d8dfc4e7144c720da229932aebe8fbfbd12b8ec164485c2c'),
+278064      ('CONTINUACAO047_PROBE_20260907_005920_870514', 'produto_de_build.olean', 1, 360832, '0e012f6054647456b2b3a1750f440c72a243b47c793063b86d7628f0587c7a05'),
+278065      ('CONTINUACAO048_CLEAN_20260907_012855_766872', 'produto_de_build.olean', 434, 155132504, 'cde83369ea10cc81d8f797145f1b718cf89a6ba523fb61ef92d7f6063b20a0bb'),
+278066      ('CONTINUACAO048_CLEAN_20260907_013026_831981', 'produto_de_build.olean', 436, 155309232, 'ad42cbb5baa493b7f2bdf90efc7cf07c171a123d27ab75ec96b1451c16584558'),
+278067      ('CONTINUACAO048_CLEAN_20260907_013052_606613', 'produto_de_build.olean', 457, 182972512, 'c0c228269c688cfe2a240b09a270aadcbf928633c267cdcb6799528956667d7d'),
+278068      ('CONTINUACAO048_CLEAN_20260907_013248_274820', 'produto_de_build.olean', 459, 183182648, '353a945054bee5ba1dc45540ceb88921230e31fd3039d1bdc9b861fc5c191e24'),
+278069      ('CONTINUACAO048_CLEAN_20260907_013513_072068', 'produto_de_build.olean', 462, 183795032, '1c170709f2c5d4271462392b3a35352546afaf9fd214aba4e3d5c6c85d6f9d94'),
+278070      ('CONTINUACAO049_CLEAN_20260907_022910_709711', 'produto_de_build.olean', 7, 1900984, '697390eeeb111ca57cbc4782c7332eaa2172ea4db39448f711a338b862185bfb'),
+278071      ('CONTINUACAO049_DEVELOPMENT_20260907_021415_796258', 'produto_de_build.olean', 2, 838960, '062abe43e6d328abca020fdb55f16b365748f240f8638997256c93f796a02659'),
+278072      ('CONTINUACAO049_DEVELOPMENT_20260907_021730_756791', 'produto_de_build.olean', 4, 1004504, 'ced26c9eb25bfc805a7d39b250a055ebbfc5b79a4dc8d5b11106d49a9e0f8cc4'),
+278073      ('CONTINUACAO049_DEVELOPMENT_20260907_021808_997020', 'produto_de_build.olean', 2, 598192, '9f9b03d35e3e4875e76cb53492e391fd7658c83326796b657264840bbfd7db66'),
+278074      ('CONTINUACAO049_DEVELOPMENT_20260907_021914_132936', 'produto_de_build.olean', 4, 1085336, '537941941bf8a832991f173b9b7fcd305f519c1bcc0edb4f37d60832041fed3b'),
+278075      ('CONTINUACAO049_DEVELOPMENT_20260907_022049_956053', 'produto_de_build.olean', 5, 1789448, 'acf574e5515de7b1c1626b9421d601c4591d7b53d4248a39798c3af0a44a18e5'),
+278076      ('CONTINUACAO049_DEVELOPMENT_20260907_022512_610820', 'produto_de_build.olean', 5, 1789448, 'ed9f4760aa6316d0a024b64c879f6255ff618e349aab29ed9e3731f2472d2331'),
+278077      ('CONTINUACAO049_GRAPH_PROBE_20260906_230820_795212', 'produto_de_build.olean', 1, 302280, '9bbb605da890c03e58ba7bd9a94f300afe1aaa5ac0dcafe68edcd2cdc5eeafaf'),
+278078      ('CONTINUACAO049_GRAPH_PROBE_20260906_231222_775746', 'produto_de_build.olean', 1, 297064, 'c32a485ac526e08b20635dc7afd36a52e5c613902ece68e46e2f89feeb37c590'),
+278079      ('CONTINUACAO050_CFC_DIAG_20260907_030719_966828', 'produto_de_build.olean', 4, 1423752, '8a721df8aa13f8cec241b93f53046170efdf72078b2d030bdce7ed25ac05d34b'),
+278080      ('CONTINUACAO050_CFC_DIAG_20260907_030931_868995', 'produto_de_build.olean', 4, 1423752, 'e779938218eecdcc825fc447cc905fa58f6f86175190d031f8bc756d0f1b57c6'),
+278081      ('CONTINUACAO050_CFC_DIAG_20260907_031116_499342', 'produto_de_build.olean', 4, 1423752, '60219ad4f3ec9dd9bc5159830a725115e31aecadca21022ecadf66ec1c94aa2e'),
+278082      ('CONTINUACAO050_CLEAN_20260907_031255_350368', 'produto_de_build.olean', 11, 2970824, '534910b3b6db5641167a3deedbf8c913903285eea1e2b410de6c50dac8cc574e'),
+278083      ('CONTINUACAO050_DEVELOPMENT_20260907_024729_255266', 'produto_de_build.olean', 3, 1083680, '776d3a655b3452b063251b7879fce58183a4fc62182cdae6c06d5891a0b4c597'),
+278084      ('CONTINUACAO050_DEVELOPMENT_20260907_024825_019753', 'produto_de_build.olean', 2, 313984, 'f64ad019dbded91bc145fce412a9008cbe59cfdc368d00d9c95679f3d940ea21'),
+278085      ('CONTINUACAO050_DEVELOPMENT_20260907_024852_354980', 'produto_de_build.olean', 3, 1083680, '04837ab5857d904b41dee4a3c5ca789d7d32bfd75495362144167ef96060d12c'),
+278086      ('CONTINUACAO050_DEVELOPMENT_20260907_025054_846512', 'produto_de_build.olean', 5, 1425528, '9b3576c2b1301b94bdcba93c29de3395de187c44cbaed05e7f93e57631caf9ac'),
+278087      ('CONTINUACAO050_DEVELOPMENT_20260907_025740_580373', 'produto_de_build.olean', 8, 2551568, '6742d3ed05f6d25110f423ac9e4ddafc86ff86d5a099ff781199a40820ca0e28'),
+278088      ('CONTINUACAO050_DEVELOPMENT_20260907_025830_251236', 'produto_de_build.olean', 4, 1423752, 'aee5a2111ad77d4d285dd7d951309da3780d6461e815b0c8ce0d73314379a88e'),
+278089      ('CONTINUACAO050_DEVELOPMENT_20260907_030115_321874', 'produto_de_build.olean', 8, 2551568, '3742b06f4c64fcf59f1579b91c6f9e8ebb63cc4495c27d962c5bcc51a0d63904'),
+278090      ('CONTINUACAO050_DEVELOPMENT_20260907_030429_545076', 'produto_de_build.olean', 4, 1423752, '92f2ae8d664ad8fda3c30e10c1d40f30c5e1fc06c32992784172161626fa039c'),
+278091      ('CONTINUACAO050_DEVELOPMENT_20260907_030638_208483', 'produto_de_build.olean', 10, 2673872, '1e05566aa6551ad2bb5f88f899487ce11e7c6c715888446046be304cbd2fc0d1'),
+278092      ('CONTINUACAO051_CLEAN_20260907_034646_061873', 'produto_de_build.olean', 460, 180964176, '576ac5a192001e0a07fa78c12a050d90a0654b57c4e31141c9b5cfafc3608b57'),
+278093      ('CONTINUACAO051_DEVELOPMENT_20260907_033939_832446', 'produto_de_build.olean', 2, 282344, '47142af18fcc53b90917c5fc8ebd2ec27332d41708c2db4cbc3fefe7166591e4'),
+278094      ('CONTINUACAO051_DEVELOPMENT_20260907_034032_842001', 'produto_de_build.olean', 2, 760808, '15667f97774e2e73137ccb58bb8483787b98822e5b1b0e690b45adb1a84313e3'),
+278095      ('CONTINUACAO051_DEVELOPMENT_20260907_034050_136243', 'produto_de_build.olean', 456, 179443472, '15cb2f9db8a3b0b1ca7fc06d67beaa3c394e63850d84e77b80ae6d5b1e0b3eaf'),
+278096      ('CONTINUACAO051_DEVELOPMENT_20260907_034206_165540', 'produto_de_build.olean', 2, 1040336, 'd04c29007725d7fd71e12e3197ad168750123e06b9b7495001197323c50be415'),
+278097      ('CONTINUACAO051_DEVELOPMENT_20260907_034246_335662', 'produto_de_build.olean', 458, 179834944, '40a2201fc8a1b6577ca40dae178c87fdc8c59adcbac25de0d7fc731ed75fa207'),
+278098      ('CONTINUACAO051_DEVELOPMENT_20260907_034329_577118', 'produto_de_build.olean', 4, 1411576, '617fd7235271e7bfea02395803783e2161ca6b1fd5cd1cd9597960d7c25e3cf1'),
+278099      ('CONTINUACAO052_CLEAN_20260907_043311_769301', 'produto_de_build.olean', 487, 172228592, 'b603132430628f0346110284a86ab24f8f892aa6da7a254b928318c1032d0c2f'),
+278100      ('CONTINUACAO052_DEVELOPMENT_20260907_041158_095987', 'produto_de_build.olean', 451, 159944936, '0521f986b60796222cbd5fe95e8abba0ef6d345597f9dc2e3a9a1f67ad5e9d5a'),
+278101      ('CONTINUACAO052_DEVELOPMENT_20260907_041202_190732', 'produto_de_build.olean', 310, 107742792, '4ed2f427706c8e90f6c1cc4c4d85f26a28885aee0ef9db3917dc82aab28515b1'),
+278102      ('CONTINUACAO052_DEVELOPMENT_20260907_041210_580475', 'produto_de_build.olean', 456, 162155936, 'eeda83294851bfed9d4c57fde047748e83fdc4fcb17bf2d3b3bd34b90aad51ab'),
+278103      ('CONTINUACAO052_DEVELOPMENT_20260907_041340_221967', 'produto_de_build.olean', 458, 162837400, '3491018985ba36accb4d2fb30f7a5320e4f6201747c893ea28e9d8ff156a9a59'),
+278104      ('CONTINUACAO052_DEVELOPMENT_20260907_041341_476122', 'produto_de_build.olean', 479, 168337664, '4aa0e4f1de835354625b54def3b36ca9d3fa24b8d10502191d7d79a7fff3ed62'),
+278105      ('CONTINUACAO052_DEVELOPMENT_20260907_041544_264190', 'produto_de_build.olean', 452, 160786864, '55d4dba208b98f87441f5567648b013dd3803806f7cd8f66ebbdfda000544155'),
+278106      ('CONTINUACAO052_DEVELOPMENT_20260907_041650_128430', 'produto_de_build.olean', 480, 169413144, 'f6a1474ded117acefd5f2434bcf47fd3373b2745e485916c05db9a4301fd8b92'),
+278107      ('CONTINUACAO052_DEVELOPMENT_20260907_041810_632297', 'produto_de_build.olean', 453, 160787360, '95c483fb02ad5d4c96c827cee465c5011b73702b287d17bb0e66eb1d47d6dce8'),
+278108      ('CONTINUACAO052_DEVELOPMENT_20260907_041816_401540', 'produto_de_build.olean', 481, 169413016, '14fff7272440324d40f535ab75f7648b417724831a51a6d0745b179c0531dbd1'),
+278109      ('CONTINUACAO052_DEVELOPMENT_20260907_042609_430359', 'produto_de_build.olean', 485, 171732904, 'ec9de5f4569703774cfb27ca2aeb63c8de8bc07d0ddf1779f85c12ac93951047'),
+278110      ('CONTINUACAO052_DEVELOPMENT_20260907_042929_993556', 'produto_de_build.olean', 487, 172228592, '5a33222a2668724c60f57ae459ba9e1224e42e913718e75af3c6377e441bdbe2'),
+278111      ('CONTINUACAO053_CLEAN_20260907_054322_083933', 'produto_de_build.olean', 493, 178767832, 'b4cb90b8968ed44ba6a136891469a9b21e042000bec3c5ce045b81fc5cf1ba81'),
+278112      ('CONTINUACAO053_DEVELOPMENT_20260907_050923_564392', 'produto_de_build.olean', 455, 161560776, 'e7ea13d41e2b62b1bc938a215a9359ae40c0b47271fa3f2dec5723dacc555aa5'),
+278113      ('CONTINUACAO053_DEVELOPMENT_20260907_051051_899427', 'produto_de_build.olean', 457, 162110328, '8271c822fe9e97bdda9efd8e1e1114dd5b9471178c558daa9a928a7d2a2c462c'),
+278114      ('CONTINUACAO053_DEVELOPMENT_20260907_051116_576596', 'produto_de_build.olean', 2, 556928, '686233b42241058a793746a71235ca929bdb2fb3e2b6659c61a31569a6f21486'),
+278115      ('CONTINUACAO053_DEVELOPMENT_20260907_051702_454313', 'produto_de_build.olean', 489, 173762888, '1388d5d8b35f49cc1dbe459f0d93abdf76dac1ade22983d3c5220b4bbe244c67'),
+278116      ('CONTINUACAO053_DEVELOPMENT_20260907_051929_210975', 'produto_de_build.olean', 491, 174449320, '609e6442ceb7391b9b7ab90b9cdcef4b50fe8051fc93c39c3e800b7981f2f906'),
+278117      ('CONTINUACAO053_DEVELOPMENT_20260907_052239_911479', 'produto_de_build.olean', 490, 174447664, 'c260ecab9a1ddfc03e5b706b5bb779266fe2364451c83f19e1a522a30a3fe6a1'),
+278118      ('CONTINUACAO053_DEVELOPMENT_20260907_052653_964997', 'produto_de_build.olean', 492, 177213240, '8f1ce09847d10ddf2fa4afc6895a4d027cce902ae7ad18dd6c437dc192bdb331'),
+278119      ('CONTINUACAO053_DEVELOPMENT_20260907_052952_709409', 'produto_de_build.olean', 491, 177211464, '5372f58508ffda4e04ff199509c25a66f9b09ebb97a9b55ee4ad01fad8f48356'),
+278120      ('CONTINUACAO053_DEVELOPMENT_20260907_053424_898568', 'produto_de_build.olean', 491, 177211464, 'dac9efd771bae86721e582287dfefbe98c0537b6b15570b4eeb39aad25090d9b'),
+278121      ('CONTINUACAO053_DEVELOPMENT_20260907_053849_437570', 'produto_de_build.olean', 493, 178767832, 'b8e1df35c59d9b8129a736f69d501b31d01f8fde173720fa85ef737dc69538ae'),
+278122      ('CONTINUACAO054_CLEAN_20260907_065259_972152', 'produto_de_build.olean', 497, 181235592, '75098d5ee7f84f08bb4c4cb701069bbd3870858a18a8a5f6179699e17d31e553'),
+278123      ('CONTINUACAO054_DEVELOPMENT_20260907_061737_237908', 'produto_de_build.olean', 1, 383000, '1fa4fe6c322d626a59e564d5736cf4d7fdbffd4c2d72fde3986e3c2d6543db80'),
+278124      ('CONTINUACAO054_DEVELOPMENT_20260907_062032_496609', 'produto_de_build.olean', 494, 179504120, 'f0cb5b7bb75da1ddfd511437a8a555840fa607194cf1179a2a96484158ba496f'),
+278125      ('CONTINUACAO054_DEVELOPMENT_20260907_063137_510024', 'produto_de_build.olean', 494, 179504120, '87a61f0663ffc7cb0338027fd0fde019d37e168f445fd1826e5f5a1c030f7e45'),
+278126      ('CONTINUACAO054_DEVELOPMENT_20260907_063409_836360', 'produto_de_build.olean', 495, 180290632, 'd6fd027233a4e428a91e1acbed2df3ffbb2e88681ed35df7de6b535c7412d1d5'),
+278127      ('CONTINUACAO054_DEVELOPMENT_20260907_063639_975950', 'produto_de_build.olean', 495, 180288848, '44efc0466d0e084bae3982a8bee3726422ef8d752ac160afa8e56ee021723b96'),
+278128      ('CONTINUACAO054_DEVELOPMENT_20260907_064507_679916', 'produto_de_build.olean', 495, 180288848, '6c4b23e20aaad1f80960317c6fd91ca51ba54773a58385c716f65ea66d6f1666'),
+278129      ('CONTINUACAO054_DEVELOPMENT_20260907_064748_033593', 'produto_de_build.olean', 495, 180288848, '0c546e3d8519ab35f9e3176ab986827665dda9085dc905c6f85d76d54d4ca62e'),
+278130      ('CONTINUACAO054_DEVELOPMENT_20260907_065017_872937', 'produto_de_build.olean', 497, 181235592, 'aa105047fb240159dbcd87f0c354924043ed2ee63a49d2f11e4d2c67333f835e'),
+278131      ('CONTINUACAO055_DEVELOPMENT_20260907_073107_381796', 'produto_de_build.olean', 395, 142418640, 'aebcd2f1372eb1f31f62f494977e967f8695c89e6201f800ff7c8b2c21f405ae'),
+278132      ('CONTINUACAO055_DEVELOPMENT_20260907_074713_943013', 'produto_de_build.olean', 497, 181891952, '751f42caf3838855dcb692ef41445e1849db3b05a8d44c95684c0b3cd9ea3385'),
+278133      ('COORDENADAS_FINITAS_20260909_153310_253904', 'processo:bak', 8, 43875, '444f559780c7c717be8c07901ed2e1c0885e1f1aa5550908a0cec47bde28c2f3'),
+278134      ('COORDENADAS_FINITAS_20260909_153310_253904', 'produto_de_build.ilean', 48, 1246444, '19d052e615b52774e159d301b6ebef406981c959374e1195df691ad6cf2721ab'),
+278135      ('COORDENADAS_FINITAS_20260909_153310_253904', 'produto_de_build.olean', 48, 10208408, '3ff5ba192b37313286e9e603d05b5c3f3dbbaaaa9fa124d4b0855e7d7b4abc72'),
+278136      ('COPIA_INTEGRADA_20260909_112805_465076', 'copia_do_um_py', 2, 19756076, '3c1e9ff142d92c331a665c04d3e9ca3b42eee26e4bc5340cad9cc77c9ccedcd1'),
+278137      ('COPIA_INTEGRADA_20260909_112805_465076', 'produto_de_build.ilean', 9, 982806, '970dca22f471b9e8698621a47c2e82dcd7fda91a5b2245f7f0c2be354fd8d792'),
+278138      ('COPIA_INTEGRADA_20260909_112805_465076', 'produto_de_build.olean', 1075, 421541064, '67be8cb33383a62d494b7f7cb9b980d774afab1cdd92cd42211509fe17158528'),
+278139      ('COPIA_INTEGRADA_20260909_114310_143963', 'copia_do_um_py', 1, 9852172, '8b371772267af1063a1f335947fb5698d83ebf26da5b91f2924ebaaeca6f7129'),
+278140      ('COPIA_INTEGRADA_20260909_114310_143963', 'produto_de_build.ilean', 10, 1022348, '09b674e58f9817daa0030121d9791c1cb9210de567f61b511f3c99a7a793ce55'),
+278141      ('COPIA_INTEGRADA_20260909_114310_143963', 'produto_de_build.olean', 597, 243461744, '36e9375d9fc729dd19d4ec3fc1cef29aeab478d83b1198e35cb4b9f884b2591c'),
+278142      ('COPIA_INTEGRADA_20260909_123143_547568', 'copia_do_um_py', 1, 9852172, '97333812f92fd14b7a32131f4b395fbc640dfa4a911e69748e6504724089913b'),
+278143      ('COPIA_INTEGRADA_20260909_123143_547568', 'produto_de_build.ilean', 17, 1316608, 'dcf66c7c5c3170b64c2c4e4d9cbd5edd497110c2fc06d4af709bdf7b68fcdd1c'),
+278144      ('COPIA_INTEGRADA_20260909_123143_547568', 'produto_de_build.olean', 604, 246033848, '55a4bbcac1132d3bc9a962afb78dc7b5581d12c5dbaab05e33721a38a21b6d1c'),
+278145      ('COPIA_INTEGRADA_20260909_134555_358057', 'copia_do_um_py', 1, 9852172, '88f0861da26115fc8c671d0b076e00aaff249a8ba45ed87fba696c01293e76ca'),
+278146      ('COPIA_INTEGRADA_20260909_134555_358057', 'produto_de_build.ilean', 31, 1851730, 'd6aff4925321f3189417699050446a81fcd16e06cfa5ed52b8b97b58adda2689'),
+278147      ('COPIA_INTEGRADA_20260909_134555_358057', 'produto_de_build.olean', 618, 251778752, 'f6a0b23b2ee995652eeb6e232ba68dbc70c3444e07c35d05eba6616d5e6cff01'),
+278148      ('COPIA_INTEGRADA_20260909_150458_780534', 'copia_do_um_py', 1, 9860115, 'c66e9c2c4852972be0bfef920d538310eee58c9a69b68388a1c036c001934b24'),
+278149      ('COPIA_INTEGRADA_20260909_150458_780534', 'produto_de_build.ilean', 48, 2452920, 'd8eb77c1f1061648b0957a1b0e15f48db22b2e1c2ce733475528a37fd8e7715d'),
+278150      ('COPIA_INTEGRADA_20260909_150458_780534', 'produto_de_build.olean', 636, 260024568, '05d2b2a5ece2f66187980bfc559d58bfb85f4029d0dfaf5b7ca0976b558bdb79'),
+278151      ('COPIA_INTEGRADA_20260909_161645_481582', 'copia_do_um_py', 1, 9860115, 'e67216745f6e737a886df07b2d462bc7b60fda21451ba4ff659a9f369d31689c'),
+278152      ('COPIA_INTEGRADA_20260909_161645_481582', 'produto_de_build.ilean', 27, 837614, 'db8bacea0f0c89f2315e2a0b31fb52c46d11cbd60b55335e7265f81e786776a3'),
+278153      ('COPIA_INTEGRADA_20260909_161645_481582', 'produto_de_build.olean', 615, 251785072, '9f30624e4fa7d0da4f47c0cc17ae1503d9d6884752cf9537bf96cdc4884ada1c'),
+278154      ('COPIA_INTEGRADA_20260909_170914_653192', 'copia_do_um_py', 1, 10445340, 'eaebeb783fd8918f8c611a6a78645cf2739d287e4eb9db32a0cb87e84c18361b'),
+278155      ('COPIA_INTEGRADA_20260909_174634_173402', 'copia_do_um_py', 1, 10512208, 'adeafb6373d8f50af18d5a7248e524abbed8b7b699b914a385c56fe7a21d6163'),
+278156      ('COPIA_INTEGRADA_20260909_192248_937671', 'copia_do_um_py', 1, 10561955, 'c7705e58d532fe638cc7fc847ba2bc3997296bfa555d60a1321571e22b10c007'),
+278157      ('COPIA_INTEGRADA_20260909_203352_868028', 'copia_do_um_py', 1, 10631220, 'c8c909164f12a28d03f078be283245c42f648820ac9239a332982529251de602'),
+278158      ('COPIA_INTEGRADA_20260909_211425_406523', 'copia_do_um_py', 1, 10722738, 'f72bc89e6df7ed106f8a90d09b25c2e20010caeeabced58917e823731681e824'),
+278159      ('COVARIANCIA_PREPARACAO_20260909_131114_393260', 'produto_de_build.ilean', 3, 79436, 'e669ef6a1687b31b35b9672900832327f012a6168f1ae7d8d842d7618cdd3e90'),
+278160      ('COVARIANCIA_PREPARACAO_20260909_131114_393260', 'produto_de_build.olean', 3, 862728, '99758fdafc31f7cde3432cf30bf0aaa6cbe911cd34c9cd2476b0e2119740ef33'),
+278161      ('COVARIANTIZACAO_SUAVE_071_20260910_001058_826723', 'processo:bak', 1, 9574, 'f815b1342c30302e2e20e3bc794c2455ad65257bdc4964ab76a26da5f6053407'),
+278162      ('CURVED_CONNECTION_20260909_124927_233677', 'processo:bak', 6, 73762, '29e90bdc43b670e1e12bf02d4af51fc3c46ca5c7cbc1d1475af7ebba1de25d95'),
+278163      ('CURVED_CONNECTION_20260909_124927_233677', 'produto_de_build.ilean', 4, 84762, '2928fccde72fbfc49a6da95321ac7a8cfcdb857a2807cd4a2b39fdfe52b464c3'),
+278164      ('CURVED_CONNECTION_20260909_124927_233677', 'produto_de_build.olean', 4, 1147024, '4a45b3a3ef77320e6b4a49eb383a52dfa3c345259ebe122d726aeea3b0dccdda'),
+278165      ('DEDUCAO_GEOMETRICA_20260908_160953_473097', 'processo:bak', 6, 46390, '15bc277895c547c07ba8d0d9aa703a699032f485ff4cc0e59d436615e3632289'),
+278166      ('DEDUCAO_GEOMETRICA_20260908_160953_473097', 'produto_de_build.ilean', 15, 322487, '1dcd7700b1e4bb83002d0bff87fbe8674ba3bd2e3d715583bf815985edec4e9b'),
+278167      ('DEDUCAO_GEOMETRICA_20260908_160953_473097', 'produto_de_build.olean', 15, 4347064, '6aa1d849603748007aa16f2829559f7d23b9a7a59910d8ad7abea90bc30d681a'),
+278168      ('DEPENDENCIAS_CE_077_20260910', 'vendorizado', 1666, 28902364, 'db02cb1e0cc777e5b7b6c6edb15d7d061932d52e85f6e4fb13509167936d8c3d'),
+278169      ('DERIVADA_LIMITE_COCICLO_20260909_155045_687120', 'processo:bak', 3, 9151, 'bdbbe0b9a7e9673f09d25eeeb52dca6cccf84e1128c4273493c65022756c202c'),
+278170      ('DERIVADA_LIMITE_COCICLO_20260909_155045_687120', 'produto_de_build.ilean', 6, 38863, '732f1d6d44537976aa2eef608fb05779a5a337ad74270d141a92f75b42072a5c'),
+278171      ('DERIVADA_LIMITE_COCICLO_20260909_155045_687120', 'produto_de_build.olean', 6, 845768, '6234ca10099c6c7c59e33f8bedd30d2d34fc7036207f49113a4b514f60cd3b52'),
+278172      ('DETECTOR_IMPAR_WEYL_QUADRATICO_081_20260910_044754_4983199', 'binario_ou_outro.pending', 1, 15004, '934c3dc97a9afb9b26de6f97f9c6dda48e43a23c357724e77b6e4c761a503202'),
+278173      ('DEV049_ROOT_20260907_020924_001142', 'produto_de_build.olean', 1, 541896, '70c3648326274eacd27936e55915cf04d61f9484640523f297b7106a385d08b4'),
+278174      ('DEV049_WRAPPER_FAST_20260907_022822_229932', 'produto_de_build.olean', 6, 1898928, '22a8ff90dca368f04f1ea2958a67ff024bb8376f385622a0c2cfd8736672a1b8'),
+278175      ('DEZ_LIMITES_GIBBS_20260909_210949_299699', 'processo:bak', 1, 1845, 'fa098029e26985d562dfe93a9bf76bbe8c85596573b48c0eca7b2ef952b500a0'),
+278176      ('DEZ_LIMITES_GIBBS_20260909_210949_299699', 'produto_de_build.ilean', 6, 119989, 'f9cad2e7111874fd42a20d55234f79391a18c102a338c7c6d01b013c22efe17d'),
+278177      ('DEZ_LIMITES_GIBBS_20260909_210949_299699', 'produto_de_build.olean', 6, 1449104, 'e589181d1a90e2d83dbbe347507f61a9a2bc9ab496d046dfd9509555bcdeb765'),
+278178      ('DIAMANTE_MODULAR_20260916', 'processo:attempts', 105, 88256, 'bcb7a28623da87c87f1b08aa198d17b8a1e19e1726d0df11894f787bb01396d7'),
+278179      ('DINAMICA_EXTENSIVA_DEMONSTRACAO_20260909_1813', 'binario_ou_outro.pdf', 1, 109779, '7da8890e28f1f1e85881bde87ccc491052941ad91f778fc45e49050cb5d7940f'),
+278180      ('DINAMICA_EXTENSIVA_DEMONSTRACAO_20260909_1813', 'binario_ou_outro.png', 23, 4599284, '75466928b72c3c56759ebc14aed12b9a11cfc812753464954f0997f307630a0e'),
+278181      ('DINAMICA_EXTENSIVA_DEMONSTRACAO_20260909_1813', 'processo:bak', 11, 295581, '029c4d9abc4a4b62827633fae825b5bf0eff19c75bbaf355009c5411f5d27faa'),
+278182      ('DINAMICA_MODULAR_PERTURBADA_20260909_155658_929243', 'processo:bak', 2, 12404, '5e48dd8179586f0862242e72bc2cecaf1088e356aadd603b7df18c9bedf46428'),
+278183      ('DINAMICA_MODULAR_PERTURBADA_20260909_155658_929243', 'produto_de_build.ilean', 35, 977306, '69f31f27a1eadb369ef3e37649831a9047b1cd2d78d4e1a9b7400c52080e15e7'),
+278184      ('DINAMICA_MODULAR_PERTURBADA_20260909_155658_929243', 'produto_de_build.olean', 35, 11497864, '3fe5227ad56c80fbb66f032437be5745119436d522c14588d3b7339846ccd913'),
+278185      ('DUHAMEL_UNITARIO_20260909_153247_640286', 'processo:bak', 12, 84331, 'f7404493b52b210c4b06aae59b9270c21e4f226982fc0843594fb2150af465e8'),
+278186      ('DUHAMEL_UNITARIO_20260909_153247_640286', 'produto_de_build.ilean', 69, 1725265, 'df3c4773fda86ad9af03ed8570240bf4cea580efdeaafa0d3d8eaf5ee014b184'),
+278187      ('DUHAMEL_UNITARIO_20260909_153247_640286', 'produto_de_build.olean', 69, 22149704, '5bbeaef668b266deedc0ebaccb8948ec5ab9aaea2fd4242a23a5cc4171a4f367'),
+278188      ('EINSTEIN_VARIACAO_METRICA_20260909_143814_961452', 'processo:bak', 3, 11372, 'a06a2997a204eedc4e776ff2c95eafea86511e25d3abf350fc9f22162f91d300'),
+278189      ('EINSTEIN_VARIACAO_METRICA_20260909_143814_961452', 'produto_de_build.ilean', 20, 566392, '5df624f317b7e0784d3f865ba933fed50fa1bbfd755cb6567afc2c77e242de23'),
+278190      ('EINSTEIN_VARIACAO_METRICA_20260909_143814_961452', 'produto_de_build.olean', 20, 6696720, 'd5d2be6604ca92582359b6a5f012197dc5653d1c965bb1993e1734956b2eb29c'),
+278191      ('ENTRELACAMENTO_SELETOR_20260909_172718_478310', 'processo:bak', 6, 56114, '542171bf377890de45fe90bf86152b49812415bc9284c21984eee9a4b7ccd8ca'),
+278192      ('ENTRELACAMENTO_SELETOR_20260909_172718_478310', 'produto_de_build.ilean', 7, 200118, 'e5996fe230b0313365d2a693eddb092ac7d2c33e6cc768ecf794fbc8ef78b554'),
+278193      ('ENTRELACAMENTO_SELETOR_20260909_172718_478310', 'produto_de_build.olean', 7, 3594472, 'c265e63ba6cfc24404670497eb35d2f8c73a280d24b54fda75be7e4bd55e01c0'),
+278194      ('ERRO_RECONSTRUCAO_FINITA_20260909', 'processo:bak', 7, 38461, '2bdd386c0c756aefa9016b23d5dc2c438057657baf2ef01f02c09066a576c060'),
+278195      ('ERRO_RECONSTRUCAO_FINITA_20260909', 'produto_de_build.ilean', 16, 218182, 'fd21f11c2e74964dfb8672ea494d1bc6875ebf251a545b93e7b8e60b6a8f5f9b'),
+278196      ('ERRO_RECONSTRUCAO_FINITA_20260909', 'produto_de_build.olean', 16, 5662744, '09f507ef7db86e57bd86e918c25f20fd07828fa89586572f61039db6cf8e2bbd'),
+278197      ('ESTABILIDADE_CARATER_GLOBAL_20260909_193729_5618013', 'processo:bak', 1, 9225, '1bc1a739e736d591a98ed04a6766dce3dfdb07ceedf3293dbd1411835597cd9b'),
+278198      ('ESTADO_ARAKI_20260909', 'binario_ou_outro.png', 6, 1036390, '05b6babbc9c95ab08f650246ccedb939500de4d39efb587b3e90f52470818e9c'),
+278199      ('ESTADO_ARAKI_20260909', 'processo:bak', 3, 10462, '050a5ae690e2f6ab51acdc670fe1a24e76d11eeb1ef24a71660e9101938f5150'),
+278200      ('ESTADO_ARAKI_20260909', 'produto_de_build.ilean', 75, 1819478, '3de7dbd567928922262951fd7e77b92fba0533f9ce9d064c6bd7277c37c3885c'),
+278201      ('ESTADO_ARAKI_20260909', 'produto_de_build.olean', 75, 23706952, '910307a1d864813f3310a9c8af80230e4d0a7b06d3a9d350222ee5bce5b20c07'),
+278202      ('ESTADO_REGISTRO_PROB_20260909_121641_954475', 'processo:bak', 1, 6007, 'f6df1997963f7de596cab5c333b24d1f45c786a7edac79eb63d5248f9fddf2df'),
+278203      ('ESTADO_REGISTRO_PROB_20260909_121641_954475', 'produto_de_build.ilean', 4, 123892, '99b97ecb0210a13a27dc97efb4961dd822a442296b5d905adfc6c928e2b46b84'),
+278204      ('ESTADO_REGISTRO_PROB_20260909_121641_954475', 'produto_de_build.olean', 4, 1148936, 'ba76ef5c3f2516d1f4ecefb20635d66f054605d443685b933a460db091dd4252'),
+278205      ('ESTADO_RESPOSTA_SELETOR_ARAKI_20260909_173508_109929', 'binario_ou_outro.png', 2, 361894, '3f1d9f3eee94fb5e282640dce6bb44d710531fb0c9c2b53b8c1141174567c716'),
+278206      ('EXPECTATIVA_RENORMALIZADA_20260909_205808_979024', 'processo:bak', 2, 13383, '2a74d56b72f56b718735bbe2a4add11ba622a25b7b2a35ed111b6165d6ce9f15'),
+278207      ('EXPECTATIVA_RENORMALIZADA_20260909_205808_979024', 'produto_de_build.ilean', 2, 27323, '6f72d72e4559f75e20ef94ca9e63695ac174139645cd1c95e9266a4334982040'),
+278208      ('EXPECTATIVA_RENORMALIZADA_20260909_205808_979024', 'produto_de_build.olean', 2, 622560, 'c8a6e3236e72cee31a4b87d4e86d0e1d0d39ed473e24150f41fd3e0ad640e6e5'),
+278209      ('FASE_CENTRAL_20260909_165421_701211', 'processo:bak', 3, 19233, '2cc1f916d32438512af708b599c12651a4e6e2b0f98afa204268304bb1453ab0'),
+278210      ('FASE_CENTRAL_20260909_165421_701211', 'produto_de_build.ilean', 2, 26616, 'a8535124e3d8b0a58bd92f98d71db7fae825a162258751279477bca675d1e5d3'),
+278211      ('FASE_CENTRAL_20260909_165421_701211', 'produto_de_build.olean', 2, 493384, '72af6e1a5617c5824b29a31771972ef39d034d284ba8198baa92fd1caa66009c'),
+278212      ('FINITUDE_POTENCIA_E_ML_078_20260910_032141_4248196', 'binario_ou_outro.pending', 1, 20157, '27b508eed8710e658e171f211b66b121b22b3df4035e5eec02f56295fc47cc0a'),
+278213      ('FISHER_TENSOR_20260909_120757_505197', 'processo:bak', 2, 20603, 'ab09cdc581c50741fa4c331285a702b66df30212ab9bfb2e54e07bb23f6c2901'),
+278214      ('FISHER_TENSOR_20260909_120757_505197', 'produto_de_build.ilean', 2, 43972, '39f7a6ef936c0f63244983654497a420a13d69c1ef5999baa233fad939d2f75f'),
+278215      ('FISHER_TENSOR_20260909_120757_505197', 'produto_de_build.olean', 2, 465384, 'e1d70fd282ba61630f2eb2cd3cd3e19d08b7620dc033a791107896f65af96d96'),
+278216      ('FONTES_COVETORIAIS_FINITAS_20260909_125221_586604', 'processo:bak', 2, 25368, '1b7152289d8a54ea43a0bbf7eca65f493266ae2007dac2219c10c1d11cc417c0'),
+278217      ('FONTES_COVETORIAIS_FINITAS_20260909_125221_586604', 'produto_de_build.ilean', 2, 39455, 'ae6112cfa3193b10307c62801ae9397713ed87cb6ac539980ee3082a8cf5fb8a'),
+278218      ('FONTES_COVETORIAIS_FINITAS_20260909_125221_586604', 'produto_de_build.olean', 2, 391792, '91b39d4ed8331fcf949df7fde33aa31e295fc9b23a599247fd90da50720a2d6a'),
+278219      ('GENERAL_LINEARIZED_20260909_115828_623341', 'processo:bak', 3, 14145, 'f270ecf1fa5856f590d1654ad6a49fca9b4295bd76c4a5b672d35dce75a35c1e'),
+278220      ('GENERAL_LINEARIZED_20260909_115828_623341', 'produto_de_build.ilean', 2, 34684, '988d7ffbd50ecef6319991bf96a9714f4548b0ac5cff9180caf674c353a24dc6'),
+278221      ('GENERAL_LINEARIZED_20260909_115828_623341', 'produto_de_build.olean', 2, 279136, 'd4ac40e24a656b24f4158de7353db1d3dc2dd28ea5c9ad6d0bed7e3a51e365fc'),
+278222      ('GIBBS_FISHER_DOS_MESMOS_P_20260909_201158_769820', 'processo:bak', 1, 6963, '9acf5f9269b3a868b788e049fc0ddc9858733a49302a16aeaf1316ef302d7dd4'),
+278223      ('GIBBS_FISHER_DOS_MESMOS_P_20260909_201158_769820', 'produto_de_build.ilean', 4, 132717, '5f6c83b200b634a3eedcb3a301c3dcd3ab1dc8fdc6dc34eaba19dfe9d2b67275'),
+278224      ('GIBBS_FISHER_DOS_MESMOS_P_20260909_201158_769820', 'produto_de_build.olean', 4, 1341712, 'd73241bcee48050a88e6fffe6ae34c003bb2281dcd1282f23acf9ad710ba1698'),
+278225      ('GIBBS_RELOGIO_ASSINADO_20260909', 'processo:bak', 4, 31486, 'e0f700b0aa72540395bae37e7c30483a83bfcbb8835fad66897a5a7b76567fa7'),
+278226      ('GIBBS_RELOGIO_ASSINADO_20260909', 'produto_de_build.ilean', 9, 177000, 'c197841973f321c8c9408d3165dc5f020981ca0080868010e2d9da421b837094'),
+278227      ('GIBBS_RELOGIO_ASSINADO_20260909', 'produto_de_build.olean', 9, 2188176, 'a27f1f78dac6dad128aea718a5cd2cebf1593cb36fce95e7d9f8497417f994a5'),
+278228      ('GRAVITACAO_PREPARACAO_CONJUNTA_20260909_130648_464389', 'processo:bak', 2, 28943, 'a794cd1be88e9ea063129ffd8f897c6dc28f353a4181fe62f5044e6d7beaa83d'),
+278229      ('GRAVITACAO_PREPARACAO_CONJUNTA_20260909_130648_464389', 'produto_de_build.ilean', 14, 512925, '8eca80f4a98b9e69bcc3fdf7017ef1a5b10a133f29111b6716d394867a1665ed'),
+278230      ('GRAVITACAO_PREPARACAO_CONJUNTA_20260909_130648_464389', 'produto_de_build.olean', 14, 4938992, '848c8933a7fca5966a79c26859511c5c6b82ce9be1740fac6ed209bcb6b9423e'),
+278231      ('HABITANTE_CURVO_SIGMA_20260909_202000', 'processo:bak', 2, 19298, '2264b120a400abccd6b94e3cad7f3c61c2e0506bb92a8eb25833257737fb0b52'),
+278232      ('HAMILTONIANO_MODULAR_FINITO_20260909_153743_672430', 'processo:bak', 3, 25418, 'fff60a3efdb8fdaaf1c406e19080430df0bb0c1fdf9a3b616da6397960453f8f'),
 ````

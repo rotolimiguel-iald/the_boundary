@@ -4,11 +4,15 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A conexão sai dos estados   [TGLExt — v421]
+# A conexão sai dos estados
 
-`AParedeDoTransporte` mostrou que uma perna de estado em cada ponto não decide o transporte. Aqui o dado é outro: UMA família
-de estados `x ↦ ρ(x) = e^{−K(x)}`, `K(x) = Σ_A X^A(x) P_A`, com todos os relógios na mesma álgebra, e uma forma simétrica `B`
-no espaço dos relógios. A regra de transporte deixa de ser hipótese: transportar é ir ao relógio tangente mais próximo.
+Em `AParedeDoTransporte`, uma perna de estado em cada ponto não decide o transporte. Aqui o dado é
+outro: uma aplicação lisa `X : ℝ⁴ → ℝ^ι` num aberto `U` e uma forma simétrica `B` em `ℝ^ι`, com
+`G` lisa e `G·g = 1` para a métrica lida `g = Jᵀ B J`. Leitura [INPUT/ONTO]: `X^A(x)` são as
+componentes do relógio `K(x) = Σ_A X^A(x) P_A` de UMA família de estados `x ↦ ρ(x) = e^{−K(x)}`,
+com todos os relógios na mesma álgebra; os enunciados são sobre `X` e `B`. A regra de transporte é
+uma definição: a projeção, por `B`, sobre os relógios tangentes. [KNOWN]: a métrica e a conexão
+induzidas por uma imersão num espaço plano com forma `B`, e a equação de Gauss.
 
 * `metrica B X = Jᵀ B J` (com `J = ∂X`), `conexaoDosEstados B X G` (o pé da variação do relógio tangente): definições.
 * ★★★ `o_pe_e_o_unico_ortogonal`, `o_pe_e_o_mais_proximo`: a regra é a do relógio mais próximo.

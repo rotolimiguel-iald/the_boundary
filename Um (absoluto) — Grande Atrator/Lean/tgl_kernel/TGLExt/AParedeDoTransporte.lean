@@ -6,7 +6,7 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A parede do transporte: o que o cociclo sozinho não dá   [TGLExt — v421]
+# A parede do transporte: o que o cociclo sozinho não dá
 
 Os teoremas da torção e da curvatura usam dois dados: os estados das pernas e a regra que transporta uma perna de um ponto
 ao vizinho. Este módulo mostra que o segundo não sai do primeiro, e isola a hipótese que o fixa.
@@ -16,8 +16,9 @@ ao vizinho. Este módulo mostra que o segundo não sai do primeiro, e isola a hi
 * ★★★★★ `os_mesmos_estados_duas_geometrias`: a mesma tétrada e os mesmos estados admitem duas conexões suaves de Lorentz: numa
   tudo é torção e a 2ª ordem é zero; na outra a 1ª ordem é zero e a 2ª é o Riemann da métrica.
 * ★★★★★ `os_estados_sozinhos_nao_decidem`: onde o Riemann não é zero, nenhuma leitura só dos estados é a curvatura.
-* ★★★★★ `a_primeira_ordem_nula_fixa_o_transporte`: a hipótese que falta é a regra de transporte, e «1ª ordem nula» a fixa: a
-  conexão é a de spin da tétrada, e só ela.
+* ★★★★★ `a_primeira_ordem_nula_fixa_o_transporte`: a hipótese que falta é a regra de transporte, e
+  a 1ª ordem nula a fixa: entre as conexões de Lorentz, a conexão é a de spin da tétrada, e só
+  ela.
 * ★★★★ `as_duas_ordens_sao_livres`: todo par (torção, curvatura) num ponto é realizado; uma ordem não dá a outra.
 * ★★★★ `a_volta_fecha_em_alguma_geometria`: o fecho em `±t` de `AsDuasOrdensNoTempoModular` acontece.
 * ★★★★ `a_escala_dos_relogios_e_a_torcao_tracial`: reescalar os relógios por `√F` sem mudar o transporte dá, na 1ª ordem, a

@@ -4,14 +4,17 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# Toda métrica vem de uma família de estados   [TGLExt — v421]
+# Toda métrica vem de uma família de estados
 
-`AConexaoSaiDosEstados` leva cada família de relógios a uma métrica. Aqui está a volta, sem perda e sem equação a resolver:
+`AConexaoSaiDosEstados` leva cada família de relógios a uma métrica. Aqui está a volta, sem perda e
+sem equação a resolver. Leitura [INPUT/ONTO]: que os `relogiosDe g` sejam relógios de estados é
+leitura; os enunciados são sobre a aplicação `relogiosDe g : ℝ⁴ → ℝ^Indice` e a forma `forma`:
 `um_modo` (`d(a cos θ)² + d(a sen θ)² − da² = a² dθ²`) dá, para cada componente de `g`, três relógios de sinal `±1`.
 
 * `Indice` (finito), `forma` (diagonal `±1`), `relogiosDe g`: definições explícitas.
 * ★★★★★ `a_metrica_dos_relogios`: toda métrica suave simétrica, de qualquer assinatura, é exatamente a dessa família.
-* ★★★★★ `toda_geometria_sai_de_uma_familia`: a conexão e a curvatura dos estados são as de Levi-Civita de `g`.
+* ★★★★★ `toda_geometria_sai_de_uma_familia`: para `g` invertível, a conexão e a curvatura dos
+  estados são as de Levi-Civita de `g`.
 * ★★★★★ `a_geometria_da_tetrada_sai_de_uma_familia`: o mesmo com a `frameLeviCivita` do kernel, para toda tétrada suave.
 
 ## Estatuto

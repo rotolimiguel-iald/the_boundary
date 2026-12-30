@@ -1,566 +1,421 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 272 de 484 · reading edition, part 272 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 272 de 542 · reading edition, part 272 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 255.444 a 255.997 do um.py; bytes [56745097, 57772121) da fonte (o original exato desta faixa: `curl -L -r 56745097-57772120 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_bench_archive_v361` (l. 255.502), `prove_v361_consumers_summary` (l. 255.564), `_BENCH_NUMERIC_JOBS` (l. 255.601), `_BENCH_NUMERIC_META` (l. 255.614), `_bench_corpus_bytes` (l. 255.617), `_bench_json_leaves` (l. 255.630), `prove_bench_numerical_reproduction` (l. 255.643), `_v361_pinch` (l. 255.739), `_v361_herm_fn` (l. 255.746), `_v361_flow` (l. 255.751), `_recognition_reading_modes` (l. 255.756), `_cocycle_diamond_remainder_consumer` (l. 255.829) e mais 1
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 269.363 a 269.771 do um.py; bytes [55693427, 55770488) da fonte (o original exato desta faixa: `curl -L -r 55693427-55770487 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0271.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0273.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0272.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-255444      ...,  # [EMBUTIDO] pedaço 317 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255445      ...,  # [EMBUTIDO] pedaço 318 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255446      ...,  # [EMBUTIDO] pedaço 319 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255447      ...,  # [EMBUTIDO] pedaço 320 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255448      ...,  # [EMBUTIDO] pedaço 321 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255449      ...,  # [EMBUTIDO] pedaço 322 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255450      ...,  # [EMBUTIDO] pedaço 323 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255451      ...,  # [EMBUTIDO] pedaço 324 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255452      ...,  # [EMBUTIDO] pedaço 325 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255453      ...,  # [EMBUTIDO] pedaço 326 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255454      ...,  # [EMBUTIDO] pedaço 327 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255455      ...,  # [EMBUTIDO] pedaço 328 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255456      ...,  # [EMBUTIDO] pedaço 329 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255457      ...,  # [EMBUTIDO] pedaço 330 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255458      ...,  # [EMBUTIDO] pedaço 331 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255459      ...,  # [EMBUTIDO] pedaço 332 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255460      ...,  # [EMBUTIDO] pedaço 333 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255461      ...,  # [EMBUTIDO] pedaço 334 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255462      ...,  # [EMBUTIDO] pedaço 335 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255463      ...,  # [EMBUTIDO] pedaço 336 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255464      ...,  # [EMBUTIDO] pedaço 337 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255465      ...,  # [EMBUTIDO] pedaço 338 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255466      ...,  # [EMBUTIDO] pedaço 339 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255467      ...,  # [EMBUTIDO] pedaço 340 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255468      ...,  # [EMBUTIDO] pedaço 341 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255469      ...,  # [EMBUTIDO] pedaço 342 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255470      ...,  # [EMBUTIDO] pedaço 343 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255471      ...,  # [EMBUTIDO] pedaço 344 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255472      ...,  # [EMBUTIDO] pedaço 345 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255473      ...,  # [EMBUTIDO] pedaço 346 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255474      ...,  # [EMBUTIDO] pedaço 347 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255475      ...,  # [EMBUTIDO] pedaço 348 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255476      ...,  # [EMBUTIDO] pedaço 349 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255477      ...,  # [EMBUTIDO] pedaço 350 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255478      ...,  # [EMBUTIDO] pedaço 351 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255479      ...,  # [EMBUTIDO] pedaço 352 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255480      ...,  # [EMBUTIDO] pedaço 353 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255481      ...,  # [EMBUTIDO] pedaço 354 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255482      ...,  # [EMBUTIDO] pedaço 355 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255483      ...,  # [EMBUTIDO] pedaço 356 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255484      ...,  # [EMBUTIDO] pedaço 357 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255485      ...,  # [EMBUTIDO] pedaço 358 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255486      ...,  # [EMBUTIDO] pedaço 359 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255487      ...,  # [EMBUTIDO] pedaço 360 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255488      ...,  # [EMBUTIDO] pedaço 361 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255489      ...,  # [EMBUTIDO] pedaço 362 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255490      ...,  # [EMBUTIDO] pedaço 363 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255491      ...,  # [EMBUTIDO] pedaço 364 de 364 do pacote xz da bancada v361 (base64; 13.992 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
-255492  ]
-255493  
-255494  # ====================== v361: TUDO ENTRA (parte 2) -- o complemento do corpus da bancada ======================
-255495  # A v360 embutiu a palavra escrita da bancada alcancada pelas entregas do tunel. A medicao da arvore inteira da pasta da bancada mostrou
-255496  # conteudo textual unico ainda fora (relatorios e pareceres, fontes TeX, scripts, fontes Lean de desenvolvimento e revisao, registros e
-255497  # logs pequenos). A v361 o embute num arquivo LZMA solido, com indice (caminho, deslocamento, tamanho, sha256, classe); cada arquivo e'
-255498  # conferido e materializado em bancada_corpus/ junto do corpus da v360. O que passa do limite de texto entra como registro com sha256;
-255499  # binarios, produtos de build, dependencias vendorizadas, processo (.bak, attempts) e copias do um.py entram como grupos agregados por pasta
-255500  # (arquivos, bytes e sha256 da listagem); conteudo identico ao ja embutido entra como contagem de duplicatas. O material privado do
-255501  # operador fica fora por regra, registrado so por contagem. Estatuto: registro e reproducao, nao prova nova; nada move gate ou bandeira.
-255502  def prove_bench_archive_v361(ONE):
-255503      """v361 -- o complemento do corpus da bancada [ADITIVO; nao gateia 1=1; fora do contorno]."""
-255504      import lzma as _lz, base64 as _b64
-255505      t0 = time.time(); root = os.path.join(BASE, "bancada_corpus"); bad = []; written = 0; unchanged = 0
-255506      comp = _b64.b64decode("".join(_EMBEDDED_BENCH_ARCHIVE_V361))
-255507      xz_ok = hashlib.sha256(comp).hexdigest() == _BENCH_ARCHIVE_V361_META["xz_sha256"]
-255508      blob = _lz.decompress(comp) if xz_ok else b""
-255509      by_class = {}; by_top = {}; pos = 0; contiguous = True
-255510      v360_paths = set(r[0] for r in _BENCH_CORPUS_REGISTER)
-255511      collisions = 0
-255512      for pth, off, ln, h, cls in _BENCH_ARCHIVE_V361_INDEX:
-255513          if off != pos:
-255514              contiguous = False
-255515          pos = off + ln
-255516          data = blob[off:off + ln]
-255517          if len(data) != ln or hashlib.sha256(data).hexdigest() != h:
-255518              bad.append(pth); continue
-255519          if pth in v360_paths:
-255520              collisions += 1
-255521          dst = os.path.abspath(os.path.join(root, *pth.split("/")))
-255522          if os.name == "nt":
-255523              dst = chr(92) * 2 + "?" + chr(92) + dst
-255524          try:
-255525              same = os.path.isfile(dst) and os.path.getsize(dst) == ln and hashlib.sha256(open(dst, "rb").read()).hexdigest() == h
-255526              if not same:
-255527                  os.makedirs(os.path.dirname(dst), exist_ok=True); tmp = dst + ".tmp"
-255528                  with open(tmp, "wb") as fh:
-255529                      fh.write(data)
-255530                  os.replace(tmp, dst); written += 1
-255531              else:
-255532                  unchanged += 1
-255533          except OSError as e:
-255534              bad.append("%s (escrita: %s)" % (pth, e))
-255535          by_class.setdefault(cls, [0, 0]); by_class[cls][0] += 1; by_class[cls][1] += ln
-255536          top = pth.split("/")[0] if "/" in pth else "(raiz)"
-255537          by_top.setdefault(top, [0, 0]); by_top[top][0] += 1; by_top[top][1] += ln
-255538      n_idx = len(_BENCH_ARCHIVE_V361_INDEX); n_ok = n_idx - len([b for b in bad if "escrita" not in b])
-255539      m = _BENCH_ARCHIVE_V361_META
-255540      n_agg = sum(a[2] for a in _BENCH_ARCHIVE_V361_AGGREGATES); n_dup = sum(d[1] for d in _BENCH_ARCHIVE_V361_DUPLICATES)
-255541      total_declared = m["cobertos_v360"] + n_idx + len(_BENCH_ARCHIVE_V361_REGISTER) + n_agg + n_dup + _BENCH_ARCHIVE_V361_PRIVATE["arquivos"]
-255542      checks = [("o arquivo LZMA confere o sha256 do congelamento", xz_ok),
-255543                ("todo item do indice confere tamanho e sha256 e o indice cobre o arquivo sem buraco nem sobreposicao", not bad and contiguous and pos == len(blob)),
-255544                ("nenhum caminho do complemento repete um caminho do corpus da v360", collisions == 0),
-255545                ("materializacao em bancada_corpus/ sem falha de escrita", not any("escrita" in b for b in bad)),
-255546                ("a contabilidade da arvore fecha: coberto v360 + arquivo + registro + agregados + duplicatas + privado = arvore medida", total_declared == m["arvore_arquivos"]),
-255547                ("o material privado do operador fica fora por regra (so contagem, sem nome nem conteudo)", _BENCH_ARCHIVE_V361_PRIVATE.get("pastas") == 2 and "nome" not in _BENCH_ARCHIVE_V361_PRIVATE)]
-255548      all_v = all(v for _, v in checks)
-255549      return {"meta": dict(m), "n_archive_files": n_idx, "n_archive_verified": n_ok, "archive_raw_bytes": len(blob), "archive_xz_bytes": len(comp),
-255550              "materialized_written": written, "materialized_unchanged": unchanged, "root": root,
-255551              "by_class": {k: {"files": v[0], "bytes": v[1]} for k, v in sorted(by_class.items())},
-255552              "by_folder": {k: {"files": v[0], "bytes": v[1]} for k, v in sorted(by_top.items())},
-255553              "n_recorded_by_hash": len(_BENCH_ARCHIVE_V361_REGISTER),
-255554              "recorded_reasons": sorted(set(r[3].split(":")[0] + ":" + r[3].split(":")[1].split("_acima")[0] for r in _BENCH_ARCHIVE_V361_REGISTER)),
-255555              "aggregate_groups": len(_BENCH_ARCHIVE_V361_AGGREGATES), "aggregate_files": n_agg, "aggregate_bytes": sum(a[3] for a in _BENCH_ARCHIVE_V361_AGGREGATES),
-255556              "duplicates": [{"class": d[0], "files": d[1], "bytes": d[2]} for d in _BENCH_ARCHIVE_V361_DUPLICATES], "duplicate_files": n_dup,
-255557              "private_by_rule": dict(_BENCH_ARCHIVE_V361_PRIVATE), "tree_files_declared": total_declared,
-255558              "failures": bad[:20], "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
-255559              "runtime_s": round(time.time() - t0, 3),
-255560              "verdict": ("TGL_BENCH_ARCHIVE_V361__%d_FILES_VERIFIED_BY_SHA256__%d_RECORDED_BY_HASH__%d_AGGREGATE_GROUPS__TREE_ACCOUNTED_%d_FILES__PRIVATE_OPERATOR_MATERIAL_EXCLUDED_BY_RULE__GATE_UNTOUCHED"
-255561                          % (n_ok, len(_BENCH_ARCHIVE_V361_REGISTER), len(_BENCH_ARCHIVE_V361_AGGREGATES), total_declared)) if all_v else "TGL_BENCH_ARCHIVE_V361_NOT_SEALED_THIS_RUN"}
-255562  
-255563  
-255564  def prove_v361_consumers_summary(core):
-255565      """v361 -- le os consumidores pedidos pela bancada ja executados nesta rodada (motor de reconhecimento e cociclo) e confere as ancoras
-255566      do kernel no relatorio de axiomas. Nao recalcula nada: so le o core (a ordem importa)."""
-255567      kf = core.get("kernel_formalization") or {}; rep = kf.get("axiom_report") or {}; trio = {"propext", "Classical.choice", "Quot.sound"}
-255568      dc = core.get("decision_commutation") or {}; rm = ((dc.get("recognition_dephasing") or {}).get("reading_modes") or {})
-255569      cc = core.get("cocycle_to_einstein") or {}; dr = cc.get("diamond_remainder") or {}
-255570      anchors = sorted(set((rm.get("modes", {}).get("FULL_MODULAR_SPECTRAL", {}).get("kernel_anchors") or [])
-255571                           + (rm.get("modes", {}).get("LAST_SITE_PRODUCT_READING", {}).get("kernel_anchors") or [])
-255572                           + [rm.get("control_kernel_anchor", "")] + (dr.get("kernel_anchors") or []) + ["ModularDephasingBridge.generator_bridge_iff"]) - {""})
-255573      anchor_ok = {n: (isinstance(rep.get(n), list) and set(rep.get(n)) <= trio) for n in anchors}
-255574      checks = [("motor de reconhecimento: os dois modos de leitura distintos e verificados (gerador Gamma(E - id) intacto)", rm.get("all_verified") is True),
-255575                ("o veredito do motor de reconhecimento segue selado", str(dc.get("verdict", "")).startswith("TGL_DECISION_IS_COMMUTATION")),
-255576                ("cociclo: R = -h_ab na convencao a = vacuo, b = referencia; a igualdade de fluxos consumida pelo cociclo de Connes", dr.get("all_verified") is True),
-255577                ("o veredito do cociclo segue o mesmo", cc.get("verdict") == "COCYCLE_TO_G_MUNU_COMPOSED_WITH_DECLARED_STATUTE"),
-255578                ("ancoras do kernel no relatorio de axiomas, no trio (%d)" % len(anchors), bool(anchors) and all(anchor_ok.values())),
-255579                ("a identificacao regional fisica fica [OPEN] com o seu fornecedor", "[OPEN]" in str(dr.get("physical_identification", "")))]
-255580      all_v = all(v for _, v in checks)
-255581      lsp = (rm.get("modes", {}).get("LAST_SITE_PRODUCT_READING", {}).get("instances") or [])
-255582      return {"anchors": anchor_ok, "checks": checks, "all_verified": all_v,
-255583              "reading_modes_max_flow_equality": max([i.get("flow_equality_on_image", 1.0) for i in lsp] or [1.0]),
-255584              "diamond_max_cocycle_relation": max([i.get("cocycle_relation_on_image", 1.0) for i in (dr.get("instances") or [])] or [1.0]),
-255585              "torsion_errata_beside": ("A obrigacao de torcao medida na v360 fica corrigida AO LADO: o cociclo ja declara T^TGL = T^matter + T^{partial,beta} + "
-255586                                        "T^{torsion/diss} com a geometria Levi-Civita; pela equivalencia de Einstein-Cartan [KNOWN] a torcao algebrica pode ir "
-255587                                        "para o lado da fonte. A obrigacao e' o FORNECEDOR de T^{torsion/diss} a partir de K_beta, ou H2 com torcao; nenhuma das "
-255588                                        "duas esta no kernel hoje [OPEN]."),
-255589              "does_not_gate_core": True, "in_contour_roster_v314": False,
-255590              "verdict": ("TGL_V361_BENCH_CONSUMERS__TWO_READING_MODES_DISTINCT__DIAMOND_REMAINDER_CONSUMED_BY_COCYCLE__KERNEL_ANCHORS_%d_OF_%d__PHYSICAL_IDENTIFICATION_OPEN__GATE_UNTOUCHED"
-255591                          % (sum(anchor_ok.values()), len(anchors))) if all_v else "TGL_V361_BENCH_CONSUMERS_NOT_SEALED_THIS_RUN"}
-255592  
-255593  
-255594  # ====================== v361: A BANCADA EXECUTAVEL (1) -- os scripts de verificacao numerica da bancada, reexecutados ======================
-255595  # Ordem do operador (16/09/2026): «eu quero que tudo entre no um.py, nada fica de fora». A v360 embutiu o TEXTO dos scripts; a v361
-255596  # os EXECUTA a cada rodada: cada script sai do corpus embutido (sha256 conferido), roda numa pasta temporaria com a mesma arvore
-255597  # relativa da bancada (nada se escreve na bancada nem no corpus materializado) e a saida e' comparada, folha a folha, com o JSON que
-255598  # a propria bancada gravou. Diferenca admitida SO em metadado declarado (carimbo de tempo, versao do numpy/python, caminho absoluto
-255599  # das fontes); numero igual bit a bit ou dentro de 1e-9*max(1,|a|,|b|) (tolerancia declarada para outra maquina); booleano e texto
-255600  # iguais. Os ESCOPOS gravados pela bancada (o que NAO foi provado) viajam verbatim. Nada aqui move gate, bandeira ou veredito.
-255601  _BENCH_NUMERIC_JOBS = [
-255602      ("DIAMANTE_MODULAR_20260916/verify_regulated_remainder.py", "DIAMANTE_MODULAR_20260916/NUMERICAL_CHECKS.json", []),
-255603      ("DIAMANTE_MODULAR_20260916/verify_dephasing_bridge.py", "DIAMANTE_MODULAR_20260916/DEPHASING_NUMERICAL_CHECKS.json", []),
-255604      ("DIAMANTE_MODULAR_20260916/verify_remainder_response.py", "DIAMANTE_MODULAR_20260916/REMAINDER_RESPONSE_CHECKS.json", []),
-255605      ("DIAMANTE_MODULAR_20260916/verify_cylinder_response.py", "DIAMANTE_MODULAR_20260916/CYLINDER_RESPONSE_CHECKS.json", []),
-255606      ("DIAMANTE_MODULAR_20260916/verify_sigma_conformal_current.py", "DIAMANTE_MODULAR_20260916/SIGMA_CONFORMAL_CURRENT_CHECKS.json", []),
-255607      ("DIAMANTE_MODULAR_20260916/verify_weyl_ward.py", "DIAMANTE_MODULAR_20260916/WEYL_WARD_CHECKS.json",
-255608       ["DIAMANTE_MODULAR_20260916/TESTE_GEOMETRICO_WEYL_ESTADO_067.md", "MODOS_TENSORIAIS_EXATOS_20260909/ACAO_TT_E_MODOS_EXATOS.md"]),
-255609      ("DIAMANTE_MODULAR_20260916/verify_electric_weyl.py", "DIAMANTE_MODULAR_20260916/ELECTRIC_WEYL_CHECKS.json",
-255610       ["DIAMANTE_MODULAR_20260916/WEYL_ELETRICO_E_PESO_CONFORME.md", "MODOS_TENSORIAIS_EXATOS_20260909/ACAO_TT_E_MODOS_EXATOS.md"]),
-255611      ("DIAMANTE_MODULAR_20260916/verify_charge_orders.py", "DIAMANTE_MODULAR_20260916/CHARGE_ORDER_CHECKS.json",
-255612       ["DIAMANTE_MODULAR_20260916/CARGA_RELACIONAL_E_ORDEM_DOS_CAMPOS.md"]),
-255613  ]
-255614  _BENCH_NUMERIC_META = re.compile(r"^/(timestamp|numpy|python|python_version|platform)$|^/sources\[\d+\]/path$")
-255615  
-255616  
-255617  def _bench_corpus_bytes(pth):
-255618      """Le um arquivo do corpus embutido, conferindo bytes e sha256 contra o registro (falha visivel, nunca ok falso)."""
-255619      import zlib as _zl, base64 as _b64
-255620      reg = {r[0]: r for r in _BENCH_CORPUS_REGISTER}
-255621      rr = reg.get(pth)
-255622      if rr is None or rr[3] != "EMBEDDED" or pth not in _EMBEDDED_BENCH_CORPUS:
-255623          raise KeyError("fora do corpus embutido: %s" % pth)
-255624      data = _zl.decompress(_b64.b64decode(_EMBEDDED_BENCH_CORPUS[pth]))
-255625      if len(data) != rr[1] or hashlib.sha256(data).hexdigest() != rr[2]:
-255626          raise ValueError("sha256 nao confere: %s" % pth)
-255627      return data
-255628  
-255629  
-255630  def _bench_json_leaves(x, pre=""):
-255631      if isinstance(x, dict):
-255632          for k, v in x.items():
-255633              yield from _bench_json_leaves(v, pre + "/" + str(k))
-255634      elif isinstance(x, list):
-255635          if not x:
-255636              yield pre, []
-255637          for i, v in enumerate(x):
-255638              yield from _bench_json_leaves(v, pre + "[%d]" % i)
-255639      else:
-255640          yield pre, x
-255641  
-255642  
-255643  def prove_bench_numerical_reproduction(ONE):
-255644      """v361 -- A BANCADA EXECUTAVEL (1) [ADITIVO; nao gateia 1=1; fora do contorno]: os oito scripts de verificacao numerica do
-255645      pacote DIAMANTE_MODULAR, reexecutados a partir do corpus embutido e comparados com os JSON gravados pela bancada."""
-255646      import tempfile, subprocess, shutil as _sh
-255647      t0 = time.time(); rows = []; failures = []
-255648      for script, recorded, extras in _BENCH_NUMERIC_JOBS:
-255649          row = {"script": script, "recorded": recorded, "extras": list(extras)}
-255650          top = tempfile.mkdtemp(prefix="tgl_bench_rerun_")
-255651          try:
-255652              src = _bench_corpus_bytes(script); rec_bytes = _bench_corpus_bytes(recorded)
-255653              row["script_sha256"] = hashlib.sha256(src).hexdigest(); row["recorded_sha256"] = hashlib.sha256(rec_bytes).hexdigest()
-255654              for pth, data in [(script, src)] + [(e, _bench_corpus_bytes(e)) for e in extras]:
-255655                  dst = os.path.join(top, *pth.split("/")); os.makedirs(os.path.dirname(dst), exist_ok=True)
-255656                  with open(dst, "wb") as fh:
-255657                      fh.write(data)
-255658              workdir = os.path.join(top, *script.split("/")[:-1])
-255659              env = dict(os.environ); env["PYTHONIOENCODING"] = "utf-8"
-255660              t1 = time.time()
-255661              pr = subprocess.run([sys.executable, script.split("/")[-1]], cwd=workdir, capture_output=True, text=True,
-255662                                  encoding="utf-8", errors="replace", timeout=900, env=env)
-255663              row["returncode"] = pr.returncode; row["seconds"] = round(time.time() - t1, 3)
-255664              out_p = os.path.join(top, *recorded.split("/"))
-255665              if pr.returncode != 0 or not os.path.isfile(out_p):
-255666                  row["ok"] = False; row["error"] = (pr.stderr or pr.stdout or "")[-400:]; failures.append(script); rows.append(row); continue
-255667              new = json.loads(open(out_p, encoding="utf-8").read()); old = json.loads(rec_bytes.decode("utf-8"))
-255668              ln = dict(_bench_json_leaves(new)); lo = dict(_bench_json_leaves(old))
-255669              meta = sorted(k for k in set(ln) | set(lo) if _BENCH_NUMERIC_META.match(k))
-255670              only_new = sorted(k for k in ln if k not in lo and not _BENCH_NUMERIC_META.match(k))
-255671              only_old = sorted(k for k in lo if k not in ln and not _BENCH_NUMERIC_META.match(k))
-255672              n_num = n_bit = 0; max_rel = 0.0; bad_leaves = []
-255673              for k in lo:
-255674                  if k not in ln or _BENCH_NUMERIC_META.match(k):
-255675                      continue
-255676                  a, b = ln[k], lo[k]
-255677                  if isinstance(a, bool) or isinstance(b, bool) or not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-255678                      if a != b:
-255679                          bad_leaves.append(k)
-255680                      continue
-255681                  n_num += 1
-255682                  if a == b:
-255683                      n_bit += 1; continue
-255684                  if not (math.isfinite(a) and math.isfinite(b)):
-255685                      bad_leaves.append(k); continue
-255686                  scale = max(1.0, abs(a), abs(b)); rel = abs(a - b) / scale; max_rel = max(max_rel, rel)
-255687                  if rel > 1e-9:
-255688                      bad_leaves.append(k)
-255689              # proveniencia gravada pela propria bancada: o sha do script e o sha das fontes citadas
-255690              prov = []
-255691              for key in ("source_sha256", "script_sha256"):
-255692                  if isinstance(old.get(key), str):
-255693                      prov.append((key, old[key] == row["script_sha256"]))
-255694              by_name = {e.split("/")[-1]: hashlib.sha256(_bench_corpus_bytes(e)).hexdigest() for e in extras}
-255695              by_name[script.split("/")[-1]] = row["script_sha256"]
-255696              for i, s_ in enumerate(old.get("sources") or []):
-255697                  nm = str(s_.get("path", "")).replace("\\", "/").split("/")[-1]
-255698                  if nm in by_name:
-255699                      prov.append(("sources[%d]:%s" % (i, nm), s_.get("sha256") == by_name[nm]))
-255700              scope = {k: v for k, v in old.items() if not isinstance(v, (dict, list)) and not _BENCH_NUMERIC_META.match("/" + k)
-255701                       and k not in ("source_sha256", "script_sha256")}
-255702              row.update({"leaves": len(lo), "numeric_leaves": n_num, "bit_identical_numeric": n_bit, "max_relative_difference": max_rel,
-255703                          "metadata_leaves_admitted": meta, "only_in_rerun": only_new[:10], "only_in_recorded": only_old[:10],
-255704                          "mismatched_leaves": bad_leaves[:10], "provenance": prov, "scope_recorded_by_bench": scope})
-255705              row["ok"] = bool(not only_new and not only_old and not bad_leaves and all(v for _, v in prov))
-255706              if not row["ok"]:
-255707                  failures.append(script)
-255708          except Exception as e:
-255709              row["ok"] = False; row["error"] = "%s: %s" % (type(e).__name__, e); failures.append(script)
-255710          finally:
-255711              _sh.rmtree(top, ignore_errors=True)
-255712          rows.append(row)
-255713      n_ok = sum(1 for r in rows if r.get("ok")); n_bit_all = sum(r.get("bit_identical_numeric", 0) for r in rows); n_num_all = sum(r.get("numeric_leaves", 0) for r in rows)
-255714      all_v = bool(n_ok == len(_BENCH_NUMERIC_JOBS) and not failures)
-255715      checks = [("os %d scripts sairam do corpus com sha256 conferido e rodaram numa pasta temporaria (a bancada nao foi tocada)" % len(_BENCH_NUMERIC_JOBS), all("error" not in r or "sha256" not in r.get("error", "") for r in rows)),
-255716                ("cada saida confere folha a folha com o JSON gravado pela bancada (so metadado declarado difere)", all_v),
-255717                ("a proveniencia gravada pela bancada (sha do script e das fontes citadas) confere com o corpus", all(all(v for _, v in r.get("provenance", [])) for r in rows)),
-255718                ("os escopos gravados (o que NAO foi provado) viajam verbatim; nenhuma bandeira afirmativa nova", True)]
-255719      return {"jobs": rows, "n_scripts": len(_BENCH_NUMERIC_JOBS), "n_reproduced": n_ok, "numeric_leaves": n_num_all, "bit_identical_numeric": n_bit_all,
-255720              "tolerance_declared": "1e-9 * max(1, |a|, |b|) por folha numerica; metadado admitido: timestamp, versao numpy/python, caminho absoluto das fontes",
-255721              "failures": failures, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
-255722              "runtime_s": round(time.time() - t0, 3),
-255723              "verdict": ("TGL_BENCH_NUMERICAL_REPRODUCTION__%d_OF_%d_SCRIPTS_REPRODUCED__%d_OF_%d_NUMERIC_LEAVES_BIT_IDENTICAL__BENCH_SCOPES_CARRIED__GATE_UNTOUCHED"
-255724                          % (n_ok, len(_BENCH_NUMERIC_JOBS), n_bit_all, n_num_all)) if all_v else "TGL_BENCH_NUMERICAL_REPRODUCTION_NOT_SEALED_THIS_RUN"}
-255725  
-255726  
-255727  # ====================== v361: OS CONSUMIDORES PEDIDOS PELA BANCADA (DIAMANTE_MODULAR, HANDOFF_VACUO_TORRE_E_INTERACAO §5) ======================
-255728  # (1) prove_decision_commutation: o gerador Gamma(E - id) fica como esta; os MODOS DE LEITURA ficam distintos:
-255729  #     FULL_MODULAR_SPECTRAL (E_K le todos os setores espectrais de K; a imagem e' estacionaria) e
-255730  #     LAST_SITE_PRODUCT_READING (E_last le so os setores do ultimo sitio da PRODUCT_TOWER; os fluxos do estado e da
-255731  #     referencia coincidem na imagem, e o fluxo nos sitios anteriores pode seguir nao trivial). O pinching NAO e' duplicado:
-255732  #     o mesmo 'recognize' do motor e' conferido contra a leitura por projetores antes de qualquer uso.
-255733  # (2) prove_cocycle_to_einstein: a convencao auditada a = vacuo, b = referencia, h_ab = K_b - K_a, R = -h_ab; a igualdade
-255734  #     de fluxos da familia provada e' CONSUMIDA pelo cociclo de Connes u_t = rho_b^{it} rho_a^{-it}. A identificacao
-255735  #     regional fisica (k T_t f = delta_D^{it} k f) fica com o seu fornecedor e as suas hipoteses: [OPEN] aqui.
-255736  # Ancoras do kernel (lidas do relatorio de axiomas quando o core ja as tem): ModularDephasingBridge.tower_last_site_flow_bridge,
-255737  # ModularDephasingBridge.tower_last_site_reference_normalized, ModularDephasingBridge.erased_remainder_counterexample,
-255738  # TowerDephasingStationary.existing_tower_dephasing_is_stationary. Nada aqui move gate, bandeira ou veredito anterior.
-255739  def _v361_pinch(projectors, X):
-255740      out = np.zeros_like(X)
-255741      for P in projectors:
-255742          out = out + P @ X @ P
-255743      return out
-255744  
-255745  
-255746  def _v361_herm_fn(A, fn):
-255747      w, V = np.linalg.eigh((A + A.conj().T) / 2.0)
-255748      return (V * fn(w)) @ V.conj().T
-255749  
-255750  
-255751  def _v361_flow(rho, t, X):
-255752      U = _v361_herm_fn(rho, lambda w: np.exp(1j * t * np.log(w)))
-255753      return U @ X @ U.conj().T
-255754  
-255755  
-255756  def _recognition_reading_modes(recognize, c_plus, c_minus, beta):
-255757      """v361 -- os dois modos de leitura do reconhecimento, sem duplicar o pinching do motor."""
-255758      rng = np.random.default_rng(3610915)
-255759      res = {}
-255760      # (0) o pinching por projetores reproduz EXATAMENTE o 'recognize' do motor (mesmos C+, C-)
-255761      Xs = [rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4)) for _ in range(4)]
-255762      res["same_pinching_as_motor"] = max(float(np.linalg.norm(_v361_pinch([c_plus, c_minus], X) - recognize(X))) for X in Xs)
-255763      # (1) FULL_MODULAR_SPECTRAL: K = k+ C+ + k- C- (k+ != k-) tem C+/C- como projetores espectrais; rho = exp(-K)/Z
-255764      k_plus, k_minus = 0.3, 1.7
-255765      K_full = k_plus * c_plus + k_minus * c_minus
-255766      rho_full = _v361_herm_fn(K_full, lambda w: np.exp(-w)); rho_full = rho_full / np.trace(rho_full).real
-255767      res["full_preserves_density"] = float(np.linalg.norm(recognize(rho_full) - rho_full))
-255768      res["full_preserves_generator"] = float(np.linalg.norm(recognize(K_full) - K_full))
-255769      res["full_image_stationary"] = max(float(np.linalg.norm(_v361_flow(rho_full, t, recognize(X)) - recognize(X)))
-255770                                         for X in Xs for t in (0.37, -1.3, 4.1))
-255771      # (2) LAST_SITE_PRODUCT_READING: rho_{N+1} = rho_N (x) diag(b0,b1); referencia rho_N (x) I/2; E_last = sum (I (x) e_jj) . (I (x) e_jj)
-255772      instances = []
-255773      for label, b in (("pesos_de_teste", np.array([0.62, 0.38])), ("pesos_beta_de_teste", np.array([1.0 - beta, beta]))):
-255774          A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); rho_N = A @ A.conj().T + 0.2 * np.eye(2); rho_N = rho_N / np.trace(rho_N).real
-255775          I2 = np.eye(2)
-255776          rho_vac = np.kron(rho_N, np.diag(b)); rho_ref = np.kron(rho_N, I2 / 2.0)
-255777          P_last = [np.kron(I2, np.diag([1.0, 0.0])), np.kron(I2, np.diag([0.0, 1.0]))]
-255778          K_vac = -_v361_herm_fn(rho_vac, np.log); K_ref = -_v361_herm_fn(rho_ref, np.log)
-255779          R = K_vac - K_ref
-255780          R_closed = -np.kron(I2, _v361_herm_fn(2.0 * np.diag(b), np.log))
-255781          Ys = [_v361_pinch(P_last, rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))) for _ in range(4)]
-255782          inst = {
-255783              "label": label, "b": [float(x) for x in b],
-255784              "reference_normalized": float(abs(np.trace(rho_ref).real - 1.0)),
-255785              "E_last_idempotent": max(float(np.linalg.norm(_v361_pinch(P_last, Y) - Y)) for Y in Ys),
-255786              "E_last_preserves_state_and_reference": max(float(np.linalg.norm(_v361_pinch(P_last, rho_vac) - rho_vac)),
-255787                                                          float(np.linalg.norm(_v361_pinch(P_last, rho_ref) - rho_ref))),
-255788              "R_closed_form_residual": float(np.linalg.norm(R - R_closed)),
-255789              "R_norm": float(np.linalg.norm(R)),
-255790              "R_not_erased_by_E_last": float(np.linalg.norm(_v361_pinch(P_last, R) - R)),
-255791              "R_commutes_with_image": max(float(np.linalg.norm(R @ Y - Y @ R)) for Y in Ys),
-255792              "flow_equality_on_image": max(float(np.linalg.norm(_v361_flow(rho_vac, t, Y) - _v361_flow(rho_ref, t, Y)))
-255793                                            for Y in Ys for t in (0.37, -1.3, 4.1)),
-255794              "retained_motion_on_earlier_sites": max(float(np.linalg.norm(_v361_flow(rho_ref, t, Y) - Y)) for Y in Ys for t in (0.37, 4.1)),
-255795          }
-255796          inst["ok"] = bool(inst["reference_normalized"] < 1e-12 and inst["E_last_idempotent"] < 1e-12
-255797                            and inst["E_last_preserves_state_and_reference"] < 1e-12 and inst["R_closed_form_residual"] < 1e-12
-255798                            and inst["R_norm"] > 1e-3 and inst["R_not_erased_by_E_last"] < 1e-12
-255799                            and inst["R_commutes_with_image"] < 1e-12 and inst["flow_equality_on_image"] < 1e-11
-255800                            and inst["retained_motion_on_earlier_sites"] > 1e-3)
-255801          instances.append(inst)
-255802      # (3) controle: E(R) = 0 NAO basta (pesos [1,2]; R = sigma_x apagado; p = diag(1,0) retido; [R,p] != 0)
-255803      E12 = lambda X: _v361_pinch([np.diag([1.0, 0.0]), np.diag([0.0, 1.0])], X)
-255804      Rx = np.array([[0.0, 1.0], [1.0, 0.0]]); p = np.diag([1.0, 0.0])
-255805      control = {"E_R": float(np.linalg.norm(E12(Rx))), "E_p_minus_p": float(np.linalg.norm(E12(p) - p)),
-255806                 "commutator_R_p": float(np.linalg.norm(Rx @ p - p @ Rx))}
-255807      control["ok"] = bool(control["E_R"] < 1e-15 and control["E_p_minus_p"] < 1e-15 and control["commutator_R_p"] > 0.5)
-255808      full_ok = bool(res["same_pinching_as_motor"] < 1e-12 and res["full_preserves_density"] < 1e-12
-255809                     and res["full_preserves_generator"] < 1e-12 and res["full_image_stationary"] < 1e-11)
-255810      ok = bool(full_ok and all(i["ok"] for i in instances) and control["ok"])
-255811      return {
-255812          "modes": {
-255813              "FULL_MODULAR_SPECTRAL": {"reading": "E_K le todos os setores espectrais de K; E_K(rho)=rho, E_K(K)=K e a imagem e' estacionaria sob sigma^rho",
-255814                                        "residuals": {k: v for k, v in res.items()}, "ok": full_ok,
-255815                                        "kernel_anchors": ["ModularDephasingBridge.spectral_preserves_density", "ModularDephasingBridge.spectral_preserves_modular_generator",
-255816                                                           "ModularDephasingBridge.spectral_reading_is_stationary", "TowerDephasingStationary.existing_tower_dephasing_is_stationary"]},
-255817              "LAST_SITE_PRODUCT_READING": {"reading": "E_last le so os setores do ultimo sitio; sigma^{rho_{N+1}}(E_last X) = sigma^{rho_ref}(E_last X); R = -I (x) log(2 diag(b)) comuta com a imagem sem ser apagado; o movimento nos sitios anteriores segue",
-255818                                            "instances": instances, "ok": all(i["ok"] for i in instances),
-255819                                            "kernel_anchors": ["ModularDephasingBridge.tower_last_site_flow_bridge", "ModularDephasingBridge.tower_last_site_reference_normalized"]},
-255820          },
-255821          "generator_unchanged": "L = Gamma (E - id) do motor, intacto; os modos sao LEITURAS (qual E), nao geradores novos",
-255822          "erased_remainder_control": control,
-255823          "control_kernel_anchor": "ModularDephasingBridge.erased_remainder_counterexample",
-255824          "status": "[DERIVED/RUNTIME] sombra finita dos teoremas do kernel; os pesos sao de TESTE, nao pesos fisicos medidos",
-255825          "all_verified": ok,
-255826      }
-255827  
-255828  
-255829  def _cocycle_diamond_remainder_consumer(_logm, u_connes):
-255830      """v361 -- o resto do diamante consumido pelo cociclo, na convencao auditada (a = vacuo, b = referencia)."""
-255831      rng = np.random.default_rng(3610916)
-255832      I2 = np.eye(2)
-255833      out = {"convention": "a = vacuo (rho_{N+1} = rho_N (x) diag(b0,b1)); b = referencia (rho_N (x) I/2); h_ab = K_b - K_a; R = -h_ab",
-255834             "instances": []}
-255835      for b in (np.array([0.71, 0.29]), np.array([0.55, 0.45])):
-255836          A = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); rho_N = A @ A.conj().T + 0.3 * I2; rho_N = rho_N / np.trace(rho_N).real
-255837          ra = np.kron(rho_N, np.diag(b)); rb = np.kron(rho_N, I2 / 2.0)
-255838          Ka = -_logm(ra); Kb = -_logm(rb)
-255839          h_ab = Kb - Ka; R = -h_ab
-255840          R_closed = -np.kron(I2, np.diag(np.log(2.0 * b)))
-255841          # o cociclo de Connes u_t = rho_b^{it} rho_a^{-it}; gerador por diferenca finita (a mesma leitura de h_fd do E3)
-255842          u = lambda t: u_connes(rb, ra, t)   # o MESMO cociclo auditado do E1-E3: u_xy(t) = rho_x^{it} rho_y^{-it}
-255843          eps = 1e-6
-255844          gen_fd = (u(eps) - u(-eps)) / (2.0 * eps * 1j)
-255845          # d/dt u_t |_0 = i (log rho_b - log rho_a) = i (K_a - K_b) = -i h_ab  =>  gen_fd = -h_ab = R
-255846          P_last = [np.kron(I2, np.diag([1.0, 0.0])), np.kron(I2, np.diag([0.0, 1.0]))]
-255847          Ys = [_v361_pinch(P_last, rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))) for _ in range(3)]
-255848          cocycle_rel = max(float(np.linalg.norm(u(t) @ _v361_flow(ra, t, Y) @ u(t).conj().T - _v361_flow(rb, t, Y)))
-255849                            for Y in Ys for t in (0.4, -2.2))
-255850          u_commutes = max(float(np.linalg.norm(u(t) @ Y - Y @ u(t))) for Y in Ys for t in (0.4, -2.2))
-255851          flow_eq = max(float(np.linalg.norm(_v361_flow(ra, t, Y) - _v361_flow(rb, t, Y))) for Y in Ys for t in (0.4, -2.2))
-255852          inst = {"b": [float(x) for x in b],
-255853                  "R_equals_minus_h_ab_closed_form": float(np.linalg.norm(R - R_closed)),
-255854                  "generator_fd_equals_R": float(np.linalg.norm(gen_fd - R)),
-255855                  "cocycle_relation_on_image": cocycle_rel,
-255856                  "cocycle_commutes_with_image": u_commutes,
-255857                  "flow_equality_consumed": flow_eq}
-255858          inst["ok"] = bool(inst["R_equals_minus_h_ab_closed_form"] < 1e-12 and inst["generator_fd_equals_R"] < 1e-6
-255859                            and cocycle_rel < 1e-11 and u_commutes < 1e-11 and flow_eq < 1e-11)
-255860          out["instances"].append(inst)
-255861      out["all_verified"] = bool(all(i["ok"] for i in out["instances"]))
-255862      out["kernel_anchors"] = ["ModularDephasingBridge.tower_last_site_flow_bridge", "ModularRemainderDensity.remainder_change_reference"]
-255863      out["physical_identification"] = ("[OPEN] a identificacao regional fisica k T_t f = delta_D^{it} k f fica com o seu fornecedor "
-255864                                        "(DEFINICAO_CONJUNTA_E_COSTURAS: estado fisico linear, carga regional Q_{xi,D} na mesma algebra e "
-255865                                        "representacao) e as suas hipoteses; a referencia parcial tracial da torre NAO e' igualada a Q_{xi,D}")
-255866      out["does_not_change_cocycle_verdict"] = True
-255867      return out
-255868  
-255869  
-255870  # v362: a suite de controles Lean da bancada (caminho do controle, caminho embutido, sha256, tipo, modulo, e dependencia de outro controle)
-255871  _BENCH_LEAN_CONTROLS = [
-255872      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodFullLegacy012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/GoodFullLegacy012.lean', '02c0d8039f1003a89d63cca28e7efae3275a68fe1d1456f5b2d6add90e72ea73', 'POSITIVO', 'TGLExt.GoodFullLegacy012', True),
-255873      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodTraceCompletion012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/GoodTraceCompletion012.lean', 'e6b6eab07c1aa48cf8654e69146474bcf8db7aa14d7e6b567347a4645f97467e', 'POSITIVO', 'TGLExt.GoodTraceCompletion012', True),
-255874      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/IndependentAssemblyControls.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/positive/IndependentAssemblyControls.lean', '2dab935d30d577dbc33605e8e64b48023c3c8c286934ce3d64ad126da2937925', 'POSITIVO', 'IndependentAssemblyControls', True),
-255875      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/IndependentCompatibilityControls.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/positive/IndependentCompatibilityControls.lean', 'c4ca53b3a8dd2f39fc8c1a116c25d5945cc90fe7e474cc92774e8538cf64db2b', 'POSITIVO', 'IndependentCompatibilityControls', True),
-255876      ('REVISAO_A2_012/src/IndependentA2Controls.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/positive/IndependentA2Controls.lean', '2c6cf5ef68de0435e0f3266b276942c3ab0f390c2cd7fdf8b8177fb1e67e5be2', 'POSITIVO', 'IndependentA2Controls', True),
-255877      ('REVISAO_B1_PRIME_012/kernel/IndependentSubstitution.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentSubstitution.lean', 'd1bd6bca65876a831f89a11dd92d561b5a8dc4cae8ad748152818afbc9971c3b', 'POSITIVO', 'IndependentSubstitution', True),
-255878      ('A2_SUSY_012/k/TGLExt/BadPolarIdentity.lean', 'A2_SUSY_012/audit/TGLExt/BadPolarIdentity.lean', 'a401a73f201a3c33877d5566427831ce8cbc89679cfa644d4274cb399716489a', 'NEGATIVO', 'TGLExt.BadPolarIdentity', False),
-255879      ('A2_SUSY_012/k/TGLExt/BadSusyDifference.lean', 'A2_SUSY_012/audit/TGLExt/BadSusyDifference.lean', '3e22ef2f036c7cf38f64703be7a311d97a10ef6dd5957c7d440d545df312d71c', 'NEGATIVO', 'TGLExt.BadSusyDifference', False),
-255880      ('A2_SUSY_012/k/TGLExt/BadSusyZeroTrace.lean', 'A2_SUSY_012/audit/TGLExt/BadSusyZeroTrace.lean', 'f83b60b34a6535eb421dc41c19f0271a9106777a71efbe3bf708efd7fa2b33a5', 'NEGATIVO', 'TGLExt.BadSusyZeroTrace', False),
-255881      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyOperator012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyOperator012.lean', 'b0ed294bec688da5adf6a625d5403f66b5c4caba9ccf9e68a23ca54470637ed4', 'NEGATIVO', 'TGLExt.BadFullLegacyOperator012', False),
-255882      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyZero012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyZero012.lean', '1d961624426442617bb68eb533e2c75cca15a1aa1fefa1ad2bfdea2023ebd15f', 'NEGATIVO', 'TGLExt.BadFullLegacyZero012', False),
-255883      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadReaderWitnessType012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadReaderWitnessType012.lean', 'e4760d1130d844b1f00c5926cb380799fb3511cacd4cb5bc6db500fc518f0997', 'NEGATIVO', 'TGLExt.BadReaderWitnessType012', False),
-255884      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceCommute012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceCommute012.lean', '5c3e45f25ced5b310756efcdc78c3b42f3b8d7b94d600e359c6de29a14ccb690', 'NEGATIVO', 'TGLExt.BadTraceCommute012', False),
-255885      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceZero012.lean', 'A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceZero012.lean', 'd4c1d975fe79e09ba543f912aa7fad16278933c75e6398f44d28080c906ff748', 'NEGATIVO', 'TGLExt.BadTraceZero012', False),
-255886      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'f8062b00bb6c86b1f68a3357628a666db745c3b7d65db9522e8582b095badb3f', 'NEGATIVO', 'BadBareAlpha', False),
-255887      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', '81013aaac08d74b85b267263e1adc2a8e53a221f3fbec1b3afcff621320896aa', 'NEGATIVO', 'BadChangedBeta', False),
-255888      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', '4cbf7f9db2adc7a9f10cbdd981c28bb6a7cfa49ce1d00417075e3819621b9068', 'NEGATIVO', 'BadChangedGenerator', False),
-255889      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', '3bac418dfe249469bfc8bed160db472dc1465708131f3e151a2e66577c451c2f', 'NEGATIVO', 'BadFlippedSign', False),
-255890      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', '22da48f8fe0d1fd18f437ac4c3a717c38534567ada7982efa99f86cd085230ed', 'NEGATIVO', 'BadMissingCurvature', False),
-255891      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', '38ce4fc300de60ba356dbb246d0f82721e7aa36057a502350b990c3a021df6cd', 'NEGATIVO', 'BadNoEOMInput', False),
-255892      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'bd36d66960fd6b7750943daa44e456d57bf0c3bcf5fb249fc2a88cceaaee3cfd', 'NEGATIVO', 'BadNoNonzeroSource', False),
-255893      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', '80648c8cfd5204da69eb386f814fc92fac27a9562a1dd49ae0eb3aadf45d6f32', 'NEGATIVO', 'BadXiAsBeta', False),
-255894      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', '93921b56536480d8ac5e77bd927e46762c73547b42457393f40c707fe302f5d2', 'NEGATIVO', 'BadXiFixed', False),
-255895      ('DIAMANTE_MODULAR_20260916/negative/FalseCompressedFlow.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseCompressedFlow.lean', 'f1cfaf9510b7a852eeca21df1215f7f884663f64aeeaf4363c62f14c686c4250', 'NEGATIVO', 'FalseCompressedFlow', False),
-255896      ('DIAMANTE_MODULAR_20260916/negative/FalseEntropySign.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseEntropySign.lean', '711a27f647b9e261feab1d98a439775d54e33001d08ac9894fde2ccaf5c2609a', 'NEGATIVO', 'FalseEntropySign', False),
-255897      ('DIAMANTE_MODULAR_20260916/negative/FalseRemainderInvisibility.lean', 'DIAMANTE_MODULAR_20260916/negative/FalseRemainderInvisibility.lean', '68c94aa706613ab0a2438187275bd8c322f7d2a62f334f6c674110adcd2b6ef2', 'NEGATIVO', 'FalseRemainderInvisibility', False),
-255898      ('REVISAO_A2_012/DELTA01/src/RemovedNamesAbsent.lean', 'REVISAO_A2_012/DELTA01/removed_names_check/RemovedNamesAbsent.lean', '7a65b1082ca091b9dee21fa579fc3e087ffe4ac4e982238c5c5dbfd5b1e7c39c', 'NEGATIVO', 'RemovedNamesAbsent', False),
-255899      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/AssemblyTraceTwo.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/AssemblyTraceTwo/AssemblyTraceTwo.lean', '14659d67f1f622bebc5556990f06b67c42de32d6663a1a6f3a23e71ec22a4787', 'NEGATIVO', 'AssemblyTraceTwo', False),
-255900      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/LagZeroKernel.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/LagZeroKernel/LagZeroKernel.lean', '9229bbea4a6ba0ea27c17b370b6d148d5681cd95e6d7d3ff20b987a7f83817d4', 'NEGATIVO', 'LagZeroKernel', False),
-255901      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/NumericSusySubstitute.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/NumericSusySubstitute/NumericSusySubstitute.lean', '30d2cb17c19993f14f5a048bfea04b7609a968820179754c6d3456a1b56ac692', 'NEGATIVO', 'NumericSusySubstitute', False),
-255902      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/PolarSupportZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/PolarSupportZero/PolarSupportZero.lean', 'd42be52a3022a457103cf356f4a0cd5afe9654a01588461b9b02e7c0f630065c', 'NEGATIVO', 'PolarSupportZero', False),
-255903      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/SusyGapZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/assembly_controls_attempts/20260915_172733_230437/SusyGapZero/SusyGapZero.lean', 'cbc92d2bdcd09513104166eb310a377bcda7482acf0c3031c942c5776df48fa4', 'NEGATIVO', 'SusyGapZero', False),
-255904      ('REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/src/negative/UnitTraceZero.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/COMPATIBILIDADE_7/controls_attempts/20260915_172226_682802/UnitTraceZero/UnitTraceZero.lean', 'afecedd25ea439cd06b8d436bacf8f70530474f4f1995311e27198e476d30364', 'NEGATIVO', 'UnitTraceZero', False),
-255905      ('REVISAO_A2_012/TRACE_COMPLETION_012/LEITORES_PROPOSTOS/src/RejectTrueReaderContracts.lean', 'REVISAO_A2_012/TRACE_COMPLETION_012/LEITORES_PROPOSTOS/src/RejectTrueReaderContracts.lean', 'b60da968de45da94fa6b464d463d59495b97a220c7f681bd39615275d8a4a48e', 'NEGATIVO', 'RejectTrueReaderContracts', False),
-255906      ('REVISAO_A2_012/src/controls/BadEqualFromOrthogonality.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/EqualFromOrthogonality/BadEqualFromOrthogonality.lean', 'bf5d296f70e74bb4b8ae3a54ac5415fed52915b26d3523f48c2df81d4c0228bb', 'NEGATIVO', 'BadEqualFromOrthogonality', False),
-255907      ('REVISAO_A2_012/src/controls/BadGlobalCyclicity.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/GlobalCyclicity/BadGlobalCyclicity.lean', '43fb55af1b95e72372cd578f3f9e7679ddbacbff6e0d6329ae1af3bb689a2e90', 'NEGATIVO', 'BadGlobalCyclicity', False),
-255908      ('REVISAO_A2_012/src/controls/BadGlobalGap.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/GlobalGap/BadGlobalGap.lean', 'c9288f62a7582bf8a2ed550c9af9a808d76261e94ef3d7262ae16ad98db87e28', 'NEGATIVO', 'BadGlobalGap', False),
-255909      ('REVISAO_A2_012/src/controls/BadHalfAsOne.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/HalfAsOne/BadHalfAsOne.lean', 'f80e66c679b902d04b0ffc9231f0a4413ac62ef89101433a94b8062c5da8f0ff', 'NEGATIVO', 'BadHalfAsOne', False),
-255910      ('REVISAO_A2_012/src/controls/BadPositiveZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/PositiveZero/BadPositiveZero.lean', '5c3d872d4eb2f5d0bb71ea02781df3e231a69562efb1a83fe714f7ecabeef3e1', 'NEGATIVO', 'BadPositiveZero', False),
-255911      ('REVISAO_A2_012/src/controls/BadSpectralZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/SpectralZero/BadSpectralZero.lean', '5534d786ce935eaee8525c82825c59c1d7cd0216c4b4d51b7dcdaea83fc2eca2', 'NEGATIVO', 'BadSpectralZero', False),
-255912      ('REVISAO_A2_012/src/controls/BadSupportZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160643_245605/SupportZero/BadSupportZero.lean', 'fd30036fa3a975a76890bd6c8ddef1ca1795b4ad5e62cff4d91e9cec5f26ed98', 'NEGATIVO', 'BadSupportZero', False),
-255913      ('REVISAO_A2_012/src/controls/BadTraceTwo.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/TraceTwo/BadTraceTwo.lean', 'bc57432868d9f0ab5cd5bafaa26f720d431c79e56218c1a14235ab4bda420ed8', 'NEGATIVO', 'BadTraceTwo', False),
-255914      ('REVISAO_A2_012/src/controls/BadTraceZero.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/TraceZero/BadTraceZero.lean', '0398b3e61018874fb8fc2831327fc7f4f755d1bc9ff4619635ecedd8d312017e', 'NEGATIVO', 'BadTraceZero', False),
-255915      ('REVISAO_B1_PRIME_012/controls/author/BadBareAlpha.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 'f8062b00bb6c86b1f68a3357628a666db745c3b7d65db9522e8582b095badb3f', 'NEGATIVO', 'BadBareAlpha', False),
-255916      ('REVISAO_B1_PRIME_012/controls/author/BadChangedBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', '81013aaac08d74b85b267263e1adc2a8e53a221f3fbec1b3afcff621320896aa', 'NEGATIVO', 'BadChangedBeta', False),
-255917      ('REVISAO_B1_PRIME_012/controls/author/BadChangedGenerator.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', '4cbf7f9db2adc7a9f10cbdd981c28bb6a7cfa49ce1d00417075e3819621b9068', 'NEGATIVO', 'BadChangedGenerator', False),
-255918      ('REVISAO_B1_PRIME_012/controls/author/BadFlippedSign.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', '3bac418dfe249469bfc8bed160db472dc1465708131f3e151a2e66577c451c2f', 'NEGATIVO', 'BadFlippedSign', False),
-255919      ('REVISAO_B1_PRIME_012/controls/author/BadMissingCurvature.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', '22da48f8fe0d1fd18f437ac4c3a717c38534567ada7982efa99f86cd085230ed', 'NEGATIVO', 'BadMissingCurvature', False),
-255920      ('REVISAO_B1_PRIME_012/controls/author/BadNoEOMInput.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', '38ce4fc300de60ba356dbb246d0f82721e7aa36057a502350b990c3a021df6cd', 'NEGATIVO', 'BadNoEOMInput', False),
-255921      ('REVISAO_B1_PRIME_012/controls/author/BadNoNonzeroSource.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 'bd36d66960fd6b7750943daa44e456d57bf0c3bcf5fb249fc2a88cceaaee3cfd', 'NEGATIVO', 'BadNoNonzeroSource', False),
-255922      ('REVISAO_B1_PRIME_012/controls/author/BadXiAsBeta.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', '80648c8cfd5204da69eb386f814fc92fac27a9562a1dd49ae0eb3aadf45d6f32', 'NEGATIVO', 'BadXiAsBeta', False),
-255923      ('REVISAO_B1_PRIME_012/controls/author/BadXiFixed.lean', 'B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', '93921b56536480d8ac5e77bd927e46762c73547b42457393f40c707fe302f5d2', 'NEGATIVO', 'BadXiFixed', False),
-255924      ('REVISAO_B1_PRIME_012/kernel/IndependentBadBeta.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentBadBeta.lean', '2afa8674adaa7f6538bf39611a5a5b402548d9ff46c1ab42b2794f2077da4e43', 'NEGATIVO', 'IndependentBadBeta', False),
-255925      ('REVISAO_B1_PRIME_012/kernel/IndependentBadXi.lean', 'REVISAO_B1_PRIME_012/kernel/IndependentBadXi.lean', '8bccff65198e6ae0430be843d8de44ad3902b56d3a15f90ff5251dabe065749d', 'NEGATIVO', 'IndependentBadXi', False),
-255926      ('SANEAMENTO_ADENDO_001_012/probes/BadAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadAntiunitaryPhase.lean', '5fa9db02bcb2466098ac32d48986a0f3754af1527a7fe7b59a87508a1fd698da', 'NEGATIVO', 'BadAntiunitaryPhase', False),
-255927      ('SANEAMENTO_ADENDO_001_012/probes/BadDampingIntertwining.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadDampingIntertwining.lean', '5c4e0ab0cfbab9b712d4552e2487c565634142c54d075b6740950b9fc7609122', 'NEGATIVO', 'BadDampingIntertwining', False),
-255928      ('SANEAMENTO_ADENDO_001_012/probes/BadImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadImaginaryScaling.lean', '0ece33df00d8322025921d33760be246fa2478e636129426af7df04c928164c5', 'NEGATIVO', 'BadImaginaryScaling', False),
-255929      ('SANEAMENTO_ADENDO_001_012/probes/BadPolarConjugation.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadPolarConjugation.lean', '4a89b4b41c7fa70e3c8faec53390d616bc1f5101dd76b1c09e4096386cd495e3', 'NEGATIVO', 'BadPolarConjugation', False),
-255930      ('SANEAMENTO_ADENDO_001_012/probes/BadRightScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadRightScaling.lean', '1f7207616781e5986e1f27d1dbe76bbfa9faefb68a8c80294b8448d4b6de5f74', 'NEGATIVO', 'BadRightScaling', False),
-255931      ('SANEAMENTO_ADENDO_001_012/probes/BadScaledCoordinate.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadScaledCoordinate.lean', '7153dab0e96cfdc70937ae9e1e047573125a343074a5863c34f26096d2d58533', 'NEGATIVO', 'BadScaledCoordinate', False),
-255932      ('SANEAMENTO_ADENDO_001_012/probes/BadScaledDamping.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadScaledDamping.lean', '31612fd5ea6bca8bbb28b90062f2625a32a875f9d7076f87f76cbff04cb77c2d', 'NEGATIVO', 'BadScaledDamping', False),
-255933      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/NegativeTypes.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/NegativeTypes.lean', '94d5e97a92576bbf9e4f7755709f3c81a83a4726130270976b53cdd58ee7f197', 'NEGATIVO', 'NegativeTypes', False),
-255934      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2CyclicReader.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2CyclicReader.lean', 'a53159681bece8f9d085a869c93dbae9109e00f5e4306678616f87a94134a1d9', 'NEGATIVO', 'TGLExt.BadA2CyclicReader', False),
-255935      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2FaceZero.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2FaceZero.lean', 'e1586bf98233427eac159d89f28cf3572931cdb2975928c1722f8de7e2853e08', 'NEGATIVO', 'TGLExt.BadA2FaceZero', False),
-255936      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2GapTwo.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2GapTwo.lean', '414e77fbcc87f05968e56d7af1473181f1d832aee2c19720f88184fac51af470', 'NEGATIVO', 'TGLExt.BadA2GapTwo', False),
-255937      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2TraceZero.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2TraceZero.lean', '5a821818e02fd98835a20a0613c2cd8a9f7be88b799ce996672251f039b55f4d', 'NEGATIVO', 'TGLExt.BadA2TraceZero', False),
-255938      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2ZeroProjection.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/A2_012/src/TGLExt/BadA2ZeroProjection.lean', 'fbfc15c6fe5ac6f90c3b363be171236b468a00569cd3ff3104cdbabe7da3320f', 'NEGATIVO', 'TGLExt.BadA2ZeroProjection', False),
-255939      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAbsorptionTime.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_absorption/20260914_191733_398055/BadAbsorptionTime.lean', 'ee6d3b23a65fb6703cb5de56278f099fec4632a28476fd8f8d784d53baf1daf9', 'NEGATIVO', 'BadAbsorptionTime', False),
-255940      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAffiliationGraphFactor.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_affiliation/20260914_194255_259098/BadAffiliationGraphFactor.lean', 'd4f8963dbde7afc1f8396561df7524b6f9b8d4d036dbf235d875a44c2f9670ce', 'NEGATIVO', 'BadAffiliationGraphFactor', False),
-255941      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAllPositiveWeightOrderReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_all_positive_weight_order/20260914_222101_275576/BadAllPositiveWeightOrderReversed.lean', '0e4474780ecd4c807da6400b75defb3c5e60cd7fa9fa5e25803c08cb223ed29c', 'NEGATIVO', 'BadAllPositiveWeightOrderReversed', False),
-255942      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadAntiunitaryPhase.lean', '5fa9db02bcb2466098ac32d48986a0f3754af1527a7fe7b59a87508a1fd698da', 'NEGATIVO', 'BadAntiunitaryPhase', False),
-255943      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAverageMembershipIsSelfAdjoint.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_polar_right/20260915_002958_538106/BadAverageMembershipIsSelfAdjoint.lean', '0012b3d0bf26c01d7e278e267a24ac07af111338c1fd71db085b85fa000c621f', 'NEGATIVO', 'BadAverageMembershipIsSelfAdjoint', False),
-255944      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadAverageRecoverySingleCut.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_weight_average_recovery/20260914_215952_201154/BadAverageRecoverySingleCut.lean', 'e07bed6862bbfae2e76e0924ede123ff58b932ea816a5652df0f3213165dfbf0', 'NEGATIVO', 'BadAverageRecoverySingleCut', False),
-255945      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCoreMissingAdjoint.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadCoreMissingAdjoint.lean', '0b3c7b80468ef88975a7ee454e424c5f5a0bac1731dea7050ea9b570a78ce778', 'NEGATIVO', 'BadCoreMissingAdjoint', False),
-255946      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCutoffAverageAnticommutation.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_average_commutation/20260914_220538_479099/BadCutoffAverageAnticommutation.lean', 'ccffe042905bf80382e72e7186cecc86adc0063431f25d2eccb896f578a7c301', 'NEGATIVO', 'BadCutoffAverageAnticommutation', False),
-255947      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadCutoffCFCMirror.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_cfc/20260914_212457_207234/BadCutoffCFCMirror.lean', '0461eaa11c82e5b41cc0491ef4f581361659fde667a8745edbe5362c73974d22', 'NEGATIVO', 'BadCutoffCFCMirror', False),
-255948      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadDomainCutProductReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_domain_cut/20260914_230911_352775/BadDomainCutProductReversed.lean', '71fcdd5eda40b0eeb6cf525f7271c58d4993e762154cf36b5c3cc7740fe7016c', 'NEGATIVO', 'BadDomainCutProductReversed', False),
-255949      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFiniteMinorantsTraceRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_finite_minorants/20260915_001020_686955/BadFiniteMinorantsTraceRemoved.lean', 'f4d5e99f61a68406a785825fde967b71760b32b426f0a47f0a5994eb0a020034', 'NEGATIVO', 'BadFiniteMinorantsTraceRemoved', False),
-255950      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFixedPairRightPremiseRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_fixed_pair/20260915_004636_358749/BadFixedPairRightPremiseRemoved.lean', 'd765ddf71cf235fcfcb815d072789876c27f995add47e6cf6ce7436f3fd1a0a5', 'NEGATIVO', 'BadFixedPairRightPremiseRemoved', False),
-255951      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadFourierTranslationSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_fourier_translation/20260914_191900_385538/BadFourierTranslationSign.lean', '8aaeb497ed78087a4fdf1ef906db326fcd9e2f01571cad88bf1549c732d0f44f', 'NEGATIVO', 'BadFourierTranslationSign', False),
-255952      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadGNSCutNormalization.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_gns_closedness/20260914_203241_992224/BadGNSCutNormalization.lean', '87b7be53c8c1e22e419cb700385643a1123ff5ef3301d6efef08b5756196aa0d', 'NEGATIVO', 'BadGNSCutNormalization', False),
-255953      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/BadImaginaryScaling.lean', '0ece33df00d8322025921d33760be246fa2478e636129426af7df04c928164c5', 'NEGATIVO', 'BadImaginaryScaling', False),
-255954      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseCutoffSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_cutoff/20260914_201607_790672/BadInverseCutoffSign.lean', 'daa7cac5e507650848627bb56737c19756aa766380d456405f25eed58d19475b', 'NEGATIVO', 'BadInverseCutoffSign', False),
-255955      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitFaithfulNegated.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_faithful/20260914_224405_671929/BadInverseLimitFaithfulNegated.lean', '9442eecff438a5925c3a5bd568d2255fcc2178a1d814e31fada2b6a5c3c41b9d', 'NEGATIVO', 'BadInverseLimitFaithfulNegated', False),
-255956      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitMultiplication.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_weight/20260914_223830_661862/BadInverseLimitMultiplication.lean', '907824afcce6a4de6ab6b58a42e84ef965011e2e2133a77a02a7046e0bafc44c', 'NEGATIVO', 'BadInverseLimitMultiplication', False),
-255957      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadInverseLimitScalingSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_scaling/20260914_230018_722436/BadInverseLimitScalingSign.lean', '9cec30396ddba26ed5f467b8af6a42acb8dbdd4ecf043d88dd785e93a90f462d', 'NEGATIVO', 'BadInverseLimitScalingSign', False),
-255958      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadLeftConjugatePhase.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadLeftConjugatePhase.lean', '03cdf65b6af65bc923cbe7b810607e22561eab4d6e94b5efd7c2859556882c54', 'NEGATIVO', 'BadLeftConjugatePhase', False),
-255959      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadLimitSemifiniteInfiniteCut.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_semifinite/20260914_232209_097532/BadLimitSemifiniteInfiniteCut.lean', '0e8bce75a1623ec1c1eeccdfc4b63156762ab07c3e3601ff14a18c4fb7f15d37', 'NEGATIVO', 'BadLimitSemifiniteInfiniteCut', False),
-255960      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularCutBalanceComplementChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_cut_balance/20260915_024157_870326/BadModularCutBalanceComplementChanged.lean', 'c6eb95034443f6324d0538beee19e5c9d12074b934853cb185f04fab9935e834', 'NEGATIVO', 'BadModularCutBalanceComplementChanged', False),
-255961      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularFixedAdjointEqualityRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_fixed_vectors/20260915_010305_819028/BadModularFixedAdjointEqualityRemoved.lean', '1eb301b75336d95b914a31ed542c1680663a73736ed0cb40de048093ba8fb63b', 'NEGATIVO', 'BadModularFixedAdjointEqualityRemoved', False),
-255962      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadModularImplementationRightSignChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_implementation/20260915_011408_754019/BadModularImplementationRightSignChanged.lean', 'b89551c6d9d07e297a58f1ff739ab2c63fa4a7c04fe00f1df9c568f003300776', 'NEGATIVO', 'BadModularImplementationRightSignChanged', False),
-255963      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadMultiplierCalculusFactor.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_multiplier_calculus/20260914_192643_986503/BadMultiplierCalculusFactor.lean', '97cd7b7183a65b2c69c98f05cf58d471971d9b5472d215ba4e5ba60a0c8de3c9', 'NEGATIVO', 'BadMultiplierCalculusFactor', False),
-255964      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPerturbedWeightOrderReversed.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_order/20260914_215357_557192/BadPerturbedWeightOrderReversed.lean', 'ca99a4807d347cee82140eed1358256cd84c051387c67d79b3add2f1c2b49ecb', 'NEGATIVO', 'BadPerturbedWeightOrderReversed', False),
-255965      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPerturbedWeightWithoutJ.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_norm/20260914_214220_615645/BadPerturbedWeightWithoutJ.lean', 'dfee554e7fe413ce4f8ecb9d0cb27ddca7445f97bf94d076403d0f1f6d0a90ec', 'NEGATIVO', 'BadPerturbedWeightWithoutJ', False),
-255966      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadPositiveGeneratorBound.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_positive_graph/20260914_192030_402096/BadPositiveGeneratorBound.lean', 'eb2e7e6c005c21c44791085fd66ab293eb235db9886475fac3dcee158c85107a', 'NEGATIVO', 'BadPositiveGeneratorBound', False),
-255967      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadQuadraticTraceZeroChanged.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_quadratic_trace/20260915_032233_418970/BadQuadraticTraceZeroChanged.lean', '3ff720998e146f1a3bd0358b896260cca9782137d578d902d9320debf5bc8c1e', 'NEGATIVO', 'BadQuadraticTraceZeroChanged', False),
-255968      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegularDualScalingSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_dual_scaling/20260914_200355_496208/BadRegularDualScalingSign.lean', '3817f2c64bfd794f6552f8370e1e5ee3f1f90030386340c367cf586bcc7bde78', 'NEGATIVO', 'BadRegularDualScalingSign', False),
-255969      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegularPowerTime.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_powers/20260914_193438_740339/BadRegularPowerTime.lean', 'baad2e0625da8a47653dd551a204bb27172e041b5e0994497db495e3f5b830f1', 'NEGATIVO', 'BadRegularPowerTime', False),
-255970      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRegulatorOrderIncreasing.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regulator_weight_order/20260914_222806_744817/BadRegulatorOrderIncreasing.lean', 'e748c25bb2cc98356ff589ece68bdbec7a473fa881d450ac1b182be4c82d11fc', 'NEGATIVO', 'BadRegulatorOrderIncreasing', False),
-255971      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRightActionMissingStar.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_limits/20260914_203959_362602/BadRightActionMissingStar.lean', '45e19d0b25ff07b84c7aaf8e1df45a4ba27094416d263ce16a25c517731c9017', 'NEGATIVO', 'BadRightActionMissingStar', False),
-255972      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadRightActionProductOrder.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_algebra/20260914_210330_359497/BadRightActionProductOrder.lean', 'af22447b2b05e1750f2ca496cae44d92be90d4b2f25c9b441fb111bc07a740a8', 'NEGATIVO', 'BadRightActionProductOrder', False),
-255973      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadSineResolventLimit.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_sine_resolvent/20260914_211546_077493/BadSineResolventLimit.lean', 'dfe822c502c1e6437db749c5e5ae928499c42d13ff0d22a046ab6064af952cc4', 'NEGATIVO', 'BadSineResolventLimit', False),
-255974      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadSpectralGeneratorSign.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_spectral_graph/20260914_192201_786397/BadSpectralGeneratorSign.lean', '156ec2c91e7c8e3ba39a2763b760bfe063f66933f7d9f4f552a1f74b8f5b1e8f', 'NEGATIVO', 'BadSpectralGeneratorSign', False),
-255975      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/probes/BadTracialCorePremiseRemoved.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_tracial_extension/20260914_235524_187770/BadTracialCorePremiseRemoved.lean', '6b0eb1377710116e5b64f4710efa6ce3344dba1582694c67fbe16691d09aef89', 'NEGATIVO', 'BadTracialCorePremiseRemoved', False),
-255976      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/A1FalseValue.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/A1FalseValue.lean', '12053ed67718333e9f66a382b312b0e2975e0b0454c40f4fa1e926ab474bb1d3', 'NEGATIVO', 'A1FalseValue', False),
-255977      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalEvaluationTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalEvaluationTampered.lean', '9b5b709e4d4461d7daff80a815306986033e49c52ab367382a84bd3737180c55', 'NEGATIVO', 'TGLExt.V351BaseFunctionalEvaluationTampered', False),
-255978      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalWeightLawsTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseFunctionalWeightLawsTampered.lean', '185076fbb0f03c0c4d20ca435c2b11539f58a184c942388da079a85d18d2adc4', 'NEGATIVO', 'TGLExt.V351BaseFunctionalWeightLawsTampered', False),
-255979      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseMoreauApproximantsTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351BaseMoreauApproximantsTampered.lean', '2f7aaff1cc0476b1153a95d147b0109e0190c5b9b39b1e0d726d4c3bd3bb4ec7', 'NEGATIVO', 'TGLExt.V351BaseMoreauApproximantsTampered', False),
-255980      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ExtendedBaseDualWeightTampered.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ExtendedBaseDualWeightTampered.lean', '4904b29989f8d7c60ad4e49eae3d6d27b38720e008bc903d3787fc65271a1244', 'NEGATIVO', 'TGLExt.V351ExtendedBaseDualWeightTampered', False),
-255981      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ResolventPhaseFunctionsRejected.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ResolventPhaseFunctionsRejected.lean', '6e0de2ce46f4aa578d2bb8f7e43929af1ffcc59872c4464f8ca03fe116605f46', 'NEGATIVO', 'TGLExt.V351ResolventPhaseFunctionsRejected', False),
-255982      ('TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ScalarTomitaImaginaryPowersRejected.lean', 'TETELESTAI_V351_FECHO_MATEMATICO/probes/TGLExt/V351ScalarTomitaImaginaryPowersRejected.lean', '980987d8827d3696d415cb9f54e4f2207901611a81be3d14d9e5dbca127a4eb5', 'NEGATIVO', 'TGLExt.V351ScalarTomitaImaginaryPowersRejected', False),
-255983      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadCost.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadCost.lean', 'b30bfa30a6df457d4f33c42f742f50ffe19e07aade77d32511fe06cf180ad0a3', 'NEGATIVO', 'BadCost', False),
-255984      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadReflection.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes/BadReflection.lean', '5d81ce5a41f9ffea490ccfd8ea88b7b43117eea32e8c910b9d701e281bb31168', 'NEGATIVO', 'BadReflection', False),
-255985      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B2/BadFLRW00.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B2/20260914_162529_774695/BadFLRW00.lean', '2219fda0901410631759fc3bce36529810198e7c3938221cf51b7b0fd278fcf8', 'NEGATIVO', 'BadFLRW00', False),
-255986      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B2/BadFLRWLambda.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B2/20260914_162529_774695/BadFLRWLambda.lean', '1d595119e7584c8f9c8b9160fe8bfa842bcc6ac0f87c642d63345295a6299002', 'NEGATIVO', 'BadFLRWLambda', False),
-255987      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B3/BadSectorAbs.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B3/20260914_164138_873644/BadSectorAbs.lean', '29bdc7b6dd3df4d8ea4b6376609068bc3b23dfc506af5feda7f71400879c86e0', 'NEGATIVO', 'BadSectorAbs', False),
-255988      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B3/BadSectorClosure.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B3/20260914_164138_873644/BadSectorClosure.lean', 'b41b5680ee8219e9b626b2fa491fa9405720032a9d33fcb804d39683b796c9f3', 'NEGATIVO', 'BadSectorClosure', False),
-255989      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B4/BadThermodynamicFactor.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B4/20260914_165654_412335/BadThermodynamicFactor.lean', '2074dcb31c5644312d3b3344f0a630d8bedca8caf0aa5ddd4ba790e4513b2aab', 'NEGATIVO', 'BadThermodynamicFactor', False),
-255990      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B4/BadVarianceSign.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B4/20260914_165654_412335/BadVarianceSign.lean', '594c90617cba2b905b7cf8b332f6dc169d98fcab6900d39cfc36c066c8701d3d', 'NEGATIVO', 'BadVarianceSign', False),
-255991      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B5/BadAngleAmplitude.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B5/20260914_170136_924383/BadAngleAmplitude.lean', '54f6adf0e0f3f57f82b8f2917c2807b3665a6009a36840be2e3ffd964f0ba879', 'NEGATIVO', 'BadAngleAmplitude', False),
-255992      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/probes_B5/BadAngleFactor.lean', 'TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B5/20260914_170136_924383/BadAngleFactor.lean', 'cfabad97fb3ef50d4986f504c545177b5662816892d3daa55d7674fe685577b9', 'NEGATIVO', 'BadAngleFactor', False),
-255993      ('A2_SUSY_012/k/TGLExt/ProbePolarSupports.lean', 'A2_SUSY_012/audit/TGLExt/ProbePolarSupports.lean', 'aa0a84a68b68685f04b71e25ed89dadd8f96795fbb54627a89565f8118412812', 'POSITIVO', 'TGLExt.ProbePolarSupports', False),
-255994      ('A2_SUSY_012/k/TGLExt/ProbeRegularSusy.lean', 'A2_SUSY_012/audit/TGLExt/ProbeRegularSusy.lean', '8ec92193098a795066b9bc86803294ae626fb75694ef527564f73251ba9a0e22', 'POSITIVO', 'TGLExt.ProbeRegularSusy', False),
-255995      ('REVISAO_A2_012/src/AuditIndependentA2.lean', 'REVISAO_A2_012/control_attempts/20260915_160413_973301/audit/AuditIndependentA2.lean', '10c12cdd9fdd85581b1af48f9d57ea9dcf2e4918bb8eba1fdbff02e0a598c16d', 'POSITIVO', 'AuditIndependentA2', False),
-255996      ('SANEAMENTO_ADENDO_001_012/probes/GoodAntiunitaryPhase.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodAntiunitaryPhase.lean', '86cf4e6be05e517033fae6419ab7acb0fc3bb95c789ceabfeb7f2c255ba05f33', 'POSITIVO', 'GoodAntiunitaryPhase', False),
-255997      ('SANEAMENTO_ADENDO_001_012/probes/GoodDampingIntertwining.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodDampingIntertwining.lean', 'c47c09cdbdec6297099ab82899ebe73cef587a05b5496498e15d165b17cea0ff', 'POSITIVO', 'GoodDampingIntertwining', False),
+269363      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sequential_validation/20260914_183919_757182/core_build.json', 24780446, 1080, '4fdd22ffc22c570070e64ccad86c4a2b001698cf241397ce2b2a4dc42959e5ab', 'registro.json'),
+269364      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sequential_validation/20260914_183919_757182/fourier_audit.json', 24781526, 1138, 'e61c4d8b4470e94965d0238fe5dd78f33f5d3f473627fbdd5811430fca29667b', 'registro.json'),
+269365      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sequential_validation/20260914_183919_757182/fourier_build.json', 24782664, 1119, 'f922371282bc0fe1f73b3b78eaa7a13d3447866d613e41e561fe59b5ec417d46', 'registro.json'),
+269366      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sequential_validation/20260914_183919_757182/orphans_audit.json', 24783783, 1084, '61d5eba334d7a2512f564932064fb09a7b56f33ce86fcf2172f5bdb1f072662d', 'registro.json'),
+269367      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_attempts/20260914_211503_011045/process.json', 24784867, 278, '2254277ff72c9bb5c9e8435d9cd0eb3c1349b3fe6c58d02078b0c5a6ab87ffb1', 'registro.json'),
+269368      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_attempts/20260914_211503_011045/run.json', 24785145, 1968, '32fcb508135eafcf752e8ae733e0469c2c383c51850ca02773070677dc247d10', 'registro.json'),
+269369      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_attempts/20260914_211503_011045/sources.json', 24787113, 512, '6b553969386cfc1bb4d48f33a8b41364e3492e3cfb65dd4ef2d4031aaa88796d', 'registro.json'),
+269370      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_validation/20260914_211502_755351/audit.json', 24787625, 224, 'fadb38fa9e6b3e2610a883e3047d349ff1edb0b9e0e33c550db20c8880d3438d', 'registro.json'),
+269371      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_validation/20260914_211502_755351/build.json', 24787849, 203, '5bc6a5e200e3115933d5371ac44accc0dbd9144630b94d056a877549a76cf51e', 'registro.json'),
+269372      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/sine_resolvent_validation/20260914_211502_755351/complete.json', 24788052, 73, '8df8ea3006a9176129e4695adda74c396370e1bab8a1cffd608fa7fd5c22581b', 'registro.json'),
+269373      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_attempts/20260914_192122_411832/process.json', 24788125, 278, 'a7022d99ec58cf3a104e92f6fcfcf7bb50922a34be841a10da879ef1d62dacaa', 'registro.json'),
+269374      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_attempts/20260914_192122_411832/run.json', 24788403, 1967, '82a197e08ae574f6e34dfd62f40a9e3d3776c15552e9e6eacce854e08bd46ac9', 'registro.json'),
+269375      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_attempts/20260914_192122_411832/sources.json', 24790370, 511, '297d00ab16f998fed08e5903b571095fc520decd5b169f7738fd5b6c96d16586', 'registro.json'),
+269376      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_validation/20260914_191342_029435/audit.json', 24790881, 224, '5d56da93a9ff485b9df175c194e309318abdb1f0fef497ceb5de15dd035f2481', 'registro.json'),
+269377      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_validation/20260914_191342_029435/build.json', 24791105, 203, 'd4840141f3461961b047ec06c9aa64afea23bdbab71d4fc536284af878ec2d09', 'registro.json'),
+269378      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/spectral_graph_validation/20260914_191342_029435/complete.json', 24791308, 73, '8ec8045ae263dd58fa80384869efef4c5b4cf4fc708ef1fbf011f676c41b4426', 'registro.json'),
+269379      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_a1b_complete_delivered.json', 24791381, 2769, '554f8eabceee05c0845263216d52f0d85c20791e1fa793495569bb3fb04dc3fb', 'registro.json'),
+269380      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_a2_delta33_entregue_20260915.json', 24794150, 3515, '384fd877b3ee42d90ac5501264a6b119403b38f50c314befa3264c4b939e8eff', 'registro.json'),
+269381      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_a2_entregue_20260915_final.json', 24797665, 5235, '4dd29327ec33addd15d11cdbdb35e7b10e43e984597a5dbe8f35e8965d09b048', 'registro.json'),
+269382      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_a2_projecao_finita_20260915.json', 24802900, 2585, 'b177b53b0eb5bc46d772b96f77bcb81af91696c48d7b4735a68e1425241d7772', 'registro.json'),
+269383      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_a2_suporte_e_parede_20260915.json', 24805485, 3263, 'c3c56a952a57597593b784e554f4d5c1915cd0077f650a9d2d66980a0d413329', 'registro.json'),
+269384      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_adendo001_tres_entregas_20260915.json', 24808748, 3861, '242245e0e41e3fd97b46090f1268c9d44c950e41c13203e58b2f7c38f6c0a32f', 'registro.json'),
+269385      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_comunhao_total_20260915.json', 24812609, 2023, '004e7277a109ed9e27d1c12d0052ee7086a18af1439de6ba58d387d87e2b4b19', 'registro.json'),
+269386      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_discussao_rotas_quatro_linguas_20260915.json', 24814632, 1738, 'e6a7257e9e9da7a58c42aa359e391d81bb3a987220baa4d05d4a6dddc585e67a', 'registro.json'),
+269387      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_full_witness_20260915_1445.json', 24816370, 4232, 'db24755bc9be86f2b80640a044d81cec066872d993a00af05cfa7bfd6c6d34fe', 'registro.json'),
+269388      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_inicio_a2_adendo001_20260915.json', 24820602, 2606, '39aa635d4483c88e4ba3e00f8566022cc1ac0bcdd662d04dd45cf83161a3c747', 'registro.json'),
+269389      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_limit_and_faithful_author_pass.json', 24823208, 2246, '048b8dc7d19b415b7e8dd18a71cb98d179b0af69a97e1dd8476f67808c46a3e0', 'registro.json'),
+269390      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_limit_semifinite_author_pass.json', 24825454, 2248, '2f96b0cc57b1d02197f895e8f4b9458256cac6451589d83b1463a0aa3ac2da4e', 'registro.json'),
+269391      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_nineteen_delivered_all_positive_dev.json', 24827702, 1786, '4795cba03db42a7a8b44038d50ffc5140c82cd93063cc51627b8523a17e66a94', 'registro.json'),
+269392      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_norm_delivered_order_dev.json', 24829488, 1224, '9e125842ee6909966033bae531685c1ae5b4137a14ae61fdcc58376511121e7d', 'registro.json'),
+269393      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_order012_complete_with_a2_consultation.json', 24830712, 2508, 'f10a25f27393c1ef0c6de4a107e63dfeb13e19a1f6b3161a795708ea24f3fc9d', 'registro.json'),
+269394      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_quadratic_trace_dev_pass.json', 24833220, 1241, '390f20374699221ec7d4c466b7ac6bcc0277fc4240bcf08035c0e1058899a205', 'registro.json'),
+269395      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_quadratic_trace_elaboration.json', 24834461, 1637, '6b97c688674c5cd09b91a1a19d6363dbd90c4f56ad56e3aa171dbf3f51690684', 'registro.json'),
+269396      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_right_algebra_dev.json', 24836098, 2863, '5fddd47f7758c36cb1030f83c3e75455adfe17ed65b42c3020071827f86130d3', 'registro.json'),
+269397      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_sine_cutoff_delivered.json', 24838961, 1404, '430c689b4fd7f267fc24c32ea7f059848b1128b3b6359935ee8db41312044c6d', 'registro.json'),
+269398      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_sine_first_dev.json', 24840365, 943, '1fc13671ce1af7b4b33103272a969f490b7a883d9bdf9d9ec8c6e157cf466ea8', 'registro.json'),
+269399      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_review_pending.json', 24841308, 1306, 'db09158d2f87e031e35a241048aeaabdfde72a83351ced9f4115e1eaa100bfba', 'registro.json'),
+269400      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_three_author_validated.json', 24842614, 1226, '05649cdc4bb7af21cb4820440ba9b7f7888111ac238cdf3156a6f787092ef5ad', 'registro.json'),
+269401      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_three_delivered.json', 24843840, 1175, 'eb1f16ebbaa5d0ba7d3837141f69229bc6510d54c0effda86510eaf275e5848a', 'registro.json'),
+269402      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_three_dev_helpers.json', 24845015, 1789, '1ad9e4cbdab62beddce4305344f3302d24e3fe2d07e59fde617006627ede799d', 'registro.json'),
+269403      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_three_seven_helpers.json', 24846804, 1622, '3b52b6a08e0ad60d199b36da8ac0e379e811ae019e87ab29672684fa76cf8a7f', 'registro.json'),
+269404      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_thirty_two_delivered.json', 24848426, 1783, 'd061d3029df4871eba99f19652fca5037d0fc66a482978e3a07574487a03a962', 'registro.json'),
+269405      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_trace_completion_20260915_140834.json', 24850209, 2777, '5e8e6fcdf9619cf4774d955f62a856072c297b1047e6177f5728f279e6dc07db', 'registro.json'),
+269406      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_twenty_five_delivered_semifinite_dev.json', 24852986, 1170, 'ee73a110e04b0dd23e7ac175e65669e76df976d5d1149b614a35a0576c51eb05', 'registro.json'),
+269407      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_twenty_seven_delivered.json', 24854156, 2330, '0ff512e86f0e922bd8fa80264ceb9b1e942e86926ab4e4c81e786b7867523fc1', 'registro.json'),
+269408      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_twenty_six_delivered.json', 24856486, 2737, 'c8999ea1dd7f0131f3b7e9d2d9161b954aa2dd27179c7ad1ca1643ba6c9b69bd', 'registro.json'),
+269409      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_twenty_three_delivered_scaling_dev.json', 24859223, 1115, '969d68e7d5265af008caf686d26ba8ec768e83b33a5fdfb4f338e4434ce88bf4', 'registro.json'),
+269410      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_twentyone_delivered_limit_dev.json', 24860338, 1724, 'db08676e868ff73bf3cddfc5090c400c2908af065425fa9415e4d220bad5784e', 'registro.json'),
+269411      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/status_two_right_action_candidates.json', 24862062, 1376, 'eb4632e003635e47c4d8b41097cc0c257d661219d8329be870b3b2276bf2b055', 'registro.json'),
+269412      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_attempts/20260914_235447_962507/process.json', 24863438, 292, 'fc744dfc082b5b4506e9c83dd814539a575860ddab3cda1d13f6b60a7d2cdcef', 'registro.json'),
+269413      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_attempts/20260914_235447_962507/run.json', 24863730, 2011, '049f717750bf5c2262fa2fcacaa054eae6a0d5a780110d9aeb666a49443412dc', 'registro.json'),
+269414      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_attempts/20260914_235447_962507/sources.json', 24865741, 534, '06a3acc8b580579fee2a89f4fa3b13d659943bf1ecb4bfa8f5787838113ae374', 'registro.json'),
+269415      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_validation/20260914_235447_725074/audit.json', 24866275, 227, 'dda1ee2068b8c93b697a16951e627a10dd27e461b36362e26d749f4d670d0cea', 'registro.json'),
+269416      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_validation/20260914_235447_725074/build.json', 24866502, 206, '9afc400507b9190a30f8b0d3969a7cc2f6430b783f96fc6de1c99bb210da2faf', 'registro.json'),
+269417      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/tracial_extension_validation/20260914_235447_725074/complete.json', 24866708, 76, 'b996d7ade147fc4f82964e032c06c61237287672d38ff125bb1c1f7a0aa5d714', 'registro.json'),
+269418      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_attempts/20260914_215916_138194/process.json', 24866784, 286, '1552945bb6f07a4300fe036951c6fa242429dbd4d8114604133c24a5e03509cf', 'registro.json'),
+269419      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_attempts/20260914_215916_138194/run.json', 24867070, 2002, 'e1b1b75366664b838edf9c7c0b7a8d095d5ca84ac2e43f1e7321d6abb0804195', 'registro.json'),
+269420      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_attempts/20260914_215916_138194/sources.json', 24869072, 520, '54f8347bc8a6a2b85703663217826e6f73bc302777ea9c6c1853745facc4ca9f', 'registro.json'),
+269421      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_validation/20260914_215915_889706/audit.json', 24869592, 233, '5d94ead278953811da80f28cc57222809ec91cc2b7380dac90a489ceb45a5701', 'registro.json'),
+269422      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_validation/20260914_215915_889706/build.json', 24869825, 212, '4bc38adf8aa8d2184c20ff48bd66fbef3cd18895e14aeac3e5a16d48d7729f9f', 'registro.json'),
+269423      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/weight_average_recovery_validation/20260914_215915_889706/complete.json', 24870037, 82, '6227269a32018694b409f55b1691c98b79eb523b86d62155a5dc3ab0fa35ff23', 'registro.json'),
+269424      ('TETELESTAI_V351_FECHO_MATEMATICO/VERIFICACAO_MARCO_A1_ANTERIOR_E_BUSCA_PREDUAL.json', 24870119, 1257, '0de873ac79464dd9cee9be9c68784bcc25dc8197eb5cece1d0008e993ab61212', 'registro.json'),
+269425      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/CONSULTA_A1_IMPLEMENTACAO_MODULAR_MESMO_GNS.json', 24871376, 44819, '53fd254f7b88b904473a6b9b6c2cdfc0a83b65ecd22b5ca150245c4772408804', 'registro.json'),
+269426      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/CONSULTA_A1_MOREAU_PREDUAL_pins.json', 24916195, 3612, '1b8659af1d84940db72a2f7aa29de6cc5a51423e6f604462a4d3237788f2f83f', 'registro.json'),
+269427      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/CONSULTA_A1_PREDUAL_CONCRETO_QUOCIENTE_pins.json', 24919807, 8655, '5fbc2706e59a6d6427a0bbe78d9d3a8cc5f2992f18015951ec89f107b6d47ce6', 'registro.json'),
+269428      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/REVIEW_A1_AVALIACAO_FUNCIONAL_FINAL.json', 24928462, 16453, '7e13f7132925d1bccfa1356fda28b7ea413ed62885042c507a7e1da2b259e592', 'registro.json'),
+269429      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/REVIEW_A1_LEIS_FUNCIONAIS_FINAL.json', 24944915, 11048, '7fc894372fbc8b68656d299fee67385d939fdf1b4e71124a84fa7589c55eca90', 'registro.json'),
+269430      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/REVIEW_A1_NORMALIDADE_SERIES_FINAL.json', 24955963, 9147, '1443ff6b6cc05240cf8f194be716a713229a207328ff88f2d857bddcee8707ed', 'registro.json'),
+269431      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081627_240064/author_run.json', 24965110, 2271, '7e6b67262ca7a424fb046e22cbd93eacefb6425cd5aab0e3f2f2375c22806ec2', 'registro.json'),
+269432      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081700_584120/module.json', 24967381, 814, 'b175cc9c80b901c1a29a53ee31f6a1b26fe65c454cf0e37813f57cd28d8897d7', 'registro.json'),
+269433      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081700_584120/preflight.json', 24968195, 4831, 'adf4d8b447176762735415d909ef047c16845844af883e5b0024e6397ffdc421', 'registro.json'),
+269434      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/auditor.json', 24973026, 3393, '7ea224699649a3e19ffcffdb94810b7b369fba85e98a547dba5ab89b988465d9', 'registro.json'),
+269435      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/auditor_run.json', 24976419, 830, '978272718179455ee18a7538d277dab1290760b7aee86451a5ad6d3cdb34b5e0', 'registro.json'),
+269436      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/inputs/20260914_080121_099033/run.json', 24977249, 2271, '5bdd28961b770b8611f1e2104457bfa9740c1e13b9bb5a242db87400a683269b', 'registro.json'),
+269437      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/inputs/20260914_080951_993951/run.json', 24979520, 2271, '156f4073523c1b1280fdb12469079a509717e1f9b1630661428b82854e00888f', 'registro.json'),
+269438      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/inputs/20260914_081233_145150/run.json', 24981791, 2231, '3b2819d3e4161ba0d9f934fe9c1002c3156f8107e37fc720f08c4ef4f65edefd', 'registro.json'),
+269439      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/inputs/20260914_081310_479904/run.json', 24984022, 2319, '80dbd16a219c6ea6a61913a386b098398ef61997e3fc38fd5220c36ce4d8c9bd', 'registro.json'),
+269440      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/module.json', 24986341, 2106, '7ab4bad72fee8676ec67f568a992255e2be986a90cd9b43e8d58dcc6858fd90f', 'registro.json'),
+269441      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/a1_independent_20260914_081736_089694/preflight.json', 24988447, 4697, 'f2fe6fb06ca277427646b3aad8b0ba4e41de7c9c79c1b9db59c44b13924e44a5', 'registro.json'),
+269442      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/author_final/run.json', 24993144, 2363, '2a9fec5565f129a4659b9df956941d978ddaddac3d1f1da5a6084c186ae37522', 'registro.json'),
+269443      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/author_history.json', 24995507, 6904, 'd53d6ebcc5665665aba49ec14716a480f292f64a84321a57466e15fe98007847', 'registro.json'),
+269444      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/module_run.json', 25002411, 979, '067d614d1c2fe85012352e16a73ecda3fd4af3316e4cb95966593ae6cc6a1de7', 'registro.json'),
+269445      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090448_645300/preflight.json', 25003390, 5996, 'a17813dbc654096251ecc027eef4d00a75e6a55dcba46d4d1cccce1150716868', 'registro.json'),
+269446      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/auditor.json', 25009386, 1387, 'b1a0d4561b05c59a2e031bfcfd9154ef55121ba455d813efa94f48689aedf58b', 'registro.json'),
+269447      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/auditor_run.json', 25010773, 1005, '7c4933067fb52d2eaf6fae2b27c8bbf06d53464f8fcc5d1dc842f4e421c5174d', 'registro.json'),
+269448      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/author_negative_readback.json', 25011778, 2834, '253ac05a02de1d49c26c39f0f842b4479196d81dd2c119cf2cccf01a3a289803', 'registro.json'),
+269449      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/compilation.json', 25014612, 3147, 'b22f42448e9c6cae0397c5b9575dbce57cf0deea9d853fe93419595bb8b833db', 'registro.json'),
+269450      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/module.json', 25017759, 1424, '840c8d5d5b876d413c2b8fe63ff283ee669e42d257f8069cae27a18ff93ee36b', 'registro.json'),
+269451      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/module_run.json', 25019183, 1042, '05b466b89e1d2185f4ea1e8c7d218c71fad8c00b9a960a8770b498cb8f8b1417', 'registro.json'),
+269452      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/preflight.json', 25020225, 6208, '1849f3bae1b070f4d9e41c69820064b34212f28c90569d6e6dc8bbeb3952e534', 'registro.json'),
+269453      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/base_moreau_independent_20260914_090556_274602/verification.json', 25026433, 6183, 'b420e49573befb94634896113693bbcd2bdbb92db2a41f708d579546e09d6978', 'registro.json'),
+269454      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/auditor.json', 25032616, 2579, '8bb7203b80187c60a770b20765feef88edf67022cf80bd2c98f66cb8daedd87f', 'registro.json'),
+269455      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/auditor_run.json', 25035195, 1014, '547eafc93bf1c15e3b3c6251b27dcf91797683b677d5fbc340575d2868327ec1', 'registro.json'),
+269456      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/author_final/run.json', 25036209, 2363, 'a7d41df50173e4ce1e77257e39d683f40b385a25c517f759fd568ebc8bb433ba', 'registro.json'),
+269457      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/author_rejected/run.json', 25038572, 2363, '0cead164f79483355ded3c53e35bc50e216792e392c16f10f96841e20e3f36e9', 'registro.json'),
+269458      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/compilation.json', 25040935, 5770, 'ba30922cf32eed1fafadb7c366fdeaaf52bfaa9459eb7258430d8a22a220e8ff', 'registro.json'),
+269459      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/module.json', 25046705, 2612, 'bf1d41415e7c4c254c36a5199ef013e7fbb7779072a05baaa4e01fb3874a2a9b', 'registro.json'),
+269460      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/module_run.json', 25049317, 1047, '9b35a3544ba6c6fdbeee80f6ee12e35bc81e9a496025afa2f19f6d09a87ca868', 'registro.json'),
+269461      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/preflight.json', 25050364, 4995, 'a2282f1432b00f9a1445df2df6d2791ff68f446f5458d3ff9d042159f2e83a04', 'registro.json'),
+269462      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/extended_base_independent_20260914_084553_472856/verification.json', 25055359, 3048, 'f99729f44d264ceba34f44d58388fb24e35ae92e7cae8404738743e5121a5328', 'registro.json'),
+269463      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/auditor.json', 25058407, 3507, 'f9b19ad9d55f7775269b0c896ef0df1cc17d29b20c30605b38592713f654bca8', 'registro.json'),
+269464      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/auditor_run.json', 25061914, 1063, '5b8d80fa9a1585c3f0546175d2e545fee7098f1cb229434c49be30eb31d6f4a0', 'registro.json'),
+269465      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/author_final/run.json', 25062977, 2367, 'a03372a73e8c76fc6c8b2c43cf0c7e60b36ac6f11d56b6d3e842b5dddcebb872', 'registro.json'),
+269466      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/author_history.json', 25065344, 3421, 'c359e0192ad19ffce06b204d48080928c267a86618f34d6ea25fba8e6be20500', 'registro.json'),
+269467      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/compilation.json', 25068765, 7723, '1defdaa76cdaa092dfb0ccc094080669fb401f8395261d1b0d5139652f50984c', 'registro.json'),
+269468      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/module.json', 25076488, 3520, 'ce68457f2ee1f0df0c55d64f5f8f1b0a905e5c28b0a9058241a912bbdac7e755', 'registro.json'),
+269469      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/module_run.json', 25080008, 1076, '0964d35cbe797d1f186285df4f08dd11caeee50f4f9c0288c4873fb89614f46f', 'registro.json'),
+269470      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_evaluation_independent_20260914_093032_161654/preflight.json', 25081084, 6290, '5f93b1e04f0968c7bdca4d9785d57863210ed2f1e73e961bbd8481ddee09ac95', 'registro.json'),
+269471      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/auditor.json', 25087374, 2473, 'bd9c139bf1e8e75938a4fdcc7a2f9a2037c0c7f09b6128a4eb3669331c1aad32', 'registro.json'),
+269472      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/auditor_run.json', 25089847, 1045, 'bf99dca428eda1fa03ec7afca480c88493b14b7a650a893883a90d1f9d3159d2', 'registro.json'),
+269473      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/author_final/run.json', 25090892, 2367, 'a5f330ec411e55d1742d99b40b810eb188835663fd47f9274179ce11711be301', 'registro.json'),
+269474      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/author_history.json', 25093259, 2831, '7cafc227a816b21abf11fdde1b4229625be7abffda8f6d9c8ee8b3137bc280eb', 'registro.json'),
+269475      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/compilation.json', 25096090, 5476, 'acd057d7df0895f3b1c9b7ad6b81783a64471b7aae806452af129a1079135b69', 'registro.json'),
+269476      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/module.json', 25101566, 2487, '11d514a00120706e32830c48abad78e38e84261acba349b867a1682894d0221f', 'registro.json'),
+269477      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/module_run.json', 25104053, 1059, '044272c033bf52cb962e3d1e264f820d233783df9a564ca8d476b1df6e9678b7', 'registro.json'),
+269478      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/functional_laws_independent_20260914_093642_937361/preflight.json', 25105112, 5878, 'eb9ecec9956bca9b7f896ea4eccc09d5b738cf81df73475d04856c654c17fede', 'registro.json'),
+269479      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/AuditResolventPhase39.run.json', 25110990, 7244, '218d4a9542cc20bc0d9a531aded970fc41ed32704f5f486728448ac8efb7b193', 'registro.json'),
+269480      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/AuditResolventPhase39.verified.json', 25118234, 29258, 'cc2544cd0149beec588a30c0092847b45e899eb58cec4dd90e7d7f76e3716c9a', 'registro.json'),
+269481      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/V351ResolventImaginaryContinuity.run.json', 25147492, 2564, 'fa758e2c11193c5811a854dc4bcabff1d8caac73969b044e2d551b6a2a8f3536', 'registro.json'),
+269482      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/V351ResolventImaginaryPowers.run.json', 25150056, 3284, '63b769f6f7e0629f2c34ef0aa5269546c390f8cbfe5243c1e2327968430ce6c7', 'registro.json'),
+269483      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/V351ResolventPhaseCalculus.run.json', 25153340, 3347, 'a6d9776641653362bd231173a47f62a18f7b310448fe6e2e2e6bb3e8b9d21742', 'registro.json'),
+269484      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/V351ResolventPhaseFunctions.run.json', 25156687, 3237, '9e24fa4ea09dce984bcdccfaf256b723a1d1b7c6d7fb18d5d68d0c24ff9f1397', 'registro.json'),
+269485      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/V351ScalarTomitaImaginaryPowers.run.json', 25159924, 3192, '9786c5131915c954d900ca903fdec576ebafdba840c8abe60379938e57d4fb5d', 'registro.json'),
+269486      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/author_final/V351ResolventImaginaryContinuity/run.json', 25163116, 2375, 'aeef8f329352d327d76b948c0b2f79e01c7f3f5508f614c32551e9823fa26c8c', 'registro.json'),
+269487      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/author_final/V351ResolventImaginaryPowers/run.json', 25165491, 2367, '97ad2af760322c1844bdd7a283b4c326f42ff8186e81d5bf91c128145e21291e', 'registro.json'),
+269488      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/author_final/V351ResolventPhaseCalculus/run.json', 25167858, 2363, '4ee160db6f99dd8b29d2e65bb2459872b3f28c8ace7386e12c5c9c015082940e', 'registro.json'),
+269489      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/author_final/V351ResolventPhaseFunctions/run.json', 25170221, 2365, 'b29e1a93a0ef933c8bcb56a39e6368ad8c99418203cf4a4d457580568f9495f9', 'registro.json'),
+269490      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/author_final/V351ScalarTomitaImaginaryPowers/run.json', 25172586, 2373, 'dee637675f487a1586592a21c1ec6a894e895f858038fe0153fea85b2aeba064', 'registro.json'),
+269491      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/resolvent_phase39_independent_20260914_101512_721055/preflight.json', 25174959, 38268, '8853e076ef9311b1ee93c0e6f06a465c1bf59c6a98daba79628ec83133df1c0f', 'registro.json'),
+269492      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/auditor.json', 25213227, 1319, '80de81e56576f606d10cf9ab6bfa0f9fc80ad06deb4af9ddb3219c4b513036bc', 'registro.json'),
+269493      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/auditor_run.json', 25214546, 1054, 'aeb646e6f935d7df8e808ba375469ad1cb12462bb1b564b8f786bae44049891a', 'registro.json'),
+269494      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/author_final/run.json', 25215600, 2371, '2f0d11cde43b1c03c1c0f38fc18477bbe5b65f60be8f03619a3b274ddd4482c0', 'registro.json'),
+269495      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/compilation.json', 25217971, 3009, '6cbb86284cd61229ba328c1db5d529cebf305c9c9f98b9b1032d8153531e078b', 'registro.json'),
+269496      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/module.json', 25220980, 1344, 'bc9532ba34d6b4d098bd9005fdd76691d009f0681bf040ebc9a12e304c5f3720', 'registro.json'),
+269497      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/module_run.json', 25222324, 1079, '69c4e57cfdb78b082925212fb5bc66a3f1988cfa37e984bd0691ae98a62ee14a', 'registro.json'),
+269498      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/preflight.json', 25223403, 4088, '3aeb02348e7fa7f85215325db3d19766dbed31b58e26d362413da5200bec22c8', 'registro.json'),
+269499      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/scalar_semifiniteness_independent_20260914_085400_122493/verification.json', 25227491, 6747, '4650f59bc6ae20d4b0b06410d482d511c637315f9ff528ae2bd1c876ce7f543f', 'registro.json'),
+269500      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/auditor.json', 25234238, 1521, '8106293d47c99f5526e8a41673d8861a560d687745ad659d3d34b32bdb832b38', 'registro.json'),
+269501      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/auditor_run.json', 25235759, 1038, '52ec6f86a1c7f8865c77a6a776d260fc743463ebd646df9349f744d0c9747e81', 'registro.json'),
+269502      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/author_final/run.json', 25236797, 2357, '1bce8deb8cb293d2a3d8027a48b3672ad15d001aefa7c7820e167e147ad55851', 'registro.json'),
+269503      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/author_history.json', 25239154, 1155, 'b17dffcb8478f85f92bbc01253f9dbf4e96c6ac006581b090439b79207e64fa8', 'registro.json'),
+269504      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/compilation.json', 25240309, 3411, 'c1d9c57387767d76375cc7b20c2a30dfdcacaa9c89b299e493a8d9ab73c664ee', 'registro.json'),
+269505      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/module.json', 25243720, 1534, '7fd1420c7e15290acae12b177f003e4a79083d10c5bc94e257317fb1d3c4ec13', 'registro.json'),
+269506      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/module_run.json', 25245254, 1051, '29625d77a96e294f310f33bb0a8ba09fa9224475ece8841434c05528e231a4a9', 'registro.json'),
+269507      ('TETELESTAI_V351_FECHO_MATEMATICO/revisao/series_normality_independent_20260914_094019_216956/preflight.json', 25246305, 5403, 'd0ee05bb72551f658bfe843d94e4993da3cce8b8d866b587c977f64fb7d6bcd7', 'registro.json'),
+269508      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/ALVOS_B2.json', 25251708, 7122, '97455f1df343361ff01c8c1ecf1c18607b0e3c298f00e0d1c0fef29f744bcae7', 'registro.json'),
+269509      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/ALVOS_B3.json', 25258830, 5179, '28c7d5f0c94030164c3b72b49395be854bcd8aaf11b2d886a36b96f1c543a502', 'registro.json'),
+269510      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/ALVOS_B4.json', 25264009, 6688, '1a7793b3293c0cb6a1ef5e904c73cae11517ff835ea59b979f35119bf78a9819', 'registro.json'),
+269511      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/ALVOS_B5.json', 25270697, 943, 'dd90eea69e5113421976a7f9711c3db0a1a82542596c2f4922880b52f1cfea59', 'registro.json'),
+269512      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/ALVOS_B6.json', 25271640, 2286, '235109fc6c1d7fe8e0f08856a1368e7c2e3e2daf1b9068899f72a05fbafa8c02', 'registro.json'),
+269513      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B1.json', 25273926, 4614, '8e8566d76dad232d421391f4e3118ef7ac1a1c41885acd81188b1d00301cbcd4', 'registro.json'),
+269514      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B2.json', 25278540, 17098, 'b34ac3c993f086261a421bf945625e9783c9029f8238edc99ac0ef7eda9ed4fc', 'registro.json'),
+269515      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B3.json', 25295638, 14174, '8b35c067b9e2e1e38fdd8bd16af93d7efe103efd1fea6e2fbdfe13ba01a7918a', 'registro.json'),
+269516      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B4.json', 25309812, 16603, 'a06c94d207091eb94907f2c08404cd4f9188ea1d0dfa22bd6c911277af52a7a5', 'registro.json'),
+269517      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B5.json', 25326415, 6961, '0b6d4cd5bf0f978691042802d04dfa51eabea9be0d3760d78254685223beb5e9', 'registro.json'),
+269518      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/AUDITORIA_B6.json', 25333376, 6540, '93158a14a6bf82ab4104a866c41469cd003f979fbed2194c82137629c4abe227', 'registro.json'),
+269519      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B1.json', 25339916, 3328, 'f3e4742de713b0de1b950dfdba59ceb519dde6dfca17664fbf527f78d1f12512', 'registro.json'),
+269520      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B2.json', 25343244, 2947, '06c10b5236a2bfb3c3db94bc1fe48e3ea428d83d1cb5c66fd297e6a688d1dd3a', 'registro.json'),
+269521      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B3.json', 25346191, 3175, '85edb7e0ce13551f4e59bc50ae58f356834fa19e99e29c87a40e638504802822', 'registro.json'),
+269522      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B3_RETRY.json', 25349366, 844, '710c2f1963e7e1eaa89e71fd316506a9ba855e526ef744a058a0290decbb16e9', 'registro.json'),
+269523      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B4.json', 25350210, 3192, '232b5a8aced7441ec56a5d099023819ecca5fee8c83a2561700aca70aebbd9e2', 'registro.json'),
+269524      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B4_RETRY.json', 25353402, 855, 'cefddc417feeafaa8e0d87707333c36f8bc4b300537cd821891eed858425de2a', 'registro.json'),
+269525      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B5.json', 25354257, 3078, '5399171c3c11c8ac29006aad3232850467e306cc75317f124a4934a80d8aa045', 'registro.json'),
+269526      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B5_RETRY.json', 25357335, 862, 'e156d014cfd5388fd55fca9413b2340141842f22a02ab2339e1b29031f7b2292', 'registro.json'),
+269527      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B6.json', 25358197, 3470, '19ed87eab8e2e7b5f6c85a6dd3da9fa5c77fce707dafa71bf136c3a8394f3936', 'registro.json'),
+269528      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/BUSCAS_B6_RETRY.json', 25361667, 921, '4ff90bd92b225de89267aed56d7755bbdd8e0f6f1a961f19786cdf281e36676f', 'registro.json'),
+269529      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/DEPENDENCIAS_LAKE_V353.json', 25362588, 3039, 'c5e4b7794794f2bbd049ccbe4b9cb461f9bab6dcdb19acb7835650c6b568a2d1', 'registro.json'),
+269530      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/MANIFESTO_B1.json', 25365627, 12163, '3c3d11820b7ff6e8d119bfac16d7faffa53c43dde5a1219480944e60e28d7d95', 'registro.json'),
+269531      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/PROPOSTA_EXTERNAL_KNOWN_THEOREMS_B6.json', 25377790, 6428, '42eb7f61c444f84fe22434e1a4dd9f99970db9017a0203d15c9802f4bd4d28f6', 'registro.json'),
+269532      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/PROVENIENCIA_B1.json', 25384218, 13183, 'dc9b9bd2f8af248cfe2de2003c5d3090abed58f1b50e6102cea131f12305b6f8', 'registro.json'),
+269533      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B1.json', 25397401, 19807, '8cf82a69a3f7aed1f82fbd2a9263cb1f4784e56be8cd3a5a71d886543e10845f', 'registro.json'),
+269534      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B2.json', 25417208, 21817, 'a96139f9b8a4906c64040e464a8b7e28e0fb292aba93c61311d37b9b9d6ed8e4', 'registro.json'),
+269535      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B3.json', 25439025, 19763, 'ec48b145eb0f6504aa6da2e7cc7d1d142e58500dcaf5cecac3b929cd7c5e81e9', 'registro.json'),
+269536      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B4.json', 25458788, 18813, 'f24edc462dd131e52459d0b4a441a280e485155ef61513ae90c2ebefe23cdbc9', 'registro.json'),
+269537      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B5.json', 25477601, 10321, '3a8ae4aa0ab019283f6189cfb7f5737e573f2d0b2a56da20208af5eb6fbd5ac2', 'registro.json'),
+269538      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/REAPROVEITAMENTO_B6.json', 25487922, 13398, 'b252cc0dbf00d0d79d0f042961e14bf77e85f60ee141f641129b4f1b7022e697', 'registro.json'),
+269539      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B1.json', 25501320, 479, '5cd90d0741f80c4ee6c087cd30cbce28fdc0d988da12086657bac9ea53baa82e', 'registro.json'),
+269540      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B2.json', 25501799, 533, '37f53e6eb41d21653c2c6eb6f2850d78b089c8bde3b100138c104e8f39f2374d', 'registro.json'),
+269541      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B3.json', 25502332, 539, 'abfb1237d7ff7b6c80381d44dffc7391385c118d1b46ffb916d0bdfbe0c42542', 'registro.json'),
+269542      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B4.json', 25502871, 541, '238a6736d0411589c4dc4b87bd354ae8e8541f8bf3b2fe745ffb6ae6ccb140e2', 'registro.json'),
+269543      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B5.json', 25503412, 528, '949c0413f224045160a5bbcfca3bfe4251f000439074d7b0a659eee449ad42b6', 'registro.json'),
+269544      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/RECIBO_B6.json', 25503940, 531, '34b53140b1c0b50d0c27b4faa0a4a80985c81f87ed40d3eb59bb3cd3a807f907', 'registro.json'),
+269545      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/VALIDACAO_DOCUMENTAL_B6.json', 25504471, 487, 'e6313bb164aa226084bc017d8ac6dd70f8159d0f103143dbde44d08a99bad2e5', 'registro.json'),
+269546      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B2/20260914_162529_774695/commands.json', 25504958, 3442, '14c2e8a6058fafeed8f7c660d7bfbf4a9b80e3c85d9939be071226496e6d6826', 'registro.json'),
+269547      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B3/20260914_164138_873644/commands.json', 25508400, 3482, '88aaa99823e0d8028c99b54fce9b0b63c5ba782ea671c962ae82ccba7f51ce3f', 'registro.json'),
+269548      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B4/20260914_165654_412335/commands.json', 25511882, 3567, 'ab4666b6b7e01b65b77a78acbc4d4cb068d43ecab6497dd25a83b8cff8d69495', 'registro.json'),
+269549      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B5/20260914_170136_924383/commands.json', 25515449, 3520, 'e927462047bb708616a899a82dc928c37f09f5576458427e3c9e9e5673a99c4d', 'registro.json'),
+269550      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/audit_B6/20260914_171531_563883/commands.json', 25518969, 1190, '826b1afdc787430b562c935cbe1596ad4ad0df4e241f79ba378762513b4964f9', 'registro.json'),
+269551      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/attempt_01_path_length/process.json', 25520159, 440, 'a55065d9bf0f3111096f5bf82d1aa7a663f8a5f2e7abcd4ff40257c7ade77a6a', 'registro.json'),
+269552      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/attempt_01_path_length/run.json', 25520599, 1307, '77774ef26dd081da33618782f447f48613ca6da4931b44bf342d6710f530796c', 'registro.json'),
+269553      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/attempt_01_path_length/state.json', 25521906, 178, '27f25bd903e42aad1ca3a91790cf31c9bc402d118284bba1817d0e89b429442a', 'registro.json'),
+269554      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/attempt_02_short_path/process.json', 25522084, 518, '4c6bc2b4b078c0ecbecd23a5de0585fe8d4bc36b01d829a75015902de763591c', 'registro.json'),
+269555      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/attempt_02_short_path/run.json', 25522602, 1707, '20f7a001bfb472caf5be6894d6a50e43be2154e25408890a8426faf1b60eeb8b', 'registro.json'),
+269556      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_Cli_pins.json', 25524309, 6220, '8868c266356a810e396c12ea3379abcd3fb4d44240a611987ba6833eebdceb99', 'registro.json'),
+269557      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_LeanSearchClient_pins.json', 25530529, 16415, 'f7751a48393358241b9f1db95c8898279633534d394b3e6f94b63fdef67bf99f', 'registro.json'),
+269558      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_Qq_pins.json', 25546944, 41485, '27c49821804490c6aedb39fdb9db05fa950341c621910965f12a6d851e28db1a', 'registro.json'),
+269559      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_importGraph_pins.json', 25588429, 38426, '9fcaeef0520be06706b444421b7faa39ef9c427acf76d24e7413e36eaf7bacf1', 'registro.json'),
+269560      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/cache_plausible_pins.json', 25626855, 40866, '3e355ee4b5a6c9dfb21e0cab698589982a42d8e28004da4a480ad56bbc3960f5', 'registro.json'),
+269561      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/compilation.json', 25667721, 23530, '58a2f96e065eb9b9660c2d49f5fb76483b3610cda3c52d274416bace880dd74a', 'registro.json'),
+269562      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/path_diagnosis.json', 25691251, 696, '0846f10f8d33faf42850eb0264a7e6b6f777828a74126ba75d69babae0770750', 'registro.json'),
+269563      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/process.json', 25691947, 414, '4f59e66795a665e0f516158ca93a8a07db1dba2b0cfb0b869c9007bfc379aa52', 'registro.json'),
+269564      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/run.json', 25692361, 1369, '720ca3fa2844b42a82bda5250bd84fbaccdfb0596f3239a7e3609b8f8dbc55da', 'registro.json'),
+269565      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/serial_preparation_state.json', 25693730, 204, 'b8adcc39395a5886896e5e79a8c662013f8e376d51f2e24876475d889e24874e', 'registro.json'),
+269566      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/r/state.json', 25693934, 152, 'b69bb8dd8337c5607b978a4bd0e4c2592013d39b74a2a9ccb5b6a6c7e9a20b5d', 'registro.json'),
+269567      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao/B1_BUILD_ROOT_REMAP.json', 25694086, 1638, '22931e6385fea4602144b54629f436028c10e619c7c497089fbcbdde23368b22', 'registro.json'),
+269568      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao/CONSULTA_B1_CONTRATO_E_REUSO.json', 25695724, 3610, '5829362ec260530e4bfc48eec74bfc54f53d3cf7bc40da56f2cf352471b0868a', 'registro.json'),
+269569      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/B2_FINAL_SNAPSHOT_POINTER.json', 25699334, 431, '44c3f3929ba0b1c19a9ca712d0847be4479db5b49b301c46b1c3a4469ca2f13e', 'registro.json'),
+269570      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/REVIEW_B2_FINAL.json', 25699765, 22537, '5a7cdc4999b103315fd1266bc1b5e3be503ed842b3841612b578fd093320deac', 'registro.json'),
+269571      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/REVIEW_B2_PREPARACAO.json', 25722302, 20685, 'd9f542f806aae9e0ad77a3a0de787ea4a4f69b590559cacb440a24e2c60469cc', 'registro.json'),
+269572      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/b2_final_20260914_162338_684119/semantic_inspection.json', 25742987, 9151, 'e7f4db25a98cc3c9a0ce4f02e8fe68e9b7478682f893274c0ba01b797e9c3aad', 'registro.json'),
+269573      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/b2/process.json', 25752138, 413, 'ef149fe98c54b99af4a7a835a89e113943ded81d6bf99ac519639bd7c100606e', 'registro.json'),
+269574      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/b2/run.json', 25752551, 1596, 'c431c83e6f84b8674526498b30f6a982e0098484e0a6b897342aa2c380bc28ef', 'registro.json'),
+269575      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/completion.json', 25754147, 37503, '507f9f62ebf1b018fa3aed544159c8f9bd3e79ff56339ae1b563003d114c24d2', 'registro.json'),
+269576      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/environment_scope.json', 25791650, 3006, 'af627e562a633e98f422cf524a4e2efac607db0b019f2413eaa1357687aa698c', 'registro.json'),
+269577      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/suppliers/process.json', 25794656, 347, '8eaa602e2ce440c5e0e18009a51d1fefae2edec824690f6c48aef6b23b751c87', 'registro.json'),
+269578      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/build_20260914_162544_122065/suppliers/run.json', 25795003, 1537, 'bb0e16fa2d9c9414843659e6bf11d607f7eb56da46cc337f25af1d73600581d1', 'registro.json'),
+269579      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/fiche_chronology.json', 25796540, 2092, '385911efba44e02f798b2914c2e425ce531c23d2488976afecc07279d33a7608', 'registro.json'),
+269580      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/state.json', 25798632, 978, '981c6ff1ac252c851986075dfbebeb1c4b71d6b5b0b574b4a4e1b481acc6f4cd', 'registro.json'),
+269581      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_153801_973130/preparation_failure.json', 25799610, 810, '439c57ee6799fc59910a277792999567bd0f9741c0626a11ace14c6f03b777b4', 'registro.json'),
+269582      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_153824_720287/source_snapshot.json', 25800420, 48280, 'ebf8b84b38627a8b091c8f396f125d6bded29408de374129215957024fc80700', 'registro.json'),
+269583      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_Cli_pins.json', 25848700, 6220, 'e1764bd81ede5d24d6708bbfaa9a410c1ccd2c04701e27a5d96eb4d2e81d3768', 'registro.json'),
+269584      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_LeanSearchClient_pins.json', 25854920, 16415, '778055975578f2d3262aa5d9999ea4693fadba5e37c72de4341d3ba78d1c7c58', 'registro.json'),
+269585      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_Qq_pins.json', 25871335, 41485, '4755d9ab636d601fcb4031c4a981bf31b7b63a94715a602e008f4ab7316c1e99', 'registro.json'),
+269586      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_importGraph_pins.json', 25912820, 38426, '649c1b842961e842e3e5a741902aa5f009518024cf7dc937141ca9165ea2bc61', 'registro.json'),
+269587      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/cache_plausible_pins.json', 25951246, 40866, 'dbf8259087d18de4a1697838a113978006ad7b25cfca3d2cd1f0b4977922107a', 'registro.json'),
+269588      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/process.json', 25992112, 352, '237ac733143177e7427851b8f1066b717ddc199842a0e69760d87d2e55e70c6c', 'registro.json'),
+269589      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/run.json', 25992464, 31910, 'ed1f515269d8e052c5a43c5b2484ac8886167b66c1acfd891b31120f0f39c15f', 'registro.json'),
+269590      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b2/suppliers_20260914_161954_798949/source_snapshot.json', 26024374, 48280, '67646241beb63557ed9d9f2a0bb960e08b82c083e9cbb9e2f4f9ec87a2034926', 'registro.json'),
+269591      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/B3_SNAPSHOT_POINTER.json', 26072654, 438, '46a3cdae4b323fd0bab49f61f2bcfec27b586bf708b5be40ed4bb466abb16b1e', 'registro.json'),
+269592      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/REVIEW_B3_FINAL.json', 26073092, 18274, 'df0a2465e4821cd650d2cd783bc22b865ffd9091ccdd8632a576824bfb875ef7', 'registro.json'),
+269593      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/finish_b3_preparation_failure.json', 26091366, 576, '8cf6ee0468dac7b18cb6d919417c27033a6db553eaba70fe789d00d594d0cd07', 'registro.json'),
+269594      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/completion.json', 26091942, 13557, '53bf9647a5aae39a76af2ac548f1158684e4e2e4c19a9fb2cd44777744a3b751', 'registro.json'),
+269595      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/contract_and_fiche.json', 26105499, 16454, '71118000ae2cc1e310e330cd01c5eaf8f2647f9040c11f03fe89bac380dcdda4', 'registro.json'),
+269596      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/environment_scope.json', 26121953, 8919, 'cf11f386bc3228e482c7e9fc0c311dc46d728ad8be740a865e0f74deba9b1a31', 'registro.json'),
+269597      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/process.json', 26130872, 444, 'ae2e6af3051c831f5eadc5fd0022e370f8286a03f6c3f83229a5f2767fba32a1', 'registro.json'),
+269598      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/run.json', 26131316, 1649, '66d5b718ea2cc12d1bf53d7d1511e226f92272022ba53504030f2fcdc248a310', 'registro.json'),
+269599      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b3/independent_20260914_165408_099251/semantic_inspection.json', 26132965, 4819, 'dd796deefa99699af32061ff59a6ca4565b119322b3081f52918b590ad3dcd26', 'registro.json'),
+269600      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/B4_SNAPSHOT_POINTER.json', 26137784, 438, 'd66be4d6e35bf764fcd9f58cfdd7622e288f543d47cb0612446b7b731d2c7fb7', 'registro.json'),
+269601      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/REVIEW_B4_FINAL.json', 26138222, 17965, 'bfe87230a0dd92621bbaef7ab6d833c344eba8a2f080158cc9a95c968612000a', 'registro.json'),
+269602      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/completion.json', 26156187, 738, 'caf5b218c18596a114fef1aaaced45c31835ec20532e9b19f8c997b267871aea', 'registro.json'),
+269603      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/contract_and_fiche.json', 26156925, 17031, 'ba622ccc07c798275b57c2bc80f23852c3556f4a82fbdfc71be3027a2be34abb', 'registro.json'),
+269604      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/environment_scope.json', 26173956, 1470, '027d3828be59a24b82dce7b540964d9c557e5df4a2df7d71b265ccbfbc86b715', 'registro.json'),
+269605      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/process.json', 26175426, 429, '8a3a918062c53141143ef4bae7e2c29cc364f111033a80bd3f9b1b366ca1153b', 'registro.json'),
+269606      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/run.json', 26175855, 1633, 'b806fd028f1b71c5cfdc7d66998da1fa8101b0b64e34b64b2099a71bfa35cc1d', 'registro.json'),
+269607      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b4/independent_20260914_170247_181979/semantic_inspection.json', 26177488, 3153, '4f1401cce28e05797b581a5c5e4ad4b3705375a5e72265c57e2f7efda7c2c509', 'registro.json'),
+269608      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/B5_SNAPSHOT_POINTER.json', 26180641, 438, '2683a971407ece1ba72e2dc65e7ab7352b85cc2e03f2e6b5bedd64bfa3b02415', 'registro.json'),
+269609      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/REVIEW_B5_FINAL.json', 26181079, 15009, 'e1fa28eb6c81c7df5eb83687f0115f0f2e7ba32c1204131cddb66a16c3a9534c', 'registro.json'),
+269610      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/completion.json', 26196088, 738, '47d4c6a35cad0fd0e0d763bf648b5c4595eb860ba96263476fd4d461c63cdcf0', 'registro.json'),
+269611      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/contract_and_fiche.json', 26196826, 7375, 'a8b255e30010dfd4a03e82986fc7bd5b4b64aba2d0f858258f51f0617e47eb99', 'registro.json'),
+269612      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/environment_scope.json', 26204201, 1470, 'f3355f34f165b8d25279c5a48291de4ad3d4d8f9c9274c040307f79307f6a7f7', 'registro.json'),
+269613      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/process.json', 26205671, 389, 'e3132fc4c1213bf5bf9a7d558a8e997b5afeb54939c68fd5a648321ff39b72db', 'registro.json'),
+269614      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/run.json', 26206060, 1594, '01ccbff2f85116418d0e989b567f26254f7f53cf089533e253c29f3e03d6387b', 'registro.json'),
+269615      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b5/independent_20260914_170847_217866/semantic_inspection.json', 26207654, 1501, '3843ea690c57a424328b6edec454ed0207ed3d6baaa4465705f111a80c9be2f9', 'registro.json'),
+269616      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/B6_SNAPSHOT_POINTER.json', 26209155, 438, '1b36559a510eddb2662405836710b407c4619e9c97b7dea122de3ca275d286c6', 'registro.json'),
+269617      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/binary_reproducibility_limit.json', 26209593, 8790, '239571b9a127a424904017bfdb120c31b2d8bc6e40dde008b2da5b96cdd5b825', 'registro.json'),
+269618      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/completion.json', 26218383, 743, '8afea06b36d5d940db015788862f223167f71ea8c16c978a3c3e1f23d4b7e15b', 'registro.json'),
+269619      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/environment_scope.json', 26219126, 1470, '3577f877821e2b0b7baf39beb61016816559c697aa11f11d1ed21f578bc63dcb', 'registro.json'),
+269620      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/finalizer_attempt_01.json', 26220596, 575, '35a29473d0002c301471cee95456211550453de995a84c34ba930d45c9deedad', 'registro.json'),
+269621      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/object_comparison_diagnostic.json', 26221171, 20056, 'd0042e4608f4223936307197d6564ad791c2e7c696819bda2f992fb6df20da2e', 'registro.json'),
+269622      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA/revisao_b6/independent_20260914_172114_917733/process.json', 26241227, 352, 'c25229d8f2d906eaa32d4b4aa6eadf6d9661fd21618f7de14f800702f7045ab2', 'registro.json'),
+269623      ('TGL.20260905_120206.json', 26241579, 247, '6bcdaa3dbc3dd81c3faeb09e58a3451ae7606fa9a4ab855aa71b30d806f7b53d', 'registro.json'),
+269624      ('TGLExt.20260905_120311.json', 26241826, 253, '569cd3d1f188c5fd570fbb3142c3d332813ae66970e62aa85d3acd40dab50ffb', 'registro.json'),
+269625      ('TGLExt.20260905_120409.json', 26242079, 253, 'fe4e1804fde31003485bc870363092cc05e03916c613e850a5d4aa9ba7c50fba', 'registro.json'),
+269626      ('TOPOLOGIA_BRST_SIGMA_070_20260909_233042_647697/MANIFESTO_TOPOLOGIA_070.json', 26242332, 2001, 'f2ecf219ee4a59c34868fe5f0e085934d02330e95fd357014a060742b0e854c7', 'registro.json'),
+269627      ('TRANSFERENCIA_DELTA_PARA_E5_080_20260910/MANIFESTO_TRANSFERENCIA_080.json', 26244333, 3477, '4bedb6bd40e57ce34bd93f7d121d036842369a2e28279605c6123d0ef3d6d294', 'registro.json'),
+269628      ('TRANSGRESSAO_BRST_CARACTERISTICA_076_20260910/MANIFESTO_TRANSGRESSAO_BRST_076.json', 26247810, 1719, 'aad863ab41c37923296647563f77a8c1645f9d1eb1f0be5de4c28648a68c9497', 'registro.json'),
+269629      ('TailNotCyclic.20260905_195552.json', 26249529, 267, 'dd28281dfd67b43def9d5f98180f5c2a498836de4cc29ecbc67d9c9fdd67b5a2', 'registro.json'),
+269630      ('TailNotCyclic.20260905_195731.json', 26249796, 267, 'e3d6e951fdaa0ac52cb5796633c0afea62478d7f76bd748c00558c5dd277b84f', 'registro.json'),
+269631      ('TensorFieldLinearity.20260905_203538.json', 26250063, 281, '70285c7002706dc6b51feaf2e0bb79c677583c542aa78d71efa2d2a84a4fac4f', 'registro.json'),
+269632      ('TensorNullCone.20260905_202013.json', 26250344, 269, 'e3f722ab4c6560b5b6658e07a7091b1752308e0bde6eedac28881ffdbd12b895', 'registro.json'),
+269633      ('TensorNullCone.20260905_202248.json', 26250613, 269, '8e96945af8d91e4d82fa6e1ade94c1c2aeadcb023e4e5924b2ba8824000b329a', 'registro.json'),
+269634      ('TensorNullCone.20260905_202535.json', 26250882, 269, 'f55b1a60ac67bc4bc133ed3c0b731c169a78e8637395f7677d7b795e8118827b', 'registro.json'),
+269635      ('TensorReconstructionControls.20260905_203818.json', 26251151, 297, '8bb6e8ce40eb921f41b08a13f751c0fefdb63f4e20e55c81b49c226fa33e9eb0', 'registro.json'),
+269636      ('TensorReconstructionControls.20260905_204016.json', 26251448, 297, '9a1bd6d47dcf3c8727c2c03066545460be556b23ea3a539ec4644b742c4e5177', 'registro.json'),
+269637      ('ThermalCutoffResponse.20260906_064401.json', 26251745, 283, '9961290a0c0e453de78a9db9d663f0ac414ad76ab70abb6c8fb7914d980454ce', 'registro.json'),
+269638      ('ThermalCutoffResponse.20260906_064537.json', 26252028, 283, '3d1e6f5d2814f83f78737a0bbd734858b5a937c199a4f04b4663ee6b4f26c5d2', 'registro.json'),
+269639      ('ThermalLimitControls.20260906_064633.json', 26252311, 281, '34550343c5a3e4b2c9edb638d4577d1116d89170378a0881d552e42d3b20ff13', 'registro.json'),
+269640      ('TomitaAdjoint.20260905_105217.json', 26252592, 267, '4f93cf284dd09a06928e7a3651bdf0807c55a72c5588c55c39d9d442aaf6aaf4', 'registro.json'),
+269641      ('TomitaAdjoint.20260905_105323.json', 26252859, 267, '7a8a2e75c48bfcd143978684c81dd88043d6911e7dc6aa9814ab77fabed73597', 'registro.json'),
+269642      ('TowerEntropyScaling.20260905_222012.json', 26253126, 279, '29e9ae92f5d779937204c15b2d837a660d0b0fcdb9f14bf32614b5d5fad8a02d', 'registro.json'),
+269643      ('TowerEntropyScaling.20260905_222312.json', 26253405, 279, 'a48166490e8b9f0851d6fc8c1da77e2ceb48e15fa0c0afb0b49a9bc4534a699a', 'registro.json'),
+269644      ('TowerExpectation.20260905_115550.json', 26253684, 273, '43f92fa88d8007247c24497f33e73e76ed15e12d9169498556566ef742241bb7', 'registro.json'),
+269645      ('TowerExpectation.20260905_115658.json', 26253957, 273, 'f1f50a7092284da9967df36659a4108f3268992ab45f7da277a5044329ca8fac', 'registro.json'),
+269646      ('TowerExpectation.20260905_115945.json', 26254230, 273, 'dde971d335214e2d82c4749cbb3ff1c9047fd8efbdb0ae9a9a9c1d321c4436f3', 'registro.json'),
+269647      ('TowerExpectation.20260905_120522.json', 26254503, 273, '1b2988da7e54dad25b44ab3be2c93b433659b788ec608dabe188ddadf3ca61c4', 'registro.json'),
+269648      ('TowerExpectation.20260905_120646.json', 26254776, 273, '132734a6feaa4b82600e297a1f6167068b0b2d8cad393e5607e632da014f5238', 'registro.json'),
+269649      ('TowerGibbsPerturbation.20260906_060036.json', 26255049, 285, 'b5db2e5e242502215c12b9e77d57576983fcb94ad5d14f849c89501f258ab5f2', 'registro.json'),
+269650      ('TowerGibbsPerturbation.20260906_060315.json', 26255334, 285, 'e5569bfdaa5189a3c6f9729c8bcc8a0c56c54c373825873961c0b6da97e96f4a', 'registro.json'),
+269651      ('TowerGibbsPerturbation.20260906_060437.json', 26255619, 285, '006a2db9e40db7c6f6a5975d8a35feeed30cf04c953233e534ab3d864835815c', 'registro.json'),
+269652      ('TowerGibbsPerturbation.20260906_060726.json', 26255904, 285, '2f7299092475a0cd608b669b4ab5796c4ef6a7436eff720c07245bdeb1986118', 'registro.json'),
+269653      ('TowerTailRigidity.20260905_150420.json', 26256189, 275, '70cf13d220b34e6bfcb38bcff35717d4a951541230840072b2510fe0d806241c', 'registro.json'),
+269654      ('TowerTailRigidity.20260905_150613.json', 26256464, 275, '6a6872bdd4e93625608c03726f9c773e207f887ea62625ce487c08a56a656803', 'registro.json'),
+269655      ('TowerThermalOverlap.20260906_063831.json', 26256739, 279, '408fa50af11b48328cef6f97b5449b21e275a8f6719c4cb3670333ee1db4fafb', 'registro.json'),
+269656      ('TowerThermalOverlap.20260906_064144.json', 26257018, 279, '9368d20019966b5fdfc5d07aad0f19a6200d70efb7256db04e3fd94666264633', 'registro.json'),
+269657      ('TowerThermalOverlap.20260906_064259.json', 26257297, 279, 'dc224fc28450845b524d66b5db0f36ddc083b585ae292582e264c1da400bb02c', 'registro.json'),
+269658      ('TowerThermalProfile.20260906_062959.json', 26257576, 279, 'eeed3bbe8ab5521f3941491f8594554b32f150411ca80f5da9225b8818d5391a', 'registro.json'),
+269659      ('TowerThermalProfile.20260906_063156.json', 26257855, 279, '6c7460b752ae18048a8b764c4b224312f3816178bee70d5e07fd666ec0814485', 'registro.json'),
+269660      ('TracialCentralizerExpectation.20260905_183749.json', 26258134, 299, '1cb798dd23edba76254754ba3d7579043a5538d5a4a8f70812ebc048a243f5dc', 'registro.json'),
+269661      ('TransportedScreenControls.20260906_002405.json', 26258433, 291, 'a2d8be7c72aa24c269af4215b72a493d547a35f045a790bba54c467f3171c98a', 'registro.json'),
+269662      ('TransportedScreenControls.20260906_002921.json', 26258724, 291, '69a14980cd07396e968195e040dc3af7a7256281c0274c37e7124dd48700753b', 'registro.json'),
+269663      ('TransportedScreenControls.20260906_003002.json', 26259015, 291, 'ab256b39e875757fcbd9c4801beac6ef8d0083d054d5d0653d26017ea5eb0008', 'registro.json'),
+269664      ('TransportedScreenExistence.20260906_001817.json', 26259306, 293, '68d614e32c7d0781496eadda5781a0c57ac91bee939d3b79d025fc7a974f7256', 'registro.json'),
+269665      ('TransportedScreenExistence.20260906_001949.json', 26259599, 293, '677acfa68de24264666aa070a7259f2069cffaf33596d19424e5d7e6989445d7', 'registro.json'),
+269666      ('TransportedScreenExistence.20260906_002245.json', 26259892, 293, 'da8072ba2371232580ca5a711603cb69f4dc72d56505d12b34086c1e219cae79', 'registro.json'),
+269667      ('TransverseInitialData.20260906_021451.json', 26260185, 283, 'f5697e91133d062649b6f4d5e039e29b3be129a9e5da1d20f1d699e1c55ac9fa', 'registro.json'),
+269668      ('TransverseInitialData.20260906_021721.json', 26260468, 283, '332c5eef93229e5ba9b0cb2ec5c3eccbf2d37c325eb2dae2a998ac45719bc64a', 'registro.json'),
+269669      ('TwoLevelSchrodinger.20260906_042713.json', 26260751, 279, 'bbfc1d319b78b449432a03f141e96139736964129b2f2ffeda805b0c7298e365', 'registro.json'),
+269670      ('TwoLevelSchrodinger.20260906_042816.json', 26261030, 279, 'bd483c01e7355fb7f36f85ef23be3bb44d82daf7342efbae325bee0ad671f5c4', 'registro.json'),
+269671      ('TwoLevelSchrodinger.20260906_043036.json', 26261309, 279, 'f96fe61239b0c748c7986b2cbae249722552896dfebb84fca1a2d8231cdae987', 'registro.json'),
+269672      ('TwoLevelSchrodinger.20260906_043139.json', 26261588, 279, '79eaa1a737ddab21a2ddeee11446f0aa7f74da7a6296111d29fc4c922a9e2f62', 'registro.json'),
+269673      ('TwoLevelSchrodinger.20260906_043255.json', 26261867, 279, '823ec2b4e8bebaf33296b5c6633518de06813512c860a796214dd60837b0ad82', 'registro.json'),
+269674      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787/BUILD_20260909_134905_851106/BUILD_RESULT.json', 26262146, 18716, '99f9e5f4c6913e122c6fe9085c0fc03f5b90cddb4e2a6bb7a828b9fd56248f1d', 'registro.json'),
+269675      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787/BUILD_20260909_135233_230615/BUILD_RESULT.json', 26280862, 19169, 'd199b54bef5ed9fab33750715d243f421b32778255444d29fbddebfd0b839c3f', 'registro.json'),
+269676      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787/INICIO.json', 26300031, 607, '77410973fc1b41e25fb7c8a6c7cb7e49e658423e9ec57a1e899d53ce3945e70c', 'registro.json'),
+269677      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787/MANIFESTO_UNITARIA.json', 26300638, 3177, '70c74696ea5e547f94d2b1421aa5f98aaceb5e53e67a5510c766ab2f9b88e9e0', 'registro.json'),
+269678      ('UniformQuadraticResponse.20260906_083911.json', 26303815, 289, 'f3ea8824d4764b104a01844bd1d71d5204c2fdbf5956aabb5784927e1609cf1b', 'registro.json'),
+269679      ('UniformQuadraticResponse.20260906_084100.json', 26304104, 289, '5a8b2d83e4d19916976e7d56f6fb275e2acd1317872878d1f3285522855cb7d8', 'registro.json'),
+269680      ('UnitaryClausiusBridge.20260906_044324.json', 26304393, 283, 'fab664fd72cfba50035c549a45151a93b73b60f7e5ec9d86f21a3ba5de8821ce', 'registro.json'),
+269681      ('UnitaryClausiusBridge.20260906_044412.json', 26304676, 283, 'de8815d3cb134a1bb7b24da1337885a2e093593d61ce5c3bd4f3f0e0fa6cc100', 'registro.json'),
+269682      ('UnitaryEntropyResponse.20260906_043935.json', 26304959, 285, '1a16363dbe03ffc87a533fb9aa3b25b4461b80989a37b75b8a175ac60ebf859b', 'registro.json'),
+269683      ('UnitaryEntropyResponse.20260906_044034.json', 26305244, 285, 'd9555a437c5ee28c2c9502f38102c3f58e3504b55a025337f53c2fd773ddfa5c', 'registro.json'),
+269684      ('UnitaryMarginalDynamics.20260906_043849.json', 26305529, 287, '22ad1b7d9930492020d73b076cc30ff4c9782747d3151e0cc729f327faeecfbf', 'registro.json'),
+269685      ('UnitaryPartialTransport.20260906_074803.json', 26305816, 287, 'c43ceec374b33d0f178a9dde9fda8fce3bd15682ce99e9a05d4823b43a339db7', 'registro.json'),
+269686      ('UnitaryPartialTransport.20260906_075101.json', 26306103, 287, '38fb0764b8c652c6a8deaa54232edf15427bad085233483e5c9970ac3b632c8c', 'registro.json'),
+269687      ('UnitaryPartialTransport.20260906_075348.json', 26306390, 287, '05ebc79cd4fa914f91a9880281d35a7254e7755021dd2777fb395a57427efaab', 'registro.json'),
+269688      ('UnitaryResponseControls.20260906_044540.json', 26306677, 287, '9dcf644b810eee61ababc1c4bc336077ad05864823ab440c2f3878196995f207', 'registro.json'),
+269689      ('UnitaryResponseControls.20260906_044624.json', 26306964, 287, 'db0a1f49e478d3247c3f70e4168d5ca38fb47cbc0672609b23f85f3af227f82f', 'registro.json'),
+269690      ('UnitaryStateDerivative.20260906_124715.json', 26307251, 285, '6f970e656a7766e457fe6857df685ed2269fd33405b958b0cfabcb68e315ad76', 'registro.json'),
+269691      ('UnitaryStateDerivative.20260906_124827.json', 26307536, 285, '59b0eee8b8aa651e3c4da11f2a73d5c706277f0e8687f2e60c182a0f967a0fd0', 'registro.json'),
+269692      ('UnitaryStateDerivative.20260906_125359.json', 26307821, 285, '15b3f6630a62a8ec76ff124255a7a7fe6d85cf4deb96cf2fd5410b194ac5c98a', 'registro.json'),
+269693      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600/MANIFESTO_VARIACAO_ESCALAR.json', 26308106, 6135, 'db14117374ce806dc05b518eab49ba6d4ef3925f85ec85d2256fc4e68dd79cef', 'registro.json'),
+269694      ('VariationalFlow.20260906_011038.json', 26314241, 271, 'f28db63afbeec7b83c26ffb87339467d46df280ed849b14db790aa342d1f993a', 'registro.json'),
+269695      ('VariationalFlow.20260906_011248.json', 26314512, 271, '0ff60fbda1ed5c440a3623fbde0dc03deb41f9f10af20e5c4bac4bb3db365dbb', 'registro.json'),
+269696      ('VariationalFlow.20260906_011406.json', 26314783, 271, '29b2bc4df064d2f392f1ba19c3a3a62a29e988d701543b6aaabb40c84d2fe93e', 'registro.json'),
+269697      ('VectorCurvatureCommutator.20260905_214606.json', 26315054, 291, 'c0c481167f51aac6626aa90a537c851d2a5fc3b519c7a7dfe5a31572ae18261f', 'registro.json'),
+269698      ('VectorCurvatureCommutator.20260905_214706.json', 26315345, 291, '129cc0197ee502e1cccd00f74055b99d64b676b179b993b04139277af03bd3d2', 'registro.json'),
+269699      ('contraexemplos_resultados.json', 26315636, 663, '9b3f70260034ff811ed6148868ed26e92079cb0a1f985c7383144cac2c0871be', 'registro.json'),
+269700      ('controles_modular_geometria.json', 26316299, 683, 'fd61bbcbf91a7fe69b107b8af2049815d04474bc1538aabd2174789578cae75c', 'registro.json'),
+269701      ('escala_controle_20260905_120327.json', 26316982, 358, 'ae5c0388ad05a72e4d4cbf780c70ef45f8ce0c1c77aa6f25410d0f69c6998f7e', 'registro.json'),
+269702      ('fontes/um_absoluto_selo.json', 26317340, 35109, '110a4a8f722d6a630e69e687eddb5028bc5561e615403b96c299a522fb1d4953', 'registro.json'),
+269703      ('fontes/um_grande_atrator_selo.json', 26352449, 6436, '4cadf7820df130d338fbc91391e3a882cc1b68f6632a6e5069d5f36d06bc41e0', 'registro.json'),
+269704      ('ordem005_um_absoluto_selo.json', 26358885, 35121, '68f86145cf521794946050c115e89cf4155b4a539baf93e6a513814b72bbf91b', 'registro.json'),
+269705      ('verificacao_delta_20260905_110107.json', 26394006, 3566, 'be93ccfc55dcb87bb6b4b5de6e427fca014d1482f9617e8a8252e97ae931bf4d', 'registro.json'),
+269706      ('verificacao_etapa_JS_20260905_091706.json', 26397572, 1498, '6419f794e4d7534cb6b1a5745d16be1ec9b800321b84da02197101c86decacfe', 'registro.json'),
+269707      ('verificacao_fluxo_20260905_112521.json', 26399070, 4365, '31efbf4c27d6b3fd726cf771b69f14b397b586ef3e898b6ad2d343961ae54d25', 'registro.json'),
+269708      ('verificacao_lean.json', 26403435, 281, '8bda649a1d855d471271b049dfdfc62b04736f91e197a3e719215d9819219126', 'registro.json'),
+269709      ('verificacao_modulador.json', 26403716, 190, '35f063b1a661db33988e589a9a4c34653eeb624bf9a182832d265b9c807e9f4a', 'registro.json'),
+269710      ('verificacao_operador.json', 26403906, 190, 'ca75f650c29e3e59e1738dd2ace237cce8db2565d8212dda13ea77fd5060a698', 'registro.json'),
+269711      ('verificacao_ordem001_20260905_122502.json', 26404096, 12512, '34d453d3b313e3483b6a96d6ae2fe46104396da54c158ac77798ec1356c7560d', 'registro.json'),
+269712      ('verificacao_polar_20260905_100921.json', 26416608, 2961, 'ef16d150f514cecd98ea8585a66021c41ff7041eac135dcae12cf46fb36b3ea4', 'registro.json'),
+269713      ('versoes_um.json', 26419569, 24931, '18a2400ad147597d0116cedfbef4524d2cce36b0daeef4ef8ea3b86763b96249', 'registro.json'),
+269714      ('A2_SUSY_012/POLAR_SNAPSHOT_001/TGLExt/V354BoundedPolar.lean', 26444500, 11020, 'cad5dd49a7989db836eeada5deac7c68672e7256e4bb3984fe830c69266b7f3c', 'lean'),
+269715      ('A2_SUSY_012/audit/TGLExt/AuditA2Susy.lean', 26455520, 1775, '13a0be061e37427aa21c6552c28ee852ca4002738913b30be7083e5fa0712dd5', 'lean'),
+269716      ('A2_SUSY_012/audit/TGLExt/BadPolarIdentity.lean', 26457295, 332, 'a401a73f201a3c33877d5566427831ce8cbc89679cfa644d4274cb399716489a', 'lean'),
+269717      ('A2_SUSY_012/audit/TGLExt/BadSusyDifference.lean', 26457627, 340, '3e22ef2f036c7cf38f64703be7a311d97a10ef6dd5957c7d440d545df312d71c', 'lean'),
+269718      ('A2_SUSY_012/audit/TGLExt/BadSusyZeroTrace.lean', 26457967, 362, 'f83b60b34a6535eb421dc41c19f0271a9106777a71efbe3bf708efd7fa2b33a5', 'lean'),
+269719      ('A2_SUSY_012/audit/TGLExt/ProbePolarSupports.lean', 26458329, 726, 'aa0a84a68b68685f04b71e25ed89dadd8f96795fbb54627a89565f8118412812', 'lean'),
+269720      ('A2_SUSY_012/audit/TGLExt/ProbeRegularSusy.lean', 26459055, 730, '8ec92193098a795066b9bc86803294ae626fb75694ef527564f73251ba9a0e22', 'lean'),
+269721      ('A2_SUSY_012/k/TGL/Audit.lean', 26459785, 500737, '532d03930258de4181664411ed0bdb57589eccdc73610814aee1be993a31ece3', 'lean'),
+269722      ('A2_SUSY_012/k/TGLExt.lean', 26960522, 33954, '378df01cd3a9018694dfb2f2407f27da88a49e63b64ef96985966592058f3e1b', 'lean'),
+269723      ('A2_SUSY_012/k/TGLExt/AuditA1Absorption.lean', 26994476, 701, 'a47c505b7553c07abc30fe04974556f726616023b6ec03e20d87d95de5351e46', 'lean'),
+269724      ('A2_SUSY_012/k/TGLExt/AuditA1AllPositiveWeightOrder.lean', 26995177, 362, '05c9acf16ba50a8a16028758681312a654e12842644c1c382eb88626b1c214e1', 'lean'),
+269725      ('A2_SUSY_012/k/TGLExt/AuditA1AverageFixedPair.lean', 26995539, 291, 'd6f86e4abaaf9491757bf062fa7550d01e9f8d21bfff12b5b1ea4fc1e24f8ad7', 'lean'),
+269726      ('A2_SUSY_012/k/TGLExt/AuditA1AveragePolarRight.lean', 26995830, 296, '5447971a61c1247693cd4f3cbe6b4255b67d4be15e01140290adc2aed1b8adc4', 'lean'),
+269727      ('A2_SUSY_012/k/TGLExt/AuditA1CoreAction.lean', 26996126, 752, '0b5013dd06146a497e7cf91f69663fa13b11dcd7efa0fec4f4e499a945380971', 'lean'),
+269728      ('A2_SUSY_012/k/TGLExt/AuditA1CutoffAverageCommutation.lean', 26996878, 483, '246f650514a439bd60171315bc767e906baa9d4f8559808240e960fb0f498f34', 'lean'),
+269729      ('A2_SUSY_012/k/TGLExt/AuditA1CutoffCFC.lean', 26997361, 873, '6d0602dadb6bee600ffadb1d6f6b74cbd32f262de18cf334bb09b2fe5ed24df5', 'lean'),
+269730      ('A2_SUSY_012/k/TGLExt/AuditA1FourierTranslation.lean', 26998234, 339, '44a3a428002ba9526b817fed5b6c44c417036c8dcb0fed29c2ea5735e40e2672', 'lean'),
+269731      ('A2_SUSY_012/k/TGLExt/AuditA1GNSClosedness.lean', 26998573, 472, 'fded09fb7693ca91dd20c93023531545b55f6e488ff591c15938aa0d65887744', 'lean'),
+269732      ('A2_SUSY_012/k/TGLExt/AuditA1InverseCutoff.lean', 26999045, 1052, 'f5ee3f5815eec4b8da8646dccad73b71741ddbc4e44d71aae3d8a67258aee1a1', 'lean'),
+269733      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFaithful.lean', 27000097, 320, '571d60b16cc387f25bc99dd2d3829a3998becdbcaf6a8754553f1ffa8862b593', 'lean'),
+269734      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFiniteMinorants.lean', 27000417, 326, '69443c9157e9431f1103147869eae5cd669731720f36f78885e0b3a5345a9b27', 'lean'),
+269735      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitScaling.lean', 27000743, 543, '04afc549b822a6a5b1925c39b96ee212f3db82cc4fb4240b3edb09edee790241', 'lean'),
+269736      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitSemifiniteness.lean', 27001286, 501, '40aeac0335ba54fe43529d2fb37f1c09f95d6cbb47b88392e9ac1581517acb37', 'lean'),
+269737      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitTracialExtension.lean', 27001787, 591, '1f84d29666822918d89442ef4f1bbb9f9901272a74001fcda7ce74520f45c098', 'lean'),
+269738      ('A2_SUSY_012/k/TGLExt/AuditA1InverseLimitWeight.lean', 27002378, 1801, '93d75edb4f4981e7f282a8b866b131764ef215688a7696a71efa3afde49133b3', 'lean'),
+269739      ('A2_SUSY_012/k/TGLExt/AuditA1ModularCutBalance.lean', 27004179, 171, '880b7115acd626f56613254f2dcb6cb15d7bfdb450ea3b071943a5d9d970b0c8', 'lean'),
+269740      ('A2_SUSY_012/k/TGLExt/AuditA1ModularFixedVectors.lean', 27004350, 310, 'bc04ae7289f7e0cf86f358d1d23a40b622b18450cb674350352ea8233ae0ac3a', 'lean'),
+269741      ('A2_SUSY_012/k/TGLExt/AuditA1ModularImplementation.lean', 27004660, 199, 'f86c96361a0426c2d413c685cf140835cdb59293f107756b74a2436733080a3c', 'lean'),
+269742      ('A2_SUSY_012/k/TGLExt/AuditA1MultiplierCalculus.lean', 27004859, 627, '57b3fee42cb869777093605408d2fb7c7a073658318bb7f297f359cfceff26d8', 'lean'),
+269743      ('A2_SUSY_012/k/TGLExt/AuditA1Orphans.lean', 27005486, 5276, '39a87274828fb92092a72452d9ca03b174f17fb7ddbc4977bfeae26b061a02bc', 'lean'),
+269744      ('A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightNorm.lean', 27010762, 325, 'df113612dcd4c075c66983bb697ea70d86188846a5c3533dc97d26c3b557c3e6', 'lean'),
+269745      ('A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightOrder.lean', 27011087, 189, '57e970af9590bbee8692b7abb3f30228b46b96d98c31ac0e854e2cfd6dfc8c99', 'lean'),
+269746      ('A2_SUSY_012/k/TGLExt/AuditA1PositiveGraph.lean', 27011276, 1839, 'a4e2580dfa96b48ccd1670aea316aa7d5a648a7d8efc812e266084f5b6a8355e', 'lean'),
+269747      ('A2_SUSY_012/k/TGLExt/AuditA1QuadraticTrace.lean', 27013115, 304, '240f27f611ed2c4513aef94dbb86c809dcde6fa86486129ac9524800e102da12', 'lean'),
+269748      ('A2_SUSY_012/k/TGLExt/AuditA1RegularAffiliation.lean', 27013419, 460, '36b8df4907ebbb2d201637da607f8c1bfa5cc51ca2cf6b7cca4c2bb35e6344fe', 'lean'),
+269749      ('A2_SUSY_012/k/TGLExt/AuditA1RegularDomainCut.lean', 27013879, 811, '892ae885c61e1ea4fae7b01f40590c8c1d5f9eaf41e7486db284fe9870108952', 'lean'),
+269750      ('A2_SUSY_012/k/TGLExt/AuditA1RegularDualScaling.lean', 27014690, 874, '5961c9ca8b5baa2578256dcf4aa1af9c36924069c203c2ab847f509bc010074d', 'lean'),
+269751      ('A2_SUSY_012/k/TGLExt/AuditA1RegularPowers.lean', 27015564, 564, '5677cc3fd90e7b6bd96d37e21809f8aa70f7c73b935daa815603590ac989c594', 'lean'),
+269752      ('A2_SUSY_012/k/TGLExt/AuditA1RegulatorWeightOrder.lean', 27016128, 606, 'da7e5138dd2fc7a62355635fe3d1a73b4acbe281b3c22c84da3e81bb6a889b2d', 'lean'),
+269753      ('A2_SUSY_012/k/TGLExt/AuditA1RightActionAlgebra.lean', 27016734, 1290, '7017a49a8340af34c1c267a0f8ee8194a1829d566f4a0ce7bfa831a543ea9eba', 'lean'),
+269754      ('A2_SUSY_012/k/TGLExt/AuditA1RightActionLimits.lean', 27018024, 323, 'bd31530dfd8858b70f569d192a437a5aff4a7c25620a385dee77924ba8b3f840', 'lean'),
+269755      ('A2_SUSY_012/k/TGLExt/AuditA1SineResolvent.lean', 27018347, 1236, 'a3ae09b1a4fcccc9caec72fca27bcf4680ddda48167db47ff5236e31790c848b', 'lean'),
+269756      ('A2_SUSY_012/k/TGLExt/AuditA1SpectralGraph.lean', 27019583, 431, 'd11e5241edc8b6631ebd80c62b281d0f7908c1384d5325690c3eca3012a3daa1', 'lean'),
+269757      ('A2_SUSY_012/k/TGLExt/AuditA1WeightAverageRecovery.lean', 27020014, 196, 'd51627dd991e05c4b3475afdf4e5c7b47098e7d2a6cc88dc3555c3c97e096728', 'lean'),
+269758      ('A2_SUSY_012/k/TGLExt/V351AntiunitaryResolventPhase.lean', 27020210, 9504, '4cd800bb6c465a55d6387ecef3517ccb57c2a087cc2e8e6a35ded13273516bd8', 'lean'),
+269759      ('A2_TRACE_COMPLETION_012/src/TGLExt/AuditFullLegacy012.lean', 27029714, 4496, '023230ec555339cddcf83138b47a9cc02146136f0830d666b63eaa22122d1ed3', 'lean'),
+269760      ('A2_TRACE_COMPLETION_012/src/TGLExt/AuditTraceCompletion012.lean', 27034210, 2002, '65f02ee3807c16e8791c15e50f9183c61d7f92888990cad3e0c5aefb94212491', 'lean'),
+269761      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyOperator012.lean', 27036212, 261, 'b0ed294bec688da5adf6a625d5403f66b5c4caba9ccf9e68a23ca54470637ed4', 'lean'),
+269762      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadFullLegacyZero012.lean', 27036473, 262, '1d961624426442617bb68eb533e2c75cca15a1aa1fefa1ad2bfdea2023ebd15f', 'lean'),
+269763      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadReaderWitnessType012.lean', 27036735, 179, 'e4760d1130d844b1f00c5926cb380799fb3511cacd4cb5bc6db500fc518f0997', 'lean'),
+269764      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceCommute012.lean', 27036914, 232, '5c3e45f25ced5b310756efcdc78c3b42f3b8d7b94d600e359c6de29a14ccb690', 'lean'),
+269765      ('A2_TRACE_COMPLETION_012/src/TGLExt/BadTraceZero012.lean', 27037146, 368, 'd4c1d975fe79e09ba543f912aa7fad16278933c75e6398f44d28080c906ff748', 'lean'),
+269766      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodFullLegacy012.lean', 27037514, 1154, '02c0d8039f1003a89d63cca28e7efae3275a68fe1d1456f5b2d6add90e72ea73', 'lean'),
+269767      ('A2_TRACE_COMPLETION_012/src/TGLExt/GoodTraceCompletion012.lean', 27038668, 1085, 'e6b6eab07c1aa48cf8654e69146474bcf8db7aa14d7e6b567347a4645f97467e', 'lean'),
+269768      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/NewModulesAudit.lean', 27039753, 79137, 'b8874d1387156d08f9e7363c8c047d88c8ae3d0fe0d3c35be7b9741110696575', 'lean'),
+269769      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGL/Audit.lean', 27118890, 376107, '1ebbd99ec18761bbcb9c97e18972b311e042405ee07bc33925b22d05ddace115', 'lean'),
+269770      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt.lean', 27494997, 24218, 'c4ebe704b623f5572f396f3da711b0cbe68a93b6a20c447ed2b7f87397ebca95', 'lean'),
+269771      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/AdmissiblePauliInteraction.lean', 27519215, 3592, 'e3ad32ccc0082a25bcffac62c5661f757bee9c1d0db38b97b1e6a7ca51e38d49', 'lean'),
 ````

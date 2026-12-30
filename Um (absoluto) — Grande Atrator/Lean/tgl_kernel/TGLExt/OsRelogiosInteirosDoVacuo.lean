@@ -4,22 +4,26 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# Os relógios inteiros de um vácuo modular   [TGLExt — v421]
+# Os relógios inteiros de um vácuo modular
 
 `VacuoModular N`: uma álgebra de von Neumann `N` com grupo unitário fortemente contínuo que a preserva, vetor `Ω` fixo, cíclico
-e separador, e KMS na faixa (o formato do kernel). Daí sai, sem hipótese a mais, tudo o que `ATorcaoEACurvaturaEmTodoTipo` pede.
+e separador, e KMS na faixa (o formato do kernel). Daí sai o que
+`ATorcaoEACurvaturaEmTodoTipo` pede; a única hipótese a mais é a dimensão infinita, em
+`existem_pernas` e no teorema final.
 
 * ★★★ `inteira_de_forte`: analítica vetor a vetor e localmente limitada é analítica em norma.
 * ★★★ `suave_inteira`, `suave_aproxima`: a média gaussiana `∫e^{−b(t−z)²}σ_t(x)dt` é inteira em norma e aproxima `x`.
 * ★★★★ `suavizado_inteiro`, `inteiros_densos`: os elementos inteiros da álgebra, e os vetores `xΩ` densos.
 * ★★★★★ `o_vacuo_e_kms`: o estado do vácuo é KMS na álgebra; `o_vacuo_e_positivo`, `o_vacuo_e_fiel`.
 * ★★★★★ `existem_pernas`: em dimensão infinita há pernas independentes em qualquer número.
-* ★★★★★ `VacuoModular.o_vacuo_escreve_toda_geometria`: pernas fixas do vácuo escrevem toda métrica suave, com torção zero na 1ª ordem e
-  a curvatura de Riemann na 2ª.
+* ★★★★★ `VacuoModular.o_vacuo_escreve_toda_geometria`: em dimensão infinita, pernas fixas do vácuo
+  escrevem toda métrica suave, simétrica e invertível, com torção zero na 1ª ordem e a curvatura de
+  Riemann na 2ª.
 
 ## Estatuto
 
-Vale em qualquer tipo; a aplicação à cunha de Maxwell do kernel (tipo III₁) está em `OVacuoDaCunhaDeMaxwell`. `AFronteira`
+Vale em qualquer tipo; a aplicação à cunha de Maxwell do kernel, que cumpre o critério do núcleo
+contínuo para o tipo III₁ (`Vinculo.IsTypeIII1`), está em `OVacuoDaCunhaDeMaxwell`. `AFronteira`
 não se move. Sem sorry, sem axioma além do trio.
 -/
 

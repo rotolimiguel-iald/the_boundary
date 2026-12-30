@@ -4,11 +4,15 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# O sinal do tempo sai do fluxo modular das cunhas   [TGLExt — v421]
+# O sinal do tempo sai do fluxo modular das cunhas
 
 A covariância de um estado é positiva e nunca dá o sinal do tempo (`OSinalDoTempoNosRelogios`); e na álgebra nenhum relógio é
-o tempo (`OTempoNaoEUmRelogio`). O fluxo modular de uma cunha age também nos deslocamentos, como impulso de Lorentz. Aqui se
-prova que é dessa ação que saem o sinal, a métrica, a reta do tempo e a regra de transporte.
+o tempo (`OTempoNaoEUmRelogio`). Leitura [INPUT]: neste módulo o dado é a matriz do impulso `impulsoNoEixo`, de Lorentz por
+construção (`impulsoNoEixo_guarda_eta`); onde os comentários dizem fluxo modular da cunha, lê-se
+essa matriz. Que ela é a ação do fluxo modular da cunha nos deslocamentos é teorema em
+`OSinalDoTempoNasCunhasDaLuz`, para Maxwell livre no Minkowski plano [KNOWN: Bisognano e
+Wichmann, 1975]. Aqui se prova que dessa ação saem o sinal, a forma a menos de escala, a reta do
+tempo e a regra de transporte.
 
 * ★★★★ `o_que_o_fluxo_estica_e_luz`: se uma forma `B` é guardada por `M` e `M v = r v` com `r² ≠ 1`, então `B(v,v) = 0`.
 * ★★★★★ `uma_cunha_da_o_sinal`: uma forma guardada por UM instante (`χ ≠ 0`) do fluxo de UMA cunha tem `B_kk = −B_00` e
@@ -26,8 +30,9 @@ prova que é dessa ação que saem o sinal, a métrica, a reta do tempo e a regr
 
 ## Estatuto
 
-A parede do transporte cai no que ela pedia: a forma com os dois sinais não é escolhida, é a única guardada pelos fluxos
-modulares, a menos da escala `c`. Seguem de fora: a escala `c` (unidade), e QUAL campo de cunhas `E(x)` é o do mundo, que é
+A forma com os dois sinais é a única guardada pelos impulsos das três cunhas, a menos da escala
+`c` (real qualquer, zero e negativo incluídos). Os impulsos são de Lorentz por construção: o
+enunciado recupera `η` deles, não a deriva sem eles. Seguem de fora: a escala `c` (unidade), e QUAL campo de cunhas `E(x)` é o do mundo, que é
 a lei de campo [OPEN]. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
 -/
 
@@ -233,7 +238,8 @@ theorem o_tempo_e_a_reta_que_as_tres_movem (v : Coordinate4) : (∀ i, Movido i 
     refine (movido_sse i _).mpr fun j h0 _ => ?_
     rw [Pi.smul_apply, Pi.single_eq_of_ne h0, smul_zero]
 
-/-- ★★★★ **NENHUM DESLOCAMENTO FICA PARADO** nas três cunhas: não há tempo absoluto, há o tempo de cada moldura. -/
+/-- ★★★★ **NENHUM DESLOCAMENTO FICA PARADO** nas três cunhas. Leitura [ONTO]: não há tempo
+absoluto, há o tempo de cada moldura. -/
 theorem nenhum_deslocamento_fica_parado {v : Coordinate4} (h : ∀ i, ∃ χ : ℝ, χ ≠ 0 ∧ impulsoNoEixo i χ *ᵥ v = v) : v = 0 := by
   have key : ∀ i : Fin 3, v 0 = 0 ∧ v i.succ = 0 := by
     intro i
@@ -370,8 +376,8 @@ theorem a_perna_zero_e_o_tempo (hED : E x * D x = 1) (hDE : D x * E x = 1) (v : 
       exact ⟨r, by rw [Matrix.mulVec_smul, Matrix.mulVec_mulVec, hED, Matrix.one_mulVec]⟩
   · rw [OSinalDoTempoNosRelogios.moldura_na_direcao E D x hED 0]; simp [eta4]
 
-/-- ★★★★ **O OBSERVADOR NÃO MUDA A MÉTRICA**: trocar a moldura por uma transformação de Lorentz muda a reta do tempo e deixa a
-métrica no lugar. O tempo é do observador; o sinal não é. -/
+/-- ★★★★ **O OBSERVADOR NÃO MUDA A MÉTRICA**: trocar a moldura por uma transformação de Lorentz muda a reta do tempo e deixa a métrica no lugar. Leitura [ONTO]: o tempo é do
+observador; o sinal não é. -/
 theorem o_observador_nao_muda_a_metrica (Λ : Tensor4) (hΛ : Λᵀ * eta4 * Λ = eta4) :
     frameMetricField (fun y => Λ * E y) x = frameMetricField E x := by
   unfold frameMetricField
@@ -388,7 +394,8 @@ modulares das três cunhas deixam parada. -/
 def GuardaOQueAsCunhasGuardam (U : Set Coordinate4) (ω : ConnectionField4) : Prop :=
   ∀ x ∈ U, ∀ μ, ∀ B, GuardadaPelasCunhas B → (ω x μ)ᵀ * B + B * ω x μ = 0
 
-/-- ★★★★ Isto é exatamente ser de Lorentz: a exigência não é posta à mão, é o que os fluxos modulares pedem. -/
+/-- ★★★★ Isto é exatamente ser de Lorentz (`DeLorentz`). Leitura [ONTO]: a exigência é lida como o
+que os fluxos modulares pedem. -/
 theorem guarda_sse_de_lorentz (U : Set Coordinate4) (ω : ConnectionField4) :
     GuardaOQueAsCunhasGuardam U ω ↔ DeLorentz U ω := by
   constructor

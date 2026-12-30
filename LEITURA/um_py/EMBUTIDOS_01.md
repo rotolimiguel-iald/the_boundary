@@ -1,13 +1,13 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# Os conteúdos embutidos no `um.py` (v420) · embedded payloads
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# Os conteúdos embutidos no `um.py` (v421) · embedded payloads
 
 Cada literal longo que a edição de leitura trocou por `...`: a linha, o tipo, a chave, o tamanho decodificado, o sha256 e onde ler. Tipos: LEAN (fonte Lean 4, com o arquivo idêntico materializado no espelho), DOC_ZLIB (documento da bancada comprimido), PACOTE_XZ (pedaço do pacote xz da bancada v361), BINARIO_ZIP (dado .npz), DOC_B64 (arquivo de texto em base64), TEXTO, BASE64, BYTES.
 
-*embutidos — 1 de 17 · anterior: — · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_02.md · índice: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md*
+*embutidos — 1 de 18 · anterior: — · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/EMBUTIDOS_02.md · índice: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md*
 
 | linha | tipo | chave | bytes | sha256 | onde ler |
 |---|---|---|---|---|---|
-| 8.982 | LEAN | — | 74.326 | `6611be7c22323da0` | [TGLExt.lean](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt.lean) |
+| 8.982 | LEAN | — | 81.193 | `7fb04379d3a16447` | [TGLExt.lean](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt.lean) |
 | 81.669 | LEAN | — | 645.678 | `072a68f45189b8a5` | [Audit.lean](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGL/Audit.lean) |
 | 83.506 | LEAN | — | 7.460 | `c6995c3cb3bd2052` | [SpecificAQFTWitness.lean](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGL/SpecificAQFTWitness.lean) |
 | 100.590 | LEAN | — | 17.349 | `be5a629740df809a` | [WedgeNet.lean](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/WedgeNet.lean) |

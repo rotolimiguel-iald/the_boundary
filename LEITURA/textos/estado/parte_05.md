@@ -1,11 +1,11 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
-# `ESTADO_ATUAL.md` — part 5 of 5 · parte 5 de 5
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
+# `ESTADO_ATUAL.md` — part 5 of 6 · parte 5 de 6
 
 One page from the seal · uma página do selo
 
-- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 396873 bytes, sha256 `5246503d616133320d87fd5666dc5cfae6515ab7502990230a285e88b79ba9fc`
-- this part · esta parte: bytes [318981, 396873) of the source · da fonte
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 407198 bytes, sha256 `ff58f9b67a5bf57ca8d138c6640b72b52237fa899c273f0062b9eae148eef0d2`
+- this part · esta parte: bytes [318981, 396928) of the source · da fonte
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_06.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
@@ -186,5 +186,7 @@ One page from the seal · uma página do selo
 
 > 4. *What stays open*: Stays open: the frontier in the classical language, `AFronteira`: there being a Mathlib tape machine that, receiving only the formula, writes `decideSAT` within a fixed polynomial of the input length (the reading exists on the tape with an exponential clock; the polynomial clock is missing); a polynomial bound, in the length of the formula, for the exact evaluator; the production, in polynomial time and from the formula alone, of the beam with the margin that decides; the other open points, which are those of v419 and which this version does not move; creditation belongs to the observer who rereads, and that of the problem to the Institute.
 
+### v421 · the custody `[REAL — sha16 and rite read from MEMORIA_DA_LINHAGEM.md]`
 
-*Cosmology never becomes mathematical proof. The gate does not move by this page. NOT_FALSIFIED ≠ CONFIRMED.*
+| version | `um.py` sha16 | rite | round | what entered |
+|---|---|---|---|---|

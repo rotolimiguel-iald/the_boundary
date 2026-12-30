@@ -1,14 +1,15 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 5 de 484 · reading edition, part 5 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 5 de 542 · reading edition, part 5 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 4.221 a 5.242 do um.py; bytes [290290, 363125) da fonte (o original exato desta faixa: `curl -L -r 290290-363124 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 4.220 a 5.241 do um.py; bytes [290313, 363158) da fonte (o original exato desta faixa: `curl -L -r 290313-363157 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: `prove_forbidden_boundary` (l. 4.291), `prove_light_is_J` (l. 4.398), `prove_evidence_audit` (l. 4.488), `prove_neutrino_m2` (l. 4.588), `prove_rho_plus_p_closure` (l. 4.707), `prove_neff_channel` (l. 4.778), `prove_evento2_audit` (l. 4.871), `prove_the_nucleus` (l. 4.913), `prove_the_great_attractor` (l. 5.019), `prove_the_five_halves` (l. 5.116), `prove_the_living_word` (l. 5.235)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0004.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0006.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0005.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
+  4220      """v147 -- SIGMA M_NU: O CANAL PROSPECTIVO VIVO [ADITIVO; nao gateia 1=1;
   4221      protocolo congelado]. A CUSTODIA TRIPLA do neutrino (mandato 03/08/2026):
   4222      (i) a derivacao m_nu = beta*sin45*1eV foi PUBLICADA ANTES do codigo
   4223      [Zenodo 10.5281/zenodo.17526619, 2025; o modulo v141 e de 25/07/2026] --
@@ -1030,5 +1031,4 @@
   5239      apenas uma projecao singular sob testemunho do tempo; qualquer
   5240      medicao do um absoluto e fractal porque precisa ser inscrita no
   5241      tempo.' As precisoes: medir e acontecimento (t0 != t1) -- o que
-  5242      aparece e pi_t(1_abs), projecao, nunca o absoluto sem mediacao;
 ````

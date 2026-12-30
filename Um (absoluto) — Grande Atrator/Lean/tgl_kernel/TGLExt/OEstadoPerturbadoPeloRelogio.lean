@@ -4,12 +4,13 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# O estado do vácuo perturbado por um relógio   [TGLExt — v421]
+# O estado do vácuo perturbado por um relógio
 
 `ω^κ(x) = ω(x·u_κ(−i))`, o estado de Araki, em C*-álgebra de qualquer tipo com `ω` KMS para o fluxo.
 
 * ★★★★ `o_estado_perturbado_e_kms`: `ω^κ` é KMS para o fluxo perturbado.
-* ★★★★ `a_condicao_relativa`: `ω^κ(y·x) = ω(x·u(−i)·σ_{−i}(y))`, a condição de fronteira que caracteriza `[Dω^κ : Dω]`.
+* ★★★★ `a_condicao_relativa`: `ω^κ(y·x) = ω(x·u(−i)·σ_{−i}(y))`, que na literatura é a
+  condição de fronteira do cociclo `[Dω^κ : Dω]` [KNOWN: Connes, 1973].
 * ★★★★ `o_estado_perturbado_e_positivo`, `o_estado_perturbado_e_fiel` (por `u(−i) = u(−i/2)·σ_{−i/2}(u(−i/2))`).
 * ★★★★ `a_cadeia_dos_estados`: `(ω^κ)^μ = ω^{κ+μ}`; ★★★ `o_vacuo_de_volta`.
 * ★★★★ `o_estado_kms_e_invariante` (Liouville na faixa periódica).
@@ -49,7 +50,8 @@ def estado (ω : A →L[ℂ] ℂ) (κ : A) : A →L[ℂ] ℂ := ω.comp ((Contin
 
 variable {F} {κ : A} {ω : A →L[ℂ] ℂ}
 
-/-- ★★★★ O ESTADO PERTURBADO É KMS PARA O FLUXO PERTURBADO, em álgebra de qualquer tipo. -/
+/-- ★★★★ O ESTADO PERTURBADO É KMS PARA O FLUXO PERTURBADO, nos elementos inteiros do fluxo de
+    partida, para `ω` KMS e `κ` relógio. -/
 theorem o_estado_perturbado_e_kms (h : Relogio F κ) (hω : KMS F ω) :
     ∀ x y : A, F.Inteiro x → estado F ω κ (x * y) = estado F ω κ (y * (perturbado h).em x (-I)) := by
   intro x y hx
@@ -58,8 +60,9 @@ theorem o_estado_perturbado_e_kms (h : Relogio F κ) (hω : KMS F ω) :
   show _ = y * (coc F κ (-I) * F.em x (-I) * cocInv F κ (-I)) * coc F κ (-I)
   simp only [mul_assoc, inv_mul_coc h.inteiro, mul_one]
 
-/-- ★★★★ A CONDIÇÃO RELATIVA DE CONNES: `ω^κ(y·x) = ω(x·u(−i)·σ_{−i}(y))`. É a condição de fronteira que caracteriza
-o cociclo `[Dω^κ : Dω]`. -/
+/-- ★★★★ A CONDIÇÃO RELATIVA DE CONNES: `ω^κ(y·x) = ω(x·u(−i)·σ_{−i}(y))`. Na literatura, é a condição de
+    fronteira que caracteriza o cociclo `[Dω^κ : Dω]` [KNOWN: Connes, 1973]; a caracterização não é
+    enunciada aqui. -/
 theorem a_condicao_relativa (hω : KMS F ω) (x y : A) (hy : F.Inteiro y) :
     estado F ω κ (y * x) = ω (x * (coc F κ (-I) * F.em y (-I))) := by
   rw [estado_apply, mul_assoc, hω y _ hy, mul_assoc]

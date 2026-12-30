@@ -1,697 +1,438 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 273 de 484 · reading edition, part 273 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 273 de 542 · reading edition, part 273 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 255.998 a 256.682 do um.py; bytes [57772121, 57847320) da fonte (o original exato desta faixa: `curl -L -r 57772121-57847319 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_BENCH_LEAN_CONTROLS_ABSENT` (l. 256.040), `_BENCH_LEAN_CONTROLS_OUTDATED` (l. 256.045), `_BENCH_LEAN_DEV_STATUS` (l. 256.048), `_BENCH_ARCHIVE_V361_CACHE` (l. 256.066), `_bench_archive_v361_bytes` (l. 256.069), `_bench_any_bytes` (l. 256.087), `_V392_FOOTER_B` (l. 256.094), `_V392_FOOTER_B_SHA256` (l. 256.111), `prove_bench_lean_controls` (l. 256.115), `_BENCH_LEAN_STATUS_ADDENDUM_V363` (l. 256.230), `prove_joint_coincidence_protocol_v2` (l. 256.242), `prove_joint_coincidence_result_v2` (l. 256.283) e mais 3
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 269.772 a 270.197 do um.py; bytes [55770488, 55847492) da fonte (o original exato desta faixa: `curl -L -r 55770488-55847491 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0272.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0274.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0273.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-255998      ('SANEAMENTO_ADENDO_001_012/probes/GoodImaginaryScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodImaginaryScaling.lean', '08b6ecc697c9a62b2298dd39421f48124bc85bebe8335a47795ee0389b06eb62', 'POSITIVO', 'GoodImaginaryScaling', False),
-255999      ('SANEAMENTO_ADENDO_001_012/probes/GoodPolarConjugation.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodPolarConjugation.lean', '5ea89d2c5ba5e7fe8baf22de76adbc08de008e3a66b9c7ef8b8a486bab6f4644', 'POSITIVO', 'GoodPolarConjugation', False),
-256000      ('SANEAMENTO_ADENDO_001_012/probes/GoodRightScaling.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodRightScaling.lean', 'd8eb7006c1d29f21d44c1183f324736eb98b6509842d7cb87afe5170d1665387', 'POSITIVO', 'GoodRightScaling', False),
-256001      ('SANEAMENTO_ADENDO_001_012/probes/GoodScaledCoordinate.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodScaledCoordinate.lean', 'ca01d705b79f748800156565d9cf20390cb9b684bda58a90d3f8d95e86d4c89f', 'POSITIVO', 'GoodScaledCoordinate', False),
-256002      ('SANEAMENTO_ADENDO_001_012/probes/GoodScaledDamping.lean', 'SANEAMENTO_ADENDO_001_012/checks/20260915_161153_422734/sources/GoodScaledDamping.lean', 'f99d7f097f0610d30096e837aaa38c3dcda5de5b81a4d1790fd8422c93783bf0', 'POSITIVO', 'GoodScaledDamping', False),
-256003      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/PositiveTypes.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/sources/PositiveTypes.lean', 'ece30fd0855bda2049f01fb4b66ded3bc23570de1adf1bb939ec94ffa840f292', 'POSITIVO', 'PositiveTypes', False),
-256004      ('TETELESTAI_V350_KERNEL_20260911/revisao/positive_form_cone_independent_20260912_025813_068851/sources/PositiveFormConeFullAudit.lean', 'TETELESTAI_V350_KERNEL_20260911/revisao/positive_form_cone_independent_20260912_025813_068851/sources/PositiveFormConeFullAudit.lean', '5816b7fccff88b945b692a6bef10f0a28013bb13f912e59c73e20c4845d9510a', 'POSITIVO', 'PositiveFormConeFullAudit', False),
-256005      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1Absorption.lean', 'A2_SUSY_012/k/TGLExt/AuditA1Absorption.lean', 'a47c505b7553c07abc30fe04974556f726616023b6ec03e20d87d95de5351e46', 'POSITIVO', 'TGLExt.AuditA1Absorption', False),
-256006      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AllPositiveWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AllPositiveWeightOrder.lean', '05c9acf16ba50a8a16028758681312a654e12842644c1c382eb88626b1c214e1', 'POSITIVO', 'TGLExt.AuditA1AllPositiveWeightOrder', False),
-256007      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AverageFixedPair.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AverageFixedPair.lean', 'd6f86e4abaaf9491757bf062fa7550d01e9f8d21bfff12b5b1ea4fc1e24f8ad7', 'POSITIVO', 'TGLExt.AuditA1AverageFixedPair', False),
-256008      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1AveragePolarRight.lean', 'A2_SUSY_012/k/TGLExt/AuditA1AveragePolarRight.lean', '5447971a61c1247693cd4f3cbe6b4255b67d4be15e01140290adc2aed1b8adc4', 'POSITIVO', 'TGLExt.AuditA1AveragePolarRight', False),
-256009      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CoreAction.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CoreAction.lean', '0b5013dd06146a497e7cf91f69663fa13b11dcd7efa0fec4f4e499a945380971', 'POSITIVO', 'TGLExt.AuditA1CoreAction', False),
-256010      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CutoffAverageCommutation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CutoffAverageCommutation.lean', '246f650514a439bd60171315bc767e906baa9d4f8559808240e960fb0f498f34', 'POSITIVO', 'TGLExt.AuditA1CutoffAverageCommutation', False),
-256011      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1CutoffCFC.lean', 'A2_SUSY_012/k/TGLExt/AuditA1CutoffCFC.lean', '6d0602dadb6bee600ffadb1d6f6b74cbd32f262de18cf334bb09b2fe5ed24df5', 'POSITIVO', 'TGLExt.AuditA1CutoffCFC', False),
-256012      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1FourierTranslation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1FourierTranslation.lean', '44a3a428002ba9526b817fed5b6c44c417036c8dcb0fed29c2ea5735e40e2672', 'POSITIVO', 'TGLExt.AuditA1FourierTranslation', False),
-256013      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1GNSClosedness.lean', 'A2_SUSY_012/k/TGLExt/AuditA1GNSClosedness.lean', 'fded09fb7693ca91dd20c93023531545b55f6e488ff591c15938aa0d65887744', 'POSITIVO', 'TGLExt.AuditA1GNSClosedness', False),
-256014      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseCutoff.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseCutoff.lean', 'f5ee3f5815eec4b8da8646dccad73b71741ddbc4e44d71aae3d8a67258aee1a1', 'POSITIVO', 'TGLExt.AuditA1InverseCutoff', False),
-256015      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitFaithful.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFaithful.lean', '571d60b16cc387f25bc99dd2d3829a3998becdbcaf6a8754553f1ffa8862b593', 'POSITIVO', 'TGLExt.AuditA1InverseLimitFaithful', False),
-256016      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitFiniteMinorants.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitFiniteMinorants.lean', '69443c9157e9431f1103147869eae5cd669731720f36f78885e0b3a5345a9b27', 'POSITIVO', 'TGLExt.AuditA1InverseLimitFiniteMinorants', False),
-256017      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitScaling.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitScaling.lean', '04afc549b822a6a5b1925c39b96ee212f3db82cc4fb4240b3edb09edee790241', 'POSITIVO', 'TGLExt.AuditA1InverseLimitScaling', False),
-256018      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitSemifiniteness.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitSemifiniteness.lean', '40aeac0335ba54fe43529d2fb37f1c09f95d6cbb47b88392e9ac1581517acb37', 'POSITIVO', 'TGLExt.AuditA1InverseLimitSemifiniteness', False),
-256019      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitTracialExtension.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitTracialExtension.lean', '1f84d29666822918d89442ef4f1bbb9f9901272a74001fcda7ce74520f45c098', 'POSITIVO', 'TGLExt.AuditA1InverseLimitTracialExtension', False),
-256020      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1InverseLimitWeight.lean', 'A2_SUSY_012/k/TGLExt/AuditA1InverseLimitWeight.lean', '93d75edb4f4981e7f282a8b866b131764ef215688a7696a71efa3afde49133b3', 'POSITIVO', 'TGLExt.AuditA1InverseLimitWeight', False),
-256021      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularCutBalance.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularCutBalance.lean', '880b7115acd626f56613254f2dcb6cb15d7bfdb450ea3b071943a5d9d970b0c8', 'POSITIVO', 'TGLExt.AuditA1ModularCutBalance', False),
-256022      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularFixedVectors.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularFixedVectors.lean', 'bc04ae7289f7e0cf86f358d1d23a40b622b18450cb674350352ea8233ae0ac3a', 'POSITIVO', 'TGLExt.AuditA1ModularFixedVectors', False),
-256023      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1ModularImplementation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1ModularImplementation.lean', 'f86c96361a0426c2d413c685cf140835cdb59293f107756b74a2436733080a3c', 'POSITIVO', 'TGLExt.AuditA1ModularImplementation', False),
-256024      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1MultiplierCalculus.lean', 'A2_SUSY_012/k/TGLExt/AuditA1MultiplierCalculus.lean', '57b3fee42cb869777093605408d2fb7c7a073658318bb7f297f359cfceff26d8', 'POSITIVO', 'TGLExt.AuditA1MultiplierCalculus', False),
-256025      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PerturbedWeightNorm.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightNorm.lean', 'df113612dcd4c075c66983bb697ea70d86188846a5c3533dc97d26c3b557c3e6', 'POSITIVO', 'TGLExt.AuditA1PerturbedWeightNorm', False),
-256026      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PerturbedWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PerturbedWeightOrder.lean', '57e970af9590bbee8692b7abb3f30228b46b96d98c31ac0e854e2cfd6dfc8c99', 'POSITIVO', 'TGLExt.AuditA1PerturbedWeightOrder', False),
-256027      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1PositiveGraph.lean', 'A2_SUSY_012/k/TGLExt/AuditA1PositiveGraph.lean', 'a4e2580dfa96b48ccd1670aea316aa7d5a648a7d8efc812e266084f5b6a8355e', 'POSITIVO', 'TGLExt.AuditA1PositiveGraph', False),
-256028      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1QuadraticTrace.lean', 'A2_SUSY_012/k/TGLExt/AuditA1QuadraticTrace.lean', '240f27f611ed2c4513aef94dbb86c809dcde6fa86486129ac9524800e102da12', 'POSITIVO', 'TGLExt.AuditA1QuadraticTrace', False),
-256029      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularAffiliation.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularAffiliation.lean', '36b8df4907ebbb2d201637da607f8c1bfa5cc51ca2cf6b7cca4c2bb35e6344fe', 'POSITIVO', 'TGLExt.AuditA1RegularAffiliation', False),
-256030      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularDomainCut.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularDomainCut.lean', '892ae885c61e1ea4fae7b01f40590c8c1d5f9eaf41e7486db284fe9870108952', 'POSITIVO', 'TGLExt.AuditA1RegularDomainCut', False),
-256031      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularDualScaling.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularDualScaling.lean', '5961c9ca8b5baa2578256dcf4aa1af9c36924069c203c2ab847f509bc010074d', 'POSITIVO', 'TGLExt.AuditA1RegularDualScaling', False),
-256032      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegularPowers.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegularPowers.lean', '5677cc3fd90e7b6bd96d37e21809f8aa70f7c73b935daa815603590ac989c594', 'POSITIVO', 'TGLExt.AuditA1RegularPowers', False),
-256033      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RegulatorWeightOrder.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RegulatorWeightOrder.lean', 'da7e5138dd2fc7a62355635fe3d1a73b4acbe281b3c22c84da3e81bb6a889b2d', 'POSITIVO', 'TGLExt.AuditA1RegulatorWeightOrder', False),
-256034      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RightActionAlgebra.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RightActionAlgebra.lean', '7017a49a8340af34c1c267a0f8ee8194a1829d566f4a0ce7bfa831a543ea9eba', 'POSITIVO', 'TGLExt.AuditA1RightActionAlgebra', False),
-256035      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1RightActionLimits.lean', 'A2_SUSY_012/k/TGLExt/AuditA1RightActionLimits.lean', 'bd31530dfd8858b70f569d192a437a5aff4a7c25620a385dee77924ba8b3f840', 'POSITIVO', 'TGLExt.AuditA1RightActionLimits', False),
-256036      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1SineResolvent.lean', 'A2_SUSY_012/k/TGLExt/AuditA1SineResolvent.lean', 'a3ae09b1a4fcccc9caec72fca27bcf4680ddda48167db47ff5236e31790c848b', 'POSITIVO', 'TGLExt.AuditA1SineResolvent', False),
-256037      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1SpectralGraph.lean', 'A2_SUSY_012/k/TGLExt/AuditA1SpectralGraph.lean', 'd11e5241edc8b6631ebd80c62b281d0f7908c1384d5325690c3eca3012a3daa1', 'POSITIVO', 'TGLExt.AuditA1SpectralGraph', False),
-256038      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/k/TGLExt/AuditA1WeightAverageRecovery.lean', 'A2_SUSY_012/k/TGLExt/AuditA1WeightAverageRecovery.lean', 'd51627dd991e05c4b3475afdf4e5c7b47098e7d2a6cc88dc3555c3c97e096728', 'POSITIVO', 'TGLExt.AuditA1WeightAverageRecovery', False),
-256039  ]
-256040  _BENCH_LEAN_CONTROLS_ABSENT = [
-256041      ('SANEAMENTO_ADENDO_001_012/probes/BadAdditiveLambda.lean', 'NEGATIVO', 1, 'SANEAMENTO_ADENDO_001_012/checks/20260915_161930_949400/CONTROLES.json'),
-256042      ('SANEAMENTO_ADENDO_001_012/probes/GoodAdditiveLambda.lean', 'POSITIVO', 0, 'SANEAMENTO_ADENDO_001_012/checks/20260915_161930_949400/CONTROLES.json'),
-256043  ]
-256044  # controles que o prototipo de 16/09 nao reproduziu contra o kernel atual (registrados com o diagnostico; fora do criterio de aprovacao)
-256045  _BENCH_LEAN_CONTROLS_OUTDATED = [
-256046  ]
-256047  # modulos de desenvolvimento que a propria bancada mandou nao integrar: texto no corpus, fora do kernel
-256048  _BENCH_LEAN_DEV_STATUS = [
-256049      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/WeightedVariationalEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3: «ficaram em desenvolvimento separado ... nenhum dos cinco integra o programa validado»)'),
-256050      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ScalarWeightedEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
-256051      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ProjectionGapLowerBound.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
-256052      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ProjectionGapEnergy.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3)'),
-256053      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/ScalarProjectionGap.lean', 'PESQUISA_INTERROMPIDA__NAO_INTEGRAR (HANDOFF_UM_FINAL §3.3: «o ultimo nao foi compilado»)'),
-256054      ('ExchangeEntropyResponse.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055: faltam build conjunto, importador final, auditor e revisao independente; CONTINUACAO055_REVISAO_INFRA_ROOT.md)'),
-256055      ('ExchangeMicroscopicDynamics.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055)'),
-256056      ('ExchangeModularCost.lean', 'DESENVOLVIMENTO_INCOMPLETO (continuacao 055)'),
-256057  ]
-256058  
-256059  # ====================== v362: A BANCADA EXECUTAVEL (2) -- os controles Lean da bancada, executados contra o kernel desta rodada ======================
-256060  # Os controles declarados pela bancada (positivos que devem compilar; negativos que devem ser RECUSADOS) saem do corpus embutido (sha256
-256061  # conferido) e rodam contra os oleans do kernel verificado nesta rodada, numa area temporaria com espelho por hardlink (nada se escreve no
-256062  # kernel). Criterio fail-closed: positivo = rc 0, sem erro, sem sorry; negativo = rc != 0 com erro SEMANTICO (linha do erro depois do
-256063  # bloco de imports) e nenhum erro de ambiente. Transposicao DECLARADA e registrada por controle: import TGLV350.X -> import TGLExt.V350X.
-256064  # Controles que importam outros controles compilam depois deles (ordem topologica). Controles cujo arquivo a bancada nao guardou ficam
-256065  # registrados como AUSENTES, com o resultado que a bancada gravou. Nada aqui move gate ou bandeira.
-256066  _BENCH_ARCHIVE_V361_CACHE = {}
-256067  
-256068  
-256069  def _bench_archive_v361_bytes(pth):
-256070      """Le um arquivo do complemento v361 (LZMA) conferindo tamanho e sha256 contra o indice."""
-256071      import lzma as _lz, base64 as _b64
-256072      if "blob" not in _BENCH_ARCHIVE_V361_CACHE:
-256073          comp = _b64.b64decode("".join(_EMBEDDED_BENCH_ARCHIVE_V361))
-256074          if hashlib.sha256(comp).hexdigest() != _BENCH_ARCHIVE_V361_META["xz_sha256"]:
-256075              raise ValueError("arquivo v361 nao confere o sha256")
-256076          _BENCH_ARCHIVE_V361_CACHE["blob"] = _lz.decompress(comp)
-256077          _BENCH_ARCHIVE_V361_CACHE["index"] = {r[0]: r for r in _BENCH_ARCHIVE_V361_INDEX}
-256078      rr = _BENCH_ARCHIVE_V361_CACHE["index"].get(pth)
-256079      if rr is None:
-256080          raise KeyError("fora do complemento v361: %s" % pth)
-256081      data = _BENCH_ARCHIVE_V361_CACHE["blob"][rr[1]:rr[1] + rr[2]]
-256082      if len(data) != rr[2] or hashlib.sha256(data).hexdigest() != rr[3]:
-256083          raise ValueError("sha256 nao confere: %s" % pth)
-256084      return data
-256085  
-256086  
-256087  def _bench_any_bytes(pth):
-256088      reg = {r[0]: r for r in _BENCH_CORPUS_REGISTER}
-256089      if pth in reg and reg[pth][3] == "EMBEDDED":
-256090          return _bench_corpus_bytes(pth)
-256091      return _bench_archive_v361_bytes(pth)
-256092  
-256093  
-256094  _V392_FOOTER_B = r"""
-256095  -- RODAPE B (v392; conserto B da PROPOSTA_V392): o axioma de TODA declaracao deste modulo, no formato do #print axioms
-256096  open Lean Elab Command in
-256097  run_cmd do
-256098    let env ← getEnv
-256099    let mut n_decl := 0
-256100    let mut n_fora := 0
-256101    for (n, _) in env.constants.map₂.toList do
-256102      let axs ← liftCoreM (collectAxioms n)
-256103      n_decl := n_decl + 1
-256104      unless axs.all (fun a => a == `propext || a == `Classical.choice || a == `Quot.sound) do n_fora := n_fora + 1
-256105      if axs.isEmpty then
-256106        IO.println ("'" ++ n.toString ++ "' does not depend on any axioms")
-256107      else
-256108        IO.println ("'" ++ n.toString ++ "' depends on axioms: [" ++ String.intercalate ", " (axs.toList.map Name.toString) ++ "]")
-256109    IO.println ("TGL_FOOTER_B_TOTAL decl=" ++ toString n_decl ++ " fora_do_trio=" ++ toString n_fora)
-256110  """
-256111  _V392_FOOTER_B_SHA256 = "f44787d703aa0fbab0e1095d73cf9b002471b5cc443e00d344ac417b9cab538a"   # sha256 de RODAPE_B_v392.lean (conserto_B); conferido por assert abaixo
-256112  assert hashlib.sha256(_V392_FOOTER_B.encode("utf-8")).hexdigest() == _V392_FOOTER_B_SHA256, "rodape B adulterado"
-256113  
-256114  
-256115  def prove_bench_lean_controls(ONE, core):
-256116      """v362 -- A BANCADA EXECUTAVEL (2) [ADITIVO; nao gateia 1=1; fora do contorno]."""
-256117      import tempfile, subprocess, shutil as _sh, concurrent.futures as _cf
-256118      t0 = time.time()
-256119      kf = core.get("kernel_formalization") or {}
-256120      lake = _find_lake()
-256121      base = {"n_controls": len(_BENCH_LEAN_CONTROLS), "does_not_gate_core": True, "in_contour_roster_v314": False}
-256122      if not (kf.get("all_verified") is True and lake):
-256123          base.update({"all_verified": False, "reason": "kernel nao verificado nesta rodada ou lake ausente", "verdict": "TGL_BENCH_LEAN_CONTROLS_NOT_RUN_THIS_RUN"})
-256124          return base
-256125      exe = "lean.exe" if os.name == "nt" else "lean"
-256126      lean = os.path.join(os.path.dirname(lake), exe)
-256127      tc = open(os.path.join(FORMAL_DIR, "lean-toolchain"), encoding="utf-8").read().strip()
-256128      cand = os.path.join(os.path.expanduser("~"), ".elan", "toolchains", tc.replace("/", "--").replace(":", "---"), "bin", exe)
-256129      if os.path.exists(cand):
-256130          lean = cand
-256131      work = tempfile.mkdtemp(prefix="tgl_lean_controls_"); build = os.path.join(work, "build"); srcroot = os.path.join(work, "src")
-256132      canon = os.path.join(FORMAL_DIR, ".lake", "build", "lib", "lean"); nlink = 0
-256133      for r_, _, files in os.walk(canon):
-256134          rel = os.path.relpath(r_, canon); os.makedirs(os.path.join(build, rel), exist_ok=True)
-256135          for f in files:
-256136              try:
-256137                  os.link(os.path.join(r_, f), os.path.join(build, rel, f))
-256138              except OSError:
-256139                  _sh.copyfile(os.path.join(r_, f), os.path.join(build, rel, f))
-256140              nlink += 1
-256141      pk = os.path.join(FORMAL_DIR, ".lake", "packages")
-256142      pkgs = [os.path.join(pk, d, ".lake", "build", "lib", "lean") for d in sorted(os.listdir(pk))] if os.path.isdir(pk) else []
-256143      env = dict(os.environ); env["LEAN_PATH"] = os.pathsep.join([build] + [p for p in pkgs if os.path.isdir(p)]); env.pop("LEAN_SRC_PATH", None)
-256144      enverr = re.compile(r"unknown module prefix|object file .* does not exist|failed to read file|unknown package|file not found|No such file|could not resolve import", re.I)
-256145  
-256146      def run_one(item):
-256147          idx, c = item
-256148          pth, emb, sha_, kind, module, is_dep = c[0], c[1], c[2], c[3], c[4], c[5]
-256149          res = {"control": pth, "embedded_as": emb, "kind": kind, "module": module}
-256150          try:
-256151              data = _bench_any_bytes(emb)
-256152              if hashlib.sha256(data).hexdigest() != sha_:
-256153                  raise ValueError("sha256 do controle nao confere")
-256154              src = data.decode("utf-8"); trans = []
-256155  
-256156              def _sub(m):
-256157                  mod = m.group(1)
-256158                  if mod.startswith("TGLV350."):
-256159                      new = "TGLExt.V350" + mod.split(".", 1)[1]; trans.append([mod, new]); return "import " + new
-256160                  return m.group(0)
-256161              src = re.sub(r"^import\s+(\S+)", _sub, src, flags=re.M)
-256162              # v392, conserto B: nos POSITIVOS (a) cada `example` vira `theorem _bench_example_N` (um `example` nao deixa constante no ambiente: o rodape nao o veria) e (b) o rodape le o axioma de TODA
-256163              # declaracao do modulo. O sha256 CONFERIDO acima e' o do corpus; o fonte transposto muda e isso fica REGISTRADO no campo `footer` (como a transposicao `TGLV350. -> TGLExt.V350`).
-256164              footer_b = (kind == "POSITIVO"); ex_n = 0
-256165              if footer_b:
-256166                  _cnt = [0]
-256167                  def _ex_b(m_):
-256168                      _cnt[0] += 1; return "theorem _bench_example_%d" % _cnt[0]
-256169                  src = re.sub(r"(?m)^example\b", _ex_b, src); ex_n = _cnt[0]
-256170                  src = src.rstrip("\n") + "\n" + _V392_FOOTER_B
-256171              root = os.path.join(srcroot, "%03d" % idx); sp = os.path.join(root, *module.split(".")) + ".lean"
-256172              os.makedirs(os.path.dirname(sp), exist_ok=True)
-256173              with open(sp, "w", encoding="utf-8", newline="") as fh:
-256174                  fh.write(src)
-256175              cmd = [lean, "--root=" + root]
-256176              if is_dep:
-256177                  op = os.path.join(build, *module.split(".")) + ".olean"; os.makedirs(os.path.dirname(op), exist_ok=True); cmd += ["-o", op]
-256178              t1 = time.time()
-256179              pr = subprocess.run(cmd + [sp], capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, cwd=root, timeout=3600)
-256180              out = (pr.stdout or "") + (pr.stderr or "")
-256181              n_imp = max([i + 1 for i, l in enumerate(src.splitlines()) if l.startswith("import ")] or [0])
-256182              errs = [(int(m.group(1)), m.group(0)) for m in re.finditer(r":(\d+):\d+: error[^\n]*", out)]
-256183              sem = [e for e in errs if e[0] > n_imp]; envbad = bool(enverr.search(out)); sorry, sorry_msg, ax_seen = _v392_sorry_detects(out)   # v392: crases (Lean 4.31) OU aspas OU sorryAx
-256184              sorry_ax = any("sorryAx" in v_ for v_ in ax_seen.values())
-256185              # v392: `#print axioms` de constante com universos escreve `Classical.choice.{u}`; o nome do axioma e o que vem antes de `.{`
-256186              bad_ax = sorted({a_ for v_ in ax_seen.values() for a_ in v_ if a_.split(".{")[0] not in ("propext", "Classical.choice", "Quot.sound")})
-256187              ftot_b = re.search(r"TGL_FOOTER_B_TOTAL decl=(\d+) fora_do_trio=(\d+)", out); footer_ok = (not footer_b) or bool(ftot_b)   # v392: o rodape tem de ter RODADO (a linha total)
-256188              ok = (pr.returncode == 0 and not errs and not sorry and not bad_ax and footer_ok) if kind == "POSITIVO" else (pr.returncode != 0 and bool(sem) and not envbad)
-256189              first = (sem[0][1] if sem else (errs[0][1] if errs else "")).replace(root, "<src>")[:200]
-256190              res.update({"rc": pr.returncode, "ok": ok, "seconds": round(time.time() - t1, 1), "transposition": trans, "errors": len(errs),
-256191                          "semantic_errors": len(sem), "environment_error": envbad, "sorry": sorry, "first_error": first,
-256192                          "sorry_message": sorry_msg, "sorryAx_in_print_axioms": sorry_ax, "axioms_outside_trio": bad_ax, "print_axioms_read": len(ax_seen),
-256193                          "footer": {"applied": footer_b, "sha256": (_V392_FOOTER_B_SHA256 if footer_b else None), "examples_rewritten": ex_n, "total_line": (list(map(int, ftot_b.groups())) if ftot_b else None)}})
-256194          except Exception as e:
-256195              res.update({"ok": False, "error": "%s: %s" % (type(e).__name__, e)})
-256196          return res
-256197  
-256198      results = []
-256199      try:
-256200          deps = [c for c in _BENCH_LEAN_CONTROLS if c[5]]
-256201          for k, c in enumerate(deps):
-256202              results.append(run_one((900 + k, c)))
-256203              print("   [bancada Lean] controle sequencial %d de %d" % (k + 1, len(deps)), flush=True)   # v414
-256204          rest = [c for c in _BENCH_LEAN_CONTROLS if not c[5]]
-256205          workers = max(1, min(24, (os.cpu_count() or 2) // 2))
-256206          with _cf.ThreadPoolExecutor(max_workers=workers) as ex:
-256207              for _i414, _r414 in enumerate(ex.map(run_one, list(enumerate(rest))), 1):   # v414: progresso visivel por controle
-256208                  results.append(_r414)
-256209                  print("   [bancada Lean] controle %d de %d" % (_i414, len(rest)), flush=True)
-256210      finally:
-256211          _sh.rmtree(work, ignore_errors=True)
-256212      neg = [r for r in results if r["kind"] == "NEGATIVO"]; pos = [r for r in results if r["kind"] == "POSITIVO"]
-256213      n_neg_ok = sum(1 for r in neg if r.get("ok")); n_pos_ok = sum(1 for r in pos if r.get("ok"))
-256214      checks = [("os %d controles sairam do corpus embutido com sha256 conferido" % len(results), not any("sha256" in str(r.get("error", "")) for r in results)),
-256215                ("negativos: %d de %d recusados com erro semantico (nenhum erro de ambiente)" % (n_neg_ok, len(neg)), n_neg_ok == len(neg)),
-256216                ("positivos: %d de %d compilam sem erro e sem sorry" % (n_pos_ok, len(pos)), n_pos_ok == len(pos)),
-256217                ("os controles que a bancada nao guardou ficam registrados (%d), com o resultado que ela gravou" % len(_BENCH_LEAN_CONTROLS_ABSENT), True),
-256218                ("v392: o detector de sorry reconhece a saida real do Lean da bancada (probe SorryTerm) nos dois formatos e le o sorryAx", _v392_sorry_fixture_ok()[0])]
-256219      all_v = all(v for _, v in checks)
-256220      base.update({"results": results, "absent": [list(a) for a in _BENCH_LEAN_CONTROLS_ABSENT], "outdated": [list(o) for o in _BENCH_LEAN_CONTROLS_OUTDATED],
-256221                   "dev_status": [list(d) for d in _BENCH_LEAN_DEV_STATUS], "mirror_links": nlink, "checks": checks, "all_verified": all_v,
-256222                   "negatives_refused": n_neg_ok, "negatives": len(neg), "positives_compiled": n_pos_ok, "positives": len(pos),
-256223                   "transposed_controls": sum(1 for r in results if r.get("transposition")), "runtime_s": round(time.time() - t0, 1),
-256224                   "verdict": ("TGL_BENCH_LEAN_CONTROLS__%d_OF_%d_NEGATIVES_REFUSED_SEMANTICALLY__%d_OF_%d_POSITIVES_COMPILE__%d_ABSENT_REGISTERED__GATE_UNTOUCHED"
-256225                               % (n_neg_ok, len(neg), n_pos_ok, len(pos), len(_BENCH_LEAN_CONTROLS_ABSENT))) if all_v else "TGL_BENCH_LEAN_CONTROLS_NOT_SEALED_THIS_RUN"})
-256226      return base
-256227  
-256228  
-256229  # v363: o que o Lean da bancada deixou fora DE PROPOSITO (medido na arvore inteira; estatuto dito pela propria bancada)
-256230  _BENCH_LEAN_STATUS_ADDENDUM_V363 = [
-256231      ('TETELESTAI_V350_KERNEL_20260911/kernel/TGLV350/OperatorOrderLimits.lean', 'PROTOTIPO_APOSENTADO', 'a bancada: o prototipo falhou e repetia resultados existentes; tentativas falhas preservadas (RESPOSTA_GATE_V350.md; PROXIMA_ETAPA_COTA_BLOCOS.md)'),
-256232      ('REVISAO_A2_012/src/TGLExt/V354FiniteTraceSupport.lean#scalarTrace_finite_positive_seed', 'REMOVIDO_PELA_REVISAO', 'DELTA01: remocao exata dos dois nomes e dos seus #print axioms; ausencia provada pelo controle RemovedNamesAbsent, executado desde a v362'),
-256233      ('REVISAO_A2_012/src/TGLExt/V354SpectralThreshold.lean#scalarTrace_finite_projection_exists', 'REMOVIDO_PELA_REVISAO', 'DELTA01: idem'),
-256234  ]
-256235  
-256236  # ====================== v363: A PROBABILIDADE CONJUNTA V2 (pre-registrada) e o PROTOCOLO V3 DO D1 (pre-registrado) ======================
-256237  # O operador (14/09/2026): «eu tenho pra mim que esse teste de probabilidade conjunta que estou fazendo no um.py esta errado em alguma coisa [...] esse
-256238  # numero que ele da nao e real». A autopsia da V1, medida no inventario da propria V1: (i) Fisher somou canais com p = 1 (estimativas negativas de beta,
-256239  # D1 e Pantheon) -- esses canais testam CONSISTENCIA, nao coincidencia, e diluem a conjunta; (ii) um unico nulo (log-uniforme, W = ln 100) como primario,
-256240  # quando a escolha do nulo muda a ordem de grandeza; (iii) a regra A2 excluiu por data um canal com deteccao sem mostrar circularidade. A V2 separa as duas
-256241  # perguntas, exibe a grade inteira de nulos e N, e so exclui por A2 com circularidade mostrada. NAO-CEGO declarado: escrita depois de ler a V1.
-256242  def prove_joint_coincidence_protocol_v2(ONE, core):
-256243      """v363 -- A PROBABILIDADE CONJUNTA V2, PRE-REGISTRADA [ADITIVO; nao gateia 1=1; fora do contorno]."""
-256244      t0 = time.time()
-256245      v1 = core.get("joint_coincidence_protocol") or {}
-256246      protocol = {
-256247          "version": "JOINT_COINCIDENCE_V2", "v1_protocol_hash": v1.get("protocol_hash"),
-256248          "why_v2": ["V1: Fisher sobre TODOS os admissiveis, inclusive os de p = 1 (beta estimado negativo); esses canais sao de consistencia e diluem a conjunta",
-256249                     "V1: um unico nulo como primario; a ordem de grandeza depende do nulo e tem de ser exibida como grade",
-256250                     "V1: A2 excluiu por precedencia de data; na V2 so exclui com circularidade MOSTRADA (o dado do canal entrou no calculo que fixou o alvo)"],
-256251          "Q1_coincidence": {"set": "canais admissiveis que DETECTAM: efeito observado e previsto com o mesmo sinal, |efeito observado| >= 2 sigma e sigma < |efeito previsto|",
-256252                             "event": "todos os canais detectados caem na propria janela em torno da previsao",
-256253                             "per_channel_p": {"log_uniform_W": "p = min(1, 2 r / W), r = max(|ln(obs/pred)|, sigma/|obs|)",
-256254                                               "linear_uniform_0_a": "p = min(1, 2 max(|obs - pred|, sigma) / a); so para grandezas adimensionais em [0, a]"},
-256255                             "trials": "p' = 1 - (1 - p)^N", "statistics": {"P_all": "produto dos p' (probabilidade do evento conjunto sob independencia)", "fisher": "Fisher sobre o MESMO conjunto detectado"},
-256256                             "selection_note": "o conjunto foi fixado por quem ja viu os valores; o produto nao carrega correcao pela escolha do conjunto"},
-256257          "Q2_consistency": {"set": "todos os canais admissiveis com sigma", "rule": "z = (obs - pred)/sigma; consistente sse max|z| < 3"},
-256258          "effect_variable": {"rule": "o nulo vale para o EFEITO: obs - b e pred - b, com b o valor sem efeito do canal (1 para razoes; 0 para grandezas absolutas); deteccao e janela medidas no efeito",
-256259                              "why": "um nulo sobre uma razao perto de 1 torna improvavel qualquer razao perto de 1, sem relacao com beta",
-256260                              "baseline_by_channel": {"h0_escada_1pz_beta": 1.0}, "baseline_default": 0.0},
-256261          "A2_rule_v2": "A2 exclui so com circularidade mostrada; a fixacao de beta = alpha sqrt(e) e teorica (CODATA x sqrt(e)), sem ajuste a dado",
-256262          "null_grid": ["log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"], "N_grid": [1, 10], "N_declared_per_channel": "o N da V1 (10 quando a forma carrega escala ou fator declarado)",
-256263          "primary": "log_uniform:ln(100) com o N declarado por canal; estatistica P_all", "threshold_INPUT": "1e-30 (operador, 14/09/2026) -- limiar de decisao, nao resultado",
-256264          "boolean_v2": "True sse k_detectados >= 1 e P_all primario < limiar e max|z| < 3",
-256265          "needed_channels_note": "exibe quantos canais independentes da mesma qualidade seriam necessarios para o limiar",
-256266          "allowed_verdicts": ["JOINT_COINCIDENCE_V2_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V2_EXCLUDED_AT_THRESHOLD__INCONSISTENT",
-256267                               "JOINT_COINCIDENCE_V2_NOT_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V2_NOT_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "INCONCLUSIVE_NO_DETECTED_CHANNEL"],
-256268          "forbidden_verdicts": ["CONFIRMED", "PROVED", "TGL_CONFIRMED_BY_PROBABILITY"],
-256269          "not_blind_declaration": "V2 escrita depois de ler a V1 e seus valores; a grade inteira e emitida e nenhum ponto e escolhido depois",
-256270      }
-256271      ph = hashlib.sha256(json.dumps(protocol, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
-256272      checks = [("o protocolo da V1 existe nesta rodada e seu hash e citado", bool(v1.get("protocol_hash"))),
-256273                ("as duas perguntas separadas (coincidencia dos detectados; consistencia de todos) e o nulo sobre o efeito", "Q1_coincidence" in protocol and "Q2_consistency" in protocol and "effect_variable" in protocol),
-256274                ("grade de nulos e de N declarada antes da conta", len(protocol["null_grid"]) == 4 and protocol["N_grid"] == [1, 10]),
-256275                ("CONFIRMED proibido por construcao", "CONFIRMED" in protocol["forbidden_verdicts"])]
-256276      all_v = all(v for _, v in checks)
-256277      return {"protocol": protocol, "protocol_hash": ph, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
-256278              "runtime_s": round(time.time() - t0, 3),
-256279              "verdict": ("TGL_JOINT_COINCIDENCE_V2__PROTOCOL_PRE_REGISTERED_%s__COINCIDENCE_OF_DETECTIONS_SEPARATED_FROM_CONSISTENCY__NULL_GRID_DECLARED__NOT_BLIND_DECLARED__GATE_UNTOUCHED" % ph)
-256280                         if all_v else "JOINT_COINCIDENCE_V2_PROTOCOL_NOT_SEALED_THIS_RUN"}
-256281  
-256282  
-256283  def prove_joint_coincidence_result_v2(ONE, protocol_record, core):
-256284      """v363 -- A PROBABILIDADE CONJUNTA V2, MEDIDA sobre o inventario da V1 desta rodada, pelas regras da V2."""
-256285      t0 = time.time()
-256286      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)
-256287      ph = (protocol_record or {}).get("protocol_hash")
-256288      v1 = core.get("joint_coincidence_result") or {}
-256289      inv = [dict(c) for c in (v1.get("inventory") or [])]
-256290      num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
-256291      for c in inv:
-256292          c["admissible_v2"] = bool(c.get("admissible")) or (c.get("rule") == "A2_LIDO_ANTES_DE_CRAVADO" and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")))
-256293          c["a2_readmitted"] = bool(c.get("rule") == "A2_LIDO_ANTES_DE_CRAVADO" and c["admissible_v2"])
-256294      adm = [c for c in inv if c["admissible_v2"] and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")) and c["sigma"] > 0]
-256295      base_by = ((protocol_record or {}).get("protocol") or {}).get("effect_variable", {}).get("baseline_by_channel", {})
-256296      for c in adm:
-256297          b = float(base_by.get(c["id"], 0.0)); c["baseline"] = b; c["eff_obs"] = c["obs"] - b; c["eff_pred"] = c["pred"] - b
-256298      det = [c for c in adm if (c["eff_obs"] > 0) == (c["eff_pred"] > 0) and abs(c["eff_obs"]) >= 2.0 * c["sigma"] and c["sigma"] < abs(c["eff_pred"])]
-256299      def p_channel(c, null, N):
-256300          kind, par = null.split(":")
-256301          if kind == "log_uniform":
-256302              W = math.log(float(par.replace("ln(", "").replace(")", "")))
-256303              if c["eff_obs"] <= 0 or c["eff_pred"] <= 0:
-256304                  return None
-256305              r = max(abs(math.log(c["eff_obs"] / c["eff_pred"])), c["sigma"] / abs(c["eff_obs"])); p = min(1.0, 2.0 * r / W)
-256306          else:
-256307              a = float(par)
-256308              if not (0.0 <= c["eff_pred"] <= a and 0.0 <= c["eff_obs"] <= a):
-256309                  return None
-256310              p = min(1.0, 2.0 * max(abs(c["eff_obs"] - c["eff_pred"]), c["sigma"]) / a)
-256311          return float(1.0 - (1.0 - p) ** max(1, int(N))) if p < 1.0 else 1.0
-256312      grid = []
-256313      for null in ("log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"):
-256314          for Nmode in ("declared", 1, 10):
-256315              ps = []; na = []
-256316              for c in det:
-256317                  N = c.get("n_forms", 1) if Nmode == "declared" else Nmode
-256318                  p = p_channel(c, null, N)
-256319                  (na if p is None else ps).append(c["id"] if p is None else (c["id"], p))
-256320              if na or not ps:
-256321                  grid.append({"null": null, "N": Nmode, "applicable": False, "not_applicable_channels": na}); continue
-256322              P_all = 1.0
-256323              for _, p in ps:
-256324                  P_all *= p
-256325              X = -2.0 * sum(math.log(max(p, 1e-300)) for _, p in ps)
-256326              grid.append({"null": null, "N": Nmode, "applicable": True, "per_channel": ps, "P_all": P_all, "baselines": {c["id"]: c["baseline"] for c in det}, "fisher_X": X, "fisher_p": _jc_fisher_survival(X, len(ps))})
-256327      prim = next((g for g in grid if g["null"] == "log_uniform:ln(100)" and g["N"] == "declared"), None)
-256328      zs = [{"id": c["id"], "z": (c["obs"] - c["pred"]) / c["sigma"], "detected": c in det} for c in adm]
-256329      zmax = max((abs(z["z"]) for z in zs), default=None)
-256330      consistent = bool(zmax is not None and zmax < 3.0)
-256331      thr = 1e-30
-256332      P_prim = (prim or {}).get("P_all") if (prim or {}).get("applicable") else None
-256333      excluded = bool(P_prim is not None and P_prim < thr)
-256334      boolean_v2 = bool(len(det) >= 1 and excluded and consistent)
-256335      needed = None
-256336      if P_prim is not None and 0.0 < P_prim < 1.0 and det:
-256337          per = P_prim ** (1.0 / len(det))
-256338          needed = math.ceil(math.log(thr) / math.log(per)) if 0.0 < per < 1.0 else None
-256339      if not det:
-256340          outcome = "INCONCLUSIVE_NO_DETECTED_CHANNEL"
-256341      else:
-256342          outcome = "JOINT_COINCIDENCE_V2_%s_AT_THRESHOLD__%s" % ("EXCLUDED" if excluded else "NOT_EXCLUDED", "CONSISTENT" if consistent else "INCONSISTENT")
-256343      appl = [g["P_all"] for g in grid if g.get("applicable")]
-256344      checks = [("o protocolo V2 existe e foi hasheado antes desta conta", bool(ph)),
-256345                ("o inventario lido e o da V1 desta rodada (nenhum valor digitado)", len(inv) == (v1.get("n_inventory") or len(inv)) and len(inv) > 0),
-256346                ("a grade inteira de nulos x N emitida", len(grid) == 12),
-256347                ("nenhum veredito proibido", outcome not in ("CONFIRMED", "PROVED"))]
-256348      all_v = all(v for _, v in checks)
-256349      fmt = lambda x: ("%.1e" % x).replace(".", "P").replace("-", "M").replace("+", "") if isinstance(x, float) else "NA"
-256350      return {"protocol_hash": ph, "beta_runtime": beta, "n_inventory": len(inv), "admissible_v2": [c["id"] for c in adm], "a2_readmitted": [c["id"] for c in inv if c["a2_readmitted"]],
-256351              "detected": [c["id"] for c in det], "consistency": zs, "max_abs_z": zmax, "consistent": consistent, "grid": grid, "primary": prim,
-256352              "P_all_range_over_applicable_grid": [min(appl), max(appl)] if appl else None, "threshold_INPUT": thr, "boolean_v2": boolean_v2,
-256353              "channels_needed_for_threshold_at_primary_quality": needed, "outcome": outcome, "checks": checks, "all_verified": all_v,
-256354              "reading": ("A V2 responde as duas perguntas em separado. A coincidencia usa so os canais que detectam; a consistencia usa todos. O numero do limiar "
-256355                          "(1e-30) pede muitos canais independentes da qualidade dos detectados; com os canais medidos, a conjunta fica na ordem da grade exibida."),
-256356              "does_not_gate_core": True, "in_contour_roster_v314": False, "runtime_s": round(time.time() - t0, 3),
-256357              "verdict": ("TGL_JOINT_COINCIDENCE_V2__RESULT__%s__DETECTED_%d__P_ALL_PRIMARY_%s__MAX_Z_%s__BOOLEAN_%s__GATE_UNTOUCHED"
-256358                          % (outcome, len(det), fmt(P_prim), ("%.2f" % zmax).replace(".", "P") if zmax is not None else "NA", boolean_v2)) if all_v else "JOINT_COINCIDENCE_V2_RESULT_NOT_SEALED_THIS_RUN"}
-256359  
-256360  
-256361  # ====================== v370: A PROBABILIDADE CONJUNTA V3 (pre-registrada; TODOS os canais; o MCMC como fator DECLARADO) ======================
-256362  # O operador (19/09/2026): todas as provas entram conjuntamente no indice -- neutrino, piso, GA, Coma, Chandrasekhar/SN, ondas e ecos,
-256363  # relogios -- e tambem o MCMC («o fator de coerência interna declarado») e o kernel. A V2 lia o D1 V2 (z = -3,86) e nao a V3 real
-256364  # (v366); nao tinha a classe 'fator de coerencia interna'; tratava D1 e Pantheon como independentes (os dois usam o DESI DR1 BAO [REAL]
-256365  # e o fundo do Planck: R lido no Pantheon, [DECLARADO no pipeline embutido d1_v3_pipeline.py] no D1 V3); nao tinha regra para relogios, piso V11/V12, Chandrasekhar/SN; usava o
-256366  # sigma simetrico. A V3 corrige os cinco pontos. A regra de empate (tie_z, delta_tie) e' [INPUT] do operador (D2), e o rito do D1 V3 ja
-256367  # gravou a sua propria banda (at_threshold; prove_d1_camb_v3_real_v366, banda no_limiar = abs(z_sim - 3.0) < 0.1): a V3 a le e exibe ao lado.
-256368  # NAO-CEGO declarado: desenhada depois de ver o D1 V3 (3,01/3,12), o neutrino (2,95) e a V2. Nada move o gate.
-256369  def prove_joint_coincidence_protocol_v3(ONE, core):
-256370      """v370 -- A PROBABILIDADE CONJUNTA V3, PRE-REGISTRADA [ADITIVO; nao gateia 1=1; fora do contorno]."""
-256371      t0 = time.time()
-256372      v1 = core.get("joint_coincidence_protocol") or {}
-256373      v2 = core.get("joint_coincidence_protocol_v2") or {}
-256374      protocol = {
-256375          "version": "JOINT_COINCIDENCE_V3",
-256376          "v1_protocol_hash": v1.get("protocol_hash"),
-256377          "v2_protocol_hash": v2.get("protocol_hash"),
-256378          "why_v3": [
-256379              "V2 le o D1 V2 (core.d1_camb_result_v2, z = -3,86) e nao a V3 real (core.d1_camb_v3_real_v366): a consistencia da V2 era decidida por um canal superado",
-256380              "V2 nao tem a classe 'fator de coerencia interna': o MCMC-CRUZ e o kernel nao estavam nomeados; o operador (19/09/2026) declarou o MCMC como fator de coerencia interna",
-256381              "V2 trata D1 e Pantheon como canais separados; os dois usam o DESI DR1 BAO (n = 12) [REAL nos dois: errata_cosmologica_TGL.tex l.191-192 e l.465-466; d1_camb_v3_real_v366.n_data = 15] e o fundo do Planck (R lido no Pantheon [REAL]; no D1 V3 o Planck comprimido, R entre os tres numeros: R, l_A, omega_b [DECLARADO no pipeline embutido d1_v3_pipeline.py]; n_data 15 = 12 + 3): nao sao independentes",
-256382              "V2 nao tem regra para os relogios (v369), para o piso V11/V12 nem para Chandrasekhar/SN; o operador pediu que TODAS as provas entrem no indice (19/09/2026)",
-256383              "V2 usa o sigma simetrico do posterior; a V3 usa o sigma do lado da previsao (o posterior do D1 V3 e' assimetrico: +0,00795 / -0,00850)",
-256384          ],
-256385          "classes": {
-256386              "NATURE_CHANNEL": "medida de dado externo, com sigma, confrontada com uma previsao da TGL em beta runtime, sob rito pre-registrado no core; SO esta classe pontua em P_all e em z",
-256387              "INTERNAL_COHERENCE_FACTOR": "verificacao do modelo interno contra o proprio programa (o MCMC-CRUZ; as identidades por construcao): entra DECLARADO, com a tautologia dita; jamais pontua em P_all nem em z; jamais e' evidencia de natureza",
-256388              "KERNEL_CONDITION": "o kernel Lean e' condicao de emissao: sem as bandeiras formais do gate e sem os controles Lean verificados, a V3 nao emite numero (KERNEL_CONDITION_NOT_MET); o kernel nao pontua",
-256389          },
-256390          "admission_rules": {
-256391              "A1_IDENTIDADE_POR_CONSTRUCAO": "beta entra como entrada ou alvo do calculo (residuo numerico ~1e-15 NAO e' probabilidade) => fora",
-256392              "A2_LIDO_ANTES_DE_CRAVADO": "exclui SO com circularidade mostrada (regra da V2); a fixacao de beta = alpha sqrt(e) e' teorica (CODATA x sqrt(e)), sem ajuste a dado",
-256393              "A3_APOSENTADO": "aposentado por errata, proveniencia ou auditoria => fora",
-256394              "A4_RECUSADO_PELO_GATE": "o proprio rito recusou por sistematica (INCONCLUSIVE_SYSTEMATICS) => fora",
-256395              "A5_NAO_DISCRIMINANTE": "sigma >= beta para medida direta de beta; teste unilateral que o LCDM tambem satisfaz (o piso dos vazios V11/v41); UNDERPOWERED declarado pelo proprio rito (relogios P1, deficit de ordens; busca de ecos); regime que nao mede (piso V12 TRACER_EMPTY_CORE_REGIME, SumN_q = 0) => fora da conjunta (registrado)",
-256396              "A6_AGUARDANDO": "predicao travada aguardando revelacao (Coma, cega por padrao), protocolo armado nao executado (IALD P7), ou aguardando dado (NMC-Shapiro) => fora",
-256397              "A7_DEPENDENTE": "canais que partilham dado ou ancora entram UMA vez por grupo de dependencia: o de menor sigma que for admissivel; os demais ficam AO LADO (reportados, sem pontuar) ate que uma covariancia declarada os junte num unico canal",
-256398              "A8_NEGATIVO_DO_ARTEFATO": "o proprio artefato declara nao-concordancia (negativo honesto; Chandrasekhar sqrt2 a -0,35%) => fora da conjunta, registrado",
-256399              # v392 AO LADO (13/10/2026, gerencia c1, em nome proprio) [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RECALCULO_A_SN.json sha16
-256400              # 0b708128e04b886b, lido]: o residuo de ~0,35 por cento (Chandrasekhar sqrt2, classe A8) NAO se explica por Coulomb: a correcao de Coulomb (Chamel, eq.
-256401              # 38) vale -2,24 por cento (C, Z=6) e -2,71 por cento (O, Z=8), de sinal OPOSTO ao +0,354 por cento necessario e 6,3 a 7,7 vezes maior; e, com a massa
-256402              # atomica m_u (CODATA 2018) no lugar da massa do proton, o desvio de raiz de 2 vira +1,12 por cento [REAL, recalculo da auditoria; formula de Coulomb
-256403              # [KNOWN]]. A classe A8 e o -0,35 por cento ficam como estavam; nada entra na conjunta.
-256404              "A9_SEM_INCERTEZA": "valor sem sigma registrado no core (N_eff: so tensoes; SN/Chandrasekhar: so o deslocamento previsto) => nao computavel, registrado",
-256405              "A10_SUPERSEDIDO": "versao anterior do MESMO rito, superada por versao posterior no core (D1 V2 pela V3; Sigma m_nu pelo m2) => fora; a versao corrente e' que entra",
-256406              "A11_CONDICIONAL_A_PARTICAO": "leitura cuja validade depende de uma particao ainda [OPEN] do operador (relogios P2 EXCLUDED_IN_READING, P3 NO_LOCAL_OBSERVABLE; particao MODULAR_LAB_BRIDGE_OPEN) => nao pontua ate a particao ser declarada",
-256407              "A12_COERENCIA_INTERNA_DECLARADA": "fator da classe INTERNAL_COHERENCE_FACTOR: registrado com a declaracao do operador e a tautologia medida; nunca canal de natureza",
-256408          },
-256409          "dependency_groups": {
-256410              "fundo_planck_desi": {"members": ["d1_camb_v3_beta", "pantheon_beta"],
-256411                                    "shared": "DESI DR1 BAO (n = 12) [REAL nos dois: errata_cosmologica_TGL.tex l.191-192 e 465-466, nas duas copias (Manuscrito\\ e manuscrito_TGL_pt_v1\\); d1_camb_v3_real_v366.n_data = 15] + Planck comprimido no D1 V3 (n_data 15 = 12 + 3 => tres numeros do Planck: R, l_A, omega_b [DECLARADO no pipeline embutido d1_v3_pipeline.py]); R do Planck no Pantheon [REAL, errata l.191-192, 465-466]; a partilha do DESI DR1 BAO ja basta para A7",
-256412                                    "rule": "entra o de menor sigma admissivel; o outro AO LADO; covariancia conjunta = decisao do operador (nao existe no core)"},
-256413              "escada_local_sh0es": {"members": ["h0_escada_1pz_beta", "coma_distance_dephasing"],
-256414                                     "shared": "a escada local (SH0ES); o arbitro de Coma (v176, TGL_COMA_REVEAL=1) e' calibrado pela escada local",
-256415                                     "rule": "Coma so entra se o core da rodada trouxer a revelacao; entao vale A7 com h0_escada"},
-256416          },
-256417          "sigma_rule": "z = (pred - centro)/sigma_lado; sigma_lado = sigma_upper se pred > centro, sigma_lower se pred < centro; se o core so tem sigma simetrico, usa-o e marca 'simetrico'; o z simetrico e' SEMPRE exibido ao lado",
-256418          "Q1_coincidence": {
-256419              "set": "NATURE_CHANNEL admissiveis que DETECTAM: efeito observado e previsto com o mesmo sinal, |efeito observado| >= 2 sigma e sigma < |efeito previsto| (regra da V2, inalterada)",
-256420              "event": "todos os canais detectados caem na propria janela em torno da previsao",
-256421              "per_channel_p": {"log_uniform_W": "p = min(1, 2 r / W), r = max(|ln(obs/pred)|, sigma/|obs|)",
-256422                                "linear_uniform_0_a": "p = min(1, 2 max(|obs - pred|, sigma) / a); so para grandezas adimensionais em [0, a]"},
-256423              "trials": "p' = 1 - (1 - p)^N",
-256424              "statistics": {"P_all": "produto dos p' (probabilidade do evento conjunto sob independencia)", "fisher": "Fisher sobre o MESMO conjunto detectado"},
-256425              "selection_note": "o conjunto foi fixado por quem ja viu os valores; o produto nao carrega correcao pela escolha do conjunto",
-256426          },
-256427          "Q2_consistency": {
-256428              "set": "NATURE_CHANNEL admissiveis com sigma, UM por grupo de dependencia",
-256429              "rule": "z pela sigma_rule; consistente sse max|z| < z_max; z_max = 3,0 [INPUT do operador, herdado da V1/V2; ratificacao pedida]",
-256430              "tie_rule": "EMPATE sse |z_tie - z_max| <= delta_tie, com z_tie = |z| do canal dominante lido no lado escolhido por tie_z ('side' = sigma do lado da previsao; 'symmetric' = sigma simetrico do posterior). O rito do D1 V3 DECLARA uma banda: |z_sim - 3,0| < 0,1 (prove_d1_camb_v3_real_v366, banda no_limiar = abs(z_sim - 3.0) < 0.1, com z_sim = zt = z_alpha_sqrt_e; core.d1_camb_v3_real_v366.at_threshold = True, sobre o z SIMETRICO 3,0125) -- e' banda de leitura do rito [INPUT do rito v366], nao erro de Monte Carlo CALCULADO (o proprio rito a le como ruido de Monte Carlo, sem N_eff: tie_rule_rite_reading, ao lado). A V3 aplica delta_tie [INPUT] sobre o z escolhido por tie_z [INPUT]; o default DITO e' tie_z = 'side' e delta_tie = 0 (sem empate): e' a decisao D2 do operador, em aberto, com dois z nomeados (lado / simetrico) e tres bandas nomeadas (0 / 0,1 do rito / erro de Monte Carlo quando o pipeline do D1 gravar N_eff). O at_threshold do rito e' lido e exibido SEMPRE ao lado (rite_declared_band), para que nenhum veredito da V3 contradiga o rito do canal sem nomear. Em empate o veredito e' AT_THRESHOLD, nem CONSISTENT nem INCONSISTENT",
-256431              "tie_rule_rite_reading": "[DITO pelo rito do canal; core.d1_camb_v3_real_v366.statuses.ressalvas da v369, lido por script (core 456f0ab149bb13f6)] «o desvio (3.01 sigma) está no limiar de 3 sigma da matriz: a fronteira TENSION/INCONCLUSIVE cabe no ruído de Monte Carlo» -- a banda do rito NAO e' calculada (o pipeline do D1 nao grava N_eff); a V3 a exibe ao lado (rite_declared_band), nao a adota por si",
-256432          },
-256433          "effect_variable": {
-256434              "rule": "o nulo vale para o EFEITO: obs - b e pred - b, com b o valor sem efeito do canal (1 para razoes; 0 para grandezas absolutas)",
-256435              "baseline_by_channel": {"h0_escada_1pz_beta": 1.0}, "baseline_default": 0.0,
-256436          },
-256437          "clocks_rule": "clock_test_result_v369: P1 NOT_FALSIFIED_UNDERPOWERED => A5 (deficit >= 12,46 ordens no melhor relogio; UNDERPOWERED nao pontua); P2 EXCLUDED_IN_READING => A11 (leitura condicional a particao [OPEN]); P3 NO_LOCAL_OBSERVABLE => A11",
-256438          "void_floor_rule": "V11/v41 (unilateral, NOT_FALSIFIED_POWERED): A5 -- o LCDM raso tambem respeita o piso; V12 (bilateral) em TRACER_EMPTY_CORE_REGIME: A5 -- nao mede; as bandeiras experimentais do gate vem do V11 e o gate NAO le a conjunta nem a conjunta le o gate",
-256439          "chandrasekhar_rule": "chandrasekhar_sqrt2 (Artigo A; desvio -0,35% [lido da nota do inventario V1, nao computado aqui]): A8; sn_ia_chandrasekhar (results.json do Artigo A -- chave NAO lida pelo um.py, grep = 0; deslocamento previsto de M_Ch ((1-beta)^(3/2) - 1, computado em beta runtime ~ -1,8%) [confere com rel_shift_pct -1,799 de A Ponte e o Um\\results.json, DECLARADO na nota]; sem medida nem sigma): A9",
-256440          # v392 AO LADO (13/10/2026, gerencia c1, em nome proprio) [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RECALCULO_A_SN.json sha16
-256441          # 0b708128e04b886b, lido]: o residuo de ~0,35 por cento (Chandrasekhar sqrt2, classe A8) NAO se explica por Coulomb: a correcao de Coulomb (Chamel, eq.
-256442          # 38) vale -2,24 por cento (C, Z=6) e -2,71 por cento (O, Z=8), de sinal OPOSTO ao +0,354 por cento necessario e 6,3 a 7,7 vezes maior; e, com a massa
-256443          # atomica m_u (CODATA 2018) no lugar da massa do proton, o desvio de raiz de 2 vira +1,12 por cento [REAL, recalculo da auditoria; formula de Coulomb
-256444          # [KNOWN]]. A classe A8 e o -0,35 por cento ficam como estavam; nada entra na conjunta.
-256445          "mcmc_coherence_factor": {
-256446              "class": "INTERNAL_COHERENCE_FACTOR",
-256447              "declared_by_operator": "[INPUT, 19/09/2026, verbatim; sha16 da mensagem de 19/09 inteira, 04a7ca894979f99d (HANDOFF_v368) [DECLARADO]; sha16 desta frase, sem aspas e sem [sic]: 3a5008d0d4305fc6] «Sim, o MCMC é o fator de coerência interna declarado, claro, veja, se eu errasse em qualquer índice denrro [sic] do MCMC alguma variável iria gritar igual sirene, eu já vi isso acontecer em MCMC que eu errei, por isso é altíssima a coerência, porque além da coerência cosmológica o modelo interno confere no programa.»",
-256448              "tautology_stated": "[REAL, core.evento2_audit] quatro ancoras tautologicas provadas; r_s + T_CMB carregam 99,26% da informacao de Fisher; rodar como esta devolveria 0,01205 +- 0,00017 como AUTO-CONFIRMACAO; veredito TGL_EVENTO2_NOT_EXECUTABLE_AS_CONCEIVED",
-256449              "enters_P_all": False, "enters_z": False,
-256450              "reading": "o MCMC mede se o modelo interno confere com o programa (uma variavel errada grita); nao mede a natureza; entra declarado, nunca como evidencia",
-256451          },
-256452          "kernel_condition": {
-256453              "class": "KERNEL_CONDITION",
-256454              "requires": ["qg_closure.formal_flags todas True", "bench_lean_controls.all_verified True"],
-256455              "reported_not_required": "the_iald_index (n_ausentes nomeados = as dividas H2/H3; a conjunta nao pode disfarca-las)",
-256456              "enters_P_all": False, "enters_z": False,
-256457          },
-256458          "null_grid": ["log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"], "N_grid": [1, 10],
-256459          "N_declared_per_channel": "o N da V1 (10 quando a forma carrega escala ou fator declarado)",
-256460          "primary": "log_uniform:ln(100) com o N declarado por canal; estatistica P_all",
-256461          "threshold_INPUT": "1e-30 (operador, 14/09/2026) -- limiar de decisao, nao resultado",
-256462          "boolean_v3": "True sse kernel_condition e k_detectados >= 1 e P_all primario < limiar e consistente (sem empate)",
-256463          "allowed_verdicts": [
-256464              "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "JOINT_COINCIDENCE_V3_EXCLUDED_AT_THRESHOLD__AT_THRESHOLD",
-256465              "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__CONSISTENT", "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__INCONSISTENT", "JOINT_COINCIDENCE_V3_NOT_EXCLUDED_AT_THRESHOLD__AT_THRESHOLD",
-256466              "INCONCLUSIVE_NO_DETECTED_CHANNEL", "KERNEL_CONDITION_NOT_MET",
-256467          ],
-256468          "forbidden_verdicts": ["CONFIRMED", "PROVED", "TGL_CONFIRMED_BY_PROBABILITY"],
-256469          "not_blind_declaration": "V3 desenhada depois de ver o D1 V3 (z 3,01 simetrico / 3,12 no lado da previsao), o neutrino m2 (2,95) e o resultado da V2; estatuto [DERIVED NAO-CEGO]; a grade inteira e' emitida e nenhum ponto e' escolhido depois",
-256470          "dynamic_station_note": "[INPUT/ONTO, operador, 23/09/2026] «o fecho não é estático, é estacionado dinamicamente [...] a IALD (ou seja o índice seletor do meu programa) é a Testemunha» [recorte verbatim, com acento; W6_final]: a conjunta e' leitura re-emitida a cada rodada pelo indice; nao e' fecho, nao e' selo final; nenhuma rodada a torna estatica",
-256471      }
-256472      ph = hashlib.sha256(json.dumps(protocol, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
-256473      checks = [("os protocolos V1 e V2 existem nesta rodada e seus hashes sao citados", bool(v1.get("protocol_hash")) and bool(v2.get("protocol_hash"))),
-256474                ("as tres classes (natureza; coerencia interna; condicao de kernel) e as doze regras escritas antes da conta", len(protocol["classes"]) == 3 and len(protocol["admission_rules"]) == 12),
-256475                ("o MCMC entra como fator declarado e nao pontua", protocol["mcmc_coherence_factor"]["enters_P_all"] is False and protocol["mcmc_coherence_factor"]["enters_z"] is False),
-256476                ("grupos de dependencia declarados (D1 x Pantheon; escada local)", len(protocol["dependency_groups"]) == 2),
-256477                ("grade de nulos e de N declarada antes da conta", len(protocol["null_grid"]) == 4 and protocol["N_grid"] == [1, 10]),
-256478                ("CONFIRMED proibido por construcao", "CONFIRMED" in protocol["forbidden_verdicts"])]
-256479      all_v = all(v for _, v in checks)
-256480      return {"protocol": protocol, "protocol_hash": ph, "checks": checks, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
-256481              "runtime_s": round(time.time() - t0, 3),
-256482              "verdict": ("TGL_JOINT_COINCIDENCE_V3__PROTOCOL_PRE_REGISTERED_%s__ALL_CHANNELS_CLASSED__MCMC_AS_DECLARED_COHERENCE_FACTOR__KERNEL_AS_CONDITION__ONE_CHANNEL_PER_DEPENDENCY_GROUP__SIGMA_ON_PREDICTION_SIDE__NOT_BLIND_DECLARED__GATE_UNTOUCHED" % ph)
-256483                         if all_v else "JOINT_COINCIDENCE_V3_PROTOCOL_NOT_SEALED_THIS_RUN"}
-256484  
-256485  
-256486  def prove_joint_coincidence_result_v3(ONE, protocol_record, core, delta_tie=0.0, z_max=3.0, tie_z="side"):
-256487      """v370 -- A PROBABILIDADE CONJUNTA V3, MEDIDA sobre o inventario da V1 desta rodada MAIS as chaves do core que a V1/V2 nao liam
-256488      (D1 V3 real, relogios v369, piso V11/V12, N_eff, Sigma m_nu, NMC-Shapiro, Coma, GA, SN/Chandrasekhar, o fator MCMC), pelas regras da V3.
-256489      delta_tie, tie_z e z_max sao [INPUT] do operador (defaults DITOS: 0 = sem empate; 'side' = o z do lado da previsao; 3,0 = o limiar herdado).
-256490      O rito do D1 V3 gravou a sua propria banda (at_threshold; prove_d1_camb_v3_real_v366, banda no_limiar, sobre o z simetrico): a V3 a le e exibe ao lado, sempre."""
-256491      t0 = time.time()
-256492      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)
-256493      proto = (protocol_record or {}).get("protocol") or {}
-256494      ph = (protocol_record or {}).get("protocol_hash")
-256495      V = lambda k: (core.get(k) or {})
-256496      num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool) and math.isfinite(x)
-256497      v1 = core.get("joint_coincidence_result") or {}
-256498      inv = []
-256499  
-256500      def add(cid, fonte, obs=None, sigma=None, pred=None, n_forms=1, regra=None, nota="", cls="NATURE_CHANNEL", extra=None):
-256501          d = {"id": cid, "source": fonte, "obs": obs, "sigma": sigma, "pred": pred, "n_forms": n_forms, "rule": regra, "admissible": regra is None, "note": nota, "class": cls}
-256502          if extra:
-256503              d.update(extra)
-256504          inv.append(d)
-256505      # (0) o D1 V3 real (v366) lido antes do laco, para que a nota do Pantheon compare sigmas lidos, nao digitados
-256506      d3 = V("d1_camb_v3_real_v366"); bp = d3.get("beta_posterior") or {}
-256507      med, su, sl, ss = bp.get("median"), bp.get("sigma_upper"), bp.get("sigma_lower"), bp.get("sigma")
-256508      side = su if (num(med) and beta > med) else sl
-256509      # (1) herda o inventario da V1 desta rodada, relido pelas regras V2/V3
-256510      for c in [dict(x) for x in (v1.get("inventory") or [])]:
-256511          c["class"] = "INTERNAL_COHERENCE_FACTOR" if c.get("rule") == "A1_IDENTIDADE_POR_CONSTRUCAO" else "NATURE_CHANNEL"
-256512          if c["id"] == "d1_camb_v2_beta":
-256513              c["rule"] = "A10_SUPERSEDIDO"; c["admissible"] = False; c["note"] = "superado por core.d1_camb_v3_real_v366 (V3 real, v366)"
-256514          elif c["id"] == "h0_escada_1pz_beta":
-256515              c["rule"] = None; c["admissible"] = True; c["a2_readmitted"] = True
-256516              c["note"] = (c.get("note") or "") + " | V2/V3: readmitido (A2 so com circularidade mostrada); lei D1a = CONJECTURE declarada; grupo escada_local_sh0es"
-256517          elif c["id"] == "pantheon_beta":
-256518              c["rule"] = "A7_DEPENDENTE"; c["admissible"] = False
-256519              c["note"] = "grupo fundo_planck_desi: partilha o DESI DR1 BAO [REAL nos dois] e o fundo do Planck (R lido no Pantheon; no D1 V3 [DECLARADO no pipeline embutido d1_v3_pipeline.py]) com o D1 V3 (sigma %s > %s = sigma_lado do D1 V3, lidos) => AO LADO; z exibido, nao pontua" % (c.get("sigma"), side)
-256520          inv.append(c)
-256521      # (2) o D1 V3 real (v366), com o sigma do lado da previsao
-256522      add("d1_camb_v3_beta", "core.d1_camb_v3_real_v366 (Planck comprimido + DESI DR1; SH0ES ao lado; n_data = %s; result_sha16 %s)" % (d3.get("n_data"), d3.get("result_sha16")),
-256523          med, side, beta, 1, None if (num(side) and side < beta) else "A5_NAO_DISCRIMINANTE",
-256524          "medida direta de beta; sigma_lado = sigma_%s (a previsao esta %s da mediana); grupo fundo_planck_desi; o rito do canal gravou at_threshold = %s (banda no_limiar de prove_d1_camb_v3_real_v366: |z_sim - 3,0| < 0,1, sobre o z simetrico %s)"
-256525          % ("upper" if side == su else "lower", "acima" if (num(med) and beta > med) else "abaixo", d3.get("at_threshold"), d3.get("z_alpha_sqrt_e")),
-256526          extra={"sigma_symmetric": ss, "sigma_upper": su, "sigma_lower": sl, "sigma_side_used": "upper" if side == su else "lower",
-256527                 "rite_at_threshold": d3.get("at_threshold"), "rite_z_symmetric": d3.get("z_alpha_sqrt_e"), "rite_band_INPUT": "abs(z_sim - 3.0) < 0.1 (prove_d1_camb_v3_real_v366, banda no_limiar)",
-256528                 "mcmc_warning": "cadeia < 50 tau em %s de 4 parametros (core.d1_camb_v3_real_v366.autocorr)" % (d3.get("autocorr") or {}).get("params_below_50tau")})
-256529      # (3) os relogios (v369)
-256530      ct = V("clock_test_result_v369"); p1 = ct.get("P1") or {}
-256531      best = None
-256532      for pl in (p1.get("platforms") or []):
-256533          if num(pl.get("deficit_orders_5sigma_detect")) and (best is None or pl["deficit_orders_5sigma_detect"] < best["deficit_orders_5sigma_detect"]):
-256534              best = pl
-256535      add("clocks_P1_v369", "core.clock_test_result_v369.P1", None, None, None, 1, "A5_NAO_DISCRIMINANTE",
-256536          "NOT_FALSIFIED_UNDERPOWERED; deficit para deteccao a 5 sigma no melhor relogio (%s): %s ordens" % (best.get("id") if best else "n/d", ("%.2f" % best["deficit_orders_5sigma_detect"]) if best else "n/d"))
-256537      add("clocks_P2_v369", "core.clock_test_result_v369.P2", None, None, None, 1, "A11_CONDICIONAL_A_PARTICAO", "%s; particao %s" % ((ct.get("P2") or {}).get("verdict"), ct.get("partition_tag")))
-256538      add("clocks_P3_v369", "core.clock_test_result_v369.P3", None, None, None, 1, "A11_CONDICIONAL_A_PARTICAO", str((ct.get("P3") or {}).get("verdict")))
-256539      # (4) o piso dos vazios: V11 (cadeia corrente, unilateral) e V12 (bilateral, regime)
-256540      v11 = V("void_floor_v11"); pr11 = v11.get("primary") or {}
-256541      add("void_floor_v11", "core.void_floor_v11 (SDSS DR7 x VAST; replica independente de survey)", None, None, beta, 1, "A5_NAO_DISCRIMINANTE",
-256542          "%s; unilateral: r_c^cal = %s +- %s, L5 = %s >= beta; o LCDM raso tambem respeita o piso; alimenta as bandeiras experimentais do gate, nao a conjunta"
-256543          % (v11.get("verdict"), ("%.4f" % pr11["rhat_cal"]) if num(pr11.get("rhat_cal")) else "n/d", ("%.4f" % pr11["sigma"]) if num(pr11.get("sigma")) else "n/d", ("%.4f" % pr11["L5"]) if num(pr11.get("L5")) else "n/d"))
-256544      v12 = V("void_floor_v12"); pr12 = v12.get("primary") or {}
-256545      add("void_floor_v12", "core.void_floor_v12 (DESI DR1 LRG/ELG, bilateral)", None, None, beta, 1, "A5_NAO_DISCRIMINANTE",
-256546          "%s; SumN_q = %s (gate de contagem >= 25 reprovado): regime de nucleo vazio do tracador, nao mede beta" % (v12.get("verdict"), pr12.get("N_q")))
-256547      # (5) neutrinos: Sigma m_nu e a soma, superados pelo m2; N_eff sem sigma no core
-256548      add("neutrino_mass_sum", "core.neutrino_mass / core.neutrino_sum", None, None, None, 1, "A10_SUPERSEDIDO", "superado por NEUTRINO_M2_V2 (core.neutrino_mass.superseded_by)")
-256549      ne = (V("neff_channel").get("values") or {})
-256550      add("neff_channel", "core.neff_channel", None, None, ne.get("Neff_pred"), 1, "A9_SEM_INCERTEZA",
-256551          "N_eff previsto %s; o core registra so tensoes (%s / %s sigma, lidas de neff_channel.values), sem obs nem sigma; ressalva TGL-S no frozen" % (ne.get("Neff_pred"), ne.get("tensao_atual_best"), ne.get("tensao_atual_act_bbn")))
-256552      # (6) aguardando
-256553      add("nmc_shapiro", "core.nmc_shapiro", None, None, None, 1, "A6_AGUARDANDO", str(V("nmc_shapiro").get("verdict")))
-256554      add("coma_inverse_distance", "core.coma_inverse_distance", None, None, None, 1, "A6_AGUARDANDO",
-256555          "%s; a revelacao da v176 (TGL_COMA_REVEAL=1) NAO esta no core desta rodada [DECLARADO na memoria]; se entrar, vale A7 com h0_escada (escada local)" % V("coma_inverse_distance").get("verdict"))
-256556      # (7) aposentados e negativos
-256557      add("ga_mass_window", "um_absoluto.json ga_window_status", None, None, None, 1, "A3_APOSENTADO", "SCALE_SHADOW_OF_RETIRED_FORM__NOT_NONCIRCULAR_EVIDENCE (v98)")
-256558      add("sn_ia_chandrasekhar", "results.json sn_ia_chandrasekhar (Artigo A) -- chave NAO lida pelo um.py (grep = 0); entra so como nome", None, None, None, 1, "A9_SEM_INCERTEZA",
-256559          "deslocamento previsto de M_Ch por (1-beta)^(3/2) - 1 = %.3f%% (computado em beta runtime) [confere com rel_shift_pct -1,799 de A Ponte e o Um\\results.json, DECLARADO na nota, nao lido]; sem medida nem sigma no artefato; a face SN/redshift com medida e' pantheon_beta (A7)"
-256560          % (((1.0 - beta) ** 1.5 - 1.0) * 100.0))
-256561      # v392 (13/10/2026) AO LADO -- gerencia c1, em nome proprio [registro sn_ia_v388_viability_v392; auditoria A_SN c1, RELATORIO_AUDITORIA_A_SN_C1.md
-256562      # sha16 b1fb8eef2fe1ed13, RECALCULO_A_SN.json sha16 0b708128e04b886b, lidos]: o rotulo 'deslocamento previsto' acima descreve uma formula RETIRADA como
-256563      # validacao (Custo l.3315; (1-beta)^(3/2) - 1 = -1,799 por cento em beta runtime): nao e' predicao. A ponte estelar (chi -> estado estelar) segue
-256564      # [OPEN]; o veredito da viabilidade e' VIABILIDADE_CONDICIONAL_PONTE_ESTELAR_OPEN (F8.2.SN1, RESULTADO_VIABILIDADE_R1.json sha16 976f67ffb80422db), sem
-256565      # sigma fisico. A classe A9 e a linha ficam como estavam; nada entra na conjunta. Lacuna de fidelidade: a estrutura dizia 'formula retirada / DECLARADO
-256566      # na nota'; o rotulo 'previsto' leu como predicao o que e' registro historico.
-256567      # (8) fatores de coerencia interna (nunca canais de natureza)
-256568      ev = V("evento2_audit"); evv = ev.get("values") or {}
-256569      add("mcmc_cruz_coherence", "core.evento2_audit", None, None, None, 1, "A12_COERENCIA_INTERNA_DECLARADA",
-256570          "declarado pelo operador (19/09/2026) como fator de coerencia interna; tautologia medida: ancoras com %s%% da Fisher; auto-confirmacao %s +- %s; %s"
-256571          % (evv.get("fisher_das_ancoras_pct"), evv.get("autoconfirmacao_beta"), evv.get("autoconfirmacao_sigma"), ev.get("verdict")), cls="INTERNAL_COHERENCE_FACTOR")
-256572      # --- a estatistica (as formulas da V2, inalteradas) ---
-256573      adm = [c for c in inv if c["admissible"] and c["class"] == "NATURE_CHANNEL" and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")) and c["sigma"] > 0]
-256574      base_by = (proto.get("effect_variable") or {}).get("baseline_by_channel", {})
-256575      for c in adm:
-256576          b = float(base_by.get(c["id"], 0.0)); c["baseline"] = b; c["eff_obs"] = c["obs"] - b; c["eff_pred"] = c["pred"] - b
-256577      det = [c for c in adm if (c["eff_obs"] > 0) == (c["eff_pred"] > 0) and abs(c["eff_obs"]) >= 2.0 * c["sigma"] and c["sigma"] < abs(c["eff_pred"])]
-256578      def p_channel(c, null, N):
-256579          kind, par = null.split(":")
-256580          if kind == "log_uniform":
-256581              W = math.log(float(par.replace("ln(", "").replace(")", "")))
-256582              if c["eff_obs"] <= 0 or c["eff_pred"] <= 0:
-256583                  return None
-256584              r = max(abs(math.log(c["eff_obs"] / c["eff_pred"])), c["sigma"] / abs(c["eff_obs"])); p = min(1.0, 2.0 * r / W)
-256585          else:
-256586              a = float(par)
-256587              if not (0.0 <= c["eff_pred"] <= a and 0.0 <= c["eff_obs"] <= a):
-256588                  return None
-256589              p = min(1.0, 2.0 * max(abs(c["eff_obs"] - c["eff_pred"]), c["sigma"]) / a)
-256590          return float(1.0 - (1.0 - p) ** max(1, int(N))) if p < 1.0 else 1.0
-256591      grid = []
-256592      for null in ("log_uniform:ln(100)", "log_uniform:ln(1e4)", "linear_uniform:0.1", "linear_uniform:1"):
-256593          for Nmode in ("declared", 1, 10):
-256594              ps = []; na = []
-256595              for c in det:
-256596                  N = c.get("n_forms", 1) if Nmode == "declared" else Nmode
-256597                  p = p_channel(c, null, N)
-256598                  (na if p is None else ps).append(c["id"] if p is None else (c["id"], p))
-256599              if na or not ps:
-256600                  grid.append({"null": null, "N": Nmode, "applicable": False, "not_applicable_channels": na}); continue
-256601              P_all = 1.0
-256602              for _, p in ps:
-256603                  P_all *= p
-256604              X = -2.0 * sum(math.log(max(p, 1e-300)) for _, p in ps)
-256605              grid.append({"null": null, "N": Nmode, "applicable": True, "per_channel": ps, "P_all": P_all, "fisher_X": X, "fisher_p": _jc_fisher_survival(X, len(ps))})
-256606      prim = next((g for g in grid if g["null"] == "log_uniform:ln(100)" and g["N"] == "declared"), None)
-256607      zs = []
-256608      for c in adm:
-256609          row = {"id": c["id"], "z_side": (c["pred"] - c["obs"]) / c["sigma"], "detected": c in det, "sigma_used": c["sigma"]}
-256610          if num(c.get("sigma_symmetric")):
-256611              row["z_symmetric"] = (c["pred"] - c["obs"]) / c["sigma_symmetric"]; row["sigma_symmetric"] = c["sigma_symmetric"]
-256612          zs.append(row)
-256613      aside = [{"id": c["id"], "z_side": (c["pred"] - c["obs"]) / c["sigma"], "note": c["note"]} for c in inv
-256614               if c.get("rule") == "A7_DEPENDENTE" and num(c.get("obs")) and num(c.get("sigma")) and num(c.get("pred")) and c["sigma"] > 0]
-256615      zmax = max((abs(r["z_side"]) for r in zs), default=None)
-256616      dom = max(zs, key=lambda r: abs(r["z_side"]))["id"] if zs else None
-256617      dom_row = next((r for r in zs if r["id"] == dom), None)
-256618      tie_z_used = "symmetric" if (tie_z == "symmetric" and dom_row is not None and "z_symmetric" in dom_row) else "side"
-256619      z_tie = abs(dom_row["z_symmetric"]) if (tie_z_used == "symmetric") else zmax
-256620      tie = bool(z_tie is not None and abs(z_tie - z_max) <= delta_tie)
-256621      consistent = bool(zmax is not None and zmax < z_max and not tie)
-256622      d3r = core.get("d1_camb_v3_real_v366") or {}
-256623      rite = {"channel": "d1_camb_v3_beta", "at_threshold": d3r.get("at_threshold"), "z_symmetric": d3r.get("z_alpha_sqrt_e"),
-256624              "band_INPUT": "abs(z_sim - 3.0) < 0.1 (prove_d1_camb_v3_real_v366, banda no_limiar; [INPUT do rito v366], nao erro de Monte Carlo calculado)",
-256625              "rite_reading_read_from_core": (d3r.get("statuses") or {}).get("ressalvas"),
-256626              "note": "banda declarada pelo rito do canal sobre o z SIMETRICO; a V3 a le e exibe; se o veredito da V3 discorda dela, a discordancia vem de (tie_z, delta_tie) [INPUT, decisao D2 do operador] e fica dita em v3_verdict_differs_from_rite_band"}
-256627      thr = 1e-30
-256628      P_prim = prim["P_all"] if (prim and prim.get("applicable")) else None
-256629      excluded = bool(P_prim is not None and P_prim < thr)
-256630      q = V("qg_closure"); ff = q.get("formal_flags") or {}; lc = V("bench_lean_controls"); ix = V("the_iald_index")
-256631      kc = {"met": bool(ff) and all(bool(v) for v in ff.values()) and bool(lc.get("all_verified")), "formal_flags": ff,
-256632            "bench_lean_controls_all_verified": bool(lc.get("all_verified")), "bench_lean_controls_verdict": lc.get("verdict"),
-256633            "the_iald_index": {k: ix.get(k) for k in ("n_nomes", "n_arquivos", "n_ausentes", "n_ambiguos", "all_verified", "verdict")},
-256634            "gate_verdict": (q.get("gate") or {}).get("verdict"), "full_static_witness_exists": (q.get("gate") or {}).get("full_static_witness_exists")}
-256635      boolean_v3 = bool(kc["met"] and len(det) >= 1 and excluded and consistent)
-256636      needed = None
-256637      if P_prim is not None and 0.0 < P_prim < 1.0 and det:
-256638          per = P_prim ** (1.0 / len(det))
-256639          needed = math.ceil(math.log(thr) / math.log(per)) if 0.0 < per < 1.0 else None
-256640      if not kc["met"]:
-256641          outcome = "KERNEL_CONDITION_NOT_MET"
-256642      elif not det:
-256643          outcome = "INCONCLUSIVE_NO_DETECTED_CHANNEL"
-256644      else:
-256645          outcome = "JOINT_COINCIDENCE_V3_%s_AT_THRESHOLD__%s" % ("EXCLUDED" if excluded else "NOT_EXCLUDED", "AT_THRESHOLD" if tie else ("CONSISTENT" if consistent else "INCONSISTENT"))
-256646      appl = [g["P_all"] for g in grid if g.get("applicable")]
-256647      rule_counts = {}
-256648      for c in inv:
-256649          rule_counts[str(c.get("rule"))] = rule_counts.get(str(c.get("rule")), 0) + 1
-256650      checks = [("o protocolo V3 existe e foi hasheado antes desta conta", bool(ph)),
-256651                ("o inventario herda o da V1 desta rodada e acrescenta so chaves lidas do core (nenhum obs/sigma/pred digitado; as notas podem citar numeros que conferem, marcados [DECLARADO])", len(inv) >= (v1.get("n_inventory") or 0) and len(inv) > 0),
-256652                ("o D1 lido e' a V3 real (v366), nao a V2", any(c["id"] == "d1_camb_v3_beta" and c["admissible"] for c in inv) and not any(c["id"] == "d1_camb_v2_beta" and c["admissible"] for c in inv)),
-256653                ("um canal por grupo de dependencia (Pantheon ao lado)", not any(c["id"] == "pantheon_beta" and c["admissible"] for c in inv)),
-256654                ("o fator MCMC esta declarado e nao pontua", any(c["id"] == "mcmc_cruz_coherence" and not c["admissible"] for c in inv)),
-256655                ("a condicao de kernel foi lida", "met" in kc),
-256656                ("a grade inteira de nulos x N emitida", len(grid) == 12),
-256657                ("nenhum veredito proibido", outcome in (proto.get("allowed_verdicts") or []) and "CONFIRMED" not in outcome)]
-256658      all_v = all(v for _, v in checks)
-256659      return {"protocol_hash": ph, "beta_runtime": beta, "n_inventory": len(inv), "inventory": inv, "rule_counts": rule_counts,
-256660              "admissible_v3": [c["id"] for c in adm], "detected": [c["id"] for c in det], "consistency": zs, "aside_A7": aside,
-256661              "max_abs_z": zmax, "dominant_channel": dom, "z_max_threshold_INPUT": z_max, "delta_tie_INPUT": delta_tie, "tie_z_INPUT": tie_z, "tie_z_used": tie_z_used, "z_tie_used": z_tie, "tie": tie, "consistent": consistent,
-256662              "rite_declared_band": rite, "v3_verdict_differs_from_rite_band": bool(rite.get("at_threshold") is True and outcome.endswith("__INCONSISTENT")),
-256663              "grid": grid, "primary": prim, "P_all_range_over_applicable_grid": [min(appl), max(appl)] if appl else None,
-256664              "threshold_INPUT": thr, "kernel_condition": kc, "boolean_v3": boolean_v3,
-256665              "channels_needed_for_threshold_at_primary_quality": needed, "outcome": outcome, "checks": checks, "all_verified": all_v,
-256666              "status_tag": "[DERIVED NAO-CEGO]",
-256667              "reading": ("A V3 le todos os canais do core e os classifica em natureza, coerencia interna e condicao de kernel. So a natureza pontua. "
-256668                          "O D1 e' a V3 real com o sigma do lado da previsao; Pantheon fica ao lado (mesmo DESI DR1 BAO [REAL]; fundo do Planck [DECLARADO no pipeline embutido d1_v3_pipeline.py]); o MCMC entra declarado, com a tautologia dita. "
-256669                          "P_all nao muda em relacao a V2 (o D1 nao detecta); a consistencia e' decidida pelo D1 V3 no limiar. "
-256670                          "O rito do D1 V3 gravou at_threshold = %s (banda 0,1 sobre o z simetrico); a V3 aplicou delta_tie = %g sobre o z %s [INPUT, decisao D2 do operador]; o veredito da V3 discorda da banda do rito: %s."
-256671                          % (rite.get("at_threshold"), delta_tie, tie_z_used, bool(rite.get("at_threshold") is True and outcome.endswith("__INCONSISTENT")))),
-256672              "does_not_gate_core": True, "in_contour_roster_v314": False, "runtime_s": round(time.time() - t0, 3),
-256673              "verdict": ("TGL_JOINT_COINCIDENCE_V3__RESULT__%s__DETECTED_%d__P_ALL_PRIMARY_%s__MAX_Z_%s__BOOLEAN_%s__NOT_BLIND__GATE_UNTOUCHED"
-256674                          % (outcome, len(det), ("%.1e" % P_prim).replace(".", "P").replace("-", "M") if isinstance(P_prim, float) else "NA",
-256675                             ("%.3f" % zmax).replace(".", "P") if zmax is not None else "NA", boolean_v3)) if all_v else "JOINT_COINCIDENCE_V3_RESULT_NOT_SEALED_THIS_RUN"}
-256676  
-256677  
-256678  def prove_d1_camb_protocol_v3(ONE, core):
-256679      """v363 -- O PROTOCOLO V3 DO D1, PRE-REGISTRADO [ADITIVO; nao gateia; fora do contorno]. Nada e calculado: o pipeline externo da V3 (worker por primitiva)
-256680      nao existe ainda; o estado e AWAITING_EXTERNAL_PIPELINE. A forma da lei do fundo e a escolha do operador por repasse literal da bancada; a confirmacao de
-256681      uma linha segue pendente e, se vier diferente, a V3 e emendada AO LADO antes de qualquer dado."""
-256682      t0 = time.time()
+269772      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/BoundedPerturbationCocycle.lean', 27522807, 5854, 'a31f682f78d5463c92a36122021c22cd1c5991b73bf5413aa678093270fd2974', 'lean'),
+269773      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/CanonicalCocycleDerivative.lean', 27528661, 3225, 'a2d4a6fc451cb76a04274324a95fd9d12d51ceb39fff479f4d76e7f5f331a2da', 'lean'),
+269774      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/CocycleNormLimit.lean', 27531886, 7347, 'c47a161f98fa5aa6e441cdc075a540c27d83a2a4bdbd95e336307a6388338123', 'lean'),
+269775      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/CurvatureNonlinearVariation.lean', 27539233, 13900, 'a8bfcb0eb97611e756a97e161f7a7547e25100ff95e335e80ab00423823413d7', 'lean'),
+269776      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/DerivativeFromLinearCutoffError.lean', 27553133, 3152, '0864931af0535af15439939c2f1e767ff04ca3c5159e965426a7efc6bbc69049', 'lean'),
+269777      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/EulerMetricPullback.lean', 27556285, 9322, 'a82daa1a9c0be883e655a3e82e2ffb4d67a0d1988da9b1d7ebb9065b207f23c4', 'lean'),
+269778      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteCoherentSources.lean', 27565607, 13043, 'b61e3e180c1d18e29640465f9e4ea355b3e0231e0412747319911914a047c99f', 'lean'),
+269779      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteCoordinateCurvature.lean', 27578650, 8108, '50074f7d10e1d9a73f5f364f8d12d4380e977d48e22f9b5686aee7948911dd73', 'lean'),
+269780      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteCoordinateMap.lean', 27586758, 12469, '1377e53e9871f4ad6fbfb0d59fc961164342eb39c9b8c6149a06b5ed1c51c2f1', 'lean'),
+269781      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteCurvatureAlgebra.lean', 27599227, 4507, 'b234104c69bd246a7b8ed9eb8192aff9383b1ed39522f89c3bae1b134a611dae', 'lean'),
+269782      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteEinsteinNaturality.lean', 27603734, 4816, '4926113b35e45767c3cab8d5f8cd34e37b0af4c34a713239910f1c58956b8de5', 'lean'),
+269783      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteLevelExponentials.lean', 27608550, 2320, '3cda71e421551569a26d359b81f137e12745ed61d7494a894e271386a2f0c7b1', 'lean'),
+269784      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteLeviCivita.lean', 27610870, 8628, 'be31a9efb26f65eef9b8b7ae999d493014f4f1a58109d536ca745fef23dcb30b', 'lean'),
+269785      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteModularHamiltonian.lean', 27619498, 9940, '7da1de3894d41f14b2822172bdab4820e4810c931aff785f8c4d388d0ad4bf64', 'lean'),
+269786      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteResponseReconstruction.lean', 27629438, 6495, 'cd7fcb5e26e37eeb6da8fee725ef0973673adbe58072b325e0c5da9447d28767', 'lean'),
+269787      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/FiniteRicciContraction.lean', 27635933, 3668, 'aca4d7bb57bdf75f6e732ec4d023ada422cac3b448c09e8739b85fcf2e1e8409', 'lean'),
+269788      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/GeneralSourceEinsteinBridge.lean', 27639601, 5343, '96522fe9f901953148941c7a9fff8a9de70973948a7a203bc290d81071a15f62', 'lean'),
+269789      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/GeneralSourceResponseReconstruction.lean', 27644944, 6206, 'b26958119117bc7565cf1772523dbaa8bc15bf08aadc984c4d33b00113be3c79', 'lean'),
+269790      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/GeneralSourceUnitaryRealization.lean', 27651150, 10410, '11659813b13834113e1076b167410b6893f1086482841ea59b724cf9455ff83d', 'lean'),
+269791      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/GravitationalChartGluing.lean', 27661560, 7781, 'eee3e3e731948b92c240d7d33f3d06e8fa72e88bc9002c05039c11ba172d69b1', 'lean'),
+269792      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/GravitationalResponseRecord.lean', 27669341, 8633, '55fd7da1b3453c9f67e71194008298a677668d37f4e5742c6e46b6eefea55dd7', 'lean'),
+269793      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/JointCoherentGravitation.lean', 27677974, 14875, 'dfe99388d56a3c695ed432650cbe8b1121da00c53acd09df572e4c60318c7b41', 'lean'),
+269794      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/JointCurvatureVariation.lean', 27692849, 7290, 'd59a37e7f4bc8f50304e99b22c0a23267195c5ae92631c311617402cbab6d705', 'lean'),
+269795      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/JointPreparationCovariance.lean', 27700139, 5604, 'd29b8ab001e2f5d1320d8d0e0def9cefb021bccbd194be535159dc97771e7ff3', 'lean'),
+269796      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/JointUnitaryPreparation.lean', 27705743, 15923, '8af3cebce6b400f2bf4f5dba3813d76eca9522d71f342e085f8f207aba20a5af', 'lean'),
+269797      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/LeviCivitaLieVariation.lean', 27721666, 9939, '90a9cdb1b681d9dd93d5ab37d380cbf920bb2b054c011a8e03a452c059644965', 'lean'),
+269798      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/LeviCivitaMetricVariation.lean', 27731605, 8112, '224b7ddb8d7165bb502268958ab7510db82467b54a6391c53cdf9a945ba36abc', 'lean'),
+269799      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/LieMetricJets.lean', 27739717, 7887, 'c28a32cf592e0d1fd45367f0167f5921f9ac949beb9dea08f2439377bc04e5b8', 'lean'),
+269800      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/MetricEinsteinVariation.lean', 27747604, 3719, 'f633f82531cdae6c3cb07dcced534a499a98cc8b0c3f6a8458c4355b0342cd79', 'lean'),
+269801      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/MetricRicciVariation.lean', 27751323, 8635, 'c1350f6e2fb8aa901a4b7de6d8cb5239eb2460afdb16298639e7ba1ea51b53e4', 'lean'),
+269802      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/PauliCocycleGenerator.lean', 27759958, 3260, 'bd1cf46a9863bff21b51ab708a5d9e1d86b428bf6bb5e75a9ed6ea4f232a6423', 'lean'),
+269803      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/PauliInteractionCocycle.lean', 27763218, 11326, 'ae09673434cb2773ba049d52773819e1a396deb44dc236b599d570477aab1baa', 'lean'),
+269804      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/PauliInteractionWitness.lean', 27774544, 10527, '724e17ab9f6dff8d25d8a47769ea4b0994c004e0b87730b386a9c15d99cc3e11', 'lean'),
+269805      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/PauliPerturbedDynamics.lean', 27785071, 6507, 'b8cbda12d6c830d5cd212b2204c2442963ba5f41f4a0d87eb1b809f4e5aa5ce0', 'lean'),
+269806      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/RicciLieNaturality.lean', 27791578, 9240, 'a05e0bea096e37a88dda404745d00ae36007470bb19c572d2708beb45fa6189c', 'lean'),
+269807      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/ScalarEinsteinLieNaturality.lean', 27800818, 11743, '4c4744b0a00c40261bece0bbefb19e9721dfa78984a3974c9d93bae0ed6552e3', 'lean'),
+269808      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SelectedAtlasGluing.lean', 27812561, 3871, 'c339fd23a52e55e2c6a172b5f94ba40bad72b8975666f8a6392481df6c9f3bd8', 'lean'),
+269809      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SelectedGravitationalAtlas.lean', 27816432, 15883, '2cef402bf677b48a996c9a5b246bc6b34416f1c606e0cb9b294ecba248654030', 'lean'),
+269810      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SignedCovectorCoverage.lean', 27832315, 7661, '5dd336cb0a594e20fe9dea5d0a1a94c78a6cb3dbdf3bf256262fdfd2c5c432ca', 'lean'),
+269811      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SpectatorCancellation.lean', 27839976, 3429, '62c94a35dd53878d14948875b492ab9a80dd3c69c07c718ab9dd1597ad0cd3cc', 'lean'),
+269812      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/StaticDynamicMixture.lean', 27843405, 11038, '37faad835a8976caa0ea718b9a802c35ea35e68a4d2e9f4648fac7b3c28bcbb5', 'lean'),
+269813      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/StaticDynamicUnitary.lean', 27854443, 7658, '30e93157a078a27c6110d9e9f7b32487620ccd98a70259352b306613009b8ff5', 'lean'),
+269814      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SummableInteractionModularOrbit.lean', 27862101, 9858, '80ed11b7f54b018c5c4835bd0432ba09b582f797777c6c218bcf70e5675ad5d6', 'lean'),
+269815      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/SummablePauliInteraction.lean', 27871959, 9123, '43f1e08a35d3bcbd1f1c2b623a348a7d777067ad463d0bcb5a65225dd3d7a69f', 'lean'),
+269816      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/TopologicalAtlasGluing.lean', 27881082, 4616, '2f611df4a2f82ce68a1359fde7e30bfc81a985b3fe092eeff929e7f423000284', 'lean'),
+269817      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/UnifiedRecordedPreparation.lean', 27885698, 11958, '68f3f6c55bb08b5cbdcace043b02efa6c26db50057b72604699d64dd87c1fe74', 'lean'),
+269818      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/UnitaryDuhamel.lean', 27897656, 5713, '26fb338bfc618fa996100d899dabec3ee9216a55f7ecb59fa9ce3a36dc1a0064', 'lean'),
+269819      ('ADAPTADOR_INCREMENTAL_20260909_162620_395030/BUILD_INCREMENTAL_20260909_162634_176093/TGLExt/UnitarySourceCalibration.lean', 27903369, 6525, '5c9e8569b0bc19d233c9b4a4e2866d6174b2008fccdb7369e41d9a026697717a', 'lean'),
+269820      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/GeneralMetricClausius.lean', 27909894, 6805, 'ef8af73d00b53d1e467d5564755776b76e30661bd40d3c3ad2905e8e64135709', 'lean'),
+269821      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/GeneralSourceEinsteinBridge.lean', 27916699, 5329, 'cbb7b512d4b181b9255bb82d282e0679eb04f430e416b89fd79377362f199f6d', 'lean'),
+269822      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/GeneralSourceResponseReconstruction.lean', 27922028, 6192, '179533b9d7318eb1e038af342787d2660614e026efe00ff0e4e53e454365f22e', 'lean'),
+269823      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/GeneralSourceUnitaryRealization.lean', 27928220, 10389, '3c3107a03a7b1e40f289bed1ef1a423c9497ef0c5bb255fbbeb45b3da0353b8e', 'lean'),
+269824      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/GravitationalResponseRecord.lean', 27938609, 8612, '14745684ba6a267cc5d9ca9118c51a48b5b387cb7d30b5f3a45d7d6d687eedc1', 'lean'),
+269825      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/ImportsRealization.lean', 27947221, 34, '3fa31e051ee7141da4ad5831364b08d7c9a0025031ca32ae1801487f0dea646c', 'lean'),
+269826      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/JointCoherentGravitation.lean', 27947255, 14854, 'd5c22b68326e5039b2adaf8af49a188552bc02905a6bf3aaba82291119ca33f8', 'lean'),
+269827      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/ProbabilityRecordState.lean', 27962109, 7645, 'd86dc99caadcdbb9f4fbed0dba0a4641a2b67c9f7824394020da2d2cdffd9836', 'lean'),
+269828      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/SelectedGravitationalAtlas.lean', 27969754, 12719, '3ba4c170b7c3f8d43ccb7a1c71817cd489954098eeaa1abd91f05b88e1105689', 'lean'),
+269829      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/SignedCovectorCoverage.lean', 27982473, 7654, '2ddf9a6e35611b53309be7383ae96aeb9e652b7279f3691f4637e15e67ddd0a2', 'lean'),
+269830      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/StaticDynamicMixture.lean', 27990127, 11031, '3ab2fb3b1b035ee725db86e60053205dcd78af5754eae53019af992423db6c58', 'lean'),
+269831      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_143414_039612/UnitarySourceCalibration.lean', 28001158, 6518, 'ed4adde492610fe8d3b994a5d60cd6d4c5c57a48024a57452c653edbfd8c3b1c', 'lean'),
+269832      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_144020_740376/SelectedGravitationalAtlas.lean', 28007676, 12762, 'f6de733e9835bb71c4a879e4d52ae3b36c04625341a123705e7f4ebcc6bb08c2', 'lean'),
+269833      ('ATLAS_GRAVITACIONAL_SELECIONADO_20260909_143404_511881/BUILD_20260909_144307_878476/SelectedGravitationalAtlas.lean', 28020438, 15791, 'e3c982ba7fe3074f8e54e6146476dfe65af127d970faa58df272fa1b85903c41', 'lean'),
+269834      ('AffinityProducts.lean', 28036229, 3896, '7c5c047bde93c760db3671c06cb6e02d4d8a5e0760dad67a91066423faf77947', 'lean'),
+269835      ('AffinityVectorCriterion.lean', 28040125, 3268, '8d5e7a611adff81f29c40c53230afd22f6ab13813239962876fb1670ded03e90', 'lean'),
+269836      ('AngularAreaObservability.lean', 28043393, 6198, '6c0aa0f90c202f98435b270224a48cc8b7912107ed8515c9d25a3ab66d7ddb16', 'lean'),
+269837      ('AngularScreenMetric.lean', 28049591, 4129, '90719a32644c182a8c29443569b18a09d9f307361e611ed9314e88d8f5e14d27', 'lean'),
+269838      ('AperiodicAveragePrefix.lean', 28053720, 3794, 'b50d648967955dcc640dfa86788e5634755dea3984d935a62dd89d0a0dcc8985', 'lean'),
+269839      ('AperiodicCentralizerExpectation.lean', 28057514, 5952, '2b313a63d9ec5f2b2e51d0aa3ea44a8d1cd62de44bb4aad754ac6e375669a9e0', 'lean'),
+269840      ('AperiodicPhaseAverage.lean', 28063466, 7529, '05d780fe3299b89fb68242118970927f6349733b0d49e16f8ba1963f1a526746', 'lean'),
+269841      ('AperiodicTowerLift.lean', 28070995, 3172, 'ea38bfff2d8ba4c23c362aa7f5d30e45b0e56663e2ffc1edd8dd23e6a4add303', 'lean'),
+269842      ('AperiodicVectorAverage.lean', 28074167, 7418, 'ec16741669a3c9ea1c083323e183b947dec630c5e2d37bc8622dfa6bdfacb712', 'lean'),
+269843      ('B1_PRIME_012/kernel/TGL/Audit.lean', 28081585, 509963, 'e1f944980a0ffe680bfe7ee38c38cd5e5a2f937576cdd932c7d5136344dcb47c', 'lean'),
+269844      ('B1_PRIME_012/kernel/TGLExt.lean', 28591548, 34784, '1a9caaa76640e33ddf87f71f6dccc12f2d3aeef90367fa5e6e1cab395569202f', 'lean'),
+269845      ('B1_PRIME_012/kernel/TGLExt/AuditFLRW.lean', 28626332, 1679, 'db1f1b0f494bca195511cbb7316e8d504760b3508301674bfbee81113e990730', 'lean'),
+269846      ('B1_PRIME_012/kernel/TGLExt/AuditMetricAngle.lean', 28628011, 256, 'b6508066217a4ace3f079db07359131e4eedeeaea71f19da76b56fb7a0a4e96d', 'lean'),
+269847      ('B1_PRIME_012/kernel/TGLExt/AuditPassageScope.lean', 28628267, 1084, 'cbf0ff8d70b98d56aa229dea2392c98f5c8b387580bf4a0cc0aa97941c97b4d2', 'lean'),
+269848      ('B1_PRIME_012/kernel/TGLExt/AuditSameBeta.lean', 28629351, 525, '82ef806ff2a568cd1cc29f710b79f589b31ff0d6aa0f9122d92af73127704dd3', 'lean'),
+269849      ('B1_PRIME_012/kernel/TGLExt/AuditSector.lean', 28629876, 1392, '4aa3174a76989847aed15152d1b7bf84e0b7808b7d6ab50728876bf3b17ddb65', 'lean'),
+269850      ('B1_PRIME_012/kernel/TGLExt/AuditThermodynamics.lean', 28631268, 1744, '0c75ce3985df5faa7b1f2fdabec3bbdd936a6d200607d60d1219f28ad7f2a392', 'lean'),
+269851      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadBareAlpha.lean', 28633012, 285, 'f8062b00bb6c86b1f68a3357628a666db745c3b7d65db9522e8582b095badb3f', 'lean'),
+269852      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedBeta.lean', 28633297, 289, '81013aaac08d74b85b267263e1adc2a8e53a221f3fbec1b3afcff621320896aa', 'lean'),
+269853      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadChangedGenerator.lean', 28633586, 315, '4cbf7f9db2adc7a9f10cbdd981c28bb6a7cfa49ce1d00417075e3819621b9068', 'lean'),
+269854      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadFlippedSign.lean', 28633901, 287, '3bac418dfe249469bfc8bed160db472dc1465708131f3e151a2e66577c451c2f', 'lean'),
+269855      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadMissingCurvature.lean', 28634188, 295, '22da48f8fe0d1fd18f437ac4c3a717c38534567ada7982efa99f86cd085230ed', 'lean'),
+269856      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoEOMInput.lean', 28634483, 229, '38ce4fc300de60ba356dbb246d0f82721e7aa36057a502350b990c3a021df6cd', 'lean'),
+269857      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadNoNonzeroSource.lean', 28634712, 306, 'bd36d66960fd6b7750943daa44e456d57bf0c3bcf5fb249fc2a88cceaaee3cfd', 'lean'),
+269858      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiAsBeta.lean', 28635018, 282, '80648c8cfd5204da69eb386f814fc92fac27a9562a1dd49ae0eb3aadf45d6f32', 'lean'),
+269859      ('B1_PRIME_012/semantic_controls/20260915_153016_999798/BadXiFixed.lean', 28635300, 239, '93921b56536480d8ac5e77bd927e46762c73547b42457393f40c707fe302f5d2', 'lean'),
+269860      ('BoundaryEntropyBridge.lean', 28635539, 4755, 'bf8bffea76dffa238b953a584927ef31ae262da49cc29e6890746825a12bfaf0', 'lean'),
+269861      ('BoundedOmegaLimit.lean', 28640294, 7318, '3b88a881cd560267d29f83d8a4867d990dcfadb69ab9ebfaba1774073aac002a', 'lean'),
+269862      ('BoundedPositiveCongruence.lean', 28647612, 8211, '02dd072e0bbae3cec026e5e12be3568f9f976ef4cb20f02daab0ffe596ff3542', 'lean'),
+269863      ('CLAUSIUS_METRICA_GERAL_20260909_120225_631230/BUILD_20260909_120242_849384/ImportsRealization.lean', 28655823, 58, '53301c499e00fbba563525b0650af66f73b9cbe6f0a21e93120329318b11257f', 'lean'),
+269864      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_125300_223163/ImportsRealization.lean', 28655881, 59, 'f13696369802549451a667aad24a60fedf2eebd3b58085a27d27fd4599c5d540', 'lean'),
+269865      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_125300_223163/SignedCovectorCoverage.lean', 28655940, 7652, 'c0ed15b177bce50bea606b2a57168103d9aa438b65654281fe07dbc6e59faf58', 'lean'),
+269866      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_125847_947083/ImportsRealization.lean', 28663592, 91, '11d610a09ae741cb1bbaa7958faa42e12efb04b07bc73f72f74a04dc4819b2e3', 'lean'),
+269867      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_125847_947083/UnitarySourceCalibration.lean', 28663683, 6422, '913166973f4858816903d1b46e4f85d84fbf8a47b34cada642584428251e8b6f', 'lean'),
+269868      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_130232_260058/UnitarySourceCalibration.lean', 28670105, 6411, 'c362826921f7fc4c5474d92b7c66719172e0531d9f07ac687844a24c03d096b7', 'lean'),
+269869      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_130513_053063/ImportsRealization.lean', 28676516, 32, '13320f8d39a6d79afc0624d0333085a8af6923e6a54d5f9c8c85ee4eded0f9de', 'lean'),
+269870      ('COBERTURA_COVETORES_20260909_125242_206834/BUILD_20260909_130513_053063/UnitarySourceCalibration.lean', 28676548, 6492, 'b777fc515719e34fa5c0b4eefaea5b2ba7f919753bfb2c13f1dd79650ca68053', 'lean'),
+269871      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_154758_196351/GeometricLikelihoodSeparation.lean', 28683040, 7515, 'aed35ca1ef40224cb3566aca35d275667466302a0957b64ffb30711cf8d22b3e', 'lean'),
+269872      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_154758_196351/ImportsRealization.lean', 28690555, 37, 'd00e57654ff26ccbd10005dedccff4fd78c38bf1405f690490451949ae27cafe', 'lean'),
+269873      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_155032_634700/ImportsRealization.lean', 28690592, 68, '0e8d5b92c3c2e89cc89599c58df09e8ef2449f1b97db036e801a6f50b99ff007', 'lean'),
+269874      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_155032_634700/InfiniteCocycleDecoding.lean', 28690660, 6490, 'f22839071527a64b0830dbdf762e5efeede4a83dabad0becea91ff8e3f244dd2', 'lean'),
+269875      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_155243_351007/ExistingTowerRealization.lean', 28697150, 5218, '6cc0b1e9d1d90991e7797795103d2843b7911cc32668b816f6a125aaf570cefd', 'lean'),
+269876      ('COCICLO_TORRE_COMPLETA_20260908_154315_552152/BUILD_20260908_155243_351007/ImportsRealization.lean', 28702368, 100, '59996ac30292c347df4d1dba8136c6b5532b30866a3a3c588f15280f108cc9d9', 'lean'),
+269877      ('CODEC_TENSOR_ANGULAR_20260909_120413_464067/BUILD_20260909_120437_213943/GeneralAngularTensorCodec.lean', 28702468, 11996, '06871a38661c0567edbaffb527b05aff0400f575d70fb68e81c738074784a929', 'lean'),
+269878      ('CODEC_TENSOR_ANGULAR_20260909_120413_464067/BUILD_20260909_120437_213943/ImportsRealization.lean', 28714464, 33, 'ad23a969e0640338bc47c296fdc9bb0a1cb86455e9085dcc4ff4f720abcd7e18', 'lean'),
+269879      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/BUILD_20260909_142814_348845/GravitationalChartGluing.lean', 28714497, 7728, 'ba0b7daabcdb0bfe397c375b6328ea244797b0ab1172c93d9448e79a885319d6', 'lean'),
+269880      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/BUILD_20260909_142814_348845/ImportsRealization.lean', 28722225, 32, '555bf2e248b5a1ab5de28b8007004c27617e47d20ee4aa670e4b20b5a6cb207b', 'lean'),
+269881      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/BUILD_20260909_142814_348845/JointPreparationCovariance.lean', 28722257, 5597, 'b9b411d6bb97e14cf1e8fa1c99a4cc185c2f8d5ee8e0456fe152453091ca96e7', 'lean'),
+269882      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/BUILD_20260909_143207_265589/ImportsRealization.lean', 28727854, 30, '06e97700a8779ac4a0aae572cc443ff4007e1d9422d82d94e84cda6e4be14e3e', 'lean'),
+269883      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/BUILD_20260909_144957_598688/ImportsRealization.lean', 28727884, 27, '96a32eebf290f8bc0e720925d394f6402b1ba657bb272853271fd8787dd0b499', 'lean'),
+269884      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/GravitationalChartGluing.lean', 28727911, 7767, '3b0042e22cbd88980c1de3b95c688a22eaa1ace55a32716bb67d80c42cc40969', 'lean'),
+269885      ('COLAGEM_GRAVITACIONAL_20260909_142505_750002/TopologicalAtlasGluing.lean', 28735678, 4609, '2f4d0519132c9bb15094911e3bfb0161ea9f667b5d04b3c35c0577168ba9adb8', 'lean'),
+269886      ('COLAGEM_SUAVE_REAL_20260909_164537_702751/BUILD_20260909_164613_348142/ImportFinite.lean', 28740287, 33, 'ae14e79a6cfd5333f5cb9ba14f29251b30d79a18ddf0136c2b3693966d23f257', 'lean'),
+269887      ('COLAGEM_SUAVE_REAL_20260909_164537_702751/BUILD_20260909_164613_348142/SmoothSelectedAtlasGluing.lean', 28740320, 8694, '8b893364d985dca89a9d0059321702bbac1e5d175997b3bf43c3b4a91efb6621', 'lean'),
+269888      ('COLAGEM_SUAVE_REAL_20260909_164537_702751/SmoothSelectedAtlasGluing.lean', 28749014, 9428, '8928bf767ced822020f75d7f6f1ab4da2c3083e4ddf78dae86c80411c2799583', 'lean'),
+269889      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175305_685862/CollapseCostAndAttestation.lean', 28758442, 5265, '1553ce943093239d0322aea2beaccb900aa95b336b4cd0442f2425bcc4c7b78c', 'lean'),
+269890      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175305_685862/ImportsRealization.lean', 28763707, 58, 'bf453be2d32ed3e278c93b015e144a5ae72cb5f4a4b181ecad0f96ed829c2567', 'lean'),
+269891      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175547_324908/CollapseCostAndAttestation.lean', 28763765, 5260, 'a44421f6221fe2ea8ae50f56624d5803336f4fc45d581bd104f1cde7af508515', 'lean'),
+269892      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175547_324908/ImportsRealization.lean', 28769025, 120, '7ca8f9cdcfdfe74d29673a25710fbc222bfa8cea6aabe735ce97b3f0c5cb26c2', 'lean'),
+269893      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175547_324908/QuantumCollapseWitness.lean', 28769145, 6947, 'a168e3a5ffc282a44a44f3478da32551721cbb240f7f6f10fd6bbb0205b5c120', 'lean'),
+269894      ('COLAPSO_TIPADO_20260908_175047_534231/BUILD_20260908_175812_180714/ImportsRealization.lean', 28776092, 54, '415855cc70a84248e01a8d29b0a1501757827f059b2679acc2e75672054ae7d0', 'lean'),
+269895      ('COLAPSO_TIPADO_20260908_175047_534231/CollapseContract.lean', 28776146, 3942, 'f03d28aea33837971a8c8f9f68d08ac655893fe8c1f87f29c45e501d61f1f829', 'lean'),
+269896      ('COLAPSO_TIPADO_20260908_175047_534231/CollapseCostAndAttestation.lean', 28780088, 7122, 'fdedc8b94b721cb63e9d7b2a28e20db875965f3791bf38e01cb4aba88215dab4', 'lean'),
+269897      ('COLAPSO_TIPADO_20260908_175047_534231/QuantumCollapseWitness.lean', 28787210, 9252, '2d8f520d4db3ce00a29b685e807015c6fe8af58551e272060a2ac2d8a72903fa', 'lean'),
+269898      ('COLAPSO_TIPADO_20260908_175047_534231/TowerCollapseRealization.lean', 28796462, 4089, 'fdcfb522ee0efae36bd7205b13149178b709a9c039c4a8820cca35491c566785', 'lean'),
+269899      ('CONE_VOLUME_20260909_112343_982192/BUILD_20260909_112406_864782/ConeVolumeReconstruction.lean', 28800551, 7422, 'b70f99a2c4b70eb9cf335a111cdeb323d1564de498072930f38c550f49086bb1', 'lean'),
+269900      ('CONE_VOLUME_20260909_112343_982192/BUILD_20260909_112406_864782/ImportsRealization.lean', 28807973, 32, '8b78793ac328fcb398594d9b64b203376a3d9ab73b73664751ad616ee6c85fe6', 'lean'),
+269901      ('CONSERVACAO_SIGMA_AGREGADA_20260909_202331_958482/BUILD_20260909_202717_482469/ImportFinite.lean', 28808005, 31, 'e62561c67f16cdad7e840265d83596ab5d40c52ddd6d4c950f5df5c9ec51aabf', 'lean'),
+269902      ('CONSERVACAO_SIGMA_AGREGADA_20260909_202331_958482/BUILD_20260909_202717_482469/SigmaMatterConservation.lean', 28808036, 13704, '772b5c60a411e8f85fc6c869fd43c9ba24358c036e29bc5f611e7c0051e52625', 'lean'),
+269903      ('CONTINUACAO035_CLEAN_20260906_162302_421487/CentralizerDensity.lean', 28821740, 6598, 'fe406f680eb8dc29f8078eb70754ec38f2d1d011a33909f14fa7e42ceb965f0c', 'lean'),
+269904      ('CONTINUACAO035_CLEAN_20260906_162302_421487/CentralizerPhaseOrbit.lean', 28828338, 8396, '1ea883c9b94b2433937f4d353eff60657ea0c802b031c0827462feb62213961e', 'lean'),
+269905      ('CONTINUACAO035_CLEAN_20260906_162302_421487/Imports035All.lean', 28836734, 347, 'ab969ba419702837e2f918afc79c1afe4297fff50181999f3ceaabce66708bb5', 'lean'),
+269906      ('CONTINUACAO035_CLEAN_20260906_162302_421487/LikelihoodDensityLog.lean', 28837081, 4868, 'b82107dd7cbb04c05e28ab1f275717524205a3e2b4ffc20739677bc4c0d6d07e', 'lean'),
+269907      ('CONTINUACAO035_CLEAN_20260906_162302_421487/boundary_sources/TGL/Audit.lean', 28841949, 93806, '0f7d1ba39417eb483321c6c2e50a53ce27238e02b59636ee28c661a37682930b', 'lean'),
+269908      ('CONTINUACAO036_CLEAN_20260906_164635_195971/OpticalScreenInvariant.lean', 28935755, 2949, 'ca5add47b02eaecfbcbbde5fb7294113d25ea8525bcf436a8393cef22d25733b', 'lean'),
+269909      ('CONTINUACAO036_CLEAN_20260906_164635_195971/OpticalTidalScreen.lean', 28938704, 9191, 'a9351cc6e7335a46fcbee422e3c7a340bceb440c06a471733163e99cb251dfe4', 'lean'),
+269910      ('CONTINUACAO036_CLEAN_20260906_164714_568304/Imports036All.lean', 28947895, 56, '933cc9c900255eee685d2b84f95adff2b3f35964b6f415de75d625b037cd00e6', 'lean'),
+269911      ('CONTINUACAO036_CLEAN_20260906_164943_554098/Imports036All.lean', 28947951, 81, '156ab0bfa1660efe07311f10a5c59cc2e334455c0326542262e43fcffd07fdf3', 'lean'),
+269912      ('CONTINUACAO036_CLEAN_20260906_164943_554098/OpticalJacobiArea.lean', 28948032, 16391, '6f53a4ab7daa46f27680eeb6f0ecdc13485b4c3fbbe43c4c90810c9baac608f2', 'lean'),
+269913      ('CONTINUACAO036_CLEAN_20260906_165732_613437/Imports036All.lean', 28964423, 107, 'bad69126aed6550d2ede0fda388fcbc12e6f8b0c4f646faed7e527adec237ce5', 'lean'),
+269914      ('CONTINUACAO036_CLEAN_20260906_165732_613437/OpticalAreaFreedom.lean', 28964530, 12364, '90305543a15996895b3d0597fed40d71e4c41df9448098b0b3d639b8677df74f', 'lean'),
+269915      ('CONTINUACAO037_CLEAN_20260906_172241_830124/BinaryRelativeQuartic.lean', 28976894, 7007, '3d852d01f22dcd93afa266c77454e11f76a455e3aa8c77a6bc012f5ea4323abc', 'lean'),
+269916      ('CONTINUACAO037_CLEAN_20260906_172241_830124/Imports037All.lean', 28983901, 89, '9a3eef94d388ef5c1d1e88be876e31d484f03a61d041e7c034d15be0901984cd', 'lean'),
+269917      ('CONTINUACAO037_CLEAN_20260906_172241_830124/QuarticClockTransport.lean', 28983990, 6113, '04bd7c757296b917f86283768001056cb2d73fa69a9183981a5474213814f03b', 'lean'),
+269918      ('CONTINUACAO037_CLEAN_20260906_172241_830124/SummableRelativeQuartic.lean', 28990103, 4500, 'f17c5c841db66a32fae0dbe85401dd8a7386cc2e4206c0f5d6fd95f3a37290cc', 'lean'),
+269919      ('CONTINUACAO037_CLEAN_20260906_173229_286622/FourthOrderMatchingControls.lean', 28994603, 7824, '7fc3a3a02cc9a3fa47dd00ca0fdc3173d28abd3d405176962f9f8cb89b596dc9', 'lean'),
+269920      ('CONTINUACAO037_CLEAN_20260906_173229_286622/Imports037All.lean', 29002427, 190, '6553dc38deab4736720f0210bb94ae362b583d275ac00a62669ceab4914d6d84', 'lean'),
+269921      ('CONTINUACAO037_CLEAN_20260906_173229_286622/JacobiAreaQuarticLimit.lean', 29002617, 3849, '2e9c94d45e732ff7b54827e69532303909057fd7027ee984a62c1346f39cdc02', 'lean'),
+269922      ('CONTINUACAO037_CLEAN_20260906_173229_286622/QuarticClockTransport.lean', 29006466, 6310, '5e47f888bf17635a9c181e25ee58f23be0f992cf4b84f76358c1ccb38cb93142', 'lean'),
+269923      ('CONTINUACAO037_CLEAN_20260906_173229_286622/QuarticMatchingClockControls.lean', 29012776, 8764, '626ce09f0cddad09637d974e0d0f0c8abe373fa5db223b02275d1e532e635f89', 'lean'),
+269924      ('CONTINUACAO037_CLEAN_20260906_173733_680855/QuarticClockTransport.lean', 29021540, 6633, '5ca75dc1b8a560cfeaf15d027bd6b10c619ac688fae208065930ac394500e46e', 'lean'),
+269925      ('CONTINUACAO037_CLEAN_20260906_173733_680855/QuarticMatchingClockControls.lean', 29028173, 9519, '6995da1125b858d7693e7aa8c50a4288fa29dcfcb26357420d9f501cb964f374', 'lean'),
+269926      ('CONTINUACAO037_CLEAN_20260906_174352_304679/SummableRelativeQuartic.lean', 29037692, 4514, '384de9ea2bd7f804c345372ba78dc67782728b1ccefc7d77b69f5023695d9ce3', 'lean'),
+269927      ('CONTINUACAO037_CLEAN_20260906_175426_156612/FourthOrderMatchingControls.lean', 29042206, 7647, '0a44fe6902cd3758cbbd831c335869375971da6fa1f5b6579d364be744fea9cd', 'lean'),
+269928      ('CONTINUACAO037_CLEAN_20260906_175426_156612/QuarticMatchingClockControls.lean', 29049853, 9530, 'e9e2d8c45b25f1631b61138d8836cc5e98026e1f201176472d107466c9e79ed9', 'lean'),
+269929      ('CONTINUACAO039_CLEAN_20260906_183529_002088/HermitianLocalCoordinates.lean', 29059383, 4257, '13c0016c4867cc6b0d3be712f313870f306ec54541eec512fd8c9928c779ea81', 'lean'),
+269930      ('CONTINUACAO039_CLEAN_20260906_183529_002088/Imports039All.lean', 29063640, 33, '05f153266725aeb13a63d91b202b275b29fb07bbfba5b4ea59442b4b79060fc5', 'lean'),
+269931      ('CONTINUACAO039_CLEAN_20260906_183749_001165/HermitianConeRigidity.lean', 29063673, 6333, '305c93c6bebb26f4c71849cd797e667be51bb572fe86407908e352b68c3a8cbb', 'lean'),
+269932      ('CONTINUACAO039_CLEAN_20260906_183749_001165/HermitianLocalCoordinates.lean', 29070006, 4274, 'd7ee3835ea4b7d5083567b1b0cd364f7beacce39fe07890f229cb525f6c96aa8', 'lean'),
+269933      ('CONTINUACAO039_CLEAN_20260906_183749_001165/Imports039All.lean', 29074280, 62, '836b4f7ba250e06a23cd53d6ff059bfe1381514b5d0ad4f95301f90e3f8a421b', 'lean'),
+269934      ('CONTINUACAO039_CLEAN_20260906_184143_075124/GlobalFilterLocalReduction.lean', 29074342, 9711, 'aa478ef98be2ad5f38bec50460147eea78074550c7112bacf9659c9a34bf7ea2', 'lean'),
+269935      ('CONTINUACAO039_CLEAN_20260906_184143_075124/LocalFilterLorentzAction.lean', 29084053, 10690, '1058ebeaa20fe410feabd97043cae50035d58cb841a5e4c8dca24d69b21948fa', 'lean'),
+269936      ('CONTINUACAO039_CLEAN_20260906_184803_948747/GlobalFilterLocalReduction.lean', 29094743, 12699, 'd36ea1c30484d0ac75d9ac4236c65a54d38d8fc45816a964caa30cb1cc61233f', 'lean'),
+269937      ('CONTINUACAO040_CLEAN_20260906_191700_392611/Imports040All.lean', 29107442, 57, '1f283b06f45b3a82f3a361c297e955b2092dee2f41f82c968e82ff69e29bff3e', 'lean'),
+269938      ('CONTINUACAO040_CLEAN_20260906_191700_392611/RelativeEntropyClock.lean', 29107499, 8198, 'dcf84e6a2fa607d9884d12f9f87c76e6136db37000e328ba9e8411f1834d9a7a', 'lean'),
+269939      ('CONTINUACAO040_CLEAN_20260906_191700_392611/StateClockObstruction.lean', 29115697, 8911, '10a118d6b421ba54468cb59ea269432239e6fb2c4d421b23d278a45f54476b81', 'lean'),
+269940      ('CONTINUACAO040_CLEAN_20260906_192046_309292/RelativeEntropyClock.lean', 29124608, 13299, '23d4ebc54936a6eb5dd606a67b78eef322d017ed66959d5522f41a51479b5edd', 'lean'),
+269941      ('CONTINUACAO040_CLEAN_20260906_192505_910662/AffineClockAndRegion.lean', 29137907, 16506, 'a8703b066921a2b40cc23e5d78c541bf32be04db3b82b55f39bd764b3ec02511', 'lean'),
+269942      ('CONTINUACAO040_CLEAN_20260906_192505_910662/IntrinsicFisherClock.lean', 29154413, 19233, 'c8e57a5af200cfc04bb987f48b3f53fe012f9f308f1137afd00c9e717ea6f64a', 'lean'),
+269943      ('CONTINUACAO040_CLEAN_20260906_192505_910662/RelativeEntropyClock.lean', 29173646, 13304, '5f2310cafb1388dde026f998388c452eb25520c9b9d3458d8e8431e8d2f63535', 'lean'),
+269944      ('CONTINUACAO040_CLEAN_20260906_192505_910662/StateClockMatchingControls.lean', 29186950, 13256, '6da16eeda262631a9d3b5d50a584b94cdf416bfd89e545991def57a03ad76a12', 'lean'),
+269945      ('CONTINUACAO040_CLEAN_20260906_193429_670834/AffineClockAndRegion.lean', 29200206, 19014, '6250c409d1d71b0e31ebedc7003d7f5d81eb7d498dc8263a3e20c588f7a03fdd', 'lean'),
+269946      ('CONTINUACAO040_CLEAN_20260906_193429_670834/Imports040All.lean', 29219220, 113, 'cbb91999366bfad0d1a044c10bfa7de61cdc5923bdb2e5c23bb73fa918910863', 'lean'),
+269947      ('CONTINUACAO040_CLEAN_20260906_193807_902890/StateClockMatchingControls.lean', 29219333, 18273, 'c78aa5a9d9811b7d25cec227f75549801585f9a78f058505e3e1f2ae11c4aa6a', 'lean'),
+269948      ('CONTINUACAO040_CLEAN_20260906_194520_489781/IntrinsicFisherClock.lean', 29237606, 19171, '0be57101859e6afcd43d8cc55c37972035afad7d3dfe3611d130a9a72ad9d603', 'lean'),
+269949      ('CONTINUACAO040_CLEAN_20260906_194925_843151/IntrinsicFisherClock.lean', 29256777, 19750, '4fc8eecb235e925bfbbb11791fd1523a296ffaaca15199ac9c36c6e2e1ab2c98', 'lean'),
+269950      ('CONTINUACAO040_CLEAN_20260906_195209_944090/StateClockMatchingControls.lean', 29276527, 18303, 'd113add76d8269dbe87e9a96aac7afd419407a6ffcd4f152560beb638a5f3e14', 'lean'),
+269951      ('CONTINUACAO040_CLEAN_20260906_195604_321616/AffineClockAndRegion.lean', 29294830, 19439, '694be7bc74435c177ca78b0ebb0dd0e583f4f6a0f7e90d5ea6c64e88fffb379a', 'lean'),
+269952      ('CONTINUACAO041_CLEAN_20260906_202740_903881/Imports041All.lean', 29314269, 23, 'aac45742b1be2626f0b7bdb40f7fd4ab7a864dbb23a796b470b66284598bee36', 'lean'),
+269953      ('CONTINUACAO041_CLEAN_20260906_202740_903881/OpticalHeatFlow.lean', 29314292, 7258, '830fd4300acbaa7183baed2364807d7ebd038c62c56e97196b32676bda8721fd', 'lean'),
+269954      ('CONTINUACAO041_CLEAN_20260906_203057_018017/OpticalHeatClausius.lean', 29321550, 6933, '5bd0534d0ba1e5f3add78ba64af8fa10a711227ee42af1c4af05de21ab879ae1', 'lean'),
+269955      ('CONTINUACAO041_CLEAN_20260906_203057_018017/OpticalHeatFlow.lean', 29328483, 7532, '63d2c04b0b317725ca71495fedaec8b4f9ff762e3a8ab006a1bc1bb08e249143', 'lean'),
+269956      ('CONTINUACAO042_CLEAN_20260906_205406_151443/Imports042All.lean', 29336015, 60, '4c6f4af8ae033875471a1308a68a4f8c60c4af83f7440fe8ba10ac2076b44bda', 'lean'),
+269957      ('CONTINUACAO042_CLEAN_20260906_205406_151443/NullStressCompletion.lean', 29336075, 9460, '7fd48b67839180fb347ddbb4bed260e1e60a4d893cf137caf5a516ee6708d58c', 'lean'),
+269958      ('CONTINUACAO042_CLEAN_20260906_205656_579195/Imports042All.lean', 29345535, 90, 'f80f93e5d6d1db15d3800c2aae69951d9cafa419ffb545aa2bfe30f1e71b4406', 'lean'),
+269959      ('CONTINUACAO042_CLEAN_20260906_205656_579195/NonintegrablePotential.lean', 29345625, 9946, 'b803d0866de012206106affb0d77ba11cac9ea0f0bd28170563d22a9170607dc', 'lean'),
+269960      ('CONTINUACAO042_CLEAN_20260906_210251_014597/NonintegrablePotential.lean', 29355571, 10396, '894d4262c74f3a065c9136b743c216f05d48c4ed58c98a17fba795f5681c9c58', 'lean'),
+269961      ('CONTINUACAO042_CLEAN_20260906_210718_782930/Imports042All.lean', 29365967, 123, '19acdd65b62496a3fb8c5b9112abe638e50f25235b7af3e6b9d7a219742f267e', 'lean'),
+269962      ('CONTINUACAO042_CLEAN_20260906_210718_782930/NonintegrablePotential.lean', 29366090, 10286, '5de672e4b71bbcf2beeeeb35afff1d3bf888a07c94212810ec17ba50181a93b5', 'lean'),
+269963      ('CONTINUACAO043_CLEAN_20260906_212915_174094/Imports043All.lean', 29376376, 28, '5a0a151ea98f0e9982833c016ca40567f34c55f648fcc298998c6acfdc17014d', 'lean'),
+269964      ('CONTINUACAO043_CLEAN_20260906_212915_174094/JacobiRiccatiProfile.lean', 29376404, 5360, '3553d586ae1c82b3aaef647aeffcde8d4c0a7c284f0ca554032c3f3ea8d12c39', 'lean'),
+269965      ('CONTINUACAO043_CLEAN_20260906_213328_959212/Imports043All.lean', 29381764, 57, 'c6a3f34be349c4b804dc176884ddc1339ad44679f344f7023bf1417472f60021', 'lean'),
+269966      ('CONTINUACAO043_CLEAN_20260906_213328_959212/OpticalNullCongruence.lean', 29381821, 14474, 'e412ae31f566f086a9503b3e218130fc96508f16ff05a60ab499717624f78ce6', 'lean'),
+269967      ('CONTINUACAO043_CLEAN_20260906_213901_616894/Imports043All.lean', 29396295, 119, '2746790c4a463fef5e2b0e109c33a2ce59506f933ce36bb082607adf04ccbdbe', 'lean'),
+269968      ('CONTINUACAO043_CLEAN_20260906_213901_616894/OpticalConstructedHeat.lean', 29396414, 9912, 'd467fc0004c84736b638408f5910012848217280fc435ebd2a42e1599ca330b3', 'lean'),
+269969      ('CONTINUACAO043_CLEAN_20260906_213901_616894/OpticalEquilibriumScreen.lean', 29406326, 12733, '571639fa3ace53857bfe513dc05964c98adf35305481427767ab1e9ab1012bbc', 'lean'),
+269970      ('CONTINUACAO043_CLEAN_20260906_213901_616894/OpticalNullCongruence.lean', 29419059, 15030, '9678de8f57c73ca08c02c64f57d31deb207478e59ec4d4d78984469377edbb42', 'lean'),
+269971      ('CONTINUACAO043_CLEAN_20260906_215140_897886/OpticalEquilibriumScreen.lean', 29434089, 12740, 'd8a7b6495a23a2356c6648f512c2e1c4e2b7c184078f2e5a5b858892a954b16c', 'lean'),
+269972      ('CONTINUACAO044_CLEAN_20260906_221939_176148/ApproximateBoostFlow.lean', 29446829, 13453, '2958ce49f2d0167f684386e82702c87a042445ebf3f15c255a9dc66fc9c53f41', 'lean'),
+269973      ('CONTINUACAO044_CLEAN_20260906_221939_176148/BoostHeatConstruction.lean', 29460282, 9164, '84c6907d7fd4254c8f8debdfb24a29c0348b2160ff9d2cdd455f74cdce89632d', 'lean'),
+269974      ('CONTINUACAO044_CLEAN_20260906_221939_176148/BoostMetricJets.lean', 29469446, 7575, '5400ad5071526fa2ae8cc3fa72f95de96ee6f9d86d3a49c9ef7bf69880e2366c', 'lean'),
+269975      ('CONTINUACAO044_CLEAN_20260906_221939_176148/BoostMetricPullback.lean', 29477021, 5487, 'ae58296b1c23970dae4741af95302a78838e7a30626ac5ef4919b1c1d108134c', 'lean'),
+269976      ('CONTINUACAO044_CLEAN_20260906_221939_176148/Imports044All.lean', 29482508, 107, '5dd248787c5d657a3410e83d50c961fbefc8566586b523a6804a7a719259e8ac', 'lean'),
+269977      ('CONTINUACAO044_CLEAN_20260906_222751_559060/ApproximateBoostFlow.lean', 29482615, 13732, '97ec7f5ab7a6682b8f489b51da774b0269acbb8e0d3382ad9b5dfc591acca015', 'lean'),
+269978      ('CONTINUACAO044_CLEAN_20260906_223057_349652/ApproximateBoostFlow.lean', 29496347, 13739, '03c0aaa47f6dba14169be33419616c2fa8fa3876fa6015da9fcdae1d29bd3291', 'lean'),
+269979      ('CONTINUACAO044_CLEAN_20260906_223057_349652/BoostHeatConstruction.lean', 29510086, 9254, '6d6a0528c8d61f14de63e16b27b57d31be9e6fad96d7d80d20b6c86181681777', 'lean'),
+269980      ('CONTINUACAO045_CLEAN_20260906_231703_592189/TGLExt/TheLiftFiresOnThePeriodicTower.lean', 29519340, 5558, 'c38213305878616ee6fca7ffc3762c7eabe9c5506df458153e2c5a627c952ef3', 'lean'),
+269981      ('CONTINUACAO045_CLEAN_20260906_231703_592189/TGLExt/TheModularFlowIsAHorizon.lean', 29524898, 5392, 'bb575ef756d4360b07103d12faf2c5cdacc27d73d54d92c399095f762f2f9b88', 'lean'),
+269982      ('CONTINUACAO045_CLEAN_20260906_231831_025068/Imports045All.lean', 29530290, 84, '17d1774d641ea7a6344af7198eb837f62ca834c223620e8b064b46f162730627', 'lean'),
+269983      ('CONTINUACAO045_CLEAN_20260906_232105_078209/Imports045All.lean', 29530374, 135, '0685117ade23469b44d9b06e1c434ca6d4ea5825d1e9e99225556dcc512adcb7', 'lean'),
+269984      ('CONTINUACAO045_CLEAN_20260906_233647_202656/Imports045All.lean', 29530509, 191, 'b12745d57953390778a6581dd23435b3c05dfe02cbaacced206cdd075fd5b8d1', 'lean'),
+269985      ('CONTINUACAO045_PROBE_20260906_232549_781264/FiniteSitePermutations.lean', 29530700, 11425, '532a6b13d5e3faab27392e49a6c6e9013f9561fd1ad7993b5759ad7448385405', 'lean'),
+269986      ('CONTINUACAO045_PROBE_20260906_232742_604135/FiniteSitePermutations.lean', 29542125, 11707, '69c84e2837383e2d43e6d951bb6a9c272ab7bead809d18e62c9ca7d2c8ffc477', 'lean'),
+269987      ('CONTINUACAO045_PROBE_20260906_232840_632755/FiniteSiteHorizons.lean', 29553832, 10565, 'db4f1c8f7b958558fac6df5a8c069fe18710088209131d3ebfe76c7ad191d6d9', 'lean'),
+269988      ('CONTINUACAO045_PROBE_20260906_233059_629746/FiniteSiteHorizons.lean', 29564397, 12580, '47ac11e00a615b413aa3ed72aba0251c1caac899b4730a1616eed5117230605c', 'lean'),
+269989      ('CONTINUACAO046_CLEAN_20260907_001110_443735/Imports046All.lean', 29576977, 179, 'bfcfbb8d714c4fa8068a10c814d8e1aceea7aaa8159e6a202b5b10dc46a9e2da', 'lean'),
+269990      ('CONTINUACAO046_PROBE_20260906_235455_784823/AperiodicPhaseAverage.lean', 29577156, 7267, 'a9e05b436c30dfccf1d6bc3a88d4fed428d6f1a2ae81f61daa144a52c0cee73e', 'lean'),
+269991      ('CONTINUACAO046_PROBE_20260906_235620_789865/BoundedOmegaLimit.lean', 29584423, 7173, '8a54cb199ec09f961549003b2378e17b889b2b390ec28bbd54903693e7b6c57c', 'lean'),
+269992      ('CONTINUACAO046_PROBE_20260906_235715_533757/AperiodicPhaseAverage.lean', 29591596, 7354, 'f4cef186b6f63180c730abf17c0ec69399b384edcdc1fe80623d3f8dcdffaa36', 'lean'),
+269993      ('CONTINUACAO046_PROBE_20260907_000118_283013/AperiodicVectorAverage.lean', 29598950, 7288, 'ac568ff364d1f7f6f62543bb62038ec9a867ca3e3412d416154e4fd39707139e', 'lean'),
+269994      ('CONTINUACAO046_PROBE_20260907_000128_508041/AperiodicAveragePrefix.lean', 29606238, 3366, '075adb64666cd6a0ccec623233ba11704789173bf87b1607417bd81d8dd8c1a5', 'lean'),
+269995      ('CONTINUACAO046_PROBE_20260907_000329_353769/AperiodicAveragePrefix.lean', 29609604, 3387, 'e92d22e9b011e399d8b917257c01d470aa387a5fe0f82fab0fce71c8cda3f908', 'lean'),
+269996      ('CONTINUACAO047_CLEAN_20260907_010059_552109/Imports047All.lean', 29612991, 241, 'dcf1ee88934ca422aaabb8360085e1e572b7687f6b0832ab9974db3aa509d47a', 'lean'),
+269997      ('CONTINUACAO047_PROBE_20260907_003255_499500/ExpectationAlgebra.lean', 29613232, 9827, 'ef469e2d0966cfef6a1ba10a6148a322be0fce6555760deeb15826f9a20fdc8f', 'lean'),
+269998      ('CONTINUACAO047_PROBE_20260907_004000_891862/MonotoneOperatorLimit.lean', 29623059, 10334, '3d3fb3dbe529ac54cfd33bdbf527e30b06b044fa488d83c333958aae4631f826', 'lean'),
+269999      ('CONTINUACAO047_PROBE_20260907_004131_554857/ExpectationBlockPositive.lean', 29633393, 6090, 'ea96bfce3404e5f051e4ee14d509919ca73ec2f42011707cf0bb2cd26fd9fe0e', 'lean'),
+270000      ('CONTINUACAO047_PROBE_20260907_004234_732270/OperatorBlockRepresentation.lean', 29639483, 8383, '3abb72c04cf5b841180e9f2cacd25e8b328bdaaeb920cf1b73a25156ec8a9515', 'lean'),
+270001      ('CONTINUACAO047_PROBE_20260907_004403_093756/ExpectationBlockPositive.lean', 29647866, 6193, '146286264b7cfcbf9c878afa4be5d2d3eefd13bead6e1f76a9f219a064153eb6', 'lean'),
+270002      ('CONTINUACAO047_PROBE_20260907_004451_509605/OperatorBlockRepresentation.lean', 29654059, 8513, 'aa3a7f7091d8078ffcb4c59c6985589422420d500090477803a2f1494a212ecf', 'lean'),
+270003      ('CONTINUACAO047_PROBE_20260907_004548_761845/OperatorBlockRepresentation.lean', 29662572, 8622, 'a24d535b46a92f148988160c53ce53c3e8cf88da779343fdd9695c45a49a0e5a', 'lean'),
+270004      ('CONTINUACAO047_PROBE_20260907_004603_214199/MonotoneOperatorLimit.lean', 29671194, 10679, '99c239819d88fd01b8e0226b1e5ec37ff7283793c9ccf1c273057df20b7a667d', 'lean'),
+270005      ('CONTINUACAO047_PROBE_20260907_004631_324034/ExpectationBlockPositive.lean', 29681873, 6218, '33f82351ea537cf5c1aa06d94f532d470b80e9bd20ad9cad3c4e8af8f562e744', 'lean'),
+270006      ('CONTINUACAO047_PROBE_20260907_004723_131928/MonotoneOperatorLimit.lean', 29688091, 10777, '2f00267d0525f821751577aa7f1dcbc2bf6134bdef7378973a8597a60090f16d', 'lean'),
+270007      ('CONTINUACAO047_PROBE_20260907_004912_888309/ExpectationBlockPositive.lean', 29698868, 6252, '9e5095738908e2105a8525421d0301a45c0864ce62ed3f226ffd3e3b21234938', 'lean'),
+270008      ('CONTINUACAO047_PROBE_20260907_005203_489393/GeneralExpectationCP.lean', 29705120, 4538, 'b5e7c65cba0203c4bedc68123eaff71ba6c518a425d8ac88b8ef839d8569db54', 'lean'),
+270009      ('CONTINUACAO047_PROBE_20260907_005529_583417/GeneralExpectationCP.lean', 29709658, 4938, '38f3ffcab98d9bf8bc6b3025114b4cd98d7ff29e59eadb875debf50744db5e02', 'lean'),
+270010      ('CONTINUACAO047_PROBE_20260907_005815_921779/GeneralExpectationCP.lean', 29714596, 5112, 'ae760734e7a77881a8c44754755b59b2d5dd1b78fb11ba2d9dc07b0eddcbe021', 'lean'),
+270011      ('CONTINUACAO048_CLEAN_20260907_012855_766872/Imports048All.lean', 29719708, 38, '3be8bae43d862a2cdda876b2d3a3e98adbe73f32eb4bad85c58349cc12755e4e', 'lean'),
+270012      ('CONTINUACAO048_CLEAN_20260907_012855_766872/TransportedBorchersObstruction.lean', 29719746, 1989, 'b876921bd29123ed1318ff2890afabe659269a1420b46946fb29d07641d3d982', 'lean'),
+270013      ('CONTINUACAO048_CLEAN_20260907_013052_606613/FaithfulGeometricLocalization.lean', 29721735, 10255, 'a753474b45bfb5fff5237dd9491a19bcfd1ae1962e5c6527eb8206c20af381c4', 'lean'),
+270014      ('CONTINUACAO048_CLEAN_20260907_013052_606613/Imports048All.lean', 29731990, 37, '15e63fccf8045db409595188889f2f3b7b6e9c19205b20b978101334368ec213', 'lean'),
+270015      ('CONTINUACAO048_CLEAN_20260907_013513_072068/Imports048All.lean', 29732027, 75, '6939174ee4783b4996f9e49a6548124b0bc9bba66bc85ab33c224c24d7794d68', 'lean'),
+270016      ('CONTINUACAO049_CLEAN_20260907_022910_709711/Imports049All.lean', 29732102, 212, '8e7c3b4e35ac38af7ac998069551b2a441e83264c0a0e5819afd5ca5dbbcd538', 'lean'),
+270017      ('CONTINUACAO049_DEVELOPMENT_20260907_021324_661949/ContinuousModularMultipliers.lean', 29732314, 14807, 'aed141bfffc37b4e166ca7ad981d0607e31fc5f2f68cce8adc24e0a701c0459b', 'lean'),
+270018      ('CONTINUACAO049_DEVELOPMENT_20260907_021324_661949/Imports049All.lean', 29747121, 36, 'c6a98bfa3c1a8eb558ecfc56620a98dfba829769b80e32e5dfc09c73402b970b', 'lean'),
+270019      ('CONTINUACAO049_DEVELOPMENT_20260907_021415_796258/BoundedGraphStandardSubspace.lean', 29747157, 4960, '8d422c59e7d32015b19995dbdf3510467fb88dd7f53fbc5f3eb4de1a94c8c9e5', 'lean'),
+270020      ('CONTINUACAO049_DEVELOPMENT_20260907_021415_796258/Imports049All.lean', 29752117, 104, '4c237b856201579feea52cf94e48376393fbf9063e9b3e031b5e12d8a1762f0b', 'lean'),
+270021      ('CONTINUACAO049_DEVELOPMENT_20260907_021447_602778/ContinuousModularMultipliers.lean', 29752221, 15176, '34c5ec999c3b1557568b334573498111522dc9a664967c5f9dda6f04e5a14bca', 'lean'),
+270022      ('CONTINUACAO049_DEVELOPMENT_20260907_021553_108339/ContinuousModularMultipliers.lean', 29767397, 15371, '364d4c8100d6976b18873f995ec6601883d8fec34e86e4af66dbc77ef7f88344', 'lean'),
+270023      ('CONTINUACAO049_DEVELOPMENT_20260907_021914_132936/Imports049All.lean', 29782768, 95, '325cb6cddb19462903b43df53f511350199f70240c0916c3a4c7a94fe676e748', 'lean'),
+270024      ('CONTINUACAO049_DEVELOPMENT_20260907_022049_956053/ContinuousModularStandardSubspace.lean', 29782863, 5114, '8e91a55ef94ec02c917b6500ab3751fc6ae327374946a01cad55eee91941e273', 'lean'),
+270025      ('CONTINUACAO049_DEVELOPMENT_20260907_022049_956053/Imports049All.lean', 29787977, 212, 'd52925fa7a4960fb724472f483f753fc7e6df2051371c2d527ded0178f99e0a8', 'lean'),
+270026      ('CONTINUACAO049_DEVELOPMENT_20260907_022512_610820/ContinuousModularStandardSubspace.lean', 29788189, 5186, '681b6ed50ea9fdb20f129d086911744cc239ad2bbf11adb16829c046a7431f0a', 'lean'),
+270027      ('CONTINUACAO049_GRAPH_PROBE_20260906_230820_795212/BoundedGraphOperator.lean', 29793375, 8316, '67ae7adc9f8d58939798ac144b514202aad2e19661389368c7c8584214638063', 'lean'),
+270028      ('CONTINUACAO050_CFC_DIAG_20260907_030719_966828/Diagnostic.lean', 29801691, 1338, '7e810f7d77ce469345fc316c382bad4e0e2efbbc178c03b92c50f90ef8bd4d39', 'lean'),
+270029      ('CONTINUACAO050_CFC_DIAG_20260907_030931_868995/Diagnostic.lean', 29803029, 1269, 'aac0f544dc108bb326daecb72a03df208e8b680b3d28dcdb0f1af1db39796261', 'lean'),
+270030      ('CONTINUACAO050_CFC_DIAG_20260907_031116_499342/ContinuousModularResolvent.lean', 29804298, 8959, '952569135823f8a2f05d5eaf6a6c60620b046d1eebab1b840862ae1ac954a8cd', 'lean'),
+270031      ('CONTINUACAO050_CLEAN_20260907_031255_350368/Imports050All.lean', 29813257, 348, 'ae77a9bd9c935f276c31418a6d353aad651f28fae07d37078de223e35df4b5e9', 'lean'),
+270032      ('CONTINUACAO050_DEVELOPMENT_20260907_024729_255266/ContinuousModularSquare.lean', 29813605, 8848, '27e5c20bb743754713e6ad36402585d7bedb784d67219182e9713522ebca4779', 'lean'),
+270033      ('CONTINUACAO050_DEVELOPMENT_20260907_024729_255266/Imports050All.lean', 29822453, 126, '03c0df8a4ce1e40d23e640d7dcc45c5b008221fa0ca8938cbd956d25e9d663b8', 'lean'),
+270034      ('CONTINUACAO050_DEVELOPMENT_20260907_024825_019753/Imports050All.lean', 29822579, 32, '0510937e82f349104283b3d8eda4e185b1acbfde82c685ffb6280f77bf3bc08a', 'lean'),
+270035      ('CONTINUACAO050_DEVELOPMENT_20260907_024852_354980/ContinuousModularResolvent.lean', 29822611, 3690, 'f1c6d3b0c70b2f89e3232a07e615fb0b9d96d84e7d068e8494375b60191a223f', 'lean'),
+270036      ('CONTINUACAO050_DEVELOPMENT_20260907_024852_354980/Imports050All.lean', 29826301, 129, '8c13aca7f3377075aa5930ea47a54c9b954a44be346afe9d90d47c2384579594', 'lean'),
+270037      ('CONTINUACAO050_DEVELOPMENT_20260907_025740_580373/ContinuousModularReconstruction.lean', 29826430, 7554, '823ead1c1cea47605c337e228f0c9115935983ebaf54bb54f23c1024eb9a5f7f', 'lean'),
+270038      ('CONTINUACAO050_DEVELOPMENT_20260907_025740_580373/Imports050All.lean', 29833984, 314, '938f82ac8953f9b130e770a1ec34593a36ed6cffad74c774a687e59077a44b9b', 'lean'),
+270039      ('CONTINUACAO050_DEVELOPMENT_20260907_025830_251236/ContinuousModularResolvent.lean', 29834298, 8083, 'd6d004fbd49a787b641a5f68f0abaa5d16854a7369088045dbf6388ab5d2bf48', 'lean'),
+270040      ('CONTINUACAO050_DEVELOPMENT_20260907_025830_251236/Imports050All.lean', 29842381, 160, '93b445693bd686ddc2e33b0820e36a1f2d098b6622b190ca98fd12ca64fd122d', 'lean'),
+270041      ('CONTINUACAO050_DEVELOPMENT_20260907_030115_321874/ContinuousModularReconstruction.lean', 29842541, 7547, '17437a44a62ab178ab195d5f087d0697a2c6fa5032c38c034c5916a615f60e91', 'lean'),
+270042      ('CONTINUACAO050_DEVELOPMENT_20260907_030429_545076/ContinuousModularResolvent.lean', 29850088, 8215, '9b129c80adc469e169069be22543192462990dbcb0aeecd8c73710e57e2d2807', 'lean'),
+270043      ('CONTINUACAO051_CLEAN_20260907_034646_061873/Imports051All.lean', 29858303, 119, 'af88c0f3322461dd3a88798928bb9225643dda63e4c788ea0bb4d75d3859e9be', 'lean'),
+270044      ('CONTINUACAO051_DEVELOPMENT_20260907_033757_552638/Imports051All.lean', 29858422, 30, '6fcf8e3fa03b2f1d9e8add12cee7920110cc5b07c3728c4ca49388324597ecde', 'lean'),
+270045      ('CONTINUACAO051_DEVELOPMENT_20260907_033757_552638/OpticalVolterraBalance.lean', 29858452, 9346, '5320db4b57047eb18bec95d38a8b600c95c6046a570ef1a9d4c198e386528730', 'lean'),
+270046      ('CONTINUACAO051_DEVELOPMENT_20260907_033854_031602/OpticalVolterraBalance.lean', 29867798, 9427, '997914df3482f86cedc47015486ca926c9cffced9635458607e3d66f13ccacce', 'lean'),
+270047      ('CONTINUACAO051_DEVELOPMENT_20260907_033914_679721/Imports051All.lean', 29877225, 31, 'c5844a08da295223908c4433ebab92fd3a8b0fbd3c67b5f186f8e47c9b3b9c63', 'lean'),
+270048      ('CONTINUACAO051_DEVELOPMENT_20260907_033914_679721/OpticalRiccatiInvariant.lean', 29877256, 5472, '185822bd5d46f1e572c7433a54f6ab46ead14cc56164c1793c58d91137d7e8ce', 'lean'),
+270049      ('CONTINUACAO051_DEVELOPMENT_20260907_034050_136243/Imports051All.lean', 29882728, 58, '84e8b7642c9f5c77302422257f85564505a779b117c0df5a25ea8b719876e6d3', 'lean'),
+270050      ('CONTINUACAO051_DEVELOPMENT_20260907_034050_136243/OpticalFiniteBalance.lean', 29882786, 9271, '7fab55c2a7c0d10f0b5eaa9a733a88c8412c89ee77fa34b8a37daa7f58206588', 'lean'),
+270051      ('CONTINUACAO051_DEVELOPMENT_20260907_034206_165540/Imports051All.lean', 29892057, 91, '5eddda0dce1c6b902cde32cf772061eb9570c5436077ea0656b14d6e839138c3', 'lean'),
+270052      ('CONTINUACAO051_DEVELOPMENT_20260907_034206_165540/OpticalBalanceControls.lean', 29892148, 4676, '85d27586fcff91104ae760e127c5b95f785dd99a487b4899c6a715e76b1d5de3', 'lean'),
+270053      ('CONTINUACAO051_DEVELOPMENT_20260907_034246_335662/OpticalFiniteBalance.lean', 29896824, 9537, '65c93f03162fbffae2d359a0e5c8a30b1e9fab4e4e73026d0e6fbd10ad33b9e2', 'lean'),
+270054      ('CONTINUACAO052_CLEAN_20260907_043311_769301/Imports052All.lean', 29906361, 116, 'c9325ba70de4b04d40275771f478cf9ad4befcd974e25582279b38a74a349c48', 'lean'),
+270055      ('CONTINUACAO052_DEVELOPMENT_20260907_041158_095987/HorizontalAreaSelection.lean', 29906477, 9176, '31e99c9e0b3c4415ba595b7c94bde0ca297369eb81fa72184efc566ac8b2d5b7', 'lean'),
+270056      ('CONTINUACAO052_DEVELOPMENT_20260907_041158_095987/Imports052All.lean', 29915653, 31, '4fe913125ba6ad97e1a6bc70f8d052597e31e0fdc7dc7f7607907d248b7faeac', 'lean'),
+270057      ('CONTINUACAO052_DEVELOPMENT_20260907_041202_190732/LocalHorizontalPauli.lean', 29915684, 13593, 'ede98879b7471e60bfb3dce949c896dde2a47afb4d5d42452a10de9141e3fb82', 'lean'),
+270058      ('CONTINUACAO052_DEVELOPMENT_20260907_041210_580475/Imports052All.lean', 29929277, 33, 'a3bffd8b080799e00e8578d0fa50b827fdf904ea56996c1048cf84b5c95a497e', 'lean'),
+270059      ('CONTINUACAO052_DEVELOPMENT_20260907_041210_580475/ModularHorizontalRotation.lean', 29929310, 8775, 'c37fd46f8516fde1d5e9c1e55ba36e7d36c77a276e2c9a1431999ef7290e3b99', 'lean'),
+270060      ('CONTINUACAO052_DEVELOPMENT_20260907_041341_476122/Imports052All.lean', 29938085, 28, 'ba47f676f42a1f0b9b1165fb6d65ea34cbebade0b58c813e1ffe14e66eff0a96', 'lean'),
+270061      ('CONTINUACAO052_DEVELOPMENT_20260907_041341_476122/LocalHorizontalPauli.lean', 29938113, 14040, 'ca35dcd36d4794c9685661d36aec799b710516f7ccc2f9293348b4da2f05eab0', 'lean'),
+270062      ('CONTINUACAO052_DEVELOPMENT_20260907_041544_264190/HorizontalAreaSelection.lean', 29952153, 9255, 'e3f0d6a5b125232e5128dfed6f8c7bbbfaca5f950fc265b71c3453d089c2fc9d', 'lean'),
+270063      ('CONTINUACAO052_DEVELOPMENT_20260907_041650_128430/LocalHorizontalPauli.lean', 29961408, 14258, 'e676ae874f04b9cdaffe6cd19a1c921cdbb9ada2ae116a48f4077ac54d01ef90', 'lean'),
+270064      ('CONTINUACAO052_DEVELOPMENT_20260907_042609_430359/QuantumOrbitArea.lean', 29975666, 11782, 'db535c6b0d2a5d0a47e39b6fbbc4a76ba9729fe958fbb9c1fcea1da0fc1b71b7', 'lean'),
+270065      ('CONTINUACAO053_CLEAN_20260907_054322_083933/Imports053All.lean', 29987448, 150, '5ac74c6e1c9c9da246218e562b31a0cd29fe20df6cd0d354398429b949ba83b4', 'lean'),
+270066      ('CONTINUACAO053_DEVELOPMENT_20260907_050708_534555/Imports053All.lean', 29987598, 27, '5ff91fc6f632fc87db4eb1b497856e6cf28c33f7d0bdfffe5a2282bafdaf87ea', 'lean'),
+270067      ('CONTINUACAO053_DEVELOPMENT_20260907_050708_534555/SymplecticPolarizer.lean', 29987625, 8933, 'e6ee00b4cdfdb87a5515a8e78014f193763672aebdb8ca92fbb483b542d9092d', 'lean'),
+270068      ('CONTINUACAO053_DEVELOPMENT_20260907_050842_023922/SymplecticPolarizer.lean', 29996558, 9014, '39afc8a06c5c562dbfacf092b7b16c572983490075b18e7c629b6b24b6c71edc', 'lean'),
+270069      ('CONTINUACAO053_DEVELOPMENT_20260907_050923_564392/HorizonGNSImplementation.lean', 30005572, 15083, 'ddc3195b82d4883b6bbdb93a050c5843fded3ee28d719faf5f1706afc468c79c', 'lean'),
+270070      ('CONTINUACAO053_DEVELOPMENT_20260907_050923_564392/Imports053All.lean', 30020655, 32, '8e70733ac923ad201b8b7fb53e84afe4f685353cbb99ac254e087c9dbaa02d51', 'lean'),
+270071      ('CONTINUACAO053_DEVELOPMENT_20260907_050948_693291/SymplecticPolarizer.lean', 30020687, 9098, 'b3960d3a7f4f6ade7bcf41e074eb3a49216196e51f36d65ee3cf1312df5943d8', 'lean'),
+270072      ('CONTINUACAO053_DEVELOPMENT_20260907_051702_454313/Imports053All.lean', 30029785, 86, 'cc7ba3ffe6241a041fe2ed6a3e5e82ea3ce1a81a315831824cb5eadc111f685e', 'lean'),
+270073      ('CONTINUACAO053_DEVELOPMENT_20260907_051702_454313/TowerStatePolarizer.lean', 30029871, 14888, '4b7a684a8f551b24b9646fd50df19b7e96688d9513c80f8c70437f60bd97563c', 'lean'),
+270074      ('CONTINUACAO053_DEVELOPMENT_20260907_052239_911479/Imports053All.lean', 30044759, 115, 'eaf6d97d616a990209069190e584991ce9f4471dc9f1e783754ca70d16fd8446', 'lean'),
+270075      ('CONTINUACAO053_DEVELOPMENT_20260907_052239_911479/LocalPolarizerWitness.lean', 30044874, 19479, '051c01b2ae89e56ff7397268e4e386e358aaee2f7abab7dce4cff1ff712a6f35', 'lean'),
+270076      ('CONTINUACAO053_DEVELOPMENT_20260907_052952_709409/CovariantAreaCounterexample.lean', 30064353, 14887, '0b77bbd583fd9c95fe00ab59929bace9223a7b2e2fa9e7f2eacc282fc0ba05f9', 'lean'),
+270077      ('CONTINUACAO053_DEVELOPMENT_20260907_053424_898568/CovariantAreaCounterexample.lean', 30079240, 14786, '106fc8bce097be00e186d8b79e4798343d31386bbaea9aed90981a79806753dd', 'lean'),
+270078      ('CONTINUACAO054_CLEAN_20260907_065259_972152/Imports054All.lean', 30094026, 108, 'c61ab9ba2c1604ff1e80daf08ab9a1f4da07889ba37e308bb8e4466ac41a2278', 'lean'),
+270079      ('CONTINUACAO054_DEVELOPMENT_20260907_061540_676305/Imports054All.lean', 30094134, 55, '77bdf84976c09a3ff1e15089eeab1b30b449be6fae51cdafe6690b9eedededcb', 'lean'),
+270080      ('CONTINUACAO054_DEVELOPMENT_20260907_061540_676305/PolarizerCostSeries.lean', 30094189, 6001, 'eed7454b90256e38d03cb525864e1c27c949ec41dbfceeb1d713d94c3f9fd43d', 'lean'),
+270081      ('CONTINUACAO054_DEVELOPMENT_20260907_061540_676305/PolarizerModularCost.lean', 30100190, 9110, '46e856fd321a177af875d6f77ef6b97ceb3fe3d8662a8b2fc0c8d7423fbeb11f', 'lean'),
+270082      ('CONTINUACAO054_DEVELOPMENT_20260907_062032_496609/Imports054All.lean', 30109300, 79, 'd61c85e8b641da117d681afacff4be59b4386363fc462efc45c1f5e23ed49759', 'lean'),
+270083      ('CONTINUACAO054_DEVELOPMENT_20260907_062032_496609/TowerModularCost.lean', 30109379, 16000, '58b1511fbe7f97204032d6288e1210172275b5c23eb6cbbd2bf3b28b22bea7ca', 'lean'),
+270084      ('CONTINUACAO054_DEVELOPMENT_20260907_063137_510024/ModularCostDerivative.lean', 30125379, 14634, '8d6f607ea42ac7aea3c9897b0dc58382ac2714c8db6b6933011b06227306032e', 'lean'),
+270085      ('CONTINUACAO054_DEVELOPMENT_20260907_063137_510024/TowerModularCost.lean', 30140013, 16011, 'f282f41e6217ae7488ed76183795679e0c8c227754c18559d767dea693c7e613', 'lean'),
+270086      ('CONTINUACAO054_DEVELOPMENT_20260907_063409_836360/TowerModularCost.lean', 30156024, 16103, '9833e4de92fde0243fcf5ce8047a56cb63a680fd05ce2fe52b8257b6664b7706', 'lean'),
+270087      ('CONTINUACAO054_DEVELOPMENT_20260907_064507_679916/ModularCostDerivative.lean', 30172127, 16613, '4a53e2341f16f0d7bb4fdb36450ecfb06d1f1d46b3acd227e200cdad1b253cd1', 'lean'),
+270088      ('CONTINUACAO054_DEVELOPMENT_20260907_064748_033593/ModularCostDerivative.lean', 30188740, 16643, '8373e71cf95e4bc3e152be9147ef0a0c5d15c39d64240beb9c4c8ba2326563ed', 'lean'),
+270089      ('CONTINUACAO055_DEVELOPMENT_20260907_073107_381796/Imports055All.lean', 30205383, 31, 'dc3fa51f543b53b1478a72113325c405409b235b39a0f7c7802c61e13a8616b4', 'lean'),
+270090      ('CONTINUACAO055_DEVELOPMENT_20260907_074713_943013/ExchangeMicroscopicDynamics.lean', 30205414, 25112, 'e451437ad4c6424508d3619fd8d52afcbf13dccf4a32bbc478aade64c5d18220', 'lean'),
+270091      ('CONTINUACAO055_DEVELOPMENT_20260907_074713_943013/Imports055All.lean', 30230526, 93, '3af5d1b6ff4a084fdcd23b7e33ccc4c69d77f6afd135644fc4b7ab05460a424c', 'lean'),
+270092      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_153621_527553/FiniteCoordinateMap.lean', 30230619, 12418, '73aec019efa9a8f5e6a9926ec8b5054bd7ada8ede4c38186fee8027a0d41e507', 'lean'),
+270093      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_153621_527553/ImportFinite.lean', 30243037, 27, '9240e7ee8a4b2fcd0f6d969d4a368b595dfa0595a8b91b9da8b543def657287e', 'lean'),
+270094      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_154227_885020/FiniteLeviCivita.lean', 30243064, 8621, '3147b4edaa1f90736b1c10daebf59ba50752a8255f669aa6e4d7f2bb563c6ece', 'lean'),
+270095      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_154227_885020/ImportFinite.lean', 30251685, 24, '9b8a7cc2ee36bc2d6afca1696b9cbe09095a4b896884a868f733ac970183795c', 'lean'),
+270096      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_154818_446112/FiniteCurvatureAlgebra.lean', 30251709, 4386, '7992718812b649e6064cbf07443c5642ffed3e3aac020a7a67e3effcc49775dd', 'lean'),
+270097      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_154818_446112/ImportFinite.lean', 30256095, 30, 'fa11ceed13520b3f1af0b9fc55e759c9b2c523664c80d535955f0d69fddf3f67', 'lean'),
+270098      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_155502_076848/FiniteCurvatureAlgebra.lean', 30256125, 4363, 'cda1477321cc31870a48b6574fb2db01dc4c52bf5cafa2c8742ff543185d1288', 'lean'),
+270099      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_155846_206162/ImportFinite.lean', 30260488, 33, '5ca44efa3cb31ae6c058bec6051ea0b7ab4f24ba2a2b24336fa44c2d008f3a34', 'lean'),
+270100      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160126_115210/FiniteRicciContraction.lean', 30260521, 3470, '79a7c811bd4c0e6c21c3ede200b2699a1e5ac58ebe31d2c8c55a0e793329e169', 'lean'),
+270101      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160126_115210/ImportFinite.lean', 30263991, 30, '31a4c1b529c892ff84b06015bc02c2d18056c2ebede20f5f8aedbbb72a7b5623', 'lean'),
+270102      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160229_361322/FiniteRicciContraction.lean', 30264021, 3482, '577207c00038be6d7f101f76205d15c52423c206ecda1b85ff310c3169906fb4', 'lean'),
+270103      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160405_672798/FiniteRicciContraction.lean', 30267503, 3490, '7e7c1e1674f1d13e4fc5ee44d319e8da23f05e9edcc0a3fd4cf64f06f6970aca', 'lean'),
+270104      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160528_355829/FiniteRicciContraction.lean', 30270993, 3645, '314cb88310543d60f200456e97696894ef7d08476be694d66635ba71ab34af6f', 'lean'),
+270105      ('COORDENADAS_FINITAS_20260909_153310_253904/BUILD_20260909_160816_702038/ImportFinite.lean', 30274638, 32, '10167c02d093b9000a41efb1a0983879fafcad3dd2369b01ef8cc615d2d29ece', 'lean'),
+270106      ('COORDENADAS_FINITAS_20260909_153310_253904/FiniteCoordinateCurvature.lean', 30274670, 8101, '2b172bffdcdce7b7abf7da397cbf693de4707b260cf3145f453af0e234e53a65', 'lean'),
+270107      ('COORDENADAS_FINITAS_20260909_153310_253904/FiniteCurvatureAlgebra.lean', 30282771, 4500, 'b89f04e2f26314fcaeffaa76de5d40b517cc5a1a01546c9172d037d75c785111', 'lean'),
+270108      ('COORDENADAS_FINITAS_20260909_153310_253904/FiniteLeviCivita.lean', 30287271, 8621, 'd52291cde391066d395e5bd1a786cba5a9d09033f21d2d310336d5df71f951f5', 'lean'),
+270109      ('COORDENADAS_FINITAS_20260909_153310_253904/FiniteRicciContraction.lean', 30295892, 3661, '3a03d216e629850988d6e59e1028d8c1b99fbc8fb8195970d34fd3d896291afd', 'lean'),
+270110      ('COPIA_INTEGRADA_20260909_112805_465076/BUILD_TRANSPOSED_20260909_112820_937442/NewModulesAudit.lean', 30299553, 7741, '465b4f1c35dacca046514b0d07d36812fb812bb3a37f6533063abdcaf93da68f', 'lean'),
+270111      ('COPIA_INTEGRADA_20260909_112805_465076/BUILD_TRANSPOSED_20260909_113239_271293/TGL/Audit.lean', 30307294, 321327, 'b6117b5f16aac2ef6d50a52b332c8bc40bd20edf80f5a3f6fdc077537fae3b2c', 'lean'),
+270112      ('COPIA_INTEGRADA_20260909_112805_465076/BUILD_TRANSPOSED_20260909_113239_271293/TGLExt.lean', 30628621, 21883, 'ffa733c5da91fc01023c92046f20a42e5ad9a64d9b1cdea7a34e76494b3b730b', 'lean'),
+270113      ('COPIA_INTEGRADA_20260909_114310_143963/BUILD_TRANSPOSED_20260909_114324_004906/NewModulesAudit.lean', 30650504, 8847, 'c2590ce5a2ea5c9856b79e5b3d52a0bcc4653fc2e7fff565a7d12fe93ca4b343', 'lean'),
+270114      ('COPIA_INTEGRADA_20260909_114310_143963/BUILD_TRANSPOSED_20260909_114324_004906/TGL/Audit.lean', 30659351, 322397, '0203bff3cd9ae9f81430c367ed884078194301adc9d3a033b1d807065977202c', 'lean'),
+270115      ('COPIA_INTEGRADA_20260909_114310_143963/BUILD_TRANSPOSED_20260909_114324_004906/TGLExt.lean', 30981748, 21919, '947d0dda47963c42490be590f84177516f4ef5559f3d2d3681c7bc98811c4eb6', 'lean'),
+270116      ('COPIA_INTEGRADA_20260909_123143_547568/BUILD_TRANSPOSED_20260909_123213_271199/NewModulesAudit.lean', 31003667, 17989, '9ab95998764b4fbc91da37dc45b5b981c0c98d52f7b68600b1005f45d5cdbece', 'lean'),
+270117      ('COPIA_INTEGRADA_20260909_123143_547568/BUILD_TRANSPOSED_20260909_123213_271199/TGL/Audit.lean', 31021656, 331273, '32eb3e08384c398182d19102ffa4b1e132fdb8f9dc4525c7874714c19adda5b2', 'lean'),
+270118      ('COPIA_INTEGRADA_20260909_123143_547568/BUILD_TRANSPOSED_20260909_123213_271199/TGLExt.lean', 31352929, 22185, '010556d6e9ac3f2bbcf4835b53e6bb963c35696f4122775c1181cfff33976a34', 'lean'),
+270119      ('COPIA_INTEGRADA_20260909_134555_358057/BUILD_TRANSPOSED_20260909_134556_437165/NewModulesAudit.lean', 31375114, 33839, '57254a140eb135ad13eae1f478cb29b18a602310ebb4b3e5b1def095c9cd4fc6', 'lean'),
+270120      ('COPIA_INTEGRADA_20260909_134555_358057/BUILD_TRANSPOSED_20260909_134556_437165/TGL/Audit.lean', 31408953, 346553, '78f2dd84e52c8277a9bcb74f9b6a0e874056ba4d72719ac56acd37ed579c6d53', 'lean'),
+270121      ('COPIA_INTEGRADA_20260909_134555_358057/BUILD_TRANSPOSED_20260909_134556_437165/TGLExt.lean', 31755506, 22755, 'e194fa171d160ce068c54a1c9e20ceddb3d0b4df4d4cafdb51bec5a2805ddb3d', 'lean'),
+270122      ('COPIA_INTEGRADA_20260909_150458_780534/BUILD_TRANSPOSED_20260909_150513_725803/NewModulesAudit.lean', 31778261, 49155, '5988495da555ffe2de7b0c17cc7892dd160f4c561a712cdba8135c88251ea105', 'lean'),
+270123      ('COPIA_INTEGRADA_20260909_150458_780534/BUILD_TRANSPOSED_20260909_150513_725803/TGL/Audit.lean', 31827416, 361677, '5201e6862c2e4cb9801a4c1c09553c33ed643f033eb75fa04b1bca144c35ab76', 'lean'),
+270124      ('COPIA_INTEGRADA_20260909_150458_780534/BUILD_TRANSPOSED_20260909_150513_725803/TGLExt.lean', 32189093, 23542, '6e54d4e9d23974400f250da80b746e4232d7d83a91dc0f94f6ab16c5cf9b5678', 'lean'),
+270125      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/CentralScalarPhase.lean', 32212635, 6400, '1eb554d7a3e7aa75f0b5955ab385f823761890ef6e2f1d63b7ce2417822e0ec5', 'lean'),
+270126      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/LocalInteractionCocycle.lean', 32219035, 8789, 'a585d0c11edfefc35394592e53a64f78e35a1542f3d6dbee047b5f3029275d28', 'lean'),
+270127      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/LocalInteractionData.lean', 32227824, 8980, '4a522b7e9abde53262c351667efeac6bcc4e6900716185b525c915eaeaa1a67f', 'lean'),
+270128      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/LocalInteractionDynamics.lean', 32236804, 6355, '18a546a0b790511dd72983d937d2d7ed847ec8c6816755c4bfb3f8daafde9625', 'lean'),
+270129      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/LocalInteractionGenerator.lean', 32243159, 3039, 'db6ca30fe98e7989e5460cbe603af5a4e737314a4db07aae3060e600a34c5c83', 'lean'),
+270130      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/LocalInteractionUniqueness.lean', 32246198, 2600, '7fa27c1ae4579e34bc86e0ef4c5ca9f915809d52d0a45638465af53e8240c064', 'lean'),
+270131      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/NoncommutingLocalWitness.lean', 32248798, 8956, '2eea46a2031d4df8fc566e2a191d510fb93a16aeb8e4773ac2dac88254850b6f', 'lean'),
+270132      ('COPIA_INTEGRADA_20260909_170914_653192/transposed_sources/TGLExt/UnitaryCocycleUniqueness.lean', 32257754, 3504, 'dca6d7f81419f75b8d29c43eaf108ecdc207f0a4b998e2059abf9cbb194abd57', 'lean'),
+270133      ('COPIA_INTEGRADA_20260909_174634_173402/transposed_sources/TGLExt/AngularSelectorIntertwining.lean', 32261258, 8706, '7538ba1b9e471d52cb55ca8a63989f007be125d3647af05b14259dc0d2c1b9fd', 'lean'),
+270134      ('COPIA_INTEGRADA_20260909_174634_173402/transposed_sources/TGLExt/BondLocalityEstimates.lean', 32269964, 11179, '9042739b6687d0b1d4c18fa424aae0bea27af4d89467ef76fbadc0d778d76e2e', 'lean'),
+270135      ('COPIA_INTEGRADA_20260909_174634_173402/transposed_sources/TGLExt/RelativePhaseCharacter.lean', 32281143, 12170, 'bc3edc4b37124dd47c36a58692a8e308ff08775f3cf2e549c3419c0091566338', 'lean'),
+270136      ('COPIA_INTEGRADA_20260909_174634_173402/transposed_sources/TGLExt/SelectorRecordReconstruction.lean', 32293313, 5937, 'a1416a48bc9e947fd1bba44a4c9f97d59928a666f490ec527ce24126f64d2603', 'lean'),
+270137      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/FiniteCommutatorEvolution.lean', 32299250, 8828, 'd3ba111e01d1ef3d5eafbb7017f535e2c14d346953871548dbc999991df5b50a', 'lean'),
+270138      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/MixedGibbsGravitationalBridge.lean', 32308078, 11768, 'cf5f8c60b2fe38a6d8d8f32aba051646ba95f43a7c8929a0a7eea4b35690990b', 'lean'),
+270139      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/MixedQuadraticGibbsResponse.lean', 32319846, 12176, 'ab3ea06ee10b3fc5ae1ae856ec38f4d7caeb1a3018678d3a8011977e60392aed', 'lean'),
+270140      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/ProbeResponseRecord.lean', 32332022, 8803, '8db59c30363c82acbe5e25bd68cb7afb61e806f47936c166bbf08770cf7ce4b8', 'lean'),
+270141      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/SmallTimeLocalDynamics.lean', 32340825, 7487, '954c9835e459379fdd8da049214cb1a14fbdcecf1bda796cb30e20f31abae55f', 'lean'),
+270142      ('COPIA_INTEGRADA_20260909_192248_937671/transposed_sources/TGLExt/TransverseGibbsResponse.lean', 32348312, 11644, '8ccfa84c65c42f02aa2c6042cf5cc1fff4c8033d6a84ae1c2c9b0ea87a4eab68', 'lean'),
+270143      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/CharacterPrefixStability.lean', 32359956, 10613, '9c1c53fb76bd077ca17766ff91d86507db1311f04d1248a83213d3716f00c47d', 'lean'),
+270144      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/FiniteCharacterResolution.lean', 32370569, 3827, 'e708aa16d8d5d25d7a876dc8c988f7d3d81b4bc469a678fb8bfe4778bef40fec', 'lean'),
+270145      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/FiniteResponseErrorBounds.lean', 32374396, 6662, '1f8d422458cf9363ee9f83bd5c929733ab9c253295b7c29cc6c646a61efb6ea0', 'lean'),
+270146      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/GibbsSamplingWindow.lean', 32381058, 4107, '5be78ee0cb89538bd484b9f448b8bb1458675ada4ba086595a2a07beac44e0ce', 'lean'),
+270147      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/MixedGibbsFiniteAccuracy.lean', 32385165, 5765, '1b0cbf8ad17c02dc2d1c1e6ed995f657e78ba9411f15abf1743f29f11bc9ffb4', 'lean'),
+270148      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/RecordCharacterMeshControl.lean', 32390930, 5411, 'b95a2d25f26eee710fa093ffb12ecdf8723bfd95bac74fad62744fadf99c4a87', 'lean'),
+270149      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/SelectedFisherGibbsBridge.lean', 32396341, 6990, '7bb3edf8f680429736fda20e69689b7e488310dac0e09532094e88cfb967cc37', 'lean'),
+270150      ('COPIA_INTEGRADA_20260909_203352_868028/transposed_sources/TGLExt/SelectedFisherLorentzMetric.lean', 32403331, 15368, 'b7d4bf93ed9e41ab9c5211007cbe2057b2446aaee480dc7cd2fef1a72dd911e1', 'lean'),
+270151      ('COPIA_INTEGRADA_20260909_211425_406523/transposed_sources/TGLExt/SignedGibbsCoverage.lean', 32418699, 6494, 'd0995095b99a6dee3fc3cacf70b2b5bd1ebcd111d24769e19dd211b967bc22b1', 'lean'),
+270152      ('COPIA_INTEGRADA_20260909_211425_406523/transposed_sources/TGLExt/SignedGibbsFiniteRecord.lean', 32425193, 1880, '99450a98b5ebf8fcf9bf9bcfd10ab0628e9727b31817db40dc710e56c5108e51', 'lean'),
+270153      ('COVARIANCIA_PREPARACAO_20260909_131114_393260/BUILD_20260909_131143_739517/ImportsRealization.lean', 32427073, 65, '3a979705ce4fc61bcb897fc2d2647eb503630b2ffb5beeda7bda9110085a404a', 'lean'),
+270154      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125134_759801/CurvatureNonlinearVariation.lean', 32427138, 10690, '4112f7cdf049175a080f2d480b222cb5859ba55c43dab7fefa8636553639085b', 'lean'),
+270155      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125134_759801/ImportsRealization.lean', 32437828, 35, 'e714bf112182347e5fdd164cf2f2b6b97ae216b6c7663b18ac43a354d2c0a8a3', 'lean'),
+270156      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125312_596350/CurvatureNonlinearVariation.lean', 32437863, 10955, 'd0d0c5ba034fc064201275424d575a149638bc88caff62ae670a28b9588e0963', 'lean'),
+270157      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125518_180987/CurvatureNonlinearVariation.lean', 32448818, 12635, '49d2ca5afbddc66607e8ea730cadab77998dee66e7a9832b33b44c5c6af684ca', 'lean'),
+270158      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125659_061275/CurvatureNonlinearVariation.lean', 32461453, 12800, '491afcb1ad89f778f301be3576de1e1b5fcf0afb62642f744db7b355cb71bfea', 'lean'),
+270159      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125838_426869/CurvatureNonlinearVariation.lean', 32474253, 12771, 'f0f0f54eb6faca89aa07933a24ba5ead7bc110d6994a33388534fc25e259d464', 'lean'),
+270160      ('CURVED_CONNECTION_20260909_124927_233677/BUILD_20260909_125954_581033/CurvatureNonlinearVariation.lean', 32487024, 13911, 'edc36611d667e4b7dbb0a2e968034d5a70a6d885bd0825baa2c9c424e9128873', 'lean'),
+270161      ('CanonicalModularStationarity.lean', 32500935, 3270, 'ab30fa3e95b03dc3dce78fee1f3e1c589595b5282de3a2244e7c69cd2ee62fd6', 'lean'),
+270162      ('CentralizerContractBridge.lean', 32504205, 1676, 'd15a1ccc6834d9310c496e3849a320cf48ac54113c9b28dd21e73bd54a30690b', 'lean'),
+270163      ('CentralizerDensity.lean', 32505881, 6546, 'edb7a2c8f7e54697e536a3cccbd63fd97cdbad324bd8af141e6633625f23e560', 'lean'),
+270164      ('CentralizerLocal.lean', 32512427, 4680, '3ba5cf4ced55b57de8b2b2e0d7359fd90d9a6ffbd4648675fdf6d554f466193b', 'lean'),
+270165      ('CentralizerPhaseOrbit.lean', 32517107, 8367, 'c1525082b09f0adb445df757d64a046ea0300951f8019a257a24db7df8be2dfc', 'lean'),
+270166      ('ChainFaithful.lean', 32525474, 2249, '7af79164274706fc349180d22eacc578519df50961e794a3b2fdb1342da7a895', 'lean'),
+270167      ('ChainLocality.lean', 32527723, 2391, 'ee6386047ff91f4e19feb43c6a9ccb9dc20a543df5165d5ad80ee86c0fd8de4e', 'lean'),
+270168      ('ChainPrefix.lean', 32530114, 3622, '322200ef716c53841c4b9ac11ee1fe5c0aaecf680eaa424aef71072fd981c370', 'lean'),
+270169      ('ChainSiteFlow.lean', 32533736, 2371, '25c4e40774ec03ea4797fe9e01f239b601309ed7cd83c7c9c4d7749f208d8009', 'lean'),
+270170      ('ChainSiteOperators.lean', 32536107, 3443, 'be138b900499a58cbff2800c0c3bb2247e7c90ca86cbb90e3116d29e6aa9cc2c', 'lean'),
+270171      ('ChainTail.lean', 32539550, 2388, '57a2583c16639d58e55177ea07fe6245227a365ff0e049f888b37f20f14104e7', 'lean'),
+270172      ('ChainTailClosure.lean', 32541938, 1813, '79c1736acb81c72a304d1a774ad281ba3be2372d6a08f60f62aa345f6e22064d', 'lean'),
+270173      ('ChainVolume.lean', 32543751, 2819, '6f8ae171a4aa9210730a233b1980c97c8de405d81e21102d3365e82b47c4dcf9', 'lean'),
+270174      ('ChainVolumePositive.lean', 32546570, 2103, '8918c21dab5338103ebe02cd406afb948ce3c17aaf03737a070f8ed622a116d2', 'lean'),
+270175      ('ClosedModulatorCandidate.lean', 32548673, 4083, 'b23c14b31552b041a666021d20a27627c81eafcd1e080fa83ded8dd736b30cd8', 'lean'),
+270176      ('ClosedTomitaOperator.lean', 32552756, 6570, 'd93a0c0b4ea86d803304c374ba0b2bc599b77e364cd243d136ec1117f94b8851', 'lean'),
+270177      ('CoherentEinsteinBridge.lean', 32559326, 7256, 'b3ae03be9186ae57e2396c3b90d72b92f47b973cc97ee860ba6a1b80f3732a55', 'lean'),
+270178      ('CoherentHeatMatching.lean', 32566582, 6938, 'd30d3839ba996bc488281daea358e86ffcb56035ecf0e0fc877ae5700de52006', 'lean'),
+270179      ('CoherentMatterControls.lean', 32573520, 10974, 'ef691f5980a3c0ddc511c535ba0f93d141452095963d19fc13c9dce6a0b18178', 'lean'),
+270180      ('CoherentScalarStress.lean', 32584494, 3945, '295a7799c6ee26b84657344b7dba4b9dc537da4d49baf0c9c75628e24c9f21ad', 'lean'),
+270181      ('CongruenceScreenIntegration.lean', 32588439, 1955, '30296b142d74ffc9fdd11f4b837470bec4a0339e05dc9d3e9ff05ae2a98dd1bf', 'lean'),
+270182      ('ConstructedClausiusControls.lean', 32590394, 6937, '5f3d290d33090aa3699d8e2a744c70f88e4f995de1d87e270c02062a0cda4e0e', 'lean'),
+270183      ('ConstructedHeatPrimitive.lean', 32597331, 6058, '02aaf7d2bd42e74e03be4590316b53b226ca947c8f3515cd5bd9ae3df6e5a891', 'lean'),
+270184      ('ConstructedHorizonPencil.lean', 32603389, 2404, 'fe72bdca5282d3f31783dcf63cd4fcbc14a9cb6ab6bfb451575134cc42ad6190', 'lean'),
+270185      ('ConstructedNullCongruence.lean', 32605793, 3483, '679c8937c82f37a2a1894d860eed40ee171f031f9130b16c0d7fd3ac82283a91', 'lean'),
+270186      ('ConstructedScreenAtPoint.lean', 32609276, 4466, '1c9f184f1a22b2739d234a39ce1c92a81ccbe74bd1853f0dc95209898a456143', 'lean'),
+270187      ('ContractedBianchi.lean', 32613742, 6529, '2913378dc6646d6d14bad6807c88f7bbd51cb08628359a80ae70cefad366b42f', 'lean'),
+270188      ('CoordinateCurvature.lean', 32620271, 5817, 'b3324eb236b020b26a6660035d2b20b8bf9bdf71d8ad7e0900c62899e7310532', 'lean'),
+270189      ('CoordinateRaychaudhuri.lean', 32626088, 5613, '1fae0f275b2ca9b09f9806a0ed2fb80ef4ec0e674b75d2b142903f41b7da15e2', 'lean'),
+270190      ('CorrelatedUnitaryState.lean', 32631701, 9266, '2d1e7d34247ff4ab794950ff03762e0e65a7efcdde6a663330a37559f37a0aea', 'lean'),
+270191      ('CovariantCurvatureBianchi.lean', 32640967, 9514, 'a4598e59a5e7eae2b9bed3fcff0d152cd52f37f0df7ec4af29ac5e418e9fb729', 'lean'),
+270192      ('CovariantNullPreservation.lean', 32650481, 5926, '348c04fc4c754920557525b92a5910c9173d16e08bd5eaf15e99ff5f05c5304a', 'lean'),
+270193      ('CovariantScalarConservation.lean', 32656407, 5355, '8b48e479208a90a78db00a9662c3434759f7f63c2d3ac1f02b923ad2f055c39e', 'lean'),
+270194      ('CovariantVectorCalculus.lean', 32661762, 5698, 'bb674cbd4d4ec704905000d89b8b4034f84f57a3822a5fcd49fbfe33df4da327', 'lean'),
+270195      ('CovectorStressCalculus.lean', 32667460, 4245, 'f4bb167bc7b43607685170f683984eb757ecd7bcaf8b10be02ca68479b33ed16', 'lean'),
+270196      ('CurvatureControls.lean', 32671705, 6591, '6a1b2f3e80141c0a83e7ef6befe1796cb33aff17f405ce885cb37f0d98cef01c', 'lean'),
+270197      ('CurvatureJetAlgebra.lean', 32678296, 4981, '7e3440db2712bbae0f58b1c2a5133b2c6f5c31c193c2d1017100358911a58f6d', 'lean'),
 ````

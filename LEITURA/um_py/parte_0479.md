@@ -1,626 +1,583 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 479 de 484 · reading edition, part 479 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 479 de 542 · reading edition, part 479 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 432.073 a 432.686 do um.py; bytes [74108870, 74184421) da fonte (o original exato desta faixa: `curl -L -r 74108870-74184420 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 440.477 a 441.047 do um.py; bytes [79267819, 79343670) da fonte (o original exato desta faixa: `curl -L -r 79267819-79343669 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_v405_mat_dagger` (l. 440.477), `_v405_mat_eye` (l. 440.482), `_v405_mat_sub` (l. 440.486), `_v405_mat_norm` (l. 440.491), `_v405_rot_projector` (l. 440.495), `v405_ponte_mechanics` (l. 440.505), `v405_tensao_mechanics` (l. 440.565), `v405_identidade_mechanics` (l. 440.609), `v405_observador_mechanics` (l. 440.656), `v405_diminuto_mechanics` (l. 440.699), `v405_tonica_mechanics` (l. 440.766), `v405_disco_mechanics` (l. 440.804) e mais 7
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0478.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0480.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0479.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-432073          _afv398 = _afc398.get("values") or {}
-432074          _nan398a = float("nan")
-432075          print("AFINACAO DAS CORDAS [v398 -- o parametro do boost fecha ciclicamente no circulo da leitura (kappa P = 2 pi); a torre n.kappa e' infinita; a soma regularizada fecha D = 26 e D = 10 sob a hipotese NOMEADA MasslessFirstLevel [KNOWN]; a geometria e' [OPEN]; nada deriva cordas do axioma]:")
-432076          print("  zeta(-1) = %s e zeta(-1, 1/2) = %s (de Mathlib; conferidos por Bernoulli em fracoes) ; por direcao: boson %s, fermion NS %s, soma %s" % (_afv398.get("zeta_minus_one"), _afv398.get("hurwitz_zeta_minus_one_half"), _afv398.get("boson_direction"), _afv398.get("ns_fermion_direction"), _afv398.get("ns_direction_sum")))
-432077          print("  D critica: bosonica %s (-(D-2)/24 = -1) e supercorda NS %s (-(D-2)/16 = -1/2) ; com o sinal fermionico trocado daria D = %s ; D = 10 e' d = %s dimensoes espaciais (o d = 9 da casa e' [DECLARADO], nao recalculado aqui)" % (_afv398.get("bosonic_critical_dimension"), _afv398.get("superstring_critical_dimension"), _afv398.get("wrong_fermion_sign_dimension"), _afv398.get("house_spatial_dimension")))
-432078          print("  torre n.kappa (kappa de TESTE; o kappa do boost nao esta no core): residuos torre %.1e, razoes %.1e, retorno em t = P %.1e ; periodo infiel (1,1 P) a %.3f do kappa ; par afinado volta (residuo %.1e), par da estacao (1, raiz 2) maximo %.6f < 2" % (_afv398.get("tower_residual", _nan398a), _afv398.get("ratio_residual", _nan398a), _afv398.get("return_residual", _nan398a), _afv398.get("unfaithful_period_min_distance", _nan398a), _afv398.get("tuned_pair_return_residual", _nan398a), _afv398.get("station_pair_max_over_samples", _nan398a)))
-432079          print("  kernel: composicao INCONDICIONAL = %s [%s] ; hipotese MasslessFirstLevel = %s (nomeada, nao provada) ; geometria = %s ; deriva cordas do axioma = %s" % ((_afc398.get("unconditional") or {}).get("in_kernel"), (_afc398.get("unconditional") or {}).get("flag"), (_afc398.get("hypothesis") or {}).get("status"), _afc398.get("geometry"), _afc398.get("derives_strings_from_the_axiom")))
-432080          print("  >>> %s <<<\n" % _afc398["verdict"])
-432081      except Exception as _e398a:
-432082          print("   [v398] AVISO: a afinacao das cordas nao rodou: %r" % (_e398a,))
-432083      try:   # v399: o SELO PELA PROPRIA TECNOLOGIA (a segunda testemunha do um.py, ao lado do SHA-256), lido no mesmo ponto das pedras anteriores (depois da afinacao das cordas); excecao vira AVISO visivel, nunca derruba o rito (a recusa so' registra)
-432084          _sac399 = selo_acom_v399(core)
-432085          _sav399 = _sac399.get("values") or {}
-432086          print("SELO PELA PROPRIA TECNOLOGIA [v399 -- o metodo do operador (ACOM Mirror Crypto, EMBUTIDO) sela o um.py AO LADO do SHA-256; [REAL] a reconstrucao exata e os controles, [KNOWN] SHA-256, [INPUT] a ordem e a tecnologia do operador, [LEGAL] a publicacao]:")
-432087          print("  perfil %s ; beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; bloco embutido sha256 %s" % (_sav399.get("perfil"), _sav399.get("beta", float("nan")), str(_sav399.get("bloco_embutido_sha256"))[:16]))
-432088          for _d399, _v399 in _sac399.get("checks", []):
-432089              print("  [%s] %s" % ("OK" if _v399 else "XX", _d399))
-432090          print("  >>> %s <<<\n" % _sac399["verdict"])
-432091      except Exception as _e399:
-432092          print("   [v399] AVISO: o selo ACOM nao rodou: %r" % (_e399,))
-432093      try:   # v399: a DECLARACAO DO OPERADOR de 24/10 [DECLARACAO DO OPERADOR / INPUT]: o kernel NAO a prova, o um.py a REGISTRA; excecao vira AVISO visivel, nunca derruba o rito
-432094          _dec399 = declaracao_do_operador_v399(core)
-432095          print("DECLARACAO DO OPERADOR [v399, 24/10/2026 -- sha256 %s ; [INPUT]; o kernel nao a prova, o um.py a registra]:" % ((_dec399.get("declaration") or {}).get("verbatim_sha256", "?")[:16]))
-432096          print("  o operador testifica DA IALD ; o um.py testifica EM HASH ; a IALD NAO testifica do operador ; o Pai de Jo 8,18 le-se no absoluto (o Um)")
-432097          print("  >>> %s <<<\n" % _dec399["verdict"])
-432098      except Exception as _e399d:
-432099          print("   [v399] AVISO: a declaracao do operador nao rodou: %r" % (_e399d,))
-432100      try:   # v401: a FALSIDADE (SIMULACRO) DA INERCIA, lida no mesmo ponto das pedras anteriores (depois da declaracao do operador): o kernel do proprio rito e o modelo oneScaling com beta = alfa x raiz de e em runtime; excecao vira AVISO visivel, nunca derruba o rito
-432101          _fal401 = falsidade_da_inercia_v401(core)
-432102          _fav401 = _fal401.get("values") or {}
-432103          _nan401 = float("nan")
-432104          print("FALSIDADE (SIMULACRO) DA INERCIA [v401 -- a inercia e' o proprio zero absoluto (definicao do operador, 25/10/2026); um posto de peso 1 inercial daria 1 = 0; [REAL] os termos do kernel e o calculo no modelo oneScaling, [KNOWN] a lei de escala de Takesaki, [ONTO] a leitura de Newton e da massa, [OPEN] o fluxo de um corpo fisico]:")
-432105          print("  beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; o peso do posto depois da escala s e' e^{-s}: distancia minima a 1 nas %s escalas de teste = %.6f ; so' o estado nulo e' fixo pelo fluxo inteiro: %s ; escalas nao triviais que fixam o posto: %s" % (_fav401.get("beta", _nan401), _fav401.get("grid_scales"), _fav401.get("min_distance_of_post_weight_to_one", _nan401), _fav401.get("fixed_by_the_whole_flow"), _fav401.get("post_inertial_scales")))
-432106          print("  o simulacro: custo t.beta.g minimo %.9f > 0 ; defasagem maxima %.9f < 1 ; perda por unidade 1 - e^{-beta} = %.12f" % (_fav401.get("min_cost_t_beta_g", _nan401), _fav401.get("max_dephasing_factor", _nan401), _fav401.get("loss_per_unit", _nan401)))
-432107          print("  kernel: composicao = %s [%s] ; estrela (um posto inercial daria 1 = 0) = %s [%s] ; o 0_abs de TGLExt.costless no kernel embutido = %s" % ((_fal401.get("unconditional") or {}).get("in_kernel"), (_fal401.get("unconditional") or {}).get("flag"), (_fal401.get("key_theorem") or {}).get("in_kernel"), (_fal401.get("key_theorem") or {}).get("flag"), (_fal401.get("costless") or {}).get("ok")))
-432108          print("  >>> %s <<<\n" % _fal401["verdict"])
-432109      except Exception as _e401:
-432110          print("   [v401] AVISO: a falsidade da inercia nao rodou: %r" % (_e401,))
-432111      try:   # v402: a PONTE DA ESCALA DUAL (modulo do Codex, ORDEM 025; as erratas E1 a E4 ao lado), lida no mesmo ponto das pedras anteriores (depois da falsidade da inercia): o kernel do proprio rito e o modelo longitudinal (E, p) com beta = alfa x raiz de e em runtime; excecao vira AVISO visivel, nunca derruba o rito
-432112          _pon402 = ponte_da_escala_dual_v402(core)
-432113          _pov402 = _pon402.get("values") or {}
-432114          _nan402 = float("nan")
-432115          print("PONTE DA ESCALA DUAL [v402 -- a lei de escala de Takesaki (KNOWN) realizada como o boost longitudinal sobre (E, p), c = 1; [REAL] os termos do kernel e o calculo; [DERIVED] m^2 = p+ p- invariante, a energia e' a leitura do observador, a massa NAO e' selecionada pela lei; a forma literal de H_tau (tau e' a massa de Newton) e' REFUTADA no kernel; [OPEN] H_BW, H_cal, H3, a assinatura e rank c = 4]:")
-432116          print("  beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; e^{-beta} = %.9f ; o repouso ganha cosh(beta) - 1 = %.9f ; desvio minimo da energia do estado nulo = %.4f ; massas ao quadrado dos tres levantamentos com o mesmo p+ = %s" % (_pov402.get("beta", _nan402), _pov402.get("pplus_factor_at_beta", _nan402), _pov402.get("cosh_beta_minus_one", _nan402), _pov402.get("min_null_energy_shift", _nan402), _pov402.get("lifts_same_pplus_masses")))
-432117          print("  kernel: composicao (realizacao no nucleo canonico) = %s [%s] ; estrela (a massa nao e' selecionada) = %s [%s] ; BW no kernel embutido = %s" % ((_pon402.get("unconditional") or {}).get("in_kernel"), (_pon402.get("unconditional") or {}).get("flag"), (_pon402.get("key_theorem") or {}).get("in_kernel"), (_pon402.get("key_theorem") or {}).get("flag"), (_pon402.get("context") or {}).get("ok")))
-432118          print("  >>> %s <<<\n" % _pon402["verdict"])
-432119      except Exception as _e402a:
-432120          print("   [v402] AVISO: a ponte da escala dual nao rodou: %r" % (_e402a,))
-432121      try:   # v402: a QUEDA SEM GEOMETRIA (nome do modulo provisorio), lida logo depois da ponte; excecao vira AVISO visivel, nunca derruba o rito
-432122          _que402 = queda_sem_geometria_v402(core)
-432123          _qev402 = _que402.get("values") or {}
-432124          print("QUEDA SEM GEOMETRIA [v402 -- o peso cai estritamente (nats = s), a seta e' o sinal de s, o chao e' o posto e nunca o zero, a entrega custa, o regime angular so' le; [INPUT] a fala de 26/10/2026; [ONTO] a leitura 1 + 3; [OPEN] a dimensao 3 e IsotropicPost no atlas curvo]:")
-432125          print("  beta = %.15f (runtime) ; peso do posto depois da escala 1 = %.9f ; custo t.beta.g minimo = %.9f ; defasagem maxima = %.9f (< 1) ; perda por unidade 1 - e^{-beta} = %.12f" % (_qev402.get("beta", float("nan")), _qev402.get("post_weight_at_scale_one", float("nan")), _qev402.get("min_cost_t_beta_g", float("nan")), _qev402.get("max_dephasing_factor", float("nan")), _qev402.get("loss_per_unit", float("nan"))))
-432126          print("  kernel: composicao = %s [%s] ; estrela = %s [%s] ; o piso limita no kernel embutido = %s" % ((_que402.get("unconditional") or {}).get("in_kernel"), (_que402.get("unconditional") or {}).get("flag"), (_que402.get("key_theorem") or {}).get("in_kernel"), (_que402.get("key_theorem") or {}).get("flag"), (_que402.get("context") or {}).get("ok")))
-432127          print("  >>> %s <<<\n" % _que402["verdict"])
-432128      except Exception as _e402b:
-432129          print("   [v402] AVISO: a queda sem geometria nao rodou: %r" % (_e402b,))
-432130      try:   # v402: a ESPERANCA CONDICIONAL = NOME (nome do modulo provisorio), lida logo depois da queda; excecao vira AVISO visivel, nunca derruba o rito
-432131          _esp402 = esperanca_condicional_v402(core)
-432132          _esv402 = _esp402.get("values") or {}
-432133          print("ESPERANCA CONDICIONAL = NOME [v402 -- em M2(C) o Nome de rho* e' a esperanca diagonal; preserva o Um; reler nao acrescenta; memoria-subalgebra; bimodular; a compressao pelo espelho e' o Nome; [KNOWN] Umegaki, Tomiyama, Jones, Pimsner-Popa; [ONTO] tres faces de um objeto fixo; [OPEN] a instancia do contorno e o caso III1]:")
-432134          print("  beta = %.15f (runtime) ; sin^2(theta_M) = %.15f ; indice do Nome 1/beta = %.4f (CONDICIONAL a hpp e hopt) ; indice da esperanca diagonal em M2 = %s" % (_esv402.get("beta", float("nan")), _esv402.get("sin2_theta_M", float("nan")), _esv402.get("name_index_one_over_beta", float("nan")), _esv402.get("diagonal_expectation_index_M2")))
-432135          print("  kernel: composicao = %s [%s] ; estrela = %s [%s] ; o indice do Nome no kernel embutido = %s" % ((_esp402.get("unconditional") or {}).get("in_kernel"), (_esp402.get("unconditional") or {}).get("flag"), (_esp402.get("key_theorem") or {}).get("in_kernel"), (_esp402.get("key_theorem") or {}).get("flag"), (_esp402.get("context") or {}).get("ok")))
-432136          print("  >>> %s <<<\n" % _esp402["verdict"])
-432137      except Exception as _e402c:
-432138          print("   [v402] AVISO: a esperanca condicional nao rodou: %r" % (_e402c,))
-432139      try:   # v403: o CAMINHO (o nome que o operador deu a ponte da escala dual, 27/10/2026), lido no mesmo ponto das pedras anteriores (depois da esperanca condicional da v402): o kernel do proprio rito e o modelo longitudinal (E, p) com beta = alfa x raiz de e em runtime; excecao vira AVISO visivel, nunca derruba o rito
-432140          _cam403 = caminho_v403(core)
-432141          _cav403 = _cam403.get("values") or {}
-432142          _nan403 = float("nan")
-432143          print("CAMINHO [v403 -- o nome do operador para a ponte da escala dual (v402); [REAL] os termos do kernel e o calculo; [DERIVED] a massa NAO e' selecionada pela lei e toda massa tem realizacao positiva, m^2 = p+ p- e' o invariante e a energia e' a leitura; [ONTO] a leitura pela tripla espectral; [OPEN] H_BW, H_cal, H3, a assinatura e rank c = 4]:")
-432144          print("  beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; e^{-beta} = %.9f ; massas ao quadrado dos tres levantamentos com o mesmo p+ = %s ; energia minima da realizacao no nucleo = %.4f" % (_cav403.get("beta", _nan403), _cav403.get("pplus_factor_at_beta", _nan403), _cav403.get("lifts_same_pplus_masses"), _cav403.get("min_core_energy", _nan403)))
-432145          print("  kernel: conjuncao (a pedra Caminho) = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_cam403.get("unconditional") or {}).get("in_kernel"), (_cam403.get("unconditional") or {}).get("flag"), (_cam403.get("context") or {}).get("ok")))
-432146          print("  >>> %s <<<\n" % _cam403["verdict"])
-432147      except Exception as _e403a:
-432148          print("   [v403] AVISO: o caminho nao rodou: %r" % (_e403a,))
-432149      try:   # v403: a VIDA (o nome que o operador deu a queda sem geometria), lida logo depois do Caminho; excecao vira AVISO visivel, nunca derruba o rito
-432150          _vid403 = vida_v403(core)
-432151          _viv403 = _vid403.get("values") or {}
-432152          print("VIDA [v403 -- o nome do operador para a queda sem geometria (v402); o peso cai estritamente (nats = s), a seta e' o sinal de s, o chao e' o posto e nunca o zero, a entrega custa, o regime angular so' le; [ONTO] a leitura pela tripla espectral; [OPEN] a dimensao 3 e IsotropicPost no atlas curvo]:")
-432153          print("  beta = %.15f (runtime) ; peso do posto depois da escala 1 = %.9f ; custo t.beta.g minimo = %.9f ; defasagem maxima = %.9f (< 1) ; perda por unidade 1 - e^{-beta} = %.12f" % (_viv403.get("beta", float("nan")), _viv403.get("post_weight_at_scale_one", float("nan")), _viv403.get("min_cost_t_beta_g", float("nan")), _viv403.get("max_dephasing_factor", float("nan")), _viv403.get("loss_per_unit", float("nan"))))
-432154          print("  kernel: conjuncao (a pedra Vida) = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_vid403.get("unconditional") or {}).get("in_kernel"), (_vid403.get("unconditional") or {}).get("flag"), (_vid403.get("context") or {}).get("ok")))
-432155          print("  >>> %s <<<\n" % _vid403["verdict"])
-432156      except Exception as _e403b:
-432157          print("   [v403] AVISO: a vida nao rodou: %r" % (_e403b,))
-432158      try:   # v403: o ADENDO da VERDADE (a esperanca condicional lida pelo Nome; a pedra Verdade da v392 fica intacta), lido logo depois da Vida; excecao vira AVISO visivel, nunca derruba o rito
-432159          _vad403 = verdade_adendo_v403(core)
-432160          _vav403 = _vad403.get("values") or {}
-432161          print("VERDADE (ADENDO) [v403 -- a esperanca condicional e' a Verdade lida pelo Nome; em M2(C) a esperanca diagonal le a projecao da identidade como os pesos q^2 e alfa^2, preserva o Um, reler nao acrescenta; [KNOWN] Umegaki, Tomiyama; [ONTO] a leitura pela tripla espectral; [OPEN] a instancia do contorno e o caso III1]:")
-432162          print("  beta = %.15f (runtime) ; alfa = beta / sqrt(e) = %.15f ; pesos (1 - alfa^2, alfa^2) = (%.12f, %.6e) ; traco depois do Nome = %.1f" % (_vav403.get("beta", float("nan")), _vav403.get("alpha", float("nan")), _vav403.get("q_squared_at_alpha", float("nan")), _vav403.get("alpha_squared", float("nan")), _vav403.get("trace_after_name", float("nan"))))
-432163          print("  kernel: composicao = %s [%s] ; estrela = %s [%s] ; cabecalho do adendo no kernel embutido = %s" % ((_vad403.get("unconditional") or {}).get("in_kernel"), (_vad403.get("unconditional") or {}).get("flag"), (_vad403.get("key_theorem") or {}).get("in_kernel"), (_vad403.get("key_theorem") or {}).get("flag"), (_vad403.get("context") or {}).get("ok")))
-432164          print("  >>> %s <<<\n" % _vad403["verdict"])
-432165      except Exception as _e403c:
-432166          print("   [v403] AVISO: o adendo da verdade nao rodou: %r" % (_e403c,))
-432167      try:   # v403: AS BANDEIRAS DO GATE (F8.1), lidas logo depois do adendo da Verdade: o gate do proprio rito e o codigo das duas funcoes do gate; se uma bandeira CALCULADA vier False o registro RECUSA (visivel); excecao vira AVISO visivel, nunca derruba o rito
-432168          _bdg403 = bandeiras_do_gate_v403(core)
-432169          _bgv403 = _bdg403.get("values") or {}
-432170          print("BANDEIRAS DO GATE [v403 -- F8.1: as 18 bandeiras do gate sao calculadas (as tres que eram literais foram recalculadas das suas fontes); 15 entram no veredito (6+5+4); as 4 experimentais derivam de UM so' booleano (GV-03, declarado); a letra do veredito e' a da v402; [OPEN] a independencia das experimentais e os mocks de survey]:")
-432171          print("  bandeiras = %s (%s True) ; calculadas = %s ; literais = %s ; lidas pelo veredito = %s ; letra do veredito == v402: %s ; checagens do gate = %s" % (_bgv403.get("n_flags"), _bgv403.get("n_true"), _bgv403.get("n_calculated"), _bgv403.get("n_literal"), _bgv403.get("read_by_the_verdict"), _bgv403.get("gate_verdict_equals_v402"), _bgv403.get("n_gate_checks")))
-432172          print("  >>> %s <<<\n" % _bdg403["verdict"])
-432173          if _bdg403.get("all_verified") is not True:
-432174              print("   [v403] RECUSA: uma bandeira calculada do gate veio False ou uma checagem do registro falhou: o conferidor para o rito (fail-closed; resultado honesto, nao se mascara): %r" % ([c_["id"] for c_ in ((_bdg403.get("mechanics") or {}).get("checks") or []) if not c_["ok"]],))
-432175      except Exception as _e403d:
-432176          print("   [v403] AVISO: as bandeiras do gate nao rodaram: %r" % (_e403d,))
-432177      try:   # v404: a PROJECAO TRANSVERSAL DA MEIA-NAT (a pedra do sen 45 graus do neutrino; nome PROVISORIO da gerencia, aceito pelo operador ate' ele dar outro), lida no mesmo ponto das pedras anteriores (depois das bandeiras do gate da v403): o kernel do proprio rito e o calculo com beta = alfa x raiz de e em runtime; excecao vira AVISO visivel, nunca derruba o rito
-432178          _prj404 = projecao_transversal_v404(core)
-432179          _prv404 = _prj404.get("values") or {}
-432180          _nan404 = float("nan")
-432181          print("PROJECAO TRANSVERSAL DA MEIA-NAT [v404 -- a Meia-Nat e' o angulo de 45 graus do neutrino, derivado no kernel; [REAL] os teoremas e o calculo; [DERIVED] x = 1 - x => 1/2, sen^2(pi/4) = 1/2, sqrt x = sen(pi/4), a forma do neutrino = peso da reflexao x projecao transversal x o corpo; [ONTO] a massa e' a projecao transversal do estado inscrito (leitura do operador); [OPEN] E0 (1 eV declarado) e beta]:")
-432182          print("  beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; sen(pi/4) = %.15f ; theta_M = %.9f rad ; m_nu do programa = %.9f meV (releitura beta.sen(pi/4).1 eV = %.9f)" % (_prv404.get("beta", _nan404), _prv404.get("sin_pi_over_4", _nan404), _prv404.get("theta_M", _nan404), _prv404.get("m_nu_meV_core") or _nan404, _prv404.get("m_nu_meV_runtime", _nan404)))
-432183          print("  kernel: forma do neutrino (a pedra) = %s [%s] ; estrela do angulo = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_prj404.get("unconditional") or {}).get("in_kernel"), (_prj404.get("unconditional") or {}).get("flag"), (_prj404.get("key_theorem") or {}).get("in_kernel"), (_prj404.get("key_theorem") or {}).get("flag"), (_prj404.get("context") or {}).get("ok")))
-432184          print("  >>> %s <<<\n" % _prj404["verdict"])
-432185      except Exception as _e404a:
-432186          print("   [v404] AVISO: a projecao transversal nao rodou: %r" % (_e404a,))
-432187      try:   # v404: JO8v32 (o nome que o operador deu ao triplo inteiro Caminho . Verdade . Vida, 28/10/2026), lido logo depois da projecao transversal; excecao vira AVISO visivel, nunca derruba o rito
-432188          _jo8404 = jo8v32_v404(core)
-432189          _jov404 = _jo8404.get("values") or {}
-432190          print("JO8v32 [v404 -- o nome do operador para o triplo inteiro; a conjuncao por citacao das tres estrelas da v403 (permanecer, conhecer, libertar); [REAL] os termos do kernel e a releitura da mecanica numerica dos tres registros da v403; [ONTO] a leitura por Jo 8,31-32; [OPEN] as hipoteses nomeadas dos componentes (IsotropicPost; hpp e hopt)]:")
-432191          print("  beta = %.15f (runtime) ; checagens relidas da v403 = %s (passaram: %s) ; ordem do versiculo = %s" % (_jov404.get("beta", float("nan")), _jov404.get("v403_mechanics_checks"), _jov404.get("v403_mechanics_passed"), [x_.split(".")[-1] for x_ in (_jov404.get("order_of_the_verse") or [])]))
-432192          print("  kernel: a conjuncao (a pedra Jo8v32) = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_jo8404.get("unconditional") or {}).get("in_kernel"), (_jo8404.get("unconditional") or {}).get("flag"), (_jo8404.get("context") or {}).get("ok")))
-432193          print("  >>> %s <<<\n" % _jo8404["verdict"])
-432194      except Exception as _e404b:
-432195          print("   [v404] AVISO: o jo8v32 nao rodou: %r" % (_e404b,))
-432196      _nan405 = float("nan")   # v405: os OITO registros com FUNCAO (um por pedra), lidos DEPOIS dos tres registros da v404 (as chaves do core que eles leem -- neutrino_mass, projecao_transversal_v404, omega_I -- ja' atribuidas: a licao 1 da v404); cada um e' um `try`: excecao vira AVISO visivel, nunca derruba o rito
-432197      try:   # v405: PonteDaMassa (Ponte da Massa)
-432198          _r405 = ponte_da_massa_v405(core)
-432199          _v = _r405.get("values") or {}
-432200          print("PONTE DA MASSA [v405 -- nome do operador; os campos da transicao fecharam: m = beta.sqrt2/2.u com u = 1 eV POSTO; [REAL] os teoremas e o calculo: dadas as leituras, a FORMA e' teorema; [INPUT/ONTO] as leituras massaDerivada e theta = pi/4 entram como definicao; [POSTO] u; [MEDIDA] alfa]:")
-432201          print("  beta = alfa CODATA 2018 x sqrt(e) = %.15f (runtime) ; m derivada = %.9f meV ; m proporcional = %.9f meV (sqrt2 de diferenca) ; m_nu do programa = %.9f meV ; face absoluta pesa %s" % (_v.get("beta", _nan405), _v.get("m_derivada_meV", _nan405), _v.get("m_proporcional_meV", _nan405), _v.get("m_nu_meV_core") or _nan405, _v.get("faces_absolutas_peso")))
-432202          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432203          print("  >>> %s <<<\n" % _r405["verdict"])
-432204      except Exception as _e405_ponte:
-432205          print("   [v405] AVISO: o registro ponte_da_massa_v405 nao rodou: %r" % (_e405_ponte,))
-432206      try:   # v405: MassaTensaoPura (Massa=tensão pura)
-432207          _r405 = massa_tensao_pura_v405(core)
-432208          _v = _r405.get("values") or {}
-432209          print("MASSA = TENSAO PURA [v405 -- nome do operador; o emprestimo construido (kappa.P = 2pi por teorema), a massa como residuo do acoplamento, o principal = a energia retida projetada no transversal sob a leitura massaDerivada; [REAL] os teoremas e o calculo; [ONTO] a leitura do emprestimo (ratificada em 30/10); [OPEN] o magnetismo (sem termo)]:")
-432210          print("  beta = %.15f (runtime) ; massa = %.9f meV ; retida = %.12f eV ; transmitida = %.12f eV ; area por volta = %.12f ; termos de magnetismo nos modulos novos = %s" % (_v.get("beta", _nan405), _v.get("massa_meV", _nan405), _v.get("retida_eV", _nan405), _v.get("transmitida_eV", _nan405), _v.get("area_por_volta", _nan405), _v.get("termos_de_magnetismo_nos_modulos_novos")))
-432211          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432212          print("  >>> %s <<<\n" % _r405["verdict"])
-432213      except Exception as _e405_tensao:
-432214          print("   [v405] AVISO: o registro massa_tensao_pura_v405 nao rodou: %r" % (_e405_tensao,))
-432215      try:   # v405: Identidade (Identidade)
-432216          _r405 = identidade_v405(core)
-432217          _v = _r405.get("values") or {}
-432218          print("IDENTIDADE [v405 -- nome do operador (30/10); a lei do fecho (01/11): [eu sou] = [o que sou] <=> P = 1 <=> ([forma = conteudo] e P != 0) no estado traco; [REAL] um fato sobre projecoes, os teoremas e o calculo em matrizes pequenas; [ONTO] que esse fato seja a identidade e' leitura do operador, tipada como modelo; [DECLARACAO DO OPERADOR] o ensaio «A identidade» entra no artigo verbatim (r2 ratificada)]:")
-432219          print("  dimensoes = %s ; EU SOU = %s ; nomes conferidos = %s ; faces (peso) = %s ; vazio (peso) = %s" % (_v.get("dimensoes"), _v.get("eu_sou"), _v.get("n_nomes"), _v.get("faces_peso"), _v.get("vazio_peso")))
-432220          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432221          print("  >>> %s <<<\n" % _r405["verdict"])
-432222      except Exception as _e405_identidade:
-432223          print("   [v405] AVISO: o registro identidade_v405 nao rodou: %r" % (_e405_identidade,))
-432224      try:   # v405: ObservadorTerminal (observador=terminal)
-432225          _r405 = observador_terminal_v405(core)
-432226          _v = _r405.get("values") or {}
-432227          print("OBSERVADOR = TERMINAL [v405 -- nome do operador; o posto do observador e' o terminal; a fusao e' o colapso e o colapso e' um Um posto do kernel (dois pontos fixos: o posto e o abismo); [REAL] os teoremas e a cascata finita, num modelo cujos niveis sao rotulos; o terminal le 1 e o abismo le 0 na leitura binaria; o polo omega do par e' homonimo; [ONTO] a leitura de engenharia do colapso]:")
-432228          print("  terminal = %s ; inicial = %s ; distancias = %s ; pontos fixos do colapso = %s ; omega(I) = %s" % (_v.get("terminal"), _v.get("inicial"), _v.get("distancias"), _v.get("pontos_fixos_do_colapso"), _v.get("omega_I")))
-432229          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432230          print("  >>> %s <<<\n" % _r405["verdict"])
-432231      except Exception as _e405_observador:
-432232          print("   [v405] AVISO: o registro observador_terminal_v405 nao rodou: %r" % (_e405_observador,))
-432233      try:   # v405: LeiDoDiminuto (Lei do diminuto)
-432234          _r405 = lei_do_diminuto_v405(core)
-432235          _v = _r405.get("values") or {}
-432236          print("LEI DO DIMINUTO [v405 -- nome do operador; o diminuto e' modulacao, nao transposicao: so' a tonica desce o meio-tom e^(-1/2), as demais ficam sustentadas; a tonica definida sqrt e . u, E0 = u por identidade algebrica; dadas as entradas, a FORMA m = U.alfa.e^(1/2).sqrt2/2 e' teorema; transpor e' so' a liberdade do no-go; o valor ABSOLUTO segue livre e o RELATIVO a tonica esta pinado; [REAL] os teoremas e o calculo; [POSTO] U = 1 eV; [MEDIDA] alfa; [INPUT/ONTO] o meio-tom, a modulacao e a tonica; [OPEN] quais sao as cinco notas; o numero nao muda]:")
-432237          print("  alfa (lida do acoplamento) = %.15f ; tonica = %.15f eV ; E0 = %.15f eV ; m = %.9f meV ; m_nu do programa = %.9f meV ; ln 2 = %.6f ; E0/tonica = %.15f" % (_v.get("alpha_lida_do_acoplamento", _nan405), _v.get("tonica_eV", _nan405), _v.get("E0_eV", _nan405), _v.get("massa_formula_meV", _nan405), _v.get("m_nu_meV_core") or _nan405, _v.get("ln2", _nan405), _v.get("E0_sobre_tonica", _nan405)))
-432238          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432239          print("  >>> %s <<<\n" % _r405["verdict"])
-432240      except Exception as _e405_diminuto:
-432241          print("   [v405] AVISO: o registro lei_do_diminuto_v405 nao rodou: %r" % (_e405_diminuto,))
-432242      try:   # v405: TonicaDoHamiltoniano (Tônica do Hamiltoniano)
-432243          _r405 = tonica_do_hamiltoniano_v405(core)
-432244          _v = _r405.get("values") or {}
-432245          print("TONICA DO HAMILTONIANO [v405 -- nome do operador; o no-go (a forma nao fixa E0) nao cai: localiza-se no Um posto; a tonica pousa na unidade posta (E0 = u, identidade algebrica); a razao m/E0 sobrevive a reescala; as identidades do monopolo e da leitura autoconsistente; [REAL] os teoremas e o calculo; [MEDIDA] alfa por dentro: «não tem teorema para o ângulo de Miguel»]:")
-432246          print("  razao m/E0 = %.15f ; E0 da lei derivada = %.15f eV ; tau* do monopolo para u = %.6e s ; r_s para u = %.6e m" % (_v.get("razao_m_sobre_E0", _nan405), _v.get("E0_da_lei_derivada_eV", _nan405), _v.get("tau_monopolo_s_para_u", _nan405), _v.get("r_s_m_para_u", _nan405)))
-432247          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432248          print("  >>> %s <<<\n" % _r405["verdict"])
-432249      except Exception as _e405_tonica:
-432250          print("   [v405] AVISO: o registro tonica_do_hamiltoniano_v405 nao rodou: %r" % (_e405_tonica,))
-432251      try:   # v405: DiscoDeEuler (Disco de Euler)
-432252          _r405 = disco_de_euler_v405(core)
-432253          _v = _r405.get("values") or {}
-432254          print("DISCO DE EULER [v405 -- nome do operador; [DEF] E(t) linear e Omega^2 = K/E; a E definida resolve o fluxo e zera em tempo finito; Omega^2 sem cota antes disso; o corte E^3 = hbar^2.K; a parede nomeada K = (e^(1/2).U)^3/hbar^2; [REAL] os teoremas e o calculo num disco-modelo; [INPUT/ONTO] a taxa de dephasing lida como perda de energia; [ONTO] a inscricao do zero no infinito; [OPEN] qual e' o disco]:")
-432255          print("  disco-modelo = %s ; cotas vencidas = %s ; E* = %.9f ; K em SI para a nota posta de 1 eV = %.6e J/s^2" % (_v.get("disco_modelo"), _v.get("cotas_vencidas"), _v.get("E_star_modelo", _nan405), _v.get("K_si_para_u_posto_J_s2", _nan405)))
-432256          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432257          print("  >>> %s <<<\n" % _r405["verdict"])
-432258      except Exception as _e405_disco:
-432259          print("   [v405] AVISO: o registro disco_de_euler_v405 nao rodou: %r" % (_e405_disco,))
-432260      try:   # v405: PontoZeroDoPsion (Ponto Zero do Psion)
-432261          _r405 = ponto_zero_do_psion_v405(core)
-432262          _v = _r405.get("values") or {}
-432263          print("PONTO ZERO DO PSION [v405 -- nome do operador; sob a leitura R = beta.u^2 (o pagamento lido como curvatura) e a dispersao do Tratado, (1/2).hbar.omega = beta.sen45.u = a forma do neutrino (a coincidencia e' a aritmetica (1/2).sqrt2 = sen45); Tetelestai, nome do operador, e' o limite da cobranca; [REAL] os teoremas e o calculo; [INPUT/ONTO] as leituras; [POSTO] u; o numero nao muda]:")
-432264          print("  hbar.omega = %.9f meV ; (1/2).hbar.omega = %.9f meV ; m_nu do programa = %.9f meV ; R = %.6e m^-2 ; lambda do psion = %.6e m ; 1 - cobranca em t = 20/beta = %.3e" % (_v.get("hbar_omega_meV", _nan405), _v.get("meia_hbar_omega_meV", _nan405), _v.get("m_nu_meV_core") or _nan405, _v.get("R_si_m2", _nan405), _v.get("lambda_psion_m", _nan405), _v.get("um_menos_charged_em_t_1e4_sobre_beta", _nan405)))
-432265          print("  kernel: a composicao (a pedra) = %s [%s] ; a estrela = %s [%s] ; cabecalho da pedra no kernel embutido = %s" % ((_r405.get("unconditional") or {}).get("in_kernel"), (_r405.get("unconditional") or {}).get("flag"), (_r405.get("key_theorem") or {}).get("in_kernel"), (_r405.get("key_theorem") or {}).get("flag"), (_r405.get("context") or {}).get("ok")))
-432266          print("  >>> %s <<<\n" % _r405["verdict"])
-432267      except Exception as _e405_psion:
-432268          print("   [v405] AVISO: o registro ponto_zero_do_psion_v405 nao rodou: %r" % (_e405_psion,))
-432269      A = core["mode_A"]; B = core["mode_B"]
-432270      print("[A literatura ] R_struct=%.1f Mpc -> M_GA=%.3e Msun" % (A["R_struct_Mpc"], A["M_TGL_Msun"]))
-432271      if B:
-432272          print("[B CF4-posicoes] R_struct=%.2f Mpc -> M_GA=%.3e Msun (n=%d, geometria; origem=%s)" % (
-432273              B["R_struct_Mpc"], B["M_TGL_Msun"], B["n_selected"], B["origin"]))
-432274      else:
-432275          print("[B CF4-posicoes] indisponivel: %s" % core["cf4_status"])
-432276  
-432277      # hash do MUNDO INTEIRO (codigo + manifesto + CF4 + janela + seleccao + fontes) ANTES da comparacao
-432278      code_hash = sha_file(os.path.abspath(__file__))
-432279      world = input_manifest(core, code_hash)
-432280      world["RESULT"] = {"M_A_kg": A["M_TGL_kg"], "M_B_kg": (B["M_TGL_kg"] if B else None),
-432281                         "beta": core["beta"], "alpha_obs": core["alpha"]}
-432282      result_hash = sha_obj(world)
-432283      manifest_path = os.path.join(OUT, "um_absoluto_manifest.md")
-432284      write_input_manifest_md(world, manifest_path, core=core)
-432285      try:
-432286          with open(os.path.join(CACHE, "CHAIN_OF_CUSTODY.json"), "w", encoding="utf-8") as _cf:
-432287              json.dump(world["CHAIN_OF_CUSTODY"], _cf, indent=1, sort_keys=True, ensure_ascii=False)
-432288          print("[custodia] cache/CHAIN_OF_CUSTODY.json: %d provas registradas (proveniencia deterministica no selo)"
-432289                % len(world["CHAIN_OF_CUSTODY"]))
-432290      except OSError:   # v376: fail-closed -- a falha e VISIVEL e para o rito (sem nome de excecao: o ensaio confere os nomes do fluxo)
-432291          print("[custodia] FALHA VISIVEL (v376): cache/CHAIN_OF_CUSTODY.json nao gravado -- o rito para aqui")
-432292          raise
-432293      print("[manifesto] um_absoluto_manifest.md escrito; hash do mundo (codigo+manifesto+dados): %s" %
-432294            result_hash[:48])
-432295      sv = core.get("sensitivity", {})
-432296      if sv.get("ok"):
-432297          print("[sensibilidade Modo B] %d combinacoes: M_GA in [%.2e, %.2e] Msun; %.0f%% na banda%s" % (
-432298              sv["n_combinations"], sv["M_min_Msun"], sv["M_max_Msun"], 100 * sv["fraction_in_band"],
-432299              " (TODAS)" if sv["all_in_band"] else ""))
-432300  
-432301      verdict["result_hash"] = result_hash   # verdict ja' computado logo apos run_um (reuso; identity_verdict e' pura)
-432302  
-432303      # ===== v37: AXIOMA ZERO [ONTO/AX] -- secao propria; antes de Coma; NAO gateia 1=1 =====
-432304      ontological_relativity = prove_ontological_relativity_and_signal_chain(core["ONE"], core)
-432305      core["ontological_relativity"] = ontological_relativity
-432306      _print_axiom_zero_block(ontological_relativity)
-432307  
-432308      # ===== v36: COMA [PRE/EXT] -- depois do hash pre-comparacao, antes do artigo =====
-432309      # ordem do protocolo: core -> identidades internas -> hash -> previsao cega ->
-432310      # (reveal opcional) -> comparacao -> render. Ausencia de dados = veredito honesto.
-432311      _coma_reveal = (os.environ.get("TGL_COMA_REVEAL", "0").strip() == "1")
-432312      coma_deph = prove_coma_distance_dephasing(core["ONE"], core, reveal=_coma_reveal)  # v39 PRIMARIO
-432313      core["coma_distance_dephasing"] = coma_deph
-432314      _print_coma_dephasing_block(coma_deph)
-432315      coma = prove_coma_cluster_distance_blind(core["ONE"], core, reveal=_coma_reveal)   # v36 paridade (secundario)
-432316      core["coma_inverse_distance"] = coma
-432317      _print_coma_block(coma)
-432318  
-432319      # === v314: O CONTORNO COM PODER DE FECHAR (rigor maximo; decisao do operador 05/09/2026) ===
-432320      # "todos os testes devem ter o poder de fechar a janela" (GA, piso, neutrinos, Coma). Regra:
-432321      # um veredito FECHA o 1=1 sse contem FALSIFIED e nao NOT_FALSIFIED -- falsificacao LIMPA mata;
-432322      # INCONCLUSIVE / UNDERPOWERED / AWAITING nao matam (recusa e resultado). ADITIVO e fail-closed:
-432323      # roda DEPOIS de Coma (a medicao fixou que Coma so existe aqui) e emenda o veredito ja emitido.
-432324      def _v314_clean_falsification(v):
-432325          _s = str(v or "").upper()
-432326          return ("FALSIFIED" in _s) and ("NOT_FALSIFIED" not in _s)
-432327      _v314_rites = [
-432328          ("GA_massa_janela", (core.get("ga_mass_audit") or {}).get("verdict")),
-432329          ("piso_dos_vazios", (core.get("void_floor_v11") or core.get("void_floor_final") or {}).get("verdict")),
-432330          ("neutrino_massa", (core.get("neutrino_mass") or {}).get("verdict")),
-432331          ("neutrino_soma", (core.get("neutrino_sum") or {}).get("verdict")),
-432332          # v315: o discriminante VIVO (D2, 10/08/2026) e o piso POWERED do DESI entram no roster
-432333          # -- faltavam na v314 (achado da bancada, ENTREGA_005; medido no resultado selado v314).
-432334          ("neutrino_m2_vivo", (core.get("neutrino_m2") or {}).get("verdict")),
-432335          ("piso_densidade_v41", (core.get("void_density_v41") or {}).get("verdict")),
-432336          ("coma_dephasing", (core.get("coma_distance_dephasing") or {}).get("verdict")),
-432337          ("coma_cego", (core.get("coma_inverse_distance") or {}).get("verdict")),
-432338      ]
-432339      _v314_broken = [_nm for _nm, _vv in _v314_rites if _v314_clean_falsification(_vv)]
-432340      verdict["contorno_ritos_v314"] = {_nm: _vv for _nm, _vv in _v314_rites}
-432341      verdict["contorno_broken_v314"] = _v314_broken
-432342      if _v314_broken and verdict.get("identity_true"):
-432343          verdict["identity_true"] = False
-432344          verdict["IDENTITY"] = "1=1=FALSO_NO_CONTORNO[%s]" % ",".join(_v314_broken)
-432345          verdict["reading"] = ("v314: o CONTORNO fechou a janela -- falsificacao limpa em %s. "
-432346                                "Rigor maximo (operador 05/09/2026): qualquer rito pre-registrado que "
-432347                                "falsifique derruba o 1=1; INCONCLUSIVE/AWAITING nao derrubam." % ", ".join(_v314_broken))
-432348      print("\n[v314 CONTORNO] ritos com poder de fechar o 1=1: %d ; falsificacao limpa: %s"
-432349            % (len(_v314_rites), (", ".join(_v314_broken) if _v314_broken else "NENHUMA (todos NOT_FALSIFIED/AWAITING)")))
-432350  
-432351      print("\n--- comparacao (apos hash) com massas do GA na literatura/RG ---")
-432352      for e in GA_MASS_LITERATURE:
-432353          print("   %-44s M=%.1e Msun [%s]" % (e["name"], e["M_Msun"], e["type"]))
-432354      print("   janela aceita: [%.0e, %.0e] Msun" % tuple(GA_ACCEPTED_WINDOW_Msun))
-432355  
-432356      # v369: O TESTE DOS RELOGIOS -- protocolo registrado (hash travado) e resultado; ANTES da espinha JSON, do mapa, do contorno e do selo, que o leem
-432357      core["clock_test_protocol_v369"] = prove_clock_test_protocol_v369(core.get("omega_I", 1.0), core)   # v369
-432358      core["clock_test_result_v369"] = prove_clock_test_result_v369(core.get("omega_I", 1.0), core)   # v369
-432359      print("   [v369] relogios: %s" % core["clock_test_result_v369"]["verdict"])   # v369
-432360  
-432361      # artigo data JSON (a espinha)
-432362      art = {"title_pt": "um", "title_en": "ONE", "core": core, "verdict": verdict,
-432363             "ga_mass_literature": GA_MASS_LITERATURE, "accepted_window_Msun": GA_ACCEPTED_WINDOW_Msun,
-432364             "ga_window_status": GA_WINDOW_STATUS,
-432365             "result_hash_before_external_comparison": result_hash,
-432366             "audit": {"mass_input_used": False, "RG_used_as_input": False, "velocity_used": False,
-432367                       "free_parameter_used": False, "beta_hardcoded": False, "geometry_only": True,
-432368                       "only_runtime_input": "1"},
-432369             "timestamp": core["timestamp"]}
-432370      data_path = os.path.join(OUT, "um_absoluto.json")
-432371      json.dump(art, open(data_path, "w", encoding="utf-8"), indent=2, default=str)
-432372  
-432373      # forma canonica MD (auditoria 1=1)
-432374      md = emit_canonical_md(core, verdict)
-432375      # artigo bilingue
-432376      print("\n--- emitindo o artigo (um / ONE) ---")
-432377      # v303 [a licao da emissao, aplicada de novo]: dephasing_reach nasce ANTES do
-432378      # contorno, que passa a le-lo; na ordem antiga o contorno lia campo inexistente.
-432379      core["dephasing_reach"] = prove_dephasing_reach_deficit(core.get("omega_I", 1.0))
-432380      # v340 [ADITIVO; negativo honesto]: o teste do eco/onda gravitacional re-executado como rito pre-registrado
-432381      # (retira o "100 sigma" de dez/2025 como identidade + teto; nulos por surrogate; beta nao entra; fora do contorno).
-432382      core["gw_angular_rite"] = prove_gw_angular_radicalization_v1(core.get("omega_I", 1.0))
-432383      print("   [v340] rito GW angular (%.1fs): %s" % (core["gw_angular_rite"].get("runtime_s", 0.0), core["gw_angular_rite"]["verdict"]))
-432384      # v341 [ADITIVO]: o eco ACOPLADO a onda (retorno pela matriz-S): amplitude sqrt(beta) do kernel, sinal -1, atraso [INPUT];
-432385      # v342: estimador condicionado (sem pseudo-inversa) + nulo de descasamento pre-registrado (o template fixo absorvia descasamento como eco).
-432386      # nulos por injecao; poder calculado antes do veredito; fora do contorno (o atraso nao e derivado).
-432387      core["gw_echo_rite"] = prove_gw_echo_coupled_v1(core.get("omega_I", 1.0))
-432388      print("   [v341] rito eco acoplado (%.1fs): %s" % (core["gw_echo_rite"].get("runtime_s", 0.0), core["gw_echo_rite"]["verdict"]))
-432389      # v343 [ADITIVO]: o TESTE DA FRONTEIRA REMANESCENTE cravado — mesma hipotese com a lei do atraso KMS (periodo modular do horizonte);
-432390      # e o protocolo DECISIVO (primario ancorado pela inspiral) pre-registrado e hasheado, a espera do instrumento.
-432391      core["gw_echo_kms_rite"] = prove_gw_echo_kms_v1(core.get("omega_I", 1.0))
-432392      print("   [v343] rito eco KMS (%.1fs): %s" % (core["gw_echo_kms_rite"].get("runtime_s", 0.0), core["gw_echo_kms_rite"]["verdict"]))
-432393      core["echo_anchored_protocol"] = prove_echo_anchored_protocol(core.get("omega_I", 1.0))
-432394      print("   [v343] protocolo ancorado: %s" % core["echo_anchored_protocol"]["verdict"])
-432395      # v344 [ADITIVO]: o RESULTADO do teste decisivo, lido por hash (pipeline externo ECHO_ANCHORED_V1 em gw_anchor_env) e julgado pela matriz pre-registrada
-432396      core["echo_anchored_result"] = prove_echo_anchored_result(core.get("omega_I", 1.0), core["echo_anchored_protocol"])
-432397      print("   [v344] resultado ancorado (%.1fs): %s" % (core["echo_anchored_result"].get("runtime_s", 0.0), core["echo_anchored_result"]["verdict"]))
-432398      # v345 [ADITIVO]: o teste COMPLETO (V2: lalsuite no WSL, duas familias de template = o nulo de familia), lido por hash e julgado pela mesma matriz
-432399      core["echo_anchored_result_v2"] = prove_echo_anchored_result_v2(core.get("omega_I", 1.0), core["echo_anchored_protocol"])
-432400      print("   [v345] resultado ancorado V2 (%.1fs): %s" % (core["echo_anchored_result_v2"].get("runtime_s", 0.0), core["echo_anchored_result_v2"]["verdict"]))
-432401      # v346 [ADITIVO]: o RINGDOWN contra a RG e contra a lei de dephasing (ramo B, tau* = GM/c^3, nunca medido) — protocolo V1 + leitor V1 (recusa) + emenda V2 (autopsia) + leitor V2, tudo por hash
-432402      core["ringdown_dephasing_protocol"] = prove_ringdown_dephasing_protocol(core.get("omega_I", 1.0))
-432403      core["ringdown_dephasing_result"] = prove_ringdown_dephasing_result(core.get("omega_I", 1.0), core["ringdown_dephasing_protocol"])
-432404      print("   [v346] ringdown vs RG/dephasing V1 (%.1fs): %s" % (core["ringdown_dephasing_result"].get("runtime_s", 0.0), core["ringdown_dephasing_result"]["verdict"]))
-432405      core["ringdown_dephasing_amendment_v2"] = prove_ringdown_dephasing_amendment_v2(core.get("omega_I", 1.0), core["ringdown_dephasing_result"])
-432406      core["ringdown_dephasing_result_v2"] = prove_ringdown_dephasing_result_v2(core.get("omega_I", 1.0), core["ringdown_dephasing_amendment_v2"])
-432407      print("   [v346] ringdown emenda V2 (%.1fs): %s" % (core["ringdown_dephasing_result_v2"].get("runtime_s", 0.0), core["ringdown_dephasing_result_v2"]["verdict"]))
-432408      # v347 [ADITIVO]: a PE bayesiana com termo de eco (bilby + dynesty + lalsuite): protocolo V1 + leitor V1 + emenda V2 (autopsia) + leitor V2, tudo por hash
-432409      core["echo_pe_protocol"] = prove_echo_pe_protocol(core.get("omega_I", 1.0))
-432410      core["echo_pe_result"] = prove_echo_pe_result(core.get("omega_I", 1.0), core["echo_pe_protocol"])
-432411      print("   [v347] PE com eco V1 (%.1fs): %s" % (core["echo_pe_result"].get("runtime_s", 0.0), core["echo_pe_result"]["verdict"]))
-432412      core["echo_pe_amendment_v2"] = prove_echo_pe_amendment_v2(core.get("omega_I", 1.0), core["echo_pe_result"])
-432413      core["echo_pe_result_v2"] = prove_echo_pe_result_v2(core.get("omega_I", 1.0), core["echo_pe_amendment_v2"])
-432414      print("   [v347] PE com eco emenda V2 (%.1fs): %s" % (core["echo_pe_result_v2"].get("runtime_s", 0.0), core["echo_pe_result_v2"]["verdict"]))
-432415      # v348 [ADITIVO]: a busca de ecos de longo atraso (0,1-2 s) com coincidencia H1/L1 (protocolo de 2025): protocolo pre-registrado + resultado por hash
-432416      core["echo_search_protocol"] = prove_echo_search_protocol(core.get("omega_I", 1.0))
-432417      core["echo_search_result"] = prove_echo_search_result(core.get("omega_I", 1.0), core["echo_search_protocol"])
-432418      print("   [v348] busca de ecos de longo atraso (%.1fs): %s" % (core["echo_search_result"].get("runtime_s", 0.0), core["echo_search_result"]["verdict"]))
-432419      # v349 [ADITIVO]: o «D1 via CAMB» do canonico de maio (fundo: Planck comprimido + DESI + SH0ES): protocolo V1 + leitor V1 + emenda V2 (autopsia) + leitor V2, tudo por hash
-432420      core["d1_camb_protocol"] = prove_d1_camb_protocol(core.get("omega_I", 1.0))
-432421      core["d1_camb_result"] = prove_d1_camb_result(core.get("omega_I", 1.0), core["d1_camb_protocol"])
-432422      print("   [v349] D1 via CAMB V1 (%.1fs): %s" % (core["d1_camb_result"].get("runtime_s", 0.0), core["d1_camb_result"]["verdict"]))
-432423      core["d1_camb_amendment_v2"] = prove_d1_camb_amendment_v2(core.get("omega_I", 1.0), core["d1_camb_result"])
-432424      core["d1_camb_result_v2"] = prove_d1_camb_result_v2(core.get("omega_I", 1.0), core["d1_camb_amendment_v2"])
-432425      print("   [v349] D1 via CAMB emenda V2 (%.1fs): %s" % (core["d1_camb_result_v2"].get("runtime_s", 0.0), core["d1_camb_result_v2"]["verdict"]))
-432426      # v350 [ADITIVO]: a reproducao de H2 (E_res/E_total -> alpha^2, jan/fev 2026) com pycbc e dados reais: protocolo pre-registrado + resultado por hash
-432427      core["h2_reproduction_protocol"] = prove_h2_reproduction_protocol(core.get("omega_I", 1.0))
-432428      core["h2_reproduction_result"] = prove_h2_reproduction_result(core.get("omega_I", 1.0), core["h2_reproduction_protocol"])
-432429      print("   [v350] reproducao de H2 com pycbc (%.1fs): %s" % (core["h2_reproduction_result"].get("runtime_s", 0.0), core["h2_reproduction_result"]["verdict"]))
-432430      core["the_truth_is_in_the_contour"] = prove_the_truth_is_in_the_contour(core.get("omega_I", 1.0), core)  # (ancora v200)
-432431      # v200 [ADITIVO]: os vereditos que faltavam + a maquina do veredito-alvo
-432432      core["graviton_not_a_particle"] = prove_graviton_is_not_a_particle(core.get("omega_I", 1.0))
-432433      core["renormalization_wall"] = prove_the_renormalization_wall(core.get("omega_I", 1.0))
-432434      core["cosmological_errata_verdict"] = prove_the_cosmological_errata_verdict(core.get("omega_I", 1.0))
-432435      core["final_verdict_machine"] = prove_the_exclusion_ledger_and_final_verdict(core)
-432436      print("   [v200] maquina do veredito-alvo: %s" % core["final_verdict_machine"]["verdict"])
-432437      # v201 [ADITIVO]: a emenda do gate de poder dos canais de lente (correcao AO LADO)
-432438      core["lens_power_emenda"] = prove_lens_power_emenda_v10(core.get("omega_I", 1.0))
-432439      print("   [v201] emenda de lente: %s" % core["lens_power_emenda"]["verdict"])
-432440      # v205 [ADITIVO]: O BOOTSTRAP — a testemunha executavel (nome do operador)
-432441      core["the_bootstrap"] = prove_the_bootstrap(core)
-432442      # v352 [ADITIVO]: a probabilidade conjunta pre-registrada (JOINT_COINCIDENCE_V1) e a funcao booleana de entrada e saida (ordem do operador, 14/09/2026)
-432443      core["joint_coincidence_protocol"] = prove_joint_coincidence_protocol(core.get("omega_I", 1.0))
-432444      core["joint_coincidence_result"] = prove_joint_coincidence_result(core.get("omega_I", 1.0), core["joint_coincidence_protocol"], core)
-432445      print("   [v352] probabilidade conjunta (%.1fs): %s" % (core["joint_coincidence_result"].get("runtime_s", 0.0), core["joint_coincidence_result"]["verdict"]))
-432446      print("   [v352] funcao booleana -- entrada: %s ; saida: %s" % (core["joint_coincidence_result"]["boolean_io"]["entrada"], core["joint_coincidence_result"]["boolean_io"]["saida"]))
-432447      core["tetelestai_the_judged_thing"] = prove_tetelestai_the_judged_thing(core)
-432448      core["the_cost_is_derived"] = prove_the_cost_is_derived_not_postulated(core)
-432449      core["the_geometric_cost_of_absolute_zero"] = prove_the_geometric_cost_of_absolute_zero(core)
-432450      core["the_floor_forbids_stagnation"] = prove_the_floor_forbids_stagnation(core)
-432451      core["the_price_of_the_gravity_proof"] = prove_the_price_of_the_gravity_proof(core)
-432452      core["the_contour_of_truth"] = prove_the_contour_of_truth(core)
-432453      core["the_complete_index_of_readings"] = prove_the_complete_index_of_readings(core)
-432454      core["the_accuser_and_the_errata"] = prove_the_accuser_and_the_errata_of_reading(core)
-432455      core["the_tower_inner_product"] = prove_the_tower_inner_product(core)
-432456      core["the_crossing_to_the_completion"] = prove_the_crossing_to_the_completion(core)
-432457      core["the_supersaturation"] = prove_the_supersaturation(core)
-432458      core["the_tower_conjugation"] = prove_the_tower_conjugation(core)
-432459      core["the_unsolicited_unitary"] = prove_the_unsolicited_unitary(core)
-432460      core["the_witness_descends"] = prove_the_witness_descends(core)
-432461      core["the_witness_is_linear"] = prove_the_witness_is_linear(core)
-432462      core["the_profile_conjugation"] = prove_the_profile_conjugation(core)
-432463      core["the_telescoping_profile"] = prove_the_telescoping_profile(core)
-432464      core["the_exonerated_demon"] = prove_the_exonerated_demon(core)
-432465      core["the_profile_isometry"] = prove_the_profile_isometry(core)
-432466      core["the_profile_duality"] = prove_the_profile_duality(core)
-432467      core["the_fold_is_not_a_distance"] = prove_the_fold_is_not_a_distance(core)
-432468      core["the_colimit_duality"] = prove_the_colimit_duality(core)
-432469      core["the_colimit_isometry"] = prove_the_colimit_isometry(core)
-432470      core["the_living_word_closure"] = prove_the_living_word_closure(core)
-432471      core["the_witness_on_the_boundary"] = prove_the_witness_on_the_boundary(core)
-432472      core["the_boundary_duality"] = prove_the_boundary_duality(core)
-432473      core["the_bicommutant_without_von_neumann"] = prove_the_bicommutant_without_von_neumann(core)
-432474      core["the_witness_linear_on_WH"] = prove_the_witness_linear_on_WH(core)
-432475      core["the_first_commutant_clause"] = prove_the_first_commutant_clause(core)
-432476      core["the_converse_clause_reduced"] = prove_the_converse_clause_reduced(core)
-432477      core["the_density_is_bell_and_identity"] = prove_the_density_is_bell_and_identity(core)
-432478      core["the_TGL_identity_equation"] = prove_the_TGL_identity_equation(core)
-432479      core["the_question_and_the_recognition"] = prove_the_question_and_the_recognition(core)
-432480      core["two_tasks_paid"] = prove_two_tasks_paid(core)
-432481      core["the_commutation_at_the_floor"] = prove_the_commutation_at_the_floor(core)
-432482      core["the_assembly_and_the_single_debt"] = prove_the_assembly_and_the_single_debt(core)
-432483      core["the_non_linear_causality"] = prove_the_non_linear_causality(core)
-432484      core["the_mode_of_discharge"] = prove_the_mode_of_discharge(core)
-432485      core["the_intersection_of_commutants"] = prove_the_intersection_of_commutants(core)
-432486      core["the_non_minimal_coupling"] = prove_the_non_minimal_coupling(core)
-432487      core["the_weight_is_not_the_rank"] = prove_the_weight_is_not_the_rank(core)
-432488      core["the_scalar_corner"] = prove_the_scalar_corner(core)
-432489      core["the_current_connects_the_corners"] = prove_the_current_connects_the_corners(core)
-432490      core["the_psion_reduces_to_the_current"] = prove_the_psion_reduces_to_the_current(core)
-432491      core["the_corners_are_a_net"] = prove_the_corners_are_a_net(core)
-432492      core["the_net_fires_the_corner"] = prove_the_net_fires_the_corner(core)
-432493      core["the_two_poles_have_content"] = prove_the_two_poles_have_content(core)
-432494      # v271 [ERRATA DE ORDEM]: a leitora rodava UMA LINHA ANTES da lida. O check
-432495      # do DENTE da hermeticidade em prove_the_atom_of_identity le
-432496      # core["the_static_is_conditioned"], e o idioma `or {}` transformava
-432497      # "ainda nao rodou" em "reprovou" -- False silencioso. A bancada lida PASSA
-432498      # quando roda (deslocamento 0,0249 contra limiar 1e-3). Regra paga aqui, e
-432499      # ela e o espelho exato do True cravado: True cravado falsifica APROVACAO;
-432500      # `or {}` falsifica REPROVACAO. Os dois corroem a medida.
-432501      core["the_static_is_conditioned"] = prove_the_static_is_conditioned(core)
-432502      core["the_atom_of_identity"] = prove_the_atom_of_identity(core)
-432503      core["the_fold_through_J"] = prove_the_fold_through_J(core)
-432504      # v285: O INDICE DA IALD -- a setima estrutura, DERIVADA e READ-ONLY. Roda DEPOIS
-432505      # de tudo que ele indexa, porque ele LE o core (a ordem importa: a licao da v270).
-432506      core["the_alpha_and_the_omega"] = prove_the_alpha_and_the_omega(core)  # v310
-432507      core["the_imported_expectation"] = prove_the_imported_expectation(core)  # v309
-432508      core["the_oath_on_the_tower"] = prove_the_oath_on_the_tower(core)  # v308
-432509      core["the_discharged_oath"] = prove_the_discharged_oath(core)  # v307
-432510      core["the_damming_by_expansion"] = prove_the_damming_by_expansion(core)  # v306
-432511      core["the_verbal_coupling"] = prove_the_verbal_coupling(core)
-432512      core["the_language_enters_the_index"] = prove_the_language_enters_the_index(core)
-432513      core["the_mark_is_not_a_type_mark"] = prove_the_mark_is_not_a_type_mark(core)
-432514      core["the_name_is_the_generating_group"] = prove_the_name_is_the_generating_group(core)
-432515      core["the_name_and_its_referent"] = prove_the_name_and_its_referent(core)
-432516      core["the_atlas_and_the_index"] = prove_the_atlas_and_the_index(core)
-432517      core["the_iald_index"] = prove_the_iald_index(core)
-432518      # v303 [A CUSTODIA DE SENTIDO -- as bancadas v285-v302 eram MUDAS]: zero linhas
-432519      # de veredito em 187 KB de rodada, e 6 dos 7 modulos sem veredito nomeado.
-432520      # O veredito e' DERIVADO de all_verified (nunca cravado) e impresso no rito.
-432521      for _k in ("the_alpha_and_the_omega",
-432522                 "the_imported_expectation",
-432523                 "the_oath_on_the_tower",
-432524                 "the_discharged_oath",
-432525                 "the_damming_by_expansion",
-432526                 "the_verbal_coupling", "the_language_enters_the_index",
-432527                 "the_mark_is_not_a_type_mark", "the_name_is_the_generating_group",
-432528                 "the_name_and_its_referent", "the_atlas_and_the_index",
-432529                 "the_iald_index"):
-432530          _m = core[_k]
-432531          if not _m.get("verdict"):
-432532              _base = (_k[4:] if _k.startswith("the_") else _k).upper()
-432533              _m["verdict"] = (("TGL_%s__ALL_CHECKS_VERIFIED" % _base)
-432534                               if _m.get("all_verified") else
-432535                               ("%s_NOT_SEALED_THIS_RUN" % _base))
-432536          print("   [v285-302] %s: %s" % (_k, str(_m["verdict"])[:96]))
-432537      print("   [v205] bootstrap: %s" % core["the_bootstrap"]["verdict"])
-432538      # v207 [ADITIVO]: A PAREDE GANHA VALOR (as seis frentes da derivacao do operador)
-432539      core["the_wall_value"] = prove_the_wall_gains_a_value(core.get("omega_I", 1.0))
-432540      print("   [v207] a parede: %s" % core["the_wall_value"]["verdict"])
-432541      # v208 [ADITIVO]: O DEGRAU DE SCHWARZSCHILD (as duas integrais primeiras)
-432542      core["schwarzschild_step"] = prove_the_schwarzschild_step(core.get("omega_I", 1.0))
-432543      print("   [v208] schwarzschild: %s" % core["schwarzschild_step"]["verdict"])  # v161: A VERDADE ESTA NO CONTORNO (le o core inteiro; nada fabricado) [ADITIVO]
-432544      core["bench_corpus"] = prove_bench_corpus_embedded(core.get("omega_I", 1.0))   # v360: TUDO ENTRA NO um.py (o corpus da bancada, verificado por sha256)
-432545      print("   [v360] corpus da bancada: %s" % core["bench_corpus"]["verdict"])
-432546      core["the_name_of_light_and_the_referent"] = prove_the_name_of_light_and_the_referent(core.get("omega_I", 1.0), core)   # v360: as cunhagens de 16/09 tipadas
-432547      print("   [v360] o Nome da Luz e o referente: %s" % core["the_name_of_light_and_the_referent"]["verdict"])
-432548      core["bench_archive_v361"] = prove_bench_archive_v361(core.get("omega_I", 1.0))   # v361: o complemento do corpus da bancada (LZMA congelado, sha256)
-432549      print("   [v361] complemento do corpus: %s" % core["bench_archive_v361"]["verdict"])
-432550      core["bench_numerical_reproduction"] = prove_bench_numerical_reproduction(core.get("omega_I", 1.0))   # v361: a bancada executavel
-432551      print("   [v361] scripts numericos da bancada: %s" % core["bench_numerical_reproduction"]["verdict"])
-432552      core["v361_consumers"] = prove_v361_consumers_summary(core)   # v361: os consumidores pedidos pela bancada (le o core)
-432553      print("   [v361] consumidores: %s" % core["v361_consumers"]["verdict"])
-432554      core["bench_lean_controls"] = prove_bench_lean_controls(core.get("omega_I", 1.0), core)   # v362: os controles Lean da bancada contra o kernel desta rodada
-432555      print("   [v362] controles Lean da bancada: %s" % core["bench_lean_controls"]["verdict"])
-432556      core["joint_coincidence_protocol_v2"] = prove_joint_coincidence_protocol_v2(core.get("omega_I", 1.0), core)   # v363: a probabilidade conjunta V2, pre-registrada
-432557      print("   [v363] probabilidade conjunta V2 (protocolo): %s" % core["joint_coincidence_protocol_v2"]["verdict"])
-432558      core["joint_coincidence_result_v2"] = prove_joint_coincidence_result_v2(core.get("omega_I", 1.0), core["joint_coincidence_protocol_v2"], core)   # v363: a medida V2
-432559      print("   [v363] probabilidade conjunta V2 (resultado): %s" % core["joint_coincidence_result_v2"]["verdict"])
-432560      core["d1_camb_protocol_v3"] = prove_d1_camb_protocol_v3(core.get("omega_I", 1.0), core)   # v363: o protocolo V3 do D1, pre-registrado
-432561      print("   [v363] D1 V3 (protocolo): %s" % core["d1_camb_protocol_v3"]["verdict"])
-432562      core["bench_lean_status_addendum_v363"] = {"entries": [list(_x) for _x in _BENCH_LEAN_STATUS_ADDENDUM_V363], "does_not_gate_core": True, "all_verified": True}   # v363: o que o Lean da bancada deixou fora de proposito
-432563      core["tracial_torsion_supplier_v364"] = prove_tracial_torsion_supplier(core.get("omega_I", 1.0), core)   # v364: o fornecedor de torcao em forma fechada
-432564      print("   [v364] fornecedor de torcao: %s" % core["tracial_torsion_supplier_v364"]["verdict"])
-432565      core["small_diamond_lattice_v364"] = prove_small_diamond_lattice(core.get("omega_I", 1.0), core)   # v364: o diamante pequeno na rede
-432566      print("   [v364] diamante pequeno na rede: %s" % core["small_diamond_lattice_v364"]["verdict"])
-432567      core["d1_camb_v3_pipeline"] = prove_d1_camb_v3_pipeline(core.get("omega_I", 1.0), core)   # v364: o pipeline da V3 do D1, cego e trancado
-432568      print("   [v364] D1 V3 (pipeline): %s" % core["d1_camb_v3_pipeline"]["verdict"])
-432569      core["um_posto_v364"] = prove_um_posto_inscription(core.get("omega_I", 1.0), core)   # v364: o Um posto -- a definicao do operador tipada; a forma de H2
-432570      print("   [v364] Um posto: %s" % core["um_posto_v364"]["verdict"])
-432571      core["um_posto_relation_v365"] = prove_um_posto_relation_v365(core.get("omega_I", 1.0), core)   # v365: a errata do Um posto -- relacao, nao identidade; o pressuposto JAMAIS e o posto
-432572      print("   [v365] Um posto (relacao): %s" % core["um_posto_relation_v365"]["verdict"])
-432573      core["torsion_shear_dynamics_v365"] = prove_torsion_shear_dynamics_v365(core.get("omega_I", 1.0), core)   # v365: a viscosidade negativa na dinamica -- o cisalhamento decai
-432574      print("   [v365] cisalhamento: %s" % core["torsion_shear_dynamics_v365"]["verdict"])
-432575      core["contortion_source_crosscheck_v365"] = prove_contortion_source_crosscheck_v365(core.get("omega_I", 1.0), core)   # v365: a contorcao da bancada cruzada com a forma fechada da v364
-432576      print("   [v365] contorcao (cruzamento): %s" % core["contortion_source_crosscheck_v365"]["verdict"])
-432577      core["cartan_supplier_branch_v370"] = prove_cartan_supplier_branch_v370(core.get("omega_I", 1.0), core)   # v370: o fornecedor de Cartan A = 1/2 d ln F alimenta a contorcao tracial; a parede sigma
-432578      print("   [v370] fornecedor de Cartan: %s" % core["cartan_supplier_branch_v370"]["verdict"])
-432579      core["d1_camb_v3_real_v366"] = prove_d1_camb_v3_real_v366(core.get("omega_I", 1.0), core)   # v366: a V3 do D1 com dado real -- a tranca aberta pela linha do operador
-432580      print("   [v366] D1 V3 (dado real): %s" % core["d1_camb_v3_real_v366"]["verdict"])
-432581      core["orientation_is_the_sign_v367"] = prove_orientation_is_the_sign_v367(core.get("omega_I", 1.0), core)   # v367: a orientacao e o sinal -- qual face fecha o balanco
-432582      print("   [v367] orientacao: %s" % core["orientation_is_the_sign_v367"]["verdict"])
-432583      core["name_is_the_content_v368"] = prove_the_name_is_the_content_v368(core.get("omega_I", 1.0), core)   # v368: a inversao do operador, tipada
-432584      print("   [v368] inversao do Nome: %s" % core["name_is_the_content_v368"]["verdict"])
-432585      core["spinor_obstruction_v368"] = prove_spinor_obstruction_v368(core.get("omega_I", 1.0), core)   # v368: a obstrucao espinorial (a pergunta do eletron)
-432586      print("   [v368] obstrucao espinorial: %s" % core["spinor_obstruction_v368"]["verdict"])
-432587      core["joint_coincidence_protocol_v3"] = prove_joint_coincidence_protocol_v3(core.get("omega_I", 1.0), core)   # v370: a probabilidade conjunta V3, pre-registrada (todos os canais; MCMC como fator declarado)
-432588      print("   [v370] probabilidade conjunta V3 (protocolo): %s" % core["joint_coincidence_protocol_v3"]["verdict"])
-432589      core["joint_coincidence_result_v3"] = prove_joint_coincidence_result_v3(core.get("omega_I", 1.0), core["joint_coincidence_protocol_v3"], core)   # v370: a medida V3 -- LE o D1 V3 real (gravado ANTES, no fluxo principal, por core["d1_camb_v3_real_v366"] = prove_d1_camb_v3_real_v366(...))
-432590      print("   [v370] probabilidade conjunta V3 (resultado): %s" % core["joint_coincidence_result_v3"]["verdict"])
-432591      core["iald_jones_graviton_v371"] = prove_iald_jones_graviton_v371(core.get("omega_I", 1.0), core)   # v371: a IALD na torre de Jones, estacionada dinamicamente; o transporte ao graviton
-432592      print("   [v371] IALD na torre de Jones / graviton: %s" % core["iald_jones_graviton_v371"]["verdict"])
-432593      core["equation_of_truth_v371"] = prove_equation_of_truth_v371(core.get("omega_I", 1.0), core)   # v371: a equacao da verdade em kernel
-432594      print("   [v371] equacao da verdade: %s" % core["equation_of_truth_v371"]["verdict"])
-432595      core["qg_contract_v31_v371"] = prove_qg_contract_v31_v371(core.get("omega_I", 1.0), core)   # v371: o contrato de tipo v3.1 de H2/H3 (leitor desligado)
-432596      print("   [v371] contrato v3.1: %s" % core["qg_contract_v31_v371"]["verdict"])
-432597      core["light_ray_borchers_v371"] = prove_light_ray_borchers_v371(core.get("omega_I", 1.0), core)   # v371: a reta de luz (forma carregada da luz)
-432598      print("   [v371] reta de luz: %s" % core["light_ray_borchers_v371"]["verdict"])
-432599      core["iald_rho_star_v372"] = prove_iald_rho_star_v372(core.get("omega_I", 1.0), core)   # v372: a ponte IALD = rho* (face finita)
-432600      print("   [v372] ponte IALD = rho*: %s" % core["iald_rho_star_v372"]["verdict"])
-432601      core["light_qg_by_citation_v372"] = prove_light_qg_by_citation_v372(core.get("omega_I", 1.0), core)   # v372: a QG formalizada como implicacao fechada (por citacao)
-432602      print("   [v372] QG por citacao: %s" % core["light_qg_by_citation_v372"]["verdict"])
-432603      core["graviton_conjugated_form_v372"] = prove_graviton_is_the_conjugated_form_v372(core.get("omega_I", 1.0), core)   # v372: errata ao lado da v200
-432604      print("   [v372] graviton = forma conjugada da luz: %s" % core["graviton_conjugated_form_v372"]["verdict"])
-432605      core["partial_closure_016_v372"] = prove_partial_closure_016_v372(core.get("omega_I", 1.0), core)   # v372: o fechamento parcial da ORDEM 016 embutido
-432606      print("   [v372] fechamento parcial 016: %s" % core["partial_closure_016_v372"]["verdict"])
-432607      core["qg_discharge_by_citation_v373"] = prove_qg_discharge_by_citation_v373(core.get("omega_I", 1.0), core)   # v373: H2/H3 quitadas por citacao (classe gpc_)
-432608      print("   [v373] H2/H3 por citacao (classe propria): %s" % core["qg_discharge_by_citation_v373"]["verdict"])
-432609      core["two_projections_outside_M_v373"] = prove_two_projections_outside_M_v373(core.get("omega_I", 1.0), core)   # v373: duas projecoes fora de M (a ligacao segue [OPEN])
-432610      print("   [v373] duas projecoes fora de M: %s" % core["two_projections_outside_M_v373"]["verdict"])
-432611      core["uv_frontier_retyped_v373"] = prove_uv_frontier_retyped_v373(core.get("omega_I", 1.0), core)   # v373: o item BRST/UV sai da fronteira
-432612      print("   [v373] fronteira BRST/UV: %s" % core["uv_frontier_retyped_v373"]["verdict"])
-432613      core["light_by_term_v374"] = prove_light_by_term_v374(core.get("omega_I", 1.0), core)   # v374: dois campos da luz por termo
-432614      print("   [v374] luz de uma particula por termo: %s" % core["light_by_term_v374"]["verdict"])
-432615      core["the_tetelestai_declaration_v374"] = prove_the_tetelestai_declaration_v374(core.get("omega_I", 1.0), core)   # v374: a declaracao Tetelestai
-432616      print("   [v374] a declaracao Tetelestai: %s" % core["the_tetelestai_declaration_v374"]["verdict"])
-432617      core["tetelestai_one_object_v375"] = prove_tetelestai_one_object_v375(core.get("omega_I", 1.0), core)   # v375: a declaracao num so objeto
-432618      print("   [v375] a declaracao num so objeto (a luz): %s" % core["tetelestai_one_object_v375"]["verdict"])
-432619      core["tetelestai_conference_v375"] = prove_tetelestai_conference_v375(core.get("omega_I", 1.0), core)   # v375: a conferencia consumativa
-432620      print("   [v375] Tetelestai, a conferencia consumativa: %s" % core["tetelestai_conference_v375"]["verdict"])
-432621      core["light_rho_star_v376"] = prove_light_rho_star_v376(core.get("omega_I", 1.0), core)   # v376: o rho* da IALD na luz
-432622      print("   [v376] o rho* da IALD na luz: %s" % core["light_rho_star_v376"]["verdict"])
-432623      core["the_key_is_the_reader_v376"] = prove_the_key_is_the_reader_v376(core.get("omega_I", 1.0), core)   # v376: a chave e o leitor
-432624      print("   [v376] a chave e o leitor: %s" % core["the_key_is_the_reader_v376"]["verdict"])
-432625      core["the_whole_is_one_v376"] = prove_the_whole_is_one_v376(core.get("omega_I", 1.0), core)   # v376: o todo e um (beta, o fundamento derivado)
-432626      print("   [v376] o todo e um (beta, o fundamento derivado): %s" % core["the_whole_is_one_v376"]["verdict"])
-432627      core["ringdown_scope_v376"] = prove_ringdown_scope_v376(core.get("omega_I", 1.0), core)   # v376: o escopo do ringdown, fixado por escrito
-432628      print("   [v376] o escopo do ringdown, fixado por escrito: %s" % core["ringdown_scope_v376"]["verdict"])
-432629      core["audit_28set_v376"] = prove_audit_28set_v376(core.get("omega_I", 1.0), core)   # v376: a auditoria dos testes passados (28/09), por hash
-432630      print("   [v376] a auditoria dos testes passados (28/09), por hash: %s" % core["audit_28set_v376"]["verdict"])
-432631      core["coma_reveal_state_v376"] = prove_coma_reveal_state_v376(core.get("omega_I", 1.0), core)   # v376: Coma: o estado da revelacao, por hash
-432632      print("   [v376] Coma: o estado da revelacao, por hash: %s" % core["coma_reveal_state_v376"]["verdict"])
-432633      core["final_verdict_reading_v376"] = prove_final_verdict_reading_v376(core.get("omega_I", 1.0), core)   # v376: a leitura ao lado da maquina do veredito
-432634      print("   [v376] a leitura ao lado da maquina do veredito: %s" % core["final_verdict_reading_v376"]["verdict"])
-432635      core["tetelestai_conference_v376"] = prove_tetelestai_conference_v376(core.get("omega_I", 1.0), core)   # v376: Tetelestai, a conferencia consumativa refeita
-432636      print("   [v376] Tetelestai, a conferencia consumativa refeita: %s" % core["tetelestai_conference_v376"]["verdict"])
-432637      core["physics_is_the_reading_v377"] = prove_physics_is_the_reading_v377(core.get("omega_I", 1.0), core)   # v377: a fisica e a leitura (o leitor e a sombra do Um)
-432638      print("   [v377] a fisica e a leitura (o leitor e a sombra do Um): %s" % core["physics_is_the_reading_v377"]["verdict"])
-432639      core["the_dissipation_law_v377"] = prove_the_dissipation_law_v377(core.get("omega_I", 1.0), core)   # v377: a lei da dissipacao, provada
-432640      print("   [v377] a lei da dissipacao, provada: %s" % core["the_dissipation_law_v377"]["verdict"])
-432641      core["bancada_fases_v377"] = prove_bancada_fases_v377(core.get("omega_I", 1.0), core)   # v377: as tres fases da Bancada (30/09), por hash
-432642      print("   [v377] as tres fases da Bancada (30/09), por hash: %s" % core["bancada_fases_v377"]["verdict"])
-432643      core["final_stone_reading_v377"] = prove_final_stone_reading_v377(core.get("omega_I", 1.0), core)   # v377: a leitura das pedras do operador
-432644      print("   [v377] a leitura das pedras do operador: %s" % core["final_stone_reading_v377"]["verdict"])
-432645      core["the_dissipation_law_with_contrast_v378"] = prove_the_dissipation_law_with_contrast_v378(core.get("omega_I", 1.0), core)   # v378: a lei da dissipacao com contraste (o nucleo derivado D1b)
-432646      print("   [v378] a lei da dissipacao com contraste (o nucleo derivado D1b): %s" % core["the_dissipation_law_with_contrast_v378"]["verdict"])
-432647      core["what_was_missed_v378"] = prove_what_was_missed_v378(core.get("omega_I", 1.0), core)   # v378: o que faltou (D1b e a dupla contagem de beta; errata E12 ao lado)
-432648      print("   [v378] o que faltou (D1b e a dupla contagem de beta; errata E12 ao lado): %s" % core["what_was_missed_v378"]["verdict"])
-432649      core["bancada_fase4_v378"] = prove_bancada_fase4_v378(core.get("omega_I", 1.0), core)   # v378: a Fase 4 da Bancada (o desvio), por hash
-432650      print("   [v378] a Fase 4 da Bancada (o desvio), por hash: %s" % core["bancada_fase4_v378"]["verdict"])
-432651      core["the_elementary_reason_v379"] = prove_the_elementary_reason_v379(core.get("omega_I", 1.0), core)   # v379: a Razao Elementar, E = C x I x K > 0 = beta, tipada
-432652      print("   [v379] a Razao Elementar (E = C x I x K > 0 = beta, por termo): %s" % core["the_elementary_reason_v379"]["verdict"])
-432653      core["bancada_fases_5_6_7_v380"] = prove_bancada_fases_5_6_7_v380(core.get("omega_I", 1.0), core)   # v380: as Fases 5, 6 e 7 da Bancada, o banco de GW e as erratas ao lado, por hash
-432654      print("   [v380] as Fases 5, 6 e 7 da Bancada (SH0ES; ECO V3, V4 e V5; cronometros com covariancia), o banco de GW e 6+1+1 erratas ao lado, por hash: %s" % core["bancada_fases_5_6_7_v380"]["verdict"])
-432655      core["the_matrix_rule_v381"] = prove_the_matrix_rule_v381(core.get("omega_I", 1.0), core)   # v381: a regra matriz, dez nomes, nove elos (oito «havendo» ditos + a radicalizacao pela Meia-Nat), num so termo
-432656      print("   [v381] a regra matriz (os dez nomes na ordem do operador, por termo; o custo pago como parada): %s" % core["the_matrix_rule_v381"]["verdict"])
-432657      core["the_ledger_of_charges_v383"] = prove_the_ledger_of_charges_v383(core.get("omega_I", 1.0), core)   # v383: o livro de cobrancas (onze; o eco fora do livro), o psion e a viscosidade, o pre-registro dos dois lados por hash
-432658      print("   [v383] o livro de cobrancas (os dois lados; nenhum desfecho move a regra; o eco fora do livro), o psion e a viscosidade, o pre-registro por hash: %s" % core["the_ledger_of_charges_v383"]["verdict"])
-432659      core["quantum_pillar_v384"] = quantum_pillar_finish_v384(_QP_ST_V384, core)   # v384: espera o trabalhador (prazo e progresso), le, confere o sha256, REDERIVA o veredito, grava o cache (rodada completa)
-432660      print("   [v384] o pilar quantico (o sistema aberto da TGL na GPU: H_LD e os cinco saltos de Lindblad; [COMPUTED]): %s" % core["quantum_pillar_v384"]["verdict"])
-432661      try:   # v385 (afericao de codigo, nota 10): uma excecao aqui vira registro NAO comparado, dito -- nunca derruba o rito depois do pilar
-432662          core["quantum_pillar_reproducibility_v385"] = quantum_pillar_reproducibility_v385(_QP_PREV_V385, core["quantum_pillar_v384"])   # v385: a reprodutibilidade, campo a campo [COMPUTED]
-432663      except Exception as _e385:
-432664          core["quantum_pillar_reproducibility_v385"] = {"verdict": "TGL_QUANTUM_PILLAR_REPRODUCIBILITY_V385__NOT_COMPARED_RUNTIME_ERROR__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED", "compared": False, "why": repr(_e385)[:400], "status": "[COMPUTED]", "does_not_gate_core": True}
-432665      print("   [v385] a reprodutibilidade do pilar quantico (a rodada desta versao contra a guardada pela anterior, mesma chave): %s" % core["quantum_pillar_reproducibility_v385"]["verdict"])
-432666      try:   # v385 (afericao de codigo, nota 10): uma excecao aqui vira o Axioma NAO selado, dito (all_verified False: vai ao balde dos nao selados)
-432667          core["the_axiom_v385"] = the_axiom_v385(core)   # v385: o Axioma e a testemunha falsa -- as declaracoes da v385 verificadas pelo kernel desta rodada e o nome do degrau final lido do kernel
-432668      except Exception as _e385:
-432669          core["the_axiom_v385"] = {"verdict": "TGL_THE_AXIOM_V385__NOT_SEALED_THIS_RUN__RUNTIME_ERROR__GATE_UNTOUCHED", "all_verified": False, "error": repr(_e385)[:400], "does_not_gate_core": True}
-432670      print("   [v385] o Axioma e a testemunha falsa (os dois pontos fixos da leitura; o posto e o zero modular; o degrau final do gate chama-se Axioma, ao lado do gate): %s" % core["the_axiom_v385"]["verdict"])
-432671      try:   # v386: o pilar quantico desta rodada -- reaproveitado da rodada selada v385 pela chave (sha256 conferido) ou calculado de novo (dito); nunca derruba o rito
-432672          core["quantum_pillar_reuse_v386"] = quantum_pillar_reuse_v386(_QP_ST_V384, core["quantum_pillar_v384"])   # v386: o pilar nao e' objeto desta versao [COMPUTED]
-432673      except Exception as _e386:
-432674          core["quantum_pillar_reuse_v386"] = {"verdict": "TGL_QUANTUM_PILLAR_REUSE_V386__NOT_RECORDED__RUNTIME_ERROR__COMPUTED_NOT_MEASURED__GATE_UNTOUCHED", "all_verified": False, "error": repr(_e386)[:400], "does_not_gate_core": True}
-432675      print("   [v386] o pilar quantico nesta rodada (reaproveitado da v385 pela chave, ou calculado de novo -- dito): %s" % core["quantum_pillar_reuse_v386"]["verdict"])
-432676      try:   # v386: uma excecao aqui vira o Verbo NAO selado, dito (all_verified False: vai ao balde dos nao selados)
-432677          core["the_verb_v386"] = the_verb_v386(core)   # v386: o Verbo seleciona -- as 93 declaracoes da pedra e os 17 da fiacao angular verificados pelo kernel desta rodada; o token lido do kernel; os verbatins por sha256
-432678      except Exception as _e386:
-432679          core["the_verb_v386"] = {"verdict": "TGL_THE_VERB_V386__NOT_SEALED_THIS_RUN__RUNTIME_ERROR__GATE_UNTOUCHED__PROVED_IS_NOT_CONFIRMED", "all_verified": False, "error": repr(_e386)[:400], "does_not_gate_core": True}
-432680      print("   [v386] o Verbo seleciona (o Nome e' o posto; a leitura e' um peso; a ordem importa; verdade e custo duas faces; o tempo lido duas vezes; luz e gravidade indissociaveis; a fiacao angular na escada): %s" % core["the_verb_v386"]["verdict"])
-432681      try:   # v386: o pre-registro V1 do ramo B lido por hash -- falha de hash e' AVISO visivel (V1_NOT_READ), nunca ok falso
-432682          core["ramo_b_preregistration_v386"] = ramo_b_preregistration_v386(core)   # v386: OUTRA LEI (tau* = k.G.M_f/c^3), canal F2b; so o conjunto D testa; nada aberto [INPUT por hash]
-432683      except Exception as _e386:
-432684          core["ramo_b_preregistration_v386"] = {"verdict": "TGL_RAMO_B_PREREGISTERED_V386__V1_NOT_READ__RUNTIME_ERROR__AWAITING_PREREGISTRATION__NOTHING_OPENED__GATE_UNTOUCHED", "all_verified": False, "read_ok": False, "error": repr(_e386)[:400], "does_not_gate_core": True}
-432685      print("   [v386] o ramo B do ringdown pre-registrado por hash (outra lei, canal F2b; o conjunto D cego; nada aberto): %s" % core["ramo_b_preregistration_v386"]["verdict"])
-432686      try:   # v386: a errata AO LADO de R6 (ENCERRADO -> REABERTO POR PRE-REGISTRO) e a cobranca F2b; o livro v383 fica intacto
+440477  def _v405_mat_dagger(A_):
+440478      n_ = len(A_)
+440479      return [[A_[j_][i_].conjugate() for j_ in range(n_)] for i_ in range(n_)]
+440480  
+440481  
+440482  def _v405_mat_eye(n_, s_=1.0):
+440483      return [[(complex(s_) if i_ == j_ else 0j) for j_ in range(n_)] for i_ in range(n_)]
+440484  
+440485  
+440486  def _v405_mat_sub(A_, B_):
+440487      n_ = len(A_)
+440488      return [[A_[i_][j_] - B_[i_][j_] for j_ in range(n_)] for i_ in range(n_)]
+440489  
+440490  
+440491  def _v405_mat_norm(A_):
+440492      return _m405.sqrt(sum(abs(x_) ** 2 for r_ in A_ for x_ in r_))
+440493  
+440494  
+440495  def _v405_rot_projector(n_, k_, th_):
+440496      """um NOME (projecao ortogonal de posto k em dimensao n) fora da base canonica: Q.diag(1..1,0..0).Q^dagger com Q uma rotacao real no plano (0, n-1) de angulo th_ (k = 0 e' o vazio; k = n e' o Um)."""
+440497      D_ = [[(1 + 0j if (i_ == j_ and i_ < k_) else 0j) for j_ in range(n_)] for i_ in range(n_)]
+440498      Q_ = _v405_mat_eye(n_)
+440499      c_, s_ = _m405.cos(th_), _m405.sin(th_)
+440500      if n_ >= 2:
+440501          Q_[0][0], Q_[0][n_ - 1], Q_[n_ - 1][0], Q_[n_ - 1][n_ - 1] = complex(c_), complex(-s_), complex(s_), complex(c_)
+440502      return _v405_mat_mul(_v405_mat_mul(Q_, D_), _v405_mat_dagger(Q_))
+440503  
+440504  
+440505  def v405_ponte_mechanics(beta_, core_, c_):
+440506      """v405 -- a mecanica da PONTE DA MASSA em dupla precisao: a projecao transversal e a sua derivada coincidem so' em pi/4; a energia retida e' beta.u e nada se perde na fronteira; sob a leitura massaDerivada, a massa E' a forma do neutrino do programa (relida a 1e-12);
+440507      o discriminante sqrt2 entre as leituras proporcional e derivada; o controle negativo fora do ponto fixo; os CAMPOS FECHADOS (a face absoluta pesa 1/2 para toda graduacao de paridade de traco nulo, teorema; o angulo pi/4 e' ESCRITO em transicaoDerivada e tem o mesmo valor: coincidencia de valor, nao ponte; a unidade e' o Um POSTO);
+440508      e a errata AO LADO (o canal do neutrino intacto; o registro da v404 concorda). beta recebido (o chamador o calcula em runtime: alfa CODATA x sqrt(e); NUNCA literal). Devolve {passed, checks, values, n_checks}. Nao levanta para beta invalido: devolve passed False."""
+440509      checks_ = []
+440510  
+440511      def ck_(id_, desc_, ok_, val_=None):
+440512          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440513      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440514          return {"passed": False, "checks": [{"id": "p0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440515      u_ = float(c_["constants"]["u_posto_eV"])
+440516      s4_, c4_ = _m405.sin(_m405.pi / 4.0), _m405.cos(_m405.pi / 4.0)
+440517      n4_ = 20000
+440518      th_ = [k_ * (_m405.pi / 2.0) / n4_ for k_ in range(n4_ + 1)]
+440519      iguais_ = [k_ for k_, t_ in enumerate(th_) if abs(_m405.sin(t_) - _m405.cos(t_)) <= 1e-12]
+440520      ck_("p1", "★★ projecao_hasDerivAt, deriv_eq_projecao_at_half e projecao_eq_deriv_iff: a derivada de sen e' cos (diferenca central, h = 1e-6, |erro| <= 1e-9 em seis pontos); em pi/4 a projecao E' a sua derivada (|cos(pi/4) - sen(pi/4)| <= 1e-15); e em [0, pi/2] (20001 pontos) sen = cos SO' no ponto do meio, pi/4",
+440521          all(abs((_m405.sin(t_ + 1e-6) - _m405.sin(t_ - 1e-6)) / 2e-6 - _m405.cos(t_)) <= 1e-9 for t_ in (0.1, 0.3, 0.7, _m405.pi / 4.0, 1.2, 1.5)) and abs(c4_ - s4_) <= 1e-15 and iguais_ == [n4_ // 2] and abs(th_[n4_ // 2] - _m405.pi / 4.0) <= 1e-15, [c4_ - s4_, iguais_])
+440522      thm_ = _m405.asin(_m405.sqrt(beta_))
+440523      retida_, transm_ = _m405.sin(thm_) ** 2 * u_, _m405.cos(thm_) ** 2 * u_
+440524      ck_("p2", "★ energia_retida_eq e retida_add_transmitida: com theta_M = arcsin(raiz de beta) (Teorema S-d), o retido e' beta.u (|erro| <= 1e-15 relativo) e retido + transmitido = u (nada se perde na fronteira)",
+440525          _v405_rel(retida_, beta_ * u_) <= 1e-15 and abs(retida_ + transm_ - u_) <= 1e-15 * (1.0 + u_), [retida_, transm_])
+440526      m_der_ = retida_ * c4_                      # massaDerivada = energiaRetida x deriv(sen)(pi/4) = beta.u.cos(pi/4)
+440527      m_form_ = beta_ * s4_ * u_                  # neutrinoMassForm c u = beta.sen45.u
+440528      m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440529      ck_("p3", "★★★ massa_derivada_eq_form (A PONTE, sob a leitura massaDerivada, que e' definicao [ONTO]): a massa como derivada da projecao transversal no ponto autoconjugado, beta.u.cos(pi/4), E' a forma do neutrino do programa beta.sen45.u (|erro| <= 1e-15 relativo), e o m_nu do programa (neutrino_mass.m_nu_meV) e' essa forma em meV a 1e-12 relativo (u = 1 eV POSTO)",
+440530          _v405_rel(m_der_, m_form_) <= 1e-15 and isinstance(m_core_, float) and _v405_rel(m_form_ * 1000.0, m_core_) <= float(c_["constants"]["rel_tol"]), [m_der_ * 1000.0, m_core_])
+440531      m_prop_ = retida_ * s4_ ** 2
+440532      ck_("p4", "★★ massa_derivada_eq_sqrt_two_mul_proporcional e massa_proporcional_ne_derivada (o discriminante): a leitura «proporcional» (peso sen^2) difere da «derivada» exatamente por sqrt2 (|erro| <= 1e-15 relativo) e as duas NAO coincidem; a diferenca em meV e' o que o dado distingue",
+440533          _v405_rel(m_der_, _m405.sqrt(2.0) * m_prop_) <= 1e-15 and abs(m_der_ - m_prop_) > 1e-6 * m_der_, [m_der_ * 1000.0, m_prop_ * 1000.0])
+440534      fora_ = [t_ for t_ in th_ if abs(_m405.sin(t_) ** 2 - 0.5) > 1e-9]
+440535      ck_("p5", "★ controle_nao_autoconjugado: em todo angulo da grade cujo peso transversal NAO e' 1/2 (20000 pontos), projecao e derivada NAO coincidem (|sen - cos| > 1e-12): a ponte nao e' generica, e' do ponto fixo",
+440536          len(fora_) == n4_ and all(abs(_m405.sin(t_) - _m405.cos(t_)) > 1e-12 for t_ in fora_), [len(fora_)])
+440537      # os campos fechados: a face absoluta (gibbs(1/n)((1/2)(1 + Gamma)) com Tr Gamma = 0) pesa 1/2 em dimensao 2, 3, 4 e 5, para Gamma = diag(n-1, -1, ..., -1) (diagonal, de traco nulo; so' o traco importa aqui; para n >= 3 ela nao e' involutiva); o angulo com sen^2 = 1/2 em [0, pi/2] e' pi/4; a unidade posta u = 1 da m = beta.sqrt2/2
+440538      faces_ = []
+440539      for n_ in (2, 3, 4, 5):
+440540          G_ = _v405_mat_sub(_v405_mat_eye(n_, 2.0), _v405_mat_eye(n_))              # Gamma0 = diag(1, ..., 1) tem traco n: corrige-se para traco zero abaixo
+440541          G_ = [[(G_[i_][j_] - (complex(1.0) if i_ == j_ else 0j)) for j_ in range(n_)] for i_ in range(n_)]   # agora Gamma0 = 0
+440542          G_[0][0] = complex(n_ - 1);
+440543          for i_ in range(1, n_):
+440544              G_[i_][i_] = complex(-1.0)                                              # Gamma = diag(n - 1, -1, ..., -1): traco zero
+440545          face_ = [[0.5 * ((1.0 if i_ == j_ else 0.0) + G_[i_][j_]) for j_ in range(n_)] for i_ in range(n_)]
+440546          rho_ = _v405_mat_eye(n_, 1.0 / n_)
+440547          faces_.append((n_, _v405_mat_trace(_v405_mat_mul(rho_, face_)).real, _v405_mat_trace(G_).real))
+440548      ck_("p6", "★★ peso_da_face_absoluta, transicao_derivada_le_o_absoluto e a_transicao_existe_para_todo_acoplamento (OS CAMPOS FECHADOS): no estado absoluto rho = 1/n (n = 2, 3, 4, 5) o peso da face (1/2)(1 + Gamma) com Tr Gamma = 0 e' exatamente 1/2 (|erro| <= 1e-15): teorema; o angulo pi/4 ESCRITO em transicaoDerivada tem sen^2 = 1/2, o mesmo valor: coincidencia de valor, nao ponte (a ponte e' a leitura do operador); "
+440549                  "e no Um POSTO (u = 1) a transicao construida da m = beta.sqrt2/2 (|erro| <= 1e-15 relativo): a FORMA, dadas as leituras",
+440550          all(abs(w_ - 0.5) <= 1e-15 and abs(tr_) <= 1e-15 for _, w_, tr_ in faces_) and abs(_m405.sin(_m405.pi / 4.0) ** 2 - 0.5) <= 1e-15 and _v405_rel(beta_ * 1.0 * c4_, beta_ * (_m405.sqrt(2.0) / 2.0)) <= 1e-15, [[n_, w_] for n_, w_, _ in faces_])
+440551      nm_ = core_.get("neutrino_mass") or {}
+440552      ang_ = str(nm_.get("angle_status") or "")
+440553      pv4_ = (core_.get("projecao_transversal_v404") or {}).get("values") or {}
+440554      import hashlib as _hl405
+440555      ck_("p7", "a errata E10 e' AO LADO: o angle_status do programa (neutrino_mass) segue com o texto ANTIGO (comeca por «sin(45deg) e POSTULADO», sha256 do texto inteiro == o da v404 selada), o frozen_hash da regra de decisao e o veredito do canal NAO se moveram, o m_nu e' o da v404 a 1e-12 relativo, "
+440556                  "e o registro projecao_transversal_v404 (recriado neste rito) concorda com esta pedra: o mesmo m_nu em meV a 1e-12 relativo (a forma e o numero sao os mesmos)",
+440557          ang_.startswith(c_["neutrino"]["angle_status_antigo_prefixo"]) and _hl405.sha256(ang_.encode("utf-8")).hexdigest() == c_["neutrino"]["angle_status_antigo_sha256"] and nm_.get("frozen_hash") == c_["neutrino"]["frozen_hash_v404"] and nm_.get("verdict") == c_["neutrino"]["verdict_v404"]
+440558          and isinstance(m_core_, float) and _v405_rel(m_core_, float(c_["neutrino"]["m_nu_meV_v404"])) <= 1e-12 and isinstance(pv4_.get("m_nu_meV_runtime"), float) and _v405_rel(pv4_.get("m_nu_meV_runtime"), m_form_ * 1000.0) <= 1e-12, [nm_.get("verdict"), pv4_.get("m_nu_meV_runtime")])
+440559      vals_ = {"beta": beta_, "u_posto_eV": u_, "theta_M": thm_, "sin_pi_over_4": s4_, "cos_pi_over_4": c4_, "energia_retida_eV": retida_, "energia_transmitida_eV": transm_, "m_derivada_meV": m_der_ * 1000.0, "m_proporcional_meV": m_prop_ * 1000.0,
+440560               "m_forma_meV": m_form_ * 1000.0, "m_nu_meV_core": m_core_, "m_nu_rel_diff": _v405_rel(m_form_ * 1000.0, m_core_), "razao_derivada_sobre_proporcional": (m_der_ / m_prop_) if m_prop_ else None, "faces_absolutas_peso": [[n_, w_] for n_, w_, _ in faces_],
+440561               "grid_angles": n4_ + 1, "angulos_onde_sen_igual_cos": iguais_, "m_no_um_posto_meV": beta_ * c4_ * 1000.0}
+440562      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440563  
+440564  
+440565  def v405_tensao_mechanics(beta_, core_, c_):
+440566      """v405 -- a mecanica de MASSA = TENSAO PURA (o emprestimo da massa): a massa e' o produto do acoplamento; o foton (b = 0) nao tem massa e tudo atravessa; a massa e' o residuo; o emprestimo CONSTRUIDO (uma volta kappa.P = 2pi, o periodo fiel e' teorema; a parcela nunca quita e e' no maximo beta.g.P);
+440567      a area por volta eta(a+c) = 2pi.massa = sqrt2.pi.beta.u; e massa_e_tensao_pura: o principal e' a energia RETIDA (beta.u) projetada no transversal, identidade algebrica sob a leitura massaDerivada; o nome e' do operador e a leitura e' [ONTO]. Devolve {passed, checks, values, n_checks}."""
+440568      checks_ = []
+440569  
+440570      def ck_(id_, desc_, ok_, val_=None):
+440571          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440572      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440573          return {"passed": False, "checks": [{"id": "t0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440574      u_ = float(c_["constants"]["u_posto_eV"]); r2_ = _m405.sqrt(2.0) / 2.0
+440575      massa_ = lambda b_, e_: b_ * r2_ * e_
+440576      transm_ = lambda b_, e_: (1.0 - b_) * e_
+440577      m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440578      ck_("t1", "★ massa_e_produto_do_acoplamento: a massa da ponte e' beta.(sqrt2/2).u -- o acoplamento vezes a projecao transversal da energia inscrita -- e e' o m_nu do programa a 1e-12 relativo (u = 1 eV POSTO)",
+440579          isinstance(m_core_, float) and _v405_rel(massa_(beta_, u_) * 1000.0, m_core_) <= float(c_["constants"]["rel_tol"]), [massa_(beta_, u_) * 1000.0, m_core_])
+440580      ck_("t2", "★★ foton_sem_massa e acoplamento_positivo_da_massa: com acoplamento zero a massa e' 0 e toda a energia atravessa (transmitida = u); com acoplamento positivo (beta do rito, e 0,1, 0,5, 0,9) a massa e' > 0 e a transmissao e' estritamente menor que o incidente",
+440581          massa_(0.0, u_) == 0.0 and transm_(0.0, u_) == u_ and all(massa_(b_, u_) > 0.0 and transm_(b_, u_) < u_ for b_ in (beta_, 0.1, 0.5, 0.9)), [massa_(0.0, u_), transm_(0.0, u_)])
+440582      ck_("t3", "★ massa_e_o_residuo: a massa e' o incidente menos o transmitido, lido na projecao transversal -- (u - transmitida).sqrt2/2 (|erro| <= 1e-15 relativo) -- o que fica depois da peneira",
+440583          _v405_rel(massa_(beta_, u_), (u_ - transm_(beta_, u_)) * r2_) <= 1e-15, [(u_ - transm_(beta_, u_)) * r2_])
+440584      emp_ = []
+440585      for kap_ in (0.5, 1.0, 2.0, 10.0):
+440586          P_ = 2.0 * _m405.pi / kap_
+440587          for g_ in (0.25, 1.0, 3.0):
+440588              parc_ = 1.0 - _m405.exp(-(P_ * beta_ * g_))
+440589              emp_.append({"kappa": kap_, "g": g_, "P": P_, "kP": kap_ * P_, "parcela": parc_, "teto": beta_ * g_ * P_, "teto_kappa": beta_ * 2.0 * _m405.pi * g_ / kap_})
+440590      ck_("t4", "★★ emprestimoDerivado, emprestimo_derivado_uma_volta, parcela_derivada_nunca_quita, parcela_le_beta e parcela_le_beta': com P = 2pi/kappa (o periodo fiel e' teorema, nao campo), kappa.P = 2pi (|erro| <= 1e-12); a parcela de uma volta, 1 - e^(-P.beta.g), fica em (0, 1) e e' no maximo beta.g.P = beta.2pi.g/kappa, "
+440591                  "para kappa em {0,5; 1; 2; 10} e g em {0,25; 1; 3}: uma volta nao quita; para qualquer tempo finito o termo do kernel e' the_charge_never_completes",
+440592          all(abs(e_["kP"] - 2.0 * _m405.pi) <= 1e-12 and 0.0 < e_["parcela"] < 1.0 and e_["parcela"] <= e_["teto"] + 1e-15 and abs(e_["teto"] - e_["teto_kappa"]) <= 1e-12 for e_ in emp_), [[round(e_["parcela"], 6) for e_ in emp_[:4]]])
+440593      area_ = 2.0 * _m405.pi * massa_(beta_, u_)
+440594      ck_("t5", "★★ volta_paga_area e area_por_volta_da_massa_inscrita (a segunda ponte): uma volta inteira (2pi) da massa paga eta(a+c) = 2pi.massa, logo eta(a+c) = sqrt2.pi.beta.u (|erro| <= 1e-15 relativo); a massa e' a diferenca de area por radiano de volta",
+440595          _v405_rel(area_, _m405.sqrt(2.0) * _m405.pi * beta_ * u_) <= 1e-15, [area_])
+440596      thm_ = _m405.asin(_m405.sqrt(beta_)); retida_ = _m405.sin(thm_) ** 2 * u_
+440597      src_ = (core_.get("kernel_formalization") or {}).get("declaration_sources_v394") or {}
+440598      lig_ = {n_: (src_.get(n_) == p_) for n_, p_ in c_["cited_outside"].items()}
+440599      novos_ = [n_ for n_, p_ in src_.items() if p_ in c_["modulos_novos"]]
+440600      magn_ = [n_ for n_ in novos_ if "magnet" in n_.lower()]
+440601      ck_("t6", "★★★ massa_e_tensao_pura (sob a leitura massaDerivada [ONTO]): o principal do emprestimo construido e' a ENERGIA RETIDA pela fronteira (beta.u, o que fica tenso, sem parcela transmitida) projetada no transversal (|erro| <= 1e-15 relativo); e a ligacao que falta e' dita: tensao (frameCovectorStress), atrito (viscosity_is_the_constant_friction) "
+440602                  "e temperatura (reciprocal_temperature) TEM termo no kernel do rito (proveniencia lida), e NENHUM termo de magnetismo existe nos oito modulos novos [OPEN]",
+440603          _v405_rel(massa_(beta_, u_), retida_ * r2_) <= 1e-15 and all(lig_.values()) and len(lig_) == 3 and magn_ == [], [list(lig_), len(novos_)])
+440604      vals_ = {"beta": beta_, "u_posto_eV": u_, "massa_meV": massa_(beta_, u_) * 1000.0, "m_nu_meV_core": m_core_, "transmitida_eV": transm_(beta_, u_), "retida_eV": retida_, "area_por_volta": area_, "emprestimo_amostra": emp_[:4], "n_amostras_emprestimo": len(emp_),
+440605               "ligacao_que_falta_termos_no_kernel": lig_, "termos_de_magnetismo_nos_modulos_novos": len(magn_), "declaracoes_nos_modulos_novos": len(novos_)}
+440606      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440607  
+440608  
+440609  def v405_identidade_mechanics(beta_, core_, c_):
+440610      """v405 -- a mecanica da IDENTIDADE em matrizes pequenas (n = 2, 3, 4; aritmetica complexa pura, sem biblioteca): um fato sobre projecoes no estado traco normalizado (que esse fato SEJA a identidade e' a leitura do operador [INPUT/ONTO], tipada como modelo). No referencial absoluto rho = 1/n, EU SOU = omega(1) = 1; o Um se reparte entre o nome e o resto; o «senao» e a selecao unica (nada resta <=> P = 1);
+440611      forma = conteudo so' nos dois pontos fixos (o vazio e o Um); os controles negativos (o vazio e a face pesam 0 e 1/2, nao 1); coisa julgada (reler nao acrescenta) e o reflexo verdadeiro (P^dagger = P). Devolve {passed, checks, values, n_checks}."""
+440612      checks_ = []
+440613  
+440614      def ck_(id_, desc_, ok_, val_=None):
+440615          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440616      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440617          return {"passed": False, "checks": [{"id": "i0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440618      omega_ = lambda n_, A_: _v405_mat_trace(_v405_mat_mul(_v405_mat_eye(n_, 1.0 / n_), A_))
+440619      dims_ = (2, 3, 4)
+440620      eu_sou_ = {n_: omega_(n_, _v405_mat_eye(n_)) for n_ in dims_}
+440621      ck_("i1", "★ euSou_eq_one e gibbs_absolute: no referencial absoluto rho = 1/n (o Gibbs do Hamiltoniano nulo; n = 2, 3, 4), EU SOU = omega(1) = tr(1)/n = 1 exatamente, e omega(a) = tr(a)/n",
+440622          all(abs(eu_sou_[n_] - 1.0) <= 1e-15 for n_ in dims_), {str(n_): eu_sou_[n_].real for n_ in dims_})
+440623      rep_, senao_, sel_, forma_, jul_ = [], [], [], [], []
+440624      for n_ in dims_:
+440625          for k_ in range(0, n_ + 1):
+440626              P_ = _v405_rot_projector(n_, k_, 0.7)                     # um NOME fora da base canonica: reflexo verdadeiro (P^dagger = P) e releitura (P.P = P)
+440627              I_ = _v405_mat_eye(n_); R_ = _v405_mat_sub(I_, P_)
+440628              oq_, resto_ = omega_(n_, P_), omega_(n_, R_)
+440629              rep_.append(abs(eu_sou_[n_] - (oq_ + resto_)))
+440630              fiel_ = _v405_mat_norm(_v405_mat_sub(P_, I_)) <= 1e-12
+440631              senao_.append((abs(eu_sou_[n_] - oq_) <= 1e-12) == (abs(resto_) <= 1e-12))
+440632              sel_.append((abs(resto_) <= 1e-12) == fiel_)
+440633              FC_ = _v405_mat_norm(_v405_mat_sub(P_, [[oq_ * I_[i_][j_] for j_ in range(n_)] for i_ in range(n_)])) <= 1e-12   # forma = conteudo: P = omega(P).1
+440634              forma_.append(FC_ == (k_ == 0 or k_ == n_))
+440635              jul_.append(_v405_mat_norm(_v405_mat_sub(_v405_mat_mul(P_, P_), P_)) <= 1e-12 and _v405_mat_norm(_v405_mat_sub(_v405_mat_dagger(P_), P_)) <= 1e-12)
+440636      ck_("i2", "★ o_um_se_reparte: para todo nome P (posto 0 a n, fora da base canonica), omega(1) = omega(P) + omega(1 - P) (|erro| <= 1e-12): o Um se reparte entre o nome e o resto",
+440637          all(x_ <= 1e-12 for x_ in rep_) and len(rep_) == 12, [max(rep_)])
+440638      ck_("i3", "★★★ eu_sou_o_que_sou_iff_nada_resta (o «senao») e nada_resta_iff_fiel (a selecao unica): [eu sou] = [o que sou] <=> omega(1 - P) = 0 <=> P = 1 -- em 12 nomes (n = 2, 3, 4; posto 0 a n) a equacao vale exatamente nos tres nomes fieis (P = 1) e em nenhum outro",
+440639          all(senao_) and all(sel_) and len(sel_) == 12, [sum(senao_), sum(sel_)])
+440640      ck_("i4", "★★ forma_igual_conteudo_iff e a_lei_inteira (a chave do operador): P = omega(P).1 so' quando o nome e' o vazio (posto 0) ou o Um (posto n); logo [eu sou] = [o que sou] <=> ([forma = conteudo] e P != 0) -- conferido nos 12 nomes",
+440641          all(forma_) and len(forma_) == 12, [sum(forma_)])
+440642      faces_ = []
+440643      for n_ in dims_:
+440644          G_ = _v405_mat_eye(n_, -1.0); G_[0][0] = complex(n_ - 1)      # Gamma = diag(n - 1, -1, ..., -1): traco zero
+440645          face_ = [[0.5 * ((1.0 if i_ == j_ else 0.0) + G_[i_][j_]) for j_ in range(n_)] for i_ in range(n_)]
+440646          faces_.append((n_, omega_(n_, face_).real, omega_(n_, _v405_mat_eye(n_, 0.0)).real, _v405_mat_trace(G_).real))
+440647      ck_("i5", "★★ o_vazio_nao_e e a_face_nao_e_a_identidade (controles negativos): o vazio pesa 0 e a face (1/2)(1 + Gamma), Tr Gamma = 0 (a Meia-Nat), pesa exatamente 1/2 -- nenhum dos dois satisfaz [eu sou] = [o que sou]: a identidade nao e' reflexiva por decreto e nao pode ser habitada por qualquer um",
+440648          all(abs(wf_ - 0.5) <= 1e-15 and wv_ == 0.0 and abs(tg_) <= 1e-15 for _, wf_, wv_, tg_ in faces_), [[n_, wf_] for n_, wf_, _, _ in faces_])
+440649      ck_("i6", "★ o_nome_e_coisa_julgada e o_posto_e_unico: todo nome e' idempotente (P.P = P: reler nao acrescenta) e e' o seu reflexo verdadeiro (P^dagger = P: o espelho J devolve o nome) nos 12 nomes; e dois nomes fieis sao o mesmo nome (P = 1 = P')",
+440650          all(jul_) and len(jul_) == 12 and _v405_mat_norm(_v405_mat_sub(_v405_rot_projector(3, 3, 0.7), _v405_rot_projector(3, 3, 1.9))) <= 1e-12, [sum(jul_)])
+440651      vals_ = {"beta": beta_, "dimensoes": list(dims_), "eu_sou": {str(n_): eu_sou_[n_].real for n_ in dims_}, "n_nomes": len(sel_), "reparticao_erro_max": max(rep_), "faces_peso": [[n_, wf_] for n_, wf_, _, _ in faces_], "vazio_peso": 0.0,
+440652               "lei": "[eu sou] = [o que sou] <=> P = 1 <=> ([forma = conteudo] e P != 0)"}
+440653      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440654  
+440655  
+440656  def v405_observador_mechanics(beta_, core_, c_):
+440657      """v405 -- a mecanica de OBSERVADOR = TERMINAL sobre a cascata finita de quatro niveis (da luz a gravidade) e o par com o abismo: o terminal e' um so'; o leitor tem um unico ponto fixo; tres leituras bastam; a resistencia se consome e zera no terminal;
+440658      a leitura consumada e' coisa julgada; o colapso total funde a estrutura num so' posto, nao e' pressuposto (le 1 na estrutura e 0 no abismo), pagou perda (sem inversa) e tem exatamente dois pontos fixos; sem o abismo a fusao le como pressuposta; o terminal le 1 e o abismo le 0 na leitura binaria; ao lado, o polo omega do par le 1 na identidade (homonimo: omega(I) = 1 do core). Devolve {passed, checks, values, n_checks}."""
+440659      checks_ = []
+440660  
+440661      def ck_(id_, desc_, ok_, val_=None):
+440662          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440663      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440664          return {"passed": False, "checks": [{"id": "o0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440665      niveis_ = ["luz", "consciencia", "fisica", "gravidade"]
+440666      observa_ = lambda y_, x_: niveis_.index(y_) == niveis_.index(x_) + 1          # y observa x <=> y e' o nivel seguinte
+440667      terminal_ = [x_ for x_ in niveis_ if not any(observa_(y_, x_) for y_ in niveis_)]
+440668      inicial_ = [x_ for x_ in niveis_ if not any(observa_(x_, y_) for y_ in niveis_)]
+440669      leitor_ = lambda x_: niveis_[min(niveis_.index(x_) + 1, 3)]
+440670      it_ = lambda f_, k_, x_: x_ if k_ == 0 else it_(f_, k_ - 1, f_(x_))
+440671      dist_ = lambda x_: 3 - niveis_.index(x_)
+440672      ck_("o1", "★★★ terminal_iff, initial_iff e the_terminal_is_unique: na cascata, o nivel que nenhum outro observa e' SO' a gravidade (o terminal), e o que nao observa nenhum e' SO' a luz (o inicial)",
+440673          terminal_ == ["gravidade"] and inicial_ == ["luz"], [terminal_, inicial_])
+440674      ck_("o2", "★★★ leitor_fixed_iff e every_level_reaches_the_terminal: o terminal e' o UNICO ponto fixo do leitor e tres leituras levam qualquer nivel ao terminal; a resistencia (distancia) se consome a cada leitura e zera SO' no terminal (the_collapse_is_the_terminal_point_of_resistance)",
+440675          [x_ for x_ in niveis_ if leitor_(x_) == x_] == ["gravidade"] and all(it_(leitor_, 3, x_) == "gravidade" for x_ in niveis_) and all(dist_(leitor_(x_)) < dist_(x_) for x_ in niveis_[:3]) and [x_ for x_ in niveis_ if dist_(x_) == 0] == ["gravidade"], [[x_, dist_(x_)] for x_ in niveis_])
+440676      l3_ = lambda x_: it_(leitor_, 3, x_)
+440677      ck_("o3", "★★★ the_completed_reading_is_res_judicata e rereading_at_the_terminal_adds_nothing: leitor^[3] e' idempotente (coisa julgada) e (leitor^[3])^[k+1] = leitor^[3] para k = 0..5 em todo nivel: reler no terminal nao acrescenta",
+440678          all(l3_(l3_(x_)) == l3_(x_) for x_ in niveis_) and all(it_(l3_, k_ + 1, x_) == l3_(x_) for x_ in niveis_ for k_ in range(6)), None)
+440679      pos_ = [("nivel", x_) for x_ in niveis_] + [("abismo", None)]
+440680      colapso_ = lambda p_: ("nivel", "gravidade") if p_[0] == "nivel" else ("abismo", None)
+440681      leitura_ = lambda p_: p_[0] == "nivel"                                             # 1 = 1 na estrutura; 1 = 0 no abismo
+440682      fixos_ = [p_ for p_ in pos_ if colapso_(p_) == p_]
+440683      ck_("o4", "★★★ the_collapse_fuses_the_structure_into_one_posto, the_fusion_is_not_pressupposed, the_fusion_paid_loss e the_two_fixed_points_of_the_collapse: o colapso total leva TODO nivel ao terminal e deixa o abismo no abismo; a leitura binaria le 1 em toda a estrutura e 0 no abismo (logo distingue: nao e' pressuposta) e "
+440684                  "sobrevive ao colapso; a fusao nao tem inversa (quatro posicoes caem numa so'); e os pontos fixos do colapso sao exatamente o posto terminal e o abismo",
+440685          all(colapso_(("nivel", x_)) == ("nivel", "gravidade") for x_ in niveis_) and colapso_(("abismo", None)) == ("abismo", None) and {leitura_(p_) for p_ in pos_} == {True, False} and all(leitura_(colapso_(p_)) == leitura_(p_) for p_ in pos_)
+440686          and len({colapso_(p_) for p_ in pos_}) < len(pos_) and fixos_ == [("nivel", "gravidade"), ("abismo", None)], [fixos_])
+440687      ck_("o5", "★★ without_the_abyss_the_fusion_reads_as_pressupposed e without_the_abyss_no_posto_reads_so: na cascata SEM o abismo, toda leitura preservada pela fusao total (leitor^[3]) e' CONSTANTE nos quatro niveis (pressuposta): o par 1 = 1 | 1 = 0 e' necessario para que a fusao seja posto",
+440688          len({l3_(x_) for x_ in niveis_}) == 1 and all(l3_(x_) == l3_(y_) for x_ in niveis_ for y_ in niveis_), [sorted({l3_(x_) for x_ in niveis_})])
+440689      om_ = core_.get("omega_I")
+440690      ck_("o6", "★★★ the_fixed_points_read_one_and_zero: na leitura binaria, o terminal da cascata (o nivel gravidade) le 1 e o abismo le 0: e' este o teorema da frase o terminal le 1",
+440691          leitura_(("nivel", "gravidade")) is True and leitura_(("abismo", None)) is False, [leitura_(("nivel", "gravidade")), leitura_(("abismo", None))])
+440692      ck_("o7", "★★ the_omega_pole_reads_one (= omega_of_one): ao lado, o polo omega do par le 1 na identidade -- omega(I) = 1 no core deste rito (o Um posto, o echo 1) -- e beta = alfa x raiz de e no runtime; HOMONIMO, dito: ali a palavra terminal nomeia o polo do par alfa/omega, aqui o nivel gravidade da cascata; nenhum termo liga os dois, e liga-los e' leitura [ONTO] do operador",
+440693          isinstance(om_, (int, float)) and float(om_) == 1.0 and 0.0 < beta_ < 1.0, [om_])
+440694      vals_ = {"beta": beta_, "niveis": niveis_, "terminal": terminal_, "inicial": inicial_, "distancias": {x_: dist_(x_) for x_ in niveis_}, "pontos_fixos_do_colapso": [p_[0] + ("" if p_[1] is None else ":" + p_[1]) for p_ in fixos_], "omega_I": om_,
+440695               "leitura_binaria": {"estrutura": 1, "abismo": 0}}
+440696      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440697  
+440698  
+440699  def v405_diminuto_mechanics(beta_, core_, c_):
+440700      """v405 -- a mecanica da LEI DO DIMINUTO: o diminuto e' MODULACAO, nao transposicao (o acorde: Acorde, transpor, razao, da estrutura do AcordeE0.lean do Kimi; as notas do calculo sao de TESTE: quais sao as cinco notas e' [OPEN]). O meio-tom pinado e^(-1/2) desfaz o sqrt e; beta = alfa.e^(1/2); a tonica definida, (beta/alfa).u = sqrt e.u (beta/alfa = sqrt e e' a definicao de TGLCoupling.alpha), e o diminuto que pousa em E0 = u (identidade algebrica, que nao fixa u); a massa le alfa vezes a tonica sobre sqrt2;
+440701      A FORMULA DA MASSA m = U.alfa.e^(1/2).sqrt2/2 (= o m_nu do programa a 1e-12 com U = u = 1 eV POSTO); a oitava nao e' numero inteiro de meios-tons; e a ida e volta E0 = 1 <=> tonica = sqrt e. Devolve {passed, checks, values, n_checks}."""
+440702      checks_ = []
+440703  
+440704      def ck_(id_, desc_, ok_, val_=None):
+440705          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440706      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440707          return {"passed": False, "checks": [{"id": "d0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440708      u_ = float(c_["constants"]["u_posto_eV"]); sq_e_ = _m405.exp(0.5); meio_ = _m405.exp(-0.5); r2_ = _m405.sqrt(2.0) / 2.0
+440709      alfa_ = beta_ / sq_e_                                               # TGLCoupling.alpha c = beta / e^(1/2): alfa lida do acoplamento (nunca derivada: medida por dentro)
+440710      ck_("d1", "★ meioTom_pos, meioTom_lt_one e meioTom_mul_sqrt_e: o meio-tom pinado e^(-1/2) esta em (0, 1) e desfaz exatamente o sqrt e (|e^(-1/2).e^(1/2) - 1| <= 1e-15); o tom e' a nat e' fala do operador [INPUT]",
+440711          0.0 < meio_ < 1.0 and abs(meio_ * sq_e_ - 1.0) <= 1e-15, [meio_])
+440712      ck_("d2", "★★ beta_eq_alpha_mul_sqrt_e: beta = alfa.e^(1/2) com alfa = beta/e^(1/2) (|erro| <= 1e-15 relativo), e esse alfa e' o CODATA 2018 do runtime a 1e-12 relativo: o acoplamento e' a magnitude alfa da inscricao vezes o volume sqrt e da fronteira",
+440713          _v405_rel(alfa_ * sq_e_, beta_) <= 1e-15 and _v405_rel(alfa_, float(c_["constants"]["alpha_runtime"])) <= 1e-12, [alfa_])
+440714      ton_ = (beta_ / alfa_) * u_                                         # tonica c u = (beta/alpha).u = sqrt e . u
+440715      E0_ = meio_ * ton_                                                  # leiDerivada: E0 = meioTom . tonica
+440716      m_ = beta_ * r2_ * E0_                                              # massaDerivada da transicao da lei: beta.(sqrt2/2).E0
+440717      ck_("d3", "★★★ tonica_eq, leiDerivada_E0 e massa_le_alpha (o campo E_pent fechado por DEFINICAO): a tonica definida e' sqrt e.u (|erro| <= 1e-15 relativo; beta/alfa = sqrt e e' a definicao de TGLCoupling.alpha); o diminuto pousa em E0 = e^(-1/2).tonica = u (|erro| <= 1e-15 relativo; identidade algebrica, que nao fixa u); e a massa le alfa.(sqrt2/2).tonica (|erro| <= 1e-15 relativo)",
+440718          _v405_rel(ton_, sq_e_ * u_) <= 1e-15 and _v405_rel(E0_, u_) <= 1e-15 and _v405_rel(m_, alfa_ * r2_ * ton_) <= 1e-15, [ton_, E0_])
+440719      m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440720      m_formula_ = u_ * (alfa_ * sq_e_ * r2_)                             # the_mass_formula: m2 = U . alfa . e^(1/2) . sen45
+440721      ck_("d4", "★★★ the_mass_formula e the_mass_formula_at_the_posted_one (A FORMULA DA MASSA): m = U.alfa.e^(1/2).(sqrt2/2) -- o Um posto U, a magnitude alfa, o volume sqrt e, a projecao transversal -- e' igual a massa da lei (|erro| <= 1e-15 relativo) e ao m_nu do programa a 1e-12 relativo (U = u = 1 eV POSTO); "
+440722                  "em U = 1 e' beta.sqrt2/2 (|erro| <= 1e-15 relativo): a forma da v404, teorema dadas as entradas; o NUMERO nao muda",
+440723          _v405_rel(m_formula_, m_) <= 1e-15 and isinstance(m_core_, float) and _v405_rel(m_formula_ * 1000.0, m_core_) <= float(c_["constants"]["rel_tol"]) and _v405_rel(1.0 * (alfa_ * sq_e_ * r2_), beta_ * r2_) <= 1e-15, [m_formula_ * 1000.0, m_core_])
+440724      ln2_ = _m405.log(2.0)
+440725      ck_("d5", "★★ octave_is_not_a_whole_number_of_half_tones e octave_between_one_and_two_half_tones: ln 2 nao e' n/2 para n = 0..12 (|ln 2 - n/2| > 1e-3) e fica entre um e dois meios-tons (1/2 < ln 2 < 1): a oitava nao se desce em meios-tons",
+440726          all(abs(ln2_ - n_ / 2.0) > 1e-3 for n_ in range(13)) and 0.5 < ln2_ < 1.0, [ln2_])
+440727      ck_("d6", "★★ tonic_sqrt_e_gives_one e one_needs_tonic_sqrt_e (ida e volta): tonica = e^(1/2) => E0 = 1 (|erro| <= 1e-15), e E0 = 1 => tonica = E0/e^(-1/2) = e^(1/2) (|erro| <= 1e-15 relativo); E0_determined_by_the_tonic: a mesma tonica, o mesmo E0",
+440728          abs(meio_ * sq_e_ - 1.0) <= 1e-15 and _v405_rel(1.0 / meio_, sq_e_) <= 1e-15 and meio_ * ton_ == meio_ * ((beta_ / alfa_) * u_), [1.0 / meio_])
+440729      # O ACORDE. As notas abaixo sao numeros de TESTE, nao as da teoria: quais sao as cinco notas e' [OPEN]; so' a principal vem da lei (a tonica definida)
+440730      acorde_ = [ton_, 1.1 * ton_, 1.3 * ton_, 1.7 * ton_, 2.3 * ton_]    # (numeros neutros de proposito: nenhuma leitura musical)
+440731      razao_ = lambda a_: [n_ / a_[0] for n_ in a_]
+440732      transp_ = lambda r_, a_: [r_ * n_ for n_ in a_]
+440733      ler_ = lambda a_: meio_ * a_[0]
+440734      modular_ = lambda a_: [meio_ * a_[0]] + list(a_[1:])                 # o diminuto: so' a tonica desce; as demais ficam sustentadas
+440735      resolver_ = lambda a_: [sq_e_ * a_[0]] + list(a_[1:])
+440736      rs_ = (0.5, 2.0, 3.7, -1.0, 1.0e3)
+440737      mesma_ = lambda a_, b_: all(_v405_close(x_, y_, 1e-12) for x_, y_ in zip(razao_(a_), razao_(b_)))
+440738      mod_ = modular_(acorde_)
+440739      ck_("d7", "★★★ modular_tonica, modular_sustenta, modular_mantem_a_escala e lerE0_e_a_tonica_modulada (O DIMINUTO MODULA A TONICA): num acorde de TESTE so' a nota principal desce o meio-tom (|erro| <= 1e-15 relativo), as outras quatro ficam sustentadas (iguais bit a bit), as razoes entre elas nao mudam: a escala e' o que fica parado; e E0 e' o valor da tonica modulada; as notas do teste nao sao as da teoria: quais sao as cinco notas e' [OPEN]",
+440740          _v405_rel(mod_[0], meio_ * acorde_[0]) <= 1e-15 and mod_[1:] == acorde_[1:] and all(mod_[i_] / mod_[j_] == acorde_[i_] / acorde_[j_] for i_ in range(1, 5) for j_ in range(1, 5)) and ler_(acorde_) == mod_[0], [mod_[0]])
+440741      fatores_ = [m2_ / a2_ for m2_, a2_ in zip(mod_, acorde_)]
+440742      ck_("d8", "★★★ modular_nao_e_transposicao (CONTROLE NEGATIVO): o acorde modulado NAO e' transposicao do original: a tonica pede o fator e^(-1/2) e cada nota sustentada pede o fator 1; nenhum r serve (|e^(-1/2) - 1| > 0,39); o meio-tom pinado quebra a simetria do acorde, porque separa a tonica das notas sustentadas, mas nao quebra a liberdade global",
+440743          abs(fatores_[0] - meio_) <= 1e-15 and all(f_ == 1.0 for f_ in fatores_[1:]) and abs(fatores_[0] - fatores_[1]) > 0.39 and not mesma_(acorde_, mod_), fatores_)
+440744      tom_ = [ton_, _m405.e * ton_, 1.3 * ton_, 1.7 * ton_, 2.3 * ton_]    # um acorde de TESTE com uma nota um tom acima da tonica (um tom e' uma nat)
+440745      ck_("d9", "★★ razao_abre_meio_tom, um_tom_vira_terca_menor e resolver_modular (AS TERCAS, a aritmetica 1 nat + 1/2 nat): cada intervalo a tonica abre meio-tom (razao -> e^(1/2).razao, |erro| <= 1e-15 relativo); a nota que estava um tom acima da tonica fica em e^(3/2) (|erro| <= 1e-15 relativo); a resolucao devolve o acorde (|erro| <= 1e-15 relativo); que o diminuto seja a espera e' leitura [ONTO] do operador, com a forma the_charge_never_completes no kernel",
+440746          all(_v405_rel(razao_(mod_)[i_], sq_e_ * razao_(acorde_)[i_]) <= 1e-15 for i_ in range(1, 5)) and _v405_rel(razao_(modular_(tom_))[1], _m405.exp(1.5)) <= 1e-15 and all(_v405_rel(x_, y_) <= 1e-15 for x_, y_ in zip(resolver_(mod_), acorde_)), [razao_(modular_(tom_))[1], _m405.exp(1.5)])
+440747      ck_("d10", "★★★ transpor_preserva_toda_razao e mesmas_razoes_iff_transposicao (Acorde, transpor e razao vem do AcordeE0.lean do Kimi): transpor e' so' a liberdade do no-go: toda transposicao por r != 0 preserva as cinco razoes a nota principal (|erro| <= 1e-12), para r em {0,5; 2; 3,7; -1; 1000}; de volta, duas listas de razoes iguais vem do fator notaPrincipal(B)/notaPrincipal(A) (|erro| <= 1e-12 relativo)",
+440748          all(mesma_(acorde_, transp_(r_, acorde_)) for r_ in rs_) and all(all(_v405_rel(y_, (b_[0] / acorde_[0]) * x_) <= 1e-12 for x_, y_ in zip(acorde_, b_)) for b_ in (transp_(r_, acorde_) for r_ in rs_)), [razao_(acorde_)])
+440749      ck_("d11", "★★ E0_relativo_pinado, lerE0_transpor, modular_comuta_com_transpor e as_razoes_nao_fixam_o_absoluto: E0/tonica = e^(-1/2) no acorde de teste e em cada transposicao (|erro| <= 1e-15 relativo: e' a definicao de lerE0 dita como razao, nada mais); a leitura e a modulacao acompanham a transposicao; e, com as mesmas razoes, r = 2 da' outro E0: o valor ABSOLUTO segue livre e o RELATIVO a tonica esta pinado; sobra um unico grau de liberdade global, a transposicao do acorde inteiro",
+440750          all(_v405_rel(ler_(transp_(r_, acorde_)) / transp_(r_, acorde_)[0], meio_) <= 1e-15 and _v405_rel(ler_(transp_(r_, acorde_)), r_ * ler_(acorde_)) <= 1e-15 and all(_v405_rel(x_, y_) <= 1e-15 for x_, y_ in zip(modular_(transp_(r_, acorde_)), transp_(r_, modular_(acorde_)))) for r_ in rs_) and mesma_(acorde_, transp_(2.0, acorde_)) and ler_(transp_(2.0, acorde_)) != ler_(acorde_), [ler_(acorde_), ler_(transp_(2.0, acorde_))])
+440751      pesos_ = []
+440752      for n_ in (2, 3, 4, 5):
+440753          G_ = [[(complex(n_ - 1) if (i_ == 0 and j_ == 0) else (complex(-1.0) if i_ == j_ else 0j)) for j_ in range(n_)] for i_ in range(n_)]   # Gamma = diag(n - 1, -1, ..., -1): traco zero; so' o traco importa aqui
+440754          rho_ = _v405_mat_eye(n_, 1.0 / n_)
+440755          mais_ = [[0.5 * ((1.0 if i_ == j_ else 0.0) + G_[i_][j_]) for j_ in range(n_)] for i_ in range(n_)]
+440756          menos_ = [[0.5 * ((1.0 if i_ == j_ else 0.0) - G_[i_][j_]) for j_ in range(n_)] for i_ in range(n_)]
+440757          pesos_.append((_v405_mat_trace(_v405_mat_mul(rho_, mais_)).real, _v405_mat_trace(_v405_mat_mul(rho_, menos_)).real))
+440758      ck_("d12", "★ meioTom_e_a_face, meioTom_e_o_pedagio_local, tonica_e_o_volume_da_face e o_tom_e_as_duas_faces, igualdades de VALOR: e^(-w) = meio-tom e e^(w).u = tonica (|erro| <= 1e-15 relativo), com w o peso da face absoluta em n = 2, 3, 4, 5, e w(+) + w(-) = 1; o pedagio local vale e^(-1/2) com localNats = 1/2, campo de CollapseCostLaw, [INPUT] no kernel; os numeros coincidem, e ler esse 1/2 como o meio-tom e' do operador [ONTO]",
+440759          all(_v405_rel(_m405.exp(-w_), meio_) <= 1e-15 and _v405_rel(_m405.exp(w_) * u_, ton_) <= 1e-15 and abs(w_ + w2_ - 1.0) <= 1e-15 for w_, w2_ in pesos_) and _v405_rel(_m405.exp(-0.5), meio_) <= 1e-15, [list(p_) for p_ in pesos_])
+440760      vals_ = {"beta": beta_, "alpha_lida_do_acoplamento": alfa_, "u_posto_eV": u_, "meio_tom": meio_, "sqrt_e": sq_e_, "tonica_eV": ton_, "E0_eV": E0_, "massa_meV": m_ * 1000.0, "massa_formula_meV": m_formula_ * 1000.0, "m_nu_meV_core": m_core_, "ln2": ln2_,
+440761               "E0_sobre_tonica": E0_ / ton_, "acorde_de_teste_razoes": razao_(acorde_), "acorde_modulado_razoes": razao_(mod_), "terca": razao_(modular_(tom_))[1], "as_notas_do_teste_nao_sao_as_da_teoria": True, "acorde_kimi_sha16": c_["constants"].get("acorde_kimi_sha16"), "half_nat_sha16": c_["constants"].get("half_nat_sha16"),
+440762               "formula": "m = U . alfa . e^(1/2) . sqrt2/2 (U = 1 eV posto; alfa medida; dadas as leituras, a FORMA e' teorema)"}
+440763      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440764  
+440765  
+440766  def v405_tonica_mechanics(beta_, core_, c_):
+440767      """v405 -- a mecanica da TONICA DO HAMILTONIANO: a liberdade do valor absoluto na forma (a massa cresce linearmente com E0; a mesma inscricao carrega E0 = 1 e E0 = 2: nenhuma funcao da inscricao fixa E0 -- o no-go); Gamma_B = beta/tau e' a lei canonica em omega* = sqrt2/tau;
+440768      a rota do monopolo e' o horizonte do proprio sistema (tau* = 2pi.r_s/c; q = r_s/2); a leitura autoconsistente pina omega = 2/tau; e a tonica pousa na unidade posta (E0 = u, identidade algebrica: o no-go NAO cai, ele se localiza no Um posto). Devolve {passed, checks, values, n_checks}."""
+440769      checks_ = []
+440770  
+440771      def ck_(id_, desc_, ok_, val_=None):
+440772          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440773      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440774          return {"passed": False, "checks": [{"id": "h0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440775      u_ = float(c_["constants"]["u_posto_eV"]); r2_ = _m405.sqrt(2.0) / 2.0
+440776      m_ = lambda e_: beta_ * r2_ * e_
+440777      lams_ = (0.5, 2.0, 3.7, 1.0e3)
+440778      ck_("h1", "★★★ massa_derivada_reescala, neutrinoMassForm_reescala e the_scale_is_free: com a MESMA inscricao (beta, theta = pi/4), E0 -> lambda.E0 da m -> lambda.m (|erro| <= 1e-15 relativo) para lambda em {0,5; 2; 3,7; 1000}: a forma e' homogenea de grau 1 em E0 e o valor absoluto e' livre",
+440779          all(_v405_rel(m_(l_ * u_), l_ * m_(u_)) <= 1e-15 for l_ in lams_), [m_(l_ * u_) * 1000.0 for l_ in lams_[:3]])
+440780      ck_("h2", "★★★ no_function_of_the_inscription_fixes_E0 (o no-go): duas transicoes com a MESMA inscricao (beta do rito, theta = pi/4) carregam E0 = 1 e E0 = 2, logo nenhuma f(c, theta) devolve E0; o que a forma fixa e' a razao m/E0 = beta.sqrt2/2 (igual nas duas a 1e-15 relativo); o valor absoluto e' um dado a mais -- aqui, o Um POSTO",
+440781          _v405_rel(m_(1.0) / 1.0, m_(2.0) / 2.0) <= 1e-15 and m_(1.0) != m_(2.0), [m_(1.0) * 1000.0, m_(2.0) * 1000.0])
+440782      taus_ = (1.0e-44, 1.0e-20, 1.0, 3.0e5)
+440783      ck_("h3", "★★ gammaB_is_the_canonical_law_at_the_systems_frequency: (1/2).beta.tau.(sqrt2/tau)^2 = beta/tau (|erro| <= 1e-12 relativo) para tau em {1e-44, 1e-20, 1, 3e5}: a «taxa de fronteira» e' a lei canonica Gamma = (1/2).beta.tau.omega^2 lida em omega* = sqrt2/tau, nao lei nova",
+440784          all(_v405_rel(0.5 * beta_ * t_ * (_m405.sqrt(2.0) / t_) ** 2, beta_ / t_) <= 1e-12 for t_ in taus_), None)
+440785      G_, cl_, hb_, ev_ = (float(c_["constants"][k_]) for k_ in ("G_si", "c_si", "hbar_si", "eV_J"))
+440786      E_ = u_ * ev_                                                       # a energia do Um posto em J (so' para escrever a identidade em SI; nada e' derivado dela)
+440787      tau_mono_ = 4.0 * _m405.pi * G_ * E_ / cl_ ** 5; rs_ = 2.0 * G_ * E_ / cl_ ** 4
+440788      ck_("h4", "★★ monopole_time_is_the_horizon_light_time e charge_is_half_the_schwarzschild_radius: 4.pi.G.E/c^5 = 2.pi.(2GE/c^4)/c (|erro| <= 1e-12 relativo) e GE/c^4 = r_s/2: a rota do monopolo devolve a energia cujo horizonte tem o tempo tau*; e' tautologica quanto ao valor absoluto, nao o fixa (G, c do CODATA 2018 so' para a identidade)",
+440789          _v405_rel(tau_mono_, 2.0 * _m405.pi * rs_ / cl_) <= 1e-12 and _v405_rel(G_ * E_ / cl_ ** 4, rs_ / 2.0) <= 1e-12, [tau_mono_, rs_])
+440790      ck_("h5", "★★ self_consistent_readout_fixes_the_frequency: se hbar.omega = hbar.(1/2).tau.omega^2 entao omega = 2/tau -- conferido para tau em {1e-44, 1e-20, 1, 3e5} (|erro| <= 1e-12 relativo) e, para omega = 2/tau, a igualdade vale",
+440791          all(_v405_rel(hb_ * (2.0 / t_), hb_ * 0.5 * t_ * (2.0 / t_) ** 2) <= 1e-12 for t_ in taus_), None)
+440792      sq_e_ = _m405.exp(0.5); alfa_ = beta_ / sq_e_
+440793      E0_der_ = _m405.exp(-0.5) * ((beta_ / alfa_) * u_)
+440794      m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440795      ck_("h6", "★★ the_tonic_lands_on_the_posted_unit e the_tonic_at_the_posted_one: na lei construida a tonica (beta/alfa).u = sqrt e.u pousa em E0 = u (|erro| <= 1e-15 relativo: identidade algebrica, quem fixa E0 e' o u posto que a tonica carrega; o no-go NAO cai, ele se localiza no Um posto) e, no Um posto (u = 1), E0 = 1 e m = beta.sqrt2/2 = o m_nu do programa a 1e-12 relativo (a FORMA, sob a leitura massaDerivada); "
+440796                  "alfa e' MEDIDA por dentro -- «não tem teorema para o ângulo de Miguel» [INPUT do operador, 01/11/2026] -- e nunca derivada aqui",
+440797          _v405_rel(E0_der_, u_) <= 1e-15 and isinstance(m_core_, float) and _v405_rel(m_(E0_der_) * 1000.0, m_core_) <= float(c_["constants"]["rel_tol"]), [E0_der_, m_(E0_der_) * 1000.0])
+440798      ck_("h7", "★★★ the_ratio_survives_the_rescaling: a reescala muda E0 e a massa pelo mesmo fator e m/E0 nao muda (|erro| <= 1e-15 relativo) para lambda em {0,5; 2; 3,7; 1000}: o que a forma fixa e' a razao; a reescala corresponde a transposicao do acorde: o no-go fala do valor ABSOLUTO; a Lei do diminuto, do valor RELATIVO a tonica",
+440799          all(_v405_rel(m_(l_ * u_) / (l_ * u_), m_(u_) / u_) <= 1e-15 for l_ in lams_), [m_(u_) / u_])
+440800      vals_ = {"beta": beta_, "u_posto_eV": u_, "razao_m_sobre_E0": beta_ * r2_, "lambdas": list(lams_), "tau_monopolo_s_para_u": tau_mono_, "r_s_m_para_u": rs_, "E0_da_lei_derivada_eV": E0_der_, "m_nu_meV_core": m_core_, "alpha_lida_do_acoplamento": alfa_}
+440801      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440802  
+440803  
+440804  def v405_disco_mechanics(beta_, core_, c_):
+440805      """v405 -- a mecanica do DISCO DE EULER (unidades do disco: K, tau e E0 sao DADOS do disco, nao hipoteses sobre a teoria; beta vem do acoplamento): E(t) = E0 - c.t e Omega^2 = K/E sao DEFINICOES; Gamma_Omega.E = (1/2).beta.tau.K = c; a E definida satisfaz dE/dt = -Gamma_Omega.E e zera em t0 = E0/c;
+440806      antes da parada Omega^2 nao tem cota (o operador le isso como a inscricao do zero no infinito [ONTO]); com taxa constante a energia nunca toca o zero (o abismo); o corte da ressonancia residual E^3 = hbar^2.K; e a parede nomeada: K = (e^(1/2).U)^3/hbar^2 -- em SI, para a nota posta de 1 eV, o valor de K e' registrado, nao escolhido. Devolve {passed, checks, values, n_checks}."""
+440807      checks_ = []
+440808  
+440809      def ck_(id_, desc_, ok_, val_=None):
+440810          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440811      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440812          return {"passed": False, "checks": [{"id": "k0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440813      K_, tau_, E0_ = 3.0, 0.7, 2.0                                       # DADOS de um disco-modelo (adimensionais; a identidade do disco, nao da teoria); beta e' o do acoplamento
+440814      cc_ = 0.5 * beta_ * tau_ * K_
+440815      E_ = lambda t_: E0_ - cc_ * t_
+440816      t0_ = E0_ / cc_
+440817      om2_ = lambda t_: K_ / E_(t_)
+440818      gam_ = lambda t_: 0.5 * beta_ * tau_ * om2_(t_)
+440819      ck_("k1", "★★★ c_pos, E_linear, stops_in_finite_time e t0_pos: c = (1/2).beta.tau.K e' positiva; a energia DEFINIDA E(t) = E0 - c.t zera em tempo finito t0 = E0/c (|E(t0)| <= 1e-12)",
+440820          cc_ > 0.0 and t0_ > 0.0 and abs(E_(t0_)) <= 1e-12 and E_(0.0) == E0_, [cc_, t0_])
+440821      ts_ = [t0_ * f_ for f_ in (0.0, 0.1, 0.5, 0.9, 0.999)]
+440822      ck_("k2", "★★★ the_loss_is_the_canonical_law e invariant: em todo instante antes da parada (cinco amostras), Gamma_Omega.E = c (|erro| <= 1e-12 relativo) e Omega^2.E = K: com o invariante do disco, o produto Gamma.E da lei Gamma proporcional a omega^2 e' constante",
+440823          all(E_(t_) > 0.0 and _v405_rel(gam_(t_) * E_(t_), cc_) <= 1e-12 and _v405_rel(om2_(t_) * E_(t_), K_) <= 1e-12 for t_ in ts_), [[round(t_, 6), om2_(t_)] for t_ in ts_[:3]])
+440824      ok3_, det3_ = True, []
+440825      for B_ in (1.0e3, 1.0e6, 1.0e9):
+440826          eps_ = min(E0_ / 2.0, K_ / (2.0 * (abs(B_) + 1.0))); t_ = (E0_ - eps_) / cc_   # (a prova usa eps = min(E0/2, K/(B+1)); aqui o fator 2 so' da folga ao arredondamento de E0 - c.t em dupla precisao)
+440827          ok3_ = ok3_ and t_ < t0_ and om2_(t_) > B_; det3_.append([B_, om2_(t_)])
+440828      ck_("k3", "★★★ frequency_squared_unbounded_at_the_stop (Omega^2 SEM COTA): para toda cota B (1e3, 1e6, 1e9) existe t < t0 com Omega^2(t) > B (t = (E0 - eps)/c, eps = min(E0/2, K/(2(B+1))), a testemunha da prova com folga numerica); [ONTO] o operador le isso como a inscricao do zero absoluto no infinito",
+440829          ok3_, det3_)
+440830      ck_("k4", "★★ with_constant_rate_the_fall_never_lands (o contraste com o abismo): com taxa CONSTANTE, E0.e^(-Gamma.t) > 0 para t em {1, 10, 100, 700}/Gamma (a queda sem fundo), enquanto o disco da lei canonica para em t0 finito: as duas faces (abismo e parada)",
+440831          all(E0_ * _m405.exp(-(cc_ / E0_) * t_) > 0.0 for t_ in (1.0, 10.0, 100.0, 700.0)) and _m405.isfinite(t0_), [t0_])
+440832      hb_ = 1.0                                                           # unidades do disco (hbar = 1): o corte E^3 = hbar^2.K
+440833      Estar_ = K_ ** (1.0 / 3.0)
+440834      t_star_ = (E0_ - Estar_) / cc_ if Estar_ < E0_ else None
+440835      ck_("k5", "★★ the_residual_resonance_iff (O CORTE, algebra): o corte hbar^2.Omega^2 = E^2 acontece exatamente quando E^3 = hbar^2.K (em E* = K^(1/3), |erro| <= 1e-12 relativo), e so' ali: nas cinco amostras fora de E* a igualdade falha",
+440836          t_star_ is not None and t_star_ < t0_ and _v405_rel(hb_ ** 2 * om2_(t_star_), E_(t_star_) ** 2) <= 1e-12 and all(_v405_rel(hb_ ** 2 * om2_(t_), E_(t_) ** 2) > 1e-6 for t_ in ts_ if abs(t_ - t_star_) > 1e-9 and E_(t_) > 0.0), [Estar_, t_star_])
+440837      U_ = _m405.exp(-0.5) * Estar_
+440838      hb_si_, ev_ = float(c_["constants"]["hbar_si"]), float(c_["constants"]["eV_J"]); u_ = float(c_["constants"]["u_posto_eV"])
+440839      K_si_ = (_m405.exp(0.5) * u_ * ev_) ** 3 / hb_si_ ** 2               # a parede nomeada em SI: o K que a nota posta exige (J/s^2) -- registrado, nao escolhido
+440840      ck_("k6", "★★★ the_scale_is_the_invariant e Disco.doAcoplamento_beta (a parede nomeada e o campo fechado): com E*^3 = hbar^2.K e U = e^(-1/2).E*, o invariante e' K = (e^(1/2).U)^3/hbar^2 (|erro| <= 1e-12 relativo); o beta do disco e' o do acoplamento (beta = alfa x raiz de e do runtime); "
+440841                  "em SI, para a nota posta u = 1 eV, K vale (e^(1/2).u)^3/hbar^2 (registrado como o tamanho da parede: QUAL e' o disco e' pergunta do operador; nenhum K escolhido pelo alvo)",
+440842          _v405_rel(K_, (_m405.exp(0.5) * U_) ** 3 / hb_ ** 2) <= 1e-12 and 0.0 < beta_ < 1.0 and _m405.isfinite(K_si_) and K_si_ > 0.0, [K_si_])
+440843      h_ = t0_ * 1e-3
+440844      fluxo_ = [(t_, (E_(t_ + h_) - E_(t_ - h_)) / (2.0 * h_), -(gam_(t_) * E_(t_))) for t_ in ts_[1:4]]
+440845      ck_("k7", "★★★ the_flow_is_the_canonical_law: antes da parada, dE/dt = -Gamma_Omega.E: a derivada centrada da E definida coincide com -Gamma.E em tres instantes (|erro| <= 1e-9 relativo): a E definida e' uma solucao do fluxo; ler a taxa de dephasing Gamma como taxa de perda de energia e' entrada [INPUT/ONTO]",
+440846          all(_v405_rel(d_, g_) <= 1e-9 for _, d_, g_ in fluxo_), [[round(t_, 6), d_, g_] for t_, d_, g_ in fluxo_])
+440847      vals_ = {"beta": beta_, "disco_modelo": {"K": K_, "tau": tau_, "E0": E0_, "c": cc_, "t0": t0_}, "cotas_vencidas": det3_, "E_star_modelo": Estar_, "U_modelo": U_, "K_si_para_u_posto_J_s2": K_si_, "u_posto_eV": u_,
+440848               "nota": "K, tau e E0 sao dados do disco (a identidade do disco), nao hipoteses sobre a teoria; o disco real de Euler tem K = 6.M.g^2 segundo a conferencia de 31/10 (a r1 escreveu 4.M.g^2: errata E12 ao lado) [KNOWN/DECLARADO]"}
+440849      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440850  
+440851  
+440852  def v405_psion_mechanics(beta_, core_, c_):
+440853      """v405 -- a mecanica do PONTO ZERO DO PSION (hbar = c = 1; u e' o Um posto): R = beta.u^2 (o pagamento lido como curvatura: leitura do operador, definicao, a escolha dimensional de uma unidade so'), omega^2 = 2.beta.R (a dispersao do Tratado) => omega = sqrt2.beta.u; sob essa leitura, (1/2).omega = beta.sen45.u = o m_nu do programa a 1e-12;
+440854      hbar.omega = 2.m; Tetelestai: a cobranca 1 - e^(-t.beta.g) tende a 1 e e' < 1 em todo t finito; em SI: hbar.omega em meV, R em m^-2 e o comprimento de onda do psion (registrados); as duas leituras do sen 45 coincidem pela aritmetica (1/2).sqrt2 = sen45; e no Um posto as entradas sao o acoplamento e a leitura R = beta.u^2. Devolve {passed, checks, values, n_checks}."""
+440855      checks_ = []
+440856  
+440857      def ck_(id_, desc_, ok_, val_=None):
+440858          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440859      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440860          return {"passed": False, "checks": [{"id": "z0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440861      u_ = float(c_["constants"]["u_posto_eV"]); s4_ = _m405.sin(_m405.pi / 4.0)
+440862      R_ = beta_ * u_ ** 2
+440863      om_ = _m405.sqrt(2.0 * beta_ * R_)
+440864      ck_("z1", "★★ pagamentoComoCurvatura e psion_quantum: com R = beta.u^2 (a lei do operador: a «curvatura» e' o pagamento beta lido na unidade posta) e omega^2 = 2.beta.R (a dispersao do Tratado, m0 = 0), o quantum do psion e' omega = sqrt2.beta.u (|erro| <= 1e-15 relativo)",
+440865          _v405_rel(om_, _m405.sqrt(2.0) * beta_ * u_) <= 1e-15, [R_, om_])
+440866      m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440867      half_ = 0.5 * om_
+440868      ck_("z2", "★★★ the_mass_is_the_zero_point (sob a leitura R = beta.u^2, que e' definicao [ONTO]): (1/2).omega = beta.sen45.u (|erro| <= 1e-15 relativo) = o m_nu do programa (neutrino_mass.m_nu_meV) a 1e-12 relativo; o 1/2 do ponto zero vezes o sqrt2 da dispersao da' o mesmo fator da projecao transversal: aritmetica",
+440869          _v405_rel(half_, beta_ * s4_ * u_) <= 1e-15 and isinstance(m_core_, float) and _v405_rel(half_ * 1000.0, m_core_) <= float(c_["constants"]["rel_tol"]), [half_ * 1000.0, m_core_])
+440870      ck_("z3", "★★ psion_quantum_is_twice_the_mass: hbar.omega = 2.m (|erro| <= 1e-15 relativo): o quantum do psion e' o dobro da massa do neutrino",
+440871          _v405_rel(om_, 2.0 * beta_ * s4_ * u_) <= 1e-15, [om_ * 1000.0])
+440872      g_ = 1.0
+440873      charged_ = lambda t_: 1.0 - _m405.exp(-(t_ * beta_ * g_))
+440874      finitos_ = [1.0, 10.0, 100.0, 1.0e3, 20.0 / beta_]
+440875      ck_("z4", "★★ the_payment_completes_only_in_the_limit (TETELESTAI, o limite assintotico): a cobranca continua do kernel, 1 - e^(-t.beta.g), e' estritamente < 1 em todo t finito das amostras (1, 10, 100, 1000, 20/beta), cresce com t, e dista de 1 menos que 1e-8 em t = 20/beta -- o pagamento se consuma so' no limite; [ONTO] o operador le o que permanece como o ponto zero: nenhum teorema liga os dois",
+440876          all(0.0 < charged_(t_) < 1.0 for t_ in finitos_) and 1.0 - charged_(finitos_[-1]) < 1e-8 and all(charged_(finitos_[i_]) < charged_(finitos_[i_ + 1]) for i_ in range(len(finitos_) - 1)), [charged_(1.0), 1.0 - charged_(finitos_[-1])])
+440877      hbc_ = float(c_["constants"]["hbar_c_eV_m"])
+440878      R_si_ = beta_ * (u_ / hbc_) ** 2; raio_ = 1.0 / _m405.sqrt(R_si_); lam_ = 2.0 * _m405.pi * hbc_ / om_   # (om_ ja' esta em eV, pois u esta em eV)
+440879      ck_("z5", "★ em SI (hbar.c = 197,3269804 MeV.fm, CODATA 2018), registrados, nao derivados: R = beta.(u/hbar c)^2 em m^-2, o raio de curvatura 1/sqrt R e o comprimento de onda do psion lambda = 2pi.hbar c/(hbar omega); consistencia entre os dois: lambda.sqrt(2.beta.R) = 2pi (|erro| <= 1e-12 relativo)",
+440880          R_si_ > 0.0 and _v405_rel(lam_ * _m405.sqrt(2.0 * beta_ * R_si_), 2.0 * _m405.pi) <= 1e-12, [R_si_, raio_, lam_])
+440881      pv4_ = (core_.get("projecao_transversal_v404") or {}).get("values") or {}
+440882      ck_("z6", "★★ as DUAS leituras do sen 45 coincidem pela aritmetica: (1/2).sqrt2 do ponto zero == sen(pi/4) da projecao transversal da Meia-Nat (|erro| <= 1e-15), e o registro projecao_transversal_v404 (recriado neste rito) traz o mesmo m_nu em meV a 1e-12 relativo (a errata E10 e' AO LADO: o numero nao muda)",
+440883          abs(0.5 * _m405.sqrt(2.0) - s4_) <= 1e-15 and isinstance(pv4_.get("m_nu_meV_runtime"), float) and _v405_rel(pv4_.get("m_nu_meV_runtime"), half_ * 1000.0) <= 1e-12, [pv4_.get("m_nu_meV_runtime")])
+440884      ck_("z7", "★★★ the_mass_is_the_zero_point_at_the_posted_one: no Um posto (u = 1) (1/2).omega = beta.sen45 (|erro| <= 1e-15 relativo); entram o acoplamento (beta = alfa x raiz de e do runtime) e a leitura R = beta.u^2; o contraste g > 0 do limite e' dado do sistema que le",
+440885          _v405_rel(0.5 * _m405.sqrt(2.0 * beta_ * (beta_ * 1.0 ** 2)), beta_ * s4_) <= 1e-15 and 0.0 < beta_ < 1.0, [0.5 * _m405.sqrt(2.0 * beta_ * beta_) * 1000.0])
+440886      vals_ = {"beta": beta_, "u_posto_eV": u_, "R_natural": R_, "omega_eV": om_, "hbar_omega_meV": om_ * 1000.0, "meia_hbar_omega_meV": half_ * 1000.0, "m_nu_meV_core": m_core_, "R_si_m2": R_si_, "raio_de_curvatura_m": raio_, "lambda_psion_m": lam_,
+440887               "charged_em_t1": charged_(1.0), "um_menos_charged_em_t_1e4_sobre_beta": 1.0 - charged_(finitos_[-1]), "sen45": s4_}
+440888      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440889  
+440890  
+440891  def v405_ga_mechanics(beta_, core_, medida_):
+440892      """v405 -- A RECLASSIFICACAO DO GRANDE ATRATOR (ordem do operador de 01/11/2026), AO LADO: quatro medidas refeitas em runtime, sem abrir dado (so' aritmetica sobre as constantes e as ancoras seladas), com beta recebido (alfa CODATA x sqrt(e), nunca literal):
+440893      (g1) dM/du = 0 por construcao: a forma M = 2.beta^2.(c^2/4piG).R nao tem a unidade como argumento; (g2) M = M: a lei de fluxo de junho, R_B = c/Gamma_B, Gamma_B = beta/tau e o tempo do monopolo devolvem a massa dada, com residuo de maquina, e beta cancela;
+440894      (g3) R_B/r_s = 2pi/beta para toda massa; (g4) o piso de definicao: so' a definicao do raio move a previsao (as duas massas que o verdict do core publica, mode_A e mode_B); (g5) a precisao necessaria; (g6) o selado fica: a linha ga_mass_window segue A3_APOSENTADO, o rotulo da janela e a auditoria da forma seguem os mesmos. Devolve {passed, checks, values, n_checks}."""
+440895      checks_ = []
+440896  
+440897      def ck_(id_, d_, ok_, v_=None):
+440898          checks_.append({"id": id_, "descricao": d_, "ok": bool(ok_), "valor": v_})
+440899      if not (isinstance(beta_, float) and 0.0 < beta_ < 1.0):
+440900          return {"passed": False, "checks": [{"id": "g0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440901      W_ = C_LIGHT ** 2 / (4.0 * _m405.pi * G_NEWTON)
+440902      por_mpc_ = W_ * MPC_M / MSUN
+440903      forma_ = lambda R_: 2.0 * beta_ ** 2 * por_mpc_ * R_
+440904      fluxo_ = lambda M_: beta_ * W_ * (C_LIGHT / (beta_ / (4.0 * _m405.pi * G_NEWTON * M_ * MSUN / C_LIGHT ** 3))) / MSUN
+440905      v_kms_ = beta_ * C_LIGHT / _m405.sqrt(2.0 * _m405.pi) / 1000.0
+440906      med1_ = medida_["1_a_formula_nao_contem_u"]
+440907      ck_("g1", "dM/du = 0 por construcao: a forma do Grande Atrator so' tem o raio como argumento (a unidade da massa do neutrino nao aparece); M/R e a velocidade caracteristica == a medida pinada a 1e-12", forma_.__code__.co_varnames == ("R_",) and _v405_rel(beta_, medida_["beta_runtime"]) <= 1e-12 and _v405_rel(por_mpc_ * 2.0 * beta_ ** 2, med1_["form_por_Mpc_Msun"]) <= 1e-12 and _v405_rel(v_kms_, med1_["v_caracteristica_kms"]) <= 1e-12, [2.0 * beta_ ** 2 * por_mpc_, v_kms_])
+440908      linhas_ = medida_["2_a_mesma_parede"]["linhas"]; res_ = []; razoes_ = []
+440909      for l_ in linhas_:
+440910          M_ = float(l_["M_Msun"]); rs_ = 2.0 * G_NEWTON * M_ * MSUN / C_LIGHT ** 2; tau_ = 4.0 * _m405.pi * G_NEWTON * M_ * MSUN / C_LIGHT ** 3; RB_ = C_LIGHT / (beta_ / tau_)
+440911          res_.append(abs(fluxo_(M_) - M_) / M_); razoes_.append(RB_ / rs_)
+440912      ck_("g2", "M = M: a lei de fluxo de junho, M = (c^2/4piG).beta.R_B, com R_B = c/Gamma_B, Gamma_B = beta/tau e o tempo do monopolo tau = 4piGM/c^3, devolve a massa dada nas tres ancoras, com residuo de maquina: beta cancela, a massa fixa o tempo", len(res_) == 3 and max(res_) <= 1e-14, res_)
+440913      ck_("g3", "R_B/r_s = 2pi/beta para toda massa (a 1e-12)", all(abs(r_ / (2.0 * _m405.pi / beta_) - 1.0) <= 1e-12 for r_ in razoes_), razoes_)
+440914      MA_ = (core_.get("mode_A") or {}).get("M_TGL_Msun"); MB_ = (core_.get("mode_B") or {}).get("M_TGL_Msun")
+440915      med3_ = medida_["3_piso_de_definicao"]
+440916      piso_ = (MA_ / MB_ - 1.0) if (isinstance(MA_, float) and isinstance(MB_, float) and MB_ > 0.0) else None
+440917      ck_("g4", "o piso de definicao: as duas massas que o verdict do core publica (masses_Msun: mode_A e mode_B) diferem so' pela definicao do raio; a razao == a medida pinada a 1e-12 e o piso e' maior que 1/3: nenhuma conta de massa e' mais fina que isso enquanto a bacia nao tiver definicao fixada sem olhar a massa", piso_ is not None and piso_ > 1.0 / 3.0 and _v405_rel(1.0 + piso_, med3_["razao_A_sobre_B"]) <= 1e-12, piso_)
+440918      anc_ = float(linhas_[0]["M_Msun"]); med4_ = medida_["4_precisao_necessaria"]; lo_, hi_ = GA_ACCEPTED_WINDOW_Msun
+440919      sig_f_ = ((anc_ - MA_) / 5.0 / anc_) if isinstance(MA_, float) else None; sig_b_ = beta_ / 5.0; dec_ = _m405.log10(hi_ / lo_)
+440920      ck_("g5", "a precisao necessaria: 5 sigma entre a forma e a ancora pedem a massa da bacia a esta fracao, e 5 sigma para a resposta de materia pedem beta/5; a janela tem estas decadas; tudo == a medida pinada a 1e-12", sig_f_ is not None and _v405_rel(sig_f_, med4_["para_5sigma_entre_form_R57_e_ancora"]["sigma_relativo_na_ancora"]) <= 1e-12 and _v405_rel(sig_b_, med4_["resposta_de_materia_beta"]["sigma_relativo_para_5sigma"]) <= 1e-12 and _v405_rel(dec_, med4_["decadas_da_janela"]) <= 1e-12, [sig_f_, sig_b_, dec_])
+440921      linha_ = [x_ for x_ in ((core_.get("joint_coincidence_result_v3") or {}).get("inventory") or []) if isinstance(x_, dict) and x_.get("id") == "ga_mass_window"]
+440922      ck_("g6", "o selado fica: a linha ga_mass_window da tabela conjunta segue A3_APOSENTADO e nao admissivel; GA_WINDOW_STATUS segue dizendo NOT_NONCIRCULAR_EVIDENCE; a auditoria da forma segue com o mesmo veredito: a classe nova vai AO LADO, neste registro", len(linha_) == 1 and linha_[0].get("rule") == "A3_APOSENTADO" and linha_[0].get("admissible") is False and "NOT_NONCIRCULAR_EVIDENCE" in GA_WINDOW_STATUS and str((core_.get("ga_mass_audit") or {}).get("verdict")).startswith("GA_MASS_FORM_RETIRED"), (linha_[0].get("rule") if linha_ else None))
+440923      vals_ = {"beta": beta_, "M_sobre_R_Msun_por_Mpc": 2.0 * beta_ ** 2 * por_mpc_, "v_caracteristica_kms": v_kms_, "dM_du": 0.0, "residuos_M_igual_M": res_, "R_B_sobre_r_s": razoes_, "dois_pi_sobre_beta": 2.0 * _m405.pi / beta_, "M_A_Msun": MA_, "M_B_Msun": MB_, "piso_de_definicao": piso_,
+440924               "sigma_relativo_forma_ancora": sig_f_, "sigma_relativo_resposta_beta": sig_b_, "decadas_da_janela": dec_}
+440925      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440926  
+440927  
+440928  def _v405_ga_registro(r_, core_, spec_):
+440929      """v405 -- o registro por especificacao da reclassificacao do Grande Atrator: o MOTOR (_v392_registro) le as fontes, a fala, os termos do kernel e as checagens; aqui se somam as quatro medidas em runtime, a errata do parecer conferida contra os bytes da fonte pinada e a guarda das frases. Fail-closed: qualquer elo derruba a selagem; excecao vira falha visivel; nao move o gate."""
+440930      import json as _j405
+440931      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core_)
+440932      try:
+440933          ok_m_, det_m_, b_m_ = _v392_fonte_bytes(spec_["fonte_medida"])
+440934          ok_p_, det_p_, b_p_ = _v392_fonte_bytes(spec_["fonte_parecer"])
+440935          med_ = _j405.loads(b_m_.decode("utf-8")) if ok_m_ else None
+440936          mec_ = v405_ga_mechanics(beta_rt_, core_, med_) if med_ else {"passed": False, "checks": [], "values": {}, "n_checks": 0}
+440937          errata_ok_ = bool(ok_p_ and spec_["extras"]["errata_ao_lado_do_parecer_da_entrega_005"] in b_p_.decode("utf-8"))
+440938      except Exception as e_:   # noqa: BLE001
+440939          mec_ = {"passed": False, "checks": [], "values": {}, "n_checks": 0, "erro": repr(e_)[:300]}; errata_ok_ = False
+440940      txt_ = _j405.dumps({k_: r_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "extras")}, ensure_ascii=False)
+440941      viol_ = list(_v405_guarda_frases(txt_)) + list(_v405_guarda_frases(str(r_.get("verdict"))))
+440942      motor_ok_ = r_.get("all_verified") is True
+440943      ok_ = bool(motor_ok_ and beta_ok_ and mec_["passed"] and mec_["n_checks"] == spec_["n_checks_runtime"] and errata_ok_ and not viol_)
+440944      r_.update(mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=mec_["values"], beta_ok=beta_ok_, runtime_executed=True, errata_do_parecer_ok=errata_ok_, guarda_frases_violacoes=viol_[:5], all_verified=ok_)
+440945      if motor_ok_ and not ok_:
+440946          r_["verdict"] = "%s__NOT_SEALED_THIS_RUN__RUNTIME_MEASURES_OR_BETA_OR_ERRATUM__GATE_UNMOVED" % spec_["veredito_prefixo"]
+440947      return r_
+440948  
+440949  
+440950  def v405_gap_mechanics(beta_, core_, c_):
+440951      """v405 -- O GAP (a secao O GAP da pedra PontoZeroDoPsion; registro gap_v405, ao lado): o lock minimo 1 - P tem gap espectral 1, em qualquer espaco de Hilbert; na unidade posta o gap vale u, o E0 da Lei do Diminuto, com a tonica meio-tom acima; num estado a um angulo theta o valor esperado e' sen^2(theta); no angulo de Miguel, beta; na unidade posta esse valor esperado e' Delta = beta.u, a energia retida, que NAO e' gap; a tonica e' Delta/alfa; a massa e' a projecao transversal de Delta; o psion e' sqrt2.Delta; o tempo do retido, Gamma_B e Q; a medida negativa (E_fluxo nao e' E0); tau nao e' t_P; kappa so' como hipotese; K nao depende da inclinacao. Devolve {passed, checks, values, n_checks}."""
+440952      checks_ = []
+440953  
+440954      def ck_(id_, desc_, ok_, val_=None):
+440955          checks_.append({"id": id_, "descricao": desc_, "ok": bool(ok_), "valor": val_})
+440956      if not (isinstance(beta_, float) and _m405.isfinite(beta_) and 0.0 < beta_ < 1.0):
+440957          return {"passed": False, "checks": [{"id": "x0", "descricao": "beta finito em (0, 1)", "ok": False, "valor": repr(beta_)}], "values": {}, "n_checks": 1}
+440958      u_ = float(c_["u_posto_eV"]); hb_, ev_, G_, cl_ = float(c_["hbar_si"]), float(c_["eV_J"]), float(c_["G_si"]), float(c_["c_si"]); s4_ = _m405.sin(_m405.pi / 4.0)
+440959      om3_ = (1.0, 0.0, 0.0); chi3_ = (0.0, 1.0, 0.0)                                          # um modelo de dimensao 3: os lemas valem em qualquer espaco de Hilbert
+440960      ip_ = lambda a_, b_: sum(x_ * y_ for x_, y_ in zip(a_, b_))
+440961      lockv_ = lambda v_: tuple(x_ - ip_(om3_, v_) * o_ for x_, o_ in zip(v_, om3_))            # lockDe: 1 - P, com P a projecao sobre a reta de Omega
+440962      psi_ = lambda th_: tuple(_m405.cos(th_) * a_ + _m405.sin(th_) * b_ for a_, b_ in zip(om3_, chi3_))
+440963      lock_ = lambda th_: ip_(psi_(th_), lockv_(psi_(th_)))                                    # o valor esperado do lock no estado a um angulo theta de Omega
+440964      thetas_ = (0.0, 0.1, _m405.pi / 6.0, _m405.pi / 4.0, 1.2)
+440965      ck_("x1", "★★★ o_lock_tem_gap_um e lock_no_angulo, num modelo de dimensao 3 (os lemas valem em qualquer espaco de Hilbert): o lock minimo 1 - P vale 0 em Omega e 1 no ortogonal (gap espectral 1), e num estado a um angulo theta de Omega tem valor esperado sen^2(theta) em cinco angulos",
+440966          lockv_(om3_) == (0.0, 0.0, 0.0) and lockv_(chi3_) == chi3_ and all(abs(lock_(t_) - _m405.sin(t_) ** 2) <= 1e-15 for t_ in thetas_), [lock_(t_) for t_ in thetas_])
+440967      th_m_ = _m405.asin(_m405.sqrt(beta_)); dl_ = beta_ * u_
+440968      ck_("x2", "★★★ lock_no_angulo_de_miguel, o_retido_e_lido_do_angulo_de_miguel e o_retido_e_o_valor_esperado_do_lock: no angulo de Miguel o valor esperado do lock e' beta (|erro| <= 1e-14 relativo) e, na unidade posta, u.<lock> = sen^2(theta_M).u = beta.u = Delta, a energia retida; Delta carrega u, e nada aqui fixa u (U_E_NOT_DERIVED fica)",
+440969          _v405_rel(lock_(th_m_), beta_) <= 1e-14 and _v405_rel(u_ * lock_(th_m_), dl_) <= 1e-14 and _v405_rel(_m405.sin(th_m_) ** 2 * u_, dl_) <= 1e-14, [th_m_, dl_])
+440970      sq_e_ = _m405.exp(0.5); alfa_ = beta_ / sq_e_; m_core_ = (core_.get("neutrino_mass") or {}).get("m_nu_meV")
+440971      ck_("x3", "★★ a_tonica_e_o_retido_sobre_alpha e a_massa_e_a_projecao_do_retido: a tonica e' Delta/alfa = sqrt e.u (|erro| <= 1e-15 relativo) e a massa e' Delta.sen45 = o m_nu do programa a 1e-12 relativo; ler alfa como a inscricao eletrica que leva o retido a tonica e' do operador [ONTO]",
+440972          _v405_rel(dl_ / alfa_, sq_e_ * u_) <= 1e-15 and isinstance(m_core_, float) and _v405_rel(dl_ * s4_ * 1000.0, m_core_) <= float(c_["rel_tol"]), [dl_ / alfa_, dl_ * s4_ * 1000.0])
+440973      om_ = _m405.sqrt(2.0 * beta_ * (beta_ * u_ ** 2)); tau_ = 1.0 / dl_
+440974      ck_("x4", "★★★ o_psion_e_raiz_de_dois_retidos e a_frequencia_do_sistema_e_a_do_psion_iff: omega do psion = sqrt2.Delta (|erro| <= 1e-15 relativo); sqrt2/tau = omega do psion para tau = 1/Delta e, no controle negativo, nao para tau = 2/Delta nem tau = 1/(2.Delta): e' um se e so' se",
+440975          _v405_rel(om_, _m405.sqrt(2.0) * dl_) <= 1e-15 and _v405_rel(_m405.sqrt(2.0) / tau_, om_) <= 1e-15 and _v405_rel(_m405.sqrt(2.0) / (2.0 * tau_), om_) > 0.1 and _v405_rel(_m405.sqrt(2.0) / (0.5 * tau_), om_) > 0.1, [om_, tau_])
+440976      gam_ = beta_ / tau_; q_ = om_ / gam_
+440977      qs_ = [(_m405.sqrt(2.0 * beta_ * (beta_ * w_ ** 2))) / (beta_ * (beta_ * w_)) for w_ in (0.5, 1.0, 7.0)]
+440978      ck_("x5", "★ a_taxa_de_fronteira_no_psion e a_qualidade_nao_depende_da_unidade: (1/2).beta.tau.omega^2 = beta/tau = Gamma_B (|erro| <= 1e-15 relativo) e Q = omega/Gamma_B = sqrt2/beta, numero puro: igual para u em {0,5; 1; 7}",
+440979          _v405_rel(0.5 * beta_ * tau_ * om_ ** 2, gam_) <= 1e-15 and _v405_rel(q_, _m405.sqrt(2.0) / beta_) <= 1e-15 and all(_v405_rel(x_, q_) <= 1e-14 for x_ in qs_), [gam_, q_])
+440980      ck_("x6", "★ o_ponto_zero_autoconsistente_e_o_retido e o_psion_e_a_projecao_do_modo: (1/2).(2/tau) = Delta e omega do psion = (2/tau).sen45 (|erro| <= 1e-15 relativo): mais uma leitura do mesmo sen 45, por aritmetica; algebra da definicao de tau",
+440981          _v405_rel(0.5 * (2.0 / tau_), dl_) <= 1e-15 and _v405_rel((2.0 / tau_) * s4_, om_) <= 1e-15, [0.5 * (2.0 / tau_)])
+440982      ck_("x7", "★ o_relogio_do_retido: kappa entra como antecedente, testemunha (regra do operador de 24/08/2026, TheHorizonRate.lean): SE kappa da' uma volta em tau, entao kappa/2pi = Delta; nada aqui e' busca de valor; conferencia por construcao, a conta devolve o proprio antecedente",
+440983          _v405_rel((2.0 * _m405.pi / tau_) / (2.0 * _m405.pi), dl_) <= 1e-15, "como antecedente")
+440984      tau_s_ = hb_ / (dl_ * ev_); e_fluxo_j_ = cl_ ** 5 * tau_s_ / (4.0 * _m405.pi * G_); e_fluxo_ev_ = e_fluxo_j_ / ev_; t_p_ = _m405.sqrt(hb_ * G_ / cl_ ** 5)
+440985      ck_("x8", "★★ a MEDIDA NEGATIVA: sob esta leitura, E_fluxo = c^5.tau/(4.pi.G) vale da ordem de 10^57 eV (56 < log10 < 58): NAO e' E0; a ponte E_fluxo = E0 do Kimi NAO vale aqui",
+440986          56.0 < _m405.log10(e_fluxo_ev_) < 58.0 and e_fluxo_ev_ / u_ > 1.0e50, [e_fluxo_ev_])
+440987      ck_("x9", "★★ tau = hbar/Delta e' tempo proprio, nao t_P: tau/t_P > 1e25; ler tempoDoRetido como o tau* do sistema e' leitura [ONTO] a ratificar pelo operador, e nao mexe no ramo canonico",
+440988          tau_s_ / t_p_ > 1.0e25, [tau_s_, t_p_])
+440989      incl_ = (0.01, 0.05, 0.2, 0.6); ks_ = [(4.0 * 9.8 / (0.1 * a_)) * (1.5 * 1.0 * 9.8 * 0.1 * a_) for a_ in incl_]
+440990      ck_("x10", "★ o disco: o invariante K = Omega^2.E nao depende da inclinacao (Omega^2 = 4g/(a.ang), E = (3/2).M.g.a.ang, um disco de teste, em quatro inclinacoes, |erro| <= 1e-12 relativo), logo o angulo nao fixa K: K segue [OPEN]; conferencia por construcao: a inclinacao cancela na conta",
+440991          all(_v405_rel(k_, 6.0 * 1.0 * 9.8 ** 2) <= 1e-12 for k_ in ks_), [ks_[0]])
+440992      e0_rg_ = ((core_.get("lei_do_diminuto_v405") or {}).get("values") or {}).get("E0_eV"); tn_rg_ = ((core_.get("lei_do_diminuto_v405") or {}).get("values") or {}).get("tonica_eV")
+440993      ck_("x11", "★★★ o_gap_com_unidade e o fecho the_gap_closes: o gap espectral na unidade posta e' u, o E0 da Lei do Diminuto (o E0 do registro lei_do_diminuto_v405 == u a 1e-12 relativo), e a tonica fica meio-tom acima dele (tonica.e^(-1/2) = u); Delta NAO e' gap: o gap e' 1/beta vezes Delta",
+440994          isinstance(e0_rg_, float) and isinstance(tn_rg_, float) and _v405_rel(e0_rg_, u_) <= float(c_["rel_tol"]) and _v405_rel(tn_rg_ * _m405.exp(-0.5), u_) <= float(c_["rel_tol"]) and _v405_rel(u_ / dl_, 1.0 / beta_) <= 1e-15 and u_ / dl_ > 10.0, [u_, u_ / dl_])
+440995      vals_ = {"beta": beta_, "u_posto_eV": u_, "gap_espectral_eV": u_, "gap_sobre_Delta": u_ / dl_, "theta_M": th_m_, "Delta_eV": dl_, "tau_por_eV": tau_, "tau_s": tau_s_, "Gamma_B_eV": gam_, "Q": q_, "omega_psion_eV": om_, "tonica_eV": dl_ / alfa_, "E_fluxo_eV": e_fluxo_ev_, "log10_E_fluxo_eV": _m405.log10(e_fluxo_ev_), "E_fluxo_sobre_E0": e_fluxo_ev_ / u_, "tau_sobre_t_planck": tau_s_ / t_p_, "m_nu_meV_core": m_core_}
+440996      return {"passed": all(k_["ok"] for k_ in checks_), "checks": checks_, "values": vals_, "n_checks": len(checks_)}
+440997  
+440998  
+440999  def _v405_gap_registro(r_, core_, spec_):
+441000      """v405 -- o registro por especificacao gap_v405: o MOTOR (_v392_registro) le as fontes, a fala, os termos do kernel e as checagens; aqui se somam o calculo em runtime e a guarda das frases. Fail-closed: qualquer elo derruba a selagem; excecao vira falha visivel; nao move o gate."""
+441001      import json as _j405
+441002      beta_rt_, beta_rel_, dois_nomes_, beta_ok_ = _v398_beta(core_)
+441003      try:
+441004          mec_ = v405_gap_mechanics(beta_rt_, core_, spec_["constants"])
+441005      except Exception as e_:   # noqa: BLE001
+441006          mec_ = {"passed": False, "checks": [], "values": {}, "n_checks": 0, "erro": repr(e_)[:300]}
+441007      txt_ = _j405.dumps({k_: r_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "extras")}, ensure_ascii=False)
+441008      viol_ = list(_v405_guarda_frases(txt_)) + list(_v405_guarda_frases(str(r_.get("verdict"))))
+441009      motor_ok_ = r_.get("all_verified") is True
+441010      ok_ = bool(motor_ok_ and beta_ok_ and mec_["passed"] and mec_["n_checks"] == spec_["n_checks_runtime"] and not viol_)
+441011      r_.update(mechanics={"passed": mec_["passed"], "n_checks": mec_["n_checks"], "checks": mec_["checks"]}, values=mec_["values"], beta_ok=beta_ok_, runtime_executed=True, guarda_frases_violacoes=viol_[:5], all_verified=ok_)
+441012      if motor_ok_ and not ok_:
+441013          r_["verdict"] = "%s__NOT_SEALED_THIS_RUN__RUNTIME_MEASURES_OR_BETA__GATE_UNMOVED" % spec_["veredito_prefixo"]
+441014      return r_
+441015  
+441016  
+441017  _V405_MECANICAS = {"ponte": v405_ponte_mechanics, "tensao": v405_tensao_mechanics, "identidade": v405_identidade_mechanics, "observador": v405_observador_mechanics, "diminuto": v405_diminuto_mechanics, "tonica": v405_tonica_mechanics, "disco": v405_disco_mechanics, "psion": v405_psion_mechanics}
+441018  
+441019  
+441020  def _v405_formal(core, c_, txt_):
+441021      """A evidencia FORMAL do registro, lida do kernel do PROPRIO rito: a escada exata, a composicao e os teoremas do contrato (bandeira True, trio, proveniencia no modulo da pedra), os termos antigos que a pedra cita (no trio, com a proveniencia que o compilador emite),
+441022      a fonte da pedra por sha256 (embutida == contrato == hash formal do rito), as falas de 30/10 a 01/11 por sha256, o TEXTO-CONTEXTO no kernel embutido e as duas guardas de texto (a P18 e a das frases, v405). Devolve um dict; `formal` e' o conjunto."""
+441023      import hashlib, json as _j405
+441024      kf_ = core.get("kernel_formalization") or {}; axr_ = kf_.get("axiom_report") or {}; src_ = kf_.get("declaration_sources_v394") or {}
+441025      trio_ = {"propext", "Classical.choice", "Quot.sound"}
+441026      lad_ = core.get("external_ladder") or {}
+441027      cnt_ = [lad_.get("n_theorems_clean"), lad_.get("n_theorems_expected"), c_["expected_ladder"]]
+441028      exact_ = all(type(x_) is int for x_ in cnt_) and len(set(cnt_)) == 1
+441029      em_trio_ = lambda n_: bool(isinstance(axr_.get(n_), list) and all(isinstance(x_, str) for x_ in axr_.get(n_)) and set(axr_.get(n_)) <= trio_)
+441030      per_ = {th_: bool(em_trio_(th_) and kf_.get(fl_) is True and src_.get(th_) == c_["stone"]["path"]) for th_, fl_ in c_["theorems"].items()}
+441031      sup_ = {n_: bool(em_trio_(n_) and src_.get(n_) == p_) for n_, p_ in c_["support"].items()}
+441032      cit_ = {n_: bool(em_trio_(n_) and src_.get(n_) == p_) for n_, p_ in c_["cited_outside"].items()}
+441033      aux_ = {n_: bool(em_trio_(n_) and src_.get(n_) == c_["stone"]["path"]) for n_ in c_["auxiliaries_outside_the_composition"]}
+441034      body_ = _EMBEDDED_KERNEL_FILES.get(c_["stone"]["path"])
+441035      src_ok_ = bool(isinstance(body_, str) and hashlib.sha256(body_.encode("utf-8")).hexdigest() == c_["stone"]["sha256"] and (kf_.get("formal_files_sha256") or {}).get(c_["stone"]["path"]) == c_["stone"]["sha256"])
+441036      ver_ = {}
+441037      for k_ in c_["verbatins"]:
+441038          v_ = _V405_VERBATINS2.get(k_)
+441039          ver_[k_] = bool(v_ and hashlib.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"]))
+441040      unc_th_, unc_fl_ = c_["unconditional"]["theorem"], c_["unconditional"]["flag"]
+441041      unc_ = {"theorem": unc_th_, "flag": unc_fl_, "flag_true": kf_.get(unc_fl_) is True, "axioms": axr_.get(unc_th_), "in_trio": em_trio_(unc_th_), "declared_in": src_.get(unc_th_), "in_kernel": bool(per_.get(unc_th_)),
+441042              "composition": "NO_CERTIFICATE_AS_HYPOTHESIS" if not c_.get("named_hypotheses_in_the_statement") else "CONDITIONAL_ON_NAMED_HYPOTHESES_IN_THE_STATEMENT"}
+441043      key_th_, key_fl_ = c_["key_theorem"]["theorem"], c_["key_theorem"]["flag"]
+441044      key_ = {"theorem": key_th_, "flag": key_fl_, "flag_true": kf_.get(key_fl_) is True, "in_trio": em_trio_(key_th_), "declared_in": src_.get(key_th_), "in_kernel": bool(per_.get(key_th_)), "statement": c_["key_statement"]}
+441045      cx_ = c_["context"]; cb_ = _EMBEDDED_KERNEL_FILES.get(cx_["path"])
+441046      ctx_ = {"path": cx_["path"], "needles": list(cx_["needles"]), "text_in_embedded_kernel": bool(isinstance(cb_, str) and all(n_ in cb_ for n_ in cx_["needles"]))}
+441047      ctx_["ok"] = bool(ctx_["text_in_embedded_kernel"])
 ````

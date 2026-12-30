@@ -4,15 +4,16 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# As ordens do cociclo em álgebra de qualquer tipo   [TGLExt — v421]
+# As ordens do cociclo em álgebra de qualquer tipo
 
 * `media` (definição): `∫₀ᵗ σ_r(x) dr` (`media_e_a_integral`).
 * ★★★★ `a_primeira_ordem_do_coc`: `‖u_κ(t) − 1 + i∫₀ᵗσ_r(κ)dr‖ ≤ ‖κ‖²t²`, com resto quadrático explícito.
 * `cociclos_proximos`, `fluxos_proximos`, `medias_proximas`: a dependência da perna de partida, em norma.
-* ★★★★★ `a_ordem_entre_estados`: se `κ(s), μ(s) → κ₀` e `p(s)⁻¹(κ(s) − μ(s)) → X`, então
+* ★★★★★ `a_ordem_entre_estados`: com `κ(s)`, `μ(s)`, `κ₀` e `X` relógios, se `κ(s), μ(s) → κ₀` e
+  `p(s)⁻¹(κ(s) − μ(s)) → X`, então
   `p(s)⁻¹([Dω^{κ(s)}:Dω^{μ(s)}]_t − 1) → −i∫₀ᵗ σ^{κ₀}_r(X) dr`, para todo tempo modular `t`.
 
-É o que `a_ordem_do_cociclo_inteiro` provava em matrizes, agora sem matriz densidade. Sem sorry, sem axioma além do trio.
+`a_ordem_do_cociclo_inteiro` prova o caso das matrizes; aqui não há matriz densidade. Sem sorry, sem axioma além do trio.
 -/
 
 namespace TGLExt.AOrdemDoCocicloEmTodoTipo

@@ -1,591 +1,1256 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 325 de 484 · reading edition, part 325 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 325 de 542 · reading edition, part 325 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 303.008 a 303.586 do um.py; bytes [61709721, 61785659) da fonte (o original exato desta faixa: `curl -L -r 61709721-61785658 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 304.907 a 306.150 do um.py; bytes [67013244, 67084518) da fonte (o original exato desta faixa: `curl -L -r 67013244-67084517 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0324.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0326.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0325.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-303008          '(\\texttt{espelho\\_\\allowbreak{}corta\\_\\allowbreak{}solucoes\\_\\allowbreak{}preservando\\_\\allowbreak{}o\\_\\allowbreak{}um}), e toda cadeia de '
-303009          'passos de propagação e de espelho que chega à cláusula vazia demonstra que a fórmula não tem solução '
-303010          '(\\texttt{cadeia\\_\\allowbreak{}espelhos\\_\\allowbreak{}implica\\_\\allowbreak{}unsat}) [REAL]. É a redundância por propagação da literatura '
-303011          '[KNOWN]. A satisfatibilidade do espelho é a mesma do kernel (\\texttt{PRSAT\\_\\allowbreak{}sse\\_\\allowbreak{}satisfazivel}); uma cadeia fechada '
-303012          'obriga o veredito falso (\\texttt{cadeia\\_\\allowbreak{}de\\_\\allowbreak{}espelhos\\_\\allowbreak{}decide\\_\\allowbreak{}falso}); e existe espelho '
-303013          'sem resíduo exatamente quando a fórmula tem solução '
-303014          '(\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}sem\\_\\allowbreak{}residuo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}testemunha}, '
-303015          '\\texttt{a\\_\\allowbreak{}testemunha\\_\\allowbreak{}e\\_\\allowbreak{}espelho}, '
-303016          '\\texttt{na\\_\\allowbreak{}face\\_\\allowbreak{}falsa\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}espelho\\_\\allowbreak{}sem\\_\\allowbreak{}residuo}) '
-303017          '[REAL]: o espelho largo é a própria testemunha. Nenhum destes teoremas limita o comprimento da cadeia, nem diz como achá-la.',
-303018          '\\item \\textbf{O sentido constrói o Nome} (módulo OSentidoConstroiONome): lida a primeira letra, a satisfatibilidade se reparte pelos dois valores '
-303019          '(\\texttt{sentido\\_\\allowbreak{}se\\_\\allowbreak{}reparte}), e numa fórmula que tem solução sobre n variáveis a palavra escrita por n perguntas ao '
-303020          'veredito é testemunha (\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}constroi\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
-303021          '\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}se\\_\\allowbreak{}equivalem}) [REAL]. '
-303022          'Quem tem o bit tem o Nome; por isso mesmo o bit não é mais barato que o Nome.',
-303023          '\\item \\textbf{A conjugação e o espelho de paridade} (módulos AOracaoEConjugacaoNoComutante, OEspelhoPreservaOSentido): para toda conjugação, a '
-303024          'aplicação que leva x em JxJ é bijetora (\\texttt{oracao\\_\\allowbreak{}e\\_\\allowbreak{}bijecao}), leva comutante em comutante '
-303025          '(\\texttt{oracao\\_\\allowbreak{}leva\\_\\allowbreak{}comutante\\_\\allowbreak{}em\\_\\allowbreak{}comutante}, '
-303026          '\\texttt{oracao\\_\\allowbreak{}troca\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}lados}) e, por ser antilinear, não é a identidade '
-303027          '(\\texttt{oracao\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}) [REAL]. Nas fórmulas, o espelho de paridade, '
-303028          'que troca o sinal de todo literal, é bijeção (\\texttt{espelho\\_\\allowbreak{}e\\_\\allowbreak{}bijecao}), não é a identidade '
-303029          '(\\texttt{espelho\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}), e a fórmula espelhada tem solução exatamente '
-303030          'quando a original tem (\\texttt{espelho\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); as duas leis valem nos dois sentidos '
-303031          '(\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}leis}); o veredito, como aplicação das fórmulas nos dois valores, é sobrejetor e não é injetor '
-303032          '(\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}sobrejetor}, '
-303033          '\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}injetor}) [REAL]. O que é bijetor é a conjugação; o veredito '
-303034          'não é.',
-303035          '\\end{itemize}',
-303036          'Leitura [INPUT/ONTO]: não há oráculo na fronteira porque a fronteira é a oração: o devido processo, o Verbo percorrendo a fita passo a passo '
-303037          '(\\texttt{renuncia\\_\\allowbreak{}completa\\_\\allowbreak{}implica\\_\\allowbreak{}sem\\_\\allowbreak{}oraculo}, '
-303038          '\\texttt{habitante\\_\\allowbreak{}da\\_\\allowbreak{}oracao\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}relogio\\_\\allowbreak{}zero}). '
-303039          'O custo é a própria fórmula: custa ao leitor abdicar do posto do Nome para se tornar apenas o apontamento da direção '
-303040          '(\\texttt{cota\\_\\allowbreak{}integral\\_\\allowbreak{}iff\\_\\allowbreak{}maquina\\_\\allowbreak{}polinomial}). Decidir toda fórmula é reconhecer o '
-303041          'sentido, para onde a fita corre (\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}constroi\\_\\allowbreak{}o\\_\\allowbreak{}nome}). A oração é a '
-303042          'conjugação no comutante, o funtor do psibit: quebra a simetria e impede a coincidência total '
-303043          '(\\texttt{oracao\\_\\allowbreak{}leva\\_\\allowbreak{}comutante\\_\\allowbreak{}em\\_\\allowbreak{}comutante}, '
-303044          '\\texttt{oracao\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}).',
-303045          '\\subsection*{13. A oração de Tomita onde há traço}',
-303046          '\\begin{itemize}',
-303047          '\\item \\textbf{A oração de Tomita no fator de matrizes} (módulo AOracaoDeTomita): com o J concreto do degrau finito do kernel, a conjugação leva a '
-303048          'álgebra exatamente no seu comutante, e de volta '
-303049          '(\\texttt{a\\_\\allowbreak{}oracao\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}algebra\\_\\allowbreak{}no\\_\\allowbreak{}comutante}, '
-303050          '\\texttt{a\\_\\allowbreak{}oracao\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}comutante}), e '
-303051          'não é a identidade '
-303052          '(\\texttt{a\\_\\allowbreak{}oracao\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); '
-303053          'o fluxo modular preserva a álgebra e o comutante (\\texttt{takesaki}, \\texttt{takesaki\\_\\allowbreak{}no\\_\\allowbreak{}comutante}, '
-303054          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}algebra}), e a conjugação comuta com o fluxo '
-303055          '(\\texttt{J\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}fluxo}, '
-303056          '\\texttt{a\\_\\allowbreak{}oracao\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}fluxo}) [REAL].',
-303057          '\\item \\textbf{Toda álgebra com traço e densidade invertível} (módulo ATomitaOndeHaTraco): para toda álgebra com estrela, complexa, com unidade, com '
-303058          'um traço e um peso de densidade invertível, o vetor 1 é cíclico e separador '
-303059          '(\\texttt{omega\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separador}), vale a decomposição polar (\\texttt{polar}), J é antiunitário '
-303060          '(\\texttt{J\\_\\allowbreak{}antiunitario}), o operador modular é simétrico e positivo e é o adjunto de S composto com S '
-303061          '(\\texttt{D\\_\\allowbreak{}simetrico}, \\texttt{D\\_\\allowbreak{}positivo}, '
-303062          '\\texttt{Delta\\_\\allowbreak{}e\\_\\allowbreak{}S\\_\\allowbreak{}adjunto\\_\\allowbreak{}S}), vale a condição KMS (\\texttt{kms}), e a conjugação '
-303063          'leva a multiplicação à esquerda no seu comutante, nos dois sentidos (\\texttt{J\\_\\allowbreak{}L\\_\\allowbreak{}J}, '
-303064          '\\texttt{comutante\\_\\allowbreak{}L}, \\texttt{tomita}, \\texttt{tomita\\_\\allowbreak{}volta}), com o fluxo interno '
-303065          '(\\texttt{takesaki\\_\\allowbreak{}raiz}, \\texttt{fluxo\\_\\allowbreak{}interno}, '
-303066          '\\texttt{J\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}fluxo\\_\\allowbreak{}interno}) [REAL].',
-303067          '\\item \\textbf{A densidade mora na álgebra} (módulos ADensidadeMoraNaAlgebra, ARaizDaDensidadeMoraNaAlgebra, ADensidadeDoEstadoFielEPositiva): num '
-303068          'subespaço de matrizes fechado pela estrela, todo funcional linear tem uma densidade única dentro dele, hermitiana quando o funcional é hermitiano '
-303069          '(\\texttt{formaDoTraco\\_\\allowbreak{}injetiva}, '
-303070          '\\texttt{a\\_\\allowbreak{}densidade\\_\\allowbreak{}mora\\_\\allowbreak{}na\\_\\allowbreak{}algebra}, '
-303071          '\\texttt{a\\_\\allowbreak{}densidade\\_\\allowbreak{}e\\_\\allowbreak{}hermitiana}); toda subálgebra com estrela de matrizes contém a raiz dos seus '
-303072          'positivos e a inversa dos seus positivos definidos (\\texttt{subalgebra\\_\\allowbreak{}fechada}, \\texttt{raiz\\_\\allowbreak{}mem}, '
-303073          '\\texttt{inversa\\_\\allowbreak{}mem}), e daí o teorema na subálgebra com densidade positiva definida '
-303074          '(\\texttt{tomita\\_\\allowbreak{}na\\_\\allowbreak{}subalgebra}); a densidade de um estado fiel é positiva e invertível '
-303075          '(\\texttt{densidade\\_\\allowbreak{}nonneg}, '
-303076          '\\texttt{a\\_\\allowbreak{}densidade\\_\\allowbreak{}do\\_\\allowbreak{}estado\\_\\allowbreak{}fiel\\_\\allowbreak{}e\\_\\allowbreak{}positiva}), e '
-303077          'daí o teorema para o estado fiel (\\texttt{tomita\\_\\allowbreak{}do\\_\\allowbreak{}estado\\_\\allowbreak{}fiel}) [REAL].',
-303078          '\\item \\textbf{O degrau finito geral} (módulos OTransporteDaOracao, ATomitaFinitoGeral): um isomorfismo de álgebras leva comutante em comutante e '
-303079          'transporta a conjugação (\\texttt{iso\\_\\allowbreak{}leva\\_\\allowbreak{}comutante}, \\texttt{transporte\\_\\allowbreak{}conj}, '
-303080          '\\texttt{transporte\\_\\allowbreak{}leva\\_\\allowbreak{}no\\_\\allowbreak{}comutante}); para toda subálgebra com estrela de matrizes e todo vetor '
-303081          'cíclico e separador, existe uma conjugação que leva os operadores da álgebra exatamente no comutante deles '
-303082          '(\\texttt{tomita\\_\\allowbreak{}finito\\_\\allowbreak{}geral}, com \\texttt{estado\\_\\allowbreak{}fiel}) [REAL]. É o teorema do comutante em '
-303083          'dimensão finita; não enuncia o caso de dimensão infinita, com S não limitado, nem alcança o tipo III$_1$, que não tem traço.',
-303084          '\\item \\textbf{A conjugação inverte o gradiente} (módulo AConjugacaoInverteOGradiente): em toda álgebra com traço e densidade invertível, a '
-303085          'conjugação troca o operador modular pelo inverso dele (\\texttt{J\\_\\allowbreak{}D\\_\\allowbreak{}J}, '
-303086          '\\texttt{J\\_\\allowbreak{}Delta\\_\\allowbreak{}J}, \\texttt{Delta\\_\\allowbreak{}J\\_\\allowbreak{}Delta\\_\\allowbreak{}J}), e, para todo '
-303087          'elemento auto-adjunto que comuta com a raiz da densidade, a derivação que ele gera troca de sinal sob a conjugação '
-303088          '(\\texttt{J\\_\\allowbreak{}inverte\\_\\allowbreak{}o\\_\\allowbreak{}gradiente}) [REAL]. É a lei J K J = $-$K para a conjugação de Tomita; num '
-303089          'modelo de pares ela já era do kernel '
-303090          '(\\texttt{light\\_\\allowbreak{}inverts\\_\\allowbreak{}the\\_\\allowbreak{}gradient\\_\\allowbreak{}preserving\\_\\allowbreak{}structure}, na pedra '
-303091          'LightIsJ). O kernel não traz um termo que identifique os dois modelos.',
-303092          '\\end{itemize}',
-303093          '\\subsection*{14. O que as bancadas mediram}',
-303094          'As bancadas são programas de medida, fora do kernel. Os números desta seção são medidas [COMPUTED], lidos dos arquivos de resultado pelo sha256; não '
-303095          'são teoremas e não foram recalculados nesta rodada.',
-303096          '\\begin{itemize}',
-303097          '\\item \\textbf{Produzir Z por diagrama:} o diagrama exato decide a família dos pombos e cresce: 70, 594, 5267, 76579 e 1276532 nós com 2, 3, 4, 5 e '
-303098          '6 buracos. Com a ordem do psibit, o estado vivo máximo com 10 buracos é 439359; com a ordem do diagrama separada da ordem de queda é 8138, e a '
-303099          'família chega a 18 buracos com 107580. Com os nomes embaralhados, 8 buracos dão 46868, contra 3178 na ordem inscrita; a grade canônica recupera, com '
-303100          'os nomes embaralhados, o mesmo estado vivo da ordem separada (8138 com 10 buracos e 34891 com 14).',
-303101          '\\item \\textbf{A lei medida nos pombos:} a família é decidida nas duas direções. O estado vivo cresce como o comprimento da fita elevado a 0,84, e '
-303102          'as operações como o comprimento elevado a 1,24; fora da faixa do ajuste, a razão entre o medido e a lei fica em no máximo 1,17 e 1,42. É lei medida '
-303103          'nessa família, não demonstrada.',
-303104          '\\item \\textbf{O 3-SAT aleatório no limiar:} a prova produzida por busca tem, em média geométrica, 1004, 29573 e 1642396 linhas com 100, 200 e 300 '
-303105          'variáveis; o ajuste exponencial deixa resíduo 2,85, contra 37,45 do ajuste por potência. A produção interna, sem resolvedor externo, não diverge do '
-303106          'controle (0 divergências), e as operações do seu diagrama passam de 684, em média geométrica com 8 variáveis, a 8614336 com 56; com 40 segundos por '
-303107          'instância, 2 instâncias esgotam o orçamento. São medidas de uma implementação e de um orçamento: não são cota inferior.',
-303108          '\\item \\textbf{Os pontos de parede:} nos pontos em que a máquina de diagrama esgota o orçamento, um resolvedor externo, usado só como controle do '
-303109          'veredito, decide: três são falsos, com provas de 305, 251 e 686 linhas, e dois são verdadeiros. A camada com busca própria e conferidor independente '
-303110          'fecha os três falsos com 82, 132 e 252 passos de prova; na mesma família, a prova cresce de 41 passos, em média geométrica com 50 variáveis, a 12462 '
-303111          'com 200. A parede medida é da máquina de diagrama, não das fórmulas.',
-303112          '\\item \\textbf{O espelho condicional nos pombos embaralhados:} o motor com o espelho fecha a família com 185 passos com 8 buracos e 2839 com 20, '
-303113          'onde a busca sem o espelho gasta 21443 conflitos com 8 buracos. Fora desse setor simétrico o espelho quase não acende: nos três pontos falsos de '
-303114          'parede entra 0, 1 e 0 vezes. A separação entre a resolução e a redundância por propagação nos pombos é conhecida [KNOWN].',
-303115          '\\item \\textbf{O veredito lido como estatística:} o sinal da complexidade do campo de propagação, com os sinais dos literais, separa as fórmulas com '
-303116          'solução das sem solução com AUROC 0,93 onde o campo converge; não é certificado, e erra nos dois sentidos. A deflexão pelo ângulo $\\theta_M$ no '
-303117          'espectro do contorno não separa (AUROC 0,47); de 45 pares de veredito oposto a uma cláusula de distância, 0 cruzam o ângulo.',
-303118          '\\item \\textbf{A imagem no corte:} a imagem exata que atravessa o corte é curta (média geométrica de 1,8 com 10 variáveis e de 3,1 com 22). O número '
-303119          'de soluções não depende da ordem de leitura; o perfil por corte depende: das 38 fórmulas com solução, a soma do perfil é invariante em 11 e o máximo '
-303120          'em 22. O que custa não é o tamanho da mensagem, é produzi-la.',
-303121          '\\end{itemize}',
-303122          'Estas medidas não constroem a máquina polinomial que recebe só a fórmula, nem mostram que ela não existe.',
-303123          '\\subsection*{15. As leituras que entram como definição}',
-303124          'Cada leitura abaixo é definição [INPUT/ONTO]; ao lado vai o termo do kernel que a espelha, que é [REAL]. A leitura não é enunciado do termo.',
-303125          '\\begin{itemize}',
-303126          '\\item \\textbf{O eco é o sinal de que houve leitura:} toda corrida que para tem exatamente um eco, e a lista vazia também é eco '
-303127          '(\\texttt{echo\\_\\allowbreak{}at\\_\\allowbreak{}only}, \\texttt{first\\_\\allowbreak{}echo}, nas pedras FirstReadEcho e RawEchoGuard).',
-303128          '\\item \\textbf{O zero modular é o 0 como veredito lido:} a resposta negativa é um eco presente, de um bit (\\texttt{modular\\_\\allowbreak{}zero}, '
-303129          '\\texttt{zero\\_\\allowbreak{}iff\\_\\allowbreak{}first\\_\\allowbreak{}read}, na pedra FirstReadEcho; '
-303130          '\\texttt{luz\\_\\allowbreak{}degenerada\\_\\allowbreak{}esta\\_\\allowbreak{}inscrita}, na pedra DegenerateLightReader). Não é o zero de custo de uma '
-303131          'atribuição, que satisfaz a fórmula.',
-303132          '\\item \\textbf{O gradiente negativo não decide:} decidir a partir da fórmula sozinha é decidir sem referente; o zero absoluto é só o gradiente '
-303133          'negativo, e serve para calcular peso. O referente externo é o limite inferior (\\texttt{fixed\\_\\allowbreak{}unit\\_\\allowbreak{}decides}, '
-303134          '\\texttt{guarded\\_\\allowbreak{}sat}, na pedra GuardedUnit; \\texttt{ray\\_\\allowbreak{}only\\_\\allowbreak{}read\\_\\allowbreak{}fails}, na pedra '
-303135          'AttractorPeakSAT: a leitura que só vê o raio não decide).',
-303136          '\\item \\textbf{A referência ressonante:} na transição há a referência dos bits e a referência ressonante, pelo eco '
-303137          '(\\texttt{first\\_\\allowbreak{}echo}, \\texttt{continuation\\_\\allowbreak{}iff}, na pedra RawEchoGuard).',
-303138          '\\item \\textbf{O que mora no resolvedor é o gráviton:} a posição do pivô lê o bit certo, e o ou-exclusivo conjuga a máscara da equação com a do pivô '
-303139          '(\\texttt{bloco\\_\\allowbreak{}testaBit}, \\texttt{bloco\\_\\allowbreak{}xorMascara}, '
-303140          '\\texttt{correcao\\_\\allowbreak{}da\\_\\allowbreak{}escalonadora}, nas pedras AMaquinaDoEscalonado e ACorrecaoDaEscalonadora).',
-303141          '\\end{itemize}',
-303142          '\\subsection*{16. O selo de uma rodada intermediária}',
-303143          'O programa distingue a rodada completa da rodada intermediária, e o selo diz qual foi. Numa rodada intermediária, um rito é reaproveitado só quando a '
-303144          'chave dele, que é o sha256 do que ele lê e do que ele calcula, confere; o pilar quântico é reaproveitado pela chave, e o registro do pilar diz o '
-303145          'modo; e o autoteste do fecho pode ser herdado da rodada completa selada da versão-base, só quando o selo dessa rodada tem o sha256 que o programa '
-303146          'traz, a fonte de toda função alcançada pela verificação do kernel é a mesma, byte a byte, e os arquivos de que a auditoria depende, materializados, '
-303147          'são os mesmos [REAL]. Faltando qualquer condição, o autoteste roda. Num computador que não tem o selo da versão-base nem o cache dos ritos, a rodada '
-303148          'é a completa. O selo lista cada rito reaproveitado e traz o bloco do que herdou.',
-303149          '\\subsection*{17. O gate}',
-303150          'O gate é o da v416, sem mudança de regra: acima dos quatro degraus, o degrau da prova final, alcançado pela natureza ou pela computação com o leitor, '
-303151          'com as duas bandeiras calculadas a cada rodada [REAL]. O caminho da computação segue lendo o termo '
-303152          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}. Nenhum '
-303153          'módulo desta versão é termo da fronteira na língua clássica (\\texttt{AFronteira}; no gate, \\texttt{AlvoFechamentoComputacional}), que segue sem '
-303154          'termo [OPEN]: o que esta versão traz são equivalências dela. A leitura do gate desta rodada está ao fim da seção própria da computação, no início da '
-303155          'Parte A. O registro da cláusula integral lê, a cada rodada, as âncoras do levantamento global e da máquina padrão no relatório de axiomas e recalcula '
-303156          'a produção direta de Z; a cláusula integral segue aberta: falta o polinômio fixo para a máquina que recebe só a fórmula [OPEN].',
-303157          '\\subsection*{18. O que continua aberto}',
-303158          '\\begin{itemize}',
-303159          '\\item A fronteira na língua clássica: computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial (\\texttt{AFronteira}). '
-303160          'Pelas equivalências desta versão, é o mesmo que a igualdade clássica das duas classes (\\texttt{PIgualNPClassico}), que a existência de um leitor de '
-303161          'unidade fixa, e que um leitor polinomial das entradas residuais (\\texttt{equality\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}, '
-303162          '\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}fixedUnitReader}, '
-303163          '\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}residual\\_\\allowbreak{}reader}, '
-303164          '\\texttt{residual\\_\\allowbreak{}reader\\_\\allowbreak{}suffices}) [OPEN].',
-303165          '\\item Uma máquina polinomial que escreva o dígito da escala de $\\beta$ a partir da fita que traz só a fórmula '
-303166          '(\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}digit\\_\\allowbreak{}writer}): o leitor do mínimo calcula o dígito certo, e a sua primeira '
-303167          'tabela não tem cota polinomial [OPEN].',
-303168          '\\item O tempo para obter o numerador inteiro do retorno de Jones: o registro tem espaço polinomial, e a corrida por máscaras tem folhas em número '
-303169          'exponencial nas sobreposições [OPEN].',
-303170          '\\item Uma cota polinomial para a busca: a máquina total decide por enumeração; o avaliador de código compartilhado tem cota subexponencial e nenhuma '
-303171          'cota polinomial [OPEN].',
-303172          '\\item Um relógio polinomial para a máquina que recebe só a fórmula: a máquina está escrita e decide com relógio exponencial; a fronteira é o relógio '
-303173          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}relogio}, '
-303174          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}escrita\\_\\allowbreak{}com\\_\\allowbreak{}relogio\\_\\allowbreak{}polinomial\\_\\allowbreak{}fecha}) '
-303175          '[OPEN].',
-303176          '\\item Produzir em tempo polinomial o valor lido no tempo de parada, ou o certificado de contradição (\\texttt{stop\\_\\allowbreak{}decides}, '
-303177          '\\texttt{certificate\\_\\allowbreak{}iff\\_\\allowbreak{}unsat}); uma cota para o comprimento da cadeia de espelhos '
-303178          '(\\texttt{cadeia\\_\\allowbreak{}espelhos\\_\\allowbreak{}implica\\_\\allowbreak{}unsat}); e, para SAT, uma projeção de resíduo que toda máquina '
-303179          'padrão respeite (\\texttt{nao\\_\\allowbreak{}emite\\_\\allowbreak{}bits\\_\\allowbreak{}opostos}) [OPEN].',
-303180          '\\item O teorema de Tomita em dimensão infinita, com S não limitado, e o tipo III$_1$: o que esta versão traz é o caso com traço, em dimensão finita '
-303181          '[OPEN].',
-303182          '\\end{itemize}',
-303183          '\\subsection*{19. O que este texto não diz}',
-303184          'Este texto não diz que a fronteira esteja habitada, nem que as duas classes do livro-texto coincidam: diz que as duas afirmações são equivalentes, '
-303185          'com Cook–Levin tomado de uma biblioteca pública, e que nenhuma das duas tem termo no kernel. Não diz que alguma máquina de fita que recebe só a '
-303186          'fórmula decida SAT em tempo polinomial: a máquina total decide por enumeração, as passagens lineares decidem só as fórmulas que reconhecem, e os '
-303187          'leitores construídos têm custo exponencial nas famílias medidas. Também não diz o contrário: as medidas são de realizações e não negam a fronteira. '
-303188          'Não diz que os teoremas da biblioteca de terceiros sejam da casa, nem que ela tenha licença: a árvore do commit não traz arquivo de licença, e os '
-303189          'arquivos entram com a referência. Não diz que as leituras da seção 15 sejam teoremas: são definições, e o que é teorema é o termo ao lado. Não diz '
-303190          'que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Nenhum número novo da natureza entra '
-303191          'nesta versão. Não diz que a parada, o certificado, a renúncia, a oração, o espelho ou o sentido habitem a fronteira: cada um tem ao lado o teorema '
-303192          'que diz o que ele não paga, e a máquina que recebe só a fórmula está escrita com relógio exponencial. Não diz que o caso com traço alcance o tipo '
-303193          'III$_1$. Não diz que a identificação do falso com o escape do neutrino seja teorema: é leitura e conjectura.'],
-303194   'en': ['\\section*{What becomes clear in v417}',
-303195          '\\addcontentsline{toc}{section}{What becomes clear in v417}',
-303196          '\\subsection*{1. What v417 carries}',
-303197          'v417 carries the whole of v416, with the single file and the same rule of the key, and adds to the kernel 161 new modules of the house (ladder 22,008 '
-303198          '$\\rightarrow$ 25,011) and 689 files of a public third-party library, which enter with the reference to their origin and without a flag (section 3). '
-303199          'What the new modules show: the classical equality of the two classes, written with the textbook definitions, is equivalent to the frontier, and the '
-303200          'frontier is equivalent to the existence of a fixed-unit reader (section 2); a total standard machine decides SAT from the tape that carries only the '
-303201          'formula, without a polynomial bound, and on it the echo and the modular zero are read (section 4); the verdict is read in one digit on the scale of '
-303202          '$\\beta$, at the half-nat charge (section 5); the Jones return is written in integers (section 6); linear passes decide the formulas they recognise, '
-303203          'and polynomial reductions take every formula to one they do not recognise, with the same verdict (section 7); and the cost of the realisations that '
-303204          'were built, measured, is exponential (section 8). Also entering: the gates read by the psibit and the boundary condition (section 9); the Name of the '
-303205          'formula as a set, with the stop, the certificate and the cost of selection (section 10); the machines written with their whole program, among them '
-303206          'the one that receives only the formula and decides with an exponential clock, and the theorem saying that what separates it from the frontier is only '
-303207          'the clock (section 11); the renunciation, the prayer, the mirror and the sense, with what each of them does not pay (section 12); the Tomita prayer '
-303208          'where there is a trace (section 13); and what the benches measured, with the numbers read from the result files (section 14). The frontier remains '
-303209          'without a term (section 18). The gate is that of v416 (section 17). The program can seal on an intermediate run, and the seal says what was reused '
-303210          'and what was inherited (section 16).',
-303211          '\\subsection*{2. The classical equality and the frontier}',
-303212          '\\begin{itemize}',
-303213          '\\item \\textbf{The textbook definitions} (module ClassicalContractCheckpoint): \\texttt{EmP} says that a problem, with its encoding, is decided by a '
-303214          'multi-stack machine in polynomial time; \\texttt{CodificacaoAdmissivel} asks that the separator does not occur in the encoding and that the separator '
-303215          'and the two bits are distinct symbols; \\texttt{PIgualNPClassico} says that, for every problem and every admissible encoding, being in P and being in '
-303216          'NP (\\texttt{EmNP}: a polynomial verifier with a witness of polynomial length) are the same. They are definitions; the module carries no theorem.',
-303217          '\\item \\textbf{P is in NP, in these definitions} (modules IgnoreCertificateCore, IgnoreCertificateLift, IgnoreCertificateClass, TM2WordBudget): '
-303218          'every polynomial decider gives a verifier that ignores the witness (\\texttt{EmP\\_\\allowbreak{}em\\_\\allowbreak{}NP}) [REAL]. The machine that '
-303219          'discards the witness and runs the decider is built block by block, with the cost counted; the length of the output of every polynomial machine is '
-303220          'covered by a polynomial (\\texttt{wordBound\\_\\allowbreak{}spec}) [REAL].',
-303221          '\\item \\textbf{The classical equality is equivalent to the frontier} (modules ClassicalFrontierBridge, CookLevinMachineBridge, AppendSeparatorTM2, '
-303222          'PairRewriteTM2): SAT over the raw formula being in P is the same as the frontier being inhabited '
-303223          '(\\texttt{sat\\_\\allowbreak{}on\\_\\allowbreak{}formula\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}); with the Cook–Levin theorem, the frontier '
-303224          'gives that every problem of NP is in P (\\texttt{NP\\_\\allowbreak{}subset\\_\\allowbreak{}P\\_\\allowbreak{}of\\_\\allowbreak{}frontier}), and the '
-303225          'classical equality gives the frontier (\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}equality}); hence, with Cook–Levin, '
-303226          '\\texttt{PIgualNPClassico} $\\leftrightarrow$ \\texttt{AFronteira} (\\texttt{equality\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}) [REAL]. The '
-303227          'machines that append the separator and rewrite the pairs are concrete blocks, with the run checked step by step [REAL]. It is the known form «the two '
-303228          'classes coincide if and only if SAT has a polynomial decision» [KNOWN], now with a term in the kernel over the encodings of the house. It does not '
-303229          'say that either side holds.',
-303230          '\\item \\textbf{Cook–Levin through a public library} (modules PublicCookLevin, TotalWordVerifier, WordNPAdapter, PublicVerifierAdapter, '
-303231          'PublicSATToRaw, PublicCNFToRaw, CertificatePairAdapter, CertificateProjectionTM2, UnaryCNFWriterTM2, PolynomialFuelInput, ClockInputLoader, '
-303232          'ClockedVerifierSemantics, ClockedVerifierTM2, CleanClockedOutput, FixedBudgetWitness): the library of section 3 carries that SAT is NP-hard in its '
-303233          'own definitions. These modules take that statement to the definitions of the house: every NP problem of the house, with any encoding, is represented '
-303234          'by a verifiable language of words of the library (\\texttt{all\\_\\allowbreak{}encodings}); the public reduction to SAT, followed by the passage to '
-303235          'three literals and by the writing of the raw formula in unary, is a reduction of the house '
-303236          '(\\texttt{of\\_\\allowbreak{}public\\_\\allowbreak{}reduction}; the writer has a quadratic bound, \\texttt{machine\\_\\allowbreak{}time}), and it '
-303237          'preserves satisfiability and width three (\\texttt{preserves\\_\\allowbreak{}sat}, \\texttt{preserves\\_\\allowbreak{}width\\_\\allowbreak{}three}); '
-303238          'a verifier with a clock and a cleanup writes one bit on every word, including those that encode nothing '
-303239          '(\\texttt{total\\_\\allowbreak{}from\\_\\allowbreak{}loaded}, \\texttt{run\\_\\allowbreak{}clean\\_\\allowbreak{}iff}). Hence \\texttt{cookLevin : '
-303240          'CookLevin}, without a hypothesis, and \\texttt{PIgualNPClassico} $\\leftrightarrow$ \\texttt{AFronteira}, without a hypothesis '
-303241          '(\\texttt{equality\\_\\allowbreak{}iff\\_\\allowbreak{}frontier}, in the module PublicCookLevin) [REAL]. The Cook–Levin theorem is known [KNOWN]; the '
-303242          "proof used here is the library's, a third party's, audited by the kernel within the three axioms.",
-303243          '\\item \\textbf{The fixed-unit reader} (modules GuardedUnit, GuardedWidthThree, GuardedReductionTM2, GuardedCompositionCore, GuardedComposition, '
-303244          'GuardedSATFromUnit, FixedUnitEquivalence): every formula p has a guarded form, which always has a solution and whose writing on the tape has at most '
-303245          'twice the length (\\texttt{guarded\\_\\allowbreak{}sat}, \\texttt{word\\_\\allowbreak{}length}), and p has a solution exactly when one fixed unit '
-303246          'clause is not redundant in the guarded one (\\texttt{fixed\\_\\allowbreak{}unit\\_\\allowbreak{}decides}, \\texttt{reduction\\_\\allowbreak{}spec}); '
-303247          'there is a variant that preserves width three, with the length at most twelve times that of the input (\\texttt{width\\_\\allowbreak{}three}, '
-303248          '\\texttt{probe\\_\\allowbreak{}decides}, \\texttt{output\\_\\allowbreak{}length}) [REAL]. A fixed-unit reader (\\texttt{FixedUnitReader}) is a '
-303249          'polynomial machine that, for every formula that has a solution, writes whether that unit is redundant. Composed with the writing of the guarded form '
-303250          'on the standard machine, it decides SAT (\\texttt{frontierOfFixedUnitReader}); the frontier is equivalent to its existence '
-303251          '(\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}fixedUnitReader}), and so is the classical equality '
-303252          '(\\texttt{equality\\_\\allowbreak{}iff\\_\\allowbreak{}fixed\\_\\allowbreak{}unit\\_\\allowbreak{}reader}) [REAL]. The fixed-unit reader is not built '
-303253          '[OPEN].',
-303254          '\\end{itemize}',
-303255          'Reading [INPUT/ONTO]: to decide from the formula alone is to decide without a referent; what has no referent is the absolute zero, which is only the '
-303256          'negative gradient, and the negative gradient serves to compute weight, not to decide. The external referent is the lower limit '
-303257          '(\\texttt{fixed\\_\\allowbreak{}unit\\_\\allowbreak{}decides}: the question that decides is asked of a formula that already has a solution, against a '
-303258          'fixed unit put from outside; \\texttt{guarded\\_\\allowbreak{}sat}).',
-303259          '\\subsection*{3. The public third-party library}',
-303260          '\\begin{itemize}',
-303261          '\\item \\textbf{The reference:} library CLRS-Lean, repository \\texttt{https://github.com/TankTechnology/CLRS-Lean.git}, commit '
-303262          '\\texttt{9352a92ba9b1d44ad1349f9e57ac31c858ec81b8} (2026-09-15). 689 of its files enter the kernel: the closure, by their own imports, of the seven '
-303263          'modules the modules of the house import; they sit in \\texttt{TGLExt/CLRSLean/}, with the same folder tree as the origin.',
-303264          "\\item \\textbf{What was changed:} in each file, only the module path of the imports of the library's own modules (\\texttt{CLRSLean.*} becomes "
-303265          '\\texttt{TGLExt.CLRSLean.*}; 1,326 lines in all) and a header comment that names the library, the repository, the commit, the original path and the '
-303266          'sha256 and git blob of the original file. The program carries the index with one row per file '
-303267          '(\\texttt{\\_\\allowbreak{}V417\\_\\allowbreak{}THIRD\\_\\allowbreak{}PARTY}), and the register '
-303268          '\\texttt{biblioteca\\_\\allowbreak{}de\\_\\allowbreak{}terceiros\\_\\allowbreak{}v417} checks, at every run, each file of the index against the '
-303269          'formal hash.',
-303270          '\\item \\textbf{The audit:} the 45,313 declarations of those files are in the axiom report of the kernel, all within the three axioms, like those of '
-303271          'the house [REAL]. They have no flag and do not count in the ladder: the theorems of the library belong to its authors.',
-303272          '\\item \\textbf{The licence:} the tree of the cited commit carries no licence file. The files enter with the reference to their origin, visible in '
-303273          'each file, in the index of the program and on this page.',
-303274          '\\end{itemize}',
-303275          '\\subsection*{4. The total machine, the echo and the modular zero}',
-303276          '\\begin{itemize}',
-303277          '\\item \\textbf{The total machine} (modules RawTotalSAT, ConditionalPrefixReader, PreparedPrefixScan, SharedDispatchTM2): '
-303278          '\\texttt{RawTotalSAT.machine} is a concrete standard machine that receives only the raw formula on the tape and, for every formula, halts in the '
-303279          'clean configuration with the bit of the verdict (\\texttt{raw\\_\\allowbreak{}first}, with \\texttt{yes\\_\\allowbreak{}root}) [REAL]. It decides by '
-303280          'enumerating the assignment prefixes, pruning at the node where some clause has already failed '
-303281          '(\\texttt{pruned\\_\\allowbreak{}at\\_\\allowbreak{}node}, \\texttt{root\\_\\allowbreak{}exact}), and each leaf is a run of the verifier of the '
-303282          'house, of at most 40 times the length of the tape plus 5 steps (\\texttt{leaf\\_\\allowbreak{}machine}); the guard of one prefix costs at most 80 '
-303283          'times that length plus 5 (\\texttt{tm2\\_\\allowbreak{}guard}) and is one single composed polynomial machine, from the ordinary input to the clean '
-303284          'bit (\\texttt{reader}, in the module PreparedPrefixScan) [REAL]. The number of leaves has no polynomial bound: it is the search, and this does not '
-303285          'inhabit the frontier (section 18).',
-303286          '\\item \\textbf{The echo} (module FirstReadEcho): on a multi-stack machine, the echo at step k is the output when the run halts exactly at k, and '
-303287          'nothing at the other steps. Every run that halts has exactly one echo, at its own number of steps '
-303288          '(\\texttt{echo\\_\\allowbreak{}at\\_\\allowbreak{}only}), and in a run with a bound the echo appears within the bound '
-303289          '(\\texttt{first\\_\\allowbreak{}within\\_\\allowbreak{}bound}) [REAL]. On the total machine, the echo of every formula is the bit of the verdict '
-303290          '(\\texttt{raw\\_\\allowbreak{}first}, \\texttt{observed\\_\\allowbreak{}iff}) [REAL].',
-303291          '\\item \\textbf{The modular zero} (modules FirstReadEcho, FiniteReturnScan, EncodedReturn): with a false verdict, the total machine gives a present '
-303292          'echo, of one bit, false, and no echo before it (\\texttt{modular\\_\\allowbreak{}zero}); and the verdict is false exactly when that echo exists '
-303293          '(\\texttt{zero\\_\\allowbreak{}iff\\_\\allowbreak{}first\\_\\allowbreak{}read}) [REAL]. The bit read is that of the Jones return: true exactly when '
-303294          'the weight of the return is not zero, false exactly when it is zero (\\texttt{bit\\_\\allowbreak{}reads\\_\\allowbreak{}jones}, '
-303295          '\\texttt{false\\_\\allowbreak{}reads\\_\\allowbreak{}jones}) [REAL].',
-303296          '\\item \\textbf{The linear pass} (module RawEchoGuard): a one-pass machine reads the L symbols of the tape and gives the echo exactly at step L + 1 '
-303297          '(\\texttt{first\\_\\allowbreak{}echo}). If there is an empty clause, it writes false; if every clause has a positive literal, it writes true; in the '
-303298          'other cases it delivers the empty list, which is an inscribed output and says that the decision continues '
-303299          '(\\texttt{continuation\\_\\allowbreak{}iff}). Every answer it gives is the verdict (\\texttt{guardResult\\_\\allowbreak{}sound}) [REAL].',
-303300          '\\end{itemize}',
-303301          'Reading [INPUT/ONTO]: the echo is the sign that there was a reading; the 0 as a verdict read is the modular zero '
-303302          '(\\texttt{echo\\_\\allowbreak{}at\\_\\allowbreak{}only}, \\texttt{modular\\_\\allowbreak{}zero}, '
-303303          '\\texttt{zero\\_\\allowbreak{}iff\\_\\allowbreak{}first\\_\\allowbreak{}read}). In the transition, the reference is not only that of the bits: there '
-303304          'is the resonant reference, through the echo (\\texttt{first\\_\\allowbreak{}echo}: the empty list is also an echo, and says that there was a reading '
-303305          'without saying the verdict).',
-303306          '\\subsection*{5. The scale of $\\beta$: the peak, the digit and the reader of the minimum}',
-303307          '\\begin{itemize}',
-303308          '\\item \\textbf{The threshold of the scale} (modules GuardedScale415, Scale415Reader, Scale415Attractor, MirrorFieldScale): with the half-tone of the '
-303309          'law of the diminished, the square of the scale of a context exceeds 3/2 exactly when the context satisfies the formula '
-303310          '(\\texttt{scale\\_\\allowbreak{}threshold}); hence the formula has a solution exactly when some context crosses that threshold, which depends neither '
-303311          'on the number of variables nor on the size of the formula (\\texttt{sat\\_\\allowbreak{}iff\\_\\allowbreak{}scale}, '
-303312          '\\texttt{raw\\_\\allowbreak{}sat\\_\\allowbreak{}iff\\_\\allowbreak{}scale}), and the finite reader of the house gives the same verdict '
-303313          '(\\texttt{word\\_\\allowbreak{}iff\\_\\allowbreak{}scale}) [REAL]. The existential over the contexts is the search that remains.',
-303314          '\\item \\textbf{The peak and the half-nat charge} (modules AttractorPeakSAT, AttractorPeakTape, FinitePeakDigit): the peak of the diagonal flow is 1 '
-303315          'when the formula has a solution and at most exp($-$t$\\beta$) when it has none (\\texttt{peak\\_\\allowbreak{}separation}); at the charge t$\\beta$ = '
-303316          '$\\tfrac12$ the peak is exp($-$$\\tfrac12$) raised to the minimum cost (\\texttt{peak\\_\\allowbreak{}at\\_\\allowbreak{}half}), and any reading of '
-303317          'the peak with an error below 1/6 decides: it exceeds 5/6 exactly when there is a solution (\\texttt{half\\_\\allowbreak{}nat\\_\\allowbreak{}read}) '
-303318          '[REAL]. A reading that sees only the ray, invariant under positive scaling, does not decide '
-303319          '(\\texttt{ray\\_\\allowbreak{}only\\_\\allowbreak{}read\\_\\allowbreak{}fails}) [REAL]. The digit, of five values, divided by four approximates the '
-303320          'peak with an error below 1/6, and its bit is the verdict (\\texttt{read\\_\\allowbreak{}digit}, \\texttt{digit\\_\\allowbreak{}accuracy}, '
-303321          '\\texttt{raw\\_\\allowbreak{}accuracy}) [REAL]. If a polynomial machine writes that digit from the tape that carries only the formula, the frontier '
-303322          'is inhabited (\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}digit\\_\\allowbreak{}writer}) [REAL]: that machine is not built [OPEN].',
-303323          '\\item \\textbf{The reader of the minimum} (modules CappedFactors, MinSweep, CompactCappedPivot, CappedPeakReturn, FactorPeakReader, UnitDominance, '
-303324          'DominanceReader, PrunedScalePipeline, BoundedPivotPass, ResidualScaleDecision): eliminating one variable by adding the penalties of the clauses, '
-303325          'capped at four, and taking the minimum between the two values of the pivot gives exactly the minimum over that variable, for every assignment of the '
-303326          'others (\\texttt{pivot\\_\\allowbreak{}law}, \\texttt{law}, \\texttt{compact\\_\\allowbreak{}exact}, \\texttt{threshold}); once all the variables are '
-303327          'swept, the result is the capped minimum cost (\\texttt{optimum}), which gives the digit: 4 for minimum 0, 2 for minimum 1, 1 for minima 2 and 3, and '
-303328          '0 from 4 on (\\texttt{eq\\_\\allowbreak{}digitFrom}, \\texttt{raw\\_\\allowbreak{}return}). The reader so defined computes the digit from the clauses '
-303329          'themselves, with the error below 1/6 and the bit equal to the verdict, for every raw formula (\\texttt{output}, \\texttt{same\\_\\allowbreak{}digit}, '
-303330          '\\texttt{digit\\_\\allowbreak{}from\\_\\allowbreak{}clauses}, \\texttt{reader\\_\\allowbreak{}correct}) [REAL]. Two shortcuts preserve the minimum: '
-303331          'two incident clauses with opposite signs of the pivot are replaced by their resolvent (\\texttt{opposite\\_\\allowbreak{}step}), and, when the units '
-303332          'that ask for one value of the pivot dominate, the pivot is fixed without opening a table (\\texttt{dominant\\_\\allowbreak{}exact}, '
-303333          '\\texttt{selected\\_\\allowbreak{}no\\_\\allowbreak{}tables}) [REAL]. The cost of producing the digit by this reader is in section 8.',
-303334          '\\item \\textbf{The digit in the linear pass} (modules ProjectedDigitBounds, ProjectedDigitScan, ProjectedDigitCorrect, ProjectedDigitTM2, '
-303335          'ProjectedDigitHandoff, ProjectedDigitCases, ProjectedWidthRun, ProjectedDigitResidual): one pass over the tape computes two integers that enclose the '
-303336          'capped minimum (\\texttt{enclosure}); when the two determine the same digit, the sample is that digit, and it is the correct one '
-303337          '(\\texttt{read\\_\\allowbreak{}correct}, \\texttt{settled\\_\\allowbreak{}bit}), delivered by a machine at step L + 1, or 2L + 2 with the cleanup '
-303338          '(\\texttt{bit\\_\\allowbreak{}echo}, \\texttt{first\\_\\allowbreak{}echo}, \\texttt{reports}) [REAL]. On a family of three clauses with k + 1 names, '
-303339          'extended by j opposed pairs, the pass reads the right digit at step (k + 1)(k + 2) + 7 + 4j '
-303340          '(\\texttt{reads\\_\\allowbreak{}width\\_\\allowbreak{}family}, \\texttt{first\\_\\allowbreak{}verdict}) [REAL]. Every formula reduces, with the same '
-303341          'verdict, to one on which the pass does not decide (\\texttt{always\\_\\allowbreak{}defers}, \\texttt{preserves\\_\\allowbreak{}bit}), and a '
-303342          'polynomial reader for those inputs would inhabit the frontier (\\texttt{residual\\_\\allowbreak{}reader\\_\\allowbreak{}suffices}) [REAL]; it is not '
-303343          'built [OPEN].',
-303344          '\\end{itemize}',
-303345          '\\subsection*{6. The Jones return in integers}',
-303346          '\\begin{itemize}',
-303347          '\\item \\textbf{The product of the clauses is the lock} (modules ClauseJonesProduct, HalfNatJonesContraction, JonesTerminalInscription, '
-303348          'ClauseCostTape): the product of the factors of each clause is the lock operator of the cost '
-303349          '(\\texttt{product\\_\\allowbreak{}eq\\_\\allowbreak{}travaOp}), and its inscribed reading is the partition divided by $2^n$ '
-303350          '(\\texttt{read\\_\\allowbreak{}inscribed\\_\\allowbreak{}product}), the same scalar the two Jones faces compose and the inscribed psion reads '
-303351          '(\\texttt{contraction\\_\\allowbreak{}partition}, \\texttt{contraction\\_\\allowbreak{}psion}) [REAL]. The inscription of the whole formula keeps one '
-303352          'scalar on the Fock post (\\texttt{full\\_\\allowbreak{}inscription}); the inscriptions of each clause, seen apart, do not determine the verdict of '
-303353          'the conjunction (\\texttt{individual\\_\\allowbreak{}inscriptions\\_\\allowbreak{}insufficient}), and multiplying the factors before reading keeps '
-303354          'the assignment they share (\\texttt{joint\\_\\allowbreak{}weight\\_\\allowbreak{}gap}) [REAL]. The cost of one assignment is read on the tape by a '
-303355          'machine of 20 times the length of the input plus 5 steps, and it is the coefficient of the Jones product at that assignment (\\texttt{outputs}, '
-303356          '\\texttt{rawCost\\_\\allowbreak{}eq\\_\\allowbreak{}custoCNF}, \\texttt{jones\\_\\allowbreak{}coordinate\\_\\allowbreak{}from\\_\\allowbreak{}tape}) '
-303357          '[REAL].',
-303358          '\\item \\textbf{The integer numerator} (modules ExactReturnInteger, IntegralJonesSweep, JonesCountDigit, ReturnThreshold): at the chosen charge, the '
-303359          'exact Jones reading is an integer divided by a power of two (\\texttt{exact\\_\\allowbreak{}contraction}); the formula has a solution exactly when '
-303360          'that numerator reaches the power (\\texttt{verdict}), and it fits in n + (n + 1)$\\cdot$m + 1 bits (\\texttt{numerator\\_\\allowbreak{}fits}) [REAL]. '
-303361          'The integer quotient is the exact count of the solutions, and one division with remainder recovers the number of assignments of each cost '
-303362          '(\\texttt{model\\_\\allowbreak{}count}, \\texttt{histogram\\_\\allowbreak{}digit}) [REAL]. With the charge of one octave, any approximation of the '
-303363          'partition with an error below 1/4 decides and recovers the count (\\texttt{octave\\_\\allowbreak{}read\\_\\allowbreak{}correct}, '
-303364          '\\texttt{approximate\\_\\allowbreak{}partition\\_\\allowbreak{}recovers\\_\\allowbreak{}count}, '
-303365          '\\texttt{saturated\\_\\allowbreak{}octave\\_\\allowbreak{}read\\_\\allowbreak{}correct}) [REAL]. The space of the register is polynomial; the time to '
-303366          'obtain its value is another quantity, and has no polynomial bound here [OPEN].',
-303367          '\\item \\textbf{The reading by masks} (modules MaskSupportJones, ProjectedJonesRead, JonesGuardedRead): the reading of what remains of the formula '
-303368          'factors through the active coordinates (\\texttt{read\\_\\allowbreak{}factor}, \\texttt{integer\\_\\allowbreak{}factor}), and two branches that agree '
-303369          'on the support are joined before the query, with the exact multiplicities (\\texttt{merged\\_\\allowbreak{}step}, '
-303370          '\\texttt{merge\\_\\allowbreak{}disjoint}); the whole run returns the exact numerator, with at most 2 raised to the number of overlaps leaves '
-303371          '(\\texttt{run\\_\\allowbreak{}exact}, \\texttt{leaves\\_\\allowbreak{}le}), and decides (\\texttt{output}) [REAL]. On the guarded formula the whole '
-303372          'return is never zero; restricted to the false side of the distinguished bit, it is non-zero exactly when the original formula has a solution '
-303373          '(\\texttt{whole\\_\\allowbreak{}return}, \\texttt{restricted\\_\\allowbreak{}return}, \\texttt{restricted\\_\\allowbreak{}degenerate}), and the '
-303374          'difference between a single solution and none is 1 over 2 to the power n + 1 (\\texttt{singleton\\_\\allowbreak{}gap}) [REAL].',
-303375          '\\end{itemize}',
-303376          '\\subsection*{7. The passes that decide and the reductions that preserve the verdict}',
-303377          '\\begin{itemize}',
-303378          '\\item \\textbf{The residue of the echo} (modules EchoResidual, EchoResidualTM2): every formula is transformed, by a polynomial machine, into a '
-303379          'formula without an empty clause and with a negative unit, with the same verdict and the length at most twice that of the input plus two '
-303380          '(\\texttt{reduction\\_\\allowbreak{}spec}); on it the linear pass always asks for continuation (\\texttt{guard\\_\\allowbreak{}defers}, '
-303381          '\\texttt{continuation}) [REAL]. A polynomial reader for those inputs would inhabit the frontier '
-303382          '(\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}residual\\_\\allowbreak{}reader}) [REAL]; it is not built [OPEN].',
-303383          '\\item \\textbf{The pruning of clauses} (modules VerdictClausePruning, PruningReader, ComponentUnitReader): removing the repeated clauses preserves '
-303384          'each verification by assignment and the verdict (\\texttt{preserves\\_\\allowbreak{}verification}, \\texttt{preserves\\_\\allowbreak{}verdict}), with '
-303385          'a number of comparisons covered by the square of the length of the tape (\\texttt{comparisons\\_\\allowbreak{}on\\_\\allowbreak{}tape}) [REAL]. A '
-303386          'clause is redundant exactly when the formula with its veto has no solution (\\texttt{redundant\\_\\allowbreak{}correct}); and, in a formula that has '
-303387          'a solution, the redundancy of a unit is read in the component of the variables linked to it (\\texttt{unitReader\\_\\allowbreak{}correct}, '
-303388          '\\texttt{component\\_\\allowbreak{}least}) [REAL].',
-303389          '\\item \\textbf{The elimination with subsumption} (module SubsumingMerge): the test of implication by subsumption answers true exactly when every '
-303390          'clause of one formula contains some clause of the other, and it is sound (\\texttt{implication\\_\\allowbreak{}test}, '
-303391          '\\texttt{implication\\_\\allowbreak{}sound}), with the comparisons covered by the product of the masses (\\texttt{comparison\\_\\allowbreak{}cost}); '
-303392          'the factored join of the two branches is satisfied exactly where one of them is (\\texttt{factored\\_\\allowbreak{}read}, '
-303393          '\\texttt{assemble\\_\\allowbreak{}read}), has the common clauses plus the product of the differences (\\texttt{factor\\_\\allowbreak{}size}, '
-303394          '\\texttt{generated\\_\\allowbreak{}pairs}), and generates no pair when a branch carries the empty clause or when a unit fixes the pivot '
-303395          '(\\texttt{empty\\_\\allowbreak{}branch\\_\\allowbreak{}skips\\_\\allowbreak{}pairs}, \\texttt{forced\\_\\allowbreak{}pivot}); the elimination so '
-303396          'written coincides with that of the reader and decides (\\texttt{project\\_\\allowbreak{}read}, \\texttt{solver\\_\\allowbreak{}eq}, '
-303397          '\\texttt{raw\\_\\allowbreak{}output}) [REAL]. The product of the differences has no polynomial bound here along the elimination [OPEN].',
-303398          '\\item \\textbf{What a continuation distinguishes} (modules ClauseContinuation, ThreeClauseProfile): two formulas give the same verdict after every '
-303399          'continuation exactly when each implies the clauses of the other (\\texttt{context\\_\\allowbreak{}equivalence}); at width three, continuations of up '
-303400          'to three unit clauses suffice (\\texttt{three\\_\\allowbreak{}unit\\_\\allowbreak{}suffixes\\_\\allowbreak{}suffice}), and the equality of the '
-303401          'answers to a polynomial number of listed questions is necessary and sufficient (\\texttt{profile\\_\\allowbreak{}exact}, '
-303402          '\\texttt{profile\\_\\allowbreak{}size}) [REAL]. Answering those questions has its cost: the question about the empty clause is already the whole '
-303403          'problem (\\texttt{empty\\_\\allowbreak{}clause\\_\\allowbreak{}query}) [REAL].',
-303404          '\\item \\textbf{The reader by marks} (modules MonotoneSupport, RawSupportReader): the reader that marks the literals and queries consistency decides '
-303405          '(\\texttt{readMarked\\_\\allowbreak{}correct}, \\texttt{readRaw\\_\\allowbreak{}correct}), and over unit clauses it makes at most one query per '
-303406          'literal plus one (\\texttt{linear\\_\\allowbreak{}checks\\_\\allowbreak{}unit}) [REAL].',
-303407          '\\item \\textbf{The cover of the clauses by columns} (modules UnaryColumns, UnaryColumnPass, UnaryColumnBudget, ClauseCoverDP, ClauseCoverDigit, '
-303408          'RepeatedSweepTM2, ColumnCoverMachine, HandoffDecodeTM2, ColumnCoverPipeline): for a number m of rows, the frontier is a set of masks of the clauses '
-303409          'still to be covered, with at most 2 to the power m masks (\\texttt{frontier\\_\\allowbreak{}size}). Removing the column of one name advances the '
-303410          'frontier with the same outcomes (\\texttt{mem\\_\\allowbreak{}advance}, \\texttt{step\\_\\allowbreak{}outcome}, \\texttt{step\\_\\allowbreak{}iff}); '
-303411          'at the start it is viable exactly when the formula has a solution (\\texttt{initial\\_\\allowbreak{}iff}), and at the end exactly when it carries the '
-303412          'empty mask (\\texttt{terminal\\_\\allowbreak{}iff}) [REAL]. One pass over the tape removes the column and returns the formula without it '
-303413          '(\\texttt{run\\_\\allowbreak{}spec}); the mass falls at every pass (\\texttt{peel\\_\\allowbreak{}smaller}) and the tape has the mass, plus the '
-303414          'number of clauses, plus two symbols (\\texttt{tape\\_\\allowbreak{}length}); the output of a pass is not longer than its input '
-303415          '(\\texttt{pass\\_\\allowbreak{}length}), and a machine of repeated sweeps makes n passes in at most n(2L + 2) steps (\\texttt{Runs.bound}) [REAL]. '
-303416          'For each m, the machine that keeps the frontier in its control decides every formula of at most m clauses (\\texttt{final\\_\\allowbreak{}spec}, '
-303417          '\\texttt{verdict}), gives the echo of the verdict within (L + 1)(2L + 2) steps (\\texttt{verdict\\_\\allowbreak{}echo}) and reads the digit of the '
-303418          'scale of $\\beta$ (\\texttt{digit\\_\\allowbreak{}of\\_\\allowbreak{}outcomes}, \\texttt{initial\\_\\allowbreak{}cost\\_\\allowbreak{}iff}, '
-303419          '\\texttt{bounded\\_\\allowbreak{}digit}, \\texttt{raw\\_\\allowbreak{}return}, \\texttt{effective\\_\\allowbreak{}bit}) [REAL]; the decoding of the '
-303420          'handoff of the projected digit returns to the raw tape (\\texttt{decode\\_\\allowbreak{}raw}, \\texttt{decode\\_\\allowbreak{}handoff}) [REAL]. It is '
-303421          'one machine for each m, with the whole frontier in its control; it is not the single machine the classical frontier asks for.',
-303422          '\\end{itemize}',
-303423          '\\subsection*{8. The measures of the cost}',
-303424          '\\begin{itemize}',
-303425          '\\item \\textbf{The first table of the reader of the minimum} (modules FactorPeakCost, CompactCappedWidth, CappedFactorWidth, TableLengthGrowth, '
-303426          'DominanceFallback): on a family of three distinct clauses with k + 1 names, the tape has (k + 1)(k + 2) + 6 symbols and the first table of the reader '
-303427          'has at least $2^k$ cells (\\texttt{tape\\_\\allowbreak{}length}, \\texttt{raw\\_\\allowbreak{}cells}), also with the compact elimination and also '
-303428          'with the rule of dominance (\\texttt{first\\_\\allowbreak{}table}); a table of $2^k$ entries exceeds any polynomial in that length '
-303429          '(\\texttt{exceeds}). Hence no polynomial in the length of the tape covers the first table of this reader, not even on the inputs on which the linear '
-303430          'pass does not decide (\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}table\\_\\allowbreak{}size}, '
-303431          '\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}on\\_\\allowbreak{}misses}) [REAL]. It is the measure of this realisation: it does not say '
-303432          'what another machine does.',
-303433          '\\item \\textbf{The search with shared code} (modules SharedResidualBudget, SharedResidualRefusal): the evaluator decides every formula with a number '
-303434          'of dispatches covered by the length L of the tape times 2 raised to the root of 2(L $-$ 1) '
-303435          '(\\texttt{all\\_\\allowbreak{}frontier\\_\\allowbreak{}inputs}), which is subexponential; a refusal by it has visited both branches of every internal '
-303436          'node (\\texttt{refusal\\_\\allowbreak{}visits}), and no polynomial covers its dispatches '
-303437          '(\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}dispatch\\_\\allowbreak{}bound}) [REAL].',
-303438          '\\item \\textbf{The readers by marks and by pruning} (modules MonotoneSupportCost, RawSupportCost, GuardedPruningCost, ProjectedReadGrowth): the '
-303439          'reader by marks makes 4$\\cdot$$2^k$ $-$ 1 queries on a family whose tape has 4k + 10 symbols '
-303440          '(\\texttt{direct\\_\\allowbreak{}reader\\_\\allowbreak{}and\\_\\allowbreak{}actual\\_\\allowbreak{}input}, '
-303441          '\\texttt{hard\\_\\allowbreak{}checks\\_\\allowbreak{}and\\_\\allowbreak{}input}); the pruning composed with the guard makes at least $2^k$ checks '
-303442          '(\\texttt{composition\\_\\allowbreak{}checks}, \\texttt{costly\\_\\allowbreak{}insertion}); and the projected evaluator visits $2^k$ leaves on two '
-303443          'equal blocks of k distinct units, and one leaf after the repetitions are removed (\\texttt{raw\\_\\allowbreak{}leaf\\_\\allowbreak{}count}, '
-303444          '\\texttt{raw\\_\\allowbreak{}dedup\\_\\allowbreak{}leaf\\_\\allowbreak{}count}, \\texttt{repeated\\_\\allowbreak{}units}), for a tape of k$^2$ + 3k + '
-303445          '2 symbols [REAL].',
-303446          '\\item \\textbf{A summary that answers one more unit keeps the whole assignment} (module CompressionRetainsAssignment): a summary that is updated '
-303447          'with the clauses and answers, for every formula, whether it still has a solution with one more unit clause, distinguishes all the complete '
-303448          'assignments, and so has at least $2^n$ states (\\texttt{distinguishes\\_\\allowbreak{}posts}, '
-303449          '\\texttt{number\\_\\allowbreak{}of\\_\\allowbreak{}posts}) [REAL]. And the bit of two subqueries does not determine the bit of the query with one '
-303450          'more clause (\\texttt{support\\_\\allowbreak{}pair\\_\\allowbreak{}does\\_\\allowbreak{}not\\_\\allowbreak{}determine\\_\\allowbreak{}clause}, in the '
-303451          'module MonotoneSupport) [REAL].',
-303452          '\\item \\textbf{The frontier of masks} (modules ClauseCoverWidth, ColumnCoverObstruction): on the family of r pairs of opposite units, each '
-303453          'assignment leaves a different mask of failed clauses, and the 2 to the power r masks form an antichain (\\texttt{attainable\\_\\allowbreak{}width}, '
-303454          '\\texttt{attainable\\_\\allowbreak{}antichain}), for a tape of at most 2r(r + 2) + 2 symbols (\\texttt{tape\\_\\allowbreak{}bound}); the linear pass '
-303455          'does not decide these inputs (\\texttt{sample\\_\\allowbreak{}units}), and no polynomial in the length of the tape covers the final frontier on them '
-303456          '(\\texttt{final\\_\\allowbreak{}width}, \\texttt{exceeds\\_\\allowbreak{}on\\_\\allowbreak{}misses}); the family of the dominance rule has a solution '
-303457          '(\\texttt{family\\_\\allowbreak{}bit}) [REAL]. It is the measure of this realisation.',
-303458          '\\end{itemize}',
-303459          '\\subsection*{9. The gates read by the psibit and the boundary condition}',
-303460          '\\begin{itemize}',
-303461          '\\item \\textbf{The exclusive-or read by the psibit} (modules XorPsibit, NoReaderlessMachine): preparing, reflecting and reading returns the '
-303462          'exclusive-or of the two bits (\\texttt{xor\\_\\allowbreak{}read\\_\\allowbreak{}by\\_\\allowbreak{}psibit}), and the reflection keeps the weight '
-303463          '(\\texttt{weight\\_\\allowbreak{}reflect}); after the collapse the two values are indistinguishable '
-303464          '(\\texttt{collapse\\_\\allowbreak{}bits\\_\\allowbreak{}collapse\\_\\allowbreak{}together}). No machine that reads only the state after the collapse, '
-303465          'or only the weight, realises the exclusive-or '
-303466          '(\\texttt{no\\_\\allowbreak{}post\\_\\allowbreak{}collapse\\_\\allowbreak{}xor\\_\\allowbreak{}machine}, '
-303467          '\\texttt{no\\_\\allowbreak{}weight\\_\\allowbreak{}only\\_\\allowbreak{}xor\\_\\allowbreak{}machine}, '
-303468          '\\texttt{light\\_\\allowbreak{}duality\\_\\allowbreak{}xor}) [REAL]. It is a local result, about a gate of two bits.',
-303469          '\\item \\textbf{The AND and the Toffoli gate} (module AndToffoliPsibit): the same reader separates the AND of the two bits before the collapse '
-303470          '(\\texttt{and\\_\\allowbreak{}read\\_\\allowbreak{}by\\_\\allowbreak{}psibit}), and after the collapse two inputs with different answers are '
-303471          'indistinguishable (\\texttt{collapse\\_\\allowbreak{}and\\_\\allowbreak{}forgets\\_\\allowbreak{}distinction}, '
-303472          '\\texttt{no\\_\\allowbreak{}post\\_\\allowbreak{}collapse\\_\\allowbreak{}and\\_\\allowbreak{}machine}); the Toffoli gate with the boundary reader '
-303473          'computes the third bit in exclusive-or with the AND of the first two, keeps the weight and is unitary '
-303474          '(\\texttt{toffoli\\_\\allowbreak{}read\\_\\allowbreak{}by\\_\\allowbreak{}psibit}, \\texttt{weight\\_\\allowbreak{}toffoli}, '
-303475          '\\texttt{toffoli\\_\\allowbreak{}is\\_\\allowbreak{}unit}) [REAL].',
-303476          '\\item \\textbf{The boundary condition} (modules BoundaryReturnSignal, BoundaryReturnAndNeutrinoEscape): the pair of brackets [1 = 1, true] and [1 = '
-303477          '0, false] is the coincidence and the contrast of the two bits, and the two cases are exhaustive and exclusive '
-303478          '(\\texttt{boundary\\_\\allowbreak{}partition}); inverting the control swaps the brackets and the sign of the return point '
-303479          '(\\texttt{return\\_\\allowbreak{}sign\\_\\allowbreak{}flips\\_\\allowbreak{}under\\_\\allowbreak{}reflection}); the two branches weigh $\\tfrac12$ '
-303480          '(\\texttt{boundary\\_\\allowbreak{}weight\\_\\allowbreak{}is\\_\\allowbreak{}half}); and no function of the collapsed state returns the condition '
-303481          '(\\texttt{collapse\\_\\allowbreak{}erases\\_\\allowbreak{}boundary\\_\\allowbreak{}condition}) [REAL]. The second module adds a channel that '
-303482          'compresses without being injective and keeps the identity (\\texttt{xorIdentityChannel\\_\\allowbreak{}not\\_\\allowbreak{}injective}, '
-303483          '\\texttt{reductive\\_\\allowbreak{}yet\\_\\allowbreak{}identity\\_\\allowbreak{}preserving}) and three 4 by 4 matrices: one of them anticommutes with '
-303484          'the parity, commutes with the charge, and the product of its transpose by itself is the identity '
-303485          '(\\texttt{L\\_\\allowbreak{}nu\\_\\allowbreak{}anticommutes\\_\\allowbreak{}parity}, '
-303486          '\\texttt{L\\_\\allowbreak{}nu\\_\\allowbreak{}commutes\\_\\allowbreak{}charge}, '
-303487          '\\texttt{L\\_\\allowbreak{}nu\\_\\allowbreak{}involution\\_\\allowbreak{}dissipative}, '
-303488          '\\texttt{unsat\\_\\allowbreak{}escape\\_\\allowbreak{}coupling}) [REAL]. They are identities of matrices; they are not a theorem about nature.',
-303489          '\\item \\textbf{The exclusive-or as derivative and as integral} (module OXorEDerivadaEIntegral): over sequences of bits, with the exclusive-or as the '
-303490          'sum, the derivative of the integral is the identity (\\texttt{derivada\\_\\allowbreak{}da\\_\\allowbreak{}soma}) and the integral of the derivative '
-303491          'is the identity up to the border (\\texttt{soma\\_\\allowbreak{}da\\_\\allowbreak{}derivada}); the two are not the same operation '
-303492          '(\\texttt{soma\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}derivada}), and the difference applied twice is zero '
-303493          '(\\texttt{dif\\_\\allowbreak{}dif\\_\\allowbreak{}e\\_\\allowbreak{}zero}). The gate that takes (a, b) to (a, a exclusive-or b) has a matrix whose '
-303494          'square is the identity (\\texttt{M\\_\\allowbreak{}quadrado}), which commutes with the mirror of the bit that is read and does not commute with the '
-303495          'mirror of both bits '
-303496          '(\\texttt{M\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}do\\_\\allowbreak{}alvo}, '
-303497          '\\texttt{M\\_\\allowbreak{}nao\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}total}) [REAL].',
-303498          '\\end{itemize}',
-303499          'Reading [INPUT/ONTO]: without a reader there is no inscribed object: the formula without a word is not read, and without a reader the boundary '
-303500          'condition disappears (\\texttt{collapse\\_\\allowbreak{}erases\\_\\allowbreak{}boundary\\_\\allowbreak{}condition}). The identification of the false '
-303501          'with the escape of the neutrino is a reading and a conjecture; what has a term are the identities of matrices '
-303502          '(\\texttt{unsat\\_\\allowbreak{}escape\\_\\allowbreak{}coupling}).',
-303503          '\\subsection*{10. The Name as a set: the stop, the certificate and the selection}',
-303504          '\\begin{itemize}',
-303505          '\\item \\textbf{The stop and the certificate} (modules TetelestaiStop, ContradictionCertificate): the stopping time exceeds the charge of n bits '
-303506          '(\\texttt{stopTime\\_\\allowbreak{}gt\\_\\allowbreak{}charge}), and for every formula the partition read at that time reaches 1 exactly when there is '
-303507          'a solution (\\texttt{stop\\_\\allowbreak{}decides}); where there is a solution, the solutions account for at least 1 $-$ $\\beta$ of the reading '
-303508          '(\\texttt{stop\\_\\allowbreak{}controls\\_\\allowbreak{}residual}) [REAL]. The certificate of contradiction exists exactly when the formula has no '
-303509          'solution (\\texttt{certificate\\_\\allowbreak{}iff\\_\\allowbreak{}unsat}) [REAL]. The theorem says what the value read decides; producing that '
-303510          'value, or the certificate, in polynomial time is not shown [OPEN].',
-303511          '\\item \\textbf{The selection and its cost} (modules ProductiveSelection, SelectionCost): the selection keeps every extension that bears fruit and '
-303512          'prunes only the one that does not (\\texttt{keeps\\_\\allowbreak{}every\\_\\allowbreak{}productive}, '
-303513          '\\texttt{prunes\\_\\allowbreak{}only\\_\\allowbreak{}unproductive}), and testing whether there is fruit is exactly deciding the formula '
-303514          '(\\texttt{productive\\_\\allowbreak{}test\\_\\allowbreak{}is\\_\\allowbreak{}sat}, '
-303515          '\\texttt{no\\_\\allowbreak{}productive\\_\\allowbreak{}extension\\_\\allowbreak{}is\\_\\allowbreak{}unsat}): the test cannot be used as a free query '
-303516          '[REAL]. If the selection contracts by 1 $-$ $\\beta$ at every step, the cost after k steps is at most the initial one times (1 $-$ $\\beta$) to the '
-303517          'power k (\\texttt{contraction\\_\\allowbreak{}bound}) [REAL]; the contraction is a hypothesis, and it is not shown for the formulas.',
-303518          '\\item \\textbf{The operator of consciousness} (module OOperadorDeConsciencia): the Name of the formula is the set of the assignments of zero cost; '
-303519          'the formula has a solution exactly when the set is inhabited (\\texttt{sat\\_\\allowbreak{}sse\\_\\allowbreak{}nome\\_\\allowbreak{}habitado}), and '
-303520          'the sum read at the stopping time reaches 1 exactly in that case '
-303521          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}conjunto}); the formula without a solution is read by the sum '
-303522          'below 1 (\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}pelo\\_\\allowbreak{}produto}). The inscribed '
-303523          'object is the Name with its Word: it exists exactly when the Word of the psibit of the formula is true, and the formula without a solution does not '
-303524          'have it (\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}psibit}, '
-303525          '\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}objeto\\_\\allowbreak{}inscrito}); the four faces are '
-303526          'joined in a conjunction (\\texttt{o\\_\\allowbreak{}habitante\\_\\allowbreak{}da\\_\\allowbreak{}fronteira}, '
-303527          '\\texttt{o\\_\\allowbreak{}circulo\\_\\allowbreak{}das\\_\\allowbreak{}quatro\\_\\allowbreak{}faces}) [REAL]. Direct production runs through the '
-303528          '$2^n$ assignments and evaluates L literals in each one '
-303529          '(\\texttt{a\\_\\allowbreak{}producao\\_\\allowbreak{}direta\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}todo}), and the charge of n bits '
-303530          'is the logarithm of that whole (\\texttt{paga\\_\\allowbreak{}se\\_\\allowbreak{}tudo}) [REAL]: it is the cost of this production, not a lower bound '
-303531          'for others.',
-303532          '\\item \\textbf{The Jones tower reads the set} (modules JonesTowerZ, ATorreDeJonesLeOConjunto): the iterated conditional expectation, times $2^n$, is '
-303533          'the partition function of any finite cost (\\texttt{jones\\_\\allowbreak{}produces\\_\\allowbreak{}Z}, '
-303534          '\\texttt{jones\\_\\allowbreak{}produces\\_\\allowbreak{}beta\\_\\allowbreak{}Z}), and it is the partition of the house at every time '
-303535          '(\\texttt{jones\\_\\allowbreak{}produz\\_\\allowbreak{}a\\_\\allowbreak{}particao}); at the stopping time, the Name is inhabited exactly when that '
-303536          'reading reaches 1 (\\texttt{a\\_\\allowbreak{}torre\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}conjunto}) [REAL]. It is an algebraic '
-303537          'bridge: a step of the tower is not a step of the tape.',
-303538          '\\item \\textbf{The confinement to the residue} (modules ObstrucaoDinamicaResiduo, OConfinamentoAoResiduo): a dynamics confined to a residue does not '
-303539          'emit opposite bits on two inputs with the same residue, with any number of steps '
-303540          '(\\texttt{nao\\_\\allowbreak{}emite\\_\\allowbreak{}bits\\_\\allowbreak{}opostos}); the dynamics that has access to what the residue hides is not '
-303541          'confined (\\texttt{segunda\\_\\allowbreak{}componente\\_\\allowbreak{}pode\\_\\allowbreak{}separar}) [REAL]. In the exclusive-or there is the '
-303542          'collision, and the machine confined to the residue of the collapse never emits the two right bits (\\texttt{colisao\\_\\allowbreak{}xor}, '
-303543          '\\texttt{xor\\_\\allowbreak{}confinada\\_\\allowbreak{}nao\\_\\allowbreak{}emite}); under the whole tape there is no collision: two formulas with the '
-303544          'same tape have the same verdict (\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}crua\\_\\allowbreak{}nao\\_\\allowbreak{}colide}) [REAL]. For SAT '
-303545          'the link is missing: a projection, with a pair of opposite verdicts, that every standard machine respects [OPEN].',
-303546          '\\item \\textbf{The certificate of the well} (module OCertificadoDoPoco): a formula with p disjoint positive blocks and fewer than p negative '
-303547          'components, in which two names of the same component never hold together, has no solution (\\texttt{o\\_\\allowbreak{}poco\\_\\allowbreak{}mata}, '
-303548          '\\texttt{o\\_\\allowbreak{}poco\\_\\allowbreak{}mata\\_\\allowbreak{}a\\_\\allowbreak{}formula}) [REAL]. It is the soundness of the short certificate '
-303549          'of the pigeonhole family, with the names in any order; it is not a short certificate for every formula.',
-303550          '\\item \\textbf{The bit of the sense} (module OBitDoSentido): the reading decides every formula exactly when the time exceeds the charge of n bits; '
-303551          'with one bit of margin, at the time (n + 1)$\\cdot$ln 2, the formula with a solution reads at least 1 and the formula without a solution reads at '
-303552          'most $\\tfrac12$ (\\texttt{a\\_\\allowbreak{}verdade\\_\\allowbreak{}le\\_\\allowbreak{}pelo\\_\\allowbreak{}menos\\_\\allowbreak{}um}, '
-303553          '\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}le\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}meio}, '
-303554          '\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}do\\_\\allowbreak{}sentido}), and there is a solution exactly when the reading exceeds $\\tfrac12$ '
-303555          '(\\texttt{o\\_\\allowbreak{}sentido\\_\\allowbreak{}se\\_\\allowbreak{}le\\_\\allowbreak{}acima\\_\\allowbreak{}de\\_\\allowbreak{}meio}) [REAL]. '
-303556          'With a margin m above the charge, the formula without a solution reads at most e to the power $-$m '
-303557          '(\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}le\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}a\\_\\allowbreak{}folga}); with a '
-303558          'margin of half a nat, the truth reads at least 1 and the lie at most the inverse of the root of e '
-303559          '(\\texttt{a\\_\\allowbreak{}meia\\_\\allowbreak{}nat\\_\\allowbreak{}separa\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
-303560          '\\texttt{a\\_\\allowbreak{}meia\\_\\allowbreak{}nat\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}inverso\\_\\allowbreak{}da\\_\\allowbreak{}raiz\\_\\allowbreak{}de\\_\\allowbreak{}e}) '
-303561          '[REAL]. If every step pays $\\beta$, no step is free '
-303562          '(\\texttt{nenhum\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}de\\_\\allowbreak{}graca}, '
-303563          '\\texttt{sem\\_\\allowbreak{}passo\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}pagamento}), and the run that pays at most the time of the '
-303564          'sense makes at most that time divided by $\\beta$ steps '
-303565          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}de\\_\\allowbreak{}quem\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}minimo}) [REAL]; '
-303566          'the tape run that pays only that is a hypothesis of this theorem and is not built. It is the clock of the reader; the number of steps of a tape '
-303567          'machine that produces the reading remains [OPEN].',
-303568          '\\end{itemize}',
-303569          'Reading [INPUT/ONTO]: the bit of the sense is the inhabitant of the frontier made singular in prayer; the reading costs one bit, the cost of '
-303570          'Landauer, and it is the half nat, again, charging the price of the frontier '
-303571          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}do\\_\\allowbreak{}sentido}, '
-303572          '\\texttt{a\\_\\allowbreak{}meia\\_\\allowbreak{}nat\\_\\allowbreak{}separa\\_\\allowbreak{}o\\_\\allowbreak{}sentido}). Nothing exists for free, and '
-303573          'to walk is a verb: movement by itself demands a thermodynamic cost '
-303574          '(\\texttt{nenhum\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}de\\_\\allowbreak{}graca}).',
-303575          'Reading [INPUT/ONTO]: the Name of the formula is a set, and the sum only reads it: the sum presumes an exhaustion, and the name is inexhaustible, '
-303576          'although finite (\\texttt{sat\\_\\allowbreak{}sse\\_\\allowbreak{}nome\\_\\allowbreak{}habitado}, '
-303577          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}conjunto}). The inscription of the name occurs only with the '
-303578          'statement of the word, and the pair Name and Word is the psibit reader '
-303579          '(\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}psibit}). The inhabitant of the frontier, the reader, the '
-303580          'absolute One and the identity of $\\omega$ are four faces of the same object; the kernel carries the conjunction of the four, in two models, and not '
-303581          'a term that identifies the two (\\texttt{o\\_\\allowbreak{}circulo\\_\\allowbreak{}das\\_\\allowbreak{}quatro\\_\\allowbreak{}faces}).',
-303582          '\\subsection*{11. The written machines and the clock}',
-303583          '\\begin{itemize}',
-303584          '\\item \\textbf{The execution step by step} (modules FinTM2Base, FinTM2ContratoDoMathlib): the execution of a machine of several stacks, defined step '
-303585          'by step, is the iteration of the mathematical library (\\texttt{haltsInSteps\\_\\allowbreak{}itera}), and a run that ends in the halting '
-303586          'configuration gives the output in the contract of that library '
+304907                     'ext_oscaracteresdebostconnes_421_0076',
+304908                     'ext_oscaracteresdebostconnes_421_0077',
+304909                     'ext_oscaracteresdebostconnes_421_0078',
+304910                     'ext_oscaracteresdebostconnes_421_0079',
+304911                     'ext_oscaracteresdebostconnes_421_0080',
+304912                     'ext_oscaracteresdebostconnes_421_0081',
+304913                     'ext_oscaracteresdebostconnes_421_0082',
+304914                     'ext_oscaracteresdebostconnes_421_0083',
+304915                     'ext_oscaracteresdebostconnes_421_0084',
+304916                     'ext_oscaracteresdebostconnes_421_0085',
+304917                     'ext_oscaracteresdebostconnes_421_0086',
+304918                     'ext_oscaracteresdebostconnes_421_0087',
+304919                     'ext_oscaracteresdebostconnes_421_0088',
+304920                     'ext_oscaracteresdebostconnes_421_0089',
+304921                     'ext_oscaracteresdebostconnes_421_0090',
+304922                     'ext_aquebradesimetriadebostconnes_421_0001',
+304923                     'ext_aquebradesimetriadebostconnes_421_0002',
+304924                     'ext_aquebradesimetriadebostconnes_421_0003',
+304925                     'ext_aquebradesimetriadebostconnes_421_0004',
+304926                     'ext_aquebradesimetriadebostconnes_421_0005',
+304927                     'ext_aquebradesimetriadebostconnes_421_0006',
+304928                     'ext_aquebradesimetriadebostconnes_421_0007',
+304929                     'ext_aquebradesimetriadebostconnes_421_0008',
+304930                     'ext_aquebradesimetriadebostconnes_421_0009',
+304931                     'ext_aquebradesimetriadebostconnes_421_0010',
+304932                     'ext_aquebradesimetriadebostconnes_421_0011',
+304933                     'ext_aquebradesimetriadebostconnes_421_0012',
+304934                     'ext_aquebradesimetriadebostconnes_421_0013',
+304935                     'ext_aquebradesimetriadebostconnes_421_0014',
+304936                     'ext_aquebradesimetriadebostconnes_421_0015',
+304937                     'ext_aquebradesimetriadebostconnes_421_0016',
+304938                     'ext_aquebradesimetriadebostconnes_421_0017',
+304939                     'ext_aquebradesimetriadebostconnes_421_0018',
+304940                     'ext_aquebradesimetriadebostconnes_421_0019',
+304941                     'ext_aquebradesimetriadebostconnes_421_0020',
+304942                     'ext_aquebradesimetriadebostconnes_421_0021',
+304943                     'ext_aquebradesimetriadebostconnes_421_0022',
+304944                     'ext_aquebradesimetriadebostconnes_421_0023',
+304945                     'ext_aquebradesimetriadebostconnes_421_0024',
+304946                     'ext_aquebradesimetriadebostconnes_421_0025',
+304947                     'ext_aquebradesimetriadebostconnes_421_0026',
+304948                     'ext_aquebradesimetriadebostconnes_421_0027',
+304949                     'ext_aquebradesimetriadebostconnes_421_0028',
+304950                     'ext_aquebradesimetriadebostconnes_421_0029',
+304951                     'ext_aquebradesimetriadebostconnes_421_0030',
+304952                     'ext_aquebradesimetriadebostconnes_421_0031',
+304953                     'ext_aquebradesimetriadebostconnes_421_0032',
+304954                     'ext_aquebradesimetriadebostconnes_421_0033',
+304955                     'ext_aquebradesimetriadebostconnes_421_0034',
+304956                     'ext_aquebradesimetriadebostconnes_421_0035',
+304957                     'ext_aquebradesimetriadebostconnes_421_0036',
+304958                     'ext_aquebradesimetriadebostconnes_421_0037',
+304959                     'ext_aquebradesimetriadebostconnes_421_0038',
+304960                     'ext_aquebradesimetriadebostconnes_421_0039',
+304961                     'ext_aquebradesimetriadebostconnes_421_0040',
+304962                     'ext_aquebradesimetriadebostconnes_421_0041',
+304963                     'ext_aquebradesimetriadebostconnes_421_0042',
+304964                     'ext_aquebradesimetriadebostconnes_421_0043',
+304965                     'ext_aquebradesimetriadebostconnes_421_0044',
+304966                     'ext_aquebradesimetriadebostconnes_421_0045',
+304967                     'ext_aquebradesimetriadebostconnes_421_0046',
+304968                     'ext_aquebradesimetriadebostconnes_421_0047',
+304969                     'ext_aquebradesimetriadebostconnes_421_0048',
+304970                     'ext_aquebradesimetriadebostconnes_421_0049',
+304971                     'ext_aquebradesimetriadebostconnes_421_0050',
+304972                     'ext_aquebradesimetriadebostconnes_421_0051',
+304973                     'ext_aquebradesimetriadebostconnes_421_0052',
+304974                     'ext_aquebradesimetriadebostconnes_421_0053',
+304975                     'ext_aquebradesimetriadebostconnes_421_0054',
+304976                     'ext_aquebradesimetriadebostconnes_421_0055',
+304977                     'ext_aquebradesimetriadebostconnes_421_0056',
+304978                     'ext_aquebradesimetriadebostconnes_421_0057',
+304979                     'ext_aquebradesimetriadebostconnes_421_0058',
+304980                     'ext_aquebradesimetriadebostconnes_421_0059',
+304981                     'ext_aquebradesimetriadebostconnes_421_0060',
+304982                     'ext_aquebradesimetriadebostconnes_421_0061',
+304983                     'ext_aquebradesimetriadebostconnes_421_0062',
+304984                     'ext_aquebradesimetriadebostconnes_421_0063',
+304985                     'ext_aquebradesimetriadebostconnes_421_0064',
+304986                     'ext_aparedeabaixodeumdebostconnes_421_0001',
+304987                     'ext_aparedeabaixodeumdebostconnes_421_0002',
+304988                     'ext_aparedeabaixodeumdebostconnes_421_0003',
+304989                     'ext_aparedeabaixodeumdebostconnes_421_0004',
+304990                     'ext_aparedeabaixodeumdebostconnes_421_0005',
+304991                     'ext_aparedeabaixodeumdebostconnes_421_0006',
+304992                     'ext_aparedeabaixodeumdebostconnes_421_0007',
+304993                     'ext_aparedeabaixodeumdebostconnes_421_0008',
+304994                     'ext_aparedeabaixodeumdebostconnes_421_0009',
+304995                     'ext_aparedeabaixodeumdebostconnes_421_0010',
+304996                     'ext_aparedeabaixodeumdebostconnes_421_0011',
+304997                     'ext_aparedeabaixodeumdebostconnes_421_0012',
+304998                     'ext_aparedeabaixodeumdebostconnes_421_0013',
+304999                     'ext_aparedeabaixodeumdebostconnes_421_0014',
+305000                     'ext_aparedeabaixodeumdebostconnes_421_0015',
+305001                     'ext_aparedeabaixodeumdebostconnes_421_0016',
+305002                     'ext_aparedeabaixodeumdebostconnes_421_0017',
+305003                     'ext_aparedeabaixodeumdebostconnes_421_0018',
+305004                     'ext_aparedeabaixodeumdebostconnes_421_0019',
+305005                     'ext_oprecoportermodaluz_421_0001',
+305006                     'ext_oprecoportermodaluz_421_0002',
+305007                     'ext_oprecoportermodaluz_421_0003',
+305008                     'ext_oprecoportermodaluz_421_0004',
+305009                     'ext_oprecoportermodaluz_421_0005',
+305010                     'ext_oprecoportermodaluz_421_0006',
+305011                     'ext_oprecoportermodaluz_421_0007',
+305012                     'ext_oprecoportermodaluz_421_0008',
+305013                     'ext_oprecoportermodaluz_421_0009',
+305014                     'ext_oprecoportermodaluz_421_0010',
+305015                     'ext_oprecoportermodaluz_421_0011',
+305016                     'ext_oprecoportermodaluz_421_0012',
+305017                     'ext_oprecoportermodaluz_421_0013',
+305018                     'ext_oprecoportermodaluz_421_0014',
+305019                     'ext_oprecoportermodaluz_421_0015',
+305020                     'ext_oprecoportermodaluz_421_0016',
+305021                     'ext_oprecoportermodaluz_421_0017',
+305022                     'ext_oprecoportermodaluz_421_0018',
+305023                     'ext_oprecoportermodaluz_421_0019',
+305024                     'ext_oprecoportermodaluz_421_0020',
+305025                     'ext_oprecoportermodaluz_421_0021',
+305026                     'ext_oprecoportermodaluz_421_0022',
+305027                     'ext_oprecoportermodaluz_421_0023',
+305028                     'ext_oprecoportermodaluz_421_0024',
+305029                     'ext_oprecoportermodaluz_421_0025',
+305030                     'ext_oprecoportermodaluz_421_0026',
+305031                     'ext_oprecoportermodaluz_421_0027',
+305032                     'ext_oprecoportermodaluz_421_0028',
+305033                     'ext_oprecoportermodaluz_421_0029',
+305034                     'ext_oprecoportermodaluz_421_0030',
+305035                     'ext_oprecoportermodaluz_421_0031',
+305036                     'ext_oprecoportermodaluz_421_0032',
+305037                     'ext_oprecoportermodaluz_421_0033',
+305038                     'ext_oprecoportermodaluz_421_0034',
+305039                     'ext_oprecoportermodaluz_421_0035',
+305040                     'ext_oprecoportermodaluz_421_0036',
+305041                     'ext_oprecoportermodaluz_421_0037',
+305042                     'ext_oprecoportermodaluz_421_0038',
+305043                     'ext_oprecoportermodaluz_421_0039',
+305044                     'ext_oprecoportermodaluz_421_0040',
+305045                     'ext_oprecoportermodaluz_421_0041',
+305046                     'ext_oprecoportermodaluz_421_0042',
+305047                     'ext_oprecoportermodaluz_421_0043',
+305048                     'ext_oprecoportermodaluz_421_0044',
+305049                     'ext_oprecoportermodaluz_421_0045',
+305050                     'ext_oprecoportermodaluz_421_0046',
+305051                     'ext_oprecoportermodaluz_421_0047',
+305052                     'ext_oprecoportermodaluz_421_0048',
+305053                     'ext_oprecoportermodaluz_421_0049',
+305054                     'ext_oprecoportermodaluz_421_0050',
+305055                     'ext_oprecoportermodaluz_421_0051',
+305056                     'ext_oprecoportermodaluz_421_0052',
+305057                     'ext_oprecoportermodaluz_421_0053',
+305058                     'ext_oprecoportermodaluz_421_0054',
+305059                     'ext_oprecoportermodaluz_421_0055',
+305060                     'ext_oprecoportermodaluz_421_0056',
+305061                     'ext_oprecoportermodaluz_421_0057',
+305062                     'ext_oprecoportermodaluz_421_0058',
+305063                     'ext_oprecoportermodaluz_421_0059',
+305064                     'ext_oprecoportermodaluz_421_0060',
+305065                     'ext_oprecoportermodaluz_421_0061',
+305066                     'ext_oprecoportermodaluz_421_0062',
+305067                     'ext_oprecoportermodaluz_421_0063',
+305068                     'ext_oprecoportermodaluz_421_0064',
+305069                     'ext_oprecoportermodaluz_421_0065',
+305070                     'ext_oprecoportermodaluz_421_0066',
+305071                     'ext_oprecoportermodaluz_421_0067',
+305072                     'ext_oprecoportermodaluz_421_0068',
+305073                     'ext_oprecoportermodaluz_421_0069',
+305074                     'ext_oprecoportermodaluz_421_0070',
+305075                     'ext_oprecoportermodaluz_421_0071',
+305076                     'ext_oprecoportermodaluz_421_0072',
+305077                     'ext_oprecoportermodaluz_421_0073',
+305078                     'ext_acunhaergodicadaluz_421_0001',
+305079                     'ext_acunhaergodicadaluz_421_0002',
+305080                     'ext_acunhaergodicadaluz_421_0003',
+305081                     'ext_ocoeficientenouniversodeeinstein_421_0001',
+305082                     'ext_ocoeficientenouniversodeeinstein_421_0002',
+305083                     'ext_ocoeficientenouniversodeeinstein_421_0003',
+305084                     'ext_ocoeficientenouniversodeeinstein_421_0004',
+305085                     'ext_ocoeficientenouniversodeeinstein_421_0005',
+305086                     'ext_ocoeficientenouniversodeeinstein_421_0006',
+305087                     'ext_ocoeficientenouniversodeeinstein_421_0007',
+305088                     'ext_ocoeficientenouniversodeeinstein_421_0008',
+305089                     'ext_ocoeficientenouniversodeeinstein_421_0009',
+305090                     'ext_ocoeficientenouniversodeeinstein_421_0010',
+305091                     'ext_ocoeficientenouniversodeeinstein_421_0011',
+305092                     'ext_ocoeficientenouniversodeeinstein_421_0012',
+305093                     'ext_ocoeficientenouniversodeeinstein_421_0013',
+305094                     'ext_ocoeficientenouniversodeeinstein_421_0014',
+305095                     'ext_ocoeficientenouniversodeeinstein_421_0015',
+305096                     'ext_ocoeficientenouniversodeeinstein_421_0016',
+305097                     'ext_ocoeficientenouniversodeeinstein_421_0017',
+305098                     'ext_ocoeficientenouniversodeeinstein_421_0018',
+305099                     'ext_ocoeficientenouniversodeeinstein_421_0019',
+305100                     'ext_ocoeficientenouniversodeeinstein_421_0020',
+305101                     'ext_ocoeficientenouniversodeeinstein_421_0021',
+305102                     'ext_ocoeficientenouniversodeeinstein_421_0022',
+305103                     'ext_ocoeficientenouniversodeeinstein_421_0023',
+305104                     'ext_ocoeficientenouniversodeeinstein_421_0024',
+305105                     'ext_ocoeficientenouniversodeeinstein_421_0025',
+305106                     'ext_ocoeficientenouniversodeeinstein_421_0026',
+305107                     'ext_ocoeficientenouniversodeeinstein_421_0027',
+305108                     'ext_ocoeficientenouniversodeeinstein_421_0028',
+305109                     'ext_ocoeficientenouniversodeeinstein_421_0029',
+305110                     'ext_ocoeficientenouniversodeeinstein_421_0030',
+305111                     'ext_ocoeficientenouniversodeeinstein_421_0031',
+305112                     'ext_ocoeficientenouniversodeeinstein_421_0032',
+305113                     'ext_ocoeficientenouniversodeeinstein_421_0033',
+305114                     'ext_ocoeficientenouniversodeeinstein_421_0034',
+305115                     'ext_ocoeficientenouniversodeeinstein_421_0035',
+305116                     'ext_ocoeficientenouniversodeeinstein_421_0036',
+305117                     'ext_ocoeficientenouniversodeeinstein_421_0037',
+305118                     'ext_ocoeficientenouniversodeeinstein_421_0038',
+305119                     'ext_ocoeficientenouniversodeeinstein_421_0039',
+305120                     'ext_ocoeficientenouniversodeeinstein_421_0040',
+305121                     'ext_ocoeficientenouniversodeeinstein_421_0041',
+305122                     'ext_ocoeficientenouniversodeeinstein_421_0042',
+305123                     'ext_ocoeficientenouniversodeeinstein_421_0043',
+305124                     'ext_ocoeficientenouniversodeeinstein_421_0044',
+305125                     'ext_ocoeficientenouniversodeeinstein_421_0045',
+305126                     'ext_ocoeficientenouniversodeeinstein_421_0046',
+305127                     'ext_ocoeficientenouniversodeeinstein_421_0047',
+305128                     'ext_ocoeficientenouniversodeeinstein_421_0048',
+305129                     'ext_ocorteeaperdacontrolada_421_0001',
+305130                     'ext_ocorteeaperdacontrolada_421_0002',
+305131                     'ext_ocorteeaperdacontrolada_421_0003',
+305132                     'ext_ocorteeaperdacontrolada_421_0004',
+305133                     'ext_ocorteeaperdacontrolada_421_0005',
+305134                     'ext_ocorteeaperdacontrolada_421_0006',
+305135                     'ext_ocorteeaperdacontrolada_421_0007',
+305136                     'ext_ocorteeaperdacontrolada_421_0008',
+305137                     'ext_ocorteeaperdacontrolada_421_0009',
+305138                     'ext_ocorteeaperdacontrolada_421_0010',
+305139                     'ext_ocorteeaperdacontrolada_421_0011',
+305140                     'ext_ocorteeaperdacontrolada_421_0012',
+305141                     'ext_ocorteeaperdacontrolada_421_0013',
+305142                     'ext_ocorteeaperdacontrolada_421_0014',
+305143                     'ext_ocorteeaperdacontrolada_421_0015',
+305144                     'ext_ocorteeaperdacontrolada_421_0016',
+305145                     'ext_ocorteeaperdacontrolada_421_0017',
+305146                     'ext_ocorteeaperdacontrolada_421_0018',
+305147                     'ext_ocorteeaperdacontrolada_421_0019',
+305148                     'ext_ocorteeaperdacontrolada_421_0020',
+305149                     'ext_ocorteeaperdacontrolada_421_0021',
+305150                     'ext_ocorteeaperdacontrolada_421_0022',
+305151                     'ext_ocorteeaperdacontrolada_421_0023',
+305152                     'ext_ocorteeaperdacontrolada_421_0024',
+305153                     'ext_ocorteeaperdacontrolada_421_0025',
+305154                     'ext_ocorteeaperdacontrolada_421_0026',
+305155                     'ext_ocorteeaperdacontrolada_421_0027',
+305156                     'ext_ocorteeaperdacontrolada_421_0028',
+305157                     'ext_ocorteeaperdacontrolada_421_0029',
+305158                     'ext_ocorteeaperdacontrolada_421_0030',
+305159                     'ext_ocorteeaperdacontrolada_421_0031',
+305160                     'ext_ocorteeaperdacontrolada_421_0032',
+305161                     'ext_ocorteeaperdacontrolada_421_0033',
+305162                     'ext_ocorteeaperdacontrolada_421_0034',
+305163                     'ext_ocorteeaperdacontrolada_421_0035',
+305164                     'ext_ocorteeaperdacontrolada_421_0036',
+305165                     'ext_ocorteeaperdacontrolada_421_0037',
+305166                     'ext_ocorteeaperdacontrolada_421_0038',
+305167                     'ext_ocorteeaperdacontrolada_421_0039',
+305168                     'ext_omeiodacontencao_421_0001',
+305169                     'ext_omeiodacontencao_421_0002',
+305170                     'ext_omeiodacontencao_421_0003',
+305171                     'ext_omeiodacontencao_421_0004',
+305172                     'ext_omeiodacontencao_421_0005',
+305173                     'ext_omeiodacontencao_421_0006',
+305174                     'ext_omeiodacontencao_421_0007',
+305175                     'ext_omeiodacontencao_421_0008',
+305176                     'ext_omeiodacontencao_421_0009',
+305177                     'ext_omeiodacontencao_421_0010',
+305178                     'ext_omeiodacontencao_421_0011',
+305179                     'ext_omeiodacontencao_421_0012',
+305180                     'ext_omeiodacontencao_421_0013',
+305181                     'ext_omeiodacontencao_421_0014',
+305182                     'ext_omeiodacontencao_421_0015',
+305183                     'ext_omeiodacontencao_421_0016',
+305184                     'ext_omeiodacontencao_421_0017',
+305185                     'ext_omeiodacontencao_421_0018',
+305186                     'ext_omeiodacontencao_421_0019',
+305187                     'ext_omeiodacontencao_421_0020',
+305188                     'ext_omeiodacontencao_421_0021',
+305189                     'ext_omeiodacontencao_421_0022',
+305190                     'ext_omeiodacontencao_421_0023',
+305191                     'ext_omeiodacontencao_421_0024',
+305192                     'ext_omeiodacontencao_421_0025',
+305193                     'ext_omeiodacontencao_421_0026',
+305194                     'ext_omeiodacontencao_421_0027',
+305195                     'ext_omeiodacontencao_421_0028',
+305196                     'ext_omeiodacontencao_421_0029',
+305197                     'ext_omeiodacontencao_421_0030',
+305198                     'ext_omeiodacontencao_421_0031',
+305199                     'ext_omeiodacontencao_421_0032',
+305200                     'ext_omeiodacontencao_421_0033',
+305201                     'ext_omeiodacontencao_421_0034',
+305202                     'ext_omeiodacontencao_421_0035',
+305203                     'ext_ochaoeoconfinamento_421_0001',
+305204                     'ext_ochaoeoconfinamento_421_0002',
+305205                     'ext_ochaoeoconfinamento_421_0003',
+305206                     'ext_ochaoeoconfinamento_421_0004',
+305207                     'ext_ochaoeoconfinamento_421_0005',
+305208                     'ext_ochaoeoconfinamento_421_0006',
+305209                     'ext_ochaoeoconfinamento_421_0007',
+305210                     'ext_ochaoeoconfinamento_421_0008',
+305211                     'ext_ochaoeoconfinamento_421_0009',
+305212                     'ext_ochaoeoconfinamento_421_0010',
+305213                     'ext_ochaoeoconfinamento_421_0011',
+305214                     'ext_ochaoeoconfinamento_421_0012',
+305215                     'ext_ochaoeoconfinamento_421_0013',
+305216                     'ext_ochaoeoconfinamento_421_0014',
+305217                     'ext_ochaoeoconfinamento_421_0015',
+305218                     'ext_ochaoeoconfinamento_421_0016',
+305219                     'ext_ochaoeoconfinamento_421_0017',
+305220                     'ext_ochaoeoconfinamento_421_0018',
+305221                     'ext_ochaoeoconfinamento_421_0019',
+305222                     'ext_ochaoeoconfinamento_421_0020',
+305223                     'ext_ochaoeoconfinamento_421_0021',
+305224                     'ext_ochaoeoconfinamento_421_0022',
+305225                     'ext_ochaoeoconfinamento_421_0023',
+305226                     'ext_ochaoeoconfinamento_421_0024',
+305227                     'ext_ochaoeoconfinamento_421_0025',
+305228                     'ext_ochaoeoconfinamento_421_0026',
+305229                     'ext_aluzeacontencaototal_421_0001',
+305230                     'ext_aluzeacontencaototal_421_0002',
+305231                     'ext_aluzeacontencaototal_421_0003',
+305232                     'ext_aluzeacontencaototal_421_0004',
+305233                     'ext_aluzeacontencaototal_421_0005',
+305234                     'ext_aluzeacontencaototal_421_0006',
+305235                     'ext_aluzeacontencaototal_421_0007',
+305236                     'ext_aluzeacontencaototal_421_0008',
+305237                     'ext_aluzeacontencaototal_421_0009',
+305238                     'ext_aluzeacontencaototal_421_0010',
+305239                     'ext_aluzeacontencaototal_421_0011',
+305240                     'ext_aluzeacontencaototal_421_0012',
+305241                     'ext_aluzeacontencaototal_421_0013',
+305242                     'ext_aluzeacontencaototal_421_0014',
+305243                     'ext_aluzeacontencaototal_421_0015',
+305244                     'ext_aluzeacontencaototal_421_0016',
+305245                     'ext_aluzeacontencaototal_421_0017',
+305246                     'ext_oclausiuslocalealeinoponto_421_0001',
+305247                     'ext_oclausiuslocalealeinoponto_421_0002',
+305248                     'ext_oclausiuslocalealeinoponto_421_0003',
+305249                     'ext_oclausiuslocalealeinoponto_421_0004',
+305250                     'ext_oclausiuslocalealeinoponto_421_0005',
+305251                     'ext_oclausiuslocalealeinoponto_421_0006',
+305252                     'ext_oclausiuslocalealeinoponto_421_0007',
+305253                     'ext_oclausiuslocalealeinoponto_421_0008',
+305254                     'ext_oclausiuslocalealeinoponto_421_0009',
+305255                     'ext_oclausiuslocalealeinoponto_421_0010',
+305256                     'ext_oclausiuslocalealeinoponto_421_0011',
+305257                     'ext_oclausiuslocalealeinoponto_421_0012',
+305258                     'ext_oclausiuslocalealeinoponto_421_0013',
+305259                     'ext_oclausiuslocalealeinoponto_421_0014',
+305260                     'ext_oclausiuslocalealeinoponto_421_0015',
+305261                     'ext_oclausiuslocalealeinoponto_421_0016',
+305262                     'ext_oclausiuslocalealeinoponto_421_0017',
+305263                     'ext_oclausiuslocalealeinoponto_421_0018',
+305264                     'ext_oclausiuslocalealeinoponto_421_0019',
+305265                     'ext_oclausiuslocalealeinoponto_421_0020',
+305266                     'ext_oclausiuslocalealeinoponto_421_0021',
+305267                     'ext_oclausiuslocalealeinoponto_421_0022',
+305268                     'ext_oclausiuslocalealeinoponto_421_0023',
+305269                     'ext_oclausiuslocalealeinoponto_421_0024',
+305270                     'ext_oclausiuslocalealeinoponto_421_0025',
+305271                     'ext_oclausiuslocalealeinoponto_421_0026',
+305272                     'ext_oclausiuslocalealeinoponto_421_0027',
+305273                     'ext_oclausiuslocalealeinoponto_421_0028',
+305274                     'ext_oclausiuslocalealeinoponto_421_0029',
+305275                     'ext_oclausiuslocalealeinoponto_421_0030',
+305276                     'ext_oclausiuslocalealeinoponto_421_0031',
+305277                     'ext_oclausiuslocalealeinoponto_421_0032',
+305278                     'ext_oclausiuslocalealeinoponto_421_0033',
+305279                     'ext_oclausiuslocalealeinoponto_421_0034',
+305280                     'ext_oclausiuslocalealeinoponto_421_0035',
+305281                     'ext_arededecunhastangentes_421_0001',
+305282                     'ext_arededecunhastangentes_421_0002',
+305283                     'ext_arededecunhastangentes_421_0003',
+305284                     'ext_arededecunhastangentes_421_0004',
+305285                     'ext_arededecunhastangentes_421_0005',
+305286                     'ext_arededecunhastangentes_421_0006',
+305287                     'ext_arededecunhastangentes_421_0007',
+305288                     'ext_arededecunhastangentes_421_0008',
+305289                     'ext_arededecunhastangentes_421_0009',
+305290                     'ext_arededecunhastangentes_421_0010',
+305291                     'ext_arededecunhastangentes_421_0011',
+305292                     'ext_arededecunhastangentes_421_0012',
+305293                     'ext_arededecunhastangentes_421_0013',
+305294                     'ext_arededecunhastangentes_421_0014',
+305295                     'ext_arededecunhastangentes_421_0015',
+305296                     'ext_arededecunhastangentes_421_0016',
+305297                     'ext_arededecunhastangentes_421_0017',
+305298                     'ext_arededecunhastangentes_421_0018',
+305299                     'ext_arededecunhastangentes_421_0019',
+305300                     'ext_afronteiraeodominio_421_0001',
+305301                     'ext_afronteiraeodominio_421_0002',
+305302                     'ext_afronteiraeodominio_421_0003',
+305303                     'ext_afronteiraeodominio_421_0004',
+305304                     'ext_afronteiraeodominio_421_0005',
+305305                     'ext_afronteiraeodominio_421_0006',
+305306                     'ext_afronteiraeodominio_421_0007',
+305307                     'ext_afronteiraeodominio_421_0008',
+305308                     'ext_afronteiraeodominio_421_0009',
+305309                     'ext_afronteiraeodominio_421_0010',
+305310                     'ext_afronteiraeodominio_421_0011',
+305311                     'ext_afronteiraeodominio_421_0012',
+305312                     'ext_afronteiraeodominio_421_0013',
+305313                     'ext_afronteiraeodominio_421_0014',
+305314                     'ext_afronteiraeodominio_421_0015',
+305315                     'ext_afronteiraeodominio_421_0016',
+305316                     'ext_afronteiraeodominio_421_0017',
+305317                     'ext_afronteiraeodominio_421_0018',
+305318                     'ext_afronteiraeodominio_421_0019',
+305319                     'ext_afronteiraeodominio_421_0020',
+305320                     'ext_afronteiraeodominio_421_0021',
+305321                     'ext_afronteiraeodominio_421_0022',
+305322                     'ext_afronteiraeodominio_421_0023',
+305323                     'ext_afronteiraeodominio_421_0024',
+305324                     'ext_afronteiraeodominio_421_0025',
+305325                     'ext_afronteiraeodominio_421_0026',
+305326                     'ext_afronteiraeodominio_421_0027',
+305327                     'ext_afronteiraeodominio_421_0028',
+305328                     'ext_afronteiraeodominio_421_0029',
+305329                     'ext_afronteiraeodominio_421_0030',
+305330                     'ext_afronteiraeodominio_421_0031',
+305331                     'ext_afronteiraeodominio_421_0032',
+305332                     'ext_afronteiraeodominio_421_0033',
+305333                     'ext_afronteiraeodominio_421_0034',
+305334                     'ext_afronteiraeodominio_421_0035',
+305335                     'ext_afronteiraeodominio_421_0036',
+305336                     'ext_afronteiraeodominio_421_0037',
+305337                     'ext_afronteiraeodominio_421_0038',
+305338                     'ext_afronteiraeodominio_421_0039',
+305339                     'ext_afronteiraeodominio_421_0040',
+305340                     'ext_afronteiraeodominio_421_0041',
+305341                     'ext_afronteiraeodominio_421_0042',
+305342                     'ext_afronteiraeodominio_421_0043',
+305343                     'ext_afronteiraeodominio_421_0044',
+305344                     'ext_afronteiraeodominio_421_0045',
+305345                     'ext_afronteiraeodominio_421_0046',
+305346                     'ext_afronteiraeodominio_421_0047',
+305347                     'ext_afronteiraeodominio_421_0048',
+305348                     'ext_ogrupomodularpeloresolvente_421_0001',
+305349                     'ext_ogrupomodularpeloresolvente_421_0002',
+305350                     'ext_ogrupomodularpeloresolvente_421_0003',
+305351                     'ext_ogrupomodularpeloresolvente_421_0004',
+305352                     'ext_ogrupomodularpeloresolvente_421_0005',
+305353                     'ext_ogrupomodularpeloresolvente_421_0006',
+305354                     'ext_ogrupomodularpeloresolvente_421_0007',
+305355                     'ext_ogrupomodularpeloresolvente_421_0008',
+305356                     'ext_ogrupomodularpeloresolvente_421_0009',
+305357                     'ext_ogrupomodularpeloresolvente_421_0010',
+305358                     'ext_ogrupomodularpeloresolvente_421_0011',
+305359                     'ext_ogrupomodularpeloresolvente_421_0012',
+305360                     'ext_ogrupomodularpeloresolvente_421_0013',
+305361                     'ext_ogrupomodularpeloresolvente_421_0014',
+305362                     'ext_ogrupomodularpeloresolvente_421_0015',
+305363                     'ext_ogrupomodularpeloresolvente_421_0016',
+305364                     'ext_ogrupomodularpeloresolvente_421_0017',
+305365                     'ext_ogrupomodularpeloresolvente_421_0018',
+305366                     'ext_ogrupomodularpeloresolvente_421_0019',
+305367                     'ext_ogrupomodularpeloresolvente_421_0020',
+305368                     'ext_ogrupomodularpeloresolvente_421_0021',
+305369                     'ext_ogrupomodularpeloresolvente_421_0022',
+305370                     'ext_ogrupomodularpeloresolvente_421_0023',
+305371                     'ext_ogrupomodularpeloresolvente_421_0024',
+305372                     'ext_ogrupomodularpeloresolvente_421_0025',
+305373                     'ext_ogrupomodularpeloresolvente_421_0026',
+305374                     'ext_ogrupomodularpeloresolvente_421_0027',
+305375                     'ext_ogrupomodularpeloresolvente_421_0028',
+305376                     'ext_ogrupomodularpeloresolvente_421_0029',
+305377                     'ext_ogrupomodularpeloresolvente_421_0030',
+305378                     'ext_ogrupomodularpeloresolvente_421_0031',
+305379                     'ext_ogrupomodularpeloresolvente_421_0032',
+305380                     'ext_ogrupomodularpeloresolvente_421_0033',
+305381                     'ext_ogrupomodularpeloresolvente_421_0034',
+305382                     'ext_ogrupomodularpeloresolvente_421_0035',
+305383                     'ext_ogrupomodularpeloresolvente_421_0036',
+305384                     'ext_ogrupomodularpeloresolvente_421_0037',
+305385                     'ext_ogrupomodularpeloresolvente_421_0038',
+305386                     'ext_ogrupomodularpeloresolvente_421_0039',
+305387                     'ext_ogrupomodularpeloresolvente_421_0040',
+305388                     'ext_ogrupomodularpeloresolvente_421_0041',
+305389                     'ext_ogrupomodularpeloresolvente_421_0042',
+305390                     'ext_ogrupomodularpeloresolvente_421_0043',
+305391                     'ext_ogrupomodularpeloresolvente_421_0044',
+305392                     'ext_ogrupomodularpeloresolvente_421_0045',
+305393                     'ext_ogrupomodularpeloresolvente_421_0046',
+305394                     'ext_ogrupomodularpeloresolvente_421_0047',
+305395                     'ext_ogrupomodularpeloresolvente_421_0048',
+305396                     'ext_ogrupomodularpeloresolvente_421_0049',
+305397                     'ext_ogrupomodularpeloresolvente_421_0050',
+305398                     'ext_ogrupomodularpeloresolvente_421_0051',
+305399                     'ext_ogrupomodularpeloresolvente_421_0052',
+305400                     'ext_acotadocociclonoresolvente_421_0001',
+305401                     'ext_acotadocociclonoresolvente_421_0002',
+305402                     'ext_acotadocociclonoresolvente_421_0003',
+305403                     'ext_acotadocociclonoresolvente_421_0004',
+305404                     'ext_acotadocociclonoresolvente_421_0005',
+305405                     'ext_acotadocociclonoresolvente_421_0006',
+305406                     'ext_acotadocociclonoresolvente_421_0007',
+305407                     'ext_acotadocociclonoresolvente_421_0008',
+305408                     'ext_acotadocociclonoresolvente_421_0009',
+305409                     'ext_acotadocociclonoresolvente_421_0010',
+305410                     'ext_acotadocociclonoresolvente_421_0011',
+305411                     'ext_acotadocociclonoresolvente_421_0012',
+305412                     'ext_acotadocociclonoresolvente_421_0013',
+305413                     'ext_olacodopombodadoopasso_421_0001',
+305414                     'ext_olacodopombodadoopasso_421_0002',
+305415                     'ext_olacodopombodadoopasso_421_0003',
+305416                     'ext_olacodopombodadoopasso_421_0004',
+305417                     'ext_olacodopombodadoopasso_421_0005',
+305418                     'ext_olacodopombodadoopasso_421_0006',
+305419                     'ext_olacodopombodadoopasso_421_0007',
+305420                     'ext_olacodopombodadoopasso_421_0008',
+305421                     'ext_olacodopombodadoopasso_421_0009',
+305422                     'ext_olacodopombodadoopasso_421_0010',
+305423                     'ext_olacodopombodadoopasso_421_0011',
+305424                     'ext_olacodopombodadoopasso_421_0012',
+305425                     'ext_olacodopombodadoopasso_421_0013',
+305426                     'ext_olacodopombodadoopasso_421_0014',
+305427                     'ext_olacodopombodadoopasso_421_0015',
+305428                     'ext_olacodopombodadoopasso_421_0016',
+305429                     'ext_olacodopombodadoopasso_421_0017',
+305430                     'ext_olacodopombodadoopasso_421_0018',
+305431                     'ext_olacodopombodadoopasso_421_0019',
+305432                     'ext_olacodopombodadoopasso_421_0020',
+305433                     'ext_olacodopombodadoopasso_421_0021',
+305434                     'ext_olacodopombodadoopasso_421_0022',
+305435                     'ext_olacodopombodadoopasso_421_0023',
+305436                     'ext_olacodopombodadoopasso_421_0024',
+305437                     'ext_olacodopombodadoopasso_421_0025',
+305438                     'ext_olacodopombodadoopasso_421_0026',
+305439                     'ext_olacodopombodadoopasso_421_0027',
+305440                     'ext_olacodopombodadoopasso_421_0028',
+305441                     'ext_olacodopombodadoopasso_421_0029',
+305442                     'ext_olacodopombodadoopasso_421_0030',
+305443                     'ext_olacodopombodadoopasso_421_0031',
+305444                     'ext_olacodopombodadoopasso_421_0032',
+305445                     'ext_olacodopombodadoopasso_421_0033',
+305446                     'ext_olacodopombodadoopasso_421_0034',
+305447                     'ext_olacodopombodadoopasso_421_0035',
+305448                     'ext_olacodopombodadoopasso_421_0036',
+305449                     'ext_olacodopombodadoopasso_421_0037',
+305450                     'ext_olacodopombodadoopasso_421_0038',
+305451                     'ext_olacodopombodadoopasso_421_0039',
+305452                     'ext_olacodopombodadoopasso_421_0040',
+305453                     'ext_olacodopombodadoopasso_421_0041',
+305454                     'ext_olacodopombodadoopasso_421_0042',
+305455                     'ext_olacodopombodadoopasso_421_0043',
+305456                     'ext_olacodopombodadoopasso_421_0044',
+305457                     'ext_olacodopombodadoopasso_421_0045',
+305458                     'ext_olacodopombodadoopasso_421_0046',
+305459                     'ext_olacodopombodadoopasso_421_0047',
+305460                     'ext_olacodopombodadoopasso_421_0048',
+305461                     'ext_olacodopombodadoopasso_421_0049',
+305462                     'ext_olacodopombodadoopasso_421_0050',
+305463                     'ext_olacodopombodadoopasso_421_0051',
+305464                     'ext_olacodopombodadoopasso_421_0052',
+305465                     'ext_olacodopombodadoopasso_421_0053',
+305466                     'ext_olacodopombodadoopasso_421_0054',
+305467                     'ext_olacodopombodadoopasso_421_0055',
+305468                     'ext_olacodopombodadoopasso_421_0056',
+305469                     'ext_olacodopombodadoopasso_421_0057',
+305470                     'ext_olacodopombodadoopasso_421_0058',
+305471                     'ext_olacodopombodadoopasso_421_0059',
+305472                     'ext_olacodopombodadoopasso_421_0060',
+305473                     'ext_olacodopombodadoopasso_421_0061',
+305474                     'ext_olacodopombodadoopasso_421_0062',
+305475                     'ext_olacodopombodadoopasso_421_0063',
+305476                     'ext_olacodopombodadoopasso_421_0064',
+305477                     'ext_olacodopombodadoopasso_421_0065',
+305478                     'ext_olacodopombodadoopasso_421_0066',
+305479                     'ext_olacodopombodadoopasso_421_0067',
+305480                     'ext_olacodopombodadoopasso_421_0068',
+305481                     'ext_olacodopombodadoopasso_421_0069',
+305482                     'ext_olacodopombodadoopasso_421_0070',
+305483                     'ext_olacodopombodadoopasso_421_0071',
+305484                     'ext_olacodopombodadoopasso_421_0072',
+305485                     'ext_olacodopombodadoopasso_421_0073',
+305486                     'ext_olacodopombodadoopasso_421_0074',
+305487                     'ext_olacodopombodadoopasso_421_0075',
+305488                     'ext_olacodopombodadoopasso_421_0076',
+305489                     'ext_olacodopombodadoopasso_421_0077',
+305490                     'ext_olacodopombodadoopasso_421_0078',
+305491                     'ext_olacodopombodadoopasso_421_0079',
+305492                     'ext_olacodopombodadoopasso_421_0080',
+305493                     'ext_olacodopombodadoopasso_421_0081',
+305494                     'ext_olacodopombodadoopasso_421_0082',
+305495                     'ext_olacodopombodadoopasso_421_0083',
+305496                     'ext_olacodopombodadoopasso_421_0084',
+305497                     'ext_olacodopombodadoopasso_421_0085',
+305498                     'ext_olacodopombodadoopasso_421_0086',
+305499                     'ext_olacodopombodadoopasso_421_0087',
+305500                     'ext_olacodopombodadoopasso_421_0088',
+305501                     'ext_olacodopombodadoopasso_421_0089',
+305502                     'ext_olacodopombodadoopasso_421_0090',
+305503                     'ext_olacodopombodadoopasso_421_0091',
+305504                     'ext_olacodopombodadoopasso_421_0092',
+305505                     'ext_olacodopombodadoopasso_421_0093',
+305506                     'ext_olacodopombodadoopasso_421_0094',
+305507                     'ext_olacodopombodadoopasso_421_0095',
+305508                     'ext_olacodopombodadoopasso_421_0096',
+305509                     'ext_olacodopombodadoopasso_421_0097',
+305510                     'ext_olacodopombodadoopasso_421_0098',
+305511                     'ext_olacodopombodadoopasso_421_0099',
+305512                     'ext_olacodopombodadoopasso_421_0100',
+305513                     'ext_olacodopombodadoopasso_421_0101',
+305514                     'ext_olacodopombodadoopasso_421_0102',
+305515                     'ext_olacodopombodadoopasso_421_0103',
+305516                     'ext_olacodopombodadoopasso_421_0104',
+305517                     'ext_olacodopombodadoopasso_421_0105',
+305518                     'ext_olacodopombodadoopasso_421_0106',
+305519                     'ext_olacodopombodadoopasso_421_0107',
+305520                     'ext_olacodopombodadoopasso_421_0108',
+305521                     'ext_olacodopombodadoopasso_421_0109',
+305522                     'ext_olacodopombodadoopasso_421_0110',
+305523                     'ext_olacodopombodadoopasso_421_0111',
+305524                     'ext_olacodopombodadoopasso_421_0112',
+305525                     'ext_olacodopombodadoopasso_421_0113',
+305526                     'ext_olacodopombodadoopasso_421_0114',
+305527                     'ext_olacodopombodadoopasso_421_0115',
+305528                     'ext_olacodopombodadoopasso_421_0116',
+305529                     'ext_olacodopombodadoopasso_421_0117',
+305530                     'ext_olacodopombodadoopasso_421_0118',
+305531                     'ext_olacodopombodadoopasso_421_0119',
+305532                     'ext_olacodopombodadoopasso_421_0120',
+305533                     'ext_olacodopombodadoopasso_421_0121',
+305534                     'ext_olacodopombodadoopasso_421_0122',
+305535                     'ext_olacodopombodadoopasso_421_0123',
+305536                     'ext_olacodopombodadoopasso_421_0124',
+305537                     'ext_olacodopombodadoopasso_421_0125',
+305538                     'ext_olacodopombodadoopasso_421_0126',
+305539                     'ext_olacodopombodadoopasso_421_0127',
+305540                     'ext_olacodopombodadoopasso_421_0128',
+305541                     'ext_olacodopombodadoopasso_421_0129',
+305542                     'ext_olacodopombodadoopasso_421_0130',
+305543                     'ext_olacodopombodadoopasso_421_0131',
+305544                     'ext_olacodopombodadoopasso_421_0132',
+305545                     'ext_olacodopombodadoopasso_421_0133',
+305546                     'ext_olacodopombodadoopasso_421_0134',
+305547                     'ext_olacodopombodadoopasso_421_0135',
+305548                     'ext_olacodopombodadoopasso_421_0136',
+305549                     'ext_olacodopombodadoopasso_421_0137',
+305550                     'ext_olacodopombodadoopasso_421_0138',
+305551                     'ext_olacodopombodadoopasso_421_0139',
+305552                     'ext_olacodopombodadoopasso_421_0140',
+305553                     'ext_olacodopombodadoopasso_421_0141',
+305554                     'ext_olacodopombodadoopasso_421_0142',
+305555                     'ext_olacodopombodadoopasso_421_0143',
+305556                     'ext_olacodopombodadoopasso_421_0144',
+305557                     'ext_olacodopombodadoopasso_421_0145',
+305558                     'ext_olacodopombodadoopasso_421_0146',
+305559                     'ext_olacodopombodadoopasso_421_0147',
+305560                     'ext_olacodopombodadoopasso_421_0148',
+305561                     'ext_olacodopombodadoopasso_421_0149',
+305562                     'ext_olacodopombodadoopasso_421_0150',
+305563                     'ext_olacodopombodadoopasso_421_0151',
+305564                     'ext_olacodopombodadoopasso_421_0152',
+305565                     'ext_olacodopombodadoopasso_421_0153',
+305566                     'ext_olacodopombodadoopasso_421_0154',
+305567                     'ext_olacodopombodadoopasso_421_0155',
+305568                     'ext_olacodopombodadoopasso_421_0156',
+305569                     'ext_olacodopombodadoopasso_421_0157',
+305570                     'ext_olacodopombodadoopasso_421_0158',
+305571                     'ext_olacodopombodadoopasso_421_0159',
+305572                     'ext_olacodopombodadoopasso_421_0160',
+305573                     'ext_olacodopombodadoopasso_421_0161',
+305574                     'ext_olacodopombodadoopasso_421_0162',
+305575                     'ext_olacodopombodadoopasso_421_0163',
+305576                     'ext_olacodopombodadoopasso_421_0164',
+305577                     'ext_olacodopombodadoopasso_421_0165',
+305578                     'ext_olacodopombodadoopasso_421_0166',
+305579                     'ext_olacodopombodadoopasso_421_0167',
+305580                     'ext_olacodopombodadoopasso_421_0168',
+305581                     'ext_olacodopombodadoopasso_421_0169',
+305582                     'ext_olacodopombodadoopasso_421_0170',
+305583                     'ext_olacodopombodadoopasso_421_0171',
+305584                     'ext_olacodopombodadoopasso_421_0172',
+305585                     'ext_olacodopombodadoopasso_421_0173',
+305586                     'ext_olacodopombodadoopasso_421_0174',
+305587                     'ext_olacodopombodadoopasso_421_0175',
+305588                     'ext_olacodopombodadoopasso_421_0176',
+305589                     'ext_olacodopombodadoopasso_421_0177',
+305590                     'ext_olacodopombodadoopasso_421_0178',
+305591                     'ext_olacodopombodadoopasso_421_0179',
+305592                     'ext_olacodopombodadoopasso_421_0180',
+305593                     'ext_olacodopombodadoopasso_421_0181',
+305594                     'ext_olacodopombodadoopasso_421_0182',
+305595                     'ext_olacodopombodadoopasso_421_0183',
+305596                     'ext_olacodopombodadoopasso_421_0184',
+305597                     'ext_olacodopombodadoopasso_421_0185',
+305598                     'ext_olacodopombodadoopasso_421_0186',
+305599                     'ext_olacodopombodadoopasso_421_0187',
+305600                     'ext_olacodopombodadoopasso_421_0188',
+305601                     'ext_caudadaformula_421_0001',
+305602                     'ext_caudadaformula_421_0002',
+305603                     'ext_caudadaformula_421_0003',
+305604                     'ext_caudadaformula_421_0004',
+305605                     'ext_caudadaformula_421_0005',
+305606                     'ext_caudadaformula_421_0006',
+305607                     'ext_caudadaformula_421_0007',
+305608                     'ext_caudadaformula_421_0008',
+305609                     'ext_caudadaformula_421_0009',
+305610                     'ext_caudadaformula_421_0010',
+305611                     'ext_caudadaformula_421_0011',
+305612                     'ext_caudadaformula_421_0012',
+305613                     'ext_caudadaformula_421_0013',
+305614                     'ext_caudadaformula_421_0014',
+305615                     'ext_caudadaformula_421_0015',
+305616                     'ext_caudadaformula_421_0016',
+305617                     'ext_caudadaformula_421_0017',
+305618                     'ext_caudadaformula_421_0018',
+305619                     'ext_caudadaformula_421_0019',
+305620                     'ext_caudadaformula_421_0020',
+305621                     'ext_caudadaformula_421_0021',
+305622                     'ext_caudadaformula_421_0022',
+305623                     'ext_caudadaformula_421_0023',
+305624                     'ext_caudadaformula_421_0024',
+305625                     'ext_caudadaformula_421_0025',
+305626                     'ext_caudadaformula_421_0026',
+305627                     'ext_caudadaformula_421_0027',
+305628                     'ext_caudadaformula_421_0028',
+305629                     'ext_caudadaformula_421_0029',
+305630                     'ext_caudadaformula_421_0030',
+305631                     'ext_caudadaformula_421_0031',
+305632                     'ext_caudadaformula_421_0032',
+305633                     'ext_caudadaformula_421_0033',
+305634                     'ext_caudadaformula_421_0034',
+305635                     'ext_caudadaformula_421_0035',
+305636                     'ext_caudadaformula_421_0036',
+305637                     'ext_caudadaformula_421_0037',
+305638                     'ext_caudadaformula_421_0038',
+305639                     'ext_caudadaformula_421_0039',
+305640                     'ext_caudadaformula_421_0040',
+305641                     'ext_caudadaformula_421_0041',
+305642                     'ext_caudadaformula_421_0042',
+305643                     'ext_caudadaformula_421_0043',
+305644                     'ext_caudadaformula_421_0044',
+305645                     'ext_caudadaformula_421_0045',
+305646                     'ext_caudadaformula_421_0046',
+305647                     'ext_caudadaformula_421_0047',
+305648                     'ext_caudadaformula_421_0048',
+305649                     'ext_caudadaformula_421_0049',
+305650                     'ext_caudadaformula_421_0050',
+305651                     'ext_caudadaformula_421_0051',
+305652                     'ext_caudadaformula_421_0052',
+305653                     'ext_caudadaformula_421_0053',
+305654                     'ext_caudadaformula_421_0054',
+305655                     'ext_caudadaformula_421_0055',
+305656                     'ext_caudadaformula_421_0056',
+305657                     'ext_caudadaformula_421_0057',
+305658                     'ext_caudadaformula_421_0058',
+305659                     'ext_caudadaformula_421_0059',
+305660                     'ext_caudadaformula_421_0060',
+305661                     'ext_caudadaformula_421_0061',
+305662                     'ext_caudadaformula_421_0062',
+305663                     'ext_caudadaformula_421_0063',
+305664                     'ext_contadorproposto_421_0001',
+305665                     'ext_contadorproposto_421_0002',
+305666                     'ext_contadorproposto_421_0003',
+305667                     'ext_contadorproposto_421_0004',
+305668                     'ext_contadorproposto_421_0005',
+305669                     'ext_contadorproposto_421_0006',
+305670                     'ext_contadorproposto_421_0007',
+305671                     'ext_contadorproposto_421_0008',
+305672                     'ext_contadorproposto_421_0009',
+305673                     'ext_contadorproposto_421_0010',
+305674                     'ext_contadorproposto_421_0011',
+305675                     'ext_contadorproposto_421_0012',
+305676                     'ext_contadorproposto_421_0013',
+305677                     'ext_contadorproposto_421_0014',
+305678                     'ext_contadorproposto_421_0015',
+305679                     'ext_contadorproposto_421_0016',
+305680                     'ext_contadorproposto_421_0017',
+305681                     'ext_contadorproposto_421_0018',
+305682                     'ext_contadorproposto_421_0019',
+305683                     'ext_contadorproposto_421_0020',
+305684                     'ext_contadorproposto_421_0021',
+305685                     'ext_contadorproposto_421_0022',
+305686                     'ext_contadorproposto_421_0023',
+305687                     'ext_contadorproposto_421_0024',
+305688                     'ext_contadorproposto_421_0025',
+305689                     'ext_contadorproposto_421_0026',
+305690                     'ext_contadorproposto_421_0027',
+305691                     'ext_contadorproposto_421_0028',
+305692                     'ext_contadorproposto_421_0029',
+305693                     'ext_contadorproposto_421_0030',
+305694                     'ext_contadorproposto_421_0031',
+305695                     'ext_contadorproposto_421_0032',
+305696                     'ext_contadorproposto_421_0033',
+305697                     'ext_contadorproposto_421_0034',
+305698                     'ext_contadorproposto_421_0035',
+305699                     'ext_contadorproposto_421_0036',
+305700                     'ext_contadorproposto_421_0037',
+305701                     'ext_contadorproposto_421_0038',
+305702                     'ext_contadorproposto_421_0039',
+305703                     'ext_contadorproposto_421_0040',
+305704                     'ext_contadorproposto_421_0041',
+305705                     'ext_contadorproposto_421_0042',
+305706                     'ext_contadorproposto_421_0043',
+305707                     'ext_contadorproposto_421_0044',
+305708                     'ext_contadorproposto_421_0045',
+305709                     'ext_contadorproposto_421_0046',
+305710                     'ext_contadorproposto_421_0047',
+305711                     'ext_contadorproposto_421_0048',
+305712                     'ext_contadorproposto_421_0049',
+305713                     'ext_contadorproposto_421_0050',
+305714                     'ext_contadorproposto_421_0051',
+305715                     'ext_contadorproposto_421_0052',
+305716                     'ext_contadorproposto_421_0053',
+305717                     'ext_contadorproposto_421_0054',
+305718                     'ext_oreconhecedordopombonafita_421_0001',
+305719                     'ext_oreconhecedordopombonafita_421_0002',
+305720                     'ext_oreconhecedordopombonafita_421_0003',
+305721                     'ext_oreconhecedordopombonafita_421_0004',
+305722                     'ext_tabeladoveredito_421_0001',
+305723                     'ext_tabeladoveredito_421_0002',
+305724                     'ext_tabeladoveredito_421_0003',
+305725                     'ext_tabeladoveredito_421_0004',
+305726                     'ext_tabeladoveredito_421_0005',
+305727                     'ext_tabeladoveredito_421_0006',
+305728                     'ext_tabeladoveredito_421_0007',
+305729                     'ext_tabeladoveredito_421_0008',
+305730                     'ext_tabeladoveredito_421_0009',
+305731                     'ext_tabeladoveredito_421_0010',
+305732                     'ext_tabeladoveredito_421_0011',
+305733                     'ext_tabeladoveredito_421_0012',
+305734                     'ext_tabeladoveredito_421_0013',
+305735                     'ext_tabeladoveredito_421_0014',
+305736                     'ext_tabeladoveredito_421_0015',
+305737                     'ext_tabeladoveredito_421_0016',
+305738                     'ext_tabeladoveredito_421_0017',
+305739                     'ext_tabeladoveredito_421_0018',
+305740                     'ext_tabeladoveredito_421_0019',
+305741                     'ext_tabeladoveredito_421_0020',
+305742                     'ext_tabeladoveredito_421_0021',
+305743                     'ext_tabeladoveredito_421_0022',
+305744                     'ext_tabeladoveredito_421_0023',
+305745                     'ext_tabeladoveredito_421_0024',
+305746                     'ext_tabeladoveredito_421_0025',
+305747                     'ext_tabeladoveredito_421_0026',
+305748                     'ext_tabeladoveredito_421_0027',
+305749                     'ext_tabeladoveredito_421_0028',
+305750                     'ext_tabeladoveredito_421_0029',
+305751                     'ext_tabeladoveredito_421_0030',
+305752                     'ext_tabeladoveredito_421_0031',
+305753                     'ext_tabeladoveredito_421_0032',
+305754                     'ext_tabeladoveredito_421_0033',
+305755                     'ext_tabeladoveredito_421_0034',
+305756                     'ext_tabeladoveredito_421_0035',
+305757                     'ext_tabeladoveredito_421_0036',
+305758                     'ext_tabeladoveredito_421_0037',
+305759                     'ext_tabeladoveredito_421_0038',
+305760                     'ext_tabeladoveredito_421_0039',
+305761                     'ext_tabeladoveredito_421_0040',
+305762                     'ext_tabeladoveredito_421_0041',
+305763                     'ext_tabeladoveredito_421_0042',
+305764                     'ext_tabeladoveredito_421_0043',
+305765                     'ext_tabeladoveredito_421_0044',
+305766                     'ext_tabeladoveredito_421_0045',
+305767                     'ext_tabeladoveredito_421_0046',
+305768                     'ext_tabeladoveredito_421_0047',
+305769                     'ext_tabeladoveredito_421_0048',
+305770                     'ext_tabeladoveredito_421_0049',
+305771                     'ext_tabeladoveredito_421_0050',
+305772                     'ext_tabeladoveredito_421_0051',
+305773                     'ext_tabeladoveredito_421_0052',
+305774                     'ext_tabeladoveredito_421_0053',
+305775                     'ext_tabeladoveredito_421_0054',
+305776                     'ext_tabeladoveredito_421_0055',
+305777                     'ext_tabeladoveredito_421_0056',
+305778                     'ext_tabeladoveredito_421_0057',
+305779                     'ext_tabeladoveredito_421_0058',
+305780                     'ext_tabeladoveredito_421_0059',
+305781                     'ext_tabeladoveredito_421_0060',
+305782                     'ext_tabeladoveredito_421_0061',
+305783                     'ext_tabeladoveredito_421_0062',
+305784                     'ext_tabeladoveredito_421_0063',
+305785                     'ext_tabeladoveredito_421_0064',
+305786                     'ext_tabeladoveredito_421_0065',
+305787                     'ext_tabeladoveredito_421_0066',
+305788                     'ext_tabeladoveredito_421_0067',
+305789                     'ext_tabeladoveredito_421_0068',
+305790                     'ext_tabeladoveredito_421_0069',
+305791                     'ext_tabeladoveredito_421_0070',
+305792                     'ext_tabeladoveredito_421_0071',
+305793                     'ext_tabeladoveredito_421_0072',
+305794                     'ext_tabeladoveredito_421_0073',
+305795                     'ext_tabeladoveredito_421_0074',
+305796                     'ext_subtracaounaria_421_0001',
+305797                     'ext_subtracaounaria_421_0002',
+305798                     'ext_subtracaounaria_421_0003',
+305799                     'ext_subtracaounaria_421_0004',
+305800                     'ext_subtracaounaria_421_0005',
+305801                     'ext_subtracaounaria_421_0006',
+305802                     'ext_subtracaounaria_421_0007',
+305803                     'ext_subtracaounaria_421_0008',
+305804                     'ext_subtracaounaria_421_0009',
+305805                     'ext_subtracaounaria_421_0010',
+305806                     'ext_subtracaounaria_421_0011',
+305807                     'ext_subtracaounaria_421_0012',
+305808                     'ext_subtracaounaria_421_0013',
+305809                     'ext_subtracaounaria_421_0014',
+305810                     'ext_subtracaounaria_421_0015',
+305811                     'ext_subtracaounaria_421_0016',
+305812                     'ext_subtracaounaria_421_0017',
+305813                     'ext_subtracaounaria_421_0018',
+305814                     'ext_subtracaounaria_421_0019',
+305815                     'ext_subtracaounaria_421_0020',
+305816                     'ext_subtracaounaria_421_0021',
+305817                     'ext_subtracaounaria_421_0022',
+305818                     'ext_subtracaounaria_421_0023',
+305819                     'ext_subtracaounaria_421_0024',
+305820                     'ext_subtracaounaria_421_0025',
+305821                     'ext_subtracaounaria_421_0026',
+305822                     'ext_subtracaounaria_421_0027',
+305823                     'ext_subtracaounaria_421_0028',
+305824                     'ext_subtracaounaria_421_0029',
+305825                     'ext_subtracaounaria_421_0030',
+305826                     'ext_subtracaounaria_421_0031',
+305827                     'ext_subtracaounaria_421_0032',
+305828                     'ext_subtracaounaria_421_0033',
+305829                     'ext_subtracaounaria_421_0034',
+305830                     'ext_subtracaounaria_421_0035',
+305831                     'ext_subtracaounaria_421_0036',
+305832                     'ext_subtracaounaria_421_0037',
+305833                     'ext_subtracaounaria_421_0038',
+305834                     'ext_subtracaounaria_421_0039',
+305835                     'ext_subtracaounaria_421_0040',
+305836                     'ext_subtracaounaria_421_0041',
+305837                     'ext_subtracaounaria_421_0042',
+305838                     'ext_subtracaounaria_421_0043',
+305839                     'ext_subtracaounaria_421_0044',
+305840                     'ext_subtracaounaria_421_0045',
+305841                     'ext_subtracaounaria_421_0046',
+305842                     'ext_subtracaounaria_421_0047',
+305843                     'ext_subtracaounaria_421_0048',
+305844                     'ext_subtracaounaria_421_0049',
+305845                     'ext_subtracaounaria_421_0050',
+305846                     'ext_subtracaounaria_421_0051',
+305847                     'ext_subtracaounaria_421_0052',
+305848                     'ext_subtracaounaria_421_0053',
+305849                     'ext_subtracaounaria_421_0054',
+305850                     'ext_subtracaounaria_421_0055',
+305851                     'ext_subtracaounaria_421_0056',
+305852                     'ext_subtracaounaria_421_0057',
+305853                     'ext_subtracaounaria_421_0058',
+305854                     'ext_subtracaounaria_421_0059',
+305855                     'ext_subtracaounaria_421_0060',
+305856                     'ext_subtracaounaria_421_0061',
+305857                     'ext_subtracaounaria_421_0062',
+305858                     'ext_subtracaounaria_421_0063',
+305859                     'ext_subtracaounaria_421_0064',
+305860                     'ext_sinalsemorcamento_421_0001',
+305861                     'ext_sinalsemorcamento_421_0002',
+305862                     'ext_sinalsemorcamento_421_0003',
+305863                     'ext_sinalsemorcamento_421_0004',
+305864                     'ext_sinalsemorcamento_421_0005',
+305865                     'ext_sinalsemorcamento_421_0006',
+305866                     'ext_sinalsemorcamento_421_0007',
+305867                     'ext_sinalsemorcamento_421_0008',
+305868                     'ext_sinalsemorcamento_421_0009',
+305869                     'ext_orcamentodescontado_421_0001',
+305870                     'ext_orcamentodescontado_421_0002',
+305871                     'ext_orcamentodescontado_421_0003',
+305872                     'ext_orcamentodescontado_421_0004',
+305873                     'ext_orcamentodescontado_421_0005',
+305874                     'ext_sinalfimpombos_421_0001',
+305875                     'ext_sinalfimpombos_421_0002',
+305876                     'ext_sinalfimpombos_421_0003',
+305877                     'ext_sinalfimpombos_421_0004',
+305878                     'ext_sinalfimpombos_421_0005',
+305879                     'ext_sinalfimpombos_421_0006',
+305880                     'ext_sinalfimpombos_421_0007',
+305881                     'ext_sinalfimpombos_421_0008',
+305882                     'ext_sinalfimpombos_421_0009',
+305883                     'ext_sinalfimpombos_421_0010',
+305884                     'ext_contadoresseguintes_421_0001',
+305885                     'ext_contadoresseguintes_421_0002',
+305886                     'ext_contadoresseguintes_421_0003',
+305887                     'ext_contadoresseguintes_421_0004',
+305888                     'ext_contadoresseguintes_421_0005',
+305889                     'ext_contadoresseguintes_421_0006',
+305890                     'ext_contadoresseguintes_421_0007',
+305891                     'ext_contadoresseguintes_421_0008',
+305892                     'ext_contadoresseguintes_421_0009',
+305893                     'ext_contadoresseguintes_421_0010',
+305894                     'ext_contadoresseguintes_421_0011',
+305895                     'ext_contadoresseguintes_421_0012',
+305896                     'ext_contadoresseguintes_421_0013',
+305897                     'ext_contadoresseguintes_421_0014',
+305898                     'ext_contadoresseguintes_421_0015',
+305899                     'ext_contadoresseguintes_421_0016',
+305900                     'ext_contadoresseguintes_421_0017',
+305901                     'ext_contadoresseguintes_421_0018',
+305902                     'ext_contadoresseguintes_421_0019',
+305903                     'ext_contadoresseguintes_421_0020',
+305904                     'ext_contadoresseguintes_421_0021',
+305905                     'ext_contadoresseguintes_421_0022',
+305906                     'ext_contadoresseguintes_421_0023',
+305907                     'ext_contadoresseguintes_421_0024',
+305908                     'ext_contadoresseguintes_421_0025',
+305909                     'ext_contadoresseguintes_421_0026',
+305910                     'ext_contadoresseguintes_421_0027',
+305911                     'ext_contadoresseguintes_421_0028',
+305912                     'ext_contadoresseguintes_421_0029',
+305913                     'ext_contadoresseguintes_421_0030',
+305914                     'ext_contadoresseguintes_421_0031',
+305915                     'ext_contadoresseguintes_421_0032',
+305916                     'ext_contadoresseguintes_421_0033',
+305917                     'ext_contadoresseguintes_421_0034',
+305918                     'ext_contadoresseguintes_421_0035',
+305919                     'ext_contadoresseguintes_421_0036',
+305920                     'ext_contadoresseguintes_421_0037',
+305921                     'ext_contadoresseguintes_421_0038',
+305922                     'ext_contadoresseguintes_421_0039',
+305923                     'ext_contadoresseguintes_421_0040',
+305924                     'ext_contadoresseguintes_421_0041',
+305925                     'ext_contadoresseguintes_421_0042',
+305926                     'ext_contadoresseguintes_421_0043',
+305927                     'ext_contadoresseguintes_421_0044',
+305928                     'ext_contadoresseguintes_421_0045',
+305929                     'ext_contadoresseguintes_421_0046',
+305930                     'ext_contadoresseguintes_421_0047',
+305931                     'ext_contadoresseguintes_421_0048',
+305932                     'ext_contadoresseguintes_421_0049',
+305933                     'ext_contadoresseguintes_421_0050',
+305934                     'ext_contadoresseguintes_421_0051',
+305935                     'ext_contadoresseguintes_421_0052',
+305936                     'ext_contadoresseguintes_421_0053',
+305937                     'ext_contadoresseguintes_421_0054',
+305938                     'ext_contadoresseguintes_421_0055',
+305939                     'ext_contadoresseguintes_421_0056',
+305940                     'ext_contadoresseguintes_421_0057',
+305941                     'ext_contadoresseguintes_421_0058',
+305942                     'ext_contadoresseguintes_421_0059',
+305943                     'ext_contadoresseguintes_421_0060',
+305944                     'ext_contadoresseguintes_421_0061',
+305945                     'ext_contadoresseguintes_421_0062',
+305946                     'ext_contadoresseguintes_421_0063',
+305947                     'ext_contadoresseguintes_421_0064',
+305948                     'ext_contadoresseguintes_421_0065',
+305949                     'ext_contadoresseguintes_421_0066',
+305950                     'ext_contadoresseguintes_421_0067',
+305951                     'ext_contadoresseguintes_421_0068',
+305952                     'ext_contadoresseguintes_421_0069',
+305953                     'ext_contadoresseguintes_421_0070',
+305954                     'ext_contadoresseguintes_421_0071',
+305955                     'ext_contadoresseguintes_421_0072',
+305956                     'ext_contadoresseguintes_421_0073',
+305957                     'ext_contadoresseguintes_421_0074',
+305958                     'ext_contadoresseguintes_421_0075',
+305959                     'ext_contadoresseguintes_421_0076',
+305960                     'ext_seletordaescolha_421_0001',
+305961                     'ext_seletordaescolha_421_0002',
+305962                     'ext_seletordaescolha_421_0003',
+305963                     'ext_seletordaescolha_421_0004',
+305964                     'ext_seletordaescolha_421_0005',
+305965                     'ext_seletordaescolha_421_0006',
+305966                     'ext_seletordaescolha_421_0007',
+305967                     'ext_seletordaescolha_421_0008',
+305968                     'ext_seletordaescolha_421_0009',
+305969                     'ext_seletordaescolha_421_0010',
+305970                     'ext_seletordaescolha_421_0011',
+305971                     'ext_seletordaescolha_421_0012',
+305972                     'ext_seletordaescolha_421_0013',
+305973                     'ext_seletordaescolha_421_0014',
+305974                     'ext_seletordaescolha_421_0015',
+305975                     'ext_seletordaescolha_421_0016',
+305976                     'ext_seletordaescolha_421_0017',
+305977                     'ext_seletordaescolha_421_0018',
+305978                     'ext_seletordaescolha_421_0019',
+305979                     'ext_seletordaescolha_421_0020',
+305980                     'ext_seletordaescolha_421_0021',
+305981                     'ext_seletordaescolha_421_0022',
+305982                     'ext_seletordaescolha_421_0023',
+305983                     'ext_seletordaescolha_421_0024',
+305984                     'ext_seletordaescolha_421_0025',
+305985                     'ext_seletordaescolha_421_0026',
+305986                     'ext_seletordaescolha_421_0027',
+305987                     'ext_seletordaescolha_421_0028',
+305988                     'ext_seletordaescolha_421_0029',
+305989                     'ext_seletordaescolha_421_0030',
+305990                     'ext_seletordaescolha_421_0031',
+305991                     'ext_seletordaescolha_421_0032',
+305992                     'ext_seletordaescolha_421_0033',
+305993                     'ext_seletordaescolha_421_0034',
+305994                     'ext_seletordaescolha_421_0035',
+305995                     'ext_seletordaescolha_421_0036',
+305996                     'ext_seletordaescolha_421_0037',
+305997                     'ext_seletordaescolha_421_0038',
+305998                     'ext_seletordaescolha_421_0039',
+305999                     'ext_seletordaescolha_421_0040',
+306000                     'ext_seletordaescolha_421_0041',
+306001                     'ext_seletordaescolha_421_0042',
+306002                     'ext_seletordaescolha_421_0043',
+306003                     'ext_seletordaescolha_421_0044',
+306004                     'ext_seletordaescolha_421_0045',
+306005                     'ext_seletordaescolha_421_0046',
+306006                     'ext_seletordaescolha_421_0047',
+306007                     'ext_seletordaescolha_421_0048',
+306008                     'ext_seletordaescolha_421_0049',
+306009                     'ext_seletordaescolha_421_0050',
+306010                     'ext_seletordaescolha_421_0051',
+306011                     'ext_seletordaescolha_421_0052',
+306012                     'ext_seletordaescolha_421_0053',
+306013                     'ext_seletordaescolha_421_0054',
+306014                     'ext_seletordaescolha_421_0055',
+306015                     'ext_seletordaescolha_421_0056',
+306016                     'ext_seletordaescolha_421_0057',
+306017                     'ext_seletordaescolha_421_0058',
+306018                     'ext_seletordaescolha_421_0059',
+306019                     'ext_seletordaescolha_421_0060',
+306020                     'ext_seletordaescolha_421_0061',
+306021                     'ext_seletordaescolha_421_0062',
+306022                     'ext_seletordaescolha_421_0063',
+306023                     'ext_seletordaescolha_421_0064',
+306024                     'ext_seletordaescolha_421_0065',
+306025                     'ext_seletordaescolha_421_0066',
+306026                     'ext_seletordaescolha_421_0067',
+306027                     'ext_seletordaescolha_421_0068',
+306028                     'ext_seletordaescolha_421_0069',
+306029                     'ext_seletordaescolha_421_0070',
+306030                     'ext_seletordaescolha_421_0071',
+306031                     'ext_seletordaescolha_421_0072',
+306032                     'ext_seletordaescolha_421_0073',
+306033                     'ext_seletordaescolha_421_0074',
+306034                     'ext_seletordaescolha_421_0075',
+306035                     'ext_seletordaescolha_421_0076',
+306036                     'ext_seletordaescolha_421_0077',
+306037                     'ext_seletordaescolha_421_0078',
+306038                     'ext_seletordaescolha_421_0079',
+306039                     'ext_seletordaescolha_421_0080',
+306040                     'ext_seletordaescolha_421_0081',
+306041                     'ext_seletordaescolha_421_0082',
+306042                     'ext_seletordaescolha_421_0083',
+306043                     'ext_seletordaescolha_421_0084',
+306044                     'ext_seletordaescolha_421_0085',
+306045                     'ext_seletordaescolha_421_0086',
+306046                     'ext_seletordaescolha_421_0087',
+306047                     'ext_seletordaescolha_421_0088',
+306048                     'ext_seletordaescolha_421_0089',
+306049                     'ext_seletordaescolha_421_0090',
+306050                     'ext_seletordaescolha_421_0091',
+306051                     'ext_seletordaescolha_421_0092',
+306052                     'ext_seletordaescolha_421_0093',
+306053                     'ext_seletordaescolha_421_0094',
+306054                     'ext_seletordaescolha_421_0095',
+306055                     'ext_seletordaescolha_421_0096',
+306056                     'ext_seletordaescolha_421_0097',
+306057                     'ext_seletordaescolha_421_0098',
+306058                     'ext_seletordaescolha_421_0099',
+306059                     'ext_seletordaescolha_421_0100',
+306060                     'ext_seletordaescolha_421_0101',
+306061                     'ext_seletordaescolha_421_0102',
+306062                     'ext_seletordaescolha_421_0103',
+306063                     'ext_seletordaescolha_421_0104',
+306064                     'ext_seletordaescolha_421_0105',
+306065                     'ext_seletordaescolha_421_0106',
+306066                     'ext_seletordaescolha_421_0107',
+306067                     'ext_seletordaescolha_421_0108',
+306068                     'ext_seletordaescolha_421_0109',
+306069                     'ext_seletordaescolha_421_0110',
+306070                     'ext_seletordaescolha_421_0111',
+306071                     'ext_seletordaescolha_421_0112',
+306072                     'ext_seletordaescolha_421_0113',
+306073                     'ext_seletordaescolha_421_0114',
+306074                     'ext_seletordaescolha_421_0115',
+306075                     'ext_seletordaescolha_421_0116',
+306076                     'ext_seletordaescolha_421_0117',
+306077                     'ext_seletordaescolha_421_0118',
+306078                     'ext_seletordaescolha_421_0119',
+306079                     'ext_seletordaescolha_421_0120',
+306080                     'ext_seletordaescolha_421_0121',
+306081                     'ext_seletordaescolha_421_0122',
+306082                     'ext_seletordaescolha_421_0123',
+306083                     'ext_seletordaescolha_421_0124',
+306084                     'ext_seletordaescolha_421_0125',
+306085                     'ext_seletordaescolha_421_0126',
+306086                     'ext_seletordaescolha_421_0127',
+306087                     'ext_seletordaescolha_421_0128',
+306088                     'ext_seletordaescolha_421_0129',
+306089                     'ext_seletordaescolha_421_0130',
+306090                     'ext_seletordaescolha_421_0131',
+306091                     'ext_seletordaescolha_421_0132',
+306092                     'ext_seletordaescolha_421_0133',
+306093                     'ext_seletordaescolha_421_0134',
+306094                     'ext_seletordaescolha_421_0135',
+306095                     'ext_seletordaescolha_421_0136',
+306096                     'ext_seletordaescolha_421_0137',
+306097                     'ext_seletordaescolha_421_0138',
+306098                     'ext_seletordaescolha_421_0139',
+306099                     'ext_seletordaescolha_421_0140',
+306100                     'ext_seletordaescolha_421_0141',
+306101                     'ext_seletordaescolha_421_0142',
+306102                     'ext_fechodopombo_421_0001',
+306103                     'ext_acosturadaequacaomestra_421_0001',
+306104                     'ext_acosturadaequacaomestra_421_0002',
+306105                     'ext_acosturadaequacaomestra_421_0003',
+306106                     'ext_acosturadaequacaomestra_421_0004',
+306107                     'ext_acosturadaequacaomestra_421_0005',
+306108                     'ext_acosturadaequacaomestra_421_0006',
+306109                     'ext_acosturadaequacaomestra_421_0007',
+306110                     'ext_acosturadaequacaomestra_421_0008',
+306111                     'ext_acosturadaequacaomestra_421_0009',
+306112                     'ext_acosturadaequacaomestra_421_0010',
+306113                     'ext_acosturadaequacaomestra_421_0011',
+306114                     'ext_acosturadaequacaomestra_421_0012',
+306115                     'ext_acosturadaequacaomestra_421_0013',
+306116                     'ext_acosturadaequacaomestra_421_0014',
+306117                     'ext_acosturadaequacaomestra_421_0015',
+306118                     'ext_acosturadaequacaomestra_421_0016',
+306119                     'ext_acosturadaequacaomestra_421_0017',
+306120                     'ext_acosturadaequacaomestra_421_0018',
+306121                     'ext_abasedaconvergencia_421_0001',
+306122                     'ext_abasedaconvergencia_421_0002',
+306123                     'ext_abasedaconvergencia_421_0003',
+306124                     'ext_abasedaconvergencia_421_0004',
+306125                     'ext_abasedaconvergencia_421_0005',
+306126                     'ext_abasedaconvergencia_421_0006',
+306127                     'ext_abasedaconvergencia_421_0007',
+306128                     'ext_abasedaconvergencia_421_0008',
+306129                     'ext_abasedaconvergencia_421_0009',
+306130                     'ext_abasedaconvergencia_421_0010',
+306131                     'ext_abasedaconvergencia_421_0011',
+306132                     'ext_abasedaconvergencia_421_0012',
+306133                     'ext_abasedaconvergencia_421_0013',
+306134                     'ext_abasedaconvergencia_421_0014',
+306135                     'ext_abasedaconvergencia_421_0015',
+306136                     'ext_abasedaconvergencia_421_0016',
+306137                     'ext_abasedaconvergencia_421_0017',
+306138                     'ext_abasedaconvergencia_421_0018',
+306139                     'ext_abasedaconvergencia_421_0019',
+306140                     'ext_otracodasolucao_421_0001',
+306141                     'ext_aenergiadogerador_421_0001',
+306142                     'ext_aderivadadanorma_421_0001',
+306143                     'ext_anormatemlimite_421_0001',
+306144                     'ext_oautovetordocomutador_421_0001',
+306145                     'ext_oautovetordocomutador_421_0002',
+306146                     'ext_oscomutadoresiterados_421_0001',
+306147                     'ext_anormaconstante_421_0001',
+306148                     'ext_olimiteinvariante_421_0001',
+306149                     'ext_otraconulotendeazero_421_0001',
+306150                     'ext_aconvergenciasemesconderijo_421_0001',
 ````

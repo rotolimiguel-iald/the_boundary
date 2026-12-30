@@ -5,10 +5,10 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A cunha de Maxwell do kernel escreve torção e curvatura pelo cociclo   [TGLExt — v421]
+# A cunha de Maxwell do kernel escreve torção e curvatura pelo cociclo
 
 O vácuo da luz na cunha direita, `F1Fecho.PhysicalFockNet.net rightWedge`, com o vácuo de Fock, os boosts `Δ^{it}` e a
-condição KMS já provada no kernel (`vacuum_bw_kms`), entra como `VacuoModular` e recebe tudo o que vale em qualquer tipo.
+condição KMS do kernel (`vacuum_bw_kms`), entra como `VacuoModular` e recebe tudo o que vale em qualquer tipo.
 
 * `vacuoDaCunha` (definição): cada campo é um teorema do kernel, nenhum é hipótese.
 * ★★★★★ `o_vacuo_da_luz_escreve_toda_geometria`: a álgebra é de tipo III₁ pelo critério do kernel
@@ -79,7 +79,12 @@ def vacuoDaCunha : VacuoModular (net rightWedge) where
       show inner ℂ _ (gamma (B0 (2 * Real.pi * -t)) _) = inner ℂ _ (gamma (B0 (-(2 * Real.pi * t))) _)
       rw [show 2 * Real.pi * -t = -(2 * Real.pi * t) by ring]
 
-/-- ★★★★★ **O VÁCUO DA LUZ ESCREVE TODA GEOMETRIA.** -/
+/-- ★★★★★ **O VÁCUO DA LUZ ESCREVE TODA GEOMETRIA.** A álgebra da cunha direita cumpre
+`Vinculo.IsTypeIII1`; o estado do vácuo é KMS, positivo e fiel; e há pernas `L`, fixas, tais que
+para toda métrica `g` lisa, simétrica e invertível num aberto a métrica dos relógios
+`relogiosDe g` é `g`, a conexão dos estados é a de Levi-Civita, a 1ª ordem do paralelogramo é nula
+e a 2ª ordem da volta é a leitura da curvatura de Riemann de `g`. O teorema vale para toda métrica
+e não escolhe nenhuma. -/
 theorem o_vacuo_da_luz_escreve_toda_geometria :
     Vinculo.IsTypeIII1 (net rightWedge) ∧
     KMS vacuoDaCunha.fluxo vacuoDaCunha.vac ∧ Positivo vacuoDaCunha.vac ∧ Fiel vacuoDaCunha.vac ∧

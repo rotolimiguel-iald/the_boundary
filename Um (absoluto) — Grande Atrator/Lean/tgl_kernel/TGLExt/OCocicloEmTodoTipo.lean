@@ -4,10 +4,11 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# O cociclo de Connes em álgebra de qualquer tipo   [TGLExt — v421]
+# O cociclo de Connes em álgebra de qualquer tipo
 
-Nada aqui usa matriz densidade nem traço: só uma C*-álgebra com unidade e um grupo a um parâmetro de automorfismos (o fluxo
-do vácuo). Um relógio `κ` é um elemento autoadjunto inteiro para o fluxo, e o cociclo é a solução inteira de
+Nada aqui usa matriz densidade nem traço: só uma C*-álgebra com unidade e um grupo a um parâmetro
+de automorfismos `σ`. Leitura [INPUT]: `σ` é lido como o fluxo modular do vácuo; aqui não há estado,
+só o fluxo. Um relógio `κ` é um elemento autoadjunto inteiro para o fluxo, e o cociclo é a solução inteira de
 `u′ = −i·u·σ_z(κ)`, `u(0) = 1`.
 
 * ★★ `existe_solucao`, ★★★ `solucao_unica`, `inverso_dos_dois_lados`: a equação `u′ = u·b` com coeficiente inteiro.
@@ -18,8 +19,9 @@ do vácuo). Um relógio `κ` é um elemento autoadjunto inteiro para o fluxo, e 
 
 ## Estatuto
 
-O relógio é limitado e inteiro (perturbação de Araki); o cociclo de dois estados quaisquer, com relógio ilimitado, não está
-aqui. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
+O relógio é limitado e inteiro (perturbação de Araki [KNOWN: Araki, 1973]); a notação
+`[Dω^κ : Dω]` é a do cociclo de Connes [KNOWN: Connes, 1973], lida aqui no cociclo do relógio `κ`.
+O cociclo de dois estados quaisquer, com relógio ilimitado, não está aqui. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
 -/
 
 namespace TGLExt.OCocicloEmTodoTipo

@@ -4,10 +4,11 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# O cociclo de Connes em ordens   [TGLExt — v421]
+# O cociclo de Connes em ordens
 
-O cociclo é o do kernel (`TGLExt.cocycle`): `[Dφ : Dψ]_t = φ^{it} ψ^{−it}`, com o relógio `K_ρ = −log ρ` e o gerador
-`h = −i·(d/dt)u(0)` (definição E3 do «Um Absoluto»). Aqui ele é aberto em ordens, sem supor que os estados comutem.
+O cociclo é o de `TGLExt.Cocycle` (`TGLExt.cocycle`): `[Dφ : Dψ]_t = φ^{it} ψ^{−it}`, com o relógio
+`K_ρ = −log ρ` e o gerador `h = −i·(d/dt)u(0)` (E3). Aqui ele é aberto em ordens, sem supor que
+os estados comutem.
 
 * ★ `o_gerador_e_a_diferenca_dos_relogios` (E3): o gerador de `[Dφ : Dψ]` é `K_ψ − K_φ`.
 * ★ `a_primeira_ordem_e_o_salto_de_relogio` (E8): numa volta de cociclos, o gerador é a soma dos saltos de relógio.
@@ -309,7 +310,7 @@ theorem jato_do_laco (l : List (Matrix n n ℂ × Matrix n n ℂ)) :
     abel
 
 /-- A volta de quatro cartas em que a carta `c` é lida como `c'` por quem chega e a `d` como `d'`:
-`W(t) = u_ab · u_{bc'} · u_{cd'} · u_da` (a holonomia do E5/E8/E11 da forma canônica v16). -/
+`W(t) = u_ab · u_{bc'} · u_{cd'} · u_da` (a holonomia de E5, E8 e E11). -/
 noncomputable def voltaDeQuatro (a b c c' d d' : Matrix n n ℂ) (t : ℝ) : Matrix n n ℂ :=
   cocycle a b t * cocycle b c' t * cocycle c d' t * cocycle d a t
 
@@ -543,8 +544,9 @@ theorem bloco_entreCartas {m : Type} [Fintype m] [DecidableEq m] (U V : m → Ma
     simp [hk, hl, Finset.sum_ite_eq', ite_and, Finset.sum_mul]
 
 open scoped ComplexOrder in
-/-- ★★★ É O COCICLO DE CONNES, PELA DEFINIÇÃO DELE: no estado equilibrado de todas as cartas, `⊕_a ρ_a`, o fluxo modular
-leva a unidade matricial `e_ab ⊗ 1` em `e_ab ⊗ [Dρ_a : Dρ_b]_t`. -/
+/-- ★★★ É O COCICLO DE CONNES, PELA DEFINIÇÃO DELE [KNOWN: Connes 1973]: com cada `ρ_a` positivo
+definido, no estado equilibrado de todas as cartas, `⊕_a ρ_a`, o fluxo modular leva a unidade
+matricial `e_ab ⊗ 1` em `e_ab ⊗ [Dρ_a : Dρ_b]_t`. -/
 theorem o_cociclo_e_o_canto_do_estado_equilibrado {m : Type} [Fintype m] [DecidableEq m] (ρ : m → Matrix n n ℂ)
     (h : ∀ a, (ρ a).PosDef) (a b : m) (t : ℝ) :
     sigma (blockDiagonal ρ) t (entreCartas a b 1) = entreCartas a b (cocycle (ρ a) (ρ b) t) := by

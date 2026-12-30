@@ -7,9 +7,10 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# Qual relógio é o tempo, na cunha de Maxwell do kernel   [TGLExt — v421]
+# Qual relógio é o tempo, na cunha de Maxwell do kernel
 
-A pergunta aberta de `OSinalDoTempoNosRelogios`, respondida com os objetos do kernel e sem hipótese: a álgebra da cunha da luz
+O ponto que `OSinalDoTempoNosRelogios` deixa em aberto, qual relógio é o tempo, decidido com os
+objetos do kernel e sem hipótese: a álgebra da cunha da luz
 (`net rightWedge`), o vácuo de Fock, o fluxo modular de cada cunha e as translações.
 
 * ★★★★ `ergodico_na_cunha`: o que o tempo modular deixa parado na álgebra da cunha é múltiplo do Um.
@@ -23,7 +24,9 @@ A pergunta aberta de `OSinalDoTempoNosRelogios`, respondida com os objetos do ke
 
 ## Estatuto
 
-Maxwell livre no Minkowski plano; num espaço curvo, as cunhas são as do espaço tangente, na moldura `E(x)`. Qual campo de molduras é
+Maxwell livre no Minkowski plano. Leitura [INPUT]: num espaço curvo, as cunhas são lidas no espaço
+tangente, na moldura `E(x)`; que o fluxo modular de uma região de um espaço curvo aja assim nos
+deslocamentos não é provado aqui. Qual campo de molduras é
 o do mundo é a lei de campo e segue [OPEN]. A escala `c` é a unidade. `AFronteira` não se move. Sem sorry, sem axioma além do trio.
 -/
 

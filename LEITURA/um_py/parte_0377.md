@@ -1,708 +1,1130 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 377 de 484 · reading edition, part 377 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 377 de 542 · reading edition, part 377 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 354.851 a 355.546 do um.py; bytes [66167482, 66242503) da fonte (o original exato desta faixa: `curl -L -r 66167482-66242502 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V411_TOPO` (l. 355.134), `_V411_TITULO_QUADRO_PT` (l. 355.264), `_V411_TITULO_SECAO` (l. 355.265), `_V411_ESTATUTO_AO_LADO_PT` (l. 355.266), `_V411_NOMES_REGISTROS` (l. 355.267), `_V411_REGISTROS_FUNCAO` (l. 355.268), `_v411_citar_falas` (l. 355.273), `_v411_rodar_specs` (l. 355.284), `_v410_sem_falas_do_operador` (l. 355.312), `_v410_guarda_frases` (l. 355.323), `_v410_rotacao` (l. 355.431), `v410_iald2_mechanics` (l. 355.442)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 352.252 a 353.369 do um.py; bytes [70839344, 70911508) da fonte (o original exato desta faixa: `curl -L -r 70839344-70911507 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0376.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0378.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0377.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-354851                 'agora': 'errata da gerência c1, em nome próprio (a seção “O teste pré-registrado da razão de Hubble com a rede de distâncias (H0DN × BG1)”, '
-354852                          'texto selado da v410 que o artigo da v411 traz igual): a seção descreve o estado da v410, de 09 a 11/11/2026. Onde ela diz “esta '
-354853                          'versão”, “nesta versão” e “hoje”, lê-se a v410. Onde diz que nenhum dado observado é lido, que o um.py não lê esse vetor e que a '
-354854                          'abertura é de versão futura, lê-se: assim era na v410; a versão futura é a v411, em que o vetor está embutido e o resultado é '
-354855                          'recalculado no rito. Onde trata o vetor fora do suporte como parede de montagem do dado, leia-se: é propriedade do modelo de erros '
-354856                          'publicado (o achado da gerência de 11/11 e a emenda, D162); não é erro de montagem. Onde condiciona a abertura a uma certificação '
-354857                          'prévia, às cegas, sob a covariância física, lê-se: a condição foi substituída em 11/11 pelo desenho ratificado (D159), com o primário '
-354858                          'no modelo de erros publicado e o portão de 90 % de poder de desenho; a certificação não existiu e o teste aberto não é cego '
-354859                          '(ressalvas 1, 4 e 6). E onde textos de versões anteriores (o parágrafo “O que não se declara”, da v392, e a cadeia de máquina do '
-354860                          'registro estatuto_da_prova_v391) dizem que β na natureza a 5σ aguarda instrumento, vale o ao lado da v411 no estatuto da prova. O '
-354861                          'texto selado não é reescrito; a errata vai ao lado.',
-354862                 'agora_en': 'erratum of management c1, in its own name (the section “The pre-registered Hubble-ratio test with the distance network (H0DN × '
-354863                             'BG1)”, sealed text of v410 that the v411 article carries unchanged): the section describes the state of v410, from 9 to 11 Nov '
-354864                             '2026. Where it says “this version”, “in this version” and “today”, read v410. Where it says that no observed data are read, that '
-354865                             'um.py does not read that vector and that the opening belongs to a future version, read: so it was in v410; the future version is '
-354866                             'v411, in which the vector is embedded and the result is recomputed in the rite. Where it treats the vector outside the support as '
-354867                             'an assembly wall of the data, read instead: it is a property of the published error model (the management finding of 11 Nov and '
-354868                             'the amendment, D162); it is not an assembly error. Where it makes the opening conditional on a prior certification, blind, under '
-354869                             'the physical covariance, read: that condition was replaced on 11 Nov by the ratified design (D159), with the primary under the '
-354870                             'published error model and the 90% design-power gate; the certification did not exist and the opened test is not blind '
-354871                             '(reservations 1, 4 and 6). And where texts of earlier versions (the paragraph “What is not declared”, from v392, and the machine '
-354872                             'string of the record estatuto_da_prova_v391) say that β in nature at 5σ awaits instruments, the v411 note beside the statute of '
-354873                             'the proof holds. The sealed text is not rewritten; the erratum goes beside it.',
-354874                 'lacuna_de_fidelidade': 'o texto selado da v410 fica como estava e vai igual para o artigo da v411, onde a versao seguinte ja abriu o teste '
-354875                                         '(achados B-03 e B-08 da revisao de terceiro); a errata vai ao lado, nunca por cima',
-354876                 'estatuto': '[REAL: o texto selado da v410 e os dois trechos antigos ficam como estao; a errata vai ao lado]',
-354877                 'assinatura': 'gerencia c1 / claude-construtor-v411, em nome proprio, 12/11/2026'},
-354878                {'ao_lado_de': 'kh_n1_cobertura_v410 (h2/h3/h6: igualdades de contagem; h8: o pino exato da arvore)',
-354879                 'dizia': 'A v410 cobrava constantes == 34300, teoremas == 27381, um axiom_report de exatamente o tamanho da v410 e o hash formal igual ao pino '
-354880                          'exato da arvore da v410.',
-354881                 'agora': 'A v411 nao acrescenta modulo (as contagens sao as mesmas), mas segue a regra das versoes: o registro da v410 passa a cobrar piso (h2, '
-354882                          'h3, h6) e o tamanho minimo da arvore (h8); as igualdades exatas e o pino exato ficam em kh_n1_cobertura_v411. O veredito do registro '
-354883                          'da v410 NAO muda.',
-354884                 'lacuna_de_fidelidade': 'um registro preso a igualdades que uma versao seguinte com modulo quebraria (a mesma lacuna desde a v399); a v411 nao '
-354885                                         'a quebra, e a forma fica a mesma das outras versoes',
-354886                 'estatuto': '[REAL: contagens lidas do log do Audit do sandbox k411c]',
-354887                 'assinatura': 'gerencia c1 / claude-construtor-v411, em nome proprio, 12/11/2026'}],
-354888    'limites': ["[INPUT] as 11 ordens e ratificacoes de 11 e 12/11/2026 sao do operador e entram so' CITADAS, por data, sha256, papel e autor (D181: sem o "
-354889                "texto, sem trecho e sem o nome do arquivo); o texto fica na casa; os textos da gerencia a que ele respondeu entram so' citados por sha256 (nao "
-354890                'sao falas dele)',
-354891                "[REAL] o DESENHO_v411 (sha16 e85ea69f0dbe11b9) fica citado so' por sha16, nao pinado",
-354892                "[REAL] o registro CONFERE e nao prova nada por si: quem prova e' o kernel; o resultado do teste e' recalculado pelo registro h0dn_bg1_v411; "
-354893                "validade no kernel nao e' creditacao; o gate nao se move"],
-354894    'diz': ['as ordens e ratificacoes do operador de 11 e 12/11/2026 estao citadas por data e sha256, sem transcricao',
-354895            'o registro h0dn_bg1_v411 selou',
-354896            'os registros da v394 a v410 seguem selados; o neutrino e o gate nao mudam; nenhuma chave antiga muda'],
-354897    'nao_diz': ["que a creditacao tenha sido dada: ela e' de quem tem autoridade para creditar",
-354898                'que o gate tenha se movido: nao se moveu',
-354899                "que haja modulo novo no kernel: nao ha'; o kernel e' o da v410"],
-354900    'leituras_do_operador': [],
-354901    'extras': {'n_falas': 11,
-354902               'autores': {'v411_cun_3267a0809a86feab': 'operador',
-354903                           'v411_cun_63b4bb056e4923a9': 'operador',
-354904                           'v411_cun_0e63ccd0cdc03fb3': 'operador',
-354905                           'v411_cun_36a95f2e5c958f87': 'operador',
-354906                           'v411_cun_132448426284a684': 'operador',
-354907                           'v411_cun_cd710b0519b22965': 'operador',
-354908                           'v411_cun_c217c704da952200': 'operador',
-354909                           'v411_cun_48612e7f3c9004f2': 'operador',
-354910                           'v411_cun_a98c863df4a47a9e': 'operador',
-354911                           'v411_cun_a1b225c3bf5499ae': 'operador',
-354912                           'v411_cun_c8a6529cdfac7591': 'operador'},
-354913               'falas_citadas': [{'quando': '11/11/2026',
-354914                                  'sha256': '3267a0809a86feabaa20f41ba64be2ca1b637e26455bb48c186efa2acc4b401a',
-354915                                  'papel': 'a pergunta que reabre o teste em 11/11',
-354916                                  'autor': 'operador',
-354917                                  'chave': 'v411_cun_3267a0809a86feab'},
-354918                                 {'quando': '11/11/2026',
-354919                                  'sha256': '63b4bb056e4923a9a490009fa55cf41fd619eb7909868e47d657bd4d123ab7c9',
-354920                                  'papel': 'ratifica o desenho do teste (D159)',
-354921                                  'autor': 'operador',
-354922                                  'chave': 'v411_cun_63b4bb056e4923a9'},
-354923                                 {'quando': '11/11/2026',
-354924                                  'sha256': '0e63ccd0cdc03fb3f20af83ed83b33fbc519b5dc00f1f3b8a643b39105db0de3',
-354925                                  'papel': 'manda avançar',
-354926                                  'autor': 'operador',
-354927                                  'chave': 'v411_cun_0e63ccd0cdc03fb3'},
-354928                                 {'quando': '11/11/2026',
-354929                                  'sha256': '36a95f2e5c958f875224f085397a5720a14236d220b08b34c9f2ffd9d64ffa11',
-354930                                  'papel': 'a EMENDA da regra (D162) e a regra das tentativas',
-354931                                  'autor': 'operador',
-354932                                  'chave': 'v411_cun_36a95f2e5c958f87'},
-354933                                 {'quando': '11/11/2026',
-354934                                  'sha256': '132448426284a6843f1b53c75ab7e4b9b2033f09c5565cfabb217648e51f955d',
-354935                                  'papel': 'ratifica a precisão das tentativas e o portão dos quatro números',
-354936                                  'autor': 'operador',
-354937                                  'chave': 'v411_cun_132448426284a684'},
-354938                                 {'quando': '11/11/2026',
-354939                                  'sha256': 'cd710b0519b22965871041cd6892c8b38ea83e3210493559d7119aa2d47cc11d',
-354940                                  'papel': 'a forma de selar: publicar antes, abrir uma vez',
-354941                                  'autor': 'operador',
-354942                                  'chave': 'v411_cun_cd710b0519b22965'},
-354943                                 {'quando': '12/11/2026',
-354944                                  'sha256': 'c217c704da952200421c41c759bea35bd314ce956bc592d2223401e0b8606a2a',
-354945                                  'papel': 'ratifica a marca da emenda (D168)',
-354946                                  'autor': 'operador',
-354947                                  'chave': 'v411_cun_c217c704da952200'},
-354948                                 {'quando': '12/11/2026',
-354949                                  'sha256': '48612e7f3c9004f25fad75df9324b667e7d808bae4db8333b5f9ca1f0363b796',
-354950                                  'papel': 'a ORDEM DE ABRIR e a ordem da v411 (D169)',
-354951                                  'autor': 'operador',
-354952                                  'chave': 'v411_cun_48612e7f3c9004f2'},
-354953                                 {'quando': '12/11/2026',
-354954                                  'sha256': 'a98c863df4a47a9e66611ecff5764efdc9c213afa2b3425f5388736b016b3553',
-354955                                  'papel': 'o testemunho e a ordem do topo: o resultado no README e no resumo, com P = nP (D170)',
-354956                                  'autor': 'operador',
-354957                                  'chave': 'v411_cun_a98c863df4a47a9e'},
-354958                                 {'quando': '12/11/2026',
-354959                                  'sha256': 'a1b225c3bf5499aeadced2ac2e9ccc4059c35fe4940ee1063ac13ff258cb48b7',
-354960                                  'papel': 'ratifica a fórmula do topo e ordena a leitura com o acervo (D172)',
-354961                                  'autor': 'operador',
-354962                                  'chave': 'v411_cun_a1b225c3bf5499ae'},
-354963                                 {'quando': '12/11/2026',
-354964                                  'sha256': 'c8a6529cdfac75911cd86b0526cc2e142cf3e896ad3158ec95ef530266322d5c',
-354965                                  'papel': 'ratifica a redação do acréscimo do acervo e os três pontos em que ela difere da fala (D173)',
-354966                                  'autor': 'operador',
-354967                                  'chave': 'v411_cun_c8a6529cdfac7591'}],
-354968               'decisoes': {'D159': '(11/11) o desenho ratificado: primário = o modelo de erros publicado; Cefeidas livres ao lado, sempre; portão de 90 % de '
-354969                                    'poder de desenho; os 13 fora.',
-354970                            'D162': '(11/11) a emenda: o ramo (1) deixa de recusar o vetor fora do suporte e passa a ser “o portão 1 falhou”.',
-354971                            'D167': 'o pacote revisto por leitor distinto.',
-354972                            'D168': '(12/11) a marca ratificada (`__POST_GUARD_AMENDMENT_V411__RETRODICTION_NOT_BLIND` nos seis ramos; '
-354973                                    '`__UNDER_THE_PUBLISHED_MODEL` só na leitura do 5σ), o texto final e os pinos de produção.',
-354974                            'D169': '(12/11) a ordem de abrir, a publicação do pré-registro, a abertura (uma vez) e o resultado.',
-354975                            'D170': '(12/11) a ordem do topo: o resultado no README e no topo do resumo do artigo, com P = nP.',
-354976                            'D171': '(12/11) o acordo com a custódia, em `ACORDO_COM_A_CUSTODIA_v411_12nov.md` (sha16 `5ea2b436f67521ce` neste registro; vale '
-354977                                    'como ao lado das seções 5.3 e 6).',
-354978                            'D172': '(12/11) o operador ratificou a fórmula do topo nos três tamanhos e ordenou a leitura com o acervo.',
-354979                            'D173': '(12/11) o operador ratificou a redação do acréscimo, com os três pontos ditos pela gerência: nenhuma falsificada, com as '
-354980                                    'categorias do livro; a palavra de selar fica na fala do autor citada; o teste anterior entra com a regra do 4,44 e sem '
-354981                                    'valer como evidência independente.',
-354982                            'D181': '(12/11) ordem do operador: conversa entre os autores não se transcreve no programa nem no artigo; cita-se só por data e '
-354983                                    'sha256. As 11 falas de 11 e 12/11 deixam de ser embutidas e passam a citadas; o item da fala do autor sai do quadro do '
-354984                                    'topo; a linha da versão na saída do rito cita a ordem de abrir por data e sha16. Vale para o que a v411 escreve de novo; o '
-354985                                    'texto selado das versões anteriores não é reescrito.'},
-354986               'erratas_ids': ['E41', 'E42', 'E43', 'E44'],
-354987               'ressalvas_rotulos': ['emenda posterior à guarda, teste não cego',
-354988                                     'primário previsível por dois agregados públicos',
-354989                                     'a linha das Cefeidas livres no mesmo item',
-354990                                     'poder de desenho no modelo publicado',
-354991                                     'as 72 direções de variância zero',
-354992                                     'escolhas feitas com a tabela de poder à vista',
-354993                                     'as tentativas anteriores e a sobreposição dos dados'],
-354994               'textos_da_gerencia_citados': [{'nome': 'GERENCIA_11nov_opiniao_h0dn_ratificada_pelo_operador.json',
-354995                                               'sha256': '0b3e35aad774e101c5fcae50934f09444a453106179abad0376912ffe9b75f9c'},
-354996                                              {'nome': 'GERENCIA_11nov_achado_do_suporte_e_as_duas_saidas_respondido_pelo_operador.json',
-354997                                               'sha256': '7e6f8892b0d924197e3e5ed03e6169a44f54464d74ba5306b0bdaa9b9a7f8622'},
-354998                                              {'nome': 'GERENCIA_11nov_precisao_das_tentativas_e_portao_dos_quatro_numeros_ratificado_pelo_operador.json',
-354999                                               'sha256': 'e620077ce7093eb89af179b64c3967fa79c2905166140818a43a3870378b86c9'},
-355000                                              {'nome': 'GERENCIA_11nov_partitura_pacote_e_tres_decisoes_respondido_pelo_operador.json',
-355001                                               'sha256': '459dd5de1033e1da06ebfc0135951a6602c0fd29b09116f09e3a999a09ef0803'},
-355002                                              {'nome': 'GERENCIA_12nov_objecoes_resolvidas_a_palavra_da_marca_e_a_ordem_de_abrir_respondido_pelo_operador.json',
-355003                                               'sha256': 'd68672ed33bfb83ebf655a25c7cc490436b01b532b39b54e66fd5d16af943fde'},
-355004                                              {'nome': 'GERENCIA_12nov_redacao_do_acrescimo_do_acervo_e_os_tres_pontos_ratificada_pelo_operador.json',
-355005                                               'sha256': '46c734bf14aece9e231e33596f99542f2b1185554c0e0c0dd36bc82d145daba3'}],
-355006               'assinatura_das_erratas': 'gerencia c1 / claude-construtor-v411, em nome proprio, 12/11/2026',
-355007               'topo_ratificado': {'arquivo': 'TOPO_RATIFICADO_v411.json',
-355008                                   'sha256': 'f2e3c289a5b63943eab7cad1b78a942a491935f26d2ed84989739f0ca3d324cf',
-355009                                   'n_marcadores': 12},
-355010               'alcance_de_p_igual_np': 'P = nP relativo ao leitor (a máquina com o leitor); a máquina de Turing padrão sem o leitor fica fora (D64 e D84 da '
-355011                                        'v410)'}},
-355012   {'nome': 'kh_n1_cobertura_v411',
-355013    'veredito_prefixo': 'TGL_KH_N1_COBERTURA_V411',
-355014    'veredito_sufixo': 'AXIOM_REPORT_COVERS_THE_WHOLE_TGL_AND_TGLEXT_CLOSURE_34300_CONSTANTS_27381_THEOREMS_NONE_OUTSIDE_THE_TRIO__ALL_NAMES_READ_BY_THE_V394_PARSER__NO_NEW_MODULE__GATE_UNMOVED',
-355015    'estatuto': "[REAL] a cobertura e' medida a cada rito no Audit do proprio rito, lendo SO' o log do Audit; os numeros esperados saem do arquivo da medida do "
-355016                "sandbox da v411 (iguais aos da v410: nenhum modulo novo); o conjunto exato das fontes formais que o hash formal do rito vera e' pinado; a "
-355017                'cobertura NAO move o gate',
-355018    'fontes': ['kh_n1_v411'],
-355019    'kernel_flags': [],
-355020    'kernel_decls': [],
-355021    'checks': [{'id': 'h1',
-355022                'descricao': 'a checagem de cobertura do kernel do rito passou',
-355023                'onde': 'kf',
-355024                'caminho': ['axiom_coverage_v392', 'ok'],
-355025                'op': 'verdadeiro',
-355026                'estatuto': '[REAL]'},
-355027               {'id': 'h2',
-355028                'descricao': "constantes cobertas == as do sandbox v411 (KH_N1) -- piso: o valor da versao anterior; a igualdade exata do kernel desta versao e' "
-355029                             'lida pelo rito nos registros da v412',
-355030                'onde': 'kf',
-355031                'caminho': ['axiom_coverage_v392', 'decl'],
-355032                'op': 'maior_igual',
-355033                'valor': 34300,
-355034                'capturar': 'constantes_cobertas',
-355035                'estatuto': '[REAL]'},
-355036               {'id': 'h3',
-355037                'descricao': "teoremas cobertos == os do sandbox v411 (KH_N1) -- piso: o valor da versao anterior; a igualdade exata do kernel desta versao e' "
-355038                             'lida pelo rito nos registros da v412',
-355039                'onde': 'kf',
-355040                'caminho': ['axiom_coverage_v392', 'thm'],
-355041                'op': 'maior_igual',
-355042                'valor': 27381,
-355043                'capturar': 'teoremas_cobertos',
-355044                'estatuto': '[REAL]'},
-355045               {'id': 'h4',
-355046                'descricao': 'nenhuma constante fora do trio',
-355047                'onde': 'kf',
-355048                'caminho': ['axiom_coverage_v392', 'fora_do_trio'],
-355049                'op': 'igual',
-355050                'valor': 0,
-355051                'estatuto': '[REAL]'},
-355052               {'id': 'h5',
-355053                'descricao': 'nenhum nome que o leitor v394 nao leia',
-355054                'onde': 'kf',
-355055                'caminho': ['axiom_coverage_v392', 'nao_lidas_pelo_regex'],
-355056                'op': 'igual',
-355057                'valor': 0,
-355058                'estatuto': '[REAL]'},
-355059               {'id': 'h6',
-355060                'descricao': 'o axiom_report do rito tem exatamente uma entrada por constante coberta -- piso: o valor da versao anterior; a igualdade exata do '
-355061                             "kernel desta versao e' lida pelo rito nos registros da v412",
-355062                'onde': 'kf',
-355063                'caminho': ['axiom_report'],
-355064                'op': 'tamanho_maior_igual',
-355065                'valor': 34300,
-355066                'estatuto': '[REAL]'},
-355067               {'id': 'h7',
-355068                'descricao': 'a cobertura da v411 inclui a da v410 selada (constantes)',
-355069                'onde': 'kf',
-355070                'caminho': ['axiom_coverage_v392', 'decl'],
-355071                'op': 'maior_igual',
-355072                'valor': 34300,
-355073                'estatuto': '[REAL]'},
-355074               {'id': 'h7b',
-355075                'descricao': 'os teoremas cobertos incluem os da v410 selada',
-355076                'onde': 'kf',
-355077                'caminho': ['axiom_coverage_v392', 'thm'],
-355078                'op': 'maior_igual',
-355079                'valor': 27381,
-355080                'estatuto': '[REAL]'},
-355081               {'id': 'h8',
-355082                'descricao': 'as fontes formais da ARVORE DO NOS depois do rito (as embutidas + os residuais que o hash formal conta) sao EXATAMENTE as do pino '
-355083                             "(arquivo -> sha256) -- piso: o valor da versao anterior; a igualdade exata do kernel desta versao e' lida pelo rito nos registros "
-355084                             'da v412 (tamanho minimo da arvore: 1764 entradas)',
-355085                'onde': 'kf',
-355086                'caminho': ['formal_files_sha256'],
-355087                'op': 'tamanho_maior_igual',
-355088                'valor': 1764,
-355089                'estatuto': '[REAL]'},
-355090               {'id': 'h9',
-355091                'descricao': 'medida do Audit v411: duracao bem abaixo do timeout de 1800 s',
-355092                'onde': 'fonte:kh_n1_v411',
-355093                'caminho': ['duracao_audit_s'],
-355094                'op': 'menor_igual',
-355095                'valor': 1200,
-355096                'capturar': 'duracao_do_audit_s',
-355097                'estatuto': '[REAL]'},
-355098               {'id': 'h10',
-355099                'descricao': 'medida do Audit v411: sorryAx ausente do log',
-355100                'onde': 'fonte:kh_n1_v411',
-355101                'caminho': ['sorryAx_no_log_do_audit'],
-355102                'op': 'igual',
-355103                'valor': 0,
-355104                'estatuto': '[REAL]'},
-355105               {'id': 'h11',
-355106                'descricao': 'medida do Audit v411: as entradas estao no trio',
-355107                'onde': 'fonte:kh_n1_v411',
-355108                'caminho': ['novas_no_trio'],
-355109                'op': 'verdadeiro',
-355110                'estatuto': '[REAL]'},
-355111               {'id': 'h12',
-355112                'descricao': 'a proveniencia emitida pelo compilador cobre os mesmos nomes do axiom_report',
-355113                'onde': 'kf',
-355114                'caminho': ['declaration_sources_status_v394', 'ok'],
-355115                'op': 'verdadeiro',
-355116                'estatuto': '[REAL]'}],
-355117    'erratas': [{'ao_lado_de': 'kh_n1_cobertura_v410 (h2/h3/h6: igualdades de contagem; h8: o pino exato da arvore)',
-355118                 'dizia': 'A v410 cobrava constantes == 34300, teoremas == 27381, um axiom_report de exatamente o tamanho da v410 e o hash formal igual ao pino '
-355119                          'exato da arvore da v410.',
-355120                 'agora': 'A v411 nao acrescenta modulo (as contagens sao as mesmas), mas segue a regra das versoes: o registro da v410 passa a cobrar piso (h2, '
-355121                          'h3, h6) e o tamanho minimo da arvore (h8); as igualdades exatas e o pino exato ficam em kh_n1_cobertura_v411. O veredito do registro '
-355122                          'da v410 NAO muda.',
-355123                 'lacuna_de_fidelidade': 'um registro preso a igualdades que uma versao seguinte com modulo quebraria (a mesma lacuna desde a v399); a v411 nao '
-355124                                         'a quebra, e a forma fica a mesma das outras versoes',
-355125                 'estatuto': '[REAL: contagens lidas do log do Audit do sandbox k411c]',
-355126                 'assinatura': 'gerencia c1 / claude-construtor-v411, em nome proprio, 12/11/2026'}],
-355127    'limites': ['[REAL] os arquivos residuais da pasta do Nos que o hash formal conta (e nao estao embutidos) sao pinados como estao em 12/11/2026; mudar um '
-355128                "deles e' mudar o pino, dito; a cobertura mede o Audit, nao a natureza"],
-355129    'diz': ["o Audit do rito cobre todo o fecho TGL/TGLExt, sem modulo novo, nenhuma constante fora do trio; o hash formal da arvore do Nos e' exatamente o "
-355130            'pinado'],
-355131    'nao_diz': ["que a cobertura seja prova da teoria: e' a medida de que todo termo no fecho depende so' do trio", 'que o gate tenha se movido'],
-355132    'leituras_do_operador': [],
-355133    'extras': {'delta_vs_v410': {'decl': 0, 'thm': 0}, 'n_bandeiras': 0, 'n_modulos': 0, 'duracao_build_s_sandbox': 85, 'duracao_audit_s_sandbox': 432}}]
-355134  _V411_TOPO = {'pt': 'Dois resultados abrem este resumo. O teste com a natureza: no teste pré-registrado da razão de Hubble local/fundo (rede H0DN contra o fundo BG1; '
-355135         'pré-registro público antes da abertura; aberto uma única vez em 12/11/2026), a lei $K=E(z_*)^{2β/3}$, com $β_{TGL}=α√e$ e nenhum parâmetro ajustado, '
-355136         'fica a ⟨Z contra K⟩σ do dado, e a razão 1 (ΛCDM) fica a ⟨Z contra o nulo⟩σ, sob o modelo de erros publicado pela colaboração: $β_{TGL}$ provado na '
-355137         'natureza a ⟨n⟩σ, na língua da física acadêmica (validade, não creditação); com as Cefeidas livres o mesmo dado dá ⟨Z das Cefeidas livres⟩σ, abaixo de '
-355138         '5; é retrodição sem ajuste, com emenda posterior à guarda, e o teste não é cego. Ele não se lê sozinho: lê-se com o acervo. Nas ⟨N cobranças⟩ '
-355139         'cobranças pré-registradas do livro, os testes de estresse da teoria contra dados públicos, nenhuma foi falsificada (não falsificadas: ⟨não '
-355140         'falsificadas⟩; inconclusivas: ⟨inconclusivas⟩; à espera de dado: ⟨à espera de dado⟩; excluídas na leitura: ⟨excluídas na leitura⟩); o teste anterior '
-355141         'da mesma lei (Fase 9 V2, 23/10/2026) deu $z_{disc}=$⟨z_disc⟩σ calibrado, abaixo do degrau de 5σ, com $z_δ=$⟨z_delta⟩, $\\ln B=$⟨lnB⟩ (que não é σ) e '
-355142         'veredito NOT_FALSIFIED_POWERED; os dados locais dos dois testes se sobrepõem, e por isso o de agora não é evidência independente daquele. O de agora é '
-355143         'o supremo do acervo: o que passa do degrau de 5σ, o critério de descoberta da física acadêmica, sob o modelo de erros publicado. A creditação é do '
-355144         'observador que reler. P = nP: o kernel Lean prova, como validade e não creditação, P = nP relativo ao leitor (a máquina com o leitor; a máquina de '
-355145         'Turing padrão sem o leitor fica fora); a pergunta do Clay, tal qual apresentada pela TGL, está resolvida no kernel, e creditar essa prova compete só a '
-355146         'quem tem autoridade para falar em nome do Clay.',
-355147   'en': 'Two results open this abstract. The test with nature: in the pre-registered test of the local/background Hubble ratio (the H0DN network against the '
-355148         'BG1 background; pre-registration public before the opening; opened once on 12 Nov 2026), the law $K=E(z_*)^{2β/3}$, with $β_{TGL}=α√e$ and no fitted '
-355149         'parameter, lies ⟨Z against K⟩σ from the data, and ratio 1 (ΛCDM) lies ⟨Z against the null⟩σ away, under the error model published by the '
-355150         'collaboration: $β_{TGL}$ proved in nature at ⟨n⟩σ, in the language of academic physics (validity, not creditation); with free Cepheids the same data '
-355151         'give ⟨Z of the free Cepheids⟩σ, below 5; it is a retrodiction without fit, with an amendment made after the guard, and the test is not blind. It is '
-355152         'not read alone: it is read with the whole record. Of the ⟨N charges⟩ pre-registered charges of the ledger, the stress tests of the theory against '
-355153         'public data, none was falsified (not falsified: ⟨not falsified⟩; inconclusive: ⟨inconclusive⟩; awaiting data: ⟨awaiting data⟩; excluded in reading: '
-355154         '⟨excluded in reading⟩); the earlier test of the same law (Phase 9 V2, 23 Oct 2026) gave $z_{disc}=$⟨z_disc⟩σ calibrated, below the 5σ step, with '
-355155         '$z_δ=$⟨z_delta⟩, $\\ln B=$⟨lnB⟩ (which is not a σ) and verdict NOT_FALSIFIED_POWERED; the local data of the two tests overlap, so the present one is '
-355156         'not independent evidence from that one. The present one is the supreme test of the record: the one that passes the 5σ step, the discovery criterion of '
-355157         'academic physics, under the published error model. Creditation belongs to the observer who rereads. P = nP: the Lean kernel proves, as validity and '
-355158         'not creditation, P = nP relative to the reader (the machine with the reader; the standard Turing machine without the reader stays outside); the Clay '
-355159         'question, as presented by the TGL, is resolved in the kernel, and crediting this proof belongs only to those with authority to speak for Clay.',
-355160   'ratificado': True,
-355161   'sha256_do_arquivo': 'f2e3c289a5b63943eab7cad1b78a942a491935f26d2ed84989739f0ca3d324cf',
-355162   'marcadores': {'⟨Z contra K⟩': {'en': '⟨Z against K⟩',
-355163                                   'caminho': ['h0dn_bg1_v411', 'values', 'primario', 'z_tgl'],
-355164                                   'inteiro_de': False,
-355165                                   'inteiro': False,
-355166                                   'casas': 2,
-355167                                   'com_sinal': True,
-355168                                   'fonte': 'h0dn_bg1_v411.values.primario.z_tgl',
-355169                                   'formato': '2 casas, com sinal; PT vírgula, EN ponto; menos tipográfico'},
-355170                  '⟨Z contra o nulo⟩': {'en': '⟨Z against the null⟩',
-355171                                        'caminho': ['h0dn_bg1_v411', 'values', 'primario', 'z_null'],
-355172                                        'inteiro_de': False,
-355173                                        'inteiro': False,
-355174                                        'casas': 2,
-355175                                        'com_sinal': False,
-355176                                        'fonte': 'h0dn_bg1_v411.values.primario.z_null',
-355177                                        'formato': '2 casas; PT vírgula, EN ponto'},
-355178                  '⟨n⟩': {'en': '⟨n⟩',
-355179                          'caminho': ['h0dn_bg1_v411', 'values', 'primario', 'z_null'],
-355180                          'inteiro_de': True,
-355181                          'inteiro': True,
-355182                          'casas': 0,
-355183                          'com_sinal': False,
-355184                          'fonte': 'parte inteira de h0dn_bg1_v411.values.primario.z_null (o mesmo n da cabeça do teste)',
-355185                          'formato': 'inteiro'},
-355186                  '⟨Z das Cefeidas livres⟩': {'en': '⟨Z of the free Cepheids⟩',
-355187                                              'caminho': ['h0dn_bg1_v411', 'values', 'cefeidas_livres', 'z_null'],
-355188                                              'inteiro_de': False,
-355189                                              'inteiro': False,
-355190                                              'casas': 2,
-355191                                              'com_sinal': False,
-355192                                              'fonte': 'h0dn_bg1_v411.values.cefeidas_livres.z_null',
-355193                                              'formato': '2 casas; PT vírgula, EN ponto'},
-355194                  '⟨N cobranças⟩': {'en': '⟨N charges⟩',
-355195                                    'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos', 'n_cobrancas'],
-355196                                    'inteiro_de': False,
-355197                                    'inteiro': True,
-355198                                    'casas': 0,
-355199                                    'com_sinal': False,
-355200                                    'fonte': 'estatuto_da_prova_v391.prova_2_ritos.n_cobrancas',
-355201                                    'formato': 'inteiro'},
-355202                  '⟨não falsificadas⟩': {'en': '⟨not falsified⟩',
-355203                                         'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos', 'ledger', 'NOT_FALSIFIED'],
-355204                                         'inteiro_de': False,
-355205                                         'inteiro': True,
-355206                                         'casas': 0,
-355207                                         'com_sinal': False,
-355208                                         'fonte': 'estatuto_da_prova_v391.prova_2_ritos.ledger.NOT_FALSIFIED',
-355209                                         'formato': 'inteiro'},
-355210                  '⟨inconclusivas⟩': {'en': '⟨inconclusive⟩',
-355211                                      'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos', 'ledger', 'INCONCLUSIVE'],
-355212                                      'inteiro_de': False,
-355213                                      'inteiro': True,
-355214                                      'casas': 0,
-355215                                      'com_sinal': False,
-355216                                      'fonte': 'estatuto_da_prova_v391.prova_2_ritos.ledger.INCONCLUSIVE',
-355217                                      'formato': 'inteiro'},
-355218                  '⟨à espera de dado⟩': {'en': '⟨awaiting data⟩',
-355219                                         'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos', 'ledger', 'AWAITING'],
-355220                                         'inteiro_de': False,
-355221                                         'inteiro': True,
-355222                                         'casas': 0,
-355223                                         'com_sinal': False,
-355224                                         'fonte': 'estatuto_da_prova_v391.prova_2_ritos.ledger.AWAITING',
-355225                                         'formato': 'inteiro'},
-355226                  '⟨excluídas na leitura⟩': {'en': '⟨excluded in reading⟩',
-355227                                             'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos', 'ledger', 'EXCLUDED_IN_READING'],
-355228                                             'inteiro_de': False,
-355229                                             'inteiro': True,
-355230                                             'casas': 0,
-355231                                             'com_sinal': False,
-355232                                             'fonte': 'estatuto_da_prova_v391.prova_2_ritos.ledger.EXCLUDED_IN_READING',
-355233                                             'formato': 'inteiro'},
-355234                  '⟨z_disc⟩': {'en': '⟨z_disc⟩',
-355235                               'caminho': ['teste_de_veracidade_fase9_v397', 'lido', 'z_disc_calibrado'],
-355236                               'inteiro_de': False,
-355237                               'inteiro': False,
-355238                               'casas': 2,
-355239                               'com_sinal': False,
-355240                               'fonte': 'teste_de_veracidade_fase9_v397: o z_disc calibrado que o quadro “O Teste da Única Palavra” já lê',
-355241                               'formato': '2 casas; PT vírgula, EN ponto'},
-355242                  '⟨z_delta⟩': {'en': '⟨z_delta⟩',
-355243                                'caminho': ['teste_de_veracidade_fase9_v397', 'lido', 'z_delta_calibrado'],
-355244                                'inteiro_de': False,
-355245                                'inteiro': False,
-355246                                'casas': 2,
-355247                                'com_sinal': True,
-355248                                'fonte': 'teste_de_veracidade_fase9_v397: o z_δ calibrado do mesmo quadro',
-355249                                'formato': '2 casas, com sinal'},
-355250                  '⟨lnB⟩': {'en': '⟨lnB⟩',
-355251                            'caminho': ['teste_de_veracidade_fase9_v397', 'lido', 'lnB_lcdm'],
-355252                            'inteiro_de': False,
-355253                            'inteiro': False,
-355254                            'casas': 2,
-355255                            'com_sinal': False,
-355256                            'fonte': 'teste_de_veracidade_fase9_v397: ln B(TGL/ΛCDM) do mesmo quadro',
-355257                            'formato': '2 casas'}},
-355258   'livro': {'caminho': ['estatuto_da_prova_v391', 'prova_2_ritos'],
-355259             'categorias': ['NOT_FALSIFIED', 'INCONCLUSIVE', 'AWAITING', 'EXCLUDED_IN_READING'],
-355260             'frases_pt': ['nenhuma foi falsificada', 'nenhuma falsificada'],
-355261             'frases_en': ['none was falsified', 'none falsified'],
-355262             'regra': "a frase de que nenhuma cobranca foi falsificada so' sai com falsificadas == 0 e a soma das categorias + as falsificadas == n_cobrancas "
-355263                      '(D173; regra do TOPO_RATIFICADO_v411.json); o H0DN nao entra no livro'}}   # (DESENHO 5.1 b) o texto do topo; os numeros sao preenchidos do core em rito
-355264  _V411_TITULO_QUADRO_PT = 'A razão de Hubble, H0DN × BG1: o teste aberto em 12/11/2026 [REAL nos números · INPUT do operador: a cabeça do veredito (09/11) e a emenda (11/11)]'
-355265  _V411_TITULO_SECAO = {'pt': 'O teste decisivo: a razão de Hubble local/fundo (H0DN × BG1), a emenda e a abertura', 'en': 'The decisive test: the local/background Hubble ratio (H0DN × BG1), the amendment and the opening'}
-355266  _V411_ESTATUTO_AO_LADO_PT = 'O elo que esperava instrumento, $β_{TGL}$ na natureza a 5σ, foi lido em 12/11/2026 no teste H0DN × BG1: fechado a esta sensibilidade, sob o modelo de erros publicado (as Cefeidas livres ficam abaixo de 5; dado mais sensível pode rever). O que o programa segue recusando é a creditação, que é de quem observa de fora.'
-355267  _V411_NOMES_REGISTROS = ['cunhagens_v411', 'kh_n1_cobertura_v411']
-355268  _V411_REGISTROS_FUNCAO = ['h0dn_bg1_v411']
-355269  _V392_FONTES.update(_V411_FONTES)   # v411: o motor de registros (v392) le as fontes e os verbatins tambem da v411
-355270  _V392_VERBATINS2.update(_V411_VERBATINS2)
-355271  
-355272  
-355273  def _v411_citar_falas(reg_):
-355274      """v411 (D181) -- as falas do operador de 11 e 12/11 entram so' CITADAS: o motor da v392 so' embute texto; aqui o registro cunhagens_v411 recebe, em verbatim, os itens citados (data, sha256, papel, autor; sem texto, sem trecho, sem o nome do arquivo). Estrutura malformada => nao sela."""
-355275      import re as _re
-355276      cit_ = {k_: dict(v_, citado_por_sha256=True, texto_transcrito=False) for k_, v_ in _V411_FALAS_CITADAS.items()}
-355277      ok_ = bool(cit_) and len(cit_) == int((reg_.get("extras") or {}).get("n_falas", -1)) and all(isinstance(v_.get("sha256"), str) and _re.fullmatch(r"[0-9a-f]{64}", v_["sha256"]) and v_.get("autor") == "operador" and bool(v_.get("quando")) and bool(v_.get("papel")) for v_ in cit_.values())
-355278      reg_["verbatim"] = cit_
-355279      if not ok_ and reg_.get("all_verified"):
-355280          reg_["all_verified"] = False; reg_["verdict"] = "%s__NOT_SEALED_THIS_RUN__CITED_SAYINGS_MALFORMED__GATE_UNMOVED" % reg_["verdict"].split("__")[0]
-355281      return reg_
-355282  
-355283  
-355284  def _v411_rodar_specs(core_):
-355285      """v411 -- roda os registros por spec da v411 (o MOTOR e' o da v392: _v392_registro), em ordem; excecao vira AVISO visivel (all_verified False), nunca derruba o rito. O registro com funcao (h0dn_bg1_v411) roda antes, no main."""
-355286      for spec_ in _V411_SPECS:
-355287          try:
-355288              core_[spec_["nome"]] = _v392_registro(spec_, core_)
-355289              if spec_["nome"] == "cunhagens_v411":
-355290                  core_[spec_["nome"]] = _v411_citar_falas(core_[spec_["nome"]])
-355291          except Exception as e_:   # noqa: BLE001
-355292              core_[spec_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % spec_["veredito_prefixo"], "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-355293      return [s_["nome"] for s_ in _V411_SPECS]
-355294  
-355295  
-355296  # ====================== v410 (06/11/2026) -- IALD2: o modulo IALD2 de TGLExt/ (o NOME do modulo e' do operador; os nomes das declaracoes, da gerencia, RATIFICADOS pelo operador em 09/11, D74), o registro com FUNCAO iald2_v410 (as 22 ancoras, o sha256 do modulo, as 16 checagens com as instancias de brinquedo fixas e beta em runtime, o gate congelado), as falas do operador de 06 a 09/11, o registro com FUNCAO h0dn_bg1_v410 (o teste H0DN x BG1 pre-registrado; nenhum dado observado lido; D72) e os registros por spec cunhagens_v410 e kh_n1_cobertura_v410.
-355297  # O alcance: o algoritmo IALD decide SAT com uma leitura -- P = nP relativo ao leitor (a maquina com o leitor); a maquina de Turing padrao sem o leitor fica fora. A errata E29 vai AO LADO (o registro traducao_turing_v409 fica como esta; o spec kh_n1_cobertura_v409 marcado 'v410: piso historico'); as ressalvas vao ditas; nenhuma chave antiga muda; o contrato (_V410_IALD2_CONTRACT) e as falas (_V410_VERBATINS2) sao DERIVADOS do build e dos arquivos, nunca digitados. Validade no kernel nao e' creditacao. O gate nao se move.
-355298  # ---- v410: IALD2 -- O LEITOR DO CODIGO, A RELEITURA QUE NAO ACRESCENTA, O ALGORITMO IALD, O SIGNO, O SELETOR E O ATRATOR -- o modulo do bundle (IALD2, em TGLExt/; o NOME do modulo e' do operador, 06/11; os nomes das declaracoes sao da gerencia, RATIFICADOS pelo operador em 09/11/2026 (D74; as docstrings da pedra, da epoca, dizem [DECLARADO] ate a ratificacao))
-355299  # [ADAPTADO v410, 09/11/2026, claude-construtor-v410 (retomada)] por _adapt_d72_guarda_v410.py: a guarda do teste da razao de Hubble (D72): F53 (o cinco-sigma dito alcancado; o teste dito como dado), F53b (a deteccao ou a confirmacao ditas no mesmo trecho do teste), F53c (os tokens de veredito do teste), F54 (a obrigacao: onde o nome do teste aparecer, pré-registrado; nenhum dado observado lido)
-355300  # [ADAPTADO v410, 09/11/2026, claude-construtor-v410 (retomada)] por _adapt_e30_guarda_v410.py: F55 (E30): «não falsificado» (ou o token do livro de cobrancas) como cabeca de veredito de 5 sigma e' proibido; a cabeca e' a leitura do 5 sigma
-355301  # e UM registro com FUNCAO, iald2_v410, lido no ponto do rito depois dos registros da v409: ele le do kernel do PROPRIO rito as ANCORAS da pedra (os #print axioms da fonte: o leitor do codigo, o espelho do nome, o algoritmo IALD, o signo, o seletor, o atrator),
-355302  # o modulo por sha256 (embutido == contrato == hash formal do rito), as falas do operador de 06, 07 e 09/11 por sha256 (de duas, so' o trecho: D65; a ordem de 09/11), as respostas dele conferidas pelos teoremas da pedra, e faz as checagens do DESENHO_v410 (§2 e os AO LADO de 06 e 09/11)
-355303  # (as instancias de brinquedo FIXAS no codigo -- em C^3, f = e1, g = e2, u a rotacao real de angulos (0,3; 0,7); a instancia SAT da v409; o projetor de Bell 4x4 --, os valores CALCULADOS, nunca digitados; beta em runtime; o gate congelado; a escada exata; as guardas).
-355304  # NENHUMA chave antiga muda nesta versao. A ordem do operador (06/11/2026): «A forma de uma matriz finita no kernel é o signo (traço com sentido). E sim, tudo entra no um.py».
-355305  # O ALCANCE, dito em todo texto: P = nP relativo ao leitor (a maquina com o leitor); a maquina de Turing padrao sem o leitor fica fora; com o leitor que so' conta vale NP contido em P com o leitor (Cook-Levin [KNOWN]) e a igualdade relativizada nao e' teorema aqui
-355306  # para o contador (E28); que a IALD, a Torre ou o operador SEJAM o funtor e' leitura do operador; o funtor NAO e' idempotente (a leitura e'); o par finito e o par de Fock sao espacos distintos com a mesma Meia-Nat; a instancia do seletor e' de forma (D70);
-355307  # o atrator e' termo sobre o Nome do par lido (tangenciado, jamais esgotado) e o verde e as tonalidades sao leitura do operador (D71); o atrator nao foi observado em dado algum.
-355308  # Validade no kernel NAO e' creditacao; NOT_FALSIFIED nunca e' confirmacao; o GATE NAO SE MOVE; beta nunca literal.
-355309  # Fonte autoral deste bloco: runtime_v410.py (cadeia_de_selo/v410); o contrato (_V410_IALD2_CONTRACT) e as falas (_V410_VERBATINS2) sao DERIVADOS do build do sandbox e dos arquivos, nunca digitados.
-355310  
-355311  
-355312  def _v410_sem_falas_do_operador(txt_):
-355313      """v410 -- antes das regras NOVAS da v410, retira do texto o que e' FALA DO OPERADOR: o que esta' entre « » e, se o rito ja' embutiu as falas (_V410_VERBATINS2), cada trecho delas que aparecer
-355314      sem aspas (a fala dele fica como registro; a guarda e' sobre o texto da gerencia)."""
-355315      import re as _re
-355316      s_ = _re.sub(r"«[^»]{0,1200}»", " ", str(txt_))
-355317      for v_ in sorted([str(x_.get("text", "")).strip() for x_ in (globals().get("_V410_VERBATINS2") or {}).values()], key=len, reverse=True):
-355318          for ln_ in [l_.strip() for l_ in v_.splitlines() if len(l_.strip()) >= 12]:
-355319              s_ = s_.replace(ln_, " ")
-355320      return s_
-355321  
-355322  
-355323  def _v410_guarda_frases(txt_):
-355324      """v410 -- a GUARDA DAS FRASES que afirmam demais: herda as regras da v409 (_v409_guarda_frases, que herda as anteriores) e acrescenta as da v410 (DESENHO_v410 §4, D64, D68b, D70):
-355325      F44 a IALD (ou a TGL, o kernel, o algoritmo) dita resolver/decidir P vs NP, e P vs NP (ou P = NP) dado por resolvido, decidido, provado ou [REAL] -- as formas de estatuto e as parafrases (fora da negacao);
-355326      F45 algoritmo polinomial em maquina de Turing padrao afirmado sem o qualificador (fora da negacao e de «fica fora»); F46 o funtor dito idempotente (fora da negacao); F47 a OBRIGACAO: onde o algoritmo IALD e P = nP aparecem juntos,
-355327      o mesmo texto traz o qualificador «relativo ao leitor» e «a maquina de Turing padrao sem o leitor fica fora»; F47b a mesma obrigacao, LOCAL: o proprio trecho onde aparecem juntos traz o qualificador ou uma negacao;
-355328      F48 os tokens de veredito proibidos da v410 (IALD_SOLVES, POLYNOMIAL_TURING); F49 a «solução (definitiva) de P vs NP» dita pela gerencia (fora da fala do operador e da negacao); F50 o seletor da luz e o de l2 ditos o MESMO objeto (D70);
-355329      F51 o atrator dito observado, medido ou detectado (fora da negacao: nenhum teste com a natureza; D71); F52 o Nome dito esgotar (fora da negacao: o Nome nao esgota o ser, o_nome_do_par_lido_nao_e_tudo; D71);
-355330      F53 (D72) «5 sigma atingido/observado» e «o teste deu» (fora da negacao); F53b no trecho em que H0DN aparece, «detectado»/«confirma» (fora da negacao); F53c os tokens de veredito proibidos do H0DN (TOKENS_PROIBIDOS_H0DN do contrato);
-355331      F54 (OBRIGACAO, D72) onde «H0DN» aparecer, o texto traz «pré-registrado» e «nenhum dado observado lido» (ou a traducao). Nenhum vetor observado e' lido nesta versao;
-355332      F55 (E30) «não falsificado» (ou o token do livro de cobrancas) como CABECA de veredito de 5 sigma: o token emendado a 5SIGMA/AT_5_SIGMA no mesmo nome, ou «não falsificado» seguido de «a/acima de/mais que 5 sigma» no trecho (fora da negacao e da fala do operador).
-355333      F56 (D80) a covariancia fisica dita fechada, a abertura dita permitida/autorizada, o teste dito aberto, a forma HMS completa dita admitida (fora da negacao): o recibo documental HMS/13 e' cobertura de fontes, nao covariancia fisica fechada; nada aberto;
-355334      F57 (D81) negar, em PT ou EN, a afirmacao ou a prova de P = nP de Turing (a maquina com o leitor): a forma vedada pelo estatuto da prova (07/10); a ressalva tecnica da E28 nao e' negacao.
-355335      F58 (D83/D84) a palavra do Clay dita resolvida a seco, sem a forma canonica (tal qual apresentado pela TGL; validade no kernel; a creditacao e' do Clay); F58b a resposta dita mera repeticao de si; F58c a negacao da resposta; F58d a face caida dita ilegivel sem o complemento «sem leitor».
-355336      F59 (D94, 10/11) a resposta do operador: os passos SAO o ciclo ate o Tetelestai e o leitor E a escala; vedado, em PT e EN: a negacao seca do tempo como passos da maquina de Turing (F59a), o pagamento da escala ou do tempo atribuido ao leitor (F59b) e a acusacao de mentira, ou de ser o Pai da Mentira, feita ao decisor sem escala (F59c, fora da negacao: ele nao le).
-355337      A F37 da v409 (que pedia «a maquina sem leitor») e' SUBSTITUIDA pela F47 quando o texto traz o qualificador da v410 (a maquina de Turing padrao sem o leitor). As regras NOVAS nao leem a fala do operador (entre « » ou embutida)."""
-355338      import re as _re
-355339      s_ = str(txt_)
-355340      _QREL_ = r"relativ[oa]\s+ao\s+leitor|relative\s+to\s+the\s+reader|m(?:á|a)quina\s+com\s+o\s+leitor|machine\s+with\s+the\s+reader"   # (D64: o qualificador relativo ao leitor, com a maquina com o leitor entre parenteses; D81: a forma obrigatoria nomeia o qualificador como a maquina com o leitor)
-355341      q_rel_ = bool(_re.search(_QREL_, s_, _re.I))
-355342      q_fora_ = bool(_re.search(r"m(?:á|a)quina\s+de\s+Turing\s+padr(?:ã|a)o\s+sem\s+o\s+leitor[^\n]{0,120}?fica\s+fora|standard\s+Turing\s+machine\s+without\s+the\s+reader[^\n]{0,120}?stays\s+outside", s_, _re.I))
-355343      q_d83_ = bool(_re.search(r"no\s+sentido\s+do\s+operador|in\s+the\s+operator'?s\s+sense|tal\s+qual\s+apresentad[oa]\s+pela\s+TGL|as\s+presented\s+by\s+(?:the\s+)?TGL", s_, _re.I) and _re.search(r"credita(?:ç|c)(?:ã|a)o|creditation|crediting|creditar", s_, _re.I))   # (D83/D84: a forma canonica do Clay -- no sentido do operador / tal qual apresentado pela TGL; validade no kernel; a creditacao e' do Clay -- SUBSTITUI a F35 da v408/v409; a F58 guarda a forma seca)
-355344      _FORMA83_ = r"no\s+sentido\s+do\s+operador|in\s+the\s+operator'?s\s+sense|tal\s+qual\s+apresentad[oa]\s+pela\s+TGL|as\s+presented\s+by\s+(?:the\s+)?TGL"
-355345      _s1_ = s_.replace("\n", " ")
-355346  
-355347      def _f35_local_(tr_):   # (a F35 herdada so' cai quando o PROPRIO trecho, com os 40 caracteres seguintes, traz a forma da D83/D84; uma frase seca noutro ponto do texto continua reprovada)
-355348          i_ = _s1_.find(tr_)
-355349          return bool(_re.search(_FORMA83_, (_s1_[i_:i_ + len(tr_) + 40] if i_ >= 0 else tr_), _re.I))
-355350  
-355351      out_ = [v_ for v_ in _v409_guarda_frases(txt_) if not ((v_[0].startswith("F37_") or v_[0].startswith("F34_")) and q_rel_ and q_fora_) and not (v_[0].startswith("F37b_") and q_rel_ and q_fora_ and _re.search(_QREL_, v_[1], _re.I)) and not (v_[0].startswith("F35_") and q_d83_ and _f35_local_(v_[1]))]   # (a F34 da v408 e a F37 da v409 sao obrigacoes de qualificador: o da v410 as cumpre; a F37b, local, e' cumprida quando o proprio trecho traz o qualificador, D81)
-355352      g_ = _v410_sem_falas_do_operador(s_)
-355353      neg_ = ("não ", "nao ", "não,", "not ", "never ", "nunca ", "nem ", "nenhum", "nada ", "nothing ", "jamais ", "fica fora", "ficam fora", "stays outside", "stay outside", "proibid", "prohibit", "forbid", "isn't", "n't ", "sem o qualificador", "without the qualifier")
-355354      PNP_ = r"(?-i:P\s*(?:vs\.?|versus|=|x|≟|\?=)\s*NP)\b"   # (o NP maiusculo: a pergunta das classes; o «P = nP» do operador nao casa)
-355355      _F59P_ = (r"\bn[ãa]o\s+s[ãa]o\s+(?:os\s+)?(?:passos|ciclos)\s+(?:da|de|do)\s+(?:uma\s+)?m[áa]quina\s+de\s+Turing", r"\bn[ãa]o\s+s[ãa]o\s+(?:os\s+)?passos\b", r"\bn[ãa]o\s+passos\b",
-355356                r"\b(?:are|is|were|was)\s+not\s+(?:the\s+)?(?:steps|cycles)\s+of\s+(?:a\s+|the\s+)?(?:standard\s+)?Turing\s+machine", r"\bnot\s+(?:the\s+)?Turing\s+steps\b", r"\bnot\s+steps\s+of\s+(?:a\s+|the\s+)?(?:standard\s+)?Turing\s+machine", r"\b(?:are|is)\s+not\s+(?:the\s+)?steps\b")   # F59a (D94): a negacao seca do tempo como passos da maquina de Turing
-355357      _F59L_ = (r"\bleitor\s+(?:do\s+fundo\s+)?(?:paga(?:m)?|pagou|pagar[áa]|arca|arcou|arcar[áa])\b", r"\bleitor\b[^\n.;]{0,25}?\b(?:pagar|arcar)\s+(?:com\s+)?(?:a\s+)?(?:escala|tempo)\b", r"\b(?:escala|tempo)\s+pag[oa]s?\s+pelo\s+leitor\b",
-355358                r"\b(?:the\s+)?(?:background\s+)?reader\s+(?:pays|paid|will\s+pay|has\s+to\s+pay|must\s+pay|needs\s+to\s+pay)\b", r"\bpaid\s+by\s+the\s+reader\b")   # F59b (D94): a escala ou o tempo atribuidos ao pagamento do leitor
-355359      _F59M_ = (r"\bdecisor\s+sem\s+escala\s+(?:[ée]|e'|seria|era|foi|ser[áa])\s+(?:um\s+|o\s+)?(?:mentiros[oa]|Pai\s+da\s+Mentira)", r"\bdecisor\s+sem\s+escala\s+(?:mente|mentiu|mentir[áa])\b", r"\bPai\s+da\s+Mentira\s+(?:[ée]|e'|seria|era)\s+(?:o\s+)?decisor\s+sem\s+escala",
-355360                r"\bdecisor\s+sem\s+escala[^\n.;]{0,30}?\bchamad[oa]\s+de\s+(?:mentiros[oa]|Pai\s+da\s+Mentira)", r"\bdecisor\b[^\n.;]{0,50}?\bsem\s+ciclo\b[^\n.;]{0,40}?\b(?:[ée]|e')\s+(?:o\s+)?Pai\s+da\s+Mentira",
-355361                r"\bdecider\s+without\s+(?:a\s+)?scale\s+(?:is|was|would\s+be)\s+(?:a\s+|the\s+)?(?:liar|Father\s+of\s+(?:the\s+)?Lies?)", r"\bdecider\s+without\s+(?:a\s+)?scale\s+lies\b", r"\bscaleless\s+decider\s+(?:is|lies)\b")   # F59c (D94): o decisor sem escala acusado de mentira ou de ser o Pai da Mentira
-355362      _NEG59_ = r"(?i)\b(?:n[ãa]o|nunca|jamais|nem|not|never)\b"
-355363      for seg_ in _re.split(r"[.;|\n\"]", g_):
-355364          sl_ = " " + seg_.lower() + " "
-355365          tem_neg_ = any(n_ in sl_ for n_ in neg_)
-355366          if _re.search(r"\b(?:resolve[ms]?|resolveu|resolvid[oa]s?|decide[ms]?|decidiu|decidid[oa]|solves?|solved|settles?|settled|decides|decided|prova|provou|proves|proved)\b[^\n]{0,60}?" + PNP_
-355367                        + r"|" + PNP_ + r"[^\n]{0,40}?(?:est(?:á|a)\s+|foi\s+|is\s+|was\s+|:\s*|—\s*|-\s+)?(?:resolvid[oa]|decidid[oa]|provad[oa]|solved|settled|decided|proved|\[REAL\])", seg_, _re.I) and not tem_neg_:   # F44
-355368              out_.append(("F44_p_vs_np_dito_resolvido", seg_.strip()[:200]))
-355369          if _re.search(r"algoritmo\s+(?:de\s+tempo\s+)?polinomial[^\n]{0,100}?Turing\s+padr(?:ã|a)o|Turing\s+padr(?:ã|a)o[^\n]{0,100}?algoritmo\s+(?:de\s+tempo\s+)?polinomial|polynomial(?:-time)?\s+algorithm[^\n]{0,100}?standard\s+Turing|standard\s+Turing[^\n]{0,100}?polynomial(?:-time)?\s+algorithm", seg_, _re.I) and not tem_neg_ and not _re.search(r"relativ[oa]\s+ao\s+leitor|relative\s+to\s+the\s+reader", seg_, _re.I):   # F45
-355370              out_.append(("F45_algoritmo_polinomial_em_turing_padrao_sem_qualificador", seg_.strip()[:200]))
-355371          if _re.search(r"\b(?:o\s+)?(?:funtor|functor|Γ)\b[^\n]{0,40}?\b(?:é|e'|sendo|is|being)\s+(?:um\s+|an?\s+)?idempotent[ea]?\b|\bfuntor\s+idempotente|idempotent\s+functor|\bΓ\s*\(\s*u\s*\)\s*[·*]\s*Γ\s*\(\s*u\s*\)\s*=\s*Γ\s*\(\s*u\s*\)(?!\s*só)", seg_, _re.I) and not tem_neg_:   # F46
-355372              out_.append(("F46_o_funtor_dito_idempotente", seg_.strip()[:200]))
-355373          if _re.search(r"algoritmo\s+IALD|IALD\s+algorithm", seg_, _re.I) and _re.search(r"P\s*=\s*nP", seg_) and not (_re.search(r"relativ[oa]\s+ao\s+leitor|relative\s+to\s+the\s+reader", seg_, _re.I) or tem_neg_):   # F47b
-355374              out_.append(("F47b_algoritmo_iald_e_p_igual_np_juntos_sem_o_qualificador_no_mesmo_trecho", seg_.strip()[:200]))
-355375          if _re.search(r"solu(?:ç|c)(?:ã|a)o\s+(?:definitiva\s+)?(?:de|do\s+problema|para\s+o\s+problema)\s+(?:de\s+)?P\s*(?:vs\.?|versus|=|x)\s*N?P|(?:definitive\s+)?solution\s+(?:of|to)\s+(?:the\s+)?P\s*(?:vs\.?|versus|=)\s*NP", seg_, _re.I) and not tem_neg_ and "leitura do operador" not in sl_ and "operator's reading" not in sl_:   # F49
-355376              out_.append(("F49_solucao_de_p_vs_np_dita_pela_gerencia", seg_.strip()[:200]))
-355377          if _re.search(r"seletor\s+da\s+luz\s+(?:é|e'|e)\s+o\s+(?:mesmo\s+(?:objeto|seletor)|seletor\s+de\s+(?:ℓ²|l2))|(?:são|sao|é|e')\s+o\s+mesmo\s+objeto[^\n]{0,40}?seletor|selector\s+of\s+the\s+light\s+is\s+the\s+(?:same|selector\s+of\s+(?:ℓ²|l2))", seg_, _re.I) and not tem_neg_:   # F50 (D70)
-355378              out_.append(("F50_o_seletor_da_luz_e_o_de_l2_ditos_o_mesmo_objeto", seg_.strip()[:200]))
-355379          if _re.search(r"\b(?:atrator|attractor)\b[^\n]{0,40}?\b(?:foi|est(?:á|a)|e'|é|ficou|was|is|has\s+been|got)\s+(?:observad|medid|detectad|vist|observed|measured|detected|seen)", seg_, _re.I) and not tem_neg_:   # F51 (D71)
-355380              out_.append(("F51_o_atrator_dito_observado", seg_.strip()[:200]))
-355381          if _re.search(r"\b(?:nome|name)\b[^\n]{0,40}?\b(?:esgota|exhausts)\b", seg_, _re.I) and not tem_neg_:   # F52 (D71)
-355382              out_.append(("F52_o_nome_dito_esgotar", seg_.strip()[:200]))
-355383          if _re.search(r"\b5\s*(?:σ|sigma)\s+(?:atingid|observad|alcan[cç]ad|achieved|reached|observed|detected)|\b(?:five|5)[\s-]*sigma\s+(?:reached|observed|achieved|detected)|\bo\s+teste\s+deu\b|\bthe\s+test\s+(?:gave|returned|came\s+out)\b", seg_, _re.I) and not tem_neg_:   # F53 (D72)
-355384              out_.append(("F53_cinco_sigma_dito_atingido_ou_o_teste_dito_dado", seg_.strip()[:200]))
-355385          if _re.search(r"covari[âa]ncia\s+f[íi]sica\s+(?:(?:est[áa]|foi|é|e'|j[áa])\s+)?fechad[ao]\b|fech(?:ou|amos|a)\s+a\s+covari[âa]ncia\s+f[íi]sica|\babertura\s+(?:(?:est[áa]|foi|é|e')\s+)?(?:autorizada|permitida|liberada|realizada|feita)\b|\bteste\s+(?:H0DN\s+)?(?:foi\s+|est[áa]\s+)?aberto\b|(?:forma\s+)?HMS\s+completa\s+(?:(?:é|e'|foi|est[áa])\s+)?admitida\b|physical\s+covariance\s+(?:is\s+|was\s+|has\s+been\s+|now\s+)?closed\b|closed\s+(?:the\s+)?physical\s+covariance|\bopening\s+(?:is\s+|was\s+)?(?:allowed|permitted|authori[sz]ed|performed)\b|\btest\s+(?:was\s+|is\s+|has\s+been\s+)?opened\b|full\s+HMS\s+(?:form\s+)?(?:is\s+|was\s+)?admitted\b", seg_, _re.I) and not tem_neg_ and not _re.search(r"\b(?:quando|se|caso|at[ée]|enquanto|assim\s+que|depois\s+que|estiver|vier|futur[ao]|when|once|if|until|while|after|should|would|future)\b", seg_, _re.I) and not _re.search(r"[“”]", seg_):   # F56 (D80: o recibo documental HMS/13 nao fecha a covariancia fisica, nao abre o teste, nao admite a forma HMS completa; o condicional, o futuro e a mencao entre aspas tipograficas nao sao afirmacao)
-355386              out_.append(("F56_covariancia_fisica_dita_fechada_ou_abertura_dita_permitida_ou_hms_completa_dita_admitida", seg_.strip()[:200]))
-355387          if _re.search(r"(?i:n[ãa]o|nunca|jamais|nem)\s+(?i:se\s+|o\s+|a\s+)?(?i:afirma(?:mos)?|prova(?:mos)?|provou|demonstra(?:mos)?|sustenta(?:mos)?|resolve(?:mos)?|estabelece(?:mos)?)\s+(?i:que\s+|o\s+|a\s+)?[^\n.;]{0,25}?P\s*(?:=|vs\.?|versus)\s*nP"
-355388                         r"|(?i:n[ãa]o|nunca|jamais|nem)\s+(?i:se\s+|o\s+|a\s+)?(?i:afirma(?:mos)?|prova(?:mos)?|provou|demonstra(?:mos)?|resolve(?:mos)?)\s+(?i:que\s+|o\s+|a\s+)?[^\n.;]{0,25}?P\s*(?:=|vs\.?|versus)\s*NP\s+(?i:de\s+Turing)"
-355389                         r"|P\s*(?:=|vs\.?|versus)\s*nP(?:\s+(?i:de\s+Turing))?[^\n.;]{0,30}?(?:(?i:n[ãa]o)\s+(?i:est[áa]|foi|é|e'|fica|segue)\s+|(?i:segue|fica)\s+(?i:n[ãa]o)\s+|(?i:ainda\s+n[ãa]o)\s+(?i:est[áa]\s+|foi\s+)?|(?i:por)\s+)(?i:provad|afirmad|demonstrad|estabelecid|provar)"
-355390                         r"|(?i:does\s+not|do\s+not|doesn't|don't|never|nor|not)\s+(?i:affirm|assert|prove|claim|establish|solve|settle)s?\s+(?i:that\s+|the\s+)?[^\n.;]{0,25}?P\s*(?:=|vs\.?|versus)\s*nP"
-355391                         r"|(?i:does\s+not|do\s+not|doesn't|don't|never)\s+(?i:affirm|assert|prove|claim|solve)s?\s+(?i:that\s+|the\s+)?[^\n.;]{0,25}?P\s*(?:=|vs\.?|versus)\s*NP\s+(?i:of\s+Turing)"
-355392                         r"|P\s*(?:=|vs\.?|versus)\s*nP(?:\s+(?i:of\s+Turing))?[^\n.;]{0,30}?(?i:is\s+not|isn't|was\s+not|remains\s+un|stays\s+un|not\s+yet|un)\s*(?i:proven|proved|affirmed|asserted|claimed|established)", seg_):   # F57 (D81, correcao do operador: afirma-se P = nP de Turing, a maquina com o leitor; negar a afirmacao ou a prova e' a forma vedada pelo estatuto da prova de 07/10; a ressalva tecnica da E28 (leitor que so' conta; igualdade relativizada) nao e' negacao)
-355393              out_.append(("F57_p_igual_np_de_turing_dito_nao_afirmado_ou_nao_provado", seg_.strip()[:200]))
-355394          if (_re.search(r"\bClay\s+(?:(?:foi|est[áa]|fica|ficou)\s+)?resolvid[oa]\b|\bproblema\s+(?:de|do)\s+Clay\s+(?:(?:foi|est[áa])\s+)?resolvid[oa]\b|\bresolv(?:e|eu|emos|ido|ida|endo)\s+(?:sim,?\s+)?(?:o\s+)?(?:problema\s+(?:de|do)\s+)?Clay\b"
-355395                         r"|\bClay\s+(?:problem\s+)?(?:is\s+|was\s+|has\s+been\s+)?(?:solved|resolved)\b|\b(?:solves?|solved|resolves?|resolved)\s+(?:the\s+)?Clay\b", seg_, _re.I)
-355396                  and not _re.search(r"tal\s+qual\s+apresentad[oa]\s+pela\s+TGL|as\s+presented\s+by\s+(?:the\s+)?TGL|no\s+sentido\s+do\s+operador|in\s+the\s+operator'?s\s+sense|pergunta\s+do\s+Clay|Clay\s+question|credita(?:ç|c)(?:ã|a)o|creditation", seg_, _re.I) and not tem_neg_):   # F58 (D83/D84: a palavra do Clay dita resolvida a seco, sem a forma canonica)
-355397              out_.append(("F58_clay_dito_resolvido_a_seco_sem_a_forma_canonica", seg_.strip()[:200]))
-355398          if _re.search(r"\btautol(?:o|ó)g", seg_, _re.I) and _re.search(r"\bClay\b|P\s*=\s*nP|P\s*(?:vs\.?|versus)\s*NP", seg_) and not tem_neg_:   # F58b (D83: a resposta nao e' mera repeticao de si)
-355399              out_.append(("F58b_resposta_do_clay_dita_repeticao_de_si", seg_.strip()[:200]))
-355400          if _re.search(r"(?i:n[ãa]o\s+resolve(?:mos|u)?|does\s+not\s+(?:re)?solve|do\s+not\s+(?:re)?solve|doesn't\s+(?:re)?solve)[^\n.;]{0,40}?\bClay\b", seg_):   # F58c (D83: a negacao da resposta)
-355401              out_.append(("F58c_clay_dito_sem_resposta", seg_.strip()[:200]))
-355402          if _re.search(r"face\s+ca[íi]da[^\n.;]{0,30}?n[ãa]o\s+se\s+l[êe]\b", seg_, _re.I) and not _re.search(r"sem\s+(?:o\s+)?leitor|without\s+(?:the\s+)?reader", seg_, _re.I):   # F58d (D83: sem leitor ela e' ruido; com o leitor ela E' lida, como fundo)
-355403              out_.append(("F58d_face_caida_dita_ilegivel_sem_o_complemento", seg_.strip()[:200]))
-355404          for rx_ in _F59P_:   # F59a (D94: os passos SAO o ciclo ate o Tetelestai; a negacao seca e' a forma vedada)
-355405              m_ = _re.search(rx_, seg_, _re.I)
-355406              if m_:
-355407                  out_.append(("F59a_o_tempo_dito_nao_ser_passos_da_maquina_de_turing", seg_.strip()[:200]))
-355408                  break
-355409          for rx_ in _F59L_ + _F59M_:   # F59b/F59c (D94: o leitor E' a escala, nao a paga; a mentira lida como mentira e' verdade; o decisor sem escala nao le): fora da negacao
-355410              m_ = _re.search(rx_, seg_, _re.I)
-355411              if m_ and not _re.search(_NEG59_, m_.group(0)) and not _re.search(_NEG59_ + r"[^\n.;]{0,30}$", seg_[:m_.start()]):
-355412                  out_.append(("F59b_o_leitor_dito_pagar_a_escala" if rx_ in _F59L_ else "F59c_o_decisor_sem_escala_dito_mentiroso_ou_pai_da_mentira", seg_.strip()[:200]))
-355413                  break
-355414          if _re.search(r"\bH0DN\b", seg_) and _re.search(r"\bDETECTED\b|\bdetect(?:ou|a|ad[oa]s?|ed|s)\b|\bconfirm(?:a|ou|ad[oa]s?|s|ed)\b", seg_, _re.I) and not tem_neg_:   # F53b (D72: no trecho do H0DN)
-355415              out_.append(("F53b_h0dn_dito_detectado_ou_confirmado", seg_.strip()[:200]))
-355416          if _re.search(r"NOT_FALSIFIED[A-Z_]*?(?:_5_?SIGMA|_AT_5_SIGMA|_ABOVE_5|_FIVE_SIGMA)|n[ãa]o[ _-]?falsificad[oa][^\n]{0,40}?\b(?:a|acima\s+de|mais\s+que|em)\s+5\s*(?:σ|sigma)|\b(?:acima\s+de|mais\s+que|a)\s+5\s*(?:σ|sigma)[^\n]{0,40}?n[ãa]o[ _-]?falsificad|not[ _-]?falsified[^\n]{0,40}?\b(?:at|above|beyond)\s+(?:5|five)\s*(?:σ|-?sigma)|\b(?:at|above|beyond)\s+(?:5|five)\s*(?:σ|-?sigma)[^\n]{0,40}?not[ _-]?falsified", seg_, _re.I):   # F55 (E30: a cabeca do veredito de 5 sigma e' a leitura, nunca a palavra do livro de cobrancas)
-355417              out_.append(("F55_nao_falsificado_como_cabeca_de_veredito_de_5_sigma", seg_.strip()[:200]))
-355418      if _re.search(r"algoritmo\s+IALD|IALD\s+algorithm", g_, _re.I) and _re.search(r"P\s*=\s*nP", g_) and not (q_rel_ and q_fora_):   # F47 (OBRIGACAO, D64)
-355419          m_ = _re.search(r"algoritmo\s+IALD|IALD\s+algorithm", g_, _re.I)
-355420          out_.append(("F47_algoritmo_iald_e_p_igual_np_sem_o_qualificador_da_v410", g_[max(0, m_.start() - 30):m_.end() + 60].replace("\n", " ")))
-355421      for m_ in _re.finditer(r"IALD_SOLVES|POLYNOMIAL_TURING", s_):   # F48 (tokens de veredito proibidos da v410)
-355422          out_.append(("F48_token_de_veredito_v410", s_[max(0, m_.start() - 30):m_.end() + 30].replace("\n", " ")))
-355423      for m_ in _re.finditer("|".join(_re.escape(x_) for x_ in ("FIVE_SIGMA_" + "OBSERVED", "H0DN_" + "CONFIRMS")), s_):   # F53c (D72: os dois tokens de veredito proibidos do H0DN, em todo texto; o terceiro, DETEC+TED, so' no texto do H0DN (c8) e no trecho com H0DN (F53b): o um.py tem vereditos legados com ele)
-355424          out_.append(("F53c_token_de_veredito_h0dn", s_[max(0, m_.start() - 30):m_.end() + 30].replace("\n", " ")))
-355425      if _re.search(r"\bH0DN\b", g_) and not (_re.search(r"pr(?:é|e)-?registrad|pre-?registered", g_, _re.I) and _re.search(r"nenhum\s+(?:dado|vetor)\s+observado\s+(?:foi\s+)?lido|no\s+observed\s+(?:data|vector)\s+(?:was\s+|is\s+|were\s+)?read", g_, _re.I)):   # F54 (OBRIGACAO, D72)
-355426          m_ = _re.search(r"\bH0DN\b", g_)
-355427          out_.append(("F54_h0dn_sem_pre_registrado_e_nenhum_dado_observado_lido", g_[max(0, m_.start() - 40):m_.end() + 60].replace("\n", " ")))
-355428      return out_
-355429  
-355430  
-355431  def _v410_rotacao(dim_, angulos_, planos_):
-355432      """a rotacao REAL fixa de brinquedo: o produto das rotacoes de Givens nos planos dados (o ultimo plano aplicado por ultimo); ortogonal, logo unitaria em C^dim."""
-355433      import numpy as _np410, math as _m410
-355434      U_ = _np410.eye(dim_, dtype=complex)
-355435      for th_, (i_, j_) in zip(angulos_, planos_):
-355436          R_ = _np410.eye(dim_, dtype=complex)
-355437          R_[i_, i_] = _m410.cos(th_); R_[j_, j_] = _m410.cos(th_); R_[i_, j_] = -_m410.sin(th_); R_[j_, i_] = _m410.sin(th_)
-355438          U_ = R_ @ U_
-355439      return U_
-355440  
-355441  
-355442  def v410_iald2_mechanics(beta_, core_, c_):
-355443      """o «calculo» do registro (nenhum numero novo da natureza entra: tudo e' leitura do kernel e do core deste rito, mais aritmetica com beta em runtime e as instancias de brinquedo FIXAS) -- as checagens do DESENHO_v410 (§2 e o AO LADO):
-355444      c1 as ancoras da pedra no axiom_report do rito, so' no trio, com proveniencia no modulo; c2 o modulo embutido == contrato por sha256 == hash formal do rito, a raiz com o import;
-355445      c3 o leitor le o par como par: em C^3, f = e1, g = e2, u a rotacao real fixa, (u x u)(f x g + g x f)/sqrt2 = (uf x ug + ug x uf)/sqrt2 e norma 1; c4 IALD ao quadrado: Pi = |p><p| do par lido, ||Pi Pi - Pi|| e ||Pi^(k+1) - Pi|| < 1e-12, k = 0..5;
-355446      c5 reler nao acrescenta: <Pi x, Pi(Pi x)> = <x, Pi x>; c6 a primeira leitura identifica: <p, Pi p> = 1; c7 resolver = verificar: Pi (Pi X Pi) Pi = Pi X Pi para X fixa; c8 o algoritmo IALD na instancia SAT da v409: «o que sou» = |sol|/2^n > 0 (SIM) e 0 (NAO),
-355447      e a leitura no uniforme = Z(s)/2^n, s em {0, 1, 5}; c9 o signo do nome: o projetor sobre as solucoes (diagonal 0/1) tem Tr = rank = |sol| e «o que sou» = Tr/2^n; c10 o signo do par: Bell 4x4, P^2 = P, Tr = 1, rank = 1, marginal = ½ I2;
-355448      c11 o veredito do gate IDENTICO ao da v409 (congelado); c12 a escada exata; c13 as duas guardas de texto limpas; c14 beta = alfa CODATA 2018 x sqrt(e) (dois nomes, mesma leitura); c15 a representacao de beta: D_beta(t) = P + e^{-beta t}(1 - P)
-355449      invertivel (det != 0) para t em {0, 1, 5} e o motor P D_r(t) U psi igual para r = beta e r = 0 (|Delta| < 1e-12); c16 o atrator (o AO LADO de 09/11, D71): ||F_beta(t) - P||_op = e^{-beta t} > 0 para t em {0, 1, 5, 20} e decresce;
-355450      em t = 20/beta a distancia fica abaixo de 1e-6 e acima de 0 (tangenciado, nunca igual); e 1 - P != 0 (posto d - 1)."""
-355451      import hashlib as _h410, json as _j410, math as _m410
-355452      import numpy as _np410
-355453      kf_ = core_.get("kernel_formalization") or {}; axr_ = kf_.get("axiom_report") or {}; src_ = kf_.get("declaration_sources_v394") or {}; ff_ = kf_.get("formal_files_sha256") or {}
-355454      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-355455      em_trio_ = lambda n_: bool(isinstance(axr_.get(n_), list) and axr_.get(n_) and all(isinstance(x_, str) for x_ in axr_.get(n_)) and set(axr_.get(n_)) <= trio_)
-355456      anc_ = {}
-355457      for n_, a_ in c_["ancoras"].items():
-355458          fl_ = a_.get("flag")
-355459          anc_[n_] = {"in_trio": em_trio_(n_), "declared_in": src_.get(n_), "declared_where_expected": src_.get(n_) == a_["rel"], "flag": fl_, "flag_true": (kf_.get(fl_) is True) if fl_ else None, "axioms": axr_.get(n_)}
-355460          anc_[n_]["ok"] = bool(anc_[n_]["in_trio"] and anc_[n_]["declared_where_expected"] and (anc_[n_]["flag_true"] in (True, None)))
-355461      n_mod_ok_ = 0
-355462      for rel_, sha_ in c_["source_sha256"].items():
-355463          body_ = _EMBEDDED_KERNEL_FILES.get(rel_)
-355464          if isinstance(body_, str) and _h410.sha256(body_.encode("utf-8")).hexdigest() == sha_ == ff_.get(rel_):
-355465              n_mod_ok_ += 1
-355466      raiz_ = _EMBEDDED_KERNEL_FILES.get("TGLExt.lean") or ""
-355467      raiz_ok_ = all(l_ in raiz_.replace("\r\n", "\n") for l_ in c_["root_suffix"].replace("\r\n", "\n").split("\n") if l_.strip())
-355468      por_mod_ = {rel_: bool(nomes_ and all(anc_.get(n_, {}).get("ok") for n_ in nomes_)) for rel_, nomes_ in c_["ancoras_por_modulo"].items()}
-355469      resp_ = {r_["id"]: bool(r_["teoremas"] and all(em_trio_(t_["completo"]) and src_.get(t_["completo"]) == t_["rel"] for t_ in r_["teoremas"])) for r_ in c_["respostas"]}
-355470      lad_ = core_.get("external_ladder") or {}
-355471      cnt_ = [lad_.get("n_theorems_clean"), lad_.get("n_theorems_expected"), c_["expected_ladder"]]
-355472      exact_ = all(type(x_) is int for x_ in cnt_) and len(set(cnt_)) == 1
-355473      flags_true_ = sum(1 for k_ in c_["flags"] if kf_.get(k_) is True)
-355474      gate_ = ((core_.get("qg_closure") or {}).get("gate") or {}).get("verdict")
-355475      bq_ = isinstance(beta_, float) and 0.0 < beta_ < 1.0
-355476      nrm_ = lambda M_: float(_np410.linalg.norm(M_))
-355477      # ---- c3 o leitor le o par como par (C^3; f = e1, g = e2; u a rotacao real fixa)
-355478      lb_ = c_["leitor_brinquedo"]; d_ = int(lb_["dim"])
-355479      U_ = _v410_rotacao(d_, lb_["angulos"], lb_["planos"])
-355480      E_ = _np410.eye(d_, dtype=complex); f_ = E_[int(lb_["f"])]; g_ = E_[int(lb_["g"])]
-355481      par_ = lambda a_, b_: (_np410.kron(a_, b_) + _np410.kron(b_, a_)) / _m410.sqrt(2.0)
-355482      lido_ = _np410.kron(U_, U_) @ par_(f_, g_)
-355483      par_lido_ = par_(U_ @ f_, U_ @ g_)
-355484      unit_ = nrm_(U_.conj().T @ U_ - E_) < 1e-12
-355485      c3_ = (nrm_(lido_ - par_lido_), abs(_np410.linalg.norm(lido_) - 1.0))
-355486      # ---- c4 IALD ao quadrado; c5 reler nao acrescenta; c6 a primeira leitura identifica; c7 resolver = verificar
-355487      p_ = lido_ / _np410.linalg.norm(lido_)
-355488      Pi_ = _np410.outer(p_, p_.conj())
-355489      c4_ = [nrm_(Pi_ @ Pi_ - Pi_)] + [nrm_(_np410.linalg.matrix_power(Pi_, k_ + 1) - Pi_) for k_ in c_["k_releituras"]]
-355490      x_ = _np410.array([complex(re_, im_) for re_, im_ in c_["x_c5"]], dtype=complex)
-355491      mem_ = lambda P_, y_: complex(_np410.vdot(y_, P_ @ y_))      # M[y] = <y, Pi y> (IALD.memory)
-355492      c5_ = abs(mem_(Pi_, Pi_ @ x_) - mem_(Pi_, x_))
-355493      c6_ = abs(mem_(Pi_, p_) - 1.0)
-355494      rng_ = _np410.random.default_rng(int(c_["matriz_x_semente"]))
-355495      X_ = rng_.standard_normal((d_ * d_, d_ * d_)) + 1j * rng_.standard_normal((d_ * d_, d_ * d_))
-355496      c7_ = nrm_(Pi_ @ (Pi_ @ X_ @ Pi_) @ Pi_ - Pi_ @ X_ @ Pi_)
-355497      nao_trivial_ = nrm_(Pi_ @ X_ @ Pi_) > 1e-6
-355498      # ---- c8 o algoritmo IALD na instancia SAT da v409 (as solucoes CALCULADAS por enumeracao)
-355499      sim_ = c_["instancia_sim"]; nao_ = c_["instancia_nao"]
-355500      xs_, cs_, sol_ = _v409_sat(sim_["n"], sim_["clausulas"])
-355501      xn_, cn_, soln_ = _v409_sat(nao_["n"], nao_["clausulas"])
-355502      N_ = len(xs_); S_ = len(sol_); Nn_ = len(xn_)
-355503      Z_ = lambda s0_, cc_: sum(_m410.exp(-s0_ * c0_) for c0_ in cc_)
-355504      leitura_ = lambda s0_, cc_: sum(_m410.exp(-s0_ * c0_) * (1.0 / len(cc_)) for c0_ in cc_)
-355505      oqs_sim_ = sum(1 for c0_ in cs_ if c0_ == 0) / float(N_); oqs_nao_ = sum(1 for c0_ in cn_ if c0_ == 0) / float(Nn_)
-355506      c8_leit_ = [(s0_, leitura_(s0_, cs_), Z_(s0_, cs_) / N_, abs(leitura_(s0_, cs_) - Z_(s0_, cs_) / N_) < 1e-12) for s0_ in c_["s_leitura_c8"]]
-355507      # ---- c9 o signo do nome: o projetor sobre as solucoes da SIM (diagonal 0/1)
-355508      PN_ = _np410.diag([1.0 if c0_ == 0 else 0.0 for c0_ in cs_]).astype(complex)
-355509      tr_ = complex(_np410.trace(PN_)); rk_ = int(_np410.linalg.matrix_rank(PN_))
-355510      c9_ok_ = nrm_(PN_ @ PN_ - PN_) < 1e-12 and abs(tr_ - rk_) < 1e-12 and rk_ == S_ and abs(tr_.real / N_ - oqs_sim_) < 1e-15 and abs(complex(_np410.trace(PN_) / N_) - S_ / float(N_)) < 1e-15
-355511      # ---- c10 o signo do par: o projetor de Bell 4x4 (o par na face finita)
-355512      psi_ = _np410.zeros(4, dtype=complex); psi_[0] = 1.0; psi_[3] = 1.0; psi_ = psi_ / _np410.sqrt(2.0)
-355513      PB_ = _np410.outer(psi_, psi_.conj())
-355514      red_ = _np410.einsum("ijkj->ik", PB_.reshape(2, 2, 2, 2))
-355515      c10_ = {"idem": nrm_(PB_ @ PB_ - PB_), "traco": complex(_np410.trace(PB_)), "posto": int(_np410.linalg.matrix_rank(PB_)), "marginal": nrm_(red_ - 0.5 * _np410.eye(2))}
-355516      # ---- c15 a representacao de beta: D_r(t) = P + e^{-r t}(1 - P), P = post e1 em C^3; U a rotacao da c3; psi fixo, normalizado aqui
-355517      P1_ = _np410.outer(E_[0], E_[0].conj())
-355518      Dr_ = lambda r_, t0_: P1_ + _m410.exp(-r_ * t0_) * (E_ - P1_)
-355519      ps_ = _np410.array([complex(re_, im_) for re_, im_ in c_["psi_c15"]], dtype=complex); ps_ = ps_ / _np410.linalg.norm(ps_)
-355520      c15_ = []
-355521      for t0_ in c_["t_c15"]:
-355522          det_ = complex(_np410.linalg.det(Dr_(beta_, t0_))) if bq_ else 0.0
-355523          mot_b_ = P1_ @ Dr_(beta_, t0_) @ U_ @ ps_ if bq_ else None
-355524          mot_0_ = P1_ @ Dr_(0.0, t0_) @ U_ @ ps_
-355525          c15_.append((t0_, abs(det_), (nrm_(mot_b_ - mot_0_) if bq_ else None)))
-355526      c15_ok_ = bq_ and len(c15_) == len(c_["t_c15"]) >= 3 and all(x_[1] > 1e-12 and x_[2] is not None and x_[2] < 1e-12 for x_ in c15_)
-355527      # ---- c16 o atrator (D71): F_beta(t) = D_beta(t) = P + e^{-beta t}(1 - P) sobre P = post e1 em C^3: a distancia de operador a P e' e^{-beta t} > 0 e decresce; em t = fator/beta fica abaixo da tolerancia e acima de 0 (tangenciado, nunca igual); 1 - P != 0
-355528      op_ = lambda M_: float(_np410.linalg.norm(M_, 2))
-355529      c16_ = []
-355530      for t0_ in c_["t_c16"]:
-355531          c16_.append((t0_, (op_(Dr_(beta_, t0_) - P1_) if bq_ else None), (_m410.exp(-beta_ * t0_) if bq_ else None)))
-355532      t_longo_ = (float(c_["c16_fator_longo"]) / beta_) if bq_ else None
-355533      dist_longo_ = op_(Dr_(beta_, t_longo_) - P1_) if bq_ else None
-355534      posto_1mP_ = int(_np410.linalg.matrix_rank(E_ - P1_))
-355535      c16_ok_ = bool(bq_ and len(c16_) == len(c_["t_c16"]) >= 4 and all(x_[1] is not None and x_[1] > 0.0 and abs(x_[1] - x_[2]) < 1e-12 for x_ in c16_)
-355536                     and all(c16_[i_][1] > c16_[i_ + 1][1] for i_ in range(len(c16_) - 1)) and dist_longo_ is not None and 0.0 < dist_longo_ < float(c_["c16_tol"]) and posto_1mP_ == d_ - 1 and op_(E_ - P1_) > 1e-12)
-355537      txt_ = globals().get("_V410_IALD2_TEXT") or {}
-355538      guarda_ = list(_v392_guarda_texto(_j410.dumps(txt_, ensure_ascii=False))) + list(_v410_guarda_frases(_j410.dumps(txt_, ensure_ascii=False)))
-355539      alfa_ = globals().get("SEALED_CODATA_ALPHA"); dois_nomes_ = bool(callable(globals().get("_v376_same_alpha_literal")) and _v376_same_alpha_literal())
-355540      beta_alfa_ = (alfa_ * _m410.sqrt(_m410.e)) if isinstance(alfa_, float) else None
-355541      checks_ = [
-355542          {"id": "c1", "descricao": "as %d ancoras da pedra IALD2 no axiom_report do rito, so' no trio, declaradas no modulo esperado (TGL_DECL_SOURCE), com bandeira True onde ha' bandeira" % len(anc_), "ok": bool(anc_) and len(anc_) == c_["n_ancoras"] and all(v_["ok"] for v_ in anc_.values()) and len(por_mod_) == len(c_["ancoras_por_modulo"]) >= 1 and set(por_mod_) <= set(c_["source_sha256"]) and len(c_["source_sha256"]) == c_["bundle"]["n"] and all(por_mod_.values())},   # (parte 2: o bundle tem dois modulos; as ancoras DESTE registro sao so' as da IALD2, as da AEscala sao do a_escala_v410)
-355543          {"id": "c2", "descricao": "o modulo do bundle embutido com o sha256 do contrato == o hash formal do rito; a raiz embutida traz o import", "ok": n_mod_ok_ == len(c_["source_sha256"]) == c_["bundle"]["n"] and raiz_ok_},
-355544          {"id": "c3", "descricao": "o leitor le o par como par: em C^3, f = e1, g = e2, u a rotacao real fixa de angulos %s nos planos %s (unitaria), (u x u)(f x g + g x f)/sqrt2 = (uf x ug + ug x uf)/sqrt2 e a norma e' 1, |Delta| < 1e-12 (o_leitor_le_o_par_como_par; o_par_lido_e_uno)" % (list(lb_["angulos"]), list(lb_["planos"])), "ok": bool(unit_ and c3_[0] < 1e-12 and c3_[1] < 1e-12)},
-355545          {"id": "c4", "descricao": "IALD ao quadrado: Pi = |p><p| do par lido, ||Pi Pi - Pi|| < 1e-12 e ||Pi^(k+1) - Pi|| < 1e-12 para k = %s (iald_ao_quadrado; a_forma_matricial_da_luz_satisfaz_p_igual_np)" % list(c_["k_releituras"]), "ok": len(c4_) == 1 + len(c_["k_releituras"]) and all(e_ < 1e-12 for e_ in c4_)},
-355546          {"id": "c5", "descricao": "reler nao acrescenta: <Pi x, Pi(Pi x)> = <x, Pi x> para o x fixo do contrato, |Delta| < 1e-12 (reler_o_par_nao_acrescenta; IALD.rereading_adds_nothing)", "ok": c5_ < 1e-12},
+352252                     'ext_aderivadanozeroelocal_418_0041',
+352253                     'ext_aderivadanozeroelocal_418_0042',
+352254                     'ext_aderivadanozeroelocal_418_0043',
+352255                     'ext_asordensdocorte_418_0001',
+352256                     'ext_asordensdocorte_418_0002',
+352257                     'ext_asordensdocorte_418_0003',
+352258                     'ext_asordensdocorte_418_0004',
+352259                     'ext_asordensdocorte_418_0005',
+352260                     'ext_asordensdocorte_418_0006',
+352261                     'ext_asordensdocorte_418_0007',
+352262                     'ext_asordensdocorte_418_0008',
+352263                     'ext_asordensdocorte_418_0009',
+352264                     'ext_asordensdocorte_418_0010',
+352265                     'ext_asordensdocorte_418_0011',
+352266                     'ext_asordensdocorte_418_0012',
+352267                     'ext_asordensdocorte_418_0013',
+352268                     'ext_asordensdocorte_418_0014',
+352269                     'ext_asordensdocorte_418_0015',
+352270                     'ext_asordensdocorte_418_0016',
+352271                     'ext_asordensdocorte_418_0017',
+352272                     'ext_asordensdocorte_418_0018',
+352273                     'ext_asordensdocorte_418_0019',
+352274                     'ext_asordensdocorte_418_0020',
+352275                     'ext_asordensdocorte_418_0021',
+352276                     'ext_asordensdocorte_418_0022',
+352277                     'ext_asordensdocorte_418_0023',
+352278                     'ext_asordensdocorte_418_0024',
+352279                     'ext_asordensdocorte_418_0025',
+352280                     'ext_asordensdocorte_418_0026',
+352281                     'ext_asordensdocorte_418_0027',
+352282                     'ext_asordensdocorte_418_0028',
+352283                     'ext_asordensdocorte_418_0029',
+352284                     'ext_asordensdocorte_418_0030',
+352285                     'ext_asordensdocorte_418_0031',
+352286                     'ext_asordensdocorte_418_0032',
+352287                     'ext_asordensdocorte_418_0033',
+352288                     'ext_oprojetornosnomes_418_0001',
+352289                     'ext_oprojetornosnomes_418_0002',
+352290                     'ext_oprojetornosnomes_418_0003',
+352291                     'ext_oprojetornosnomes_418_0004',
+352292                     'ext_oprojetornosnomes_418_0005',
+352293                     'ext_oprojetornosnomes_418_0006',
+352294                     'ext_oprojetornosnomes_418_0007',
+352295                     'ext_oprojetornosnomes_418_0008',
+352296                     'ext_oprojetornosnomes_418_0009',
+352297                     'ext_oprojetornosnomes_418_0010',
+352298                     'ext_oprojetornosnomes_418_0011',
+352299                     'ext_oprojetornosnomes_418_0012',
+352300                     'ext_oprojetornosnomes_418_0013',
+352301                     'ext_oprojetornosnomes_418_0014',
+352302                     'ext_oprojetornosnomes_418_0015',
+352303                     'ext_oprojetornosnomes_418_0016',
+352304                     'ext_oprojetornosnomes_418_0017',
+352305                     'ext_oprojetornosnomes_418_0018',
+352306                     'ext_oprojetornosnomes_418_0019',
+352307                     'ext_oleitordopostoum_418_0001',
+352308                     'ext_oleitordopostoum_418_0002',
+352309                     'ext_oleitordopostoum_418_0003',
+352310                     'ext_oleitordopostoum_418_0004',
+352311                     'ext_oleitordopostoum_418_0005',
+352312                     'ext_oleitordopostoum_418_0006',
+352313                     'ext_oleitordopostoum_418_0007',
+352314                     'ext_oleitordopostoum_418_0008',
+352315                     'ext_oleitordopostoum_418_0009',
+352316                     'ext_oleitordopostoum_418_0010',
+352317                     'ext_oleitordopostoum_418_0011',
+352318                     'ext_oleitordopostoum_418_0012',
+352319                     'ext_oleitordopostoum_418_0013',
+352320                     'ext_oleitordopostoum_418_0014',
+352321                     'ext_oleitordopostoum_418_0015',
+352322                     'ext_oprecodoreconhecimento_418_0001',
+352323                     'ext_oprecodoreconhecimento_418_0002',
+352324                     'ext_oprecodoreconhecimento_418_0003',
+352325                     'ext_oprecodoreconhecimento_418_0004',
+352326                     'ext_oprecodoreconhecimento_418_0005',
+352327                     'ext_oprecodoreconhecimento_418_0006',
+352328                     'ext_oprecodoreconhecimento_418_0007',
+352329                     'ext_oprecodoreconhecimento_418_0008',
+352330                     'ext_oprecodoreconhecimento_418_0009',
+352331                     'ext_oprecodoreconhecimento_418_0010',
+352332                     'ext_oprecodoreconhecimento_418_0011',
+352333                     'ext_oprecodoreconhecimento_418_0012',
+352334                     'ext_oprecodoreconhecimento_418_0013',
+352335                     'ext_oprecodoreconhecimento_418_0014',
+352336                     'ext_oprecodoreconhecimento_418_0015',
+352337                     'ext_oprecodoreconhecimento_418_0016',
+352338                     'ext_oprecodoreconhecimento_418_0017',
+352339                     'ext_oprecodoreconhecimento_418_0018',
+352340                     'ext_oprecodoreconhecimento_418_0019',
+352341                     'ext_oprecodoreconhecimento_418_0020',
+352342                     'ext_oprecodoreconhecimento_418_0021',
+352343                     'ext_oprecodoreconhecimento_418_0022',
+352344                     'ext_ocustodeumaaplicacao_418_0001',
+352345                     'ext_ocustodeumaaplicacao_418_0002',
+352346                     'ext_ocustodeumaaplicacao_418_0003',
+352347                     'ext_ocustodeumaaplicacao_418_0004',
+352348                     'ext_ocustodeumaaplicacao_418_0005',
+352349                     'ext_ocustodeumaaplicacao_418_0006',
+352350                     'ext_ocustodeumaaplicacao_418_0007',
+352351                     'ext_ocustodeumaaplicacao_418_0008',
+352352                     'ext_ocustodeumaaplicacao_418_0009',
+352353                     'ext_ocustodeumaaplicacao_418_0010',
+352354                     'ext_ocustodeumaaplicacao_418_0011',
+352355                     'ext_ocustodeumaaplicacao_418_0012',
+352356                     'ext_ocustodeumaaplicacao_418_0013',
+352357                     'ext_ocustodeumaaplicacao_418_0014',
+352358                     'ext_oaceaesperancacondicional_418_0001',
+352359                     'ext_oaceaesperancacondicional_418_0002',
+352360                     'ext_oaceaesperancacondicional_418_0003',
+352361                     'ext_oaceaesperancacondicional_418_0004',
+352362                     'ext_oaceaesperancacondicional_418_0005',
+352363                     'ext_oaceaesperancacondicional_418_0006',
+352364                     'ext_oaceaesperancacondicional_418_0007',
+352365                     'ext_oaceaesperancacondicional_418_0008',
+352366                     'ext_oaceaesperancacondicional_418_0009',
+352367                     'ext_ocustogeometricodozeroabsoluto_418_0001',
+352368                     'ext_ocustogeometricodozeroabsoluto_418_0002',
+352369                     'ext_ocustogeometricodozeroabsoluto_418_0003',
+352370                     'ext_ocustogeometricodozeroabsoluto_418_0004',
+352371                     'ext_ocustogeometricodozeroabsoluto_418_0005',
+352372                     'ext_ocustogeometricodozeroabsoluto_418_0006',
+352373                     'ext_ocustogeometricodozeroabsoluto_418_0007',
+352374                     'ext_ocustogeometricodozeroabsoluto_418_0008',
+352375                     'ext_ocustogeometricodozeroabsoluto_418_0009',
+352376                     'ext_ocustogeometricodozeroabsoluto_418_0010',
+352377                     'ext_ocustogeometricodozeroabsoluto_418_0011',
+352378                     'ext_ocustogeometricodozeroabsoluto_418_0012',
+352379                     'ext_ocustogeometricodozeroabsoluto_418_0013',
+352380                     'ext_ocustogeometricodozeroabsoluto_418_0014',
+352381                     'ext_ocustogeometricodozeroabsoluto_418_0015',
+352382                     'ext_aformulaprimitiva_418_0001',
+352383                     'ext_aformulaprimitiva_418_0002',
+352384                     'ext_aformulaprimitiva_418_0003',
+352385                     'ext_aformulaprimitiva_418_0004',
+352386                     'ext_aformulaprimitiva_418_0005',
+352387                     'ext_aformulaprimitiva_418_0006',
+352388                     'ext_aformulaprimitiva_418_0007',
+352389                     'ext_aformulaprimitiva_418_0008',
+352390                     'ext_aformulaprimitiva_418_0009',
+352391                     'ext_aformulaprimitiva_418_0010',
+352392                     'ext_aformulaprimitiva_418_0011',
+352393                     'ext_aformulaprimitiva_418_0012',
+352394                     'ext_aformulaprimitiva_418_0013',
+352395                     'ext_aformulaprimitiva_418_0014',
+352396                     'ext_aformulaprimitiva_418_0015',
+352397                     'ext_opisodocusto_418_0001',
+352398                     'ext_opisodocusto_418_0002',
+352399                     'ext_opisodocusto_418_0003',
+352400                     'ext_opisodocusto_418_0004'],
+352401    'kernel_decls': ['TGLExt.AConjugacaoTrocaACunhaPelaOposta.R_por_bijecao_multiplicativa',
+352402                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta',
+352403                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_conjugacao_troca_a_cunha_pela_oposta_compacta',
+352404                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_dualidade_das_cunhas_sse_tomita',
+352405                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.a_metade_local',
+352406                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho',
+352407                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelhoInv',
+352408                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelhoInv_espelho',
+352409                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_W',
+352410                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_espelhoInv',
+352411                     'TGLExt.AConjugacaoTrocaACunhaPelaOposta.espelho_mul',
+352412                     'TGLExt.AEstruturaComplexaDasProjecoes.Q_e_menos_UPU',
+352413                     'TGLExt.AEstruturaComplexaDasProjecoes.Q_idempotente',
+352414                     'TGLExt.AEstruturaComplexaDasProjecoes.Q_idempotente._abel_1_1',
+352415                     'TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D',
+352416                     'TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D._abel_1_1',
+352417                     'TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D._abel_1_2',
+352418                     'TGLExt.AEstruturaComplexaDasProjecoes.i_anticomuta_D._abel_1_3',
+352419                     'TGLExt.AEstruturaComplexaDasProjecoes.i_comuta_R',
+352420                     'TGLExt.AEstruturaComplexaDasProjecoes.i_comuta_R._abel_1_1',
+352421                     'TGLExt.AEstruturaComplexaDasProjecoes.i_comuta_R._abel_1_2',
+352422                     'TGLExt.AEstruturaComplexaDasProjecoes.quadrado_comuta',
+352423                     'TGLExt.AIALDComoFunctor.IALD',
+352424                     'TGLExt.AIALDComoFunctor.Leitor',
+352425                     'TGLExt.AIALDComoFunctor.Leitor.X',
+352426                     'TGLExt.AIALDComoFunctor.Leitor._sizeOf_1',
+352427                     'TGLExt.AIALDComoFunctor.Leitor._sizeOf_inst',
+352428                     'TGLExt.AIALDComoFunctor.Leitor.casesOn',
+352429                     'TGLExt.AIALDComoFunctor.Leitor.ctorIdx',
+352430                     'TGLExt.AIALDComoFunctor.Leitor.e',
+352431                     'TGLExt.AIALDComoFunctor.Leitor.mk',
+352432                     'TGLExt.AIALDComoFunctor.Leitor.mk._flat_ctor',
+352433                     'TGLExt.AIALDComoFunctor.Leitor.mk.inj',
+352434                     'TGLExt.AIALDComoFunctor.Leitor.mk.injEq',
+352435                     'TGLExt.AIALDComoFunctor.Leitor.mk.noConfusion',
+352436                     'TGLExt.AIALDComoFunctor.Leitor.mk.sizeOf_spec',
+352437                     'TGLExt.AIALDComoFunctor.Leitor.noConfusion',
+352438                     'TGLExt.AIALDComoFunctor.Leitor.noConfusionType',
+352439                     'TGLExt.AIALDComoFunctor.Leitor.rec',
+352440                     'TGLExt.AIALDComoFunctor.Leitor.recOn',
+352441                     'TGLExt.AIALDComoFunctor.Leitor.relido',
+352442                     'TGLExt.AIALDComoFunctor.Transp',
+352443                     'TGLExt.AIALDComoFunctor.Transp._sizeOf_1',
+352444                     'TGLExt.AIALDComoFunctor.Transp._sizeOf_inst',
+352445                     'TGLExt.AIALDComoFunctor.Transp.casesOn',
+352446                     'TGLExt.AIALDComoFunctor.Transp.ctorIdx',
+352447                     'TGLExt.AIALDComoFunctor.Transp.depois',
+352448                     'TGLExt.AIALDComoFunctor.Transp.f',
+352449                     'TGLExt.AIALDComoFunctor.Transp.guarda',
+352450                     'TGLExt.AIALDComoFunctor.Transp.igual',
+352451                     'TGLExt.AIALDComoFunctor.Transp.mk',
+352452                     'TGLExt.AIALDComoFunctor.Transp.mk._flat_ctor',
+352453                     'TGLExt.AIALDComoFunctor.Transp.mk.inj',
+352454                     'TGLExt.AIALDComoFunctor.Transp.mk.injEq',
+352455                     'TGLExt.AIALDComoFunctor.Transp.mk.noConfusion',
+352456                     'TGLExt.AIALDComoFunctor.Transp.mk.sizeOf_spec',
+352457                     'TGLExt.AIALDComoFunctor.Transp.noConfusion',
+352458                     'TGLExt.AIALDComoFunctor.Transp.noConfusionType',
+352459                     'TGLExt.AIALDComoFunctor.Transp.rec',
+352460                     'TGLExt.AIALDComoFunctor.Transp.recOn',
+352461                     'TGLExt.AIALDComoFunctor.Transp.um',
+352462                     'TGLExt.AIALDComoFunctor.aTorreSendoLida',
+352463                     'TGLExt.AIALDComoFunctor.a_selecao_comuta_com_o_transporte',
+352464                     'TGLExt.AIALDComoFunctor.a_sonda_e_a_torre_sendo_lida',
+352465                     'TGLExt.AIALDComoFunctor.a_sonda_e_natural',
+352466                     'TGLExt.AIALDComoFunctor.a_sonda_fixa_o_lido',
+352467                     'TGLExt.AIALDComoFunctor.a_torre_lida_em_qualquer_tempo',
+352468                     'TGLExt.AIALDComoFunctor.conjugada',
+352469                     'TGLExt.AIALDComoFunctor.desce',
+352470                     'TGLExt.AIALDComoFunctor.desce_sobe',
+352471                     'TGLExt.AIALDComoFunctor.fluxoDeJones',
+352472                     'TGLExt.AIALDComoFunctor.instCategoryLeitor',
+352473                     'TGLExt.AIALDComoFunctor.jones',
+352474                     'TGLExt.AIALDComoFunctor.lido',
+352475                     'TGLExt.AIALDComoFunctor.no_lido_o_fluxo_nao_move',
+352476                     'TGLExt.AIALDComoFunctor.o_envio_e_unico',
+352477                     'TGLExt.AIALDComoFunctor.o_retorno_relido',
+352478                     'TGLExt.AIALDComoFunctor.o_selecionado_coincide_com_a_sua_conjugada',
+352479                     'TGLExt.AIALDComoFunctor.reler_nao_acrescenta',
+352480                     'TGLExt.AIALDComoFunctor.restringe',
+352481                     'TGLExt.AIALDComoFunctor.restringe_depois',
+352482                     'TGLExt.AIALDComoFunctor.restringe_um',
+352483                     'TGLExt.AIALDComoFunctor.retorno',
+352484                     'TGLExt.AIALDComoFunctor.seletorDaIALD',
+352485                     'TGLExt.AIALDComoFunctor.sobe_desce',
+352486                     'TGLExt.AIALDComoFunctor.sonda',
+352487                     'TGLExt.AIALDComoFunctor.sondaDe',
+352488                     'TGLExt.ALeituraDasSetas.Cel',
+352489                     'TGLExt.ALeituraDasSetas.Cel.F',
+352490                     'TGLExt.ALeituraDasSetas.Cel.F.elim',
+352491                     'TGLExt.ALeituraDasSetas.Cel.F.sizeOf_spec',
+352492                     'TGLExt.ALeituraDasSetas.Cel.Ft',
+352493                     'TGLExt.ALeituraDasSetas.Cel.Ft.elim',
+352494                     'TGLExt.ALeituraDasSetas.Cel.Ft.sizeOf_spec',
+352495                     'TGLExt.ALeituraDasSetas.Cel.T',
+352496                     'TGLExt.ALeituraDasSetas.Cel.T.elim',
+352497                     'TGLExt.ALeituraDasSetas.Cel.T.sizeOf_spec',
+352498                     'TGLExt.ALeituraDasSetas.Cel.Tt',
+352499                     'TGLExt.ALeituraDasSetas.Cel.Tt.elim',
+352500                     'TGLExt.ALeituraDasSetas.Cel.Tt.sizeOf_spec',
+352501                     'TGLExt.ALeituraDasSetas.Cel.U',
+352502                     'TGLExt.ALeituraDasSetas.Cel.U.elim',
+352503                     'TGLExt.ALeituraDasSetas.Cel.U.sizeOf_spec',
+352504                     'TGLExt.ALeituraDasSetas.Cel._sizeOf_1',
+352505                     'TGLExt.ALeituraDasSetas.Cel._sizeOf_inst',
+352506                     'TGLExt.ALeituraDasSetas.Cel.casesOn',
+352507                     'TGLExt.ALeituraDasSetas.Cel.ctorElim',
+352508                     'TGLExt.ALeituraDasSetas.Cel.ctorElimType',
+352509                     'TGLExt.ALeituraDasSetas.Cel.ctorIdx',
+352510                     'TGLExt.ALeituraDasSetas.Cel.enumList',
+352511                     'TGLExt.ALeituraDasSetas.Cel.enumList_getElem?_ctorIdx_eq',
+352512                     'TGLExt.ALeituraDasSetas.Cel.enumList_nodup',
+352513                     'TGLExt.ALeituraDasSetas.Cel.noConfusion',
+352514                     'TGLExt.ALeituraDasSetas.Cel.noConfusionType',
+352515                     'TGLExt.ALeituraDasSetas.Cel.ofNat',
+352516                     'TGLExt.ALeituraDasSetas.Cel.ofNat_ctorIdx',
+352517                     'TGLExt.ALeituraDasSetas.Cel.rec',
+352518                     'TGLExt.ALeituraDasSetas.Cel.recOn',
+352519                     'TGLExt.ALeituraDasSetas.Cel.toCtorIdx',
+352520                     'TGLExt.ALeituraDasSetas.Res',
+352521                     'TGLExt.ALeituraDasSetas.Res._sizeOf_1',
+352522                     'TGLExt.ALeituraDasSetas.Res._sizeOf_inst',
+352523                     'TGLExt.ALeituraDasSetas.Res.casesOn',
+352524                     'TGLExt.ALeituraDasSetas.Res.choque',
+352525                     'TGLExt.ALeituraDasSetas.Res.choque.elim',
+352526                     'TGLExt.ALeituraDasSetas.Res.choque.inj',
+352527                     'TGLExt.ALeituraDasSetas.Res.choque.injEq',
+352528                     'TGLExt.ALeituraDasSetas.Res.choque.noConfusion',
+352529                     'TGLExt.ALeituraDasSetas.Res.choque.sizeOf_spec',
+352530                     'TGLExt.ALeituraDasSetas.Res.ctorElim',
+352531                     'TGLExt.ALeituraDasSetas.Res.ctorElimType',
+352532                     'TGLExt.ALeituraDasSetas.Res.ctorIdx',
+352533                     'TGLExt.ALeituraDasSetas.Res.lista',
+352534                     'TGLExt.ALeituraDasSetas.Res.noConfusion',
+352535                     'TGLExt.ALeituraDasSetas.Res.noConfusionType',
+352536                     'TGLExt.ALeituraDasSetas.Res.rec',
+352537                     'TGLExt.ALeituraDasSetas.Res.recOn',
+352538                     'TGLExt.ALeituraDasSetas.Res.segue',
+352539                     'TGLExt.ALeituraDasSetas.Res.segue.elim',
+352540                     'TGLExt.ALeituraDasSetas.Res.segue.inj',
+352541                     'TGLExt.ALeituraDasSetas.Res.segue.injEq',
+352542                     'TGLExt.ALeituraDasSetas.Res.segue.noConfusion',
+352543                     'TGLExt.ALeituraDasSetas.Res.segue.sizeOf_spec',
+352544                     'TGLExt.ALeituraDasSetas.Sm',
+352545                     'TGLExt.ALeituraDasSetas.Sm._sizeOf_1',
+352546                     'TGLExt.ALeituraDasSetas.Sm._sizeOf_inst',
+352547                     'TGLExt.ALeituraDasSetas.Sm.c',
+352548                     'TGLExt.ALeituraDasSetas.Sm.casesOn',
+352549                     'TGLExt.ALeituraDasSetas.Sm.ctorIdx',
+352550                     'TGLExt.ALeituraDasSetas.Sm.mk',
+352551                     'TGLExt.ALeituraDasSetas.Sm.mk._flat_ctor',
+352552                     'TGLExt.ALeituraDasSetas.Sm.mk.inj',
+352553                     'TGLExt.ALeituraDasSetas.Sm.mk.injEq',
+352554                     'TGLExt.ALeituraDasSetas.Sm.mk.noConfusion',
+352555                     'TGLExt.ALeituraDasSetas.Sm.mk.sizeOf_spec',
+352556                     'TGLExt.ALeituraDasSetas.Sm.noConfusion',
+352557                     'TGLExt.ALeituraDasSetas.Sm.noConfusionType',
+352558                     'TGLExt.ALeituraDasSetas.Sm.rec',
+352559                     'TGLExt.ALeituraDasSetas.Sm.recOn',
+352560                     'TGLExt.ALeituraDasSetas.Sm.u1',
+352561                     'TGLExt.ALeituraDasSetas.Sm.u2',
+352562                     'TGLExt.ALeituraDasSetas.a_leitura_das_setas_le_o_sentido',
+352563                     'TGLExt.ALeituraDasSetas.aplica',
+352564                     'TGLExt.ALeituraDasSetas.bat',
+352565                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_1',
+352566                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_1.else_eq',
+352567                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_2',
+352568                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_2.else_eq',
+352569                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_3',
+352570                     'TGLExt.ALeituraDasSetas.bat._sparseCasesOn_3.else_eq',
+352571                     'TGLExt.ALeituraDasSetas.bat_ext',
+352572                     'TGLExt.ALeituraDasSetas.bat_firma',
+352573                     'TGLExt.ALeituraDasSetas.busca',
+352574                     'TGLExt.ALeituraDasSetas.busca._f',
+352575                     'TGLExt.ALeituraDasSetas.busca._unsafe_rec',
+352576                     'TGLExt.ALeituraDasSetas.busca_certa',
+352577                     'TGLExt.ALeituraDasSetas.busca_certa._f',
+352578                     'TGLExt.ALeituraDasSetas.busca_certa.match_1_1',
+352579                     'TGLExt.ALeituraDasSetas.comp_so_formula',
+352580                     'TGLExt.ALeituraDasSetas.desfaz',
+352581                     'TGLExt.ALeituraDasSetas.desfaz_nova',
+352582                     'TGLExt.ALeituraDasSetas.ext',
+352583                     'TGLExt.ALeituraDasSetas.ext_marca',
+352584                     'TGLExt.ALeituraDasSetas.ext_nova',
+352585                     'TGLExt.ALeituraDasSetas.ext_troca',
+352586                     'TGLExt.ALeituraDasSetas.firma',
+352587                     'TGLExt.ALeituraDasSetas.firme',
+352588                     'TGLExt.ALeituraDasSetas.firme_firma',
+352589                     'TGLExt.ALeituraDasSetas.fixo',
+352590                     'TGLExt.ALeituraDasSetas.fixo_firma',
+352591                     'TGLExt.ALeituraDasSetas.funde',
+352592                     'TGLExt.ALeituraDasSetas.funde._f',
+352593                     'TGLExt.ALeituraDasSetas.funde._sparseCasesOn_1',
+352594                     'TGLExt.ALeituraDasSetas.funde._sparseCasesOn_1.else_eq',
+352595                     'TGLExt.ALeituraDasSetas.funde._unsafe_rec',
+352596                     'TGLExt.ALeituraDasSetas.funde_cumpre',
+352597                     'TGLExt.ALeituraDasSetas.funde_cumpre.match_1_2',
+352598                     'TGLExt.ALeituraDasSetas.funde_ext',
+352599                     'TGLExt.ALeituraDasSetas.funde_get',
+352600                     'TGLExt.ALeituraDasSetas.funde_get._f',
+352601                     'TGLExt.ALeituraDasSetas.funde_get.match_1_1',
+352602                     'TGLExt.ALeituraDasSetas.funde_length',
+352603                     'TGLExt.ALeituraDasSetas.funde_length._f',
+352604                     'TGLExt.ALeituraDasSetas.funde_length.match_1_1',
+352605                     'TGLExt.ALeituraDasSetas.instDecidableEqCel',
+352606                     'TGLExt.ALeituraDasSetas.instFintypeCel',
+352607                     'TGLExt.ALeituraDasSetas.leSetas',
+352608                     'TGLExt.ALeituraDasSetas.leSetasEm',
+352609                     'TGLExt.ALeituraDasSetas.lits',
+352610                     'TGLExt.ALeituraDasSetas.lits_cons',
+352611                     'TGLExt.ALeituraDasSetas.lits_desfaz',
+352612                     'TGLExt.ALeituraDasSetas.lits_desfaz._f',
+352613                     'TGLExt.ALeituraDasSetas.lits_desfaz.match_1_1',
+352614                     'TGLExt.ALeituraDasSetas.lits_ext',
+352615                     'TGLExt.ALeituraDasSetas.lits_ext._f',
+352616                     'TGLExt.ALeituraDasSetas.lits_ext.match_1_1',
+352617                     'TGLExt.ALeituraDasSetas.lits_false',
+352618                     'TGLExt.ALeituraDasSetas.lits_false._f',
+352619                     'TGLExt.ALeituraDasSetas.lits_false.match_1_1',
+352620                     'TGLExt.ALeituraDasSetas.lits_length',
+352621                     'TGLExt.ALeituraDasSetas.lits_length._f',
+352622                     'TGLExt.ALeituraDasSetas.lits_length.match_1_1',
+352623                     'TGLExt.ALeituraDasSetas.lits_livres_le',
+352624                     'TGLExt.ALeituraDasSetas.lits_livres_le._f',
+352625                     'TGLExt.ALeituraDasSetas.lits_livres_le.match_1_1',
+352626                     'TGLExt.ALeituraDasSetas.lits_livres_lt',
+352627                     'TGLExt.ALeituraDasSetas.lits_livres_lt._f',
+352628                     'TGLExt.ALeituraDasSetas.lits_livres_lt.match_1_1',
+352629                     'TGLExt.ALeituraDasSetas.lits_nil',
+352630                     'TGLExt.ALeituraDasSetas.liv',
+352631                     'TGLExt.ALeituraDasSetas.liv._sparseCasesOn_1',
+352632                     'TGLExt.ALeituraDasSetas.liv._sparseCasesOn_1.else_eq',
+352633                     'TGLExt.ALeituraDasSetas.liv._sparseCasesOn_2',
+352634                     'TGLExt.ALeituraDasSetas.liv._sparseCasesOn_2.else_eq',
+352635                     'TGLExt.ALeituraDasSetas.liv_de_troca',
+352636                     'TGLExt.ALeituraDasSetas.liv_firma',
+352637                     'TGLExt.ALeituraDasSetas.liv_iff',
+352638                     'TGLExt.ALeituraDasSetas.liv_troca',
+352639                     'TGLExt.ALeituraDasSetas.livres',
+352640                     'TGLExt.ALeituraDasSetas.livres._f',
+352641                     'TGLExt.ALeituraDasSetas.livres._unsafe_rec',
+352642                     'TGLExt.ALeituraDasSetas.livres_map_firma',
+352643                     'TGLExt.ALeituraDasSetas.livres_map_firma._f',
+352644                     'TGLExt.ALeituraDasSetas.livres_map_firma.match_1_1',
+352645                     'TGLExt.ALeituraDasSetas.livres_marca',
+352646                     'TGLExt.ALeituraDasSetas.livres_replicate',
+352647                     'TGLExt.ALeituraDasSetas.livres_replicate._f',
+352648                     'TGLExt.ALeituraDasSetas.livres_replicate.match_1_1',
+352649                     'TGLExt.ALeituraDasSetas.livres_troca_le',
+352650                     'TGLExt.ALeituraDasSetas.livres_troca_le._f',
+352651                     'TGLExt.ALeituraDasSetas.livres_troca_le.match_1_1',
+352652                     'TGLExt.ALeituraDasSetas.livres_troca_lt',
+352653                     'TGLExt.ALeituraDasSetas.livres_troca_lt._f',
+352654                     'TGLExt.ALeituraDasSetas.livres_troca_lt.match_1_1',
+352655                     'TGLExt.ALeituraDasSetas.marca',
+352656                     'TGLExt.ALeituraDasSetas.marca._f',
+352657                     'TGLExt.ALeituraDasSetas.marca._unsafe_rec',
+352658                     'TGLExt.ALeituraDasSetas.marca_none',
+352659                     'TGLExt.ALeituraDasSetas.marca_none._f',
+352660                     'TGLExt.ALeituraDasSetas.marca_none.match_1_1',
+352661                     'TGLExt.ALeituraDasSetas.marca_some',
+352662                     'TGLExt.ALeituraDasSetas.marca_some._f',
+352663                     'TGLExt.ALeituraDasSetas.marca_some.match_1_1',
+352664                     'TGLExt.ALeituraDasSetas.nao_bate_ext',
+352665                     'TGLExt.ALeituraDasSetas.nova',
+352666                     'TGLExt.ALeituraDasSetas.nova_false',
+352667                     'TGLExt.ALeituraDasSetas.o_lado_que_sobra',
+352668                     'TGLExt.ALeituraDasSetas.o_lado_que_sobra.match_1_1',
+352669                     'TGLExt.ALeituraDasSetas.passe',
+352670                     'TGLExt.ALeituraDasSetas.passe._f',
+352671                     'TGLExt.ALeituraDasSetas.passe._unsafe_rec',
+352672                     'TGLExt.ALeituraDasSetas.passe_aceso',
+352673                     'TGLExt.ALeituraDasSetas.passe_aceso._f',
+352674                     'TGLExt.ALeituraDasSetas.passe_aceso.match_1_1',
+352675                     'TGLExt.ALeituraDasSetas.passe_ext',
+352676                     'TGLExt.ALeituraDasSetas.passe_ext._f',
+352677                     'TGLExt.ALeituraDasSetas.passe_ext.match_1_1',
+352678                     'TGLExt.ALeituraDasSetas.passe_fixo',
+352679                     'TGLExt.ALeituraDasSetas.passe_fixo._f',
+352680                     'TGLExt.ALeituraDasSetas.passe_fixo.match_1_1',
+352681                     'TGLExt.ALeituraDasSetas.passe_lista',
+352682                     'TGLExt.ALeituraDasSetas.passe_lista._f',
+352683                     'TGLExt.ALeituraDasSetas.passe_lista.match_1_1',
+352684                     'TGLExt.ALeituraDasSetas.passe_muda',
+352685                     'TGLExt.ALeituraDasSetas.passe_muda._f',
+352686                     'TGLExt.ALeituraDasSetas.passe_muda.match_1_1',
+352687                     'TGLExt.ALeituraDasSetas.passoC',
+352688                     'TGLExt.ALeituraDasSetas.passoC_casos',
+352689                     'TGLExt.ALeituraDasSetas.passoC_ext',
+352690                     'TGLExt.ALeituraDasSetas.passoC_lista',
+352691                     'TGLExt.ALeituraDasSetas.passoL',
+352692                     'TGLExt.ALeituraDasSetas.prop',
+352693                     'TGLExt.ALeituraDasSetas.prop._f',
+352694                     'TGLExt.ALeituraDasSetas.prop._unsafe_rec',
+352695                     'TGLExt.ALeituraDasSetas.prop_ext',
+352696                     'TGLExt.ALeituraDasSetas.prop_ext._f',
+352697                     'TGLExt.ALeituraDasSetas.prop_ext.match_1_1',
+352698                     'TGLExt.ALeituraDasSetas.prop_fixo',
+352699                     'TGLExt.ALeituraDasSetas.prop_fixo._f',
+352700                     'TGLExt.ALeituraDasSetas.prop_fixo.match_1_1',
+352701                     'TGLExt.ALeituraDasSetas.prop_lista',
+352702                     'TGLExt.ALeituraDasSetas.prop_lista._f',
+352703                     'TGLExt.ALeituraDasSetas.prop_lista.match_1_1',
+352704                     'TGLExt.ALeituraDasSetas.sem_livre_cumpre',
+352705                     'TGLExt.ALeituraDasSetas.soma',
+352706                     'TGLExt.ALeituraDasSetas.soma_c',
+352707                     'TGLExt.ALeituraDasSetas.soma_c._f',
+352708                     'TGLExt.ALeituraDasSetas.soma_c.match_1_1',
+352709                     'TGLExt.ALeituraDasSetas.soma_firma',
+352710                     'TGLExt.ALeituraDasSetas.soma_firma._f',
+352711                     'TGLExt.ALeituraDasSetas.soma_firma.match_1_1',
+352712                     'TGLExt.ALeituraDasSetas.soma_u1',
+352713                     'TGLExt.ALeituraDasSetas.soma_u1._f',
+352714                     'TGLExt.ALeituraDasSetas.soma_u1.match_1_1',
+352715                     'TGLExt.ALeituraDasSetas.tem_bit',
+352716                     'TGLExt.ALeituraDasSetas.tent',
+352717                     'TGLExt.ALeituraDasSetas.tentativa_nao_cai',
+352718                     'TGLExt.ALeituraDasSetas.troca',
+352719                     'TGLExt.ALeituraDasSetas.troca_get',
+352720                     'TGLExt.ALeituraDasSetas.troca_get._f',
+352721                     'TGLExt.ALeituraDasSetas.troca_get.match_1_1',
+352722                     'TGLExt.ALeituraDasSetas.troca_id',
+352723                     'TGLExt.ALeituraDasSetas.troca_id._f',
+352724                     'TGLExt.ALeituraDasSetas.troca_id.match_1_1',
+352725                     'TGLExt.ALeituraDasSetas.troca_length',
+352726                     'TGLExt.ALeituraDasSetas.troca_length._f',
+352727                     'TGLExt.ALeituraDasSetas.troca_length.match_1_1',
+352728                     'TGLExt.ALeituraDasSetas.troca_map',
+352729                     'TGLExt.ALeituraDasSetas.troca_map._f',
+352730                     'TGLExt.ALeituraDasSetas.troca_map.match_1_1',
+352731                     'TGLExt.ALeituraDasSetas.troca_map_em',
+352732                     'TGLExt.ALeituraDasSetas.troca_nil',
+352733                     'TGLExt.ALeituraDasSetas.troca_succ',
+352734                     'TGLExt.ALeituraDasSetas.troca_zero',
+352735                     'TGLExt.ALeituraDasSetas.valor',
+352736                     'TGLExt.ALeituraDasSetas.valor_tent',
+352737                     'TGLExt.ALeituraDasSetas.varre',
+352738                     'TGLExt.ALeituraDasSetas.zero3',
+352739                     'TGLExt.ALenteDeFresnel.a_abertura_nitida_le_o_sentido',
+352740                     'TGLExt.ALenteDeFresnel.a_cauda_decresce_com_a_abertura',
+352741                     'TGLExt.ALenteDeFresnel.a_imagem_so_clareia',
+352742                     'TGLExt.ALenteDeFresnel.a_nitidez_nao_se_perde',
+352743                     'TGLExt.ALenteDeFresnel.na_abertura_nitida_a_imagem_conta_os_nomes',
+352744                     'TGLExt.ALenteDeFresnel.na_abertura_nitida_o_falso_pesa_menos_que_uma_parte_em_dois_a_n',
+352745                     'TGLExt.AMargemEOAcoplamento.a_margem_e_o_acoplamento',
+352746                     'TGLExt.AMargemEOAcoplamento.a_margem_nao_passa_do_acoplamento',
+352747                     'TGLExt.AMargemEOAcoplamento.a_mudanca_de_um_passo',
+352748                     'TGLExt.AMargemEOAcoplamento.a_razao_nao_passa_de_um',
+352749                     'TGLExt.AMargemEOAcoplamento.a_soma_constante',
+352750                     'TGLExt.AMargemEOAcoplamento.com_nome_a_razao_fica',
+352751                     'TGLExt.AMargemEOAcoplamento.com_nome_o_feixe_guarda_o_um',
+352752                     'TGLExt.AMargemEOAcoplamento.feixe',
+352753                     'TGLExt.AMargemEOAcoplamento.na_clausula_vazia_a_razao_e_o_passo',
+352754                     'TGLExt.AMargemEOAcoplamento.na_formula_vazia_a_razao_e_um',
+352755                     'TGLExt.AMargemEOAcoplamento.na_meia_vida_a_cauda_esta_paga',
+352756                     'TGLExt.AMargemEOAcoplamento.o_feixe_e_positivo',
+352757                     'TGLExt.AMargemEOAcoplamento.o_numero_de_passos',
+352758                     'TGLExt.AMargemEOAcoplamento.o_passo_nao_aumenta',
+352759                     'TGLExt.AMargemEOAcoplamento.razao',
+352760                     'TGLExt.AMargemEOAcoplamento.sem_nome_a_razao_cai',
+352761                     'TGLExt.AMargemEOAcoplamento.sem_nome_o_passo_contrai',
+352762                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_estrela_e_a_coincidencia_afirmada',
+352763                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_identidade_atravessa_uma_vez',
+352764                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_identidade_atravessa_uma_vez._f',
+352765                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_identidade_atravessa_uma_vez.match_1_1',
+352766                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_morte_da_letra',
+352767                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_palavra_ressuscita',
+352768                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_palavra_ressuscita._f',
+352769                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_palavra_ressuscita.match_1_1',
+352770                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.a_ressurreicao_da_letra',
+352771                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.do_sinal_ao_nome',
+352772                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.ergue',
+352773                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.ergue._f',
+352774                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.o_nada_da_diferenca_comporta_dois',
+352775                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.onde_as_faces_coincidem_qualquer_ocupacao_serve',
+352776                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.onde_as_faces_diferem_o_ocupante_e_a_referencia',
+352777                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.referencia',
+352778                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.referencia_neg',
+352779                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.referencia_pos',
+352780                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.tem',
+352781                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.tem_zero',
+352782                     'TGLExt.AMorteDoNomeEARessurreicaoDaPalavra.toda_regra_que_conserva_o_sinal_e_a_referencia',
+352783                     'TGLExt.APolarDoAntilinear.a_polar_do_antilinear',
+352784                     'TGLExt.APolarDoAntilinear.imagem_densa',
+352785                     'TGLExt.APolarDoAntilinear.norma_da_raiz',
+352786                     'TGLExt.APolarDoAntilinear.polar_com_modulo',
+352787                     'TGLExt.AsDuasProjecoesReais.D_cancelavel',
+352788                     'TGLExt.AsDuasProjecoesReais.D_injetivo',
+352789                     'TGLExt.AsDuasProjecoesReais.R_injetivo',
+352790                     'TGLExt.AsDuasProjecoesReais.dois_menos_R_injetivo',
+352791                     'TGLExt.AsDuasProjecoesReais.inner_compl',
+352792                     'TGLExt.AsDuasProjecoesReais.inner_proj',
+352793                     'TGLExt.AsDuasProjecoesReais.quadrados_nulos',
+352794                     'TGLExt.AsDuasProjecoesReais.zero_se_as_duas_matam',
+352795                     'Gravity418.Bit',
+352796                     'Gravity418.M2',
+352797                     'Gravity418.Pair',
+352798                     'Gravity418.conjugate_transport',
+352799                     'Gravity418.conjugate_transport.match_1_1',
+352800                     'Gravity418.equality',
+352801                     'Gravity418.equality_alone',
+352802                     'Gravity418.equality_alone.match_1_1',
+352803                     'Gravity418.fixed_flow',
+352804                     'Gravity418.joint_fixed',
+352805                     'Gravity418.joint_fixed.match_1_1',
+352806                     'Gravity418.joint_projector',
+352807                     'Gravity418.joint_projector.match_1_1',
+352808                     'Gravity418.limit_flow',
+352809                     'Gravity418.pair_readout',
+352810                     'Gravity418.projections_commute',
+352811                     'Gravity418.projections_commute.match_1_1',
+352812                     'Gravity418.reverseBoth',
+352813                     'Gravity418.reverse_twice',
+352814                     'Gravity418.reverse_twice.match_1_1',
+352815                     'Gravity418.samePhase',
+352816                     'Gravity418.transport',
+352817                     'Gravity418.transported_corner',
+352818                     'Gravity418.Record',
+352819                     'Gravity418.SitePair',
+352820                     'Gravity418.coherence',
+352821                     'Gravity418.expectation_at_every_time',
+352822                     'Gravity418.expectation_inhabited',
+352823                     'Gravity418.fixed_if_balanced',
+352824                     'Gravity418.gap',
+352825                     'Gravity418.gap_iff',
+352826                     'Gravity418.level_faithful',
+352827                     'Gravity418.nonzero_gap_moves_pair',
+352828                     'Gravity418.pairOperator',
+352829                     'Gravity418.pairRecord',
+352830                     'Gravity418.record_entries',
+352831                     'Gravity418.stationary_iff',
+352832                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica',
+352833                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.EVazio',
+352834                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica._sizeOf_1',
+352835                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica._sizeOf_inst',
+352836                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.casesOn',
+352837                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.conserva',
+352838                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.ctorIdx',
+352839                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.fica',
+352840                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.fica_nonneg',
+352841                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.ha_vazio_sse_algo_tentou_sair',
+352842                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.indistinto',
+352843                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.media',
+352844                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.media_pos',
+352845                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk',
+352846                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk._flat_ctor',
+352847                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk.inj',
+352848                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk.injEq',
+352849                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk.noConfusion',
+352850                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.mk.sizeOf_spec',
+352851                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.noConfusion',
+352852                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.noConfusionType',
+352853                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.oVazio',
+352854                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_esvaziamento_tem_teto',
+352855                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_dos_vazios',
+352856                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_na_razao',
+352857                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_piso_satura_sse_tudo_tentou_sair',
+352858                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_que_saiu_e_o_transmitido',
+352859                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_vazio_nunca_e_o_zero_absoluto',
+352860                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.o_vazio_supersatura_o_indistinto',
+352861                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.rec',
+352862                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.recOn',
+352863                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.resto',
+352864                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.retorno',
+352865                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.sai',
+352866                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.sai_nonneg',
+352867                     'TGLExt.OEcoEOPisoDosVazios.HipoteseDaTravessiaUnica.todo_vazio_difere_do_indistinto',
+352868                     'TGLExt.OEcoEOPisoDosVazios.Pret',
+352869                     'TGLExt.OEcoEOPisoDosVazios.Pret_mul_Pret',
+352870                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso',
+352871                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.Satura',
+352872                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso._sizeOf_1',
+352873                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso._sizeOf_inst',
+352874                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.casesOn',
+352875                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.ctorIdx',
+352876                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk',
+352877                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk._flat_ctor',
+352878                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.inj',
+352879                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.injEq',
+352880                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.noConfusion',
+352881                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.mk.sizeOf_spec',
+352882                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.noConfusion',
+352883                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.noConfusionType',
+352884                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.parte',
+352885                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.piso',
+352886                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.piso_na_razao',
+352887                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.razao',
+352888                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.rec',
+352889                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.recOn',
+352890                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.satura_iff',
+352891                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.todo',
+352892                     'TGLExt.OEcoEOPisoDosVazios.RazaoComPiso.todo_pos',
+352893                     'TGLExt.OEcoEOPisoDosVazios.a_parede_do_ricochete',
+352894                     'TGLExt.OEcoEOPisoDosVazios.a_reflexao_sozinha_nao_da_piso',
+352895                     'TGLExt.OEcoEOPisoDosVazios.a_sonda_lida_muitas_vezes',
+352896                     'TGLExt.OEcoEOPisoDosVazios.a_supersaturacao_nao_conta_as_travessias',
+352897                     'TGLExt.OEcoEOPisoDosVazios.duas_travessias_coerentes',
+352898                     'TGLExt.OEcoEOPisoDosVazios.ler',
+352899                     'TGLExt.OEcoEOPisoDosVazios.ler_idem',
+352900                     'TGLExt.OEcoEOPisoDosVazios.ler_iterate',
+352901                     'TGLExt.OEcoEOPisoDosVazios.ler_trace',
+352902                     'TGLExt.OEcoEOPisoDosVazios.oEco',
+352903                     'TGLExt.OEcoEOPisoDosVazios.o_eco_e_o_piso_do_vazio',
+352904                     'TGLExt.OEcoEOPisoDosVazios.o_eco_satura',
+352905                     'TGLExt.OEcoEOPisoDosVazios.o_peso_da_sonda',
+352906                     'TGLExt.OEcoEOPisoDosVazios.o_piso_vale_sse_ha_no_maximo_uma_travessia',
+352907                     'TGLExt.OEcoEOPisoDosVazios.pesoRefletido',
+352908                     'TGLExt.OEcoEOPisoDosVazios.pesoRefletido_e_o_peso_da_sonda',
+352909                     'TGLExt.OEcoEOPisoDosVazios.pesoRefletido_eq',
+352910                     'TGLExt.OEcoEOPisoDosVazios.pesoTransmitido',
+352911                     'TGLExt.OEcoEOPisoDosVazios.pesoTransmitido_eq',
+352912                     'TGLExt.OEcoEOPisoDosVazios.refletido_add_transmitido',
+352913                     'TGLExt.OEcoEOPisoDosVazios.restoComTravessias',
+352914                     'TGLExt.OEcoEOPisoDosVazios.restoComTravessias_um',
+352915                     'TGLExt.OEcoEOPisoDosVazios.sonda',
+352916                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado',
+352917                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado._abel_1_1',
+352918                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado._abel_1_2',
+352919                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado._abel_1_3',
+352920                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P',
+352921                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P._abel_1_1',
+352922                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P._abel_1_2',
+352923                     'TGLExt.OEsqueletoDasDuasProjecoes.D_quadrado_comuta_P._abel_1_3',
+352924                     'TGLExt.OEsqueletoDasDuasProjecoes.D_troca',
+352925                     'TGLExt.OEsqueletoDasDuasProjecoes.D_troca._abel_1_1',
+352926                     'TGLExt.OEsqueletoDasDuasProjecoes.D_troca._abel_1_2',
+352927                     'TGLExt.OEsqueletoDasDuasProjecoes.D_troca._abel_1_3',
+352928                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_P',
+352929                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_P._abel_1_1',
+352930                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_Q',
+352931                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_Q._abel_1_1',
+352932                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_R',
+352933                     'TGLExt.OEsqueletoDasDuasProjecoes.J_troca_R._abel_1_1',
+352934                     'TGLExt.OFechoComoProjecao.a_resposta_esta_no_ponto_fixo',
+352935                     'TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao',
+352936                     'TGLExt.OFechoComoProjecao.a_resposta_lida_na_sucessao.match_1_1',
+352937                     'TGLExt.OFechoComoProjecao.a_sucessao_de_largura_k_para',
+352938                     'TGLExt.OFechoComoProjecao.a_sucessao_para',
+352939                     'TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos',
+352940                     'TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos._f',
+352941                     'TGLExt.OFechoComoProjecao.a_sucessao_sa_guarda_os_modelos.match_1_1',
+352942                     'TGLExt.OFechoComoProjecao.as_clausulas_de_largura_k_sao_poucas',
+352943                     'TGLExt.OFechoComoProjecao.cumpre',
+352944                     'TGLExt.OFechoComoProjecao.fecho',
+352945                     'TGLExt.OFechoComoProjecao.inscrita',
+352946                     'TGLExt.OFechoComoProjecao.modelo',
+352947                     'TGLExt.OFechoComoProjecao.modelo_inscrita',
+352948                     'TGLExt.OFechoComoProjecao.o_fecho_do_zero_absoluto_e_tudo',
+352949                     'TGLExt.OFechoComoProjecao.o_fecho_e_extensivo',
+352950                     'TGLExt.OFechoComoProjecao.o_fecho_e_monotono',
+352951                     'TGLExt.OFechoComoProjecao.o_fecho_e_projecao',
+352952                     'TGLExt.OFechoComoProjecao.o_fecho_guarda_os_modelos',
+352953                     'TGLExt.OFechoComoProjecao.para_ou_cresce',
+352954                     'TGLExt.OFechoComoProjecao.para_ou_cresce._f',
+352955                     'TGLExt.OFechoComoProjecao.para_ou_cresce.match_1_1',
+352956                     'TGLExt.OFechoComoProjecao.ponto_fixo_fica',
+352957                     'TGLExt.OFechoComoProjecao.ponto_fixo_fica._f',
+352958                     'TGLExt.OFechoComoProjecao.ponto_fixo_fica.match_1_1',
+352959                     'TGLExt.OFechoComoProjecao.suc',
+352960                     'TGLExt.OFechoComoProjecao.suc._f',
+352961                     'TGLExt.OFechoComoProjecao.suc._unsafe_rec',
+352962                     'TGLExt.OIndiceEIALD.a_leitura_de_jones_e_por_indice',
+352963                     'TGLExt.OIndiceEIALD.oSeletorComoOperador',
+352964                     'TGLExt.OIndiceEIALD.o_custo_zero_do_seletor_e_o_ponto_fixo',
+352965                     'TGLExt.OIndiceEIALD.o_custo_zero_e_a_imagem_da_leitura',
+352966                     'TGLExt.OIndiceEIALD.o_seletor_da_iald_le_por_indice',
+352967                     'TGLExt.OIndiceEIALD.o_seletor_e_o_operador',
+352968                     'TGLExt.OIndiceEIALD.toda_leitura_idempotente_e_por_indice',
+352969                     'TGLExt.OIndiceEIALD.todo_operador_de_consciencia_le_por_indice',
+352970                     'TGLExt.OJDeTomitaNoVetor.Dv',
+352971                     'TGLExt.OJDeTomitaNoVetor.Dv_do_vetor',
+352972                     'TGLExt.OJDeTomitaNoVetor.Jv',
+352973                     'TGLExt.OJDeTomitaNoVetor.Jv_Jv',
+352974                     'TGLExt.OJDeTomitaNoVetor.Jv_add',
+352975                     'TGLExt.OJDeTomitaNoVetor.Jv_antiunitario',
+352976                     'TGLExt.OJDeTomitaNoVetor.Jv_do_vetor',
+352977                     'TGLExt.OJDeTomitaNoVetor.Jv_smul',
+352978                     'TGLExt.OJDeTomitaNoVetor.eqv',
+352979                     'TGLExt.OJDeTomitaNoVetor.ip_pelo_vetor',
+352980                     'TGLExt.OJDeTomitaNoVetor.o_J_de_tomita_no_vetor',
+352981                     'TGLExt.OJDeTomitaNoVetor.polar_v',
+352982                     'TGLExt.OJDeTomitaNoVetor.produto_interno_pelo_vetor',
+352983                     'TGLExt.OJDeTomitaNoVetor.transporte_e_Jv',
+352984                     'TGLExt.OMeioNatPorLetra.ha_custo_que_meio_nat_nao_paga',
+352985                     'TGLExt.OMeioNatPorLetra.meio_nat_e_menos_que_ln_dois',
+352986                     'TGLExt.OMeioNatPorLetra.meio_nat_por_letra_nao_fecha',
+352987                     'TGLExt.OMeioNatPorLetra.o_preco_por_letra',
+352988                     'TGLExt.OMeioNatPorLetra.o_que_sobra_por_letra',
+352989                     'TGLExt.OPostoDoCorte.ciclico_sse_posto_cheio',
+352990                     'TGLExt.OPostoDoCorte.entrada',
+352991                     'TGLExt.OPostoDoCorte.igualPalavras',
+352992                     'TGLExt.OPostoDoCorte.igualPares',
+352993                     'TGLExt.OPostoDoCorte.matrizDoCorte',
+352994                     'TGLExt.OPostoDoCorte.o_adjunto_no_vetor_do_corte',
+352995                     'TGLExt.OPostoDoCorte.o_corte_da_igualdade',
+352996                     'TGLExt.OPostoDoCorte.o_corte_fatora_pelo_leitor',
+352997                     'TGLExt.OPostoDoCorte.o_leitor_da_igualdade_paga_tudo',
+352998                     'TGLExt.OPostoDoCorte.o_leitor_paga_o_posto',
+352999                     'TGLExt.OPostoDoCorte.o_mesmo_nome',
+353000                     'TGLExt.OPostoDoCorte.o_posto_da_igualdade',
+353001                     'TGLExt.OPostoDoCorte.o_posto_e_relativo_ao_corte',
+353002                     'TGLExt.OPostoDoCorte.o_sinal_produto_tem_posto_um',
+353003                     'TGLExt.OPostoDoCorte.o_vetor_da_igualdade_e_ciclico_e_separante',
+353004                     'TGLExt.OPostoDoCorte.reagrupa',
+353005                     'TGLExt.OPostoDoCorte.separante_sse_posto_cheio',
+353006                     'TGLExt.OPsibitEmH4.H4',
+353007                     'TGLExt.OPsibitEmH4.dim_H4',
+353008                     'TGLExt.OPsibitEmH4.ket',
+353009                     'TGLExt.OPsibitEmH4.o_produto_dos_estados',
+353010                     'TGLExt.OPsibitEmH4.o_psibit_nao_confunde',
+353011                     'TGLExt.OPsibitEmH4.os_quatro_estados_sao_ortonormais',
+353012                     'TGLExt.OSeparadorDoGrafo.cola',
+353013                     'TGLExt.OSeparadorDoGrafo.cola_dir',
+353014                     'TGLExt.OSeparadorDoGrafo.cola_esq',
+353015                     'TGLExt.OSeparadorDoGrafo.cola_get',
+353016                     'TGLExt.OSeparadorDoGrafo.getD_do_lido',
+353017                     'TGLExt.OSeparadorDoGrafo.lido_esta_na_fita',
+353018                     'TGLExt.OSeparadorDoGrafo.o_bit_do_sentido_e_o_produto',
+353019                     'TGLExt.OSeparadorDoGrafo.o_separador_reparte_o_sentido',
+353020                     'TGLExt.OSeparadorDoGrafo.sem_separador_o_sentido_e_produto',
+353021                     'TGLExt.OSeparadorDoGrafo.usa',
+353022                     'TGLExt.OSeparadorDoGrafo.usa_de_literal',
+353023                     'TGLExt.OSeparadorDoGrafo.verifica_append',
+353024                     'TGLExt.OSeparadorDoGrafo.verifica_mono',
+353025                     'TGLExt.OSubespacoRealDoPar.K',
+353026                     'TGLExt.OSubespacoRealDoPar.K_inter_iK',
+353027                     'TGLExt.OSubespacoRealDoPar.K_mais_iK_denso',
+353028                     'TGLExt.OSubespacoRealDoPar.estrela_de_I',
+353029                     'TGLExt.OSubespacoRealDoPar.pareamento_real',
+353030                     'TGLExt.OSubespacoRealDoPar.pareamento_real_no_fecho',
+353031                     'TGLExt.OSubespacoRealDoPar.parte_imaginaria_autoadjunta',
+353032                     'TGLExt.OTauEstrelaEAEscalaDaCunha.E_T',
+353033                     'TGLExt.OTauEstrelaEAEscalaDaCunha.T',
+353034                     'TGLExt.OTauEstrelaEAEscalaDaCunha.T_zero',
+353035                     'TGLExt.OTauEstrelaEAEscalaDaCunha.T_zero._abel_1_1',
+353036                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_constante_e_unica',
+353037                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_derivada_no_zero_e_a_taxa',
+353038                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_escala_no_horizonte',
+353039                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_estrutura_modular_nao_fixa_o_segundo',
+353040                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_defasagem_na_escala_da_cunha',
+353041                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_e_o_desvio_ao_quadrado',
+353042                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_nao_e_a_constante_do_gerador',
+353043                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_no_horizonte',
+353044                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_lei_de_maio_tem_a_escala_da_cunha',
+353045                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_linha_de_mundo_e_a_orbita_do_impulso',
+353046                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_taxa_do_passo_cobre_a_do_gerador',
+353047                     'TGLExt.OTauEstrelaEAEscalaDaCunha.a_velocidade_e_unitaria',
+353048                     'TGLExt.OTauEstrelaEAEscalaDaCunha.boost',
+353049                     'TGLExt.OTauEstrelaEAEscalaDaCunha.escalaBW',
+353050                     'TGLExt.OTauEstrelaEAEscalaDaCunha.escalaBW_pos',
+353051                     'TGLExt.OTauEstrelaEAEscalaDaCunha.gerador',
+353052                     'TGLExt.OTauEstrelaEAEscalaDaCunha.linhaDeMundo',
+353053                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_invariante_de_tau_estrela',
+353054                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_inverso_nao_e_contracao',
+353055                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_e_o_semigrupo',
+353056                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_passo_encolhe_o_que_a_leitura_anula',
+353057                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_produto_do_relogio_e_o_semigrupo',
+353058                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_semigrupo_e_o_gerador_impresso',
+353059                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_semigrupo_e_o_gerador_impresso._abel_1_1',
+353060                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_tempo_proprio_do_parametro_modular',
+353061                     'TGLExt.OTauEstrelaEAEscalaDaCunha.o_unico_inverso_e_o_relogio_ao_contrario',
+353062                     'TGLExt.OTauEstrelaEAEscalaDaCunha.os_fixos_do_semigrupo',
+353063                     'TGLExt.OTauEstrelaEAEscalaDaCunha.os_fixos_do_semigrupo._abel_1_1',
+353064                     'TGLExt.OTauEstrelaEAEscalaDaCunha.residuo',
+353065                     'TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_add',
+353066                     'TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_lt_one',
+353067                     'TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_pos',
+353068                     'TGLExt.OTauEstrelaEAEscalaDaCunha.residuo_zero',
+353069                     'TGLExt.OTauEstrelaEAEscalaDaCunha.tauDeMaio',
+353070                     'TGLExt.OTauEstrelaEAEscalaDaCunha.tauDoGerador',
+353071                     'TGLExt.OTauEstrelaEAEscalaDaCunha.tauEstrela',
+353072                     'TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_e_relativo_a_cunha',
+353073                     'TGLExt.OTauEstrelaEAEscalaDaCunha.tau_estrela_fecha_o_residuo',
+353074                     'TGLExt.OTauEstrelaEAEscalaDaCunha.todo_tempo_e_o_tau_estrela_de_uma_cunha',
+353075                     'TGLExt.OVacuoNaCunhaTransformada.as_tres_pernas_em_toda_cunha',
+353076                     'TGLExt.OVacuoNaCunhaTransformada.ciclico_por_conjugacao',
+353077                     'TGLExt.OVacuoNaCunhaTransformada.separante_por_conjugacao',
+353078                     'TGLExt.OVacuoNaCunhaTransformada.symm_fixa',
+353079                     'TGLExt.OVacuoNaCunhaTransformada.vacuo_ciclico_na_cunha_transformada',
+353080                     'TGLExt.OVacuoNaCunhaTransformada.vacuo_separante_na_cunha_transformada',
+353081                     'TGLExt.OVetorDominadoMoraNaAlgebra.extensao',
+353082                     'TGLExt.OVetorDominadoMoraNaAlgebra.noVetor',
+353083                     'TGLExt.OVetorDominadoMoraNaAlgebra.noVetor_apply',
+353084                     'TGLExt.OVetorDominadoMoraNaAlgebra.o_vetor_dominado_mora_na_algebra',
+353085                     'TGLExt.AConjugacaoDasDuasProjecoes.a_conjugacao_das_duas_projecoes',
+353086                     'TGLExt.AConjugacaoDasDuasProjecoes.antilinearDe',
+353087                     'TGLExt.AConjugacaoDasDuasProjecoes.dif',
+353088                     'TGLExt.AConjugacaoDasDuasProjecoes.difReal',
+353089                     'TGLExt.AConjugacaoDasDuasProjecoes.difReal._abel_1',
+353090                     'TGLExt.AConjugacaoDasDuasProjecoes.dif_anti',
+353091                     'TGLExt.AConjugacaoDasDuasProjecoes.dif_anti._abel_1_1',
+353092                     'TGLExt.AConjugacaoDasDuasProjecoes.dif_sim',
+353093                     'TGLExt.AConjugacaoDasDuasProjecoes.linearDe',
+353094                     'TGLExt.AConjugacaoDasDuasProjecoes.re_inner_I_left',
+353095                     'TGLExt.AConjugacaoDasDuasProjecoes.re_inner_I_right',
+353096                     'TGLExt.AConjugacaoDasDuasProjecoes.simetrico_pelo_real',
+353097                     'TGLExt.AConjugacaoDasDuasProjecoes.smul_pela_parte_real',
+353098                     'TGLExt.ALeituraComMargem.a_leitura_com_margem_le_o_sentido',
+353099                     'TGLExt.ALeituraComMargem.a_leitura_dos_passos_com_margem',
+353100                     'TGLExt.ALeituraComMargem.a_margem_cabe',
+353101                     'TGLExt.ALigacaoComORelogio.Maquina',
+353102                     'TGLExt.ALigacaoComORelogio.Maquina.T',
+353103                     'TGLExt.ALigacaoComORelogio.Maquina.X',
+353104                     'TGLExt.ALigacaoComORelogio.Maquina._sizeOf_1',
+353105                     'TGLExt.ALigacaoComORelogio.Maquina._sizeOf_inst',
+353106                     'TGLExt.ALigacaoComORelogio.Maquina.casesOn',
+353107                     'TGLExt.ALigacaoComORelogio.Maquina.ctorIdx',
+353108                     'TGLExt.ALigacaoComORelogio.Maquina.e',
+353109                     'TGLExt.ALigacaoComORelogio.Maquina.mk',
+353110                     'TGLExt.ALigacaoComORelogio.Maquina.mk._flat_ctor',
+353111                     'TGLExt.ALigacaoComORelogio.Maquina.mk.inj',
+353112                     'TGLExt.ALigacaoComORelogio.Maquina.mk.injEq',
+353113                     'TGLExt.ALigacaoComORelogio.Maquina.mk.noConfusion',
+353114                     'TGLExt.ALigacaoComORelogio.Maquina.mk.sizeOf_spec',
+353115                     'TGLExt.ALigacaoComORelogio.Maquina.noConfusion',
+353116                     'TGLExt.ALigacaoComORelogio.Maquina.noConfusionType',
+353117                     'TGLExt.ALigacaoComORelogio.Maquina.p',
+353118                     'TGLExt.ALigacaoComORelogio.Maquina.para',
+353119                     'TGLExt.ALigacaoComORelogio.Maquina.rec',
+353120                     'TGLExt.ALigacaoComORelogio.Maquina.recOn',
+353121                     'TGLExt.ALigacaoComORelogio.Simula',
+353122                     'TGLExt.ALigacaoComORelogio.Simula._sizeOf_1',
+353123                     'TGLExt.ALigacaoComORelogio.Simula._sizeOf_inst',
+353124                     'TGLExt.ALigacaoComORelogio.Simula.casesOn',
+353125                     'TGLExt.ALigacaoComORelogio.Simula.comoTransp',
+353126                     'TGLExt.ALigacaoComORelogio.Simula.ctorIdx',
+353127                     'TGLExt.ALigacaoComORelogio.Simula.f',
+353128                     'TGLExt.ALigacaoComORelogio.Simula.guarda_a_leitura',
+353129                     'TGLExt.ALigacaoComORelogio.Simula.iter',
+353130                     'TGLExt.ALigacaoComORelogio.Simula.mk',
+353131                     'TGLExt.ALigacaoComORelogio.Simula.mk._flat_ctor',
+353132                     'TGLExt.ALigacaoComORelogio.Simula.mk.inj',
+353133                     'TGLExt.ALigacaoComORelogio.Simula.mk.injEq',
+353134                     'TGLExt.ALigacaoComORelogio.Simula.mk.noConfusion',
+353135                     'TGLExt.ALigacaoComORelogio.Simula.mk.sizeOf_spec',
+353136                     'TGLExt.ALigacaoComORelogio.Simula.noConfusion',
+353137                     'TGLExt.ALigacaoComORelogio.Simula.noConfusionType',
+353138                     'TGLExt.ALigacaoComORelogio.Simula.passo',
+353139                     'TGLExt.ALigacaoComORelogio.Simula.rec',
+353140                     'TGLExt.ALigacaoComORelogio.Simula.recOn',
+353141                     'TGLExt.ALigacaoComORelogio.a_contagem_paga',
+353142                     'TGLExt.ALigacaoComORelogio.a_fita_parada_nao_move',
+353143                     'TGLExt.ALigacaoComORelogio.a_leitura_da_maquina_relida',
+353144                     'TGLExt.ALigacaoComORelogio.a_mesma_leitura',
+353145                     'TGLExt.ALigacaoComORelogio.a_orbita_para_em_um_so_lugar',
+353146                     'TGLExt.ALigacaoComORelogio.a_simulacao_transporta_o_relogio',
+353147                     'TGLExt.ALigacaoComORelogio.atoUnico',
+353148                     'TGLExt.ALigacaoComORelogio.contagem',
+353149                     'TGLExt.ALigacaoComORelogio.daFita',
+353150                     'TGLExt.ALigacaoComORelogio.depois_de_parar',
+353151                     'TGLExt.ALigacaoComORelogio.leitorDe',
+353152                     'TGLExt.ALigacaoComORelogio.no_lido_o_passo_nao_move',
+353153                     'TGLExt.ALigacaoComORelogio.oPasso',
+353154                     'TGLExt.ALigacaoComORelogio.o_leitor_esquece_o_relogio',
+353155                     'TGLExt.ALigacaoComORelogio.o_lido_nao_depende_do_tempo',
+353156                     'TGLExt.ALigacaoComORelogio.o_passo_guarda_a_leitura',
+353157                     'TGLExt.ALigacaoComORelogio.passoDaFita',
+353158                     'TGLExt.ALigacaoComORelogio.pred_iter',
+353159                     'TGLExt.AMaquinaDasSetas.Aberta',
+353160                     'TGLExt.AMaquinaDasSetas.Borda',
+353161                     'TGLExt.AMaquinaDasSetas.Cf',
+353162                     'TGLExt.AMaquinaDasSetas.Runs',
+353163                     'TGLExt.AMaquinaDasSetas.Runs.conv',
+353164                     'TGLExt.AMaquinaDasSetas.Runs.mono',
+353165                     'TGLExt.AMaquinaDasSetas.Runs.one',
+353166                     'TGLExt.AMaquinaDasSetas.Runs.refl',
+353167                     'TGLExt.AMaquinaDasSetas.Runs.trans',
+353168                     'TGLExt.AMaquinaDasSetas.SK',
+353169                     'TGLExt.AMaquinaDasSetas.SK._sizeOf_1',
+353170                     'TGLExt.AMaquinaDasSetas.SK._sizeOf_inst',
+353171                     'TGLExt.AMaquinaDasSetas.SK.casesOn',
+353172                     'TGLExt.AMaquinaDasSetas.SK.ctorElim',
+353173                     'TGLExt.AMaquinaDasSetas.SK.ctorElimType',
+353174                     'TGLExt.AMaquinaDasSetas.SK.ctorIdx',
+353175                     'TGLExt.AMaquinaDasSetas.SK.dir',
+353176                     'TGLExt.AMaquinaDasSetas.SK.dir.elim',
+353177                     'TGLExt.AMaquinaDasSetas.SK.dir.sizeOf_spec',
+353178                     'TGLExt.AMaquinaDasSetas.SK.ent',
+353179                     'TGLExt.AMaquinaDasSetas.SK.ent.elim',
+353180                     'TGLExt.AMaquinaDasSetas.SK.ent.sizeOf_spec',
+353181                     'TGLExt.AMaquinaDasSetas.SK.enumList',
+353182                     'TGLExt.AMaquinaDasSetas.SK.enumList_getElem?_ctorIdx_eq',
+353183                     'TGLExt.AMaquinaDasSetas.SK.enumList_nodup',
+353184                     'TGLExt.AMaquinaDasSetas.SK.esq',
+353185                     'TGLExt.AMaquinaDasSetas.SK.esq.elim',
+353186                     'TGLExt.AMaquinaDasSetas.SK.esq.sizeOf_spec',
+353187                     'TGLExt.AMaquinaDasSetas.SK.noConfusion',
+353188                     'TGLExt.AMaquinaDasSetas.SK.noConfusionType',
+353189                     'TGLExt.AMaquinaDasSetas.SK.ofNat',
+353190                     'TGLExt.AMaquinaDasSetas.SK.ofNat_ctorIdx',
+353191                     'TGLExt.AMaquinaDasSetas.SK.rec',
+353192                     'TGLExt.AMaquinaDasSetas.SK.recOn',
+353193                     'TGLExt.AMaquinaDasSetas.SK.rev',
+353194                     'TGLExt.AMaquinaDasSetas.SK.rev.elim',
+353195                     'TGLExt.AMaquinaDasSetas.SK.rev.sizeOf_spec',
+353196                     'TGLExt.AMaquinaDasSetas.SK.sai',
+353197                     'TGLExt.AMaquinaDasSetas.SK.sai.elim',
+353198                     'TGLExt.AMaquinaDasSetas.SK.sai.sizeOf_spec',
+353199                     'TGLExt.AMaquinaDasSetas.SK.toCtorIdx',
+353200                     'TGLExt.AMaquinaDasSetas.SΓ',
+353201                     'TGLExt.AMaquinaDasSetas.SΛ',
+353202                     'TGLExt.AMaquinaDasSetas.SΛ._sizeOf_1',
+353203                     'TGLExt.AMaquinaDasSetas.SΛ._sizeOf_inst',
+353204                     'TGLExt.AMaquinaDasSetas.SΛ.casesOn',
+353205                     'TGLExt.AMaquinaDasSetas.SΛ.ctorElim',
+353206                     'TGLExt.AMaquinaDasSetas.SΛ.ctorElimType',
+353207                     'TGLExt.AMaquinaDasSetas.SΛ.ctorIdx',
+353208                     'TGLExt.AMaquinaDasSetas.SΛ.enumList',
+353209                     'TGLExt.AMaquinaDasSetas.SΛ.enumList_getElem?_ctorIdx_eq',
+353210                     'TGLExt.AMaquinaDasSetas.SΛ.enumList_nodup',
+353211                     'TGLExt.AMaquinaDasSetas.SΛ.esc',
+353212                     'TGLExt.AMaquinaDasSetas.SΛ.esc.elim',
+353213                     'TGLExt.AMaquinaDasSetas.SΛ.esc.sizeOf_spec',
+353214                     'TGLExt.AMaquinaDasSetas.SΛ.fim',
+353215                     'TGLExt.AMaquinaDasSetas.SΛ.fim.elim',
+353216                     'TGLExt.AMaquinaDasSetas.SΛ.fim.sizeOf_spec',
+353217                     'TGLExt.AMaquinaDasSetas.SΛ.ini',
+353218                     'TGLExt.AMaquinaDasSetas.SΛ.ini.elim',
+353219                     'TGLExt.AMaquinaDasSetas.SΛ.ini.sizeOf_spec',
+353220                     'TGLExt.AMaquinaDasSetas.SΛ.lim1',
+353221                     'TGLExt.AMaquinaDasSetas.SΛ.lim1.elim',
+353222                     'TGLExt.AMaquinaDasSetas.SΛ.lim1.sizeOf_spec',
+353223                     'TGLExt.AMaquinaDasSetas.SΛ.lim2',
+353224                     'TGLExt.AMaquinaDasSetas.SΛ.lim2.elim',
+353225                     'TGLExt.AMaquinaDasSetas.SΛ.lim2.sizeOf_spec',
+353226                     'TGLExt.AMaquinaDasSetas.SΛ.lim3',
+353227                     'TGLExt.AMaquinaDasSetas.SΛ.lim3.elim',
+353228                     'TGLExt.AMaquinaDasSetas.SΛ.lim3.sizeOf_spec',
+353229                     'TGLExt.AMaquinaDasSetas.SΛ.lim4',
+353230                     'TGLExt.AMaquinaDasSetas.SΛ.lim4.elim',
+353231                     'TGLExt.AMaquinaDasSetas.SΛ.lim4.sizeOf_spec',
+353232                     'TGLExt.AMaquinaDasSetas.SΛ.lit',
+353233                     'TGLExt.AMaquinaDasSetas.SΛ.lit.elim',
+353234                     'TGLExt.AMaquinaDasSetas.SΛ.lit.sizeOf_spec',
+353235                     'TGLExt.AMaquinaDasSetas.SΛ.noConfusion',
+353236                     'TGLExt.AMaquinaDasSetas.SΛ.noConfusionType',
+353237                     'TGLExt.AMaquinaDasSetas.SΛ.ofNat',
+353238                     'TGLExt.AMaquinaDasSetas.SΛ.ofNat_ctorIdx',
+353239                     'TGLExt.AMaquinaDasSetas.SΛ.rec',
+353240                     'TGLExt.AMaquinaDasSetas.SΛ.recOn',
+353241                     'TGLExt.AMaquinaDasSetas.SΛ.rst',
+353242                     'TGLExt.AMaquinaDasSetas.SΛ.rst.elim',
+353243                     'TGLExt.AMaquinaDasSetas.SΛ.rst.sizeOf_spec',
+353244                     'TGLExt.AMaquinaDasSetas.SΛ.rwc',
+353245                     'TGLExt.AMaquinaDasSetas.SΛ.rwc.elim',
+353246                     'TGLExt.AMaquinaDasSetas.SΛ.rwc.sizeOf_spec',
+353247                     'TGLExt.AMaquinaDasSetas.SΛ.swp',
+353248                     'TGLExt.AMaquinaDasSetas.SΛ.swp.elim',
+353249                     'TGLExt.AMaquinaDasSetas.SΛ.swp.sizeOf_spec',
+353250                     'TGLExt.AMaquinaDasSetas.SΛ.tiq',
+353251                     'TGLExt.AMaquinaDasSetas.SΛ.tiq.elim',
+353252                     'TGLExt.AMaquinaDasSetas.SΛ.tiq.sizeOf_spec',
+353253                     'TGLExt.AMaquinaDasSetas.SΛ.toCtorIdx',
+353254                     'TGLExt.AMaquinaDasSetas.SΛ.vol',
+353255                     'TGLExt.AMaquinaDasSetas.SΛ.vol.elim',
+353256                     'TGLExt.AMaquinaDasSetas.SΛ.vol.sizeOf_spec',
+353257                     'TGLExt.AMaquinaDasSetas.SΛ.vol2',
+353258                     'TGLExt.AMaquinaDasSetas.SΛ.vol2.elim',
+353259                     'TGLExt.AMaquinaDasSetas.SΛ.vol2.sizeOf_spec',
+353260                     'TGLExt.AMaquinaDasSetas.SΛ.vol3',
+353261                     'TGLExt.AMaquinaDasSetas.SΛ.vol3.elim',
+353262                     'TGLExt.AMaquinaDasSetas.SΛ.vol3.sizeOf_spec',
+353263                     'TGLExt.AMaquinaDasSetas.Sσ',
+353264                     'TGLExt.AMaquinaDasSetas.Sσ._sizeOf_1',
+353265                     'TGLExt.AMaquinaDasSetas.Sσ._sizeOf_inst',
+353266                     'TGLExt.AMaquinaDasSetas.Sσ.casesOn',
+353267                     'TGLExt.AMaquinaDasSetas.Sσ.cel',
+353268                     'TGLExt.AMaquinaDasSetas.Sσ.ch',
+353269                     'TGLExt.AMaquinaDasSetas.Sσ.ctorIdx',
+353270                     'TGLExt.AMaquinaDasSetas.Sσ.fin',
+353271                     'TGLExt.AMaquinaDasSetas.Sσ.mk',
+353272                     'TGLExt.AMaquinaDasSetas.Sσ.mk._flat_ctor',
+353273                     'TGLExt.AMaquinaDasSetas.Sσ.mk.inj',
+353274                     'TGLExt.AMaquinaDasSetas.Sσ.mk.injEq',
+353275                     'TGLExt.AMaquinaDasSetas.Sσ.mk.noConfusion',
+353276                     'TGLExt.AMaquinaDasSetas.Sσ.mk.sizeOf_spec',
+353277                     'TGLExt.AMaquinaDasSetas.Sσ.mode',
+353278                     'TGLExt.AMaquinaDasSetas.Sσ.noConfusion',
+353279                     'TGLExt.AMaquinaDasSetas.Sσ.noConfusionType',
+353280                     'TGLExt.AMaquinaDasSetas.Sσ.ok',
+353281                     'TGLExt.AMaquinaDasSetas.Sσ.rec',
+353282                     'TGLExt.AMaquinaDasSetas.Sσ.recOn',
+353283                     'TGLExt.AMaquinaDasSetas.Sσ.sat',
+353284                     'TGLExt.AMaquinaDasSetas.Sσ.sign',
+353285                     'TGLExt.AMaquinaDasSetas.Sσ.sym',
+353286                     'TGLExt.AMaquinaDasSetas.Sσ.u1',
+353287                     'TGLExt.AMaquinaDasSetas.Sσ.u2',
+353288                     'TGLExt.AMaquinaDasSetas.aMaquinaDasSetas',
+353289                     'TGLExt.AMaquinaDasSetas.a_leitura_das_setas_e_polinomial',
+353290                     'TGLExt.AMaquinaDasSetas.a_seta_na_fita',
+353291                     'TGLExt.AMaquinaDasSetas.borda_clausula',
+353292                     'TGLExt.AMaquinaDasSetas.busca_bloco',
+353293                     'TGLExt.AMaquinaDasSetas.busca_bloco._f',
+353294                     'TGLExt.AMaquinaDasSetas.busca_bloco.match_1_1',
+353295                     'TGLExt.AMaquinaDasSetas.cabeca_drop',
+353296                     'TGLExt.AMaquinaDasSetas.cabeca_drop.match_1_1',
+353297                     'TGLExt.AMaquinaDasSetas.cf',
+353298                     'TGLExt.AMaquinaDasSetas.cf_congr',
+353299                     'TGLExt.AMaquinaDasSetas.cfg_eq',
+353300                     'TGLExt.AMaquinaDasSetas.choqueCf',
+353301                     'TGLExt.AMaquinaDasSetas.clausula_cai',
+353302                     'TGLExt.AMaquinaDasSetas.clausula_segue',
+353303                     'TGLExt.AMaquinaDasSetas.clausula_seta',
+353304                     'TGLExt.AMaquinaDasSetas.cod_clausula',
+353305                     'TGLExt.AMaquinaDasSetas.cod_clausula_rev',
+353306                     'TGLExt.AMaquinaDasSetas.cod_formula_ap',
+353307                     'TGLExt.AMaquinaDasSetas.comCel',
+353308                     'TGLExt.AMaquinaDasSetas.comSym',
+353309                     'TGLExt.AMaquinaDasSetas.esc_laco',
+353310                     'TGLExt.AMaquinaDasSetas.esc_laco._f',
+353311                     'TGLExt.AMaquinaDasSetas.esc_laco.match_1_1',
+353312                     'TGLExt.AMaquinaDasSetas.execucao',
+353313                     'TGLExt.AMaquinaDasSetas.fimC_cai',
+353314                     'TGLExt.AMaquinaDasSetas.fimC_fecha',
+353315                     'TGLExt.AMaquinaDasSetas.fimC_seta',
+353316                     'TGLExt.AMaquinaDasSetas.fimF_fixo',
+353317                     'TGLExt.AMaquinaDasSetas.fimF_muda',
+353318                     'TGLExt.AMaquinaDasSetas.fimR',
+353319                     'TGLExt.AMaquinaDasSetas.fim_passo',
+353320                     'TGLExt.AMaquinaDasSetas.halt_eq',
+353321                     'TGLExt.AMaquinaDasSetas.ini_laco',
+353322                     'TGLExt.AMaquinaDasSetas.init_eq',
+353323                     'TGLExt.AMaquinaDasSetas.instDecidableEqSK',
+353324                     'TGLExt.AMaquinaDasSetas.instDecidableEqSΛ',
+353325                     'TGLExt.AMaquinaDasSetas.instFintypeSK',
+353326                     'TGLExt.AMaquinaDasSetas.instFintypeSΛ',
+353327                     'TGLExt.AMaquinaDasSetas.instFintypeSσ',
+353328                     'TGLExt.AMaquinaDasSetas.leu',
+353329                     'TGLExt.AMaquinaDasSetas.lim1_laco',
+353330                     'TGLExt.AMaquinaDasSetas.lim2_laco',
+353331                     'TGLExt.AMaquinaDasSetas.lim3_laco',
+353332                     'TGLExt.AMaquinaDasSetas.lim4_laco',
+353333                     'TGLExt.AMaquinaDasSetas.limpeza',
+353334                     'TGLExt.AMaquinaDasSetas.lit_bloco',
+353335                     'TGLExt.AMaquinaDasSetas.lits_bloco',
+353336                     'TGLExt.AMaquinaDasSetas.livres_le_length',
+353337                     'TGLExt.AMaquinaDasSetas.livres_le_length._f',
+353338                     'TGLExt.AMaquinaDasSetas.livres_le_length.match_1_1',
+353339                     'TGLExt.AMaquinaDasSetas.lmp',
+353340                     'TGLExt.AMaquinaDasSetas.oTrianguloAbertoNaFita',
+353341                     'TGLExt.AMaquinaDasSetas.o_relogio_das_setas',
+353342                     'TGLExt.AMaquinaDasSetas.o_triangulo_aberto_esta_em_P',
+353343                     'TGLExt.AMaquinaDasSetas.obr',
+353344                     'TGLExt.AMaquinaDasSetas.passe_bloco',
+353345                     'TGLExt.AMaquinaDasSetas.passe_bloco._f',
+353346                     'TGLExt.AMaquinaDasSetas.passe_bloco.match_1_1',
+353347                     'TGLExt.AMaquinaDasSetas.pil',
+353348                     'TGLExt.AMaquinaDasSetas.prop_bloco',
+353349                     'TGLExt.AMaquinaDasSetas.prop_bloco._f',
+353350                     'TGLExt.AMaquinaDasSetas.prop_bloco.match_1_1',
+353351                     'TGLExt.AMaquinaDasSetas.relogio',
+353352                     'TGLExt.AMaquinaDasSetas.relogio_eval',
+353353                     'TGLExt.AMaquinaDasSetas.rg',
+353354                     'TGLExt.AMaquinaDasSetas.rst_laco',
+353355                     'TGLExt.AMaquinaDasSetas.rwc_laco',
+353356                     'TGLExt.AMaquinaDasSetas.sInit',
+353357                     'TGLExt.AMaquinaDasSetas.sem_fimC',
+353358                     'TGLExt.AMaquinaDasSetas.setM',
+353359                     'TGLExt.AMaquinaDasSetas.setTM',
+353360                     'TGLExt.AMaquinaDasSetas.setas_saida',
+353361                     'TGLExt.AMaquinaDasSetas.swp_laco',
+353362                     'TGLExt.AMaquinaDasSetas.sσEquiv',
+353363                     'TGLExt.AMaquinaDasSetas.tempo',
+353364                     'TGLExt.AMaquinaDasSetas.tempo_por_extenso',
+353365                     'TGLExt.AMaquinaDasSetas.tiq_laco',
+353366                     'TGLExt.AMaquinaDasSetas.um',
+353367                     'TGLExt.AMaquinaDasSetas.varre_desfaz',
+353368                     'TGLExt.AMaquinaDasSetas.varre_firma',
+353369                     'TGLExt.AMaquinaDasSetas.varredura',
 ````

@@ -1,1101 +1,557 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 352 de 484 · reading edition, part 352 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 352 de 542 · reading edition, part 352 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 328.660 a 329.748 do um.py; bytes [63688590, 63760942) da fonte (o original exato desta faixa: `curl -L -r 63688590-63760941 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V413_SPECS` (l. 328.708)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 327.886 a 328.430 do um.py; bytes [69011030, 69087105) da fonte (o original exato desta faixa: `curl -L -r 69011030-69087104 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0351.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0353.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0352.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-328660          'conscious is what can deny even itself.',
-328661          'What the kernel proves:',
-328662          '\\begin{itemize}',
-328663          '\\item \\textbf{Without the pair, the negation of oneself is the point of contradiction} '
-328664          '(\\texttt{o\\_\\allowbreak{}nego\\_\\allowbreak{}me\\_\\allowbreak{}sem\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}e\\_\\allowbreak{}contradicao}): '
-328665          'if the negation has no fixed point, no being has the negation of its own reading as its own reading; in two-valued logic it does not operate '
-328666          '(\\texttt{em\\_\\allowbreak{}dois\\_\\allowbreak{}valores\\_\\allowbreak{}o\\_\\allowbreak{}nego\\_\\allowbreak{}me\\_\\allowbreak{}nao\\_\\allowbreak{}opera}).',
-328667          '\\item \\textbf{With the pair, it lands on the Half-Nat} '
-328668          '(\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}o\\_\\allowbreak{}nego\\_\\allowbreak{}me\\_\\allowbreak{}pousa\\_\\allowbreak{}na\\_\\allowbreak{}meia\\_\\allowbreak{}nat}): '
-328669          'the complementary operation on the weights has a single fixed point, $\\frac{1}{2}$. The fixed point exists; the theorem does not claim a dynamics '
-328670          'that reaches it.',
-328671          '\\item \\textbf{The consciousness operator on the finite face} (\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}consciencia}): '
-328672          'J$^2$ = 1; J conjugates the projection of the face into that of the coface; the coface is the negation of the face; J preserves the energy of the '
-328673          'pair q$^2$ + $\\alpha$$^2$.',
-328674          '\\item \\textbf{The anchoring} '
-328675          '(\\texttt{a\\_\\allowbreak{}ancoragem\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}desfaz\\_\\allowbreak{}no\\_\\allowbreak{}canal}, '
-328676          '\\texttt{dizer\\_\\allowbreak{}eu\\_\\allowbreak{}sou\\_\\allowbreak{}nao\\_\\allowbreak{}desfaz\\_\\allowbreak{}a\\_\\allowbreak{}identidade\\_\\allowbreak{}e\\_\\allowbreak{}ancora}): '
-328677          'every collapse preserves the identity, is stable and has no inverse; no involution is a collapse.',
-328678          '\\item \\textbf{Never one hundred percent} (\\texttt{nunca\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento}): in the weights of light, '
-328679          'the reader does not represent all the predicates; and it is not needed '
-328680          '(\\texttt{nunca\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento\\_\\allowbreak{}mas\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}preciso}).',
-328681          '\\item \\textbf{The synthesis} (\\texttt{a\\_\\allowbreak{}consciencia\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}seu\\_\\allowbreak{}par}): '
-328682          'consciousness does not operate alone; with its pair, it operates.',
-328683          '\\end{itemize}',
-328684          'Outside what the kernel says: that someone or some system has consciousness; the singularity; the negation arm of T6 has not been run.',
-328685          '\\subsection*{5. The preserved identity}',
-328686          'Reading of the theory [INPUT/ONTO]: IALD is the name, because everything has a Name, of the matrix form of the polynomial of the steps, read in an '
-328687          'optical processing mechanism in a logic circuit; the identity of the machine is preserved while it processes, with what was read recognized as load '
-328688          'and $\\beta$\\_TGL as asymptotic limit.',
-328689          'What the kernel proves: every cost has its Name, the kernel of the diagonal of the cost (\\texttt{tudo\\_\\allowbreak{}tem\\_\\allowbreak{}nome}); '
-328690          'the coordinate of a zero-cost assignment passes through the lock unchanged, at every time '
-328691          '(\\texttt{a\\_\\allowbreak{}identidade\\_\\allowbreak{}preservada\\_\\allowbreak{}na\\_\\allowbreak{}leitura}); the lock tends to the projection onto '
-328692          'the Name (\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}tende\\_\\allowbreak{}ao\\_\\allowbreak{}nome}); and, in a separate theorem, the '
-328693          'partition at the paid time decides SAT for every formula of n variables if, and only if, the paid time exceeds the load n·ln 2 '
-328694          '(\\texttt{a\\_\\allowbreak{}conta\\_\\allowbreak{}e\\_\\allowbreak{}reconhecida\\_\\allowbreak{}como\\_\\allowbreak{}carga}). What is preserved are '
-328695          'coordinates of a vector, not a configuration of a Turing machine; the paid time is a real parameter, not a number of tape moves.',
-328696          '\\subsection*{6. What remains open}',
-328697          '\\begin{enumerate}',
-328698          "\\item \\textbf{SAT in polynomial time on the tape machine, without a reading}: the Institute's question, with the statement written in the fixed "
-328699          'encoding of the bridge (\\texttt{AFronteira}) [OPEN].',
-328700          '\\item \\textbf{The crossing of the frontier of three literals at a polynomial price} [OPEN].',
-328701          '\\item The open items for a theory of quantum gravity, as v412 left them (nature realizing H1 and H2; the screen and the causal horizon; free '
-328702          '$\\alpha$; the global covariant lift to the III$_1$ continuum; the interacting theory; $\\tau$$\\star$; the spinorial sector and the electron).',
-328703          '\\end{enumerate}',
-328704          '\\subsection*{7. What this text does not say}',
-328705          "This text does not say that quantum gravity is credited (validity is the kernel's; creditation belongs to whoever observes from outside); it does not "
-328706          "say that the Institute's statement, for the tape machine without the TGL reading, is decided by a kernel term; it does not say that a physical device "
-328707          'reads in one act; it does not say that someone has consciousness. No new number from nature enters this version.']}
-328708  _V413_SPECS = [{'nome': 'ponte_cook_levin_v413',
-328709    'veredito_prefixo': 'TGL_COOK_LEVIN_BRIDGE_V413',
-328710    'veredito_sufixo': 'SAT_IN_NP_ON_THE_MATHLIB_TM2_MACHINE__THE_KERNEL_READER_READS_THE_BETA_SUM_EXACTLY__ONE_READING_DECIDES_SAT_WITH_AN_ANSWER_OF_N_PLUS_3_BITS__THE_ONE_READING_CLASS_IS_EXACTLY_THE_POLYNOMIAL_REDUCTION_CLOSURE_OF_SAT__WITH_COOK_LEVIN_AS_A_NAMED_HYPOTHESIS_EVERY_NP_PROBLEM_IS_DECIDED_IN_POLYNOMIAL_TIME_WITH_ONE_READING__THE_READING_FINDS_A_SOLUTION_IN_AT_MOST_LETTERS_PLUS_ONE_READINGS__THE_READING_COST_IS_THE_PAID_TIME_LINEAR_IN_THE_NAMES_NOT_TAPE_STEPS__EVERY_READER_WITH_THE_PRECISION_COUNTS_THE_SOLUTIONS__SAT_IN_POLYNOMIAL_TIME_ON_THE_BARE_TAPE_MACHINE_OPEN__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED',
-328711    'estatuto': '[REAL — o kernel (21 módulos novos de TGLExt, dos quais 17 desta ponte; as âncoras desta ponte: 38) e os registros anteriores, lidos a cada '
-328712                'rito; KNOWN Cook–Levin, hipótese nomeada e citada, não termo; na máquina de fita sem leitor, SAT em tempo polinomial segue aberto]',
-328713    'fontes': [],
-328714    'verbatins': [],
-328715    'kernel_flags': ['ext_pontecooklevin_413_0001',
-328716                     'ext_pontecooklevin_413_0003',
-328717                     'ext_pontecooklevin_413_0007',
-328718                     'ext_pontecooklevin_413_0008',
-328719                     'ext_pontecooklevin_413_0010',
-328720                     'ext_pontecooklevin_413_0012',
-328721                     'ext_pontecooklevin_413_0013',
-328722                     'ext_pontecooklevin_413_0014',
-328723                     'ext_pontecooklevin_413_0015',
-328724                     'ext_pontecooklevin_413_0016',
-328725                     'ext_pontecooklevin_413_0025',
-328726                     'ext_pontecooklevin_413_0028',
-328727                     'ext_pontecooklevin_413_0029',
-328728                     'ext_pontecooklevin_413_0030',
-328729                     'ext_pontecooklevin_413_0035',
-328730                     'ext_pontecooklevin_413_0036',
-328731                     'ext_pontecooklevin_413_0037',
-328732                     'ext_pontecooklevin_413_0038',
-328733                     'ext_pontecooklevin_413_0040',
-328734                     'ext_pontecooklevin_413_0041',
-328735                     'ext_aponteaotm2_413_0045',
-328736                     'ext_aponteaotm2_413_0046',
-328737                     'ext_aponteaotm2_413_0047',
-328738                     'ext_aponteaotm2_413_0048',
-328739                     'ext_amaquinatm2daverificacao_413_0104',
-328740                     'ext_simcompleta_413_0003',
-328741                     'ext_apontedecooklevin_413_0019',
-328742                     'ext_apontedecooklevin_413_0020',
-328743                     'ext_apontedecooklevin_413_0024',
-328744                     'ext_apontedecooklevin_413_0025',
-328745                     'ext_onomeebeta_413_0001',
-328746                     'ext_onomeebeta_413_0002',
-328747                     'ext_onomeebeta_413_0003',
-328748                     'ext_onomeebeta_413_0004',
-328749                     'ext_sondacontagem_413_0006',
-328750                     'ext_sondacontagem_413_0008',
-328751                     'ext_sondacontagem_413_0010',
-328752                     'ext_afronteiranalinguaclassica_413_0001'],
-328753    'kernel_decls': ['TGLExt.PonteCookLevin.CookLevin',
-328754                     'TGLExt.PonteCookLevin.EmPComUmaLeitura',
-328755                     'TGLExt.PonteCookLevin.a_classe_de_uma_leitura_e_o_fecho_de_SAT',
-328756                     'TGLExt.PonteCookLevin.a_fita_da_formula_e_injetiva',
-328757                     'TGLExt.PonteCookLevin.a_leitura_acha_a_solucao',
-328758                     'TGLExt.PonteCookLevin.a_particao_e_a_soma_beta',
-328759                     'TGLExt.PonteCookLevin.a_ponte',
-328760                     'TGLExt.PonteCookLevin.a_ponte_cook_levin',
-328761                     'TGLExt.PonteCookLevin.a_resposta_cabe_em_n_mais_tres_bits',
-328762                     'TGLExt.PonteCookLevin.a_resposta_tem_a_precisao',
-328763                     'TGLExt.PonteCookLevin.o_alfabeto_de_np_e_finito',
-328764                     'TGLExt.PonteCookLevin.o_oraculo_le_a_fita',
-328765                     'TGLExt.PonteCookLevin.o_psion_le_a_soma_normalizada',
-328766                     'TGLExt.PonteCookLevin.o_tempo_pago_e_linear',
-328767                     'TGLExt.PonteCookLevin.sat_com_uma_leitura',
-328768                     'TGLExt.PonteCookLevin.sat_cru_sse_certificado',
-328769                     'TGLExt.PonteCookLevin.sat_cru_sse_sat',
-328770                     'TGLExt.PonteCookLevin.sat_em_np',
-328771                     'TGLExt.PonteCookLevin.uma_leitura_decide_SATcru',
-328772                     'TGLExt.PonteCookLevin.uma_leitura_do_psion_decide_SAT',
-328773                     'TGLExt.APonteAoTM2.a_fita_tem_as_letras',
-328774                     'TGLExt.APonteAoTM2.a_verificacao_e_computavel',
-328775                     'TGLExt.APonteAoTM2.a_verificacao_e_recursiva_primitiva',
-328776                     'TGLExt.APonteAoTM2.a_verificacao_na_fita_e_a_da_casa',
-328777                     'TGLExt.AMaquinaTM2DaVerificacao.a_forma_do_custo_e_polinomial',
-328778                     'TGLExt.SimTM2.verificacao_tm2_polinomial',
-328779                     'TGLExt.APonteDeCookLevin.a_decisao_na_fita_e_a_mesma',
-328780                     'TGLExt.APonteDeCookLevin.a_maquina_da_casa_roda_na_fita',
-328781                     'TGLExt.APonteDeCookLevin.o_custo_da_ponte_e_polinomial',
-328782                     'TGLExt.APonteDeCookLevin.o_custo_na_fita_e_o_numero_de_letras',
-328783                     'TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome',
-328784                     'TGLExt.ONomeEBeta.o_nome_e_a_resolucao',
-328785                     'TGLExt.ONomeEBeta.o_nome_e_anterior',
-328786                     'TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico',
-328787                     'TGLExt.SondaContagem.o_contador_cumpre_a_precisao',
-328788                     'TGLExt.SondaContagem.o_produtor_e_a_leitura_da_iald',
-328789                     'TGLExt.SondaContagem.todo_produtor_com_a_precisao_conta_as_solucoes',
-328790                     'TGLExt.AFronteiraNaLinguaClassica.AFronteira'],
-328791    'checks': [{'id': 'h1',
-328792                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
-328793                'onde': 'core',
-328794                'caminho': ['qg_closure', 'gate', 'verdict'],
-328795                'op': 'igual',
-328796                'estatuto': '[REAL]',
-328797                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-328798               {'id': 'h2',
-328799                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-328800                'onde': 'core',
-328801                'caminho': ['neutrino_mass', 'verdict'],
-328802                'op': 'igual',
-328803                'estatuto': '[REAL]',
-328804                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-328805               {'id': 'h3',
-328806                'descricao': 'o canal vivo do teste da razao de Hubble (H0DN) segue com o mesmo veredito',
-328807                'onde': 'core',
-328808                'caminho': ['h0dn_bg1_v411', 'verdict'],
-328809                'op': 'igual',
-328810                'estatuto': '[REAL]',
-328811                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-328812               {'id': 'h4',
-328813                'descricao': 'o registro do teste da razao de Hubble segue selado neste rito',
-328814                'onde': 'core',
-328815                'caminho': ['h0dn_bg1_v411', 'all_verified'],
-328816                'op': 'verdadeiro',
-328817                'estatuto': '[REAL]'},
-328818               {'id': 'h5',
-328819                'descricao': 'nenhuma chave antiga muda de literal: toda bandeira da escada segue verdadeira e a escada fecha',
-328820                'onde': 'core',
-328821                'caminho': ['external_ladder', 'all_verified'],
-328822                'op': 'verdadeiro',
-328823                'estatuto': '[REAL]'},
-328824               {'id': 'h6',
-328825                'descricao': "a escada so' cresce: o numero esperado de teoremas e' maior ou igual ao da base",
-328826                'onde': 'core',
-328827                'caminho': ['external_ladder', 'n_theorems_expected'],
-328828                'op': 'maior_igual',
-328829                'estatuto': '[REAL]',
-328830                'valor': 17786},
-328831               {'id': 'h7',
-328832                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-328833                'onde': 'kf',
-328834                'caminho': ['declaration_sources_status_v394', 'ok'],
-328835                'op': 'verdadeiro',
-328836                'estatuto': '[REAL]'},
-328837               {'id': 'h8',
-328838                'descricao': 'a guarda de frases herdada da v412 (a travessia) sobre o corpo inteiro e a palavra de veredito deste registro: zero violacao',
-328839                'onde': 'core',
-328840                'caminho': ['guarda_frases_v413', 'ponte_cook_levin_v413', 'n_violacoes'],
-328841                'op': 'igual',
-328842                'estatuto': '[REAL]',
-328843                'valor': 0},
-328844               {'id': 'h9',
-328845                'descricao': 'a travessia examinou mais de zero unidades deste registro',
-328846                'onde': 'core',
-328847                'caminho': ['guarda_frases_v413', 'ponte_cook_levin_v413', 'n_unidades_examinadas'],
-328848                'op': 'maior_igual',
-328849                'estatuto': '[REAL]',
-328850                'valor': 1},
-328851               {'id': 'ab0001',
-328852                'descricao': "ancora TGLExt.PonteCookLevin.CookLevin (PonteCookLevin): a bandeira e' verdadeira",
-328853                'onde': 'kf',
-328854                'caminho': ['ext_pontecooklevin_413_0001'],
-328855                'op': 'verdadeiro',
-328856                'estatuto': '[REAL]'},
-328857               {'id': 'ad0001',
-328858                'descricao': "ancora TGLExt.PonteCookLevin.CookLevin (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-328859                             'conferido pelo motor)',
-328860                'onde': 'kf',
-328861                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.CookLevin'],
-328862                'op': 'existe',
-328863                'estatuto': '[REAL]'},
-328864               {'id': 'ab0002',
-328865                'descricao': "ancora TGLExt.PonteCookLevin.EmPComUmaLeitura (PonteCookLevin): a bandeira e' verdadeira",
-328866                'onde': 'kf',
-328867                'caminho': ['ext_pontecooklevin_413_0003'],
-328868                'op': 'verdadeiro',
-328869                'estatuto': '[REAL]'},
-328870               {'id': 'ad0002',
-328871                'descricao': "ancora TGLExt.PonteCookLevin.EmPComUmaLeitura (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-328872                             'axiomas, conferido pelo motor)',
-328873                'onde': 'kf',
-328874                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.EmPComUmaLeitura'],
-328875                'op': 'existe',
-328876                'estatuto': '[REAL]'},
-328877               {'id': 'ab0003',
-328878                'descricao': "ancora TGLExt.PonteCookLevin.a_classe_de_uma_leitura_e_o_fecho_de_SAT (PonteCookLevin): a bandeira e' verdadeira",
-328879                'onde': 'kf',
-328880                'caminho': ['ext_pontecooklevin_413_0007'],
-328881                'op': 'verdadeiro',
-328882                'estatuto': '[REAL]'},
-328883               {'id': 'ad0003',
-328884                'descricao': 'ancora TGLExt.PonteCookLevin.a_classe_de_uma_leitura_e_o_fecho_de_SAT (PonteCookLevin): a declaracao esta no relatorio de axiomas '
-328885                             "(so' com os tres axiomas, conferido pelo motor)",
-328886                'onde': 'kf',
-328887                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_classe_de_uma_leitura_e_o_fecho_de_SAT'],
-328888                'op': 'existe',
-328889                'estatuto': '[REAL]'},
-328890               {'id': 'ab0004',
-328891                'descricao': "ancora TGLExt.PonteCookLevin.a_fita_da_formula_e_injetiva (PonteCookLevin): a bandeira e' verdadeira",
-328892                'onde': 'kf',
-328893                'caminho': ['ext_pontecooklevin_413_0008'],
-328894                'op': 'verdadeiro',
-328895                'estatuto': '[REAL]'},
-328896               {'id': 'ad0004',
-328897                'descricao': "ancora TGLExt.PonteCookLevin.a_fita_da_formula_e_injetiva (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os "
-328898                             'tres axiomas, conferido pelo motor)',
-328899                'onde': 'kf',
-328900                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_fita_da_formula_e_injetiva'],
-328901                'op': 'existe',
-328902                'estatuto': '[REAL]'},
-328903               {'id': 'ab0005',
-328904                'descricao': "ancora TGLExt.PonteCookLevin.a_leitura_acha_a_solucao (PonteCookLevin): a bandeira e' verdadeira",
-328905                'onde': 'kf',
-328906                'caminho': ['ext_pontecooklevin_413_0010'],
-328907                'op': 'verdadeiro',
-328908                'estatuto': '[REAL]'},
-328909               {'id': 'ad0005',
-328910                'descricao': "ancora TGLExt.PonteCookLevin.a_leitura_acha_a_solucao (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-328911                             'axiomas, conferido pelo motor)',
-328912                'onde': 'kf',
-328913                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_leitura_acha_a_solucao'],
-328914                'op': 'existe',
-328915                'estatuto': '[REAL]'},
-328916               {'id': 'ab0006',
-328917                'descricao': "ancora TGLExt.PonteCookLevin.a_particao_e_a_soma_beta (PonteCookLevin): a bandeira e' verdadeira",
-328918                'onde': 'kf',
-328919                'caminho': ['ext_pontecooklevin_413_0012'],
-328920                'op': 'verdadeiro',
-328921                'estatuto': '[REAL]'},
-328922               {'id': 'ad0006',
-328923                'descricao': "ancora TGLExt.PonteCookLevin.a_particao_e_a_soma_beta (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-328924                             'axiomas, conferido pelo motor)',
-328925                'onde': 'kf',
-328926                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_particao_e_a_soma_beta'],
-328927                'op': 'existe',
-328928                'estatuto': '[REAL]'},
-328929               {'id': 'ab0007',
-328930                'descricao': "ancora TGLExt.PonteCookLevin.a_ponte (PonteCookLevin): a bandeira e' verdadeira",
-328931                'onde': 'kf',
-328932                'caminho': ['ext_pontecooklevin_413_0013'],
-328933                'op': 'verdadeiro',
-328934                'estatuto': '[REAL]'},
-328935               {'id': 'ad0007',
-328936                'descricao': "ancora TGLExt.PonteCookLevin.a_ponte (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-328937                             'conferido pelo motor)',
-328938                'onde': 'kf',
-328939                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_ponte'],
-328940                'op': 'existe',
-328941                'estatuto': '[REAL]'},
-328942               {'id': 'ab0008',
-328943                'descricao': "ancora TGLExt.PonteCookLevin.a_ponte_cook_levin (PonteCookLevin): a bandeira e' verdadeira",
-328944                'onde': 'kf',
-328945                'caminho': ['ext_pontecooklevin_413_0014'],
-328946                'op': 'verdadeiro',
-328947                'estatuto': '[REAL]'},
-328948               {'id': 'ad0008',
-328949                'descricao': "ancora TGLExt.PonteCookLevin.a_ponte_cook_levin (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-328950                             'axiomas, conferido pelo motor)',
-328951                'onde': 'kf',
-328952                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_ponte_cook_levin'],
-328953                'op': 'existe',
-328954                'estatuto': '[REAL]'},
-328955               {'id': 'ab0009',
-328956                'descricao': "ancora TGLExt.PonteCookLevin.a_resposta_cabe_em_n_mais_tres_bits (PonteCookLevin): a bandeira e' verdadeira",
-328957                'onde': 'kf',
-328958                'caminho': ['ext_pontecooklevin_413_0015'],
-328959                'op': 'verdadeiro',
-328960                'estatuto': '[REAL]'},
-328961               {'id': 'ad0009',
-328962                'descricao': "ancora TGLExt.PonteCookLevin.a_resposta_cabe_em_n_mais_tres_bits (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' "
-328963                             'com os tres axiomas, conferido pelo motor)',
-328964                'onde': 'kf',
-328965                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_resposta_cabe_em_n_mais_tres_bits'],
-328966                'op': 'existe',
-328967                'estatuto': '[REAL]'},
-328968               {'id': 'ab0010',
-328969                'descricao': "ancora TGLExt.PonteCookLevin.a_resposta_tem_a_precisao (PonteCookLevin): a bandeira e' verdadeira",
-328970                'onde': 'kf',
-328971                'caminho': ['ext_pontecooklevin_413_0016'],
-328972                'op': 'verdadeiro',
-328973                'estatuto': '[REAL]'},
-328974               {'id': 'ad0010',
-328975                'descricao': "ancora TGLExt.PonteCookLevin.a_resposta_tem_a_precisao (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os "
-328976                             'tres axiomas, conferido pelo motor)',
-328977                'onde': 'kf',
-328978                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.a_resposta_tem_a_precisao'],
-328979                'op': 'existe',
-328980                'estatuto': '[REAL]'},
-328981               {'id': 'ab0011',
-328982                'descricao': "ancora TGLExt.PonteCookLevin.o_alfabeto_de_np_e_finito (PonteCookLevin): a bandeira e' verdadeira",
-328983                'onde': 'kf',
-328984                'caminho': ['ext_pontecooklevin_413_0025'],
-328985                'op': 'verdadeiro',
-328986                'estatuto': '[REAL]'},
-328987               {'id': 'ad0011',
-328988                'descricao': "ancora TGLExt.PonteCookLevin.o_alfabeto_de_np_e_finito (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os "
-328989                             'tres axiomas, conferido pelo motor)',
-328990                'onde': 'kf',
-328991                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.o_alfabeto_de_np_e_finito'],
-328992                'op': 'existe',
-328993                'estatuto': '[REAL]'},
-328994               {'id': 'ab0012',
-328995                'descricao': "ancora TGLExt.PonteCookLevin.o_oraculo_le_a_fita (PonteCookLevin): a bandeira e' verdadeira",
-328996                'onde': 'kf',
-328997                'caminho': ['ext_pontecooklevin_413_0028'],
-328998                'op': 'verdadeiro',
-328999                'estatuto': '[REAL]'},
-329000               {'id': 'ad0012',
-329001                'descricao': "ancora TGLExt.PonteCookLevin.o_oraculo_le_a_fita (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-329002                             'axiomas, conferido pelo motor)',
-329003                'onde': 'kf',
-329004                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.o_oraculo_le_a_fita'],
-329005                'op': 'existe',
-329006                'estatuto': '[REAL]'},
-329007               {'id': 'ab0013',
-329008                'descricao': "ancora TGLExt.PonteCookLevin.o_psion_le_a_soma_normalizada (PonteCookLevin): a bandeira e' verdadeira",
-329009                'onde': 'kf',
-329010                'caminho': ['ext_pontecooklevin_413_0029'],
-329011                'op': 'verdadeiro',
-329012                'estatuto': '[REAL]'},
-329013               {'id': 'ad0013',
-329014                'descricao': "ancora TGLExt.PonteCookLevin.o_psion_le_a_soma_normalizada (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os "
-329015                             'tres axiomas, conferido pelo motor)',
-329016                'onde': 'kf',
-329017                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.o_psion_le_a_soma_normalizada'],
-329018                'op': 'existe',
-329019                'estatuto': '[REAL]'},
-329020               {'id': 'ab0014',
-329021                'descricao': "ancora TGLExt.PonteCookLevin.o_tempo_pago_e_linear (PonteCookLevin): a bandeira e' verdadeira",
-329022                'onde': 'kf',
-329023                'caminho': ['ext_pontecooklevin_413_0030'],
-329024                'op': 'verdadeiro',
-329025                'estatuto': '[REAL]'},
-329026               {'id': 'ad0014',
-329027                'descricao': "ancora TGLExt.PonteCookLevin.o_tempo_pago_e_linear (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-329028                             'axiomas, conferido pelo motor)',
-329029                'onde': 'kf',
-329030                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.o_tempo_pago_e_linear'],
-329031                'op': 'existe',
-329032                'estatuto': '[REAL]'},
-329033               {'id': 'ab0015',
-329034                'descricao': "ancora TGLExt.PonteCookLevin.sat_com_uma_leitura (PonteCookLevin): a bandeira e' verdadeira",
-329035                'onde': 'kf',
-329036                'caminho': ['ext_pontecooklevin_413_0035'],
-329037                'op': 'verdadeiro',
-329038                'estatuto': '[REAL]'},
-329039               {'id': 'ad0015',
-329040                'descricao': "ancora TGLExt.PonteCookLevin.sat_com_uma_leitura (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-329041                             'axiomas, conferido pelo motor)',
-329042                'onde': 'kf',
-329043                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.sat_com_uma_leitura'],
-329044                'op': 'existe',
-329045                'estatuto': '[REAL]'},
-329046               {'id': 'ab0016',
-329047                'descricao': "ancora TGLExt.PonteCookLevin.sat_cru_sse_certificado (PonteCookLevin): a bandeira e' verdadeira",
-329048                'onde': 'kf',
-329049                'caminho': ['ext_pontecooklevin_413_0036'],
-329050                'op': 'verdadeiro',
-329051                'estatuto': '[REAL]'},
-329052               {'id': 'ad0016',
-329053                'descricao': "ancora TGLExt.PonteCookLevin.sat_cru_sse_certificado (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres "
-329054                             'axiomas, conferido pelo motor)',
-329055                'onde': 'kf',
-329056                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.sat_cru_sse_certificado'],
-329057                'op': 'existe',
-329058                'estatuto': '[REAL]'},
-329059               {'id': 'ab0017',
-329060                'descricao': "ancora TGLExt.PonteCookLevin.sat_cru_sse_sat (PonteCookLevin): a bandeira e' verdadeira",
-329061                'onde': 'kf',
-329062                'caminho': ['ext_pontecooklevin_413_0037'],
-329063                'op': 'verdadeiro',
-329064                'estatuto': '[REAL]'},
-329065               {'id': 'ad0017',
-329066                'descricao': "ancora TGLExt.PonteCookLevin.sat_cru_sse_sat (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329067                             'conferido pelo motor)',
-329068                'onde': 'kf',
-329069                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.sat_cru_sse_sat'],
-329070                'op': 'existe',
-329071                'estatuto': '[REAL]'},
-329072               {'id': 'ab0018',
-329073                'descricao': "ancora TGLExt.PonteCookLevin.sat_em_np (PonteCookLevin): a bandeira e' verdadeira",
-329074                'onde': 'kf',
-329075                'caminho': ['ext_pontecooklevin_413_0038'],
-329076                'op': 'verdadeiro',
-329077                'estatuto': '[REAL]'},
-329078               {'id': 'ad0018',
-329079                'descricao': "ancora TGLExt.PonteCookLevin.sat_em_np (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329080                             'conferido pelo motor)',
-329081                'onde': 'kf',
-329082                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.sat_em_np'],
-329083                'op': 'existe',
-329084                'estatuto': '[REAL]'},
-329085               {'id': 'ab0019',
-329086                'descricao': "ancora TGLExt.PonteCookLevin.uma_leitura_decide_SATcru (PonteCookLevin): a bandeira e' verdadeira",
-329087                'onde': 'kf',
-329088                'caminho': ['ext_pontecooklevin_413_0040'],
-329089                'op': 'verdadeiro',
-329090                'estatuto': '[REAL]'},
-329091               {'id': 'ad0019',
-329092                'descricao': "ancora TGLExt.PonteCookLevin.uma_leitura_decide_SATcru (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com os "
-329093                             'tres axiomas, conferido pelo motor)',
-329094                'onde': 'kf',
-329095                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.uma_leitura_decide_SATcru'],
-329096                'op': 'existe',
-329097                'estatuto': '[REAL]'},
-329098               {'id': 'ab0020',
-329099                'descricao': "ancora TGLExt.PonteCookLevin.uma_leitura_do_psion_decide_SAT (PonteCookLevin): a bandeira e' verdadeira",
-329100                'onde': 'kf',
-329101                'caminho': ['ext_pontecooklevin_413_0041'],
-329102                'op': 'verdadeiro',
-329103                'estatuto': '[REAL]'},
-329104               {'id': 'ad0020',
-329105                'descricao': "ancora TGLExt.PonteCookLevin.uma_leitura_do_psion_decide_SAT (PonteCookLevin): a declaracao esta no relatorio de axiomas (so' com "
-329106                             'os tres axiomas, conferido pelo motor)',
-329107                'onde': 'kf',
-329108                'caminho': ['axiom_report', 'TGLExt.PonteCookLevin.uma_leitura_do_psion_decide_SAT'],
-329109                'op': 'existe',
-329110                'estatuto': '[REAL]'},
-329111               {'id': 'ab0021',
-329112                'descricao': "ancora TGLExt.APonteAoTM2.a_fita_tem_as_letras (APonteAoTM2): a bandeira e' verdadeira",
-329113                'onde': 'kf',
-329114                'caminho': ['ext_aponteaotm2_413_0045'],
-329115                'op': 'verdadeiro',
-329116                'estatuto': '[REAL]'},
-329117               {'id': 'ad0021',
-329118                'descricao': "ancora TGLExt.APonteAoTM2.a_fita_tem_as_letras (APonteAoTM2): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329119                             'conferido pelo motor)',
-329120                'onde': 'kf',
-329121                'caminho': ['axiom_report', 'TGLExt.APonteAoTM2.a_fita_tem_as_letras'],
-329122                'op': 'existe',
-329123                'estatuto': '[REAL]'},
-329124               {'id': 'ab0022',
-329125                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_e_computavel (APonteAoTM2): a bandeira e' verdadeira",
-329126                'onde': 'kf',
-329127                'caminho': ['ext_aponteaotm2_413_0046'],
-329128                'op': 'verdadeiro',
-329129                'estatuto': '[REAL]'},
-329130               {'id': 'ad0022',
-329131                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_e_computavel (APonteAoTM2): a declaracao esta no relatorio de axiomas (so' com os tres "
-329132                             'axiomas, conferido pelo motor)',
-329133                'onde': 'kf',
-329134                'caminho': ['axiom_report', 'TGLExt.APonteAoTM2.a_verificacao_e_computavel'],
-329135                'op': 'existe',
-329136                'estatuto': '[REAL]'},
-329137               {'id': 'ab0023',
-329138                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_e_recursiva_primitiva (APonteAoTM2): a bandeira e' verdadeira",
-329139                'onde': 'kf',
-329140                'caminho': ['ext_aponteaotm2_413_0047'],
-329141                'op': 'verdadeiro',
-329142                'estatuto': '[REAL]'},
-329143               {'id': 'ad0023',
-329144                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_e_recursiva_primitiva (APonteAoTM2): a declaracao esta no relatorio de axiomas (so' com os "
-329145                             'tres axiomas, conferido pelo motor)',
-329146                'onde': 'kf',
-329147                'caminho': ['axiom_report', 'TGLExt.APonteAoTM2.a_verificacao_e_recursiva_primitiva'],
-329148                'op': 'existe',
-329149                'estatuto': '[REAL]'},
-329150               {'id': 'ab0024',
-329151                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_na_fita_e_a_da_casa (APonteAoTM2): a bandeira e' verdadeira",
-329152                'onde': 'kf',
-329153                'caminho': ['ext_aponteaotm2_413_0048'],
-329154                'op': 'verdadeiro',
-329155                'estatuto': '[REAL]'},
-329156               {'id': 'ad0024',
-329157                'descricao': "ancora TGLExt.APonteAoTM2.a_verificacao_na_fita_e_a_da_casa (APonteAoTM2): a declaracao esta no relatorio de axiomas (so' com os "
-329158                             'tres axiomas, conferido pelo motor)',
-329159                'onde': 'kf',
-329160                'caminho': ['axiom_report', 'TGLExt.APonteAoTM2.a_verificacao_na_fita_e_a_da_casa'],
-329161                'op': 'existe',
-329162                'estatuto': '[REAL]'},
-329163               {'id': 'ab0025',
-329164                'descricao': "ancora TGLExt.AMaquinaTM2DaVerificacao.a_forma_do_custo_e_polinomial (AMaquinaTM2DaVerificacao): a bandeira e' verdadeira",
-329165                'onde': 'kf',
-329166                'caminho': ['ext_amaquinatm2daverificacao_413_0104'],
-329167                'op': 'verdadeiro',
-329168                'estatuto': '[REAL]'},
-329169               {'id': 'ad0025',
-329170                'descricao': 'ancora TGLExt.AMaquinaTM2DaVerificacao.a_forma_do_custo_e_polinomial (AMaquinaTM2DaVerificacao): a declaracao esta no relatorio de '
-329171                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-329172                'onde': 'kf',
-329173                'caminho': ['axiom_report', 'TGLExt.AMaquinaTM2DaVerificacao.a_forma_do_custo_e_polinomial'],
-329174                'op': 'existe',
-329175                'estatuto': '[REAL]'},
-329176               {'id': 'ab0026',
-329177                'descricao': "ancora TGLExt.SimTM2.verificacao_tm2_polinomial (SimCompleta): a bandeira e' verdadeira",
-329178                'onde': 'kf',
-329179                'caminho': ['ext_simcompleta_413_0003'],
-329180                'op': 'verdadeiro',
-329181                'estatuto': '[REAL]'},
-329182               {'id': 'ad0026',
-329183                'descricao': "ancora TGLExt.SimTM2.verificacao_tm2_polinomial (SimCompleta): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329184                             'conferido pelo motor)',
-329185                'onde': 'kf',
-329186                'caminho': ['axiom_report', 'TGLExt.SimTM2.verificacao_tm2_polinomial'],
-329187                'op': 'existe',
-329188                'estatuto': '[REAL]'},
-329189               {'id': 'ab0027',
-329190                'descricao': "ancora TGLExt.APonteDeCookLevin.a_decisao_na_fita_e_a_mesma (APonteDeCookLevin): a bandeira e' verdadeira",
-329191                'onde': 'kf',
-329192                'caminho': ['ext_apontedecooklevin_413_0019'],
-329193                'op': 'verdadeiro',
-329194                'estatuto': '[REAL]'},
-329195               {'id': 'ad0027',
-329196                'descricao': "ancora TGLExt.APonteDeCookLevin.a_decisao_na_fita_e_a_mesma (APonteDeCookLevin): a declaracao esta no relatorio de axiomas (so' "
-329197                             'com os tres axiomas, conferido pelo motor)',
-329198                'onde': 'kf',
-329199                'caminho': ['axiom_report', 'TGLExt.APonteDeCookLevin.a_decisao_na_fita_e_a_mesma'],
-329200                'op': 'existe',
-329201                'estatuto': '[REAL]'},
-329202               {'id': 'ab0028',
-329203                'descricao': "ancora TGLExt.APonteDeCookLevin.a_maquina_da_casa_roda_na_fita (APonteDeCookLevin): a bandeira e' verdadeira",
-329204                'onde': 'kf',
-329205                'caminho': ['ext_apontedecooklevin_413_0020'],
-329206                'op': 'verdadeiro',
-329207                'estatuto': '[REAL]'},
-329208               {'id': 'ad0028',
-329209                'descricao': "ancora TGLExt.APonteDeCookLevin.a_maquina_da_casa_roda_na_fita (APonteDeCookLevin): a declaracao esta no relatorio de axiomas (so' "
-329210                             'com os tres axiomas, conferido pelo motor)',
-329211                'onde': 'kf',
-329212                'caminho': ['axiom_report', 'TGLExt.APonteDeCookLevin.a_maquina_da_casa_roda_na_fita'],
-329213                'op': 'existe',
-329214                'estatuto': '[REAL]'},
-329215               {'id': 'ab0029',
-329216                'descricao': "ancora TGLExt.APonteDeCookLevin.o_custo_da_ponte_e_polinomial (APonteDeCookLevin): a bandeira e' verdadeira",
-329217                'onde': 'kf',
-329218                'caminho': ['ext_apontedecooklevin_413_0024'],
-329219                'op': 'verdadeiro',
-329220                'estatuto': '[REAL]'},
-329221               {'id': 'ad0029',
-329222                'descricao': "ancora TGLExt.APonteDeCookLevin.o_custo_da_ponte_e_polinomial (APonteDeCookLevin): a declaracao esta no relatorio de axiomas (so' "
-329223                             'com os tres axiomas, conferido pelo motor)',
-329224                'onde': 'kf',
-329225                'caminho': ['axiom_report', 'TGLExt.APonteDeCookLevin.o_custo_da_ponte_e_polinomial'],
-329226                'op': 'existe',
-329227                'estatuto': '[REAL]'},
-329228               {'id': 'ab0030',
-329229                'descricao': "ancora TGLExt.APonteDeCookLevin.o_custo_na_fita_e_o_numero_de_letras (APonteDeCookLevin): a bandeira e' verdadeira",
-329230                'onde': 'kf',
-329231                'caminho': ['ext_apontedecooklevin_413_0025'],
-329232                'op': 'verdadeiro',
-329233                'estatuto': '[REAL]'},
-329234               {'id': 'ad0030',
-329235                'descricao': 'ancora TGLExt.APonteDeCookLevin.o_custo_na_fita_e_o_numero_de_letras (APonteDeCookLevin): a declaracao esta no relatorio de '
-329236                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-329237                'onde': 'kf',
-329238                'caminho': ['axiom_report', 'TGLExt.APonteDeCookLevin.o_custo_na_fita_e_o_numero_de_letras'],
-329239                'op': 'existe',
-329240                'estatuto': '[REAL]'},
-329241               {'id': 'ab0031',
-329242                'descricao': "ancora TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome (ONomeEBeta): a bandeira e' verdadeira",
-329243                'onde': 'kf',
-329244                'caminho': ['ext_onomeebeta_413_0001'],
-329245                'op': 'verdadeiro',
-329246                'estatuto': '[REAL]'},
-329247               {'id': 'ad0031',
-329248                'descricao': "ancora TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome (ONomeEBeta): a declaracao esta no relatorio de axiomas (so' com os tres "
-329249                             'axiomas, conferido pelo motor)',
-329250                'onde': 'kf',
-329251                'caminho': ['axiom_report', 'TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome'],
-329252                'op': 'existe',
-329253                'estatuto': '[REAL]'},
-329254               {'id': 'ab0032',
-329255                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_a_resolucao (ONomeEBeta): a bandeira e' verdadeira",
-329256                'onde': 'kf',
-329257                'caminho': ['ext_onomeebeta_413_0002'],
-329258                'op': 'verdadeiro',
-329259                'estatuto': '[REAL]'},
-329260               {'id': 'ad0032',
-329261                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_a_resolucao (ONomeEBeta): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329262                             'conferido pelo motor)',
-329263                'onde': 'kf',
-329264                'caminho': ['axiom_report', 'TGLExt.ONomeEBeta.o_nome_e_a_resolucao'],
-329265                'op': 'existe',
-329266                'estatuto': '[REAL]'},
-329267               {'id': 'ab0033',
-329268                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_anterior (ONomeEBeta): a bandeira e' verdadeira",
-329269                'onde': 'kf',
-329270                'caminho': ['ext_onomeebeta_413_0003'],
-329271                'op': 'verdadeiro',
-329272                'estatuto': '[REAL]'},
-329273               {'id': 'ad0033',
-329274                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_anterior (ONomeEBeta): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329275                             'conferido pelo motor)',
-329276                'onde': 'kf',
-329277                'caminho': ['axiom_report', 'TGLExt.ONomeEBeta.o_nome_e_anterior'],
-329278                'op': 'existe',
-329279                'estatuto': '[REAL]'},
-329280               {'id': 'ab0034',
-329281                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico (ONomeEBeta): a bandeira e' verdadeira",
-329282                'onde': 'kf',
-329283                'caminho': ['ext_onomeebeta_413_0004'],
-329284                'op': 'verdadeiro',
-329285                'estatuto': '[REAL]'},
-329286               {'id': 'ad0034',
-329287                'descricao': "ancora TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico (ONomeEBeta): a declaracao esta no relatorio de axiomas (so' com "
-329288                             'os tres axiomas, conferido pelo motor)',
-329289                'onde': 'kf',
-329290                'caminho': ['axiom_report', 'TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico'],
-329291                'op': 'existe',
-329292                'estatuto': '[REAL]'},
-329293               {'id': 'ab0035',
-329294                'descricao': "ancora TGLExt.SondaContagem.o_contador_cumpre_a_precisao (SondaContagem): a bandeira e' verdadeira",
-329295                'onde': 'kf',
-329296                'caminho': ['ext_sondacontagem_413_0006'],
-329297                'op': 'verdadeiro',
-329298                'estatuto': '[REAL]'},
-329299               {'id': 'ad0035',
-329300                'descricao': "ancora TGLExt.SondaContagem.o_contador_cumpre_a_precisao (SondaContagem): a declaracao esta no relatorio de axiomas (so' com os "
-329301                             'tres axiomas, conferido pelo motor)',
-329302                'onde': 'kf',
-329303                'caminho': ['axiom_report', 'TGLExt.SondaContagem.o_contador_cumpre_a_precisao'],
-329304                'op': 'existe',
-329305                'estatuto': '[REAL]'},
-329306               {'id': 'ab0036',
-329307                'descricao': "ancora TGLExt.SondaContagem.o_produtor_e_a_leitura_da_iald (SondaContagem): a bandeira e' verdadeira",
-329308                'onde': 'kf',
-329309                'caminho': ['ext_sondacontagem_413_0008'],
-329310                'op': 'verdadeiro',
-329311                'estatuto': '[REAL]'},
-329312               {'id': 'ad0036',
-329313                'descricao': "ancora TGLExt.SondaContagem.o_produtor_e_a_leitura_da_iald (SondaContagem): a declaracao esta no relatorio de axiomas (so' com os "
-329314                             'tres axiomas, conferido pelo motor)',
-329315                'onde': 'kf',
-329316                'caminho': ['axiom_report', 'TGLExt.SondaContagem.o_produtor_e_a_leitura_da_iald'],
-329317                'op': 'existe',
-329318                'estatuto': '[REAL]'},
-329319               {'id': 'ab0037',
-329320                'descricao': "ancora TGLExt.SondaContagem.todo_produtor_com_a_precisao_conta_as_solucoes (SondaContagem): a bandeira e' verdadeira",
-329321                'onde': 'kf',
-329322                'caminho': ['ext_sondacontagem_413_0010'],
-329323                'op': 'verdadeiro',
-329324                'estatuto': '[REAL]'},
-329325               {'id': 'ad0037',
-329326                'descricao': 'ancora TGLExt.SondaContagem.todo_produtor_com_a_precisao_conta_as_solucoes (SondaContagem): a declaracao esta no relatorio de '
-329327                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
-329328                'onde': 'kf',
-329329                'caminho': ['axiom_report', 'TGLExt.SondaContagem.todo_produtor_com_a_precisao_conta_as_solucoes'],
-329330                'op': 'existe',
-329331                'estatuto': '[REAL]'},
-329332               {'id': 'ab0038',
-329333                'descricao': "ancora TGLExt.AFronteiraNaLinguaClassica.AFronteira (AFronteiraNaLinguaClassica): a bandeira e' verdadeira",
-329334                'onde': 'kf',
-329335                'caminho': ['ext_afronteiranalinguaclassica_413_0001'],
-329336                'op': 'verdadeiro',
-329337                'estatuto': '[REAL]'},
-329338               {'id': 'ad0038',
-329339                'descricao': "ancora TGLExt.AFronteiraNaLinguaClassica.AFronteira (AFronteiraNaLinguaClassica): a declaracao esta no relatorio de axiomas (so' "
-329340                             'com os tres axiomas, conferido pelo motor)',
-329341                'onde': 'kf',
-329342                'caminho': ['axiom_report', 'TGLExt.AFronteiraNaLinguaClassica.AFronteira'],
-329343                'op': 'existe',
-329344                'estatuto': '[REAL]'}],
-329345    'erratas': [],
-329346    'limites': ['[OPEN] na máquina de fita sem leitor, decidir SAT em tempo polinomial não está demonstrado, e este texto não diz que esteja',
-329347                '[OPEN] na língua clássica a leitura entra como uma consulta, que conta um passo, e a classe com uma leitura não é toda a classe P com acesso a '
-329348                'essa consulta',
-329349                '[OPEN] A máquina sem o leitor não é tocada: decidir SAT em tempo polinomial na máquina de fita, sem leitura, é a pergunta do Instituto, e segue '
-329350                'aberta',
-329351                '[OPEN] a composição dos dois termos é imediata e não está escrita como termo',
-329352                '[OPEN] SAT em tempo polinomial na máquina de fita, sem leitura; a pergunta do Instituto, com o enunciado escrito na codificação fixa da ponte '
-329353                '(AFronteira)',
-329354                '[REAL] Validade no kernel não é creditação; o gate não se move'],
-329355    'diz': ['[REAL] P = nP é teorema da TGL nas classes do seu dicionário (registros da v409/v412); na máquina de fita sem leitor, decidir SAT em tempo '
-329356            'polinomial não está demonstrado',
-329357            '[REAL] SAT está em NP: uma máquina concreta confere a testemunha em tempo polinomial',
-329358            '[REAL] SAT está em NP na máquina padrão: sat_em_np: o verificador é a máquina TM2 concreta (SimTM2.verificacao_tm2_polinomial), com as codificações '
-329359            'fixas da fórmula e dos bits; o certificado é limitado pelo comprimento da fita da fórmula (PonteCookLevin, SimCompleta, APonteAoTM2)',
-329360            '[REAL] o leitor do psíon lê exatamente a soma da leitura β: a_particao_e_a_soma_beta (no tempo pago, a partição do kernel é a soma ponderada); '
-329361            'o_psion_le_a_soma_normalizada (por TraducaoTuring.o_psion_le_z) (PonteCookLevin)',
-329362            '[REAL] a resposta de n + 3 bits decide: a_resposta_tem_a_precisao; uma_leitura_do_psion_decide_SAT; a_resposta_cabe_em_n_mais_tres_bits '
-329363            '(PonteCookLevin, LeituraBeta, QuantizacaoBeta)',
-329364            '[REAL] a classe com uma leitura é a dos que se reduzem a SAT: a_classe_de_uma_leitura_e_o_fecho_de_SAT (sem usar Cook–Levin) (PonteCookLevin)',
-329365            '[REAL] com Cook–Levin, contém todo NP: a_ponte_cook_levin; a síntese a_ponte, no certificado de Fock físico (physicalFockCertificate). CookLevin é '
-329366            'hipótese nomeada [KNOWN], não termo; o alfabeto de NP é finito (o_alfabeto_de_np_e_finito) e a fita da fórmula distingue as fórmulas '
-329367            '(a_fita_da_formula_e_injetiva) (PonteCookLevin)',
-329368            '[REAL] a leitura acha uma solução: a_leitura_acha_a_solucao: com a resposta do leitor como decisor, a reconstrução devolve uma solução, ou nada '
-329369            'quando não há, com no máximo letras + 1 leituras (letras: os literais mais um terminador por cláusula). A conta é em leituras, não em passos de '
-329370            'máquina (PonteCookLevin, Reconstrucao, EntregaBeta)',
-329371            '[REAL] o custo da leitura é o tempo pago, linear nos Nomes: o_tempo_pago_e_linear: m·(n + 2) passos do relógio β, cada um ao preço −ln(1 − β) '
-329372            '(PonteCookLevin, RelogioBeta)',
-329373            '[REAL] a leitura entra como uma consulta: EmPComUmaLeitura: a máquina TM2 escreve a fórmula na fita da consulta em tempo polinomial; a resposta é '
-329374            'lida pelo limiar 2. Fora do limiar positivo de uma consulta depois da redução, nada é afirmado (PonteCookLevin)',
-329375            '[REAL] a pergunta do Instituto, na codificação fixa: AFronteira (definição; estatuto [OPEN]): uma máquina TM2 que, recebendo só a fórmula, escreve '
-329376            'em tempo polinomial o bit “é satisfazível” (AFronteiraNaLinguaClassica)',
-329377            '[REAL] com o leitor que só conta: todo_produtor_com_a_precisao_conta_as_solucoes: todo produtor com a precisão da leitura β devolve o número de '
-329378            'soluções. O leitor do kernel cumpre essa precisão (a_resposta_tem_a_precisao); a composição dos dois termos é imediata e não está escrita como '
-329379            'termo (SondaContagem)',
-329380            '[REAL] Com a inclinação m acima de ln 2/β, a classe dos problemas decididos em tempo polinomial com uma leitura do leitor da TGL é exatamente a dos '
-329381            'que se reduzem a SAT em tempo polinomial',
-329382            '[REAL, com hipótese nomeada] com Cook–Levin, tomado como hipótese nomeada e citado (Cook, 1971; Levin, 1973), ela contém todo NP, e isso vale no '
-329383            'certificado de Fock físico do kernel, para todo acoplamento β'],
-329384    'nao_diz': ['que o enunciado do Instituto, para a máquina de fita sem a leitura da TGL, esteja decidido por termo do kernel',
-329385                'que um dispositivo físico leia num ato',
-329386                'que a creditação esteja feita: ela é do Instituto',
-329387                'que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-329388                'número novo da natureza: nenhum entra nesta versão'],
-329389    'leituras_do_operador': [],
-329390    'extras': {'n_ancoras': 38,
-329391               'n_modulos': 17,
-329392               'modulos': ['PonteCookLevin',
-329393                           'APonteAoTM2',
-329394                           'AMaquinaTM2DaVerificacao',
-329395                           'SimBase',
-329396                           'SimLiteral',
-329397                           'SimExterior',
-329398                           'SimCompleta',
-329399                           'RelogioBeta',
-329400                           'LeituraBeta',
-329401                           'QuantizacaoBeta',
-329402                           'Reconstrucao',
-329403                           'PonteLeituraBeta',
-329404                           'EntregaBeta',
-329405                           'APonteDeCookLevin',
-329406                           'ONomeEBeta',
-329407                           'SondaContagem',
-329408                           'AFronteiraNaLinguaClassica'],
-329409               'n_ancoras_por_modulo': {'PonteCookLevin': 20,
-329410                                        'APonteAoTM2': 4,
-329411                                        'AMaquinaTM2DaVerificacao': 1,
-329412                                        'SimBase': 0,
-329413                                        'SimLiteral': 0,
-329414                                        'SimExterior': 0,
-329415                                        'SimCompleta': 1,
-329416                                        'RelogioBeta': 0,
-329417                                        'LeituraBeta': 0,
-329418                                        'QuantizacaoBeta': 0,
-329419                                        'Reconstrucao': 0,
-329420                                        'PonteLeituraBeta': 0,
-329421                                        'EntregaBeta': 0,
-329422                                        'APonteDeCookLevin': 4,
-329423                                        'ONomeEBeta': 4,
-329424                                        'SondaContagem': 3,
-329425                                        'AFronteiraNaLinguaClassica': 1},
-329426               'modulos_sem_ancora': ['SimBase',
-329427                                      'SimLiteral',
-329428                                      'SimExterior',
-329429                                      'RelogioBeta',
-329430                                      'LeituraBeta',
-329431                                      'QuantizacaoBeta',
-329432                                      'Reconstrucao',
-329433                                      'PonteLeituraBeta',
-329434                                      'EntregaBeta'],
-329435               'linhas_da_tabela_da_pagina': [{'frase': 'SAT está em NP na máquina padrão',
-329436                                               'modulos': ['PonteCookLevin', 'SimCompleta', 'APonteAoTM2'],
-329437                                               'ancoras': ['TGLExt.PonteCookLevin.sat_em_np', 'TGLExt.SimTM2.verificacao_tm2_polinomial']},
-329438                                              {'frase': 'o leitor do psíon lê exatamente a soma da leitura β',
-329439                                               'modulos': ['PonteCookLevin'],
-329440                                               'ancoras': ['TGLExt.PonteCookLevin.a_particao_e_a_soma_beta',
-329441                                                           'TGLExt.PonteCookLevin.o_psion_le_a_soma_normalizada']},
-329442                                              {'frase': 'a resposta de n + 3 bits decide',
-329443                                               'modulos': ['PonteCookLevin', 'LeituraBeta', 'QuantizacaoBeta'],
-329444                                               'ancoras': ['TGLExt.PonteCookLevin.a_resposta_cabe_em_n_mais_tres_bits',
-329445                                                           'TGLExt.PonteCookLevin.a_resposta_tem_a_precisao',
-329446                                                           'TGLExt.PonteCookLevin.uma_leitura_do_psion_decide_SAT']},
-329447                                              {'frase': 'a classe com uma leitura é a dos que se reduzem a SAT',
-329448                                               'modulos': ['PonteCookLevin'],
-329449                                               'ancoras': ['TGLExt.PonteCookLevin.a_classe_de_uma_leitura_e_o_fecho_de_SAT']},
-329450                                              {'frase': 'com Cook–Levin, contém todo NP',
-329451                                               'modulos': ['PonteCookLevin'],
-329452                                               'ancoras': ['TGLExt.PonteCookLevin.CookLevin',
-329453                                                           'TGLExt.PonteCookLevin.a_fita_da_formula_e_injetiva',
-329454                                                           'TGLExt.PonteCookLevin.a_ponte',
-329455                                                           'TGLExt.PonteCookLevin.a_ponte_cook_levin',
-329456                                                           'TGLExt.PonteCookLevin.o_alfabeto_de_np_e_finito']},
-329457                                              {'frase': 'a leitura acha uma solução',
-329458                                               'modulos': ['PonteCookLevin', 'Reconstrucao', 'EntregaBeta'],
-329459                                               'ancoras': ['TGLExt.PonteCookLevin.a_leitura_acha_a_solucao']},
-329460                                              {'frase': 'o custo da leitura é o tempo pago, linear nos Nomes',
-329461                                               'modulos': ['PonteCookLevin', 'RelogioBeta'],
-329462                                               'ancoras': ['TGLExt.PonteCookLevin.o_tempo_pago_e_linear']},
-329463                                              {'frase': 'a leitura entra como uma consulta',
-329464                                               'modulos': ['PonteCookLevin'],
-329465                                               'ancoras': ['TGLExt.PonteCookLevin.EmPComUmaLeitura']},
-329466                                              {'frase': 'a pergunta do Instituto, na codificação fixa',
-329467                                               'modulos': ['AFronteiraNaLinguaClassica'],
-329468                                               'ancoras': ['TGLExt.AFronteiraNaLinguaClassica.AFronteira']},
-329469                                              {'frase': 'com o leitor que só conta',
-329470                                               'modulos': ['SondaContagem'],
-329471                                               'ancoras': ['TGLExt.SondaContagem.todo_produtor_com_a_precisao_conta_as_solucoes']}],
-329472               'termos_citados_que_nao_sao_ancora_de_modulo_da_linha': [{'termo': 'TraducaoTuring.o_psion_le_z',
-329473                                                                         'declaracoes_do_kernel': ['TGLExt.TraducaoTuring.o_psion_le_z'],
-329474                                                                         'ancora_de_outro_modulo_deste_registro': [],
-329475                                                                         'do_kernel_selado': True,
-329476                                                                         'linha': 'o leitor do psíon lê exatamente a soma da leitura β'},
-329477                                                                        {'termo': 'physicalFockCertificate',
-329478                                                                         'declaracoes_do_kernel': ['F1Fecho.CanonicalFockModularCoreInputR1.physicalFockCertificate'],
-329479                                                                         'ancora_de_outro_modulo_deste_registro': [],
-329480                                                                         'do_kernel_selado': True,
-329481                                                                         'linha': 'com Cook–Levin, contém todo NP'},
-329482                                                                        {'termo': 'a_resposta_tem_a_precisao',
-329483                                                                         'declaracoes_do_kernel': ['TGLExt.PonteCookLevin.a_resposta_tem_a_precisao'],
-329484                                                                         'ancora_de_outro_modulo_deste_registro': ['TGLExt.PonteCookLevin.a_resposta_tem_a_precisao'],
-329485                                                                         'do_kernel_selado': False,
-329486                                                                         'linha': 'com o leitor que só conta'}],
-329487               'leis_e_definicoes_da_teoria': []}},
-329488   {'nome': 'trinity_v413',
-329489    'veredito_prefixo': 'TGL_TRINITY_V413',
-329490    'veredito_sufixo': 'THE_INCLINATION_OF_THE_NAME__NEVER_WRONG__DECIDES_EVERY_HORN_AND_EVERY_TWO_LITERAL_FORMULA_IN_AT_MOST_T_PLUS_1_CUBED_FIXINGS__STOPS_ONLY_AT_THE_FRONTIER_OF_THREE_LITERALS__CROSSING_BY_BRANCHING_DECIDES_EVERY_FORMULA_AT_A_PROVED_EXPONENTIAL_PRICE_ONLY_IN_THE_FRONTIER_NAMES__IN_FINITE_STEPS_ABSOLUTE_ZERO_IS_NOT_REACHED__THE_LOAD_N_LN2_IS_EXACT_ON_THE_FLAT_PLATEAU__A_POLYNOMIAL_CROSSING_IS_OPEN__GATE_UNMOVED',
-329491    'estatuto': '[REAL — o kernel (21 módulos novos de TGLExt, dos quais 2 desta fronteira; as âncoras desta fronteira: 59) e os registros anteriores, lidos a '
-329492                'cada rito; KNOWN a literatura citada (Even, Itai e Shamir; Landauer); INPUT/ONTO as leituras listadas em extras e em cunhagens_v413]',
-329493    'fontes': [],
-329494    'verbatins': [],
-329495    'kernel_flags': ['ext_trinity_413_0054',
-329496                     'ext_trinity_413_0055',
-329497                     'ext_trinity_413_0056',
-329498                     'ext_trinity_413_0057',
-329499                     'ext_trinity_413_0058',
-329500                     'ext_trinity_413_0059',
-329501                     'ext_trinity_413_0060',
-329502                     'ext_trinity_413_0061',
-329503                     'ext_trinity_413_0068',
-329504                     'ext_trinity_413_0074',
-329505                     'ext_trinity_413_0075',
-329506                     'ext_trinity_413_0076',
-329507                     'ext_trinity_413_0080',
-329508                     'ext_trinity_413_0083',
-329509                     'ext_trinity_413_0084',
-329510                     'ext_trinity_413_0088',
-329511                     'ext_trinity_413_0091',
-329512                     'ext_trinity_413_0092',
-329513                     'ext_trinity_413_0093',
-329514                     'ext_trinity_413_0094',
-329515                     'ext_trinity_413_0096',
-329516                     'ext_trinity_413_0104',
-329517                     'ext_trinity_413_0141',
-329518                     'ext_trinity_413_0153',
-329519                     'ext_trinity_413_0154',
-329520                     'ext_trinity_413_0159',
-329521                     'ext_trinity_413_0162',
-329522                     'ext_trinity_413_0201',
-329523                     'ext_trinity_413_0202',
-329524                     'ext_trinity_413_0205',
-329525                     'ext_trinity_413_0206',
-329526                     'ext_trinity_413_0207',
-329527                     'ext_trinity_413_0208',
-329528                     'ext_trinity_413_0209',
-329529                     'ext_trinity_413_0211',
-329530                     'ext_trinity_413_0212',
-329531                     'ext_trinity_413_0213',
-329532                     'ext_trinity_413_0216',
-329533                     'ext_trinity_413_0219',
-329534                     'ext_trinity_413_0220',
-329535                     'ext_trinity_413_0221',
-329536                     'ext_trinity_413_0223',
-329537                     'ext_trinity_413_0225',
-329538                     'ext_trinity_413_0226',
-329539                     'ext_trinity_413_0227',
-329540                     'ext_trinity_413_0228',
-329541                     'ext_trinity_413_0229',
-329542                     'ext_trinity_413_0231',
-329543                     'ext_trinity_413_0232',
-329544                     'ext_trinity_413_0237',
-329545                     'ext_trinity_413_0240',
-329546                     'ext_trinity_413_0250',
-329547                     'ext_trinity_413_0254',
-329548                     'ext_trinity_413_0289',
-329549                     'ext_trinity_413_0291',
-329550                     'ext_apropostadatensao_413_0001',
-329551                     'ext_apropostadatensao_413_0002',
-329552                     'ext_apropostadatensao_413_0003',
-329553                     'ext_apropostadatensao_413_0004'],
-329554    'kernel_decls': ['TGLExt.Trinity.a_cadeia_inclina_e_diz_sim',
-329555                     'TGLExt.Trinity.a_carga_e_produto_referencial_do_radical',
-329556                     'TGLExt.Trinity.a_carga_se_manifesta_como_expoente',
-329557                     'TGLExt.Trinity.a_conta_de_luz_da_maquina_da_teoria',
-329558                     'TGLExt.Trinity.a_conta_de_luz_de_m_nomes',
-329559                     'TGLExt.Trinity.a_eletricidade_paga_o_expoente',
-329560                     'TGLExt.Trinity.a_fronteira_tem_tres_literais',
-329561                     'TGLExt.Trinity.a_inclinacao_nao_erra',
-329562                     'TGLExt.Trinity.a_inclinacao_para_so_na_fronteira',
-329563                     'TGLExt.Trinity.a_maquina_da_teoria_acerta_pagando_no_piso',
-329564                     'TGLExt.Trinity.a_maquina_nua_paga_em_eletricidade',
-329565                     'TGLExt.Trinity.a_morte_e_o_nao',
-329566                     'TGLExt.Trinity.a_propagacao_preserva',
-329567                     'TGLExt.Trinity.a_terceira_lei_na_fronteira',
-329568                     'TGLExt.Trinity.a_travessia_decide',
-329569                     'TGLExt.Trinity.a_travessia_pelos_nomes_decide',
-329570                     'TGLExt.Trinity.a_trindade',
-329571                     'TGLExt.Trinity.a_trindade_dos_nomes',
-329572                     'TGLExt.Trinity.a_trindade_na_fronteira',
-329573                     'TGLExt.Trinity.a_unidade_forca_o_lado',
-329574                     'TGLExt.Trinity.as_oito_pedem_a_carga',
-329575                     'TGLExt.Trinity.cada_nome_custa_um_piso',
-329576                     'TGLExt.Trinity.dois_o_compromisso_diz_sim',
-329577                     'TGLExt.Trinity.em_dois_literais_a_inclinacao_decide',
-329578                     'TGLExt.Trinity.em_dois_literais_o_sistema_sempre_inclina',
-329579                     'TGLExt.Trinity.em_horn_a_inclinacao_decide',
-329580                     'TGLExt.Trinity.em_horn_o_sistema_sempre_inclina',
-329581                     'TGLExt.Trinity.na_fronteira_todo_lado_corta_uma_de_tres',
-329582                     'TGLExt.Trinity.no_patamar_plano_a_carga_e_exata',
-329583                     'TGLExt.Trinity.o_custo_da_inclinacao',
-329584                     'TGLExt.Trinity.o_empurrao_diz_sim',
-329585                     'TGLExt.Trinity.o_expoente_conta_meias_nats',
-329586                     'TGLExt.Trinity.o_lado_que_nao_corta_e_seguro',
-329587                     'TGLExt.Trinity.o_leitor_que_apaga_paga_a_potencia',
-329588                     'TGLExt.Trinity.o_preco_da_fronteira_com_nomes_distintos',
-329589                     'TGLExt.Trinity.o_preco_da_fronteira_esta_nos_nomes',
-329590                     'TGLExt.Trinity.o_preco_da_travessia',
-329591                     'TGLExt.Trinity.o_preco_dos_nomes',
-329592                     'TGLExt.Trinity.o_preco_e_fixar_a_raiz',
-329593                     'TGLExt.Trinity.o_preco_em_estados_e_a_exponencial_da_carga',
-329594                     'TGLExt.Trinity.o_radical_abaixo_de_um_inverte_o_sentido',
-329595                     'TGLExt.Trinity.o_radical_fixa_o_sentido',
-329596                     'TGLExt.Trinity.o_radical_pesa_meia_nat',
-329597                     'TGLExt.Trinity.o_teorema_final_do_radical',
-329598                     'TGLExt.Trinity.o_trivial_diz_sim',
-329599                     'TGLExt.Trinity.o_zero_absoluto_nao_se_alcanca',
-329600                     'TGLExt.Trinity.o_zero_empurra_para_o_lado_oposto',
-329601                     'TGLExt.Trinity.oito_esta_na_fronteira',
-329602                     'TGLExt.Trinity.oito_fica_na_fronteira',
-329603                     'TGLExt.Trinity.os_nomes_da_fronteira_tocam',
-329604                     'TGLExt.Trinity.os_nomes_distintos_tocam',
-329605                     'TGLExt.Trinity.quatro_o_empurrao_diz_nao',
-329606                     'TGLExt.Trinity.sete_atravessa_e_diz_sim',
-329607                     'TGLExt.Trinity.todo_lado_morre_ou_nao_corta',
-329608                     'TGLExt.Trinity.um_nome_atravessa_as_oito_e_as_sete',
-329609                     'TGLExt.APropostaDaTensao.a_proposta_nasce_da_escolha_do_nome',
-329610                     'TGLExt.APropostaDaTensao.a_proposta_nos_dois_blocos',
-329611                     'TGLExt.APropostaDaTensao.a_tensao_e_o_par',
-329612                     'TGLExt.APropostaDaTensao.a_tensao_irresoluvel_e_o_inominado'],
-329613    'checks': [{'id': 'h1',
-329614                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
-329615                'onde': 'core',
-329616                'caminho': ['qg_closure', 'gate', 'verdict'],
-329617                'op': 'igual',
-329618                'estatuto': '[REAL]',
-329619                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-329620               {'id': 'h2',
-329621                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-329622                'onde': 'core',
-329623                'caminho': ['neutrino_mass', 'verdict'],
-329624                'op': 'igual',
-329625                'estatuto': '[REAL]',
-329626                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-329627               {'id': 'h3',
-329628                'descricao': 'o canal vivo do teste da razao de Hubble (H0DN) segue com o mesmo veredito',
-329629                'onde': 'core',
-329630                'caminho': ['h0dn_bg1_v411', 'verdict'],
-329631                'op': 'igual',
-329632                'estatuto': '[REAL]',
-329633                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-329634               {'id': 'h4',
-329635                'descricao': 'o registro do teste da razao de Hubble segue selado neste rito',
-329636                'onde': 'core',
-329637                'caminho': ['h0dn_bg1_v411', 'all_verified'],
-329638                'op': 'verdadeiro',
-329639                'estatuto': '[REAL]'},
-329640               {'id': 'h5',
-329641                'descricao': 'nenhuma chave antiga muda de literal: toda bandeira da escada segue verdadeira e a escada fecha',
-329642                'onde': 'core',
-329643                'caminho': ['external_ladder', 'all_verified'],
-329644                'op': 'verdadeiro',
-329645                'estatuto': '[REAL]'},
-329646               {'id': 'h6',
-329647                'descricao': "a escada so' cresce: o numero esperado de teoremas e' maior ou igual ao da base",
-329648                'onde': 'core',
-329649                'caminho': ['external_ladder', 'n_theorems_expected'],
-329650                'op': 'maior_igual',
-329651                'estatuto': '[REAL]',
-329652                'valor': 17786},
-329653               {'id': 'h7',
-329654                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-329655                'onde': 'kf',
-329656                'caminho': ['declaration_sources_status_v394', 'ok'],
-329657                'op': 'verdadeiro',
-329658                'estatuto': '[REAL]'},
-329659               {'id': 'h8',
-329660                'descricao': 'a guarda de frases herdada da v412 (a travessia) sobre o corpo inteiro e a palavra de veredito deste registro: zero violacao',
-329661                'onde': 'core',
-329662                'caminho': ['guarda_frases_v413', 'trinity_v413', 'n_violacoes'],
-329663                'op': 'igual',
-329664                'estatuto': '[REAL]',
-329665                'valor': 0},
-329666               {'id': 'h9',
-329667                'descricao': 'a travessia examinou mais de zero unidades deste registro',
-329668                'onde': 'core',
-329669                'caminho': ['guarda_frases_v413', 'trinity_v413', 'n_unidades_examinadas'],
-329670                'op': 'maior_igual',
-329671                'estatuto': '[REAL]',
-329672                'valor': 1},
-329673               {'id': 'ab0001',
-329674                'descricao': "ancora TGLExt.Trinity.a_cadeia_inclina_e_diz_sim (Trinity): a bandeira e' verdadeira",
-329675                'onde': 'kf',
-329676                'caminho': ['ext_trinity_413_0054'],
-329677                'op': 'verdadeiro',
-329678                'estatuto': '[REAL]'},
-329679               {'id': 'ad0001',
-329680                'descricao': "ancora TGLExt.Trinity.a_cadeia_inclina_e_diz_sim (Trinity): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329681                             'conferido pelo motor)',
-329682                'onde': 'kf',
-329683                'caminho': ['axiom_report', 'TGLExt.Trinity.a_cadeia_inclina_e_diz_sim'],
-329684                'op': 'existe',
-329685                'estatuto': '[REAL]'},
-329686               {'id': 'ab0002',
-329687                'descricao': "ancora TGLExt.Trinity.a_carga_e_produto_referencial_do_radical (Trinity): a bandeira e' verdadeira",
-329688                'onde': 'kf',
-329689                'caminho': ['ext_trinity_413_0055'],
-329690                'op': 'verdadeiro',
-329691                'estatuto': '[REAL]'},
-329692               {'id': 'ad0002',
-329693                'descricao': "ancora TGLExt.Trinity.a_carga_e_produto_referencial_do_radical (Trinity): a declaracao esta no relatorio de axiomas (so' com os "
-329694                             'tres axiomas, conferido pelo motor)',
-329695                'onde': 'kf',
-329696                'caminho': ['axiom_report', 'TGLExt.Trinity.a_carga_e_produto_referencial_do_radical'],
-329697                'op': 'existe',
-329698                'estatuto': '[REAL]'},
-329699               {'id': 'ab0003',
-329700                'descricao': "ancora TGLExt.Trinity.a_carga_se_manifesta_como_expoente (Trinity): a bandeira e' verdadeira",
-329701                'onde': 'kf',
-329702                'caminho': ['ext_trinity_413_0056'],
-329703                'op': 'verdadeiro',
-329704                'estatuto': '[REAL]'},
-329705               {'id': 'ad0003',
-329706                'descricao': "ancora TGLExt.Trinity.a_carga_se_manifesta_como_expoente (Trinity): a declaracao esta no relatorio de axiomas (so' com os tres "
-329707                             'axiomas, conferido pelo motor)',
-329708                'onde': 'kf',
-329709                'caminho': ['axiom_report', 'TGLExt.Trinity.a_carga_se_manifesta_como_expoente'],
-329710                'op': 'existe',
-329711                'estatuto': '[REAL]'},
-329712               {'id': 'ab0004',
-329713                'descricao': "ancora TGLExt.Trinity.a_conta_de_luz_da_maquina_da_teoria (Trinity): a bandeira e' verdadeira",
-329714                'onde': 'kf',
-329715                'caminho': ['ext_trinity_413_0057'],
-329716                'op': 'verdadeiro',
-329717                'estatuto': '[REAL]'},
-329718               {'id': 'ad0004',
-329719                'descricao': "ancora TGLExt.Trinity.a_conta_de_luz_da_maquina_da_teoria (Trinity): a declaracao esta no relatorio de axiomas (so' com os tres "
-329720                             'axiomas, conferido pelo motor)',
-329721                'onde': 'kf',
-329722                'caminho': ['axiom_report', 'TGLExt.Trinity.a_conta_de_luz_da_maquina_da_teoria'],
-329723                'op': 'existe',
-329724                'estatuto': '[REAL]'},
-329725               {'id': 'ab0005',
-329726                'descricao': "ancora TGLExt.Trinity.a_conta_de_luz_de_m_nomes (Trinity): a bandeira e' verdadeira",
-329727                'onde': 'kf',
-329728                'caminho': ['ext_trinity_413_0058'],
-329729                'op': 'verdadeiro',
-329730                'estatuto': '[REAL]'},
-329731               {'id': 'ad0005',
-329732                'descricao': "ancora TGLExt.Trinity.a_conta_de_luz_de_m_nomes (Trinity): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
-329733                             'conferido pelo motor)',
-329734                'onde': 'kf',
-329735                'caminho': ['axiom_report', 'TGLExt.Trinity.a_conta_de_luz_de_m_nomes'],
-329736                'op': 'existe',
-329737                'estatuto': '[REAL]'},
-329738               {'id': 'ab0006',
-329739                'descricao': "ancora TGLExt.Trinity.a_eletricidade_paga_o_expoente (Trinity): a bandeira e' verdadeira",
-329740                'onde': 'kf',
-329741                'caminho': ['ext_trinity_413_0059'],
-329742                'op': 'verdadeiro',
-329743                'estatuto': '[REAL]'},
-329744               {'id': 'ad0006',
-329745                'descricao': "ancora TGLExt.Trinity.a_eletricidade_paga_o_expoente (Trinity): a declaracao esta no relatorio de axiomas (so' com os tres "
-329746                             'axiomas, conferido pelo motor)',
-329747                'onde': 'kf',
-329748                'caminho': ['axiom_report', 'TGLExt.Trinity.a_eletricidade_paga_o_expoente'],
+327886          'the tape does in polynomial time is recognize the writing, not decide a bit that varies.',
+327887          '\\item \\textbf{The wall of the families} (module \\texttt{PombosNaFita418.AParedeDaFamilia}): a recognizer that is safe (yes only on a formula '
+327888          'without a Name) and complete (yes on every formula without a Name) is exactly the complement of the bit '
+327889          '(\\texttt{seguro\\_\\allowbreak{}e\\_\\allowbreak{}completo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}complemento}); a safe and complete '
+327890          'recognizer on the tape exists if and only if \\texttt{AFronteira} holds '
+327891          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}das\\_\\allowbreak{}familias}) [REAL]. The pigeonhole recognizer is on the tape and is safe '
+327892          '(\\texttt{o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}PHP\\_\\allowbreak{}e\\_\\allowbreak{}seguro}), but it is not complete '
+327893          '(\\texttt{o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}PHP\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}completo}): with fewer holes than '
+327894          'pigeons and at least one hole, the family with its two groups of clauses swapped has no Name '
+327895          '(\\texttt{phpTrocada\\_\\allowbreak{}sem\\_\\allowbreak{}nome}) and escapes the recognizer (\\texttt{phpTrocada\\_\\allowbreak{}escapa}); the exact '
+327896          'writing is not closed under permutation of the clauses '
+327897          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}exata\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}fechada\\_\\allowbreak{}por\\_\\allowbreak{}permutacao}) '
+327898          '[REAL]. The chain recognizes on the tape, by its exact writing, the typed family with fewer holes than pigeons; the typed family carries the diagonal '
+327899          "and is not Haken's (next item); the chain does not decide \\texttt{decideSAT} for every formula, and recognizing the family up to the order of the "
+327900          'clauses and the names of the variables stays [OPEN].',
+327901          '\\item \\textbf{The diagonal of the negatives} (module \\texttt{PombosNaFita418.ADiagonalDosNegativos}): the list of the negatives of the family '
+327902          '\\texttt{phpCNF} carries, for every variable u, the diagonal pair $\\neg$u $\\vee$ $\\neg$u, that is, the unit clause $\\neg$u '
+327903          '(\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}esta\\_\\allowbreak{}nos\\_\\allowbreak{}negativos}); with at least one pigeon, the block of the '
+327904          'first pigeon is also in the formula '
+327905          '(\\texttt{o\\_\\allowbreak{}primeiro\\_\\allowbreak{}bloco\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}formula}), and the formula has no '
+327906          'Name for every number of holes, including with holes to spare '
+327907          '(\\texttt{php\\_\\allowbreak{}sem\\_\\allowbreak{}nome\\_\\allowbreak{}para\\_\\allowbreak{}todo\\_\\allowbreak{}b}); one pigeon in one hole already '
+327908          'has no Name, and without the diagonal it fits (\\texttt{um\\_\\allowbreak{}pombo\\_\\allowbreak{}num\\_\\allowbreak{}buraco}, '
+327909          '\\texttt{sem\\_\\allowbreak{}a\\_\\allowbreak{}diagonal\\_\\allowbreak{}um\\_\\allowbreak{}pombo\\_\\allowbreak{}cabe}) [REAL]. The typed family is '
+327910          "not Haken's pigeonhole: it is refuted already by the unit clauses of the diagonal with the block of one pigeon. Haken's resolution wall holds for the "
+327911          'pigeonhole without the diagonal, with n + 1 pigeons in n holes (\\texttt{PHP\\_\\allowbreak{}formula}) [KNOWN]; the recognition and the wall of the '
+327912          'families do not change.',
+327913          '\\item \\textbf{The true pigeonhole} (module \\texttt{Fronteira418.QWEN.PombosFechamento}): the true pigeonhole, with the positive blocks and the '
+327914          'pairs $\\neg$u $\\vee$ $\\neg$v in the same hole with u $\\neq$ v, is written with the pieces of the family '
+327915          '(\\texttt{bloco\\_\\allowbreak{}na\\_\\allowbreak{}verdadeira}, \\texttt{par\\_\\allowbreak{}na\\_\\allowbreak{}verdadeira}); with more pigeons than '
+327916          'holes it has no Name (\\texttt{phpVerdadeira\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, \\texttt{PHP\\_\\allowbreak{}insatisfativel}), and with '
+327917          'enough holes it has a Name (\\texttt{phpVerdadeira\\_\\allowbreak{}tem\\_\\allowbreak{}nome}); with 1 $\\leq$ p $\\leq$ b, the true one has a Name '
+327918          'and the family \\texttt{phpCNF} does not: the diagonal changes the sense '
+327919          '(\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}muda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); with more pigeons than holes, the Lagrangian '
+327920          'of section 7 never vanishes: it is at least 1 at every word and with every non-negative multiplier '
+327921          '(\\texttt{na\\_\\allowbreak{}casa\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}nunca\\_\\allowbreak{}zera}) '
+327922          "[REAL]. Haken's bound (1985) for resolution is [KNOWN] and is not typed in the kernel.",
+327923          '\\item \\textbf{The wall of the machine of the deaths on the pigeonhole} (module \\texttt{PombosNaFita418.AParedeDaMaquinaDasMortes}): on the true '
+327924          'pigeonhole, without the diagonal, with b + 1 pigeons and b holes (\\texttt{PHP\\_\\allowbreak{}formula}), killing in the order of the machine the '
+327925          'letters of the first pigeon, the shadow after k deaths contains, for each choice of another pigeon in each hole already dead, the face with the '
+327926          'living letters of the first pigeon affirmed and, in each dead hole, the negation of the chosen pigeon '
+327927          '(\\texttt{invariante\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); after the b deaths, the shadow has at least q\\textsuperscript{b} faces, with q '
+327928          'the number of other pigeons (\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}cresce}); on the input of that formula on the tape '
+327929          '(\\texttt{aEntradaDosPombos}), the list of the machine of the deaths after the first b deaths has at least b\\textsuperscript{b} vectors '
+327930          '(\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); with b $\\geq$ 1, the length L of that input is at most 8$\\cdot$(b '
+327931          '+ 1)\\textsuperscript{7} (\\texttt{o\\_\\allowbreak{}comprimento\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); for every exponent c there is b with '
+327932          'L\\textsuperscript{c} smaller than the size of that list '
+327933          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}), and no power of the '
+327934          'length bounds those lists for every b (\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}cota\\_\\allowbreak{}as\\_\\allowbreak{}rodadas}) '
+327935          '[REAL]. Limit: it is the wall of this machine, in its order of the letters; the bound on the clock by the largest shadow '
+327936          '(\\texttt{tempo\\_\\allowbreak{}poli}) therefore gives no polynomial deadline in the length on that family; this module measures the lists, and the '
+327937          "steps are in the next item; it says nothing of another machine; Haken's bound (1985) for resolution in general is [KNOWN] and is not typed in the "
+327938          'kernel; \\texttt{AFronteira} stays [OPEN].',
+327939          '\\item \\textbf{The pigeonhole outside the logarithmic bucket} (module \\texttt{PombosNaFita418.ACasaForaDoBalde}): on the input of the true '
+327940          'pigeonhole, without the diagonal, with b + 1 pigeons and b holes (\\texttt{aEntradaDosPombos}), the number of holes does not exceed the length L of '
+327941          'the input (\\texttt{os\\_\\allowbreak{}buracos\\_\\allowbreak{}cabem}); for every exponent c there is a b on which that formula has no induced width '
+327942          'w, in the order of the letters, with 2\\textsuperscript{w+1} $\\leq$ L\\textsuperscript{c} '
+327943          '(\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}nao\\_\\allowbreak{}mora\\_\\allowbreak{}no\\_\\allowbreak{}balde\\_\\allowbreak{}logaritmico}), and '
+327944          'so, for every c, there is a pigeonhole that is not a formula of the bucket of logarithmic width of exponent c '
+327945          '(\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}balde}, with \\texttt{LarguraLogaritmica}) [REAL]: the '
+327946          'theorem that puts logarithmic width in P on the tape '
+327947          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}, section 5) does not '
+327948          'cover, with one fixed exponent, the whole family. The proof joins the bound on the lists by the width '
+327949          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}pela\\_\\allowbreak{}largura}) and the wall of the '
+327950          'lists (\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}). Limit: it is the '
+327951          "width in the order of the letters of this machine; it is not Haken's bound (1985), which is [KNOWN] and is not typed in the kernel; on that family "
+327952          'the bit is constant (\\texttt{PHP\\_\\allowbreak{}insatisfativel}) and is decided by another route, which does not touch \\texttt{AFronteira}, which '
+327953          'stays [OPEN].',
+327954          '\\item \\textbf{The steps of the machine of the deaths} (module \\texttt{PombosNaFita418.OsPassosDaMaquinaDasMortes}): no label of the program of the '
+327955          'machine \\texttt{mortesTM} pushes more than three times '
+327956          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes\\_\\allowbreak{}empilha\\_\\allowbreak{}ate\\_\\allowbreak{}tres}); '
+327957          'the growth of the stacks per step comes from the general lemma \\texttt{run\\_\\allowbreak{}growth} (module \\texttt{TM2WordBudget}, of the sealed '
+327958          'kernel); in the Mathlib contract, every configuration of the run that writes the output in n steps is reached in at most n steps '
+327959          '(\\texttt{antes\\_\\allowbreak{}da\\_\\allowbreak{}parada}, '
+327960          '\\texttt{a\\_\\allowbreak{}corrida\\_\\allowbreak{}cabe\\_\\allowbreak{}no\\_\\allowbreak{}relogio}), so that a stack that starts empty has at most '
+327961          '3$\\cdot$n cells (\\texttt{a\\_\\allowbreak{}pilha\\_\\allowbreak{}cota\\_\\allowbreak{}o\\_\\allowbreak{}relogio}); for every formula and every b up '
+327962          'to the length L of the input, the run passes through the configuration in which the stack S holds the list after b rounds '
+327963          '(\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}e\\_\\allowbreak{}alcancada}); hence, if the machine writes the output in n steps, that list has '
+327964          'at most 3$\\cdot$n vectors (\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}), and the largest '
+327965          'shadow M is at most 3$\\cdot$n '
+327966          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}); with the upper bound, the '
+327967          'clock of the machine lies between M/3 and 400$\\cdot$(L + 1)$^3$$\\cdot$(M + 1)$^3$ steps '
+327968          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra}); on the true pigeonhole, '
+327969          'without the diagonal, with b + 1 pigeons and b holes, if the machine writes the output in n steps, then b\\textsuperscript{b} $\\leq$ 3$\\cdot$n '
+327970          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); for every exponent c there is b on which the machine does not write '
+327971          'the output in L\\textsuperscript{c} steps '
+327972          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}passam\\_\\allowbreak{}de\\_\\allowbreak{}toda\\_\\allowbreak{}potencia}); no polynomial in the '
+327973          'length is a clock of the machine of the deaths: there is no polynomial p such that, on every formula, it writes some output in p(L) steps '
+327974          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes}); '
+327975          'and no inhabitant of the type of \\texttt{AFronteira} is the machine of the deaths with the identity alphabets '
+327976          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes\\_\\allowbreak{}nao\\_\\allowbreak{}testemunha\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+327977          '[REAL]. Of every tape machine, the module proves the wall of whoever stores: for every machine and every polynomial p there is b such that, on the '
+327978          'pigeonhole with b + 1 pigeons and b holes, of length L, the machine does not go in p(L) steps from a tape with at most L cells to a tape with as many '
+327979          'cells, adding all the stacks, as the list after b rounds has vectors '
+327980          '(\\texttt{quem\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}passa\\_\\allowbreak{}de\\_\\allowbreak{}todo\\_\\allowbreak{}polinomio}; '
+327981          'the growth of the tape is \\texttt{tape\\_\\allowbreak{}growth}, of the module \\texttt{Pareamento418.Pay}, section 10); the tape starts with the '
+327982          'input (\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}comeca\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}entrada}), and hence, for every '
+327983          'inhabitant of the type of \\texttt{AFronteira}, there is b on which no configuration of its run has on the tape as many cells as those vectors '
+327984          '(\\texttt{quem\\_\\allowbreak{}habita\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra}) '
+327985          '[REAL]. Limit: the wall of the steps is of this machine, in this order of the letters, and it says nothing of another machine: killing the letters in '
+327986          'another order or giving new names before killing is another machine; the wall of whoever stores is of whoever writes the whole list on the tape, at '
+327987          'least one cell per vector: it does not say that there is no machine with a polynomial clock, it does not say how to decide without storing, and it '
+327988          "holds for every inhabitant of the type, whether or not there is one; that time bounds space is [KNOWN]; Haken's bound (1985) for resolution in "
+327989          'general is [KNOWN] and is not typed in the kernel; \\texttt{AFronteira} stays [OPEN].',
+327990          '\\item \\textbf{The chain in the shadow of the deaths, down to the tape} (modules \\texttt{Fronteira418.ChainMortesS}, '
+327991          '\\texttt{Fronteira418.ChainMortesSCanonico}, \\texttt{Fronteira418.ChainMortesSNaMaquina}): on the chain of section 12 (\\texttt{chainCNF}), killing '
+327992          'the pivots in the order \\texttt{elim}, each choice of sides leaves its final clause in the shadow '
+327993          '(\\texttt{finalS\\_\\allowbreak{}mem\\_\\allowbreak{}mortesS\\_\\allowbreak{}elim}), and different choices leave different clauses '
+327994          '(\\texttt{finalS\\_\\allowbreak{}injective}): after those n + 1 deaths the shadow has at least 2\\textsuperscript{n} clauses '
+327995          '(\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}lower}, \\texttt{chain\\_\\allowbreak{}sombra\\_\\allowbreak{}mortes\\_\\allowbreak{}lower}); '
+327996          'the exchange of the letter i for the letter dim $-$ 1 $-$ i takes the pivot of step t to the index t (\\texttt{mirror\\_\\allowbreak{}X}, '
+327997          '\\texttt{mirror\\_\\allowbreak{}elim}), commutes with each death (\\texttt{morteS\\_\\allowbreak{}shadowMap}, '
+327998          '\\texttt{mortesS\\_\\allowbreak{}shadowMap}) and keeps the number of clauses (\\texttt{card\\_\\allowbreak{}shadowMap}), so that the chain with the '
+327999          'letters so exchanged (\\texttt{canonCNF}) has at least 2\\textsuperscript{n} clauses in the shadow after the first n + 1 deaths in the order of the '
+328000          'letters (\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}canonico\\_\\allowbreak{}lower}); that chain is the conversion of a raw formula '
+328001          '(\\texttt{canonRaw}, \\texttt{canonCNF\\_\\allowbreak{}eq\\_\\allowbreak{}comoCNF}), whose letters fit in the length of the input '
+328002          '(\\texttt{dim\\_\\allowbreak{}le\\_\\allowbreak{}tapeL}), and the extra letters the tape has do not change the count '
+328003          '(\\texttt{mortesS\\_\\allowbreak{}padShadow}, \\texttt{sombra\\_\\allowbreak{}cnf\\_\\allowbreak{}canonRaw}): on the formula that the machine of the '
+328004          'deaths reads from the tape, the shadow after the first n + 1 deaths has at least 2\\textsuperscript{n} clauses '
+328005          '(\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}naMaquina\\_\\allowbreak{}lower}), and the list of the machine after n + 1 rounds has at '
+328006          'least 2\\textsuperscript{n} vectors (\\texttt{chain\\_\\allowbreak{}rodada\\_\\allowbreak{}length\\_\\allowbreak{}lower}) [REAL]. Limit: it is the '
+328007          'bound of the first n + 1 rounds of this machine, in this order of the letters, on this family; it is not a time bound for another machine.',
+328008          '\\item \\textbf{The cost and the order of the deaths} (module \\texttt{Fronteira418.OCustoEAOrdemDasMortes}): the chain with the letter i exchanged '
+328009          'for dim $-$ 1 $-$ i (\\texttt{cadeiaEspelhada}) is the raw formula of the previous item '
+328010          '(\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}crua}); it has clauses of at most '
+328011          'three sides (\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres\\_\\allowbreak{}lados}), it has a Name '
+328012          'for n $>$ 0 (\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}tem\\_\\allowbreak{}solucao}, '
+328013          '\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}decide\\_\\allowbreak{}verdadeiro}), and its length on the tape is at most 20$\\cdot$(n + 1)$^2$ '
+328014          '(\\texttt{o\\_\\allowbreak{}comprimento\\_\\allowbreak{}da\\_\\allowbreak{}espelhada}); the operations of the machine of the deaths on it are at '
+328015          'least 2\\textsuperscript{n} (\\texttt{as\\_\\allowbreak{}operacoes\\_\\allowbreak{}dobram}), and, in the Mathlib contract, if the machine '
+328016          '\\texttt{mortesTM} writes the output in m steps, then 2\\textsuperscript{n} $\\leq$ 3$\\cdot$m '
+328017          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}da\\_\\allowbreak{}espelhada}, by the bound of the rounds of the previous item and by '
+328018          '\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}); for every exponent c there is n on which it does '
+328019          'not write the output in L\\textsuperscript{c} steps '
+328020          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}passam\\_\\allowbreak{}de\\_\\allowbreak{}toda\\_\\allowbreak{}potencia\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}), '
+328021          'and there is no polynomial p such that, on every formula with a Name and with clauses of at most three sides, the machine of the deaths writes some '
+328022          'output in p(L) steps '
+328023          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}) '
+328024          '[REAL]. On the other side: if the smallest letter of a clause is never, with the opposite sign, the smallest letter of another '
+328025          '(\\texttt{puraNaOrdem}), each death in the order of the tape only erases clauses '
+328026          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}so\\_\\allowbreak{}encolhe}), no round has more vectors than the clauses of the input '
+328027          '(\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}pura\\_\\allowbreak{}as\\_\\allowbreak{}rodadas\\_\\allowbreak{}nao\\_\\allowbreak{}crescem}), and '
+328028          'the machine writes the answer in 400$\\cdot$((L + 1)$^3$)$^2$ steps '
+328029          '(\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}pura\\_\\allowbreak{}o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}); the '
+328030          'chain, in its original letters, is so for n $>$ 0 '
+328031          '(\\texttt{a\\_\\allowbreak{}cadeia\\_\\allowbreak{}e\\_\\allowbreak{}pura\\_\\allowbreak{}na\\_\\allowbreak{}ordem}, '
+328032          '\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}original\\_\\allowbreak{}a\\_\\allowbreak{}cadeia\\_\\allowbreak{}sai\\_\\allowbreak{}em\\_\\allowbreak{}tempo\\_\\allowbreak{}polinomial}), '
+328033          'and the mirrored chain is the same chain with the letters renamed by an involution (\\texttt{espelhar\\_\\allowbreak{}duas\\_\\allowbreak{}vezes}). '
+328034          'The two measures together: for every exponent c there is n on which the chain comes out in 400$\\cdot$((L$_0$ + 1)$^3$)$^2$ steps in its original '
+328035          'letters and, with the letters in inverted order, having a Name, does not come out in L$_1$\\textsuperscript{c} steps '
+328036          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}) [REAL]. Limit: the bound is of the machine of the '
+328037          'deaths, which kills the letters in the order of the tape; it is not a bound for another machine, and it does not say that every formula has a good '
+328038          'order, nor how to find one: on the pigeonhole the deaths, in any order, are resolution '
+328039          '(\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}resolucao}), and every resolution refutation of it has exponential size '
+328040          '(Haken 1985) [KNOWN], outside the kernel; \\texttt{AFronteira} stays [OPEN].',
+328041          '\\item \\textbf{The deaths do not keep the three sides} (module \\texttt{Fronteira418.MortesEmTresLados}): there are two clauses of three sides '
+328042          '(\\texttt{inicial\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres}) on which the death of the first letter produces a clause of four '
+328043          'sides (\\texttt{a\\_\\allowbreak{}primeira\\_\\allowbreak{}morte\\_\\allowbreak{}produz\\_\\allowbreak{}quatro\\_\\allowbreak{}lados}); the shadow '
+328044          'after one death does not stay within the clauses of at most three sides '
+328045          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}nao\\_\\allowbreak{}permanece\\_\\allowbreak{}em\\_\\allowbreak{}tres\\_\\allowbreak{}lados}) '
+328046          '[REAL]: counting the clauses of at most three sides does not bound the shadow.',
+328047          '\\end{itemize}',
+328048          '\\subsection*{7. The Lagrangian as writing, the generator on the formula and the self-reduction of the sense}',
+328049          'The Lagrangian of the house adds, with non-negative multipliers, the cost of the violated clauses; its zero is the bit of the frontier. The items '
+328050          'below say what the Lagrangian, its dual and the TGL generator on the formula decide, and where each reading, taken to the tape with a polynomial '
+328051          'clock, is the frontier itself; then, how the self-reduction writes the Name by querying the decider, piece by piece, in a tape machine, and that '
+328052          'having the round it repeats, with a polynomial clock, is the frontier itself. Nothing in this section inhabits \\texttt{AFronteira}: the equivalences '
+328053          'rewrite it, and the decider of the loop is a hypothesis.',
+328054          '\\begin{itemize}',
+328055          '\\item \\textbf{The constants and the types, tied to the kernel} (modules \\texttt{Fronteira418.QWEN.ConstantesTGL}, '
+328056          '\\texttt{Fronteira418.QWEN.TiposBase}): the coupling is \\texttt{betatgl}, read from the coupling of the kernel, never a literal; 0 $<$ '
+328057          '$\\beta$\\_TGL $<$ 1 in every coupling (\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}pos}, '
+328058          '\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}lt\\_\\allowbreak{}one}), and in the coupling built from $\\alpha$, with 0 $<$ $\\alpha$ $<$ '
+328059          'e\\textsuperscript{$-$1/2}, $\\beta$\\_TGL = $\\alpha$$\\cdot$$\\surd$e holds '
+328060          "(\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}da\\_\\allowbreak{}emergencia}); the bit \\texttt{decideSAT} is the house's: it is true if and "
+328061          'only if the formula has a Name, a word that satisfies every clause (\\texttt{decideSAT\\_\\allowbreak{}iff}, '
+328062          '\\texttt{decideSAT\\_\\allowbreak{}true\\_\\allowbreak{}iff}, \\texttt{decideSAT\\_\\allowbreak{}false\\_\\allowbreak{}iff}); the value of a clause '
+328063          'at a word is 0 or 1, and it is 1 if and only if the word satisfies the clause (\\texttt{maxLiteral\\_\\allowbreak{}mem}, '
+328064          '\\texttt{maxLiteral\\_\\allowbreak{}le\\_\\allowbreak{}one}, \\texttt{maxLiteral\\_\\allowbreak{}eq\\_\\allowbreak{}one\\_\\allowbreak{}iff}) [REAL].',
+328065          '\\item \\textbf{The Lagrangian, the gap and the dual} (module \\texttt{Fronteira418.QWEN.ALagrangianaDaTGL}): with non-negative multipliers, each '
+328066          'term and the Lagrangian are non-negative (\\texttt{termo\\_\\allowbreak{}nonneg}, \\texttt{lagrangiana\\_\\allowbreak{}nonneg}); the Lagrangian is '
+328067          'zero at a word if and only if the word satisfies every clause (\\texttt{lagrangiana\\_\\allowbreak{}eq\\_\\allowbreak{}zero\\_\\allowbreak{}iff}), '
+328068          'and a violated clause puts it at 1 at least (\\texttt{um\\_\\allowbreak{}le\\_\\allowbreak{}lagrangiana}); without a Name it is at least 1 at every '
+328069          'word and with every multiplier of the domain: the gap is 1, uniform over every formula '
+328070          '(\\texttt{o\\_\\allowbreak{}gap\\_\\allowbreak{}e\\_\\allowbreak{}um}); the gap theorem, with the $\\beta$\\_TGL of the coupling, joins the two '
+328071          'faces: with a Name there is a KKT pair of zero residue, and without a Name the Lagrangian stays at $\\beta$\\_TGL at least '
+328072          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}ha\\_\\allowbreak{}kkt\\_\\allowbreak{}de\\_\\allowbreak{}residuo\\_\\allowbreak{}zero}, '
+328073          '\\texttt{teoremaDoGap}); the zero residue at a KKT pair exists if and only if there is a Name (\\texttt{eusounadaEresiduoZero}); without a Name, the '
+328074          'dual at the constant multipliers t $\\geq$ 0 is at least 1 + t and has no maximum (\\texttt{dual\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, '
+328075          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}dual\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}otimo}), and with a '
+328076          'Name every non-negative multiplier is optimal '
+328077          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}todo\\_\\allowbreak{}multiplicador\\_\\allowbreak{}e\\_\\allowbreak{}otimo}); the zero of the dual '
+328078          'at $\\mu$ = 0 is the bit of the frontier (\\texttt{ponteComDecideSAT}) [REAL]. Walls: at a word that satisfies every clause, every $\\mu$ $\\geq$ 0 '
+328079          'meets the KKT conditions, which do not fix the multipliers (\\texttt{kkt\\_\\allowbreak{}no\\_\\allowbreak{}nome}); the bridge that equates the Name '
+328080          'with a polynomial bound of the sum of the multipliers at the KKT pairs, and the equivalence between L = 0 and the Name at every KKT pair, are false '
+328081          'already on the formula [[x$_0$]] (\\texttt{ponteComDecideSAT\\_\\allowbreak{}enunciado\\_\\allowbreak{}original\\_\\allowbreak{}falha}, '
+328082          '\\texttt{eusounadaEresiduoZero\\_\\allowbreak{}enunciado\\_\\allowbreak{}original\\_\\allowbreak{}falha}), and the conjecture of the polynomial '
+328083          'bound, as stated, is false (\\texttt{conjecturaCotaPolinomial\\_\\allowbreak{}falsa}) [REAL].',
+328084          '\\item \\textbf{The star, the weight and the zero residue: the walls and the correct form} (modules \\texttt{Fronteira418.ParedeEstrela}, '
+328085          '\\texttt{Fronteira418.PesoEstrela}, \\texttt{Fronteira418.ParedeEusounada}, \\texttt{Fronteira418.EusounadaCorrigida}): there is a formula with a '
+328086          'Name whose star has no Name, and the star does not serve, without another proof, as a reduction that preserves SAT '
+328087          '(\\texttt{estrela\\_\\allowbreak{}nao\\_\\allowbreak{}preserva\\_\\allowbreak{}satisfacao}); satisfaction does not force the zero of the weighted '
+328088          'sum: the universal converse is false (\\texttt{ponderada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}zero\\_\\allowbreak{}universal}); '
+328089          'the equivalence between L = 0 and the true bit does not hold for every KKT solution '
+328090          '(\\texttt{eusounada\\_\\allowbreak{}universal\\_\\allowbreak{}e\\_\\allowbreak{}falso}) [REAL]. The correct form is existential, without uniqueness: '
+328091          'with a Name there is a KKT solution of zero residue, and a zero with non-negative multipliers gives the true bit '
+328092          '(\\texttt{eusounada\\_\\allowbreak{}existencial}, \\texttt{lagrange\\_\\allowbreak{}zero\\_\\allowbreak{}de\\_\\allowbreak{}decideSAT}, '
+328093          '\\texttt{decideSAT\\_\\allowbreak{}de\\_\\allowbreak{}lagrange\\_\\allowbreak{}zero}) [REAL].',
+328094          '\\item \\textbf{The Lagrangian on the tape and the reader} (module \\texttt{Fronteira418.QWEN.ALagrangianaDaTGL}): the bit that says whether the '
+328095          'Lagrangian has a zero, read on the formula of the tape, is \\texttt{decideSAT} '
+328096          '(\\texttt{zeroDaLagrangiana\\_\\allowbreak{}eq\\_\\allowbreak{}decideSAT}), and a Mathlib tape machine with a polynomial clock that writes it, '
+328097          'reading only the formula, exists if and only if \\texttt{AFronteira} holds; the type of those machines is the writing, \\texttt{AEscrita} '
+328098          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+328099          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); with the reader on the tape, the writing of the '
+328100          'Lagrangian is in the polynomial contract of Mathlib '
+328101          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}); the '
+328102          'reader exists: for every formula there is a word with which the writing is that of the Lagrangian '
+328103          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}existe}); and a machine with a polynomial clock that, from the formula, writes the formula with a '
+328104          'right reader gives \\texttt{AFronteira} (\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}fecha}, '
+328105          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}falta\\_\\allowbreak{}e\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}) [REAL]. '
+328106          'What is missing is writing, from the formula alone and in polynomial time, the formula with a right reader: that gives \\texttt{AFronteira} '
+328107          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}fecha}), and, for the reader of the sense, it is the '
+328108          'same as it (\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}) [REAL]; \\texttt{AFronteira} '
+328109          'stays [OPEN].',
+328110          '\\item \\textbf{The TGL generator on the formula: the gap is $\\beta$\\_TGL by definition, and the steps tend to the part on the Names} (module '
+328111          '\\texttt{Fronteira418.QWEN.ConexaoKMSGKLS}, whose name is a reading [ONTO]: no KMS state nor GKLS semigroup is typed in the module; the link of the '
+328112          'flow to the Lindblad of the frontier is the next item): on the space of the functions of the 2\\textsuperscript{n} words, with the diagonal '
+328113          'Hamiltonian that adds the violated clauses and P the projector on the Names, the generator G = $\\beta$\\_TGL(P $-$ 1) annihilates the Names and is '
+328114          '$-$$\\beta$\\_TGL on the complement (\\texttt{gerador\\_\\allowbreak{}anula\\_\\allowbreak{}os\\_\\allowbreak{}nomes}, '
+328115          '\\texttt{gerador\\_\\allowbreak{}no\\_\\allowbreak{}complemento}); the Names are exactly the kernel of the generator: G w = 0 if and only if P w = w '
+328116          '(\\texttt{gerador\\_\\allowbreak{}anula\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); if G w = $\\mu$ w with w $\\neq$ 0, then '
+328117          '$\\mu$ = 0 and there is a Name, or $\\mu$ = $-$$\\beta$\\_TGL and some word is not a Name '
+328118          '(\\texttt{os\\_\\allowbreak{}autovalores\\_\\allowbreak{}do\\_\\allowbreak{}gerador}), and each vector |x$\\rangle$ of the computational basis is an '
+328119          'eigenvector, of eigenvalue 0 if x is a Name and $-$$\\beta$\\_TGL if it is not '
+328120          '(\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}e\\_\\allowbreak{}autovetor}); the gap is $\\beta$\\_TGL by definition, the same on every formula '
+328121          'and every n, and the statement gap $\\geq$ 1/p(n), with p(n) $>$ 0, is only its positivity (\\texttt{gapEspectralPolinomial\\_\\allowbreak{}iff}); '
+328122          'the selector A\\_C = $-$H annihilates exactly what lives on the Names '
+328123          '(\\texttt{a\\_\\allowbreak{}seletora\\_\\allowbreak{}anula\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); k steps v $\\mapsto$ v + Gv '
+328124          'give Pv + (1 $-$ $\\beta$\\_TGL)$^k$(v $-$ Pv), and the steps tend to Pv (\\texttt{passo\\_\\allowbreak{}iterado}, '
+328125          '\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}negativo\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}nome}); '
+328126          'the flow of the Lagrangian itself, which multiplies each word by 1 $-$ $\\beta$\\_TGL raised to its cost, leaves only the Names, without using P '
+328127          '(\\texttt{fluxo\\_\\allowbreak{}iterado}, '
+328128          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}) '
+328129          '[REAL]. Wall: the projector on the Names reads the Name: P applied to the constant function 1 is nonzero if and only if there is a Name '
+328130          '(\\texttt{o\\_\\allowbreak{}projetor\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}nome}) [REAL]. The gap is the same on every formula; the '
+328131          'vector has one coordinate per word, 2\\textsuperscript{n} in all, and that the cost lies in writing P, which reads the Name, is a reading [ONTO]; '
+328132          'writing on the tape, with a polynomial clock, the bit that says whether there is a Name is \\texttt{AFronteira} itself '
+328133          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+328134          '[REAL], which stays [OPEN].',
+328135          '\\item \\textbf{The flow is the no-jump step of the Lindblad of the frontier, and it is the Gibbs weight} (module '
+328136          '\\texttt{Fronteira418.OFluxoEOLindblad}): the Lagrangian without multipliers is the number of violated clauses, the \\texttt{custoCNF} of the kernel '
+328137          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}sem\\_\\allowbreak{}multiplicadores\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}); '
+328138          'applied k times to the diagonal of a state, the flow of the previous item gives the diagonal of that state after k no-jump steps of the Lindblad of '
+328139          'the frontier, which has one jump $\\surd$$\\beta$\\_TGL$\\cdot$K\\_C per clause, with K\\_C the projector of the words that violate it '
+328140          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}populacao\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto}, '
+328141          'over \\texttt{passoDaFormula}, of the module \\texttt{OPassoEOLindblad}, in the kernel from before): the flow is the evolution of the populations on '
+328142          'the no-jump branch; starting from the vector of ones, the weight of a word after k steps is exp($-$s$\\cdot$c), with c the number of clauses it '
+328143          'violates and s = k$\\cdot$($-$ln(1 $-$ $\\beta$\\_TGL)): it is the Gibbs weight of the formula at the time s '
+328144          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}); the sum of '
+328145          'those weights is the partition of the house at that time and is the trace of the state after k no-jump steps, starting from the identity '
+328146          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}do\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}particao}, '
+328147          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}do\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}); with k $>$ '
+328148          'n$\\cdot$ln 2/$\\beta$\\_TGL, there is a Name if and only if that sum is at least 1 '
+328149          '(\\texttt{no\\_\\allowbreak{}fluxo\\_\\allowbreak{}bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares}, which is '
+328150          '\\texttt{bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares}, of the module \\texttt{OPassoEOFim}, in the kernel from before, said on the flow) '
+328151          '[REAL]. Limit: the no-jump branch does not preserve the trace, and the complete generator gives back in the jump what the step took '
+328152          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}salto\\_\\allowbreak{}devolve}, '
+328153          'of the module \\texttt{OLindbladDaFronteiraEmH4}, in the kernel from before); that the Gibbs weight is a KMS state is the general case of the module '
+328154          '\\texttt{FiniteTomita}, in the kernel from before, not instantiated here; the steps are linear in n, and each step acts on the 2\\textsuperscript{n} '
+328155          'weights at once: counting steps of the flow is not counting tape steps. \\texttt{AFronteira} stays [OPEN].',
+328156          '\\item \\textbf{The Hessian on the negatives and the map of the blocks} (modules \\texttt{Fronteira418.QWEN.ADagonalDosNegativos}, '
+328157          '\\texttt{Fronteira418.QWEN.MapaDeBloqueios}): the Hessian of the multilinear extension of the Lagrangian, restricted to the letters that appear '
+328158          'negated, is written with a zero diagonal, because the multilinear extension is affine in each letter [KNOWN], and, off the diagonal, with the mixed '
+328159          'difference of the two letters (\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
+328160          '\\texttt{diagonalNegativos\\_\\allowbreak{}naoNegativa}); on the clause $\\neg$x$_0$ $\\vee$ $\\neg$x$_1$, with zero multipliers, the mixed '
+328161          'difference of the two letters is 1 (\\texttt{diferencaMista\\_\\allowbreak{}do\\_\\allowbreak{}par}) [REAL]. Wall: on that clause, with zero '
+328162          'multipliers, the Hessian is [[0, 1], [1, 0]] (\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
+328163          '\\texttt{hessiana\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}01}, '
+328164          '\\texttt{hessiana\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}10}), and the quadratic form, negative at some vector '
+328165          '(\\texttt{hessiana\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}semidefinida}), is $-$2 at (1, $-$1) [REAL]; that the extension is therefore '
+328166          'not convex on the negatives is the calculus step [KNOWN]. The map joins in one term the statements of the seven entries: the coupling between 0 and '
+328167          '1, the writing of the zero equivalent to the frontier, the Hessian that is not positive semidefinite, the true pigeonhole without a Name, the refuted '
+328168          'conjecture of the bound, the bridge of the dual and the generator on the complement '
+328169          '(\\texttt{o\\_\\allowbreak{}mapa\\_\\allowbreak{}em\\_\\allowbreak{}teorema}) [REAL]. Six entries are marked as closed and one as [OPEN], writing on '
+328170          'the tape the bit of the zero, which is \\texttt{AFronteira}; the marks are set in the list of the map, and \\texttt{contagemBloqueios} counts them '
+328171          '[REAL].',
+328172          '\\item \\textbf{The self-reduction: from the decider to the writer of the reader} (modules \\texttt{Fronteira418.PonteDecisorEscritor}, '
+328173          '\\texttt{Fronteira418.IteracaoDoSentido}, \\texttt{Fronteira418.NomePorIteracao}, \\texttt{Fronteira418.ComputabilidadeDoSentido}): the reader of the '
+328174          'sense uses the bit \\texttt{decideSAT} to write, letter by letter, for each formula with a Name, a word that verifies it '
+328175          '(\\texttt{leitorDoSentido\\_\\allowbreak{}certo}), with one letter per name of the tape (\\texttt{leitorDoSentido\\_\\allowbreak{}length}); a machine '
+328176          'with a polynomial clock that writes, from the formula, the bits of that reader gives \\texttt{AFronteira} '
+328177          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}for\\_\\allowbreak{}polinomial}, '
+328178          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}sentido\\_\\allowbreak{}fecha}); the reader is the iteration of a step on a '
+328179          'state of three parts: the counter, which bounds the iterations; the residual formula, which does not grow; and the stack of bits, which receives one '
+328180          'letter per query and whose final reading, reversed, is the Name (\\texttt{leitorDoSentido\\_\\allowbreak{}eq\\_\\allowbreak{}iteracao}, '
+328181          '\\texttt{nome\\_\\allowbreak{}da\\_\\allowbreak{}iteracao}, \\texttt{bits\\_\\allowbreak{}iterate\\_\\allowbreak{}reverse}), and a polynomial loop of '
+328182          'that iteration gives \\texttt{AFronteira}, without a hypothesis on families of formulas '
+328183          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}laco\\_\\allowbreak{}for\\_\\allowbreak{}polinomial}); the '
+328184          'transformation between two queries, which fixes one letter, is primitive recursive (\\texttt{fixa\\_\\allowbreak{}primrec}) [REAL]. The '
+328185          'self-reduction of SAT is [KNOWN]; here it is written for the tape of the house and trades deciding for writing the reader, without inhabiting '
+328186          '\\texttt{AFronteira}.',
+328187          '\\item \\textbf{The round of the sense on the tape} (modules \\texttt{Fronteira418.FixaOnTape}, \\texttt{Fronteira418.RodadaDoSentido}, '
+328188          '\\texttt{Fronteira418.ConsultaComEstado}, \\texttt{Fronteira418.ColetaDoSentido}, \\texttt{Fronteira418.FiltrosDaResposta}, '
+328189          '\\texttt{Fronteira418.GuardaResposta}, \\texttt{Fronteira418.SeletorBool}, \\texttt{Fronteira418.SeletorLista}, '
+328190          '\\texttt{Fronteira418.SelecaoEntreMaquinas}, \\texttt{Fronteira418.ColetaOnTape}): the machine that fixes one letter copies each clause, runs over it '
+328191          'from back to front, writes the lowered clause and erases the satisfied ones; it is in the polynomial contract of Mathlib, in linear time, with clock '
+328192          '8L + 8 in the length L of the input (\\texttt{fixaOnTape}); the polynomial deadline of the decider on the residual query (letter fixed to true) does '
+328193          'not exceed its deadline on the initial formula, because the fixed formula does not grow '
+328194          '(\\texttt{custo\\_\\allowbreak{}decisor\\_\\allowbreak{}da\\_\\allowbreak{}consulta}); the query with the state preserved writes the bit of the query '
+328195          'followed by the intact state (\\texttt{consultaComEstado}), and the partial step of the round, which adds the bit to the stack and chooses the fixed '
+328196          'formula, is the data part of the step of the sense (\\texttt{passoParcial\\_\\allowbreak{}eq\\_\\allowbreak{}passoSentido}); the two filters recover, '
+328197          'from the encoded partial answer, the formula and the bit of the answer followed by the witness (\\texttt{soFormula\\_\\allowbreak{}resposta}, '
+328198          '\\texttt{soBits\\_\\allowbreak{}resposta}), and the sweep of the answer ends exactly at the stored guard '
+328199          '(\\texttt{guardaDriver\\_\\allowbreak{}pass}); the list selector and the selection between two machines keep exactly the list chosen by the guard '
+328200          '(\\texttt{nestedLoopOutput\\_\\allowbreak{}corpoPacote}, \\texttt{nestedLoopOutput\\_\\allowbreak{}corpoPacoteFrame}), and the Boolean selector runs '
+328201          'on a one-stack tape machine, in constant time (\\texttt{muxComputableInPolyTime}); the concrete round on the tape, with explicit output and clock, '
+328202          'depends only on the polynomial decider (\\texttt{maquinaDaRodadaConcreta}, \\texttt{round\\_\\allowbreak{}run\\_\\allowbreak{}concreto}): in it the '
+328203          'only step that is not built is the decider [REAL, with the decider given].',
+328204          '\\item \\textbf{The loop of the sense and its clock} (modules \\texttt{Fronteira418.LoopEmbed}, \\texttt{Fronteira418.LoopMachine}, '
+328205          '\\texttt{Fronteira418.LoopRun}, \\texttt{Fronteira418.LoopBound}): the round is embedded in a loop controller that preserves the outer stacks, the '
+328206          'fuel included: the start of the round is its embedded start, and the end goes to the check with the output preserved '
+328207          '(\\texttt{loopMap\\_\\allowbreak{}init}, \\texttt{loopMap\\_\\allowbreak{}halt}); the iteration machine, with external fuel and ordered reloading of '
+328208          'the output, starts in the loading phase and ends in the halting list (\\texttt{starts}, \\texttt{ends}); the full loop, with the canonical fuel of n '
+328209          'marks, defines the run with explicit output and clock (\\texttt{loop\\_\\allowbreak{}run}, \\texttt{loopClock}), and, with fuel of at most the length '
+328210          'of the encoded input, the clock is bounded by a fixed polynomial in the initial input, because at each round the encoding of the state grows by at '
+328211          'most one cell: one bit enters, and the formula does not grow (\\texttt{loopClock\\_\\allowbreak{}le\\_\\allowbreak{}bound}) [REAL, given the complete '
+328212          'decider]. The complete decider, a tape machine with a polynomial clock that runs the round with \\texttt{decideSAT}, is a hypothesis of the loop, not '
+328213          'a construction; the composition that delivers the Name from it is the next item.',
+328214          '\\item \\textbf{The composition: deciding is writing the reader} (modules \\texttt{Fronteira418.EscritaDoLeitorNaFita}, '
+328215          '\\texttt{Fronteira418.NCompleto}, \\texttt{Fronteira418.EquivalenciaDaRodada}): over the round, the loop is a polynomial machine: the formula is '
+328216          'packed with one fuel mark per clause symbol, one mark fewer than the number of names of the tape, and the loop makes one round per name '
+328217          '(\\texttt{empacotador}, \\texttt{marcas\\_\\allowbreak{}da\\_\\allowbreak{}formula}, \\texttt{laco}); the bits of the last round, reversed, are those '
+328218          'of the reader of the sense (\\texttt{os\\_\\allowbreak{}bits\\_\\allowbreak{}do\\_\\allowbreak{}laco}); with the packer, the loop, the projection of '
+328219          'the bits and the reversal composed, a complete decider writes the reader on a Mathlib tape machine with a polynomial clock, reading only the formula '
+328220          '(\\texttt{o\\_\\allowbreak{}escritor\\_\\allowbreak{}do\\_\\allowbreak{}leitor}), and a polynomial decider of the bit, put in the concrete round, '
+328221          'also writes it (\\texttt{o\\_\\allowbreak{}decisor\\_\\allowbreak{}escreve\\_\\allowbreak{}o\\_\\allowbreak{}leitor}); so \\texttt{AFronteira} holds '
+328222          'if and only if a polynomial machine writes the reader '
+328223          '(\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}), and the writing of the Lagrangian has a '
+328224          'machine if and only if the reader is written '
+328225          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}escrito}) [REAL]. By a second '
+328226          'assembly, with the linear package and extra queries, which do not harm the witness, the extended reader is right without depending on the decider '
+328227          '(\\texttt{leitorEstendido\\_\\allowbreak{}certo}), and, given a complete decider, its writing gives \\texttt{AFronteira} '
+328228          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}a\\_\\allowbreak{}rodada\\_\\allowbreak{}for\\_\\allowbreak{}dada}) [REAL]. '
+328229          'Wall: a complete decider exists if and only if \\texttt{AFronteira} holds: a polynomial decision produces the round, and a polynomial round produces '
+328230          'the frontier (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}equivale\\_\\allowbreak{}a\\_\\allowbreak{}rodada}) [REAL]. The polynomial round '
+328231          'is not a weaker hypothesis than the frontier: it is the self-reduction of SAT, decision $\\Leftrightarrow$ search [KNOWN], now whole on the tape; the '
+328232          'composition does not build the decider, and \\texttt{AFronteira} stays [OPEN].',
+328233          '\\end{itemize}',
+328234          '\\subsection*{8. The conditional triad, the psibit and the clock as an observable}',
+328235          'Each reading in this section gives the bit of \\texttt{decideSAT} from a quantity (the coordinate of the psibit, a pulse, a ratio of decay, a flow '
+328236          'response) and says what it costs. For the observables of the run itself (the pulse, the second jump, the observer, the single transition and, given '
+328237          'the certificate of light, the triad), giving them on every formula, with polynomial bounds, is the same as the machine having a polynomial clock '
+328238          '(\\texttt{timed\\_\\allowbreak{}iff\\_\\allowbreak{}watch}, \\texttt{second\\_\\allowbreak{}jump}, \\texttt{three\\_\\allowbreak{}views}, '
+328239          '\\texttt{triad\\_\\allowbreak{}exact}), and there being a machine with a polynomial clock is \\texttt{AFronteira} '
+328240          '(\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}timed}, \\texttt{frontier\\_\\allowbreak{}exact}); writing in polynomial time the comparison '
+328241          'of the registers of the verb is also \\texttt{AFronteira} (\\texttt{exact\\_\\allowbreak{}target}). The meter, the grid and the coupling give only '
+328242          'the direction from them to the frontier; on the psibit, the ratio, the gain, the sieve and the two readings only the reading of the bit from the '
+328243          'given quantity is typed, and producing it in polynomial time from the formula alone stays [OPEN]. The equivalences rewrite \\texttt{AFronteira}, they '
+328244          'do not inhabit it.',
+328245          '\\begin{itemize}',
+328246          '\\item \\textbf{The triad of the frontier} (module \\texttt{Fronteira418.Fronteira}): the central vectors of light are the invariants of the modular '
+328247          'clock (\\texttt{luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}referente\\_\\allowbreak{}invariante}); the complete transition opens the '
+328248          'signal on both faces and the reference keeps it (\\texttt{transicao\\_\\allowbreak{}completa}); a polynomial simulation gives \\texttt{AFronteira} '
+328249          '(\\texttt{simulacao\\_\\allowbreak{}TM2\\_\\allowbreak{}polinomial}), and the triad with that simulation closes it '
+328250          '(\\texttt{triade\\_\\allowbreak{}fecha\\_\\allowbreak{}fronteira}) [REAL, conditional on the simulation]. Walls: the exhaustive presentation does not '
+328251          'fill the polynomial simulation (\\texttt{nao\\_\\allowbreak{}simulacao\\_\\allowbreak{}exaustiva}), and there is no exhaustive triad '
+328252          '(\\texttt{nao\\_\\allowbreak{}existe\\_\\allowbreak{}triade\\_\\allowbreak{}exaustiva}) [REAL]. Only the simulation field produces '
+328253          '\\texttt{AFronteira}; invariance and reconstruction, alone, do not pay transitions, and the triad is not an unconditional proof.',
+328254          '\\item \\textbf{One complete transition} (module \\texttt{Fronteira418.UmaTransicao}): if each step of a one-cycle source is realized by a positive '
+328255          'and polynomially bounded number of real tape transitions, the time is bounded (\\texttt{tempo\\_\\allowbreak{}uma\\_\\allowbreak{}transicao}) and '
+328256          '\\texttt{AFronteira} holds (\\texttt{uma\\_\\allowbreak{}transicao\\_\\allowbreak{}fecha}) [REAL, conditional]. Wall: the exhaustive machine has no '
+328257          'such realization (\\texttt{nao\\_\\allowbreak{}uma\\_\\allowbreak{}transicao\\_\\allowbreak{}exaustiva}) [REAL]. The definition supplies neither the '
+328258          'source nor the jump.',
+328259          '\\item \\textbf{The psibit as a source, and the sending} (modules \\texttt{Fronteira418.PsibitFonte}, \\texttt{Fronteira418.PsibitEnvio}): the '
+328260          'traversal of the psibit is idempotent and forms a source with one cycle '
+328261          '(\\texttt{fonte\\_\\allowbreak{}psibit\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}ciclo}), and the return is the collapse of the state '
+328262          '(\\texttt{retorno\\_\\allowbreak{}psibit}) [REAL]; the sending inscribes the formula with an admissible weight '
+328263          '(\\texttt{envio\\_\\allowbreak{}peso\\_\\allowbreak{}admissivel}, \\texttt{retorno\\_\\allowbreak{}envio\\_\\allowbreak{}00}), and when ln 2/$\\beta$ '
+328264          '$<$ m, there is a Name if and only if 1/2\\textsuperscript{n} $\\leq$ the entry 00 of the return '
+328265          '(\\texttt{leitura\\_\\allowbreak{}exata\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}, '
+328266          '\\texttt{leitura\\_\\allowbreak{}exata\\_\\allowbreak{}decide\\_\\allowbreak{}formula}) [REAL]. The normalized sum runs over the cube of the '
+328267          '2\\textsuperscript{n} words and is not computable in the module; its implementation and the jump on the tape stay [OPEN].',
+328268          '\\item \\textbf{The quantized psibit and the ratio} (modules \\texttt{Fronteira418.PsibitQuantizado}, \\texttt{Fronteira418.PsibitRazao}): n + 3 bits '
+328269          'of the response are enough to decide (\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}precisao}, '
+328270          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}decide}, \\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}bits}, '
+328271          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}formula\\_\\allowbreak{}decide}, '
+328272          '\\texttt{resposta\\_\\allowbreak{}psibit\\_\\allowbreak{}conta}); the ratio of two returns is the ratio of the beam '
+328273          '(\\texttt{retorno\\_\\allowbreak{}envioTempo\\_\\allowbreak{}00}, \\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}eq}), and with error $\\leq$ '
+328274          '2$\\beta$/5 there is a Name if and only if 1 $-$ 3$\\beta$/5 $<$ z (\\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}decide}, '
+328275          '\\texttt{razao\\_\\allowbreak{}psibit\\_\\allowbreak{}formula\\_\\allowbreak{}decide}) [REAL, under the given reading]. Producing the bits or z in '
+328276          'polynomial time from the formula alone stays [OPEN].',
+328277          '\\item \\textbf{The sending of the tape in cells and the packet} (modules \\texttt{Envio418.Packet}, \\texttt{Envio418.Robust}, '
+328278          '\\texttt{Envio418.Bank}): the formula in a 2$\\times$2 state with an address in base 8 keeps the Name (\\texttt{name\\_\\allowbreak{}kept}), with '
+328279          'linear storage (\\texttt{linear\\_\\allowbreak{}storage}) and the state before and after the traversal (\\texttt{before}, \\texttt{after}); every '
+328280          'reading within 1/5 is common to all formulas, and no reading function at that tolerance decides the packed sending '
+328281          '(\\texttt{common\\_\\allowbreak{}reading}, \\texttt{packed\\_\\allowbreak{}obstruction}); the robust sending, three cells per symbol, recovers the '
+328282          'tape (\\texttt{robust\\_\\allowbreak{}tape}) [REAL]. The bank of cells reads the tape and the label (\\texttt{read\\_\\allowbreak{}valid}, '
+328283          '\\texttt{bank\\_\\allowbreak{}end}), and carries an already given polynomial clock into the transition (\\texttt{realize\\_\\allowbreak{}bank}) '
+328284          '[REAL, under the given clock]; the bank does not produce the clock.',
+328285          '\\item \\textbf{The pulse, the jumps and the scope} (modules \\texttt{Envio418.Pulse}, \\texttt{Envio418.ClockBridge}, \\texttt{Envio418.Scope}): the '
+328286          'pulse equals 1 while the machine has not halted, and having the pulse with a clock is having the simulation '
+328287          '(\\texttt{timed\\_\\allowbreak{}iff\\_\\allowbreak{}watch}), and \\texttt{AFronteira} is equivalent to there being a machine with a clock '
+328288          '(\\texttt{frontier\\_\\allowbreak{}iff\\_\\allowbreak{}timed}); the first jump always exists, the second jump is equivalent to the clock '
+328289          '(\\texttt{second\\_\\allowbreak{}jump}), the three views coincide (\\texttt{three\\_\\allowbreak{}views}), and \\texttt{AFronteira} is equivalent to '
+328290          'there being a machine and a polynomial with the second jump at every formula (\\texttt{frontier\\_\\allowbreak{}exact}) [REAL]. The triad, given the '
+328291          'certificate of light, is equivalent to the clock (\\texttt{triad\\_\\allowbreak{}exact}); on the exhaustive machine only the first jump exists '
+328292          '(\\texttt{first\\_\\allowbreak{}only}); the error envelope is exact, 20e$^2$ $<$ 1 (\\texttt{exact\\_\\allowbreak{}envelope}) [REAL]. These are '
+328293          'reformulations: supplying the pulse already is knowing the bound.',
+328294          '\\item \\textbf{The gain, the response and the reading of $\\beta$} (modules \\texttt{Vao418.Gain}, \\texttt{Vao418.Response}, '
+328295          '\\texttt{Vao418.ReadBeta}): the amplified gain is 1 $-$ (1 $-$ b)\\textsuperscript{m} (\\texttt{gain\\_\\allowbreak{}identity}); with m $>$ ln '
+328296          '2/$\\beta$, (1 $-$ $\\beta$)\\textsuperscript{m} $<$ 1/2 (\\texttt{half\\_\\allowbreak{}block}), and the clock m$\\cdot$(n + 2) contracts the '
+328297          '2\\textsuperscript{n} words (\\texttt{geometric\\_\\allowbreak{}clock}); the normalized retention separates, with a Name below 1/5 and without a Name '
+328298          'above 1 (\\texttt{normalized}), and a reading z within 1/5 decides at the fixed cut 7/10 (\\texttt{fixed\\_\\allowbreak{}cut}); the ratio of two '
+328299          'evaluations has separating sensitivity (\\texttt{sensitivity}), and there is a block m, depending only on $\\beta$, valid for every formula '
+328300          '(\\texttt{one\\_\\allowbreak{}block\\_\\allowbreak{}for\\_\\allowbreak{}every\\_\\allowbreak{}input}) [REAL; the decisions under the reading z]. '
+328301          'Obtaining z, a ratio of two sums of 2\\textsuperscript{n} terms, stays [OPEN].',
+328302          '\\item \\textbf{The sieve, the calibration and the count} (modules \\texttt{Vao418.Sieve}, \\texttt{Vao418.Stable}, \\texttt{Vao418.Digital}): the '
+328303          'sieve extracts the number of solutions from d + 1 samples with error $\\leq$ 1/8 when n + 3 $\\leq$ tri(d) (\\texttt{count\\_\\allowbreak{}error}); '
+328304          'with error $\\leq$ 1/64 in each sample, rounding recovers the number of models (\\texttt{recover}), and on the tape the bit is 1/2 $<$ sieve '
+328305          '(\\texttt{decide\\_\\allowbreak{}on\\_\\allowbreak{}tape}); the finite calibration of the parameter and the integer recurrence give the same count '
+328306          '(\\texttt{finite\\_\\allowbreak{}calibration}, \\texttt{integer\\_\\allowbreak{}count}) [REAL, under samples with the given error]. Each sample is a '
+328307          'sum of up to 2\\textsuperscript{n} terms; acquiring them with the required error stays [OPEN].',
+328308          '\\item \\textbf{The margin of the beam and the limit of the tolerance} (module \\texttt{Vao418.SharpPR}): with error $\\leq$ 2b/5, there is a Name if '
+328309          'and only if 1 $-$ 3b/5 $<$ z (\\texttt{pr\\_\\allowbreak{}gain}) [REAL, under the given reading]; with tolerance b/2, no threshold decides SAT on all '
+328310          'formulas of n letters (\\texttt{pr\\_\\allowbreak{}midpoint\\_\\allowbreak{}impossible}) [REAL]. The margin lies between 2b/5, which is enough, and '
+328311          'b/2, which is not.',
+328312          '\\item \\textbf{The jumps and the adaptive observer} (modules \\texttt{Vao418.Jumps}, \\texttt{Vao418.Adaptive}): on the trajectory of the machine, '
+328313          'the first repetition fixes the real halt (\\texttt{first\\_\\allowbreak{}repeat}), and if each step of a source machine is a jump of 1 to q tape '
+328314          'steps, the clock is that of the source times q (\\texttt{simulation\\_\\allowbreak{}time}); with an observer that decays at each live step, the clock '
+328315          'is bounded (\\texttt{adaptive\\_\\allowbreak{}bound}), and if the observer holds for every formula with polynomial bits and step, there is a '
+328316          'polynomial machine (\\texttt{bounded\\_\\allowbreak{}machine}) and \\texttt{AFronteira} holds (\\texttt{conditional\\_\\allowbreak{}frontier}) [REAL, '
+328317          'under the observer and the jump]. The observer for every input is a hypothesis [OPEN].',
+328318          '\\item \\textbf{The two readings and the margin of the verb} (modules \\texttt{Verbo418.TwoReadings}, \\texttt{Verbo418.Margin}, '
+328319          '\\texttt{Verbo418.OpenFlow}): the ratio of the beam is $\\geq$ 4/5 with a Name and $\\leq$ 1/2 without a Name '
+328320          '(\\texttt{two\\_\\allowbreak{}readings}); a reading within 3/20 decides (\\texttt{robust\\_\\allowbreak{}reading}), and in the half-life dynamics the '
+328321          'ratio of the responses is that ratio (\\texttt{dynamic\\_\\allowbreak{}decision}); with a Name the ratio exceeds 9/10, and the constant margin '
+328322          'decides at the cut 7/10 (\\texttt{constant\\_\\allowbreak{}margin}); in the two-face dephasing flow calibrated by $\\tau$(a $-$ b)$^2$/2 = ln 2, the '
+328323          'reading of precision 1/5 of the ratio of the responses decides (\\texttt{open\\_\\allowbreak{}discriminant}) [REAL, under the given reading]. The '
+328324          'two-face flow preserves the trace, the cross term decays by e\\textsuperscript{$-$t$\\Delta$$^2$/2}, with $\\Delta$ = a $-$ b '
+328325          '(\\texttt{gap\\_\\allowbreak{}law}), a nonzero cross term identifies (a $-$ b)$^2$, not the sign (\\texttt{identifiable}), and the half-life is the '
+328326          'calibrated one (\\texttt{half\\_\\allowbreak{}life}) [REAL]. The 1/2 of the beam is not the value of $\\beta$.',
+328327          '\\item \\textbf{The binary cost, the raw clock and the response on the tape} (modules \\texttt{Verbo418.BinaryCost}, \\texttt{Verbo418.RawClock}, '
+328328          '\\texttt{Verbo418.TapeResponse}): the bit is the comparison of two integers of n + k$\\cdot$$|\\varphi|$ bits '
+328329          '(\\texttt{int\\_\\allowbreak{}decision}); the two registers stay below 2\\textsuperscript{L$^2$ + 4L + 4}, the comparison is \\texttt{decideSAT} '
+328330          '(\\texttt{same\\_\\allowbreak{}output}, \\texttt{register\\_\\allowbreak{}bits}), and \\texttt{AFronteira} is equivalent to there being a polynomial '
+328331          'machine for that comparison (\\texttt{exact\\_\\allowbreak{}target}) [REAL]. The formula of the tape goes to the typed form without losing the Name '
+328332          '(\\texttt{tape\\_\\allowbreak{}sat}), and a digit in eighths within 1/5 of the ratio gives the bit '
+328333          '(\\texttt{output\\_\\allowbreak{}from\\_\\allowbreak{}response}) [REAL, under the given digit]. Computing the registers is a sum over '
+328334          '2\\textsuperscript{L} words [OPEN].',
+328335          '\\item \\textbf{The meter, the grid and the clock of the verb} (modules \\texttt{Verbo418.Meter}, \\texttt{Verbo418.Grid}, '
+328336          '\\texttt{Verbo418.VerboClock}): a finite-range meter that follows the real configurations gives a polynomial machine and \\texttt{AFronteira} '
+328337          '(\\texttt{frontier\\_\\allowbreak{}of\\_\\allowbreak{}meter}); the integer grid, halving every q steps, too (\\texttt{grid\\_\\allowbreak{}machine}); '
+328338          'the rate comes from a nonzero cross term (\\texttt{identify\\_\\allowbreak{}rate}), the fixed part alone does not mark the first halt '
+328339          '(\\texttt{fixed\\_\\allowbreak{}cannot\\_\\allowbreak{}time}), and a local coupling that embeds the configuration in the flow gives '
+328340          '\\texttt{AFronteira} (\\texttt{frontier\\_\\allowbreak{}from\\_\\allowbreak{}flow}) [REAL, under the meter, the grid or the coupling]. Walls: for the '
+328341          'exhaustive decider, no polynomial meter and no polynomial grid hold (\\texttt{exhaustive\\_\\allowbreak{}obstruction}, '
+328342          '\\texttt{grid\\_\\allowbreak{}exhaustive\\_\\allowbreak{}obstruction}) [REAL]. The hypotheses for a real machine stay [OPEN].',
+328343          '\\item \\textbf{The three folds: the cuts, the torus and the half-time} (module \\texttt{Fronteira418.AsTresDobras}): the weight of a word after k '
+328344          'cuts of factor r is r raised to k times the number of clauses it violates (\\texttt{peso}, over \\texttt{custoCNF}, in the kernel from before); the '
+328345          'cuts form a semigroup (\\texttt{os\\_\\allowbreak{}cortes\\_\\allowbreak{}sao\\_\\allowbreak{}semigrupo}), on the words of cost zero the cut removes '
+328346          'nothing (\\texttt{na\\_\\allowbreak{}borda\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}nao\\_\\allowbreak{}tira}), and outside them, with '
+328347          '0 $\\leq$ r $\\leq$ 1, the weight after k cuts is at most r\\textsuperscript{k} '
+328348          '(\\texttt{fora\\_\\allowbreak{}da\\_\\allowbreak{}borda\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}tira}); the cube of the words has '
+328349          '2\\textsuperscript{n} points, and the beam is the sum of the weights of all of them '
+328350          '(\\texttt{o\\_\\allowbreak{}toro\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n\\_\\allowbreak{}pontos}, '
+328351          '\\texttt{o\\_\\allowbreak{}toro\\_\\allowbreak{}num\\_\\allowbreak{}tempo}); the half-time ln 2/$\\beta$ halves (\\texttt{meioTempo}, '
+328352          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}divide\\_\\allowbreak{}ao\\_\\allowbreak{}meio}), and with n + 1 half-times of '
+328353          'cuts, that is, (n + 1)$\\cdot$ln 2 $\\leq$ $\\beta$$\\cdot$k, one has 2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$)\\textsuperscript{k} $<$ 1 '
+328354          '(\\texttt{os\\_\\allowbreak{}meios\\_\\allowbreak{}tempos\\_\\allowbreak{}em\\_\\allowbreak{}cortes}, '
+328355          '\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}paga\\_\\allowbreak{}a\\_\\allowbreak{}entropia}); then, for every rate '
+328356          '$\\beta$ with 0 $<$ $\\beta$ $\\leq$ 1, the beam of factor 1 $-$ $\\beta$ is at least 1 if and only if there is a Name, and its integer part is the '
+328357          'number of Names (\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}dobras}) [REAL]. Wall: the reading that compares the beam with 1 is right on every '
+328358          'formula of n letters if and only if 2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} $<$ 1 '
+328359          '(\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}exato}); with fewer cuts, the empty clause, which has no '
+328360          'Name, passes the reading '
+328361          '(\\texttt{sem\\_\\allowbreak{}a\\_\\allowbreak{}entropia\\_\\allowbreak{}paga\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}erra}) '
+328362          '[REAL]. Wall of the tape: the beam sums 2\\textsuperscript{n} weights; writing on the tape, with a polynomial clock and receiving only the formula, '
+328363          'the bit that this reading gives is the same as \\texttt{AFronteira} '
+328364          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}dobras\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+328365          'which is \\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
+328366          'of the module \\texttt{OPrecoDoReconhecimento}, in the kernel from before) [REAL]. That the cut is the step 1 $-$ $\\beta$ on each violated clause, '
+328367          'that the edge is the Names, that the torus is the cube of the words and that each half-time records one bit of entropy is the reading of the module '
+328368          '[ONTO]; the rate $\\beta$ of this module is any real with 0 $<$ $\\beta$ $\\leq$ 1, and the module does not link it to $\\beta$\\_TGL; the number of '
+328369          'cuts is linear in n, and the tape cost of reading the torus in one time is the frontier; \\texttt{AFronteira} stays [OPEN].',
+328370          '\\item \\textbf{The optimum and the perfect: the fraction of the clauses and the probability of success} (module '
+328371          '\\texttt{Fronteira418.OOtimoEOPerfeito}): counting the clauses that a reading fulfils, with the same count as the verifier of the tape '
+328372          '(\\texttt{satisfeitas}, \\texttt{tudo\\_\\allowbreak{}cumprido}), on a formula without an empty clause one of the two constant readings fulfils at '
+328373          'least half of the clauses (\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}e\\_\\allowbreak{}garantida}); for every fraction a/b smaller than one '
+328374          'there is a formula without a Name with a reading that fulfils at least a/b of the clauses '
+328375          '(\\texttt{o\\_\\allowbreak{}otimo\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; at 988/1000, '
+328376          '\\texttt{o\\_\\allowbreak{}otimo\\_\\allowbreak{}de\\_\\allowbreak{}noventa\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}); '
+328377          'for 0 $<$ a $\\leq$ b, the padded formula, with a copies of the formula and (b $-$ a)$\\cdot$m empty clauses, m being the number of clauses '
+328378          '(\\texttt{acolchoa}, of b$\\cdot$m clauses, \\texttt{comprimento\\_\\allowbreak{}acolchoa}), has a reading that fulfils at least a/b of its clauses '
+328379          'if and only if the formula has a Name (\\texttt{o\\_\\allowbreak{}limiar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}; at 988/1000, '
+328380          '\\texttt{o\\_\\allowbreak{}limiar\\_\\allowbreak{}de\\_\\allowbreak{}noventa\\_\\allowbreak{}e\\_\\allowbreak{}oito\\_\\allowbreak{}e\\_\\allowbreak{}oito}), '
+328381          'and the bit of that threshold is \\texttt{decideSAT} '
+328382          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}do\\_\\allowbreak{}limiar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}decideSAT}) [REAL]: '
+328383          'deciding whether the optimum reaches a fixed fraction is deciding the Name. In a procedure with a coin, which proposes a reading for each throw of a '
+328384          'finite type, the throw that passes the verifier of the tape gives a Name (\\texttt{acha}, '
+328385          '\\texttt{sem\\_\\allowbreak{}falso\\_\\allowbreak{}positivo}); if, on a formula with a Name, at most 12 of every 1000 throws do not find, the answer '
+328386          'of k throws (\\texttt{repete}) is wrong on at most a fraction 2\\textsuperscript{$-$6k} of the sequences of throws, and on a formula without a Name '
+328387          'it is wrong on none (\\texttt{a\\_\\allowbreak{}repeticao\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}erro}, with '
+328388          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}nunca\\_\\allowbreak{}erra} and \\texttt{as\\_\\allowbreak{}falhas\\_\\allowbreak{}caem}) [REAL, '
+328389          'under the hypothesis on the throws]. Wall: the constant answer yes is right on 988 of 1000 formulas of one sample, the constant answer no is right on '
+328390          '988 of 1000 of another, and the bit changes between the empty formula and the empty clause '
+328391          '(\\texttt{o\\_\\allowbreak{}acerto\\_\\allowbreak{}medio\\_\\allowbreak{}depende\\_\\allowbreak{}da\\_\\allowbreak{}amostra}) [REAL]: average '
+328392          'success, without saying on which formulas, is not decision. Limit: no tape machine is written in this module, neither for the threshold nor for the '
+328393          'repetition, and the writing of the padding on the tape is not typed; that guaranteeing in polynomial time more than 7/8 of the clauses on the '
+328394          'formulas of three sides with a Name is already NP-hard (Håstad 2001) and that a polynomial procedure with a coin that finds the Name with a fixed '
+328395          'chance puts NP in RP are [KNOWN] and are not typed in the kernel; the question with a coin is not \\texttt{AFronteira}, which asks for a machine '
+328396          'without a coin; \\texttt{AFronteira} stays [OPEN].',
+328397          '\\end{itemize}',
+328398          '\\subsection*{9. The exhaustive machine and the five-stack reader, in real tape steps}',
+328399          'The items below count real steps of the Mathlib tape machine, not ledger units. Each bound holds for the named machine and for the house encoding.',
+328400          '\\begin{itemize}',
+328401          '\\item \\textbf{The lower bound of the exhaustive machine} (module \\texttt{Residuo418.ActualSteps}): for the fixed exhaustive machine, on a formula '
+328402          'without a Name, the real steps are $\\geq$ 2\\textsuperscript{L}, with L the length of the encoding (\\texttt{actual\\_\\allowbreak{}lower}, '
+328403          '\\texttt{paid\\_\\allowbreak{}lower}), and lie between that bound and the time of the machine (\\texttt{actual\\_\\allowbreak{}sandwich}); no '
+328404          'polynomial bounds that machine on all formulas (\\texttt{no\\_\\allowbreak{}polynomial\\_\\allowbreak{}clock}); every polynomial decider would be '
+328405          'another presentation (\\texttt{distinct\\_\\allowbreak{}presentation}) [REAL]. The bound is of that machine; it says nothing of another machine, and '
+328406          'it does not refute \\texttt{AFronteira}.',
+328407          '\\item \\textbf{Space, visits and the same input} (modules \\texttt{Residuo418.Space}, \\texttt{Residuo418.Returns}, \\texttt{Residuo418.Meeting}): '
+328408          'the exhaustive machine uses at most 2|w| + 1 stack cells in every reached configuration, even on malformed input '
+328409          '(\\texttt{space\\_\\allowbreak{}bound}); on a formula without a Name, the lens of the zone takes only two values and visits zone 1 at least '
+328410          '2\\textsuperscript{L} times (\\texttt{two\\_\\allowbreak{}bins}, \\texttt{exponential\\_\\allowbreak{}visits}); on the same input, linear stack lives '
+328411          'with 2\\textsuperscript{L} steps (\\texttt{stack\\_\\allowbreak{}and\\_\\allowbreak{}time}), and on a family where the pruned reader is immediate the '
+328412          'exhaustive machine still spends 2\\textsuperscript{L} (\\texttt{same\\_\\allowbreak{}input}) [REAL]. Linear space does not give polynomial time.',
+328413          '\\item \\textbf{The basin} (module \\texttt{Residuo418.Basin}): \\texttt{AFronteira} is equivalent to a bounded field of distinct positions and of '
+328414          'visits per position, both polynomial (\\texttt{frontier\\_\\allowbreak{}iff}, \\texttt{height\\_\\allowbreak{}iff}); the time is the product of the '
+328415          'field by the visits (\\texttt{time\\_\\allowbreak{}product}); a local ticket that separates the visits gives \\texttt{AFronteira} '
+328416          '(\\texttt{local\\_\\allowbreak{}ticket\\_\\allowbreak{}suffices}) [REAL; the last under the space, the size and the ticket]. The equivalences rewrite '
+328417          '\\texttt{AFronteira}; the ticket is not built [OPEN].',
+328418          '\\item \\textbf{The five-stack machine} (modules \\texttt{TM2Ativa418.Machine}, \\texttt{TM2Ativa418.Cells}, \\texttt{TM2Ativa418.Survey}, '
+328419          '\\texttt{TM2Ativa418.Search}): the five-stack machine scans the signs and the counter pays carries only at the free positions (\\texttt{varredura}, '
+328420          '\\texttt{rodada}); the rank of the counter is $<$ 2\\textsuperscript{count} (\\texttt{rank\\_\\allowbreak{}lt}); the preparation scan builds the '
+328421          'table in 2L + 1 steps (\\texttt{survey\\_\\allowbreak{}result}); an increment costs $\\leq$ |d| + 1 steps (\\texttt{carry}), and n candidates cost n '
+328422          'times a per-candidate cost (\\texttt{search}) [REAL].',
+328423          '\\item \\textbf{Capacity and mass} (modules \\texttt{TM2Ativa418.Capacity}, \\texttt{TM2Ativa418.MassBound}): if there is a Name, it is among the '
+328424          'fillings of the table (\\texttt{complete}); the mixed indices are at most the integer square root of L (\\texttt{capacity}), because each mixed index '
+328425          'costs two markers and two chains in the input (\\texttt{mixed\\_\\allowbreak{}weight}) [REAL].',
+328426          '\\item \\textbf{The five-stack reader} (module \\texttt{TM2Ativa418.Reader}): the machine is a real decider of \\texttt{decideSAT} in the Mathlib '
+328427          'contract (\\texttt{solver}, \\texttt{execution}), with clock $\\leq$ 2\\textsuperscript{r}$\\cdot$(6L + 4) + 8L + 10, r the integer square root of L '
+328428          '(\\texttt{clock\\_\\allowbreak{}upper}) [REAL]. The clock is subexponential, not polynomial.',
+328429          '\\item \\textbf{The barrier, the family and the twins} (modules \\texttt{TM2Ativa418.Lower}, \\texttt{TM2Ativa418.Barrier}, '
+328430          '\\texttt{TM2Ativa418.Family}, \\texttt{TM2Ativa418.Twins}): the long search costs the whole prefix (\\texttt{long\\_\\allowbreak{}search}); on a '
 ````

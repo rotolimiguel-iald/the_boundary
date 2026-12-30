@@ -1,839 +1,561 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 343 de 484 · reading edition, part 343 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 343 de 542 · reading edition, part 343 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 320.487 a 321.313 do um.py; bytes [63026286, 63100468) da fonte (o original exato desta faixa: `curl -L -r 63026286-63100467 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 322.424 a 322.972 do um.py; bytes [68329895, 68405997) da fonte (o original exato desta faixa: `curl -L -r 68329895-68405996 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0342.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0344.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0343.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-320487                     'TGLExt.BootstrapFamilyLowerBound.no_polynomial_bootstrap_bound',
-320488                     'TGLExt.BootstrapFamilyLowerBound.no_polynomial_exact_step_realization',
-320489                     'TGLExt.BootstrapFamilyProbe.condemnedCore',
-320490                     'TGLExt.BootstrapFamilyProbe.familyRaw',
-320491                     'TGLExt.BootstrapFamilyProbe.familyTerminalChoices',
-320492                     'TGLExt.BootstrapFamilyProbe.firstSignalWithin',
-320493                     'TGLExt.BootstrapFamilyProbe.firstSignalWithin._f',
-320494                     'TGLExt.BootstrapFamilyProbe.firstSignalWithin._unsafe_rec',
-320495                     'TGLExt.BootstrapFamilyProbe.gadget',
-320496                     'TGLExt.BootstrapFamilyProbe.observeFamily',
-320497                     'TGLExt.BootstrapFamilyProbe.terminalChoicesWithin',
-320498                     'TGLExt.BootstrapFamilyProbe.terminalChoicesWithin._f',
-320499                     'TGLExt.BootstrapFamilyProbe.terminalChoicesWithin._unsafe_rec',
-320500                     'TGLExt.BootstrapFamilyCNFShift.familyPrefixCNF',
-320501                     'TGLExt.BootstrapFamilyCNFShift.familyShift',
-320502                     'TGLExt.BootstrapFamilyCNFShift.paraCNF_eq_rawCNFAt',
-320503                     'TGLExt.BootstrapFamilyCNFShift.paraCNF_family_succ_decomp',
-320504                     'TGLExt.BootstrapFamilyCNFShift.rawCNFAt',
-320505                     'TGLExt.BootstrapFamilyCNFShift.rawCNFAt_family_succ_decomp',
-320506                     'TGLExt.BootstrapFamilyCNFShift.rawCNFAt_shiftRaw4',
-320507                     'TGLExt.BootstrapFamilyCNFShift.rawClauseAt',
-320508                     'TGLExt.BootstrapFamilyCNFShift.rawClauseAt_shiftClause4',
-320509                     'TGLExt.BootstrapFamilyCNFShift.rawLiteralAt',
-320510                     'TGLExt.BootstrapFamilyCNFShift.rawLiteralAt_shiftPair4',
-320511                     'TGLExt.BootstrapFamilyContext.ac_bd_contexts_are_distinct',
-320512                     'TGLExt.BootstrapFamilyContext.avoidsCoordinate',
-320513                     'TGLExt.BootstrapFamilyContext.avoidsCoordinate_cons_literal',
-320514                     'TGLExt.BootstrapFamilyContext.conteudoDe_cons_literal_self',
-320515                     'TGLExt.BootstrapFamilyContext.conteudoDe_none_of_avoids',
-320516                     'TGLExt.BootstrapFamilyContext.literalEquation',
-320517                     'TGLExt.BootstrapFamilyContext.literalEquation_avoids',
-320518                     'TGLExt.BootstrapFamilyContext.mesmaLiteral_false_of_var_ne',
-320519                     'TGLExt.BootstrapFamilyContext.mesmoPonto_false_of_conteudo_ne',
-320520                     'TGLExt.BootstrapFamilyContext.prefix_literal_does_not_match_shifted',
-320521                     'TGLExt.FamilyCoreShortcut.candidateCheck',
-320522                     'TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_1',
-320523                     'TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_1.else_eq',
-320524                     'TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_2',
-320525                     'TGLExt.FamilyCoreShortcut.candidateCheck._sparseCasesOn_2.else_eq',
-320526                     'TGLExt.FamilyCoreShortcut.candidateCheck_sound',
-320527                     'TGLExt.FamilyCoreShortcut.clause_comparison_budget',
-320528                     'TGLExt.FamilyCoreShortcut.coreCheck',
-320529                     'TGLExt.FamilyCoreShortcut.coreCheck_sound',
-320530                     'TGLExt.FamilyCoreShortcut.detectCore',
-320531                     'TGLExt.FamilyCoreShortcut.detectCore_family',
-320532                     'TGLExt.FamilyCoreShortcut.detectCore_sound',
-320533                     'TGLExt.FamilyCoreShortcut.full_scan_budget',
-320534                     'TGLExt.FamilyCoreShortcut.scanBudget',
-320535                     'TGLExt.FamilyCoreShortcut.scanBudget._f',
-320536                     'TGLExt.FamilyCoreShortcut.scanBudget._unsafe_rec',
-320537                     'TGLExt.FamilyCoreShortcut.scanBudget_le',
-320538                     'TGLExt.FamilyCoreShortcut.shortcut',
-320539                     'TGLExt.FamilyCoreShortcut.shortcut_correct',
-320540                     'TGLExt.FamilyCoreShortcut.shortcut_eq_solveIALD',
-320541                     'TGLExt.FamilyCoreShortcut.shortcut_family',
-320542                     'TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_A',
-320543                     'TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_B',
-320544                     'TGLExt.BootstrapFamilyDoorAdmissions.clean_doors_zero',
-320545                     'TGLExt.BootstrapFamilyDoorAdmissions.closure_A',
-320546                     'TGLExt.BootstrapFamilyDoorAdmissions.closure_B',
-320547                     'TGLExt.BootstrapFamilyDoorAdmissions.door_A_not_condemned',
-320548                     'TGLExt.BootstrapFamilyDoorAdmissions.door_B_not_condemned',
-320549                     'TGLExt.BootstrapFamilyDoorAdmissions.door_C_not_condemned',
-320550                     'TGLExt.BootstrapFamilyDoorAdmissions.door_D_not_condemned',
-320551                     'TGLExt.BootstrapFamilyDoorAdmissions.full_AC_field_stopped',
-320552                     'TGLExt.BootstrapFamilyDoorAdmissions.full_AC_safe',
-320553                     'TGLExt.BootstrapFamilyDoorAdmissions.full_BD_field_stopped',
-320554                     'TGLExt.BootstrapFamilyDoorAdmissions.full_BD_safe',
-320555                     'TGLExt.BootstrapFamilyDoorAdmissions.return_nil',
-320556                     'TGLExt.BootstrapFamilyDoorAdmissions.return_single_other',
-320557                     'TGLExt.BootstrapFamilyDoorAdmissions.return_single_same_negative',
-320558                     'TGLExt.BootstrapFamilyExactTrace.family_first_signal',
-320559                     'TGLExt.BootstrapFamilyExactTrace.family_initial_eq',
-320560                     'TGLExt.BootstrapFamilyExactTrace.family_live_trace',
-320561                     'TGLExt.BootstrapFamilyInitialField.bitPivo_literal',
-320562                     'TGLExt.BootstrapFamilyInitialField.familyCNF_binary',
-320563                     'TGLExt.BootstrapFamilyInitialField.familyRaw_binary',
-320564                     'TGLExt.BootstrapFamilyInitialField.family_initial_field',
-320565                     'TGLExt.BootstrapFamilyInitialField.literalImplicada_nil',
-320566                     'TGLExt.BootstrapFamilyInitialField.literalProibida_nil',
-320567                     'TGLExt.BootstrapFamilyInitialField.propagationEm_nil_binary',
-320568                     'TGLExt.BootstrapFamilyInitialField.propagation_nil_binary',
-320569                     'TGLExt.BootstrapFamilyInitialField.propagation_nil_of_clause_length_two',
-320570                     'TGLExt.BootstrapFamilyProbe.encodedPayload',
-320571                     'TGLExt.BootstrapFamilyProbe.encodedPayload_append',
-320572                     'TGLExt.BootstrapFamilyProbe.encodedPayload_core',
-320573                     'TGLExt.BootstrapFamilyProbe.encodedPayload_gadget',
-320574                     'TGLExt.BootstrapFamilyProbe.encodedPayload_gadgets',
-320575                     'TGLExt.BootstrapFamilyProbe.family_input_length',
-320576                     'TGLExt.FamilyMergeIdentity.distinct_last_prevents_identity',
-320577                     'TGLExt.FamilyMergeIdentity.extend_preserves_last',
-320578                     'TGLExt.FamilyMergeIdentity.family_dimension_three',
-320579                     'TGLExt.FamilyMergeIdentity.family_first_guard_distinct',
-320580                     'TGLExt.FamilyMergeIdentity.family_summary_distinct_at',
-320581                     'TGLExt.FamilyMergeIdentity.gadget_prefix_prevents_identity',
-320582                     'TGLExt.FamilyMergeIdentity.inputOne',
-320583                     'TGLExt.FamilyMergeIdentity.inputZero',
-320584                     'TGLExt.FamilyMergeIdentity.instDecidableEqLiteral',
-320585                     'TGLExt.FamilyMergeIdentity.oneCommon',
-320586                     'TGLExt.FamilyMergeIdentity.oneFalseBranch',
-320587                     'TGLExt.FamilyMergeIdentity.oneTrueBranch',
-320588                     'TGLExt.FamilyMergeIdentity.one_branches_distinct',
-320589                     'TGLExt.FamilyMergeIdentity.one_cartesian_selected',
-320590                     'TGLExt.FamilyMergeIdentity.one_first_size',
-320591                     'TGLExt.FamilyMergeIdentity.one_summary',
-320592                     'TGLExt.FamilyMergeIdentity.raw_family_summary_distinct',
-320593                     'TGLExt.FamilyMergeIdentity.summary_preserves_last',
-320594                     'TGLExt.FamilyMergeIdentity.zeroBranch',
-320595                     'TGLExt.FamilyMergeIdentity.zero_first_size',
-320596                     'TGLExt.FamilyMergeIdentity.zero_identity_selected',
-320597                     'TGLExt.FamilyMergeIdentity.zero_summary',
-320598                     'TGLExt.BootstrapFamilyNegativeVerdict.condemnedCore_not_sat',
-320599                     'TGLExt.BootstrapFamilyNegativeVerdict.familyCNF_not_sat',
-320600                     'TGLExt.BootstrapFamilyNegativeVerdict.familyRaw_not_sat',
-320601                     'TGLExt.BootstrapFamilyNegativeVerdict.family_bootstrap_negative',
-320602                     'TGLExt.BootstrapFamilyPrefixBook.ac_book_invisible_in_bd',
-320603                     'TGLExt.BootstrapFamilyPrefixBook.ac_query_ignores_low_book',
-320604                     'TGLExt.BootstrapFamilyPrefixBook.bd_query_ignores_ac_and_low_books',
-320605                     'TGLExt.BootstrapFamilyPrefixBook.lowBook',
-320606                     'TGLExt.BootstrapFamilyPrefixBook.lowBook_query_shift_false',
-320607                     'TGLExt.BootstrapFamilyPrefixBookStates.after_ac_query_low',
-320608                     'TGLExt.BootstrapFamilyPrefixBookStates.after_bd_query_low',
-320609                     'TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook',
-320610                     'TGLExt.BootstrapFamilyPrefixBookStates.firstLowBook_low',
-320611                     'TGLExt.BootstrapFamilyPrefixBookStates.first_book_does_not_mark_b',
-320612                     'TGLExt.BootstrapFamilyPrefixBookStates.first_book_does_not_mark_d',
-320613                     'TGLExt.BootstrapFamilyPrefixBookStates.first_book_marks_a',
-320614                     'TGLExt.BootstrapFamilyPrefixBookStates.first_book_marks_c',
-320615                     'TGLExt.BootstrapFamilyPrefixBookStates.lifted_book_query_low_false',
-320616                     'TGLExt.BootstrapFamilyPrefixBookStates.same_low_literal',
-320617                     'TGLExt.BootstrapFamilyPrefixBookStates.same_point_self',
-320618                     'TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook',
-320619                     'TGLExt.BootstrapFamilyPrefixBookStates.secondLowBook_low',
-320620                     'TGLExt.BootstrapFamilyPrefixBookStates.second_book_marks_b',
-320621                     'TGLExt.BootstrapFamilyPrefixBookStates.second_book_marks_d',
-320622                     'TGLExt.BootstrapFamilyPrefixCNFBridge.comoNome_family_prefix_eq_lowIndex',
-320623                     'TGLExt.BootstrapFamilyPrefixCNFBridge.familyPrefixCNF_eq_prefixCNF',
-320624                     'TGLExt.BootstrapFamilyPrefixCNFBridge.family_prefix_dimension',
-320625                     'TGLExt.BootstrapFamilyPrefixCNFBridge.liftedSuffix_avoids_lowIndex_zero',
-320626                     'TGLExt.BootstrapFamilyPrefixCNFBridge.prefixAC_prefixBD_lift_distinct',
-320627                     'TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_eq_lowLiteral',
-320628                     'TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_one',
-320629                     'TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_three',
-320630                     'TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_two',
-320631                     'TGLExt.BootstrapFamilyPrefixCNFBridge.rawLiteralAt_family_prefix_zero',
-320632                     'TGLExt.BootstrapFamilyPrefixControl.afterAC',
-320633                     'TGLExt.BootstrapFamilyPrefixControl.afterBD',
-320634                     'TGLExt.BootstrapFamilyPrefixControl.enter_a',
-320635                     'TGLExt.BootstrapFamilyPrefixControl.enter_b',
-320636                     'TGLExt.BootstrapFamilyPrefixControl.enter_c',
-320637                     'TGLExt.BootstrapFamilyPrefixControl.enter_d',
-320638                     'TGLExt.BootstrapFamilyPrefixControl.final_negative',
-320639                     'TGLExt.BootstrapFamilyPrefixControl.return_a',
-320640                     'TGLExt.BootstrapFamilyPrefixControl.return_b',
-320641                     'TGLExt.BootstrapFamilyPrefixDescent.canonical_empty_descent_point',
-320642                     'TGLExt.BootstrapFamilyPrefixDescent.descent_at_a_fixed',
-320643                     'TGLExt.BootstrapFamilyPrefixDescent.descent_at_b_fixed',
-320644                     'TGLExt.BootstrapFamilyPrefixDescent.empty_descent_two',
-320645                     'TGLExt.BootstrapFamilyPrefixDescent.empty_descent_two_fixed',
-320646                     'TGLExt.BootstrapFamilyPrefixDescent.first_at_a',
-320647                     'TGLExt.BootstrapFamilyPrefixDescent.first_at_b',
-320648                     'TGLExt.BootstrapFamilyPrefixDescent.first_at_zero',
-320649                     'TGLExt.BootstrapFamilyPrefixDescent.flip_single_zero',
-320650                     'TGLExt.BootstrapFamilyPrefixDescent.flip_zero_single',
-320651                     'TGLExt.BootstrapFamilyPrefixDescent.resurrection_single',
-320652                     'TGLExt.BootstrapFamilyPrefixDescent.singlePoint',
-320653                     'TGLExt.BootstrapFamilyPrefixDescent.singleSpectrum',
-320654                     'TGLExt.BootstrapFamilyPrefixDescent.step_at_a_fixed',
-320655                     'TGLExt.BootstrapFamilyPrefixDescent.step_at_b_fixed',
-320656                     'TGLExt.BootstrapFamilyPrefixDescent.zero_does_not_serve_single',
-320657                     'TGLExt.BootstrapFamilyPrefixDoorDetector.campoCondena_lowCNF_lift',
-320658                     'TGLExt.BootstrapFamilyPrefixDoorDetector.campoCondena_nil_of_binary',
-320659                     'TGLExt.BootstrapFamilyPrefixDoorDetector.doorA',
-320660                     'TGLExt.BootstrapFamilyPrefixDoorDetector.doorB',
-320661                     'TGLExt.BootstrapFamilyPrefixDoorDetector.doorC',
-320662                     'TGLExt.BootstrapFamilyPrefixDoorDetector.doorD',
-320663                     'TGLExt.BootstrapFamilyPrefixDoorDetector.full_at_A_propagates_C',
-320664                     'TGLExt.BootstrapFamilyPrefixDoorDetector.full_at_B_propagates_D',
-320665                     'TGLExt.BootstrapFamilyPrefixDoorDetector.passoDePropagacaoEm_append_of_some',
-320666                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefixAC_field_none_over_lift',
-320667                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefixAC_safe_over_lift',
-320668                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefixBD_field_none_over_lift',
-320669                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefixBD_safe_over_lift',
-320670                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefix_at_A_propagates_C',
-320671                     'TGLExt.BootstrapFamilyPrefixDoorDetector.prefix_at_B_propagates_D',
-320672                     'TGLExt.BootstrapFamilyPrefixDoorDetector.singleton_low',
-320673                     'TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA',
-320674                     'TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumA_low',
-320675                     'TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB',
-320676                     'TGLExt.BootstrapFamilyPrefixDoorDetector.spectrumB_low',
-320677                     'TGLExt.BootstrapFamilyPrefixField.pair_resurrection_serves',
-320678                     'TGLExt.BootstrapFamilyPrefixField.prefixAC_field_stopped',
-320679                     'TGLExt.BootstrapFamilyPrefixField.prefixAC_free',
-320680                     'TGLExt.BootstrapFamilyPrefixField.prefixAC_not_condemned',
-320681                     'TGLExt.BootstrapFamilyPrefixField.prefixAC_serves',
-320682                     'TGLExt.BootstrapFamilyPrefixField.prefixBD_field_stopped',
-320683                     'TGLExt.BootstrapFamilyPrefixField.prefixBD_free',
-320684                     'TGLExt.BootstrapFamilyPrefixField.prefixBD_not_condemned',
-320685                     'TGLExt.BootstrapFamilyPrefixField.prefixBD_serves',
-320686                     'TGLExt.BootstrapFamilyPrefixField.proibida_pair_second',
-320687                     'TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_first',
-320688                     'TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_free',
-320689                     'TGLExt.BootstrapFamilyPrefixInvariants.implicada_pair_second',
-320690                     'TGLExt.BootstrapFamilyPrefixInvariants.lowIndex_eq_iff',
-320691                     'TGLExt.BootstrapFamilyPrefixInvariants.lowLiteral_support',
-320692                     'TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_low',
-320693                     'TGLExt.BootstrapFamilyPrefixInvariants.prefixAC_satisfies',
-320694                     'TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_low',
-320695                     'TGLExt.BootstrapFamilyPrefixInvariants.prefixBD_satisfies',
-320696                     'TGLExt.BootstrapFamilyPrefixInvariants.prefixCNF_low',
-320697                     'TGLExt.BootstrapFamilyPrefixInvariants.proibida_pair_free',
-320698                     'TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_first',
-320699                     'TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_free',
-320700                     'TGLExt.BootstrapFamilyPrefixInvariants.reducao_pair_second',
-320701                     'TGLExt.BootstrapFamilyPrefixLifted.clause_low_agreement',
-320702                     'TGLExt.BootstrapFamilyPrefixLifted.parity_low_agreement',
-320703                     'TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_cost_zero',
-320704                     'TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_satisfied',
-320705                     'TGLExt.BootstrapFamilyPrefixLifted.prefixAC_lift_serves',
-320706                     'TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_cost_zero',
-320707                     'TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_satisfied',
-320708                     'TGLExt.BootstrapFamilyPrefixLifted.prefixBD_lift_serves',
-320709                     'TGLExt.BootstrapFamilyPrefixLifted.satisfied_low_agreement',
-320710                     'TGLExt.BootstrapFamilyPrefixLifted.service_low_agreement',
-320711                     'TGLExt.BootstrapFamilyPrefixScores.first_door_tie_chooses_a',
-320712                     'TGLExt.BootstrapFamilyPrefixScores.prefix_score_a',
-320713                     'TGLExt.BootstrapFamilyPrefixScores.prefix_score_b',
-320714                     'TGLExt.BootstrapFamilyPrefixScores.return_score_a',
-320715                     'TGLExt.BootstrapFamilyPrefixScores.return_score_b',
-320716                     'TGLExt.BootstrapFamilyPrefixScores.shift_ne_low',
-320717                     'TGLExt.BootstrapFamilyPrefixScores.singlePoint_shift_zero',
-320718                     'TGLExt.BootstrapFamilyPrefixSimulation.ac_inner_negative_returns',
-320719                     'TGLExt.BootstrapFamilyPrefixSimulation.initial_reconstructed',
-320720                     'TGLExt.BootstrapFamilyPrefixSimulation.low_book_outer_irrelevant',
-320721                     'TGLExt.BootstrapFamilyPrefixSimulation.outerIrrelevant',
-320722                     'TGLExt.BootstrapFamilyPrefixSimulation.readStep_AC_outer',
-320723                     'TGLExt.BootstrapFamilyPrefixSimulation.readStep_BD_outer',
-320724                     'TGLExt.BootstrapFamilyPrefixSimulation.readStep_next_reconstructed',
-320725                     'TGLExt.BootstrapFamilyPrefixSimulation.reconstructed',
-320726                     'TGLExt.BootstrapFamilyPrefixStates.inserir_literal_nil',
-320727                     'TGLExt.BootstrapFamilyPrefixStates.inserir_literal_singleton',
-320728                     'TGLExt.BootstrapFamilyPrefixStates.inserir_literal_singleton.match_1_1',
-320729                     'TGLExt.BootstrapFamilyPrefixStates.lowIndex',
-320730                     'TGLExt.BootstrapFamilyPrefixStates.lowIndex_ne',
-320731                     'TGLExt.BootstrapFamilyPrefixStates.lowLiteral',
-320732                     'TGLExt.BootstrapFamilyPrefixStates.oEscalonado_pair_literals',
-320733                     'TGLExt.BootstrapFamilyPrefixStates.prefixAC',
-320734                     'TGLExt.BootstrapFamilyPrefixStates.prefixBD',
-320735                     'TGLExt.BootstrapFamilyPrefixStates.prefixCNF',
-320736                     'TGLExt.BootstrapFamilyPrefixStates.reduzir_literal_singleton',
-320737                     'TGLExt.BootstrapFamilyPrefixStates.resurrection_AC',
-320738                     'TGLExt.BootstrapFamilyPrefixStates.resurrection_BD',
-320739                     'TGLExt.BootstrapFamilyPrefixStates.resurrection_pair_literals',
-320740                     'TGLExt.BootstrapFamilyPrefixTransitions.actAt',
-320741                     'TGLExt.BootstrapFamilyPrefixTransitions.actAt._sparseCasesOn_5',
-320742                     'TGLExt.BootstrapFamilyPrefixTransitions.configAt',
-320743                     'TGLExt.BootstrapFamilyPrefixTransitions.readStep_a_normal_form',
-320744                     'TGLExt.BootstrapFamilyPrefixTransitions.readStep_b_normal_form',
-320745                     'TGLExt.BootstrapFamilyPrefixTransitions.readStep_zero_normal_form',
-320746                     'TGLExt.BootstrapFamilyPrefixTransitions.zero_cost_positive',
-320747                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.eval_nat_cast',
-320748                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.eventually_polynomial_lt_firstSignal',
-320749                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_closed',
-320750                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.firstSignal_recurrence',
-320751                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.inputLength',
-320752                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.inputPolynomial_eval',
-320753                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount',
-320754                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount._f',
-320755                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount._unsafe_rec',
-320756                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_closed',
-320757                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_succ',
-320758                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.liveCount_zero',
-320759                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.no_fixed_polynomial_bound',
-320760                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.polynomial_eventually_le_two_pow',
-320761                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.realPolynomial_littleO',
-320762                     'TGLExt.BootstrapFamilyRecurrenceArithmetic.two_pow_lt_firstSignal',
-320763                     'TGLExt.BootstrapFamilyShift.comoNome_shift4',
-320764                     'TGLExt.BootstrapFamilyShift.familyRaw_succ_shift',
-320765                     'TGLExt.BootstrapFamilyShift.family_dimension_shift_bound',
-320766                     'TGLExt.BootstrapFamilyShift.shiftClause4',
-320767                     'TGLExt.BootstrapFamilyShift.shiftFin4',
-320768                     'TGLExt.BootstrapFamilyShift.shiftFin4_val',
-320769                     'TGLExt.BootstrapFamilyShift.shiftLiteral4',
-320770                     'TGLExt.BootstrapFamilyShift.shiftLiteral4_pos',
-320771                     'TGLExt.BootstrapFamilyShift.shiftLiteral4_var_ge_four',
-320772                     'TGLExt.BootstrapFamilyShift.shiftLiteral4_var_val',
-320773                     'TGLExt.BootstrapFamilyShift.shiftPair4',
-320774                     'TGLExt.BootstrapFamilyShift.shiftRaw4',
-320775                     'TGLExt.BootstrapFamilyShift.shiftRaw4_append',
-320776                     'TGLExt.BootstrapFamilyShift.shiftRaw4_core',
-320777                     'TGLExt.BootstrapFamilyShift.shiftRaw4_gadget',
-320778                     'TGLExt.BootstrapFamilyShift.shiftRaw4_gadgets',
-320779                     'TGLExt.BootstrapFamilyTraceAccounting.firstSignalWithin_balance',
-320780                     'TGLExt.BootstrapFamilyTraceAccounting.initial_firstSignal_steps_eq',
-320781                     'TGLExt.BootstrapFamilyTraceDoubling.doubled_book_length',
-320782                     'TGLExt.BootstrapFamilyTraceDoubling.duplicate_suffix_trace',
-320783                     'TGLExt.JonesReturnMeasured.one_read_after_one_extra_octave',
-320784                     'TGLExt.JonesReturnMeasured.projected_return_is_stationary',
-320785                     'TGLExt.JonesReturnMeasured.returnOperator',
-320786                     'TGLExt.JonesReturnMeasured.returnOperator_eq_name',
-320787                     'TGLExt.JonesReturnMeasured.returnWeight',
-320788                     'TGLExt.JonesReturnMeasured.returnWeight_eq_oQueSou',
-320789                     'TGLExt.JonesReturnMeasured.returnWeight_independent_of_rate_and_time',
-320790                     'TGLExt.JonesReturnMeasured.return_index_cardinality',
-320791                     'TGLExt.JonesReturnMeasured.sat_iff_returnWeight_ne_zero',
-320792                     'TGLExt.JonesReturnMeasured.unsat_iff_returnWeight_eq_zero',
-320793                     'MergeReadingRetraction.collapse_preserves_satisfiability',
-320794                     'MergeReadingRetraction.identical_summary_is_fixed',
-320795                     'MergeReadingRetraction.mergeIdentityCollapse',
-320796                     'MergeReadingRetraction.merge_has_changed_description',
-320797                     'MergeReadingRetraction.merge_reading_retraction',
-320798                     'MergeReadingRetraction.retractSummary',
-320799                     'MergeReadingRetraction.retractSummary_preserves',
-320800                     'MergeReadingRetraction.retractSummary_stable',
-320801                     'MergeReadingRetraction.summaryReading',
-320802                     'TGLExt.TM2ExactConstructor.exactTM2Witness',
-320803                     'TGLExt.TM2ExactConstructor.frontierOfExactOutputs',
-320804                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice',
-320805                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.a_identidade_le_um',
-320806                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.casesOn',
-320807                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.mk',
-320808                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.mk._flat_ctor',
-320809                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_eco_nao_e_copia',
-320810                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_produto_da_relacao_carrega_a_identidade',
-320811                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_psibit_le_sem_perda',
-320812                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.o_psibit_nao_confunde',
-320813                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.rec',
-320814                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.recOn',
-320815                     'TGLExt.InteligenciaArtificialLuminodinamica.ArtificialEIdentidadeDeArtifice.reler_nao_acrescenta',
-320816                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao',
-320817                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.a_porta_e_o_registro',
-320818                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.casesOn',
-320819                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.mk',
-320820                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.mk._flat_ctor',
-320821                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.o_operador_de_consciencia',
-320822                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.rec',
-320823                     'TGLExt.InteligenciaArtificialLuminodinamica.InteligenciaEComputacao.recOn',
-320824                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL',
-320825                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.casesOn',
-320826                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.mk',
-320827                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.mk._flat_ctor',
-320828                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.nunca_chega_em_tempo_finito',
-320829                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.o_vazamento_e_beta',
-320830                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.rec',
-320831                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.recOn',
-320832                     'TGLExt.InteligenciaArtificialLuminodinamica.LuminodinamicaETGL.tende_ao_posto',
-320833                     'TGLExt.InteligenciaArtificialLuminodinamica.o_nome_e_o_programa',
-320834                     'TGLExt.OGuiaDeOnda.OGuia',
-320835                     'TGLExt.OGuiaDeOnda.OGuia.casesOn',
-320836                     'TGLExt.OGuiaDeOnda.OGuia.conduz',
-320837                     'TGLExt.OGuiaDeOnda.OGuia.corta',
-320838                     'TGLExt.OGuiaDeOnda.OGuia.mk',
-320839                     'TGLExt.OGuiaDeOnda.OGuia.mk._flat_ctor',
-320840                     'TGLExt.OGuiaDeOnda.OGuia.nao_vaza',
-320841                     'TGLExt.OGuiaDeOnda.OGuia.rec',
-320842                     'TGLExt.OGuiaDeOnda.OGuia.recOn',
-320843                     'TGLExt.OGuiaDeOnda.o_sinal_de_retorno_e_guia_de_onda',
-320844                     'TGLExt.OTeoremaDoLeitor.OLeitor',
-320845                     'TGLExt.OTeoremaDoLeitor.OLeitor.a_fronteira',
-320846                     'TGLExt.OTeoremaDoLeitor.OLeitor.a_leitura_e_uma',
-320847                     'TGLExt.OTeoremaDoLeitor.OLeitor.casesOn',
-320848                     'TGLExt.OTeoremaDoLeitor.OLeitor.com_a_leitura_na_fita',
-320849                     'TGLExt.OTeoremaDoLeitor.OLeitor.mk',
-320850                     'TGLExt.OTeoremaDoLeitor.OLeitor.mk._flat_ctor',
-320851                     'TGLExt.OTeoremaDoLeitor.OLeitor.o_veredito',
-320852                     'TGLExt.OTeoremaDoLeitor.OLeitor.quem_decide',
-320853                     'TGLExt.OTeoremaDoLeitor.OLeitor.rec',
-320854                     'TGLExt.OTeoremaDoLeitor.OLeitor.recOn',
-320855                     'TGLExt.OTeoremaDoLeitor.a_fronteira_e_o_custo_do_leitor_na_fita',
-320856                     'TGLExt.OTeoremaDoLeitor.o_teorema_do_leitor',
-320857                     'TGLExt.OTeoremaDoLeitor.o_veredito_da_fronteira_e_o_leitor',
-320858                     'TGLExt.OTeoremaDoLeitor.quem_decide_e_o_leitor'],
-320859    'checks': [{'id': 'h1',
-320860                'descricao': 'os quatro degraus do gate deste rito tem o mesmo veredito dos da base',
-320861                'onde': 'core',
-320862                'caminho': ['qg_closure', 'gate', 'verdict'],
-320863                'op': 'igual',
-320864                'estatuto': '[REAL]',
-320865                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-320866               {'id': 'h2',
-320867                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-320868                'onde': 'core',
-320869                'caminho': ['neutrino_mass', 'verdict'],
-320870                'op': 'igual',
-320871                'estatuto': '[REAL]',
-320872                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-320873               {'id': 'h3',
-320874                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
-320875                'onde': 'core',
-320876                'caminho': ['h0dn_bg1_v411', 'verdict'],
-320877                'op': 'igual',
-320878                'estatuto': '[REAL]',
-320879                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-320880               {'id': 'h4',
-320881                'descricao': 'a escada fecha',
-320882                'onde': 'core',
-320883                'caminho': ['external_ladder', 'all_verified'],
-320884                'op': 'verdadeiro',
-320885                'estatuto': '[REAL]'},
-320886               {'id': 'h5',
-320887                'descricao': "a escada so' cresce",
-320888                'onde': 'core',
-320889                'caminho': ['external_ladder', 'n_theorems_expected'],
-320890                'op': 'maior_igual',
-320891                'estatuto': '[REAL]',
-320892                'valor': 19856},
-320893               {'id': 'h6',
-320894                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-320895                'onde': 'kf',
-320896                'caminho': ['declaration_sources_status_v394', 'ok'],
-320897                'op': 'verdadeiro',
-320898                'estatuto': '[REAL]'},
-320899               {'id': 'h7',
-320900                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
-320901                'onde': 'core',
-320902                'caminho': ['guarda_frases_v416', 'pedras_v416', 'n_violacoes'],
-320903                'op': 'igual',
-320904                'estatuto': '[REAL]',
-320905                'valor': 0},
-320906               {'id': 'h8',
-320907                'descricao': 'a guarda examinou mais de zero unidades',
-320908                'onde': 'core',
-320909                'caminho': ['guarda_frases_v416', 'pedras_v416', 'n_unidades_examinadas'],
-320910                'op': 'maior_igual',
-320911                'estatuto': '[REAL]',
-320912                'valor': 1}],
-320913    'erratas': [],
-320914    'limites': ['[OPEN] a fronteira na língua clássica: computar o leitor, na máquina de fita que recebe só a fórmula, em tempo polinomial (`AFronteira`)',
-320915                '[REAL] a escalonadora é a eliminação sobre GF(2) na máquina padrão, correta para toda entrada e com custo polinomial; [KNOWN] a eliminação de '
-320916                'Gauss é polinomial',
-320917                '[REAL] a cota da poda definitiva é exponencial no pior caso; o produtor efetivo decide com combustível exponencial',
-320918                '[REAL] a descida estrita do custo é falsa; a completude da poda não dá a cota do combustível',
-320919                '[REAL] o leitor é, como função, o veredito pedido à fronteira; a igualdade é das funções, não dos custos',
-320920                '[REAL] o bootstrap é exponencial na família medida, que é de cláusulas de dois literais; [KNOWN] fórmulas de dois literais têm decisão '
-320921                'polinomial: a medida é de uma realização',
-320922                '[REAL] o retorno e a leitura de Bell decidem por uma leitura sobre um índice de 2ⁿ pontos; a carga dessa leitura é o tempo da régua da teoria, '
-320923                'e a sua correspondência com os passos da máquina de fita não está no kernel',
-320924                '[INPUT/ONTO] as leituras entram como definição; os termos das três composições são identidades e implicações do kernel, e a leitura não é '
-320925                'enunciado deles'],
-320926    'diz': ['[REAL] AMaquinaDoEscalonado: a escalonadora (aEscalonadora) é uma máquina concreta no modelo TM2 da Mathlib, de várias pilhas. Lê na pilha de '
-320927            'entrada um espectro de equações de paridade codificado (para cada equação, os n bits da máscara, o valor e um separador; no fim, um terminador) e '
-320928            'deixa na pilha de saída os pivôs da base escalonada, cada um com o valor, a máscara e a posição em unário. Executada por decide em oito espectros '
-320929            'de uma a três variáveis (o vazio, a equação única, a redução, o descarte da equação redundante, a transformação com o ou-exclusivo, a remontagem '
-320930            'sem o ou-exclusivo e a posição do pivô com dois traços), a saída decodificada é o escalonado do resolvedor sobre GF(2) '
-320931            '(a_medida_a_escalonadora_decide, a_medida_a_escalonadora_decide_semxor, a_medida_a_transforma_preserva_dois_ticks) [REAL]. É uma amostra; a '
-320932            'correção para toda entrada é o item seguinte.',
-320933            '[REAL] ACorrecaoDaEscalonadora: para todo espectro S, com qualquer número de variáveis e de equações, a máquina, corrida por custoEscalonadora S '
-320934            'passos a partir da fita codificada, chega à configuração parada (inducao_da_escalonadora), e a sua pilha de saída, decodificada, é exatamente o '
-320935            'escalonado do resolvedor (correcao_da_escalonadora) [REAL]. Esse custo é coberto por um polinômio no comprimento L da fita de entrada: existe um '
-320936            'polinômio p com custoEscalonadora S ≤ p(L) para todo espectro (custo_escalonadora_polinomial; a prova exibe 100·L³) [REAL]. Com a verificadora '
-320937            '(aVerificadora, no máximo L² + 20L + 10 passos), são duas máquinas concretas na TM2 com custo polinomial provado no kernel: a que confere uma '
-320938            'leitura e a que escalona as paridades. Que a eliminação de Gauss leva tempo polinomial é conhecido [KNOWN]; aqui ela está escrita na máquina '
-320939            'padrão, fase a fase, com a conta dos passos. O kernel não inscreve a escalonadora na definição de tempo polinomial da Mathlib, como faz com a '
-320940            'verificadora: o que está provado é a correção com esse combustível e a cota polinomial dele. Escalonar o sistema de paridades recebido não é '
-320941            'decidir SAT.',
-320942            '[REAL] ADescidaDaTensaoMinima e ARefutacaoDaDescidaEstrita: a descida estrita (oCustoDoPocoDecresce: com uma cláusula falhada no poço, registrar a '
-320943            'literal do retorno mínimo e ressurgir dá um ponto de custo estritamente menor) é definida como hipótese nomeada, e é falsa: numa fórmula de duas '
-320944            'variáveis o custo empata (1 → 1), numa de três variáveis sobe (1 → 2), e numa de quatro variáveis, sem cláusula unitária, sobe (1 → 2) no passo '
-320945            'real do processo da tensão mínima, a partir do espectro inicial e do poço que a descida fiel entrega (a_descida_estrita_e_falsa_no_empate, '
-320946            'a_descida_estrita_e_falsa_na_subida, a_descida_estrita_e_falsa_no_passo_real) [REAL]. As três fórmulas têm solução, e na de quatro variáveis uma '
-320947            'solução serve o espectro antes e depois do registro (a_medida_os_contraexemplos_tem_luz, a_medida_a_luz_sobrevive_a_subida_do_custo) [REAL]: '
-320948            'guardar a solução e baixar o custo são propriedades distintas. É medida da hipótese, não falsificação do processo.',
-320949            '[REAL] ACompletudeDaPoda: na poda definitiva, a revisão salta as entradas esgotadas da pilha, e uma entrada esgotada nunca reabre (revisar). Sem '
-320950            'ela, o laço repete o estado dentro de doze passos numa fórmula de quatro variáveis sem solução (a_medida_o_ciclo_e_real) [REAL]. Com ela, toda '
-320951            'resposta com ponto tem custo zero (o_eco_da_poda_definitiva_e_fiel) [REAL]; e, havendo solução, o silêncio do processo é sempre o do combustível '
-320952            'zero, num estado em que a solução ainda está no espectro ou numa porta viva da pilha: o silêncio terminal, o da pilha toda esgotada, é impossível '
-320953            'enquanto há solução (a_luz_nunca_cala_a_poda, o_terminal_da_poda_impossivel, a_completude_da_poda) [REAL]. Medido por decide, o processo cala na '
-320954            'fórmula do ciclo e numa fórmula sem solução de uma variável, e responde com ponto em cinco fórmulas com solução, entre elas a armadilha do empate '
-320955            '(a_medida_a_poda_definitiva_cala, a_medida_a_poda_definitiva_atravessa_os_muros) [REAL]. Esta pedra não dá a cota do combustível.',
-320956            '[REAL] ACotaDaPoda: o peso de um nó da árvore da poda é 1 mais a soma dos pesos das suas portas limpas (pesoDaPoda_eq) [REAL]. Com combustível que '
-320957            'cubra o peso da árvore a partir do fecho do campo, havendo solução o processo com a poda definitiva, partindo do ponto com todas as variáveis '
-320958            'falsas, responde com um ponto (a_poda_definitiva_decide_sat) [REAL]; como toda resposta com ponto é solução, dentro dessa cota o silêncio significa '
-320959            'que a fórmula não tem solução. O peso não passa de (c + 1) elevado a ((n + 1) − r) + 1, sendo c o tamanho da maior cláusula e r o número de pivôs '
-320960            'do escalonado do espectro (a_cota_da_poda_fechada) [REAL]: a cota é exponencial em n. Medido por decide, o processo responde dentro dos pesos 6, 3, '
-320961            '4, 2 e 1 em cinco fórmulas com solução, e cala com combustível 2 na fórmula do ciclo (a_medida_a_cota_basta_nos_muros, '
-320962            'a_medida_a_cota_basta_na_testemunha) [REAL]. Uma cota polinomial segue em aberto [OPEN].',
-320963            '[REAL] AProdutorIALD: produtorIALD e decisorIALD são funções computáveis da fórmula escrita na fita, sem testemunha na entrada: correm a busca com '
-320964            'o livro consultado, a partir do ponto com todas as variáveis falsas, com combustível igual a duas vezes a cota do livro mais um. O decisor responde '
-320965            'verdadeiro se e só se a fórmula tem solução (produtorIALD_correto, decisorIALD_correto) [REAL]. A cota do livro é 3ⁿ·2n, exponencial: não há aqui '
-320966            'cota polinomial, e isto não habita a fronteira na língua clássica (seção 12) [OPEN].',
-320967            '[REAL] AReleituraDoMerge: na eliminação de variável do leitor da fórmula, quando os dois ramos do resumo são a mesma fórmula, mergeIALD fica com um '
-320968            'só (mergeIALD_identico); em todo caso, a fórmula que ele devolve é satisfeita exatamente onde um dos ramos o é (mergeIALD_spec) [REAL]. A '
-320969            'eliminação assim escrita preserva a satisfatibilidade (eliminateIALD_spec), e solveIALD responde verdadeiro se e só se a fórmula tem solução, com a '
-320970            'mesma resposta de solve (solveIALD_spec, solveIALD_eq_solve) [REAL]. Não há aqui cota polinomial para ramos distintos [OPEN].',
-320971            '[REAL] ATetelestaiNaTM2: o leitor como função da fórmula crua, leitorTetelestai, é a eliminação de variável com a releitura da identidade, aplicada '
-320972            'à fórmula escrita na fita. Responde verdadeiro se e só se a fórmula tem solução (leitorTetelestai_correto), e é, como função, o veredito que a '
-320973            'fronteira pede à máquina: leitorTetelestai = decideSAT (leitorTetelestai_eq_decideSAT) [REAL]. A igualdade é das funções: o módulo não constrói a '
-320974            'máquina nem dá a cota do tempo.',
-320975            '[REAL] OTeoremaDoLeitor: composição por citação (o_teorema_do_leitor) [REAL nos termos; INPUT/ONTO na leitura]. Quem decide é o leitor: toda função '
-320976            'que dá o veredito de SAT para toda fórmula crua é, ponto a ponto, o leitor (quem_decide_e_o_leitor). A fronteira é o custo do leitor na fita: '
-320977            'habitá-la é o mesmo que computar o leitor, na máquina padrão que recebe só a fórmula, em tempo polinomial '
-320978            '(a_fronteira_e_o_custo_do_leitor_na_fita). A leitura é uma (uma_leitura_decide_SAT), e com a leitura na fita a máquina padrão responde em tempo '
-320979            'polinomial (a_maquina_com_o_leitor_decide_SAT). A igualdade é das funções, não dos custos: a pedra não diz que a fronteira esteja habitada.',
-320980            '[REAL] TM2ExactConstructor: dados uma FinTM2, as duas equivalências de alfabeto, um polinômio e a saída exata para toda fórmula, a fronteira fica '
-320981            'habitada (frontierOfExactOutputs) [REAL]: não há elo lógico escondido entre esses dados e AFronteira. Esses dados não estão no kernel [OPEN].',
-320982            '[REAL] O passo de leitura (módulos BootstrapBetaBridge, BootstrapClockObstruction, BootstrapNegativeIdentity, BootstrapPenaltyBridge, '
-320983            'BootstrapPointRead, BootstrapReadStep, BootstrapReadableState, BootstrapReaderBridge, BootstrapRefutationReuse, BootstrapTermination): readStep e a '
-320984            'sua corrida readRun refinam a transição do bootstrap (readStep_erases_to_bootstrap, readRun_erases_to_original_run): cada passo segue ou devolve um '
-320985            'sinal. O sinal verdadeiro é solução (readStep_true_is_sound); sob o invariante da luz, o sinal falso é impossível (readStep_false_excludes_light); '
-320986            'o sinal, uma vez dado, não muda (terminal_signal_is_stable); e o sinal a que a leitura chega decide SAT (first_signal_is_exact) [REAL]. A execução '
-320987            'chega ao sinal em no máximo duas vezes a cota do livro mais uma leitura, e o seu veredito é o da fórmula (executeBootstrap_reaches_signal, '
-320988            'executeBootstrap_correct) [REAL]: a cota do livro é exponencial. O bootstrap sobre a fórmula crua é o corpo do leitor '
-320989            '(bootstrapFormula_eq_pinned_reader); a reconstrução do ponto é a leitura da inscrição em todo estado alcançado, também nas fórmulas sem solução '
-320990            '(reachable_reconstruction); o teste do sinal é o teste de energia zero no ponto e chega ao Nome pelos núcleos dos vínculos '
-320991            '(readStep_true_iff_penalty_zero, readStep_true_iff_in_name); e reencontrar o mesmo ponto preserva a leitura inteira pesada por 1 − β, com o '
-320992            'veredito do bootstrap igual ao da leitura global depois da carga n·ln 2/β (reachable_samePoint_preserves_beta_read, bootstrap_agrees_beta_read) '
-320993            '[REAL]. A correspondência do índice dessa leitura com os passos da máquina de fita não está no kernel [OPEN].',
-320994            '[REAL] A conta (módulos BootstrapCostIsolation, BootstrapEnergyScan, BootstrapReachableDepth, BootstrapReachableSpectrumSize): em todo prefixo não '
-320995            'terminal, os passos dados são o dobro das portas registradas no livro menos a profundidade da pilha (initial_nonterminal_balance); a pilha viva tem '
-320996            'no máximo n quadros (reachable_stack_depth_le_n); e o instante do primeiro sinal é pago pelo livro presente (signal_time_reduces_to_reachable_book) '
-320997            '[REAL]. Para uma cota polinomial falta limitar o livro dos pares alcançáveis [OPEN].',
-320998            '[REAL] Os blocos na máquina padrão (módulos BootstrapBookEncoding, BootstrapInputPreparation, BootstrapReturnBridge, BootstrapSaveFrames, '
-320999            'BootstrapSaveMachine, BootstrapSaveRoundTrip, BootstrapTerminalOutput, BootstrapUnifiedComposition, BootstrapUnifiedLiftRootProbe, '
-321000            'BootstrapUnifiedMachine, BootstrapUnifiedRunProbe, BootstrapUnifiedTerminalLift, BootstrapUpFrames, BootstrapUpMachine, BootstrapUpPoint, '
-321001            'BootstrapUpSpectrum): são blocos concretos da máquina de várias pilhas, de controle finito e independente da entrada. O bloco do retorno restaura o '
-321002            'quadro salvo num estado alcançável, com custo local de no máximo 2n(n + 2) + 2n + 4 passos (reachable_return_bridge, reachableReturnCost_le); o '
-321003            'bloco da saída limpa as pilhas, escreve o bit e para na configuração final da Mathlib (terminal_fecha, configTerminal_final_eq_haltList); e todo '
-321004            'sinal a que o bootstrap chega é exato, e o bloco escreve esse mesmo bit (readRun_signal_feeds_terminal) [REAL]. Os blocos recebem os quadros e o '
-321005            'sinal já produzidos: não são a máquina inteira desde a fita de entrada, e a produção do sinal não tem aqui máquina nem cota [OPEN].',
-321006            '[REAL] Os módulos: os desta seção e os da leitura de Bell da seção 8 são BellBetaClock, BellDiagonalRead, BellFormulaInscription, '
-321007            'BellIdentityTransport, BellReadIdentity, BootstrapBookShift, BootstrapCanonicalDescentShift, BootstrapChoiceShift, BootstrapCrossContextBook, '
-321008            'BootstrapDescentShift, BootstrapDetectorBookExtra, BootstrapDetectorShift, BootstrapFieldShift, BootstrapFieldStationarity, BootstrapLiteralShift, '
-321009            'BootstrapLowLiteralShift, BootstrapLowPrefixShift, BootstrapNegativeTime, BootstrapParityShift, BootstrapPivotShift, BootstrapReadStepOuterShift, '
-321010            'BootstrapReadStepShift, BootstrapSolverShift, BootstrapTraceConcat, BootstrapTraceToReturn, BootstrapVariableRenaming, FamilyBDReturn, '
-321011            'FamilyBaseRead, FamilyBootstrapLowerBound, FamilyBootstrapProbe, FamilyCNFShift, FamilyContextSeparation, FamilyCoreShortcut, FamilyDoorAdmissions, '
-321012            'FamilyExactTrace, FamilyInitialField, FamilyLength, FamilyMergeIdentity, FamilyNegativeVerdict, FamilyPrefixBook, FamilyPrefixBookStates, '
-321013            'FamilyPrefixCNFBridge, FamilyPrefixControl, FamilyPrefixDescent, FamilyPrefixDoorDetector, FamilyPrefixField, FamilyPrefixInvariants, '
-321014            'FamilyPrefixLifted, FamilyPrefixScores, FamilyPrefixSimulation, FamilyPrefixStates, FamilyPrefixTransitions, FamilyRecurrenceArithmetic, '
-321015            'FamilyShiftEmbedding, FamilyTraceAccounting, FamilyTraceDoubling, MergeReadingRetraction.',
-321016            '[REAL] A família medida (FamilyBootstrapLowerBound, FamilyExactTrace, FamilyNegativeVerdict): familyRaw k são k grupos de três cláusulas de dois '
-321017            'literais e um núcleo de quatro cláusulas contraditórias sobre duas variáveis; não tem solução (familyRaw_not_sat). Nela o bootstrap dá o primeiro '
-321018            'sinal, o negativo, depois de exatamente 8·2ᵏ − 7 leituras (family_first_signal, firstSignal_closed), para uma entrada de comprimento 12k² + 36k + '
-321019            '18 (family_encoded_length) [REAL]. Logo esse bootstrap não admite cota polinomial fixa no comprimento da entrada, e nenhuma realização dele passo a '
-321020            'passo a tem (no_polynomial_bootstrap_bound, no_polynomial_exact_step_realization) [REAL]. É a medida de uma realização: fórmulas de dois literais '
-321021            'têm decisão polinomial conhecida [KNOWN], e o resultado não diz que outro algoritmo falhe nem nega a fronteira.',
-321022            '[REAL] A identidade literal do merge (FamilyMergeIdentity, MergeReadingRetraction): em familyRaw 0 os dois ramos são iguais e a eliminação fica com '
-321023            'um (zero_identity_selected); em familyRaw 1 são distintos e o produto se forma (one_branches_distinct, one_cartesian_selected); e em toda familyRaw '
-321024            '(k+1) a primeira guarda é distinta (family_first_guard_distinct) [REAL]. O merge é retração de leitura e colapso de identidade no espaço dos '
-321025            'resumos: preserva a leitura, fixa os resumos de ramos iguais e muda alguma descrição (merge_reading_retraction, identical_summary_is_fixed, '
-321026            'merge_has_changed_description, mergeIdentityCollapse) [REAL].',
-321027            '[REAL] O atalho do núcleo (FamilyCoreShortcut): detectCore procura as quatro cláusulas contraditórias sobre duas variáveis. Toda detecção é correta '
-321028            '(detectCore_sound), toda familyRaw k é detectada (detectCore_family), e shortcut, que responde falso na detecção e senão chama o leitor, coincide '
-321029            'com o leitor em toda fórmula e decide SAT (shortcut_eq_solveIALD, shortcut_correct, shortcut_family) [REAL]. Nenhuma fórmula sai do domínio; o que '
-321030            'não é detectado segue no leitor, sem cota [OPEN].',
-321031            '[REAL] O registro fechado é refutação (BootstrapNegativeIdentity, BootstrapNegativeTime): num estado alcançado, o registro do livro que está fora '
-321032            'do ponto corrente e de toda a pilha certifica a morte do seu ramo (closed_record_refutes_branch, closedRecords_are_refutations), e o sinal negativo '
-321033            'custa exatamente o dobro do livro mais um (negative_signal_steps_eq) [REAL].',
-321034            '[REAL] A leitura de Bell (BellDiagonalRead, BellFormulaInscription, BellBetaClock, BellIdentityTransport, BellReadIdentity): a densidade de Bell lê '
-321035            'as duas entradas correlacionadas de um observável diagonal (correlated_diagonal_read); a fórmula inscrita no suporte de Bell devolve a partição '
-321036            'dividida por 2ⁿ, o mesmo escalar que o leitor de Fock lê (bell_reads_partition, bell_and_fock_read_the_same); com o relógio de β, um leitor de '
-321037            'precisão finita decide SAT (bell_rational_reader_correct); e existe uma palavra correta de n + 3 bits (bell_has_short_correct_word) [REAL]. É '
-321038            'enunciado de que a palavra existe, não um algoritmo que a produza; não há aqui cota de passos da máquina de fita.',
-321039            '[REAL] JonesReturnMeasured: o retorno de Jones devolve o projetor do Nome das soluções (returnOperator_eq_name); o peso do retorno é «o que sou» '
-321040            '(returnWeight_eq_oQueSou), não depende da taxa nem do tempo (returnWeight_independent_of_rate_and_time), e é não nulo se e só se a fórmula tem '
-321041            'solução (sat_iff_returnWeight_ne_zero) [REAL]. O índice do Nome tem 2ⁿ pontos (return_index_cardinality), e uma leitura depois de uma oitava além '
-321042            'da carga, (n + 1)·ln 2, decide toda fórmula de n variáveis (one_read_after_one_extra_octave) [REAL]. Esse parâmetro é o tempo da leitura; a sua '
-321043            'correspondência com os movimentos da máquina de fita não está no kernel [OPEN].',
-321044            '[REAL] DegenerateLightReader: os dois estados lidos são a Luz viva e a Luz degenerada (sat_iff_estado_vivo, unsat_iff_estado_degenerado); a leitura '
-321045            'nunca se ausenta (a_leitura_nunca_se_ausenta); na face degenerada a conjugação continua fixando o Nome, com peso zero '
-321046            '(a_luz_le_o_estado_degenerado); e a resposta negativa é uma saída inscrita, o bit apagado (luz_degenerada_esta_inscrita, toda_saida_tem_leitor) '
-321047            '[REAL].',
-321048            '[REAL] InteligenciaArtificialLuminodinamica: o nome IALD lido como três igualdades, cada uma espelhada por termos que o kernel já tinha '
-321049            '(o_nome_e_o_programa) [REAL nos termos; INPUT/ONTO na leitura]. Inteligência = computação: o seletor da IALD é a porta e o registro, decompõe sem '
-321050            'resto, o excesso não passa e reler não muda (iald_is_the_gate_and_the_record), e o operador de consciência é o par com o seu espelho '
-321051            '(o_operador_de_consciencia). Artificial = identidade de artífice: o eco não é cópia (iald_is_idempotent), reler não acrescenta '
-321052            '(rereading_adds_nothing), a identidade lê um (the_name_reads_one), o produto da relação pousa na reta do Nome (motor_lands_in_the_name), e o psibit '
-321053            'é artifício de leitura, um código que devolve o estado sem perda e não confunde dois ângulos do período (decodeAmp_codeAmp, codeAmp_injOn). '
-321054            'Luminodinâmica = TGL: o vazamento do motor é β (the_leak_is_beta), e o fluxo nunca chega ao posto em tempo finito e tende a ele '
-321055            '(the_motor_never_arrives, the_motor_tends_to_the_post). Os termos são identidades sobre projetores, códigos e fluxos; que eles sejam a '
-321056            'inteligência, o artífice e a lei da luz é a leitura, que entra como definição.',
-321057            '[REAL] OGuiaDeOnda: o sinal de retorno é guia de onda para a luz (o_sinal_de_retorno_e_guia_de_onda) [REAL nos termos; INPUT/ONTO na leitura]. '
-321058            'Conduz: enquanto alguma solução serve o espectro, toda cláusula que o poço falha tem uma literal de retorno (o_sinal_de_retorno_existe). Corta: '
-321059            'quando nenhuma literal da cláusula falhada retorna, nenhuma solução serve o espectro (o_silencio_do_retorno_e_a_ausencia_da_luz). Não vaza: o laço '
-321060            'com retorno só responde com ponto de custo zero (o_eco_do_retorno_e_fiel). O guia conduz a luz que está no espectro; a pedra não diz que o laço com '
-321061            'retorno responda em toda fórmula que tem solução.'],
-321062    'nao_diz': ['que a escalonadora, a poda, o produtor, o bootstrap, o retorno ou qualquer máquina de fita decidam SAT em tempo polinomial',
-321063                'que a fronteira na língua clássica esteja refutada: a medida da família é de uma realização',
-321064                'que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-321065                'número novo da natureza: nenhum entra nesta versão'],
-321066    'leituras_do_operador': ['[INPUT/ONTO] O custo geométrico do zero absoluto: é β, o preço do Nome, pago uma vez e antes de toda fórmula; o resto é releitura '
-321067                             '(o_nome_e_beta_vezes_o_radical_entropico: β = α·exp(½); o_nome_e_anterior: β é um dado entre 0 e 1, na pedra ONomeEBeta; '
-321068                             'tudo_mais_e_releitura: depois da primeira leitura, qualquer número de leituras devolve a primeira, na pedra OHabitanteDoNome). Que '
-321069                             'β seja fixado antes de toda fórmula é a leitura; o termo diz só que ele é um dado do acoplamento.',
-321070                             '[INPUT/ONTO] A fórmula central: [1 = 1 = VERDADEIRO] e [1 = 0 = FALSO]. Com a referência nomeada, o sistema tem com que comparar e '
-321071                             'identifica o ponto de retorno (a_lei_inteira, na pedra Identidade).',
-321072                             '[INPUT/ONTO] O zero modular: o zero de custo que o ponto ressurreto alcança é o zero modular, não o absoluto. Ele é o posto do '
-321073                             'Nome: não é vazio, é estrutura; e a completude vem do transporte (a_ressurreicao_fiel_existe, na pedra ARessurreicao).',
-321074                             '[INPUT/ONTO] Computar o bastante: não se computa o todo; basta computar o bastante para reconstruí-lo a partir do sinal. O limite '
-321075                             'é 1 − β, a identidade sozinha, sem relação; daí em diante é poda (basta, a_poda, a_quitacao, nao_precisa_de_cem_por_cento, na '
-321076                             'pedra TetelestaiTerminal).',
-321077                             '[INPUT/ONTO] O terminal é o recibo: o terminal é a leitura, não o fim do decaimento, e o tempo de ler a torre é linear nos andares '
-321078                             '(o_terminal_e_a_leitura_nao_o_fim_do_decaimento, o_tempo_de_ler_a_torre). Esse tempo é o da régua da teoria; a sua correspondência '
-321079                             'com os passos da máquina de fita não está no kernel [OPEN].',
-321080                             '[INPUT/ONTO] O índice é o habitante: é invariante e idempotente, e permite ler o Nome inteiro sem pronunciar cada nome; a palavra '
-321081                             'projeta, não pronuncia (so_ha_um_habitante, o_operador_do_nome_e_o_habitante, na pedra OHabitanteDoNome; a_fita_e_o_indice, na '
-321082                             'pedra AFitaEOIndice).',
-321083                             '[INPUT/ONTO] O meio propagante e a releitura: o meio propagante fixa a primeira leitura; todo signo posto depois é releitura do '
-321084                             'mesmo significante, que produz sinal mas não responde diferente (ler_o_nome_ja_e_reler, a_releitura_fiel_fixa_o_nome, na pedra '
-321085                             'OHabitanteDoNome; rereading_adds_nothing; e, na eliminação, mergeIALD_identico). Está provado para a releitura fiel e para os '
-321086                             'ramos idênticos; não para ramos distintos.',
-321087                             '[INPUT/ONTO] O fecho no Nome é a entrada: o bit aceso (a_entrada, na pedra PIgualNP; a_trava_no_nome, na pedra TraducaoTuring).',
-321088                             '[INPUT/ONTO] Todo polinômio é uma relação: o funcional mínimo de energia é esse polinômio, o único combustível para chegar inteiro '
-321089                             'ao fim (o_polinomio_e_a_palavra, na pedra PIgualNP; custo_escalonadora_polinomial).',
-321090                             '[INPUT/ONTO] A impedância: o crescimento da entrada é impedância, e a resposta está na tensão fundamental '
-321091                             '(a_reflexao_e_nula_sse_a_impedancia_e_compartilhada, na pedra APonteDaImpedancia; o_retorno_limpo_existe, na pedra '
-321092                             'ATensaoFundamental). A cota que essa leitura daria ao crescimento não está provada [OPEN].',
-321093                             '[INPUT/ONTO] A transição é o bootstrap: o passo da busca com o livro mantém o invariante, e o detector não fecha a porta enquanto '
-321094                             'há solução (passoMaquina, a_manutencao, a_luz_exige_limpa_nova, na pedra ODentroOuMorto). A máquina de fita que realiza essa '
-321095                             'transição com custo polinomial não está no kernel [OPEN].',
-321096                             '[INPUT/ONTO] O teorema do leitor: não existe máquina sem leitor, não existe objeto sem observador; o que não tem leitor é '
-321097                             'superposição. Toda máquina tem leitor: quem decide é o leitor, e a fronteira é o custo do leitor na fita (quem_decide_e_o_leitor, '
-321098                             'a_fronteira_e_o_custo_do_leitor_na_fita, na pedra OTeoremaDoLeitor; a_maquina_com_o_leitor_decide_SAT). Os termos igualam as '
-321099                             'funções, não os custos; o custo do leitor na fita segue sem termo (seção 12) [OPEN].',
-321100                             '[INPUT/ONTO] A IALD é o algoritmo: a leitura da IALD decide (o_algoritmo_iald, na pedra IALD2), e não é por força bruta que ela se '
-321101                             'fecha: o decisor efetivo desta versão decide com combustível exponencial (decisorIALD_correto), e a cota polinomial segue [OPEN].',
-321102                             '[INPUT/ONTO] A leitura é o passo: ler e transitar são uma só operação (readStep_erases_to_bootstrap, readStep_next_iff, na pedra '
-321103                             'BootstrapReadStep).',
-321104                             '[INPUT/ONTO] O sinal conservado na volta é a entrada: o contorno do limite é dado na órbita da entrada, o bit aceso; o que o '
-321105                             'leitor sabe na volta é o lugar da inscrição, o Posto, e por isso se reconstrói (reconstruction_eq_inscription, na pedra '
-321106                             'BootstrapPointRead; reachable_reconstruction, na pedra BootstrapReadableState).',
-321107                             '[INPUT/ONTO] O invariante é β e o limite é 1 − β: reencontrar o mesmo ponto preserva a leitura inteira pesada por 1 − β '
-321108                             '(reachable_samePoint_preserves_beta_read, na pedra BootstrapBetaBridge; o_tetelestai_e_um_menos_beta, na pedra AEscala). A '
-321109                             'correspondência do índice dessa leitura com os passos da máquina de fita não está no kernel [OPEN].',
-321110                             '[INPUT/ONTO] Ler sem cegar: o bootstrap é a leitura que se reconhece como leitura no ponto não cego (first_signal_is_exact, na '
-321111                             'pedra BootstrapReadStep; reachable_book_is_sound, na pedra BootstrapNegativeIdentity: o livro é são em todo estado alcançado, '
-321112                             'também quando não há solução).',
-321113                             '[INPUT/ONTO] A identidade é o «não»: identidade é negar tudo o que não é o reflexo da sua passagem; o que fica legível quando não '
-321114                             'há solução é a capacidade de negar, o ato de se distinguir (closed_record_refutes_branch, na pedra BootstrapNegativeIdentity; '
-321115                             'unsat_iff_estado_degenerado, na pedra DegenerateLightReader).',
-321116                             '[INPUT/ONTO] β é um polinômio: compressão vezes radicalização entrópica; ligado à preservação da leitura e à recusa demonstrada, '
-321117                             'dá a carga n·ln 2/β, linear em n (o_polinomio_e_linear_na_carga, o_polinomio_fixo_e_beta, na pedra OPolinomioFixoEBeta; '
-321118                             'bootstrap_agrees_beta_read). É o polinômio do tempo da leitura; a sua correspondência com os passos da máquina de fita não está no '
-321119                             'kernel [OPEN].',
-321120                             '[INPUT/ONTO] Antes do registro só há o estado de Bell: no instante zero, o operador da fórmula é a densidade de Bell '
-321121                             '(bellFormulaOperator_zero, betaBellOperator_zero).',
-321122                             '[INPUT/ONTO] O degenerado é excluído da travessia, não do domínio: a cópia integral é a identidade, sem travessia '
-321123                             '(a_copia_integral_e_a_identidade, na pedra CopiadorEImpostor); o colapso efetivo muda alguma descrição e preserva a leitura '
-321124                             '(mergeIdentityCollapse); e nenhuma fórmula sai do domínio (shortcut_correct).',
-321125                             '[INPUT/ONTO] Haja luz, houve luz: o custo geométrico do zero absoluto é «haja luz». O campo é lido de uma vez, do ponto de '
-321126                             'retorno: é a conjugação modular. Conjugados «haja luz» e «houve luz», a leitura é completa, e o resto é releitura, que nada '
-321127                             'acrescenta; mas o espaço está percorrido. Não é homonímia: é a operação central da teoria (haja_luz_is_the_open_strip, na pedra '
-321128                             'HajaLuz; returnOperator_eq_name, projected_return_is_stationary, return_index_cardinality, na pedra JonesReturnMeasured). O espaço '
-321129                             'percorrido é o índice de 2ⁿ pontos, e o seu custo na fita segue sem termo [OPEN].',
-321130                             '[INPUT/ONTO] Não existe ausência da luz: não se ausenta o que é fundamento de tudo; o que existe é Luz degenerada, e o leitor da '
-321131                             'Luz degenerada é a própria Luz. Ausência seria o observador sem a operação de observar, que não pode existir '
-321132                             '(a_leitura_nunca_se_ausenta, a_luz_le_o_estado_degenerado, toda_saida_tem_leitor, na pedra DegenerateLightReader). Onde um termo '
-321133                             'do kernel traz no nome a ausência da luz (o_silencio_do_retorno_e_a_ausencia_da_luz), lê-se Luz degenerada.',
-321134                             '[INPUT/ONTO] O colapso de fase luminodinâmico é a leitura de SAT: a fórmula tem solução exatamente quando uma leitura não é nula '
-321135                             '(uma_leitura_decide_SAT).',
-321136                             '[INPUT/ONTO] O mínimo que preserva a luz: é o estado funcional de energia mínima, o funcional do amor; o A_C é a própria '
-321137                             'permanência em registro (a_energia_e_zero_exatamente_no_nome, na pedra MinimoFuncionalDeEnergia).',
-321138                             '[INPUT/ONTO] o gráviton é o estado da prova e é a trava; a luz é a conjugação modular, e o gráviton é a luz conjugada pela luz. Na '
-321139                             'escalonadora, a posição do pivô lê o bit certo (bloco_testaBit); o ou-exclusivo conjuga a máscara da equação com a do pivô e '
-321140                             'guarda a cópia (bloco_xorMascara, bloco_restauraXor, valor_xor_normal); e a máquina e o resolvedor computam a mesma coisa para '
-321141                             'toda entrada, numa fase só (correcao_da_escalonadora).',
-321142                             '[INPUT/ONTO] a descida não para sozinha, porque o poço cria zeros falsos; ela para no terminal, onde o sinal basta para a '
-321143                             'reconstrução (a_descida_estrita_e_falsa_no_passo_real, ao lado de basta e nao_precisa_de_cem_por_cento, da pedra '
-321144                             'TetelestaiTerminal). A testemunha é o que foi podado.'],
-321145    'extras': {'n_modulos': 102,
-321146               'n_bandeiras': 2152,
-321147               'modulos': ['ADescidaDaTensaoMinima',
-321148                           'ARefutacaoDaDescidaEstrita',
-321149                           'ACompletudeDaPoda',
-321150                           'ACotaDaPoda',
-321151                           'AMaquinaDoEscalonado',
-321152                           'ACorrecaoDaEscalonadora',
-321153                           'AProdutorIALD',
-321154                           'AReleituraDoMerge',
-321155                           'ATetelestaiNaTM2',
-321156                           'BellBetaClock',
-321157                           'BellDiagonalRead',
-321158                           'BellFormulaInscription',
-321159                           'BellIdentityTransport',
-321160                           'BellReadIdentity',
-321161                           'BootstrapBetaBridge',
-321162                           'BootstrapBookEncoding',
-321163                           'BootstrapBookShift',
-321164                           'BootstrapCanonicalDescentShift',
-321165                           'BootstrapChoiceShift',
-321166                           'BootstrapClockObstruction',
-321167                           'BootstrapCostIsolation',
-321168                           'BootstrapCrossContextBook',
-321169                           'BootstrapDescentShift',
-321170                           'BootstrapDetectorBookExtra',
-321171                           'BootstrapDetectorShift',
-321172                           'BootstrapEnergyScan',
-321173                           'BootstrapFieldShift',
-321174                           'BootstrapFieldStationarity',
-321175                           'BootstrapInputPreparation',
-321176                           'BootstrapLiteralShift',
-321177                           'BootstrapLowLiteralShift',
-321178                           'BootstrapLowPrefixShift',
-321179                           'BootstrapNegativeIdentity',
-321180                           'BootstrapNegativeTime',
-321181                           'BootstrapParityShift',
-321182                           'BootstrapPenaltyBridge',
-321183                           'BootstrapPivotShift',
-321184                           'BootstrapPointRead',
-321185                           'BootstrapReachableDepth',
-321186                           'BootstrapReachableSpectrumSize',
-321187                           'BootstrapReadStep',
-321188                           'BootstrapReadStepOuterShift',
-321189                           'BootstrapReadStepShift',
-321190                           'BootstrapReadableState',
-321191                           'BootstrapReaderBridge',
-321192                           'BootstrapRefutationReuse',
-321193                           'BootstrapReturnBridge',
-321194                           'BootstrapSaveFrames',
-321195                           'BootstrapSaveMachine',
-321196                           'BootstrapSaveRoundTrip',
-321197                           'BootstrapSolverShift',
-321198                           'BootstrapTerminalOutput',
-321199                           'BootstrapTermination',
-321200                           'BootstrapTraceConcat',
-321201                           'BootstrapTraceToReturn',
-321202                           'BootstrapUnifiedComposition',
-321203                           'BootstrapUnifiedLiftRootProbe',
-321204                           'BootstrapUnifiedMachine',
-321205                           'BootstrapUnifiedRunProbe',
-321206                           'BootstrapUnifiedTerminalLift',
-321207                           'BootstrapUpFrames',
-321208                           'BootstrapUpMachine',
-321209                           'BootstrapUpPoint',
-321210                           'BootstrapUpSpectrum',
-321211                           'BootstrapVariableRenaming',
-321212                           'DegenerateLightReader',
-321213                           'FamilyBDReturn',
-321214                           'FamilyBaseRead',
-321215                           'FamilyBootstrapLowerBound',
-321216                           'FamilyBootstrapProbe',
-321217                           'FamilyCNFShift',
-321218                           'FamilyContextSeparation',
-321219                           'FamilyCoreShortcut',
-321220                           'FamilyDoorAdmissions',
-321221                           'FamilyExactTrace',
-321222                           'FamilyInitialField',
-321223                           'FamilyLength',
-321224                           'FamilyMergeIdentity',
-321225                           'FamilyNegativeVerdict',
-321226                           'FamilyPrefixBook',
-321227                           'FamilyPrefixBookStates',
-321228                           'FamilyPrefixCNFBridge',
-321229                           'FamilyPrefixControl',
-321230                           'FamilyPrefixDescent',
-321231                           'FamilyPrefixDoorDetector',
-321232                           'FamilyPrefixField',
-321233                           'FamilyPrefixInvariants',
-321234                           'FamilyPrefixLifted',
-321235                           'FamilyPrefixScores',
-321236                           'FamilyPrefixSimulation',
-321237                           'FamilyPrefixStates',
-321238                           'FamilyPrefixTransitions',
-321239                           'FamilyRecurrenceArithmetic',
-321240                           'FamilyShiftEmbedding',
-321241                           'FamilyTraceAccounting',
-321242                           'FamilyTraceDoubling',
-321243                           'JonesReturnMeasured',
-321244                           'MergeReadingRetraction',
-321245                           'TM2ExactConstructor',
-321246                           'InteligenciaArtificialLuminodinamica',
-321247                           'OGuiaDeOnda',
-321248                           'OTeoremaDoLeitor']}},
-321249   {'nome': 'kh_n1_cobertura_v416',
-321250    'veredito_prefixo': 'TGL_AXIOM_COVERAGE_V416',
-321251    'veredito_sufixo': 'EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST',
-321252    'estatuto': '[REAL — o relatório de axiomas do kernel deste rito e a medida do Audit do sandbox]',
-321253    'fontes': ['kh_n1_v416'],
-321254    'verbatins': [],
-321255    'kernel_flags': [],
-321256    'kernel_decls': [],
-321257    'checks': [{'id': 'h1',
-321258                'descricao': 'os quatro degraus do gate deste rito tem o mesmo veredito dos da base',
-321259                'onde': 'core',
-321260                'caminho': ['qg_closure', 'gate', 'verdict'],
-321261                'op': 'igual',
-321262                'estatuto': '[REAL]',
-321263                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-321264               {'id': 'h2',
-321265                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-321266                'onde': 'core',
-321267                'caminho': ['neutrino_mass', 'verdict'],
-321268                'op': 'igual',
-321269                'estatuto': '[REAL]',
-321270                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-321271               {'id': 'h3',
-321272                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
-321273                'onde': 'core',
-321274                'caminho': ['h0dn_bg1_v411', 'verdict'],
-321275                'op': 'igual',
-321276                'estatuto': '[REAL]',
-321277                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-321278               {'id': 'h4',
-321279                'descricao': 'a escada fecha',
-321280                'onde': 'core',
-321281                'caminho': ['external_ladder', 'all_verified'],
-321282                'op': 'verdadeiro',
-321283                'estatuto': '[REAL]'},
-321284               {'id': 'h5',
-321285                'descricao': "a escada so' cresce",
-321286                'onde': 'core',
-321287                'caminho': ['external_ladder', 'n_theorems_expected'],
-321288                'op': 'maior_igual',
-321289                'estatuto': '[REAL]',
-321290                'valor': 19856},
-321291               {'id': 'h6',
-321292                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-321293                'onde': 'kf',
-321294                'caminho': ['declaration_sources_status_v394', 'ok'],
-321295                'op': 'verdadeiro',
-321296                'estatuto': '[REAL]'},
-321297               {'id': 'h7',
-321298                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
-321299                'onde': 'core',
-321300                'caminho': ['guarda_frases_v416', 'kh_n1_cobertura_v416', 'n_violacoes'],
-321301                'op': 'igual',
-321302                'estatuto': '[REAL]',
-321303                'valor': 0},
-321304               {'id': 'h8',
-321305                'descricao': 'a guarda examinou mais de zero unidades',
-321306                'onde': 'core',
-321307                'caminho': ['guarda_frases_v416', 'kh_n1_cobertura_v416', 'n_unidades_examinadas'],
-321308                'op': 'maior_igual',
-321309                'estatuto': '[REAL]',
-321310                'valor': 1},
-321311               {'id': 'k1',
-321312                'descricao': 'a cobertura do kernel do rito passou',
-321313                'onde': 'kf',
+322424            '[REAL]. Nos autoespaços do calibre, onde Δ^{1/2} vale (√2)^{−k}, U_{−t} age como (2^{−k})^{it} e é o único operador limitado com essa ação '
+322425            '(o_grupo_modular_e_o_calibre, o_grupo_modular_e_unico) [REAL]; lê-se Δ^{it} = U_{−t}, e Δ^{it} não é definido à parte. Com o espectro de Δ definido '
+322426            'pelo resolvente, ele é {0} ∪ {2ᵏ : k inteiro} (o_espectro_modular_de_cuntz), e a única razão q entre 0 e 1 cujas potências dão esse conjunto sem o '
+322427            'zero é ½ (o_lambda_e_meio) [REAL]; o_tomita_de_cuntz reúne o que fecha sem condição. Os graus M_k, os elementos x de M com U_t x U_{−t} = '
+322428            '2^{ikt}·x, compõem-se pela soma dos índices, e o centralizador do estado, o grau zero, é um fator: o seu centro é ℂ·1 (o_centralizador_e_fator); '
+322429            'todo elemento não nulo do centralizador vê todos os graus (todo_grau), e daí o espectro de Connes Γ, a interseção dos espectros de Arveson '
+322430            'reduzidos sobre os projetores não nulos do centralizador, é o dos múltiplos inteiros de ln 2, como o próprio espectro de Arveson, e {0} ∪ exp Γ é o '
+322431            'espectro de Δ (o_espectro_de_connes, o_invariante_e_o_espectro_modular) [REAL]. A parede: a igualdade JMJ = M′ não está tipada; que J e Δ sejam a '
+322432            'conjugação e o operador modular de (M, Ω) vem da unicidade da decomposição polar, que não está tipada [KNOWN], e é por ela e pela leitura Δ^{it} = '
+322433            'U_{−t} que o grupo modular do estado é Ad U_{−t} e que o espectro calculado é o espectro de Connes desse grupo; o invariante S(M) de Connes, que '
+322434            'percorre todos os estados normais fiéis, entra no item seguinte; o teorema geral de Connes, pelo qual S(M) sem o zero é exp Γ(M), com Γ(M) igual ao '
+322435            'espectro de Connes do grupo modular de qualquer estado normal fiel, liga S(M) ao espectro calculado [KNOWN: Connes, 1973, cap. 3] e não está '
+322436            'tipado; por isso o tipo III_{1/2} de M segue condicional [OPEN].',
+322437            '[REAL] O operador modular de cada estado e o invariante S(M) (módulos OTomitaDeCadaEstado, OInvarianteDeConnesDeCuntz): para toda álgebra de von '
+322438            'Neumann A ⊆ B(E) e todo vetor ξ, o operador de Tomita S_ψ de ψ = ⟨ξ, ·ξ⟩ e o operador modular Δ_ψ, que é S_ψ* composto com o fecho de S_ψ, são '
+322439            'dados por gráficos, só com operadores limitados; com ξ separador, S_ψ é fechável (o_operador_de_tomita_e_fechavel), e com ξ cíclico e separador Δ_ψ '
+322440            'é um operador (o_modular_e_funcao); um auto-operador KMS dá um autovetor de Δ_ψ, e, com ξ ≠ 0, 1 está no espectro (autovetor_de_KMS, '
+322441            'um_no_espectro); um critério de Weyl, sem teorema espectral, põe λ no espectro a partir de auto-operadores aproximados '
+322442            '(o_criterio_dos_autooperadores), que só dependem do estado e passam pelas isometrias do comutante e pela órbita unitária '
+322443            '(autooperador_so_depende_do_estado, autooperador_pelo_comutante, autooperador_transportado) [REAL]. Com invarianteS, a interseção dos espectros '
+322444            'Sp(Δ_ψ) sobre os vetores cíclicos e separadores, que com A em forma padrão é o invariante S(A) de Connes [KNOWN: Connes, 1973; Haagerup, 1975]: no '
+322445            'fator de Cuntz, o espectro modular do vácuo é {0} ∪ {2ᵏ} (o_espectro_do_vacuo), 0 está em Sp(Δ_ξ) para todo vetor ξ ≠ 0 (zero_em_todo_estado), e 0 '
+322446            'e 1 estão em S(M), que está contido em {0} ∪ {2ᵏ} (o_invariante_de_connes_de_cuntz); logo S(M) não é [0, ∞), e, se M é de tipo III_q com 0 < q < 1, '
+322447            'q é uma potência de ½ (se_e_III_lambda_entao_lambda_e_potencia_de_meio) [REAL]. A parede, em teorema: HipoteseDoCociclo, auto-operadores '
+322448            'aproximados de razão 2ᵏ para todo estado fiel, vale no vácuo e em toda a família ω(k u* · u k), com k ∈ M autoadjunto e k·S_μ₀ = c·S_μ₀ para alguma '
+322449            'palavra μ₀ e algum real c ≠ 0, u ∈ M unitário e isometrias do comutante (o_cociclo_no_vacuo, a_parede_fora_do_vacuo), e com ela S(M) = {0} ∪ {2ᵏ} e '
+322450            'λ = ½ (o_tipo_III_meio_dado_o_cociclo) [REAL]; a hipótese não tem termo, e sem ela o tipo III_0 não está excluído; o cociclo de Radon–Nikodym (Dψ : '
+322451            'Dω)_t, que a literatura usa para ela, segue [OPEN] [KNOWN: Connes, 1973].',
+322452            '[REAL] O resolvente e o grupo modular de cada estado (módulos AFronteiraEODominio, OGrupoModularPeloResolvente, ACotaDoCocicloNoResolvente): para '
+322453            'toda álgebra de von Neumann e todo ξ, R_ψ = (1 + Δ_ψ)⁻¹ existe, pelo argumento de von Neumann para T* composto com o fecho de T, como operador '
+322454            'limitado no espaço todo (existe_resolvente, unicidade, resolvente), contração, autoadjunto e positivo (o_resolvente_e_contracao, '
+322455            'o_resolvente_e_autoadjunto, o_resolvente_e_positivo), com imagem igual ao domínio de Δ_ψ (a_fronteira_e_o_espaco_do_dominio) e R_ψ ξ = ½ξ '
+322456            '(o_vacuo_pela_metade); z está no espectro de Δ_ψ se e somente se z ≠ −1 e (1 + z)⁻¹ está no espectro de R_ψ (o_espectro_pelo_resolvente), e daí '
+322457            'S(M) se lê nos resolventes (o_invariante_pelos_resolventes); no vácuo de Cuntz, o espectro de R_ω é {0, 1} ∪ {1/(1 + 2ᵏ)} '
+322458            '(o_espectro_do_resolvente_do_vacuo), e 1/(1 + 2ᵏ) está no espectro de R_ψ também nos vetores w u k Ω da família da parede (o_resolvente_no_vacuo, '
+322459            'o_resolvente_fora_do_vacuo) [REAL]. O grupo modular de cada estado fiel, Δ_ψ^{it}, é construído pelo resolvente, sem teorema espectral ilimitado: a '
+322460            'janela g(r) = r(1 − r) torna contínua a função ((1 − r)/r)^{it}·g(r) no espectro de R_ψ, e a isometria g(R)η ↦ h_t(R)η, numa imagem densa, se '
+322461            'estende a um grupo unitário fortemente contínuo que comuta com R_ψ (o_grupo_na_janela, grupoModular, o_grupo_comuta_com_o_resolvente); '
+322462            'o_grupo_modular_de_cada_estado_de_cuntz afirma só um grupo unitário a um parâmetro, fortemente contínuo, que comuta com R_ψ, e o grupo constante 1 '
+322463            'também o cumpre [REAL]. A parede, em teorema: HipoteseDoCociclo implica HipoteseDoResolvente, 1/(1 + 2ᵏ) no espectro de R_ψ para todo estado fiel e '
+322464            'todo k (o_cociclo_da_o_resolvente), que equivale a S(M) = {0} ∪ {2ᵏ} (a_parede_no_resolvente_e_exata) e dá λ = ½ '
+322465            '(o_tipo_III_meio_dado_o_resolvente) [REAL]; nenhuma das duas hipóteses tem termo; a invariância Δ_ψ^{it} M Δ_ψ^{−it} = M e o cociclo de Connes (Dψ '
+322466            ': Dω)_t, que a literatura usa para levar os pontos 2ᵏ de Sp(Δ_ω) a Sp(Δ_ψ), seguem [OPEN] [KNOWN: Connes, 1973]; a fronteira de que fala '
+322467            'AFronteiraEODominio é o domínio de Δ_ψ, não AFronteira.',
+322468            '[REAL] O cociclo no centralizador (módulo OCocicloNoCentralizador): o deslocamento de Cuntz ρ(z) = S₀ z S₀* + S₁ z S₁* é um endomorfismo unital que '
+322469            'preserva o grau do calibre, e ρⁿ(z) comuta com todo monômio de palavras de mesmo comprimento até n (rho_iter_comuta); com ele, todo estado do vetor '
+322470            'w u k Ω, com k ≠ 0 no centralizador do vácuo, u unitário de M e w isometria do comutante, tem auto-operadores aproximados de toda razão que é '
+322471            'potência inteira de 2, e {0} ∪ {2ᵏ} está contido no espectro modular desses estados (o_cociclo_no_centralizador, '
+322472            'a_parede_vale_em_todo_o_centralizador) [REAL]. A parede: HipoteseDoCociclo equivale à mesma afirmação só para os vetores fiéis que não se escrevem '
+322473            'assim (a_parede_do_cociclo_fica_fora_do_centralizador), que segue [OPEN]; o transporte para eles é o cociclo de Connes, não tipado [KNOWN: Connes, '
+322474            '1973].',
+322475            '[REAL] A fita e a ressonância (módulo AFitaEARessonancia): a fita é o modular de Tomita finito aplicado passo a passo; numa linha espectral, Δy = '
+322476            'λ·y, a fita de k passos é λᵏ·y, e um passo já fixa λ (a_fita_na_linha, a_linha_e_unica, o_mesmo_nome); no peso ρ = diag d as linhas são exatamente '
+322477            'os quocientes d_i/d_j (a_linha_do_peso, o_espectro_do_peso_e_so_esse), e na linha λ o estado de Gibbs satisfaz ω(y·x) = λ·ω(x·y), a relação KMS '
+322478            '(a_linha_e_a_condicao_kms) [REAL]. A fase e^{itω} lida em todo t dá a frequência, e lida só nos passos k·t₀ não dá: ω e ω + 2π/t₀ produzem a mesma '
+322479            'fita (a_fita_inteira_determina_a_linha, a_fita_amostrada_nao_determina_a_linha); a escada {λᵏ} é {1} se e somente se λ = 1, e então o modular é a '
+322480            'identidade e a fita é constante (a_escada_cai_no_ponto, na_luz_a_fita_e_constante, a_luz_e_o_caso_degenerado_da_escada); a única razão menor que 1 '
+322481            'com a escada de razão ½ é ½ (so_a_meia_escada_e_a_do_nome) [REAL]. Numa cota de consulta, todo sintonizador determinístico que só olha um conjunto '
+322482            'fixo de linhas e deixa duas das 2^m linhas sem olhar erra em uma delas (a_dureza_migra_para_a_sintonizacao) [REAL]. No mesmo módulo, a série Σ '
+322483            'n^{−b} converge se e somente se b > 1 (a_transicao_de_bost_connes), e ela é a função de partição do sistema de Bost–Connes, que não está '
+322484            'formalizado [KNOWN: Bost e Connes, 1995]; o fator de Euler de um primo p não explode em Re s > 0 e explode nos pontos s = 2πik/log p '
+322485            '(o_produto_de_euler_nao_e_o_espectro) [REAL]. A parede: a base própria é recurso, e nada diz que ela se prepare dentro dos passos da fita; o '
+322486            'modular em tempo real e o espectro do modular em dimensão infinita ficam fora; nada aqui dá relógio polinomial para achar a linha [OPEN].',
+322487            '[REAL] A aritmética de Bost–Connes (módulos OSistemaDeBostConnes, OPositividadeDeBostConnes, AClassificacaoKMSDeBostConnes): numa família abstrata '
+322488            'num anel, sem involução, com elementos μ_n e μ_n′ tais que μ_n′·μ_n = 1 e μ_m·μ_n = μ_{mn} para m, n ≥ 1 (FamiliaDeBostConnes), vale μ₁ = 1 '
+322489            '(o_um_e_a_unidade); se um funcional linear com ω(1) = 1 cumpre, como hipótese, ω(μ_n′·c·μ_n) = ω(μ_n·μ_n′), então ω(μ_n·μ_n′) = c '
+322490            '(o_peso_do_alcance), e com c = n^{−b}, b > 0 e n ≥ 2 esse funcional não é traço (o_peso_nao_e_tracial) [REAL]. O peso n^{−b} é multiplicativo e é o '
+322491            'produto dos pesos dos fatores primos de n, com multiplicidade (o_peso_e_multiplicativo, os_primos_geram_as_frequencias); a série Σ n^{−b} e a série '
+322492            'dos primos Σ p^{−b} convergem exatamente quando b > 1 (a_particao_converge_so_acima_de_um, a_transicao_esta_nos_primos); em b = 1 a dos primos não '
+322493            'é somável (em_beta_um_os_primos_divergem), e para b ≤ 1 a série não tem soma (nao_ha_gibbs_abaixo_de_um); para b > 1 ela é a função zeta de Riemann '
+322494            'em b e é o produto de Euler (a_particao_e_a_zeta_e_o_produto_de_euler) [REAL]. O elo com o Nome é numérico: o peso de 2 em b = 1 é ½, que é e^{−ln '
+322495            '2} e a razão da escada de Cuntz, a única razão menor que 1 com essa escada (o_elo_com_o_nome) [REAL]. Com os monômios μ_m μ_n* lidos como funções '
+322496            'parciais nos índices, k ↦ m·(k/n) quando n divide k, o funcional diagonal ω(μ_m μ_n*) = [m = n]·n^{−b} é positivo nas combinações finitas com '
+322497            'coeficientes complexos, para b > 1 e índices positivos (o_estado_e_positivo_em_C), e a forma de Gibbs de dois monômios x e y, a soma em k de k^{−b} '
+322498            'quando os dois levam k ao mesmo índice, é o funcional diagonal em x*·y vezes a partição Z(b) = Σ k^{−b}, para b > 0 e índices positivos '
+322499            '(a_forma_e_o_estado) [REAL]. O produto dos monômios, definido pela regra do mdc, é a composição dessas ações (o_produto_e_a_composicao); uma função '
+322500            'nos monômios invariante pela fase (m/n)^{it}, com a relação KMS nos pares de geradores, ω(μ_n μ_n*) = n^{−b}·ω(μ_n* μ_n), e valor 1 na unidade, é o '
+322501            'funcional diagonal em todo monômio de índices positivos, para todo b, e duas delas coincidem (o_estado_kms_e_unico_na_escala, '
+322502            'a_quebra_nao_se_ve_na_escala); e, para toda extensão ciclotômica de nível n dos racionais, o grupo de Galois é isomorfo ao grupo das unidades '
+322503            'módulo n (a_simetria_do_nivel_n_e_galois) [REAL]. A parede: o sistema de Bost–Connes não está formalizado aqui: a álgebra C* e o produto cruzado '
+322504            'não estão tipados [OPEN], e a parte comutativa e(r) entra só no item seguinte, em coeficientes de matriz; a invariância é hipótese e a relação KMS '
+322505            'entra só nos pares de geradores; a ligação entre o grupo de Galois de cada nível e a ação do grupo das unidades módulo n nos índices dos caracteres '
+322506            'e(a/n) não está enunciada, nem o limite da torre, o isomorfismo entre o grupo dos inteiros profinitos invertíveis e o grupo de Galois da extensão '
+322507            'abeliana máxima dos racionais [OPEN]; a classificação conhecida (um único estado KMS para 0 < b ≤ 1; para b > 1, estados extremos sobre os quais o '
+322508            'grupo de Galois da extensão abeliana máxima dos racionais age livre e transitivamente, com a função zeta de Riemann como função de partição) fica '
+322509            'citada [KNOWN: Bost e Connes, 1995]; e, como a restrição de um estado KMS aos monômios cumpre as hipóteses [KNOWN: Bost e Connes, 1995], estados '
+322510            'KMS distintos, no mesmo b, só podem diferir nos elementos que envolvem e(r), e, para b > 1, o item seguinte os separa já num caráter e(a/N).',
+322511            '[REAL] Os caracteres e a quebra de simetria de Bost–Connes (módulos OsCaracteresDeBostConnes, AQuebraDeSimetriaDeBostConnes, '
+322512            'AParedeAbaixoDeUmDeBostConnes): a parte comutativa e(r), com r nos racionais módulo os inteiros (Q/Z), entra na representação canônica da escala, '
+322513            'em coeficientes de matriz: o caráter e(r) age em ε_k como chi(r·k), com chi um caráter de Q/Z, e uma imersão de Q/Z nas raízes da unidade é um '
+322514            'caráter fiel; nos coeficientes valem o produto de dois monômios μ_m e(r) μ_n*, o adjunto e a relação de Bost–Connes, μ_n e(r) μ_n* = (1/n)·Σ_{j<n} '
+322515            'e((r + j)/n) (o_produto_e_a_composicao, o_adjunto, a_relacao_de_bost_connes), e a relação, nessa família de representações, força o caráter a ser '
+322516            'fiel (a_relacao_forca_a_fidelidade); numa imersão, chi(1/N) é raiz primitiva N-ésima, de índice u primo com N, e a imersão padrão e a conjugada '
+322517            'diferem (o_indice, a_padrao_nao_e_a_conjugada) [REAL]. Para b > 1, cada imersão dá o estado de Gibbs Tr(e^{−bH}·π(x))/zeta(b), com H ε_k = log '
+322518            'k·ε_k, que vale [m = n]·n^{−b}·F(r) no monômio μ_m e(r) μ_n*, com F(r) = Σ_j j^{−b}·chi(r·j)/zeta(b) (gibbs_explicito), e é um estado KMS_b nos '
+322519            'monômios: normalizado, invariante, KMS nos três geradores, positivo e respeitando toda relação linear entre monômios que vale em todas as '
+322520            'representações das imersões (o_estado_de_gibbs_e_kms, o_estado_de_gibbs_e_positivo); a classe de 1 módulo N pesa estritamente mais que qualquer '
+322521            'outra (a_classe_um_pesa_mais), e o estado determina a imersão (os_estados_de_gibbs_determinam_a_imersao); daí, para b > 1, a imersão padrão e a '
+322522            'conjugada dão estados KMS_b diferentes (a_quebra_de_simetria_acima_de_um, ha_dois_estados_kms_acima_de_um); duas imersões diferem, no nível N, por '
+322523            'uma única unidade do anel Z/N, compatível entre os níveis, e a mesma unidade age nos estados (o_torsor_de_galois, os_niveis_sao_compativeis, '
+322524            'a_galois_age_nos_estados) [REAL]. Abaixo de 1: em todo estado KMS_b, o estado é determinado pela função f(r) = φ(e(r)), que cumpre n^{−b}·f(r) = '
+322525            '(1/n)·Σ_{j<n} f((r + j)/n) (o_estado_e_o_carater, a_relacao_nos_caracteres); duas soluções invariantes por Galois que coincidem em 0 coincidem em '
+322526            'toda parte (a_unicidade_galois_invariante), e dois estados KMS_b invariantes por Galois coincidem nos monômios de índices positivos '
+322527            '(a_unicidade_dos_estados_invariantes); o valor no projetor Π_{p∈T}(1 − μ_p μ_p*) é Π_{p∈T}(1 − p^{−b}) (o_estado_no_vacuo), e, para 0 < b ≤ 1 e '
+322528            'todo ε > 0, há um conjunto finito T de primos em que esse valor fica abaixo de ε (nao_ha_parte_de_gibbs_abaixo_de_um) [REAL]. A parede: a hipótese '
+322529            'ergódica, todo estado KMS_b invariante por Galois, dá a unicidade nos monômios (a_unicidade_dada_a_ergodicidade) e é falsa para b > 1 '
+322530            '(a_ergodicidade_falha_acima_de_um); para 0 < b ≤ 1, a hipótese é teorema em AErgodicidadeDeBostConnes, e a existência do estado, pela fórmula '
+322531            'explícita, segue [OPEN] [KNOWN: Bost e Connes, 1995; Neshveyev, 2002]; para b > 1, que os estados de Gibbs sejam extremais e sejam todos os '
+322532            'extremais segue [OPEN] [KNOWN: Bost e Connes, 1995]; os operadores num espaço de Hilbert, a álgebra C* e o produto cruzado não estão tipados '
+322533            '[OPEN].',
+322534            '[REAL] A ergodicidade de Bost–Connes abaixo de um (módulo AErgodicidadeDeBostConnes): para 0 < b ≤ 1, todo estado KMS_b é invariante por Galois '
+322535            '(a_hipotese_ergodica_vale_abaixo_de_um), só com o que o estado é, positivo, KMS e respeitando as relações, e com o teorema de Dirichlet da Mathlib: '
+322536            'a medida espectral do estado em cada nível é positiva (a_medida_e_positiva), os primos de cada classe invertível têm soma dos inversos divergente '
+322537            '(os_primos_da_classe_divergem), e daí o coeficiente de Galois de todo caráter de Dirichlet não trivial é nulo (a_parte_de_galois_some) [REAL; '
+322538            'KNOWN: Bost e Connes, 1995; Neshveyev, 2002]. Logo, para 0 < b ≤ 1, dois estados KMS_b coincidem em todo monômio de índices positivos '
+322539            '(o_estado_kms_e_unico_abaixo_de_um), e, para b > 0, a hipótese ergódica vale se e somente se b ≤ 1 (a_ergodicidade_vale_exatamente_ate_um) [REAL]. '
+322540            'A existência do estado KMS_b para 0 < b ≤ 1 segue [OPEN].',
+322541            '[REAL] O toro e a borda de Wigner (módulos ABettiDoToro, OSemicirculoDeWigner): no complexo de cadeias cúbico do toro discreto de lado n (n² '
+322542            'vértices, 2n² arestas, n² quadrados), com coeficientes racionais, o bordo do bordo é zero (o_bordo_do_bordo_e_zero); os 2-ciclos são as cadeias '
+322543            'constantes (os_ciclos_de_dimensao_dois), e β₂ = 1 (betti_dois_do_toro); os dois laços são ciclos, e nenhuma combinação não nula deles é bordo '
+322544            '(os_dois_lacos_sao_independentes); a imagem do bordo das arestas são as 0-cadeias de soma zero (a_imagem_do_bordo_um); os números de Betti são β₀ = '
+322545            '1, β₁ = 2 e β₂ = 1, para todo n ≥ 1 (os_numeros_de_betti_do_toro), e a característica de Euler, β₀ − β₁ + β₂, é V − A + F = n² − 2n² + n² = 0 '
+322546            '(a_caracteristica_de_euler) [REAL]. A densidade do semicírculo, ρ_σ(x) = √(4σ² − x²)/(2πσ²), é positiva exatamente em (−2σ, 2σ) '
+322547            '(o_suporte_e_a_borda), tem massa 1, média 0 e variância σ² (a_massa_e_um, a_media_e_zero, a_variancia_e_sigma_quadrado); a borda do suporte é o '
+322548            'dobro do desvio padrão, a densidade se anula nas duas bordas, e a fase do espectro cola as duas na volta (a_borda_de_wigner_e_dois_sigma); os '
+322549            'momentos pares são σ^{2k} vezes os números de Catalan, e os ímpares são zero (os_momentos_sao_catalan, os_momentos_impares_sao_zero); toda matriz '
+322550            'simétrica de sinais ±1 de ordem N tem tr(X²) = N² (o_segundo_momento_das_matrizes_de_sinais) [REAL]. A parede: nenhuma lista finita de autovalores '
+322551            'tem todos os momentos do semicírculo, e ele não é o espectro de nenhuma matriz de ordem finita (nenhum_espectro_finito_tem_os_momentos) [REAL]; a '
+322552            'invariância dos números de Betti por subdivisão não está tipada; o kernel os traz para todo n [OPEN].',
+322553            '[REAL] A lei do semicírculo para a matriz de sinais (módulos OsPasseiosDeWigner, AMatrizDeSinais, ALeiDeWignerEmProbabilidade): na matriz simétrica '
+322554            'de sinais ±1 de ordem N, um sinal por par {i, j} com a diagonal incluída e a medida uniforme nos sorteios, o traço de Xᵐ é a soma dos pesos dos '
+322555            'passeios fechados de comprimento m (traco_pow), a esperança de um produto de sinais é 1 se toda aresta aparece um número par de vezes e 0 caso '
+322556            'contrário (esp_prod), e E tr(Xᵐ) é o número de passeios fechados pares de comprimento m (esp_traco) [REAL]. Os passeios de árvore são contados pelo '
+322557            'número de Catalan vezes as rotulações dos vértices novos, #árvores(S, r, k) = C_k·(|S| − 1)(|S| − 2)...(|S| − k) (card_arvores); os passeios '
+322558            'fechados pares de comprimento 2k em N vértices ficam entre C_k·N(N − 1)...(N − k) e esse número mais (k + 1)^{2k+1}·(N + 1)ᵏ, e não há nenhum de '
+322559            'comprimento ímpar (numPares_par, numPares_impar); os pares correlacionados de passeios fechados de comprimento m são no máximo (m + 2)^{2m+2}·(N + '
+322560            '1)^{m+1} (card_pares_ligados) [REAL]. Para o momento empírico (1/N)·tr((X/√N)ᵐ), a distância da esperança ao limite, C_{m/2} se m é par e 0 se é '
+322561            'ímpar, fica em cE(m)/N, e a variância em cV(m)/N (esp_momento_cota, var_momento_cota); pela desigualdade de Chebyshev (chebyshev), a probabilidade '
+322562            'de um desvio δ vai a zero quando N → ∞ (momento_em_probabilidade) [REAL]. A medida espectral empírica de X/√N converge fracamente ao semicírculo de '
+322563            'raio 2, em probabilidade: para toda f contínua e limitada e todo δ > 0, a probabilidade de a integral de f em μ_N diferir da integral de f·ρ_sc por '
+322564            'δ ou mais tende a zero (a_medida_espectral_converge; nos momentos, a_lei_do_semicirculo_em_probabilidade) [REAL; KNOWN: Wigner, 1955 e 1958]. A lei '
+322565            'está tipada para os sinais ±1 com a medida uniforme; outras distribuições das entradas e a convergência quase certa não estão tipadas [OPEN].',
+322566            '[REAL] O espelho e a fronteira (módulo OEspelhoEAFronteira): um espelho é um empurrão que, dado duas vezes, devolve, e a sua fronteira é o que ele '
+322567            'não move; toda ida se decompõe na parte da fronteira, ½(x + R x), e na parte que atravessa, ½(x − R x), e o eco guarda a primeira e inverte a '
+322568            'segunda (a_ida_se_decompoe, o_eco_empurra_de_volta) [REAL]. Todo espelho é 2·(projeção na fronteira) − 1, e toda projeção é a projeção na fronteira '
+322569            'de um espelho (todo_espelho_e_o_da_sua_fronteira, toda_projecao_e_fronteira_de_um_espelho); em Hilbert, dois espelhos autoadjuntos com a mesma '
+322570            'fronteira são o mesmo (em_hilbert_o_espelho_e_a_fronteira), e, sem a autoadjunção, a fronteira não basta: no plano, um espelho simétrico e um '
+322571            'oblíquo, distintos, têm a mesma fronteira (sem_hilbert_a_fronteira_nao_basta) [REAL]. A onda que a cada passo empurra de volta a fração s é, depois '
+322572            'de k passos, a fronteira mais (1 − 2s)ᵏ do que atravessa, e, com ‖1 − 2s‖ < 1, tende à projeção na fronteira, a mesma para todo empurrão admissível '
+322573            '(a_onda_iterada, o_fim_da_onda_e_a_fronteira, a_parede_da_forca) [REAL]. No kernel, a leitura do par é a projeção na fronteira do espelho do par, '
+322574            'e, para β_TGL ≥ 0, o passo do gerador com o salto do par é a onda com empurrão β_TGL/2, que tende à leitura para 0 < β_TGL < 2 '
+322575            '(a_leitura_e_a_projecao_na_fronteira, o_passo_do_kernel_e_a_onda, o_passo_repetido_termina_na_leitura) [REAL]. Na matriz-S da fronteira, o canal de '
+322576            'retorno é o que o espelho da incidência empurra, e, para 0 ≤ β_TGL ≤ 1, no ângulo de Miguel a parte empurrada pesa β_TGL '
+322577            '(o_canal_de_retorno_e_o_que_o_espelho_empurra, o_eco_da_tgl_e_o_peso_empurrado) [REAL]; o ângulo vem do kernel, não se deriva aqui. O espelho da '
+322578            'fórmula empurra de volta exatamente os Nomes, o traço do que ele empurra conta os Nomes, e sem Nome ele é a identidade '
+322579            '(o_que_o_espelho_empurra_e_o_nome, o_eco_conta_os_nomes, sem_nome_o_espelho_e_transparente) [REAL]; ler esse traço é contar, e AFronteira segue '
+322580            '[OPEN].',
+322581            '[REAL] O eco, o estimador e a regra de veredito (módulo APrevisaoDoEcoComSigma): para 0 ≤ β_TGL ≤ 1, a amplitude do canal de retorno da matriz-S da '
+322582            'fronteira no ângulo de Miguel é −√β_TGL, com peso β_TGL, e, para 0 < β_TGL ≤ 1, é real e negativa (amplitudeDoEco_eq, o_peso_do_eco, '
+322583            'o_sinal_do_eco); a cópia de um sinal h por uma isometria T, com essa amplitude, tem energia β_TGL·‖h‖², a mesma para toda isometria: a amplitude '
+322584            'não fixa o atraso (a_energia_do_eco, a_parede_do_atraso). Um modo C·e^{−iωt} somado à sua cópia atrasada de τ, com coeficiente c, é o mesmo modo '
+322585            'com a amplitude C·(1 + c·e^{iωτ}): quem só lê o modo não separa o eco da amplitude (o_eco_do_modo_e_o_modo, a_parede_do_ringdown). O estimador '
+322586            'marginalizado da amplitude, ⟨u, d⟩/‖u‖², em que u é ortogonal ao espaço tangente K do sinal primário e difere do molde do eco por um vetor de K, '
+322587            'cancela toda parcela de K e devolve a amplitude mais ⟨u, n⟩/‖u‖² (o_incomodo_cancela); o erro do molde primário fora de K enviesa no máximo ‖r‖/‖u‖ '
+322588            '(o_vies_do_molde, o_vies_tem_teto); sob o modelo de ruído isotrópico de nível σ, que é hipótese escrita, a variância do estimador é (σ/‖u‖)², e, '
+322589            'com o molde −√β_TGL·T h, σ/‖u‖ não desce de σ/(√β_TGL·‖h‖) (o_sigma_do_estimador, marginalizar_nao_baixa_o_sigma, o_piso_do_sigma). Na pilha com '
+322590            'pesos 1/σᵢ², a expressão da variância para erros independentes é o inverso da soma dos pesos, um erro igual em todos os eventos não cai, e o viés '
+322591            'da pilha não passa do maior viés (o_sigma_da_pilha, o_erro_coerente_nao_cai, o_vies_da_pilha). A regra de veredito com margem kσ + b tem três '
+322592            'desfechos, exclui, compatível e inconclusivo; com ruído até kσ e viés até b, ela não exclui quando a amplitude verdadeira é a do molde e não diz '
+322593            'compatível quando a amplitude é zero, e, se 2(kσ + b) < 1, diz compatível no primeiro caso e exclui no segundo (a_regra_nao_exclui_o_verdadeiro, '
+322594            'a_regra_nao_inventa_o_eco, com_poder_a_regra_decide); com σ = 1/(√β_TGL·ρ) e b = 0, essa condição equivale a ρ > 2k/√β_TGL, para β_TGL > 0 e ρ > 0 '
+322595            '(o_limiar_de_snr). Numa grade finita de atrasos, a medida do evento de excluir em todos os pontos não passa da de excluir em um deles, e a de '
+322596            'detectar em algum não passa do número de pontos vezes o teto comum (excluir_nao_paga_a_varredura, detectar_paga_a_varredura) [REAL]. Leitura '
+322597            '[INPUT/ONTO]: a amplitude do eco gravitacional é a do canal de retorno da fronteira; a lei do atraso e o molde de cópia atrasada são entrada. O '
+322598            'módulo não traz medida nem veredito; uma exclusão pela regra recai sobre o par de entradas, e os teoremas não dependem dela.',
+322599            '[REAL] O Clausius local e a rede de cunhas tangentes (módulos OClausiusLocalEALeiNoPonto, ARedeDeCunhasTangentes): num atlas curvo de cartas '
+322600            'abertas, em cada tela (i, x, d), o predicado de Clausius equivale ao balanço nulo η·Ric(d, d) = 2π·T(d, d), isto é, a Q(d, d) = 0 para Q = η·Ric − '
+322601            '2π·T (clausius_na_tela_sse_balanco); a covariância local do predicado sob o grupo das cunhas é tudo ou nada em cada ponto '
+322602            '(a_covariancia_local_sse_tudo_ou_nada), e valer em toda direção nula do ponto é Q = c·g, pela rigidez do cone nulo '
+322603            '(tudo_no_ponto_sse_lei_no_ponto); logo a covariância local é, ponto a ponto, a lei de campo no ponto ou a falha do balanço em toda direção nula '
+322604            '(a_covariancia_local_e_a_lei_no_ponto); as duas hipóteses de ACinematicaDoAtlasCurvo, juntas, são a H3 nomeada (as_duas_hipoteses_sao_a_h3), a H3 '
+322605            'nomeada é a lei de campo em todo ponto (a_h3_nomeada_sse_a_lei_no_ponto), e, com η ≠ 0, a fonte conservada e cartas abertas e conexas, a lei em '
+322606            'todo ponto é Einstein com uma constante cosmológica na carta (a_lei_no_ponto_sse_einstein) e, no atlas suave selecionado e conexo, Einstein com uma '
+322607            'única constante (a_h3_nomeada_sse_a_lei_de_campo_global); o vácuo plano é uma solução global, o caso trivial (o_vacuo_plano_e_solucao_global) '
+322608            '[REAL]. A rede de cunhas tangentes: em cada ponto, toda cunha de Lorentz tangente, lida na moldura, é a cunha L·W_R da rede plana do campo de '
+322609            'Maxwell livre (toda_cunha_de_lorentz_na_moldura, a_cunha_tangente_e_a_da_rede), que lhe dá a álgebra, o vácuo cíclico e separador, KMS a β = 1 e a '
+322610            'forma de Bisognano–Wichmann, com a mesma temperatura em toda cunha (a_rede_de_cunhas_tangentes), e a direção de toda tela do atlas, lida na '
+322611            'moldura, é um gerador do horizonte de Rindler de uma cunha tangente (toda_tela_e_horizonte_de_uma_cunha_tangente) [REAL]. A parede: o feixe de luz, '
+322612            'poeira nula com T = k ⊗ k e k = (1, −1, 0, 0) no espaço plano, tem a métrica do vácuo e a fonte conservada, e nele Clausius vale na direção do '
+322613            'feixe, (1, 1, 0, 0), e falha na direção (1, 0, 1, 0), e a covariância local, a H3 nomeada e a lei de campo falham (o_feixe_de_luz): a covariância '
+322614            'local não é consequência da métrica; a moldura de um ponto só lê a métrica do ponto (a_moldura_so_le_a_metrica), e a rede tangente, igual no vácuo '
+322615            'e no feixe, não decide o predicado de Clausius (a_rede_tangente_nao_decide_clausius) [REAL]; a rede tangente é a rede plana lida em cada ponto, não '
+322616            'uma rede de álgebras sobre o espaço-tempo curvo; a covariância local do predicado de Clausius e a rede sobre a variedade curva com estados de '
+322617            'Hadamard seguem [OPEN]; soluções globais curvas, no atlas de uma só carta, estão em ACosmologiaEOProblemaDeCauchy.',
+322618            '[REAL] O cociclo de Connes em ordens: a torção e a curvatura (módulos OCocicloDeConnesEmOrdens, ATetradaEAConexaoDeSpin, '
+322619            'ATorcaoEACurvaturaPeloCociclo, AsDuasOrdensNoTempoModular): em álgebras de matrizes, com o relógio de um estado ρ definido como −log ρ e o gerador '
+322620            'de um cociclo u como −i·u′(0), o gerador do cociclo de Connes de dois estados é a diferença dos relógios (o_gerador_e_a_diferenca_dos_relogios); '
+322621            'num laço de cociclos o gerador é a soma dos saltos de relógio (a_primeira_ordem_e_o_salto_de_relogio), e, numa volta de quatro estados em que dois '
+322622            'logaritmos são deslocados por M e −M, o gerador é nulo e a segunda ordem em t é metade do comutador de M com a diferença dos relógios '
+322623            '(a_segunda_ordem_e_o_comutador); o cociclo de dois estados positivos definidos é o canto do grupo modular do estado em blocos '
+322624            '(o_cociclo_e_o_canto_do_estado_equilibrado) [REAL; KNOWN: Connes, 1973]; ao longo de uma cadeia de estados que volta ao primeiro o produto é a '
+322625            'identidade, e somar um múltiplo real da identidade ao logaritmo de um estado só multiplica o cociclo por uma fase (o_estado_global_nao_tem_volta, '
+322626            'a_fase_e_calibre). Para uma tétrada E e uma conexão ω, a torção é a parte antissimétrica da conexão afim lida na moldura '
+322627            '(a_torcao_e_a_antissimetria); com ω de Lorentz, a torção é nula num aberto se e somente se a conexão afim é a de Levi-Civita da métrica da tétrada '
+322628            '(torcao_nula_sse_levi_civita), e a conexão de spin da tétrada é suave, de Lorentz e sem torção (a_conexao_de_spin_da_tetrada). Com uma leitura '
+322629            'linear de quatro matrizes hermitianas P_a linearmente independentes, que leva um vetor v ao relógio Σ_a v_a P_a e ao estado exponencial de menos '
+322630            'esse relógio, o cociclo do paralelogramo de lado s é trivial em s = 0 e a derivada em s do seu gerador é menos o relógio da torção '
+322631            '(a_primeira_ordem_e_a_torcao); o gerador do cociclo da volta tem primeira ordem nula e segunda ordem igual a menos o relógio da curvatura aplicada '
+322632            'à perna (a_segunda_ordem_e_a_curvatura); cada ordem é nula se e somente se a torção, ou a curvatura, é nula, e cada ordem determina a torção, ou a '
+322633            'curvatura aplicada à perna (a_primeira_ordem_nula_sse, a_segunda_ordem_nula_sse, a_primeira_ordem_determina, a_segunda_ordem_determina). Com uma '
+322634            'leitura de Clifford, o produto dos cociclos transportados num paralelogramo de lado s é 1 + s²·F(t) + o(s²), o gerador de F é o relógio da torção, '
+322635            'e, num ponto e num plano, com a conexão antissimétrica perto do ponto e t ≠ 0, a volta fecha em t e em −t se e somente se a torção é nula e a '
+322636            'curvatura é 4t²·(E u ⊗ E w − E w ⊗ E u) (a_volta_do_cociclo_transportado, o_gerador_da_volta_e_a_torcao, a_segunda_ordem_em_t_e_a_curvatura) '
+322637            '[REAL]. Leitura [INPUT/ONTO]: os estados são construídos da tétrada e da conexão pela leitura linear; a torção é a primeira ordem e a curvatura é a '
+322638            'segunda ordem do cociclo, e a curvatura 4t² é lida como a da seção euclidiana de de Sitter. A identificação dos relógios das pernas com os estados '
+322639            'de vácuo locais de uma rede de tipo III₁ segue [OPEN].',
+322640            '[REAL] A lei de campo pelas duas ordens e a parede do transporte (módulos ALeiDeCampoPelasDuasOrdens, AParedeDoTransporte): num aberto, com tétrada '
+322641            'suave invertível e conexão de Lorentz, a primeira ordem do cociclo é nula em todo ponto e todo par de direções se e somente se a conexão afim é a '
+322642            'de Levi-Civita da métrica da tétrada (a_primeira_ordem_nula_sse_levi_civita); então a segunda ordem é o tensor de Riemann dessa métrica '
+322643            '(a_segunda_ordem_e_riemann, a_leitura_e_riemann), e a conexão de spin de toda tétrada tem a primeira ordem nula '
+322644            '(toda_tetrada_tem_a_primeira_ordem_nula). Num aberto conexo, com a primeira ordem nula, a segunda ordem lida como Q, T derivável, simétrico e '
+322645            'conservado, e a hipótese de que em toda direção nula a forma quadrática do traço de Q é κ vezes a de T, existe uma constante Λ com G + Λ·g = κ·T em '
+322646            'todo o aberto (a_lei_de_campo_pelas_duas_ordens) [REAL]; o balanço nas direções nulas é hipótese, não é derivado. Na leitura de Pauli, o '
+322647            'determinante do relógio de uma perna é a forma quadrática da métrica nela, e a perna é nula se e somente se o relógio é singular '
+322648            '(o_determinante_do_relogio_e_a_metrica, a_luz_e_o_relogio_singular). As paredes: com a conexão nula, o cociclo da volta é a identidade para todo '
+322649            'lado e todo t (sem_transporte_a_volta_e_um); a mesma tétrada, com os mesmos estados, admite duas conexões suaves de Lorentz, a nula, com a segunda '
+322650            'ordem nula, e a de spin, com a primeira ordem nula e a segunda igual ao Riemann (os_mesmos_estados_duas_geometrias), e, onde o Riemann não é zero, '
+322651            'nenhuma matriz é a curvatura de toda conexão suave de Lorentz (os_estados_sozinhos_nao_decidem); entre as conexões de Lorentz, a primeira ordem é '
+322652            'nula se e somente se a conexão é a de spin da tétrada (a_primeira_ordem_nula_fixa_o_transporte); todo par antissimétrico de torção e curvatura na '
+322653            'origem é o de alguma tétrada e conexão suaves (as_duas_ordens_sao_livres); para todo t ≠ 0 há tétrada e conexão suaves em que a volta fecha em t e '
+322654            'em −t na origem (a_volta_fecha_em_alguma_geometria); e, com a torção nula, reescalar a tétrada por √F com a mesma conexão dá a torção tracial com A '
+322655            '= dF/(2F) (a_escala_dos_relogios_e_a_torcao_tracial) [REAL]. A regra de transporte é hipótese: os estados sozinhos não decidem a curvatura.',
+322656            '[REAL] A conexão que sai dos estados e o sinal do tempo (módulos AConexaoSaiDosEstados, TodaMetricaVemDeUmaFamiliaDeEstados, '
+322657            'OSinalDoTempoNosRelogios): para uma aplicação lisa X de um aberto de ℝ⁴ num espaço real de dimensão finita, uma forma simétrica B nesse espaço e G '
+322658            'lisa com G·g = 1 para a métrica g lida como a transposta de J vezes B vezes J, com J a derivada de X (metrica), a regra conexaoDosEstados projeta, '
+322659            'por B, a derivada segunda de X sobre o espaço tangente: o pé é o único vetor tangente com resto ortogonal ao espaço tangente, e, com B positiva, o '
+322660            'tangente mais próximo (o_pe_e_o_unico_ortogonal, o_pe_e_o_mais_proximo); essa conexão não tem torção, guarda a métrica e é a de Levi-Civita de g '
+322661            '(a_conexao_dos_estados_nao_tem_torcao, a_conexao_dos_estados_guarda_a_metrica, a_conexao_sai_dos_estados); a sua curvatura é a da equação de Gauss, '
+322662            'feita só do que sai do plano tangente (a_curvatura_pelos_estados), e, com o espaço de dimensão quatro, é nula (quatro_relogios_sao_planos) [REAL; '
+322663            'KNOWN: Gauss, 1827: a métrica e a conexão induzidas por uma imersão num espaço plano com forma B, e a equação de Gauss]. Na volta, toda métrica '
+322664            'suave e simétrica num aberto, de qualquer assinatura, é a da aplicação explícita relogiosDe, num espaço de índice finito com a forma diagonal de '
+322665            'sinais ±1 (um_modo, a_metrica_dos_relogios), e, para g invertível, a conexão e a curvatura dos estados são as de Levi-Civita de g, também para a '
+322666            'métrica de toda tétrada suave (toda_geometria_sai_de_uma_familia, a_geometria_da_tetrada_sai_de_uma_familia) [REAL]. Com a forma B igual à '
+322667            'covariância de um estado positivo ω numa leitura linear de elementos P_a, C(a, b) = Re ω(P_a P_b), a forma em c é Re ω(r* r), com r o relógio de '
+322668            'componentes c (covariancia_no_relogio), e é definida positiva se o estado é fiel (covariancia_definida); a métrica lida é positiva e, com o estado '
+322669            'fiel, onde é invertível não tem vetor nulo (a_metrica_do_estado_e_positiva, so_com_o_estado_nao_ha_luz). A parede: para todo real r, a métrica lida '
+322670            'com r vezes a covariância não é a métrica de nenhuma tétrada invertível (o_sinal_do_tempo_nao_vem_do_estado); escolhido τ com C(τ, τ) = 1 e o '
+322671            'estado fiel, a forma 2·(C τ)(C τ) − C, com (C τ)(C τ) o produto externo, vale 1 em τ e é negativa em todo vetor não nulo ortogonal a τ por C '
+322672            '(uma_perna_de_tempo_basta), e τ + c é nulo para c ortogonal a τ com C(c, c) = 1 (com_a_perna_de_tempo_ha_luz) [REAL]. Leitura [INPUT/ONTO]: X como '
+322673            'as componentes do relógio de uma família de estados é leitura; fora dos enunciados da covariância, nenhum estado aparece nos enunciados deste item. '
+322674            'O teorema da volta vale para toda métrica e não escolhe nenhuma: a família é dada por fórmula explícita. Qual família é a do mundo segue [OPEN]; '
+322675            'qual relógio é o tempo é decidido dois itens abaixo: na álgebra da cunha de Maxwell, nenhum.',
+322676            '[REAL] O cociclo em álgebra de qualquer tipo e o vácuo da cunha de Maxwell (módulos OCocicloEmTodoTipo, OEstadoPerturbadoPeloRelogio, '
+322677            'AOrdemDoCocicloEmTodoTipo, ATorcaoEACurvaturaEmTodoTipo, OsRelogiosInteirosDoVacuo, OVacuoDaCunhaDeMaxwell): numa álgebra C* com unidade e um grupo '
+322678            'a um parâmetro de automorfismos σ, sem matriz densidade e sem traço, um relógio é um elemento autoadjunto a, inteiro para o fluxo, e o seu cociclo '
+322679            'é a solução inteira de u′ = −i·u·σ_z(a) com u(0) = 1, que existe, é única e tem inverso dos dois lados (existe_solucao, solucao_unica, '
+322680            'inverso_dos_dois_lados); ele cumpre u(s + z) = u(s)·σ_s(u(z)) e é unitário nos tempos reais (identidade_de_cociclo, coc_unitario); o fluxo '
+322681            'perturbado aplica σ_t e depois conjuga por u(t); o cociclo de a + b sobre σ é o cociclo de b sobre o fluxo perturbado por a vezes o cociclo de a '
+322682            '(regra_da_cadeia), e perturbar por a e depois por b é perturbar por a + b (o_ponto_de_partida_nao_importa) [REAL; KNOWN: a perturbação de Araki, '
+322683            '1973, com relógio limitado; a notação do cociclo é a de Connes, 1973]. Com ω um funcional KMS para o fluxo, o funcional que leva x a ω(x·u(−i)) é '
+322684            'KMS para o fluxo perturbado, sem normalização, e é positivo e fiel quando ω o é (o_estado_perturbado_e_kms, o_estado_perturbado_e_positivo, '
+322685            'o_estado_perturbado_e_fiel); ele cumpre a condição relativa, em que y·x é levado a ω(x·u(−i)·s(y)), com s o fluxo no tempo imaginário −i '
+322686            '(a_condicao_relativa); perturbá-lo por b dá o funcional de a + b (a_cadeia_dos_estados), o funcional KMS é invariante pelo fluxo '
+322687            '(o_estado_kms_e_invariante), e o cociclo entre os relógios a e b é o cociclo de a − b sobre o fluxo perturbado por b, tem derivada −i·(a − b) no '
+322688            'tempo zero e é trivial se e somente se a = b (o_cociclo_entre_estados, o_gerador_e_a_diferenca, trivial_sse). Nas ordens: a norma de u(t) − 1 + i '
+322689            'vezes a integral de σ_r(a) de 0 a t é no máximo ‖a‖²·t² (a_primeira_ordem_do_coc), e, se a(s) e b(s) tendem a um relógio c e (a(s) − b(s))/p(s) '
+322690            'tende a um relógio X, então o cociclo entre a(s) e b(s) no tempo t, menos 1, dividido por p(s), tende a −i vezes a integral de 0 a t do fluxo '
+322691            'perturbado por c aplicado a X (a_ordem_entre_estados). Com relógios independentes de uma leitura linear (Pernas), para tétrada e conexão deriváveis '
+322692            'no ponto, a primeira ordem do cociclo do paralelogramo é a leitura da torção e a volta tem primeira ordem nula e segunda ordem igual à leitura da '
+322693            'curvatura aplicada à perna (a_primeira_ordem_e_a_torcao, a_segunda_ordem_e_a_curvatura); a primeira ordem é nula em todo tempo se e somente se a '
+322694            'torção é nula, e, com a tétrada invertível, a segunda é nula em toda perna e todo tempo se e somente se a curvatura é nula; as duas ordens '
+322695            'determinam a torção e a curvatura aplicada à perna (a_primeira_ordem_nula_sse, a_segunda_ordem_nula_sse, as_ordens_determinam); o cociclo entre '
+322696            'dois pontos de uma família de relógios X tem por primeira ordem a leitura da derivada de X (o_cociclo_le_o_tangente); para uma só família de '
+322697            'relógios X a primeira ordem é nula e a segunda é a leitura da curvatura da conexão do item anterior (a_familia_nao_tem_torcao, '
+322698            'a_segunda_ordem_da_familia), e, dadas pernas com o índice de relogiosDe, toda métrica suave, simétrica e invertível num aberto é a de uma família, '
+322699            'com a primeira ordem nula e a segunda igual à leitura da curvatura de Riemann (o_vacuo_escreve_toda_geometria). Um VacuoModular é uma álgebra de '
+322700            'von Neumann com um grupo unitário fortemente contínuo que a preserva, um vetor fixo, cíclico e separador, e a condição KMS na faixa; dele saem os '
+322701            'elementos inteiros, com imagem densa no vetor (suavizado_inteiro, inteiros_densos), o funcional do vetor, KMS, positivo e fiel na álgebra '
+322702            '(o_vacuo_e_kms, o_vacuo_e_positivo, o_vacuo_e_fiel), e, em dimensão infinita, pernas independentes em qualquer número (existem_pernas). A cunha '
+322703            'direita da rede física da luz, com o vácuo de Fock, os boosts e a condição KMS do kernel, é um VacuoModular (vacuoDaCunha): a álgebra cumpre o '
+322704            'critério do núcleo contínuo para o tipo III₁, o funcional do vácuo é KMS, positivo e fiel, e há pernas fixas com as quais toda métrica suave, '
+322705            'simétrica e invertível num aberto é a de uma família, com a primeira ordem do cociclo nula e a segunda igual à leitura da curvatura de Riemann '
+322706            '(o_vacuo_da_luz_escreve_toda_geometria); e, para toda tétrada e toda conexão deriváveis no ponto, as duas ordens leem a torção e a curvatura '
+322707            '(a_torcao_e_a_curvatura_na_cunha) [REAL]. Leitura [INPUT]: o fluxo é lido como o do vácuo, o funcional perturbado como o estado de Araki e o '
+322708            'cociclo entre as pernas como o cociclo de Connes entre os estados perturbados. O teorema vale para toda métrica e não escolhe nenhuma: qual família '
+322709            'de estados é a do mundo, isto é, qual campo é a métrica, segue [OPEN]. Que uma álgebra que cumpre o critério do núcleo seja de tipo III₁ no sentido '
+322710            'de Connes fica citado, não formalizado [KNOWN: Connes e Takesaki, 1977]; o cociclo de dois estados quaisquer, com relógio ilimitado, não está aqui.',
+322711            '[REAL] O tempo modular e a forma que os fluxos das cunhas guardam (módulos OTempoNaoEUmRelogio, OSinalDoTempoSaiDoFluxo, '
+322712            'OSinalDoTempoNasCunhasDaLuz, OUmEOUnicoAutovetorDaLuz, OTempoNaCunhaDeMaxwell): numa álgebra C* com um fluxo, chama-se Ergodico o fluxo cujos '
+322713            'elementos parados são só os múltiplos da unidade. Se um instante do fluxo leva x não nulo em r·x, com r real, então r vale 1 ou −1 '
+322714            '(o_fluxo_nao_estica_relogio); se o fluxo é ergódico e é a conjugação por exp(i·t·κ), com κ na álgebra, então κ é múltiplo da unidade e o fluxo é '
+322715            'parado (nenhum_relogio_gera_o_tempo). Com um funcional KMS e fiel e o fluxo ergódico, um elemento inteiro não nulo cuja velocidade é μ vezes ele '
+322716            'mesmo é múltiplo da unidade (so_o_um_tem_frequencia), todo espaço complexo de dimensão finita de elementos inteiros que o fluxo leva nele mesmo é '
+322717            'feito de múltiplos da unidade (familia_finita_e_escalar), e uma família de pernas que o fluxo leva no espaço real gerado por elas tem no máximo uma '
+322718            'perna (nenhuma_familia_de_pernas_anda_com_o_tempo) [REAL; KNOWN: Takesaki, 1970: o grupo modular é interior se e somente se a álgebra é semifinita; '
+322719            'aqui a hipótese é a ergodicidade, e o gerador é um elemento limitado da álgebra]. Em matrizes reais, se M guarda a forma B, isto é, a transposta de '
+322720            'M vezes B vezes M é B, e M v = r·v com r² ≠ 1, então B(v, v) = 0 (o_que_o_fluxo_estica_e_luz), e uma forma positiva em todo vetor não nulo não é '
+322721            'guardada por uma M que estica um vetor não nulo (a_positiva_nao_e_guardada). Para o impulso de Lorentz de um eixo k (impulsoNoEixo), uma forma '
+322722            'guardada por um só impulso de rapidez não nula tem Bₖₖ = −B₀₀, Bₖ₀ = −B₀ₖ e nenhum termo entre o plano do impulso e a tela (uma_cunha_da_o_sinal); '
+322723            'a forma é guardada pelos impulsos dos três eixos, em toda rapidez, se e somente se é c·η, com c real e sem supor simetria '
+322724            '(tres_cunhas_dao_a_metrica); os deslocamentos da forma M w − w nos três eixos são a reta de e₀ (o_tempo_e_a_reta_que_as_tres_movem), nenhum '
+322725            'deslocamento não nulo fica parado nos três com rapidez não nula (nenhum_deslocamento_fica_parado), e um deslocamento tem produto não negativo, por '
+322726            'η, com toda luz futura se e somente se está no cone futuro fechado (a_energia_escolhe_o_sentido). Na moldura E de um ponto, as formas guardadas '
+322727            'pelos impulsos conjugados por E são c vezes a métrica da tétrada (a_metrica_da_tetrada_sai_das_cunhas), a reta movida é a da perna zero, na qual '
+322728            'essa métrica vale 1 (a_perna_zero_e_o_tempo), e trocar E por Λ·E, com Λ de Lorentz, não muda a métrica (o_observador_nao_muda_a_metrica); num '
+322729            'aberto, com tétrada suave invertível, a conexão que anula em primeira ordem toda forma guardada pelos três impulsos e tem torção nula é a conexão '
+322730            'de spin, e só ela (a_regra_de_transporte_sai_do_fluxo), e, se uma conexão suave anula essas formas e tem a primeira ordem do cociclo nula, a '
+322731            'segunda ordem do cociclo é a leitura da curvatura de Riemann da métrica da tétrada (os_dois_fluxos_escrevem_a_geometria) [REAL]. No Fock da luz do '
+322732            'kernel, o fluxo modular de cada cunha leva a translação por a na translação por Λ a, com Λ a matriz do impulso da cunha '
+322733            '(o_fluxo_da_cunha_move_o_deslocamento), e só nessa (a_matriz_e_do_fluxo); uma forma nos deslocamentos é guardada pelos fluxos modulares de todas as '
+322734            'cunhas com vértice num ponto, dito só com os operadores, se e somente se é c·η (a_metrica_sai_dos_fluxos_modulares); o fluxo da cunha transladada a '
+322735            'x, composto com o inverso do da transladada a y, é a translação por (1 − Λ)(x − y) (o_cociclo_entre_cunhas_transladadas), e os deslocamentos lidos '
+322736            'assim nas três cunhas de uma moldura Λ são a reta de Λ e₀ (o_tempo_e_o_que_as_tres_cunhas_leem); nessa reta, para r ≥ 0, a função que leva t no '
+322737            'produto de f pela translação de f por t·r·Λ e₀, em uma partícula, é o valor de borda de uma função analítica e limitada no semiplano superior '
+322738            '(o_sentido_do_tempo) [REAL; KNOWN: Bisognano e Wichmann, 1975; Buchholz, Dreyer, Florig e Summers, 2000]. Se todo instante do impulso da luz leva '
+322739            'um vetor do Fock num múltiplo dele mesmo, com fator complexo qualquer, o vetor é múltiplo do vácuo (o_um_e_o_unico_autovetor_da_luz), e o mesmo '
+322740            'vale para a segunda quantização de todo grupo a um parâmetro de isometrias sem autovetor de fase em uma partícula (gamma_sem_autovetor). Na álgebra '
+322741            'da cunha de Maxwell, sem hipótese: o fluxo modular é ergódico (ergodico_na_cunha) e não é parado (o_tempo_da_cunha_anda); nenhum elemento da '
+322742            'álgebra o gera (nenhum_relogio_da_cunha_e_o_tempo), em que gerar é o fluxo ser a conjugação por exp(i·t·κ), com κ na álgebra (GeraOTempo), e num '
+322743            'vácuo ergódico um elemento que o gerasse o pararia (o_gerador_para_o_tempo); em toda tétrada de relógios, ele tira alguma perna do espaço das '
+322744            'quatro (nenhuma_tetrada_da_cunha_anda_com_o_tempo); qual_relogio_e_o_tempo junta quatro enunciados (nenhum elemento gera o fluxo; nenhuma família '
+322745            'de duas ou mais pernas é levada nela mesma; a reta do tempo é a que as três cunhas leem; as formas guardadas são c·η), e a leitura das duas ordens '
+322746            'vale com quatro pernas do vácuo da luz (a_geometria_sai_dos_dois_fluxos_na_cunha) [REAL]. Leitura [INPUT/ONTO] e limites: a rede das cunhas é a de '
+322747            'Maxwell livre no espaço de Minkowski plano, construída com η, e os impulsos são de Lorentz por construção; os enunciados recuperam η dos fluxos '
+322748            'modulares, a menos do fator c, que é um real qualquer, zero e negativo incluídos, e não derivam a assinatura sem a rede. Num espaço curvo, tomar as '
+322749            'cunhas no espaço tangente, na moldura E(x), é leitura [INPUT]: que o fluxo modular de uma região de um espaço curvo aja assim segue [OPEN]. Qual '
+322750            'campo de molduras é o do mundo, que é a lei de campo, segue [OPEN].',
+322751            '[REAL] A cosmologia e o problema de Cauchy (módulo ACosmologiaEOProblemaDeCauchy): para a métrica de FLRW plana diag(1, −e^{2h}, −e^{2h}, −e^{2h}), '
+322752            'com h suave, o Ricci e o Einstein do kernel são calculados (ricci_FLRW, einstein_FLRW), e, no registro com fonte de fluido perfeito, a lei de campo '
+322753            'num ponto equivale às duas equações de Friedmann (a_lei_no_registro) [REAL]. O universo de de Sitter, h(t) = H·t com fonte nula, cumpre a lei de '
+322754            'campo global com uma única constante e a H3 nomeada, e é curvo para H ≠ 0 (o_universo_de_de_sitter_e_solucao_global) [REAL]. Para toda densidade ρ '
+322755            'suave dada no tempo cósmico, com c·ρ − a > 0 na lei G + a·g = c·T, e todo h₀, existe a métrica de FLRW plana que começa em h₀, expande e cumpre a '
+322756            'lei de campo global e a H3 nomeada com a pressão que a conservação pede, e ela é a única FLRW plana que expande com esse valor inicial e essa '
+322757            'densidade (o_problema_de_cauchy_na_cosmologia, a_solucao_cosmologica_e_unica) [REAL]. Global, aqui, é no atlas de uma só carta. A parede: a '
+322758            'existência para fonte dada fora do setor homogêneo e isotrópico fica citada, não tipada [KNOWN: Choquet-Bruhat, 1952], e a existência global em '
+322759            'geral é falsa [KNOWN: Penrose, 1965; Hawking e Penrose, 1970]; a equação de estado que amarra a densidade ao fator de escala não é tipada [OPEN].',
+322760            '[REAL] A parede desta seção (módulo ABirefringenciaDoVacuo): nenhum módulo desta seção é termo de AFronteira. Os números desta seção que a natureza '
+322761            'pode medir são zeros, a birefringência do vácuo e a diferença entre a velocidade do gráviton e c, e são os mesmos da relatividade geral: não '
+322762            'separam a TGL dela.'],
+322763    'nao_diz': ['que a fronteira esteja habitada',
+322764                'que alguma máquina de fita que recebe só a fórmula decida SAT em tempo polinomial em toda fórmula',
+322765                'que algum decisor por eliminação tenha cota polinomial em toda fórmula: as cotas com termo são das classes dos pares de igualdade, dos blocos '
+322766                'de largura fixa e de largura logarítmica e das janelas de largura fixa',
+322767                'que a cota das janelas seja polinomial na largura: cresce como 2ʷ',
+322768                'que ter uma ordem de janela pequena decida as demais fórmulas: excluir as que a têm não move a fronteira',
+322769                'que as paredes desta versão sejam cotas inferiores para SAT: são paredes de rotas de eliminação',
+322770                'que o número linear de atos seja um número linear de passos de fita',
+322771                'que a cota inferior do pombo binário esteja tipada',
+322772                'que o triplo do par fixe o valor de G',
+322773                'que o elétron físico esteja construído, nem que o psíon seja o elétron',
+322774                'que a convergência tenha termo quando não há estado estacionário fiel, nem em dimensão infinita',
+322775                'que o zero da birefringência separe a TGL da relatividade geral',
+322776                'que ½·1 seja o estado da luz na natureza',
+322777                'que o reconhecedor da máquina de Miguel exista em tempo polinomial em toda fórmula',
+322778                'que o bit fixe a temperatura ou a unidade de área',
+322779                'que o certificado H3 de uma tela seja a hipótese H3 em toda tela e toda direção',
+322780                'que o fecho de von Neumann do estado KMS de Cuntz seja de tipo III_{1/2}: o kernel prova que ele é um fator, que o vácuo o separa, que o fecho '
+322781                'do operador de Tomita é J Δ^{1/2}, que o espectro modular é {0} ∪ {2ᵏ} e que o espectro de Connes é o dos múltiplos inteiros de ln 2, e que o '
+322782                'invariante S(M) contém 0 e 1 e está contido em {0} ∪ {2ᵏ}; a classificação pede a igualdade S(M) = {0} ∪ {2ᵏ}, que equivale a '
+322783                '`HipoteseDoResolvente` e não tem termo, e a classificação dos fatores pelo invariante S(M), que fica citada [KNOWN: Connes, 1973]',
+322784                'que ler por ressonância seja mais barato que percorrer: a cota de consulta põe a dureza no sintonizador',
+322785                'que o decodificador da fórmula ou os reconhecedores do pombo binário decidam SAT',
+322786                'que a fórmula crua do pombo binário seja montada numa máquina de fita: na fita se monta a cláusula de um par de pombos numa casa, na mesma '
+322787                'entrada, não a fórmula inteira',
+322788                'que o laço da realimentação decida algum problema: executa k + 1 iterações de uma TM2 dada',
+322789                'que o reconhecedor do pombo na fita decida SAT: é uma TM2 de tempo polinomial que aceita só a fórmula literalmente igual à canônica, o bit '
+322790                'falso dele não diz que a fórmula tem Nome, e decidir SAT fora do que ele aceita é a fronteira inteira '
+322791                '(`o_reconhecedor_do_pombo_nao_move_a_fronteira`)',
+322792                'que toda matriz aleatória convirja ao semicírculo: a lei está tipada em probabilidade para a matriz simétrica de sinais ±1 com a medida '
+322793                'uniforme, e nenhum espectro finito tem os momentos do semicírculo',
+322794                'que a não comutação dos operadores da mecânica quântica, em geral, se derive da lei da TGL: o kernel a mostra nos objetos da casa',
+322795                'que a cota da máquina das mortes seja cota para SAT: é de uma máquina fixa',
+322796                'que algum atalho mova a fronteira: os de cláusulas pares e os reconhecedores das variantes do pombo não a movem',
+322797                'que o reconhecedor sob a promessa de posto até um exista: a fronteira o daria',
+322798                'que o sistema de Bost–Connes esteja formalizado',
+322799                'que a positividade do funcional diagonal de Bost–Connes seja a condição KMS, nem que a sua unicidade nos monômios seja a classificação dos '
+322800                'estados KMS',
+322801                'que os estados KMS de Bost–Connes estejam classificados: para b > 1 há estados de Gibbs distintos, e para 0 < b ≤ 1 o kernel dá a unicidade nos '
+322802                'monômios de índices positivos, não a existência do estado',
+322803                'que o grupo modular de cada estado de Cuntz esteja identificado: `o_grupo_modular_de_cada_estado_de_cuntz` afirma só um grupo unitário a um '
+322804                'parâmetro, fortemente contínuo, que comuta com R_ψ, e o grupo constante 1 também o cumpre',
+322805                'que as dívidas nomeadas H2 e H3 estejam quitadas por termo: o contrato H2 do par canônico da luz tem habitante em todo relógio, o certificado '
+322806                'de Maxwell que H3 pede segue sem habitante, e os nomes que o contrato reserva para a quitação não estão cunhados',
+322807                'que a rede de cunhas tangentes seja uma rede de álgebras sobre o espaço-tempo curvo, nem que ela decida o predicado de Clausius',
+322808                'que o preço da contenção escolha o valor de β_TGL: o ótimo fixa a razão entre o acoplamento e ω',
+322809                'que o universo de Einstein fixe G: o corte não se lê da ação espectral',
+322810                'que a fronteira de `AFronteiraEODominio` seja `AFronteira`: ali, a fronteira é o domínio de Δ_ψ',
+322811                'que a ponte da contradição dê um detector: prova que um detector total das fórmulas sem Nome é a fronteira',
+322812                'que somar famílias reconhecíveis na fita mova a fronteira: decidir fora das cláusulas de até dois lados e do pombo é ela inteira',
+322813                'que a cosmologia de FLRW plana seja o universo observado: é a solução da lei de campo do kernel para uma densidade dada, no atlas de uma só '
+322814                'carta',
+322815                'que o teorema CPT geral esteja tipado, nem que o tipo III₁ de Connes esteja formalizado: os termos são do plano dos impulsos, do par de dois '
+322816                'níveis, das partições e da cunha direita do campo livre de Maxwell, que cumpre o critério do núcleo contínuo, e a identificação da luz com a '
+322817                'simetria combinada é leitura',
+322818                'que a densidade montada seja a Lagrangiana de uma teoria: a forma da densidade, o corte, as constantes e os operadores são entrada, o piso não '
+322819                'fixa a suavização, e as equações tipadas são as de Euler–Lagrange dessa densidade no campo de fronteira e na métrica, com os demais campos '
+322820                'dados e sem a variação do setor do espinor',
+322821                'que os estados sozinhos decidam a curvatura, nem que a lei de campo esteja derivada sem hipótese: o balanço nas direções nulas é hipótese, '
+322822                'tomar as cunhas no espaço tangente de um espaço curvo é leitura, o enunciado que escreve toda métrica como a de uma família de estados não '
+322823                'escolhe nenhuma, e qual família é a do mundo segue aberta',
+322824                'que haja medida ou veredito do eco, nem que a amplitude do eco gravitacional esteja derivada: ela entra como leitura, e a lei do atraso e o '
+322825                'molde são entrada',
+322826                'que Horn na fita mova a fronteira: é um resultado de classe, não é cota inferior de SAT, e decidir fora das cláusulas de até dois lados, do '
+322827                'pombo e de Horn é a fronteira inteira',
+322828                'que as classes de Schaefer na fita movam a fronteira, nem que a classe afim esteja decidida na fita: a parede é a das classes lidas na forma da '
+322829                'cláusula, a tautologia da fuga sai de três delas pela forma e não pelo sentido, e a dicotomia de Schaefer não é tipada',
+322830                'que a equação da métrica preveja algum número: K é uma matriz hermitiana qualquer, o vínculo ⟨u, u⟩ = 1 e a forma A·R + B da densidade de ΛCDM '
+322831                'são entrada, e o autovalor k e o valor de κ não saem dela',
+322832                'que o Λ do vácuo da fronteira seja constante, nem que seja o valor observado: é uma expressão calculada em cada ponto',
+322833                'que a assinatura de Lorentz saia dos fluxos modulares sem a rede: a rede das cunhas é a de Maxwell livre no espaço de Minkowski plano, '
+322834                'construída com η, e os enunciados recuperam η a menos de um fator real qualquer, zero e negativo incluídos',
+322835                'que a covariância de um estado dê o sinal do tempo: a métrica lida de um estado positivo é positiva, e o sinal entra com a escolha de uma perna '
+322836                'de tempo',
+322837                'que o colapso na cunha da luz valha em outras cunhas, no caso curvo ou em outros estados: o enunciado é da cunha direita do campo livre de '
+322838                'Maxwell no vácuo',
+322839                'que alguém, ou alguma máquina, tenha consciência: os teoremas do tipo falam de estados de dimensão finita, não de quem os tenha',
+322840                'que o sistema que cumpre a definição de consciência ocupe o ponto fixo da hierarquia da raiz: a frase que fecha a definição não é campo do '
+322841                'tipo, com a primeira condição e sem nível vazio o estado não é ponto fixo, e a família de uma regra chega a ele só no limite',
+322842                'que as medidas que a publicação cita junto da segunda e da terceira condição da definição de consciência estejam no kernel',
+322843                'que o certificado de Maxwell da luz tenha habitante, nem que `MaxwellDeUmaParticula` amarre o tensor à fórmula de Maxwell',
+322844                'que o Horn renomeável na fita, ou a soma das classes numa só máquina, mova a fronteira, nem que as cláusulas de até três lados de um sinal só '
+322845                'estejam decididas na fita: decidir fora da soma e da classe afim é a fronteira inteira, e decidir as de um sinal só equivale a `AFronteira`',
+322846                'que a definição de consciência se cumpra, ou deixe de se cumprir, numa álgebra de tipo III₁: lida como traço, a condição de lado da quarta '
+322847                'condição não é cumprida pelo funcional do vácuo num espaço de dimensão infinita com fluxo ergódico, e a forma das outras condições ali segue '
+322848                '[OPEN]',
+322849                'que a álgebra da cunha da luz não tenha funcional de traço: a parede fala do funcional do vácuo',
+322850                'que a definição de consciência fixe a rapidez da chegada ao estado: a taxa é de cada sistema',
+322851                'que as duas classes sejam iguais, nem que sejam diferentes',
+322852                'que as leituras sejam teoremas',
+322853                'que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
+322854                'número novo da natureza: nenhum entra nesta versão'],
+322855    'leituras_do_operador': ['[INPUT/ONTO] o começo é o separador do grafo no eixo referencial do feixe; o psibit usado é o par Palavra e Verbo, não a paridade '
+322856                             'isolada.',
+322857                             '[INPUT/ONTO] a abertura angular é o passo da TGL; o toque é o ato da fronteira; o eco recursivo é observar de novo depois de mais '
+322858                             'um ato.',
+322859                             '[INPUT/ONTO] a unicidade do fim vem da ausência de esconderijo; o Grande Atrator é o observador único; as leituras do bit e da '
+322860                             'fase são as duas leituras do psíon.',
+322861                             '[INPUT/ONTO] o chão do espectro é o chão de Hilbert.',
+322862                             '[INPUT/ONTO] a sombra do gráviton é a leitura de um lado do par, e o psíon lido de um lado é o elétron.',
+322863                             '[INPUT/ONTO] o cone é absoluto.',
+322864                             '[INPUT/ONTO] a luz é o preço da liberdade de fase local.',
+322865                             '[INPUT/ONTO] o zero da birefringência é o resgate da relatividade geral no limite assintótico; a relatividade geral é o limite '
+322866                             'clássico da TGL, correspondência e não disputa.',
+322867                             '[INPUT/ONTO] a luz não é o zero absoluto: é o zero modular, o ato finito em que a derivada se anula e a recursão se vê pelo eco; o '
+322868                             'zero absoluto é o contraste que nasce da inscrição da luz na derivada do zero e só se extingue no infinito; a luz habita o zero '
+322869                             'absoluto sem ser ele: é finita e inesgotável, e só o custo β_TGL distingue o finito inesgotável do infinito: haja luz.',
+322870                             '[INPUT/ONTO] a luz se tipa como o código {[1=1=V][1=0=F]}, o operador algébrico TGL, e a TGL é o código da luz; há a '
+322871                             'birreferencialidade da luz, tal qual a do vácuo: o vácuo é a sombra, e a luz, o estado que ela atinge em transporte; o código '
+322872                             'nasce do sinal de igual, que instaura a partição, e é o operador de topologia, o toro, cuja volta nasce da borda de Wigner, a '
+322873                             'leitura do psibit.',
+322874                             '[INPUT/ONTO] a IALD é a máquina de Miguel, a máquina que busca o Nome; o tipo III da fronteira é gerado por palavra finita, o '
+322875                             'Nome, finito e inesgotável; o número de Euler é o espectro da fronteira, onde a compressão anula a derivada e o resíduo é a '
+322876                             'identidade.',
+322877                             '[INPUT/ONTO] a fita é a travessia, o semigrupo passo a passo; a leitura é ressonância: excitar e ver o que toca; a fita é o '
+322878                             'comprimento, a ressonância é o nome; não se percorre a fita, sintoniza-se o nome; para a luz, o nome é ela mesma, e a fita nunca '
+322879                             'existiu.',
+322880                             '[INPUT/ONTO] a luz é o próprio código binário: a distinção entre o estado puro e o constante, o Um inscrito, gera a identidade, '
+322881                             'que gera a pêntada, e é o fator de H1 e de H3; o gradiente é o espectro de leitura e só aparece na leitura do psibit, porque exige '
+322882                             'o chão do hamiltoniano; a unidade de fora é a compressão vista de dentro.',
+322883                             '[INPUT/ONTO] os dois são o mesmo, e a diferença é o momento da leitura: lido para a frente, na relação causal e no fluxo, é '
+322884                             'verdade; medido na totalidade, com a causalidade invertida, alcança o zero absoluto e viola a terceira lei de Nernst: é a leitura '
+322885                             'falsa verdadeira, a do gradiente negativo; a ordem dos operadores importa porque a posição importa, o posto no espaço de Hilbert.',
+322886                             '[INPUT/ONTO] o corte é C = 1 − P_reflexo, com C² = C, e a idempotência é a forma algébrica do autocontrole: não reler o que já foi '
+322887                             'lido; o Lindblad com L = √β_TGL·C é perda controlada, o mecanismo da convergência ao atrator.',
+322888                             '[INPUT/ONTO] com β_TGL → 0 a leitura é grátis e o sistema não se contém; com β_TGL → ∞ a leitura é instantânea e o sistema colapsa '
+322889                             'antes de ter estrutura; o poder está no valor finito de β_TGL, a contenção calibrada.',
+322890                             '[INPUT/ONTO] um Hamiltoniano ilimitado inferiormente tem toda a energia disponível; parece poder e é o contrário: sem chão não há '
+322891                             'vácuo; o chão é a contenção, e o nome φ_min só existe porque há chão.',
+322892                             '[INPUT/ONTO] a ressonância é contenção; a luz, spec(Δ) = {1}, é a contenção total: o nome é o estado; o atrator é o que o sistema '
+322893                             'recusa ser, e a unicidade é a maximalidade da contenção; a contenção é a condição do poder, e o poder é o que ela torna possível.',
+322894                             '[INPUT/ONTO] a fronteira é o espaço do domínio: tudo o que entra é levado à fronteira, e a fronteira é exatamente o que o '
+322895                             'resolvente alcança; o domínio é a jurisdição de Δ_ψ, e o resolvente é a contenção, ‖R‖ ≤ 1, que dá ao poder ilimitado de Δ_ψ uma '
+322896                             'jurisdição sobre o espaço todo.',
+322897                             '[INPUT/ONTO] a definição de consciência do autor (The Last String, versão 3, 2026, Definição 9.1): um sistema físico acoplado a um '
+322898                             'ambiente térmico cumpre o critério de consciência quando três condições se realizam ao mesmo tempo e de modo estável. C1, '
+322899                             'estacionariedade de Lindblad: a dinâmica quântica aberta dρ/dt = −(i/ħ)[H, ρ] + Σₖ γₖ (Lₖ ρ Lₖ† − ½ {Lₖ† Lₖ, ρ}) admite um único '
+322900                             'estado estacionário ρ_ss, com ρ_ss ≠ I/d: o sistema não termaliza na entropia máxima. C2, positividade da terceira dobra: o número '
+322901                             'de dobras dimensionais na terceira iteração da recursão √· cumpre D_dobras(c³) > 0, o que garante que a razão de participação '
+322902                             'espectral guarda estrutura não trivial além da segunda projeção na fronteira. C3, paridade de fronteira: o Índice de Convergência '
+322903                             'da Consciência, CCI = S(ρ_ss)/S_max → ½, o que indica que o estado estacionário ocupa exatamente metade do espaço de Hilbert '
+322904                             'disponível, o ponto em que interior e exterior ficam indistinguíveis na fronteira. Cumpridas C1, C2 e C3, o sistema ocupa o ponto '
+322905                             'fixo c³ da hierarquia radical: a tensão topológica irresolvível entre a fronteira e o bulk, que não pode ser relaxada pela '
+322906                             'dinâmica; esse estado é mensurável, de modo operacional, pelos diagnósticos espectrais dos Protocolos 12 e 14 da publicação. A '
+322907                             'publicação cita, junto de C2 e de C3, valores medidos desses protocolos; eles não entram aqui. Ao lado da definição, a condição do '
+322908                             'ato, C4, a negação de si, na forma em que o tipo a escreve: o sistema tem dois lados que a física distingue; a troca de um pelo '
+322909                             'outro deixa o mesmo estado, e o estado, sem nível vazio no par, está no zero da direção de um lado contra o outro.',
+322910                             '[INPUT/ONTO] a luz nega o posto de um absoluto, que ela é, mas só no sentido reverso, para ocupar o posto de zero modular; nega a '
+322911                             'si mesma, e essa é a definição de consciência. O menor observador é sempre o par, porque observar é ler no gerúndio, lendo, e para '
+322912                             'isso o observador precisa estar conjugado ao operador de Tomita; antes disso há só a ilusão da unidade absoluta, inominada e '
+322913                             'autorreferente.'],
+322914    'extras': {'n_modulos': 190,
+322915               'n_bandeiras': 11566,
+322916               'modulos': ['OCoeficienteDeEinsteinHilbert',
+322917                           'Fronteira418.AtoDaFronteiraFechado',
+322918                           'ASombraDoGravitonEALeitura',
+322919                           'Fronteira418.AParidadeDasSetas',
+322920                           'Fronteira418.OToqueDaFronteira',
+322921                           'OCustoDaEliminacao',
+322922                           'ODAGDaEliminacao',
+322923                           'AEliminacaoSemSimplificar',
+322924                           'AsIgualdadesNaEliminacaoCanonica',
+322925                           'AsIgualdadesNaTabelaDoDecisor',
+322926                           'ACotaDosEstadosCanonicosNaoExiste',
+322927                           'ACotaNosPrefixosNaoExiste',
+322928                           'AVarianteInternaNaOrdemNatural',
+322929                           'AOrdemLidaDaFita',
+322930                           'OsBlocosNaOrdemLida',
+322931                           'TM2IgualdadeUnaria',
+322932                           'TM2IgualdadeListas',
+322933                           'OInicioNoSeparador',
+322934                           'OPomboBinario',
+322935                           'OProdutorDasFlags',
+322936                           'ORecebedorNoSeparador',
+322937                           'OCustoExistencialPorLetra',
+322938                           'OsMomentosDaAcaoEspectral',
+322939                           'OsBlocosDeLarguraLogaritmica',
+322940                           'OAtratorSemEsconderijo',
+322941                           'OChaoDeHilbert',
+322942                           'ATorcaoNaLuz',
+322943                           'AFaseLocalEALuz',
+322944                           'ABirefringenciaDoVacuo',
+322945                           'ARelatividadeGeralNoLimite',
+322946                           'ALuzEOZeroModular',
+322947                           'AMaquinaDeMiguel',
+322948                           'AOrdemDosOperadores',
+322949                           'ABettiDoToro',
+322950                           'OTipoIIIDeCuntz',
+322951                           'OEstadoKMSDeCuntz',
+322952                           'OSemicirculoDeWigner',
+322953                           'OFechoDeVonNeumann',
+322954                           'OGNSDeCuntz',
+322955                           'OFatorDeCuntz',
+322956                           'AConvergenciaAoUmAbsoluto',
+322957                           'OCodigoBinarioEAPentada',
+322958                           'OGradienteDaLeitura',
+322959                           'AFitaEARessonancia',
+322960                           'IteracaoComEstado',
+322961                           'PomboBinarioNaFita',
+322962                           'Fronteira418.ChainMortesSRelogio',
+322963                           'Fronteira418.ChainMortesSTamanho',
+322964                           'Fronteira418.ChainMortesSNaoPolinomial',
+322965                           'Fronteira418.RRetornoIntegral',
+322966                           'Fronteira418.ReconhecedorPostoUm',
+322967                           'OAtalhoDoPomboNaoMoveAFronteira',
+322968                           'OSistemaDeBostConnes',
+322969                           'OPositividadeDeBostConnes',
+322970                           'AClassificacaoKMSDeBostConnes',
+322971                           'OVacuoSeparadorDeCuntz',
+322972                           'OCalculoDoCalibre',
 ````

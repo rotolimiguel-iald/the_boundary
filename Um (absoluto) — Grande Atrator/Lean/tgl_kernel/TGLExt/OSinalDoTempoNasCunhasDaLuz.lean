@@ -5,7 +5,7 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# Os fluxos modulares das cunhas da luz dão o tempo e a métrica   [TGLExt — v421]
+# Os fluxos modulares das cunhas da luz dão o tempo e a métrica
 
 `OSinalDoTempoSaiDoFluxo` parte da matriz do impulso. Aqui a matriz não é dada: os objetos são só os operadores do kernel no
 Fock da luz, o fluxo modular `fluxoDaCunha g` de cada cunha (Bisognano–Wichmann, `bisognano_wichmann_em_toda_cunha`) e as
@@ -13,7 +13,7 @@ translações `UF a`.
 
 * ★★★ `o_fluxo_da_cunha_move_o_deslocamento`: `Δ_W^{it} U(a) = U(Λ_W(t) a) Δ_W^{it}`, para toda cunha.
 * ★★★★★ `a_metrica_sai_dos_fluxos_modulares`: uma forma nos deslocamentos é guardada pelos fluxos modulares de todas as cunhas
-  de um ponto (dito só com os operadores) se e só se é `c·η`. O sinal do tempo sai da teoria modular.
+  de um ponto (dito só com os operadores) se e só se é `c·η`. Leitura [ONTO]: o sinal do tempo é lido na teoria modular.
 * ★★★★ `o_cociclo_entre_cunhas_transladadas`: `Δ_{W+x}^{it} Δ_{W+y}^{−it} = U((1 − Λ_W(t))(x − y))`: a família do vácuo só lê a
   diferença, e o que ela lê fica no plano da cunha.
 * ★★★★★ `o_tempo_e_o_que_as_tres_cunhas_leem`: os deslocamentos lidos pelos cociclos das três cunhas de uma moldura `Λ` são a
@@ -21,7 +21,9 @@ translações `UF a`.
 
 ## Estatuto
 
-Maxwell livre no Minkowski plano. Os fluxos de cunhas diferentes são de álgebras diferentes: `o_cociclo_entre_cunhas_transladadas`
+Maxwell livre no Minkowski plano: a rede das cunhas é construída com `η`, e os enunciados recuperam
+`η`, a menos de escala, só dos operadores [KNOWN: Bisognano e Wichmann, 1975; Buchholz, Dreyer,
+Florig e Summers, 2000]. Os fluxos de cunhas diferentes são de álgebras diferentes: `o_cociclo_entre_cunhas_transladadas`
 compara dois grupos modulares, não é o cociclo de Connes de dois estados numa álgebra. A escala `c` é a unidade. `AFronteira` não
 se move. Sem sorry, sem axioma além do trio.
 -/
@@ -133,7 +135,8 @@ def GuardadaPelosFluxosModulares (x : Spacetime) (B : Tensor4) : Prop :=
     (∀ v, fluxoDaCunha g t (UF c v) = UF c' (fluxoDaCunha g t v)) → a' ⬝ᵥ (B *ᵥ c') = a ⬝ᵥ (B *ᵥ c)
 
 /-- ★★★★★ **A MÉTRICA SAI DOS FLUXOS MODULARES.** Em cada ponto, as formas nos deslocamentos guardadas pelos fluxos modulares das
-cunhas da luz são exatamente `c·η`: o sinal do tempo não é posto, sai do vácuo e das álgebras das cunhas. -/
+cunhas da luz são exatamente `c·η`, com `c` real. Leitura [ONTO]: o sinal do tempo é lido no vácuo e nas
+álgebras das cunhas; a rede das cunhas é a do Minkowski plano, e o enunciado recupera `η`. -/
 theorem a_metrica_sai_dos_fluxos_modulares (x : Spacetime) (B : Tensor4) :
     GuardadaPelosFluxosModulares x B ↔ ∃ c : ℝ, B = c • eta4 := by
   constructor

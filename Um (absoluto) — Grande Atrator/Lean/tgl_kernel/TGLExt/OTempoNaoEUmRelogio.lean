@@ -4,10 +4,11 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# O tempo modular não é um relógio da álgebra   [TGLExt — v421]
+# O tempo modular não é um relógio da álgebra
 
-`OSinalDoTempoNosRelogios` deixou uma pergunta: qual relógio é o tempo. Aqui ela é respondida dentro da álgebra, em
-qualquer tipo, quando o que o fluxo modular deixa parado é só o múltiplo do Um (`Ergodico`): nenhum.
+`OSinalDoTempoNosRelogios` deixa em aberto qual relógio é o tempo. Aqui isso é decidido dentro da
+álgebra, em qualquer tipo, quando o que o fluxo modular deixa parado é só o múltiplo do Um
+(`Ergodico`): nenhum.
 
 * ★★★ `ergodico_de_vetores`: basta que o vácuo seja o único vetor parado.
 * ★★★ `o_fluxo_nao_estica_relogio`: `σ_t(x) = r·x` com `x ≠ 0` só para `|r| = 1`. O impulso de Lorentz estica a luz por

@@ -4,10 +4,10 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# As duas ordens no tempo modular, num só objeto   [TGLExt — v421]
+# As duas ordens no tempo modular, num só objeto
 
-Em `ATorcaoEACurvaturaPeloCociclo` o parâmetro das ordens é o deslocamento. Aqui é o próprio tempo modular `t` do cociclo,
-como nas definições E8 e E11 do «Um Absoluto».
+Em `ATorcaoEACurvaturaPeloCociclo` o parâmetro das ordens é o deslocamento. Aqui é o próprio tempo
+modular `t` do cociclo, como em E8 e E11.
 
 O objeto é um só: a volta fechada `W(s,t)` de quatro arcos, cada arco sendo o elo da conexão levantada vezes o cociclo de
 Connes `[Dτ : Dρ]_t` do traço ao estado da perna daquele lado. As pernas são de Clifford (`P_a P_b + P_b P_a = 2δ_ab`), o que
@@ -15,17 +15,22 @@ permite levantar a conexão a `S(ω) = ¼ Σ ω_ab P_a P_b`.
 
 * ★★★★★ `a_volta_do_cociclo_transportado`: `W(s,t) = 1 + s²·F(t) + o(s²)`, com
   `F(t) = S(R) + i t·K(T) − t²·[K_u, K_w]`.
-* ★★★★★ `o_gerador_da_volta_e_a_torcao`: em `t`, a 1ª ordem é sempre a torção de Cartan.
-* ★★★★★ `a_segunda_ordem_em_t_e_a_curvatura`: a volta fecha em `±t` (a identidade da cadeia do estado global) se e só se
-  `T = 0` e `R(u,w) = 4t²·(e_u ∧ e_w)`. Quando a volta fecha, a curvatura É a 2ª ordem em `t`.
+* ★★★★★ `o_gerador_da_volta_e_a_torcao`: o gerador em `t` da forma `F` da 2ª ordem da volta é o
+  relógio da torção de Cartan.
+* ★★★★★ `a_segunda_ordem_em_t_e_a_curvatura`: num ponto e num plano, com a conexão antissimétrica
+  perto do ponto e `t ≠ 0`, a volta fecha em `±t` (a identidade da cadeia do estado global) se e
+  só se `T = 0` e `R(u,w) = 4t²·(e_u ∧ e_w)`. Quando a volta fecha, a curvatura da conexão nesse
+  plano é a 2ª ordem em `t`.
 * `leituraDeH4`: a leitura de Clifford é habitada em `H₄ = ℂ² ⊗ ℂ²`.
 
-## O que isto diz da frase «1ª ordem torção, 2ª ordem curvatura»
+## A 1ª ordem e a 2ª ordem em `t`
 
-Em `t`, a 1ª ordem é a torção sem condição. A 2ª ordem em `t` é sempre o comutador dos relógios; ela é a curvatura
-exatamente quando a volta fecha, e então a curvatura é constante. Para uma geometria qualquer a curvatura inteira é a
-2ª ordem no deslocamento (o módulo anterior). Como os quatro relógios são hermitianos, a moldura aqui é euclidiana (a seção
-do tempo modular); a assinatura de Lorentz está no módulo anterior.
+Em `t`, a 1ª ordem de `F` é a torção sem condição. A 2ª ordem em `t` é sempre o comutador dos
+relógios; ela é a curvatura da conexão no plano exatamente quando a volta fecha, e então essa
+curvatura é `4t²·(e_u ∧ e_w)`. Para uma geometria qualquer a curvatura inteira é a 2ª ordem no
+deslocamento (`ATorcaoEACurvaturaPeloCociclo`). Como os quatro relógios são hermitianos e a
+conexão é antissimétrica, a moldura aqui é euclidiana; a assinatura de Lorentz entra pela
+condição `DeLorentz` de `ATetradaEAConexaoDeSpin`.
 
 Sem sorry, sem axioma além do trio.
 -/
@@ -323,8 +328,8 @@ theorem as_tres_ordens (E : TensorField4) (ω : ConnectionField4) (x u w : Coord
   push_cast
   module
 
-/-- ★★★★★ **EM `t`, A PRIMEIRA ORDEM É SEMPRE A TORÇÃO**: o gerador da volta do cociclo transportado é o relógio da torção de
-Cartan. -/
+/-- ★★★★★ **EM `t`, A PRIMEIRA ORDEM É SEMPRE A TORÇÃO**: o gerador em `t` da forma `F` (a 2ª ordem
+no lado da volta do cociclo transportado, `formaDaVolta`) é o relógio da torção de Cartan. -/
 theorem o_gerador_da_volta_e_a_torcao (E : TensorField4) (ω : ConnectionField4) (x u w : Coordinate4) :
     gerador (formaDaVolta L E ω x u w) = L.relogio (torcao E ω x u w) :=
   gerador_de_derivada (as_tres_ordens L E ω x u w).derivada
@@ -405,9 +410,11 @@ theorem curvatura_antissimetrica (ω : ConnectionField4) (x u w : Coordinate4)
   simp only [Matrix.neg_mul, Matrix.mul_neg, neg_neg]
   abel
 
-/-- ★★★★★ **EM `t`, A SEGUNDA ORDEM É A CURVATURA QUANDO A VOLTA FECHA.** O cociclo transportado fecha em `±t` se e só se a
-torção é nula e a curvatura de Riemann é a da segunda ordem: `R(u,w) = 4t²·(e_u ∧ e_w)`, curvatura constante `4t²` (a
-esfera de raio `1/(2|t|)`, a seção euclidiana de de Sitter). -/
+/-- ★★★★★ **EM `t`, A SEGUNDA ORDEM É A CURVATURA QUANDO A VOLTA FECHA.** Num ponto e num plano
+`(u, w)`, com a tétrada e a conexão deriváveis no ponto, a conexão antissimétrica perto dele e
+`t ≠ 0`, o cociclo transportado fecha em `±t` se e só se a torção é nula e a curvatura da conexão
+é `R(u,w) = 4t²·(e_u ∧ e_w)`. Leitura [ONTO]: é a curvatura constante `4t²`, a da esfera de raio
+`1/(2|t|)`, a seção euclidiana de de Sitter. -/
 theorem a_segunda_ordem_em_t_e_a_curvatura (E : TensorField4) (ω : ConnectionField4) (x u w : Coordinate4)
     (hE : ∀ i j, DifferentiableAt ℝ (fun y => E y i j) x)
     (hω : ∀ μ i j, DifferentiableAt ℝ (fun y => ω y μ i j) x) (hA : ∀ᶠ y in 𝓝 x, ∀ μ, (ω y μ)ᵀ = -ω y μ)

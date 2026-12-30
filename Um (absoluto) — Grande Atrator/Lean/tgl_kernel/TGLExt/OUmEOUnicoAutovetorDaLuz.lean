@@ -3,7 +3,7 @@ import TGLExt.F1Fecho394.CanonicalGammaNoFixedR4
 set_option autoImplicit false
 
 /-!
-# O Um é o único autovetor da luz no Fock, com qualquer fase   [TGLExt — v421]
+# O Um é o único autovetor da luz no Fock, com qualquer fase
 
 `OUmInscrito` prova que o vácuo é o único vetor FIXO do boost da luz e deixa escrito, como [KNOWN/OPEN como termo], que não haja
 outro autovetor com fase. Aqui isso vira termo: se `Γ(B0 s) ψ = c(s)·ψ` para todo `s`, então `ψ` é múltiplo do vácuo. Nada se
