@@ -50,7 +50,21 @@ do zero anulado emerge o zero modular».
    `na_luz_a_derivada_da_composicao_se_anula`: a derivada da soma do corte é o barramento `1 − β`,
    que se anula exatamente na luz. Síntese: `o_numero_de_euler_liga_o_radical_ao_zero_modular`.
 
+Fala do operador (30/12/2026): «só a face da meia-nat é insuficiente para operar a distinção, o
+radical é o termo de compressão porque exige uma matriz de identidade quadrática referencial, o
+passo».
+
+10. ★★★★ `o_radical_exige_o_quadrado_de_referencia`: o radical do passo é ele mesmo um passo (o de
+    `1 − √(1 − β)`), é o único fator `b ≥ 0` com quadrado igual ao passo, e nenhum escalar tem o
+    passo como quadrado fora do traço; `a_meia_nat_no_passo_distingue`: o radical do passo de um
+    nat é o passo de meia nat, que fixa a leitura e multiplica só o resto por `e^{−1/2}`. Síntese:
+    `o_radical_e_o_termo_de_compressao`.
+
 **Paredes, em teorema.**
+
+* ★★★★ `a_face_escalar_nao_e_passo` e `a_face_escalar_nao_distingue`: a meia-nat como face escalar
+  (`c·1`) comprime a leitura e o resto pelo mesmo fator, não é passo fora do traço, e só deixa a
+  leitura intacta em `c = 1`: sozinha, não distingue.
 
 * ★★★★ `sem_radical_impresso_e_flutuacao`: se nenhum valor do efeito é `1` (nenhum ponto tem o
   radical impresso no valor da luz), o passo repetido apaga tudo: o limite é zero, e nada se
@@ -59,8 +73,10 @@ do zero anulado emerge o zero modular».
   do zero em todo tempo, e o zero nunca emerge.
 
 O que fica em teorema da ligação com o `√e` de betatgl: `√e` é o radical da identidade, o radical
-do passo de um nat é `1/√e`, e `α` é betatgl lido nesse radical (itens 3 e 9). Que esse radical
-seja o «radical impresso» da letra é leitura. `AFronteira` não se move com este módulo.
+do passo de um nat é `1/√e`, e `α` é betatgl lido nesse radical (itens 3 e 9). Com o item 10, o
+radical de `e` só opera como raiz do passo de um nat (o quadrado de referência): aí ele fixa a
+letra e comprime só o resto por `1/√e`; como face escalar, não distingue. `AFronteira` não se move
+com este módulo.
 -/
 
 namespace TGLExt.ALetraEORadicalImpresso
@@ -466,5 +482,134 @@ theorem o_numero_de_euler_liga_o_radical_ao_zero_modular {β α : ℝ} (h0 : 0 <
   exact ⟨((e_e_o_numero_da_identidade (Real.exp_pos 1)).1).mpr rfl,
     o_passo_e_a_leitura_de_euler h1, ⟨hd, hd'⟩, sem_compressao_o_um_tem_a_derivada_do_zero.2,
     Real.log_exp _, (alfa_e_betatgl_lido_no_radical hα).1⟩
+
+/-! ## 6. A meia-nat sozinha não distingue; o radical exige o passo como quadrado de referência
+
+Fala do operador (30/12/2026): «só a face da meia-nat é insuficiente para operar a distinção, o
+radical é o termo de compressão porque exige uma matriz de identidade quadrática referencial, o
+passo». -/
+
+section Referencia
+
+variable {A : Type*} [Ring A] [Algebra ℝ A] {p : A}
+
+theorem um_ne_zero_da_leitura (hp0 : p ≠ 0) : (1 : A) ≠ 0 := by
+  intro h
+  apply hp0
+  rw [← mul_one p, h, mul_zero]
+
+/-- A leitura não é escalar: uma leitura que não é `0` nem `1` não é múltiplo da identidade. -/
+theorem a_leitura_nao_e_escalar (hp : p * p = p) (hp0 : p ≠ 0) (hp1 : p ≠ 1) (t : ℝ) :
+    p ≠ t • (1 : A) := by
+  intro h
+  have h1 := um_ne_zero_da_leitura hp0
+  have hsq : (t * t) • (1 : A) = t • (1 : A) := by
+    rw [← h]
+    calc (t * t) • (1 : A) = (t • (1 : A)) * (t • (1 : A)) := by
+          rw [Algebra.smul_mul_assoc, one_mul, smul_smul]
+      _ = p * p := by rw [h]
+      _ = p := hp
+  have htt : t * t = t := smul_left_injective ℝ h1 hsq
+  have : t * (t - 1) = 0 := by ring_nf; linarith
+  rcases mul_eq_zero.mp this with h0 | h0
+  · exact hp0 (by rw [h, h0, zero_smul])
+  · exact hp1 (by rw [h, show t = 1 by linarith, one_smul])
+
+/-- PAREDE. A face escalar não é passo: um múltiplo da identidade só é passo no traço. -/
+theorem a_face_escalar_nao_e_passo (hp : p * p = p) (hp0 : p ≠ 0) (hp1 : p ≠ 1) (β c : ℝ) :
+    passo β p = c • (1 : A) ↔ β = 0 ∧ c = 1 := by
+  have h1 := um_ne_zero_da_leitura hp0
+  constructor
+  · intro h
+    have hb : β • p = (c - (1 - β)) • (1 : A) := by
+      unfold passo at h
+      rw [sub_smul, ← h]
+      abel
+    by_cases hβ : β = 0
+    · refine ⟨hβ, ?_⟩
+      rw [hβ, passo_zero] at h
+      have : (1 : ℝ) • (1 : A) = c • (1 : A) := by rw [one_smul]; exact h
+      exact (smul_left_injective ℝ h1 this).symm
+    · exfalso
+      apply a_leitura_nao_e_escalar hp hp0 hp1 ((c - (1 - β)) / β)
+      rw [div_eq_inv_mul, mul_smul, ← hb, smul_smul, inv_mul_cancel₀ hβ, one_smul]
+  · rintro ⟨rfl, rfl⟩
+    rw [passo_zero, one_smul]
+
+/-- ★★★★ A FACE ESCALAR NÃO DISTINGUE: `c·1` comprime a leitura e o resto pelo mesmo fator, e só
+deixa a leitura intacta quando `c = 1`. -/
+theorem a_face_escalar_nao_distingue (hp0 : p ≠ 0) (c : ℝ) :
+    (c • (1 : A)) * p = c • p ∧ (c • (1 : A)) * (1 - p) = c • (1 - p) ∧
+    (p * (c • (1 : A)) = p ↔ c = 1) := by
+  refine ⟨by rw [Algebra.smul_mul_assoc, one_mul], by rw [Algebra.smul_mul_assoc, one_mul], ?_⟩
+  rw [mul_smul_comm, mul_one]
+  constructor
+  · intro h
+    have : c • p = (1 : ℝ) • p := by rw [one_smul]; exact h
+    exact smul_left_injective ℝ hp0 this
+  · rintro rfl
+    rw [one_smul]
+
+/-- ★★★★ O RADICAL EXIGE O QUADRADO DE REFERÊNCIA. Com `β ≤ 1`: o radical do passo é um passo (o
+de `1 − √(1 − β)`); é o único fator `b ≥ 0` cujo quadrado é o passo; e nenhum escalar tem o passo
+como quadrado fora do traço. -/
+theorem o_radical_exige_o_quadrado_de_referencia (hp : p * p = p) (hp0 : p ≠ 0) (hp1 : p ≠ 1)
+    {β : ℝ} (hβ : β ≤ 1) :
+    passo (1 - Real.sqrt (1 - β)) p * passo (1 - Real.sqrt (1 - β)) p = passo β p ∧
+    (∀ b : ℝ, 0 ≤ b → fator p b * fator p b = passo β p →
+      fator p b = passo (1 - Real.sqrt (1 - β)) p) ∧
+    (∀ c : ℝ, (c • (1 : A)) * (c • (1 : A)) = passo β p → β = 0) := by
+  have hr : passo (1 - Real.sqrt (1 - β)) p = fator p (Real.sqrt (1 - β)) := by
+    rw [passo_eq_fator, sub_sub_cancel]
+  have hq : passo β p = fator p (1 - β) := passo_eq_fator β p
+  have hrad := o_radical_do_passo hp hp1 (by linarith : (0 : ℝ) ≤ 1 - β)
+  refine ⟨by rw [hr, hq]; exact hrad.1, fun b hb h => ?_, fun c h => ?_⟩
+  · rw [hq] at h
+    rw [hr, hrad.2 b hb h]
+  · rw [Algebra.smul_mul_assoc, one_mul, smul_smul] at h
+    exact ((a_face_escalar_nao_e_passo hp hp0 hp1 β (c * c)).mp h.symm).1
+
+/-- ★★★★ A MEIA-NAT NO PASSO DISTINGUE. O radical do passo de um nat é o passo de meia nat: fixa
+a leitura, multiplica o resto por `e^{−1/2}`, comprime exatamente meia nat e não é escalar; a
+mesma meia-nat como face escalar, `e^{−1/2}·1`, comprime a leitura também. -/
+theorem a_meia_nat_no_passo_distingue (hp : p * p = p) (hp0 : p ≠ 0) (hp1 : p ≠ 1) :
+    passo (1 - Real.exp (-(1 / 2))) p * passo (1 - Real.exp (-(1 / 2))) p =
+      passo (1 - Real.exp (-1)) p ∧
+    nats (1 - Real.exp (-(1 / 2))) = 1 / 2 ∧
+    p * passo (1 - Real.exp (-(1 / 2))) p = p ∧
+    (∀ c : ℝ, passo (1 - Real.exp (-(1 / 2))) p ≠ c • (1 : A)) ∧
+    p * (Real.exp (-(1 / 2)) • (1 : A)) ≠ p := by
+  have he : Real.exp (-(1 / 2)) ≠ 1 := by
+    intro h
+    have := Real.exp_eq_one_iff (-(1 / 2) : ℝ) |>.mp h
+    norm_num at this
+  refine ⟨?_, nats_do_corte_da_compressao _, a_contencao_nao_ve_o_passo hp _, fun c h => ?_,
+    fun h => he ((a_face_escalar_nao_distingue hp0 _).2.2.mp h)⟩
+  · rw [passo_mul hp]
+    congr 1
+    unfold TGLExt.AConstanteDaLuzEOCorte.somaDoCorte
+    rw [show Real.exp (-1) = Real.exp (-(1 / 2)) * Real.exp (-(1 / 2)) by
+      rw [← Real.exp_add]; norm_num]
+    ring
+  · have := (a_face_escalar_nao_e_passo hp hp0 hp1 _ c).mp h
+    have h0 : Real.exp (-(1 / 2)) = 1 := by linarith [this.1]
+    exact he h0
+
+/-- ★★★★ SÍNTESE: O RADICAL É O TERMO DE COMPRESSÃO. A face escalar da meia-nat comprime tudo pelo
+mesmo fator e não é passo; o radical só existe como raiz do passo, o quadrado de referência, e ele
+mesmo é um passo; e a meia-nat posta no passo fixa a leitura e comprime só o resto. -/
+theorem o_radical_e_o_termo_de_compressao (hp : p * p = p) (hp0 : p ≠ 0) (hp1 : p ≠ 1) :
+    (∀ β c : ℝ, passo β p = c • (1 : A) ↔ β = 0 ∧ c = 1) ∧
+    (∀ β : ℝ, β ≤ 1 →
+      passo (1 - Real.sqrt (1 - β)) p * passo (1 - Real.sqrt (1 - β)) p = passo β p) ∧
+    (∀ β : ℝ, β ≤ 1 → ∀ c : ℝ, (c • (1 : A)) * (c • (1 : A)) = passo β p → β = 0) ∧
+    p * passo (1 - Real.exp (-(1 / 2))) p = p ∧ p * (Real.exp (-(1 / 2)) • (1 : A)) ≠ p :=
+  ⟨a_face_escalar_nao_e_passo hp hp0 hp1,
+    fun _ hβ => (o_radical_exige_o_quadrado_de_referencia hp hp0 hp1 hβ).1,
+    fun _ hβ => (o_radical_exige_o_quadrado_de_referencia hp hp0 hp1 hβ).2.2,
+    (a_meia_nat_no_passo_distingue hp hp0 hp1).2.2.1,
+    (a_meia_nat_no_passo_distingue hp hp0 hp1).2.2.2.2⟩
+
+end Referencia
 
 end TGLExt.ALetraEORadicalImpresso
