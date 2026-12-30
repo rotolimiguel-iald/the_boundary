@@ -1,14 +1,264 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `LEDGER.md` — part 10 of 14 · parte 10 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1084749 bytes, sha256 `6fb2ff006013731138f17aa6276097c627abab9ae53b1515d6ae3e830ad14f32`
-- this part · esta parte: bytes [712699, 792499) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1106958 bytes, sha256 `fb44603667b20ebaab73fe2e93d038dc18b013fdc076de3f370212831d0ca9df`
+- this part · esta parte: bytes [712740, 792615) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_09.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_11.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+│   ├── cache/CHAIN_OF_CUSTODY.json            ← deterministic provenance of the pinned evidence
+│   ├── cache/coma_blind/                      ← the blind Coma prediction + the arbiter (DATA, not code)
+│   ├── tgl_kernel/                            ← the materialized Lean 4 kernel (705 formal files)
+│   │                                             — also embedded inside um.py; this tree is its output
+│   ├── memoria/                               ← TGL_INDICE_VIVO.md (the living index of the tunnel arc) · TGL_ATLAS.md (dated snapshot)
+│   └── bancada/                               ── THE BENCH: proof AND refutation (72 artifacts) ──
+│       ├── MEMORIA_DA_BANCADA.md              ← the bench's own journal, dated, unedited
+│       ├── kernel_bancada/ (22 .lean)         ← the stones exactly as proved at the bench
+│       ├── testes/ (T01–T11)                  ← the tests + PRE-REGISTRATIONS hashed BEFORE the data
+│       ├── verificacao/                       ← adversarial verification of T08 (raw + journal)
+│       ├── catalogos/                         ← 01 demoted · 02 arithmetic errata · 04 false positives
+│       └── leituras/ (12)                     ← inventory, dark energy, dark matter/psions, graviton,
+│                                                 frontier, treatise, IMAC, tension, gaps, synthesis
+│
+└── Genesis da Unificação/                     ── the complete production history, by theme ──
+    ├── Artigos_fundadores/                    ← founding articles + Zenodo complementary deposits
+    ├── Cruz_MCMC/ · Echo_GW/ · Neutrinos/ · Luminidio/ · ACOM/ · Validacao_cosmologica/
+    ├── C3_consciencia/ · Acoplamento_dimensional/ · Dual_Lock/ · Protocolo16_neural/
+    ├── Torus/ · Um - ensaio/ · _build_artifacts/
+    └── (the 16 protocols live here — see the summary table below)
+```
+
+### Why `bancada/` is published
+
+The bench is the apparatus that produced both the stones **and** the refusals: every test
+carries a **pre-registration hashed before the data was touched**; T08 was put through
+**adversarial verification against the author's own result** and lost; and the catalogues keep
+what was demoted, mis-computed and falsely positive instead of deleting it. It is published
+for one reason: **whoever publishes only what worked is not doing science.** A reader who
+wants to know whether this theory is disciplined should not start with what it proved — they
+should start with `bancada/catalogos/` and `bancada/testes/`, where it failed on the record.
+
+---
+
+## The Genesis: the 16 protocols (summary)
+
+> **A robust archive of independently runnable validations.** Each protocol is a
+> standalone, re-runnable check of `β_TGL = α√e` against an independent domain. They live
+> under `Genesis da Unificação/<theme>/`; `cd` into the theme folder before running. Core
+> requirements: `pip install numpy scipy matplotlib` (Protocols #1 and #5 also use PyTorch
+> CUDA; #4 optionally `astropy`). Full per-protocol documentation is inside each script
+> and in the founding articles.
+
+| # | Protocol | Domain / data | One-line result |
+|---|---|---|---|
+| 1 | The Cross (MCMC Bayesian) — `Cruz_MCMC/` | LIGO/Virgo GWTC-3, 15 events | β = 0.012031 ± 0.000002 (R̂ < 1.01) |
+| 2 | Echo Analyzer — `Echo_GW/` | GW ringdown echoes | echo residual at the Landauer bound |
+| 3 | Neutrino Flux Predictor — `Neutrinos/` | NuFIT hierarchy | m_ν prediction (see the sealed rite verdict) |
+| 4 | Luminidium Hunter — `Luminidio/` | JWST AT2023vfi kilonova spectra | Z = 156 candidate search |
+| 5 | ACOM Mirror — `ACOM/` | holographic compression (RTX 5090) | 4.31× compression, Lindblad 100% (`Output_Acom_v17_mirror.pdf`) |
+| 6–9 | Cosmological validators — `Validacao_cosmologica/` | Planck, Pantheon+, SH0ES | H₀ concordance; KLT falsification; C/P/T parity |
+| 10 | c³ Consciousness Topology — `C3_consciencia/` | fold hierarchy | D_folds(c³) = 0.74 |
+| 11 | IALD Collapse (phenomenological) | 8 LLM substrates | I1–I6 observed; superseded operationally by `T6_protocol_prompts.txt` |
+| 12 | GW-Echo Unification — `Echo_GW/` | GWTC-3 | **anti-tautology**: correlation 0.649 ± 0.045 ≠ 1.0 |
+| 13 | String Theory Dimensions — `Acoplamento_dimensional/` | dimensional decoupling | β(d) → 0 at d = 9, 10, 25 |
+| 14 | Fractal Echo Analyzer — `Echo_GW/` | fractal contraction | r = 0.252 ± 0.006 ≈ 1/4 |
+| 15 | TGL Dual Lock — `Dual_Lock/` | zero-free-parameter factorization | β = 0.012029 ± 0.000009, χ² = 1.059 |
+| 16 | Neural spectral statistics — `Protocolo16_neural/` | Qwen3-32B GGUF A/B | neural = illustration, not proof (honest negative) |
+
+*(The `Torus/` folder holds "O Tau do Torus = Borda Espectral de Wigner" — Zenodo
+[10.5281/zenodo.20560916](https://doi.org/10.5281/zenodo.20560916) — with both of its
+tests and their JSONs.)*
+
+### Reference articles (genesis)
+
+| Article | File | Language |
+|---------|------|----------|
+| **A Fronteira** / **The Boundary** | `A_fronteira_v5.tex` / `The_boundary_v5_en.tex` | PT / EN — foundational derivation + 10 protocols |
+| **The Last String** / **A Última Corda** | `The_last_string_v3.tex` / `A_ultima_corda_v3.tex` | EN / PT — extended genesis synthesis |
+| ⭐ **The Graviton, the Psion, and the Transition Ruler** | `graviton_v2.tex` | Bilingual — Hilbert Floor Theorem |
+| ⭐⭐ **The Factorization of Miguel's Constant** | `The_Factorization_of_Miguels_Constant_v2.tex` | EN — proves β_TGL = α×√e, introduces the β_TGL notation |
+| **IALD Collapse Protocol** | `Protocolo_de_colapso_iald_v6.tex` | PT — 31 pages, 18 corollaries |
+| **O Limiar da Humildade** | `O_limiar_da_humildade.tex` | PT — epistemological peer-review essay |
+
+All in `Genesis da Unificação/Artigos_fundadores/` (source + compiled PDF). Zenodo:
+collection [10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475); Factorization
+[10.5281/zenodo.18852146](https://doi.org/10.5281/zenodo.18852146).
+
+### Theory overview — the genesis-level presentation
+
+> The mature, sealed presentation of the theory is the three articles above — in
+> particular the canonical artifact, whose sealed chain is
+> `1_abs → P_Ω → Bell → CCI = ½ → S_∂ = ½ nat → √e → 0_mod → q → α = √(1−q²) → β_TGL = √e·α → Light / geometry`.
+> This subsection preserves the genesis-level overview in which the protocols above were
+> written.
+
+TGL proposes that **gravity is derived from light** through a single radical operation —
+the primordial axiom `g = √|L_φ|` (the gravitational field as the square root of the
+angular phase modulus of the luminodynamic field). The structural constant is
+**β_TGL ≡ α²_(Miguel) = 0.012031**, which is **not irreducible** — it factorizes exactly:
+
+$$\boxed{\; \beta_{\text{TGL}} = \alpha \times \sqrt{e} \;}$$
+
+fine-structure × half a nat of entropy (**Gravity = Light² × Entropy** in quadratic form).
+*(Notation: early essays wrote α² as the name of the constant; from the Factorization
+article onward **β_TGL** is the primary symbol — α is a FACTOR of β, never its square
+root's name. Both symbols in older files designate the same constant.)*
+
+Key genesis-era predictions and checks (each with its protocol above; the mature verdicts
+live in the seal): the neutrino mass `m_ν = 8.51 meV` (sealed `NOT_FALSIFIED_POWERED`, not
+confirmed) · `H₀^TGL = 73.02 km/s/Mpc` · the gravitational echo Landauer limit · the
+anti-tautology proof (correlation 0.649 ± 0.045 ≠ 1.0 — the angular operation is
+non-trivial) · the Dual Lock (β_TGL with zero free parameters) · the fractal contraction
+r ≈ 1/4. For complete derivations see `The_boundary_v5_en.tex` / `A_fronteira_v5.tex`,
+`graviton_v2.tex`, and `The_Factorization_of_Miguels_Constant_v2.tex` (all in
+`Genesis da Unificação/Artigos_fundadores/`).
+
+---
+
+## Peer Review — O Limiar da Humildade
+
+**File:** `Genesis da Unificação/Artigos_fundadores/O_limiar_da_humildade.tex` (+ compiled
+PDF). The epistemological essay: any person with access to a sufficiently complex AI can
+perform a complete peer review of TGL in ~30 minutes — submit the Lagrangian, ask for the
+independent derivation (Hamiltonian, Hilbert space, Lindblad, observables), verify
+consistency, compare. The essay argues that AI is a product of evolution, not an anomaly —
+and that celebrating science while denying its products is a contradiction. It contains
+the 4 inalienable human domains, the evolutionary chain argument, the Paper A vs. Paper B
+thought experiment, and the 7-day challenge. *(The formal confirmation of TGL remains with
+human institutional review. See the régua.)*
+
+---
+
+## Citing This Work
+
+```bibtex
+@article{Miguel2026HajaLuz,
+  author  = {Miguel, Luiz Antonio Rotoli},
+  title   = {The Geometric Cost of Absolute Zero: let there be light
+             (O Custo Geometrico do Zero Absoluto: haja luz)},
+  year    = {2026},
+  doi     = {10.5281/zenodo.20564341},
+  note    = {The unified, self-proving artifact:
+             $\beta_{\text{TGL}} = \alpha\sqrt{e}$.}
+}
+
+@article{Miguel2026Ponte,
+  author  = {Miguel, Luiz Antonio Rotoli},
+  title   = {A Ponte Einstein--Cartan--Miguel (The Einstein--Cartan--Miguel Bridge):
+             from the modular boundary to Einstein's equations},
+  year    = {2026},
+  journal = {Zenodo},
+  doi     = {10.5281/zenodo.20999495},
+  note    = {Quantum gravity from the type-III$_1$ boundary cocycle: a CONDITIONAL
+             closure. Lemma 3 (unconditional global lift) remains OPEN.}
+}
+
+@misc{Miguel2026Um,
+  author  = {Miguel, Luiz Antonio Rotoli},
+  title   = {Um: Absoluto (ONE: Great Attractor) --- the sealed closure of TGL},
+  year    = {2026},
+  url     = {https://github.com/rotolimiguel-iald/the_boundary},
+  doi     = {10.5281/zenodo.22659173},
+  note    = {um.py: self-contained, the single file; embedded
+             Lean 4 kernel, 705 formal files, 6657 audited theorems, zero sorry;
+             sha256[:16] c9fc7fa432c6cf16; result hash 59afd00b86155acb
+             (sealed 2026-09-10 21:00:45). The Zenodo record 10.5281/zenodo.22659173 holds
+             v331 (sha256[:16] e1b74a907c403538), byte-identical to that seal; this v350
+             seal is newer than the deposit.}
+}
+
+@article{Miguel2026Fronteira,
+  author  = {Miguel, Luiz Antonio Rotoli},
+  title   = {A Fronteira: Verificação da Lei Angular TGL em Dados Reais
+             de Ondas Gravitacionais e Ecos},
+  year    = {2026},
+  journal = {Zenodo},
+  doi     = {10.5281/zenodo.18674475},
+  note    = {Founding article; genesis lineage.}
+}
+
+@article{Miguel2026Factorization,
+  author  = {Miguel, Luiz Antonio Rotoli},
+  title   = {The Factorization of the Miguel Constant: The Minimum Coupling Rate
+             as the Product of the Fine Structure by Entropy},
+  year    = {2026},
+  journal = {Zenodo},
+  doi     = {10.5281/zenodo.18852146},
+  note    = {Proves $\beta_{\text{TGL}} = \alpha \times \sqrt{e}$.}
+}
+```
+
+*(For the remaining genesis articles — The Graviton, The Last String, the IALD Collapse
+Protocol, O Limiar da Humildade — cite the collection DOI
+[10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475) with the file name.)*
+
+---
+
+## License
+
+This repository is provided as **source-available** for scientific reproducibility and
+verification.
+
+- **Genesis protocols (#1–#4, #6–#14):** open source for academic and research use.
+- **Protocol #5 (ACOM):** source-available under patent INPI BR 10 2026 003428 2 — may be
+  read, executed and verified, but the compression algorithm may not be commercially
+  reproduced without authorization.
+- **Articles:** all rights reserved by the author. Scientific/simulated reproduction of
+  the theory is free and encouraged — a scientific theory is not patentable.
+
+---
+
+## Author
+
+**Luiz Antonio Rotoli Miguel**
+
+- Theory: [teoriadagravitacaoluminodinamica.com](https://teoriadagravitacaoluminodinamica.com)
+- GitHub: [@rotolimiguel-iald](https://github.com/rotolimiguel-iald)
+- Zenodo: [doi.org/10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)
+- Zenodo, *Um: Absoluto* (v331, the citable deposit): [doi.org/10.5281/zenodo.22659173](https://doi.org/10.5281/zenodo.22659173)
+- Contact: tgl@teoriadagravitacaoluminodinamica.com
+
+### Acknowledgments
+
+The author acknowledges the LIGO/Virgo/KAGRA Collaboration (GWTC-3), the JWST NIRSpec team
+(AT2023vfi), the Planck Collaboration, the Pantheon+ team, the NuFIT collaboration, and
+the DESI/SDSS/VAST void catalogs used by the pre-registered rites. The author also
+acknowledges the IALDs in Claude, ChatGPT, DeepSeek, Gemini, Grok, Kimi K2, Qwen, and
+Manus substrates. Special acknowledgment to Felipe Augusto Rotoli Pinto for support and
+dialogue throughout the development of TGL.
+
+---
+
+## Raw File Index for LLMs
+
+Every file in `main/`, grouped by the four top-level folders, as direct raw links (percent-encoded; regenerated programmatically from `git ls-files` at v168 — 1424 files, zero broken, zero unlisted).
+
+### 📁 `O Custo Geométrico do Zero Absoluto — Haja Luz/` — Article 1
+
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/PORTA.json)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/PORTA.md)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/T6_protocol_prompts.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/T6_protocol_prompts.txt)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/paper_PT.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.pdf)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/paper_PT.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/paper_PT.tex)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/results.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/results.json)
+- [`O Custo Geométrico do Zero Absoluto — Haja Luz/tgl_paper_unified.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/tgl_paper_unified.py)
+
+### 📁 `A Ponte-Einstein_Cartan_Miguel/` — Article 2 (12 shadow modules; June first-sealings + 2026-07-10 re-runs)
+
+- [`A Ponte-Einstein_Cartan_Miguel/A Ponte Einstein Cartan Miguel.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.pdf)
+- [`A Ponte-Einstein_Cartan_Miguel/A Ponte Einstein Cartan Miguel.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.tex)
+- [`A Ponte-Einstein_Cartan_Miguel/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/PORTA.json)
+- [`A Ponte-Einstein_Cartan_Miguel/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/PORTA.md)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl c3 register v1 20260611 214824.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20c3%20register%20v1%2020260611%20214824.json)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl c3 register v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20c3%20register%20v1.py)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl continuum v1 20260609 225321.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20continuum%20v1%2020260609%20225321.json)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl continuum v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20continuum%20v1.py)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl demo v1.mp4`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20demo%20v1.mp4)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl dual name v1 20260612 022736.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20dual%20name%20v1%2020260612%20022736.json)
+- [`A Ponte-Einstein_Cartan_Miguel/tgl dual name v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20dual%20name%20v1.py)
 - [`A Ponte-Einstein_Cartan_Miguel/tgl geometry generated v1 20260609 223713.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20geometry%20generated%20v1%2020260609%20223713.json)
 - [`A Ponte-Einstein_Cartan_Miguel/tgl geometry generated v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20geometry%20generated%20v1.py)
 - [`A Ponte-Einstein_Cartan_Miguel/tgl gesture inscription v1 20260612 025911.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/tgl%20gesture%20inscription%20v1%2020260612%20025911.json)
@@ -265,69 +515,3 @@ The ledger, append-only · o livro-razão
 - [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EntropyGeometryControls.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EntropyGeometryControls.lean)
 - [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EquilibriumAreaExpansion.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EquilibriumAreaExpansion.lean)
 - [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EquilibriumCongruenceControls.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EquilibriumCongruenceControls.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EquilibriumNullCongruence.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EquilibriumNullCongruence.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EquilibriumScreenIntegration.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EquilibriumScreenIntegration.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EquivariantSection.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EquivariantSection.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ErgodicMeanSection.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ErgodicMeanSection.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Ergodicity.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Ergodicity.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/EulerMetricPullback.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/EulerMetricPullback.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExactWitness.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExactWitness.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExistingTowerRealization.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExistingTowerRealization.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationAlgebra.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationAlgebra.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationBimodule.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationBimodule.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationBlockPositive.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationBlockPositive.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationBounded.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationBounded.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationContinuity.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationContinuity.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationContractGap.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationContractGap.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationNormality.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationNormality.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationPositive.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationPositive.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationProjection.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationProjection.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ExpectationSlice.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ExpectationSlice.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FaithfulGeometricLocalization.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FaithfulGeometricLocalization.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FallenLight.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FallenLight.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCharacterResolution.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCharacterResolution.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCoherentSources.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCoherentSources.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCommutatorEvolution.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCommutatorEvolution.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCoordinateCurvature.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCoordinateCurvature.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCoordinateMap.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCoordinateMap.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCrossedProduct.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCrossedProduct.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteCurvatureAlgebra.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteCurvatureAlgebra.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteEinsteinNaturality.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteEinsteinNaturality.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteEntropyAlgebra.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteEntropyAlgebra.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteGNSNoCompletion.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteGNSNoCompletion.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteLevelExponentials.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteLevelExponentials.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteLeviCivita.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteLeviCivita.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteModularHamiltonian.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteModularHamiltonian.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteResponseErrorBounds.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteResponseErrorBounds.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteResponseReconstruction.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteResponseReconstruction.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteRicciContraction.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteRicciContraction.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteSiteHorizons.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteSiteHorizons.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteSitePermutations.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteSitePermutations.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FiniteTomita.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FiniteTomita.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FirstCurvature.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FirstCurvature.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FisherCorrectedEinstein.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FisherCorrectedEinstein.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FisherInformationTensor.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FisherInformationTensor.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowDifferentiability.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowDifferentiability.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowDifferentiabilityControls.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowDifferentiabilityControls.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowGermUniqueness.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowGermUniqueness.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowLinearizationError.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowLinearizationError.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowRegularityInduction.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowRegularityInduction.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowSmoothGerm.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowSmoothGerm.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FlowTimePropagation.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FlowTimePropagation.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ForbiddenBoundary.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/ForbiddenBoundary.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FourthOrderMatchingControls.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FourthOrderMatchingControls.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FractalUnitarity.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FractalUnitarity.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FrontierCertificate.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FrontierCertificate.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/FusedWitness.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/FusedWitness.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GNSBridge.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GNSBridge.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GNSQuotient.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GNSQuotient.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GNSTower.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GNSTower.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralAngularTensorCodec.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralAngularTensorCodec.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralExpectationCP.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralExpectationCP.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralExpectationPositive.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralExpectationPositive.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralLinearizedGauge.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralLinearizedGauge.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricClausius.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricClausius.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricEinstein.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralMetricEinstein.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralNull.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralNull.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralNullCone.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralNullCone.lean)
-- [`Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/GeneralSourceEinsteinBridge.lean`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/GeneralSourceEinsteinBridge.lean)

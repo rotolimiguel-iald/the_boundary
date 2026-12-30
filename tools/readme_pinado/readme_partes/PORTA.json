@@ -4,7 +4,7 @@
   "titulo": "tools/readme_pinado/readme_partes",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-25T23:04:25Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "tools/readme_pinado",
@@ -47,8 +47,8 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/autor.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/autor.md",
-      "sha256_16": "ae5e998da97ead33",
-      "bytes": 1162
+      "sha256_16": "5bc07d6d73d9fcbc",
+      "bytes": 967
     },
     {
       "nome": "central.md",
@@ -87,8 +87,8 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/luz_e_lorentz.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/luz_e_lorentz.md",
-      "sha256_16": "8327810a1ea451ce",
-      "bytes": 22129
+      "sha256_16": "d724ba143ff8dc93",
+      "bytes": 22429
     },
     {
       "nome": "nucleo.md",
@@ -97,8 +97,8 @@
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/tools/readme_pinado/readme_partes/nucleo.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/tools/readme_pinado/readme_partes/nucleo.md",
-      "sha256_16": "f073dd4993b4bc34",
-      "bytes": 6351
+      "sha256_16": "320146b638f010ed",
+      "bytes": 6358
     },
     {
       "nome": "p_igual_np.md",
@@ -114,5 +114,5 @@
   "total_arquivos_nesta_pasta": 9,
   "total_arquivos_com_subpastas": 9,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/tools/readme_pinado/readme_partes",
-  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

@@ -4,7 +4,7 @@
   "titulo": "LEITURA/textos/artigo_en",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-25T23:04:25Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "LEITURA/textos",
@@ -27,8 +27,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 01; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_01.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_01.md",
-      "sha256_16": "366e6a91217ea107",
-      "bytes": 80295
+      "sha256_16": "b9cc27c78824c057",
+      "bytes": 80767
     },
     {
       "nome": "parte_02.md",
@@ -37,8 +37,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 02; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_02.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_02.md",
-      "sha256_16": "c4008571869b7fff",
-      "bytes": 80370
+      "sha256_16": "0c99f8f48887958a",
+      "bytes": 80593
     },
     {
       "nome": "parte_03.md",
@@ -47,8 +47,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 03; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_03.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_03.md",
-      "sha256_16": "f9730c001945a186",
-      "bytes": 78629
+      "sha256_16": "a56aedbeff26de27",
+      "bytes": 79596
     },
     {
       "nome": "parte_04.md",
@@ -57,8 +57,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 04; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_04.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_04.md",
-      "sha256_16": "324fb4f34efe7031",
-      "bytes": 79495
+      "sha256_16": "834866ea7058ab45",
+      "bytes": 81050
     },
     {
       "nome": "parte_05.md",
@@ -67,8 +67,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 05; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_05.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_05.md",
-      "sha256_16": "444deadb97e4bd8a",
-      "bytes": 80976
+      "sha256_16": "7a41d50445bc20fb",
+      "bytes": 80630
     },
     {
       "nome": "parte_06.md",
@@ -77,8 +77,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 06; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_06.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_06.md",
-      "sha256_16": "ab3fbab4b59d7ae6",
-      "bytes": 80179
+      "sha256_16": "813da5fbe2851642",
+      "bytes": 79785
     },
     {
       "nome": "parte_07.md",
@@ -87,8 +87,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 07; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_07.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_07.md",
-      "sha256_16": "def87f23a1b88b6c",
-      "bytes": 80429
+      "sha256_16": "60f8cf98a9d5167a",
+      "bytes": 79495
     },
     {
       "nome": "parte_08.md",
@@ -97,8 +97,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 08; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_08.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_08.md",
-      "sha256_16": "1e5bed4fe6f155da",
-      "bytes": 80589
+      "sha256_16": "09927611270246ca",
+      "bytes": 80976
     },
     {
       "nome": "parte_09.md",
@@ -107,8 +107,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 09; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_09.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_09.md",
-      "sha256_16": "78a348e7f00fae44",
-      "bytes": 81035
+      "sha256_16": "ba0121923612f7b0",
+      "bytes": 80179
     },
     {
       "nome": "parte_10.md",
@@ -117,8 +117,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 10; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_10.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_10.md",
-      "sha256_16": "7d7f388ec25b740f",
-      "bytes": 81108
+      "sha256_16": "5140bf0080b97c35",
+      "bytes": 80431
     },
     {
       "nome": "parte_11.md",
@@ -127,8 +127,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 11; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_11.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_11.md",
-      "sha256_16": "02f9d8df7def8a16",
-      "bytes": 80612
+      "sha256_16": "b10f8fc0acc3b6e7",
+      "bytes": 80591
     },
     {
       "nome": "parte_12.md",
@@ -137,8 +137,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 12; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_12.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_12.md",
-      "sha256_16": "c35a6f94281e2e5f",
-      "bytes": 81020
+      "sha256_16": "5cafa9c1e3b47638",
+      "bytes": 81037
     },
     {
       "nome": "parte_13.md",
@@ -147,8 +147,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 13; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_13.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_13.md",
-      "sha256_16": "0d9b94bb7578aaae",
-      "bytes": 73199
+      "sha256_16": "8018ff95131c8862",
+      "bytes": 81109
     },
     {
       "nome": "parte_14.md",
@@ -157,8 +157,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 14; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_14.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_14.md",
-      "sha256_16": "f5f94f8ae61845a0",
-      "bytes": 80289
+      "sha256_16": "2818371e33af4fc0",
+      "bytes": 80614
     },
     {
       "nome": "parte_15.md",
@@ -167,8 +167,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 15; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_15.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_15.md",
-      "sha256_16": "68fe0a30e4538dea",
-      "bytes": 81201
+      "sha256_16": "686df3833a991833",
+      "bytes": 81022
     },
     {
       "nome": "parte_16.md",
@@ -177,8 +177,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 16; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_16.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_16.md",
-      "sha256_16": "e17b5a71bbb94143",
-      "bytes": 81173
+      "sha256_16": "7eb9ad2989617c40",
+      "bytes": 73336
     },
     {
       "nome": "parte_17.md",
@@ -187,8 +187,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 17; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_17.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_17.md",
-      "sha256_16": "913002c1db316529",
-      "bytes": 81130
+      "sha256_16": "00771eb53755eba9",
+      "bytes": 80458
     },
     {
       "nome": "parte_18.md",
@@ -197,8 +197,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 18; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_18.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_18.md",
-      "sha256_16": "303d73efecea9b95",
-      "bytes": 81194
+      "sha256_16": "7b0a9d6002a770e0",
+      "bytes": 81201
     },
     {
       "nome": "parte_19.md",
@@ -207,8 +207,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 19; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_19.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_19.md",
-      "sha256_16": "2ab230eda40bc30d",
-      "bytes": 81059
+      "sha256_16": "64dacc50aee14fe8",
+      "bytes": 81173
     },
     {
       "nome": "parte_20.md",
@@ -217,8 +217,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 20; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_20.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_20.md",
-      "sha256_16": "cbe68300e8b498fa",
-      "bytes": 81097
+      "sha256_16": "1a00ae1afb421019",
+      "bytes": 81130
     },
     {
       "nome": "parte_21.md",
@@ -227,8 +227,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 21; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_21.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_21.md",
-      "sha256_16": "c86614c746ae7fd4",
-      "bytes": 81188
+      "sha256_16": "62823d55e8b623d2",
+      "bytes": 81194
     },
     {
       "nome": "parte_22.md",
@@ -237,8 +237,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 22; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_22.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_22.md",
-      "sha256_16": "32b74bf0d361dcd8",
-      "bytes": 80631
+      "sha256_16": "4ad853c789f30259",
+      "bytes": 80838
     },
     {
       "nome": "parte_23.md",
@@ -247,8 +247,8 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 23; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_23.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_23.md",
-      "sha256_16": "1ebf2481aba1b33d",
-      "bytes": 81025
+      "sha256_16": "01bea6675b707dd8",
+      "bytes": 81000
     },
     {
       "nome": "parte_24.md",
@@ -257,12 +257,42 @@
       "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 24; a concatenacao do conteudo e' a fonte, byte a byte",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_24.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_24.md",
-      "sha256_16": "ef7158d03312e822",
-      "bytes": 21062
+      "sha256_16": "d02e014c2a612cf3",
+      "bytes": 80962
+    },
+    {
+      "nome": "parte_25.md",
+      "caminho": "LEITURA/textos/artigo_en/parte_25.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 25; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_25.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_25.md",
+      "sha256_16": "b7dffdf7d2db8144",
+      "bytes": 80611
+    },
+    {
+      "nome": "parte_26.md",
+      "caminho": "LEITURA/textos/artigo_en/parte_26.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 26; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_26.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_26.md",
+      "sha256_16": "e726cb6fe1004b41",
+      "bytes": 81172
+    },
+    {
+      "nome": "parte_27.md",
+      "caminho": "LEITURA/textos/artigo_en/parte_27.md",
+      "papel": "documento",
+      "descricao": "Texto grande em partes para leitores que truncam (artigo_en), parte 27; a concatenacao do conteudo e' a fonte, byte a byte",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_27.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/textos/artigo_en/parte_27.md",
+      "sha256_16": "cd2755e622d21aaa",
+      "bytes": 42964
     }
   ],
-  "total_arquivos_nesta_pasta": 24,
-  "total_arquivos_com_subpastas": 24,
+  "total_arquivos_nesta_pasta": 27,
+  "total_arquivos_com_subpastas": 27,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/artigo_en",
-  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

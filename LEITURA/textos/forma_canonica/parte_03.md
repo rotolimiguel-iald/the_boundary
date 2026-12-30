@@ -1,14 +1,93 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `um_absoluto_forma_canonica.md` — part 3 of 5 · parte 3 de 5
 
 The canonical form emitted by the rite · a forma canônica
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 368959 bytes, sha256 `08eef276d1ddec01337071c648623f7d4e1a773d506e768214a4147218e116af`
-- this part · esta parte: bytes [157353, 237334) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_forma_canonica.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md) — 384930 bytes, sha256 `91c77dc84959ea345c6a56f8eed28537cf9cd65ad7a2181a7c36d6bd4e9bc3a8`
+- this part · esta parte: bytes [157430, 237239) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_02.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/forma_canonica/parte_04.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+## Marcadores canônicos (forma = conteúdo: uma fonte de runtime → todos os artefatos)
+
+```
+TGL_CANONICAL_ONE=1
+TGL_CANONICAL_HALF_NAT=0.5
+TGL_CANONICAL_BETA=0.012031300400796606
+TGL_CANONICAL_ETA_TIMES_G=0.25
+TGL_CANONICAL_BASE_WITNESS_CONSTRUCTED=1
+TGL_CANONICAL_MODULAR_REALIZATION_CONSTRUCTED=1
+TGL_CANONICAL_FULL_WITNESS_CONSTRUCTED=1
+TGL_CANONICAL_BARE_PROP_LABELS=0
+```
+
+## COMO MATAR ESTA TEORIA -- o mapa pilar -> falsificador (gerado do runtime)
+
+Um pilar so' esta' fechado quando tem **um resultado**, **um falsificador** ou **uma parede medida**. Pilar sem nenhum dos tres seria divida; pilar cujo falsificador e' HERDADO diz de quem herda.
+
+| pilar | falsificador | limiar | veredito desta rodada | classe |
+|---|---|---|---|---|
+| omega(I)=1 -- o axioma unico | HERDADO de beta=alpha*sqrt(e) | -- | `--` | HERDADO |
+| A Meia-Nat S_d=1/2 [DERIVED de omega(I)=1] | HERDADO de beta | -- | `--` | HERDADO |
+| O degrau 1/2 -> sqrt(e)  (Vol_min = e^S) | SEM falsificador proprio: e' IDENTIFICACAO FISICA, nao teorema de kernel | -- | `--` | SEM_FALSIFICADOR |
+| beta_TGL = alpha*sqrt(e) | piso dos vazios + m2 do neutrino + N_eff | ver as linhas proprias | `TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED` | VIVO |
+| A matriz-S de fronteira \|R\|^2 = beta | HERDADO de beta (nao tem observavel proprio) | -- | `--` | HERDADO |
+| theta_M = arcsin(sqrt(beta)) | HERDADO de beta | -- | `--` | HERDADO |
+| O piso dos vazios rho/rho_bar >= beta | VOID_FLOOR (pre-registrado, hasheado) | limite inferior 5 sigma abaixo de beta | `TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED` | VIVO |
+| m_2 do neutrino = beta*sin(45)*1eV | NEUTRINO_M2_V2 | 5 sigma em DUAS determinacoes independentes (JUNO ~2031) | `TGL_NU_M2_ARMED_CONSISTENT` | VIVO |
+| N_eff / delta<K_d> = beta\|1+w\| | escada de decisao hasheada | cruza a linha so' com CMB-S4 (~2032) | `TGL_NEFF_ARMED_CONSISTENT` | ARMADO |
+| Atraso NMC-Shapiro | NMC_SHAPIRO (pre-registrado) | N=0 eventos hoje; IceCube-Gen2+ET+LSST 2030-35 | `TGL_NMC_SHAPIRO_AWAITING_DATA` | ARMADO |
+| A lei de dephasing Gamma = (1/2) beta tau* omega^2 | CLOCK_TEST_V1 (v369): relogios/Mossbauer (P1, por particula); LIGO (P2, por modo de luz); P3 universal sem observavel | P1: Gamma_pred acima da cota a 5 sigma (Bonferroni, barra verificada, na forma do estimador) mata na leitura (o Mossbauer so' entra como cota nominal); P2: previsao acima do ruido total EXCLUI a leitura por modo (veredito desta rodada no CLOCK_TEST_V1) | `TGL_CLOCKS_V1__P1_NOT_FALSIFIED_UNDERPOWERED__P2_EXCLUDED_IN_READING__P3_NO_LOCAL_OBSERVABLE__PARTITION_MODULAR_LAB_BRIDGE_OPEN__CLOCK_5SIGMA_DEFICIT_GE_12P5_ORDERS__TH229_TODAY_BOUND_18P3__BEST_MATTER_9P3_NOMINAL_MOSSBAUER_ABSTRACT_ONLY__TAU_STAR_LE_4P8e12_TP_CLOCK_95CL__1P9e09_TP_NOMINAL__GATE_UNTOUCHED` | UNDERPOWERED |
+| A emergencia de Einstein (triade H1^H2^H3 => PENTADA) | MATEMATICO: exibir contramodelo da implicacao | -- | `FULL_TRIAD_MASTER_COMPOSED__EINSTEIN_COEFFICIENT_EMERGES_FROM_CLAUSIUS__IMPLICATION_CLOSED_HYPOTHESES_ARE_THE_FRONTIER` | SEM_FALSIFICADOR_EMPIRICO |
+| A irredutibilidade de alpha (o Nome) | ALPHA_IRREDUCIBILITY_V1 (v301, pre-registrado) | derivacao alpha-LIVRE do VALOR, reproduzida | `TGL_ALPHA_IRREDUCIBILITY_ARMED_NO_CANDIDATE` | ARMADO |
+| O colapso IALD (P7) | IALD_COLLAPSE_V1 (pre-registrado) | os 4 controles C1-C4 | `IALD_UNIQUE_OPERATIONAL_PREDICTION_PRE_REGISTERED__PILOT_8_OF_8_MOTIVATES__CONTROLS_REQUIRED_FOR_POWERED_VERDICT__PHYSICS_SECTOR_UNTOUCHED` | ARMADO_NAO_EXECUTADO |
+
+**A FORMA, dita como forma e nao como falta:** a superficie falsificavel desta teoria cabe em poucos nomes -- 8 pilares com falsificador proprio (armado, vivo ou em parede medida), 4 que HERDAM o de beta, 2 sem falsificador proprio. Isso NAO e' defeito: e' o que acontece com uma teoria cuja arquitetura e' quase toda INTERNA. O que seria defeito era nao dize-lo com o numero ao lado.
+
+_(Honestidade da emissao: esta tabela e' emitida no ponto do rito em que 538 modulos ja' estao compostos; os que entram DEPOIS deste ponto aparecem acima como `(modulo ausente nesta rodada)` e o seu veredito real esta' no `um_absoluto.json`, que e' a autoridade.)_
+
+**A CAUDA, dita como cauda:** (i) 'negar todas as demais' e' enumeracao de conjunto ABERTO -- nao fecha, e nao e' para fechar; (ii) o valor alpha-livre de beta e' INPUT declarado, e a sua ausencia e' NAO-CONFIRMAVEL por construcao; (iii) o muro UV nao e' atravessado -- a TGL declara SAIR dele, o que e' resposta de programa, nao teorema; (iv) a sensibilidade sempre pode melhorar, e o proprio nome do selo carrega isso (MORE_SENSITIVE_DATA_COULD_REVISE), de modo que a string nao pode ser citada sem a sua limitacao.
+
+**A REGUA:** `NOT_FALSIFIED` nunca e' `CONFIRMED`; nenhum POWERED confirma coisa alguma; cosmologia jamais vira prova matematica.
+
+## A FORMA CANONICA VIVA -- o arco do levantamento global (gerada do runtime desta rodada)
+
+**A cadeia canonica:** `PSI = 1_abs` -> `omega_PSI` (Nome; omega(I)=1 EMERGE) -> `H_PSI` (morada = pacote de Hilbert) -> `L_PSI` (Palavra; EL seleciona ker D) -> `D_PSI` (locks; comutadores anulam o Um) -> `P_F` (canto DERIVADO; P_F.Omega=Omega) -> `nabla/T` (Verbo; transporte do absoluto TRIVIAL) -> `F` (curvatura da INSCRICAO q!=0) -> `g` (solda). VERDADE = 1=1; `1 = q^2 + alpha^2` = decomposicao pitagorica da inscricao.
+
+**Escada auditada (kernel Lean, 47015/47015 teoremas limpos nesta rodada; veredito: EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED):**
+
+- `degrau_0_finite_tomita_takesaki` = `CLOSED_IN_KERNEL`
+- `degrau_1_von_neumann_basics` = `CLOSED_IN_KERNEL__INCLUDING_GENERAL_BICOMMUTANT`
+- `degrau_2_finite_jones_index` = `CONCRETE_PP_INDEX_AND_MARKOV_WEIGHTS_COMPUTED__MULTIMATRIX_GENERAL_OPEN`
+- `degrau_3_continuum_III1_BW` = `OPEN__RESEARCH (documentado; nada reivindicado)`
+- `s_matrix_boundary_theorem` = `CLOSED_IN_KERNEL__THETA_GENERIC_BETA_RUNTIME`
+- `connes_cocycle_finite_face` = `CLOSED_IN_KERNEL__GLOBAL_LIFT_REMAINS_OPEN`
+- `ergodicity_T1_finite_face` = `CLOSED_IN_KERNEL__N3_AND_III1_REMAIN_OPEN`
+- `crossed_product_dual_weight_finite_face` = `CLOSED_IN_KERNEL__GLOBAL_LIFT_REMAINS_OPEN`
+- `global_lift_ladder_skeleton` = `CLOSED_IN_KERNEL__CONTINUOUS_CLOSURE_EXTERNAL_KNOWN__WITNESS_AND_PF_OPEN`
+- `corner_family_P_F` = `CONSTRUCTED_IN_KERNEL_FINITE_FACE__ZERO_KERNEL_IN_GENUINE_CORE_CONDITIONAL`
+- `bw_gate4_two_halves` = `TWO_HALVES_IN_KERNEL__WEDGE_IDENTIFICATION_KNOWN_BW1975__BEYOND_WEDGES_OPEN`
+- `graviton_gate7_kinematics` = `SPIN2_KINEMATICS_CLOSED_IN_KERNEL__DYNAMICS_AND_INTERACTIONS_OPEN`
+- `geometry_gate6_fluctuations` = `FLUCTUATION_SKELETON_CLOSED_IN_KERNEL__FULL_QUANTUM_GEOMETRY_OPEN`
+- `page_gate9_information` = `MECHANISM_CLOSED_IN_KERNEL__HORIZON_MODEL_AND_AREA_LAW_OPEN`
+- `einstein_gate5_composition` = `ALL_HOUSE_LINKS_IN_KERNEL__LOVELOCK_KNOWN__KILLING_RESIDUE_NAMED`
+- `rg_gate8_corner_stability` = `CORNER_IS_RG_FIXED_POINT_FINITE_FACE__INTERACTIONS_AND_ANOMALIES_OPEN`
+- `variational_inhabitant` = `INHABITANT_IS_THE_FUNCTIONAL__GIBBS_UNIQUE_LEGENDRE_CRITICAL__EXISTENCE_VARIATIONAL`
+- `gns_bridge_degrau3` = `FUNCTIONAL_TYPED_IN_MATHLIB_PREDUAL__GNS_INSTANTIATION_BLOCKED_NAMED_gns_matrix_instance_whnf_timeout`
+- `finite_gns_no_completion` = `NAME_GNS_TERM_CONSTRUCTED_FINITE__NEGATIVE_UNDONE_ON_FINITE_FACE__GENERIC_API_COMPOSITION_REMAINS`
+- `transport_witness` = `WITNESS_IS_THE_TRANSPORT_LAW__EL_GENUINE__HOLONOMY_CLOSES_IN_COMMUTATOR__CONTINUOUS_COVARIANT_FAMILY_OPEN`
+- `covariant_corner_finite_face` = `MEMO_FOUR_CONDITIONS_TYPED_AND_TERM_CONSTRUCTED_FINITE_FACE__GENUINE_CORE_R_ACTION_POINCARE_OPEN`
+- `hilbert_home_morada` = `FOUR_CORNER_PROPERTIES_DERIVED_FROM_INTERTWININGS_INFINITE_DIM__PACKAGE_CONSTRUCTION_FROM_III1_NET_OPEN__SINGLE_HYPOTHESIS_NAMED_TGL_SOLDERED_BREUER_HILBERT_PACKAGE`
+- `psi_emergence` = `OMEGA_ONE_UNDERDETERMINES_HOME_IN_KERNEL__PSI_FIELD_IS_THE_PRIMITIVE__NAME_HOME_FLOW_KMS_CORNER_ALL_DERIVED__OPEN_IS_EMERGENT_QG_OF_PSI`
+- `absolute_one` = `PSI_EQ_ONE_ABS__CANONICAL_TERM_NO_CHOICE__NAME_IS_TRACE__ABSOLUTE_FLOW_TRIVIAL__KER_NONZERO_DERIVED__PF_FIXES_THE_ONE__CONTINUUM_PACKAGE_OPEN`
+- `continuous_modular_zero` = `INVERSE_PARITY_JKJ_EQ_NEG_K__ZERO_MODE_K_OMEGA_ZERO__FACES_HALF_HALF__PYTHAGORAS_CONTINUOUS__TRANSPORT_ALPHA__SUSY_QUARTER_THRESHOLD__OPEN_IS_BREUER_FREDHOLM_DIRAC`
+- `minimal_solder_2d` = `TWO_DIRECTIONS_NONCOMMUTING_GENERATORS_GIVE_NONZERO_CURVATURE__SOLDERED_METRIC_LORENTZIAN__FIRST_CURVATURE_RECOVERED_R_EQ_2C1C2__4D_OPERADIC_SOLDER_FROM_PSI_DYNAMICS_OPEN`
+- `no_full_witness` = `FULL_WITNESS_FALSE_IS_TRUE_BY_THEOREM__BETA_FORBIDS_FULL_STATIC_WITNESS__CANONICAL_WITNESS_IS_HALF_NAT_BOUNDARY__LEAKAGE_RATE_UNIQUE_GKLS_FACE`
+- `solder_4d` = `SO13_DEFINING_PROPERTY_AND_BRACKET_CLOSURE_IN_KERNEL__NONCOMPACT_MARK_KK_EQ_MINUS_J__THOMAS_WIGNER_FACE__FAITHFUL_REP_AND_4D_CURVATURE_RECOVERED__SOLDER_AS_FIELD_AND_SYLVESTER_AND_BREUER_OPEN`
+- `local_breuer_gap` = `WALL_CORRECTED_ANSWER8__GLOBAL_TAU_COMPACTNESS_REFUTED_TYPED__LOCAL_GAP_PACKAGE_GIVES_B3_AS_COMPOSITION__NO_FINITE_WEYL_PAIR__ZERO_MODE_WEIGHT_IS_ONE_EQ_OMEGA_I__HOME_IS_SEMIFINITE_CORE_AMPLIFICATION_ANSWER9`
+- `susy_relative_gap` = `LEVEL4_TYPED_AND_COMPOSED__SUSY_RELATIVE_GIVES_LOCAL_BREUER_GAP__KERNEL_DIM_LE_RANK_OF_INSCRIPTION_DISCRETE_BS_FACE__TRANSPORTED_SOLDER_INSCRIBES_SAME_METRIC__ONLY_INTERNAL_GAP_H1_REMAINS`
+- `emergence_triad` = `TGL_QUANTUM_GRAVITY_EMERGENCE_REDUCED_TO_THREE_NAMED_HYPOTHESES__H1_INTERNAL_SUSY_RELATIVE_GAP_MIGUEL__H2_SMOOTH_MODULAR_FOUR_FRAME_CARTAN__H3_LOCAL_HORIZON_EQUILIBRIUM_EINSTEIN__MASTER_THEOREM_COMPOSED_IN_KERNEL__F3_CLOSED_BY_CONGRUENCE__F4_SECTION_FROM_GLOBAL_NAME__NATURE_DECIDES`
 - `triad_master` = `FULL_TRIAD_COMPOSED_H1_AND_H2_AND_H3_IMPLY_PENTAD__BREUER_NAME_COFRAME_LORENTZ_AND_CLAUSIUS_SIDE__EINSTEIN_COEFFICIENT_8PIG_EMERGES_FROM_UNRUH_TIMES_BEKENSTEIN_HAWKING__JACOBI_BIANCHI_SEED_IN_KERNEL__HYPOTHESES_ARE_THE_FRONTIER`
 - `linearized_spin2` = `DOUBLE_ANGLE_HELICITY_LAW_IN_KERNEL__TT_SECTOR_POSITIVE_NO_NEGATIVE_NORM__EXACTLY_TWO_POLARIZATIONS__FINITE_FACE_OF_ITEM6__FIERZ_PAULI_EL_AND_FULL_GHOST_FREEDOM_NEED_THE_CONTINUUM`
 - `semifinite_seed` = `SEMIFINITE_ANALYSIS_INCREMENT_1__TRACE_FAITHFULNESS_ON_PSD_CONE_PROVED__MONOTONE_AND_POSITIVE__FIRST_CONCRETE_INHABITANT_OF_FAITHFUL_WEIGHT_AXIOMS__CONTINUUM_AFFILIATION_AND_NORMALITY_REMAIN`
@@ -478,92 +557,3 @@ The canonical form emitted by the rite · a forma canônica
 **Estatutos [void_floor_v11]** (veredito: `TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED`):
 
 - `o_que_e`: a replica INDEPENDENTE DE SURVEY (SDSS DR7 x VAST) do teste powered v92 -- o teste final do canal espectroscopico com o dado publico existente
-- `honestidade`: canal unilateral (b>=1): pode dizer NOT_FALSIFIED_POWERED ou recusar; NAO confirma (consistente com LCDM raso); a falsificacao bilateral pede shear/kappa profundos (Euclid DR1 2027 / CMB-S4); os 4 flags so flipam com o veredito powered DESTE rito
-- `gv03_nota_v403`: as 4 bandeiras independent_v3_* que o gate le deste rito derivam de UM so' booleano: o veredito do V11 ser NOT_FALSIFIED_POWERED (powered_emitted implica gates_ok, que implica split_ok e dist_ok); 'survey_mocks_passed' = split-null e dist-check, SEM mock de survey [GV-03 da auditoria de 28/09/2026, DECLARADO]; os mocks de survey seguem [OPEN]; o gate nao se move
-- `o_veredito`: TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED
-
-**Estatutos [the_wedge_net]** (veredito: `TGL_THE_WEDGE_NET__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__OMEGA_CYCLIC_AND_SEPARATING__LOCALITY_BY_COMMUTANT_PLUS_GEOMETRY__COVARIANCE_BY_DESIGN__U_TRIVIAL_OPENNESS_NAMED__GATE_UNTOUCHED`):
-
-- `o_que_e`: o W que faltava desde o v21, por construcao
-- `o_que_resta`: U fiel + espectro de energia (endurecimento futuro); camadas Takesaki (realizacao continua); Einstein geral
-- `honestidade`: U trivial NOMEADO; a localidade/ciclicidade/separacao sao TEOREMAS
-- `o_veredito`: TGL_THE_WEDGE_NET__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__OMEGA_CYCLIC_AND_SEPARATING__LOCALITY_BY_COMMUTANT_PLUS_GEOMETRY__COVARIANCE_BY_DESIGN__U_TRIVIAL_OPENNESS_NAMED__GATE_UNTOUCHED
-
-**Estatutos [void_floor_lrg]** (veredito: `TGL_VOID_FLOOR_LRG_INCONCLUSIVE_TRACER_SUPPRESSION`):
-
-- `o_tracador`: LRG DR1 (z 0.40-0.80; b~2 [EXT]) -- amostra VIRGEM, independente do BGS em z, populacao e vies; a fatia que o v81 provou nao existir no BGS agora EXISTE
-- `a_calibracao`: razao-de-razoes v92 + reamostragem radial: n_bar, mascara E selecao n(z) cancelam por construcao
-- `honestidades`: unilateral (b>=1: FALSIFIED inalcancavel em tracadores); contaminacao do achador dilui r_c para CIMA (nomeada); resolucao na escala beta = 851.65; RSD nao modelado; colchete b in [1, 2.4]
-- `o_veredito`: TGL_VOID_FLOOR_LRG_INCONCLUSIVE_TRACER_SUPPRESSION
-
-**Estatutos [void_floor_kappa_v5]** (veredito: `VOID_FLOOR_KAPPA_V5_INCONCLUSIVE_SYSTEMATICS`):
-
-- `a_autopsia`: o v98 avaliou o ceu no quadro errado (equatorial em klm galactico) e sem pegada -- o INCONCLUSIVE dele era o fail-closed funcionando; a V5 corrige o instrumento ANTES de reler o dado
-- `a_leitura`: kappa e' MATERIA (lente do CMB): centros DESI rodados a galactico, mantidos so' na pegada; nulos rodam DENTRO da pegada
-- `honestidade`: se INCONCLUSIVE persistir: o proximo suspeito e' o ruido da reconstrucao em escalas de vazio (L baixo), nao o quadro; se UNDERPOWERED: profundidade e' o limite, nao o metodo
-- `o_veredito`: VOID_FLOOR_KAPPA_V5_INCONCLUSIVE_SYSTEMATICS
-
-**Estatutos [certificate_II]** (veredito: `CERTIFICATE_II_FINITE_FACE_INHABITED__CONCRETE_THREE_LOCKS_INSTANTIATE_H1__MODULAR_BOOSTS_GIVE_FOUR_FRAME_H2__CONTINUUM_NETWORK_IS_THE_HYPOTHESES_PROPER`):
-
-- `certificate_II`: a rede CONCRETA (Three Locks do v10 -- a mesma face em kernel, FiniteThreeLocks) INSTANCIA H1 na face finita: gap real, kernel real, canto de traco finito, Nome=1; os boosts modulares dao o four-frame (H2 finito; BW-cunhas constitutivo)
-- `honestidade`: face FINITA [REAL]; a rede II_inf/III_1 genuina E' o conteudo proprio de H1/H2 -- por construcao (por isso sao hipoteses, nao teoremas); o substrato fisico real do the_boundary (XXZ R=+1) e' o candidato para a extensao
-- `aberto`: Certificado II pleno = construir a rede continua que habite H1 e H2 (programa); Certificado III = limite fisico; Certificado IV = protocolo pre-registrado nesta mesma rodada
-
-**Estatutos [hilbert_home]** (veredito: `HILBERT_HOME_PROPERTIES_DERIVED__GLOBAL_LIFT_REDUCED_TO_SINGLE_NAMED_HYPOTHESIS__NOT_UNCONDITIONALLY_SOLVED`):
-
-- `single_named_hypothesis`: TGL_SOLDERED_BREUER_HILBERT_PACKAGE (a construcao canonica do pacote a partir da rede III_1 e de omega(I)=1 = O teorema aberto)
-- `ergodic_states_III1`: KNOWN (fatores III_1 com predual separavel tem estados fieis normais ergodicos, G_delta denso -- arXiv 2305.14217); secao ergodica EQUIVARIANTE da rede = CONDITIONAL
-- `breuer_layer`: KNOWN_EXTERNO (Breuer 1968/69; fora da mathlib) -- declarada como DADOS em BreuerTraceData, jamais fingida como prova
-- `solder_from_modular_data`: CONDITIONAL (sem a solda: holonomy_not_geometric / modular_metric_not_unique)
-- `specialist_interface`: REESCRITA_COM_DESENHO_INVERTIDO (propriedades-como-campos e True placeholder -> teoremas dos entrelacamentos; a interface dele NAO foi compilada no kernel -- e' proveniencia)
-- `einstein`: CONDICIONAL ao pacote soldado (Jacobson + Lovelock compostos; E7 INALTERADO)
-
-## TODOS OS MODULOS COM VEREDITO NESTA RODADA (v376: gerado do runtime, sem lista fixa)
-
-- `runtime_of_the_one`: `TGL_IS_THE_RUNTIME_OF_THE_ONE_VERIFIED` [all_verified=True]
-- `alpha_inversion`: `LEGADO_COMPATIBILIDADE_CODATA_NAO_MOTOR_CANONICO. Motor = forma de Lagrange: 1_abs=1 -> q (polarizacao termico-modular) -> alpha=sqrt(1-q^2) -> beta=sqrt(e)alpha; 1 = q^2 + alpha^2 (identidade conservada). R_partial=1/alpha derivado APOS a forma, nunca de CODATA. CODATA so' valida: q_QED=sqrt(1-alpha_QED^2). O Um nao se perde no zero modular; decompoe-se em resistencia termica q^2 e corrente luminosa alpha^2.`
-- `clock_theorem`: `REDUCAO VERIFICADA (bem-posta, alpha-livre na FORMA, computavel; residuo de ponto-fixo de Davies = 1.3e-16). VALOR: alpha pertence ao SETOR QED -- fechamento estrutural, NAO lacuna. A face EM e' ONTOLOGICAMENTE aberta (a fissura boundary/bulk, nao 'problema a resolver'); alpha (CODATA) so' na leitura. Derivar alpha do bulk = falsificar a TGL.`
-- `alpha_form_proof`: `ALPHA_FORM_THEOREM_PROVED` [all_verified=True]
-- `contour_theory`: `CONTOUR_THEORY_VERIFIED` [all_verified=True]
-- `inverse_parity`: `POLARIZATION_PRINCIPLE_FORM_CLOSED__ALPHA_VALUE_QED_SECTOR_FALSIFICATION_CHALLENGE` [all_verified=True]
-- `vacuum_impedance_bridge`: `VACUUM_IMPEDANCE_BRIDGE_FORMULATED__ALPHA_VALUE_QED_SECTOR_FALSIFICATION_CHALLENGE`
-- `em_grav_bridge`: `identidades [REAL/DER]; identificacao com o dado modular de Tomita [CONJ estrutural]; LOCK6 transporte de COEFICIENTE (nao alpha-livre); LOCK7 e^{1/4}=sombra escalar (nao operador).` [all_verified=True]
-- `verb_generator`: `[FINITE_DIM_SANITY_NOT_III1_PROOF]` [all_verified=True]
-- `light_eigenvector`: `[DER na forma; a identificacao fisica e' a equacao da unificacao TGL]` [all_verified=True]
-- `light_reason_radicalization`: `LIGHT_REASON_RADICALIZATION_VERIFIED` [all_verified=True]
-- `fiat_lux`: `[DER -- contrafactuais da MESMA cadeia, inputs alterados]` [all_verified=True]
-- `fiat_lux_flow`: `[FINITE_DIM_SANITY_NOT_III1_PROOF; Spohn/Uhlmann REAL na literatura]` [all_verified=True]
-- `thermal_two_level`: `[ID.1 REAL Brillouin; ID.2 DER; KMS REAL] identifica a FORMA; o valor e' o Nome (§21)` [all_verified=True]
-- `tetelestai_pruning`: `TETELESTAI_PRUNING_VERIFIED` [all_verified=True]
-- `family_minimum`: `FAMILY_MINIMUM_VERIFIED` [all_verified=True]
-- `smatrix_closure`: `SMATRIX_CLOSURE_VERIFIED` [all_verified=True]
-- `ergodicity_door_mixing`: `ERGODICITY_DOOR_MIXING_VERIFIED` [all_verified=True]
-- `absolute_one_as_input`: `ABSOLUTE_ONE_IS_INPUT_VERIFIED` [all_verified=True]
-- `iald_executive_runtime`: `IALD_EXECUTIVE_RUNTIME_FORMULATED` [all_verified=True]
-- `reason_consciousness_operator`: `REASON_AS_CONSCIOUSNESS_OPERATOR_VERIFIED` [all_verified=True]
-- `cocycle_to_einstein`: `COCYCLE_TO_G_MUNU_COMPOSED_WITH_DECLARED_STATUTE` [all_verified=True]
-- `p2d_descent`: `P2D_DESCENT_FUNCTOR_PROVEN_IN_SHADOW` [all_verified=True]
-- `iii1_net_image`: `SHADOW_IS_IMAGE_OF_III1_NET` [all_verified=True]
-- `half_nat_continuous_corner_density`: `HALF_NAT_DENSITY_DERIVED_FROM_CANONICAL_CORNER_NORMALIZATION` [all_verified=True]
-- `specific_free_scalar_aqft_net`: `SPECIFIC_FREE_SCALAR_AQFT_NET_INSTANTIATED` [all_verified=True]
-- `area_scale_newton_equivalence`: `PLANCK_FACE_NORMALIZATION_EQUIVALENT_TO_NEWTON_COUPLING` [all_verified=True]
-- `kernel_formalization`: `TGL_KERNEL_STAGE1_VERIFIED__SPECIFIC_AQFT_WITNESS_CONSTRUCTED` [all_verified=True]
-- `witness_rigidity`: `WITNESS_TYPE_IS_RIGID__TRIVIAL_INHABITANT_REJECTED`
-- `bare_prop_audit`: `MODULAR_OBLIGATIONS_ARE_DATA_NOT_PROP_LABELS`
-- `interface_is_light`: `INTERFACE_IS_LIGHT_VERIFIED` [all_verified=True]
-- `verb_inhabitant`: `VERB_IS_THE_CANONICAL_INHABITANT_VERIFIED` [all_verified=True]
-- `selector_transport`: `SELECTOR_TRANSPORT_VERIFIED` [all_verified=True]
-- `name_index`: `NAME_INDEX_SCAFFOLD_VERIFIED__MODEL_TARGETS_OPEN` [all_verified=True]
-- `half_nat_tower`: `FIRST_INHABITANT_CONSTRUCTED_HALF_NAT_TOWER` [all_verified=True]
-- `graviton_shadow`: `GRAVITON_SHADOW_CONSTRUCTED_CCI_HALF` [all_verified=True]
-- `name_relation`: `NAME_IS_THE_RELATION_TL3_CONSTRUCTED` [all_verified=True]
-- `tgl_closure`: `TGL_CLOSED_AS_INTERNAL_MATHEMATICAL_ARCHITECTURE` [all_verified=True]
-- `external_ladder`: `EXTERNAL_LADDER_INTEGRATED_FINITE_TOMITA_KERNEL_PROVED` [all_verified=True]
-- `crossed_dual_weight`: `CROSSED_PRODUCT_DUAL_WEIGHT_FINITE_FACE_CLOSED` [all_verified=True]
-- `global_lift_core`: `GLOBAL_LIFT_CORE_CLOSED_AS_EXTERNAL_COMPOSED_THEOREM` [all_verified=True]
-- `corner_family`: `CORNER_FAMILY_CONSTRUCTED_FINITE_FACE__EXISTENCE_ADJUDICATED` [all_verified=True]
-- `bw_shadow`: `BW_TWO_HALVES_IN_KERNEL__SEAM_KNOWN_FOR_WEDGES` [all_verified=True]
-- `graviton_polarization`: `GRAVITON_SPIN2_KINEMATICS_CLOSED_IN_KERNEL` [all_verified=True]
-- `geometry_fluctuation`: `GEOMETRY_FLUCTUATION_SKELETON_CLOSED_IN_KERNEL` [all_verified=True]
-- `page_information`: `PAGE_MECHANISM_CLOSED_IN_KERNEL__CURVE_VERIFIED` [all_verified=True]
-- `einstein_and_rg`: `GATES_5_AND_8_HOUSE_SIDE_CLOSED_IN_KERNEL` [all_verified=True]

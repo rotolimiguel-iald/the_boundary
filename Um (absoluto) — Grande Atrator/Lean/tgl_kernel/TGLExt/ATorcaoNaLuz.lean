@@ -3,28 +3,27 @@ import TGLExt.TracialDissipativeTorsion
 /-!
 # A torção na luz: o que a antissimetria mata e o que a torção da Ponte ainda faz
 
-Leitura [ONTO]: o cone é absoluto. O texto «Haja Luz» (Dia III) argumenta: `T^λ_{μν} ẋ^μ ẋ^ν = 0`
-porque `T` é antissimétrica em `(μν)` e `ẋ^μ ẋ^ν` é simétrico; «portanto a torção não desvia
-autoparalelos». A primeira frase é teorema. A segunda só vale quando a parte simétrica da
-conexão é o símbolo de Christoffel, isto é, quando a contorção não tem parte simétrica (torção
+Leitura [ONTO]: o cone é absoluto. `T^λ_{μν} ẋ^μ ẋ^ν = 0`, porque `T` é antissimétrica em
+`(μν)` e `ẋ^μ ẋ^ν` é simétrico. Que a torção não desvie autoparalelos só vale quando a parte
+simétrica da conexão é o símbolo de Christoffel, isto é, quando a contorção não tem parte simétrica (torção
 totalmente antissimétrica, a axial). A torção da Ponte Einstein–Cartan–Miguel é o caso oposto:
 é tracial, a sua parte axial é nula (`TracialTorsion.torsion_axial_zero`), e a contorção
 `K^a_{bc} = δ^a_b A_c − g_{bc} A^a` (`TracialTorsion.Kmix`) TEM parte simétrica.
 
 * ★★ `a_antissimetria_mata_o_simetrico`: `Σ_{ab} T_{ab} S_{ab} = 0` para `T` antissimétrico e
-  `S` simétrico (o gesto comum dos Dias I e III).
+  `S` simétrico.
 * ★ `a_torcao_nao_entra_na_trajetoria`: `Σ_{bc} T^a_{bc} v^b v^c = 0` para a torção tracial do
   kernel, e para toda torção antissimétrica.
 * ★★ `a_contorcao_tracial_na_trajetoria`: `Σ_{bc} K^a_{bc} v^b v^c = v^a (A·v) − g(v,v) A^a`.
 * ★★★ `na_luz_a_torcao_da_ponte_so_reparametriza`: se `g(v,v) = 0` (vetor nulo), o desvio é
   `(A·v) v`, paralelo a `v`: o autoparalelo nulo é a mesma curva que a geodésica nula, com
-  outro parâmetro; o `κ(λ)` do Dia II é `−A·ẋ`. A luz não é desviada pela torção da Ponte.
+  outro parâmetro, com `κ(λ) = −A·ẋ`. A luz não é desviada pela torção da Ponte.
 * ★★★ `fora_da_luz_so_nao_desvia_ao_longo_de_A`: se `g(v,v) ≠ 0` e o desvio é paralelo a `v`,
   então `A^a` é paralelo a `v`.
 * ★★ `a_torcao_da_ponte_desvia_o_massivo`: em Minkowski, com `A = (0,1,0,0)` e `v = (1,0,0,0)`,
-  o desvio não é paralelo a `v`. A frase do texto falha para a torção da Ponte fora do cone.
+  o desvio não é paralelo a `v`: fora do cone, a torção da Ponte desvia.
 * ★ `a_parte_axial_nao_desvia`: se a contorção é antissimétrica nos dois índices de baixo, o
-  desvio é zero: é o caso em que o texto tem razão, e não é o da Ponte.
+  desvio é zero; não é o caso da Ponte.
 * `no_spin_a_torcao_entra`: no transporte de um vetor de spin `S`,
   `Σ_{bc} T^a_{bc} x^b S^c = x^a (A·S) − S^a (A·x)`: a torção morde o spin.
 
@@ -128,12 +127,12 @@ theorem a_torcao_da_ponte_desvia_o_massivo :
   simp [pareia, quadrado, raise, etaM, Fin.sum_univ_four] at h0 h1
 
 /-- ★ A parte axial não desvia: se a contorção é antissimétrica nos dois índices de baixo, o
-    desvio é zero (o caso em que o texto tem razão). -/
+    desvio é zero. -/
 theorem a_parte_axial_nao_desvia (K : ι → ι → ι → ℝ) (hK : ∀ a b c, K a b c = - K a c b)
     (v : ι → ℝ) (a : ι) : ∑ b, ∑ c, K a b c * (v b * v c) = 0 :=
   a_torcao_antissimetrica_nao_entra K hK v a
 
-/-- O texto e a Ponte: a torção da Ponte não tem parte axial (kernel) E desvia o massivo. -/
+/-- A torção da Ponte não tem parte axial (kernel) E desvia o massivo. -/
 theorem a_ponte_e_o_caso_oposto_ao_do_texto (g : ι → ι → ℝ) (hg : ∀ i j, g i j = g j i)
     (A : ι → ℝ) :
     (∀ a b c, (g a b * A c - g a c * A b) + (g b c * A a - g b a * A c)

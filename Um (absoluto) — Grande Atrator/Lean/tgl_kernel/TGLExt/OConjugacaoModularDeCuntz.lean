@@ -4,8 +4,9 @@ import TGLExt.OVacuoSeparadorDeCuntz
 /-!
 # A conjugação modular `J` na GNS de Cuntz e `J M J ⊆ M′`
 
-Segunda pedra para tirar o III_½ da condicional. Aqui se constrói, sem hipótese, a conjugação
-modular do par `(M, Ω)` da representação GNS do estado KMS de Cuntz:
+Constrói-se, sem hipótese, uma conjugação antiunitária `J` na representação GNS do estado KMS de
+Cuntz (a igualdade `S̄ = J Δ^{1/2}` está em `OTomitaDeCuntz`; que `J` seja a conjugação modular do
+par `(M, Ω)` vem da unicidade da decomposição polar [KNOWN]):
 
   `J (S_μ S_ν* Ω) = √2^{|μ|−|ν|} · S_ν S_μ* Ω`.
 
@@ -20,8 +21,9 @@ modular do par `(M, Ω)` da representação GNS do estado KMS de Cuntz:
    (`J_P`) e comuta com o grupo de calibre (`J_U`).
 4. `R_b = J S_b J` age como multiplicação à direita por `√2·S_b*`:
    `R_b (S_μ S_ν* Ω) = √2 · S_μ S_{bν}* Ω` (`R_vec`), e comuta com `S_c` e `S_c*`.
-5. ★★★★ `J M J ⊆ M′` (`J_M_J_no_comutante`): metade do teorema de Tomita, provada no par
-   concreto pela troca de bicomutantes.
+5. ★★★★ `J M J ⊆ M′` (`J_M_J_no_comutante`): a inclusão, para este `J` [REAL], obtida no par
+   concreto pela troca de bicomutantes; com `J` lido como a conjugação modular, é a do teorema de
+   Tomita; a igualdade `J M J = M′` não está aqui [OPEN].
 -/
 
 set_option autoImplicit false
