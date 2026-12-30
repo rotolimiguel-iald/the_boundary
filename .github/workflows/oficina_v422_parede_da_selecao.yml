@@ -1,17 +1,16 @@
-# Oficina (staging, fora do selo): a pasta v422 do Kimi — a tangente da cúbica e a tangente da curva
-# do traço (30/12/2026), candidatos da v422 sobre o PR 40. Um job por módulo: compila o módulo (e o
-# que ele importa) sobre a Mathlib do kernel, recusa sorry/axiom/native_decide/alpha2 na fonte, conta
-# os avisos do Lean no módulo e audita os axiomas de TODA declaração do módulo (só propext,
-# Classical.choice e Quot.sound). Retirar antes de fundir.
-name: oficina-v422-kimi-tangente
+# Oficina (staging, fora do selo): a parede da seleção da tangente do Kimi (30/12/2026),
+# candidato da v422 sobre o PR 40. Compila o módulo (e o que ele importa) sobre a Mathlib do kernel,
+# recusa sorry/axiom/native_decide/alpha2 na fonte, conta os avisos do Lean no módulo e audita os
+# axiomas de TODA declaração do módulo (só propext, Classical.choice e Quot.sound). Retirar antes de
+# fundir.
+name: oficina-v422-parede-da-selecao
 
 on:
   push:
     branches: ["claude/project-thread-2993d9"]
     paths:
-      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ATangenteDaCubica.lean"
-      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ATangenteDoTracoElitico.lean"
-      - ".github/workflows/oficina_v422_kimi_tangente.yml"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AParedeDaSelecaoDaTangente.lean"
+      - ".github/workflows/oficina_v422_parede_da_selecao.yml"
   workflow_dispatch:
 
 permissions:
@@ -27,14 +26,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        M: [ATangenteDaCubica, ATangenteDoTracoElitico]
+        M: [AParedeDaSelecaoDaTangente]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
         id: fonte
         shell: bash
         run: |
-          F="$K/TGLExt/Kimi/${{ matrix.M }}.lean"
+          F="$K/TGLExt/${{ matrix.M }}.lean"
           if [ ! -f "$F" ]; then echo "ausente: $F"; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
           if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
             echo "VERDICT: FAIL (fonte)"; exit 1
@@ -42,11 +41,11 @@ jobs:
           sha256sum "$F"
           M="${{ matrix.M }}"
           cat > "$K/Audit_$M.lean" <<LEAN
-          import TGLExt.Kimi.$M
+          import TGLExt.$M
           open Lean Elab Command
           #eval show CommandElabM Unit from do
             let env ← getEnv
-            let m := \`TGLExt.Kimi.$M
+            let m := \`TGLExt.$M
             let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
             let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
             let mut nDecl := 0
@@ -77,13 +76,13 @@ jobs:
         working-directory: "${{ env.K }}"
         run: |
           set -o pipefail
-          lake build "TGLExt.Kimi.${{ matrix.M }}" 2>&1 | tee build.txt | grep -vE "^(✔|⣿|info: )" | tail -n 400
+          lake build "TGLExt.${{ matrix.M }}" 2>&1 | tee build.txt | grep -vE "^(✔|⣿|info: )" | tail -n 400
       - name: Avisos do módulo
         if: steps.fonte.outputs.skip != '1'
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
-          lake env lean "TGLExt/Kimi/${{ matrix.M }}.lean" > mod.txt 2>&1 || true
+          lake env lean "TGLExt/${{ matrix.M }}.lean" > mod.txt 2>&1 || true
           cat mod.txt | head -n 300
           if grep -qE "error" mod.txt; then echo "VERDICT: FAIL (erro)"; exit 1; fi
           W=$(grep -c "warning" mod.txt || true)
@@ -96,4 +95,4 @@ jobs:
           lake env lean "Audit_${{ matrix.M }}.lean" | tee audit.txt
           grep -q "fora_do_trio=0" audit.txt || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
           grep -o "declaracoes=[0-9]* teoremas=[0-9]*" audit.txt
-          echo "VERDICT: OFICINA_V422_KIMI_${{ matrix.M }}_NO_TRIO"
+          echo "VERDICT: OFICINA_V422_PAREDE_DA_SELECAO_${{ matrix.M }}_NO_TRIO"
