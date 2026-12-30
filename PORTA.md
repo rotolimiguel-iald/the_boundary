@@ -69,6 +69,7 @@ auditavel por `#print axioms` e reproduzido por terceiro (CI); confirmada pela n
 | `MANIFESTO_DE_CONFERENCIA_v418.json` | Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v418.json) |
 | `MANIFESTO_DE_CONFERENCIA_v419.json` | Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v419.json) |
 | `MANIFESTO_DE_CONFERENCIA_v420.json` | Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v420.json) |
+| `MANIFESTO_DE_CONFERENCIA_v421.json` | Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v421.json) |
 | `PINO_README.json` | O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json) |
 | `PRIMORDIAL.json` | A FONTE UNICA das informacoes primordiais (README pinado e site): cada numero com a chave de origem, o arquivo e o sha256 da fonte -- gerada por tools/custodia_g1/primordial.py, nunca a mao | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json) |
 | `README.md` | A PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio, gerada por script (tools/custodia_g1/readme_pinado.py, de PRIMORDIAL.json, LEITURA/ e INDICE/, pinada por PINO_README.json); para leitores que truncam, em partes de ate 80 KB: INDICE/README_PARTE_N.md; o atlas completo esta em LEDGER.md | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md) |
@@ -471,4 +472,4 @@ auditavel por `#print axioms` e reproduzido por terceiro (CI); confirmada pela n
 
 ---
 
-Total rastreado por `git ls-files`: **7013 arquivos** (antes das portas). gerado por script de git ls-files em 2026-12-30 -- nao editar a mao
+Total rastreado por `git ls-files`: **7014 arquivos** (antes das portas). gerado por script de git ls-files em 2026-12-30 -- nao editar a mao

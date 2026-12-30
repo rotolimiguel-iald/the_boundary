@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25807596",
-  "gerado_utc": "2026-12-30T20:43:37Z",
+  "gerado_utc": "2026-12-30T20:52:19Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -304,11 +304,19 @@
       "bytes": 11747
     },
     {
+      "nome": "MANIFESTO_DE_CONFERENCIA_v421.json",
+      "papel": "resultado selado",
+      "descricao": "Resultado serializado (JSON), recomputavel pelo codigo da mesma pasta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/MANIFESTO_DE_CONFERENCIA_v421.json",
+      "sha256_16": "5ab77b95992f2a19",
+      "bytes": 11747
+    },
+    {
       "nome": "PINO_README.json",
       "papel": "resultado selado",
       "descricao": "O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-      "sha256_16": "a6907b3f72476181",
+      "sha256_16": "677c6347e789ef7b",
       "bytes": 3351
     },
     {
@@ -316,7 +324,7 @@
       "papel": "resultado selado",
       "descricao": "A FONTE UNICA das informacoes primordiais (README pinado e site): cada numero com a chave de origem, o arquivo e o sha256 da fonte -- gerada por tools/custodia_g1/primordial.py, nunca a mao",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json",
-      "sha256_16": "ab00e0008f2b408e",
+      "sha256_16": "f3fb03e4a6a0a035",
       "bytes": 55938
     },
     {
@@ -324,15 +332,15 @@
       "papel": "documento",
       "descricao": "A PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio, gerada por script (tools/custodia_g1/readme_pinado.py, de PRIMORDIAL.json, LEITURA/ e INDICE/, pinada por PINO_README.json); para leitores que truncam, em partes de ate 80 KB: INDICE/README_PARTE_N.md; o atlas completo esta em LEDGER.md",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-      "sha256_16": "4c80b9e3ab634257",
-      "bytes": 201359
+      "sha256_16": "58a690d66a297362",
+      "bytes": 201402
     },
     {
       "nome": "REGISTRO_FASE9_V2.md",
       "papel": "documento",
       "descricao": "Documento em Markdown",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/REGISTRO_FASE9_V2.md",
-      "sha256_16": "e2895ddf559a699f",
+      "sha256_16": "bfeb8336c4247526",
       "bytes": 2384
     },
     {
@@ -396,7 +404,7 @@
       "papel": "documento",
       "descricao": "O READ BRIEF (gerado por script pela sessao do site): a ENTRADA UNICA -- a teoria em oito partes curtas (secoes/), cada uma com a resposta nos primeiros 2 KB e as fontes citadas verbatim; a ordem de leitura por tamanho; o que ainda nao esta provado, ou ainda nao creditado",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/read-brief.md",
-      "sha256_16": "34db2a30f225ca59",
+      "sha256_16": "341bd070594a747e",
       "bytes": 26107
     }
   ],
@@ -2598,6 +2606,6 @@
       "total_arquivos": 9
     }
   ],
-  "total_arquivos": 7013,
+  "total_arquivos": 7014,
   "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

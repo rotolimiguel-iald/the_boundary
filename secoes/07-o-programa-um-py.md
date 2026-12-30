@@ -100,10 +100,10 @@ TGL_COMA_REVEAL=1 echo 1 | python um.py   # com a abertura de Coma (Windows: set
 Dependencias: Python 3 + numpy (obrigatorio) | elan/Lean 4 v4.31.0 + lake (para o selo formal; sem eles: FORMAL_CHECKER_UNAVAILABLE, fail-closed) | pdflatex (opcional).
 ````
 
-### 4. `README.md` — bytes 153.732–154.390
+### 4. `README.md` — bytes 153.775–154.433
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `4c80b9e3ab63425721bdf8c7d7ace042c724a671e11c94d0bc688d9349fed0b5` (computed now; this file is not in the seal map) · of this excerpt: `a14b124da4a4133f7f779580d27ad67d8ff9f09812bb047bfb7308d3ec2e1c7b`
+- sha256 of the file: `58a690d66a297362faf42297ea7f990615c5d9829b550fbb1afdc5e1af339159` (computed now; this file is not in the seal map) · of this excerpt: `a14b124da4a4133f7f779580d27ad67d8ff9f09812bb047bfb7308d3ec2e1c7b`
 - status · estatuto: [REAL — three commands] README do espelho
 - why · por quê: Os três comandos de reprodução (curl, sha256sum, echo 1 | python um.py), a leitura por Range, o limite de renderização do GitHub e a necessidade de clonar para os ritos lerem ../cache.
 

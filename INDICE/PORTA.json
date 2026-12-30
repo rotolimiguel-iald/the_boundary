@@ -4,7 +4,7 @@
   "titulo": "INDICE",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-30T20:43:37Z",
+  "gerado_utc": "2026-12-30T20:52:19Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -55,7 +55,7 @@
       "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_1)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_1.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_1.md",
-      "sha256_16": "402329b03e990921",
+      "sha256_16": "dabec384814c4a1d",
       "bytes": 37030
     },
     {
@@ -75,8 +75,8 @@
       "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_3)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_3.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_3.md",
-      "sha256_16": "e71381412f679382",
-      "bytes": 79851
+      "sha256_16": "5e01d6b36c0e53d8",
+      "bytes": 79964
     },
     {
       "nome": "README_PARTE_4.md",
@@ -95,8 +95,8 @@
       "descricao": "O mapa do repositorio em estrutura de maquina: cada pasta com o que guarda, arquivos, bytes e a porta",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.json",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO.json",
-      "sha256_16": "f76bf141977317d4",
-      "bytes": 265608
+      "sha256_16": "f2e950beb19cf06d",
+      "bytes": 265650
     },
     {
       "nome": "REPOSITORIO.md",
@@ -105,8 +105,8 @@
       "descricao": "O mapa do repositorio, pasta a pasta, com o que cada uma guarda (REPOSITORIO)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO.md",
-      "sha256_16": "ed59aa15a41c2fb1",
-      "bytes": 54501
+      "sha256_16": "b37d512ab669577e",
+      "bytes": 54547
     },
     {
       "nome": "REPOSITORIO_2.md",

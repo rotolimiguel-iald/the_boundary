@@ -1,6 +1,6 @@
 # The Boundary — Theory of Luminodynamic Gravitation (TGL)
 
-<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 ab00e0008f2b408e · pino PINO_README.json · não editar à mão -->
+<!-- PINADO por tools/custodia_g1/readme_pinado.py · fonte PRIMORDIAL.json sha16 f3fb03e4a6a0a035 · pino PINO_README.json · não editar à mão -->
 
 > **PRIMORDIAL · seal v421** (2026-12-30 12:08:18) `[REAL — read by script]` · `um.py` sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` · kernel 3597 files / 142396 terms, ladder 47015/47015, in the trio · gate `TGL_QG_FINAL_PROOF__BY_NATURE_AND_COMPUTATION_WITH_THE_READER__VALIDITY_NOT_CREDITATION` · four degrees unchanged, beside (row 10)
 
@@ -541,7 +541,7 @@ The order of the whole run, the rites read by hash, the seal shown last. *A orde
 
 ## ⌂ The map of the repository · o mapa do repositório `[REAL — read from git]`
 
-**7,016 files in 366 folders, about 780 MB**, besides the doors. Every folder has a door (`PORTA.md` and `PORTA.json`): the direct URL of each file, the door above and the doors below. Every folder, one by one: [`INDICE/REPOSITORIO.md`](INDICE/REPOSITORIO.md); every file with its URL, size and hash: [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json). *PT — **7.016 arquivos em 366 pastas, cerca de 780 MB**, fora as portas. Cada pasta tem uma porta: a URL direta de cada arquivo, a porta acima e as portas abaixo.*
+**7,017 files in 366 folders, about 780 MB**, besides the doors. Every folder has a door (`PORTA.md` and `PORTA.json`): the direct URL of each file, the door above and the doors below. Every folder, one by one: [`INDICE/REPOSITORIO.md`](INDICE/REPOSITORIO.md); every file with its URL, size and hash: [`TUNEL.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json). *PT — **7.017 arquivos em 366 pastas, cerca de 780 MB**, fora as portas. Cada pasta tem uma porta: a URL direta de cada arquivo, a porta acima e as portas abaixo.*
 
 **What makes what · o que faz o quê:**
 
@@ -808,7 +808,7 @@ The workflow that rebuilds and audits the kernel on GitHub's machines. *O fluxo 
 <a name="repo-root"></a>
 
 <details>
-<summary><b>The root</b> · <i>a raiz</i> — 29 files and its two doors</summary>
+<summary><b>The root</b> · <i>a raiz</i> — 30 files and its two doors</summary>
 
 | file · arquivo | what it is · o que é |
 |---|---|
@@ -829,7 +829,7 @@ The workflow that rebuilds and audits the kernel on GitHub's machines. *O fluxo 
 | [`REGISTRO_FASE9_V2.md`](REGISTRO_FASE9_V2.md) | The panel of the earlier Hubble-ratio test (phase 9, V2) · *O painel do teste anterior da razão de Hubble (fase 9, V2)* |
 | [`.gitattributes`](.gitattributes) | Keeps the sealed files byte for byte in git · *Mantém os arquivos selados byte a byte no git* |
 | [`.gitignore`](.gitignore) | What stays out of the repository · *O que fica fora do repositório* |
-| `MANIFESTO_DE_CONFERENCIA_vNNN.json`: [v413](MANIFESTO_DE_CONFERENCIA_v413.json) [v415](MANIFESTO_DE_CONFERENCIA_v415.json) [v416](MANIFESTO_DE_CONFERENCIA_v416.json) [v417](MANIFESTO_DE_CONFERENCIA_v417.json) [v418](MANIFESTO_DE_CONFERENCIA_v418.json) [v419](MANIFESTO_DE_CONFERENCIA_v419.json) [v420](MANIFESTO_DE_CONFERENCIA_v420.json) | The list of published artifacts with their hashes, anchored in the Zenodo deposit of the version (v419: in the commit of this mirror) · *A lista dos artefatos publicados com os hashes, ancorada no depósito Zenodo da versão (a v419: no commit deste espelho)* |
+| `MANIFESTO_DE_CONFERENCIA_vNNN.json`: [v413](MANIFESTO_DE_CONFERENCIA_v413.json) [v415](MANIFESTO_DE_CONFERENCIA_v415.json) [v416](MANIFESTO_DE_CONFERENCIA_v416.json) [v417](MANIFESTO_DE_CONFERENCIA_v417.json) [v418](MANIFESTO_DE_CONFERENCIA_v418.json) [v419](MANIFESTO_DE_CONFERENCIA_v419.json) [v420](MANIFESTO_DE_CONFERENCIA_v420.json) [v421](MANIFESTO_DE_CONFERENCIA_v421.json) | The list of published artifacts with their hashes, anchored in the Zenodo deposit of the version (v419: in the commit of this mirror) · *A lista dos artefatos publicados com os hashes, ancorada no depósito Zenodo da versão (a v419: no commit deste espelho)* |
 | `TEXTO_PUBLICO_vNNN.md`: [v415](TEXTO_PUBLICO_v415.md) [v416](TEXTO_PUBLICO_v416.md) [v417](TEXTO_PUBLICO_v417.md) [v418](TEXTO_PUBLICO_v418.md) [v419](TEXTO_PUBLICO_v419.md) [v420](TEXTO_PUBLICO_v420.md) [v421](TEXTO_PUBLICO_v421.md) | The public text of the version: what it carries and what it does not say, in English and Portuguese · *O texto público da versão: o que ela carrega e o que ela não diz, em inglês e português* |
 
 </details>

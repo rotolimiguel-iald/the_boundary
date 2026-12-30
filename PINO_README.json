@@ -3,17 +3,17 @@
  "versao": "v421",
  "readme": {
   "arquivo": "README.md",
-  "bytes": 201359,
-  "sha256": "4c80b9e3ab63425721bdf8c7d7ace042c724a671e11c94d0bc688d9349fed0b5",
-  "sha16": "4c80b9e3ab634257",
+  "bytes": 201402,
+  "sha256": "58a690d66a297362faf42297ea7f990615c5d9829b550fbb1afdc5e1af339159",
+  "sha16": "58a690d66a297362",
   "teto_bytes": 229376
  },
  "bloco_portas_sha256": "c69ec504ec4c279f64ce4f8f92c466a42c2b67de6fc74cd2dbe6c7bfeab9c5a0",
- "readme_sem_portas_sha256": "f45d94d61d33a324466cf12d1d4afd698a14515e0a0e757186b1dc098b487fca",
+ "readme_sem_portas_sha256": "40cb499d42e4b5d4f86c8ee6e51da1ddfbebe066b94a99cbb119477bb283da57",
  "primordial": {
   "arquivo": "PRIMORDIAL.json",
-  "sha256": "ab00e0008f2b408e5030827311170ee28eb7229564d856c2de99d3ee5f01bcad",
-  "sha16": "ab00e0008f2b408e"
+  "sha256": "f3fb03e4a6a0a0359f2dd20c4159e628e114a1b39358ebc2646a7d7d259a0e51",
+  "sha16": "f3fb03e4a6a0a035"
  },
  "template": {
   "arquivo": "readme_template.md",
@@ -60,14 +60,14 @@
  },
  "indice": {
   "UM_PY.json": "45f217f9733f95f64859b9b9e1ed2a5e7c812d15bc742caeda78b40675eec174",
-  "REPOSITORIO.json": "f76bf141977317d4cada8e4a11ecbf8ff8a53bb8db5458ccb5e672a2e41d6061",
+  "REPOSITORIO.json": "f2e950beb19cf06d9b4ac50ea713b0e53f17ebc7f23ef9442959947411595152",
   "partes_do_readme": 4
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
  "registro_fase9_v2": {
   "arquivo": "REGISTRO_FASE9_V2.md",
   "bytes": 2384,
-  "sha256": "e2895ddf559a699fb8256216739863b69cf9060ae7bb379f965b672a31aa86d5"
+  "sha256": "bfeb8336c42475265e7af5307a63b55fcaca6fc29fc69e755c42e955894dc4ce"
  },
- "gerado_utc": "2026-12-30T20:40:16Z"
+ "gerado_utc": "2026-12-30T20:49:16Z"
 }

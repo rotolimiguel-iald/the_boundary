@@ -3,10 +3,10 @@
  "gerador": "tools/custodia_g1/mapa_repositorio.py",
  "versao": "v421",
  "totais": {
-  "arquivos": 7016,
+  "arquivos": 7017,
   "pastas": 366,
   "mb_aproximado": 780,
-  "raiz": 29
+  "raiz": 30
  },
  "raiz": [
   {
@@ -154,7 +154,8 @@
     "MANIFESTO_DE_CONFERENCIA_v417.json",
     "MANIFESTO_DE_CONFERENCIA_v418.json",
     "MANIFESTO_DE_CONFERENCIA_v419.json",
-    "MANIFESTO_DE_CONFERENCIA_v420.json"
+    "MANIFESTO_DE_CONFERENCIA_v420.json",
+    "MANIFESTO_DE_CONFERENCIA_v421.json"
    ],
    "en": "The list of published artifacts with their hashes, anchored in the Zenodo deposit of the version (v419: in the commit of this mirror)",
    "pt": "A lista dos artefatos publicados com os hashes, ancorada no depósito Zenodo da versão (a v419: no commit deste espelho)"

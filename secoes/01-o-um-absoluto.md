@@ -61,10 +61,10 @@ input -> runtime -> output -> 1=1
 Verificado ao vivo: `input=1`, `S_∂=1/2`, `Vol_∂^min=√e=1.648721`, `β=√e·α_obs=0.012031300400797`, e a **conservação executiva** `input == return` (resíduo 0) — `ABSOLUTE_ONE_IS_INPUT_VERIFIED`.
 ````
 
-### 3. `README.md` — bytes 177.747–180.007
+### 3. `README.md` — bytes 177.790–180.050
 
 - raw: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md
-- sha256 of the file: `4c80b9e3ab63425721bdf8c7d7ace042c724a671e11c94d0bc688d9349fed0b5` (computed now; this file is not in the seal map) · of this excerpt: `2b94473e53891f9fdedc61a899e76726e9638e03d21448f090d0193047dacd54`
+- sha256 of the file: `58a690d66a297362faf42297ea7f990615c5d9829b550fbb1afdc5e1af339159` (computed now; this file is not in the seal map) · of this excerpt: `2b94473e53891f9fdedc61a899e76726e9638e03d21448f090d0193047dacd54`
 - status · estatuto: [POSTO] axioma; [REAL/DERIVED] Meia-Nat; [DERIVED] β, com α [INPUT]
 - why · por quê: Resumo vigente do núcleo, nas quatro primeiras linhas da tabela do README: o axioma único (lido como [POSTO]), a Meia-Nat derivada, β nunca literal, a identidade de Lagrange e o veredito binário. (13/11/2026: o resumo em português saiu do README por decisão do autor e está inteiro no LEDGER.md; o trecho passou a ser o da tabela.)
 
