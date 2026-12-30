@@ -8,10 +8,9 @@ import TGLExt.AMaquinaEOGeradorImpresso
 /-!
 # O atrator sem esconderijo (o Um Absoluto como teorema de Spohn–Frigerio, em dimensão finita)
 
-Leitura [ONTO]: «a unicidade do fim vem da ausência de esconderijo». O Grande Atrator do kernel
+Leitura [ONTO]: a unicidade do fim vem da ausência de esconderijo. O Grande Atrator do kernel
 (`TheGreatAttractor`) é o observador único: todo estado é entregue à leitura de um mesmo
-observador. Este módulo responde à pergunta seguinte: quando o ESTADO final é um só, o mesmo
-para todo estado inicial?
+observador. Aqui, quando o ESTADO final é um só, o mesmo para todo estado inicial.
 
 Gerador de Lindblad com Hamiltoniano `H = Hᴴ` e saltos `L k` (`k : Fin m`), escrito com o
 dissipador do kernel (`OSemigrupoDeLindbladDaFronteira.geradorDe`):
@@ -29,7 +28,7 @@ dissipador do kernel (`OSemigrupoDeLindbladDaFronteira.geradorDe`):
   traço um, TODO `σ` com `lind σ = 0` e `tr σ = 1` é igual a `ρ` SE E SOMENTE SE todo `X` que
   comuta com `H`, `L_k`, `L_kᴴ` é múltiplo da identidade.
 * `o_comutante_leva_estacionario_em_estacionario`: `X` no comutante e `ρ` estacionário ⇒ `X ρ`
-  estacionário (de onde sai o «somente se»).
+  estacionário (de onde sai o “somente se”).
 
 Fiação com o gerador impresso (`AMaquinaEOGeradorImpresso.gerImp`, salto `√(2·betatgl)·(1 − P)`):
 
@@ -44,9 +43,11 @@ Fiação com o gerador impresso (`AMaquinaEOGeradorImpresso.gerImp`, salto `√(
 * ★★★ `o_um_absoluto_e_o_par_ligado_visto_de_um_lado`: `½·1` é o estado do vetor `Ω = Φ⁺`
   (`OJDeTomitaNoVetorDeBell`) restrito à álgebra de um lado: `⟪Ω, (a ⊗ 1) Ω⟫ = tr(½·1 · a)`.
 
-O que NÃO está aqui. A convergência (todo estado inicial TENDE ao estado único) pede o espectro
-de `lind` no eixo imaginário e não é tipada; o que está provado é a unicidade do estacionário
-(e, pela fiação, o caso do gerador impresso, cujo fluxo explícito o kernel já tem). O caso de
+O que NÃO está aqui. A convergência (todo estado inicial TENDE ao estado único): para `H` e
+saltos autoadjuntos é teorema em `TGLExt.AConvergenciaSemEsconderijo`; para saltos quaisquer com
+estado estacionário fiel, em `TGLExt.OConvergenciaDeFrigerio`. O que está provado aqui é a
+unicidade do estacionário (e, pela fiação, o caso
+do gerador impresso, cujo fluxo explícito o kernel já tem). O caso de
 dimensão infinita (`K` não limitado) não é tocado. Que `Pz` e `Px` sejam as leituras da
 natureza é leitura, não teorema. [KNOWN: Spohn 1977; Frigerio 1978.] `AFronteira` segue
 [OPEN]. Sem sorry, sem axiom.

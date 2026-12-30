@@ -203,11 +203,11 @@ theorem cota_do_polinomio (p : Polynomial ℝ) {x : ℝ} (hx : 1 ≤ |x|) :
   exact mul_le_mul_of_nonneg_left
     (pow_le_pow_right₀ hx (by have := mem_range.mp hi; omega)) (abs_nonneg _)
 
-/-- ★★★★ A LEI DO SEMICÍRCULO DE WIGNER: A MEDIDA ESPECTRAL EMPÍRICA CONVERGE FRACAMENTE AO
-    SEMICÍRCULO, EM PROBABILIDADE. Para toda `f` contínua e limitada e todo `δ > 0`:
-    `P(|∫ f dμ_N − ∫ f ρ_sc| ≥ δ) → 0` quando `N → ∞`.
-    Prova: Weierstrass em `[−3, 3]`, a cauda `|x| > 3` paga por um momento par alto
-    (`C_j ≤ 4ʲ` contra `9ʲ`), e os polinômios pelos momentos. -/
+/-- ★★★★ A LEI DO SEMICÍRCULO DE WIGNER EM PROBABILIDADE, PARA A MATRIZ SIMÉTRICA DE SINAIS ±1
+    (diagonal incluída, medida uniforme): a medida espectral empírica `μ_N` de `X/√N` converge
+    fracamente, em probabilidade, ao semicírculo `ρ_sc(x) = √(4 − x²)/(2π)` em `[−2, 2]`.
+    Para toda `f : ℝ → ℝ` contínua e limitada e todo `δ > 0`:
+    `P(|∫ f dμ_N − ∫ f ρ_sc| ≥ δ) → 0` quando `N → ∞`. -/
 theorem a_medida_espectral_converge (f : ℝ → ℝ) (hf : Continuous f) {B : ℝ}
     (hB : ∀ x, |f x| ≤ B) {δ : ℝ} (hδ : 0 < δ) :
     Tendsto (fun N => prob N (fun ε => δ ≤ |∫ x, f x ∂(medidaEspectral N ε)

@@ -143,7 +143,7 @@ theorem arestasNL_cons (x y : α) (l : List α) :
       · exact ⟨Or.inl rfl, by rwa [Sym2.mk_isDiag_iff]⟩
       · exact ⟨Or.inr h1, h2⟩
 
-/-! ## A cota grossa: vértices ≤ arestas + 1 -/
+/-! ## A cota grossa: `#vértices ≤ #arestas distintas sem laços + 1` -/
 
 /-- As extremidades das arestas de `F` estão em `S`. -/
 def Fechado (S : Finset α) (F : Finset (Sym2 α)) : Prop := ∀ e ∈ F, ∀ v ∈ e, v ∈ S
@@ -151,8 +151,8 @@ def Fechado (S : Finset α) (F : Finset (Sym2 α)) : Prop := ∀ e ∈ F, ∀ v 
 theorem fechado_vert (x : α) (l : List α) : Fechado (vert x l) (arestasNL x l) :=
   fun _ he _ hv => mem_vert_of_mem_arestas (mem_arestas_of_mem_arestasNL he) hv
 
-/-- Cada vértice novo entra por uma aresta nova: andar a partir de um vértice já conhecido não
-    aumenta `#vértices − #arestas`. -/
+/-- Cada vértice novo entra por uma aresta nova: se `x ∈ S` e as extremidades das arestas de `F`
+    estão em `S`, então `#(S ∪ vert x l) + #F ≤ #(F ∪ arestasNL x l) + #S`. -/
 theorem cota_estendida (l : List α) : ∀ (x : α) (S : Finset α) (F : Finset (Sym2 α)),
     x ∈ S → Fechado S F →
     #(S ∪ vert x l) + #F ≤ #(F ∪ arestasNL x l) + #S := by
@@ -233,7 +233,7 @@ theorem cota_estendida (l : List α) : ∀ (x : α) (S : Finset α) (F : Finset 
       rw [hS, ← he]
       omega
 
-/-- ★★ A cota grossa de um passeio: `#vértices ≤ #arestas (sem laços) + 1`. -/
+/-- ★★ A cota grossa de um passeio: `#vértices ≤ #arestas distintas (sem laços) + 1`. -/
 theorem cota_um (x : α) (l : List α) : #(vert x l) ≤ #(arestasNL x l) + 1 := by
   have h := cota_estendida l x {x} ∅ (mem_singleton_self x) (by intro e he; simp at he)
   have h1 : ({x} : Finset α) ∪ vert x l = vert x l := by
@@ -247,7 +247,8 @@ theorem cota_um (x : α) (l : List α) : #(vert x l) ≤ #(arestasNL x l) + 1 :=
   rw [h1, empty_union, card_empty, card_singleton] at h
   omega
 
-/-- O passo da cadeia: um passeio que parte de um vértice conhecido. -/
+/-- O passo da cadeia: se `#S ≤ #F + 1`, as extremidades das arestas de `F` estão em `S` e
+    `x ∈ S`, então `S ∪ vert x l` e `F ∪ arestasNL x l` satisfazem a mesma cota e o mesmo fecho. -/
 theorem cota_passo {S : Finset α} {F : Finset (Sym2 α)} (hS : #S ≤ #F + 1)
     (hF : Fechado S F) {x : α} (hx : x ∈ S) (l : List α) :
     #(S ∪ vert x l) ≤ #(F ∪ arestasNL x l) + 1 ∧ Fechado (S ∪ vert x l) (F ∪ arestasNL x l) := by
@@ -259,7 +260,8 @@ theorem cota_passo {S : Finset α} {F : Finset (Sym2 α)} (hS : #S ≤ #F + 1)
     · exact mem_union_left _ (hF e he v hv)
     · exact mem_union_right _ (fechado_vert x l e he v hv)
 
-/-- Três passeios, cada um partindo de um vértice já visitado pelos anteriores. -/
+/-- Três passeios, o segundo partindo de um vértice do primeiro e o terceiro de um vértice dos dois
+    anteriores: `#vértices da união ≤ #arestas distintas sem laços da união + 1`. -/
 theorem cota_tres {x₁ x₂ x₃ : α} {l₁ l₂ l₃ : List α} (h₂ : x₂ ∈ vert x₁ l₁)
     (h₃ : x₃ ∈ vert x₁ l₁ ∪ vert x₂ l₂) :
     #(vert x₁ l₁ ∪ vert x₂ l₂ ∪ vert x₃ l₃)
@@ -267,7 +269,8 @@ theorem cota_tres {x₁ x₂ x₃ : α} {l₁ l₂ l₃ : List α} (h₂ : x₂ 
   obtain ⟨a1, a2⟩ := cota_passo (cota_um x₁ l₁) (fechado_vert x₁ l₁) h₂ l₂
   exact (cota_passo a1 a2 h₃ l₃).1
 
-/-- Dois passeios, o segundo partindo de um vértice do primeiro. -/
+/-- Dois passeios, o segundo partindo de um vértice do primeiro:
+    `#vértices da união ≤ #arestas distintas sem laços da união + 1`. -/
 theorem cota_dois {x₁ x₂ : α} {l₁ l₂ : List α} (h₂ : x₂ ∈ vert x₁ l₁) :
     #(vert x₁ l₁ ∪ vert x₂ l₂) ≤ #(arestasNL x₁ l₁ ∪ arestasNL x₂ l₂) + 1 :=
   (cota_passo (cota_um x₁ l₁) (fechado_vert x₁ l₁) h₂ l₂).1
@@ -296,7 +299,7 @@ theorem dois_le_count {L : List (Sym2 α)} (h : ParL L) {e : Sym2 α} (he : e �
   have := List.count_pos_iff.mpr he
   omega
 
-/-- ★★ Numa lista par, cada aresta distinta pesa pelo menos dois. -/
+/-- ★★ Numa lista par, `2 · #arestas distintas ≤ comprimento da lista`. -/
 theorem dois_card_le_length {L : List (Sym2 α)} (h : ParL L) : 2 * #L.toFinset ≤ L.length := by
   rw [← List.sum_toFinset_count_eq_length, mul_comm, ← smul_eq_mul, ← sum_const]
   exact sum_le_sum fun e he => dois_le_count h (List.mem_toFinset.mp he)
@@ -360,7 +363,9 @@ theorem maximo_conta_dois {x : α} {l : List α} (h : ParL (arestas x l))
   rw [sum_const, smul_eq_mul, hs] at this
   omega
 
-/-- ★★★ No caso extremo nenhuma aresta sobra: quem cobre os vértices sem uma aresta não cobre. -/
+/-- ★★★ No caso extremo nenhuma aresta sobra: se o passeio é par, `2·#vértices = comprimento + 2` e
+    `F` está contido nas arestas distintas do passeio menos uma aresta `e₀` dele, então não vale
+    `#vértices ≤ #F + 1`. -/
 theorem sem_aresta_sobrando {x : α} {l : List α} (h : ParL (arestas x l))
     (hm : 2 * #(vert x l) = l.length + 2) {e₀ : Sym2 α} (he₀ : e₀ ∈ arestas x l)
     {F : Finset (Sym2 α)} (hF : F ⊆ (arestas x l).toFinset.erase e₀)
@@ -472,7 +477,7 @@ theorem card_listas (S : Finset α) (n : ℕ) : #(listas S n) = #S ^ n := by
 /-! ## Os passeios de árvore -/
 
 /-- Os passeios de árvore em `S` com raiz `r`: fechados, pares, de comprimento `2k`, com
-    `k + 1` vértices (o máximo permitido pela cota grossa). -/
+    `k + 1` vértices (o máximo que `cota_par` permite a um passeio par de comprimento `2k`). -/
 def arvores (S : Finset α) (r : α) (k : ℕ) : Finset (List α) :=
   (listas S (2 * k)).filter (fun l => fim r l = r ∧ ParL (arestas r l) ∧ #(vert r l) = k + 1)
 
@@ -482,7 +487,9 @@ theorem mem_arvores {S : Finset α} {r : α} {k : ℕ} {l : List α} :
   rw [arvores, mem_filter, mem_listas]
 
 /-- ★★★ O PRIMEIRO RETORNO: todo passeio de árvore de comprimento `2k + 2` é
-    `r → a → (árvore em a, sem r) → a → r → (árvore em r, longe da primeira)`. -/
+    `r → a → T₁ → r → T₂`, com `a ∈ S ∖ {r}`, `T₁` um passeio de árvore em `S ∖ {r}` com raiz `a` e
+    comprimento `2i` (volta a `a`), `T₂` um passeio de árvore em `S ∖ vert(a, T₁)` com raiz `r` e
+    comprimento `2(k − i)`, e `i ≤ k`. -/
 theorem decompoe {S : Finset α} {r : α} {k : ℕ} {l : List α} (hl : l ∈ arvores S r (k + 1)) :
     ∃ a q R, l = a :: (q ++ r :: R) ∧ a ∈ S.erase r ∧ ∃ i ∈ range (k + 1),
       q ∈ arvores (S.erase r) a i ∧ R ∈ arvores (S \ vert a q) r (k - i) := by
@@ -503,7 +510,7 @@ theorem decompoe {S : Finset α} {r : α} {k : ℕ} {l : List α} (hl : l ∈ ar
     rintro (h | h)
     · exact har h.symm
     · exact hu (List.mem_cons_of_mem _ h)
-  -- passo 2: a primeira volta a `r` sai de `a`
+  -- `fim a u = a`
   have hb : fim a u = a := by
     by_contra hb
     obtain ⟨b, hbd⟩ : ∃ b, fim a u = b := ⟨_, rfl⟩
@@ -567,7 +574,7 @@ theorem decompoe {S : Finset α} {r : α} {k : ℕ} {l : List α} (hl : l ∈ ar
             rcases hz with rfl | rfl
             · exact mem_union_left _ (by rw [vert_cons]; exact mem_insert_of_mem hbv)
             · exact mem_union_left _ (mem_vert_self _ _)
-  -- passo 3: as duas metades não se tocam
+  -- `Disjoint (vert a u) (vert r R)`
   have hL : arestas r ((a :: u) ++ r :: R) = s(r, a) :: (arestas a u ++ s(r, a) :: arestas r R) := by
     rw [arestas_append, arestas_cons, arestas_cons, fim_cons, hb, Sym2.eq_swap]
     rfl
@@ -615,7 +622,7 @@ theorem decompoe {S : Finset α} {r : α} {k : ℕ} {l : List α} (hl : l ∈ ar
             simp only [mem_vert, List.mem_append, List.mem_cons, mem_union] at hw ⊢
             tauto
         _ ≤ _ := cota_tres hv1 (mem_union_right _ (hfq ▸ fim_mem_vert v q))
-  -- passo 4: cada metade é um passeio de árvore
+  -- `u ∈ arvores (S.erase r) a i`, `R ∈ arvores (S \ vert a u) r (k - i)`
   have hparu : ParL (arestas a u) := by
     intro e he
     have hv := Sym2.out_fst_mem e
@@ -721,7 +728,7 @@ theorem desc_succ' (n k : ℕ) : n.descFactorial (k + 1) = n * (n - 1).descFacto
   rw [add_comm, desc_add, Nat.descFactorial_one]
 
 /-- ★★★★ OS PASSEIOS DE ÁRVORE SÃO CONTADOS PELOS NÚMEROS DE CATALAN:
-    `#árvores(S, r, k) = C_k · (|S| − 1)(|S| − 2)⋯(|S| − k)`. -/
+    `#árvores(S, r, k) = C_k · (|S| − 1)(|S| − 2)⋯(|S| − k)`, para `r ∈ S`. -/
 theorem card_arvores (k : ℕ) : ∀ (S : Finset α) (r : α), r ∈ S →
     #(arvores S r k) = catalan k * (#S - 1).descFactorial k := by
   induction k using Nat.strong_induction_on with
@@ -798,16 +805,16 @@ theorem card_arvores (k : ℕ) : ∀ (S : Finset α) (r : α), r ∈ S →
     rw [h]
     ring
 
-/-- Somando sobre as raízes: `∑_r #árvores(r, k) = C_k · N(N − 1)⋯(N − k)`. -/
+/-- Somando sobre as raízes: `∑_r #árvores(α, r, k) = C_k · N(N − 1)⋯(N − k)`, com `N = |α|`. -/
 theorem card_arvores_total [Fintype α] (k : ℕ) :
     ∑ r : α, #(arvores univ r k) = catalan k * (Fintype.card α).descFactorial (k + 1) := by
   rw [sum_congr rfl fun r _ => card_arvores k univ r (mem_univ r), sum_const, card_univ,
     smul_eq_mul, desc_succ']
   ring
 
-/-! ## Poucos vértices: a cota polinomial do resto -/
+/-! ## Poucos vértices: a cota do resto, polinomial em `|S|` de grau `t` -/
 
-/-- ★★ Listas de comprimento `n` com no máximo `t` valores distintos:
+/-- ★★ Listas de comprimento `n` com entradas em `S` e no máximo `t` valores distintos:
     no máximo `(t + 1)ⁿ (|S| + 1)ᵗ` delas. -/
 theorem card_poucos (S : Finset α) (n : ℕ) : ∀ t : ℕ,
     #((listas S n).filter fun l => #l.toFinset ≤ t) ≤ (t + 1) ^ n * (#S + 1) ^ t := by
@@ -898,7 +905,7 @@ theorem card_filtro_produto {β : Type*} (s : Finset β) (L : Finset (List α))
   rw [card_filter, sum_product]
   exact sum_congr rfl fun r _ => (card_filter _ _).symm
 
-/-! ## A covariância: dois passeios só se correlacionam se partilham uma aresta -/
+/-! ## Concatenação par sem as duas partes pares: as listas partilham uma aresta -/
 
 theorem partilha_aresta {L₁ L₂ : List (Sym2 α)} (hp : ParL (L₁ ++ L₂))
     (hn : ¬ (ParL L₁ ∧ ParL L₂)) : ∃ e ∈ L₁, e ∈ L₂ := by
@@ -914,8 +921,8 @@ theorem partilha_aresta {L₁ L₂ : List (Sym2 α)} (hp : ParL (L₁ ++ L₂))
     have := hp e (List.mem_append_right _ he)
     rwa [List.count_append, List.count_eq_zero_of_not_mem h', zero_add] at this
 
-/-- ★★★ Dois passeios fechados que se correlacionam (a união é par mas não as duas partes)
-    visitam juntos no máximo `(m₁ + m₂)/2 + 1` vértices. -/
+/-- ★★★ Dois passeios, o segundo fechado, cuja concatenação de arestas é par sem que as duas partes
+    o sejam, visitam juntos no máximo `(m₁ + m₂)/2 + 1` vértices. -/
 theorem cota_covariancia {r₁ r₂ : α} {l₁ l₂ : List α} (hf₂ : fim r₂ l₂ = r₂)
     (hp : ParL (arestas r₁ l₁ ++ arestas r₂ l₂))
     (hn : ¬ (ParL (arestas r₁ l₁) ∧ ParL (arestas r₂ l₂))) :
@@ -986,7 +993,8 @@ theorem card_poucos_passeios (m t : ℕ) :
     simp only [List.cons.injEq] at h
     exact Prod.ext h.1 h.2
 
-/-- O número de passeios fechados pares de comprimento `m` (é `E tr(Xᵐ)` para sinais ±1). -/
+/-- O número de passeios fechados pares de comprimento `m` (é `E tr(Xᵐ)`, `AMatrizDeSinais.esp_traco`, para `X` simétrica de sinais ±1 independentes e
+    uniformes, diagonal inclusive, sem normalização). -/
 def numPares (m : ℕ) : ℕ := #((fechados (α := α) m).filter fun w => ParL (arestas w.1 w.2))
 
 /-- ★★★ Os momentos ímpares: não há passeio fechado par de comprimento ímpar. -/
@@ -1048,7 +1056,8 @@ theorem numPares_par (k : ℕ) :
   unfold numPares
   constructor <;> omega
 
-/-- ★★★ OS PARES CORRELACIONADOS SÃO POUCOS: no máximo `(m+2)^{2m+2} (N+1)^{m+1}`. -/
+/-- ★★★ Os pares `(w₁, w₂)` de passeios fechados de comprimento `m` cuja concatenação de arestas é
+    par sem que as duas partes o sejam são no máximo `(m+2)^{2m+2} (N+1)^{m+1}`, com `N = |α|`. -/
 theorem card_pares_ligados (m : ℕ) :
     #(((fechados (α := α) m) ×ˢ (fechados (α := α) m)).filter fun w =>
         ParL (arestas w.1.1 w.1.2 ++ arestas w.2.1 w.2.2) ∧

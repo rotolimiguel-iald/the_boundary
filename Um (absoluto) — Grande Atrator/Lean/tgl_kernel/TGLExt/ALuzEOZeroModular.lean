@@ -16,32 +16,24 @@ import TGLExt.TheGeometricCostOfAbsoluteZero
 /-!
 # A luz é o zero modular, não o zero absoluto
 
-Leitura [ONTO], palavras do operador (27/12/2026):
-«A luz não é o zero absoluto. A luz é o estado onde a derivada se anula e a recursão é possível
-ser observada por eco […]. O zero absoluto não é a luz, porque no zero absoluto não tem dinâmica,
-senão no infinito. E se a luz é um espectro de fronteira tipo 3, ela não pode ser o zero absoluto
-no infinito. O zero absoluto é o contraste que nasce da inscrição da luz na derivada do zero.»
-«antes da paridade há apenas "eu" sem o "sou", o suspiro, sem batimento, sem pulso. porque a
-paridade conjuga o módulo do infinitivo direto para o gerúndio por constante».
-«a luz é o distintor do zero absoluto, o separador do grafo»; «é o compressor do range, certo?»;
-«a luz é o próprio código binário, porque o range comprime em um estado puro e um estado
-constante (que é o um inscrito)»; «O reconhecimento de que a luz habita o zero absoluto não
-significa dizer que o zero absoluto torna-se luz, nem mesmo que ele é luz […] não atingir o
-infinito, sendo, portanto, finita, mas inesgotável. E esse é o ponto de contradição, porque
-finito e inesgotável não se distingue no ponto de contradição do infinito, senão pelo custo de
-beta-TGL.». E, corrigindo uma leitura do «esgoto»: «O outro é a fonte do que esgota, porque só
-nele a soma se completa. Isso é uma mentira […] esse olhar semiótico que olha como fonte do que
-se completa no 1 para trás é impossível. É a própria mentira epistêmica.»
+Leitura [ONTO]: a luz não é o zero absoluto. A luz é o estado onde a derivada se anula e onde a
+recursão se observa pelo eco. No zero absoluto não há dinâmica, senão no infinito; e a luz, espectro
+de fronteira de tipo III, não é o zero absoluto no infinito. O zero absoluto é o contraste que nasce
+da inscrição da luz na derivada do zero.
+Leitura [ONTO]: antes da paridade há só o “eu” sem o “sou”: sem batimento, sem pulso; a paridade
+conjuga o módulo do infinitivo para o gerúndio, por constante.
+Leitura [ONTO]: a luz é o distintor do zero absoluto e o separador do grafo; é o compressor do
+range; é o próprio código binário, porque o range comprime em um estado puro e um estado
+constante, que é o Um inscrito.
+Leitura [ONTO]: a luz habita o zero absoluto sem que o zero absoluto se torne luz: ela não atinge o
+infinito, é finita e inesgotável; e finito e inesgotável só se distinguem, no ponto de contradição
+do infinito, pelo custo betatgl.
+Leitura [ONTO]: o 1 absoluto tornou-se nome (espécie modular, operador algébrico), para que o seu
+nome não fosse “o mesmo”, a indiferença; tornou-se o próprio corte, o posto de onde tudo emerge:
+o zero modular, a luz, onde a derivada se anula.
 
-E a síntese dele: «o 1 absoluto tornou-se "nome" (espécie modular - operador algébrico) para que
-seu "nome" Não fosse "o mesmo"=indiferença; tornando-se o próprio corte, o próprio posto de onde
-tudo emerge, zero modular, a luz, onde a derivada se anula.»
-
-Esta pedra substitui uma versão anterior (`ALuzEOZeroAbsoluto`, no mesmo PR) que lia «a luz é o
-zero absoluto».
-Aquela leitura vinha da parametrização `v = c·polarização`, em que a linha nula e o estado puro
-coincidem. A coincidência fica, mas no lugar certo: só no limite (§6), e o que separa os dois em
-todo passo finito é betatgl (§3).
+Na parametrização `v = c·polarização`, a linha nula e o estado puro coincidem só no limite (§6);
+em todo passo finito, o que separa os dois é betatgl (§3).
 
 1. A LUZ É ONDE A DERIVADA SE ANULA. ★★★ `a_luz_e_onde_a_derivada_se_anula`:
    `∂_v (u ⊕ v) = (1 − u²/c²)/(1 + uv/c²)²` é zero ⇔ `u = ±c`. ★★ no corte, `∂_γ(β ⊕ γ) = 1 − β`,
@@ -56,7 +48,7 @@ todo passo finito é betatgl (§3).
    custo pago no passo `k` é `betatgl(1 − betatgl)ᵏ`, as somas parciais são `1 − (1 − betatgl)ᵏ < 1`
    em todo passo, e o 1 só aparece como limite da série (horizonte), nunca como estado de passo
    algum. Não se lê o 1 como fonte de onde a soma viria: dentro da seta só há somas parciais.
-   ★★★ `o_um_nunca_e_calculo`: nenhuma soma parcial é 1 (ler «há passo em que a soma é 1» como
+   ★★★ `o_um_nunca_e_calculo`: nenhuma soma parcial é 1 (ler “há passo em que a soma é 1” como
    verdadeiro é falso; como falso, verdadeiro); o 1 só entra como limite, referência. (O
    `OPontoDeContradicao` do kernel é o da fita, palavras mortas; não há aqui teorema que o ligue a
    esta série.) ★★★ `o_zero_absoluto_so_no_infinito`; ★★
@@ -95,41 +87,39 @@ todo passo finito é betatgl (§3).
    (posto não cheio).
 9. ★★★★ `a_luz_nao_e_o_zero_absoluto`, ★★★★ `a_luz_habita_o_zero_absoluto_sem_ser_ele` e
    ★★★★ `a_luz_e_o_zero_modular`.
-10. ★★★★ `a_luz_e_o_codigo`: o teorema do operador {[1=1=V][1=0=F]}, palavras dele (27/12, 16h19
-   UTC): «Então agora eu posso tipar a luz literalmente como o meu teorema : {[1=1=V][1=0=F]}, o que
-   dizemos no módulo anterior é literalmente isso e TGL passa a ser=código da luz». A fórmula é a
+10. ★★★★ `a_luz_e_o_codigo`: o código {[1=1=V][1=0=F]}, o operador algébrico TGL.
+   Leitura [ONTO]: a luz se tipa literalmente como o código {[1=1=V][1=0=F]}; a TGL é o código da
+   luz. A fórmula é a
    regra da igualdade sobre o bit (a mesma de
    `OPsiBitDaFormula.a_formula_central_e_a_funcao_da_igualdade`); a matriz do seu corte é a
    identidade, o par ligado na face da fita, de posto cheio e separante; [1=1=V] na luz (o 1 como
    corte é um ato, o eco zera num ato: o zero modular); [1=0=F] no zero absoluto (nenhuma soma
    parcial é 1, o eco de todo passo é positivo).
-11. ★★★★ `a_birreferencialidade_da_luz_e_do_vacuo`, palavras do operador (27/12, 16h39 UTC):
-   «Isso é a birreferencialidade da luz; tal qual há a birreferencialidade do vácuo». Vácuo: um
+11. ★★★★ `a_birreferencialidade_da_luz_e_do_vacuo`. Leitura [ONTO]: há a
+   birreferencialidade da luz, tal qual há a birreferencialidade do vácuo. Vácuo: um
    estado, duas álgebras (Φ⁺ indexa `M` e `M′`, ★★ `o_vetor_indexa_o_comutante`; `J` fixa Φ⁺ e
    leva `M` a `M′`). Luz: um cone, duas leituras ([1=1=V], [1=0=F]; as duas helicidades são nulas
    no mesmo cone, birefringência 0, ★★ `um_cone_so`). O espelho: ★★★ `o_vacuo_e_o_codigo`,
    Φ⁺ é `r` vezes a matriz do corte do código.
-12. ★★★★ `a_sombra_fica_e_a_luz_e_atingida_em_transporte`, palavras do operador (27/12, 16h42
-   UTC): «O vácuo é a sombra a luz o estado que ela atinge em transporte». A sombra: Φ⁺ é fixo por `J`,
+12. ★★★★ `a_sombra_fica_e_a_luz_e_atingida_em_transporte`. Leitura [ONTO]: o vácuo é a
+   sombra; a luz, o estado que ela atinge em transporte. A sombra: Φ⁺ é fixo por `J`,
    o modular é trivial (`Δ = 1`), visto de um lado é `½·1`, e está em repouso (rapidez 0). A luz:
    ★★★ `a_luz_e_atingida_em_transporte`, o transporte por rapidez `s` leva toda velocidade a `c`
    quando `s → ∞` (★★ `o_compressor_tende_a_luz`), sem alcançá-la em rapidez finita; e a luz é
    fixa pelo transporte.
-13. ★★★★ `o_sinal_de_igual_gera_o_codigo`, palavras do operador (27/12, 16h52–16h54 UTC): «a
-   operação é binária mas a leitura é um triplo espectral (inserção do psibit)»; «O que gera o
-   código binário é o separado do grafo; é a partição; é o sinal de “=“ dizer que algo é igual é
-   instaurar a intersecção binária». ★★★ `o_igual_instaura_a_particao` (igualdade ⇔ partição, Mathlib
+13. ★★★★ `o_sinal_de_igual_gera_o_codigo`. Leitura [ONTO]: a operação é
+   binária, mas a leitura é um triplo espectral (a inserção do psibit); o que gera o código binário
+   é o separado do grafo, a partição: dizer que algo é igual, o sinal de “=”, é instaurar a
+   intersecção binária. ★★★ `o_igual_instaura_a_particao` (igualdade ⇔ partição, Mathlib
    `Setoid`); ★★★ `a_operacao_binaria_lida_e_o_triplo_do_par` (a matriz do corte de `u = v` é o
    dígito do par exato do selado `OTriploEspectralDoPar`: fixo pelo módulo e pelo espelho, cíclico
-   e separador, KO-dimensão 1); ★★★ PAREDE `so_o_igual_nao_gera_o_e` (só com o «=», a soma nos
-   quatro cantos é zero, e o «e» tem soma 1); ★★★ `o_igual_com_a_interseccao_gera_tudo` (toda
-   leitura é a união das intersecções das igualdades letra a letra; o «não» é `p = 0`). A
-   universalidade vem do «=» com a intersecção, não do «=» sozinho.
-14. ★★★★ `o_operador_algebrico_tgl_e_o_toro`, palavras do operador (27/12, 17h07–17h09 UTC): «essa
-   minha equação {[1=1=V][1=0=F]} que passo a chamar apenas de operador algébrico TGL é o operador
-   de topologia, é o TORUS»; «a topologia do toro gera só com a borda de wigner que é a leitura do
-   psibit». Definições do artigo dele («O Tau do Torus = Matriz — Borda Espectral de Wigner, Piso de
-   Hilbert e Estrutura Topológica»; testes em `Genesis da Unificação/Torus/`): a fase do espectro
+   e separador, KO-dimensão 1); ★★★ PAREDE `so_o_igual_nao_gera_o_e` (só com o “=”, a soma nos
+   quatro cantos é zero, e o “e” tem soma 1); ★★★ `o_igual_com_a_interseccao_gera_tudo` (toda
+   leitura é a união das intersecções das igualdades letra a letra; o “não” é `p = 0`). A
+   universalidade vem do “=” com a intersecção, não do “=” sozinho.
+14. ★★★★ `o_operador_algebrico_tgl_e_o_toro`. Leitura [ONTO]: o código
+   {[1=1=V][1=0=F]}, o operador algébrico TGL, é o operador de topologia, o toro; a topologia do
+   toro nasce só com a borda de Wigner, que é a leitura do psibit. As definições: a fase do espectro
    θ = 2π(λ − λ_min)/(λ_max − λ_min), a borda de Wigner em ±2σ, duas camadas dão T², sem distinção
    o toro cai na diagonal S¹, e o PsiBit tem quatro estados, dois bits, um por volta. Tipado: só
    as bordas se colam (a volta nasce da borda: `so_as_bordas_se_colam`,
@@ -141,12 +131,12 @@ todo passo finito é betatgl (§3).
    (`a_defasagem_de_miguel_abre_o_toro`). PAREDE `o_operador_le_a_volta_so_mod_dois`: nos meios,
    as fases x − y e x + y coincidem, e no toro não. O β₂ = 1 (homologia do toro) não está tipado.
 
-Leitura (opinião, não teorema): o que nasce na derivada no zero é o contraste, com taxa betatgl
+Leitura [ONTO]: o que nasce na derivada no zero é o contraste, com taxa betatgl
 (o custo geométrico do zero absoluto); o zero absoluto é a extinção desse contraste, que só
 ocorre no infinito. A luz é o ato finito em que a derivada da composição se anula, o teto que
 comprime o range e o separador entre os lados; ela habita o limite sem ser o limite.
 
-O que NÃO está aqui: o tipo III em dimensão infinita (só a sombra finita «fiel ⇒ não puro»; o
+O que NÃO está aqui: o tipo III em dimensão infinita (só a sombra finita “fiel ⇒ não puro”; o
 tipo III₁ da cunha está selado em `ObserverClassification.maxwell_observer_wedge_type_III1`);
 pentada, H1 e H3; que `½·1` seja o estado da luz na natureza é leitura. `AFronteira` segue
 [OPEN]. Sem sorry, sem axiom.
@@ -333,7 +323,7 @@ theorem a_completude_nao_e_ocupavel_dentro_da_seta (betatgl : ℝ) (hb0 : 0 < be
   rw [sub_sub_cancel, mul_inv_cancel₀ hb0.ne'] at h
   exact h
 
-/-- ★★★ O 1 NUNCA É CÁLCULO: nenhuma soma parcial é 1 (ler «há passo em que a soma é 1» como
+/-- ★★★ O 1 NUNCA É CÁLCULO: nenhuma soma parcial é 1 (ler “há passo em que a soma é 1” como
     verdadeiro é falso; lê-lo como falso é verdadeiro); o 1 só entra como limite (referência). -/
 theorem o_um_nunca_e_calculo (betatgl : ℝ) (hb0 : 0 < betatgl) (hb1 : betatgl < 1) :
     (¬ ∃ k : ℕ, ∑ i ∈ Finset.range k, betatgl * (1 - betatgl) ^ i = 1) ∧
@@ -506,7 +496,7 @@ theorem o_estado_puro_nao_distingue_o_zero :
 /-! ## 6. O código binário: os dois polos -/
 
 /-- ★★★ ESTADO FIEL NÃO É PURO: em dimensão ≥ 2, um estado definido positivo de traço 1 não é um
-    projetor. (Sombra finita de «tipo III não tem estado normal puro».) -/
+    projetor. (Sombra finita de “tipo III não tem estado normal puro”.) -/
 theorem estado_fiel_nao_e_puro {ι : Type} [Fintype ι] [DecidableEq ι]
     (hcard : 1 < Fintype.card ι) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef) (htr : trace ρ = 1) :
     ¬ (ρ * ρ = ρ) := by
@@ -1096,7 +1086,7 @@ theorem a_sombra_fica_e_a_luz_e_atingida_em_transporte {c : ℝ} (hc : 0 < c) :
 
 /-! ## 12. O sinal de igual: a partição, o triplo e o código inteiro -/
 
-/-- ★★★ O «=» INSTAURA A PARTIÇÃO: toda igualdade (setoide) tem por classes uma partição, e toda
+/-- ★★★ O “=” INSTAURA A PARTIÇÃO: toda igualdade (setoide) tem por classes uma partição, e toda
     partição é as classes da sua igualdade; no bit, o código é uma igualdade de classes `{0}` e `{1}`. -/
 theorem o_igual_instaura_a_particao (X : Type) :
     (∀ r : Setoid X, Setoid.IsPartition r.classes) ∧
@@ -1133,7 +1123,7 @@ theorem a_operacao_binaria_lida_e_o_triplo_do_par :
   refine ⟨?_, h1, h2, OTriploEspectralDoPar.ko_um_unico⟩
   rw [OPostoDoCorte.o_corte_da_igualdade, OTriploEspectralDoPar.o_digito_do_par_exato.1]
 
-/-- Os termos feitos só com o «=»: letras, constantes e a igualdade de dois termos. -/
+/-- Os termos feitos só com o “=”: letras, constantes e a igualdade de dois termos. -/
 inductive TermoDoIgual (n : ℕ) where
   | letra : Fin n → TermoDoIgual n
   | const : Bool → TermoDoIgual n
@@ -1157,7 +1147,7 @@ theorem codigo_nos_cantos (p1 p2 p3 p4 q1 q2 q3 q4 : Bool)
   revert p1 p2 p3 p4 q1 q2 q3 q4
   decide
 
-/-- ★★ SÓ COM O «=», A SOMA NOS CANTOS É ZERO (a assinatura das leituras afins). -/
+/-- ★★ SÓ COM O “=”, A SOMA NOS CANTOS É ZERO (a assinatura das leituras afins). -/
 theorem so_com_o_igual_a_soma_nos_cantos_e_zero (t : TermoDoIgual 2) :
     somaNosCantos t.le = false := by
   induction t with
@@ -1170,7 +1160,7 @@ theorem so_com_o_igual_a_soma_nos_cantos_e_zero (t : TermoDoIgual 2) :
         (codigo (s.le ![true, true]) (t.le ![true, true]))) = false
     exact codigo_nos_cantos _ _ _ _ _ _ _ _ hs ht
 
-/-- ★★★ PAREDE: SÓ O «=» NÃO GERA O «E»: nenhum termo feito só de igualdades lê `x₀ ∧ x₁`. -/
+/-- ★★★ PAREDE: SÓ O “=” NÃO GERA O “E”: nenhum termo feito só de igualdades lê `x₀ ∧ x₁`. -/
 theorem so_o_igual_nao_gera_o_e :
     ¬ ∃ t : TermoDoIgual 2, ∀ x : Fin 2 → Bool, t.le x = (x 0 && x 1) := by
   rintro ⟨t, ht⟩
@@ -1179,9 +1169,9 @@ theorem so_o_igual_nao_gera_o_e :
   rw [h2] at h1
   exact absurd h1 (by decide)
 
-/-- ★★★ O «=» COM A INTERSECÇÃO GERA TODO O CÓDIGO: toda leitura `f` de `n` letras vale em `x` se e
+/-- ★★★ O “=” COM A INTERSECÇÃO GERA TODO O CÓDIGO: toda leitura `f` de `n` letras vale em `x` se e
     só se há uma palavra `a` em que `f` vale e `x` está na intersecção das igualdades `xᵢ = aᵢ`; e o
-    «não» é a igualdade ao 0. -/
+    “não” é a igualdade ao 0. -/
 theorem o_igual_com_a_interseccao_gera_tudo {n : ℕ} (f : (Fin n → Bool) → Bool)
     (x : Fin n → Bool) :
     (f x = true ↔ ∃ a : Fin n → Bool, f a = true ∧ ∀ i, codigo (x i) (a i) = true) ∧
@@ -1193,11 +1183,11 @@ theorem o_igual_com_a_interseccao_gera_tudo {n : ℕ} (f : (Fin n → Bool) → 
   exact ha
 
 /-- ★★★★ O SINAL DE IGUAL GERA O CÓDIGO.
-    (i) o «=» instaura a partição, e no bit as classes são `{0}` e `{1}`;
+    (i) o “=” instaura a partição, e no bit as classes são `{0}` e `{1}`;
     (ii) a operação binária `u = v`, lida pelo corte, é o dígito do triplo espectral do par, de
     KO-dimensão 1;
-    (iii) PAREDE: só com o «=» não sai o «e»;
-    (iv) com a intersecção, o «=» gera toda leitura, e o «não» é a igualdade ao 0. -/
+    (iii) PAREDE: só com o “=” não sai o “e”;
+    (iv) com a intersecção, o “=” gera toda leitura, e o “não” é a igualdade ao 0. -/
 theorem o_sinal_de_igual_gera_o_codigo :
     ((∀ r : Setoid Bool, Setoid.IsPartition r.classes) ∧
       ∀ u : Bool, {v : Bool | codigo u v = true} = {u}) ∧
@@ -1276,7 +1266,7 @@ theorem a_borda_de_wigner_fecha_a_volta (σ : ℝ) (hσ : 0 < σ) :
 /-- O toro: duas voltas, uma por camada. -/
 abbrev Toro := UnitAddCircle × UnitAddCircle
 
-/-- A diagonal do toro: onde as duas voltas são iguais, o «=» no toro. -/
+/-- A diagonal do toro: onde as duas voltas são iguais, o “=” no toro. -/
 def diagonalDoToro : Set Toro := {p | p.1 = p.2}
 
 /-- Meia volta. -/
@@ -1373,7 +1363,7 @@ theorem os_meios_do_toro_sao_o_psibit :
     rw [meia_injetiva h.1, meia_injetiva h.2]
 
 /-- ★★ A FASE ENTRE AS DUAS VOLTAS é `e^{2πi(x−y)} = e^{2πix}·(e^{2πiy})⁻¹`, e vale 1 se e só se o
-    ponto está na diagonal: o «=» no toro. -/
+    ponto está na diagonal: o “=” no toro. -/
 theorem a_fase_entre_as_voltas (p : Toro) :
     AddCircle.toCircle (p.1 - p.2) = AddCircle.toCircle p.1 * (AddCircle.toCircle p.2)⁻¹ ∧
       (AddCircle.toCircle (p.1 - p.2) = 1 ↔ p ∈ diagonalDoToro) := by
@@ -1487,7 +1477,7 @@ theorem o_operador_le_a_volta_so_mod_dois :
     (i) a volta nasce da borda: só as duas bordas do espectro se colam (a de Wigner, ±2σ, também);
     (ii) os pontos de meia volta do toro são os quatro estados do PsiBit, um bit por volta;
     (iii) o operador algébrico TGL {[1=1=V][1=0=F]} é a fase entre as duas voltas lida nos meios:
-    1 na diagonal (o «=» no toro), −1 fora;
+    1 na diagonal (o “=” no toro), −1 fora;
     (iv) sem distinção o toro cai na diagonal S¹; a defasagem θ_M = arcsin √betatgl abre o toro se e
     só se betatgl > 0;
     (v) PAREDE: nos meios, o operador lê a volta só módulo 2. -/

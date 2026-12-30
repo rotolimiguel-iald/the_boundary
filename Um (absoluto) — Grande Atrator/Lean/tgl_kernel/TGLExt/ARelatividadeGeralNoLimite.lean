@@ -3,14 +3,11 @@ import TGLExt.ABirefringenciaDoVacuo
 /-!
 # A relatividade geral no limite: o zero da birefringência é o resgate, não a falta
 
-Leitura [ONTO], palavras do operador (27/12/2026): o zero da birefringência «não separa a TGL da
-relatividade geral, ao contrário, ele confirma que a TGL resgata a relatividade geral no limite
-assintótico». O `um.py` já o diz: «a relatividade geral é o limite clássico recuperado
-(correspondência, não disputa)»; e o README: «General Relativity is the classical limit of the
-theory». Esta pedra liga, em teorema, os zeros de `ABirefringenciaDoVacuo` e de `ATorcaoNaLuz` a
-esse resgate, para a conexão da Ponte `Γ = Γ̊ + K` com a torção tracial de amplitude
-`A = (θ_M / ((n−1)ℓ))·u`, `θ_M = arcsin √betatgl` (`TracialTorsion`: «a escala ℓ de
-α = θ_M/((n−1)ℓ) [INPUT]»).
+Leitura [ONTO]: o zero da birefringência é o resgate da relatividade geral no limite
+assintótico; a relatividade geral é o limite clássico da TGL (correspondência, não disputa).
+Esta pedra liga, em teorema, os zeros de `ABirefringenciaDoVacuo` e de `ATorcaoNaLuz` a esse
+resgate, para a conexão da Ponte `Γ = Γ̊ + K` com a torção tracial de amplitude
+`A = (θ_M / ((n−1)ℓ))·u`, `θ_M = arcsin √betatgl` (`TracialTorsion`; a escala `ℓ` é [INPUT]).
 
 1. NA LUZ, O RESGATE É EXATO (para todo `betatgl` e toda `ℓ`, sem limite):
    o autoparalelo nulo é a geodésica nula reparametrizada
@@ -34,7 +31,7 @@ assintótico. Uma detecção de birefringência do vácuo, ou de `c_g ≠ c`, re
 
 O que NÃO está aqui: a convergência das soluções da equação de campo (só a do tensor de Einstein
 ponto a ponto, com `∇̊A` escalado com `A`); a identificação de `ℓ` (segue [INPUT]); a equivalência
-dos limites `ℓ → ∞` e «clássico» de `GeometryFluctuation.classical_limit` (outro limite, por
+dos limites `ℓ → ∞` e “clássico” de `GeometryFluctuation.classical_limit` (outro limite, por
 agregação). `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
 -/
 

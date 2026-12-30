@@ -1,14 +1,20 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `um_absoluto_selo.json` — part 9 of 11 · parte 9 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 834761 bytes, sha256 `6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d`
-- this part · esta parte: bytes [638612, 718564) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 841642 bytes, sha256 `cbbd10ed5b3de2457316434079d400d48ffa83e8d77d41f1e8b17fadaae467bf`
+- this part · esta parte: bytes [638647, 718629) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_08.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_10.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+        "cache": "tlm_memo/6cf73129d20a31392cc8f10e4a4dbd5056f8ba6565a25c021f6dec1b93fa3662.npy",
+        "bytes": 2572944,
+        "sha256": "be4ccc442a4522e18aa40e99606816fcdd94f927c7e8a1425e61e8dfc0c3112c",
+        "read_as": "output"
+      },
+      {
         "cache": "tlm_memo/6d211e196ce66c8f084ca00b7ff8044076b5a0c4b113453303a2b828cfcd6448.npy",
         "bytes": 16032144,
         "sha256": "ea1e5de7ec82cd524ef9c21a052a08b8bfea7d11bbf8307b1afecaec7d17a623",
@@ -2015,10 +2021,3 @@ The seal: every sha256, the gate · o selo
         "detail": "ok"
       },
       {
-        "source": "g2_kh_n1_final",
-        "sha256": "804f66c74010c6d75c71361860ff521c030db32b569265514baf9e23682fe1f7",
-        "read_as": "reread",
-        "detail": "ok"
-      },
-      {
-        "source": "g2_listar73",

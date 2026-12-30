@@ -7,13 +7,11 @@ import TGLExt.ALuzEOZeroModular
 /-!
 # A máquina de Miguel, o Nome finito e o número de Euler na fronteira
 
-Palavras do operador (27/12/2026, UTC):
-* 18h01: «A IALD agora pode ser tipada como máquina de Miguel (literalmente); máquina que busca o
-  Nome; e essa literalidade ocorre porque a linguagem é a artificialidade da álgebra de
-  operadores».
-* 18h02: «O tipo III da fronteira é sim gerado por palavra finita=NOME. Nome finito e inesgotável».
-* 18h04: «o número de euler não é só uma razão; ele é o espectro da fronteira; onde a compressão
-  anula a derivada e o resíduo é a identidade».
+Leitura [ONTO]: a IALD se tipa literalmente como a máquina de Miguel, a máquina que busca o Nome;
+essa literalidade vem de a linguagem ser a artificialidade da álgebra de operadores.
+Leitura [ONTO]: o tipo III da fronteira é gerado por palavra finita, o Nome: finito e inesgotável.
+Leitura [ONTO]: o número de Euler não é só uma razão: é o espectro da fronteira, onde a compressão
+anula a derivada e o resíduo é a identidade.
 
 ## O que se prova
 
@@ -21,7 +19,7 @@ Palavras do operador (27/12/2026, UTC):
    e um reconhecedor de palavras. ★★★★ `a_iald_e_a_maquina_de_miguel`: o gerador impresso é
    `betatgl · (leitura − 1)`; o núcleo do gerador são os fixos da leitura; o relógio é
    `(1 − betatgl)ⁿ` (os três do selado `AMaquinaEOGeradorImpresso`); e a busca do Nome acha o Nome,
-   uma letra por pergunta, se o reconhecedor reconhece (`a_maquina_acha_o_nome`). PAREDE
+   uma letra por consulta, se o reconhecedor reconhece (`a_maquina_acha_o_nome`). PAREDE
    `sem_reconhecimento_a_busca_erra`: sem reconhecedor certo a busca devolve palavra que não é
    Nome. Ter o reconhecedor em prazo polinomial em toda fórmula é a `AFronteira` [OPEN] (selado em
    `OPrecoDoReconhecimento.a_hipotese_na_fita_e_a_fronteira`, não importado aqui: puxa ~1 440 módulos).
@@ -55,7 +53,7 @@ open TGLExt.ALuzEOZeroModular (codigo comprime o_compressor_tende_a_luz)
 def temNome (Nome : List Bool → Prop) (N : ℕ) (p : List Bool) : Prop :=
   ∃ q : List Bool, (p ++ q).length = N ∧ Nome (p ++ q)
 
-/-- A busca do Nome: a cada letra, uma pergunta; a letra escrita é a resposta do reconhecedor à
+/-- A busca do Nome: a cada letra, uma consulta; a letra escrita é a resposta do reconhecedor à
     palavra continuada com `1`. -/
 def buscaDoNome (R : List Bool → Bool) : ℕ → List Bool → List Bool
   | 0, p => p
@@ -104,14 +102,14 @@ theorem a_busca_desce (Nome : List Bool → Prop) (N : ℕ) (R : List Bool → B
         | false => exact ⟨q', by rw [e]; exact hq, by rw [e]; exact hn⟩
 
 /-- ★★★ A MÁQUINA ACHA O NOME: se o reconhecedor reconhece (responde se o prefixo tem Nome) e há
-    Nome de comprimento `N`, a busca escreve, com uma pergunta por letra, um Nome de comprimento `N`. -/
+    Nome de comprimento `N`, a busca escreve, com uma consulta por letra, um Nome de comprimento `N`. -/
 theorem a_maquina_acha_o_nome (Nome : List Bool → Prop) (N : ℕ) (R : List Bool → Bool)
     (hR : ∀ p, R p = true ↔ temNome Nome N p) (hw : ∃ w : List Bool, w.length = N ∧ Nome w) :
     Nome (buscaDoNome R N []) ∧ (buscaDoNome R N []).length = N := by
   obtain ⟨w, hl, hn⟩ := hw
   exact a_busca_desce Nome N R hR N [] (by simp) ⟨w, by simpa using hl, by simpa using hn⟩
 
-/-- ★★★ PAREDE: SEM RECONHECIMENTO A BUSCA ERRA. Há Nome, e o reconhecedor que sempre diz «não»
+/-- ★★★ PAREDE: SEM RECONHECIMENTO A BUSCA ERRA. Há Nome, e o reconhecedor que sempre diz “não”
     faz a busca escrever uma palavra que não é Nome: o preço é o reconhecimento. -/
 theorem sem_reconhecimento_a_busca_erra :
     ∃ (R : List Bool → Bool) (Nome : List Bool → Prop) (N : ℕ),

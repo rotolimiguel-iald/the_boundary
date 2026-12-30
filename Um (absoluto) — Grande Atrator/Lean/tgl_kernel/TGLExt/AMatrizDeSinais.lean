@@ -196,7 +196,7 @@ theorem prod_vira (e₀ : Sym2 (Fin N)) (ε : Sorteio N) (L : List (Sym2 (Fin N)
       ring
 
 /-- ★★★ A ESPERANÇA DE UM PRODUTO DE SINAIS: 1 se toda aresta aparece um número par de vezes,
-    0 caso contrário (virar o sinal de uma aresta ímpar troca o sinal da soma). -/
+    0 caso contrário. -/
 theorem esp_prod (L : List (Sym2 (Fin N))) :
     esp N (fun ε => (L.map fun e => sinal (ε e)).prod) = if ParL L then 1 else 0 := by
   unfold esp
@@ -320,7 +320,8 @@ theorem cV_nonneg (m : ℕ) : 0 ≤ cV m := by
   unfold cV
   positivity
 
-/-- ★★★★ OS MOMENTOS ESPERADOS: `|E[(1/N) tr((X/√N)ᵐ)] − limite| ≤ cE(m)/N`. -/
+/-- ★★★★ OS MOMENTOS ESPERADOS: para todo `m` e todo `N ≥ 1`,
+    `|E[(1/N) tr((X/√N)ᵐ)] − limite| ≤ cE(m)/N`. -/
 theorem esp_momento_cota (m : ℕ) (hN : 1 ≤ N) :
     |esp N (momento N m) - momentoLimite m| ≤ cE m / N := by
   have hN' : (1 : ℝ) ≤ N := by exact_mod_cast hN
@@ -385,7 +386,8 @@ theorem esp_momento_cota (m : ℕ) (hN : 1 ≤ N) :
     simp only [Nat.cast_zero, zero_div, sub_zero, abs_zero]
     exact div_nonneg (cE_nonneg _) hNpos.le
 
-/-- ★★★★ A VARIÂNCIA DO MOMENTO: `Var[(1/N) tr((X/√N)ᵐ)] ≤ cV(m)/N`. -/
+/-- ★★★★ A VARIÂNCIA DO MOMENTO: para todo `m` e todo `N ≥ 1`,
+    `Var[(1/N) tr((X/√N)ᵐ)] ≤ cV(m)/N`. -/
 theorem var_momento_cota (m : ℕ) (hN : 1 ≤ N) : var N (momento N m) ≤ cV m / N := by
   have hN' : (1 : ℝ) ≤ N := by exact_mod_cast hN
   have hNpos : (0 : ℝ) < N := by linarith
@@ -407,8 +409,8 @@ theorem var_momento_cota (m : ℕ) (hN : 1 ≤ N) : var N (momento N m) ≤ cV m
         mul_le_mul_of_nonneg_right (h'.trans (mul_le_mul_of_nonneg_left h5 hA)) hNpos.le
     _ = _ := by ring
 
-/-- ★★★★ A COTA DE DESVIO: para `N ≥ max 1 (2 cE/δ)`,
-    `P(|(1/N) tr((X/√N)ᵐ) − limite| ≥ δ) ≤ 4 cV / (δ² N)`. -/
+/-- ★★★★ A COTA DE DESVIO: para todo `m`, todo `δ > 0` e `N ≥ max 1 (2 cE(m)/δ)`,
+    `P(|(1/N) tr((X/√N)ᵐ) − limite| ≥ δ) ≤ 4 cV(m) / (δ² N)`. -/
 theorem prob_desvio (m : ℕ) {δ : ℝ} (hδ : 0 < δ) (hN : 1 ≤ N) (hNδ : 2 * cE m / δ ≤ N) :
     prob N (fun ε => δ ≤ |momento N m ε - momentoLimite m|) ≤ 4 * cV m / (δ ^ 2 * N) := by
   have hN' : (1 : ℝ) ≤ N := by exact_mod_cast hN
